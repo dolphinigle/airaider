@@ -1,0 +1,186 @@
+location: The longship graves
+enemy: Northern Jarldom
+land: Ruins
+rooms:
+- name: Hill of dragon heads
+  concept: A steep grassy hill with a dozen carved dragon heads sticking out of it, all looking the same way.
+  ground: Short green grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sunken ship meadow
+  concept: A flower meadow with the curved front and back of a longship rising out of the ground, its middle buried.
+  ground: Meadow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Row of planted oars
+  concept: A straight path with two rows of upright oars as tall as trees along it, a faded round shield on each.
+  ground: Trodden turf
+  cover: outdoors
+  holds: [fight, curio]
+- name: Opened burial mound
+  concept: A round green mound cut open to its middle, with a low stone doorway and dark steps leading down.
+  ground: Dug brown earth
+  cover: outdoors
+  holds: [fight, curio]
+  classic: burial mound
+- name: Belly of a buried ship
+  concept: The dark inside of a buried longship, with earth pressing in between its planks and pale roots hanging down.
+  ground: Old ship's planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Upturned ship house
+  concept: A cosy house made of a longship turned upside down, with a hearth, a box bed and bunches of herbs.
+  ground: Swept clay floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Burnt funeral ship
+  concept: The black charred ribs of a great longship on a wide bed of grey ash.
+  ground: Firm grey ash
+  cover: outdoors
+  holds: [fight, curio]
+- name: Landslide with a ship
+  concept: A fallen hillside of bare brown earth, with half a longship sticking out of it high above the ground.
+  ground: Flat trampled earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sea chest chamber
+  concept: A square timber chamber under the earth, with painted sea chests stacked along its walls like bricks.
+  ground: Oak logs laid flat
+  cover: indoors
+  holds: [fight, curio]
+- name: Windy hilltop
+  concept: The bare top of a hill above the grey sea, with many low heaps of stones laid out like little ships.
+  ground: Short dry grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Three-ship hall
+  concept: A huge hall under the hill, roofed with the upturned hulls of three longships on pillars of carved oak.
+  ground: Smooth stone slabs
+  cover: indoors
+  holds: [fight, boss]
+- name: Ship breaking from the hill
+  concept: A gigantic longship breaking out of the hillside like a whale out of the sea, with bushes and small trees on its deck.
+  ground: Rough grass
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Ship-shaped treasure chest
+  concept: A long treasure chest carved like a little longship, with a dragon head at its front and a big iron lock.
+  kind: thing
+  skills:
+  - [Roguery, picks the old lock with two bent wires, Work]
+  - [Smithing, files the lock through, Work]
+  holds: [gold, valuable item]
+  rooms: [Belly of a buried ship, Opened burial mound]
+  after: Its lid stands open, and there is nothing inside but dust.
+  classic: treasure chest
+- name: Tree through a boat
+  concept: A birch tree that has grown up through the floor of an old rowing boat, a small box squeezed between trunk and planks.
+  kind: thing
+  skills:
+  - [Crafting, takes the side planks off and lifts the box out, Work]
+  - [Nature, "makes the tree lean aside, and the planks burst open", Attack]
+  holds: [loot box]
+  rooms: [Sunken ship meadow, Windy hilltop]
+  after: One side of the boat is open, and the box is gone from beside the trunk.
+- name: Rower on dry land
+  concept: A strong orc woman with blank eyes on a rowing bench in the grass, pulling and pulling at a long oar.
+  kind: person
+  skills:
+  - [Leadership, "shouts \"Oars in!\" in the voice of a captain, and she wakes", Talk]
+  - [Spirit, frees her from the ghost crew that keeps her rowing, Attack]
+  holds: [recruit]
+  rooms: [Hill of dragon heads, Sunken ship meadow]
+  after: She leans on her oar, wide awake, laughing and wiping her forehead.
+- name: Turtle-backed shield thief
+  concept: A catfolk man on his knees with six old round shields strapped to his back, reaching for a seventh.
+  kind: person
+  skills:
+  - [Athletics, tips him over onto his back and ropes him up, Work]
+  - [Intimidation, shouts so loudly behind him that he falls over backwards, Angry]
+  holds: [captive]
+  rooms: [Upturned ship house, Sea chest chamber]
+  after: He lies on his heap of shields like a turtle on its back, with roped hands and feet, looking embarrassed.
+- name: Ghost sail
+  concept: A see-through, pale blue shining sail on a broken mast, full of wind although the air is still.
+  kind: thing
+  skills:
+  - [Tailoring, cuts the sail off with silver scissors and folds it up, Work]
+  - [Magic, "stills the ghostly wind, and rolls the sail up", Attack]
+  holds: [material]
+  rooms: [Landslide with a ship, Windy hilltop]
+  after: The broken mast stands bare, without a sail.
+- name: Sleigh of bronze pots
+  concept: An old carved sleigh loaded high with green bronze pots, kettles and pans.
+  kind: thing
+  skills:
+  - [Smithing, knocks out the dents and stacks the pots into each other, Work]
+  - [Cooking, "knows good pots, and leaves only what is rusted through", Work]
+  holds: [goods]
+  rooms: [Sea chest chamber, Landslide with a ship]
+  after: The sleigh is empty.
+- name: Singing sword
+  concept: A shining sword stuck upright in an old stump, a little golden face on its handle, singing at the top of its voice.
+  kind: thing
+  skills:
+  - [Artistry, "sings the second voice, and it is so happy that it lets itself be pulled out", Work]
+  - [Lore, "calls it by its true name, and it lets itself be pulled out", Talk]
+  holds: [valuable item]
+  rooms: [Burnt funeral ship, Belly of a buried ship]
+  after: The stump has only a narrow slot in it, and all is quiet.
+  classic: singing sword
+- name: Old grave keeper
+  concept: A tiny old woman in a big fur hat, stirring a huge pot of butter porridge and waving everybody closer with her spoon.
+  kind: person
+  skills:
+  - [Cooking, "stirs in apples and honey, and everyone eats a big bowl", Work]
+  - [Negotiation, tells her the news of the world while everyone eats, Talk]
+  holds: [heals the squad]
+  rooms: [Upturned ship house, Row of planted oars]
+  after: She sits happily beside the scraped-out pot, both hands on her belly.
+- name: Ghost of a hero
+  concept: A see-through giant of a warrior in a winged helmet, sitting on a stone with his chin on his axe, bored to death.
+  kind: person
+  skills:
+  - [Leadership, asks him to come along to one last battle, Talk]
+  - [Lore, "tells all his old deeds, until he wants to do one more", Talk]
+  holds: [next fight easier]
+  rooms: [Hill of dragon heads, Burnt funeral ship]
+  after: He sits up straight and shines bright blue, his axe lifted high.
+  classic: ghost of a hero
+- name: Rowing ghost boat
+  concept: A small half-buried boat with six long oars that beat wildly through the air, as if a crew were rowing it.
+  kind: thing
+  skills:
+  - [Artistry, "beats a drum slower and slower, and the oars follow it until they stop", Work]
+  - [Spirit, tells the ghostly crew that their journey is over, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Sunken ship meadow, Landslide with a ship]
+  after: All six oars hang down still.
+- name: Man waking the dead
+  concept: A rune-caller with a painted white face, kneeling at a small mound and pouring red mead over it, bony fingers already coming out.
+  kind: person
+  skills:
+  - [Intimidation, roars at him until he sends the dead back to bed, Angry]
+  - [Alchemy, "pours vinegar into his mead, and the dead want no more of it", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Burnt funeral ship, Windy hilltop]
+  after: He kneels at the smooth mound with his jug upside down and empty, and no fingers are left.
+- name: Skeleton shieldmaiden
+  concept: A skeleton in a rusty mail shirt, with a long grey braid on her skull, a round shield and a raised axe.
+  kind: thing
+  skills:
+  - [Melee, knocks her to pieces with one good blow, Attack]
+  - [Ranged, "shoots her knee away, and she falls to pieces", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Belly of a buried ship, Sea chest chamber, Row of planted oars]
+  after: Only a heap of bones is left, with the shield lying on top.
+- name: Grave door slab
+  concept: A heavy grey stone slab with a carved ship on it, closing a doorway of three big stones.
+  kind: thing
+  skills:
+  - [Mining, sets a lever under it and moves it aside, Work]
+  - [Athletics, pushes it aside with both shoulders, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Opened burial mound, Row of planted oars, Belly of a buried ship]
+  after: The slab leans beside the doorway, and the way through is open.

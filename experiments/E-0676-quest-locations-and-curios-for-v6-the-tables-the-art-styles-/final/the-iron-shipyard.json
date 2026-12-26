@@ -65,8 +65,8 @@
    ]
   },
   {
-   "name": "Paint yard",
-   "concept": "A yard with walls, ladders and freshly painted ship's planks all in dripping red, and a row of paint tubs as big as ponds.",
+   "name": "Red paint yard",
+   "concept": "A yard where long, freshly painted ship's planks hang on ropes like washing, dripping bright red paint onto the stones.",
    "ground": "Red-splashed flagstones",
    "cover": "outdoors",
    "holds": [
@@ -127,7 +127,7 @@
  ],
  "curios": [
   {
-   "name": "Carver in a dragon's mouth",
+   "name": "Carver in dragon's mouth",
    "concept": "A catfolk man stuck up to his waist between the teeth of a big wooden dragon head on a stand, still holding his chisel.",
    "kind": "person",
    "skills": [
@@ -147,7 +147,7 @@
    ],
    "rooms": [
     "Dragon head carvers' hall",
-    "Paint yard"
+    "Red paint yard"
    ],
    "after": "He sits on the wooden lower jaw, swinging his legs and laughing, one big wooden tooth in his hand."
   },
@@ -203,7 +203,7 @@
    "after": "The little keg lies on its side on the workbench, with a single bent nail in front of it."
   },
   {
-   "name": "Crate with a hundred nails",
+   "name": "Crate full of nails",
    "concept": "A wooden crate, so full of nails that it looks like a hedgehog, with a small iron box showing through a gap in its boards.",
    "kind": "thing",
    "skills": [
@@ -247,7 +247,7 @@
     "material"
    ],
    "rooms": [
-    "Paint yard",
+    "Red paint yard",
     "Dragon head carvers' hall"
    ],
    "after": "The kettle is empty, with a glittering red rim and one long dried drip down its side."
@@ -379,7 +379,7 @@
    "classic": "barrel of oil"
   },
   {
-   "name": "Gull with a bell rope",
+   "name": "Gull with bell rope",
    "concept": "A big grey gull sitting on a post with a ship's bell, the rope of the bell in its beak.",
    "kind": "animal",
    "skills": [
@@ -399,7 +399,7 @@
    ],
    "rooms": [
     "Timber pond",
-    "Paint yard"
+    "Red paint yard"
    ],
    "after": "The gull sits on the post with a fish tail sticking out of its beak, and the rope hangs down loose."
   },

@@ -1,0 +1,466 @@
+{
+ "location": "The goldsmiths' town",
+ "enemy": "Dragon Throne",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Gate of the golden key",
+   "concept": "The gate of a rich hill town, with a golden key as long as a cart hanging over its arch and smoking chimneys behind it.",
+   "ground": "Swept red cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of glowing doors",
+   "concept": "A steep narrow street where every half-open door shows a small glowing furnace, under a forest of crooked chimneys.",
+   "ground": "A flat cobbled landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lockmaker's smithy",
+   "concept": "A town smithy open to the street, with a big glowing forge and half-finished iron strongboxes stacked up to the roof.",
+   "ground": "Black brick floor",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "blacksmith's"
+  },
+  {
+   "name": "Red glass workshop",
+   "concept": "A round workshop around a furnace shaped like a beehive, with bowls and bottles of ruby-red glass on every shelf.",
+   "ground": "Sooty bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "glassblower's workshop"
+  },
+  {
+   "name": "Jeweller's shop",
+   "concept": "A small elegant shop with black velvet walls, tall mirrors and glass cases full of rings and chains.",
+   "ground": "A thick blue carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Engravers' arcade",
+   "concept": "A covered walk along a street, with a workbench under every arch and golden plates with fine dragon pictures hanging above them.",
+   "ground": "Worn striped paving",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gem cutters' attic",
+   "concept": "A long attic with a row of cutting wheels under slanted windows, and glass balls that throw rainbow spots on the walls.",
+   "ground": "Creaking light floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Coal yard",
+   "concept": "A back courtyard with hills of coal between high brick walls, and coal chutes leading down into the cellars.",
+   "ground": "Paving black with coal",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dragon fountain market",
+   "concept": "A market square with a golden dragon fountain in the middle, and rows of stalls with red and gold awnings.",
+   "ground": "Broad bright paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Goldsmiths' tavern",
+   "concept": "A warm panelled tavern with golden mugs hanging in rows over the bar, each locked to its hook with a tiny lock.",
+   "ground": "Polished oak boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Goldsmiths' guild hall",
+   "concept": "A high hall with carved golden beams, coloured banners and a round table with a giant golden ring laid into it.",
+   "ground": "Black and gold tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great melting house",
+   "concept": "A huge dark hall with a ring of roaring furnaces, and melted gold running through stone channels like little rivers.",
+   "ground": "Scorched stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Honest appraiser",
+   "concept": "A dragonkin woman in a torn gilded coat, sitting on her trunk in the street, thrown out because she told customers the truth.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "mends her torn coat, and she wants to work with people who care",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "says that the company needs somebody who tells the truth about loot",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Street of glowing doors",
+    "Goldsmiths' tavern",
+    "Gate of the golden key"
+   ],
+   "after": "She stands beside her trunk in her mended coat with an eyeglass in one eye, almost smiling."
+  },
+  {
+   "name": "Forger",
+   "concept": "An elf man in a fine waistcoat, sitting on the bench of the town stocks and painting lead coins with gold paint.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "shows him the spelling mistake on his coins, and he gives up, deeply ashamed",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "creeps up and shuts the stocks on him",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Dragon fountain market",
+    "Coal yard"
+   ],
+   "after": "He sits with his ankles and wrists locked in the stocks and golden paint on the tip of his nose, looking offended.",
+   "classic": "forger; stocks"
+  },
+  {
+   "name": "Barrel of gold sweepings",
+   "concept": "A barrel full of grey dust swept up from the goldsmiths' floors, with thousands of tiny specks of gold glittering in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "binds the gold with quicksilver and draws it out in one lump",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "shakes the dust through a fine flour sieve until only the gold is left",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Engravers' arcade",
+    "Lockmaker's smithy"
+   ],
+   "after": "The barrel is full of dull grey dust without a single glitter."
+  },
+  {
+   "name": "Sleeping courier",
+   "concept": "A wolfkin woman in a red courier's coat, asleep on a bench with a small locked box chained to her wrist.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and opens the little lock on the chain",
+     "Walk"
+    ],
+    [
+     "Alchemy",
+     "lets one drop of acid eat through the chain without a sound",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Goldsmiths' tavern",
+    "Jeweller's shop"
+   ],
+   "after": "She sleeps on with her mouth open, an empty chain dangling from her wrist."
+  },
+  {
+   "name": "Gem cutter's wheel",
+   "concept": "A gem cutter's bench with a round grinding wheel, and a wide tray under it full of sparkling diamond dust.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "knows good grit and brushes the diamond dust into a bag",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "gathers the dust with a piece of velvet, down to the last grain",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Gem cutters' attic",
+    "Jeweller's shop"
+   ],
+   "after": "The wheel stands still, and the wide tray is wiped clean."
+  },
+  {
+   "name": "Door knocker seller",
+   "concept": "A catfolk woman sitting beside a barrow full of brass door knockers shaped like dragons, lions and grumpy old men.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "buys the whole barrow at a very good price",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "plays such a funny tune on the knockers that she gives them all away cheaply",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Street of glowing doors",
+    "Gate of the golden key"
+   ],
+   "after": "She sits beside her empty barrow and happily shakes a small purse at her ear."
+  },
+  {
+   "name": "Ruby necklace",
+   "concept": "A black velvet bust on a small round table, a splendid ruby necklace sewn onto it with a hundred tiny stitches.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "unpicks the hundred stitches with a needle",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "takes the stitches out as from a wound, quickly and neatly",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Jeweller's shop",
+    "Gem cutters' attic",
+    "Engravers' arcade"
+   ],
+   "after": "The velvet bust is bare, with a hundred short ends of thread around its neck.",
+   "classic": "jewellery"
+  },
+  {
+   "name": "Rack of honey cakes",
+   "concept": "A baker's tall wooden rack full of round golden honey cakes, each stamped like a big coin.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "warms the cakes with butter and spices for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "puts honey on everyone's wounds and a cake into everyone's hand",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Dragon fountain market",
+    "Goldsmiths' tavern"
+   ],
+   "after": "The shelves of the rack are empty except for crumbs."
+  },
+  {
+   "name": "Chained guard drake",
+   "concept": "A lean red drake as big as a pony, chained to an iron post and growling at its own empty bowl.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "makes friends with it and sets it on the guards who never fed it",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "growls along with it against the guards until it is furious, and lets it loose",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Coal yard",
+    "Lockmaker's smithy"
+   ],
+   "after": "The drake sits beside the post without its chain, wide awake, looking eagerly towards the next guards."
+  },
+  {
+   "name": "Overheated glass furnace",
+   "concept": "A round clay furnace on short legs, white-hot, with cracks all over it and drops of melted glass spitting out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the air flap shut, and the fire goes out",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "shuts the flap with a gust of icy wind that cools it all down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Red glass workshop",
+    "Coal yard"
+   ],
+   "after": "The furnace is dark, its iron air flap shut, with cold drops of glass hanging from its cracks."
+  },
+  {
+   "name": "Golden rooster",
+   "concept": "A golden mechanical rooster on a post, its wings spread and its beak wide open to crow for the guards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "reaches under its tail and stops the clockwork",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "sends the little spirit that drives it to rest",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Gate of the golden key",
+    "Gem cutters' attic"
+   ],
+   "after": "The rooster stands on its post with folded wings and a shut beak, and nothing in it ticks."
+  },
+  {
+   "name": "Angry glassblower",
+   "concept": "A bare-chested orc man in a leather apron, swinging a glowing ball of glass on a long pipe, broken glasses all around his feet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "orders a hundred new glasses from him and pays half of them now",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "shouts even louder than he does until he has to sit down",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Red glass workshop",
+    "Street of glowing doors"
+   ],
+   "after": "He sits on an upturned bucket, breathing calmly, the pipe across his knees and the glass on it cold."
+  },
+  {
+   "name": "Golden dragon on cart",
+   "concept": "A huge golden dragon statue on a cart with a broken wheel, stuck right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "makes a new wheel for the cart and turns it out of the way",
+     "Work"
+    ],
+    [
+     "Magic",
+     "mends the wheel with a spell and lets the cart roll around",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "hammers the wheel back onto its axle and shoves the cart around",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Dragon fountain market",
+    "Lockmaker's smithy",
+    "Gate of the golden key"
+   ],
+   "after": "The cart stands on four good wheels, turned lengthwise, and there is plenty of room to walk past."
+  }
+ ]
+}

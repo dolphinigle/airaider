@@ -1,0 +1,460 @@
+{
+ "location": "The ice caves",
+ "enemy": "Northern Jarldom",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Glacier mouth",
+   "concept": "A huge arch of blue ice at the foot of a glacier, with a grey stream running out of the dark.",
+   "ground": "Flat wet gravel",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glacier crevasse",
+   "concept": "The bottom of a deep narrow crack in the glacier, its blue walls rising to a thin strip of sky.",
+   "ground": "Packed snow",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "glacier crevasse"
+  },
+  {
+   "name": "Ice shaft",
+   "concept": "A wide round shaft in the ice, with ladders and plank landings winding up its wall.",
+   "ground": "Planks laid on ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wavy ice cave",
+   "concept": "A wide low cave with a roof of smooth blue ice in soft waves, like the sea seen from below.",
+   "ground": "Flat clear ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "ice cave"
+  },
+  {
+   "name": "Icicle hall",
+   "concept": "A high cave where icicles as long as spears hang in hundreds, and some have grown down into pillars.",
+   "ground": "Rough white ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Raiders' ice larder",
+   "concept": "A straight tunnel with square shelves sawn into its ice walls, full of hams, salted fish and small barrels.",
+   "ground": "Straw spread on ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Forest in the ice",
+   "concept": "A long cave with one clear wall of ice, in which a whole old fir forest stands frozen, still green.",
+   "ground": "Dark frozen earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glacier river",
+   "concept": "A round tunnel with a fast grey river rushing along its far side, and pebbles frozen into its walls.",
+   "ground": "A flat gravel bank",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Raiders' ice camp",
+   "concept": "A cave with hide tents, lines of drying socks and small oil lamps burning on ledges of ice.",
+   "ground": "Hides spread on ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frost needle cave",
+   "concept": "A small round cave where every wall is covered with white frost needles as long as swords.",
+   "ground": "Crunching white frost",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen longship",
+   "concept": "A vast wall of clear ice with a whole old longship frozen into it, its dragon head and painted shields still bright.",
+   "ground": "Smooth dark ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Lake under the glacier",
+   "concept": "A vast cave around a still black lake, with blue light falling through the thin ice of its roof.",
+   "ground": "A flat icy shore",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Frozen sack of gold",
+   "concept": "A burst sack in a lump of ice, a whole stream of gold coins frozen just as they were pouring out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the ice off the coins with a pickaxe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "strews salt on the ice until it melts",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Glacier crevasse",
+    "Wavy ice cave"
+   ],
+   "after": "The burst sack lies there wet and empty, in a few broken bits of ice."
+  },
+  {
+   "name": "Box behind icicles",
+   "concept": "A small locked box on a low block, shut in by a ring of thick icicles that have grown up like the bars of a cage.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "knocks the icicles away with one swing",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots the icicles to pieces",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Wavy ice cave",
+    "Glacier river"
+   ],
+   "after": "The icicles are broken off short, and the block in the middle is bare."
+  },
+  {
+   "name": "Woman frozen while drinking",
+   "concept": "A dragonkin woman in a raider's fur vest, frozen upright in a block of clear ice, a mug raised and her mouth laughing.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "melts the block with a slow, warm spell",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "lights small fires all around the block and thaws her gently",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Icicle hall",
+    "Glacier mouth"
+   ],
+   "after": "She stands in a puddle, dripping and laughing, with her mug raised high.",
+   "classic": "person frozen in ice"
+  },
+  {
+   "name": "Looter with a sledge",
+   "concept": "A slim elf man in white furs, tying a heap of old helmets and silver cups onto his long sledge.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him to lie down on the sledge, and ties him on",
+     "Angry"
+    ],
+    [
+     "Roguery",
+     "sneaks up, trips him onto the sledge and pulls the ropes tight",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Ice shaft",
+    "Forest in the ice"
+   ],
+   "after": "He lies on top of his loot, tied to his own sledge like a parcel, with roped hands and a sour face."
+  },
+  {
+   "name": "Frost crystal",
+   "concept": "A cluster of long pale blue crystals, as high as a person, with cold white mist flowing down from it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "breaks the crystals off with long tongs, for they burn the skin with cold",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws them off and packs them in straw",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Glacier river",
+    "Ice shaft"
+   ],
+   "after": "Only short pale stumps are left, and the mist is gone.",
+   "classic": "frost crystal"
+  },
+  {
+   "name": "Stack of brown cheeses",
+   "concept": "A wooden shelf stand full of big square brown cheeses, each with a white cap of frost.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tries a slice of each and packs the good ones",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads the cheesemakers' marks and takes the finest ones",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Raiders' ice larder",
+    "Raiders' ice camp"
+   ],
+   "after": "The shelves of the stand are empty except for a few brown crumbs."
+  },
+  {
+   "name": "Owl on a helmet",
+   "concept": "A white snow owl sitting in an upturned silver helmet, which it uses as its nest, on a low rock.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lifts it gently out of the helmet into a nest of wool",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "knits it a softer nest of wool, and it moves house at once",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Glacier mouth",
+    "Forest in the ice"
+   ],
+   "after": "It sits on the rock with half-closed eyes in a soft nest of wool, and the helmet is gone."
+  },
+  {
+   "name": "Little snow house",
+   "concept": "A small round house of snow blocks, with an oil lamp and a heap of thick furs glowing warm inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "warms everyone up under the furs, close together",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "rubs everyone's frozen fingers warm and bandages their wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Glacier crevasse",
+    "Frost needle cave"
+   ],
+   "after": "The lamp inside has burned out, and the furs are pressed flat."
+  },
+  {
+   "name": "Crate of ice spikes",
+   "concept": "An open crate full of iron spikes with broken straps, made to be tied under boots so that nobody slips.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "sharpens the spikes and rivets them under everyone's boots",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews on new straps and ties a pair under everyone's boots",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Ice shaft",
+    "Raiders' ice camp"
+   ],
+   "after": "The crate is empty except for a few torn straps."
+  },
+  {
+   "name": "Cracking ice pillar",
+   "concept": "A thick pillar of ice full of growing cracks, splinters already jumping off it on all sides.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "pours water into the cracks, and it freezes them shut",
+     "Work"
+    ],
+    [
+     "Magic",
+     "freezes the cracks shut with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Frost needle cave",
+    "Glacier river"
+   ],
+   "after": "The pillar stands there smooth and clear, without a single crack."
+  },
+  {
+   "name": "Waking ice warrior",
+   "concept": "A big warrior carved out of ice, a rune glowing brighter and brighter on his chest, his fingers just beginning to move.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "scratches one line across the rune, and it loses its meaning",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "sends the spirit in the ice back to sleep",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Icicle hall",
+    "Raiders' ice camp"
+   ],
+   "after": "He stands stiff and still, and the rune on his chest is dark."
+  },
+  {
+   "name": "Snow bear in armour",
+   "concept": "A white bear in a spiked iron collar and leather armour, sitting upright and roaring, for the Jarl's keepers feed it badly.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Cooking",
+     "gives it a big salmon, well salted",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "lays down fish after fish and speaks to it quietly until it lies down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Raiders' ice larder",
+    "Icicle hall"
+   ],
+   "after": "It lies on its belly, licking its nose, with fish bones between its paws."
+  },
+  {
+   "name": "Wall of ice",
+   "concept": "A thick wall of clear ice between two rocks, with a dozen broken axes stuck in it from others who tried.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "finds the crack in the ice and splits it with a pickaxe",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks a way through with a great hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Glacier crevasse",
+    "Forest in the ice",
+    "Raiders' ice larder"
+   ],
+   "after": "There is a wide gap in the middle of the wall, big enough to walk through.",
+   "classic": "wall of ice"
+  }
+ ]
+}

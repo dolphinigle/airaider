@@ -1,0 +1,464 @@
+{
+ "location": "The sun forge",
+ "enemy": "Dragon Throne",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Floating anvil rocks",
+   "concept": "Black rocks shaped like giant anvils, floating in a burning orange sky and tied together with thick chains.",
+   "ground": "Flat black rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ore ship landing",
+   "concept": "A stone pier in the sky with a row of fat flying ships, their bellies full of iron ore and their red sails rolled up.",
+   "ground": "Rust-red stone blocks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chain bridge ledge",
+   "concept": "A ledge below the great forge, with a bridge made of one enormous chain leading over to its glowing gate.",
+   "ground": "A wide iron ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant bellows",
+   "concept": "A row of patched leather bellows as big as barns, between turning wooden wheels and fat copper pipes.",
+   "ground": "Thick oily planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Forge of flying tools",
+   "concept": "A round smithy where hammers, tongs and files float in the air, and one hot sunbeam falls on the hearth.",
+   "ground": "Soot-black tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "enchanted forge"
+  },
+  {
+   "name": "Hall of sun lenses",
+   "concept": "A bright golden hall with glass lenses as big as mill wheels, passing one beam of sunlight from wall to wall.",
+   "ground": "Shining brass plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Steaming water steps",
+   "concept": "A stair of stone pools where hot iron is cooled, each one breathing out a white cloud that floats away.",
+   "ground": "Wet grey stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant grindstones",
+   "concept": "A deep hall with a row of turning grindstones as high as houses, high fountains of golden sparks shooting up behind them.",
+   "ground": "Dark packed sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Night side of the forge",
+   "concept": "The back of the floating island, where the sun never shines, with frost on the black walls and stars all around.",
+   "ground": "Frosty dark rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gallery of glowing blades",
+   "concept": "A long dim gallery with finished swords and spears standing in rows, each shining faintly in its own colour.",
+   "ground": "Smooth blue slate",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hammer square",
+   "concept": "A great open square around an anvil as big as a house, with a giant hammer hanging above it on chains from the sky.",
+   "ground": "Dented iron plates",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hearth of the little sun",
+   "concept": "A vast round forge hall with a small roaring sun floating in the middle of its hearth, held by three golden rings.",
+   "ground": "Gold-splashed black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Blacksmith without a forge",
+   "concept": "A big wolfkin man in a singed leather apron, thrown out because his fur keeps catching fire, sitting with both arms around his anvil.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that the company has no smith, but plenty of water buckets",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him his own forge and a leather coat for his fur",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Ore ship landing",
+    "Night side of the forge"
+   ],
+   "after": "He stands grinning with the anvil under one arm and a hammer in his belt, his tail held high.",
+   "classic": "blacksmith without a forge"
+  },
+  {
+   "name": "Sunlight thief",
+   "concept": "A sly human man in dark glasses, kneeling at a bowl of liquid sunlight and filling it into glass jars.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him to hold still while the horseshoes are bent around him",
+     "Angry"
+    ],
+    [
+     "Athletics",
+     "grabs him and bends two horseshoes around him with bare hands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Hall of sun lenses",
+    "Steaming water steps"
+   ],
+   "after": "He kneels there with one horseshoe bent tightly around his wrists and another around his ankles, his dark glasses crooked."
+  },
+  {
+   "name": "Basket of golden sparks",
+   "concept": "An iron basket full of sparks from the great forge, which are cooling into little lumps of gold but still jump and hiss.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "shakes them in a covered pan like chestnuts until they are cool",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cools them all at once with a cold mist",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Forge of flying tools",
+    "Giant bellows"
+   ],
+   "after": "The iron basket is empty, with a few black burnt spots on its bars."
+  },
+  {
+   "name": "Box under a hammer",
+   "concept": "A small iron box on an anvil, under a heavy steel hammer in a tall frame, which goes up and down by itself.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "claps along to find the beat, pulls the box out in time and stops the hammer",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the lever at the top, and the hammer stops",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Forge of flying tools",
+    "Giant grindstones"
+   ],
+   "after": "The hammer lies still on the bare anvil, and the box is gone."
+  },
+  {
+   "name": "Splinter of the sun",
+   "concept": "A long, sharp splinter of the sun, glowing white-hot, stuck deep in a black block of iron.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the iron away around it and lifts it out with tongs",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "sings the sun's own prayer, and the splinter floats out by itself",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Hall of sun lenses",
+    "Floating anvil rocks"
+   ],
+   "after": "The iron block has a deep dark hole in its top, and nothing in it glows."
+  },
+  {
+   "name": "Crate of sun stones",
+   "concept": "An open crate full of smooth yellow stones that have lain near the sun, glowing softly and warm for ever.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews each one into a little cloth bag, to warm cold hands and beds",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "knows how good they are for sore backs and picks out the best",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Ore ship landing",
+    "Hall of sun lenses"
+   ],
+   "after": "The crate is empty except for one grey, cold stone."
+  },
+  {
+   "name": "Golden sun armour",
+   "concept": "A suit of golden armour on a wooden stand, shining like the sun, its empty glove raising a sword against anybody who comes near.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "beats it in an honest duel, and it lets itself be taken",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "tells the old hero in it that his fight is won",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Gallery of glowing blades",
+    "Giant grindstones"
+   ],
+   "after": "The wooden stand is bare, and the glow is gone.",
+   "classic": "enchanted armour on a stand"
+  },
+  {
+   "name": "Cloud on a chain",
+   "concept": "A small fat grey rain cloud, held by a thin chain on a stone water basin, a few cool drops falling from it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "tickles the cloud until it rains, and the cool rain heals everyone's burns",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "throws a pinch of silver salt into it, and healing rain pours down on everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Steaming water steps",
+    "Night side of the forge"
+   ],
+   "after": "The cloud is small, white and thin on its chain, and the basin is full of clear water."
+  },
+  {
+   "name": "Star iron whetstone",
+   "concept": "A great round whetstone of black star iron in a wooden frame with a crank, small blue sparks running over it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "sharpens everyone's weapons until they cut iron",
+     "Work"
+    ],
+    [
+     "Survival",
+     "turns the crank and gives every blade and arrow a deadly edge",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Gallery of glowing blades",
+    "Night side of the forge"
+   ],
+   "after": "The whetstone is plain dull grey, with deep grooves in its edge, and no more sparks run over it.",
+   "classic": "whetstone"
+  },
+  {
+   "name": "Wild bellows",
+   "concept": "A leather bellows as big as a cow, pumping by itself and blowing a storm of hot sparks out of its nozzle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "stabs a long slit into the leather, and the air rushes out",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "takes out the air valve at the back",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Giant bellows",
+    "Forge of flying tools"
+   ],
+   "after": "The bellows lie flat on the ground with all their air gone, and not one spark comes out."
+  },
+  {
+   "name": "Brass watchdog",
+   "concept": "A living dog made of brass, as big as a pony, its eyes glowing red and its mouth opening for a bark like a bell.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches it behind its hot ears with a wire brush",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "growls deeper than it does until it lies down",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Chain bridge ledge",
+    "Ore ship landing"
+   ],
+   "after": "The brass dog lies with its chin on its paws, its eyes a soft gold and a little smoke at its nose."
+  },
+  {
+   "name": "Kicking fire horse",
+   "concept": "A black horse with a mane of flames, tied to an iron post, kicking out wildly with one hoof that has lost its shoe.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Smithing",
+     "catches the hoof and nails on a new shoe",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "calms it with a low voice and fits its old shoe back on",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Giant bellows",
+    "Chain bridge ledge"
+   ],
+   "after": "The horse stands quietly on four shining shoes, its burning mane as small and calm as candle flames."
+  },
+  {
+   "name": "Fence of sunbeams",
+   "concept": "Two tall brass posts set with round lenses, with five white-hot beams of sunlight burning between them like the bars of a gate.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "finds the little levers that close the lenses, one after the other",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots out all the lenses in one post",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "fills the lenses with darkness",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Chain bridge ledge",
+    "Floating anvil rocks",
+    "Giant grindstones"
+   ],
+   "after": "The two brass posts stand there dark, with nothing at all between them."
+  }
+ ]
+}

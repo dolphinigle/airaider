@@ -33,8 +33,8 @@ rooms:
   ground: Smooth waxed floorboards
   cover: indoors
   holds: [fight, curio]
-- name: Paint yard
-  concept: A yard with walls, ladders and freshly painted ship's planks all in dripping red, and a row of paint tubs as big as ponds.
+- name: Red paint yard
+  concept: A yard where long, freshly painted ship's planks hang on ropes like washing, dripping bright red paint onto the stones.
   ground: Red-splashed flagstones
   cover: outdoors
   holds: [fight, curio]
@@ -64,14 +64,14 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Carver in a dragon's mouth
+- name: Carver in dragon's mouth
   concept: A catfolk man stuck up to his waist between the teeth of a big wooden dragon head on a stand, still holding his chisel.
   kind: person
   skills:
   - [Crafting, "saws out one tooth, so that he can climb out", Work]
   - [Cooking, rubs him with butter and works the loose tooth out until he slips free, Work]
   holds: [recruit]
-  rooms: ["Dragon head carvers' hall", Paint yard]
+  rooms: ["Dragon head carvers' hall", Red paint yard]
   after: He sits on the wooden lower jaw, swinging his legs and laughing, one big wooden tooth in his hand.
 - name: Sleeping shipyard guard
   concept: A dragonkin man in heavy gilded armour, asleep on an iron keg with his chin on his chest and his gloved hands together.
@@ -92,7 +92,7 @@ curios:
   holds: [gold]
   rooms: [Ship drawing hall, Inside a half-built ship]
   after: The little keg lies on its side on the workbench, with a single bent nail in front of it.
-- name: Crate with a hundred nails
+- name: Crate full of nails
   concept: A wooden crate, so full of nails that it looks like a hedgehog, with a small iron box showing through a gap in its boards.
   kind: thing
   skills:
@@ -108,7 +108,7 @@ curios:
   - [Alchemy, "thins it with spirits, so that it can be poured into bottles", Work]
   - [Artistry, knows how fine paint is stirred and fills it into pots without a bubble, Work]
   holds: [material]
-  rooms: [Paint yard, "Dragon head carvers' hall"]
+  rooms: [Red paint yard, "Dragon head carvers' hall"]
   after: The kettle is empty, with a glittering red rim and one long dried drip down its side.
 - name: Rack of ship's lanterns
   concept: A wooden rack hung with a dozen big brass ship's lanterns with red glass, a few of them cracked.
@@ -156,14 +156,14 @@ curios:
   rooms: [Tar quay, Anchor forge]
   after: A heap of sand covers the coals and the puddle, and a rag is stuffed into the crack of the barrel.
   classic: barrel of oil
-- name: Gull with a bell rope
+- name: Gull with bell rope
   concept: A big grey gull sitting on a post with a ship's bell, the rope of the bell in its beak.
   kind: animal
   skills:
   - [Animal Handling, "holds up a fresh fish, and it drops the rope", Work]
   - [Ranged, throws a small fish so exactly that the gull catches it and lets go of the rope, Work]
   holds: ["danger: next fight harder"]
-  rooms: [Timber pond, Paint yard]
+  rooms: [Timber pond, Red paint yard]
   after: The gull sits on the post with a fish tail sticking out of its beak, and the rope hangs down loose.
 - name: Wild ship's saw
   concept: A tall wooden frame with a saw blade as long as a man, racing up and down by itself with nobody near it.

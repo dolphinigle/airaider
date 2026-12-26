@@ -1,0 +1,460 @@
+{
+ "location": "The dragon palace",
+ "enemy": "Dragon Throne",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Black rock road",
+   "concept": "A road winding up a steep black rock, with the many golden roofs and towers of the palace shining at its top.",
+   "ground": "Smooth black gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tower-high palace gate",
+   "concept": "A golden palace gate as high as a tower, made for dragons, with a tiny ordinary door cut into its bottom corner.",
+   "ground": "Wide black marble steps",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dragons' landing court",
+   "concept": "A vast round court between gilded walls, with deep claw marks in its stones and golden perches as big as bridges.",
+   "ground": "Claw-scratched paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gallery of dragon lords",
+   "concept": "A long high gallery with portraits as big as houses, each proud dragonkin lord painted beside his own heap of gold.",
+   "ground": "Dark mirror-smooth parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "portrait gallery"
+  },
+  {
+   "name": "Royal dressing room",
+   "concept": "A round room of tall golden mirrors, with silk robes, stands of horn rings and round brushes for polishing scales.",
+   "ground": "Thick white fur rugs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dragon-mouth kitchen",
+   "concept": "A smoky kitchen with a row of black ovens shaped like dragon mouths, and a roasting spit as long as a ship's mast.",
+   "ground": "Greasy red tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palace hothouse",
+   "concept": "A hot, misty glasshouse with black pools, orchids and warm flat rocks where the lords lie in the sun.",
+   "ground": "Warm black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Palace balcony",
+   "concept": "A giant balcony with a golden railing, high over a plain full of forges with a hundred thin columns of smoke.",
+   "ground": "White marble slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Council chamber",
+   "concept": "A round chamber with rising rings of high-backed stone chairs, a glowing map of all gold mines laid into its back wall.",
+   "ground": "Dark red marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "council chamber"
+  },
+  {
+   "name": "Golden coin bedroom",
+   "concept": "A quiet bedroom with a huge round bed made of gold coins, silk pillows on top and heavy red curtains around it.",
+   "ground": "Soft red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of golden dragons",
+   "concept": "An enormous hall whose roof is held up by two rows of golden dragons with raised wings.",
+   "ground": "Gleaming golden floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hoardlord's throne hall",
+   "concept": "A black hall with a throne on top of a hill of gold and jewels, light falling on it from a single round window.",
+   "ground": "Polished black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Exiled noble",
+   "concept": "A handsome dragonkin man in red velvet, sitting with an empty face on a pile of packed trunks, his golden chain broken.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that in the company nobody asks what your family owns",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him an honest share, written down to the last copper",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Black rock road",
+    "Gallery of dragon lords"
+   ],
+   "after": "He stands beside his trunks with one small bag and a sword on his shoulder, and one corner of his mouth is smiling.",
+   "classic": "exiled noble"
+  },
+  {
+   "name": "Royal appraiser",
+   "concept": "A cool dragonkin woman in black silk, sitting on a stool, weighing a big golden ball in her arms and sticking price labels on everything.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "asks for the exact weight of the ball, and chains her to it while she counts",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she forgets all her numbers and holds out her hands",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Royal dressing room",
+    "Golden coin bedroom"
+   ],
+   "after": "She sits with her wrists in irons, the golden ball chained to her ankle, a price label stuck on her own nose.",
+   "classic": "ball and chain"
+  },
+  {
+   "name": "Lord with coin tower",
+   "concept": "A bored dragonkin nobleman in silk, kneeling before a tower of gold coins higher than himself and holding his breath.",
+   "kind": "person",
+   "skills": [
+    [
+     "Ranged",
+     "throws a nut at the lowest coin, and the whole tower falls",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "bets him the whole tower that it will not hold one more coin",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Council chamber",
+    "Palace hothouse"
+   ],
+   "after": "He kneels there with his chin in his hands, looking at the one single coin that is left to him."
+  },
+  {
+   "name": "Hollow portrait",
+   "concept": "A portrait of a dragonkin lady on a tall golden easel, its thick frame standing a finger's breadth open like a cupboard door.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "sees that one painted ring is a button, and presses it",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "finds the hidden lock and opens it with a hairpin",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Gallery of dragon lords",
+    "Golden coin bedroom"
+   ],
+   "after": "The portrait stands wide open on its easel like a door, with an empty little cupboard behind it."
+  },
+  {
+   "name": "Basket of golden scales",
+   "concept": "A tall basket full of shed golden dragonkin scales, with a broom and a long-handled brush leaning on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "sorts out the scales that will not melt, for fireproof potions",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "threads the best scales on strings, for armour coats",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Royal dressing room",
+    "Palace hothouse"
+   ],
+   "after": "The basket is empty, and the broom and the brush still lean on it."
+  },
+  {
+   "name": "Roll of red carpet",
+   "concept": "A thick roll of red and gold carpet, standing upright and as high as a person, tied with a golden cord.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts it into fine small rugs that can be carried and sold",
+     "Work"
+    ],
+    [
+     "Melee",
+     "chops it into handy pieces with a sharp sword",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Tower-high palace gate",
+    "Council chamber"
+   ],
+   "after": "Only a small doormat and the golden cord are left on the ground."
+  },
+  {
+   "name": "Cursed throne",
+   "concept": "A golden throne in purple smoke, a crowned skeleton still sitting on it with a ruby as big as an apple in its hands.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "frees the dead lord from his throne, and he lets go of the ruby",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "breaks the curse with a counter spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Dragons' landing court",
+    "Gallery of dragon lords"
+   ],
+   "after": "The skeleton leans back on the throne with empty hands, and the purple smoke is gone.",
+   "classic": "cursed throne"
+  },
+  {
+   "name": "Palace doctor",
+   "concept": "A dragonkin woman in a white silk coat beside a golden table of bandages and little bottles, holding up a long list of prices.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "haggles over the price list until she treats everyone for a few coins",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "talks with her as one doctor to another, and she treats everyone as guests",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Palace hothouse",
+    "Palace balcony"
+   ],
+   "after": "She rolls up her price list with a content little nod, and the bandages and bottles on her table are used up."
+  },
+  {
+   "name": "Hoardlord's parrot",
+   "concept": "A big red parrot with a tiny golden crown, sitting on a golden perch and shouting orders in the Hoardlord's voice.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "teaches it a new order with a handful of nuts",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "says the new order in the Hoardlord's voice until it repeats it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Palace balcony",
+    "Dragons' landing court"
+   ],
+   "after": "The parrot stands tall on its perch with one wing stretched out, shouting that all guards must go home."
+  },
+  {
+   "name": "Spoiled lap drake",
+   "concept": "A fat old purple drake no bigger than a dog on a velvet cushion, spitting showers of sparks at everybody who comes near.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches the itchy place between its wings",
+     "Work"
+    ],
+    [
+     "Nature",
+     "gives it cooling mint leaves to chew",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Golden coin bedroom",
+    "Dragon-mouth kitchen"
+   ],
+   "after": "The drake lies on its cushion with half-closed eyes, blowing one small white ring of smoke."
+  },
+  {
+   "name": "Chamberlain with a staff",
+   "concept": "A stiff human man in gold-trimmed black, lifting a long staff to knock on the ground and announce the visitors loudly.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "tells him that guests of the ninth rank are never announced",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "growls into his ear that there will be no announcement today",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Tower-high palace gate",
+    "Black rock road"
+   ],
+   "after": "He bows deeply with the staff held behind his back and his lips closed."
+  },
+  {
+   "name": "Short-sighted barber",
+   "concept": "An orc woman in a barber's apron beside an empty chair, squinting hard and snapping with giant scissors at everything that moves.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "tests her eyes and gives her the right pair of glasses",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "bends a wire frame for two lenses and sets it on her nose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Royal dressing room",
+    "Dragon-mouth kitchen"
+   ],
+   "after": "She looks around in wonder through a pair of round glasses, the giant scissors closed and lying on the chair."
+  },
+  {
+   "name": "Door for dragons",
+   "concept": "A closed golden double door in a black stone frame, its big handle twice as high as a person can reach.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots an arrow with a rope over the handle and pulls it down",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "climbs up the carvings with a rope and swings on the handle",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Tower-high palace gate",
+    "Council chamber",
+    "Black rock road"
+   ],
+   "after": "Both golden doors stand wide open, with a rope hanging from the high handle."
+  }
+ ]
+}

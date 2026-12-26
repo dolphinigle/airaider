@@ -76,7 +76,7 @@
    "classic": "mine lift shaft"
   },
   {
-   "name": "Overseers' terrace",
+   "name": "Red awning terrace",
    "concept": "A shady terrace high in the pit wall, with a red awning, fat cushions and a low table with silver jugs.",
    "ground": "Cool red tiles",
    "cover": "half covered",
@@ -128,7 +128,7 @@
  ],
  "curios": [
   {
-   "name": "Miner with a stuck hand",
+   "name": "Miner with stuck hand",
    "concept": "A muscular human man kneeling at a boulder, his arm stuck in a narrow hole, for his fist will not let go of a ruby.",
    "kind": "person",
    "skills": [
@@ -275,7 +275,7 @@
    ],
    "rooms": [
     "Miners' clay huts",
-    "Overseers' terrace"
+    "Red awning terrace"
    ],
    "after": "The barrel is empty except for a little cloudy water, and the scoop lies beside it."
   },
@@ -314,12 +314,12 @@
     [
      "Animal Handling",
      "strokes it until it holds still, and everyone washes and drinks",
-     "Work, then all Rest"
+     "Work"
     ],
     [
      "Survival",
      "lets everyone drink in small sips, with a pinch of salt",
-     "Work, then all Rest"
+     "Work"
     ]
    ],
    "holds": [
@@ -354,7 +354,7 @@
     "Rim of the pit",
     "Walkway wall"
    ],
-   "after": "The mirror is tilted low, and a blinding beam of light shoots out of it towards the next guards."
+   "after": "The mirror is tilted low, and a blinding beam of light shoots out of it across the ground."
   },
   {
    "name": "Swelling cactus",
@@ -377,7 +377,7 @@
    ],
    "rooms": [
     "Red dune road",
-    "Overseers' terrace"
+    "Red awning terrace"
    ],
    "after": "The cactus is wrapped in thick canvas, with only its top looking out and a few spines stuck in the cloth."
   },
@@ -407,7 +407,7 @@
    "after": "The five meerkats lie on the stone in a row, bellies up, dozing in the warmth."
   },
   {
-   "name": "Viper in an ore bucket",
+   "name": "Viper in ore bucket",
    "concept": "A thick yellow viper rearing up out of a tall iron ore bucket, its mouth wide open.",
    "kind": "animal",
    "skills": [
@@ -432,7 +432,7 @@
    "after": "A wooden lid lies on the bucket with a heavy stone on top, and nothing can get out."
   },
   {
-   "name": "Heap of crashed ore carts",
+   "name": "Heap of ore carts",
    "concept": "A heap of iron mine carts, crashed into each other and tangled up as high as two people, blocking the way.",
    "kind": "thing",
    "skills": [

@@ -154,7 +154,7 @@
   },
   {
    "name": "Cat burglar",
-   "concept": "A catfolk woman in tight black clothes, kneeling in a big open chest and stuffing the gold into her bag.",
+   "concept": "A grey-furred catfolk woman with a climbing hook on her belt, kneeling inside a big open chest, gold up to her elbows.",
    "kind": "person",
    "skills": [
     [
@@ -230,18 +230,18 @@
    "after": "The two open chests stand one inside the other, with cut chains hanging over their edges and no box."
   },
   {
-   "name": "Giant spool of gold thread",
-   "concept": "A wooden spool as big as a barrel, standing upright and wound thickly with shining thread of pure gold.",
+   "name": "Strongbox with golden moss",
+   "concept": "An old iron strongbox as high as a person's chest, completely overgrown with thick, softly shining moss of pure gold.",
    "kind": "thing",
    "skills": [
     [
-     "Tailoring",
-     "winds the thread onto small spools without a single knot",
+     "Nature",
+     "loosens the moss at its roots and peels it off alive",
      "Work"
     ],
     [
-     "Athletics",
-     "runs around and around the spool until all the thread is off",
+     "Tailoring",
+     "cuts it off in one piece, like a soft golden carpet",
      "Work"
     ]
    ],
@@ -250,9 +250,10 @@
    ],
    "rooms": [
     "Pawn store",
-    "Vault guards' armoury"
+    "Vault guards' armoury",
+    "Unfinished vault"
    ],
-   "after": "The big wooden spool is bare, with one short golden thread hanging from it."
+   "after": "The strongbox is bare and rusty, with a few golden crumbs of moss in its corners."
   },
   {
    "name": "Shelf of pawned violins",
@@ -280,7 +281,7 @@
    "after": "Only one broken lute without strings is left on the shelf."
   },
   {
-   "name": "Diamond in a glass block",
+   "name": "Diamond in glass block",
    "concept": "A block of thick clear glass on a stone stand, with a diamond as big as a fist in its middle.",
    "kind": "thing",
    "skills": [
@@ -380,7 +381,7 @@
    "after": "The keyhole is plugged with grey clay, and the air around the chest is clear."
   },
   {
-   "name": "Vault clerk with a bell",
+   "name": "Vault clerk with bell",
    "concept": "A strict elf woman in round glasses at a high writing desk, one finger already on the button of an alarm bell.",
    "kind": "person",
    "skills": [

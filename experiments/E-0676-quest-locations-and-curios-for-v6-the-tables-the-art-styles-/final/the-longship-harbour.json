@@ -1,0 +1,458 @@
+{
+ "location": "The longship harbour",
+ "enemy": "Northern Jarldom",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Fjord cliff road",
+   "concept": "A broad road along a steep grey cliff, with thin waterfalls on the far side and dark sea water deep below.",
+   "ground": "Flat gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fish drying racks",
+   "concept": "Wooden racks as high as houses, with thousands of split cod hanging on them in long rows.",
+   "ground": "Short salty grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Longship beach",
+   "concept": "A row of longships pulled up side by side on the beach, their dragon heads looking out over the land.",
+   "ground": "Flat grey pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grass-roofed boathouse",
+   "concept": "A long boathouse with curved beams like the inside of a hull, and a slender longship resting on wooden blocks.",
+   "ground": "Tarred planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "boathouse"
+  },
+  {
+   "name": "Shipyard",
+   "concept": "The bare oak ribs of a half-built longship, with ladders and stacks of fresh yellow planks around it.",
+   "ground": "Sand and wood shavings",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ropemakers' shed",
+   "concept": "A shed so long that its end is lost in the dark, with dozens of thick ropes stretched along it.",
+   "ground": "Worn floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sail loft",
+   "concept": "A high bright loft with huge red and white striped sails hanging in folds from its beams.",
+   "ground": "Scrubbed pale boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Long black pier",
+   "concept": "A pier of dark timber on thick posts, with iron fire baskets along its edge and longships tied up behind it.",
+   "ground": "Broad tarred planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Raiders' loot shed",
+   "concept": "An open shed heaped with loot from far countries, church bells, rolled carpets, candlesticks and a marble lion.",
+   "ground": "Packed earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Harbour chain tower",
+   "concept": "A round timber tower with a winch as big as a house, winding up a chain with links as long as a person.",
+   "ground": "Thick oak boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Jarl's great longship",
+   "concept": "The largest longship of the north beside a stone quay, its golden dragon head as high as a tower.",
+   "ground": "Grey quay stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Ship cave",
+   "concept": "A huge sea cave in the cliff, where a whole fleet of longships lies on black water between burning torches.",
+   "ground": "A wide rock ledge",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Quarrelling raiders",
+   "concept": "A bearded raider and a red-haired raider woman nose to nose across a small table with a heap of gold, shouting about shares.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "judges the quarrel, and takes the whole heap as the judge's pay",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "slips the gold off the table while they shout",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Raiders' loot shed",
+    "Longship beach"
+   ],
+   "after": "The table between them is bare, and they both stare at it and scratch their heads."
+  },
+  {
+   "name": "Lobster with a box",
+   "concept": "A round wicker lobster trap with a big blue lobster in it, holding on to a small locked box with both claws.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "opens the trap and picks the lobster up from behind, as fishermen do",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "knows how to grip a lobster without getting pinched",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Long black pier",
+    "Fish drying racks"
+   ],
+   "after": "The trap stands open and empty."
+  },
+  {
+   "name": "Seasick raider",
+   "concept": "A big wolfkin man in a raider's leather, green in the face, sitting on a coil of rope and hugging a bucket.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "gives him ginger drops that calm his stomach",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers him a job that is entirely on dry land",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Long black pier",
+    "Fjord cliff road"
+   ],
+   "after": "He sits up with rosy cheeks and a wide grin, the bucket upside down beside him."
+  },
+  {
+   "name": "Raider with a rope",
+   "concept": "A raider woman with red braids, leaning against a short mast in a wooden block and tying clever knots in a long rope.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind the mast and winds the rope around her",
+     "Walk"
+    ],
+    [
+     "Negotiation",
+     "bets that she cannot get out of her own best knot",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Grass-roofed boathouse",
+    "Shipyard"
+   ],
+   "after": "She stands with her back to the mast, wound up in her own rope from shoulders to knees, looking very annoyed.",
+   "classic": "tied to a mast"
+  },
+  {
+   "name": "Sea serpent skin",
+   "concept": "A big wooden frame with the skin of a sea serpent stretched on it, its blue and green scales shining like glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls the hooks out of the edge and rolls the skin up",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "oils the skin until it is soft enough to be rolled up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Fish drying racks",
+    "Shipyard"
+   ],
+   "after": "The wooden frame stands empty, with a few loose cords."
+  },
+  {
+   "name": "Rolled striped sail",
+   "concept": "A new red and white striped sail, rolled up as thick as a barrel and lying across two trestles.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the cloth along the seams and folds it into bundles",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "takes the whole roll on one shoulder",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Ropemakers' shed",
+    "Grass-roofed boathouse"
+   ],
+   "after": "The two trestles stand there with nothing on them."
+  },
+  {
+   "name": "Lizard in amber",
+   "concept": "A lump of clear golden amber as big as a barrel, a little winged lizard inside it, grown fast to a black rock.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits the amber off the rock with one careful blow",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws the amber off the rock with a fine saw",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Raiders' loot shed",
+    "Fjord cliff road"
+   ],
+   "after": "Only the black rock is left, with a clean flat top.",
+   "classic": "amber with something inside"
+  },
+  {
+   "name": "Salmon smoking barrel",
+   "concept": "A tall barrel with a little chimney and an open door, golden sides of salmon hanging in the smoke inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "slices the salmon thinly and serves it to everyone on bread",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "lays juniper on the embers until the salmon is done, and shares it out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Fish drying racks",
+    "Longship beach"
+   ],
+   "after": "The little door stands open, and only empty hooks hang inside."
+  },
+  {
+   "name": "Stand of false beards",
+   "concept": "A wooden stand with horned helmets, and under each of them a long braided false beard.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "dresses everyone up and teaches them to walk like raiders",
+     "Work"
+    ],
+    [
+     "Lore",
+     "dresses everyone up and teaches them the raiders' greeting",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Sail loft",
+    "Raiders' loot shed"
+   ],
+   "after": "The stand is bare, without a helmet or a beard."
+  },
+  {
+   "name": "Boat on rolling logs",
+   "concept": "A heavy boat on round logs, held back by one small wooden wedge that is already splitting.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "hammers in four new wedges",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds the boat back with one shoulder and kicks new wedges under it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Longship beach",
+    "Shipyard"
+   ],
+   "after": "Four big new wedges hold the boat fast from both sides."
+  },
+  {
+   "name": "Net mender with a bell",
+   "concept": "An old woman mending a fishing net on a stool, a string running from her big toe to an alarm bell on a post.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "helps her mend the last holes in the net",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "sings the old fishermen's songs with her while she finishes the net",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Ropemakers' shed",
+    "Sail loft"
+   ],
+   "after": "She sits there smiling over a finished net, and the string lies loose on the ground."
+  },
+  {
+   "name": "Biting dragon head",
+   "concept": "The carved wooden dragon head of a longship on a heavy block, alive, with rolling eyes and snapping teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "rams an oar between its jaws",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "jumps aside and jams an oar into its open mouth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Harbour chain tower",
+    "Ropemakers' shed"
+   ],
+   "after": "Its mouth is stuck wide open, with a thick piece of an oar wedged upright between its teeth."
+  },
+  {
+   "name": "Gate of ship halves",
+   "concept": "The two halves of an old longship standing on end as the wings of a gate, tied together with a giant tarred knot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finds the right end and undoes the knot",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the rope untie itself with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Fjord cliff road",
+    "Long black pier",
+    "Harbour chain tower"
+   ],
+   "after": "The two halves stand wide apart, with loose rope hanging from both."
+  }
+ ]
+}

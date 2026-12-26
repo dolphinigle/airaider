@@ -1,0 +1,187 @@
+location: The fire temple
+enemy: Dragon Throne
+land: Sanctum
+rooms:
+- name: Raked ash garden
+  concept: A walled garden of fine grey ash, raked in long waves around black rocks, with a stone lantern glowing at every corner.
+  ground: Flat black slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black temple front
+  concept: A massive temple front of black stone blocks without a single window, its one tall doorway glowing red like an oven.
+  ground: Broad worn steps
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of small flames
+  concept: A long hall with hundreds of little arches in its walls, a tiny clay oil lamp burning in each of them.
+  ground: Dark polished stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Holy firewood store
+  concept: A high storehouse with firewood stacked up to its roof beams in patterns of red, white and black wood.
+  ground: Swept stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Coal carriers' corridor
+  concept: A narrow dark corridor with iron bowls of glowing coals hanging on long chains, one behind the other.
+  ground: Soot-black bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Priests' warm beds
+  concept: A low sleeping hall with two rows of stone beds, a pan of glowing coals pushed under each one.
+  ground: Warm bare stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Fire dancers' court
+  concept: A round open court with rising stone seats, black rings burned into its walls and racks of torches.
+  ground: Smooth scorched paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Room of dead fires
+  concept: A cold, silent blue-grey room with rows of stone bowls full of ash, each the last fire of an old family.
+  ground: Pale cold flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Smoke tower
+  concept: The inside of a huge hollow chimney, grey smoke turning slowly upwards towards a round patch of daylight.
+  ground: Round sooty paving
+  cover: half covered
+  holds: [fight, curio]
+- name: Claw altar room
+  concept: A small vaulted room with an altar like a giant stone claw, a fire burning in its palm and three red windows behind.
+  ground: Dark red tiles
+  cover: indoors
+  holds: [fight, curio]
+  classic: altar room
+- name: Hall of sitting fire kings
+  concept: A towering hall with a row of giant stone dragonkin on thrones, each with a burning bowl in his lap.
+  ground: Mirror-black granite
+  cover: indoors
+  holds: [fight, boss]
+- name: Bowl of endless fire
+  concept: A vast round hall with rings of steps around a deep bowl full of roaring fire, its light dancing on the black dome.
+  ground: A wide stone ledge
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Limping fire dancer
+  concept: A wolfkin woman in a red dancing skirt, sitting on a drum and blowing on her burnt bare foot.
+  kind: person
+  skills:
+  - [Doctor, cools the burn with ointment and bandages it, Work]
+  - [Leadership, ties up her foot and tells her that the company needs quick feet like hers, Talk]
+  holds: [recruit]
+  rooms: ["Fire dancers' court", Hall of small flames]
+  after: She stands on tiptoe beside the drum with a neat white bandage on her foot and both arms high in the air.
+- name: Praying fire priest
+  concept: A dragonkin man in a red robe, kneeling with closed eyes before a small bowl of coals, iron shackles for sinners at his belt.
+  kind: person
+  skills:
+  - [Roguery, creeps up and snaps his own shackles shut on him, Walk]
+  - [Artistry, "plays the voice of the holy fire, which orders him to put them on", Work]
+  holds: [captive]
+  rooms: [Claw altar room, Room of dead fires]
+  after: He kneels there with open eyes and a stony face, shackled hand and foot with his own iron shackles.
+  classic: cultist at prayer; shackled hand and foot
+- name: Kettle of melted gold
+  concept: A black iron kettle full of glowing melted gold on a small coal fire, with a long ladle and golden drips down its side.
+  kind: thing
+  skills:
+  - [Smithing, pours the gold into a mould for small bars, Work]
+  - [Cooking, "ladles it into little cake tins, without spilling a drop", Work]
+  holds: [gold]
+  rooms: [Claw altar room, "Coal carriers' corridor"]
+  after: The kettle is empty and dark, with only a thin golden rim, and the fire under it is out.
+- name: Box in hot coals
+  concept: A wide iron basket of glowing coals on three legs, with a small iron box lying in the middle of the heat.
+  kind: thing
+  skills:
+  - [Survival, hooks the box out with a wet stick and lets it cool, Work]
+  - [Alchemy, rubs a fireproof paste on both hands and lifts it out, Work]
+  holds: [loot box]
+  rooms: ["Coal carriers' corridor", "Priests' warm beds"]
+  after: The coals in the basket have been pushed apart, and there is a dark, empty hollow in the middle.
+- name: Salamander shedding its skin
+  concept: A dog-sized red salamander on a hot stone, wriggling, its old skin hanging off it in shining, fireproof rags.
+  kind: animal
+  skills:
+  - [Animal Handling, holds it gently and pulls the old skin off like a sock, Work]
+  - [Nature, "knows that it loves warm ash, and rubs the old skin off with it", Work]
+  holds: [material]
+  rooms: [Smoke tower, Raked ash garden]
+  after: The salamander lies on its stone, bright orange and smooth, and the old skin is gone.
+- name: Frame of dried chillies
+  concept: A wooden frame hung with thick strings of dried red chillies, an offering for the fire.
+  kind: thing
+  skills:
+  - [Cooking, grinds them with salt into a fine sharp spice, Work]
+  - [Nature, "picks the ripe ones without touching the seeds, and packs them", Work]
+  holds: [goods]
+  rooms: [Holy firewood store, Raked ash garden]
+  after: The frame is bare, with one little red chilli lying under it.
+- name: Bronze hand with ruby
+  concept: A big bronze hand on a stone pillar, holding up a ruby as big as an egg, bright flames burning all around it.
+  kind: thing
+  skills:
+  - [Magic, puts the flames out with a breath of frost, Attack]
+  - [Spirit, "asks the fire to rest for a moment, and it does", Attack]
+  holds: [valuable item]
+  rooms: [Hall of small flames, Smoke tower]
+  after: The bronze hand is dark and holds up nothing at all.
+- name: Weeping phoenix
+  concept: A red and golden phoenix on a black stone perch, with softly burning wings and big shining tears in its eyes.
+  kind: animal
+  skills:
+  - [Animal Handling, "strokes its neck while its tears drip on everyone's wounds and close them", Work]
+  - [Spirit, "comforts it, and with its last tears it heals everyone", Talk]
+  holds: [heals the squad]
+  rooms: [Raked ash garden, Room of dead fires]
+  after: The phoenix sits on its perch with folded wings and dry, bright eyes, and looks very pleased.
+  classic: phoenix
+- name: Eternal flame
+  concept: A white-golden flame in the shape of a small dancing dragon, burning without any wood on a bare black stone block.
+  kind: thing
+  skills:
+  - [Spirit, "asks the flame for its blessing, and everyone's weapons begin to shine", Work]
+  - [Melee, "hardens everyone's blades in it until they cut through dragon scales", Work]
+  holds: [next fight easier]
+  rooms: [Black temple front, Hall of small flames]
+  after: The dragon is gone, and only a tiny golden flame, no bigger than a finger, burns on the stone block.
+  classic: eternal flame
+- name: Bowl of fire snakes
+  concept: A stone bowl on a thick foot, three long snakes made of fire rising out of it and hissing in all directions.
+  kind: thing
+  skills:
+  - [Alchemy, throws in a powder that smothers every flame, Work]
+  - [Magic, drowns the snakes in a ball of water, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Coal carriers' corridor", "Priests' warm beds", Hall of small flames]
+  after: The stone bowl is full of black, dead coals, and the snakes are gone.
+- name: Woman reading the smoke
+  concept: A human woman with grey-painted eyelids, bending over a smoking copper bowl in which she sees the squad coming, a little bell in her hand.
+  kind: person
+  skills:
+  - [Lore, explains to her that the picture in the smoke means something quite different, Talk]
+  - [Negotiation, "buys a better future from her, in which nobody rings a bell", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Smoke tower, Claw altar room]
+  after: She leans back with a mysterious smile, the bell upside down beside the bowl and the smoke gone.
+- name: Statue with burning swords
+  concept: A bronze dragonkin statue with four arms, a burning sword in every hand, swinging them around in turn.
+  kind: thing
+  skills:
+  - [Melee, strikes the swords out of its hands one after the other, Attack]
+  - [Mining, "breaks its elbows with a pickaxe, and all the swords fall down", Work]
+  holds: ["danger: one injury"]
+  rooms: ["Fire dancers' court", Black temple front]
+  after: The statue stands still with its four arms hanging down, and four broken, cold swords lie at its feet.
+- name: Dragon mouth door
+  concept: A door like a giant black stone dragon head, its jaws closed tightly and a red glow between its teeth.
+  kind: thing
+  skills:
+  - [Lore, "says the old greeting of the temple, and the mouth opens", Work]
+  - [Mining, drives an iron bar between the teeth and levers the jaws up, Work]
+  - [Athletics, gets both hands under the upper jaw and heaves it up until it locks, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Black temple front, Holy firewood store, Room of dead fires]
+  after: The stone jaws stand wide open like a doorway, and the way leads through between the teeth.

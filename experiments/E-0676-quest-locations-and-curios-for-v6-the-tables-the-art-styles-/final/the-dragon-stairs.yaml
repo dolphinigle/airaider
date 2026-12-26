@@ -48,7 +48,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Foot of the spiral stair
-  concept: The bottom of a hollow round tower, with a wide stone stair winding up and up along its wall towards a tiny light.
+  concept: The bottom of a round shaft in the red rock, with a spiral stair winding up around one long hanging chain of lamps.
   ground: A round stone floor
   cover: indoors
   holds: [fight, curio]
@@ -72,7 +72,7 @@ curios:
   - [Leadership, "tells him that the company marches on flat roads, most of the time", Talk]
   holds: [recruit]
   rooms: ["Porters' ledge", Broken stairs]
-  after: He stands on one leg with a big smile and shows off his calf, a small travel bag on his back.
+  after: He stands with one foot on the basket and proudly shows off his strong leg, a small travel bag on his back.
 - name: Smuggler on a sledge
   concept: A wolfkin man in white furs, sitting on a long wooden sledge and pushing gold cups under its blankets.
   kind: person
@@ -118,7 +118,7 @@ curios:
   holds: [goods]
   rooms: ["Guards' stove room", First guardhouse]
   after: The rack is bare, except for one single left glove.
-- name: Yak with a golden bell
+- name: Yak with golden bell
   concept: A shaggy brown yak chewing hay beside a wooden trough, a big golden bell on a red collar around its neck.
   kind: animal
   skills:
@@ -156,7 +156,7 @@ curios:
   rooms: [Foot of the spiral stair, Basket lift ledge]
   after: The barrels stand upright side by side, and not one of them can roll any more.
 - name: Dragon with a gong
-  concept: A stone dragon holding a big bronze gong in its teeth, with a heavy striker pulled back on a thin tripcord.
+  concept: A stone dragon holding a big bronze gong in its teeth, with a heavy striker pulled back on a thin cord across the way.
   kind: thing
   skills:
   - [Ranged, shoots the striker off its cord from far away, Attack]
@@ -174,7 +174,7 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Banner landing, Foot of the spiral stair]
   after: She sits on the ground out of breath, grinning, and holds up her thumb, the wooden sword across her knees.
-- name: Guard at a red door
+- name: Guard at red door
   concept: A dragonkin man in gilded armour in front of a closed red door in its stone frame, holding out his hand for a pass.
   kind: person
   skills:

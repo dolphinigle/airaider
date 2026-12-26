@@ -1,0 +1,186 @@
+location: The hall of heroes
+enemy: Northern Jarldom
+land: Otherworld
+rooms:
+- name: Foot of the rainbow bridge
+  concept: A rainbow as broad as a road, rising from a mountain top to a golden hall far up in the clouds.
+  ground: Smooth white rock
+  cover: outdoors
+  holds: [fight, curio]
+  classic: rainbow bridge seen from its foot
+- name: Gate of golden spears
+  concept: A half-open gate as high as a tower, its two wings made of thousands of golden spears, among white clouds.
+  ground: Shining golden slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Heroes' battle meadow
+  concept: A wide green meadow with heaps of broken shields and bent swords, where the heroes fight each other every day for fun.
+  ground: Trampled grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Golden leaf grove
+  concept: A grove of white trees with leaves of real gold, glittering drifts of them lying between the trunks.
+  ground: Soft bright grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Endless cloak hall
+  concept: A golden corridor without end, with a red cloak and a dented helmet on every one of its thousand hooks.
+  ground: Polished golden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Mead tub court
+  concept: A round court around a silver tub of mead as big as a pond, with ladders leaning on its rim.
+  ground: Honey-coloured stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Boar kitchen
+  concept: A vast golden kitchen with a cauldron as big as a house, over a fire of whole tree trunks.
+  ground: Warm yellow tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Heroes' sleeping hall
+  concept: A long quiet hall with carved box beds in two floors, one above the other, and small golden lamps.
+  ground: Deep white furs
+  cover: indoors
+  holds: [fight, curio]
+- name: Winged horse stable
+  concept: A high bright stable with stalls of white wood, golden feeding troughs and huge white feathers in the hay.
+  ground: Clean pale straw
+  cover: half covered
+  holds: [fight, curio]
+- name: Raven tower
+  concept: An open round tower room above the clouds, with two giant golden perches between its high arches.
+  ground: Black and gold tiles
+  cover: half covered
+  holds: [fight, curio]
+- name: Hall of dead heroes
+  concept: A golden feast hall without end, roofed with shining shields, its long tables running away into the light.
+  ground: Golden floorboards
+  cover: indoors
+  holds: [fight, boss]
+  classic: hall of dead heroes
+- name: Throne above the clouds
+  concept: An enormous golden throne on high steps, a stone wolf on each side, under a dark sky full of green northern lights.
+  ground: Dark blue stone
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Boar with golden bristles
+  concept: A giant boar lying on its side, comfortable and half asleep, its whole back covered with bristles of real gold.
+  kind: animal
+  skills:
+  - [Animal Handling, brushes its back until all the loose golden bristles come out, Work]
+  - [Tailoring, "trims the golden bristles with big scissors, as one shears a sheep", Work]
+  holds: [gold]
+  rooms: [Golden leaf grove, Winged horse stable]
+  after: It lies there grinning in its sleep, its back smooth and pink.
+- name: Hero with a footstool
+  concept: A giant bearded hero snoring in a golden armchair, both his boots resting on a small locked box.
+  kind: person
+  skills:
+  - [Roguery, creeps up and swaps the box for a cushion, Walk]
+  - [Athletics, lifts his heavy legs and pushes a cushion under them instead, Work]
+  holds: [loot box]
+  rooms: [Endless cloak hall, "Heroes' sleeping hall"]
+  after: He snores on in his armchair, his boots resting on a fat red cushion.
+- name: Old champion
+  concept: A strong grey-haired woman with an eyepatch and a golden belt, yawning on a bench after three hundred years of feasting.
+  kind: person
+  skills:
+  - [Leadership, promises her a battle that is not just for fun, Talk]
+  - [Doctor, puts her stiff back right with one jerk, Work]
+  holds: [recruit]
+  rooms: ["Heroes' battle meadow", Mead tub court]
+  after: She stands before the bench laughing, her old axe over her shoulder.
+  classic: old champion
+- name: False hero
+  concept: A handsome dragonkin man in spotless new armour, holding up a little mirror and painting a big scar on his own cheek.
+  kind: person
+  skills:
+  - [Lore, "asks him for the name of his battle, and he can think of none", Talk]
+  - [Intimidation, "gives one real battle cry, and he throws up his hands", Angry]
+  holds: [captive]
+  rooms: [Gate of golden spears, Endless cloak hall]
+  after: He kneels with roped hands, the painted scar smeared over his face and his helmet jammed on backwards.
+- name: Piece of the rainbow
+  concept: A broken-off block of solid rainbow, as high as a person's chest, glowing in seven stripes.
+  kind: thing
+  skills:
+  - [Mining, splits it neatly along its seven stripes, Work]
+  - [Artistry, "takes the colours apart one by one, like paints from a box", Work]
+  holds: [material]
+  rooms: [Foot of the rainbow bridge, Golden leaf grove]
+  after: Only a few small coloured splinters are left on the ground.
+- name: Ham that grows back
+  concept: A giant ham on a wooden board, half carved, with new pink slices already growing on the bone.
+  kind: thing
+  skills:
+  - [Cooking, carves so finely and quickly that it cannot keep up, Work]
+  - [Melee, cuts faster than it can grow, Attack]
+  holds: [goods]
+  rooms: [Boar kitchen, Mead tub court]
+  after: Only the bare bone lies on the board.
+- name: Fluttering helmet
+  concept: A golden helmet with two living white wings, fluttering wildly on the short chain that ties it to its stand.
+  kind: thing
+  skills:
+  - [Survival, "throws a net over it, as bird catchers do", Work]
+  - [Spirit, "speaks a blessing, and it folds its wings and comes along", Work]
+  holds: [valuable item]
+  rooms: [Raven tower, "Heroes' battle meadow"]
+  after: The stand is empty, with a loose chain and one white feather.
+- name: Horn of mead
+  concept: A golden drinking horn as long as a person on a carved stand, full to the edge with shining mead.
+  kind: thing
+  skills:
+  - [Lore, "speaks the heroes' old toast, which wakes the healing power of the mead", "Work, then all Rest"]
+  - [Doctor, "dabs the mead on every wound, then lets everyone drink", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Boar kitchen, "Heroes' sleeping hall"]
+  after: The horn hangs in its stand with its opening down, the last drop falling from it.
+  classic: horn of mead
+- name: Loom of fate
+  concept: A tall loom with glowing threads, its half-woven picture showing the squad in a battle that nobody has won yet.
+  kind: thing
+  skills:
+  - [Tailoring, weaves a happy ending into it, Work]
+  - [Magic, makes the threads weave the ending by themselves, Attack]
+  holds: [next fight easier]
+  rooms: [Raven tower, "Heroes' sleeping hall"]
+  after: The picture on the loom is finished, and shows the squad cheering.
+- name: Tower of golden shields
+  concept: A stack of heavy golden shields, twice as high as a person, leaning so far that it is about to crash down.
+  kind: thing
+  skills:
+  - [Crafting, props it up with three long spears, Work]
+  - [Athletics, pushes the stack straight and sets spears against it, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Gate of golden spears, Endless cloak hall]
+  after: The stack stands straight, held by three long spears set against it.
+- name: Golden rooster
+  concept: A golden rooster as high as a person's chest on a fence post, its chest puffed up to wake a thousand heroes.
+  kind: animal
+  skills:
+  - [Nature, "pulls a thick cloud over the sun, and it thinks that night has come", Attack]
+  - [Magic, "makes it dark around the post, and it thinks that night has come", Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Winged horse stable, Mead tub court]
+  after: It sleeps on its post with its head under its wing.
+- name: Horse with eight legs
+  concept: A great grey horse with eight legs, stamping and kicking with all of them, one of its horseshoes hanging loose.
+  kind: animal
+  skills:
+  - [Smithing, nails the loose horseshoe back on, Work]
+  - [Animal Handling, "calms it leg by leg, then presses the loose nails back in", Work]
+  holds: ["danger: one injury"]
+  rooms: [Winged horse stable, Golden leaf grove]
+  after: It stands still on all eight legs, with eight good horseshoes, and blows softly through its nose.
+- name: Maiden at the last door
+  concept: A tall woman with white wings before a golden gate in its frame, who lets only dead heroes in.
+  kind: person
+  skills:
+  - [Artistry, "acts out a hero's death so well that she wipes away a tear", Work]
+  - [Doctor, "declares the whole squad dead, and signs it", Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Foot of the rainbow bridge, Gate of golden spears, Raven tower]
+  after: She bows her head and holds the golden gate wide open.

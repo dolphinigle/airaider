@@ -1,0 +1,188 @@
+location: The jarl's hall
+enemy: Northern Jarldom
+land: Stronghold
+rooms:
+- name: Log wall gate
+  concept: A high wall of pointed logs with painted shields along its top, and a broad gate below a wooden watchtower.
+  ground: Hard frozen mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Grass roof lane
+  concept: A lane of low houses whose grass roofs reach almost down to the ground, blue smoke rising from every one.
+  ground: Planks laid on earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Axemen's training yard
+  concept: A wide yard with rows of thick wooden posts, all hacked and splintered, and old shields nailed to them.
+  ground: Trampled snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Axe smithy
+  concept: A dark open-fronted smithy with a glowing hearth, and broad new axe blades hanging in rows on its walls.
+  ground: Black packed earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Snow bear stable
+  concept: A stable of whole logs with stalls as big as rooms, giant saddles on its walls and blocks of ice to lie on.
+  ground: Thick clean straw
+  cover: indoors
+  holds: [fight, curio]
+- name: Long fire kitchen
+  concept: A smoky kitchen with a long trench of glowing coals, iron spits above it and rows of flat breads on strings.
+  ground: Flat field stones
+  cover: indoors
+  holds: [fight, curio]
+- name: Shieldmaidens' quarters
+  concept: A long bright sleeping room with a row of carved beds, a painted shield and a sword above each.
+  ground: Sheepskins on boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Weaving room
+  concept: A high room with tall looms, baskets of coloured wool and a long woven picture of ships along its walls.
+  ground: Clean pale boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Meeting ring
+  concept: A round field on the hilltop, with rings of log seats around one tall grey law stone.
+  ground: Short frozen grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall steps
+  concept: The front of a towering timber hall, with crossed dragon heads on its roof and broad steps up to carved doors.
+  ground: Large stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great hall
+  concept: A mighty timber hall with two rows of carved pillars, long fire pits and benches for five hundred warriors.
+  ground: Boards strewn with rushes
+  cover: indoors
+  holds: [fight, boss]
+  classic: great hall
+- name: Jarl's high seat
+  concept: A tall dark room with a throne built from the bow of a ship, under the skin of a giant white bear.
+  ground: Dark polished oak
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Hound on a gold sack
+  concept: A huge shaggy grey hound asleep on the ground, its head on a fat sack of gold as if it were a pillow.
+  kind: animal
+  skills:
+  - [Roguery, creeps up and swaps the sack for a rolled-up blanket, Walk]
+  - [Animal Handling, scratches its ears and slides a blanket under its head instead, Work]
+  holds: [gold]
+  rooms: [Weaving room, Long fire kitchen]
+  after: It sleeps on with its head on a rolled-up blanket, and the sack is gone.
+- name: Box pinned by axes
+  concept: A small locked box on a chopping block, held down by two big axes driven crosswise over it into the wood.
+  kind: thing
+  skills:
+  - [Athletics, wrenches both axes out of the wood, Work]
+  - [Smithing, drives the axe blades out of the wood with hammer and wedge, Work]
+  holds: [loot box]
+  rooms: ["Axemen's training yard", Grass roof lane]
+  after: The two axes lean against the block, and nothing is left on it but two deep cuts.
+- name: Thrown-out bard
+  concept: An elf man with a lute, sitting on his travel bag with porridge in his hair, thrown out for a rude song about the Jarl.
+  kind: person
+  skills:
+  - [Artistry, sings the rude song with him and wipes the porridge off, Work]
+  - [Leadership, hands him a towel and says that this company likes rude songs, Talk]
+  holds: [recruit]
+  rooms: [Hall steps, Log wall gate]
+  after: He sits on his bag playing his lute with a cheeky grin, his hair clean.
+  classic: bard
+- name: Stocks keeper
+  concept: A smug woman in the Jarl's blue coat, resting on the bench of her wooden stocks and eating an apple.
+  kind: person
+  skills:
+  - [Roguery, sneaks up and claps the stocks shut over her ankles, Walk]
+  - [Negotiation, asks her very politely to show how the stocks work, Talk]
+  holds: [captive]
+  rooms: [Meeting ring, Grass roof lane]
+  after: She sits in her own stocks with locked ankles and roped hands, the bitten apple just out of her reach.
+  classic: stocks
+- name: Giant elk antlers
+  concept: A pair of shed elk antlers, wider than a cart, standing on their points and grey as silver.
+  kind: thing
+  skills:
+  - [Crafting, saws the antlers into pieces that can be carried, Work]
+  - [Nature, "knows where antlers break by themselves, and snaps them apart there", Work]
+  holds: [material]
+  rooms: [Snow bear stable, Axe smithy]
+  after: Only a few short sawn-off tips are left on the ground.
+- name: Basket of patterned jumpers
+  concept: A basket as high as a person's waist, full of thick woollen jumpers with snowflake and elk patterns.
+  kind: thing
+  skills:
+  - [Tailoring, darns the holes and folds the jumpers, Work]
+  - [Artistry, "picks out the finest patterns, which sell best", Work]
+  holds: [goods]
+  rooms: ["Shieldmaidens' quarters", Grass roof lane]
+  after: The big basket is empty, with one lost sock on its edge.
+- name: Golden tapestry
+  concept: A standing wooden frame with a woven picture of a sea battle on it, stitched all over with threads of gold.
+  kind: thing
+  skills:
+  - [Tailoring, cuts it free thread by thread and rolls it up, Work]
+  - [Crafting, "takes the frame apart, slips the cloth off and puts it back together", Work]
+  holds: [valuable item]
+  rooms: ["Shieldmaidens' quarters", Weaving room]
+  after: The wooden frame is empty, with a few cut threads along its edge.
+- name: Feast table
+  concept: A heavy table loaded with roast goose, a mountain of dumplings, round loaves and jugs of mead.
+  kind: thing
+  skills:
+  - [Cooking, carves the goose and fills a plate for everyone, "Work, then all Rest"]
+  - [Spirit, "says a blessing over the food, and it gives twice the strength", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Long fire kitchen, Meeting ring]
+  after: Only bones, crumbs and empty jugs are left on the table.
+  classic: feast table
+- name: Rack of signal horns
+  concept: A wooden rack with six curved signal horns, with which the guards call each other for help.
+  kind: thing
+  skills:
+  - [Cooking, stuffs every horn with sticky bread dough, Work]
+  - [Alchemy, pours melted candle wax into every horn, Work]
+  holds: [next fight easier]
+  rooms: [Log wall gate, Axe smithy]
+  after: The horns still hang on the rack, all of them stuffed shut with something white.
+- name: Feast brawl
+  concept: Two men and two women in fur vests in one big tangle of fists, flying mugs and an overturned bench.
+  kind: person
+  skills:
+  - [Leadership, orders all four to sit down in the voice of a Jarl, Talk]
+  - [Intimidation, roars louder than all four of them together, Angry]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Hall steps, "Axemen's training yard"]
+  after: All four sit in a row on the bench, arm in arm, with black eyes and happy faces.
+- name: Raven with a message
+  concept: A big black raven on a wooden perch, a rolled note tied to its leg, spreading its wings to warn the Jarl.
+  kind: animal
+  skills:
+  - [Animal Handling, "calls it by its name, and it holds out its leg", Talk]
+  - [Ranged, "shoots the string through, and the note falls off", Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Log wall gate, Meeting ring]
+  after: It sits on its perch with folded wings, and there is no note on its leg.
+- name: Arm-wrestling champion
+  concept: A giant bald man with arms like tree trunks at a small table, one elbow up, who lets nobody pass without a match.
+  kind: person
+  skills:
+  - [Athletics, presses his arm down onto the table, Work]
+  - [Magic, makes his own arm as heavy as lead, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Axe smithy, "Axemen's training yard", Snow bear stable]
+  after: He sits at the table laughing and rubs his sore arm.
+  classic: arm-wrestling champion
+- name: Shieldmaiden at the gate
+  concept: A tall shieldmaiden with folded arms before a low log gate, who lets nobody through without a duel or an oath.
+  kind: person
+  skills:
+  - [Melee, "beats her in a short, fair duel", Attack]
+  - [Lore, swears the old oath of the guest without a mistake, Talk]
+  - [Negotiation, gives her a word of honour to harm no one at the table, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Hall steps, Snow bear stable, Long fire kitchen]
+  after: She holds the log gate wide open and nods with respect.

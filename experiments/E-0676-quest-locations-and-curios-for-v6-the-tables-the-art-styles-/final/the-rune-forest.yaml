@@ -1,0 +1,186 @@
+location: The rune forest
+enemy: Northern Jarldom
+land: Wilderness
+rooms:
+- name: Road between rune boulders
+  concept: A dirt road running into a dark fir forest between two leaning boulders, each with one big glowing blue rune.
+  ground: Packed dirt
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wall of carved firs
+  concept: Straight black firs standing as close as the posts of a fence, with lines of small blue runes glowing all the way up their trunks.
+  ground: Fallen fir needles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Mossy boulder slope
+  concept: A steep slope of mossy boulders as big as houses, a single rune glowing softly on each of them.
+  ground: Flat trampled moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rune carvers' camp
+  concept: A clearing with three hide tents, log benches and a row of tall grey stones with half-finished runes.
+  ground: Short grass and stone chips
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fallen giant fir
+  concept: One enormous fallen fir, as thick as a house is high, with its roots in the air and a band of runes along its trunk.
+  ground: Dry brown earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Elk paddock
+  concept: A round paddock of heavy logs with high racks full of green branches, and a pair of giant antlers over its gate.
+  ground: Trodden grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black forest lake
+  concept: A still black lake ringed by firs, with the blue light of their runes mirrored in the water.
+  ground: A flat mossy shore
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rune-caller's hut
+  concept: A small round log hut with hundreds of carved sticks hanging from its roof, bunches of herbs and a low stone hearth.
+  ground: Woven reed mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Rune waterfall
+  concept: A white waterfall coming down a dark cliff, with runes as tall as a person glowing behind the water.
+  ground: Wet flat rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Frosty hollow
+  concept: A round hollow where one white rock covered with runes keeps the ferns, bushes and firs around it frozen all year.
+  ground: Frozen white grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rune hall
+  concept: A long timber hall built around living firs, their trunks standing in it like two rows of pillars, covered with golden runes.
+  ground: Broad floorboards
+  cover: indoors
+  holds: [fight, boss]
+  classic: rune hall
+- name: Great rune fir
+  concept: A single fir as thick as a castle tower, its bark glowing blue with runes from its roots up into the dark.
+  ground: Flat dark earth
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Lucky coin stump
+  concept: A mossy fir stump with hundreds of gold coins hammered edgewise into its wood, for luck.
+  kind: thing
+  skills:
+  - [Smithing, pulls the coins out one by one with strong pincers, Work]
+  - [Crafting, works the coins out of the wood with a chisel, Work]
+  holds: [gold]
+  rooms: [Road between rune boulders, Mossy boulder slope]
+  after: The stump is full of narrow empty slots, without a single coin.
+- name: Elk with a box
+  concept: A huge elk standing and chewing calmly, a small locked box hanging by its strap from its wide antlers.
+  kind: animal
+  skills:
+  - [Animal Handling, "strokes its nose until it lowers its head, and takes the box", Work]
+  - [Roguery, creeps up while it chews and lifts the strap off, Walk]
+  holds: [loot box]
+  rooms: [Elk paddock, Black forest lake]
+  after: It stands there and chews on, with nothing hanging from its antlers.
+- name: Rune carver's mistake
+  concept: A catfolk man with a chisel, standing on a flat glowing rune stone with both boots frozen fast in a lump of ice.
+  kind: person
+  skills:
+  - [Lore, "finds the spelling mistake in the rune and corrects it, and the ice melts", Work]
+  - [Magic, melts the ice with a warm spell, Attack]
+  holds: [recruit]
+  rooms: ["Rune carvers' camp", Wall of carved firs]
+  after: He stands on the stone laughing, both boots free and dripping, his chisel raised high.
+- name: Rune-caller at a stump
+  concept: A man with blue runes painted on his bare arms, kneeling at a tree stump and cutting glowing signs into it with a knife.
+  kind: person
+  skills:
+  - [Nature, makes the roots of the stump grow around his wrists and ankles, Attack]
+  - [Magic, "turns the power of his own rune against him, and the roots grab him", Attack]
+  holds: [captive]
+  rooms: [Fallen giant fir, Rune waterfall]
+  after: He kneels at the stump with a sour face, its roots wound tightly around his wrists and ankles.
+- name: Silver-needle fir
+  concept: A little fir tree as high as a person, its needles made of real shining silver.
+  kind: thing
+  skills:
+  - [Tailoring, plucks the needles and sticks them in rows into a cushion, Work]
+  - [Alchemy, loosens the needles with a few drops from a bottle and gathers them up, Work]
+  holds: [material]
+  rooms: [Frosty hollow, Mossy boulder slope]
+  after: The little fir stands there bare and brown, without a single needle.
+- name: Buckets of red berries
+  concept: Four wooden buckets on a low sledge, heaped with bright red forest berries.
+  kind: thing
+  skills:
+  - [Cooking, boils the berries down with honey and fills them into jars, Work]
+  - [Survival, sorts out the bad ones and packs the rest in cool moss, Work]
+  holds: [goods]
+  rooms: ["Rune carvers' camp", "Rune-caller's hut"]
+  after: The four buckets stand empty on the sledge, stained red inside.
+- name: One-eyed wooden god
+  concept: A thick wooden post carved as a bearded god, with a blue jewel as big as an egg for his only eye.
+  kind: thing
+  skills:
+  - [Mining, taps the jewel loose with a small hammer and chisel, Work]
+  - [Spirit, "asks the old god for it with a prayer, and the eye falls out", Work]
+  holds: [valuable item]
+  rooms: [Black forest lake, "Rune-caller's hut"]
+  after: The wooden god looks out with a dark, empty eye hole.
+- name: Birch with a tap
+  concept: The thick white trunk of a broken birch with a wooden tap in it, clear sap running into a full bucket.
+  kind: thing
+  skills:
+  - [Nature, "knows that fresh birch sap gives new strength, and shares it out", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the clean sap and gives them the rest to drink", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Road between rune boulders, Black forest lake]
+  after: The tap is dry, and the bucket under it is empty.
+- name: Faded rune stone
+  concept: A grey standing stone, taller than a person, with a long winding band of runes that have lost their colour.
+  kind: thing
+  skills:
+  - [Lore, "reads the battle blessing on it aloud, and the runes wake", Work]
+  - [Artistry, "fills the runes with fresh red paint, and they wake", Work]
+  holds: [next fight easier]
+  rooms: [Rune waterfall, Wall of carved firs]
+  after: Every rune on the stone shines bright red.
+  classic: rune stone
+- name: Exploding rune
+  concept: A dry tree stump with one big red rune on it, burning, crackling and throwing sparks, about to blow up.
+  kind: thing
+  skills:
+  - [Melee, hacks the rune off the wood with one quick blow, Attack]
+  - [Ranged, splits the rune off the wood with a shot from far away, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Wall of carved firs, Mossy boulder slope, Road between rune boulders]
+  after: There is only a pale fresh cut on the stump where the rune was, and nothing burns.
+  classic: exploding rune
+- name: Talking tree
+  concept: The broken trunk of an old fir with a cross face in its bark, its mouth wide open to shout for the rune-callers.
+  kind: person
+  skills:
+  - [Nature, picks the itching beetles out of its bark, Work]
+  - [Negotiation, promises that nobody will light a fire or lift an axe here, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Frosty hollow, Fallen giant fir]
+  after: Its bark face smiles with closed eyes, and its mouth is shut.
+  classic: talking tree
+- name: Snarling wolverine
+  concept: A shaggy brown wolverine crouching over an old bone, snarling with all its teeth and long claws.
+  kind: animal
+  skills:
+  - [Intimidation, snarls back twice as loudly, Angry]
+  - [Animal Handling, "shows it with slow, calm movements that nobody wants its bone", Work]
+  holds: ["danger: one injury"]
+  rooms: [Frosty hollow, Mossy boulder slope, Elk paddock]
+  after: It sits behind its bone, quiet and small, with its mouth shut.
+- name: Gate with rune wheels
+  concept: A gate of thick logs between two posts, locked by three wooden wheels with runes around their edges.
+  kind: thing
+  skills:
+  - [Lore, turns the three wheels until the runes spell the right word, Work]
+  - [Athletics, climbs over the gate and unlocks it from behind, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Elk paddock, Rune waterfall, Road between rune boulders]
+  after: The gate stands wide open between its two posts.
