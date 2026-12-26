@@ -83,6 +83,7 @@ Unit cards, items, lootboxes and anything else with a rarity wear the same look 
 - **A "+" tier (a half star) is striped:** its band in even diagonal stripes, all running one way, alternating its own word's colour and the next word's (Common+ grey and green, Uncommon+ green and blue, Rare+ blue and purple, Epic+ purple and amber, Legendary+ amber and crimson, Mythic+ crimson and black ink); its wash a soft blend of the two. **Mythic++** is black ink with its lines and lettering in pale gold.
 - **Mythic exists only for items; characters go up to Legendary** (pt 2099), so a unit card never wears Mythic.
 - The thirteen tiers stay as v5 has them (`RARITY`, a unit's tier its star: 1 star Common, 1.5 Common+ ... 7 Mythic++); this look replaces v5's thirteen separate colours (D-0974) on screen.
+- **A good's card wears the colour of the good's tier** (the designer, D-1103 point 2762: "T1 goods is common, T2 is uncommon (green), etc."; "color code the CARD not the goods"): band and wash in tier I Common, II Uncommon, III Rare, IV Epic, V Legendary, VI Mythic, on every screen where goods stand on cards or tiles; the good's picture keeps its own colours. So the border never tells the stock: short is the number on red, soon short the hourglass.
 
 ### Scale
 

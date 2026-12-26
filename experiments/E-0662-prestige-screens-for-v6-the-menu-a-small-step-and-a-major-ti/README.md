@@ -47,6 +47,8 @@ Checks: Haiku on the ten forts: floors and rooms grow from a palisade to a palac
 
 **The end (point 2403):** romantic oil picked, all screens accepted and saved to `docs/img/concept-art/prestige/` (`raw/look/f-*`, `open*`). In all $3.74.
 
+**Round 6, IN PROGRESS (2026-12-26, the designer):** "btw pls update the prestige up concept art, the one where the mercs are watching a portrait, so that few random mercs comments, like 5-8 comments." Written, not yet run once: `mock/play/tier.html` places 6 or 7 bubbles (8 with 36 mercs) over random mercs' heads, off every face, the name and the facts; `says.js` the 36 lines (drafts, the designer's to judge), `faces.js` the faces. Left: run it many times by code (count, overlaps), pictures to Haiku, `page2.py`, update the page (slug `fc11d603-905a-4c8f-a040-b384d6b1e277`, version `1798191973-d45d`), a D-1103 point, then `prestige/tier-1.jpg` and `tier-2-late.jpg` anew once the designer has seen it.
+
 ## Verdict
 
 Accepted (D-1103 point 2403). Working screens settled in four rounds what painted pictures had left open in one. For a free painting a short brief in the designer's words, with the game's picture and one art style, beat two long ones about building and realism.

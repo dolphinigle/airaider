@@ -30,6 +30,8 @@ Page: https://claude.ai/artifact/57x6z33Vq1xrbthcs5RWqg (slug `215cf9cd-5c0b-434
 
 **Round 3 (point 2761):** the short list "looks good"; under "All goods" the makers lost their dark square and their hanging sign: E-0670's plain icons, cut to their edges, 72 px with a soft shadow. Rerun: all 121 goods still fit, nothing overlaps, buying works.
 
+**Round 4 (point 2762):** accepted ("the screen looks ok") with a trash can and +1wk beside − and +, and every good's card in its tier's rarity colour. On the page (version `1798279855-8589`). After that, not yet on the page: the basket's lines with a whole border, a more violet wash for tier IV, smaller four-digit prices.
+
 ## Next
 
-The designer's word; then the pictures saved, notes for the builder in concept-art.md, the directory's three Market rows.
+Resume here: `python3 page.py`, `node mock/buy.cjs`, `node mock/look.cjs 3-basket 4-basket 3-closing`, update the page's `menu.html`; then save as accepted: pictures to `docs/img/concept-art/screens/`, a row and builder's notes in concept-art.md, the directory's Market rows (E-0671 `directory.txt`, `build.py`, its page), status done.
