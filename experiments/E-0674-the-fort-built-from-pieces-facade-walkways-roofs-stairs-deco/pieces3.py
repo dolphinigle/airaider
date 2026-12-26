@@ -92,17 +92,19 @@ def loose():
                 u = np.asarray(im.crop(b)).copy(); u[:, x0+3:x1-3] = 0; u[320:] = 0; u = Image.fromarray(u, 'RGBA').crop(b2); u = u.crop((0, 0, u.width, 320)); save(u, 'poles', u.width/2, 60, K)
     return K
 CHIM = {'c-2': [2445], 'c-4': [5265], 'c-5': [5145], 'l-2': [2160], 'l-3': [780], 'l-4': [1580], 'v-2': [1440], 'v-3': [3180], 'c-3b': [2645], 'c-4b': [1645, 4115], 'c-5b': [2650], 'l-3b': [2060], 'l-4b': [2880]}   # where the plan stands a chimney; tier 2's free roofs are mirrored
-CHIM |= {'t2-'+k: [int(k[2])*1440-x for x in v] if k[0] == 'c' else v for k, v in CHIM.items()}; CHIM['t2-l-2'] = [2150]
+CHIM |= {'t2-'+k: [int(k[2])*1440-x for x in v] if k[0] == 'c' else v for k, v in CHIM.items()}; CHIM['t2-l-2'] = [2150]; CHIM |= {f't{t}-'+k: v for t in (3, 4, 5, 6) for k, v in list(CHIM.items()) if k[0] != 't'}
 FOOT = 50
+def own(im, at):   # of a sheet with three roofs only this one: what reaches in from a neighbour's place is wiped
+    a = np.asarray(im).copy(); lab, k = N.label(a[..., 3] > 40); x0, x1 = max(0, at[0]), min(a.shape[1], at[1]); inn = np.bincount(lab[:, x0:x1].ravel(), minlength=k+1); al = np.bincount(lab.ravel(), minlength=k+1); keep = inn > .5*al; keep[0] = False; a[~keep[lab]] = 0; a[:, :x0-60 if x0 > 60 else 0] = 0; return Image.fromarray(a, 'RGBA')
 def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, its own part of it, its timber's colour, and what is lit on it
     i, g, want, snow = q; s0 = g.get('sheet', i); new = os.path.exists(f'{H}/raw/pics/{s0}s{snow}.png'); s = s0+'s'+snow if new else s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
     if not s or not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
     im = load(s); z = g['z']
-    if 'at' in g: a = np.asarray(im).copy(); a[:, :max(0, g['at'][0])] = 0; a[:, g['at'][1]:] = 0; im = Image.fromarray(a, 'RGBA')
+    if 'at' in g: im = own(im, g['at'])
     if s != s0:   # back onto the plan's own foot: an eave that falls short, or a foot that floats, would leave the wall bare. Winter goes as its summer twin went
-        sm = load(s0+('s' if new else 'p')) if snow else im; pl = f'{H}/raw/plan/{s0}.png'; pl = pl if os.path.exists(pl) else f'{H}/raw/plan/{s0}p.png'; pq = np.asarray(Image.open(pl).convert('RGB').resize(im.size)).astype(int); pm = (np.abs(pq-[255, 0, 255]).sum(-1) > 120); dm = np.asarray(sm.resize(im.size))[..., 3] > 128; y = round((66+g['oy'])*z)
+        sm = load(s0+('s' if new else 'p')) if snow else im; sm = own(sm, g['at']) if 'at' in g else sm; pl = f'{H}/raw/plan/{s0}.png'; pl = pl if os.path.exists(pl) else f'{H}/raw/plan/{s0}p.png'; pq = np.asarray(Image.open(pl).convert('RGB').resize(im.size)).astype(int); pm = (np.abs(pq-[255, 0, 255]).sum(-1) > 120); dm = np.asarray(sm.resize(im.size))[..., 3] > 128; y = round((66+g['oy'])*z)
         if 'at' in g:
-            for m in (pm, dm := dm.copy()): m[:, :max(0, g['at'][0])] = 0; m[:, g['at'][1]:] = 0
+            for m in (pm,): m[:, :max(0, g['at'][0])] = 0; m[:, g['at'][1]:] = 0
         y0, full = y, dm[y-60:y-20].mean()
         while dm[y-5:y+5].mean() < .85*full and y > y0-40: y -= 2   # a roof whose foot ends a hair higher is measured just inside it
         ex = lambda m: (lambda k: (k[0], k[-1]))(np.flatnonzero(m[y-5:y+5].mean(0) > .5)); (p0, p1), (d0, d1) = ex(pm), ex(dm); r = (d1-d0)/(p1-p0) if abs(d0-p0)+abs(d1-p1) > 6 else 1

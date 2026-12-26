@@ -44,6 +44,7 @@ def sheet(i, B, y0=0):
     f = f'{H}/raw/plan/{i}-src.png'; im.save(f); return f
 YARD = {1: [('pal-wide', 30, 40), ('fence', 860, 180), ('woodpile', 60, 540)], 2: [('t2-pal-wide', 20, 30), ('t2-pal-gate', 870, 20), ('t2-fence', 20, 580), ('t2-woodpile', 700, 540), ('t2-cart', 1170, 570)]}
 DECK = {1: [('deck-a', 196, 20), ('deck-b', 196, 170), ('curb-a', 116, 320), ('curb-b', 116, 470), ('rail-r0', 196, 640), ('rail-r1', 196, 790)], 2: [('t2-deck-a', 196, 40), ('t2-curb-a', 116, 230), ('t2-rail-r0', 196, 440), ('t2-rail-r1', 196, 620), ('t2-rail-r4', 196, 790)]}
+for _t in (3, 4, 5, 6): YARD[_t], DECK[_t] = ([(n.replace('t2-', f't{_t}-'), x, y) for n, x, y in D_[2]] for D_ in (YARD, DECK))
 TURF = [('turf-a', 0, 10), ('turf-b', 0, 268), ('rim-lip', 10, 530), ('tuft', 800, 540), ('clump', 790, 705), ('bush', 1284, 600)]
 def winter():
     L = []

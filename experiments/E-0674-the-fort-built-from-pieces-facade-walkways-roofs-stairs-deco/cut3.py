@@ -19,22 +19,22 @@ def cold(sheet, parts, K, strip=False):
         c = (im if strip else iso(im, bx, k)).crop((x0, y0, x1, y1))
         if strip and 'rail' not in n: u = Image.new('RGBA', c.size); u.paste(Image.open(f'{O}/{n}.webp').convert('RGBA'), (x-x0, y-y0)); c = over(c, u)
         Q.save(c, n+'w', p[2]+x-x0, p[3]+y-y0, K)
-def winter():
+def winter(ts=(1, 2)):
     K = {}
-    for t in (1, 2):
-        cold(f'yard{t}w', B.YARD[t], K); cold(f'deck{t}w', B.DECK[t], K, True); p = '' if t == 1 else 't2-'
+    for t in ts:
+        cold(f'yard{t}w', B.YARD[t], K); cold(f'deck{t}w', B.DECK[t], K, True); p = '' if t == 1 else f't{t}-'
         if not has(f'deck{t}w'): continue
         for n, src, w in ((p+'edge-deckw', p+'deck-aw', 185), (p+'edge-curbw', p+'curb-aw', 208)): c = Q.ends(n, src, w, K); Q.save(c, n, w, K[src][3], K)
         for r in 'r0', 'r1': c = Image.open(f'{O}/{p}rail-{r}w.webp').convert('RGBA'); Q.save(c.crop((960, 0, 1280, c.height)).resize((185, c.height), L), f'{p}edge-rail-{r}w', 185, K[f'{p}rail-{r}w'][3], K)
-    cold('turfw', B.TURF, K)
-    if has('landw'): Image.open(f'{H}/raw/pics/landw.png').convert('RGB').resize(Image.open(f'{O}/land.webp').size, L).save(f'{O}/landw.webp', quality=88)
-    for t in (1, 2): things(f'more{t}w', t, K, 'w')
+    if 1 in ts: cold('turfw', B.TURF, K)
+    if 1 in ts and has('landw'): Image.open(f'{H}/raw/pics/landw.png').convert('RGB').resize(Image.open(f'{O}/land.webp').size, L).save(f'{O}/landw.webp', quality=88)
+    for t in ts: things(f'more{t}w', t, K, 'w')
     return K
 MORE = ((40, 90, 400, 440), (470, 180, 900, 440), (970, 210, 1230, 440), (1300, 120, 1630, 440), (40, 600, 420, 900), (500, 640, 960, 900), (1050, 560, 1620, 900))
 def things(sheet, t, K, w=''):
     if not has(sheet): return
     im = Q.load(sheet); bx = [(a, b, c-a, d-b) for a, b, c, d in MORE]
-    for k in range(7): c = iso(im, bx, k); b = c.getbbox(); c = c.crop(b); Q.save(c, f"{'t2-' if t == 2 else ''}yard-{k}{w}", c.width/2, c.height-6, K)
+    for k in range(7): c = iso(im, bx, k); b = c.getbbox(); c = c.crop(b); Q.save(c, f"{f't{t}-' if t > 1 else ''}yard-{k}{w}", c.width/2, c.height-6, K)
 def more():
     K = {}; med = Q.med
     for t in (1, 2): things(f'more{t}', t, K)
