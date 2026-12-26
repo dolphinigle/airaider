@@ -67,6 +67,8 @@ Ask of every column: **would every row have a natural answer?** Tried and droppe
 - **A common thing may come back** (pt 2601: "its fine for an object to come up in more as long as no TWO of them are similar"). Ten chests are fine if they are ten different chests.
 - **Never demand that everything is unique.** v5's newest 130 places were checked only for being different, never for making sense ("The red frost lien"), and code joined prefix, thing and material into more than half of their curios ("Shieldrealm cobbler rash wheel").
 - **Then read across all groups:** each enemy faction looked fine alone, and 10% of the enemies stood in two (E-0654).
+- **In a big table, three readings after the writers** (E-0676, 9,000 rows: 36 writers, about 1,600 rows mended): a fresh reader a group for sense (`REVIEW.md`); then one reader for each KIND of row across all groups, such as every captive of the game side by side (`ALIKE.md`), for no writer sees that four others also had a healing unicorn; then a last reader for only the rows that the second reading changed, since nobody has read those.
+- **A thing must stand out where it stands:** a candle in a candle store cannot be found. The commonest fault of all.
 
 ## Every classic is there
 
@@ -75,6 +77,7 @@ Ask of every column: **would every row have a natural answer?** Tried and droppe
 1. **Before writing, list the classics** of that kind, from fantasy games, films and fairy tales, in a file beside the table; a fresh reader adds what is missing.
 2. **Give each one to the rows it suits,** one to three of them, so that every writer knows which are theirs. A common one (a treasure chest) may come often, each time as a different one.
 3. **After writing, go through the list again:** code finds a classic that no row has, a reader checks that the row really is that classic. Write in what is missing.
+4. **Then doubt the list itself:** a reader goes through the well-known games one by one and searches the table for what a player would miss. With all 882 classics placed, this still found no owlbear, hydra, cyclops, lich or centaur, and six rows that only claimed their classic.
 
 Done so for the 360 locations (E-0676 `classics.txt`) and for their rooms and curios (`classics-rooms.txt`, `classics-curios.txt`).
 

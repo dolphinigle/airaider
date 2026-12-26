@@ -108,7 +108,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "soaks up the dye with wool, for kings' robes are coloured with it", Work]
-  - [Alchemy, fills the dye into bottles drop by drop, Work]
+  - [Alchemy, pours the dye into bottles drop by drop, Work]
   holds: [material]
   rooms: [Grey beach, Ship in the cliff]
   after: The snails sit on a clean grey rock, and the purple dye is gone.

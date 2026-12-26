@@ -40,7 +40,7 @@ rooms:
   holds: [fight, curio]
   classic: inn bedroom floor
 - name: Snowy attic
-  concept: "A long attic with rows of narrow beds under a steep roof, and snow falling in through a great hole."
+  concept: "A long attic with rows of narrow beds under a steep roof, and a high heap of snow below a great hole in it."
   ground: Bare attic boards
   cover: half covered
   holds: [fight, curio]
@@ -98,7 +98,7 @@ curios:
   kind: person
   skills:
   - [Roguery, creeps up behind the armchair and ties the quilt tightly around her, Walk]
-  - [Intimidation, roars at her until she gives up and is tied into her armchair, Angry]
+  - [Cooking, "brings her hot spiced wine until she nods off, and ties the quilt around her", Work]
   holds: [captive]
   rooms: [Barricaded taproom, Inn stable]
   after: "She sits scowling in the armchair, rolled up in her quilt with rope, her tied hands sticking out at the top."

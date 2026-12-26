@@ -121,15 +121,15 @@ curios:
   holds: [goods]
   rooms: [Crooked black library, "Necromancer's bedroom"]
   after: "The cabinet is empty, with only the skull teapot left on top."
-- name: "Necromancer's staff"
-  concept: "A black staff with a huge green jewel, standing upright in a stone block in a ring of green flames."
-  kind: thing
+- name: Zombie coat stand
+  concept: "A zombie standing stiff as a coat stand, the necromancer's cloak over his arm and a golden chain with a big emerald around his neck."
+  kind: person
   skills:
-  - [Spirit, puts the evil flames out with a holy light, Attack]
-  - [Magic, puts the flames out with a counter spell, Attack]
+  - [Roguery, lifts the chain off so softly that he only stares on, Work]
+  - [Tailoring, "brushes the cloak like a good servant, and takes the chain along", Work]
   holds: [valuable item]
-  rooms: [Skull door steps, Raven loft]
-  after: "The stone block stands there empty, without a single flame."
+  rooms: [Skull door steps, "Necromancer's bedroom"]
+  after: "He stands there as stiffly as before with the cloak over his arm, and the golden chain is gone."
 - name: Flask of life elixir
   concept: "A big round glass flask on an iron stand over a small flame, full of warm, glowing red elixir."
   kind: thing
@@ -155,7 +155,7 @@ curios:
   - [Spirit, sends the souls in it to their rest, Attack]
   - [Ranged, shoots the burning wick off with one arrow, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Skull door steps, Room of dirty spades]
+  rooms: [Skull door steps, Room of dirty spades, Raven loft]
   after: "The lantern is dark and quiet, with a thin crack in its glass."
 - name: Zombie drill sergeant
   concept: "A stiff zombie sergeant in a rusty helmet, a whistle between his teeth, ready to call his troops together."

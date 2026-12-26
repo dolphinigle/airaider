@@ -106,7 +106,7 @@ curios:
   concept: A small stone table with a bowl full of shining blue powder, ground from gemstones for the wall paintings.
   kind: thing
   skills:
-  - [Artistry, knows the rare colour and fills every grain into a jar, Work]
+  - [Artistry, knows the rare colour and puts every grain into a jar, Work]
   - [Alchemy, sieves out the dust and seals it in a jar, Work]
   holds: [material]
   rooms: [Painted passage, Sun boat room]
@@ -115,8 +115,8 @@ curios:
   concept: Three tall clay jars in a wooden stand, heaped with red, yellow and brown spices.
   kind: thing
   skills:
-  - [Cooking, tastes them and fills the best into bags, Work]
-  - [Nature, smells which are still fresh and fills them into bags, Work]
+  - [Cooking, tastes them and puts the best into bags, Work]
+  - [Nature, smells which are still fresh and puts them into bags, Work]
   holds: [goods]
   rooms: [Mud-brick village, Sand hall]
   after: The three jars are empty.

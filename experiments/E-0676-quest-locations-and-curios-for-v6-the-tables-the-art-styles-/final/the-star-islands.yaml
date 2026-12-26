@@ -107,8 +107,8 @@ curios:
   concept: A heap of silver star dust, as high as a person's waist, glittering and twinkling.
   kind: thing
   skills:
-  - [Cooking, sieves it like flour and fills it into bags, Work]
-  - [Alchemy, washes out the grey dirt and fills the silver into jars, Work]
+  - [Cooking, sieves it like flour and puts it into bags, Work]
+  - [Alchemy, washes out the grey dirt and puts the silver into jars, Work]
   holds: [material]
   rooms: [Ring of ice, Field of stars]
   after: Only a low heap of dull grey dust is left.
@@ -117,7 +117,7 @@ curios:
   kind: thing
   skills:
   - [Nature, picks the ripe fruits and packs them in moss, Work]
-  - [Cooking, cooks the fruits into jam and fills it into jars, Work]
+  - [Cooking, cooks the fruits into jam and puts it into jars, Work]
   holds: [goods]
   rooms: [Waterfall to the stars, Hollow rock]
   after: Only a few green leaves are left on the little tree.

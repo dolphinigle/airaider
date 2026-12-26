@@ -116,7 +116,7 @@ curios:
   kind: thing
   skills:
   - [Lore, reads the labels and takes the finest kinds, Work]
-  - [Cooking, smells at every chest and fills the best tea into bags, Work]
+  - [Cooking, smells at every chest and puts the best tea into bags, Work]
   holds: [goods]
   rooms: [Tea market, Tea roasting room]
   after: All the chests are open, with only a few loose leaves left in them.

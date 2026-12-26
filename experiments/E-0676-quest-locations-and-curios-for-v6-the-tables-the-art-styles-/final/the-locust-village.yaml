@@ -114,8 +114,8 @@ curios:
   concept: An open barrel full of sour green pickles, the only food that the locusts did not want.
   kind: thing
   skills:
-  - [Cooking, tastes the pickles and fills the good ones into jars, Work]
-  - [Alchemy, "pours on fresh vinegar, so that they keep, and fills them into jars", Work]
+  - [Cooking, tastes the pickles and puts the good ones into jars, Work]
+  - [Alchemy, "pours on fresh vinegar, so that they keep, and puts them into jars", Work]
   holds: [goods]
   rooms: [Pickle cellar, Farmhouse without walls]
   after: The barrel holds only green water and one last pickle.

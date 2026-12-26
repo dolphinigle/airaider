@@ -128,29 +128,29 @@
  ],
  "curios": [
   {
-   "name": "Baited bear trap",
-   "concept": "A big iron bear trap standing wide open, with a fat purse of gold coins lying between its teeth.",
+   "name": "Golden wolf collars",
+   "concept": "A wooden post hung with six heavy collars of pure gold for the vampires' wolves, a chain and a small lock through all of them.",
    "kind": "thing",
    "skills": [
     [
-     "Survival",
-     "springs the trap with a long stick, as hunters do",
+     "Roguery",
+     "picks the small lock",
      "Work"
     ],
     [
-     "Ranged",
-     "shoots at the plate in the middle, and the trap snaps shut",
-     "Attack"
+     "Smithing",
+     "snips through the chain with big pincers",
+     "Work"
     ]
    ],
    "holds": [
     "gold"
    ],
    "rooms": [
-    "Black pine road",
-    "Black stream"
+    "Wolf kennels",
+    "Lodge yard"
    ],
-   "after": "The jaws of the trap are snapped shut, and the purse is gone."
+   "after": "The wooden post is bare, with only the loose chain hanging from it."
   },
   {
    "name": "Box in the roots",

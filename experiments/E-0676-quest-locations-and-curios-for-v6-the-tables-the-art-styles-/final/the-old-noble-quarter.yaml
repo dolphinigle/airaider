@@ -43,9 +43,9 @@ rooms:
   ground: Faded green carpet
   cover: indoors
   holds: [fight, curio]
-- name: Scratched portrait gallery
-  concept: A long red gallery of family portraits in golden frames, every face scratched out.
-  ground: Cracked checkered tiles
+- name: Faded pink parlour
+  concept: A once elegant pink parlour, its silk wallpaper hanging down in long strips over sagging sofas and a cold marble fireplace.
+  ground: A threadbare rose carpet
   cover: indoors
   holds: [fight, curio]
 - name: Broken attic
@@ -80,7 +80,7 @@ curios:
   - [Lore, "rings the little dinner bell, as in the old days, and he lets go of the tray", Work]
   - [Crafting, loosens his finger bones one by one, Work]
   holds: [loot box]
-  rooms: [Burnt dining room, Scratched portrait gallery]
+  rooms: [Burnt dining room, Faded pink parlour]
   after: The bony butler stands there with one empty hand held out.
 - name: Last of the family
   concept: A handsome elf man in a worn velvet coat full of holes, sitting on a suitcase with the family sword on his knees.
@@ -98,7 +98,7 @@ curios:
   - [Roguery, sneaks up from behind and rolls her up in the carpet, Walk]
   - [Athletics, grabs the edge of the carpet and rolls her up in it, Work]
   holds: [captive]
-  rooms: [Scratched portrait gallery, Broken attic]
+  rooms: [Faded pink parlour, Broken attic]
   after: She is rolled up tightly in the carpet with a rope around it, only her annoyed face and her feet looking out.
   classic: jewel thief; rolled in a carpet
 - name: Blood rose
@@ -121,7 +121,7 @@ curios:
   rooms: [Burnt dining room, Broken attic]
   after: The cupboard is empty except for a few cracked cups.
 - name: Locked writing desk
-  concept: An elegant writing desk with golden feet, old letters all over it and one locked drawer.
+  concept: A lady's small white writing desk with a cracked mirror on top, old love letters all over it and one locked drawer.
   kind: thing
   skills:
   - [Roguery, picks the lock with a hairpin, Work]
@@ -146,7 +146,7 @@ curios:
   - [Lore, "knows the family's old stories, and marks who fears what", Work]
   - [Artistry, "studies the painted faces, and marks who hides a bad eye or a stiff arm", Work]
   holds: [next fight easier]
-  rooms: [Ruined library, Scratched portrait gallery]
+  rooms: [Ruined library, Faded pink parlour]
   after: Every face with fangs has a thick circle of white chalk around it.
 - name: Wild rocking horse
   concept: A big painted rocking horse, rocking so wildly by itself that it knocks everybody down with its wooden hooves.

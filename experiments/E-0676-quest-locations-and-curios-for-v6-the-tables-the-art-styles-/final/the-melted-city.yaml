@@ -63,15 +63,15 @@ rooms:
   cover: half covered
   holds: [fight, boss]
 curios:
-- name: Locked safe
-  concept: An iron safe as high as a person's chest, melted at one corner, its thick door still locked.
+- name: Melted safe
+  concept: An iron safe, sagged and crooked like a melted candle, its door stuck fast and gold coins shining through a hole in its side.
   kind: thing
   skills:
-  - [Roguery, listens to the lock and turns the wheel until it clicks, Work]
-  - [Smithing, cuts through the hinges with a chisel, Work]
+  - [Roguery, fishes the coins out through the hole with a bent wire, Work]
+  - [Smithing, widens the hole with a chisel and shakes the coins out, Work]
   holds: [gold]
   rooms: [Broken bank, Street of flat houses]
-  after: The thick door hangs open, and the safe is empty.
+  after: The crooked safe still stands there, with nothing but darkness behind the hole.
   classic: locked safe
 - name: Fireplace without a house
   concept: A brick fireplace with its chimney, standing all alone, a small iron box looking out behind a loose brick.

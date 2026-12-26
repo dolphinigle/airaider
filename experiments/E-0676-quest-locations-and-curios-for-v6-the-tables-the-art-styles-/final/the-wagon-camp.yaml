@@ -114,8 +114,8 @@ curios:
   concept: An open barrel full of shining brass buttons, cut off the coats of everybody whom the goblins have robbed.
   kind: thing
   skills:
-  - [Tailoring, sorts them into sets and fills them into little bags, Work]
-  - [Smithing, picks out the ones of real brass and leaves the painted ones, Work]
+  - [Tailoring, sorts them into sets and puts them into little bags, Work]
+  - [Smithing, hammers the bent ones flat and puts them all into little bags, Work]
   holds: [goods]
   rooms: [Robbed caravan camp, Plain of wheel tracks]
   after: The barrel is empty except for one wooden button.

@@ -115,7 +115,7 @@ curios:
   concept: A round mound of earth as high as a person, with smoke holes, and fresh black charcoal showing in its open side.
   kind: thing
   skills:
-  - [Crafting, opens the mound and fills the charcoal into sacks, Work]
+  - [Crafting, opens the mound and puts the charcoal into sacks, Work]
   - [Mining, digs the charcoal out with a shovel, Work]
   holds: [goods]
   rooms: ["Forester's house", Burned forest]

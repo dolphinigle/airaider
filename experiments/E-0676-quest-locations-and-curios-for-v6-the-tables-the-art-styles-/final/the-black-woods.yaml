@@ -65,15 +65,15 @@ rooms:
   cover: indoors
   holds: [fight, boss]
 curios:
-- name: Baited bear trap
-  concept: A big iron bear trap standing wide open, with a fat purse of gold coins lying between its teeth.
+- name: Golden wolf collars
+  concept: A wooden post hung with six heavy collars of pure gold for the vampires' wolves, a chain and a small lock through all of them.
   kind: thing
   skills:
-  - [Survival, "springs the trap with a long stick, as hunters do", Work]
-  - [Ranged, "shoots at the plate in the middle, and the trap snaps shut", Attack]
+  - [Roguery, picks the small lock, Work]
+  - [Smithing, snips through the chain with big pincers, Work]
   holds: [gold]
-  rooms: [Black pine road, Black stream]
-  after: The jaws of the trap are snapped shut, and the purse is gone.
+  rooms: [Wolf kennels, Lodge yard]
+  after: The wooden post is bare, with only the loose chain hanging from it.
 - name: Box in the roots
   concept: A small iron box held tight between the thick roots of an old tree stump.
   kind: thing
@@ -106,7 +106,7 @@ curios:
   concept: The broken trunk of a black pine, twice as high as a person, with shining blood-red resin running down it.
   kind: thing
   skills:
-  - [Alchemy, softens the resin with spirits and fills it into jars, Work]
+  - [Alchemy, softens the resin with spirits and puts it into jars, Work]
   - [Nature, cuts the bark at the right places and catches the resin, Work]
   holds: [material]
   rooms: [Black pine road, Woodcutters' clearing]

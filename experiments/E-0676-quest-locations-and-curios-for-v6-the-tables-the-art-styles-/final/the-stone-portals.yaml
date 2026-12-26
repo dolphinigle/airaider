@@ -117,7 +117,7 @@ curios:
   kind: thing
   skills:
   - [Nature, "wraps the fruits in palm leaves, so that they keep on the way", Work]
-  - [Cooking, cooks the fruit in sugar and fills it into jars, Work]
+  - [Cooking, cooks the fruit in sugar and puts it into jars, Work]
   holds: [goods]
   rooms: [Jungle gate, Beach gate]
   after: The basket is empty except for one green pineapple top.

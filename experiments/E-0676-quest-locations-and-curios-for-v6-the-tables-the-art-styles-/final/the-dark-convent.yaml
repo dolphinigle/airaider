@@ -116,8 +116,8 @@ curios:
   concept: A round copper still on a small stove, its long bent pipe dripping green liqueur into a big glass jug.
   kind: thing
   skills:
-  - [Cooking, "tastes it, sweetens it with honey and fills it into bottles", Work]
-  - [Alchemy, finishes the last round and fills it into bottles, Work]
+  - [Cooking, "tastes it, sweetens it with honey and pours it into bottles", Work]
+  - [Alchemy, finishes the last round and pours it into bottles, Work]
   holds: [goods]
   rooms: [Convent brewhouse, "Nuns' dining hall"]
   after: The stove is cold, the pipe is dry, and the glass jug is empty.

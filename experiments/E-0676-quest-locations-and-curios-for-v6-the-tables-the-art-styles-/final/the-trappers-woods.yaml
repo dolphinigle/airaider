@@ -114,8 +114,8 @@ curios:
   concept: An open barrel full of sunflower seeds and yellow corn, bait for a hundred bird traps.
   kind: thing
   skills:
-  - [Nature, sorts out the seeds that will still grow and fills them into bags, Work]
-  - [Survival, "fills it into sacks of waxed cloth, so that it stays dry", Work]
+  - [Nature, sorts out the seeds that will still grow and puts them into bags, Work]
+  - [Survival, "puts it into sacks of waxed cloth, so that it stays dry", Work]
   holds: [goods]
   rooms: [Tree of caught things, Funnel of fences]
   after: The barrel is empty except for a few husks.

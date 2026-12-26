@@ -115,8 +115,8 @@ curios:
   concept: A wide stone basin on a thick foot, heaped with white sea salt.
   kind: thing
   skills:
-  - [Cooking, tastes it and fills the finest of it into sacks, Work]
-  - [Alchemy, cleans the salt and fills it into sacks, Work]
+  - [Cooking, tastes it and puts the finest of it into sacks, Work]
+  - [Alchemy, cleans the salt and puts it into sacks, Work]
   holds: [goods]
   rooms: [Black beach, Cliff steps]
   after: The basin is scraped empty.

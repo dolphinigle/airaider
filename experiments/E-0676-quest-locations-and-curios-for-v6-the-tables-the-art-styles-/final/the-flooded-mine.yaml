@@ -115,8 +115,8 @@ curios:
   concept: A shining black heap of coal as high as a person, with a broad shovel stuck in it.
   kind: thing
   skills:
-  - [Smithing, picks out the hard coal that every forge needs and fills it into sacks, Work]
-  - [Cooking, knows which coal burns without smoke and fills it into sacks, Work]
+  - [Smithing, picks out the hard coal that every forge needs and puts it into sacks, Work]
+  - [Cooking, knows which coal burns without smoke and puts it into sacks, Work]
   holds: [goods]
   rooms: [Mine yard, Great water wheel]
   after: Only a flat layer of black dust is left, with the shovel lying on it.

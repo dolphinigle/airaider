@@ -85,9 +85,9 @@
    ]
   },
   {
-   "name": "Scratched portrait gallery",
-   "concept": "A long red gallery of family portraits in golden frames, every face scratched out.",
-   "ground": "Cracked checkered tiles",
+   "name": "Faded pink parlour",
+   "concept": "A once elegant pink parlour, its silk wallpaper hanging down in long strips over sagging sofas and a cold marble fireplace.",
+   "ground": "A threadbare rose carpet",
    "cover": "indoors",
    "holds": [
     "fight",
@@ -172,7 +172,7 @@
    ],
    "rooms": [
     "Burnt dining room",
-    "Scratched portrait gallery"
+    "Faded pink parlour"
    ],
    "after": "The bony butler stands there with one empty hand held out."
   },
@@ -221,7 +221,7 @@
     "captive"
    ],
    "rooms": [
-    "Scratched portrait gallery",
+    "Faded pink parlour",
     "Broken attic"
    ],
    "after": "She is rolled up tightly in the carpet with a rope around it, only her annoyed face and her feet looking out.",
@@ -280,7 +280,7 @@
   },
   {
    "name": "Locked writing desk",
-   "concept": "An elegant writing desk with golden feet, old letters all over it and one locked drawer.",
+   "concept": "A lady's small white writing desk with a cracked mirror on top, old love letters all over it and one locked drawer.",
    "kind": "thing",
    "skills": [
     [
@@ -350,7 +350,7 @@
    ],
    "rooms": [
     "Ruined library",
-    "Scratched portrait gallery"
+    "Faded pink parlour"
    ],
    "after": "Every face with fangs has a thick circle of white chalk around it."
   },
