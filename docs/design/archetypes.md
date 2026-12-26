@@ -1,6 +1,6 @@
 # The archetypes: who every merc is and how they talk
 
-**The core document for every merc's voice (D-1103 point 2766). ACCEPTED 2026-12-26 (point 2777).** One entry for each of the 166 archetypes of the mercs and the 32 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
+**The core document for every merc's voice (D-1103 point 2766). ACCEPTED 2026-12-26 (point 2777).** One entry for each of the 165 archetypes of the mercs and the 32 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
 
 **What it is for.** One archetype has one voice, everywhere. Everything a merc says, written offline or by the AI in play, is written from its entry here: **Who**, **Talks** and the six lines go into the writer's prompt together. A pool or a prompt never describes an archetype in its own words again.
 
@@ -15,7 +15,7 @@
 
 **The rules for every line:** plain words a real person would say aloud, short, understood by someone who sees that one line alone; no names, no numbers from the game, no game words; safe for work. The full rules: [prompts.md](prompts.md) Parts 1 to 3.
 
-**Fourteen archetypes and three dispositions are new (points 2774, 2776, 2810, 2815) and not in v5:** bimbo, menhera, country soul, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.
+**Thirteen archetypes and three dispositions are new (points 2774, 2776, 2810) and not in v5:** bimbo, country soul, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.
 
 **Now for both genders** (point 2806): ice queen/king, nice guy/girl, cool guy/girl. v5 still has the first name of each, for one gender; v6 needs a voice set for the other.
 
@@ -29,9 +29,9 @@
 
 ## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **302 moments, 2,010 lines for each gender of an archetype, about 748,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **302 moments, 2,010 lines for each gender of an archetype, about 746,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
 
-**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. **Some archetypes are one gender only and have one set:** 10 for women (onee-san, yamato nadeshiko, bimbo, gyaru, tomboy, ojou-sama, himedere, queen bee, menhera, femme fatale); 6 for men (big brother, daddy, gentleman, himbo, aloof prince, bad boy). Every other archetype, and every thrall disposition, has both. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
+**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. **Some archetypes are one gender only and have one set:** 9 for women (onee-san, yamato nadeshiko, bimbo, gyaru, tomboy, ojou-sama, himedere, queen bee, femme fatale); 6 for men (big brother, daddy, gentleman, himbo, aloof prince, bad boy). Every other archetype, and every thrall disposition, has both. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
 
 **The keys**
 
@@ -2481,21 +2481,6 @@ One or two a week. By what the event does.
 - At the fort: "I'm not crying! It's the onions! There aren't any? Oh."
 
 **Apart from:** Not the deredere, whose joy is real.
-
-### menhera (woman only)
-
-**Who:** Adores you, needs you, and is sure you are about to leave. All ribbons, long sleeves and tired eyes, and knows how sweet she looks when she sulks. One kind word and she is in heaven; an hour without one and it is all over.
-
-**Talks:** Small, sweet and pouting: "do you hate me?", "you don't care", "say it again". Fishes for kind words, sulks until she gets them, and keeps count of who said good morning. Goes from adoring to wounded in one sentence, and it is always about you. Never speaks of harming herself or anyone else.
-
-- Meeting you: "You'll be nice to me, won't you? Promise. Say it twice."
-- Given a job: "You're sending me away? You hate me. Fine. I'll go."
-- Before a fight: "If I do well, you have to hold my hand after."
-- Hurt: "You didn't even ask if I'm okay. Ask me."
-- A win: "Did you watch me? You looked away once. I saw."
-- At the fort: "You said good morning to the cook first. I counted."
-
-**Apart from:** Not the yandere, who is calm, happy and a danger to others: this one only sulks and cries. Not the shundere, who expects to be forgotten and asks for nothing: this one asks all day. Not the mood swinger, whose moods are about everything: hers are all about you.
 
 ### crybaby
 
