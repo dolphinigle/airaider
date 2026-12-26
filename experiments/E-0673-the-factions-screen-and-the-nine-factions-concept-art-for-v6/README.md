@@ -85,6 +85,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 15 (point 2695):** in `join7.py`: the raid's weeks beside the week, 46 +6 on one line, grace as a small hourglass and one number.
 
+**Round 16 (point 2698):** the season's mural behind Week 14 (`prompts/seasons.txt`, `raw/pics/seasons.png`: autumn, winter, spring, summer from top to bottom; `join7.py` `week()`), the raid "2 WK".
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict

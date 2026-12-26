@@ -25,4 +25,5 @@ O = np.asarray(Image.open('raw/look/bar-paper.png').convert('RGB').resize((W, HT
 for i, g in enumerate(T):
     for j, (k, t) in enumerate(g): a = round(x); O[:, a:a + k.shape[1]] *= k; at.append((a, a + k.shape[1], t)); x += k.shape[1] + (w if j < len(g) - 1 else 0)
     if i < len(T) - 1: c = round(x + w); O[13:HT - 14, c:c + 2] = O[13:HT - 14, c:c + 2] * .45 + np.array([110, 80, 48]) * .55; x += 2 * w
-O[:, W - B:] = np.asarray(button(B, HT)); Image.fromarray(O.clip(0, 255).astype('u1')).save('raw/look/w-bar-p.png'); json.dump(at, open('raw/look/w-at.json', 'w')); print([(a, b) for a, b, _ in at])
+O[:, W - B:] = np.asarray(button(B, HT)); # join7.py draws the bar now, with this file's cutting
+print([(a, b) for a, b, _ in at])
