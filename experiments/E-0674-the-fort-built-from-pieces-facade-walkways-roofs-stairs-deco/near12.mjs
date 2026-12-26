@@ -1,0 +1,7 @@
+// node near12.mjs <page> <out>   round 16: outer walls, cellar walls, the railings
+import { createRequire } from 'module'; const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
+const p = await b.newPage({ viewport: { width: 1400, height: 1050 } }); p.on('pageerror', e => console.log(e.message)); await p.goto('file://' + process.argv[2], { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(1500); const S = 784, W = 1660, box = await p.locator('#wrap').boundingBox();
+const shot = async (n, i, v, r = 1) => { await p.evaluate(([i, v, r]) => { FORTDEMO.rail(r); FORTDEMO.outline(FORTDEMO.shapes()[i][1]); v ? FORTDEMO.set(...v) : FORTDEMO.view('fort') }, [i, v, r]); for (let k = 0; k < 50 && !(await p.evaluate(() => FORTDEMO.ready())); k++) await p.waitForTimeout(80); await p.waitForTimeout(450); await p.screenshot({ path: `${process.argv[3]}/o-${n}.png`, clip: box }) };
+await shot('left', 0, [.5, 350, -S * 1.1]); await shot('right', 0, [.5, 5 * W - 350, -S * 1.1]); await shot('tower', 1, [.42, 2 * W + 400, -S * 2.6]); await shot('cellar', 7, [.42, 500, S * 1.6]); await shot('mid', 7, [.38, 2.5 * W, S * 1.6]); await shot('whole', 7); for (let r = -1; r < 6; r++) await shot('rail' + (r + 1), 7, [.45, 1.5 * W, -S * .45], r);
+console.log('missing', await p.evaluate(() => [FORTDEMO.bad(), FORTDEMO.unknown()])); await b.close();

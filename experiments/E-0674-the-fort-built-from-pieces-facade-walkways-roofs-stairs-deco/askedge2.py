@@ -1,0 +1,7 @@
+import look as L; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
+P=lambda i:Image.open(f'{L.H}/raw/{i}.png').convert('RGB')
+Q=[('up',['plan/look-wall-u','pics/o-up'],'First, finished walls of a log fort. Second, six drawings of its far left outer wall. 1) Same wood, colour, light and drawing style as the first? 2) Is each ONE wall (logs running out from a single post on the right), or two things side by side? 3) From left to right, what is on each? 4) Is the right edge straight? 5) Handsome 1-10, worst fault. Brief.'),
+('down',['plan/look-wall-d','pics/o-down'],'First, finished walls of a cellar. Second, four drawings of the far left end of that cellar: rock held by one prop on its right. 1) Does the prop match the timber of the first in colour and style? 2) Only one prop each? 3) Are the boulders different in the four? 4) What is on each? 5) Does the rock meet the prop naturally? 6) Handsome 1-10, worst fault. Brief.'),
+('walls',['plan/look-wall-d','pics/w-down-a'],'First, finished walls of a cellar, all with the same stones. Second, six new strips of that wall. 1) Same timber, earth, stone colour, light and drawing style as the first? 2) Do the six show clearly different stones, or would a player notice a repeat? Which two are most alike? 3) Handsome 1-10, worst fault. Brief.')]
+if __name__=='__main__':
+    with T(3) as x: [print('==',n,a[:1500]) for n,a in x.map(lambda q:(q[0],L.ask([P(i) for i in q[1]],q[2])),Q)]

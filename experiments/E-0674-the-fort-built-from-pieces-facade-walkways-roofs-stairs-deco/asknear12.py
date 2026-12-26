@@ -1,0 +1,10 @@
+"""Haiku on near12.mjs's views: python3 asknear12.py"""
+import look as L; from PIL import Image, ImageDraw; from concurrent.futures import ThreadPoolExecutor as T
+I = lambda n: Image.open(f'{L.H}/raw/near8/o-{n}.png').convert('RGB'); W = 'A wooden fort in a side-view game, put together by code from drawn pieces. '; F = ' Real faults only (gap, hard cut, floating, doubled, a break in the storey line, colour clash), each with left %, top %, how bad 1-5. How well does it fit in, 1-10? Brief.'
+def rails():
+    o = Image.new('RGB', (1000, 7*230), 'white'); d = ImageDraw.Draw(o)
+    for k in range(7): im = I(f'rail{k}'); w, h = im.size; o.paste(im.crop((w//2-480, h//2-20, w//2+480, h//2+200)), (40, k*230)); d.text((8, k*230+90), str(k), fill='black')
+    o.save(f'{L.H}/raw/near8/rails.png'); return o
+Q = [('left', [I('left')], W+'Look only at the far left outer wall. 1) Is it ONE wall, or a wall with something added outside it? 2) Same wood as the wall between the rooms? 3) Does it meet roof, walkway end, rail and footing well?'+F), ('right', [I('right')], W+'Look only at the far right outer wall. 1) Is it ONE wall, or a wall with something added outside it? 2) Same wood as the wall between the rooms? 3) Does it meet roof, walkway end, rail and footing well?'+F), ('tower', [I('tower')], W+'Look only at the outer walls of the tower above the lower roofs.'+F), ('cellar', [I('cellar')], W+'Look only at the cellar\'s far left edge, where its last prop meets the rock.'+F), ('mid', [I('mid')], W+'Look only at the upright walls between the cellar\'s rooms: earth and stones between two props. Do any two show the same stones? Does any look stretched?'+F), ('whole', [I('whole')], W+'The whole fort. What are the three weakest things about its walls, outer edges and railings?'+F), ('rails', [rails()], 'The same fort front with seven railings, numbered 0 to 6 at the left. For each: does it join on evenly from bay to bay, does it hide the people or room behind it, how handsome 1-10? Then the best two. Brief.')]
+if __name__ == '__main__':
+    with T(7) as x: [print('=====', n, a[:1400]) for n, a in x.map(lambda q: (q[0], L.ask(q[1], q[2])), Q)]

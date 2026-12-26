@@ -95,7 +95,7 @@ def crown(q):   # one roof: its sheet keyed, its own part of it, its timber's co
     if not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
     im = load(s); z = g['z']
     if 'at' in g: a = np.asarray(im).copy(); a[:, :max(0, g['at'][0])] = 0; a[:, g['at'][1]:] = 0; im = Image.fromarray(a, 'RGBA')
-    f = lambda x, y: ((x+g['ox'])*z, (y+g['oy'])*z); b = (round(f(200, 0)[0]), round(f(0, 46)[1]), round(f(g['n']*W-200, 0)[0]), round(f(0, 92)[1])); have = med(im, b); a = np.asarray(im).astype(float); k = 1 if late else np.clip(want/have, .85, 1.18); a[..., :3] = np.clip(a[..., :3]*k, 0, 255); im = Image.fromarray(a.astype('uint8'), 'RGBA'); c = im.getbbox(); n = late+{'c': 'crown', 'l': 'slope', 'v': 'vale'}[j[0]] + f"-{g['n']}" + ('b' if i[-1] == 'b' else '')
+    f = lambda x, y: ((x+g['ox'])*z, (y+g['oy'])*z); b = (round(f(200, 0)[0]), round(f(0, 46)[1]), round(f(g['n']*W-200, 0)[0]), round(f(0, 92)[1])); have = med(im, b); a = np.asarray(im).astype(float); k = 1 if late or i[-1] == 'w' else np.clip(want/have, .85, 1.18); a[..., :3] = np.clip(a[..., :3]*k, 0, 255); im = Image.fromarray(a.astype('uint8'), 'RGBA'); c = im.getbbox(); n = late+{'c': 'crown', 'l': 'slope', 'v': 'vale'}[j[0]] + f"-{g['n']}" + (i[-1] if i[-1] in 'bw' else '')
     im.crop(c).save(f'{O}/{n}.webp', quality=94, method=4)
     p = a; q = np.asarray(Image.open(f'{H}/raw/plan/{s}.png').convert('RGB')).astype(int); lab, _ = N.label(np.abs(q-[240, 200, 90]).sum(-1) < 40); W_ = []   # the windows stand where the plan has its glass
     for o in N.find_objects(lab):
@@ -140,7 +140,25 @@ def edges():   # round 14: the fort's outer walls and footings (edges.py), drawn
     r = Image.open(f'{O}/rim-1.webp').convert('RGBA').crop((0, 0, 760, 400)); save(melt(r, b=150), 'rim-lip', 640, 125, K, 88)
     for n, src, w in (('edge-deck', 'deck-a', 185), ('edge-curb', 'curb-a', 208)): c = ends(n, src, w, K); save(c, n, w, 37, K)
     c = Image.open(f'{O}/rail-a.webp').convert('RGBA').crop((300, 0, 485, 94)); save(c, 'edge-rail', 185, 88, K); return K
-PARTS = {'edges': edges, 'stairs3': stairs3, 'walls': walls, 'crowns': crowns, 'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
+def edges2():   # round 16: each outer wall one piece of its own; eighteen cellar walls, no two with the same stones (edges2.py)
+    import edges2 as E; K = {}; [os.remove(f'{O}/{f}') for f in os.listdir(O) if f.startswith(('edge-u', 'edge-d', 'wall-d')) and f != 'edge-deck.webp']
+    im = load('o-up'); post = lambda q, x: med(q, (x, 100, x+30, 840)); w0 = Image.open(f'{O}/wall-u0.webp').convert('RGBA'); kf = np.clip(post(w0, 194)/post(im, E.UX+E.UW-46), .8, 1.35); print('post', post(im, E.UX+E.UW-46), 'wanted', post(w0, 194)); q = np.asarray(im).astype(float).copy(); q[..., :3] = np.clip(255*(1-(1-q[..., :3]/255)**kf), 0, 255); im = Image.fromarray(q.astype('uint8'), 'RGBA'); print('now', post(im, E.UX+E.UW-46))
+    for n in range(6): x = E.UX+n*E.US; x0 = max(0, x-13); c = im.crop((x0, 0, x+E.UW+12, 941)); b = c.getbbox(); c = c.crop((0, 0, b[2]-1, 941)); save(c, f'edge-u{n}', c.width-120, 852, K)
+    im = solid(load('o-down')); wd = np.array(E.PROP, float)
+    for n in range(4):
+        x = E.DX+n*E.DS; c = im.crop((max(0, x-2), 0, min(1672, x+E.DW+2), 941)); b = c.getbbox(); c = c.crop((b[0], 0, b[2]-1, 941)); a = np.asarray(c).astype(float).copy(); m = np.asarray(melt(Image.new('RGBA', c.size, (0, 0, 0, 255)), l=c.width-190, t=130, b=130)).astype(float)[..., 3]/255; w = np.clip((np.arange(c.width)-(c.width-100))/40, 0, 1)[None]; pr = med(c, (c.width-52, 100, c.width-12, 840)); rk = med(c, (40, 100, c.width-120, 840)); rw = med(E.rock((900, 3700, 7300, 11000)[n], E.DW).convert('RGBA')); print('prop', pr, 'wanted', wd, 'rock', rk, 'wanted', rw); a[..., 3] *= m*(1-w)+w; ex = np.clip(wd/pr, .7, 1.7)*w[..., None]+np.clip(rw/rk, .7, 1.7)*(1-w[..., None]); a[..., :3] = 255*(1-(1-a[..., :3]/255)**ex); save(Image.fromarray(a.astype('uint8'), 'RGBA'), f'edge-d{n}', c.width-120, 852, K)
+    import walls2 as V; want_d = med(V.strip('v-down2', 0).convert('RGBA'), (66, 100, 174, 840)); k = 0
+    for q in 'abc':
+        if not os.path.exists(f'{H}/raw/pics/w-down-{q}.png'): continue
+        im = Image.open(f'{H}/raw/pics/w-down-{q}.png').convert('RGB'); z = np.asarray(im).astype(int); a = ~((z[..., 0] > 170) & (z[..., 2] > 170) & (z[..., 1] < 110)); e = np.flatnonzero(np.diff(np.r_[0, a[300:900].mean(0) > .5, 0].astype(int))); R_ = [(p, v) for p, v in zip(e[::2], e[1::2]) if v-p > 150]; assert len(R_) == 6, R_
+        for p, v in R_: c = im.crop((p+4, 0, v-4, im.height)).resize((240, 941), Image.LANCZOS).convert('RGBA'); print(q, k, 'width', v-p, 'colour', med(c).round()); c = like(c, med(c, (66, 100, 174, 840)), want_d); save(c, f'wall-d{k}', 120, 852, K); k += 1
+    return K
+def rails():   # round 16: six low railings to choose from (rails.py): a bay from the middle of one post to the middle of another, so it always joins itself
+    im = load('q-rail'); K = {}
+    for k in range(6):
+        y0 = 14+k*153; a = np.asarray(im).copy(); a[:max(0, y0-10)] = 0; a[y0+132:] = 0; q = Image.fromarray(a, 'RGBA'); b = q.getbbox(); c = q.crop((196, b[1], 1476, b[3])).resize((1280, 124), Image.LANCZOS); save(c, f'rail-q{k}', 0, 116, K); save(c.crop((1095, 0, 1280, 124)), f'edge-rail-q{k}', 185, 116, K)
+    return K
+PARTS = {'rails': rails, 'edges2': edges2, 'edges': edges, 'stairs3': stairs3, 'walls': walls, 'crowns': crowns, 'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
 def run(n): return PARTS[n]()   # roofs by id: python3 pieces3.py crowns:c-2b,l-3b
 if __name__ == '__main__':
     f = H + '/raw/kit/kit3.json'; K = json.load(open(f)) if os.path.exists(f) else {}; a = sys.argv[1:] or list(PARTS)
