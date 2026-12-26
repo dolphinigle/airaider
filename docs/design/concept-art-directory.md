@@ -220,7 +220,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | Market | A menu of its own: what is short this week, all goods, the basket | `screens/market-1-short.jpg`, `screens/market-2-basket.jpg`, `screens/market-3-all-goods.jpg`, `screens/market-4-tier-iii.jpg` | Accepted (pt 2762) | Market.tsx:204 |
+| Done | Market | A menu of its own: what is short this week, all goods, the basket | `screens/market-1-short.jpg`, `screens/market-2-basket.jpg`, `screens/market-3-all-goods.jpg`, `screens/market-4-tier-iii.jpg`, `screens/market-8-tiers-off.jpg` | Accepted (pts 2762, 2856, 2863) | Market.tsx:204 |
 | Done | Market, winter and closing | Closed, closing soon (stock up), winter prices | `screens/market-5-closing.jpg`, `screens/market-6-closed.jpg`, `screens/market-7-winter-stall.jpg` |  | Market.tsx:204 |
 | **To do** | Market not built | Its shop sign |  |  | Market.tsx:188 |
 
