@@ -64,19 +64,20 @@ T | A captive runs | The pens on the week of an escape; the captive marked "on t
 D | Prestige buildings | The sum, the unique bonus | screens/building-10-museum.jpg, screens/building-15-gate.jpg | |
 T | Prestige in use | What holds Prestige, and undoing it | | Undo is new in v6 (FT-130) | Building.tsx:311
 D | Control buildings | Control against Defiance | screens/building-11-torture-chamber.jpg | | Building.tsx:505
-D | Handlers' Hall (Broker's Hall) | Captives in training, requests | screens/building-6-brokers-hall.jpg | Requests move to the Contracts Office (FT-125) | Broker.tsx:52
+D | Handlers' Hall (Broker's Hall) | Captives in training, for sale or kept | screens/building-6-obedience-classroom.jpg | Requests move to the Contracts Office (FT-125) | Broker.tsx:52
 D | Training Pit | Lessons, Thrall or Merc | screens/building-12-training-pit.jpg | | Training.tsx:353
-P | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | screens/building-12-training-pit.jpg | Only the Pit is drawn | Training.tsx:369
+D | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | screens/building-16-training-hall.jpg | | Training.tsx:369
 T | A lesson's window | Pick the skill, the trainer and the goal, opened from a unit's page | | | Training.tsx:205, 341
 D | War Room | The mix of quests, Hunt for, Do not drop | screens/building-14-war-room.jpg | | Building.tsx:196, 216
 D | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | screens/building-13-embassy.jpg, screens/building-13-embassy-faction.jpg, screens/building-13-embassy-upgrades.jpg | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123
 D | Warehouse | What spoils, the relic combinator | screens/building-5-warehouse.jpg | | Building.tsx:428
-D | Warehouse: lootboxes | The boxes waiting | lootbox/warehouse-list.jpg | |
+T | Woodcuts behind the buildings' sheets | Each building's own engraved drawing; three of 53 drawn | | FT-141 | 
+D | Warehouse: lootboxes | The boxes waiting | screens/building-5-warehouse-lootboxes.jpg, lootbox/warehouse-list.jpg | |
 T | Arsenal | The battle items unlocked, who can carry each, what it takes and does | | | Building.tsx:450
 T | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender | | One picture for both (pt 2567) | Building.tsx:240, 266
 P | Contracts Office | Its notices and their state | screens/quest-1-selection.jpg | The notes stand on the quest board; the office's own room is not drawn | Contracts.tsx:169
 P | Reliquary | The relics | relics/relic-page-1-relic-picked.jpg | The relic page is done; the building's own room and upgrades are not | Building.tsx:301
-T | Infirmary's patients | Who lies in a bed, who treats them, the fee | | Its goods follow the Tavern | JobSlots.tsx:165
+D | Infirmary's patients | Who lies in a bed, who treats them, the fee | screens/building-17-infirmary.jpg, screens/building-17-infirmary-bed.jpg | Its goods follow the Tavern | JobSlots.tsx:165
 T | Market | The building's own room and its stall | | See Market below | Market.tsx:204
 
 ## Before a quest

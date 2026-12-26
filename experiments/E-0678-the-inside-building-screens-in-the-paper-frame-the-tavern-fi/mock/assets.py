@@ -29,6 +29,7 @@ if want('tavern'):
     R = [T + f'concepts/t/{n}.webp' for n in ('taproom', 'cozy-taproom', 'minstrels-taproom', 'tavern')] + [T + f'six/tavern-T{t}-empty.jpg' for t in (5, 6)] # I to IV the accepted ones (point 2603); V and VI are not drawn again yet
     for t, r in enumerate(R, 1): put(f'room{t}', Image.open(r).convert('RGB').resize((1920, 1080), Image.LANCZOS), 90)
     for g_, n in {'water': 'Water', 'milk': 'Milk', 'juice': 'Juice', 'grog': 'Grog', 'beer': 'Beer', 'wine': 'Wine', 'mead': 'Mead', 'liqueur': 'Liqueur', 'mulled-wine': 'Mulled wine', 'iced-drinks': 'Frost essence'}.items(): icon('g-' + g_, 'Goods / ' + n, 210)
+    for g_ in 'clay hides planks furniture rugs velvet luxury-furniture hardwood'.split(): icon('g-' + g_, 'Goods / ' + g_.replace('-', ' ').capitalize(), 96) # what the upgrades take
     icon('skill', 'Skills and attributes / Negotiation'); face('corvin'); band('tavern'); grand('tavern', R)
     woodcut(put, X('0669') + 'raw/pics/dr-w-mood.png', ((122, 74, 30), (150, 98, 26), (104, 58, 30)))
     P = [p for p in M['people'] if p['k'] == 'merc'][:26]; A = X('0667') + 'mock/play/art.js'; a = json.loads(re.search(r'\{.*\}', open(A).read(), re.S)[0])
@@ -103,7 +104,7 @@ hall('torture', {1: C_ + 'torture-room.webp', **{t: f'six/torture-T{t}-empty.jpg
 hall('pit', {1: C_ + 'thrall-exercise-yard.webp'}, 'trainingpit', 'skill', brown, 'rope armaments fine-armaments')
 hall('training', {1: C_ + 'training-hall.webp'}, 'training', 'skill', green, 'practice-weapons books armour')
 hall('warroom', {1: C_ + 'map-room.webp'}, 'warroom', 'quest', green, crew='hesk ilyra grisa lyssi')
-hall('gate', {1: C_ + 'gate.webp'}, 'gate', 'prestige', green)
+hall('gate', {1: C_ + 'gate.webp'}, 'gate', 'prestige', green, 'bricks iron steel glassware machinery hardwood')
 # the other need buildings (inside.html): their goods' keys out of buildings.js; the people of the good's card: the company, or the thralls
 BJ = open('mock/play/buildings.js').read(); CO = 'grisa garrow ilen hesk brannoc sefa corvin kell rurik oda ama wren pavo dagny zorai kesh liss yuna tilda ulf marek nahir ilyra gurda vashti lyssi'.split(); TH_ = 'livia holt dorn torvi sylas rakh jaro imara ursa'.split()
 U |= {k: dict(pic=p, n=k.title()) for k, p in dict(youtab='southerner-woman/alchemy', dagan='wolfkin-man/survival', anselm='westerner-man/doctor', sora='easterner-woman/artistry').items()}

@@ -2,10 +2,10 @@
 id: E-0678
 title: "The inside-building screens in the paper frame: the Tavern first (concept art for v6)"
 date: 2026-12-26
-status: running
+status: done
 type: lab
 question: "How does each kind of building without tiles look in the accepted paper frame, starting with the Tavern?"
-verdict:
+verdict: "One great sheet serves every building: need buildings are the Tavern's screen, the others get their own sheet, one toggle everywhere, no names on worker cards; all accepted, with a carved strip for all 53 buildings."
 decisions: [D-1103]
 commit:
 ---
@@ -56,6 +56,10 @@ Checks: `look2.cjs` (hall.html) and `look.cjs` clean but for the known 5 x 9 px 
 
 **No names on the worker cards (point 2749)**, here and in the Farm, Smithy (E-0675) and Embassy (E-0673); the accepted pictures saved again, compared by code: only the cards differ. Hashes: farm none, `ups-c-3`, `ups-c-4` (tier-v), `smithy`, `smithy-ups-c-3`; embassy none, `kingdom`, `ups-c-4`.
 
+**Accepted (point 2750):** "looks fine now. pls add todo to draw the woodchips too". All pictures saved, `screens/building-5` to `-17`.
+
+**Upgrades with their materials, a demo on the Tavern (waiting for the designer's word).** "yes upgrade should show materials no??? it didnt?"; "can you demo one first". `BLD.tavern.cost` in `buildings.js`: v5's own (nodeCost and materialUnits, rounded up). An upgrade not yet bought stands taller: its icon, the gold, then each material with how many, red when the stock is short; the next tier's materials stand under its button. Bought ones stay small. A press takes the goods too. If accepted: the same for every building's menu, the farm, smithy and Embassy too, and the price on a plate for sale.
+
 ## Next
 
-The designer's word on all of them. Then: save the accepted ones over `screens/building-5..15`, their rows in concept-art.md, notes for v6 under FT-138.
+Nothing here. Drawing left: the buildings' woodcuts (FT-141), the tier islands (FT-136), rooms above tier I.
