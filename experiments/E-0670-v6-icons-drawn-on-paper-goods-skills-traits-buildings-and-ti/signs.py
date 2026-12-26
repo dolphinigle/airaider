@@ -1,5 +1,6 @@
 """Puts each building's plain icon on its family's empty sign: python3 signs.py -> raw/cut/on-NAME.webp and -r (paper rim for dark panels), raw/cut/sign-FAMILY.webp"""
 import os, numpy as np
+from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageFilter
 from scipy import ndimage as nd
 import prompts as p, rest
@@ -17,17 +18,25 @@ def fits(m, b, c, z):
     h, w = max(1, round(m.shape[0] * z)), max(1, round(m.shape[1] * z)); y, x = round(c[0] - h / 2), round(c[1] - w / 2)
     if y < 0 or x < 0 or y + h > Z or x + w > Z: return False
     q = np.asarray(Image.fromarray(m).resize((w, h), Image.NEAREST)); return not (q & ~b[y:y + h, x:x + w]).any()
-def main():
-    for k in ['sg-0', 'sg-1'] + [f'b-{i:02}' for i in range(14)] + [f'n-{i}' for i in range(5)] + ['n-t']: m = cut(k); m and print(m)
-    S = {f: Image.open(f'raw/cut/sg-{i // 4}-{i % 4}.webp').convert('RGBA') for i, (f, _) in enumerate(p.SIGN)}; small = []
-    for f, s in S.items(): s.save(f'raw/cut/sign-{f}.webp', quality=92); rim(s, 15, 1.5).save(f'raw/cut/sign-{f}-r.webp', quality=92)
-    for fam, N in rest.FAMS.items():
-        f = fam[2:5]; s = S[f].resize((Z, Z), Image.LANCZOS); b, c = face(s); print(f, 'face', round(float(b.sum() / (np.asarray(s)[..., 3] > 60).sum()), 2), 'middle', [round(v / Z, 2) for v in c]); Image.fromarray((b * 255).astype('uint8')).resize((200, 200)).save(f'raw/contact/face-{f}.png'); b = nd.binary_erosion(b, iterations=int(Z * .028))
+def lay(S, names, out, over, line):
+    """Every building of names on its family's sign -> raw/cut/OUT-NAME(.r).webp; over: how far a tip may run over the border (share of the sign), line: width of the line of paper round the icon, by family"""
+    size = {}
+    for fam, N in names.items():
+        f = fam[2:5]; s = S[f].resize((Z, Z), Image.LANCZOS); b, c = face(s); k = int(Z * (over if f != 'wrk' else -.028)); b = nd.binary_dilation(b, iterations=k) if k > 0 else nd.binary_erosion(b, iterations=-k)
         for n in N:
-            i = p.BLD.index(n); o = Image.open(f'raw/cut/b-{i % 14:02}-{i // 14}.webp').convert('RGBA'); o = o.crop(o.getbbox()); m = np.asarray(o)[..., 3] > 60; lo, hi = .1, 2.5
+            o = Image.open(f'raw/cut/{rest.PLAIN[n]}.webp').convert('RGBA'); o = o.crop(o.getbbox()); m = np.asarray(o)[..., 3] > 60; lo, hi = .1, 2.5
             for _ in range(12): z = (lo + hi) / 2; lo, hi = (z, hi) if fits(m, b, c, z) else (lo, z)
-            o = o.resize((round(o.width * lo), round(o.height * lo)), Image.LANCZOS); q = Image.new('RGBA', (Z, Z)); q.paste(o, (round(c[1] - o.width / 2), round(c[0] - o.height / 2)))
-            if f != 'wrk': q = rim(q, 27 if f == 'cap' else 13, 1.2)  # a thin line of paper, so any colour stands out on a coloured board; thicker on the iron plate, for iron things
-            r = s.copy(); r.alpha_composite(q); r = r.resize((384, 384), Image.LANCZOS); r.save(f'raw/cut/on-{key(n)}.webp', quality=92); rim(r, 15, 1.5).save(f'raw/cut/on-{key(n)}-r.webp', quality=92); small.append((round(float((np.asarray(q)[..., 3] > 60).sum() / (np.asarray(s)[..., 3] > 60).sum()), 2), n))
-    print('smallest on their boards', sorted(small)[:8])
+            o = o.resize((round(o.width * lo), round(o.height * lo)), Image.LANCZOS); q = Image.new('RGBA', (Z, Z)); q.paste(o, (round(c[1] - o.width / 2), round(c[0] - o.height / 2))); size[n] = lo
+            if f != 'wrk': q = rim(q, line.get(f, line['']), 1.2)
+            r = s.copy(); r.alpha_composite(q); r = r.resize((384, 384), Image.LANCZOS); r.save(f'raw/cut/{out}-{key(n)}.webp', quality=92); rim(r, 15, 1.5).save(f'raw/cut/{out}-{key(n)}-r.webp', quality=92)
+    return size
+def load(k, i): return Image.open(f'raw/cut/{k}-{i}.webp').convert('RGBA')
+def main():
+    for k in ['sg-0', 'sg-1', 'sg-2', 'sg-3'] + [f'b-{i:02}' for i in range(14)] + [f'n-{i}' for i in range(5)] + ['n-t', 'r-pal']: m = cut(k); m and print(m)
+    A = {f: load(f'sg-{i // 4}', i % 4) for i, (f, _) in enumerate(p.SIGN)}  # round 14: coloured faces, kept for the comparison (was-NAME)
+    B = {'wrk': A['wrk'], **{f: load(f'sg-{2 + i // 4}', i % 4) for i, (f, _) in enumerate(p.SIGN2)}}  # round 16: pale faces, coloured borders (on-NAME, in use)
+    for f, s in B.items(): s.save(f'raw/cut/sign-{f}.webp', quality=92); rim(s, 15, 1.5).save(f'raw/cut/sign-{f}-r.webp', quality=92)
+    with ProcessPoolExecutor(3) as ex:
+        J = [ex.submit(lay, S, {f: N}, o, v, l) for f, N in rest.FAMS.items() for S, o, v, l in ((A, 'was', -.028, {'': 13, 'cap': 27}), (B, 'on', .035, {'': 9}))]; R = [j.result() for j in J]
+    for k, f in enumerate(rest.FAMS): a, b = R[2 * k], R[2 * k + 1]; print(f, 'icon size against the coloured sign', round(sum(b.values()) / sum(a.values()), 2), 'smallest', min((round(b[n] / a[n], 2), n) for n in a))
 if __name__ == '__main__': main()

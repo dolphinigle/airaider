@@ -20,9 +20,9 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 **What the designer's answers on the 28 teach:** plain, known signs win (lion, hen, volcano, thorns, snake, coin bag, torch, hourglass, two mugs); refused were signs one has to work out (stones, feather, bowl, cloak, heron) and ones that say something else (a snail = slow, finger to lips = library). v5's own idea is often the best: look at E-0384 `gen.mjs` first. Offer three choices for a refused one.
 
-Wording: `prompts.py` (`icons4()` icons, `famsign()` buildings, `FAC` factions, `C` tiles); run `python3 api.py jobs-X.txt`; the old page of the first rounds: `page.py`, `page.html`.
+Wording: `prompts.py` (`icons4()` icons, `famsign()` buildings, `FAC` factions, `C` tiles); draw on the Codex subscription (point 2621): `bash draw-codex.sh ID` for each line of `jobs-X.txt`, two or three at a time (`python3 api.py jobs-X.txt` is the paid API, only on the designer's word); the old page of the first rounds: `page.py`, `page.html`.
 
-**In hand:** the way-b sheet `ic-b` (sixteen icons on one sheet, sizes uneven: redraw in fours), 18 work tiles (`c4-*`), and three woodcut sheets first shown with the list: `w-bld`, `w-bld-s` (buildings at 2048 and 1024 px), `w-mix`. The page: https://claude.ai/artifact/JafyBmXdRtF4XQ5yH9rz8p. The font: FT-129. Cost so far $15.43.
+**In hand:** the way-b sheet `ic-b` (sixteen icons on one sheet, sizes uneven: redraw in fours), 18 work tiles (`c4-*`), and three woodcut sheets first shown with the list: `w-bld`, `w-bld-s` (buildings at 2048 and 1024 px), `w-mix`. The page: https://claude.ai/artifact/JafyBmXdRtF4XQ5yH9rz8p. The font: FT-129. Cost so far $15.54.
 
 ## Question
 
@@ -101,3 +101,8 @@ Haiku on the 671 new ones (contact sheets, `raw/contact/`): eight at fault: thre
 Haiku: mana reads as magic fire, glassware as water glasses, the liqueur as liquor, the elf as a grown elf, nobody under age, all eight signs blank; the new Strength arm only fairly muscular and badly cut off.
 
 **Round 15 ($0.05, `r-str`):** four huge arms, the first in use. `signs.py` first took the rod, the fringe and the bark for the board (icons ran over them); it now finds the painted face by its colour.
+
+**Round 16 ($0.11, `sg-2`, `sg-3`; point 2620):** the coloured faces made the icons hard to see, so every sign has a pale face like the Workshops' and the family's colour in a thick border (Captives: black iron frame). A third spare, teal and six-sided. The borders shrink the face, so tips may now run a little over the border: the icons are as big as before (Prestige) to a quarter bigger (Morale). `signs.py` writes both: `on-NAME` pale, in use; `was-NAME` coloured, for the page's tab "Signs, before and new". The designer's pick is open.
+Haiku on the pairs: easier to see on the pale board when large, about equal at 40 px except Gatherers (better); families still told apart at 40 px; signs blank, no fault. Laundry (cream shirts on cream) and Captive Classroom (faint chalk) weak.
+
+**Round 17 (Codex, no cost, `r-pal`, 78 s):** those two redrawn: a red and a blue shirt, a slate with thick chalk strokes; a second idea of each in cells 2 and 3. The Codex tool gives 1254 x 1254 with real transparency; `all.py`'s cutter takes it as it is.

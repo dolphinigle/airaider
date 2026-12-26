@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Icons on paper</title>
-<meta name="claude:search" content="Every icon of a fantasy company-management game, drawn as small colour woodcuts and shown by group: building signs by family, goods, skills, peoples, traits, battle items, company numbers, buttons, quest marks, events and work tiles. Buttons switch the size (128 to 28 pixels) and the ground (paper or dark panel); a press on an icon enlarges it and shows the words it was drawn from. A second tab holds the few icons with several ideas to pick from.">
+<meta name="claude:search" content="Every icon of a fantasy company-management game, drawn as small colour woodcuts and shown by group: building signs by family, goods, skills, peoples, traits, battle items, company numbers, buttons, quest marks, events and work tiles. Buttons switch the size (128 to 28 pixels) and the ground (paper or dark panel); a press on an icon enlarges it and shows the words it was drawn from. A second tab holds the few icons with several ideas to pick from, a third sets each building's sign with a coloured face beside the same sign with a pale face and a coloured border.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&display=swap">
 <style>
@@ -22,27 +22,29 @@ section[hidden]{display:none}
 .dark .s{background:var(--night);color:#f3e9d3}.dark .g button,.dark h2 small{color:#cdbf9f}
 dialog{border:0;padding:22px 26px 24px;background:var(--sheet);color:var(--ink);border-radius:4px;box-shadow:0 8px 60px #000a;cursor:zoom-out;max-width:min(92vw,470px)}dialog::backdrop{background:#1c1408c0}
 dialog i{display:block;width:min(76vw,400px);aspect-ratio:1;background-repeat:no-repeat;margin:auto}dialog h3{font-size:24px;line-height:1.2;margin:10px 0 2px}dialog p{margin:0 0 4px;color:var(--mut)}
+.pr{display:grid;grid-template-columns:repeat(auto-fill,minmax(calc(2*var(--z) + 14px),1fr));gap:18px 26px}.pr div{text-align:center;font-size:15px;line-height:1.2;color:var(--mut)}.pr button{all:unset;cursor:zoom-in}.pr i{display:inline-block;width:var(--z);height:var(--z);background-repeat:no-repeat;margin:0 2px}.pr b{display:grid;grid-template-columns:1fr 1fr;width:calc(2*var(--z) + 8px);margin:0 auto 2px;font-weight:500;font-size:14px}.dark .pr div{color:#cdbf9f}
 @media(max-width:600px){.bar{position:static}}
 </style></head><body><main>
 <h1>Icons on paper</h1><nav></nav>
 <div class="bar"><select id="to" aria-label="Go to a group"></select><div class="sw" id="sz"></div><div class="sw" id="gr"></div></div>
-<section id="all"></section><section id="pick" hidden></section>
+<section id="all"></section><section id="pick" hidden></section><section id="signs" hidden></section>
 <dialog id="d"><i></i><h3></h3><p></p><p></p></dialog>
 </main><script>{
 /*DATA*/
 const $=q=>document.querySelector(q),two=i=>String(i).padStart(2,'0');let z=112,dark=0;
 // one picture holds a group, ten to a row
 const at=(f,n,i,big)=>{const c=Math.min(10,n),r=Math.ceil(n/c);return `background-image:url(g/${f}${dark&&!big?'r':''}.webp);background-size:${c*100}% ${r*100}%;background-position:${c>1?i%c/(c-1)*100:0}% ${r>1?Math.floor(i/c)/(r-1)*100:0}%`};
-const PN=PK.reduce((a,p)=>a+p[1].length,0);let k=0;const PI=PK.map(([t,w])=>[t,w.map(x=>[x,k++])]);
+const CN=2*CM.reduce((a,c)=>a+c[1].length,0),PN=PK.reduce((a,p)=>a+p[1].length,0);let k=0;const PI=PK.map(([t,w])=>[t,w.map(x=>[x,k++])]);
 const draw=()=>{document.body.classList.toggle('dark',!!dark);document.documentElement.style.setProperty('--z',z+'px');
 $('#all').innerHTML=G.map(([t,L,o],g)=>`<div class="s" id="g${g}"><h2>${t} <small>${L.length}${o?', the group we could do without':''}</small></h2><div class="g">${L.map(([n],i)=>`<button data-g="${g}" data-i="${i}"><i style="${at(two(g),L.length,i)}"></i>${n}</button>`).join('')}</div></div>`).join('');
 $('#pick').innerHTML=PI.map(([t,L],p)=>`<div class="s"><h2>${t}</h2><div class="g" style="--z:${Math.max(z,112)}px;max-width:720px">${L.map(([w,i],c)=>`<button data-p="${p}" data-i="${c}"><i style="${at('pick',PN,i)};width:${z}px;height:${z}px"></i>${'ABCD'[c]}${c?'':', in use for now'}</button>`).join('')}</div></div>`).join('');
+let ci=0;$('#signs').innerHTML=CM.map(([t,N])=>`<div class="s"><h2>${t} <small>${N.length}</small></h2><div class="pr">${N.map(n=>`<div>${z>60?'<b><span>Before</span><span>New</span></b>':''}${['before','new'].map(o=>`<button data-c="${ci}" data-n="${n}, ${o}" aria-label="${n}, ${o}"><i style="${at('cmp',CN,ci++)}"></i></button>`).join('')}<br>${n}</div>`).join('')}</div></div>`).join('');
 $('#sz').innerHTML=[112,64,40,28].map(s=>`<button data-s="${s}" aria-pressed="${s==z}">${s} px</button>`).join('');$('#gr').innerHTML=['Paper','Dark panel'].map((t,i)=>`<button data-d="${i}" aria-pressed="${i==dark}">${t}</button>`).join('')};
 $('#to').innerHTML='<option value="">Go to a group</option>'+G.map(([t,L],i)=>`<option value="${i}">${t} (${L.length})</option>`).join('');
 $('#to').onchange=e=>{const g=$('#g'+e.target.value);if(g){location.hash='all';go();setTimeout(()=>g.isConnected&&g.scrollIntoView(),30);e.target.value=''}};
-$('nav').innerHTML=[['all','All icons, '+G.filter(g=>!/without a sign|empty signs/.test(g[0])).reduce((a,g)=>a+g[1].length,0)],['pick','To pick, '+PK.length]].map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
-const go=()=>{const h=location.hash=='#pick'?'pick':'all';for(const s of ['all','pick'])$('#'+s).hidden=s!=h;document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};
-addEventListener('hashchange',go);draw();go();
+$('nav').innerHTML=[['all','All icons, '+G.filter(g=>!/without a sign|empty signs/.test(g[0])).reduce((a,g)=>a+g[1].length,0)],['pick','To pick, '+PK.length],['signs','Signs, before and new']].map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
+const go=()=>{const h=['pick','signs'].find(x=>'#'+x==location.hash)||'all';for(const s of ['all','pick','signs'])$('#'+s).hidden=s!=h;document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)};
+addEventListener('hashchange',go);draw();go();addEventListener('load',()=>setTimeout(()=>scrollTo(0,0)));
 $('.bar').addEventListener('click',e=>{const b=e.target.closest('button')?.dataset;if(!b)return;if(b.s)z=+b.s;else dark=+b.d;draw()});
-document.addEventListener('click',e=>{const b=e.target.closest('.g button')?.dataset,d=$('#d');if(b){const [i,h,p,q]=d.children;let n,w,a='';if(b.p){const [t,L]=PI[b.p];n=t+' '+'ABCD'[b.i];w=L[b.i][0];i.style.cssText=at('pick',PN,L[b.i][1],1)}else{const L=G[b.g][1];[n,w,a]=L[b.i];i.style.cssText=at(two(b.g),L.length,+b.i,1)}h.textContent=n;p.textContent=w;q.textContent=a?'Also used for: '+a:'';d.showModal()}else if(e.target.closest('dialog'))d.close()});
+document.addEventListener('click',e=>{const b=e.target.closest('.g button,.pr button')?.dataset,d=$('#d');if(b){const [i,h,p,q]=d.children;let n,w,a='';if(b.c){n=b.n;w='';i.style.cssText=at('cmp',CN,+b.c,1)}else if(b.p){const [t,L]=PI[b.p];n=t+' '+'ABCD'[b.i];w=L[b.i][0];i.style.cssText=at('pick',PN,L[b.i][1],1)}else{const L=G[b.g][1];[n,w,a]=L[b.i];i.style.cssText=at(two(b.g),L.length,+b.i,1)}h.textContent=n;p.textContent=w;q.textContent=a?'Also used for: '+a:'';d.showModal()}else if(e.target.closest('dialog'))d.close()});
 }</script></body></html>
