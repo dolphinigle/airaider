@@ -2,19 +2,31 @@
  {
   "id": "inquisitors/alchemist-boss-b",
   "like": "cultists/alchemist-normal-b",
-  "wrong": "Same woman's one-armed sweep of a tall gold vessel, liquid arc flying, in a candlelit banquet hall.",
-  "instead": "She upends the tall decanter at arm's length overhead, green venom crashing down before her, eyeing the viewer calmly."
+  "wrong": "Same woman's sideways sweep of a tall pouring vessel, arc of poison flying, in a candlelit banquet hall.",
+  "instead": "She stalks forward, decanter held low by its neck, its glass stopper raised and dripping glowing venom."
  },
  {
   "id": "dragons/alchemist-boss-b",
   "like": "cultists/alchemist-normal-b",
-  "wrong": "Same sweep across the body, violet wine arcing from a gold vessel, in the same candlelit banquet hall.",
-  "instead": "She crouches at the table's edge, thrusting the brimming goblet down at the viewer two-handed, violet wine slopping over."
+  "wrong": "Same cupbearer sweeping a gold vessel across her body, violet wine arcing, in a banquet hall.",
+  "instead": "She crouches at the table's edge, upending the great goblet two-handed so glowing wine crashes down at the viewer."
  },
  {
-  "id": "slavers/alchemist-boss-b",
-  "like": "cultists/alchemist-boss-a",
-  "wrong": "Another huge raging dragonkin man slinging scalding brew at the viewer from a long iron ladle.",
-  "instead": "He twists his yoked shoulders hard, both kettles swinging out on their chains, boiling green acid sloshing at the viewer."
+  "id": "spirits/alchemist-elite-b",
+  "like": "fae/alchemist-boss-b",
+  "wrong": "Same sweetly smiling woman offering poisoned wine in one hand, hiding a second weapon behind her back.",
+  "instead": "She swoops down with a slim jar in each hand, both flung back to throw, glowing wine trailing."
+ },
+ {
+  "id": "demons/alchemist-elite-a",
+  "like": "cultists/alchemist-boss-b",
+  "wrong": "Same pose: half-drunk glowing vial at stained lips, a second vial raised to throw.",
+  "instead": "He lunges, hurling a boiling red vial overarm, black veins bulging, demon blood running down his chin."
+ },
+ {
+  "id": "dragons/alchemist-normal-a",
+  "like": "greenskins/alchemist-normal-a",
+  "wrong": "Same small creature leaning away from a leaking clay pot it holds out, grimacing at the viewer.",
+  "instead": "He charges with a venom jar raised overhead in both hands, venom splashing behind him, shrieking at the viewer."
  }
 ]

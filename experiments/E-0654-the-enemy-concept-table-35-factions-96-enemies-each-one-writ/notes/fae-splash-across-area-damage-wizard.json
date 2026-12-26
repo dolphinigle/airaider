@@ -1,14 +1,20 @@
 [
  {
-  "id": "northern-jarldom/area-damage-wizard-elite-b",
-  "like": "bandits/area-damage-wizard-normal-a",
-  "wrong": "Same human slinging a spray of glowing coals at the viewer from a long-handled iron scoop, teeth clenched.",
-  "instead": "She whirls the long-handled fire-bowl overhead in both hands, embers streaming in a ring, roaring at the viewer."
+  "id": "soldiers/area-damage-wizard-elite-b",
+  "like": "inquisitors/area-damage-wizard-boss-b",
+  "wrong": "Both are human women stretched upright, a forked metal rod held high with lightning at its fork.",
+  "instead": "She lunges and whips the copper rod sideways at waist height, lightning leaping off its fork toward the viewer."
  },
  {
-  "id": "fae/area-damage-wizard-elite-b",
-  "like": "devils/area-damage-wizard-boss-b",
-  "wrong": "Same winged opera diva singing with arms flung wide, her song streaming out of her on a stage.",
-  "instead": "She doubles forward, fists clenched at her sides, shrieking her high note as crystal shards burst toward the viewer."
+  "id": "northern-jarldom/area-damage-wizard-elite-b",
+  "like": "bandits/area-damage-wizard-normal-a",
+  "wrong": "Both are humans slinging glowing coals at the viewer from a long-handled iron scoop, teeth clenched.",
+  "instead": "She whirls the long-handled fire-bowl overhead in both hands, a ring of embers streaming around her, glaring at the viewer."
+ },
+ {
+  "id": "slavers/area-damage-wizard-normal-b",
+  "like": "demons/area-damage-wizard-normal-b",
+  "wrong": "Both are women thrusting two burning hands at the viewer, pouring out fire with a fierce glare.",
+  "instead": "On one knee, she rakes one burning palm sideways along the ground, flame fanning out, glaring above her gag."
  }
 ]

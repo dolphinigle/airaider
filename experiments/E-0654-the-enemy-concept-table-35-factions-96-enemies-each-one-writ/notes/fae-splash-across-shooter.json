@@ -1,32 +1,26 @@
 [
  {
-  "id": "fae/shooter-boss-a",
-  "like": "bandits/shooter-boss-a",
-  "wrong": "Same cocky male archer leaning back, gilded bow fully drawn with three arrows, in sunny greenery.",
-  "instead": "He spins on one toe in mid-air, three silver arrows just leaving the gilded longbow in a fan."
- },
- {
-  "id": "skeletons/shooter-elite-a",
-  "like": "eastern-empire/shooter-boss-a",
-  "wrong": "Same eastern guard marching straight on, pumping a repeating crossbow's lever, bolts streaming, at a smoky dusk wall.",
-  "instead": "It leans over the wall's edge, repeating crossbow pointed steeply down at the viewer, one bony hand hauling the lever."
- },
- {
-  "id": "southern-isles/shooter-elite-a",
-  "like": "mermen/shooter-boss-a",
-  "wrong": "Same smug male pose: one gilded hand crossbow aimed at viewer, the other held up beside his head.",
-  "instead": "He vaults over the barge cushions, arms crossed at the wrists, both gilded hand crossbows shooting past the viewer."
- },
- {
   "id": "southern-isles/shooter-boss-b",
   "like": "orc-horde/shooter-boss-b",
-  "wrong": "Same haughty woman drawing a flat-held bow with three fanned arrows, looking down at the viewer.",
-  "instead": "She drops to one knee, golden bow upright, three arrows just loosed, her drawing hand flung back open."
+  "wrong": "Same haughty woman drawing a flat-held bow with three fanned arrows at the viewer.",
+  "instead": "She strides down the court steps, golden bow upright, three arrows just leaving the string."
  },
  {
-  "id": "cultists/shooter-boss-b",
-  "like": "inquisitors/shooter-boss-a",
-  "wrong": "Same moment: a glaring pistoleer lets one smoking pistol fall while bringing up the next from many.",
-  "instead": "She strides forward with arms crossed at the wrists, firing two skull-gripped pistols at once, four more holstered."
+  "id": "orc-horde/shooter-normal-b",
+  "like": "inquisitors/shooter-elite-b",
+  "wrong": "Same low slide by a woman aiming two small crossbows at the viewer.",
+  "instead": "She vaults over the wooden post, firing one hand crossbow downward, the other swinging out behind her."
+ },
+ {
+  "id": "spirits/shooter-normal-a",
+  "like": "plants/shooter-normal-b",
+  "wrong": "Same tiny round body puffed into a ball, needles shooting out all around, same cross little face.",
+  "instead": "It bucks forward onto its front paws, rump high, flinging glowing quills over its head at the viewer."
+ },
+ {
+  "id": "gargoyles/shooter-normal-a",
+  "like": "plants/shooter-elite-a",
+  "wrong": "Same serpent reared upright from its coils, spitting a stream of small sharp things from its mouth.",
+  "instead": "It lunges low and stretched out across the wet flagstones, gravel blasting from its lead-ringed mouth."
  }
 ]

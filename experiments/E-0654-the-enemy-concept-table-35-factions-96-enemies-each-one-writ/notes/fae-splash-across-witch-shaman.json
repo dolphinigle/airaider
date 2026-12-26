@@ -2,19 +2,19 @@
  {
   "id": "inquisitors/witch-shaman-normal-a",
   "like": "elven-woods/witch-shaman-boss-b",
-  "wrong": "Same stern, upright man pushing a long glowing branding iron at the viewer's face with a pitiless stare.",
-  "instead": "He swings the long branding iron down two-handed from over his shoulder, red head trailing sparks."
+  "wrong": "Same stern robed man pushing a long glowing brand at the viewer's face, beside a brazier.",
+  "instead": "He strides in with the branding iron swung back two-handed over his shoulder, sparks trailing, glaring at the viewer."
  },
  {
-  "id": "dragons/witch-shaman-elite-b",
-  "like": "greenskins/witch-shaman-elite-a",
-  "wrong": "Same small hunched figure dangling a burning doll at the viewer, with a lit taper in the other hand.",
-  "instead": "He whirls the burning shed-skin doll overhead by its string, taper thrust forward, shrieking at the viewer."
+  "id": "greenskins/witch-shaman-elite-a",
+  "like": "dragons/witch-shaman-elite-b",
+  "wrong": "Same small hunched figure dangling a burning doll before the viewer, lit taper in the other hand.",
+  "instead": "He leaps from the stubble, hurling the burning straw doll overarm at the viewer, straw cloak flying."
  },
  {
-  "id": "eastern-empire/witch-shaman-elite-a",
-  "like": "bandits/witch-shaman-normal-b",
-  "wrong": "Same human figure holding up a small doll and pushing a pin into it, eyes on viewer.",
-  "instead": "He lunges, long steel needle thrust at the viewer, needle-stuck wax figure clutched against his chest."
+  "id": "bandits/witch-shaman-normal-b",
+  "like": "fae/witch-shaman-normal-b",
+  "wrong": "Same spiteful woman holding up a small doll and stabbing it with a red-hot pin.",
+  "instead": "She lunges, straw doll crushed under one arm, slashing a fistful of red-hot pins at the viewer."
  }
 ]

@@ -37,15 +37,15 @@
  },
  {
   "id": "rogue-normal-a",
-  "pose": "He creeps low through the air, blackthorn needle aimed forward at ankle height, squinting slyly sideways at the viewer.",
+  "pose": "He creeps low through the air, blackthorn needle aimed forward at ankle height, squinting slyly sideways up at the viewer.",
   "movement": false,
-  "place": "evening, under a long wooden table in a village inn"
+  "place": "evening, an inn floor beside a pair of tall leather riding boots"
  },
  {
   "id": "rogue-normal-b",
-  "pose": "She darts past sideways, hugging her huge bronze shears as they snap through a leather strap, frowning critically at the viewer.",
+  "pose": "She darts past sideways, hugging her huge bronze shears as they snap shut, frowning critically at the viewer.",
   "movement": true,
-  "place": "mid-morning, a barber's shop with wooden chairs and brass bowls"
+  "place": "mid-morning, a barber's washstand beside a big water jug and brass basin"
  },
  {
   "id": "rogue-elite-a",
@@ -57,13 +57,13 @@
   "id": "rogue-elite-b",
   "pose": "She dives straight at the viewer's face, silver tooth pliers gaping wide and bone pick behind, her stare greedy and fixed.",
   "movement": true,
-  "place": "midnight, a cottage bedroom with moonlight through the shutters"
+  "place": "midnight, a cottage bedside table with a towering brass candlestick"
  },
  {
   "id": "rogue-boss-a",
   "pose": "He hovers and bends his long wasp-sting rapier into a springy arch between both hands, sneering at the viewer with lordly contempt.",
   "movement": false,
-  "place": "late afternoon, clear sky, a mossy tree stump in an oak wood"
+  "place": "late afternoon, clear sky, an oak wood floor under one towering brown mushroom"
  },
  {
   "id": "rogue-boss-b",
@@ -87,7 +87,7 @@
   "id": "balanced-fighter-elite-a",
   "pose": "He thrusts his silver dinner fork upward from behind his snail-shell shield, glowering gruffly up at the viewer.",
   "movement": true,
-  "place": "breakfast hour, a castle kitchen floor beside a brick hearth"
+  "place": "breakfast hour, a castle kitchen hearth beside a huge black iron kettle"
  },
  {
   "id": "balanced-fighter-elite-b",
@@ -129,7 +129,7 @@
   "id": "berserker-elite-b",
   "pose": "She leans far back, dragged along by her giant bronze scythe as it swings upward at the viewer, snarling with glee.",
   "movement": true,
-  "place": "harvest night, a big wooden threshing barn piled with straw"
+  "place": "harvest night, a threshing barn corner beside a cartwheel taller than she is"
  },
  {
   "id": "berserker-boss-a",
@@ -151,15 +151,15 @@
  },
  {
   "id": "sniper-normal-b",
-  "pose": "She lies flat behind her oversized wooden crossbow, aiming it up at the viewer, one eye shut in cross concentration.",
+  "pose": "She lies flat behind her oversized wooden crossbow, aiming it at the viewer, one eye shut in cross concentration.",
   "movement": false,
-  "place": "mid-afternoon, sunny, a thick mossy branch of an old oak"
+  "place": "mid-afternoon, sunny, a mossy oak branch beside a big wooden birdhouse"
  },
  {
   "id": "sniper-elite-a",
-  "pose": "He crouches with his heavy bronze crossbow propped on one raised knee, taking aim at the viewer with a patient, murderous squint.",
+  "pose": "He crouches with his heavy bronze crossbow propped on one raised knee, aiming up at the viewer with a patient, murderous squint.",
   "movement": false,
-  "place": "overcast evening, cold wind, the broken top of a ruined wall"
+  "place": "overcast evening, cold wind, a ruined gatehouse beneath a towering old oak door"
  },
  {
   "id": "sniper-elite-b",
@@ -183,7 +183,7 @@
   "id": "shooter-normal-a",
   "pose": "He hovers and blows his long reed blowpipe straight at the viewer, cheeks puffed huge, eyes bulging with a spiteful glare.",
   "movement": false,
-  "place": "late morning, warm and sunny, a cottage garden of foxgloves"
+  "place": "late morning, sunny, a foxglove bed beside a big copper watering can"
  },
  {
   "id": "shooter-normal-b",
@@ -195,13 +195,13 @@
   "id": "shooter-elite-a",
   "pose": "He hovers with wishbone bow raised, pulling the next quill arrow from his back, eyeing the viewer with brisk scorn.",
   "movement": false,
-  "place": "windy morning, scattered clouds, the thatched roof of a barn"
+  "place": "windy morning, scattered clouds, a thatched barn ridge beside a big iron weathercock"
  },
  {
   "id": "shooter-elite-b",
   "pose": "She hangs upside down in the air, firing both tiny bronze crossbows at the viewer with a furious scowl.",
   "movement": true,
-  "place": "hot noon, clear sky, a row of straw beehives by a hedge"
+  "place": "hot noon, clear sky, a garden bench beside one huge straw beehive"
  },
  {
   "id": "shooter-boss-a",
@@ -219,13 +219,13 @@
   "id": "thrower-normal-a",
   "pose": "He winds up to hurl a jagged cobblestone from behind his ear, stone sack swinging, scowling and spitting at the viewer.",
   "movement": true,
-  "place": "grey morning, after rain, a torn-up cobbled lane between old houses"
+  "place": "grey morning, after rain, a torn-up cobbled lane beside a tall oak barrel"
  },
  {
   "id": "thrower-normal-b",
   "pose": "She hurls plates and teacups at the viewer from both hands, a fork spinning past, red-faced and screaming with outrage.",
   "movement": true,
-  "place": "teatime, a farmhouse pantry with crowded china shelves"
+  "place": "teatime, a farmhouse pantry shelf beside a giant round blue-and-white teapot"
  },
  {
   "id": "thrower-elite-a",
@@ -237,7 +237,7 @@
   "id": "thrower-elite-b",
   "pose": "She leans hard against the pull of spiky chestnut burrs whirling on strings above her, gritted and straining at the viewer.",
   "movement": true,
-  "place": "autumn morning, breezy, a chestnut wood deep in brown leaves"
+  "place": "autumn morning, breezy, brown chestnut leaves beside a tall wicker gathering basket"
  },
  {
   "id": "thrower-boss-a",
@@ -249,7 +249,7 @@
   "id": "thrower-boss-b",
   "pose": "She crosses her two bronze sickles before her veiled face, staring at the viewer between the blades, thin-lipped and venomous.",
   "movement": false,
-  "place": "dusk, thin fog, an overgrown churchyard with leaning gravestones"
+  "place": "dusk, thin fog, an overgrown churchyard beneath a leaning gravestone taller than she is"
  },
  {
   "id": "alchemist-normal-a",
@@ -261,7 +261,7 @@
   "id": "alchemist-normal-b",
   "pose": "She hovers high and shakes golden dust from her silk sieve down over the viewer, squinting with gleeful scheming.",
   "movement": true,
-  "place": "dim afternoon, a dusty windmill loft with wooden beams"
+  "place": "dim afternoon, a windmill loft beside a bulging flour sack twice her height"
  },
  {
   "id": "alchemist-elite-a",
@@ -279,19 +279,19 @@
   "id": "alchemist-boss-a",
   "pose": "He flings scalding red dye at the viewer with his copper dipper over his steaming cauldron, glaring with boiling mania.",
   "movement": true,
-  "place": "late night, a brick dye house hung with wet red cloth"
+  "place": "late night, a brick dye house beside a towering wooden ladder"
  },
  {
   "id": "alchemist-boss-b",
-  "pose": "She offers the viewer a poisoned gold goblet while hiding a sugared fruit bomb behind her, her smile sweet and poisonous.",
-  "movement": false,
-  "place": "late evening, a banquet hall with a long feast table"
+  "pose": "She swoops low with wings spread, lobbing a fizzing sugared plum bomb overarm, poisoned goblet spilling behind her, smiling sweetly at the viewer.",
+  "movement": true,
+  "place": "blue evening, clear sky, a palace orangery terrace with potted lemon trees"
  },
  {
   "id": "hexer-normal-a",
   "pose": "He yanks a glowing pink cord tight into a knot in front of him, squinting at the viewer with pure spite.",
   "movement": false,
-  "place": "rainy afternoon, a weaver's workshop with a big wooden loom"
+  "place": "rainy afternoon, a weaver's workshop floor beneath a towering wooden spinning wheel"
  },
  {
   "id": "hexer-normal-b",
@@ -339,7 +339,7 @@
   "id": "area-damage-wizard-elite-a",
   "pose": "He hugs his bucking sack open at the viewer as thundercloud and lightning burst out, roaring with open-mouthed glee.",
   "movement": true,
-  "place": "stormy afternoon, heavy rain, a muddy village green"
+  "place": "stormy afternoon, heavy rain, a muddy village green beside a big wooden bucket"
  },
  {
   "id": "area-damage-wizard-elite-b",
@@ -379,9 +379,9 @@
  },
  {
   "id": "frontline-mage-elite-b",
-  "pose": "She skids in low, sweeping her long icicle sword at knee height, frost trailing behind it, chin up in cocky challenge at the viewer.",
+  "pose": "She skids in low, sweeping her long icicle sword in a wide arc, frost trailing behind it, chin up in cocky challenge at the viewer.",
   "movement": true,
-  "place": "winter noon, sunny, a snowy garden path with snowdrops"
+  "place": "winter noon, sunny, a snowy garden path beside a tall upright spade"
  },
  {
   "id": "frontline-mage-boss-a",
@@ -397,9 +397,9 @@
  },
  {
   "id": "summoner-normal-a",
-  "pose": "He points his bronze hammer at the viewer as three big red boots leap ahead kicking, his scowl sour and muttering.",
+  "pose": "He points his bronze hammer at the viewer as three red boots bigger than himself leap ahead kicking, his scowl sour and muttering.",
   "movement": true,
-  "place": "early evening, a cobbler's shop with shelves of old shoes"
+  "place": "early evening, a cobbler's shop floor beside a tall three-legged stool"
  },
  {
   "id": "summoner-normal-b",
@@ -441,7 +441,7 @@
   "id": "support-mage-normal-b",
   "pose": "She hovers with her long silver needle drawn back like a javelin, cobweb thread glowing behind, frowning bossily at the viewer.",
   "movement": false,
-  "place": "late evening, an attic sewing room full of cobwebs"
+  "place": "late evening, a cobwebbed attic table beside a big open wicker sewing box"
  },
  {
   "id": "support-mage-elite-a",
@@ -471,13 +471,13 @@
   "id": "witch-shaman-normal-a",
   "pose": "He stoops and wrings his long red cap until glowing drops fall, sneering up at the viewer with hateful, hissing teeth.",
   "movement": false,
-  "place": "gloomy dawn, wet fog, a muddy track covered in footprints"
+  "place": "gloomy dawn, wet fog, a muddy footprinted track beneath a high wooden farm gate"
  },
  {
   "id": "witch-shaman-normal-b",
-  "pose": "She holds a yellow wax doll toward the viewer, red-hot bronze pin poised to stab it, teeth gritted with vengeance.",
-  "movement": false,
-  "place": "dead of night, a candle maker's workshop with wax-covered tables"
+  "pose": "She dives headfirst, red-hot bronze pin thrust ahead like a lance, yellow wax doll dangling behind her, gritting her teeth at the viewer.",
+  "movement": true,
+  "place": "stormy night, a cottage mantelpiece beside a tall brass clock and a clay jug"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -507,7 +507,7 @@
   "id": "animal-master-normal-a",
   "pose": "He cracks his willow switch over the huge black stag beetle beside him, shouting bossily as its jaws snap at the viewer.",
   "movement": true,
-  "place": "humid evening, after rain, a rotting log on a forest floor"
+  "place": "humid evening, after rain, a rotting log with a woodcutter's big axe in it"
  },
  {
   "id": "animal-master-normal-b",
@@ -519,13 +519,13 @@
   "id": "animal-master-elite-a",
   "pose": "He bars the way with his bone-hooked crook as his giant hissing gander strikes over him, glaring stubbornly at the viewer.",
   "movement": true,
-  "place": "cold morning, overcast, a muddy farmyard with a goose pond"
+  "place": "cold morning, overcast, a muddy farmyard beside a tall iron water pump"
  },
  {
   "id": "animal-master-elite-b",
   "pose": "She dangles lettuce on a long stick to steer the giant snail looming behind her toward the viewer, pouting smugly.",
   "movement": false,
-  "place": "wet morning, soft rain, a walled cabbage garden"
+  "place": "wet morning, soft rain, a cabbage patch beside a big wooden wheelbarrow"
  },
  {
   "id": "animal-master-boss-a",
@@ -543,13 +543,13 @@
   "id": "monk-normal-a",
   "pose": "He bobs low behind his raised wrapped fists, ready to punch upward, snarling at the viewer with sharp teeth bared.",
   "movement": false,
-  "place": "late night, a sunken dirt fighting pit under a tavern"
+  "place": "late night, a tavern cellar fighting pit beside a high-backed wooden chair"
  },
  {
   "id": "monk-normal-b",
   "pose": "She shoots through the air fist first at the viewer's nose, tiny body stretched straight behind, scowling and puffed up with fury.",
   "movement": true,
-  "place": "sunny noon, light clouds, a clover field beside a haystack"
+  "place": "sunny noon, light clouds, a clover field beside a tall metal milk churn"
  },
  {
   "id": "monk-elite-a",

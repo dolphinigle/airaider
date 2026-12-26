@@ -1,38 +1,50 @@
 [
  {
-  "id": "fae/guardian-elite-b",
-  "like": "celestials/guardian-elite-a",
-  "wrong": "Both show a winged woman half hidden behind closing silver-plated wings, weapon showing in the gap.",
-  "instead": "Wings flung wide open behind her, she brings the long warhammer down overhead at the viewer."
+  "id": "western-kingdom/guardian-boss-a",
+  "like": "eastern-empire/guardian-boss-a",
+  "wrong": "Both are huge armoured men looming with a door-sized shield, mace lifted high, scowling down.",
+  "instead": "He slams his door-sized shield's bottom edge down at the viewer, mace trailing low behind him."
  },
  {
-  "id": "spirits/guardian-elite-a",
-  "like": "mermen/guardian-elite-b",
-  "wrong": "Both show a huge turtle side-on, swinging its overgrown shell at the viewer and scowling back.",
-  "instead": "It rears up on its hind legs, stone beak gaping, about to drop its weight on the viewer."
- },
- {
-  "id": "devils/guardian-boss-b",
-  "like": "northern-jarldom/guardian-boss-b",
-  "wrong": "Both show a cold commander woman standing behind a tall shield, hammer or mace resting on top.",
-  "instead": "She swings the long-beaked warhammer in a wide low sweep past the edge of her castle-door shield."
+  "id": "zombies/guardian-boss-a",
+  "like": "inquisitors/guardian-boss-a",
+  "wrong": "Both are towering knights in a crypt behind a carved tomb slab, weapon hanging low, looking down.",
+  "instead": "He topples his tomb slab forward onto the viewer with one hand, broadsword dragging behind him."
  },
  {
   "id": "inquisitors/guardian-normal-a",
   "like": "soldiers/guardian-boss-a",
-  "wrong": "Both show an armoured man standing behind a huge shield, weapon resting on its top edge.",
-  "instead": "He drives the tower shield's edge forward into the viewer, mace swinging in from the side."
+  "wrong": "Both are armoured men standing behind a tall shield, weapon resting on its top, staring over.",
+  "instead": "He swings his tower shield aside like a door and drives his mace straight at the viewer."
  },
  {
-  "id": "western-kingdom/guardian-boss-a",
-  "like": "eastern-empire/guardian-boss-a",
-  "wrong": "Both show a giant armoured man looming with a door-sized shield, mace lifted high overhead.",
-  "instead": "He strides forward, door-sized shield leading, mace dragging low behind him for a rising swing."
+  "id": "devils/guardian-boss-b",
+  "like": "northern-jarldom/guardian-boss-b",
+  "wrong": "Both are cold, proud women behind a tall shield, long-hafted weapon resting on its top, snow around.",
+  "instead": "She hooks the warhammer's long beak over her castle-door shield, dragging it down toward the viewer."
+ },
+ {
+  "id": "vampires/guardian-elite-b",
+  "like": "elven-woods/guardian-boss-b",
+  "wrong": "Both are haughty, regal women pointing a mace straight at the viewer, shield held beside them.",
+  "instead": "She catches a sword blade between her shield's bars and twists it, key-shaped mace swinging up."
  },
  {
   "id": "ensorcelled-thralls/guardian-boss-b",
   "like": "elven-woods/guardian-boss-b",
-  "wrong": "Both show a tall regal woman with a shield, pointing a flanged mace at the viewer.",
-  "instead": "She lurches forward, jerked by the spell, spiked shield thrust out on its taut chain, mace trailing."
+  "wrong": "Both are tall, regal women with a shield, pointing a flanged mace at the viewer.",
+  "instead": "She lurches forward, spiked shield dragged up by its chain, mace swinging limply wide, head tipped back."
+ },
+ {
+  "id": "spirits/guardian-elite-a",
+  "like": "mermen/guardian-elite-b",
+  "wrong": "Both are huge turtles turned sideways, swinging an overgrown shell at the viewer, scowling back.",
+  "instead": "It rears up on its hind legs, stone beak gaping, about to drop its weight on the viewer."
+ },
+ {
+  "id": "cultists/guardian-elite-a",
+  "like": "soldiers/guardian-normal-a",
+  "wrong": "Both are men crouched low behind a planted tower shield with a short sword, staring in rain.",
+  "instead": "He leans his back against the planted shield, twisting round its edge to slash his shortsword at the viewer."
  }
 ]

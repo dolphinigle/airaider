@@ -1,20 +1,14 @@
 [
  {
-  "id": "orc-horde/support-mage-normal-b",
-  "like": "greenskins/support-mage-elite-b",
-  "wrong": "Another bossy green-skinned woman swinging a long iron ladle like a club, glowing broth flying.",
-  "instead": "She hurls the whole kettle's glowing broth at the viewer in one wave, ladle tucked in her belt."
- },
- {
   "id": "skeletons/support-mage-elite-b",
   "like": "cultists/support-mage-normal-b",
-  "wrong": "Another human woman painting a glowing sign in the air with a long brush, staring at the viewer.",
-  "instead": "She thrusts a salve-smeared palm at the viewer, glowing blue signs flaring up her arm, jar at her hip."
+  "wrong": "Both are human women with a long brush, painting a glowing sign in the air before them.",
+  "instead": "She lunges, slapping a salve-smeared palm at the viewer, glowing blue jar tucked under her other arm."
  },
  {
   "id": "cultists/support-mage-normal-a",
   "like": "bandits/support-mage-elite-a",
-  "wrong": "Another robed human holy man swinging a smoking metal censer on its chain, solemnly facing the viewer.",
-  "instead": "He whirls the censer overhead on its full chain, smoke closing round him in a thick spiral wall."
+  "wrong": "Both are solemn human men swinging a smoking metal censer on its chain, wreathed in smoke.",
+  "instead": "He stretches the censer chain taut between both fists to block, the brass censer hanging, smoke walling him."
  }
 ]

@@ -1,38 +1,56 @@
 [
  {
-  "id": "vampires/frontline-mage-boss-a",
-  "like": "fae/frontline-mage-boss-b",
-  "wrong": "Same sword thrust skyward, struck by lightning, on a stormy bare mountain pass, looking down at viewer.",
-  "instead": "He chops his longsword down two-handed at the viewer, violet lightning following the blade, cape flung high."
+  "id": "catfolk-bazaar/frontline-mage-normal-a",
+  "like": "",
+  "wrong": "A full scimitar blade cannot fit inside a small lamp hung at his belt.",
+  "instead": "He chops his blue-burning scimitar down at the viewer, the brass lamp swinging at his belt."
  },
  {
-  "id": "vampires/frontline-mage-elite-a",
-  "like": "catfolk-bazaar/frontline-mage-elite-a",
-  "wrong": "Same glassmaker heaving a molten glass greatsword, drops flying, in the same furnace workshop.",
-  "instead": "He drives his molten greatsword point-first at the viewer, hilt at his hip, glass streaming backward."
+  "id": "catfolk-bazaar/frontline-mage-boss-b",
+  "like": "bandits/frontline-mage-boss-a",
+  "wrong": "Same furred beastfolk stalking at the viewer, dragging a huge blade behind.",
+  "instead": "She heaves the huge ice scimitar overhead in both hands, about to split the viewer, coldly disdainful."
  },
  {
   "id": "western-kingdom/frontline-mage-normal-b",
   "like": "elven-woods/frontline-mage-boss-a",
-  "wrong": "Same calm woman holding a slim, pale, glowing sword upright before her face.",
-  "instead": "She parries high with the ice rapier, point angled down at the viewer, free hand flung back."
+  "wrong": "Same slender woman holding a pale, slim sword upright before her face, calmly watching.",
+  "instead": "She flicks the ice rapier aside in a sharp parry, frost splinters flying, free hand raised behind her."
  },
  {
   "id": "vampires/frontline-mage-elite-b",
   "like": "devils/frontline-mage-elite-b",
-  "wrong": "Same cold-eyed woman duellist in a full-stretch lunge with a slim blue blade.",
-  "instead": "She whips a backhand cut at the viewer's throat, skirts swirling, blue flame arcing behind the blade."
+  "wrong": "Same elegant duellist in a long, full-stretch lunge with a slim blue blade.",
+  "instead": "She whips her blue-flaming sword backhand across the viewer's view, skirts swirling, eyes poised and deadly."
  },
  {
-  "id": "fae/frontline-mage-elite-a",
-  "like": "catfolk-bazaar/frontline-mage-normal-b",
-  "wrong": "Same furred fire dancer leaping high at the viewer with two short burning blades.",
-  "instead": "He stamps one hoof down, bent low, both blazing horn blades scissoring toward the viewer, grinning wildly."
+  "id": "inquisitors/frontline-mage-elite-b",
+  "like": "constructs/frontline-mage-elite-b",
+  "wrong": "Same armoured female figure leaping in a thunderstorm, lightning glaive swung back to strike.",
+  "instead": "Feet braced wide, she drives the glaive upward from the heather, lightning ripping along its blade, roaring."
  },
  {
-  "id": "catfolk-bazaar/frontline-mage-normal-a",
-  "like": "",
-  "wrong": "A full scimitar cannot fit inside, or be pulled up from, a lamp worn on his belt.",
-  "instead": "He slashes his blue-burning scimitar down across the viewer's path, belt lamp swinging, glaring steadily."
+  "id": "gargoyles/frontline-mage-elite-b",
+  "like": "celestials/frontline-mage-elite-a",
+  "wrong": "Same graceful woman swinging a curved sword of running water in a loop around herself.",
+  "instead": "She steps down the stairs, chopping her water scimitar straight down at the viewer, regal and coldly angry."
+ },
+ {
+  "id": "vampires/frontline-mage-elite-a",
+  "like": "elven-woods/frontline-mage-boss-b",
+  "wrong": "Same man swinging a huge, glowing golden-orange sword sideways in a wide, trailing arc.",
+  "instead": "He raises the molten glass greatsword overhead in both hands, bright drops raining around him, glaring fiercely."
+ },
+ {
+  "id": "soldiers/frontline-mage-boss-b",
+  "like": "inquisitors/frontline-mage-boss-b",
+  "wrong": "Same knightly woman whirling two glowing blades in rings of fire around her.",
+  "instead": "She strides in, one blue-burning longsword levelled at the viewer, the other cocked high behind her head."
+ },
+ {
+  "id": "elven-woods/frontline-mage-elite-a",
+  "like": "dragon-throne/frontline-mage-normal-b",
+  "wrong": "Same front-on guard with two glowing swords crossed before the body, eyes on the viewer.",
+  "instead": "He darts forward, one crackling sword thrusting at the viewer, the other drawn back beside his hip."
  }
 ]

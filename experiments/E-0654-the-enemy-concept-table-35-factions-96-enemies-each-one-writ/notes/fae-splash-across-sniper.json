@@ -1,68 +1,32 @@
 [
  {
-  "id": "fae/sniper-normal-a",
-  "like": "bandits/sniper-normal-a",
-  "wrong": "Same man kneeling in marsh reeds, sighting an enormously long fowling gun straight at the viewer.",
-  "instead": "He wades thigh-deep through the pond, bronze gun swinging up from his hip toward the viewer."
- },
- {
   "id": "southern-isles/sniper-normal-a",
   "like": "eastern-empire/sniper-elite-a",
-  "wrong": "Same man flat on his belly behind a very long musket, muzzle toward the viewer.",
-  "instead": "He hangs from the mast rigging by one crooked knee, long musket aimed down at the viewer."
+  "wrong": "Again a man flat on his belly behind a very long musket pointed near the viewer.",
+  "instead": "He sits astride the platform edge, biting open a paper cartridge, musket across his thighs, eyeing the viewer."
  },
  {
   "id": "tribesmen/sniper-elite-a",
   "like": "eastern-empire/sniper-elite-a",
-  "wrong": "Same man flat on his belly behind a long gun, sighting at the viewer.",
-  "instead": "He stands pressed against a pine trunk, feathered musket braced on a branch stub, aiming at the viewer."
- },
- {
-  "id": "wolfkin-tribes/sniper-normal-b",
-  "like": "elven-woods/sniper-normal-b",
-  "wrong": "Same slender figure on its belly on a huge branch, heavy crossbow aimed down at the viewer.",
-  "instead": "She hangs head-down by her knees from the oak limb, yew crossbow aimed at the viewer."
+  "wrong": "Again a man on his belly behind a long musket, muzzle toward the viewer.",
+  "instead": "He stands half behind a pine, feathered musket steadied against the trunk, aiming grimly at the viewer."
  },
  {
   "id": "vampires/sniper-elite-a",
   "like": "elven-woods/sniper-normal-b",
-  "wrong": "Same man flat on his belly in a forest, heavy crossbow aimed at the viewer.",
-  "instead": "He strides out between the pines, winched crossbow rising to his shoulder, fangs bared at the viewer."
+  "wrong": "Again a slim man flat on his belly, sighting a heavy crossbow at the viewer in forest.",
+  "instead": "He strides through the ferns, parting fronds with one hand, loaded crossbow levelled from his hip."
  },
  {
-  "id": "ghosts/sniper-boss-b",
-  "like": "fae/sniper-elite-b",
-  "wrong": "Same woman floating side-on, tall silver bow drawn with moonlight arrow, gazing past viewer, among moonlit birches.",
-  "instead": "She swoops low over the lake, hair streaming, bow thrust forward, moonlight shaft aimed at the viewer."
- },
- {
-  "id": "cultists/sniper-normal-b",
-  "like": "ghosts/sniper-normal-b",
-  "wrong": "Same still woman at full draw with a tall bow, unblinking, in a snowy pine forest.",
-  "instead": "She stalks forward through the drifts, bow held low, drawing a long black arrow from her back quiver."
- },
- {
-  "id": "vampires/sniper-boss-b",
-  "like": "cultists/sniper-boss-b",
-  "wrong": "Same woman arching back at night, tall bow drawn skyward with a glowing arrow.",
-  "instead": "She slashes her palm along the bone bow, blood streaming into an arrow, eyes on the viewer."
- },
- {
-  "id": "slavers/sniper-boss-b",
-  "like": "soldiers/sniper-elite-a",
-  "wrong": "Same figure hunched behind a huge wall gun on a forked iron rest, aiming at the viewer.",
-  "instead": "She slams the forked stand into the snow, huge wall gun on her shoulder, glaring at the viewer."
- },
- {
-  "id": "tribesmen/sniper-boss-a",
-  "like": "northern-jarldom/sniper-boss-a",
-  "wrong": "Same big man wrenching a spear-long arrow free, giant bow in other hand, glowering at the viewer.",
-  "instead": "He stamps one foot on an elephant skull, giant bow fully drawn, spear-sized arrow aimed at the viewer."
+  "id": "wolfkin-tribes/sniper-normal-b",
+  "like": "elven-woods/sniper-normal-b",
+  "wrong": "Same prone pose, heavy crossbow aimed down, on the same huge tree limb at noon.",
+  "instead": "She straddles the limb, leaning sideways round the trunk, crossbow shouldered and aimed steeply down at the viewer."
  },
  {
   "id": "western-kingdom/sniper-normal-b",
   "like": "soldiers/sniper-normal-a",
-  "wrong": "Same human soldier winding a windlass crossbow in a siege ditch, one eye measuring the viewer.",
-  "instead": "She rises over the wicker baskets, heavy crossbow levelled across the rim, aiming at the viewer."
+  "wrong": "Again a human siege soldier cranking a windlass crossbow in a trench, one eye on the viewer.",
+  "instead": "She rises over the wicker baskets, wound crossbow shouldered, its bolt aimed coolly at the viewer."
  }
 ]

@@ -2,25 +2,31 @@
  {
   "id": "soldiers/artillerist-elite-a",
   "like": "golems/artillerist-elite-b",
-  "wrong": "Both are squat metal mortar-creatures crouched low, spitting a round shell from the mouth, glaring sullenly in rain.",
-  "instead": "It stamps toward the viewer, one thick iron leg raised high, smoking mortar mouth tipped down at them."
- },
- {
-  "id": "soldiers/artillerist-normal-b",
-  "like": "orc-horde/artillerist-elite-b",
-  "wrong": "Both are thrilled women with a wooden rack on the shoulder, rockets screaming out, on a starry hillside.",
-  "instead": "She charges downhill, unfired rack hugged under one arm, a burning match thrust toward its fuses, shouting."
- },
- {
-  "id": "western-kingdom/artillerist-boss-b",
-  "like": "celestials/artillerist-elite-b",
-  "wrong": "Both are aloof women tilting a great round gold-framed glass, blazing a sunbeam at cloudless noon.",
-  "instead": "She strides forward shoving the mirror's wheel with one hand, other arm pointing at the viewer, beam scorching stone."
+  "wrong": "Both are squat metal mortar-bodies crouching low, belching a round shell upward and glowering at the viewer.",
+  "instead": "It charges on thick iron legs, one foot stamping high, its wide smoking mouth tipped at the viewer."
  },
  {
   "id": "gargoyles/artillerist-elite-b",
   "like": "constructs/artillerist-boss-a",
-  "wrong": "Both are low metal cannon-beasts coming straight at the viewer, jaws gaping, glow deep in the barrel throat.",
-  "instead": "It twists side-on, tail lashing, blasting fire and shot sideways from its jaws, one cold eye on viewer."
+  "wrong": "Both are low metal cannon-beasts crawling at the viewer, jaws gaping, fire glowing deep in the barrel.",
+  "instead": "Seen side-on, it whips its head round and blasts fire and shot from its jaws, tail lashing."
+ },
+ {
+  "id": "western-kingdom/artillerist-boss-b",
+  "like": "celestials/artillerist-elite-b",
+  "wrong": "Both are aloof women angling a great round gold-framed glass, white sunbeam blazing out under cloudless noon.",
+  "instead": "She strides forward, shoving the wheeled mirror ahead with one shoulder, its beam scorching the roof stones."
+ },
+ {
+  "id": "soldiers/artillerist-normal-b",
+  "like": "orc-horde/artillerist-elite-b",
+  "wrong": "Both are thrilled women with a wooden rack on the shoulder, rockets screaming out, on a night hillside.",
+  "instead": "She plants the rack upright on the ground and thrusts a burning match to its fuses, glaring."
+ },
+ {
+  "id": "zombies/artillerist-boss-a",
+  "like": "western-kingdom/artillerist-boss-a",
+  "wrong": "Both are huge men hugging a giant bronze bombard in their arms, its muzzle gaping at the viewer.",
+  "instead": "He drags the bombard behind him by its muzzle, one charred hand reaching out for the viewer."
  }
 ]

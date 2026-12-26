@@ -1,38 +1,38 @@
 [
  {
-  "id": "orc-horde/monk-normal-a",
-  "like": "greenskins/monk-elite-b",
-  "wrong": "Both are bare-handed greenskin wrestlers crouched wide with open arms in a roped mud ring.",
-  "instead": "He heaves a muddy log-thick arm down in an overhead slam at the viewer, one foot stamping forward."
- },
- {
-  "id": "northern-jarldom/monk-normal-a",
-  "like": "soldiers/monk-normal-a",
-  "wrong": "Same bare-handed wrestler in a low crouch, both open hands reaching to grab the viewer.",
-  "instead": "He charges shoulder first at the viewer, head tucked, one hand sweeping low to hook their leg."
+  "id": "southern-isles/monk-elite-a",
+  "like": "ghosts/monk-normal-a",
+  "wrong": "Both are lean barefoot acrobats upside down on their hands, legs scissoring, faces turned to the viewer.",
+  "instead": "He swings from a ship's rope, both bare feet driving at the viewer, ankle bells flying."
  },
  {
   "id": "bandits/monk-normal-a",
   "like": "ghosts/monk-boss-a",
-  "wrong": "Same cocky bare-knuckle bruiser, one wrapped fist at his jaw, the other hand beckoning the viewer.",
-  "instead": "He swings a wide, looping overhand punch down at the viewer, coat flying, sneering over his shoulder."
- },
- {
-  "id": "ghosts/monk-normal-a",
-  "like": "southern-isles/monk-elite-a",
-  "wrong": "Same barefoot male acrobat upside down on his hands, both legs scything through the air.",
-  "instead": "He drops feet first from a slack rope, both bare heels driving at the viewer, cyan light trailing."
- },
- {
-  "id": "inquisitors/monk-normal-b",
-  "like": "dragon-throne/monk-normal-b",
-  "wrong": "Same barefoot woman flying through the air in a high kick, bare sole toward the viewer.",
-  "instead": "She lunges low, swinging one rope-wrapped fist up at the viewer, scarred back arched, eyes feverish."
+  "wrong": "Both are cocky bare-knuckle bruisers, one wrapped fist at the jaw, the other hand beckoning the viewer.",
+  "instead": "He leaps off a hay bale, wrapped fist swinging down overhand at the viewer, sneering."
  },
  {
   "id": "southern-isles/monk-elite-b",
   "like": "dragon-throne/monk-elite-b",
-  "wrong": "Same calm standing woman, one open palm held out, long flowing ribbons drifting around her arms.",
-  "instead": "She whirls low over the wet sand, sweeping both palms sideways, a seawater ribbon lashing at the viewer."
+  "wrong": "Both are still, composed women holding one open palm out, with flowing ribbons or sleeves curling around them.",
+  "instead": "She sweeps both open palms down from overhead, seawater ribbons crashing toward the viewer like a breaking wave."
+ },
+ {
+  "id": "mermen/monk-boss-b",
+  "like": "celestials/monk-normal-b",
+  "wrong": "Both are composed, graceful women balanced on one leg with one open palm pushed toward the viewer.",
+  "instead": "She lunges low, both palms thrust forward together, a wall of wave spray bursting toward the viewer."
+ },
+ {
+  "id": "northern-jarldom/monk-normal-b",
+  "like": "orc-horde/monk-normal-b",
+  "wrong": "Both are cocky female boxers, chin down, throwing one straight wrapped punch at the viewer in a barn.",
+  "instead": "She rises from a crouch with a hide-wrapped uppercut, braid flying, blue amulet blazing, glaring at the viewer."
+ },
+ {
+  "id": "soldiers/monk-normal-a",
+  "like": "northern-jarldom/monk-normal-a",
+  "wrong": "Both are male wrestlers in a low crouch, open hands reaching to grab the viewer in a ring.",
+  "instead": "He charges shoulder first at the viewer, one linen-wrapped hand hooking low for their leg, grinning crookedly."
  }
 ]

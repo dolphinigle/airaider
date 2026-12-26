@@ -1,0 +1,29 @@
+[
+ {
+  "id": "fae-support-mage-boss-b",
+  "idle": "tries a glass gauntlet on over her glove",
+  "hurt": "reels as her glass armour shatters off",
+  "debuffed": "shakes her sputtering wand, one slipper lost",
+  "cry": "draws a great shining star overhead",
+  "blow": "brings her star wand down in a sparkling arc",
+  "defeated": "lies in shattered glass armour, one slipper intact"
+ },
+ {
+  "id": "fae-animal-master-normal-a",
+  "idle": "leans on his beetle, tapping its shell with switch",
+  "hurt": "flips over his beetle's back, shell cape cracking",
+  "debuffed": "clings to his plodding beetle's horn, wings limp",
+  "cry": "stands atop his beetle, hollering through cupped hands",
+  "blow": "slashes his switch forward, beetle's jaws snapping shut",
+  "defeated": "lies beside his beetle, its legs folded upward"
+ },
+ {
+  "id": "fae-berserker-elite-a",
+  "idle": "paws with one hoof, maul across his shoulders",
+  "hurt": "clutches his ringing horns, marigold cord snapping",
+  "debuffed": "hangs his head, horns too heavy to lift",
+  "cry": "drums on his maul's barrel head",
+  "blow": "sweeps his barrel maul round from the hip",
+  "defeated": "lies among his burst maul's barrel staves"
+ }
+]

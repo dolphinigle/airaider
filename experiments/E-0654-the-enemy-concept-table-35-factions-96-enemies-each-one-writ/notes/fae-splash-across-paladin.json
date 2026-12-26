@@ -1,32 +1,32 @@
 [
  {
-  "id": "dragon-throne/paladin-boss-b",
-  "like": "celestials/paladin-boss-a",
-  "wrong": "Both are radiant holy figures coming down from the sky behind a long gold lance or spear.",
-  "instead": "She stands on the stone altar, gold spear swept back behind her, open palm thrust at the viewer."
+  "id": "dragons/paladin-elite-a",
+  "like": "cultists/paladin-normal-b",
+  "wrong": "Both are shouting women driving a levelled bannered spear forward, glowing cloth streaming behind the point.",
+  "instead": "She heaves the long lance overhead in both hands, glowing standard arching above, about to smash it down."
  },
  {
   "id": "golems/paladin-elite-a",
   "like": "devils/paladin-elite-a",
-  "wrong": "Both are hulking figures swinging a massive chained censer in a wide circle, smoke trailing.",
-  "instead": "It hauls the censer back over one shoulder by its taut chain, blue smoke pouring down its chest."
+  "wrong": "Both are hulking figures swinging a massive chained censer in a circle, smoke trailing, staring sternly.",
+  "instead": "It smashes the censer into the nave floor before the viewer, chain taut, blue smoke bursting outward."
  },
  {
-  "id": "dragons/paladin-elite-a",
-  "like": "cultists/paladin-normal-b",
-  "wrong": "Both are shouting women driving forward with a levelled bannered spear, glowing cloth streaming behind the point.",
-  "instead": "She hooks her lance upward from a low crouch, glowing standard sweeping in an arc overhead."
+  "id": "dragon-throne/paladin-boss-b",
+  "like": "celestials/paladin-boss-a",
+  "wrong": "Both are radiant holy figures coming down through the sky behind a long gold spear aimed at the viewer.",
+  "instead": "She stands astride the stone altar, ripping her gold spear upward in a burning arc, fire halo blazing."
  },
  {
   "id": "elven-woods/paladin-elite-a",
   "like": "constructs/paladin-boss-b",
-  "wrong": "Both are armoured women sweeping a spear-tipped banner in a wide arc, cloth curling around them.",
-  "instead": "She leaps over broken spears, bladed standard drawn back in both hands to stab, banner trailing."
+  "wrong": "Both are armoured women sweeping a banner-spear in a wide arc, the cloth curling around them.",
+  "instead": "She leaps over broken spears, standard gripped high in both hands, its blade stabbing down, banner trailing above."
  },
  {
-  "id": "devils/paladin-elite-b",
-  "like": "celestials/paladin-normal-b",
-  "wrong": "Both are women striding at the viewer, heavy one-handed weapon idle, glow spilling from a chalice.",
-  "instead": "She whips her silver morning star down from overhead, black chalice held tight against her breastplate."
+  "id": "western-kingdom/paladin-boss-a",
+  "like": "elven-woods/paladin-boss-a",
+  "wrong": "Both are lordly armoured men standing behind a huge point-down sword, looking down at the viewer.",
+  "instead": "He strides down the throne steps, broadsword chopping down one-handed, his other palm blazing gold."
  }
 ]
