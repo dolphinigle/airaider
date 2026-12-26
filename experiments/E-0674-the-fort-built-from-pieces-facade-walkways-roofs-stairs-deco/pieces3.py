@@ -105,6 +105,18 @@ def lit(a, z, g):   # tier 3 on: the lit windows found in the picture itself, fo
         w, h_ = (o[1].stop-o[1].start)/z, (o[0].stop-o[0].start)/z; x, y = (o[1].start+o[1].stop)/2, (o[0].start+o[0].stop)/2
         if w > 60 and h_ > 60 and (m[o] & (lab[o] == n+1)).mean() > .3 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round(y/z-g['oy']), round(min(max(w, h_)*.8, 420) if max(w, h_)*.8 > 170 else 170)])
     return W_
+def under(a, g, z, left):   # below the foot only the end brackets stay, each whole as it was drawn, in front of the wall's corner (point 2860: a straight and a slanting cut had sliced them since tier 1, and the designer saw "roof clipping"); anything else that hangs there hides the rooms
+    n = g['n']*W; top = round((FOOT+g['oy'])*z); al = a[..., 3] > 60; X = lambda v: round((v+g['ox'])*z); K = np.zeros(al[top:].shape, bool); xs = np.arange(a.shape[1])
+    if left: K[:, :max(0, X(-40))] = 1
+    K[:, max(0, X(n+40)):] = 1
+    for side in ([-1] if left else [])+[1]:
+        for t in (6, 10, 16, 24, 34, 46, 60, 80):   # the bracket is let go of the foot as high up as it stands alone
+            lab, k = N.label(al[top+round(t*z):], np.ones((3, 3))); B = [(o[1].start, o[1].stop, o[0].stop-o[0].start, m+1) for m, o in enumerate(N.find_objects(lab))]; B = [b for b in B if b[2] > 18*z and (b[0] < X(60) if side < 0 else b[1] > X(n-60))]
+            if B and max(b[1]-b[0] for b in B) < 640*z: break
+        for u, v, h, m in B:
+            if v-u >= 640*z: K |= ((xs < X(180)) if side < 0 else (xs > X(n-180)))[None]; continue
+            K[round(t*z):] |= lab == m; K[:round(t*z)+1] |= ((xs >= u) & (xs < v) & (lab[:3] == m).any(0))[None]
+    a[top:][~N.binary_dilation(K, iterations=2)] = 0; return a
 def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, its own part of it, its timber's colour, and what is lit on it
     i, g, want, snow = q; s0 = g.get('sheet', i); new = os.path.exists(f'{H}/raw/pics/{s0}s{snow}.png'); s = s0+'s'+snow if new else s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
     if not s or not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
@@ -119,8 +131,7 @@ def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, i
         ex = lambda m: (lambda k: (k[0], k[-1]))(np.flatnonzero(m[y-5:y+5].mean(0) > .5)); (p0, p1), (d0, d1) = ex(pm), ex(dm); r = (d1-d0)/(p1-p0) if abs(d0-p0)+abs(d1-p1) > 6 else 1
         X0, X1 = round((60+g['ox'])*z), round((g['n']*W-60+g['ox'])*z); Y = lambda v: round((v+g['oy'])*z); cov = dm[:, X0:X1].mean(1); foot = max((y+1 for y in range(Y(-160), min(Y(170), len(cov))) if cov[y] >= .93), default=Y(98)); dy = foot-Y(FOOT)   # the timber foot ends FOOT under the top of the room, just over the ceiling beam; what hung below it is cut (the designer: it hides the rooms)
         print(i+snow, 'widened', round(1/r, 3), 'foot moved', round(-dy/z)); im = im.transform(im.size, Image.AFFINE, (r, 0, d0-p0*r if r != 1 else 0, 0, 1, dy), Image.BICUBIC)
-        a = np.asarray(im).copy(); yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]; ux, uy = xx/z-g['ox'], yy/z-g['oy']; out = np.maximum(-40-ux, ux-g['n']*W-40)   # beside the walls only the bracket under the eave stays
-        a[(uy > FOOT) & ((out < 0) | (uy > FOOT+152-.6*out))] = 0; im = Image.fromarray(a, 'RGBA')
+        im = Image.fromarray(under(np.asarray(im).copy(), g, z, j[0] == 'c'), 'RGBA')
     f = lambda x, y: ((x+g['ox'])*z, (y+g['oy'])*z); b = (round(f(200, 0)[0]), round(f(0, 46)[1]), round(f(g['n']*W-200, 0)[0]), round(f(0, 92)[1])); have = med(im, b); a = np.asarray(im).astype(float); k = 1 if late or s != s0 else np.clip(want/have, .85, 1.18); a[..., :3] = np.clip(a[..., :3]*k, 0, 255); im = Image.fromarray(a.astype('uint8'), 'RGBA'); c = im.getbbox(); n = late+{'c': 'crown', 'l': 'slope', 'v': 'vale'}[j[0]] + f"-{g['n']}" + ('b' if i[-1] == 'b' else '')+snow
     im.crop(c).save(f'{O}/{n}.webp', quality=94, method=4)
     p = a; q = np.asarray(Image.open(f'{H}/raw/plan/{s0}.png' if os.path.exists(f'{H}/raw/plan/{s0}.png') else f'{H}/raw/plan/{s0}p.png').convert('RGB')).astype(int); lab, _ = N.label(np.abs(q-[240, 200, 90]).sum(-1) < 40); W_ = []   # the windows stand where the plan has its glass
