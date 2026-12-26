@@ -25,6 +25,6 @@ C = {
 "Gargoyle in the ivy": ("A howling stone gargoyle caught in thick green ivy, which squeezes it so hard that its wings already crack.", "Only a heap of broken stone lies there, the green ivy growing over it.", 1.3),
 "Glowing incense burner": ("A silver incense burner as big as a barrel, swinging wildly on chains in an iron frame, red-hot coals flying out of it.", "The silver incense burner hangs in its iron frame cold and dark, without a single spark.", 1.9),
 "Screaming crow": ("A black crow as big as a goose on a stone cross, screaming with its beak wide open and its wings spread.", "The big crow sits on the cross in silence, a lump of brown toffee sticking its beak together.", 1.6),
-"Waking gargoyle": ("A horned stone gargoyle on a stone base, just waking up with glowing yellow eyes. One arm is already alive and slashes far out with long claws.", "The horned gargoyle crouches on its base, all grey stone again, its eyes dark and its claw stiff.", 1.6),
+"Waking gargoyle": ("A horned stone gargoyle on a stone base, just waking up with glowing yellow eyes. One arm is already alive and slashes far out with long claws.", "The horned gargoyle crouches on its base, all grey stone again, its eyes dark and its claw stiff.", 1.6, "figure"),
 "Angel in the doorway": ("A stone angel kneeling in an open stone archway, her great wings spread across it like a closed gate.", "The stone angel kneels at one post of the archway, her wings folded on her back, and the arch is open.", 2.1),
 }

@@ -23,7 +23,7 @@ C = {
 "Swan with a necklace": ("A proud white swan sitting on a nest of reeds, a lady's diamond necklace around its long neck.", "The swan sits on its nest with a bare neck and its eyes half closed.", .75),
 "Armchair by a stove": ("A soft red armchair beside a little iron stove with a steaming kettle on it.", "The stove has gone out, the kettle is empty, and the cushion of the red armchair is flat.", .8),
 "Vampire in a boat": ("A pale vampire guard with fangs, fast asleep in a black boat shaped like a coffin. The boat stands on a steep wooden slipway, held by one thin rope to a post.", "The slipway is empty, with only the loose rope hanging down from its post.", 1.2),
-"Swarm of bats": ("A hollow dead tree, a dense swarm of black bats with sharp little teeth pouring out of it.", "The dead tree stands bare, without a single bat.", 1.8, "thing"),
+"Swarm of bats": ("A hollow dead tree, a dense swarm of black bats with sharp little teeth pouring out of it.", "The dead tree stands bare, without a single bat.", 1.8, "figure"),
 "Wailing ghost": ("The pale, see-through ghost of a woman in a dripping wet gown, wailing loudly and ringing a big ferry bell on a post with both hands.", "The bell hangs still, and she stands beside it with a small smile, drying her eyes with a handkerchief.", 1.4),
 "Grabbing willow": ("A crooked willow with an angry face in its bark, whipping its long branches out like arms.", "The willow stands still with a grumpy face, its long branches cut short.", 1.9),
 "Wall of fog": ("A wall of thick white fog between two tall stone swans, pale hands reaching out of it.", "The two stone swans stand alone, and the air between them is clear.", 1.9),

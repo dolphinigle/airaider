@@ -7,7 +7,7 @@ R = {
 "Hollow of broken angels": "A hollow of soft white moss where huge broken marble angels lie half sunk in the ground, a head here and a wing there. Silver ferns and pale mushrooms.",
 "Grove of swings": "Tall white trees with a long row of white wooden swings hanging from their branches on golden ropes. Silver leaves, white flowers and a marble bench.",
 "Mirror pond": "A round pond as smooth as a mirror, the white trees around it standing upside down in the water. White water lilies, reeds and silver leaves.",
-"Owl hole trees": "Thick old white trees with dozens of round owl holes in their trunks and white owls looking out. Drifts of white feathers, gnarled roots and silver leaves.",
+"Owl hole trees": "Thick old white trees with dozens of round owl holes in their trunks. Drifts of white feathers, gnarled roots and silver leaves.",
 "Chapel of living trees": "A small open chapel whose pillars and pointed arches have grown from living white trees, with a roof of silver leaves. A mossy marble altar and wooden benches.",
 "White root cliff": "A grey cliff with the white roots of the trees above running down it like a frozen waterfall. Silver moss, fallen rocks and small dark hollows.",
 "Great marble angel": "A wide glade with a marble angel as high as a castle, its spread wings reaching over the treetops. White trees, silver grass and ivy on its robe.",

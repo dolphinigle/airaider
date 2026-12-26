@@ -25,6 +25,6 @@ C = {
 "Two handcuffed guards": ("Two red-skinned devil guards with horns, handcuffed to each other around a thick stone post, tugging in opposite directions. Their axes lie on the ground.", "They hug the stone post from both sides, all four hands locked together, and sulk.", None),
 "Punching filing cabinet": ("A tall iron filing cabinet, its long heavy drawers shooting far out by turns like punching fists.", "All the drawers of the iron cabinet are shut, a little key in its lock.", 1.5),
 "Devil lawyer": ("A thin red devil with horns in a black gown, a long paper list in his hand, blowing a silver whistle with puffed cheeks.", "He holds a finger to his lips, his long list rolled up under his arm and the silver whistle on the ground.", None),
-"Blindfolded stone lady": ("A living stone statue of a blindfolded woman in a long robe, swinging a long sword in a wide sweep.", "The stone woman stands still without her blindfold, the sword lowered, and looks rather embarrassed.", 1.4),
+"Blindfolded stone lady": ("A living stone statue of a blindfolded woman in a long robe, swinging a long sword in a wide sweep.", "The stone woman stands still without her blindfold, the sword lowered, and looks rather embarrassed.", 1.4, "figure"),
 "Fallen stone hammer": ("A fallen judge's hammer of black stone, as long as a wagon and higher than a person.", "The black stone hammer lies there in two halves, with a wide gap between them.", 1.3),
 }

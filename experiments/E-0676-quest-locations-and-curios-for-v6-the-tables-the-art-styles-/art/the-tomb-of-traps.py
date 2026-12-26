@@ -25,6 +25,6 @@ C = {
 "Row of stone guards": ("Six stone guards with big axes, asleep on their feet in one long row, leaning close behind each other like dominoes.", "All six stone guards lie on top of each other in a row, broken in pieces.", 1.1),
 "Pillar of four faces": ("A square stone pillar with four grinning faces, green poisoned darts flying out of their open mouths.", "All the open mouths of the stone pillar are stuffed full, and no dart comes out.", 1.8),
 "Candle under a rope": ("A wooden frame in which a heavy stone hangs by a rope over a big bronze gong. A burning candle has almost burnt the rope through, its last threads snapping.", "The candle is out, and the heavy stone still hangs above the bronze gong.", 1.8),
-"Stone reaper": ("A hooded stone reaper on a round turning plate, swinging a huge steel scythe in a wide sweep.", "The stone reaper stands still with an empty wooden handle, the steel blade lying at his feet.", 1.7),
+"Stone reaper": ("A hooded stone reaper on a round turning plate, swinging a huge steel scythe in a wide sweep.", "The stone reaper stands still with an empty wooden handle, the steel blade lying at his feet.", 1.7, "figure"),
 "Door with scales": ("A shut stone door in a heavy frame, big bronze scales fixed beside it. A stone heart weighs down one pan, and the other is empty.", "The stone door stands open in its frame, and the two pans of the bronze scales hang level.", 2.1),
 }

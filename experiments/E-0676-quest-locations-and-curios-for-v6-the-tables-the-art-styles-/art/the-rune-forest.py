@@ -24,7 +24,7 @@ C = {
 "Warm rune boulder": ("A round grey boulder with an orange rune glowing on it like embers, thick furs spread around it.", "The boulder is grey and dark, the furs around it pressed flat.", 1.1),
 "Shining rune stone": ("A tall standing stone with a sword and a winding band of runes carved into it, warm golden light streaming from every rune.", "The stone stands there grey and plain, all its runes dark.", 2.0),
 "Exploding rune": ("A dry tree stump with one big red rune on it, exploding in a burst of fire and flying, burning wood.", "The dry stump has only a pale, fresh cut where the rune was. Nothing burns.", 1.1),
-"Shouting old fir": ("The broken trunk of an old fir with a cross face in its bark, its mouth wide open in a loud shout.", "The face in the bark smiles with closed eyes and closed mouth.", 2.2, "thing"),
+"Shouting old fir": ("The broken trunk of an old fir with a cross face in its bark, its mouth wide open in a loud shout.", "The face in the bark smiles with closed eyes and closed mouth.", 2.2),
 "Hopping log": ("A thick log with a glowing blue rune on it, hopping along on its end and thumping down hard, clods of earth flying up.", "The log lies still on its side, a bare patch where the rune was.", 1.3),
 "Gate with rune wheels": ("A gate of thick logs between two posts, locked by three wooden wheels with runes around their edges.", "The gate stands wide open between its two posts.", 2.1),
 }

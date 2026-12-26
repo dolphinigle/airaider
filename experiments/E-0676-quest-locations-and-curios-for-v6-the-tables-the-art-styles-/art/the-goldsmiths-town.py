@@ -1,7 +1,7 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
 "Golden key gate": "The stone gate of a rich hill town, a golden key as long as a cart hanging over its arch and smoking chimneys behind it. Red banners, iron lanterns and tiled roofs.",
-"Street of glowing doors": "A steep narrow street of brick houses, a small furnace glowing behind every half-open door, under a forest of crooked chimneys. Golden shop figures, steps and coal buckets.",
+"Street of glowing doors": "A steep narrow street of brick houses, a small furnace glowing behind every half-open door, under a forest of crooked chimneys. Iron lanterns, steps and coal buckets.",
 "Lockmaker's smithy": "A brick smithy open to the street, with a big glowing forge and half-finished iron strongboxes stacked up to the roof. Giant keys on hooks, an anvil and files.",
 "Red glass workshop": ("A round brick workshop around a furnace shaped like a beehive, with bowls and bottles of ruby-red glass on every shelf. Blowpipes, tongs and water buckets.", "the glowing furnace"),
 "Jeweller's shop": ("A small elegant shop with black velvet walls, tall mirrors and glass cases full of rings and chains. Velvet stools, golden trim and jewelled crowns.", "small crystal lamps"),

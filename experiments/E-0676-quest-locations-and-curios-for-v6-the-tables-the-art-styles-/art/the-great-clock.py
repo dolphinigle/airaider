@@ -26,6 +26,6 @@ C = {
 "Two duelling clock knights": ("Two clockwork knights on a round turning stand, knocking big dents into each other with their hammers.", "Both knights lie on the round stand in one heap of gears, springs and dented armour.", 1.4),
 "Whipping clock spring": ("A broken coil of blue steel in a cracked iron frame, its long loose end whipping wildly far out through the air.", "The steel coil hangs wide, loose and still in its cracked iron frame.", 1.1),
 "Nearly empty hourglass": ("A tall hourglass in a brass frame covered with small alarm bells, the last grains of its red sand running out.", "The top of the tall hourglass is full of red sand again, and the bells are still.", 2.0),
-"Clockwork spider": ("A brass spider as big as a table with glowing red eyes and a key in its back, stabbing forward with its sharp front legs.", "The brass spider lies on its back with its legs folded over its belly, and its eyes are dark.", 1.0),
+"Clockwork spider": ("A brass spider as big as a table with glowing red eyes and a key in its back, stabbing forward with its sharp front legs.", "The brass spider lies on its back with its legs folded over its belly, and its eyes are dark.", 1.0, "figure"),
 "Fallen clock hand": ("A giant black iron clock hand, as broad as a door and as long as a wagon, fallen and standing on its edge like a wall.", "The iron clock hand lies there in two pieces, with a gap between them wide enough to walk through.", 1.2),
 }

@@ -5,7 +5,7 @@ R = {
 "Brickyard": "Endless rows of white clay bricks drying in front of round kilns as high as houses. Wooden brick moulds, heaps of straw and wheelbarrows.",
 "Foot of the tower": "The bottom of a huge curved wall of white stone, with a row of arched gates and wooden scaffolds up its side. Ladders, ropes and stacked blocks.",
 "Hall of arches": ("A dim round hall with three rows of white stone arches one above the other, like the inside of an arena. Dusty scaffolds, heaps of rubble and stacked bricks.", "torches between the arches"),
-"Ramp around the tower": "A broad stone ramp winding up the outside of a white tower, with a low wall and the desert far below. An ox cart with bricks, and wooden props.",
+"Ramp around the tower": "A broad stone ramp winding up the outside of a white tower, with a low wall and the desert far below. A handcart with bricks, and wooden props.",
 "Village on the tower": "A wide ledge high on a white tower with little mud houses, bean beds and washing lines, open sky beyond its edge. Clay ovens, water jars and ladders.",
 "Architects' hall": ("A high bright hall with drawings as big as sails on its walls and a row of wooden model towers. Drawing tables, long rulers and rolled-up plans.", "hanging oil lamps"),
 "Crane terrace": "A white stone terrace high in the sky with giant wooden cranes, pulley wheels and ropes as thick as arms. Hanging stone blocks, treadwheels and heaps of bricks.",

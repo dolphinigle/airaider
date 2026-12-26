@@ -25,6 +25,6 @@ C = {
 "Drake in the dinner bowl": ("A fat green drake, a small dragon asleep on its back in a golden bowl as big as a bathtub, its belly round, gnawed bones all around.", "The drake snores in the golden bowl with red cheeks, its snout tied shut with a big white napkin.", .9),
 "Dancing swords": ("Five enchanted swords in a row, whirling on their points with blue sparks and slashing in all directions.", "The five swords lie still in a heap on the ground.", 1.2),
 "Shouting harp": ("A golden harp with a woman's head, her eyes angry and her mouth wide open, shouting at the top of her voice. Its strings shake.", "The golden woman smiles with her eyes and her mouth closed, and the strings of the harp are still.", 1.2),
-"Chest that bites": ("A wooden treasure chest come to life, leaping forward with long sharp teeth in its open lid and a thick red tongue.", "Two leather belts hold the lid of the chest shut, the tip of the red tongue hanging out.", .8, "thing"),
+"Chest that bites": ("A wooden treasure chest come to life, leaping forward with long sharp teeth in its open lid and a thick red tongue.", "Two leather belts hold the lid of the chest shut, the tip of the red tongue hanging out.", .8, "figure"),
 "Golden barred gate": ("A gate of thick golden bars with a heavy lock, between two stone posts.", "The golden bars are bent wide apart, with an opening big enough to walk through.", 2.0),
 }

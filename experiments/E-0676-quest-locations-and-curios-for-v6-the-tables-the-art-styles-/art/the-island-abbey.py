@@ -9,7 +9,7 @@ R = {
 "Starry chapel": ("A small castle chapel with a blue vault full of golden stars, knights' shields on its walls and a carved stone altar. Wooden pews and silver candlesticks.", "the candles on the altar"),
 "Crypt of thick pillars": ("A dark low crypt with round stone pillars as thick as old oaks, pools of sea water between them. Stone coffins, seaweed and barnacles.", "candles in iron stands"),
 "Abbey treasure room": ("A vaulted stone room with barred cupboards full of golden crosses, crowns and silver heads of saints. Iron-bound chests and velvet cushions.", "hanging silver lamps"),
-"Gull terrace": "A high open terrace with a stone railing and a row of weathered stone saints, the wide grey sea far below. Gulls on the statues, their nests and tufts of sea grass.",
+"Gull terrace": "A high open terrace with a stone railing and a row of weathered stone saints, the wide grey sea far below. Empty gull nests, lichen and tufts of sea grass.",
 "Church of sea light": ("A very high white stone church whose tall clear windows are full of sky and sea. Slender pillars, wooden pews and a plain white altar.", "rows of tall white candles"),
 "Golden angel spire": "The flat lead roof below an abbey's tall stone spire, an enormous golden angel raising its sword at the very top. Stone gargoyles, pinnacles and carved railings.",
 }
@@ -17,7 +17,7 @@ C = {
 "Donation box with a hand": ("An iron donation box on a stone pillar, so full that gold coins stick out of its slot, an iron hand on top held out for more.", "The front of the iron box stands open and it is empty, the iron hand still held out on top.", 1.4),
 "Wooden whale with a box": ("A carved wooden whale as big as a rowing boat, holding a small locked box tight between its wooden teeth.", "The mouth of the wooden whale is wide open, and the box is gone.", 1.1),
 "Woman counting sand": ("A tired catfolk woman at a heap of sand, counting the grains into a glass jar with tweezers and looking up with pleading eyes.", "She sits on top of the heap of sand and laughs, the glass jar turned over beside her.", None),
-"Feather seller": ("A sly man with a tray of white feathers and a wire halo on his hat, a half-bald, angry goose under his arm.", "He stands with his neck and both wrists locked in a wooden yoke, the half-bald goose sitting proudly at his feet.", None),
+"Feather seller": ("A sly man with a tray of white feathers, a half-bald, angry goose under his arm.", "He stands with his neck and both wrists locked in a wooden yoke, the half-bald goose sitting proudly at his feet.", None),
 "Shining sea thistle": ("A tall sea thistle growing out of a heap of round stones, its big fluffy heads shining like silver silk.", "Only the bare green stalks of the thistle are left on the heap of stones.", 1.3),
 "Butter sheep": ("A life-size sheep carved out of yellow butter, standing on a small wooden cart with a wreath of flowers around its neck.", "Only four yellow butter feet and the wreath are left on the small wooden cart.", 1.0),
 "Winged treasure chest": ("A white treasure chest with two golden wings folded tightly over its lid, held shut by a golden clasp.", "The golden wings are spread wide, the lid is open and the white chest is empty.", .8),

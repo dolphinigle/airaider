@@ -25,6 +25,6 @@ C = {
 "Melting clay general": ("A huge clay general stuck in a stone basin of water, his legs melting into brown mud. His sword arm is just dropping off, and he looks horrified.", "Only a heap of wet brown mud is left in the basin, with his helmet lying on top.", 1.8),
 "Emperor's curse tablet": ("A tall red stone tablet carved with golden squiggles, which fly out of it like burning arrows.", "The golden squiggles stand still in neat rows on the red stone, cold and dull.", 2.0),
 "Sorceress with a brush": ("A court sorceress in eastern silk, painting the eyes on a sitting clay soldier with a long brush. One finished eye already glows, and his hand lifts his sword.", "She leans back with a smile, the brush behind her ear. The clay soldier sits there stiff, with one dull eye.", None),
-"Waking clay warrior": ("A cracked clay warrior in painted eastern armour, his eyes glowing, swinging his bronze sword in a wide stroke.", "He stands stiff and still, his eyes shut and his sword lowered.", 1.1),
+"Waking clay warrior": ("A cracked clay warrior in painted eastern armour, his eyes glowing, swinging his bronze sword in a wide stroke.", "He stands stiff and still, his eyes shut and his sword lowered.", 1.1, "figure"),
 "Heap of broken soldiers": ("A high heap of broken painted clay soldiers, all arms, legs, helmets and heads, piled up like a wall.", "Patched clay soldiers stand upright in two neat lines, with a wide open way between them.", 1.7),
 }

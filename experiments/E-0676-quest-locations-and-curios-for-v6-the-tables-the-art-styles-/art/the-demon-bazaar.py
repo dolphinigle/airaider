@@ -25,6 +25,6 @@ C = {
 "Imp in a bottle": ("An angry little red imp with horns in a giant corked glass bottle, beating a straw doll of a slaver with a whip to pieces.", "The bottle is open. The imp sits on top of it, grinning, both fists raised.", 1.1),
 "Crate of fire frogs": ("An open wooden crate of fat red frogs, all belching together, their flames shooting out in one long row.", "The red frogs sit in the crate with closed mouths and closed eyes, without a flame.", .7),
 "Crier with three mouths": ("A fat red demon with horns and three big mouths in his face, all wide open, his chest swollen with breath for a shout.", "He stands there with all three mouths shut tight and fat cheeks, and nods.", None),
-"Living whip": ("A long black leather whip on an iron stand, alive like a snake, lashing out with its hissing tip.", "The whip hangs down from its iron stand, limp and dead.", 1.4),
+"Living whip": ("A long black leather whip on an iron stand, alive like a snake, lashing out with its hissing tip.", "The whip hangs down from its iron stand, limp and dead.", 1.4, "figure"),
 "Soul toll collector": ("A red-skinned demon woman with horns before a high, shut, red iron gate, holding out an empty glass jar.", "The red iron gate stands wide open, and she smiles at a small light in her jar.", 1.7),
 }

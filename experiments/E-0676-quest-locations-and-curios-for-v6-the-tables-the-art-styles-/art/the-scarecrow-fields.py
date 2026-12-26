@@ -25,6 +25,6 @@ C = {
 "Scarecrow angel": ("A white scarecrow with big straw angel's wings on a pole, golden light streaming from its spread hands.", "The scarecrow angel hangs on its pole as plain straw, and its light has gone out.", 1.9),
 "Wild threshing drum": ("A big wooden drum with iron teeth on a cart, whirling wildly on its leather belt. Sharp splinters shoot out of it in all directions.", "The drum stands still on its cart, its torn belt hanging down.", 1.5),
 "Crow on a scarecrow": ("A big black crow with red eyes, screaming on the hat of a scarecrow. Below it a zombie already pushes his head and arms out of the earth.", "The crow sits there in silence with a corn cob stuck in its beak, and the earth below is smooth.", 1.9),
-"Walking scarecrow": ("A ragged scarecrow with burning eyes, striding away from its empty post and slashing wildly with a rusty sickle in each straw hand.", "The scarecrow hangs limp on its post with dark eyes, and the two sickles lie on the ground.", 1.8),
+"Walking scarecrow": ("A ragged scarecrow with burning eyes, striding away from its empty post and slashing wildly with a rusty sickle in each straw hand.", "The scarecrow hangs limp on its post with dark eyes, and the two sickles lie on the ground.", 1.8, "figure"),
 "Wall of black corn": ("A solid wall of black corn, its stalks as thick as arms and grown tightly together.", "The wall of black corn has a wide gap in it, cut black stalks lying on the ground.", 2.2),
 }

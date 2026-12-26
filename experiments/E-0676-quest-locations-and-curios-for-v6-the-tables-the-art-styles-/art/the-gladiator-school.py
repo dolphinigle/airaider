@@ -25,6 +25,6 @@ C = {
 "Old fighting teacher": ("An old man with an eyepatch, knocking the whip out of the hand of a straw dummy dressed as a slaver with a clever stroke of his wooden sword.", "He bows with a satisfied smile. The straw slaver lies in two halves beside him.", None),
 "Swinging spiked sandbags": ("Four heavy sandbags full of iron spikes, swinging to and fro on ropes from a high wooden frame.", "The four spiked sandbags lie still on the ground beside the bare wooden frame.", 2.1),
 "Gladiator with iron gloves": ("A huge gladiator, banging together two spiked iron gloves as big as buckets. An elf man in a feathered hat is still lacing them up for him.", "The laces of both iron gloves are tied together in one knot. The huge gladiator tugs at them in vain with a red face.", None),
-"Spinning training dummy": ("A wooden training dummy spinning wildly on its post, two iron balls whirling from its arms on long chains.", "The wooden dummy stands still, its two iron balls hanging straight down.", 1.3),
+"Spinning training dummy": ("A wooden training dummy spinning wildly on its post, two iron balls whirling from its arms on long chains.", "The wooden dummy stands still, its two iron balls hanging straight down.", 1.3, "figure"),
 "Wall of old shields": ("A high wall of rusty old shields, nailed together between two stone pillars.", "The middle shields lie on the ground, with a wide gap in the wall between the pillars.", 1.8),
 }

@@ -8,7 +8,7 @@ R = {
 "Beast armour cave": ("A dry cave with iron helmets, leg plates and saddles on its walls, each big enough for an elephant. Ladders, chains and oil jars.", "lanterns between the armour"),
 "Trampled training cave": ("A wide cave with trampled wooden castles and flattened straw soldiers, a hole in its roof. Splintered posts, giant paw prints and torn flags.", "a broad beam through the roof hole"),
 "Beast washing cave": ("A bright cave with a waterfall splashing into a wide pool, among high wooden stands with ladders and soap tubs. Giant brushes, foam and wet ropes.", "many lamps on the wooden stands"),
-"Dung cave": ("A steaming brown cave with hills of dung, shovels stuck in them and pale mushrooms growing all over. Wheelbarrows, straw and wooden planks.", "the pale glow of the mushrooms"),
+"Dung cave": ("A steaming brown cave with hills of muck and straw, shovels stuck in them and pale mushrooms growing all over. Wheelbarrows, straw and wooden planks.", "the pale glow of the mushrooms"),
 "Pit ledge": ("A broad rock ledge over a round black pit, a dozen huge iron chains hanging down into the dark. Winches, iron rings and scratched stone.", "torches around the pit"),
 "Monster gate": ("A cavern with a double iron gate as high as a cathedral, full of dents bulging outwards. Giant bolts, thick chains and fallen rocks.", "iron fire bowls beside the gate"),
 "Lair of the biggest beast": ("A gigantic cave with a nest made of whole trees, crushed wagons and a church roof, and one broken chain. Huge bones and clumps of fur.", "glowing red cracks in the rock"),

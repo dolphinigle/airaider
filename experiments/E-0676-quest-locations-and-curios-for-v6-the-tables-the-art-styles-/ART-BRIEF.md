@@ -18,7 +18,7 @@ A fantasy game's quest places. The first table is done and accepted: every room 
 - "Before" must show why something must be done or what there is to gain.
 - "After" says what has changed, as the row's AFTER says: the prize is gone, the way is open, the captive is bound. It must work as a picture of its own: name what still stands there. It must fit every skill of the row, so do not show how it was done.
 - A thing that bars the way: do not say that it lies slantwise or across the road, the code does. Name what holds it at each end when there is something (two posts, two rocks).
-- A talking or living THING that bars the way or is a trap (a door with a face, a mirror, a tree) is no figure: add `"thing"` as a fourth part: `("before", "after", 2.0, "thing")`.
+- A talking or living THING that bars the way or is a trap (a door with a face, a mirror, a tree) is no figure: add `"thing"` as a fourth part: `("before", "after", 2.0, "thing")`. A trap that is a living statue, a scarecrow, a creature of clockwork or bones gets `"figure"`: it stands upright, and only what it swings or throws crosses the way.
 - People are grown adults: their people, build, clothes and mood in a few words. Peoples only as "wolfkin man", "catfolk woman", "dragonkin men", and also "fairy woman", "merfolk man", "sharkfolk men": the word man, men, woman or women right after it, for the code puts in how they look. Never describe their ears, fur, horns or faces.
 - Restraints are iron, rope, hide, wood or cloth. No children, no animals' young, no droppings, nothing sexual.
 - Never a name of the row's skill, and no words like "the heroes", "the squad", "the game".

@@ -24,7 +24,7 @@ C = {
 "Clown with a soup tray": ("A big orc man dressed as a clown with a red nose, sitting on a trunk. Kindly he holds out a tray of hot soup and cream cakes, rolls of bandage in his pocket.", "He sits on the trunk laughing with his head thrown back, his tray empty and his pocket too.", None),
 "Tangled puppet guards": ("Two armed wooden puppet guards on a stand, hopelessly tangled up in their own glowing threads and hitting each other on the head.", "Both wooden puppets lie under the stand in a heap of loose arms, legs and heads.", 1.5),
 "Fire-breathing stage dragon": ("A green stage dragon of wood and paper on little wheels, real fire roaring out of its mouth.", "The stage dragon's mouth is black and cold, with one thin wisp of smoke.", 1.5),
-"Haunted puppet knight": ("A life-size wooden puppet knight without any threads, its eyes glowing green, swinging a real steel sword in a wide sweep.", "The wooden knight sits slumped on the ground with hanging arms and dark eyes, the sword beside it.", 1.1),
+"Haunted puppet knight": ("A life-size wooden puppet knight without any threads, its eyes glowing green, swinging a real steel sword in a wide sweep.", "The wooden knight sits slumped on the ground with hanging arms and dark eyes, the sword beside it.", 1.1, "figure"),
 "Angry critic": ("A catfolk woman in evening dress, sitting on a red theatre seat. Furiously she blows a whistle and points ahead with an outstretched arm.", "She sits on the red seat clapping with shining eyes, the whistle forgotten in her lap.", None),
 "Painted brick wall": ("A high stage wall of wooden boards painted like red bricks, propped up on wooden feet.", "The painted wall has a real wooden door in it now, standing wide open.", 2.3),
 }

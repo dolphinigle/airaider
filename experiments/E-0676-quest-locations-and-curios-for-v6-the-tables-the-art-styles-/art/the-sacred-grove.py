@@ -26,5 +26,5 @@ C = {
 "Slamming tree roots": ("Thick tree roots rearing up out of the ground like snakes and slamming down hard, clods of earth flying.", "The thick roots lie flat and still, pinned to the ground with wooden pegs.", 1.6),
 "Singing drunk druid": ("A woman in a green druid's robe with a crooked crown of leaves, sitting beside a wine jug and singing loudly. Small angry spirits of leaves wake up around her.", "She sits there silent and embarrassed, one hand on her forehead, the empty jug lying beside her.", None),
 "Bramble boar": ("A big boar made of thorny brambles, charging with its head low and its long thorns pointing forward.", "The bramble boar stands there chewing happily, its nose deep in a heap of acorns.", 1.1),
-"Talking tree": ("A broad old tree with a grumpy bearded face in its bark, its two thick branch arms crossed before it.", "The old tree smiles and holds both branch arms high, the way under them open.", 2.2, "thing"),
+"Talking tree": ("A broad old tree with a grumpy bearded face in its bark, its two thick branch arms crossed before it.", "The old tree smiles and holds both branch arms high, the way under them open.", 2.2),
 }

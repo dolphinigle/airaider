@@ -25,6 +25,6 @@ C = {
 "Headless skeleton": ("A skeleton guard without a head, crawling around helplessly with groping hands, its spear on the ground. Behind its back its own skull grins out of an open wooden crate.", "The crate is shut tight. The skeleton sits beside it without a head, its spear broken in two.", .65),
 "Rats with knotted tails": ("A heap of furious black rats with bared teeth, tumbling over each other, their long tails tied together in one big knot.", "The black rats sit side by side with free tails, quietly cleaning their whiskers.", .5),
 "Shouting skulls": ("A wooden shelf on four legs with nine skulls on it, all shouting at once with wide open jaws.", "All nine skulls sit silent on their shelf, their jaws pressed tightly together.", 1.3),
-"Bone spider": ("A spider as big as a horse, put together from skulls and long arm bones, stabbing down with its sharp front legs.", "Only a still heap of skulls and long bones is left.", 1.4),
+"Bone spider": ("A spider as big as a horse, put together from skulls and long arm bones, stabbing down with its sharp front legs.", "Only a still heap of skulls and long bones is left.", 1.4, "figure"),
 "Heap of fallen skulls": ("A heap of hundreds of skulls and bones, slid down into one bank higher than a person, without a gap.", "The skulls stand stacked in two neat walls, with a clear path between them.", 1.5),
 }

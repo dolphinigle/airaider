@@ -25,6 +25,6 @@ C = {
 "Angel in a mirror": ("A tall mirror with a bright heaven behind the glass, a kind angel with white wings leaning out of it, golden light streaming from her open hands.", "The angel is gone, and behind the dim glass of the mirror there are only quiet white clouds.", 1.5),
 "Mirror full of fire": ("A tall mirror with a volcano behind the glass, a stream of fire and burning stones shooting out of it.", "A thick wet cloth covers the whole mirror, and no fire comes out.", 1.5),
 "Mirror full of guards": ("A catfolk woman in a guard's armour before a tall golden mirror. Two more guards just like her climb out of the glass with their swords drawn.", "One guard stands there alone and silent, and her two doubles are back behind the glass of the mirror.", 1.5),
-"Crocodile in a mirror": ("A golden mirror with a green swamp behind the glass, a huge crocodile leaning halfway out of it and snapping its jaws.", "The mirror's glass is whole and smooth, and the crocodile lies far back in the swamp behind it.", 1.5, "thing"),
+"Crocodile in a mirror": ("A golden mirror with a green swamp behind the glass, a huge crocodile leaning halfway out of it and snapping its jaws.", "The mirror's glass is whole and smooth, and the crocodile lies far back in the swamp behind it.", 1.5, "figure"),
 "Door with a mirrored handle": ("A tall mirror door shut in its silver frame, without any handle on it. Only deep in its glass a golden handle can be seen.", "The mirror door stands wide open in its silver frame.", 2.0),
 }

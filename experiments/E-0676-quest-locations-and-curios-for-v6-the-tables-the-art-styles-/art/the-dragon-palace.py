@@ -3,7 +3,7 @@ R = {
 "Black rock road": "A road winding up a steep black rock, many golden roofs and towers of a palace shining at its top. Stone dragons on pillars, red flags and black pines.",
 "Tower-high palace gate": "A golden palace gate as high as a tower, made for dragons, with a tiny ordinary door cut into its bottom corner. Carved dragons, black walls and fire bowls.",
 "Dragons' landing court": "A vast round palace court between gilded walls, with deep claw marks in its stones and golden perches as big as bridges. Water basins and red banners.",
-"Gallery of dragon lords": ("A long high gallery with portraits as big as houses, proud dragonkin men in silk, each painted beside his own heap of gold. Golden frames and black marble pillars.", "golden lamps under the portraits"),
+"Gallery of dragon lords": ("A long high gallery with portraits as big as houses, proud horned dragon lords in silk, each painted beside his own heap of gold. Golden frames and black marble pillars.", "golden lamps under the portraits"),
 "Royal dressing room": ("A round room of tall golden mirrors, with silk robes, stands of horn rings and round brushes for polishing scales. A red velvet stool, perfume bottles and jewel boxes.", "candles beside the mirrors"),
 "Dragon-mouth kitchen": ("A smoky kitchen with a row of black iron ovens shaped like dragon mouths, and a roasting spit as long as a ship's mast. Copper pots, cleavers and hanging hams.", "the fires in the dragon mouths"),
 "Palace hothouse": ("A hot, misty glasshouse with black pools, orchids and warm flat rocks for lying on. Golden iron ribs, giant palms and hanging creepers.", "golden lamps in the mist"),

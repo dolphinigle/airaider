@@ -25,6 +25,6 @@ C = {
 "Guard with monkey's paw": ("A catfolk man in a guard's armour and silks, stuck fast on legs of solid gold, furiously shaking a dried monkey's paw in his fist.", "He sleeps standing up on his golden legs, his sword and the closed monkey's paw on the ground.", None),
 "Cracked cursed urn": ("A tall black urn with a crack down its side, howling purple ghosts with sharp teeth streaming out of it.", "The black urn stands there quietly, a thin line of gold where the crack was, and not one ghost is left.", 1.2),
 "Usher rubbing a lamp": ("A strict catfolk woman in a black tailcoat, rubbing an old brass lamp. A huge genie with two sabres already rises out of it in blue smoke.", "The lamp stands on its cushion with a little smoke at its spout, and she bows deeply beside it.", 1.7),
-"Crate with claws": ("A big wooden crate with two round holes, two long, striped, furry arms slashing out of them with sharp claws.", "The two striped paws hang down limply out of the holes of the crate, their claws drawn in.", 1.2, "thing"),
+"Crate with claws": ("A big wooden crate with two round holes, two long, striped, furry arms slashing out of them with sharp claws.", "The two striped paws hang down limply out of the holes of the crate, their claws drawn in.", 1.2, "figure"),
 "Stuck revolving door": ("A carved revolving door in a round wooden frame, a stuffed giraffe jammed tight in it, its long neck sticking out.", "The stuffed giraffe stands beside the round frame, and the way through the door is free.", 2.0),
 }

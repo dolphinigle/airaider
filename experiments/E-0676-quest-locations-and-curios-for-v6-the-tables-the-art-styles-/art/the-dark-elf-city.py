@@ -25,6 +25,6 @@ C = {
 "Basin of blade poison": ("A black stone basin of glowing green poison, a dripping dagger on its edge. Beside it a straw guard melts away around one small cut.", "The basin is empty with a dry green ring inside. Of the straw guard only a boot and a green puddle are left.", 1.4),
 "Giant perfume bottle": ("A huge bottle of cut glass, full of pink perfume. Thick pink poison mist hisses out around its loose stopper in a long cloud.", "The stopper sits tight in the huge bottle, without any mist.", 1.4),
 "Lady with shadow warriors": ("A white-haired dark elf lady with dusky violet skin, making shadow figures with her hands before a lamp. Two black shadow warriors with daggers stand up beside her.", "She sits alone beside the lamp with her hands in her lap.", None),
-"Shadow without an owner": ("A living black shadow without a body, standing upright like a tall man. It grasps with long thin hands, as if to strangle somebody.", "Only a small grey shadow is left, no bigger than a cat, sitting quietly on the ground.", 1.3),
+"Shadow without an owner": ("A living black shadow without a body, standing upright like a tall man. It grasps with long thin hands, as if to strangle somebody.", "Only a small grey shadow is left, no bigger than a cat, sitting quietly on the ground.", 1.3, "figure"),
 "Iron web gate": ("A double gate of black iron forged like a giant spider web between two posts, a heavy lock in its middle.", "Both halves of the iron web stand wide open between their posts, with a hole where the lock was.", 2.1),
 }

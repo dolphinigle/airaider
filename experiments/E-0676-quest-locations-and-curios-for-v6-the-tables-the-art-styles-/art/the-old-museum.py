@@ -25,6 +25,6 @@ C = {
 "Stone guard in pieces": ("A big stone guard in pieces, its growling head, its arms and its legs lying in a heap around its body.", "The stone guard is put together all wrong, its arms where its legs should be and its head upside down.", 1.0),
 "Wrestling marble heroes": ("Two living marble heroes locked in a furious wrestling match, rolling over and over, broken stone flying around them.", "The two marble heroes stand side by side and shake hands.", None),
 "Dancing music box": ("A golden music box as big as a chest, a little dancer turning in it. The two stone knights beside it raise their heads, their eyes beginning to glow.", "The lid of the golden music box is shut, and the two stone knights stand still with bowed heads.", 1.6),
-"Mummy in a coffin": ("A mummy leaning out of a painted, upright coffin, its long bandaged arms grabbing far out.", "The painted coffin stands shut, a long bandage tied around it in a neat bow.", 1.7),
+"Mummy in a coffin": ("A mummy leaning out of a painted, upright coffin, its long bandaged arms grabbing far out.", "The painted coffin stands shut, a long bandage tied around it in a neat bow.", 1.7, "figure"),
 "Stuffed mammoth": ("A huge stuffed mammoth with moth holes and glass eyes, wedged between two marble pillars.", "The mammoth between its pillars has a hole as big as a door through its belly, a heap of straw beside it.", 2.3),
 }

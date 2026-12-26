@@ -25,6 +25,6 @@ C = {
 "Three hungry goats": ("Three goats tied to a wooden post, greedily chewing the leafy arms off a walking bush monster, which struggles to get away.", "Only bare twigs are left of the bush monster. The three goats lie beside them with fat, round bellies.", 1.2),
 "Vine slingshot": ("A thick living vine stretched between two tree stumps like a slingshot, hurling one grey paving stone after another through the air.", "The vine hangs limp from its stump, the grey paving stones in a heap below.", 1.2),
 "Dryad with a dandelion": ("A woman of bark and leaves, blowing on a giant white dandelion. Where its flying seeds land, prickly thistle warriors are already growing.", "She sits there smiling with the white dandelion in her lap. The thistle warriors are gone.", None),
-"Statue moved by ivy": ("A stone statue of a knight, living ivy wound around his arms like puppet strings, swinging his stone sword in a wide sweep.", "The stone knight stands still with his sword lowered, the ivy in a heap at his feet.", 1.4),
+"Statue moved by ivy": ("A stone statue of a knight, living ivy wound around his arms like puppet strings, swinging his stone sword in a wide sweep.", "The stone knight stands still with his sword lowered, the ivy in a heap at his feet.", 1.4, "figure"),
 "Fallen street tree": ("A huge fallen tree lying there like a wall, half a stone balcony and a garden bench caught in its branches.", "The trunk of the fallen tree has a wide gap in it, a neat stack of logs beside it.", 1.6),
 }

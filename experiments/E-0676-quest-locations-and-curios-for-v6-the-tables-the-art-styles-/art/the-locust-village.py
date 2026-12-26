@@ -25,6 +25,6 @@ C = {
 "Rack of giant swatters": ("A wooden rack of giant fly swatters with handles as long as spears. A flattened giant locust still sticks to one of them.", "The wooden rack is empty, and only the flattened locust lies in front of the bare pegs.", 1.6),
 "Locusts on a cart": ("A wooden farm cart black with fat locusts, which shoot off it in a thick, whirring swarm.", "The farm cart stands there chewed and bare, without a single locust.", 1.3),
 "Fiddling grasshopper": ("A green grasshopper as tall as a person, fiddling on its own long legs with great feeling. A thick cloud of locusts already whirls around it.", "It goes on fiddling with shiny, slippery legs and looks puzzled. The locusts are gone.", 1.3),
-"Moving scarecrow": ("A scarecrow on a pole, its old coat bulging with live locusts, its straw arms swinging a rusty pitchfork in a wide sweep.", "The scarecrow hangs limp and thin on its pole, the pitchfork on the ground.", 1.5),
+"Moving scarecrow": ("A scarecrow on a pole, its old coat bulging with live locusts, its straw arms swinging a rusty pitchfork in a wide sweep.", "The scarecrow hangs limp and thin on its pole, the pitchfork on the ground.", 1.5, "figure"),
 "Drift of dead locusts": ("A drift of dead brown locusts, higher than a person, filling the whole space between two stone gateposts.", "The two stone gateposts stand free, with a clear path between two heaps of dead locusts.", 1.6),
 }

@@ -24,7 +24,7 @@ C = {
 "Fat palace lapdog": ("A very fat white lapdog on a little golden chair, panting happily, with a collar of big sparkling diamonds around its neck.", "It lies on its back on the little golden chair with its tongue out, and its neck is bare.", 1.0),
 "Tower of cakes": ("A silver stand with five layers of little cream cakes, pink, white and green, and a steaming pot of hot chocolate.", "Only crumbs and one single cherry are left on the silver stand, the chocolate pot tipped over.", 1.1),
 "Lion cannon and boat": ("A fat bronze cannon shaped like a roaring lion, its mouth right in front of a golden boat with horned devil shields, resting on two trestles.", "The bronze lion's mouth smokes, and of the golden boat only splinters and one lantern are left.", 1.2),
-"Bursting wine glasses": ("A small round table full of screaming crystal glasses with tiny open mouths, bursting one after the other, sharp splinters flying far.", "The little round table is covered with glittering broken glass, and nothing moves.", 1.2),
+"Bursting wine glasses": ("A small round table full of trembling crystal wine glasses, bursting one after the other, sharp splinters flying far.", "The little round table is covered with glittering broken glass, and nothing moves.", 1.2),
 "Nosy countess": ("An old countess in a huge feathered hat, a spyglass at her eye, swinging a big brass bell to raise the alarm.", "She giggles behind her hand, the spyglass and the bell forgotten at her feet.", None),
 "Giant golden sofa": ("A gigantic golden sofa with red cushions, wedged tightly between two marble pillars.", "The golden sofa stands upright on one end beside one of the two marble pillars, and the way between them is free.", 1.6),
 }

@@ -25,6 +25,6 @@ C = {
 "Golem without arms": ("An iron golem guard without arms, sitting asleep beside a small forge with an anvil. Both its arms lie on the anvil.", "The two iron arms lie on the anvil as flat as pancakes, and the golem guard stares at them sadly.", 1.5),
 "Swinging ladle of iron": ("A big iron ladle hanging in a high frame and swinging wildly, white-hot molten iron slopping over its edge.", "The ladle hangs still in its frame, the iron in it grey and hard.", 2.1),
 "Freshly cast golem": ("A new iron golem sitting on a stone block, still steaming and red-hot at the edges. The rune on its forehead is just beginning to glow.", "The golem sits there with its head on its chest, its rune dark.", 1.6),
-"Loose iron arm": ("A golem's huge iron arm without a golem, standing upright on its elbow and punching wildly with its fist.", "The iron arm lies flat on its back, its fingers limp and open.", 1.3),
+"Loose iron arm": ("A golem's huge iron arm without a golem, standing upright on its elbow and punching wildly with its fist.", "The iron arm lies flat on its back, its fingers limp and open.", 1.3, "figure"),
 "Red-hot iron gate": ("A heavy iron double gate between two stone posts, glowing red with heat from top to bottom.", "The iron gate is black and cold, both its wings standing wide open.", 2.1),
 }

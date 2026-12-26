@@ -3,7 +3,7 @@ R = {
 "Goat skull path": "A steep path winding up a bare black mountain, with goat skulls on tall posts and a red lantern in each of them. Thorn bushes, sharp rocks and tattered ribbons.",
 "Pumpkin lantern stairs": "A long stair cut in bare black rock, hundreds of grinning pumpkin lanterns on its steps. Crooked dead trees, thistles and dripping wax.",
 "Witch's hut": "A crooked black wooden hut clinging to a rock, with a roof like a pointed hat and red, green and purple smoke from three chimneys. A crooked stair, herbs and a black kettle.",
-"Witches' dressing hut": ("A low round wooden room with pointed hats all over its walls, striped stockings on a line and a pot-bellied stove. A dressing table, buckled shoes and wart boxes.", "the fire in the pot-bellied stove"),
+"Witches' dressing hut": ("A low round wooden room with pointed hats all over its walls, striped stockings on a line and a pot-bellied stove. A dressing table, buckled shoes and little jars.", "the fire in the pot-bellied stove"),
 "Broom makers' cave": ("A long low cave with heaps of twigs and carved sticks, workbenches, and hundreds of finished brooms leaning along its walls. Rolls of twine, knives and glue pots.", "pumpkin lanterns on the workbenches"),
 "Cauldron cave": ("A round sooty cave with seven big black cauldrons over green fires, their steam gathering in a thick cloud under the roof. Shelves of jars, ladles and dried toadstools.", "the green fires"),
 "Red crack": "A deep crack in a black mountain with a red glow and hot steam rising from it, and a thin arch of rock across it. Jagged cliffs and burnt thorn trees.",

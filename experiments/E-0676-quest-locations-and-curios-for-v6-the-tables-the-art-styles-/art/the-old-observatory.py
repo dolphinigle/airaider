@@ -7,7 +7,7 @@ R = {
 "Star map room": ("A dim room whose walls are nothing but round wooden holes, a rolled-up star map in each. Rolling ladders, a dusty table and cobwebs.", "a brass lamp on the table"),
 "Moon clock room": ("A high stone room with one enormous brass clock on its wall, its seven hands and painted moons standing still. Giant cogwheels, hanging weights and chains.", "lanterns on iron hooks"),
 "Day sleepers' bedroom": ("An old bedroom with thick black curtains around every bed and a night sky painted on its ceiling. Slippers, nightcaps on the bedposts and small brass spyglasses.", "small bedside lamps"),
-"Owl loft": "A high round loft with rows of wooden owl boxes up its walls and a big hole in its roof. White owls and feathers on the old beams, and a tall ladder.",
+"Owl loft": "A high round loft with rows of wooden owl boxes up its walls and a big hole in its roof. White feathers on the old beams, straw nests, and a tall ladder.",
 "Mirror store": ("A dusty storeroom full of huge round mirrors in brass frames, leaning in rows under old sheets. Wooden crates, straw and cobwebs.", "a lantern shining in the mirrors"),
 "Telescope roof": "A flat roof with a stone railing and a row of small rusty telescopes, all pointing at the sky. Wooden stools, cracked chimneys and weeds in the gutters.",
 "Painted sky hall": ("A round hall painted dark blue from floor to ceiling, golden star beasts chasing each other around it. Peeling plaster, blue pillars and golden ribs.", "a great brass ring of lamps"),

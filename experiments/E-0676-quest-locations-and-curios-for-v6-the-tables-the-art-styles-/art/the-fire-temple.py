@@ -10,7 +10,7 @@ R = {
 "Room of dead fires": ("A cold, silent room of blue-grey stone with rows of stone bowls full of ash. Carved dragon crests, dust and dried flowers.", "one small pale lamp"),
 "Smoke tower": "The inside of a huge hollow brick chimney, grey smoke turning slowly upwards towards a round patch of daylight. Iron rungs, thick soot and old chains.",
 "Claw altar room": ("A small vaulted room with an altar like a giant stone claw, a fire burning in its palm and three red windows behind it. Offering bowls and dark red pillars.", "the fire in the stone claw"),
-"Hall of fire kings": ("A towering hall of black granite with a row of giant stone dragonkin men on thrones, each with a burning bowl in his lap. Stone crowns, claws and long steps.", "the burning bowls of the kings"),
+"Hall of fire kings": ("A towering hall of black granite with a row of giant horned stone dragon kings on thrones, each with a burning bowl in his lap. Stone crowns, claws and long steps.", "the burning bowls of the kings"),
 "Bowl of endless fire": ("A vast round hall with rings of steps around a deep bowl full of roaring fire, its light dancing on a black dome. Stone dragons, iron chains and red banners.", "the roaring fire in the bowl"),
 }
 C = {
@@ -25,6 +25,6 @@ C = {
 "Dancing dragon flame": ("A white-golden flame on a black stone block, shaped like a small dancing dragon, two swords lying in it and shining like the sun.", "Only a tiny golden flame, no bigger than a finger, burns on the black stone block, and the swords are gone.", 1.5),
 "Writhing fire snakes": ("Three snakes of living fire, as long as boats, writhing over each other and hissing sparks.", "Only three long, winding lines of black ash are left, without a spark.", 1.0),
 "Woman giving fire to drink": ("A priestess with grey-painted eyelids and a red robe, holding a cup of liquid fire to a guard's lips, long flames already shooting out of his mouth.", "The cup lies on the ground, its fire gone out. The guard coughs up one last little cloud of smoke, and the priestess frowns.", None),
-"Statue with burning swords": ("A bronze statue of a dragonkin man with four arms on a low block, swinging four burning swords in turn.", "The bronze statue stands still with its four arms hanging down, four broken, cold swords at its feet.", 1.9),
+"Statue with burning swords": ("A bronze statue of a dragonkin man with four arms on a low block, swinging four burning swords in turn.", "The bronze statue stands still with its four arms hanging down, four broken, cold swords at its feet.", 1.9, "figure"),
 "Dragon mouth door": ("A door like a giant black stone dragon head, its jaws closed tightly, a red glow between its teeth.", "The black stone jaws stand wide open like a doorway, the way leading through between the teeth.", 2.1),
 }

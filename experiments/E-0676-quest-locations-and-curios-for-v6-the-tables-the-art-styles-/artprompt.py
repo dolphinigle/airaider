@@ -12,12 +12,12 @@ def make(loc, short, want):
     d = yaml.safe_load(open(f'final/{loc}.yaml')); A = runpy.run_path(f'art/{loc}.py'); out = {}; cn = [c['name'] for c in d['curios']]
     for i, r in enumerate(d['rooms'], 1):
         if want and r['name'] not in want: continue
-        v = A['R'][r['name']]; v = (v, None) if isinstance(v, str) else v; w, l, sky = v[0], v[1] or 'soft, even daylight', len(v) > 2   # a third part: the sky belongs to the place and is painted
-        out[f'{short}-r{i}'] = F.room(dict(r, words=w + (' The whole sky is painted solid.' if sky else ''), light=l), d)
+        v = A['R'][r['name']]; v = (v, None) if isinstance(v, str) else v; w, l, sky = kin(v[0]), v[1] or 'soft, even daylight', len(v) > 2   # a third part: the sky belongs to the place and is painted
+        out[f'{short}-r{i}'] = F.room(dict(r, words=w + (f' The whole sky, {v[2]}, is painted solid.' if sky else ''), light=l), d)
     for p in [w for w in want if w not in {r['name'] for r in d['rooms']}]:   # 'A + B' on a square sheet; a trap or barrier alone on a wide one
         N = p.split(' + '); Q = []
-        for n in N: c = d['curios'][cn.index(n)]; x = A['C'][n]; Q.append(dict(c, kind=x[3] if len(x) > 3 else c['kind'], concept=n + '.', words=dict(before=kin(x[0]), after='The same, afterwards. ' + kin(x[1])) | ({'people': '1'} if re.search(r'\b(pirates?|men|man|woman|sailor|lady)\b', x[0]) else {})))
-        Q[0]['words']['title'] = N[0] + '.'; out[f'{short}-c{cn.index(N[0]) + 1}-{cn.index(N[1]) + 1}' if len(N) > 1 else f'{short}-w{cn.index(N[0]) + 1}'] = F.sheet(Q)
+        for n in N: c = d['curios'][cn.index(n)]; x = A['C'][n]; Q.append(dict(c, kind=x[3] if len(x) > 3 else c['kind'], concept=n + '.', words=dict(noname=1, before=kin(x[0]), after='The same, afterwards. ' + kin(x[1])) | ({'people': '1'} if re.search(r'\b(pirates?|men|man|woman|sailor|lady)\b', x[0]) else {})))
+        Q[0]['words']['title'] = 'The thing:'; out[f'{short}-c{cn.index(N[0]) + 1}-{cn.index(N[1]) + 1}' if len(N) > 1 else f'{short}-w{cn.index(N[0]) + 1}'] = F.sheet(Q)
     for k, t in out.items(): open(f'prompts/{k}.txt', 'w').write(t)
     return out
 if __name__ == '__main__':

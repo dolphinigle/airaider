@@ -26,5 +26,5 @@ C = {
 "Bursting charcoal mound": ("A round turf-covered charcoal mound, a little higher than a person, burst open and hurling glowing coals out of its side.", "The mound is round and dark again, its cracks closed with fresh turf, one thin thread of smoke at its top.", 1.2),
 "Woman stoking a drake": ("A stern woman in a red helmet, shovelling glowing coals from a basket into the mouth of a red drake, whose belly already shines like an oven.", "She leans on her shovel beside the closed coal basket, and the drake sleeps with a cold, dull belly.", 1.2),
 "Furious log splitter": ("A furious orc woman at a chopping block, swinging a big axe, the halves of split logs flying in all directions.", "She sits on her chopping block and wipes her forehead, the split logs neatly stacked beside her.", None),
-"Wall of burning logs": ("A high stack of red logs held between wooden posts, burning from end to end with roaring flames.", "The black, burnt-out logs have fallen apart, with a wide gap between two low heaps.", 1.6),
+"Wall of burning logs": ("A high stack of thick red logs, burning from end to end with roaring flames.", "The black, burnt-out logs have fallen apart, with a wide gap between two low heaps.", 1.6),
 }
