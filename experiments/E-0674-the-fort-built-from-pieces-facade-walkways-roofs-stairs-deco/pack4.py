@@ -11,7 +11,7 @@ if __name__ == '__main__':
     a = "use('bold');outline(SHAPES[0][1]);view('fort');"; assert h.count(a) == 1
     h = h.replace(a, 'const SHEETS=' + json.dumps({n: s for n, s in J}, separators=(',', ':')) + ";for(const n in SHEETS){for(const q of SHEETS[n])IM[q[0]]={complete:false};const S=new Image();S.onload=()=>{for(const [u,x,y,w,h] of SHEETS[n]){const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(S,x,y,w,h,0,0,w,h);c.complete=true;c.naturalWidth=w;c.naturalHeight=h;IM[u]=c}};S.src=n+'.webp'}\n" + a)
     open(D + '/index.html', 'w').write(h)
-    for n in ('ground3', 'land', 'landw', 'concept', 'plan-strips2', 'drawn-strips2'): shutil.copy(f'{O}/k/{n}.webp', D + '/k')
+    for n in ('ground3', 'land', 'landw', 'concept', 'concept2', 'concept3', 'plan-strips2', 'drawn-strips2'): shutil.copy(f'{O}/k/{n}.webp', D + '/k')
     shutil.copytree(O + '/t', D + '/t', dirs_exist_ok=True)
     os.makedirs(D + '/w', exist_ok=True); [shutil.copy(f'{O}/w/{s}-{q}.webp', D + '/w') for s in ('rich', 'film', 'gouache', 'chunky', 'woodcut') for q in T.ROOMS]; [shutil.copy(f'{O}/w/sprite-{q}.webp', D + '/w') for q in ('smithy', 'cookhouse', 'mage-s-study')]   # round 26: the rooms in every style
     shutil.copytree(O + '/art', D + '/art', dirs_exist_ok=True)

@@ -1,0 +1,48 @@
+"""A tier's sheets (tiers.py) cut to tier 1's sizes and foot points: python3 cuttier.py <tier> [walls edges floors rails stairs parts yard more roofs winter] -> raw/page/k/t<tier>-*.webp, raw/kit/kit3.json"""
+import sys, os, json, numpy as np; from PIL import Image
+import pieces3 as Q, cut2 as C, tiers as T, edges2 as E, bulk as B; H, O, L = Q.H, Q.O, Image.LANCZOS; DARK = np.array([44, 26, 24])
+LIFT = {3: (1., 1.28)}   # how much brighter the walls above and below the ground are made than drawn, to stand out from the rooms
+def solidmid(c, ax, half=108):   # no sky between the stones inside the wall
+    g = np.asarray(c).copy(); u = g[:, ax-half:ax+half].astype(float); al = u[..., 3:]/255; u[..., :3] = u[..., :3]*al+DARK*(1-al); u[..., 3] = 255; g[:, ax-half:ax+half] = u.astype('uint8'); return Image.fromarray(g, 'RGBA')
+def walls(t, K):
+    p = f't{t}-'; want = {}; k = dict(u=0, d=0)
+    for s in ('wu-a', 'wu-b', 'wd-a', 'wd-b', 'wd-c'):
+        im = Q.load(p+s); v = s[1]; whole = Q.med(im)
+        want.setdefault(v, whole)
+        for n in range(6):
+            cx = T.X0+n*T.STEP+120; c = im.crop((cx-138, 0, cx+138, 941)); m = np.asarray(c)[..., 3] > 128; cov = m.mean(0); c = solidmid(Q.like(c, whole, want[v]), 138, 108); a = np.asarray(c); s0 = np.flatnonzero(cov > .5); print(p+f'wall-{v}{k[v]}', 'sides', s0[0]-138, s0[-1]-138, 'sky inside %.1f%%' % (100*(1-m[:, 30:246].mean())))
+            Q.save(C.lift(c, LIFT[t][v == 'd']), p+f'wall-{v}{k[v]}', 138, 852, K); k[v] += 1
+def edges(t, K):
+    p = f't{t}-'; wu, wd = (Image.open(f'{H}/raw/plan/look-t{t}-{x}.png').convert('RGBA') for x in 'ud'); w0 = Q.med(wu, (30, 60, 220, 600)); up, dn = LIFT[t]
+    for sh, nm in (('out', 'u'), ('foot', 'f')):
+        im = Q.load(p+sh); R = C.runs(C.A(im)[200:640].mean(0) > .5, 150); assert len(R) == 5, (sh, R)
+        for n, (a, v) in enumerate(R): x0 = max(0, a-24); c = im.crop((x0, 0, v-1, 941)); kf = np.clip(w0/Q.med(c, (c.width-180, 60, c.width-6, 600)), .85, 1.2); Q.save(C.lift(c, up*kf), p+f'edge-{nm}{n}', c.width-120, 852, K)
+    im = Q.solid(Q.load(p+'rock')); wp = Q.med(wd, (12, 60, 56, 880))*dn; R = C.strips_(p+'rock')[1]; assert len(R) == 4, R; zz = Image.open(f'{H}/raw/pics/{p}rock.png').width/1672
+    for n, (a0, v) in enumerate(R):
+        a0, v = round(a0/zz), round(v/zz); c = im.crop((a0, 0, v-1, 941)); a = np.asarray(c).astype(float).copy(); m = np.asarray(Q.melt(Image.new('RGBA', c.size, (0, 0, 0, 255)), l=c.width-190, t=130, b=130)).astype(float)[..., 3]/255; w = np.clip((np.arange(c.width)-(c.width-100))/40, 0, 1)[None]; pr = Q.med(c, (c.width-52, 100, c.width-12, 840)); rk = Q.med(c, (40, 100, c.width-120, 840)); rw = Q.med(E.rock((1500, 4700, 9400, 11600)[n], E.DW).convert('RGBA')); print('rock', n, 'pier', pr, wp.round(), 'rock', rk, rw)
+        a[..., 3] *= m*(1-w)+w; a[..., :3] = 255*(1-(1-np.clip(a[..., :3]/255, 0, .995))**(np.clip(wp/pr, .7, 1.7)*w[..., None]+np.clip(rw/rk, .7, 1.7)*(1-w[..., None]))); Q.save(Image.fromarray(a.astype('uint8'), 'RGBA'), p+f'edge-d{n}', c.width-120, 852, K)
+def floors(t, K):
+    p = f't{t}-'
+    for k, w, e in (('deck', 1280, 185), ('curb', 1440, 208)):
+        im = Q.load(p+k); R = C.runs(C.A(im).mean(1) > .6, 50); assert len(R) == 4, (k, R)
+        for (y0, y1), s in zip(R, 'acde'): c = im.crop((116, y0, 116+w, y1)).resize((w, 111 if k == 'deck' else 112), L); Q.save(c, p+f'{k}-{s}', 0, 37, K)
+        g = np.asarray(Image.open(f'{O}/{p}{k}-a.webp').convert('L')).astype(float).mean(1); d = np.diff(np.convolve(np.pad(g, 2, 'edge'), np.ones(5)/5, 'valid')); y = int(np.argmin(d[25:85]))+25; print(k, 'floor ends at row', y, '-> RO', y-37, 'rows', R, g[::8].round().tolist())
+        Q.save(Q.ends(p+f'edge-{k}', p+f'{k}-a', e, K), p+f'edge-{k}', e, 37, K)
+def rails(t, K):
+    p = f't{t}-'; im = Q.load(p+'short'); a = C.A(im)
+    for k in range(5):
+        y = 46+k*184; r = np.flatnonzero(a[max(0, y-40):y+130].mean(1) > .05)+max(0, y-40); print('rail', k, 'planned', y-6, y+93, 'drawn', r[0], r[-1]); y1 = min(int(r[-1])+1, y+100); c = im.crop((196, y1-98, 1476, y1))
+        Q.save(c, p+f'rail-r{k}', 0, 96, K); Q.save(c.crop((960, 0, 1280, 98)).resize((185, 98), L), p+f'edge-rail-r{k}', 185, 96, K)
+def two(fn, t, K, **kw):   # tier 2's own cutters, on this tier's sheet
+    C.T_ = f't{t}-'; g = Q.load; Q.load = lambda i: g(f't{t}-'+i[3:] if i[:3] == 't2-' else i)
+    try: K.update(fn())
+    finally: Q.load = g
+stairs = lambda t, K: two(C.stairs, t, K); parts = lambda t, K: two(C.parts, t, K); yard = lambda t, K: two(C.yard, t, K)
+def more(t, K): import cut3 as D; D.things(f't{t}-more', t, K)
+def roofs(t, K):
+    G = json.load(open(H+'/raw/kit/crowns.json')); K.update(Q.crowns([i for i in G if i.startswith(f't{t}-') and i[-1] not in 'wp']))
+def winter(t, K): import cut3 as D; K.update(D.winter((t,)))
+if __name__ == '__main__':
+    t = int(sys.argv[1]); K = {}; f = H+'/raw/kit/kit3.json'
+    for a in sys.argv[2:] or ('walls', 'edges', 'floors', 'rails', 'stairs', 'parts', 'yard', 'more', 'roofs'): globals()[a](t, K)
+    J = json.load(open(f)); J.update(K); json.dump(J, open(f, 'w')); print(len(K), 'pieces')
