@@ -71,6 +71,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 8 (point 2667):** the column is `col-a`, the pennants: drawn blank (`pennants.py`, `run-pennants.sh` -> `pen-closed`, `pen-open`), cut by E-0675 `parts.py` `pennants`, digits by code on the seals and tags. The top bar after Stellaris from bar C (`concept2.py`, `run-concept2.sh`: `bar-d`, `bar-d2`, `bar-e`): the drawings come out 70 to 87 px high, so `join2.py` cuts them into their groups, scales them to 54 px and lays plain paper between; `#bar-1` (from `bar-e`), `#bar-2` (from `bar-d2`). In the working screens the bar is still a picture: its numbers do not move. Waiting for the designer.
 
+**Round 9 (point 2670):** `join3.py` cuts `bar-e` into its 13 single things and sets them a fifth larger with even gaps (34 px inside a group, 69 between, a thin line there); bar 2 is dropped (its picture is under "Earlier"). No Auto. The pressed pennant unfurls (CSS `unf`, about half a second, then its words). The Jarldom, Woods and Horde pennants are dyed by code (E-0675 `parts.py` `dye`, colours in `mock/assets.py`), the Throne's is as drawn. The designer: everything but the bar looks good; the bar waits.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
