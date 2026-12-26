@@ -62,6 +62,8 @@ STRANGE = r'golem|living statue|gargoyle|dryad|alraune|deep one|spirit|automaton
 def strange(x): return x['sex'] != 'monster' and bool(re.search(STRANGE, x.get('people', '')))   # no beauty line for the face or the build: it drew people in costumes
 def corpse(x): return x['sex'] != 'monster' and bool(re.search(UNDEAD[1][0], x.get('people', '')))
 FRAME = {'slender': 'a thin, wasted frame', 'lean': 'a thin, wasted frame', 'athletic': 'a wiry frame', 'hunk': 'a big, broad-shouldered frame', 'bara': 'a towering, massive frame', 'bear': 'a huge, heavy frame', 'musclegut': 'a huge, heavy frame', 'mature': 'a tall frame', 'curvy': 'a wide-hipped frame', 'voluptuous': 'a wide-hipped frame', 'thick': 'a heavy, broad frame'}   # a corpse gets no beauty line
+TINY = {'pixie': "no taller than a human's knee, so the everyday things around {0} are huge beside {1}", 'redcap': "only waist-high to a human, so the everyday things around {0} are big beside {1}"}   # the Fae's small folk: told by their size against the place, and never 'a tall build' (the pilot's pixie was drawn full-sized)
+def tiny(x): t = TINY.get(x.get('people', '')); return f" {'He' if x['sex'] == 'man' else 'She'} is {t.format(*(('him',) * 2 if x['sex'] == 'man' else ('her',) * 2))}." if t else ''
 def foe(x): return 'A monster' if x['sex'] == 'monster' else 'A frightening undead foe' if any(re.search(g, x.get('people', '')) for g, _ in UNDEAD) else 'An otherworldly foe' if strange(x) else 'An attractive foe'
 def person(x):
     """the race words of the merc prompts, for the nine factions of one people; the others are told by their look"""
@@ -78,10 +80,10 @@ def splashes():
     L = {x['id']: x for x in TAB('splash')}; D = {}; d = lambda s: dot(s)
     for x in TAB('concept'):
         l = L[x['id']]; mo = x['sex'] == 'monster'; he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[x['sex']]; who = x['who'].strip().rstrip('.'); who = who[0].lower() + who[1:]; pose = l['pose'].strip(); r = race(x)
-        body = '' if mo or not x['body'] else '; ' + (FRAME[x['body']] if corpse(x) else FRAME[x['body']].replace('thin, wasted', 'slim')) if corpse(x) or strange(x) else '; ' + M(x['sex']).BODY[x['body']]; look = x['look'].strip().rstrip('.')
+        body = '' if mo or not x['body'] else '; ' + (FRAME[x['body']] if corpse(x) else FRAME[x['body']].replace('thin, wasted', 'slim')) if corpse(x) or strange(x) else '; ' + (M(x['sex']).BODY[x['body']].replace('tall, ', '') if tiny(x) else M(x['sex']).BODY[x['body']]); look = x['look'].strip().rstrip('.')
         p = f"A square 1024 × 1024 PNG: an anime game splash{', kemono' if x['sex'] == 'man' and r in M().KINW else ''} of an enemy, a full painted scene to every edge, with the whole figure from {'end to end' if mo else 'head to feet'}. The danger is plain at a glance; the enemy is alone in the picture. {foe(x)}: {who}. {'' if mo else cap(person(x) or 'a ' + x['sex'] + ', ')}{cap(look) if mo else low(look)}{body}."
         p += M().P.SCALES if x['sex'] == 'man' and r == 'dragonkin' else ''
-        p += '' if mo else f" {he} was a grown adult." if corpse(x) else f" {he} is full-grown." if strange(x) else f" {he} is a grown adult with a mature adult face and adult proportions."
+        p += '' if mo else f" {he} was a grown adult." if corpse(x) else f" {he} is full-grown." if strange(x) else f" {he} is a grown adult with a mature adult face and adult proportions." + tiny(x)
         p += (f" {he} wears {low(x['clothes'].strip().rstrip('.'))}." if x['clothes'] else '') + f" Weapon: {x['weapon'].strip().rstrip('.')}. Expression: {x['expression'].strip().rstrip('.')}. {'Dynamic action shot: ' if l['movement'] else ''}{d(pose)} {d(l['place'])}\n{style(x)}\nBackground: a fully opaque image. The painted scene fills the whole square right up to every edge and corner, with no margin, border or frame.\n"
         p = croc(p, x)
         open(f"{HERE}/prompts/splash-{x['id']}.txt", 'w').write(p); D['splash-' + x['id']] = []; print(x['id'], n(p))
@@ -109,7 +111,7 @@ def text(x, k, words=False):
     he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[k['sex']]; c = lambda f: k[f].strip().rstrip('.'); full = (c('look') if mo else 'an attractive adult ' + re.sub(r'^an? ', '', person(k) or k['sex'] + ', ') + low(c('look')) + ('; ' + M(k['sex']).BODY[k['body']] if k['body'] else '')) + (f". {he} wears {low(c('clothes'))}" if k['clothes'] else '') + f". Weapon: {c('weapon')}. Usual expression: {c('expression')}"
     return croc(f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): seven full-body pictures of one enemy in a side-view battle. {'The attached picture' if words else 'Input 1'} is the layout: keep its thin cyan lines and cells exactly, and put the enemy, at the same scale in every picture, in place of the placeholder figures.{'' if words else ' Input 2 is the splash of the enemy: take the face, build, colours, clothes and gear from it and leave its scenery out.'}
 {st} {S.STYLE['rendering']}
-The enemy: {full if words else ('' if mo else 'adult ') + x['who'].strip().rstrip('.')}.{small(k)}
+The enemy: {full if words else ('' if mo or 'adult' in x['who'].lower() else 'adult ') + x['who'].strip().rstrip('.')}.{small(k)}
 Top row, pictures 1 to 4, one in each cell.
 1. Idle, ready to fight. {dot(x['idle'])}
 2. Struck by a blow. {dot(x['hurt'])}{torn}
