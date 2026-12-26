@@ -136,15 +136,17 @@ curios:
   concept: A big druid in green body paint, snoring against an ale barrel with a mug in his hand.
   kind: person
   skills:
-  - [Roguery, creeps up and ties his hands before he wakes, Walk]
+  - [Roguery, creeps up and locks an iron collar round his neck before he wakes, Walk]
   - [Intimidation, "wakes him with a roar, and he gives himself up", Angry]
   holds: [captive]
   rooms: [Feast barn, Bonfire hill]
-  after: He sits against the barrel awake and sour, his hands roped in front of him.
-  picture: fest-c5-1
+  after: He sits against the barrel awake and sour, chained to it by an iron collar, his wrists in irons.
+  picture: fest-w4
   words:
+    title: A big druid at an ale barrel.
+    ref: raw/cuts/fest-c5-1a.png
     before: a big, muscular adult man with a long dark beard with leaves in it, bare-chested, with swirling green body paint and a brown fur kilt. He sits on the ground with his legs out, leaning back against an upright ale barrel, fast asleep with his mouth open and an empty wooden mug in his hand.
-    after: the same man sitting against the same barrel in the same place, awake, with a sour face, his wrists tied together with rope in front of him, the mug lying on the ground.
+    after: the same man sitting against the same barrel in the same place, now a prisoner, awake, with a sour face. He wears a thick plain iron collar round his neck, below the beard, and a heavy iron chain runs from it to a big iron ring on the barrel. Wide iron shackles joined by a short chain hold his wrists together in front of him. The mug lies on the ground against his leg.
 - name: Flower of light
   concept: A flower as tall as a person, its petals made of pale blue light.
   kind: thing

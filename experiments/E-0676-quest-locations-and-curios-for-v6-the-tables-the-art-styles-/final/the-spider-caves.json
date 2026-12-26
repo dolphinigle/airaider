@@ -357,7 +357,7 @@
     ],
     [
      "Roguery",
-     "sneaks up behind him and ties his hands",
+     "sneaks up behind him and pulls a cloth over his eyes",
      "Walk"
     ]
    ],
@@ -368,30 +368,32 @@
     "Cocoon hall",
     "Silk tunnel"
    ],
-   "after": "He kneels at the torn cocoon with his hands roped in front of him, the full sack beside him.",
-   "picture": "caves-c3-1",
+   "after": "He kneels at the torn cocoon, blindfolded and gagged with cloth, his arms and wrists bound with rope, the full sack beside him.",
+   "picture": "caves-w4",
    "words": {
+    "title": "A sly robber caught at a big torn cocoon.",
+    "ref": "raw/cuts/caves-c3-1a.png",
     "before": "a lean, muscular adult man with slick black hair and a thin moustache, in a dark sleeveless jacket open over his bare chest, dark trousers and soft boots. He crouches with his face and knees towards the left. In front of him, on the left, lies a big, empty, torn white silk cocoon, and he stuffs a silver cup into a brown sack with a greedy grin.",
-    "after": "the same man in the same place, kneeling, his wrists tied together with rope in front of him, looking down with a sour face, the same torn cocoon, just as big, still lying in front of him on the left, and the full brown sack standing beside him."
+    "after": "the same man in the same place, now a prisoner, kneeling upright and still facing left. A dark red cloth is tied over his eyes as a blindfold, and a white cloth is tied across his open mouth as a gag. Thick brown rope is wound several times round his upper arms and chest over the jacket, and his wrists are tied together with rope in front of him. His eyebrows and shoulders show that he is annoyed. The same torn cocoon, just as big, still lies in front of him on the left, and the full brown sack stands beside him."
    },
    "height": 0.8,
    "sources": [
     {
      "type": "breath",
-     "x": 0.61,
+     "x": 0.62,
      "y": 0.34,
      "w": 0.03,
      "h": 0.03,
-     "color": "#dde6f0",
+     "color": "#e8f0ff",
      "strength": 1
     },
     {
      "type": "glint",
      "x": 0.62,
-     "y": 0.6,
-     "w": 0.14,
-     "h": 0.2,
-     "color": "#e8e8f0",
+     "y": 0.66,
+     "w": 0.16,
+     "h": 0.14,
+     "color": "#f4f8ff",
      "strength": 1
     }
    ],
@@ -399,12 +401,12 @@
     {
      "skill": "Intimidation",
      "x": 0.6,
-     "y": 0.25
+     "y": 0.31
     },
     {
      "skill": "Roguery",
-     "x": 0.45,
-     "y": 0.45
+     "x": 0.58,
+     "y": 0.28
     }
    ]
   },

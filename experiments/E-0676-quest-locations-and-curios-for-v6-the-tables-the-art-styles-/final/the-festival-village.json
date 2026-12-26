@@ -321,7 +321,7 @@
    "skills": [
     [
      "Roguery",
-     "creeps up and ties his hands before he wakes",
+     "creeps up and locks an iron collar round his neck before he wakes",
      "Walk"
     ],
     [
@@ -337,43 +337,45 @@
     "Feast barn",
     "Bonfire hill"
    ],
-   "after": "He sits against the barrel awake and sour, his hands roped in front of him.",
-   "picture": "fest-c5-1",
+   "after": "He sits against the barrel awake and sour, chained to it by an iron collar, his wrists in irons.",
+   "picture": "fest-w4",
    "words": {
+    "title": "A big druid at an ale barrel.",
+    "ref": "raw/cuts/fest-c5-1a.png",
     "before": "a big, muscular adult man with a long dark beard with leaves in it, bare-chested, with swirling green body paint and a brown fur kilt. He sits on the ground with his legs out, leaning back against an upright ale barrel, fast asleep with his mouth open and an empty wooden mug in his hand.",
-    "after": "the same man sitting against the same barrel in the same place, awake, with a sour face, his wrists tied together with rope in front of him, the mug lying on the ground."
+    "after": "the same man sitting against the same barrel in the same place, now a prisoner, awake, with a sour face. He wears a thick plain iron collar round his neck, below the beard, and a heavy iron chain runs from it to a big iron ring on the barrel. Wide iron shackles joined by a short chain hold his wrists together in front of him. The mug lies on the ground against his leg."
    },
    "height": 0.8,
    "sources": [
     {
      "type": "sleep",
-     "x": 0.62,
-     "y": 0.09,
-     "w": 0.14,
-     "h": 0.12,
-     "color": "#cfe3ff",
+     "x": 0.6,
+     "y": 0.15,
+     "w": 0.2,
+     "h": 0.2,
+     "color": "#e8f0ff",
      "strength": 2
     },
     {
      "type": "breath",
-     "x": 0.54,
-     "y": 0.21,
-     "w": 0.05,
-     "h": 0.04,
-     "color": "#e8f4ff",
+     "x": 0.52,
+     "y": 0.2,
+     "w": 0.06,
+     "h": 0.05,
+     "color": "#cfe8ff",
      "strength": 1
     }
    ],
    "hits": [
     {
      "skill": "Roguery",
-     "x": 0.18,
-     "y": 0.56
+     "x": 0.6,
+     "y": 0.33
     },
     {
      "skill": "Intimidation",
-     "x": 0.57,
-     "y": 0.14
+     "x": 0.52,
+     "y": 0.18
     }
    ]
   },

@@ -146,14 +146,16 @@ curios:
   kind: person
   skills:
   - [Intimidation, roars at him to put his hands up, Angry]
-  - [Roguery, sneaks up behind him and ties his hands, Walk]
+  - [Roguery, sneaks up behind him and pulls a cloth over his eyes, Walk]
   holds: [captive]
   rooms: [Cocoon hall, Silk tunnel]
-  after: He kneels at the torn cocoon with his hands roped in front of him, the full sack beside him.
-  picture: caves-c3-1
+  after: He kneels at the torn cocoon, blindfolded and gagged with cloth, his arms and wrists bound with rope, the full sack beside him.
+  picture: caves-w4
   words:
+    title: A sly robber caught at a big torn cocoon.
+    ref: raw/cuts/caves-c3-1a.png
     before: a lean, muscular adult man with slick black hair and a thin moustache, in a dark sleeveless jacket open over his bare chest, dark trousers and soft boots. He crouches with his face and knees towards the left. In front of him, on the left, lies a big, empty, torn white silk cocoon, and he stuffs a silver cup into a brown sack with a greedy grin.
-    after: the same man in the same place, kneeling, his wrists tied together with rope in front of him, looking down with a sour face, the same torn cocoon, just as big, still lying in front of him on the left, and the full brown sack standing beside him.
+    after: the same man in the same place, now a prisoner, kneeling upright and still facing left. A dark red cloth is tied over his eyes as a blindfold, and a white cloth is tied across his open mouth as a gag. Thick brown rope is wound several times round his upper arms and chest over the jacket, and his wrists are tied together with rope in front of him. His eyebrows and shoulders show that he is annoyed. The same torn cocoon, just as big, still lies in front of him on the left, and the full brown sack stands beside him.
 - name: Giant beetle shell
   concept: The empty shell of a giant beetle, as big as a cart, shining green and gold like metal.
   kind: thing

@@ -41,13 +41,13 @@ def room(r, d):   # the shared lighting line stays whole, with the light of this
 def sheet(Q):   # one curio side by side, or two on a square sheet; each before and after
     two = len(Q) == 2; who = [q for q in Q if q['kind'] == 'person']
     rows = [(f"{('Top row', 'Bottom row')[i]}, {low(q['concept'])}" if two else q['words']['title']) + f"\nLeft: {q['words']['before']}\nRight: {q['words']['after']}" for i, q in enumerate(Q)]
-    return '\n\n'.join([('Draw four separate game props on one square sheet, in two rows of two. The two in a row are' if two else 'Draw two separate game props side by side on one wide sheet. They are') + ' the same thing at the same size, seen from the same side: on the left as it is found, on the right after a hero has dealt with it.', *rows,
+    return '\n\n'.join([('Draw four separate game props on one square sheet, in two rows of two. The two in a row are' if two else 'Draw two separate game props side by side on one wide sheet. They are') + ' the same thing at the same size, seen from the same side: on the left as it is found, on the right after a hero has dealt with it.', *(['The attached picture is the left one. Copy it as it is, and draw the right one to match: the same face, clothes, colours and size.'] if not two and Q[0]['words'].get('ref') else []), *rows,
      'Each is seen level and from the side, with its front turned towards the left. It rests on flat ground that is not drawn: nothing is under it, no grass, stone or stand, unless it is named above. Each is one single joined piece with a clean outer edge and wide empty space all around it, and none touches another or the edge of the sheet.',
      f"Style: {S['rendering']}" + (f"\nPeople: {S['proportions']}" if who else ''), 'No text, letters or numbers anywhere.', 'Background: fully transparent, with no ground and no shadow under the props.'])
 def prompts(d):
     by = collections.defaultdict(list)
     for q in d['curios']: by[re.sub(r'(-c\d+)-\d$', r'\1', q['picture'])].append(q)
-    out = {r['picture']: room(r, d) for r in d['rooms'] if 'words' in r} | {k: sheet(Q) for k, Q in by.items() if all('words' in q for q in Q)}
+    out = {r['picture']: room(r, d) for r in d['rooms'] if 'words' in r} | {k: sheet(Q) for k, Q in by.items() if all('words' in q for q in Q) and not ('-c' in k and len(Q) == 1)}   # one curio left on a sheet of two: it is drawn, its prompt stays
     for k, v in out.items(): open(f'prompts/{k}.txt', 'w').write(v)
     return sorted(out)
 if __name__ == '__main__':
