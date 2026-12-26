@@ -65,7 +65,8 @@ Six rooms (smithy, gate, cookhouse, farm, mage's study, brewhouse underground), 
 | Animated film | 55% | 64 |
 
 - **Haiku:** zoomed out rich 3:6, bold, film, then woodcut; zoomed in bold, woodcut, chunky, then as now. As now is last zoomed out. The picture book does not look like gouache. Small thumbnails, one read: rough.
-- **Not done:** nobody was moved by hand to fit a finished picture, so some stand in front of or in the furniture (the smithy's anvils most). The farm of "As now" had gone grey because `shade.py` cooled daylight rooms too: fixed.
+- **Two workers a room (point 2651)**, five behind a button. `two.py`: Haiku reads each picture's open floor and its main thing (two reads, kept in `raw/check/two-*.json`), code picks two places 30% of the width or more apart, clear of the stairs. In Haiku's read of four near views nobody is hidden or inside furniture. The rooms were still drawn with room for five.
+- **Not done:** the five of a full crew were not moved to fit each picture, so some stand in front of or in the furniture. The farm of "As now" had gone grey because `shade.py` cooled daylight rooms too: fixed.
 
 ## Next
 

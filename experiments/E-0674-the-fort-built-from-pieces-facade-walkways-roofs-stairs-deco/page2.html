@@ -20,14 +20,14 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 <div class="bar" id="sets"><b>Rooms drawn as</b></div><p class="small" id="note"></p>
 <div class="bar"><button data-v="fort">Whole fort</button><button data-v="three">Four rooms</button><button data-v="one">One room</button><span class="small">Drag to move, wheel to zoom.</span><button id="hold">Hold to see the concept art</button></div>
 <div id="wrap"><canvas id="c"></canvas><img id="ref" src="k/concept.webp" alt="The accepted tier 1 concept picture"></div>
-<div class="bar"><b>Look</b><button id="seams">Show the joins</button><button id="depth" class="on">Depth</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
+<div class="bar"><b>Workers</b><button id="crew2" class="on">Two (usual)</button><button id="crew5">Five (rare)</button><b>Look</b><button id="seams">Show the joins</button><button id="depth" class="on">Depth</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
 <div class="bar" id="layers"><b>Layers</b></div>
 </section>
 <section id="side" hidden><!--SIDE--></section>
 <section id="how" hidden><!--HOW--></section>
 <section id="kit" hidden><!--KIT--></section>
 </main><script>
-const D=/*DATA*/null,K=D.kit,P=D.people,S=784,RH=720,N=3,COLS=[0,1,2];let set='bold',W=1440;   // set: how the rooms are drawn; 'before' is the old shape
+const D=/*DATA*/null,K=D.kit,P=D.people,S=784,RH=720,N=3,COLS=[0,1,2];let set='bold',W=1440,crew=2;   // set: how the rooms are drawn; 'before' is the old shape
 const IM={};function im(u){let i=IM[u];if(!i){i=IM[u]=new Image();i.onload=()=>{dirty=true};i.src=u}return i}
 const cv=document.getElementById('c'),g=cv.getContext('2d'),wrap=document.getElementById('wrap');let dirty=true,Z=.2,X=0,Y=0,T0=performance.now();
 // the fort: a room for each column and storey; '' is a room not built yet
@@ -46,7 +46,7 @@ function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map
  for(const f of fs){const F=-f*S,dn=f<0;
   for(let c=0;c<N;c++){if(!has(c,f))continue;const r=at(c,f),x=c*W;
    items.push({l:'rooms',u:r?roomPic(r):'k/'+(dn?'empty-down':'empty-up')+'.webp',x,y:F-RH,w:W,h:RH,cell:[c,f]});
-   if(r){for(const q of [...(set==='before'?P.rooms:D.wide)[r]].sort((a,b)=>a[3]-b[3]))items.push({l:'people',sp:q[0],cx:x+q[1]*W/100,fy:F-RH+q[3]*7.2,hh:q[2],left:q[4],cell:[c,f]});}
+   if(r){for(const q of [...(set==='before'?P.rooms[r].slice(0,crew):crew===2?D.two[set][r]:D.wide[r])].sort((a,b)=>a[3]-b[3]))items.push({l:'people',sp:q[0],cx:x+q[1]*W/100,fy:F-RH+q[3]*7.2,hh:q[2],left:q[4],cell:[c,f]});}
    piece('facade','brace-'+(dn?'deep':'a'),x,F,{full:1});
    if(r&&KIND[r])piece('kind','kind-'+KIND[r],x,F,{full:1});
    if(f===top_(c)&&f>=0){const [n,l,r2]=ROOF(c,f);piece('roof',n,n.startsWith('lid')?x:x+W/2,F,{full:1,x:{clip:[l,r2]}})}}
@@ -68,7 +68,7 @@ function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map
  for(const h of hang){const c=Math.min(N-1,Math.max(0,Math.floor(h[2])));if((h[1]===2?top_(c)===2:has(c,h[1]))||h[4]==='land'&&h[1]!==2)piece(h[4]||'hang',h[0],h[2]*W,-h[1]*S-RH+h[3],{s:h[5]||1,flip:h[6]})}
  stamp++;dirty=true}
 const ROOF=(c,f)=>{const m=Math.max(...COLS.map(top_)),t=COLS.filter(k=>top_(k)===m),g=t[Math.floor(t.length/2)]===c,n=g?'gable':(c%2?'lid-'+(c>2?'b':'a'):'wing');return[n,top_(c-1)>=f?c*W+(top_(c-1)>f?36:0):-1e5,top_(c+1)>=f?(c+1)*W-(top_(c+1)>f?36:0):1e5]};   // a roof stops cleanly at a taller or equal neighbour
-const walkers=[];function setWalk(){walkers.length=0;const fs=[...new Set(Object.keys(FORT).map(k=>+k.split(',')[1]))];let n=0;for(const f of fs){const cs=COLS.filter(c=>has(c,f));if(!cs.length)continue;let r=[[cs[0],cs[0]]];for(const c of cs.slice(1))c===r[r.length-1][1]+1?r[r.length-1][1]=c:r.push([c,c]);for(const [a,b] of r.slice(0,2)){if(n>8)break;walkers.push({sp:P.walk[n%P.walk.length],f,a:a*W+130,b:(b+1)*W-130,t:rnd(n,f,9),v:150+40*rnd(n,f,8)});n++}}}
+const walkers=[];function setWalk(){walkers.length=0;const fs=[...new Set(Object.keys(FORT).map(k=>+k.split(',')[1]))];let n=0;for(const f of fs){const cs=COLS.filter(c=>has(c,f));if(!cs.length)continue;let r=[[cs[0],cs[0]]];for(const c of cs.slice(1))c===r[r.length-1][1]+1?r[r.length-1][1]=c:r.push([c,c]);for(const [a,b] of r.slice(0,2)){if(n>2)break;walkers.push({sp:P.walk[n%P.walk.length],f,a:a*W+130,b:(b+1)*W-130,t:rnd(n,f,9),v:150+40*rnd(n,f,8)});n++}}}
 function sprite(o,frame,x,y,z,left){const s=P.sprites[o],fr=s.f[frame%s.f.length],i=im('p/'+o+'ab'[frame%s.f.length]+'.webp');if(!i.complete||!i.naturalWidth)return;g.save();g.translate(x,y);if(left)g.scale(-1,1);g.drawImage(mip(i,fr[0]*z*Z*(devicePixelRatio||1)),-fr[2]*z,-fr[3]*z,fr[0]*z,fr[1]*z);g.restore()}
 function off(l){const k=apart*(idx[l]-3);return[k*150,-k*88]}
 const PAR={land:.12,rooms:.05,people:.035,front:.02};
@@ -126,6 +126,7 @@ const lb=document.getElementById('layers');for(const [k,n] of LAY){const l=docum
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));for(const s of ['demo','side','how','kit'])document.getElementById(s).hidden=s!==b.dataset.t;if(b.dataset.t==='kit')for(const c of document.querySelectorAll('[data-k]')){const i=im('k/'+c.dataset.k+'.webp'),d=()=>{c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0)};if(i.naturalWidth)d();else if(i.addEventListener)i.addEventListener('load',d,{once:true})}});
 const SETS=/*SETS*/[],sb=document.getElementById('sets');function use(k){const old=W;set=k;W=k==='before'?1280:1440;const q=X/old;layout();setWalk();X=q*W;for(const b of sb.querySelectorAll('button'))b.classList.toggle('on',b.dataset.s===k);document.getElementById('note').textContent=SETS.find(s=>s[0]===k)[2]}
 for(const [k,n] of SETS){const b=document.createElement('button');b.dataset.s=k;b.textContent=n;b.onclick=()=>use(k);sb.append(b)}
+for(const n of [2,5])document.getElementById('crew'+n).onclick=()=>{crew=n;for(const m of [2,5])document.getElementById('crew'+m).classList.toggle('on',m===n);layout()};
 layout();setWalk();view('fort');use('bold');view('fort');window.FORTDEMO={view,use,set:(z,x,y)=>{Z=z;X=x;Y=y},ready:()=>Object.values(IM).every(i=>i.complete),apart:v=>{apart=v},depth:v=>{depth=v;layout()},bad:()=>Object.entries(IM).filter(([u,i])=>i.complete&&!i.naturalWidth).map(x=>x[0])};
 let last=0;(function loop(t){if(t-last>32&&!document.getElementById('demo').hidden){last=t;draw(t)}requestAnimationFrame(loop)})(performance.now());
 </script></body></html>
