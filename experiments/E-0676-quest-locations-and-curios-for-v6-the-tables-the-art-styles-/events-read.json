@@ -409,9 +409,9 @@
 "name": "The Abyss",
 "1": "ok",
 "2": "ok",
-"3": "ok",
+"3": "rewrite",
 "4": "name",
-"why": "4: \"the charred plain\" (title and text) -> \"the widest burnt ledge\" (a chasm has ledges, no plain)"
+"why": "4: \"the charred plain\" (title and text) -> \"the largest piece of burned city\" (a chasm has ledges, no plain) 3: the Abyss is a bottomless chasm of red fog now, with no lava."
 },
 {
 "id": "e5040",
@@ -874,12 +874,12 @@
 },
 {
 "id": "e5286",
-"name": "The witch hunters' abbey",
+"name": "The witch hunters' fort",
 "1": "name",
 "2": "name",
 "3": "name",
 "4": "name",
-"why": "1-4: \"the chapter house\" -> \"the witch hunters' abbey\""
+"why": "1-4: \"the chapter house\" -> \"the witch hunters' fort\""
 },
 {
 "id": "e0234",
@@ -1335,10 +1335,10 @@
 "id": "e2929",
 "name": "The flooded ruins",
 "1": "ok",
-"2": "ok",
+"2": "name",
 "3": "ok",
 "4": "ok",
-"why": ""
+"why": "2: \"water\" -> \"slime\""
 },
 {
 "id": "e4434",

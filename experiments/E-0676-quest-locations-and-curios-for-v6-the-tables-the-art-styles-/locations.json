@@ -90,10 +90,10 @@
 {
 "enemy": "Beasts",
 "land": "Mountains",
-"mark": "kept",
+"mark": "new",
 "was": "The snow wastes",
-"name": "The snow wastes",
-"concept": "Deep snowfields between frozen mountains, with bare pines and one wide frozen lake."
+"name": "The giant bird's nest",
+"concept": "A nest of whole tree trunks on a sharp mountain peak, with feathers as long as boats."
 },
 {
 "enemy": "Beasts",
@@ -365,7 +365,7 @@
 "mark": "kept",
 "was": "The cursed city",
 "name": "The cursed city",
-"concept": "A ruined black city with fire glowing in the cracks of its streets and chains between its towers."
+"concept": "A ruined black city with crooked towers and fire glowing in the cracks of its streets."
 },
 {
 "enemy": "Demons",
@@ -397,7 +397,7 @@
 "mark": "kept",
 "was": "The Abyss",
 "name": "The Abyss",
-"concept": "A bottomless chasm of fire, with wide burnt ledges, chained bridges and demon forges."
+"concept": "A bottomless black chasm where broken pieces of burned cities hang in thick red fog."
 },
 {
 "enemy": "Dragons",
@@ -506,10 +506,10 @@
 {
 "enemy": "Eldritch",
 "land": "Waterside",
-"mark": "kept",
+"mark": "new",
 "was": "The black cove",
-"name": "The black cove",
-"concept": "A cove of black sand and black water, where tentacles as thick as trees lie across the jetties."
+"name": "The great whirlpool",
+"concept": "A giant whirlpool standing open in a black sea, with wet stone ledges and huge tentacles in its walls of water."
 },
 {
 "enemy": "Eldritch",
@@ -917,7 +917,7 @@
 "mark": "kept",
 "was": "The crusade camp",
 "name": "The crusade camp",
-"concept": "Straight rows of white tents on a dusty plain, around a great fire of burning books."
+"concept": "A dusty plain crowded with tall white banners, wooden chapels on wheels and a burning mountain of books."
 },
 {
 "enemy": "Inquisitors",
@@ -940,8 +940,8 @@
 "land": "Stronghold",
 "mark": "renamed",
 "was": "The chapter house",
-"name": "The witch hunters' abbey",
-"concept": "A square stone abbey with high walls, bare cells and a smoking yard."
+"name": "The witch hunters' fort",
+"concept": "A dark brick fort built in the shape of a cross, with iron doors and a smoking chimney at each end."
 },
 {
 "enemy": "Inquisitors",
@@ -1061,7 +1061,7 @@
 "mark": "kept",
 "was": "The underground sea",
 "name": "The underground sea",
-"concept": "A dark sea inside an endless cave, with black beaches, old wrecks and glowing fish."
+"concept": "A dark sea inside an endless cave, with black beaches, tall stone pillars and glowing fish."
 },
 {
 "enemy": "Mermen",
@@ -1074,10 +1074,10 @@
 {
 "enemy": "Mermen",
 "land": "Wastes",
-"mark": "new",
+"mark": "renamed",
 "was": "The dead oasis",
-"name": "The whale bone coast",
-"concept": "Pale desert dunes running down to the sea, with huts built from whale ribs along the sand."
+"name": "The dried-up sea",
+"concept": "A cracked white sea bed with stranded ships, whale bones and a few last deep pools."
 },
 {
 "enemy": "Mermen",
@@ -1141,7 +1141,7 @@
 "mark": "renamed",
 "was": "The fungal caverns",
 "name": "The mushroom caves",
-"concept": "Damp caves full of soft, fat, glowing mushrooms and drifting spores."
+"concept": "Damp brown caves with shelves of fat mushrooms on every wall and thick clouds of drifting spores."
 },
 {
 "enemy": "Plants",
@@ -1196,8 +1196,8 @@
 "land": "Otherworld",
 "mark": "new",
 "was": "The fey garden",
-"name": "The giant meadow",
-"concept": "A meadow where every blade of grass is as tall as a tree, with dewdrops as big as barrels."
+"name": "The great flower",
+"concept": "The inside of a flower as big as a palace, with soft pink walls and golden stalks like pillars."
 },
 {
 "enemy": "Skeletons",
@@ -1277,7 +1277,7 @@
 "mark": "renamed",
 "was": "The grey shore",
 "name": "The river of the dead",
-"concept": "A wide black river under a grey sky, with a crowded shore, empty ferry boats and old wrecks."
+"concept": "A wide black river under a grey sky, with skeletons crowding the shore beside long rows of empty ferry boats."
 },
 {
 "enemy": "Slavers",
@@ -1341,7 +1341,7 @@
 "mark": "kept",
 "was": "The thrall prison",
 "name": "The thrall prison",
-"concept": "A grey prison castle, with floor upon floor of barred cells around one deep yard."
+"concept": "A grey prison castle with high walls, long barred halls and a bare yard full of iron posts."
 },
 {
 "enemy": "Slavers",
@@ -1370,10 +1370,10 @@
 {
 "enemy": "Slimes",
 "land": "Mountains",
-"mark": "kept",
+"mark": "new",
 "was": "The ice crevasse",
-"name": "The ice crevasse",
-"concept": "A deep blue crack in a glacier, with snow bridges and slime frozen in its walls."
+"name": "The jelly terraces",
+"concept": "White stone pools stepping down a mountainside, each one full of jelly in a different bright colour."
 },
 {
 "enemy": "Slimes",
@@ -1405,7 +1405,7 @@
 "mark": "kept",
 "was": "The flooded ruins",
 "name": "The flooded ruins",
-"concept": "A sunken old city with green water up to its windowsills."
+"concept": "Fallen temples and broken towers standing in thick green slime, with bright jelly dripping from every arch."
 },
 {
 "enemy": "Slimes",
@@ -1453,7 +1453,7 @@
 "mark": "kept",
 "was": "The border wall",
 "name": "The border wall",
-"concept": "A high stone wall with towers, closing a snowy mountain pass from side to side."
+"concept": "A snowy mountain pass closed by one huge stone wall, with a tall iron gate and cannons along its top."
 },
 {
 "enemy": "Soldiers",
@@ -1578,10 +1578,10 @@
 {
 "enemy": "Spirits",
 "land": "Stronghold",
-"mark": "renamed",
+"mark": "new",
 "was": "The ancestral hillfort",
-"name": "The haunted hillfort",
-"concept": "The grassy rings of an ancient hillfort, where ghostly fires still burn at night."
+"name": "The beacon tower",
+"concept": "A round tower of rough stones on a bare hill, with a tall blue spirit flame burning on top."
 },
 {
 "enemy": "Spirits",
@@ -1610,10 +1610,10 @@
 {
 "enemy": "Tribesmen",
 "land": "Mountains",
-"mark": "kept",
+"mark": "new",
 "was": "The frost camp",
-"name": "The frost camp",
-"concept": "A camp of hide huts on a frozen lake, with fishing holes cut in the ice."
+"name": "The mountain herders' village",
+"concept": "Round stone huts on steep grassy ledges, with long-horned goats and bright woven blankets drying on the walls."
 },
 {
 "enemy": "Tribesmen",
@@ -1860,8 +1860,8 @@
 "land": "Caves",
 "mark": "new",
 "was": "The thimble tunnels",
-"name": "The hidden market",
-"concept": "A secret market in an old underground water hall, between hundreds of stone pillars."
+"name": "The cave of wonders",
+"concept": "A glittering desert cave where the trees grow jewels for fruit, with one old lamp on a high rock."
 },
 {
 "enemy": "Catfolk Bazaar",
@@ -1901,7 +1901,7 @@
 "mark": "new",
 "was": "The fort of nine locks",
 "name": "The auction house",
-"concept": "A rich round hall with rows of velvet seats around a small stage, and locked storerooms below it."
+"concept": "A round hall of carved wood, with rings of rugs and low tables around a small golden stage."
 },
 {
 "enemy": "Catfolk Bazaar",
@@ -2172,8 +2172,8 @@
 "land": "Mountains",
 "mark": "new",
 "was": "The frost-screen terraces",
-"name": "The rice terraces",
-"concept": "Flooded rice fields stepping down a green mountainside, with thatched farmhouses between them."
+"name": "The fighting monks' temple",
+"concept": "A red mountain temple with a wide stone training yard, wooden posts and long stairs down the cliff."
 },
 {
 "enemy": "Eastern Empire",
@@ -2244,8 +2244,8 @@
 "land": "Wilderness",
 "mark": "new",
 "was": "The holly weave",
-"name": "The autumn woods",
-"concept": "A forest of gold and red leaves, with carved stone arches over its paths."
+"name": "The lost woods",
+"concept": "A misty forest of giant old trees that all look the same, with crossing paths and signposts pointing every way."
 },
 {
 "enemy": "Elven Woods",
@@ -2268,8 +2268,8 @@
 "land": "Waterside",
 "mark": "new",
 "was": "The alderlace boardwalks",
-"name": "The white pools",
-"concept": "A chain of round, still pools in a birch wood, with white stone steps down into the water."
+"name": "The fountain of youth",
+"concept": "A white marble fountain in a quiet birch wood, its glowing water spilling into round, still pools."
 },
 {
 "enemy": "Elven Woods",
@@ -2437,7 +2437,7 @@
 "mark": "new",
 "was": "The ash antler wells",
 "name": "The iceberg sea",
-"concept": "A dark cold sea crowded with icebergs, with blue caves, ledges and snow bridges between them."
+"concept": "A dark cold sea crowded with white icebergs, with plank walkways, tents and fishing boats between them."
 },
 {
 "enemy": "Northern Jarldom",
@@ -2540,8 +2540,8 @@
 "land": "Stronghold",
 "mark": "new",
 "was": "The bent-horn corral",
-"name": "The siege yard",
-"concept": "A muddy walled yard full of half-built catapults, battering rams and siege towers."
+"name": "The orc fortress",
+"concept": "A huge fortress of sharpened logs, tusks and rough stone, with a spiked gate and red banners on its smoking towers."
 },
 {
 "enemy": "Orc Horde",
@@ -2652,8 +2652,8 @@
 "land": "Mountains",
 "mark": "new",
 "was": "The bent stag hostel",
-"name": "The mountain vineyards",
-"concept": "Steep green hillsides covered in rows of vines, with stone walls, wine presses and a small castle above."
+"name": "The princess's tower",
+"concept": "A tall round tower with no door, alone on a green mountain ledge, with roses climbing to its one high window."
 },
 {
 "enemy": "Western Kingdom",
@@ -2804,8 +2804,8 @@
 "land": "Wilderness",
 "mark": "new",
 "was": "The windfallen funeral road",
-"name": "The old sawmill",
-"concept": "A mossy sawmill beside a forest stream, with a big water wheel and tree trunks stacked high."
+"name": "The scarecrow fields",
+"concept": "Dark fields of tall dead corn under a low moon, with ragged scarecrows on crooked poles."
 },
 {
 "enemy": "Zombies",
@@ -2844,8 +2844,8 @@
 "land": "Ruins",
 "mark": "new",
 "was": "The bleached infirmary",
-"name": "The old market hall",
-"concept": "A huge covered market in a ruined city, its shops looted and its gates barred from inside."
+"name": "The dead village",
+"concept": "A rotting farm village with boarded windows, overturned carts and muddy footprints leading out of every door."
 },
 {
 "enemy": "Zombies",
@@ -2876,7 +2876,7 @@
 "land": "Otherworld",
 "mark": "new",
 "was": "The salt funeral loop",
-"name": "The endless graveyard",
-"concept": "Gravestones, tombs and little chapels as far as the eye can see, under a sickly green sky."
+"name": "The endless street",
+"concept": "One long street of broken houses and crooked lamp posts that never ends, under a sickly green sky."
 }
 ]
