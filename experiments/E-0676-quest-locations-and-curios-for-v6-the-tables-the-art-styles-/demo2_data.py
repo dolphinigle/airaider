@@ -7,7 +7,7 @@ MERC = {'cat': 'catkin-woman--negotiation-2', 'axe': 'westerner-man--intimidatio
 V = lambda s, c: PUB + f'audio/voice/{s}/{c}.ogg'
 SOUND = {'v-pay': V('smooth-talker--woman', 'base'), 'v-lead': V('born-leader--woman', 'base'), 'v-stop': V('bully--man', 'angry'), 'v-stag': V('gentle-giant--man', 'base'), 'r-pay': V('boisterous-bruiser--man', 'happy'), 'r-lead': V('boisterous-bruiser--man', 'happy'), 'r-stop': V('superstitious--woman', 'surprised'), 'r-stag': PUB + 'sound/v6-open-animal-1.ogg', 'pass': PUB + 'sound/pass-1.ogg', 'thud': PUB + 'sound/v6-land-slam-1.ogg'}
 def face(cut, skill): return next([h['x'], h['y']] for h in json.load(open(f'raw/cuts/{cut}.points.json'))['hits'] if h['skill'] == skill)
-def src(cut): return [s for s in json.load(open(f'raw/cuts/{cut}.points.json'))['sources'] if s['type'] == 'magic' and s['w'] < .3]
+def src(cut): return [s for s in json.load(open(f'raw/cuts/{cut}.points.json'))['sources'] if s['type'] == 'magic']
 def foot(cut):
     a = Image.open(f'raw/cuts/{cut}.png').split()[3].point(lambda v: 255 * (v > 100)); b = a.crop((0, int(a.height * .9), *a.size)).getbbox(); return (b[0] + b[2]) / 2 / a.width   # the middle of the feet: both states stand on the same spot
 def data(PD):

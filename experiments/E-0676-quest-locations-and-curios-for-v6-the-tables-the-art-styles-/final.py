@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""E-0676: the FINAL rooms and curios of a location, one file each in final/*.yaml (what v6 reads). `python3 final.py` checks every file by the settled rules and writes final/<name>.json."""
+import yaml, os, glob, itertools, json, collections, re, sys
+import concepts as C
+GROUPS = {'prize': C.KEYS[:7], 'other': C.KEYS[7:]}
+SKILLS = 'Melee Ranged Magic Spirit Nature Athletics Cooking Crafting Tailoring Mining Artistry Negotiation Leadership Intimidation Lore Smithing Roguery|Animal Handling|Doctor Alchemy Survival'.replace('|Animal Handling|', ' Animal_Handling ').split()
+SKILLS = [s.replace('_', ' ') for s in SKILLS]
+def load(f): return yaml.safe_load(open(f))
+def seats(curios, rooms, fights):   # can these curios and that many fights each get a room of their own?
+    def go(i, used):
+        if i == len(curios): return sum(r['name'] not in used and 'fight' in r['holds'] and 'boss' not in r['holds'] for r in rooms) >= fights
+        return any(go(i + 1, used | {r}) for r in curios[i]['rooms'] if r not in used)
+    return go(0, frozenset())
+def check(d):
+    R, Q = d['rooms'], d['curios']; bad = []; names = {r['name'] for r in R}; loc = {l['name']: l for l in json.load(open('locations.json'))}[d['location']]
+    if (loc['enemy'], loc['land']) != (d['enemy'], d['land']): bad.append('enemy or land')
+    if len(R) != 12 or sum('boss' in r['holds'] for r in R) != 2: bad.append(f'{len(R)} rooms')
+    if sum('fight' in r['holds'] for r in R) < 11: bad.append('too few rooms for a fight')
+    held = collections.Counter(h for q in Q for h in q['holds'])
+    bad += [f'nobody holds {k}' for k in C.KEYS if not held[k]] + [f'unknown {k}' for k in held if k not in C.KEYS]
+    if sum(n > 1 for n in held.values()) > 2 or max(held.values()) > 2: bad.append(f'held too often {held}')
+    for q in Q:
+        if len(set(q['rooms'])) < 2 or not set(q['rooms']) <= {r['name'] for r in R if 'curio' in r['holds']}: bad.append(f"{q['name']}: rooms")
+        for s, how, pose in q['skills']:
+            if s not in SKILLS or pose not in C.POSES or q['kind'] not in C.POSES[pose] or q['kind'] not in C.ONLY.get(s, (q['kind'],)): bad.append(f"{q['name']}: {s} ({pose})")
+        if len(q['concept'].split()) > 30: bad.append(f"{q['name']}: long concept")
+    at = collections.Counter(r for q in Q for r in q['rooms']); bad += [f"{r['name']}: {at[r['name']]} curios" for r in R if 'curio' in r['holds'] and at[r['name']] < 2]
+    pr = [q for q in Q if set(q['holds']) & set(GROUPS['prize'])]; ot = [q for q in Q if set(q['holds']) & set(GROUPS['other'])]
+    bad += [f"no room for {[q['name'] for q in (p, *o)]}" for p in pr for o in itertools.combinations(ot, 2) if p not in o and not seats([p, *o], R, 2)]
+    for t in ([x['name'] for x in R], [x['name'] for x in Q]): bad += [f'name twice {k}' for k, n in collections.Counter(t).items() if n > 1]
+    print(d['location'], len(R), 'rooms,', len(Q), 'curios | skills', dict(collections.Counter(s for q in Q for s, *_ in q['skills']).most_common()), '| not used', [s for s in SKILLS if s not in {x[0] for q in Q for x in q['skills']}], '\n  poses', dict(collections.Counter(x[2] for q in Q for x in q['skills'])), '| curios a room', dict(at), '\n  WRONG', bad); return bad
+V = '../../v5/src/unitart/'; I = json.load(open(V + 'illustration-style.json')); S = json.load(open(V + 'sprite-prompt.json'))['style']
+low = lambda t: t[0].lower() + t[1:]
+def room(r, d):   # the shared lighting line stays whole, with the light of this place after it (pt 2718)
+    sky = r['cover'] != 'indoors'; tall = r.get('tall') or ('the cave is' if d['land'] == 'Caves' else 'buildings and trees are' if sky else 'the room is')
+    return '\n\n'.join(['Draw a 16:9 landscape background painting for a 2D fantasy game. It stands empty, ready for the game to put its small characters on it.',
+     f"The place: {r['words']} Make it richly detailed: the things named are only a few of them.",
+     f"The view: level and from the side, as in a side-scrolling game. The ground is {low(r['ground'])}, open, flat and level. It fills the whole bottom quarter of the picture, from the left edge to the right edge and down to the bottom edge, and both bottom corners are as bare as the middle. Everything that stands in this place is behind it, further back; no rocks, bushes or flowers in front.\nSize: a grown person standing on that ground would be nearly half of the picture's height, and {tall} far taller than that.",
+     'There are no people and no animals in the picture.', '\n'.join([I['rendering'], 'Setting: Textured materials and layered depth.', I['lighting'][:-1] + ': ' + r['light'] + '.']),
+     'The sky is left fully transparent, with crisp clean edges and no haze or clouds; everything else is fully solid.' if sky else 'Background: opaque, painted edge to edge.', 'No text, letters or numbers anywhere.'])
+def sheet(Q):   # one curio side by side, or two on a square sheet; each before and after
+    two = len(Q) == 2; who = [q for q in Q if q['kind'] == 'person']
+    rows = [(f"{('Top row', 'Bottom row')[i]}, {low(q['concept'])}" if two else q['words']['title']) + f"\nLeft: {q['words']['before']}\nRight: {q['words']['after']}" for i, q in enumerate(Q)]
+    return '\n\n'.join([('Draw four separate game props on one square sheet, in two rows of two. The two in a row are' if two else 'Draw two separate game props side by side on one wide sheet. They are') + ' the same thing at the same size, seen from the same side: on the left as it is found, on the right after a hero has dealt with it.', *rows,
+     'Each is seen level and from the side, with its front turned towards the left. It rests on flat ground that is not drawn: nothing is under it, no grass, stone or stand, unless it is named above. Each is one single joined piece with a clean outer edge and wide empty space all around it, and none touches another or the edge of the sheet.',
+     f"Style: {S['rendering']}" + (f"\nPeople: {S['proportions']}" if who else ''), 'No text, letters or numbers anywhere.', 'Background: fully transparent, with no ground and no shadow under the props.'])
+def prompts(d):
+    by = collections.defaultdict(list)
+    for q in d['curios']: by[re.sub(r'(-c\d+)-\d$', r'\1', q['picture'])].append(q)
+    out = {r['picture']: room(r, d) for r in d['rooms'] if 'words' in r} | {k: sheet(Q) for k, Q in by.items() if all('words' in q for q in Q)}
+    for k, v in out.items(): open(f'prompts/{k}.txt', 'w').write(v)
+    return sorted(out)
+if __name__ == '__main__':
+    n = 0; HT = json.load(open('final/heights.json'))
+    for f in sorted(glob.glob('final/*.yaml')):
+        d = load(f); n += len(check(d))
+        for q in d['curios']:   # its height in mercs, and where its effects start and its skills land (points.py), both from Haiku
+            p = f"raw/cuts/{q['picture'] if '-c' in q['picture'] else q['picture'] + '-1'}a.points.json"; q['height'] = HT.get(q['picture'])
+            if os.path.exists(p): j = json.load(open(p)); q['sources'], q['hits'] = j['sources'], j['hits']
+        json.dump(d, open(f[:-4] + 'json', 'w'), ensure_ascii=False, indent=1); print('  prompts', prompts(d))
+    sys.exit(bool(n))

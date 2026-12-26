@@ -1,0 +1,803 @@
+{
+ "location": "The spider caves",
+ "enemy": "Insects",
+ "land": "Caves",
+ "code": "caves",
+ "rooms": [
+  {
+   "name": "Webbed entrance",
+   "concept": "A wide cave mouth half closed by a curtain of old grey webs, with daylight coming in behind it.",
+   "ground": "Bare flat rock",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r1"
+  },
+  {
+   "name": "Lost camp",
+   "concept": "A dry cave with torn tents and cold campfires, all covered in thick webs.",
+   "ground": "Packed sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r4",
+   "words": "A dry cave with an old, abandoned camp. Torn canvas tents, cold campfires, folding tables and hanging lanterns stand along the back wall, and thick grey spider webs have grown over all of them.",
+   "light": "a dim cave, a little daylight falling in from a tunnel at one side, its far corners in deep shadow"
+  },
+  {
+   "name": "Silk tunnel",
+   "concept": "A long tunnel lined all over with smooth white silk.",
+   "ground": "Stone under a carpet of silk",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r5",
+   "words": "A long tunnel that giant spiders have lined all over with smooth white silk, wall and roof, like the inside of a sleeve. The silk is drawn into soft folds and thick strands, and round side tunnels open into darkness.",
+   "light": "a dim tunnel, soft grey light coming through the thin silk, the side tunnels black"
+  },
+  {
+   "name": "Mushroom cave",
+   "concept": "A wide damp cave with glowing blue mushrooms as tall as trees.",
+   "ground": "Dark soft earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r6",
+   "words": "A wide, damp cave with a forest of giant mushrooms, as tall as trees, with broad caps that glow a soft blue. Smaller ones grow in crowds around their feet, ferns and moss cover the rocks, and a few webs hang between the stems.",
+   "light": "a dark cave, lit by the soft blue glow of the mushrooms"
+  },
+  {
+   "name": "Web gorge",
+   "concept": "A deep dark gorge in the cave, with huge round webs stretched across it from wall to wall.",
+   "ground": "A broad rock ledge",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r7",
+   "words": "A deep, dark gorge inside a huge cave, seen from the broad rock ledge that runs along it. Behind the edge of the ledge the ground drops away, and giant round spider webs are stretched from wall to wall across the gorge, one behind another, down into the mist.",
+   "light": "a dim cave, pale light falling from cracks far above, the depths in shadow"
+  },
+  {
+   "name": "Bone cave",
+   "concept": "A low cave where the spiders throw what is left of their meals, heaped with bones, skulls and horns.",
+   "ground": "Trampled earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r8",
+   "words": "A cave with a low roof, where giant spiders throw what is left of their meals. High heaps of old bones are piled up against the back wall, with the skulls of oxen, elk and huge beasts, curved horns, ribs as long as a person, and scraps of web between them. The ground in front of the heaps is bare, without a single bone or stone on it.",
+   "light": "a dim cave, pale light from a tunnel at one side, its far corners in deep shadow"
+  },
+  {
+   "name": "Sinkhole",
+   "concept": "A deep round hole open to the sky, with ferns on its walls and a thin waterfall coming down.",
+   "ground": "Wet green moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r9",
+   "words": "The bottom of a deep, round hole in the ground of a forest, like a giant well of natural rock. Its high walls curve all the way around and are green with ferns and hanging roots, a thin waterfall comes down into a small pool at the back, dark cave mouths open at the bottom of the walls, and a few webs shine between the roots. Far above, its round edge is open to the sky. Nothing here was built by people.",
+   "light": "daylight falling straight down from above, the cave mouths dark"
+  },
+  {
+   "name": "Cocoon hall",
+   "concept": "A high cave with white cocoons of every size hanging from its roof, some as big as horses.",
+   "ground": "Smooth stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r2"
+  },
+  {
+   "name": "Egg chamber",
+   "concept": "A round cave with pale, glowing egg sacs packed into every hollow of its walls.",
+   "ground": "Stone under thin webs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r3"
+  },
+  {
+   "name": "Spider woman's room",
+   "concept": "A cave made into a fine room, with silk curtains, soft cushions and many candles.",
+   "ground": "Woven silk carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "picture": "caves-r10",
+   "words": "A cave that a clever, vain spider woman has made into a fine room. Long silk curtains in cream, rose and violet hang from the rock, with a huge heap of soft cushions at the back, tall silver candlesticks, and candles burning on every ledge.",
+   "light": "a dark cave, lit by the warm glow of the candles"
+  },
+  {
+   "name": "Great burrow",
+   "concept": "A huge round burrow dug out of brown earth, with thick roots in its roof and tunnel mouths all around.",
+   "ground": "Packed earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "picture": "caves-r11",
+   "words": "A huge round burrow that giant insects have dug out of brown earth. Thick tree roots hold up its roof like beams, claw marks run along the walls, and dark round tunnel mouths of every size open on all sides. The middle of the back wall is bare earth.",
+   "light": "a dim burrow, a few thin shafts of daylight coming through the roots, the tunnels black"
+  },
+  {
+   "name": "Queen's web",
+   "concept": "A huge cavern with one enormous round web filling its whole back.",
+   "ground": "Flat dark rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "picture": "caves-r12",
+   "words": "The largest cavern of a spider cave, so high that its roof is lost in the dark. One enormous round web fills the whole back of it, from wall to wall and from the roof almost to the ground, its thick threads shining silver with drops of water. Tall dark rocks stand on both sides.",
+   "light": "a dark cavern, one pale shaft of light falling on the great web from above, its sides in deep shadow"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Man in a cocoon",
+   "concept": "A worried man sitting on the ground, wrapped in white spider silk from his feet up to his chest.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "snips the silk open with scissors",
+     "Work"
+    ],
+    [
+     "Survival",
+     "cuts him loose with a hunting knife",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Webbed entrance",
+    "Cocoon hall"
+   ],
+   "after": "He sits there free and smiling, with torn silk all around him.",
+   "picture": "caves-c1-1",
+   "height": 0.65,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.63,
+     "y": 0.3,
+     "w": 0.03,
+     "h": 0.02,
+     "color": "#dfe8f0",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Tailoring",
+     "x": 0.23,
+     "y": 0.76
+    },
+    {
+     "skill": "Survival",
+     "x": 0.42,
+     "y": 0.53
+    }
+   ]
+  },
+  {
+   "name": "Lost explorer",
+   "concept": "A tired woman in dusty explorer's clothes, sitting on a flat rock with her head in her hands.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "gives her new courage to fight on beside them",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers her pay and a place in the company",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Lost camp",
+    "Sinkhole"
+   ],
+   "after": "She sits up straight on the rock with a big smile and one fist raised.",
+   "picture": "caves-c2-1",
+   "words": {
+    "before": "an adult woman, curvy and fit, with a long untidy blonde braid, in a dusty white blouse open at the collar, brown shorts, high boots and a red neckerchief. She sits on a low flat grey rock, her head in her hands, tired and without hope.",
+    "after": "the same woman sitting on the same rock in the same place, her back straight, with a big smile and one fist raised."
+   },
+   "height": 0.72,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.375,
+     "y": 0.38,
+     "w": 0.03,
+     "h": 0.02,
+     "color": "#e8f4ff",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Leadership",
+     "x": 0.37,
+     "y": 0.34
+    },
+    {
+     "skill": "Negotiation",
+     "x": 0.37,
+     "y": 0.34
+    }
+   ]
+  },
+  {
+   "name": "Webbed treasure chest",
+   "concept": "An old iron-bound treasure chest wrapped in thick white webs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock",
+     "Work"
+    ],
+    [
+     "Melee",
+     "chops off the webs and the lock",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold",
+    "valuable item"
+   ],
+   "rooms": [
+    "Cocoon hall",
+    "Egg chamber"
+   ],
+   "after": "The lid is open, the webs hang in rags and the chest is empty.",
+   "picture": "caves-c1-2",
+   "height": 0.65,
+   "sources": [],
+   "hits": [
+    {
+     "skill": "Roguery",
+     "x": 0.44,
+     "y": 0.65
+    },
+    {
+     "skill": "Melee",
+     "x": 0.43,
+     "y": 0.5
+    }
+   ]
+  },
+  {
+   "name": "Skeleton with a box",
+   "concept": "A skeleton in rusty armour, sitting against a rock and hugging a small iron box with both arms.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "gives the dead man his peace, and his arms let go",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "pulls the box out of his stiff arms",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bone cave",
+    "Web gorge"
+   ],
+   "after": "He sits there with his arms hanging down and the box gone.",
+   "picture": "caves-c2-2",
+   "words": {
+    "before": "an old human skeleton in a rusty breastplate and helmet, sitting on the ground against a grey rock with its legs out, hugging a small closed iron box to its chest with both arms. A few cobwebs hang on it.",
+    "after": "the same skeleton sitting against the same rock in the same place, its arms hanging down at its sides and nothing in its lap."
+   },
+   "height": 0.85,
+   "sources": [],
+   "hits": [
+    {
+     "skill": "Spirit",
+     "x": 0.55,
+     "y": 0.27
+    },
+    {
+     "skill": "Athletics",
+     "x": 0.47,
+     "y": 0.48
+    }
+   ]
+  },
+  {
+   "name": "Cocoon robber",
+   "concept": "A sly man in dark clothes crouching over a torn, empty cocoon, stuffing silver cups into his sack.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him to put his hands up",
+     "Angry"
+    ],
+    [
+     "Roguery",
+     "sneaks up behind him and ties his hands",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Cocoon hall",
+    "Silk tunnel"
+   ],
+   "after": "He kneels at the torn cocoon with his hands roped in front of him, the full sack beside him.",
+   "picture": "caves-c3-1",
+   "words": {
+    "before": "a lean, muscular adult man with slick black hair and a thin moustache, in a dark sleeveless jacket open over his bare chest, dark trousers and soft boots. He crouches with his face and knees towards the left. In front of him, on the left, lies a big, empty, torn white silk cocoon, and he stuffs a silver cup into a brown sack with a greedy grin.",
+    "after": "the same man in the same place, kneeling, his wrists tied together with rope in front of him, looking down with a sour face, the same torn cocoon, just as big, still lying in front of him on the left, and the full brown sack standing beside him."
+   },
+   "height": 0.8,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.61,
+     "y": 0.34,
+     "w": 0.03,
+     "h": 0.03,
+     "color": "#dde6f0",
+     "strength": 1
+    },
+    {
+     "type": "glint",
+     "x": 0.62,
+     "y": 0.6,
+     "w": 0.14,
+     "h": 0.2,
+     "color": "#e8e8f0",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Intimidation",
+     "x": 0.6,
+     "y": 0.25
+    },
+    {
+     "skill": "Roguery",
+     "x": 0.45,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "name": "Giant beetle shell",
+   "concept": "The empty shell of a giant beetle, as big as a cart, shining green and gold like metal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the shining plates off with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the shining plates off with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Bone cave",
+    "Sinkhole"
+   ],
+   "after": "Only the dull brown frame of the shell is left, with its shining plates gone.",
+   "picture": "caves-w2",
+   "words": {
+    "title": "The empty shell of a giant beetle, as big as a cart, a little lower than a person is tall.",
+    "before": "the whole empty shell of a long-dead giant stag beetle standing on the ground on its bent legs, its head and big jaws towards the left, its back covered with smooth curved plates that shine green and gold like polished metal.",
+    "after": "the same beetle shell in the same place with all its shining plates taken off, so that only the dull brown frame of its back, its head and its legs are left."
+   },
+   "height": 0.9,
+   "sources": [],
+   "hits": [
+    {
+     "skill": "Smithing",
+     "x": 0.4,
+     "y": 0.3
+    },
+    {
+     "skill": "Mining",
+     "x": 0.47,
+     "y": 0.42
+    }
+   ]
+  },
+  {
+   "name": "Silk loom",
+   "concept": "A tall wooden loom with a thick roll of shining silk cloth on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "weaves the last rows and cuts the cloth free",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "loosens the pegs and lifts the roll out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Spider woman's room",
+    "Silk tunnel"
+   ],
+   "after": "The frame of the loom stands empty, with a few cut threads hanging from it.",
+   "picture": "caves-c3-2",
+   "words": {
+    "before": "a tall old wooden loom, a little higher than a person, standing on its own four feet, with hundreds of white threads stretched on it and a thick roll of shining pale violet silk cloth at its front.",
+    "after": "the same loom in the same place with the cloth and the roll gone, its wooden frame empty except for a few cut white threads hanging down."
+   },
+   "height": 1.25,
+   "sources": [],
+   "hits": [
+    {
+     "skill": "Tailoring",
+     "x": 0.25,
+     "y": 0.6
+    },
+    {
+     "skill": "Crafting",
+     "x": 0.02,
+     "y": 0.68
+    }
+   ]
+  },
+  {
+   "name": "Healer's backpack",
+   "concept": "A big canvas backpack standing open, full of bandages, splints and little jars.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "cleans and bandages everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "splints and bandages everyone, as hunters do",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Lost camp",
+    "Webbed entrance"
+   ],
+   "after": "The backpack lies flat and empty, with a few empty jars beside it.",
+   "picture": "caves-c4-1",
+   "words": {
+    "before": "a big, sturdy canvas backpack with wide straps, as high as a person's waist, standing upright and open, stuffed full of rolled white bandages, wooden splints, green herbs and little glass jars.",
+    "after": "the same backpack in the same place, sagged flat and empty, with three empty glass jars and one loose end of bandage beside it."
+   },
+   "height": 0.45,
+   "sources": [],
+   "hits": [
+    {
+     "skill": "Doctor",
+     "x": 0.5,
+     "y": 0.38
+    },
+    {
+     "skill": "Survival",
+     "x": 0.58,
+     "y": 0.24
+    }
+   ]
+  },
+  {
+   "name": "Barrel of lamp oil",
+   "concept": "An open barrel of lamp oil with a crate of empty bottles and rags beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "mixes fire bottles for everyone, for insects fear fire",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "fills the bottles with oil and gives each a rag to light",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Lost camp",
+    "Webbed entrance"
+   ],
+   "after": "The barrel lies on its side, empty, and the crate is empty too.",
+   "picture": "caves-c5-1",
+   "words": {
+    "before": "an open wooden barrel, as high as a person's waist, full to the brim with golden lamp oil, and close against it a low wooden crate full of empty glass bottles and strips of white rag.",
+    "after": "the same barrel lying on its side, empty, and the same low crate beside it with nothing in it."
+   },
+   "height": 0.5,
+   "sources": [],
+   "hits": [
+    {
+     "skill": "Alchemy",
+     "x": 0.62,
+     "y": 0.6
+    },
+    {
+     "skill": "Crafting",
+     "x": 0.3,
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "name": "Wasp nest",
+   "concept": "A fat grey wasp nest as big as a barrel, built around a tree stump, with wasps as big as birds crawling on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "smokes them out with burning wet leaves",
+     "Work"
+    ],
+    [
+     "Magic",
+     "drives them out with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Mushroom cave",
+    "Sinkhole"
+   ],
+   "after": "The nest is quiet and empty, with not one wasp on it.",
+   "picture": "caves-c4-2",
+   "words": {
+    "before": "a fat, round, grey paper wasp nest as big as a barrel, built around an old broken tree stump that stands on the ground, together as high as a person's chest, with swirling paper layers and a dark round hole, and eight black and yellow wasps as big as birds crawling on it.",
+    "after": "the same nest on the same stump in the same place, quiet and empty, its round hole dark, with not one wasp on it."
+   },
+   "height": 0.6,
+   "sources": [
+    {
+     "type": "swarm",
+     "x": 0.47,
+     "y": 0.52,
+     "w": 0.95,
+     "h": 0.92,
+     "color": "#201a0c",
+     "strength": 2
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Nature",
+     "x": 0.19,
+     "y": 0.6
+    },
+    {
+     "skill": "Magic",
+     "x": 0.5,
+     "y": 0.55
+    }
+   ]
+  },
+  {
+   "name": "Spider woman with a horn",
+   "concept": "A beautiful woman with the body of a giant black spider, resting on silk cushions with a big curved horn at her lips, ready to call the others.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "promises to leave her and her home in peace",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "performs for her until she forgets the horn",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Spider woman's room",
+    "Silk tunnel"
+   ],
+   "after": "She rests there smiling, her chin on her hand and the horn lying in front of her.",
+   "picture": "caves-w3",
+   "words": {
+    "title": "An arachne, an adult woman from the waist up and a giant black spider below, resting on a low heap of silk cushions, together as high as a person.",
+    "before": "a beautiful adult woman with long black hair, pale skin and red lips, in a deep-cut violet silk top and silver jewels, whose lower body is a glossy black giant spider with eight long legs folded on the cushions. She holds a big curved white horn with silver rings at her lips and looks out of the corner of her eye, sly and watchful.",
+    "after": "the same arachne in the same place on the same cushions, smiling with pleasure, her chin resting on one hand, the horn lying on the cushion in front of her."
+   },
+   "height": 0.8,
+   "sources": [
+    {
+     "type": "breath",
+     "x": 0.26,
+     "y": 0.31,
+     "w": 0.03,
+     "h": 0.03,
+     "color": "#e6eef5",
+     "strength": 1
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Negotiation",
+     "x": 0.29,
+     "y": 0.24
+    },
+    {
+     "skill": "Artistry",
+     "x": 0.13,
+     "y": 0.26
+    }
+   ]
+  },
+  {
+   "name": "Trapdoor spider",
+   "concept": "A mound of earth with a round lid half open, and hairy legs and shining eyes waiting under it.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Ranged",
+     "shoots at its legs, so that it pulls back and shuts the lid",
+     "Attack"
+    ],
+    [
+     "Animal Handling",
+     "feeds it meat until it is full and shuts the lid",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Bone cave",
+    "Mushroom cave"
+   ],
+   "after": "The lid is shut tight, and nothing looks out.",
+   "picture": "caves-c5-2",
+   "words": {
+    "before": "a low, wide mound of dark earth, as high as a person's waist, with a thick round lid of earth and moss on its top, lifted halfway on its left side. Under the lid two long hairy brown spider legs reach out and four round eyes shine in the dark.",
+    "after": "the same mound in the same place with its round lid shut tight, only a thin round line showing where it is, no legs and no eyes."
+   },
+   "height": 0.5,
+   "sources": [
+    {
+     "type": "window",
+     "x": 0.445,
+     "y": 0.435,
+     "w": 0.17,
+     "h": 0.07,
+     "color": "#ffc04a",
+     "strength": 2
+    }
+   ],
+   "hits": [
+    {
+     "skill": "Ranged",
+     "x": 0.28,
+     "y": 0.46
+    },
+    {
+     "skill": "Animal Handling",
+     "x": 0.44,
+     "y": 0.45
+    }
+   ]
+  },
+  {
+   "name": "Wall of web",
+   "concept": "A thick white spider web stretched between two tall rocks, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "burns the web with a fire spell",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "hacks a way through",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "burns it away with a torch",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Web gorge",
+    "Mushroom cave",
+    "Egg chamber"
+   ],
+   "after": "The two rocks stand alone, with a few rags of web hanging from them.",
+   "picture": "caves-w1",
+   "height": 1.25,
+   "sources": [],
+   "hits": [
+    {
+     "skill": "Melee",
+     "x": 0.3,
+     "y": 0.55
+    },
+    {
+     "skill": "Magic",
+     "x": 0.5,
+     "y": 0.45
+    },
+    {
+     "skill": "Survival",
+     "x": 0.25,
+     "y": 0.62
+    }
+   ]
+  }
+ ]
+}
