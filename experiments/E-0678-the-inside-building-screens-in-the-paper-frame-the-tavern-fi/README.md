@@ -54,6 +54,8 @@ Checks: `look2.cjs` (hall.html) and `look.cjs` clean but for the known 5 x 9 px 
 
 **Round 2 (points 2745, 2746): one toggle, and the Infirmary's two jobs.** The seven need buildings that only repeat the Tavern are off the page (their data stays in `buildings.js`; `assets.py <name>` builds them). The toggle: the Tavern's plate in all nine other screens (`togs()` in `hall.html`), noted for the farm and smithy in concept-art.md. The stock and flow I had put on it are gone, against point 2664. The Infirmary: `ward` in `buildings.js`; v5's injuries and fees (the worst heals first, one a week a bed); two beds, a third for sale, a second doctor from tier II; `#infirmary/bed-3` opens the list. Clicked through: a patient in, one out, plates flipped, stepped and bought, all sums right.
 
+**No names on the worker cards (point 2749)**, here and in the Farm, Smithy (E-0675) and Embassy (E-0673); the accepted pictures saved again, compared by code: only the cards differ. Hashes: farm none, `ups-c-3`, `ups-c-4` (tier-v), `smithy`, `smithy-ups-c-3`; embassy none, `kingdom`, `ups-c-4`.
+
 ## Next
 
 The designer's word on all of them. Then: save the accepted ones over `screens/building-5..15`, their rows in concept-art.md, notes for v6 under FT-138.
