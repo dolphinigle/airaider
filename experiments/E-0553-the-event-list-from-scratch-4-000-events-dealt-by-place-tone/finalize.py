@@ -94,3 +94,4 @@ if __name__ == '__main__':
     main(); import rewrite_apply; rewrite_apply.main(); import subprocess, sys
     for f in ('embassy_cut.py', 'need_thralls.py'): subprocess.run([sys.executable, f], check=True, stdout=subprocess.DEVNULL)  # done by hand until 2026-12-25; left out, a new run lost them
     import buildings, shutil; os.makedirs('raw/before-buildings', exist_ok=True); [shutil.copy(f'{OUT}{n}.jsonl', 'raw/before-buildings/') for n in ('four', 'one', 'fame')]; buildings.main()  # the buildings' v6 names (E-0666)
+    import event_places; event_places.put_in()  # the v6 locations (D-1103 point 2742)

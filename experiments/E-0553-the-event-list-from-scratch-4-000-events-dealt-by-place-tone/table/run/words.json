@@ -12701,6 +12701,24 @@
 "t": "debt",
 "f": "elven woods"
 }
+],
+"greenskins are coming to raid our fort": [
+{
+"t": "raid_coming",
+"is": "greenskins"
+}
+],
+"greenskins raided our fort and we did not stop them": [
+{
+"t": "raid_lost",
+"is": "greenskins"
+}
+],
+"this week's quest was against the fae": [
+{
+"t": "quest_against",
+"is": "fae"
+}
 ]
 },
 "effects": {
@@ -18754,6 +18772,15 @@
 {
 "t": "good",
 "is": "tea",
+"by": "up"
+}
+],
+"this week's quest's foes are stronger, and it pays more": [
+{
+"t": "quest_harder"
+},
+{
+"t": "quest_pay",
 "by": "up"
 }
 ]

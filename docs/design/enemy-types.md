@@ -6,7 +6,7 @@ Who each enemy is, what it wants and how it lives, with every kind of enemy in i
 
 **Resist and weak** (D-1218, changed for v6 by pts 2697 and 2701): 30 types hold the 30 pairs of six elements, and six have neither: Bandits, Beasts, Greenskins, Slavers, Soldiers and Tribesmen. Only those six raid the fort (pt 1594). v5 still has Unknown.
 
-**Made for the Fae:** the 96 rows in all four enemy tables, nine splashes accepted (E-0654, pt 2735), and their names (E-0654 `names/fae.json`: 1,000 foe names, 100 boss first halves, 5 boss names on each of the 22 title words; v6 takes them in Unknown's place). **Still to make:** the Greenskins' five raid events and their warning (pts 1594, 1711).
+**Made for the Fae:** the 96 rows in all four enemy tables, 20 splashes accepted, the shooter boss drawn again (E-0654, pts 2735, 2742), and their names (E-0654 `names/fae.json`: 1,000 foe names, 100 boss first halves, 5 boss names on each of the 22 title words; v6 takes them in Unknown's place). Their events and the Greenskins' raid events and warning: E-0553 `f54` and `o20` (pt 2742).
 
 ## The 27 general enemies
 
