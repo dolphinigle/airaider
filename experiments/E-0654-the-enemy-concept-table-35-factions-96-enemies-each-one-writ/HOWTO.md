@@ -2,16 +2,16 @@
 
 **Only when the designer says so: it waits for the final phase (D-1103 point 2402).** All texts are finished; what is left is drawing, and nothing has to be written or decided first. The rules for how enemies look: [unit-art.md](../../docs/design/unit-art.md) section 13.
 
-**State 2026-12-25:** 3,360 enemies (35 factions, 16 archetypes, normal / elite / boss, two versions a and b), all four tables written. 803 splashes and 101 sprite sheets are drawn and accepted, in `/mnt/work/airaider-enemies-v6/{splash,sheet}/<faction>-<id>.png`; `drawn.json` lists them.
+**State 2026-12-26:** 3,456 enemies (36 factions, the Fae since then, 16 archetypes, normal / elite / boss, two versions a and b), all four tables written. 812 splashes and 101 sprite sheets are drawn and accepted, in `/mnt/work/airaider-enemies-v6/{splash,sheet}/<faction>-<id>.png`; `drawn.json` lists them.
 
 | Left | Pictures | On the API |
 |---|---|---|
-| Sheets, one for each faction and archetype | 467 | about $31 |
-| Sheets of every enemy that has a splash | 702 | about $47 |
-| Splashes of everybody else | 2,557 | about $139 |
-| Their sheets, after those splashes | 2,557 | about $171 |
+| Sheets, one for each faction and archetype | 471 | about $31 |
+| Sheets of every enemy that has a splash | 711 | about $47 |
+| Splashes of everybody else | 2,644 | about $144 |
+| Their sheets, after those splashes | 2,644 | about $177 |
 
-The Codex subscription draws the same pictures for no API money, within its limit (reset 2026-12-30 16:20). Measured on the API: 5.45 cents a splash, 6.7 a sheet; about $47 of the designer's $80 is left. Tell them the price first.
+The Codex subscription draws the same pictures for no API money, within its limit (reset 2026-12-30 16:20). Measured on the API: 5.45 cents a splash, 6.7 a sheet; about $28 of the designer's $80 is left (a rough count). Tell them the price first.
 
 ## Steps (run in this folder; `PILOT=pilot-rest` every time)
 

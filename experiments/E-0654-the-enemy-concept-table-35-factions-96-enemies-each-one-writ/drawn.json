@@ -25909,5 +25909,275 @@
   },
   "sprite": {},
   "art": {}
+ },
+ "fae-witch-shaman-boss-a": {
+  "round": "pilot-fae",
+  "concept": {
+   "id": "fae-witch-shaman-boss-a",
+   "faction": "Fae",
+   "archetype": "Witch / Shaman",
+   "rank": "boss",
+   "who": "Singed moth-winged candle lord who lights each enemy's candle and burns them down with it",
+   "member": "fae lord",
+   "sex": "man",
+   "people": "fae",
+   "body": "slender",
+   "look": "Huge black moth wings with singed glowing edges, waxen pale skin, gaunt beautiful face, long straight wax-white hair, candle-flame eyes",
+   "expression": "mournful, patient malice",
+   "clothes": "Crown of lit dripping candles, long black robe open to the waist, white wax drips over the shoulders, black trousers, gold chain belt",
+   "weapon": "Tall white candle with a fierce golden flame",
+   "colours": [
+    "black",
+    "candle gold",
+    "wax white"
+   ]
+  },
+  "splash": {
+   "pose": "He draws his tall white candle close to his lips, about to blow it out, watching the viewer with mournful malice.",
+   "movement": false,
+   "place": "midnight, a ruined chapel filled with hundreds of candles"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-witch-shaman-normal-b": {
+  "round": "pilot-fae",
+  "concept": {
+   "id": "fae-witch-shaman-normal-b",
+   "faction": "Fae",
+   "archetype": "Witch / Shaman",
+   "rank": "normal",
+   "who": "Black-and-pink-winged pixie who jabs hot pins into wax dolls to burn their likenesses",
+   "member": "pixie",
+   "sex": "woman",
+   "people": "pixie",
+   "body": "slender",
+   "look": "Knee-high, black butterfly wings with pink spots, sallow pinched face, dark-ringed pink eyes, long nose, ragged black hair",
+   "expression": "vengeful, gritted teeth",
+   "clothes": "Spiky crown of long pins, high-necked dress of black petals, black-and-pink striped sleeves, wax-spattered apron, pointed black shoes",
+   "weapon": "Yellow wax doll and a red-hot bronze pin",
+   "colours": [
+    "black",
+    "foxglove pink",
+    "wax yellow"
+   ]
+  },
+  "splash": {
+   "pose": "She holds a yellow wax doll toward the viewer, red-hot bronze pin poised to stab it, teeth gritted with vengeance.",
+   "movement": false,
+   "place": "dead of night, a candle maker's workshop with wax-covered tables"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-berserker-normal-b": {
+  "round": "pilot-fae",
+  "concept": {
+   "id": "fae-berserker-normal-b",
+   "faction": "Fae",
+   "archetype": "Berserker",
+   "rank": "normal",
+   "who": "A wine-mad satyr woman who charges horns first, then smashes with a heavy bronze wine jug.",
+   "member": "satyr",
+   "sex": "woman",
+   "people": "satyr",
+   "body": "voluptuous",
+   "look": "Dark brown goat legs, muddy hooves, stout forward-curving horns, flushed olive skin, tangled black hair full of vine leaves, bloodshot green eyes, wine-stained chin",
+   "expression": "bellowing, drunken fury",
+   "clothes": "Wine-splashed cream cloth knotted over her bust, ragged short purple hip wrap slipping low, broken ivy garland across one shoulder",
+   "weapon": "heavy dented bronze wine jug swung by its handle",
+   "colours": [
+    "wine purple",
+    "cream",
+    "bronze"
+   ]
+  },
+  "splash": {
+   "pose": "She charges horns first, bent low, bronze wine jug swinging behind her, bellowing in drunken fury at the viewer.",
+   "movement": true,
+   "place": "hot afternoon, sunny, a vineyard row on a dusty hillside"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-witch-shaman-elite-b": {
+  "round": "pilot-fae2",
+  "concept": {
+   "id": "fae-witch-shaman-elite-b",
+   "faction": "Fae",
+   "archetype": "Witch / Shaman",
+   "rank": "elite",
+   "who": "Huge shaggy swamp troll who stirs curses in her cauldron and ladles out green fire",
+   "member": "troll",
+   "sex": "woman",
+   "people": "troll",
+   "body": "voluptuous",
+   "look": "Twice man-height, shaggy swamp-green fur on arms and legs, mossy hair with water lilies, broad face, small tusks, copper eyes",
+   "expression": "slow, brooding glower",
+   "clothes": "Wrap of huge overlapping lily pads over bust and hips, heavy necklace of copper charms, frog bones and shells, copper anklets",
+   "weapon": "Copper cauldron under one arm, ladle of green fire",
+   "colours": [
+    "swamp green",
+    "copper",
+    "lily white"
+   ]
+  },
+  "splash": {
+   "pose": "She tips a ladle of green fire down toward the viewer, copper cauldron under one arm, glowering slowly and darkly.",
+   "movement": false,
+   "place": "green twilight, warm drizzle, a swamp of water lilies and willows"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-berserker-boss-a": {
+  "round": "pilot-fae2",
+  "concept": {
+   "id": "fae-berserker-boss-a",
+   "faction": "Fae",
+   "archetype": "Berserker",
+   "rank": "boss",
+   "who": "A moon-mad giant troll who flails all around him with his snapped bronze chains.",
+   "member": "troll",
+   "sex": "man",
+   "people": "troll",
+   "body": "bara",
+   "look": "Giant with rust-red shaggy fur, massive bare chest, tangled mane, long upcurved tusks, round glowing white eyes, rope-thick muscles",
+   "expression": "roaring, moonstruck rage",
+   "clothes": "Torn moss loincloth, trampled marigold garlands round his neck, broken bronze shackles on both wrists",
+   "weapon": "two long snapped bronze chains swung as flails",
+   "colours": [
+    "rust red",
+    "bronze",
+    "marigold"
+   ]
+  },
+  "splash": {
+   "pose": "He stoops and slams both snapped bronze chains down on the ground before the viewer, roaring in white-eyed, moonstruck rage.",
+   "movement": true,
+   "place": "midnight, full moon, a trampled hayfield with a smashed wooden fence"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-berserker-normal-a": {
+  "round": "pilot-fae2",
+  "concept": {
+   "id": "fae-berserker-normal-a",
+   "faction": "Fae",
+   "archetype": "Berserker",
+   "rank": "normal",
+   "who": "A waist-high redcap who charges shrieking with a bronze hatchet to redden his hat.",
+   "member": "redcap",
+   "sex": "man",
+   "people": "redcap",
+   "body": "lean",
+   "look": "Waist-high old man, leathery grey skin, hooked nose, long yellow teeth, stringy white hair and beard, burning red eyes, sinewy arms",
+   "expression": "shrieking, wide-eyed fury",
+   "clothes": "Tall dripping blood-red cap, bare bony chest, ragged dirty-grey kilt, heavy bronze-shod boots too big for him",
+   "weapon": "notched bronze hatchet",
+   "colours": [
+    "blood red",
+    "dirty grey",
+    "bronze"
+   ]
+  },
+  "splash": {
+   "pose": "He runs shrieking at the viewer with his notched bronze hatchet high above his head, his eyes wide with fury.",
+   "movement": true,
+   "place": "red dusk, windy, a ruined watchtower yard full of rubble"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-support-mage-boss-b": {
+  "round": "pilot-fae3",
+  "concept": {
+   "id": "fae-support-mage-boss-b",
+   "faction": "Fae",
+   "archetype": "Support Mage",
+   "rank": "boss",
+   "who": "Grand violet-winged fairy godmother who wishes glass armour and new strength onto her favourites",
+   "member": "fae lady",
+   "sex": "woman",
+   "people": "fae",
+   "body": "voluptuous",
+   "look": "Sweeping violet butterfly wings with glassy panes, mature beautiful face, fine lines, high silver-white curls, violet eyes, star-shaped beauty mark",
+   "expression": "doting, dangerous warmth",
+   "clothes": "Off-shoulder low violet gown with a high front slit, sparkling glass-blue petticoat, silver star necklace, long violet gloves, glass slippers",
+   "weapon": "Silver wand tipped with a shining glass star",
+   "colours": [
+    "violet",
+    "glass blue",
+    "moon silver"
+   ]
+  },
+  "splash": {
+   "pose": "She whirls her glass star wand overhead as shining glass armour closes around her body, smiling at the viewer with doting, dangerous warmth.",
+   "movement": true,
+   "place": "close to midnight, a grand marble staircase lit by chandeliers"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-animal-master-normal-a": {
+  "round": "pilot-fae3",
+  "concept": {
+   "id": "fae-animal-master-normal-a",
+   "faction": "Fae",
+   "archetype": "Animal Master",
+   "rank": "normal",
+   "who": "Amber dragonfly-winged pixie drover who switches a snapping stag beetle bigger than himself into battle",
+   "member": "pixie",
+   "sex": "man",
+   "people": "pixie",
+   "body": "lean",
+   "look": "Knee-high, amber dragonfly wings, glossy blue-black skin with a green beetle sheen, rugged handsome face, clubbed beetle antennae, scruffy ginger side-whiskers, solid green eyes",
+   "expression": "bossy, mid-shout",
+   "clothes": "Glossy black beetle-shell shoulder cape, rough bark breeches, moss-green neckerchief, bare wiry chest, grass-rope belt",
+   "weapon": "Long willow switch, huge black stag beetle",
+   "colours": [
+    "amber",
+    "beetle black",
+    "moss green"
+   ]
+  },
+  "splash": {
+   "pose": "He cracks his willow switch over the huge black stag beetle beside him, shouting bossily as its jaws snap at the viewer.",
+   "movement": true,
+   "place": "humid evening, after rain, a rotting log with a woodcutter's big axe in it"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "fae-berserker-elite-a": {
+  "round": "pilot-fae3",
+  "concept": {
+   "id": "fae-berserker-elite-a",
+   "faction": "Fae",
+   "archetype": "Berserker",
+   "rank": "elite",
+   "who": "A ram-horned satyr who headbutts shields apart and swings a barrel-headed maul.",
+   "member": "satyr",
+   "sex": "man",
+   "people": "satyr",
+   "body": "bara",
+   "look": "Huge, black-furred goat legs, thick chipped ram horns, dark skin, shaved head, braided black beard, orange eyes, dented scarred brow",
+   "expression": "snorting, lowered-head glare",
+   "clothes": "Tiny black leather loincloth, wine-red and marigold swirls painted over his bare chest, marigold cord round each horn",
+   "weapon": "long maul with a wine barrel for a head",
+   "colours": [
+    "black",
+    "wine red",
+    "marigold"
+   ]
+  },
+  "splash": {
+   "pose": "He rears up to slam his ram horns down, barrel maul swinging low beside him, snorting and glaring at the viewer.",
+   "movement": true,
+   "place": "night, clear sky, a village square lit by burning torches"
+  },
+  "sprite": {},
+  "art": {}
  }
 }

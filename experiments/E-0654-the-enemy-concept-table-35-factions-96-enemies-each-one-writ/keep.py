@@ -1,17 +1,12 @@
-"""the enemies drawn for good: python3 -B keep.py -> drawn.json (tables 1 to 4 of each) and /mnt/work/airaider-enemies-v6/{splash,sheet}/ID.png. Later rounds skip these ids."""
+"""the enemies drawn for good: python3 -B keep.py -> drawn.json (tables 1 to 4 of each) and /mnt/work/airaider-enemies-v6/{splash,sheet}/ID.png. Later rounds skip these ids.
+What drawn.json holds stays: the first rounds' own pictures went to the archive on 2026-12-26 (set v6-trial-pages), and /mnt/work/airaider-enemies-v6 has the accepted ones. Only new pictures are added."""
 import json, os, shutil
 H = os.path.dirname(os.path.abspath(__file__)); P = '/mnt/work/airaider-splash/pages/enemy2'; O = '/mnt/work/airaider-enemies-v6'
-NO = {('pilot', 'Ghosts'), ('pilot', 'Zombies'), ('pilot-dead', 'Zombies'), ('pilot', 'Gargoyles'), ('pilot', 'Eldritch'), ('pilot-types', 'Plants'), ('pilot-types', 'Golems')}   # turned down by the designer
-SPLASH = {'pilot-poses', 'pilot-splash', 'pilot-one'}   # accepted with the splash alone; take it out once their tables 3 and 4 and sheets are there
 def rows():
-    o = {}
-    for d in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds', 'pilot-again', 'pilot-four', 'pilot-poses', 'pilot-sheets', 'pilot-three', 'pilot-splash', 'pilot-one'):
-        only = d in SPLASH; T = {k: {} if only and k in ('sprite', 'art') else {x['id']: x for x in json.load(open(f'{H}/{d}/table/{k}.json'))} for k in ('concept', 'splash', 'sprite', 'art')}
-        for i, x in T['concept'].items():
-            if (d, x['faction']) in NO: continue
-            if not only and not os.path.exists(f"{P}{d[5:]}/out/sheet-{x['id']}.png"): print('no sheet yet', x['id']); continue
-            o[i] = {'round': d, 'concept': x, **{k: {a: b for a, b in T[k][i].items() if a != 'id'} if T[k] else {} for k in ('splash', 'sprite', 'art')}}
-    for i, v in json.load(open(H + '/rewritten.json')).items(): [o.pop(f'{i}-{k}', None) for k in v if o.get(f'{i}-{k}', {}).get('round') != 'pilot-one']   # written again (redo.py)
+    o = json.load(open(H + '/drawn.json')); gone = [i for i in o if not os.path.exists(f'{O}/splash/{i}.png')]; assert not gone, ('accepted pictures are missing', gone[:5])
+    for d in ('pilot-fae', 'pilot-fae2', 'pilot-fae3'):   # accepted with the splash alone (D-1103 point 2735)
+        T = {k: {x['id']: x for x in json.load(open(f'{H}/{d}/table/{k}.json'))} for k in ('concept', 'splash')}
+        for i, x in T['concept'].items(): o.setdefault(i, {'round': d, 'concept': x, 'splash': {a: b for a, b in T['splash'][i].items() if a != 'id'}, 'sprite': {}, 'art': {}})
     return o
 def later(o):
     """what rest.py made ready and somebody drew (enemy2-rest), and the sample sheets of pilot-one: the texts are the tables' own"""
@@ -28,7 +23,8 @@ if __name__ == '__main__':
     for k in ('splash', 'sheet'):
         os.makedirs(f'{O}/{k}', exist_ok=True)
         for i, x in R.items():
-            if k == 'splash' or x['art']: shutil.copy2(f"{P}{(k == 'sheet' and x.get('sheet') or x['round'])[5:]}/out/{k}-{i}.png", f'{O}/{k}/{i}.png')
+            q = f"{P}{(k == 'sheet' and x.get('sheet') or x['round'])[5:]}/out/{k}-{i}.png"
+            if (k == 'splash' or x['art']) and not os.path.exists(f'{O}/{k}/{i}.png'): shutil.copy2(q, f'{O}/{k}/{i}.png')
     import faction as F   # the table holds an enemy as it was drawn
     for y in F.E.DATA:
         T = F.J(f"{H}/table/{y['id']}.json"); c = 0
@@ -39,7 +35,4 @@ if __name__ == '__main__':
                 q['concept']['member'] = x['member']
         if c: F.save(T, f"table/{y['id']}.json")
     json.dump(R, open(H + '/drawn.json', 'w'), indent=1, ensure_ascii=False)
-    for k in ('splash', 'sheet'):
-        for p in os.listdir(f'{O}/{k}'):
-            if p[:-4] not in R or (k == 'sheet' and not R[p[:-4]]['art']): os.makedirs(P + '/turned-down', exist_ok=True); shutil.move(f'{O}/{k}/{p}', f'{P}/turned-down/{k}-{p}')
     print(len(R), 'drawn,', len({x['concept']['faction'] for x in R.values()}), 'types')

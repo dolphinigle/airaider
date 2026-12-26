@@ -111,6 +111,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 ## Foes
 
 - **A foe is a name and a look:** one attack on a timer (3 s, the boss 4 s), hitting the front merc; no roles, kits or AI (D-0310, D-0315, D-0556 item 6). Its hit has no type; dodge, Guarded Strike's Tough, the Guarded mod and a ward cut it; the clock grows it.
+- **v6: the 36 enemy types of [enemy-types.md](enemy-types.md), with no Unknown** (D-1218; D-1103 points 2697, 2701). The families below are the first v5 design.
 - **Families: Humanoid, Beast, Undead, Construct, Eldritch, Unknown.** A quest has one, shown on its card (D-0310). Each fixes a Weak and a Resist:
 
 | Family | Weak | Resist |

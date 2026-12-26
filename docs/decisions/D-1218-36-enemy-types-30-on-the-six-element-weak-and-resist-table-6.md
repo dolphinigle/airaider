@@ -33,6 +33,7 @@ The designer, verbatim: "we DONT want 10 new types just for the spirit row. we j
 | Dark | Eldritch | Vampires | Inquisitors | Eastern Empire | | Ensorcelled thralls |
 | Spirit | Elven Woods | Spirits | Golems | Constructs | Celestials | |
 
+- **Changed for v6 (D-1103 points 2697, 2701): the Fae take Unknown's place and resist Spirit, weak to Physical; the Greenskins become neutral and a raider; the pairs that moved with them are in [enemy-types.md](../design/enemy-types.md).**
 - **Neutral:** Bandits, Slavers, Soldiers, Tribesmen, Beasts, Unknown. Unknown's dealt pair may now include Spirit.
 - Moved from their point-150 pairs: Ghosts, Skeletons, Ensorcelled thralls, Constructs, Spirits; Soldiers, Tribesmen and Beasts became neutral. Twelve kept their pairs.
 - Claude's, flagged: the six neutral picks, every pair, the new types' looks and archetype leanings (the Foe Archetypes page, section 6).

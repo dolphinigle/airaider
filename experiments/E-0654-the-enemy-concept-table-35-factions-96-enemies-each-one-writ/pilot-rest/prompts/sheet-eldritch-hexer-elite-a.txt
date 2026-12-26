@@ -1,0 +1,16 @@
+Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): seven full-body pictures of one enemy in a side-view battle. Input 1 is the layout: keep its thin cyan lines and cells exactly, and put the enemy, at the same scale in every picture, in place of the placeholder figures. Input 2 is the splash of the enemy: take the face, build, colours, clothes and gear from it and leave its scenery out.
+Super-deformed anime miniatures, 2.5 heads tall, expressive mature faces, broad compact torsos and oversized hands and feet. Japanese mobile RPG anime art: bold dark outlines, sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights. Vibrant colors.
+The enemy: adult Gaunt, stooped bearded man in a ragged open purple robe, a column of small eyes up his brow, inky feelers for left fingers, floating open book.
+Top row, pictures 1 to 4, one in each cell.
+1. Idle, ready to fight. He feeds a strip of parchment to his floating book, whispering to it feverishly.
+2. Struck by a blow. He hunches over and clutches his bare chest, black ink spurting between his fingers, hood thrown back. Torn, plain to see: hood, one whole sleeve, parchment strips at the waist.
+3. Weakened. He sags at the knees as ink crawls up both arms, his book sinking low.
+4. Battle cry. He reads aloud from the book held high, inky letters lifting off its pages.
+Bottom row, pictures 5 to 7, one in each cell.
+5. The wind-up. He twists away to the left, the open book drawn back high in his right hand.
+6. The attack, the same blow landing, reaching to the right through its wide cell. He lunges to the right, sweeping a wave of black ink off the open book. In the wind-up and in the attack alike: the weapon is in the near hand.
+7. Defeated, low on the ground. He lies curled in a pool of ink, his book face down beside him.
+In every picture the face, the size, the colours and the gear stay the same; only the struck picture has the clothes torn. The enemy is turned to the right in three-quarter view.
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure, and everything with it, is drawn whole and small enough to stand inside its own cell with free magenta on all sides.
+Effects: none, no lines, marks, letters or sparkles; the game adds them later.
+Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any figure.

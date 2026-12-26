@@ -1,0 +1,16 @@
+Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): seven full-body pictures of one enemy in a side-view battle. Input 1 is the layout: keep its thin cyan lines and cells exactly, and put the enemy, at the same scale in every picture, in place of the placeholder figures. Input 2 is the splash of the enemy: take the face, build, colours, clothes and gear from it and leave its scenery out.
+Super-deformed anime miniatures. Keep the anatomy of the creature in the splash. Japanese mobile RPG anime art: bold dark outlines, sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights. Vibrant colors.
+The enemy: Horse-sized giant falcon, sleek and slate-feathered, with long sickle wings, a black-hooded head, barred cream breast, long black talons and one milky eye.
+Top row, pictures 1 to 4, one in each cell.
+1. Idle, ready to fight. It hunches with its sickle wings half spread around it, head dead level, staring coldly to the right.
+2. Struck by a blow. It tumbles backwards out of its dive, wings flung crooked, tail feathers bursting loose, beak open in shock. Broken, plain to see: long tail feathers torn out, a gap ripped in one wing's flight feathers.
+3. Weakened. It flaps lopsidedly just above the ground, one wing beating, the other stuck shut, straining angrily.
+4. Battle cry. It climbs steeply with wings swept high and talons spread, shrieking fiercely.
+Bottom row, pictures 5 to 7, one in each cell.
+5. The wind-up. It hangs in the air leaning back to the left, wings high, both feet drawn up, glaring coldly.
+6. The attack, the same blow landing, reaching to the right through its wide cell. It swoops low to the right, raking both feet of long black talons far out ahead of it. In the wind-up and in the attack alike: the same part of the body strikes.
+7. Defeated, low on the ground. It lies crumpled on its folded sickle wings, eyes shut, talons clenched on nothing.
+In every picture the face, the size, the colours and the gear stay the same. The enemy is turned to the right in three-quarter view.
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure, and everything with it, is drawn whole and small enough to stand inside its own cell with free magenta on all sides.
+Effects: none, no lines, marks, letters or sparkles; the game adds them later.
+Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any figure.
