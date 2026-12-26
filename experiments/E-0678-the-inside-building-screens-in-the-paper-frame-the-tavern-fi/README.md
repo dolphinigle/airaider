@@ -30,6 +30,8 @@ What it shows is settled: the accepted Tavern (E-0642, point 2202: ten drinks, o
 
 Page: https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh (slug `bfe4e7ae-f370-48a9-84e3-c018a86c2850`). Overlap check clean on all tiers; Haiku read every plate right, the states clear, "none left" the least so.
 
+**The Tavern is accepted (point 2728):** "looks good … go ahead and make everything"; then "dont make the others. fix the top bar first". Agreed with it: the strips' sheets and the Tavern's islands, both 1536 x 1024.
+
 ## Next
 
-The designer's word on the Tavern; then the strips' first sheet; then the Dormitory with its Rooms.
+After the top bar (point 2729): the first sheet of strips, the Tavern's islands, then the other buildings, the Dormitory first.
