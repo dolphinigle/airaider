@@ -97,6 +97,7 @@ The designer: "can you use that to ask a subagent to basically haiku vision chec
 - `check/page.py` and `template.html` build a page for ticking the pictures; it is only on disk (`/mnt/work/airaider-splash/pages/check1/p`), it was not put online.
 - **Executioner** (the designer asked for a muscular sleeveless one like a picture from the concept art): he is in the table already, `westerner-man/intimidation-2`, with splash and sheet. Offered, not answered: a second one who fights with a two-handed axe.
 - **Heights and particle points** of the 1,189 sheets: done, E-0658.
+- **The executioner without bells** (westerner-man/intimidation-2, point 2733, 2026-12-26, `check/wraps.py`, Codex subscription): "plain black wrist wraps" in his row, splash line, `mend.json` and `fix/2-westerner-man-070.json`; new ideas for idle, leisure and celebrate. Splash: an edit of the two wrists laid on the old pixels. Sheet drawn again from it, one try; Haiku: 14 figures, no bells, no broken hands; his work pair turns the axe over between A and B, as it did before (kept). Old sheet in `pose10/old`, old points in `fx/old-wraps`. The page "Finished sprites" still shows the old one.
 
 ## Three crocodiles (2026-12-25, D-1103 point 2367)
 
