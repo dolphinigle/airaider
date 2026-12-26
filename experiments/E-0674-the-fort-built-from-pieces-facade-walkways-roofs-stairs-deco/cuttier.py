@@ -51,7 +51,7 @@ def green(t, K, w_=''):   # the tier's own bush, clump and tuft (frame6.yards)
         w, h = [v*z for v in J[n][:2]]; c = im.crop((max(0, round(x-60)), max(0, round(y-60)), round(x+w+60), round(y+h+50))); b = c.getbbox(); c = c.crop(b); q = J[n][1]*1.02/c.height; c = c.resize((round(c.width*q), round(c.height*q)), L); Q.save(c, f't{t}-{n}{w_}', c.width/2, c.height, K)
         if n == 'clump': u = c.crop((0, 0, c.width//2, c.height)); a = np.asarray(u).astype(float).copy(); a[..., 3] *= np.clip((u.width-np.arange(u.width))/50, 0, 1)[None]; u = Image.fromarray(a.astype('uint8'), 'RGBA').resize((u.width*2//3, u.height*2//3), L); Q.save(u, f't{t}-tuft{w_}', u.width/2, u.height, K)
 def winter(t, K):   # roofs come snowy with `roofs`; here the yard, on the plan frame6.winter made
-    import cut3 as D, bulk as B; D.KIT.update(json.load(open(H+'/raw/kit/kit3.json'))); D.cold(f't{t}-yardw', [(n.replace('t2-', f't{t}-'), x, y) for n, x, y in B.YARD[2]], K); D.things(f't{t}-morew', t, K, 'w'); green(t, K, 'w')
+    import cut3 as D, bulk as B; D.KIT.update(json.load(open(H+'/raw/kit/kit3.json'))); D.cold(f't{t}-yardw', [(n.replace('t2-', f't{t}-'), x, y) for n, x, y in B.YARD[2]], K); D.things(f't{t}-morew', t, K, 'w'); os.path.exists(f'{H}/raw/pics/t{t}-greenw.png') and green(t, K, 'w')
 if __name__ == '__main__':
     t = int(sys.argv[1]); K = {}; f = H+'/raw/kit/kit3.json'
     for a in sys.argv[2:] or ('walls', 'edges', 'floors', 'rails', 'stairs', 'parts', 'yard', 'more', 'roofs'): globals()[a](t, K)
