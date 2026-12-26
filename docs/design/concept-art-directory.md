@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 76 | 18 | 55 | 10 | 5 | 10 | 174 |
+| 76 | 19 | 57 | 8 | 5 | 10 | 175 |
 
 ## Starting the game
 
@@ -65,14 +65,14 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | Gathering and crafting | The room, its crew, the tiles, the goods | `screens/building-1-farm.jpg`, `screens/building-3-smithy.jpg` | Holds for 16 buildings | Building.tsx:474, Tiles.tsx:191 |
+| Done | Gathering and crafting | The room, its crew, the tiles, the goods | `screens/building-1-farm.jpg`, `screens/building-3-smithy.jpg` | The paper frame of every building (pt 2645) | Building.tsx:474, Tiles.tsx:191 |
 | **To do** | Painting the tiles | Pick a good as the brush and paint it on the tiles |  | Asked for in pt 2484 | Tiles.tsx:97 |
 | **To do** | Tiles in winter, and land for sale | Fields under snow, a tile to buy, an empty one |  |  | Tiles.tsx:191 |
 | **To do** | Auto and goods targets | "Keep 30 bread", buy when short, what is made first |  |  | Tiles.tsx:68, 82, 131 |
 | **To do** | How the numbers add up | The work of a building, line by line |  |  | Building.tsx:59 |
 | **To do** | Who works here | The list to fill a seat: skill, work before and after, where they come from |  |  | JobSlots.tsx:155 |
-| Done | Upgrades | Four columns, bought, ready, locked | `screens/building-2-farm-upgrades.jpg` |  | Research.tsx:193 |
-| **To do** | The "increase tier" picture | A grander picture for each building, tiers 1 to 4 |  | Postponed until its concept art (pt 2636, FT-136) | Research.tsx:193 |
+| Done | Upgrades | A row a tier, the next one big; V and VI at the end of the game | `screens/building-2-farm-upgrades.jpg`, `screens/building-2-farm-upgrades-tier-v.jpg` | On paper, for every building (pt 2645) | Research.tsx:193 |
+| **Part done** | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | The look is picked on the farm (pt 2641); the other buildings: FT-136 | Research.tsx:193 |
 | **To do** | A building not built yet | Its page greyed, with Build |  |  | Research.tsx:166 |
 | Done | Morale buildings | What it serves, on, off, run out | `screens/building-4-tavern.jpg`, `screens/building-7-dormitory.jpg` |  |  |
 | Done | Dormitory's rooms | Each merc in their people's room | `screens/building-8-dormitory-rooms.jpg`, `screens/rooms-1.jpg`, `screens/rooms-2.jpg`, `screens/rooms-3.jpg` |  | Housing.tsx:52 |
@@ -240,7 +240,7 @@
 |---|---|---|---|---|---|
 | In other work | Merc and thrall pictures | The big picture, four faces, the poses |  | 5,482 big pictures drawn; the rest in unit-art.md | look.ts:62 |
 | In other work | Enemies, elites and bosses | 36 kinds, 16 fighting styles |  | Look agreed on 20; the rest in the last phase (FT-121) | stage/assets.ts:55 |
-| Done | Icons on paper | 124 goods, 21 skills, 5 attributes, 121 traits, needs, 6 elements, statuses, 12 enemy mods, 22 battle items, 9 kinds of items | `paper/icons-on-paper.jpg` | Colour woodcuts (pt 2559); all 902 drawn (pt 2613, E-0670 `where.json`), accepted (pt 2624). In v5 most are emoji | engine/data/icons.ts |
+| Done | Icons on paper | 124 goods, 21 skills, 5 attributes, 121 traits, needs, 6 elements, statuses, 12 enemy mods, 22 battle items, 9 kinds of items | `paper/icons-on-paper.jpg` | Colour woodcuts (pt 2559); all 902 drawn (pt 2613, E-0670 where.json), accepted (pt 2624). In v5 most are emoji | engine/data/icons.ts |
 | Done | Building icons and tiles | One object each, never a house |  | The tool on a hanging sign, a sign for each family, pale with a coloured border (pts 2596, 2611, 2624); with and without the sign (pt 2617); tiles drawn (E-0670) | look.ts:33, 322 |
 | In other work | Relic pictures | One for each kind of thing |  | The relics' effects are settled first (E-0660) | look.ts:217 |
 | In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings, each faction's first quest, recruit, gift and blueprint |  | 6,157 in v5; new ones in E-0666, FT-128. The factions' 90 first times and their wars have stories and pictures in v6's set (E-0553), not in v5 | common.tsx:104, events/firsts.ts:46 |

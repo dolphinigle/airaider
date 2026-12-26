@@ -8,12 +8,13 @@ BODY = dict(bara='Massive', hunk='Muscular', musclegut='Stout', bear='Burly', th
 import sys; FACES = 'faces' in sys.argv
 def icon(src, n, w=96):
     if not os.path.exists(O + n): im = Image.open(src).convert('RGBA'); im.thumbnail((w, w), Image.LANCZOS); im.save(O + n, quality=88)
-def edge(rg, sk): t = np.asarray(Image.open(f'{S}keyed/{rg}/{sk}.png'))[..., 3] < 30; return next(x for x in range(500, 1254) if t[:, x:x + 6].mean() > .3) - 6
+wp = lambda f: f[:-4] + '.webp' if os.path.exists(f[:-4] + '.webp') else f # the finished sets are WebP, their PNGs in the archive (D-1103 point 2644)
+def edge(rg, sk): t = np.asarray(Image.open(wp(f'{S}keyed/{rg}/{sk}.png')))[..., 3] < 30; return next(x for x in range(500, 1254) if t[:, x:x + 6].mean() > .3) - 6
 def clean(k): # the sheet's cyan divider and the key's magenta fringe out, along the outer edges only
     a = np.asarray(k).copy(); r, g, b = (a[..., i].astype(int) for i in range(3)); m = np.zeros(r.shape, bool); m[:, :16] = m[:, -16:] = True; al = Image.fromarray(a[..., 3]).filter(ImageFilter.MinFilter(3)); bad = (g - r > 40) & (b - r > 40) & m; a[..., 3] = np.asarray(al)
     pad = Image.fromarray((a[..., 3] < 60).astype('u1') * 255).filter(ImageFilter.MaxFilter(9)); bad |= (r - g > 60) & (b - g > 60) & (np.asarray(pad) > 0); a[bad, 3] = 0; return Image.fromarray(a)
 def faces(rg, sk, x, i): # the sheet's four, parted at the emptiest row near each quarter: neutral, happy, angry, shocked -> -f1 ... -f4; -f, the small one of the strip, is the first
-    k = clean(Image.open(f'{S}keyed/{rg}/{sk}.png').convert('RGBA').crop((x + 6, 0, 1254, 1254))); q = np.asarray(k.getchannel('A')) > 200; c = [0] + [y - 25 + int(q[y - 25:y + 25].sum(1).argmin()) for y in (313, 627, 940)] + [1254]
+    k = clean(Image.open(wp(f'{S}keyed/{rg}/{sk}.png')).convert('RGBA').crop((x + 6, 0, 1254, 1254))); q = np.asarray(k.getchannel('A')) > 200; c = [0] + [y - 25 + int(q[y - 25:y + 25].sum(1).argmin()) for y in (313, 627, 940)] + [1254]
     for n in range(4):
         r = q[c[n]:c[n + 1]]; ys, xs = np.nonzero(r.mean(1) > .03)[0], np.nonzero(r.mean(0) > .03)[0]; f = k.crop((xs.min(), c[n] + ys.min(), xs.max() + 1, c[n] + ys.max() + 1)); w = min(f.size); f = f.crop(((f.width - w) // 2, 0, (f.width + w) // 2, w)); f.resize((300, 300), Image.LANCZOS).save(f'{O}{i}-f{n + 1}.webp', quality=86)
         if not n: f.resize((150, 150), Image.LANCZOS).save(f'{O}{i}-f.webp', quality=88)

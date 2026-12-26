@@ -3,6 +3,7 @@ import json, os, html
 from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); R = H + '/../../'; O = os.path.realpath(H + '/raw') + '/page'; os.makedirs(O, exist_ok=True)
 EV = '/mnt/work/airaider/airaider-events/pics/'; CA = R + 'docs/img/concept-art/'; NEW = '/mnt/work/airaider/airaider-events/redraw/n0148-1.png'
+wp = lambda f: f[:-4] + '.webp' if os.path.exists(f[:-4] + '.webp') else f # the finished sets are WebP, their PNGs in the archive (D-1103 point 2644)
 E553 = R + 'experiments/' + [d for d in os.listdir(R + 'experiments') if d.startswith('E-0553')][0]
 F = json.load(open(H + '/raw/factions.json')); ONE = {r['id']: r for r in map(json.loads, open(E553 + '/table/final/one.jsonl'))}
 def jpg(src, out, w, q=84):
@@ -14,7 +15,7 @@ FAV = dict(jarldom=172, kingdom=96, empire=655, isles=44, tribes=25, bazaar=12, 
 PEOPLE = dict(jarldom='Northern', kingdom='Western', empire='Eastern', isles='Southern', tribes='Wolfkin', bazaar='Catfolk', woods='Elf', throne='Dragonkin', horde='Orc')
 LEAN = {'Recruit ticket': 'often a recruit', 'Gold': 'often gold', 'Items': 'often potions and tools', 'Goods': 'often goods', None: 'a bit of everything', 'Lootbox': 'often a lootbox', 'XP items': 'often books of experience', 'Relic ticket': 'often a relic', 'Captive ticket': 'often a captive'}
 def tell(p):
-    c = ONE[p[:5]]['cards'][int(p[6]) - 1]; return dict(img=jpg(NEW if p == 'n0148-1' and os.path.exists(NEW) else EV + p + '.png', 'wagon-new' if p == 'n0148-1' else p, 1200), t=c['title'], x=c['text'].replace('{cookhouse}', 'kitchen'))
+    c = ONE[p[:5]]['cards'][int(p[6]) - 1]; return dict(img=jpg(NEW if p == 'n0148-1' and os.path.exists(NEW) else wp(EV + p + '.png'), 'wagon-new' if p == 'n0148-1' else p, 1200), t=c['title'], x=c['text'].replace('{cookhouse}', 'kitchen'))
 D = []
 for f in F:
     Image.open(R + f'v5/public/img/factions/seal-{f["id"]}.webp').convert('RGBA').resize((160, 160)).save(f'{O}/seal-{f["id"]}.png')
@@ -37,8 +38,8 @@ DONE = [
  ('Their quests', 'On their own paper', S('screens/quest-1-selection.jpg')),
  ('Quests in a war', 'One side gains, the other loses', S('screens/quest-4-complications.jpg')),
  ('Their first times', '90 events: first job, gifts, people', D[4]['a']['img']),
- ('War and friendship', '330 events: brewing, starting, ending', jpg(EV + 'n0002-1.png', 'n0002-1', 1200)),
- ('Debt', 'Warnings, soldiers at the gate, debts settled', jpg(EV + 'e0057-3.png', 'e0057-3', 1200)),
+ ('War and friendship', '330 events: brewing, starting, ending', jpg(wp(EV + 'n0002-1.png'), 'n0002-1', 1200)),
+ ('Debt', 'Warnings, soldiers at the gate, debts settled', jpg(wp(EV + 'e0057-3.png'), 'e0057-3', 1200)),
  ('A new blueprint', 'Comes with its own event, two for each faction', D[6]['b']['img'])]
 draw = ''.join(f'<li><h3>{i+1}. {t}</h3><p>{x}</p>{p}</li>' for i, (t, x, p) in enumerate(DRAW))
 done = ''.join(f'<figure>{pic(s, t)}<figcaption><b>{t}</b> {x}</figcaption></figure>' for t, x, s in DONE)

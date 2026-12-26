@@ -2,6 +2,7 @@
 import json, os, sys, random
 from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); A = H + '/mock/art/'; S = H + '/raw/sheets/pub/s/'; ATH = sys.argv[1]; R = random.Random(7)
+wp = lambda f: f[:-4] + '.webp' if os.path.exists(f[:-4] + '.webp') else f # the finished sets are WebP, their PNGs in the archive (D-1103 point 2644)
 def picture(im, key): # the sheet is the splash on the left and the faces on a keyed panel on the right: the splash ends where the clear columns begin
     import numpy as np
     t = np.asarray(Image.open(key))[..., 3] < 30; x = next(x for x in range(500, im.width) if t[:, x:x + 6].mean() > .3); return (0, 0, x - 6, im.height)
@@ -32,5 +33,5 @@ json.dump(out, open(H + '/mock/people.json', 'w'), indent=0)
 for k, L in out.items():
     for u in L:
         for f in (0, 5 if k == 'captive' else 7): Image.open(f"{S}{u['id']}-{f}.webp").save(f"{A}{u['id']}-{f}.webp", quality=90, method=5)
-        rg, sk = u['id'].split('--'); im = Image.open(f'/mnt/work/airaider-splash-v6/pics/{rg}/{sk}.png').convert('RGB'); im = im.crop(picture(im, f'/mnt/work/airaider-splash-v6/keyed/{rg}/{sk}.png')); print(u['n'], im.size, end='; '); w, h = im.size; c = min(w, h * 620 / 820); im.crop((int((w - c) / 2), 0, int((w + c) / 2), int(c * 820 / 620))).resize((682, 902), Image.LANCZOS).save(f"{A}{u['id']}-s.jpg", quality=84)
+        rg, sk = u['id'].split('--'); im = Image.open(f'/mnt/work/airaider-splash-v6/pics/{rg}/{sk}.png').convert('RGB'); im = im.crop(picture(im, wp(f'/mnt/work/airaider-splash-v6/keyed/{rg}/{sk}.png'))); print(u['n'], im.size, end='; '); w, h = im.size; c = min(w, h * 620 / 820); im.crop((int((w - c) / 2), 0, int((w + c) / 2), int(c * 820 / 620))).resize((682, 902), Image.LANCZOS).save(f"{A}{u['id']}-s.jpg", quality=84)
 print({k: len(v) for k, v in out.items()})

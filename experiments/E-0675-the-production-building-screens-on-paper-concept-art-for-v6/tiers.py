@@ -16,8 +16,9 @@ W = {
  'b': ('Each is one great emblem standing alone on the paper with nothing around it: a broad shield-shaped farm sign with crossed tools behind it and a garland of its harvest around it. The emblems grow from a plank with a hoe and a rake to a magnificent crest with a crown of wheat.', lambda m, c: f'a sign made {m}, on it and around it in a rich heap {c}'),
  'c': ('Each is the whole farm as one small island of land cut out and standing free on the paper with no frame, seen from above at an angle like a beautiful model: its buildings, its fields and its ground. The islands grow from one shed and a few rows to a tall palace garden.', lambda m, c: f'buildings {m}; {c}'),
 }
+if __name__ != "__main__": W = {}
 J = []
 for k, (h, f) in W.items():
     t = HEAD.format(w=WC) + h.replace(' {m}', ' of that step\'s own material') + '\n\n' + '\n'.join(f'{p}: {f(*x)}.' for p, x in zip(P6, T)) + END
     for n in (1, 2): open(f'prompts/tu-{k}-{n}.txt', 'w').write(t); J.append(f'tu-{k}-{n} ../E-0670-v6-icons-drawn-on-paper-goods-skills-traits-buildings-and-ti/raw/pics/c4-farm1.png')
-open('jobs4.txt', 'w').write('\n'.join(J) + '\n')
+if W: open("jobs4.txt", 'w').write('\n'.join(J) + '\n')
