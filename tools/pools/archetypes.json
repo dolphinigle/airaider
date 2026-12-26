@@ -687,20 +687,36 @@
    "At the fort": "Come on, one round! Nobody uses chairs this time!"
   }
  },
- "himbo/bimbo": {
+ "himbo": {
   "kind": "merc",
-  "who": "Is gorgeous, kind and rather proud of it, and leaves the thinking to people who like it. If you are his friend, you are his friend for good.",
-  "talks": "Simple, honest and warm. Says what everyone can see, asks when they don't get it, compliments people freely, and talks happily about their own looks: he about his muscles and where his shirt went, she about her hair, her dress and why everybody holds the door for her.",
-  "apart": "Not the dumb muscle, who answers with force: this one answers with heart. Not the airhead, who drifts off: this one listens hard and still doesn't get it.",
-  "gender": "any",
+  "who": "Big, gorgeous and happy, with nothing at all going on upstairs and no worry about it. Loves to help, and has usually started before he hears what with. If you are his friend, you are his friend for good.",
+  "talks": "Loud, sunny and simple, with a big \"Haha!\". Says what everyone can see, offers his arms for anything, asks cheerfully when he doesn't get it, compliments people freely, and has no idea where his shirt went.",
+  "apart": "Not the dumb muscle, who answers with force: the himbo answers with heart.",
+  "gender": "man",
   "family": "Loud and cheerful",
   "lines": {
-   "Meeting you": "Hi! You seem nice. I'm the pretty one.",
-   "Given a job": "Carry it up there? Okay. That's easy.",
-   "Before a fight": "So we hit the ones who aren't us. Got it.",
-   "Hurt": "I forgot to move.",
+   "Meeting you": "Hi! You seem nice. Want to feel my muscles?",
+   "Given a job": "Carry it up there? Haha, easy! What else?",
+   "Before a fight": "So we hit the ones who aren't us. Got it!",
+   "Hurt": "Haha! I forgot to move.",
    "A win": "We won! I didn't follow all of it, but we won!",
    "At the fort": "You looked sad, so I brought you a pie."
+  }
+ },
+ "bimbo": {
+  "kind": "merc",
+  "who": "Gorgeous, glittering and in love with everything pretty, and wants everybody to have some of it. Buys first and thinks later, or not at all, and is far too sweet for anyone to mind.",
+  "talks": "Bubbly and breathless: \"ooh\", \"honey\", \"so pretty!\" Squeals over anything shiny and shares it at once. Gets big words and sums wrong and laughs about it, and knows exactly how good she looks.",
+  "apart": "Not the gyaru, who is quick, blunt and soon bored: this one adores everything and follows half of it. Not the spendthrift, who tells you what it cost: this one never looked.",
+  "gender": "woman",
+  "family": "Loud and cheerful",
+  "lines": {
+   "Meeting you": "Hi, honey! Ooh, a fort! Does it come in pink?",
+   "Given a job": "Sure, honey! Which end do I hold?",
+   "Before a fight": "Ooh, their helmets are so shiny! Can we keep them?",
+   "Hurt": "Ow! Is it my face? Tell me it's not my face!",
+   "A win": "We won! Presents for everybody! I'm buying!",
+   "At the fort": "I got us matching ribbons, honey! I don't know what for!"
   }
  },
  "airhead": {

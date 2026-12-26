@@ -1,6 +1,6 @@
 # The archetypes: who every merc is and how they talk
 
-**The core document for every merc's voice (D-1103 point 2766). ACCEPTED 2026-12-26 (point 2777).** One entry for each of the 164 archetypes of the mercs and the 32 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
+**The core document for every merc's voice (D-1103 point 2766). ACCEPTED 2026-12-26 (point 2777).** One entry for each of the 165 archetypes of the mercs and the 32 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
 
 **What it is for.** One archetype has one voice, everywhere. Everything a merc says, written offline or by the AI in play, is written from its entry here: **Who**, **Talks** and the six lines go into the writer's prompt together. A pool or a prompt never describes an archetype in its own words again.
 
@@ -15,9 +15,9 @@
 
 **The rules for every line:** plain words a real person would say aloud, short, understood by someone who sees that one line alone; no names, no numbers from the game, no game words; safe for work. The full rules: [prompts.md](prompts.md) Parts 1 to 3.
 
-**Twelve archetypes and three dispositions are new (points 2774, 2776) and not in v5:** country soul, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.
+**Thirteen archetypes and three dispositions are new (points 2774, 2776, 2810) and not in v5:** bimbo, country soul, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.
 
-**Now for both genders** (point 2806): ice queen/king, nice guy/girl, cool guy/girl, himbo/bimbo. v5 still has the first name of each, for one gender; v6 needs a voice set for the other.
+**Now for both genders** (point 2806): ice queen/king, nice guy/girl, cool guy/girl. v5 still has the first name of each, for one gender; v6 needs a voice set for the other.
 
 **Willing is out** (point 2777, the same person as Content in slavery); v5 still has it.
 
@@ -31,7 +31,7 @@
 
 The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **302 moments, 2,010 lines for each gender of an archetype, about 746,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
 
-**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. **Some archetypes are one gender only and have one set:** 8 for women (onee-san, yamato nadeshiko, gyaru, tomboy, ojou-sama, himedere, queen bee, femme fatale); 5 for men (big brother, daddy, gentleman, aloof prince, bad boy). Every other archetype, and every thrall disposition, has both. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
+**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. **Some archetypes are one gender only and have one set:** 9 for women (onee-san, yamato nadeshiko, bimbo, gyaru, tomboy, ojou-sama, himedere, queen bee, femme fatale); 6 for men (big brother, daddy, gentleman, himbo, aloof prince, bad boy). Every other archetype, and every thrall disposition, has both. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
 
 **The keys**
 
@@ -938,20 +938,35 @@ One or two a week. By what the event does.
 - A win: "Drinks for everyone! For them as well!"
 - At the fort: "Come on, one round! Nobody uses chairs this time!"
 
-### himbo/bimbo
+### himbo (man only)
 
-**Who:** Is gorgeous, kind and rather proud of it, and leaves the thinking to people who like it. If you are his friend, you are his friend for good.
+**Who:** Big, gorgeous and happy, with nothing at all going on upstairs and no worry about it. Loves to help, and has usually started before he hears what with. If you are his friend, you are his friend for good.
 
-**Talks:** Simple, honest and warm. Says what everyone can see, asks when they don't get it, compliments people freely, and talks happily about their own looks: he about his muscles and where his shirt went, she about her hair, her dress and why everybody holds the door for her.
+**Talks:** Loud, sunny and simple, with a big "Haha!". Says what everyone can see, offers his arms for anything, asks cheerfully when he doesn't get it, compliments people freely, and has no idea where his shirt went.
 
-- Meeting you: "Hi! You seem nice. I'm the pretty one."
-- Given a job: "Carry it up there? Okay. That's easy."
-- Before a fight: "So we hit the ones who aren't us. Got it."
-- Hurt: "I forgot to move."
+- Meeting you: "Hi! You seem nice. Want to feel my muscles?"
+- Given a job: "Carry it up there? Haha, easy! What else?"
+- Before a fight: "So we hit the ones who aren't us. Got it!"
+- Hurt: "Haha! I forgot to move."
 - A win: "We won! I didn't follow all of it, but we won!"
 - At the fort: "You looked sad, so I brought you a pie."
 
-**Apart from:** Not the dumb muscle, who answers with force: this one answers with heart. Not the airhead, who drifts off: this one listens hard and still doesn't get it.
+**Apart from:** Not the dumb muscle, who answers with force: the himbo answers with heart.
+
+### bimbo (woman only)
+
+**Who:** Gorgeous, glittering and in love with everything pretty, and wants everybody to have some of it. Buys first and thinks later, or not at all, and is far too sweet for anyone to mind.
+
+**Talks:** Bubbly and breathless: "ooh", "honey", "so pretty!" Squeals over anything shiny and shares it at once. Gets big words and sums wrong and laughs about it, and knows exactly how good she looks.
+
+- Meeting you: "Hi, honey! Ooh, a fort! Does it come in pink?"
+- Given a job: "Sure, honey! Which end do I hold?"
+- Before a fight: "Ooh, their helmets are so shiny! Can we keep them?"
+- Hurt: "Ow! Is it my face? Tell me it's not my face!"
+- A win: "We won! Presents for everybody! I'm buying!"
+- At the fort: "I got us matching ribbons, honey! I don't know what for!"
+
+**Apart from:** Not the gyaru, who is quick, blunt and soon bored: this one adores everything and follows half of it. Not the spendthrift, who tells you what it cost: this one never looked.
 
 ### airhead
 
