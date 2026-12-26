@@ -1,6 +1,8 @@
-# How to draw the other 792 paper drawings
+# The 810 paper drawings: all drawn (2026-12-26). How to draw one again
 
-For the session that picks this up when the designer says there are tokens (FT-127). Everything before the drawing is done and approved: the animals, the style, the table of all 810, the prompt, and 18 drawings (one for each race and gender, two-handed heavy). **Write nothing new; draw the table.**
+**DONE:** every race, gender and job has its drawing (point 2630): masters `v6/paper-drawings/RACE-GENDER/JOB.webp` (assets repo), all of them on https://claude.ai/artifact/H8gN1vrrQ4EKr59HAFV8ef.
+
+**When the designer points at one:** say what it should show in plainer words in `table/RACE-GENDER.json` (`reword.py` `ch()`), then `python3 rest.py redo codex pd-RACE-GENDER--JOB`, read `raw/look/report.txt`, `python3 rest.py save pd-RACE-GENDER--JOB`, `python3 gallery.py /mnt/work/airaider/airaider-splash/pages/paper-all`, and send the changed files to the page. The steps below are the ones the bulk run used (`bulk.py` draws all that is missing, `triage.py JOB ..` picks the reports worth reading).
 
 ## Settled, do not reopen
 
@@ -33,6 +35,15 @@ For the session that picks this up when the designer says there are tokens (FT-1
 
 Pictures are read by Haiku only, never by the session itself.
 
+## Learned from the other 792
+
+- **A leg, foot or hoof that holds, kicks upright or pushes something becomes a hand.** Let the animal stand on all its legs and use its horns, head, beak or tail.
+- **A spirit of a tree or a ghost beside an animal became a woman:** say the thing itself has a face ("a birch with a sleepy face in its bark").
+- **Giant pandas come out with solid black patches:** "The dark patches of its fur are drawn only with fine open lines."
+- **A slender sword held in the middle became a spear:** plant it upright, name its grip.
+- **Mammoths' tusks float:** "two big tusks grow from beside its mouth".
+- **The Codex image tool has no size field;** asked for one it fails. A square prompt gives 1254 x 1254.
+
 ## Learned while drawing the first 18
 
 - **Say it in plain words.** "As if greeting a giant cousin" was drawn as a second animal, and the weapon was lost. The comparisons in the table that named another creature or thing are reworded (27 rows); a few harmless ones are left.
@@ -43,7 +54,7 @@ Pictures are read by Haiku only, never by the session itself.
 
 ## Open
 
-- **The orc woman's hammer reads as a pillar.** Offered to the designer as a redraw ($0.11), not answered yet. The words for it, *Claude's*: "In side view, a bison butts the iron head of a giant war hammer lying on the ground, its long wooden handle pointing away, cracks racing through the earth."  To draw it: change the row, then `rest.py redo api pd-orc-woman--two-handed-heavy`, then `save` it.
+- **The orc woman's hammer: drawn again 2026-12-26** (the old one: `raw/pics/pd-orc-woman--two-handed-heavy-old-1.png`). Before: it read as a pillar, offered to the designer as a redraw ($0.11), not answered yet. The words for it, *Claude's*: "In side view, a bison butts the iron head of a giant war hammer lying on the ground, its long wooden handle pointing away, cracks racing through the earth."  To draw it: change the row, then `rest.py redo api pd-orc-woman--two-handed-heavy`, then `save` it.
 - **Which drawing a unit gets when it has several skills** is not settled: *Claude's reading* is the fighting style for a fighter, else the best work skill.
 
 ## In the game

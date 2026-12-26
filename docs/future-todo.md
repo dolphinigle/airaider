@@ -1072,12 +1072,12 @@ The designer (2026-12-25), verbatim: "excellent they will do well as concept art
 
 ## FT-127 — NOTICE: draw the background images of the unit pages (art on paper)
 
-**Status:** open, v6 art · **Reported:** 2026-12-25 (D-1103 point 2486)
+**Status:** drawn, all 810 (2026-12-26, point 2630); open: which drawing a unit with several skills gets, and building it into v6 · **Reported:** 2026-12-25 (D-1103 point 2486)
 
-One drawing for each race, gender and skill or fighting style, the same for merc, thrall and captive: **810, 18 drawn, 792 to draw when there are tokens** (points 2494, 2515, 2542; about $0.11 each, $86 in all on the API).
+One drawing for each race, gender and skill or fighting style, the same for merc, thrall and captive: **810, all drawn** (points 2494, 2515, 2542, 2630).
 
 - **How:** the table of all 810 is written; **follow [HOWTO.md](../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/HOWTO.md) step by step**; the look in [art-on-paper.md](design/art-on-paper.md).
-- **Drawn:** `v6/paper-drawings/<race>-<gender>/two-handed-heavy.webp` (assets repo), one for each race and gender; everybody of that race and gender uses it until their own is drawn. The eleven early ones by kind (`docs/img/concept-art/paper/drawings/`) are concept art only.
+- **Drawn:** `v6/paper-drawings/<race>-<gender>/two-handed-heavy.webp` (assets repo), one for each race and gender; and one for each of the other 44 jobs. The eleven early ones by kind (`docs/img/concept-art/paper/drawings/`) are concept art only.
 
 ## FT-128 — Level-up events for building levels 5 and 6, and the missing pictures of levels 3 and 4
 

@@ -5,7 +5,7 @@ date: 2026-12-25
 status: done
 type: lab
 question: How are the line drawings behind a unit's facts designed and drawn, one for each race, gender, skill or style, and kind?
-verdict: "One woodcut for each race, gender and skill or style, the same for merc, thrall and captive: the table of 810 is written, 18 are drawn; HOWTO.md draws the other 792"
+verdict: "One woodcut for each race, gender and skill or style, the same for merc, thrall and captive: all 810 are drawn (2026-12-26); HOWTO.md says how to draw one again"
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -66,3 +66,5 @@ One read each, so a hint, not a proof. Reading is disturbed 2 to 3 of 10 in all;
 **Next, when the designer says there are tokens: [HOWTO.md](HOWTO.md)** draws the other 792 from the table, step by step (`rest.py`). The risky comparisons are already in plain words (27 rows).
 
 **Bow, the first job on Codex (2026-12-26, no cost):** 18 drawn, two drawn again (the monkey's string tied to a branch; the hedgehog at 17% ink). Page: https://claude.ai/artifact/H8gN1vrrQ4EKr59HAFV8ef (each beside the accepted one of its race and gender; `rest.py page --beside`). Not saved as masters until the designer has looked.
+
+**All the others, 774 (2026-12-26, 10:13 to 13:06, Codex, no cost; point 2630):** `bulk.py`, five at a time, 50 to 90 s each, 1254 x 1254. Five failed once and came on the retry (one "prompt too long", four after a size was asked for, a field the tool does not have); none refused by the filter. Checked by code and Haiku; `triage.py` (Haiku on the text) named about fifty for a closer read; 30 were drawn again, some twice, after plainer words (HOWTO "Learned from the other 792"). Page: https://claude.ai/artifact/H8gN1vrrQ4EKr59HAFV8ef (`gallery.py`). Twelve are a little darker than the accepted ones (15 to 16.2% ink), none has a solid black area.
