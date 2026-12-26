@@ -649,6 +649,8 @@ One loot card, two sizes, wherever the player sees loot (D-1103 points 2383, 238
 
 ### The Prestige screens: notes for the v6 implementor (FT-122)
 
+**Thralls stand in the crowd too and comment (point 2781).** The pictures and the mock show mercs only.
+
 Accepted as working screens (D-1103 point 2403): open [the page](https://claude.ai/artifact/Y8M1Y8ypMff2twWTcLZG2J) and click; the code to look at is `mock/play/` in [E-0662](../../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md) (`menu.html`, `step.html`, `tier.html`, `ui.css`, `ui.js`).
 
 | Picture | Shows |
