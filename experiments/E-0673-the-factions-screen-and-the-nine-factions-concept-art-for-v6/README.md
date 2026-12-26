@@ -61,6 +61,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 3, the working screen (points 2622, 2623):** `mock/play/embassy.html` (`mock/assets.py` first; `#jarldom`, `#ups`; check: `node mock/look.cjs [quick]`), on the page's first tab. The company of the accepted `building-13-embassy.jpg`; v5's sums: a wagon worked is 2 x the Effectiveness (1 + tier + 70% for ink, for wine) = 5.2 favour, the loss `decayCurve`; the envoys' 14.5 points of work go to the wagons in order, the last ones rest. Wagons move by "−" and "+", by a press with a faction open, or dragged onto a row; envoys and goods switch off; upgrades and one more wagon can be bought. E-0670's marks (the nine marks are done there), icons and wagon tiles. **Ten centre pictures on Codex** (`draw.sh`, `prompts/h-*.txt`, `raw/pics/h-*.png`, 1672 x 941, about 90 s each): the embassy and each people's home with an envoy; the homes and envoys proper stay FT-135. Haiku: places, people and limbs right on all, all adults; the horde's the weakest. Painted from the screenshots: `screens4.py`, `run4.sh`.
 
+**The designer on round 3 (point 2627), to do when the Embassy is taken up again (after the production buildings, point 2628):** the factions' marks (E-0670) on the wagon tiles, as on `f2-b`; new papers like the end of the week's and the unit page's: sheets at their drawn size, warm cream with fibres, a woodcut behind the facts, no crisp rounded boxes. Six pictures painted from the working screen (`f3-*`) have the old papers and no marks on the tiles; not shown.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
