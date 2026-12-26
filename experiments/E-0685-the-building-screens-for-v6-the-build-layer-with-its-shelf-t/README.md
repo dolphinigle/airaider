@@ -41,4 +41,6 @@ The Build layer shows a bare fort, nobody and no decorations in it; a ninth stat
 
 **Round 5 (points 2798, 2799):** Build hides the stairs; the tree's links corrected in `mock/data.mts`. The tree's backdrop is ready to draw, waiting for the designer's word: `mock/plan.mjs` makes the plan (`raw/plan/tree.png`), then `./draw.sh tree-1 1536x1088 raw/plan/tree.png ../E-0675*/raw/pics/tu-c-2.png`.
 
+**Round 6 (point 2802):** the tree laid out again (`TREE`, `LINES`, `LABEL` in `game.js`; `node mock/lines.mjs` checks every line against every sign and every link against the data). The woodcut backdrop waits for this layout's approval; then run `mock/plan.mjs` again and give the Gate its own small ground in `prompts/tree-1.txt`.
+
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
