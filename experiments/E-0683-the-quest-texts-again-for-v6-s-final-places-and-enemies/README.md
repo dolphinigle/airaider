@@ -5,7 +5,7 @@ date: 2026-12-26
 status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do the quest texts, written again for v6's 360 places in E-0673's way, come out as good as the accepted ones?
-verdict: "yes: 7,740 texts, every one read by a cold reader, 65 (0.8%) written again; waiting for the designer's look"
+verdict: "yes: 7,740 texts, every one read by a cold reader, 65 (0.8%) written again; accepted (point 2780)"
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -23,7 +23,7 @@ What changed:
 - **Who the enemy is** goes to the writer and the reader whole, from `docs/design/enemy-types.md` (point 2689).
 - **No children, animals' young included** (point 2690): by code (`KID`) and by the reader. "school" is allowed: a place is The gladiator school.
 - A refused text goes back to the writer with the reason.
-- **Two core samples changed, Claude's, for the designer to see:** the Tribes' "Our cubs in cages" is "Our hunters in cages"; the ordinary person's dog in the silent woods (Unknown is gone, and a child spoke) is a Fae one: "My husband danced with the fairies in that old wood, and now he can’t stop. He’s in our kitchen, still dancing, and crying. Please make them let him go." The samples name v5's places in plain words.
+- **Two core samples changed, Claude's, accepted (point 2780):** the Tribes' "Our cubs in cages" is "Our hunters in cages"; the ordinary person's dog in the silent woods (Unknown is gone, and a child spoke) is a Fae one: "My husband danced with the fairies in that old wood, and now he can’t stop. He’s in our kitchen, still dancing, and crying. Please make them let him go." The samples name v5's places in plain words.
 
 ## Result
 
@@ -35,4 +35,4 @@ What changed:
 
 ## Verdict
 
-Same writer, same bar, same checks give the same quality on the new places. Waiting for the designer's look, the two changed samples included.
+Same writer, same bar, same checks give the same quality on the new places. **Accepted (point 2780): "looks fine. save and record",** the two changed samples included. For v6: FT-134.
