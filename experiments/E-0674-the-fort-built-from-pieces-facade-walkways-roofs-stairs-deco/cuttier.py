@@ -55,6 +55,17 @@ def below(t, K):
     for n in [k for k in J if k.startswith((f't{t}-deck-', f't{t}-edge-deck', f't{t}-stair-')) and k[-1] != 'w' and not k.endswith('-below')]:
         im = Image.open(f'{O}/{n}.webp').convert('RGBA'); a = np.asarray(im).astype(float).copy(); c = a[..., :3]; m = (a[..., 3] > 200) & (c.mean(-1) > 70); g = np.array(BELOW[t]['stair' if 'stair' in n else 'deck'])/np.median(c[m], 0); print(n, np.median(c[m], 0), g.round(2))
         w = np.clip((c.mean(-1)-25)/60, 0, 1)[..., None]; a[..., :3] = c*(1-w+w*g); Q.save(Image.fromarray(a.clip(0, 255).astype('uint8'), 'RGBA'), n+'-below', J[n][2], J[n][3], K); K[n+'-below'] = J[n]
+def stonepx(a): mx, mn = a.max(-1), a.min(-1); return (mx > 85) & (mx-mn < .26*mx) & (a[..., 0] >= a[..., 2]-22)
+def hue(names):   # what red, green and blue stand off from a stone's own lightness, from its shade to its light
+    P = []
+    for n in names: a = np.asarray(Image.open(f'{O}/{n}.webp').convert('RGBA').reduce(3 if 'wall' not in n else 1)).astype(float).reshape(-1, 4); a = a[a[:, 3] > 250][:, :3]; P.append(a[stonepx(a)])
+    a = np.concatenate(P); l = a.mean(1); X = np.arange(95, 252, 13); T = [a[abs(l-x) < 9]-l[abs(l-x) < 9, None] for x in X]; ok = [n for n, q in enumerate(T) if len(q) > 200]; V = np.array([np.median(T[n], 0) for n in ok]); return X, np.stack([np.interp(X, X[ok], V[:, k]) for k in range(3)], -1), np.median(l)
+def tone(t, K):   # the stone of the walls, outer walls, feet, floors and stairs in the very tone of the roofs' stone, light for light (the designer: "the colors of the walls does not match the roof walls"); run after them, a second run changes nothing
+    J = json.load(open(H+'/raw/kit/kit3.json')); p = f't{t}-'; ok = lambda k: k[-1] != 'w' and not k.endswith('-below'); X, R, M = hue([k for k in J if ok(k) and k.startswith((p+'crown', p+'slope', p+'vale'))])
+    for fam in ('wall-u', 'edge-u', 'edge-f', 'deck-', 'curb-', 'edge-deck', 'edge-curb', 'stair-'):
+        N_ = [k for k in J if ok(k) and k.startswith(p+fam)]; _, Y, m = hue(N_); d = R-Y; g = np.clip(M/m, .97, 1) if fam[:4] in ('wall', 'edge') and fam[5] in 'uf' else 1; print(fam, len(N_), 'shift light', d[-2].round(), 'middle', d[7].round(), 'shade', d[2].round())
+        for n in N_:
+            a = np.asarray(Image.open(f'{O}/{n}.webp').convert('RGBA')).astype(float).copy(); c = a[..., :3]; l = c.mean(-1); mx, mn = c.max(-1), c.min(-1); w = np.clip((.30-(mx-mn)/np.maximum(mx, 1))/.08, 0, 1)*np.clip((l-45)/50, 0, 1)*(c[..., 0] >= c[..., 2]-30); a[..., :3] = c*(1-w+w*g)[..., None]+w[..., None]*np.stack([np.interp(l, X, d[:, k]) for k in range(3)], -1); Image.fromarray(a.clip(0, 255).astype('uint8'), 'RGBA').save(f'{O}/{n}.webp', quality=94, method=4)
 def green(t, K, w_=''):   # the tier's own bush, clump and tuft (frame6.yards)
     im = Q.load(f't{t}-green{w_}'); J = json.load(open(H+'/raw/kit/kit3.json'))
     for n, x, y, z in F6.GREEN:
