@@ -41,5 +41,6 @@ if __name__ == '__main__':
     f = TTFont('../../v6/apps/game/fonts/merriweather/Merriweather[opsz,wdth,wght].ttf'); f = instancer.instantiateVariableFont(f, {'opsz': 24, 'wdth': 95}); s = subset.Subsetter(subset.Options(layout_features=['kern', 'liga', 'lnum', 'tnum'])); s.populate(unicodes=[*range(32, 127), 0x2019, 0x2013, 0xd7, 0x2212, 0xb7]); s.subset(f); f.flavor = 'woff2'; f.save('mock/play/mw.woff2')
     print('missing', miss, len(os.listdir(O)), 'files', sum(os.path.getsize(O + f) for f in os.listdir(O)) // 2**20, 'MB')
 
-# the building tree's backdrop, seven woodcuts (prompts/tree-1.txt)
-Image.open('raw/pics/tree-1.png').convert('RGB').save(O + 'tree.webp', quality=92, method=4)
+# the painted pages
+for k in ('tree', 'stands'):
+    if os.path.exists(f'raw/pics/page-{k}-1.png'): Image.open(f'raw/pics/page-{k}-1.png').convert('RGB').save(f'{O}paint-{k}.webp', quality=93, method=4)
