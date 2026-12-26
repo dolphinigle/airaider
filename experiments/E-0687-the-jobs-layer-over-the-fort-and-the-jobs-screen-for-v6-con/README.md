@@ -80,4 +80,4 @@ The layer is dark and see-through (point 2722), the screen is on paper. Work is 
 
 **The tier on each plate (point 2865):** the same small banner as on the Jobs screen, first on the plate; long names wrap sooner. Painted again as `page-layer-2` (from `raw/plan/l2.png`, with `page-layer-1` for the finish), which also gets back the red edges and the free bed. Haiku against the plan: all 22 banners, names, numbers, levels and goods right.
 
-**Accepted and saved (point 2864):** the layer's painting as `jobs-layer-1.jpg`, the screen's other six as `jobs-2` to `jobs-7` in `docs/img/concept-art/screens/`. Open: should a building turn red when one single good runs out while its total is fine?
+**Accepted and saved (points 2864, 2865):** the layer's painting as `jobs-layer-1.jpg`, the screen's other six as `jobs-2` to `jobs-7` in `docs/img/concept-art/screens/`. Open: should a building turn red when one single good runs out while its total is fine?
