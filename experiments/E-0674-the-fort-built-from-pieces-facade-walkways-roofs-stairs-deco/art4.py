@@ -10,7 +10,7 @@ A = [(S+'round-3/E.jpg', 'First rooms, close up', 'A wide strip of white plaster
  (C+'detail-1-zoom-2x3-mixed-T3.jpg', 'Tier 3, close up', 'The stone pillars and arches from near.'),
  (C+'tiers/fort-T1.jpg', 'Newer six tiers, tier 1', 'The one the pieces copy: a single wooden post between rooms, no wall.'),
  (C+'tiers/fort-T3.jpg', 'Newer six tiers, tier 3', ''), (C+'tiers/fort-T4.jpg', 'Newer six tiers, tier 4', ''),
- (H+'/raw/shots4/shape-0.png', 'Our fort now', 'Built from the pieces, as on the first tab.')]
+ (H+'/raw/near6/w-fort.png', 'Our fort now', 'Built from the pieces, as on the first tab.')]
 os.makedirs(H + '/raw/page/art', exist_ok=True); f = ''
 for k, (p, t, w) in zip('ABCDEFGHIJK', A):
     im = Image.open(p).convert('RGB'); im.save(f'{H}/raw/page/art/{k}.webp', quality=84, method=4)

@@ -14,13 +14,13 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 .kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}img{max-width:100%}.pic{border-radius:8px;border:1px solid var(--line);display:block;width:100%}.kit figure{margin:0;background:#8b8f94;border-radius:8px;padding:10px;color:#fff;font-size:14px;display:flex;flex-direction:column;justify-content:space-between}.kit canvas{width:100%;height:130px;object-fit:contain}.kit figcaption{margin-top:6px}
 .small{color:var(--soft);font-size:14px}input[type=range]{width:170px}ol li,ul li{margin:4px 0;max-width:85ch}
 </style></head><body><main>
-<h1>The fort, built from pieces</h1><p class="small">Tier 1. New: a strip of the fort's own wall stands between the rooms, twelve different ones: logs and planks above the ground, dug earth with timber props below. Only the five-column roof is new; the others are old and will be redrawn. Six room pictures are used over and over.</p>
+<h1>The fort, built from pieces</h1><p class="small">Tier 1. New: every wall between rooms is the same stacked logs, or dug earth below the ground; what hangs on it and how old it is changes. "Room shape" switches to the taller rooms we already have, a different one in every place. Only the five-column roof is new, the other roofs are old.</p>
 <nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="art">Concept art</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
 <section id="demo">
 <div id="sets" hidden></div><p id="note" hidden></p>
 <div class="bar"><button data-v="fort">Whole fort</button><button data-v="three">Four rooms</button><button data-v="one">One room</button><span class="small">Drag to move, wheel to zoom.</span><button id="hold">Hold to see the concept art</button></div>
 <div id="wrap"><canvas id="c"></canvas><img id="ref" src="k/concept.webp" alt="The accepted tier 1 concept picture"></div>
-<div class="bar" id="shapes"><b>Shape of the fort</b></div><div class="bar"><b>Workers a room</b><button id="crew1">1</button><button id="crew2" class="on">2</button><button id="crew5">5</button><b>Dark</b><button id="depth2" class="on">Whole room</button><button id="depth1">Borders only</button><button id="depth0">Off</button><b>Look</b><button id="build">Add or remove rooms</button><button id="seams">Show the joins</button><button id="rim" class="on">Units stand out</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
+<div class="bar" id="shapes"><b>Shape of the fort</b></div><div class="bar"><b>Room shape</b><button id="tall0" class="on">3:6, six rooms repeated</button><button id="tall1">4:6, the rooms we have</button><b>Workers a room</b><button id="crew1">1</button><button id="crew2" class="on">2</button><button id="crew5">5</button><b>Dark</b><button id="depth2" class="on">Whole room</button><button id="depth1">Borders only</button><button id="depth0">Off</button><b>Look</b><button id="build">Add or remove rooms</button><button id="seams">Show the joins</button><button id="rim" class="on">Units stand out</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
 <div class="bar" id="layers"><b>Layers</b></div>
 </section>
 <section id="side" hidden><!--SIDE--></section>
@@ -28,7 +28,7 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 <section id="how" hidden><!--HOW--></section>
 <section id="kit" hidden><!--KIT--></section>
 </main><script>
-const D=/*DATA*/null,K=D.kit,P=D.people,N=5,COLS=[0,1,2,3,4];const RW=1440,GP=220,W=RW+GP,q0=W/1440;let set='bold',crew=2,vw='fort',RH=720,S=RH+64;const TOPS=/^(brace|gable|wing|lid|kind)/,LONG=/^(post|corner)/;   // RH: the room's height; pieces were drawn for 720
+const D=/*DATA*/null,K=D.kit,P=D.people,N=5,COLS=[0,1,2,3,4];const RW=1440,GP=220,W=RW+GP,q0=W/1440;let set='bold',crew=2,vw='fort',RH=720,S=RH+64;const TOPS=/^(brace|gable|wing|lid|kind)/,LONG=/^(post|corner|side-post)/;   // RH: the room's height; pieces were drawn for 720
    // set: how the rooms are drawn; 'before' is the old shape
 const IM={};function im(u){let i=IM[u];if(!i){i=IM[u]=new Image();i.onload=()=>{dirty=true};i.src=u}return i}
 const cv=document.getElementById('c'),g=cv.getContext('2d'),wrap=document.getElementById('wrap');let dirty=true,Z=.2,X=0,Y=0,T0=performance.now();
@@ -38,11 +38,11 @@ const KIND=/*KIND*/{};
 let stairs=/*STAIRS*/[],decor=/*DECOR*/[],hang=/*HANG*/[];
 const LAY=[['land','Land'],['yard','Yard'],['rooms','Rooms'],['people','People'],['front','Room foreground'],['facade','Facade'],['kind','Details by kind'],['roof','Roofs'],['stairs','Stairs'],['walk','Walkways'],['walkers','Walkers'],['decor','Decorations'],['rail','Rails'],['ends','Lashings and earth'],['hang','Banners and lanterns']];
 const on=Object.fromEntries(LAY.map(l=>[l[0],true])),idx=Object.fromEntries(LAY.map((l,i)=>[l[0],i]));let apart=0,seams=false,build=false,hover=null;
-const roomPic=r=>set==='before'?'r/'+r+'.webp':'w/'+set+'-'+r+'.webp';
+let T=0;const roomPic=r=>T?'t/'+r+'.webp':set==='before'?'r/'+r+'.webp':'w/'+set+'-'+r+'.webp';
 const at=(c,f)=>FORT[c+','+f],has=(c,f)=>at(c,f)!==undefined,rnd=(a,b,n)=>{let h=(a*73856093)^(b*19349663)^(n*83492791);h=(h^(h>>>13))>>>0;return h%1000/1000};
 const top_=c=>{let f=-1;for(let k=0;k<9;k++)if(has(c,k))f=k;else break;return f},bot=c=>{let f=0;for(let k=-1;k>-9;k--)if(has(c,k))f=k;return f};
 let items=[];const UNK=new Set();
-function piece(l,k,x,y,o={}){const p=K[k];if(!p){UNK.add(k);return}const G=S/784,tall=k==='stair'?G:1,s=(o.s||1)*tall,z=o.full===2?RW/1280:o.full?W/1280:o.q||1,w=p[0]*s*z,up=RH-720,long=LONG.test(k)?up*(o.s||1):0,h=p[1]*s*(k==='pit-l'||k==='pit-r'?G:1)+long;if(TOPS.test(k))y-=up;y-=long;items.push({l,u:'k/'+k+'.webp',x:x-(o.flip?w-p[2]*s*z:p[2]*s*z),y:y-p[3]*s,w,h,flip:o.flip,long,...o.x})}
+function piece(l,k,x,y,o={}){const p=K[k];if(!p){UNK.add(k);return}const G=S/784,tall=k==='stair'?G:1,s=(o.s||1)*tall,z=o.full===2?RW/1280:o.full?W/1280:o.q||1,w=p[0]*s*z,up=RH-720,long=LONG.test(k)?up*(o.s||1):0,h=p[1]*s*(o.t||1)*(k==='pit-l'||k==='pit-r'?G:1)+long;if(TOPS.test(k))y-=up;y-=long;items.push({l,u:'k/'+k+'.webp',x:x-(o.flip?w-p[2]*s*z:p[2]*s*z),y:y-p[3]*s*(o.t||1),w,h,flip:o.flip,long,...o.x})}
 // ---- the fort's outline decides every roof, end and edge ----
 const gtop=c=>top_(c),roofs=()=>{const o=[];for(let a=0;a<N;){const f=gtop(a);if(f<0){a++;continue}let b=a;while(b+1<N&&gtop(b+1)===f)b++;const l=gtop(a-1)>f,r=gtop(b+1)>f,n=b-a+1,put=(k,m,c,fl)=>o.push({k,m,c,fl,f,l:l&&c===a,r:r&&c+m-1===b});
   if(l&&r){if(n>3){put('flat',n-3,a);put('flat',3,b-2)}else put('flat',n,a)}
@@ -50,17 +50,18 @@ const gtop=c=>top_(c),roofs=()=>{const o=[];for(let a=0;a<N;){const f=gtop(a);if
   else if(K['crown-'+n])put('crown',n,a);
   else if(n>3){const m=n===4?2:3;put('flat',1,a);put('gable',m,a+1);put('flat',1,b)}else put('gable',n,a);
   a=b+1}return o};
-const WALLS=[[3,0,5,1,4,2],[1,4,2,3,0,5],[5,2,0,4,1,3],[2,1,3,5,0,4]];   // which wall stands where: no two alike side by side or one above the other
+const WU=[[10,5,0,4,8,1],[0,2,6,3,0,9],[4,8,0,11,1,7],[6,0,9,2,3,0]],WD=[[1,2,0,3,4,0],[0,5,3,0,1,2],[4,0,2,1,0,3]];   // one wall everywhere; what is on it: 0 is bare, no two alike beside or above each other
 function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map(Number)),fs=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>b-a);
  for(const f of fs){const F=-f*S,dn=f<0;
-  for(let c=0;c<N;c++){if(!has(c,f))continue;const r=at(c,f),x=c*W,xr=x+GP/2,dc=D.cells[c+','+f];
+  for(let c=0;c<N;c++){if(!has(c,f))continue;const r=at(c,f),x=c*W,xr=x+GP/2,dc=(T?D.tall:D).cells[c+','+f];
    items.push({l:'rooms',u:roomPic(r),x:xr,y:F-RH,w:RW,h:RH,cell:[c,f],mir:dc.mir});
-   for(const q of [...(crew===1?dc.one:crew===2?dc.who:D.wide[r].map(q=>dc.mir?[q[0],100-q[1],q[2],q[3],1-q[4]]:q))].sort((a,b)=>a[3]-b[3]))items.push({l:'people',sp:q[0],cx:xr+q[1]*RW/100,fy:F-RH+q[3]*RH/100,hh:q[2],left:q[4],cell:[c,f]});
+   for(const q of [...(crew===1?dc.one:crew===2?dc.who:T?dc.all:D.wide[r].map(q=>dc.mir?[q[0],100-q[1],q[2],q[3],1-q[4]]:q))].sort((a,b)=>a[3]-b[3]))items.push({l:'people',sp:q[0],cx:xr+q[1]*RW/100,fy:F-RH+q[3]*RH/100,hh:q[2],left:q[4],cell:[c,f]});
+   if(T&&D.tall.front.includes(r))items.push({l:'front',u:'t/'+r+'-front.webp',x:xr,y:F-RH+150,w:RW,h:810,cell:[c,f]});
    piece('facade','brace-'+(dn?'deep':'a'),xr,F,{full:2});
    if(f)piece('walk','deck-'+(rnd(c,f,5)<.5?'a':'b'),x,F,{full:1});else piece('walk','curb-'+(c%2?'a':'b'),x,F,{q:q0});
    piece('rail','rail-'+(rnd(c,f,6)<.5?'a':'b'),x,F,{full:1})}
   for(let c=0;c<=N;c++){const a=has(c-1,f),b=has(c,f);if(!a&&!b)continue;const x=c*W;
-   piece('facade','wall-'+(dn?'d':'u')+WALLS[(f+9)%4][c],x,F,{x:Math.max(top_(c-1),top_(c))===f?{clipY:F-RH-6}:{}});
+   piece('facade','wall-'+(dn?'d'+WD[(-f-1)%3][c]:'u'+WU[f%4][c]),x,T?F-(S-852)*.45:F,{t:T?(S+20)/921:1,x:{clipY:Math.max(top_(c-1),top_(c))===f?F-RH-6:F-S,clipB:F+20}});
    if(a&&b){for(const s of [-1,1])piece('rail','wrap-'+(1+c%2),x+s*91,F+34,{s:.62});continue}
    end(x,f,F,b?-1:1,top_(b?c-1:c),f===top_(b?c:c-1))}
  }
@@ -159,9 +160,10 @@ let CT;function contact(){if(!CT){CT=canvas(8,64);const q=CT.getContext('2d'),G=
  for(const o of items)if(o.l==='facade'&&/post|wall/.test(o.u)){const f=Math.round(-(o.y+o.h-20)/S),y=-f*S-RH+40;if(/side/.test(o.u))g.drawImage(CT,o.flip?o.x+o.w-175:o.x+17,y,62,150);else if(/wall/.test(o.u))g.drawImage(CT,o.x,y,o.w,150);else g.drawImage(CT,o.x+o.w/2-39,y,78,150)}}
 function shadow(x,y,r){g.fillStyle='rgba(20,10,16,.46)';g.beginPath();g.ellipse(x,y,r,r*.16,0,0,7);g.fill()}
 function spots(){const o=[];for(let c=0;c<N;c++){const t=top_(c),b=bot(c);if(t<3)o.push({c,f:t+1,x:(c+.5)*W,y:-(t+1)*S-420,add:1});if(t>=0)o.push({c,f:t,x:(c+.5)*W,y:-t*S-RH/2});if(b>-3)o.push({c,f:b-1,x:(c+.5)*W,y:-(b-1)*S-330,add:1});if(b<0)o.push({c,f:b,x:(c+.5)*W,y:-b*S-RH/2})}return o}
-const GRID=/*GRID*/{},SHAPES=/*SHAPES*/[];
-function toggle(s){const k=s.c+','+s.f;if(s.add)FORT[k]=GRID[k];else delete FORT[k];layout();setWalk()}
-function outline(v){for(const k in FORT)delete FORT[k];v.forEach(([t,b],c)=>{for(let f=0;f<t;f++)FORT[c+','+f]=GRID[c+','+f];for(let f=-1;f>=-b;f--)FORT[c+','+f]=GRID[c+','+f]});layout();setWalk();view(vw)}
+const grid=()=>T?D.tall.grid:GRID,GRID=/*GRID*/{},SHAPES=/*SHAPES*/[];
+function toggle(s){const k=s.c+','+s.f;if(s.add)FORT[k]=grid()[k];else delete FORT[k];layout();setWalk()}
+function outline(v){for(const k in FORT)delete FORT[k];v.forEach(([t,b],c)=>{for(let f=0;f<t;f++)FORT[c+','+f]=grid()[c+','+f];for(let f=-1;f>=-b;f--)FORT[c+','+f]=grid()[c+','+f]});layout();setWalk();view(vw)}
+function tall(v){T=v;RH=v?960:720;S=RH+64;for(const k in CELL)delete CELL[k];for(const k in FORT)FORT[k]=grid()[k];layout();setWalk();view(vw);for(const n of [0,1])document.getElementById('tall'+n).classList.toggle('on',n===v)}
 function view(v){vw=v;const w=cv.clientWidth,h=cv.clientHeight;if(v==='fort'){const hi=Math.max(...COLS.map(top_)),lo=Math.min(...COLS.map(bot)),up=Math.max(640,...roofs().filter(r=>r.f===hi).map(r=>((K[r.k+'-'+r.m]||[0,0,0,0])[3]||0)*q0+130)),H=(hi-lo+1)*S+up;Z=Math.min(w/(N*W+1100),h/H);X=N/2*W;Y=(-(hi+1)*S-up+210+(-lo*S)+190)/2+20}else{Z=w/(v==='three'?2*W+300:W+300);X=v==='three'?1*W:.5*W;Y=v==='three'?-S+30:-RH/2+20}dirty=true}
 let down=null;const world=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-cv.clientWidth/2)/Z+X,(e.clientY-r.top-cv.clientHeight/2)/Z+Y]};
 cv.addEventListener('pointerdown',e=>{const [x,y]=world(e);cv.setPointerCapture(e.pointerId);if(build){const s=spots().find(s=>Math.hypot(s.x-x,s.y-y)<34/Z);if(s){toggle(s);return}}
@@ -172,12 +174,12 @@ cv.addEventListener('wheel',e=>{e.preventDefault();const [x,y]=world(e),k=Math.e
 document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>view(b.dataset.v));
 const hold=document.getElementById('hold');hold.onpointerdown=()=>wrap.classList.add('ref');addEventListener('pointerup',()=>wrap.classList.remove('ref'));
 document.getElementById('build').onclick=e=>{build=!build;e.target.classList.toggle('on',build)};{const q=document.getElementById('shapes');for(const [n,v] of SHAPES){const b=document.createElement('button');b.textContent=n;b.onclick=()=>{outline(v);for(const o of q.querySelectorAll('button'))o.classList.toggle('on',o===b)};q.append(b)}q.querySelector('button').classList.add('on')}
-document.getElementById('seams').onclick=e=>{seams=!seams;e.target.classList.toggle('on',seams)};document.getElementById('rim').onclick=e=>{rim=rim?0:1;e.target.classList.toggle('on',!!rim)};const setDepth=v=>{depth=v;for(const m of [0,1,2])document.getElementById('depth'+m).classList.toggle('on',m===v);for(const k in CELL)delete CELL[k];layout()};for(const n of [0,1,2])document.getElementById('depth'+n).onclick=()=>setDepth(n);document.getElementById('apart').oninput=e=>{apart=e.target.value/100};
+for(const n of [0,1])document.getElementById('tall'+n).onclick=()=>tall(n);document.getElementById('seams').onclick=e=>{seams=!seams;e.target.classList.toggle('on',seams)};document.getElementById('rim').onclick=e=>{rim=rim?0:1;e.target.classList.toggle('on',!!rim)};const setDepth=v=>{depth=v;for(const m of [0,1,2])document.getElementById('depth'+m).classList.toggle('on',m===v);for(const k in CELL)delete CELL[k];layout()};for(const n of [0,1,2])document.getElementById('depth'+n).onclick=()=>setDepth(n);document.getElementById('apart').oninput=e=>{apart=e.target.value/100};
 const lb=document.getElementById('layers');for(const [k,n] of LAY){const l=document.createElement('label'),i=document.createElement('input');i.type='checkbox';i.checked=true;i.onchange=()=>{on[k]=i.checked};l.append(i,n);lb.append(l)}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));for(const s of ['demo','side','art','how','kit'])document.getElementById(s).hidden=s!==b.dataset.t;if(b.dataset.t==='kit')for(const c of document.querySelectorAll('canvas[data-k]')){const i=im('k/'+c.dataset.k+'.webp'),d=()=>{c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0)};if(i.naturalWidth)d();else if(i.addEventListener)i.addEventListener('load',d,{once:true})}});if(location.hash==='#art')document.querySelector('[data-t=art]').click();
 const SETS=/*SETS*/[],sb=document.getElementById('sets');function use(k){set=k;layout();setWalk();for(const b of sb.querySelectorAll('button'))b.classList.toggle('on',b.dataset.s===k);document.getElementById('note').textContent=SETS.find(s=>s[0]===k)[2]}
 for(const [k,n] of SETS){const b=document.createElement('button');b.dataset.s=k;b.textContent=n;b.onclick=()=>use(k);sb.append(b)}
 const shape=n=>{RH=n;S=RH+64;for(const k in CELL)delete CELL[k];for(const k in CS)delete CS[k];layout();setWalk();view(vw)};for(const n of [1,2,5])document.getElementById('crew'+n).onclick=()=>{crew=n;for(const m of [1,2,5])document.getElementById('crew'+m).classList.toggle('on',m===n);layout()};
-use('bold');outline(SHAPES[0][1]);view('fort');window.FORTDEMO={poke:i=>{const q=spots();if(!q.length)return 0;toggle(q[i%q.length]);return 1},unknown:()=>[...UNK],test:v=>{TEST=v},outline,shapes:()=>SHAPES,view,use,shape,set:(z,x,y)=>{Z=z;X=x;Y=y},ready:()=>Object.values(IM).every(i=>i.complete),apart:v=>{apart=v},depth:setDepth,cell:k=>{const o=items.find(q=>q.l==='rooms'&&q.cell.join()===k);return cellOf(o,im(o.u))},bad:()=>Object.entries(IM).filter(([u,i])=>i.complete&&!i.naturalWidth).map(x=>x[0])};
+use('bold');outline(SHAPES[0][1]);view('fort');window.FORTDEMO={tall,poke:i=>{const q=spots();if(!q.length)return 0;toggle(q[i%q.length]);return 1},unknown:()=>[...UNK],test:v=>{TEST=v},outline,shapes:()=>SHAPES,view,use,shape,set:(z,x,y)=>{Z=z;X=x;Y=y},ready:()=>Object.values(IM).every(i=>i.complete),apart:v=>{apart=v},depth:setDepth,cell:k=>{const o=items.find(q=>q.l==='rooms'&&q.cell.join()===k);return cellOf(o,im(o.u))},bad:()=>Object.entries(IM).filter(([u,i])=>i.complete&&!i.naturalWidth).map(x=>x[0])};
 let last=0;(function loop(t){if(t-last>32&&!document.getElementById('demo').hidden){last=t;draw(t)}requestAnimationFrame(loop)})(performance.now());
 </script></body></html>
