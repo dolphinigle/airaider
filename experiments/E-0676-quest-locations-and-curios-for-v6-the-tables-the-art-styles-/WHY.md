@@ -8,15 +8,16 @@ The designer, of a young pine that is tied down and full of icicles (it hurts ev
 |---|---|
 | gold, valuable item, loot box, goods, material | the prize itself, open to see, plainly worth taking. A material looks rare: it glows, glitters, or is of a stuff that everybody knows is precious |
 | heals the squad | food, drink, a warm bed, a bath or a healer, ready and waiting for tired people |
-| next fight easier | something everybody knows is good AGAINST THIS ENEMY or in any fight: a rack of fine swords, holy water for vampires, a cannon that points at their gate, a keg of powder, a blessing angel. Never a clever plan that has to be explained (the golems' order board on which one draws a sleeping golem) |
+| next fight easier | something everybody knows is good AGAINST THIS ENEMY or in any fight: best, the enemy itself made weaker before our eyes (a golem asleep with its chest open and its glowing heart in reach), or a cannon that points at their gate, holy water for vampires, a blessing angel. Not a rack of tools or arms: "very unclear what it does". Never a clever plan that has to be explained (the golems' order board on which one draws a sleeping golem) |
 | recruit | somebody friendly in trouble, who looks at the squad for help |
 | captive | somebody plainly caught at something wicked, or plainly one of the enemy at their work: stealing, poisoning, spying, giving orders |
 | danger: everyone is hurt | it is hurting the path RIGHT NOW: it sprays, burns, falls, explodes, throws things on whoever goes by. Not something that might go off if it is touched |
 | danger: one injury | it strikes at whoever walks by, right now: it snaps, swings, lunges or kicks out over the path. Not something that is only dangerous to those who go too near, and no hidden trap: we must see it strike |
 | danger: next fight harder | it is about to call, wake, arm or strengthen the enemy, and we see how: the horn at the lips, the hand on the bell rope, the dead man half out of his grave |
+| both dangers above | **It lies across the road:** whoever walks from left to right must go through it. What holds it stands behind the road (a tree, a mirror, a statue, one of two poles), and what hurts (icicles, fire, lightning, blades) fills the road from the back to the front. An animal or person stands on the road itself, facing the squad |
 | danger: the quest ends | it fills the whole way from side to side and closes it. (It is drawn slantwise across the path.) It is a gate, wall, heap, beast or guard, one thick thing without a gap |
 
-**The bent pine, mended:** *Icicles over the path*: "A dead pine leaning far out over the path, its huge cracking icicles dropping one after the other and sticking in the snow like spears." Skills: Ranged shoots them all down from a safe distance; Magic melts them with a warm wind. After: "The pine leans there bare and dripping, with a heap of harmless broken ice under it."
+**The bent pine, mended:** *Icicles over the path*: "A snowy pine leaning over the path from its far side, its huge icicles crashing down in a line right across the way." After: "The pine leans there without a single icicle, and harmless splinters of ice lie under it." Others mended so: one banner full of lightning became *two* iron banners, one on each side of the path, with lightning jumping between them; a mirror with a volcano in it now shoots a stream of fire right across the way.
 
 ## What you do
 

@@ -154,16 +154,16 @@ curios:
   rooms: [Market under the mirror roof, Lane of empty frames]
   after: The crate is empty except for one little brass key.
 - name: Mirror full of fire
-  concept: A tall mirror with a volcano behind the glass, sparks and burning stones flying out of its frame.
+  concept: A tall mirror with a volcano behind the glass, a stream of fire and burning stones shooting out of it right across the way.
   kind: thing
   skills:
   - [Tailoring, "sews wet blankets together and pulls them over it", Work]
   - [Athletics, "drags a heavy wet cloth up over the frame, close to the heat", Work]
   holds: ["danger: everyone is hurt"]
   rooms: ["Mirror makers' furnace", Corner of broken mirrors]
-  after: A thick wet cloth covers the whole mirror, and only a little steam rises from it.
-  picture: p10-c3-1
-  words: {before: "A tall mirror in a heavy golden frame on two clawed feet, higher than a person. Behind its glass a black volcano throws out red lava, and sparks and small burning stones fly out of the frame.", after: "The same tall mirror, wholly covered by a thick, dripping wet blanket of dark blue wool, only the clawed feet and the golden top of the frame showing, a little white steam rising from it."}
+  after: A thick wet cloth covers the whole mirror, and the way is free of fire.
+  picture: p10-w7
+  words: {title: "A mirror that shoots fire, higher than a grown person.", before: "A tall mirror in a heavy golden frame on two clawed feet stands at the far end, turned towards the near end. Behind its glass a black volcano erupts, and out of the glass a thick stream of red and orange fire shoots along the whole line to the near end, at the height of a person, with burning stones flying in it. The fire ends in a round burst of flames at the near end, whole, with empty space around it.", after: "The same tall mirror in the same place at the far end, wholly covered by a thick, dripping wet blanket of dark blue wool, only the clawed feet and the golden top of the frame showing. The fire is gone, and only a few black burnt stones lie on the ground along the line."}
 - name: Guard and her double
   concept: Two catfolk guard women who look exactly alike, shouting and pointing at each other in front of an empty golden mirror frame.
   kind: person

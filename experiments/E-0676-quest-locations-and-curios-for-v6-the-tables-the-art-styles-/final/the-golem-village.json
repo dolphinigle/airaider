@@ -330,18 +330,18 @@
    "after": "It stands proudly upright with a tray full of empty cups and crumbs."
   },
   {
-   "name": "Rack of golem hammers",
-   "concept": "A wooden rack of huge iron sledgehammers, with a stone golem's head lying smashed in front of it.",
+   "name": "Golem with open chest",
+   "concept": "A huge stone golem guard asleep on its feet, the iron door in its chest wide open and its glowing red heart in plain reach.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "hammers the loose heads tight and gives everybody one",
+     "pulls the hot heart out with long tongs, and the golem falls apart",
      "Work"
     ],
     [
      "Lore",
-     "knows where a golem cracks first and picks everybody the right hammer",
+     "reads the rune on the heart backwards, and the golem falls apart",
      "Work"
     ]
    ],
@@ -352,14 +352,14 @@
     "Giant well square",
     "Rune-binder's workshop"
    ],
-   "after": "The rack is empty, and the smashed golem's head still lies in front of it.",
-   "picture": "p10-w6",
+   "after": "The golem is only a heap of stones, with its heart lying dark and cold on top.",
+   "picture": "p10-w8",
    "words": {
-    "title": "A rack of golem hammers, about as high as a grown person.",
-    "before": "A sturdy wooden rack holds five huge iron sledgehammers with long wooden handles, their heavy heads up, polished and shining. In front of it lies the square grey stone head of a golem, smashed, with a great dent in its brow, cracks running all over it and its eyes gone dark.",
-    "after": "The same wooden rack, empty, and the same smashed stone head in front of it."
+    "title": "A sleeping stone golem guard, one and a half times as high as a grown person.",
+    "before": "A huge, heavy golem of grey stone blocks stands asleep on its feet, its head sunk forward, its two eye slits dark, its big fists hanging down. A small round iron door in the middle of its chest stands wide open, and inside glows its heart, a bright red stone as big as a melon, its light shining out over the chest.",
+    "after": "The golem has fallen apart into a heap of grey stone blocks, its head with the dark eye slits and one fist still easy to know among them. The heart stone lies on top of the heap, dull, dark and cracked."
    },
-   "height": 1.2
+   "height": 1.55
   },
   {
    "name": "Carpet-beating golem",

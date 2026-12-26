@@ -151,17 +151,17 @@ curios:
   holds: [next fight easier]
   rooms: [Gate of crossed swords, Graves of the war horses, Iron glove crypt]
   after: The handprints in the stone are dark and grey.
-- name: Banner full of lightning
-  concept: An old iron war banner on a tall pole in a heap of stones, one bolt of lightning after the other striking from it into the smoking path.
+- name: Lightning between two banners
+  concept: Two old iron war banners, one on each side of the path, thick bolts of lightning jumping from one to the other right across the way.
   kind: thing
   skills:
-  - [Smithing, "hangs an iron chain on it, which leads the lightning into the ground", Work]
-  - [Alchemy, "knows that iron leads lightning away, and hangs a chain on it", Work]
+  - [Smithing, "hangs an iron chain on each, which leads the lightning into the ground", Work]
+  - [Alchemy, "knows that iron leads lightning away, and hangs a chain on each", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Field of old swords, Pond of swords, Gate of crossed swords]
-  after: An iron chain hangs from the banner down to the ground, and the lightning is gone.
+  after: An iron chain hangs from each banner down to the ground, and the lightning between them is gone.
   picture: p10-w5
-  words: {title: "An iron banner that throws lightning, one and a half times as high as a grown person.", before: "A tall iron pole stands at the right, in a waist-high heap of grey stones. A ragged war banner of beaten iron, dark blue and rusty, hangs from it. One huge jagged bolt of white and yellow lightning strikes from the banner down to the ground far to the left, where it bursts into sparks and smoke, and two smaller bolts strike down beside it.", after: "The same pole and iron banner in the same heap of stones, quiet, without any lightning or smoke. A thick iron chain hangs from the corner of the banner down to the foot of the stones."}
+  words: {title: "A pair of iron banners with lightning between them, one and a half times as high as a grown person.", before: "Two tall iron poles, each in a knee-high heap of grey stones, stand at the two ends of the line. A ragged war banner of beaten iron, dark blue and rusty, hangs from each. Three thick, jagged bolts of white and yellow lightning jump from the one pole to the other, at the height of the head, the chest and the knees, and fill the whole way between them like a fence, with sparks flying.", after: "The same two poles and iron banners in the same heaps of stones, quiet, without any lightning. A thick iron chain hangs from each banner down to the foot of its stones, and the way between the two poles is empty."}
 - name: Ravens on a helmet
   concept: Three big ravens on an old helmet on a post, croaking so loudly that the whole hill can hear them.
   kind: animal

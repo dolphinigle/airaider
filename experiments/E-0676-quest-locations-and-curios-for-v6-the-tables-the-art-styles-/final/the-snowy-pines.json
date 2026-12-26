@@ -358,7 +358,7 @@
   },
   {
    "name": "Icicles over the path",
-   "concept": "A snowy pine leaning far out over the path, its huge icicles crashing down one after the other and sticking in the snow like spears.",
+   "concept": "A snowy pine leaning over the path from its far side, its huge icicles crashing down in a line right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -382,9 +382,10 @@
    "after": "The pine leans there without a single icicle, and harmless splinters of ice lie under it.",
    "picture": "p10-w2",
    "words": {
-    "title": "A snowy pine tree that drops icicles, twice as high as a grown person.",
-    "before": "A pine tree with dark green needles and snow on its branches rises from a mound of its own roots at the right and leans far out to the left, like a roof over a path. A row of thick blue icicles as long as spears grows from the underside of its branches. Two of them are falling through the air, points down, with thin white streaks of speed behind them, and four more stick upright in the ground below, splinters flying from the last one.",
-    "after": "Exactly the same green, snowy pine with the same branches, leaning in the same way, but without a single icicle. A low heap of small broken ice splinters lies on the ground below."
+    "title": "A snowy pine tree that drops icicles onto a road, twice as high as a grown person.",
+    "slant": "The heroes come along a road from the left, and the icicles fall right across that road. The tree itself stands BEHIND the road: the foot of its trunk is the highest and farthest point of the ground line, at the left of the prop, and its trunk leans forward, towards us, so that its broad crown hangs over the road in front of it. Under the crown the icicles make a line across the road, from the foot of the trunk at the back down to the lower right at the front, small at the back and bigger at the front. Nothing of the trunk or its roots stands on the road. The right picture is exactly the same tree in the same place, with the road under its crown free.",
+    "before": "A pine tree with dark green needles and snow on its branches. A row of thick blue icicles as long as spears hangs from its crown, points down, high above the road. Three of them are falling, with thin white streaks of speed behind them, and four stick upright in the ground in a slanting row, like a fence of spears, with splinters flying.",
+    "after": "Exactly the same green, snowy pine with the same branches, leaning in the same way, but without a single icicle. Only small broken ice splinters lie on the ground under the crown."
    },
    "height": 1.85
   },

@@ -15,7 +15,7 @@ CAST = {'caves-c1-1': ('Webbed entrance', 'Tailoring', 'southerner-woman--tailor
  'fest-c3-2': ('Feast barn', 'Cooking', 'orc-woman--cooking-2'), 'fest-c4-1': ('Candle graveyard', 'Artistry', 'easterner-woman--artistry-3'), 'fest-c4-2': ('Festival market', 'Cooking', 'westerner-man--cooking-4'), 'fest-c5-2': ('Bonfire hill', 'Survival', 'northerner-man--survival-4'), 'fest-w2': ('Mill bridge', 'Roguery', 'westerner-woman--roguery-1'),
  'fest-c1-2': ('Street of gifts', 'Intimidation', 'wolfkin-woman--intimidation-?'), 'fest-w1': ('Blossom orchard', 'Nature', 'dragonkin-man--nature-4'), 'fest-w3': ('Ribbon gate', 'Nature', 'catkin-woman--nature-1'),
  'p10-w1': ('Lane of mattresses', 'Melee', 'northerner-man--two-handed-heavy-?'), 'p10-c1-1': ('Red sail loft', 'Tailoring', 'catkin-woman--tailoring-?'), 'p10-w5': ('Gate of crossed swords', 'Smithing', 'dragonkin-woman--smithing-3'), 'p10-c2-2': ('Green pool court', 'Lore', 'westerner-man--lore-1'),
- 'p10-w2': ('Meat drying racks', 'Melee', 'wolfkin-woman--two-handed-heavy-?'), 'p10-c3-1': ("Mirror makers' furnace", 'Tailoring', 'southerner-man--tailoring-5'), 'p10-w6': ("Rune-binder's workshop", 'Smithing', 'catkin-man--smithing-?'), 'p10-w3': ('Windy wall walk', 'Tailoring', 'orc-woman--tailoring-5'),
+ 'p10-w2': ('Meat drying racks', 'Melee', 'wolfkin-woman--two-handed-heavy-?'), 'p10-w7': ("Mirror makers' furnace", 'Tailoring', 'southerner-man--tailoring-5'), 'p10-w8': ("Rune-binder's workshop", 'Smithing', 'catkin-man--smithing-?'), 'p10-w3': ('Windy wall walk', 'Tailoring', 'orc-woman--tailoring-5'),
  'p10-c1-2': ('Goblin brewery', 'Cooking', 'easterner-woman--cooking-1'), 'p10-w4': ('Fountains of fire', 'Alchemy', 'wolfkin-man--alchemy-5')}
 CAST = {k: (r, s, sorted(os.path.basename(x)[:-5] for x in glob.glob(FX + f'data/{u}.json'))[0]) for k, (r, s, u) in CAST.items()}
 cut = lambda id, z: Image.open(f"raw/cuts/{id + z if re.search(r'-c.*-', id) else f'{id}-1{z}'}.png").convert('RGBA')
@@ -37,7 +37,12 @@ def head(f, w):   # the head of a person in a picture: from the top of the skull
 def person(id):   # a person is as big as a merc with the same head
     h = head(cut(id, 'a'), id); return id, h, round(MH / h[1], 3)
 def slant(c):   # a barrier drawn slantwise (point 2786): how far its foot at the far, left end is above the foot at the near, right end
-    A = c.split()[3]; foot = lambda x0, x1: (A.crop((round(c.width * x0), 0, round(c.width * x1), c.height)).getbbox() or (0, 0, 0, c.height))[3]; return max(0, foot(.8, 1) - foot(0, .2))
+    A = c.split()[3].point(lambda v: 255 * (v > 128)); foot = lambda x0, x1: (A.crop((round(c.width * x0), 0, round(c.width * x1), c.height)).getbbox() or (0, 0, 0, c.height))[3]; return max(0, foot(.8, 1) - foot(0, .1))
+DEEP = 190   # how far the foot of the far end may stand above the foot of the near end, in a scene 900 high: the ground is its bottom quarter
+def lay(c, extra):   # push the far, left end down onto the road; upright things stay upright
+    return c.transform(c.size, Image.AFFINE, (1, 0, 0, extra / c.width, 1, -extra), Image.BICUBIC)
+BACK = {'p10-w2': 120}   # a thing whose far, left end was drawn too far forward: set it this much further back
+def back(c, up): b = Image.new('RGBA', (c.width, c.height + up)); b.paste(c, (0, up)); return lay(b, -up)
 def footshadow(o, c, x, y):   # the shadow of a slantwise barrier follows its own foot, column by column
     A = c.split()[3]; m = Image.new('L', o.size, 0); d = ImageDraw.Draw(m)
     for i in range(0, c.width, 4):
@@ -49,7 +54,9 @@ def still(id):
     act = {'Work': 'work-b', 'Work, then all Rest': 'work-b', 'Talk': 'talk', 'Angry': 'angry', 'Attack': 'attack', 'Walk': 'walk'}[pose]; others = [CAST[k][2] for k in CAST if k[:4] == id[:4] and k != id]; n = list(CAST).index(id); pals = [others[n % len(others)], others[(n + 5) % len(others)]]
     bg = sky(W, H).convert('RGBA'); bg.alpha_composite(Image.open(f"raw/pics/{r['picture']}.png").convert('RGBA').resize((W, H), Image.LANCZOS)); a, b = cut(id, 'a'), cut(id, 'b'); k = H * .45 * HT[id] / a.height; a, b = [c.resize((round(c.width * k), round(c.height * k)), Image.LANCZOS) for c in (a, b)]
     left = min(W - 40 - max(a.width, b.width), max(720, round(W * .74 - a.width / 2)))
-    dy = min(slant(a) // 2, H - FL - 12); far = round(a.width * .16) if dy > 8 else 0   # the squad stands before its middle, the far end a little behind them
+    ex = slant(a) - DEEP; a, b = (lay(a, ex), lay(b, ex * b.width / a.width)) if ex > 0 and slant(a) > 40 else (a, b)
+    if id in BACK: a, b = back(a, BACK[id]), back(b, BACK[id])
+    dy = min(slant(a) // 2, H - FL - 22); far = round(a.width * .25) if dy > 8 else 0   # the squad stands before its middle, the far end a little behind them
     for z, c in (('a', a), ('b', b)):
         o = bg.copy(); cx = left + a.width / 2; at = (round(max(0, min(W - c.width, cx - c.width / 2))), FL - c.height + 6 + dy); footshadow(o, c, *at) if far else shadow(o, cx, FL, c.width * .9); o.alpha_composite(c, at)
         i, ax, ay, fr = frame(u, act if z == 'a' else 'celebrate'); gap = 20 if act in ('work-b', 'attack') else 70; i0, ax0, _, fr0 = frame(u, act); x = left + far - gap - (fr0 - ax0)
