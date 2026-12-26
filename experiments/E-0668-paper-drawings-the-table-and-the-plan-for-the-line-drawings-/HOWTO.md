@@ -18,7 +18,7 @@ For the session that picks this up when the designer says there are tokens (FT-1
 ## A batch: about five jobs, 90 drawings
 
 1. `python3 rest.py draw api bow crossbow fire frost holy` (or `codex` in place of `api`; `--dry` first shows the number and the price). It makes the prompts from `table/`, draws, then checks. On the API ten are drawn at once, 45 to 60 s each. Run it detached and wait for it; do not poll. A second run draws and pays for only what is missing, then checks the whole batch again.
-2. **First time on Codex: draw one job, then stop and compare.** That way (`draw-codex.sh`) has not been tried for these drawings. Any square from 1254 px up is fine (the page prints it at 1100). Check that the lines are as many and as thick as in `docs/img/concept-art/paper/woodcut-the-measure.jpg`; show the designer two or three.
+2. **Codex was tried on 2026-12-26 with Bow, all 18:** 50 to 80 s each, four at once, no refusals; blind, Haiku took them for the same artist as the accepted ones (slightly fewer and thicker strokes: 29 a row against 35). The designer's look at it is open; until it is there, draw no more. Any square from 1254 px up is fine (the page prints it at 1100). Check that the lines are as many and as thick as in `docs/img/concept-art/paper/woodcut-the-measure.jpg`; show the designer two or three.
 3. **Read `raw/look/report.txt`.** Each drawing has what was asked, what the code found (size, ink, edges) and what Haiku saw. Redraw only where the picture fails:
    - the thing of the job is missing or reads as something else,
    - the animal is the wrong one, or its body is clearly wrong,
@@ -36,6 +36,7 @@ Pictures are read by Haiku only, never by the session itself.
 - **Say it in plain words.** "As if greeting a giant cousin" was drawn as a second animal, and the weapon was lost. The comparisons in the table that named another creature or thing are reworded (27 rows); a few harmless ones are left.
 - **A weapon must look like one at a glance.** "A giant standing stone hammer" became a pillar, "an upright axe" a staff. If a weapon stands on end, name its handle and its head.
 - **A horn or muzzle on a handle melts into it** (the orc man, the northern man, the eastern man). A gap or a clear touching point helps.
+- **Say how a string, rope or chain runs from end to end** ("pulled down into a V from the bow's two tips"): the monkey's bowstring was first tied to a branch.
 - Good ones have 8.5 to 13.1% ink and reach all four edges.
 
 ## Open

@@ -5,7 +5,7 @@
   python3 rest.py redo api|codex ID..      draws these again, saved or not: the old picture moves to raw/pics/ID-old-N.png
   python3 rest.py page                     the last batch as a page with big pictures -> /mnt/work/airaider/airaider-splash/pages/paper-batch/
   python3 rest.py save [ID..]              the masters: raw/pics/pd-*.png -> v6/paper-drawings/RACE-GENDER/JOB.webp (one ink, lossless); without ids: those of the last batch
-Extra --dry: draws nothing, prints what it would do"""
+Extra --dry: draws nothing, prints what it would do; page --beside: each new one next to the accepted drawing of the same race and gender"""
 import glob, json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 os.chdir(os.path.dirname(os.path.abspath(__file__))); import prompts, table as Q
@@ -51,9 +51,11 @@ def page():
     for i in ids():
         if os.path.exists(f'raw/pics/{i}.png'):
             t, k = cut(i); x = next(x for x in Q.J(f'table/{t}.json') if x['job'] == k); Image.open(f'raw/pics/{i}.png').convert('L').resize((1000, 1000), Image.LANCZOS).save(f'{d}/{i}.jpg', quality=78)
-            T.setdefault(k, []).append(f'<figure><button><img loading=lazy src="{i}.jpg" alt="{html.escape(x["picture"])}"></button><figcaption><b>{t.replace("-", " ")}</b><br>{html.escape(x["picture"])}</figcaption></figure>')
-    n = sum(map(len, T.values())); css = 'body{margin:0;background:#fff;color:#191412;font:17px/1.45 system-ui,sans-serif}main{max-width:1240px;margin:auto;padding:28px 16px}.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}figure{margin:0}button{padding:0;border:0;background:none;cursor:zoom-in;width:100%}img{display:block;width:100%;border:1px solid #191412}dialog{border:0;padding:0;background:none;max-width:98vw;max-height:98vh}dialog::backdrop{background:#000c}dialog img{width:auto;max-width:98vw;max-height:98vh}'
-    open(d + '/index.html', 'w').write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paper drawings: new batch</title><style>{css}</style></head><body><main><h1>{n} new paper drawings</h1><p>Click a picture to enlarge it.</p>' + ''.join(f'<h2>{k.replace("-", " ").capitalize()}</h2><div class="g">{"".join(v)}</div>' for k, v in T.items()) + '</main><dialog><img alt=""></dialog><script>const D=document.querySelector("dialog");document.querySelectorAll("button").forEach(b=>b.onclick=()=>{D.firstChild.src=b.firstChild.src;D.showModal()});D.onclick=()=>D.close()</script></body></html>'); print(d + '/index.html', n, 'pictures')
+            if BESIDE:   # the accepted two-handed heavy of the same race and gender goes on the left
+                Image.open(f'raw/pics/pd-{t}--two-handed-heavy.png').convert('L').resize((1000, 1000), Image.LANCZOS).save(f'{d}/pd-{t}--old.jpg', quality=78); T.setdefault(k, []).append(f'<figure><button><img loading=lazy src="pd-{t}--old.jpg" alt="accepted drawing"></button><figcaption><b>{t.replace("-", " ")}, accepted before</b></figcaption></figure>')
+            T.setdefault(k, []).append(f'<figure><button><img loading=lazy src="{i}.jpg" alt="{html.escape(x["picture"])}"></button><figcaption><b>{t.replace("-", " ")}{", new" if BESIDE else ""}</b><br>{html.escape(x["picture"])}</figcaption></figure>')
+    n = sum(map(len, T.values())) // (2 if BESIDE else 1); css = 'body{margin:0;background:#fff;color:#191412;font:17px/1.45 system-ui,sans-serif}main{max-width:1240px;margin:auto;padding:28px 16px}.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}figure{margin:0}button{padding:0;border:0;background:none;cursor:zoom-in;width:100%}img{display:block;width:100%;border:1px solid #191412}dialog{border:0;padding:0;background:none;max-width:98vw;max-height:98vh}dialog::backdrop{background:#000c}dialog img{width:auto;max-width:98vw;max-height:98vh}'
+    open(d + '/index.html', 'w').write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paper drawings: new batch</title><meta name="claude:search" content="New black and white woodcut drawings of animals with the things of a job, for the paper background of a unit\'s page in a fantasy game, grouped by job. A press on a picture enlarges it."><style>{css}</style></head><body><main><h1>{n} new paper drawings</h1><p>{"Left: the drawing you accepted for that race and gender. Right: the new one, drawn on Codex. " if BESIDE else ""}Click a picture to enlarge it.</p>' + ''.join(f'<h2>{k.replace("-", " ").capitalize()}</h2><div class="g">{"".join(v)}</div>' for k, v in T.items()) + '</main><dialog><img alt=""></dialog><script>const D=document.querySelector("dialog");document.querySelectorAll("button").forEach(b=>b.onclick=()=>{D.firstChild.src=b.firstChild.src;D.showModal()});D.onclick=()=>D.close()</script></body></html>'); print(d + '/index.html', n, 'pictures')
 def save(L):
     from PIL import Image
     for i in L or ids():
@@ -62,5 +64,5 @@ def save(L):
         if DRY: print('would save', f, im.size); continue
         im.save(f, lossless=True, method=4); print(f)
 if __name__ == '__main__':
-    DRY = '--dry' in sys.argv; a = [x for x in sys.argv[1:] if x != '--dry']
+    DRY = '--dry' in sys.argv; BESIDE = '--beside' in sys.argv; a = [x for x in sys.argv[1:] if x[:2] != '--']
     {'left': left, 'draw': lambda: draw(a[1], a[2:]), 'redo': lambda: redo(a[1], a[2:]), 'page': page, 'check': lambda: check(a[1:]), 'save': lambda: save(a[1:])}[a[0]]()

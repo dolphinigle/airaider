@@ -64,3 +64,5 @@ One read each, so a hint, not a proof. Reading is disturbed 2 to 3 of 10 in all;
 **All 18 are drawn** (point 2542: "looks good. go as planned"): the other 13, $1.40, 45 to 58 s each. Masters, one black ink, 2048 px, lossless: `v6/paper-drawings/<race>-<gender>/<job>.webp` (assets repo). Haiku's read (`look.sh`): the orc woman's stone hammer reads as a pillar; the horn or muzzle runs into the haft for the orc man and the northern man; the rest clean. Spent on this experiment so far: $2.70.
 
 **Next, when the designer says there are tokens: [HOWTO.md](HOWTO.md)** draws the other 792 from the table, step by step (`rest.py`). The risky comparisons are already in plain words (27 rows).
+
+**Bow, the first job on Codex (2026-12-26, no cost):** 18 drawn, two drawn again (the monkey's string tied to a branch; the hedgehog at 17% ink). Page: https://claude.ai/artifact/H8gN1vrrQ4EKr59HAFV8ef (each beside the accepted one of its race and gender; `rest.py page --beside`). Not saved as masters until the designer has looked.

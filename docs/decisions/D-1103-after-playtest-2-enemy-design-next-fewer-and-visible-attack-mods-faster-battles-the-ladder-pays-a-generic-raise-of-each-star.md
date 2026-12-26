@@ -5224,3 +5224,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2621. **Drawing is on the Codex subscription again (2026-12-26, the designer).** Verbatim: "btw codex sub has been reset pls use codex for drawing agn". Ends the paid-API spell of points 2358 and 2359; the API again only on the designer's word.
 
 2624. **The icons are accepted, pale signs included (2026-12-26, the designer; E-0670).** Verbatim: "yes looks good. ok icon work is done?", on the pale signs beside the coloured ones. So the pale faces with a coloured border stay (point 2620), and idea A stays for the nine icons with other ideas. *Not drawn yet, each waiting for its design:* moodlets, weather, settings; relic icons are folder 1's (E-0660).
+
+2629. **The paper drawings go on, on Codex (2026-12-26, the designer; E-0668, FT-127).** Verbatim: "oh good idea, do the paper drawings." *Claude's:* Bow first, all 18, to be looked at before the other 774; then the fighting styles before the work skills.
