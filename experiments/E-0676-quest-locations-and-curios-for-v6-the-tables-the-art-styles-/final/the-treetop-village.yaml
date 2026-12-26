@@ -68,7 +68,7 @@ curios:
   concept: A small lift frame with a rope over its wheel, an empty basket on one end and a net full of gold on the other.
   kind: thing
   skills:
-  - [Athletics, holds the rope with one hand and swaps the gold for stones, Work]
+  - [Roguery, swaps the gold for stones so quickly that the basket does not even move, Work]
   - [Mining, judges the weight and fills the net with just as much stone, Work]
   holds: [gold]
   rooms: [Basket lift landing, Lookout above the leaves]
@@ -78,9 +78,9 @@ curios:
   kind: animal
   skills:
   - [Nature, holds a bunch of its favourite leaves under its nose until it swaps, Work]
-  - [Animal Handling, "tickles it until it lets go, and gives it leaves to hug", Work]
+  - [Animal Handling, lifts its arms one by one and gives it leaves to hug, Work]
   holds: [loot box]
-  rooms: [Hanging gardens, Round tree houses]
+  rooms: [Hanging gardens, Owl post room]
   after: It sleeps on in the fork of the post, hugging a thick bunch of leaves.
 - name: Catfolk woman in tree
   concept: A catfolk woman clinging to the top of a small tree with her tail fluffed up, for she cannot get down again.
@@ -119,30 +119,30 @@ curios:
   holds: [goods]
   rooms: [Round tree houses, Lookout above the leaves]
   after: The wooden rail is bare, with a few white feathers on the ground.
-- name: Humming silver swords
-  concept: Two crossed silver swords on a low stand, humming louder and louder the closer anybody comes.
+- name: Target with a ruby
+  concept: A round straw target on a wooden stand, spinning fast, with a ruby as big as an egg stuck in its centre.
   kind: thing
   skills:
-  - [Artistry, sings the same note until they fall silent, Work]
-  - [Spirit, lays the spirits in the blades to rest with a blessing, Attack]
+  - [Ranged, shoots the ruby out of the spinning centre, Attack]
+  - [Athletics, stops the target with both hands and pulls the ruby out, Work]
   holds: [valuable item]
-  rooms: [Swinging target range, Owl post room]
-  after: The low stand is empty and silent.
-- name: Acorn pancake stove
-  concept: A small iron stove with a high stack of acorn pancakes and a jug of syrup on top.
+  rooms: [Swinging target range, "Bow maker's house"]
+  after: The straw target stands still, with a hole in its centre.
+- name: Round nest bed
+  concept: "A round bed like a big bird's nest on four wooden legs, full of soft pillows and blankets."
   kind: thing
   skills:
-  - [Cooking, bakes the last of the dough and serves everyone, "Work, then all Rest"]
-  - [Doctor, stirs healing herbs into the syrup and gives everyone a plate, "Work, then all Rest"]
+  - [Doctor, lets everyone lie down and binds their wounds, "Work, then all Rest"]
+  - [Nature, fills it with sweet healing herbs and lets everyone rest in it, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Treetop market, Basket lift landing]
-  after: The stove is cold, with an empty plate and an empty jug on top.
+  after: The pillows are pressed flat, and the blankets hang over the edge of the nest.
 - name: Barrel of elf arrows
   concept: "An open barrel full of the wardens' arrows, with long white feathers on their ends."
   kind: thing
   skills:
-  - [Roguery, "trims the feathers, so that the wardens' arrows will fly in circles", Work]
-  - [Tailoring, "snips the feathers off, so that the wardens' arrows will hit nothing", Work]
+  - [Roguery, "cuts off the feathers, so that the wardens' arrows will fly in circles", Work]
+  - [Alchemy, "dissolves the glue, so that the feathers fall off and the arrows hit nothing", Work]
   holds: [next fight easier]
   rooms: ["Bow maker's house", Owl post room]
   after: The barrel is still full of arrows, but their white feathers lie in a heap beside it.

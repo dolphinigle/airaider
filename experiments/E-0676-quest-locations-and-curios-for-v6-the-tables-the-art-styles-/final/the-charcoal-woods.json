@@ -1,0 +1,465 @@
+{
+ "location": "The charcoal woods",
+ "enemy": "Dragon Throne",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Red pine path",
+   "concept": "A straight forest path between tall trunks with bright red bark, with a small stone fire shrine at every bend.",
+   "ground": "Dry red pine needles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red rock gully",
+   "concept": "A narrow gully between two walls of red rock, with pine roots hanging down over its edges like ropes.",
+   "ground": "Flat sandy earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Resin tappers' grove",
+   "concept": "A light grove of old pines with arrow-shaped cuts in their bark, and a little clay pot under every cut.",
+   "ground": "Short dry moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Logging camp",
+   "concept": "A clearing with two log cabins, a pit with a saw as long as a boat, and red trunks stacked as high as the roofs.",
+   "ground": "Trampled sawdust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "logging camp"
+  },
+  {
+   "name": "Log slide",
+   "concept": "A steep forest hillside with a long wooden chute for logs running down it, and a heap of trunks at its foot.",
+   "ground": "Firm trodden earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Half-built mound",
+   "concept": "A giant dome of upright logs around a tall pole, one half of it already covered with turf, with ladders leaning on it.",
+   "ground": "Bare raked earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Valley of smoke",
+   "concept": "A shallow bare valley with dozens of round charcoal mounds, each sending up its own thin column of grey smoke.",
+   "ground": "Flat black earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Charcoal burners' huts",
+   "concept": "A half circle of pointed huts made of bark and turf, with sooty shirts drying on lines between them.",
+   "ground": "Black trodden ash",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Charcoal barn",
+   "concept": "A long barn, open at its front, with hills of shining black charcoal reaching up to its roof beams.",
+   "ground": "Planks black with dust",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Crossroads shrine",
+   "concept": "A meeting of three forest paths around a stone fire shrine as big as a hut, with a flame behind its little arches.",
+   "ground": "Swept flat stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Charcoal weighing yard",
+   "concept": "A wide yard with a pair of scales as high as the pines, in front of a red counting house with golden roof edges.",
+   "ground": "Black paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great dragon hearth",
+   "concept": "A giant stone dragon between the oldest pines, a great fire burning in its open mouth and steps leading up to its teeth.",
+   "ground": "Broad scorched slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Sleepless charcoal burner",
+   "concept": "A sooty, strong orc woman nodding off on a stool with only one leg, which tips over whenever she falls asleep.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "promises her a company where everyone gets a full night's sleep",
+     "Talk"
+    ],
+    [
+     "Cooking",
+     "brews her a coffee so strong that she can pack her things at once",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Valley of smoke",
+    "Charcoal burners' huts",
+    "Half-built mound"
+   ],
+   "after": "She stands beside the fallen stool, wide awake and laughing, a rolled-up blanket over her shoulder."
+  },
+  {
+   "name": "Charcoal weigher",
+   "concept": "A strict dragonkin woman in a gilded coat, sitting in a wheelbarrow of charcoal and weighing each piece on tiny golden scales.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and ropes her to the wheelbarrow while she counts",
+     "Walk"
+    ],
+    [
+     "Lore",
+     "finds a mistake in her sums, and she is so shocked that she holds out her hands",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Charcoal barn",
+    "Charcoal burners' huts"
+   ],
+   "after": "She sits in the wheelbarrow with a sour face, her wrists roped to its handles and the tiny scales hanging from one of her horns.",
+   "classic": "tied up in a wheelbarrow"
+  },
+  {
+   "name": "Shrine dragon with coins",
+   "concept": "A sitting stone dragon as high as a person's waist, gold coins lying on its tongue over a bed of glowing coals.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "picks the hot coins out with long tongs",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cools the coals and the coins with a frost spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Crossroads shrine",
+    "Red pine path"
+   ],
+   "after": "The stone mouth is empty, with nothing but grey ash on its tongue."
+  },
+  {
+   "name": "Coal cart",
+   "concept": "A two-wheeled cart heaped with charcoal, with the corner of a small iron box sticking out of the black heap.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "shovels the charcoal off the cart down to the box",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "tips the whole cart over with one heave",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Charcoal barn",
+    "Valley of smoke"
+   ],
+   "after": "The cart is tipped back with the charcoal in a heap behind it, and the box is gone.",
+   "classic": "coal cart"
+  },
+  {
+   "name": "Stump full of diamonds",
+   "concept": "A tree stump burned to pure charcoal, as high as a person's chest, with little clear diamonds sparkling in its cracks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "taps the brittle charcoal apart and picks out the diamonds",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "dissolves the charcoal around the diamonds with a few drops",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Half-built mound",
+    "Log slide"
+   ],
+   "after": "The black stump is split open and full of holes, without a single sparkle."
+  },
+  {
+   "name": "Baskets of red mushrooms",
+   "concept": "Three tall baskets on a wooden bench, full of fat orange pine mushrooms, some of them with suspicious white spots.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "knows the good ones and leaves the poisonous ones",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "sorts out the good ones and threads them on strings to dry",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Resin tappers' grove",
+    "Red pine path"
+   ],
+   "after": "The baskets are empty except for a few mushrooms with white spots."
+  },
+  {
+   "name": "Golden axe",
+   "concept": "A golden axe with a ruby in its handle, its blade sunk deep into a thick chopping block.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "takes a deep breath and pulls the axe out",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "drives wedges into the block until it lets the axe go",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Logging camp",
+    "Log slide"
+   ],
+   "after": "The chopping block stands there with a deep cut in its top, and the axe is gone."
+  },
+  {
+   "name": "Tub of resin ointment",
+   "concept": "A wooden tub of golden ointment made of pine resin and honey, with clean strips of linen hanging over its rim.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "rubs it on everyone's wounds and bandages them",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "warms it with fresh pine tips and gives everyone some",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Resin tappers' grove",
+    "Logging camp"
+   ],
+   "after": "The tub is scraped clean, and the linen strips are gone."
+  },
+  {
+   "name": "Barrel of soot",
+   "concept": "An open barrel full of fine black soot, with a big soft brush standing in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints everyone's face and armour black, so that they can hardly be seen in the smoke",
+     "Work"
+    ],
+    [
+     "Survival",
+     "rubs everyone with soot, so that no guard can see or smell them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Charcoal burners' huts",
+    "Red rock gully"
+   ],
+   "after": "The barrel is empty, and the brush lies on the ground in a black smudge."
+  },
+  {
+   "name": "Bursting charcoal mound",
+   "concept": "A small charcoal mound, a little higher than a person, swelling up with red cracks and sparks all over its turf.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "closes the cracks with wet turf and opens one air hole at the top",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lets a heavy little rain fall on it, and covers it with turf",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Valley of smoke",
+    "Half-built mound"
+   ],
+   "after": "The mound is round and dark again, its cracks closed with fresh turf, with one thin thread of smoke at its top."
+  },
+  {
+   "name": "Fire warden with a bell",
+   "concept": "A stern human woman in a red helmet, holding the rope of a fire bell on a post and sniffing suspiciously.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "pays her the full forest fire fee and asks for a receipt",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "gives her the company's word of honour that nobody will light a fire",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Red pine path",
+    "Logging camp"
+   ],
+   "after": "She writes in her little book with a satisfied nod, and the bell rope is tied up on its post."
+  },
+  {
+   "name": "Boar with glowing bristles",
+   "concept": "A big black boar with bristles that glow like hot wire, scraping the ground with one foot.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "cools its itching back with a bucket of water, and it lies down with a happy grunt",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "bellows like an even bigger boar until its glow goes out and it lies down",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Resin tappers' grove",
+    "Red rock gully"
+   ],
+   "after": "The boar lies peacefully on its belly, its bristles black and cool."
+  },
+  {
+   "name": "Wall of burning logs",
+   "concept": "A high stack of red logs right across the way, burning from end to end with roaring flames.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "puts the fire out with a wave of cold water, which knocks the logs apart",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots out the wedge that holds the stack, and the logs roll apart and burn out",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "smothers the flames with earth and drags the logs apart with a hook",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Log slide",
+    "Red rock gully",
+    "Crossroads shrine"
+   ],
+   "after": "The black, burnt-out logs have fallen apart in the middle, and there is a wide gap to walk through.",
+   "classic": "wall of fire"
+  }
+ ]
+}

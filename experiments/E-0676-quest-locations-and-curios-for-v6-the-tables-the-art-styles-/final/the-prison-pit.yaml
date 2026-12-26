@@ -8,8 +8,8 @@ rooms:
   ground: Broad flat flagstones
   cover: half covered
   holds: [fight, curio]
-- name: Winding cell road
-  concept: A wide road curving down along the rock wall of the pit, past iron cell doors in three rows, one above the other.
+- name: Wall of cell doors
+  concept: A straight high rock wall with iron cell doors in five rows, one above the other, joined by crooked ladders and iron stairs.
   ground: Worn paving stones
   cover: half covered
   holds: [fight, curio]
@@ -73,7 +73,7 @@ curios:
   - [Artistry, hums a lullaby for three voices until the last head nods off, Work]
   - [Animal Handling, "throws a single stick, and the three heads fight over it until they are tired", Work]
   holds: ["danger: one injury"]
-  rooms: [Rim of the pit, Chain bridge, Winding cell road]
+  rooms: [Rim of the pit, Chain bridge, Wall of cell doors]
   after: It lies fast asleep in front of the iron block, its three heads resting on one another.
   classic: three-headed dog
 - name: Convict in a hole
@@ -93,7 +93,7 @@ curios:
   - [Negotiation, "asks to see one of the keys work, and he locks himself in shackles to show it", Talk]
   - [Intimidation, roars at him to drop the keys and hold out his hands and feet, Angry]
   holds: [captive]
-  rooms: [Winding cell road, Mud cells]
+  rooms: [Wall of cell doors, Mud cells]
   after: He stands there shackled hand and foot with a sour face, his keys all around him, and none of them fits.
   classic: shackled hand and foot
 - name: Money bag in chains
@@ -103,7 +103,7 @@ curios:
   - [Tailoring, "undoes the rest of the seam, and the coins pour out", Work]
   - [Melee, "slashes the seam wide open, and the coins pour out", Attack]
   holds: [gold]
-  rooms: [Red-hot cells, Winding cell road]
+  rooms: [Red-hot cells, Wall of cell doors]
   after: The empty bag hangs limp in its chains, its seam wide open.
 - name: Box with an iron ball
   concept: A small locked box on a prisoner's stool, chained to an iron ball as big as a pumpkin, just like a convict.
@@ -112,7 +112,7 @@ curios:
   - [Smithing, cuts through the chain with hammer and chisel, Work]
   - [Roguery, picks the lock of the shackle around the box, Work]
   holds: [loot box]
-  rooms: [Broken-open cells, Bottle-shaped cell, Winding cell road]
+  rooms: [Broken-open cells, Bottle-shaped cell, Wall of cell doors]
   after: The stool is empty, and the iron ball lies in front of it with a loose chain.
 - name: Basket of devils' horns
   concept: A tall iron basket full of curved black horns that pit devils have shed, their tips glowing red.
@@ -157,13 +157,13 @@ curios:
   - [Smithing, "hammers all the points over, so that nobody can stab with them", Work]
   - [Athletics, bends all the points over with bare hands, Work]
   holds: [next fight easier]
-  rooms: ["Pit devils' canteen", Chain bridge]
+  rooms: [Red-hot cells, Chain bridge, Rim of the pit]
   after: The six forks still stand in the rack, with all their points bent over like wilted flowers.
 - name: Cage of angry imps
   concept: A big iron birdcage with five little red imps in it, throwing burning coals out through the bars.
   kind: person
   skills:
-  - [Leadership, "orders them, in the prison master's voice, to sit down and be quiet", Talk]
+  - [Intimidation, roars at them to put out their coals and sit down, Angry]
   - [Magic, puts out all the coals with a gust of snow, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Red-hot cells, Howling gallery]
@@ -184,5 +184,5 @@ curios:
   - [Roguery, "turns the pages to visiting day behind the imp's back", Work]
   - [Lore, counts all the leap years and proves that visiting day is today, Talk]
   holds: ["danger: the quest ends"]
-  rooms: [Rim of the pit, Winding cell road, Chain bridge]
+  rooms: [Rim of the pit, Wall of cell doors, Chain bridge]
   after: The barrier points straight up, and the imp waves the squad through with its cap.

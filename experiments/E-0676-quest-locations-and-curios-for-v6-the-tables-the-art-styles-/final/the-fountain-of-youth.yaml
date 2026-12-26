@@ -52,7 +52,7 @@ rooms:
   ground: Cracked dry earth
   cover: outdoors
   holds: [fight, curio]
-- name: Fountain court
+- name: Moon-white fountain court
   concept: A wide round court around the great white fountain, three marble bowls high, its water glowing like the moon.
   ground: Pale round marble
   cover: outdoors
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "blesses the water, and everyone drinks and washes their wounds", "Work, then all Rest"]
-  - [Tailoring, "soaks soft cloths in it and binds everyone's wounds", "Work, then all Rest"]
+  - [Nature, "steeps healing herbs in it, and everyone drinks and washes their wounds", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Statues of one life, Curved white colonnade]
   after: The fountain runs on with plain clear water, and its glow is gone.

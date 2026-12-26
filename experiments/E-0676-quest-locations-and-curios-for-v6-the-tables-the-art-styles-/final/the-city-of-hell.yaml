@@ -1,0 +1,188 @@
+# The city of hell (Devils, Otherworld). One writer, rooms and curios together. The devils' own capital: proud, rich, very hot, and everything in it is for sale.
+location: The city of hell
+enemy: Devils
+land: Otherworld
+rooms:
+- name: Hell's gate
+  concept: A gigantic iron gate in a red rock wall, wide open, with two stone devils as high as towers beside it.
+  ground: A broad red road
+  cover: outdoors
+  holds: [fight, curio]
+  classic: hell's gate
+- name: Street of iron towers
+  concept: A straight street between black iron towers with hundreds of glowing windows, under a burning orange sky.
+  ground: Smooth black paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fountains of fire
+  concept: A grand square with three round fountains in a row, flames shooting up from them instead of water.
+  ground: Polished red stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Imps' post office
+  concept: A tall hall with thousands of little letter holes, and brass slides winding down from all of them.
+  ground: Yellow and black tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Devils' shopping arcade
+  concept: A long glass-roofed arcade of elegant shops, with horn polish, tail ribbons and red shoes in their bright windows.
+  ground: A shining mosaic floor
+  cover: half covered
+  holds: [fight, curio]
+- name: Lava café
+  concept: A terrace of little round tables under red parasols, high above a slow river of lava.
+  ground: A wide stone terrace
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hell's bank vault
+  concept: A round steel vault with a door as thick as a wagon, its shelves full of glowing bottles, a soul in each.
+  ground: Cold steel plates
+  cover: indoors
+  holds: [fight, curio]
+  classic: bank vault
+- name: Servants' lane
+  concept: A crooked lane of tiny grey houses, squeezed in under a giant iron staircase with red light falling through its steps.
+  ground: Uneven grey cobbles
+  cover: half covered
+  holds: [fight, curio]
+- name: Burning park
+  concept: A neat park of trees clipped into balls and cubes, with quiet yellow flames for leaves.
+  ground: Raked black sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stairs of a hundred devils
+  concept: A red staircase as wide as a street, climbing up to the clouds between a hundred bronze devils.
+  ground: A flat stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hell's trading hall
+  concept: A huge round hall with rings of desks rising like a theatre, brass bells and a mountain of glowing bottles in its middle.
+  ground: Paper-strewn marble
+  cover: indoors
+  holds: [fight, boss]
+- name: Devil lord's palace
+  concept: A gigantic throne of black iron and gold between two waterfalls of fire, with the burning sky behind it.
+  ground: A mirror-smooth red floor
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Imp in a bottle
+  concept: A tiny red imp in a big glass bottle on a pillar, pulling at the string of a little alarm bell.
+  kind: person
+  skills:
+  - [Artistry, sings a lullaby into the neck of the bottle, Work]
+  - [Alchemy, lets one drop of sleeping potion fall into the bottle, Work]
+  holds: ["danger: next fight harder"]
+  rooms: ["Hell's bank vault", "Imps' post office", Street of iron towers]
+  after: The imp lies curled up at the bottom of the bottle, asleep, with its thumb on the loose string.
+  classic: imp in a bottle
+- name: Shaking black box
+  concept: A black box as big as an oven, shaking and rattling on its chains, with red fire blazing out from under its lid.
+  kind: thing
+  skills:
+  - [Smithing, nails three iron bands over the lid, Work]
+  - [Athletics, sits on the lid until three iron bands are buckled tight, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Hell's bank vault", Fountains of fire]
+  after: The box stands quite still under three iron bands, and no light comes out of it.
+  classic: box that must not be opened
+- name: Soul banker
+  concept: An elf man in a top hat and a fine tailcoat, counting stolen souls in bottles beside a post with a chain.
+  kind: person
+  skills:
+  - [Roguery, creeps up behind him and snaps the iron collar shut, Walk]
+  - [Leadership, "orders him to stand at the post at once, and he obeys before he can think", Talk]
+  holds: [captive]
+  rooms: ["Hell's bank vault", Street of iron towers]
+  after: He stands chained to the post by an iron collar, his hands bound and his top hat crushed, looking very bored.
+  classic: iron collar and chain
+- name: Servant with a suitcase
+  concept: A wolfkin man in a servant's red jacket, sitting on his suitcase, the last glowing word of his contract still on his hand.
+  kind: person
+  skills:
+  - [Lore, "works out that his hundred years were over yesterday, and the word goes out", Talk]
+  - [Spirit, washes the last word away with holy light, Attack]
+  holds: [recruit]
+  rooms: ["Servants' lane", "Hell's gate"]
+  after: He stands with the suitcase on his shoulder and holds up his bare hand with a big laugh.
+- name: Fountain of liquid gold
+  concept: A small fountain with a fat bronze devil spitting a thin stream of liquid gold into a full basin.
+  kind: thing
+  skills:
+  - [Smithing, lets the gold run into moulds and knocks out the bars, Work]
+  - [Crafting, "puts a pipe in the devil's mouth and leads the gold into moulds", Work]
+  holds: [gold]
+  rooms: ["Devils' shopping arcade", Stairs of a hundred devils]
+  after: The bronze devil's mouth is dry, and there is nothing left in the basin.
+- name: Shoe-shining chair
+  concept: A tall red leather chair for having one's hooves polished, with a small locked box as its footrest.
+  kind: thing
+  skills:
+  - [Crafting, unscrews the box from under the chair, Work]
+  - [Melee, knocks the box loose with one clean blow, Attack]
+  holds: [loot box]
+  rooms: ["Devils' shopping arcade", Stairs of a hundred devils]
+  after: The tall red chair stands there without a footrest, with four little holes where it was.
+- name: Cloth of fire
+  concept: A shining cloth woven from real flames, hanging over a black iron stand and flickering softly.
+  kind: thing
+  skills:
+  - [Tailoring, folds it up with two pairs of tongs and lays it in an iron box, Work]
+  - [Magic, cools it with a spell until it can be rolled up, Attack]
+  holds: [material]
+  rooms: ["Devils' shopping arcade", Street of iron towers]
+  after: The black iron stand is bare, with a few glowing threads on it.
+- name: Stand of horned hats
+  concept: A tall hat stand with fine black top hats, each with two neat holes for the horns.
+  kind: thing
+  skills:
+  - [Tailoring, sews up the holes with two silk flowers each and packs the hats, Work]
+  - [Survival, "stacks them all into one another, so that they fit in one bag", Work]
+  holds: [goods]
+  rooms: ["Devils' shopping arcade", "Imps' post office"]
+  after: The hat stand is bare, and one black hat box lies open at its foot.
+- name: Salamander in a golden bowl
+  concept: A fat orange salamander sitting in a big golden bowl of glowing coals on a low stand, as if in a warm bath.
+  kind: animal
+  skills:
+  - [Animal Handling, lifts it gently over into an old iron pan of warm coals, Work]
+  - [Cooking, heats an old iron pan so nicely that it moves over by itself, Work]
+  holds: [valuable item]
+  rooms: [Burning park, Lava café]
+  after: The salamander sits blissfully in an old iron pan of glowing coals, and the golden bowl is gone.
+- name: Tub of real meadow
+  concept: An iron tub as big as a bed with real green grass, daisies and a little blue butterfly, very expensive in hell.
+  kind: thing
+  skills:
+  - [Nature, "lets healing herbs spring up in it, and everyone lies down in the cool grass", "Work, then all Rest"]
+  - [Doctor, "takes off everyone's boots and orders an hour in the cool grass", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Lava café, "Servants' lane"]
+  after: The grass is pressed flat, and the little butterfly sits on the last daisy.
+- name: Closing time clock
+  concept: A tall red clock on a post with a bell on top, five minutes before the hour when all devils go home.
+  kind: thing
+  skills:
+  - [Ranged, shoots the big hand forward by five minutes, Attack]
+  - [Magic, makes the five minutes pass in a second, Attack]
+  holds: [next fight easier]
+  rooms: ["Imps' post office", Street of iron towers, Stairs of a hundred devils]
+  after: Both hands stand on the hour, and the bell on top swings so hard that it is only a blur.
+- name: Pit devil in rolled-up sleeves
+  concept: A huge ugly red devil with goat's legs, rolling up his sleeves and hopping from one hoof to the other, eager for a fight.
+  kind: person
+  skills:
+  - [Melee, knocks him down with the first punch, Attack]
+  - [Intimidation, "rolls up both sleeves even more slowly, until his knees give way", Angry]
+  holds: ["danger: one injury"]
+  rooms: ["Hell's gate", Stairs of a hundred devils, "Servants' lane"]
+  after: He sits on the ground, cross-eyed, and waves a small white handkerchief.
+- name: Gate of iron forks
+  concept: A gate made of giant three-pointed iron forks, planted side by side right across the way.
+  kind: thing
+  skills:
+  - [Smithing, saws through the two middle forks and lifts them out, Work]
+  - [Alchemy, pours acid on the two middle forks until they fall over, Work]
+  holds: ["danger: the quest ends"]
+  rooms: ["Hell's gate", Burning park, Fountains of fire]
+  after: The two middle forks lie on the ground, and there is a wide gap in the gate.

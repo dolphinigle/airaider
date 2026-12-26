@@ -55,7 +55,7 @@
   },
   {
    "name": "Red maple road",
-   "concept": "A forest road between tall red maples, with fallen leaves piled up like walls on both sides.",
+   "concept": "A straight forest road between tall red maples, whose branches meet overhead like a burning roof.",
    "ground": "Flat red leaves",
    "cover": "outdoors",
    "holds": [
@@ -196,7 +196,7 @@
    ],
    "rooms": [
     "Autumn mushroom wood",
-    "Half-snowy path"
+    "Red maple road"
    ],
    "after": "She stands laughing on the scattered leaves with fists on her hips, the dress short and the veil thrown off.",
    "classic": "runaway bride"
@@ -280,7 +280,7 @@
   },
   {
    "name": "Hourglass of seasons",
-   "concept": "A golden hourglass on a stone post, with petals, leaves and snowflakes trickling through it in place of sand.",
+   "concept": "A golden hourglass on a mossy tree stump, with petals, leaves and snowflakes trickling through it in place of sand.",
    "kind": "thing",
    "skills": [
     [
@@ -301,7 +301,7 @@
     "Hut with four windows",
     "Half-snowy path"
    ],
-   "after": "The stone post is bare, with a few petals and a little snow on it.",
+   "after": "The mossy stump is bare, with a few petals and a little snow on it.",
    "classic": "hourglass"
   },
   {
@@ -310,8 +310,8 @@
    "kind": "thing",
    "skills": [
     [
-     "Cooking",
-     "cuts up a big fruit salad for everyone",
+     "Nature",
+     "asks the tree to let its ripest fruit fall, and shares it out",
      "Work, then all Rest"
     ],
     [
@@ -355,18 +355,18 @@
    "after": "The arrow points straight at the carved sun, and the whole dial glows with heat."
   },
   {
-   "name": "Spitting sunflower",
-   "concept": "A sunflower twice as high as a person, turning its angry face to the squad and spitting seeds as hard as stones.",
+   "name": "Popping corn plant",
+   "concept": "A tall corn plant in burning summer heat, its cobs bursting one after another and shooting hot popcorn in all directions.",
    "kind": "thing",
    "skills": [
     [
      "Nature",
-     "makes it believe with a small dark cloud that night has come",
+     "calls a cool summer rain down on it",
      "Attack"
     ],
     [
-     "Ranged",
-     "shoots at its stem until it hangs its head",
+     "Magic",
+     "cools it with a breath of frost",
      "Attack"
     ]
    ],
@@ -374,10 +374,10 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Blossom slope",
-    "Red maple road"
+    "Sunflower clearing",
+    "Warm forest pool"
    ],
-   "after": "It hangs its big head, its petals are closed, and it spits no more."
+   "after": "The plant stands wet and cool, with a heap of popcorn around its foot."
   },
   {
    "name": "Druid with ice flute",
@@ -411,7 +411,7 @@
    "skills": [
     [
      "Animal Handling",
-     "strokes its neck feathers until it sits down",
+     "walks round and round it until it is dizzy and sits down",
      "Work"
     ],
     [
@@ -451,7 +451,7 @@
    ],
    "rooms": [
     "Thawing brook",
-    "Red maple road",
+    "Blossom slope",
     "Edge of four colours"
    ],
    "after": "There is a wide path through the middle of the snow, between the two cherry trees."

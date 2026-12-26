@@ -1,0 +1,464 @@
+{
+ "location": "The dragon stairs",
+ "enemy": "Dragon Throne",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Foot of the mountain stairs",
+   "concept": "A stone stair as wide as a street, climbing straight up a snowy mountain into the clouds, between two sitting stone dragons.",
+   "ground": "Swept snowy flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "First guardhouse",
+   "concept": "A small square guardhouse with a golden roof and a smoking chimney, built right beside a sharp turn of the stair.",
+   "ground": "Hard trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Porters' ledge",
+   "concept": "A deep ledge under an overhanging rock, with long stone benches and a row of tall wooden carrying frames.",
+   "ground": "Bare dry rock",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Guards' stove room",
+   "concept": "A low warm room with a huge red tiled stove, bunk beds along the walls and gilded helmets on pegs.",
+   "ground": "Worn wooden boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen waterfall turn",
+   "concept": "A bend of the stair below a frozen waterfall, which hangs over the rock like a giant blue curtain.",
+   "ground": "Rough grey ice",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lamp-lit stair tunnel",
+   "concept": "A dark tunnel through the mountain, its steps leading up at the back between lamps in the mouths of stone dragons.",
+   "ground": "Smooth cut stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Banner landing",
+   "concept": "A windy landing on a bare ridge, with rows of tall red banners frozen as stiff as boards.",
+   "ground": "Flat windswept stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Basket lift ledge",
+   "concept": "A cliff edge with a big wooden crane, a treadwheel and baskets on ropes going down into the mist.",
+   "ground": "Snowy wooden planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Broken stairs",
+   "concept": "A place where the stair has fallen into a deep gorge, with long ladders leading over from one broken end to the other.",
+   "ground": "A cracked stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Foot of the spiral stair",
+   "concept": "The bottom of a hollow round tower, with a wide stone stair winding up and up along its wall towards a tiny light.",
+   "ground": "A round stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "foot of a spiral stair"
+  },
+  {
+   "name": "Stair captain's hall",
+   "concept": "A high stone hall with a fireplace like a dragon's open mouth, and a model of the whole stair along its back wall.",
+   "ground": "Polished red granite",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Gate above the clouds",
+   "concept": "A giant bronze gate at the very top of the stair, between two stone dragons as high as towers, with only sky around it.",
+   "ground": "Broad icy marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Tired stair porter",
+   "concept": "A human man with enormous legs, sitting on an upturned basket and holding his knees with a groan.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "rubs a warming ointment into his poor knees",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him that the company marches on flat roads, most of the time",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Porters' ledge",
+    "Broken stairs"
+   ],
+   "after": "He stands on one leg with a big smile and shows off his calf, a small travel bag on his back."
+  },
+  {
+   "name": "Smuggler on a sledge",
+   "concept": "A wolfkin man in white furs, sitting on a long wooden sledge and pushing gold cups under its blankets.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and pulls the luggage straps tight around him",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "bellows at him to lie down flat on his sledge",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Foot of the mountain stairs",
+    "First guardhouse"
+   ],
+   "after": "He lies strapped to his own sledge like a piece of luggage, his wrists tied on top of the blankets, and growls."
+  },
+  {
+   "name": "Pay bucket in ice",
+   "concept": "A block of clear ice as high as a person's chest, with the guards' pay bucket full of gold coins frozen inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "finds the crack in the ice and splits it with a pickaxe",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cuts it in two with a thin hot beam",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Frozen waterfall turn",
+    "Basket lift ledge"
+   ],
+   "after": "The block of ice is split in two, with an empty bucket-shaped hole in the middle."
+  },
+  {
+   "name": "Loaded carrying frame",
+   "concept": "A porter's wooden carrying frame, stacked higher than a person with rolled blankets and pots, a small locked box strapped in the very middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "unpicks the straps around the box and sews the rest up again",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds the whole stack up with one arm and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Porters' ledge",
+    "Lamp-lit stair tunnel"
+   ],
+   "after": "The frame stands there with its blankets and pots, and there is an empty gap in the middle."
+  },
+  {
+   "name": "Silver snow flowers",
+   "concept": "A boulder covered with snow, big silver flowers growing out of the snow and tinkling softly like glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts the flowers low, so that they grow again",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "freezes them hard with a cold powder and snaps them off whole",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Broken stairs",
+    "Frozen waterfall turn"
+   ],
+   "after": "Only short silver stalks stick out of the snow on the boulder."
+  },
+  {
+   "name": "Rack of fur gloves",
+   "concept": "A wooden drying rack in front of a small iron stove, hung with dozens of thick fur gloves.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "darns the holes and sorts the gloves into pairs",
+     "Work"
+    ],
+    [
+     "Survival",
+     "picks the warmest ones and ties them into bundles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Guards' stove room",
+    "First guardhouse"
+   ],
+   "after": "The rack is bare, except for one single left glove."
+  },
+  {
+   "name": "Yak with a golden bell",
+   "concept": "A shaggy brown yak chewing hay beside a wooden trough, a big golden bell on a red collar around its neck.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches it under the collar until it lifts its chin",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "holds the clapper still and opens the buckle with small pliers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Porters' ledge",
+    "Foot of the mountain stairs"
+   ],
+   "after": "The yak chews on, with a bare ring of flattened fur where the collar was."
+  },
+  {
+   "name": "Campfire in a shield",
+   "concept": "A campfire burning in a guard's big golden shield on three stones, with fat sausages on sticks all around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "turns the sausages until they are brown and shares them out",
+     "Work, then all Rest"
+    ],
+    [
+     "Spirit",
+     "blesses the fire and the food, and everyone's wounds close",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Banner landing",
+    "Broken stairs"
+   ],
+   "after": "There are only ashes in the golden shield, and the sticks are bare.",
+   "classic": "campfire"
+  },
+  {
+   "name": "Crate of boot spikes",
+   "concept": "An open crate full of iron spikes on leather straps, made for walking on ice.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "sharpens the spikes and gives everyone a pair, for the guards have none",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "fits a pair to everyone's boots, so that nobody slips in the fight",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "First guardhouse",
+    "Lamp-lit stair tunnel"
+   ],
+   "after": "The crate is empty, except for a few leather straps."
+  },
+  {
+   "name": "Leaning beer barrels",
+   "concept": "A pyramid of big beer barrels, held back by one cracked wedge and about to roll.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the barrels down and stands them up one by one",
+     "Work"
+    ],
+    [
+     "Survival",
+     "holds the stack with a rope and lets the barrels down slowly",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Foot of the spiral stair",
+    "Basket lift ledge"
+   ],
+   "after": "The barrels stand upright side by side, and not one of them can roll any more."
+  },
+  {
+   "name": "Dragon with a gong",
+   "concept": "A stone dragon holding a big bronze gong in its teeth, with a heavy striker pulled back on a thin tripcord.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the striker off its cord from far away",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "catches the striker with one hand and snips the cord",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Lamp-lit stair tunnel",
+    "Banner landing"
+   ],
+   "after": "The gong hangs still in the dragon's teeth, and the striker lies on the ground with its cord cut.",
+   "classic": "alarm gong"
+  },
+  {
+   "name": "Stair champion",
+   "concept": "A dragonkin woman with bare, muscular arms and a wooden practice sword, who lets nobody by without a duel.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "beats her in a short, fair duel",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "races her to the next turn and back, and wins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Banner landing",
+    "Foot of the spiral stair"
+   ],
+   "after": "She sits on the ground out of breath, grinning, and holds up her thumb, the wooden sword across her knees."
+  },
+  {
+   "name": "Guard at a red door",
+   "concept": "A dragonkin man in gilded armour in front of a closed red door in its stone frame, holding out his hand for a pass.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "signs a contract with him about the use of one door, one time",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "draws him a splendid pass with a big red seal",
+     "Work"
+    ],
+    [
+     "Lore",
+     "tells him the paragraph that lets messengers through without a pass",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Foot of the spiral stair",
+    "Guards' stove room",
+    "Foot of the mountain stairs"
+   ],
+   "after": "The red door stands wide open, and he stands beside it and salutes with a perfectly blank face.",
+   "classic": "door guard"
+  }
+ ]
+}

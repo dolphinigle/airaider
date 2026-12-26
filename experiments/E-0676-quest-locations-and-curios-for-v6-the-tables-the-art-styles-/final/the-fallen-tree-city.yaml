@@ -64,15 +64,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Leaf money heap
-  concept: A waist-high heap of swept-up dry leaves with a broom stuck in it, and leaves of real gold shining between them.
+- name: Clock with gold cones
+  concept: A tall wooden clock, long stopped, its two weights shaped like fir cones and made of solid gold.
   kind: thing
   skills:
-  - [Nature, calls a wind that carries off the dry leaves and leaves the gold, Attack]
-  - [Crafting, shakes the leaves through a sieve until only the gold is left, Work]
+  - [Smithing, snips the golden cones off their chains with pincers, Work]
+  - [Crafting, opens the clockwork and unhooks the golden cones, Work]
   holds: [gold]
   rooms: [Knothole square, Hollow tree street]
-  after: Only the broom lies there, with a few dry leaves around it.
+  after: The two chains hang down from the wooden clock with nothing on them.
 - name: Model of the tree
   concept: A wooden model of the great tree as it once stood, taller than a person, with a small box locked behind its gate.
   kind: thing
@@ -174,13 +174,13 @@ curios:
   holds: ["danger: one injury"]
   rooms: [Woodworm tunnel, Broken giant stump]
   after: It crouches flat on the ground with its jaws shut and its feelers hanging down.
-- name: Riddling door
-  concept: A round carved door in its own frame, with the grinning face of an old elf in the wood, asking everybody a riddle.
+- name: Door with wooden owl
+  concept: A shut green door in its own frame, with a big carved owl on top that asks everybody a riddle.
   kind: person
   skills:
   - [Lore, knows the answer, Talk]
   - [Negotiation, asks so nicely for one more hint that the answer slips out, Talk]
   holds: ["danger: the quest ends"]
   rooms: [Root gate, Hollow tree street, Year-ring library]
-  after: The door stands wide open, and the wooden face on it looks annoyed.
+  after: The green door stands wide open, and the wooden owl looks away, offended.
   classic: door with a riddle

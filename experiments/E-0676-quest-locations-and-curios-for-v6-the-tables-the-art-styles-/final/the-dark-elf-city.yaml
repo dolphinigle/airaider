@@ -12,8 +12,8 @@ rooms:
   ground: Black paving stones
   cover: indoors
   holds: [fight, curio]
-- name: Street of thin towers
-  concept: A narrow street between black towers that rise like needles into the dark, with small purple windows.
+- name: Street of silver doors
+  concept: A narrow street of smooth black houses without windows, each of them with one round silver door.
   ground: Narrow black cobbles
   cover: indoors
   holds: [fight, curio]
@@ -90,10 +90,10 @@ curios:
   - [Tailoring, "sews a light veil to her hat, against the sunburn", Work]
   - [Leadership, promises to show her the sunrise, Talk]
   holds: [recruit]
-  rooms: [Road of purple lamps, Street of thin towers]
+  rooms: [Road of purple lamps, Street of silver doors]
   after: She sits on the suitcase beaming, her hat pushed back and the little picture pressed to her heart.
-- name: Assassin with wet nails
-  concept: A dark elf man in black silk on a stool, painting his long nails purple, all his daggers in a rack beside him.
+- name: Dark elf painting nails
+  concept: A dark elf man in a violet leather coat on a stool, painting his long nails purple, all his daggers in a rack beside him.
   kind: person
   skills:
   - [Roguery, "creeps up, pulls a hood over his head and ties his hands", Walk]
@@ -102,15 +102,15 @@ curios:
   rooms: ["Assassins' training hall", Black velvet salon]
   after: He sits with roped wrists and a black hood over his head, all ten purple nails spread out to dry.
   classic: hood over the head
-- name: Jar of spider venom
-  concept: A tall glass jar half full of glowing green venom, with two silver spider fangs on a stand dripping into it.
+- name: Glass spider of venom
+  concept: "A spider made of clear glass on a black stand, as high as a person's chest, its round belly full of glowing violet venom."
   kind: thing
   skills:
-  - [Alchemy, fills the venom into small bottles and seals them, Work]
+  - [Alchemy, draws the venom off into small bottles and seals them, Work]
   - [Doctor, "draws it up with a glass needle, for a drop of it can heal too", Work]
   holds: [material]
   rooms: [Caged poison garden, Poison shop]
-  after: The glass jar is empty, and the two fangs are dry.
+  after: The glass spider is clear and empty.
   classic: jar of venom
 - name: Shelf of silent boots
   concept: A shelf full of soft black boots that never make a sound.
@@ -128,7 +128,7 @@ curios:
   - [Athletics, pulls the dagger out with both hands, Work]
   - [Smithing, loosens the blade with pincers and saves every jewel, Work]
   holds: [valuable item]
-  rooms: [Black velvet salon, Street of thin towers]
+  rooms: [Black velvet salon, Street of silver doors]
   after: The painted lord has a hole in his nose, and the dagger is gone.
 - name: Cabinet of antidotes
   concept: A black cabinet with open doors and rows of little white bottles, one against every poison in the city.
@@ -156,17 +156,17 @@ curios:
   - [Nature, calls a wind that blows the mist back in and shuts the bottle, Attack]
   - [Crafting, hammers the stopper in and seals it with wax, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Street of thin towers, Dark elf night market]
+  rooms: [Street of silver doors, Dark elf night market]
   after: The stopper sits tight, and the air around the bottle is clear.
-- name: Lady with silver bell
-  concept: A dark elf lady lying on a velvet couch, lifting a little silver bell to call her guards.
+- name: Lady with silver threads
+  concept: A dark elf lady on a velvet couch, one finger on a silver thread that runs to a rack of alarm bells.
   kind: person
   skills:
   - [Negotiation, whispers the newest gossip about her worst enemy to her, Talk]
   - [Lore, knows an old scandal in her family and promises to keep it quiet, Talk]
   holds: ["danger: next fight harder"]
   rooms: [Needle bridge, Hanging towers]
-  after: She leans forward with a wicked smile and a finger on her lips, the bell lying forgotten on the couch.
+  after: She leans forward with a wicked smile and a finger on her lips, and the silver thread hangs loose.
 - name: Spider on a cushion
   concept: A hairy black spider as big as a dog on a velvet cushion, with a silver collar and its front legs raised to bite.
   kind: animal

@@ -73,7 +73,7 @@ curios:
   holds: [gold]
   rooms: [Green leaf gallery, Long branch hall]
   after: The lid stands open, the chest is empty, and the potted fern stands beside it.
-- name: Box in a sap bowl
+- name: Box in sap bowl
   concept: A wide wooden bowl on a root foot, full of thick golden sap, with the lid of a small box just sticking out.
   kind: thing
   skills:
@@ -114,7 +114,7 @@ curios:
   concept: A wooden barrow piled high with rolls of thick green moss carpet, little flowers growing in it.
   kind: thing
   skills:
-  - [Tailoring, trims the edges and ties up the finest rolls, Work]
+  - [Artistry, picks out the rolls with the prettiest flower patterns, Work]
   - [Nature, "waters the rolls, so that they stay green on the way", Work]
   holds: [goods]
   rooms: [Long branch hall, Kitchen in the roots]
@@ -138,15 +138,15 @@ curios:
   holds: [heals the squad]
   rooms: [Leaf dress room, Long branch hall]
   after: The cabbage bowl is scraped clean, and the small bowls are empty.
-- name: "Elder's speaking root"
-  concept: A hollow root rising from the ground and opening like a trumpet, through which the Elder gives her guards their orders.
+- name: Drinking palace root
+  concept: A thick living root of the palace with its end in a big silver tub, drinking the water in long gulps.
   kind: thing
   skills:
-  - [Artistry, "copies the Elder's voice, sends the guards to bed and plugs the root", Work]
-  - [Lore, "recites the old verse that sends the guards to bed, and plugs the root", Work]
+  - [Alchemy, "stirs a sleeping potion into the water, so that the palace will not help the wardens", Work]
+  - [Cooking, "pours strong wine into the water, so that the palace will not help the wardens", Work]
   holds: [next fight easier]
   rooms: [Root cells, Green leaf gallery]
-  after: "The root's wide mouth is closed with a thick plug of moss."
+  after: The tub is empty, and the root lies curled up beside it, fast asleep.
 - name: Tree of knife leaves
   concept: A small tree with leaves of thin sharp steel, rattling and ready to throw them at whoever comes near.
   kind: thing
@@ -169,17 +169,17 @@ curios:
   concept: "The Elder's white wolf on a big moss cushion, with a silver collar, its teeth bared and its fur on end."
   kind: animal
   skills:
-  - [Animal Handling, lets it sniff a hand and scratches it behind the ears, Work]
+  - [Animal Handling, "turns away and yawns, until it feels safe and lies down too", Work]
   - [Intimidation, growls back even deeper until it gives in, Angry]
   holds: ["danger: one injury"]
   rooms: [Crown terrace, Living palace gate, Leaf dress room]
   after: It lies on the moss cushion with its head on its paws.
-- name: Woven branch wall
-  concept: Two trees with all their branches woven tightly together into a wall that blocks the way.
-  kind: thing
+- name: Steward and muddy boots
+  concept: "A stern elf man in green silk, barring the way with one arm and pointing down at the squad's muddy boots with the other."
+  kind: person
   skills:
-  - [Nature, asks the trees to let go of each other, Work]
-  - [Melee, chops a way through the branches with an axe, Attack]
+  - [Tailoring, "sews soft socks over everyone's boots", Work]
+  - [Negotiation, promises him that everybody will walk on tiptoe, Talk]
   holds: ["danger: the quest ends"]
-  rooms: [Avenue of silver trees, Root cells, Kitchen in the roots]
-  after: The two trees stand apart, with a wide opening between their branches.
+  rooms: [Moss courtyard, Long branch hall, Leaf dress room]
+  after: He has stepped aside with a small bow, and one hand shows the way.

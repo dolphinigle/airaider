@@ -162,20 +162,20 @@ curios:
   concept: An elf woman in a silver robe bending over a bowl of water, in which she can see the squad coming.
   kind: person
   skills:
-  - [Lore, "solves her riddle, and she promises to tell nobody", Talk]
-  - [Spirit, "fills the water with holy light, so that she sees nothing else in it", Attack]
+  - [Lore, "solves her riddle, and she lets the picture in the water go out", Talk]
+  - [Spirit, breaks her spell on the water with a holy light, Attack]
   holds: ["danger: next fight harder"]
-  rooms: ["Harp maker's workshop", "Guests' bedroom"]
-  after: She stands upright with folded hands and a thin smile, and the bowl shows nothing but white light.
-- name: White lynx
-  concept: A white lynx with silver eyes on a block of stone, its ears flat and its claws out.
-  kind: animal
+  rooms: ["Harp maker's workshop", "Guests' bedroom", Street of white houses]
+  after: She stands upright with folded hands and a thin smile, and the water in the bowl is dark.
+- name: Angry elf poet
+  concept: An elf man in blue velvet beside a tall reading desk, throwing heavy inkpots at everybody who does not clap for his poem.
+  kind: person
   skills:
-  - [Animal Handling, blinks at it slowly until it blinks back, Talk]
-  - [Cooking, fries it a fresh trout, Work]
+  - [Lore, recites his most famous poem by heart, Talk]
+  - [Artistry, sets his poem to a tune and sings it to him, Talk]
   holds: ["danger: one injury"]
-  rooms: [Golden pear orchard, Street of white houses]
-  after: It lies on the stone with its eyes half closed and licks its paw.
+  rooms: [Open reading porch, Water wall dining hall]
+  after: He stands by his desk with one hand on his heart, bowing deeply, and all the inkpots stand in a neat row.
 - name: Swan gate
   concept: A high gate made of two white stone swans, their long necks wound tightly around each other.
   kind: thing

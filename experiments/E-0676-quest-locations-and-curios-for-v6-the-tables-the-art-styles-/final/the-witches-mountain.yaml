@@ -24,9 +24,9 @@ rooms:
   ground: Patchwork rugs
   cover: indoors
   holds: [fight, curio]
-- name: Potion cave
-  concept: A low cave with glowing bottles in every hollow of its walls, and a long stone table full of dripping glass pipes.
-  ground: Smooth damp stone
+- name: Broom makers' cave
+  concept: A long low cave with heaps of twigs and carved sticks, workbenches, and hundreds of finished brooms leaning along its walls.
+  ground: Swept stone, some twigs
   cover: indoors
   holds: [fight, curio]
 - name: Cauldron cave
@@ -72,7 +72,7 @@ curios:
   - [Cooking, stirs it the other way round with a pinch of salt until it calms down, Work]
   - [Alchemy, "pours in a few soothing drops, and it swallows and calms down", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Cauldron cave, "Witch's hut"]
+  rooms: ["Witch's hut", "Witches' feast tables"]
   after: Its eyes and its mouth are shut, and the green brew in it is as smooth as glass.
   classic: magic cauldron
 - name: Witch with a toad
@@ -92,7 +92,7 @@ curios:
   - [Athletics, jumps onto it and holds on until it is tame, Work]
   - [Survival, throws a second rope around it and pulls it down, Work]
   holds: [valuable item]
-  rooms: [Broom landing ledge, Red crack]
+  rooms: [Red crack, Pumpkin lantern stairs]
   after: Only the big stone is left, with the loose rope lying over it.
   classic: flying broom
 - name: Orc with a broken broom
@@ -120,17 +120,17 @@ curios:
   - [Smithing, pulls it out with long tongs and cools it in water, Work]
   - [Cooking, "reaches in with a baker's shovel and lifts it out", Work]
   holds: [loot box]
-  rooms: ["Witches' dressing hut", Potion cave]
+  rooms: ["Witches' dressing hut", Cauldron cave]
   after: The oven door hangs open, and there is nothing in the fire any more.
-- name: Black feather tree
-  concept: A small bent tree on a rock that grows shining black feathers instead of leaves.
-  kind: thing
+- name: Black ram with sparks
+  concept: A big black ram with curled horns, so full of magic that blue sparks crackle in its long thick wool.
+  kind: animal
   skills:
-  - [Nature, "picks the ripe feathers, which come off by themselves", Work]
-  - [Tailoring, snips the feathers off and ties them into bundles, Work]
+  - [Animal Handling, talks to it softly and combs out all the crackling wool, Talk]
+  - [Tailoring, shears off the crackling wool with silver scissors, Work]
   holds: [material]
-  rooms: ["Witch's hut", Red crack]
-  after: The small bent tree is bare, with one last feather at its top.
+  rooms: ["Witch's hut", Red crack, Goat skull path]
+  after: The ram stands there shorn and pink, and looks greatly relieved.
 - name: Shelf of love potions
   concept: A little wooden shelf with rows of pink heart-shaped bottles, a red bow around every neck.
   kind: thing
@@ -138,7 +138,7 @@ curios:
   - [Alchemy, tests them with a drop and packs up the ones that work, Work]
   - [Doctor, knows them as very good cough syrup and packs them up, Work]
   holds: [goods]
-  rooms: [Potion cave, "Witches' dressing hut"]
+  rooms: ["Broom makers' cave", "Witches' dressing hut"]
   after: The shelf is empty except for one bottle with a broken neck.
 - name: Tub of green face cream
   concept: An open wooden tub of thick green cream for tired witches' faces, with a wooden spoon and a plate of cucumber slices.
@@ -147,7 +147,7 @@ curios:
   - [Doctor, "spreads it on everyone's wounds, for it is full of healing herbs", "Work, then all Rest"]
   - [Nature, "stirs in fresh mountain herbs, and everyone puts on a thick layer", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Potion cave, "Witches' dressing hut", "Witch's hut"]
+  rooms: ["Broom makers' cave", "Witches' dressing hut", "Witch's hut"]
   after: The tub is scraped clean, and only cucumber peel is left on the plate.
 - name: Rope of wind knots
   concept: A thick rope on a post with three big knots in it, a little whirlwind blowing out of every knot.
@@ -168,13 +168,13 @@ curios:
   rooms: ["Witches' dance floor", "Witches' feast tables"]
   after: He leans back with closed eyes, the fiddle and the bow resting on his knees.
 - name: Winged monkey
-  concept: A grey monkey with bat wings and a small red waistcoat, holding a heavy stone high over its head.
+  concept: A grey monkey with bat wings and a tiny pointed hat, holding a heavy stone high over its head.
   kind: animal
   skills:
   - [Animal Handling, talks to it softly until it puts the stone down, Talk]
   - [Ranged, shoots the stone right out of its paws, Attack]
   holds: ["danger: one injury"]
-  rooms: [Goat skull path, Red crack, Pumpkin lantern stairs]
+  rooms: [Goat skull path, "Witches' dance floor", Pumpkin lantern stairs]
   after: It sits there with folded wings and empty paws, and the stone lies on the ground.
 - name: Witch at the gate
   concept: An old witch on a stool in front of a gate of black thorns, letting in only guests in pointed hats.

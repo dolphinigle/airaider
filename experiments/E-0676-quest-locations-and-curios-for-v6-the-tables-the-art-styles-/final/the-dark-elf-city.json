@@ -24,8 +24,8 @@
    ]
   },
   {
-   "name": "Street of thin towers",
-   "concept": "A narrow street between black towers that rise like needles into the dark, with small purple windows.",
+   "name": "Street of silver doors",
+   "concept": "A narrow street of smooth black houses without windows, each of them with one round silver door.",
    "ground": "Narrow black cobbles",
    "cover": "indoors",
    "holds": [
@@ -198,13 +198,13 @@
    ],
    "rooms": [
     "Road of purple lamps",
-    "Street of thin towers"
+    "Street of silver doors"
    ],
    "after": "She sits on the suitcase beaming, her hat pushed back and the little picture pressed to her heart."
   },
   {
-   "name": "Assassin with wet nails",
-   "concept": "A dark elf man in black silk on a stool, painting his long nails purple, all his daggers in a rack beside him.",
+   "name": "Dark elf painting nails",
+   "concept": "A dark elf man in a violet leather coat on a stool, painting his long nails purple, all his daggers in a rack beside him.",
    "kind": "person",
    "skills": [
     [
@@ -229,13 +229,13 @@
    "classic": "hood over the head"
   },
   {
-   "name": "Jar of spider venom",
-   "concept": "A tall glass jar half full of glowing green venom, with two silver spider fangs on a stand dripping into it.",
+   "name": "Glass spider of venom",
+   "concept": "A spider made of clear glass on a black stand, as high as a person's chest, its round belly full of glowing violet venom.",
    "kind": "thing",
    "skills": [
     [
      "Alchemy",
-     "fills the venom into small bottles and seals them",
+     "draws the venom off into small bottles and seals them",
      "Work"
     ],
     [
@@ -251,7 +251,7 @@
     "Caged poison garden",
     "Poison shop"
    ],
-   "after": "The glass jar is empty, and the two fangs are dry.",
+   "after": "The glass spider is clear and empty.",
    "classic": "jar of venom"
   },
   {
@@ -300,7 +300,7 @@
    ],
    "rooms": [
     "Black velvet salon",
-    "Street of thin towers"
+    "Street of silver doors"
    ],
    "after": "The painted lord has a hole in his nose, and the dagger is gone."
   },
@@ -375,14 +375,14 @@
     "danger: everyone is hurt"
    ],
    "rooms": [
-    "Street of thin towers",
+    "Street of silver doors",
     "Dark elf night market"
    ],
    "after": "The stopper sits tight, and the air around the bottle is clear."
   },
   {
-   "name": "Lady with silver bell",
-   "concept": "A dark elf lady lying on a velvet couch, lifting a little silver bell to call her guards.",
+   "name": "Lady with silver threads",
+   "concept": "A dark elf lady on a velvet couch, one finger on a silver thread that runs to a rack of alarm bells.",
    "kind": "person",
    "skills": [
     [
@@ -403,7 +403,7 @@
     "Needle bridge",
     "Hanging towers"
    ],
-   "after": "She leans forward with a wicked smile and a finger on her lips, the bell lying forgotten on the couch."
+   "after": "She leans forward with a wicked smile and a finger on her lips, and the silver thread hangs loose."
   },
   {
    "name": "Spider on a cushion",

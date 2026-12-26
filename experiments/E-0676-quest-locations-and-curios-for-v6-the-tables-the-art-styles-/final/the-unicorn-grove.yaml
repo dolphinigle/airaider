@@ -63,15 +63,15 @@ rooms:
   cover: outdoors
   holds: [fight, boss]
 curios:
-- name: Golden horseshoes
-  concept: A wooden post with a dozen horseshoes of pure gold nailed to it for luck.
+- name: Hot golden horseshoes
+  concept: An anvil on an oak block, with a row of horseshoes of pure gold on it, still glowing hot.
   kind: thing
   skills:
-  - [Smithing, pulls the nails out with pincers, Work]
-  - [Melee, knocks the horseshoes off with a hammer, Attack]
+  - [Smithing, picks them up with tongs and cools them in water, Work]
+  - [Magic, cools them with a breath of frost, Attack]
   holds: [gold]
-  rooms: [Hollow oak stable, "Poachers' ditch"]
-  after: The wooden post is bare and full of nail holes.
+  rooms: [Hollow oak stable, Little moss shrine]
+  after: The anvil is bare.
 - name: Licked salt block
   concept: "A white salt block as high as a person's chest, licked so thin by the unicorns that a small box shows inside."
   kind: thing
@@ -145,14 +145,14 @@ curios:
   - [Alchemy, "fills it into little bags that burst in the wardens' eyes", Work]
   - [Ranged, "ties a little bag of it to every arrow, to blind the wardens", Work]
   holds: [next fight easier]
-  rooms: [Unicorn grooming room, Hollow oak stable]
+  rooms: [Unicorn grooming room, "Poachers' ditch"]
   after: The tub is empty, with a little silver sparkle left on its edge.
 - name: Crackling rainbow
   concept: A small rainbow between two mossy stones, crackling and spraying hot coloured sparks to all sides.
   kind: thing
   skills:
   - [Magic, puts it out with a cloud of cold mist, Attack]
-  - [Spirit, calms the holy light with a prayer until it fades, Work]
+  - [Spirit, gathers its holy light in both hands until it fades, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Horn-shaped stones, Little moss shrine]
   after: The two mossy stones stand alone, with no rainbow and no sparks between them.
@@ -165,15 +165,15 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Hollow oak stable, Hoof-print meadow]
   after: She smiles and nods, and the silver whistle hangs from its cord around her neck.
-- name: Jealous unicorn
-  concept: A proud white unicorn scraping the ground with one hoof, its head lowered and its long horn pointing at the squad.
+- name: Goat with false horn
+  concept: A white billy goat with a carved wooden horn tied to its forehead, its head lowered to charge.
   kind: animal
   skills:
-  - [Animal Handling, speaks to it softly and holds out an open hand, Talk]
-  - [Survival, stands quite still and looks at the ground until it calms down, Talk]
+  - [Animal Handling, praises it in a soft voice as the finest unicorn of all, Talk]
+  - [Artistry, "kneels like a knight before a unicorn, and it is deeply flattered", Work]
   holds: ["danger: one injury"]
   rooms: ["Unicorns' drinking pool", Great oak tunnel, Oak of rusty swords]
-  after: It stands there calmly with its head high.
+  after: It stands proudly with its head high and its wooden horn pointing at the sky.
 - name: Gate with spiral lock
   concept: "A white stone double gate between two posts, its keyhole a deep spiral made for a unicorn's horn."
   kind: thing

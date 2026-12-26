@@ -1,0 +1,187 @@
+location: The gold vaults
+enemy: Dragon Throne
+land: Caves
+rooms:
+- name: Bronze gate in the rock
+  concept: A high cave whose back wall is one arched bronze gate, covered with round bolts as big as shields.
+  ground: Smooth swept rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Waiting hall
+  concept: A long polished hall with stone benches and red ropes on golden posts, leading to a row of small barred counters.
+  ground: Mirror-smooth dark marble
+  cover: indoors
+  holds: [fight, curio]
+- name: Weighing room
+  concept: A round room with golden scales on stepped shelves all around it, from tiny ones up to one as big as a cart.
+  ground: Pale polished stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Pawn store
+  concept: A narrow, very high room with shelves full of pawned things, such as harps, boots, crowns and a stuffed bear, each with a paper label.
+  ground: Clean stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Strongbox corridor
+  concept: A low, endless corridor whose walls are made of thousands of little square bronze doors.
+  ground: A narrow red carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Coin slide hall
+  concept: A tall hall where gold coins slide down a maze of stone channels and drop into round basins, sorted by size.
+  ground: Flat worn granite
+  cover: indoors
+  holds: [fight, curio]
+- name: Contract archive
+  concept: A deep vault with walls full of round holes, a rolled contract with a red seal in every one, and ladders on rails.
+  ground: Grey flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Vault guards' armoury
+  concept: A square room with gilded armour standing in lit niches, and golden halberds in long straight rows.
+  ground: Red and gold tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Unfinished vault
+  concept: A half-dug hall with scaffolding and rough pillars still growing out of the raw rock, lit by a few work lamps.
+  ground: Levelled stone chips
+  cover: indoors
+  holds: [fight, curio]
+- name: Vault with a moat
+  concept: A dark cave with a ring of still black water around a round bronze tower, its little drawbridge pulled up.
+  ground: A broad stone bank
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of open chests
+  concept: A long hall with rows of open treasure chests on wide steps, so full of gold that the ceiling shines.
+  ground: Polished golden marble
+  cover: indoors
+  holds: [fight, boss]
+  classic: room full of treasure chests
+- name: Great bank vault
+  concept: A giant round vault door, thicker than a wagon is long, standing open before a glowing room of stacked gold bars.
+  ground: Broad steel plates
+  cover: indoors
+  holds: [fight, boss]
+  classic: bank vault
+curios:
+- name: Pawned knight
+  concept: A human lady knight in full armour, sitting bored on a low stone shelf with a paper label tied to her wrist.
+  kind: person
+  skills:
+  - [Negotiation, pays back the few coins that her lord borrowed for her, Talk]
+  - [Roguery, "swaps her label with that of a cheap candlestick, and buys her", Work]
+  holds: [recruit]
+  rooms: [Pawn store, Waiting hall]
+  after: She stands in front of the shelf with her helmet under her arm and tears the paper label in two, laughing.
+- name: Cat burglar
+  concept: A catfolk woman in tight black clothes, kneeling in a big open chest and stuffing the gold into her bag.
+  kind: person
+  skills:
+  - [Roguery, creeps up even more quietly and shuts the lid on her, Walk]
+  - [Crafting, "pulls away the stick that holds the lid, and it falls on her back", Work]
+  holds: [captive]
+  rooms: [Strongbox corridor, Coin slide hall]
+  after: The chest is chained nearly shut, and her sour face, flat ears and roped hands look out from under the lid.
+  classic: cat burglar; locked in own chest or cupboard
+- name: Cart of gold bars
+  concept: A low iron cart on four wheels, neatly stacked with shining gold bars, some of them scratched and grey underneath.
+  kind: thing
+  skills:
+  - [Alchemy, tests every bar with a drop of acid and leaves the false ones, Work]
+  - [Lore, knows the stamps and picks out the bars of real gold, Work]
+  holds: [gold]
+  rooms: [Coin slide hall, Weighing room, Bronze gate in the rock]
+  after: Only three scratched bars of grey lead are left on the cart.
+- name: Chest in a chest
+  concept: A big open chest with a smaller open chest inside it, and in that one a little locked box, held by thick crossed chains.
+  kind: thing
+  skills:
+  - [Smithing, files through the chains, Work]
+  - [Melee, chops through the chains with one mighty blow, Attack]
+  holds: [loot box]
+  rooms: [Strongbox corridor, Vault with a moat]
+  after: The two open chests stand one inside the other, with cut chains hanging over their edges and no box.
+- name: Giant spool of gold thread
+  concept: A wooden spool as big as a barrel, standing upright and wound thickly with shining thread of pure gold.
+  kind: thing
+  skills:
+  - [Tailoring, winds the thread onto small spools without a single knot, Work]
+  - [Athletics, runs around and around the spool until all the thread is off, Work]
+  holds: [material]
+  rooms: [Pawn store, "Vault guards' armoury"]
+  after: The big wooden spool is bare, with one short golden thread hanging from it.
+- name: Shelf of pawned violins
+  concept: A wide shelf on wooden feet, full of pawned violins, lutes and flutes with paper labels, some without strings.
+  kind: thing
+  skills:
+  - [Artistry, plays a few notes on each and takes the ones that sound well, Work]
+  - [Crafting, "mends the pegs and strings, so that they can be sold", Work]
+  holds: [goods]
+  rooms: [Pawn store, Contract archive]
+  after: Only one broken lute without strings is left on the shelf.
+- name: Diamond in a glass block
+  concept: A block of thick clear glass on a stone stand, with a diamond as big as a fist in its middle.
+  kind: thing
+  skills:
+  - [Artistry, sings a note so high that the glass bursts, Work]
+  - [Melee, smashes the glass with one well-placed blow, Attack]
+  holds: [valuable item]
+  rooms: [Vault with a moat, Weighing room]
+  after: A heap of glass splinters lies on the stone stand, and the diamond is gone.
+- name: Bath of warm coins
+  concept: A golden bathtub full of gold coins, with a small coal stove under it and warm air trembling above.
+  kind: thing
+  skills:
+  - [Doctor, "knows that dry heat is good for bruises, and puts everyone in for a while", "Work, then all Rest"]
+  - [Magic, "sends a healing warmth through the coins, and everyone takes a turn", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Vault guards' armoury", Waiting hall]
+  after: The stove is out, and the coins in the tub are cold, with a deep hollow where somebody has lain.
+- name: Unpaid vault guard
+  concept: A dragonkin man in gilded armour, sitting on a pile of old contracts and counting on his fingers when he was last paid.
+  kind: person
+  skills:
+  - [Leadership, talks him and his friends into laying down their weapons until they are paid, Talk]
+  - [Negotiation, shows him that without pay his contract does not make him fight, Talk]
+  holds: [next fight easier]
+  rooms: [Contract archive, Unfinished vault]
+  after: He sits there with folded arms and a stubborn face, his helmet and halberd laid down in front of him.
+- name: Chest with green gas
+  concept: A closed treasure chest, hissing, with thick green gas creeping out of its big keyhole.
+  kind: thing
+  skills:
+  - [Alchemy, clears the gas with a white powder and seals the keyhole with clay, Work]
+  - [Survival, holds a wet cloth to the nose and stuffs the keyhole with clay, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Coin slide hall, Unfinished vault]
+  after: The keyhole is plugged with grey clay, and the air around the chest is clear.
+- name: Vault clerk with a bell
+  concept: A strict elf woman in round glasses at a high writing desk, one finger already on the button of an alarm bell.
+  kind: person
+  skills:
+  - [Lore, "fills in the visitors' form without a single mistake", Talk]
+  - [Cooking, "puts a warm honey cake on her desk, for her break starts right now", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Waiting hall, Contract archive]
+  after: She stamps a paper with a deeply satisfied smile, the bell pushed aside.
+- name: Clockwork guard dragon
+  concept: A golden clockwork dragon as big as a horse, with snapping steel jaws and a turning key in its back.
+  kind: thing
+  skills:
+  - [Smithing, jams its gears with a chisel and pulls the key out, Work]
+  - [Ranged, shoots the turning key right out of its back, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Vault with a moat, Bronze gate in the rock]
+  after: The dragon stands still with its jaws shut and its head hanging, and the key lies on the ground.
+- name: Giant padlock
+  concept: A round bronze vault door in a heavy stone frame, held shut by a padlock as big as a cow.
+  kind: thing
+  skills:
+  - [Roguery, "picks it with a crowbar and a broomstick, for it is just a very big lock", Work]
+  - [Mining, drills into the lock with a long rock drill until the bolt breaks, Work]
+  - [Magic, turns the bolts inside it with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Bronze gate in the rock, Unfinished vault, Strongbox corridor]
+  after: The giant padlock hangs open, and the round door stands wide open.
+  classic: giant padlock

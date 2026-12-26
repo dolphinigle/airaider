@@ -126,18 +126,18 @@
  ],
  "curios": [
   {
-   "name": "Golden horseshoes",
-   "concept": "A wooden post with a dozen horseshoes of pure gold nailed to it for luck.",
+   "name": "Hot golden horseshoes",
+   "concept": "An anvil on an oak block, with a row of horseshoes of pure gold on it, still glowing hot.",
    "kind": "thing",
    "skills": [
     [
      "Smithing",
-     "pulls the nails out with pincers",
+     "picks them up with tongs and cools them in water",
      "Work"
     ],
     [
-     "Melee",
-     "knocks the horseshoes off with a hammer",
+     "Magic",
+     "cools them with a breath of frost",
      "Attack"
     ]
    ],
@@ -146,9 +146,9 @@
    ],
    "rooms": [
     "Hollow oak stable",
-    "Poachers' ditch"
+    "Little moss shrine"
    ],
-   "after": "The wooden post is bare and full of nail holes."
+   "after": "The anvil is bare."
   },
   {
    "name": "Licked salt block",
@@ -349,7 +349,7 @@
    ],
    "rooms": [
     "Unicorn grooming room",
-    "Hollow oak stable"
+    "Poachers' ditch"
    ],
    "after": "The tub is empty, with a little silver sparkle left on its edge."
   },
@@ -365,7 +365,7 @@
     ],
     [
      "Spirit",
-     "calms the holy light with a prayer until it fades",
+     "gathers its holy light in both hands until it fades",
      "Work"
     ]
    ],
@@ -404,19 +404,19 @@
    "after": "She smiles and nods, and the silver whistle hangs from its cord around her neck."
   },
   {
-   "name": "Jealous unicorn",
-   "concept": "A proud white unicorn scraping the ground with one hoof, its head lowered and its long horn pointing at the squad.",
+   "name": "Goat with false horn",
+   "concept": "A white billy goat with a carved wooden horn tied to its forehead, its head lowered to charge.",
    "kind": "animal",
    "skills": [
     [
      "Animal Handling",
-     "speaks to it softly and holds out an open hand",
+     "praises it in a soft voice as the finest unicorn of all",
      "Talk"
     ],
     [
-     "Survival",
-     "stands quite still and looks at the ground until it calms down",
-     "Talk"
+     "Artistry",
+     "kneels like a knight before a unicorn, and it is deeply flattered",
+     "Work"
     ]
    ],
    "holds": [
@@ -427,7 +427,7 @@
     "Great oak tunnel",
     "Oak of rusty swords"
    ],
-   "after": "It stands there calmly with its head high."
+   "after": "It stands proudly with its head high and its wooden horn pointing at the sky."
   },
   {
    "name": "Gate with spiral lock",

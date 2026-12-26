@@ -1,0 +1,463 @@
+{
+ "location": "The iron shipyard",
+ "enemy": "Dragon Throne",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Red warship harbour",
+   "concept": "A smoky harbour with a row of red warships along its far quay, their dragon heads rising above the warehouses.",
+   "ground": "Broad wet quay stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "harbour"
+  },
+  {
+   "name": "Timber pond",
+   "concept": "A square pond full of floating red tree trunks, with a wooden crane and stacks of sawn beams on its far bank.",
+   "ground": "Packed wet bark",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Plank bending shed",
+   "concept": "A long open shed with steaming wooden boxes, and thick planks clamped in curves around rows of posts.",
+   "ground": "Damp wood shavings",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Anchor forge",
+   "concept": "A black, high smithy with a glowing red anchor as big as a wagon, hanging on chains over a giant anvil.",
+   "ground": "Black iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dragon head carvers' hall",
+   "concept": "A tall light hall with a row of unpainted wooden dragon heads, each as high as a house, with scaffolding around them.",
+   "ground": "Pale wood chips",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red sail loft",
+   "concept": "A wide loft under a pointed roof, with huge red sails hanging from the beams, golden dragons half sewn onto them.",
+   "ground": "Smooth waxed floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Paint yard",
+   "concept": "A yard with walls, ladders and freshly painted ship's planks all in dripping red, and a row of paint tubs as big as ponds.",
+   "ground": "Red-splashed flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tar quay",
+   "concept": "A narrow quay with a row of smoking tar kettles under black tin roofs, and small boats lying upside down on trestles.",
+   "ground": "Sticky black cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ship drawing hall",
+   "concept": "A quiet hall with giant blackboards full of white chalk drawings of ships, and wooden ship models hanging from its roof.",
+   "ground": "Chalk-dusted floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside a half-built ship",
+   "concept": "The inside of a warship without its deck, tall curved timbers on both sides and stripes of daylight between the missing planks.",
+   "ground": "Rough new planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Iron ship dock",
+   "concept": "A deep stone dock with a huge warship in it, its red sides being covered with iron scales from many scaffolds.",
+   "ground": "Wide dry dock stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great slipway",
+   "concept": "A giant slipway down to the sea with the Hoardlord's almost finished flagship on it, its golden dragon head as high as a tower.",
+   "ground": "Heavy greased timbers",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Carver in a dragon's mouth",
+   "concept": "A catfolk man stuck up to his waist between the teeth of a big wooden dragon head on a stand, still holding his chisel.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "saws out one tooth, so that he can climb out",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "rubs him with butter and works the loose tooth out until he slips free",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Dragon head carvers' hall",
+    "Paint yard"
+   ],
+   "after": "He sits on the wooden lower jaw, swinging his legs and laughing, one big wooden tooth in his hand."
+  },
+  {
+   "name": "Sleeping shipyard guard",
+   "concept": "A dragonkin man in heavy gilded armour, asleep on an iron keg with his chin on his chest and his gloved hands together.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "creeps up and rivets his iron gloves together before he wakes",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "wakes him with a roar and has him hold still for two rivets",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Tar quay",
+    "Inside a half-built ship"
+   ],
+   "after": "He sits there awake and speechless, his two iron gloves riveted together and his ankle chained to the keg.",
+   "classic": "sleeping guard"
+  },
+  {
+   "name": "Keg of golden nails",
+   "concept": "A small open keg of shining golden nails on a workbench, meant for the Hoardlord's own ship.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "melts them down into small gold bars",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews them into everyone's hems, where no gate guard will look",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Ship drawing hall",
+    "Inside a half-built ship"
+   ],
+   "after": "The little keg lies on its side on the workbench, with a single bent nail in front of it."
+  },
+  {
+   "name": "Crate with a hundred nails",
+   "concept": "A wooden crate, so full of nails that it looks like a hedgehog, with a small iron box showing through a gap in its boards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "pulls out one nail after the other with big pincers",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the whole front off with an axe",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Red warship harbour",
+    "Timber pond"
+   ],
+   "after": "The front of the crate is off, bent nails lie everywhere, and it is empty."
+  },
+  {
+   "name": "Kettle of dragon lacquer",
+   "concept": "A copper kettle on three legs, full of thick red lacquer that glitters as if there were stars in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "thins it with spirits, so that it can be poured into bottles",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "knows how fine paint is stirred and fills it into pots without a bubble",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Paint yard",
+    "Dragon head carvers' hall"
+   ],
+   "after": "The kettle is empty, with a glittering red rim and one long dried drip down its side."
+  },
+  {
+   "name": "Rack of ship's lanterns",
+   "concept": "A wooden rack hung with a dozen big brass ship's lanterns with red glass, a few of them cracked.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "puts the good glasses into the good lanterns",
+     "Work"
+    ],
+    [
+     "Survival",
+     "tries each one in the wind and takes those that stay lit",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Red sail loft",
+    "Ship drawing hall"
+   ],
+   "after": "Only two lanterns with broken glass still hang on the rack."
+  },
+  {
+   "name": "Ship's cat with pearls",
+   "concept": "A fat ginger cat lying on a coil of thick rope, a collar of big white pearls around its neck.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles it under the chin until the collar can be opened",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "snips the thread and catches every pearl, while the cat plays with the end",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Red warship harbour",
+    "Red sail loft"
+   ],
+   "after": "The cat lies on its rope and purrs with closed eyes, its neck bare."
+  },
+  {
+   "name": "Shipbuilders' breakfast",
+   "concept": "A big iron ship's plate lying on bricks over glowing coals, with a dozen eggs and fat red fish frying on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "turns the fish, salts the eggs and serves everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "bandages everyone while the eggs fry, and then makes everyone eat",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Plank bending shed",
+    "Timber pond"
+   ],
+   "after": "The iron plate is empty and shining with grease, and the coals under it are grey."
+  },
+  {
+   "name": "Sailors' sack of storm",
+   "concept": "A huge leather sack tied with three knots, swelling and shaking, with small blue lightning crackling out of its seams.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "opens the knots and sends the storm ahead against the dragonkin",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "asks the storm spirit in the sack to ride on everyone's weapons, and sets it free",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Red warship harbour",
+    "Tar quay"
+   ],
+   "after": "The sack lies flat and empty on the ground, its three knots untied."
+  },
+  {
+   "name": "Leaking oil barrel",
+   "concept": "A big barrel dripping black oil from a crack, the puddle creeping towards an iron basket of burning coals right beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "shovels sand over the coals and the oil, and plugs the crack",
+     "Work"
+    ],
+    [
+     "Survival",
+     "smothers the coals with sand and stops the leak with a rag",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Tar quay",
+    "Anchor forge"
+   ],
+   "after": "A heap of sand covers the coals and the puddle, and a rag is stuffed into the crack of the barrel.",
+   "classic": "barrel of oil"
+  },
+  {
+   "name": "Gull with a bell rope",
+   "concept": "A big grey gull sitting on a post with a ship's bell, the rope of the bell in its beak.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds up a fresh fish, and it drops the rope",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "throws a small fish so exactly that the gull catches it and lets go of the rope",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Timber pond",
+    "Paint yard"
+   ],
+   "after": "The gull sits on the post with a fish tail sticking out of its beak, and the rope hangs down loose."
+  },
+  {
+   "name": "Wild ship's saw",
+   "concept": "A tall wooden frame with a saw blade as long as a man, racing up and down by itself with nobody near it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pushes an iron bar between its teeth at the right moment",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "jams it with an iron bar and leans on it until it stops",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Plank bending shed",
+    "Inside a half-built ship"
+   ],
+   "after": "The saw blade stands still in its frame, held tight by a thick iron bar between its teeth."
+  },
+  {
+   "name": "Gate of dragon heads",
+   "concept": "A closed wooden gate of two red ship's bows with dragon heads, which touch nose to nose, a big iron pin holding them together.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the iron pin out from between the noses",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "pulls the pin out with a spell and swings the heads apart",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "throws the pin out and pushes the heavy bows apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Anchor forge",
+    "Dragon head carvers' hall",
+    "Red warship harbour"
+   ],
+   "after": "The two bows stand wide apart like open doors, the dragon heads looking away from each other."
+  }
+ ]
+}

@@ -2,8 +2,8 @@ location: The petrified forest
 enemy: Elven Woods
 land: Wastes
 rooms:
-- name: Road of stone stumps
-  concept: A dusty road across a dry plain, with hundreds of grey stone tree stumps on both sides.
+- name: Field of stone stumps
+  concept: A wide dry plain covered with hundreds of flat grey stone tree stumps, like round tables in an enormous empty inn.
   ground: Dusty flat earth
   cover: outdoors
   holds: [fight, curio]
@@ -29,7 +29,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Crystal-lined log
-  concept: The inside of a hollow stone log as wide as a street, its walls covered with purple and white crystals.
+  concept: The inside of a hollow stone log as wide as a street, its walls covered with honey-yellow crystals.
   ground: Smooth coloured stone
   cover: indoors
   holds: [fight, curio]
@@ -71,7 +71,7 @@ curios:
   - [Melee, smashes it open with a hammer, Attack]
   - [Mining, splits it along the crack with a pickaxe, Work]
   holds: [gold]
-  rooms: [Road of stone stumps, Drifts of stone leaves]
+  rooms: [Field of stone stumps, Drifts of stone leaves]
   after: The stone bag lies in two hollow halves, and the gold is gone.
 - name: Stone bear with box
   concept: A bear turned to stone on its hind legs, hugging the small locked box that it had just stolen.
@@ -86,7 +86,7 @@ curios:
   concept: A wolfkin woman turned to stone, crouching behind her shield with only her curious eyes looking over its edge.
   kind: person
   skills:
-  - [Magic, "breaks the basilisk's spell", Attack]
+  - [Spirit, calls the life back into the stone with a holy light, Attack]
   - [Doctor, rubs a softening ointment into the stone until it is skin again, Work]
   holds: [recruit]
   rooms: ["Basilisk's hollow", Rainbow logs]
@@ -111,15 +111,15 @@ curios:
   rooms: [Striped hills, Under the stone roots]
   after: Only a dull grey stump is left, with a flat top.
   classic: petrified wood
-- name: Stand of dark glasses
-  concept: "A pedlar's wooden stand hung with spectacles of black glass, the best thing against a basilisk's stare."
+- name: Rack of stone plates
+  concept: A wooden rack full of dinner plates cut from stone logs, each with thin rings in all colours.
   kind: thing
   skills:
-  - [Tailoring, sews a soft pouch for each pair and packs them up, Work]
-  - [Lore, "knows which kind of glass truly helps, and takes only those", Work]
+  - [Tailoring, "wraps every plate in soft cloth, so that none breaks", Work]
+  - [Lore, knows which colours are the rarest and takes those plates, Work]
   holds: [goods]
-  rooms: [Road of stone stumps, Green awning camp]
-  after: The stand is bare except for one broken pair.
+  rooms: [Field of stone stumps, Green awning camp]
+  after: The wooden rack is empty except for one broken plate.
 - name: Stone picnic
   concept: A folding table with a tablecloth, bread and cheese all turned to stone, and a golden goblet stuck fast among them.
   kind: thing
@@ -147,15 +147,15 @@ curios:
   holds: [next fight easier]
   rooms: [Green awning camp, Stone log gully]
   after: The barrel is empty, with one last drop at its bottom and the earth below it dark and wet.
-- name: Whirl of stone leaves
-  concept: A whirlwind twice as high as a person, full of stone leaves as sharp as knives.
-  kind: thing
+- name: Angry stone squirrel
+  concept: A living squirrel of grey stone, as big as a dog, throwing stone acorns from a high heap in all directions.
+  kind: animal
   skills:
-  - [Magic, makes the air stand still, Attack]
-  - [Nature, calls a wind from the other side until the whirl dies down, Attack]
+  - [Magic, sends it to sleep with a spell, Attack]
+  - [Artistry, hums a soft song until it falls asleep, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Drifts of stone leaves, Rainbow logs]
-  after: The stone leaves lie in a quiet heap.
+  after: It sleeps curled up on its heap of stone acorns with its tail over its nose.
 - name: Warden with ringing stones
   concept: An elf man in leaf-green leather behind a frame of hanging stone bars, two hammers raised to ring the alarm.
   kind: person
@@ -165,7 +165,7 @@ curios:
   holds: ["danger: next fight harder"]
   rooms: [Green awning camp, Striped hills]
   after: He stands behind the stones with empty hands, and both hammers lie on the ground.
-- name: Basilisk
+- name: Green basilisk
   concept: "A big green lizard with a red rooster's comb, its yellow eyes wide open and glowing to turn somebody to stone."
   kind: animal
   skills:

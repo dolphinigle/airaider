@@ -387,12 +387,12 @@
    "skills": [
     [
      "Lore",
-     "solves her riddle, and she promises to tell nobody",
+     "solves her riddle, and she lets the picture in the water go out",
      "Talk"
     ],
     [
      "Spirit",
-     "fills the water with holy light, so that she sees nothing else in it",
+     "breaks her spell on the water with a holy light",
      "Attack"
     ]
    ],
@@ -401,34 +401,35 @@
    ],
    "rooms": [
     "Harp maker's workshop",
-    "Guests' bedroom"
+    "Guests' bedroom",
+    "Street of white houses"
    ],
-   "after": "She stands upright with folded hands and a thin smile, and the bowl shows nothing but white light."
+   "after": "She stands upright with folded hands and a thin smile, and the water in the bowl is dark."
   },
   {
-   "name": "White lynx",
-   "concept": "A white lynx with silver eyes on a block of stone, its ears flat and its claws out.",
-   "kind": "animal",
+   "name": "Angry elf poet",
+   "concept": "An elf man in blue velvet beside a tall reading desk, throwing heavy inkpots at everybody who does not clap for his poem.",
+   "kind": "person",
    "skills": [
     [
-     "Animal Handling",
-     "blinks at it slowly until it blinks back",
+     "Lore",
+     "recites his most famous poem by heart",
      "Talk"
     ],
     [
-     "Cooking",
-     "fries it a fresh trout",
-     "Work"
+     "Artistry",
+     "sets his poem to a tune and sings it to him",
+     "Talk"
     ]
    ],
    "holds": [
     "danger: one injury"
    ],
    "rooms": [
-    "Golden pear orchard",
-    "Street of white houses"
+    "Open reading porch",
+    "Water wall dining hall"
    ],
-   "after": "It lies on the stone with its eyes half closed and licks its paw."
+   "after": "He stands by his desk with one hand on his heart, bowing deeply, and all the inkpots stand in a neat row."
   },
   {
    "name": "Swan gate",
