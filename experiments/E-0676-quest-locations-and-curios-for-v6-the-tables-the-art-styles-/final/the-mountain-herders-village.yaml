@@ -24,7 +24,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Wool dyeing place
-  concept: A row of round stone basins full of red, blue and yellow dye, with coloured wool drying on poles behind them.
+  concept: A green slope with big clay pots of dye boiling over small fires, and thick red, blue and yellow wool drying on poles.
   ground: Stained flat stones
   cover: outdoors
   holds: [fight, curio]
@@ -34,7 +34,7 @@ rooms:
   cover: outdoors
   holds: [fight, curio]
 - name: Cheese cave
-  concept: A cool cave with wooden shelves up to the roof, all full of round yellow goat cheeses.
+  concept: A cool cave with hundreds of round goat cheeses hanging from its roof in nets, like yellow lamps.
   ground: Swept bare rock
   cover: indoors
   holds: [fight, curio]
@@ -48,7 +48,7 @@ rooms:
   ground: A broad grassy ledge
   cover: outdoors
   holds: [fight, curio]
-- name: Windy flag pass
+- name: Pass of coloured flags
   concept: A bare pass between two snowy peaks, with a tall heap of stones and long strings of coloured flags.
   ground: Flat grey gravel
   cover: outdoors
@@ -89,7 +89,7 @@ curios:
   - [Artistry, teaches him his first good tune, Work]
   - [Leadership, tells him that the company needs somebody this loud, Talk]
   holds: [recruit]
-  rooms: [Mountain terraces, Windy flag pass]
+  rooms: [Mountain terraces, Pass of coloured flags]
   after: He sits up beaming among the old boots, the horn over his shoulder.
 - name: Goat thief in disguise
   concept: A wolfkin man with a white sheepskin over his head and back, crouching beside a patient grey donkey.
@@ -108,7 +108,7 @@ curios:
   - [Tailoring, picks the hair off and winds it up like yarn, Work]
   - [Survival, cuts off the hairy twigs and shakes them out, Work]
   holds: [material]
-  rooms: [Windy flag pass, Grass rope bridge]
+  rooms: [Pass of coloured flags, Grass rope bridge]
   after: The thorn bush is bare, with many of its twigs cut short.
 - name: Cart on cheese wheels
   concept: A small wooden cart that has two big round yellow cheeses in place of wheels.
@@ -155,7 +155,7 @@ curios:
   - [Magic, draws the lightning out of its horns with a spell, Attack]
   - [Nature, "sends the lightning back up to the clouds, where it belongs", Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Windy flag pass, Mountain terraces]
+  rooms: [Pass of coloured flags, Mountain terraces]
   after: It stands there chewing grass, and nothing crackles between its horns.
 - name: Whistling herder
   concept: A woman in a striped poncho on a rock, two fingers in her mouth, whistling the alarm across to the next mountain.

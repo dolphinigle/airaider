@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The archetypes</title>
+<meta name="claude:search" content="A character guide to the 152 merc archetypes of a fantasy colony game: who each one is, how they talk, and six sample lines each. Browse by family, search by name or word, or pick one moment and read what all of them say there. Also: voice bible, personality list.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17191c);--ink:light-dark(#1c1d20,#ecebe6);--dim:light-dark(#5b5e66,#a9abb0);--line:light-dark(#d9dade,#363a40);--top:#234a42;--say:light-dark(#edf3f0,#202b29);--hot:light-dark(#9c2f1e,#f09a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--top);color:#fff;padding:26px max(4vw,16px) 22px}
+h1{font:800 clamp(32px,5vw,48px)/1.05 Alegreya,Georgia,serif;margin:0 0 8px}header p{margin:0;max-width:66ch;color:#dbe8e3}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(4vw,16px);display:grid;gap:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap}input,select{font:16px "Alegreya Sans",sans-serif;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+input{flex:1 1 200px}select{flex:0 1 270px}:focus-visible{outline:3px solid var(--hot);outline-offset:1px}
+.fam{display:flex;gap:4px 16px;overflow-x:auto;white-space:nowrap;padding-bottom:4px}.fam a{flex:none;color:var(--ink);text-underline-offset:3px;padding:4px 0}
+main{padding:8px max(4vw,16px) 60px;max-width:1320px;margin:auto}
+h2{font:800 30px/1.1 Alegreya,Georgia,serif;margin:38px 0 6px}
+article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:6px 34px;padding:20px 0;border-top:1px solid var(--line)}
+h3{font:700 24px/1.15 Alegreya,Georgia,serif;margin:0 0 6px}h3::first-letter{text-transform:uppercase}h3 small{font:500 15px "Alegreya Sans",sans-serif;color:var(--dim)}
+article p{margin:0 0 8px;max-width:62ch}.how{color:var(--dim)}.apart{color:var(--hot);font-size:16px}
+dl{margin:0;background:var(--say);border-radius:8px;padding:10px 16px;display:grid;grid-template-columns:112px minmax(0,1fr);gap:5px 12px;align-self:start}
+dt{color:var(--dim);font-size:15px;line-height:1.7}dd{margin:0}
+.one{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr);gap:4px 18px;padding:8px 0;border-top:1px solid var(--line)}.one b::first-letter{text-transform:uppercase}.one b{font-family:Alegreya,serif;font-size:18px}
+@media(min-width:761px){.fam{flex-wrap:wrap}}@media(max-width:760px){article{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:96px minmax(0,1fr);padding:10px 12px}select{flex:1 1 100%}}
+</style></head><body>
+<header><h1>The archetypes</h1><p>One archetype, one voice. Who each of the 152 is, how they talk, and what they say at six moments. Every line a merc says in the game will be written from this. A draft, for your word.</p></header>
+<nav><div class="row"><input id="find" type="search" placeholder="Find a name or a word" aria-label="Find a name or a word"><select id="moment" aria-label="What to show"><option value="">Everything about each</option></select></div><div class="fam" id="fam"></div></nav>
+<main id="out"></main>
+<script>{
+const G=/*DATA*/;
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),id=s=>'f-'+s.toLowerCase().replace(/[^a-z]+/g,'-');
+G[0][1][0].s.forEach((x,i)=>$('moment').add(new Option('All of them: '+x[0].toLowerCase(),i)));
+$('fam').innerHTML=G.map(g=>`<a href="#${id(g[0])}">${e(g[0])}</a>`).join('');
+const full=a=>`<article><div><h3>${e(a.n)}${a.g?` <small>${a.g} only</small>`:''}</h3><p>${e(a.w)}</p><p class="how">${e(a.t)}</p>${a.a?`<p class="apart">${e(a.a)}</p>`:''}</div><dl>${a.s.map(x=>`<dt>${e(x[0])}</dt><dd>${e(x[1])}</dd>`).join('')}</dl></article>`;
+const one=(a,m)=>`<div class="one"><b>${e(a.n)}</b><span>${e(a.s[m][1])}</span></div>`;
+function draw(){const q=$('find').value.trim().toLowerCase(),m=$('moment').value;
+ $('out').innerHTML=G.map(g=>{const L=g[1].filter(a=>!q||(a.n+' '+a.w+' '+a.t+' '+a.s.map(x=>x[1]).join(' ')).toLowerCase().includes(q));
+  return L.length?`<h2 id="${id(g[0])}">${e(g[0])}</h2>`+L.map(a=>m===''?full(a):one(a,+m)).join(''):''}).join('')||'<p>Nobody by that word.</p>'}
+$('find').addEventListener('input',draw);$('moment').addEventListener('change',draw);
+const hot=window.claude?.hot;hot?.snapshot(()=>({q:$('find').value,m:$('moment').value}));
+const start=d=>{if(d?.q)$('find').value=d.q;if(d?.m)$('moment').value=d.m;draw();const h=document.getElementById(location.hash.slice(1));if(h)h.scrollIntoView()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>

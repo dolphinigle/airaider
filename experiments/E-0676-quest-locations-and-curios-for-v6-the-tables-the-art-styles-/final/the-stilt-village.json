@@ -56,7 +56,7 @@
   },
   {
    "name": "Net menders' hut",
-   "concept": "A long open hut hung with brown fishing nets like curtains, and with strings of wooden floats.",
+   "concept": "A long open hut with one giant unfinished net stretched across it like a spider's web, and strings of wooden floats beside it.",
    "ground": "Smooth reed mats",
    "cover": "half covered",
    "holds": [
@@ -306,12 +306,12 @@
   },
   {
    "name": "Little fish foot bath",
-   "concept": "A wide wooden tub of warm water, full of tiny fish that nibble tired feet clean.",
+   "concept": "A long hollow log full of steaming warm water and tiny silver fish, which nibble tired feet clean.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "sits everyone around the tub, and the fish clean all their sores",
+     "sits everyone along the log, and the fish clean all their sores",
      "Work, then all Rest"
     ],
     [
@@ -327,7 +327,7 @@
     "Inside a reed hut",
     "Street on stilts"
    ],
-   "after": "The tub is half empty and muddy, and the little fish at its bottom are fat and round."
+   "after": "The log is half empty and muddy, and the little fish at its bottom are fat and round."
   },
   {
    "name": "Blue poison frog",

@@ -5,7 +5,7 @@
  "rooms": [
   {
    "name": "Tusk gate",
-   "concept": "Two giant tusks crossed over a path like a gate, with endless golden grass behind them under a night sky.",
+   "concept": "Two giant tusks crossed over a path like a gate, the full moon hanging between their points in a night sky.",
    "ground": "Flattened golden grass",
    "cover": "outdoors",
    "holds": [
@@ -328,7 +328,7 @@
    "after": "It lies asleep, and the fur on its side is pressed flat where everyone has leaned."
   },
   {
-   "name": "Ghost of a hero",
+   "name": "Ghost longing for battle",
    "concept": "The blue ghost of a mighty warrior sitting on a stone, his chin on his fist, longing for one more battle.",
    "kind": "person",
    "skills": [
@@ -432,7 +432,7 @@
   },
   {
    "name": "Wall of golden grass",
-   "concept": "A wall of golden grass, twice as high as a person and so thick that nobody can get through.",
+   "concept": "Golden grass twice as high as a person, its stalks plaited together like a giant mat right across the way.",
    "kind": "thing",
    "skills": [
     [

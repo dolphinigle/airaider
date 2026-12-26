@@ -25,8 +25,8 @@
    ]
   },
   {
-   "name": "Wall of ladders",
-   "concept": "A sheer red cliff full of small dark doors, with dozens of long wooden ladders going up from ledge to ledge.",
+   "name": "Cliff of ladders",
+   "concept": "A sheer red cliff full of small dark doors, with so many long ladders leaning on it that they cross like a net.",
    "ground": "Hard packed sand",
    "cover": "outdoors",
    "holds": [
@@ -36,7 +36,7 @@
   },
   {
    "name": "Potters' ledge",
-   "concept": "A long ledge with round clay ovens, and hundreds of painted pots drying in the sun.",
+   "concept": "A long rock ledge with hundreds of pots painted in black and white zigzags, piled up in pyramids between round clay ovens.",
    "ground": "Clay-dusted rock",
    "cover": "outdoors",
    "holds": [
@@ -221,7 +221,7 @@
     "captive"
    ],
    "rooms": [
-    "Wall of ladders",
+    "Cliff of ladders",
     "Stair cleft"
    ],
    "after": "He sits tied to the post with all his own ropes, his hands behind it, and his grin is gone.",
@@ -348,7 +348,7 @@
     "next fight easier"
    ],
    "rooms": [
-    "Wall of ladders",
+    "Cliff of ladders",
     "Canyon corn field"
    ],
    "after": "The rack is empty."
@@ -455,7 +455,7 @@
     "danger: the quest ends"
    ],
    "rooms": [
-    "Wall of ladders",
+    "Cliff of ladders",
     "City under the rock",
     "Eagle poles"
    ],

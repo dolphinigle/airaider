@@ -93,6 +93,7 @@ def loose():
     return K
 CHIM = {'c-2': [2445], 'c-4': [5265], 'c-5': [5145], 'l-2': [2160], 'l-3': [780], 'l-4': [1580], 'v-2': [1440], 'v-3': [3180], 'c-3b': [2645], 'c-4b': [1645, 4115], 'c-5b': [2650], 'l-3b': [2060], 'l-4b': [2880]}   # where the plan stands a chimney; tier 2's free roofs are mirrored
 CHIM |= {'t2-'+k: [int(k[2])*1440-x for x in v] if k[0] == 'c' else v for k, v in CHIM.items()}; CHIM['t2-l-2'] = [2150]
+FOOT = 50
 def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, its own part of it, its timber's colour, and what is lit on it
     i, g, want, snow = q; s0 = g.get('sheet', i); s = s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
     if not s or not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
@@ -103,14 +104,16 @@ def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, i
         if 'at' in g:
             for m in (pm, dm := dm.copy()): m[:, :max(0, g['at'][0])] = 0; m[:, g['at'][1]:] = 0
         ex = lambda m: (lambda k: (k[0], k[-1]))(np.flatnonzero(m[y-5:y+5].mean(0) > .5)); (p0, p1), (d0, d1) = ex(pm), ex(dm); r = (d1-d0)/(p1-p0) if abs(d0-p0)+abs(d1-p1) > 6 else 1
-        X0, X1, Y0 = round((200+g['ox'])*z), round((g['n']*W-200+g['ox'])*z), round((20+g['oy'])*z); low = lambda m: next((k for k, v in enumerate(m[Y0:Y0+round(170*z), X0:X1].mean(1)) if v < .6), 0); dy = min(0, low(dm)-low(pm))
-        if r != 1 or dy < -2*z: print(i+snow, 'widened', round(1/r, 3), 'lowered', round(-dy/z)); im = im.transform(im.size, Image.AFFINE, (r, 0, d0-p0*r if r != 1 else 0, 0, 1, dy), Image.BICUBIC)
+        X0, X1 = round((60+g['ox'])*z), round((g['n']*W-60+g['ox'])*z); Y = lambda v: round((v+g['oy'])*z); cov = dm[:, X0:X1].mean(1); foot = next((y for y in range(Y(-160), Y(170)) if cov[y] < .93), Y(98)); dy = foot-Y(FOOT)   # the timber foot ends FOOT under the top of the room, just over the ceiling beam; what hung below it is cut (the designer: it hides the rooms)
+        print(i+snow, 'widened', round(1/r, 3), 'foot moved', round(-dy/z)); im = im.transform(im.size, Image.AFFINE, (r, 0, d0-p0*r if r != 1 else 0, 0, 1, dy), Image.BICUBIC)
+        a = np.asarray(im).copy(); yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]; ux, uy = xx/z-g['ox'], yy/z-g['oy']; out = np.maximum(-40-ux, ux-g['n']*W-40)   # beside the walls only the bracket under the eave stays
+        a[(uy > FOOT) & ((out < 0) | (uy > FOOT+152-.6*out))] = 0; im = Image.fromarray(a, 'RGBA')
     f = lambda x, y: ((x+g['ox'])*z, (y+g['oy'])*z); b = (round(f(200, 0)[0]), round(f(0, 46)[1]), round(f(g['n']*W-200, 0)[0]), round(f(0, 92)[1])); have = med(im, b); a = np.asarray(im).astype(float); k = 1 if late or s != s0 else np.clip(want/have, .85, 1.18); a[..., :3] = np.clip(a[..., :3]*k, 0, 255); im = Image.fromarray(a.astype('uint8'), 'RGBA'); c = im.getbbox(); n = late+{'c': 'crown', 'l': 'slope', 'v': 'vale'}[j[0]] + f"-{g['n']}" + ('b' if i[-1] == 'b' else '')+snow
     im.crop(c).save(f'{O}/{n}.webp', quality=94, method=4)
     p = a; q = np.asarray(Image.open(f'{H}/raw/plan/{s0}.png' if os.path.exists(f'{H}/raw/plan/{s0}.png') and late != 't2-' or i in ('t2-c-1', 't2-l-2') else f'{H}/raw/plan/{s0}p.png').convert('RGB')).astype(int); lab, _ = N.label(np.abs(q-[240, 200, 90]).sum(-1) < 40); W_ = []   # the windows stand where the plan has its glass
     for o in N.find_objects(lab):
         w, h = (o[1].stop-o[1].start)/z, (o[0].stop-o[0].start)/z; x = (o[1].start+o[1].stop)/2
-        if w > 60 and h > 60 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round((o[0].start+o[0].stop)/2/z-g['oy']), round(max(max(w, h)*.8, 170))])
+        if w > 60 and h > 60 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round((o[0].start+o[0].stop)/2/z-g['oy'])-(98-FOOT if s != s0 else 0), round(max(max(w, h)*.8, 170))])
     al = p[..., 3] > 128; C_ = []
     for x in CHIM.get(i, []):   # the chimney's flat top: the highest level stretch near its planned place
         t = [(int(np.argmax(al[:, round(f(X, 0)[0])]))/z-g['oy'], X) for X in range(x-420, x+421, 20)]; ch = [(y, X) for (y, X), (y2, _), (y3, _) in zip(t[1:], t[2:], t[3:]) if max(abs(y-y2), abs(y-y3)) < 16 and y < -480]; C_.append([X_[len(X_)//2] if (X_ := [X for y, X in ch if y-min(ch)[0] < 24]) else x, round(min(ch)[0]) if ch else -600])
