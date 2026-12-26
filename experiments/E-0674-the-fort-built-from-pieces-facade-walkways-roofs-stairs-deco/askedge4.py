@@ -1,0 +1,6 @@
+"""Haiku on the outer walls and the rope railing (round 17): python3 askedge4.py"""
+import look as L; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
+I=lambda n:Image.open(f'{L.H}/raw/near8/o-{n}.png').convert('RGB'); W='A log fort in a side-view game. '; A='1) Is it built the same way as the walls between the rooms, and does it belong to them? 2) Does it look like one strong finished corner, or like a wall with something added? 3) Real faults (gap, cut, floating, doubled; left %, top %, 1-5)? 4) Handsome 1-10. Brief.'
+Q=[('left',I('left'),W+'Look at the far left outer wall. '+A),('right',I('right'),W+'Look at the far right outer wall. '+A),('tower',I('tower'),W+'Look at the outer walls of the tower above the lower roofs. '+A),('rail',I('rail'),W+'Look at the low rope railing along the walkways. Does it join on evenly from room to room and at its ends? Does it hide the people behind it? Handsome 1-10, faults? Brief.'),('whole',I('whole'),W+'The whole fort: how well do its outer walls, left and right, frame it? The two weakest things about its edges? 1-10. Brief.')]
+if __name__=='__main__':
+    with T(5) as x: [print('==',n,a[:1000]) for n,a in x.map(lambda q:(q[0],L.ask([q[1]],q[2])),Q)]
