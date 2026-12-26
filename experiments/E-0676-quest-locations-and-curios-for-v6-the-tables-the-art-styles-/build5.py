@@ -7,7 +7,7 @@ for js in ('demo.js', 'demo2.js'): t = '<script>' + open(f'{H}/{js}').read() + '
 up = lambda t: t[:1].upper() + t[1:]
 def table(head, rows): return '<div class="scroll"><table class="stack artc"><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table></div>'
 f = 'the-pirate-cove'; d = yaml.safe_load(open(f'{H}/final/{f}.yaml')); A = runpy.run_path(f'{H}/art/{f}.py')
-rooms = [[f"<b>{r['name']}</b>" + ('<br>Boss room' if 'boss' in r['holds'] else ''), E.escape(r['concept']), f"{E.escape(A['R'][r['name']][0])}<br><b>Light:</b> {A['R'][r['name']][1]}.<br><b>The squad stands on:</b> {r['ground'][0].lower() + r['ground'][1:]}."] for r in d['rooms']]
+rooms = [[f"<b>{r['name']}</b>" + ('<br>Boss room' if 'boss' in r['holds'] else ''), E.escape(r['concept']), (lambda v: E.escape(v) if isinstance(v, str) else f"{E.escape(v[0])}<br><b>Light:</b> {v[1]}.")(A['R'][r['name']])] for r in d['rooms']]
 cur = [[f"<b>{c['name']}</b>", E.escape(c['concept']), '<br>'.join(f'<b>{k}:</b> {E.escape(t)}' for k, t, *_ in c['skills']), E.escape(A['C'][c['name']][0]), E.escape(A['C'][c['name']][1])] for c in d['curios']]
 sec = ('<section id="art"><div class="w"><h2>Art concepts: The pirate cove</h2><p>The second table, for one location. The concept is the sentence you accepted. The art concept says what the picture shows. Nothing is drawn yet: if this is right, the other 359 locations are written the same way.</p>'
        f'<h3>Rooms</h3>{table(["Room", "Concept", "Art concept"], rooms)}<h3>Curios</h3>{table(["Curio", "Concept", "What the merc does", "Art concept: before", "Art concept: after"], cur)}</div></section>')
