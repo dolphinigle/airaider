@@ -15,11 +15,8 @@ s = open(X('0675') + 'mock/play/farm.html').read(); open('mock/play/frame.css', 
 open('mock/play/glow.js', 'w').write(re.sub(r'^/\*.*?\*/\n', '', open(X('0675') + 'mock/glow.js').read())); shutil.copy(X('0667') + 'mock/play/spectral.woff2', 'mock/play/')
 U = json.load(open(X('0642') + 'mock/units.json')); M = json.loads(re.search(r'\{.*\}', open(X('0667') + 'mock/play/data.js').read(), re.S)[0])
 def face(u): put('u-' + u, Image.open(f"../../v5/public/img/units/{U[u]['pic']}-face.webp").convert('RGBA').resize((420, 420), Image.LANCZOS), 90)
-def band(b): # the building's carved strip, or until it is drawn a plain band in the tier's colour
-    f = f'raw/pics/st-{b}.png'
-    if os.path.exists(f): return strips(put, f)
-    for t, c in enumerate([(110, 97, 82), (71, 92, 44), (49, 90, 127), (117, 64, 104), (160, 100, 6), (140, 30, 38)], 1):
-        rn = np.random.RandomState(3); a = np.ones((200, 112, 3)) * c + rn.normal(0, 5, (200, 112, 1)); a[:, [8, 9, 10, 101, 102, 103]] = (240, 226, 184); put(f'strip-t{t}', Image.fromarray(a.clip(0, 255).astype('u1')), 90)
+def band(b): # the building's carved strip
+    for t in range(1, 7): ART[f'strip-t{t}'] = 'data:image/webp;base64,' + base64.b64encode(open(f'raw/strips/{b}-t{t}.webp', 'rb').read()).decode() # strips.py, cut.py
 def grand(b, rooms): # the six grand tier pictures (tiers.py's islands), or until they are drawn the six rooms themselves
     f = f'raw/pics/tu-{b}.png'
     if os.path.exists(f): return tiers(put, f, 'w-c')
