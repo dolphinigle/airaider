@@ -1,0 +1,36 @@
+---
+id: E-0685
+title: "The building screens for v6, the Build layer, the tree, a building going up, one not built yet (concept art)"
+date: 2026-12-26
+status: running
+type: lab
+question: What do building, placing and moving rooms look like in the v6 interface?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer: "ok lets do building related concept arts. go ahead and create the initial concept arts. pls look at some existing concept arts as well as guides to get the feeling of how the ui is". First set: building itself. What do the Build menu, the Build layer, a room going up, the moment it stands and a building not built yet look like in v6?
+
+## Method
+
+A playable mock put together from pictures that exist; nothing was drawn for it. The fort is E-0674's pieces with E-0648's rooms in it (`mock/fort.mjs`), its front (posts, rails, lamps, people) lifted off as a layer of its own, so that a room put in later stands behind it (`mock/front.py`: the view with white rooms less the one with black rooms). Buildings, prices, order and goods are v5's (`mock/data.mts`), names E-0648's, signs and icons E-0670's, islands E-0675's and E-0678's, paper E-0669's, the early top bar E-0673's, the font Merriweather.
+
+Again: `mock/data.mts`, `mock/fort.mjs`, `mock/assets.py`, `mock/front.py`; `mock/shots.mjs` takes the pictures and lists what is cut off or overlaps, `mock/all.mjs` does so for all 53 buildings; `mock/pack.py OUT` makes the page. Open `mock/play/index.html`.
+
+## Result
+
+**Round 1, waiting for the designer.** Page: https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7 (slug `5d97b7c1-fdac-4b40-8f45-37a2ae75287a`, files in `/mnt/work/airaider/airaider-splash/pages/build`). Eight states, all playable:
+
+1. **The Build layer**, dark and see-through over the fort (point 2722): "+" on empty rooms, Dig / Add with the price where a place can still be opened, and a shelf along the bottom with one family of buildings on their signs, where the unit cards stand otherwise.
+2. **A building picked:** its fitting places turn green, others say why not; a panel with what it does, makes at each tier and costs.
+3. **An empty place picked:** the other way round, the shelf shows what can stand there.
+4. **The whole tree** on paper (points 778, 796, 797): six families spreading from the company's fort in the middle; built, can build, too dear, later.
+5. **Going up:** three hammer blows, the room rises behind a plank, the sign drops in; five seconds.
+6. **"Your Smithy stands!":** what it makes and who could work there.
+7. **Not built yet:** the building's own page with its room as a pale drawing, "Build" as the first step.
+8. **Moving a room:** press to lift, green ones swap.
+
+Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
