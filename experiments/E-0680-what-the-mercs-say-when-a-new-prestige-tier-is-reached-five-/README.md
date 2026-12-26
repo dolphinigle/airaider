@@ -25,8 +25,8 @@ The pool `prestige-cheers` in `tools/pools/specs.mts`. From `v5`: `npx tsx ../to
 
 ## Next
 
-0. The keys come from the document's 164 archetypes (16,400 lines), not from v5's 152.
+**START HERE. Waiting for the designer's word to go on (point 2777: "no save these first ... then compact").** The archetype document is accepted and the writer already reads it (`voiceOf` in `specs.mts`, 164 keys, 16,400 lines) with the two fixes: at most one line a step on how known they are, signature words in about one line in three. Not yet run.
 
-1. The briefs from `docs/design/archetypes.md` once it is accepted (E-0681).
-2. Tell the writer that at most one of a tier's lines says how known they are.
-3. Run all, merge, read, 20 samples to the designer, a row in prompts.md section 6, real lines in E-0662's mock in place of `says.js`.
+1. Trial 3, the hardest voices: `npx tsx ../tools/pools.mts write prestige-cheers '^(onee-san|outsider|brainwashed|empty one|ancient one|ojou-sama|tsundere|coward)$' --nothink --tag p3`; read it; do the spoken-line filters drop "Ara, ara" or the outsider's English?
+2. All: without `--tag`, in the background, 164 calls, four at once, about 20 minutes; `merge`; read; 20 samples to the designer.
+3. A row in prompts.md section 6; real lines in E-0662's mock in place of `says.js`.

@@ -124,7 +124,7 @@
    "Before a fight": "I packed extra bandages, in case anyone forgot.",
    "Hurt": "I'm okay. Maybe a little help standing up?",
    "A win": "Great work, everyone. I'll carry the packs home.",
-   "At the fort": "Your door was squeaking, so I oiled it."
+   "At the fort": "You two, stop fighting. You're both a bit right."
   }
  },
  "yamato nadeshiko": {
@@ -460,7 +460,7 @@
    "Before a fight": "Did you know their shields are glued? Glued!",
    "Hurt": "I was looking at his sword. It's really rare!",
    "A win": "That worked just like it does in the book!",
-   "At the fort": "I'll keep it short. There are four kinds of moss."
+   "At the fort": "Did I eat today? I was reading. What day is it?"
   }
  },
  "brainwashed": {
@@ -562,14 +562,14 @@
  "coward": {
   "kind": "merc",
   "who": "Knows exactly what a sword can do, and wants no part of it. Has stayed alive this long by always knowing where the door is.",
-  "talks": "Quick and nervous, bargaining. Looks for the safe job, the way out, the reason to stay home, and for somebody big to stand behind.",
+  "talks": "Quick and nervous, bargaining. Looks for the safe job, the way out, and somebody big to stand behind. Goes anyway, shaking, when a friend is in danger.",
   "apart": "Not the nervous wreck, who fears everything: the coward fears getting hurt, and says so.",
   "gender": "any",
   "family": "Shy and worried",
   "lines": {
    "Meeting you": "Nice walls. Is there a back gate?",
    "Given a job": "Is it dangerous? How dangerous, exactly?",
-   "Before a fight": "I could guard the horses. Somebody should.",
+   "Before a fight": "I'm not going! ...Wait. My friends are in there. Oh no.",
    "Hurt": "I'm dying! Oh. It's just a scratch.",
    "A win": "Is it over? Can I come out now?",
    "At the fort": "I counted the steps from my bed to the gate."
@@ -714,7 +714,7 @@
    "Meeting you": "Oh, hello. Were we talking already?",
    "Given a job": "Okay! What was it again?",
    "Before a fight": "Look, a butterfly. Oh. They have swords.",
-   "Hurt": "Huh. Why am I on the floor?",
+   "Hurt": "Something flew past my ear. Was it a bird?",
    "A win": "Did we win? I was looking at the river.",
    "At the fort": "I went to fetch water. This is a turnip."
   }
@@ -780,7 +780,7 @@
    "Before a fight": "Louder! Let them hear us!",
    "Hurt": "Bah! Wolves bite harder than that!",
    "A win": "They run! Ha! Look at them run!",
-   "At the fort": "A bed? I sleep on the roof."
+   "At the fort": "What's the little shovel for? Soup?"
   }
  },
  "joker": {
@@ -1052,7 +1052,7 @@
    "Before a fight": "Bandits. One can smell them from here.",
    "Hurt": "Stabbed by a farmer. Tell no one.",
    "A win": "Adequate. Considering who was helping.",
-   "At the fort": "Is this what people here call wine?"
+   "At the fort": "We had a cook, once. I'd rather not talk about it."
   }
  },
  "queen bee": {
@@ -1193,7 +1193,7 @@
   "lines": {
    "Meeting you": "You're late. Stand up straight.",
    "Given a job": "It will be done by the bell.",
-   "Before a fight": "Hold the line. The first one to run cleans the stables.",
+   "Before a fight": "Backs straight! You look like a sack of wet turnips!",
    "Hurt": "My mistake. Ten laps. I'll start.",
    "A win": "Acceptable. Clean your weapons.",
    "At the fort": "I can see dust from here."
@@ -1259,14 +1259,14 @@
    "Given a job": "Is that what you really need done?",
    "Before a fight": "They won't come by the front. You'll see.",
    "Hurt": "Don't worry. This has happened before. Long ago.",
-   "A win": "Are you sure that was all of them?",
+   "A win": "Where did I learn that? Oh, here and there.",
    "At the fort": "My real name? That's a secret."
   }
  },
  "cool guy": {
   "kind": "merc",
-  "who": "Found out that very little is worth running for. The others calm down when he is around, and he knows it.",
-  "talks": "Slow and easy: \"sure\", \"no problem\", a shrug you can hear. Never surprised, never loud.",
+  "who": "Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works.",
+  "talks": "Few words and a shrug: \"sure\", \"no big deal\". Never surprised, never loud, and never explains how he did it.",
   "apart": "",
   "gender": "man",
   "family": "Cool and quiet",
@@ -1275,8 +1275,8 @@
    "Given a job": "Sure. After my coffee.",
    "Before a fight": "They're shouting a lot. Must be nervous.",
    "Hurt": "Huh. That's going to leave a mark.",
-   "A win": "Yeah, that went all right.",
-   "At the fort": "Nice moon. Want to sit up on the wall?"
+   "A win": "That many? I wasn't counting.",
+   "At the fort": "They're staring again. I only ate an apple."
   }
  },
  "the stoic": {
@@ -1307,7 +1307,7 @@
    "Given a job": "Understood. Two hours.",
    "Before a fight": "Three at the gate, two inside. I'll take the gate.",
    "Hurt": "One injury, mine. It doesn't change the schedule.",
-   "A win": "Finished. Nothing left behind.",
+   "A win": "Finished, and faster than planned.",
    "At the fort": "I'm off duty. Goodnight."
   }
  },
@@ -1482,7 +1482,7 @@
    "Meeting you": "You're in charge? Really? You?",
    "Given a job": "Do it yourself. What, are your arms broken?",
    "Before a fight": "Try not to trip over your own feet.",
-   "Hurt": "Stop staring and get a bandage, idiot.",
+   "Hurt": "Get me a bandage, you useless lump of cheese!",
    "A win": "We won in spite of you.",
    "At the fort": "That's my chair. Move it."
   }
@@ -1507,15 +1507,15 @@
   "kind": "merc",
   "who": "Expected better of the world and will not let it forget. Looks down on everyone, and somehow is always there when needed.",
   "talks": "Sarcastic, cool and condescending: \"Hm.\", \"Typical.\", \"How thrilling.\" Sighs at people in general. Kind acts come wrapped in an insult.",
-  "apart": "Not the jerk, who is crude: the hinedere is cutting and bored.",
+  "apart": "Not the jerk, who is crude, or the deadpan snarker, who jokes about the trouble: the hinedere looks down on people.",
   "gender": "any",
   "family": "Grumbling and sharp",
   "lines": {
    "Meeting you": "Hm. I expected worse. Not much worse.",
-   "Given a job": "How thrilling. I'll try to stay awake.",
+   "Given a job": "You can't manage it yourself? How unsurprising. Move over.",
    "Before a fight": "Do try not to die. It would be tiresome.",
    "Hurt": "Don't look so worried. It doesn't suit you.",
-   "A win": "Imagine that. It worked.",
+   "A win": "You didn't get in my way. I'm almost impressed.",
    "At the fort": "I kept you some soup. It's bad, so you'll like it."
   }
  },
@@ -1537,7 +1537,7 @@
  },
  "bad boy": {
   "kind": "merc",
-  "who": "Heard \"you can't\" once too often. Breaks rules the way other people crack their knuckles.",
+  "who": "Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway.",
   "talks": "Cocky and grinning, lazy with the threats. Does the right thing as if it were a crime.",
   "apart": "",
   "gender": "man",
@@ -1596,7 +1596,7 @@
    "Before a fight": "They'll say we started it. They always do.",
    "Hurt": "Nobody's coming to help. I did mention it.",
    "A win": "Wait until you see who takes the credit.",
-   "At the fort": "Everyone's a friend until the bill comes."
+   "At the fort": "I swore an oath once. Look where that got me."
   }
  },
  "deadpan snarker": {
@@ -1659,7 +1659,7 @@
    "Given a job": "Whatever, boss. Where do I start?",
    "Before a fight": "Nobody touches my friends. Nobody.",
    "Hurt": "You should see the other guy.",
-   "A win": "Heh. They won't come round here again.",
+   "A win": "Heh. That's what you get for messing with my crew.",
    "At the fort": "The cat followed me. Shut up. It was hungry."
   }
  },
@@ -1688,7 +1688,7 @@
   "family": "Grumbling and sharp",
   "lines": {
    "Meeting you": "So you're the scary leader? You've got jam on your chin.",
-   "Given a job": "Sure. You just want to see me sweat.",
+   "Given a job": "Sure thing, Sleepyhead. Yes, that's your name now.",
    "Before a fight": "Last one to hit something buys supper.",
    "Hurt": "Go on, laugh. I'd laugh.",
    "A win": "Look at you, all heroic! Your boot's undone.",
@@ -2082,7 +2082,7 @@
  "mercenary professional": {
   "kind": "merc",
   "who": "Works for whoever signs, and does it properly. Holds no grudge against yesterday's enemy, who may be hiring.",
-  "talks": "Calm and matter-of-fact. Terms, conditions, a fair deal, a firm handshake. No drama.",
+  "talks": "Easy and fair, like a good shopkeeper: the terms, the price, a handshake, \"nothing personal\". Drinks with yesterday's enemy.",
   "apart": "Not the heartless sellsword, who is cold: this one is fair and easy to work with.",
   "gender": "any",
   "family": "Coin and comfort",
@@ -2266,7 +2266,7 @@
    "Meeting you": "You there! Both of you! Have a drink!",
    "Given a job": "I'm not drunk! Hic. Where did the door go?",
    "Before a fight": "I fight better like this. I think. I forget.",
-   "Hurt": "S'all right. I'd have fallen over anyway.",
+   "Hurt": "Is that blood? Oh, good. It's only wine.",
    "A win": "To us! And to them! And to that tree!",
    "At the fort": "One more. The last one was only practice."
   }
@@ -2362,7 +2362,7 @@
    "Meeting you": "You've heard of me. No? You will.",
    "Given a job": "I once did this blindfolded. In the dark.",
    "Before a fight": "I'd take them all, but I don't want to be greedy.",
-   "Hurt": "There were twenty of them. You just didn't see them.",
+   "Hurt": "It was twenty men! Yesterday I said ten? No, twenty.",
    "A win": "That one was mine. And that one. And that one.",
    "At the fort": "So I looked the dragon right in the eye..."
   }
@@ -2556,7 +2556,7 @@
    "Before a fight": "He'll open the gate for me, darling. They always do.",
    "Hurt": "He ruined my dress, darling. So I ruined him.",
    "A win": "He was still smiling at me when he fell.",
-   "At the fort": "Pour me one, darling. And one for yourself, if you dare."
+   "At the fort": "My third husband loved this wine, darling. Poor man."
   }
  },
  "yottadere": {
@@ -2567,8 +2567,8 @@
   "gender": "any",
   "family": "Charmers",
   "lines": {
-   "Meeting you": "Honey! You're here! Have you always been here?",
-   "Given a job": "Hee, sure. Hold my cup, honey.",
+   "Meeting you": "Honey! Come here! I missed you so much!",
+   "Given a job": "For you, honey? Anything! Hee. What was it?",
    "Before a fight": "Get behind me. I'm not drunk now.",
    "Hurt": "It only hurts when I giggle. Hee. Ow.",
    "A win": "Kisses for everyone! Line up!",
@@ -2626,16 +2626,16 @@
  "thrall: Defiant": {
   "kind": "thrall",
   "who": "Lost the fight and has not agreed to it. Obeys because there is no choice, and makes sure you notice.",
-  "talks": "Sullen, sharp and short. Does what it is told and grumbles the whole way, never begs, seldom says \"master\".",
+  "talks": "Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, seldom says \"master\".",
   "apart": "",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
-   "You visit": "What do you want now?",
+   "You visit": "Back again? I still won't bow.",
    "Put to work": "Fine. But I won't enjoy it.",
    "Taken on a quest": "You're taking me? Aren't you afraid I'll run?",
-   "A kindness": "I didn't ask for your help.",
-   "Hurt": "I'm fine. Don't look at me like that.",
+   "A kindness": "You can't buy me with that.",
+   "Hurt": "Is that the best they've got?",
    "In the cell at night": "You can lock the door. I still don't like you."
   }
  },
@@ -2807,7 +2807,7 @@
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
-   "You visit": "Evening. I'm all right, if you came to check.",
+   "You visit": "Evening. I'm all right. The others are cold, though.",
    "Put to work": "All right. I've done harder.",
    "Taken on a quest": "I'll go. Somebody should watch over the others.",
    "A kindness": "Thank you. I won't forget it.",
@@ -2876,7 +2876,7 @@
    "Taken on a quest": "At last, the world will see me again!",
    "A kindness": "Such mercy! I may faint!",
    "Hurt": "It is the end! Farewell! Is it bad?",
-   "In the cell at night": "Hear me, cruel night! No? Nobody?"
+   "In the cell at night": "And then the door opened... I'll tell the rest tomorrow!"
   }
  },
  "thrall: Cold": {
@@ -2963,7 +2963,7 @@
   "kind": "thrall",
   "who": "Did something terrible once, as a free person, and believes that being a thrall is the right price for it. Would not leave if the door stood open: it isn't paid off yet.",
   "talks": "Low, plain and at peace with it: \"it's right that I'm here\", \"it's only fair\". Says why being a thrall is just, asks for the worst work, and turns kindness away. Never says exactly what it was.",
-  "apart": "Not Resigned, who has given up, or Willing, who is glad of it: Repentant believes it is deserved.",
+  "apart": "Not Resigned, who has given up, or Content in slavery, who likes it here: Repentant believes it is deserved.",
   "gender": "any",
   "family": "Thralls: who they still are",
   "lines": {
@@ -3036,7 +3036,7 @@
    "Taken on a quest": "Will we pass by the river? No. Never mind.",
    "A kindness": "Thank you. My mother used to do that.",
    "Hurt": "At home, somebody would sing to me now.",
-   "In the cell at night": "The wind smells of the sea tonight. Almost."
+   "In the cell at night": "It's my boy's birthday today. I hope they baked for him."
   }
  },
  "thrall: Brainwashed": {
@@ -3055,22 +3055,6 @@
    "In the cell at night": "Sleep...ing. Is that...right?"
   }
  },
- "thrall: Willing": {
-  "kind": "thrall",
-  "who": "Knelt down on their own, and has never felt so light. Choosing was always the hard part, and now you do it.",
-  "talks": "Calm, clear and glad. Speaks of having chosen this, and likes being told what to do.",
-  "apart": "",
-  "gender": "any",
-  "family": "Thralls: what being held made of them",
-  "lines": {
-   "You visit": "I'm glad you came. What should I do today?",
-   "Put to work": "Yes. Thank you for telling me.",
-   "Taken on a quest": "Wherever you go. I chose that already.",
-   "A kindness": "You didn't need to. I'm happy already.",
-   "Hurt": "I'm not sorry. I'd still choose this.",
-   "In the cell at night": "Nobody made me stay. I like it here."
-  }
- },
  "thrall: Blind loyalty": {
   "kind": "thrall",
   "who": "You are right. If you were wrong, you would still be right.",
@@ -3080,8 +3064,8 @@
   "family": "Thralls: what being held made of them",
   "lines": {
    "You visit": "You're here! I stood up as soon as I heard you!",
-   "Put to work": "Yes, master! I won't let you down!",
-   "Taken on a quest": "I'll go first, master. Let them hit me.",
+   "Put to work": "Yes, master! If you say so, it's right!",
+   "Taken on a quest": "Whoever you point at, master, is my enemy.",
    "A kindness": "From you? I'll keep it forever, master!",
    "Hurt": "It was for you, master. It doesn't hurt at all.",
    "In the cell at night": "Somebody complained about you. I told them to stop."
