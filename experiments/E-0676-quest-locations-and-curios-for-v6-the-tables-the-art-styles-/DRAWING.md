@@ -1,6 +1,6 @@
 # Drawing the quest locations: how to go on
 
-> **STOPPED (point 2832). NOTHING IS DRAWN until the full art concept table is there.** It needs an art concept for all 4,320 rooms and 4,680 curios; about 1,750 were written, for the first set only, and they are drafts. Then a fresh reader, then the designer's yes, then the prompts, then the drawing. All pictures made before are thrown away. `draw.sh` refuses until `art-table.json` is complete (`tools/art-gate.mjs`). Where this page says otherwise, this box counts.
+> **The full art concept table is written, read and accepted (D-1103, "ypu do that"), so the first set is being drawn: `set1.py` (its first lines say how).** It takes the place of `first.py`'s `show`, `check`, `put`, `draw` and `look` and of the `words/` drafts; `first.json` still says which rows are the first set. For everything else: the same way, ids by `artprompt.py`, only on the designer's word.
 
 
 For whoever draws the rooms and curios of the 360 quest locations. Everything here has been done at least once; the settled looks are in [README.md](README.md) (rounds 10 to 13), the general art rules in [art.md](../../docs/design/art.md) and [place-art.md](../../docs/design/place-art.md).

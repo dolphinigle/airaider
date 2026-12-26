@@ -37,7 +37,7 @@ def watch(sec):
         except Exception as x: return print('ERROR', i, repr(x)[:200])
         return i, dict(look=v, floor=f, when=mt(i))
     T = [i for i in J() if has(i) and time.time() - mt(i) > 5 and (i not in S or S[i]['when'] < mt(i))]
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(4) as ex:
         for r in ex.map(go, T):
             if r: S[r[0]] = r[1]
     json.dump(S, open(P, 'w')); print(len(T), 'were waiting,', len(S), 'looked at of', sum(map(has, J())), 'drawn')
