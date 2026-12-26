@@ -1,0 +1,104 @@
+{
+ "The sunken machines": {
+  "rooms": [],
+  "curios": [
+   "broken bridge machine",
+   "rusted valve",
+   "barrel of oil",
+   "tied to a wagon wheel"
+  ]
+ },
+ "The sealed gate": {
+  "rooms": [
+   "great sealed stone door",
+   "ice cave"
+  ],
+  "curios": [
+   "lever machine",
+   "person frozen in ice"
+  ]
+ },
+ "The dwarf city": {
+  "rooms": [
+   "dwarf hall",
+   "mine lift shaft",
+   "lever and gear room"
+  ],
+  "curios": [
+   "giant padlock",
+   "blacksmith without a forge"
+  ]
+ },
+ "The great dam": {
+  "rooms": [
+   "watermill",
+   "boiler room"
+  ],
+  "curios": [
+   "broken lift",
+   "saboteur",
+   "leaking gas pipe"
+  ]
+ },
+ "The buried colossus": {
+  "rooms": [],
+  "curios": [
+   "red button",
+   "inventor with a broken machine",
+   "roped hands"
+  ]
+ },
+ "The city of gears": {
+  "rooms": [
+   "enchanted forge"
+  ],
+  "curios": [
+   "clockwork parts",
+   "ticking bomb",
+   "mad inventor",
+   "ball and chain"
+  ]
+ },
+ "The toymakers' town": {
+  "rooms": [
+   "toy shop",
+   "clockmaker's shop",
+   "giant's playroom of huge toys"
+  ],
+  "curios": [
+   "jack-in-the-box",
+   "toys"
+  ]
+ },
+ "The turret fort": {
+  "rooms": [],
+  "curios": [
+   "alarm bell",
+   "giant crossbow",
+   "box of bombs",
+   "stuck in a suit of armour"
+  ]
+ },
+ "The wizard's tower": {
+  "rooms": [
+   "wizard's study",
+   "hall of moving stairs"
+  ],
+  "curios": [
+   "flying broom",
+   "wizard's hat",
+   "person in a crystal ball or mirror"
+  ]
+ },
+ "The great clock": {
+  "rooms": [
+   "inside a clock",
+   "time-stopped room"
+  ],
+  "curios": [
+   "stopped clock",
+   "clockwork spider",
+   "tied to a chair"
+  ]
+ }
+}

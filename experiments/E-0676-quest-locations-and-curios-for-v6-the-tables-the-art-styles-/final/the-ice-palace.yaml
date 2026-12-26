@@ -1,0 +1,186 @@
+location: The ice palace
+enemy: Vampires
+land: Mountains
+rooms:
+- name: Giant ice stairway
+  concept: The foot of a giant stairway of blue ice that climbs a snowy mountain to a glittering palace far above.
+  ground: Hard flat snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ice bridge
+  concept: A deep blue crack in a glacier, with a slender arched bridge of ice crossing it further back.
+  ground: A broad snowy ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ice quarry
+  concept: A cliff of clear ice cut into giant steps, with wooden cranes, long saws and sledges standing under it.
+  ground: Flat sawn ice
+  cover: outdoors
+  holds: [fight, curio]
+- name: Palace front
+  concept: The front of a palace of blue ice, with pointed towers, frozen banners and two huge ice bats beside the doorway.
+  ground: Swept snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Frost garden
+  concept: A palace garden where every hedge, rose bush and tree is made of white frost.
+  ground: Fine white snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of frozen banners
+  concept: A narrow, very high hall with long red banners frozen stiff between pillars of ice.
+  ground: Polished blue ice
+  cover: indoors
+  holds: [fight, curio]
+- name: Ice statue gallery
+  concept: A long gallery with a row of ice statues of dancing lords and ladies in front of tall frosted windows.
+  ground: White and blue ice tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Frozen kitchen
+  concept: A low stone kitchen where everything has frozen, the soup in its kettles, the water from the pump and even the hearth fire.
+  ground: Frosty flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Frozen waterfall hall
+  concept: A round hall with a broken roof, where a great waterfall has come in and frozen on its way down.
+  ground: Smooth white ice
+  cover: half covered
+  holds: [fight, curio]
+- name: Winter bedroom
+  concept: A round bedroom of ice with a bed carved like a sleigh, heaps of white furs and pale blue lamps.
+  ground: White fur carpets
+  cover: indoors
+  holds: [fight, curio]
+- name: Wall of ice coffins
+  concept: A vast hall with walls of clear ice, in which hundreds of black coffins are frozen in rows up to the roof.
+  ground: Dark clear ice
+  cover: indoors
+  holds: [fight, boss]
+- name: Ice throne room
+  concept: A shining hall with a throne of ice as high as a house, sharp icicles spreading behind it like a crown.
+  ground: Mirror-smooth ice
+  cover: indoors
+  holds: [fight, boss]
+  classic: throne room
+curios:
+- name: Frozen fountain
+  concept: A round fountain frozen solid, with hundreds of gold coins shining inside the ice of its basin.
+  kind: thing
+  skills:
+  - [Mining, breaks up the ice with a pickaxe and picks out the coins, Work]
+  - [Alchemy, pours salt over the ice until it crumbles, Work]
+  holds: [gold]
+  rooms: [Frost garden, Palace front]
+  after: The basin is full of crushed ice, without a single coin.
+- name: Ice blocks
+  concept: Three big blocks of clear ice stacked on each other, with a small wooden box frozen inside the middle one.
+  kind: thing
+  skills:
+  - [Melee, splits the middle block with an axe, Attack]
+  - [Magic, melts a hole into the ice with a small flame, Attack]
+  holds: [loot box]
+  rooms: [Ice quarry, Frozen kitchen]
+  after: The middle block has a big hole in it, and the box is gone.
+  classic: ice blocks
+- name: Woman frozen in ice
+  concept: A tall warrior woman frozen up to her shoulders in a block of ice, with blue lips and an angry face.
+  kind: person
+  skills:
+  - [Smithing, melts the ice with a red-hot iron, Work]
+  - [Magic, thaws her with a gentle fire spell, Attack]
+  holds: [recruit]
+  rooms: [Ice bridge, Frozen waterfall hall]
+  after: She stands in a puddle with a few bits of ice around her feet, rosy and laughing, with both fists raised.
+  classic: person frozen in ice
+- name: Silver thief
+  concept: A dragonkin man in a big fur coat, kneeling at a block of ice and chiselling frozen silver goblets out of it.
+  kind: person
+  skills:
+  - [Intimidation, roars at him to drop the chisel, Angry]
+  - [Negotiation, "promises him hot soup if he gives himself up, for he is very cold", Talk]
+  holds: [captive]
+  rooms: [Ice quarry, Frozen kitchen]
+  after: He kneels there grumbling, his fur coat on back to front and its long sleeves knotted behind him like a straitjacket.
+- name: Frost crystal
+  concept: A cluster of pale blue crystals as high as a person, growing out of a rock and glowing with cold.
+  kind: thing
+  skills:
+  - [Mining, breaks the crystals off at the root, Work]
+  - [Crafting, saws them off one by one and wraps them in cloth, Work]
+  holds: [material]
+  rooms: [Ice bridge, Frozen waterfall hall]
+  after: Only short grey stumps are left on the rock, and the glow is gone.
+  classic: frost crystal
+- name: Frozen feast
+  concept: A long table with a roast goose, pies and cakes on it, all frozen hard and white with frost.
+  kind: thing
+  skills:
+  - [Cooking, picks out what will still taste good and packs it up, Work]
+  - [Survival, packs the food into bags of snow so that it stays fresh, Work]
+  holds: [goods]
+  rooms: [Frozen kitchen, Hall of frozen banners]
+  after: The table is empty except for a few frosty plates.
+- name: Crowned ice lady
+  concept: An ice statue of a proud lady, wearing a real golden crown that is frozen to her hair.
+  kind: thing
+  skills:
+  - [Artistry, carves the crown free with a fine chisel, Work]
+  - [Roguery, "warms the crown with a candle and slips it off", Work]
+  holds: [valuable item]
+  rooms: [Ice statue gallery, Winter bedroom]
+  after: The ice lady stands there without her crown, the top of her head flat.
+- name: Hot bath tub
+  concept: A big round wooden tub full of steaming hot water, with towels over its edge.
+  kind: thing
+  skills:
+  - [Doctor, "warms everyone's frozen hands and feet and binds their wounds", "Work, then all Rest"]
+  - [Nature, throws in healing herbs and lets everyone bathe, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Winter bedroom, Ice statue gallery]
+  after: The water is cold and grey, and the wet towels lie in a heap against the tub.
+- name: Fire bowl
+  concept: A wide iron bowl on three legs with a bright fire in it, and a bundle of unlit torches leaning on it.
+  kind: thing
+  skills:
+  - [Survival, "lights a torch for everyone, for vampires fear fire", Work]
+  - [Spirit, blesses the fire and lights a holy torch for everyone, Work]
+  holds: [next fight easier]
+  rooms: [Palace front, Hall of frozen banners]
+  after: Only embers are left in the bowl, and the torches are gone.
+- name: Freezing wind head
+  concept: A giant head carved out of ice, with puffed cheeks, blowing a storm of snow out of its open mouth.
+  kind: thing
+  skills:
+  - [Athletics, rolls a huge snowball into its mouth, Work]
+  - [Nature, "turns the wind around, so that the mouth fills up with snow", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Giant ice stairway, Frost garden]
+  after: Its mouth is stuffed full with one big ball of snow, and no wind comes out.
+- name: Watching mirror
+  concept: A tall mirror of ice in a silver frame, with a pale vampire's face looking out of it and spying on the squad.
+  kind: thing
+  skills:
+  - [Tailoring, sews it a thick cover that fits tightly, Work]
+  - [Athletics, jumps up and throws a thick cloth over it, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Winter bedroom, Ice statue gallery, Hall of frozen banners]
+  after: A thick grey cloth covers the whole mirror.
+- name: White bear guard
+  concept: A huge white bear with red eyes and frost in its fur, standing on its hind legs with its jaws wide open.
+  kind: animal
+  skills:
+  - [Animal Handling, feeds it fish out of the hand until it is friendly, Work]
+  - [Cooking, fries it a big pan of fish, Work]
+  holds: ["danger: one injury"]
+  rooms: [Giant ice stairway, Palace front]
+  after: It lies asleep on its full belly, with a few fish bones in front of its nose.
+- name: Frozen gate
+  concept: A silver double gate between two posts of ice, frozen shut under a thick sheet of ice.
+  kind: thing
+  skills:
+  - [Ranged, shoots fire arrows into the ice until it melts, Attack]
+  - [Magic, melts the ice with a wave of fire, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Giant ice stairway, Ice bridge, Hall of frozen banners]
+  after: Both wings of the gate stand wide open, wet and free of ice.

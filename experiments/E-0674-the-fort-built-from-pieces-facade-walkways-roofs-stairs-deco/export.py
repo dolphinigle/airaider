@@ -2,7 +2,7 @@
 kit.json: piece -> [width, height, ax, ay] in page units (a room is 1440 x 720, a column 1660, a storey 784); (ax, ay) is the point of the piece that sits on its place. alive: each roof's chimneys [x, y] and lit windows [x, y, glow]. How the pieces go together: page4.html (layout) and docs/design/scene-art.md, "The fort's pieces"."""
 import sys, os, json, re, shutil; import cut as C
 O = C.H + '/raw/page/k'; A = os.path.realpath(C.H + '/../../../assets/v6/fort'); t = int(sys.argv[1]); K = {**json.load(open(C.H + '/raw/kit/kit.json')), **json.load(open(C.H + '/raw/kit/kit3.json'))}
-PER = r'(brace-(a|deep)$|edge-|walk-end|foot-|wall-|lamp-|newel|rail-|wrap-[12]$|crown-|slope-|vale-|stair-1$|curb-[ab]$|deck-[ab]$|pal-wide|fence|woodpile)'; ALL = r'(decor-[01367]$|cloth|flag$|floor|rim-lip|heap-|tuft|turf-|bush|clump)'
+PER = r'(brace-(a|deep)$|edge-(u|d|f|deck|curb|rail-r)|wall-|lamp-|newel|rail-r|crown-5w|wrap-[12]$|crown-|slope-|vale-|stair-1$|curb-[ab]$|deck-[ab]$|pal-wide|fence|woodpile)'; ALL = r'(decor-[01367]$|cloth|flag$|floor|rim-lip|heap-|tuft|turf-|bush|clump)'
 def put(d, names, extra={}):
     os.makedirs(f'{A}/{d}', exist_ok=True); k = {}; [os.remove(f'{A}/{d}/{x}') for x in os.listdir(f'{A}/{d}')]   # this script's own folder, written whole each time
     for n in names: f = ('t%d-' % t if t > 1 and d != 'shared' else '')+n; shutil.copy(f'{O}/{f}.webp', f'{A}/{d}/{n}.webp'); k[n] = K[f]

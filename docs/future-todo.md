@@ -1188,11 +1188,13 @@ The designer, verbatim: "add note for v6: allow demolishing foundation as long a
 
 ## FT-141 — v6: a woodcut of its own behind each building's sheet
 
-**Status:** to draw · **Reported:** 2026-12-26 (D-1103 point 2750)
+**Status:** to draw, by another session, not the concept-art one · **Reported:** 2026-12-26 (D-1103 point 2750)
 
 The designer: "pls add todo to draw the woodchips too" (Claude's reading: the woodcuts).
 
 - **What it is:** the engraved drawing behind the facts on a building's great sheet, at 27% (concept-art.md, "The production buildings on paper": "Each building has its own strip and woodcut"). It says what the building does: an ox and plough for the farm, anvil and forge for the smithy, a wagon of gifts for the Embassy.
 - **Have their own:** Farm, Smithy, Embassy. **To draw: the other 50.** Until then the inside-building screens borrow the end-of-week paper's (E-0669 `raw/pics/dr-w-*.png`: store, captives, control, Prestige, quest, skill, mood); which building uses which: E-0678 `mock/assets.py`.
 - **How:** on Codex, the farm's as the reference (E-0675 `raw/pics/wc-farm.png`, prompts `wc-*.txt`); `parts.py` `woodcut()` colours it in three inks and clears the paper. Glow behind the text stays (point 2683).
+- **Not this:** the carved strips beside the sheets are done for all 53 (point 2736, `docs/img/concept-art/building-strips/`).
+- **Where they go:** `raw/pics/wc-<building>.png` in E-0675's folder; then the building's line in E-0678 `mock/assets.py` (`hall(...)` or `need(...)`: its `cut` names the borrowed one) and its accepted picture in `docs/img/concept-art/screens/` saved again.
 - **First:** a table with one plain sentence a building (docs/design/tables.md), then the size, why and price to the designer (point 2673), then one picture, then the rest.

@@ -1,0 +1,461 @@
+{
+ "location": "The black woods",
+ "enemy": "Vampires",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Black pine road",
+   "concept": "A straight dirt road between two walls of tall black pines, with iron lanterns on posts along its edge.",
+   "ground": "Packed dark dirt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Woodcutters' clearing",
+   "concept": "A wide clearing full of tree stumps, with stacks of black logs and a small open tool shed.",
+   "ground": "Short grass and sawdust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black stream",
+   "concept": "A stream of dark water winding between mossy rocks and bare roots, with a log bridge further back.",
+   "ground": "A flat mossy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wolf rocks",
+   "concept": "Grey boulders piled up as high as a tower, with deep claw marks on them and a dark den below.",
+   "ground": "Bare flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hunting towers",
+   "concept": "Three wooden lookout huts on high stilts between the pines, with long ladders and red flags.",
+   "ground": "Fallen pine needles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lodge yard",
+   "concept": "The front of a big hunting lodge of black timber, with antlers over every window and two stone wolves at the door.",
+   "ground": "Raked gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wolf kennels",
+   "concept": "A long stone shed with a row of iron-barred kennels, each big enough for a bear, with straw and gnawed bones inside.",
+   "ground": "Straw on flagstones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "kennels"
+  },
+  {
+   "name": "Lodge smokehouse",
+   "concept": "A narrow, high room black with soot, with hams and whole deer hanging in rows above glowing ash pits.",
+   "ground": "Sooty bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hunters' weapon room",
+   "concept": "A low timber room with crossbows, boar spears and nets covering its walls, and a row of muddy boots.",
+   "ground": "Worn floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Trophy room",
+   "concept": "A high panelled room with hundreds of stuffed heads on its walls, from small deer up to a dragon.",
+   "ground": "Dark polished floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "trophy room"
+  },
+  {
+   "name": "Antler hall",
+   "concept": "A long log hall with chandeliers made of antlers, a feast table and a fireplace as big as a cart.",
+   "ground": "Broad oak floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hunt master's bedroom",
+   "concept": "A dark, rich bedroom with a carved black coffin where the bed should be, on a heap of furs between two giant stuffed bears.",
+   "ground": "Thick dark carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Baited bear trap",
+   "concept": "A big iron bear trap standing wide open, with a fat purse of gold coins lying between its teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "springs the trap with a long stick, as hunters do",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots at the plate in the middle, and the trap snaps shut",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Black pine road",
+    "Black stream"
+   ],
+   "after": "The jaws of the trap are snapped shut, and the purse is gone."
+  },
+  {
+   "name": "Box in the roots",
+   "concept": "A small iron box held tight between the thick roots of an old tree stump.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the roots off with a pickaxe",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "bends the roots apart and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Woodcutters' clearing",
+    "Black stream"
+   ],
+   "after": "The roots of the stump are broken apart, with an empty hole where the box was."
+  },
+  {
+   "name": "Sorry werewolf",
+   "concept": "A werewolf man in a torn shirt and trousers, sitting on a log with drooping ears, chicken feathers all around him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that everybody deserves a second chance",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "gives him calming drops for the nights of the full moon",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Wolf rocks",
+    "Wolf kennels"
+   ],
+   "after": "He sits up straight on the log with pricked ears, a toothy smile and a travel bag on his back.",
+   "classic": "werewolf with regrets"
+  },
+  {
+   "name": "Vampires' huntress",
+   "concept": "A proud elf woman in the red coat of the vampires' hunt, sitting on a crate and mending a big net.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind her and pulls the net over her",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she gives up, and ties her into her net",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Hunting towers",
+    "Hunters' weapon room"
+   ],
+   "after": "She sits on the crate with a sour face, her wrists roped together and her own net wrapped tightly around her."
+  },
+  {
+   "name": "Bleeding pine",
+   "concept": "The broken trunk of a black pine, twice as high as a person, with shining blood-red resin running down it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "softens the resin with spirits and fills it into jars",
+     "Work"
+    ],
+    [
+     "Nature",
+     "cuts the bark at the right places and catches the resin",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Black pine road",
+    "Woodcutters' clearing"
+   ],
+   "after": "The trunk is pale and dry, with a few clean cuts in its bark and no resin left."
+  },
+  {
+   "name": "Rack of furs",
+   "concept": "A wooden rack hung with thick wolf, fox and bear furs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "picks out the good furs and sews them into bundles",
+     "Work"
+    ],
+    [
+     "Survival",
+     "rolls them up tightly with salt, so that they keep",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Lodge yard",
+    "Lodge smokehouse"
+   ],
+   "after": "The rack is bare."
+  },
+  {
+   "name": "Monster book",
+   "concept": "A fat book with brown fur, yellow eyes and sharp teeth, growling on a wooden reading stand, held by a chain.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its back until it purrs and lets itself be carried",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads its title aloud, and it obeys and falls shut",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Trophy room",
+    "Hunters' weapon room"
+   ],
+   "after": "The reading stand is empty, with the open chain hanging from it.",
+   "classic": "monster book"
+  },
+  {
+   "name": "Hunters' stew",
+   "concept": "A black pot of thick deer stew steaming over a small fire, with a ladle and wooden bowls beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "seasons the stew and serves everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "stirs in fresh healing herbs from the woods",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Hunting towers",
+    "Lodge smokehouse"
+   ],
+   "after": "The pot is scraped clean over cold ashes, and the bowls are empty."
+  },
+  {
+   "name": "Barrel of boar spears",
+   "concept": "An open barrel full of long boar spears with rusty points.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "grinds the points sharp and gives everyone a spear",
+     "Work"
+    ],
+    [
+     "Melee",
+     "picks the best spears and shows everyone how to use one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Lodge yard",
+    "Hunters' weapon room"
+   ],
+   "after": "The barrel is empty except for one broken spear."
+  },
+  {
+   "name": "Loose log stack",
+   "concept": "A high stack of heavy logs held back by one frayed rope, about to roll down.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "ties the stack fast with new ropes",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pushes the logs back and pulls new ropes tight",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Woodcutters' clearing",
+    "Black pine road"
+   ],
+   "after": "Three thick new ropes hold the stack tightly together."
+  },
+  {
+   "name": "Black owl",
+   "concept": "A huge black owl with glowing red eyes on a dead stump, its beak open to hoot the alarm.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Magic",
+     "puts it to sleep with a spell",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "hums a lullaby until its eyes fall shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Hunting towers",
+    "Black stream",
+    "Trophy room"
+   ],
+   "after": "It sleeps on the stump with its head under its wing."
+  },
+  {
+   "name": "Chained werewolf",
+   "concept": "A snarling grey werewolf with red eyes, chained to an iron post, its long claws stretched out.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Intimidation",
+     "roars back even louder until it cowers",
+     "Angry"
+    ],
+    [
+     "Animal Handling",
+     "calms it with a low voice and slow hands",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Wolf kennels",
+    "Wolf rocks"
+   ],
+   "after": "It lies curled up at the foot of the post, its ears flat and its claws tucked in.",
+   "classic": "chained werewolf"
+  },
+  {
+   "name": "Fallen black pine",
+   "concept": "A huge fallen pine with thick branches and torn-up roots, lying right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "chops a way through with an axe",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "saws a piece out of the trunk and rolls it aside",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Black pine road",
+    "Wolf rocks",
+    "Lodge yard"
+   ],
+   "after": "The trunk is cut in two, with a gap in the middle wide enough to walk through."
+  }
+ ]
+}

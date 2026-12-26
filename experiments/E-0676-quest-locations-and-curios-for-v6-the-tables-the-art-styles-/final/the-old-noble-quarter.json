@@ -1,0 +1,460 @@
+{
+ "location": "The old noble quarter",
+ "enemy": "Vampires",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Broken avenue gate",
+   "concept": "A tall rusty iron gate hanging from one hinge between two stone griffins, with an avenue of dead trees behind it.",
+   "ground": "Cracked paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of ruined mansions",
+   "concept": "A wide street of once grand mansions with broken balconies, empty windows and grass on their roofs.",
+   "ground": "Mossy cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dry horse fountain",
+   "concept": "A small round square with a big dry fountain of three marble horses, weeds growing out of its basin.",
+   "ground": "Flat round cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead rose garden",
+   "concept": "A garden of dead black rose bushes in long rows, with leaning iron arches and a small white pavilion.",
+   "ground": "Dry brown grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "rose garden"
+  },
+  {
+   "name": "Old coach house",
+   "concept": "A dim brick coach house with a row of grand black coaches, grey with dust and missing their wheels.",
+   "ground": "Oil-stained stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Roofless staircase hall",
+   "concept": "The entrance hall of a mansion, open to the sky, with two curving marble stairs that lead up to nothing.",
+   "ground": "Chipped white marble",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Burnt dining room",
+   "concept": "A dining room black with soot, with a long table still set for thirty guests and a melted chandelier.",
+   "ground": "Charred floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ruined library",
+   "concept": "A library three floors high with leaning shelves, its books spilled down in heaps against the walls.",
+   "ground": "Faded green carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Scratched portrait gallery",
+   "concept": "A long red gallery of family portraits in golden frames, every face scratched out.",
+   "ground": "Cracked checkered tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Broken attic",
+   "concept": "A wide attic under big holes in the roof, full of old trunks, hat boxes and broken chairs.",
+   "ground": "Grey dusty boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ruined theatre",
+   "concept": "A small private theatre with a torn red curtain, a painted moon on its stage and golden boxes falling off the walls.",
+   "ground": "Bare wooden boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Family tomb",
+   "concept": "A round marble tomb with coffins in niches all the way up its walls, and the statue of a winged knight above them.",
+   "ground": "Polished grey marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Golden coach",
+   "concept": "A nobleman's broken coach, its doors and roof covered with plates of real gold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "takes the gold plates off with a hammer and pincers",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chips the gold off with a small pickaxe, piece by piece",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Old coach house",
+    "Street of ruined mansions"
+   ],
+   "after": "The coach is bare grey wood, without a speck of gold."
+  },
+  {
+   "name": "Stopped grandfather clock",
+   "concept": "A tall old clock that has stopped just before twelve, with a small locked box behind the glass of its case.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "mends the works, and at twelve the case springs open",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows such clocks, and turns the hands to twelve to open the case",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Burnt dining room",
+    "Scratched portrait gallery"
+   ],
+   "after": "The hands show twelve, the glass door stands open and the box is gone."
+  },
+  {
+   "name": "Last of the family",
+   "concept": "A handsome elf man in a worn velvet coat full of holes, sitting on a suitcase with the family sword on his knees.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "mends his coat, so that he dares to go out into the world again",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him that the company can be his new family",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Roofless staircase hall",
+    "Dry horse fountain"
+   ],
+   "after": "He sits up proudly on the suitcase, smiling, with the sword over his shoulder."
+  },
+  {
+   "name": "Jewel thief",
+   "concept": "A catfolk woman in tight black clothes, kneeling on a red carpet and holding a big diamond up to the light.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "sneaks up from behind and rolls her up in the carpet",
+     "Walk"
+    ],
+    [
+     "Athletics",
+     "grabs the edge of the carpet and rolls her up in it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Scratched portrait gallery",
+    "Broken attic"
+   ],
+   "after": "She is rolled up tightly in the carpet with a rope around it, only her annoyed face and her feet looking out.",
+   "classic": "jewel thief; rolled in a carpet"
+  },
+  {
+   "name": "Blood rose",
+   "concept": "A black thorny rose bush with a single huge red rose, dark drops falling from its petals.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts the rose below the third thorn so that it stays fresh",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "cuts the rose off and seals it in a glass",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Dead rose garden",
+    "Dry horse fountain"
+   ],
+   "after": "The rose is gone, and the black bush has only a cut stem at its top.",
+   "classic": "blood rose"
+  },
+  {
+   "name": "Cupboard of fine china",
+   "concept": "A tall cupboard leaning on three legs, full of painted plates, cups and teapots.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "picks out the pieces that a master has painted",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "wraps every piece in soft cloth and ties it all up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Burnt dining room",
+    "Broken attic"
+   ],
+   "after": "The cupboard is empty except for a few cracked cups."
+  },
+  {
+   "name": "Locked writing desk",
+   "concept": "An elegant writing desk with golden feet, old letters all over it and one locked drawer.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock with a hairpin",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "takes the little lock apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Ruined library",
+    "Broken attic"
+   ],
+   "after": "The drawer hangs open and empty, and the letters lie pushed aside.",
+   "classic": "writing desk with a locked drawer"
+  },
+  {
+   "name": "Little herb glasshouse",
+   "concept": "A little glasshouse on a stone base, as high as a person's chest, full of fresh green healing herbs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "lays the right leaves on everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "picks the herbs and brews a strong tea for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Dead rose garden",
+    "Roofless staircase hall"
+   ],
+   "after": "Its glass door is open, and only short cut stems are left inside."
+  },
+  {
+   "name": "Vampire family tree",
+   "concept": "A big painted tree on an easel with little portraits on its branches, many of them with fangs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the family's old stories, and marks who fears what",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "studies the painted faces, and marks who hides a bad eye or a stiff arm",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Ruined library",
+    "Scratched portrait gallery"
+   ],
+   "after": "Every face with fangs has a thick circle of white chalk around it."
+  },
+  {
+   "name": "Leaning column",
+   "concept": "A cracked marble column, twice as high as a person, leaning so far that it will fall at the next step.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "props it up with beams, as in a mine",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pushes it back and sets two beams against it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Roofless staircase hall",
+    "Broken avenue gate"
+   ],
+   "after": "The column stands straight, held by two strong beams."
+  },
+  {
+   "name": "Shouting front door",
+   "concept": "A front door standing in its frame without a house, its bronze knocker, an angry man's face, shouting for the masters.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "tells it politely that the squad is expected for tea",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "shouts back until it is too frightened to speak",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Broken avenue gate",
+    "Street of ruined mansions"
+   ],
+   "after": "The bronze face has its eyes shut and bites quietly on its own ring."
+  },
+  {
+   "name": "Black panther",
+   "concept": "A black panther with red eyes and a jewelled collar, lying on a torn velvet bench and showing its teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches it behind the ears until it purrs",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "throws it a well-roasted leg of mutton",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Burnt dining room",
+    "Ruined library",
+    "Old coach house"
+   ],
+   "after": "It lies on its back on the bench, fast asleep, with its paws in the air."
+  },
+  {
+   "name": "Fallen balcony",
+   "concept": "A stone balcony that has crashed down, lying across the way in big blocks with its bent iron railing on top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "lifts the blocks aside with a spell",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "breaks a way through with a great hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Street of ruined mansions",
+    "Broken avenue gate",
+    "Dead rose garden"
+   ],
+   "after": "The blocks lie in two heaps with a clear path between them."
+  }
+ ]
+}

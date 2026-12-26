@@ -58,7 +58,11 @@ Checks: `look2.cjs` (hall.html) and `look.cjs` clean but for the known 5 x 9 px 
 
 **Accepted (point 2750):** "looks fine now. pls add todo to draw the woodchips too". All pictures saved, `screens/building-5` to `-17`.
 
-**Upgrades with their materials, a demo on the Tavern (waiting for the designer's word).** "yes upgrade should show materials no??? it didnt?"; "can you demo one first". `BLD.tavern.cost` in `buildings.js`: v5's own (nodeCost and materialUnits, rounded up). An upgrade not yet bought stands taller: its icon, the gold, then each material with how many, red when the stock is short; the next tier's materials stand under its button. Bought ones stay small. A press takes the goods too. If accepted: the same for every building's menu, the farm, smithy and Embassy too, and the price on a plate for sale.
+**Upgrades with their materials (points 2751, 2754): accepted, in every building.** First a demo on the Tavern, then "looks good. but i think no need to show the upgrade costs for the ones you havent unlocked yet". One piece for all: `mock/play/ups.js` (look and rules), `costs.js` (v5's own prices, nodeCost and materialUnits rounded up: `mock/costs.mts`, run it again when v5's prices change), `art-mats.js` (`assets.py mats`, which also copies all three to E-0675 and E-0673). Prices typed by hand in the data are overwritten by v5's. A press takes the goods too. *In the pictures only:* the stocks. The smithy has up to seven upgrades in a tier: narrower tiles and a smaller tier picture there. "1" on V and VI is a blueprint.
+
+Checks: `node mock/ups-check.cjs 0|1|2|3` (13 menus, tiers I to IV, as shown and with everything still to buy: 104 views): nothing out of its row or tile, no cost on what is locked. Bought one in five kinds of page: gold and goods went down right. Haiku on six menus: the rule holds in all; the rugs' and velvet's bolts look alike when small.
+
+**The Market (point 2756):** a first round in this frame, a building at a time or every good laid out; the designer: "market should be its own menu i think, theres way too many goods" (point 2757). It is [E-0679](../E-0679-the-market-as-a-menu-of-its-own-all-its-goods-on-one-sheet-c/README.md) now, off this page; `mock/costs.mts` knows its upgrades.
 
 ## Next
 

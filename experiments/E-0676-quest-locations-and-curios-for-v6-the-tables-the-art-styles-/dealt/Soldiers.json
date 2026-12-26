@@ -1,0 +1,105 @@
+{
+ "The forest camp": {
+  "rooms": [],
+  "curios": [
+   "war horse",
+   "enemy uniforms to wear",
+   "enemy cook",
+   "stew pot",
+   "tied to a post"
+  ]
+ },
+ "The border wall": {
+  "rooms": [
+   "castle wall top",
+   "snowy pass"
+  ],
+  "curios": [
+   "barrel of arrows",
+   "enemy messenger",
+   "rope from shoulders to knees"
+  ]
+ },
+ "The siege tunnels": {
+  "rooms": [
+   "collapsed tunnel"
+  ],
+  "curios": [
+   "gunpowder barrel with a burning fuse",
+   "saboteur",
+   "cave-in with a hand cart"
+  ]
+ },
+ "The river crossing": {
+  "rooms": [
+   "river ford"
+  ],
+  "curios": [
+   "enemy's supplies to spoil",
+   "wounded enemy",
+   "scout up to the knees in mud"
+  ]
+ },
+ "The desert fort": {
+  "rooms": [],
+  "curios": [
+   "telescope to see the enemy",
+   "last guard at the post",
+   "campfire",
+   "ball and chain"
+  ]
+ },
+ "The besieged city": {
+  "rooms": [
+   "siege camp"
+  ],
+  "curios": [
+   "battering ram",
+   "barricade",
+   "last survivor behind a barricade"
+  ]
+ },
+ "The occupied town": {
+  "rooms": [
+   "town hall"
+  ],
+  "curios": [
+   "notice board with wanted posters",
+   "spy",
+   "war supplies",
+   "stocks"
+  ]
+ },
+ "The star fort": {
+  "rooms": [
+   "gun deck",
+   "war room with a map table"
+  ],
+  "curios": [
+   "enemy officer",
+   "enemy's battle map"
+  ]
+ },
+ "The soldiers' abbey": {
+  "rooms": [
+   "stables",
+   "barracks"
+  ],
+  "curios": [
+   "bandaged field hospital cot",
+   "fresh bread",
+   "hood over the head"
+  ]
+ },
+ "The endless battlefield": {
+  "rooms": [
+   "trench",
+   "old battlefield"
+  ],
+  "curios": [
+   "deserter",
+   "catapult",
+   "wrapped in own curtain or flag"
+  ]
+ }
+}

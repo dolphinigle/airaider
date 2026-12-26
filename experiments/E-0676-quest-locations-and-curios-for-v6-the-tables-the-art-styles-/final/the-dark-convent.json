@@ -1,0 +1,459 @@
+{
+ "location": "The dark convent",
+ "enemy": "Vampires",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Convent wall",
+   "concept": "A long, high wall of bare grey stone with one small iron door, a bell rope and a row of stone ravens on top.",
+   "ground": "A dry dirt path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black herb garden",
+   "concept": "A walled garden with square stone beds of black herbs, leaning bean poles and a dead apple tree.",
+   "ground": "Raked earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Nuns' graveyard",
+   "concept": "Rows of small iron crosses on low mounds under tall dark cypress trees, some of the mounds dug open.",
+   "ground": "Thin dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black cloister",
+   "concept": "A square cloister with rows of slender black arches around a small court with a dry stone basin.",
+   "ground": "Black and grey flagstones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "monastery cloister"
+  },
+  {
+   "name": "Nuns' dining hall",
+   "concept": "A long plain white hall with bare wooden tables, tin plates and a high reading pulpit on the wall.",
+   "ground": "Scrubbed stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Convent brewhouse",
+   "concept": "A warm vaulted brewhouse with three huge copper kettles, bunches of dried herbs and shelves of green bottles.",
+   "ground": "Damp red bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Nuns' writing room",
+   "concept": "A narrow room of slanted writing desks with red ink, goose feathers and big books on chains.",
+   "ground": "Ink-stained floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Coffin dormitory",
+   "concept": "A long bare bedroom with two rows of iron beds, a neat black coffin with a pillow lying on each one.",
+   "ground": "Swept bare boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Locked cells",
+   "concept": "A dark corridor with a row of heavy cell doors, each with a small barred window and three big locks.",
+   "ground": "Cold grey stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "prison cells"
+  },
+  {
+   "name": "Bell tower",
+   "concept": "The inside of a square bell tower, with thick ropes hanging down from the dark and broken beams along the walls.",
+   "ground": "Dusty stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bone chapel",
+   "concept": "A small chapel built out of bones, with walls of skulls, arches of ribs and a chandelier of arm bones.",
+   "ground": "White stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Red window church",
+   "concept": "A high dark church with one huge round red window over a black altar, its light falling over the empty benches.",
+   "ground": "Red-lit stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Offering box",
+   "concept": "A wooden offering box like a little church on a post, so full that gold coins stick out of the slot in its roof.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "opens the little church door with a bent wire",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "unscrews the roof and lifts it off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Convent wall",
+    "Black cloister"
+   ],
+   "after": "The little church stands open and empty on its post."
+  },
+  {
+   "name": "Fallen bell",
+   "concept": "A huge cracked bronze bell that has fallen from its tower, the corner of a small iron box looking out from under it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the edge of the bell and kicks the box out",
+     "Work"
+    ],
+    [
+     "Mining",
+     "levers the edge up with a pickaxe and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bell tower",
+    "Black cloister"
+   ],
+   "after": "The bell stands there with nothing under its edge but a small dark gap."
+  },
+  {
+   "name": "Kind nun",
+   "concept": "A smiling nun with a healer's bag on her knees, sitting in a tall iron cage for helping the wrong people.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the bars of the door, so that it swings open",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "picks the lock of the cage",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Locked cells",
+    "Nuns' dining hall"
+   ],
+   "after": "She stands in the open door of the cage with her bag over her shoulder and her sleeves rolled up.",
+   "classic": "kind nun"
+  },
+  {
+   "name": "Fake priest",
+   "concept": "A sly man in a crooked priest's robe with playing cards in his belt, leaning on a wooden pillory and counting stolen coins.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "asks him for a simple prayer, and he does not know one",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to put his own head in the pillory",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Black cloister",
+    "Convent wall"
+   ],
+   "after": "He stands locked in the pillory by his neck and both wrists, with a sour face and the coins at his feet.",
+   "classic": "fake priest; pillory"
+  },
+  {
+   "name": "Weeping statue",
+   "concept": "A white marble statue of a praying woman, with hard red tears like rubies all down her cheeks and robe.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "loosens the red tears with a few drops of acid",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "picks them off with a needle and threads them on a string",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Nuns' graveyard",
+    "Black herb garden"
+   ],
+   "after": "Her face and robe are white and clean, without a single red tear."
+  },
+  {
+   "name": "Herb liqueur still",
+   "concept": "A round copper still on a small stove, its long bent pipe dripping green liqueur into a big glass jug.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes it, sweetens it with honey and fills it into bottles",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "finishes the last round and fills it into bottles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Convent brewhouse",
+    "Nuns' dining hall"
+   ],
+   "after": "The stove is cold, the pipe is dry, and the glass jug is empty."
+  },
+  {
+   "name": "Cursed chalice",
+   "concept": "A golden chalice with rubies on a small stone altar, black smoke creeping out of it like fingers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "prays over it until the curse breaks",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "breaks the curse with a counter spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Nuns' writing room",
+    "Coffin dormitory"
+   ],
+   "after": "The small altar is bare, and the smoke is gone."
+  },
+  {
+   "name": "Straw beehives",
+   "concept": "Three round straw beehives on a wooden bench, golden honey running out of them and a few bees on top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calms the bees with smoke, and everyone eats their fill of honey",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "spreads honey on everyone's wounds, for it heals them",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Black herb garden",
+    "Nuns' graveyard"
+   ],
+   "after": "The hives are scraped clean of honey, with a few bees still sitting on them."
+  },
+  {
+   "name": "Holy water basin",
+   "concept": "A stone basin on a short pillar, full to the edge with clear, softly glowing water.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses everyone's weapons with it, for it burns vampires",
+     "Work"
+    ],
+    [
+     "Survival",
+     "fills a bottle for everyone to throw at the vampires",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Bell tower",
+    "Nuns' dining hall"
+   ],
+   "after": "The basin is dry, and its glow is gone."
+  },
+  {
+   "name": "Black candles",
+   "concept": "A tall iron stand with nine black candles, burning with purple flames and giving off thick purple smoke.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the burning wicks off one after the other",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "blows them all out with a gust of wind",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Nuns' writing room",
+    "Coffin dormitory"
+   ],
+   "after": "All nine candles are out, and the air around them is clear."
+  },
+  {
+   "name": "Vampire abbess",
+   "concept": "A pale abbess with fangs, kneeling on a prayer bench and reading loudly from a black book to call up the dead.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "sings so loudly and badly that she gives up",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "promises her that the squad will be gone by evening",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Nuns' writing room",
+    "Bell tower"
+   ],
+   "after": "She kneels there in silence with her lips pressed together and both hands on the closed book."
+  },
+  {
+   "name": "Grabbing grave",
+   "concept": "A small mound of earth with an iron cross, and a big grey hand reaching out of it for the next ankle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "hits the hand until it pulls back",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "gives the dead one peace with a holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Nuns' graveyard",
+    "Convent wall"
+   ],
+   "after": "The hand is gone, and the earth of the mound is closed and smooth."
+  },
+  {
+   "name": "Sealed double door",
+   "concept": "A black double door standing in its stone frame, closed with crossed chains and seven big red wax seals.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the words on the seals in the right order and they break",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts through the chains and breaks the seals",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Convent brewhouse",
+    "Locked cells",
+    "Nuns' dining hall"
+   ],
+   "after": "Both doors stand wide open, with the chains and broken red wax on the ground."
+  }
+ ]
+}

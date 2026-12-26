@@ -1,0 +1,186 @@
+location: The shuttered town
+enemy: Vampires
+land: Settlement
+rooms:
+- name: Garlic town gate
+  concept: A stone gate tower at the foot of a steep town, with strings of garlic as thick as ship's ropes hung across it.
+  ground: A packed dirt road
+  cover: outdoors
+  holds: [fight, curio]
+- name: Steep street
+  concept: The foot of a steep street of steps, with narrow tall houses on both sides and every shutter closed.
+  ground: Flat grey cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Garlic market
+  concept: A market square whose stalls sell nothing but garlic, in heaps, baskets, wreaths and long white braids.
+  ground: Swept paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Crooked lane
+  concept: A dark narrow lane where the crooked upper floors nearly touch, with a chalk sun drawn on every door.
+  ground: Narrow worn cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Silver smithy
+  concept: An open-fronted smithy with a glowing forge, and silver spoons, knives and arrowheads hanging in long rows.
+  ground: Black packed earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Boarded-up tavern
+  concept: A low tavern with its windows nailed shut with table tops, garlic on every beam and one lamp burning.
+  ground: Scrubbed floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Townsfolk's shelter
+  concept: A big vaulted cellar where the whole town sleeps, with rows of straw beds, candles and heaps of blankets.
+  ground: Clean stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Chimney roofs
+  concept: A flat roof among a sea of steep red roofs and smoking chimneys, with plank bridges between them.
+  ground: Flat roof tiles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Coffin maker's yard
+  concept: A wooden yard with new coffins stacked as high as houses, and a sign shaped like a coffin.
+  ground: Yellow wood shavings
+  cover: outdoors
+  holds: [fight, curio]
+- name: Chained graveyard
+  concept: A hillside graveyard where every grave is wrapped in heavy chains and padlocks, under bare old trees.
+  ground: Short grey grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Town hall
+  concept: A high council hall with a long judges' table, faded town flags and all its tall windows bricked up.
+  ground: Old oak boards
+  cover: indoors
+  holds: [fight, boss]
+- name: Clock tower coffin
+  concept: The inside of the clock tower, with brass wheels as big as houses turning slowly around a black coffin.
+  ground: A wide wooden platform
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Straw vampire
+  concept: A straw vampire on a post, with a black cape and paper fangs, gold coins shining through a torn seam.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the seams and shakes the coins out of the straw, Work]
+  - [Melee, slashes its belly open, Attack]
+  holds: [gold]
+  rooms: [Garlic town gate, Garlic market]
+  after: The straw vampire hangs limp on its post with an open belly and a heap of straw at its feet.
+- name: Box in the well
+  concept: A round stone well with a little roof, a small locked box hanging on its rope just out of reach.
+  kind: thing
+  skills:
+  - [Athletics, leans far out over the edge and grabs the box, Work]
+  - [Crafting, mends the broken crank and winds the box up, Work]
+  holds: [loot box]
+  rooms: [Garlic market, "Coffin maker's yard"]
+  after: The rope hangs down empty over the well, and the box is gone.
+- name: Bitten vampire hunter
+  concept: A woman in a long leather coat and wide hat, sitting on a crate and pressing a hand to a fresh bite on her neck.
+  kind: person
+  skills:
+  - [Doctor, cleans the bite and bandages it, Work]
+  - [Spirit, "burns the curse out of the bite with holy light, then bandages it", Attack]
+  holds: [recruit]
+  rooms: [Boarded-up tavern, Chained graveyard]
+  after: She sits there with a fearless grin and a clean white bandage around her neck, a wooden stake ready in her hand.
+  classic: vampire hunter
+- name: False garlic seller
+  concept: A sly red-haired woman at a small stall, painting turnips white and tying them up to sell as garlic.
+  kind: person
+  skills:
+  - [Intimidation, roars at her until she drops the brush and puts her hands up, Angry]
+  - [Ranged, pins her sleeve to the stall with an arrow before she can run, Attack]
+  holds: [captive]
+  rooms: [Garlic market, Steep street]
+  after: She stands at her stall with a sour face, her hands roped together and a string of her own turnips around her neck.
+  classic: roped hands
+- name: Pot of melted silver
+  concept: A small clay furnace with a pot of shining melted silver on top, spoons and candlesticks sticking out of it.
+  kind: thing
+  skills:
+  - [Smithing, pours the silver into bars, Work]
+  - [Alchemy, "cleans the silver with salts, then pours it into bars", Work]
+  holds: [material]
+  rooms: [Silver smithy, Garlic market]
+  after: The pot is empty with a thin silver edge, and the furnace is cold.
+- name: Butcher's dog
+  concept: A big grey dog with a spiked collar, sitting in front of a wooden rack full of sausages and growling.
+  kind: animal
+  skills:
+  - [Animal Handling, makes friends with it and gives it one sausage, Work]
+  - [Cooking, "fries one sausage for it, so that the rest can be packed up", Work]
+  holds: [goods]
+  rooms: [Crooked lane, "Townsfolk's shelter"]
+  after: It lies in front of the empty rack, happily chewing on one sausage.
+- name: Magpie with a ring
+  concept: A magpie on a wooden signpost, holding a golden ring with a big diamond in its beak.
+  kind: animal
+  skills:
+  - [Artistry, "whistles so well that it sings along, and the ring falls", Work]
+  - [Roguery, sneaks up and swaps the ring for a shiny button, Walk]
+  holds: [valuable item]
+  rooms: [Chimney roofs, Chained graveyard]
+  after: It sits on the signpost with an empty beak, looking offended.
+- name: Barber's chair
+  concept: A big red barber's chair with a small table of hot towels, bandages, needles and thread beside it.
+  kind: thing
+  skills:
+  - [Doctor, cleans and bandages one after the other in the chair, "Work, then all Rest"]
+  - [Tailoring, "stitches everyone's cuts with small, neat stitches", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Townsfolk's shelter", Crooked lane]
+  after: The chair is empty, with used towels over its arm and nothing left on the little table.
+- name: Stakes and garlic
+  concept: A barrel full of wooden stakes, with strings of fresh garlic hanging all around it.
+  kind: thing
+  skills:
+  - [Crafting, sharpens the stakes and gives everyone two, Work]
+  - [Cooking, crushes the garlic and rubs it on stakes for everyone, Work]
+  holds: [next fight easier]
+  rooms: [Garlic town gate, Boarded-up tavern]
+  after: The barrel is empty, with a few garlic skins lying around it.
+  classic: stakes and garlic
+- name: Kettle of boiling tar
+  concept: A big iron kettle on three legs over a roaring fire, black tar bubbling and spitting out over its edge.
+  kind: thing
+  skills:
+  - [Survival, smothers the fire with wet sand, Work]
+  - [Magic, puts the fire out with a cold spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Chimney roofs, Garlic town gate]
+  after: The fire is out, and the tar in the kettle is flat, hard and still.
+- name: Town crier
+  concept: A round man in a red coat and three-cornered hat, standing on a box and ringing a hand bell to announce the squad.
+  kind: person
+  skills:
+  - [Leadership, orders him to be silent in the voice of a captain, Talk]
+  - [Negotiation, pays him a coin for every hour of silence, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Steep street, Crooked lane]
+  after: He stands on his box with a finger on his lips and the bell tucked tightly under his arm.
+- name: Frightened baker
+  concept: A pale woman in a baker's apron behind an overturned table, clutching a wooden stake, sure that the squad are vampires.
+  kind: person
+  skills:
+  - [Cooking, eats a whole clove of garlic in front of her, Work]
+  - [Negotiation, asks her calmly to look at their teeth, Talk]
+  holds: ["danger: one injury"]
+  rooms: [Boarded-up tavern, "Townsfolk's shelter", Silver smithy]
+  after: She leans on the overturned table and laughs with relief, the stake lying on the ground.
+- name: Barricade
+  concept: A high barricade of carts, doors, chairs and church benches, piled up across the way.
+  kind: thing
+  skills:
+  - [Melee, smashes a gap through it, Attack]
+  - [Athletics, pulls the heavy pieces out of the middle, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Steep street, Crooked lane, "Coffin maker's yard"]
+  after: There is a wide gap in the middle of the barricade, big enough to walk through.
+  classic: barricade

@@ -1,0 +1,465 @@
+{
+ "location": "The red-moon ballroom",
+ "enemy": "Vampires",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Carriage drive",
+   "concept": "A grand drive above the clouds, with a row of black carriages without horses in front of a palace of dark towers.",
+   "ground": "Polished dark stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red palace stairs",
+   "concept": "The foot of two wide curving stairs with a red carpet and stone roses, leading up to open golden doors.",
+   "ground": "White marble slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Guests' cloakroom",
+   "concept": "A low room with endless rows of black cloaks, top hats and walking sticks behind a long wooden counter.",
+   "ground": "Soft grey carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mirror hall",
+   "concept": "A long narrow hall with tall golden mirrors on its walls, and crystal lamps repeated in them without end.",
+   "ground": "Shining light parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ball dressing room",
+   "concept": "A cosy pink room with a row of dressing tables, powder boxes, wigs and golden frames with no mirrors in them.",
+   "ground": "Pink rose-patterned carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Vampires' game room",
+   "concept": "A dark green room with card tables, a big dice table and low lamps, its walls hung with giant playing cards.",
+   "ground": "Dark green carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Buffet hall",
+   "concept": "A round bright hall with ring-shaped tables along its wall, full of silver covers, towers of glasses and red fountains.",
+   "ground": "Cream marble tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Little concert hall",
+   "concept": "A half-round hall with rows of golden chairs facing a low stage, a black grand piano and music stands on it.",
+   "ground": "Honey-coloured parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White flower terrace",
+   "concept": "A long terrace with white night flowers in stone urns and a marble railing above a sea of clouds.",
+   "ground": "Pale terrace tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bridge between the towers",
+   "concept": "A black marble bridge with rows of statues, crossing from one palace tower to another above red-lit clouds.",
+   "ground": "A wide marble landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great ballroom",
+   "concept": "An enormous ballroom with golden balconies and crystal chandeliers, its back wall one row of open arches to the night.",
+   "ground": "Black and white marble",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "ballroom"
+  },
+  {
+   "name": "Red moon dance floor",
+   "concept": "A round dance floor under the open sky, with broken white columns around it and a red moon that fills half the sky.",
+   "ground": "Dark mirror-like stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "black sun or red moon"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Wheel of fortune",
+   "concept": "A tall painted wheel of fortune on a stand, with one golden field and a bowl of gold coins at its foot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "stops the wheel on the golden field with a hidden thread",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "stops the wheel on the golden field with a well-aimed arrow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Vampires' game room",
+    "Buffet hall"
+   ],
+   "after": "The golden field stands at the top under the pointer, and the bowl is empty."
+  },
+  {
+   "name": "Tower of presents",
+   "concept": "A swaying tower of wrapped presents with ribbons, higher than a person, with a small iron box at the very bottom.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls the box out so fast that the tower stays up",
+     "Work"
+    ],
+    [
+     "Magic",
+     "holds the presents in the air and takes the box out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Guests' cloakroom",
+    "Red palace stairs"
+   ],
+   "after": "The tower of presents still stands, and the iron box at its bottom is gone."
+  },
+  {
+   "name": "Waiter in a collar",
+   "concept": "A huge orc in a waiter's suit that is far too tight, an iron collar on his neck, holding a tray of tiny glasses.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "cracks the collar open with a chisel",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him that nobody owns him, and he tears the collar off",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Buffet hall",
+    "Vampires' game room"
+   ],
+   "after": "He stands there with a bare neck and a huge grin, the broken collar lying on his tray."
+  },
+  {
+   "name": "Masked spy",
+   "concept": "A woman in a green ball gown and a golden half-mask, sitting on a gilded chair and secretly writing in a notebook.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sneaks up and ties her to the chair with a curtain cord",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at her to sit still while she is tied up",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Little concert hall",
+    "White flower terrace"
+   ],
+   "after": "She sits tied to the chair with a thick golden cord, her hands behind it, her mask pushed up and her face annoyed.",
+   "classic": "tied to a chair"
+  },
+  {
+   "name": "Red moon rock",
+   "concept": "A glowing red rock as high as a person's chest that has fallen from the moon, standing in a ring of broken tiles.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks off the glowing parts with a pickaxe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "cracks it with a sharp acid and gathers the glowing pieces",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Carriage drive",
+    "Bridge between the towers"
+   ],
+   "after": "Only a small grey lump without any glow is left in the ring of broken tiles."
+  },
+  {
+   "name": "Fine ball gowns",
+   "concept": "Three tailor's dummies on wooden stands, wearing splendid ball gowns of red, black and silver silk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "takes the gowns off and folds them without a crease",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a light crate and packs the gowns into it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Ball dressing room",
+    "Guests' cloakroom"
+   ],
+   "after": "The three dummies stand there bare.",
+   "classic": "fine dresses"
+  },
+  {
+   "name": "Ghostly instruments",
+   "concept": "A golden violin, a flute and a cello on three chairs, playing by themselves in blue ghost light.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays along and brings the endless tune to its end",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "sends the ghosts of the musicians to their rest",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Little concert hall",
+    "Mirror hall"
+   ],
+   "after": "The three chairs are empty, and the blue light is gone.",
+   "classic": "musical instruments"
+  },
+  {
+   "name": "Cold buffet table",
+   "concept": "A round table with a white cloth, piled high with cold roast, lobster, grapes and little cakes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "finds the dishes without blood and fills a plate for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "tests every dish for poison, and everyone eats",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Buffet hall",
+    "White flower terrace"
+   ],
+   "after": "Only bones, crumbs and empty plates are left on the table."
+  },
+  {
+   "name": "Stand of ball masks",
+   "concept": "A golden stand like a small tree, hung with elegant black and red masks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "puts masks on everyone and teaches them to walk like vampires",
+     "Work"
+    ],
+    [
+     "Lore",
+     "picks the masks of old families, so that the squad passes for guests",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Ball dressing room",
+    "Guests' cloakroom"
+   ],
+   "after": "The golden stand is bare."
+  },
+  {
+   "name": "Cake with a fuse",
+   "concept": "A white cake with five layers, as high as a person, with a thick burning fuse sparkling on its top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cuts off the top layer with the fuse in it",
+     "Work"
+    ],
+    [
+     "Melee",
+     "slices off the top and the fuse with one stroke",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Mirror hall",
+    "Red palace stairs"
+   ],
+   "after": "The top of the cake is cut off flat, and there is no fuse and no spark on it."
+  },
+  {
+   "name": "Vampire dance partner",
+   "concept": "A pale countess in a black gown with fangs, a black fan in one hand, holding out the other and expecting a dance.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "dances with her so well that she is content",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "turns her down with so many compliments that she is flattered",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Mirror hall",
+    "White flower terrace"
+   ],
+   "after": "She smiles contentedly, both hands on her open black fan."
+  },
+  {
+   "name": "Clockwork dancer",
+   "concept": "A metal dancer as tall as a person, on one toe, with a skirt of sharp blades and a big key in her back.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "waits for the right moment and pulls the key out",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the key out of her back",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Ball dressing room",
+    "Little concert hall"
+   ],
+   "after": "She stands bent forward with hanging arms, and the key is gone from her back."
+  },
+  {
+   "name": "Doorman with a rope",
+   "concept": "A tall pale doorman in a red coat, standing with folded arms behind a velvet rope between two golden posts.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "shows him a forged invitation",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "slips him a coin and talks his way onto the guest list",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "announces the squad as very important guests",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Carriage drive",
+    "Red palace stairs",
+    "Bridge between the towers"
+   ],
+   "after": "He bows and points the way, and the rope hangs open from one post."
+  }
+ ]
+}

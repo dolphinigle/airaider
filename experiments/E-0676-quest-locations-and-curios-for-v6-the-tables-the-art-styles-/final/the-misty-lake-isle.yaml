@@ -1,0 +1,186 @@
+location: The misty lake isle
+enemy: Vampires
+land: Waterside
+rooms:
+- name: Black jetty
+  concept: A long black jetty running out into a pale misty lake, with a lantern on every post.
+  ground: A broad wooden landing
+  cover: outdoors
+  holds: [fight, curio]
+  classic: pier
+- name: Reed shore
+  concept: A pale beach with reeds as high as a person and old rowing boats lying upside down in front of them.
+  ground: Firm grey sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Boathouse
+  concept: A long wooden boathouse with an elegant black boat, shaped like a coffin, lying in the water behind.
+  ground: Wide wet planks
+  cover: half covered
+  holds: [fight, curio]
+- name: Willow shore
+  concept: A row of huge old willows whose branches hang into the lake like green curtains.
+  ground: Soft short grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sunken chapel
+  concept: A little stone chapel standing in the lake up to its windows, with water lilies around its door.
+  ground: A flat pebble bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hedge maze
+  concept: High dark hedges cut as straight as walls, with narrow openings on all sides and mist between them.
+  ground: Fine white gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Swan garden
+  concept: A wide lawn with bushes cut into the shape of swans, around a white marble fountain of three swans.
+  ground: Mown lawn
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pale manor front
+  concept: The front of a pale manor with white columns, a long balcony and tall dark windows with drawn curtains.
+  ground: Smooth white paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Palm house
+  concept: A high glass house on white iron pillars, filled with pale ferns and drooping palms.
+  ground: Black and white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Covered parlour
+  concept: A silent grey parlour where all the furniture, the piano and even the chandelier are covered with white sheets.
+  ground: Dusty floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Black wedding hall
+  concept: A long white hall made ready for a vampire's wedding, with black roses, black ribbons and a high cake at its end.
+  ground: White marble
+  cover: indoors
+  holds: [fight, boss]
+- name: Crypt under the lake
+  concept: A round crypt with a glass dome under the green water of the lake, and a great white coffin below it.
+  ground: Wet marble slabs
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Boat full of mud
+  concept: An old rowing boat filled to the edge with dried mud, with gold coins shining in it.
+  kind: thing
+  skills:
+  - [Mining, digs the coins out of the hard mud, Work]
+  - [Nature, calls down a heavy shower that washes the mud out, Attack]
+  holds: [gold]
+  rooms: [Reed shore, Black jetty]
+  after: The old boat is empty, with only a little wet mud on its floor.
+- name: Box in a net
+  concept: A small locked box tangled in a big fishing net that hangs on a wooden drying frame.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the knots one by one, Work]
+  - [Survival, cuts it loose with a fishing knife, Work]
+  holds: [loot box]
+  rooms: [Boathouse, Willow shore]
+  after: The net hangs on its frame with a big hole in the middle, and the box is gone.
+- name: Runaway bride
+  concept: A dragonkin woman in a white wedding dress and muddy boots, sitting on her travel trunk and looking over her shoulder.
+  kind: person
+  skills:
+  - [Leadership, promises that the company will stand by her, Talk]
+  - [Negotiation, offers her a place with good pay and no husband, Talk]
+  holds: [recruit]
+  rooms: [Hedge maze, Sunken chapel, Willow shore]
+  after: She sits on the trunk with a big grin, her veil thrown off and her sleeves rolled up.
+  classic: runaway bride
+- name: Sleeping ferryman
+  concept: A wolfkin man in the black coat of the vampires' ferry, asleep on a coil of rope with a long oar in his arms.
+  kind: person
+  skills:
+  - [Roguery, creeps up and ties him to his oar before he wakes, Walk]
+  - [Athletics, holds him down and ties him to his oar, Work]
+  holds: [captive]
+  rooms: [Black jetty, Boathouse]
+  after: He sits on the coil of rope, wide awake and sour, the oar across his shoulders and both wrists tied to it.
+- name: Giant silver pike
+  concept: A pike as long as a boat, with skin that shines like silver, lying across two wooden trestles.
+  kind: thing
+  skills:
+  - [Tailoring, cuts the silver skin off in one piece, Work]
+  - [Cooking, cleans the fish and saves its silver skin, Work]
+  holds: [material]
+  rooms: [Boathouse, Black jetty]
+  after: Only the long white bones of the pike lie across the trestles.
+- name: Washed-up tea chests
+  concept: A stack of four tea chests with seaweed on them, one broken open and full of dry tea.
+  kind: thing
+  skills:
+  - [Crafting, opens the chests and packs the dry tea into bags, Work]
+  - [Lore, reads the marks and takes the finest kinds, Work]
+  holds: [goods]
+  rooms: [Reed shore, Boathouse]
+  after: All four chests are open and empty.
+- name: Swan with a necklace
+  concept: A proud white swan sitting on a nest of reeds, with a lady's diamond necklace around its long neck.
+  kind: animal
+  skills:
+  - [Animal Handling, feeds it bread and gently lifts the necklace off, Work]
+  - [Artistry, "dances like a swan until it bows, and the necklace slides off", Work]
+  holds: [valuable item]
+  rooms: [Swan garden, Sunken chapel]
+  after: It sits on its nest with a bare neck and its eyes half closed.
+- name: Armchair by a stove
+  concept: A soft red armchair beside a little iron stove with a steaming kettle on it.
+  kind: thing
+  skills:
+  - [Cooking, brews hot chocolate for everyone, "Work, then all Rest"]
+  - [Survival, feeds the stove and dries everyone's wet clothes, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Covered parlour, Palm house]
+  after: The stove has gone out, the kettle is empty, and the cushion of the armchair is flat.
+  classic: armchair by a stove
+- name: Dark signal lamp
+  concept: A big ship's lamp on a thick post, with dirty glass and a curved mirror inside, unlit.
+  kind: thing
+  skills:
+  - [Crafting, "cleans the glass and lights it, for vampires hate bright light", Work]
+  - [Smithing, hammers the bent mirror straight and lights the lamp, Work]
+  holds: [next fight easier]
+  rooms: [Black jetty, Pale manor front]
+  after: The lamp shines as bright and white as a little sun.
+- name: Swarm of bats
+  concept: A dead tree full of black bats, with more of them fluttering around its top.
+  kind: animal
+  skills:
+  - [Magic, drives them away with a flash of light, Attack]
+  - [Ranged, scares them off with a whistling arrow, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Reed shore, Hedge maze]
+  after: The dead tree stands bare, without a single bat.
+  classic: swarm of bats
+- name: Wailing ghost
+  concept: The pale ghost of a woman in a dripping wet gown, wailing so loudly that every vampire will hear it.
+  kind: person
+  skills:
+  - [Spirit, says a prayer that gives her peace, Work]
+  - [Negotiation, asks her what is wrong and listens to it all, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Covered parlour, Pale manor front, Palm house]
+  after: She stands there quietly with a small smile, drying her eyes with a handkerchief.
+- name: Grabbing willow
+  concept: A crooked willow with a face in its bark, stretching its long branches out like arms.
+  kind: thing
+  skills:
+  - [Nature, prunes the grabbing branches as a gardener would, Work]
+  - [Melee, chops the grabbing branches off, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Swan garden, Willow shore]
+  after: It stands still with a grumpy face, its long branches cut short.
+- name: Wall of fog
+  concept: A wall of thick white fog with pale hands reaching out of it, between two tall stone swans.
+  kind: thing
+  skills:
+  - [Spirit, drives the pale hands and the fog away with holy light, Attack]
+  - [Nature, calls a strong wind that blows it away, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Hedge maze, Pale manor front, Willow shore]
+  after: The two stone swans stand alone, and the air between them is clear.

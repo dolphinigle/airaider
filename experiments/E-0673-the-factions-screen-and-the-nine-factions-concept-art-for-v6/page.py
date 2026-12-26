@@ -68,6 +68,6 @@ cw.save(H + '/raw/look/colours.png')
 r8 = '<h2>The nine colours, settled</h2>' + pic(jpg(H + '/raw/look/colours.png', 'colours', 1920, 95), 'The nine factions\' colours') + '<h2>The top bar</h2><div class="lay one">' + ''.join(f'<figure><figcaption><b>{x}</b></figcaption>{pic(jpg(H + f"/raw/look/{f}.png", f"top-{k}", 1920, 95), x)}</figure>' for f, k, x in (('w-bar-p', 'n2', 'An ordinary week'), ('w-bar-full', 'full', 'A busy week: week 500, tier 20'))) + '</div><h2>The AI\'s two drawings, as they came</h2><div class="lay">' + ''.join(f'<figure><figcaption><b>{x}</b></figcaption>{pic(jpg(H + f"/raw/look/raw-{k}.png", f"raw-{k}", 2172, 93), x)}</figure>' for k, x in (('p', 'On plain paper'), ('q', 'On a pale landscape'))) + '</div>'
 
 import shutil
-for x in ('embassy.html', 'art.js', 'spectral.woff2'): shutil.copy(H + '/mock/play/' + x, O)
+for x in ('embassy.html', 'art.js', 'ups.js', 'costs.js', 'art-mats.js', 'spectral.woff2'): shutil.copy(H + '/mock/play/' + x, O)
 page = open(H + '/page.html').read().replace('<!--F3-->', f3).replace('<!--R7-->', r7).replace('<!--R8-->', r8).replace('<!--LAY-->', lay).replace('<!--NEW-->', new).replace('/*SAMPLE*/', open(H + '/raw/quests/sample.json').read().replace('</', '<\\/')).replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
 open(O + '/index.html', 'w').write(page); print(sum(os.path.getsize(f'{O}/{x}') for x in os.listdir(O)) // 1024, 'KB', len(os.listdir(O)), 'files')

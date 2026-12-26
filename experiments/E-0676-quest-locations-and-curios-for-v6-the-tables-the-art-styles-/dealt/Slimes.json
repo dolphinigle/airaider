@@ -1,0 +1,104 @@
+{
+ "The slime swamp": {
+  "rooms": [
+   "swamp with plank paths"
+  ],
+  "curios": [
+   "jar of slime",
+   "person in quicksand",
+   "tied to a post"
+  ]
+ },
+ "The jelly terraces": {
+  "rooms": [
+   "hot spring"
+  ],
+  "curios": [
+   "snake-oil seller",
+   "giant frog",
+   "dyes"
+  ]
+ },
+ "The sewers": {
+  "rooms": [
+   "sewer tunnel"
+  ],
+  "curios": [
+   "rusted valve",
+   "crocodile or thing in the water barrel",
+   "cat burglar"
+  ]
+ },
+ "The tide pools": {
+  "rooms": [
+   "tide pools"
+  ],
+  "curios": [
+   "giant clam with a pearl",
+   "giant crab",
+   "wrapped in a net"
+  ]
+ },
+ "The tar pits": {
+  "rooms": [
+   "tar pits"
+  ],
+  "curios": [
+   "bubbling tar barrel",
+   "mammoth tusk",
+   "monster hunter"
+  ]
+ },
+ "The flooded ruins": {
+  "rooms": [
+   "flooded hall"
+  ],
+  "curios": [
+   "jelly cube that fills the way",
+   "stone block to push",
+   "in a barrel with the head out"
+  ]
+ },
+ "The slime town": {
+  "rooms": [
+   "laundry"
+  ],
+  "curios": [
+   "giant cork or plug",
+   "cook who wants adventure",
+   "tied up in a wheelbarrow"
+  ]
+ },
+ "The slime castle": {
+  "rooms": [
+   "moat and drawbridge seen from the bank",
+   "larder with hanging hams"
+  ],
+  "curios": [
+   "rust monster (a beast that eats iron)",
+   "drawbridge winch"
+  ]
+ },
+ "The alchemist's laboratory": {
+  "rooms": [
+   "alchemist's laboratory",
+   "potion cellar"
+  ],
+  "curios": [
+   "acid barrel",
+   "philosopher's stone",
+   "poisoner"
+  ]
+ },
+ "The candy land": {
+  "rooms": [
+   "land of sweets",
+   "gingerbread house"
+  ],
+  "curios": [
+   "sweets",
+   "barrel of healing honey",
+   "in a sack to the neck"
+  ]
+ }
+}
