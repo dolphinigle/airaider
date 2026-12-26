@@ -3,7 +3,7 @@ first = one wall sheet above and one below; frame needs them; foot needs t<n>-ou
 import sys, os, json, random, numpy as np, concept, tiers as S, crowns as R, edges2 as E, bulk as B; from PIL import Image, ImageDraw
 H, M, L, new, num, STEP, X0 = S.H, S.M, S.L, S.new, S.num, S.STEP, S.X0; QUEUE = []; DRY = False; TXT = {}
 P = {   # plan colours and the crops of the concept picture (2016 x 1533) to look at
- 1: dict(crop={'wall': (640, 440, 1360, 740), 'down': (560, 740, 1240, 1240), 'side': (40, 440, 830, 760)}, kind='boards', up=[(92, 58, 38), (150, 98, 60), (164, 110, 68), (178, 122, 78), (190, 134, 88)], post=(204, 150, 94), dn=[(76, 48, 48), (112, 74, 70), (122, 82, 76), (134, 92, 84), (150, 106, 96)], pier=(170, 112, 68), pale=(222, 178, 124), front=(150, 96, 58), iron=(214, 184, 134), roof=(140, 96, 72), coping=(196, 146, 92), tim=(150, 98, 60), chim=(140, 132, 128)),
+ 1: dict(crop={'wall': (640, 440, 1360, 740), 'down': (560, 740, 1240, 1240), 'side': (40, 440, 830, 760)}, kind='posts', up=[(110, 68, 40), (182, 128, 78), (194, 138, 84), (204, 148, 92), (212, 156, 98)], post=(204, 150, 94), dn=[(76, 48, 48), (112, 74, 70), (122, 82, 76), (134, 92, 84), (150, 106, 96)], pier=(170, 112, 68), pale=(222, 178, 124), front=(150, 96, 58), iron=(214, 184, 134), roof=(140, 96, 72), coping=(196, 146, 92), tim=(150, 98, 60), chim=(140, 132, 128)),
  2: dict(crop={'wall': (780, 620, 1230, 880), 'down': (560, 850, 1240, 1240), 'side': (50, 620, 830, 880)}, kind='blocks', up=[(92, 62, 52), (158, 116, 96), (172, 128, 106), (184, 140, 116), (196, 152, 126)], post=None, dn=[(58, 38, 34), (112, 78, 62), (124, 88, 70), (136, 98, 78), (148, 108, 86)], pier=(104, 66, 46), pale=(200, 160, 132), front=(104, 66, 46), iron=(104, 66, 46), roof=(186, 92, 76), coping=(110, 72, 50), tim=(120, 78, 52), chim=(150, 112, 96)),
  3: dict(crop={'wall': (790, 560, 1230, 835), 'down': (60, 830, 960, 1290), 'side': (60, 400, 820, 835)}, kind='blocks', post=None, chim=(182, 170, 181), **{k: S.C[3][k] for k in ('up', 'dn', 'pier', 'pale', 'front', 'iron', 'roof', 'coping', 'tim')}),
  4: dict(crop={'wall': (770, 630, 1250, 850), 'down': (440, 840, 1240, 1290), 'side': (60, 640, 800, 860)}, kind='blocks', up=[(150, 132, 140), (214, 198, 200), (224, 210, 210), (232, 220, 218), (240, 230, 226)], post=None, dn=[(140, 118, 118), (196, 172, 166), (206, 182, 174), (214, 192, 184), (222, 202, 192)], pier=(226, 212, 206), pale=(238, 228, 224), front=(214, 198, 200), iron=(96, 54, 46), roof=(62, 90, 166), coping=(236, 226, 224), tim=(96, 54, 46), chim=(224, 210, 210)),
@@ -33,15 +33,17 @@ def upplan(p, r):
         while x < 206: w = r.randint(30, 46); w = 206-x if 206-x-w < 22 else w; d.rectangle((x+2, -5, x+w-2, 946), fill=r.choice(p['up'][1:])); x += w
         for a in (14, 200): side(d, a, a+54, r, p['post']); [d.rounded_rectangle((a-6, y, a+60, y+44), 8, fill=p['iron']) for y in [r.randint(60, 420), r.randint(560, 860)]]
         return im
+    if p['kind'] == 'posts':   # tier 1: one great squared post, a single wood
+        side(d, 16, 252, r, p['up'][3]); [d.rounded_rectangle((10, y, 258, y+46), 8, fill=p['iron']) for y in (r.randint(60, 380), r.randint(560, 860))]; return im
     d.rectangle((30, 0, 238, 941), fill=p['post']); d.rectangle((52, 0, 216, 941), fill=p['up'][2]); [d.rectangle((14, y, 254, y+60), fill=p['post']) for y in (20, 800)]; return im
 def dnplan(p, r, n):
     if p['kind'] == 'blocks': return S.strip(r, p['dn'], *S.SZ['BMSXMB'[n]], pier=p['pier'])
     im = Image.new('RGB', (268, 941), M); d = ImageDraw.Draw(im); d.rectangle((40, 0, 228, 941), fill=p['dn'][1])
-    if p['kind'] == 'boards':
+    if p['kind'] in ('boards', 'posts'):
         for _ in range((16, 30, 22, 12, 34, 24)[n]): w = r.randint(16, (70, 34, 52, 80, 32, 46)[n]); x, y = r.randint(52, 210), r.randint(-20, 940); d.ellipse((x-w/2, y, x+w/2, y+w*.72), fill=r.choice(p['dn'][2:]))
-    for a in (14, 200): side(d, a, a+54, r, p['pier'], 4 if p['kind'] == 'boards' else 0)
+    for a in (14, 200): side(d, a, a+54, r, p['pier'], 4 if p['kind'] in ('boards', 'posts') else 0)
     return im
-def end(p): return ' The left and right side of every strip are a tiny bit uneven, just as the plan has them.' if p['kind'] != 'pillar' else ''
+def end(p): return (' Every post is as wide as in the plan.' if p['kind'] == 'posts' else '')+' The left and right side of every strip are a tiny bit uneven, just as the plan has them.' if p['kind'] != 'pillar' else ''
 RUN = ' The strips run off the top and the bottom of the picture.'
 def six(t, i, seed, above, items, look, first=False, on=False):   # six strips of the wall between two rooms
     c, p = concept.T[t], P[t]; r = random.Random(seed); im, d = new(); [im.paste(upplan(p, r) if above else dnplan(p, r, (n+seed) % 6), (X0+n*STEP-14, 0)) for n in range(6)]

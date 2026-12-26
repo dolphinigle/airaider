@@ -11,7 +11,7 @@ For the one agent responsible for all of it (the designer, 2026-12-26: "a subage
 
 ## What is written
 
-`lines.txt`, all of it, for the 164 archetypes and the 30 thrall dispositions that speak; one small shared set of muffles for the two gagged ones. Its flags: `m` mercs only, `t` thralls only, `+` new in v6, `1` one line instead of five; "-" where nobody speaks. **At a curio, one line an archetype** (point 2787), said at every curio, a placeholder until FT-140 (mark it `placeholder` in the finished files): it fits a chest, a person and an animal, any skill and any chance, and says nothing of how it will go. It is heard often, so it is the plainest of all. Nothing else for curios (FT-140).
+`lines.txt`, all of it, for the 164 archetypes and the 30 thrall dispositions that speak; one small shared set of muffles for the two gagged ones. Its flags: `m` mercs only, `t` thralls only, `+` new in v6, `1` one line instead of five; "-" where nobody speaks. **At a curio, one line** (points 2787, 2801: one for each gender), said at every curio, a placeholder until FT-140 (mark it `placeholder` in the finished files): it fits a chest, a person and an animal, any skill and any chance, and says nothing of how it will go. It is heard often, so it is the plainest of all. Nothing else for curios (FT-140).
 
 The samples in `lines.txt` are Claude's and show the shape. They are not lines for the game: no line of them, and none of the six in an entry, is used again.
 
@@ -20,7 +20,8 @@ The samples in `lines.txt` are Claude's and show the shape. They are not lines f
 - **The voice first:** the entry from `tools/pools/archetypes.json` (`voiceOf`) goes into every call whole. A reader who knows the archetypes can tell who speaks. Signature words in about one line in three.
 - **It makes sense:** true of every case under its key, and understood by somebody who sees only that line. Nothing that may not have happened, no thing that may not be there.
 - **Plain spoken words**, 3 to 14, one or two short sentences. No game words, no numbers from the game, no advice to the player. British spelling. Safe for work; adults.
-- **No gender where it isn't known.** Comments fit a speaker of any gender. `{n}` stands for the other person's name ("Torv" in the samples), and the line says no he, she, husband or wife of them, nor of an enemy's leader (the samples do; the lines may not). Own lines are per gender, but only what is truly said differently differs.
+- **Everything is split by the speaker's gender** (point 2801): a man's set and a woman's set of every moment, comments too, each written for that man or that woman, no line in both. Same archetype, same way of talking; other thoughts, other lives, other teasing, and what a man or a woman of this kind would truly say. The gender may be heard ("a man like me") where it comes naturally: not in every line, never a cliché of men or women, nothing invented to prove it.
+- **No gender where it isn't known.** `{n}` stands for the other person's name ("Torv" in the samples), and the line says no he, she, husband or wife of them, nor of an enemy's leader (the samples do; the lines may not).
 - **Own lines are about the skill or style, in the archetype's voice:** a cook speaks of pots, an archer of the wind. A man's and a woman's set are not the same lines twice.
 - **Thralls** know they are thralls: never ask to be freed, never talk of pay, no gear on them named, no crafted lines. The line is said by them at their place (a cell, their work, the squad).
 
@@ -32,7 +33,7 @@ The samples in `lines.txt` are Claude's and show the shape. They are not lines f
 4. **Checks by code, on all of it:** every key filled; length; digits; game words; gender words; spelling; the spoken-line filters (see that they don't drop "Ara, ara" or the outsider's English); same or nearly the same line anywhere, also across archetypes; no opening above 4% and no four-word phrase above 1% of a voice.
 5. **A cold reader on every line** (Opus, low, no context but the entry and the moment, in batches, with planted wrong lines to see that it notices): does it make sense at that moment, is it this voice, does it fit every case under the key. What fails is written again and read again until nothing fails.
 6. **Order:** Prestige, own lines, the week and the paper, quests (setting out, lands, foes, bosses, after a fight, coming home, the curio line), answers.
-7. **Out:** raw answers in `raw/` (it links to airaider-data); the finished lines as `final/<archetype>.json`, by moment, own lines by skill and gender. Not wired into v5.
+7. **Out:** raw answers in `raw/` (it links to airaider-data); the finished lines as `final/<archetype>.json`, by moment, by gender, own lines by skill too. Not wired into v5.
 
 ## Limits
 
@@ -40,4 +41,4 @@ The samples in `lines.txt` are Claude's and show the shape. They are not lines f
 - Work only in `/mnt/work/airaider/5`, in this folder; other files only as named here. No messages to other sessions.
 - Commit at each finished step (AGENTS.md; `node tools/rec.mjs index` and `check` first), keep this folder's README "START HERE" true so another can take over, one lesson line in findings.md at the end.
 
-About 485,000 lines: some ten hours of writing at the measured 14 kept lines a second, the reading on top, and longer at a usage limit.
+About 738,000 lines (point 2801): 2,010 for each gender of a merc archetype, 1,884 for a thrall's. The time: from the trial's own speed.

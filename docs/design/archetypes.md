@@ -10,7 +10,7 @@
 - **Talks** is the sound: length, tone, pet words, and what they bring up.
 - **The six lines** are the bar for tone and length. They are examples: they are never shown in the game and never copied by a writer.
 - **Apart from** stands where two archetypes are easily mixed up, and says what keeps them apart.
-- An archetype "man only", "woman only" or "elf and dragonkin only" is given to no one else. All others are written for any gender, so their lines never say man or woman of the speaker.
+- An archetype "man only", "woman only" or "elf and dragonkin only" is given to no one else. All others can be a man or a woman, and **every line in the game is split by gender** (point 2801): one set written for him, one for her. The six examples below fit both.
 - A skill or a fighting style changes what a merc talks **about** (a cook speaks of pots, an archer of the wind), never **how** they talk.
 
 **The rules for every line:** plain words a real person would say aloud, short, understood by someone who sees that one line alone; no names, no numbers from the game, no game words; safe for work. The full rules: [prompts.md](prompts.md) Parts 1 to 3.
@@ -25,17 +25,19 @@
 
 **Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 32 entries at the end, the first 22 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
 
-## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783)
+## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **302 moments, 2,579 lines for an archetype, about 485,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **302 moments, 2,010 lines for each gender of an archetype, about 738,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+
+**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. An archetype for one gender has one set. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
 
 **The keys**
 
-- **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21. An archetype for one gender has one set.
-- **Everything else:** (archetype) alone, **five lines a moment** (one at a curio), for any gender of the speaker.
+- **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21.
+- **Everything else:** (archetype, gender), **five lines a moment** (one at a curio).
 - **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. Captives say nothing.
 
-**Curios:** for now one line an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
+**Curios:** for now one line for each gender of an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
 
 #### Their own lines
 
