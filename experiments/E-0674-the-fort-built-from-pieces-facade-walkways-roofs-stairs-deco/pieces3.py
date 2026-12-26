@@ -105,6 +105,8 @@ def lit(a, z, g):   # tier 3 on: the lit windows found in the picture itself, fo
         w, h_ = (o[1].stop-o[1].start)/z, (o[0].stop-o[0].start)/z; x, y = (o[1].start+o[1].stop)/2, (o[0].start+o[0].stop)/2
         if w > 60 and h_ > 60 and (m[o] & (lab[o] == n+1)).mean() > .3 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round(y/z-g['oy']), round(min(max(w, h_)*.8, 420) if max(w, h_)*.8 > 170 else 170)])
     return W_
+def unpurple(im):   # tiers 5 and 6 have nothing purple: what is, is background seen through a small arch
+    a = np.asarray(im).copy(); v = a.astype(int); d = np.minimum(v[..., 0], v[..., 2])-v[..., 1]; m = (d > 28) & (a[..., 3] > 0); a[..., 0][m] = (v[..., 0]-d*.95)[m]; a[..., 2][m] = (v[..., 2]-d*.7)[m]; return Image.fromarray(a, 'RGBA')
 def under(a, g, z, left):   # below the foot only the end brackets stay, each whole as it was drawn, in front of the wall's corner (point 2860: a straight and a slanting cut had sliced them since tier 1, and the designer saw "roof clipping"); anything else that hangs there hides the rooms
     n = g['n']*W; top = round((FOOT+g['oy'])*z); al = a[..., 3] > 60; X = lambda v: round((v+g['ox'])*z); K = np.zeros(al[top:].shape, bool); xs = np.arange(a.shape[1])
     if left: K[:, :max(0, X(-40))] = 1
@@ -121,6 +123,7 @@ def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, i
     i, g, want, snow = q; s0 = g.get('sheet', i); new = os.path.exists(f'{H}/raw/pics/{s0}s{snow}.png'); s = s0+'s'+snow if new else s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
     if not s or not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
     im = load(s); z = g['z']
+    if late in ('t5-', 't6-'): im = unpurple(im)
     if 'at' in g: im = own(im, g['at'])
     if s != s0:   # back onto the plan's own foot: an eave that falls short, or a foot that floats, would leave the wall bare. Winter goes as its summer twin went
         sm = load(s0+('s' if new else 'p')) if snow else im; sm = own(sm, g['at']) if 'at' in g else sm; pl = f'{H}/raw/plan/{s0}.png'; pl = pl if os.path.exists(pl) else f'{H}/raw/plan/{s0}p.png'; pq = np.asarray(Image.open(pl).convert('RGB').resize(im.size)).astype(int); pm = (np.abs(pq-[255, 0, 255]).sum(-1) > 120); dm = np.asarray(sm.resize(im.size))[..., 3] > 128; y = round((66+g['oy'])*z)
@@ -138,7 +141,7 @@ def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, i
     for o in N.find_objects(lab):
         w, h = (o[1].stop-o[1].start)/z, (o[0].stop-o[0].start)/z; x = (o[1].start+o[1].stop)/2
         if w > 60 and h > 60 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round((o[0].start+o[0].stop)/2/z-g['oy'])-(98-FOOT if s != s0 else 0), round(max(max(w, h)*.8, 170))])
-    if late: W_ = lit(a, z, g)
+    if late: W_ = [] if late in ('t5-', 't6-') else lit(a, z, g)   # tiers 5 and 6: blue glass, and gold is no lit window
     al = p[..., 3] > 128; C_ = []
     for x in (CHIM.get(i, []) if 'himney' in NEW.get(i, 'chimney') else []):   # the chimney's flat top: the highest level stretch near its planned place
         t = [(int(np.argmax(al[:, round(f(X, 0)[0])]))/z-g['oy'], X) for X in range(x-420, x+421, 20)]; ch = [(y, X) for (y, X), (y2, _), (y3, _) in zip(t[1:], t[2:], t[3:]) if max(abs(y-y2), abs(y-y3)) < 16 and y < -480]; C_.append([X_[len(X_)//2] if (X_ := [X for y, X in ch if y-min(ch)[0] < 24]) else x, round(min(ch)[0]) if ch else -600])

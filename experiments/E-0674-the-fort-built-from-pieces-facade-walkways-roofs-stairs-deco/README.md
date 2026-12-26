@@ -105,6 +105,17 @@ Looked at close up, the concept picture's edges are handsome because everything 
 ## Next
 
 
+### Tiers 5 and 6: done in spring (point 2873); what was new
+
+Both wait for the designer's look; then their winters (`frame6.py 5 winter`, draw, `cuttier.py 5 roofs winter`, the tuple in `flags.py`, sheets come by themselves). Tier 4's winter is being drawn (`raw/w4.txt`).
+
+- `P[t]['kind'] == 'pillar'`: `pillar()` draws the plan; the page shows rows 6 to 808 of a wall strip, so the capital ends near row 134 and the base begins near 690. `cuttier.py walls` brings the shaft to 230 wide (the gap between rooms is 214) and keeps the capital's full width.
+- **Never even out two sheets by their middle colour when a piece has several materials** (`Q.like`, the `kf` in `edges`): it turned white marble lilac. Switched off for pillars; `tone` alone brings the stone together.
+- `unpurple` in `pieces3.py`: background seen through a small arch came out purple. `lit` is off for tiers 5 and 6: it took gold for lit windows.
+- `bare` in the table: the cellar's plain strips; `FINE` in `frame6.py`: a palace has no bent railing or worn stair.
+- Checks: `rcheck.py <t> <roofs>`, `wcheck.py <t> <wall sheets>`, `ck4.py <t>`, `look56.py`, `purple.py`, `holes.py`, `sliced.py`, `ends.mjs <page> 5,6`, `corners.mjs`, `try4.mjs <page> <t>`.
+- `pack4.py`: each tier and season on sheets of its own, loaded when first drawn.
+
 ### Tier 5: the steps (written 2026-12-27 after tier 4, point 2868)
 
 Every step is one that went wrong once. Say "updated", never "published"; the page is https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z.
