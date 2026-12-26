@@ -47,6 +47,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: a building stands (1)**, the paper with vivid woodcuts of the company celebrating left and right of the new building. Its title is **"Smithy built!"** (the designer, after the painting: "just reword it, Smithy built!"); the picture still shows the older words | `screens/build-1-it-stands.jpg` | pt 2814 (pt 2808) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md), `prompts/page-stands-1.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7) |
 | **Screens: the building tree (1)**, all 53 buildings with vivid woodcuts between the families | `screens/build-2-building-tree.jpg` | pt 2820 (pts 2798 to 2818) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md), `prompts/page-tree-3.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7) |
 | **The fort's animations (4)**, a painted storyboard of six frames each: a new place on top and its roofs, a building moved, a new building, a place dug underground | `screens/build-anim-1-new-place.jpg`, `build-anim-2-move.jpg`, `build-anim-3-new-building.jpg`, `build-anim-4-dig.jpg` | pt 2828 (pts 2823, 2826) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md) rounds 13 to 15, `mock/boards.py` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), the four Animation tabs, playable |
+| **Screens: the Build layer and Decorate (2)**, over the bare tier 1 fort: the shelf of signs with a building picked; the chest of decorations with one in hand | `screens/build-3-layer.jpg`, `screens/build-4-decorate.jpg` | pt 2835 (pts 2794, 2795, 2833) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md) rounds 16 to 18, `prompts/page-build-*.txt`, `page-deco-*.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), playable: Build layer, A building picked, Decorate |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -344,6 +345,23 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **All words are live text** (pt 2804).
 - **"Smithy built!"** (pt 2814): `screens/build-1-it-stands.jpg`. What it makes, who can work there, Look inside or Later; the company celebrates in vivid woodcuts left and right of the building. One pair of woodcuts serves every building, the building's own picture stands between them *(Claude's reading)*.
 - **Faults of the painting, not of the design:** Smithy is painted in full colour (it is sepia), Infirmary and Garden keep a little green, and the band between Morale and Prestige has a gap.
+
+### The Build layer and Decorate: notes for the v6 implementor
+
+![The Build layer](../img/concept-art/screens/build-3-layer.jpg)
+![Decorate](../img/concept-art/screens/build-4-decorate.jpg)
+
+**The playable versions decide** ([The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), first tabs; E-0685 `mock/play/`): what each press does, words, numbers, sizes. The paintings show the finish.
+
+- **Dark see-through panels, only the top bar on paper** (pt 2722). **The left menu is the fort screen's** (pt 2833): twelve menus, each on its own dark plate with a thin gold rim; the lit one glows. Settings is not in it.
+- **The goods column is hidden in both** (pt 2795).
+- **Build shows a bare fort** (pts 2794, 2799): no people, decorations, banners, lanterns or stairs. Pick a sign and its places turn green with a ghost of the room, the others say why not; or press a "+" first and the shelf shows what fits. While nothing is picked, every place that can be opened shows "Add" (above ground) or "Dig" (below) with its price; they are hidden while a building or room is picked (so the painting has none).
+- **The shelf** holds one family at a time, the building meant to be built first at the left (pt 2795); no hint lines.
+- **A room is moved** by pressing it, then a green one; the drape falls over both (pt 2828).
+- **Decorate hides the people only**; each room wears its building's icon at its top left, no name (pt 2794).
+- **The chest holds many** (pt 2833; v5 has 48, there can be far more): two rows of 17 a page, an arrow for the next, tabs by kind (*the kinds are Claude's*: `DK` in `game.js`). A kind with fewer than ten shows them large with their names. The picked one's name stands at the panel's right end.
+- **Rings of light on the walkways show the free places**, only while a decoration is in hand. Press one that stands to pick it up again. The painting shows the bust already on its place, in a bright glow: in the game the picked piece is named at the panel's right end, and the rings are calmer.
+- **Decorations are drawn in the fort's style, which is the sprites'** (pt 2833). The 48 in the playable version are v5's, placeholders (FT-145).
 
 ### The fort's animations: notes for the v6 implementor
 

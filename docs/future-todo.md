@@ -1222,3 +1222,9 @@ The designer, on the middle of the building tree: "just put our FLAG there or so
 **Status:** a note for when v6's buildings are made · **Reported:** 2026-12-26
 
 The designer, verbatim: "btw add note for building later when we do the buildings: building can have decoration slots too." How many slots, what goes in them and whether they do anything is not said yet: ask then. Near it: the trophies from achievements (FT-062) and the hold's decoration layer (D-1195), both cosmetic.
+
+## FT-145 — v6: the 48 decorations drawn again, in the fort's style
+
+**Status:** waits for the designer's word · **Reported:** 2026-12-26
+
+The designer (D-1103 point 2833): "i suggest it should b ethe same with the fort (which is the same with sprites) so it all blends?" The accepted Decorate screen (E-0685) shows v5's 48 pictures as placeholders. The list: `v5/src/engine/data/decor.ts`; the style: [scene-art.md](design/scene-art.md#quest-curios), the sprites' own line, on transparency. The list can grow far beyond 48. Concept and art concept tables first (points 2831, 2832), size and price proposed before drawing. Near it: trophies from achievements (FT-062), decoration slots in buildings (FT-144). The menu's Relics icon is missing too (E-0670 has none; the mock uses a pot).

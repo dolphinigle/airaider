@@ -61,6 +61,8 @@ The Build layer shows a bare fort, nobody and no decorations in it; a ninth stat
 
 **Round 17 (point 2833), in the mock first:** the left menu is the agreed one (twelve menus on gold-rimmed plates, Settings gone from it; the relic icon is a stand-in, E-0670 has none); Decorate holds v5's 48 decorations (`DK` kinds, `PAGE` 34 a page).
 
-**START HERE (2026-12-26, point 2833).** Accepted: the building tree, "Smithy built!", the four animations. **With the designer: the reworked mock of the Build layer (tabs 1 to 3) and Decorate (tab 7).** On their yes: new plans (`shots.mjs 2 p`), both pages painted again (`page-build-2`, `page-deco-2`; every place that can be opened reads "Add" or "Dig", the bust in hand see-through). Then the drape, a pickaxe and the raw hole for the game.
+**Round 18: accepted (point 2835), "looks good. save and record."** Both pages painted again from the accepted mocks (`page-build-2`, `page-deco-2`; Codex, 144 s and 89 s). Words and numbers match the mocks. Slips, for the implementor the mock decides: the Quarry's sign lost its "I" seal, the Quests icon differs a little, the bust stands glowing on its place, the rings are brighter.
+
+**START HERE (2026-12-26, point 2835).** Accepted and saved: the building tree, "Smithy built!", the four animations, the Build layer, Decorate (`docs/img/concept-art/screens/build-*`; notes in concept-art.md). Left, each on the designer's word: the drape, a pickaxe and the raw hole drawn for the game; the 48 decorations (FT-145); then the other building pictures (Jobs and Toggles layers, tiles, winter, land for sale).
 
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
