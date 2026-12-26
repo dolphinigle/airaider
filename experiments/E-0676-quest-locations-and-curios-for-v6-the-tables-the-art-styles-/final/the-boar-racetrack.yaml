@@ -155,7 +155,7 @@ curios:
   - [Negotiation, buys his worthless betting slips from him for a good price, Talk]
   - [Artistry, "acts out how his boar lost the race, so well that he has to laugh", Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Steep log stands, Row of betting huts]
+  rooms: [Steep log stands, Row of betting huts, Under the log stands]
   after: He sits on the basket and laughs until tears run down his cheeks.
 - name: Race starter with a flag
   concept: An orc woman in a black and white checkered coat, a flag raised high, about to send the boar riders off.
@@ -182,5 +182,5 @@ curios:
   - [Athletics, takes hold of the shaft and pulls it round, Work]
   - [Mining, sets an iron bar under it and levers it round, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Hay bale bend, Under the log stands]
+  rooms: [Hay bale bend, Flag-lined race road]
   after: The roller stands turned lengthwise, and there is plenty of room to walk past it.

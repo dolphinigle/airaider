@@ -83,7 +83,7 @@ curios:
   rooms: [Wall of little eyes, Empty eye cave]
   after: The boulder's big grey eye is open and a little wet, and the box is gone.
 - name: Man in staring contest
-  concept: A catfolk man in a thick climber's coat, sitting before a boulder with one big open eye, both staring hard, for whoever blinks first has lost.
+  concept: A catfolk man in a thick climber's coat, sitting before a boulder with one big open eye, both staring hard, for whoever blinks first loses.
   kind: person
   skills:
   - [Cooking, cuts an onion in front of the big eye until it blinks, Work]
@@ -122,7 +122,7 @@ curios:
   concept: A monocle with a thick golden rim, as big as a cartwheel, on an iron stand, made for the eye of the mountain.
   kind: thing
   skills:
-  - [Crafting, unscrews the clamps of the stand and lifts it out, Work]
+  - [Crafting, unscrews the golden rim and lifts it off the glass, Work]
   - [Smithing, bends the golden rim open and takes it off the glass, Work]
   holds: [valuable item]
   rooms: [Star map hall, Observatory stairs]

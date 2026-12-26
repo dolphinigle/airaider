@@ -366,7 +366,7 @@
     ],
     [
      "Survival",
-     "covers their eyes with cloth and strokes them until they are calm",
+     "pulls the wreaths down over their eyes until they are calm",
      "Work"
     ]
    ],
@@ -377,7 +377,7 @@
     "Cattle pens",
     "Fire bucket square"
    ],
-   "after": "The three cows lie side by side, chewing, their wreaths over their eyes."
+   "after": "The three cows lie side by side, chewing, their flower wreaths a little crooked."
   },
   {
    "name": "One-man welcome band",
@@ -399,7 +399,7 @@
     "danger: next fight harder"
    ],
    "rooms": [
-    "Cattle pens",
+    "Welcome gate",
     "Roofless tavern"
    ],
    "after": "He sits on his drum and wipes his forehead, the trumpet in his lap."
@@ -431,7 +431,7 @@
   },
   {
    "name": "Worried mayoress",
-   "concept": "A small round woman with a heavy golden chain, standing in the open town gate with spread arms, for no stranger may annoy the dragon.",
+   "concept": "A small round woman with a heavy golden chain, standing with spread arms between the posts of an open wooden gate, for no stranger may annoy the dragon.",
    "kind": "person",
    "skills": [
     [

@@ -75,14 +75,14 @@ curios:
   rooms: ["Officers' club", Vaulted gun deck]
   after: The lid stands open with its seven locks hanging down, and the chest is empty.
 - name: Bundle of captured flags
-  concept: A thick bundle of the enemy's flags on their poles, tied up with rope, a small locked box rolled up in the cloth.
+  concept: A bundle of captured flags standing in an iron holder, tied up with rope, a small locked box peeping out of the cloth.
   kind: thing
   skills:
   - [Tailoring, unpicks the knots and unrolls the cloth without a tear, Work]
-  - [Crafting, takes the poles apart and lifts the box out, Work]
+  - [Crafting, loosens the tight rope with a nail and lifts the box out, Work]
   holds: [loot box]
   rooms: ["Officers' club", Fencing hall]
-  after: The flags hang loose on their poles, and the box is gone.
+  after: The flags hang loose on their poles in the iron holder, and the box is gone.
 - name: Soldier on one leg
   concept: A wolfkin woman in a blue coat, standing on one leg on a stool with a cannonball on her head, punished for laughing on parade.
   kind: person

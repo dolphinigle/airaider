@@ -278,18 +278,18 @@
    "after": "The crate is empty except for wet straw."
   },
   {
-   "name": "Golden spinning top",
-   "concept": "A golden top, as high as a knee, spinning on a flat stone since the whirlpool set it going, and never stopping.",
+   "name": "Captain's silver tureen",
+   "concept": "A captain's big silver soup tureen, hung with seaweed, still standing on its little ship's table.",
    "kind": "thing",
    "skills": [
     [
      "Roguery",
-     "throws a cloth over it and catches it",
+     "wraps it in a wet sack, so that nobody sees it shine",
      "Work"
     ],
     [
      "Survival",
-     "pours wet sand around it, until it stands still",
+     "cuts away the tough seaweed and lifts it down",
      "Work"
     ]
    ],
@@ -300,7 +300,7 @@
     "Bare sea bed",
     "Coral garden"
    ],
-   "after": "The flat stone is bare, with a small round hole worn into it."
+   "after": "The little ship's table is bare except for a bit of seaweed."
   },
   {
    "name": "Rock of healing starfish",

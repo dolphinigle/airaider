@@ -154,7 +154,7 @@
   },
   {
    "name": "Bundle of captured flags",
-   "concept": "A thick bundle of the enemy's flags on their poles, tied up with rope, a small locked box rolled up in the cloth.",
+   "concept": "A bundle of captured flags standing in an iron holder, tied up with rope, a small locked box peeping out of the cloth.",
    "kind": "thing",
    "skills": [
     [
@@ -164,7 +164,7 @@
     ],
     [
      "Crafting",
-     "takes the poles apart and lifts the box out",
+     "loosens the tight rope with a nail and lifts the box out",
      "Work"
     ]
    ],
@@ -175,7 +175,7 @@
     "Officers' club",
     "Fencing hall"
    ],
-   "after": "The flags hang loose on their poles, and the box is gone."
+   "after": "The flags hang loose on their poles in the iron holder, and the box is gone."
   },
   {
    "name": "Soldier on one leg",

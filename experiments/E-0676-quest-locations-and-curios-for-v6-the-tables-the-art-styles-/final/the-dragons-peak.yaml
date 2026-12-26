@@ -107,7 +107,7 @@ curios:
   - [Smithing, picks the hot cones with long tongs, Work]
   - [Alchemy, cools the cones with salts and picks them, Work]
   holds: [material]
-  rooms: [Steaming rocks, Melted ice cave]
+  rooms: [Steaming rocks, Scorched snowfield]
   after: The little pine is black and bare, without a single cone.
 - name: Climbers' sledge
   concept: A long wooden sledge with one broken runner, loaded high with ropes, lamps and blankets.
@@ -135,7 +135,7 @@ curios:
   - [Cooking, "stirs in fresh herbs and fills everyone's bowl twice", "Work, then all Rest"]
   - [Doctor, "binds everyone's wounds while they eat something hot", "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Wind-bent pines, Black mountain lake]
+  rooms: [Wind-bent pines, Black mountain lake, Melted ice cave]
   after: The pot sits empty in the hay, scraped clean.
 - name: Dragon-slaying lance
   concept: A long silver lance with a faded red flag, standing upright in a heap of stones.

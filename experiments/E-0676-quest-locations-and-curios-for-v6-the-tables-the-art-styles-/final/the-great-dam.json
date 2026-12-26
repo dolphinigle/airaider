@@ -209,7 +209,7 @@
    "skills": [
     [
      "Negotiation",
-     "points out that he is standing below the dam himself",
+     "points out that the dam would fall on his own head first",
      "Talk"
     ],
     [
@@ -229,7 +229,7 @@
    "classic": "saboteur"
   },
   {
-   "name": "Rainbow boiler stone",
+   "name": "Rainbow stone slab",
    "concept": "A curved slab of stone as high as a person, knocked out of an old boiler, with shining stripes in every colour of the rainbow.",
    "kind": "thing",
    "skills": [
@@ -248,8 +248,9 @@
     "material"
    ],
    "rooms": [
-    "Fish stairs",
-    "Foot of the dam"
+    "Dam boiler room",
+    "Foot of the dam",
+    "Fish stairs"
    ],
    "after": "Only a thin grey slab is left, without any colour."
   },

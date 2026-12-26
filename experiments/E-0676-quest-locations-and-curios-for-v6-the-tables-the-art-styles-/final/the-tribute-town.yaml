@@ -153,10 +153,10 @@ curios:
   kind: animal
   skills:
   - [Magic, calms them with a soft spell, Attack]
-  - [Survival, covers their eyes with cloth and strokes them until they are calm, Work]
+  - [Survival, pulls the wreaths down over their eyes until they are calm, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Cattle pens, Fire bucket square]
-  after: The three cows lie side by side, chewing, their wreaths over their eyes.
+  after: The three cows lie side by side, chewing, their flower wreaths a little crooked.
 - name: One-man welcome band
   concept: A sweating man with a drum on his back, cymbals on his knees and a trumpet at his lips, ready to welcome the drakes loudly.
   kind: person
@@ -164,7 +164,7 @@ curios:
   - [Artistry, "takes the lead and plays only the long, long pause", Work]
   - [Negotiation, tells him that the drakes come only tomorrow, Talk]
   holds: ["danger: next fight harder"]
-  rooms: [Cattle pens, Roofless tavern]
+  rooms: [Welcome gate, Roofless tavern]
   after: He sits on his drum and wipes his forehead, the trumpet in his lap.
 - name: Giant mousetrap
   concept: A wooden mousetrap as big as a bed, its iron bar pulled back, set for thieves with a big lump of gold as bait.
@@ -176,7 +176,7 @@ curios:
   rooms: [Tribute wagon yard, Roofless tavern]
   after: The iron bar of the trap has snapped shut, with the lump of gold still under it.
 - name: Worried mayoress
-  concept: A small round woman with a heavy golden chain, standing in the open town gate with spread arms, for no stranger may annoy the dragon.
+  concept: A small round woman with a heavy golden chain, standing with spread arms between the posts of an open wooden gate, for no stranger may annoy the dragon.
   kind: person
   skills:
   - [Negotiation, promises her that nobody will wake the dragon by singing, Talk]

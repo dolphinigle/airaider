@@ -93,7 +93,7 @@ curios:
   after: She stands straight in front of the drum and salutes with a smile, a new red badge on her coat.
   classic: deserter
 - name: Royal letter forger
-  concept: A neat woman with ink on her fingers, sitting at a small desk and hanging a red ribbon and a seal on a false royal letter.
+  concept: A neat woman with inky fingers, sitting at a small desk and hanging a red ribbon and a seal on a false royal letter.
   kind: person
   skills:
   - [Artistry, copies her own signature so perfectly that she gives up in awe, Work]
@@ -143,7 +143,7 @@ curios:
   concept: An open barrel of thick brown fish glue with a wide brush in it, once used by the town's boat builders.
   kind: thing
   skills:
-  - [Survival, "fills it into little pots, to throw under the boots of the outlaws", Work]
+  - [Survival, "pours it into little pots, to throw under the boots of the outlaws", Work]
   - [Alchemy, "makes it so strong that any boot sticks fast, and fills a pot for everyone", Work]
   holds: [next fight easier]
   rooms: [Dry harbour, Broken lighthouse]

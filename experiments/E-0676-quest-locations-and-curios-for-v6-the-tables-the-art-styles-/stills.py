@@ -16,7 +16,7 @@ CAST = {'caves-c1-1': ('Webbed entrance', 'Tailoring', 'southerner-woman--tailor
  'fest-c1-2': ('Street of gifts', 'Intimidation', 'wolfkin-woman--intimidation-?'), 'fest-w1': ('Blossom orchard', 'Nature', 'dragonkin-man--nature-4'), 'fest-w3': ('Ribbon gate', 'Nature', 'catkin-woman--nature-1')}
 CAST = {k: (r, s, sorted(os.path.basename(x)[:-5] for x in glob.glob(FX + f'data/{u}.json'))[0]) for k, (r, s, u) in CAST.items()}
 cut = lambda id, z: Image.open(f"raw/cuts/{id + z if re.search(r'-c.*-', id) else f'{id}-1{z}'}.png").convert('RGBA')
-D = [F.load(f) for f in sorted(glob.glob('final/*.yaml'))]; CUR = {q['picture']: (q, d) for d in D for q in d['curios']}
+D = [F.load(f) for f in sorted(glob.glob('final/*.yaml'))]; CUR = {q['picture']: (q, d) for d in D for q in d['curios'] if 'picture' in q}
 def frame(u, p):
     d = json.load(open(FX + f'data/{u}.json')); f = d['frames'][p]; x, y = f['at']; w, h = f['size']; k = CM / d['px_per_cm']
     return Image.open(FX + f'cut/{u}.png').convert('RGBA').crop((x, y, x + w, y + h)).resize((round(w * k), round(h * k)), Image.LANCZOS), f['anchor'][0] * k, f['anchor'][1] * k, f['front'] * k

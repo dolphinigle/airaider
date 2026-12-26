@@ -70,7 +70,7 @@ curios:
   - [Leadership, "gives it the order to harvest, and it hands over all the gold", Talk]
   - [Roguery, digs the coins up behind its back while it plants the next ones, Walk]
   holds: [gold]
-  rooms: ["Golems' parlour", Stone bread bakery]
+  rooms: [Perfect cabbage garden, "Golems' parlour", Stone bread bakery]
   after: It kneels at the trough with its hands folded, and the earth is full of small empty holes.
 - name: Golem's stone sandwich
   concept: A golem's lunch on a stone stool, two thick slices of stone bread with a small locked box between them instead of ham.

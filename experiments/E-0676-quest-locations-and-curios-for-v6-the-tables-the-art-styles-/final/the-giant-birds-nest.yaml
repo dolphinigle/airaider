@@ -142,7 +142,7 @@ curios:
   concept: An old crossbow as big as a cart, on a wooden stand and pointing up at the sky, its thick string snapped.
   kind: thing
   skills:
-  - [Crafting, "puts on a new string, ready for the giant bird", Work]
+  - [Crafting, "puts on a new string and lays a bolt on it", Work]
   - [Ranged, "strings it, loads it and sets its sights on the sky", Work]
   holds: [next fight easier]
   rooms: ["Climbers' camp", Feather snowfield]

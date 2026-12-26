@@ -330,18 +330,18 @@
    "after": "The burner is cold, and the sticks are bare."
   },
   {
-   "name": "Stack of balloon sandbags",
-   "concept": "A knee-high stack of small sandbags, which keep the balloons from flying away.",
+   "name": "Handcart with a net",
+   "concept": "A cloud catcher's huge net of thick white rope, heaped on a wooden handcart, strong enough to hold a dragon.",
    "kind": "thing",
    "skills": [
     [
      "Crafting",
-     "cuts the seams a little, so that each bag bursts in a dragon's face",
+     "ties stones to its edge, so that it can be thrown over a dragon",
      "Work"
     ],
     [
      "Lore",
-     "knows that dragons cannot bear sand in their eyes, and gives everyone a bag to throw",
+     "knows that a dragon needs both its wings, and shows everyone where to throw it",
      "Work"
     ]
    ],
@@ -349,11 +349,11 @@
     "next fight easier"
    ],
    "rooms": [
-    "Cloud catchers' jetties",
     "Wind watch tower",
-    "Split island"
+    "Split island",
+    "Cloud meadow"
    ],
-   "after": "The stack is gone, and only a little spilled sand is left."
+   "after": "The handcart stands there empty."
   },
   {
    "name": "Tossing sky rock",
@@ -406,18 +406,18 @@
    "after": "All the holes are plugged with brown clay, and the stone is silent."
   },
   {
-   "name": "Boulder on a chain",
-   "concept": "A grey boulder as big as a cow, floating on a long chain like a balloon, which the wind tosses into everybody.",
+   "name": "Whipping chain",
+   "concept": "A broken bridge chain as thick as an arm, hooked to a stone post and whipping about in the wind like an angry snake.",
    "kind": "thing",
    "skills": [
     [
      "Athletics",
-     "hauls it down hand over hand and hooks the chain up short",
+     "catches its end, runs around the post with it and hooks it fast",
      "Work"
     ],
     [
      "Smithing",
-     "shortens the chain with hammer and tongs, link by link",
+     "grips its end with long tongs, winds it around the post and hooks it fast",
      "Work"
     ]
    ],
@@ -428,7 +428,7 @@
     "Great chain bridge",
     "Hanging root cave"
    ],
-   "after": "It floats quietly just above its iron peg on a very short chain."
+   "after": "The chain is wound tightly around the stone post and does not move."
   },
   {
    "name": "Whirlwind gate",

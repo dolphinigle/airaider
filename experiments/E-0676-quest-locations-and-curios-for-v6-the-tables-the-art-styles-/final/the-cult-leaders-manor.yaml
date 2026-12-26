@@ -128,7 +128,7 @@ curios:
   - [Tailoring, sews a wig of yellow wool in no time and swaps the two, Work]
   - [Roguery, puts a wig of yellow wool in its place in one quick move, Work]
   holds: [valuable item]
-  rooms: [Hedge animal garden, Lily pond, "Leader's dressing room"]
+  rooms: ["Leader's dressing room", Blue salon]
   after: A wig of yellow wool sits on the wooden head in its place.
 - name: Leader's pudding
   concept: A tall, trembling red pudding on a silver dish, shaped like the cult leader himself, with a cherry for a nose.
@@ -137,7 +137,7 @@ curios:
   - [Cooking, pours cream over it and gives everyone a big slice, "Work, then all Rest"]
   - [Doctor, stirs strengthening drops into the cream and makes everyone eat, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Orchid house, Lily pond]
+  rooms: [Candlelit dining room, Lily pond]
   after: Only the two feet of the pudding are left on the silver dish.
 - name: Talking parrot
   concept: A big red parrot on a golden perch, a tiny cult hood on its head and its beak wide open.
@@ -174,7 +174,7 @@ curios:
   - [Tailoring, sews its mouth shut with strong thread, Work]
   - [Nature, strokes the one leaf that makes it close and sleep, Work]
   holds: ["danger: one injury"]
-  rooms: [Orchid house, Manor front]
+  rooms: [Orchid house, Manor front, Hedge animal garden]
   after: Its mouth is shut tight, and its head hangs down.
 - name: Hedge bear
   concept: A giant bear cut out of a thick green hedge, standing right across the way with its arms spread.

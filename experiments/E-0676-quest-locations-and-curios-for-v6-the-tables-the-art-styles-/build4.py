@@ -38,7 +38,7 @@ ch = [(l, *B4[l['enemy'], l['land']]) for l in L if (l['name'], l['concept']) !=
 first = ['Ensorcelled thralls', 'Fae']; ch.sort(key=lambda c: (first.index(c[0]['enemy']) if c[0]['enemy'] in first else 9))
 changed = T(['Enemy', 'Before', 'Now', 'What it looks like'], [[('en', l['enemy']), ('', n if n != l['name'] else 'The same place'), ('n', l['name']), ('', l['concept'])] for l, n, x in ch]); print('changed', len(ch))
 CL = open(H + '/classics.txt').read().strip().split('\n'); nm = {l['name'] for l in L}; miss = [x for r in CL for x in r.split(' | ')[1].split(', ') if x not in nm]; assert not miss, miss
-b = S('changed', f'What changed: {len(ch)} locations', '<p>Every location was checked again, this time with a description of its enemy. The Ensorcelled thralls and the Fae come first. "The same place" means only the sentence is new.</p>' + changed) + S('places', 'All 360 locations', f'<p>Ten for every enemy, one in each kind of land. The last column is for whoever rewrites the events: <b>Kept</b> is the same place and name, <b>Renamed</b> is the same place with a plainer name, and <b>New</b> is a different place, so its old events go.</p>' + places) + S('classics', 'The classic RPG places, and where they are', T(['Kind', 'Locations'], [[('n', r.split(' | ')[0]), ('', r.split(' | ')[1])] for r in CL])) + b
+b = S('changed', f'What changed: {len(ch)} locations', '<p>Every location was checked again, this time with a description of its enemy. The Ensorcelled thralls and the Fae come first. "The same place" means only the sentence is new.</p>' + changed) + S('places', 'All 360 locations, for the events', f'<p>Ten for every enemy, one in each kind of land. The last column is for whoever rewrites the events: <b>Kept</b> is the same place and name, <b>Renamed</b> is the same place with a plainer name, and <b>New</b> is a different place, so its old events go.</p>' + places) + S('classics', 'The classic RPG places, and where they are', T(['Kind', 'Locations'], [[('n', r.split(' | ')[0]), ('', r.split(' | ')[1])] for r in CL])) + b
 up = lambda s: s[0].upper() + s[1:]
 from PIL import Image
 from stage import sky
@@ -68,18 +68,20 @@ import final as FN, page_final as PF, stills
 new = []; css += PF.CSS; con = lambda n: next(l['concept'] for l in L if l['name'] == n); ds = [FN.load(H + '/final/' + f + '.yaml') for f in ('the-spider-caves', 'the-festival-village')]
 for d in ds: PF.pictures(H, PD, d, new)
 b = PF.section(ds[0], con(ds[0]['location']), pic, S, stills.CAST, pics) + PF.section(ds[1], con(ds[1]['location']), pic, S, stills.CAST, v + '<script type="application/json" id="demo2-data">' + D2 + '</script>') + b
-b += S('ask', 'Where it stands', '<div class="ask"><p>The 360 locations are locked. These two are complete, rooms and curios, and wait for your look. Then the other 358 are written the same way.</p></div>')
+import tables_page as TP
+css += TP.CSS; print('tables', TP.write(H + '/raw/round3/tables.json', L))
+b = S('all', 'All 360 tables', TP.HTML) + b.replace(b[b.index('<section id="changed">'):b.index('<section id="places">')], '')
 html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Quest locations and curios</title>
-<meta name="claude:search" content="The 360 quest locations of a fantasy game, ten for each of 36 enemies, marked kept, renamed or new, and two of them complete with 12 rooms and 13 curios each.">
+<meta name="claude:search" content="The 360 quest locations of a fantasy game, ten for each of 36 enemies, each with a table of 12 rooms and 13 curios. Pick an enemy and a place, or search. Two places are shown drawn, with sound and motion.">
 <style>{css}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap"></head><body>
-<header><div class="w in"><h1>Quest locations and curios</h1><p>Two complete locations, each with 12 rooms and 13 curios. Below them, all 360 locations.</p><div class="toc"><a href="#caves">The spider caves</a><a href="#fest">The festival village</a><a href="#changed">What changed</a><a href="#places">All 360</a><a href="#classics">Classic places</a><a href="#tables">The tables</a><a href="#poses">Poses</a><a href="#ask">Where it stands</a></div></div></header>
+<header><div class="w in"><h1>Quest locations and curios</h1><p>All 360 locations, each with 12 rooms and 13 curios. Two of them are drawn.</p><div class="toc"><a href="#all">All 360 tables</a><a href="#caves">The spider caves</a><a href="#fest">The festival village</a><a href="#places">For the events</a><a href="#classics">Classic places</a><a href="#tables">The tables</a><a href="#poses">Poses</a><a href="#ask">Where it stands</a></div></div></header>
 <main>{b}</main><dialog id="big" aria-label="Enlarged picture"><img alt=""></dialog>
 <script>const D=document.getElementById('big'),DI=D.firstChild;document.querySelectorAll('.pb').forEach(p=>p.onclick=()=>{{const i=p.firstChild;DI.src=i.src;DI.alt=i.alt;D.showModal()}});D.onclick=()=>D.close();
 document.querySelectorAll('.stack td').forEach(c=>{{c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent}})
 let F='all';const en=document.getElementById('en'),go=()=>{{let any=0;document.querySelectorAll('.grp').forEach(g=>{{let n=0;g.querySelectorAll('tbody tr').forEach(r=>{{const s=F=='all'||r.querySelector('.mk').classList.contains(F);r.hidden=!s;n+=s}});g.hidden=!n||(en.value&&g.dataset.e!=en.value);any+=!g.hidden}});document.getElementById('none').hidden=!!any}};
 document.querySelectorAll('.fil button').forEach(x=>x.onclick=()=>{{F=x.dataset.f;document.querySelectorAll('.fil button').forEach(y=>y.setAttribute('aria-pressed',y==x));go()}});en.onchange=go</script></body></html>'''
-html = html.replace('</body>', '<script>' + open(H + '/demo.js').read() + '</script><script>' + open(H + '/demo2.js').read() + '</script></body>')
+html = html.replace('</body>', '<script>' + open(H + '/demo.js').read() + '</script><script>' + open(H + '/demo2.js').read() + '</script><script>' + open(H + '/tables.js').read() + '</script></body>')
 os.makedirs(H + '/raw/round3', exist_ok=True); open(H + '/raw/round3/index.html', 'w').write(html); print(len(L), N, len(html)); open(H + '/raw/round3/new.txt', 'w').write('\n'.join(new))

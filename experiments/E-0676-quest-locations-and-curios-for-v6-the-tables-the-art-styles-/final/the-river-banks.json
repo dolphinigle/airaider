@@ -154,12 +154,12 @@
   },
   {
    "name": "Boat full of leeches",
-   "concept": "An old rowing boat on two blocks, full of brown water and fat black leeches, a small locked box lying at its bottom.",
+   "concept": "An old rowing boat on two blocks, full of brown water and fat black leeches, a small locked box sticking half out of it.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "collects the leeches in a jar, for good medicine, and takes the box",
+     "collects the leeches in a jar, for good medicine, and drains the boat",
      "Work"
     ],
     [
@@ -452,7 +452,7 @@
    ],
    "rooms": [
     "Gnawed trees",
-    "Beaver dam",
+    "Clay bank",
     "Rapids"
    ],
    "after": "There is a wide gap in the middle of the wall, with sticks and mud on both sides."

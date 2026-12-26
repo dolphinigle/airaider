@@ -306,18 +306,18 @@
    "after": "She sits there humming and pulls a plain wooden comb through her smooth hair."
   },
   {
-   "name": "Back-rubbing water wheel",
-   "concept": "A small wooden water wheel with soft sponges tied to its paddles, turning in a trough and scrubbing tired backs.",
+   "name": "Stove with fried bananas",
+   "concept": "A small clay stove with a wide pan of golden fried bananas sizzling on it, the pirates' snack after every dive.",
    "kind": "thing",
    "skills": [
     [
      "Doctor",
-     "washes everyone's backs and wounds and bandages them",
+     "binds everyone's wounds while they eat something hot and sweet",
      "Work, then all Rest"
     ],
     [
-     "Crafting",
-     "sets the wheel to turn slowly and lets everyone lean against it",
+     "Cooking",
+     "drips honey on the bananas and serves everyone",
      "Work, then all Rest"
     ]
    ],
@@ -325,10 +325,10 @@
     "heals the squad"
    ],
    "rooms": [
-    "Row of water wheels",
+    "Divers' boards",
     "Cliff of many waterfalls"
    ],
-   "after": "The small wheel stands still, its sponges dripping."
+   "after": "The stove is cold, and its pan is empty."
   },
   {
    "name": "Bamboo water cannon",

@@ -68,7 +68,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, lifts the candle down onto a flat stone and takes the dish, Work]
-  - [Smithing, "warms the dish until the wax lets go, and pulls it out", Work]
+  - [Smithing, "warms the dish until the wax lets go, and puts a flat stone in its place", Work]
   holds: [gold]
   rooms: [Rock windows, Slope of broken gods]
   after: The red candle burns on a flat stone, and the golden dish is gone.

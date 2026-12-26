@@ -77,7 +77,7 @@ curios:
   concept: The skeleton of a butler in a black tailcoat, standing as straight as ever, a small locked box on his silver tray.
   kind: thing
   skills:
-  - [Lore, "rings the little dinner bell, as one did, and he lets go of the tray", Work]
+  - [Lore, "rings the little dinner bell, as in the old days, and he lets go of the tray", Work]
   - [Crafting, loosens his finger bones one by one, Work]
   holds: [loot box]
   rooms: [Burnt dining room, Scratched portrait gallery]
@@ -155,7 +155,7 @@ curios:
   - [Crafting, pushes a wooden wedge under each runner, Work]
   - [Athletics, holds it by the neck and kicks a wedge under each runner, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Broken attic, Broken avenue gate, Street of ruined mansions]
+  rooms: [Broken attic, Roofless staircase hall, Street of ruined mansions]
   after: The rocking horse stands still, with a wedge under each of its runners.
 - name: Shouting front door
   concept: A front door standing in its frame without a house, its bronze knocker, an angry man's face, shouting for the masters.

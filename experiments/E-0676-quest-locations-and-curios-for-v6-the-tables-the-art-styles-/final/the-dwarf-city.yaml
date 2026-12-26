@@ -149,10 +149,10 @@ curios:
   rooms: [Cold forge hall, Lever and gear room]
   after: The stone rack is empty.
 - name: Mug-throwing beer machine
-  concept: A brass tavern machine of the dwarfs that fills stone mugs with beer and hurls them in all directions.
+  concept: A brass tavern machine of the dwarves that fills stone mugs with beer and hurls them in all directions.
   kind: thing
   skills:
-  - [Magic, "stops all its wheels with a spell, one mug between them", Attack]
+  - [Magic, "stops its wheels with a spell just as a mug drops between them", Attack]
   - [Ranged, "throws a stone mug back, right between its wheels", Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Old dwarf tavern, Dwarf city gate, Lever and gear room]

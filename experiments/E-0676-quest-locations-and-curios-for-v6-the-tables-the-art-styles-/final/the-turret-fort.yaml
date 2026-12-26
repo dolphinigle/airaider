@@ -134,7 +134,7 @@ curios:
   - [Doctor, "binds everyone's wounds and orders them all to bed", "Work, then all Rest"]
   - [Survival, shows everyone how a soldier falls asleep at once anywhere, "Work, then all Rest"]
   holds: [heals the squad]
-  rooms: [Unused barracks, Target yard]
+  rooms: [Hall of empty armour, Cannonball store]
   after: The bed is thoroughly rumpled for the very first time.
 - name: Box of bombs
   concept: An open wooden box full of straw and round black bombs as big as apples, each with a short fuse.

@@ -154,7 +154,7 @@ curios:
   - [Athletics, catches the crank and holds it until the rollers stop, Work]
   - [Magic, breaks the spell that turns it, Attack]
   holds: ["danger: everyone is hurt"]
-  rooms: [Steam laundry, "Director's office", Bath hall]
+  rooms: [Steam laundry, Bath hall]
   after: The rollers stand still, with one wet bed sheet hanging limp between them.
 - name: Night nurse with a whistle
   concept: A stern nurse with three eyes, sitting on a chair with a silver whistle between her lips, ready to call the monsters.

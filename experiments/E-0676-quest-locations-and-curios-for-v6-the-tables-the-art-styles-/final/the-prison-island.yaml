@@ -72,7 +72,7 @@ curios:
   - [Smithing, cuts the chain and takes the ball off, Work]
   - [Mining, breaks the chain with a pickaxe and rolls the ball away, Work]
   holds: [gold]
-  rooms: [Raft beach, Tide cells]
+  rooms: ["Rich prisoner's cell", Tide cells]
   after: Only the iron shackle and a bit of chain are left on the flat stone.
 - name: Loaf with a box
   concept: A loaf of bread as big as a pillow on a wooden crate, with the corner of a small iron box sticking out.
@@ -143,7 +143,7 @@ curios:
   concept: A big wooden tub of white starch, with six grey guards' shirts soaking in it.
   kind: thing
   skills:
-  - [Tailoring, "stirs in ten times too much starch, and the shirts dry as hard as boards", Work]
+  - [Tailoring, "stirs in ten times too much starch, so that the guards can hardly move in their shirts", Work]
   - [Alchemy, makes the starch so strong that the shirts dry as hard as boards, Work]
   holds: [next fight easier]
   rooms: [Prison laundry, Walking yard]

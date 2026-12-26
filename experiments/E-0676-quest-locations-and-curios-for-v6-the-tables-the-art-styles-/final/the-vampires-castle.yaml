@@ -90,7 +90,7 @@ curios:
   - [Alchemy, brushes the joints with a drink that eats rust, Work]
   - [Smithing, taps the joints loose and oils them, Work]
   holds: [recruit]
-  rooms: [Black courtyard, Cliff road]
+  rooms: [Black courtyard, Cliff road, Castle drawbridge]
   after: She stretches both arms high above her head and laughs, the joints of her armour shining.
 - name: Castle jailer
   concept: A broad orc woman with a ring of keys at her belt, sitting on an iron ball and polishing a big iron collar.
@@ -182,5 +182,5 @@ curios:
   - [Artistry, "plays the right tune on the keyboard, and the two middle pipes spring out", Work]
   - [Crafting, unscrews the two middle pipes and lifts them out, Work]
   holds: ["danger: the quest ends"]
-  rooms: [Organ room, Red carpet corridor, Castle drawbridge]
+  rooms: [Organ room, Red carpet corridor]
   after: The two middle pipes lie on the ground, and there is a gap wide enough to walk through.

@@ -155,7 +155,7 @@ curios:
   - [Crafting, jams an iron bar into its wheel, Work]
   - [Athletics, holds the wheel still and pushes an iron bar into it, Work]
   holds: ["danger: everyone is hurt"]
-  rooms: [Poster printing shop, Yard of taken bells, Canal checkpoint]
+  rooms: [Poster printing shop, Yard of taken bells]
   after: The press stands still, with an iron bar stuck through its wheel.
 - name: Frightened mayor
   concept: A pale wolfkin woman with a mayor's golden chain, sitting at a small desk and holding up a hand bell to call the soldiers.
