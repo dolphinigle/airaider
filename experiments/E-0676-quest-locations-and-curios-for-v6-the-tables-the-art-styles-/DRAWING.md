@@ -24,8 +24,9 @@ For whoever draws the rooms and curios of the 360 quest locations. Everything he
 Work in a scratch checkout with `raw` linked to `/mnt/work/airaider/airaider-data/experiments/E-0676-…/raw`, never in the play folder.
 
 1. **Read the rows:** `python3 first.py show q017 q018 ..`
-2. **Write the picture words** into `words/<name>.json` (the form is in `first.py`'s first lines; `words/00-first-five.json` is the example). Rules below.
+2. **Write the art concepts** (the second of the three tables, [tables.md](../../docs/design/tables.md) "The chain"; called "picture words" on this page) into `words/<name>.json` (the form is in `first.py`'s first lines; `words/00-first-five.json` is the example). Rules below.
 3. **Check and put them in:** `python3 first.py check words/<name>.json` must say 0 faults, then `python3 first.py put words/<name>.json`, then `python3 final.py final/<location>.yaml ..`: it must say `WRONG []`. The prompts are now in `prompts/`.
+   **Then a fresh reader reads them** against their concepts and side by side, and the designer sees them as a table, before anything is drawn.
 4. **Draw:** `python3 first.py draw 10 q017 q018 ..`, in the background. Ten at once, about a minute each. It skips what is drawn and stops by itself when three in a row bring nothing, which is how a limit shows: wait for the reset and start the same line again.
 5. **Look:** `python3 watch.py 90` (seconds) cuts and checks whatever is drawn and not checked yet, beside its row, and the rooms' floors; `python3 watch.py report` lists the faults. It asks only for faults a player would notice, twice before it calls one; tried on five planted faults and three good pictures (2026-12-26), all eight right. (`first.py look` is the older, far stricter question: it calls half of all good pictures wrong.) Pictures are only ever looked at by Haiku, never by a bigger model.
    **Then `python3 points.py <curio ids>`** (once the picture is accepted): in one look Haiku gives the particle sources, the points where the skills land, and the middle, width and depth of the ground it touches, before and after. The shadow is drawn from that (the designer: "many of the shadow placement is wrong, like the cat"; "they can do it in the same haiku check that does particles etc"), and the middle of that ground stands on the mercs' line. `python3 shade.py <curio ids>` measures that a shadow is there, about 0.65 like the mercs' own; Haiku cannot judge faint shadows.
@@ -64,7 +65,7 @@ Places with a catch, from the readers: the red moon ballroom and the swan lake (
 ## Job A, the first set
 
 1. Five places first (`q001 q030 q202 q211 q236`): drawn and shown 2026-12-26, "i think its fine" (point 2827). The forest was shown in three other art styles (`style_forest.py`); the designer: "ok i think game own illustration style is fine", "so i think its fine". Nothing changes.
-2. Then the picture words of all the others: done 2026-12-26, all 360, in `words/*.json` (six Opus writers, about 12 minutes).
+2. Then the picture words of all the others: done 2026-12-26, all 360, in `words/*.json` (six Opus writers, about 12 minutes). **Not yet read by a fresh reader, nor shown as a table (point 2831):** the drawing was stopped at 124 pictures for that.
 3. Draw ten at once, look, mend, save after every hundred or so.
 4. Show the designer the places on a page, a location a row.
 
