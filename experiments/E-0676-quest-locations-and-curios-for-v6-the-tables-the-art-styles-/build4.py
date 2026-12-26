@@ -14,7 +14,7 @@ plain = lambda rs: [[('', c) for c in r] for r in rs]
 b = S('tables', 'The tables, in two steps', '<p>Each row starts from a concept: one plain sentence saying what you see. First we agree on the locations. Then each location\'s rooms and curios are designed <b>together</b>, by one writer in one go, because each curio needs rooms it belongs in and each room needs curios that make sense there.</p>' + T(['Step', 'We write', 'Facts for the game', 'Comes later'], plain([
  ['<b>1. Locations</b>', 'Name, concept', 'Enemy, land, which other enemies can be met there', 'Nothing. The rooms carry on from here'],
  ['<b>2. Rooms</b>, together with', 'Name, concept, what the squad stands on', 'Fight, curio or boss; outdoors or indoors, for the weather', 'The art text'],
- ['<b>2. Curios</b>', 'Name, concept, and for each skill: what the merc does and which pose shows it', 'What it holds, the rooms it can stand in', 'How it looks once opened, the art text. Haiku sets its size next to a merc after it is drawn']])))
+ ['<b>2. Curios</b>', 'Name, concept, for each skill what the merc does and which pose shows it, and how it looks once it is done', 'What it holds, the rooms it can stand in', 'The art text. Haiku sets its size next to a merc after it is drawn']])))
 b += S('v5', 'What we take from v5', T(['v5 did this', 'For v6'], plain([
  ['Each room says what the squad stands on, and everything else is behind them', '<b>Kept.</b> This replaces mood and the list of things'],
  ['Each room says if it can hold a fight, a curio or the boss. Nearly all can hold a fight', '<b>Kept</b>'],
@@ -49,7 +49,7 @@ for k in C.ROOMS:
     Q = C.rows(C.CURIOS[k]); here = lambda n: ', '.join(q[0] for q in Q if n in [x.strip() for x in q[5].split(',')]) or 'None: the boss is here'
     w += f'<h3>{k}</h3><p>{next(l["concept"] for l in L if l["name"] == k)}</p>' + T(['Room', 'Concept', 'Stands on', 'Where', 'Curios that can stand here'], [[('n', r[0]), ('', r[1]), ('', r[2]), ('', up(r[3])), ('', here(r[0]))] for r in C.rows(C.ROOMS[k])])
     w += '<p style="margin-top:26px"><b>Its curios</b></p>' + T(['Curio', 'Concept', 'What the merc does, and the pose', 'Holds', 'Can stand in'], [[('n', c[0]), ('', c[1]), ('w', ''.join(f'<p><b>{a}:</b> {d}. <i>{z}</i></p>' for a, d, z in C.ways(c))), ('', up(c[4])), ('', c[5])] for c in C.rows(C.CURIOS[k])])
-b += S('walk', 'Two locations, with their rooms and curios', '<p>One outdoors, one indoors, each complete. A quest uses up to six of the rooms. Every room can hold a fight.</p>' + w)
+b += S('walk', 'Older samples: two whole locations', '<p>From before the pilot. One outdoors, one indoors, each complete. A quest uses up to six of the rooms. Every room can hold a fight.</p>' + w)
 B4 = {}
 for l in open(H + '/locations-2687.txt').read().split('\n'):
     if l.startswith('## '): en = l[3:].replace('Unknown', 'Fae')
@@ -59,14 +59,17 @@ first = ['Ensorcelled thralls', 'Fae']; ch.sort(key=lambda c: (first.index(c[0][
 changed = T(['Enemy', 'Before', 'Now', 'What it looks like'], [[('en', l['enemy']), ('', n if n != l['name'] else 'The same place'), ('n', l['name']), ('', l['concept'])] for l, n, x in ch]); print('changed', len(ch))
 CL = open(H + '/classics.txt').read().strip().split('\n'); nm = {l['name'] for l in L}; miss = [x for r in CL for x in r.split(' | ')[1].split(', ') if x not in nm]; assert not miss, miss
 b = S('changed', f'What changed: {len(ch)} locations', '<p>Every location was checked again, this time with a description of its enemy. The Ensorcelled thralls and the Fae come first. "The same place" means only the sentence is new.</p>' + changed) + S('places', 'All 360 locations', f'<p>Ten for every enemy, one in each kind of land. The last column is for whoever rewrites the events: <b>Kept</b> is the same place and name, <b>Renamed</b> is the same place with a plainer name, and <b>New</b> is a different place, so its old events go.</p>' + places) + S('classics', 'The classic RPG places, and where they are', T(['Kind', 'Locations'], [[('n', r.split(' | ')[0]), ('', r.split(' | ')[1])] for r in CL])) + b
-b += S('ask', 'Where it stands', '<div class="ask"><p>The 360 locations are accepted. Next come the rooms and curios of each location.</p></div>')
+up = lambda s: s[0].upper() + s[1:]
+R, Q = C.rows(C.PILOT_ROOMS), C.rows(C.PILOT_CURIOS); at = lambda n: ', '.join(q[0] for q in Q if n in [x.strip() for x in q[5].split(',')])
+b = S('pilot', f'The pilot: {C.PILOT}', f'<p>{next(l["concept"] for l in L if l["name"] == C.PILOT)} Three of its twelve rooms and three of its thirteen or so curios.</p><h3>Rooms</h3>' + T(['Room', 'Concept', 'Squad stands on', 'Where', 'Can hold', 'Its curios'], [[('n', r[0]), ('', r[1]), ('', r[2]), ('', up(r[3])), ('', up(r[4])), ('', at(r[0]))] for r in R]) + '<h3>Curios</h3>' + T(['Curio', 'Concept', 'What the merc does, and the pose', 'Once it is done', 'Holds', 'Can stand in'], [[('n', c[0]), ('', c[1]), ('w', ''.join(f'<p><b>{a}:</b> {d}. <i>{z}</i></p>' for a, d, z in C.ways(c))), ('', c[6]), ('', up(c[4])), ('', c[5])] for c in Q])) + b
+b += S('ask', 'Where it stands', '<div class="ask"><p>The 360 locations are locked. The pilot waits for your look. If its tables are right, the rest of The spider caves comes next.</p></div>')
 html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Quest locations and curios</title>
 <meta name="claude:search" content="The 360 quest locations of a fantasy game, ten for each of 36 enemies, marked kept, renamed or new, with two locations followed through their rooms and curios.">
 <style>{css}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap"></head><body>
-<header><div class="w in"><h1>Quest locations and curios</h1><p>All 360 locations, each with a name and one sentence saying what it looks like. Below them, two locations with their rooms and curios.</p><div class="toc"><a href="#changed">What changed</a><a href="#places">All 360</a><a href="#classics">Classic places</a><a href="#tables">The tables</a><a href="#v5">From v5</a><a href="#poses">Poses</a><a href="#walk">Rooms and curios</a><a href="#ask">Where it stands</a></div></div></header>
+<header><div class="w in"><h1>Quest locations and curios</h1><p>First the pilot: three rooms and three curios of one location. Below it, all 360 locations.</p><div class="toc"><a href="#pilot">The pilot</a><a href="#changed">What changed</a><a href="#places">All 360</a><a href="#classics">Classic places</a><a href="#tables">The tables</a><a href="#v5">From v5</a><a href="#poses">Poses</a><a href="#walk">Older samples</a><a href="#ask">Where it stands</a></div></div></header>
 <main>{b}</main>
 <script>document.querySelectorAll('.stack td').forEach(c=>{{c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex].textContent}})
 let F='all';const en=document.getElementById('en'),go=()=>{{let any=0;document.querySelectorAll('.grp').forEach(g=>{{let n=0;g.querySelectorAll('tbody tr').forEach(r=>{{const s=F=='all'||r.querySelector('.mk').classList.contains(F);r.hidden=!s;n+=s}});g.hidden=!n||(en.value&&g.dataset.e!=en.value);any+=!g.hidden}});document.getElementById('none').hidden=!!any}};
