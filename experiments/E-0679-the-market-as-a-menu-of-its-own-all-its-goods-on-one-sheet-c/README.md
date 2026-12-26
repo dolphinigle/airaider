@@ -28,6 +28,8 @@ Page: https://claude.ai/artifact/57x6z33Vq1xrbthcs5RWqg (slug `215cf9cd-5c0b-434
 
 **Round 2 (point 2758):** "the shortage menu is bad. very unclear", "it also wont fit, i have so much i need at endgame". The top row's small marks are gone; "Short this week" is a tab of the great sheet, a card a good in words, 2 to 5 columns as they grow in number: `#4` has 31 short, 75 at once still fit, three-digit numbers whole. Goods that last a week or two are not in it: they have an hourglass on their tile under "All goods" (`#3-all`, `#4-all`). Past 14 goods the basket shows three small ones in a line, a press takes one out.
 
+**Round 3 (point 2761):** the short list "looks good"; under "All goods" the makers lost their dark square and their hanging sign: E-0670's plain icons, cut to their edges, 72 px with a soft shadow. Rerun: all 121 goods still fit, nothing overlaps, buying works.
+
 ## Next
 
 The designer's word; then the pictures saved, notes for the builder in concept-art.md, the directory's three Market rows.

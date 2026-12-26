@@ -7,6 +7,9 @@ def put(k, im, q=88): b = io.BytesIO(); im.save(b, 'WEBP', quality=q, alpha_qual
 def icon(k, name, z=144): put(k, Image.open(f'{IC}raw/cut/{W[name]}.webp').convert('RGBA').resize((z, z), Image.LANCZOS))
 for g in re.findall(r'[a-z-]+', re.search(r'FAM=`([^`]*)`', open('mock/play/goods.js').read())[1]): icon('g-' + g, 'Goods / ' + g.replace('-', ' ').capitalize(), 168)
 for n in ('Farm', 'Pasture', "Hunter's Lodge", 'Work Yard', 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Brewery', 'Shrine', 'Mage Tower', 'Scriptorium', 'Atelier', 'Market'): icon('b-' + n, 'Buildings / ' + n)
+at = os.getcwd(); os.chdir(IC); sys.path.insert(1, os.getcwd()); import prompts; os.chdir(at); PLAIN = {n: f'b-{i % 14:02}-{i // 14}' for i, n in enumerate(prompts.BLD)}  # as E-0670 rest.py's PLAIN; the makers in the list: the building's plain icon, no sign, cut to its edges
+for n in ('Farm', 'Pasture', "Hunter's Lodge", 'Work Yard', 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Brewery', 'Shrine', 'Mage Tower', 'Scriptorium', 'Atelier'):
+    q = Image.open(f'{IC}raw/cut/{PLAIN[n]}.webp').convert('RGBA'); q = q.crop(q.getchannel('A').point(lambda v: 255 if v > 40 else 0).getbbox()); q.thumbnail((144, 144), Image.LANCZOS); put('p-' + n, q)
 for k, n in dict(none='States of things and buildings / Out of stock', wk='Time / Weeks left', winter='Time / Winter', wstall='Upgrades of their own / Winter Stall', buy='Buttons / Buy', stall='Menus and layers / Market menu', goods='Menus and layers / Goods').items(): icon(k, n)
 put('board', Image.open(X('0673') + 'raw/look/sign-ew.png').convert('RGBA'), 94)
 put('room1', Image.open(X('0648') + 'raw/concepts/t/market.webp').convert('RGB').resize((1920, 1080), Image.LANCZOS), 88)
