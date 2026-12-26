@@ -10,7 +10,7 @@ decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
-**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Round 2 is on the page** (their faults with round 1: point 2640); it waits for their word.
+**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Round 3 is on the page: a fort of six rooms, its rooms in seven ways of drawing (point 2647).** Round 2 was "much better" (their faults with round 1: point 2640).
 
 ## Setup
 
@@ -47,6 +47,25 @@ Near view, Depth off to on: colour 142 to 120, brown share 79% to 65% (concept p
 Changed: eight sheets redrawn; rooms darkened and cooled by code with fires and lamps kept; the frame's shadow and the lantern's pool baked once into each room; small views drawn from halved copies, so edges stay smooth. Two earlier rulings are set aside by the designer's newer words: no recess shadow (1916) and never dark (2333). People keep their size, five a room.
 
 Haiku on round 2: roofs 4 of 10 (banners and ivy look stuck on), busier than the painting, the prison the hardest to read. Still from round 1, with the thick line: details by kind, decorations, palisade outside, ivy.
+
+### Round 3 (point 2647): how the rooms are drawn, their shape, their colour
+
+Six rooms (smithy, gate, cookhouse, farm, mage's study, brewhouse underground), 36 new pictures on the subscription, one try each, about 70 s each. `styles.py` has the style words (`ALL`) and the wall colours (`WALL`); the concept lines are E-0648's own. `python3 styles.py wide` lists what is not drawn; `SHAPE=".. 2:1 .." xargs -P 6 -L1 ./draw.sh`. `wide.py`: who stands where and the picture of five attached to a prompt. `stylerooms.py`: cuts windows and sky. `page2.html`, `build2.py`, `shots2.mjs`, `pack.py <out> six`, `try2.mjs`: the page. `compare.py`: Haiku on all seven.
+
+- **Shape:** the rooms were 16:9, about 3:5.3, so 3:5 would have been narrower; 3:6 it is. Someone of 185 cm in front stands 60% high (was 48%). Five at 60% would fill 102 to 143% of a 16:9 room and 87 to 123% of a 3:6 one (`wide.py`), so they overlap a little in the farm, the study and the smithy.
+- **Colour:** each room's own dark wall colour in the prompt; nothing darkened by code but in "As now".
+
+| Rooms | brown share | wall light |
+|---|---|---|
+| Rich detail, 3:6 | 62% | 74 |
+| Big and bold | 50% | 68 |
+| Colour woodcut | 54% | 64 |
+| Picture book | 53% | 72 |
+| Hand-painted and chunky | 53% | 66 |
+| Animated film | 55% | 64 |
+
+- **Haiku:** zoomed out rich 3:6, bold, film, then woodcut; zoomed in bold, woodcut, chunky, then as now. As now is last zoomed out. The picture book does not look like gouache. Small thumbnails, one read: rough.
+- **Not done:** nobody was moved by hand to fit a finished picture, so some stand in front of or in the furniture (the smithy's anvils most). The farm of "As now" had gone grey because `shade.py` cooled daylight rooms too: fixed.
 
 ## Next
 
