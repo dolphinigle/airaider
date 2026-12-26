@@ -52,3 +52,5 @@ Checks: Haiku on the ten forts: floors and rooms grow from a palisade to a palac
 ## Verdict
 
 Accepted (D-1103 point 2403). Working screens settled in four rounds what painted pictures had left open in one. For a free painting a short brief in the designer's words, with the game's picture and one art style, beat two long ones about building and realism.
+
+**The facing (2026-12-26, point 2768):** the mercs no longer all look right: to the right of the painting seven of eight are turned to face it, to the left one in eight looks away, in the middle half of them (`crowd()`, `l`; the face boxes are mirrored with them). `talk.cjs`: 6 or 7 speak at tier 9, 6 to 8 of 36, no faults; on the page.

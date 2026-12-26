@@ -22,6 +22,8 @@ Written by Claude by hand, all 152 side by side, in the form of the factions' st
 
 Page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`). Waiting for the designer's word.
 
+**The check (point 2771):** two Opus readers, half each, on three things: what a fan expects at once, a wrong reading, lines that are odd or unclear alone. Second half: 47 of 67 entries changed, 134 lines; misread were shundere, lecher, vengeful, smooth talker, foodie, zealot. `apply.py review.md` puts a reader's file in. A third reader looks for archetypes that are missing.
+
 ## Next
 
 After the word: put who, talks and the six lines into the briefs of `tools/pools/specs.mts` in place of `what` and `talk`, then the Prestige lines (E-0680), then the to-do in the document.
