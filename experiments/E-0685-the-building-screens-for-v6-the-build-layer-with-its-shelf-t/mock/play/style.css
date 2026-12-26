@@ -37,3 +37,7 @@
 .sc{padding:3px 14px 4px 8px;border-radius:9px;background:#f6e9cdf0;box-shadow:0 0 0 2px var(--c),0 3px 6px #0005}
 
 .pt{position:absolute;inset:0;width:1920px;height:1080px}
+/* the tree: a built building is printed in full colour with its name on a coloured plate and its tier as a seal; one not built is ink lines only; one that waits is fainter, with a padlock */
+.nd.can>.sg,.nd.shy>.sg{filter:none}.nd.lk>.sg,.nd.na>.sg{filter:none;opacity:.42}.nd b{background:none}.nd.blt b{background:var(--c);color:#fff6df;padding:3px 9px 4px;margin-top:-5px;box-shadow:0 0 0 2px #fbf3df,0 3px 5px #0007}.nd.blt.on b{background:var(--c)}.nd.blt>.sg{filter:drop-shadow(0 4px 4px #0009)}
+.seal{position:absolute;right:4px;top:-4px;width:42px;height:42px;display:grid;place-items:center;border-radius:50%;font-style:normal;font-weight:800;font-size:20px;line-height:1;color:#fff;box-shadow:0 0 0 3px #fbf3df,0 0 0 5px #3a2413,0 3px 6px #0008}
+.nd.on{background:#fff8e6;box-shadow:0 0 0 2px #7a5a34}

@@ -44,3 +44,10 @@ if __name__ == '__main__':
 # the painted pages
 for k in ('tree', 'stands'):
     if os.path.exists(f'raw/pics/page-{k}-1.png'): Image.open(f'raw/pics/page-{k}-1.png').convert('RGB').save(f'{O}paint-{k}.webp', quality=93, method=4)
+
+# the signs as ink lines only, for buildings not built yet
+import json, numpy as np; s=open('mock/play/data.js').read(); B=json.JSONDecoder().raw_decode(s[s.index('{'):])[0]
+D=np.array([58,36,19.]); P=np.array([249,240,217.])
+for k in B:
+    im=np.asarray(Image.open(f'mock/play/i/s-{k}.webp').convert('RGBA')).astype(float); L=(im[...,:3]@[.299,.587,.114])/255; t=np.clip((L-.16)/(.40-.16),0,1); t=t*t*(3-2*t)
+    o=np.dstack([D*(1-t[...,None])+P*t[...,None],im[...,3]]).clip(0,255).astype('uint8'); Image.fromarray(o,'RGBA').save(f'mock/play/i/n-{k}.webp',quality=88,alpha_quality=88,method=4)
