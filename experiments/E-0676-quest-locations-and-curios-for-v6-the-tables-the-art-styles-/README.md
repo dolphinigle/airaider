@@ -16,6 +16,8 @@ The designer, verbatim: "your next task is to design locations and curios. pls c
 
 **WHERE IT STANDS (point 2665): START HERE.** The core guide is accepted: [docs/design/tables.md](../../docs/design/tables.md) (page https://claude.ai/artifact/JjHxqKhZD5JQzFfUzC9Epa, source `guide/index.html`). Rounds 1 and 2 below (`places.py`, `table.py`; page https://claude.ai/artifact/HKJerZxoKLMWabwHxcFNET) are refused as overspecified and without a concept: read them only for ideas and the drawn samples.
 
+**NEXT (point 2741), nothing of it done yet:** in `final/*.yaml` give the two captives a firmer "after" and draw again: the **Cocoon robber** (`caves-c3`, with the loom) blindfolded and gagged with cloth, hands roped; the **Drunk druid** (`fest-c5`, with the torch rack) another way, *Claude's idea:* an iron collar chained to the barrel and irons on his wrists. Then steps 4 and 5 below for these two, and the page (live version 1798273697-711a, slug 84207c3a-1d56-4dc3-828e-1b8d3cf58ec0). Ask whether the two locations are final before writing the other 358. Dialogue: FT-140.
+
 **Round 12 (point 2739), TWO WHOLE LOCATIONS, waiting on the designer: HOW EVERY LOCATION IS MADE FROM NOW ON.** The rows live in `final/<location>.yaml`, one file a location, no longer in `concepts.py`.
 1. Read the location's enemy ([enemy-types.md](../../docs/design/enemy-types.md)), its nine sister locations and its event stories (E-0553 `quest_at`). One writer writes the file: rooms and curios together, with the picture words (`words`, `light`).
 2. `final.py` checks it (12 rooms, 2 for the boss, all 13 prizes and dangers, poses, two rooms a curio, two curios a room, **any quest always gets six different rooms**), writes the `.json` and the prompts.
