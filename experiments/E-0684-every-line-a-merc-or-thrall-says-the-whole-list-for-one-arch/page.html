@@ -51,11 +51,11 @@ const O=[['Two lines for each curio','One before, when the chance is 50% or bett
 function draw(){
  $('opt').innerHTML=O.map((o,i)=>`<button id="o${i}" aria-pressed="${i===c}"><b>${e(o[0])}</b>${e(o[1])}<em>${f(N.opt[i])} lines an archetype. With everything above ${big(N.all[i])} in all, about ${N.hours[i]>=48?Math.round(N.hours[i]/24)+' days':Math.round(N.hours[i])+' hours'} of writing.</em></button>`).join('');
  O.forEach((_,i)=>$('o'+i).onclick=()=>{c=i;draw();$('o'+i).focus()});
- $('sum').textContent=`${N.moments} moments, ${f(N.now[0])} lines for one archetype. For all ${N.archetypes} archetypes and ${N.thralls+2} thralls that makes ${big(N.now[1])}, about ${Math.round(N.nowh)} hours of writing in the background.`;
+ $('sum').textContent=`${N.moments} moments, ${f(N.now[0])} lines for a man, and as many others for a woman. For all ${N.archetypes} archetypes and ${N.thralls+2} thralls that makes ${big(N.now[1])}.`;
  const L=S.map(s=>[s.k,s.t,lines(s)]),m=Math.max(...L.map(x=>x[2]));
  $('bars').innerHTML=L.map(x=>`<a href="#${x[0]}"><span>${e(x[1])}</span><i style="width:${x[2]/m*100}%"></i><b>${f(x[2])}</b></a>`).join('');
 }
-$('onep').textContent='Five lines for each comment. Their own lines are written for each of 46 skills and fighting styles, for a man and a woman. Whenever the game gets a new comment, every archetype gets its lines for it.';
+$('onep').textContent='Five lines for each comment. Their own lines are written for each of 46 skills and fighting styles. Every line is split by gender. Whenever the game gets a new comment, every archetype gets its lines for it.';
 const v=i=>{document.body.dataset.v=i;for(const k of[3,4,5])$('v'+k).setAttribute('aria-pressed',k===i)};for(const k of[3,4,5])$('v'+k).onclick=()=>v(k);
 const hot=window.claude?.hot;hot?.snapshot(()=>({c,v:+document.body.dataset.v}));const start=d=>{if(d?.c>=0)c=d.c;if(d?.v)v(d.v);draw();document.getElementById(location.hash.slice(1))?.scrollIntoView()};hot?.ready?hot.ready(start):start(hot?.data);
 }</script></body></html>

@@ -19,7 +19,7 @@ N=dict(archetypes=len(merc),thralls=len(thrall),sets=sets,moments=sum(len(s['r']
 cm,ct=(sum(v[i] for v in N['com'].values()) for i in(0,1))
 N['one']=[2*N['ownM']+cm+o for o in N['opt']]; N['all']=[sets*N['ownM']+len(merc)*cm+len(thrall)*(2*N['ownT']+ct)+(len(merc)+len(thrall))*o for o in N['opt']]
 N['hours']=[round(x/N['hour'],1) for x in N['all']]
-N['now']=[2*N['ownM']+cm,N['all'][0]-(len(merc)+len(thrall))*N['opt'][0]]; N['nowh']=round(N['now'][1]/N['hour'],1)
+N['now']=[N['ownM']+cm,sets*(N['ownM']+cm)+2*len(thrall)*(N['ownT']+ct)]; N['nowh']=round(N['now'][1]/N['hour'],1) # every line by gender (point 2801)
 (H/'counts.json').write_text(json.dumps(N,indent=1)); print(json.dumps(N))
 o=H/'raw/page'; o.mkdir(parents=True,exist_ok=True); j=lambda x:json.dumps(x,ensure_ascii=False).replace('</','<\\/')
 (o/'index.html').write_text((H/'page.html').read_text().replace('/*S*/',j(S)).replace('/*N*/',j(N)))

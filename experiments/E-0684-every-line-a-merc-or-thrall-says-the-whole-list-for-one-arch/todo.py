@@ -5,18 +5,20 @@ S=[]
 for l in (H/'lines.txt').read_text().splitlines():
     if l.startswith('## '): p=[x.strip() for x in l[3:].split('|')]; S.append((p[0],p[1],p[2] if len(p)>2 else '',[])); continue
     if l and l[0]!='#': S[-1][3].append([x.strip() for x in l.split('|')])
-nc=N['all'][0]-(N['archetypes']+N['thralls'])*N['opt'][0]; one=2*N['ownM']+sum(v[0] for v in N['com'].values()); f=lambda n:f'{n:,}'
-o=f'''## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783)
+one=N['ownM']+sum(v[0] for v in N['com'].values()); nc=N['sets']*one+2*N['thralls']*(N['ownT']+sum(v[1] for v in N['com'].values())); f=lambda n:f'{n:,}'
+o=f'''## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **{N['moments']} moments, {f(one)} lines for an archetype, about {f(round(nc,-3))} in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **{N['moments']} moments, {f(one)} lines for each gender of an archetype, about {f(round(nc,-3))} in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+
+**Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women. An archetype for one gender has one set. The person spoken of ({{n}}) and an enemy's leader still have no gender in the line.
 
 **The keys**
 
-- **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21. An archetype for one gender has one set.
-- **Everything else:** (archetype) alone, **five lines a moment** (one at a curio), for any gender of the speaker.
+- **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21.
+- **Everything else:** (archetype, gender), **five lines a moment** (one at a curio).
 - **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. Captives say nothing.
 
-**Curios:** for now one line an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
+**Curios:** for now one line for each gender of an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
 
 '''
 def row(p,own):
