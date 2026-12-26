@@ -88,6 +88,8 @@ Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still to
 
 ## Fainter in the game than in the concept art (point 2538)
 
+**Text over a woodcut glows white (point 2683):** the designer: "for things with background woodchip art, if theres text, it should "glow white" to make it more readable". A soft white glow behind every dark word and number that lies on the drawing, no box; the numbers are in ui-language.md, principle 12.
+
 **The concept pictures show most woodcuts too strong; the real game dampens them** (points 2529, 2538): the end of the week, the quest's selector, the relic screens. Start from the strengths under "Printing it", lower still behind small chips and numbers, and judge it on the real screen: the facts are read first, the picture is noticed second.
 
 ## When a paper has no woodcut (point 2537)
