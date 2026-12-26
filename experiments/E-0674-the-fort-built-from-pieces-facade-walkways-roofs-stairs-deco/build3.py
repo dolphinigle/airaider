@@ -18,6 +18,16 @@ def cells(style='bold'):
             a, d = max(((a, d) for a in range(13, 60, 2) for d in range(a+28, 88, 2)), key=lambda p: free(p[0])+free(p[1])-1.6*(hid(p[0])+hid(p[1]))-.02*sum(max(0, 10-abs(v-mm)) for v in p)-.004*max(0, p[1]-p[0]-50))
             i = [(2*n) % 5, (2*n+1) % 5]; O[f'{x},{y}'] = {'mir': mir, 'who': [[P[r][i[0]][0], a, 60, 93, 0], [P[r][i[1]][0], d, 58, 91, 1]], 'hid': round(hid(a)+hid(d), 2)}
     return O
+NOTE = '<p>Both shapes are equally wide. 9:5 is a ninth taller, so posts, corner posts and stairs are longer. People are drawn the same size in both: a front worker of 185 cm fills 60% of a 6:3 room and 54% of a 9:5 one. The room pictures were drawn for 6:3 and are enlarged and trimmed at the sides for 9:5.</p>'
+def side():   # both shapes at one width, from shots3.mjs's pictures
+    from PIL import Image; o = NOTE
+    for v, t in (('fort', 'The whole fort'), ('three', 'Four rooms'), ('one', 'One room')):
+        o += f'<h2>{t}</h2><div class="two">'
+        for n, a in ((720, '6:3'), (800, '9:5')):
+            f = f'{B.H}/raw/shots3/{n}-{v}.png'
+            if os.path.exists(f): im = Image.open(f).convert('RGB'); im.resize((1000, round(1000*im.height/im.width)), Image.LANCZOS).save(f'{B.O}/k/shape-{n}-{v}.webp', quality=88); o += f'<div class="card"><h3>{a}</h3><img class="pic" src="k/shape-{n}-{v}.webp" alt="{t}, rooms {a}"></div>'
+        o += '</div>'
+    open(B.H + '/side3.html', 'w').write(o)
 if __name__ == '__main__':
     h = open(B.H + '/page3.html').read()
     def r_(a, b, n=1): global h; assert h.count(a) == n, (h.count(a), a); h = h.replace(a, b)
@@ -25,4 +35,4 @@ if __name__ == '__main__':
     P = B.J('people'); use = set(FORT.values()); P['rooms'] = {r: P['rooms'][r] for r in use}; idx = json.load(open(B.H + '/raw/kit/people-index.json')); w = {r: [[idx[f'{k}|{f}'], x, hh, y, int(l)] for k, f, x, hh, y, l in L] for r, L in B.J('wide').items()}
     for k, v in {'/*DATA*/null': {'kit': B.J('kit'), 'people': P, 'wide': w, 'cells': C}, '/*FORT*/{}': FORT, '/*KIND*/{}': {k: v for k, v in B.KIND.items() if k in use}, '/*STAIRS*/[]': STAIRS, '/*DECOR*/[]': DECOR, '/*HANG*/[]': HANG, '/*UPS*/[]': [], '/*DOWNS*/[]': [], '/*SETS*/[]': [['bold', 'Big and bold', '']]}.items(): r_(k, json.dumps(v, separators=(',', ':')))
     for n, fl in (('HOW', 'how3'), ('KIT', 'kit')): r_(f'<!--{n}-->', open(f'{B.H}/{fl}.html').read())
-    h = h.replace('<!--SIDE-->', ''); open(B.O + '/index2.html', 'w').write(h); print(len(h)//1024, 'KB')
+    side(); r_('<!--SIDE-->', open(B.H + '/side3.html').read()); open(B.O + '/index2.html', 'w').write(h); print(len(h)//1024, 'KB')

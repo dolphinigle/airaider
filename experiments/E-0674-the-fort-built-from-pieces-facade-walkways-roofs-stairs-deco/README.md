@@ -10,7 +10,7 @@ decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
-**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Picked (point 2652): big and bold, 3:6. Round 4 is on the page: a full fort of 19 rooms from the six pictures, with depth and rim light; it waits for their word.** Round 3 (seven ways of drawing, point 2647) is an earlier version of the same page. Round 2 was "much better" (their faults with round 1: point 2640).
+**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Picked (point 2652): big and bold, 3:6. Round 4 is on the page: a full fort of 19 rooms from the six pictures, with depth and rim light: "this works" (point 2655). Now the fort's shape is settled before any room is drawn: 9:5 beside 6:3 is on the page and waits for their pick.** Round 3 (seven ways of drawing, point 2647) is an earlier version of the same page. Round 2 was "much better" (their faults with round 1: point 2640).
 
 ## Setup
 
@@ -78,6 +78,14 @@ Six rooms (smithy, gate, cookhouse, farm, mage's study, brewhouse underground), 
 - Speed: 10 to 15 frames a second in a browser without a graphics card; not measured with one.
 - Still from round 1, with a rougher line: details by kind, decorations, palisade outside, ivy.
 
+### Round 5 (point 2655): the room's shape, 9:5 beside 6:3
+
+Two buttons on the same fort and a "Side by side" tab. `page3.html` `RH` is the room's height (720 or 800, width 1440); posts and corner posts are lengthened in their plain middle, stairs and pit rims grow whole, what hangs from the ceiling follows it. `shots3.mjs`, `shapecheck.py` (Haiku), `geo.mjs` (stairs against both floors: they meet them in both shapes), `shape.mjs` (the buttons).
+
+- People keep their size: 60% of a 6:3 room, 54% of a 9:5 one.
+- The rooms are the 6:3 pictures, enlarged by a ninth and trimmed 5% at each side.
+- Haiku picked 9:5 in two of three reads but contradicted itself on sizes: no evidence either way.
+
 ## Next
 
-The designer's word on round 4. Then: the 101 tier 1 rooms drawn again big and bold in 3:6 (`styles.py wide()` has the words; each room needs its wall colour, and two people as the usual crew), the round 1 pieces redrawn, and the method written into scene-art.md and place-art.md. Tiers 2 to 6 of the frame take 17 sheets each.
+**The fort first, the rooms after (point 2655).** The designer picks the shape. Then the fort's pieces are finished at that shape (details by kind, decorations, palisade outside, ivy are still round 1's rougher ones), and only then the 101 tier 1 rooms are drawn big and bold in it (`styles.py wide()` has the words; each room needs its wall colour, two people as the usual crew, room for five). Then the method goes into scene-art.md and place-art.md. Tiers 2 to 6 of the frame take 17 sheets each.

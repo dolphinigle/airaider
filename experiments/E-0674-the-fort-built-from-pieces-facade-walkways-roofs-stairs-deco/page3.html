@@ -14,20 +14,21 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 .kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}img{max-width:100%}.pic{border-radius:8px;border:1px solid var(--line);display:block;width:100%}.kit figure{margin:0;background:#8b8f94;border-radius:8px;padding:10px;color:#fff;font-size:14px;display:flex;flex-direction:column;justify-content:space-between}.kit canvas{width:100%;height:130px;object-fit:contain}.kit figcaption{margin-top:6px}
 .small{color:var(--soft);font-size:14px}input[type=range]{width:170px}ol li,ul li{margin:4px 0;max-width:85ch}
 </style></head><body><main>
-<h1>The fort, built from pieces</h1><p class="small">Tier 1, 19 rooms in the picked look: big and bold, 3:6. Six pictures are used over and over, every second copy mirrored.</p>
-<nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
+<h1>The fort, built from pieces</h1><p class="small">Tier 1, 19 rooms in the picked look: big and bold, in two shapes: 9:5 and 6:3. Six pictures are used over and over, every second copy mirrored.</p>
+<nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="side">Side by side</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
 <section id="demo">
 <div id="sets" hidden></div><p id="note" hidden></p>
 <div class="bar"><button data-v="fort">Whole fort</button><button data-v="three">Four rooms</button><button data-v="one">One room</button><span class="small">Drag to move, wheel to zoom.</span><button id="hold">Hold to see the concept art</button></div>
 <div id="wrap"><canvas id="c"></canvas><img id="ref" src="k/concept.webp" alt="The accepted tier 1 concept picture"></div>
-<div class="bar"><b>Workers</b><button id="crew2" class="on">Two (usual)</button><button id="crew5">Five (rare)</button><b>Look</b><button id="seams">Show the joins</button><button id="depth" class="on">Depth</button><button id="rim" class="on">Units stand out</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
+<div class="bar"><b>Workers</b><button id="crew2" class="on">Two (usual)</button><button id="crew5">Five (rare)</button><b>Room shape</b><button id="h800" class="on">9:5</button><button id="h720">6:3</button><b>Look</b><button id="seams">Show the joins</button><button id="depth" class="on">Depth</button><button id="rim" class="on">Units stand out</button><label>Take apart <input type="range" id="apart" min="0" max="100" value="0"></label></div>
 <div class="bar" id="layers"><b>Layers</b></div>
 </section>
 <section id="side" hidden><!--SIDE--></section>
 <section id="how" hidden><!--HOW--></section>
 <section id="kit" hidden><!--KIT--></section>
 </main><script>
-const D=/*DATA*/null,K=D.kit,P=D.people,S=784,RH=720,N=5,COLS=[0,1,2,3,4];let set='bold',W=1440,crew=2;   // set: how the rooms are drawn; 'before' is the old shape
+const D=/*DATA*/null,K=D.kit,P=D.people,N=5,COLS=[0,1,2,3,4];let set='bold',W=1440,crew=2,vw='fort',RH=800,S=RH+64;const TOPS=/^(brace|gable|wing|lid|kind)/,LONG=/^(post|corner)/;   // RH: the room's height; pieces were drawn for 720
+   // set: how the rooms are drawn; 'before' is the old shape
 const IM={};function im(u){let i=IM[u];if(!i){i=IM[u]=new Image();i.onload=()=>{dirty=true};i.src=u}return i}
 const cv=document.getElementById('c'),g=cv.getContext('2d'),wrap=document.getElementById('wrap');let dirty=true,Z=.2,X=0,Y=0,T0=performance.now();
 // the fort: a room for each column and storey; '' is a room not built yet
@@ -40,13 +41,13 @@ const roomPic=r=>set==='before'?'r/'+r+'.webp':'w/'+set+'-'+r+'.webp';
 const at=(c,f)=>FORT[c+','+f],has=(c,f)=>at(c,f)!==undefined,rnd=(a,b,n)=>{let h=(a*73856093)^(b*19349663)^(n*83492791);h=(h^(h>>>13))>>>0;return h%1000/1000};
 const top_=c=>{let f=-1;for(let k=0;k<9;k++)if(has(c,k))f=k;return f},bot=c=>{let f=0;for(let k=-1;k>-9;k--)if(has(c,k))f=k;return f};
 let items=[];
-function piece(l,k,x,y,o={}){const p=K[k];if(!p)return;const s=o.s||1,z=o.full?W/1280:1,w=p[0]*s*z,h=p[1]*s;items.push({l,u:'k/'+k+'.webp',x:x-(o.flip?w-p[2]*s*z:p[2]*s*z),y:y-p[3]*s,w,h,flip:o.flip,...o.x})}
+function piece(l,k,x,y,o={}){const p=K[k];if(!p)return;const G=S/784,tall=k==='stair'?G:1,s=(o.s||1)*tall,z=o.full?W/1280:1,w=p[0]*s*z,up=RH-720,long=LONG.test(k)?up*(o.s||1):0,h=p[1]*s*(k==='pit-l'||k==='pit-r'?G:1)+long;if(TOPS.test(k))y-=up;y-=long;items.push({l,u:'k/'+k+'.webp',x:x-(o.flip?w-p[2]*s*z:p[2]*s*z),y:y-p[3]*s,w,h,flip:o.flip,long,...o.x})}
 function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map(Number)),fs=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>b-a);
  const lo=Math.min(...fs),hi=Math.max(...fs);
  for(const f of fs){const F=-f*S,dn=f<0;
   for(let c=0;c<N;c++){if(!has(c,f))continue;const r=at(c,f),x=c*W;
    items.push({l:'rooms',u:r?roomPic(r):'k/'+(dn?'empty-down':'empty-up')+'.webp',x,y:F-RH,w:W,h:RH,cell:[c,f],mir:D.cells[c+','+f].mir});
-   if(r){for(const q of [...(crew===2?D.cells[c+','+f].who:D.wide[r].map(q=>D.cells[c+','+f].mir?[q[0],100-q[1],q[2],q[3],1-q[4]]:q))].sort((a,b)=>a[3]-b[3]))items.push({l:'people',sp:q[0],cx:x+q[1]*W/100,fy:F-RH+q[3]*7.2,hh:q[2],left:q[4],cell:[c,f]});}
+   if(r){for(const q of [...(crew===2?D.cells[c+','+f].who:D.wide[r].map(q=>D.cells[c+','+f].mir?[q[0],100-q[1],q[2],q[3],1-q[4]]:q))].sort((a,b)=>a[3]-b[3]))items.push({l:'people',sp:q[0],cx:x+(50+(q[1]-50)*Math.max(1,2*RH/W))*W/100,fy:F-RH+q[3]*RH/100,hh:q[2],left:q[4],cell:[c,f]});}
    piece('facade','brace-'+(dn?'deep':'a'),x,F,{full:1});
    if(r&&KIND[r])piece('kind','kind-'+KIND[r],x,F,{full:1});
    if(f===top_(c)&&f>=0){const [n,l,r2]=ROOF(c,f);piece('roof',n,n.startsWith('lid')?x:x+W/2,F,{full:1,x:{clip:[l,r2]}})}}
@@ -65,7 +66,7 @@ function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map
  for(const [f,x,fl] of stairs)if(fs.includes(f)&&fs.includes(f+1))piece('stairs','stair',x*W,-f*S-14,{flip:fl,x:{drag:'s'}});
  decor.forEach((d,i)=>{if(has(Math.floor(d[2]),d[1]))piece('decor','decor-'+d[0],d[2]*W,-d[1]*S-2,{s:d[3]*(set==='before'?1:1.2),x:{dec:i}})});
  lamps=[];for(const k of Object.keys(FORT)){const [c,f]=k.split(',').map(Number),x=(c+((c+f+20)%2?.2:.8))*W,y=-f*S-RH+34;piece('hang','lamp-'+Math.floor(rnd(c,f,11)*5),x,y,{s:.52});lamps.push([x,y+100])}
- for(const h of hang){const c=Math.min(N-1,Math.max(0,Math.floor(h[2])));if((h[1]===2?top_(c)===2:has(c,h[1]))||h[4]==='land'&&h[1]!==2)piece(h[4]||'hang',h[0],h[2]*W,-h[1]*S-RH+h[3],{s:h[5]||1,flip:h[6]})}
+ for(const h of hang){const c=Math.min(N-1,Math.max(0,Math.floor(h[2])));if((h[1]===2?top_(c)===2:has(c,h[1]))||h[4]==='land'&&h[1]!==2)piece(h[4]||'hang',h[0],h[2]*W,-h[1]*S-(h[4]==='land'&&!h[1]?720:RH)+h[3],{s:h[5]||1,flip:h[6]})}
  stamp++;dirty=true}
 const ROOF=(c,f)=>{const m=Math.max(...COLS.map(top_)),t=COLS.filter(k=>top_(k)===m),g=t[Math.floor(t.length/2)]===c,n=g?'gable':(c%2?'lid-'+(c>2?'b':'a'):'wing');return[n,top_(c-1)>=f?c*W+(top_(c-1)>f?36:0):-1e5,top_(c+1)>=f?(c+1)*W-(top_(c+1)>f?36:0):1e5]};   // a roof stops cleanly at a taller or equal neighbour
 const walkers=[];function setWalk(){walkers.length=0;const fs=[...new Set(Object.keys(FORT).map(k=>+k.split(',')[1]))];let n=0;for(const f of fs){const cs=COLS.filter(c=>has(c,f));if(!cs.length)continue;let r=[[cs[0],cs[0]]];for(const c of cs.slice(1))c===r[r.length-1][1]+1?r[r.length-1][1]=c:r.push([c,c]);for(const [a,b] of r.slice(0,2)){if(n>9)break;walkers.push({sp:P.walk[n%P.walk.length],f,a:a*W+130,b:(b+1)*W-130,t:rnd(n,f,9),v:150+40*rnd(n,f,8)});n++}}}
@@ -93,9 +94,10 @@ function draw(t){const dp=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.
    if(!apart&&(o.x>x1||o.x+o.w<x0||o.y>y1||o.y+o.h<y0))continue;const i=im(o.u);if(!i.complete||!i.naturalWidth)continue;
    let px=0;if(o.cell&&par){px=Math.max(-SH,Math.min(SH,(X-(o.cell[0]+.5)*W)*par*.35))}
    const Q=v=>mip(v,o.w*Z*dp);g.save();if(o.clipY){g.beginPath();g.rect(o.x+ox-20,o.clipY+oy,o.w+40,2000);g.clip()}if(o.clip&&!apart){g.beginPath();g.rect(Math.max(o.clip[0],o.x-10),o.y-10,Math.min(o.clip[1],o.x+o.w+10)-Math.max(o.clip[0],o.x-10),o.h+20);g.clip()}
+   const D3=(v,x,y)=>{const c=Q(v);if(!o.long){g.drawImage(c,x,y,o.w,o.h);return}const H0=o.h-o.long,k=c.height/H0,a=230,b=230,m=H0-a-b;g.drawImage(c,0,0,c.width,a*k,x,y,o.w,a+.5);g.drawImage(c,0,a*k,c.width,m*k,x,y+a,o.w,m+o.long+.5);g.drawImage(c,0,(a+m)*k,c.width,b*k,x,y+a+m+o.long,o.w,b)};
    if(l==='rooms'){g.beginPath();g.rect(o.x+ox,o.y+oy,o.w,o.h);g.clip();g.drawImage(Q(cellOf(o,i)),o.x-48+ox+px,o.y-27+oy+(depth&&!apart?PY:0),o.w+96,o.h+54)}
-   else if(o.flip){g.translate(o.x+o.w+ox,o.y+oy);g.scale(-1,1);g.drawImage(Q(i),0,0,o.w,o.h)}
-   else g.drawImage(Q(i),o.x+ox+px,o.y+oy,o.w,o.h);g.restore()}
+   else if(o.flip){g.translate(o.x+o.w+ox,o.y+oy);g.scale(-1,1);D3(i,0,0)}
+   else D3(i,o.x+ox+px,o.y+oy);g.restore()}
   if(l==='land')ground();
   if(l==='hang'&&!apart)glow(170,.55);
   if(l==='walkers')for(const q of walkers){const span=q.b-q.a,p=((t-T0)/1000*q.v/span+q.t*2)%2,back=p>1,x=q.a+span*(back?2-p:p),s=P.sprites[q.sp],z=(set==='before'?346:432)/(185*s.c);shadow(x+ox,-q.f*S-12+oy,100);sprite(q.sp,Math.floor(t/260),x+ox,-q.f*S-10+oy,z,back)}
@@ -112,7 +114,7 @@ let depth=1,stamp=0;const CS={},CELL={};
 function cast(o,i){let c=CS[o.u];if(!c){const z=.25,p=20;c=CS[o.u]=canvas(o.w*z+2*p,o.h*z+2*p);const q=c.getContext('2d');q.shadowColor='rgba(22,10,30,1)';q.shadowBlur=9;q.shadowOffsetX=4000;q.drawImage(i,p-4000,p,o.w*z,o.h*z)}return c}
 const THROW={facade:[26,34],kind:[20,26],stairs:[44,40],walk:[0,46],roof:[0,30]};
 // one room as it stands behind the frame: the shaded picture, the lantern's pool on it, and the frame's soft shadow; made once, until the fort changes
-function cellOf(o,i){const k=o.cell.join(),C=CELL[k];if(C&&C.stamp===stamp&&C.u===o.u)return C.c;const c=canvas(W,RH),q=c.getContext('2d'),pic=()=>{q.save();if(o.mir){q.translate(W,0);q.scale(-1,1)}q.drawImage(i,0,0,W,RH);q.restore()};pic();let all=true;if(depth){q.globalCompositeOperation='multiply';q.fillStyle='rgb(222,214,226)';q.fillRect(0,0,W,RH);
+function cellOf(o,i){const k=o.cell.join(),C=CELL[k];if(C&&C.stamp===stamp&&C.u===o.u)return C.c;const c=canvas(W,RH),q=c.getContext('2d'),pic=()=>{q.save();if(o.mir){q.translate(W,0);q.scale(-1,1)}const iw=i.naturalWidth,ih=i.naturalHeight,cw=Math.min(iw,ih*W/RH);q.drawImage(i,(iw-cw)/2,0,cw,ih,0,0,W,RH);q.restore()};pic();let all=true;if(depth){q.globalCompositeOperation='multiply';q.fillStyle='rgb(222,214,226)';q.fillRect(0,0,W,RH);
  const E=(x0,y0,x1,y1,a)=>{const G=q.createLinearGradient(x0,y0,x1,y1);G.addColorStop(0,`rgba(26,12,34,${a})`);G.addColorStop(.3,`rgba(26,12,34,${a*.5})`);G.addColorStop(1,'rgba(26,12,34,0)');q.fillStyle=G;q.fillRect(0,0,W,RH)},O=(x,y,R,a)=>{const G=q.createRadialGradient(x,y,0,x,y,R);G.addColorStop(0,`rgba(20,8,28,${a})`);G.addColorStop(.45,`rgba(20,8,28,${a*.55})`);G.addColorStop(1,'rgba(20,8,28,0)');q.fillStyle=G;q.fillRect(0,0,W,RH)};
  E(0,30,0,260,.66);E(40,0,210,0,.54);E(W-40,0,W-210,0,.54);E(0,RH,0,RH-120,.42);for(const [x,y,a] of [[40,40,.5],[W-40,40,.5],[40,RH-30,.5],[W-40,RH-30,.5]])O(x,y,330,a);q.globalCompositeOperation='screen';for(const [x,y] of lamps)if(Math.abs(x-o.x-W/2)<W/2&&Math.abs(y-o.y-RH/2)<RH/2)pool(q,x-o.x,y-o.y,400,.34);
  q.globalCompositeOperation='source-over';for(const p of items){const n=THROW[p.l];if(!n||p.x>o.x+W+60||p.x+p.w<o.x-60||p.y>o.y+RH+60||p.y+p.h<o.y-60)continue;const j=im(p.u);if(!j.complete||!j.naturalWidth){all=false;continue}const b=cast(p,j);q.globalAlpha=p.l==='stairs'?.34:.5;q.save();if(p.flip){q.translate(p.x+p.w+n[0]-o.x,p.y+n[1]-o.y);q.scale(-1,1)}else q.translate(p.x+n[0]-o.x,p.y+n[1]-o.y);q.drawImage(b,-80,-80,p.w+160,p.h+160);q.restore();q.globalAlpha=1}}
@@ -124,7 +126,7 @@ function shadow(x,y,r){g.fillStyle='rgba(20,10,16,.46)';g.beginPath();g.ellipse(
 function spots(){const o=[];for(let c=0;c<N;c++){const t=top_(c),b=bot(c);if(t<4)o.push({c,f:t+1,x:(c+.5)*W,y:-(t+1)*S-420,add:1});if(t>0)o.push({c,f:t,x:(c+.5)*W,y:-t*S-RH/2});if(b>-4)o.push({c,f:b-1,x:(c+.5)*W,y:-(b-1)*S-330,add:1});if(b<0)o.push({c,f:b,x:(c+.5)*W,y:-b*S-RH/2})}return o}
 const POOL={up:/*UPS*/[],down:/*DOWNS*/[]};
 function toggle(s){const k=s.c+','+s.f;if(s.add){const used=new Set(Object.values(FORT)),r=POOL[s.f<0?'down':'up'].find(r=>!used.has(r)&&!used.has(r.replace('-below',''))&&!used.has(r+'-below'));FORT[k]=r||''}else delete FORT[k];layout();setWalk()}
-function view(v){const w=cv.clientWidth,h=cv.clientHeight;if(v==='fort'){const hi=Math.max(...COLS.map(top_)),lo=Math.min(...COLS.map(bot)),H=(hi-lo+1)*S+640;Z=Math.min(w/(N*W+700),h/H);X=N/2*W;Y=(-(hi+1)*S-430+(-lo*S)+190)/2+20}else{Z=w/(v==='three'?2*W+140:W+120);X=v==='three'?1*W:.5*W;Y=v==='three'?-S+30:-RH/2+20}dirty=true}
+function view(v){vw=v;const w=cv.clientWidth,h=cv.clientHeight;if(v==='fort'){const hi=Math.max(...COLS.map(top_)),lo=Math.min(...COLS.map(bot)),H=(hi-lo+1)*S+640;Z=Math.min(w/(N*W+700),h/H);X=N/2*W;Y=(-(hi+1)*S-430+(-lo*S)+190)/2+20}else{Z=w/(v==='three'?2*W+140:W+120);X=v==='three'?1*W:.5*W;Y=v==='three'?-S+30:-RH/2+20}dirty=true}
 let down=null;const world=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-cv.clientWidth/2)/Z+X,(e.clientY-r.top-cv.clientHeight/2)/Z+Y]};
 cv.addEventListener('pointerdown',e=>{const [x,y]=world(e);cv.setPointerCapture(e.pointerId);if(build){const s=spots().find(s=>Math.hypot(s.x-x,s.y-y)<34/Z);if(s){toggle(s);return}}
  const d=[...items].reverse().find(o=>o.dec!==undefined&&x>o.x&&x<o.x+o.w&&y>o.y&&y<o.y+o.h);down={x:e.clientX,y:e.clientY,X,Y,d:d?decor[d.dec]:null};cv.classList.add('drag')});
@@ -138,7 +140,8 @@ const lb=document.getElementById('layers');for(const [k,n] of LAY){const l=docum
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));for(const s of ['demo','side','how','kit'])document.getElementById(s).hidden=s!==b.dataset.t;if(b.dataset.t==='kit')for(const c of document.querySelectorAll('[data-k]')){const i=im('k/'+c.dataset.k+'.webp'),d=()=>{c.width=i.naturalWidth;c.height=i.naturalHeight;c.getContext('2d').drawImage(i,0,0)};if(i.naturalWidth)d();else if(i.addEventListener)i.addEventListener('load',d,{once:true})}});
 const SETS=/*SETS*/[],sb=document.getElementById('sets');function use(k){const old=W;set=k;W=k==='before'?1280:1440;const q=X/old;layout();setWalk();X=q*W;for(const b of sb.querySelectorAll('button'))b.classList.toggle('on',b.dataset.s===k);document.getElementById('note').textContent=SETS.find(s=>s[0]===k)[2]}
 for(const [k,n] of SETS){const b=document.createElement('button');b.dataset.s=k;b.textContent=n;b.onclick=()=>use(k);sb.append(b)}
+const shape=n=>{RH=n;S=RH+64;for(const m of [800,720])document.getElementById('h'+m).classList.toggle('on',m===n);for(const k in CELL)delete CELL[k];for(const k in CS)delete CS[k];layout();setWalk();view(vw)};for(const n of [800,720])document.getElementById('h'+n).onclick=()=>shape(n);
 for(const n of [2,5])document.getElementById('crew'+n).onclick=()=>{crew=n;for(const m of [2,5])document.getElementById('crew'+m).classList.toggle('on',m===n);layout()};
-layout();setWalk();view('fort');use('bold');view('fort');window.FORTDEMO={view,use,set:(z,x,y)=>{Z=z;X=x;Y=y},ready:()=>Object.values(IM).every(i=>i.complete),apart:v=>{apart=v},depth:v=>{depth=v;layout()},bad:()=>Object.entries(IM).filter(([u,i])=>i.complete&&!i.naturalWidth).map(x=>x[0])};
+layout();setWalk();view('fort');use('bold');view('fort');window.FORTDEMO={view,use,shape,set:(z,x,y)=>{Z=z;X=x;Y=y},ready:()=>Object.values(IM).every(i=>i.complete),apart:v=>{apart=v},depth:v=>{depth=v;layout()},bad:()=>Object.entries(IM).filter(([u,i])=>i.complete&&!i.naturalWidth).map(x=>x[0])};
 let last=0;(function loop(t){if(t-last>32&&!document.getElementById('demo').hidden){last=t;draw(t)}requestAnimationFrame(loop)})(performance.now());
 </script></body></html>
