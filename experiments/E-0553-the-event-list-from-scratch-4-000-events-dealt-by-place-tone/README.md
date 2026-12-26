@@ -85,11 +85,7 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 ## Resume here (2026-12-22)
 
-**The Colosseum and the Guild Hall take both kinds (2026-12-27, D-1103 point 2876): checked, waiting for the designer.** `table/both/new.jsonl` holds 7 draft events (5 merc gladiators, 2 thrall stewards; `of` = the event each stands beside, `pic` = the picture it shares, or NEW for two). On the designer's word:
-- Open to both, drop the kind from the trigger: e0500, e1814, e3539, e5090 (thrall), e2669, e3815, e4269, e4775 (merc). Words: e2669-4 "paid us in gold"; e4775-4 "The guards went to look"; n0084-4 "a fighter was thrown flat".
-- Keep for their kind: e0966, e1978, e2642, e3719, e4431 (thrall), e3520 (merc); e2223 becomes a merc's (it lowers Morale, which thralls do not have).
-- Pictures: only new ones for the merc versions of e1978 (she wears a collar and chain) and e2642 (rags).
-- Seen beside it: e0146, e1390 and e1995 give {A} Morale and are open to thralls too.
+**The Colosseum and the Guild Hall take both kinds (2026-12-27, D-1103 points 2876, 2877): in the table.** `table/both/new.jsonl` holds 7 new events (`of` = the event each stands beside; `pic` NEW = the story that is drawn), e5367 to e5373. `both.py put_in` (called last by `finalize.py`) adds them, opens eight events to both kinds and makes four mercs' only (they move Morale). `both.py sense` (two fresh readers and one for sameness) and `both.py twins` (each new story beside its eight nearest in the whole list) are worth using for any later handful of events: twins found five repeats that reading alone had missed. To add more, append to `new.jsonl` and run `finalize.py`. Pictures: plans `table/art/both.jsonl`, `both2.jsonl`; page `both_page.py`.
 
 **THE PILOT OF 100 OVER ALL 31 CATEGORIES IS WRITTEN; the designer: "the rest are fine though", all but "Their Captain Ran Off", replaced (2026-12-22, points 2016, 2019). Later pilots followed; the live state is "START HERE" below.** On the page "All the events", its first section.
 - **Scripts:** `pilot_deal.py` (the deal) -> `pilot_all.py` (98 seeds, four mixed tables side by side, Opus medium with the guide, two ideas a seed, 2 min 42 s) -> `table/p100/all-raw.jsonl` (196) -> `pilot_all_pick.py` (the one kept, my edits, all code checks, the count against the deal) -> `table/p100/all.jsonl`. `pilot_all_read.py` = four fresh readers and a twins reader side by side (25 s). Pictures `pilot_all_art.py` (`ta-1..6`, picked at random).

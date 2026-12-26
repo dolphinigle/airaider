@@ -86,6 +86,7 @@ def who_is(t, names):  # "{A}, the merc Mateo" -> "the merc Mateo"; "{A}, the me
     n = names.get(m[1], ''); rest = t.replace(m[0], '').strip(' ,'); return rest if n in rest and rest else f'{n}, {rest}'.strip(' ,')
 def prompts(name, pre, ids, path='prompts/{pre}-{id}.txt'):
     S = {e['id']: e for e in json.load(open(D + name + '-in.json'))}
+    import buildings; [e.update(title=buildings.show(e['title']), text=buildings.show(e['text'])) for e in S.values()]  # {arena} -> Arena
     for r in load(D + name + '.jsonl'):
         if r['id'] not in ids: continue
         e = S[r['id']]; sex = {1: 'men', 2: 'women'}.get(e['v'], 'men and women'); r['people'] = [[who_is(p[0], r['names']), *p[1:]] for p in r['people']]; look = lambda p: beast(p[1], p[2], p[4]) if p[1] in ANIMAL else 'an orc %s with green skin' % p[2] if p[1] == 'orc' else AP.SEEN[p[1]].format(g=p[2])

@@ -316,6 +316,8 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### How events are made now (E-0553)
 
+**One picture belongs to one event, never to two** (D-1103 point 2877; the designer: "we NEVER use one image for two events"). When an event is needed for the other kind of unit (a merc's for a thrall, or the other way), write a new event: other stories, its own picture.
+
 **A building's name in an event is a slot** (D-1103 point 2468): `{arena}` shows the first name (Arena) at tiers 1 to 3 and the second (Colosseum) from tier 4; `{beast pens|are|is}` is a word that changes with the name. So every sentence must read right with both, and no story leans on how the room looks at one level. Form and list: E-0553 README, "The buildings' names in the stories".
 
 **Phase 1 is finished (2026-12-23, D-1103 point 2069):** every event has its text, 23,678 stories, in `experiments/E-0553-*/table/final/` (`four.jsonl`, `one.jsonl`, `fame.jsonl`). The art prompts are next.
