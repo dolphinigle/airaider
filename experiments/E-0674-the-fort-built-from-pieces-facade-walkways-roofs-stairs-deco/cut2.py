@@ -52,7 +52,7 @@ def yard():
 def roofs(only=()):   # one stone (the walls') and one tile colour on every roof of the tier, near the accepted fort's (188 102 87)
     ids = [i for i in json.load(open(H+'/raw/kit/crowns.json')) if i[:2] == 't2' and i[-1] not in 'wp']; ids = [i for i in ids if not only or i in only]; K = Q.crowns(ids)
     for n in K:
-        if n[-1] == 'w' or os.path.exists(f"{H}/raw/pics/{T_}{n[len(T_):].replace('crown-', 'c-')}q.png"): continue   # snow keeps its own colours
+        if n[-1] == 'w' or os.path.exists(f"{H}/raw/pics/{T_}{n[len(T_):].replace('crown-', 'c-').replace('slope-', 'l-').replace('vale-', 'v-') if n[-2:] != '1b' else 's-1b'}s.png"): continue   # snow, and the sprite style's roofs, keep their own colours
         f = f'{O}/{n}.webp'; a = np.asarray(Image.open(f).convert('RGBA')).astype(float).copy(); R, G, B = a[..., 0], a[..., 1], a[..., 2]; t = np.clip((R/np.maximum(G, 1)-1.6)/.45, 0, 1)*(R > 60)*(B > G*.55); o = a[..., 3] > 220; md = lambda m: np.median(a[m][:, :3], 0); tl = o & (t > .5); st = o & (t < .2) & (R > 110); kt = np.clip(np.array([172, 80, 64])/md(tl), .8, 1.6); ks = np.clip(np.array([191, 144, 108])/md(st), .8, 1.3); print(n, 'tiles', md(tl), 'stone', md(st)); t = N.gaussian_filter(t, 1.2)[..., None]; a[..., :3] = np.clip(a[..., :3]*(ks*(1-t)+kt*t), 0, 255); Image.fromarray(a.astype('uint8'), 'RGBA').save(f, quality=94, method=4)
     return K
 # ---- by tier 1's rules (tier2b.py): outer walls of one piece, every wall its own stones, one low railing
