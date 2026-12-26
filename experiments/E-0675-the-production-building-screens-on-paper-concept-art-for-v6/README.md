@@ -47,3 +47,5 @@ What the screen shows is settled (E-0642, points 2174 to 2210): the crew, the su
 **After the verdict (point 2656):** gold and Prestige taken off the sheet; the game's top bar on paper above (68 px), the close button at the end of the tabs. Pictures saved again. Page version `1798260498-f087`.
 
 **Clean-cut paper and new top bars (point 2662):** the workers' sheet is cut straight with a printed double line; the torn top bar was turned down, three new ones wait in E-0673. The saved pictures still show the torn paper: save them again once a bar is picked.
+
+**The Upgrades tab shows materials since 2026-12-26 (D-1103 point 2754):** `ups.js`, `costs.js` and `art-mats.js` in `mock/play/` are copies; the originals and the how are in E-0678.

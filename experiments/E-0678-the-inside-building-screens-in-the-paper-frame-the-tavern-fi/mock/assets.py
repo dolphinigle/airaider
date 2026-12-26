@@ -125,3 +125,8 @@ def need(b, rooms, skill='', who='', cut='mood'):
     out(f'art-{b}.js', ';window.PEOPLE=' + json.dumps([[k, U[k]['n']] for k in P]) + ';\n')
 need('messhall', {1: 'mess-hall'}, 'Cooking', 'gurda'); need('bathhouse', {1: 'wash-house', 3: 'tiled-wash-house'}, 'Alchemy', 'youtab'); need('laundry', {1: 'laundry'}, 'Survival', 'dagan'); need('infirmary', {1: 'infirmary'}, 'Doctor', 'anselm'); need('commonroom', {1: 'common-room'}, 'Artistry', 'sora')
 need('thrallmess', {1: 'thrall-mess'}, cut='captives'); need('discipline', {1: 'discipline-yard'}, cut='control'); need('captiveyard', {1: 'captive-yard', 3: 'comfortable-captive-yard'}, cut='captives')
+if want('mats'): # every material an upgrade takes, small: art-mats.js, for this page, the farm's and the Embassy's
+    for g_ in json.load(open('mock/costs-goods.json')): icon(g_, G_(g_), 88)
+    open('mock/play/art-mats.js', 'w').write('window.MATS=' + json.dumps(ART) + ';\n'); print('art-mats.js', len(ART)); ART.clear()
+    for d in ('0675', '0673'):
+        for f_ in ('ups.js', 'costs.js', 'art-mats.js'): shutil.copy('mock/play/' + f_, X(d) + 'mock/play/')
