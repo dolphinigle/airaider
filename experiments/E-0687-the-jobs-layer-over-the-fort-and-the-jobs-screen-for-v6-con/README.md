@@ -75,3 +75,5 @@ The layer is dark and see-through (point 2722), the screen is on paper. Work is 
 `node mock/playlayer.mjs [url]` plays it (17 checks); `shots.mjs 14,15,16,17,18` finds nothing out of place (it lists cards cut by the row's edge, which are not seen). *In the mock only:* the menus and the other layers do nothing; the fort cannot be moved.
 
 **Accepted (point 2861):** "yeah that works well. got it in one surprisingly." The main view is painted first (`prompts/page-layer-1.txt`, Codex, `raw/plan/l1.png` = tab 14), shown, then the other states.
+
+**The layer's painting** (`page-layer-1`, Codex, 154 s): on the page as "Painted: the layer over the fort", waiting for the designer. Haiku against the plan: all 25 rooms, names, numbers, levels and the 30 goods match. Lost: the red edge round the five rooms that fall short (their plates are red) and the Infirmary's free bed.
