@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 63 | 17 | 72 | 8 | 5 | 11 | 176 |
+| 60 | 17 | 72 | 8 | 5 | 14 | 176 |
 
 ## Starting the game
 
@@ -66,9 +66,9 @@
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
 | Done | Gathering and crafting | The room, its crew, the tiles, the goods | `screens/building-1-farm.jpg`, `screens/building-3-smithy.jpg` | On paper, the new interface of the production buildings (pt 2649) | Building.tsx:474, Tiles.tsx:191 |
-| **To do** | Painting the tiles | Pick a good as the brush and paint it on the tiles |  | Asked for in pt 2484 | Tiles.tsx:97 |
-| **To do** | Tiles in winter, and land for sale | Fields under snow, a tile to buy, an empty one |  |  | Tiles.tsx:191 |
-| **To do** | Auto and goods targets | "Keep 30 bread", buy when short, what is made first |  |  | Tiles.tsx:68, 82, 131 |
+| Needs none | Painting the tiles | Pick a good as the brush and paint it on the tiles |  | Still a feature (pt 2484), no concept art (pt 2872): notes for v6 in concept-art.md | Tiles.tsx:97 |
+| Needs none | Tiles in winter, and land for sale | Fields under snow, a tile to buy, an empty one |  | No concept art (pt 2872) | Tiles.tsx:191 |
+| Needs none | Auto and goods targets | "Keep 30 bread", what is made first |  | No concept art (pt 2872) | Tiles.tsx:68, 82, 131 |
 | **To do** | How the numbers add up | The work of a building, line by line |  |  | Building.tsx:59 |
 | **To do** | Who works here | The list to fill a seat: skill, work before and after, where they come from |  |  | JobSlots.tsx:155 |
 | Done | Upgrades | A row a tier, the next one big; V and VI at the end of the game | `screens/building-2-farm-upgrades.jpg`, `screens/building-2-farm-upgrades-tier-v.jpg`, `screens/building-3-smithy-upgrades.jpg` | On paper (pts 2645, 2649) | Research.tsx:193 |

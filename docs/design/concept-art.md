@@ -299,6 +299,7 @@ Of 1920 x 1080:
 - **Tried and turned down:** the workers in a floating column at the left with the room to the bottom (point 2649).
 - **The woodcut** (an ox and plough) stands behind the sheet's facts at 27%, the crew's landscape at 20%, "toned down a bit" from 42% and 30%.
 - **Upgrades: a row a tier, I at the top.** The tier to reach next is the big row with its grand picture (352 px), name and one price button; the others are small. V shows from IV, VI from V (point 2638). The grand picture is the whole building as a small island of land (point 2641); all buildings: FT-136.
+- **Tiles and Auto have no concept art of their own** (pt 2872). To build them on this sheet, with v5's rules (`Tiles.tsx`): **painting** (pt 2484): the goods this building can make are the brushes; pick one, then press or drag over tiles; one brush clears a tile. **A tile to buy** stands after the last one with its price; when the work needs more tiles, that many ghost tiles show (pt 1153). **Winter**: a halted tile carries the snow mark. **Auto**: locked until the building's own upgrade is bought (pt 1224); then a check on each good, and with the second upgrade its lower limit and priority (pt 1222). *Claude's reading, from v5 and the points named: nothing here was drawn or shown.*
 - *In the pictures only:* the picture of the room is tier I's, as no other is painted; stocks and prices are one example; the price of V and VI.
 
 ### The top bar, on every screen
