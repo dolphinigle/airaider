@@ -49,7 +49,7 @@ if __name__ == '__main__':
         for t, N in sub:
             L = [[n, T[g][n], W[g, n], ', '.join(also.get((g, n), []))] for n in N if (g, n) in W]; G.append([t, L, 1 if g in ('Abilities', 'Second recipe tiles') else 0])
     i = next(k for k, x in enumerate(G) if not x[0].startswith('Buildings')); G[i:i] = [['Buildings without a sign', [[n, T['Buildings'][n], rest.PLAIN[n], ''] for n in p.BLD], 0], ['The empty signs', [[{'pre': 'Prestige', 'gat': 'Gatherers', 'wrk': 'Workshops', 'mor': 'Morale', 'cap': 'Captives', 'qst': 'Quest and other', 'alt1': 'Spare 1', 'alt2': 'Spare 2', 'alt3': 'Spare 3'}[f], w, f'sign-{f}', ''] for f, w in p.SIGN2[:2] + [p.SIGN[2]] + p.SIGN2[2:]], 0]]
-    ks = sorted({i[2].rsplit('-', 1)[0] for _, L, _ in G for i in L if i[2][:3] != 'on-' and i[2][:5] != 'sign-'} | {k.rsplit('-', 1)[0] for _, _, K in PICK for k in K})
+    ks = sorted({i[2].rsplit('-', 1)[0] for _, L, _ in G for i in L if i[2][:3] != 'on-' and i[2][:5] != 'sign-' and i[2][:4] != 'fac-'} | {k.rsplit('-', 1)[0] for _, _, K in PICK for k in K})
     with ProcessPoolExecutor(3) as ex:
         for r in ex.map(cut, ks, chunksize=4):
             if r: print(r)

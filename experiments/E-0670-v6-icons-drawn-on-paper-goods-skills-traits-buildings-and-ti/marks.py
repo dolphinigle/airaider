@@ -50,3 +50,8 @@ def cut(name, out):
     return key
 if __name__ == '__main__' and sys.argv[1] == 'cut':
     os.makedirs('raw/marks', exist_ok=True); print([cut(n, 'raw/marks') for n in M])
+    from PIL import Image, ImageFilter
+    for n in M:  # into the icon set, like every other icon: 384 px, and once with a paper rim
+        for w in ('mark', 'emblem'):
+            k = n.lower().replace(' ', '-'); q = Image.open(f'raw/marks/{w}-{k}.webp').convert('RGBA').resize((384, 384), Image.LANCZOS); q.save(f'raw/cut/fac-{w}-{k}.webp', quality=95)
+            al = q.split()[3].point(lambda v: 255 if v > 90 else 0).filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(1.5)); r = Image.new('RGBA', q.size, (243, 233, 211, 0)); r.putalpha(al); r.alpha_composite(q); r.save(f'raw/cut/fac-{w}-{k}-r.webp', quality=92)

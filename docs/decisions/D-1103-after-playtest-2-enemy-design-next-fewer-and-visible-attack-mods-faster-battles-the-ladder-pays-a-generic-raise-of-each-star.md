@@ -5370,3 +5370,5 @@ Next: the remaining concept art (concept-art.md section 7).
 
 
 2698. **The top bar's week: the season's woodcut mural in place of the leaf; the raid is "2 WK" (2026-12-26, the designer, on E-0673 round 15).** Verbatim: ""weeks" is too long. the rest is good"; "I suggest just 2 then smallwer WK next to it"; "instead of the leaf symbol on top left can you put an autumn colored woodchip mural instead"; "so the mural covers to up until above the 14". So a coloured woodcut runs from the bar's left edge to just past the week's number, "Week 14" standing on it with the white glow. *Claude's, to be judged:* one mural a season, all four drawn on one sheet (1024 x 1024, Codex); its right end fades into the paper.
+
+2700. **The nine factions' marks in their final colours are accepted; the round emblem is the same mark on a disc of the cloth colour (2026-12-26, the designer, on E-0670).** Verbatim, on the size, way and price: "ok"; on the first four: "looks good."; on the other five, with the note that fang and tusk are alike at 30 px: "ok i think theyre fine." They replace the old emblems in the icon set (`where.json`: "Factions / NAME", "Faction marks / NAME").
