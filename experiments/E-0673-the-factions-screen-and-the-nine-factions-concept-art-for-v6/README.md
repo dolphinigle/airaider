@@ -99,6 +99,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 22 (point 2711):** `join7.py` `prestige()` and `gauge()`: the bar to the next reward; manpower before Morale. `orc-1` (Codex, 1254 px): four ideas for the orcs' mark, on the page (`raw/look/orcs.png`), cut out in `raw/marks/orc-1..4.webp`.
 
+**Orcs (point 2713):** `orc-1`'s four ideas refused as too busy; a boar's head, a skull on a spike and the tusk go to the icon maker, plain.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
