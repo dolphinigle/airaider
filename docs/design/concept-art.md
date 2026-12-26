@@ -14,6 +14,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 |---|---|---|---|---|
 | The Hold, whole base: a merc, a thrall and a mixed company at T1 to T4 | `hold/final/{merc,thrall,mixed}-T1..T4.jpg` (12) | pt 1864; tiered walkways, rails and stairs pt 1865 | [E-0605](../../experiments/E-0605-hold-concept-decorations-ladders-and-the-panorama-then-the-n/README.md) finals | Final: merc / thrall / mixed company |
 | **The fort at tiers 1 to 6:** the look of every tier in v6 | `hold/tiers/fort-T1..T6.jpg` (6) | pts 2405, 2408 | [E-0659](../../experiments/E-0659-six-tiers-how-the-fort-and-a-room-look-from-tier-1-to-tier-6/README.md) round 18 | its own page, E-0648 README |
+| **The fort built from pieces, tier 1:** how the fort is put together in the game | `hold/fort-pieces-T1.jpg` | pt 2730 | [E-0674](../../experiments/E-0674-the-fort-built-from-pieces-facade-walkways-roofs-stairs-deco/README.md) round 14 | [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone) "The fort's pieces" |
 | The Hold, 2 × 3 zoom: three bays by two storeys, mixed company, T3 | `hold/detail-1-zoom-2x3-mixed-T3.jpg` | pts 1869-1871 | [E-0606](../../experiments/E-0606-hold-detail-concepts-for-the-mixed-company-a-2x3-zoom-one-ro/README.md) detail 1 | Detail 1 |
 | One room: the Smithy, mixed company, T3 | `hold/detail-2-smithy-mixed-T3.jpg` | pts 1871, 1872 | E-0606 detail 2 | Detail 2 |
 | Fourteen single rooms, mixed company, T1 to T4 | `hold/rooms/<room>-T<n>.jpg` (14) | pts 1873, 1875, 1876, 1877 | E-0606 detail 3 | Detail 3 |

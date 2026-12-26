@@ -122,7 +122,25 @@ def stairs3():   # round 11: three steep stairs (stairs.py), each held by its pl
     for n, c in enumerate(T.CX):
         x0, x1 = max(0, c-275), min(1672, c+275); q = im.crop((x0, 0, x1, 941)); b = q.getbbox(); g = q.crop(b); z = T.Z; g.resize((round(g.width/z), round(g.height/z)), Image.LANCZOS).save(f'{O}/stair-{n}.webp', quality=94, method=4); K[f'stair-{n}'] = [round(g.width/z), round(g.height/z), round((c-x0-b[0])/z, 1), round((T.FOOT-b[1])/z, 1)]
     print(K); return K
-PARTS = {'stairs3': stairs3, 'walls': walls, 'crowns': crowns, 'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
+def edges():   # round 14: the fort's outer walls and footings (edges.py), drawn as the left edge
+    import edges as E; K = {}
+    im = load('z-up')
+    for n in range(4): x = E.X0+n*E.STEP; x0 = max(0, x-22); save(im.crop((x0, 0, x+E.OUT+241, 941)), f'edge-u{n}', x+E.OUT+120-x0, 852, K)   # drawn in the strip's own colour (measured: posts 213 111 59 beside 215 113 62)
+    im = solid(load('z-down2'))
+    for n in range(3):
+        x = E.XD+n*E.STEPD; c = im.crop((x, 0, x+E.ROCK+241, 941)); a = np.asarray(c).astype(float).copy(); m = np.asarray(melt(Image.new('RGBA', c.size, (0, 0, 0, 255)), l=230, t=130, b=130)).astype(float)[..., 3]/255; w = np.clip((np.arange(c.width)-E.ROCK+60)/50, 0, 1)[None]; a[..., 3] *= m*(1-w)+w   # the rock melts into the rock behind it; the timber stays whole
+        save(Image.fromarray(a.astype('uint8'), 'RGBA'), f'edge-d{n}', E.ROCK+120, 852, K)
+    im = load('z-ends'); dk = Image.open(f'{O}/deck-a.webp').convert('RGBA')
+    for n in range(3):   # the floor and its beam as thick as the walkway they end, the bracket under it as drawn
+        x = 60+n*550; q = np.asarray(im).copy(); q[520:] = 0; c = Image.fromarray(q, 'RGBA').crop((max(0, x-40), 50, x+450, 520)); A = np.asarray(c)[..., 3] > 128; top = int(np.argmax(A[:, 340:430].mean(1) > .6)); foot = top+int(np.argmax((A[top:, 180:280].mean(1) < .75))); foot = min(max(foot, top+80), top+150); print('walk end', n, top, foot)
+        o = Image.new('RGBA', (c.width, 144+470-foot), (0, 0, 0, 0)); o.paste(c.crop((0, top, c.width, foot)).resize((c.width, 144), Image.LANCZOS), (0, 0)); o.alpha_composite(c.crop((0, foot, c.width, 470)), (0, 144)); have, want = med(o, (200, 60, 440, 140)), med(dk, (100, 48, 900, 106)); print(have.round(), want.round()); o = like(o, have, want); save(o, f'walk-end{n}', c.width-120, 48, K)
+        q = np.asarray(im).copy(); q[:560] = 0; c = Image.fromarray(q, 'RGBA').crop((max(0, x-40), 560, x+480, 941)); c = c.crop(c.getbbox()); c = like(c, med(c), np.array([106, 78, 83.])); save(c, f'heap-{n}', c.width/2, c.height, K, 88)
+    im = load('z-foot')
+    for n in range(6): x, y = (60, 620, 1180)[n % 3], (90, 560)[n//3]; c = im.crop((x-60, y-60, x+490, y+280)); c = c.crop(c.getbbox()); save(c, f'foot-{n}', c.width/2, 0, K)
+    r = Image.open(f'{O}/rim-1.webp').convert('RGBA').crop((0, 0, 760, 400)); save(melt(r, b=150), 'rim-lip', 640, 125, K, 88)
+    for n, src, w in (('edge-deck', 'deck-a', 185), ('edge-curb', 'curb-a', 208)): c = ends(n, src, w, K); save(c, n, w, 37, K)
+    c = Image.open(f'{O}/rail-a.webp').convert('RGBA').crop((300, 0, 485, 94)); save(c, 'edge-rail', 185, 88, K); return K
+PARTS = {'edges': edges, 'stairs3': stairs3, 'walls': walls, 'crowns': crowns, 'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
 def run(n): return PARTS[n]()   # roofs by id: python3 pieces3.py crowns:c-2b,l-3b
 if __name__ == '__main__':
     f = H + '/raw/kit/kit3.json'; K = json.load(open(f)) if os.path.exists(f) else {}; a = sys.argv[1:] or list(PARTS)

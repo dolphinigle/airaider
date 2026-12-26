@@ -1,0 +1,6 @@
+"""Haiku on near9.mjs's views of the fort's outer edges: python3 asknear9.py [view ...]"""
+import sys, look as L; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
+Q = {'left': 'the far left outer wall, a log corner', 'right': 'the far right outer wall, a log corner', 'cellar': 'the left outer edge of the cellar, where the earth wall meets the rock', 'deep': 'both outer edges of the lower cellar, where the earth wall meets the rock', 'tower': 'the outer walls of the tower above the lower roofs', 'whole': 'all outer edges of the fort', 'hall': 'all outer edges of the fort'}
+def one(n): return f'===== {n}: ' + L.ask([Image.open(f'{L.H}/raw/near8/e-{n}.png').convert('RGB')], f'A wooden fort in a side-view game, put together by code from drawn pieces. Look only at {Q[n]}. 1) Same material and colour as the walls between the rooms? 2) Does it meet the roof, the walkway ends, the rail and the ground or rock well? 3) Real faults: a gap, a hard straight cut, floating, a repeat at the storey line, something doubled; each with left %, top %, how bad 1-5. 4) How well does the edge blend in, 1-10? Brief.')
+if __name__ == '__main__':
+    with T(7) as x: [print(r) for r in x.map(one, sys.argv[1:] or Q)]

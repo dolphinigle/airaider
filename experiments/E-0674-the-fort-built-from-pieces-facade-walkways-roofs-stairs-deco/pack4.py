@@ -4,8 +4,8 @@ O, D = B.O, sys.argv[1]
 def solo(n): im = Image.open(f'{O}/k/{n}.webp'); im.save(f'{D}/k/{n}.webp', quality=86, method=3)
 if __name__ == '__main__':
     h = open(O + '/index3.html').read(); P = B.J('people'); u = {str(q[0]) for z in [*T.ROOMS, *B.J('tall')['grid'].values()] for q in P['rooms'][z]} | {str(v) for v in P['walk']}; p = [f'p/{f}' for f in sorted(os.listdir(O + '/p')) if f[:-6] in u]
-    old = [n for n in B.J('kit') if n.startswith(('post-a', 'post-deep', 'brace-a', 'brace-deep', 'deck-a', 'deck-b', 'rail', 'stair', 'wrap', 'lamp', 'kind', 'decor'))]; new = list(B.J('kit3')); size = lambda n: Image.open(f'{O}/k/{n}.webp').size
-    one = [n for n in new if size(n)[0] > 1500 and n.startswith(('r-', 'crown', 'slope', 'vale'))]; k = sorted((f'k/{n}.webp' for n in old+new if n not in one), key=lambda f: -Image.open(f'{O}/{f}').height)
+    old = [n for n in B.J('kit') if n.startswith(('post-a', 'post-deep', 'brace-a', 'brace-deep', 'deck-a', 'deck-b', 'rail', 'stair', 'wrap', 'lamp', 'kind', 'decor'))]; new = [n for n in B.J('kit3') if not n.startswith(('r-', 'rim-1', 'rim-2', 'side-', 'finial', 'stub'))]; size = lambda n: Image.open(f'{O}/k/{n}.webp').size
+    one = [n for n in new if size(n)[0] > 1500 and n.startswith(('crown', 'slope', 'vale'))]; k = sorted((f'k/{n}.webp' for n in old+new if n not in one), key=lambda f: -Image.open(f'{O}/{f}').height)
     J = [(f'sheet-{i}', s) for i, s in enumerate(K.sheets([f'w/bold-{q}.webp' for q in T.ROOMS], 3210, 3300) + K.sheets(p, 4000, 4000) + K.sheets(k, 4000, 4000))]
     with Pool(3) as q: q.map(K.save, J); q.map(solo, one)
     a = "use('bold');outline(SHAPES[0][1]);view('fort');"; assert h.count(a) == 1
