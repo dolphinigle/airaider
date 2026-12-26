@@ -52,8 +52,8 @@ The economy gets a third way to earn beside quests and the Contracts Office: cat
 - **Skill XP has a WP value** (§1). The skill XP table is derived from the weeks a lesson takes (D-1096 §42, §43):
   - XP to reach skill level L = w(L) x r x (WP(L) - WP(1)).
   - WP(L) is the key table's Merc WP at row L (base x (1 + the row's Effectiveness)). r = 10 skill XP per WP, a unit choice: with 10 gold a WP, **1 skill XP = 1 gold**.
-  - w(L), a lesson's weeks: 1 + (L - 1) / 20 below Lv 11 (1 to 1.5 weeks; one Trainer runs a request's two lessons back to back), then 3 + (L - 11) / 10 from Lv 11 (3 to 4 weeks; two Trainers run them side by side). So an easy request takes 2 weeks at Lv 1, 3 at Lv 11 and 4 at Lv 21, on one straight line ("from 1 to 11 should be smoother", D-1096 §43); a lesson's weeks double at Lv 11, exactly what the second Trainer gives back. Without the second Trainer an easy request at Lv 11 takes 6 weeks.
-  - Some values: Lv 6 36 XP, Lv 11 240, Lv 16 620, Lv 21 1,456.
+  - w(L), a lesson's weeks: 1 + (L - 1) / 5 below Lv 11 (1 to 3 weeks), then 3 + (L - 11) / 10 from Lv 11 (3 to 4 weeks): one line with no jump at Lv 11 (D-1103 point 2734; it was 1 + (L - 1) / 20, built on a second Trainer opening at Lv 11).
+  - Some values: Lv 6 57 XP, Lv 11 240, Lv 16 604, Lv 20 1,279.
   - Merc lessons use the same table (D-1096 §44).
 - **A captive's price** is its star's alone since FT-109 (above, item 1); it sells only fully trained, at its whole price (item 5). Before it: its star's worth (10 + 22.5 x (star - 1)) + the XP its skills hold, capped at its Obedience (D-1103 point 1061), sold at the Market's half.
 - **A recruit's worth** is the captive's star line, a token (§36d).

@@ -232,7 +232,7 @@ export const skillStateOf = (m: Pick<Merc, 'skills'>, skill: string): Merc['skil
 /** FT-109: a captive's Obedience, the Broker's Hall's work done on it in WP (0 for a thrall or a merc). */
 export const obedienceOf = (m: Pick<Merc, 'obedience' | 'captive'>): number => (m.captive ? m.obedience ?? 0 : 0);
 
-/** D-1096 points 42, 43: a lesson's weeks w(L) (P.training.lessonWeeks): 1 + (L - 1) / 20 below Lv 11, then 3 + (L - 11) / 10. */
+/** D-1096 points 42, 43, D-1103 point 2734: a lesson's weeks w(L) (P.training.lessonWeeks): 1 + (L - 1) / 5 below Lv 11, then 3 + (L - 11) / 10. */
 export function lessonWeeksAt(level: number): number {
   const w = P.training.lessonWeeks;
   return level < w.at ? w.low + w.lowPerLevel * (level - 1) : w.high + w.highPerLevel * (level - w.at);
@@ -241,7 +241,7 @@ export function lessonWeeksAt(level: number): number {
 export const mercWpAt = (level: number): number => { const t = P.roster.mercWp; return t[Math.max(1, Math.min(t.length - 1, Math.round(level)))] ?? 1; };
 /**
  * D-1094 point 30, D-1096 point 43 (captives.md section 1): the skill XP to reach level L from Lv 1, rounded: w(L) x r x (WP(L) - WP(1)),
- * r = P.training.xpPerWp. Lv 6 36, Lv 11 240, Lv 16 620, Lv 21 1,456. 1 skill XP = 1 gold (r = 10 XP a WP at 10 gold a WP).
+ * r = P.training.xpPerWp. Lv 6 57, Lv 11 240, Lv 16 604, Lv 20 1,279. 1 skill XP = 1 gold (r = 10 XP a WP at 10 gold a WP).
  */
 const tableXpTo = (level: number): number => (level <= 1 ? 0 : Math.round(lessonWeeksAt(level) * P.training.xpPerWp * (mercWpAt(level) - mercWpAt(1))));
 /** The table's XP to `level`; from the soft cap on (point 1319) the soft cap's plus every bar past it. */
