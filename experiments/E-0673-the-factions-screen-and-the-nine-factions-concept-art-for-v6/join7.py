@@ -23,7 +23,7 @@ def shield(n): # the tier on the drawn shield: another number means the drawn 3 
     if n == '3': return k
     h, w = k.shape[:2]; yy, xx = np.mgrid[:h, :w]; box = (abs(xx - w / 2) < w * .25) & (abs(yy - h * .46) < h * .27); fc = np.median(k[box & (k.max(2) < .62)].reshape(-1, 3), 0); m = nd.gaussian_filter(box.astype(float), 1.2)[..., None]; k = k * (1 - m) + fc * m; g = num(n, 22, (0, 0, 0)); g = g[:, :w]; a = 1 - g[..., 0]; x = (w - a.shape[1]) // 2; k[:, x:x + a.shape[1]] = k[:, x:x + a.shape[1]] * (1 - np.roll(a, -2, 0)[..., None]) + np.array([.99, .93, .8]) * np.roll(a, -2, 0)[..., None]; return k
 def week(n, k): # the drawn leaf and word stay, the number under the word is another
-    z = k.shape[1] / 246; x = round((153 - 12) * z); g = num(n, 31, dy=6); o = np.ones((HT, max(k.shape[1], x + g.shape[1]), 3)); o[:, :k.shape[1]] = k; o[round((288 - 249) * z):, x:] = 1; o[:, x:x + g.shape[1]] *= g; return o
+    z = k.shape[1] / 246; x = round((153 - 12) * z); g = num(n, 31, dy=6); o = np.ones((HT, max(k.shape[1], x + g.shape[1]), 3)); o[:, :k.shape[1]] = k; o[round((288 - 249) * z):, x:] = 1; o[:, round((214 - 12) * z):] = 1; o[:, x:x + g.shape[1]] *= g; return o
 def against(a, b): # the greater one's side: > held, < not
     s = Image.new('L', (52, 80)); from PIL import ImageDraw; d = ImageDraw.Draw(s); p = [(8, 10), (44, 40), (8, 70)]; p = p if a >= b else [(52 - x, y) for x, y in p]; d.line(p, fill=255, width=11, joint='curve'); m = np.asarray(s.resize((13, 20), Image.LANCZOS)) / 255; o = np.ones((HT, 13, 3)); t = (HT - 3 - 20) // 2; o[t:t + 20] = 1 - m[..., None] * (1 - np.array(INK if a >= b else RED) / 235); return o
 def bar(v, out, js=None):
