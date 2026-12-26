@@ -114,7 +114,7 @@ def need(b, rooms, skill='', who='', cut='mood'):
     for k in dict.fromkeys(re.findall(r'([a-z-]+):[A-Z]', j)): icon('g-' + k, G_({'fragrance': 'fragrance'}.get(k, k)), 210)
     band(b); woodcut(put, X('0669') + f'raw/pics/dr-w-{cut}.png', ((122, 74, 30), (150, 98, 26), (104, 58, 30)))
     if b == 'infirmary':
-        icon('ward', 'What a unit is or does / In a sickbed'); icon('bed1', "States of things and buildings / Patient's place")
+        icon('fee', 'Company numbers / Healing fee'); icon('ward', 'What a unit is or does / In a sickbed'); icon('bed1', "States of things and buildings / Patient's place")
         for k in 'arm leg head face chest'.split(): icon('j-' + k, 'Injuries / ' + k.capitalize())
         for k in 'pavo nahir rurik zorai'.split(): face(k)
     if skill: icon('skill', 'Skills and attributes / ' + skill); face(who)
