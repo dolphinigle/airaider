@@ -1,0 +1,41 @@
+[
+ {
+  "id": "fae-witch-shaman-boss-a",
+  "who": "Adult fae lord, slender and gaunt, with huge singed black moth wings, long straight wax-white hair, a crown of lit candles and a tall white candle.",
+  "idle": "He hovers with his tall candle tilted, patiently watching each drop of wax fall from it.",
+  "hurt": "He curls around his candle, one hand and one wing shielding its small flame, grieving.",
+  "torn": "robe torn off one shoulder, hem ripped to the thigh, gold chain belt snapped",
+  "debuffed": "He stoops under drooping wings, gazing mournfully at his candle, which has bent over soft in his hand.",
+  "cry": "He raises his candle high with wings spread wide, the flames of his crown leaping tall.",
+  "windup": "He leans far back to the left, the tall candle drawn upright behind his shoulder, coldly patient.",
+  "attack": "He sweeps right and tips the tall candle at full reach, burning wax pouring from it.",
+  "defeated": "Only his empty black robe lies crumpled on the ground, stuck all over with burnt-out candle stubs.",
+  "grip": "both hands"
+ },
+ {
+  "id": "fae-witch-shaman-normal-b",
+  "who": "Adult pixie woman, knee-high and slender, with black pink-spotted butterfly wings, a long nose, ragged black hair, a crown of long pins and a yellow wax doll.",
+  "idle": "She hovers, pinching a face into her yellow wax doll with spiteful care, hot pin held ready.",
+  "hurt": "She bowls over backward in the air, heels over head, pins scattering from her crown, furious.",
+  "torn": "one striped sleeve ripped off, wax-spattered apron torn away, petal skirt split to the hip",
+  "debuffed": "She droops on sagging wings, staring in dismay as the wax doll melts through her fingers.",
+  "cry": "She makes her wax doll dance by its arms, screaming mockingly along with it.",
+  "windup": "She leans far back to the left, hot pin raised high, glaring at her outstretched wax doll.",
+  "attack": "She darts right and rips the hot pin down the wax doll's belly, teeth gritted.",
+  "defeated": "She sits slumped and stuck in a puddle of yellow wax, wings limp, pin crown drooping.",
+  "grip": "right hand"
+ },
+ {
+  "id": "fae-berserker-normal-b",
+  "who": "Voluptuous adult satyr woman with dark brown goat legs, stout forward-curving horns, tangled black hair full of vine leaves and a heavy dented bronze wine jug.",
+  "idle": "She tips back her head and swigs from the heavy bronze jug, one eye glaring right.",
+  "hurt": "She reels sideways to the left on one hoof, wine sloshing from her jug all over her.",
+  "torn": "hip wrap ripped high up the side, ivy garland snapped, bust cloth torn at the edge",
+  "debuffed": "She hugs her jug to her chest, dizzy, her goat legs splaying apart beneath her.",
+  "cry": "She paws the ground with a hoof and bellows furiously into the mouth of her jug.",
+  "windup": "She twists away to the left, crouching, the jug swung back low behind her by its handle.",
+  "attack": "She lunges to the right, horns forward, swinging the jug up by its handle at full reach, bellowing.",
+  "defeated": "She sprawls on the ground, curled around her empty, overturned jug, fast asleep.",
+  "grip": "right hand"
+ }
+]

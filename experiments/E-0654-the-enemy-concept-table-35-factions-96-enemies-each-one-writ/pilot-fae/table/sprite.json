@@ -1,0 +1,29 @@
+[
+ {
+  "id": "fae-witch-shaman-boss-a",
+  "idle": "drips wax from his candle, counting the drops",
+  "hurt": "shields his guttering flame, robe tearing",
+  "debuffed": "stoops, candle bent soft, crown flames shrunk blue",
+  "cry": "raises his candle, every crown flame leaping tall",
+  "blow": "tips his candle, pouring down burning wax",
+  "defeated": "leaves an empty robe stuck with candle stubs"
+ },
+ {
+  "id": "fae-witch-shaman-normal-b",
+  "idle": "pinches a likeness into her wax doll's face",
+  "hurt": "bowls over backward, pin crown scattering, sleeve ripping",
+  "debuffed": "droops, pin gone cold, doll melting through fingers",
+  "cry": "makes her wax doll dance, mimicking its screams",
+  "blow": "drags the red-hot pin down the doll's belly",
+  "defeated": "sits stuck in cooling wax, pin crown drooping"
+ },
+ {
+  "id": "fae-berserker-normal-b",
+  "idle": "swigs from her dented bronze wine jug",
+  "hurt": "reels sideways, wine sloshing all over her",
+  "debuffed": "hugs her jug, goat legs splaying",
+  "cry": "paws the ground, bellowing into her hollow jug",
+  "blow": "swings her bronze jug up by its handle",
+  "defeated": "sprawls around her empty, overturned jug"
+ }
+]

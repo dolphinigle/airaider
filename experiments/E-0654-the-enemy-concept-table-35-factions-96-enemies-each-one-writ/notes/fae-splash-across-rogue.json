@@ -1,0 +1,62 @@
+[
+ {
+  "id": "elven-woods/rogue-normal-a",
+  "like": "catfolk-bazaar/rogue-normal-b",
+  "wrong": "Same spinning dancer, short blade flung out in each hand, skirt and hair whirling, sidelong look.",
+  "instead": "She lands from a leap on one bent knee, one curved blade cutting down, the other high behind."
+ },
+ {
+  "id": "elven-woods/rogue-normal-b",
+  "like": "bandits/rogue-elite-a",
+  "wrong": "Same lean man dropping from above with two long points stabbing down at the viewer.",
+  "instead": "He runs down a sloping branch toward the viewer, one long knife thrust ahead, the other held back."
+ },
+ {
+  "id": "fae/rogue-normal-b",
+  "like": "devils/rogue-boss-a",
+  "wrong": "Same tiny winged figure holding body-long shears wide open toward the viewer.",
+  "instead": "She flies past sideways, hugging the bronze shears as they snap shut on a cut leather strap."
+ },
+ {
+  "id": "greenskins/rogue-boss-a",
+  "like": "fae/rogue-boss-a",
+  "wrong": "Same small duellist's salute, rapier upright before the face, with the same lordly contempt.",
+  "instead": "He springs off a toppled chair, rapier thrusting down at the viewer, parrying dagger flung out behind him."
+ },
+ {
+  "id": "zombies/rogue-boss-a",
+  "like": "greenskins/rogue-normal-a",
+  "wrong": "Same hunched figure scraping one of his two knives along the other.",
+  "instead": "He vaults the overturned table, one carving knife slashing down at the viewer, the other raised high behind."
+ },
+ {
+  "id": "slavers/rogue-boss-a",
+  "like": "insects/rogue-boss-b",
+  "wrong": "Same woman stretching a silk cord between gloved hands in a bedchamber; no hand left for the dagger.",
+  "instead": "She lunges from behind the curtain, needle dagger stabbing forward, silk cord trailing looped from her other fist."
+ },
+ {
+  "id": "wolfkin-tribes/rogue-boss-b",
+  "like": "southern-isles/rogue-boss-b",
+  "wrong": "Same woman walking slowly at the viewer, two daggers hanging low, with the same cold stare.",
+  "instead": "She bursts through blowing snow, one tusk dagger stabbing down overhand, the other held tight at her ribs."
+ },
+ {
+  "id": "wolfkin-tribes/rogue-boss-a",
+  "like": "western-kingdom/rogue-normal-a",
+  "wrong": "Same long, low fencing lunge, sword at the viewer, dagger held back, face in disdain.",
+  "instead": "He leaps from the wrecked coach's step, sabre raised for a downward cut, bone dagger low in front."
+ },
+ {
+  "id": "ghosts/rogue-elite-b",
+  "like": "western-kingdom/rogue-normal-b",
+  "wrong": "Same elegant lady holding out a gloved hand to the viewer, a stiletto ready in the other.",
+  "instead": "She glides in mid-waltz turn, gown sweeping, stiletto slashing across at throat height, masked face to the viewer."
+ },
+ {
+  "id": "vampires/rogue-normal-a",
+  "like": "dragons/rogue-elite-a",
+  "wrong": "Same bat-winged dive with wings folded and hooked wing claws reaching forward at the viewer.",
+  "instead": "It clings to a barn post, one wing flung open, its hooked thumb claw slashing sideways at the viewer."
+ }
+]

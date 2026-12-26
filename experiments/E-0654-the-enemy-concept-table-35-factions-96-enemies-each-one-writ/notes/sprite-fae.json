@@ -1,0 +1,338 @@
+[
+ {
+  "id": "rogue-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "pulls backward, no strike; needs a victim in the pliers"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "chokes on his own blowpipe, no blow taken"
+ },
+ {
+  "id": "thrower-elite-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "pricked by her own burrs, no blow taken"
+ },
+ {
+  "id": "alchemist-normal-a",
+  "pose": "defeated",
+  "like": "",
+  "why": "snoring on a pillow reads as asleep, not defeated"
+ },
+ {
+  "id": "alchemist-elite-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "his own rockets burn him, no blow taken"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "cut by his own petals, hurts himself"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "trips over his own cap, no blow taken"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "burns herself with her own hot wax"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "idle",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"admires his reflection in a glass javelin\"): both admire own reflection in their weapon"
+ },
+ {
+  "id": "guardian-normal-a",
+  "pose": "hurt",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"shrinks behind her cracking mirror shield\"): both driven back behind a breaking shield"
+ },
+ {
+  "id": "rogue-boss-b",
+  "pose": "hurt",
+  "like": "shooter-boss-b",
+  "why": "too like another (\"recoils, gold heart mask splitting down the middle\"): both reel back as the face mask cracks"
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "pose": "hurt",
+  "like": "shooter-boss-b",
+  "why": "too like another (\"recoils, gold heart mask splitting down the middle\"): both jerk back as the face mask splits"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "hurt",
+  "like": "sniper-boss-a",
+  "why": "too like another (\"lurches as the apples burst off his crown\"): both reel as fruit flies off their headgear"
+ },
+ {
+  "id": "support-mage-elite-b",
+  "pose": "hurt",
+  "like": "hexer-normal-a",
+  "why": "too like another (\"spins as his thread coat unravels\"): both spin as their clothing unravels"
+ },
+ {
+  "id": "monk-normal-b",
+  "pose": "hurt",
+  "like": "hexer-normal-a",
+  "why": "too like another (\"spins as his thread coat unravels\"): both spin round while their knitwear unravels"
+ },
+ {
+  "id": "thrower-boss-a",
+  "pose": "debuffed",
+  "like": "rogue-boss-a",
+  "why": "too like another (\"leans on his bowing rapier, hat slipping\"): both lean on failing weapon, headwear slipping"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "debuffed",
+  "like": "rogue-boss-a",
+  "why": "too like another (\"leans on his bowing rapier, hat slipping\"): both prop themselves on weapon, headwear drooping"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "debuffed",
+  "like": "rogue-boss-a",
+  "why": "too like another (\"leans on his bowing rapier, hat slipping\"): both lean wearily on a long upright weapon"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "debuffed",
+  "like": "rogue-boss-a",
+  "why": "too like another (\"leans on his bowing rapier, hat slipping\"): both sag, propped on a long held shaft"
+ },
+ {
+  "id": "sniper-normal-a",
+  "pose": "debuffed",
+  "like": "rogue-boss-a",
+  "why": "too like another (\"leans on his bowing rapier, hat slipping\"): both prop themselves on a bending weapon"
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "pose": "debuffed",
+  "like": "rogue-boss-a",
+  "why": "too like another (\"leans on his bowing rapier, hat slipping\"): both sink, held up by their long weapon"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "debuffed",
+  "like": "balanced-fighter-normal-a",
+  "why": "too like another (\"trails his longsword's point, wings sagging\"): both sag with heavy blade trailing on ground"
+ },
+ {
+  "id": "thrower-elite-b",
+  "pose": "debuffed",
+  "like": "hexer-normal-a",
+  "why": "too like another (\"hops tangled in his own pink cord\"): both tangled up in their own cords"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "debuffed",
+  "like": "hexer-normal-a",
+  "why": "too like another (\"hops tangled in his own pink cord\"): both snarled in their own glowing thread"
+ },
+ {
+  "id": "berserker-normal-a",
+  "pose": "debuffed",
+  "like": "balanced-fighter-elite-a",
+  "why": "too like another (\"totters, walnut helmet sunk over his eyes\"): both totter blinded by headgear sunk over eyes"
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "pose": "debuffed",
+  "like": "frontline-mage-normal-b",
+  "why": "too like another (\"stares at her blade, shrunk to a trickle\"): both stare sadly at their failing magic blade"
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "pose": "debuffed",
+  "like": "area-damage-wizard-boss-b",
+  "why": "too like another (\"hugs herself, wings burned down to embers\"): both huddle, hugging themselves as magic fades"
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "pose": "debuffed",
+  "like": "alchemist-boss-b",
+  "why": "too like another (\"droops beneath her melting, sliding fruit headdress\"): both droop beneath a towering, spoiling headdress"
+ },
+ {
+  "id": "summoner-normal-b",
+  "pose": "debuffed",
+  "like": "animal-master-normal-b",
+  "why": "too like another (\"slumps between two dizzy, droop-eared hares\"): both hang slumped between two limp companions"
+ },
+ {
+  "id": "alchemist-boss-a",
+  "pose": "cry",
+  "like": "witch-shaman-elite-b",
+  "why": "too like another (\"bangs the ladle round inside her cauldron, bellowing\"): both bang their cauldron with a ladle, shouting"
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "cry",
+  "like": "berserker-boss-a",
+  "why": "too like another (\"howls skyward, shaking his shackled fists\"): both howl at the sky like wolves"
+ },
+ {
+  "id": "support-mage-boss-a",
+  "pose": "cry",
+  "like": "berserker-normal-b",
+  "why": "too like another (\"pours wine over her own horns, howling\"): both pour their jug over their own head"
+ },
+ {
+  "id": "monk-elite-b",
+  "pose": "cry",
+  "like": "hexer-elite-b",
+  "why": "too like another (\"shimmies her coin skirt, hooves stamping time\"): both dance, stamping the beat with hooves"
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "pose": "cry",
+  "like": "area-damage-wizard-boss-a",
+  "why": "too like another (\"drums his bare chest, pipes held high\"): both thump their own chest in boast"
+ },
+ {
+  "id": "alchemist-elite-b",
+  "pose": "blow",
+  "like": "alchemist-boss-a",
+  "why": "too like another (\"slings scalding dye from his long copper dipper\"): both sling burning liquid from a long ladle"
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "pose": "blow",
+  "like": "alchemist-boss-a",
+  "why": "too like another (\"slings scalding dye from his long copper dipper\"): both sling scalding brew from a ladle"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "blow",
+  "like": "hexer-normal-b",
+  "why": "too like another (\"sweeps her pipe across, streaming glowing bubbles\"): both sweep a pipe across, streaming magic shapes"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "defeated",
+  "like": "balanced-fighter-normal-a",
+  "why": "too like another (\"kneels slumped against his upright longsword\"): both die kneeling, slumped over their weapon"
+ },
+ {
+  "id": "guardian-boss-a",
+  "pose": "defeated",
+  "like": "balanced-fighter-normal-a",
+  "why": "too like another (\"kneels slumped against his upright longsword\"): both die kneeling, slumped on upright gear"
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "pose": "defeated",
+  "like": "hexer-boss-a",
+  "why": "too like another (\"leaves an empty robe, blank mask, broken bells\"): both vanish, leaving only an empty robe"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"lies pinned flat beneath her giant scythe\"): both lie pinned under their own oversized weapon"
+ },
+ {
+  "id": "guardian-normal-a",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"lies pinned flat beneath her giant scythe\"): both lie flattened beneath their own huge gear"
+ },
+ {
+  "id": "hexer-normal-a",
+  "pose": "defeated",
+  "like": "rogue-normal-a",
+  "why": "too like another (\"lies trussed up in his stolen bootlaces\"): both lie bundled up in their own cords"
+ },
+ {
+  "id": "support-mage-elite-b",
+  "pose": "defeated",
+  "like": "rogue-normal-a",
+  "why": "too like another (\"lies trussed up in his stolen bootlaces\"): both lie tangled in their own ribbons or laces"
+ },
+ {
+  "id": "thrower-elite-b",
+  "pose": "defeated",
+  "like": "rogue-normal-a",
+  "why": "too like another (\"lies trussed up in his stolen bootlaces\"): both lie wound up in their own strings"
+ },
+ {
+  "id": "alchemist-elite-b",
+  "pose": "defeated",
+  "like": "hexer-elite-b",
+  "why": "too like another (\"lies curled round her silent hurdy-gurdy, strings snapped\"): both lie curled round their own implement"
+ },
+ {
+  "id": "alchemist-boss-a",
+  "pose": "defeated",
+  "like": "shooter-normal-a",
+  "why": "too like another (\"lies bottom-up, head stuck in his foxglove bell\"): both end upended, head stuck in own vessel"
+ },
+ {
+  "id": "monk-normal-b",
+  "pose": "defeated",
+  "like": "shooter-normal-a",
+  "why": "too like another (\"lies bottom-up, head stuck in his foxglove bell\"): both lie bottom up with head covered"
+ },
+ {
+  "id": "thrower-boss-b",
+  "pose": "defeated",
+  "like": "frontline-mage-boss-a",
+  "why": "too like another (\"lies as on a hero's bier, clasping greatsword\"): both lie in state with weapons for burial"
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "pose": "defeated",
+  "like": "frontline-mage-boss-a",
+  "why": "too like another (\"lies as on a hero's bier, clasping greatsword\"): both laid out for burial, emblem on breast"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "defeated",
+  "like": "balanced-fighter-elite-a",
+  "why": "too like another (\"lies on his back like an upturned beetle\"): both lie on back like an upturned insect"
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "pose": "defeated",
+  "like": "area-damage-wizard-normal-a",
+  "why": "too like another (\"lies half buried under a drift of petals\"): both lie amid a heap of fallen petals"
+ },
+ {
+  "id": "animal-master-boss-a",
+  "pose": "defeated",
+  "like": "animal-master-elite-a",
+  "why": "too like another (\"lies under his fallen gander's outspread white wing\"): both lie covered by their great bird's wing"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "defeated",
+  "like": "guardian-elite-b",
+  "why": "too like another (\"lies folded under her dented silver wings\"): both lie covered by their own large wings"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "defeated",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"lies in glittering glass, laurel wreath fallen\"): both lie among glittering shards of own gear"
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "pose": "defeated",
+  "like": "guardian-boss-b",
+  "why": "too like another (\"lies like a hill, bell tipped over\"): both lie like a hill beside tipped vessel"
+ }
+]

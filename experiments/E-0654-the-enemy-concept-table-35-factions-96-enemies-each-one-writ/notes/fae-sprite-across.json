@@ -1,0 +1,1628 @@
+[
+ {
+  "id": "orc-horde/balanced-fighter-normal-a",
+  "pose": "idle",
+  "like": "northern-jarldom/guardian-normal-a",
+  "why": "nearly the same words as another faction's \"folds his arms, axe hooked over shield rim\""
+ },
+ {
+  "id": "dragons/thrower-boss-b",
+  "pose": "idle",
+  "like": "slavers/sniper-elite-a",
+  "why": "nearly the same words as another faction's \"files the harpoon's barbs sharp\""
+ },
+ {
+  "id": "greenskins/alchemist-elite-b",
+  "pose": "idle",
+  "like": "vampires/witch-shaman-elite-b",
+  "why": "nearly the same words as another faction's \"paints her lips crimson with a fingertip\""
+ },
+ {
+  "id": "ghosts/balanced-fighter-normal-a",
+  "pose": "idle",
+  "like": "slavers/witch-shaman-normal-b",
+  "why": "nearly the same words as another faction's \"runs a thumb down the notches, counting\""
+ },
+ {
+  "id": "skeletons/sniper-elite-b",
+  "pose": "idle",
+  "like": "wolfkin-tribes/single-target-wizard-normal-a",
+  "why": "nearly the same words as another faction's \"files a long rib to a sharper point\""
+ },
+ {
+  "id": "catfolk-bazaar/animal-master-boss-b",
+  "pose": "idle",
+  "like": "elven-woods/animal-master-boss-b",
+  "why": "nearly the same words as another faction's \"lets the snake's tongue flicker against his cheek\""
+ },
+ {
+  "id": "dragons/heavyweight-boss-a",
+  "pose": "idle",
+  "like": "golems/berserker-normal-a",
+  "why": "nearly the same words as another faction's \"winds a loose chain around its fist\""
+ },
+ {
+  "id": "spirits/thrower-normal-b",
+  "pose": "idle",
+  "like": "beasts/sniper-normal-a",
+  "why": "nearly the same words as another faction's \"rolls a river stone around in its pouch\""
+ },
+ {
+  "id": "orc-horde/heavyweight-normal-a",
+  "pose": "idle",
+  "like": "mermen/heavyweight-normal-a",
+  "why": "nearly the same words as another faction's \"scratches his bare belly, maul on one shoulder\""
+ },
+ {
+  "id": "catfolk-bazaar/monk-normal-b",
+  "pose": "idle",
+  "like": "orc-horde/monk-elite-b",
+  "why": "nearly the same words as another faction's \"stretches one leg straight up beside her ear\""
+ },
+ {
+  "id": "northern-jarldom/heavyweight-elite-a",
+  "pose": "idle",
+  "like": "mermen/heavyweight-normal-a",
+  "why": "nearly the same words as another faction's \"scratches his bare belly, maul on one shoulder\""
+ },
+ {
+  "id": "southern-isles/thrower-boss-a",
+  "pose": "idle",
+  "like": "constructs/sniper-elite-a",
+  "why": "nearly the same words as another faction's \"tests the harpoon's barbs with his thumb\""
+ },
+ {
+  "id": "dragon-throne/heavyweight-normal-a",
+  "pose": "idle",
+  "like": "dragons/heavyweight-normal-b",
+  "why": "nearly the same words as another faction's \"leans on the upright maul, waiting\""
+ },
+ {
+  "id": "northern-jarldom/thrower-elite-a",
+  "pose": "idle",
+  "like": "constructs/sniper-elite-a",
+  "why": "nearly the same words as another faction's \"tests the harpoon's barbs with his thumb\""
+ },
+ {
+  "id": "bandits/thrower-normal-a",
+  "pose": "idle",
+  "like": "demons/thrower-elite-a",
+  "why": "nearly the same words as another faction's \"balances a knife on one fingertip, listening\""
+ },
+ {
+  "id": "skeletons/witch-shaman-normal-b",
+  "pose": "idle",
+  "like": "vampires/hexer-boss-b",
+  "why": "nearly the same words as another faction's \"plucks one taut red thread, listening to it\""
+ },
+ {
+  "id": "devils/sniper-elite-a",
+  "pose": "idle",
+  "like": "inquisitors/monk-elite-a",
+  "why": "nearly the same words as another faction's \"reads the glowing script along his forearm\""
+ },
+ {
+  "id": "orc-horde/animal-master-boss-a",
+  "pose": "idle",
+  "like": "bandits/animal-master-boss-b",
+  "why": "nearly the same words as another faction's \"polishes the bull's iron horn cap\""
+ },
+ {
+  "id": "ghosts/thrower-elite-b",
+  "pose": "idle",
+  "like": "catfolk-bazaar/thrower-normal-a",
+  "why": "nearly the same words as another faction's \"picks his teeth with a throwing knife\""
+ },
+ {
+  "id": "western-kingdom/sniper-elite-b",
+  "pose": "idle",
+  "like": "devils/thrower-elite-b",
+  "why": "nearly the same words as another faction's \"balances one golden card upright on a fingertip\""
+ },
+ {
+  "id": "wolfkin-tribes/balanced-fighter-normal-a",
+  "pose": "idle",
+  "like": "ghosts/berserker-elite-b",
+  "why": "nearly the same words as another faction's \"bounces on her toes, twirling both axes\""
+ },
+ {
+  "id": "southern-isles/monk-normal-b",
+  "pose": "idle",
+  "like": "catfolk-bazaar/monk-elite-a",
+  "why": "nearly the same words as another faction's \"shadowboxes with short, lazy jabs\""
+ },
+ {
+  "id": "inquisitors/paladin-normal-b",
+  "pose": "idle",
+  "like": "eastern-empire/paladin-elite-a",
+  "why": "nearly the same words as another faction's \"cradles the long mace, palm over its glow\""
+ },
+ {
+  "id": "fae/thrower-elite-b",
+  "pose": "idle",
+  "like": "cultists/heavyweight-boss-b",
+  "why": "nearly the same words as another faction's \"swings the censer lazily like a pendulum\""
+ },
+ {
+  "id": "fae/frontline-mage-normal-b",
+  "pose": "idle",
+  "like": "gargoyles/frontline-mage-elite-b",
+  "why": "nearly the same words as another faction's \"trails her fingers through the scimitar's running water\""
+ },
+ {
+  "id": "fae/witch-shaman-boss-a",
+  "pose": "idle",
+  "like": "ghosts/support-mage-elite-a",
+  "why": "nearly the same words as another faction's \"lights a crown candle with the long lighter\""
+ },
+ {
+  "id": "orc-horde/shooter-normal-a",
+  "pose": "hurt",
+  "like": "dragon-throne/thrower-normal-b",
+  "why": "nearly the same words as another faction's \"twists away as a globe bursts at her hip\""
+ },
+ {
+  "id": "fae/balanced-fighter-normal-a",
+  "pose": "hurt",
+  "like": "constructs/balanced-fighter-boss-a",
+  "why": "nearly the same words as another faction's \"twists away, mismatched shoulder plate tearing loose\""
+ },
+ {
+  "id": "zombies/guardian-normal-a",
+  "pose": "debuffed",
+  "like": "soldiers/guardian-boss-b",
+  "why": "nearly the same words as another faction's \"lists sideways, kite shield dragging her arm down\""
+ },
+ {
+  "id": "insects/heavyweight-normal-b",
+  "pose": "debuffed",
+  "like": "zombies/rogue-normal-a",
+  "why": "nearly the same words as another faction's \"drags himself along on elbows, hind legs limp\""
+ },
+ {
+  "id": "cultists/support-mage-elite-a",
+  "pose": "debuffed",
+  "like": "orc-horde/area-damage-wizard-boss-b",
+  "why": "nearly the same words as another faction's \"buckles under the giant horn across her shoulders\""
+ },
+ {
+  "id": "vampires/shooter-elite-a",
+  "pose": "debuffed",
+  "like": "wolfkin-tribes/shooter-elite-b",
+  "why": "nearly the same words as another faction's \"shakes damp powder from a dead pistol\""
+ },
+ {
+  "id": "ghosts/balanced-fighter-boss-a",
+  "pose": "debuffed",
+  "like": "wolfkin-tribes/shooter-elite-b",
+  "why": "nearly the same words as another faction's \"shakes damp powder from a dead pistol\""
+ },
+ {
+  "id": "dragon-throne/alchemist-normal-b",
+  "pose": "debuffed",
+  "like": "slavers/rogue-elite-b",
+  "why": "nearly the same words as another faction's \"stumbles, both wrist chains wound around her knees\""
+ },
+ {
+  "id": "fae/alchemist-boss-a",
+  "pose": "debuffed",
+  "like": "bandits/alchemist-boss-b",
+  "why": "nearly the same words as another faction's \"hangs over the cauldron's rim, steam wilting her\""
+ },
+ {
+  "id": "fae/monk-elite-a",
+  "pose": "debuffed",
+  "like": "vampires/shooter-elite-b",
+  "why": "nearly the same words as another faction's \"wobbles on one leg, balance gone\""
+ },
+ {
+  "id": "celestials/animal-master-normal-a",
+  "pose": "cry",
+  "like": "western-kingdom/animal-master-normal-b",
+  "why": "nearly the same words as another faction's \"whistles through two fingers, both lynxes yowling\""
+ },
+ {
+  "id": "skeletons/support-mage-normal-a",
+  "pose": "cry",
+  "like": "eastern-empire/paladin-normal-a",
+  "why": "nearly the same words as another faction's \"presses the banner's hem to his brow, vowing\""
+ },
+ {
+  "id": "greenskins/monk-boss-a",
+  "pose": "cry",
+  "like": "gargoyles/monk-elite-a",
+  "why": "nearly the same words as another faction's \"beckons the squad closer with all four hands\""
+ },
+ {
+  "id": "mermen/sniper-boss-b",
+  "pose": "cry",
+  "like": "demons/monk-elite-a",
+  "why": "nearly the same words as another faction's \"flexes both huge arms, tail cracking like a whip\""
+ },
+ {
+  "id": "zombies/monk-normal-b",
+  "pose": "cry",
+  "like": "vampires/rogue-boss-b",
+  "why": "nearly the same words as another faction's \"bends over backward, hissing upside down\""
+ },
+ {
+  "id": "southern-isles/thrower-boss-a",
+  "pose": "cry",
+  "like": "constructs/sniper-elite-a",
+  "why": "nearly the same words as another faction's \"hauls in an invisible catch, winch screaming\""
+ },
+ {
+  "id": "dragon-throne/heavyweight-elite-a",
+  "pose": "cry",
+  "like": "slavers/guardian-boss-a",
+  "why": "nearly the same words as another faction's \"points at the ground, commanding everyone to kneel\""
+ },
+ {
+  "id": "inquisitors/heavyweight-normal-b",
+  "pose": "cry",
+  "like": "northern-jarldom/heavyweight-normal-a",
+  "why": "nearly the same words as another faction's \"lifts the Dane axe crosswise overhead, bellowing\""
+ },
+ {
+  "id": "slavers/shooter-elite-a",
+  "pose": "cry",
+  "like": "golems/heavyweight-elite-b",
+  "why": "nearly the same words as another faction's \"draws a green thumb slowly across its throat\""
+ },
+ {
+  "id": "western-kingdom/sniper-elite-a",
+  "pose": "cry",
+  "like": "inquisitors/sniper-normal-b",
+  "why": "nearly the same words as another faction's \"draws a silver bolt slowly across her throat\""
+ },
+ {
+  "id": "inquisitors/sniper-normal-a",
+  "pose": "cry",
+  "like": "soldiers/area-damage-wizard-elite-a",
+  "why": "nearly the same words as another faction's \"blows a deep note on his powder horn\""
+ },
+ {
+  "id": "constructs/paladin-normal-a",
+  "pose": "cry",
+  "like": "dragons/single-target-wizard-normal-a",
+  "why": "nearly the same words as another faction's \"throws a giant dragon shadow with lamp and claws\""
+ },
+ {
+  "id": "tribesmen/shooter-boss-a",
+  "pose": "cry",
+  "like": "dragon-throne/shooter-elite-a",
+  "why": "nearly the same words as another faction's \"screeches like a hawk, arms spread wide\""
+ },
+ {
+  "id": "dragon-throne/support-mage-elite-b",
+  "pose": "cry",
+  "like": "dragon-throne/witch-shaman-elite-b",
+  "why": "nearly the same words as another faction's \"drips hot wax onto her tongue, unflinching\""
+ },
+ {
+  "id": "insects/alchemist-boss-a",
+  "pose": "cry",
+  "like": "greenskins/support-mage-elite-b",
+  "why": "nearly the same words as another faction's \"raises a brimming ladle in a fierce toast\""
+ },
+ {
+  "id": "vampires/monk-normal-b",
+  "pose": "cry",
+  "like": "northern-jarldom/monk-elite-a",
+  "why": "nearly the same words as another faction's \"beckons with frosted toes, leg held out\""
+ },
+ {
+  "id": "wolfkin-tribes/thrower-boss-a",
+  "pose": "cry",
+  "like": "orc-horde/thrower-boss-a",
+  "why": "nearly the same words as another faction's \"crushes a stone to gravel between his palms\""
+ },
+ {
+  "id": "gargoyles/balanced-fighter-normal-b",
+  "pose": "cry",
+  "like": "insects/guardian-normal-b",
+  "why": "nearly the same words as another faction's \"drums the spear shaft against her beetle shield\""
+ },
+ {
+  "id": "mermen/thrower-elite-b",
+  "pose": "cry",
+  "like": "southern-isles/thrower-boss-b",
+  "why": "nearly the same words as another faction's \"clashes two rings together above her like cymbals\""
+ },
+ {
+  "id": "orc-horde/monk-normal-b",
+  "pose": "cry",
+  "like": "bandits/monk-normal-a",
+  "why": "nearly the same words as another faction's \"taps his own chin, offering a free punch\""
+ },
+ {
+  "id": "wolfkin-tribes/monk-boss-a",
+  "pose": "cry",
+  "like": "demons/berserker-boss-a",
+  "why": "nearly the same words as another faction's \"hoists his champion's belt overhead, bellowing\""
+ },
+ {
+  "id": "fae/sniper-elite-b",
+  "pose": "cry",
+  "like": "ghosts/sniper-boss-b",
+  "why": "nearly the same words as another faction's \"raises her bow like a crescent moon, shining\""
+ },
+ {
+  "id": "fae/sniper-elite-a",
+  "pose": "cry",
+  "like": "inquisitors/sniper-normal-b",
+  "why": "nearly the same words as another faction's \"draws a silver bolt slowly across her throat\""
+ },
+ {
+  "id": "fae/balanced-fighter-elite-b",
+  "pose": "cry",
+  "like": "mermen/balanced-fighter-elite-b",
+  "why": "nearly the same words as another faction's \"throws down her teal glove in challenge\""
+ },
+ {
+  "id": "fae/rogue-boss-a",
+  "pose": "cry",
+  "like": "western-kingdom/rogue-boss-b",
+  "why": "nearly the same words as another faction's \"sweeps off her plumed hat in a mocking bow\""
+ },
+ {
+  "id": "skeletons/heavyweight-boss-b",
+  "pose": "blow",
+  "like": "plants/balanced-fighter-boss-a",
+  "why": "nearly the same words as another faction's \"hooks low with his antlers, tosses upward\""
+ },
+ {
+  "id": "dragon-throne/paladin-normal-a",
+  "pose": "blow",
+  "like": "skeletons/guardian-boss-a",
+  "why": "nearly the same words as another faction's \"swings the flanged mace sidelong past his shield\""
+ },
+ {
+  "id": "elven-woods/guardian-boss-a",
+  "pose": "blow",
+  "like": "spirits/balanced-fighter-normal-a",
+  "why": "nearly the same words as another faction's \"hooks the billhook low, reaping at the ankles\""
+ },
+ {
+  "id": "mermen/monk-boss-a",
+  "pose": "blow",
+  "like": "celestials/monk-boss-a",
+  "why": "nearly the same words as another faction's \"heaves an unseen foe over his shoulder\""
+ },
+ {
+  "id": "orc-horde/monk-elite-b",
+  "pose": "blow",
+  "like": "vampires/monk-elite-b",
+  "why": "nearly the same words as another faction's \"drops her raised leg down like an axe\""
+ },
+ {
+  "id": "demons/monk-boss-a",
+  "pose": "blow",
+  "like": "vampires/monk-elite-b",
+  "why": "nearly the same words as another faction's \"drops her raised leg down like an axe\""
+ },
+ {
+  "id": "eastern-empire/guardian-boss-a",
+  "pose": "blow",
+  "like": "soldiers/guardian-boss-a",
+  "why": "nearly the same words as another faction's \"swings the gate shield open like a slamming door\""
+ },
+ {
+  "id": "ghosts/monk-elite-b",
+  "pose": "blow",
+  "like": "celestials/monk-boss-a",
+  "why": "nearly the same words as another faction's \"heaves an unseen foe over his shoulder\""
+ },
+ {
+  "id": "western-kingdom/heavyweight-elite-b",
+  "pose": "blow",
+  "like": "northern-jarldom/heavyweight-normal-b",
+  "why": "nearly the same words as another faction's \"rams the maul head forward like a battering ram\""
+ },
+ {
+  "id": "bandits/berserker-boss-b",
+  "pose": "blow",
+  "like": "ghosts/berserker-elite-b",
+  "why": "nearly the same words as another faction's \"scissors both axes inward from wide open arms\""
+ },
+ {
+  "id": "southern-isles/hexer-normal-a",
+  "pose": "blow",
+  "like": "mermen/witch-shaman-normal-b",
+  "why": "nearly the same words as another faction's \"lashes the knotted cord out like a whip\""
+ },
+ {
+  "id": "insects/shooter-elite-a",
+  "pose": "blow",
+  "like": "bandits/shooter-elite-a",
+  "why": "nearly the same words as another faction's \"whips one hand crossbow across his body, shooting\""
+ },
+ {
+  "id": "celestials/sniper-normal-a",
+  "pose": "blow",
+  "like": "orc-horde/sniper-normal-b",
+  "why": "nearly the same words as another faction's \"looses a heavy arrow skyward in a high arc\""
+ },
+ {
+  "id": "ghosts/guardian-elite-b",
+  "pose": "blow",
+  "like": "gargoyles/guardian-normal-a",
+  "why": "nearly the same words as another faction's \"stabs his short sword low around the shield\""
+ },
+ {
+  "id": "inquisitors/monk-normal-b",
+  "pose": "blow",
+  "like": "greenskins/monk-elite-a",
+  "why": "nearly the same words as another faction's \"drops one calloused heel down like an axe\""
+ },
+ {
+  "id": "constructs/animal-master-normal-b",
+  "pose": "blow",
+  "like": "demons/animal-master-normal-a",
+  "why": "nearly the same words as another faction's \"swings the chained boar round like a wrecking ball\""
+ },
+ {
+  "id": "skeletons/shooter-elite-a",
+  "pose": "blow",
+  "like": "dragon-throne/shooter-elite-b",
+  "why": "nearly the same words as another faction's \"rakes a stream of bolts from side to side\""
+ },
+ {
+  "id": "golems/alchemist-normal-a",
+  "pose": "blow",
+  "like": "dragons/alchemist-elite-b",
+  "why": "nearly the same words as another faction's \"splashes green acid out of an uncapped flask\""
+ },
+ {
+  "id": "dragon-throne/balanced-fighter-normal-a",
+  "pose": "blow",
+  "like": "skeletons/balanced-fighter-boss-a",
+  "why": "nearly the same words as another faction's \"thrusts the great longsword straight through\""
+ },
+ {
+  "id": "eastern-empire/alchemist-elite-a",
+  "pose": "blow",
+  "like": "western-kingdom/alchemist-normal-a",
+  "why": "nearly the same words as another faction's \"splashes acid from an uncorked flask in an arc\""
+ },
+ {
+  "id": "mermen/shooter-boss-a",
+  "pose": "blow",
+  "like": "bandits/shooter-elite-a",
+  "why": "nearly the same words as another faction's \"whips one hand crossbow across his body, shooting\""
+ },
+ {
+  "id": "wolfkin-tribes/monk-normal-b",
+  "pose": "blow",
+  "like": "dragon-throne/monk-normal-b",
+  "why": "nearly the same words as another faction's \"drops a smoking heel straight down like an axe\""
+ },
+ {
+  "id": "northern-jarldom/monk-elite-a",
+  "pose": "blow",
+  "like": "zombies/monk-normal-b",
+  "why": "nearly the same words as another faction's \"drops her hardened heel from high overhead\""
+ },
+ {
+  "id": "inquisitors/balanced-fighter-normal-a",
+  "pose": "blow",
+  "like": "soldiers/balanced-fighter-elite-a",
+  "why": "nearly the same words as another faction's \"drives the longsword's pommel forward like a ram\""
+ },
+ {
+  "id": "orc-horde/shooter-boss-a",
+  "pose": "blow",
+  "like": "dragon-throne/shooter-elite-b",
+  "why": "nearly the same words as another faction's \"rakes a stream of bolts from side to side\""
+ },
+ {
+  "id": "vampires/guardian-normal-a",
+  "pose": "blow",
+  "like": "elven-woods/paladin-normal-a",
+  "why": "nearly the same words as another faction's \"swings the short mace backhanded across his shield\""
+ },
+ {
+  "id": "inquisitors/sniper-elite-a",
+  "pose": "blow",
+  "like": "cultists/sniper-boss-a",
+  "why": "nearly the same words as another faction's \"whips the rifle down from upright, firing\""
+ },
+ {
+  "id": "wolfkin-tribes/balanced-fighter-elite-a",
+  "pose": "blow",
+  "like": "northern-jarldom/guardian-normal-a",
+  "why": "nearly the same words as another faction's \"yanks the bearded axe back like a hook\""
+ },
+ {
+  "id": "western-kingdom/support-mage-normal-b",
+  "pose": "blow",
+  "like": "soldiers/support-mage-normal-a",
+  "why": "nearly the same words as another faction's \"pulls one long glowing stitch shut through the air\""
+ },
+ {
+  "id": "cultists/shooter-elite-b",
+  "pose": "blow",
+  "like": "dragon-throne/shooter-elite-b",
+  "why": "nearly the same words as another faction's \"rakes a stream of bolts from side to side\""
+ },
+ {
+  "id": "devils/sniper-boss-a",
+  "pose": "blow",
+  "like": "bandits/sniper-boss-a",
+  "why": "nearly the same words as another faction's \"snaps the rifle level and fires standing\""
+ },
+ {
+  "id": "celestials/paladin-normal-a",
+  "pose": "blow",
+  "like": "western-kingdom/guardian-boss-a",
+  "why": "nearly the same words as another faction's \"backhands the flanged mace out from behind his shield\""
+ },
+ {
+  "id": "vampires/shooter-boss-a",
+  "pose": "blow",
+  "like": "western-kingdom/shooter-elite-b",
+  "why": "nearly the same words as another faction's \"pumps the crossbow's lever, bolts spitting from her hip\""
+ },
+ {
+  "id": "tribesmen/monk-normal-a",
+  "pose": "blow",
+  "like": "celestials/monk-boss-a",
+  "why": "nearly the same words as another faction's \"heaves an unseen foe over his shoulder\""
+ },
+ {
+  "id": "slimes/guardian-boss-a",
+  "pose": "blow",
+  "like": "beasts/heavyweight-boss-a",
+  "why": "nearly the same words as another faction's \"stamps one massive foreleg down\""
+ },
+ {
+  "id": "vampires/monk-normal-b",
+  "pose": "blow",
+  "like": "dragon-throne/monk-normal-b",
+  "why": "nearly the same words as another faction's \"drops a smoking heel straight down like an axe\""
+ },
+ {
+  "id": "vampires/berserker-boss-a",
+  "pose": "blow",
+  "like": "devils/balanced-fighter-normal-b",
+  "why": "nearly the same words as another faction's \"lashes the short chain out like a whip\""
+ },
+ {
+  "id": "zombies/heavyweight-normal-a",
+  "pose": "blow",
+  "like": "bandits/heavyweight-elite-b",
+  "why": "nearly the same words as another faction's \"brings the chained anvil crashing down from overhead\""
+ },
+ {
+  "id": "ghosts/thrower-elite-b",
+  "pose": "blow",
+  "like": "bandits/thrower-normal-a",
+  "why": "nearly the same words as another faction's \"whips one knife out from under his raised knee\""
+ },
+ {
+  "id": "wolfkin-tribes/shooter-normal-a",
+  "pose": "blow",
+  "like": "celestials/shooter-normal-a",
+  "why": "nearly the same words as another faction's \"snaps a quick arrow back over his shoulder\""
+ },
+ {
+  "id": "dragon-throne/guardian-elite-b",
+  "pose": "blow",
+  "like": "inquisitors/witch-shaman-normal-a",
+  "why": "nearly the same words as another faction's \"swings the branding iron down like a hot hammer\""
+ },
+ {
+  "id": "cultists/support-mage-normal-a",
+  "pose": "blow",
+  "like": "gargoyles/paladin-elite-a",
+  "why": "nearly the same words as another faction's \"spins full circle, warhammer flying at arm's length\""
+ },
+ {
+  "id": "orc-horde/monk-normal-a",
+  "pose": "blow",
+  "like": "soldiers/monk-elite-b",
+  "why": "nearly the same words as another faction's \"hurls an unseen deserter over her hip\""
+ },
+ {
+  "id": "vampires/balanced-fighter-elite-a",
+  "pose": "blow",
+  "like": "ghosts/balanced-fighter-elite-b",
+  "why": "nearly the same words as another faction's \"flicks the rapier up in a rising wrist cut\""
+ },
+ {
+  "id": "slavers/thrower-boss-a",
+  "pose": "blow",
+  "like": "slimes/heavyweight-elite-b",
+  "why": "nearly the same words as another faction's \"hurls the anchor overhead on its chain\""
+ },
+ {
+  "id": "slavers/shooter-boss-a",
+  "pose": "blow",
+  "like": "western-kingdom/shooter-boss-b",
+  "why": "nearly the same words as another faction's \"fires both silver pistols from crossed wrists\""
+ },
+ {
+  "id": "ghosts/witch-shaman-normal-a",
+  "pose": "blow",
+  "like": "vampires/witch-shaman-normal-b",
+  "why": "nearly the same words as another faction's \"wrings the wax doll's body like a rag\""
+ },
+ {
+  "id": "fae/guardian-boss-b",
+  "pose": "blow",
+  "like": "zombies/heavyweight-boss-a",
+  "why": "nearly the same words as another faction's \"swings the church bell low on its rope\""
+ },
+ {
+  "id": "fae/guardian-elite-b",
+  "pose": "blow",
+  "like": "soldiers/paladin-boss-a",
+  "why": "nearly the same words as another faction's \"swings the warhammer sideways, standard streaming behind him\""
+ },
+ {
+  "id": "fae/witch-shaman-boss-a",
+  "pose": "blow",
+  "like": "celestials/single-target-wizard-normal-b",
+  "why": "nearly the same words as another faction's \"blows the candle flame out into a lance\""
+ },
+ {
+  "id": "fae/rogue-boss-b",
+  "pose": "blow",
+  "like": "celestials/rogue-normal-a",
+  "why": "nearly the same words as another faction's \"crosses both daggers in one scissoring slash\""
+ },
+ {
+  "id": "fae/guardian-boss-a",
+  "pose": "blow",
+  "like": "elven-woods/guardian-boss-b",
+  "why": "nearly the same words as another faction's \"backhands the flanged mace across, level with her shoulder\""
+ },
+ {
+  "id": "demons/shooter-boss-a",
+  "pose": "defeated",
+  "like": "orc-horde/support-mage-normal-b",
+  "why": "nearly the same words as another faction's \"sits slumped, the empty kettle over her head\""
+ },
+ {
+  "id": "plants/guardian-boss-b",
+  "pose": "defeated",
+  "like": "dragon-throne/guardian-normal-b",
+  "why": "nearly the same words as another faction's \"lies on her back, round shield covering her\""
+ },
+ {
+  "id": "demons/monk-elite-a",
+  "pose": "defeated",
+  "like": "bandits/heavyweight-normal-a",
+  "why": "nearly the same words as another faction's \"slumped on his knees, forehead against the sledgehammer head\""
+ },
+ {
+  "id": "greenskins/thrower-normal-a",
+  "pose": "defeated",
+  "like": "mermen/heavyweight-normal-b",
+  "why": "nearly the same words as another faction's \"slumped against her upright anchor, arms slack\""
+ },
+ {
+  "id": "greenskins/animal-master-elite-b",
+  "pose": "defeated",
+  "like": "cultists/animal-master-boss-b",
+  "why": "nearly the same words as another faction's \"lies draped face down over the crocodile's still back\""
+ },
+ {
+  "id": "southern-isles/sniper-normal-a",
+  "pose": "defeated",
+  "like": "spirits/area-damage-wizard-normal-b",
+  "why": "nearly the same words as another faction's \"flat on its back, straw hat covering its face\""
+ },
+ {
+  "id": "western-kingdom/animal-master-elite-b",
+  "pose": "defeated",
+  "like": "plants/animal-master-normal-a",
+  "why": "nearly the same words as another faction's \"sprawled face down, his boar nosing his shoulder\""
+ },
+ {
+  "id": "northern-jarldom/frontline-mage-elite-b",
+  "pose": "defeated",
+  "like": "soldiers/frontline-mage-elite-b",
+  "why": "nearly the same words as another faction's \"lies on her back, silk settling over her\""
+ },
+ {
+  "id": "western-kingdom/sniper-normal-a",
+  "pose": "defeated",
+  "like": "greenskins/shooter-normal-b",
+  "why": "nearly the same words as another faction's \"lies on her side, spilled white-fletched arrows around\""
+ },
+ {
+  "id": "celestials/monk-elite-a",
+  "pose": "defeated",
+  "like": "western-kingdom/animal-master-normal-b",
+  "why": "nearly the same words as another faction's \"lies on her side, lynxes curled against her\""
+ },
+ {
+  "id": "bandits/hexer-elite-b",
+  "pose": "defeated",
+  "like": "vampires/hexer-elite-b",
+  "why": "nearly the same words as another faction's \"face down, reaching for her shattered mirror\""
+ },
+ {
+  "id": "eastern-empire/monk-boss-a",
+  "pose": "defeated",
+  "like": "ghosts/single-target-wizard-elite-b",
+  "why": "nearly the same words as another faction's \"lies on her side, harp as her pillow\""
+ },
+ {
+  "id": "slavers/sniper-boss-a",
+  "pose": "defeated",
+  "like": "catfolk-bazaar/sniper-normal-a",
+  "why": "nearly the same words as another faction's \"lies curled round his musket like a sleeping cat\""
+ },
+ {
+  "id": "slavers/thrower-boss-a",
+  "pose": "defeated",
+  "like": "orc-horde/hexer-normal-a",
+  "why": "nearly the same words as another faction's \"lies face down under his heaped, lightless chains\""
+ },
+ {
+  "id": "tribesmen/balanced-fighter-elite-b",
+  "pose": "defeated",
+  "like": "northern-jarldom/guardian-boss-a",
+  "why": "nearly the same words as another faction's \"lies on his gilded shield like a bier\""
+ },
+ {
+  "id": "orc-horde/thrower-elite-b",
+  "pose": "defeated",
+  "like": "celestials/thrower-normal-a",
+  "why": "nearly the same words as another faction's \"face down, javelins fanned from his back quiver\""
+ },
+ {
+  "id": "fae/berserker-boss-a",
+  "pose": "defeated",
+  "like": "inquisitors/berserker-elite-a",
+  "why": "nearly the same words as another faction's \"lies heaped under his own tangled chains\""
+ },
+ {
+  "id": "fae/guardian-normal-b",
+  "pose": "defeated",
+  "like": "northern-jarldom/thrower-normal-a",
+  "why": "nearly the same words as another faction's \"lies curled inside his upturned round shield\""
+ },
+ {
+  "id": "fae/witch-shaman-normal-b",
+  "pose": "defeated",
+  "like": "cultists/hexer-normal-a",
+  "why": "nearly the same words as another faction's \"lies limp among trampled dolls and bent pins\""
+ },
+ {
+  "id": "fae/balanced-fighter-normal-a",
+  "pose": "idle",
+  "like": "slavers/balanced-fighter-boss-b",
+  "why": "too like another faction's \"appraises the squad along her sabre's edge\": sights along the sword's edge"
+ },
+ {
+  "id": "fae/berserker-elite-b",
+  "pose": "idle",
+  "like": "vampires/berserker-boss-b",
+  "why": "too like another faction's \"runs a thumb along the axe's edge\": tests blade edge with thumb"
+ },
+ {
+  "id": "fae/berserker-elite-b",
+  "pose": "idle",
+  "like": "tribesmen/balanced-fighter-boss-b",
+  "why": "too like another faction's \"tests the hatchet's edge with her thumb, smirking\": tests blade edge with thumb"
+ },
+ {
+  "id": "fae/balanced-fighter-boss-a",
+  "pose": "idle",
+  "like": "skeletons/heavyweight-elite-a",
+  "why": "too like another faction's \"waits with gloved hands folded on the axe's poll\": both hands resting on grounded axe"
+ },
+ {
+  "id": "fae/guardian-elite-a",
+  "pose": "idle",
+  "like": "orc-horde/heavyweight-boss-b",
+  "why": "too like another faction's \"twirls the brass keys, cage at her heel\": twirls a bunch of keys"
+ },
+ {
+  "id": "fae/rogue-elite-b",
+  "pose": "hurt",
+  "like": "southern-isles/berserker-elite-a",
+  "why": "too like another faction's \"tooth necklace snaps, white teeth spraying\": tooth necklace breaks, teeth spilling"
+ },
+ {
+  "id": "fae/balanced-fighter-elite-b",
+  "pose": "hurt",
+  "like": "southern-isles/rogue-elite-a",
+  "why": "too like another faction's \"looks down, astonished, at his slashed silk shirt\": stares in shock at own slashed clothing"
+ },
+ {
+  "id": "fae/balanced-fighter-elite-a",
+  "pose": "hurt",
+  "like": "gargoyles/balanced-fighter-normal-b",
+  "why": "too like another faction's \"ducks as her crested helm splits\": ducks as the helmet splits"
+ },
+ {
+  "id": "fae/balanced-fighter-boss-a",
+  "pose": "debuffed",
+  "like": "constructs/heavyweight-boss-b",
+  "why": "too like another faction's \"strains at a greatsword he cannot lift\": Both heave at a weapon they cannot lift"
+ },
+ {
+  "id": "fae/balanced-fighter-elite-b",
+  "pose": "debuffed",
+  "like": "dragon-throne/balanced-fighter-elite-a",
+  "why": "too like another faction's \"holds his wavering sabre steady with both hands\": Both steady a wavering blade with both hands"
+ },
+ {
+  "id": "fae/balanced-fighter-boss-b",
+  "pose": "debuffed",
+  "like": "tribesmen/heavyweight-boss-b",
+  "why": "too like another faction's \"huddles shivering inside her mammoth mantle\": Both huddle shivering inside a fur mantle"
+ },
+ {
+  "id": "fae/berserker-boss-b",
+  "pose": "debuffed",
+  "like": "vampires/berserker-boss-b",
+  "why": "too like another faction's \"shivers, hugging the axe haft\": Both shiver while hugging their weapon shaft"
+ },
+ {
+  "id": "fae/rogue-boss-a",
+  "pose": "debuffed",
+  "like": "skeletons/balanced-fighter-elite-a",
+  "why": "too like another faction's \"leans on its bending rapier like a cane\": Both lean on a bending rapier"
+ },
+ {
+  "id": "fae/guardian-elite-a",
+  "pose": "cry",
+  "like": "zombies/guardian-elite-a",
+  "why": "too like another faction's \"shakes his great ring of cemetery keys\": both shake a big ring of keys"
+ },
+ {
+  "id": "fae/berserker-normal-b",
+  "pose": "cry",
+  "like": "northern-jarldom/berserker-elite-a",
+  "why": "too like another faction's \"pours mead over his own head, roaring\": both pour drink over own head, howling"
+ },
+ {
+  "id": "fae/guardian-boss-b",
+  "pose": "cry",
+  "like": "zombies/heavyweight-boss-a",
+  "why": "too like another faction's \"hoists the cracked bell overhead, tolling it\": both toll a big bell overhead"
+ },
+ {
+  "id": "fae/rogue-boss-b",
+  "pose": "cry",
+  "like": "zombies/rogue-boss-a",
+  "why": "too like another faction's \"holds up a flayed face before his own\": both hold another face before their own"
+ },
+ {
+  "id": "fae/balanced-fighter-elite-a",
+  "pose": "cry",
+  "like": "dragons/guardian-elite-a",
+  "why": "too like another faction's \"bellows into the hollow shell like a horn\": both bellow through a hollow shell"
+ },
+ {
+  "id": "fae/guardian-normal-a",
+  "pose": "cry",
+  "like": "ghosts/guardian-elite-b",
+  "why": "too like another faction's \"beats her sword along the ring of shields\": both beat sword against shield"
+ },
+ {
+  "id": "fae/berserker-normal-a",
+  "pose": "cry",
+  "like": "ghosts/balanced-fighter-normal-a",
+  "why": "too like another faction's \"raises his kettle hat high on the swordpoint\": both wave own hat on weapon's end"
+ },
+ {
+  "id": "fae/guardian-elite-b",
+  "pose": "cry",
+  "like": "celestials/guardian-elite-a",
+  "why": "too like another faction's \"clashes her plated wings together like cymbals\": both clang metal wings together"
+ },
+ {
+  "id": "fae/rogue-normal-b",
+  "pose": "blow",
+  "like": "devils/rogue-boss-a",
+  "why": "too like another faction's \"snaps the giant golden shears shut\": both snap giant shears shut"
+ },
+ {
+  "id": "fae/guardian-normal-a",
+  "pose": "blow",
+  "like": "inquisitors/guardian-normal-a",
+  "why": "too like another faction's \"shoves the tower shield forward like a slamming door\": same tall shield rammed forward"
+ },
+ {
+  "id": "fae/balanced-fighter-elite-b",
+  "pose": "blow",
+  "like": "mermen/balanced-fighter-elite-b",
+  "why": "too like another faction's \"slashes the rapier backhanded across a cheek\": both slash a rapier across the cheek"
+ },
+ {
+  "id": "fae/balanced-fighter-elite-b",
+  "pose": "blow",
+  "like": "soldiers/rogue-boss-b",
+  "why": "too like another faction's \"whips her rapier's edge across at throat height\": same rapier whipped across at head height"
+ },
+ {
+  "id": "fae/balanced-fighter-boss-b",
+  "pose": "blow",
+  "like": "zombies/balanced-fighter-boss-a",
+  "why": "too like another faction's \"cleaves the rusted halberd down from his shoulder\": both chop a halberd down from above"
+ },
+ {
+  "id": "fae/guardian-normal-a",
+  "pose": "defeated",
+  "like": "vampires/guardian-normal-a",
+  "why": "too like another faction's \"sits against his upright shield like a dozing doorman\": sits slumped back against standing shield"
+ },
+ {
+  "id": "fae/balanced-fighter-normal-b",
+  "pose": "defeated",
+  "like": "western-kingdom/guardian-normal-b",
+  "why": "too like another faction's \"sits slumped against nothing, shield across her lap\": sits slumped, shield in lap"
+ },
+ {
+  "id": "fae/balanced-fighter-normal-b",
+  "pose": "defeated",
+  "like": "southern-isles/guardian-normal-a",
+  "why": "too like another faction's \"sits slumped, gilded shield overturned in his lap\": sits slumped, shield overturned in lap"
+ },
+ {
+  "id": "fae/guardian-elite-b",
+  "pose": "defeated",
+  "like": "celestials/guardian-elite-a",
+  "why": "too like another faction's \"curled up inside her closed, dented wings\": folded up under own dented metal wings"
+ },
+ {
+  "id": "fae/balanced-fighter-normal-a",
+  "pose": "defeated",
+  "like": "slavers/balanced-fighter-boss-a",
+  "why": "too like another faction's \"kneels against his planted sword, gilded chains pooled\": kneels slumped against own planted sword"
+ },
+ {
+  "id": "fae/rogue-boss-a",
+  "pose": "defeated",
+  "like": "western-kingdom/rogue-boss-b",
+  "why": "too like another faction's \"reclines fallen, plumed hat over her face\": lies with own plumed hat covering them"
+ },
+ {
+  "id": "fae/balanced-fighter-elite-b",
+  "pose": "defeated",
+  "like": "dragon-throne/heavyweight-elite-a",
+  "why": "too like another faction's \"lies beneath his crimson half-cape, sword laid alongside\": lies shrouded beneath own crimson half-cape"
+ },
+ {
+  "id": "fae/sniper-elite-b",
+  "pose": "idle",
+  "like": "demons/sniper-boss-b",
+  "why": "too like another faction's \"plucks her flaming bowstring like a harp\": plucks the bowstring like a harp"
+ },
+ {
+  "id": "fae/sniper-normal-a",
+  "pose": "idle",
+  "like": "bandits/sniper-boss-a",
+  "why": "too like another faction's \"rams a ball down the long rifle barrel\": rams a load down a long gun"
+ },
+ {
+  "id": "fae/sniper-normal-a",
+  "pose": "idle",
+  "like": "wolfkin-tribes/shooter-elite-b",
+  "why": "too like another faction's \"rams a ball down a brass pistol's barrel\": rams a load down a gun barrel"
+ },
+ {
+  "id": "fae/alchemist-boss-b",
+  "pose": "idle",
+  "like": "inquisitors/alchemist-boss-b",
+  "why": "too like another faction's \"swirls the decanter, savouring the venom's scent\": swirls poison like wine, savouring its scent"
+ },
+ {
+  "id": "fae/shooter-normal-b",
+  "pose": "idle",
+  "like": "mermen/shooter-normal-a",
+  "why": "too like another faction's \"hovers on fluttering wing fins, arrow half drawn\": hovers on fluttering wings, arrow ready"
+ },
+ {
+  "id": "fae/thrower-normal-a",
+  "pose": "hurt",
+  "like": "cultists/thrower-normal-a",
+  "why": "too like another faction's \"doubles up, apron splitting, stones pouring out\": Same fold over belly, stones tumbling out"
+ },
+ {
+  "id": "fae/shooter-normal-b",
+  "pose": "hurt",
+  "like": "eastern-empire/shooter-normal-b",
+  "why": "too like another faction's \"tumbles head over heels, quiver emptying in the air\": Same airborne tumble, arrows spilling from quiver"
+ },
+ {
+  "id": "fae/sniper-boss-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "too like another faction's: Keeper: tumbles off unseen seat, tailcoat ripping"
+ },
+ {
+  "id": "fae/sniper-boss-b",
+  "pose": "hurt",
+  "like": "celestials/shooter-elite-a",
+  "why": "too like another faction's \"tips backwards off her airy seat, silk ripping\": Same fall off an invisible seat"
+ },
+ {
+  "id": "fae/thrower-normal-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "too like another faction's: Keeper: fumbles wobbling stack of plates"
+ },
+ {
+  "id": "fae/thrower-normal-b",
+  "pose": "hurt",
+  "like": "gargoyles/thrower-normal-b",
+  "why": "too like another faction's \"juggles its toppling slates, yelping\": Same fumbling of a toppling flat stack"
+ },
+ {
+  "id": "fae/shooter-boss-a",
+  "pose": "debuffed",
+  "like": "golems/sniper-elite-a",
+  "why": "too like another faction's \"strains at the bowstring, clay arms stretching thin\": both tug a bowstring they cannot draw"
+ },
+ {
+  "id": "fae/sniper-normal-a",
+  "pose": "debuffed",
+  "like": "catfolk-bazaar/sniper-boss-a",
+  "why": "too like another faction's \"rubs his one good eye, bow arm sagging\": both rub bleary eyes, weapon slipping"
+ },
+ {
+  "id": "fae/sniper-normal-b",
+  "pose": "debuffed",
+  "like": "southern-isles/sniper-normal-b",
+  "why": "too like another faction's \"sags under the crossbow slung across her back\": both sag under crossbow across the back"
+ },
+ {
+  "id": "fae/alchemist-elite-a",
+  "pose": "debuffed",
+  "like": "dragons/alchemist-elite-a",
+  "why": "too like another faction's \"stares cross-eyed at a fuse that fizzled out\": both stare at a fizzled bomb"
+ },
+ {
+  "id": "fae/thrower-normal-a",
+  "pose": "cry",
+  "like": "constructs/thrower-normal-a",
+  "why": "too like another faction's \"claps two sandstone blocks together, dust billowing\": cracks two cobblestones together"
+ },
+ {
+  "id": "fae/sniper-boss-b",
+  "pose": "cry",
+  "like": "southern-isles/sniper-boss-a",
+  "why": "too like another faction's \"lifts his eyepatch, golden light glaring out\": lifts eyepatch, light blazing out"
+ },
+ {
+  "id": "fae/sniper-boss-b",
+  "pose": "cry",
+  "like": "slavers/sniper-boss-b",
+  "why": "too like another faction's \"lifts her eyepatch, howling at the marked prey\": lifts her eyepatch at the prey"
+ },
+ {
+  "id": "fae/sniper-boss-b",
+  "pose": "cry",
+  "like": "northern-jarldom/sniper-boss-a",
+  "why": "too like another faction's \"lifts his eyepatch, baring the scarred socket\": lifts eyepatch to bare the eye"
+ },
+ {
+  "id": "fae/alchemist-elite-b",
+  "pose": "cry",
+  "like": "demons/alchemist-normal-a",
+  "why": "too like another faction's \"gulps burning brew, belching a green fireball\": drinks burning brew, breathes out flame"
+ },
+ {
+  "id": "fae/shooter-elite-b",
+  "pose": "cry",
+  "like": "orc-horde/shooter-normal-b",
+  "why": "too like another faction's \"clacks both empty crossbows like castanets\": clashes two crossbows together"
+ },
+ {
+  "id": "fae/alchemist-boss-b",
+  "pose": "cry",
+  "like": "bandits/alchemist-boss-a",
+  "why": "too like another faction's \"raises a toast to the squad's last supper\": raises a toast to your doom"
+ },
+ {
+  "id": "fae/sniper-normal-b",
+  "pose": "blow",
+  "like": "slavers/sniper-normal-b",
+  "why": "too like another faction's \"fires the heavy crossbow, recoil snapping her chains taut\": crossbow bolt fired, recoil kicks shooter back"
+ },
+ {
+  "id": "fae/thrower-normal-a",
+  "pose": "blow",
+  "like": "bandits/thrower-normal-b",
+  "why": "too like another faction's \"hurls a jagged stone overarm with full weight\": jagged stone hurled overarm"
+ },
+ {
+  "id": "fae/thrower-elite-a",
+  "pose": "blow",
+  "like": "insects/thrower-boss-a",
+  "why": "too like another faction's \"heaves a river boulder over its head\": boulder heaved from over the head"
+ },
+ {
+  "id": "fae/alchemist-boss-a",
+  "pose": "blow",
+  "like": "slavers/alchemist-boss-b",
+  "why": "too like another faction's \"slings boiling acid from the ladle in an arc\": scalding liquid slung from a ladle"
+ },
+ {
+  "id": "fae/alchemist-boss-a",
+  "pose": "blow",
+  "like": "zombies/alchemist-normal-b",
+  "why": "too like another faction's \"flings a ladleful of scalding brew\": scalding liquid flung from a ladle"
+ },
+ {
+  "id": "fae/alchemist-boss-a",
+  "pose": "blow",
+  "like": "slimes/alchemist-elite-b",
+  "why": "too like another faction's \"flings a ladleful of fizzing rose acid\": caustic liquid flung from a ladle"
+ },
+ {
+  "id": "fae/alchemist-boss-a",
+  "pose": "blow",
+  "like": "vampires/alchemist-normal-b",
+  "why": "too like another faction's \"flicks scalding lye off the long ladle\": scalding liquid flicked off long ladle"
+ },
+ {
+  "id": "fae/alchemist-boss-a",
+  "pose": "blow",
+  "like": "western-kingdom/alchemist-boss-a",
+  "why": "too like another faction's \"flings molten gold in a wide ladle sweep\": scalding liquid flung in a ladle sweep"
+ },
+ {
+  "id": "fae/thrower-normal-b",
+  "pose": "blow",
+  "like": "demons/thrower-elite-b",
+  "why": "too like another faction's \"slings a red-hot plate like a discus\": plate thrown like a discus"
+ },
+ {
+  "id": "fae/thrower-boss-b",
+  "pose": "blow",
+  "like": "gargoyles/thrower-elite-a",
+  "why": "too like another faction's \"sweeps her arm wide, sending a sickle spinning\": spinning sickle slung sideways"
+ },
+ {
+  "id": "fae/thrower-boss-b",
+  "pose": "blow",
+  "like": "elven-woods/thrower-normal-a",
+  "why": "too like another faction's \"whips a crescent blade out sidearm, spinning\": spinning crescent blade slung sideways"
+ },
+ {
+  "id": "fae/shooter-normal-b",
+  "pose": "blow",
+  "like": "northern-jarldom/shooter-normal-a",
+  "why": "too like another faction's \"snap-shoots the short bow while sliding sideways\": quick arrow loosed while moving sideways"
+ },
+ {
+  "id": "fae/thrower-elite-a",
+  "pose": "defeated",
+  "like": "mermen/thrower-normal-a",
+  "why": "too like another faction's \"lies netted like his own catch, javelins strewn\": lies tangled in own net"
+ },
+ {
+  "id": "fae/sniper-elite-a",
+  "pose": "defeated",
+  "like": "ghosts/shooter-elite-a",
+  "why": "too like another faction's \"sits dead at his post, crossbow in lap\": sits dead, crossbow in lap"
+ },
+ {
+  "id": "fae/thrower-normal-a",
+  "pose": "defeated",
+  "like": "dragons/thrower-boss-a",
+  "why": "too like another faction's \"buried under its boulders, one long foreclaw showing\": buried under own spilled stones"
+ },
+ {
+  "id": "fae/alchemist-elite-a",
+  "pose": "defeated",
+  "like": "catfolk-bazaar/alchemist-boss-b",
+  "why": "too like another faction's \"lies singed among burnt-out rocket sticks\": lies singed among spent rockets"
+ },
+ {
+  "id": "fae/hexer-normal-a",
+  "pose": "idle",
+  "like": "slimes/hexer-normal-b",
+  "why": "too like another faction's \"plays cat's cradle with glowing syrup strings\": both play cat's cradle with glowing string"
+ },
+ {
+  "id": "fae/area-damage-wizard-normal-b",
+  "pose": "idle",
+  "like": "ensorcelled-thralls/hexer-normal-b",
+  "why": "too like another faction's \"twirls the parasol slowly on her shoulder\": both twirl a parasol on the shoulder"
+ },
+ {
+  "id": "fae/frontline-mage-boss-a",
+  "pose": "idle",
+  "like": "elven-woods/frontline-mage-boss-a",
+  "why": "too like another faction's \"rests the moonlight blade along her shoulder\": both rest a moonlit sword on the shoulders"
+ },
+ {
+  "id": "fae/hexer-elite-b",
+  "pose": "idle",
+  "like": "vampires/hexer-elite-a",
+  "why": "too like another faction's \"tunes his violin, ear against the strings\": both tune a stringed instrument, ear against it"
+ },
+ {
+  "id": "fae/area-damage-wizard-normal-b",
+  "pose": "hurt",
+  "like": "ensorcelled-thralls/hexer-normal-b",
+  "why": "too like another faction's \"parasol flips inside out, bodice ribbon tearing\": parasol blown inside out"
+ },
+ {
+  "id": "fae/hexer-elite-b",
+  "pose": "hurt",
+  "like": "devils/frontline-mage-boss-a",
+  "why": "too like another faction's \"rope belt breaks, old fare coins raining down\": old coins shower from the waist"
+ },
+ {
+  "id": "fae/summoner-boss-a",
+  "pose": "hurt",
+  "like": "northern-jarldom/area-damage-wizard-boss-b",
+  "why": "too like another faction's \"arches away, an antler snapping off her crown\": leans back, antler breaking off"
+ },
+ {
+  "id": "fae/summoner-elite-b",
+  "pose": "debuffed",
+  "like": "southern-isles/summoner-normal-b",
+  "why": "too like another faction's \"shakes the dry jug for one drop\": both tip a jug for last drops"
+ },
+ {
+  "id": "fae/frontline-mage-normal-b",
+  "pose": "debuffed",
+  "like": "inquisitors/frontline-mage-normal-b",
+  "why": "too like another faction's \"stares at an empty hilt, blade shrunk to a spark\": both stare at a blade shrunk to nothing"
+ },
+ {
+  "id": "fae/hexer-normal-a",
+  "pose": "debuffed",
+  "like": "southern-isles/hexer-normal-a",
+  "why": "too like another faction's \"hobbles, ankles bound in his own cord\": both hobble with legs caught in own cord"
+ },
+ {
+  "id": "fae/area-damage-wizard-normal-b",
+  "pose": "debuffed",
+  "like": "ensorcelled-thralls/hexer-normal-b",
+  "why": "too like another faction's \"droops under her half-closed, sagging parasol\": both droop beneath a sagging parasol"
+ },
+ {
+  "id": "fae/hexer-elite-a",
+  "pose": "cry",
+  "like": "dragon-throne/hexer-normal-a",
+  "why": "too like another faction's \"unrolls an endless contract toward the squad\": both unroll a long contract at the squad"
+ },
+ {
+  "id": "fae/frontline-mage-normal-b",
+  "pose": "cry",
+  "like": "mermen/frontline-mage-normal-a",
+  "why": "too like another faction's \"punches his coral hilt skyward, blade spouting tall\": both send a water blade spouting high overhead"
+ },
+ {
+  "id": "fae/frontline-mage-boss-b",
+  "pose": "cry",
+  "like": "southern-isles/frontline-mage-normal-b",
+  "why": "too like another faction's \"holds her cutlass aloft like a lightning rod\": both raise a sword to draw down lightning"
+ },
+ {
+  "id": "fae/summoner-normal-b",
+  "pose": "cry",
+  "like": "ghosts/summoner-boss-b",
+  "why": "too like another faction's \"claps her gloved hands, commanding the next waltz\": both clap to start a ghostly waltz"
+ },
+ {
+  "id": "fae/summoner-boss-a",
+  "pose": "blow",
+  "like": "tribesmen/summoner-boss-a",
+  "why": "too like another faction's \"blows the great horn, the ghost mammoth charging past\": great horn blown, ghostly beast charges out"
+ },
+ {
+  "id": "fae/summoner-elite-b",
+  "pose": "blow",
+  "like": "western-kingdom/summoner-elite-b",
+  "why": "too like another faction's \"swings the ewer forward, a water stallion surging out\": poured jug's liquid becomes a leaping beast"
+ },
+ {
+  "id": "fae/frontline-mage-elite-a",
+  "pose": "blow",
+  "like": "inquisitors/frontline-mage-boss-b",
+  "why": "too like another faction's \"scissors both sabres shut, fire crossing light\": two blazing blades scissor together"
+ },
+ {
+  "id": "fae/frontline-mage-normal-b",
+  "pose": "blow",
+  "like": "mermen/frontline-mage-normal-a",
+  "why": "too like another faction's \"slashes the rushing water blade across his body\": rushing water sword slashed across"
+ },
+ {
+  "id": "fae/frontline-mage-normal-a",
+  "pose": "blow",
+  "like": "bandits/frontline-mage-boss-a",
+  "why": "too like another faction's \"heaves the dragged sword up in burning arc\": burning sword heaved up from below"
+ },
+ {
+  "id": "fae/hexer-elite-b",
+  "pose": "defeated",
+  "like": "ghosts/hexer-normal-a",
+  "why": "too like another faction's \"lies curled around his stringless, broken lute\": Curled around own instrument with broken strings"
+ },
+ {
+  "id": "fae/hexer-elite-a",
+  "pose": "defeated",
+  "like": "zombies/hexer-normal-a",
+  "why": "too like another faction's \"lies under his unrolled parchment, ink pooling\": Lies under own parchment while ink pools"
+ },
+ {
+  "id": "fae/frontline-mage-normal-b",
+  "pose": "defeated",
+  "like": "western-kingdom/frontline-mage-normal-a",
+  "why": "too like another faction's \"lies beside an empty hilt and a silver puddle\": Lies by empty hilt and a puddle"
+ },
+ {
+  "id": "fae/monk-elite-a",
+  "pose": "idle",
+  "like": "celestials/monk-boss-b",
+  "why": "too like another faction's \"balances on one wingtip, legs folded in air\": one-handed balance with legs folded"
+ },
+ {
+  "id": "fae/monk-normal-b",
+  "pose": "idle",
+  "like": "ensorcelled-thralls/monk-normal-a",
+  "why": "too like another faction's \"snores behind his fists, shadowboxing in dreams\": shadowboxing on the spot"
+ },
+ {
+  "id": "fae/monk-boss-a",
+  "pose": "idle",
+  "like": "constructs/monk-boss-a",
+  "why": "too like another faction's \"chalks his huge bronze hands with furnace ash\": chalks huge hands"
+ },
+ {
+  "id": "fae/animal-master-elite-a",
+  "pose": "idle",
+  "like": "eldritch/animal-master-normal-a",
+  "why": "too like another faction's \"scratches the slug's yellow frill with a hook\": scratches pet with a crook"
+ },
+ {
+  "id": "fae/animal-master-boss-b",
+  "pose": "idle",
+  "like": "devils/animal-master-boss-b",
+  "why": "too like another faction's \"combs the nightmare's burning mane with gloved fingers\": combs beast's mane with fingers"
+ },
+ {
+  "id": "fae/monk-normal-a",
+  "pose": "idle",
+  "like": "soldiers/monk-elite-a",
+  "why": "too like another faction's \"tightens a fist wrap, tail tip flicking\": tightens a hand wrap"
+ },
+ {
+  "id": "fae/monk-normal-a",
+  "pose": "idle",
+  "like": "golems/monk-normal-b",
+  "why": "too like another faction's \"tightens a fist knot, head cocked, listening\": tightens the binding on a fist"
+ },
+ {
+  "id": "fae/witch-shaman-elite-a",
+  "pose": "idle",
+  "like": "beasts/witch-shaman-elite-b",
+  "why": "too like another faction's \"squats, ticking the burning rattle beside its ear\": squats ticking a rattle by ear"
+ },
+ {
+  "id": "fae/support-mage-normal-b",
+  "pose": "idle",
+  "like": "golems/support-mage-boss-a",
+  "why": "too like another faction's \"threads its giant needle, squinting at the eye\": threads a needle, squinting"
+ },
+ {
+  "id": "fae/witch-shaman-normal-b",
+  "pose": "idle",
+  "like": "golems/witch-shaman-normal-b",
+  "why": "too like another faction's \"plucks a fresh pin from its own shoulder\": plucks a pin from own body"
+ },
+ {
+  "id": "fae/witch-shaman-elite-b",
+  "pose": "idle",
+  "like": "vampires/witch-shaman-boss-b",
+  "why": "too like another faction's \"tastes the simmering blood from her bone ladle\": tastes brew from a ladle"
+ },
+ {
+  "id": "fae/monk-normal-a",
+  "pose": "hurt",
+  "like": "spirits/monk-elite-a",
+  "why": "too like another faction's \"folds over his belt, straw rope bursting apart\": Both fold at the belly, rope belt snapping"
+ },
+ {
+  "id": "fae/monk-boss-a",
+  "pose": "hurt",
+  "like": "southern-isles/monk-boss-b",
+  "why": "too like another faction's \"champion's belt dents, her heels ploughing backward\": Both dig heels in, champion's belt damaged"
+ },
+ {
+  "id": "fae/monk-elite-a",
+  "pose": "hurt",
+  "like": "gargoyles/monk-normal-b",
+  "why": "too like another faction's \"loses its handstand, crashing onto its chin\": Also falls out of a handstand"
+ },
+ {
+  "id": "fae/support-mage-boss-a",
+  "pose": "hurt",
+  "like": "elven-woods/support-mage-boss-b",
+  "why": "too like another faction's \"shields the ewer as his water shell bursts\": Both shield their ewer from the blow"
+ },
+ {
+  "id": "fae/monk-boss-a",
+  "pose": "debuffed",
+  "like": "soldiers/monk-elite-a",
+  "why": "too like another faction's \"clings to his own knees, ears flattened, wheezing\": both brace bent over, hands on knees"
+ },
+ {
+  "id": "fae/support-mage-normal-a",
+  "pose": "debuffed",
+  "like": "elven-woods/support-mage-normal-b",
+  "why": "too like another faction's \"blows himself breathless, the pipes only dribbling\": both blow a pipe that only drips"
+ },
+ {
+  "id": "fae/witch-shaman-normal-b",
+  "pose": "cry",
+  "like": "golems/witch-shaman-normal-b",
+  "why": "too like another faction's \"shakes the pin-riddled poppet by its neck\": shakes a doll by its neck"
+ },
+ {
+  "id": "fae/monk-normal-a",
+  "pose": "cry",
+  "like": "golems/monk-normal-a",
+  "why": "too like another faction's \"slaps its round belly, ripples spreading through clay\": slaps its round belly"
+ },
+ {
+  "id": "fae/monk-boss-a",
+  "pose": "cry",
+  "like": "eastern-empire/monk-boss-b",
+  "why": "too like another faction's \"lifts her gold champion's belt overhead, shouting challenge\": hoists gold belt overhead, shouting"
+ },
+ {
+  "id": "fae/animal-master-boss-a",
+  "pose": "cry",
+  "like": "western-kingdom/animal-master-normal-a",
+  "why": "too like another faction's \"whirls a feathered lure, the gyrfalcon screaming\": whirls a lure, bird of prey screaming"
+ },
+ {
+  "id": "fae/monk-elite-b",
+  "pose": "cry",
+  "like": "southern-isles/monk-elite-a",
+  "why": "too like another faction's \"taunts upside down, clapping his bare soles together\": upside down, clapping feet together"
+ },
+ {
+  "id": "fae/monk-normal-a",
+  "pose": "blow",
+  "like": "bandits/monk-normal-a",
+  "why": "too like another faction's \"rips an uppercut from the knees to the sky\": same fist driven up from knees"
+ },
+ {
+  "id": "fae/monk-elite-a",
+  "pose": "blow",
+  "like": "southern-isles/monk-elite-b",
+  "why": "too like another faction's \"pushes one open palm through, seawater surging\": same single open palm push forward"
+ },
+ {
+  "id": "fae/monk-elite-b",
+  "pose": "blow",
+  "like": "tribesmen/monk-normal-b",
+  "why": "too like another faction's \"wheels on her hands, heels scything round\": same spinning kick from a handstand"
+ },
+ {
+  "id": "fae/monk-boss-b",
+  "pose": "blow",
+  "like": "celestials/monk-normal-b",
+  "why": "too like another faction's \"slaps a glowing palm round in a wide arc\": same glowing open hand swept across"
+ },
+ {
+  "id": "fae/witch-shaman-normal-b",
+  "pose": "blow",
+  "like": "greenskins/witch-shaman-elite-a",
+  "why": "too like another faction's \"jabs the smouldering taper through a straw doll\": same burning point stabbed into a doll"
+ },
+ {
+  "id": "fae/witch-shaman-elite-a",
+  "pose": "blow",
+  "like": "eldritch/witch-shaman-normal-b",
+  "why": "too like another faction's \"whips the rattle down, black brine surging\": same rattle whipped down, stuff pouring out"
+ },
+ {
+  "id": "fae/witch-shaman-elite-a",
+  "pose": "blow",
+  "like": "mermen/witch-shaman-normal-a",
+  "why": "too like another faction's \"shakes the rattle forward, spraying red mist\": same shaken rattle spilling coloured mist"
+ },
+ {
+  "id": "fae/support-mage-boss-a",
+  "pose": "blow",
+  "like": "vampires/support-mage-normal-b",
+  "why": "too like another faction's \"swings the ewer round, blood ribboning out\": same ewer swung round, liquid arcing out"
+ },
+ {
+  "id": "fae/support-mage-boss-a",
+  "pose": "blow",
+  "like": "slimes/support-mage-normal-b",
+  "why": "too like another faction's \"swings the jug round, whipping out teal jelly\": same jug swung round, contents arcing out"
+ },
+ {
+  "id": "fae/support-mage-elite-b",
+  "pose": "blow",
+  "like": "ensorcelled-thralls/support-mage-elite-a",
+  "why": "too like another faction's \"leaps through an arc, both ribbons lashing down\": same two ribbons lashed down"
+ },
+ {
+  "id": "fae/animal-master-boss-a",
+  "pose": "blow",
+  "like": "elven-woods/animal-master-elite-a",
+  "why": "too like another faction's \"throws down her glove, both owls diving\": same gloved hand drops, owls dive"
+ },
+ {
+  "id": "fae/animal-master-boss-a",
+  "pose": "blow",
+  "like": "skeletons/animal-master-normal-a",
+  "why": "too like another faction's \"swings its gloved fist down, hawk stooping steeply\": same gloved arm drops, bird plunges"
+ },
+ {
+  "id": "fae/animal-master-boss-a",
+  "pose": "defeated",
+  "like": "vampires/animal-master-normal-b",
+  "why": "too like another faction's \"lies among white feathers, empty gauntlet outstretched\": empty glove outstretched among loose feathers"
+ },
+ {
+  "id": "fae/witch-shaman-boss-a",
+  "pose": "defeated",
+  "like": "ghosts/support-mage-elite-a",
+  "why": "too like another faction's \"melted into a wax mound, crown smoking on top\": melted into a wax mound, smoking on top"
+ },
+ {
+  "id": "fae/witch-shaman-boss-a",
+  "pose": "defeated",
+  "like": "slimes/witch-shaman-normal-b",
+  "why": "too like another faction's \"flat pool of rose wax, one wick smoking\": melted wax with one wick smoking"
+ },
+ {
+  "id": "fae/witch-shaman-elite-b",
+  "pose": "defeated",
+  "like": "orc-horde/support-mage-normal-b",
+  "why": "too like another faction's \"sits slumped, the empty kettle over her head\": sits slumped with cooking pot over head"
+ },
+ {
+  "id": "fae/animal-master-elite-a",
+  "pose": "defeated",
+  "like": "slavers/animal-master-normal-b",
+  "why": "too like another faction's \"lies beneath the fallen ostrich's wing, ankle ball outside\": lies under fallen bird's spread wing"
+ },
+ {
+  "id": "fae/monk-normal-b",
+  "pose": "defeated",
+  "like": "bandits/monk-normal-a",
+  "why": "too like another faction's \"out cold on his back, fists still up\": flat out with fists still raised"
+ },
+ {
+  "id": "fae/monk-boss-a",
+  "pose": "defeated",
+  "like": "beasts/monk-boss-a",
+  "why": "too like another faction's \"flat on both shoulders, pinned for the first time\": wrestler pinned flat on both shoulders"
+ },
+ {
+  "id": "fae/monk-elite-a",
+  "pose": "defeated",
+  "like": "vampires/monk-elite-b",
+  "why": "too like another faction's \"folded over one outstretched leg, a dying swan\": dancer folded over outstretched leg"
+ },
+ {
+  "id": "fae/support-mage-normal-b",
+  "pose": "defeated",
+  "like": "bandits/support-mage-normal-b",
+  "why": "too like another faction's \"crumpled among unrolled spools and scattered pins\": fallen among unrolled thread spools"
+ },
+ {
+  "id": "fae/support-mage-boss-b",
+  "pose": "defeated",
+  "like": "catfolk-bazaar/support-mage-boss-b",
+  "why": "too like another faction's \"sunk in a last deep curtsy, veils gone dull\": sunk down into her spread petticoat"
+ },
+ {
+  "id": "fae/support-mage-boss-a",
+  "pose": "defeated",
+  "like": "elven-woods/support-mage-boss-b",
+  "why": "too like another faction's \"lies in a spreading pool, ewer run dry\": lies in a pool, ewer empty"
+ }
+]
