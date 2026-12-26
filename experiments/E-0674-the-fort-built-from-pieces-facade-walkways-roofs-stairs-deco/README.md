@@ -10,7 +10,7 @@ decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
-**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Round 3 is on the page: a fort of six rooms, its rooms in seven ways of drawing (point 2647).** Round 2 was "much better" (their faults with round 1: point 2640).
+**With the designer now (D-1103 point 2635):** the demo, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z (slug `cae220e8-cbfa-40d8-8978-bf2928bc7287`). Everything below is Claude's design until they accept it. **Picked (point 2652): big and bold, 3:6. Round 4 is on the page: a full fort of 19 rooms from the six pictures, with depth and rim light; it waits for their word.** Round 3 (seven ways of drawing, point 2647) is an earlier version of the same page. Round 2 was "much better" (their faults with round 1: point 2640).
 
 ## Setup
 
@@ -68,6 +68,16 @@ Six rooms (smithy, gate, cookhouse, farm, mage's study, brewhouse underground), 
 - **Two workers a room (point 2651)**, five behind a button. `two.py`: Haiku reads each picture's open floor and its main thing (two reads, kept in `raw/check/two-*.json`), code picks two places 30% of the width or more apart, clear of the stairs. In Haiku's read of four near views nobody is hidden or inside furniture. The rooms were still drawn with room for five.
 - **Not done:** the five of a full crew were not moved to fit each picture, so some stand in front of or in the furniture. The farm of "As now" had gone grey because `shade.py` cooled daylight rooms too: fixed.
 
+### Round 4 (point 2652): the full fort, people that stand out, depth
+
+`page3.html` (the page and all the drawing code), `build3.py` (the fort, the stairs, who stands where), `python3 pack.py <out> bold`, `shots2.mjs`, `try2.mjs`, `crew.mjs`, `fps.mjs`. Every second copy of a room is mirrored and has the next two of its five people.
+
+- **People:** a warm light edge inside the figure on its upper left (the figure less itself moved 3 px down and right), a faint glow behind, a lift in light, the room dimmed by about 14%, the person's soft shadow on the wall. Far views have a stronger glow and a thin line. The first try, an even cream outline, read as a sticker (Haiku: 4 of 10; now 6).
+- **Depth:** dark edges and corners in the room, a dark inner side on posts and beams that shifts with the view, soft shadows of frame, stairs and walkway, a stronger parallax (room about 44 px at most, was 24). Haiku: 7 of 10 with, 4 without; it calls the corners a little muddy, and the stairs' shadow was softened after that read.
+- All of it is made by code from the plain pictures; two buttons switch it off.
+- Speed: 10 to 15 frames a second in a browser without a graphics card; not measured with one.
+- Still from round 1, with a rougher line: details by kind, decorations, palisade outside, ivy.
+
 ## Next
 
-The designer's word on the demo. Then the method goes into scene-art.md, and tiers 2 to 6 take 17 sheets each.
+The designer's word on round 4. Then: the 101 tier 1 rooms drawn again big and bold in 3:6 (`styles.py wide()` has the words; each room needs its wall colour, and two people as the usual crew), the round 1 pieces redrawn, and the method written into scene-art.md and place-art.md. Tiers 2 to 6 of the frame take 17 sheets each.
