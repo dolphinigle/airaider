@@ -11,6 +11,6 @@ P = [dict(n=w['names'][str(i)], d=w['concept'][str(i)], o=own.get(i), x=round(w[
 os.makedirs('raw/out', exist_ok=True); T = json.load(open('mock/tabs.json'))
 for t in T:
     a = Image.open(t['img']).convert('RGB'); n = os.path.basename(t['img']).rsplit('.', 1)[0] + '.jpg'; a.save('raw/out/' + n, quality=90); t['img'] = n
-D = dict(ids=b64(o.getvalue(), 'image/png'), factions=F, places=P, tabs=T, fort=[110.5, 29], quests=[221, 103, 57, 233])
+D = dict(ids=b64(o.getvalue(), 'image/png'), factions=F, places=P, tabs=T, fort=[106.5, 28], quests=[221, 103, 57, 233])
 h = open('mock/index.html').read().replace('url(mw.woff2)', 'url(' + b64(open('raw/page/mw.woff2', 'rb').read(), 'font/woff2') + ')').replace('<script src="data.js"></script>', '<script>window.MAP=' + json.dumps(D, ensure_ascii=False).replace('</', '<\\/') + '</script>')
 open('raw/out/index.html', 'w').write(h); print(len(h) >> 10, 'KB', os.listdir('raw/out'))

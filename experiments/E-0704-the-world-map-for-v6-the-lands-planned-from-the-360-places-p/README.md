@@ -25,6 +25,8 @@ D-1103 point 3105: v5's way (the lands are planned from the locations first, the
 
 ## Result
 
+**Round 1** (`map-1`, Codex, $0; page https://claude.ai/artifact/MTDD6yczSxXmrzQC2Q7on5, slug a59fa294-ba04-466c-83b9-021f6b14deee): woodcut hand held, no words or marks, all nine cities, the old city and the four corners in their places, about half of the 120 marked places plainly recognisable (Haiku). The coast grew a little to the east and south. Missing, among others: mammoths, burning forest, sleeping giants, thorn castle, walking town, star fort, whirlpool, bronze giant. Shown to the designer; no verdict yet.
+
 ## Verdict
 
 ## Next
