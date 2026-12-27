@@ -122,6 +122,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Efficiency's stretch goal (point 3052, the designer):** reach +250%; it is the last step of Gold levels, now marked hard. 50 paths, 190 points.
 
+**A second stretch goal for Factions (point 3053, the designer):** after Great friends, 1,000 favor with each of the nine, in any order. *Claude's:* its name "Loved by all nine". Now 51 paths, 193 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
