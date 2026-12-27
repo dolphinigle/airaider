@@ -3,7 +3,13 @@
   "id": "design",
   "name": "The design",
   "img": "raw/plan/design.jpg",
-  "say": "Nothing here is painted: it shows only which land is which. Point at a land to see what it is; press a kingdom to go close and see its places. Yellow dots are the 48 big landmarks."
+  "say": "Nothing here is painted yet. Each circle is one place, at the size its picture will have: yellow ones are drawn bigger, red ones are the nine home cities. Press a kingdom to go close; point at a place to read what will be drawn there."
+ },
+ {
+  "id": "list",
+  "name": "All 360 places",
+  "img": "raw/plan/design.jpg",
+  "say": "What the map will show for every place, land by land."
  },
  {
   "id": "map",
