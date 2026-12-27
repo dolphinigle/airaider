@@ -22,7 +22,7 @@ def rows():
         B = [re.match(r'(.+) \(([A-Z]+)(?: [smhw]?\^?)?\)$', x).groups() for x in big.split(' ; ')]; z = re.search(r'\([A-Z]+ ?([smhw]?)(\^?)\)', big); w = {q.rstrip('s') for x, _ in B for q in re.findall(r'[a-z]+', x.lower())}-{q.rstrip('s') for q in STOP}
         r['dropped'] = [] if 'things' in more else [p for p in r['things'] if {q.rstrip('s') for q in re.findall(r'[a-z]+', p.lower())} & w]; r['things'] = [] if more.get('things') == 'none' else more['things'].split(', ') if 'things' in more else [p for p in r['things'] if p not in r['dropped']]
         r.update(space=space, big=B, walls=walls, doors=more.get('doors', ''), people='along the front, before it' if z[1] == 'w' and B[0][1] != 'W' else PEOPLE[B[0][1]], size=z[1], top=bool(z[2]), how=', '.join(q for q in (SIZE[z[1]], TOP if z[2] else '') if q)); 
-        fr = [q.strip() for q in more.get('front', '').split(' ; ')]; r['front'] = fr[0][6:] if fr[0].startswith('bars') else re.split(', | before ', B[int(fr[0])-1][0])[0] if fr[0] else ''; r['fk'] = fr[0][:4].strip(); r['men'] = fr[1].split() if fr[0] else []
+        fr = [q.strip() for q in more.get('front', '').split(' ; ')]; r['front'] = fr[0].split(', ', 1)[1] if fr[0].startswith('bars') else re.split(', | before ', B[int(fr[0])-1][0])[0] if fr[0] else ''; r['fk'] = fr[0].split(',')[0]; r['men'] = fr[1].split() if fr[0] else []
         if fr[0]: r['people'] = fr[2]
         R[b, int(t)] = r
     return R
