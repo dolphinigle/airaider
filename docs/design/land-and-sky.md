@@ -29,6 +29,7 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 0. **First the country's final concept picture, on Codex, until the designer accepts it** (pt 3080): the whole view with the fort in it, in summer on a clear day (E-0700 `views.txt`, `final.py`). Its far, middle, near and ground lines become the four strips, with that picture attached, so one paid call a strip is enough.
    - **Only what stands still** (pt 3086): no ship, bird, animal, person, smoke, steam or sunbeam; Godot adds what moves later.
    - **No lone building** (pt 3086): no single house, tower, windmill, monastery or tent camp. A big city is fine. *Kept (C): villages, and old ruins such as the jungle's pyramid.*
+   - **Nothing is paid for until the low-resolution strips are accepted in the moving scene** (pts 3109, 3111). *(C): the paid call then gets the accepted strip attached and only paints it finer; the first one is measured before the others are paid for.*
 1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes. About $0.11 a picture, an estimate.
 2. **A slice of the real fort with its people stands at the left of the near, middle and ground plans; it is cut off afterwards** (pt 3076). Without it, ferns came out taller than people.
 3. **Say sizes by those people:** grass to the ankles, ferns to the knees, bushes to the chest, a near oak three floors high, a middle tree one and a half; leaves as masses. The far land needs no slice.
@@ -50,7 +51,7 @@ An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a pic
 
 ## The road behind the Gate
 
-The Gate is open magenta right after its floor (pt 3103). **The road is painted into the near land** (pt 3107): a small, quiet start of a road where the Gate stands, which bends away and is soon lost between the country's own trees or rocks. No road runs through the rest of the panorama, and the land must look whole without the fort too (pt 3106). The Gate never moves, so the road's place is fixed. *(C): close by, a sharper picture of the same road shows through the Gate, with a narrow strip of earth over the floor's edge.* The Taiga's: E-0700 rounds 9 and 10.
+The Gate is open magenta right after its floor (pt 3103). **The road is painted into the near land** (pt 3107): a small, quiet start of a road where the Gate stands, which bends away and is soon lost between the country's own trees or rocks. No road runs through the rest of the panorama, and the land must look whole without the fort too (pt 3106). The Gate never moves, so the road's place is fixed. *(C): close by, a sharper picture of the same road shows through the Gate, with a narrow strip of earth over the floor's edge.* **It is about half as wide as the Gate's opening** (pt 3111; *the half is Claude's*), with grass on both sides. A painter widens a road when only asked in words, so code draws its course into the plan, measures the painted road and corrects it (E-0700 `roadsize.py`). The Taiga's: E-0700 rounds 9 to 12.
 
 ## Water (C)
 

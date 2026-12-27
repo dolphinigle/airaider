@@ -114,6 +114,16 @@ Page: tab "The Taiga, moving" (`taiga.js`, made from `sky.js`). Codex, 2172 x 72
 - **Checked:** `shots.mjs` with TG=1 (no file missing, 60 frames a second), `seetaiga.py` (Haiku, 10 stills: no gap or end at the far left and right, water believed in clear weather, rain and night).
 - **Weak:** the near land is soft when zoomed in (low resolution); fog is thin over near trees; the mirror image is too crisp in rain; winter, spring and autumn not drawn.
 
+### Round 12: the road's size as a number (point 3111). Waiting for the designer
+
+The road had been painted 180 to 240 units wide at the front against a Gate's opening of about 80: the blending call of round 10 widened it and nothing measured it. Now `roadsize.py`:
+1. **The course is a table** (`T`): middle and width by height; 44 at the Gate's floor (half the opening), 22 at 54 units farther up.
+2. **`plan`:** code clears the old road to flat green and draws the course in flat tan, in the land's middle and in the close picture alike; the prompt says "fills the tan exactly: never wider".
+3. **`measure`:** the painted road row by row. First try, the land's was within 5 units everywhere (46 and 48 at the Gate).
+4. **`lay`:** code nudges it, by at most a fifth, to within 2 units, and puts it into the near land and the ground. In the scene: 44 / 44.
+
+The first plan cleared too little and left the old road's gravel at both sides; clear wider than the old thing. The close picture matches at the Gate and narrows a little faster than planned. **For the paid call:** the finished low-resolution strip is attached and asked for again, finer; one strip first, measured, then the rest. Not tried yet.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
