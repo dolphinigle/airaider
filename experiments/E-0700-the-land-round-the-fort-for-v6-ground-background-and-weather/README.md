@@ -321,7 +321,19 @@ The designer: "codex gets my accepted mountains picture". `whole-mountains1`, `w
 
 The Wasteland needs its own dark sky in the scene (the game's sky is drawn by Godot): colours, weather and light to set once a picture is picked.
 
-- **Waiting on the designer:** the Wasteland's pick; the go for the Plains' summer at full size (4 pictures, $0.29).
+
+### Round 38: the Plains' summer at full size; Wasteland H at true sizes, at every hour and in every weather (points 3197, 3198)
+
+"plains go. H is best, we want that concept i think. but the dead knight scale is wrong, pls fix the scales." "also for H do make sure it works with different time of day / weather"
+
+- **The Plains:** 4 paid pictures, $0.29 (`paid-plains-whole`, `-front`, `-mid`, `-far`). 1 px moved, layers up to 5 px of 3840 lower, no gaps, 61 frames a second. A "1.5 persons" for the grass at the left was the cheap look measuring my own yellow ruler.
+- **H's sizes:** the knight sat over 4 persons high, his sword was over 3 long, graves 2. Three ways, one worked:
+  1. Red person figures in the picture as a measure and words (`whole-wasteH4` to `6`): only shrunk part of the way.
+  2. Flat placeholder shapes at the true size (`dummies.py`, H9, H10): the right places, but painted larger than asked, the knight about twice as large.
+  3. **The pieces painted large on a sheet (`wasteH-things1`, `2`), made small by code and set into the cleared land (`things.py`, H11), then one pass to make them belong (H12, H13): kept.** `grew.py`: knight x1.0, pillar, arch, tree x1.0, graves x0.75 to 1.2. H13 is the one.
+- **The light:** H7 cleared the front and took out sun, rays and mist; the picture is in even daylight. The scene has a sky, sun, dusk and weathers of the Wasteland's own (`LANDS.wasteland` in `taiga.js`) and buttons Day, Dusk, Night. `hours.py` (new): between the ruins and the sky there is a step of 22 (night fog) to 79 (day) of 255; at most 1% of the land nearly black.
+- **Magenta that seeped into small openings** is taken off by `detint.py` (new), for the Plains too.
+- **Waiting on the designer:** both moving scenes.
 
 ## Next, in an experiment of its own
 
