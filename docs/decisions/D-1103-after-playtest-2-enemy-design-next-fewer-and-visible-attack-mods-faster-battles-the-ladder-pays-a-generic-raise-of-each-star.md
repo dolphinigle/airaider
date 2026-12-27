@@ -6278,6 +6278,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3159. **The low flowers look right; the Taiga goes through OpenAI and is shown (2026-12-27, the designer, on E-0700 round 28).** "looks ok i think. go ahead and open ai it then demo the result". Done with one paid picture, the front, from the mended full-size whole; the forest and the mountains had not changed.
 
+3168. **All nine new kingdoms are accepted and joined; the elves' city has no wall** (2026-12-28, the designer; E-0704 rounds 13 and 14). No fixes for the weak spots named (the iron keep on its city's edge, the faint line between the Empire's upper and lower city). The tree city's houses are interwoven with the giant trees, without any wall. Verbatim: "ok i think all good. go and combine them then show me"; "no need fixes i think"; "elf city shouldnt have walls."; "they should just interweaved with trees".
+
 3161. **The summer Taiga is accepted (E-0700 round 29); its other three seasons are made and shown (2026-12-27, the designer).** "looks good, finally! \o/. ok... go and creaet the other 3 seasons then demo it"
 
 3162. **The Taiga's spring, autumn and winter look right; they are painted at full size by OpenAI (2026-12-27, the designer, on E-0700 round 30).** "yes, very good", to the drafts and to the offer of 12 pictures for about $0.90: a whole view and three layers a season, each whole from its Codex draft, the layers from the finished whole.
