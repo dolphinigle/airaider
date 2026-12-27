@@ -49,7 +49,7 @@ An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a pic
 
 ## The road behind the Gate
 
-The Gate is open magenta right after its floor. The panorama adds **one small picture there: the start of a road that bends away and is lost between the country's own trees or rocks** (pt 3103); no road runs through the panorama itself. Small, so Codex paints it. Attached to its prompt: a plan (the road's course and width, the Gate's outline, two guards for size) and the country's accepted picture (E-0700 `road.py`). *(C): it stays fixed to the Gate, in the country's four seasons, and a narrow strip of earth goes over the floor's edge so that no line shows.* The Taiga's is drawn, not yet accepted.
+The Gate is open magenta right after its floor. The panorama adds **one small picture there: the start of a road that bends away and is lost between the country's own trees or rocks** (pt 3103); no road runs through the panorama itself. **The land with it must look whole without the fort too** (pt 3106): the artist grows it into the land round it (E-0700 `blend.py`). Small, so Codex paints it. Attached to its prompt: a plan (the road's course and width, the Gate's outline, two guards for size) and the country's accepted picture (E-0700 `road.py`). *(C): it stays fixed to the Gate, in the country's four seasons, and a narrow strip of earth goes over the floor's edge so that no line shows.* The Taiga's is drawn, not yet accepted.
 
 ## How the sky works
 
