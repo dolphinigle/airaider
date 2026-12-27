@@ -6203,3 +6203,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3120. **All the ground in front of the lake moves together with the near land (2026-12-27, the designer).** "uh how about the ground in FRONT of the lake? thats part of parallax no?" / "youre wrong. when i scroll around the taiga moving the ground in front of the lake doesnt move as fast". The designer was right: the lake's near shore was painted in the far forest's layer and lagged. *Claude's reading:* it should move with the meadow, so the near land now reaches to the water.
 
 3122. **The movement of the near land is right; the far forest and the mountains are painted from blocks too, on Codex (2026-12-27, the designer, on E-0700 round 15).** "ok everything looks fine. go ahead and paint"
+
+3124. **The far forest from blocks was less pretty than the old one; it is painted again (2026-12-27, the designer, on E-0700 round 16).** "the forests are noticably less pretty than before."
