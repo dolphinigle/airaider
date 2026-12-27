@@ -1,0 +1,44 @@
+{
+ "about": "The shapeshifter mercs again (D-1103 point 3140). Ids: table-number of E-0564 melee-natural-or-beast-N. 'partial': Claude's pick of twelve; everybody else is 'entire body'.",
+ "partial": [
+  "northerner-man-2",
+  "easterner-woman-1",
+  "southerner-woman-2",
+  "orc-man-2",
+  "westerner-man-3",
+  "easterner-man-1",
+  "westerner-woman-3",
+  "elf-man-3",
+  "elf-man-4",
+  "easterner-man-3",
+  "northerner-woman-4",
+  "easterner-woman-2"
+ ],
+ "concepts": {
+  "northerner-man-1": {
+   "name": "Nordic bear-blooded beekeeper",
+   "group": "entire body",
+   "splash": [
+    "The gentlest man in the village shares his honey with you.",
+    "Behind him sits the same man as a huge bear, holding out the same honeycomb, and that one isn't smiling."
+   ],
+   "poses": [
+    "In everyday life he's a slow, sweet man who acts a bit like a bear: he licks honey off his thumb, naps curled up and scratches his back on a tree stump.",
+    "When he fights, the man is gone: a huge, raging bear in his kilt and claw necklace rears up and slams its paw down."
+   ],
+   "lines": {
+    "angry": "He glares with glowing amber eyes, fists clenched, teeth bared like a bear.",
+    "windup": "Halfway into a huge werebear, he rears back to the left, fur racing up his swelling arms and chest, his face stretching into a muzzle, roaring.",
+    "attack": "Now wholly a huge werebear, he lunges to the right and slams one great paw down, roaring."
+   }
+  },
+  "northerner-man-3": {
+   "name": "Nordic stag-blooded lord",
+   "group": "entire body",
+   "splash": [
+    "He admires himself in a tall silver mirror, very pleased.",
+    "The white stag looks back at him from the glass, in the same cloak and just as pleased."
+   ]
+  }
+ }
+}
