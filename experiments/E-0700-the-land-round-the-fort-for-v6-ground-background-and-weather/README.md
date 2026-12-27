@@ -226,13 +226,21 @@ All free, on Codex. Units: the picture is 2,332 wide; a floor of the fort is 84,
 - `cutsplit.py`: the valley runs on behind the trees and down behind the ledge; the earth is laid over a trench the painter had run down under the path.
 - Scene (`taiga.js`): ledge 1, valley 0.6, far forest 0.3, mountains 0.12. No gap (`gapcheck.py`), 61 frames a second.
 
-### Round 27: back to round 24's Taiga, and the land pulled back at the Gate (point 3154). Waiting for the designer
+### Round 27: back to round 24's Taiga, and the land pulled back at the Gate (point 3154). "looks good methinks" (point 3156)
 
 `taiga.js` and `page.py` are round 24's again (Codex's B at full size, three layers), with a second view, "At the Gate": E-0691's Gate of tier 3 fills the screen, its opening cut out, and each layer gets its own size there instead of the zoom's. The slider runs from a plain zoom to fully pulled back.
 - **Sizes (a layer's scale; the fort at rest = 1):** near land 7.4 to 0.95, forest 2.92 to 0.82, mountains 1.77 to 0.8; near land's front edge held to the Gate's floor. Moving sideways: Gate 1, near land 0.52, forest 0.25, mountains 0.1.
 - **Seen through the opening (a cheap look):** meadow about 0 to 37%, lake to 57%, forest to 70%, mountains to 81%, sky above. With a plain zoom: only grass.
 - Weak: the path is about 5% of the opening's width, a footpath; the grass meets the hall's floor in a hard line (round 9 painted a soft join, `piece-taiga-b-edge.png`).
 - No paid call, no new picture. 57 frames a second.
+
+### Round 28: only the tall flowers changed, at full size, free (point 3156). Waiting for the designer
+
+The full-size front was cut into two halves of 1920 x 800 (Codex gives back 1942 x 809, so one to one), each repainted with one change: tall spikes and ferns become low flowers of the same colours. Both came back with nothing moved by a pixel. `lowflowers.py` lays only the changed spots into the paid picture (38% of the two halves, all in the meadow).
+- **Tallest purple flowers:** 102 units before, 43 now, most under 35 (a floor 84, a person 55). The first mask looked for purple only and left a clump of blue lupines and two ferns; the cheap look beside the fort found them. No single flower or fern near the fort is over half a person now; flowering bushes stay.
+- **Sharpness** where new: 16.2 of 18.5 (finest detail); leaves, path and earth as before.
+- Page: switch "Flowers: Low, new / Before". No paid call.
+- **This way of mending works for every full-size picture:** cut out a piece at Codex's own size, ask for one change, lay the changed spots in.
 
 ## Next, in an experiment of its own
 
