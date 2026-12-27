@@ -8,13 +8,15 @@ def main(out):
     POS = {'L', 'R', 'M', 'B', 'BL', 'BR', 'A', 'S'}; inv = [('at the back on the right', 'BR'), ('at the back on the left', 'BL'), ('against the middle of the back wall', 'B'), ('on the right', 'R'), ('on the left', 'L'), ('in the very middle of the floor', 'M')]
     for t in range(1, 5):
         r = S['Smithy', t]; B = SMITHY[t-1]
-        R['Smithy', t] = dict(name=r['name'], space=r['space'], big=B, walls=r['walls'], doors='', people=r['people_at'], things=r['things'].split(', '), mood=r['mood'], on='above', front='', fk='', men=[], size='m', top=t == 4, how=W.SIZE['m']+(', '+W.TOP if t == 4 else ''))
+        R['Smithy', t] = dict(name=r['name'], space=r['space'], big=B, walls=r['walls'], doors='', people=r['people_at'], things=r['things'].split(', '), mood=r['mood'], on='above', front='', fk='', men=[], open='', size='m', top=t == 4, how=W.SIZE['m']+(', '+W.TOP if t == 4 else ''))
     order = []; [order.append(b) for b, _ in O2 if b not in order]
     for b in order:
         T = []
         for t in range(1, 5):
-            r = R[b, t]; h = hexof(r['walls']); h or bad.append((b, t, r['walls'])); T.append([r['name'], r['space'], [[x, p, W.WHERE[p]] for x, p in r['big']], r['walls'], h or '#888', r['people'], ', '.join(r['things']), r['mood'], r['doors'], r['size'], r['top'], r['how'], r['front'], r['fk'], r['men']])
+            r = R[b, t]; h = hexof(r['walls']); h or bad.append((b, t, r['walls'])); T.append([r['name'], r['space'], [[x, p, W.WHERE[p]] for x, p in r['big']], r['walls'], h or '#888', r['people'], ', '.join(r['things']), r['mood'], r['doors'], r['size'], r['top'], r['how'], r['front'], r['fk'], r['men'], r['open']])
         D.append([b, T])
     C = collections.Counter(R[b, t]['big'][0][1] for b, t in R); print('sizes', collections.Counter(r['size'] or '-' for r in R.values()), sum(r['top'] for r in R.values())); print('unknown wall colours', bad); print(len(R), C.most_common()); print('largest share', max(C.values()), 'same four', [b for b in order if len({R[b, t]['big'][0][1] for t in range(1, 5)}) < 2])
+    from PIL import Image; os.makedirs(out + '/p', exist_ok=True)
+    for a, b in (('raw/shots/gate-demo.webp', 'gate-t1'), ('raw/plan/solo-gate-t1.png', 'gate-t1-plan'), ('raw/pics/solo-gate-t1.png', 'gate-t1-raw')): Image.open(f'{W.H}/{a}').convert('RGB').save(f'{out}/p/{b}.webp', quality=92)
     os.makedirs(out, exist_ok=True); h = open(W.H + '/rowspage.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False)); open(out + '/index.html', 'w').write(h); print(len(h)//1024, 'KB')
 if __name__ == '__main__': main(sys.argv[1])
