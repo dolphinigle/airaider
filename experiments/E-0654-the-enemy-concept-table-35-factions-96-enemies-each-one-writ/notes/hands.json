@@ -1,38 +1,360 @@
 {
+ "bandits": [
+  {
+   "id": "sniper-normal-c",
+   "wrong": "Rear arm reaching back with staff sling hidden behind head and torso"
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "wrong": "Arms reaching back to the glaive disappear behind her torso"
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "wrong": "rear arm hidden behind head as he whirls long rod overhead"
+  }
+ ],
+ "beasts": [
+  {
+   "id": "thrower-normal-c",
+   "wrong": "Far foreleg gripping the ice block hidden behind its shoulder and head"
+  }
+ ],
+ "catfolk-bazaar": [
+  {
+   "id": "heavyweight-normal-d",
+   "wrong": "Far arm hidden behind twisted torso and shoulder, hammer wound up behind"
+  },
+  {
+   "id": "sniper-normal-d",
+   "wrong": "Rear arm hidden behind head and back, staff-sling whipping over"
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "wrong": "Arms gripping giant tail arched over her head vanish behind head"
+  }
+ ],
+ "celestials": [
+  {
+   "id": "balanced-fighter-boss-b",
+   "wrong": "Both arms hooked over glaive across shoulders, forearms hidden behind head and neck"
+  }
+ ],
+ "constructs": [
+  {
+   "id": "frontline-mage-elite-b",
+   "wrong": "rear arm hidden behind her head as glaive swings overhead"
+  }
+ ],
+ "cultists": [
+  {
+   "id": "berserker-normal-c",
+   "wrong": "Far arm hidden behind torso as two-handed flail whips behind him"
+  },
+  {
+   "id": "alchemist-boss-a",
+   "wrong": "Arms swinging long ladle over shoulder hidden behind head and back"
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "wrong": "Arms holding the staff behind him are hidden by his body"
+  }
+ ],
+ "demons": [
+  {
+   "id": "heavyweight-normal-c",
+   "wrong": "rear arm hidden behind head and shoulder as maul heaves past shoulder"
+  },
+  {
+   "id": "berserker-normal-b",
+   "wrong": "sword arm hidden behind torso as two-handed sword trails behind"
+  },
+  {
+   "id": "frontline-mage-normal-c",
+   "wrong": "Both sword arms trail back, far arm hidden behind her body"
+  }
+ ],
  "devils": [
   {
    "id": "paladin-normal-d",
-   "wrong": "two-handed bardiche levelled at viewer needs both hands, while one arm stretches back"
+   "wrong": "far arm hidden behind head and shoulder by bardiche wrenched back"
   }
  ],
  "dragon-throne": [
   {
+   "id": "heavyweight-normal-d",
+   "wrong": "Both arms hooked over war pick, hidden behind neck and shoulders"
+  },
+  {
+   "id": "berserker-normal-c",
+   "wrong": "Arms hauling halberd back over shoulder, hidden behind head and shoulder"
+  }
+ ],
+ "dragons": [
+  {
+   "id": "heavyweight-normal-c",
+   "wrong": "both arms and hands hidden behind her head, gripping hanging claw-pick"
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "wrong": "Club swung far back; rear arm hidden behind her head and shoulder"
+  }
+ ],
+ "eastern-empire": [
+  {
+   "id": "heavyweight-normal-a",
+   "wrong": "Rear arm hidden behind his head and shoulder, gripping heaved-back axe"
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "wrong": "far arm hidden behind masked head and mane while whirling staff overhead"
+  },
+  {
+   "id": "paladin-elite-a",
+   "wrong": "rear arm hidden behind head as long mace swings from overhead"
+  }
+ ],
+ "eldritch": [
+  {
    "id": "balanced-fighter-normal-c",
-   "wrong": "spear described as held two-handed, while one open hand stretches toward the viewer"
+   "wrong": "rear arm hidden behind head and shoulder by high two-handed greatsword"
+  }
+ ],
+ "elven-woods": [
+  {
+   "id": "heavyweight-elite-b",
+   "wrong": "Both arms swing hammer behind her; far arm hidden by head and torso"
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "wrong": "Glaive across shoulders behind neck; forearms hidden behind head and mane"
+  }
+ ],
+ "gargoyles": [
+  {
+   "id": "heavyweight-normal-d",
+   "wrong": "Far arm hidden behind twisted body, block-on-bar swung far back"
+  }
+ ],
+ "ghosts": [
+  {
+   "id": "balanced-fighter-normal-d",
+   "wrong": "Rear arm hidden behind her head, polearm raised high behind it"
+  }
+ ],
+ "golems": [
+  {
+   "id": "heavyweight-normal-d",
+   "wrong": "Far arm hidden behind head and shoulder, column cocked back two-handed"
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "wrong": "sword-drawing arms hidden behind shoulders and crater rim"
   }
  ],
  "greenskins": [
   {
-   "id": "artillerist-normal-c",
-   "wrong": "Both arms hold the firing cannon; the listed smouldering slow match needs a third hand"
+   "id": "heavyweight-normal-c",
+   "wrong": "Far arm hidden behind head and torso, maul drawn far back"
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "wrong": "Rear arm hidden behind head and shoulder, flail whipped over shoulder"
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "wrong": "Both forearms hidden behind trunk and neck, arms hooked over it"
   }
  ],
  "inquisitors": [
   {
+   "id": "heavyweight-normal-b",
+   "wrong": "Rear arm hidden behind head and shoulder by axe raised over shoulder"
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "wrong": "Both hands far behind shoulder; rear arm hidden by head and torso"
+  },
+  {
    "id": "berserker-normal-d",
-   "wrong": "both hands on the ground for all fours, plus a hand gripping the morning star"
+   "wrong": "Both hands swung back; rear arm hidden behind hooded head and shoulder"
+  },
+  {
+   "id": "berserker-elite-b",
+   "wrong": "Greatsword sweeps up from behind; far arm hidden behind her torso"
+  },
+  {
+   "id": "alchemist-elite-b",
+   "wrong": "arms hauling censer back overhead vanish behind her hooded head"
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "wrong": "arms swinging glaive behind her vanish behind head and back"
+  }
+ ],
+ "mermen": [
+  {
+   "id": "heavyweight-normal-d",
+   "wrong": "Rear arm hidden behind head and shoulder by hauled-back warhammer"
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "wrong": "Arms hooked over jawbone across shoulders, hidden behind head and neck"
+  }
+ ],
+ "northern-jarldom": [
+  {
+   "id": "berserker-normal-b",
+   "wrong": "both forearms hidden behind her head as axe is heaved back"
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "wrong": "arms hooked over hammer haft, hidden behind her neck and shoulders"
+  },
+  {
+   "id": "berserker-normal-d",
+   "wrong": "rear arm hidden behind head and shoulder as flail whips back"
+  }
+ ],
+ "orc-horde": [
+  {
+   "id": "heavyweight-normal-c",
+   "wrong": "Both arms wound back, hidden behind her shoulder and head"
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "wrong": "sword arm reaching to back furnace hidden behind head and shoulder"
+  }
+ ],
+ "plants": [
+  {
+   "id": "heavyweight-boss-b",
+   "wrong": "far arm hidden behind head and shoulder by hoisted hull club"
+  },
+  {
+   "id": "support-mage-normal-b",
+   "wrong": "rear arm twirling staff overhead hidden behind her wide petalled head"
+  }
+ ],
+ "skeletons": [
+  {
+   "id": "heavyweight-boss-a",
+   "wrong": "rear arm gripping the over-shoulder hammer hidden behind head and shoulder"
+  },
+  {
+   "id": "berserker-normal-c",
+   "wrong": "arms swinging falx back over skull hidden behind the head"
+  },
+  {
+   "id": "thrower-normal-d",
+   "wrong": "arms whipping staff sling overhead hidden behind head and bent-back body"
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "wrong": "far arm hidden behind twisted torso, scythe drawn back behind shoulder"
+  },
+  {
+   "id": "paladin-boss-a",
+   "wrong": "rear arm hidden behind helm as two-handed warhammer is heaved overhead"
+  }
+ ],
+ "slavers": [
+  {
+   "id": "frontline-mage-boss-b",
+   "wrong": "far arm hidden behind head as greatsword swings round overhead"
   }
  ],
  "soldiers": [
   {
-   "id": "shooter-normal-d",
-   "wrong": "two-handed blunderbuss kept aimed while another hand holds the paper cartridge being torn"
+   "id": "heavyweight-normal-b",
+   "wrong": "Both arms hidden behind neck and shoulders by greatsword carried across them"
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "wrong": "Rear arm hidden behind wolf head and shoulder, longsword wrenched back"
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "wrong": "rear arm hidden behind head as staff swings overhead like a sling"
+  }
+ ],
+ "southern-isles": [
+  {
+   "id": "thrower-normal-d",
+   "wrong": "Rear arm hidden behind head and shoulder, whipping staff-sling over shoulder"
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "wrong": "Both arms reach back with the great blade, far arm hidden behind torso"
   }
  ],
  "spirits": [
   {
-   "id": "shooter-normal-c",
-   "wrong": "one hand holds bow, one looses arrow, yet a fist also holds spare arrows"
+   "id": "animal-master-elite-a",
+   "wrong": "Rear arm likely hidden behind boar-skull head as staff swings high"
+  }
+ ],
+ "tribesmen": [
+  {
+   "id": "heavyweight-normal-c",
+   "wrong": "both forearms hidden behind head and shoulders, gripping club across them"
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "wrong": "both forearms hidden behind head and back, holding hanging maul"
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "wrong": "rear arm hidden behind shoulder and twisted torso, axe wound back"
+  },
+  {
+   "id": "sniper-boss-b",
+   "wrong": "rear arm hidden behind head and shoulder, whipping staff over"
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "wrong": "Rear arm hidden behind head and shoulder by drawn-back heavy club"
+  }
+ ],
+ "western-kingdom": [
+  {
+   "id": "heavyweight-normal-b",
+   "wrong": "far arm hidden behind her head as the flail circles overhead"
+  },
+  {
+   "id": "alchemist-normal-d",
+   "wrong": "rear arm hidden behind her shoulder and back, staff-sling trailing behind"
+  },
+  {
+   "id": "support-mage-elite-a",
+   "wrong": "Lute swung back like a club; far arm hidden behind head and shoulder"
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "wrong": "Rear arm hidden behind head as both fists heave rod overhead"
+  }
+ ],
+ "wolfkin-tribes": [
+  {
+   "id": "balanced-fighter-normal-c",
+   "wrong": "both arms hooked over sword behind neck, forearms hidden by shoulders and hair"
+  },
+  {
+   "id": "berserker-normal-b",
+   "wrong": "far arm hidden behind thrown-back head and torso, club swung behind"
+  }
+ ],
+ "zombies": [
+  {
+   "id": "heavyweight-boss-b",
+   "wrong": "far arm hidden behind her twisted torso, scythe drawn back behind her"
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "wrong": "rear arm hidden behind head and shoulder, flail whipping over from behind"
+  },
+  {
+   "id": "support-mage-normal-a",
+   "wrong": "far arm hidden behind head and shoulder by swung-back spade"
   }
  ]
 }

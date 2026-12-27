@@ -55,8 +55,8 @@
  },
  {
   "id": "heavyweight-normal-b",
-  "pose": "She trudges forward with the bearded axe raised over one shoulder, ready to chop, frowning stonily at the viewer.",
-  "movement": false,
+  "pose": "She chops the long bearded axe down in front of her, its blade biting deep into the ice, frowning stonily up at the viewer.",
+  "movement": true,
   "place": "On a snowy afternoon, a mountain road beside a low stone wall"
  },
  {
@@ -85,7 +85,7 @@
  },
  {
   "id": "heavyweight-boss-a",
-  "pose": "He wrenches the giant bell clapper round from far behind his shoulder, his whole body twisting, roaring at the viewer.",
+  "pose": "He sweeps the giant bronze bell clapper across in front of him at waist height, chest bared wide, roaring furiously at the viewer.",
   "movement": true,
   "place": "At stormy sunset, the open top of a broken bell tower"
  },
@@ -163,7 +163,7 @@
  },
  {
   "id": "berserker-normal-d",
-  "pose": "He pounces from above with his long spiked morning star swung back in both hands, silently baring his fangs at the viewer.",
+  "pose": "He drops from above with knees tucked high, thrusting the long morning star's spiked head down at the viewer, fangs silently bared.",
   "movement": true,
   "place": "On a moonlit night, an overgrown orchard with a crumbling wall"
  },
@@ -175,7 +175,7 @@
  },
  {
   "id": "berserker-elite-b",
-  "pose": "She lunges from a low crouch, the notched greatsword sweeping up from behind her, snarling desperately at the viewer.",
+  "pose": "She staggers toward the viewer, heaving the notched greatsword up in front of her from the snow, snarling desperately with bared fangs.",
   "movement": true,
   "place": "On a clear full-moon night, a snowy pine forest clearing"
  },
@@ -319,7 +319,7 @@
  },
  {
   "id": "alchemist-elite-b",
-  "pose": "She strides out of violet smoke, the silver censer hauled back overhead on short chains to smash down, gazing vacantly at the viewer.",
+  "pose": "She sways barefoot, letting the silver censer swing out low toward the viewer on its long chains, violet smoke pouring, gazing vacantly ahead.",
   "movement": true,
   "place": "At still, cloudy dusk, an old graveyard with leaning stone crosses"
  },
@@ -559,7 +559,7 @@
  },
  {
   "id": "frontline-mage-elite-b",
-  "pose": "She vaults high with the glaive swung behind her, lightning streaming from its blade, roaring at the viewer with blazing eyes.",
+  "pose": "She drives the broad glaive blade-first into the ground before her, blue lightning bursting outward, roaring at the viewer with blazing eyes.",
   "movement": true,
   "place": "In a heavy afternoon thunderstorm, an open moor of wet heather"
  },

@@ -91,8 +91,8 @@
  },
  {
   "id": "heavyweight-boss-b",
-  "pose": "She twists far back with the giant scythe drawn behind her, crowned head high, skull grinning, burning eyes on the viewer.",
-  "movement": false,
+  "pose": "She towers over the viewer, sweeping her giant scythe low across the rye in front of her, crowned head high, skull grinning, amber eyes burning.",
+  "movement": true,
   "place": "Red sunset, in dry wind, in a wide field of blackened rye"
  },
  {
@@ -157,7 +157,7 @@
  },
  {
   "id": "balanced-fighter-normal-c",
-  "pose": "She marches stiffly at the viewer, her two-handed flail whipping its spiked iron head over from behind, jaw hanging, milky eyes staring.",
+  "pose": "She marches stiffly at the viewer, war flail held out crosswise before her, its spiked iron head swinging at the viewer, jaw hanging, milky eyes staring.",
   "movement": true,
   "place": "Overcast morning, in light wind, on the muddy main road of an empty village"
  },
@@ -577,7 +577,7 @@
  },
  {
   "id": "support-mage-normal-a",
-  "pose": "He swings back a spade heaped with glowing green earth, stooped and ready to strike, dirt-packed teeth bared at the viewer.",
+  "pose": "He stoops and thrusts his long spade low at the viewer, glowing green earth spilling off its blade, dirt-packed teeth bared, yellow eyes burning.",
   "movement": true,
   "place": "Rainy evening, beside a half-dug grave under a yew tree"
  },

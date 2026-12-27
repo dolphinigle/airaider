@@ -61,13 +61,13 @@
  },
  {
   "id": "heavyweight-normal-c",
-  "pose": "He looms over the viewer with his man-long paddle-bladed club resting across both huge shoulders, a slow snarl baring his teeth.",
+  "pose": "He wades heavily at the viewer, dragging his man-long paddle-bladed club through the water beside him, a slow snarl baring his teeth.",
   "movement": false,
   "place": "At a red, misty sunrise, in the brown shallows below a stilt village"
  },
  {
   "id": "heavyweight-normal-d",
-  "pose": "She bends far back with her huge granite maul hanging behind her, straining to heave it over at the viewer, tusks clenched.",
+  "pose": "She brings her huge granite maul crashing down at the viewer, both arms stretched out before her, straining, tusks clenched.",
   "movement": true,
   "place": "On a bright, cold afternoon, in an old quarry of grey granite blocks"
  },
@@ -79,8 +79,8 @@
  },
  {
   "id": "heavyweight-elite-b",
-  "pose": "She twists with her huge stone axe wound far back to fell the viewer, growling low with her teeth showing.",
-  "movement": true,
+  "pose": "She leans forward over her upright stone axe, its huge head on the ground before her, growling low at the viewer, teeth showing.",
+  "movement": false,
   "place": "In slanting evening light, beside a giant fallen tree in old forest"
  },
  {
@@ -235,8 +235,8 @@
  },
  {
   "id": "sniper-boss-b",
-  "pose": "She whips her long staff sling forward over her shoulder, the slate stone flying at the viewer, looking down aloof.",
-  "movement": true,
+  "pose": "She holds her long staff sling out over the viewer in one hand, its slate stone swaying in the pouch, looking down aloof.",
+  "movement": false,
   "place": "On a cold, bright morning, on a sharp crag above a valley"
  },
  {
@@ -499,8 +499,8 @@
  },
  {
   "id": "frontline-mage-normal-d",
-  "pose": "He coils low to pounce, stone-headed club drawn back in a ring of sharp flying stones, ears flat, hissing at the viewer.",
-  "movement": false,
+  "pose": "He crouches and jabs his club's heavy stone head straight at the viewer, sharp stones wheeling around it, ears back, hissing.",
+  "movement": true,
   "place": "In long evening shadows, on a ledge of cliff houses in red rock"
  },
  {

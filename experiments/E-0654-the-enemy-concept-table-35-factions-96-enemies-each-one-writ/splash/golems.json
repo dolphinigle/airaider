@@ -67,8 +67,8 @@
  },
  {
   "id": "heavyweight-normal-d",
-  "pose": "It holds its broken temple column cocked back over one shoulder with both hands, ready to swing, frowning stonily at the viewer.",
-  "movement": false,
+  "pose": "It shoves forward like a moving wall, its broken temple column held level across its chest in both hands, frowning stonily at the viewer.",
+  "movement": true,
   "place": "In warm late afternoon, in a ruined hill temple among olive trees"
  },
  {
@@ -517,9 +517,9 @@
  },
  {
   "id": "frontline-mage-boss-a",
-  "pose": "It draws an enormous dripping molten greatsword up out of its own smoking crater, furious eye slits glowing down at the viewer.",
+  "pose": "It wades forward and thrusts its enormous molten greatsword point-first at the viewer, lava dripping off the blade, eye slits glowing furiously.",
   "movement": true,
-  "place": "At night, under a smoke-filled sky, on a volcano's black slope."
+  "place": "At night, under a smoke-filled sky, on a volcano's black slope"
  },
  {
   "id": "frontline-mage-boss-b",
