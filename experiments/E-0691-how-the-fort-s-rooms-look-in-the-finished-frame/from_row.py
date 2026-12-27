@@ -27,7 +27,7 @@ def folk(b, t, below):   # the few small people painted at the back of a public 
     global G
     if 'G' not in globals():
         q = I.spec_from_file_location('guests', glob.glob(O.H+'/../E-0648-*/rooms.py')[0]); m = I.module_from_spec(q); q.loader.exec_module(m); G = {(x['b'], x['tier'], x['v'] == 'underground'): (x, m) for x in m.load()}
-    if b == 'Garden' or (b, t, below) == ('Tournament Grounds', 3, True): return ''   # none there: background people are only ever far away, and a garden has no far end
+    if b == 'Garden' or (b, t, below) in (('Tournament Grounds', 3, True), ('Zoo', 1, True)): return ''   # none there, nor in a small den (the Zoo's burrow put them among the pens): background people are only ever far away, and a garden has no far end
     x, m = G.get((b, t, below), (None, None))
     if b == 'Captive Market' and t < 4: return 'Most pens are empty; in the others, behind the bars, only four or five captives in all sit or stand quietly, small in the picture and only part of the background: nondescript, mature, full-grown men and women between thirty and sixty years old, with plain faces, some human, some green-skinned orcs, some elves; the men are bare-chested in plain brown trousers, the women wear plain brown tunics and trousers.'
     return re.sub(r'(?<!only )((?:three or four|five or six) )', r'only \1', x['guests']).replace('Far back, behind all five,', 'Far at the back,').replace('a small group of spectators sits on the benches', CROWD[t-1]).replace('our people', 'the pale figures in the attached picture').replace('good-looking grown adults between twenty and sixty years old', 'good-looking, mature, full-grown adults between thirty and sixty years old') if x and x['guests'] else ''

@@ -34,6 +34,7 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 3. **Say sizes by those people:** grass to the ankles, ferns to the knees, bushes to the chest, a near oak three floors high, a middle tree one and a half; leaves as masses. The far land needs no slice.
 4. **Ground:** the plan is flat brown below the line of the fort's foot. The surface is a thin edge on that line; from there down it is solid earth, dark and calm (pt 3065).
 5. **Summer first. The other seasons are edits of the summer picture:** "every tree and stone keeps its place; only the season changes". They then fade into each other.
+   - **How a strip is asked for (E-0700 round 11, `strips.py`):** near land first, from the accepted picture. For the others code clears away everything that is not the layer and leaves the rest of it grey: "what is painted there is final, paint only the grey". All strips share one canvas, so that at rest they add up to the picture.
 6. **Checks by code:** the magenta share, the ground's line level, the outlines unmoved between seasons (95% or more the same area). Then one cheap look for sizes.
 
 The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, clouds).
@@ -50,6 +51,10 @@ An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a pic
 ## The road behind the Gate
 
 The Gate is open magenta right after its floor (pt 3103). **The road is painted into the near land** (pt 3107): a small, quiet start of a road where the Gate stands, which bends away and is soon lost between the country's own trees or rocks. No road runs through the rest of the panorama, and the land must look whole without the fort too (pt 3106). The Gate never moves, so the road's place is fixed. *(C): close by, a sharper picture of the same road shows through the Gate, with a narrow strip of earth over the floor's edge.* The Taiga's: E-0700 rounds 9 and 10.
+
+## Water (C)
+
+**The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. Winter's own painting may have ice in its place.
 
 ## How the sky works
 

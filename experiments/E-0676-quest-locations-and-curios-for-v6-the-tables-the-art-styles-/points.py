@@ -2,7 +2,7 @@
 """E-0676: Haiku looks at a curio ONCE and gives (1) its steady sources, as the game's own particle system asks (v5/src/web/stage/particles.js), and (2) NEW, for each way in the curio's row, the point the merc's hand,
 weapon or spell touches. Also (3) the ground: the middle, width and depth of the place where it touches the ground, for its shadow (the designer: "many of the shadow placement is wrong, like the cat"; "they can do it in the same haiku check that does particles etc").
 Saved beside the cut picture as <cut>.points.json, checked by code (the points must lie on the thing, the ground at its foot); a wrong answer is asked for once more. points.py <picture id> .. : both states; 'all' = every drawn curio of final/"""
-import json, os, re, subprocess, sys, glob
+import json, math, os, re, subprocess, sys, glob
 from PIL import Image, ImageDraw
 import final as F
 from look import ask
@@ -83,7 +83,9 @@ def mark(c):   # the points drawn on both pictures, to be looked at
     for z in 'ab':
         im = Image.open(f'raw/cuts/{c}{z}.png').convert('RGBA'); j = json.load(open(f'raw/cuts/{c}{z}.points.json')); m = Image.new('RGBA', im.size, (128, 128, 128, 255)); m.alpha_composite(im); d = ImageDraw.Draw(m); g = j.get('ground'); u = max(m.size) / 60
         for h in j.get('hits', []): x, y = h['x'] * m.width, h['y'] * m.height; d.ellipse((x - u, y - u, x + u, y + u), outline=(255, 0, 0, 255), width=4)
-        if g: d.ellipse(((g['x'] - g['w'] / 2) * m.width, (g['y'] - g['h'] / 2) * m.height, (g['x'] + g['w'] / 2) * m.width, (g['y'] + g['h'] / 2) * m.height), outline=(0, 0, 255, 255), width=4)
+        if g:   # tilt (ground_fix.py): a slanted barrier's shadow follows it
+            e = Image.new('RGBA', m.size, (0, 0, 0, 0)); t = g.get('tilt', 0); cx, cy, w, h = g['x'] * m.width, g['y'] * m.height, g['w'] * m.width / math.cos(math.radians(t)), g['h'] * m.height
+            ImageDraw.Draw(e).ellipse((cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2), outline=(0, 0, 255, 255), width=4); m.alpha_composite(e.rotate(-t, center=(cx, cy)))
         m.convert('RGB').save(f'raw/play/mark-{c}{z}.jpg')
 if __name__ == '__main__':
     A = sys.argv[1:]
