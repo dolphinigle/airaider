@@ -4,43 +4,43 @@
   "group": "thrall-crossbow",
   "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-crossbow-2",
-  "name": "Elf tower-burglar thrall",
+  "name": "Elf marsh-fowler thrall",
   "archetypeFamily": "trickster",
-  "twist": "A sly elf burglar who fires hooks and bolts alike and always has another plan.",
-  "personality": "sly, playful, inventive, patient",
-  "expression": "a crooked, knowing half-smile with narrowed eyes",
-  "face": "an adult elf face with cool brown skin, a lean outline, angular cheekbones, a tapered chin, a long slim nose and a wide, curving mouth; pointed ears; narrow yellow-green eyes under sharp slanted brows; a short silver-lilac bob, longer in front than behind",
+  "twist": "A playful elf fowler who teases her guards, hides her plans and shoots when least expected.",
+  "personality": "playful, secretive, patient, clever",
+  "expression": "a warm, teasing closed-lip smile, one brow lifted, eyes bright and knowing",
+  "face": "an adult elf face with cool brown skin, a long oval shape, high smooth cheekbones, a straight fine nose and full curved lips; pointed ears; large bright yellow-green eyes under soft arched brows; russet hair in a short, feathery cut, longer at the nape",
   "body": "slender",
-  "bodyText": "tall and lean with long legs, a narrow waist and a climber's light muscle in the shoulders and arms, smooth cool brown skin",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a modest bust and light muscle in the bare arms, smooth cool brown skin",
   "mark": "",
-  "heightCm": 169,
+  "heightCm": 176,
   "clothingFamily": "skintight",
-  "clothingSubtype": "knitted one-piece with crossed belts",
-  "clothes": "a close faded blackberry one-piece of thick ribbed wool knit, from low rolled collar to ankles, long sleeves pushed up to the elbows, darned at both knees in soot grey; two worn soot-grey hide belts with dull brass buckles crossed low over the waist; soft soot-grey hide climbing shoes; forearms and collarbones showing",
+  "clothingSubtype": "high-cut wool leotard with thigh-high marsh waders",
+  "clothes": "a sleeveless one-piece leotard of thick faded mallard-green wool, scoop-necked with broad shoulder straps, cut high at the leg and darned at one side; a short fan of frayed feather-grey cloth strips behind the waist like a drake's tail; a narrow worn-chestnut hide belt; close, cracked chestnut hide marsh waders to the upper thigh; arms bare",
   "palette": [
    [
-    "faded blackberry",
-    "#57465f"
+    "faded mallard green",
+    "#3f6a5c"
    ],
    [
-    "soot grey",
-    "#4b4a4e"
+    "worn chestnut",
+    "#7a5138"
    ],
    [
-    "dull brass",
-    "#a08848"
+    "feather grey",
+    "#b3b4ae"
    ]
   ],
-  "kit": "a compact dark-wood crossbow loaded with a three-pronged iron grappling hook on thin line, and a few short bolts",
-  "variant": "grappling-hook crossbow",
+  "kit": "a slim wooden fowling crossbow with a light steel bow and a flat belt case of whistling bolts",
+  "variant": "slim fowling crossbow",
   "disposition": "Schemer",
-  "before": "A burglar who robbed rich merchants' towers",
+  "before": "A fowler who made decoys for noble hunts",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A rough hinged iron collar with a short broken chain hanging from its front.",
-  "jobPiece": "a grappling-hook crossbow",
-  "keepsake": "",
-  "work": "Marksman: hooks prize rings off high poles with her line and grapple"
+  "restraint": "A hinged collar of rough dark iron round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a slim fowling crossbow",
+  "keepsake": "a small carved wooden duck on a cord at her belt",
+  "work": "Marksman: launches carved wooden ducks into the air and shoots them down for the crowd"
  }
 ]

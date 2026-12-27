@@ -59,19 +59,19 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Win a Nightmare quest
 1. Win a Nightmare quest with nobody injured
 
-**Healing wounds**: unlocked when it first happens; any order. Appears: the first time somebody comes home hurt.
+**Healing wounds**: unlocked the first time somebody comes home hurt; any order. Appears: the first time somebody comes home hurt.
 "Injured units have decreased attributes."
 - Build the Infirmary. *Build the Mess Hall, Taproom and Wash House first.*
 - Buy the Patient Beds in the Infirmary
 - Heal an injury in the Infirmary
 - Heal an injury with a healing potion
 
-**Defend the fort**: unlocked when it first happens; in order. Appears: when the first raid is announced.
-"Raiders attack your fort. If they win, you lose gold and Morale."
+**Defend the fort**: unlocked when you first reach Prestige rung 6; in order. Appears: when you first reach Prestige rung 6.
+"From now on, raiders sometimes come for your gold. A raid waits on the quest board for four weeks: send a squad to fight it off. If you lose or do nothing, you lose gold and Morale."
 1. Choose a squad to fight the raiders
 1. Beat the raiders
 
-**Runaways**: unlocked when it first happens; any order. Appears: the first time somebody runs away.
+**Runaways**: unlocked the first time somebody runs away; any order. Appears: the first time somebody runs away.
 "Captives and thralls can run away. You have three weeks to catch them."
 - Catch a captive or thrall who ran away
 - Buy an upgrade against escapes. *The Torture Room, Whipping Yard and Guard Post have one each.*
@@ -192,8 +192,8 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - Serve three needs of your mercs
 - Get a merc to level 4
 
-**The first winter**: after Introduction to Morale; in order. Appears: with the event of the first autumn.
-"In winter the Farm makes nothing and the Market is closed."
+**The first winter**: unlocked when your first autumn begins; in order. Appears: when your first autumn begins.
+"Winter comes after autumn and lasts three weeks. The Farm grows no food then, and the Market is closed. Food does not spoil, so fill your stores in autumn."
 1. Store enough food before winter
 1. Get through winter with nobody hungry
 
@@ -394,6 +394,6 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 ## Not taught by a goal
 
 - **Each single building:** Its own page says what it does, who works there and what it makes. A goal that names them would force one way to play.
-- **Raids, weddings, quarrels:** Their own events explain them when they come.
+- **Weddings, quarrels:** Their own events explain them when they come.
 - **Menus and screens:** Found by using them.
 - **The Bestiary:** A collection. It is of no use in play.

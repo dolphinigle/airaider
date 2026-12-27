@@ -4,43 +4,43 @@
   "group": "thrall-crossbow",
   "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-crossbow-2",
-  "name": "Orc perfume-seller thrall",
+  "name": "Orc silk-barge guard thrall",
   "archetypeFamily": "gyaru",
-  "twist": "Perfume, gossip and pretty clothes keep this chatty orc shopkeeper smiling, whatever the day brings.",
-  "personality": "chatty, stylish, friendly, cheerful",
-  "expression": "a bright, glossy smile, one brow playfully raised",
-  "face": "a glamorous adult orc face with light minty-green skin, sculpted cheekbones, a slim nose with a rounded tip, glossy pink lips, two short polished tusks and pointed ears; long-lashed aqua eyes with a touch of pink paint; platinum hair with pink tips in long, glossy waves",
+  "twist": "A chatty orc river guard who loves fine silks and fresh gossip and keeps her barracks mates cheerful.",
+  "personality": "chatty, stylish, cheerful, warm-hearted",
+  "expression": "a bright, open smile, eyes sparkling with fresh gossip",
+  "face": "an adult orc woman's lively, round-cheeked face with bronzed sage-green skin, a short soft nose, full rosy lips, two small neat tusks, pointed ears, long-lashed turquoise eyes; lilac-pink hair in a high ponytail of big glossy curls, two loose strands framing the face",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a trim bare waist and round hips, smooth toned legs, light minty-green skin",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and smooth strong thighs, bronzed sage-green skin",
   "mark": "",
-  "heightCm": 169,
+  "heightCm": 172,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "off-shoulder crop blouse with a short wrap skirt",
-  "clothes": "a faded fuchsia cotton blouse cropped below the bust, lined and firmly banded, with two deep flounces worn off the shoulders, a bare midriff, a short apricot wrap skirt with a frayed edge over snug sky-blue shorts, a mended sky-blue sash and worn apricot sandals; shoulders and legs bare",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a faded orchid silk crop blouse, firmly lined and gathered snug over the bust, its long sleeves flaring wide to frayed hems, a short old-ivory skirt in three ruffled tiers over ivory shorts, one tier patched with orchid silk, scuffed flat marigold cloth slippers; shoulders, midriff and legs bare",
   "palette": [
    [
-    "fuchsia",
-    "#c8478f"
+    "faded orchid",
+    "#b765ad"
    ],
    [
-    "apricot",
-    "#f0b27a"
+    "old ivory",
+    "#eee3c8"
    ],
    [
-    "sky blue",
-    "#8cc3de"
+    "marigold",
+    "#e0a030"
    ]
   ],
-  "kit": "a light wooden crossbow painted with pink roses, and a small hip case of blue-feathered bolts",
-  "variant": "painted light crossbow",
+  "kit": "a crossbow with a curved horn bow and a red-lacquered wooden stock, and a small ivory cloth quiver of short bolts",
+  "variant": "horn-bowed crossbow",
   "disposition": "Cheerful survivor",
-  "before": "A perfume seller in a fashionable city arcade",
+  "before": "A silk-barge guard who travelled between the river markets",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "She wears only a thin cord round her left wrist, tied in a neat bow.",
-  "jobPiece": "a rose-painted light crossbow",
-  "keepsake": "a small pink glass perfume bottle on a cord",
-  "work": "Marksman: pins fluttering ribbons to a board and chats with the front row"
+  "restraint": "A single soft cord is tied loosely round her right ankle.",
+  "jobPiece": "a red-stocked horn crossbow",
+  "keepsake": "a pair of big marigold-enamelled hoop earrings",
+  "work": "Marksman: shoots silk ribbons off a turning wheel and chats with the crowd between shots"
  }
 ]

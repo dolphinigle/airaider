@@ -11,12 +11,12 @@
   "expression": "a still, level gaze with a faint softness at the lips",
   "face": "a narrow, serene adult face with cool dark-brown skin, long smooth cheeks, a straight low-bridged nose, full unsmiling lips and fine lavender-grey brows; pale blue-white eyes; straight lavender-grey hair cut blunt at the shoulders; slim lavender-grey wolf ears",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, a long neck, cool dark-brown skin, a neat lavender-grey wolf tail",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, a long bare neck, cool dark-brown skin on her collarbones and slim forearms, a neat lavender-grey wolf tail",
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "tomb attendant's fitted dress",
-  "clothes": "a bone-white wool tomb attendant's dress fitted close from shoulder to knee, a high ash-black collar and matching cuffs on long narrow sleeves, a straight row of small bone buttons down the front, a narrow dull-cornflower sash, ash-black stockings and flat black shoes; the elbows worn thin, the hem neatly darned",
+  "clothingSubtype": "tomb attendant's bone-barred jacket and flared trousers",
+  "clothes": "a faded bone-white wool tomb attendant's jacket moulded to the waist and ending in a point at the hips, closed by a ladder of flat carved-bone bars across the front, one missing; a shallow collarless neckline, darned elbow-length sleeves; high-waisted ash-black trousers, tight to the knee, then flaring over dull-cornflower pleats; flat black shoes",
   "palette": [
    [
     "bone white",
@@ -38,7 +38,7 @@
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin hemp cord is tied loosely round her throat over the high black collar, with nothing hanging from it.",
+  "restraint": "A thin hemp cord is tied loosely round her bare throat, with nothing hanging from it.",
   "jobPiece": "a small bone-carving knife",
   "keepsake": "",
   "work": "Priest: carves small bone charms for grieving families and hands them over silently"
@@ -48,43 +48,43 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-2",
-  "name": "Wolfkin grave-robber thrall",
+  "name": "Wolfkin false-medium thrall",
   "archetypeFamily": "penitent",
-  "twist": "A sorrowful wolfkin grave robber who accepts her chains and now serves the dead she wronged.",
-  "personality": "remorseful, humble, quiet, honest, resigned",
-  "expression": "lowered, sorrowful eyes and a small, tired smile",
-  "face": "a handsome, square-jawed adult face with light brown skin, hollow cheeks, a slightly arched nose, a soft wide mouth and heavy copper brows; downturned grey-green eyes with faint shadows beneath; long, unkempt dull copper hair, half tied back; dull copper wolf ears",
+  "twist": "A subdued wolfkin, once a false medium, who regrets her lies and now speaks only honestly.",
+  "personality": "remorseful, honest, subdued, gentle, accepting",
+  "expression": "a small, sorrowful smile with lowered, tired eyes",
+  "face": "a soft, heart-shaped adult face with bronze skin, wide cheekbones, a short rounded nose, a tender full mouth and a beauty spot below one eye; soft grey eyes with heavy lashes; faded blue-black hair in a loose, untidy side knot with falling strands; blue-black wolf ears",
   "body": "curvy",
-  "bodyText": "a full bust, a clear waist and round hips, firm bare digger's shoulders and strong forearms, light brown skin, a shaggy, low-hanging dull copper wolf tail",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft shoulders and arms, warm bronze skin, a drooping blue-black wolf tail",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 163,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a low-necked blouse of earth-brown sackcloth slipping off both shoulders, its drawstring neckline showing cleavage and its full sleeves torn open at the elbows, tucked into a long skirt of overlapping dull-sage and silver-grey burial-cloth strips that hang in uneven ragged points above the ankles, clay stains at the knees; feet bare",
+  "clothes": "a dusty-violet poncho cut from an old round-table cloth, its neck slit torn into a deep V that shows cleavage, one ragged point falling to the hips in front and one behind, the open sides baring her waist over a charcoal cloth chest band; full candle-cream bloomers gathered below the knee, spotted with old wax; bare calves and feet",
   "palette": [
    [
-    "grave earth",
-    "#5c4a3d"
+    "dusty violet",
+    "#7d6a8f"
    ],
    [
-    "dull sage",
-    "#93a083"
+    "charcoal",
+    "#38363b"
    ],
    [
-    "old silver",
-    "#a6a5a0"
+    "candle cream",
+    "#e2d5b5"
    ]
   ],
-  "kit": "three floating ancient burial blades of tarnished silver, wrapped in pale green ghost light; a short-handled iron grave spade",
-  "variant": "haunted burial blades",
+  "kit": "a floating ring of cream ghost candles, half-melted, burning with pale violet spirit flames",
+  "variant": "ghost candle ring",
   "disposition": "Resigned",
-  "before": "A grave robber who regrets her thefts",
+  "before": "A false medium who deceived grieving families",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "A rough iron fetter on each bare ankle is joined to the other by a walking chain, and a riveted iron collar round her neck has a short chain hanging down over the front of her blouse.",
-  "jobPiece": "a short-handled iron grave spade",
-  "keepsake": "a plain silver ring on a cord that she means to return",
-  "work": "Priest: lights a candle for each forgotten grave and asks its forgiveness"
+  "restraint": "An iron fetter is locked round each bare ankle with a chain joining the two, and a riveted iron collar sits round her neck with a short chain hanging from its front.",
+  "jobPiece": "a ring of floating ghost candles",
+  "keepsake": "",
+  "work": "Priest: lights a candle for each mourner's dead and passes on only true messages"
  }
 ]

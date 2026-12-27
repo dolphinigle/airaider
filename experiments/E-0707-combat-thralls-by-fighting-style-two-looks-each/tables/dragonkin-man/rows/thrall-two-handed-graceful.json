@@ -4,45 +4,45 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-1",
-  "name": "Dragonkin court-champion thrall",
+  "name": "Dragonkin border-cavalryman thrall",
   "archetypeFamily": "haunted veteran",
-  "twist": "A soft-spoken dragonkin court champion who won many trials by combat and still regrets every victory.",
-  "personality": "quiet, courteous, remorseful, steadfast",
-  "expression": "a tired, steady gaze with a faint, sad frown",
-  "face": "a handsome, careworn adult dragon face with glossy black scales edged in copper, a cream throat, a long, straight, narrow snout, two crossed pale sword cuts on the left cheek, tired deep-amber eyes; long slim horns raked back; smooth sides, no ears, no head hair",
+  "twist": "A kind, tired dragonkin cavalryman who survived a long border war and quietly steadies the captives around him.",
+  "personality": "kind, weary, steady, protective",
+  "expression": "a tired, gentle look with a faint, reassuring smile",
+  "face": "a handsome adult dragon face with burnished copper scales and a smoky brown throat, a long, straight snout, soft grey-blue eyes, the left half-closed under an old pale scar; long straight matt-black horns raked back; smooth sides, no ears; short grey-streaked black hair swept back",
   "body": "hunk",
-  "bodyText": "a tall, trained hunk build, square shoulders, firm chest and abs in cream, glossy black copper-edged scales, a black tail ending in a slim copper blade",
-  "mark": "face scar: two crossed pale sword cuts on the left cheek",
-  "heightCm": 187,
+  "bodyText": "a tall, athletic hunk build, broad shoulders, a firm smoky brown scaled chest and defined abs, burnished copper scales on the back and limbs, a long copper tail ending in a black fur tuft",
+  "mark": "damaged eye: left eye half-closed under an old pale scar",
+  "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "half-plate, enamelled court armour",
-  "clothes": "a closed steel breastplate and shoulder plates enamelled in dusky teal and cream quarters, the enamel chipped to bare steel along the edges, close mail sleeves with a few broken rings, plated thigh guards, fitted cream hose darned at one knee, scuffed steel-capped teal boots",
+  "clothingSubtype": "splinted riding coat",
+  "clothes": "a scuffed faded-heather wool riding coat buckled shut down the front, its chest, belly and back faced with upright riveted splints of worn, dented steel, long close sleeves, flared knee-length skirts with frayed hems, pale-sand riding breeches, scuffed dark hide boots to the knee",
   "palette": [
    [
-    "dusky teal",
-    "#3f6a70"
-   ],
-   [
-    "chipped cream",
-    "#d8ccb0"
+    "faded heather",
+    "#8a7093"
    ],
    [
     "worn steel",
-    "#8a8f94"
+    "#8d9298"
+   ],
+   [
+    "pale sand",
+    "#cdbb98"
    ]
   ],
-  "kit": "a long two-handed estoc with a needle-straight, stiff blade, a plain cross guard and a teal-corded grip",
-  "variant": "two-handed estoc",
+  "kit": "a long two-handed cavalry sabre with a slender curved blade and a pale-sand cord-wrapped grip",
+  "variant": "two-handed cavalry sabre",
   "disposition": "Enduring",
-  "before": "A court champion who fought other people's trials by combat",
+  "before": "A cavalryman who fought through a long border war",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A dark iron manacle is locked on each wrist with a forearm's length of chain joining the two, and a flat riveted iron collar is closed round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "two-handed estoc",
+  "restraint": "Rough rope is tied round each wrist over the coat sleeves with a forearm's length of rope between them, and a broad hinged iron collar is locked round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "long curved two-handed cavalry sabre",
   "keepsake": "",
-  "work": "Gladiator: turns aside a rival's blade and salutes him after the bout"
+  "work": "Gladiator: turns charging rivals aside with long, patient sweeps of his sabre"
  },
  {
   "kind": "thrall",

@@ -95,4 +95,5 @@ if __name__ == '__main__':
     for f in ('embassy_cut.py', 'need_thralls.py'): subprocess.run([sys.executable, f], check=True, stdout=subprocess.DEVNULL)  # done by hand until 2026-12-25; left out, a new run lost them
     import buildings, shutil; os.makedirs('raw/before-buildings', exist_ok=True); [shutil.copy(f'{OUT}{n}.jsonl', 'raw/before-buildings/') for n in ('four', 'one', 'fame')]; buildings.main()  # the buildings' v6 names (E-0666)
     import event_places; event_places.put_in()  # the v6 locations (D-1103 point 2742)
+    p = OUT + 'one.jsonl'; L = [l for l in open(p) if 'The first autumn: how winter works' not in l]; open(p, 'w').writelines(L)  # n0859 is dropped, the goal "The first winter" explains winter (D-1103 point 3186); taken out here, so that no id moves
     import both; both.put_in()  # the Colosseum and the Guild Hall take mercs and thralls (D-1103 point 2876); after everything else, its new events go last

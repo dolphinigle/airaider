@@ -245,7 +245,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | **Prestige** | a standing reached, a rung paid, the grace pool used |
 | **Gold** | rich, broke |
 | **Calendar** | the season, winter, spring, the new year, a holiday (A Holy Day today) |
-| **Region and world** | the fort's biome, one or a pair ("the fort's biome: forest or taiga"); a region's danger or boon. Nothing finer about the fort's surroundings: the game holds only its biome (point 1489, the designer: ""forest by the base" etc not good, its not usable. the only thing we have is fort biome. fort biome can be used instead. can also be (biome is either A or B) if needed.") |
+| **Region and world** | the fort's biome (13, and the Wasteland from pt 3181), one or a pair ("the fort's biome: forest or taiga"); a region's danger or boon. Nothing finer about the fort's surroundings: the game holds only its biome (point 1489, the designer: ""forest by the base" etc not good, its not usable. the only thing we have is fort biome. fort biome can be used instead. can also be (biome is either A or B) if needed.") |
 | **Factions** | a faction's favour with the company, a standing, in debt; two factions' relation, each of the six shapes (War, Military alliance, Trade war, Trade alliance, Cold war, Intelligence alliance); a unit whose people's faction is in one (point 1488, the designer: "btw also add faction relationship as possible trigger too") |
 | **Captives and thralls** | held, how many, a conversion running, an escape |
 | **Chains** | an earlier event remembered in the chronicle (a feud that grows, a couple who marry) |
@@ -310,9 +310,9 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 
 What surely follows from what the player did or the week brought: a building stands, two units fall in love, somebody comes home hurt. **A small line in the newspaper; a click opens its picture and text. No effect and no reward** ("its just for newspaper"), and never in the week's event slot. **Each has a rarity, and the paper puts the rarest on top.** All variations of a kind are seen before one comes twice. A thing gets variations by how often the player meets it; a rare one gets one. The rows, their numbers and rarities: `small.py` in E-0553. A wound's text never names the body part (one set a star tier, from 2★). **Last week's quest** is small news too: one text a location, over a random room background of that location, with the squad's sprites. **Side quests done** are small news: a loan, by its skill; goods delivered, by who made them; a captive handed over to a buyer (a plain sale is not). **A high rarity is for the rare and the actionable** (a raid about to land); what happens every week is 1★, last week's quest too, however hard it was.
 
-### Events that teach the game (points 2012, 2013)
+### No events that teach the game (point 3186)
 
-**The first autumn** has its own event, once a game, in autumn's first week: it tells the player how winter works (the Farm grows no food and the Market is shut, for three weeks), in the words of the fort's own people. The designer thinks the whole tutorial will come as events too; that is designed later (FT-084).
+**Tutorial events are deprecated: the goals teach the game** ([goals.md](goals.md); the designer, 2026-12-28: "tutorial events are deprecated in favor of goals"). Write none. The first autumn's own event (point 2012) is dropped with them: the goal "The first winter" opens in the first autumn instead and explains winter. An event still says in its own words what has just happened to the player (a raid, a debt), as any event does.
 
 ### How events are made now (E-0553)
 

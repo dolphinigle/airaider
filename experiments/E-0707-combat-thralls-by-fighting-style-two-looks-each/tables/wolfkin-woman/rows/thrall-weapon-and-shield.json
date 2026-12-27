@@ -48,43 +48,43 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Wolfkin granary-guard thrall",
+  "name": "Wolfkin lock-keeper thrall",
   "archetypeFamily": "earnest hard worker",
-  "twist": "A dependable wolfkin granary guard who arrives early for every training and thanks her teachers warmly.",
-  "personality": "diligent, dependable, grateful, cheerful",
-  "expression": "a bright, attentive smile with eager eyes",
-  "face": "a grown woman's round-cheeked, open face with golden tan skin, a short straight nose, a soft wide mouth and a firm little chin; clear green eyes under neat chestnut brows; chestnut hair in one thick braid over the shoulder; upright chestnut wolf ears",
+  "twist": "A keen wolfkin canal lock keeper who learns each new drill gladly and teaches it to newcomers.",
+  "personality": "keen, diligent, helpful, cheerful",
+  "expression": "a bright, attentive smile with wide-awake eyes",
+  "face": "a grown woman's fresh, square-cheeked face with freckled tan skin, a short straight nose, a neat firm chin and a wide, friendly mouth; bright blue eyes under tidy red-brown brows; a short red-brown bob held back by a rope-tan cloth band; red-brown wolf ears",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms, golden tan skin; a well-brushed chestnut wolf tail",
+  "bodyText": "a compact hourglass figure with a full bust, firm waist, round hips and capable, toned arms, freckled tan skin; a full red-brown wolf tail",
   "mark": "",
-  "heightCm": 167,
+  "heightCm": 169,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "breastplate and mail sleeves over a guard tunic",
-  "clothes": "a plain, smooth steel breastplate, dented and dulled, buckled shut over a faded leaf-green town guard tunic with a pleated skirt to mid-thigh; riveted mail sleeves ending at the elbow with a few rings missing, forearms bare; a broad buff cloth belt, snug buff breeches patched at one knee, sturdy brown ankle boots",
+  "clothingSubtype": "ridged breastplate with a hooped-steel skirt",
+  "clothes": "a dented steel breastplate shut from collarbones to waist, its front worked into sharp upright ridges, with a flared skirt of overlapping steel hoops to mid-thigh; beneath it a faded canal-teal padded shirt, its long sleeves patched in rope tan; close rope-tan breeches and scuffed brown knee boots",
   "palette": [
    [
-    "leaf green",
-    "#6d9148"
+    "canal teal",
+    "#4b8583"
    ],
    [
-    "dull steel",
-    "#8e949a"
+    "worn steel",
+    "#8b9197"
    ],
    [
-    "buff",
-    "#cdb98f"
+    "rope tan",
+    "#bfa67c"
    ]
   ],
-  "kit": "a one-handed iron war hammer with an ash handle and a tall, curved leaf-green wooden shield",
-  "variant": "war hammer and tall shield",
+  "kit": "a straight basket-hilted backsword and a teardrop-shaped wooden shield with a worn steel rim",
+  "variant": "backsword and teardrop shield",
   "disposition": "Earnest worker",
-  "before": "A guard at a busy town granary",
+  "before": "A lock keeper who worked the canal gates",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "a plain dark iron cuff on each bare wrist, the two cuffs separate with no chain between them",
-  "jobPiece": "a war hammer and tall curved shield",
+  "restraint": "a plain iron cuff on each wrist, the two cuffs separate, with no chain between them",
+  "jobPiece": "backsword and teardrop-shaped shield",
   "keepsake": "",
-  "work": "Gladiator: holds her shield firm against three challengers and thanks each one afterwards"
+  "work": "Gladiator: stops a charge with her shield and answers with a quick, well-practised cut"
  }
 ]

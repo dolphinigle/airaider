@@ -4,46 +4,46 @@
   "group": "thrall-melee-unorthodox",
   "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-melee-unorthodox-1",
-  "name": "Elf column-builder thrall",
+  "name": "Elf beacon-keeper thrall",
   "archetypeFamily": "stoic warrior",
-  "twist": "A silent elf column builder who meets heavy work and long bouts with the same steady calm.",
-  "personality": "silent, calm, enduring, dependable",
-  "expression": "a level, unmoved gaze with closed lips",
-  "face": "tawny skin, pointed ears; dark-blond hair drawn back into one thick back-length braid; steady pale-grey eyes under heavy level brows; a square clean-shaven jaw, a straight strong nose, firm closed lips; a broad pale slash scar from the right cheekbone to the jaw",
+  "twist": "A silent elf beacon keeper who bears long nights and hard bouts with the same steady patience.",
+  "personality": "silent, patient, steadfast, watchful",
+  "expression": "a calm, steady gaze with a firmly closed mouth",
+  "face": "deep olive-tan skin, pointed ears; short, thick dark-teal hair swept back from the brow; a short boxed dark-teal beard, broken on the left by an old smooth burn over cheek and jaw; steady amber eyes under heavy straight brows, a strong straight nose",
   "body": "bara",
-  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick corded arms and powerful thighs, tawny skin",
-  "mark": "face scar: a broad pale slash from the right cheekbone to the jaw",
-  "heightCm": 194,
+  "bodyText": "massive bara build, broad heavy chest, sculpted abs, very thick shoulders and forearms, strong thighs and calves, deep olive-tan skin",
+  "mark": "face scar: an old smooth burn over the left cheek and jaw",
+  "heightCm": 191,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with trousers",
-  "clothes": "tight dust-blue canvas work trousers laced open down both outer thighs with dull-ochre cord, thick marble-white quilted pads stitched over the knees, one pad split at the seam; a flat dull-ochre cloth belt with nothing hanging from it; scuffed dust-blue canvas work boots; bare chest, bare abs and bare arms",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "faded storm-blue knitted wool sleeves joined only by a narrow band across the shoulders, darned at the elbows and singed at the cuffs; bare chest and belly; snug knee-length lamp-black wool breeches, held by a flat ember-orange cloth belt with nothing hanging from it; bare calves, scuffed low black shoes",
   "palette": [
    [
-    "dust blue",
-    "#71889a"
+    "faded storm blue",
+    "#4f6a86"
    ],
    [
-    "marble white",
-    "#dedbd2"
+    "lamp black",
+    "#2b2a2d"
    ],
    [
-    "dull ochre",
-    "#a98444"
+    "ember orange",
+    "#c8693a"
    ]
   ],
-  "kit": "a huge pair of two-handed iron stone-lifting tongs with long handles and heavy curved jaws",
-  "variant": "stone-lifting tongs",
+  "kit": "a heavy iron beacon basket of glowing embers fixed on a thick, shoulder-high iron pole",
+  "variant": "iron beacon basket",
   "disposition": "Enduring",
-  "before": "A builder who raised marble columns for elven temples",
+  "before": "A beacon keeper on a lonely sea cliff",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "Thick rope is wound tight round his bare chest, the muscle swelling between the coils, a riveted iron collar sits round his neck, its front smooth and plain all the way round, and iron fetters joined by a short chain hold his ankles over the boots.",
-  "jobPiece": "huge iron stone-lifting tongs",
+  "restraint": "Thick, rough iron bracers clamp round both powerful forearms, joined by a long heavy chain, a riveted iron collar sits round his neck, its front smooth and plain, and iron fetters on both ankles are linked by a short chain.",
+  "jobPiece": "iron beacon basket on a pole",
   "keepsake": "",
-  "work": "Gladiator: clamps enemy weapons in his great tongs and wrenches them away",
-  "lowerGarment": "tight dust-blue canvas work trousers laced open down both outer thighs"
+  "work": "Gladiator: drives challengers back with slow, wide sweeps of his glowing beacon basket",
+  "lowerGarment": "snug knee-length lamp-black wool breeches"
  },
  {
   "kind": "thrall",

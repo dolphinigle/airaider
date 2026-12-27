@@ -4,43 +4,43 @@
   "group": "thrall-fae",
   "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fae-2",
-  "name": "Elf fairy-bargain broker thrall",
+  "name": "Elf ball-hostess thrall",
   "archetypeFamily": "schemer",
-  "twist": "A smooth-talking elf bargain broker who trades favours with fairies and always comes out ahead.",
-  "personality": "shrewd, charming, patient, calculating",
-  "expression": "a pleasant closed-lip smile, one brow slightly raised, sharp watchful eyes",
-  "face": "a sleek, long adult elf face with pointed ears, golden-brown skin, high slanting cheekbones, a slim straight nose, neat pointed chin and full copper-brown lips; clever, narrow emerald eyes under fine arched brows; caramel hair in a low twisted knot, one long front lock falling past the jaw",
+  "twist": "A graceful elf ball hostess who smiles at everyone, remembers every secret and plans with patience.",
+  "personality": "gracious, observant, patient, calculating",
+  "expression": "a polished, pleasant smile with cool, measuring eyes",
+  "face": "a refined adult elf face with pointed ears, light olive skin, high cheekbones, a slim straight nose and a neat pointed chin; clever emerald eyes under slender arched brows; pale turquoise hair pinned in a smooth side twist, one long lock falling free",
   "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth golden-brown skin on her bare shoulders, arms and the outer sides of her legs",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, elegant bare shoulders and light muscle under smooth light olive skin",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 175,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder blouse with slit silk trousers",
-  "clothes": "a faded leaf-green silk blouse off both shoulders, its lined bodice straight across the bust, its short sleeves cut in overlapping pointed petals, frayed at the tips; a high, wide dull-copper waistband laced in front; full, flowing faded-marigold silk trousers, slit along both outer legs from mid-thigh to gathered ankle cuffs; scuffed dull-copper cloth slippers",
+  "clothingSubtype": "keyhole-neck ball gown",
+  "clothes": "a faded periwinkle silk ball gown with a high halter collar, a boned bodice with a small keyhole neckline and bare shoulders, tarnished old-silver embroidery at the waist, a layered skirt cut to mid-thigh in front and trailing behind with a frayed hem, and scuffed dull-wine satin slippers",
   "palette": [
    [
-    "faded marigold",
-    "#c29a4b"
+    "faded periwinkle",
+    "#7f86b5"
    ],
    [
-    "leaf green",
-    "#64805a"
+    "old silver",
+    "#a7a9ad"
    ],
    [
-    "dull copper",
-    "#9a6a4a"
+    "dull wine",
+    "#713f4e"
    ]
   ],
-  "kit": "a handful of glowing fairy-gold coins, each stamped with a plain leaf, that float and circle on trails of golden glamour dust",
-  "variant": "fairy-gold coins",
+  "kit": "an old-silver glamour mask on a short handle, circled by small dancing fairies in pale violet light",
+  "variant": "fairy glamour mask",
   "disposition": "Schemer",
-  "before": "A broker who arranged bargains with fairies",
+  "before": "A hostess of masked balls for the nobility",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin rope belt is tied round her waist over the copper waistband, with one small, plain, blank wooden tag hanging from it at the side.",
-  "jobPiece": "glowing fairy-gold coins",
+  "restraint": "A single thin cord is knotted round her bare right ankle.",
+  "jobPiece": "hand-held glamour mask",
   "keepsake": "",
-  "work": "Priest: trades fairy-gold coins at the altar for small blessings from the fair folk"
+  "work": "Priest: welcomes worshippers by name while her fairies light the altar candles"
  }
 ]

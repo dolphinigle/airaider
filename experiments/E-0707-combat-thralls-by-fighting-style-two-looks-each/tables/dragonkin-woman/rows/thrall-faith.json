@@ -4,44 +4,44 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-1",
-  "name": "Dragonkin wedding-blesser thrall",
+  "name": "Dragonkin harvest-priestess thrall",
   "archetypeFamily": "sweetheart",
-  "twist": "Loving by nature, this dragonkin wedding blesser prays for her household as tenderly as for any bride.",
-  "personality": "loving, tender, faithful, quietly strong",
-  "expression": "a warm, loving smile with softly shining eyes",
-  "face": "a long, gentle adult face with light rosy-brown skin, softly defined cheekbones, a slightly rounded nose and curved full lips; gentle fern-green eyes with slit pupils; rose-gold hair in a soft half-up braid, wavy to the waist; smooth blush-ivory horns with gold tips",
+  "twist": "Tender and patient, this dragonkin harvest priestess loves her new household and prays for everyone in it.",
+  "personality": "tender, patient, devoted, quietly strong",
+  "expression": "a warm, loving smile with soft, attentive eyes",
+  "face": "an oval adult face with sun-warmed light brown skin, full cheeks, a rounded nose and full rosy lips; gentle dark-brown eyes with slit pupils; wheat-blonde hair in a thick braid wound round her head, soft wisps at the temples; smooth golden-brown horns curving back",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips; light rosy-brown skin, a heavy rose-gold dragon tail covered in scales with small rounded plates",
+  "bodyText": "a soft hourglass figure, full bust, round hips; light brown skin; heavy cornflower-blue dragon tail covered in scales, with a wheat-gold fur tuft",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-backed ceremonial dress with side slit",
-  "clothes": "a faded blush silk ceremonial dress with a soft low neckline over a firm lined bodice, an open back crossed by two soft-fern ribbons, long close sleeves of worn old lace, and a flowing ankle-length skirt slit to mid-thigh at one side, its lace hem frayed and neatly mended; flat blush silk shoes",
+  "clothingSubtype": "bare-backed pinafore gown with rib cutouts",
+  "clothes": "a faded cornflower linen pinafore gown with a firm, square-necked bodice on broad shoulder straps, its back bare to the waist, with curved cutouts at the ribs; a full calf-length skirt in three gathered tiers, edged in wheat-gold braid, one tier patched in dull poppy, the hem frayed; flat straw cloth shoes",
   "palette": [
    [
-    "faded blush",
-    "#d3a59d"
+    "faded cornflower",
+    "#7088b5"
    ],
    [
-    "old lace",
-    "#e0d5bf"
+    "wheat gold",
+    "#c9a95f"
    ],
    [
-    "soft fern",
-    "#7f9372"
+    "dull poppy",
+    "#b0524a"
    ]
   ],
-  "kit": "a very long blessed wedding veil of old lace that hardens into a shield or binds like rope",
-  "variant": "blessed wedding veil",
+  "kit": "a blessed sheaf of golden wheat bound with dull-poppy ribbon to a short wooden staff",
+  "variant": "wheat-sheaf staff",
   "disposition": "Devoted",
-  "before": "A village blesser who prayed at weddings",
+  "before": "A harvest priestess who blessed the village fields",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a long blessed wedding veil",
-  "keepsake": "a dried myrtle sprig pinned in her hair",
-  "work": "Priest: blesses kneeling couples by laying her long veil gently over their joined hands"
+  "jobPiece": "a blessed wheat-sheaf staff",
+  "keepsake": "a small plaited-straw brooch",
+  "work": "Priest: blesses baskets of bread with her wheat sheaf before the household eats"
  },
  {
   "kind": "thrall",

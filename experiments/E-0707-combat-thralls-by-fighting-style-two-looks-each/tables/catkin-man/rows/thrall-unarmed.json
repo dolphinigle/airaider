@@ -50,45 +50,45 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Catkin stable-master thrall",
+  "name": "Catkin cooper thrall",
   "archetypeFamily": "daddy",
-  "twist": "A fatherly catkin stable master who bears hard days calmly and watches over every frightened captive.",
-  "personality": "fatherly, calm, enduring, protective",
-  "expression": "a tired, reassuring smile with steady eyes",
-  "face": "a rugged, handsome adult orange tiger face with warm orange fur, black stripes across the brow, a broad white muzzle, a pink nose and gentle hazel eyes; thick brown hair swept back from his brow and a short brown chin beard",
+  "twist": "A fatherly, plain-spoken catkin cooper who takes hard days in his stride and fights with steady strength.",
+  "personality": "fatherly, steady, plain-spoken, enduring",
+  "expression": "a calm, level gaze with a faint, reassuring smile",
+  "face": "a rugged adult lion face, deep brown-gold fur, a pale tan muzzle and chin, a broad dark-brown nose, a solid square jaw, heavy level brows, steady hazel eyes; a full dark-chestnut mane brushed back from the brow and falling to his shoulders",
   "body": "musclegut",
-  "bodyText": "big, powerful musclegut furry build, heavy chest and thick forearms, a big round belly, warm orange striped fur, a white furry chest and belly, a thick striped tail",
+  "bodyText": "big, powerful musclegut furry build, thick arms, heavy chest and a big round belly, deep brown-gold fur, a pale tan furry belly, a long dark-tufted tail",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 188,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with breeches",
-  "clothes": "two broad faded-red cloth shoulder braces, one darned at the shoulder, running down either side of his bare chest and belly to button at the waist; snug worn-fawn wool riding breeches with rubbed boot-brown patches inside the knees, scuffed boot-brown riding boots to the knee, arms and shoulders bare",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "snug ankle-length wool hose in broad faded-oak-green and pale-barley stripes, worn low under the bare round belly and patched at one knee, a flat cask-brown waistband with nothing hanging from it, thick quilted cask-brown forearm guards with frayed stitching, bare feet, chest, belly and shoulders bare",
   "palette": [
    [
-    "faded red",
-    "#a04a42"
+    "faded oak green",
+    "#566b4c"
    ],
    [
-    "worn fawn",
-    "#b39468"
+    "pale barley",
+    "#d3c08f"
    ],
    [
-    "boot brown",
-    "#56402f"
+    "cask brown",
+    "#6e4a30"
    ]
   ],
-  "kit": "no weapon, his big bare hands and thick forearms for broad swings and firm headlocks",
-  "variant": "forearms and headlocks",
+  "kit": "no weapon, broad bare hands for strong waist locks and heavy backward throws",
+  "variant": "waist-lock wrestling",
   "disposition": "Enduring",
-  "before": "A stable master at a busy coaching inn",
+  "before": "A cooper who taught his sons the trade",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A heavy hinged dark iron collar closes round his thick neck, its front smooth and plain all the way round.",
-  "jobPiece": "his bare hands and forearms",
-  "keepsake": "a small brass harness buckle on a cord",
-  "lowerGarment": "snug worn-fawn wool riding breeches with rubbed boot-brown patches inside the knees",
-  "work": "Gladiator: holds a raging opponent in a firm headlock until he calms down"
+  "restraint": "A riveted dark iron cuff sits on each thick wrist, just below the forearm guards, the two not joined and carrying no chain.",
+  "jobPiece": "bare hands",
+  "keepsake": "",
+  "lowerGarment": "snug ankle-length wool hose in broad faded-oak-green and pale-barley stripes",
+  "work": "Gladiator: lifts armoured rivals by the waist and throws them onto the sand"
  }
 ]

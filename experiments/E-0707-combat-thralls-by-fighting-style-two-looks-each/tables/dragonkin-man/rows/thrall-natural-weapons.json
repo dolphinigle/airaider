@@ -50,44 +50,44 @@
   "group": "thrall-natural-weapons",
   "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-natural-weapons-2",
-  "name": "Dragonkin river-pilot thrall",
+  "name": "Dragonkin well-digger thrall",
   "archetypeFamily": "genki",
-  "twist": "A loud, sunny dragonkin river pilot who greets every captive each morning and cheers their smallest wins.",
-  "personality": "sunny, loud, friendly, tireless",
-  "expression": "a huge, bright, open grin",
-  "face": "a lively, handsome adult dragon face with sky-blue scales striped in navy, a white jaw and throat, a medium, smooth snout with a wide mouth, sparkling yellow eyes; light horns swept back; short tousled coral hair between them; smooth sides to his head, no ears",
+  "twist": "A bright, talkative dragonkin well digger who makes friends with everyone and never seems to run out of energy.",
+  "personality": "cheerful, talkative, friendly, tireless",
+  "expression": "a wide, sunny grin with bright, eager eyes",
+  "face": "a lively, handsome adult dragon face with bright leaf-green scales, yellow stripes across the cheeks, a cream lower jaw and throat, a broad, smooth snout, sparkling violet eyes; short smooth upswept horns; smooth sides to his head, no ears; no head hair: smooth scales over his crown",
   "body": "hunk",
-  "bodyText": "an athletic hunk build, broad swimmer's shoulders, white chest and firm abs, sky-blue scales with navy stripes, a long blue tail ending in a wide navy fin fan",
+  "bodyText": "a compact, athletic hunk build, strong shoulders and forearms, a cream scaled chest and firm abs, yellow-striped leaf-green back and limbs, a sturdy green tail with a spade-shaped tip",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 178,
   "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with short breeches, boatman",
-  "clothes": "snug faded-tangerine cotton boatman's breeches cut short at mid-thigh, sun-bleached along the seams and patched in river navy on one hip, a wide belt of chunky tan cork floats strung on navy cord round his waist, several floats chipped, chest, arms and legs bare, bare clawed feet",
+  "clothingSubtype": "bare-chested with wide trousers",
+  "clothes": "chest, belly and arms bare above a broad cloth waistband striped in brick pink and dry sand, wound flat and frayed along one edge, very wide faded-turquoise cotton trousers billowing over the thighs and gathered at the calf, one knee patched in dry-sand cloth, bare shins and clawed feet",
   "palette": [
    [
-    "faded tangerine",
-    "#d08a4e"
+    "faded turquoise",
+    "#5fa39f"
    ],
    [
-    "cork tan",
-    "#b89468"
+    "brick pink",
+    "#b9705f"
    ],
    [
-    "river navy",
-    "#40566f"
+    "dry sand",
+    "#d6c08f"
    ]
   ],
-  "kit": "no weapon in hand, only his powerful water-jet breath and his own sweeping finned tail",
-  "variant": "water-jet breath",
+  "kit": "his own roaring sandstorm breath, a swirling blast of golden sand, and his broad, strong digging claws",
+  "variant": "sandstorm breath",
   "disposition": "Cheerful survivor",
-  "before": "A pilot who steered boats through river rapids",
+  "before": "A well digger who found water for desert villages",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A braided cord is tied round his right ankle.",
-  "jobPiece": "water-jet breath and finned tail",
-  "keepsake": "a small red-and-white painted cork float on a cord round his neck",
-  "work": "Gladiator: knocks two rivals off their feet with one roaring water jet"
+  "restraint": "A thin plaited cord is tied round his left ankle, with no iron and no chain.",
+  "jobPiece": "his own sandstorm breath and digging claws",
+  "keepsake": "a small dented copper drinking cup, hung from the side of the waistband on a short cord",
+  "work": "Gladiator: blows a roaring sandstorm across the arena and waves happily to the stands"
  }
 ]

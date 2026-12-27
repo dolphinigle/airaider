@@ -12,7 +12,7 @@ def strip(f, w): im = Image.open(f).convert('RGBA'); s = im.width/2332; return i
 if sys.argv[1] == 'ask':
     w, h = 1942, 809; t = strip(sys.argv[2], w); B = Image.new('RGB', (w, h), tuple(int(v) for v in np.asarray(t).reshape(-1, 3).mean(0)*.9)); B.paste(t, (0, 0)); B.save(f'raw/earth/{sys.argv[3]}-ask.png'); print(t.size, B.getpixel((5, 700)))
 elif sys.argv[1] == 'asks':
-    B = Image.open(sys.argv[3]).convert('RGB').resize((1942, 809), Image.LANCZOS); t = strip(sys.argv[2], 1942); y = round(GAP*1942/2332); B.paste((255, 0, 255), (0, 0, 1942, y)); B.paste(t, (0, 0)); B.save(f'raw/earth/{sys.argv[4]}-ask.png'); print(t.size, 'empty down to', y)
+    B = Image.open(sys.argv[3]).convert('RGB'); B = B if B.width > 3000 else B.resize((1942, 809), Image.LANCZOS); w = B.width; t = strip(sys.argv[2], w); y = round(GAP*w/2332); B.paste((255, 0, 255), (0, 0, w, y)); B.paste(t, (0, 0)); B.save(f'raw/earth/{sys.argv[4]}-ask.png'); print(t.size, 'empty down to', y)
 elif sys.argv[1] == 'askp':
     S = Image.open(sys.argv[3]).convert('RGB'); w, h = S.size; D = np.asarray(Image.open(sys.argv[2]).convert('RGB').resize((w, h), Image.LANCZOS), float); k = np.clip((np.arange(h)*2332/w-GAP)/60, 0, 1)[:, None, None]; Image.fromarray((D*(1-k)+np.asarray(S, float)*k).astype('uint8')).save(f'raw/earth/{sys.argv[4]}-ask.png')
 else:

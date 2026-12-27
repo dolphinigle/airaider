@@ -4,87 +4,87 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-1",
-  "name": "Dragonkin fossil-collector thrall",
+  "name": "Dragonkin shadow-puppeteer thrall",
   "archetypeFamily": "otaku / NEET",
-  "twist": "Ancient creatures delight this withdrawn dragonkin fossil collector, who forgets to be nervous while explaining their bones.",
-  "personality": "shy, studious, curious, gentle, easily absorbed",
-  "expression": "a bashful, sidelong look with a faint blush and a small smile",
-  "face": "a delicate, long adult face with pale sallow-beige skin, a narrow nose, soft thin lips and light shadows under large hazel eyes with slit pupils; round wire spectacles; long, tangled dull petrol-blue hair pushed behind her ears; slender, smooth fossil-cream horns curving back",
+  "twist": "Bashful with people, this dragonkin shadow-puppet maker talks happily for hours about old plays and their heroes.",
+  "personality": "bashful, imaginative, knowledgeable, warm-hearted",
+  "expression": "a timid, lopsided smile with an eager gleam behind her spectacles",
+  "face": "a narrow, fine-boned adult face with pale sallow skin, a pointed chin, a long straight nose and thin, soft lips; large golden-brown eyes with slit pupils behind round spectacles; long, straight ink-black hair half hiding one eye; slender ochre horns curving back",
   "body": "slender",
-  "bodyText": "a tall, willowy build with long legs and a narrow waist; pale sallow-beige skin, a long petrol-blue dragon tail covered in scales, heavy at the base, with bony plates",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; pale sallow skin, a long ink-blue dragon tail covered in scales, heavy at the base, with small bony plates",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 179,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a huge dust-brown wool shawl-poncho draped from neck to knees in one wide bell shape, pinned shut at the throat with a plain bone pin, a broad fossil-cream band and long, tangled fringe round its edge; beneath it a plain dull-petrol sackcloth underdress with long, narrow sleeves and a frayed ankle hem, flat cloth shoes",
+  "clothes": "a boxy, calf-length coat pieced from faded ink-blue theatre curtain, tied shut down the front with paper-cream tapes, its square patches in different blues and its sleeves hanging past the wrists; a thick lamplight-ochre scarf wound round the neck, loose cream trousers with frayed cuffs and soft cloth shoes; only the face and fingertips show",
   "palette": [
    [
-    "quarry dust",
-    "#9b866c"
+    "faded ink blue",
+    "#46506e"
    ],
    [
-    "fossil cream",
-    "#d2c6a8"
+    "lamplight ochre",
+    "#c1994f"
    ],
    [
-    "dull petrol",
-    "#41606b"
+    "paper cream",
+    "#d9cdb0"
    ]
   ],
-  "kit": "floating, pale blue ghostly bones of ancient sea beasts: a long-jawed skull, curved ribs and paddle-shaped fins",
-  "variant": "ghostly sea-beast bones",
+  "kit": "a handful of small, flat, cut-hide shadow puppets on thin rods, moved by wisps of pale ghost light",
+  "variant": "haunted shadow puppets",
   "disposition": "Shy",
-  "before": "A fossil collector who lived among her cabinets",
+  "before": "A shadow-puppet maker with a small lantern theatre",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "floating ghostly sea-beast bones",
-  "keepsake": "a small spiral fossil on a cord, worn over her shawl",
-  "work": "Priest: arranges holy relics in their cases, whispering each bone's story to visitors"
+  "jobPiece": "small haunted shadow puppets",
+  "keepsake": "a small brass puppet pin",
+  "work": "Priest: tells worshippers the old spirit tales with shadow puppets and altar light"
  },
  {
   "kind": "thrall",
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-2",
-  "name": "Dragonkin ghost-perfumer thrall",
+  "name": "Dragonkin matchmaker thrall",
   "archetypeFamily": "schemer",
-  "twist": "Sweet words and patient plans serve this elegant dragonkin perfumer, who keeps useful ghosts in her bottles.",
-  "personality": "charming, calculating, patient, elegant, observant",
-  "expression": "a sweet, closed-lip smile with knowing, half-lidded eyes",
-  "face": "a refined adult face with smooth almond skin, sculpted cheekbones, a slim, gently arched nose and full rose-brown lips; knowing rose-gold eyes with slit pupils; glossy amethyst hair in an elaborate low chignon, one long curl falling free; polished dark-amethyst horns sweeping back",
+  "twist": "Gracious and persuasive, this dragonkin matchmaker learns what everyone wants and quietly turns it to her advantage.",
+  "personality": "gracious, persuasive, observant, calculating",
+  "expression": "a gracious, closed-lip smile with knowing, half-lidded eyes",
+  "face": "a smooth, rounded adult face with light olive skin, a slim arched nose and full rose lips; knowing topaz eyes with slit pupils under fine brows; deep ink-green hair in a full, soft upsweep, one long curl over her shoulder; polished antique-gold horns sweeping back",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist and wide, rounded hips; smooth almond skin, a thick peacock-green dragon tail covered in smooth scales, heavy at the base",
+  "bodyText": "a very full bust, soft waist, wide hips and thighs; light olive skin; thick rosewood-red dragon tail covered in smooth scales, heavy at the base",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 176,
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-backed silk blouse with cleavage window and wide trousers",
-  "clothes": "a softly draped smoky-amethyst silk blouse, high at the neck with a teardrop cleavage window, its back open to the waist and its full sleeves gathered at the elbow, rubbed thin along the folds; tucked into very wide, high-waisted, pleated trousers of faded peacock-green silk with an antique rose-gold braid waistband and scuffed hems, green slippers",
+  "clothingSubtype": "off-shoulder bustle gown with keyhole neckline",
+  "clothes": "a faded rosewood damask bustle gown, its boned bodice cut with a keyhole neckline and tight elbow sleeves set below the bare shoulders; the skirt raised to the knee in front and gathered behind into a full bustle with tarnished antique-gold fringe, one seam darned; ink-green stockings and scuffed buttoned ankle boots",
   "palette": [
    [
-    "faded peacock green",
-    "#2f6f63"
+    "faded rosewood",
+    "#94525a"
    ],
    [
-    "smoky amethyst",
-    "#7a6590"
+    "antique gold",
+    "#b3975c"
    ],
    [
-    "antique rose-gold",
-    "#b88a72"
+    "ink green",
+    "#2f4a43"
    ]
   ],
-  "kit": "three cut-glass perfume bottles with rose-gold stoppers, a pale violet ghost curling like scented mist from one",
-  "variant": "ghost perfume bottles",
+  "kit": "a haunted oval portrait in a carved gold frame, its pale ghost reaching out to the waist",
+  "variant": "haunted portrait",
   "disposition": "Schemer",
-  "before": "A perfumer who supplied a city's rich widows",
+  "before": "A matchmaker who arranged marriages between noble families",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A slim, plain iron bracelet is locked round each of her bare wrists, with no chain between them.",
-  "jobPiece": "ghost-filled perfume bottles",
-  "keepsake": "",
-  "work": "Priest: anoints wealthy worshippers with scented oil, gently drawing out their secrets"
+  "restraint": "A thin hinged iron collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a haunted oval portrait",
+  "keepsake": "two linked silver rings on a cord",
+  "work": "Priest: ties red cords round couples' joined hands while her portrait ghost witnesses"
  }
 ]

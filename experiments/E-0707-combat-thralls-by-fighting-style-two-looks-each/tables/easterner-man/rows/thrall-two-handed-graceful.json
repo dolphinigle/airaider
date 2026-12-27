@@ -4,47 +4,47 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Japanese exiled-prince thrall",
+  "name": "Japanese sword-keeper count thrall",
   "archetypeFamily": "aloof prince",
-  "twist": "A reserved Japanese prince, long exiled to a mountain temple, who speaks softly and lets few people near.",
-  "personality": "reserved, proud, soft-spoken, graceful",
-  "expression": "a cool, distant look with lowered lashes",
-  "face": "a Japanese face with very fair skin, a long refined oval shape, a slim high-bridged nose and a calm narrow mouth; cool grey eyes with long lashes under fine straight brows; straight deep wine-red hair to the waist, tied low, with blunt-cut side locks",
+  "twist": "A haughty Japanese count, once keeper of the royal swords, who finds few opponents worth his attention.",
+  "personality": "haughty, refined, reserved, exacting",
+  "expression": "a cool, unimpressed look with slightly lowered eyelids",
+  "face": "a Japanese face with very fair skin, a long slim shape, a fine high-bridged nose, sharp cheekbones and a narrow clean-shaven chin; cold gold eyes under thin arched brows; straight pale lilac hair, chin-length in front, long behind and half pinned up",
   "body": "slender",
-  "bodyText": "a tall, slender adult build with long limbs, smooth straight shoulders, light firm muscle and very fair skin on the bare shoulders",
+  "bodyText": "a tall, slender build with a narrow waist, lightly cut abs, slim shoulders and long graceful limbs, very fair smooth skin",
   "mark": "",
   "heightCm": 179,
   "bulge": "none",
   "clothingFamily": "revealing",
   "clothingSubtype": "cutouts",
-  "clothes": "a loose knee-length hunting robe of faded mulberry silk with a round neckline, both shoulders bare through wide openings at the seams, long broad sleeves threaded with old-copper cords, one cord snapped and the hem frayed; a narrow mulberry sash, slim mist-grey trousers, worn straw sandals",
+  "clothes": "a faded cypress-green silk court coat, fitted close at the chest and waist, with a high stiff collar edged in tarnished-silver braid, a large diamond-shaped opening baring his abs, long narrow sleeves and split skirts trailing behind to frayed hems; slim dull-rose trousers, darned at one knee; scuffed grey cloth shoes",
   "palette": [
    [
-    "faded mulberry",
-    "#87506a"
+    "faded cypress green",
+    "#5f7468"
    ],
    [
-    "mist grey",
-    "#a9adb0"
+    "tarnished silver",
+    "#a7a8a2"
    ],
    [
-    "old copper",
-    "#a06f4a"
+    "dull rose",
+    "#b07f86"
    ]
   ],
-  "kit": "a long, deeply curved two-handed tachi with a double-edged tip, an old-copper guard and a grey cord-wrapped grip",
-  "variant": "double-edged-tip tachi",
+  "kit": "a long, straight two-handed ceremonial sword with small branching side blades and a silver-wrapped grip",
+  "variant": "branching ceremonial sword",
   "heritage": "japanese",
   "skin": "fair",
   "dress": "eastern",
   "disposition": "Captured noble",
-  "before": "A prince exiled to a quiet mountain temple",
+  "before": "A count who kept the royal sword collection",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A straight bar of rough dark iron with a closed cuff at each end holds his slim wrists a forearm's length apart, and a hinged iron collar closes round his pale neck, its front smooth and plain all the way round.",
-  "jobPiece": "a long two-handed tachi",
-  "keepsake": "",
-  "work": "Gladiator: bows to each challenger, then ends the duel with one long, flowing cut"
+  "restraint": "A straight, rigid bar of rough dark iron with a cuff at each end locks round both wrists and holds them a shoulder's width apart, and a heavy hinged iron collar closes round his neck over the coat's high collar, its front plain.",
+  "jobPiece": "a long branching ceremonial sword",
+  "keepsake": "a tarnished silver hairpin",
+  "work": "Gladiator: salutes each challenger formally, then disarms him with one precise cut"
  }
 ]

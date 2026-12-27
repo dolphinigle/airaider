@@ -2,10 +2,10 @@
 id: E-0707
 title: combat thralls by fighting style, two looks each
 date: 2026-12-27
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Can the E-0564 chain fill the missing combat thralls (2 looks for each race, gender and fighting style, D-1103 pt 3142) at the quality of the rows that exist?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Yes: 663 new combat thralls written at the length, mix and plainness of the old rows; with the 321 existing places and E-0705's 24 every style has its 2 looks. Waits for the designer's word."
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -16,16 +16,46 @@ D-1103 point 3142 splits the combat thralls by fighting style, 2 looks for each 
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+Everything ran on the Claude subscription (local `claude` CLI, Opus; medium effort writes, low reads), at most three calls at a time. The instructions are E-0564's own: `combat.py` imports its `unit_table.py` (unit-art.md quoted whole), its `final_check.py`, `final_read.py` and `final_fix.py`. No picture was drawn or looked at.
+
+1. `sort.py read`, `apply`: the 362 existing combat thralls sorted by style, two independent readings; the 56 doubtful looked at, 17 settled by hand (`sort-fix.json`) -> `styles.json`.
+2. `./chain.sh man|woman RACE..`: a table's missing lines drafted together against everyone who stays (`draft`), counted by code, read side by side and tuned (`review`), written out (`write`), outfits compared over the table (`outfits`), long lines shortened (`trim`).
+3. `cross.py man|woman read`, `./fix.sh man|woman RACE..`: the repeat read over the nine races, by style and by archetype; only new looks change. Then once more with `read 2`, for pairs that touch a changed look.
+4. `last.py check`, `read TABLE`, `fix TABLE`: the last checks of E-0564, old and new rows together.
+5. `show.py TABLE`, `show.py random 40 707`: rows to read. `combat.py check`: the shares.
+
+The prompt was corrected after the pilot of ten (the old life opens with A or An, work verbs, nobody called young, the heavy looks' signature pieces shared out) and after the first two full tables (word counts for each field: they came out a third longer than the old rows; the sentences too often "who fights with").
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+**Places.** 321 of the 362 existing thralls fill a place, 41 are a third or later look of their style and stay. 663 new rows: melee 213, ranged 93, magic 170, spirit 187.
+
+| | Northerner | Westerner | Easterner | Southerner | Elf | Orc | Wolfkin | Catkin | Dragonkin | All |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Men | 36 | 37 | 37 | 38 | 36 | 37 | 38 | 40 | 38 | 337 |
+| Women | 36 | 34 | 34 | 37 | 34 | 36 | 40 | 36 | 39 | 326 |
+
+**Where:** `tables/<race-gender>/rows/thrall-<style>.json`, ids `thrall-<style>-1`, `-2`, the fields of E-0564's rows. A style with one existing look has only one new id. `draft.txt` is the short form of each table.
+
+**What the checks found and what changed**
+
+- Side by side in the table: 203 lines tuned before they were written (the pilot rows excepted).
+- Repeats over the nine races: 160 people and 33 outfits made new in the first round, 36 and 10 in the second. The changes of the second round had no third repeat read; code finds no name, sentence, face, outfit or old life twice among the new rows.
+- Last read: 7 small contradictions in 663 rows (a charm "at the belt" with no belt, "winged" with no wings), all fixed.
+- By hand: three old lives that stood twice, one name, two "younger" opponents in the work lines, one "leather".
+- 40 rows read at random by the writer of this record: nothing to fix.
+- Shares of all thralls together sit within about 1 point of section 9's guide (rags 50 / worn-out 50; restraints none 19 to 21, heavy men 19, women 12.5; bodies within 1 point).
+- Length in words, new against old: clothes 51 / 49, face 42 / 43, kit 16 / 15, body 23 / 23, restraint 21 / 23.
+
+**Choices of Claude's:** `work` follows unit-art section 4 (Mage, Priest, Gladiator, Marksman), not the older trades of the 362. E-0359's "no animals on a thrall" gives way for the Animal companion style only (real grown animals).
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+The chain fills the missing thralls at the level of the rows that exist. The designer has seen the ten pilot rows and has not yet accepted the table.
 
 ## Next
 
-Optional. The follow-up it suggests.
+- The designer's look at the table: https://claude.ai/artifact/JDXvFhiEU7bAuv5CrVMqy1 (the 663 new rows, text only; not accepted yet).
+- Then art concepts for the splashes, sprite lines, drawing.
+- When the game reads them: join these rows with E-0564's by `styles.json`. The disposition mapping of D-1253 was made for groups of five and is not redone for groups of two.
+- Old rows only, seen on the way and left: gentle giant (Spirit of nature), wild barbarian and berserker (two-handed heavy, men) and berserker (dual wield, women) each stand in four or five races.

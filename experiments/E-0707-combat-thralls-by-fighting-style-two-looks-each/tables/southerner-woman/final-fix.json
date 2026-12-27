@@ -1,0 +1,21 @@
+[
+ {
+  "id": "thrall-draconic-2",
+  "why": [
+   "The keepsake hangs \"at her belt\", but the outfit has no belt, only a buckled jacket, split skirt, shorts and boots."
+  ],
+  "changed": {
+   "keepsake": [
+    "a small brass harness bell on a cord at her belt",
+    "a small brass harness bell on a cord at her hip"
+   ]
+  }
+ },
+ {
+  "id": "thrall-animal-companion-1",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

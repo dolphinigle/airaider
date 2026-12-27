@@ -4,43 +4,43 @@
   "group": "thrall-fae",
   "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fae-2",
-  "name": "Dragonkin herbarium-maid thrall",
+  "name": "Dragonkin bath-attendant thrall",
   "archetypeFamily": "dandere",
-  "twist": "Whispering suits this bashful dragonkin herbarium maid, whose bell-capped fairies gather close when the crowd shouts.",
-  "personality": "shy, gentle, careful, observant",
-  "expression": "a small, bashful smile with lowered eyes and a warm blush",
-  "face": "a soft oval adult face with light cinnamon skin, a small straight nose, full lips and a warm blush; shy leaf-green eyes with slit pupils; bluebell-blue hair in a loose braid with a fringe over her brows; slender leaf-green horns curving back",
+  "twist": "Quiet and easily flustered, this dragonkin seaside bath attendant trusts her water fairies to speak up first.",
+  "personality": "shy, gentle, attentive, easily flustered",
+  "expression": "a bashful, closed-lipped smile with a warm blush and lowered eyes",
+  "face": "a soft adult heart-shaped face with light cinnamon skin, rounded cheekbones, a short straight nose and full lips; shy dark-brown eyes with slit pupils and long lashes; wavy sea-glass green hair to the collarbones; slender pearl-white horns curving back",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust and round hips; light cinnamon skin, a heavy bluebell-blue dragon tail covered in scales with a soft-edged crest",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light cinnamon skin, a heavy coral dragon tail covered in scales, a low fin along the top",
   "mark": "",
   "heightCm": 168,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "herbarium maid's pinafore dress",
-  "clothes": "a faded bluebell cotton pinafore dress with broad shoulder straps, a buttoned bib and a full skirt to the calf, two large pressed-leaf green pockets mended at the corners, over a loose soft-cream blouse with a high round collar and full cuffed sleeves; darned cream stockings and scuffed green ankle boots",
+  "clothingSubtype": "bath attendant's striped overdress",
+  "clothes": "a loose, knee-length bath attendant's overdress in faded coral and shell-white stripes, with a round neckline, wide elbow sleeves and two deep pockets, its hem bleached by salt water and one pocket patched in sea-glass green; a rolled shell-white headscarf and flat, worn green cloth shoes; forearms and calves bare",
   "palette": [
    [
-    "faded bluebell",
-    "#6673a8"
+    "faded coral",
+    "#cf8d7c"
    ],
    [
-    "pressed-leaf green",
-    "#76835d"
+    "shell white",
+    "#e0d8cb"
    ],
    [
-    "soft cream",
-    "#d9cfb6"
+    "sea-glass green",
+    "#7fa595"
    ]
   ],
-  "kit": "a long flowering bluebell stem, circled by a few palm-sized winged fairies in bluebell caps",
-  "variant": "bluebell fairy stem",
+  "kit": "a large pearly conch shell, circled by a few palm-sized, pearl-scaled water fairies with fin-like wings",
+  "variant": "water-fairy conch",
   "disposition": "Shy",
-  "before": "A herbarium maid who pressed rare flowers",
+  "before": "A bath attendant at a seaside resort",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
   "restraint": "A thin plaited rope bracelet is tied round her left wrist.",
-  "jobPiece": "a flowering bluebell stem",
-  "keepsake": "a pressed bluebell in a small glass locket",
-  "work": "Priest: arranges fresh flowers on the altar while her fairies scatter the petals"
+  "jobPiece": "a conch shell with water fairies",
+  "keepsake": "a small pink seashell on a cord",
+  "work": "Priest: washes worshippers' hands with blessed water poured from her conch shell"
  }
 ]

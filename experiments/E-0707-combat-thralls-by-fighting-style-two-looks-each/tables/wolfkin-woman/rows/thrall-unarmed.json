@@ -48,43 +48,43 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Wolfkin fairground boxer thrall",
+  "name": "Wolfkin grape-treader thrall",
   "archetypeFamily": "genki",
-  "twist": "A bubbly wolfkin fairground boxer who greets her rivals warmly and keeps the whole barracks smiling.",
-  "personality": "bubbly, friendly, tireless, brave",
-  "expression": "a beaming, open grin with bright, eager eyes",
-  "face": "a grown woman's cheerful, full-cheeked face with fair skin, thick freckles over the nose and cheeks, a short rounded nose and a wide mouth; large turquoise eyes; strawberry-pink curls in a big high ponytail; pink-brown wolf ears",
+  "twist": "A sunny wolfkin grape treader who laughs through hard training and pulls tired fighters to their feet.",
+  "personality": "cheerful, tireless, generous, loud",
+  "expression": "a wide, open laugh with bright eyes",
+  "face": "a grown woman's full, handsome face with sun-bronzed skin, a rounded jaw, a short broad nose, deep dimples and generous lips; light green eyes under thick soft brows; dark violet-brown hair in two bouncy curled bunches; violet-brown wolf ears",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist, wide hips and strong, soft thighs, with firm boxer's shoulders; fair freckled skin; a fluffy pink-brown wolf tail",
+  "bodyText": "a very full bust, a soft waist, wide hips and thick, powerful thighs and calves, sun-bronzed skin; a big, fluffy violet-brown wolf tail",
   "mark": "",
   "heightCm": 166,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "cropped boxing top with short trunks",
-  "clothes": "a faded coral boxing top in thick quilted cotton, cropped under the ribs, with wide shoulder straps and a cream-laced front; short, high-waisted trunks in cream and sky-blue stripes with a patched coral waistband; midriff, arms and legs bare above scuffed, ankle-high cream canvas boots",
+  "clothingSubtype": "off-shoulder crop blouse with a short skirt over shorts",
+  "clothes": "a faded grape-purple cotton blouse cropped under the ribs, its deep ruffled neckline sitting off both shoulders, laced snug at the back; a short faded-lemon skirt hitched up at one side with a vine-green cord over fitted purple shorts; juice-stained hems and one mended ruffle; midriff, legs and feet bare",
   "palette": [
    [
-    "faded coral",
-    "#e0785f"
+    "grape purple",
+    "#75497f"
    ],
    [
-    "cream",
-    "#efe2c4"
+    "faded lemon",
+    "#e3cf62"
    ],
    [
-    "sky blue",
-    "#6fa6c9"
+    "vine green",
+    "#6c8a4b"
    ]
   ],
-  "kit": "bare fists for quick boxing punches, wrapped in cream cotton bands from knuckles to wrists",
-  "variant": "boxing fists",
+  "kit": "no weapon but her heavy stamping kicks and strong hip throws, vine-green cloth wraps round both ankles",
+  "variant": "stamping kicks, hip throws",
   "disposition": "Cheerful survivor",
-  "before": "A fairground boxer who took on all challengers",
+  "before": "A grape treader at a hillside winery",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "cream cotton fist wraps",
+  "jobPiece": "vine-green cloth ankle wraps",
   "keepsake": "",
-  "work": "Gladiator: boxes one challenger after another and gets the whole crowd cheering"
+  "work": "Gladiator: throws bigger rivals over her hip, then helps them up laughing"
  }
 ]

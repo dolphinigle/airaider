@@ -36,7 +36,7 @@ def limited(*a, **k):
     try: return _ask(*a, **k)
     finally: f.close()
 P.ask = limited; ask = U.ask
-def old(t): return load(f'{E}/tables/{t}')
+def old(t): return [x for x in load(f'{E}/tables/{t}') if x['kind'] == 'merc' or 'natural-or-beast' not in x['group']]  # the 24 Beast form thralls (E-0705) came in after this table was drafted and are not its business
 def new(t): return load(f'{ME}/tables/{t}')
 def style(t, x): return BACK.get(x['group']) or STY.get(f'{t}/{x["id"]}')
 def places(t):

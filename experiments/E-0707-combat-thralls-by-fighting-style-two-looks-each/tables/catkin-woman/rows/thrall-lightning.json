@@ -4,43 +4,43 @@
   "group": "thrall-lightning",
   "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-lightning-2",
-  "name": "Catkin storm-scholar thrall",
+  "name": "Catkin lodestone-collector thrall",
   "archetypeFamily": "otaku / NEET",
-  "twist": "A bookish catkin storm scholar who mumbles around strangers and lights up when lightning is mentioned.",
-  "personality": "shy, bookish, curious, absent-minded",
-  "expression": "an awkward half-smile with bright, curious eyes",
-  "face": "a clever adult face with light brown skin, a long angular jaw, a prominent straight nose and a wide, soft mouth; frizzy ink-navy hair in an untidy bun with loose strands; fluffy navy cat ears; yellow slit-pupilled eyes behind round copper-rimmed spectacles",
+  "twist": "A bashful catkin lodestone collector who prefers her quiet stones to the noise of the arena crowd.",
+  "personality": "shy, studious, gentle, absorbed",
+  "expression": "a shy, blushing look with eyes glancing aside",
+  "face": "a gentle, slightly long adult face with pale skin, softly flushed cheeks, a slim straight nose and full lips; long, unbrushed dusty-blue hair with a heavy fringe; dusty-blue cat ears; honey eyes with slit pupils behind round copper spectacles",
   "body": "slender",
-  "bodyText": "a tall, lanky adult figure with long legs, a narrow waist and slim arms; smooth light brown collarbones and forearms; a fluffy navy tail",
+  "bodyText": "a tall, willowy figure with long legs, a narrow waist and light muscle; smooth pale skin; a long, fluffy dusty-blue tail",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 166,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a knee-length khaki linen shirt-dress, straight and loose, with a deep square neckline showing her collarbones and a little cleavage, ink-stained sleeves rolled above the elbow, a rope belt knotted at the waist, close ink-navy leggings torn ragged below the knee, and flat copper-brown cloth shoes",
+  "clothes": "an oversized slate-grey sackcloth house jacket with wide, drooping sleeves and a frayed hem, slipping open over a firm, broad cream chest band and a bare midriff, its two sagging pockets patched in iron red; baggy iron-red knee breeches gathered on a cream cord; bare calves and feet",
   "palette": [
    [
-    "khaki linen",
-    "#a3925f"
+    "slate",
+    "#5d6672"
    ],
    [
-    "ink navy",
-    "#2c3654"
+    "iron red",
+    "#93452f"
    ],
    [
-    "copper",
-    "#b06a3c"
+    "cream",
+    "#eadfc8"
    ]
   ],
-  "kit": "a stoppered glass storm jar bound in copper wire, a dark thundercloud and yellow lightning flickering inside it",
-  "variant": "glass storm jar",
+  "kit": "two rough, dark lodestones, each the size of a fist, with blue-white lightning arcing between them",
+  "variant": "paired lodestones",
   "disposition": "Shy",
-  "before": "A scholar who studied storms from a tower",
+  "before": "A collector who kept a shop of curious stones",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "A single plain cuff of rough dark iron is locked round her left ankle, with no chain.",
-  "jobPiece": "copper-wired glass storm jar",
+  "restraint": "A cuff of thick, rough rope is wound round each bare ankle, the two cuffs not joined.",
+  "jobPiece": "two dark lodestones",
   "keepsake": "",
-  "work": "Mage: catches lightning from the tower roof and stores it in glass jars"
+  "work": "Mage: charges copper warding rods with small, steady sparks from her lodestones"
  }
 ]

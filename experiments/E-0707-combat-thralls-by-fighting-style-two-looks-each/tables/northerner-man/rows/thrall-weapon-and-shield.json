@@ -53,48 +53,48 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Nordic fjord-ferryman thrall",
+  "name": "Nordic roof-builder thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A huge, soft-hearted Nordic ferryman who does as he is told and wishes his rivals well.",
-  "personality": "gentle, obedient, kind, patient",
-  "expression": "a soft, slightly shy smile with kind eyes",
-  "face": "a Nordic face with ruddy fair skin, a broad forehead, full cheeks, a big rounded nose and a wide, kind mouth; soft grey-green eyes under bushy sandy brows; short sandy-red curls and a wide, round sandy-red beard",
+  "twist": "A slow-talking, tender Nordic roof builder who does as he is told and comforts frightened captives.",
+  "personality": "tender, slow-talking, obedient, patient",
+  "expression": "a mild, reassuring half-smile with soft eyes",
+  "face": "a Nordic face with fair skin and a wind-pinked, long straight nose, broad high cheekbones and a wide calm brow; mild pale-blue eyes under thick pale brows; platinum hair in a short shaggy crop, a long straight platinum beard tied once near the end",
   "body": "bear",
-  "bodyText": "towering, thick-set build with a broad heavy chest, a big solid belly and huge rower's arms, ruddy fair skin under thick sandy-red chest and belly hair",
+  "bodyText": "towering, thick-set build with a deep chest, a broad solid belly and heavy forearms, fair skin under thick platinum chest and belly hair",
   "mark": "",
   "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a roomy tar-spotted cream sailcloth smock falling loose over the belly to the hips, with a broad square collar in faded river blue and wide elbow-length sleeves frayed at the hems, very wide ankle-length river-blue trousers with one large dull-moss patch on the knee, bare feet",
+  "clothes": "a boxy, loose hip-length sackcloth shirt pieced in big dull-cranberry and oat checks, with a plain round neck, full sleeves gathered at the wrists and one frayed cuff, baggy smoke-blue knee breeches patched at one knee, oat cloth strips wrapped round the calves, plain rag-wrapped shoes",
   "palette": [
    [
-    "tar-spotted cream",
-    "#cdc2a6"
+    "dull cranberry",
+    "#8f4a48"
    ],
    [
-    "faded river blue",
-    "#5f7f92"
+    "oat",
+    "#cbbd9c"
    ],
    [
-    "dull moss",
-    "#6d7050"
+    "smoke blue",
+    "#66788c"
    ]
   ],
-  "kit": "a short iron-shod wooden oar and a small round shield made of old boat planks",
-  "variant": "oar and boat-plank shield",
+  "kit": "a hooked iron roofing hatchet and a tall pointed shield of overlapping weathered wooden shingles",
+  "variant": "roofing hatchet, shingle shield",
   "heritage": "nordic",
-  "skin": "fair, ruddy",
+  "skin": "fair, wind-pinked",
   "dress": "northern",
   "bodyHair": "standard",
   "disposition": "Docile",
-  "before": "A ferryman who rowed villagers across a wide fjord",
+  "before": "A roof builder who shingled farmhouses and barns",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A loose rope cord tied round his right wrist.",
-  "jobPiece": "iron-shod oar and boat-plank shield",
+  "restraint": "A thin rawhide cord collar tied round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "roofing hatchet and shingle shield",
   "keepsake": "",
-  "work": "Gladiator: nudges his rival back with the plank shield, careful not to hurt him"
+  "work": "Gladiator: hooks a rival's shield aside with his hatchet and gently pushes him down"
  }
 ]

@@ -4,44 +4,44 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-1",
-  "name": "Elf cattle-herder thrall",
+  "name": "Elf barge-hauler thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A big, soft-hearted elf wrestler who obeys quietly and sets her opponents down with care.",
-  "personality": "gentle, obedient, patient, kind",
-  "expression": "a small, soft smile with lowered, kindly eyes",
-  "face": "a broad, lovely adult elf face with warm light brown skin, pointed ears, wide cheekbones, a rounded jaw, straight soft-tipped nose and full, gentle mouth; chestnut hair parted in the centre in two thick braids looped behind her ears; large hazel eyes under thick, soft brows",
+  "twist": "A tall, placid elf barge hauler who fights when asked and is kind to everyone afterwards.",
+  "personality": "placid, obedient, kind, patient",
+  "expression": "a soft, closed-mouth smile with calm, lowered eyes",
+  "face": "a broad, gentle adult elf face with light sandy-brown skin, pointed ears, wide cheekbones, a strong rounded chin, a straight broad-tipped nose and full, relaxed lips; dove-grey hair in short, fluffy curls around the brow and ears; warm brown eyes under thick, level brows",
   "body": "voluptuous",
-  "bodyText": "very tall and big-framed, a very full bust, broad strong shoulders, thick arms, wide hips and powerful soft thighs, warm light brown skin on the arms and legs",
+  "bodyText": "very tall and big-framed, a very full bust, wide hips and heavy strong thighs, broad hauler's shoulders and solid arms, light sandy-brown skin",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 185,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless wrestling jacket of thick, quilted raw canvas, its wide clay-red collar band crossed firmly shut over the bust, armholes frayed, skirts ending at the hips, bound by a heavy twisted rope belt; short, sturdy dull-moss breeches high on the thigh, patched on one side; raw-canvas strips round palms and wrists; thick arms, powerful legs and feet bare",
+  "clothes": "a square-necked cropped top of stiff tarred canvas with broad shoulder straps, laced down the back with pale rope; a short faded canal-blue skirt, patched with two squares of tarred canvas, frayed at the hem and belted with pale rope, over close canvas shorts; her arms, midriff, legs and feet bare",
   "palette": [
    [
-    "raw canvas",
-    "#c2b395"
+    "tarred canvas",
+    "#8c7a5e"
    ],
    [
-    "dull moss",
-    "#6f7452"
+    "faded canal blue",
+    "#6d8594"
    ],
    [
-    "clay red",
-    "#94604a"
+    "pale rope",
+    "#cdbd97"
    ]
   ],
-  "kit": "bare hands bound in raw-canvas wraps, used for bear hugs, lifts and wrestling holds, no other weapon",
-  "variant": "bear-hug wrestling",
+  "kit": "bare fists and forearms bound in thick pale cloth strips for heavy swinging blows, no other weapon",
+  "variant": "forearm blows, hammer fists",
   "disposition": "Docile",
-  "before": "A cattle herder who wrestled at village festivals",
+  "before": "A barge hauler on a wide, slow canal",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "very light",
-  "restraint": "A simple rawhide cord collar around her neck, knotted at the nape.",
-  "jobPiece": "canvas hand wraps",
+  "restraint": "A single thin cord knotted round her left wrist.",
+  "jobPiece": "thick cloth strips bound round her fists and forearms",
   "keepsake": "",
-  "work": "Gladiator: lifts her opponents off their feet and lays them down unhurt"
+  "work": "Gladiator: helps her beaten opponent up and carries them gently out of the ring"
  },
  {
   "kind": "thrall",

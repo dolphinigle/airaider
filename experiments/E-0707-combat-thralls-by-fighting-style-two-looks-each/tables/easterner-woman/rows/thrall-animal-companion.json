@@ -51,46 +51,46 @@
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-2",
-  "name": "Chinese opera singer thrall",
+  "name": "Chinese kickball champion thrall",
   "archetypeFamily": "idol / diva",
-  "twist": "A dazzling Chinese opera singer who fills the arena with her voice and shares applause with her monkey.",
-  "personality": "dramatic, glamorous, confident, generous",
-  "expression": "a brilliant stage smile with proudly lifted brows",
-  "face": "a Chinese face, fair skin, an adult heart-shaped face with high cheekbones, a slim high-bridged nose and full crimson-painted lips, sparkling violet upswept eyes under long lashes and arched brows, platinum-blonde hair piled high with long curled side locks",
+  "twist": "A celebrated Chinese kickball champion who plays proudly to the crowd while her loyal tiger guards her back.",
+  "personality": "proud, dazzling, theatrical, competitive, warm to admirers",
+  "expression": "a dazzling, confident smile with one brow raised",
+  "face": "a Chinese face, golden tan skin, an adult oval face with high rounded cheekbones, a small straight nose and full glossy lips, sparkling coral upswept eyes, bright cobalt-blue wavy hair to mid-back, half tied up in a looped knot with a marigold ribbon",
   "body": "curvy",
-  "bodyText": "fair skin, an hourglass figure, a full bust, a clear waist, round hips, smooth shoulders, long shapely legs",
+  "bodyText": "golden tan skin, an hourglass figure, a full bust, a clear waist with a lightly toned midriff, round hips, strong shapely thighs",
   "mark": "",
-  "heightCm": 163,
+  "heightCm": 167,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "one-shouldered stage playsuit",
-  "clothes": "a one-piece playsuit of lined faded-turquoise silk, its firm bodice fastened over the right shoulder and the left shoulder bare, one long trailing right sleeve torn at the end, cutouts at both sides of the waist, high-cut legs edged in opera crimson, rubbed tarnished-gold embroidery, scuffed crimson cloth ankle boots",
+  "clothingSubtype": "crop top with very short breeches",
+  "clothes": "a snug, lined cotton crop top halved in faded emerald and warm cream, one short sleeve, the other shoulder bare, its marigold edging frayed; a bare midriff; very short emerald breeches laced at both sides, patched on one hip; tall emerald-and-cream striped stockings, one darned at the knee; scuffed flat cloth boots",
   "palette": [
    [
-    "faded turquoise",
-    "#4fa8a6"
+    "faded emerald",
+    "#3f9468"
    ],
    [
-    "opera crimson",
-    "#b8324a"
+    "warm cream",
+    "#f4ead2"
    ],
    [
-    "tarnished gold",
-    "#c2a050"
+    "marigold",
+    "#e3a02f"
    ]
   ],
-  "kit": "a large grown golden-maned monkey with a blue-grey face, strong arms and a crimson cloth collar",
-  "variant": "golden-maned monkey",
-  "work": "Priest: sings the blessing over new offerings while her monkey carries the incense",
+  "kit": "a large grown orange tiger with bold black stripes and a braided marigold cord collar",
+  "variant": "orange tiger",
+  "work": "Priest: tosses blessed marigold ribbons to the worshippers and leads their joyful prayers",
   "heritage": "chinese",
-  "skin": "fair",
+  "skin": "golden tan",
   "dress": "eastern",
   "disposition": "Dramatic",
-  "before": "An opera singer who filled a grand riverside theatre",
+  "before": "A kickball champion who played before packed city crowds",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a large golden-maned monkey",
-  "keepsake": ""
+  "jobPiece": "a large grown orange tiger",
+  "keepsake": "a marigold team ribbon in her hair"
  }
 ]

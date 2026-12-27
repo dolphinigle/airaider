@@ -48,43 +48,43 @@
   "group": "thrall-firearm",
   "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-firearm-2",
-  "name": "Orc fort-gunner thrall",
+  "name": "Orc coach-guard thrall",
   "archetypeFamily": "scary softie",
-  "twist": "Her glare alarms strangers, but this bashful orc gunner blushes at praise and loves small animals.",
-  "personality": "bashful, kind, quiet, dependable",
-  "expression": "a stern glare softened by a deep blush",
-  "face": "a striking adult orc face with dusky forest-green skin, a long firm jaw, hollowed cheeks with a faint blush, a sharp straight nose, two long slim tusks and pointed ears; narrow pale yellow eyes; long, straight dark purple hair with a fringe shading the eyes",
+  "twist": "Robbers feared this scowling orc coach guard, though she is bashful, gentle and quick to blush.",
+  "personality": "bashful, gentle, loyal, gruff-looking",
+  "expression": "a stern scowl over a faint blush, eyes glancing aside",
+  "face": "an adult orc face with dark slate-green skin, a strong square jaw, a long straight nose, heavy low brows, firm dark lips, two thick upright tusks, pointed ears, pale gold eyes; shaggy, neck-length charcoal-grey hair, the fringe falling over one eye",
   "body": "athletic",
-  "bodyText": "tall and toned with firm broad shoulders, a strong waist, sporty muscle in the arms and strong thighs, dusky forest-green skin",
+  "bodyText": "tall with toned, sporty muscle, firm square shoulders, strong forearms and thighs, a trim waist, dark slate-green skin",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 186,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "banded steel cuirass over quilted sleeves",
-  "clothes": "a closed cuirass of broad, overlapping cocoa-enamelled steel bands, dented and chipped at the edges, shaped to her bust and waist, with matching banded hip guards, over thick quilted canvas-cream sleeves, a soft faded lavender scarf at the neck, straight cream canvas trousers with darned knees, and sturdy cocoa-brown boots",
+  "clothingSubtype": "cavalry three-quarter plate",
+  "clothes": "chipped coach-green cavalry plate with plain steel edges, a closed rounded breastplate with one shallow dent, broad shoulder plates, jointed thigh plates to the knee over dark green wool breeches, full faded-straw sleeves patched and rolled to the elbow, a dusty-rose neckcloth, tall brown hide boots; forearms bare",
   "palette": [
    [
-    "cocoa",
-    "#5f4436"
+    "coach green",
+    "#3c5a48"
    ],
    [
-    "canvas cream",
-    "#e8dcc2"
+    "faded straw",
+    "#d9c283"
    ],
    [
-    "lavender",
-    "#b8a4cf"
+    "dusty rose",
+    "#c08a90"
    ]
   ],
-  "kit": "a heavy long-barrelled matchlock hook gun with an iron hook beneath the barrel and a plain wooden stock",
-  "variant": "long hook gun",
+  "kit": "a heavy flintlock axe-pistol, a broad steel axe blade fixed under its thick barrel, and a brass powder flask",
+  "variant": "flintlock axe-pistol",
   "disposition": "Shy",
-  "before": "A fort gunner who guarded a mountain gate",
+  "before": "A coach guard who escorted silver between cities",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "She wears only a thin rough-hide collar round her neck, tied at the side with a short cord.",
-  "jobPiece": "a heavy long-barrelled hook gun",
+  "restraint": "A soft cord is tied loosely round her right wrist, with no chain and nothing fixed to it.",
+  "jobPiece": "a heavy flintlock axe-pistol",
   "keepsake": "",
-  "work": "Marksman: rings a distant bell with one shot, then blushes at the applause"
+  "work": "Marksman: shatters rolling clay barrels with single heavy shots, blushing at the applause"
  }
 ]

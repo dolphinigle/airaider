@@ -718,5 +718,41 @@
    "total_tokens": 3662
   },
   "usd": 0.0717
+ },
+ {
+  "id": "paid-mountains-deepjoin",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1646,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 146
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3601
+  },
+  "usd": 0.0714
+ },
+ {
+  "id": "paid-taiga-deepjoin",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1639,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 139
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3594
+  },
+  "usd": 0.0713
  }
 ]

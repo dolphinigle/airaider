@@ -4,43 +4,43 @@
   "group": "thrall-firearm",
   "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-firearm-2",
-  "name": "Wolfkin tavern-owner thrall",
+  "name": "Wolfkin artists'-model thrall",
   "archetypeFamily": "lusty",
-  "twist": "Flushed and frank, this wolfkin tavern owner loves strong drink, loud guns and handsome admirers.",
-  "personality": "frank, flirtatious, merry, bold",
-  "expression": "deeply flushed cheeks, a warm open-lipped smile, heavy-lidded inviting eyes",
-  "face": "a ripe, mature adult face with golden-bronze skin flushed across the cheeks and nose, a rounded jaw, dimples, a small hooked nose and plush lips; big mahogany curls to the shoulders; mahogany wolf ears; honey-coloured eyes under thick, arched brows",
+  "twist": "Flushed and playful, this wolfkin artists' model loves being admired and returns every compliment boldly.",
+  "personality": "flirtatious, playful, bold, warm, confident",
+  "expression": "flushed cheeks, a slow inviting smile, half-lowered eyes",
+  "face": "an adult wolfkin woman's face with creamy fair skin, always flushed across the cheeks, a soft heart shape, a small straight nose and full rosy lips; bright auburn hair in long loose waves, pinned up on one side; auburn wolf ears; smoky violet eyes",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist, wide hips and strong, plush thighs; golden-bronze skin flushed at the throat and chest; a thick, curly mahogany wolf tail",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; creamy fair skin, flushed at the shoulders; a lush auburn wolf tail",
   "mark": "",
-  "heightCm": 167,
+  "heightCm": 170,
   "clothingFamily": "revealing",
-  "clothingSubtype": "riding jacket with a cleavage window over a short pleated skirt",
-  "clothes": "a faded magenta wool riding jacket fitted close to the waist, fastened at the collarbones by one brass clasp above a deep cleavage window, brass buttons below it, one missing, and wide turned-back plum cuffs; a short dark plum pleated skirt with a wine-stained hem over plum shorts, darned dark stockings and worn heeled shoes",
+  "clothingSubtype": "off-shoulder robe over a boned bodice",
+  "clothes": "a faded peacock-blue satin robe, belted at the waist with a bronze cord, slipping off both shoulders, its wide sleeves frayed and its long hem torn to mid-thigh on one side; beneath it a boned, lined blush bodice with a low neckline and a short blush underskirt; darned blush stockings, flat bronze slippers; shoulders and cleavage show",
   "palette": [
    [
-    "faded magenta",
-    "#b83a74"
+    "faded peacock blue",
+    "#23708a"
    ],
    [
-    "dark plum",
-    "#4a2740"
+    "blush",
+    "#dba595"
    ],
    [
-    "brass",
-    "#b9933f"
+    "bronze",
+    "#96703f"
    ]
   ],
-  "kit": "a short flintlock blunderbuss with a wide flared brass barrel and a dark wood stock, and a small powder horn",
-  "variant": "flared brass blunderbuss",
+  "kit": "an ornate wheel-lock pistol with a round ball pommel, its dark walnut stock inlaid with bronze scrollwork",
+  "variant": "ball-pommel wheel-lock pistol",
   "disposition": "Charmer",
-  "before": "A harbour tavern owner who kept order herself",
+  "before": "An artists' model who posed for famous painters",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin collar of soft brown hide is tied round her neck, its front smooth and plain all the way round, with no chain.",
-  "jobPiece": "a brass blunderbuss",
+  "restraint": "A soft hemp cord is tied loosely round her left wrist, with a small plain knot and no chain.",
+  "jobPiece": "an ornate wheel-lock pistol",
   "keepsake": "",
-  "work": "Marksman: blasts rows of clay jugs and winks at her loudest admirers"
+  "work": "Marksman: shoots ribbons off a painted board and blows the crowd a kiss"
  }
 ]

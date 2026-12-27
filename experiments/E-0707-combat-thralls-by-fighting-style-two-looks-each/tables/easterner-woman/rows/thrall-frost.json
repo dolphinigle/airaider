@@ -51,46 +51,46 @@
   "group": "thrall-frost",
   "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-frost-2",
-  "name": "Japanese clockmaker thrall",
+  "name": "Japanese goldfish-breeder thrall",
   "archetypeFamily": "otaku / NEET",
-  "twist": "A shy, clever Japanese clockmaker who speaks little but brightens beside any finely made thing.",
-  "personality": "shy, clever, precise, gentle",
-  "expression": "a shy sideways glance with a faint blush and a small, curious smile",
-  "face": "a Japanese face with pale skin, a grown woman's slim oval with high cheekbones, a delicate straight nose and soft pale-pink lips; large ice-blue eyes under a heavy fringe; smoky-lilac hair in a long, untidy side braid with loose strands",
+  "twist": "A shy Japanese goldfish breeder who avoids the crowd but speaks warmly about fish to any friend.",
+  "personality": "shy, gentle, observant, devoted to her fish",
+  "expression": "a shy sidelong glance with a small, hopeful smile",
+  "face": "a Japanese face, a grown woman's, with pale skin, a slender jaw, a low narrow nose and soft bow-shaped lips; large orange-gold eyes, gently downturned; pale aqua hair, waist-length, straight and loose, with a heavy fringe to the brows",
   "body": "slender",
-  "bodyText": "pale skin, a tall and willowy figure with a modest bust, a narrow waist, long legs and slim, deft hands",
+  "bodyText": "pale skin, a slim, willowy adult figure with a gentle bust, a narrow waist, softly curved hips and long, lightly muscled legs",
   "mark": "",
-  "heightCm": 164,
+  "heightCm": 161,
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted wool jacket and narrow long skirt",
-  "clothes": "a worn-out pale-mint wool jacket cut close to the waist and arms, buttoned in worn brass from hip to small stand collar, with navy darning at both elbows and one frayed cuff; a narrow ink-navy wool skirt, smooth over the hips, ending just above bare ankles; scuffed navy cloth shoes",
+  "clothingSubtype": "fitted over-dress with a snug shirt",
+  "clothes": "a close-fitted over-dress of faded persimmon wool with a square bib and wide shoulder straps, narrow over the hips to the calf, its hem water-stained and one side patched in pond slate, over a snug milk-white shirt with a high neck and long darned sleeves, slate stockings and flat cloth shoes",
   "palette": [
    [
-    "pale mint",
-    "#b4d3c6"
+    "faded persimmon",
+    "#d4713f"
    ],
    [
-    "ink navy",
-    "#27324f"
+    "milk white",
+    "#f1ece0"
    ],
    [
-    "worn brass",
-    "#a98a4b"
+    "pond slate",
+    "#4c6470"
    ]
   ],
-  "kit": "interlocking gears and slim rings of clear ice, slowly turning together, with cold mist at their teeth",
-  "variant": "ice clockwork magic",
-  "work": "Mage: sets ice gears turning to drive the tower's great brass star globe",
+  "kit": "three gliding goldfish of clear ice with long, trailing, veil-like fins, leaving thin curls of frost",
+  "variant": "ice goldfish magic",
+  "work": "Mage: cools overheated spell crystals by sending her ice goldfish gliding around them",
   "heritage": "japanese",
   "skin": "pale",
   "dress": "western",
   "disposition": "Shy",
-  "before": "A clockmaker who built water clocks for castles",
+  "before": "A goldfish breeder who kept a lord's garden ponds",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "She wears one slim iron cuff round her left ankle, rough and dark, with no chain.",
-  "jobPiece": "a set of turning clear ice gears",
-  "keepsake": "a small brass clock key on a thin navy cord round her neck"
+  "restraint": "She wears one slim, dark iron cuff round her left ankle, over the stocking, with no chain on it.",
+  "jobPiece": "three gliding goldfish of clear ice",
+  "keepsake": "a small painted wooden goldfish charm on a short cord at the corner of her bib"
  }
 ]

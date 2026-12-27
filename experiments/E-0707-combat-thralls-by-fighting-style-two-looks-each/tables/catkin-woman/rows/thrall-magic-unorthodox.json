@@ -4,43 +4,43 @@
   "group": "thrall-magic-unorthodox",
   "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-magic-unorthodox-2",
-  "name": "Catkin music-box maker thrall",
+  "name": "Catkin bird-embroiderer thrall",
   "archetypeFamily": "sweetheart",
-  "twist": "A tender catkin music-box maker who loves her new household and soothes angry fighters with gentle melodies.",
-  "personality": "tender, devoted, patient, gentle",
-  "expression": "a tender, dimpled smile with softly shining eyes",
-  "face": "a lovely adult woman's face with light rosy skin, a softly squared jaw, dimpled cheeks, a small straight nose and gentle coral lips; large blue-violet eyes with slit pupils; caramel hair to the shoulders, half tied up with a cream bow; caramel cat ears",
+  "twist": "A tender catkin embroiderer whose stitched birds fly from the cloth to guard the household she loves.",
+  "personality": "tender, loyal, patient, quietly brave",
+  "expression": "a warm, loving smile with bright, attentive eyes",
+  "face": "a round-cheeked adult woman's face with light brown skin, a softly rounded nose, a gentle jaw and full rosy lips; cocoa-brown hair in soft jaw-length curls, pinned back on one side; cocoa-brown cat ears; warm hazel eyes with slit pupils and long lashes",
   "body": "curvy",
-  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips; light rosy forearms and neat hands; a fluffy caramel tail",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth light brown arms and shoulders; a soft, curling cocoa-brown tail",
   "mark": "",
-  "heightCm": 166,
+  "heightCm": 162,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a calf-length dress sewn from periwinkle linen scraps in slightly different shades, laced snug at the waist with honey-brown cord, its sleeves ending at the elbow and its gathered skirt frayed at the hem; a soft cream shawl collar crossed over the front and tucked in; darned cream stockings and brown cloth shoes",
+  "clothes": "a snug bodice of faded peony-pink linen with a square neckline and frayed cap sleeves, laced up the back with leaf-green cord and shaped closely to the waist; a slim calf-length skirt of rough natural linen, neatly patched with leaf-green cloth squares and unravelling at the hem; bare feet",
   "palette": [
    [
-    "periwinkle",
-    "#8b93c9"
+    "peony pink",
+    "#c97f8e"
    ],
    [
-    "cream",
-    "#f0e6cf"
+    "natural linen",
+    "#e5d6ba"
    ],
    [
-    "honey brown",
-    "#a8743f"
+    "leaf green",
+    "#6e8a57"
    ]
   ],
-  "kit": "a small honey-brown wooden music box with an open lid, soft violet-blue light rising from its brass workings",
-  "variant": "enchanted music box",
+  "kit": "a round wooden embroidery hoop with stretched linen, small birds of bright glowing thread flying from it",
+  "variant": "embroidery hoop",
   "disposition": "Devoted",
-  "before": "A music-box maker in a lakeside town",
+  "before": "An embroiderer who stitched wedding linens in a village",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "small wooden music box",
-  "keepsake": "a small brass winding key on a cream ribbon",
-  "work": "Mage: plays enchanted melodies that calm restless spirits in the summoning room"
+  "jobPiece": "round wooden embroidery hoop",
+  "keepsake": "a silver thimble on a thin leaf-green ribbon",
+  "work": "Mage: stitches protective charms into plain cloaks with glowing coloured thread"
  }
 ]
