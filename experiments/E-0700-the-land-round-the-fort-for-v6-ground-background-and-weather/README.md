@@ -234,13 +234,20 @@ All free, on Codex. Units: the picture is 2,332 wide; a floor of the fort is 84,
 - Weak: the path is about 5% of the opening's width, a footpath; the grass meets the hall's floor in a hard line (round 9 painted a soft join, `piece-taiga-b-edge.png`).
 - No paid call, no new picture. 57 frames a second.
 
-### Round 28: only the tall flowers changed, at full size, free (point 3156). Waiting for the designer
+### Round 28: only the tall flowers changed, at full size, free (point 3156). "looks ok i think" (point 3159)
 
 The full-size front was cut into two halves of 1920 x 800 (Codex gives back 1942 x 809, so one to one), each repainted with one change: tall spikes and ferns become low flowers of the same colours. Both came back with nothing moved by a pixel. `lowflowers.py` lays only the changed spots into the paid picture (38% of the two halves, all in the meadow).
 - **Tallest purple flowers:** 102 units before, 43 now, most under 35 (a floor 84, a person 55). The first mask looked for purple only and left a clump of blue lupines and two ferns; the cheap look beside the fort found them. No single flower or fern near the fort is over half a person now; flowering bushes stay.
 - **Sharpness** where new: 16.2 of 18.5 (finest detail); leaves, path and earth as before.
 - Page: switch "Flowers: Low, new / Before". No paid call.
 - **This way of mending works for every full-size picture:** cut out a piece at Codex's own size, ask for one change, lay the changed spots in.
+
+### Round 29: the front painted by OpenAI with the low flowers (point 3159). Waiting for the designer
+
+One paid picture, `paid-taiga-front-low` ($0.07; 7 paid in this experiment, about $0.50): the mended full-size whole (`taiga-low-whole`) attached, round 21's words for the front and one sentence that the flowers stay low.
+- Nothing shifted sideways, up to 4 px of 1,942 lower; tallest purple flower 30 units; path 32 to 40 wide at the front. Pink rim dots 2,301 to 8. Finest detail in the meadow 15.6 (the mend 16.2, the first front 18.5): lower flowers have fewer edges.
+- The painter had run the path down through the earth like a trench in every front since B; `cutsplit.py` covers it with the best fitting earth beside it.
+- The Taiga's layers now: `tg-PLfront`, `tg-POmid`, `tg-POfar`. Page: switch "Front: OpenAI, new / Codex mend, before".
 
 ## Next, in an experiment of its own
 

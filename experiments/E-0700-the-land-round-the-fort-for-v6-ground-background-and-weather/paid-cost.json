@@ -106,5 +106,23 @@
    "total_tokens": 3646
   },
   "usd": 0.0716
+ },
+ {
+  "id": "paid-taiga-front-low",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1718,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 218
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3673
+  },
+  "usd": 0.0717
  }
 ]
