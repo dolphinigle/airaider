@@ -110,6 +110,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Control and Terror are two routes, and Terror copies Morale without the winter (point 3042, the designer):** Introduction to Terror, More Terror (level 7), Stronger thralls (levels 10, 15, 20, hard). *Claude's:* the names; "win a quest with a thrall in the squad" is now only explained on the card. Now 47 paths, 181 points.
 
+**A step never needs a building no step told the player to build (point 3044, the designer):** added: the Envoy's Office (The first gift), the Captive Market (The captive trade), the Training Hall (Looking for a skill), the Warehouse at tier II (Better relics). *Claude's:* the Captive Order Book went from step to card text, to keep five steps. `needs.py` checks it.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).

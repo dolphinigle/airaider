@@ -1,0 +1,22 @@
+# python3 needs.py: a step that names a building must come after "Build the X", in its own path or one before it (point 3044)
+import re
+from paths import PATHS
+START=['Gate','Dormitory','Work Yard','Map Room'] # they stand when a company starts
+NAMES=['Mess Hall','Taproom','Wash House','Infirmary','Contracts Office','Supply Room','Hostel','Training Hall','Market','Relic Room','Warehouse','Prison','Captive Market','Obedience Classroom','Thrall Exercise Yard','Envoy’s Office']+START
+P={p[0]:p for p in PATHS}
+def before(i,seen): # every path that must be done first
+    for j in P[i][2].split():
+        if j not in seen: seen.add(j); before(j,seen)
+    return seen
+built=lambda s:[n for n in sorted(NAMES,key=len,reverse=True) if re.match('Build the '+n+r'\b',s)][:1]
+bad=0
+for i,p in P.items():
+    have=set(START)
+    for j in before(i,set()): have|={b for s,_ in P[j][5] for b in built(s)}
+    for s,_ in p[5]:
+        b=built(s); have|=set(b); t=s
+        for n in sorted(NAMES,key=len,reverse=True):
+            if n in t:
+                t=t.replace(n,'')
+                if n not in have: bad+=1; print('NOT BUILT YET:',p[1],'|',s,'|',n)
+print(len(P),'paths checked,',bad,'missing a build step')
