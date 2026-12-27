@@ -1,4 +1,4 @@
-"""The steps' main text, cut short (the designer: "the description can be wordy its fine. the main text has to be efficiency"). The descriptions are the accepted ones of E-0696 paths.py. Every short text must stand alone on the fort. Run after assets.py."""
+"""The steps' main text, cut short (the designer: "the description can be wordy its fine. the main text has to be efficiency"). TIP and FAM below: the few explanations left. Every short text must stand alone on the fort. Run after assets.py."""
 STEP = {
 'q1': ['Pick a quest / Its card shows how hard it is', 'Choose who goes / Nobody dies, but they can get hurt', 'End the week', 'Win a quest'],
 'q2': ['Pass a skill check / The right skill finds more', 'Hit an enemy’s weak element', 'Build the Supply Room', 'Unlock a battle item', 'Win with a battle item / It uses goods every time'],
@@ -51,9 +51,20 @@ STEP = {
 'f3': ['Get a faction’s blueprint', 'Get a faction’s recruit', 'Get a faction’s gift'],
 'f4': ['Reach 20 favor', 'Reach 40 favor', 'Reach 80 favor', 'Reach 160 favor', 'Reach 320 favor', 'Reach 640 favor', 'Reach 1,000 favor'],
 'f5': ['1,000 favor: Northern Jarldom', '1,000 favor: Western Kingdom', '1,000 favor: Eastern Empire', '1,000 favor: Southern Isles', '1,000 favor: Wolfkin Tribes', '1,000 favor: Catfolk Bazaar', '1,000 favor: Elven Woods', '1,000 favor: Dragon Throne', '1,000 favor: Orc Horde']}
+# only what a player cannot guess, or would lose something by not knowing (the designer, round 3: "pick which ones player need and which ones self explanatory")
+FAM = dict(q='The big weekly adventure.', s='Clients pay gold for your goods.', p='Your fame. It brings prizes and upgrades.', w='More work from the same people.', n='People need it to reach higher levels.', e='How many people can work at once.', o='What you win waits here, covered.', r='They make their holder stronger.', x='Each is used once.', c='Sell them, make them thralls, or win them over.', t='No wage, but they need Control.')
+TIP = {'q1': {1: 'They can get hurt, but never die.'}, 'q2': {1: 'The quest’s card shows it.', 4: 'It uses up goods.'}, 'q3': {0: 'Map Room, tier II.'}, 'q4': {0: 'Map Room, tier III.'}, 'q5': {0: 'Map Room, tier IV.'},
+'q6': {0: 'Needs a Mess Hall, a Taproom and a Wash House.'}, 'q8': {0: 'Within three weeks.', 1: 'At tier III.'}, 's1': {1: 'For 10 gold, another client comes.'},
+'p1': {0: 'Each needs its own skill.', 2: 'Rung 2.'}, 'p2': {1: 'Its page says how.', 2: 'Prestige without workers.', 3: 'Undo it to get the Prestige back.'}, 'p3': {0: 'Rung 5. More Prestige, harder quests.', 1: 'Rung 10. Raids begin at rung 6.', 2: 'Rung 15.', 3: 'Rung 20.'},
+'i1': {1: 'With too few, work is lost.'}, 'i2': {0: 'Skill level 3.', 1: 'Skill level 6.', 2: 'Skill level 10.'}, 'b1': {0: 'Above the fort or below.'}, 'b2': {2: 'It is free.'},
+'w1': {0: 'It uses up a good every week.', 1: 'Toggles and tiers add up.'}, 'w3': {0: 'From tier IV.'}, 'n1': {0: 'Food: Mess Hall. Drinks: Taproom.', 1: 'After three weeks without food or drink, people leave.'}, 'n2': {0: 'The Farm rests in winter.'}, 'n3': {1: 'To save it.'}, 'n4': {0: 'Needs goods of higher tiers.'},
+'e1': {0: 'They want a wage every week.', 1: 'New people come through it.', 3: 'Prestige raises the limit.'}, 'e2': {0: 'In the Hostel.', 1: 'On the Mercs Wanted Sign.', 3: 'Up to the teacher’s own level.'}, 'e3': {0: 'A thrall counts as half.'},
+'r2': {0: 'Changes all it does.', 1: 'Adds a bonus.', 3: 'In the Warehouse.', 4: 'Both old ones are gone.'}, 'r3': {1: 'Better kinds of bonus.'}, 'x1': {0: 'Less gold and goods go to waste.'}, 'c2': {1: 'In the Captive Market.', 3: 'In the skill to be sold for.'}, 'c3': {1: 'Contracts Office, tier II.'},
+'t1': {1: 'A trainer with Intimidation does it.'}, 't3': {0: 'Torture Room: Intimidation. Whipping Yard: Melee. Guard Post: Ranged.', 1: 'Keep Control above Defiance.'}, 't2': {0: 'Food, discipline or wellbeing.'}, 't4': {1: 'To save it.'}, 't5': {0: 'Needs goods of higher tiers.'},
+'f1': {0: 'Needs the Market.', 2: 'The others slowly like you less.'}, 'f2': {1: 'The other side likes you less.'}, 'f3': {0: 'More of their people come.'}}
 if __name__ == '__main__':
     import glob, os, sys, json; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, glob.glob(H + '/../../E-0696-*')[0]); import paths as G
-    for p in G.PATHS: assert len(STEP[p[0]]) == len(p[5]), p[0]
-    S = lambda s, tip: [s.partition(' / ')[0], tip or s.partition(' / ')[2]]  # the accepted explanation stays; the text after / only where paths.py has none
-    n = lambda L: sum(len(x.split()) for x in L); print('words of the steps', n([a for p in G.PATHS for a, _ in p[5]]), '->', n([x.partition(' / ')[0] for v in STEP.values() for x in v]))
-    open(H + '/../raw/page/data.js', 'w').write('const FAM=%s,\nP=%s;\n' % tuple(json.dumps(x, ensure_ascii=False) for x in ([[f[0], f[1], f[2], G.UNLOCK[f[0]]] for f in G.FAM], [[p[0], p[1], p[2].split(), p[3], p[4], [S(s, t[1]) for s, t in zip(STEP[p[0]], p[5])], ''] for p in G.PATHS])))
+    M = {k: [x.partition(' / ')[0] for x in v] for k, v in STEP.items()}
+    for p in G.PATHS: assert len(M[p[0]]) == len(p[5]) and all(i < len(p[5]) for i in TIP.get(p[0], {})), p[0]
+    n = lambda L: sum(len(x.split()) for x in L); print('words: explanations', n([b for p in G.PATHS for _, b in p[5]] + [f[2] for f in G.FAM]), '->', n([t for v in TIP.values() for t in v.values()] + list(FAM.values())), 'steps', n(x for v in M.values() for x in v))
+    open(H + '/../raw/page/data.js', 'w').write('const FAM=%s,\nP=%s;\n' % tuple(json.dumps(x, ensure_ascii=False) for x in ([[f[0], f[1], FAM.get(f[0], ''), G.UNLOCK[f[0]]] for f in G.FAM], [[p[0], p[1], p[2].split(), p[3], p[4], [[m, TIP.get(p[0], {}).get(i, '')] for i, m in enumerate(M[p[0]])], ''] for p in G.PATHS])))

@@ -16,7 +16,7 @@ The goals' design is accepted ([goals.md](../../docs/design/goals.md)). Four scr
 
 ## Setup
 
-A clickable mock, 1920 x 1080: `mock/play/` (`game.js`, `style.css`, `index.html`), pictures and data by `python3 mock/assets.py` (icons E-0670, cards and faces from folder 4's E-0687, steps from E-0696 `paths.py`), the short step texts by `python3 mock/short.py` (after assets.py), one page by `python3 mock/pack.py`. `node look.mjs` (through the heavy lock) takes the pictures and lists what overlaps or sticks out; with no names it also opens all 51 paths and plays the first quest through. Page: https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv (slug `256e2994-c539-4cdd-8973-9126cd3ba05d`, version `1798369974-fac5`).
+A clickable mock, 1920 x 1080: `mock/play/` (`game.js`, `style.css`, `index.html`), pictures and data by `python3 mock/assets.py` (icons E-0670, cards and faces from folder 4's E-0687, steps from E-0696 `paths.py`), the short step texts by `python3 mock/short.py` (after assets.py), one page by `python3 mock/pack.py`. `node look.mjs` (through the heavy lock) takes the pictures and lists what overlaps or sticks out; with no names it also opens all 51 paths and plays the first quest through. Page: https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv (slug `256e2994-c539-4cdd-8973-9126cd3ba05d`, the live version: `get_artifact`).
 
 **From Conan Exiles** (players on Funcom's forum; its wiki refused to load): they praise that it guides new players, and complain of steps that never say why they matter, of repeated steps and of steps that do not count. So the reason stands under the step that is next.
 
@@ -33,7 +33,7 @@ A clickable mock, 1920 x 1080: `mock/play/` (`game.js`, `style.css`, `index.html
 
 The planks, the two people, the week and what is done are examples. The woodcuts are accepted ones standing in.
 
-**Round 2, waiting for the designer (points 3069, 3070).** *All Claude's where the points do not say it:*
+**Round 2 (answered, point 3074; points 3069, 3070).** *All Claude's where the points do not say it:*
 
 - **The fort:** no panel. A one step, white with a black outline; B with the goal's name; C a line for each goal; D only half see-through seals; E seals with the words of one; F seals in a row over the words.
 - **One card** for every path, the same by itself, from the fort and from the menu: no text of its own. Points are the icon and the number.
@@ -41,3 +41,10 @@ The planks, the two people, the week and what is done are examples. The woodcuts
 - **A finished path** is a popup with a garland, celebrating people and falling paper (drawn on Codex, `prompts/celebrate.txt`).
 - **Four menus:** A all on one page, B a book, C a wall of pictures, D flags and a road. 15 new woodcuts, one a subject (`prompts/subjects2.txt`; the first try had people who read young).
 - **The steps' main text** went from 970 to 699 words (`mock/short.py`); the descriptions are the accepted ones. It goes into E-0696 `paths.py` only when the designer agrees. The three explanations added in round 1 are short ones here.
+
+**Round 3, waiting for the designer (point 3074).** *All Claude's where the point does not say it:*
+
+- **The fort:** A the words on a dark see-through band; B solid seals; C a row of seals over the words.
+- **Explanations** from 1,562 words to 346 (`mock/short.py`, TIP and FAM): only what a player cannot guess or would lose something by. A subject is explained once, on its first card, with its row of pictures.
+- **The menu** shows only the open cards, whole, scrolling; finished and not yet open ones are not there. A your list at the side, B two tabs, C your list on top. The small flag puts a card on the list.
+- **The points icon:** nine to pick from (`prompts/points.txt`, Codex), on the page's fifth tab. The old one, a jointed wooden figure, is out.
