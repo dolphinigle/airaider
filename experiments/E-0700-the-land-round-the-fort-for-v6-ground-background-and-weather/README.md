@@ -104,6 +104,16 @@ The designer: the panorama stays as accepted; the Gate is "fully magenta right a
 
 **Ruled (point 3107):** the road is painted into the near land, no separate piece; only the far things have parallax, the near land moves with the fort.
 
+### Round 11: the Taiga's four strips, low resolution, put together (point 3109). Waiting for the designer
+
+Page: tab "The Taiga, moving" (`taiga.js`, made from `sky.js`). Codex, 2172 x 724 each, summer, about a minute a strip. `strips.py plan` > `draw.sh st-taiga-<layer>` > `strips.py join`, `forts`; `gate.mjs ... big` renders the forts.
+- **All strips share one canvas** (2332 x 777 of the page's units), so at rest they add up to the accepted picture. The accepted picture, with the road, stands in the middle of each plan.
+- **First try:** only the near land kept its place; the mountains, lake and earth came back at other sizes, up to 1.4 times. **Second:** code clears away what is not the layer (the near land's own outline makes the others grey where it covers them) and the prompt says "what is painted there is final, paint only the grey". Then every measured block sat within 2 px (`blocks.py`). *Do it this way for every country, near land first.*
+- **The lake is a hole in the middle strip; the water is code:** what stands above the waterline turned over in thin swaying rows, the water's colour, ripples, rain's rings, the moon's path. No second painting for the weather.
+- **Near land and ground move with the fort;** middle land 0.3, far land 0.12. In grey weather the land also loses colour. Zoomed in, the sharp road of round 9 shows through the Gate.
+- **Checked:** `shots.mjs` with TG=1 (no file missing, 60 frames a second), `seetaiga.py` (Haiku, 10 stills: no gap or end at the far left and right, water believed in clear weather, rain and night).
+- **Weak:** the near land is soft when zoomed in (low resolution); fog is thin over near trees; the mirror image is too crisp in rain; winter, spring and autumn not drawn.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

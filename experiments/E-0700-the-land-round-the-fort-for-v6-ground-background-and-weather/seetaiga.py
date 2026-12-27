@@ -1,0 +1,10 @@
+import sys, look as K; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
+B='A still of a moving scene in a side-on fort game: a northern land in separate layers (mountains, forest with a lake, near meadow with birches and a road, cut earth), the lake\'s water, sky and weather made by code. '
+Q={'none_clear':'No fort here. Judge short: 1 Is the land one whole: any gap, floating layer, hard line, doubled thing, pink edge? Where (percent)? 2 The lake: does it look like water with a believable mirror image; is the waterline right, or does it look like glass stripes, noise, a pasted band? 3 Does the road begin and end naturally? 4 The worst thing. Beauty 1-10.',
+'tall_clear':'Judge short: 1 Fort and land: any see-through part, pink edge, gap between fort and earth, sky or water beside the cellars? 2 The lake: believable water? 3 Is the road seen through the middle ground-floor room (the Gate)? 4 Worst thing. Beauty 1-10.',
+'tall_clear_330':'The camera is far to the right. Short: any empty edge, gap, layer that ends, or hole in the land? Does the lake still end naturally? Worst thing.',
+'tall_clear_-330':'The camera is far to the left. Short: any empty edge, gap, layer that ends, or hole in the land? Does the lake still end naturally? Worst thing.',
+'small_clear':'A small starter fort. Short: 1 Fort and land fit, any pink, gap? 2 Road seen through the Gate (middle ground-floor room)? 3 Worst thing.',
+'none_rain':'It rains. Short: does the lake look like water in rain (grey, rings)? Does the whole picture agree in light? Worst thing.','tall_fog':'Thick fog. Short: does it look like fog? Worst thing.','none_clear_0_1_1':'It is night. Short: does the lake look right at night? Worst thing.','none_storm':'Thunderstorm. Short: water, light, worst thing.','tall_clear_0_2.6':'Zoomed in. Short: which layers are blurred, and how badly? Is the road seen through the Gate good? Worst thing.'}
+A=sys.argv[1:] or list(Q)
+with T(5) as x: [print('==',*r,'\n') for r in x.map(lambda n:(n,K.L.ask([Image.open(f'{K.H}/raw/shots/tg/{n}.png').convert('RGB')],B+Q[n])),A)]
