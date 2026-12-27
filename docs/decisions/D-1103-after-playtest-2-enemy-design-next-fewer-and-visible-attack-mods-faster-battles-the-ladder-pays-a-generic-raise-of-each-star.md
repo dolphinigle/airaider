@@ -5827,3 +5827,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2926. **The report's middle in pieces; all its woodcuts redrawn in one hand (2026-12-27, the designer, on E-0669's round 6).** "yup middle should be in pieces. ok these looks fine BUT the artstyle is obviously very mismatched between left side and the rest. re-draw them entirely so the eartstyle is consistent in this page"
 
 2927. **Things may stand in the middle of the room, the furnace too; no doors unless they make sense (2026-12-27, the designer, on E-0691 round 8).** Verbatim: "i think your instruciton should be clearer to allow the ai to place objects on the empty spaces even in the middle of the room. it still doesnt put the ufrnance in the center." "ALSO they often draw doors etc on the side walls" "wait a minute, disallow doors no? unless it maeks sense" "like a corridor behind them then can have doors". So a room has no doors unless its row names them (a gate, a vault, a corridor behind with doors along it).
+
+2929. **No decoration on the report's left border (2026-12-27, the designer, on E-0669's round 7).** "dont have the decoration on the LEFT border it makes it too busy."

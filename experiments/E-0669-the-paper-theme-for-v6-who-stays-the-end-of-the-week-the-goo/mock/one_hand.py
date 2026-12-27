@@ -9,7 +9,7 @@ def facts():
     s = np.asarray(Image.open('raw/plan/week-one-colour.png').convert('RGB')).astype(float); a = np.full_like(s, 0); a[:] = P
     edge = np.asarray(Image.open('raw/pics/week-one-4b.png').convert('RGB').resize((1672, 941), Image.LANCZOS)).astype(float); a[:12] = edge[:12]; a[928:] = edge[928:]; a[:, :16] = edge[:, :16]; a[:, 1655:] = edge[:, 1655:]
     def put(x0, y0, x1, y1, dx=0, dy=0): r = s[y0:y1, x0:x1]; a[y0 + dy:y1 + dy, x0 + dx:x1 + dx] = np.where((np.abs(r - q).max(2) < 8)[..., None], P, r)
-    put(34, 20, 250, 74); put(34, 86, 416, 394); put(36, 420, 416, 602); put(36, 632, 416, 806); put(456, 26, 1086, 398); put(465, 420, 722, 586, 0, 22); put(764, 424, 1076, 608, 0, 22)
+    put(34, 20, 250, 74); put(34, 86, 416, 394); put(36, 420, 416, 602); put(36, 632, 416, 806); put(456, 26, 1086, 398); put(465, 420, 722, 586, 0, 22); put(764, 424, 1076, 608, -12, 22)
     put(1136, 26, 1642, 280); put(1136, 300, 1642, 366, 0, 18); put(1136, 388, 1642, 552, 0, 42); put(1136, 578, 1642, 672, 0, 22); put(452, 806, 1378, 918); put(1392, 804, 1650, 922); return a
 def blocks(a, grow=9): # the facts' own areas, joined where they are close
     m = np.abs(a - P).max(2) > 26; m[:14] = m[926:] = False; m[:, :18] = m[:, 1653:] = False; m = nd.binary_closing(np.pad(m, 20), iterations=9)[20:-20, 20:-20]; l, n = nd.label(m); o = np.zeros_like(m)

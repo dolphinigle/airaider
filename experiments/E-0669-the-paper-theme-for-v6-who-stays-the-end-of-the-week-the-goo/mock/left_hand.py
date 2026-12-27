@@ -23,9 +23,8 @@ else:
     N = nd.binary_dilation(np.abs(a * 255 - P).max(2) > 26, iterations=5); L = np.asarray(tone(Image.open('raw/pics/hand-left.png')).resize((R - 14, round((R - 14) * 1888 / 833)), Image.LANCZOS)).astype(float) / 255
     def part(n, y0, y1, dys):
         z = L[y0 - 10:y1 - 10]; m = z.min(2) < .84; best = min(dys, key=lambda d: ((m & N[y0 + d:y1 + d, 14:R]).sum(), abs(d))); f = N[y0 + best:y1 + best, 14:R]; print(n, 'moved', best, 'on facts', round(float((m & f).sum() / max(1, m.sum())), 3)); z = z.copy(); z[f] = 1; a[y0 + best:y1 + best, 14:R] *= z
-    L[:90, :196 - 14] = 1; side = L.copy(); side[:, 22:] = 1
-    for y0, y1 in ((90, 330), (420, 550), (640, 770)): a[y0:y1, 14:R] *= side[y0 - 10:y1 - 10]
-    part('top', 12, 90, range(-2, 1)); part('scales', 330, 420, range(-6, 26)); part('castle', 550, 640, range(-6, 26)); part('tavern', 770, 918, range(0, 9)); v = cut('thin-v'); k = 770 / v.height; w = round(v.width * k); print('upright vine', w, 'wide')
+    L[:, :20] = 1  # no decoration on the left border (point 2929)
+    part('scales', 330, 420, range(-6, 26)); part('castle', 550, 640, range(-6, 26)); t = cut('tavern-three'); w = min(380, round(108 * t.width / t.height)); h = round(w * t.height / t.width); print('drinkers', w, h); wood(t, 222 - w // 2, 920 - h, w); v = cut('thin-v'); k = 770 / v.height; w = round(v.width * k); print('upright vine', w, 'wide')
     for x in (436, 1102): z = np.asarray(v.resize((w, 770), Image.LANCZOS)).astype(float) / 255; a[26:796, x - w // 2:x - w // 2 + w] *= z
     for f, x, y, w in (('thin-cart', 1134, 286, 508), ('thin-logs', 1134, 390, 508), ('low-forest', 1134, 716, 508), ('thin-tools', 456, 402, 624), ('low-land', 456, 656, 624)): wood(cut(f), x, y, w)
     Image.fromarray((a * 255).clip(0, 255).astype('u1')).save('raw/plan/week-one-5.png')
