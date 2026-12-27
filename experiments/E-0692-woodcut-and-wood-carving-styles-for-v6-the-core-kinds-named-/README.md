@@ -2,10 +2,10 @@
 id: E-0692
 title: Woodcut and wood carving styles for v6: the core kinds, named, with samples
 date: 2026-12-27
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: Which woodcut and wood carving styles does v6 use, and does each have a sample and a recipe?
-verdict:                  # one line, filled in when done: the answer
+verdict: Vivid Woodcut (late Gothic, colour for interface, sepia for decoration), Background Woodcut (the merc card's, from one corner on buildings), Wood Carving, Newspaper Engraving; all with samples and recipes in art-on-paper.md
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -24,8 +24,8 @@ The page: https://claude.ai/artifact/Ws4jHruuqTpQtdtw7MKkS1 (slug `f1d681ff-d646
 
 ## Verdict
 
-"All looks fine to me" (point 2895): the vivid styles are accepted, older concept pictures stay. The animal is only the merc's subject, so the three buildings were drawn again with their things alone and growing from the lower right corner (`prompts/bg2-*`), shown on three sheet shapes beside the old all-round layout. To settle: that layout, and the number of newspaper pictures (FT-147).
+"All looks fine to me" (point 2895): the vivid styles are accepted, older concept pictures stay. The animal is only the merc's subject, so the three buildings were drawn again with their things alone and growing from the lower right corner (`prompts/bg2-*`), shown on three sheet shapes beside the old all-round layout. Both settled (point 2896): one corner, or two woodcuts in two corners; 200 adverts, 100 small news, 50 large newspaper pictures (FT-147).
 
 ## Next
 
-On the designer's word: the guide's "proposed" lines made final; FT-141 gets the table and the drawing. Then back to E-0690 "Next" ("End the week?" with the Gothic scenes `goth-gate`, `goth-dog`, `goth-road`), then the end-of-week report.
+FT-141 (50 building backgrounds) and FT-147 (350 newspaper pictures): each a table first. E-0690 goes on.

@@ -1197,7 +1197,7 @@ The designer, verbatim: "add note for v6: allow demolishing foundation as long a
 The designer: "pls add todo to draw the woodchips too" (Claude's reading: the woodcuts).
 
 - **What it is:** the engraved drawing behind the facts on a building's great sheet, at 27% (concept-art.md, "The production buildings on paper": "Each building has its own strip and woodcut"). It says what the building does: an ox and plough for the farm, anvil and forge for the smithy, a wagon of gifts for the Embassy.
-- **The style and layout (point 2895):** art-on-paper.md, "Background Woodcut": the things used in the building, no animal; growing from the lower right corner (that part waits for the designer). Samples: E-0692 `prompts/bg2-*.txt`.
+- **The style and layout (point 2895):** art-on-paper.md, "Background Woodcut": the things used in the building, no animal; growing from the lower right corner; a second one at the upper left is allowed (point 2896). Samples: E-0692 `prompts/bg2-*.txt`.
 - **Have their own:** Farm, Smithy, Embassy. **To draw: the other 50.** Until then the inside-building screens borrow the end-of-week paper's (E-0669 `raw/pics/dr-w-*.png`: store, captives, control, Prestige, quest, skill, mood); which building uses which: E-0678 `mock/assets.py`.
 - **How:** on Codex, the farm's as the reference (E-0675 `raw/pics/wc-farm.png`, prompts `wc-*.txt`); `parts.py` `woodcut()` colours it in three inks and clears the paper. Glow behind the text stays (point 2683).
 - **Not this:** the carved strips beside the sheets are done for all 53 (point 2736, `docs/img/concept-art/building-strips/`).
@@ -1244,11 +1244,11 @@ The designer, verbatim: "pls add note for v6: when in shortage goods priority sh
 
 ## FT-147 — v6: many more newspaper pictures, so adverts and small news are drawn by chance
 
-**Status:** to plan and draw, the amount waits for the designer · **Reported:** 2026-12-27 (D-1103 point 2895)
+**Status:** to plan and draw · **Reported:** 2026-12-27 (D-1103 point 2895)
 
 The designer: "newspaper engraving is NOT done generating, we want way more so the ads are randomly picked not the same vo erna dn over".
 
 - **What:** the paper's filler (points 2000, 2001, 2017): boxed adverts and unrelated small news, each a Newspaper Engraving with one line of text; and the large picture of a week with no events. The game picks by chance and does not repeat one until the pool is through *(Claude's)*.
-- **How many (*Claude's proposal*):** 80 adverts, 40 small news, 20 large pictures.
+- **How many (point 2896):** about 200 adverts, 100 small news, 50 large pictures.
 - **Style:** Newspaper Engraving ([art-on-paper.md](design/art-on-paper.md), "The kinds of woodcut"); the sample is `docs/img/concept-art/paper/style-newspaper-engraving.jpg`, the words are in E-0615 `prompts/FPE.txt`.
 - **First:** a table, one plain sentence a picture with its line of text (docs/design/tables.md); then size, why and price to the designer; one picture; then the rest. No children, no young animals; nothing that reads as real company news.

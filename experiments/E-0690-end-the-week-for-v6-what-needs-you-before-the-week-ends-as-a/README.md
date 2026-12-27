@@ -61,7 +61,7 @@ Refused (point 2889): "style is wrong", the newspaper's engraving is the newspap
 
 **Round 8:** on the sepia woodcuts the designer: "hmm, im thinking more of medieval style era mural? can you demo several mural styles for this?" One calm scene in six medieval styles, one brown ink (`prompts/mural-a` to `-f`: Bayeux Tapestry, Romanesque wall painting, Gothic manuscript margin, early block print, Nuremberg Chronicle woodcut, thousand-flowers tapestry; Codex, about 90 s each), on the page's tab "Medieval styles", each to be seen on the calm week. Waiting for the designer's pick. The picked style then replaces the style words of Colour and Sepia Woodcut in art-on-paper.md (both stay one style), with one coloured sample.
 
-**Picked: E** (point 2892). The three scenes are redrawn in it (`prompts/goth-*`, not in the mock yet). First the style documents are finished: E-0692.
+**Picked: E** (point 2892). The three scenes are redrawn in it (`prompts/goth-*`) and are in the mock (round 9); the style documents are finished (E-0692). At the artist: the busy week repaired (`prompts/page-1-busy-fix.txt`) and the calm week (`prompts/page-3-calm.txt`).
 
 ## Next
 

@@ -569,5 +569,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0689](E-0689-what-a-merc-says-at-each-curio/) | What a merc says at each curio | lab | planned |  | 2026-12-27 |
 | [E-0690](E-0690-end-the-week-for-v6-what-needs-you-before-the-week-ends-as-a/) | End the week, for v6: what needs you before the week ends, as a clickable mock (concept art) | lab | running |  | 2026-12-27 |
 | [E-0691](E-0691-how-the-fort-s-rooms-look-in-the-finished-frame/) | How the fort's rooms look in the finished frame | sim | running |  | 2026-12-27 |
-| [E-0692](E-0692-woodcut-and-wood-carving-styles-for-v6-the-core-kinds-named-/) | Woodcut and wood carving styles for v6: the core kinds, named, with samples | lab | running |  | 2026-12-27 |
+| [E-0692](E-0692-woodcut-and-wood-carving-styles-for-v6-the-core-kinds-named-/) | Woodcut and wood carving styles for v6: the core kinds, named, with samples | lab | done | Vivid Woodcut (late Gothic, colour for interface, sepia for decoration), Background Woodcut (the merc card's, from one corner on buildings), Wood Carving, Newspaper Engraving; all with samples and recipes in art-on-paper.md | 2026-12-27 |
 <!-- index:end -->
