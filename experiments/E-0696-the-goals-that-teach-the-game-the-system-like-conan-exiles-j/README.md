@@ -104,6 +104,12 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Thralls is unlocked when "The first captive" is done (point 3039, the designer).**
 
+**The captive trade and The first thrall both appear when the first captive is taken in (point 3040, the designer).**
+
+**The first thrall goes step by step (point 3041, the designer):** the Thrall Exercise Yard, make the captive a thrall, a job; Control is a path of its own after it, first the building, then the worker. *Claude's:* its name "Under control", and that it appears with the first thrall. Now 45 paths, 175 points.
+
+**Control and Terror are two routes, and Terror copies Morale without the winter (point 3042, the designer):** Introduction to Terror, More Terror (level 7), Stronger thralls (levels 10, 15, 20, hard). *Claude's:* the names; "win a quest with a thrall in the squad" is now only explained on the card. Now 47 paths, 181 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
