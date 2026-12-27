@@ -1,6 +1,7 @@
 """Pictures of the dialog mock -> raw/page/i/ (all from accepted pieces). python3 mock/assets.py"""
 import glob, json, os, shutil, numpy as np; from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/page/i/'; os.makedirs(O, exist_ok=True); C = '../../docs/img/concept-art/'; A = glob.glob('/mnt/work/airaider/4/experiments/E-0687-*/mock/play/')[0]
+PAINTED = dict(question='question', gold='gold', load='load', options='options', menu='menu')
 def put(k, im, q=88): im.save(f'{O}{k}.webp', quality=q, alpha_quality=88, method=4)
 for f in 'k3 f-fenn f-liss f-rurik ground sign-ew'.split(): shutil.copy(f'{A}i/{f}.webp', O)
 shutil.copy(A + 'mw.woff2', 'raw/page/')
@@ -10,3 +11,5 @@ for k, f, s in (('bg-fort', 'fort-1-busy', None), ('bg-title', 'title', None)): 
 for n in range(1, 5):
     im = Image.open(f'{C}hold/tiers/fort-T{n}.jpg').convert('RGB'); w, h = im.size; hh = w * 9 // 16; y = (h - hh) // 2; put(f'save{n}', im.crop((0, y, w, y + hh)).resize((384, 216), Image.LANCZOS), 84)
 for f in glob.glob('raw/strips/*-t[356].webp'): k, t = os.path.basename(f)[:-5].rsplit('-t', 1); shutil.copy(f, f'{O}st-{k}-{t}.webp')  # the six carvings (strips.py, cut.py)
+for k, f in PAINTED.items():
+    if os.path.exists(f'raw/pics/{f}.png'): put('paint-' + k, Image.open(f'raw/pics/{f}.png').convert('RGB'), 90)
