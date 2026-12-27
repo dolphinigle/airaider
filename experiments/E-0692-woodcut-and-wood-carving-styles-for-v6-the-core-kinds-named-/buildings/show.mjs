@@ -1,0 +1,9 @@
+// node buildings/show.mjs key ...: the real Smithy screen (E-0675 mock/play/farm.html#smithy, the fullest sheet there is) with a building's two woodcuts behind its facts -> raw/shots/wb-<key>.png and, the sheet alone, wb-<key>-sheet.png
+// needs E-0675 `python3 mock/assets.py` once (its README; if E-0669's paper-ground.css or E-0667's spectral.woff2 is missing, both are in E-0669 raw/page/)
+import fs from 'fs'; import path from 'path'; const X = path.resolve(import.meta.dirname, '../..'), D = n => path.join(X, fs.readdirSync(X).find(d => d.startsWith(n))), { chromium } = await import(D('E-0674-') + '/browser.mjs')
+const b = await chromium.launch({ args: ['--allow-file-access-from-files'], executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), p = await b.newPage({ viewport: { width: 1920, height: 1080 } }), R = D('E-0692-') + '/raw'
+export const CSS = (br, tl) => `#page::before,#page::after{content:"";position:absolute;pointer-events:none;mix-blend-mode:multiply;background-repeat:no-repeat}
+#page::before{inset:auto 0 0 auto;width:716px;height:477px;background:url(${br}) 100% 100%/100% auto no-repeat;opacity:.27}
+#page::after{inset:0 auto auto 0;width:540px;height:360px;background:url(${tl}) 0 0/100% auto no-repeat;opacity:.35}#page>*{z-index:1}`
+for (const k of process.argv.slice(2)) { await p.goto('about:blank'); await p.goto(`file://${D('E-0675-')}/mock/play/farm.html#smithy`); await p.evaluate(() => document.fonts.ready); const u = s => 'data:image/webp;base64,' + fs.readFileSync(`${R}/ink/${k}-${s}.webp`).toString('base64'); await p.addStyleTag({ content: CSS(u('br'), u('tl')) }); await p.waitForTimeout(500)
+  await p.screenshot({ path: `${R}/shots/wb-${k}.png` }); await p.screenshot({ path: `${R}/shots/wb-${k}-sheet.png`, clip: { x: 1204, y: 46, width: 716, height: 1034 } }); console.log(k, 'shown') } await b.close()

@@ -1,5 +1,7 @@
 # Wood carvings: how to write and make a carved strip
 
+The other kinds of woodcut and when to use which: [woodcuts.md](woodcuts.md).
+
 The upright woodblock strip between a picture and its paper: one ornament a building, printed on the building's tier colour. Read this before asking for a new one, for a new building or for anything else that needs a strip. (The designer, 2026-12-26: "add a guide how to write the wood carvings when we definitely need more later".)
 
 ![A sheet as it was drawn, and its six strips cut and coloured, tiers I to VI](../img/concept-art/paper/wood-carvings-sheet-and-strips.jpg)
