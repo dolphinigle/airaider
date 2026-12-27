@@ -12,11 +12,11 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NOW: all of tier 1 is drawn, above and below ground (points 3108, 3114)
+## NOW: tier 1 and upper tier 2 are drawn (points 3108, 3114, 3123); upper tier 2 waits for the designer's look
 
-All 101 rooms of tier 1 have a picture (53 above, 48 below), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. The designer on the 48 below: three faults, "the rest looks good" (point 3114); **the four rooms drawn again for them wait for their look.** Next, on the designer's word only:
-1. Offered: War Room 1 (above and below), Discipline Yard 1 and Common Room 1 above, and Mess Hall 1 below have a person on a stool, a bucket, books or a rock; draw them anew if the designer says so.
-2. **Before tiers 2 to 4:** one room with the new terrace wording (`behind: out`, for example Guild Hall 4), since it is not drawn yet. Then tier by tier, a handful first.
+Drawn: all 101 rooms of tier 1 (accepted but for the nine drawn again since, on the page) and **all 53 of tier 2 above ground, not yet accepted**, on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
+1. What they name in tier 2: fix the row, then draw anew.
+2. Tier 2 below ground (48; Library 2 below and Captive Market 2 below are drawn), then tiers 3 and 4. The Gates of tiers 3 and 4 still have the old picture with a road.
 
 **How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing.
 
@@ -320,6 +320,15 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 41: five floors cleared, upper tier 2 (point 3123)
+
+- **The designer:** "yup sure draw the 5 above. then i think go ahead and draw upper T2".
+- **The five, all with an empty floor now:** War Room 1 above and below (no stools; the table lifted again), Discipline Yard 1, Common Room 1, Mess Hall 1 below.
+- **Tier 2: 47 drawn, six old pictures kept** (Guild Hall, Library, Kitchen, Training Ground, Prison, Archery Range). A handful first, with the first terrace (`behind: out`, the Laundry): a whole back wall with arches, as meant. Front pieces: War Room, Tavern, Apothecary, Bathhouse (the Prison's stood).
+- **Drawn anew:** the Gate and the War Room (coats of arms: a row with the word banner or flag had lost the "no coats of arms" line; now "banners are plain cloth", and only the Embassy's foreign flags are free), Tailor and Workshop (their table reached under the people), Mine (stones), Mage's Study (a raised rim round the circle, now "painted flat on the floor"), Tailor twice more (a dressmaker's dummy: `NODUMMY` in `one_room.py`). The Archery Range's new crowd sat close, so the older picture stays, without people.
+- **Row changed:** the Common Room's dartboard is a cider barrel.
+- **Left as they are:** no visitors came out in the Beast Pens; the Workshop's and the Alchemy Lab's workers stand on planks and a step of their own (the sprite's). Old pictures: `raw/pics/old40`.
 
 ### Round 40: two presses, a prison with a kitchen, people on a rope (point 3114)
 

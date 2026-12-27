@@ -3,6 +3,7 @@ The game lays its own frame and walkway over the room's edges. The first way, th
 import sys, os, re, glob; H = os.path.dirname(os.path.abspath(__file__)); X = glob.glob(H + '/../E-0648-*')[0]; sys.path[:0] = [H, X]
 import words as T; from PIL import Image
 Z = 1774/1536; RX, RY = 48*Z, 27*Z; SIZE = {'near': (78, 95), 'mid': (78, 92), 'far': (78, 89)}   # height and feet, % of the room; one scale for everybody, front or back, so that heights compare (pt 2965); x .9, for a figure of 190 cm, the baseline (pt 2968): 70% (54% until round 16; the concept fort's people are about 80%)
+NODUMMY = " No mirror and no dressmaker's dummy."   # the artist adds them to every sewing room
 FORT = {1: "a mercenary company's first home, humble, handmade and cosy", 2: "a mercenary company's small, sturdy castle", 3: "a mercenary company's proud stone castle", 4: "a mercenary company's rich and luxurious castle"}
 def table():
     R = {}; b = r = None
@@ -42,7 +43,7 @@ The attached picture is only a measure. Its pale figures show how big people are
 
 Style: {T.STYLES['sprite'][2]}
 
-No text, letters or numbers{'' if re.search('flag|banner|pennant', say+r['walls']+r['things']) else ', no banners, flags or coats of arms'}.
+No text, letters or numbers{', no coats of arms: banners are plain cloth' if re.search('banner|pennant', say+r['walls']+r['things']) else '' if re.search('foreign', say+r['walls']+r['things']) else ', no banners, flags or coats of arms'}.{NODUMMY if r['name'] and re.search('sewing|tailor|laundry|wardrobe', (r['name']+r['space']).lower()) else ''}
 """
 # what lies behind the people: closed (a back wall), gate (one huge opening, only magenta past the threshold: the panorama draws the path), rail (a balcony, open past a railing), land (the Farm, the Pasture), sea (the Port, painted).  open rooms have NO wall behind them, in the words and in the picture fed
 SIDES = 'No walls at the left and right: it runs on past both edges.'
