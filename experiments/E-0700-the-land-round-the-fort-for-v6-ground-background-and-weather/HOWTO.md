@@ -97,5 +97,5 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 ## Where the countries stand
 - **Taiga:** done, four seasons and deep ground, all full size.
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
-- **Plains:** draft B (`raw/pics/whole-plains8.png`, point 3188), in the moving scene as Codex layers `PNfront PNmid PNfar`, cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`. Waiting on the designer. Then step 4 (4 pictures, $0.29; ask first).
-- **Wasteland:** a land broken by a spell (point 3189); D floating islands (`whole-wasteD2`), E giant crystal (`whole-wasteE4`), F two titans (`whole-wasteF3`) shown, waiting for the pick. Then step 3.
+- **Plains:** draft B (`raw/pics/whole-plains8.png`, point 3188), in the moving scene as Codex layers `PNfront PNmid PNfar`, cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`; "plains looks good" (point 3193). Next: step 4 (4 pictures, $0.29), on the designer's go.
+- **Wasteland:** dark, battlefield remnants and ruins (point 3194; the magic lands D, E, F and the first A, B, C are dropped). G `whole-wasteG1`, H `whole-wasteH3`, I `whole-wasteI2`, J `whole-wasteJ1` shown, waiting for the pick. Then step 3, with a dark sky of its own in `taiga.js`.
