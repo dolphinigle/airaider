@@ -35,8 +35,10 @@
   "kit": "bare fists",
   "variant": "black wolf beast",
   "work": "Doctor: washes and dresses the wounds of patients in the infirmary",
-  "transform": "a towering black wolf beast-man with a powerful bara build, thick black fur silvered along the mane, long dark claws, white fangs and burning yellow eyes, the open army shirt and brown trousers stretched tight over him",
-  "lowerGarment": "tight dried-rust brown wool trousers"
+  "transform": "a feral black wolf beast, huge and hunched: a real wolf's head, thick black fur, long claws and burning yellow eyes, the rags of his clothes still on him",
+  "lowerGarment": "tight dried-rust brown wool trousers",
+  "form": "feral",
+  "animal": "Black wolf"
  },
  {
   "kind": "merc",
@@ -75,7 +77,9 @@
   "variant": "striped tiger beast",
   "work": "Artistry: performs lively drum dances and tumbling for the camp's guests",
   "transform": "a sleek, muscular tiger beast-man with bright orange fur, bold black stripes, a white muzzle and chest, a streaked high-tied mane, curved claws, a long striped tail and gleaming yellow eyes, the orange cords and black breeches stretched to fit",
-  "lowerGarment": "short stretchy black breeches"
+  "lowerGarment": "short stretchy black breeches",
+  "form": "anthro",
+  "animal": "Tiger"
  },
  {
   "kind": "merc",
@@ -113,8 +117,10 @@
   "kit": "a slim polished walking cane with a plain copper knob",
   "variant": "black-horned ram beast",
   "work": "Negotiation: brokers fair trade contracts between merchants at the trading house",
-  "transform": "a grand, broad-chested ram beast-man with thick silver wool over the shoulders and neck, a smooth dark grey muzzle, huge curled black horns, heavy black hooves and calm amber eyes, the velvet waistcoat straining and the laced breeches let out to fit",
-  "lowerGarment": ""
+  "transform": "a real, big ram with thick silver wool and great curled black horns, the copper velvet waistcoat still on it",
+  "lowerGarment": "",
+  "form": "animal",
+  "animal": "Black-horned ram"
  },
  {
   "kind": "merc",
@@ -152,6 +158,8 @@
   "kit": "bare fists in brass-studded brown leather gloves",
   "variant": "grizzly bear beast",
   "transform": "a towering grizzly bear beast with a massive round-bellied build, thick shaggy brown fur, a moss-green tint to the muzzle, heavy black claws and bright brown eyes, the blue breastplate and red cape stretched across his great chest",
-  "work": "Crafting: carves wooden bowls and spoons in the workshop"
+  "work": "Crafting: carves wooden bowls and spoons in the workshop",
+  "form": "anthro",
+  "animal": "Grizzly bear"
  }
 ]

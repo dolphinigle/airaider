@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "European poacher thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly European poacher who becomes a grey wolf and always knows where the door is.",
+  "personality": "sly, quick, cheeky, watchful",
+  "expression": "a crooked grin with one brow up",
+  "face": "light tanned skin, messy chestnut hair, stubble, quick green eyes",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a patched moss-green hunting vest, open over his bare chest, worn brown hide trousers, scuffed boots",
+  "palette": [
+   [
+    "moss green",
+    "#5f6f3a"
+   ],
+   [
+    "worn brown",
+    "#6b4a31"
+   ],
+   [
+    "iron grey",
+    "#7b7e83"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "wolf form",
+  "disposition": "Schemer",
+  "before": "A poacher who hunted the king's deer",
+  "clothesKind": "worn-out",
+  "restraintWeight": "middle",
+  "restraint": "an iron collar with a long chain to a wall ring",
+  "breaksChains": false,
+  "form": "feral",
+  "animal": "Wolf",
+  "transform": "a feral grey wolf beast, huge and hunched: a real wolf's head, shaggy grey fur and long claws, the rags of his vest and trousers still on him",
+  "heritage": "european",
+  "skin": "light tanned",
+  "dress": "western"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Roman commander thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A proud Roman commander who spreads an eagle's wings and still gives orders in chains.",
+  "personality": "proud, stern, unbending, brave",
+  "expression": "a hard commanding stare, chin high",
+  "face": "olive skin, short iron-grey hair, a clean strong jaw, dark brown eyes",
+  "body": "mature",
+  "bodyText": "a mature build: an older, solid, strong body",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a dented bronze muscle breastplate, a faded red pleated kilt, worn strapped sandals",
+  "palette": [
+   [
+    "dented bronze",
+    "#a5793b"
+   ],
+   [
+    "faded red",
+    "#9a4038"
+   ],
+   [
+    "iron grey",
+    "#6d6f75"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "eagle form",
+  "disposition": "Defiant",
+  "before": "A legion commander who refused to surrender",
+  "clothesKind": "worn-out",
+  "restraintWeight": "middle",
+  "restraint": "a riveted iron collar, a chain running from it to an iron cuff on each wrist",
+  "breaksChains": true,
+  "form": "partial",
+  "animal": "Eagle",
+  "transform": "himself with great brown eagle's wings, and feathered arms ending in talons",
+  "heritage": "roman",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

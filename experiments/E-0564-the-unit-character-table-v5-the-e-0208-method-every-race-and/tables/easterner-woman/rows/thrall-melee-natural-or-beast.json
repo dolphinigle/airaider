@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Chinese temple-gatekeeper thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumpy Chinese gatekeeper who becomes a guardian lion and expects better manners.",
+  "personality": "grumpy, blunt, dutiful, secretly kind",
+  "expression": "a sour frown with one raised brow",
+  "face": "fair skin, black hair pinned up in a plain round bun, sharp dark brown eyes, a beauty mark by the lip",
+  "body": "curvy",
+  "bodyText": "a curvy hourglass build: a full bust, a clear waist, round hips",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a short grey padded jacket, a thick red cord belt, wide black trousers, cloth shoes",
+  "palette": [
+   [
+    "padded grey",
+    "#7f8286"
+   ],
+   [
+    "cord red",
+    "#a8322d"
+   ],
+   [
+    "wide black",
+    "#2b2a2c"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "guardian lion form",
+  "disposition": "Resentful",
+  "before": "A gatekeeper at a mountain temple",
+  "clothesKind": "worn-out",
+  "restraintWeight": "light",
+  "restraint": "a plain iron collar",
+  "breaksChains": false,
+  "form": "animal",
+  "animal": "Guardian lion",
+  "transform": "a real, huge guardian lion with a curled golden mane, the red cord round its neck",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Japanese silk-weaver thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A sweet-voiced Japanese weaver with a spider's legs who never lets go of what she loves.",
+  "personality": "sweet-voiced, clinging, jealous, patient",
+  "expression": "a smile far too sweet, eyes wide",
+  "face": "porcelain skin, long straight black hair with a blunt fringe, dark violet eyes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build: long legs, a narrow waist, light muscle",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a faded violet kimono slipping off one shoulder, a dark sash, bare feet",
+  "palette": [
+   [
+    "faded violet",
+    "#76628f"
+   ],
+   [
+    "thread red",
+    "#b02a37"
+   ],
+   [
+    "sash black",
+    "#29262d"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "spider form",
+  "disposition": "Obsessive",
+  "before": "A silk weaver with a loom of her own",
+  "clothesKind": "worn-out",
+  "restraintWeight": "very light",
+  "restraint": "a silk cord tied round each wrist",
+  "breaksChains": false,
+  "form": "partial",
+  "animal": "Spider",
+  "transform": "herself with four long black spider's legs growing from her back",
+  "heritage": "japanese",
+  "skin": "porcelain",
+  "dress": "eastern"
+ }
+]

@@ -6,7 +6,7 @@
   "id": "melee-natural-or-beast-1",
   "name": "Chinese silver-fox guardian",
   "archetypeFamily": "onee-san",
-  "twist": "A tender, teasing Chinese who becomes a great silver fox beast to protect her companions.",
+  "twist": "A tender, teasing Chinese who grows a silver fox's tail and claws to protect her companions.",
   "personality": "tender, teasing, protective, self-assured",
   "expression": "a warm, knowing smile with softly lowered eyes",
   "face": "a Chinese face with fair skin, a soft oval shape, a small straight nose and full peony-pink lips; long upswept golden eyes under gently arched brows; silver-grey hair in long flowing waves past her shoulder blades, parted to one side",
@@ -37,7 +37,9 @@
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern",
-  "transform": "a tall, curvy fox-woman beast with thick silver fur, a white throat and chest, a slim muzzle, tall ears, golden eyes, long dark claws and one huge full tail, her halter gown stretched to fit"
+  "transform": "herself with tall silver fox ears, one enormous silver fox tail, long dark claws and fangs",
+  "form": "partial",
+  "animal": "Silver fox"
  },
  {
   "kind": "merc",
@@ -46,7 +48,7 @@
   "id": "melee-natural-or-beast-2",
   "name": "Japanese black-serpent wanderer",
   "archetypeFamily": "mysterious",
-  "twist": "An unknowable Japanese wanderer who becomes a black serpent beast when the fighting starts.",
+  "twist": "An unknowable Japanese wanderer who becomes a black serpent from the waist down when the fighting starts.",
   "personality": "secretive, composed, watchful, quietly amused",
   "expression": "an unreadable half-smile and a steady, unblinking gaze",
   "face": "a Japanese face with pale fair skin, a long narrow shape, high smooth cheekbones, a slender nose and thin dark-plum lips; narrow single-lidded yellow-green eyes; green-black hair, perfectly straight and glossy, falling to her ankles from a centre parting",
@@ -77,7 +79,9 @@
   "heritage": "japanese",
   "skin": "fair",
   "dress": "elven",
-  "transform": "a sleek serpent-woman beast with glossy black scales and a pale moss throat, a slender woman's upper body above long powerful coils, a smooth hooded head, curved fangs and yellow-green slit eyes, the scaled dress stretched over her torso and opening above the coils"
+  "transform": "herself from the waist up with fangs and slit eyes, a giant, glossy black serpent from the waist down",
+  "form": "partial",
+  "animal": "Black serpent"
  },
  {
   "kind": "merc",
@@ -117,16 +121,18 @@
   "heritage": "korean",
   "skin": "tanned",
   "dress": "eastern",
-  "transform": "a broad, powerful tiger-woman beast with deep amber fur and bold black stripes, a cream muzzle and throat, round ears, heavy clawed paws, a long striped tail and burning amber eyes, her scout's coat strained across the shoulders"
+  "transform": "herself, feral: orange striped fur on arms, shoulders and legs, tiger's ears, a long tail, great clawed paws and fangs, her own face",
+  "form": "feral",
+  "animal": "Tiger"
  },
  {
   "kind": "merc",
   "group": "melee-natural-or-beast",
   "job": "Beast form (Melee fighting style)",
   "id": "melee-natural-or-beast-4",
-  "name": "Chinese golden-beast heiress",
+  "name": "Chinese golden-dragon heiress",
   "archetypeFamily": "ojou-sama",
-  "twist": "A majestic Chinese heiress who becomes a golden horned beast and expects the field to bow.",
+  "twist": "A majestic Chinese heiress who becomes a golden dragon and expects the field to bow.",
   "personality": "proud, commanding, refined, fearless",
   "expression": "a lifted chin and a cool, superior smile",
   "face": "a Chinese face with fair skin, a heart shape, a high-bridged nose, a pointed chin and crimson-painted lips; large, proud golden-brown eyes lined in red beneath fine high brows; black hair in a thick braid coiled high around her head like a crown, held by small gold pins",
@@ -157,6 +163,8 @@
   "heritage": "chinese",
   "skin": "fair",
   "dress": "dragonkin",
-  "transform": "a tall, regal dragon-like beast woman with gleaming golden scales and a pale cream belly, two swept-back bronze horns, a flowing crimson mane, long curved talons, a heavy scaled tail and bright golden eyes, her collar and brocade gown stretched to fit"
+  "transform": "a real, long golden dragon without wings, with a pale cream belly, two swept-back bronze horns, a flowing crimson mane and bright golden eyes",
+  "form": "animal",
+  "animal": "Golden dragon"
  }
 ]

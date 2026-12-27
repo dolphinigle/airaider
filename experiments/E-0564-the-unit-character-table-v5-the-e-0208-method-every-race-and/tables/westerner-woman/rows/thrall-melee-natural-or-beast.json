@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "European dancing-mistress thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict European dancing mistress who spreads a black swan's wings and corrects everybody's steps.",
+  "personality": "strict, exact, proud, disciplined",
+  "expression": "a cool look down her nose",
+  "face": "pale skin, black hair in a tight smooth bun, thin arched brows, cool blue eyes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build: long legs, a narrow waist, light muscle",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a black practice dress with a fitted top and a frayed knee-length skirt, darned grey stockings, worn black dancing shoes",
+  "palette": [
+   [
+    "practice black",
+    "#2b2a2e"
+   ],
+   [
+    "stocking grey",
+    "#8c8c92"
+   ],
+   [
+    "ribbon black",
+    "#17161a"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "black swan form",
+  "disposition": "Earnest worker",
+  "before": "A dancing mistress at a royal theatre",
+  "clothesKind": "worn-out",
+  "restraintWeight": "very light",
+  "restraint": "a plain black ribbon collar",
+  "breaksChains": false,
+  "form": "partial",
+  "animal": "Black swan",
+  "transform": "herself with great glossy black swan's wings and black feathers over her shoulders",
+  "heritage": "european",
+  "skin": "pale",
+  "dress": "western"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Roman temple-keeper thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Roman temple keeper who becomes a griffin and forgives you afterwards.",
+  "personality": "serene, gentle, forgiving, immovable",
+  "expression": "a peaceful smile with soft eyes",
+  "face": "light olive skin, long honey-brown hair in a loose braid, soft hazel eyes",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build: a very full bust, wide hips, soft strong thighs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a white wrapped linen dress, a rope belt, a thin white veil over her hair, bare feet",
+  "palette": [
+   [
+    "linen white",
+    "#ece6d8"
+   ],
+   [
+    "rope tan",
+    "#b99c6b"
+   ],
+   [
+    "feather brown",
+    "#8a6238"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "griffin form",
+  "disposition": "Serene",
+  "before": "A keeper of a temple on a hill",
+  "clothesKind": "worn-out",
+  "restraintWeight": "middle",
+  "restraint": "joined iron manacles on both wrists",
+  "breaksChains": true,
+  "form": "animal",
+  "animal": "Griffin",
+  "transform": "a real, huge griffin, half eagle and half lion, the white veil round its neck",
+  "heritage": "roman",
+  "skin": "light olive",
+  "dress": "western"
+ }
+]

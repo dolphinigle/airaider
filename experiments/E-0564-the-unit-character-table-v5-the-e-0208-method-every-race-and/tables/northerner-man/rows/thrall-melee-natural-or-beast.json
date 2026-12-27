@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Nordic ice-fisher thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle Nordic ice fisher who becomes a huge polar bear and never starts a fight himself.",
+  "personality": "gentle, shy, patient, generous",
+  "expression": "a shy smile under his beard",
+  "face": "ruddy fair skin, shaggy white-blond hair, a thick white-blond beard, ice-blue eyes",
+  "body": "bear",
+  "bodyText": "a huge bear build: a broad barrel chest, thick arms, a heavy soft middle",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a grey wool loincloth, tall shaggy fur boots, his chest bare",
+  "palette": [
+   [
+    "grey wool",
+    "#8a8c90"
+   ],
+   [
+    "snow white",
+    "#e6e8ea"
+   ],
+   [
+    "rust iron",
+    "#6b5348"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "polar bear form",
+  "disposition": "Docile",
+  "before": "An ice fisher who spent his winters alone",
+  "clothesKind": "rags",
+  "restraintWeight": "light",
+  "restraint": "a broad iron collar with a short chain hanging from it",
+  "breaksChains": false,
+  "form": "animal",
+  "animal": "Polar bear",
+  "transform": "a real, huge polar bear, the iron collar round its neck",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Slavic monk thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Slavic monk who becomes a great bison and prays each time that it is the last.",
+  "personality": "remorseful, quiet, humble, dutiful",
+  "expression": "lowered, sorrowful eyes",
+  "face": "fair skin, cropped dark-brown hair, short dark beard, sad hazel eyes",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a brown wool monk's robe torn open to the waist, a rope belt, bare feet",
+  "palette": [
+   [
+    "monk brown",
+    "#6a4a30"
+   ],
+   [
+    "rope tan",
+    "#b79b6c"
+   ],
+   [
+    "dark iron",
+    "#45464a"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "bison form",
+  "disposition": "Resigned",
+  "before": "A monk who kept a forest monastery's gate",
+  "clothesKind": "rags",
+  "restraintWeight": "middle",
+  "restraint": "a rough iron cuff on each wrist, the chain between them snapped",
+  "breaksChains": true,
+  "form": "feral",
+  "animal": "Bison",
+  "transform": "a feral bison beast, huge and hunched: a real bison's head, black horns and dark shaggy wool, broken chain ends on his cuffs, the rags of his robe still on him",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

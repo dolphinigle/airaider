@@ -38,7 +38,9 @@
   "transform": "a great crocodile beast: a towering heavy-bellied crocodilian brute with thick dark olive-green armoured scales, a pale gold belly, a long toothy snout, heavy clawed hands, a ridged tail and slit amber eyes",
   "heritage": "indian",
   "skin": "brown",
-  "dress": "southern"
+  "dress": "southern",
+  "form": "anthro",
+  "animal": "Crocodile"
  },
  {
   "kind": "merc",
@@ -79,7 +81,9 @@
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern",
-  "transform": "a massive water buffalo-man, slate-grey hide, wide sweeping back-curved horns, heavy hooves and hands, soft dark eyes, his hip cloth stretched tight"
+  "transform": "a real, huge slate-grey water buffalo with wide curved horns, the green rope belt round its neck",
+  "form": "animal",
+  "animal": "Water buffalo"
  },
  {
   "kind": "merc",
@@ -120,7 +124,9 @@
   "heritage": "desert",
   "skin": "tanned",
   "dress": "northern",
-  "transform": "a lithe black jackal-man, glossy black fur, tall pointed ears, a long narrow muzzle, long hooked claws, burning gold eyes, his coat stretched over his back"
+  "transform": "a lithe black jackal-man, glossy black fur, tall pointed ears, a long narrow muzzle, long hooked claws, burning gold eyes, his coat stretched over his back",
+  "form": "anthro",
+  "animal": "Black jackal"
  },
  {
   "kind": "merc",
@@ -161,7 +167,9 @@
   "heritage": "beach",
   "skin": "brown",
   "dress": "southern",
-  "transform": "a hulking shark-man, sleek blue-grey hide with a pale belly, a tall dorsal fin on his back, a jaw of rows of teeth, black eyes, his swim breeches stretched tight",
-  "lowerGarment": "tattered shark-blue fitted swim breeches"
+  "transform": "a feral shark beast, huge and hunched: a great white shark's head with jagged teeth, grey hide, a tall back fin and a shark's tail, the rags of his blue breeches still on him",
+  "lowerGarment": "tattered shark-blue fitted swim breeches",
+  "form": "feral",
+  "animal": "Shark"
  }
 ]

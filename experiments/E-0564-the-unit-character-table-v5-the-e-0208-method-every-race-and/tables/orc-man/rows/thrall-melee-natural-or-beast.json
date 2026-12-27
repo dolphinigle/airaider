@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Orc caravan-leader thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly orc caravan leader who becomes a woolly mammoth and always walks in front.",
+  "personality": "fatherly, calm, tireless, warm",
+  "expression": "a calm, warm smile",
+  "face": "grey-green skin, long greying black braids, a thick braided beard, short worn tusks, kind brown eyes",
+  "body": "bara",
+  "bodyText": "a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a heavy brown fur mantle over his bare chest, rough hide trousers, fur boots",
+  "palette": [
+   [
+    "mammoth brown",
+    "#5d4029"
+   ],
+   [
+    "rough hide",
+    "#8b6b48"
+   ],
+   [
+    "iron grey",
+    "#6b6e73"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "mammoth form",
+  "disposition": "Enduring",
+  "before": "A caravan leader on the frozen steppe",
+  "clothesKind": "worn-out",
+  "restraintWeight": "heavy",
+  "restraint": "an iron collar, a heavy chain wound across his bare chest",
+  "breaksChains": true,
+  "form": "animal",
+  "animal": "Mammoth",
+  "transform": "a real, giant woolly mammoth with long curved tusks, the broken chain hanging from the collar round its neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Orc swamp-pirate thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A sneering orc swamp pirate who becomes a giant lizard and loves to be feared.",
+  "personality": "cruel, sneering, loud, fearless",
+  "expression": "a wide, nasty sneer",
+  "face": "dark swamp-green skin, a black mohawk, long yellow tusks, poison-yellow eyes",
+  "body": "bara",
+  "bodyText": "a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn black loincloth, a crooked hide belt, his chest and legs bare",
+  "palette": [
+   [
+    "swamp black",
+    "#2c2f2a"
+   ],
+   [
+    "crooked hide",
+    "#6e5334"
+   ],
+   [
+    "poison yellow",
+    "#c8c03a"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "monitor lizard form",
+  "disposition": "Menacing",
+  "before": "A pirate who robbed barges in the swamps",
+  "clothesKind": "rags",
+  "restraintWeight": "heavy",
+  "restraint": "an iron collar, a chain harness round both his shoulders and across his chest",
+  "breaksChains": true,
+  "form": "feral",
+  "animal": "Monitor lizard",
+  "transform": "a feral giant lizard, huge and hunched: a real monitor lizard's head, a forked tongue, dark green scales, long claws and a heavy tail, broken chain ends and the rags of his loincloth still on him"
+ }
+]

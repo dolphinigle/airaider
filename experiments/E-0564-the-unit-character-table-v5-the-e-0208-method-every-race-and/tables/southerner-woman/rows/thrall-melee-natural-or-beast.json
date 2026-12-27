@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Tribal messenger thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright Tribal messenger who becomes a cheetah and races anybody who asks.",
+  "personality": "bright, restless, friendly, competitive",
+  "expression": "a wide, breathless grin",
+  "face": "dark brown skin, short curly black hair, bright brown eyes, a yellow stripe painted on each cheek",
+  "body": "athletic",
+  "bodyText": "an athletic build: toned, sporty muscle, firm shoulders, strong thighs",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short yellow wrap top, a short yellow wrap skirt, a yellow headband, bare feet",
+  "palette": [
+   [
+    "sun yellow",
+    "#dcae32"
+   ],
+   [
+    "dark iron",
+    "#55575c"
+   ],
+   [
+    "dust tan",
+    "#b8956a"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "cheetah form",
+  "disposition": "Cheerful survivor",
+  "before": "A messenger who ran between far villages",
+  "clothesKind": "rags",
+  "restraintWeight": "light",
+  "restraint": "an iron cuff on her right ankle with one broken link",
+  "breaksChains": false,
+  "form": "animal",
+  "animal": "Cheetah",
+  "transform": "a real cheetah, the yellow headband round its neck",
+  "heritage": "tribal",
+  "skin": "dark brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Desert poison-seller thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold Desert poison seller who becomes a black scorpion and never strikes twice.",
+  "personality": "cold, exact, greedy, patient",
+  "expression": "a thin smile with narrowed eyes",
+  "face": "bronze skin, long glossy black hair, kohl-lined pale green eyes",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build: a very full bust, wide hips, soft strong thighs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a dark sand-coloured robe slit high at one side, a black shawl, thin gold earrings, worn sandals",
+  "palette": [
+   [
+    "dark sand",
+    "#a5875c"
+   ],
+   [
+    "shawl black",
+    "#26242a"
+   ],
+   [
+    "vial green",
+    "#4f9a5a"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "scorpion form",
+  "disposition": "Cold",
+  "before": "A poison seller in a back-street bazaar",
+  "clothesKind": "worn-out",
+  "restraintWeight": "middle",
+  "restraint": "an iron collar, a chain from it to an iron cuff on her left wrist",
+  "breaksChains": true,
+  "form": "feral",
+  "animal": "Scorpion",
+  "transform": "herself, feral: black armour plates over arms, shoulders and legs, two great pincers and a huge scorpion's tail over her head, her own face with fangs",
+  "heritage": "desert",
+  "skin": "bronze",
+  "dress": "southern"
+ }
+]

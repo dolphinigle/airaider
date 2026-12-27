@@ -34,10 +34,12 @@
   "kit": "a small curled brass post horn and a sealed leather message tube on a cord",
   "variant": "fox beast form",
   "work": "Animal Handling: feeds and grooms the camp's messenger ponies",
-  "transform": "a great lithe russet fox beast running on all fours, thick russet fur with a cream chest and black-socked legs, a huge white-tipped brush tail, tall pointed ears and bright green eyes, her striped tunic and belled sash stretched across its shoulders",
+  "transform": "a real, big red fox with a huge white-tipped tail, the blue sash of bells round its neck",
   "heritage": "roman",
   "skin": "fair",
-  "dress": "catfolk"
+  "dress": "catfolk",
+  "form": "animal",
+  "animal": "Red fox"
  },
  {
   "kind": "merc",
@@ -77,7 +79,9 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
-  "transform": "a sturdy, full-figured golden ram woman with dense curly fleece, great spiralled golden horns, soft drooping ears, dark hooves and warm brown eyes, the loose blue dress filled out and its front lacing let wide"
+  "transform": "a real, big ram with thick golden fleece and great curled golden horns, the blue ribbon round its neck",
+  "form": "animal",
+  "animal": "Golden ram"
  },
  {
   "kind": "merc",
@@ -86,7 +90,7 @@
   "id": "melee-natural-or-beast-3",
   "name": "Roman white-doe seeress",
   "archetypeFamily": "mysterious",
-  "twist": "A quiet Roman seeress who becomes a moon-white doe beast and never explains the curse.",
+  "twist": "A quiet Roman seeress who grows a white doe's antlers and never explains the curse.",
   "personality": "quiet, secretive, graceful, watchful",
   "expression": "a calm, distant gaze with lips barely parted",
   "face": "a Roman face with very pale, smooth skin, a high-bridged straight nose, a long oval shape and a full, still mouth; heavy-lidded luminous grey eyes with long dark lashes; dark brown hair parted in the centre and gathered into one loose braid that reaches the floor, tied with amethyst ribbon",
@@ -117,7 +121,9 @@
   "heritage": "roman",
   "skin": "fair",
   "dress": "elven",
-  "transform": "a tall, graceful white doe woman with short moon-white fur, slender branching silver antlers, long soft ears, dark polished hooves and shining grey eyes, the halter tunic drawn close over her larger frame and its two long tails trailing behind"
+  "transform": "herself with branching silver antlers, long white doe's ears and slim legs with dark hooves",
+  "form": "partial",
+  "animal": "White doe"
  },
  {
   "kind": "merc",
@@ -157,6 +163,8 @@
   "heritage": "european",
   "skin": "fair",
   "dress": "northern",
-  "transform": "a huge, broad-shouldered brown bear woman with thick glossy chestnut-brown fur, a lighter oat-coloured muzzle and chest, rounded ears, heavy paws with dark claws and gentle hazel eyes, the wrap dress let out to its widest and the knit belt stretched around her waist"
+  "transform": "a real, huge brown bear, the green ribbon round its neck",
+  "form": "animal",
+  "animal": "Brown bear"
  }
 ]
