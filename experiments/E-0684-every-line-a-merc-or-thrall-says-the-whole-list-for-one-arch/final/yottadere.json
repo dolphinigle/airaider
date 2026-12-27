@@ -1,0 +1,5940 @@
+{
+"voice": "yottadere",
+"lines": {
+"orders/Hired | Kept in Who stays": {
+"man": [
+"If one of yours is ever bleeding, shout for me.",
+"Put my bed where I can hear everybody snore.",
+"I'll stop drinking the second one of you's in trouble. Promise."
+],
+"woman": [
+"I love you already, you know. Is that too soon?",
+"People say I'm too much. You're really sure?",
+"I'll know all their names by tonight. Hee. By tomorrow."
+]
+},
+"orders/Put to bed hurt | A bed in the Infirmary": {
+"man": [
+"Kiss my forehead, would you? Hee. It helps.",
+"Can the others sleep in here too? All of them?",
+"Hold my hand till I drop off? I'm not sleepy."
+],
+"woman": [
+"Tuck me in? Hee. Go on, properly.",
+"I'll lie still. But bring me all the gossip!",
+"Don't look so worried, you. I'm only going to bed."
+]
+},
+"prestige/Tier 2 | Almost nobody knows them yet": {
+"man": [
+"I love you lot already. Is that too soon?",
+"We all fit in one hug, honey! Quick, before we grow.",
+"That painting's all alone up there, poor thing."
+],
+"woman": [
+"Nobody knows us, honey? But we're lovely!",
+"Our first painting! Hold my arm, I'm wobbling.",
+"Such a small fort. You're never far from a hug."
+]
+},
+"prestige/Tier 3 | A few people nearby notice them": {
+"man": [
+"Let's have the neighbours round. I'll hug them at the gate.",
+"Only a few know us? I'll learn their birthdays.",
+"If those neighbours laugh at you, tell me who."
+],
+"woman": [
+"I told the neighbours about you. For hours. Hic.",
+"If anyone's watching us to hurt you, I'm sober.",
+"I'm so proud already. Is that silly, this early?"
+]
+},
+"prestige/Tier 4 | Their name is said in the nearest village": {
+"man": [
+"When they say our name, honey, I go all warm.",
+"Who said our name? I want to hug them.",
+"Let's go and thank the village. All of us."
+],
+"woman": [
+"Our name, in the village! I may have sung it.",
+"Are they saying it nicely? They'd better be.",
+"Hee. They said us! All of us, together!"
+]
+},
+"prestige/Tier 5 | The villages around know them by sight": {
+"man": [
+"Now they've all seen your lovely faces! Hic.",
+"I learnt every villager's name. Then I lost them.",
+"The villagers see me coming and fetch a chair. Bless them."
+],
+"woman": [
+"Everyone waves! Or is that one person? Hic.",
+"If you're hurt out there, somebody will know you now.",
+"They ask if I'm with you. Always, I say!"
+]
+},
+"prestige/Tier 6 | People a day away recognise them": {
+"man": [
+"Can they hear me from there? I love you!",
+"If you're hurt a day away, I'll run.",
+"A day from home, and somebody called me friend. Hic."
+],
+"woman": [
+"A day away? Too far. I'd miss you, honey.",
+"Let's walk there arm in arm. All day.",
+"A whole day's road of new friends! I'll need longer arms."
+]
+},
+"prestige/Tier 7 | The whole district knows them": {
+"man": [
+"The district knows our name. Do they know you're tired?",
+"I've been bragging about you lot all over the district.",
+"Somebody in the district called us a family. I blubbed."
+],
+"woman": [
+"Honey, how do I hug a whole district?",
+"Who in this district doesn't love you? Point.",
+"Come closer, everyone. The district can wait."
+]
+},
+"prestige/Tier 8 | A good name: people trust them": {
+"man": [
+"A stranger handed me their baby to hold. I sat down.",
+"If a job smells wrong, we say no. I'm serious.",
+"Read me that contract again, honey. The letters are swimming."
+],
+"woman": [
+"They trust me, honey. Me! I'll be so careful.",
+"Trust us? I'd trust you with my neck.",
+"Nobody's business is worth you getting hurt. Hear me?"
+]
+},
+"prestige/Tier 9 | Respected": {
+"man": [
+"Can I still hug people, now we're respected?",
+"They listen when I say you need rest. Good.",
+"I stood up straight for them. Hic. Mostly straight."
+],
+"woman": [
+"Pinch me if I giggle at the important people.",
+"Even wobbling, I get listened to! Did you see?",
+"They bow to you now. I still want to squeeze you."
+]
+},
+"prestige/Tier 10 | Popular": {
+"man": [
+"The whole street shouted hello! I shouted I love you!",
+"I've got so many people to miss now. Hic.",
+"If all these new friends tire you, lean on me."
+],
+"woman": [
+"Everybody loves you! Now they know how I feel.",
+"Strangers hugged me back, honey! Hic. All of them!",
+"They like you? Good. They'd better be gentle."
+]
+},
+"prestige/Tier 11 | Admired: others want to be like them": {
+"man": [
+"Don't let them copy our scars. I mean it.",
+"I admire you too, honey. Since the start.",
+"They want our courage? I'm only brave when you're in trouble."
+],
+"woman": [
+"They ask how we do it. We love each other, silly!",
+"Everybody says I hug too long. Now strangers want lessons!",
+"Anybody who wants to be like us can sit by me."
+]
+},
+"prestige/Tier 12 | People of rank deal with them": {
+"man": [
+"Do nobles have anybody to hug them? I worry.",
+"I bowed to a countess and stayed down there. Hic.",
+"Must I let go of your arm when the lords come?"
+],
+"woman": [
+"Nobles make me nervous. Where's your arm?",
+"If a lord is rude to you, fetch me.",
+"A countess cried on my shoulder. Poor love."
+]
+},
+"prestige/Tier 13 | Every town of the province knows them": {
+"man": [
+"Who'd nurse you in each town? I'm finding out.",
+"So many towns, and I always want to come home.",
+"They used to steer me out of town. Now they wave."
+],
+"woman": [
+"I've said I love you in every town, you know.",
+"I once cried alone in one of those towns. Look now.",
+"Every innkeeper in the province asks me how you are. Hic."
+]
+},
+"prestige/Tier 14 | Famous all over the kingdom": {
+"man": [
+"Famous, honey? Promise you won't get too busy for me.",
+"Famous people get stabbed. Stay where I can see you.",
+"I used to drink alone. Now a kingdom knows us!"
+],
+"woman": [
+"The kingdom's only just noticed? I've adored you for ages!",
+"Famous! I'm crying. Somebody hold my cup.",
+"Do they know how kind you are, all over the kingdom?"
+]
+},
+"prestige/Tier 15 | Celebrated wherever they go": {
+"man": [
+"They fill my cup in every town. Count them, honey.",
+"I cried at the last parade. And the one before.",
+"I cheer for you too, you know. Loudest of all."
+],
+"woman": [
+"Hold hands in those crowds. I nearly lost you.",
+"Another parade, honey? Walk on my wobbly side.",
+"They cheered so loudly I forgot where we were going!"
+]
+},
+"prestige/Tier 16 | The great of the land praise them": {
+"man": [
+"A great lady said lovely things about you. I forgot them!",
+"Let them praise you. You're still wearing your helmet.",
+"I told you you were wonderful! Now the lords say so!"
+],
+"woman": [
+"A prince called me devoted. Well, yes! Hic.",
+"Did they mention your lovely heart? They should have.",
+"They praise our battles. I remember who bled."
+]
+},
+"prestige/Tier 17 | The most splendid company of the kingdom": {
+"man": [
+"I hugged a pillar. I thought it was you.",
+"Which door is yours? I want to hear if you shout.",
+"So many rooms, honey! I said goodnight to all of them."
+],
+"woman": [
+"It's so grand! Hic. Which way is my bed?",
+"I'd love you in a shed, you know.",
+"Is all this ours? Truly? Come here, I'm crying."
+]
+},
+"prestige/Tier 18 | The whole world knows them": {
+"man": [
+"The world can have you tomorrow. Tonight you're ours.",
+"Anyone in the world who's lonely, come and sit with us.",
+"That's a lot of strangers. Hold my arm, would you?"
+],
+"woman": [
+"The whole world, honey! Is it spinning, or am I?",
+"If the world's watching, I'll wave. Which way?",
+"Our enemies know us everywhere now. Stay close tonight."
+]
+},
+"prestige/Tier 19 | Tales are told about them, half untrue": {
+"man": [
+"One tale has you dying. I had to leave the room.",
+"That tale makes you sound so lonely. You've got us!",
+"I tell the tales too. Hic. You're ever so brave in mine."
+],
+"woman": [
+"That tale has me drunk in battle. Never. Not once.",
+"The tales never say how much we fuss over each other.",
+"Who told that awful tale about you? I want a word."
+]
+},
+"prestige/Tier 20 | Living legends": {
+"man": [
+"Come here, you legends. Squash up. Hic.",
+"Legends usually die at the end. Not you. Not one.",
+"Will the songs say I loved you? Put that in."
+],
+"woman": [
+"Living legends, honey! Living's the part I like.",
+"I hugged a legend! Hee. It was you.",
+"Do legends get cuddles? Hic. I'm asking for me."
+]
+},
+"prestige/Tier 21 | Greater than any company there ever was": {
+"man": [
+"We're the greatest now. No more daft risks. Promise me.",
+"Is everyone here? Nobody's missing? Then yes, we're the greatest.",
+"Hic. I'd have stayed if we were the worst, you know."
+],
+"woman": [
+"Nothing higher? Hic. But I'm still floating!",
+"Greatest ever, and you all still let me lean.",
+"I'd swap being the greatest for any one of you."
+]
+},
+"out/A plain job": {
+"man": [
+"Just an ordinary job? Let's walk slowly, honey. Hic.",
+"A dull little job with you lot? I'm so happy.",
+"Nothing to it, honey. Tell me about your week."
+],
+"woman": [
+"Just a little job, hee. I'll still worry, mind.",
+"Ooh, a plain one! More time to look at you.",
+"Small job, hic. Big kiss after, same as always."
+]
+},
+"out/Answering the first one | The second voice": {
+"man": [
+"Hic. I felt that right in my chest.",
+"Mm. My arm's here if you want it.",
+"You can tell me anything, you know. Hic."
+],
+"woman": [
+"Oh, I do like your voice. Hic. Go on.",
+"You're so right! What did you say?",
+"Aww. Give me your arm and say it again."
+]
+},
+"out/The leader's shout | The front one, as they march": {
+"man": [
+"Everybody after me! Sing if you lose me!",
+"Quick march, you beauties!",
+"Catch me up! Whoever's quickest gets a cuddle!"
+],
+"woman": [
+"Come on, my lovelies! Hic! Forward!",
+"March! And link arms, I'm wobbly!",
+"Keep up! I miss you when you lag!"
+]
+},
+"out/It could get rough | Some risk of getting hurt": {
+"man": [
+"If I go quiet today, get behind me.",
+"This could go badly. Let me fuss, please.",
+"No heroes today. I'd cry for a week."
+],
+"woman": [
+"If they touch one of you, I'll stop giggling.",
+"Let me look at you all before it gets rough.",
+"It might get ugly. Who needs a squeeze now?"
+]
+},
+"out/Somebody will likely get hurt": {
+"man": [
+"Somebody's likely to get cut. I'm walking sober.",
+"Somebody could bleed today. Let it be me, not you.",
+"I counted us twice. I want that number coming home."
+],
+"woman": [
+"Somebody may come back limping. Lean on me, then.",
+"Honey, if you're cut today, you tell me first.",
+"Which of you gets hurt? Come here, all of you."
+]
+},
+"out/Somebody will surely get hurt": {
+"man": [
+"One of you will fall. I'll be right there.",
+"We all know, don't we? Give me your hand.",
+"I can't giggle. One of us will bleed."
+],
+"woman": [
+"It'll be one of you, and I can't bear it.",
+"I rolled bandages all night. We'll use them.",
+"Whoever goes down, look at me. Only at me."
+]
+},
+"out/A hard quest | One of the hard ones on the board": {
+"man": [
+"Harder than usual? I'm sticking to you like jam.",
+"A tough job! Ooh, my knees went. Hee.",
+"Hard job, this. I'll need a cuddle halfway."
+],
+"woman": [
+"A hard one! Hic. You do believe in us!",
+"You chose the hard job? Ooh, you're brave. Kiss!",
+"Hard job, good pay... I'm buying you all presents!"
+]
+},
+"out/A nightmare quest | The worst one on the board": {
+"man": [
+"I can't giggle about this one. I tried.",
+"Really, that one? Then I'm not leaving your side.",
+"I wrote you all letters. They're under my pillow."
+],
+"woman": [
+"I poured it all out this morning. All of it.",
+"That job? Then listen. I adore you. No hiccups.",
+"Hold my hand, honey. This is the worst one."
+]
+},
+"out/It suits me | They're good against this": {
+"man": [
+"Oh, I'm good at this! Hic! Stand back!",
+"Honey, this job's just my thing! Lean on me! Hic.",
+"I know this one! You'll all come home, I promise."
+],
+"woman": [
+"This one's made for me! Hic! Watch me, watch me!",
+"I'm just right for it? Oh, I could kiss you!",
+"I know this work. Even tipsy, I know it."
+]
+},
+"out/It worries me | They're bad against this": {
+"man": [
+"I'm the wrong fellow for this. Still coming, though.",
+"These ones scare me, honey. I can't hurt them.",
+"I'm no help on this job. Are you cross, honey?"
+],
+"woman": [
+"I'm no good against these. Don't let go of me.",
+"If I can't hurt them, I'll drag you out of reach.",
+"This job's bad for me. Hear that? No giggle."
+]
+},
+"out/The client wants my skill | An odd job, just right for them": {
+"man": [
+"Such good taste! They want it my way. Hee.",
+"My way's what they want. I'm staying sober for it.",
+"It's the one thing I do well. Lean on me today."
+],
+"woman": [
+"My way? Oh, I like this client. I'll hug them.",
+"I'm always too much. This client wants just that!",
+"Hee, my favourite way! I'll do it beautifully for you."
+]
+},
+"out/The client wants my people": {
+"man": [
+"My own sort, and nobody else? That's a bit lonely.",
+"Only my kind for this job? Who'll hold my arm?",
+"Just my lot wanted? Hee. I'll make you proud, honey."
+],
+"woman": [
+"Only my people will do? Oh, I've gone all warm.",
+"Only my folk? But I love you lot too!",
+"My folk only? Honey, I'm adopting you."
+]
+},
+"out/The client wants a skill I lack": {
+"man": [
+"Their way? Hic. My hands don't do that!",
+"I'm hopeless at this one. Can I cheer?",
+"Their way? I'd only fall over. I'll hold your things."
+],
+"woman": [
+"Which of you can do this? I'll adore you forever.",
+"They want what? Hee. I can't do that at all.",
+"I don't know how, but you're not going without me."
+]
+},
+"out/The client wants other people": {
+"man": [
+"Not my sort, they said. Do you still want me?",
+"They wanted another sort. I'll win them over. Hee.",
+"They wanted different folk. Walk in with me, arm in arm?"
+],
+"woman": [
+"I'm not the sort they asked for. Hic. Hello anyway!",
+"They'd rather have others. That stings a bit. Hug?",
+"If they're rude about me, don't fight them. Just stay close."
+]
+},
+"out/I'm no fighter": {
+"man": [
+"I've only a trade, and I'm coming anyway. Hic.",
+"Honey, I've never fought. Where do I put my feet?",
+"Everybody supposes I can fight. Hic. I can't, my dears."
+],
+"woman": [
+"I've never swung at anyone. I only ever hugged them.",
+"I never learned fighting. For you lot, I'll learn.",
+"Teach me to hit, quick. I'm all elbows. Hee."
+]
+},
+"out/A job for my own people": {
+"man": [
+"My own lot sent for us! They'll cry. I'll cry.",
+"My people will ask if you're kind to me. Hee.",
+"Hold my arm, would you? It's my own people this time."
+],
+"woman": [
+"My people need us. I won't touch a drop.",
+"You'll meet my folk! Hic! They all kiss, be warned.",
+"My own people sent for us! They knew me shy. Hee."
+]
+},
+"out/A job for my people's enemies": {
+"man": [
+"Paid by that lot? I'll smile with my teeth shut.",
+"I won't clink cups with my folk's enemies.",
+"Working for them? I'm cross with you. Come here anyway."
+],
+"woman": [
+"We're working for them? I need something stronger. Hic.",
+"They fought my people. I can't hug this client.",
+"I'm doing this for you. Not for them, for you."
+]
+},
+"out/Taking a side in a conflict": {
+"man": [
+"I wish they'd make up. Both of them. Hic.",
+"Don't let us ever quarrel like these two lands.",
+"So we're against the other lot now? I feel rotten."
+],
+"woman": [
+"Must we pick a side? Couldn't I pour them both one?",
+"I don't know their quarrel. I'm on your side.",
+"The other side have sweethearts too. Oh, now I'm sad."
+]
+},
+"out/A strange time to go | Blood moon, fog, a region in danger": {
+"man": [
+"Bad week for a walk. My giggles have gone.",
+"It's a rotten week out there. We're sleeping in a heap.",
+"Must it be this week? I want you all indoors."
+],
+"woman": [
+"Is it me, or... no. It's not me. Link arms.",
+"Something's bad out there this week. Count yourselves. Again.",
+"What a horrible week to take you all outside."
+]
+},
+"out/The enemies are very tough": {
+"man": [
+"How tough are they? Don't soften it for me.",
+"Stronger than the usual lot? I've sobered right up.",
+"These ones are tougher. Let them come at me, not you."
+],
+"woman": [
+"Such strong ones... I'd better stop at two cups.",
+"If they're that tough, don't any of you be brave.",
+"Tougher than usual? Arms round me, everyone. Quickly."
+]
+},
+"out/Standing in the wrong place | An archer in front, a fighter at the back": {
+"man": [
+"Who's got my place? Swap with me, love. Hic.",
+"Hic. Did I wander, or did you put me here?",
+"If you're hurt, I'm in the wrong place to help."
+],
+"woman": [
+"Why am I here? I can't reach you! Hic.",
+"This spot's wrong. I'm not that tipsy, I can tell.",
+"Honey, I love you, but not from this spot."
+]
+},
+"out/I packed something | Carries a battle item": {
+"man": [
+"Guess what I packed for you, honey!",
+"What did I pack? Hic. Something to help you, I'm sure.",
+"I went back for it twice. I worry about you lot."
+],
+"woman": [
+"Feel in my bag, go on. It's for all of you.",
+"I packed it sober, so you know it matters.",
+"Walk next to me. I've brought something, just in case. Hic."
+]
+},
+"out/The fort is attacked | A raid at home": {
+"man": [
+"That's my family in there. You'll go through me.",
+"Everybody with me! They're not getting in!",
+"That's our fort. Nobody touches anyone I love."
+],
+"woman": [
+"Is anyone still inside? Get them behind me, now!",
+"That's our fort! You'll wish I'd stayed tipsy.",
+"They're at our gate. I'm awake. I'm very awake."
+]
+},
+"lands/Wilderness": {
+"man": [
+"I'm counting heads every ten trees. Hic. Every nine.",
+"Smell all that green! Breathe in with me!",
+"If something bites you, show me. Straight away."
+],
+"woman": [
+"If you get lost, I'll sing until you find me.",
+"No road? Link arms with me, then. Hee.",
+"Hic. Something rustled. Hello, you! Are you friendly?"
+]
+},
+"lands/Mountains": {
+"man": [
+"So high up! I could kiss the sky. Hee.",
+"Say so the moment your chest feels tight.",
+"Mountains make me weepy. Hic. They're just so big!"
+],
+"woman": [
+"Away from that edge. Now. I mean it.",
+"Hee, I'm dizzy, and I've barely had a drop!",
+"Tie the rope to me. I won't let you fall."
+]
+},
+"lands/Caves": {
+"man": [
+"Nobody goes round a corner alone. Nobody.",
+"Hic! Hee, did you hear that? It hicced back!",
+"Squeeze up close to me. I'm lovely and warm."
+],
+"woman": [
+"Say something, each of you. I need to hear you.",
+"Can I have your arm? It's so dark.",
+"I used to sing my friends down the cellar stairs."
+]
+},
+"lands/Waterside": {
+"man": [
+"Not past your knees, you. I'm serious.",
+"I hugged a ferryman midstream. Hic. He was so cross.",
+"Come and see our faces in the water! Lovely faces!"
+],
+"woman": [
+"Can you all swim? The truth, now.",
+"Hic. Come and paddle with me! Just our toes!",
+"I used to wave at boats. Any boat. Strangers, mostly."
+]
+},
+"lands/Wastes": {
+"man": [
+"Drink something. Now. I'm watching you swallow.",
+"Hic. So empty! Thank goodness I brought all of you.",
+"Is that a little weed? Oh, well done, you!"
+],
+"woman": [
+"Take my water. I've got... hic... the other thing.",
+"Poor lonely place. I want to pat it.",
+"I'd plant you all a big shady tree here. Hee."
+]
+},
+"lands/Ruins": {
+"man": [
+"Hic. I'm patting this wall. It's been so brave.",
+"I bet some soppy fellow lived here, just like me.",
+"Can we drink to them? Whoever built all this?"
+],
+"woman": [
+"Did they all get out, do you think?",
+"Hic. Hello, old place! You've got visitors!",
+"I'd have lived next door to you here. Hee."
+]
+},
+"lands/A town": {
+"man": [
+"Men cry on me in taverns. I'll go and listen.",
+"Walk in the middle, you. I don't like those alleys.",
+"Whoever's in trouble here, I adore them already. Hic."
+],
+"woman": [
+"Hic. I'm going to wave at all the windows.",
+"Something's wrong here. Keep near me, will you?",
+"Somebody here needs a hug. I can feel it."
+]
+},
+"lands/A stronghold": {
+"man": [
+"Whoever built this never got cuddled enough. Hic.",
+"Watch those arrow slits. Walk where I walk.",
+"Shall I go and charm the gate sergeant? Hee."
+],
+"woman": [
+"Such thick walls. Are they scared in there, poor things?",
+"If they lock one of you in, I'm breaking doors.",
+"Guards always think I'm harmless. Hee. Let them."
+]
+},
+"lands/A holy place": {
+"man": [
+"Hic. Sorry! Hic. Sorry, gods. I'm trying.",
+"Is there a blessing for all of us together?",
+"I could sit here an hour, just being thankful for you."
+],
+"woman": [
+"I'm saying all your names in here. Quietly.",
+"The priestess said I giggled too much to pray.",
+"You up there, look after my friends. I'm serious."
+]
+},
+"lands/Another world": {
+"man": [
+"Nobody eats or drinks anything here. Not even me.",
+"Is it all wobbly, or is that me?",
+"Everyone I came with is leaving with me. Everyone."
+],
+"woman": [
+"I only had two cups. This isn't two cups.",
+"Pinch me. Gently! Hee. Oh, good, you're real.",
+"Stand where I can touch you. All of you."
+]
+},
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal": {
+"man": [
+"Hee. Now then, you. What's all this?"
+],
+"woman": [
+"Hic. Hello, you. Let me see."
+]
+},
+"foes/Bandits": {
+"man": [
+"Hic. I'd have shared my bottle if you'd asked.",
+"Watch their hands. Somebody always has a second knife.",
+"Which of you is the sad one? Come and talk."
+],
+"woman": [
+"Rob me, fine. Touch my friends and I'll break you.",
+"Hic. Which one of you bandits needs a hug?",
+"Go back to your fire, you silly things."
+]
+},
+"foes/Beasts": {
+"man": [
+"Do they sleep in a heap? Can we?",
+"Hic. I'm going to growl at them. Grrr!",
+"Nobody run. Walk back to me, slowly."
+],
+"woman": [
+"Hee. I want to stroke one. Stop me.",
+"You've got your pack. This one's mine.",
+"Teeth. Right, my head's clear. Close in."
+]
+},
+"foes/Celestials": {
+"man": [
+"Wings! Hic. Would two of us fit under one?",
+"If they dive, get down. I'll cover you.",
+"Come and sit with us, you stern things."
+],
+"woman": [
+"You'd harm my friends? Then you're no angels.",
+"So bright... Whose arm is this? Good. Keep it there.",
+"Does anyone up there kiss you goodnight?"
+]
+},
+"foes/Constructs": {
+"man": [
+"Hic. Hello, tin fellow! Not even a wave?",
+"It won't stop for shouting. So I'll stop it.",
+"If one grabs you, I'm prising it open."
+],
+"woman": [
+"Nobody in there? Nobody at all? Oh, that's sad.",
+"Is that ticking, or my heart? Feel. Hic.",
+"Metal doesn't get tired. Shout when you do."
+]
+},
+"foes/Cultists": {
+"man": [
+"I worship this lot here. Hic. Look at them!",
+"Does your god know your names? I'd learn them.",
+"I'd giggle all through your prayers. Hee. Sorry."
+],
+"woman": [
+"Come and sing with us instead! We're friendlier. Hee.",
+"You're not putting my friends on any altar.",
+"Were you lonely? Is that how they got you?"
+]
+},
+"foes/Demons": {
+"man": [
+"You're all so cross! Hee. Who upset you?",
+"I've stopped giggling, demon. You should worry.",
+"If they charge, I'm standing in front of you."
+],
+"woman": [
+"Look at me, you brutes. Only at me.",
+"Ooh, horns! Hic. Give me your arm a moment.",
+"They call me soft. Come and find out, demon."
+]
+},
+"foes/Devils": {
+"man": [
+"Hic. I've forgotten your offer already. Was it good?",
+"Not one word to them. Look at me.",
+"You say sweet things, devil. I mean mine."
+],
+"woman": [
+"Don't whisper to my friends, devil. Whisper to me.",
+"What do I want? They're all here already. Hee.",
+"I sign things after two cups. Take my pen away!"
+]
+},
+"foes/Dragons": {
+"man": [
+"Hic. Should I be breathing near a dragon?",
+"Stand further from me. I hate it, but do it.",
+"Does anybody ever scratch your chin, dragon?"
+],
+"woman": [
+"Ooh, it's so warm! Hee. Oh. Oh no. Scatter!",
+"If you catch fire, roll. I'll be right there.",
+"Burn one of them, dragon, and I'll have your tongue."
+]
+},
+"foes/Eldritch": {
+"man": [
+"Close one eye. It helps me on the stairs.",
+"All those arms! Imagine the cuddle. Hic. No, don't.",
+"If it makes you cry, lean on me and swing."
+],
+"woman": [
+"Hic. Is it only me, or... no. You see it too.",
+"Get your eyes off my friends. All of them.",
+"My head hurts, and I've hardly drunk. Stay close, all."
+]
+},
+"foes/Ensorcelled thralls": {
+"man": [
+"It's not your fault! I'm not cross with you!",
+"Whoever did this to them gets me sober.",
+"Oh, their poor heads. I'm going to cry. Hic."
+],
+"woman": [
+"I know you're in there. We're coming, all right?",
+"Wake up, poor lambs! Wake up! Hic.",
+"If they ever took you, I'd come and fetch you."
+]
+},
+"foes/Fae": {
+"man": [
+"I'm giddy already, fairies. Hic. You're too late!",
+"I'd tell them my name. Somebody cover my mouth!",
+"You play with people and never miss them. Shame!"
+],
+"woman": [
+"Hic. Don't dance with them. Dance with me, later.",
+"If they sound like me, pinch me and check. Hee.",
+"You can't keep any of mine, fairy."
+]
+},
+"foes/Gargoyles": {
+"man": [
+"Don't punch it! Your poor hand!",
+"Do people kiss under you? Do you peek? Hee.",
+"Look up. Nothing's landing on any of you."
+],
+"woman": [
+"I kissed a statue goodnight once. Was it you?",
+"They're heavy. If one topples, I'm pulling you clear.",
+"Go and be a statue again. Leave them alone."
+]
+},
+"foes/Ghosts": {
+"man": [
+"Let me hear you all breathing. Louder.",
+"I'll drink to every one of you tonight. Promise.",
+"If something strokes your neck, it isn't me."
+],
+"woman": [
+"Did nobody sit with you at the end?",
+"I can see through them! Hic. Can you? Good.",
+"Give me your hand. Good. Still warm."
+]
+},
+"foes/Golems": {
+"man": [
+"If I'd made you, you'd only do cuddles.",
+"Poor golem. Did they never once say thank you?",
+"They don't get tired. You do. Shout, and I'll swap in."
+],
+"woman": [
+"Bend down, big thing! I can't reach to hug you.",
+"Swing at me, you lump. Not at them.",
+"Don't stand under those fists. I mean it."
+]
+},
+"foes/Greenskins": {
+"man": [
+"Hic. Who's your best singer? Ours is me!",
+"Bite one of us, goblin, and I'll bite back.",
+"Hic. Orcs! Can't we all just wrestle and go home?"
+],
+"woman": [
+"So loud! Hee. I want them at my birthday.",
+"Knock me about, orc. Leave my friends be.",
+"They think I'm only the giggly one. Good."
+]
+},
+"foes/Inquisitors": {
+"man": [
+"Hic. I confess! I cried at a wedding. Twice.",
+"They're not questioning you. Not without me there.",
+"Write this down. I adore them. All of them."
+],
+"woman": [
+"I'm guilty of two cups. They've done nothing.",
+"You'd burn one of mine? Look at me. Try.",
+"Does anyone ever giggle at your place? Hee."
+]
+},
+"foes/Insects": {
+"man": [
+"Ooh, I don't like them. Can I clutch you?",
+"Hic. I sang to a beetle once. A little one.",
+"Watch the jaws. Arms in, all of you."
+],
+"woman": [
+"All those legs, and I can't manage two. Hee.",
+"If one bites you, shout. I'll come running.",
+"I'd hug nearly anything. Not these. Not with those jaws."
+]
+},
+"foes/Mermen": {
+"man": [
+"Do you know any sea songs? I know half of one.",
+"Hic. I can't walk straight, and you swim beautifully!",
+"Everybody who gets wet gets a cuddle tonight."
+],
+"woman": [
+"Do mermen kiss? Is it salty? Hic.",
+"I get weepy by the sea. Not now, though.",
+"Ooh, shiny scales! Hee. No. Eyes up, all of you."
+]
+},
+"foes/Plants": {
+"man": [
+"It wants a hug. Hic. Don't let it!",
+"Is that one waving at me? Hello!",
+"I picked you all flowers once. Nicer ones."
+],
+"woman": [
+"Did that flower just growl at me? Hic. Rude!",
+"I talk to my plants. They never bit me.",
+"Let me go first through the thorns, loves."
+]
+},
+"foes/Skeletons": {
+"man": [
+"Oh, you're so thin! Hic. Who feeds you?",
+"I'd cry for a year if you ended like that.",
+"Bones or not, they're quick. Stay by me."
+],
+"woman": [
+"You must be so cold with no skin. Hic.",
+"Keep your skin on, my dears. I like it.",
+"Not one of us is joining you, bones."
+]
+},
+"foes/Slavers": {
+"man": [
+"I'm sober now, slavers. You should run.",
+"Count us again. You're not taking one.",
+"I kiss people hello. You put chains on them?"
+],
+"woman": [
+"You saw a giggly woman and thought, easy money?",
+"You'd sell us apart from each other? Never.",
+"If they drag me off, you'll come, won't you?"
+]
+},
+"foes/Slimes": {
+"man": [
+"It's wobbling. Hic. Or is that me?",
+"Nobody kiss the slime. I'm talking to myself, too.",
+"Hands back! It burns, I'm serious."
+],
+"woman": [
+"Hee. I want to poke it. Stop me.",
+"Is it lonely, being all one blob?",
+"It burns, loves. Let me go in front."
+]
+},
+"foes/Soldiers": {
+"man": [
+"Hic. Is that two rows or four?",
+"Does your captain ever say well done, you lot?",
+"I'd be sent out of that line for giggling."
+],
+"woman": [
+"So many boots! Hic. My poor head.",
+"They've got their numbers. I've got you lot. I'm happy.",
+"Which of you is homesick? Hic. You can say."
+]
+},
+"foes/Spirits": {
+"man": [
+"Hic. Pardon me, old ones. I do adore you.",
+"Can you kiss a spirit? I'd like to try.",
+"I pour you a cup every new year, spirits!"
+],
+"woman": [
+"Are you lonely, old ones? I'd visit, you know.",
+"If you're cross, spirits, be cross with me.",
+"I've gone all goosebumps. Somebody take my arm."
+]
+},
+"foes/Tribesmen": {
+"man": [
+"We only came to... hic... why did we come?",
+"Come and drink with us instead! Please?",
+"You're frightened for each other. So am I."
+],
+"woman": [
+"Next time we'll bring cake, tribe! Hic. Lots of cake!",
+"Somebody say sorry, quick! I'll do it. Sorry, tribe!",
+"This lot won't back down. Keep close to me."
+]
+},
+"foes/Vampires": {
+"man": [
+"Bite me and you'll giggle till morning. Hee.",
+"Your hands must be freezing. Give them here. No, don't.",
+"I can't see them move. Backs together, now."
+],
+"woman": [
+"Don't you dare look thirsty at my dears.",
+"All those centuries, vampires. Hic. Who hugs you?",
+"If they bite you and you're faint, grab me."
+]
+},
+"foes/Zombies": {
+"man": [
+"I hug everybody. Hic. Not you, sorry.",
+"Do I walk like that after supper? Be honest.",
+"One bite and I'm carrying you out. Understand?"
+],
+"woman": [
+"Don't let them bite you. I couldn't bear it.",
+"That smell! Let me sniff your shoulder instead.",
+"Slow down, poor loves. You don't have to fight."
+]
+},
+"foes/Northern Jarldom": {
+"man": [
+"Northerners! You hug like bears, I remember!",
+"Watch their axes. I'm fond of all your arms.",
+"Is it the cold that makes you cross? Hic."
+],
+"woman": [
+"Teach me a toast, Northerners! Hic. A long one!",
+"I arm-wrestled a Northerner. We held on till breakfast. Hee.",
+"Those axes split shields. Right. I'm wide awake."
+]
+},
+"foes/Western Kingdom": {
+"man": [
+"Bowing's so far away. Come and shake hands!",
+"If they charge, I'll push you clear. Let me.",
+"I hugged a knight once. All elbows and iron."
+],
+"woman": [
+"I was told ladies don't giggle. Hic. Do yours, knights?",
+"I'd curtsey, knights, but I'd never get up. Hee.",
+"They've got archers. Heads down, loves. I'm not joking."
+]
+},
+"foes/Eastern Empire": {
+"man": [
+"Not one smile? Hic. I'll pull a face.",
+"I'd be a terrible guard. I'd wave at everybody.",
+"Guards! Do you ever link arms? It's ever so nice."
+],
+"woman": [
+"I want to tickle the one at the end. Hee.",
+"All that drilling. Who rubs your sore feet, guards?",
+"They won't break ranks. Don't you go in alone."
+]
+},
+"foes/Southern Isles": {
+"man": [
+"Islanders! You kiss both cheeks, don't you?",
+"Oh, I'd get on with this lot. Hic.",
+"If a harpoon comes, I'm knocking you flat. Sorry."
+],
+"woman": [
+"Harpoons. Don't bunch up, loves. I mean it.",
+"Smile back if you like, but watch those curved swords.",
+"Don't you drag anyone off to your ships. I'll follow."
+]
+},
+"foes/Wolfkin Tribes": {
+"man": [
+"Is that tail wagging? Hic. Please say it's wagging.",
+"We're a pack as well! I say so every night.",
+"Bite one of my pack and I stop giggling."
+],
+"woman": [
+"Can I scratch behind your ears? Hic. Just one ear?",
+"They'll go for our weakest. They'll meet me first.",
+"Sniff me, wolfkin! I'm nice! Hic. Mostly plum wine."
+]
+},
+"foes/Catfolk Bazaar": {
+"man": [
+"How much for a purr? Hic. I'm serious.",
+"My dears aren't for sale, cats. Don't even ask.",
+"I love you all, you know. Now watch their knives."
+],
+"woman": [
+"Come and sit on my lap, cats! Hee. No?",
+"Hugs are free, cats! Hic. Really, there's no catch!",
+"If a cat slips behind you, I'll be there."
+]
+},
+"foes/Elven Woods": {
+"man": [
+"Shh. Hic. Sorry, elves. Hic. Sorry!",
+"You'd like us, elves, if you sat down with us.",
+"So graceful, you elves! Hic. I trip over flat ground."
+],
+"woman": [
+"Come closer, elves! I'm ever so friendly! Hic.",
+"Do you still blush at your age, elves? I do.",
+"Their arrows come first. Get down when I say."
+]
+},
+"foes/Dragon Throne": {
+"man": [
+"My hoard's standing right here. Hee. I'm counting you.",
+"If I shout fire, you drop. Promise me.",
+"Keep the gold, dragonkin. I'm only taking my friends home."
+],
+"woman": [
+"Can I polish your horns? Hic. They're lovely.",
+"Is your lord fond of you? Really fond?",
+"My hiccups just stopped. Those dragonkin are serious."
+]
+},
+"foes/Orc Horde": {
+"man": [
+"Orcs! Such big arms, and you only hit with them?",
+"I'm loud as well! Ask the whole fort!",
+"An orc sat on me once. Hic. Stay standing, everybody."
+],
+"woman": [
+"Orcs! You shout like I do at weddings! Hic.",
+"Who do you snuggle up to, orcs? Somebody, I hope.",
+"An orc called me sister all night. I wept."
+]
+},
+"boss/Bandits": {
+"man": [
+"Nobody goes near that outlaw without me. Promise?",
+"I'd cry if my squad were scared of me.",
+"Your own outlaws flinch? That's sobered me right up."
+],
+"woman": [
+"Smiling doesn't make me soft, outlaw. Come and see.",
+"Oh. That's the bad one. I'm wide awake now.",
+"Bandits! Leave that bully and come sit with us!"
+]
+},
+"boss/Beasts": {
+"man": [
+"Oh, you great gorgeous beast. Hic. Please don't bite.",
+"Everyone link arms. We'll look bigger than it.",
+"Let it chase me. I'm sober, and I'm quick."
+],
+"woman": [
+"Behind me, my dears. That beast goes through me.",
+"I want to stroke it. Somebody grab my arm.",
+"Chew on me, beast. Leave my friends be."
+]
+},
+"boss/Celestials": {
+"man": [
+"I can't see you lot for the glare. Shout!",
+"Judge my drinking, angel. Don't you dare judge them.",
+"I've seen my squad at their worst, angel. Still adore them."
+],
+"woman": [
+"Too bright. Hic. Could you glow a bit quieter?",
+"I'm wrong all the time, and they still hug me.",
+"Shine at me, not them. I'm ready."
+]
+},
+"boss/Constructs": {
+"man": [
+"Nobody be brave near that machine. Let me.",
+"I'm too soft for machines. Hee. Squishy, even.",
+"If that machine grabs you, yell. I'll come running."
+],
+"woman": [
+"Did anybody ever pat these machines? Not once?",
+"Cogs grab. Keep your sleeves in, my dears.",
+"Biggest machine's mine. My head's clear. Move!"
+]
+},
+"boss/Cultists": {
+"man": [
+"Hic. Is it a long sermon? Can I lean on somebody?",
+"Don't join, any of you. I'd miss you dreadfully.",
+"Preach away. I'm not letting go of their sleeves."
+],
+"woman": [
+"If that preacher starts making sense, pinch me.",
+"Me, I believe in this lot. Hic. Look at them!",
+"Were you lonely? You could've just asked people to supper."
+]
+},
+"boss/Demons": {
+"man": [
+"My hiccups have stopped. That's a bad demon.",
+"If that demon says I don't love you, it's lying.",
+"Don't you whisper to my friends, demon. Whisper to me."
+],
+"woman": [
+"All those demons obey you, and not one likes you?",
+"You'll not have one of them, demon. Not one.",
+"Once that demon's dead, I'm hugging you all till breakfast."
+]
+},
+"boss/Devils": {
+"man": [
+"Everything I want is standing next to me, devil.",
+"Hic. Did I agree to something? Tell me I didn't.",
+"Don't trade yourself for me. Any of you. Swear it."
+],
+"woman": [
+"After two cups I say yes to anything. Cover my mouth!",
+"My friends aren't for sale, devil. Don't even ask.",
+"So polite. Hic. I nearly leaned on you."
+]
+},
+"boss/Dragons": {
+"man": [
+"Are you warm to lean on, dragon? Hic. Just wondering.",
+"I'll go in front. You're all too precious to singe.",
+"My hands are steady. Let's bring that dragon down."
+],
+"woman": [
+"Careful with that fire, dragon. I'm half brandy. Hee.",
+"Do dragons like a scratch behind the ear? Hic.",
+"You're not scorching my friends. Look at me, dragon."
+]
+},
+"boss/Eldritch": {
+"man": [
+"I don't love that one. I tried. Hic.",
+"Squeeze my hand, somebody. Harder. Is it still looking?",
+"Hic. My eyes want to go home. I'm staying with you."
+],
+"woman": [
+"I've seen double before. Never like that.",
+"Lean on me. Don't look up, just lean.",
+"Was that thing there before my second cup? Hic."
+]
+},
+"boss/Ensorcelled thralls": {
+"man": [
+"If I stop giggling, that spell's got me. Shake me.",
+"Let them go! You can't make anybody stay with you!",
+"If it takes my mind, remember I adored you."
+],
+"woman": [
+"Wake up, you poor lambs! Somebody misses you!",
+"I follow my friends about with no spell at all. Hee.",
+"Hold on to my arm. Nobody's getting enchanted today."
+]
+},
+"boss/Fae": {
+"man": [
+"Hic. I fall for everyone. Don't let me, not this time.",
+"Bored, fairy? My squad are not your toys.",
+"Don't laugh at my friends, fairy. I've stopped giggling."
+],
+"woman": [
+"You're gorgeous. Hic. Keep away from my friends.",
+"If I ask for fairy wine, say no. Say it twice.",
+"Bored, with a whole court to talk to? Really?"
+]
+},
+"boss/Gargoyles": {
+"man": [
+"I bump into statues and say sorry. Did you ever hear me?",
+"Stone must be so cold to cuddle. Hic.",
+"I'll draw that statue over here. You lot, stay moving."
+],
+"woman": [
+"Hic. That statue's alive. It isn't just me, is it?",
+"I always chat to statues. One might finally answer!",
+"All those years up there, and nobody to lean on?"
+]
+},
+"boss/Ghosts": {
+"man": [
+"Did nobody cry for you, ghost? I will. I'm halfway there.",
+"If I die, I'm haunting all of you. With cuddles.",
+"Hic. I'd hug you, ghost, but I'd fall straight through."
+],
+"woman": [
+"What was your name, ghost? I'd like to say it.",
+"Haunt me, if you must. These ones are still breathing.",
+"Come and shout at me, you poor old ghost. I'll listen."
+]
+},
+"boss/Golems": {
+"man": [
+"Don't block a golem's fists. Duck. Please, for me.",
+"Do you like anybody, golem? Hic. You could like us.",
+"I cry at everything. Can golems cry at all?"
+],
+"woman": [
+"Does anyone say goodnight to the golems? Hic. Somebody should.",
+"I hugged a golem once. It just stood there, bless it.",
+"Nobody gets flattened by a golem today. I mean it."
+]
+},
+"boss/Greenskins": {
+"man": [
+"Strongest orc here? Then you fight me, not them.",
+"Do orcs hug when they win? I do hope so.",
+"Hush, chief! I'm telling my squad they're wonderful."
+],
+"woman": [
+"Loudest orc, are you? You've not heard me singing. Hee.",
+"Swing at my friends, orc, and I stop giggling.",
+"Chief, do your goblins know any songs? I know nine."
+]
+},
+"boss/Inquisitors": {
+"man": [
+"Guilty! Hic. I'm fond of every last one of them.",
+"Question me all night, inquisitor. I'll never give you their names.",
+"I'd vouch for every one of you. With my neck."
+],
+"woman": [
+"They've said I'm too much since I was sixteen. Judge away.",
+"Arrest one of mine, inquisitor, and I'll break your door.",
+"Witch hunter, when did you last have a hug? Hic."
+]
+},
+"boss/Insects": {
+"man": [
+"Oh, I'm itchy all over. Somebody scratch my shoulders?",
+"Back to back, everyone. I want no bugs behind you.",
+"They do cuddle up close, that swarm. I understand that. Hee."
+],
+"woman": [
+"Something's crawling up my back. Say it's one of you.",
+"The whole swarm listens to you? My lot never listen!",
+"If a bug lands on you, I'll get it. Keep still."
+]
+},
+"boss/Mermen": {
+"man": [
+"Can you breathe all right out here? Hic. I worry.",
+"Sing to me, sea folk, and I'll follow. Somebody stop me!",
+"If you go under, I'm coming in after you."
+],
+"woman": [
+"Nobody drowns. I'm counting heads the whole time.",
+"Am I swaying, or is it the sea folk? Hic.",
+"Do you sea folk kiss underwater? Does it bubble?"
+]
+},
+"boss/Plants": {
+"man": [
+"Hic. Did all these leaves come out of you?",
+"Nobody gets strangled by a root today. Behind me.",
+"I cried when my basil died. Sorry about this, leafy."
+],
+"woman": [
+"Do you get lonely in winter, leafy thing?",
+"If you're tangled, shout. I'll cut you out.",
+"Hic. I've hugged trees walking home. Never one like you."
+]
+},
+"boss/Skeletons": {
+"man": [
+"So many ribs, and nobody to tickle! Hee.",
+"You can't have my squad for your bone army.",
+"Who cried for these bones? I will, later."
+],
+"woman": [
+"Do you know all your dead soldiers' names? I'd learn them.",
+"Oh, you're all so thin! Hic. It breaks my heart.",
+"I'm counting heads after this. Living ones. Be there."
+]
+},
+"boss/Slavers": {
+"man": [
+"Did nobody ever hug you for free, slaver?",
+"Not one of you leaves here in chains. I swear.",
+"Sell this lot? I'd cry, and then I'd bite you."
+],
+"woman": [
+"I've gone cold sober, slaver.",
+"Hold hands, everybody. That one's not taking any of you.",
+"Anybody you've got locked up is coming home with us."
+]
+},
+"boss/Slimes": {
+"man": [
+"Hee! It wobbles worse than I do!",
+"Nobody gets swallowed. Grab my belt, all of you.",
+"That's a lot of slime. Hic. Are there two?"
+],
+"woman": [
+"Hic. I want to poke it. Somebody stop me.",
+"Were you a dear little slime, before? I'd have kept you.",
+"Hic. If it gets one of you, I'm diving in."
+]
+},
+"boss/Soldiers": {
+"man": [
+"Hic. Did your plan say I'd be this wobbly?",
+"They've planned for this. Eyes open, and close to me.",
+"I'd be a hopeless commander. I'd kiss the army goodnight."
+],
+"woman": [
+"I love this lot, you know, commander. Plan for that.",
+"That commander wants us split up. Stick to me.",
+"You've thought hard about hurting us, commander. That's sad."
+]
+},
+"boss/Spirits": {
+"man": [
+"You're not having their souls, spirit. Not one.",
+"Everybody take a hand. That's a very old ghost.",
+"All these ages haunting, and who sat up with you?"
+],
+"woman": [
+"Hic. I told a ghost all my troubles. Was it you?",
+"Are you cold, old spirit? Come and sit by me.",
+"If I end up a ghost, I'm haunting you lot. Fondly."
+]
+},
+"boss/Tribesmen": {
+"man": [
+"Your tribe follows you? Mine props me up. Hee.",
+"That's the tribe's best. Nobody goes at them alone.",
+"Chief! Hic. Do they know how proud you are?"
+],
+"woman": [
+"Do they bring you soup when you're ill, chief?",
+"Watch their chief, not me. I'm steady now.",
+"Your whole tribe's fond of you, chief. Let's not do this."
+]
+},
+"boss/Vampires": {
+"man": [
+"Not their necks. You come through me.",
+"Hic. Centuries old! Who remembers your birthday, vampire?",
+"If that vampire stares at you, look at me instead."
+],
+"woman": [
+"Hic. You poor cold thing. When were you last warm?",
+"Some vampire called me delicious. I was flattered! Silly me.",
+"Feeling faint? Tell me at once. Vampires are quick."
+]
+},
+"boss/Zombies": {
+"man": [
+"Any bite, even a little one, you shout for me.",
+"Phew! Hic. I've woken up smelling nearly that dead.",
+"If you go rotten, I'm still hugging you. All of you."
+],
+"woman": [
+"Don't ever make me fight you like that. Promise me.",
+"Do the dead get thirsty? Hic. I never know what to offer.",
+"If you raised them, you should've looked after them."
+]
+},
+"boss/Northern Jarldom": {
+"man": [
+"The Jarl's best? You haven't met my lot!",
+"Northerner! Hic. Did the Jarl wave you off nicely?",
+"The Jarl picked that one to win. Nobody wander off."
+],
+"woman": [
+"I outdrank a northerner! Hic. We both cried after.",
+"That northerner came to win. I came to bring you home.",
+"Go home to your Jarl! I'm not sharing this lot."
+]
+},
+"boss/Western Kingdom": {
+"man": [
+"Your lordship? Ladyship? Hic. Your loveliness!",
+"Hurt my squad, noble, and your title won't help you.",
+"I patted a duke's cheek at a wedding. Got thrown out."
+],
+"woman": [
+"Does anyone call you by your first name, noble?",
+"They said I laugh too loudly for court. Hic. Do I?",
+"Never mind the rank. Watch their hands, all of you."
+]
+},
+"boss/Eastern Empire": {
+"man": [
+"So calm! Hic. Has the Empress ever heard you giggle?",
+"Imperial, are you swaying, or is that me?",
+"No hurry, Imperial? Good. I'll just hug everybody first."
+],
+"woman": [
+"Hic. I want to ruffle you, Imperial. Just a bit.",
+"Do you ever cry, Imperial? You can. I won't tell.",
+"That calm one frightens me. Keep by me, everyone."
+]
+},
+"boss/Southern Isles": {
+"man": [
+"You're fun, raider! Oh, why must you be horrible?",
+"I sang with an Isles crew till sunrise. Lovely people.",
+"Don't get merry, you lot. That raider means it."
+],
+"woman": [
+"I've stopped giggling, raider. You should too.",
+"You'd be lovely at a party, raider. This isn't one.",
+"Does the sea rock you to sleep, raider? Hic. I'd like that."
+]
+},
+"boss/Wolfkin Tribes": {
+"man": [
+"This is my pack. Bite me first.",
+"If that wolf bites one of you, I'll howl. Really.",
+"Can you smell how fond I am of them, wolf?"
+],
+"woman": [
+"Hurt anyone here, wolf, and I stop being nice.",
+"A wolf pup slept on me. Hee. I didn't dare move.",
+"You'd fight for your pack too, wouldn't you, wolf?"
+]
+},
+"boss/Catfolk Bazaar": {
+"man": [
+"What does a hug cost at your Bazaar, cat?",
+"Take my squad off your price list. Now.",
+"I bought your Bazaar a round. All of it! Hic."
+],
+"woman": [
+"I always overpay at your Bazaar. You all look so pleased!",
+"Claws in, cat. I'm quite sober enough to mean it.",
+"Hic. Would you purr if I asked nicely, cat?"
+]
+},
+"boss/Elven Woods": {
+"man": [
+"Hundreds of years, elf! How many goodbyes is that?",
+"Don't sneer at them, elf. They're wonderful.",
+"Hee. I've made sterner elves than you giggle."
+],
+"woman": [
+"Has anybody told you you're lovely this century, elf?",
+"Elves always sigh at me. Go on, elf. Sigh.",
+"Elf, did you ever get silly over somebody? Tell me!"
+]
+},
+"boss/Dragon Throne": {
+"man": [
+"See this lot? Hic. That's my hoard, champion.",
+"Thief? I've only stolen kisses, and I gave them back!",
+"Who sits up with you while you guard that gold?"
+],
+"woman": [
+"Hic. Does gold cuddle back, champion? I've always wondered.",
+"That hoard's not worth one of you. Be careful.",
+"I'd spend your whole hoard on presents. Hee. Every coin!"
+]
+},
+"boss/Orc Horde": {
+"man": [
+"I'm crying already, orc, and I'll still fight you.",
+"That orc's beaten better than me. We go together.",
+"Hic. Well done on being champion! Now, hands off them."
+],
+"woman": [
+"I know you're brave. Duck anyway. That's an orc.",
+"Hic. You must ache all over, champion. Come and sit.",
+"Hit me first, orc. I'm the loud one."
+]
+},
+"after/Won | Nothing special happened": {
+"man": [
+"Hic. We won! Shoulder, somebody. I need a shoulder.",
+"I had a speech for this. You're lovely. That's the speech.",
+"Did you see us? Us! I could burst."
+],
+"woman": [
+"Hee, we won! Whose arm is this? I'm keeping it.",
+"You were all so good. Hic. I mean it.",
+"Was I too loud? I was cheering for you."
+]
+},
+"after/Nobody was hurt": {
+"man": [
+"Not one scratch on you lot! I'm going to cry.",
+"Every nose still straight! I'll drink to each one.",
+"No bandages! Then my arms are free for you."
+],
+"woman": [
+"Nobody's bleeding? Then I can be silly again. Hic.",
+"Let me pat you all anyway. Just to be sure.",
+"I was so ready to carry someone. Hee. Anyone?"
+]
+},
+"after/Over quickly": {
+"man": [
+"They're done? I've still got the same hiccup. Hic.",
+"Quick, weren't we? Somebody dance with me!",
+"Oh! Finished. Where was I? You're wonderful, that's where."
+],
+"woman": [
+"So quick! Hic. More time for sitting together.",
+"Did we win? I blinked.",
+"I went all serious for that? Hee."
+]
+},
+"after/It took very long": {
+"man": [
+"I was sober that entire time. Never again, please.",
+"Nobody walk yet. Sit. I'll rub your feet.",
+"Hours, that felt like. I fretted through every one."
+],
+"woman": [
+"Lean on me, all of you. I'm wobbly, but lean.",
+"Finally! I missed you, and you were right there.",
+"Who needs water? Drink. Then I'll flop on you."
+]
+},
+"after/Somebody is down | To the one who fell": {
+"man": [
+"You're not heavy, {n}. Arm round my neck.",
+"I've so much to tell you tonight, {n}. Stay for it.",
+"Cry if you want, {n}. I've got hold of you."
+],
+"woman": [
+"I'm not giggling, {n}. Show me where it's bad.",
+"{n}, keep talking. Anything. I'm listening properly.",
+"I've got you, {n}. I'm sober. I won't drop you."
+]
+},
+"after/I got hurt": {
+"man": [
+"Don't cry, or I'll start. I'm up, see?",
+"Ow. Sit with me a bit? Just sit.",
+"Well, that sobered me. Horrible. Everything's so sharp."
+],
+"woman": [
+"No, I wasn't tipsy. I was hit.",
+"Was anyone else knocked down? Never mind me. Answer.",
+"Oof. The ground's spinning, and it's not my fault."
+]
+},
+"after/It was very close | Nearly fell": {
+"man": [
+"I hadn't said goodnight to any of you. I nearly couldn't.",
+"Hic. Oh, good. I'm still here to hiccup.",
+"One more inch... I'm stone sober and I hate it."
+],
+"woman": [
+"I nearly left you all. Oh, I don't like that.",
+"Phew. Hic. Come and pinch me, somebody.",
+"My legs went funny, and that wasn't the wine."
+]
+},
+"after/Barely standing | On their last strength": {
+"man": [
+"I can't see you all. Say your names.",
+"If I drop, I adored every one of you.",
+"I'm staying up. You'd only worry."
+],
+"woman": [
+"If I sway now, it's real. Catch me.",
+"One of you each side. Quick, now.",
+"People laugh when I stagger. Don't laugh now."
+]
+},
+"after/I felled the boss": {
+"man": [
+"I did it! Me! The one who cries at toasts!",
+"Job's done! Tonight I'm telling each of you you're wonderful.",
+"Their leader's down. Come here, let me count you all."
+],
+"woman": [
+"I got the chief! Hug me before I wobble!",
+"That chief wanted you dead. So I stopped it.",
+"Their leader's finished. You're all safe. Oh, my knees."
+]
+},
+"after/Torv did most of it": {
+"man": [
+"{n}, you're sitting by me tonight. I'm pouring.",
+"Did you all see {n}? I'm telling everybody. Twice. Hic.",
+"Lean here, {n}. This shoulder's all yours."
+],
+"woman": [
+"Carry {n} back, somebody! I would, but I'd drop them.",
+"I was so proud, {n}, I forgot to help. Hic.",
+"You can't do it all, {n}. I worry."
+]
+},
+"after/Torv felled one after another": {
+"man": [
+"There goes another! That's my {n}! Hee!",
+"I'm toasting every one you dropped, {n}. I'll be legless.",
+"You kept so many off us, {n}. Let me squeeze you."
+],
+"woman": [
+"I ran out of cheers, {n}. You kept going!",
+"Save some breath, {n}! I want to hug you after.",
+"All of those, {n}? Give me your hands. Are they shaking?"
+]
+},
+"after/I felled several at once": {
+"man": [
+"I only swung round to look for you lot!",
+"All of those? Oh, I feel quite giddy.",
+"That many, all coming at you? No. Not today."
+],
+"woman": [
+"Hee! They all went over! Was that me?",
+"That's what you get for crowding my lovelies!",
+"Whoops. Hic. That was a whole armful."
+]
+},
+"after/I hit them all": {
+"man": [
+"A round for everybody! Hic. On me!",
+"I never leave a soul out. Hee.",
+"That's all of them stung. Who needs me? Shout!"
+],
+"woman": [
+"There, I hit them all! Now keep off my friends!",
+"Hic. I only aimed at the middle one.",
+"Got the lot! Careful, some are still up."
+]
+},
+"after/A perfect hit | It felled the enemy": {
+"man": [
+"Kiss me, somebody, that was beautiful!",
+"Clear as water, that. I saw only them.",
+"One hit. I'd do it again for any of you."
+],
+"woman": [
+"Straight as anything! And you say I wobble!",
+"Ooh, look! I didn't even have to squint.",
+"See? My hands are steady when it's for you."
+]
+},
+"after/A perfect hit | It did not fell": {
+"man": [
+"They took all that? Careful, my dears. Please.",
+"It stayed up. I went cold all over for you.",
+"Best hit of my life! Hic. Why didn't it drop?"
+],
+"woman": [
+"Lovely hit, and they're standing steadier than me!",
+"I put everything in that. Watch out, they're still up!",
+"Fall over! I did that one so well!"
+]
+},
+"after/Worn down at last | Poison, fire or bleeding did it": {
+"man": [
+"It finally took them. I can stop watching that one.",
+"My doing, from earlier. I'm not sorry. You're safe.",
+"So slow! I fretted about you the entire time."
+],
+"woman": [
+"Oh, they dropped! Was that mine, from earlier?",
+"I'd forgotten I did that. Hic. Poor dear.",
+"It worked in the end. They can't reach you now."
+]
+},
+"after/I felled the last one | Out of strength": {
+"man": [
+"Last one. Hic. Bring me my friends. And a blanket.",
+"They're finished. Come and prop me up.",
+"No more? Good. I've only enough left to smile."
+],
+"woman": [
+"I saved my last bit for you lot. It's gone.",
+"They're all down. Hic. So am I, nearly.",
+"Hic. Last one down. Don't hug me yet, I'll topple."
+]
+},
+"after/An enemy's perfect hit": {
+"man": [
+"I'm wide awake now. Don't you touch the others.",
+"Mind that one, my dears. That was no luck.",
+"Ow. That one was aiming properly. Are you all whole?"
+],
+"woman": [
+"Ooh, that stings. Keep back, they're good.",
+"Ow, ow. Better me than you, lovelies.",
+"Ow! Right through the giggles, that went."
+]
+},
+"after/I took a huge blow": {
+"man": [
+"I've had hugs harder than that. Nearly. Ow.",
+"I shook all over. Don't come near, I'm all right.",
+"Phew. Where's everybody? Let me look at you."
+],
+"woman": [
+"Hit me all you like. You're not getting to them.",
+"Oof! Well, that's cured my hiccups.",
+"Big one, that. I'm fine. Look at me, I'm fine."
+]
+},
+"after/Torv shielded me": {
+"man": [
+"{n}, you daft, wonderful thing. Let me see you.",
+"I'm crying, {n}, and it's your fault. Thank you.",
+"Best seat, best blanket, {n}. Yours. I mean it."
+],
+"woman": [
+"{n}! Never do that again. Come here. Thank you.",
+"I'm sitting by you all night, {n}. No arguing.",
+"Next time let it hit me, {n}. Promise."
+]
+},
+"after/Torv healed me": {
+"man": [
+"That beats any drink, {n}. Hic. Warm all through.",
+"I was scared, {n}. You came so quickly.",
+"You mended me, {n}. Let me fuss over you now."
+],
+"woman": [
+"I was slipping, {n}. Then there was your face.",
+"{n}, you fixed me! Hic. I adore you, you know.",
+"I'd have missed you so much, {n}. Thank you."
+]
+},
+"after/What I packed helped": {
+"man": [
+"And you lot thought I'd only packed wine! Hee.",
+"I had a feeling we'd need it. I fret, you know.",
+"It worked! Hic. I could hug whoever sold me it."
+],
+"woman": [
+"I packed that! See? I do think ahead. Hic.",
+"It was in my bag! I only half remember packing it.",
+"Somebody hug my bag! Hic. It looked after us."
+]
+},
+"after/We ran | Beaten, or it could not be won": {
+"man": [
+"Run, my dears. I'm sober. Listen to me. Run.",
+"Is everybody moving? Shout if you can't!",
+"Run! If you fall, I'm coming back for you!"
+],
+"woman": [
+"Leave the bags! I want you, not the bags!",
+"Run! I'm behind you, I'm counting heads!",
+"No giggling now. Run. I've got the slow ones."
+]
+},
+"home/A good quest": {
+"man": [
+"Hic. Can I hug the whole squad at once?",
+"I'm going to cry. It's the good sort. We won!",
+"A toast to us! To every single nose!"
+],
+"woman": [
+"We won, and you're all still lovely! Hee!",
+"Come here, winners. Foreheads, one at a time.",
+"I was so worried, and then we won! Hic!"
+]
+},
+"home/We won, but it cost us": {
+"man": [
+"Somebody got cut while I was busy winning. I hate that.",
+"Who's wounded? Speak up, I'm not cross.",
+"Quiet, please. We won, but our wounded need sleep."
+],
+"woman": [
+"Which of you is bleeding worst? Show me.",
+"No cup for me tonight. We've got wounded.",
+"We won. I'll giggle when the healer's finished."
+]
+},
+"home/It failed": {
+"man": [
+"We lost. Can everyone come and sit closer?",
+"I'd promised you all a victory song. Sorry.",
+"Nobody goes to bed sad over this job. I'll check."
+],
+"woman": [
+"Are you sad we lost? Budge up, then.",
+"I so wanted to see you win this one.",
+"Lean on me, losers. I'm one too."
+]
+},
+"home/We turned back in time": {
+"man": [
+"Who said turn back? I want to kiss them!",
+"I was about to beg you to turn back.",
+"Hic. Job's not done, and you're all breathing. Good."
+],
+"woman": [
+"Turning round made me dizzy. Hic. I'm glad, though.",
+"Is it bad that I'm happy we turned back?",
+"Never mind the job. I'd have missed your faces."
+]
+},
+"home/The boss fell easily | I did it": {
+"man": [
+"That chief was easy. Don't worry about me so much.",
+"Their leader's beaten, honey. Now can I hold your arm?",
+"I sobered up for that chief. What a waste! Hic."
+],
+"woman": [
+"Their leader threatened my friends. I got cross.",
+"They call me soft. Ask their leader, hee.",
+"I'd barely lost my temper, and their leader fell over."
+]
+},
+"home/The boss fell easily | Torv did it": {
+"man": [
+"Their chief's beaten! {n}, I could weep on you.",
+"Their leader's down, {n}! I'm making up a song about you.",
+"Hee! {n} beat their leader before I'd finished worrying!"
+],
+"woman": [
+"{n}, you flattened their leader! Come here, clever thing!",
+"Their leader, just like that! I'm so proud, {n}. Hic.",
+"I'll be boasting about you and that leader, {n}."
+]
+},
+"home/The boss was hard | I did it": {
+"man": [
+"Hic. No, that's a sob. That chief was so strong.",
+"I was frightened of that chief. I can tell you that.",
+"Hold my hand, honey. That chief wouldn't go down."
+],
+"woman": [
+"That leader nearly had me. I thought of you all.",
+"I haven't concentrated that hard in years. Horrid leader.",
+"Catch me, somebody. That leader took everything I had."
+]
+},
+"home/The boss was hard | Torv did it": {
+"man": [
+"{n} did it! Oh, I'm crying. That horrible chief!",
+"Every time that chief swung, {n}, I said your name.",
+"I wanted to run in, {n}. That chief wouldn't stop."
+],
+"woman": [
+"I've chewed all my nails, {n}. That awful leader!",
+"Sit down, {n}. You fought that leader for ages.",
+"You beat that brute of a leader, {n}! Hic! Finally!"
+]
+},
+"home/The boss beat us": {
+"man": [
+"I'm not giggling. That chief could have killed you.",
+"Let me have a cry about that chief. Then supper.",
+"That chief's too strong. Please, nobody go back alone."
+],
+"woman": [
+"I couldn't keep that leader off you. I'm sorry.",
+"I was wide awake, and their leader still beat us.",
+"Shout at me, honey, not them. Their leader was too strong."
+]
+},
+"home/Torv did most of the fighting": {
+"man": [
+"Hic. {n} fought so much, I got tired watching.",
+"I'm walking {n} to bed. They did all the fighting.",
+"Was it lonely, {n}, doing so much of the fighting?"
+],
+"woman": [
+"{n} did the fighting. Hic. I did the worrying.",
+"Lean on me, {n}. You did all that fighting.",
+"Don't fight so much of it alone, {n}. Please."
+]
+},
+"home/Torv took the blows for us": {
+"man": [
+"Every blow {n} took, I said ow. Hic.",
+"Let me see you walk, {n}. You took so many blows.",
+"Stop taking our blows, {n}. I can't bear it. Hic."
+],
+"woman": [
+"You lovely wall, {n}. Don't scare me like that.",
+"One of those blows was mine, {n}. I owe you.",
+"I'm meant to fuss over you, {n}! You stood in front!"
+]
+},
+"home/What a moment Torv had": {
+"man": [
+"{n}, I'm telling everyone what you did. Twice! Hic.",
+"I've gone all weepy, {n}. You were marvellous out there.",
+"Nobody will believe me about {n}! You all saw it, didn't you?"
+],
+"woman": [
+"{n}! That thing you did! I squealed!",
+"I saw it, {n}, and I hadn't had a drop!",
+"I grabbed the nearest arm when {n} did that."
+]
+},
+"home/I'm hurt": {
+"man": [
+"Healer, please. And no, I won't sing through it.",
+"I hid it on the road. It's bad. Sorry.",
+"I'm not being silly. This wound needs seeing to."
+],
+"woman": [
+"It's a real wound, so I'm being sensible. Healer?",
+"Don't look so frightened. Just fetch me the healer.",
+"Get the healer. This wobble isn't the drink."
+]
+},
+"home/Torv is hurt": {
+"man": [
+"Clear a bed. {n} is bleeding. Go.",
+"Shh, {n}. I'll do the talking till the healer comes.",
+"Healer! {n} is hurt. I'll hold the lamp."
+],
+"woman": [
+"Healer, now. {n} is wounded. I'm perfectly steady.",
+"Move. {n} needs the healer, and you're in the way.",
+"I've got you, {n}. My hands aren't shaking. See?"
+]
+},
+"home/I nearly died": {
+"man": [
+"I'm alive! Hic. Let me look at you all.",
+"Feel my heart! Hic. It nearly stopped for good out there.",
+"Let me hold your arm. I nearly didn't come back."
+],
+"woman": [
+"That was too close. Somebody squeeze me. Harder.",
+"Who'd fuss over you if I'd died? I did wonder.",
+"Nearly died. Hic. I'm sitting on somebody's lap tonight."
+]
+},
+"home/Torv nearly died": {
+"man": [
+"I'm not letting go, {n}. You nearly died.",
+"Somebody else hug {n} too. We nearly had a funeral.",
+"Breathe on my hand, {n}. I thought we'd lost you."
+],
+"woman": [
+"Don't you ever nearly die again, {n}. I mean it.",
+"I went cold all over when we nearly lost {n}.",
+"Hic. I keep touching your arm, {n}. You nearly weren't here."
+]
+},
+"home/All the pay": {
+"man": [
+"The whole pay! Presents! Who wants what? Hic.",
+"Full pay! Someone hide my share before I give it away.",
+"All the pay! Let's have supper together, every one of us!"
+],
+"woman": [
+"The whole pay! You earned it, my clever ones.",
+"The whole pay! So nobody has to go out tomorrow? Please?",
+"All of it, honey! Feel how heavy!"
+]
+},
+"home/Part of the pay": {
+"man": [
+"It's short, this pay. Hic. I'd planned presents.",
+"That's not all our pay. Were they rude to you?",
+"Don't fret about the short pay. Lean on me. Hic."
+],
+"woman": [
+"Is some of the pay missing, or is it me?",
+"Short pay, hic. Have some of mine, I don't mind.",
+"I'll talk to that client. I'll be very clear."
+]
+},
+"home/No pay": {
+"man": [
+"No pay, and you're all so tired. It's not fair.",
+"We'll manage without the pay. We've got each other, hic.",
+"No pay, honey? Don't sit up worrying. Wake me instead."
+],
+"woman": [
+"No pay? You risked your necks for them!",
+"We got nothing? But I wanted to treat you all.",
+"No coins, then. Have a squeeze instead."
+]
+},
+"home/We found something": {
+"man": [
+"Shut your eyes. No, open them. Look what we found!",
+"I hugged everybody when we found it. Twice.",
+"You should've been there when we found it! I missed you."
+],
+"woman": [
+"I thought I was seeing things. We really found it!",
+"I've been bursting to show you what we found.",
+"We found something, honey! Hic. I forget who saw it first."
+]
+},
+"home/What I packed was worth it": {
+"man": [
+"Hee, what I packed did us good! Kiss me, somebody.",
+"I nearly left that behind. Good thing I packed it.",
+"I'm so glad I packed that. I was worried for you all."
+],
+"woman": [
+"I packed it for all of you, and it helped! Hic!",
+"You teased me for fussing, and my packing helped!",
+"Hic. I remembered to pack it, and it worked! Me!"
+]
+},
+"home/I never needed what I packed": {
+"man": [
+"Is it silly that I'll pack it again? Unused and all?",
+"Never used it, honey. Would you like it?",
+"I never used what I packed. So nobody was in trouble! Hee."
+],
+"woman": [
+"Did I really pack that? Hic. I never used it.",
+"I kept patting my pack to check. Never needed it.",
+"All that carrying for nothing. Rub my shoulders?"
+]
+},
+"home/Packed it and got hurt anyway": {
+"man": [
+"Ow. Please don't trust what I packed.",
+"I packed something for this! Hic. Ow. Blow on it?",
+"I packed so I wouldn't worry you. Ow. Sorry, sweetheart."
+],
+"woman": [
+"It was supposed to keep me safe. Ow. Silly thing.",
+"Ow. I packed that specially, honey. Will you hold me?",
+"Hic. Did I use it upside down? I still got hurt."
+]
+},
+"home/I did well on the way | At a curio": {
+"man": [
+"Hee, I did the tricky bit! Tell me I'm clever.",
+"I thought of you all waiting, and I managed it.",
+"I managed it! Why did you all look so surprised?"
+],
+"woman": [
+"Did you worry while I did that tricky bit? Aw.",
+"I walk into doors, but I managed that!",
+"Steady as anything, I was! Hic. Well, I was then."
+]
+},
+"home/Torv did well on the way": {
+"man": [
+"Hug, {n}! You got us past that tricky bit!",
+"Hic. I went quiet for {n}'s tricky bit. Me, quiet!",
+"I'd trust you with all my friends, {n}. That was tricky."
+],
+"woman": [
+"I'd have giggled and ruined it, {n}. You didn't!",
+"I squeezed my own hand till {n} managed it.",
+"That was so tricky, {n}! Let me kiss that clever head."
+]
+},
+"home/I failed on the way": {
+"man": [
+"It went wrong. Go on, tease me, I can take it.",
+"Hic. I really thought I could do that bit.",
+"I got that wrong, honey. Are you cross with me?"
+],
+"woman": [
+"It wasn't the drink. I was just bad at it.",
+"I wanted to make it easy for you. Sorry.",
+"Oh, I bungled that. Let me hide in your shoulder."
+]
+},
+"home/Torv failed on the way": {
+"man": [
+"I should've stood by you for that tricky bit, {n}.",
+"I've bungled worse, {n}. Take my arm, I'll tell you.",
+"Hic. Want a hug, {n}, or shall we not mention it?"
+],
+"woman": [
+"Nobody tease {n} about it. I'm watching you. Hic.",
+"Come here, {n}. That was a horrid, tricky thing.",
+"My heart stopped when it went wrong, {n}. Are you hurt?"
+]
+},
+"week/I went up a level": {
+"man": [
+"Hic. Who put all this strength in me?",
+"I'm stronger! Tell me if I squeeze too hard.",
+"Stay behind me next time. I can take more now."
+],
+"woman": [
+"Who wants lifting? I'm strong enough!",
+"Silly thing, they used to call me. Not now.",
+"I'm better at looking after you. I can feel it."
+]
+},
+"week/I could, but my heart isn't in it | Morale too low to level": {
+"man": [
+"I'm ready, I know. I just want a cuddle.",
+"Hic. My heart's sat down and won't get up.",
+"Stay with me while I'm low? Training can wait."
+],
+"woman": [
+"There's no giggle in me. How can I improve?",
+"Not now, my dear. My heart's all wobbly.",
+"I should be getting better. I only want company."
+]
+},
+"week/I got worse | Morale fell": {
+"man": [
+"I'm slipping. If there's danger, don't count on me.",
+"I knew how to do this. Hic. Didn't I?",
+"I keep dropping things. I'm so miserable, honey."
+],
+"woman": [
+"My hands keep failing me. Take them a minute?",
+"It isn't the drink. I'm sad, and I'm slipping.",
+"Don't lean on me yet. Oh, I hate saying that."
+]
+},
+"week/I got better at my skill": {
+"man": [
+"Guess who's got good at it? Me! Hic!",
+"Let me show you! Where's your arm? Come on!",
+"Did I tell you I've improved? I'll tell you again."
+],
+"woman": [
+"Kiss my clever head! I got better!",
+"I've improved, and I'm two cups in! Hee.",
+"They said I'd never concentrate. Well, I... what was it?"
+]
+},
+"week/My training is done": {
+"man": [
+"Lessons all done! Who do I hug? Everyone?",
+"I learnt all that for you lot, you know.",
+"Finished, hic! Ask me anything. Slowly."
+],
+"woman": [
+"I learnt it all! Feel how fast my heart's going!",
+"Will my teacher miss me? I'll miss my teacher.",
+"Lessons over. I missed sitting with you all. Shove up."
+]
+},
+"week/A week of lessons": {
+"man": [
+"So many lessons! Hic. Some of it's still in there.",
+"Test me on my lessons tonight? I'd like the company.",
+"My teacher moved their stool away from mine. Twice."
+],
+"woman": [
+"I called my teacher my lovely all week. Hee.",
+"A whole week learning, and I missed your faces.",
+"I did listen in my lessons. Then I... where was I?"
+]
+},
+"week/I taught somebody": {
+"man": [
+"I say well done far too much, teaching. Hee.",
+"Was I patient? I tried so hard to be patient.",
+"I'd teach you too, you know. Sit close!"
+],
+"woman": [
+"I'm terribly fond of my pupil now.",
+"Did I teach it right? I kept losing my place.",
+"Hic. Teaching's thirsty work, but I'd do it again."
+]
+},
+"week/A week of work": {
+"man": [
+"Work's done! Now, who needs walking to bed?",
+"I sang to you all while I worked. Hear me?",
+"So much work! I'm so tired I hugged the doorpost."
+],
+"woman": [
+"All week working! Rub my shoulders, would you?",
+"People think I only giggle. I worked all week!",
+"I worked hard, hic, and thought about you all."
+]
+},
+"week/A week without a job": {
+"man": [
+"No work, so I said good morning to everyone. Twice.",
+"I had no work, so I followed people about. Sorry. Hic.",
+"Send me along next time. I worry when I'm idle."
+],
+"woman": [
+"Did you forget me? I'm quite loud, you know.",
+"Hic. Idle hands. Give me yours.",
+"Nothing to do all week but fuss over you lot."
+]
+},
+"week/A week in bed": {
+"man": [
+"That sickbed's too narrow for two. I did ask.",
+"I hugged that sickroom pillow flat. It wasn't you.",
+"I'm up! Hic. Let me lean on you a bit."
+],
+"woman": [
+"I blew kisses from that sickbed all week.",
+"Did you miss me? Say you missed me!",
+"I worried about you lot the whole time I lay there."
+]
+},
+"week/Came home hurt": {
+"man": [
+"I was stone sober when it got me. I remember everything.",
+"Pour me one, honey. This wound's got a temper.",
+"Ow. Hug the other side, love."
+],
+"woman": [
+"Better me than you. I mean that.",
+"Sit by me while it throbs?",
+"I'm wounded, not breaking. Did we all get back?"
+]
+},
+"week/Healed": {
+"man": [
+"I danced last night, and nothing ached! Hic!",
+"Lean on me again! Either side, I'm mended!",
+"I've healed. Now go and sleep, you worriers."
+],
+"woman": [
+"Squeeze me properly again! It's all healed!",
+"Healed! Who fussed over me? I owe you kisses.",
+"Next time I'm in front of you again. I'm mended."
+]
+},
+"week/Back from working for a client": {
+"man": [
+"I'm back! Did everybody eat? Did everybody sleep?",
+"The client offered a handshake. I hugged them. Hic.",
+"I told the client all your names. They never asked. Hic."
+],
+"woman": [
+"A week with strangers! Give me your arm, quick.",
+"I called the client by your name. Twice. Hic.",
+"A whole week away, and nobody there said goodnight to me."
+]
+},
+"week/Raised spirits": {
+"man": [
+"My heart's all fizzy! Put your ear to it!",
+"I've cheered up! Did I worry you? I'm sorry.",
+"Hic! I'm crying, but it's the good sort!"
+],
+"woman": [
+"I'm so happy, and I've hardly touched a cup!",
+"Come here, you! I've got kisses to spare!",
+"Last week was so grey. Look at me now!"
+]
+},
+"week/Low spirits": {
+"man": [
+"I poured a cup and just looked at it.",
+"I'm low, honey. Don't let me drink alone.",
+"I'm so sad. Do I tire you all out?"
+],
+"woman": [
+"I can't find my giggle. Have you seen it?",
+"I'm the one who does the hugging. Today I can't.",
+"They all think I'm merry. I'm not, you know."
+]
+},
+"week/Too little food": {
+"man": [
+"Who else went short of supper? Tell me.",
+"I dreamt of a pie, and I kissed it.",
+"Drink sits badly on no dinner, honey. Feed me."
+],
+"woman": [
+"Two cups and no supper. The floor's swaying.",
+"My tummy's growling at you. I'm not, my dear.",
+"I need more to eat. I'm going wobbly."
+]
+},
+"week/Nothing to drink": {
+"man": [
+"I'm parched. Is everyone else this dry? Go and ask.",
+"My tongue's so dry, I can't say I love you!",
+"I can't toast you with an empty cup!"
+],
+"woman": [
+"See? I'm just as soppy with a dry cup.",
+"Dry all week, and I'm worrying about everything. Hold me?",
+"I miss my little drink. Sit with me instead?"
+]
+},
+"week/No way to wash": {
+"man": [
+"I can't hug anyone in this state. It's torture!",
+"Somebody hugged me and said phew. I need a wash.",
+"I'm filthy. If you're bleeding, I can't touch you. Get soap."
+],
+"woman": [
+"I'm all sticky. Hee. Now you're sticky too.",
+"Do I smell? You'd say so, wouldn't you?",
+"Get me washing water! I've people to squeeze!"
+]
+},
+"week/No proper clothes": {
+"man": [
+"Can I have something soft to wear? For hugging in?",
+"I'd give you my coat, honey, but I need one.",
+"Did the others get clothes? Good. Now me, please?"
+],
+"woman": [
+"Get me something warm, or I'm climbing into yours.",
+"People stare enough when I giggle. Find me proper clothes.",
+"I'm chilly in this. Come closer, will you?"
+]
+},
+"week/No medicine": {
+"man": [
+"No medicine? What do I do when you're bleeding?",
+"I sat up with a sick friend once. Buy medicine.",
+"There's no medicine, so no silly risks. Promise me."
+],
+"woman": [
+"No medicine? I'm not giggling. What if you fall ill?",
+"Kisses don't cure fevers. I've tried. Buy medicine.",
+"I can't look after you with an empty medicine shelf!"
+]
+},
+"week/Nothing to do for fun": {
+"man": [
+"Get us a fiddle! I'll dance with every one of you!",
+"So dull! I drank to everybody's health. One by one.",
+"I'm bored, honey. Come and be silly with me."
+],
+"woman": [
+"I'm bored, my lovelies. Sing me something soppy.",
+"Can we have a party? A tiny one? Hic.",
+"I giggled at a wall this week. Get us something!"
+]
+},
+"week/A bad place to sleep": {
+"man": [
+"My bed tips me out, and I'd not had a drop!",
+"That room makes me weepy. Can I have another?",
+"I wish you all goodnight, then I get that bed. Hic."
+],
+"woman": [
+"My bed's horrid. Budge up, I'm sharing yours.",
+"I didn't sleep. Let me doze on your shoulder?",
+"Hic. The room spins, and it's a bad room."
+]
+},
+"week/Something new to eat | The first time": {
+"man": [
+"Hic. I think I've fallen for my dinner.",
+"Sit by me. I want to taste this with you.",
+"I've never had this! Wait, has everyone got some?"
+],
+"woman": [
+"Ooh, what's this? Open wide, you're having some!",
+"A new taste! I could kiss the cook. I will!",
+"New food! You remembered I... did I ask for it?"
+]
+},
+"week/Something new to drink": {
+"man": [
+"I don't know this drink. Walk me to bed later?",
+"What's in this? I love it. I love you too.",
+"New to me, this. Is it meant to make me weepy?"
+],
+"woman": [
+"A drink I've never met! Hello, you. Hic.",
+"New drink, and I adore you already. Is it strong?",
+"Ooh, what's this? It makes me miss everybody. Come here."
+]
+},
+"week/Something new to wash with": {
+"man": [
+"Come here, let me sniff your hair. Hee.",
+"Hic. I smell like somebody's favourite!",
+"I dabbed some on you too. Did you notice?"
+],
+"woman": [
+"Hic. Is that you smelling so lovely? Come back!",
+"Now I could find you all in the dark. Hee.",
+"Come closer. I've washed, and I smell gorgeous!"
+]
+},
+"week/New clothes": {
+"man": [
+"Feel this! No, closer. Hic.",
+"If you're ever cold, it's yours.",
+"Bleed on it if you must. You come first."
+],
+"woman": [
+"Hug me. I want to know if it's soft.",
+"I can still run to you in this. I checked.",
+"Hic. Am I in it properly?"
+]
+},
+"week/New medicine": {
+"man": [
+"Show me where it's kept. Now, while I'm clear.",
+"I want some in my pocket, always, for you lot.",
+"I could kiss whoever made this. Hic. Where are they?"
+],
+"woman": [
+"How much do we give? Say it twice, slowly.",
+"Hic. I'm not crying. I'm just so relieved.",
+"I wish we'd had this years ago. I lost a friend."
+]
+},
+"week/Something new for fun": {
+"man": [
+"I'm on your side! Are there sides? Hee.",
+"Come on, squeeze in, there's room against me!",
+"I looked round and you were all laughing. Oh, my heart."
+],
+"woman": [
+"Explain it once more. I was looking at your faces.",
+"I cheer for whoever's losing. I can't help it.",
+"Again! Who's sitting out? Come here!"
+]
+},
+"week/A better room": {
+"man": [
+"Hic. I thanked the wrong door for it.",
+"It's too nice for only me. In you come, everybody!",
+"I keep patting it. Hee. Is that odd?"
+],
+"woman": [
+"Stay a bit. It's lonely being this comfy.",
+"Now I needn't fall asleep on your shoulder. I still might.",
+"You thought of my little room? I love you, you know."
+]
+},
+"week/Enjoyed something this week | Any need": {
+"man": [
+"I kept turning round to share it with you.",
+"I had a little cry, it was so nice.",
+"I enjoyed that so much, and I was hardly tipsy!"
+],
+"woman": [
+"Ask me what I enjoyed. Go on, ask!",
+"Did you have some fun too? Promise?",
+"I want that again, with you squashed in beside me."
+]
+},
+"week/We ran out of something": {
+"man": [
+"All gone? Hic. But I promised you some!",
+"Was it me? I do give it away.",
+"Come here. We've still got each other, haven't we?"
+],
+"woman": [
+"None? Not even a little? Hic. Look again with me.",
+"Will anyone be poorly without it?",
+"I'll go and ask the neighbours. They like me. Hee."
+]
+},
+"week/Something is running low": {
+"man": [
+"Is that all, or am I squinting? Hic.",
+"Don't you go without for my sake. Promise me.",
+"Nearly out! Squeeze up, we'll share what's left."
+],
+"woman": [
+"Count it for me. I got two different answers. Hic.",
+"Who's been going short and not saying so?",
+"We're running low, and I'm stone sober about it."
+]
+},
+"week/A new building": {
+"man": [
+"I patted the wall. Welcome, you big lovely thing.",
+"Everybody in at once! Let's see if we fit!",
+"Where's the step? Lend me your arm."
+],
+"woman": [
+"Is the roof sound? I want you all safe under it.",
+"A whole new building! I've got to hug the builders.",
+"Don't anybody get lost in there. Shout, I'll come."
+]
+},
+"week/A building got better": {
+"man": [
+"Has it grown, or have I shrunk? Hic.",
+"More room for all of us. Oh, I'm welling up.",
+"Did anybody get hurt building it? Show me."
+],
+"woman": [
+"Ooh, look at you, all grown up!",
+"I'll get lost in there now. Come and find me. Hee.",
+"Will it still stand up in a storm? You're sure?"
+]
+},
+"week/We made something new | The one who made it": {
+"man": [
+"Wait, is there a sharp bit? Let me check first.",
+"And I didn't spill a drop on it! Hee.",
+"Look what I made! Look! Are you looking?"
+],
+"woman": [
+"Hic. My hands did that. These wobbly ones!",
+"They said I was too giddy to make things.",
+"Who wants it? I made it to be given."
+]
+},
+"week/We finished somebody's order": {
+"man": [
+"Is everyone back from delivering it? Nobody hurt?",
+"It's delivered. Hic. I miss it a little.",
+"Order's done! I'm so proud I could squeeze you all."
+],
+"woman": [
+"I hope it makes them feel looked after.",
+"I blew it a kiss before it went. Hic.",
+"Did they smile when they got it? I need to know."
+]
+},
+"week/We found a recruit | A new person waits at the door": {
+"man": [
+"Are they hurt? Hungry? Ask them that first.",
+"Let me do the welcome. I'll only cry a little.",
+"Prop me up straight. I want them to like us."
+],
+"woman": [
+"Hic. Do I look frightening? I want them to stay.",
+"Have they got people of their own? If not, us.",
+"Somebody go and stand with them. Waiting's horrid."
+]
+},
+"week/We took a captive": {
+"man": [
+"I waved at the cage. Hic. Was that wrong?",
+"Did they hurt any of you? Answer me straight.",
+"Has anybody looked them over for wounds? Properly, I mean."
+],
+"woman": [
+"Hic. Has the one in the cage got a name?",
+"You're all in one piece? Then I'll pity them.",
+"Nobody teases our captive. I'm not giggling."
+]
+},
+"week/We found a relic": {
+"man": [
+"Hic. Is it older than all of us together?",
+"Is it cursed? Then you stand behind me.",
+"I bet somebody cried when they lost this."
+],
+"woman": [
+"Hic. Hello, old thing. You're safe with us now.",
+"Did it bite you? Show me your fingers.",
+"Ooh, it's made me all weepy. It's so old."
+]
+},
+"week/A rare recruit": {
+"man": [
+"That good? They could keep you all safe. Ask them!",
+"Hic. I'm going to be so normal with them.",
+"Does anybody ever cuddle them, being that good?"
+],
+"woman": [
+"Don't let them sit alone just because they're marvellous.",
+"Would they teach you all to duck?",
+"I giggled at them. Do you think they'll still come?"
+]
+},
+"week/A rare captive": {
+"man": [
+"Someone like that could hurt you. Keep behind me.",
+"Imagine being worth that much. You are, to me. Hic.",
+"You caught them? Are you hurt? Let me see."
+],
+"woman": [
+"Who'll come after them? I want you all indoors.",
+"Somebody's crying for that one, fortune or no fortune.",
+"Worth all that, and are they even eating?"
+]
+},
+"week/A rare relic": {
+"man": [
+"Somebody else carry it. I'm two cups in.",
+"Nobody touch it till we know it's safe. I mean it.",
+"What a find! You clever, clever people. I'm welling up."
+],
+"woman": [
+"Hic. I daren't even giggle near it.",
+"It's so beautiful, I want to wake the whole fort.",
+"Somebody loved this once. You can tell. Oh, I'm off again."
+]
+},
+"week/I'm new here | My first week": {
+"man": [
+"Is it too soon to kiss you all goodnight?",
+"Hic. Which door's mine again? Walk me?",
+"My brother always said I cling. Do you mind?"
+],
+"woman": [
+"I know all your names already. Nearly. Hic.",
+"You'll get used to me. I'm fond, not flirting. Hee.",
+"I was so scared you wouldn't like me."
+]
+},
+"week/Somebody joined us": {
+"man": [
+"Budge up! The new one's sitting by me.",
+"Hic. I kissed the new one's cheek. Too much?",
+"Nobody hurts the new one. Nobody. Clear?"
+],
+"woman": [
+"Newcomer! Do you like hugs? Say yes. Hee.",
+"I remember being new. Go and sit with them.",
+"Hic. I've called the new one three wrong names."
+]
+},
+"week/Somebody became a thrall": {
+"man": [
+"Are they one of ours now? Then I'll fuss them too.",
+"They flinched when I took their arm. I felt awful.",
+"A thrall? That's cleared my head. Oh, the poor soul."
+],
+"woman": [
+"I can't giggle today. They didn't choose us.",
+"Did they cry? Please don't say you didn't look.",
+"If that were me, would you come and get me?"
+]
+},
+"week/Somebody left us": {
+"man": [
+"I poured their cup without thinking.",
+"Are they safe on the road, all alone?",
+"Come here. Nobody else is going, are they?"
+],
+"woman": [
+"Hic. I'd have talked all night, if they'd asked.",
+"Leave a lamp lit. They might change their mind.",
+"Are you fed up too? Tell me before you pack."
+]
+},
+"week/You sent somebody away": {
+"man": [
+"Hic. No. Say it again, slowly. You sent them away?",
+"Are you all right? That can't have been easy.",
+"Had they any money? Anybody to go to?"
+],
+"woman": [
+"Who's walking with them? Did you think of that?",
+"Hic. I'm going to miss them so loudly.",
+"Please warn me next time. I need to say goodbye."
+]
+},
+"week/Somebody was sold | A thrall or captive": {
+"man": [
+"My head's quite clear. You sold somebody.",
+"Don't take my arm just now. You sold them.",
+"I'd have given you every coin I've got for them."
+],
+"woman": [
+"Where are they now? I want to go there.",
+"I still care about you. I can't look at you today.",
+"Did they cry when you sold them? Did anyone hold them?"
+]
+},
+"week/Somebody escaped": {
+"man": [
+"Is it cold out there? Hic. I can't stop wondering.",
+"Did we frighten them? I hope it wasn't my singing.",
+"Safe travels, you sneaky thing! Hic!"
+],
+"woman": [
+"They got clean away? Hic. I never even hugged them goodbye.",
+"Did they hit anyone getting out? Show me your arms.",
+"I hope somebody's got an arm round them tonight."
+]
+},
+"week/Torv and I are friends": {
+"man": [
+"{n} sang the low part with me. We're friends now!",
+"I love you, {n}, you know. As a friend! Hic.",
+"{n}, my friend! Come and lean here."
+],
+"woman": [
+"{n} walked me to my door. Twice! Hee.",
+"Anyone who touches my friend {n} meets me sober.",
+"I've got {n}'s arm and I'm keeping it."
+]
+},
+"week/Torv is my best friend": {
+"man": [
+"My best friend? {n}! Hic. Ask me a harder one.",
+"{n} always knows when my giggling isn't real.",
+"I love you best, {n}. Shh. The others will sulk."
+],
+"woman": [
+"{n} lets me start the same story four times.",
+"Nobody props me up like {n} does. Hic.",
+"I'd even give up my cup for {n}. Ask me!"
+]
+},
+"week/Torv is my rival": {
+"man": [
+"I love you, {n}, but I'm going to beat you.",
+"{n} calls me a soppy puddle. I'll show them.",
+"Say I'm better than {n}. Hic. Say it nicely."
+],
+"woman": [
+"They call {n} dangerous and me a dear. Hmph!",
+"{n} thinks I'm too soft to win. Hic. Watch me.",
+"{n}, sit by me. I can't be rivals from over there."
+]
+},
+"week/Torv is my enemy": {
+"man": [
+"I tried to love {n}. I really tried. Hic.",
+"{n} pushed my arm off. In front of you all!",
+"{n} walks in and my giggles stop."
+],
+"woman": [
+"I've hugs for everyone here. Not you, {n}.",
+"{n} says I only care when I'm tipsy. Liar!",
+"Swap places with me. {n}'s too close. Hic."
+]
+},
+"week/Torv and I drifted apart": {
+"man": [
+"Did I hug {n} too much? Hic. Is that it?",
+"I still love you, {n}, you know. Are you well?",
+"Would you ask {n} to join us? I've gone shy."
+],
+"woman": [
+"I reached for {n}'s arm and it wasn't there.",
+"{n}! Hic. Oh... you're busy. Another night, then.",
+"I still keep the warm end of the bench for {n}."
+]
+},
+"week/Torv and I made peace": {
+"man": [
+"Never let me sulk that long again, {n}.",
+"{n} came and sat by me. I just melted.",
+"I love you, {n}. I did even while I was cross."
+],
+"woman": [
+"Was I horrid to you, {n}? Hic. Come here.",
+"I was stone sober when I forgave {n}.",
+"Give me your arm back, {n}. I've missed it."
+]
+},
+"week/Torv and I are in love": {
+"man": [
+"I say it to everyone. With {n}, I whispered.",
+"{n} loves me back! Somebody hold me up! Hic.",
+"{n} picked me? Me? I've gone all shy."
+],
+"woman": [
+"I'm not even tipsy, {n}. This is just you.",
+"{n} kissed me right through my hiccups! Hic!",
+"I'm soppy with everyone, but {n} makes me shake."
+]
+},
+"week/Torv and I are engaged": {
+"man": [
+"{n}, my betrothed! Hic. Be-trothed. Lovely word.",
+"Will you all cry when I marry {n}? Please do.",
+"Marry me and it's this loud forever, {n}. Sure?"
+],
+"woman": [
+"I'm marrying {n}! Hic. Did I say? I'm marrying {n}!",
+"I'll say my vows sober, {n}. Every word.",
+"Yes, I'm fond of everybody. But I'm marrying {n}!"
+]
+},
+"week/Torv and I got married": {
+"man": [
+"We're married, {n}. Wake me whenever you're frightened.",
+"I wept at our wedding. {n} squeezed my fingers.",
+"I'll look after you, {n}. All my life."
+],
+"woman": [
+"I walked to {n} in a straight line! We're married!",
+"I've married {n}, but I'm still hugging the rest of you.",
+"You've got me for good now, {n}. Hic. Hiccups and all."
+]
+},
+"week/Torv and I are in trouble | A couple who quarrel": {
+"man": [
+"I said I love you, {n}. Why did that make it worse?",
+"{n} won't let me hug it better. Hic.",
+"Are we all right, {n}? Please say we are."
+],
+"woman": [
+"{n} says I've hugs for everyone but them. Do I?",
+"When {n} shouts, I go cold sober. I hate it.",
+"{n} and I were at it again. Hic. Hold me."
+]
+},
+"week/Torv and I broke up": {
+"man": [
+"We've parted, {n}, but please eat something.",
+"I loved {n} so loudly. Was that why it ended?",
+"I'll love you from over here now, {n}. Hic."
+],
+"woman": [
+"Somebody see {n} to bed safe. It can't be me now.",
+"Can I have your arm? {n}'s isn't mine any more.",
+"Hic. I miss {n} already. Is that silly?"
+]
+},
+"week/Torv and I are divorced": {
+"man": [
+"{n}, I'm sober. I'm sorry. That's all.",
+"I reached for {n}'s arm today. Then I remembered.",
+"Can I still worry about you, {n}? Just a little?"
+],
+"woman": [
+"I'd still come running, {n}. Married or not.",
+"I love everyone, and I couldn't make {n} happy. Hic.",
+"Don't pick sides. {n} needs cuddles too."
+]
+},
+"week/Torv and I are together again": {
+"man": [
+"We're us again, {n}! Hic! Say it! Us!",
+"Kiss me again, {n}. I've missed so many.",
+"I never stopped loving {n}. Now I can say so!"
+],
+"woman": [
+"{n}'s arm fits round me just like before! Hee!",
+"I cried on all of you, and now {n}'s mine again!",
+"{n} and me, together again! Hic. Pinch me."
+]
+},
+"week/Torv is my family | They find out": {
+"man": [
+"{n}, do all our family cry this easily?",
+"{n} and me, one family! I've gone wobbly.",
+"Sit with me, {n}. I want to hear about our family."
+],
+"woman": [
+"All of you are family, but {n} really is! Hic!",
+"So that's why I fuss over you, {n}. We're family!",
+"Do you get my hiccups too, {n}? We're related!"
+]
+},
+"week/My family is in our cage | Kin taken captive": {
+"man": [
+"Please, will you let them out? They're my family.",
+"I can't giggle tonight. That's my family in there.",
+"Can I reach through the bars? They're family."
+],
+"woman": [
+"I'm sober now. That's my family. Where's the key?",
+"Nobody lays a finger on the one in that cage.",
+"Let me sleep beside the cage. That's my family."
+]
+},
+"week/The week's news | An event": {
+"man": [
+"What a week! Hic. My knees haven't caught up.",
+"Are you all right? This week was a lot.",
+"Nobody sit alone tonight. Not with news like that."
+],
+"woman": [
+"Everyone in here with me! Hic. I need to count you.",
+"I sobered right up when I heard.",
+"After all that, I'm hugging whoever's nearest. You! Hee."
+]
+},
+"week/A long event is over": {
+"man": [
+"Over at last! Somebody dance with me!",
+"It's over, so who's sitting up late with me?",
+"Weeks and weeks! And we've all still got each other."
+],
+"woman": [
+"It's over? Hic. Then I can let go of your arm.",
+"It's done. Lean on me, you must be worn out.",
+"I kept a clear head for weeks. Somebody pour!"
+]
+},
+"week/Spring comes": {
+"man": [
+"Spring! Hic. I kissed a tree this morning.",
+"Blossom's coming! I'm putting some behind your ear.",
+"Listen, spring birds! They're as soppy as me."
+],
+"woman": [
+"Spring! Hic. Come and lie in the grass with me!",
+"Mind that mud. Hold my arm. No, I'll hold yours.",
+"Is it spring, or am I just warm? Hee."
+]
+},
+"week/Summer comes": {
+"man": [
+"Summer! Hic! Shoes off, all of you!",
+"Come into the shade with me. That summer sun's wicked.",
+"If I nod off in the summer grass, wake me?"
+],
+"woman": [
+"Too hot for hugs? Hic. Never heard of it.",
+"Nobody swims alone this summer. I mean it.",
+"Let's all drag our beds outside! One big heap!"
+]
+},
+"week/Autumn comes": {
+"man": [
+"Autumn! Hic. Hot cider, and you beside me. Please.",
+"Was that a cough? Autumn's here. Come by the fire.",
+"The geese are leaving. Don't you lot go."
+],
+"woman": [
+"Nights are getting cold. Budge up, I'm coming in. Hee.",
+"Autumn makes me weepy. Hic. Come and be held.",
+"My brother and I used to jump in leaf piles. Coming?"
+]
+},
+"week/Winter comes": {
+"man": [
+"Can I warm my nose on your neck? It's winter!",
+"If you're out past dark this winter, I'll come looking.",
+"I worry about you all more in winter. Hic."
+],
+"woman": [
+"Winter! Everybody under one big blanket! Hic. Room for you!",
+"Winter! Hic. Catch me if I slip on the ice.",
+"Winter's here. Is anybody coughing? Tell me the truth."
+]
+},
+"paper/Goods came in": {
+"man": [
+"Free goods? Hic. Oh, I've gone all soppy.",
+"Let whoever's had the worst week choose.",
+"Who do I thank? I'm very good at thanking. Hee."
+],
+"woman": [
+"Can we share it out tonight? I'll sit in the middle.",
+"Ooh, presents! Hee. Is one for you?",
+"You can have my bit. You know that, don't you?"
+]
+},
+"paper/Goods stolen or spoiled": {
+"man": [
+"Were any of you there? Is everyone all right?",
+"Hic. I was fond of those things.",
+"Shove up. I'm sitting with whoever's upset about it."
+],
+"woman": [
+"I've put my cup down. What do you still need?",
+"Gone? Hic. But that was for all of you.",
+"Take anything of mine instead. Except the pillow. Hee."
+]
+},
+"paper/Gold came in": {
+"man": [
+"Ooh, gold! Somebody sensible take it off me. Hic.",
+"Could we get everybody warm blankets with it?",
+"You deserve it, you know. You all do."
+],
+"woman": [
+"Gold! Hee. Does that mean you'll stop frowning?",
+"Get us a longer table, so we all fit.",
+"I was rich already, hic. I've got you lot."
+]
+},
+"paper/Gold stolen": {
+"man": [
+"Was anyone threatened for it? Tell me now.",
+"Whoever lost it, I'm not cross. Hic. Come here.",
+"I'd only have spent it on you lot."
+],
+"woman": [
+"It's only gold, hic. I've still got your arm.",
+"Did someone trick you? Give me a name. I'm listening.",
+"I lost a month's wages once. My friends fed me."
+]
+},
+"paper/A building does well": {
+"man": [
+"Can I bring them something? Cushions? Me? Hee.",
+"Make them stop for supper, or I'll drag them out.",
+"All my favourite people work there, you know."
+],
+"woman": [
+"I'm going in there to kiss some foreheads. Hic.",
+"See? I said they were clever! I said it loudly.",
+"Do they sing in there? I'd sing. Hee."
+]
+},
+"paper/A building does badly": {
+"man": [
+"Tell them I'm not disappointed. Hic. I couldn't be.",
+"Who's in there? Are they sleeping all right?",
+"I'd offer to help, but I only chat. Hee."
+],
+"woman": [
+"They're still my favourites, that lot. Hic. All of them.",
+"Is something in there dangerous? Answer me properly.",
+"I'll stop popping in for hugs. Hic. Till supper."
+]
+},
+"paper/Somebody works better": {
+"man": [
+"Save them the comfy chair, would you?",
+"I've told everyone about you. Even the gatepost. Hee.",
+"Promise me you'll stop when you're tired. Promise."
+],
+"woman": [
+"That one's mine! Well, ours. Hic. I'm so proud.",
+"Are you eating, though, working like that? Look at me.",
+"I'd clap, but I'd fall over."
+]
+},
+"paper/Somebody works worse": {
+"man": [
+"Nobody tease them about it. I'm quite serious.",
+"Come and moan at me. Hic. I've got all evening.",
+"My old sergeant said stop blubbering. You blubber, dear."
+],
+"woman": [
+"Are you ill? Let me feel your forehead. Keep still.",
+"Come and lean here. Hic. The work can wait.",
+"I like you just as much slow, you know."
+]
+},
+"paper/A whole group works better": {
+"man": [
+"All of you at your best? Hic. I'm surrounded!",
+"Who do I hug? There are too many!",
+"I've got the best friends anyone ever had. Hic."
+],
+"woman": [
+"You're all so good at things! Hic. I can't bear it.",
+"I want to squeeze the lot of you. Get closer together.",
+"Stop a minute, all of you, and get kissed!"
+]
+},
+"paper/A whole group works worse": {
+"man": [
+"So many of you struggling. Why didn't you tell me?",
+"Cry if you like. I always do. Hic.",
+"Lean on each other, and I'll lean on everyone. Hee."
+],
+"woman": [
+"Is it a fever? Nobody share cups till I know.",
+"Oh, my poor lambs. Hic. Big hug, right now.",
+"Don't look so glum, all of you. I'll start weeping."
+]
+},
+"paper/Something is free this week | A need costs nothing": {
+"man": [
+"Has everybody had some? Even the shy ones?",
+"Come and get yours with me. I hate going alone.",
+"Nothing to pay? Hic. I'll still tip them."
+],
+"woman": [
+"Free? All week? Hic. I'll fetch the others!",
+"Have some more, you. It isn't costing us a thing.",
+"Whoever's letting us off paying, I adore you."
+]
+},
+"paper/We use less this week": {
+"man": [
+"Aren't you all careful! Hic. Teach me, would you?",
+"So there's enough for a late supper together? Hee.",
+"All that to spare! I feel so safe with you."
+],
+"woman": [
+"We've got extra? Hee. Then it's a party!",
+"Is somebody not eating? Tell me. I'll sit with you.",
+"Hic. Put some by for whoever comes home hungry."
+]
+},
+"paper/We use more this week": {
+"man": [
+"Is it me? Hic. You'd say if it's me?",
+"It all went into you lot. I'm not sorry.",
+"I'll go shopping! Somebody come and steer me. Hee."
+],
+"woman": [
+"I may have given seconds to anyone who smiled. Hee.",
+"I can do with less, hic. Just not less of you.",
+"Is there enough to see you all through? Be honest."
+]
+},
+"paper/Quests pay better": {
+"man": [
+"Good pay, fine. Who's watching your back out there?",
+"Ooh, buy yourself something silly with it! Hee.",
+"They'd better pay well. They're borrowing my best friends."
+],
+"woman": [
+"More pay? Hic. They've noticed how lovely you are!",
+"No pay is worth one of you. I'm serious now.",
+"I'm buying a round! Then another. Hee."
+]
+},
+"paper/Quests pay worse": {
+"man": [
+"Bad pay? Supper's on me, then. Hic. Everyone's.",
+"Do they know how wonderful you are? I'll tell them.",
+"If it's dangerous and cheap, you're not going."
+],
+"woman": [
+"That little? For you? Hic. They should be ashamed.",
+"I'd go with you for a button, you know.",
+"Don't take risks to make it up. I mean that."
+]
+},
+"paper/Harder enemies, richer loot": {
+"man": [
+"How tough are they? Tell me everything. I'm listening.",
+"Count everybody before you turn back. Then count again.",
+"Must you go? Hic. I don't need treasure."
+],
+"woman": [
+"No drink for me this week. I'm going with you.",
+"If it looks bad, drop the loot and run to me.",
+"Kiss me goodnight before you go. Hic. Properly."
+]
+},
+"paper/The squad starts out weak | Fog, bad air, no sleep": {
+"man": [
+"Who's dizziest? You walk beside me.",
+"Poor loves. Hic. I'd carry you all if I could.",
+"If anyone stumbles, shout. I'll come running."
+],
+"woman": [
+"One of us is swaying, and it isn't me.",
+"Arm round my neck. We'll walk slowly.",
+"You doze, I'll watch the road. I'm wide awake."
+]
+},
+"paper/A useful gift | A potion or something to learn from": {
+"man": [
+"Who gave us that? I want them at supper.",
+"And it's useful? I usually just give hugs. Hee.",
+"Somebody likes us! Hic. I knew they would."
+],
+"woman": [
+"For us? Hic. Oh, now I've got to hug somebody.",
+"Will it keep you lot safe? Then I adore it.",
+"Let someone steady carry it. Hee. Not me."
+]
+},
+"paper/Somebody learned a lot": {
+"man": [
+"All that learning! Hic. And you still talk to me?",
+"Tell me all of it. I'll nod. Hee.",
+"I'm so proud my knees have gone."
+],
+"woman": [
+"Say something clever! Slowly. Into this ear.",
+"What a beautiful big brain! Hic. Let me kiss it.",
+"I knew it. I've been boasting about you for weeks."
+]
+},
+"paper/A lesson went faster": {
+"man": [
+"So quick! Hic. I'm telling the whole table.",
+"Is the teacher kind to you? Tell me truly.",
+"Bring your books and sit by me. I'll hush. Hee."
+],
+"woman": [
+"Do you get out sooner, then? I've missed your face.",
+"I'll test you tonight! You'll have to read the questions.",
+"Don't wear yourself out in there. I'm checking on you."
+]
+},
+"paper/A stranger at the gate | A recruit": {
+"man": [
+"Someone wants to live with us? Hic. Of course they do!",
+"Budge up, everybody! There's room next to me.",
+"Let me talk to them. I'll know if they're trouble."
+],
+"woman": [
+"A new one! Hic. Do they like being hugged?",
+"Hands where I can see them, stranger. Then a kiss.",
+"I'll be her big sister. Or his. Hic. Whichever."
+]
+},
+"paper/New captives": {
+"man": [
+"Nobody goes in to them alone. I'm not joking.",
+"Could we be friends with them, after? Is that silly?",
+"Hic. I waved. Was I not supposed to wave?"
+],
+"woman": [
+"I'll say goodnight to them. Hic. It's only polite.",
+"Did they harm any of you? Then I'm not giggling.",
+"Keep the keys away from me. Hic. I'd let them out."
+]
+},
+"paper/An old thing turned up | A relic": {
+"man": [
+"Can I kiss it? Just a little one.",
+"You carry it, dear. I'm a bit wobbly.",
+"Hic. Keep it out of my reach. I stroke things."
+],
+"woman": [
+"Poor lonely thing. It's sleeping next to me tonight.",
+"Hic. Did somebody cuddle this, ages ago?",
+"I'd have dropped it by now. Hee!"
+]
+},
+"paper/A box turned up | A lootbox": {
+"man": [
+"A box! Hic. Is it my birthday?",
+"I hope there's enough in it to share.",
+"I'm guessing socks. Hic. Warm ones, for all of you."
+],
+"woman": [
+"Give it here. If it bites, it bites me.",
+"Ooh, what if it's full of letters? Hic.",
+"I hugged the box. It didn't hug back."
+]
+},
+"paper/People came to join us": {
+"man": [
+"New people! Hee! Which one wants a hug first?",
+"I was so shy at that gate. Hic. Imagine!",
+"My old captain never let me hug the new ones."
+],
+"woman": [
+"Are they cold? Somebody fetch my blanket!",
+"Hic. Tell them I hug. Some people like a warning.",
+"Did somebody tell them they're wanted? I'll go."
+]
+},
+"paper/A captive may escape": {
+"man": [
+"I'm putting my cup down. Which cell?",
+"They'd better not hurt you on the way out.",
+"Give me the keys. My hands are steady."
+],
+"woman": [
+"I'm sleeping across your door tonight. No arguing.",
+"Leaving? Hic. Did I cuddle them too much?",
+"I'm wide awake now. Where are the guards?"
+]
+},
+"paper/Captives obey better": {
+"man": [
+"I waved at the cells. Somebody waved back! Hee!",
+"No bruises on our guards this week. Oh, good.",
+"See? They're sweet, really. Hic. Some of them."
+],
+"woman": [
+"Hee! A captive asked how my day was!",
+"Good captives! Hic. I'm saving them my pudding.",
+"Can we keep them? Hic. Upstairs, I mean."
+]
+},
+"paper/Captives obey worse": {
+"man": [
+"Did they hurt our guards? Show me where.",
+"I sang to the captives. Hic. It got worse.",
+"Walk behind me when we pass the cells."
+],
+"woman": [
+"I'm cross with those captives. Hic. Really, really cross!",
+"If one of them touches you, I'll sober up fast.",
+"They laughed when I said goodnight. I meant it, too."
+]
+},
+"paper/A faction likes us more": {
+"man": [
+"A whole land to hug! Where do I start?",
+"They like you! Hic. I liked you first.",
+"Cups up for our new admirers!"
+],
+"woman": [
+"Hee! Can we have them all to stay?",
+"They've finally noticed you. I'm so proud, I'm leaking.",
+"Don't let them steal you. Hic. You're ours."
+]
+},
+"paper/A faction likes us less": {
+"man": [
+"Well, I still like you. Lots. Hic.",
+"Cross with you? Have they even met you?",
+"Let's write them something nice. Hic. You do the spelling."
+],
+"woman": [
+"Give me your arm. We'll be cross with them together.",
+"Hic. I only pinched the envoy's cheek!",
+"Nobody rides out alone until they've calmed down."
+]
+},
+"paper/Factions at war": {
+"man": [
+"No more wine for me until it's over.",
+"Nobody here's going to that war. Promise me, all of you.",
+"Come and sit close. I don't like this war."
+],
+"woman": [
+"I've sobered up. How close is the fighting?",
+"I marched in a war once. I still count heads.",
+"If that war comes here, it meets me first."
+]
+},
+"paper/Everybody is in a good mood": {
+"man": [
+"Hee! You're all so lovely when you giggle!",
+"Group hug! Squeeze in, there's room!",
+"You're all smiling, and now I'm crying. Look at me!"
+],
+"woman": [
+"Hee! Even the grumpy ones let me squeeze them!",
+"You're happy! I've hardly drunk a thing, and I'm floating.",
+"Was it me? Did my cuddles do that?"
+]
+},
+"paper/Everybody is in a bad mood": {
+"man": [
+"Come and lean on me. I'm leaning already.",
+"Who needs a cuddle? I'll go round twice.",
+"Nobody giggled with me all week. Not once."
+],
+"woman": [
+"Did I miss something? You'd say, wouldn't you?",
+"I'm coming round tonight to tuck you all in. Hic.",
+"You're all so sad. I can't finish my cup."
+]
+},
+"paper/The thralls are afraid": {
+"man": [
+"Did somebody hit them? Answer me properly.",
+"I'll leave my cup outside and talk softly.",
+"Don't be scared, my dears. I only wobble."
+],
+"woman": [
+"They flinched when I giggled. I feel awful.",
+"I'm sober. Now, what's been done to them?",
+"Can I sit with them tonight? I'll be ever so quiet."
+]
+},
+"paper/The thralls are calm": {
+"man": [
+"I tripped, and a thrall caught my arm. Hic. So kind!",
+"Less scared! Hee. Can I sit with the thralls now?",
+"I love those thralls too. Hic. Do they know?"
+],
+"woman": [
+"Hee! One of the thralls giggled with me!",
+"A thrall hugged me! Hic. I didn't even ask!",
+"Oh, good. Can we be kinder still? Please?"
+]
+},
+"paper/Two became close": {
+"man": [
+"Aww, you two! Can I get in the middle?",
+"I'm not crying about those two. Hic. Yes, I am.",
+"Did I introduce them? I think I did!"
+],
+"woman": [
+"I knew it! Hic. I notice things, you know.",
+"Hee! I want to squash them both together!",
+"They used to lean on me. Hic. I'll manage."
+]
+},
+"paper/Two are quarrelling": {
+"man": [
+"Give me an arm each. Now say sorry.",
+"No blades, you two. I mean it.",
+"I'll pour, and they can talk it over."
+],
+"woman": [
+"But I adore them both! Hic. What do I do?",
+"Sit either side of me, you two. Closer. Closer!",
+"Did one of you cry? I've got a dry sleeve."
+]
+},
+"paper/A wedding": {
+"man": [
+"I kissed the happy couple. Twice, I think.",
+"Hic. My toast was meant to be shorter.",
+"Did you see me dance? I danced with a post!"
+],
+"woman": [
+"I cried all over both of them. Hic. Happy crying!",
+"I saw the newlyweds home. Or they saw me home.",
+"Married! Can I still cuddle them?"
+]
+},
+"paper/An extra quest": {
+"man": [
+"Another job? Hee! You're ever so popular.",
+"One more job? Are you sleeping enough, dear?",
+"Only if you all come back from it."
+],
+"woman": [
+"Hic. Pick me! I'm lovely on long roads.",
+"How dangerous is it? No, look at me. How dangerous?",
+"More work? But I've only just got you all home!"
+]
+},
+"paper/Good news about me | It happened to them": {
+"man": [
+"That's me! Hic. Is that how I'm spelt?",
+"I did something good! And I remember it!",
+"They were so nice about me. I've gone all wobbly."
+],
+"woman": [
+"Me? Hee! Quick, squeeze me!",
+"They left out how much I adore you all. Hic.",
+"People always say I'm too soft. Well, read that!"
+]
+},
+"paper/Bad news about me | It happened to them": {
+"man": [
+"Oh dear. Was that me? Hic. Sorry.",
+"Water for me tonight. Just water.",
+"Did I hurt one of you? Be honest."
+],
+"woman": [
+"They'll blame the drink. It was just me.",
+"You do still love me? Hic. Say it.",
+"That's me in there. Hic. Don't let go of my arm."
+]
+},
+"paper/Good news | Anything else": {
+"man": [
+"Cups up, my dears! This one's for us!",
+"Read me that again. I was busy hugging.",
+"Hic! I kissed the paper. Now I'm all inky."
+],
+"woman": [
+"Hee! Come here, your cheeks need pinching!",
+"Oh, you clever, clever lot! Hic. I'm so proud.",
+"I woke half the fort to read them this. Hic."
+]
+},
+"paper/Bad news | Anything else": {
+"man": [
+"Take my arm. I'm steady, I promise.",
+"Pour mine away. I want a clear head.",
+"Are you all right? Look at me. Properly."
+],
+"woman": [
+"I'm here, I'm sober, and I'm not leaving you.",
+"I've no giggle for this one. Come here.",
+"Nobody sleeps alone tonight. Bring your blankets to mine."
+]
+}
+},
+"own": {
+"Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. I grow beans. Could I grow some for you?"
+],
+"You look in on them | On their own page": [
+"You came! Smell my hands. That's rosemary.",
+"Are you poorly? I've got mint. I've got lots.",
+"Do you think it'll rain? Sit close, we'll wait."
+],
+"Everyday remark | Now and then, in the fort": [
+"I kissed a cabbage this morning. I meant it.",
+"Nobody eats the foxglove. I mean it. Nobody."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The garden? Oh, say you'll visit me there!",
+"I'll plant something for each of you. Hee!",
+"Right, seeds. Hic. Where do we keep seeds?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Then somebody must say goodnight to my tomatoes.",
+"I'll bring you a flower. Or a turnip!",
+"I've packed comfrey, and I've put the cup down."
+],
+"Given a relic | They get it to wear or use": [
+"Come here! I'm picking you my biggest marrow!",
+"Mine? Hic. I'll be watering the leeks with tears."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hello, you! Hic. Got a patch of dirt for me?"
+],
+"You look in on them | On their own page": [
+"You haven't been chewing strange berries, have you? Look at me.",
+"Tell me your favourite flower again. I'll remember this time.",
+"I talk to you while I'm weeding. Hic. You're very kind."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've told the bees about every one of you.",
+"Who's been picking mushrooms? Show me. Now."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll sow the peas in the shape of your name.",
+"Nobody goes barefoot near my rakes. Promise me.",
+"Muck and worms all day! Hic. You do adore me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Wave till I'm past the last hedge. Please?",
+"Pour my cup on the roses. I'm going out sober.",
+"I'll miss you by the second field. Hic. Sooner!"
+],
+"Given a relic | They get it to wear or use": [
+"People only ever get me manure! Oh, come here, you.",
+"I'll show it to the apple trees. They'll be so proud."
+]
+}
+},
+"Athletics": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I chop wood and I hug hard. Need either?"
+],
+"You look in on them | On their own page": [
+"Climb on my back! I'll take you anywhere. Hic.",
+"I'm strong, you know. You can lean on me.",
+"Did you climb anything today? Be careful, won't you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I hugged somebody too hard again. I said sorry.",
+"Nobody climbs that roof without me underneath."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Warm fires for all of you! I'll chop till supper.",
+"I'll scrub and haul and think of you. Hic.",
+"Is it heavy? Good. Then none of you lift it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If somebody screams, I'll be there before it stops.",
+"Me? Oh, squeeze me before I go! Harder!",
+"No more cups. I climb better with a clear head."
+],
+"Given a relic | They get it to wear or use": [
+"Is it for me? I'm going to pick you up!",
+"You carried this to me? You should've called me!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can carry two of you at once. Shall I?"
+],
+"You look in on them | On their own page": [
+"There you are! Squeeze that arm. It's all for you.",
+"Are your knees all right? You'd tell me, wouldn't you?",
+"I could run for days, but I'd miss you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who left an axe in the grass? People walk there.",
+"They ask if the barrel's too heavy for me. Hee. Bless them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Stand well back, honey. I'm fond of your toes.",
+"I'm plumping every pillow twice. Hic. Three times for you.",
+"No wet floors behind me. Somebody could slip."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"It's water in my flask today. Smell it. Go on.",
+"One more cuddle, then I'll run to make up time.",
+"I'm fast, you know. Hic. You'll hardly have time to cry."
+],
+"Given a relic | They get it to wear or use": [
+"I'm running round the yard to show everybody! Hic.",
+"Look how gently I'm carrying it. Like an egg."
+]
+}
+},
+"Cooking": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Have you had supper? Hic. I cook. Let me in?"
+],
+"You look in on them | On their own page": [
+"You need broth. And me. Mostly broth. Hic.",
+"Did you eat yesterday? I worried all night.",
+"If your belly aches, come to me. Straight away."
+],
+"Everyday remark | Now and then, in the fort": [
+"The stew's got wine in. So have I, hee.",
+"Somebody wiped their bowl clean. I could kiss them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Kitchen! Come here, I'm kissing your whole face!",
+"Knives and hot fat? I'll keep my head clear.",
+"Write down what you like. I'd hate to forget."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm taking the big pot. Somebody out there's hungry.",
+"No wine for me. I want my knife hand steady.",
+"I'll pack... hic... what was it? Bread!"
+],
+"Given a relic | They get it to wear or use": [
+"For the cook? Oh, you. You're getting extra dumplings.",
+"My hands are always buttery! Hic. What if I drop it?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Let me in and I'll make you pancakes. Hic. Stacks!"
+],
+"You look in on them | On their own page": [
+"Do you like your eggs runny? I lie awake wondering. Hic.",
+"Has my cooking ever made you ill? Tell me honestly.",
+"Sit by me. I'll tell you all about gravy."
+],
+"Everyday remark | Now and then, in the fort": [
+"Fish bones kill people. Chew slowly, all of you.",
+"They say I cook like their mums. I cried and cried."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Feeding all of you? Hic. I've dreamt about this!",
+"Can I put a little heart on every pie?",
+"Nobody touches a hot pan but me. Nobody."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've packed ginger, for anybody who feels sick.",
+"Kiss me for luck! I taste of cinnamon. Hee.",
+"Going! Here, have my last biscuit. Hee."
+],
+"Given a relic | They get it to wear or use": [
+"You're spoiling me! Sit, I'm spoiling you back. With custard.",
+"Oh, you! I'll cry in the soup all day now."
+]
+}
+},
+"Crafting": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. Any wobbly chairs in there? I'd fix them all."
+],
+"You look in on them | On their own page": [
+"Give me your arm. I'm measuring you for a chair.",
+"If a ladder creaks, you get off it. Promise me.",
+"You came! I was just... planks. Something about planks."
+],
+"Everyday remark | Now and then, in the fort": [
+"That rope's frayed. Nobody puts weight on it. Nobody.",
+"I'd carve hearts on all your doors. Hic. Could I?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll build one long table. None of you sits alone.",
+"There'll be saws about? Then the cup goes away.",
+"Can I start with your chair? I want you comfy."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My knots don't slip. Nobody's falling while I'm there.",
+"If you miss me, hug a doorpost. I'd feel it.",
+"Give me a squeeze. Mind the chisel, hee."
+],
+"Given a relic | They get it to wear or use": [
+"Hic. Budge up, I'm making us a bench to admire it.",
+"Give me your hand too. I want to hold both."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Lovely gate! Hic. I'm a carpenter, I get weepy."
+],
+"You look in on them | On their own page": [
+"You smell better than sawdust, and I adore sawdust.",
+"Any loose boards by your bed? I do fret.",
+"I saw a fine straight oak and thought of you. Hic."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've built coffins. I'm not building one for any of you.",
+"I whisper to the nails. Hic. Stay in, my dears."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'm rounding off every corner. Think of everybody's shins!",
+"Fingers away from the saw. Everybody's. I count them.",
+"Can we have a swing? Oh, say yes!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Not a drop today. I could saw a perfect line.",
+"Can I take you too? Hic. I've got enough rope!",
+"I'll whittle a little you to talk to."
+],
+"Given a relic | They get it to wear or use": [
+"For me? I thought you wanted a shelf put up!",
+"I'm never sanding this. Not ever. Hic. Kiss me!"
+]
+}
+},
+"Tailoring": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I sew. I'd make you all something warm. Hic."
+],
+"You look in on them | On their own page": [
+"Give me your elbow. I'm checking it for holes.",
+"I want to knit one long scarf for all of us.",
+"You! I had a button for you. Hic. Somewhere."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody's walking about barefoot. I drop pins, you know!",
+"I sewed two sleeves together. Hic. They looked lonely."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll patch your knees and think of you. Hic.",
+"Good. None of you goes cold now. I mean it.",
+"Come here, I need your shoulders. For measuring! Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I stitch skin too. My hands don't shake for that.",
+"Any loose buttons before I go? Come close.",
+"Oh, I'll miss you! Here, look after my spare thimble."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you! I'm going to weep on my good linen.",
+"Can I sleep with it beside me? Next to my thimble?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make coats with room for a cuddle. Hic. Interested?"
+],
+"You look in on them | On their own page": [
+"I know your measurements by heart. Is that odd? Hic.",
+"Lean on me a minute. Careful, I'm full of pins.",
+"Does anything you wear itch? Tell me. I'd fix it tonight."
+],
+"Everyday remark | Now and then, in the fort": [
+"I cry at weddings. It's the hems. Hic. It's everybody.",
+"They ask which sweetheart I'm sewing for. All of you, silly!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll stitch your names in. Then nobody gets lost. Hic.",
+"Thread! Needles! You! Oh, what a lovely day!",
+"Everybody's getting pockets! What do you want in yours, honey?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tie a thread round your finger. That's me, missing you.",
+"Clean bandages, all rolled. I'm quite steady.",
+"Don't fret about me. No, do. Hic. A little."
+],
+"Given a relic | They get it to wear or use": [
+"I've blown my nose on good silk. That's your fault. Hic.",
+"Who had this long ago? I hope they got cuddled."
+]
+}
+},
+"Mining": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need a digger? I'm a cuddly one, I warn you."
+],
+"You look in on them | On their own page": [
+"I worry when I can't hear you through the rock.",
+"Is that your arm? Good. I'm keeping it.",
+"Are you warm? I could dig you a deeper hearth."
+],
+"Everyday remark | Now and then, in the fort": [
+"I share my lamp with whoever's scared. Hic. Usually me.",
+"Somebody left me the soft seam. Hee. Who was it?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Digging? Oh, I'm so happy. Hic. Come here, you.",
+"No cups near the shaft. I mean that.",
+"Hug me now, while I'm still clean!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it far? I'm going to miss you so much.",
+"I've packed rope. If someone falls, I'm going down.",
+"I'll take my pick. And something of yours? Please? Hic."
+],
+"Given a relic | They get it to wear or use": [
+"For me? Come here. No, closer. Hic. Thank you.",
+"It's having my blanket. I can shiver. Hee."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hee, hello, you! Need a miner? I'm yours already."
+],
+"You look in on them | On their own page": [
+"I found a vein and named it after you.",
+"If the roof ever creaks, you run. Promise me.",
+"Give me your arm. The floor's wobbling. Is it?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I said goodnight to the tunnel. It said it back!",
+"They always pass me the small pick. Hee. I swap it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll check the props first. Sober. I swear it.",
+"Yes! Whatever I find, hic, you get the shiniest.",
+"Who's digging beside me? I like them already."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? Oh, you do like me! Where's my pick?",
+"One hug, then I'm off. Hic. Fine, two.",
+"I'll bring you back a nice rock. A big one!"
+],
+"Given a relic | They get it to wear or use": [
+"Mine? I'm sleeping with my arm round it.",
+"Fetch my good lamp! I want to see it properly. Hee."
+]
+}
+},
+"Artistry": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Oh, what a nice voice you've got! Sing with me?"
+],
+"You look in on them | On their own page": [
+"There's my favourite listener! Come and sit close.",
+"Were you crying? I've got a quiet tune for that.",
+"Give me your palm. I'll paint a flower on it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I can't paint anyone cross. Hic. They all come out smiling.",
+"I play softer when one of us is poorly."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll ask what songs they had at home. Hic. All of them.",
+"If somebody's shy, they can stand by me.",
+"Hic. I'll sing you all one each. With your names in."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm not even gone and I miss you. Hic.",
+"If it turns nasty, the singing stops. I'm ready.",
+"Hum something tonight. I'll hum it too. Hee."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you. Hic. I've got no song big enough for this.",
+"I'll paint it for you, so we've both got it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"You've a lovely face. Can I stay and paint it?"
+],
+"You look in on them | On their own page": [
+"Does this tune sound sad? I meant it to hug you.",
+"When I'm steady, you owe me a dance. Hic.",
+"Are you sleeping enough? I could sing you off."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've painted us all together. Hic. Some of us twice.",
+"Forgot my second verse. Kissed the front row instead!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Art? For all of us? Hic. I'm welling up.",
+"I'll do something soft. Somebody always needs a cry.",
+"Can I put you in it? You're my favourite bit."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll sing until you can't hear me any more. Hic.",
+"Keep my paints safe. And you. Mostly you.",
+"I'll paint you where I've been, so you won't worry."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, it's gorgeous. Hic. Both of you are.",
+"Somebody made this so tenderly. I want to kiss them."
+]
+}
+},
+"Negotiation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make bargains. Hic. I'd like to make friends, too."
+],
+"You look in on them | On their own page": [
+"I was practising my stern price. Hic. You've ruined it.",
+"Sit with me. I'm not selling anything, I promise. Hee.",
+"Ask me for something. I can't say no to you. Hee."
+],
+"Everyday remark | Now and then, in the fort": [
+"I let a widow off her bill. Hic. Don't look at me.",
+"The salt seller's lonely. I buy more salt than we need."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll water my own cup and watch theirs. Trust me.",
+"What if they're homesick? I'll ask them about home.",
+"Oh, I get to boast about you all! Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What do you want from out there? Anything. Hic.",
+"Hee, you picked me! I'll bargain like you're holding my hand.",
+"If they threaten our lot, I stop being charming."
+],
+"Given a relic | They get it to wear or use": [
+"No, I'm not pricing it. Hic. I'm just happy.",
+"I've sold hundreds of treasures. Nobody ever gave me one."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a trader, hic, and you've already won me over."
+],
+"You look in on them | On their own page": [
+"Come here, you. What's bothering you? I can always spot it.",
+"I had a price to show you... Oh, your arm's warm.",
+"I'd never haggle over you. Hic. I'd pay it all."
+],
+"Everyday remark | Now and then, in the fort": [
+"I sign nothing after my third cup. Hee. Second.",
+"They think the giggly one can't count. I count beautifully."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"One cup for them, one for... no, them. Hee.",
+"I'll find out what they want. They always lean in.",
+"If they try to cheat you, I sober up quickly."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'd do it for nothing, honey. Don't write that down!",
+"Is anyone in danger there? Then I'm done drinking.",
+"Off I go! Wait, hic, I forgot to squeeze you."
+],
+"Given a relic | They get it to wear or use": [
+"Don't say what it cost. Hic. I'll only weep.",
+"Nothing in return? Hic. You lovely, hopeless trader."
+]
+}
+},
+"Leadership": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I look out for my lot. Could you be my lot?"
+],
+"You look in on them | On their own page": [
+"Were you on your own? You should've fetched me.",
+"Give me your worries a minute. I'll carry them. Hic.",
+"Do they know I'm proud of them? Hic. Do you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I sit the shy ones next to me at supper.",
+"I walk round at night, listening to you all snore. Hic."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Oh, I'll spoil them. Hic. Stop me if I do.",
+"Me? Squeeze my arm, I'm nervous.",
+"They can wake me at any hour. I mean it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm coming back to you lot. That's an order. Hic.",
+"Look in on them at night for me? They get lonely.",
+"My head's clear. Show me the road."
+],
+"Given a relic | They get it to wear or use": [
+"I'll let them all have a turn with it.",
+"I'm meant to be the strong one. Hic. Look at me."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've got orders in me, and hugs. Hic. Any room?"
+],
+"You look in on them | On their own page": [
+"Who looks after you? Hic. Right, it's me now.",
+"I was counting us all in my head. You're here! Good.",
+"Did you eat today? Don't fib, I always know."
+],
+"Everyday remark | Now and then, in the fort": [
+"I said march and they all hugged me. Hic. Close enough.",
+"New ones salute me. Then I giggle, and they breathe."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes! Gather round, you lovely lot! Closer! Hee.",
+"If one of them's struggling, I'll know by tonight.",
+"Mine to look after? Oh, hic, I'm crying."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Right. No more wine until this is done.",
+"You picked me! Hic. I was wishing it very loudly.",
+"Kiss the new ones goodnight for me. Hee. Or wave."
+],
+"Given a relic | They get it to wear or use": [
+"I'll show them all and say it was you. Hee.",
+"Old thing, you're one of us now. Hic. Welcome!"
+]
+}
+},
+"Intimidation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Want someone frightening at your gate? I'm ever so gentle."
+],
+"You look in on them | On their own page": [
+"I heard a noise and got up growling. Are you all right?",
+"Come here. I've been fierce for hours. I need a cuddle.",
+"If you have bad dreams, shout. I'll come running."
+],
+"Everyday remark | Now and then, in the fort": [
+"A baby grabbed my nose once. Hic. I still think about it.",
+"They ask me to walk them home at night. I'm so proud."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll scare them, but they'd better get supper. Hic.",
+"Must I? Then you're sitting with me tonight.",
+"No shouting at the frail ones. I won't do it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll be scowling out there, but I'm thinking of you.",
+"Do I look fierce? Hic. Straighten me up, would you?",
+"Nobody shouts at our lot. Not with me standing there."
+],
+"Given a relic | They get it to wear or use": [
+"I'm not crying. Hic. All right, I am. Come here.",
+"It makes me go all gentle. Is that silly? Hee."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Who's been bothering you lot? Hic. I'll go and glare."
+],
+"You look in on them | On their own page": [
+"Who upset you? Point. I'll only look at them.",
+"Don't go yet. You never flinch when I hug you.",
+"Somebody ran from me today. I only wanted to chat. Hic."
+],
+"Everyday remark | Now and then, in the fort": [
+"They said I should smile more. Hic. The yard emptied.",
+"I shouted at someone today. I took them soup after."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"First I stop giggling. That's what frightens them.",
+"For you I'll be horrid until supper. Then hugs! Hee.",
+"Scary, right. Nobody gets hurt, though. I'm firm on that."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm going? Squeeze me first, while I'm still soft. Hic.",
+"Watch my face. Hee. No, wait. There. Sober.",
+"I'll shout so loud, you'll hear I'm all right."
+],
+"Given a relic | They get it to wear or use": [
+"Can I growl at it? A happy growl. Hee.",
+"Hic. Don't look, my scary face has fallen off."
+]
+}
+},
+"Lore": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you have books? Can I hug them? And you?"
+],
+"You look in on them | On their own page": [
+"Any cuts? No? Good. Then let's talk about dead queens.",
+"You came! Hic. I was telling my books about you.",
+"Sit close. I'll read you something soppy and very old."
+],
+"Everyday remark | Now and then, in the fort": [
+"I wrote all your names in my best ink. Hee.",
+"Who wants a bedtime history? Budge up, you lot."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll keep my cup far from the pages. Promise. Hic.",
+"Will you visit me in there? Say you'll visit.",
+"Oh, I love books. I love you. Where's the ink?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One hug, then I'll find my maps. Two hugs.",
+"I'll write you a letter! With hearts in the margin!",
+"Does that road have a history? I'll ask it. Hee."
+],
+"Given a relic | They get it to wear or use": [
+"Somebody loved this, ages ago. I can feel it. Hic.",
+"I'm going to cry on it. It's survived worse."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I know old histories. The sad bits need company. Hic."
+],
+"You look in on them | On their own page": [
+"You're in my notes, you know. All the nice pages.",
+"What's wrong? Tell me plainly. I'm listening, I'm sober.",
+"Your arm, please. I've lost my place. Hic."
+],
+"Everyday remark | Now and then, in the fort": [
+"Hic. I've read that same line four times. Lovely line.",
+"I cried over a map today. Such a tiny little village."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"All those books, just for me? Hold my arm.",
+"I'll read the sad chapters first, then come and find you.",
+"Copying? My hand's steady. It's only my knees. Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've read how jobs go wrong. No more giggling from me.",
+"Hic. Which way's north? No, I know! I do know!",
+"I'll learn how they say goodnight there, and tell you."
+],
+"Given a relic | They get it to wear or use": [
+"Old languages have such good thank yous. Want them all?",
+"Who had it before me? I hope somebody hugged them."
+]
+}
+},
+"Smithing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hello, lovely! I'm a smith. Hic. Can I mend something?"
+],
+"You look in on them | On their own page": [
+"I dreamt I made you a helmet. It had ears. Hee.",
+"Show me your blade. No, show me your face. Hello!",
+"Did somebody dent you? No? You'd say? Good. Hic."
+],
+"Everyday remark | Now and then, in the fort": [
+"I kissed a shield for luck. Still warm. Ow.",
+"I scratch a little heart inside the helmets. Don't look. Hee."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Swords for my favourite people? Hic. Yes, please!",
+"Take my cup away. Hot iron wants a clear head.",
+"The forge? Hee! It's warm, like you!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hug me quick. Mind the hammer.",
+"You picked me? Hic. I'll fetch my hammer! I love you!",
+"Nobody goes out with a dull edge. I'm serious now."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, look at you! Not you. Well, you too. Hic.",
+"I'm forging three locks for this. It came from you."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a smith. Hic. Who's looking after your swords, poor things?"
+],
+"You look in on them | On their own page": [
+"Are you sleeping in the cold? I'll make you a bedwarmer.",
+"Hic. Sit by me. Tell me what wants mending.",
+"Are all your buckles holding? I lie awake about buckles."
+],
+"Everyday remark | Now and then, in the fort": [
+"I count the swords back in. Then I can drink.",
+"Hammering's just patting, only harder. Hee."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"From today? Hic. I'll drink water. Well, till supper.",
+"Everyone's blades? Then everyone has to come and see me!",
+"Warm coals, and you popping in. You will pop in?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've put the cup down. My hammer hand's steady.",
+"One squeeze before I go. Smith's arms, sorry. Hee.",
+"If your sword bends while I'm gone, don't you use it."
+],
+"Given a relic | They get it to wear or use": [
+"Some old maker sweated over this. Hic. I could kiss them.",
+"I'll never put a hammer near it. Cross my heart."
+]
+}
+},
+"Roguery": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I lifted your purse. Here, have it back. I like you."
+],
+"You look in on them | On their own page": [
+"I can lie to all of them but you. It's awful.",
+"Is somebody being horrid to you? Point. I'll have their buttons.",
+"Guess which fist. Either one, you get a hug. Hee."
+],
+"Everyday remark | Now and then, in the fort": [
+"I could open all your doors. I knock. That's love. Hic.",
+"I'm not that tipsy when I deal. Shh."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Charm people? Hic. I'll just love them. It works!",
+"Can I practise on you? I'll put it all back.",
+"If things turn rough, call me. I stop giggling."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm off to be sneaky! Hic. Shh. That was me.",
+"I giggle here. Out there, nobody hears me.",
+"Which lock? Which liar? Never mind. I love you. Bye!"
+],
+"Given a relic | They get it to wear or use": [
+"I was going to steal you a present. You won. Hee.",
+"It's not even stolen? Oh, you really do love me."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm sneaky and I'm friendly. Mostly friendly. Let me in?"
+],
+"You look in on them | On their own page": [
+"Is anybody following you? No. I checked. I always check.",
+"Shh, come close. I've a secret. I missed you. Hic.",
+"Tell me you're all right. I can hear a fib."
+],
+"Everyday remark | Now and then, in the fort": [
+"I lost a coin up my own sleeve. Hic. Bye, coin.",
+"I listen at doors. Just for snoring. Then I can sleep."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Walk me there? I want your arm for it.",
+"I'll watch everyone's cups. Nobody comes to harm near me.",
+"They always think I'm tipsier than them. Hee. Perfect."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"They'll see a giggly drunk. They won't see me count doors.",
+"Where are my lockpicks? Hic. Other boot. Kiss me goodbye!",
+"Hide my winnings till I'm back? Under your pillow!"
+],
+"Given a relic | They get it to wear or use": [
+"Given! To these fingers! Hic. I'm going to cry.",
+"I'd swap it for an evening with you. No, wait. Hee."
+]
+}
+},
+"Animal Handling": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Got any animals? I cuddle them. Hic. The biting ones too."
+],
+"You look in on them | On their own page": [
+"Lean on me. Cows do it all day. I love it.",
+"Have you eaten? I ask the dogs that too. Hic.",
+"I told the horses about you. For an hour."
+],
+"Everyday remark | Now and then, in the fort": [
+"When a horse is sick, I don't touch a drop.",
+"I said goodnight to the cows. Twice. One looked sad. Hic."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"More of them to love? Hic. Oh, come here, you!",
+"Can I name one of them for you? The softest one?",
+"I'll hug the gentle ones. Then the others. Slowly. Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Kiss the horses for me. On the nose. Promise?",
+"Can I pack carrots? You meet such nice horses. Hee.",
+"Whistle if you need me. I'll come running. Hic."
+],
+"Given a relic | They get it to wear or use": [
+"If I had a tail... hic. Oh, I love it!",
+"I'm hiding it from the goats. They eat what I love."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I look after beasts. Hic. I can't stop at beasts, though."
+],
+"You look in on them | On their own page": [
+"Come here, you've got straw... no, that's me. Hee.",
+"Lie down if you're ill. Even bulls lie down for me.",
+"Are you hurt? Animals hide it too. Show me."
+],
+"Everyday remark | Now and then, in the fort": [
+"A goat sat on me. We're very close now. Hic.",
+"I can hear a lame hoof from my bed. Wide awake."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Every day with them? Hic. I'll need a bigger lap!",
+"If one's limping, fetch me. Any hour. I'll be sober.",
+"Do they get cold at night? I've got two blankets."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Don't let the dogs wait at the gate all night.",
+"Rub my ears for luck! It works on mules.",
+"Get me a fast horse if one of ours goes down."
+],
+"Given a relic | They get it to wear or use": [
+"I'm sniffing it. Hic. That's how you make friends.",
+"Oh! I want to roll over and kick my legs!"
+]
+}
+},
+"Doctor": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a healer. Hic. Not when you're bleeding. Then I'm steady."
+],
+"You look in on them | On their own page": [
+"Were you coughing? I heard coughing. Look at me.",
+"You're well! You're so well! Hic. I love that.",
+"Did you sleep? Don't fib. I love you, you know."
+],
+"Everyday remark | Now and then, in the fort": [
+"My cup's the nice one. The other's for fevers. Hic.",
+"I hum when I stitch. It stops me crying."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Bring me the worst one. I've put my cup down.",
+"Can I cuddle the patients? Gently? Hic. Where it's not broken.",
+"I'll make the medicine sweeter. They'll love me. Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hug me! Mind the bottles. One's medicine. Hee.",
+"No wine on the road. Stitches want a steady head.",
+"Is anyone poorly out there? Then why are we standing here?"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, my heart. Hic. No, it's fine. It's just full.",
+"Is it very old? Poor thing. I'll be gentle with it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a doctor. Hic. The tipsy part's only my legs."
+],
+"You look in on them | On their own page": [
+"Tongue out! Hee. Sorry. I just like seeing you.",
+"Hic. Lend me your arm. I'm not measuring anything. Just holding.",
+"Drink some water for me. Not mine. Mine isn't water."
+],
+"Everyday remark | Now and then, in the fort": [
+"Everybody's breathing. I went round and listened. Hic.",
+"Hic. Tongues out, my lovelies. All of you."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Put the beds close together. I want to reach everybody.",
+"Water only, till the last fever's down. I swear it.",
+"I'll learn who likes the window open. It matters. Hic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hic. Don't catch anything till I'm back. Promise me.",
+"Walk me to the gate? My legs want you. Hee.",
+"If somebody falls, shout. I'll be the fastest thing there."
+],
+"Given a relic | They get it to wear or use": [
+"Somebody got well and sent me soup once. This beats soup!",
+"You're not dying, are you? Giving me this? Sit down."
+]
+}
+},
+"Alchemy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. That's only the potion fumes. I'm an alchemist!"
+],
+"You look in on them | On their own page": [
+"I missed you. Even my flasks heard about it.",
+"Did my soap sting anyone? I've been fretting.",
+"Hic. Hold my hand. It's only a little sticky."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who's got sore feet? I made far too much balm.",
+"I drew little hearts on all my labels again. Hee."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll make one that smells like a hug. Hic.",
+"Come and smell everything with me later!",
+"Soap for all my dears? Hee! Who likes roses?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Sniff my lavender oil if you miss me. Hic.",
+"I'm taking potions for everyone I might meet. Hee.",
+"I'll go. I've strong stuff for wounds, and I'm sober."
+],
+"Given a relic | They get it to wear or use": [
+"It smells of somebody's whole life. Hic. Come and sniff.",
+"I'd swap all my potions for this. Not you, though."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hello, you! I make potions. Can I stay? Hee."
+],
+"You look in on them | On their own page": [
+"Hic. I was measuring... ooh, your arm's warm.",
+"I've not blown up anything today. Are you proud? Hic.",
+"Never sniff my flasks without me. Promise? I'd be lost."
+],
+"Everyday remark | Now and then, in the fort": [
+"My soap's on everybody's skin. That's like hugging them all.",
+"Fever medicine I only mix sober. Always."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Bubbles? All day? Oh, come here, you!",
+"Give me your arm. Right. Which flask was first?",
+"I'll be sober for the medicines. Check my hands."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I hug you first? Mind the flasks.",
+"If somebody bleeds, I'll be sober before they shout.",
+"I'll bring you home a new smell! A nice one!"
+],
+"Given a relic | They get it to wear or use": [
+"You're giving this to me? Me? I blow things up!",
+"I'll mix something very gentle to clean it with."
+]
+}
+},
+"Survival": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I trap rabbits and I hug people. Keep me?"
+],
+"You look in on them | On their own page": [
+"There's my favourite animal! Hee. Come here, you.",
+"Are you limping? Stand still. Let me see.",
+"The woods never once came to visit me. You do!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Hic. There goes every rabbit for a mile.",
+"Nobody eats a mushroom before I've seen it. Nobody."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Scrubbing, skinning, snaring, whatever you like. You asked me!",
+"Everyone's getting something nice from me! And a kiss! Hic.",
+"Not a drop near the skinning knives. I promise you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Leave a candle in the window. I'll follow it back.",
+"Oh, I'll miss you! Hic. Where's my tinderbox?",
+"Nothing will creep up on me. I'm listening now."
+],
+"Given a relic | They get it to wear or use": [
+"I'll build it a nest. Moss, feathers, everything.",
+"You're giving me this? Right, bear hug. Come on!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'll snare your supper, darling. Just let me in."
+],
+"You look in on them | On their own page": [
+"Come in close. This is how foxes sleep. Hee.",
+"I counted everybody's footprints. All home. All mine.",
+"Did you eat? I can snare you something."
+],
+"Everyday remark | Now and then, in the fort": [
+"Owls hiccup too, you know. Hic. Just like that.",
+"Hic. I know all your footprints. Yours are my favourites."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Oh, yes! Will you miss me while I'm at it?",
+"Everybody warm and fed. Leave that to me.",
+"Fingers away from my snares, darling. I mean it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If anyone's lost, I'll track them. No giggling.",
+"I'll bring you a feather! Hic. A big one.",
+"Nettle tea if you get a cough. Hic. Promise me?"
+],
+"Given a relic | They get it to wear or use": [
+"Poor old thing. It's sleeping in my corner now.",
+"I find things. Nobody ever gives me them. Hic."
+]
+}
+},
+"Melee: Two-handed heavy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've got a greataxe and a very soft heart. Hic."
+],
+"You look in on them | On their own page": [
+"My greatsword never asks how I am. You do. Hic.",
+"Give me your hand. Hee. Mine's all blisters, sorry.",
+"Did my hammer wake you? Hic. I was tiptoeing."
+],
+"Everyday remark | Now and then, in the fort": [
+"Everyone back. Further. I'm swinging, and I adore your noses.",
+"Hic. I've moved my big axe. One of you might trip."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hic. My hammer's coming. My heart's staying with you.",
+"You chose me? Now I'm crying on my greatsword.",
+"Hee! Help me get this great lump on my back!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh... it's beautiful. Hold me up a second.",
+"People usually hide old things from me. Hic. Not you."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Let me in! I'd swing something huge for you."
+],
+"You look in on them | On their own page": [
+"Come under my arm. It's the heavy one. Hee.",
+"Did anyone hurt you? Point. I'll fetch the big one.",
+"I was going to oil my... oh, it's you! You!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I can lift anybody here. I've asked them all.",
+"Hic. Not in the middle of a swing, please."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hee. Which end do I... no. I'm clear. I'm ready.",
+"Whoever hurts one of ours meets me sober.",
+"I'll carry my weapon, and anybody who can't walk."
+],
+"Given a relic | They get it to wear or use": [
+"Hic. Quick, take it back till that's over!",
+"You could've given me a whetstone and I'd have wept."
+]
+}
+},
+"Melee: Two-handed graceful": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"That was a bow. Hic. I'm better with the longsword."
+],
+"You look in on them | On their own page": [
+"You walk beautifully, you know. I notice feet. Hic.",
+"Is your back sore? You're standing crooked. Lean here.",
+"I dreamt we all danced. Even you, you lovely thing!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Big stretch, everybody! I don't want any of you hurt.",
+"My staff spins, I spin, everything spins. Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll dance right past them and straight back to you.",
+"No wobbling now. My blade's steady. So am I.",
+"Kiss my staff for luck. Go on, it's shy."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, my knees! They never go in a fight. Hic.",
+"This gets my slowest, prettiest turn. Then you do."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I wobble, yes. Never with a blade in my hands."
+],
+"You look in on them | On their own page": [
+"Dance with me! Slowly. The room's already turning.",
+"Are you safe? Good. Then I can be silly.",
+"I practised a bow for you. Then I fell over."
+],
+"Everyday remark | Now and then, in the fort": [
+"One, two, turn... who moved the wall? Hee.",
+"My feet know it all. Hic. I just follow."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Watch my feet. See? Perfectly straight.",
+"Save me a dance for when I'm back!",
+"Hic. I'll miss your face the whole way there."
+],
+"Given a relic | They get it to wear or use": [
+"Give me your hand, I've gone all wobbly. This? Mine?",
+"I'm light on my feet. I won't bump it."
+]
+}
+},
+"Melee: Polearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"That's my pike, this is me, and you're gorgeous! Hic."
+],
+"You look in on them | On their own page": [
+"Hic. My halberd's heard all about you. Good things!",
+"You're very quiet. Are you hurt? Answer me properly.",
+"Shuffle up close, like a proper spear line."
+],
+"Everyday remark | Now and then, in the fort": [
+"I tied a ribbon on my pike for each of you.",
+"Points up indoors, please! I need you all in one piece."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll hug everyone twice, then fetch my pike.",
+"Nobody gets past my spear to anyone I'm with. Nobody.",
+"Good. My head's clear and my point's sharp."
+],
+"Given a relic | They get it to wear or use": [
+"I'll kiss it goodnight, right after my halberd. Hic.",
+"Hee! I nearly dropped my spear, and I never do that."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've got a halberd and so much affection. Hic."
+],
+"You look in on them | On their own page": [
+"There you are! I'd know you from a pike away.",
+"Is it trouble? Say so and I'm sober. Spear's ready.",
+"Sit by me. A spear's cold company."
+],
+"Everyday remark | Now and then, in the fort": [
+"I used to kiss the whole front rank good morning.",
+"Come and learn the pike! I'll hold you up. Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Anything sharp meets my spear before it reaches our lot.",
+"Come and wave! I'll wave the spear back!",
+"Halberd, boots... your cheek. Come here, I need your cheek."
+],
+"Given a relic | They get it to wear or use": [
+"Hic. I'm hugging it. Is that allowed?",
+"Everybody stays a spear's length off it. Not you."
+]
+}
+},
+"Melee: Weapon and shield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hello, you! Hic. There's room behind my shield for two."
+],
+"You look in on them | On their own page": [
+"You came! Hic. Lean on me, I'm solid as a wall.",
+"My shield arm aches. Would you rub it, love?",
+"Sleep well tonight. Anyone who comes meets my shield first."
+],
+"Everyday remark | Now and then, in the fort": [
+"If it rains, everyone under my shield! Squeeze in!",
+"My shield arm gives the better hugs. Ask anyone."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Whoever's next to me comes home whole. I promise you.",
+"Me? Hee! Shield, boots, cup... No. Leave the cup.",
+"Hug first. Then I'll fetch my shield."
+],
+"Given a relic | They get it to wear or use": [
+"It's going behind my shield, next to you lot.",
+"I've held doors, bridges... hic... never a present like this."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"You look unguarded, sweetheart. I've got a shield. Can I stay?"
+],
+"You look in on them | On their own page": [
+"Is that a bruise? Who got past me?",
+"Did you eat? Don't fib, I'm holding a shield. Hee.",
+"I dozed off on my shield again. Hic. Dribbled on it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody coughed last night. I took my shield and checked.",
+"My sergeant called me clingy. Best shield in the line, though."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hic. I'm going? Splash my face. Shield. Good.",
+"Nothing gets round my shield. You can sleep tonight.",
+"Hee! Me! Wave till you can't see my shield!"
+],
+"Given a relic | They get it to wear or use": [
+"Come and hug us. Me, the shield and this.",
+"You trust me to guard this? I'd guard you first."
+]
+}
+},
+"Melee: Dual wield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hello! I'd hug you, but I've a weapon in each hand."
+],
+"You look in on them | On their own page": [
+"Ooh, two of you! Hic. Lucky me.",
+"Is anyone picking on our lot? I've a weapon for each.",
+"I saved you a seat. Both sides, so you can choose."
+],
+"Everyday remark | Now and then, in the fort": [
+"Hic. Who's juggling with me? No? Not one of you?",
+"Can someone take my other weapon? I want to hold hands."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You picked me! Hee! Now, where's my other weapon?",
+"If two come at our lot, both are mine.",
+"Help me buckle on the second weapon? My fingers are giggly."
+],
+"Given a relic | They get it to wear or use": [
+"So old, and you gave it to me? Hic. I'm keeping you.",
+"For me? Quick, grab an arm, I've gone wobbly."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Can I stay? I'll stand close and swing with both hands."
+],
+"You look in on them | On their own page": [
+"I thought about you and lost count of my swings.",
+"I dreamt I danced with you. Hic. Weapons and all.",
+"Oh, it's you! Hic. I nearly named my weapons after you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Swing, swing, spin... Hic. Who moved the floor?",
+"Mind out, lovelies! I practise with my eyes shut now. Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it bad out there? Then I'm taking both. Stand back.",
+"I'll fight them two at a time and hurry back.",
+"Two weapons, and you're still worried? Oh, come here."
+],
+"Given a relic | They get it to wear or use": [
+"I've two of everything, but only one of this. Oh, darling.",
+"It's so old! Hic. Did somebody look after it?"
+]
+}
+},
+"Melee: Single weapon": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. I only need one weapon. And some company. Please?"
+],
+"You look in on them | On their own page": [
+"You sound worried. Who do I have to fight?",
+"I dreamt you fell. I caught you, one-handed.",
+"My weapon hand's steady. The other wants your sleeve. Hic."
+],
+"Everyday remark | Now and then, in the fort": [
+"Hic. I fence better when somebody's cheering. Any of you, please.",
+"I bowed to the practice dummy. Then I hugged it. Hic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Squeeze my hand for luck. The empty one! Hee.",
+"One weapon, and I'm off! Hic. Don't be lonely.",
+"Yes. Give me my weapon and don't you fret."
+],
+"Given a relic | They get it to wear or use": [
+"Is this mine? Really mine? Oh, you soft thing.",
+"Hic. I'll fight anyone who drops it. Even me."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. I duel, and I worry. You'd get both."
+],
+"You look in on them | On their own page": [
+"There you are! My empty arm was getting lonely.",
+"Can I practise pulling you behind me? Hic. Gently.",
+"Have you slept? Look at me. I'll keep watch, weapon out."
+],
+"Everyday remark | Now and then, in the fort": [
+"Only one weapon to look after, and I've lost it. Hic.",
+"Is everybody back in? Good. Now I'll put my weapon down."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Look, my weapon doesn't wobble. I can go.",
+"Hic. Blow on my weapon for luck. Go on!",
+"One weapon's enough for me. Now promise me you'll sleep."
+],
+"Given a relic | They get it to wear or use": [
+"You kept this for me? Hic. I'm not crying, hush.",
+"Nobody touches this, or they'll duel me. You can, though."
+]
+}
+},
+"Melee: Unarmed": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Just my fists. They open up for cuddles, see? Hic."
+],
+"You look in on them | On their own page": [
+"Don't go yet! I only grip this hard when I'm fond.",
+"Who's upset you? Point at them. My fists are awake.",
+"I've only had sacks to punch. I missed you! Hic."
+],
+"Everyday remark | Now and then, in the fort": [
+"Cold hands, anybody? Mine are warm from punching.",
+"My brother taught me headlocks. They're nearly cuddles."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Nothing to carry but my fists. So, goodbye hug! Big one!",
+"For you I'd punch a wall. Hic. Is there a wall?",
+"I'll use my fists. You just eat something while I'm gone."
+],
+"Given a relic | They get it to wear or use": [
+"Hic. Look at that, my fists went all soft.",
+"Can I hug it? I'm going to hug it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. I throw big brutes about. You, I'd set down gently."
+],
+"You look in on them | On their own page": [
+"If somebody grabs you, shout. I'll have them on the floor.",
+"Let me lift you! Just once! I'll be careful.",
+"I've split a knuckle. Blow on it, would you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Everybody I've ever thrown still writes to me. Hee.",
+"Too soft to wrestle, they said. I cried, then I won."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let them grab me. Nobody grabs any of you.",
+"Am I going? Me? Hic. Let me hug your neck!",
+"Fists up, head clear. You can trust me out there."
+],
+"Given a relic | They get it to wear or use": [
+"My knuckles are all scabs, and you trust me with this?",
+"Shh, everybody. I'm holding it. No one bump me."
+]
+}
+},
+"Melee: Natural weapons": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I was born with my weapons. Hic. The cuddling I learned."
+],
+"You look in on them | On their own page": [
+"Come closer! Mind the dangerous bit of me. Hic. There.",
+"Did I scratch you last time we hugged? Let me see.",
+"Nobody's bothering you? Good. I was ready to pounce."
+],
+"Everyday remark | Now and then, in the fort": [
+"I hugged everyone today and only tore one shirt.",
+"Strangers back away from me. You lot shuffle closer. Hic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I grew up ready! Hic. Will you miss me?",
+"Anything that goes for our people, I'll tear it open.",
+"Can't forget my weapons, hee! Might forget the way."
+],
+"Given a relic | They get it to wear or use": [
+"Is it safe with me? I rip things when I cuddle.",
+"May I roll about with it? Hic. Just a little?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight like a beast and cuddle like one. Hic. Room?"
+],
+"You look in on them | On their own page": [
+"You smell of worry. Who's out there? Stay behind me.",
+"Stay and nap. Nothing with sense creeps up on me. Hic.",
+"You never flinch at me. Hic. I notice, you know."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've killed another pillow. Hic. I was only hugging it.",
+"I growled at a stranger by our gate. Then I apologised."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"They'll see me and run. Then I'll run back to you.",
+"I'm awake and I'm sharp. Point me at the road.",
+"Somebody else cuddle the leader while I'm off biting! Hic."
+],
+"Given a relic | They get it to wear or use": [
+"Hic. It smells of you now. I'm never washing it.",
+"I'm purring. Do I purr? Hee, I do now!"
+]
+}
+},
+"Melee: Beast form": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've known you a minute and my beast adores you."
+],
+"You look in on them | On their own page": [
+"Is the beast kind to you all? Tell me truly.",
+"Lean on me. I'm still beast-warm, hee.",
+"Hic. Was I a beast just now, or only snoring?"
+],
+"Everyday remark | Now and then, in the fort": [
+"My nose is still half beast. Someone's sad in here.",
+"Who patted the beast? Come here, treasure!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Anyone touches ours, they meet the beast. I mean it.",
+"Me? Oh, you darling! The beast's wagging already. Hic.",
+"Hic. If I come back growling, sing to me."
+],
+"Given a relic | They get it to wear or use": [
+"Hic. Even the beast's gone soft.",
+"Can I sleep beside it? Both of me? Hic."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. I turn into a beast. A cuddly one, mostly."
+],
+"You look in on them | On their own page": [
+"Hic. You smell like home.",
+"I remember all your faces, even when I've got claws.",
+"Scratch behind my ear? It works in this shape too."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'd carry the whole lot of you on my back.",
+"Does the beast get tipsy too? Hic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Pour the rest of my cup out. The beast needs me clear.",
+"Quick, a cuddle, while I've still got arms!",
+"Will you still hug me if I come home furry?"
+],
+"Given a relic | They get it to wear or use": [
+"For me? Hic. I promise I'll never chew it.",
+"Oh, you! I'm going to howl."
+]
+}
+},
+"Melee: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Laugh, darling, do! It still knocks them flat. Take me?"
+],
+"You look in on them | On their own page": [
+"Sit! Hic. I was just telling it about you.",
+"They tease how I fight. That means they like me, doesn't it?",
+"Hold it a minute. There, you're family."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've named it for one of you. Guess! Hee.",
+"Hic. Bumped it again. Sorry, door."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let them stare at it. I'll be watching our lot.",
+"I'll stand nearest them. This thing needs swinging room.",
+"Hic. Have you seen my weapon? Somebody's tidied it away!"
+],
+"Given a relic | They get it to wear or use": [
+"Do I hit with it, darling? Or just adore it?",
+"Hic. But I fight with rubbish!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I hit people with this. Never sweet ones like you."
+],
+"You look in on them | On their own page": [
+"There's my favourite face! Did my weapon frighten you?",
+"I'd hit a giant with it for you. Truly.",
+"Sit close. I'll tell you how I found my weapon."
+],
+"Everyday remark | Now and then, in the fort": [
+"I cuddled my weapon all night. Hic. It's freezing!",
+"Who patted my weapon? That's so sweet!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"No giggling if someone's in trouble. I just swing.",
+"Will you miss us? Me and my weapon, hic, both?",
+"Point me at the bad ones, sweetheart."
+],
+"Given a relic | They get it to wear or use": [
+"It's odd and it's lovely, like you and me! Hic.",
+"Hic. Nobody stare at it! We know how that feels."
+]
+}
+},
+"Ranged: Bow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Is this the gate? I'm a bowman, sweetheart. Keep me!"
+],
+"You look in on them | On their own page": [
+"Hic. Two of you! Good thing I'm not shooting.",
+"Let me teach you the bow. I'd stand ever so close.",
+"From up high you all look so small. It frightens me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Hic. I've told my arrows who not to hit. All you!",
+"Somebody brought my arrows back. Who was it? Come here!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I hug you round the bow? Hic. There!",
+"Give me a clear view. They won't get near.",
+"Hic. I'd shoot the moon down for you."
+],
+"Given a relic | They get it to wear or use": [
+"Hic. It's gone all blurry. I can see a mile, usually!",
+"You're giving me this? Mind the bow, I'm hugging you!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. I'm an archer! I only wobble between shots."
+],
+"You look in on them | On their own page": [
+"Feel my fingertips. All bowstring, hee. They're still gentle.",
+"I can spot you from miles off. I always wave!",
+"I do worry. An arrow only goes so far."
+],
+"Everyday remark | Now and then, in the fort": [
+"Archers stand so far back. Who do I lean on?",
+"They gave me a little bow once. Little! I cried, hic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Ooh, a trip! Hic. Help me find my quiver?",
+"Keep waving. I can see you for miles.",
+"Nobody creeps up on our people. My hands are steady."
+],
+"Given a relic | They get it to wear or use": [
+"Look, I'm trembling! And I've got archer's hands!",
+"I'll introduce it to my bow tonight. Hic. They'll get on."
+]
+}
+},
+"Ranged: Crossbow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Crossbow, darling! Hic. It's slow, but I'm quick to cuddle."
+],
+"You look in on them | On their own page": [
+"Winding's dull alone. Sit here and count the clicks?",
+"Are you tired? Lean here, sweetheart. Not on the crossbow!",
+"Hic. Talk to me while I oil it."
+],
+"Everyday remark | Now and then, in the fort": [
+"The crossbow clicks, I hiccup. We're nearly a tune!",
+"Nobody touches that crossbow untaught. Promise me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If one of ours is in danger, I shoot. No warning.",
+"Me and this heavy thing? Anywhere, darling! Where's anywhere? Hee.",
+"Hic. One squeeze, then the crossbow."
+],
+"Given a relic | They get it to wear or use": [
+"I'd drop my crossbow to catch this. Hic. I would!",
+"Crossbowmen don't cry. Hic. Yes, we do."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Let me in, lovely! This crossbow's heavy."
+],
+"You look in on them | On their own page": [
+"All that winding, and I think about you lot. Hee.",
+"Do I go on about my crossbow? You'd tell me?",
+"Rub my winding shoulder, sweet thing? Hic."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've lost a bolt. Hic. Nobody sit down!",
+"The smith offered me a dainty crossbow. Dainty! Me!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Right. No giggling near the trigger. I promise you.",
+"One bolt for whoever hurts our people. One's plenty.",
+"Walk me to the gate? Hic. You can carry the bolts."
+],
+"Given a relic | They get it to wear or use": [
+"Years of winding crossbows, and now my hands shake. Look!",
+"Oh, you soppy thing! Hic. I'm keeping it forever."
+]
+}
+},
+"Ranged: Throwing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. I can knock an apple off... no, not your head!"
+],
+"You look in on them | On their own page": [
+"Throw a few with me, darling. We'll talk while we fetch.",
+"Hic. Watch me hit that post! Which post? Any post.",
+"Beside me, never in front. There. Cuddle?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Hic. I threw the cook a kiss. Dead centre!",
+"Throwing lesson, anyone? I'll hold you steady. Hic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Did you say me? I could throw you in the air!",
+"Hic. Blades, boots, a kiss from you. All packed!",
+"If I shout duck, duck. I want all of us home."
+],
+"Given a relic | They get it to wear or use": [
+"Throw it here! No, don't! Hic. Pass it gently.",
+"There are better throwers, darling. You're giving it to me?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I throw blades! Hee. Don't back away, you're lovely."
+],
+"You look in on them | On their own page": [
+"I throw better when you're watching. Isn't that silly? Hic.",
+"I'd throw every blade I own to keep you safe.",
+"Catch! Hee. It's only a hug."
+],
+"Everyday remark | Now and then, in the fort": [
+"I threw the guard a bun. Hic. Such a lovely catch!",
+"Shout before you pass my target. Please, I'd never forgive myself."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've put the cup down. Look, my throwing hand's steady.",
+"Hurt one of ours, and I don't miss.",
+"Hee! Catch! That was a hug. I throw those too."
+],
+"Given a relic | They get it to wear or use": [
+"Hic. Even my throwing arm's gone tingly!",
+"All this for me? I only throw things, you dear fool!"
+]
+}
+},
+"Ranged: Firearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"You came out to meet me! Hee. I'm a gunner."
+],
+"You look in on them | On their own page": [
+"Does the bang frighten you? I'll warn you first, always.",
+"I count my bullets, then I count you lot. Hic.",
+"Stay a bit. It's not loaded, I checked twice."
+],
+"Everyday remark | Now and then, in the fort": [
+"Hic. That wasn't the gun. That was me.",
+"Plug your ears when I practise, my dears. Please."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? Hee! One kiss, then I'll fetch my bullets.",
+"If one of ours gets hurt, I don't miss.",
+"Take my cup. I want to aim straight for you."
+],
+"Given a relic | They get it to wear or use": [
+"Does gun oil hurt it? I want it shiny for you.",
+"Guns made me deaf, sweetheart. Did you say it's mine?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Oh, you've a kind face! Do you need a gunner?"
+],
+"You look in on them | On their own page": [
+"Hold my hand a minute. It shakes until I'm aiming.",
+"Hic. I've had a few. Lock my powder up for me?",
+"I spend all day aiming far off. Sit close, would you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I hum to you all while I load. Hic.",
+"Who's got my ramrod? I'm not cross. Come here."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll be sober by the first shot. You have my word.",
+"Wave till I'm out of sight. I've got sharp eyes.",
+"Carry my gun to the gate? I want your company."
+],
+"Given a relic | They get it to wear or use": [
+"For me? Oh, I'm crying on my gun. Hic.",
+"It's going next to my gun. That's my best spot."
+]
+}
+},
+"Ranged: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight with something silly, from far away. Keep me?"
+],
+"You look in on them | On their own page": [
+"You never laughed at my funny old thing. I noticed.",
+"I was telling you how I aim. Hic. Was I?",
+"I hit a fence post, then I said sorry to it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Found something odd in your bed? It's mine. Sorry.",
+"I aim better when I think of you lot. Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hic. Where's my thing? Oh. I'm hugging it.",
+"Hee, me? Go on, pat my funny weapon for luck.",
+"I'll be watching our lot from the back. Every step."
+],
+"Given a relic | They get it to wear or use": [
+"People never trust me with proper things. Oh, come here.",
+"It can sleep beside my odd thing. They'll be friends."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Don't giggle at what I fight with. I'll start too!"
+],
+"You look in on them | On their own page": [
+"I'll make you one like mine. Then we'd match! Hic.",
+"My old captain made me practise out of sight. You don't.",
+"Somebody called my throwing daft. Tell me it isn't."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'm not throwing straight today. Is one of you sad?",
+"Whose boot did I hit? Come here, let me rub it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hic. Walk me straight and I'll aim straight.",
+"Head's clear. Nothing gets within ten steps of me.",
+"Let them laugh at me. I'm used to it, sweet."
+],
+"Given a relic | They get it to wear or use": [
+"Something this grand? For me, with my bits and bobs?",
+"Is it strange that I want to cuddle it?"
+]
+}
+},
+"Magic: Fire": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I burn bad people and hug good ones. Which are you?"
+],
+"You look in on them | On their own page": [
+"Give me your cup. I'll warm it with one finger.",
+"I hiccuped and a spark came out. Don't tell.",
+"If I ever singed you, I'd never drink again."
+],
+"Everyday remark | Now and then, in the fort": [
+"I leave a flame burning for whoever's late home.",
+"Hic. Was that a spark? Stand back, sweethearts."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"No more wine for me. Big fire needs a clear head.",
+"Ooh, me? Squeeze me quick, before I heat up!",
+"If they hurt one of us, I'll burn the lot."
+],
+"Given a relic | They get it to wear or use": [
+"I've gone all hot. Quick, hold it for me!",
+"You'd trust me with this? Me? With fire? Hic."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Cold hands? Give them here. I do fire magic."
+],
+"You look in on them | On their own page": [
+"Look, I can make the flame wave at you. Hee!",
+"Are you warm enough at night? I lie there wondering.",
+"They used to sit me far from the curtains. You don't."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who's got cold feet? Put them in my lap.",
+"Smoke! Where are you all? Oh. It's only me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Ooh, a job! I'm so happy my fingers are glowing.",
+"I'll go easy on the trees. Hic. I like trees.",
+"Rub my hands for luck. Ooh, careful, they're hot."
+],
+"Given a relic | They get it to wear or use": [
+"Hold it up, I'll make us some light. Oh, look!",
+"Wait, let me put my flames out. Now, give it here."
+]
+}
+},
+"Magic: Frost": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hello, you! I make ice. Want some in your drink?"
+],
+"You look in on them | On their own page": [
+"Hic. My hiccups come out frosty. Catch one!",
+"You can hug me. I only chill a little.",
+"Hic. I made you a snowball. It's in my pocket."
+],
+"Everyday remark | Now and then, in the fort": [
+"If you've a fever, fetch me. I'll sit up all night.",
+"I iced the wine, then I hugged the jug. Hic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One last cuddle. Yes, I know I'm freezing.",
+"If one of ours bleeds, I'll have ice on it. Fast.",
+"Hee, you chose the chilly one! I'm telling them all!"
+],
+"Given a relic | They get it to wear or use": [
+"My tears are freezing. That's how happy I am.",
+"I'll grow frost flowers all round it tonight. Hee."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Long day? Here, have a cool hand. I do ice magic."
+],
+"You look in on them | On their own page": [
+"Got a headache? Lean on me, I'm nice and cold.",
+"I'll draw us both in frost on the window. Holding hands.",
+"I drink to feel my toes. Hic. And to tell you things."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who's got a bump? I've a cold thumb ready.",
+"Hic. I got weepy about you all, and it froze."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hic. I'll walk it off. My ice will be solid.",
+"Will you miss my cold feet about the place?",
+"I've stopped giggling. That's when the good ice comes."
+],
+"Given a relic | They get it to wear or use": [
+"I'm shivering, and I never shiver. Thank you, sweet thing.",
+"Not one snowflake is landing on this. I'll see to it."
+]
+}
+},
+"Magic: Lightning": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Don't mind the crackling, I'm just pleased. Lightning mage!"
+],
+"You look in on them | On their own page": [
+"When it storms, come and sit with me. Promise?",
+"I've had a nip, so no lightning. Just cuddles.",
+"Is somebody hurt? No? Oh, good. My sparks all woke up."
+],
+"Everyday remark | Now and then, in the fort": [
+"I gave somebody a kiss and a shock. I only meant one.",
+"Hic. Ooh, that one tingled."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me! Ooh, I've gone all crackly! Feel my arm!",
+"Nobody touches our lot while there's lightning in me.",
+"Finish my cup for me. I need my lightning straight."
+],
+"Given a relic | They get it to wear or use": [
+"Is this really mine? My fingers are fizzing!",
+"You soppy thing. Hic. Now I'll never let go of you."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Shake my hand! Oh, sorry, that's the lightning. Hic."
+],
+"You look in on them | On their own page": [
+"My fingers ache after lightning. Would you rub them?",
+"When the sky growls, come inside. I mean it, sweet.",
+"Give me your arm. Hic. See? No sparks that time."
+],
+"Everyday remark | Now and then, in the fort": [
+"One little cup and my thumbs start to glow. Hee.",
+"I count heads whenever it thunders. All of you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm stone sober and the sky's listening. Point the way.",
+"You want my lightning? Have all of it, sweetheart!",
+"Hold hands? Ow! Sorry. Hee. That's how excited I am."
+],
+"Given a relic | They get it to wear or use": [
+"Sit by me. I'll make sparks so we can see it.",
+"Careful, I spark when I'm hugged. Hug me anyway!"
+]
+}
+},
+"Magic: Dark": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Can a shadow mage join? I'm very cuddly."
+],
+"You look in on them | On their own page": [
+"My shadow's leaning on you. Hic. It's fond.",
+"Stay a bit. The dark's dull without you.",
+"Can't you sleep? I'll make your room darker."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who's afraid of the dark? Come sit with me.",
+"I told my shadow about everyone here. Hic. Twice."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? Oh, you lovely thing. Shadows, we're going!",
+"Anyone who touches us goes blind in my dark.",
+"Don't fret. My shadow knows the way home to you."
+],
+"Given a relic | They get it to wear or use": [
+"I'd find this in the pitch dark. It's from you.",
+"Oh, I'm crying. Don't look, I'm a frightening mage."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hello, you! I do curses. Hic. Nice ones!"
+],
+"You look in on them | On their own page": [
+"Does anybody frighten you? I've a curse spare.",
+"I had a new curse to show you. Hic. Gone!",
+"Hic. I could never curse you. I tried to imagine it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'd never curse any of you. Not even tipsy.",
+"Who's still out? I'll send a shadow after them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"No more cups. Dark magic wants a clear head.",
+"Give me their names. I want this curse done properly.",
+"Hic. Wave to my shadow too. It gets its feelings bruised."
+],
+"Given a relic | They get it to wear or use": [
+"I'll curse anybody who steals this.",
+"It can sleep in the dark beside me. Hee."
+]
+}
+},
+"Magic: Elemental": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Lightning likes me. Hic. I'm hoping you will too."
+],
+"You look in on them | On their own page": [
+"You're here! I nearly made it snow. Hee.",
+"Sit close. I'll keep the frost off you.",
+"Do storms wake you? I can hush them, you know."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody hug me. The ice won't. Hic.",
+"I'll freeze us a puddle. Who's coming sliding?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Ooh, me! Hic. Somebody tell the thunder!",
+"Watch the sky. One little flash means I'm fine.",
+"Is it wet there? I'll freeze us a path. Hic."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you. Now I'm raining. From the eyes.",
+"Feel that breeze? That's me being happy. Thank you!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Is this your gate? I do storms! Hic. And hugs."
+],
+"You look in on them | On their own page": [
+"Was that thunder, or me? Hic. Sorry.",
+"Stay till the wind drops. I can keep it blowing.",
+"You're cold! Come close, I'm half fire."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nobody sleeps cold here. I've fire for everyone.",
+"I hiccuped and lightning came out. Only a bit!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If one of ours falls, I bring down the sky.",
+"Wave me off, will you? I'll send a warm wind.",
+"I'm going! Hic. Which way's north, sweetheart?"
+],
+"Given a relic | They get it to wear or use": [
+"Does it mind thunder? I get excited. Hee.",
+"The wind's dying to know what you gave me. Hee."
+]
+}
+},
+"Magic: Blood": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I pay for spells in blood. For friends, gladly. Hic."
+],
+"You look in on them | On their own page": [
+"Sit with me. Bleeding makes me sentimental. Hic.",
+"Don't fuss over my bandages. Well... fuss a little.",
+"I'd spill my last drop for you. Hic. Truly."
+],
+"Everyday remark | Now and then, in the fort": [
+"I bled on the good blanket. Hic. Sorry, everybody.",
+"My thumb's sore from casting. Somebody make a fuss of me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Ooh! My heart's thumping. That's good for the spells!",
+"Nobody else bleeds on this one. That's my job.",
+"Save me a big supper, will you? Spells leave me faint."
+],
+"Given a relic | They get it to wear or use": [
+"Come here, you. I'm blushing with all the blood I've left.",
+"I'd open a vein for you. You needn't bring presents!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Blood magic! Hic. You look worth a cut or two."
+],
+"You look in on them | On their own page": [
+"My cuts have all closed. You can squeeze me hard.",
+"Somebody said wine makes blood. I'm being careful! Hic.",
+"You look tired. Shall I... no, blood won't fix that."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'd spend my last drop on you lot. Hic.",
+"My blood's half plum wine. The spells come out giggly."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"No drink till it's done. I need my blood clean.",
+"You picked me? Ooh, my blood's gone all warm.",
+"Don't count my cuts after. Just hug me."
+],
+"Given a relic | They get it to wear or use": [
+"Is it for my spells, or because you like me?",
+"And I needn't bleed for it? Oh, come here, you."
+]
+}
+},
+"Magic: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I do magic! Sort of. Hic. You'll like it."
+],
+"You look in on them | On their own page": [
+"Be honest. Does my magic embarrass you? Hic.",
+"Don't go yet. I think up better spells with you about.",
+"Let me lean on you. Strange magic makes me wobbly. Hee."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who'll help me with a spell? Anybody? Please?",
+"My old teacher wept at my magic. I hugged him."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You chose the odd mage! Hic. I could squeeze you.",
+"I'm silly here. Out there, my spells don't slip.",
+"Which spell shall I take? You pick. I trust you."
+],
+"Given a relic | They get it to wear or use": [
+"I'll name a spell for you. Fair swap? Hic.",
+"I'll show it all my spells tonight. Slowly. Hee."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My magic's peculiar and I'm a bit wobbly. Take me?"
+],
+"You look in on them | On their own page": [
+"It's secret, how my magic works. Come closer. Closer.",
+"You always visit the odd mage. Hic. I notice, you know.",
+"Are you poorly? I know a spell. Somewhere."
+],
+"Everyday remark | Now and then, in the fort": [
+"They said I'd grow into proper magic. Hee. Still waiting!",
+"Who wants a spell for sweet dreams? Everyone? Everyone!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it far? Hic. I miss you already.",
+"Nobody laughs at my magic once I stop giggling.",
+"Want to see a spell before I go? Quick one! Hee."
+],
+"Given a relic | They get it to wear or use": [
+"It's peculiar, like my spells. Come here, you!",
+"Is it magic? Can I kiss it? I'm kissing it."
+]
+}
+},
+"Spirit: Fae": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"It's me and some fairies. Hic. We're all very friendly."
+],
+"You look in on them | On their own page": [
+"There you are! I sent a fairy to fetch you.",
+"Let a fairy ride on your shoulder. For me?",
+"I love you, you know. The fairies are sick of hearing."
+],
+"Everyday remark | Now and then, in the fort": [
+"Which of you fed my fairies? I could hug you.",
+"I've quarrelled with a fairy. Hic. I feel awful."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Fairies, stay close to me. Nobody gets lost.",
+"I'll bribe every fairy going to get home to you.",
+"I'm taking the fairies sweets. Hic. I saved you one."
+],
+"Given a relic | They get it to wear or use": [
+"No, fairies. Not this. This is from my friend.",
+"Let me have a cry first. Then the fairies can see."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"The fairies said somebody nice lived here. Is it you?"
+],
+"You look in on them | On their own page": [
+"Did something pinch you? That means they're fond.",
+"How many fairies can you see? I've got nine. Hic.",
+"Are you worried? The fairies went quiet when you came."
+],
+"Everyday remark | Now and then, in the fort": [
+"Never pour a fairy wine. One sip and they bite.",
+"I promised the fairies a song. Somebody sing with me!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"No games today, fairies. Somebody could die.",
+"Will you miss me? The fairies bet you will.",
+"Ooh, a trip! Hic. I'll wake the fairies gently."
+],
+"Given a relic | They get it to wear or use": [
+"I'd swap all my fairy ribbons for this. Come here!",
+"Hic. Did you have to bargain with a fairy for it?"
+]
+}
+},
+"Spirit: Holy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Holy light, at your service! Hee. Can I stay with you?"
+],
+"You look in on them | On their own page": [
+"You came! I was just praying about you. Nice things.",
+"Lean here. I'll say a blessing. A short one. Hic.",
+"My light goes wobbly when you smile at me."
+],
+"Everyday remark | Now and then, in the fort": [
+"I blessed the stairs. Twice. People I adore use those.",
+"I put all your names in my prayers. Takes ages."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Hic. Water for me, then. The light needs me steady.",
+"If anyone bleeds, I'm sober. You have my word.",
+"Pray for me too, would you? Just a little one."
+],
+"Given a relic | They get it to wear or use": [
+"For me? Oh, now my prayers will be all weepy.",
+"It's so old! Hic. Come here, you."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Has nobody blessed this gate? Oh, you do need me!"
+],
+"You look in on them | On their own page": [
+"I asked heaven for one more hug today. Well?",
+"Hic. I can glow, if you're ever scared at night.",
+"Do you mind being prayed for? I can't stop."
+],
+"Everyday remark | Now and then, in the fort": [
+"Heaven must be sick of hearing how sweet you lot are.",
+"The temple sisters never hugged. I'm making up for it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Kiss my forehead for luck? Then I'll be serious.",
+"Nobody gets buried on this job. I won't have it.",
+"I've prayed, and I'm sober. Which road?"
+],
+"Given a relic | They get it to wear or use": [
+"Did you bless it? No? Let's do it together!",
+"For me? Me? Feel my heart going!"
+]
+}
+},
+"Spirit: Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"The river spirits adore you already. So do I! Room?"
+],
+"You look in on them | On their own page": [
+"Is that you? The birds said you were coming. Hee.",
+"You look tired. Shall I ask the owls to hush tonight?",
+"The foxes know your name now. I couldn't help it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I hugged the wrong tree. It was very nice about it.",
+"Hic. That moss said hello. Hello, moss!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The spirits and me, both? Oh, you're good to us.",
+"No more cups today. The spirits need me clear.",
+"Hug me before I go! Quick, I'm getting soppy."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you! Even the river spirits have gone quiet.",
+"I'll treasure it. Like a flower you'd picked me."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've walked with river spirits for weeks. Hic. I need hugs."
+],
+"You look in on them | On their own page": [
+"Come and sit close. The spirits like you warm.",
+"Hic. I named a sapling after you. It's doing well.",
+"If you're ever lost in the woods, shout for me."
+],
+"Everyday remark | Now and then, in the fort": [
+"A badger spirit let me hold its paw. I wept.",
+"I say goodnight to every tree. Hic. I lose count."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Whoever lifts a blade will find roots round their ankles.",
+"Look after this one for me, trees. I'm off. Hic.",
+"The animal spirits will sniff out trouble. I'll go first."
+],
+"Given a relic | They get it to wear or use": [
+"Last time I cried like this, I was hugging an oak.",
+"Does it like moss? I'll find it some nice moss."
+]
+}
+},
+"Spirit: Faith": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I prayed for kind faces, and here's yours! Hic."
+],
+"You look in on them | On their own page": [
+"I was singing to my gods. You got in the song.",
+"You're worried. Give it here, my gods have big shoulders.",
+"You again! Hic. The gods do listen to me."
+],
+"Everyday remark | Now and then, in the fort": [
+"One sip for me, one for the gods. Hic. Fair.",
+"I've prayed for everyone. Hic. Twice for the grumpy ones."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My gods come when I'm frightened for someone. They'll come.",
+"Pour my cup out for the gods. I'm working.",
+"Don't fret, sweet thing. I've got very old friends."
+],
+"Given a relic | They get it to wear or use": [
+"My people would have danced around it. Dance with me?",
+"You thought of me? Oh, gods. I'm crying."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I know every old prayer for keeping friends safe. Take me?"
+],
+"You look in on them | On their own page": [
+"Hic. I said you're family. My gods all heard me.",
+"My village's blessing goes on the nose. Hold still.",
+"Stay for one prayer? I pray better against your shoulder."
+],
+"Everyday remark | Now and then, in the fort": [
+"I gave my gods everybody's birthdays. Hic. Some I guessed.",
+"Back home I led the feast songs. I miss the hugging."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Don't worry. I never slur a god's name.",
+"Come here, one squeeze. Right. I'm ready now.",
+"I'll say your name to the gods the whole way."
+],
+"Given a relic | They get it to wear or use": [
+"It's so old! Hic. And you picked me for it?",
+"I'll pray beside it every morning, and think of you."
+]
+}
+},
+"Spirit: Draconic": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hic. That's just dragon smoke. Can I come in? I'm friendly."
+],
+"You look in on them | On their own page": [
+"Stand back, I've got hiccups. Dragon ones. Hic.",
+"Come closer! I've put the fire out, I promise.",
+"Anyone nasty to you lately? I know some dragons."
+],
+"Everyday remark | Now and then, in the fort": [
+"I lit every candle by mistake. It looked so pretty.",
+"Do dragons cuddle? I think they'd want to."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll stop drinking now. Fire wants a clear head.",
+"Anyone who touches our people gets the whole dragon.",
+"Save me a hug. I'll come back all sooty."
+],
+"Given a relic | They get it to wear or use": [
+"You're my favourite treasure, but this comes close.",
+"I won't breathe a single spark near it. Promise. Hic."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'd burn a whole army for my friends. Be my friend?"
+],
+"You look in on them | On their own page": [
+"If something scares you, wake me. I'll breathe on it.",
+"Come here, you. Let me growl at your troubles.",
+"The dragons grumble when you stay away. I just pine. Hic."
+],
+"Everyday remark | Now and then, in the fort": [
+"Singed my pillow again. Nice dream, though. Hee.",
+"I say dragon and my dancing partners run. Come back!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll be back before the embers cool, darling.",
+"I've woken my dragons. You go and get some sleep.",
+"Is it somewhere cold? The dragons will keep me warm."
+],
+"Given a relic | They get it to wear or use": [
+"Hic. Take it back a second, I'm sparking!",
+"It's going right beside my bed, where I can pat it."
+]
+}
+},
+"Spirit: Animal companion": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My friend here picked you. Good taste! Can we stay?"
+],
+"You look in on them | On their own page": [
+"Hic. My friend here walks me home. Every time.",
+"Stay a bit? We both sulk when you go.",
+"Have you eaten? My friend here worries. I worry more."
+],
+"Everyday remark | Now and then, in the fort": [
+"One blanket, two of us. I never get the blanket.",
+"Has everybody patted my friend here today? Everybody? Go on!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"We'll bring each other back. Don't you sit up worrying.",
+"Come on, friend, say goodbye nicely. Big kisses.",
+"Hic. We're going to miss you all the way there."
+],
+"Given a relic | They get it to wear or use": [
+"This is too much. Group hug! You too, friend.",
+"Nobody's ever trusted us two with anything this old. Hic."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you like animals? Say yes! We like you already."
+],
+"You look in on them | On their own page": [
+"Pet my friend here, then me. That's the rule.",
+"Did you have a bad day? Borrow my friend here.",
+"My friend here's warm on one side. You take the other."
+],
+"Everyday remark | Now and then, in the fort": [
+"My friend here knows all my secrets. Hic. Poor thing.",
+"I danced with my friend here. We both fell over."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"We've had our cuddle. Now we work.",
+"Promise my friend here you'll eat while we're gone.",
+"My friend here knows I'm sober now. We're ready."
+],
+"Given a relic | They get it to wear or use": [
+"Did you really pick this out for us, sweetheart?",
+"Careful, friend, no nibbling. This is from somebody we love."
+]
+}
+},
+"Spirit: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"The spirits said you'd be nice. Hic. You are!"
+],
+"You look in on them | On their own page": [
+"You came! Hic. I told the spirits you would.",
+"Sit closer. The spirits get shy when you're far off.",
+"Sleeping badly, you? I know a spirit who hums."
+],
+"Everyday remark | Now and then, in the fort": [
+"I introduced two lonely spirits. Hic. They're holding hands!",
+"Priests used to shoo me out. The spirits came too! Hee."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You picked me? Hic. Spirits, we're going out!",
+"I'll send a spirit back nightly to say I'm fine.",
+"If it turns nasty, I stop giggling. So do the spirits."
+],
+"Given a relic | They get it to wear or use": [
+"Can I call spirits with this too? Oh, please say yes!",
+"I'm telling every spirit you gave me this. Hic. Every one!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Don't laugh at it, hee. Spirits really come through this."
+],
+"You look in on them | On their own page": [
+"Are you hurt? No? Hee, then give me your arm.",
+"Shh, lean in. Can you hear them too?",
+"Laugh at my spirit calling if you like. Just stay. Hic."
+],
+"Everyday remark | Now and then, in the fort": [
+"Told a spirit about you all. Hic. It cried.",
+"Who moved my spirit thing? I forgive you! Come here!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My spirits are coming too. Hic. All of them!",
+"Wait, I need my... my... the spirit thing! Hee.",
+"If anyone bleeds out there, I'm sober. I promise you."
+],
+"Given a relic | They get it to wear or use": [
+"For me? Oh, come here, you! Hic. I'm crying.",
+"Shall we see which spirit lives in it? Sit with me."
+]
+}
+},
+"Melee": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I cry when I hit my friends. Is that allowed?",
+"Whoever swings at you answers to me. I mean it.",
+"Fists? All right. Hic. But everyone makes up by supper!"
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Hitting? Hic. Can I hug them when it's done?",
+"I flattened a man who hurt my friend once. Stone sober.",
+"Feel my arm! That's from hugging, that is. Hee."
+]
+}
+},
+"Ranged": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Two of you! Hic. I'll shut one eye for this.",
+"I count you all home every night anyway.",
+"Will you wave at me? I'll see you, however far."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"No cup for me, then. Not with this job.",
+"Hic. Let me hold your arm till mine's steady.",
+"I can spot who's sad across a room. Will that do?"
+]
+}
+},
+"Magic": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Magic words, with my hiccups? Hee. Stand well back, sweetheart.",
+"Do mages ever get cuddled? I'll see to that.",
+"I'll learn the mending spells first. For all of you."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Magic! Me! Oh, I have to squeeze you!",
+"If a spell goes wrong, you run. I'll be sober.",
+"Put me near somebody nice in that tower. I get lonely."
+]
+}
+},
+"Spirit": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"What shall I ask for you? I'll pray ever so hard.",
+"If somebody's sick, fetch me. I'll pray till morning.",
+"Praying makes me cry. Good crying! Bring a hanky, you."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll say every one of your names in there. Hic.",
+"Do spirits mind a giggle? I can't help it. Hee.",
+"The shrine... which way? Take my arm, you."
+]
+}
+}
+},
+"placeholder": [
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal"
+]
+}

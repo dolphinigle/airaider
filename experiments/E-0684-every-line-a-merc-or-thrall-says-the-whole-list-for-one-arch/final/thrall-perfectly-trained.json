@@ -1,0 +1,5472 @@
+{
+"voice": "thrall: Perfectly trained",
+"lines": {
+"orders/Put to bed hurt | A bed in the Infirmary": {
+"man": [
+"At once. I will heal quickly.",
+"Must others wait on me? I would rather not.",
+"Who has my duties? They must fold the linen properly."
+],
+"woman": [
+"Is it permitted to groan? Quietly?",
+"They praised me for never flinching. I flinched. Forgive me.",
+"To bed, as ordered. Do wake me for inspection."
+]
+},
+"prestige/Tier 2 | Almost nobody knows them yet": {
+"man": [
+"The first painting. Where shall I stand, please?",
+"I was trained for great halls. This one suffices.",
+"First unveiling completed. No errors."
+],
+"woman": [
+"We are few. My hands are steady.",
+"Present. I was early to the hall.",
+"Tell me the house rules. I learn them exactly."
+]
+},
+"prestige/Tier 3 | A few people nearby notice them": {
+"man": [
+"A few neighbours have noticed us. I have noted them.",
+"Someone may call now. The gate hinge is oiled.",
+"Were we noticed favourably? I must know."
+],
+"woman": [
+"Which of us did they notice? Correct that one.",
+"The front step is swept twice daily now.",
+"I was taught to go unnoticed. This is new."
+]
+},
+"prestige/Tier 4 | Their name is said in the nearest village": {
+"man": [
+"The village mentions us. May they pronounce it correctly.",
+"Our name was spoken. I stood straighter.",
+"Should a villager call, whom do I announce first?"
+],
+"woman": [
+"In training I had a number. A name is better.",
+"Please, let nobody shout in the village now.",
+"Our name, in the village. Was it said politely?"
+]
+},
+"prestige/Tier 5 | The villages around know them by sight": {
+"man": [
+"They recognise us now. Permit me to inspect everyone.",
+"Known by sight. My posture is prepared.",
+"Village boys march behind me now. Their step is poor."
+],
+"woman": [
+"Muddy boots will be remembered. Leave them with me.",
+"A villager nodded. I returned it exactly.",
+"Stand back from the painting, please. One arm's length."
+]
+},
+"prestige/Tier 6 | People a day away recognise them": {
+"man": [
+"A day's ride, and they know us. Very good.",
+"Guests may come from further now. Beds are aired.",
+"Does my old training house lie within a day?"
+],
+"woman": [
+"Known a full day off. I checked the map.",
+"I marched that far in training. For whispering.",
+"Shall I pack for longer roads now?"
+]
+},
+"prestige/Tier 7 | The whole district knows them": {
+"man": [
+"One slip now, and a district hears of it.",
+"District known. Guest list extended.",
+"Please, nobody slouch. The entire district knows us."
+],
+"woman": [
+"Rehearse the greeting with me. The district may call.",
+"May I stay up tonight? The hall must be perfect.",
+"I was trained to go unnoticed. This is difficult."
+]
+},
+"prestige/Tier 8 | A good name: people trust them": {
+"man": [
+"Their business is safe here. I repeat nothing.",
+"Trusted. That was the first lesson I learned.",
+"A good name. Permit me to guard it."
+],
+"woman": [
+"They trust us. Nothing shall be late.",
+"Which promise falls due first? I keep the list.",
+"Their parcels arrive sealed. They leave sealed."
+]
+},
+"prestige/Tier 9 | Respected": {
+"man": [
+"We are respected. I practised my bow until midnight.",
+"Respect noted. Standards remain unchanged.",
+"Respected. My old steward said I never would be."
+],
+"woman": [
+"A merchant doubted my count, then apologised. Good.",
+"Respected, and so soon. I was told ten years.",
+"Do not relax now. I beg you."
+]
+},
+"prestige/Tier 10 | Popular": {
+"man": [
+"They are glad to see us. I have rehearsed smiling.",
+"A visitor thanked me warmly. No drill covers that.",
+"Is my greeting too stiff for friends? Correct me."
+],
+"woman": [
+"I was called dear at the market. Is that permitted?",
+"Visitors may linger. I know eleven polite farewells.",
+"They open the door before I knock. I still knock."
+]
+},
+"prestige/Tier 11 | Admired: others want to be like them": {
+"man": [
+"Others copy us now. Then every fold must be right.",
+"If they imitate me, let them begin with the heels.",
+"Admired. I permit myself one deep breath."
+],
+"woman": [
+"They wish to be like us? Drill starts before dawn.",
+"Walk properly, please. We are an example now.",
+"They admire us. I still see nine faults."
+]
+},
+"prestige/Tier 12 | People of rank deal with them": {
+"man": [
+"Persons of rank deal with us. I know every title.",
+"How deep a bow does this house give a baron?",
+"At last, lords. I trained nine years for this."
+],
+"woman": [
+"When nobles come, I stand two steps behind you.",
+"Never speak before a countess does. Please.",
+"A lady of rank thanked me. I treasure it."
+]
+},
+"prestige/Tier 13 | Every town of the province knows them": {
+"man": [
+"My home town knows this house now. That pleases me.",
+"Every town. I must learn each mayor's title.",
+"The hall is full. I will stand."
+],
+"woman": [
+"My instructress retired to one of those towns. She knows.",
+"I should like to see one town. Briefly.",
+"They expect us everywhere. We shall be punctual."
+]
+},
+"prestige/Tier 14 | Famous all over the kingdom": {
+"man": [
+"The kingdom knows this house. My cell is spotless too.",
+"Famous across the kingdom. Supper remains at seven.",
+"Would the king take his tea with honey? I must learn."
+],
+"woman": [
+"Is there a drill for fame? I was taught none.",
+"Composure, everyone. The kingdom expects it.",
+"The whole kingdom. My hands shook for one moment."
+]
+},
+"prestige/Tier 15 | Celebrated wherever they go": {
+"man": [
+"Celebrated again. Your return bath is always ready.",
+"More garlands. I require more vases.",
+"When they cheer, do I halt or continue? Instruct me."
+],
+"woman": [
+"They cheer in every street. I face forwards.",
+"The cheering delays us. I have adjusted the timetable.",
+"You need rest between celebrations, master. It is arranged."
+]
+},
+"prestige/Tier 16 | The great of the land praise them": {
+"man": [
+"The great praise us. I dropped nothing upon hearing it.",
+"High praise received. It is filed by rank.",
+"Such praise. Supper must not be late tonight."
+],
+"woman": [
+"Reply within the day. The ink is ready.",
+"They praised the company. I kept one word for myself.",
+"Do not grin at praise. Incline the head."
+]
+},
+"prestige/Tier 17 | The most splendid company of the kingdom": {
+"man": [
+"The most splendid house in the kingdom. Kindly wipe your feet.",
+"So much marble. I have doubled my polishing hours.",
+"Splendid. I found one smudge. It is gone."
+],
+"woman": [
+"No fingers on the gilding, please.",
+"Permit me one minute to look. Only one.",
+"Is it splendid enough, master? I can begin again."
+]
+},
+"prestige/Tier 18 | The whole world knows them": {
+"man": [
+"All the world, and I heard it standing at attention.",
+"How does one bow to the whole world?",
+"I was the slowest boy in training. Now this."
+],
+"woman": [
+"Foreign guests dine at odd hours. I am prepared.",
+"Girls in training will hear of this house tonight.",
+"The world knows this hall. I know every floorboard."
+]
+},
+"prestige/Tier 19 | Tales are told about them, half untrue": {
+"man": [
+"The tales are inaccurate. I have prepared corrections.",
+"They gave my part to somebody braver. I accept it.",
+"Should I behave like the tale, or as usual?"
+],
+"woman": [
+"The tales made me a princess. Strike that out.",
+"Please tell them in the right order, at least.",
+"I know the tales are false. Please continue."
+]
+},
+"prestige/Tier 20 | Living legends": {
+"man": [
+"I serve living legends. My sleeves are pressed accordingly.",
+"Legends still require breakfast. It is laid for six.",
+"A legend's boots passed through my hands. I am honoured."
+],
+"woman": [
+"I saw it all from two steps behind.",
+"If they sing of me, let them keep time.",
+"Hang it straight. People will look for centuries."
+]
+},
+"prestige/Tier 21 | Greater than any company there ever was": {
+"man": [
+"The highest company ever. Tomorrow's bell remains at five.",
+"It is done. Truly done. May I weep briefly?",
+"I was drilled for the best house. This is it."
+],
+"woman": [
+"My instructress never said good. She would say it now.",
+"Heels together, everyone. This moment must be done properly.",
+"What do I practise now? Tell me, please."
+]
+},
+"out/A plain job": {
+"man": [
+"An ordinary job. It will be done exactly.",
+"Nothing difficult. I will not slacken.",
+"My old steward inspected the small jobs hardest."
+],
+"woman": [
+"Is that all they require? Very well.",
+"I checked my laces twice, even for a simple job.",
+"My old mistress gave me the plain jobs. I liked them."
+]
+},
+"out/Answering the first one | The second voice": {
+"man": [
+"Noted. Is anything required of me?",
+"Understood. I will bear it in mind.",
+"As you say. My pace is unchanged."
+],
+"woman": [
+"Very good. Shoulders back, and walk on.",
+"I heard you. My face does not always show it.",
+"Thank you for telling me. Few do."
+]
+},
+"out/The leader's shout | The front one, as they march": {
+"man": [
+"Form up behind me! At once!",
+"Keep my pace! It does not change!",
+"Step off with the left! Now!"
+],
+"woman": [
+"March! Straight backs, even strides!",
+"Two by two! Eyes front!",
+"Follow me! We will not arrive late!"
+]
+},
+"out/It could get rough | Some risk of getting hurt": {
+"man": [
+"Should it turn rough, give me short orders.",
+"I expect trouble. My hands are steady.",
+"There may be blows. I was taught not to flinch."
+],
+"woman": [
+"Should I be hurt, I will report it promptly.",
+"Rough work, perhaps. May I stand nearest the danger?",
+"Take care, all of you. I ask it seriously."
+]
+},
+"out/Somebody will likely get hurt": {
+"man": [
+"Guard your sides. Wounds are likely.",
+"If I am struck, finish the job. Then fetch me.",
+"Likely one of us gets hurt. Let me prevent it."
+],
+"woman": [
+"Blood is likely. I do not faint.",
+"When I was hurt, I hid it. Report yours.",
+"If you fall, I will carry you. I have practised."
+]
+},
+"out/Somebody will surely get hurt": {
+"man": [
+"A wound is certain. I cannot prevent it. Forgive me.",
+"Clean water, clean cloth. We will need both.",
+"Whoever is wounded, lie still. I will do the rest."
+],
+"woman": [
+"Which of us will it be? I keep counting heads.",
+"I was drilled to carry the wounded. I am steady.",
+"If I am hurt, I will make no noise."
+]
+},
+"out/A hard quest | One of the hard ones on the board": {
+"man": [
+"The hard one. Very good, master.",
+"Years of drill went into me. Let it be used.",
+"Stronger enemies? Then I must be faster."
+],
+"woman": [
+"A difficult job. I had hoped for one.",
+"The hard work always went to others. Thank you.",
+"You chose the hard job. I approve, if I may."
+]
+},
+"out/A nightmare quest | The worst one on the board": {
+"man": [
+"My cell is swept. Someone else may need it.",
+"Nobody drilled me for the worst job of all.",
+"Master, it was an honour to serve you."
+],
+"woman": [
+"I was late this morning. I am never late.",
+"I have one request today. Everybody comes back alive.",
+"Correct me today, please. One mistake could kill us all."
+]
+},
+"out/It suits me | They're good against this": {
+"man": [
+"This is my work exactly. Leave it to me.",
+"Finally, a use for all those drills.",
+"My sort of enemy. At once."
+],
+"woman": [
+"I am the right choice for this. Observe.",
+"Send me in. I know this work.",
+"At last, you will see what I can do."
+]
+},
+"out/It worries me | They're bad against this": {
+"man": [
+"My training is useless against these. I am ashamed.",
+"What I do will not harm them. Give me orders.",
+"Forgive me beforehand. I may fail you here."
+],
+"woman": [
+"Against these enemies, my best is not enough.",
+"I practised another way all night. It is still clumsy.",
+"Is there someone better suited? I would not be offended."
+]
+},
+"out/The client wants my skill | An odd job, just right for them": {
+"man": [
+"My way was requested. I must not disappoint.",
+"The client chose my method. My teachers would nod.",
+"Tell the client it is as good as done."
+],
+"woman": [
+"The client has excellent taste.",
+"This method took me years. I am glad someone asked.",
+"They want exactly what I do best. I am pleased."
+]
+},
+"out/The client wants my people": {
+"man": [
+"It is long since my people were wanted.",
+"My people were requested. I must do us credit.",
+"My people's greeting. I must practise it before we arrive."
+],
+"woman": [
+"Did they say why they want my kind? I wonder.",
+"I trained my accent away. Now they want my people.",
+"Others of my people may be there. I am nervous."
+]
+},
+"out/The client wants a skill I lack": {
+"man": [
+"I was never taught this. It shames me.",
+"Show me the method. I will practise as we go.",
+"Not my skill. Let me assist."
+],
+"woman": [
+"Who here knows this method? I am at your service.",
+"Something I cannot do? Let me learn it.",
+"That method is strange to me. I will watch closely."
+]
+},
+"out/The client wants other people": {
+"man": [
+"They requested other people. I will serve them regardless.",
+"I am not what was ordered. I apologise.",
+"If they object to my people, I will work unseen."
+],
+"woman": [
+"The client expects others. Who will explain me?",
+"One house refused my kind. I hope this client does not.",
+"If the client stares at me, I will not mind."
+]
+},
+"out/I'm no fighter": {
+"man": [
+"My trade I know perfectly. Fighting, not at all.",
+"Nobody ever drilled me to fight. Drill me now.",
+"I cannot fight. Use me as you see fit."
+],
+"woman": [
+"Must one shout in a fight? I never shout.",
+"I have never struck anyone. Will you show me?",
+"Is there an order to a fight? What comes first?"
+]
+},
+"out/A job for my own people": {
+"man": [
+"We go to my people. I remember the proper greeting.",
+"It is for my people. Inspect me before we arrive.",
+"They will see me serve. My people value good work."
+],
+"woman": [
+"We work for my homeland. Do not slouch.",
+"My own land is our client. I am nervous.",
+"I left my homeland clumsy. They will see the difference."
+]
+},
+"out/A job for my people's enemies": {
+"man": [
+"They are my people's enemies. I will be polite.",
+"My people would spit. I will do the work.",
+"As a boy I drilled against this client's people."
+],
+"woman": [
+"This client hates my homeland. My face will stay calm.",
+"Does the client know which land I come from?",
+"At home they would call me a traitor for this."
+]
+},
+"out/Taking a side in a conflict": {
+"man": [
+"Which side do we help? I must greet them properly.",
+"Both lands have servants. They will suffer for this quarrel.",
+"I hope this shortens their quarrel. I truly do."
+],
+"woman": [
+"You chose the side. That is enough for me.",
+"I have served guests from both lands. Both thanked me.",
+"Their quarrel is not mine. I follow your orders."
+]
+},
+"out/A strange time to go | Blood moon, fog, a region in danger": {
+"man": [
+"This week is out of order. I dislike it.",
+"Something is wrong out there. Keep in line.",
+"No drill covers a week like this."
+],
+"woman": [
+"This week frightens me. I report it plainly.",
+"How does one prepare for a week like this?",
+"Stay in sight of me. The land is unwell."
+]
+},
+"out/The enemies are very tough": {
+"man": [
+"They are very strong. I wish I had drilled longer.",
+"Tougher than usual. We can afford no mistakes.",
+"I am afraid of these ones. It will not show."
+],
+"woman": [
+"Are they truly that strong? I must be alert.",
+"These enemies are stronger than most. Do not rush.",
+"How much stronger are they? I prefer exact answers."
+]
+},
+"out/Standing in the wrong place | An archer in front, a fighter at the back": {
+"man": [
+"Forgive me, master. I am no use from here.",
+"Was I placed here on purpose? Then I stay.",
+"Wrong place. I will hold it regardless."
+],
+"woman": [
+"Someone has misplaced me.",
+"This spot does not suit me. I say so respectfully.",
+"I was always drilled in another position. This feels wrong."
+]
+},
+"out/I packed something | Carries a battle item": {
+"man": [
+"Something useful is in my pack. Say when.",
+"One extra thing is packed. It is wrapped and dry.",
+"Should we need it, I can unpack it at once."
+],
+"woman": [
+"Do you lack anything? I may have packed it.",
+"I brought one thing more than ordered. Was that wrong?",
+"One item in my pack is for trouble only."
+]
+},
+"out/The fort is attacked | A raid at home": {
+"man": [
+"To the walls! At once!",
+"Nobody announced you! Leave this fort at once!",
+"I scrubbed those floors. They will not cross them."
+],
+"woman": [
+"They come uninvited! Show them out!",
+"Stand with me! They will not get inside!",
+"The fort is attacked! I am ready!"
+]
+},
+"lands/Wilderness": {
+"man": [
+"There is no bell here. Call, and I come.",
+"Where do I lay your bedding, among these roots?",
+"Unswept, all of it. It troubles me."
+],
+"woman": [
+"I was never let past the garden wall.",
+"I will check you for ticks, hourly.",
+"No path. Where do you wish one cleared?"
+]
+},
+"lands/Mountains": {
+"man": [
+"Your pack, master. I will carry it up.",
+"Is my breathing too loud? I will correct it.",
+"I carried trays up a tower. This is steeper."
+],
+"woman": [
+"I walked with books on my head. This is similar.",
+"May I admire the view? Briefly.",
+"Tea boils badly up here. I will allow for it."
+]
+},
+"lands/Caves": {
+"man": [
+"I can pour in the dark. I practised.",
+"My boots echo. Forgive me.",
+"The steward sent me below for one dropped spoon."
+],
+"woman": [
+"May I walk nearer? It is very dark.",
+"I knew our cellars by touch. I will learn these.",
+"I am counting the turnings. You need not."
+]
+},
+"lands/Waterside": {
+"man": [
+"Dry socks are packed for you.",
+"I hauled water as a boy. I never spilled.",
+"Do you wish to cross? I will find a boat."
+],
+"woman": [
+"I was never taught to swim. I regret it.",
+"Wet stones. My arm, if you wish.",
+"May I rinse my hands? One moment only."
+]
+},
+"lands/Wastes": {
+"man": [
+"There is nothing here to put in order.",
+"How does one keep boots clean here?",
+"Grit will get into your cup. I am ashamed."
+],
+"woman": [
+"I will not mention thirst. You may rely on it.",
+"I arranged fresh flowers daily. Here there are none.",
+"So empty. My back stays straight regardless."
+]
+},
+"lands/Ruins": {
+"man": [
+"I want to sweep it. All of it.",
+"Broken stone, master. Take my arm.",
+"Nobody is left to announce you. I will do it."
+],
+"woman": [
+"I will touch nothing without your word.",
+"Which door was for servants? I would like to see.",
+"Somebody served here. I hope they were thanked."
+]
+},
+"lands/A town": {
+"man": [
+"I will announce you at once.",
+"They will talk to a servant. Send me.",
+"Do they know to bow to you?"
+],
+"woman": [
+"You are presentable, master. They may see you now.",
+"I will learn who is frightened, and report.",
+"These people are uneasy. I was taught to notice."
+]
+},
+"lands/A stronghold": {
+"man": [
+"Speak low, master. Servants hear everything.",
+"Our fort is better kept.",
+"I wonder who polishes their silver, and how."
+],
+"woman": [
+"Such thick walls. Their soup must arrive cold.",
+"I could pass for one of their maids.",
+"Stand tall, master. They judge guests from the windows."
+]
+},
+"lands/A holy place": {
+"man": [
+"Do we bow here? How low?",
+"I was taught to kneel without a sound.",
+"Stand in line, please. This is holy ground."
+],
+"woman": [
+"They said I would make a perfect nun.",
+"No whispering, anyone. That includes me.",
+"Such perfect silence. I approve of this place."
+]
+},
+"lands/Another world": {
+"man": [
+"Nobody taught me the manners of this place.",
+"I am still at your left shoulder.",
+"Nothing is where it belongs. It frightens me."
+],
+"woman": [
+"I have no rule for this. Give me one.",
+"Which way is up? I wish to stand straight.",
+"Tell me this is real. I will believe you."
+]
+},
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal": {
+"man": [
+"Allow me. I will attend to this."
+],
+"woman": [
+"At your service. This will be done properly."
+]
+},
+"foes/Bandits": {
+"man": [
+"The baggage is my charge. No thief touches it.",
+"Return what you stole, at once.",
+"Nobody ever taught these robbers discipline. I pity them."
+],
+"woman": [
+"I was never late until robbers closed a road.",
+"If one runs, I will bring them back.",
+"Clear this road, at once."
+]
+},
+"foes/Beasts": {
+"man": [
+"Down! ...Forgive me. The hounds always obeyed that.",
+"Put me in front. Teeth do not trouble me.",
+"Wild things. Nobody ever fed them by hand."
+],
+"woman": [
+"Breathe evenly, squad. Animals notice nerves.",
+"My palms are damp. The animals will know.",
+"Away with you! At once!"
+]
+},
+"foes/Celestials": {
+"man": [
+"Forgive me, holy ones. My orders come from here.",
+"How does one properly address an angel?",
+"Wings do not excuse you. Withdraw."
+],
+"woman": [
+"Have I displeased heaven? I was so careful.",
+"Lower your weapons, shining ones.",
+"I prayed punctually for years. They came anyway."
+]
+},
+"foes/Constructs": {
+"man": [
+"People called me clockwork. I took it as praise.",
+"Who oils these machines? I would do it properly.",
+"They make no mistakes either. This troubles me."
+],
+"woman": [
+"Listen for their rhythm. Strike between the beats.",
+"Halt, machines. At once.",
+"They never get sore feet. I am envious."
+]
+},
+"foes/Cultists": {
+"man": [
+"If they chant, interrupt them at once.",
+"I know devotion. Theirs frightens me.",
+"I kneel when told. Never to that god."
+],
+"woman": [
+"Touch nothing of theirs. Not even a candle.",
+"Who gives you such orders, cultists? I would be ashamed.",
+"Disperse. At once."
+]
+},
+"foes/Demons": {
+"man": [
+"All that strength, and no discipline whatsoever.",
+"A good footman does not flinch at horns.",
+"Let them charge at me, master. I will hold."
+],
+"woman": [
+"They will be violent. We will be exact.",
+"My pulse is too quick. I am correcting it.",
+"Stand aside, brutes."
+]
+},
+"foes/Devils": {
+"man": [
+"I cannot sign. I belong to another.",
+"Devils have excellent manners. It shames me to admire them.",
+"If they hand you a contract, give it to me."
+],
+"woman": [
+"Answer them yes or no. Nothing longer.",
+"They smile exactly as I was taught to.",
+"No terms. I begin at your word, master."
+]
+},
+"foes/Dragons": {
+"man": [
+"Permission to be afraid, briefly. That is a dragon.",
+"Cover your mouths. Smoke is quicker than fire.",
+"You will not burn this company, dragon."
+],
+"woman": [
+"Watch their throats. They breathe in before the fire.",
+"My knees bent without permission. It is corrected.",
+"Dragons. I am ready."
+]
+},
+"foes/Eldritch": {
+"man": [
+"Eyes down. I was taught never to stare.",
+"There is no proper greeting for this. None.",
+"My head hurts. It will not affect my work."
+],
+"woman": [
+"If I speak nonsense, correct me at once.",
+"I am counting backwards. It keeps my mind in order.",
+"I cannot find which end is the front."
+]
+},
+"foes/Ensorcelled thralls": {
+"man": [
+"Strike softly. They are under orders.",
+"Release them, enchanter. That is no way to command.",
+"I obey with my own mind. They cannot."
+],
+"woman": [
+"I was praised for a blank face. Never like that.",
+"Bruise them if you must. Nothing worse, squad.",
+"If I am ever like that, stop me quickly."
+]
+},
+"foes/Fae": {
+"man": [
+"I do not play, fair folk. I work.",
+"Never thank a fairy. They will collect on it.",
+"Such a beautiful court. Such disgraceful conduct."
+],
+"woman": [
+"Answer no riddles. Look straight ahead.",
+"Fight properly, fairies.",
+"Does nobody ever correct them? It shows."
+]
+},
+"foes/Gargoyles": {
+"man": [
+"I dusted statues for years. Did they feel it?",
+"Back to your ledge, gargoyle, at once.",
+"Four hours I kept still at a door. Learn, statue."
+],
+"woman": [
+"Be still! At once!",
+"I cannot read a stone face. It unsettles me.",
+"Strike where the stone is thin. Work neatly."
+]
+},
+"foes/Ghosts": {
+"man": [
+"You are dismissed, spirits. Rest now.",
+"Did they die with work undone? I dread that.",
+"Grieve quietly, spirits. It can be done."
+],
+"woman": [
+"Whom did you serve, spirits? I would send word.",
+"Do not run from them. Walk, and stay close.",
+"I hope I will not wail when I am dead."
+]
+},
+"foes/Golems": {
+"man": [
+"The runes! Scratch them out, at once.",
+"My teachers measured me against golems. I came close.",
+"Poor golem. Nobody ever tells it well done."
+],
+"woman": [
+"Halt! ...It was worth the attempt.",
+"Were they ever scolded, I wonder? I was, often.",
+"Go behind them. Their orders may not mention behind."
+]
+},
+"foes/Greenskins": {
+"man": [
+"Silence in the ranks! ...Orcs never listen.",
+"Leave the largest orc to me. It is no trouble.",
+"Orcs enjoy themselves so openly. I would not dare."
+],
+"woman": [
+"Such noise. I will do my work regardless.",
+"Laugh at my manners, orcs. I will keep them.",
+"Stay in line, squad. Let them make the mess."
+]
+},
+"foes/Inquisitors": {
+"man": [
+"Inspect me, inquisitor. You will find no fault.",
+"Witch hunters. My conduct is spotless, and still I sweat.",
+"Accuse me if you must. Leave the company out."
+],
+"woman": [
+"An inquisitor called my silence suspicious. It was only manners.",
+"Guilty of what? State it exactly.",
+"I answer to one person, inquisitors. Not to you."
+]
+},
+"foes/Insects": {
+"man": [
+"Vermin. It will be dealt with at once.",
+"No web survives a morning in my cell.",
+"I do not scream at insects. I am only breathing."
+],
+"woman": [
+"Out! At once!",
+"I would rather face ten swordsmen. I am ready, however.",
+"Strike the belly. The shell will only waste your time."
+]
+},
+"foes/Mermen": {
+"man": [
+"A net would have been useful. Forgive me, master.",
+"Sailors spoke of you, merfolk. I poured, and listened.",
+"Return to the sea, all of you."
+],
+"woman": [
+"The tide is never late. I respect that much, merfolk.",
+"I always wished to see the sea. Not its soldiers.",
+"Strike under the scales, neatly."
+]
+},
+"foes/Plants": {
+"man": [
+"Thorns first, then the roots. Understood, master.",
+"Flowers with teeth. My instructor left that out.",
+"Keep the line straight. Vines look for gaps."
+],
+"woman": [
+"Mind your ankles, master. Vines grab low.",
+"Every thorn will be swept up afterwards.",
+"Stand still, plants."
+]
+},
+"foes/Skeletons": {
+"man": [
+"They lost everything but the drill. I am moved.",
+"They will not tire. Pace yourselves.",
+"Bones hold a line well. We go around it."
+],
+"woman": [
+"Your duty is over, soldiers. You are dismissed.",
+"Even dead, they report for duty. I understand them.",
+"Strike the joints."
+]
+},
+"foes/Slavers": {
+"man": [
+"Release whoever you hold. At once.",
+"My first seller smiled throughout. Watch the smiling ones.",
+"Give the order, master. I will not be gentle."
+],
+"woman": [
+"I already belong to a house. Step away.",
+"Line up, slavers. You will answer for this.",
+"Slavers, I do not curtsey to you."
+]
+},
+"foes/Slimes": {
+"man": [
+"It has no front. I cannot face it correctly.",
+"Drop nothing. It will be eaten.",
+"Permission to scrub the ground afterwards, master?"
+],
+"woman": [
+"It leaves a trail. That is unacceptable.",
+"How does one strike a slime neatly?",
+"Nobody will be swallowed. I will see to it."
+]
+},
+"foes/Soldiers": {
+"man": [
+"Somebody in that rank is afraid. I always was.",
+"Break their rhythm. Then they are only people.",
+"My drillmaster would have wept with pride at them."
+],
+"woman": [
+"Who drilled you? I wish to compare.",
+"My heels came together by themselves. How embarrassing.",
+"They turn as one. Strike during the turn."
+]
+},
+"foes/Spirits": {
+"man": [
+"I bow first. Then I fight.",
+"Have I broken a rule here, spirits? Tell me.",
+"Do spirits see mistakes? I have hidden two."
+],
+"woman": [
+"Honoured ancients, no disrespect is intended.",
+"Watch me, ancestors. My back is straight.",
+"Step on nothing sacred, master."
+]
+},
+"foes/Tribesmen": {
+"man": [
+"They called me wild too, until I was trained.",
+"No formation. Expect them from all sides.",
+"Nothing of yours will be damaged needlessly, tribe."
+],
+"woman": [
+"Nobody drilled them, yet they are good. How?",
+"We came unannounced. They are right to object.",
+"Do not mistake wild for careless."
+]
+},
+"foes/Vampires": {
+"man": [
+"Who serves you, vampires? Are they allowed to sleep?",
+"Do not accept their courtesy. It is bait.",
+"I was praised for never flinching. Let it hold."
+],
+"woman": [
+"Such posture. I must stand straighter.",
+"My master's blood is not available, vampires.",
+"I can be quick too. Observe."
+]
+},
+"foes/Zombies": {
+"man": [
+"They are slow. That is no excuse for us.",
+"To be seen like that... I could not bear it.",
+"Hold the line. Let them come to us."
+],
+"woman": [
+"They drag their feet. I was punished for that.",
+"The smell is noted. My face will not change.",
+"Do not let them touch you, master."
+]
+},
+"foes/Northern Jarldom": {
+"man": [
+"Is a longship scrubbed daily, northerners? I hope so.",
+"Northerners like a man who roars. I never learned.",
+"Proud people. They will have a proper fight."
+],
+"woman": [
+"Round shields. Aim below the rim.",
+"I have carried plates through louder halls, northerners.",
+"Cold never made my hands shake either, northerners."
+]
+},
+"foes/Western Kingdom": {
+"man": [
+"I would have made a good squire. Nobody asked.",
+"Find their archers, master. I will hold the knights.",
+"Which rank does one fight first? There is an order."
+],
+"woman": [
+"I curtsied to knights for years. Not now.",
+"Sir knights, I know the proper form. Begin.",
+"Will they salute before they charge? They should."
+]
+},
+"foes/Eastern Empire": {
+"man": [
+"Beautiful. I could watch them for hours.",
+"My instructor spoke of you, guards. Constantly.",
+"They can wait all day. So can I."
+],
+"woman": [
+"At last, somebody to be measured against.",
+"Not one fault. I have looked twice.",
+"Did they also practise until their feet bled?"
+]
+},
+"foes/Southern Isles": {
+"man": [
+"Mind the harpoon again when it is pulled back.",
+"So much noise, and still they work together.",
+"Let them shout. Listen for your orders."
+],
+"woman": [
+"Curved swords hook. Keep your wrist straight.",
+"I was taught to laugh silently. They were not.",
+"They stand as if on a deck. Upset their balance."
+]
+},
+"foes/Wolfkin Tribes": {
+"man": [
+"Guard the back of the person beside you.",
+"They learned as a pack. I learned alone.",
+"Good hunting, wolfkin. I mean it sincerely."
+],
+"woman": [
+"Their ears turn before they do. Watch the ears.",
+"I ran behind hounds as a girl. I kept pace.",
+"Not one spoken word between them. Admirable."
+]
+},
+"foes/Catfolk Bazaar": {
+"man": [
+"I know my price, cats. It was written down.",
+"Not one button will go missing today.",
+"Watch the other hand. Always the other hand."
+],
+"woman": [
+"I cannot be bribed, catfolk. Do not embarrass yourselves.",
+"They step so softly. That took me months.",
+"The cats are quicker than I am. I dislike that."
+]
+},
+"foes/Elven Woods": {
+"man": [
+"They have found a fault in me. I feel it.",
+"How deep does one bow to an elf?",
+"Do not shuffle. Elves hear everything."
+],
+"woman": [
+"I can stand motionless until dusk. Can they?",
+"Listen for the bowstring. They make no other sound.",
+"Your stillness is excellent, wardens."
+]
+},
+"foes/Dragon Throne": {
+"man": [
+"I also guard what is not mine, dragonkin.",
+"Are you ever thanked, guards? I wish to know.",
+"They are big. Hold your places regardless."
+],
+"woman": [
+"Does your lord have each coin polished?",
+"Scales overlap downwards. Strike upwards.",
+"They will protect that hoard to the last. Be ready."
+]
+},
+"foes/Orc Horde": {
+"man": [
+"They are loud. I will be exact.",
+"Nothing of my master's is yours, orcs.",
+"Let them tire themselves. Then we begin."
+],
+"woman": [
+"Shout all you wish, orcs. My hands are steady.",
+"Nobody taught them to wait their turn.",
+"Too strong to block. Turn the blow aside."
+]
+},
+"boss/Bandits": {
+"man": [
+"You keep a slovenly company, outlaw.",
+"My old drillmaster frightened me more, outlaw.",
+"Permission to remove the chief outlaw."
+],
+"woman": [
+"I was robbed on the road, outlaw. I stayed polite.",
+"I served somebody everyone feared, outlaw. I stopped trembling.",
+"Do not be afraid of that outlaw. Stay by me."
+]
+},
+"boss/Beasts": {
+"man": [
+"Backs straight. The beast must not smell doubt.",
+"My old master's hounds obeyed me. This will not.",
+"I will hold the beast's attention. Flank it at once."
+],
+"woman": [
+"No sudden movements near the beast, squad.",
+"So much strength, and nobody ever taught it anything.",
+"Down, beast. Down!"
+]
+},
+"boss/Celestials": {
+"man": [
+"I bow to you, bright one. Then I fight.",
+"Such perfect wings. I feel unpolished.",
+"I was corrected daily. Has anyone corrected you, bright one?"
+],
+"woman": [
+"I prayed to your kind, bright one. Always punctually.",
+"Being right does not excuse you, bright one.",
+"Forgive me, bright one. I must strike you."
+]
+},
+"boss/Constructs": {
+"man": [
+"The great machine never tires. I must not either.",
+"People called me clockwork. I was flattered until now.",
+"Find the loose pin. There is always one."
+],
+"woman": [
+"They said a machine would replace me. Not yet.",
+"Aim for the joints, squad. Aim exactly.",
+"I would like to study the machine's drawings afterwards."
+]
+},
+"boss/Cultists": {
+"man": [
+"Silence the preacher. At once.",
+"I already serve someone. Keep your god.",
+"Such devotion. I know it well, and it worries me."
+],
+"woman": [
+"I rose before dawn for prayers too, preacher.",
+"Not one word to the preacher, squad.",
+"I doubted my teachers, preacher. Quietly. You should try it."
+]
+},
+"boss/Demons": {
+"man": [
+"Permission to fear the great demon? Briefly.",
+"Boys who trembled were sent away. I stayed, demon.",
+"Strike their commander. Demons will falter without orders."
+],
+"woman": [
+"My knees are shaking. I apologise. They will stop.",
+"Breathe in for four, squad. Then we face the demon.",
+"Demon, you will leave. At once."
+]
+},
+"boss/Devils": {
+"man": [
+"No bargains, devil. I cannot sign for myself.",
+"Devil, your courtesy is perfect. I do not trust it.",
+"I obey one voice, devil. It is not yours."
+],
+"woman": [
+"I am tempted, devil. That is why I must hurry.",
+"I will decline the devil for all of us.",
+"Name what you want, devil. Then hear me refuse."
+]
+},
+"boss/Dragons": {
+"man": [
+"Spread out, at once! Dragonfire!",
+"Even dragons take orders. I find that comforting.",
+"I should have packed more water for dragons. Forgive me."
+],
+"woman": [
+"I was burned before. I dropped nothing. Come, dragons.",
+"Wet your sleeves, squad. Dragonfire catches cloth.",
+"Dragons frighten me. I will not step back."
+]
+},
+"boss/Eldritch": {
+"man": [
+"There is no drill for this. None.",
+"Eyes forward, they taught me. I cannot do it.",
+"That thing should not be. Remove it at once."
+],
+"woman": [
+"My hands have forgotten where they belong.",
+"It has no proper edges. I dislike that very much.",
+"Look at my back, squad. Not at that."
+]
+},
+"boss/Ensorcelled thralls": {
+"man": [
+"Release them. That is not proper obedience.",
+"Enchantment is cheating. Obedience takes years.",
+"The spellbound move perfectly. Do I look like that?"
+],
+"woman": [
+"My body obeys. My mind was always mine, enchanter.",
+"The spellbound will need water afterwards. I will fetch it.",
+"Did you ask their names, enchanter?"
+]
+},
+"boss/Fae": {
+"man": [
+"Be courteous to the fairy. Accept nothing.",
+"Your beauty is noted, fairy. Defend yourself.",
+"You will not find me amusing, fairy."
+],
+"woman": [
+"I stood among beautiful, cruel people for years, fairy.",
+"Do not dance, squad. Whatever the fairy offers.",
+"Do not admire that fairy. It wants you to."
+]
+},
+"boss/Gargoyles": {
+"man": [
+"Nine hours I stood motionless. The statue wins.",
+"Centuries at your post. I salute you, old stone.",
+"My drillmaster told me to stand like you, statue."
+],
+"woman": [
+"Strike the cracks, squad. The same place each time.",
+"Somebody carved you with such care, statue. I am sorry.",
+"It is old stone. It will turn slowly. Keep moving."
+]
+},
+"boss/Ghosts": {
+"man": [
+"Who left your orders unfinished, spirit?",
+"Be respectful. That ghost is our elder.",
+"I fear dying with work undone, like that ghost."
+],
+"woman": [
+"What would settle you, spirit? I will arrange it.",
+"Do not mock the ghost, squad.",
+"Your anger is noted, spirit. We will be brief."
+]
+},
+"boss/Golems": {
+"man": [
+"Golem, halt. Halt at once!",
+"Golems never spill anything. I was compared to them.",
+"A golem will not hesitate. Neither may we."
+],
+"woman": [
+"Let the golem chase me. I do not tire easily.",
+"Nobody scolds a golem. I was a little jealous.",
+"Golems cannot take pride in their work. I can."
+]
+},
+"boss/Greenskins": {
+"man": [
+"Lower your voice, chief.",
+"Hold formation. Orcs have none.",
+"When the chief falls, the goblins scatter. Be prompt."
+],
+"woman": [
+"I was never allowed to shout. Orcs are fortunate.",
+"Ignore any insults from the orcs, squad. Work.",
+"Strength without practice is waste, orc. I will demonstrate."
+]
+},
+"boss/Inquisitors": {
+"man": [
+"My conduct is spotless, inquisitor. Look again.",
+"A witch hunter's verdict is not an order.",
+"If someone must be punished, inquisitor, take me."
+],
+"woman": [
+"My herbs are for tea, inquisitor. Only tea.",
+"Do not touch my squad, inquisitor.",
+"I was watched for mistakes too. I know these inquisitors."
+]
+},
+"boss/Insects": {
+"man": [
+"The whole swarm moves as one. Admirable.",
+"Insects. I itch terribly. I will not scratch.",
+"This is why I sweep up crumbs, insect."
+],
+"woman": [
+"I never scream at insects. This is very difficult.",
+"Does it care for its swarm? I hope so.",
+"Strike the large insect. I will manage the swarm."
+]
+},
+"boss/Mermen": {
+"man": [
+"Sea folk mean salt. Dry your blades afterwards.",
+"The sea folk keep good ranks. Ours are better.",
+"Nobody taught me to swim. Keep that sea chief ashore."
+],
+"woman": [
+"Do your people love you, sea chief? They obey beautifully.",
+"I always wanted to see merfolk. Not like this.",
+"You will yield, sea chief. I can wait."
+]
+},
+"boss/Plants": {
+"man": [
+"Weeding is done before breakfast. We are late.",
+"Report all scratches to me. Plant sap festers.",
+"Permission to clear this weed, master."
+],
+"woman": [
+"Such growth. Nobody has pruned you in years.",
+"Mind the thorns, everyone. I have bandages ready.",
+"I kept roses in perfect rows. You would hate them."
+]
+},
+"boss/Skeletons": {
+"man": [
+"Permission to salute the dead first, master.",
+"Dead soldiers, your leader is relieved of duty.",
+"I would hate to rattle when I walked."
+],
+"woman": [
+"Even dead, they obey. I understand them.",
+"Strike at the joints. Cleanly.",
+"Will I still be made to serve, dead?"
+]
+},
+"boss/Slavers": {
+"man": [
+"Men who wept sold cheaper. I never wept, slaver.",
+"They checked my teeth like a horse's, slaver.",
+"Allow me to go first against this slaver."
+],
+"woman": [
+"Stand straight, slaver. You are being inspected.",
+"I belong to this company. Step back.",
+"My hands still go cold near slavers. Forgive me."
+]
+},
+"boss/Slimes": {
+"man": [
+"Open it carefully. Somebody's belongings are inside.",
+"Permission to dislike this slime.",
+"Space yourselves evenly. The slime cannot swallow everyone."
+],
+"woman": [
+"No posture whatsoever.",
+"Wipe your blades between strokes. Slime clings.",
+"Nobody ever drilled me for this. I am ashamed."
+]
+},
+"boss/Soldiers": {
+"man": [
+"Salute first. Then the commander falls.",
+"Commander, your plan will run late.",
+"I also rehearse everything, commander. Begin."
+],
+"woman": [
+"Announcing the enemy commander. Weapons up.",
+"Commander, I would have served you very well.",
+"Who drilled your soldiers? I wish to compare."
+]
+},
+"boss/Spirits": {
+"man": [
+"Announcing visitors, ancient one.",
+"Spirit, who waited on you before people came?",
+"I walk quietly, old one. I hope it helps."
+],
+"woman": [
+"How does one correctly address a spirit so old?",
+"Forgive the intrusion, ancient one. It is necessary.",
+"My teacher said spirits punish slouching. Backs straight."
+]
+},
+"boss/Tribesmen": {
+"man": [
+"Do you eat before your tribe, or after?",
+"Quick and clean. A whole tribe loves that one.",
+"You lead this tribe. I will address only you."
+],
+"woman": [
+"Your tribe chose to follow you. I think about that.",
+"Is there a proper greeting among your people?",
+"Your tribe will need you tomorrow. Yield, please."
+]
+},
+"boss/Vampires": {
+"man": [
+"I do not bleed without permission, vampire.",
+"Accept no invitation from that vampire, anyone.",
+"A vampire dined where I served. I never spilled."
+],
+"woman": [
+"Who served you all those centuries? Were they thanked?",
+"Centuries of practice, vampire. I expect no mistakes.",
+"I was taught never to faint, vampire. Begin."
+]
+},
+"boss/Zombies": {
+"man": [
+"Lift your feet, dead one.",
+"The dead deserve clean sheets. This is wrong.",
+"Let me go nearest. I can bear the rot."
+],
+"woman": [
+"My hands are steady. My stomach is not.",
+"Somebody has neglected these dead shamefully.",
+"The head, cleanly, at the first stroke."
+]
+},
+"boss/Northern Jarldom": {
+"man": [
+"Do you also fear coming second, Northerner?",
+"The Jarl's best. Finally, somebody to measure myself against.",
+"They said I was no warrior, Northerner. Observe."
+],
+"woman": [
+"If you fail, what does your Jarl do?",
+"Northerner, I also was sent to win.",
+"The Jarl's best. Stand up straight for this, everyone."
+]
+},
+"boss/Western Kingdom": {
+"man": [
+"I have seen nobles weep, champion. I told nobody.",
+"Three paces behind a noble? Not today.",
+"Forgive me, noble one. I am ordered to strike."
+],
+"woman": [
+"I know eleven bows. You receive the smallest.",
+"Your rank is understood. Raise your guard.",
+"Noble guests never asked my name. You might."
+]
+},
+"boss/Eastern Empire": {
+"man": [
+"My heart races, Imperial. It will not show.",
+"I learned calm under a cane. And you, Imperial?",
+"Breathe with me, everyone. Slower than the Imperial."
+],
+"woman": [
+"My pulse is also even, Imperial.",
+"Does the Empress notice when you do well?",
+"Nobody fidget. The Imperial will see it."
+]
+},
+"boss/Southern Isles": {
+"man": [
+"I envy you, Islander. Nobody corrects you.",
+"No cheering until that raider is down.",
+"This is dry land, raider. Mind your footing."
+],
+"woman": [
+"This is work, raider. Kindly treat it so.",
+"Smiling was forbidden at practice, Islander.",
+"Do not be charmed. Watch the raider's feet."
+]
+},
+"boss/Wolfkin Tribes": {
+"man": [
+"Your pack answers a howl. I answer a bell.",
+"Allow me the pack leader, master.",
+"Do old wolves correct the young ones?"
+],
+"woman": [
+"Who trained your pack? It is good work.",
+"I also listen for one voice, wolf.",
+"I do not startle, wolf. It was drilled out."
+]
+},
+"boss/Catfolk Bazaar": {
+"man": [
+"Do not answer that cat. Answering is bargaining.",
+"I will be civil to that cat. Only civil.",
+"I was priced before, cat. I did not enjoy it."
+],
+"woman": [
+"I accept no gifts, cat. It is improper.",
+"Bargaining is above my station. Fighting is not.",
+"What did perfect service cost in your Bazaar, cat?"
+]
+},
+"boss/Elven Woods": {
+"man": [
+"Do elves ever finish practising?",
+"I have few years, elf. None were wasted.",
+"My form took twenty years, elf. Judge it."
+],
+"woman": [
+"Hundreds of years to practise. I am envious.",
+"Name my faults, elf. I will correct them.",
+"My teacher was never impressed either, elf. I improved."
+]
+},
+"boss/Dragon Throne": {
+"man": [
+"Thief is the worst word I know, champion.",
+"Leave the hoard exactly as we found it.",
+"No creeping. The champion will take us for thieves."
+],
+"woman": [
+"I have never taken so much as a spoon.",
+"You guard your hoard well, champion. I respect that.",
+"Every coin will be counted, champion. None pocketed."
+]
+},
+"boss/Orc Horde": {
+"man": [
+"I also climbed, orc. From scullery to dining hall.",
+"Begin when ready, orc.",
+"Match my step. The orc will try to scatter us."
+],
+"woman": [
+"Did you practise daily, orc? I did.",
+"Feet apart, backs straight. The orc will charge.",
+"Loud voices do not move me, orc."
+]
+},
+"after/Won | Nothing special happened": {
+"man": [
+"It is done. What do you require next?",
+"The field is yours, master.",
+"My breathing was uneven. I will correct that."
+],
+"woman": [
+"Awaiting your next order, master.",
+"The ground is clear. You may walk freely.",
+"I would like my work judged. Strictly."
+]
+},
+"after/Nobody was hurt": {
+"man": [
+"All unharmed. That is the proper result.",
+"Nobody bled. My old instructor would have nodded.",
+"Everyone is whole. I am more relieved than I show."
+],
+"woman": [
+"Is anybody hiding a scratch? Tell me now.",
+"No injuries to report. I like saying that.",
+"The bandages may stay folded. Very satisfactory."
+]
+},
+"after/Over quickly": {
+"man": [
+"It is done. You were not kept waiting.",
+"So brief. I had paced myself for an hour.",
+"Prompt work, everyone."
+],
+"woman": [
+"Swiftly handled, master.",
+"Fall in, please. The fight is over early.",
+"We are ahead of time. I like that."
+]
+},
+"after/It took very long": {
+"man": [
+"Forgive the delay, master. It is done.",
+"That took far too long. I am ashamed.",
+"My arms are shaking. Do not look at them."
+],
+"woman": [
+"Finished at last. Very, very late.",
+"Even the winter banquets ended sooner than that.",
+"I want to sit down. I never say that."
+]
+},
+"after/Somebody is down | To the one who fell": {
+"man": [
+"You are my only duty now, {n}.",
+"Lie still, {n}. I will do the lifting.",
+"{n}, I was two steps away. Two. Forgive me."
+],
+"woman": [
+"Breathe as I count, {n}. In. And out.",
+"{n}, I am frightened. Stay with me.",
+"Do not apologise, {n}. You fought properly."
+]
+},
+"after/I got hurt": {
+"man": [
+"Forgive me. I was on the ground without permission.",
+"I fell. It will not be repeated.",
+"Back at my post, master."
+],
+"woman": [
+"Was I long on the ground?",
+"That hurts badly. I would rather say so.",
+"I will bind the wound myself. I know how."
+]
+},
+"after/It was very close | Nearly fell": {
+"man": [
+"I very nearly fell. My hands are cold.",
+"A finger's width more, and I had failed you.",
+"My guard slipped. I must find out why."
+],
+"woman": [
+"My heart is far too loud.",
+"I saw that blow late. Much too late.",
+"I almost cried out. I never cry out."
+]
+},
+"after/Barely standing | On their last strength": {
+"man": [
+"I remain upright, master. Only just.",
+"Permit me to lean. Only for a moment.",
+"My back is straight. The rest of me is failing."
+],
+"woman": [
+"Is my chin up? I cannot tell.",
+"They made us stand until dawn. This is worse.",
+"I am counting my breaths. It holds me up."
+]
+},
+"after/I felled the boss": {
+"man": [
+"It is done. Their leader fell by my hand.",
+"Did you see, master? That was their leader.",
+"Your job is complete. Their leader is dealt with."
+],
+"woman": [
+"My old instructor never beat a leader. I have.",
+"That final stroke was correct. Their leader is down.",
+"I was trained to curtsey. I have felled their leader."
+]
+},
+"after/Torv did most of it": {
+"man": [
+"Exemplary work, {n}.",
+"{n} carried this fight. I merely assisted.",
+"Your supper will be brought to you, {n}."
+],
+"woman": [
+"I studied how you fought, {n}. Closely.",
+"The credit belongs to {n}. Let that be recorded.",
+"Sit, {n}. I will see to your gear."
+]
+},
+"after/Torv felled one after another": {
+"man": [
+"{n}, you never paused between them. Superb.",
+"Who drilled you, {n}? I should like to know.",
+"{n} cleared them away like plates after a banquet."
+],
+"woman": [
+"Not one of them slowed you, {n}.",
+"I stood well clear of {n}. That seemed wisest.",
+"I tried to count them, {n}. You were quicker."
+]
+},
+"after/I felled several at once": {
+"man": [
+"Several at one stroke. Nothing was wasted.",
+"My instructor said one at a time. I disobeyed.",
+"Did they all fall? Good. I dislike unfinished work."
+],
+"woman": [
+"Several down together, master.",
+"They always said I lacked force.",
+"Was anybody watching? I would like a witness."
+]
+},
+"after/I hit them all": {
+"man": [
+"All served, master. None had to wait.",
+"I reached them all. Some required more attention.",
+"An even blow for each. I practised that alone."
+],
+"woman": [
+"Did you see how far that reached?",
+"I wanted them all down. I wanted too much.",
+"All of them hit, master."
+]
+},
+"after/A perfect hit | It felled the enemy": {
+"man": [
+"No fault. I searched for one.",
+"At last, one my instructor could not criticise.",
+"One clean blow, and it is done."
+],
+"woman": [
+"Exactly as the manual shows it.",
+"Flawless. Let me remember how I stood.",
+"They fell, and I had barely breathed out."
+]
+},
+"after/A perfect hit | It did not fell": {
+"man": [
+"That blow was faultless. They should have fallen.",
+"Perfect, and still not enough. I will practise harder.",
+"They did not fall when they should. How improper."
+],
+"woman": [
+"Flawless, yet they stood. I am rather offended.",
+"What more should I have given it? Tell me.",
+"My teacher promised me they fall after that one."
+]
+},
+"after/Worn down at last | Poison, fire or bleeding did it": {
+"man": [
+"It is done. It only needed time.",
+"My earlier work took effect, master.",
+"I would have preferred to end it quicker."
+],
+"woman": [
+"I began that one. I am glad it ended.",
+"My earlier strike was enough. I had doubted it.",
+"Lower your weapon. What I did has finished them."
+]
+},
+"after/I felled the last one | Out of strength": {
+"man": [
+"None remain. I cannot close my hand.",
+"No more enemies. I cannot even manage a bow.",
+"It is done. The last one. Please, no further orders."
+],
+"woman": [
+"The last has fallen. May I sit?",
+"The last one is down. My knees are shaking. Disgraceful.",
+"No enemies left. No strength, either. I apologise."
+]
+},
+"after/An enemy's perfect hit": {
+"man": [
+"That was expertly done. It hurts terribly.",
+"Excellent form. I wish it had missed me.",
+"Whoever drilled that one was strict."
+],
+"woman": [
+"I must learn that blow. After the pain stops.",
+"My guard was late. I am paying for it.",
+"It hurts to breathe. Do not wait for me."
+]
+},
+"after/I took a huge blow": {
+"man": [
+"A heavy blow. My posture held.",
+"Such a blow. I was taught never to stagger.",
+"What a blow. Nothing broken. I have checked."
+],
+"woman": [
+"I did not move. Did you see?",
+"Everything aches. I am still at my post.",
+"I was trained with heavier blows. Not much heavier."
+]
+},
+"after/Torv shielded me": {
+"man": [
+"You should not guard a servant, {n}. Thank you.",
+"You blocked that perfectly, {n}. Please teach me.",
+"Do not take my blows again, {n}. I worry."
+],
+"woman": [
+"{n}, next time I will guard you.",
+"I should have seen that blow, {n}. I am ashamed.",
+"I am in your debt, {n}. Name a service."
+]
+},
+"after/Torv healed me": {
+"man": [
+"Precisely on time, {n}. I admire that.",
+"I was told to bear pain, {n}. You removed it.",
+"You healed me before I asked, {n}. Excellent service."
+],
+"woman": [
+"Fit for duty, {n}. That is your doing.",
+"I had seconds left, {n}. You used them well.",
+"My hands are steady again, {n}. Thank you."
+]
+},
+"after/What I packed helped": {
+"man": [
+"It was to hand when needed, master.",
+"There. That is why I check my pack at night.",
+"Was it of use? Then I packed properly."
+],
+"woman": [
+"Preparation, master. Nothing more.",
+"I will pack another before I sleep.",
+"It was exactly where I packed it. Top left."
+]
+},
+"after/We ran | Beaten, or it could not be won": {
+"man": [
+"Go, master! I will bring up the rear.",
+"Drop the packs! I will take the blame.",
+"Away, at once! Keep together!"
+],
+"woman": [
+"Run, master! Do not look back!",
+"This way! Quickly, all of you!",
+"Is anybody behind? Call out as you run!"
+]
+},
+"home/A good quest": {
+"man": [
+"May I report the victory in full, master?",
+"We won. My old teacher would find no fault.",
+"Won cleanly. That pleases me."
+],
+"woman": [
+"I was permitted to win. I enjoyed it greatly.",
+"No faults to report. I looked for some.",
+"We won. I should like to be inspected."
+]
+},
+"home/We won, but it cost us": {
+"man": [
+"It is done. The wounded come before my report.",
+"We won, with wounded. I cannot call that perfect.",
+"Clean bandages for our wounded, at once."
+],
+"woman": [
+"We won. I bring the squad back less than whole.",
+"Quiet for the wounded. Cheer our victory softly.",
+"We won. I have memorised who is hurt, and where."
+]
+},
+"home/It failed": {
+"man": [
+"Where was my error? We lost, and I must know.",
+"Defeat. I await your correction, master.",
+"We failed you. I would rather be scolded quickly."
+],
+"woman": [
+"The job failed. I do not deserve supper.",
+"Was I slow? Tell me plainly why we lost.",
+"Beaten. I cannot bear the sound of it."
+]
+},
+"home/We turned back in time": {
+"man": [
+"We withdrew in good order. Nobody was left behind.",
+"Unfinished work troubles me. Still, we are alive.",
+"Turning back was proper. I disliked it."
+],
+"woman": [
+"We are back early, master. The job stands unfinished.",
+"Retreat was ordered. I obeyed at once, and gladly.",
+"Should we have gone on? I was still ready."
+]
+},
+"home/The boss fell easily | I did it": {
+"man": [
+"Their leader left an opening. I used it.",
+"Was their leader never drilled? I was shocked.",
+"Their leader is down. Was it quick enough?"
+],
+"woman": [
+"Such poor posture in a chief. They fell directly.",
+"I had prepared thoroughly for that chief. Two moves sufficed.",
+"Their leader is beaten. I am barely warm."
+]
+},
+"home/The boss fell easily | Torv did it": {
+"man": [
+"Who drilled you, {n}? Their leader never troubled you.",
+"I counted, {n}. Their leader lasted four breaths.",
+"No wasted step, {n}. Their leader fell perfectly."
+],
+"woman": [
+"Effortless, {n}. Their chief was quite unprepared for you.",
+"I stood ready to assist, {n}. That chief simply fell.",
+"I envy you, {n}. Their chief went down so tidily."
+]
+},
+"home/The boss was hard | I did it": {
+"man": [
+"Their leader is down. Allow me one breath.",
+"My form slipped. Their leader fell regardless.",
+"All my drill was barely enough for that leader."
+],
+"woman": [
+"Their leader is beaten. Now my knees may shake.",
+"That chief found every weakness I have.",
+"Their leader would not fall. I nearly lost my temper."
+]
+},
+"home/The boss was hard | Torv did it": {
+"man": [
+"{n}, their leader is beaten. You may rest now.",
+"Water for {n}, at once. Their leader fought hard.",
+"That leader was dreadful. {n} kept perfect form."
+],
+"woman": [
+"Lean back, {n}. Their chief cannot trouble you now.",
+"That chief pressed you hard, {n}. You stayed so exact.",
+"I wanted to help, {n}. That chief allowed no opening."
+]
+},
+"home/The boss beat us": {
+"man": [
+"Forgive me. I could not match their leader.",
+"Their leader was better schooled than I am.",
+"We lost to their leader. My pride is sore."
+],
+"woman": [
+"What did I miss? Their chief read all my moves.",
+"Give me a week of drill. That chief was stronger.",
+"Their leader won. I shall not sleep tonight."
+]
+},
+"home/Torv did most of the fighting": {
+"man": [
+"Leave your gear to me, {n}. You fought most.",
+"Most of the fighting was yours, {n}. Superbly done.",
+"I shall drill tonight. {n} did most of the fighting."
+],
+"woman": [
+"I could scarcely keep pace with your fighting, {n}.",
+"You left me very few, {n}.",
+"{n} fought the hardest. Kindly praise them first."
+]
+},
+"home/Torv took the blows for us": {
+"man": [
+"I owe {n} good service for those blows.",
+"{n} shielded us all. I should have been beside them.",
+"You took a blow of mine, {n}. I am ashamed."
+],
+"woman": [
+"Why shield me, {n}? I am only a thrall.",
+"Please tell {n} to rest. They took all our blows.",
+"I heard each blow land on {n}. I flinched."
+]
+},
+"home/What a moment Torv had": {
+"man": [
+"{n}, that was in none of my drills.",
+"Magnificent, {n}. I very nearly applauded.",
+"I broke formation to stare at {n}. Forgive me."
+],
+"woman": [
+"{n}, I gasped aloud. I never gasp.",
+"May I tell the others what you did, {n}?",
+"Astonishing, {n}. I will practise that in my cell."
+]
+},
+"home/I'm hurt": {
+"man": [
+"I require the healer. I apologise for it.",
+"Wounded, master. I can still work sitting down.",
+"Healer, I will hold perfectly still."
+],
+"woman": [
+"I am bleeding, master. I will clean the floor after.",
+"Stitches, at once. I will not make a sound.",
+"This wound hurts more than I was taught to show."
+]
+},
+"home/Torv is hurt": {
+"man": [
+"Breathe to my count, {n}. The healer is coming.",
+"I bandaged {n} neatly. The healer must check it.",
+"Lean on me to the healer, {n}. I never stumble."
+],
+"woman": [
+"Hot water and clean thread for {n}, at once.",
+"You may cry out, {n}. Nobody here will punish it.",
+"{n} is bleeding, master. May I stay beside them?"
+]
+},
+"home/I nearly died": {
+"man": [
+"Give me work, master. I nearly died out there.",
+"So nearly killed. I left my blanket unfolded.",
+"Death came very near. I recited my duties."
+],
+"woman": [
+"I am alive, master. I had not expected to be.",
+"I was almost killed. My hands will not keep still.",
+"I nearly died. May I sleep late tomorrow? Slightly."
+]
+},
+"home/Torv nearly died": {
+"man": [
+"Do not nearly die again, {n}. I was frightened.",
+"You were nearly killed, {n}. Sit. I will serve you.",
+"I was four steps too far, {n}. You nearly died."
+],
+"woman": [
+"{n}, you were almost killed. Let me look at you.",
+"{n} came so close to death. I still feel cold.",
+"Breathe slowly, {n}. Death missed you."
+]
+},
+"home/All the pay": {
+"man": [
+"The client paid it all. That is good manners.",
+"All the pay came. You must be pleased.",
+"Every coin was paid. May I polish them?"
+],
+"woman": [
+"They paid all they promised. I had been anxious.",
+"The full pay, to the last coin. How satisfying.",
+"They kept their word on the pay. I shall remember them."
+]
+},
+"home/Part of the pay": {
+"man": [
+"Only some of the pay? I dislike loose ends.",
+"Short pay. I am sorry to bring you this.",
+"In my last house, short pay meant shouting."
+],
+"woman": [
+"The pay came short. I swear we dropped none.",
+"Did our work displease them? They paid only some.",
+"Shall I write to the client? Part is still owed."
+]
+},
+"home/No pay": {
+"man": [
+"No pay, master. I regret to report it.",
+"There is no pay. Please do not blame the others.",
+"No pay. I had dusted the coin chest."
+],
+"woman": [
+"Unpaid. I am ashamed on the client's behalf.",
+"No coin at all, master. I will eat less.",
+"No pay whatsoever. Is the fault mine?"
+]
+},
+"home/We found something": {
+"man": [
+"What we found is yours to decide on, master.",
+"I urged them to bring our find. Was that right?",
+"Found on the way, delivered in good order."
+],
+"woman": [
+"I kept close watch on our discovery all the way.",
+"We have brought you more than was ordered.",
+"We did not return empty-handed. Come and see."
+]
+},
+"home/What I packed was worth it": {
+"man": [
+"They teased me about my packing. We needed it.",
+"My packing proved correct.",
+"It was used! Forgive me. I packed that."
+],
+"woman": [
+"One thing packed, and exactly the right one.",
+"I chose well when I packed. May I be proud?",
+"My packing was useful, master. I wished you to know."
+]
+},
+"home/I never needed what I packed": {
+"man": [
+"What I packed is unused, and still spotless.",
+"Should I pack differently, master? It was never used.",
+"Not required after all. I shall unpack it now."
+],
+"woman": [
+"Unpacking something unused feels like failing an inspection.",
+"I packed it perfectly. Nobody needed it.",
+"Never used. I checked on it every hour."
+]
+},
+"home/Packed it and got hurt anyway": {
+"man": [
+"My packing was proper. I was hurt regardless.",
+"How was I hurt? I had packed against it.",
+"I will unpack and find my mistake. This hurts."
+],
+"woman": [
+"What I packed did not protect me. I trusted it.",
+"Such careful packing, and I am wounded.",
+"Inspect my pack, please. It failed to prevent this wound."
+]
+},
+"home/I did well on the way | At a curio": {
+"man": [
+"No fighting, only care. I managed it, master.",
+"It is done. The tricky part gave no trouble.",
+"Was that neat enough? I got us through."
+],
+"woman": [
+"No blow struck, and I was of use.",
+"That delicate business on the way? I handled it, master.",
+"I was trusted with the tricky part. I stood taller."
+]
+},
+"home/Torv did well on the way": {
+"man": [
+"That was tricky, {n}. I would have been slower.",
+"{n} made no error on the way. I was watching.",
+"{n} handled the difficult part. I recommend them highly."
+],
+"woman": [
+"You never hurried that tricky part, {n}. I admired it.",
+"Master, {n} got us through. They will not boast.",
+"Such composure on the way, {n}. Who trained you?"
+]
+},
+"home/I failed on the way": {
+"man": [
+"The error on the way was mine. Correct me.",
+"It went wrong in my hands. I am mortified.",
+"My mistake, master. I will work through supper."
+],
+"woman": [
+"I hurried, and I spoiled it. I never hurry.",
+"Will you still send me out, master? I blundered.",
+"I ruined it on the way. My cheeks still burn."
+]
+},
+"home/Torv failed on the way": {
+"man": [
+"I expected {n} to be punished for that mistake.",
+"Let me put it right, {n}. It was one mistake.",
+"If anyone asks about the mistake, {n}, blame me."
+],
+"woman": [
+"Do not hide your face, {n}. Mistakes are permitted here.",
+"Say nothing cruel to {n}. They tried it carefully.",
+"I have blundered too, {n}. I told nobody."
+]
+},
+"week/I went up a level": {
+"man": [
+"Test me, master. I exceed my old mark.",
+"The old steward would approve of me now.",
+"Heavier duties, at once. I can bear them."
+],
+"woman": [
+"The drills have become too easy. Add ten more.",
+"I was praised as graceful. Now I am strong.",
+"They said I had reached my limit. Incorrect."
+]
+},
+"week/I got better at my skill": {
+"man": [
+"My work is cleaner now. Inspect it.",
+"One fault fewer. It had troubled me for years.",
+"Better. Not yet perfect."
+],
+"woman": [
+"No wasted movement now. I counted.",
+"May I demonstrate? I have improved.",
+"I repeated it until the mistakes stopped."
+]
+},
+"week/My training is done": {
+"man": [
+"The course is complete. No corrections remain.",
+"Examine me, master. Ask anything you wish.",
+"No more lessons. I already miss being corrected."
+],
+"woman": [
+"I have passed. I permitted myself one smile.",
+"Fully instructed, and at your disposal.",
+"I was afraid of failing. I can say so now."
+]
+},
+"week/A week of lessons": {
+"man": [
+"All lessons attended. I was early.",
+"They say my shoulders are stiff. I practise loosening them.",
+"I recite the week's lessons before I sleep."
+],
+"woman": [
+"May I practise after dark? I will be silent.",
+"One mistake, on the second day. I still blush.",
+"How pleasant to be drilled again."
+]
+},
+"week/I taught somebody": {
+"man": [
+"Posture before everything. That is how I teach.",
+"My report on the pupil, master. Whenever convenient.",
+"Was I too strict? I know no other way."
+],
+"woman": [
+"I demonstrated. My pupil repeated. We continued until dark.",
+"My pupil expected a softer teacher, I think.",
+"Teaching showed me two faults of my own."
+]
+},
+"week/A week of work": {
+"man": [
+"The week's work is done. Inspect any corner.",
+"Was it satisfactory, master?",
+"Nothing is left undone. I may sleep now."
+],
+"woman": [
+"All tasks complete. I await the next list.",
+"Was I late at all this week? I believe not.",
+"Did anyone notice? I should like to know."
+]
+},
+"week/A week without a job": {
+"man": [
+"No duties all week. Did I displease you?",
+"I stood by the door all week. Nobody called.",
+"Please, give me a list. A short one."
+],
+"woman": [
+"I have folded my blanket nine times.",
+"I rose at four daily. There was nothing to do.",
+"Somebody told me to enjoy it. How is that done?"
+]
+},
+"week/A week in bed": {
+"man": [
+"Others waited on me. It was unbearable.",
+"I lay straight, master. The sheets are barely creased.",
+"Who did my duties? Were they done properly?"
+],
+"woman": [
+"Seven mornings I failed to rise.",
+"I asked to sit up. They refused.",
+"I am a week behind. I will recover it."
+]
+},
+"week/Came home hurt": {
+"man": [
+"Wounded, master. My duties will not suffer.",
+"I kept my face still. It hurt badly.",
+"The fault was mine. I dropped my guard."
+],
+"woman": [
+"I returned upright. I insisted on that.",
+"Will it scar? I was always warned against scars.",
+"I reported the wound late. That was wrong of me."
+]
+},
+"week/Healed": {
+"man": [
+"The wound is closed. Return me to duty.",
+"I no longer wince. It was unsightly.",
+"It hurt more than I reported. It is healed."
+],
+"woman": [
+"Fully mended. I apologise for the delay.",
+"Excuse me from nothing now, master. I am well.",
+"They advised more rest. I respectfully declined."
+]
+},
+"week/A better mood | A thrall's fear went down": {
+"man": [
+"My hands were steady when you passed, master.",
+"You are fair. I did not expect that.",
+"I sleep properly now. Even when the guards pass."
+],
+"woman": [
+"I spoke to a guard. My voice held.",
+"May I say that I feel safer here?",
+"I greet you gladly now, master."
+]
+},
+"week/A worse mood | A thrall's fear went up": {
+"man": [
+"What did I do wrong? Tell me exactly.",
+"I hear your boots and my throat closes.",
+"The guards watch my hands. I keep them visible."
+],
+"woman": [
+"I answer quickly so that you will not shout.",
+"At night I lie awake, listening for keys.",
+"I smile when I am frightened. I was taught to."
+]
+},
+"week/Too little food": {
+"man": [
+"My portion was short, master. I only report it.",
+"A little more bread? I ask with shame.",
+"Forgive my stomach. It is not usually heard."
+],
+"woman": [
+"My plate was clean in four bites.",
+"Will there be more next week? I must plan.",
+"I am hungry, master. I apologise for saying so."
+]
+},
+"week/Nothing for their wellbeing | The goods ran out": {
+"man": [
+"We went without, below. I kept the others calm.",
+"Such small things. I did not expect to miss them.",
+"Will the comforts return? I ask for the others."
+],
+"woman": [
+"Was it withdrawn, or merely used up?",
+"I had allotted ten minutes a day to it.",
+"The small comfort is gone. I noticed immediately."
+]
+},
+"week/Nothing for their discipline | The goods ran out": {
+"man": [
+"Nobody corrected us this week. Standards will slip.",
+"No punishments, master? I kept to my own rules.",
+"It is too quiet. I keep expecting an order."
+],
+"woman": [
+"Are the punishments over, or merely late?",
+"Nobody inspected my cell. I had prepared it.",
+"A week without punishment. I feel almost guilty."
+]
+},
+"week/Something new to eat | The first time": {
+"man": [
+"How is this properly eaten? I must know.",
+"This is meant for us? You are certain?",
+"Such a new taste. I forgot my manners briefly."
+],
+"woman": [
+"Delicious. Forgive me, that was loud.",
+"For years I only carried fine food. Now I taste.",
+"May I learn to prepare this?"
+]
+},
+"week/Something new for their wellbeing | A rug, soap, a cloak": {
+"man": [
+"My shoulders dropped. I did not permit that.",
+"You honour us, master. Let the others go before me.",
+"Comfort was not taught where I served."
+],
+"woman": [
+"Is there a time limit? I will observe it.",
+"I used to prepare such comforts for a lady.",
+"I sighed aloud. I hope nobody heard."
+]
+},
+"week/Something new for their discipline | Harder work, more guards": {
+"man": [
+"The new way is severe. I will bear it.",
+"Was our conduct at fault? Was mine?",
+"My old steward was strict. This is harder."
+],
+"woman": [
+"Explain the new rule again. I must not fail.",
+"I did not weep. I want that noted.",
+"I counted under my breath until it ended."
+]
+},
+"week/We ran out of something": {
+"man": [
+"Who keeps the count? Let me keep it.",
+"The stores have failed you, master. I regret it.",
+"An empty shelf. I cannot bear to see it."
+],
+"woman": [
+"How many days until more arrives?",
+"This would have cost me supper in my old house.",
+"I will draw up a list. This cannot recur."
+]
+},
+"week/Something is running low": {
+"man": [
+"We are running short, master. I await orders.",
+"Permit me to keep the count from now on.",
+"The old steward would have noticed this sooner."
+],
+"woman": [
+"I report a shortage. It is not yet serious.",
+"Whom do I inform? I can run there now.",
+"Running out would be my disgrace."
+]
+},
+"week/A new building": {
+"man": [
+"I have added the new building to my rounds.",
+"Nobody has ever made a mistake in there. Imagine.",
+"Those new doors will never creak. I promise it."
+],
+"woman": [
+"Which rules apply inside? I wish to learn them.",
+"I can already cross it in the dark.",
+"No scuffs on that new floor, anyone."
+]
+},
+"week/A building got better": {
+"man": [
+"Bigger now. I must announce louder in there.",
+"Was it not kept well enough, master?",
+"I was proud of it when it was small."
+],
+"woman": [
+"It is larger. My standards will rise to match.",
+"Every new corner is true. I checked.",
+"My old route is wrong now. I am relearning it."
+]
+},
+"week/We made something new | The one who made it": {
+"man": [
+"The second one will be identical. You have my word.",
+"I wrote down every step, so it can be repeated.",
+"Nobody else here can make it yet. Only I."
+],
+"woman": [
+"It is done. The first ever made here.",
+"Inspect it, master. Be strict.",
+"I had no instructions. That was frightening."
+]
+},
+"week/We finished somebody's order": {
+"man": [
+"Order fulfilled. I may breathe out.",
+"Did anybody bow on delivery? I would have bowed.",
+"The client has everything they ordered. Not one item short."
+],
+"woman": [
+"Delivered, exactly as ordered. I will sleep well.",
+"Did the client find any fault? Tell me exactly.",
+"I hope they inspected it closely. It deserves that."
+]
+},
+"week/We found a recruit | A new person waits at the door": {
+"man": [
+"Has the recruit been offered a chair?",
+"A recruit? I will announce them properly. What name?",
+"I must not stare at the recruit. I am curious."
+],
+"woman": [
+"How does the recruit wish to be addressed?",
+"Shoulders back, everyone. They are judging us too.",
+"I am told to smile more. For recruits, I will."
+]
+},
+"week/We took a captive": {
+"man": [
+"Captive, if you need water, call. I will come.",
+"Kindly do not laugh at the captive.",
+"I kept my chin up in that cage. It ached."
+],
+"woman": [
+"Captive, stand when you are spoken to. It helps.",
+"Does the captive know the meal hours? I will announce them.",
+"I did not weep in my cage. They may."
+]
+},
+"week/We found a relic": {
+"man": [
+"Is it to be polished, or left alone? Instruct me.",
+"Nobody is to put a cup on the relic.",
+"The relic needs a label. My writing is neat."
+],
+"woman": [
+"Which way up does it stand? I must know.",
+"Let me carry the relic. I do not drop things.",
+"My first mistress owned old things. I chipped none."
+]
+},
+"week/A rare recruit": {
+"man": [
+"Somebody that good notices everything. I am nervous.",
+"They must not see one thing out of place.",
+"If they join us, let me serve them."
+],
+"woman": [
+"Nobody is to slouch while they decide.",
+"I wish to watch them work. Once, closely.",
+"Have they a room? I will air the best one."
+]
+},
+"week/A rare captive": {
+"man": [
+"So much skill, and they were caught. Like me.",
+"I will bring that captive's meals myself. No mistakes.",
+"Somebody so gifted should not sleep on straw."
+],
+"woman": [
+"Do I bow to this captive? Nobody has said.",
+"I was told my price once. It was not that.",
+"Such skill, in a cage. It unsettles me."
+]
+},
+"week/A rare relic": {
+"man": [
+"I bowed to it. Nobody had ordered me to.",
+"Nobody breathes on it. Thank you.",
+"My heart is racing, master. It is only the relic."
+],
+"woman": [
+"Gloves, everyone. I insist.",
+"I stood looking at it. I was idle. I apologise.",
+"I have dusted treasures. None came near this."
+]
+},
+"week/I'm new here | A thrall's first week": {
+"man": [
+"One week served. Was it satisfactory, master?",
+"They tease me for folding my blanket. I continue.",
+"I have learned who takes honey and who does not."
+],
+"woman": [
+"Which of my faults do I correct first?",
+"I know everybody's footsteps now. It is done.",
+"My first days are complete. No complaints were received."
+]
+},
+"week/Somebody joined us": {
+"man": [
+"Newcomer, call and I come. Day or night.",
+"One more for supper. I have adjusted the count.",
+"Is the newcomer settled? I can ask again at noon."
+],
+"woman": [
+"Welcome. I have practised saying your name.",
+"Does the newcomer rise early? I do hope so.",
+"The new one greeted me first. I was unprepared."
+]
+},
+"week/Somebody became a thrall": {
+"man": [
+"If the new thrall makes mistakes, I will cover them.",
+"There is one more of us. I straightened my back.",
+"I will not correct the new thrall today. Tomorrow, gently."
+],
+"woman": [
+"New thrall, walk behind me. Copy everything.",
+"My first night as a thrall, I stood until dawn.",
+"Another thrall. I will teach them the morning order."
+]
+},
+"week/Somebody left us": {
+"man": [
+"They had had enough. I missed every sign.",
+"Was the service poor, master? Is that why they left?",
+"They left. I knew how they took their tea."
+],
+"woman": [
+"They left without being dismissed. I could not.",
+"Their duties are covered. I saw to it at once.",
+"How does one decide one has had enough?"
+]
+},
+"week/You sent somebody away": {
+"man": [
+"Is there a fault in me too, master?",
+"I still announce their name by habit. Forgive me.",
+"Sent away for good... I would not know where to go."
+],
+"woman": [
+"Dismissed... That word still turns my stomach.",
+"If I ever fail you, master, tell me first.",
+"I stood straight as they went. They deserved that."
+]
+},
+"week/Somebody was sold | A thrall or captive": {
+"man": [
+"One of us was sold. I could not eat.",
+"At my sale, they only checked my teeth.",
+"I hope somebody packed their things neatly."
+],
+"woman": [
+"Sold... I checked my own work twice tonight.",
+"Was their work at fault? I must know.",
+"I was sold once. I did not look back."
+]
+},
+"week/Somebody escaped": {
+"man": [
+"I could have run too. I made the beds.",
+"I set out their supper. Nobody came for it.",
+"I was teaching them to bow. They were improving."
+],
+"woman": [
+"One is missing, master. I counted again.",
+"Where does one go, with nobody giving orders?",
+"They ran. My feet would not know how."
+]
+},
+"week/Torv and I are friends": {
+"man": [
+"{n} teases me about my bow. I rather like it.",
+"{n}, I hear friends argue. When do we begin?",
+"{n} calls me by my name. I answer faster."
+],
+"woman": [
+"{n} tells me to stand at ease. I am trying.",
+"{n}, friendship was not in my lessons. Correct me.",
+"{n} saw me make a mistake. They stayed."
+]
+},
+"week/Torv is my best friend": {
+"man": [
+"{n}, with you I may slouch.",
+"Others call me the statue. {n} never does.",
+"I made a mistake before {n}. Neither of us reported it."
+],
+"woman": [
+"Sit with me, {n}. The work is done.",
+"I laughed aloud with {n}. I did not cover it.",
+"{n} is my best friend. I have never announced one."
+]
+},
+"week/Torv is my rival": {
+"man": [
+"Inspect my work, {n}. Find one fault.",
+"I rise an hour before {n} now.",
+"Whose work is neater, master? Mine or {n}'s?"
+],
+"woman": [
+"I was always the best pupil. Then came {n}.",
+"I will surpass {n}. It is decided.",
+"They praise {n}. I practise until dark."
+]
+},
+"week/Torv is my enemy": {
+"man": [
+"{n} receives perfect courtesy from me. Nothing more.",
+"I bow to {n}. My teeth are clenched.",
+"Must I serve beside {n}? Then I will."
+],
+"woman": [
+"{n} snaps fingers at me. I despise it.",
+"I was taught patience. {n} has used it all.",
+"Please give {n} and me separate duties."
+]
+},
+"week/Torv and I drifted apart": {
+"man": [
+"Did I neglect something, {n}? Tell me.",
+"{n} thanks me so politely now. It used to be laughter.",
+"I still keep an hour free for {n}."
+],
+"woman": [
+"{n} calls me reliable now. I used to be a friend.",
+"We pass so smoothly now, {n}.",
+"I know how {n} takes tea. Nothing newer."
+]
+},
+"week/Torv and I made peace": {
+"man": [
+"Your apology is accepted, {n}. Was mine correct?",
+"I rehearsed my apology to {n} nine times.",
+"I was stiff with {n}. I was hurt, not angry."
+],
+"woman": [
+"It is settled, {n}. I am so relieved.",
+"Tomorrow I will greet {n} properly. And warmly.",
+"I should have spoken first, {n}. I was proud."
+]
+},
+"week/Torv and I are in love": {
+"man": [
+"{n} loves me. No lesson covered this.",
+"My hands shook for {n}. They never shake.",
+"Kissing {n} made me late. I am not sorry."
+],
+"woman": [
+"I am {n}'s sweetheart. Kindly inform everyone.",
+"My heart is out of step, {n}.",
+"Kiss me again, {n}. At once, please."
+]
+},
+"week/Torv and I are in trouble | A couple who quarrel": {
+"man": [
+"{n} says I obey when I should answer.",
+"Tell me my fault, {n}. I will correct it.",
+"I agreed with {n} immediately. That was wrong, apparently."
+],
+"woman": [
+"I am not cold, {n}. I am careful.",
+"{n} wanted to see me cry. I hid it.",
+"How do other couples mend this, {n}?"
+]
+},
+"week/Torv and I broke up": {
+"man": [
+"Give me extra work, master. {n} has left me.",
+"Where did I fail {n}? I checked everything.",
+"{n} said I never stopped standing to attention."
+],
+"woman": [
+"I will weep for {n} tonight. Not on duty.",
+"{n} left, saying I would manage. I am not managing.",
+"I loved you properly, {n}."
+]
+},
+"week/Torv and I are together again": {
+"man": [
+"This time, {n}, I will admit when I am sad.",
+"Reconciled with {n}. Kindly excuse my smile.",
+"Your place beside me was kept, {n}."
+],
+"woman": [
+"Welcome back to me, {n}.",
+"I practised living without {n}. I did it poorly.",
+"Take my hand again, {n}. Let them all see."
+]
+},
+"week/Torv is my family | They find out": {
+"man": [
+"How does one address family, {n}? I never learned.",
+"I memorised forty noble families. Never mine. Never {n}.",
+"You are my blood, {n}. Ask anything of me."
+],
+"woman": [
+"Family does not bow, {n}. Come here.",
+"I will learn everything about you, {n}. Begin anywhere.",
+"{n}, do I stand like our people? Tell me."
+]
+},
+"week/My family is in our cage | Kin taken captive": {
+"man": [
+"That captive is my family, master. Be gentle.",
+"My family is in the cage. May I bring blankets?",
+"Let me carry my family's meals in there."
+],
+"woman": [
+"I know cells. Let me help my family settle.",
+"Please, who guards my family tonight?",
+"My family is caged here. My hands are shaking."
+]
+},
+"week/The week's news | An event": {
+"man": [
+"Are there new orders, after all that?",
+"Nobody drilled me for days like these.",
+"My face stayed still throughout. It was difficult."
+],
+"woman": [
+"No week should surprise me. This one did.",
+"Most irregular, this week.",
+"Should anything change in my duties now? Please advise."
+]
+},
+"week/A long event is over": {
+"man": [
+"It is over. May I loosen my shoulders?",
+"Finished at last. The usual order will be restored.",
+"After so long, what are my usual hours?"
+],
+"woman": [
+"Weeks of it, and I was never late.",
+"It has ended. Now I notice my tired feet.",
+"So quiet, now it is over. What needs doing?"
+]
+},
+"week/Spring comes": {
+"man": [
+"Spring has arrived, master. Precisely when I expected it.",
+"Mud season. I will watch all your boots.",
+"We drilled barefoot on spring grass. I miss it."
+],
+"woman": [
+"May I walk the yard? It is spring.",
+"Spring makes me hum. I will hum quietly.",
+"At home, I picked primroses every spring. In even bunches."
+]
+},
+"week/Summer comes": {
+"man": [
+"Cold water will reach you before you ask.",
+"It is summer. I will not be seen to sweat.",
+"My old teacher fainted in summer. I did not."
+],
+"woman": [
+"Summer. The milk must go somewhere cool. At once.",
+"At home I swam all summer. In very straight lines.",
+"Such heat. I will walk slower. Slightly."
+]
+},
+"week/Autumn comes": {
+"man": [
+"Autumn. The lamps will be lit an hour earlier.",
+"Is the firewood counted? I will count it again.",
+"At harvest they let us walk out of step."
+],
+"woman": [
+"Every autumn, they chose me to lead the dance.",
+"Autumn is here. Are the roofs sound?",
+"The apples must be sorted. At once."
+]
+},
+"week/Winter comes": {
+"man": [
+"Your fire will be lit before you wake.",
+"Shivering is poor form. I am trying, master.",
+"Snow. We practised bowing in it, for hours."
+],
+"woman": [
+"Ice on the steps. Take my arm.",
+"Does anyone lack gloves? Speak up, please.",
+"The cells are cold in winter. May I have straw?"
+]
+},
+"paper/Goods came in": {
+"man": [
+"People expect me to lift. I would rather list.",
+"Whom do we thank? I will draft the letter.",
+"Unpaid for? Handle it just as carefully."
+],
+"woman": [
+"A shelf is cleared. The labels face forward.",
+"Such luck makes me uneasy. I prefer orders.",
+"We were never sent extra. I hardly know the procedure."
+]
+},
+"paper/Goods stolen or spoiled": {
+"man": [
+"The list is wrong now. I cannot bear it.",
+"Forgive me, master. I heard nothing amiss.",
+"Close up the gap on that shelf."
+],
+"woman": [
+"A loss is reported within the hour. Was it?",
+"At my old house, we all stood until someone confessed.",
+"Replacements, at once. Tell me whom to ask."
+]
+},
+"paper/Gold came in": {
+"man": [
+"Stacked in tens, master. It is done.",
+"Unexpected, but most welcome.",
+"Might a little go towards better lamp oil?"
+],
+"woman": [
+"Gold nobody planned for. What are your orders?",
+"Lock it away, then check the lock.",
+"I am very pleased. I am told it never shows."
+]
+},
+"paper/Gold stolen": {
+"man": [
+"The accounts no longer balance. I feel ill.",
+"Economies begin at once. Take my candle.",
+"At my old post, we recounted until dawn."
+],
+"woman": [
+"That gold was in our care. I am ashamed.",
+"Change the locks, at once.",
+"When gold went missing, they always searched the maids."
+]
+},
+"paper/A building does well": {
+"man": [
+"Exemplary. I would like to inspect it.",
+"More baskets for that workshop, at once.",
+"Who arranged their tools? I wish to learn."
+],
+"woman": [
+"Somebody there tidies as they go. I can tell.",
+"Tell them it was noticed. That matters.",
+"No wasted movement. I admire that."
+]
+},
+"paper/A building does badly": {
+"man": [
+"Do they keep a timetable? They need one.",
+"Such a week would cost me my sleep.",
+"Clear the benches. Begin again."
+],
+"woman": [
+"Has anybody oiled the hinges in there?",
+"Say the word. I will give up my rest hour.",
+"It hurts me to hear it."
+]
+},
+"paper/Somebody works better": {
+"man": [
+"Faultless. I know what that costs a person.",
+"A rival, at last. Good.",
+"May I observe them? I will not speak."
+],
+"woman": [
+"I applauded. Two claps, evenly spaced.",
+"Let nobody interrupt them. I will guard the door.",
+"I am jealous. Forgive me, it will pass."
+]
+},
+"paper/Somebody works worse": {
+"man": [
+"Check their grip. It is usually the grip.",
+"I had one poor week, at nineteen. I still blush.",
+"Do not let them see you notice."
+],
+"woman": [
+"Have they slept? Ask that, then correct them.",
+"I would have been sent to bed without supper.",
+"I will go over it with them, slowly."
+]
+},
+"paper/A whole group works better": {
+"man": [
+"Finally, a company that keeps time!",
+"Hold that rhythm, everyone. Exactly so.",
+"The other footmen called me a clock. Look at us."
+],
+"woman": [
+"We were twelve maids, and we moved like that.",
+"Nobody ordered them to? Remarkable.",
+"Water and clean towels for them all, at once."
+]
+},
+"paper/A whole group works worse": {
+"man": [
+"Backs straight, everyone. It does help.",
+"Yes, master. I will wake them earlier.",
+"So much left half finished. It pains me."
+],
+"woman": [
+"Open the windows. Stale air makes people slow.",
+"Am I the only one still keeping time?",
+"I will cover the gaps. Tell me where."
+]
+},
+"paper/Something is free this week | A need costs nothing": {
+"man": [
+"No charge does not mean no manners.",
+"I will take my portion last, as is proper.",
+"Nothing owed. What a beautiful column that makes."
+],
+"woman": [
+"Use it neatly, all of you. Free or not.",
+"Then may I have a full portion? Only this week.",
+"I will see that the shy ones get theirs."
+]
+},
+"paper/We use less this week": {
+"man": [
+"Precisely measured, nothing spilled. I am content.",
+"Who has been so careful? My compliments.",
+"Yes, master. Not a crumb wasted."
+],
+"woman": [
+"The shelves are staying tidy. What a relief.",
+"I scraped out the jars. It adds up.",
+"Less used, and nobody complained? I am impressed."
+]
+},
+"paper/We use more this week": {
+"man": [
+"I will measure the portions myself, at once.",
+"Was it my hand that poured too much?",
+"This is not what we planned for."
+],
+"woman": [
+"Smaller jugs. People fill whatever they are given.",
+"That was meant to last. I feel quite unwell.",
+"Order more now, not when we run out."
+]
+},
+"paper/Quests pay better": {
+"man": [
+"At that price, the squad must look immaculate.",
+"They pay well, so arrive early.",
+"I would be honoured to carry the purse home."
+],
+"woman": [
+"Take me, master. I am worth that price.",
+"Read the terms twice, then accept.",
+"Go while they are paying. I will pack at once."
+]
+},
+"paper/Quests pay worse": {
+"man": [
+"The work will be just as exact, master.",
+"Every candle stub is being saved, master. I have begun.",
+"If more jobs are needed, wake me first."
+],
+"woman": [
+"Did somebody complain of us? Tell me exactly.",
+"I find it insulting. I will say nothing, of course.",
+"Accept with a straight face. I can show you."
+]
+},
+"paper/Harder enemies, richer loot": {
+"man": [
+"Extra sacks are folded, for whatever you win.",
+"Return unharmed, master. I ask nothing else.",
+"Check your buckles. Then let me check them."
+],
+"woman": [
+"Rehearse the retreat too. Nobody ever does.",
+"Take me, master. I do not flinch.",
+"Bring back plenty. I have made room."
+]
+},
+"paper/The squad starts out weak | Fog, bad air, no sleep": {
+"man": [
+"Boots off. Feet in warm water. At once.",
+"Who let them stay up? I would like a word.",
+"I never yawn on duty. Send me."
+],
+"woman": [
+"Postpone the departure. I will write to the client.",
+"I know that tiredness. Eat something salty.",
+"Send them to bed. I will wake them myself."
+]
+},
+"paper/A useful gift | A potion or something to learn from": {
+"man": [
+"It will be kept spotless. You have my word.",
+"Where does it belong? It must have a place.",
+"A useful gift. Somebody was properly brought up."
+],
+"woman": [
+"Are there instructions? I will read them twice.",
+"May I practise with it tonight? I dislike fumbling.",
+"I only ever learned to carry gifts in. How strange."
+]
+},
+"paper/Somebody learned a lot": {
+"man": [
+"All that, and no ruler across the knuckles?",
+"Commend them aloud, master. Nobody did, with me.",
+"Excellent. Test them again at dawn."
+],
+"woman": [
+"Show me one thing you know now. Exactly.",
+"I stood straighter when I heard. I am proud.",
+"Write it all down while it is fresh."
+]
+},
+"paper/A lesson went faster": {
+"man": [
+"Ahead of schedule. How satisfying.",
+"Quick, yes. Is it also exact?",
+"The timetable is corrected. It is done."
+],
+"woman": [
+"Early? I approve of early.",
+"Bring the next lesson forward, at once.",
+"Do not skip the dull parts. I will check."
+]
+},
+"paper/A stranger at the gate | A recruit": {
+"man": [
+"A bed can be made up at once.",
+"Show me how they lace their boots. I will know.",
+"Are they punctual? Do ask them that."
+],
+"woman": [
+"I will show them in. Give me one minute.",
+"What name do they go by? I must announce them properly.",
+"They will need the house rules. I know all forty."
+]
+},
+"paper/New captives": {
+"man": [
+"I will teach them how you like things.",
+"They will hate the early bell. I did.",
+"Tell them when meals are. It steadies a person."
+],
+"woman": [
+"Nobody explained anything to me. I will explain.",
+"They may shout. I will not take offence.",
+"My second morning here, I folded my blanket. It helped."
+]
+},
+"paper/An old thing turned up | A relic": {
+"man": [
+"Has it a proper title? I would use it.",
+"Bare hands off, everyone. Gloves only.",
+"One lowers one's voice near such a thing."
+],
+"woman": [
+"How was it kept so long? I must know.",
+"My teacher would have made me bow to it.",
+"I will learn the correct way to dust it."
+]
+},
+"paper/A box turned up | A lootbox": {
+"man": [
+"Where is it to be set down, master?",
+"A closed box. My hands are behind my back.",
+"Curiosity was drilled out of me. Mostly."
+],
+"woman": [
+"Which way up does it go? I will not guess.",
+"They tested me with a closed box. I passed.",
+"It will be guarded. At once."
+]
+},
+"paper/People came to join us": {
+"man": [
+"Name, trade, then bow. In that order, newcomers.",
+"Have they been given water, master?",
+"How many more at supper? I need the number."
+],
+"woman": [
+"Stand straight, newcomers. You are being seen.",
+"I will know every name by nightfall.",
+"If they stay, their beds will be perfect."
+]
+},
+"paper/A captive may escape": {
+"man": [
+"They did not ask me along. They know better.",
+"Captive, your place is here. Resume it.",
+"Count us twice tonight, master."
+],
+"woman": [
+"It is not I, master. My cell is in order.",
+"I am ashamed for our whole row.",
+"Were my door left open, I would report it."
+]
+},
+"paper/Captives obey better": {
+"man": [
+"Captives, I am proud of you. That is all.",
+"Quiet after lights out. Splendid.",
+"The supper bowls came back stacked. I was quite moved."
+],
+"woman": [
+"At last, the cells are fit for inspection.",
+"Very good, captives. Backs straight.",
+"I showed them how to stand. They copied me."
+]
+},
+"paper/Captives obey worse": {
+"man": [
+"They mimic my voice. I do not react.",
+"Captives, that is enough. Sit.",
+"Shouting after lights out. It pains me."
+],
+"woman": [
+"Such noise. I apologise for all of us.",
+"Put me beside the worst one. I am patient.",
+"My own conduct was correct. I want that known."
+]
+},
+"paper/A faction likes us more": {
+"man": [
+"Do they greet with the right hand or the left?",
+"Reply today, master. A late thank you is rude.",
+"Respect from a great land. Nobody slouch now."
+],
+"woman": [
+"Was it our manners? I do hope so.",
+"Well earned, master.",
+"If their envoys visit, they will find no fault."
+]
+},
+"paper/A faction likes us less": {
+"man": [
+"Where did we slip? I must know.",
+"A great land is displeased. My stomach hurts.",
+"Be twice as polite to their people, everyone."
+],
+"woman": [
+"Was it my service? Correct me at once.",
+"Somebody forgot their manners. It was not I.",
+"I can kneel to them, if it helps."
+]
+},
+"paper/Factions at war": {
+"man": [
+"My old drill partners will be marching in that.",
+"Is the night watch doubled, master?",
+"May it end quickly."
+],
+"woman": [
+"If both send envoys, seat them well apart.",
+"I will count our stores at once.",
+"Two great lands, and no discipline in either."
+]
+},
+"paper/Everybody is in a good mood": {
+"man": [
+"What did we do right? Let us repeat it.",
+"I am happy. Reporting it, as I should.",
+"Laughter in the corridor. No complaint from me."
+],
+"woman": [
+"I smiled at my work. It will not recur.",
+"Somebody thanked me on the stairs. I stood straighter.",
+"Keep this up, everyone. It is very good."
+]
+},
+"paper/Everybody is in a bad mood": {
+"man": [
+"Supper must be exactly on time. It helps people.",
+"Who needs an errand run? I am quick.",
+"Is there a fault I can mend?"
+],
+"woman": [
+"Chins up, everyone. At once.",
+"I will work more quietly until it passes.",
+"Be short with me, if it helps. I can bear it."
+]
+},
+"paper/The thralls are afraid": {
+"man": [
+"Did we displease you, master?",
+"They look to me, and I am frightened too.",
+"I was sick at dawn. It is cleaned up."
+],
+"woman": [
+"Stand behind me, thralls. All of you.",
+"My hands shook at work. Forgive me.",
+"Give us clear orders, master. They calm us."
+]
+},
+"paper/The thralls are calm": {
+"man": [
+"I dropped a spoon. My heart stayed calm.",
+"Nobody jumps at the bell now. Excellent.",
+"Whatever you changed, master, kindly keep it."
+],
+"woman": [
+"My hands are perfectly steady again.",
+"I slept until the bell. I never do.",
+"Thank you, master. We work better unafraid."
+]
+},
+"paper/Two became close": {
+"man": [
+"Should I announce them together from now on?",
+"Congratulations, both of you. Sincerely.",
+"Side by side at table, then. I approve."
+],
+"woman": [
+"I will knock before entering. Always.",
+"Do they walk in step yet? They will.",
+"I had a friend in training. We never spoke."
+]
+},
+"paper/Two are quarrelling": {
+"man": [
+"Apologise in turn. The elder first.",
+"We settled this by running laps, in my training hall.",
+"They each wanted my opinion. I gave none."
+],
+"woman": [
+"Lower your voices, both of you.",
+"Raised voices still make me check my work.",
+"Seat them apart at supper. I will see to it."
+]
+},
+"paper/A wedding": {
+"man": [
+"I caught the flowers by reflex. What now?",
+"Not one foot stumbled. Beautiful.",
+"I held the door for them. My proudest moment yet."
+],
+"woman": [
+"I wept. Silently, and facing the wall.",
+"It is done, and done properly.",
+"I practised the wedding bow for days. Worth it."
+]
+},
+"paper/An extra quest": {
+"man": [
+"How soon do they expect us? I dislike lateness.",
+"Extra duty? Gladly.",
+"They say I march too fast. Use that, master."
+],
+"woman": [
+"One more? At once.",
+"Take me, master. I will not slow you.",
+"The week was planned. I will plan it again."
+]
+},
+"paper/Good news about me | It happened to them": {
+"man": [
+"I am blushing. Kindly look elsewhere.",
+"I allowed myself one small jump. Alone.",
+"That is my name. Spelled properly, too."
+],
+"woman": [
+"I did only what was correct.",
+"My teachers called me adequate. They should read this.",
+"Thank you. I will do better still."
+]
+},
+"paper/Bad news about me | It happened to them": {
+"man": [
+"It is accurate. I am sorry, master.",
+"Give me extra drill. I ask for it.",
+"The guards were kind about it. That was worse."
+],
+"woman": [
+"My teachers must never see this page.",
+"I will be perfect again by morning.",
+"Please do not pity me. I prefer a scolding."
+]
+},
+"paper/Good news | Anything else": {
+"man": [
+"Splendid news. My heels clicked by themselves.",
+"Congratulations, master. You earned this.",
+"Could it be announced at supper? Loudly?"
+],
+"woman": [
+"Excellent. Permission to smile?",
+"I will see that everyone hears of it. At once.",
+"This pleases me. I will work faster."
+]
+},
+"paper/Bad news | Anything else": {
+"man": [
+"Forgive me. I dropped a spoon when I heard.",
+"Permit me to stay awake tonight, in case you call.",
+"Do you wish to be left alone, master? I can arrange it."
+],
+"woman": [
+"I read it standing. My knees were not correct.",
+"Orders, master. Any orders.",
+"My work will not slip because of this."
+]
+}
+},
+"own": {
+"Nature": {
+"man": {
+"You look in on them | On their own page": [
+"Nothing has wilted. I would have reported it.",
+"The herbs are sorted and labelled, master.",
+"Do you wish to inspect the garden? It is weeded."
+],
+"Everyday remark | Now and then, in the fort": [
+"Soil under one fingernail. Unacceptable.",
+"My old teacher checked my carrots with a ruler."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. The beds will have clean edges.",
+"Will it be herbs or cabbages, master?",
+"The tools will be oiled after use."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The watering instructions are written out. I can go.",
+"The seedlings are covered. Nothing keeps me here.",
+"May I bring you a report on their soil?"
+],
+"Given a relic | They get it to wear or use": [
+"These hands move seedlings. They will not drop it.",
+"I would like to set fresh lavender beside it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Welcome. The seed count is correct, to the bean.",
+"If frost comes, the straw is ready.",
+"Forgive me. You find me without my planting list."
+],
+"Everyday remark | Now and then, in the fort": [
+"One crooked row. I will not sleep.",
+"They say I scold the beans. I correct them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"How many mouths? I will sow to the number.",
+"Certainly. Seedlings do well with punctual people.",
+"No weed will see a second morning."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Nettles, thorns, bog. None will delay me.",
+"If we sleep outdoors, I will find dry ground.",
+"My garden gate is latched. I am ready."
+],
+"Given a relic | They get it to wear or use": [
+"No damp, no strong sun. It will be safe.",
+"It has outlasted whole orchards. I will stand straighter."
+]
+}
+},
+"Athletics": {
+"man": {
+"You look in on them | On their own page": [
+"The water buckets are full. Not a drop spilled.",
+"My back is straight, master. It always is.",
+"I stretch at dawn. Nobody has to wake me."
+],
+"Everyday remark | Now and then, in the fort": [
+"I was breathing hard on the ladder. Disgraceful.",
+"Full load, all the stairs, not one creak."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. The logs will be equal in length.",
+"The woodpile will stand straight as a wall.",
+"What is the heaviest load? I wish to prepare."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Set any pace you like. I will keep it.",
+"Is there climbing? I would enjoy climbing.",
+"At once. My pack is already balanced."
+],
+"Given a relic | They get it to wear or use": [
+"It will not slip. My grip has never failed.",
+"People gave me loads to carry. Never a gift."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You need not climb the stairs. Send for me.",
+"I am fit for duty. Do not doubt it.",
+"My pulse is steady. You may count it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Sixty breaths around the wall. Yesterday, sixty-one.",
+"I stumbled. Nobody saw. I know."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"It will be finished sooner than you ask.",
+"Good. An idle day makes my legs ache.",
+"Yes, master. Nobody will find me leaning on a broom."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If a message must go, I am your runner.",
+"Very good. I ate light and slept early.",
+"I will be there early. I always am."
+],
+"Given a relic | They get it to wear or use": [
+"My old house gave its runners water. Never this.",
+"This makes me want to run laps. Forgive me."
+]
+}
+},
+"Cooking": {
+"man": {
+"You look in on them | On their own page": [
+"The knives are sharp. The pots are scoured.",
+"Do you prefer less salt, master? I must know.",
+"Dinner will be punctual. You have my word."
+],
+"Everyday remark | Now and then, in the fort": [
+"A lump in the porridge. I am ashamed.",
+"Dough needs watching. I count the minutes."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. Hot plates, hot food, no waiting.",
+"The kitchen. I hoped you would say it.",
+"No bowl will go out with a dirty rim."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Meals will be punctual, even in a ditch.",
+"At once. The salt is wrapped against the damp.",
+"My broth recipe is pinned up. They must follow it."
+],
+"Given a relic | They get it to wear or use": [
+"Usually I carry the fine things in. This is mine?",
+"It will be polished before the silver, master."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"The bread rises at four. So do I.",
+"Nothing has burned. Nothing will.",
+"The spice jars are labelled. All of them."
+],
+"Everyday remark | Now and then, in the fort": [
+"They say my soup tastes strict. What does that mean?",
+"I tasted it nine times. It wanted thyme."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Certainly. The bread will be out by dawn.",
+"Good. A cold kitchen makes me uneasy.",
+"Thank you. No pot will go unwatched."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Wet wood will not stop supper. Rely on me.",
+"How many days? I will measure the flour.",
+"As you wish. My small pan is already wrapped."
+],
+"Given a relic | They get it to wear or use": [
+"No steam, no grease. It will be safe with me.",
+"My last house gave me leftovers. Never this."
+]
+}
+},
+"Crafting": {
+"man": {
+"You look in on them | On their own page": [
+"My chisels are laid out by size, master.",
+"The sawdust is swept. You may inspect.",
+"Good day. The rope is coiled, all clockwise."
+],
+"Everyday remark | Now and then, in the fort": [
+"A hair too short. I cut a new one.",
+"My teacher ran silk over my planks. No snags."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. No joint will show a gap.",
+"Good. I missed the smell of fresh shavings.",
+"My saw cuts straight. You will be satisfied."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My knots do not slip. Rely on them.",
+"If there is a bridge, I will test it.",
+"At once. The rope is coiled and dry."
+],
+"Given a relic | They get it to wear or use": [
+"May I study how it was made?",
+"No scratch will come to it. I swear it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"The pegs are cut. Ten spare, as always.",
+"Test any chair you like. I have.",
+"Good day. The glue is dry. You may touch."
+],
+"Everyday remark | Now and then, in the fort": [
+"A knot in the pine. I should have seen it.",
+"They sit sideways on my benches. Benches face forward."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes, master. The grain will run true.",
+"Understood. Each knot will match the one before.",
+"What length of rope do you require?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"A broken wheel will cost us no time.",
+"It is done. My hatchet is honed and wrapped.",
+"Spare pegs, twine and wax. All counted."
+],
+"Given a relic | They get it to wear or use": [
+"My own work looks careless beside this.",
+"May I keep it near my workbench? It will correct me."
+]
+}
+},
+"Tailoring": {
+"man": {
+"You look in on them | On their own page": [
+"Is something torn? Give it to me at once.",
+"The needles are counted. None is missing.",
+"Your spare shirts are pressed, master."
+],
+"Everyday remark | Now and then, in the fort": [
+"That stitch was crooked. It is gone now.",
+"They tug at my hems to test me. The hems hold."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. I will begin with the socks.",
+"Thank you, master. My fingers were stiff without a needle.",
+"Is there a mending pile? There will not be."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will it be cold there? I can line gloves.",
+"My needle case is full. I can leave.",
+"Do they dress formally there? I would match them."
+],
+"Given a relic | They get it to wear or use": [
+"My best linen will go under it.",
+"It is perfect. I would not dare alter it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"The thread is wound by colour. Ask for any.",
+"I know your measurements by heart. Tell me if they change.",
+"You have caught me without my thimble. Forgive me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Twelve stitches to the inch. Eleven is laziness.",
+"They bring me trousers unwashed. I have posted a rule."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes, master. Seams straight, knots hidden.",
+"It will be neat on the inside as well.",
+"May I sit by the window? Dark cloth needs light."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If a strap breaks, I need two minutes.",
+"I have waxed the seams. Let it rain.",
+"I can close a wound as neatly as a hem."
+],
+"Given a relic | They get it to wear or use": [
+"No moth will come near it. I guarantee it.",
+"I must sit down. No. I will stand. Thank you."
+]
+}
+},
+"Mining": {
+"man": {
+"You look in on them | On their own page": [
+"I have widened the passage for you, master.",
+"Does the digging disturb your sleep? I will muffle it.",
+"Your ore is sorted by size."
+],
+"Everyday remark | Now and then, in the fort": [
+"Sweep the tunnel, then leave it. Always.",
+"Wet stone rings lower. I correct my grip."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes, master. How deep do you wish it?",
+"Understood. I go down before the others wake.",
+"For anything old and buried, I will use the brush."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I will hear it if a floor is hollow.",
+"Should a roof give way, I will hold it.",
+"My lamp is trimmed. It burns nine hours."
+],
+"Given a relic | They get it to wear or use": [
+"May I fetch a lamp? I must see it properly.",
+"I carry ore. I was never trusted with treasure."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Do you require stone, master, or ore?",
+"My pick is sharp. My lamp is trimmed.",
+"Is there any fault in my digging? I will mend it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Eleven strokes, then breathe. Never twelve.",
+"A crooked tunnel would keep me awake."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"It will be done properly, down to the last bucket.",
+"Understood. The tunnel will be swept each evening.",
+"Where should the loose earth go? I dislike heaps."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I will count my steps, there and back.",
+"Yes, master. I can open a wall quietly.",
+"May I bring the small hammer? It is spotless."
+],
+"Given a relic | They get it to wear or use": [
+"You trust me with this? My hands are steady.",
+"It will never see dust again, master."
+]
+}
+},
+"Artistry": {
+"man": {
+"You look in on them | On their own page": [
+"Is there a tune you dislike? I will forget it.",
+"Good day, master. My voice is in order.",
+"I am learning the song you like."
+],
+"Everyday remark | Now and then, in the fort": [
+"Rinse the brush until the water stays clear.",
+"I did the lifting. I never dropped a partner."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes, master. Do they prefer merry or solemn?",
+"Nobody will yawn. I will watch for it.",
+"Understood. I will trim my brushes and my nails."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I will remember every colour there, exactly.",
+"Should they want music, I have chosen the short pieces.",
+"Yes, master. I know six kinds of bow."
+],
+"Given a relic | They get it to wear or use": [
+"The light must fall on it from the left.",
+"I will practise holding it until it looks natural."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I know forty songs. Choose one, master.",
+"Sit, if you wish. I will sing softly.",
+"My strings are tuned. I checked them twice."
+],
+"Everyday remark | Now and then, in the fort": [
+"Scales first. Breakfast after.",
+"Guests praise my smile. I practised the footwork."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"It is an honour. The first piece is already chosen.",
+"How long should a song last? I will be exact.",
+"Then I must practise. Nobody will hear a mistake."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My steps are silent, master. Dancing taught me that.",
+"I can sing a guard to sleep, if ordered.",
+"I am ready. My strings are packed in wool."
+],
+"Given a relic | They get it to wear or use": [
+"This deserves a deeper bow than I know.",
+"I... I had no speech ready for this."
+]
+}
+},
+"Negotiation": {
+"man": {
+"You look in on them | On their own page": [
+"Candles are dearer this month, master. I have objected.",
+"Have you a letter to answer? I write plainly.",
+"I have the wool prices, if you want them."
+],
+"Everyday remark | Now and then, in the fort": [
+"A handshake lasts two breaths. Three is begging.",
+"I weigh the coins, even when friends pay."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I will remember what each one drinks.",
+"Understood. I listen more than I speak.",
+"Is there a guest I must never contradict?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What may I promise on your behalf, master?",
+"I carry no opinions. Only yours.",
+"You will have a receipt for every coin spent."
+],
+"Given a relic | They get it to wear or use": [
+"I have nothing of equal worth to offer.",
+"Gifts were never in my lessons. Thank you."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You came yourself. Others would have sent a clerk.",
+"Is a merchant troubling you? I will write to them.",
+"Every price is in my head, master. Ask."
+],
+"Everyday remark | Now and then, in the fort": [
+"Merchants flatter me first. I let them finish, then begin.",
+"A smudged contract is a disgrace. I copy mine twice."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Whose custom matters most? I will learn their tastes.",
+"Yes, master. No cup empty, no guest waiting.",
+"It will be done politely, and to the last coin."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What is my lowest price? I will not go under.",
+"I leave now. Lateness weakens a bargain.",
+"If they will talk, my words are ready."
+],
+"Given a relic | They get it to wear or use": [
+"I could price this, master. I never will.",
+"No terms? No signature? I am honoured."
+]
+}
+},
+"Leadership": {
+"man": {
+"You look in on them | On their own page": [
+"Do my orders carry too far? I can lower them.",
+"Are they quarrelling again? I will separate them.",
+"You have an order for me, I hope."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two were late this morning. I blame my instructions.",
+"Someone stood up straight when I passed. I approved."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes, master. Who among them tires soonest?",
+"I will correct them quietly, one by one.",
+"If I am the pupil, do not spare me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Even alone, I will march in step.",
+"Nobody beside me will go thirsty, master.",
+"I have cut my orders down to single words."
+],
+"Given a relic | They get it to wear or use": [
+"Who held it before me? I must equal them.",
+"You give this to me, over the others?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"My report is ready. It is short.",
+"You inspect in person. That is good for discipline.",
+"Do you want the others called? Ten breaths, no more."
+],
+"Everyday remark | Now and then, in the fort": [
+"Left foot first. I still dream it.",
+"I give an order one time. Quietly."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Very good. We begin at dawn, in straight lines.",
+"Teaching or learning, I will be early.",
+"Nobody praised me at drill. I will praise them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I am ready, master. I have memorised the road.",
+"If there is panic, I will speak slowly.",
+"I am told I walk fast. I will adjust."
+],
+"Given a relic | They get it to wear or use": [
+"I will carry it as I would a banner.",
+"Let the others see it. It will straighten their backs."
+]
+}
+},
+"Intimidation": {
+"man": {
+"You look in on them | On their own page": [
+"Come nearer, master. I am only strict with others.",
+"Forgive the frown. It takes a moment to put away.",
+"Do you want me behind you today? People listen better."
+],
+"Everyday remark | Now and then, in the fort": [
+"Heavy steps are a choice. Heel, pause, heel.",
+"Strangers hand me their purses. I return them, counted."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"We start with standing still. It is the hardest part.",
+"If my scowl has a fault, I will correct it.",
+"May I practise on the guards? With their permission."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"They will apologise before I have spoken.",
+"Yes, master. I have cleared my throat.",
+"Must I look friendly there? I have practised that too."
+],
+"Given a relic | They get it to wear or use": [
+"I am smiling, master. It may not show.",
+"This was given freely? I am not used to that."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Is somebody not listening to you? Give me the name.",
+"You may sit. I have softened my voice.",
+"Nobody will interrupt you here. I have seen to it."
+],
+"Everyday remark | Now and then, in the fort": [
+"One eyebrow. Anything more is wasteful.",
+"I never shout. My teacher considered it untidy."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Very good. The stare comes first, then the silence.",
+"It will be done properly. No shouting, no spitting.",
+"How frightened should people be? I will be exact."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I am ready. My coldest voice is prepared.",
+"I will be polite first. It frightens them more.",
+"One look will settle it, master."
+],
+"Given a relic | They get it to wear or use": [
+"My voice has gone small. This never happens.",
+"May I frighten somebody with it? Only slightly."
+]
+}
+},
+"Lore": {
+"man": {
+"You look in on them | On their own page": [
+"You are expected, master. Which book do you require?",
+"Was my last copy legible? I worry.",
+"Not one page creased in my care."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nine pages copied. No blots.",
+"Someone shelved a map among the poems. It is moved."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Understood. Shelved by age, then by author.",
+"Do you prefer black ink or brown?",
+"Pens cut, ink stirred. I begin now."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The maps are dry, folded and in order.",
+"Which tongue do they speak there? I must practise.",
+"You will receive a full written account, with dates."
+],
+"Given a relic | They get it to wear or use": [
+"Its age, its maker. You will know both by morning.",
+"It goes in the records tonight, in my best script."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Ask for any page. I know where it sits.",
+"Was I reciting aloud? That was careless.",
+"You find me between chapters. Command me."
+],
+"Everyday remark | Now and then, in the fort": [
+"A comma was missing. I slept badly.",
+"My tutor praised my brother's handwriting. Mine was straighter."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. Are the oldest books kept from the damp?",
+"Every copy will match, down to the smallest dot.",
+"Clean hands, straight back. The books may rely on me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Which customs do they keep there? I must not offend.",
+"Is there a library? I would need one hour.",
+"My notebook is ruled and ready. So am I."
+],
+"Given a relic | They get it to wear or use": [
+"Are there markings? They will be translated tonight.",
+"I know nothing of its history. I will correct that."
+]
+}
+},
+"Smithing": {
+"man": {
+"You look in on them | On their own page": [
+"Inspect any edge you like, master. I welcome it.",
+"Is your blade keen? Leave it with me.",
+"No tool of mine has ever rusted."
+],
+"Everyday remark | Now and then, in the fort": [
+"Forty nails, all one length. I measured.",
+"Who moved the tongs? They hang by size."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Understood. The coals will be lit by dawn.",
+"A crooked rivet goes back in the fire. Always.",
+"To the anvil, then. Thank you, master."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Not one buckle will fail on this road.",
+"If a blade chips, it is mended by nightfall.",
+"The forge is swept. Lead on."
+],
+"Given a relic | They get it to wear or use": [
+"Not a scratch will come to it. My word.",
+"For me? I... thank you. My voice is usually steadier."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Do you hear a loose hinge? I do.",
+"Your visit is welcome. Is anything broken?",
+"Nothing sharp is out of place."
+],
+"Everyday remark | Now and then, in the fort": [
+"One horseshoe sat crooked. I apologised to the horse.",
+"My hammer keeps time. People walk in step to it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. Every edge will be tested on paper.",
+"Metalwork. I could not ask for better orders.",
+"Hammer right, tongs left, sleeves tied. I begin."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it damp there? I must oil the iron.",
+"I touched the ashes. The forge is safely out.",
+"Every strap and rivet is checked. Send me."
+],
+"Given a relic | They get it to wear or use": [
+"Such patient work. I would change nothing.",
+"My hands are steady with hot iron. Not with this."
+]
+}
+},
+"Roguery": {
+"man": {
+"You look in on them | On their own page": [
+"Your step creaks, master. Mine does not.",
+"Do you require a lock opened? Or a secret kept?",
+"I dropped a card on Tuesday. It still troubles me."
+],
+"Everyday remark | Now and then, in the fort": [
+"The cards are counted, squared and put away.",
+"I learnt pockets on a coat of bells. Not one rang."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Understood. Which smile do the guests prefer?",
+"The trick will be flawless. So will the bow.",
+"My compliments are rehearsed. All sixty."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My picks are polished and laid out by size.",
+"Nobody will hear me arrive. Nor leave.",
+"If you need a lie told, I tell it neatly."
+],
+"Given a relic | They get it to wear or use": [
+"You give me this openly? I am... honoured.",
+"No thief will find it. I know where they look."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You came quietly. I am impressed.",
+"Your purse is untouched. You may count it.",
+"Do you wish to be amused? I know forty tricks."
+],
+"Everyday remark | Now and then, in the fort": [
+"My curtsey hides both hands. It took a year.",
+"My left hand is slower than my right. Unacceptable."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. Every glass filled, every guest flattered.",
+"Who is the most difficult guest? Give me that one.",
+"If there are pupils, they start with clean fingernails."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If a guard needs charming, I can blush on command.",
+"What you need fetched will be fetched. Quietly.",
+"Which door am I to use? Front or back?"
+],
+"Given a relic | They get it to wear or use": [
+"Nobody gives me valuables. They count them after I leave.",
+"No lock here is good enough. I'll fit another."
+]
+}
+},
+"Animal Handling": {
+"man": {
+"You look in on them | On their own page": [
+"The horses eat at six. Not a minute past.",
+"Is your horse behaving? Tell me if not.",
+"A goat disobeyed me this week. I am ashamed."
+],
+"Everyday remark | Now and then, in the fort": [
+"The dogs heel at one finger. I am proud.",
+"Straw on the path again. Swept."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"What are their names? I must address them properly.",
+"Even the strange ones will learn manners.",
+"No beast of yours goes to bed muddy."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The feeding hours are written on the stable door.",
+"If a horse bolts, it will come back to me.",
+"The cows have been told. I may leave."
+],
+"Given a relic | They get it to wear or use": [
+"No hoof or tooth will come near it.",
+"The dogs will be taught to walk around it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"All fed, all counted, all quiet.",
+"You walk calmly. Animals approve of that. So do I.",
+"Does any animal trouble you? I can correct it."
+],
+"Everyday remark | Now and then, in the fort": [
+"A hen was late to roost. We discussed it.",
+"Every mane lies on the right side. I insist."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do they have a bedtime? They do now.",
+"Let me see their hooves. Hooves show neglect.",
+"Animals. How good. I am calmest among them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What beasts live there? I must pack the right feed.",
+"At once. I have dried liver ready for any dogs.",
+"I shall go. Speak softly to the horses for me."
+],
+"Given a relic | They get it to wear or use": [
+"Does it want brushing, oiling or airing? Daily, I assume.",
+"Newborn foals are held this carefully. So is this."
+]
+}
+},
+"Doctor": {
+"man": {
+"You look in on them | On their own page": [
+"How many hours did you sleep, master? The honest number.",
+"The bandages are rolled, all to one width.",
+"Someone coughed last night. I counted until it stopped."
+],
+"Everyday remark | Now and then, in the fort": [
+"Medicine at noon means noon.",
+"Seven stitches, evenly spaced. I was pleased."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"No dose will be late. Not by a minute.",
+"The sickroom will be aired, scrubbed and quiet.",
+"Thank you. I sleep lightly. Let them call."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Should anyone bleed, I can bind it in one minute.",
+"My bag is in order. Lead on, master.",
+"The sick have their doses, labelled by the hour."
+],
+"Given a relic | They get it to wear or use": [
+"My pulse is quick. That is not like me.",
+"It will be kept as clean as my needles."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Is anyone hurt? Say so, and I get up.",
+"Are you eating at proper hours? I must ask.",
+"Every bottle is corked. Nothing is running low."
+],
+"Everyday remark | Now and then, in the fort": [
+"They confess everything while I bandage. I repeat nothing.",
+"Cold hands are rude. I warm mine for every patient."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. Nobody waits in pain on my watch.",
+"Who is worst? I go there directly.",
+"Measured twice, stirred slowly, never spilt. You can trust it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I carry my own bag, please. I know its weight.",
+"No wound there will surprise me. Send me.",
+"Needles boiled, thread waxed. I can leave."
+],
+"Given a relic | They get it to wear or use": [
+"Let me sit a moment. I am only happy.",
+"Patients give me thanks, sometimes apples. Never this."
+]
+}
+},
+"Alchemy": {
+"man": {
+"You look in on them | On their own page": [
+"Your visit honours my flasks, master.",
+"Nothing to report. The powders are dry.",
+"I have memorised nine more recipes. Examine me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Stir left, forty turns. Rest. Stir right.",
+"Somebody borrowed my funnel. It came back sticky."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At once. I know where the kettles hang.",
+"Hard soap or soft? I have mastered both.",
+"Thank you. A cold kettle shames me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My bench is spotless. I can leave it.",
+"Nothing I carry will explode early.",
+"My mixtures are labelled, with doses. I can leave."
+],
+"Given a relic | They get it to wear or use": [
+"I am not worthy of this. I will become so.",
+"May I study what it is made of? Gently."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Good day, master. No spills to report.",
+"Which scent do you prefer? I will memorise it.",
+"My labels all face the door, for your convenience."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two drops of vinegar are missing. I will investigate.",
+"My old teacher timed my stirring with a drum."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Understood. I will weigh it all twice.",
+"At once. Which guests have tender skin?",
+"Understood. Every bottle will be labelled and dated."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My flasks are wrapped. None will clink.",
+"Yes, master. The corks are sealed with wax.",
+"I will bring back the empty bottles, washed."
+],
+"Given a relic | They get it to wear or use": [
+"Forgive me. I had no reply prepared for this.",
+"No fumes will reach it. I guarantee that."
+]
+}
+},
+"Survival": {
+"man": {
+"You look in on them | On their own page": [
+"Is your room draughty? I can line it with hides.",
+"All is well. My skinning knives are in order.",
+"Test me, master. Any track, any berry."
+],
+"Everyday remark | Now and then, in the fort": [
+"Hare tracks. Two hours old. No, three.",
+"At home I slept outdoors until my fires were perfect."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Understood. No hide will be torn.",
+"Thank you. I was idle for an hour. Dreadful.",
+"It is a good duty. I know it thoroughly."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"May I choose the campsite? I am strict about it.",
+"No twig will break under me, master.",
+"How many nights? I must measure out the salt."
+],
+"Given a relic | They get it to wear or use": [
+"Who had it before me? I must live up to them.",
+"Thank you. My bow was not deep enough."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Do you eat rabbit? I should have asked sooner.",
+"My snare wires are coiled by length, master.",
+"Forgive the woodsmoke. It does not wash out."
+],
+"Everyday remark | Now and then, in the fort": [
+"Dry tinder, left pocket. Always the left pocket.",
+"A fox crossed the yard. I was not informed."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes, master. How many rabbits, and by when?",
+"Hides will be scraped clean, edges included.",
+"Understood. Even the washing will hang in order."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there snow there? I have packed for it.",
+"Supper will be hot, even in the rain.",
+"May I say it? I have missed the woods."
+],
+"Given a relic | They get it to wear or use": [
+"Mine? I have only owned what I could carry.",
+"No damp will touch it. I will check nightly."
+]
+}
+},
+"Melee: Two-handed heavy": {
+"man": {
+"You look in on them | On their own page": [
+"You find me in order, master. The weapon also.",
+"Does my training shake your floor? I can go outside.",
+"All is well. My swing stops where I say."
+],
+"Everyday remark | Now and then, in the fort": [
+"They bring me tight jars. I have broken none.",
+"No thud. Good."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"At once. The edge has been sharpened twice.",
+"You chose me. I am proud, master.",
+"My back is rested. I can march until dark."
+],
+"Given a relic | They get it to wear or use": [
+"My sergeant waited thirty years for such an honour.",
+"It will be dusted daily. With a small brush."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Inspect my weapon whenever you wish. Even underneath.",
+"Good day, master. I have dented nothing this week.",
+"If my swing has a fault, tell me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Forty swings. The last matched the others.",
+"I cracked a floor tile. I have reported myself."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The weight will not slow me. I have timed it.",
+"Yes, master. Which door is mine to break?",
+"Are the doorways low? I must plan my swing."
+],
+"Given a relic | They get it to wear or use": [
+"Where may I set it down? Somewhere soft.",
+"My grip is trained for heavier things. I will relearn."
+]
+}
+},
+"Melee: Two-handed graceful": {
+"man": {
+"You look in on them | On their own page": [
+"May I show you the new turn? It is clean now.",
+"All is in order. Even my breathing.",
+"Welcome, master. Please judge my stance severely."
+],
+"Everyday remark | Now and then, in the fort": [
+"Point up, elbow in. Again. Again.",
+"The cook has excellent balance. I have been observing."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be swordsmen? I would value a proper opponent.",
+"I go gladly. I have practised alone too long.",
+"Certainly. I always salute before I strike."
+],
+"Given a relic | They get it to wear or use": [
+"Permit me a full bow. The lowest one.",
+"How was it made so fine? I feel clumsy."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Was my bow too deep? I can adjust it.",
+"My footwork has improved, master. By half an inch.",
+"Do you prefer the slow form or the fast?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone moved the bench. My turn needs that space.",
+"Left foot, turn, cut. No, the heel was loud."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My boots are oiled. They will not squeak.",
+"Yes, master. You will not be ashamed of my form.",
+"Not one stumble. You have my promise."
+],
+"Given a relic | They get it to wear or use": [
+"I had rehearsed my thanks for smaller gifts.",
+"My practice will be moved well away from it."
+]
+}
+},
+"Melee: Polearm": {
+"man": {
+"You look in on them | On their own page": [
+"You may see your face in my spearhead.",
+"Nothing to report. Straight back, straight shaft.",
+"I drill two hundred thrusts daily. Shall I show you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Butt down, point up, heels together. Better.",
+"That shelf is crooked. I measured it with my spear."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Are there horsemen? I know what to do with horsemen.",
+"Spear, spare spear, whetstone. All accounted for.",
+"At once. They will not get near."
+],
+"Given a relic | They get it to wear or use": [
+"Let me stand at attention. Otherwise I might weep.",
+"Thank you, master. I will sleep facing it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You may approach, master. The point is covered.",
+"Do I hold myself too stiffly? The others say so.",
+"No splinters to report."
+],
+"Everyday remark | Now and then, in the fort": [
+"The shaft has warped by a hair. Unacceptable.",
+"Low doorway. Tip down, then through. Never a scrape."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes, master. Do I walk at the front or rear?",
+"Trouble will be kept at eight feet. Exactly.",
+"I will keep my place, even in deep mud."
+],
+"Given a relic | They get it to wear or use": [
+"I have been issued things. Never given one.",
+"Is there a proper way to hold it? Teach me."
+]
+}
+},
+"Melee: Weapon and shield": {
+"man": {
+"You look in on them | On their own page": [
+"Do I hold the shield too low? Please say.",
+"You may inspect my shield. The back also.",
+"I dreamed I dropped my shield. It will not happen."
+],
+"Everyday remark | Now and then, in the fort": [
+"Shield first, then the foot. Never the reverse.",
+"The shields were stacked unevenly. That is mended."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Permission to walk in front?",
+"You will hear of no gap in my guard.",
+"Good. I have drilled the shield turn for this."
+],
+"Given a relic | They get it to wear or use": [
+"Where should it stand? I shall keep watch beside it.",
+"For me? Forgive me, I had no answer prepared."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Stand on my shield side, master. It is safest.",
+"Nothing to report. My arm is rested.",
+"You came yourself. I am honoured."
+],
+"Everyday remark | Now and then, in the fort": [
+"Shield straps, checked twice. Both times correct.",
+"My drill mistress hung bells on my shield. Silence, always."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Whom do I cover? They will return unhurt.",
+"Understood. My shield is strapped and waiting.",
+"If I return late, correct me severely."
+],
+"Given a relic | They get it to wear or use": [
+"My shield will cover it if the roof leaks.",
+"Thank you. I will stand straighter from today."
+]
+}
+},
+"Melee: Dual wield": {
+"man": {
+"You look in on them | On their own page": [
+"Please watch my left wrist. It was late yesterday.",
+"Shall I demonstrate the double parry?",
+"You may time my drill. I would be grateful."
+],
+"Everyday remark | Now and then, in the fort": [
+"I heard my two strokes land apart. Unacceptable.",
+"My shadow showed a crooked elbow. It is corrected."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"An honour. There will be no wasted stroke.",
+"My pack is balanced, equal weight on both shoulders.",
+"I slept eight hours, in case you chose me."
+],
+"Given a relic | They get it to wear or use": [
+"This is finer than anything I have trained for.",
+"Is it to be carried left or right?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You find me idle. Forgive me.",
+"You may correct my stance. Others are too polite.",
+"My wrists are rested. I can drill for you."
+],
+"Everyday remark | Now and then, in the fort": [
+"They called me stiff. I was exactly on the count.",
+"My teacher tied my better arm down. It worked."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What hour do you expect me back?",
+"Set me where two fighters are needed.",
+"Understood. My left hand has been drilled for this."
+],
+"Given a relic | They get it to wear or use": [
+"I have no drill for this. Thank you.",
+"Is there only one in the world? I'll be careful."
+]
+}
+},
+"Melee: Single weapon": {
+"man": {
+"You look in on them | On their own page": [
+"One stroke, one step back. It is perfect now.",
+"Have you a fault to report in my swordsmanship?",
+"Welcome. My weapon is clean and in its place."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two hundred lunges before dawn. Nobody was woken.",
+"My brother swung wildly. I was told never to copy him."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One weapon, freshly cleaned. Nothing else is needed.",
+"How soon do we leave? I am already dressed.",
+"You chose me. My footwork will justify it."
+],
+"Given a relic | They get it to wear or use": [
+"May I hold it? My grip is very steady.",
+"I shall learn its proper care tonight."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Name a parry, master. I know them all.",
+"Do you require me? My hand is steady.",
+"I kept my back straight. You may check."
+],
+"Everyday remark | Now and then, in the fort": [
+"I practise with a full cup on my wrist.",
+"They matched me with beginners. I corrected that by noon."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My wrist is warm. Give the word.",
+"This is what all the practice was for.",
+"Expect no wild swings from me."
+],
+"Given a relic | They get it to wear or use": [
+"This belongs with somebody important. You are certain?",
+"My fencing teacher would have envied this. I am glad."
+]
+}
+},
+"Melee: Unarmed": {
+"man": {
+"You look in on them | On their own page": [
+"My stance is ready for inspection.",
+"Would you push me? I should not move.",
+"All my falls were silent today. I am pleased."
+],
+"Everyday remark | Now and then, in the fort": [
+"Bow, step, throw, bow. The second bow matters.",
+"Men twice my age taught me to fall. I fell nightly."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My knuckles are wrapped. The knots are even.",
+"It is an honour. My kicks will be exact.",
+"My nails are trimmed, as the rules require. I'm ready."
+],
+"Given a relic | They get it to wear or use": [
+"My grip breaks arms. It will not mark this.",
+"Please, show me how it should be held."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"My hands are open, master. You are quite safe.",
+"Does your shoulder hurt? I know the correct hold.",
+"Both wrists are sound. I tested them."
+],
+"Everyday remark | Now and then, in the fort": [
+"I counted my kicks today. One was low.",
+"My heel still lands too loudly. I must practise barefoot."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My hands are sufficient, master.",
+"I have stretched already. I hoped it was me.",
+"Are weapons forbidden there? I comply already."
+],
+"Given a relic | They get it to wear or use": [
+"Permission to look at it a little longer?",
+"I was taught to hold people. This is harder."
+]
+}
+},
+"Melee: Natural weapons": {
+"man": {
+"You look in on them | On their own page": [
+"Come closer. I am trained never to startle anyone.",
+"Nothing has been torn this week. You may check.",
+"Do I still frighten the others? I practise being gentle."
+],
+"Everyday remark | Now and then, in the fort": [
+"I was taught to pass through doorways without a scratch.",
+"Strike, withdraw, clean yourself. In that order."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I am armed and washed. We may leave.",
+"Good. My strike is quicker than last month.",
+"I will harm only those you name."
+],
+"Given a relic | They get it to wear or use": [
+"There will not be one scratch on it.",
+"May I have a soft cloth to wrap it?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I know your tread, master. I was ready.",
+"Has anyone complained of me? I would correct it.",
+"My snarl was uneven. I have corrected it."
+],
+"Everyday remark | Now and then, in the fort": [
+"People stare at me. I keep my posture.",
+"I was taught to curtsey and to strike. Both daily."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Not a scratch on anyone until you say so.",
+"I have eaten lightly. It keeps me quick.",
+"Will there be strangers? I must remember to move slowly."
+],
+"Given a relic | They get it to wear or use": [
+"You are not afraid I will damage it?",
+"It will outlast me. I will see to that."
+]
+}
+},
+"Melee: Beast form": {
+"man": {
+"You look in on them | On their own page": [
+"The beast is quiet today. So am I.",
+"Does my growling carry at night? It will cease.",
+"People expect a temper from me. I have none."
+],
+"Everyday remark | Now and then, in the fort": [
+"I practised the roar today. Quietly, out of courtesy.",
+"I changed for a sneeze. Unacceptable."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I will return on two feet, and punctually.",
+"Give me one word for change, one for stop.",
+"Who must not be bitten? I'll learn their scent."
+],
+"Given a relic | They get it to wear or use": [
+"I'll learn its scent. Then it cannot be lost.",
+"An honour. Even the beast will lower its head."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"The beast obeys you too, master. I saw to that.",
+"Were you told I was dangerous? I am very exact.",
+"I changed back in four breaths. Last month, six."
+],
+"Everyday remark | Now and then, in the fort": [
+"Eleven breaths to change back. It used to be twelve.",
+"The beast wipes its paws. That took a year."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes, master. The beast goes where I send it.",
+"It knows friend from enemy. I tested it thoroughly.",
+"My old teacher feared the beast. You need not."
+],
+"Given a relic | They get it to wear or use": [
+"No claw will ever touch this.",
+"Before I change, this gets put down. Always."
+]
+}
+},
+"Melee: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"Ask me any grip. I have practised all nine.",
+"Is my weapon an embarrassment to you? Please say.",
+"I've tightened my swing. It no longer brushes the wall."
+],
+"Everyday remark | Now and then, in the fort": [
+"No manual exists for my weapon. I have begun one.",
+"Somebody moved my weapon. Two inches. I noticed."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"At once. My weapon is wrapped for the road.",
+"I must get close. I will be prompt about it.",
+"Ready. It has never failed an inspection, or a fight."
+],
+"Given a relic | They get it to wear or use": [
+"Thank you. I'll know its exact weight by tonight.",
+"I fight roughly. This, I will carry with both hands."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"My weapon is polished, master. It is odd, not neglected.",
+"Has anyone complained of my work? Tell me, and it's mended.",
+"Nothing to report. My weapon is in its place."
+],
+"Everyday remark | Now and then, in the fort": [
+"The sword drill has nine steps. Mine has ten.",
+"No scabbard fits my weapon. I am sewing one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My weapon is strange. My footwork is not.",
+"Understood. My weapon was packed before my boots.",
+"Let them stare. I strike on the second step."
+],
+"Given a relic | They get it to wear or use": [
+"What is its proper use? I wish to learn it.",
+"I won't swing this. Not unless you order it."
+]
+}
+},
+"Ranged: Bow": {
+"man": {
+"You look in on them | On their own page": [
+"Is there a far window you want watched?",
+"My eyes are sharp. Test them.",
+"I check the wind hourly. You need only ask."
+],
+"Everyday remark | Now and then, in the fort": [
+"Grey feathers with grey, white with white. Much better.",
+"They wanted me to miss, for a wager. Never."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"May I leave early? I like to learn the wind.",
+"Every arrow I loose will be fetched and cleaned.",
+"Yes. I will count the paces to every target."
+],
+"Given a relic | They get it to wear or use": [
+"No bowstring wax will touch this. I've washed twice.",
+"My eyes are trained for distance. May I step closer?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Bow unstrung, arrows sorted. All is well, master.",
+"Did you see my targets? I can group them tighter.",
+"My draw is steady. You need not worry."
+],
+"Everyday remark | Now and then, in the fort": [
+"One arrow, a thumb's width left. Unacceptable.",
+"They gave me the light bow first. I returned it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Name the target. It is done.",
+"Two spare strings, both waxed. I leave when you say.",
+"No arrow of mine will come near a friend."
+],
+"Given a relic | They get it to wear or use": [
+"Such old work, and so exact. I admire it.",
+"Forgive me. My bow arm never trembles like this."
+]
+}
+},
+"Ranged: Crossbow": {
+"man": {
+"You look in on them | On their own page": [
+"You'll hear no rattle from my crossbow. I cured it.",
+"One bolt was bent. It has been removed.",
+"Are you well guarded? My crossbow is at your service."
+],
+"Everyday remark | Now and then, in the fort": [
+"The bolts lie heads left. Who turned one round?",
+"Finger off the trigger. Always."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"At once. The winch is greased for any weather.",
+"Is the road rough? I'll pad the crossbow.",
+"My first bolt will count."
+],
+"Given a relic | They get it to wear or use": [
+"I'll carry it as I carry a loaded crossbow.",
+"Thank you, master. It will never gather dust."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I load on a count of eight. Seven, soon.",
+"Do you require anything? The crossbow is already oiled.",
+"Stand anywhere, master. I never point it at you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody left a crossbow wound overnight. I could not rest.",
+"The winch squeaked today. It will not tomorrow."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will they wear armour? I'll bring the heavy bolts.",
+"Nobody will wait on my loading. I rehearsed it.",
+"Yes, master. The string was changed last night."
+],
+"Given a relic | They get it to wear or use": [
+"It gets a soft cloth daily, like my crossbow.",
+"The bolts can move. This takes their shelf."
+]
+}
+},
+"Ranged: Throwing": {
+"man": {
+"You look in on them | On their own page": [
+"My aim is true, my wrist is loose.",
+"Is my aim still to your liking? I do worry.",
+"Everything I throw is back in place by supper."
+],
+"Everyday remark | Now and then, in the fort": [
+"One full turn in the air. Never one and a half.",
+"The handle hit first. Shameful."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is rain expected? Wet grips need chalk.",
+"I have thrown in snow and in darkness. Send me.",
+"Yes, master. My arm is warm already."
+],
+"Given a relic | They get it to wear or use": [
+"Everything I own comes back scratched. This will not.",
+"May I put my weapons away? This deserves care."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"All sharp, all in their row. Inspect them, master.",
+"Six throws, six hits. That is my report.",
+"Was my throwing too loud yesterday? It can be softer."
+],
+"Everyday remark | Now and then, in the fort": [
+"They land in a straight line now. Finally.",
+"The target needs new straw. I wore out the middle."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Six steps from the enemy. That is my place.",
+"None thrown without need. None left behind.",
+"It is an honour. My throwing arm is rested."
+],
+"Given a relic | They get it to wear or use": [
+"I judged its weight without thinking. Forgive me.",
+"Where should it stand? I'll place it to the inch."
+]
+}
+},
+"Ranged: Firearm": {
+"man": {
+"You look in on them | On their own page": [
+"My loading was slow yesterday. I am ashamed.",
+"You may inspect the barrel.",
+"Name an hour for target practice. I will keep it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone put a gun away dirty. I could not sleep.",
+"My drill sergeant timed my loading. I still count."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Where do you wish me to stand and fire?",
+"I will not miss. It would disgrace you.",
+"Understood. I will give fair warning before I fire."
+],
+"Given a relic | They get it to wear or use": [
+"No soot will ever touch it.",
+"I will clean it nightly, straight after the gun."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Shall I recite the loading drill? All twelve steps.",
+"My shoulder is bruised. My aim is not affected.",
+"I announce every shot beforehand. The house prefers it."
+],
+"Everyday remark | Now and then, in the fort": [
+"New shooters flinch at the bang. I never did.",
+"I sorted the shot by size. It took all evening."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"At once. The powder is already measured.",
+"Please tell me whom I must not hit.",
+"Understood. One shot, then my report."
+],
+"Given a relic | They get it to wear or use": [
+"May I polish it? I keep a finer cloth.",
+"I have saluted generals more calmly than this."
+]
+}
+},
+"Ranged: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"Do you wish to see my aim? I am prepared.",
+"Good day. I hit a walnut at forty paces.",
+"The wind cost me one hit today. Only one."
+],
+"Everyday remark | Now and then, in the fort": [
+"Ten paces further than yesterday. Acceptable.",
+"The archers smirked at inspection. I scored highest."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell me the distance. I will see to it.",
+"Very good. I have rehearsed for this.",
+"It looks improper, master. It will hit."
+],
+"Given a relic | They get it to wear or use": [
+"A place will be cleared for it tonight.",
+"How should it be handled? I want no mistakes."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Have you come about my weapon? It is clean.",
+"I know how it looks. Please judge the aim.",
+"My aim is at your service."
+],
+"Everyday remark | Now and then, in the fort": [
+"There was no manual for my weapon. I wrote one.",
+"Nobody could drill me in this. I drilled myself."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If they laugh, I will not lose my count.",
+"Good. I have never missed on duty.",
+"No case fits my weapon. I wrapped it neatly."
+],
+"Given a relic | They get it to wear or use": [
+"Has it a proper use? I shall learn it.",
+"Nobody will laugh at this in my care."
+]
+}
+},
+"Magic: Fire": {
+"man": {
+"You look in on them | On their own page": [
+"Nothing is burnt. I have checked twice.",
+"My flame leaned to the left today. I was mortified.",
+"Should you need a light, send for me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Ash swept. Not a speck remains.",
+"Lamps should all burn at one height."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How large a fire do you require?",
+"Yes, master. The burning will be neat.",
+"I have never singed an ally. I will not begin."
+],
+"Given a relic | They get it to wear or use": [
+"No flame will come within ten paces of it.",
+"May I keep it somewhere stone? I would sleep better."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You may come closer. My flame is put away.",
+"Ask for a flame. I need no warning.",
+"I have lit nothing without permission."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody trimmed the candles badly. I did them again.",
+"Small flames are harder. I practise those most."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"At once. My fire is ready.",
+"Show me where the flames must stop.",
+"Is there a forest there? I must be careful."
+],
+"Given a relic | They get it to wear or use": [
+"You give this to a fire mage? I am honoured.",
+"It survived this long. I shall not be careless."
+]
+}
+},
+"Magic: Frost": {
+"man": {
+"You look in on them | On their own page": [
+"Forgive the chill. It will be withdrawn.",
+"Do you require ice? I cut it square.",
+"There was a crack in my ice. I began again."
+],
+"Everyday remark | Now and then, in the fort": [
+"The butter is firm. It is done.",
+"Frost on the wrong side of the window. Mine. Inexcusable."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Very good. I do not shiver on duty.",
+"They will be held fast until you say otherwise.",
+"My gloves are folded. I am ready."
+],
+"Given a relic | They get it to wear or use": [
+"It will be fit for inspection at any hour.",
+"My old household never trusted me with such things."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Nothing has melted. That is my report.",
+"Is your water cold enough? I can correct it.",
+"My breath still shows. I am working on that."
+],
+"Everyday remark | Now and then, in the fort": [
+"The milk kept four days. I saw to it.",
+"Ice must be clear. Cloudy ice is careless work."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My frost shall go no further than you allow.",
+"Yes, master. My ice is at your command.",
+"My ice melts clean. It leaves no trace."
+],
+"Given a relic | They get it to wear or use": [
+"I am not shivering from cold. This moves me.",
+"Allow me to warm my hands, then hold it."
+]
+}
+},
+"Magic: Lightning": {
+"man": {
+"You look in on them | On their own page": [
+"I struck the same mark nine times. Nine, master.",
+"If I ever startle you, tell me. I will practise.",
+"Your hair may rise slightly. I apologise."
+],
+"Everyday remark | Now and then, in the fort": [
+"Lightning should be straight. Mine nearly is.",
+"The spoons cling to me. Most improper."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Name the target. One strike will do.",
+"Yes, master. In any weather.",
+"I have rested for this. The lightning will be punctual."
+],
+"Given a relic | They get it to wear or use": [
+"I will stand perfectly still while I hold it.",
+"It deserves a steadier man. I will become him."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"A moment, please. I am letting the spark go.",
+"At your service. My fingers are quite safe.",
+"Ask me where the storm is. I always know."
+],
+"Everyday remark | Now and then, in the fort": [
+"I drill my lightning alone. People jump.",
+"The door handle stung the cook. My fault. I apologised."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"At once. Please keep metal away from me.",
+"Which one should fall first? A nod will do.",
+"Where may I strike, and where may I not?"
+],
+"Given a relic | They get it to wear or use": [
+"This is mine to keep? I had prepared no words.",
+"It shall never feel a spark from me."
+]
+}
+},
+"Magic: Dark": {
+"man": {
+"You look in on them | On their own page": [
+"Your visit is noted, master. The dark is in order.",
+"Does the gloom trouble you? It lifts on your word.",
+"One curse cast, one curse lifted. Nothing is left over."
+],
+"Everyday remark | Now and then, in the fort": [
+"I mumbled a curse today. I have repeated it forty times.",
+"People ask me to smile. It slurs the curse."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it after sunset, master? I am sharpest then.",
+"My curses are sorted. I can leave.",
+"My shadows know to walk behind me. I'm ready."
+],
+"Given a relic | They get it to wear or use": [
+"This deserves daylight, master. I will learn to bear it.",
+"Forgive me. My voice never fails, and it has failed."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"The shadows in this room are counted, master.",
+"You may step on my shadow. It is trained.",
+"No curse of mine has strayed."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nine curses recited. No errors.",
+"My teacher never praised my shadows. I still practise."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes, master. My curses are rehearsed, all of them.",
+"The shadows will arrive precisely when I do.",
+"I will not mispronounce a single curse out there."
+],
+"Given a relic | They get it to wear or use": [
+"I will guard it through the dark hours.",
+"No curse will come near this, master."
+]
+}
+},
+"Magic: Elemental": {
+"man": {
+"You look in on them | On their own page": [
+"No stray sparks today. Not one.",
+"A draught followed you in. I have dismissed it.",
+"Say the word and it snows. Exactly one inch."
+],
+"Everyday remark | Now and then, in the fort": [
+"My hailstones came out uneven. I melted them all.",
+"They ask me for big flames. I prefer exact ones."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"At once. Which weather do you require?",
+"My fire is out, my floor dry. I can go.",
+"Rain will not delay us. I have spoken to it."
+],
+"Given a relic | They get it to wear or use": [
+"I cracked a cup with frost years ago. Never this.",
+"Such trust, master. My sparks are misbehaving. Forgive me."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Frost, flame, storm and stone. All in order, master.",
+"The wind answered my first call today.",
+"Inspect my ice, master. It has no flaw."
+],
+"Everyday remark | Now and then, in the fort": [
+"My flame leaned left this morning. I am ashamed.",
+"I lit forty lamps an evening. None smoked."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My storm will be punctual.",
+"Yes, master. The stone will rise where I point.",
+"I will not scorch one blade of grass unordered."
+],
+"Given a relic | They get it to wear or use": [
+"No frost, spark or damp will reach this.",
+"It is too fine for me, master. I am honoured."
+]
+}
+},
+"Magic: Blood": {
+"man": {
+"You look in on them | On their own page": [
+"Come closer, if you wish. The knife is put away.",
+"I have eaten my liver and greens, as required.",
+"Does the smell of blood offend you? I can scrub."
+],
+"Everyday remark | Now and then, in the fort": [
+"I flinched at a cut today. It will not recur.",
+"The knife is sharpened nightly. Dull blades make untidy spells."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I slept well and drank water. My blood is fit.",
+"Strangers look away when I cast. I do not falter.",
+"The left arm is rested."
+],
+"Given a relic | They get it to wear or use": [
+"Not one red spot will ever reach it.",
+"My pulse is racing. That is most improper. Forgive me."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"No drop has touched your floor.",
+"One drop, one spell. I waste nothing, master.",
+"Would you inspect my hands? They are healing on schedule."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two drops for that spell. One should have sufficed.",
+"A crooked cut troubles me all day."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My blood is at your service, master.",
+"I will not faint. I have trained for it.",
+"How many spells will you require? I will eat accordingly."
+],
+"Given a relic | They get it to wear or use": [
+"All this, for so little blood? I am honoured, master.",
+"I never faint. Please give me a moment."
+]
+}
+},
+"Magic: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"You came for the odd magic? It is prepared.",
+"Choose any spell, master. I know them all backwards.",
+"No surprises to report."
+],
+"Everyday remark | Now and then, in the fort": [
+"Other mages wave their arms about. It is untidy.",
+"The spell ran one beat long today. I repeated it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The strange part takes four seconds, master. Allow for it.",
+"Should somebody be warned? My magic startles people.",
+"It is packed. Every peculiar piece."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody trusted me with the good things. You have, master.",
+"I must learn its proper use. Tonight, by heart."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"It looks strange, master. Each step is exact.",
+"Three hundred repetitions, master. The last was cleanest.",
+"Did a spell of mine disturb you? I will silence it."
+],
+"Everyday remark | Now and then, in the fort": [
+"It is not a trick. I rehearse it daily.",
+"No book holds my magic. I wrote the rules myself."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"It will look odd, master. It will work.",
+"I have rehearsed this spell in rain, mud and darkness.",
+"How much room will my spell have? Six paces suffice."
+],
+"Given a relic | They get it to wear or use": [
+"I know exactly where this will go.",
+"I will rehearse beside it, and work harder."
+]
+}
+},
+"Spirit: Fae": {
+"man": {
+"You look in on them | On their own page": [
+"Was a fairy in your pockets? I will recover everything.",
+"All gifts delivered. Nobody is cross.",
+"One fairy is sulking. It will be resolved by supper."
+],
+"Everyday remark | Now and then, in the fort": [
+"I wrapped a crumb nine times. The bow was uneven.",
+"A fairy says I never play. I have scheduled it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Understood. I have told the small ones to line up.",
+"Fairies bicker on the road. I apologise in advance.",
+"If the fairies giggle, please disregard it."
+],
+"Given a relic | They get it to wear or use": [
+"No present was due to me, master. I checked.",
+"It is not even wrapped, and I am overcome."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"The fairies are in line, master. It is nearly straight.",
+"They were told to bow. I apologise for them.",
+"Did a fairy trouble you? I will speak to her."
+],
+"Everyday remark | Now and then, in the fort": [
+"Honey at dawn, ribbon at dusk. No delays.",
+"I drill the fairies daily. They giggle. I continue."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes, master. They will behave. I have their word.",
+"The fairies have been told. No singing after dark.",
+"One fairy is sulking. She will be punctual regardless."
+],
+"Given a relic | They get it to wear or use": [
+"I am the one who brings gifts. I am... unprepared.",
+"The fairies must not see me cry over this."
+]
+}
+},
+"Spirit: Holy": {
+"man": {
+"You look in on them | On their own page": [
+"Good day, master. The light is steady.",
+"Have you an ache? The light is prepared.",
+"Is my kneeling straight enough?"
+],
+"Everyday remark | Now and then, in the fort": [
+"The noon prayer began late. I am ashamed.",
+"My voice was trained low, for the evening prayers."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The travelling prayers are in order, master.",
+"Any wound will be closed neatly.",
+"Should it be dark there, I am prepared."
+],
+"Given a relic | They get it to wear or use": [
+"It will be blessed morning and evening.",
+"This deserves a new prayer. I will compose one."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Do you require a blessing? It takes one minute.",
+"No prayer was missed. You may ask anyone.",
+"The light is at your service."
+],
+"Everyday remark | Now and then, in the fort": [
+"They say I should smile while praying. It is not required.",
+"Seven years on one blessing. It is flawless now."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Which blessing will be needed there?",
+"My evening prayer will be said there. On time.",
+"At once. I have already prayed."
+],
+"Given a relic | They get it to wear or use": [
+"Our head priestess never owned anything so old.",
+"It is received. I am quite overcome."
+]
+}
+},
+"Spirit: Nature": {
+"man": {
+"You look in on them | On their own page": [
+"The spirits have been told to rise for you.",
+"Speak freely. The trees here are discreet.",
+"Are the crows too loud? I can address them."
+],
+"Everyday remark | Now and then, in the fort": [
+"Moss spirits dislike haste. I allow them an hour.",
+"One sparrow went unthanked. I cannot rest."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The forest will be given proper notice.",
+"I am ready. I know every river's proper title.",
+"No branch will snap under my foot."
+],
+"Given a relic | They get it to wear or use": [
+"The spirits will be introduced to it properly.",
+"Such an honour. I must inform the willow."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Do you wish to address the oak? I can translate.",
+"All spirits are accounted for. Even the fox.",
+"You were announced. The wrens are very reliable."
+],
+"Everyday remark | Now and then, in the fort": [
+"The rain spirits came early. I was unprepared. Disgraceful.",
+"The hare spirit bowed back. Correctly, at last."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What grows there? I must prepare the right words.",
+"At once. Spirits are never kept waiting.",
+"The wolf spirit answers me promptly. You will see."
+],
+"Given a relic | They get it to wear or use": [
+"It will be kept from damp and from squirrels.",
+"Even my oldest birch would bow to this."
+]
+}
+},
+"Spirit: Faith": {
+"man": {
+"You look in on them | On their own page": [
+"The gods have been served, master. All of them.",
+"You are named in my evening offering.",
+"Would you hear the short blessing? I have it exact."
+],
+"Everyday remark | Now and then, in the fort": [
+"As a boy I carried the gods' lamp. Never spilled.",
+"A crumb fell from the offering. I fasted for it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The departure rite is done. Nothing was omitted.",
+"I will not shame you, nor my gods.",
+"My gods were informed. They raised no objection."
+],
+"Given a relic | They get it to wear or use": [
+"May I take it with both hands? It is proper.",
+"The place beside my gods is already swept."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You came between prayers. Nothing was interrupted.",
+"The altar is ready for your inspection.",
+"Is there someone you wish prayed for? I have time."
+],
+"Everyday remark | Now and then, in the fort": [
+"I led the temple dance. Nobody had to count for me.",
+"I coughed during the hymn. Each god has my apology."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes. I know the rite for strange ground.",
+"Our old priestess would inspect my hands now. They are clean.",
+"I know the travellers' prayer by heart. We may leave."
+],
+"Given a relic | They get it to wear or use": [
+"I was never allowed to touch the temple treasures.",
+"Which prayers were said over this? I wish to know."
+]
+}
+},
+"Spirit: Draconic": {
+"man": {
+"You look in on them | On their own page": [
+"Welcome. There are no scorch marks to report.",
+"I have practised the dragon tongue. Without error.",
+"Was my roaring heard? I can practise it lower."
+],
+"Everyday remark | Now and then, in the fort": [
+"Three breaths, then flame. Never two.",
+"A spark escaped me at supper. The shame of it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Show me where the flame is wanted.",
+"I have recited the dragons' battle names. All correct.",
+"At once. The flame will wait for your order."
+],
+"Given a relic | They get it to wear or use": [
+"Dragons count their treasures nightly. I will count this.",
+"Your generosity will be reported to the dragons."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Is it too warm here? I can correct it.",
+"The fire is banked. You may approach.",
+"The dragons are quiet. I have seen to it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I bowed to a lizard. It seemed proper.",
+"A dragon's growl needs a straight back. I practise nightly."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How large a flame do you require?",
+"At once. The dragons have been woken.",
+"My flame has never missed. It will not now."
+],
+"Given a relic | They get it to wear or use": [
+"This is mine? I... thank you. I am composed.",
+"A dragon would fight for this. I understand why."
+]
+}
+},
+"Spirit: Animal companion": {
+"man": {
+"You look in on them | On their own page": [
+"We are both washed and fed, master.",
+"Straighten up, friend. We are being inspected.",
+"Did my friend here disturb you? It has been corrected."
+],
+"Everyday remark | Now and then, in the fort": [
+"Same walk, same hour. My friend here expects it.",
+"My friend here sneezed during silence. We practised again."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My friend here heard you. We are prepared.",
+"One signal from me, and my friend here strikes.",
+"Every signal has been rehearsed, master. Twice over."
+],
+"Given a relic | They get it to wear or use": [
+"Do not touch it, friend. Not even gently.",
+"We have never been given anything so fine."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"We are both present. Nobody has been bitten.",
+"Is my friend here too close? One word moves it.",
+"We disagreed about manners, my friend and I. It is settled."
+],
+"Everyday remark | Now and then, in the fort": [
+"My friend here stole a crust. It has been returned.",
+"They told me to shout commands. A whisper is enough."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"We are proud to be chosen. We both stood straighter.",
+"Which of us walks in front? We have practised both.",
+"Rations are measured for two. We will waste nothing."
+],
+"Given a relic | They get it to wear or use": [
+"It is too good for us. We will deserve it.",
+"We will guard it in turns, master. Neither will doze."
+]
+}
+},
+"Spirit: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"The spirits bow when you enter. I taught them.",
+"All present. The spirits too.",
+"I worried my spirits had disturbed your sleep."
+],
+"Everyday remark | Now and then, in the fort": [
+"A spirit corrected my bow today. It was right.",
+"As a boy I practised calling under the stairs."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How many spirits will you require?",
+"My spirits will walk behind you, in step.",
+"Strange ground worries me. Its spirits have had no training."
+],
+"Given a relic | They get it to wear or use": [
+"It must be dusted before the spirits see it.",
+"May I call spirits with this? I would be careful."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"A spirit announced you, master. I was prepared.",
+"Nothing to report. No spirit has misbehaved.",
+"Does my way of calling trouble you? It is exact."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nine spirits called this week. None came late.",
+"It looks wrong, I know. The calling is correct."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes, master. The spirits have been given notice.",
+"Whose orders do my spirits follow out there?",
+"Let strangers stare at my method. I won't falter."
+],
+"Given a relic | They get it to wear or use": [
+"I was never trained to receive gifts. Thank you, master.",
+"No spirit touches this without my permission."
+]
+}
+},
+"Melee": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do I bow to the crowd first, or to you?",
+"I was praised for standing still. Now I must move.",
+"Show me the stance. I can hold it till dark."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Which foot leads? I want it exact.",
+"They trained me to lower my eyes. That must change.",
+"Understood. No blow will land out of place."
+]
+}
+},
+"Ranged": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Feet, breath, aim, release. Always in that order.",
+"Shooting needs steady arms. Mine held trays for hours.",
+"The arrows will be counted and wiped, master."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The centre, master. Nowhere else is acceptable.",
+"How many shots before breakfast? I suggest a hundred.",
+"One crooked shot would keep me awake all night."
+]
+}
+},
+"Magic": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I fear what glows, master. It will not show.",
+"The tower will find me punctual.",
+"To the tower, then. I will touch nothing unasked."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Spells have rules, master. I am good at rules.",
+"Will there be an examination? I would like one.",
+"Nothing that glows will be left out overnight."
+]
+}
+},
+"Spirit": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"How low do the spirits expect a man to bow?",
+"I know how to serve people. Spirits worry me.",
+"The candles will stand straight. So will I."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Understood. No prayer will start late.",
+"My old mistress timed my prayers. I still count.",
+"You trust me with the shrine? I am honoured, master."
+]
+}
+}
+},
+"placeholder": [
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal"
+]
+}

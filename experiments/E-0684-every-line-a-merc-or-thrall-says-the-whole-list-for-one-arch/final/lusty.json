@@ -1,0 +1,5940 @@
+{
+"voice": "lusty",
+"lines": {
+"orders/Hired | Kept in Who stays": {
+"man": [
+"Ha! Come here, I'm hugging you!",
+"My own bed! Is there room for two?",
+"I sing in the bath. You've been warned."
+],
+"woman": [
+"Does breakfast come with it? Big breakfasts?",
+"Quick, show me who to flirt with!",
+"You're getting all of me, mind. Nothing dainty!"
+]
+},
+"orders/Put to bed hurt | A bed in the Infirmary": {
+"man": [
+"Bed, all by myself? That's cruel!",
+"Tell me something filthy. It'll help.",
+"Don't call me brave. Fuss over me!"
+],
+"woman": [
+"Fine, but I'm having pudding in bed!",
+"Is it bad? Look me in the eye, darling.",
+"Plump my pillow and stay for some gossip."
+]
+},
+"prestige/Tier 2 | Almost nobody knows them yet": {
+"man": [
+"Small hall, thin walls. I do apologise!",
+"Our first step! Everybody gets a squeeze!",
+"We're poor, we're unknown, and I'm starving!"
+],
+"woman": [
+"Don't clap politely. Stamp your feet!",
+"Squeeze in closer, we'll keep each other warm!",
+"One day we'll need a much bigger table."
+]
+},
+"prestige/Tier 3 | A few people nearby notice them": {
+"man": [
+"Was it my laugh they noticed?",
+"A few admirers already! I'll take them all!",
+"Only a few? I'll have to shout louder!"
+],
+"woman": [
+"Ask them in! I love new faces.",
+"Somebody's curious about us. I like curious.",
+"If the neighbours say hush, don't you dare!"
+]
+},
+"prestige/Tier 4 | Their name is said in the nearest village": {
+"man": [
+"Only now and then? I'll go and flirt harder!",
+"The village talks about us! Is it filthy?",
+"Louder, village! I like hearing it!"
+],
+"woman": [
+"Say our name slowly, village. Enjoy it!",
+"They used to gossip about me. Now it's us!",
+"More gossip, please!"
+]
+},
+"prestige/Tier 5 | The villages around know them by sight": {
+"man": [
+"Every village knows us by sight. Wink back, everyone!",
+"By sight? Let them come closer!",
+"They know my face now. The baker blushed!"
+],
+"woman": [
+"Good, now they can all kiss me hello.",
+"I'm never walking past a village dance again.",
+"They see me coming and put on more stew!"
+]
+},
+"prestige/Tier 6 | People a day away recognise them": {
+"man": [
+"A day's walk? I'd go further for good company.",
+"What do they eat, a day from here?",
+"My first sweetheart lives a day away. Oh dear!"
+],
+"woman": [
+"Let's go, and stay the night!",
+"Did they blush when they said my name?",
+"I want to hug whoever's been talking about us!"
+]
+},
+"prestige/Tier 7 | The whole district knows them": {
+"man": [
+"The whole district! My heart's thumping, feel it!",
+"I've courted half this district. Now they all know!",
+"My brother said I'd only be known in taverns!"
+],
+"woman": [
+"Every fair in the district, I want them all!",
+"Oh, I'm tingling all over!",
+"Everybody kiss somebody! We've earned it."
+]
+},
+"prestige/Tier 8 | A good name: people trust them": {
+"man": [
+"Trust me with anything but your pudding!",
+"Fathers locked their doors on me. Now we're trusted!",
+"They trust us! Oh, I could squeeze every merchant!"
+],
+"woman": [
+"They even trust the loud one. I'm touched!",
+"Shake hands? I'd sooner seal it with a kiss!",
+"Good business means good suppers. Keep it up!"
+]
+},
+"prestige/Tier 9 | Respected": {
+"man": [
+"Respected, yes. Quiet, never!",
+"Must respected people go to bed early?",
+"Take me seriously, by all means. Then tickle me!"
+],
+"woman": [
+"I'm not laughing any smaller, respected or not.",
+"Respect me, and pass me the big portion!",
+"Does respect keep you warm at night?"
+]
+},
+"prestige/Tier 10 | Popular": {
+"man": [
+"I've been hugged all day. More, please!",
+"Everyone wants us for supper. I said yes!",
+"I've known lonely nights. Look how they love us!"
+],
+"woman": [
+"So many warm hands today! I held them all.",
+"People used to find me a bit much. Not now!",
+"Open the doors, let them all in!"
+]
+},
+"prestige/Tier 11 | Admired: others want to be like them": {
+"man": [
+"Young men ask me how to court. Laugh, I say!",
+"Admire me closer, I don't bite!",
+"Somebody looks up to me. Should I behave?"
+],
+"woman": [
+"You want to be like me? Eat a proper breakfast!",
+"Copy my laugh, go on. From the belly!",
+"Admired! I've gone all warm."
+]
+},
+"prestige/Tier 12 | People of rank deal with them": {
+"man": [
+"Do nobles dance close, or only bow?",
+"I made a countess snort today. Lovely sound!",
+"Don't make me whisper in front of the nobles."
+],
+"woman": [
+"Nobles take such tiny bites. It worries me.",
+"I'm not swallowing my laugh for any lord!",
+"Stiff things, these nobles. Let me loosen them up!"
+]
+},
+"prestige/Tier 13 | Every town of the province knows them": {
+"man": [
+"Every town! So many beds I haven't slept in.",
+"Somewhere in this province, an old flame's cursing me!",
+"A whole province! I'll need a bigger appetite."
+],
+"woman": [
+"Which town stays up latest? Let's go!",
+"I've danced in those towns. They'll remember!",
+"Hello, province! Come and squeeze me!"
+]
+},
+"prestige/Tier 14 | Famous all over the kingdom": {
+"man": [
+"Famous all over the kingdom! Pinch me. Harder!",
+"I'm famous, and I'm having seconds!",
+"The whole kingdom, and I'm happiest squashed in here."
+],
+"woman": [
+"Let's be famous in bed till noon tomorrow.",
+"Would the king dance with me, do you think?",
+"Famous! And I never once had to behave."
+]
+},
+"prestige/Tier 15 | Celebrated wherever they go": {
+"man": [
+"All that cheering! It warms me right down.",
+"They cheer us everywhere. Come and cuddle me here!",
+"Where's the next party? I've hardly slept, and I'm ready!"
+],
+"woman": [
+"My feet ache from dancing. Who'll rub them?",
+"I never get tired of parties. Never!",
+"A stranger danced me right off my feet. Heaven!"
+]
+},
+"prestige/Tier 16 | The great of the land praise them": {
+"man": [
+"Praise from dukes! I prefer it whispered in my ear.",
+"Great lords praise us. Did they mention my legs?",
+"A prince praised us and I blushed. Me!"
+],
+"woman": [
+"Invite the great ones to supper. I'll warm them up!",
+"I hope they praised our noise as well.",
+"Such fine words! I've got shivers down my back."
+]
+},
+"prestige/Tier 17 | The most splendid company of the kingdom": {
+"man": [
+"All this splendour! Let's roll about in it!",
+"I loved it poor, too. We sat closer.",
+"Can I touch everything? It's so beautiful!"
+],
+"woman": [
+"Is there a bigger bed in it for me?",
+"I want to dance barefoot on this floor!",
+"It's so beautiful I could bite it!"
+]
+},
+"prestige/Tier 18 | The whole world knows them": {
+"man": [
+"I want to dance with the whole world!",
+"Teach me to flirt in every language!",
+"So much world, and I've only one belly!"
+],
+"woman": [
+"Come and visit, world! We'll squeeze you in.",
+"I want to kiss this whole hall, rafters and all!",
+"Remember when we were nobody? I loved you all then!"
+]
+},
+"prestige/Tier 19 | Tales are told about them, half untrue": {
+"man": [
+"They say I kissed a mermaid. I wish!",
+"The tale with no trousers? That one's true!",
+"Who left my appetite out of the tales?"
+],
+"woman": [
+"The tales have tripled my lovers. I'm flattered!",
+"Tell me the rude one again, slowly.",
+"Never mind if it's true. Is it juicy?"
+]
+},
+"prestige/Tier 20 | Living legends": {
+"man": [
+"Legends get hungry too, you know!",
+"I'm a legend, and I still hate sleeping alone.",
+"Carve me laughing, if they make a statue!"
+],
+"woman": [
+"Everyone told me to quieten down. Look at me now!",
+"Come and hug a legend, I'm lovely and warm!",
+"Tell them we enjoyed ourselves. Promise me."
+]
+},
+"prestige/Tier 21 | Greater than any company there ever was": {
+"man": [
+"The very top! Now kiss me, somebody!",
+"Greatest ever, and I'm still hungry for more!",
+"I've loved every mouthful of the way up here."
+],
+"woman": [
+"I'm laughing and crying. Somebody hold me!",
+"The very top! Nobody sleeps before sunrise!",
+"I always wanted everything. Now I've got it!"
+]
+},
+"out/A plain job": {
+"man": [
+"Easy money! I'm spending mine on sausages and fiddlers.",
+"Plain work gives me a splendid appetite.",
+"Good, I'll have strength left for the tavern."
+],
+"woman": [
+"An easy one! We can gossip all the way.",
+"Plain job, good legs. Off we go!",
+"Nice and simple. Who's dancing with me after?"
+]
+},
+"out/Answering the first one | The second voice": {
+"man": [
+"Say it from the belly, friend!",
+"Ha! Come here and share my wineskin.",
+"Mmm, you've a lovely voice on the march."
+],
+"woman": [
+"Louder, darling! They missed that at the back.",
+"Ooh, tell me more. Leave nothing out.",
+"Mmm. Now say it again, right in my ear."
+]
+},
+"out/The leader's shout | The front one, as they march": {
+"man": [
+"Hips loose, chins up, march!",
+"Sing, you beauties! I'll take the low part!",
+"March! Sooner there, sooner back in bed!"
+],
+"woman": [
+"Come on, my darlings, big strides!",
+"Forward! Swing your arms, it feels wonderful!",
+"Move, you lovely slugs!"
+]
+},
+"out/It could get rough | Some risk of getting hurt": {
+"man": [
+"Keep your soft parts covered, all of you!",
+"Stay whole, friends. I've a barrel for us to finish.",
+"It may get rough. Not the fun sort, either."
+],
+"woman": [
+"Mind yourselves. I like you with all your bits.",
+"This could get nasty. Squeeze in close!",
+"I'm dancing tonight, so somebody guard my knees!"
+]
+},
+"out/Somebody will likely get hurt": {
+"man": [
+"I couldn't finish breakfast. That's how worried I am.",
+"There's brandy in my pack for whoever gets cut.",
+"Likely blood today. Come here, all of you, hug!"
+],
+"woman": [
+"Be scared out loud with me. It helps.",
+"No brave silence today! If it hurts, scream!",
+"Duck, darlings. Please. For me."
+]
+},
+"out/Somebody will surely get hurt": {
+"man": [
+"Somebody's getting hurt. Damn it, I'm fond of you all.",
+"If it's me, the wine goes in, not on.",
+"Big hug now, while nobody's bleeding!"
+],
+"woman": [
+"Let me look at you all, still whole and gorgeous.",
+"One of us won't be dancing tonight. I could weep.",
+"If I'm the one, bring gossip to my bedside."
+]
+},
+"out/A hard quest | One of the hard ones on the board": {
+"man": [
+"You've a big appetite, picking this. I like it!",
+"Tough meat, this job. I've good teeth.",
+"Hard work, fat purse. I'm buying a bigger bed!"
+],
+"woman": [
+"You picked a big one! Ooh, I'm tingling.",
+"Good. I was never made for dainty jobs.",
+"Pay like that deserves a party. Let's earn it!"
+]
+},
+"out/A nightmare quest | The worst one on the board": {
+"man": [
+"Bring me back from this one. I'm not done with wine.",
+"Even I didn't sing this morning. This one's bad.",
+"I left my breakfast. That's how bad this is."
+],
+"woman": [
+"Before we face this one, I adore you all.",
+"My heart's banging like a bedstead. I'm terrified.",
+"Survive this one and I'm kissing the lot of you!"
+]
+},
+"out/It suits me | They're good against this": {
+"man": [
+"Don't hold me back today. I'm in the mood!",
+"This job and me? Love at first sight!",
+"Kiss whoever found me this job!"
+],
+"woman": [
+"Oh, this job's got my name all over it!",
+"Give me the biggest helping. This one's mine.",
+"I've been aching for a job like this!"
+]
+},
+"out/It worries me | They're bad against this": {
+"man": [
+"Nothing I've got will please this lot.",
+"This one frightens me, and I'll say so.",
+"I'm cold porridge on a job like this."
+],
+"woman": [
+"Somebody strong, walk beside me. This one's not mine.",
+"This lot will shrug me off. Nobody shrugs me off!",
+"I've a big appetite, but this job could choke me."
+]
+},
+"out/The client wants my skill | An odd job, just right for them": {
+"man": [
+"My way? With gusto, then!",
+"Wanted for my talents! The decent ones, even!",
+"My way costs extra. Have them throw in wine."
+],
+"woman": [
+"My way it is! Stand well back.",
+"At last, a client who knows what's good!",
+"Do they know how loud my way is?"
+]
+},
+"out/The client wants my people": {
+"man": [
+"My folk and nobody else! I feel delicious.",
+"Send for my folk, you get my appetite too.",
+"Only my people will do? I'll teach you our rude songs."
+],
+"woman": [
+"They've had one of us before and wanted seconds!",
+"Only my homeland will do? I could burst!",
+"Why my lot? Is it the dancing?"
+]
+},
+"out/The client wants a skill I lack": {
+"man": [
+"Can't do it, but I'll be wonderful company!",
+"Teach me on the way? I'll pay in wine.",
+"They want that done? I'm good at breakfast, though."
+],
+"woman": [
+"Never done it that way. I'll try anything once!",
+"Who knows how? Show me, and don't be shy.",
+"I'm hopeless at that! I'll cheer you on, loudly."
+]
+},
+"out/The client wants other people": {
+"man": [
+"I've been the wrong guest before. I stayed till breakfast.",
+"What have those other folk got that I haven't?",
+"Client's after another people? Fine taste. I like them too!"
+],
+"woman": [
+"Not who they ordered, but I'm coming in.",
+"I'm not their sort? Give me one evening.",
+"They wanted folk from elsewhere. I hope they like loud!"
+]
+},
+"out/I'm no fighter": {
+"man": [
+"These hands never hit a soul. They prefer cuddling.",
+"The only wrestling I know is under blankets.",
+"Big voice, no punch. People always expect the punch."
+],
+"woman": [
+"I've only ever slapped bottoms. Does that count?",
+"Fighting? Me? I bruise on door frames!",
+"I can out-eat anybody here. I can't fight, though."
+]
+},
+"out/A job for my own people": {
+"man": [
+"Do they still sing the filthy songs back home?",
+"My own people! Brace yourselves, we kiss everybody hello.",
+"Nobody hurts my people. They taught me to eat!"
+],
+"woman": [
+"Back home they told me to hush. Here I come!",
+"My own people want us! I left there quite a scandal.",
+"My people gave me my first kiss. I'm helping them!"
+]
+},
+"out/A job for my people's enemies": {
+"man": [
+"Is their wine any good? I'd hate to like it.",
+"My folk would pour my beer out for this.",
+"Working for that lot puts me off my food."
+],
+"woman": [
+"I danced with one of them once. Don't tell home.",
+"Don't ask me to hug this client.",
+"Taking their money feels filthy, and not nicely."
+]
+},
+"out/Taking a side in a conflict": {
+"man": [
+"Must I hate the other side? I'm terrible at it.",
+"Get them all in one bath. They'd soon make up.",
+"When it's over, can I hug the losers?"
+],
+"woman": [
+"Can't they flirt with each other instead of fighting?",
+"I've had sweethearts from both lands. This feels horrid!",
+"Which side has the better kissers? Ours, I hope."
+]
+},
+"out/A strange time to go | Blood moon, fog, a region in danger": {
+"man": [
+"Even wine tastes wrong this week.",
+"Something's off out there. I've gooseflesh, the bad kind.",
+"This is a week for blankets and company!"
+],
+"woman": [
+"I don't even feel like flirting. Horrid week.",
+"Even I'd have stayed in bed alone this week.",
+"I keep laughing too loud. This week frightens me."
+]
+},
+"out/The enemies are very tough": {
+"man": [
+"Tougher than usual? Good, I've energy to burn!",
+"Stronger than the usual lot? Hold me, somebody!",
+"I'll sweat buckets over this lot. Have a bath ready."
+],
+"woman": [
+"That tough, are they? Ooh. Oh dear.",
+"Extra tough, this lot? My knees have gone.",
+"Don't be dainty with this lot. They're tough!"
+]
+},
+"out/Standing in the wrong place | An archer in front, a fighter at the back": {
+"man": [
+"I've been happier in the wrong bed. Move me?",
+"What a place to put a fellow like me!",
+"This spot's doing nothing for me."
+],
+"woman": [
+"I'm wasted here! Put me somewhere better, darling.",
+"Who arranged us? I don't fit here.",
+"I'll try any position once. This one's wrong, leader."
+]
+},
+"out/I packed something | Carries a battle item": {
+"man": [
+"I left out a sausage to pack something useful.",
+"Be nice to me. I've packed a little something.",
+"I came prepared! Don't faint, it does happen."
+],
+"woman": [
+"There's a treat in my bag. A useful one!",
+"Guess what I've packed! No, not that.",
+"I've brought something handy. You'll adore me for it."
+]
+},
+"out/The fort is attacked | A raid at home": {
+"man": [
+"My wine's in there, you brutes!",
+"We eat here! We sleep here! Clear off!",
+"I've had my best nights in that fort! At them!"
+],
+"woman": [
+"Nobody invited you! Out, out, out!",
+"My friends sleep in there! I'll flatten you!",
+"Up, darlings! They're after our home!"
+]
+},
+"lands/Wilderness": {
+"man": [
+"Fill your chest! That's proper wild air!",
+"What grows here that a man can eat?",
+"No tavern in these wilds? Shame!"
+],
+"woman": [
+"No neighbours to bang on the wall! Bliss!",
+"Ever slept bare out of doors? You should.",
+"Something's bitten my bum already!"
+]
+},
+"lands/Mountains": {
+"man": [
+"My thighs are burning. Grand feeling, that!",
+"Mountain cheese! Find me whoever makes it.",
+"Somebody had better share my blanket up here."
+],
+"woman": [
+"Big, steep and difficult. Just my type!",
+"Hot soup at the top, or I'm not going.",
+"Give me a pull up. Harder, darling!"
+]
+},
+"lands/Caves": {
+"man": [
+"Good place to keep wine, this.",
+"Sing something! Hear it come back fatter.",
+"Come close, I'm warmer than any lantern."
+],
+"woman": [
+"Brr! Even my bosom's got goosebumps!",
+"Tight squeeze ahead? Push me from behind.",
+"I don't like this. Give me noise and daylight."
+]
+},
+"lands/Waterside": {
+"man": [
+"Swim with me after! Bare as eggs!",
+"A sailor taught me some filthy songs.",
+"Any oysters here?"
+],
+"woman": [
+"A bucket of mussels and two spoons, please!",
+"Splash me and you'll get it back double!",
+"Boots off! My toes deserve this."
+]
+},
+"lands/Wastes": {
+"man": [
+"I'd trade my boots for one fat peach.",
+"Nothing here to squeeze, sip or bite!",
+"Did people really live out here? On what?"
+],
+"woman": [
+"So much bare ground, and none of it fun!",
+"Promise me a long, sloppy bath after this.",
+"I'd turn sour living here. Me, sour!"
+]
+},
+"lands/Ruins": {
+"man": [
+"Think of the feasts they had here!",
+"Did they finish the wine before they left?",
+"Plenty of cuddling went on here, I'll bet."
+],
+"woman": [
+"I'd have been thrown out of here weekly!",
+"I hope they never saved the good butter.",
+"Is there a big old bath? I'd fill it."
+]
+},
+"lands/A town": {
+"man": [
+"Where's the tavern? They'll know what's wrong.",
+"Come out, darlings! We're here to help!",
+"Folk are frightened. I'll buy them a round."
+],
+"woman": [
+"Something's off. Where's the gossip?",
+"The women at the well will know. Come on!",
+"Whoever's scared here, I've got plenty of hug!"
+]
+},
+"lands/A stronghold": {
+"man": [
+"Thick walls. Cold beds, I'll bet.",
+"Which way's the wine cellar?",
+"A lord's cook spoiled me rotten. Happy days!"
+],
+"woman": [
+"Big doors! I do enjoy a grand entrance.",
+"I climbed out of a castle window once. Barefoot!",
+"Lady of a castle, me? I'd ruin it beautifully!"
+]
+},
+"lands/A holy place": {
+"man": [
+"Gods, thank you for butter. And for thighs.",
+"Monks make the best beer. I've checked.",
+"I sang for the priests. Too heartily, they said."
+],
+"woman": [
+"I'll behave. For a bit.",
+"Do you think the gods ever blush at me?",
+"A priestess once told me to repent. Of what?"
+]
+},
+"lands/Another world": {
+"man": [
+"Do they even have wine in this world?",
+"My appetite's gone. That never happens. I'm frightened.",
+"Cheerful men get scared too, you know."
+],
+"woman": [
+"I don't fancy this place. And I fancy everything!",
+"Is my heart still thumping? Feel it!",
+"Don't eat a thing here. Yes, me saying that!"
+]
+},
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal": {
+"man": [
+"Hello, gorgeous! What have you got for me?"
+],
+"woman": [
+"Ooh, come to me, you lovely thing!"
+]
+},
+"foes/Bandits": {
+"man": [
+"Is thieving any fun? Truly, is it?",
+"Touch my wine money and I'll bite!",
+"My brother robbed orchards. At least we got cider!"
+],
+"woman": [
+"Which of you is sleeping with which?",
+"Rob me? I've spent it all on fun!",
+"All that hiding by the road! I'd die of boredom."
+]
+},
+"foes/Beasts": {
+"man": [
+"I bite back, beasts!",
+"What a smell! Is it mating season?",
+"Go home and make babies, you great brutes!"
+],
+"woman": [
+"I'm delicious, but I'm not your dinner!",
+"Somebody tell me these are good roasted.",
+"Mind your backsides, everybody! They've got teeth!"
+]
+},
+"foes/Celestials": {
+"man": [
+"Angels! Has heaven got a wine cellar?",
+"Yes, I sinned. It was marvellous!",
+"All that heaven, and not one smile."
+],
+"woman": [
+"Do they let you have pudding up there?",
+"With wings like those, I'd never miss a party!",
+"Priests couldn't hush me. Nor will you, angels!"
+]
+},
+"foes/Constructs": {
+"man": [
+"Give me something with a pulse!",
+"No belly, no bed. What do they fight for?",
+"Poor metal things, they've never been tickled."
+],
+"woman": [
+"Dance with me, you rattling thing!",
+"I've no idea how to flirt with clockwork!",
+"Ooh, cold metal! Keep it off my skin!"
+]
+},
+"foes/Cultists": {
+"man": [
+"Is there a feast, at least?",
+"Leave the dark, friends. We've got cheese!",
+"You can't sacrifice this body. I'm still using it!"
+],
+"woman": [
+"What have you got on under those robes?",
+"Gloomy lot! I'd have you singing by supper.",
+"Learn a filthy song, cultists! It beats chanting!"
+]
+},
+"foes/Demons": {
+"man": [
+"Look at those shoulders! Shame about the temper.",
+"Save some of that sweat for pleasure, demons!",
+"Stay on your feet, squad. We've a party to get to!"
+],
+"woman": [
+"Ooh, can I hold on by the horns?",
+"My neighbours always said I'd end up with demons!",
+"My heart's pounding! Come on, you brutes!"
+]
+},
+"foes/Devils": {
+"man": [
+"I give my sins away free, devil!",
+"Tempt me, then. I've probably had it already!",
+"No bargains, squad. Not even for a night of pleasure!"
+],
+"woman": [
+"Blackmail me? Darling, everybody knows already!",
+"What's my soul worth in pies?",
+"Say it plainly, devil! I always do."
+]
+},
+"foes/Dragons": {
+"man": [
+"Finally, something hotter than me!",
+"Breathe the other way! I've plans for this body.",
+"Nobody get cooked. I'm fond of you raw!"
+],
+"woman": [
+"Could you do a whole ox with that breath?",
+"Burn my bottom, dragon, and I'll never forgive you!",
+"I'm sweating already, and it's glorious!"
+]
+},
+"foes/Eldritch": {
+"man": [
+"So many arms, and I don't fancy one.",
+"Think of warm bread, squad. Bread and butter!",
+"Ugh. That's me off oysters."
+],
+"woman": [
+"I've lost my appetite. Me! Kill it!",
+"Sing something rude, quick! It's getting in my head!",
+"Pinch me, somebody! My mind's wandering off without me!"
+]
+},
+"foes/Ensorcelled thralls": {
+"man": [
+"Wake up! There's wine and sunshine out here!",
+"Somebody's stolen all their pleasure. That's wicked.",
+"They never said yes to this!"
+],
+"woman": [
+"When you're free, I'm feeding you all!",
+"Think of your favourite dinner! Go on, think hard!",
+"Nobody tells me what to want. Nor them!"
+]
+},
+"foes/Fae": {
+"man": [
+"Cruel and gorgeous. I've courted that before!",
+"Keep your fairy wine. I'll stick to grapes.",
+"Oh, they're lovely. Somebody hold my belt!"
+],
+"woman": [
+"If I turn into a toad, keep me fed!",
+"Nobody eat their cakes. Oh, that hurts to say!",
+"Such beauty, and not a crumb of kindness!"
+]
+},
+"foes/Gargoyles": {
+"man": [
+"Stone all over. Nothing to squeeze!",
+"You're alive now! Go out and enjoy it!",
+"I posed for a sculptor. Couldn't stop giggling."
+],
+"woman": [
+"How long since you had a good stretch?",
+"I've courted under gargoyles. Were you watching, you rascals?",
+"I'm soft all over, gargoyles! Be careful with me!"
+]
+},
+"foes/Ghosts": {
+"man": [
+"When I go, I'm leaving no bottle unopened!",
+"Brr! Somebody cuddle me after this.",
+"I'd wail too, if I couldn't taste butter."
+],
+"woman": [
+"Did you have fun, while it lasted?",
+"No weeping at my funeral! Dancing, you hear me?",
+"Oh, I'd miss being touched. Don't you, ghosts?"
+]
+},
+"foes/Golems": {
+"man": [
+"Never tired? Oh, the nights I'd have!",
+"Does your maker never give you a night off?",
+"Tire it out? Leave that to me, squad!"
+],
+"woman": [
+"If I built a golem, it'd rub my feet!",
+"Say no to your master! It feels marvellous!",
+"Who makes a body that can't feel anything?"
+]
+},
+"foes/Greenskins": {
+"man": [
+"Now that's my sort of crowd!",
+"Orcs! What are you lot drinking?",
+"Can't we skip to the party, greenskins?"
+],
+"woman": [
+"Which of you cooks? I'll spare that one!",
+"Let's have a good rough one, goblins!",
+"Save me a dance, you big green darlings!"
+]
+},
+"foes/Inquisitors": {
+"man": [
+"When were you last hugged, inquisitor?",
+"Want my confession? Bring a chair and a bottle.",
+"That wasn't witchcraft. That was a very good night!"
+],
+"woman": [
+"Go home and sin a little!",
+"They call me shameless, inquisitor. Write it down big!",
+"You'd burn people for having fun? Shame on you!"
+]
+},
+"foes/Insects": {
+"man": [
+"Too many legs to cuddle!",
+"Nothing crawls on me without an invitation!",
+"I've shared a bed with your little cousins."
+],
+"woman": [
+"Don't some of them eat their sweethearts? Terrible manners!",
+"I'm sweet, bugs, but I'm not jam!",
+"Somebody scratch my back! I'm itching all over!"
+]
+},
+"foes/Mermen": {
+"man": [
+"How do you lot cuddle underwater?",
+"Stop fighting and come up for wine, fishfolk!",
+"I sang to a mermaid for a week. Nothing!"
+],
+"woman": [
+"I swim with nothing on, fishfolk. Join me sometime!",
+"Scales! Are they ticklish, I wonder?",
+"Slap me with that fin and I'll slap back!"
+]
+},
+"foes/Plants": {
+"man": [
+"I've eaten your cousins, with butter!",
+"I'll roll in any meadow but this one!",
+"Thorns! Guard your backsides!"
+],
+"woman": [
+"Ooh, the garden's come courting!",
+"I want those petals in my bath.",
+"No biting, petal! Not before we're introduced."
+]
+},
+"foes/Skeletons": {
+"man": [
+"All that rattling! My old bed did that!",
+"I'm hugging everybody after this. Be warned!",
+"Brr! Somebody rub my arms!"
+],
+"woman": [
+"Bones! Somebody kiss me, quick!",
+"Did you dance enough, while you could?",
+"I'm keeping my flesh. I enjoy it too much!"
+]
+},
+"foes/Slavers": {
+"man": [
+"How do you sleep? Who'd even lie beside you?",
+"No winking today. I mean to hurt you.",
+"You'd sell somebody's sweetheart? You filthy lot!"
+],
+"woman": [
+"I give my love away. Nobody sells me!",
+"I'm so angry I've lost my appetite!",
+"Get them, my darlings!"
+]
+},
+"foes/Slimes": {
+"man": [
+"I've licked some daft stuff. Not this!",
+"Greedy blob! I'm the big eater here!",
+"Is it enjoying itself? I can't tell!"
+],
+"woman": [
+"It swallows things whole? Without even tasting them?",
+"It burns, loves. Mind your soft bits!",
+"Swallow me and you'll get bellyache, slime!"
+]
+},
+"foes/Soldiers": {
+"man": [
+"Who snores loudest in your barracks? Own up!",
+"I tried drilling. I kept waving at people!",
+"Come on, let's mess up their rows!"
+],
+"woman": [
+"Loosen up, soldiers!",
+"When did you lot last have a proper laugh?",
+"A captain once begged me to laugh quieter. Ha!"
+]
+},
+"foes/Spirits": {
+"man": [
+"I still swim bare in your rivers, spirits!",
+"I'll pour you a big drink after, old ones.",
+"Come closer, spirits. I don't bite!"
+],
+"woman": [
+"Old ones, did you love loudly too?",
+"I danced barefoot for you lot once!",
+"Goosebumps, all over. Ooh, I like it!"
+]
+},
+"foes/Tribesmen": {
+"man": [
+"I'll wrestle your best, tribe. Loser cooks!",
+"Teach me one of your dances after, tribe!",
+"Wild, are you? So was my last birthday!"
+],
+"woman": [
+"Louder! I can shout too!",
+"I'd so much rather feast with you lot.",
+"I bet your weddings last a week, tribe!"
+]
+},
+"foes/Vampires": {
+"man": [
+"I need all my blood, thanks. I use it!",
+"No sleeping alone tonight. Not after vampires!",
+"Don't go falling for one, squad. They're gorgeous!"
+],
+"woman": [
+"All those years, and only the one dish?",
+"My neck's for kisses only!",
+"Does nobody ever make you laugh, you pale things?"
+]
+},
+"foes/Zombies": {
+"man": [
+"I like it slow, but not like this!",
+"Somebody give me something nice to sniff!",
+"Oi, rotters! You're putting me off my dinner!"
+],
+"woman": [
+"Phew! And I love a ripe cheese!",
+"Hands off, you!",
+"I've far too much living left. Hit them hard!"
+]
+},
+"foes/Northern Jarldom": {
+"man": [
+"Is your mead as strong as they say?",
+"Come in from the cold, Northerners!",
+"I sang all night with Northerners. Lost my voice!"
+],
+"woman": [
+"Bang those shields! Louder!",
+"Cold land, big appetites. I like you already!",
+"Who do you cuddle up to, in all that snow?"
+]
+},
+"foes/Western Kingdom": {
+"man": [
+"Do knights really marry for land? Poor souls!",
+"I got chased out of one of your castles!",
+"What's for dinner at the castle, my lords?"
+],
+"woman": [
+"Does all that honour leave you any fun?",
+"Somebody kiss me before the arrows start.",
+"All those castles! Are the beds any good?"
+]
+},
+"foes/Eastern Empire": {
+"man": [
+"Your guard turned me down. Too noisy, they said!",
+"Where do you put all your feelings, guards?",
+"Go on, scratch! Something must itch!"
+],
+"woman": [
+"I'll get a giggle out of one of you!",
+"Do you whisper in bed too?",
+"Make some noise, my lovelies, I can't bear this!"
+]
+},
+"foes/Southern Isles": {
+"man": [
+"Careful, I go soft over sailors!",
+"I'd move to your islands tomorrow!",
+"An islander taught me to eat with my fingers!"
+],
+"woman": [
+"At last, people as loud as me!",
+"I had island fish stew once. I nearly wept!",
+"I'd rather be dancing on your beach, you know."
+]
+},
+"foes/Wolfkin Tribes": {
+"man": [
+"With ears like that, I'd want scratching all day!",
+"You can smell my breakfast, can't you, wolfkin?",
+"Wag your tails, I'm pleased to see you!"
+],
+"woman": [
+"Go on, howl! I'll join in!",
+"Hungry, wolves? So am I!",
+"Shout if they grab you, loves. I'll come running!"
+]
+},
+"foes/Catfolk Bazaar": {
+"man": [
+"I blew a month's pay in your Bazaar. Glorious!",
+"I'd nap in the sun with you, cats!",
+"Do you haggle over supper too?"
+],
+"woman": [
+"My kisses are free. Keep your purses!",
+"Do you purr when you're happy? I do!",
+"Watch those knives, my lovelies."
+]
+},
+"foes/Elven Woods": {
+"man": [
+"I sang under your trees. You shot at me!",
+"Do elves ever get drunk? Properly drunk?",
+"All that hush would drive me mad!"
+],
+"woman": [
+"Shush me, elf. I dare you!",
+"I'd love to live that long. Think of the meals!",
+"Did my laugh wake your woods? Good!"
+]
+},
+"foes/Dragon Throne": {
+"man": [
+"Horns! Mind your bellies, everybody!",
+"Does your lord share? Not even a ham?",
+"Are you warm to the touch, dragonkin?"
+],
+"woman": [
+"I'd spend that hoard in one glorious week!",
+"Ooh, they're big!",
+"Gold's cold to cuddle. Does your lord know that?"
+]
+},
+"foes/Orc Horde": {
+"man": [
+"An orc out-ate me. I sulked for a week!",
+"What do orcs do for a good time?",
+"People call me too much. Meet the orcs!"
+],
+"woman": [
+"I take what I'm offered, orcs. Learn the difference!",
+"Come on, big ones, I'm not delicate!",
+"All that muscle, orcs, and no cuddle for me?"
+]
+},
+"boss/Bandits": {
+"man": [
+"Who dares share your bed, outlaw?",
+"I've been robbed by nicer people. In bed, mostly.",
+"Beat their leader and the wine's on me!"
+],
+"woman": [
+"They fear you? My friends fight to sit beside me!",
+"When did anybody last sing at your table, outlaw?",
+"People call me shameless. You, outlaw, really are."
+]
+},
+"boss/Beasts": {
+"man": [
+"What an appetite you must have, you gorgeous beast!",
+"Eat me and you'll be drunk for a week.",
+"Steady, squad. I'm the juicy one, it'll want me."
+],
+"woman": [
+"Nobody tells you to eat daintily, do they, beast?",
+"Roar at it, squad! From the belly!",
+"Pity. I'd have scratched that belly all night."
+]
+},
+"boss/Celestials": {
+"man": [
+"Come down and sin a little, bright one!",
+"No regrets, feathers. Not a single one.",
+"Do you ever ruffle those wings for fun?"
+],
+"woman": [
+"Too much for you, am I, bright one? Good!",
+"Blush for me, shining one. Just once!",
+"Do you ever lick the plate, up there?"
+]
+},
+"boss/Constructs": {
+"man": [
+"Next time, build something with a belly!",
+"Charm won't work on machines. I feel naked.",
+"Smell that oil? Give me frying onions."
+],
+"woman": [
+"Mind my hips, you great clanking thing!",
+"Is any bit of that machine ticklish?",
+"Bang it like a drum, darlings!"
+]
+},
+"boss/Cultists": {
+"man": [
+"Does your god allow second helpings?",
+"Leave the cult. Come drinking with us!",
+"Your poor followers. Do they ever get a cuddle?"
+],
+"woman": [
+"They'd follow you anywhere? Take them dancing, then!",
+"Don't promise your followers joy later. They need it now!",
+"Does your cult know any rude songs?"
+]
+},
+"boss/Demons": {
+"man": [
+"That demon scares me. Somebody hold me after.",
+"You boss demons about all day? Have a drink!",
+"Hell can't have me. I'm still enjoying myself!"
+],
+"woman": [
+"Hands off, demon. I choose who grabs me.",
+"Beat that demon and I'm swimming naked tonight!",
+"My skin's crawling, demon, and not the nice way."
+]
+},
+"boss/Devils": {
+"man": [
+"My soul? It's covered in wine stains.",
+"So polite! Do devils ever undo a button?",
+"Don't let that devil pour you anything, friends."
+],
+"woman": [
+"Smooth talkers never stay for breakfast. Watch that devil.",
+"What I fancy, I ask for out loud, devil.",
+"I've no secrets, devil. I tell everybody everything!"
+]
+},
+"boss/Dragons": {
+"man": [
+"I like it hot, but not dragon hot!",
+"Do the dragons cuddle up to you at night?",
+"That one rules dragons! My knees are like custard."
+],
+"woman": [
+"Tell your dragons my thighs aren't for roasting!",
+"Dragons obey you? I'm so jealous!",
+"What a story for the bath house! Dragons!"
+]
+},
+"boss/Eldritch": {
+"man": [
+"I've woken up beside strange things. Never that.",
+"Think of warm bread. Keep thinking of it.",
+"Pinch me, somebody. Hard. I can't feel my skin."
+],
+"woman": [
+"Sing something filthy, somebody. Loudly. Please.",
+"I fancy most things. Not that.",
+"My hand, somebody. Take it. Don't look at that."
+]
+},
+"boss/Ensorcelled thralls": {
+"man": [
+"What a rotten thing, stealing somebody's wanting.",
+"Wake up, you poor dears! There's wine out here!",
+"Only my belly gives me orders, enchanter or not."
+],
+"woman": [
+"Making people say yes? That's filthy. Let them go!",
+"Come on, sweethearts, remember somebody you fancied!",
+"I've fallen for fools, but never by a spell!"
+]
+},
+"boss/Fae": {
+"man": [
+"Bored? At a fairy court? What a waste!",
+"The cruel ones never cuddle after. Keep back, squad.",
+"Fairy wine... No. No! Be strong for me."
+],
+"woman": [
+"Too loud for your court, am I?",
+"You're lovely, fairy, and I'm still not following you.",
+"When did you last get properly muddy, fairy?"
+]
+},
+"boss/Gargoyles": {
+"man": [
+"All those years standing, and never a back rub!",
+"Don't squash me, statue. I'm enjoying this body!",
+"Give me something warm to grab. Not cold stone."
+],
+"woman": [
+"Stone lips! What a terrible waste.",
+"Whoever carved you was thinking of a lover, statue.",
+"Knock it down, squad! I'll dance on the rubble!"
+]
+},
+"boss/Ghosts": {
+"man": [
+"Was it heartbreak, old ghost? It usually is.",
+"Brr! I'd warm you up if I could.",
+"Haunt me later, old ghost. I snore, mind!"
+],
+"woman": [
+"Shout it all out, old ghost. I always do.",
+"Poor old ghost. Nobody to hold, all that time.",
+"One dance, ghost, and then off to sleep."
+]
+},
+"boss/Golems": {
+"man": [
+"Make one that rubs feet, why don't you!",
+"Squeeze me by all means, but not with clay.",
+"No heartbeat in a golem. That gives me shivers."
+],
+"woman": [
+"Hands like that should be kneading dough, golem!",
+"I hug hard, golem. Let's see who cracks first!",
+"Can't even blush, poor golem."
+]
+},
+"boss/Greenskins": {
+"man": [
+"Strongest orc here, are you? Careful, I like that.",
+"I can out-roar you. Ask my neighbours!",
+"Orcs know how to feast. Shame we're fighting."
+],
+"woman": [
+"I got sent from table for roaring like an orc!",
+"Ooh, a loud one! Come here, chief!",
+"Bite me, chief, and I'm biting back!"
+]
+},
+"boss/Inquisitors": {
+"man": [
+"Guilty! Twice on feast days!",
+"Who hurt you, that pleasure's a crime?",
+"You'd burn people? I'd sooner feed them."
+],
+"woman": [
+"Yes, I did it. All of it. Gladly!",
+"Read my sins out loud, witch hunter. Slowly!",
+"My neighbours cried witch, too. I was only singing!"
+]
+},
+"boss/Insects": {
+"man": [
+"This whole swarm's yours? You have been busy!",
+"Is there honey? Please say there's honey.",
+"Nothing with six legs gets into my bed."
+],
+"woman": [
+"Anything crawling up my leg should ask first!",
+"All that buzzing, and nobody's got a tune!",
+"After these bugs, somebody's scrubbing my back. Hard!"
+]
+},
+"boss/Mermen": {
+"man": [
+"Come out and warm up with us, sea folk!",
+"Salt on my lips. I do like that.",
+"Is it cold in bed, down under the waves?"
+],
+"woman": [
+"Oysters! Tell me you brought oysters.",
+"Sea air makes me ravenous. Hurry up, you fishy thing!",
+"Sailors told me sea folk kiss beautifully. Do you?"
+]
+},
+"boss/Plants": {
+"man": [
+"Come on, you leafy beauty, wrestle me!",
+"I've napped under kinder plants than you!",
+"Tonight I'm eating greens. Out of spite!"
+],
+"woman": [
+"Do you fruit? I'm peckish!",
+"I've had lovely afternoons in long grass. Don't spoil them!",
+"Hack through that one, squad, I want strawberries after!"
+]
+},
+"boss/Skeletons": {
+"man": [
+"Not one backside among them. Poor devils!",
+"Bury me with a bottle, not with your lot!",
+"I want to die fat and old, bone master!"
+],
+"woman": [
+"Your soldiers can't even eat! That's cruel!",
+"Give me somebody with flesh on them!",
+"When I'm bones, I'll have been thoroughly used!"
+]
+},
+"boss/Slavers": {
+"man": [
+"Stop weighing up my shoulders, slaver!",
+"I can't laugh at this one. Get that slaver.",
+"I've shared supper with nicer rats, slaver!"
+],
+"woman": [
+"My body's mine, slaver, and I adore it!",
+"Is money all you see? Look properly!",
+"Flatten that slaver!"
+]
+},
+"boss/Slimes": {
+"man": [
+"Ooh, it jiggles! I can't look away!",
+"What did all that taste like, slime?",
+"Don't you slurp at me!"
+],
+"woman": [
+"Chew your food, you great wobbler!",
+"Nobody swallows me without asking nicely!",
+"I love a big appetite, but that's frightening!"
+]
+},
+"boss/Soldiers": {
+"man": [
+"Do you feed your soldiers well, commander?",
+"Come here and sweat with us, commander!",
+"That commander needs a good belly laugh."
+],
+"woman": [
+"Commander! When were you last properly kissed?",
+"Loosen up, commander!",
+"I've a soft spot for soldiers. Not today!"
+]
+},
+"boss/Spirits": {
+"man": [
+"Who made the earliest wine, old one? I'm dying to know!",
+"That spirit's chilled me. Somebody hold my hand!",
+"Haunt my bedroom instead, spirit!"
+],
+"woman": [
+"Never had a body? Oh, you've missed so much!",
+"Ooh, goosebumps, and in lovely places!",
+"Did lovers come here, old one? Did you peek?"
+]
+},
+"boss/Tribesmen": {
+"man": [
+"Chief! You and me, belly to belly!",
+"A whole tribe adores that one. I'm jealous!",
+"Beat me, chief, and I'll sing your name!"
+],
+"woman": [
+"Is your tribe any good at feasts?",
+"Leave me the chief, I'm in the mood!",
+"I'd follow you too, if you fed me well!"
+]
+},
+"boss/Vampires": {
+"man": [
+"Try wine, vampire! It's red too!",
+"Who do you still laugh with, vampire?",
+"Nibble somebody else, fangs!"
+],
+"woman": [
+"Centuries of the same dish? I'd weep!",
+"My neck's for kissing, vampire!",
+"Finish that vampire, I've plans for sunrise!"
+]
+},
+"boss/Zombies": {
+"man": [
+"Oh, that rotten stink! Somebody let me sniff your hair!",
+"I want oranges, roses, anything but that rotter's smell!",
+"I've kissed some rough mouths. Never that one!"
+],
+"woman": [
+"There goes my appetite, and I never lose it!",
+"Nobody mention stew until that one's down!",
+"I love flesh, but not like that!"
+]
+},
+"boss/Northern Jarldom": {
+"man": [
+"Does your Jarl's mead taste as good as they say?",
+"I arm-wrestled a northerner. Couldn't lift a cup for days!",
+"I like you, northerner! Shame about the Jarl."
+],
+"woman": [
+"Jarl's best! Let's get you sweating!",
+"I'd spend your northern winters entirely in bed!",
+"Give the Jarl a big squeeze from me!"
+]
+},
+"boss/Western Kingdom": {
+"man": [
+"Noble, have you ever licked a plate clean?",
+"I only bow to good cooks, noble!",
+"I courted a duke's cook. Oh, those pies, noble!"
+],
+"woman": [
+"Your sort had me thrown out for laughing!",
+"Put that noble on their backside, squad!",
+"Under all that rank, you're skin like me!"
+]
+},
+"boss/Eastern Empire": {
+"man": [
+"So calm, Imperial! Are you ticklish?",
+"My heart's going like a drum, Imperial. Isn't yours?",
+"What does the Empress do for fun, Imperial?"
+],
+"woman": [
+"Slow, are you? I do like slow.",
+"Do you gasp, Imperial? Groan? Anything?",
+"Go on, squad, ruffle that one!"
+]
+},
+"boss/Southern Isles": {
+"man": [
+"I bet you've a filthy laugh, raider!",
+"Where do you raiders drink? I'll come and find you!",
+"Come and get me, raider!"
+],
+"woman": [
+"Oh, I like this one! What a pity!",
+"I loved an Islander one summer. Worth the sunburn!",
+"Rum's on me if we flatten that raider!"
+]
+},
+"boss/Wolfkin Tribes": {
+"man": [
+"My thighs aren't supper, wolf!",
+"Does your pack eat together? I hate eating alone.",
+"Come on, wolf, let's roll about!"
+],
+"woman": [
+"I howl too, wolf. Ask my neighbours!",
+"Does your whole pack sleep in one heap? I'm jealous!",
+"Mind those wolf teeth, squad, I'm fond of your bottoms!"
+]
+},
+"boss/Catfolk Bazaar": {
+"man": [
+"I spilled wine on a Bazaar rug. Was it yours?",
+"The cream's on me if you surrender, cat!",
+"Ooh, your Bazaar cushions! I could live on those, cat!"
+],
+"woman": [
+"What's a kiss go for at your Bazaar?",
+"Blew all my pay on Bazaar honey cakes. Glorious!",
+"Purr for me, cat!"
+]
+},
+"boss/Elven Woods": {
+"man": [
+"Ever laughed till you fell over, elf?",
+"Sniff at me all you like, elf. I'm happy!",
+"Is elven wine really that good? I want some!"
+],
+"woman": [
+"Somebody make that elf blush!",
+"Not impressed? Wait till I'm out of breath!",
+"I've crammed plenty into my few years, elf!"
+]
+},
+"boss/Dragon Throne": {
+"man": [
+"Gold's cold in bed, champion!",
+"I've only ever stolen pies, champion! And a kiss!",
+"Leave that hoard alone and come and wrestle!"
+],
+"woman": [
+"You only guard it? Spend some, you daft thing!",
+"I'd roll about in that hoard, bare as anything!",
+"Beat that champion, and I'm buying a bigger bed!"
+]
+},
+"boss/Orc Horde": {
+"man": [
+"Come here, you glorious orc!",
+"What did you eat to get that far, orc?",
+"I won a pie contest, orc. I know that feeling!"
+],
+"woman": [
+"Squad, that orc's mine till I'm puffed out!",
+"Did you enjoy every fight, champion? I bet you did!",
+"Win or lose, orc, I'm bragging about you!"
+]
+},
+"after/Won | Nothing special happened": {
+"man": [
+"Come here, winners, and squeeze me!",
+"Oh, my blood's up now. Lovely!",
+"Save some breath for singing later, you lot."
+],
+"woman": [
+"We won! Who else is starving?",
+"I was told not to whoop. We won! Whoop!",
+"Shout about it, you lot!"
+]
+},
+"after/Nobody was hurt": {
+"man": [
+"No bandages? Spend the money on wine!",
+"Not one bruise? Then hug me properly!",
+"Such lovely skins, and no holes in them!"
+],
+"woman": [
+"Count your fingers, darlings. All there? Good!",
+"Nobody hurt? Then you're all dancing tonight!",
+"Not a scratch! I could bite you all!"
+]
+},
+"after/Over quickly": {
+"man": [
+"So soon? More time for the tavern!",
+"That quick? I've been teased for less.",
+"Shame. I like my pleasures to last longer."
+],
+"woman": [
+"I skipped seconds at breakfast for that?",
+"Well, that was quick. Anybody fancy a swim?",
+"Is that all? I'm still hungry!"
+]
+},
+"after/It took very long": {
+"man": [
+"Somebody rub my shoulders. I'll return the favour.",
+"Long nights I enjoy. Not that!",
+"All that time, I was thinking of my bed."
+],
+"woman": [
+"Finally! Oh, my poor feet!",
+"What a slog! I want a bath, and company.",
+"Still going at the end, you gorgeous lot!"
+]
+},
+"after/Somebody is down | To the one who fell": {
+"man": [
+"Lean on my chest, {n}. It's warm.",
+"I'm crying, {n}, and I don't care who sees.",
+"Breathe, {n}. Big, greedy breaths."
+],
+"woman": [
+"Promise me a dance, {n}. Go on, promise.",
+"I'll feed you myself, {n}. Every spoonful.",
+"I want you noisy again, {n}. Please."
+]
+},
+"after/I got hurt": {
+"man": [
+"Wine, please. The ground tasted awful.",
+"I'm up! Somebody hold me, nice and tight.",
+"Down there, I missed you all terribly."
+],
+"woman": [
+"Knocked flat! Oh, I'm furious. And sore.",
+"I'm up, and I'm hungry. Good sign, that!",
+"Fuss over me tonight. That fall really hurt."
+]
+},
+"after/It was very close | Nearly fell": {
+"man": [
+"Oh, I nearly never tasted cheese again!",
+"Hold me a minute. I nearly went down.",
+"That nearly finished me! Listen to me, I'm giggling!"
+],
+"woman": [
+"Nearly had me! Tonight I'm having two puddings.",
+"Too close! There's somebody I still haven't kissed.",
+"I nearly dropped! Feel my heart going!"
+]
+},
+"after/Barely standing | On their last strength": {
+"man": [
+"Carry me to bed. Only to sleep, sadly.",
+"I've no strength left, not even for flirting.",
+"Wine, quick, before I topple over."
+],
+"woman": [
+"Feed me, somebody. I'm about to drop.",
+"I'm being quiet. That's how bad it is.",
+"One good sneeze would flatten me."
+]
+},
+"after/I felled the boss": {
+"man": [
+"I finished their leader! Come and squeeze me!",
+"Their leader's done for. Home, bed, company!",
+"Beat their chief, and I'm tingling all over!"
+],
+"woman": [
+"Too loud, am I? I just felled their leader!",
+"I felled their chief! I'm telling it from a tabletop!",
+"I got their chief! Somebody spin me round!"
+]
+},
+"after/Torv did most of it": {
+"man": [
+"My best bottle goes to {n}. They earned it.",
+"You wore me out just watching, {n}!",
+"Rub {n}'s shoulders, somebody! They did the most!"
+],
+"woman": [
+"{n} gets first pick at supper. No arguing!",
+"You must be famished, {n}! All that fighting!",
+"Feet up tonight, {n}. You did the most."
+]
+},
+"after/Torv felled one after another": {
+"man": [
+"Oh, {n}, don't stop! One more!",
+"{n} goes through them like I go through pies!",
+"Greedy, {n}! Down they all went!"
+],
+"woman": [
+"That's it, {n}! Have seconds! Have thirds!",
+"Don't you ever get full, {n}?",
+"Who's been feeding {n}? I'll have the same!"
+]
+},
+"after/I felled several at once": {
+"man": [
+"A whole armful down in one go!",
+"Did you see them tumble? All in a heap!",
+"So many at one go! Oh, I'm shameless!"
+],
+"woman": [
+"I never could stop at one!",
+"My arms are tingling! All those, in one go!",
+"Somebody cheer! I just dropped a pile of them!"
+]
+},
+"after/I hit them all": {
+"man": [
+"Plenty for all of you! Don't be shy!",
+"I got the lot of you! More?",
+"Can't pick a favourite, so have it, all of you!"
+],
+"woman": [
+"Everybody got some? Good. Who wants seconds?",
+"There! I never leave anybody out.",
+"You all felt that! Don't pretend!"
+]
+},
+"after/A perfect hit | It felled the enemy": {
+"man": [
+"Down in one, like good wine!",
+"Mmm. Beautiful. I could do that all night.",
+"One perfect hit! I've gone weak at the knees."
+],
+"woman": [
+"Oh, yes! One hit!",
+"Did anybody see that? Say you saw that!",
+"I'm going to be smug about that hit for days."
+]
+},
+"after/A perfect hit | It did not fell": {
+"man": [
+"They took my finest and stayed up. What stamina!",
+"That beauty should've flattened them! I'm hurt!",
+"Not even a wobble? I gave that my all!"
+],
+"woman": [
+"What do they feed you? That was perfect!",
+"Fine, be stubborn. It was still a gorgeous hit.",
+"Oh, that felt lovely! Why aren't you lying down?"
+]
+},
+"after/Worn down at last | Poison, fire or bleeding did it": {
+"man": [
+"It simmered away, and down they went. Like stew!",
+"Down, and I never touched them again! Ooh!",
+"Still working, was it? Ooh, I do linger!"
+],
+"woman": [
+"I'd clean forgotten you! Down you went, though!",
+"All that time on your feet? What stamina!",
+"Give me time, they all fall for me!"
+]
+},
+"after/I felled the last one | Out of strength": {
+"man": [
+"Last one's down. Now pour wine into me.",
+"The last! Oh, I'm spent. Gloriously spent.",
+"Done! Somebody come and be my pillow."
+],
+"woman": [
+"I finished it! Now I can't even clap.",
+"They're all down! Roll me home, somebody.",
+"No more? Good. I'm lying down right here."
+]
+},
+"after/An enemy's perfect hit": {
+"man": [
+"Ow! Buy me a drink before you do that!",
+"Oh, that stings! I'll howl if I like!",
+"Beautiful hit, damn you. It really hurts."
+],
+"woman": [
+"Ooh, I'll feel that one in bed tonight.",
+"Oh, that hurts! I want fussing over tonight.",
+"Ahh! Right through me, toes and all!"
+]
+},
+"after/I took a huge blow": {
+"man": [
+"Still up! I'm built for long nights!",
+"What a thump! I felt it in my teeth!",
+"Big one, that! Somebody pat me better."
+],
+"woman": [
+"I'm glad I had seconds! That was huge!",
+"Oof! Nobody hug me for a bit.",
+"Whoof! Only one kiss ever hit me harder."
+]
+},
+"after/Torv shielded me": {
+"man": [
+"My wine is your wine, {n}. For good.",
+"I could squeeze you silly for that, {n}!",
+"That blow was mine, {n}! I've gone all weepy."
+],
+"woman": [
+"{n}, you're eating beside me tonight. I insist.",
+"That one would've flattened me, {n}. Bless you!",
+"My bruise, that was, {n}! I owe you a pudding."
+]
+},
+"after/Torv healed me": {
+"man": [
+"I'm warm all over again, {n}. Thank you.",
+"You mended me, {n}! Choose any bottle of mine.",
+"Better than any kiss, {n}, that healing!"
+],
+"woman": [
+"Ooh, {n}, that's better! Don't stop there!",
+"{n}, you've saved me for a lot more suppers.",
+"I could sing, {n}! A minute ago I couldn't breathe!"
+]
+},
+"after/What I packed helped": {
+"man": [
+"Tease me for overpacking now, you beauties!",
+"Worth its weight in cheese, that was!",
+"Oh, clever me! I packed just right!"
+],
+"woman": [
+"Out of my bag, just in time! Ha!",
+"Good thing I brought it! Go on, praise me.",
+"I knew I'd want it! I always want everything."
+]
+},
+"after/We ran | Beaten, or it could not be won": {
+"man": [
+"Run! There's a warm bed at home!",
+"Run, you gorgeous lot, run!",
+"I'm too fond of living! Run!"
+],
+"woman": [
+"Leg it! We can be ashamed over supper!",
+"It's lost! Hitch up everything and run!",
+"Run now, shout at me later!"
+]
+},
+"home/A good quest": {
+"man": [
+"We won! Open the good barrel, not the cheap one!",
+"All of us whole, and victory too. Gods, I'm happy!",
+"Won, and still fit for mischief!"
+],
+"woman": [
+"Nobody hush me tonight. We won!",
+"Oh, that was delicious. Can we win again tomorrow?",
+"What a win! My cheeks ache from grinning."
+]
+},
+"home/We won, but it cost us": {
+"man": [
+"We won. Pour the wounded the strongest we've got.",
+"Won, yes. But I can't sing with friends bleeding.",
+"Warmest spot by the fire goes to our wounded winners."
+],
+"woman": [
+"Howl all you like, you wounded. You won it!",
+"I'm greedy. I wanted the win and everybody whole.",
+"We won, and I'm hugging the wounded first. Gently!"
+]
+},
+"home/It failed": {
+"man": [
+"We lost. Hold me, somebody, I'm not proud.",
+"Lost! And I'd a victory song ready.",
+"Losing sours even good wine."
+],
+"woman": [
+"Don't go quiet on me, you lot. We only lost.",
+"Losing! I'd sooner go a week without supper.",
+"We lost, and I'm going to cry. Loudly."
+]
+},
+"home/We turned back in time": {
+"man": [
+"Turned back, and I've still got breath for singing!",
+"We turned back faster than I've left some beds!",
+"Job's not done, but feel that heartbeat!"
+],
+"woman": [
+"Turning back? I've never left a plate half full!",
+"We got out alive! Somebody squeeze me.",
+"Job's unfinished. I hate stopping halfway. Ask anybody!"
+]
+},
+"home/The boss fell easily | I did it": {
+"man": [
+"Their leader's down, and I've barely worked up a sweat!",
+"Their leader's beaten. What'll I do with all this strength?",
+"Beat their leader in no time! Who wants to wrestle?"
+],
+"woman": [
+"I felled their chief. Go on, admire me!",
+"One good thump, and their chief was mine!",
+"I felled their leader, and I loved every second!"
+]
+},
+"home/The boss fell easily | Torv did it": {
+"man": [
+"{n}, you flattened their leader! I've gone all warm!",
+"Drinks for {n}, who dropped that chief so sweetly!",
+"Show me how you felled that leader, {n}. Slowly."
+],
+"woman": [
+"{n}, that chief fell at your feet. I might too!",
+"Their chief, gone in one gulp! Still hungry, {n}?",
+"I squealed when you dropped their leader, {n}! Out loud!"
+]
+},
+"home/The boss was hard | I did it": {
+"man": [
+"Their leader's beaten. Somebody hold me up, I'm jelly!",
+"What a brute, that leader! My heart's still galloping.",
+"Beat their leader at last. Nobody wake me before noon."
+],
+"woman": [
+"Their chief's down. I'm wrung out and ravenous!",
+"I swore myself hoarse, but their chief's down!",
+"That chief fought me so hard. Gods, I felt alive!"
+]
+},
+"home/The boss was hard | Torv did it": {
+"man": [
+"{n}, you wore that chief out! What stamina!",
+"Fill {n}'s cup! That chief took some beating!",
+"At last, {n}! I roared when their leader dropped!"
+],
+"woman": [
+"Lean on me, {n}. That chief had you panting.",
+"Down at last, that chief! {n}, I'm squeezing you!",
+"You beat that brute, {n}! Eat, sleep, then boast!"
+]
+},
+"home/The boss beat us": {
+"man": [
+"What a beast, that leader. I'm still trembling.",
+"That chief thrashed us, and I gave it my all.",
+"Feed me up. I'm having another go at that leader!"
+],
+"woman": [
+"Their chief was too much. People say that about me!",
+"That chief beat us. I can't even eat. Me!",
+"Beaten by their chief! Let me swear a while."
+]
+},
+"home/Torv did most of the fighting": {
+"man": [
+"{n}, you fought like three! Where d'you keep it?",
+"Big plate for {n}, who did most of the fighting!",
+"Greedy thing, {n}, gobbling up all that fighting!"
+],
+"woman": [
+"Ooh, {n}, fighting nearly all of them! I felt spoiled.",
+"{n}, after all that fighting, who's carrying you to bed?",
+"{n}, I could've watched you fight all day!"
+]
+},
+"home/Torv took the blows for us": {
+"man": [
+"You took all those blows, {n}? Come here, you darling.",
+"I'd have a bruise on my bum but for {n}!",
+"You shielded me, {n}. I went quite weak at the knees!"
+],
+"woman": [
+"You stood in front for us, {n}? I love you!",
+"{n} got hit so we didn't. I'm spoiling them rotten.",
+"Plenty swore they'd take a blow for me. {n} did!"
+]
+},
+"home/What a moment Torv had": {
+"man": [
+"Did that really happen, {n}? I need a drink!",
+"I'll sing about {n}'s fight till the barrels run dry!",
+"What you did out there, {n}! Phwoar!"
+],
+"woman": [
+"I screamed when you did that, {n}! Pure joy!",
+"{n}! You wild, wonderful thing!",
+"Better than a feast, {n}, watching you fight like that!"
+]
+},
+"home/I'm hurt": {
+"man": [
+"It hurts like blazes. Healer, have you warm hands?",
+"Patch me up, healer. I've got plans for this body!",
+"Where's the healer? I'm not too proud to howl."
+],
+"woman": [
+"Ow! I like feeling things, but not this!",
+"I'm hurt. Put me to bed. Alone, for once!",
+"This wound's bad. Keep talking to me, please."
+]
+},
+"home/Torv is hurt": {
+"man": [
+"Healer for {n}, quick! The wine can wait!",
+"Healer now, {n}. Then I'll spoon you soup myself.",
+"Get {n} a healer! They can have my soft bed."
+],
+"woman": [
+"{n}'s bleeding! Shift, all of you, let them through!",
+"Shout as loud as you like, {n}. Help's coming.",
+"Get {n} mended! I can't dance without them."
+]
+},
+"home/I nearly died": {
+"man": [
+"I nearly died! Somebody pinch me, hard as you like!",
+"Nearly died, and with half a cheese still uneaten!",
+"So that's nearly dying. Give me noise, give me company!"
+],
+"woman": [
+"I almost died! Feed me something with butter.",
+"Oh, air! Lovely air! I thought I was dead.",
+"I nearly died! Feel my heart, it's galloping!"
+]
+},
+"home/Torv nearly died": {
+"man": [
+"Nearly dying, {n}? There's too much wine left for that!",
+"Stay close, {n}. You nearly died, and I'm still shaking.",
+"We nearly lost {n}. I wept, and I'm not ashamed."
+],
+"woman": [
+"Alive! {n}'s alive! Oh, come here!",
+"Let me hear you breathe, {n}. I thought you'd died.",
+"I want you old and fat, {n}, not nearly dead!"
+]
+},
+"home/All the pay": {
+"man": [
+"The whole pay! I can already taste roast goose.",
+"Full pay! Oh, my purse has missed this feeling.",
+"Bless that client, the full sum! I could squeeze them!"
+],
+"woman": [
+"All of it! Let's spend some before we turn sensible.",
+"Full pay! Hear it jingle? Better than fiddles!",
+"Full pay! Who'll come to market and misbehave with me?"
+]
+},
+"home/Part of the pay": {
+"man": [
+"Part pay's like half a pint. Cruel!",
+"Short pay? I gave them all of me!",
+"They kept some back? Then it's small beer for me."
+],
+"woman": [
+"I never leave anyone short. Why do clients?",
+"Skimped on our pay! I bet they skimp on butter.",
+"Only part of our pay? I'll shout under their window!"
+]
+},
+"home/No pay": {
+"man": [
+"No pay? I sweated buckets for that client!",
+"Not a coin! There goes my cask of red.",
+"Who'll stand me a drink? We weren't paid a penny."
+],
+"woman": [
+"Nothing? Not even a ham? Shame on them!",
+"No pay! Let me at that client, I'm loud!",
+"Unpaid! It's beans, then, and I'm still having seconds."
+]
+},
+"home/We found something": {
+"man": [
+"Went out for a job, came home with extra!",
+"Come closer and see what we found. Go on!",
+"Found on the way, and I'm bursting to show you!"
+],
+"woman": [
+"Me, come home with empty arms? Look what we found!",
+"Oh, finding things! It makes me giddy.",
+"Guess what we found! No, don't, I can't wait!"
+]
+},
+"home/What I packed was worth it": {
+"man": [
+"Oh, I'm glad I packed that! I could hug it!",
+"Packed just right! Come and slap my back!",
+"What I packed came in handy! I know my needs."
+],
+"woman": [
+"What I packed came good! I feel so clever.",
+"I followed my gut when I packed, and it worked!",
+"Useful, what I packed! Kiss the packer!"
+]
+},
+"home/I never needed what I packed": {
+"man": [
+"Never used what I packed. I could've brought cheese!",
+"All that lugging, and never a use for it. Pity!",
+"What I packed never got a turn, poor thing."
+],
+"woman": [
+"Packed it, carried it, never touched it. Not like me!",
+"Didn't need what I packed. I do like having plenty!",
+"Didn't need it after all. Now who'll rub my shoulders?"
+]
+},
+"home/Packed it and got hurt anyway": {
+"man": [
+"Ouch! What good was packing that? Pour me something.",
+"Careful packing didn't save me. Come and comfort me.",
+"Packed for it, and I'm still howling! Ow, ow!"
+],
+"woman": [
+"I packed so sensibly, for once! And I'm still hurt!",
+"What I packed didn't help. Hold my hand, it hurts.",
+"I trusted what I packed. Ooh, that stings!"
+]
+},
+"home/I did well on the way | At a curio": {
+"man": [
+"I managed that tricky bit, and I'm tingling all over!",
+"They said I was all noise. I got us through!",
+"How'd I get us past it? Supper first, then secrets!"
+],
+"woman": [
+"That tricky bit was delicious! Find me another.",
+"Wasn't I gorgeous, getting us past that tricky bit?",
+"Ooh, that tricky bit gave me such an appetite!"
+]
+},
+"home/Torv did well on the way": {
+"man": [
+"{n}, that was tricky, and you were smooth as cream!",
+"So clever back there, {n}! Cleverness makes me go weak.",
+"I'd have botched that tricky bit, {n}. Drink with me!"
+],
+"woman": [
+"{n}, that was so clever! I could bite you!",
+"How were you so calm back there, {n}? I'd have squealed.",
+"That tricky bit, {n}! Will you teach me?"
+]
+},
+"home/I failed on the way": {
+"man": [
+"Well, that went wrong! I got carried away. Sorry.",
+"That mess on the way was mine. I'll pour.",
+"Go on, tease me. I botched it good and proper."
+],
+"woman": [
+"My mess, that! I'm ashamed, and I'm never ashamed!",
+"I botched it, being too eager. Slower next time.",
+"I botched that on the way. Hold me, I'm cross."
+]
+},
+"home/Torv failed on the way": {
+"man": [
+"Oh, {n}, what a glorious mess you made of that!",
+"Nobody scold {n}! I like a person who tries things.",
+"Don't creep off over a blunder, {n}. I'd miss you."
+],
+"woman": [
+"Swear about it, {n}! Good and loud. It helps.",
+"You went at it boldly, {n}. I like bold.",
+"Want a cuddle, {n}? That went horribly wrong for you."
+]
+},
+"week/I went up a level": {
+"man": [
+"All this new strength, and nobody to hug?",
+"My blood's up! What's next?",
+"Stronger, and still this charming. Heaven help you all!"
+],
+"woman": [
+"Who wants lifting? Form a queue!",
+"I'm stronger, and I'm going to be unbearable!",
+"Oh, I like me like this!"
+]
+},
+"week/I could, but my heart isn't in it | Morale too low to level": {
+"man": [
+"I've room to grow, but no appetite for it.",
+"Get stronger? Just hold me a minute instead.",
+"I could do better, but even wine tastes flat."
+],
+"woman": [
+"Me, not greedy for more? I'm worried too.",
+"My fire's gone low. Blow on it, somebody.",
+"I can't. I haven't laughed properly in days."
+]
+},
+"week/I got worse | Morale fell": {
+"man": [
+"I've lost my touch. Me!",
+"Such good hands I had, and now they fumble.",
+"Be kind to me. I'm bungling the lot lately."
+],
+"woman": [
+"Don't tease me about my mistakes just yet.",
+"I'm all thumbs, and too sad to swear about it.",
+"I botched it all, then cried in the pantry. Loudly."
+]
+},
+"week/I got better at my skill": {
+"man": [
+"Smooth as butter! I'm improving!",
+"Come closer, see how well I do it now!",
+"Ha! These hands have learnt something respectable."
+],
+"woman": [
+"Go on, praise me. I'll take plenty!",
+"Oh, that came out gorgeous!",
+"They said I'd no patience. Look at me improve!"
+]
+},
+"week/My training is done": {
+"man": [
+"Lessons done! Teacher, the wine's on me!",
+"My old master swore I'd only ever finish dinners.",
+"All learnt! Now can I stay in bed?"
+],
+"woman": [
+"Lessons over! Who's coming out to celebrate?",
+"I stuck it to the end. Me, sitting still!",
+"I'll miss my teacher. We had such gossip!"
+]
+},
+"week/A week of lessons": {
+"man": [
+"All that sitting for lessons! My poor backside.",
+"Teacher, you've earned a drink with me this week.",
+"I learn best with cheese in reach."
+],
+"woman": [
+"More lessons, please! I'm greedy for them.",
+"Must lessons be so hushed? I learn out loud.",
+"Told off for humming. Twice!"
+]
+},
+"week/I taught somebody": {
+"man": [
+"Did I teach well? I got terribly excited.",
+"Teaching's thirsty work. Fetch the big jug!",
+"I'd no idea I had so much to teach!"
+],
+"woman": [
+"Somebody feed my pupil, they've earned it!",
+"Nobody nods off when I'm teaching!",
+"I cheered each little thing my pupil got right."
+]
+},
+"week/A week of work": {
+"man": [
+"A week's work done. Now spoil me rotten!",
+"Good hard work! I feel marvellous.",
+"I sang the whole week's work through. Sorry, neighbours!"
+],
+"woman": [
+"I've earned a long, hot, lazy evening.",
+"I've done my bit. Push back the tables, we're dancing!",
+"Honest sweat! I'm rather proud of it."
+]
+},
+"week/A week without a job": {
+"man": [
+"Use me, would you? I'm going to waste!",
+"A whole week of naps. Even I'm full.",
+"All this vigour, and not one job for it!"
+],
+"woman": [
+"Nothing to do but gossip. I know everything now!",
+"I'm too lively for all this sitting about!",
+"I want to be sweaty and useful again!"
+]
+},
+"week/A week in bed": {
+"man": [
+"After that sickbed, I need a proper roast.",
+"Nobody smuggled me any wine in that sickbed!",
+"I'm up! Come here, I've missed having company."
+],
+"woman": [
+"Out of bed at last! Who's got gossip?",
+"I missed noisy suppers with you lot.",
+"Never tuck me in that long again!"
+]
+},
+"week/Came home hurt": {
+"man": [
+"Ow! Hug me on the other side.",
+"Patch me up, I've plenty of living left!",
+"I bellowed like a bull when it got me."
+],
+"woman": [
+"It hurts! I'm not suffering this quietly.",
+"Bring me something sweet. I've been brave.",
+"Can I still dance with this? Tell me honestly."
+]
+},
+"week/Healed": {
+"man": [
+"All mended! Squeeze me as hard as you like!",
+"The wound's closed. Open a bottle!",
+"No more pain. Oh, I've missed feeling this good."
+],
+"woman": [
+"Healed! Now I can roll about in bed again.",
+"Want to see my scar? It's a beauty!",
+"Clever old body! I'm buying it a pie."
+]
+},
+"week/Back from working for a client": {
+"man": [
+"I'm back! Did my bed miss me?",
+"A whole week, and that client never poured wine!",
+"I had the client singing by the third day."
+],
+"woman": [
+"My client blushed at all my best stories.",
+"I'm back! Tell me who's been misbehaving.",
+"Lovely beds at the client's. Nobody to tease, though."
+]
+},
+"week/Raised spirits": {
+"man": [
+"My appetite's back, and for all of it!",
+"I woke up singing. Did I wake you?",
+"I kissed the gatepost this morning. I'm that happy!"
+],
+"woman": [
+"Oh, I'm in a gorgeous mood! Come and share!",
+"My wicked giggle's back!",
+"Everything smells delicious again. Even you!"
+]
+},
+"week/Low spirits": {
+"man": [
+"Hold me a while. I've gone cold inside.",
+"You all expect me jolly. I'm not, this week.",
+"I left good cheese on my plate. Me."
+],
+"woman": [
+"Tell me something filthy. I need cheering up.",
+"I had a good cry. A loud one.",
+"Even my bed's no comfort just now."
+]
+},
+"week/Too little food": {
+"man": [
+"Feed me! I'm a man of appetite!",
+"Is that all we get? I'd only just started!",
+"Stop counting the sausages and pass them over!"
+],
+"woman": [
+"More butter. More bread. More everything!",
+"I miss being too full to stand up.",
+"Don't hug me, I might bite you!"
+]
+},
+"week/Nothing to drink": {
+"man": [
+"So little to drink! What are we, monks?",
+"Fill my cup to the brim, for pity's sake!",
+"I'd even drink water. Buckets of it!"
+],
+"woman": [
+"I'm parched! Who do I have to charm?",
+"Get some barrels in, I beg you!",
+"How can I sing with a throat this dry?"
+]
+},
+"week/No way to wash": {
+"man": [
+"Fill me a hot tub. There's room for two!",
+"I stink! And I'd so hoped for company.",
+"A bit of sweat's lovely. This isn't a bit."
+],
+"woman": [
+"No hugs until there's soap. It's killing me!",
+"Get some water in, and somebody scrub my back!",
+"I want hot water up to my chin!"
+]
+},
+"week/No proper clothes": {
+"man": [
+"Clothes, please, before I give you all a show!",
+"How can I flirt dressed like this?",
+"Something soft to wear. I like being stroked."
+],
+"woman": [
+"People tell me to cover up. With what?",
+"Proper clothes, please! Something easy to unlace.",
+"There's a draught where no draught should be!"
+]
+},
+"week/No medicine": {
+"man": [
+"No medicine? With the way I live?",
+"Get medicine in. I plan on growing old and fat.",
+"I feel splendid. Buy medicine and keep me splendid!"
+],
+"woman": [
+"What if I catch something? I hug everybody!",
+"Not even something for a sore head? Cruel!",
+"Buy medicine! I'm enjoying myself too much to die."
+]
+},
+"week/Nothing to do for fun": {
+"man": [
+"A week without music! Are we dead?",
+"Skittles, dice, kissing games, I'll play anything!",
+"Nobody's laughed till they cried all week. Shameful!"
+],
+"woman": [
+"This fort needs a party. I'm volunteering!",
+"Let's play forfeits! I want to lose.",
+"Not one late night all week! I feel robbed."
+]
+},
+"week/A bad place to sleep": {
+"man": [
+"I can't invite company to a bed like that!",
+"Feathers! Give me feathers to sleep on!",
+"Bed's my favourite place, and you've spoilt it."
+],
+"woman": [
+"I want a bed I can sprawl in!",
+"Soft pillows. Lots. I'm begging you.",
+"A rotten night makes me a rotten flirt."
+]
+},
+"week/Something new to eat | The first time": {
+"man": [
+"Oh, hello, you delicious thing!",
+"That's new! Somebody hug the cook from me.",
+"All these years eating, and I'd never tasted this!"
+],
+"woman": [
+"I moaned out loud at that, and I'm not sorry.",
+"That's new, and I want seconds!",
+"My toes curled at the first bite!"
+]
+},
+"week/Something new to drink": {
+"man": [
+"That's a new one! Fill it up again.",
+"I thought I'd drunk them all. Beautiful!",
+"New drink! Sit close and share the jug."
+],
+"woman": [
+"Ooh, that one went right to my toes!",
+"Who's been hiding this jug from me?",
+"New friend in my cup! Do stay the night!"
+]
+},
+"week/Something new to wash with": {
+"man": [
+"Scrub my back, somebody? I'll do yours!",
+"Leave me alone with this for an hour.",
+"Clean never felt this naughty before!"
+],
+"woman": [
+"Ooh, I want to smell good enough to bite!",
+"Sniff my neck. Go on, properly!",
+"I'll be singing while I scrub!"
+]
+},
+"week/New clothes": {
+"man": [
+"Find me a wedding to wear this to!",
+"I strutted all the way here in it.",
+"Oh, spoil me again!"
+],
+"woman": [
+"Can I still eat a big supper in this?",
+"They say I show off. Now I can!",
+"Come and feel this. I don't mind!"
+]
+},
+"week/New medicine": {
+"man": [
+"Good! I mean to dance until I'm ninety.",
+"Is there any for a sore heart?",
+"I groan like a bear when I'm poorly. Be ready."
+],
+"woman": [
+"Does it help if I've eaten too much?",
+"Get well quickly, all of you. I want company!",
+"I could kiss whoever mixed this."
+]
+},
+"week/Something new for fun": {
+"man": [
+"Move over, I'm joining in!",
+"Bring ale! Nobody sleeps before I do.",
+"I've been bored to tears. Not any more!"
+],
+"woman": [
+"Come on, up! Bed can wait!",
+"I want a go. Then another go!",
+"Sit close to me. I get excited!"
+]
+},
+"week/A better room": {
+"man": [
+"Don't expect me up before noon!",
+"Oh, I'm going to wallow in there!",
+"I'm having breakfast in bed tomorrow. A big one."
+],
+"woman": [
+"Ooh, I could purr.",
+"I'm having company in my room tonight!",
+"I used to share with six snorers. Now look!"
+]
+},
+"week/Enjoyed something this week | Any need": {
+"man": [
+"Again! Same again, and double!",
+"I had happy tears running down my face.",
+"That was so good I've told everybody twice."
+],
+"woman": [
+"Mmm. I'm still tingling.",
+"Yes, that was me groaning. It was heavenly!",
+"They say I enjoy myself too much. Rubbish!"
+]
+},
+"week/We ran out of something": {
+"man": [
+"Gone? Oh, that's cruel!",
+"I'll go and charm some out of the neighbours.",
+"Next time buy double. No, triple!"
+],
+"woman": [
+"All gone? But I wasn't finished!",
+"Somebody run to market. I'm begging you!",
+"I had more than my share. Sorry!"
+]
+},
+"week/Something is running low": {
+"man": [
+"Hide it from me. I'm serious.",
+"Go sparingly? Me? Oh, have mercy!",
+"I dreamt we'd run out. Horrible!"
+],
+"woman": [
+"Is that all we've got left? I'm panicking!",
+"Get plenty more in. You know me!",
+"Nearly out? Oh, don't do that to me."
+]
+},
+"week/A new building": {
+"man": [
+"Has anybody danced in there yet? Shame!",
+"Race you inside! Loser pours.",
+"Open up! I'll sing and see if it echoes."
+],
+"woman": [
+"Let's give it a proper feast!",
+"Ooh, what a beauty! Let me in!",
+"Will it be nice and warm at night?"
+]
+},
+"week/A building got better": {
+"man": [
+"Builders, your drinks are on me!",
+"Don't stop there. Do the rest!",
+"I went in just to stretch my arms out. Bliss!"
+],
+"woman": [
+"Bigger! Oh, I do like bigger.",
+"I liked it before. Now I'm in love!",
+"Lots more room to be loud in!"
+]
+},
+"week/We made something new | The one who made it": {
+"man": [
+"Hold it. Stroke it. Isn't it lovely?",
+"I swore, I sweated, and I loved it.",
+"My first one! Pour me something strong."
+],
+"woman": [
+"I made that! I'm hot all over!",
+"Come here and admire it with me!",
+"They said I only cared for fun. Look!"
+]
+},
+"week/We finished somebody's order": {
+"man": [
+"Job done! Somebody strike up a tune!",
+"I hope they enjoy it shamelessly.",
+"I'm proud as a cockerel! Order more, everybody!"
+],
+"woman": [
+"Are we paid? Then let's eat something fat!",
+"I hope it makes them grin all night.",
+"Delivered! Come here, you all get a hug!"
+]
+},
+"week/We found a recruit | A new person waits at the door": {
+"man": [
+"Pour them a big one, then ask.",
+"Shall I go and charm them for you?",
+"Another body round the table! Say yes!"
+],
+"woman": [
+"Somebody new? Ooh, do they laugh easily?",
+"I hope they snore. I like a noisy house.",
+"Somebody who might stay? My stomach's all flutters!"
+]
+},
+"week/We took a captive": {
+"man": [
+"Nobody to hug in there. Poor devil.",
+"Do they like cheese? I've some put by.",
+"Cages turn my stomach, and nothing does that."
+],
+"woman": [
+"Are they getting something hot to eat?",
+"Locked up? That would finish me.",
+"I'll go and sing them something cheerful."
+]
+},
+"week/We found a relic": {
+"man": [
+"How many hands have stroked this, I wonder?",
+"Somebody in love made that. I'm certain.",
+"What did people eat when this was new?"
+],
+"woman": [
+"I bet people had great parties around this.",
+"Let's keep it where we eat!",
+"May I touch it? Too late, I have!"
+]
+},
+"week/A rare recruit": {
+"man": [
+"Oh, I'm smitten already!",
+"Quick, pour the good stuff! Keep them here!",
+"If they say no, I'll weep in the street."
+],
+"woman": [
+"That good? Feed them before they leave!",
+"My heart's racing! Please let them join.",
+"Give them the softest bed. Mine, if need be!"
+]
+},
+"week/A rare captive": {
+"man": [
+"I'd sooner drink with them than sell them.",
+"All that talent, and nobody to cuddle.",
+"Worth that much? Nobody's ever priced me!"
+],
+"woman": [
+"Somebody that splendid, in a cage? What a waste.",
+"A fortune? We'll eat like kings!",
+"Give them the good meat. They're worth it."
+]
+},
+"week/A rare relic": {
+"man": [
+"I've had great loves less beautiful than this.",
+"I've forgotten my supper. Me! Just look at that.",
+"That's too lovely! I've got to hug somebody!"
+],
+"woman": [
+"Oh, you gorgeous thing! Come to me!",
+"Wake the others! They have to see this!",
+"I squealed! Did they hear me in the village?"
+]
+},
+"week/I'm new here | My first week": {
+"man": [
+"I was shy at first. For an hour.",
+"Who do I flirt with to get seconds?",
+"My last captain counted my sausages. I'm happier here."
+],
+"woman": [
+"My last company wanted me quieter. You don't!",
+"Somebody here snores beautifully. I feel at home.",
+"Ask me to supper, somebody. I'm good company!"
+]
+},
+"week/Somebody joined us": {
+"man": [
+"New one! Do you drink, dance or sing?",
+"Eat up, newcomer. We're a lot to handle!",
+"I've been grinning at the new one all day."
+],
+"woman": [
+"Come here, new one! I hug hard.",
+"I've saved the new one a seat by me.",
+"What makes the new one laugh? I'll find out."
+]
+},
+"week/Somebody became a thrall": {
+"man": [
+"I've no appetite for this. None.",
+"Can a thrall fall in love? Who'd allow it?",
+"I'm taking our new thrall a mug of ale."
+],
+"woman": [
+"A thrall? Oh, I don't like that one bit.",
+"Let them sit and eat with us, please.",
+"Do they get any evenings to themselves?"
+]
+},
+"week/Somebody left us": {
+"man": [
+"I should have poured them another and listened.",
+"Come back, you fool! I miss you.",
+"I'd have danced them back through the gate."
+],
+"woman": [
+"That leaves a cold seat at supper.",
+"I'm going to cry, and I'm not hiding it.",
+"Come on, all of you, sit closer tonight."
+]
+},
+"week/You sent somebody away": {
+"man": [
+"Couldn't you have shouted at them instead?",
+"I was fond of them. I'm fond of everybody.",
+"Pour me one. I don't like this."
+],
+"woman": [
+"Did you give them a good meal first?",
+"I hate this. I never got my goodbye kiss.",
+"That can't have been easy. Come, sit with me."
+]
+},
+"week/Somebody was sold | A thrall or captive": {
+"man": [
+"That was a person, not a ham!",
+"Somebody may have loved them. Did you ask?",
+"No dancing for me today. Not after that."
+],
+"woman": [
+"Don't spend that money on my supper.",
+"Will they be warm there? Will anybody be kind?",
+"Never do that again. I'm asking you nicely."
+]
+},
+"week/Somebody escaped": {
+"man": [
+"Good luck out there! Kiss somebody for me!",
+"Gone? And they never tried my garlic stew!",
+"Were my songs that bad?"
+],
+"woman": [
+"Run, you gorgeous fool! Run and get fat!",
+"I hope somebody's running them a hot bath.",
+"Clean away! Oh, my pulse is racing!"
+]
+},
+"week/Torv and I are friends": {
+"man": [
+"{n} never once shushed me. I'm keeping them!",
+"Come here, {n}! I hug my friends properly!",
+"Friends, {n}! So, what's your favourite cheese?"
+],
+"woman": [
+"Friends, {n}! Now you get my filthy stories!",
+"Dance with me, {n}! That's what friends do!",
+"Tell me everything you fancy, {n}. I'm your friend!"
+]
+},
+"week/Torv is my best friend": {
+"man": [
+"{n} gets my last sausage. Only {n}!",
+"I can even be quiet with {n}. Imagine, me!",
+"Only you know who I really pined for, {n}."
+],
+"woman": [
+"I'd leave a good party for you, {n}.",
+"{n} knows all my secrets. Even the tame ones!",
+"Nobody's laugh fills me up like yours, {n}."
+]
+},
+"week/Torv is my rival": {
+"man": [
+"{n} got the bigger cheer. I want it back!",
+"Oh, {n} gets my blood up! Again, again!",
+"Careful, {n}. I'm greedy for winning too!"
+],
+"woman": [
+"Beating you will taste wonderful, {n}!",
+"I want what {n}'s got, and seconds!",
+"Faster, {n}! I enjoy a good chase!"
+]
+},
+"week/Torv is my enemy": {
+"man": [
+"I love everybody! Not {n}.",
+"{n} called my laugh vulgar. Well, it's staying!",
+"No kiss on the cheek for you, {n}!"
+],
+"woman": [
+"{n} says I should be ashamed. Of what?",
+"Go and be sour somewhere else, {n}!",
+"I've room for everyone, {n}. Not for you!"
+]
+},
+"week/Torv and I drifted apart": {
+"man": [
+"We've gone all polite, {n}. I hate polite.",
+"I still save {n} the crispy bits. Silly, eh?",
+"{n} and I used to sing ourselves hoarse."
+],
+"woman": [
+"I've plenty of company, {n}. I want yours.",
+"{n} used to laugh till they snorted. I miss it.",
+"I never even got to shout at {n}. It just faded."
+]
+},
+"week/Torv and I made peace": {
+"man": [
+"Squeeze me, {n}! Harder! Oh, I've missed this!",
+"Friends again, {n}? Then pinch my bread again!",
+"Shout at me any time, {n}. Just keep talking."
+],
+"woman": [
+"I was starved of you, {n}. Come here!",
+"Making up with {n} beats any feast!",
+"I hate sulking, {n}. Let's never do it again!"
+]
+},
+"week/Torv and I are in love": {
+"man": [
+"{n} loves me! Wake everyone up!",
+"I'm hungry all day, {n}, and it's for you!",
+"Stay for breakfast, {n}. Stay for all of them."
+],
+"woman": [
+"My knees have gone, {n}. Hold me up!",
+"{n}'s mine, and I'm telling the whole fort!",
+"I want all of you, {n}. Morning breath too!"
+]
+},
+"week/Torv and I are engaged": {
+"man": [
+"One bed for life, {n}! Make it a big one!",
+"They swore I'd never settle. Watch me, {n}!",
+"I'll cry right through our wedding, {n}. Loudly!"
+],
+"woman": [
+"Three days of wedding feast, {n}! No, four!",
+"Let's marry slowly, {n}. I want to taste it.",
+"I'm marrying {n}, and I'll dance till I drop!"
+]
+},
+"week/Torv and I got married": {
+"man": [
+"Married to {n}! Nobody knock till noon!",
+"We'll need a stronger bed, {n}!",
+"I'm all yours now, {n}, snores and songs included!"
+],
+"woman": [
+"I ate, I danced, I married {n}!",
+"Everything I've got is yours now, {n}. Help yourself!",
+"Married, {n}, and I want you even more!"
+]
+},
+"week/Torv and I are in trouble | A couple who quarrel": {
+"man": [
+"{n} and I only get loud in anger now.",
+"Back to back in bed, {n}? I hate it.",
+"{n} thinks I love everybody the same. I don't!"
+],
+"woman": [
+"I still want you, {n}. Even furious.",
+"When did we last laugh in bed, {n}?",
+"Hold me first, {n}. Then we'll argue."
+]
+},
+"week/Torv and I broke up": {
+"man": [
+"They think I'll forget {n} by morning. I won't.",
+"I'll be howling over {n} all night. Sorry!",
+"I loved you greedily, {n}. I'm not sorry."
+],
+"woman": [
+"We're done, {n}, but oh, we were good!",
+"No more {n} and me. Even wine tastes flat.",
+"Take me dancing, somebody. {n} and I are finished."
+]
+},
+"week/Torv and I are divorced": {
+"man": [
+"Divorced, {n}, and I still reach over at night.",
+"I'd marry {n} all over again. Isn't that stupid?",
+"Divorced from {n}. Somebody hold me, I'm not proud."
+],
+"woman": [
+"We're divorced, {n}. Go and enjoy yourself. Please.",
+"We laughed so much once, {n}. I'll keep that.",
+"I loved {n} loudly. I'll cry loudly too."
+]
+},
+"week/Torv and I are together again": {
+"man": [
+"{n}'s back in my arms! Bar the door!",
+"A second helping of you, {n}? Yes, please!",
+"I was no good at sleeping alone, {n}."
+],
+"woman": [
+"I tried to go off you, {n}. Hopeless!",
+"We've got catching up to do, {n}. Now!",
+"{n} wants me back, noise and all!"
+]
+},
+"week/Torv is my family | They find out": {
+"man": [
+"{n}'s my family? More cheeks to kiss!",
+"So who gave us our appetites, {n}?",
+"Family, {n}! Now you're stuck with my singing!"
+],
+"woman": [
+"You're my blood, {n}? Come and be squashed!",
+"Tell me our family's scandals, {n}. All of them!",
+"Did they call you loud as well, {n}?"
+]
+},
+"week/My family is in our cage | Kin taken captive": {
+"man": [
+"My family's caged, and I can't swallow a bite.",
+"Take my wages! Just let my family out!",
+"I'll sing to them all night. They're my family."
+],
+"woman": [
+"Who's got the key? My family's in there!",
+"I can't laugh while my family's in that cage.",
+"My family needs holding, not bars."
+]
+},
+"week/The week's news | An event": {
+"man": [
+"What a week! My heart's still galloping!",
+"I'll be bragging about this week when I'm ninety!",
+"Does big news make anybody else ravenous?"
+],
+"woman": [
+"I want to hear it all again, with wine!",
+"My blood's up! Somebody dance with me!",
+"Well! Nobody can call us dull now."
+]
+},
+"week/A long event is over": {
+"man": [
+"All those weeks! Now I want something sweet.",
+"So that's finished. Who fancies a long hot bath?",
+"It's really over? Oh, squeeze me, somebody!"
+],
+"woman": [
+"It's done! I'm off to be thoroughly lazy.",
+"I've held my breath for weeks. Now I'll shout!",
+"Over? Then I want everybody round one table tonight!"
+]
+},
+"week/Spring comes": {
+"man": [
+"Spring! Everyone's at it, even the frogs!",
+"Fresh peas soon! And bare arms!",
+"Who's coming for a roll in the new grass?"
+],
+"woman": [
+"Spring! I want mud between my toes!",
+"Up, you lazy lot! It's spring, come and flirt!",
+"I could eat spring blossom by the fistful!"
+]
+},
+"week/Summer comes": {
+"man": [
+"Summer! Off with the boots, and the rest!",
+"Ripe cherries and warm skin. Oh, I love summer!",
+"Swim with me tonight! Bring nothing!"
+],
+"woman": [
+"Summer! Peaches, and juice all down my chin!",
+"I'm told to cover up. In summer? Never!",
+"Let me sweat! I've waited all year for summer."
+]
+},
+"week/Autumn comes": {
+"man": [
+"Autumn! Mushrooms in butter, I could weep!",
+"New wine soon! Let me tread the grapes!",
+"Get me plums before they're all gone!"
+],
+"woman": [
+"Autumn! I'm fattening up, and proudly!",
+"Hot chestnuts! I'll burn my fingers, I don't care.",
+"One last swim before the cold! Who's brave?"
+]
+},
+"week/Winter comes": {
+"man": [
+"Winter! Everyone into one big bed!",
+"My feet are ice. Who'll have them?",
+"I sleep hot as an oven. Winter guests welcome!"
+],
+"woman": [
+"Long dark evenings, and I know such wicked stories!",
+"Snowball fight! Loser rubs my back!",
+"Winter already? My skin misses the sun."
+]
+},
+"paper/Goods came in": {
+"man": [
+"Something for nothing? Oh, that warms my blood!",
+"Tell me it pours. Please, tell me it pours!",
+"Free? My favourite flavour!"
+],
+"woman": [
+"Ooh, open it! Slowly, so I can savour it.",
+"Free? Then let's be greedy about it!",
+"All for us? I'm tingling!"
+]
+},
+"paper/Goods stolen or spoiled": {
+"man": [
+"Gone? And we never even got to enjoy it!",
+"Oh, that hurts. I had big plans for that.",
+"Come here, you. A loss like that needs a cuddle."
+],
+"woman": [
+"I'm going to swear now. Cover your ears!",
+"Ugh. I need pudding after that news.",
+"Whatever's left, let's use it up tonight!"
+]
+},
+"paper/Gold came in": {
+"man": [
+"Spend some while it's still warm, I beg you!",
+"Come to me, you gorgeous shiny stuff!",
+"I'm already dreaming of roast goose."
+],
+"woman": [
+"Strawberries and cream for all of us! Please?",
+"Let me roll in it first. Just once!",
+"Don't you dare be sensible with it!"
+]
+},
+"paper/Gold stolen": {
+"man": [
+"That gold was a whole feast, and now it's gone!",
+"Don't sulk by yourself. Bring a bottle to mine.",
+"I've emptied purses too, but I had fun doing it!"
+],
+"woman": [
+"Robbed or fooled, I'm hopping mad!",
+"There goes my honey cake. I could howl!",
+"Come dancing tonight. That's still free."
+]
+},
+"paper/A building does well": {
+"man": [
+"That's how I like a workshop, hot and busy!",
+"Take them a jug from me. A big one!",
+"Somebody's enjoying their work in there. It shows!"
+],
+"woman": [
+"Somebody in there's in love, I'd bet my supper.",
+"Can I go in and watch? I'll behave!",
+"Supper with me, whoever's so busy in there!"
+]
+},
+"paper/A building does badly": {
+"man": [
+"It's too quiet in there. I'll go and sing.",
+"Were they up late? I do hope so.",
+"Cheer up in there! I'm bringing cheese."
+],
+"woman": [
+"Bored stiff in there, I bet. I would be.",
+"Don't shout at them. Flirt a little!",
+"Have they eaten? I'm useless when I'm hungry."
+]
+},
+"paper/Somebody works better": {
+"man": [
+"Who put that fire in your belly? Tell me!",
+"Look at you go! I'm sweating just watching.",
+"Whatever you're eating, pass it over!"
+],
+"woman": [
+"Somebody slept well. Or didn't sleep at all!",
+"Go on, show off! I always do.",
+"Somebody rub their shoulders tonight! I'll do it."
+]
+},
+"paper/Somebody works worse": {
+"man": [
+"Heartache, is it? Come and tell me all of it.",
+"Feed them up, somebody. Butter on both sides.",
+"I cried on a cook's shoulder all last spring."
+],
+"woman": [
+"Are they sleeping alone? That'll do it.",
+"A hot bath and a long lie-in, I say.",
+"Poor duck. Are they off their food?"
+]
+},
+"paper/A whole group works better": {
+"man": [
+"What a hot-blooded lot we are this week!",
+"All this sweat deserves a proper party.",
+"I'm singing while I work, and you can't stop me!"
+],
+"woman": [
+"Feel that? The whole fort's got a pulse!",
+"Gorgeous, the lot of you! Don't stop!",
+"Are you all in love? Who with?"
+]
+},
+"paper/A whole group works worse": {
+"man": [
+"When did we last have a proper party?",
+"Too much work, not enough cuddling!",
+"I sang to cheer them up. Not one joined in!"
+],
+"woman": [
+"Come on, who fancies a dance? Anybody?",
+"We're all starved of fun. I know I am.",
+"Flop down with me, you poor tired darlings."
+]
+},
+"paper/Something is free this week | A need costs nothing": {
+"man": [
+"Seconds for me, please, whatever it is!",
+"Don't be shy, dig in! I certainly will.",
+"No charge all week? I could squeeze you!"
+],
+"woman": [
+"I was taught to take a little. Not this week!",
+"Who's sharing mine? Plenty for two!",
+"Free? Oh, I'm having lots!"
+]
+},
+"paper/We use less this week": {
+"man": [
+"Using less? Are you all enjoying yourselves enough?",
+"It wasn't me holding back, I promise you!",
+"With that much left over, we're owed a feast."
+],
+"woman": [
+"Who's been nibbling like a mouse? Own up!",
+"Thrifty, us? I feel quite faint.",
+"Good. So I can have more?"
+]
+},
+"paper/We use more this week": {
+"man": [
+"Guilty! And I enjoyed it.",
+"Big appetites, this lot. I'm proud of you!",
+"Buy more, please. I'm no good at going without."
+],
+"woman": [
+"I've been called greedy since the cradle. Worth it!",
+"Stores are for using. Pass me some more!",
+"I can't nibble. I never learned how."
+]
+},
+"paper/Quests pay better": {
+"man": [
+"Send me out! I've got expensive tastes.",
+"That'll buy me a feather bed. A wide one!",
+"Fat wages! Oh, come to me, you beauties!"
+],
+"woman": [
+"Ooh, name your price and then double it!",
+"Let's go! I'll spend mine before I'm home.",
+"Next job, the oysters are on me!"
+]
+},
+"paper/Quests pay worse": {
+"man": [
+"For that little, they'd better feed us too.",
+"I'll still go, if the company's good.",
+"Such stingy pay! My belly takes that personally."
+],
+"woman": [
+"That wouldn't keep me in pies!",
+"Ugh, mean people. I bet they dance badly.",
+"Cheap wine this week, then. I'll survive!"
+]
+},
+"paper/Harder enemies, richer loot": {
+"man": [
+"Tougher and richer? Ooh, my blood's up!",
+"Come back in one piece. I like all your pieces.",
+"Eat well before you go out there. I mean it."
+],
+"woman": [
+"My heart's thumping already. Let's go!",
+"Cuddle somebody before you go. That's an order!",
+"I'm scared, and I rather like it."
+]
+},
+"paper/The squad starts out weak | Fog, bad air, no sleep": {
+"man": [
+"Back to bed with you! To sleep, this time.",
+"Don't send them out like that. Give them a night.",
+"My mates used to carry me to work like that."
+],
+"woman": [
+"Who kept them up? It wasn't me, sadly.",
+"Let them lie in. Mornings are cruel.",
+"Hot soup into them, quick, before they go!"
+]
+},
+"paper/A useful gift | A potion or something to learn from": {
+"man": [
+"A present! Oh, I do like being spoiled!",
+"Who gave it? They're getting a great big squeeze.",
+"Somebody's sweet on us!"
+],
+"woman": [
+"Useful and free! Exactly how I like things.",
+"Let me hold it! I'm good with my hands.",
+"Useful, too! I only ever got sent poems."
+]
+},
+"paper/Somebody learned a lot": {
+"man": [
+"Oh, a clever head does get me going!",
+"Come and tell me about it over a long drink.",
+"Stuffed full of learning! How does it feel?"
+],
+"woman": [
+"Show me, show me! I'm dying to know.",
+"All that learning! Are you starving now?",
+"My head only ever held songs. Rude ones."
+]
+},
+"paper/A lesson went faster": {
+"man": [
+"Greedy for it, aren't you? Good!",
+"Enjoying your lessons, are you? So you should!",
+"You've got a real taste for this. Have more!"
+],
+"woman": [
+"Lovely! More evenings free for mischief.",
+"Don't rush the good bits, will you?",
+"Who's the teacher? They must be gorgeous!"
+]
+},
+"paper/A stranger at the gate | A recruit": {
+"man": [
+"New blood! Can they sing?",
+"Ask them in, and ask what they drink.",
+"I hope they're a hugger. I am!"
+],
+"woman": [
+"Ooh, somebody new! I'm going down to look.",
+"Warn them I'm loud. Then let them in!",
+"Say yes! I adore a new face."
+]
+},
+"paper/New captives": {
+"man": [
+"Captive or not, they're getting some of my wine.",
+"Locked up, with no music? I'd go mad.",
+"Give them a soft bed. I'd beg for one."
+],
+"woman": [
+"Are they eating? Nobody starves near me.",
+"I'll sing loud enough for them to hear.",
+"I'd chat through that door all night."
+]
+},
+"paper/An old thing turned up | A relic": {
+"man": [
+"Bring it here, I want my hands on it!",
+"Can you drink out of it?",
+"Put it where we eat. It deserves some company!"
+],
+"woman": [
+"Old and still turning heads? That's my plan!",
+"Imagine the parties that relic's slept through!",
+"I want to kiss it. For luck!"
+]
+},
+"paper/A box turned up | A lootbox": {
+"man": [
+"Who packed it? Were they in love?",
+"My heart's pounding, and it's only a box!",
+"I've shaken it, sniffed it and hugged it."
+],
+"woman": [
+"Please be cheese. Please be cheese.",
+"Undo it slowly. That's half the fun!",
+"I hid honey cakes in a box. Nobody was fooled."
+]
+},
+"paper/People came to join us": {
+"man": [
+"Take them all, leader! I hate a quiet fort.",
+"I'll carry your bags. You bring the gossip!",
+"Are you hungry, newcomers? Say yes!"
+],
+"woman": [
+"Fresh faces! Which of you can sing?",
+"Open that gate, I've got cheeks to kiss!",
+"More of us? We'll need a longer table!"
+]
+},
+"paper/A captive may escape": {
+"man": [
+"Somebody sit with that captive. Bring cards!",
+"Leaving? Was it the beds?",
+"Escaping? Without one drink with me first?"
+],
+"woman": [
+"I've climbed out of plenty of windows. Check theirs!",
+"Oh, I'd run too. No wine down there!",
+"Bolt that cell! I hate running after pudding."
+]
+},
+"paper/Captives obey better": {
+"man": [
+"Could they have a fiddler down there, leader?",
+"I went down for a chat. Lovely people!",
+"They've earned a proper roast, those captives."
+],
+"woman": [
+"No rude songs from the cells? I miss them!",
+"Are the captives ill? I'd never behave that long!",
+"Such manners down there! Send them some gravy."
+]
+},
+"paper/Captives obey worse": {
+"man": [
+"All that banging, and nobody's even dancing!",
+"Is it the mattresses? I'd riot over a bad mattress.",
+"Run them round the yard. It works on me!"
+],
+"woman": [
+"Locked up without a cuddle? I'd make trouble too.",
+"Has anybody tasted what those captives are fed?",
+"Ooh, the captives have got some fire in them!"
+]
+},
+"paper/A faction likes us more": {
+"man": [
+"About time! I've adored them for years.",
+"Send me over! I'll hug the lot of them.",
+"Are they good dancers over there?"
+],
+"woman": [
+"A land that fancies us? Oh, I'm blushing!",
+"Ask them what they're drinking over there.",
+"Invite them here! I'll warm the benches."
+]
+},
+"paper/A faction likes us less": {
+"man": [
+"Who did we upset? I'll go and grovel.",
+"Make it up with them, leader. I hate sulking.",
+"But I like them! Can't they like us back?"
+],
+"woman": [
+"Oh no. I wanted to try their cheeses!",
+"Was it that song I sang about them?",
+"People go off me too. They come back!"
+]
+},
+"paper/Factions at war": {
+"man": [
+"I've danced in both those lands. This hurts.",
+"Who's feeding the poor folk caught between them?",
+"Stop it, both of you! Go home and eat!"
+],
+"woman": [
+"All those warm beds, empty. I hate wars.",
+"War? Oh no, somebody save the vineyards!",
+"I've old sweethearts on each side. Stay alive, darlings!"
+]
+},
+"paper/Everybody is in a good mood": {
+"man": [
+"Push the tables back, I want to dance!",
+"Oh, I love you all! There, I've said it.",
+"More of this, please. Much more!"
+],
+"woman": [
+"Look at us, grinning like newlyweds!",
+"Happy people eat more. Bake double!",
+"Laugh with your mouths open, all of you!"
+]
+},
+"paper/Everybody is in a bad mood": {
+"man": [
+"Who wants a dance? Anybody? Please?",
+"Meals are so quiet now. I can't bear it.",
+"Leader, get us a fiddler. And a pig to roast!"
+],
+"woman": [
+"Oh, my poor grumps. Come here, big hug!",
+"When did we all stop singing in the bath?",
+"I'm low too. Come and be low with me."
+]
+},
+"paper/The thralls are afraid": {
+"man": [
+"What's frightened them? Somebody find out!",
+"Give the thralls a feast day, leader. Please.",
+"I'll keep my big voice down near the thralls."
+],
+"woman": [
+"Give the thralls honey, and kind words. Both!",
+"I can't laugh with the thralls this scared.",
+"The thralls hush when I sing now. That hurts."
+]
+},
+"paper/The thralls are calm": {
+"man": [
+"A thrall hummed along with me! I nearly wept.",
+"They don't flinch when I bellow good morning now!",
+"Would the thralls like a dance, do you think?"
+],
+"woman": [
+"Kindness and second helpings. See how they've settled?",
+"A thrall pinched my cheese! I'm so proud!",
+"The thralls are easier now. Keep it up, darling."
+]
+},
+"paper/Two became close": {
+"man": [
+"I knew it! I've a nose for these things.",
+"Oh, that's lovely. I've gone all soft!",
+"Give them a corner to themselves, you nosy lot!"
+],
+"woman": [
+"Friends or sweethearts? I want details!",
+"Go on, you two, sit closer!",
+"Take the long way home, you two. I always did."
+]
+},
+"paper/Two are quarrelling": {
+"man": [
+"Sit those two together at dinner. Close together!",
+"Don't make me choose, I'm fond of you both!",
+"Make up, you two! That's the best part."
+],
+"woman": [
+"All that fire, wasted on a quarrel!",
+"Shout it out, you two, then hug!",
+"I throw a plate, then say sorry. Try it!"
+]
+},
+"paper/A wedding": {
+"man": [
+"I wept like a fountain. Wonderful wedding!",
+"Another wedding, please! I've still got dancing in me.",
+"I ate for six. It's only polite!"
+],
+"woman": [
+"Leave the newlyweds in bed till noon!",
+"I cheered so hard at the kiss, I'm hoarse!",
+"Newlyweds, I want details. Blush all you like!"
+]
+},
+"paper/An extra quest": {
+"man": [
+"Do they feed us as well as pay us?",
+"Pick me! New road, new inns, new friends!",
+"Another job? Take it! I'm greedy, leader."
+],
+"woman": [
+"So we're wanted! Oh, I do like being wanted.",
+"More coin, more wine! Say yes, darling!",
+"This new job, is it anywhere near oysters?"
+]
+},
+"paper/Good news about me | It happened to them": {
+"man": [
+"I'm in the paper! Drinks are on me!",
+"Pin me up where we eat, would you?",
+"I've read it five times. Still delicious!"
+],
+"woman": [
+"Go on, praise me. I can take plenty!",
+"People called me too much. Well, read that!",
+"All true! And I blushed at every word."
+]
+},
+"paper/Bad news about me | It happened to them": {
+"man": [
+"All right, I'm blushing. That's new.",
+"Ouch. Will anybody still sit by me?",
+"Be cross with me, but don't go quiet."
+],
+"woman": [
+"Oh, that's me. Pour me something, would you?",
+"I laughed, reading that. Then I cried a bit.",
+"Go on, stare! I'd sooner that than whispers."
+]
+},
+"paper/Good news | Anything else": {
+"man": [
+"Oh, that's put fire in my belly!",
+"Who's got a drum? We need a drum!",
+"I could eat an ox, I'm that happy!"
+],
+"woman": [
+"Good news! Unbutton something, we're celebrating!",
+"Read it again, darling, I want seconds!",
+"Wake the cook! News this good needs cake."
+]
+},
+"paper/Bad news | Anything else": {
+"man": [
+"Stay up with me, somebody. I won't sleep now.",
+"That's knocked the laugh right out of me.",
+"I could roar. Come and roar with me."
+],
+"woman": [
+"Oh, that's rotten. Come here, lean on me.",
+"Damn. Now even my wine tastes sour.",
+"Cry if you want to. I always do."
+]
+}
+},
+"own": {
+"Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Fat marrows, sweet plums! Take me in and feast!"
+],
+"You look in on them | On their own page": [
+"Stay a while. The beans can wait.",
+"Ah, company! Turnips are hopeless at flirting.",
+"When did you last lie in long grass?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Nothing beats warm rain down your neck.",
+"Those bees have more fun than I do."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"May I plant grapes? Say yes!",
+"Big juicy pears, that's what I'm after.",
+"Oh, I do like a bed that needs digging!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Eat my plums while they're soft!",
+"Good! I was taking root here.",
+"If they've an orchard there, don't wait up!"
+],
+"Given a relic | They get it to wear or use": [
+"This gets roses round it, big blowsy ones!",
+"It's better than a ripe peach!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Got soil? I'll have it bursting!"
+],
+"You look in on them | On their own page": [
+"There you are! Flop down, I want gossip.",
+"Do you like figs? Say yes, or we'll quarrel.",
+"You look parched. People need watering too!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Mud between my toes. Oh, that's lovely!",
+"Newlyweds buy my herbs. They wink, I wink back."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"A garden! Oh, I could squeal!",
+"Can I plant something that climbs and sprawls?",
+"Right, boots off! I dig barefoot."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Somebody sing to my pumpkins. Loudly!",
+"Ooh, I'll roll in somebody else's clover!",
+"Keep my bed warm and my marrows wet!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you darling! Come here, I'm squeezing you!",
+"I'd have swapped my best pear tree for this!"
+]
+}
+},
+"Athletics": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Strong back, big appetite. Will you have me?"
+],
+"You look in on them | On their own page": [
+"Climb on my back! Where are we going?",
+"Got anything heavy? I love a good sweat!",
+"I used to climb balconies. Mostly to be welcomed!"
+],
+"Everyday remark | Now and then, in the fort": [
+"A good sweat, then cold beer. Heaven!",
+"I climbed a balcony for someone. Worth the fall!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Will there be lifting? Oh, please!",
+"Keep the beer cold. I mean to earn it.",
+"Sleeves up, lungs open! Where do I start?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Finally, a proper run! My blood's up!",
+"I'll carry the wine. It's safest with me.",
+"Is there climbing? Say there's climbing!"
+],
+"Given a relic | They get it to wear or use": [
+"I could lift you for this! May I?",
+"I'm running round the whole fort with this!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I outlifted a miller once. He proposed!"
+],
+"You look in on them | On their own page": [
+"My thighs ache. Gorgeous feeling, that.",
+"I could outrun any suitor. I often slowed down!",
+"I've carried grown men home from parties. Laughing!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I grunt when I lift. Loudly. It helps!",
+"Swam in the river with nothing on. Glorious!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll want a mountain of dumplings after this!",
+"Heavy things! Point me at them!",
+"Logs, beds, buckets, I'll hug them all!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My legs have been itching for this!",
+"I'm off! Save me a fat pie.",
+"I hope they dance where I'm going!"
+],
+"Given a relic | They get it to wear or use": [
+"I'll hug it till it creaks!",
+"I've hauled treasure for others. This one's mine!"
+]
+}
+},
+"Cooking": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I cook with butter. Lots of butter. Interested?"
+],
+"You look in on them | On their own page": [
+"What do you crave? Go on, whisper it.",
+"Stay and talk! I cook better after good gossip.",
+"When did you last lick a plate clean?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Garlic on my fingers for days. I'm not sorry.",
+"People moan over my dumplings. Best sound there is."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Oh yes! Hide the butter, I'm coming!",
+"How much wine can I pour in?",
+"Thick gravy, hot bread. Leave it to me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Roast something fat for when I'm back!",
+"I'm bringing the garlic. Stand downwind!",
+"Strange places, strange sausages. I can't wait!"
+],
+"Given a relic | They get it to wear or use": [
+"Gorgeous! I could eat it with cream.",
+"You spoil me! Now, what shall I cook you?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make sauces people drink from the bowl!"
+],
+"You look in on them | On their own page": [
+"Sweet or salty? I'm dying to know.",
+"Do I smell of cinnamon? Come and sniff.",
+"Let's have a feast. No reason. Just let's!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Burned my tongue tasting. I'd do it again!",
+"My pepper stew once made a priest swear."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Big ladles, big bowls, and seconds for all!",
+"Can I put honey in things? Lots of things?",
+"A kitchen full of hungry people? Bliss!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm off! Don't let them water the soup!",
+"My spices are coming. I won't eat bland!",
+"I'm taking sausages. I travel badly on an empty stomach."
+],
+"Given a relic | They get it to wear or use": [
+"You're giving me this? Name your pudding!",
+"I'll get butter all over it. I can't help it!"
+]
+}
+},
+"Crafting": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Good with wood, better with wine. Room for me?"
+],
+"You look in on them | On their own page": [
+"Ah, you! Tell me something scandalous.",
+"You deserve a wicked great armchair. I'll build it.",
+"I've been dreaming of a table for forty."
+],
+"Everyday remark | Now and then, in the fort": [
+"Splinter in my backside. Don't ask how.",
+"A whole wedding broke my bench. Proud day!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Could I build a wine rack too? Please?",
+"Sawdust down my shirt again. Bliss!",
+"Wide benches, I say! Room for big behinds!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Rope, hammer, wineskin. That's me packed!",
+"Will there be boats? I row better singing.",
+"Keep my stool warm. Any backside will do!"
+],
+"Given a relic | They get it to wear or use": [
+"Let me stroke it. Oh, that's fine work!",
+"It beats all I've built, the gorgeous thing!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Want a carpenter who sings while she saws?"
+],
+"You look in on them | On their own page": [
+"Come in! Sit on anything, me included!",
+"What would you do with a hammock for two?",
+"I want a swing in this fort. A huge one!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I hammer in time to dirty songs.",
+"I do love a plump, round barrel."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll make chairs you can really sprawl in!",
+"Rope too? I know some wonderful knots.",
+"Give me the fattest log you have!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Goody! New roads, new beds, new gossip!",
+"If the tavern's got a wobbly table, I'll fix it.",
+"Hang my hammock up. I'll come back worn out!"
+],
+"Given a relic | They get it to wear or use": [
+"Whoever made this knew how to live.",
+"That's how I mean to age. Gorgeous!"
+]
+}
+},
+"Tailoring": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Let me in! I'll dress you all in scarlet!"
+],
+"You look in on them | On their own page": [
+"Velvet! I woke up thinking of velvet.",
+"Come here, let me measure you. Breathe out!",
+"Skin deserves soft linen. Yours too."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've let out my belt again. Good week!",
+"Buttons burst at my feasts. I'm proud of that."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Low necks, loose waists. Leave it to me!",
+"Can I use silk? Just a little?",
+"Good! Bring me your ripped and your ruined."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My softest shirt's coming. I might meet somebody!",
+"Do they sell silk where I'm going?",
+"Pour me a big one when I'm back!"
+],
+"Given a relic | They get it to wear or use": [
+"You've made me blush, and I never blush!",
+"I'll stitch gold tassels on it. Big ones!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I sew party clothes. You do have parties?"
+],
+"You look in on them | On their own page": [
+"You'd look delicious in plum. Trust me.",
+"Who's flirting with whom? I've missed everything!",
+"Sit by me and be wicked a while."
+],
+"Everyday remark | Now and then, in the fort": [
+"Brides say filthy things at fittings. I adore it!",
+"Tight collars make me cross. Let necks breathe!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Oh, give me colours! Loud, greedy colours!",
+"Lovely! I'll leave room for second helpings.",
+"A needle and some gossip? I'm yours!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Dancing shoes, needle, cheese. I'm ready!",
+"I'm sewing a sausage pocket in my coat first.",
+"Will there be a market? I'm itching to haggle!"
+],
+"Given a relic | They get it to wear or use": [
+"I want to rub my cheek on it!",
+"Oh, you shameless spoiler! Come here!"
+]
+}
+},
+"Mining": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I dig, I sweat, I sing. Got a mine?"
+],
+"You look in on them | On their own page": [
+"Fancy a dark tunnel, just you and me?",
+"Scratch my back! The grit gets everywhere.",
+"Digging's left me stiff. Got strong thumbs?"
+],
+"Everyday remark | Now and then, in the fort": [
+"A bath after digging. Oh, that's indecent!",
+"We struck a hot spring once. Nobody worked for days!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Good, honest sweat! I'm delighted.",
+"Can we sing bawdy songs while we dig?",
+"Save me a huge supper. Digging empties me!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Any caves out there? Caves make me giddy!",
+"Fresh air, after all that rock! Lovely!",
+"I've my pick and a huge lunch. Let's go!"
+],
+"Given a relic | They get it to wear or use": [
+"Ooh, I've gone all shivery. Let me hold it!",
+"Is it a bribe? I'm very easily bribed!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've a pick, strong arms and a huge appetite!"
+],
+"You look in on them | On their own page": [
+"Feel these shoulders! That's all pickaxe, that is!",
+"Hugs from me leave handprints. Come on!",
+"Stay! I get starved of company down that shaft."
+],
+"Everyday remark | Now and then, in the fort": [
+"They bet against my arms. I eat free!",
+"Sausages taste best underground. No idea why."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Pack me a fat lunch and point me down!",
+"Show me the dirt!",
+"Will there be gold? Say there'll be gold!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Any good rock out that way? Any good taverns?",
+"Hug me now, I'll come back filthy!",
+"Pack me a fat pie. I dig better full."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you beauty! I never dug up your like!",
+"Come here, let me kiss you for this!"
+]
+}
+},
+"Artistry": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I sing, I dance, I stay up late. Interested?"
+],
+"You look in on them | On their own page": [
+"I need a rhyme for bosom. Quick, help me!",
+"Pose for me sometime! Wear whatever you dare.",
+"Was I snoring? In tune, I hope!"
+],
+"Everyday remark | Now and then, in the fort": [
+"My own ballads make me cry. Big, happy sobs!",
+"Nobody sits still for my drinking songs. Wonderful!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Are rude verses allowed? Please say yes!",
+"I'll have them weeping, then dancing!",
+"Beauty for a living! Pinch me, somewhere soft."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be dancing? Anywhere near there?",
+"If I hear a juicy tune, I'm bringing it home.",
+"I'll sing the whole way. Rude ones, mostly!"
+],
+"Given a relic | They get it to wear or use": [
+"This deserves a song with a very rude chorus.",
+"I've played for coppers and kisses. Never this!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need a singer? I know all the wicked verses."
+],
+"You look in on them | On their own page": [
+"Sit close! I've a wicked new verse for you.",
+"My throat needs honey. Lots of it.",
+"Hum something for me. Go on, be shameless!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I painted a peach. Then I ate it.",
+"A good low note tickles me to the toes."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Clear me some space, I need hip room!",
+"Can I put the kissing back in the ballad?",
+"Finally! I've been humming in corridors for ages."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll come home hungry, with a filthy new song!",
+"Are there inns that way? I'll sing for supper!",
+"Singers get a kiss for luck. Come on!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, it's gorgeous! I've got goosebumps all over!",
+"Hush, let me stare at it. Oh, my heart!"
+]
+}
+},
+"Negotiation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Let's bargain! You get a trader, I get supper."
+],
+"You look in on them | On their own page": [
+"Make me an offer. I'm in a giving mood!",
+"What's your weakness? Mine's cheese and soft pillows.",
+"Who's sweet on who? I trade in gossip, too!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I once sold a bed by snoring in it.",
+"Long bargaining gives me a glorious thirst."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Strangers, gossip, money! Oh, I'm in heaven!",
+"They'll come for business and stay for me!",
+"All that lovely talking, and you call it work?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What do people there enjoy? I'll start with that.",
+"Give me a purse and a push!",
+"My tongue's oiled and my hands are itching. Goodbye!"
+],
+"Given a relic | They get it to wear or use": [
+"Not for sale! Not for a cartload of sausages!",
+"My hands are shaking. Never let a buyer see!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I sell, I haggle, I laugh. Where's my room?"
+],
+"You look in on them | On their own page": [
+"Sit! Tell me what you're really hungry for.",
+"I'll trade you a secret for a biscuit.",
+"Rub my feet and I'll halve any bill!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Never haggle hungry. I paid double for ham.",
+"That spice merchant blushed first. Half price!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Bring me the shy ones. I adore them.",
+"Can I flirt a little? It helps the price.",
+"I'll know who's in love with whom by supper!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll come back with coin and something delicious.",
+"Do they haggle there? Oh, I hope so!",
+"New faces! I've been craving new faces."
+],
+"Given a relic | They get it to wear or use": [
+"No haggling? It's just mine? Come here, you!",
+"Name your favour! Anything! I owe you for this."
+]
+}
+},
+"Leadership": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need a captain? This one hugs!"
+],
+"You look in on them | On their own page": [
+"You carry too much. Come, have a good moan!",
+"Who looks after your fun? I'm volunteering!",
+"Shall we sneak off and let them manage?"
+],
+"Everyday remark | Now and then, in the fort": [
+"They all hushed for me. Ooh, I felt that!",
+"Two of mine quarrelled. I made them dance together."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Who's lonely here? I'll start with them.",
+"Lead them? With pleasure! Lots of pleasure!",
+"Can I call them my darlings? I'm going to."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it far? I've marching songs, all rude.",
+"A road, a sky, some trouble! I'm bursting to go.",
+"Somebody else can boss them about. I'm off!"
+],
+"Given a relic | They get it to wear or use": [
+"Me, lost for orders! Look what you've done.",
+"Come here! Captains hug, and I hug hard."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I lead hard and feast harder. Got a crew?"
+],
+"You look in on them | On their own page": [
+"Who hugs you, after a day of orders?",
+"Put your feet up. That's an order, gorgeous!",
+"Let's have a feast soon. I'll organise everybody!"
+],
+"Everyday remark | Now and then, in the fort": [
+"My lot were grumpy, so I ordered pudding.",
+"Somebody in my crew's in love. I'm thrilled!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Me in charge? Right, longer suppers for all!",
+"Hand them over! I'll have them laughing by noon.",
+"First order, everybody eats. Then we start."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell the hall I'll be back, and starving!",
+"If I'm late, start the singing without me.",
+"Line up, everybody! I want a hug from each."
+],
+"Given a relic | They get it to wear or use": [
+"For me? Crew, come and look at this!",
+"I'll be unbearable at roll call now. Look at it!"
+]
+}
+},
+"Intimidation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Grr! See? Now let me in, I'm lovely!"
+],
+"You look in on them | On their own page": [
+"Don't tiptoe, sweetheart! I only bite on request.",
+"Did I look cross? I was dreaming of pie!",
+"Play cards with me! The others let me win."
+],
+"Everyday remark | Now and then, in the fort": [
+"They crossed the street. I'd only winked!",
+"Nobody asks me to dance. Shame, I'm wonderful!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Growls come from the belly. Feed it well!",
+"Can I laugh afterwards? Holding it in hurts!",
+"Being dreadful, all day? What a treat!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me out! I've been sweet for days!",
+"Will anybody there dance with a brute like me?",
+"I'll scare them silly, then sleep like a king!"
+],
+"Given a relic | They get it to wear or use": [
+"Can I stroke it? I'll be ever so gentle.",
+"Oh, I want to roar and weep at once!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My scowl empties taverns. Shame, I love taverns!"
+],
+"You look in on them | On their own page": [
+"That's my happy face. Sit, sit!",
+"Want to hear my growl? It's filthy.",
+"Eat with me later? The others get nervous."
+],
+"Everyday remark | Now and then, in the fort": [
+"I growled, and got the last sausage. Bliss!",
+"Scowling makes me ravenous. Is it supper yet?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"A good long roar! Oh, that's my favourite.",
+"I'll scowl till dusk, then I'm all kisses.",
+"Do I get to stamp? I love a stamp."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me roar first! I've saved up a big one.",
+"Is there somebody nasty? Oh, let me at them!",
+"Point me at trouble. My blood's up!"
+],
+"Given a relic | They get it to wear or use": [
+"With this, I'll be terrifying and delicious!",
+"I'm hugging you for this, like it or not!"
+]
+}
+},
+"Lore": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"History's all feasts and lovers. I know the lot!"
+],
+"You look in on them | On their own page": [
+"Stay a while. Old books don't laugh back.",
+"You! Good! I'm starved of company.",
+"Come in! Ask me what ancient kings ate!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Monks wrote the best drinking songs. Bless them!",
+"That poem's ancient, and it still makes me sweat!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"People say I'm too loud for books. Ha!",
+"Are there love letters in there? Please say yes!",
+"I'll read till my candle begs for mercy!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Out at last! My backside's gone flat from reading.",
+"Kiss me for luck! Old heroes always got one.",
+"I'll find out what they drink there. For history!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, what a beauty! Whose hands were on it?",
+"I'm taking it to bed with a good lamp!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Were you expecting a prim scholar? Oh dear!"
+],
+"You look in on them | On their own page": [
+"Ask me which queen had nine lovers. Go on!",
+"Teach me a rude word. I collect them!",
+"Dead kings again. All those lovely legs, gone!"
+],
+"Everyday remark | Now and then, in the fort": [
+"They told me to skip that chapter. I memorised it!",
+"Ink on my bosom again!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Come here, you dusty darlings!",
+"Can I laugh in there? I'm going to anyway!",
+"Lovely! I'll be reading the good bits out loud!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've read enough adventures. My turn!",
+"If they've got ruins, I'm kissing every stone!",
+"Someone should write a song about me. Make it filthy!"
+],
+"Given a relic | They get it to wear or use": [
+"Mine? Oh, I'm going to squeal!",
+"Centuries old and still gorgeous! Give me that secret!"
+]
+}
+},
+"Smithing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a smith! Hot forge, big appetite. Room for me?"
+],
+"You look in on them | On their own page": [
+"Rub my shoulders, would you? Hammering's ruined them.",
+"Stay! I get lonely without the noise.",
+"Hungry? I always am. Come and sit!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Sausages cook beautifully on a shovel over the coals.",
+"I sing to the iron. It likes the dirty ones."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Hammer, fire, sweat! Yes please!",
+"I'll want an enormous dinner after this.",
+"I'll polish those blades till they blush!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good! I've been hot and bored for days.",
+"Sharp edges, full belly, off I go!",
+"Keep a barrel back for me!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, I want to run my hands over it!",
+"Oh, that's warmed me better than any forge!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make blades, hinges, bed frames. Strong bed frames!"
+],
+"You look in on them | On their own page": [
+"Arm wrestle me! Loser owes a kiss.",
+"I ache all over, and I loved every minute!",
+"What's your pleasure? A sword? A gossip? Both?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Sparks down my front again! Cheeky things.",
+"My old master said smiths shouldn't giggle. Poor man!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Stoke it up! I like it roaring!",
+"Bring me everything blunt, bent or sulking!",
+"I'll make such a racket, you'll love it!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I meet another smith, don't wait up!",
+"Off I go, clanking and happy!",
+"I've packed my hammer and my dancing shoes!"
+],
+"Given a relic | They get it to wear or use": [
+"Whoever made this, I'd kiss them breathless!",
+"Oh, you gorgeous old thing! Not you, this!"
+]
+}
+},
+"Roguery": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I could've climbed in, but I fancied meeting you!"
+],
+"You look in on them | On their own page": [
+"Shut the door. I've pinched us a cheese!",
+"Sit! Lose a few hands of cards with me.",
+"Come to check my pockets? Go on, then!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I'd be a better sneak if I laughed less.",
+"My fingers itch. Somebody give me a lock!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Mischief, all day long? Yes please!",
+"Whoever I'm with, they'll have a grand time!",
+"Finally, work I can enjoy with both hands!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Doors, purses, handsome strangers. I'm off!",
+"I'll be quiet! I can be quiet! Sometimes.",
+"A job! My fingers were getting fat."
+],
+"Given a relic | They get it to wear or use": [
+"You're giving it? I'd have enjoyed stealing it!",
+"Oh, that's gorgeous! I'm sleeping beside it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I lie, I sneak, I dance on tables. Want me?"
+],
+"You look in on them | On their own page": [
+"I'm behaving today. It's awful. Save me.",
+"Bet you a kiss I can guess your secret!",
+"Let's sneak out tonight and find some dancing!"
+],
+"Everyday remark | Now and then, in the fort": [
+"They watch my fingers. They should watch my smile!",
+"I can't pass a locked pantry. I just can't!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do I get to wink? I'm brilliant at winking!",
+"Let me loose! I'll be wonderfully bad!",
+"Oh, my clever fingers have been so bored!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll be back with gossip and somebody's silver!",
+"Ooh, strangers! They haven't heard my best lies!",
+"Don't count the spoons till I've gone!"
+],
+"Given a relic | They get it to wear or use": [
+"For keeps? Come here, I'm kissing you!",
+"I'd have flirted for weeks to get this!"
+]
+}
+},
+"Animal Handling": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Got a stable? I'll sleep there, happily!"
+],
+"You look in on them | On their own page": [
+"Feed me, scratch my back, I'm easy as a hound!",
+"Talk to me! Horses are rotten at conversation.",
+"Budge up close. Dogs know how to keep warm!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Spring makes the goats shameless. I do admire them.",
+"People say I bellow like a bull. Thank you!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Muck, milk and big wet noses! Perfect!",
+"Show me the greedy ones. We'll get along.",
+"I'll scratch every belly in the place!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've got treats in every pocket. Some are mine.",
+"Good! I want wind, mud and a huge supper.",
+"Give the animals a cuddle from me!"
+],
+"Given a relic | They get it to wear or use": [
+"Look at that! I want to whoop!",
+"I've been licked by calves and loved it less!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've wrestled bulls and kissed them after. Take me!"
+],
+"You look in on them | On their own page": [
+"Do you ride? You should! It's glorious for the thighs!",
+"Sit! Stay! Oh, you're better than the puppies!",
+"Roll in the hay? I mean it, it's lovely!"
+],
+"Everyday remark | Now and then, in the fort": [
+"A calf licked my whole face. Best kiss this week!",
+"Pigs know how to eat. No apologies!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Can I name them? After old lovers?",
+"Fur, feathers, teeth, I want them all!",
+"Let me in there, I'm half wild myself!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Open the gate! I'm ready to gallop!",
+"If there's a wild beast, save it for me!",
+"I'm off! Howl if you miss me!"
+],
+"Given a relic | They get it to wear or use": [
+"Let me sniff it! Oh, that's wonderfully old!",
+"I could roll about on the floor with joy!"
+]
+}
+},
+"Doctor": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Any fevers in there? I've got warm hands!"
+],
+"You look in on them | On their own page": [
+"Are you sleeping? Eating? Kissing anybody? You should!",
+"Come in! I want a chat without any groaning.",
+"Sit by me. Doctors need fussing over too."
+],
+"Everyday remark | Now and then, in the fort": [
+"Some hot broth, and they start flirting again.",
+"Grown soldiers want a hand held. I hold both!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Bare bottoms and boils! I'm not shy!",
+"Good! I'll get everybody back to the table!",
+"Nobody gets thin while I'm the doctor!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Cuts, bites, broken hearts, I'll mend the lot!",
+"I'm coming back hungry, so warn the cook!",
+"Fresh air! Just what I'd prescribe!"
+],
+"Given a relic | They get it to wear or use": [
+"With this by my bed, I'll never be ill!",
+"I've gone all goosebumps! Come here, you!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've delivered babies in barns, singing! Need a doctor?"
+],
+"You look in on them | On their own page": [
+"Boots off. Doctor's orders!",
+"Stick your tongue out! Now laugh! You'll live.",
+"When did you last dance? That's a doctor asking!"
+],
+"Everyday remark | Now and then, in the fort": [
+"They all confess to the doctor. Oh, the stories!",
+"I've heard a thousand heartbeats. I still go soft."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Sickbeds? I'll have them singing by supper!",
+"Right, who needs a cuddle and a bandage?",
+"Bless you! I love a body that's mending."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've mended enough bruises. I want my own!",
+"Blood, mud, strangers! My heart's racing already!",
+"Look after my patients. Cuddle them, if they ask!"
+],
+"Given a relic | They get it to wear or use": [
+"I'm prescribing myself an hour alone with this!",
+"This beats any tonic I've ever mixed!"
+]
+}
+},
+"Alchemy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Potions, perfume, big noises! Have you got a cellar?"
+],
+"You look in on them | On their own page": [
+"What would you bathe in? I'd pick red wine!",
+"Have a sniff of my neck. Cloves!",
+"Sit! I want gossip, and I want it filthy!"
+],
+"Everyday remark | Now and then, in the fort": [
+"My first potion was meant to be brandy.",
+"I could sniff crushed cinnamon till I fall over."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Fetch me rose petals. Sackfuls, don't be shy!",
+"Can we make one that fizzes on the skin?",
+"Big pots, big splashes! Yes!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've got potions in every pocket. Hug me gently!",
+"Will there be an inn? Please say there's an inn!",
+"Nobody drink from my brandy jar. It isn't all brandy!"
+],
+"Given a relic | They get it to wear or use": [
+"Mmm, it smells ancient! Come and have a sniff.",
+"This deserves a perfume of its own!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Let me in! I brew trouble and massage oil!"
+],
+"You look in on them | On their own page": [
+"You're all knots! I've got a warm oil for that.",
+"Tell me, what smell makes you weak?",
+"I dream of a soap that smells of hot buns."
+],
+"Everyday remark | Now and then, in the fort": [
+"People do blush when they ask for massage oil!",
+"A good bang still makes me tingle!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Steam, bubbles, slippery hands? Put me down for it!",
+"Oh, this fort's going to smell delicious!",
+"Can I sing while it bubbles?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do I get to blow something up? Please?",
+"I'm taking the loud flasks! Keep my supper hot!",
+"I've brewed something wicked. Now I can use it!"
+],
+"Given a relic | They get it to wear or use": [
+"This wants my best oil and slow hands.",
+"Can I lick it? That's how I test things!"
+]
+}
+},
+"Survival": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Smell that? That's a week of woodland! Got a bath?"
+],
+"You look in on them | On their own page": [
+"Ever slept in a haystack? Let's, one day!",
+"Drink with me! It's elderberry, my own brew.",
+"Too long indoors! Scratch my back?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Stags bellow all autumn for company. I understand them!",
+"Wild strawberries, eaten lying down. Oh, that's living!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Oh, I'll stink gloriously by tonight!",
+"I'll want ale after this. The big jug, mind!",
+"Will I get wet? I'm hoping so!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I hope I'm out all night. I've missed the stars!",
+"Boots on! I can smell the wild thyme already!",
+"Snares are packed, and so is the brandy!"
+],
+"Given a relic | They get it to wear or use": [
+"I've found honey, truffles, never anything like this!",
+"Cold nights, wet boots, and now this! Bless you!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I hunt, I cook, and I eat plenty! Room for me?"
+],
+"You look in on them | On their own page": [
+"Ever had honey straight from the comb? Filthy! Wonderful!",
+"You look hungry. I can always tell!",
+"Sit close, I'm used to sleeping by a fire."
+],
+"Everyday remark | Now and then, in the fort": [
+"Hare wants red wine and a long, slow evening.",
+"Rain on bare skin! You should all try it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Good! I'll be starving by supper.",
+"Who's joining me? I hate working without company!",
+"Let me at it, I like getting my hands dirty!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there a river? I want a swim!",
+"Soft moss and open sky. I'll sleep like a queen!",
+"Save me a warm spot by the fire!"
+],
+"Given a relic | They get it to wear or use": [
+"Mine? It's sleeping under the furs with me!",
+"Plenty of hands have enjoyed this. Now mine!"
+]
+}
+},
+"Melee: Two-handed heavy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I hit like a barn falling over! Got beer?"
+],
+"You look in on them | On their own page": [
+"I'm starving and I'm sore. Isn't it marvellous?",
+"Drink with me tonight! I'm buying, you're singing!",
+"Punch my arm. Go on, I enjoy it!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I sweat buckets swinging that thing. Glorious!",
+"I cried at a wedding and nobody dared laugh!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Keep a barrel for me. A full one!",
+"Slap me on the back and point the way!",
+"Can I break something big? I'll be so happy!"
+],
+"Given a relic | They get it to wear or use": [
+"It's gorgeous! I'm going to cry, and loudly!",
+"Let's drink to it! You and me, right now!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Feed me well and I'll flatten anybody you like!"
+],
+"You look in on them | On their own page": [
+"Come here, let me lift you off your feet!",
+"I want meat. A whole leg of it!",
+"Wrestle me! Loser buys the wine."
+],
+"Everyday remark | Now and then, in the fort": [
+"They tell me to take smaller bites. With these arms?",
+"I shout when I swing. It feels marvellous!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Roast something big. I'll come back ravenous!",
+"Squeeze me first. Harder than that!",
+"If you hear roaring, that's me enjoying myself!"
+],
+"Given a relic | They get it to wear or use": [
+"People only ever give me whetstones! Look at this!",
+"Ha! I'm hugging you. Mind your ribs!"
+]
+}
+},
+"Melee: Two-handed graceful": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight beautifully and I eat like a horse!"
+],
+"You look in on them | On their own page": [
+"I ache in such interesting places today!",
+"Did you bring wine? My footwork's better with wine!",
+"Stay! I'll hum and you can sway."
+],
+"Everyday remark | Now and then, in the fort": [
+"My blade hums when it turns. So do I!",
+"I stretch every morning and groan like a bear!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Oh, I'm in the mood to twirl!",
+"Save me the first dance when I'm back!",
+"I want plums in my pocket and a tune!"
+],
+"Given a relic | They get it to wear or use": [
+"I'm taking this for a spin round the yard!",
+"Mine? I'll show it off shamelessly!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"You should see me move! Let me in!"
+],
+"You look in on them | On their own page": [
+"Feel this calf! That's years of footwork!",
+"I'm craving figs and somebody to spin round.",
+"Who dances here? Properly, I mean, all sweaty!"
+],
+"Everyday remark | Now and then, in the fort": [
+"My teacher said less hip. I added more!",
+"I practise to drinking songs. The rude ones!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"They'll watch my hips and miss my blade!",
+"I'll want my feet rubbed when I'm home.",
+"My blade wants out, and so do I!"
+],
+"Given a relic | They get it to wear or use": [
+"I could dance with this till morning!",
+"Oh, I've got shivers! Feel my arms!"
+]
+}
+},
+"Melee: Polearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Give me a spear, a bed and some noise!"
+],
+"You look in on them | On their own page": [
+"Any gossip? I'm hungry for the juicy bits!",
+"My back's stiff from the pike. Thump it!",
+"Shall we get merry on cider, you and me?"
+],
+"Everyday remark | Now and then, in the fort": [
+"A pike's so long, it's always in somebody's soup!",
+"I sang on watch once. The enemy joined in!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If there's an inn, I'm dancing on its tables!",
+"Oh, I feel gloriously alive! Where's my spear?",
+"Keep my pillow plump, I'm coming back!"
+],
+"Given a relic | They get it to wear or use": [
+"I've got goose pimples! Look what I've got!",
+"Let me hold it again. Oh, that's nice!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I keep enemies far off. You can come closer!"
+],
+"You look in on them | On their own page": [
+"Got anything to eat? Cheese, sausage, I'm not proud!",
+"You again! Good, I was having sensible thoughts.",
+"Who's got the loudest laugh here? Besides me!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Shoulder to shoulder behind the spears. So warm!",
+"A halberd's perfect for reaching the high sausages!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Have a tub and a hot pie waiting!",
+"My spear's been leaning about, pining. So have I!",
+"What do they eat there? I'm trying everything!"
+],
+"Given a relic | They get it to wear or use": [
+"Enemies get the spear. This gets cuddled!",
+"For me? I could pinch your cheeks!"
+]
+}
+},
+"Melee: Weapon and shield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Big shield, bigger appetite. Got room for both?"
+],
+"You look in on them | On their own page": [
+"You! Good! Stay for ages!",
+"My shield arm's sore. Rub it, would you?",
+"There's sausage hidden behind my shield. Want half?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I served cheese on my shield once. Magnificent!",
+"Shield drill makes me hungry. So does sitting down."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Where's my shield? I'm in the mood for this!",
+"Roast something enormous for when I'm back.",
+"Can I bring the big shield? And a pie?"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you beauty! You're sleeping next to my shield.",
+"Come here, I've still got one arm for hugging!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Shield, weapon, big loud laugh. You'll want all three!"
+],
+"You look in on them | On their own page": [
+"Who are you sweet on? I want every detail.",
+"Visitors! Best part of any day.",
+"Kiss my cheek and ask me how I am!"
+],
+"Everyday remark | Now and then, in the fort": [
+"New strap on my shield. Soft as a thigh!",
+"All that blocking, and now I'm craving plums."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Shield's on. Kiss for the road?",
+"Ooh, my shield's been pining for a good thump.",
+"Good! I like things up close, shield and all."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, it's gorgeous! Let me squeeze you!",
+"Anybody grabs at this, they'll get my shield. It's mine!"
+]
+}
+},
+"Melee: Dual wield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One weapon's never enough for me. Nor's one supper."
+],
+"You look in on them | On their own page": [
+"Come in! I was bored of behaving.",
+"Is it supper? No? Well, you'll do nicely!",
+"Dance with me sometime. I lead with either arm."
+],
+"Everyday remark | Now and then, in the fort": [
+"I sang while I sparred. Got hit twice. Worth it!",
+"Both my wrists want rubbing. Any offers?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Finally, some fun!",
+"One kiss on each cheek, and I'm gone!",
+"I want a story to tell in bed after!"
+],
+"Given a relic | They get it to wear or use": [
+"You spoil me! Don't stop.",
+"Are you courting me? It's working!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Two swords, two hands, no manners! Can I come in?"
+],
+"You look in on them | On their own page": [
+"Oh good, a face I like! Closer, closer.",
+"Bring me gossip or bring me cake!",
+"I was told one blade was plenty. Imagine!"
+],
+"Everyday remark | Now and then, in the fort": [
+"My left arm's getting strong. Feel that!",
+"Sparred until I steamed. Oh, I felt marvellous!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If they've got good wine there, I'm bringing some back.",
+"Is there anybody good-looking where I'm going?",
+"Danger does lovely things to my skin!"
+],
+"Given a relic | They get it to wear or use": [
+"It's so handsome I could bite it!",
+"I've gone warm all over. Look what you've done!"
+]
+}
+},
+"Melee: Single weapon": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One good weapon, one big laugh, no bed yet. Well?"
+],
+"You look in on them | On their own page": [
+"Don't hover! Flop down and talk rubbish with me.",
+"Do you dance? It's only duelling, but closer.",
+"Worried about me? I've still got my appetite!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I lost a duel once, staring at a pie.",
+"Lunge, lunge, lunge. My thighs are on fire!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Oh, I do like being picked! Say it again.",
+"Promise me a noisy supper when I'm back.",
+"My weapon's ready. So's my singing voice!"
+],
+"Given a relic | They get it to wear or use": [
+"Did somebody adore this once? I would have.",
+"Mine? Truly? Oh, you darling!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One weapon, and an arm free for the wine. Yes?"
+],
+"You look in on them | On their own page": [
+"Is anybody courting in this fort? I need gossip!",
+"Boots off, feet up. You're not rushing away!",
+"Come here. My free arm wants somebody under it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I duelled beautifully today. I want kissing for it!",
+"I was told to duel quietly. I never managed it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I hope somebody there can duel. I'm in the mood!",
+"Open a good bottle when I'm back. Promise?",
+"My weapon hand's been bored silly. Thank you!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, my knees have gone. Thank you!",
+"So old, and still this gorgeous! I'll age like that."
+]
+}
+},
+"Melee: Unarmed": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I wrestle! Best excuse for a cuddle I've found."
+],
+"You look in on them | On their own page": [
+"Lean on me. Wrestlers make excellent cushions.",
+"My neck's in knots. How strong are your thumbs?",
+"I cry at songs, you know. Sing me one."
+],
+"Everyday remark | Now and then, in the fort": [
+"Best part of wrestling? Lying there, panting and laughing.",
+"Two rounds of wrestling, two breakfasts. What a morning!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! Do I need a shirt for this one?",
+"Good! I've wrestled nobody but my pillow lately.",
+"Somebody out there's getting a very tight hug!"
+],
+"Given a relic | They get it to wear or use": [
+"Come here! I'm lifting you off your feet!",
+"I've had my arms round some beauties, but this!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight with my bare fists. Here, feel this arm!"
+],
+"You look in on them | On their own page": [
+"Let me crack your back. You'll groan with joy!",
+"What's the best kiss you ever had? Be honest!",
+"There's room beside me. Come and be lazy!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody pinned me today. I didn't hurry to get up!",
+"I sweated buckets wrestling. Now I want peaches."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good, I'm sick of punching sacks. They never laugh!",
+"Is it cold there? I'll need somebody to cuddle.",
+"Worry about me a bit. I like it!"
+],
+"Given a relic | They get it to wear or use": [
+"I'm crying. Loudly! I only know how to do it loudly.",
+"You've earned a hug that'll creak your ribs."
+]
+}
+},
+"Melee: Natural weapons": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"All of this is natural, friend. May I come in?"
+],
+"You look in on them | On their own page": [
+"Scratch my back. Harder! I'm built for it.",
+"What smells so good? Is it you?",
+"I'm all animal today. Mostly a hungry one."
+],
+"Everyday remark | Now and then, in the fort": [
+"Gave my natural weapons a polish. What a treat!",
+"Dancing's risky, built like me. I do it anyway!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Oh, let me loose! I've been so well behaved.",
+"I'm going as nature made me. Mostly!",
+"Rub my neck for luck!"
+],
+"Given a relic | They get it to wear or use": [
+"Would it mind a little nibble? A friendly one!",
+"I'm all beast, and I've gone to butter!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm my own weapon, every bit of me. Want me?"
+],
+"You look in on them | On their own page": [
+"What did you eat today? Describe it slowly.",
+"Stroke my back, go on. I'm not fragile!",
+"I want a fuss made of me today."
+],
+"Everyday remark | Now and then, in the fort": [
+"They said cover those weapons up. Never! They're gorgeous.",
+"I tore up a straw dummy. Oh, that felt good!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Every weapon I grew is wide awake. Let's go!",
+"Will I be gone long? Somebody had better miss me!",
+"I'll go, and I'll be noisy about it!"
+],
+"Given a relic | They get it to wear or use": [
+"I'm rubbing my cheek on it. Don't stop me!",
+"I've torn up plenty, but this I'll cuddle."
+]
+}
+},
+"Melee: Beast form": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Take me in! I only bite when I'm a beast."
+],
+"You look in on them | On their own page": [
+"Smell my neck. Still beast?",
+"Be frank. Has my beast got a good behind?",
+"Nobody cuddles me when I'm a beast. Make amends!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Beasts can't taste wine. Poor brutes!",
+"Turning back tickles. Right down to the toes!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me loose!",
+"Will they scream? I do enjoy a loud welcome!",
+"Yes! I've been tame far too long!"
+],
+"Given a relic | They get it to wear or use": [
+"Something gorgeous to turn back for. Thank you!",
+"Old and wild! Come to me!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Want a beast on your side? She's friendly, and starving!"
+],
+"You look in on them | On their own page": [
+"Scratch my back, will you? The beast left an itch.",
+"Do you like me better furry? Be honest!",
+"Stay! Turning beast makes me crave company."
+],
+"Everyday remark | Now and then, in the fort": [
+"People ask to stroke the beast. I say yes!",
+"Woke up craving raw liver. Blame the beast!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Finally! Both of me are hungry for this.",
+"Is there room to roar?",
+"Pack me a ham. Turning beast makes me ravenous!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, I love it! Even the beast will be gentle.",
+"I could lick it. That's the beast talking!"
+]
+}
+},
+"Melee: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I brawl with the wrong thing. It feels so right!"
+],
+"You look in on them | On their own page": [
+"Come and gossip! What do they call my weapon?",
+"I was drunk when I chose my weapon. No regrets!",
+"Stay! I'm better fun than any swordsman."
+],
+"Everyday remark | Now and then, in the fort": [
+"I clobbered a man at a wedding. We danced after!",
+"Swordsmen always beg for a go."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? With my daft weapon? You're gorgeous!",
+"A good clout, then a good tavern!",
+"I'll get stares all the way. I love stares!"
+],
+"Given a relic | They get it to wear or use": [
+"It's been around, this. So have I!",
+"I've no taste at all, and I adore it!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Go on, have a good stare. It hits beautifully!"
+],
+"You look in on them | On their own page": [
+"Go on, touch my weapon. Everybody wants to!",
+"I was offered a dainty little dagger once. Poor thing!",
+"I want something fried, and somebody to share it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Swords bore me. No hips on them!",
+"Nobody forgets a woman who fights like I do."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! Let's go and shock some strangers!",
+"I'll fetch my ugly darling. We're both eager.",
+"Good. I'm dying to wallop somebody!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you know my taste! Odd and lovely.",
+"Can I hit somebody with it? Please say yes!"
+]
+}
+},
+"Ranged: Bow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Best bow you'll meet, and the best drinking company!"
+],
+"You look in on them | On their own page": [
+"There you are! Arrows are terrible at gossip.",
+"Want a hug? Drawing a bow's good practice!",
+"Bring wine next time! I aim better merry."
+],
+"Everyday remark | Now and then, in the fort": [
+"That bowstring twang. Pure bliss!",
+"I shot an apple once, then ate it. Perfect day!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Bow, arrows, wineskin. I'm off!",
+"Good! I've been sitting still like a saint.",
+"Will it be windy? I do enjoy a wild one!"
+],
+"Given a relic | They get it to wear or use": [
+"I'll shoot you a fat goose for this!",
+"My heart's twanging!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Strong arms, sharp eyes, big bow! Want me?"
+],
+"You look in on them | On their own page": [
+"Feel this shoulder! That's years of drawing a bow.",
+"I'll teach you the bow. I stand very close!",
+"Rub my neck? Archery's cruel to it."
+],
+"Everyday remark | Now and then, in the fort": [
+"All that quiet aiming. I have to shout after!",
+"Archers have clever fingers. Ask anybody!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"String the bow! I'm hungry for a good shot.",
+"Is it pretty there? Archers do a lot of staring.",
+"I'll shoot first and make friends after."
+],
+"Given a relic | They get it to wear or use": [
+"You spoil me! I'll shoot like a goddess for this.",
+"Old, and what a thrill! Give it here!"
+]
+}
+},
+"Ranged: Crossbow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I come with a crossbow and an enormous appetite!"
+],
+"You look in on them | On their own page": [
+"I need a ruder name for my crossbow. Ideas?",
+"You're tense as a crossbow. Let go!",
+"Sing with me! Winding songs are the filthiest."
+],
+"Everyday remark | Now and then, in the fort": [
+"Bowmen say I'm slow. I say I'm savouring it!",
+"Loading takes ages. I plan my dinner."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Take the crossbow out? I thought you'd never ask!",
+"Keep some wine back. Loading's thirsty work!",
+"Is it far? I'll need songs. Crossbows are heavy!"
+],
+"Given a relic | They get it to wear or use": [
+"This gets the pillow. The crossbow can have the floor!",
+"I'm wound right up! Thank you!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My crossbow's slow, loud and worth it. Like me!"
+],
+"You look in on them | On their own page": [
+"Have you heard my crossbow go off? What a thump!",
+"I dreamt about my crossbow again. Very good dream!",
+"Stay a while. Crossbows taught me to go slow."
+],
+"Everyday remark | Now and then, in the fort": [
+"Winding a crossbow gives you a glorious backside.",
+"I always whoop when the bolt goes. Can't help it!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Give my crossbow a pat, and me too!",
+"Oh, I've been longing to loose a bolt!",
+"Loading makes me grunt. They'll hear me coming!"
+],
+"Given a relic | They get it to wear or use": [
+"May I oil it? I oil everything I love.",
+"Old and solid. Just how I like them!"
+]
+}
+},
+"Ranged: Throwing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need a good throw? I'm yours, body and blades!"
+],
+"You look in on them | On their own page": [
+"Teach me a new dance. Throwing's all footwork!",
+"You! Good. I've got a filthy throwing story.",
+"Flatter my aim. I'm shameless!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I grunt when I throw. People do look round!",
+"Missed once and hit a wine barrel. What a night!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Throw me in! I'm ready!",
+"My blades and I won't be shy.",
+"Strangers, fresh air and sharp things to throw! Grand!"
+],
+"Given a relic | They get it to wear or use": [
+"I'm weighing it up like a blade. Ooh, I'm smitten!",
+"Quick, a drink! We must toast this!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Good arm, good aim, no shame. Take me in!"
+],
+"You look in on them | On their own page": [
+"Squeeze this arm! Throwing did that.",
+"Throw against me later. Loser rubs the winner's feet!",
+"Was I too noisy? I cheer when I hit."
+],
+"Everyday remark | Now and then, in the fort": [
+"Throw from the hips, I tell them. They blush!",
+"Thunk! That sound makes me hungry."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be food? I throw better full.",
+"Yes! I'll throw hard and sleep like a pig.",
+"Let me get close. I hate missing the fun!"
+],
+"Given a relic | They get it to wear or use": [
+"Catch me, I'm swooning! It's wonderful!",
+"I throw what I own. This, I'm cuddling!"
+]
+}
+},
+"Ranged: Firearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One gun, much powder, roaring thirst! Will I do?"
+],
+"You look in on them | On their own page": [
+"Come closer! The gun's left me half deaf.",
+"Fancy firing it? Best shiver you'll get all day!",
+"Got any sausage? Shooting empties me right out."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nothing beats a big bang before breakfast!",
+"Somebody grumbled about the bang. Poor joyless soul!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Finally, somewhere I can make a proper noise!",
+"Will there be an inn? Shooting makes me thirsty.",
+"Powder, shot, cheese. Right, I'm packed!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you beauty! Even my gun's jealous.",
+"I'm trembling! Me, with my steady gunner's grip!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I shoot loud and laugh louder. Got a bed?"
+],
+"You look in on them | On their own page": [
+"Shall we go and shoot something? I'm bored stiff!",
+"Smell my hands! Pure gunpowder. I adore it.",
+"Come and gossip! My gun won't tell a soul."
+],
+"Everyday remark | Now and then, in the fort": [
+"They said laugh quietly, dear. So I took up guns!",
+"Who's coming shooting? Bring cake!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Oh, good! My trigger finger's been aching for this.",
+"Bang! Oh, I can't wait. Bang!",
+"I'll come home stinking of smoke. Hug me anyway!"
+],
+"Given a relic | They get it to wear or use": [
+"For me? Come here, you're getting a powdery kiss!",
+"I'll fire a salute for this! Cover your ears!"
+]
+}
+},
+"Ranged: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Don't stare, sweetheart, it's my weapon! Hiring?"
+],
+"You look in on them | On their own page": [
+"Want a go with it? Everybody does, sooner or later!",
+"Come in! I'm thinking up something even sillier.",
+"Name any target. I'll bet you a kiss!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I practised at midnight. Somebody cheered from a window!",
+"That big soup ladle would fly beautifully, you know."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Grand! Let's give some stranger a real surprise.",
+"I'll aim from afar and shout something rude!",
+"Will there be a crowd? I aim better with cheering."
+],
+"Given a relic | They get it to wear or use": [
+"Old, odd and splendid. We'll get on!",
+"Oh, I'm itching to try this on a target!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I throw far, eat plenty and never blush. Yes?"
+],
+"You look in on them | On their own page": [
+"Do they still gossip about my weapon? I hope so!",
+"I could've had a bow. Bows are so well behaved!",
+"Come, tell me your silliest secret. I'll swap!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Whispering about my weapon again? Speak up, darlings!",
+"I knocked down a ripe pear from miles off. Juicy!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let them giggle! I like a cheerful target.",
+"I'm taking my weapon and a whole ham.",
+"Far throws and strange beds! When do I leave?"
+],
+"Given a relic | They get it to wear or use": [
+"Is it wicked to want to lick it?",
+"Oh, you do understand me! Come here!"
+]
+}
+},
+"Magic: Fire": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've fire in my fingers and elsewhere! Take me?"
+],
+"You look in on them | On their own page": [
+"Pull up close, I'm better than any stove!",
+"Bring me a chop! I'll sear it myself.",
+"I'm all aglow today. Feel my forehead!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I toasted cheese over my own thumb. Heaven!",
+"Bonfire tonight? I'll bring the fire, naturally."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm blazing already! Which way?",
+"Save me a roast. Fire makes me ravenous!",
+"Who'll share my campfire? I light a beauty!"
+],
+"Given a relic | They get it to wear or use": [
+"My heart's on fire! Only my heart, I promise.",
+"I'll admire this by firelight, all night long!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I throw flames and I stay up late. Yes?"
+],
+"You look in on them | On their own page": [
+"My fire's low today. Make me laugh, quick!",
+"Closer! I only scorch people who bore me.",
+"Give me your cold feet. I'm not shy!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Smoke in my hair, honey on my fingers. Perfect!",
+"More pepper! My fire likes it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll come back sooty, and you'll hug me anyway!",
+"Oh, I've been itching to make a big blaze!",
+"Flames first, then a huge dinner!"
+],
+"Given a relic | They get it to wear or use": [
+"You spoil me! Look, my fingers are smoking.",
+"I want to squeeze it, but I'd scorch it!"
+]
+}
+},
+"Magic: Frost": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Frost mage! Hot blood, though. Feel free to check!"
+],
+"You look in on them | On their own page": [
+"A steaming bath and frosty fingers. That's bliss!",
+"Got any cream? I could ice us a pudding!",
+"Cuddle up! I'm only chilly at the edges."
+],
+"Everyday remark | Now and then, in the fort": [
+"Frost on my pillow again. I must've dreamt well!",
+"Nobody shares my blanket twice. Cowards!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go! Have a steaming bath ready for me.",
+"Time to give some rotten soul the shivers!",
+"Pack me bacon! Freezing things takes fat."
+],
+"Given a relic | They get it to wear or use": [
+"Look, you've melted me! Me, of all people!",
+"Let me frost it a little. It'll sparkle!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Frost mage at your gate! Who's going to warm me?"
+],
+"You look in on them | On their own page": [
+"Kiss my cheek! It's like biting into snow.",
+"Ooh, you're warm! Stand right up against me.",
+"I want hot soup and hot gossip. Frost's tiring!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Snowball fight! Losers owe me a kiss!",
+"Try berries with my frost on. I moaned out loud!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Ice first, then a feather bed!",
+"Out in the fresh air, throwing snow about? Heaven!",
+"I hope they like cold hands and loud songs!"
+],
+"Given a relic | They get it to wear or use": [
+"Ooh, I've got shivers! And I'm never cold.",
+"Quick, hug me! I'll try not to freeze you."
+]
+}
+},
+"Magic: Lightning": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Lightning's my trade and pleasure's my hobby! Room inside?"
+],
+"You look in on them | On their own page": [
+"There you are! My whole skin's tingling today.",
+"Come on, sit! I'll only crackle a bit.",
+"I'd trade my bed for a thunderstorm. Nearly."
+],
+"Everyday remark | Now and then, in the fort": [
+"I slept on the roof in the thunder. Bliss!",
+"A fellow flexed at me, so I crackled back."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! I've been fizzing for a proper outing!",
+"Let it rain! I'm glorious when it rains.",
+"Thunder gives me an appetite. Pack two pies!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, that's a jolt! A lovely, lovely jolt!",
+"Next thunderstorm, this and I are going out dancing!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Thunder and lightning, that's me! Where's everybody sitting?"
+],
+"You look in on them | On their own page": [
+"I've sparks to spare. Shall we get up to something?",
+"People jump when I touch them. Then they come back!",
+"Tell me something scandalous! I'll supply the thunder."
+],
+"Everyday remark | Now and then, in the fort": [
+"Kissing in a thunderstorm. Everyone should try it!",
+"I buzz all over after practice. Who wants to dance?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Oh, my toes are crackling! Let me at it!",
+"Keep my supper hot. I'll come home buzzing!",
+"I'll be loud, bright and very pleased with myself!"
+],
+"Given a relic | They get it to wear or use": [
+"Mind the crackle, you, I'm hugging you!",
+"It tingles! This has seen some wild nights."
+]
+}
+},
+"Magic: Dark": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Got a dark corner going? I'll make it jolly!"
+],
+"You look in on them | On their own page": [
+"Tell me something filthy. The dark keeps secrets.",
+"Quick, in! You're letting the dark out.",
+"Oh, company! Shadows give terrible back rubs."
+],
+"Everyday remark | Now and then, in the fort": [
+"I hummed a curse all morning. Catchy thing!",
+"I sang to my shadows. They swayed their hips!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be dancing? I'll pack the merry shadows.",
+"Yes! And I want a feast when I'm back.",
+"I've a big fat curse I'm bursting to use!"
+],
+"Given a relic | They get it to wear or use": [
+"You spoil me! Ask for any curse you like.",
+"Gorgeous! Tonight I'm showing it to the dark."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Dark magic, huge appetite. Do let me in!"
+],
+"You look in on them | On their own page": [
+"Come closer! My shadows only nibble.",
+"Stay a while. The dark's lovely with company.",
+"Fancy a shiver? I do a lovely one!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I can't curse on an empty stomach.",
+"My teacher wanted me gloomy. I managed one morning."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Save me a fat supper. Cursing's hungry work.",
+"Is there an inn nearby? My shadows adore inns.",
+"I'll curse them silly and sleep like a queen!"
+],
+"Given a relic | They get it to wear or use": [
+"Ooh, it feels wicked. I want it by my bed.",
+"My shadows want a cuddle with it. Me first!"
+]
+}
+},
+"Magic: Elemental": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Lightning tickles. I'll show you, if you let me in!"
+],
+"You look in on them | On their own page": [
+"Hungry? I can toast anything from here.",
+"Talk to me! Stone's such dull company.",
+"I made it drizzle by daydreaming. It was a good daydream!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Snow down the back of the neck. Delicious!",
+"I toasted cheese with a spark. Perfect crust!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! Fire's been tickling my palms all week.",
+"I'm off! Somebody save me the crackling.",
+"Good! I get rude when I can't throw fire."
+],
+"Given a relic | They get it to wear or use": [
+"Look at you, you old beauty! I'm all sparks.",
+"Every hair on me is standing up!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I throw lightning, and I'm never quiet about it."
+],
+"You look in on them | On their own page": [
+"Stay! We'll make a little thunder.",
+"What do you fancy? Sun, snow, a naughty breeze?",
+"I want a thunderstorm and a whole roast duck."
+],
+"Everyday remark | Now and then, in the fort": [
+"Bare feet in fresh rain. Heaven!",
+"I've been asked to thunder more quietly. How?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let it rain. I love getting soaked!",
+"Open sky, loud thunder. I'm all yours!",
+"I'll come back starving. Fire does that to me."
+],
+"Given a relic | They get it to wear or use": [
+"For me? There'll be thunder tonight!",
+"If it rains indoors, that's me being happy!"
+]
+}
+},
+"Magic: Blood": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I bleed for my magic and eat for three!"
+],
+"You look in on them | On their own page": [
+"Did you bring sweets? I go wobbly without them.",
+"Fuss over me a bit. I bleed for a living!",
+"My blood's half butter. The magic loves it!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I cry at weddings. Bleeding's never bothered me.",
+"Salty fingers, fresh cut. I swore beautifully!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good! My blood gets lazy sitting about.",
+"A little cut, a big bang. I'm coming!",
+"Feed me up when I'm back, won't you?"
+],
+"Given a relic | They get it to wear or use": [
+"I'd bleed a bucket for you now. Cheerfully!",
+"My blood's up! Oh, that's a beauty."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Blood mage! I've got plenty, and it's all hot."
+],
+"You look in on them | On their own page": [
+"Feel that pulse! Strong as a drum.",
+"I fancy liver and onions. I've blood to make.",
+"What gets your blood up? Go on, tell me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Rare beef. That's where my best spells come from.",
+"I was told to avoid excitement. For my blood!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Red meat first, then I'm off.",
+"I bleed, they run. Oh, I love it!",
+"I'll come back with a new scar to show off!"
+],
+"Given a relic | They get it to wear or use": [
+"Look, I'm blushing! That's good blood, that is.",
+"Listen to my heart thump! I adore it."
+]
+}
+},
+"Magic: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Strange magic, big fun! Can I come in?"
+],
+"You look in on them | On their own page": [
+"Good, an audience! I'm wasted on these walls.",
+"Bored? Let's magic up some trouble.",
+"Curious about my magic? Ask me something shameless!"
+],
+"Everyday remark | Now and then, in the fort": [
+"That last spell tingled right down to my toes!",
+"My brother begged me to learn normal spells. Never!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let's give somebody the strangest day of their life!",
+"Oh, I'm going to make such an entrance!",
+"Yes! And we celebrate when I'm back. Loudly."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody touch it! I'm having the first go.",
+"My magic's gone all giddy. Look what you've done!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Odd magic, big voice, healthy appetite. Want me?"
+],
+"You look in on them | On their own page": [
+"I've had a deliciously rude idea for a spell.",
+"What do you crave? I'll invent a spell for it.",
+"Fancy a strange spell? Say yes. Always say yes!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I tried casting quietly once. Horrible.",
+"They said pick serious magic. I picked the fun one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Oh, they've never had anything like me!",
+"Good. I'm dying to show off somewhere new.",
+"Me and my odd magic? Yes please!"
+],
+"Given a relic | They get it to wear or use": [
+"What a beauty! I want to try everything with it.",
+"Strange, old and all mine? Come here, you!"
+]
+}
+},
+"Spirit: Fae": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Fairy caller! We eat well and sing loudly."
+],
+"You look in on them | On their own page": [
+"What's your favourite pudding? The fairies are dying to know.",
+"Settle something. Do I sing better than a fairy?",
+"Mind your pockets! The fairies fancy you."
+],
+"Everyday remark | Now and then, in the fort": [
+"The fairies got into the cream. So did I!",
+"Fairies pinch when they're jealous. I'm covered!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Come on, fairies! We're going out to play.",
+"I'll fetch the fierce ones. They adore me!",
+"Good! I'll bribe them with jam."
+],
+"Given a relic | They get it to wear or use": [
+"Let me kiss you before the fairies do!",
+"I'll tuck it in with me and the fairies!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Take me and my fairies. We're marvellous company!"
+],
+"You look in on them | On their own page": [
+"Got anything sweet on you? The fairies are begging.",
+"Stay and flirt with the fairies. They love it!",
+"I made a fairy blush. I'm very proud."
+],
+"Everyday remark | Now and then, in the fort": [
+"Never share a honey cake with a fairy.",
+"Fairies like their songs rude. I know plenty."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Lovely! The fairies and I were craving an outing.",
+"Honey for them, sausages for me. Off we go!",
+"The fairies and I mean to misbehave beautifully!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, the fairies are shrieking! So am I!",
+"For me? I'll dance the fairies dizzy with it tonight!"
+]
+}
+},
+"Spirit: Holy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"The temple said I prayed too merrily. Do you mind?"
+],
+"You look in on them | On their own page": [
+"Come in! Praying always makes me ravenous.",
+"Who says holy folk can't have seconds?",
+"I love the light. I love company more!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I bless the wine twice. It deserves it.",
+"Temple benches! My poor backside remembers every one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be anyone handsome to bless?",
+"Blessed be, an outing!",
+"I pray loudest on a full stomach. Pack plenty!"
+],
+"Given a relic | They get it to wear or use": [
+"For me? Oh, I'll sing thanks till midnight!",
+"Holy or not, I adore it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need holy light? Mine's the big, shameless sort!"
+],
+"You look in on them | On their own page": [
+"Sing a hymn with me. The bouncy one!",
+"At temple they wanted me solemn. Me!",
+"I've been praying for roast goose. Any news?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Holy light tickles. Nobody ever warns you!",
+"I thanked the light for butter this morning. Twice."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll bless the whole road, and loudly!",
+"Out? Wonderful! I pray best with wind on me.",
+"Keep me some supper. Praying makes me ravenous!"
+],
+"Given a relic | They get it to wear or use": [
+"Old and still glorious! That's my plan too.",
+"Look at it! I could sing a whole hymn."
+]
+}
+},
+"Spirit: Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I call up the wild, and I'm marvellous company!"
+],
+"You look in on them | On their own page": [
+"Ever swum naked in a cold river? Glorious!",
+"Come, sit close. Even oaks like company.",
+"Spring's in my blood, all year round!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Bees know how to live. Flowers all day!",
+"I poured the river spirit some wine. It giggled."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Boots off at the first stream, I swear!",
+"Fresh air and trouble. Yes please!",
+"The wild spirits are coming too. They're hungry!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you beauty! The spirits will be jealous.",
+"It's coming out under the moon with me tonight."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"River spirits like me noisy. Do you?"
+],
+"You look in on them | On their own page": [
+"Next good rain, come and dance in it!",
+"The river spirit says I'm loud. The river!",
+"I hug trees. Try it, they're gorgeous!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Mushrooms in butter. The forest spoils me rotten!",
+"I hugged an oak today. Solid all over!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"New trees to hug! Where's my bag?",
+"Let the rivers roar. I'll roar with them!",
+"Get some honey in! The wild makes me greedy."
+],
+"Given a relic | They get it to wear or use": [
+"The otter spirits will want to play with this.",
+"I'll put flowers all round it. Armfuls!"
+]
+}
+},
+"Spirit: Faith": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Take me on! I pray loud and love louder."
+],
+"You look in on them | On their own page": [
+"My gods made appetites. I'm only being devout!",
+"Come in! Bring an offering. Cheese will do.",
+"I'm missing the old songs. Sing with me?"
+],
+"Everyday remark | Now and then, in the fort": [
+"My people pray with drums. I miss the drums.",
+"We've a god for wine. I'm very faithful."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll shout a prayer from every hilltop!",
+"Wait, one big prayer first. Cover your ears!",
+"Kiss me for luck! The gods won't mind."
+],
+"Given a relic | They get it to wear or use": [
+"This deserves drums!",
+"The gods themselves would fight over this!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My gods answer when I shout. Want to hear?"
+],
+"You look in on them | On their own page": [
+"Our harvest goddess laughs with her mouth full.",
+"Pick a god! I'll introduce you.",
+"Back home we prayed till the neighbours joined in."
+],
+"Everyday remark | Now and then, in the fort": [
+"Quiet prayers? My gods would think I'm ill!",
+"At home the priestess danced first. I miss that."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Up you get, gods! We're going out!",
+"Bless my feet, somebody! No, I'll do it.",
+"I'm feasting every god I've got when I'm back!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh, let me hold it up for the gods!",
+"Our old queens were buried with less! Thank you!"
+]
+}
+},
+"Spirit: Draconic": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"There's dragon in me! Where do I sleep?"
+],
+"You look in on them | On their own page": [
+"Come and get warm! I've fire enough for two.",
+"Is it hot in here, or is it me?",
+"Fancy something toasted? I only need a breath."
+],
+"Everyday remark | Now and then, in the fort": [
+"Dragons ate whole oxen. I do understand them.",
+"I breathed on the cheese. Perfect!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"At last! The fire's been itching to get out.",
+"Dragons never went hungry. Where's the ham?",
+"I'll roar for you. You'll hear it from here!"
+],
+"Given a relic | They get it to wear or use": [
+"You spoil me! My whole chest is glowing.",
+"Oh, it's gorgeous! I could breathe fire and kiss you!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Stand back! I'll show you what the dragons gave me."
+],
+"You look in on them | On their own page": [
+"Put your ear here. Hear the dragon rumbling?",
+"I want hot peppers. All of them!",
+"Shout something with me! It's good for the fire."
+],
+"Everyday remark | Now and then, in the fort": [
+"I laugh and out comes smoke. Every time!",
+"I need a proper dragon nap. Belly up!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Finally, room to really blaze!",
+"I'll go in blazing and come out singing!",
+"I've smoke in my throat already. I can't wait!"
+],
+"Given a relic | They get it to wear or use": [
+"I'm curling up round this tonight!",
+"Oh no, now I want a whole heap of these!"
+]
+}
+},
+"Spirit: Animal companion": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Two big appetites, two good fighters. Feed us?"
+],
+"You look in on them | On their own page": [
+"Sit down between us! We don't bite hard.",
+"Everyone visits my friend here. I'm lovely too, you know!",
+"Did you bring food? My friend here's hoping too."
+],
+"Everyday remark | Now and then, in the fort": [
+"My friend here hates my singing. I sing anyway.",
+"My friend here eats first. I've learned to be quick."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Up, friend! There's fun to be had!",
+"The pair of us? Oh, we'll be magnificent!",
+"One bedroll, two of us. Cosy!"
+],
+"Given a relic | They get it to wear or use": [
+"Paws off, friend, this one's mine!",
+"I could kiss you! My friend here might, too."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Take us both! We eat, we scrap, we cuddle."
+],
+"You look in on them | On their own page": [
+"My friend here picks my company. You passed!",
+"My friend here hogs the bed. Best bedfellow I've had!",
+"Say something sweet to my friend here. Then me!"
+],
+"Everyday remark | Now and then, in the fort": [
+"My friend here stole my sausage. Good taste!",
+"Sleeping back to back with my friend here. Bliss!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Big supper for two when we're back, please!",
+"My friend here and I were getting restless. Thank you!",
+"Come on, friend. Let's make some noise!"
+],
+"Given a relic | They get it to wear or use": [
+"Come here! We're both squeezing you for this!",
+"I'm showing this off everywhere, with my friend here!"
+]
+}
+},
+"Spirit: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Fancy a ghost at supper? I know plenty!"
+],
+"You look in on them | On their own page": [
+"Never knock! My spirits don't.",
+"Got any gossip? My spirits are starved of it!",
+"Spirits make poor supper company. Eat with me tonight!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I miss dancing. Spirits go straight through me!",
+"I call spirits with my mouth full."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll holler the dead awake out there!",
+"I'm greedy for living. Spirits, stay close to me!",
+"New roads, new faces! My spirits were getting restless."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, you beauty! I'm never putting it down.",
+"Can I call spirits with this? I'm itching to!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Don't laugh, spirits adore this ugly thing. So do I!"
+],
+"You look in on them | On their own page": [
+"Oh good, company with a pulse!",
+"Sit close. My spirits won't mind a squeeze.",
+"Do you think spirits miss kissing? I would!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Some spirits only come for a rude song.",
+"Holy women whisper. I holler, and the spirits come!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Any handsome ghosts out there? I'll call them all!",
+"Lovely! My spirits adore an outing.",
+"Off I go, spirits and all!"
+],
+"Given a relic | They get it to wear or use": [
+"So old, and still gorgeous! It's sleeping beside me.",
+"Quick, who wants to see it? Living or dead!"
+]
+}
+},
+"Melee": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Rough work makes me hungry. I'll want meat tonight!",
+"At every fair, somebody wanted to wrestle me. Glorious days!",
+"When I'm angry, I'm very loud. Will that do?"
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Grabbing, sweating, shouting? I'm yours all day!",
+"I've thrown bigger lovers out of bed. Let's start!",
+"I'm a hugger, really. Must I hurt anyone?"
+]
+}
+},
+"Ranged": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"All that looking and no touching? Cruel!",
+"Can I shout when I see something gorgeous?",
+"My eyes are greedy. They'll enjoy this!"
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Hold my breath? I've never held anything in!",
+"Eyes on the mark, not on the shoulders. Right!",
+"Me, sit still and stare? Oh, go on then."
+]
+}
+},
+"Magic": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Magic gives me goosebumps. More, please!",
+"Big, noisy spells for me! I can't do dainty.",
+"Spells! If I singe anybody, I'll kiss it better."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Magic! Does it tickle? I hope it tickles.",
+"Will the mages mind me laughing in their tower?",
+"I gasp at everything lovely. Spells will finish me!"
+]
+}
+},
+"Spirit": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Quiet, me? I'll honestly try.",
+"I'll pray for fat geese and warm beds.",
+"Does the shrine have feast days? Tell me it does!"
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Can I sing the prayers? I've got the lungs!",
+"I've plenty to give thanks for. Kisses first!",
+"Do spirits like a belly laugh? They're getting one."
+]
+}
+}
+},
+"placeholder": [
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal"
+]
+}

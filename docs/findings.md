@@ -10,6 +10,8 @@ Rules:
 
 ## Works
 
+- **A very large set of spoken lines: Opus thinking at medium effort, about 80 to 100 lines a call, one spare a moment, a cold Sonnet reader, code for near-copies and shared jokes.** 534,360 lines of 195 voices, 95.6% passed their first reading, about $0.0024 a line with the reading. Written without thinking, the designer noticed the lines were weaker, and a blind judge agreed. A shared idea needs a limit that loosens for the last gaps, and what the reader failed may never be put back. (E-0684)
+
 - **Audit exact music versions against their source grants.** E-0532 verified all 789 recordings’ original hashes and paid-game grants, including every selected PeriTune version and two independent publication dates before March 2026. A public media checkout also needs its own per-recording notices; game credits in another repository do not supply them locally. (E-0532)
 - **Read a music file's embedded licence tags, not only its page.** The hash and page audit passed 15 recordings whose own tags said CC BY-NC-SA or BY-NC-ND (a Jamendo release of an album OpenGameArt lists as CC BY; a Bartmann album now called CC0); the designer had them all removed, and the tag check (`ffmpeg -f ffmetadata`) is now part of adding a track. (E-0604, D-1103 point 1843)
 

@@ -2,10 +2,10 @@
 id: E-0684
 title: Every line a merc or thrall says: the whole list for one archetype
 date: 2026-12-26
-status: running
+status: done
 type: research
 question: At which moments does a merc or thrall speak, and how many lines does one archetype need?
-verdict: proposed, 301 moments and the curios; the moments answered, the curios wait for the designer
+verdict: 304 moments, 1,440 lines for each gender of an archetype; all 534,360 written, read and in final/
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -27,7 +27,12 @@ Read in v5: `quest/dialogue.ts` (every stock table), `week/notes.ts`, `events/po
 
 ## Next
 
-**START HERE.** 535,602 of 549,360 lines are written (97.5%), all in `raw/bulk`; stopped at the subscription's limit on 2026-12-27 at 03:07 and by the designer's word at 04:00 (point 2875). **On the designer's word, to finish** (about $120 by the CLI's prices): 13,758 lines short, most in home 3,036, week 3,334, out 2,345, boss 1,422, after 1,291, own 1,288 (hardest: the vengeful, the cold and resigned thralls; "Torv nearly died", "I packed something"); 44,118 kept lines not read by Sonnet yet (week 15,986, boss 13,539); 10,017 near-copies between groups that were written at the same time (`checks.py bulk fix` puts them out). So: `python3 checks.py bulk fix`, `python3 back.py bulk`, `EXTRA="--lanes 40 --effort medium --size 5" READ="--lanes 20" ./run.sh bulk` (its first write only fills whole gaps, `--top` the rest), then `final.py bulk` and `page.py`. Still to write: the shared set of muffles for the two gagged thralls. The curio lines are [E-0689](../E-0689-what-a-merc-says-at-each-curio/README.md).
+**DONE 2026-12-27 (point 2881): all 534,360 lines are written**, three a comment, Prestige too, thinking on; every one was read by Sonnet except 15 that Claude wrote by hand (`raw/hand.py`). **The lines the game takes are in `final/<archetype>.json`** (32 MB; shape in `final.py`'s first lines), the two gagged thralls' muffles too (`muffles.py`, hand-written by Claude, for the designer to judge). The spares and all that was refused stay in `raw/bulk`; the Prestige lines written without thinking are in `raw/prestige-nothink`. Nobody but the reader has read them all: the designer judges from the page. After a change of `lines.txt` or a voice: `run.sh bulk`, `left.py`, `final.py bulk`, `muffles.py`, `page.py`, `todo.py`.
+
+- The finishing, 10:39 to 12:15: Prestige's 22,500 lines new, 10,045 near-copies between groups out, 44,118 unread lines read, then four short rounds for the last 2,500. Left as they are: 151 near-copies of 640,031 lines with the spares, let through when the shared-idea limit was loosened for the last gaps (up to 30 voices).
+- A fault found: `back()` brought lines back that the reader had already failed, so 1,777 gaps never filled; it skips them now.
+- Every step loads all lines into the near-copy index first (over a minute): a next bulk (E-0689) should load once and stay open.
+- In all $1,510 by the CLI's prices ($1,262 writing, $247 reading) for what is in `raw/bulk`. The curio at the end of `lines.txt` is the generic line the game uses for now; lines about each curio are [E-0689](../E-0689-what-a-merc-says-at-each-curio/README.md), parked.
 
 **The bulk's Prestige run, 2026-12-27.**
 - The cheap way (told not to plan, no prompt caching, one spare a moment, what is short gathered into one call a voice, Sonnet reading) holds: 18 tokens a line; $49.93 by the CLI for 35,393 new lines, $0.0014 a line (first calls $23.39, top-ups $10.17, reading $16.37); 47,757 lines came back.

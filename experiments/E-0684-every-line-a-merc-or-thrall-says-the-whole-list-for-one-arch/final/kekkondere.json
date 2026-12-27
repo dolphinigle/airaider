@@ -1,0 +1,5940 @@
+{
+"voice": "kekkondere",
+"lines": {
+"orders/Hired | Kept in Who stays": {
+"man": [
+"You're keeping me? For ever? I accept!",
+"My pay goes towards our cradle.",
+"What do you like for breakfast? I'll remember it for life."
+],
+"woman": [
+"I'll stay until we're both grey. Is that all right?",
+"So we live under one roof now. It's really happening!",
+"You picked me! Out of everyone! When do we tell people?"
+]
+},
+"orders/Put to bed hurt | A bed in the Infirmary": {
+"man": [
+"Will it scar? I wanted to look smart at the altar.",
+"Don't go yet. Which side do you sleep on?",
+"I'll heal fast. We've got a honeymoon to plan."
+],
+"woman": [
+"Don't fall for anybody while I'm in bed!",
+"Kiss my forehead. It helps, honestly.",
+"I hate this. I wanted to be nursing you."
+]
+},
+"prestige/Tier 2 | Almost nobody knows them yet": {
+"man": [
+"Our first painting together! It's a sign.",
+"So few people know us. A small wedding, then?",
+"Could we fit wedding guests in here? If they squeeze?"
+],
+"woman": [
+"Poor and just starting out. Like real newlyweds!",
+"Let's get married before we get busy!",
+"It's small, but I've already chosen our children's corner."
+]
+},
+"prestige/Tier 3 | A few people nearby notice them": {
+"man": [
+"A few neighbours already! That's one whole bench of guests.",
+"Do they know we're together? Are we together?",
+"Could we hang our wedding portrait beside that painting?"
+],
+"woman": [
+"People are noticing. Notice me too, please.",
+"Somebody knows us! We have witnesses. Let's get married!",
+"Is this hall free in the spring? Just asking."
+]
+},
+"prestige/Tier 4 | Their name is said in the nearest village": {
+"man": [
+"One name for both of us. We're practically married!",
+"Does that village have wedding bells? I'm only asking.",
+"Does the village have a cobbler? Tiny boots take time."
+],
+"woman": [
+"Our name sounds lovely. May I have yours too?",
+"I've tried our name with every baby name. It fits.",
+"I heard our name and pictured it on our front door."
+]
+},
+"prestige/Tier 5 | The villages around know them by sight": {
+"man": [
+"A villager asked if I'm spoken for. Am I?",
+"Wave with me. Newlyweds always wave together.",
+"I've already spoken to three bakers about the cake."
+],
+"woman": [
+"The villagers keep asking me when. I keep asking you.",
+"An old villager said we walk alike. Married people do!",
+"The villagers recognised me! One day they'll throw petals."
+]
+},
+"prestige/Tier 6 | People a day away recognise them": {
+"man": [
+"A day away? That's a perfect honeymoon!",
+"Guests from that far will need beds.",
+"A day away! Somebody there must paint wedding portraits."
+],
+"woman": [
+"My matchmaker lives a day away. She can stop looking!",
+"A whole day's road together? We could settle everything!",
+"Strangers know us now. Should I tell them we're engaged?"
+]
+},
+"prestige/Tier 7 | The whole district knows them": {
+"man": [
+"Pick any hill in the district. I'll build us a home.",
+"Now they've all heard. Even the ones who refused me.",
+"Say yes now, and the district knows by supper!"
+],
+"woman": [
+"I've asked about every school in the district. For later.",
+"Stand up before the whole district and pick me.",
+"I've seen nine chapels in this district. Come and choose."
+]
+},
+"prestige/Tier 8 | A good name: people trust them": {
+"man": [
+"A stranger let me hold their baby. It's a sign!",
+"I keep my promises. Ask me for a big one.",
+"Good name, steady work. I'm ready to be a father."
+],
+"woman": [
+"People sign things with us now. Sign something with me?",
+"I've started saving my pay. It's for both of us.",
+"Everyone trusts us. Trust me with your whole life?"
+]
+},
+"prestige/Tier 9 | Respected": {
+"man": [
+"They take me seriously now. Will you?",
+"Respectable people set a date. How about spring?",
+"I've been practising a serious face for our vows."
+],
+"woman": [
+"A magistrate listened to me. I asked about marriage papers.",
+"They used to say I'd scare everyone off. Not now.",
+"I'm serious about you. I was on day one."
+]
+},
+"prestige/Tier 10 | Popular": {
+"man": [
+"They like us! Would your family like me too?",
+"Somebody winked at me. I said I'm promised to you.",
+"All these happy faces... Imagine them at our wedding!"
+],
+"woman": [
+"Everybody's glad to see us. I'm gladdest to see you.",
+"An old lady kissed my cheeks and called me a bride!",
+"They like us together. I can tell. Let's get married!"
+]
+},
+"prestige/Tier 11 | Admired: others want to be like them": {
+"man": [
+"A young couple asked me how we met!",
+"Somebody admires me? Is it you? Please say it's you.",
+"I must set a good example. I'll be a father soon."
+],
+"woman": [
+"Let's show them how it's done. Marry me!",
+"They all want a life like ours. Shall we start it?",
+"Admired, and still not engaged? Do hurry up, dearest."
+]
+},
+"prestige/Tier 12 | People of rank deal with them": {
+"man": [
+"I told a lord all about you. For an hour.",
+"Nobles wed for land. I only want you.",
+"The nobles expect dancing. Practise with me? Slowly?"
+],
+"woman": [
+"Don't let them match you with some noble. Please.",
+"A lady of rank asked my plans. I said you.",
+"A countess showed me her family tree. I've started ours."
+]
+},
+"prestige/Tier 13 | Every town of the province knows them": {
+"man": [
+"Every town! Which one has the kindest midwife?",
+"One anniversary in each town. Shall we start tomorrow?",
+"Choose a town. I'll carry you over the doorstep."
+],
+"woman": [
+"I could name a child after each town. May I?",
+"All those towns, and every road leads to our wedding!",
+"So many towns, and I'd raise our children right here."
+]
+},
+"prestige/Tier 14 | Famous all over the kingdom": {
+"man": [
+"We're famous! Quick, let's elope before anybody notices!",
+"You'll get proposals from everywhere now. Please keep mine on top.",
+"The whole kingdom! How much cake is that?"
+],
+"woman": [
+"Somebody across the kingdom proposed to me. I said I'm taken.",
+"Famous all over the kingdom! It's a sign. Let's get married!",
+"Famous or not, I want breakfast with you every morning."
+]
+},
+"prestige/Tier 15 | Celebrated wherever they go": {
+"man": [
+"Is all this cheering for our engagement?",
+"When they cheer, I always reach for your hand.",
+"Can we celebrate something of ours next? I have plans."
+],
+"woman": [
+"They rang the bells for us! I nearly said I do.",
+"Everywhere we go there's music. Dance with me first.",
+"Every crowd wants a speech. Mine's only for you."
+]
+},
+"prestige/Tier 16 | The great of the land praise them": {
+"man": [
+"Such beautiful words. May I borrow them for my vows?",
+"A duchess thinks well of me. Do you?",
+"The great of the land approve of us! Name the day!"
+],
+"woman": [
+"The great call me fearless. Then why am I shaking? Marry me.",
+"Even the great speak well of us. It's a sign!",
+"Would a duke lend us his chapel? He likes us now."
+]
+},
+"prestige/Tier 17 | The most splendid company of the kingdom": {
+"man": [
+"This hall is ready. I'm ready. Are you?",
+"So much room now! Where shall we put the cradle?",
+"I'd have wed you in the old fort too."
+],
+"woman": [
+"Which window is ours? I want the morning sun.",
+"I've picked our corner. Two chairs, and room for more.",
+"Look how it shines! Let's get married right here!"
+]
+},
+"prestige/Tier 18 | The whole world knows them": {
+"man": [
+"The whole world to choose from, and I still choose you.",
+"Our children will have friends everywhere!",
+"Everybody's heard of us. Now may I book the musicians?"
+],
+"woman": [
+"Somewhere they marry at sunrise. Shall we go and see?",
+"Such a big world, and we met. That's a sign!",
+"Everybody in the world knows us. Who shall we seat where?"
+]
+},
+"prestige/Tier 19 | Tales are told about them, half untrue": {
+"man": [
+"One tale says we're married. Don't correct it!",
+"I'm saving the true ones for our children's bedtime.",
+"They left out our first hello. That's the best part!"
+],
+"woman": [
+"In one tale you marry a princess. I stopped listening.",
+"I started some of those tales. The romantic ones.",
+"How does our tale end? I've always known how."
+]
+},
+"prestige/Tier 20 | Living legends": {
+"man": [
+"Do legends grow old together? I'd like that.",
+"Put us side by side in the legend, please.",
+"A legend, and I'm still nervous proposing to you."
+],
+"woman": [
+"Legends so often end up alone. Promise me we won't.",
+"As a girl, I skipped to the wedding in every legend.",
+"Would a living legend marry me? I mean you."
+]
+},
+"prestige/Tier 21 | Greater than any company there ever was": {
+"man": [
+"I promised myself I'd ask you at the top. Well?",
+"The very top! Kiss me up here.",
+"On our first day, I'd already picked the children's names."
+],
+"woman": [
+"There's nothing left to wait for. Let's get married!",
+"I'd do it all again from the first painting, with you.",
+"The very top! Now may I be somebody's wife, please?"
+]
+},
+"out/A plain job": {
+"man": [
+"An ordinary job. We'll have thousands of these, darling.",
+"Is this our honeymoon? It's calm enough.",
+"Easy one. I'll practise my vows."
+],
+"woman": [
+"Is this what old couples do? It's nice.",
+"Plain work, with you. Yes, please.",
+"A small job. Good, I can ask about your family."
+]
+},
+"out/Answering the first one | The second voice": {
+"man": [
+"Your voice! I could wake up to that.",
+"You spoke, I answered. We're practically engaged.",
+"Go on. Husbands should listen."
+],
+"woman": [
+"Do you talk in your sleep, too?",
+"Go on. I'm learning you by heart.",
+"I hoped you'd speak first. My heart's racing!"
+]
+},
+"out/The leader's shout | The front one, as they march": {
+"man": [
+"Follow me! Pretend it's the aisle!",
+"March! Our future won't wait!",
+"Come along, in pairs! Who's with me?"
+],
+"woman": [
+"Forward! The sooner we're back, the sooner you can propose!",
+"Keep up, sweethearts! Nobody gets left at the altar!",
+"March! I want a ring by winter!"
+]
+},
+"out/It could get rough | Some risk of getting hurt": {
+"man": [
+"Careful out there. We've grandchildren to think of.",
+"Could be rough. Promise me you'll grow old.",
+"Might be a rough one. Come home with me after. For good."
+],
+"woman": [
+"Mind your ring finger out there.",
+"Please be careful. I've already picked our cottage.",
+"It could get nasty. Anything you've been meaning to ask me?"
+]
+},
+"out/Somebody will likely get hurt": {
+"man": [
+"Don't get hurt. I've planned us fifty years.",
+"If it's me that gets hurt, would you still say yes?",
+"Someone could be limping home. Lean on me, like down the aisle."
+],
+"woman": [
+"I'd still want you with a scar. Just so you know.",
+"Somebody may get hurt... Please, not the one I've chosen.",
+"If you're hurt, I'm sitting up with you all night."
+]
+},
+"out/Somebody will surely get hurt": {
+"man": [
+"Somebody's getting hurt. Let it be the groom.",
+"If they get your leg, we'll dance slowly.",
+"Nobody get hurt badly, please. I've done the seating plan."
+],
+"woman": [
+"Don't get hurt. You've got babies to rock.",
+"If it's me who gets hurt, I'll still walk the aisle.",
+"Whoever's hurt, lean on me. I'm practising for when we're old."
+]
+},
+"out/A hard quest | One of the hard ones on the board": {
+"man": [
+"A hard job! Our children will want this story.",
+"It's hard. I'm glad it's with you.",
+"My knees are knocking. They'll do that at the altar too."
+],
+"woman": [
+"A hard job. This is how couples find out.",
+"Hard job, better pay. That's our cottage, isn't it?",
+"It's difficult? Good. I want you to see me try."
+]
+},
+"out/A nightmare quest | The worst one on the board": {
+"man": [
+"I wrote my vows down, in case I don't...",
+"That job? Us? I'd wanted fifty years with you.",
+"That job? I've told the cook our children's names. In case."
+],
+"woman": [
+"Ask me now. Please. Don't wait until after.",
+"I've stopped planning. I never stop planning.",
+"I'm scared of this one. Can we skip the courting?"
+]
+},
+"out/It suits me | They're good against this": {
+"man": [
+"Watch me on this one. I'm husband material!",
+"Finally, a job where I can impress you.",
+"I'm perfect for this! Swooning yet?"
+],
+"woman": [
+"It needs just what I do! That's a sign!",
+"Just my sort of job! Propose while I'm glowing.",
+"This job's made for me! So are you!"
+]
+},
+"out/It worries me | They're bad against this": {
+"man": [
+"I'm no use against these. I'm very good with babies.",
+"You may have to protect me. Do you mind, dearest?",
+"I'll look feeble. Remember my cooking."
+],
+"woman": [
+"I'll be poor help out there. For better or worse, yes?",
+"Don't watch me fail. Not before you've proposed.",
+"This one worries me. May I hold your sleeve?"
+]
+},
+"out/The client wants my skill | An odd job, just right for them": {
+"man": [
+"They chose me for how I work. Your turn to choose.",
+"I'll teach our children this. Clients want it!",
+"My skill, by request! We could raise five on that."
+],
+"woman": [
+"It's what I do best! I'm quite a catch, you know.",
+"The client asked for my way of working. Are you jealous?",
+"Clients ask for my skill. You and I would never go hungry."
+]
+},
+"out/The client wants my people": {
+"man": [
+"Just my folk on this one? Which of you is single?",
+"Only my people? Somebody's matchmaking, I can feel it.",
+"All from my homeland! We'd agree on the children's names."
+],
+"woman": [
+"Just my own folk! Shall I teach you our bridal songs?",
+"All my own people! It feels like a wedding party.",
+"Only my folk? Back home, we'd be betrothed by now."
+]
+},
+"out/The client wants a skill I lack": {
+"man": [
+"I've no idea how. Lead me, like in a dance.",
+"I'll do it badly. Be patient, we've got decades.",
+"They want that? Husbands can learn."
+],
+"woman": [
+"They want it like that? Teach me, in the evenings.",
+"I'm hopeless at this. Please don't change your mind about me.",
+"I don't know how. Put your hands over mine?"
+]
+},
+"out/The client wants other people": {
+"man": [
+"Not the folk they wanted? I'll charm them like in-laws.",
+"They'd rather have others. It stings, like being turned down.",
+"They wanted another homeland. Our children could have two!"
+],
+"woman": [
+"If they send me away, will you come too?",
+"Not my folk? You'd still introduce me as yours, wouldn't you?",
+"The client wants other folk? Somebody teach me their vows, quick!"
+]
+},
+"out/I'm no fighter": {
+"man": [
+"How do I stop an enemy? I've only held hands.",
+"Me, fight? I trained for fatherhood!",
+"My trade could feed a family. It can't hit anybody."
+],
+"woman": [
+"I've a good trade and no punch. Would you have me?",
+"Do I hit them, or just stay near you?",
+"I can't fight them. Could we invite them to the wedding?"
+]
+},
+"out/A job for my own people": {
+"man": [
+"It's for my folk. They bet I'd stay single.",
+"It's for my people. Everyone my age there has a cradle.",
+"My own people! I'll show you where we'd say our vows."
+],
+"woman": [
+"My folk will look at my hand. No ring yet...",
+"My people asked for us. Can I say you're mine?",
+"It's my own people! Stand straight, they'll be looking you over."
+]
+},
+"out/A job for my people's enemies": {
+"man": [
+"My folk can't bear them. Could a marriage settle it?",
+"We're working for them? There go half my guests.",
+"They've hurt my folk. Hold my hand."
+],
+"woman": [
+"My people hate them. What if you'd been one of them?",
+"I was warned never to bring one of them to supper.",
+"Money from my people's enemies? Not for our house, please."
+]
+},
+"out/Taking a side in a conflict": {
+"man": [
+"Two lands quarrelling. We'll never go to bed angry.",
+"Neither side's mine. I'm on yours, darling.",
+"We're choosing sides? I can't even do a seating plan."
+],
+"woman": [
+"I don't mind which land wins. I want you back safe.",
+"If we ever quarrel, please talk to me before hiring anyone.",
+"The land we're against has weddings too. I keep thinking that."
+]
+},
+"out/A strange time to go | Blood moon, fog, a region in danger": {
+"man": [
+"Everything's wrong out there. Is somebody objecting to us?",
+"What a horrid week. We'll pick a better one, darling.",
+"A bad omen? Not for us, surely?"
+],
+"woman": [
+"Is it a sign? Quick, say something nice to me.",
+"So many bad signs. I only collect good ones.",
+"Our grandchildren will ask about this awful week."
+]
+},
+"out/The enemies are very tough": {
+"man": [
+"Tougher than most? I've proposed before. I'm ready.",
+"Such strong enemies! Survive, and I'll kneel properly.",
+"Tough ones. Fight close to me, dearest."
+],
+"woman": [
+"I don't care how strong they are. You're spoken for.",
+"Tougher than usual... Stay alive, I've nearly chosen the cake.",
+"Are they stronger than the two of us?"
+]
+},
+"out/Standing in the wrong place | An archer in front, a fighter at the back": {
+"man": [
+"Move me, darling? I can't fight well from here.",
+"Wrong spot! Who's keeping us apart?",
+"I don't belong here in line. I belong with you."
+],
+"woman": [
+"I can't fight well from here. Did we have a quarrel?",
+"Not this spot, please. It's a bad sign for us.",
+"Wrong place! Can I choose who I stand beside?"
+]
+},
+"out/I packed something | Carries a battle item": {
+"man": [
+"I packed for us both. I'm practising.",
+"I remembered to pack something. Am I a keeper?",
+"Something in my bag might help. What's mine is yours already."
+],
+"woman": [
+"I packed it thinking of you. Is that too soon?",
+"Just one useful thing. The honeymoon bag's much bigger.",
+"Only one thing packed. I'd be so easy to live with!"
+]
+},
+"out/The fort is attacked | A raid at home": {
+"man": [
+"Get out! Our children will grow up here!",
+"You weren't on the guest list!",
+"Defend the fort! I'm getting married in that yard!"
+],
+"woman": [
+"Out! Nobody breaks up my family!",
+"How dare you! I'm planning our garden in there!",
+"Save the fort! We can't start our marriage homeless!"
+]
+},
+"lands/Wilderness": {
+"man": [
+"You brought me somewhere quiet. Are you proposing?",
+"We could build right here. Four bedrooms.",
+"Get us lost. I won't mind."
+],
+"woman": [
+"Just you, me and the trees. It's fate!",
+"Pick me a flower. Any weed will do, I'll press it.",
+"Our dog would be so happy out here."
+]
+},
+"lands/Mountains": {
+"man": [
+"Say yes up here. I want to hear the echo.",
+"Our guests will never manage this climb.",
+"I'll kneel at the top. Be ready."
+],
+"woman": [
+"Don't you dare fall. I'd be a widow!",
+"I can see our whole future from up here!",
+"Catch your breath, darling. I'd wait years for you."
+]
+},
+"lands/Caves": {
+"man": [
+"If that's your hand, we're engaged.",
+"There might be gold down here. Enough for two rings?",
+"I know your footsteps in the dark. I've been learning them."
+],
+"woman": [
+"I can't see your face. I miss it already.",
+"We'll want a cellar one day. Smaller than this, though.",
+"I'm frightened. Hold me like we're newlyweds."
+]
+},
+"lands/Waterside": {
+"man": [
+"Can you swim? Our children should learn early.",
+"Walk slowly. I want to remember this with you.",
+"I'd like a little boat. Room for five."
+],
+"woman": [
+"Look in the water. Don't we make a lovely pair?",
+"Swans pair for life, you know. So would I.",
+"Don't go in deep. I've only just found you!"
+]
+},
+"lands/Wastes": {
+"man": [
+"Not one flower! What do I give you now?",
+"No, not here. Our children need a garden.",
+"I'd still say yes to you here."
+],
+"woman": [
+"Drink something, darling. I need you to reach ninety.",
+"I'd carry a bouquet of dry twigs. I'm not fussy.",
+"I'm happy even here. It must be you."
+]
+},
+"lands/Ruins": {
+"man": [
+"It only needs a roof. And us.",
+"Were they happy here, do you think? We would be.",
+"Some husband built this for somebody. I'd do that."
+],
+"woman": [
+"Would you wait a thousand years for me?",
+"Scratch our initials here. Just small ones.",
+"Our house will last longer than this. I'll see to it."
+]
+},
+"lands/A town": {
+"man": [
+"If anybody wonders, I'm your fiancé.",
+"Is there a ring maker here? I'm only looking.",
+"Would you want neighbours close by, or a bit of quiet?"
+],
+"woman": [
+"Something's wrong here. Take my arm, darling.",
+"My friends all settled in places like this. I'm next!",
+"Do they hold dances here? I'd save them all for you."
+]
+},
+"lands/A stronghold": {
+"man": [
+"Do you want a castle? I've been saving for a cottage.",
+"I'd climb these walls to propose to you.",
+"If they lock us in, I'm calling it fate."
+],
+"woman": [
+"How many guests would their hall seat? Roughly?",
+"Ladies here wed for land. I'd take you penniless.",
+"Don't go in without me. We're a pair."
+]
+},
+"lands/A holy place": {
+"man": [
+"Is there a priest in? I'm only wondering.",
+"I know my vows already. Want to hear them?",
+"Slower. This is the walk I've practised."
+],
+"woman": [
+"I've been a bridesmaid five times. Surely it's my turn.",
+"Stand just there. Bit closer. Oh, perfect!",
+"Places like this make me cry. Happy crying, I promise."
+]
+},
+"lands/Another world": {
+"man": [
+"Are we still engaged in this world?",
+"Don't you vanish. I've planned fifty years with you.",
+"Does a yes count here? Say it anyway."
+],
+"woman": [
+"Is it really you? Say something sweet, so I know.",
+"If we get parted, wait for me. I'll come.",
+"Whatever world this is, I'm still your bride-to-be."
+]
+},
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal": {
+"man": [
+"Wish your future husband luck!"
+],
+"woman": [
+"My turn. Are you watching, my betrothed?"
+]
+},
+"foes/Bandits": {
+"man": [
+"I'm saving for a ring! You can't have it!",
+"Does anybody wait up for you, bandit?",
+"Our children are never meeting you lot!"
+],
+"woman": [
+"Are any of you a couple? How did you meet?",
+"I waited years for somebody. You won't hurt them!",
+"Haven't you ever wanted to settle down, bandits? I do!"
+]
+},
+"foes/Beasts": {
+"man": [
+"Do you mate for life? I would.",
+"Mind my ring finger! I'm saving it!",
+"Such a big family... I want one too."
+],
+"woman": [
+"If I'm bitten, would you still have me?",
+"Not the face! We're having our portrait painted.",
+"We'll have a cat, darling. Nothing bigger."
+]
+},
+"foes/Celestials": {
+"man": [
+"Angel, would you bless us before we start?",
+"Be gentle! I'm somebody's future husband!",
+"Does heaven know who I'll grow old with?"
+],
+"woman": [
+"Have you come to give me away?",
+"You came down from heaven for us? It's a sign!",
+"Heaven made us a match. Ask up there!"
+]
+},
+"foes/Constructs": {
+"man": [
+"Nobody in there? Nobody to kiss goodnight, either?",
+"Get clear of it! Who'd I grow old with?",
+"I'd wind you up daily, if you were ours."
+],
+"woman": [
+"My heart's louder than all that clanking. Feel it!",
+"One clock in our house, darling. A quiet one.",
+"Poor thing. It can't even fall in love."
+]
+},
+"foes/Cultists": {
+"man": [
+"Does your dark faith allow husbands?",
+"I'm giving my vows to a person, thanks.",
+"Go and adore somebody who'll hug you back!"
+],
+"woman": [
+"People say I rush into things. Look at you lot!",
+"No dark chanting at our ceremony, thank you!",
+"Come away, darling, before they want you too!"
+]
+},
+"foes/Demons": {
+"man": [
+"Careful! I need you whole for our anniversary.",
+"Who holds you when you're sad, demon?",
+"I was told husbands must be fierce. Watch me!"
+],
+"woman": [
+"Don't you fall! I haven't learned your favourite supper.",
+"Has nobody ever brought you flowers, demon?",
+"Be gentle, demons! I'm somebody's future wife."
+]
+},
+"foes/Devils": {
+"man": [
+"Don't promise them our firstborn!",
+"No bargains, devil. I'll win my sweetheart myself.",
+"You say forever so easily. I mean it."
+],
+"woman": [
+"Don't ask me anything, devil. I say yes too quickly.",
+"I bet you write beautifully. Could you do our invitations?",
+"Tell me truthfully, devil. Will it be twins?"
+]
+},
+"foes/Dragons": {
+"man": [
+"If we live, I'm proposing. Mind the fire!",
+"Do dragon fathers mind the eggs? I would.",
+"Don't burn me! I'm nearly engaged!"
+],
+"woman": [
+"A dragon, and you here to save me! It's a sign!",
+"We're building our house in stone, darling.",
+"Could you light our candles, after?"
+]
+},
+"foes/Eldritch": {
+"man": [
+"Too many eyes. I only want yours on me.",
+"My head... I can't picture our children's faces.",
+"Go away! You're not on our guest list!"
+],
+"woman": [
+"Spring. We said spring. I must remember spring.",
+"This isn't a sign. This one isn't a sign.",
+"All those arms! Only my darling gets to cuddle me."
+]
+},
+"foes/Ensorcelled thralls": {
+"man": [
+"Can you remember who you kissed last?",
+"I want to be chosen freely. So must they.",
+"If they take my mind, remind me we're engaged."
+],
+"woman": [
+"Fight it! Think of whoever makes you blush!",
+"Would a kiss wake them? It does in stories.",
+"Once you're free, come and dance at our party!"
+]
+},
+"foes/Fae": {
+"man": [
+"Don't dance with them! Save yours for me.",
+"No, fairy. My heart's already taken.",
+"Did you ever keep a promise to a sweetheart?"
+],
+"woman": [
+"You're not a fairy trick, are you, darling? Pinch me!",
+"Would your court lend us a garden for one afternoon?",
+"Make my darling a frog. I'll still kiss them!"
+]
+},
+"foes/Gargoyles": {
+"man": [
+"Did you ever watch a bride go by, gargoyle?",
+"Don't fall on us! We've grandchildren to meet!",
+"I'd wait as long as a statue for you."
+],
+"woman": [
+"Hearts of stone? I've courted worse.",
+"Roses over our door, darling. No gargoyles.",
+"Don't turn to stone on me, love. Say something sweet!"
+]
+},
+"foes/Ghosts": {
+"man": [
+"So pale and floaty... like a bridal veil.",
+"Look, they've stayed together even now. Promise me that?",
+"I'm not joining you, ghosts. I've grandchildren to meet first."
+],
+"woman": [
+"Did you die waiting to be asked? I nearly did.",
+"Is there love where you are? I have to know.",
+"Stop wailing! You'll scare our guests!"
+]
+},
+"foes/Golems": {
+"man": [
+"Your maker should've made you a sweetheart, golem.",
+"I bet it could carry a bride. I'm still practising.",
+"Don't get squashed! I've picked our cottage!"
+],
+"woman": [
+"Was that the ground, or my heart?",
+"When it's down, I'm carving our initials on it!",
+"I don't want somebody who just obeys. Argue with me!"
+]
+},
+"foes/Greenskins": {
+"man": [
+"What a noise! I want our party this merry.",
+"Orcs, how do you propose to somebody?",
+"No shouting like that near our cradle!"
+],
+"woman": [
+"I'm in love! There, I can shout too!",
+"Do orcs cry when their friends get wed? I do.",
+"Shout something sweet, darling, so I can find you!"
+]
+},
+"foes/Inquisitors": {
+"man": [
+"I confess! I've chosen our curtains already!",
+"Arrest us both, then. Same cell, please.",
+"You're holy. Could you wed us instead?"
+],
+"woman": [
+"I bought one love potion. It didn't even work!",
+"Put me on trial and my darling will speak up!",
+"Stop glaring at my beloved! They're perfect!"
+]
+},
+"foes/Insects": {
+"man": [
+"I've heard what spiders do to husbands. Keep back!",
+"Hold my hand, darling. I'll be brave for two.",
+"Keep out of our nursery, you horrid things!"
+],
+"woman": [
+"In our house, darling, you'll do the spiders.",
+"Ladybirds mean love. What do you lot mean?",
+"Squash them, or I'm climbing into your arms!"
+]
+},
+"foes/Mermen": {
+"man": [
+"Is the sea good for a honeymoon, merman?",
+"Do you give pearls when you propose?",
+"Don't run off with a merman! I'd be heartbroken."
+],
+"woman": [
+"Did you get my love letter? The one in the bottle?",
+"Do merfolk hold hands? With the fins, I mean?",
+"I wanted our cottage by the sea. Now I'm unsure."
+]
+},
+"foes/Plants": {
+"man": [
+"Our children won't play anywhere near those flowers.",
+"Thorns! Get behind your future husband!",
+"No vine hugs you before I do!"
+],
+"woman": [
+"Save me the pretty ones for my bouquet!",
+"Don't let it bite your ring finger!",
+"I'd ask the petals if you'll have me, but they bite."
+]
+},
+"foes/Skeletons": {
+"man": [
+"I want fifty years with you before I'm bones.",
+"Did you get to be a father, soldier?",
+"One grave for us both. Much, much later!"
+],
+"woman": [
+"Marry me before we look like that!",
+"Is one of them still wearing a ring?",
+"Were you engaged, soldier? Did you ever write back?"
+]
+},
+"foes/Slavers": {
+"man": [
+"You split up couples, don't you? I'll never forgive that.",
+"I'm somebody's future husband. You can't have me!",
+"Whoever they've caught is invited to our party."
+],
+"woman": [
+"I'm to be asked, not bought!",
+"If they catch you, I'm coming too.",
+"You can't sell this one. We've got plans!"
+]
+},
+"foes/Slimes": {
+"man": [
+"Not my hands, slime! I've a cradle to build.",
+"Can two slimes become one? We're going to.",
+"Our little ones will want one. No."
+],
+"woman": [
+"Hold my hand, not the slime!",
+"Swallow us both or neither, slime!",
+"I'm having no jelly at our wedding feast."
+]
+},
+"foes/Soldiers": {
+"man": [
+"Do you get leave for a honeymoon, soldiers?",
+"If I were a soldier, I'd write to you daily.",
+"All in step! We must practise our first dance."
+],
+"woman": [
+"Make an aisle, soldiers! We're coming through!",
+"Take my arm. We can march too.",
+"Are any of you married? Then go back to them!"
+]
+},
+"foes/Spirits": {
+"man": [
+"Spirits, will our first be a boy or a girl?",
+"They're looking me over. Is my hair all right?",
+"I'll be good to this one, old spirits. I swear."
+],
+"woman": [
+"Ancestors, look! This is who I'm marrying!",
+"Please bless us, old spirits. Then we'll fight.",
+"Stand up straight. They could be your grandparents."
+]
+},
+"foes/Tribesmen": {
+"man": [
+"How big are your families, tribe? I'd like eight.",
+"Do your elders give couples advice? I'm listening.",
+"Nobody shouts at my future spouse!"
+],
+"woman": [
+"How do you propose, in your tribe?",
+"You'd guard our front door like that, wouldn't you?",
+"Shout back! Tell them we're engaged!"
+]
+},
+"foes/Vampires": {
+"man": [
+"Forever sounds nice. Not with them. With you.",
+"Never invite one in, once we've got our cottage.",
+"How do you remember every anniversary, vampire?"
+],
+"woman": [
+"Were you ever married, vampire? For centuries?",
+"Hundreds of years... Think of all our anniversaries!",
+"Do vampires kiss goodnight, or good morning? I'd want both."
+]
+},
+"foes/Zombies": {
+"man": [
+"Somebody once said yes to that one.",
+"Even dead, I'd come shambling back to you.",
+"I'll walk that slowly down the aisle. Out of nerves."
+],
+"woman": [
+"Please don't rot. I've got plans for us.",
+"If husbands ran that slowly, I'd have one by now.",
+"I'd still marry you if you smelled like that."
+]
+},
+"foes/Northern Jarldom": {
+"man": [
+"What does a groom wear up north? Fur?",
+"One of those round shields would make a fine cradle.",
+"I'd row back to you through any ice."
+],
+"woman": [
+"All our guests would fit on one longship!",
+"Watch those axes! I need both your arms round me.",
+"We'd be so cosy up north. One blanket, two of us."
+]
+},
+"foes/Western Kingdom": {
+"man": [
+"I can't give you a castle. Would two rooms do?",
+"I've no title. Will your parents object?",
+"Give me your handkerchief! Knights always get one."
+],
+"woman": [
+"Arrows! Squeeze in close to me. Closer!",
+"Could we borrow one of your castles for an afternoon?",
+"I was told to wait for a knight. I picked you."
+]
+},
+"foes/Eastern Empire": {
+"man": [
+"How are you so calm? I've a question to ask somebody.",
+"I've practised my vows just as hard, guards!",
+"Our whole future's planned, guards. Don't spoil it."
+],
+"woman": [
+"Could you stand that still at the altar?",
+"Is anybody waiting up for you, guards?",
+"They'd never leave their post. I'd never leave you."
+]
+},
+"foes/Southern Isles": {
+"man": [
+"If I went to sea, would you wait for me?",
+"Harpoons! Duck, my future everything!",
+"Our youngest will adore the sea. I just know."
+],
+"woman": [
+"Don't you run off with a sailor!",
+"Is one of you a captain? Captains can marry us!",
+"You and me, barefoot on their beach. Think about it!"
+]
+},
+"foes/Wolfkin Tribes": {
+"man": [
+"I'd stay with the cubs while you hunted. Gladly.",
+"Such a big family! We'll need a longer table.",
+"I could find you by smell too. Is that sweet?"
+],
+"woman": [
+"Do you really pair for life? Me too!",
+"Stick close, like you've already said yes.",
+"We're a pack too, you and I."
+]
+},
+"foes/Catfolk Bazaar": {
+"man": [
+"Your fortune teller promised me twins, cats!",
+"I haggled for our bed, cats. You don't scare me.",
+"They're so sly. I tell you everything, even the baby names."
+],
+"woman": [
+"How much for two rings, cat?",
+"Paws off! This one's spoken for.",
+"Guard my purse! That's our cottage in there."
+]
+},
+"foes/Elven Woods": {
+"man": [
+"Shh. I'll whisper it. Will you be mine?",
+"Were you ever a nervous groom, elf?",
+"A hundred years with you wouldn't be enough. Lucky elves."
+],
+"woman": [
+"I want us to get that old together.",
+"How long are elves engaged? I couldn't bear it!",
+"Under an old elven tree, just us. Say yes!"
+]
+},
+"foes/Dragon Throne": {
+"man": [
+"I'd sit on the eggs, if we were dragonkin.",
+"Don't singe my face! I'm somebody's groom!",
+"How do you two cuddle, with those horns?"
+],
+"woman": [
+"Would your lord spare one small gold ring?",
+"Fire? Get behind me, future husband!",
+"I'd marry you without any hoard, you know."
+]
+},
+"foes/Orc Horde": {
+"man": [
+"I hope our first baby shouts like that!",
+"They're so strong. You'd still pick me, wouldn't you?",
+"Were you ever shy, orcs? With somebody special?"
+],
+"woman": [
+"Such strong arms... No! I'm spoken for!",
+"Shout your proposal over them. I'll hear it!",
+"Beat them, then ask me something. On one knee."
+]
+},
+"boss/Bandits": {
+"man": [
+"All my old friends are married. No outlaw's stopping me!",
+"I've saved up for a ring. You're not stealing it!",
+"Outlaw, does anybody kiss you goodnight?"
+],
+"woman": [
+"Outlaw, I've been a bridesmaid nine times. Out of my way!",
+"Rob us and you're off the guest list!",
+"The worst outlaw here, and we're facing them as a couple!"
+]
+},
+"boss/Beasts": {
+"man": [
+"Don't get eaten! I've planned our whole life!",
+"Have you got a mate, big one?",
+"Easy, wild thing. I've a honeymoon to get to."
+],
+"woman": [
+"Big beast, please don't tread on my future!",
+"It's a sign! We'll call our dog after this beast.",
+"Our little ones can be wild. Not this wild."
+]
+},
+"boss/Celestials": {
+"man": [
+"You with the wings! Would you bless our marriage?",
+"You're sure of everything? Then are we meant to be?",
+"I've dreamt of wings like those over our cradle."
+],
+"woman": [
+"So much light! It's like walking down the aisle.",
+"Winged one, I'm sure too. I knew at hello.",
+"Please don't smite my betrothed!"
+]
+},
+"boss/Constructs": {
+"man": [
+"Watch those gears! I need your ring finger.",
+"I won't be widowed by a machine!",
+"Whoever builds these could've been making cradles."
+],
+"woman": [
+"Machines can't fall in love. How do they bear it?",
+"Stand back from it, love! We've a cottage to build.",
+"See how gears fit? That's us!"
+]
+},
+"boss/Cultists": {
+"man": [
+"You lead the prayers? Do you do vows as well?",
+"I believe in something too. A little house for two.",
+"Don't join them, darling! I've promised us a garden."
+],
+"woman": [
+"You believe it all? So do I, when somebody says forever.",
+"I prayed for somebody too, preacher. They're right here.",
+"Don't listen to the preacher. Listen to my heart!"
+]
+},
+"boss/Demons": {
+"man": [
+"That demon scares me. Say you'll grow old with me.",
+"Out of my way, demon. I'm nearly engaged!",
+"If we live through that one, I'm asking you properly."
+],
+"woman": [
+"I'm frightened. Propose to me before that demon moves!",
+"Demon, I've waited years for love. You're not ruining it.",
+"Hold my hand. Let that demon see we're serious."
+]
+},
+"boss/Devils": {
+"man": [
+"The only contract I'm signing is a marriage one.",
+"I'll need manners like yours to meet the parents.",
+"Don't bargain, darling. We've got all we need."
+],
+"woman": [
+"Can't tempt me, devil. I've found my soulmate.",
+"So polite! You still can't sit with our guests.",
+"Don't promise that devil anything. Promise me instead."
+]
+},
+"boss/Dragons": {
+"man": [
+"I'd fight dragons for you. Look, I'm doing it!",
+"Could one of your dragons light our candles?",
+"Mind the flames! I'm carrying our pressed flowers."
+],
+"woman": [
+"In stories, the dragon comes just before the kiss!",
+"Our cottage needs a stone roof. Dragons, you see.",
+"Beat the dragons' master, then ask me something. Anything!"
+]
+},
+"boss/Eldritch": {
+"man": [
+"My head's gone funny. Are we married already?",
+"Don't look at it, darling. Think about our garden.",
+"Horrible thing. I want to be old with you, somewhere quiet."
+],
+"woman": [
+"I can't picture our cottage. Make that thing stop!",
+"That isn't a sign. I won't let it be.",
+"That thing... Just hold me. I'm not planning anything."
+]
+},
+"boss/Ensorcelled thralls": {
+"man": [
+"If I'm enchanted, say you'll marry me. I'll wake up.",
+"No spell's making me forget our anniversary!",
+"Nobody should be bewitched into saying yes. I'd wait."
+],
+"woman": [
+"No spell on me. I fell for you by myself.",
+"I never bought a love potion. I wanted it real.",
+"Don't let it into your head, love. I've planned for you."
+]
+},
+"boss/Fae": {
+"man": [
+"Hands off, fairy! I'm practically engaged!",
+"Such beauty, and I'm still looking at you, darling.",
+"You're bored? Have you never planned a honeymoon?"
+],
+"woman": [
+"I used to wish on fairies for a sweetheart. Oh dear.",
+"So beautiful, and nobody to grow old with. Poor fairy.",
+"Fairy, you're not stealing my big day!"
+]
+},
+"boss/Gargoyles": {
+"man": [
+"How many brides have you watched go by, old stone?",
+"Could we have a gargoyle over our front door?",
+"I want us to last as long as that statue."
+],
+"woman": [
+"All that time in stone, and nobody to cuddle?",
+"Somebody could carve us like that, holding hands.",
+"That statue could squash you! I've only just found you."
+]
+},
+"boss/Ghosts": {
+"man": [
+"Were you left at the altar? I'd be angry too.",
+"Till death isn't enough. Look, ghosts carry on!",
+"I'd haunt you too, darling. Only to say goodnight."
+],
+"woman": [
+"Don't be angry, ghost. Love might still find you!",
+"Who broke your heart, ghost? You can tell me.",
+"Rest, please! I want our children to sleep at night."
+]
+},
+"boss/Golems": {
+"man": [
+"Golem, you could carry us both over the threshold!",
+"Save me a piece of that golem. We need a doorstep.",
+"Don't let that golem flatten you! I've plans for us."
+],
+"woman": [
+"Golem, were you made for somebody? I was.",
+"After that golem, moving our bed in will be easy.",
+"Golem, don't you step on our future!"
+]
+},
+"boss/Greenskins": {
+"man": [
+"Chief, you're loud enough to call the dances!",
+"All those orcs and goblins... I want a big family too.",
+"Strongest orc or not, you're not carrying off my darling!"
+],
+"woman": [
+"Strongest orc? I've caught six bouquets. Come on!",
+"Would your goblins throw petals, chief? Nicely?",
+"Don't show off against that orc. I'm already yours."
+]
+},
+"boss/Inquisitors": {
+"man": [
+"You've judged us? Did you find us well matched?",
+"I confess! I've already chosen our curtains.",
+"You can't burn us, we're practically newlyweds!"
+],
+"woman": [
+"Witch hunter, have you ever held somebody's hand?",
+"I've judged my sweetheart too, witch hunter. Perfect.",
+"Could you bless us instead of burning us, witch hunter?"
+]
+},
+"boss/Insects": {
+"man": [
+"Don't sting my ring finger!",
+"The whole swarm listens to you? Any advice for parents?",
+"I wanted crickets and moonlight with you. Not a swarm!"
+],
+"woman": [
+"I wanted butterflies in my stomach. Not that!",
+"Such a big brood! I was thinking of four.",
+"Bees are lucky for brides. Does this swarm count?"
+]
+},
+"boss/Mermen": {
+"man": [
+"Are there pearls down there? I need one for a ring.",
+"If I drown, darling, keep the ring.",
+"Don't you sing at my darling, sea folk!"
+],
+"woman": [
+"Sailors' wives wait on the shore. I'm coming with you!",
+"Don't follow the sea folk, love! I can't breathe down there.",
+"Do sea folk pair for life, like swans?"
+]
+},
+"boss/Plants": {
+"man": [
+"The daisies said yes to us. Don't contradict them, plant!",
+"Marry me quick, before it grows any bigger!",
+"I was going to carve our initials here. Sorry, plant."
+],
+"woman": [
+"Could you grow us an arch? For the ceremony.",
+"Mind the blossoms! I'm still choosing my bouquet!",
+"We'll have a garden, you and I. A quieter one."
+]
+},
+"boss/Skeletons": {
+"man": [
+"I'm not dying a bachelor!",
+"Do the dead ever propose to each other?",
+"Bury me beside my sweetheart. In sixty years, not now!"
+],
+"woman": [
+"Till death? No, I want longer than that.",
+"Were any of your soldiers engaged? Let them go!",
+"Did somebody wait for you, all this while?"
+]
+},
+"boss/Slavers": {
+"man": [
+"How can anyone say their vows in your chains?",
+"Our children will grow up without slavers. I promise you.",
+"We'll free them all, and then I'm proposing."
+],
+"woman": [
+"How many couples have you parted? Answer me!",
+"I give my hand. Nobody sells it!",
+"You'll never be on my guest list, slaver."
+]
+},
+"boss/Slimes": {
+"man": [
+"Don't swallow me! I haven't proposed yet!",
+"Is there a couple in there? Hold on, you two!",
+"Pull me out if I'm swallowed. Then marry me."
+],
+"woman": [
+"If you've swallowed somebody's wedding ring, give it back!",
+"Hold my hand. It can't swallow us both.",
+"Don't get eaten! I've done the seating plan!"
+]
+},
+"boss/Soldiers": {
+"man": [
+"Commander, I've rehearsed my proposal more than you've rehearsed this.",
+"Straight down the middle, sweetheart. Arm in arm!",
+"Commander, I'd desert any army for my sweetheart."
+],
+"woman": [
+"I've got plans too, commander. Fifty years of them.",
+"Do your soldiers get leave to see their sweethearts?",
+"Commander, how do you seat so many people?"
+]
+},
+"boss/Spirits": {
+"man": [
+"Old one, be our witness! I'm about to ask!",
+"I've got shivers. Is that you, spirit, or my sweetheart?",
+"Let us by, and we'll bring the grandchildren to visit."
+],
+"woman": [
+"Would you bless us, old one? Afterwards, I mean.",
+"You'll still be here for our golden anniversary!",
+"Imagine us that old, still holding hands!"
+]
+},
+"boss/Tribesmen": {
+"man": [
+"Do your warriors cry at their vows? I'm going to.",
+"I'd get on with any in-laws. Even you, chief.",
+"They follow that one anywhere. I'd follow you like that."
+],
+"woman": [
+"Chief, can you join two people? I'm only asking.",
+"How does your tribe do weddings? I'm collecting ideas.",
+"Do I need your blessing, or just my sweetheart's?"
+]
+},
+"boss/Vampires": {
+"man": [
+"A morning ceremony, then. No vampires.",
+"You're not invited over our threshold, vampire. Ever!",
+"Bite me, and I'd miss every breakfast with my sweetheart!"
+],
+"woman": [
+"All those centuries... Who did you spend them with?",
+"Would you come if we held it after dark?",
+"Not my neck! It's for the bridal necklace!"
+]
+},
+"boss/Zombies": {
+"man": [
+"Every one of them was somebody's sweetheart. Stop this!",
+"Don't bite! I've got vows to say with this mouth!",
+"If I turn, tell my sweetheart I was about to ask."
+],
+"woman": [
+"In sickness and in health, but not that!",
+"Did this start with somebody you couldn't let go?",
+"Stay fresh, you. We've got plans."
+]
+},
+"boss/Northern Jarldom": {
+"man": [
+"Cold hands, sweetheart? Have mine. For life.",
+"So that's the Jarl's best. Am I your best?",
+"Northern names are strong. What about one for our eldest?"
+],
+"woman": [
+"Does your Jarl hire out the hall? For spring?",
+"We could winter up there. One blanket, you and me.",
+"Is somebody keeping your bed warm, northerner? Go back!"
+]
+},
+"boss/Western Kingdom": {
+"man": [
+"I've no title to offer. Would you still marry me?",
+"I'll bow at the altar, noble. Not to you.",
+"My sweetheart outranks you."
+],
+"woman": [
+"Did they choose your match for you? I'm sorry.",
+"They told me to find a noble. Not this one!",
+"Keep your title. I want a cottage for two."
+]
+},
+"boss/Eastern Empire": {
+"man": [
+"Marry me while that one's still thinking!",
+"Would your Empress send us a card?",
+"I proposed after one lunch, Imperial. Were you ever so sure?"
+],
+"woman": [
+"Long engagements must suit you, Imperial.",
+"No hurry? I've got a date to set!",
+"Does your Empress make matches? I've somebody in mind."
+]
+},
+"boss/Southern Isles": {
+"man": [
+"Hands off the dowry, raider!",
+"Raider, can a captain marry two of us at sea?",
+"I'll be this merry on my stag night!"
+],
+"woman": [
+"Raider! Does your ship have a cabin for two?",
+"Do they steal brides? Stand closer to me.",
+"A ceremony on the beach... Oh! Sorry. I'm ready!"
+]
+},
+"boss/Wolfkin Tribes": {
+"man": [
+"If that one howls, I'm proposing. That's the sign.",
+"Does the pack have to like your sweetheart first?",
+"Wolf, who gets up when the pups cry? I would."
+],
+"woman": [
+"Have you a mate, wolf? How did you know?",
+"Stand beside me. They'll think we're a pair.",
+"I want a big noisy family, like your pack."
+]
+},
+"boss/Catfolk Bazaar": {
+"man": [
+"I'd never haggle over vows. I'd promise the lot!",
+"Everything's got a price, cat? Even growing old together?",
+"I'd marry without a penny, cat. Wouldn't you?"
+],
+"woman": [
+"What does a bridal veil cost at your Bazaar?",
+"My heart's spoken for, cat. Don't make an offer.",
+"Hands off my savings! They're for a cradle!"
+]
+},
+"boss/Elven Woods": {
+"man": [
+"What's the finest proposal you ever saw, elf? I'll beat it.",
+"Not impressed, elf? Nor were my friends. I'm still proposing!",
+"We need an old tree to marry under. Which one, elf?"
+],
+"woman": [
+"Hundreds of years with one person... I'm so jealous, elf.",
+"Do elves take a century to propose? I'd burst!",
+"Not impressed? You haven't heard my plans for us."
+]
+},
+"boss/Dragon Throne": {
+"man": [
+"I'm only after one treasure, and they said maybe.",
+"I'd never steal a heart either. I'd ask first.",
+"Does all that gold ever ask how you slept?"
+],
+"woman": [
+"We're not thieves! We're saving up for a house!",
+"So faithful to that gold... What a spouse you'd make!",
+"Who do you share your hoard with? Nobody?"
+]
+},
+"boss/Orc Horde": {
+"man": [
+"If I win this, you have to marry me!",
+"I've been turned down eleven times, champion. I'm still here.",
+"I only want one place, orc. Next to my sweetheart."
+],
+"woman": [
+"Not my left hand! I'll need that finger!",
+"I won a bouquet off nine women once. Come on!",
+"Champion, who was cheering for you? Somebody special?"
+]
+},
+"after/Won | Nothing special happened": {
+"man": [
+"I fought well. A husband ought to, don't you think?",
+"We work so well as a pair. Imagine us with twins!",
+"Good. Our honeymoon is still on."
+],
+"woman": [
+"We won! That's a sign, you know.",
+"Win a few more with me, then propose.",
+"Well fought, darling. Oh, I do like saying darling."
+]
+},
+"after/Nobody was hurt": {
+"man": [
+"Not a bruise on you. I'm so relieved, darling.",
+"No scars for the big day!",
+"Nobody's hurt? Then somebody up there approves of us."
+],
+"woman": [
+"Unhurt, both of us! What clearer sign do you want?",
+"All your fingers are safe, even the important one.",
+"No wounds? I'd have cried all over you, darling."
+]
+},
+"after/Over quickly": {
+"man": [
+"So quick! We could be engaged before supper.",
+"Over already? I was still choosing our curtains.",
+"That's how fast I knew about you."
+],
+"woman": [
+"They gave in quickly. You could too, darling.",
+"Over? I'd only planned as far as our second baby.",
+"So short! Short engagements are lucky too."
+]
+},
+"after/It took very long": {
+"man": [
+"We've lasted through that. What's another fifty years?",
+"My brother's whole engagement was shorter than that.",
+"I feel eighty. Do you still want me at eighty?"
+],
+"woman": [
+"So long! I've planned our house, room by room.",
+"I've waited longer for a proposal. Only just.",
+"Sit close. I missed you all through that."
+]
+},
+"after/Somebody is down | To the one who fell": {
+"man": [
+"{n}, you promised me your old age. Nearly promised.",
+"Hold on, {n}! I haven't proposed properly!",
+"Don't you dare leave, {n}. I've picked out the cradle."
+],
+"woman": [
+"{n}, blink if you'll have me. Please blink.",
+"I'm not leaving you, {n}. I'd vow it now.",
+"{n}, breathe. You're in all my plans, every single one."
+]
+},
+"after/I got hurt": {
+"man": [
+"Did you cry for me? You can say yes.",
+"I'm up! You're not widowed yet!",
+"It hurts. Would you still have me with a limp?"
+],
+"woman": [
+"Were you holding my hand? I dreamt you were.",
+"Down there, I only worried who'd look after you.",
+"Fuss over me, darling. I'd like that."
+]
+},
+"after/It was very close | Nearly fell": {
+"man": [
+"I nearly missed our whole life.",
+"I saw our grandchildren just then. They were waving.",
+"Too close. I'm not waiting until spring for you now."
+],
+"woman": [
+"I was almost gone, and you'd never even proposed!",
+"I'm still alive. Fate must want us engaged.",
+"That nearly ended us. We've barely begun!"
+]
+},
+"after/Barely standing | On their last strength": {
+"man": [
+"Hold me up. We'll do this when we're eighty.",
+"I can't fall now. I haven't bought the ring.",
+"My knees are going. This isn't me proposing. Yet."
+],
+"woman": [
+"Give me your arm, like we're walking up the aisle.",
+"Don't let go of me. Not ever, actually.",
+"I can hardly stand. Say something nice about our future."
+]
+},
+"after/I felled the boss": {
+"man": [
+"Job's done. Now, about our rings...",
+"I struck that last blow thinking of our little house.",
+"Their leader's down! That's our children's first bedtime story."
+],
+"woman": [
+"Their leader's beaten. Now can we talk about us?",
+"Their leader's down. Next, a cottage with you.",
+"I felled their leader! Spring wedding?"
+]
+},
+"after/Torv did most of it": {
+"man": [
+"Leave me half, {n}. Marriage is about sharing.",
+"{n} looked after all of us. What a parent they'd make!",
+"Rest now, {n}. I'll get up for the baby."
+],
+"woman": [
+"You're worn out, {n}. Put your head in my lap.",
+"Did you see {n}? That's my future, that is.",
+"Look how hard {n} fought! I'm choosing the flowers already."
+]
+},
+"after/Torv felled one after another": {
+"man": [
+"They all fell for you, {n}. I understand them.",
+"Careful, {n}! Save some strength for our dance.",
+"So many, {n}! Are you this quick at saying yes?"
+],
+"woman": [
+"{n}, stop being so perfect! My heart can't take it.",
+"One, two, three... {n}, I'd like that many babies.",
+"Another one! Are you doing this for me, {n}?"
+]
+},
+"after/I felled several at once": {
+"man": [
+"Were you watching? I did that for our future.",
+"Down they went, like guests after the last toast.",
+"All those at once! I could surely manage triplets."
+],
+"woman": [
+"Several at once! Who says I'm not wife material?",
+"They went down in a heap! It's a sign!",
+"There, I've cleared them away. I want you to myself."
+]
+},
+"after/I hit them all": {
+"man": [
+"I remembered them all. I'll never forget an anniversary, either.",
+"They all felt that. Nobody comes between us!",
+"Not one was left out. I'll be a fair father."
+],
+"woman": [
+"I got them all, darling! Help me finish them.",
+"I reached them all! That's a good omen for us.",
+"That hit them all! I was picturing our first dance."
+]
+},
+"after/A perfect hit | It felled the enemy": {
+"man": [
+"Perfect! It felt like the moment I met you.",
+"One hit, and no doubts. I'm that sure of you.",
+"Oh, that was flawless. Quick, say you'll be mine!"
+],
+"woman": [
+"Did you feel that? That hit was meant to be.",
+"One hit! I want our proposal to go like that.",
+"Please remember that hit when you write your vows."
+]
+},
+"after/A perfect hit | It did not fell": {
+"man": [
+"Why wouldn't they drop? I was trying to impress you.",
+"Still up after that? I've had proposals go that way.",
+"If that hit landed, we're meant to be. And it landed!"
+],
+"woman": [
+"Still standing? But that one felt so right!",
+"How stubborn! I only like that in a spouse.",
+"Such a perfect hit, and nothing. That's not a sign!"
+]
+},
+"after/Worn down at last | Poison, fire or bleeding did it": {
+"man": [
+"It worked in the end. I can wait for you, too.",
+"They fell by themselves. I was busy planning our garden.",
+"What a slow end. Promise we'll go quickly, holding hands."
+],
+"woman": [
+"See? Things I start do work out. Like us.",
+"They dropped by themselves? That's fate helping us along.",
+"It kept on working, all by itself. So do my feelings."
+]
+},
+"after/I felled the last one | Out of strength": {
+"man": [
+"All done. I've breath left for one yes.",
+"Last one down. My head belongs on your shoulder now.",
+"I finished it for us. Now I couldn't lift a ring."
+],
+"woman": [
+"That's the last. Carry me over a doorstep, any doorstep.",
+"That's the last... Let me dream about us a minute.",
+"All of them down... Wake me when you've proposed."
+]
+},
+"after/An enemy's perfect hit": {
+"man": [
+"That hurt so much. Would you kiss it better?",
+"What a hit. Only meeting you ever struck me harder.",
+"Ah! It'll scar. Will you mind, when we're old?"
+],
+"woman": [
+"Is it bad? Be honest, darling. Couples should be.",
+"I'm going to cry, and you're going to hold me.",
+"Ow! Not now, I've a wedding to plan!"
+]
+},
+"after/I took a huge blow": {
+"man": [
+"I didn't fall. You need a husband who stays up.",
+"Such a blow! I held on to the thought of you.",
+"Still up! I'm ready for toddlers."
+],
+"woman": [
+"I'm standing! I've got too much planned with you.",
+"Nothing knocks me off you. People have tried.",
+"Oof. Still up. Still your bride."
+]
+},
+"after/Torv shielded me": {
+"man": [
+"{n}, that was a proposal. I accept.",
+"My turn to protect you now, {n}. For sixty years.",
+"{n}, are you hurt? You're the one I grow old with."
+],
+"woman": [
+"{n}, who does that for somebody they don't adore?",
+"{n}, I always do the chasing. And you did that!",
+"That was meant for me, {n}. So are you, I think."
+]
+},
+"after/Torv healed me": {
+"man": [
+"You saved me, {n}. The rest of my life's yours.",
+"{n}! I was slipping away, and fate sent you.",
+"In sickness and in health, {n}. We've done the sickness."
+],
+"woman": [
+"Your hands, {n}. I knew they were the ones.",
+"{n}, you came just in time. You always will, won't you?",
+"Thank you, {n}. I was afraid we'd missed our chance."
+]
+},
+"after/What I packed helped": {
+"man": [
+"I packed that with us in mind. Aren't we lucky?",
+"See how I plan ahead? You should see our retirement.",
+"One thing packed, and the right one. Like choosing you."
+],
+"woman": [
+"It helped! I've got lists for us as well.",
+"I packed that! Say I'd make a good wife.",
+"It was useful! And they tease me for planning our anniversaries."
+]
+},
+"after/We ran | Beaten, or it could not be won": {
+"man": [
+"Run! We'll call it eloping!",
+"Hurry, darling! I refuse to be a widower!",
+"Leave it all! I only need you!"
+],
+"woman": [
+"Run, darling! Our life's in that direction!",
+"Don't outrun me! I'm your future wife!",
+"Faster! I've waited too long for you to die now!"
+]
+},
+"home/A good quest": {
+"man": [
+"We won so safely. Who do I ask for your hand?",
+"I'll tell our grandchildren how nicely we won today.",
+"Everyone's well! Who'll stand beside me at the wedding?"
+],
+"woman": [
+"We won so nicely. Ask me something. Anything!",
+"A win this gentle? Fate wants us engaged.",
+"Won, and hardly a bruise! You'll look lovely at the altar."
+]
+},
+"home/We won, but it cost us": {
+"man": [
+"Get well, all of you. I need you as guests.",
+"Who's hurt? I'll sit up all night, like a husband.",
+"We won, but there's blood. Let's grow vegetables together instead."
+],
+"woman": [
+"We won, and I cried. Could you love a crier?",
+"Was winning worth the wounds? I want us to grow old.",
+"We won. Now show me you're not bleeding, darling."
+]
+},
+"home/It failed": {
+"man": [
+"I'd planned to propose if we won.",
+"We failed. I wanted you to marry a winner.",
+"We lost. Can I still meet your parents?"
+],
+"woman": [
+"We lost. Married people have bad days too, don't they?",
+"Losing isn't a bad sign. I won't have it!",
+"We lost. Do you sulk? I ought to know beforehand."
+]
+},
+"home/We turned back in time": {
+"man": [
+"Good, we left in time. I want grandchildren.",
+"Turning back was wise. You'd make a careful parent.",
+"The job's not done, but I've still got you."
+],
+"woman": [
+"We turned back! You do want a future with me!",
+"Did you turn back for my sake? Say yes.",
+"Unfinished, but alive. I can still sew my veil."
+]
+},
+"home/The boss fell easily | I did it": {
+"man": [
+"Their leader's beaten already! Are you free this evening?",
+"Was that their leader? I was choosing our curtains.",
+"Their leader's down, easily! You'd be safe with me for life."
+],
+"woman": [
+"Their chief's down already! It's fate. Choose a month.",
+"I brought their leader down. Will your mother like me?",
+"Easy, that chief! Now, about our wedding..."
+]
+},
+"home/The boss fell easily | Torv did it": {
+"man": [
+"{n}, you floored their leader! What surname shall we use?",
+"I saw you beat their leader, {n}. I've chosen our song.",
+"Be mine, {n}! Their chief just toppled!"
+],
+"woman": [
+"Their chief was easy, {n}. Now ask for my hand.",
+"Are you spoken for, {n}? That chief barely touched you!",
+"{n}, their leader just fell over! Are you free in spring?"
+]
+},
+"home/The boss was hard | I did it": {
+"man": [
+"I said my vows under my breath till their leader fell.",
+"That leader wouldn't fall! I was frightened for our future.",
+"I beat their leader. Catch me, darling."
+],
+"woman": [
+"Such a long fight... I kept picturing you at the altar.",
+"Their chief's down at last. Hold me, for years.",
+"Their leader almost had me. Let's not wait for spring."
+]
+},
+"home/The boss was hard | Torv did it": {
+"man": [
+"I'd have waited all night, {n}. That leader was dreadful.",
+"That leader's beaten, {n}. Rest your head on my shoulder.",
+"{n} outlasted their leader! Surely they could put up with me."
+],
+"woman": [
+"That chief was so hard, {n}. Do you love that stubbornly?",
+"Their chief's down, {n}! I'd promised fate anything for that.",
+"You finally beat their leader, {n}! I'd started planning our anniversary."
+]
+},
+"home/The boss beat us": {
+"man": [
+"That leader was too strong. Hold me a minute.",
+"Could you live with a man who lost to their leader?",
+"Their leader scared me. I thought I'd lose you."
+],
+"woman": [
+"Their chief nearly ended us, and we've barely begun!",
+"Their chief was too strong. Stay close tonight, darling.",
+"We lost! Is it bad luck to get engaged today?"
+]
+},
+"home/Torv did most of the fighting": {
+"man": [
+"Leave half the fighting to me, {n}. We'll share everything.",
+"After all that fighting, {n}, I'll carry you over our doorstep.",
+"You must be worn out, {n}. Lean on me. Forever's fine."
+],
+"woman": [
+"Did you fight that much for me, {n}? You did!",
+"{n} did nearly all the fighting. I'm keeping them.",
+"I hope our children fight like you did today, {n}."
+]
+},
+"home/Torv took the blows for us": {
+"man": [
+"{n} shielded us all. I'm choosing a ring tonight.",
+"Don't shield me again, {n}. I want you old and grey.",
+"You took all those blows, {n}. We'll take turns, like spouses."
+],
+"woman": [
+"Do those blows hurt, {n}? I'll nurse you for life.",
+"You took every blow, {n}! What a parent you'd make!",
+"Not in front, {n}. Beside me, like at the altar!"
+]
+},
+"home/What a moment Torv had": {
+"man": [
+"{n}! Our grandchildren must hear about that!",
+"Did you see {n}? I want to meet their parents.",
+"Could you do that again at our engagement party, {n}?"
+],
+"woman": [
+"What a moment, {n}! May I have your surname?",
+"I sighed out loud when {n} did that. In a fight!",
+"I'm going to embroider that moment on a cushion, {n}."
+]
+},
+"home/I'm hurt": {
+"man": [
+"Healer! I have to be well by spring. I'm proposing.",
+"I'm wounded. Would you feed me soup, darling?",
+"Fetch the healer, but come straight back to me."
+],
+"woman": [
+"I need a healer. Is this the in sickness part?",
+"It hurts. Say something sweet until the healer comes.",
+"I'm wounded. Are you worried about me? Very worried?"
+]
+},
+"home/Torv is hurt": {
+"man": [
+"Healer, be gentle! {n} is my whole future.",
+"Healer's on the way, {n}. Which flowers do you like?",
+"{n} needs a healer! Let me in, I'm nearly family."
+],
+"woman": [
+"Healer, hurry! I can't lose {n} before the engagement!",
+"You're hurt, {n}! I've already stitched our initials on the pillows.",
+"Healer, show me how. I'll be nursing {n} for years."
+]
+},
+"home/I nearly died": {
+"man": [
+"I nearly died before our honeymoon!",
+"That was nearly my end! Let's not have a long engagement.",
+"That was close. I saw us both old, on a bench."
+],
+"woman": [
+"Still alive! Fate must really like us as a couple.",
+"That was nearly my end. Kiss me, just in case.",
+"I could've died without ever hearing you snore."
+]
+},
+"home/Torv nearly died": {
+"man": [
+"You nearly made me a widower, {n}!",
+"I'd saved you the first dance, {n}. You nearly missed it!",
+"Breathe, {n}. Good. Now keep doing that for fifty years."
+],
+"woman": [
+"You nearly left me, {n}. I'd never have chosen anyone else.",
+"You're alive, {n}! It's a sign! Say yes!",
+"{n}! I'd already stitched our names on a pillow!"
+]
+},
+"home/All the pay": {
+"man": [
+"The whole pay! That's the musicians settled.",
+"All of it! What sort of ring do you like?",
+"Full pay! My brother said I'd never afford a family."
+],
+"woman": [
+"All the pay, as promised! Do you keep promises too?",
+"Full pay! I've saved for our wedding since I was ten.",
+"All our pay! Shall we save it together?"
+]
+},
+"home/Part of the pay": {
+"man": [
+"They promised us more. I'd never do that to you.",
+"Only part of our pay? I was saving for a cradle.",
+"Short pay. A smaller wedding, then?"
+],
+"woman": [
+"They paid part of a promise. Who does that?",
+"Short pay! You'd never give me half your heart, would you?",
+"That's not what they promised. My poor cottage has no roof!"
+]
+},
+"home/No pay": {
+"man": [
+"We've not been paid. Would you have a poor man?",
+"No pay. I'll build our cradle myself, then.",
+"Not a coin! What will my in-laws think of me?"
+],
+"woman": [
+"No pay. We'd manage on soup and kisses, wouldn't we?",
+"Not paid at all? I'd promised us a garden.",
+"No pay? I was going to buy such tiny shoes."
+]
+},
+"home/We found something": {
+"man": [
+"We found this, you and I. It's our beginning.",
+"Remember where we found this. We'll go back when we're old.",
+"We went out and found something! It feels like starting a family."
+],
+"woman": [
+"Look what was waiting for us! It must be fate.",
+"Ask me on our anniversary how we came by this.",
+"We just stumbled on it, like true love!"
+]
+},
+"home/What I packed was worth it": {
+"man": [
+"See how well I pack? Imagine me on our honeymoon.",
+"I packed the right thing. Do I seem dependable?",
+"My packing helped! I'd be so good at moving in together."
+],
+"woman": [
+"You needed it, and I'd packed it! We're meant to be.",
+"They tease me for packing for two. It was useful!",
+"It came in handy! I packed it dreaming of you."
+]
+},
+"home/I never needed what I packed": {
+"man": [
+"It stayed in my pack. So did my proposal.",
+"Unused! Let's call it a wedding present.",
+"All that carrying for nothing. Still, good practice for a baby."
+],
+"woman": [
+"Never used it. It can go in my bridal chest.",
+"It just waited in my bag. I know that feeling.",
+"Not needed after all... Perhaps fate's saving it for us."
+]
+},
+"home/Packed it and got hurt anyway": {
+"man": [
+"Hurt, after all my packing! Will you pack for me?",
+"I packed, and still got hurt. Don't call off the wedding!",
+"Ow! In sickness and in health, remember? I did pack!"
+],
+"woman": [
+"My packing didn't save me. Fate wants you to nurse me.",
+"I packed so well, and ow! I've planned us better, promise.",
+"Ow! My packing didn't help. I'll wear bandages to the altar."
+]
+},
+"home/I did well on the way | At a curio": {
+"man": [
+"I managed that! Now I'm brave enough to propose.",
+"I did it! The tricky bit! Set the date!",
+"I managed the tricky bit! Put that in your vows."
+],
+"woman": [
+"I pretended you were waiting at the other end. It worked!",
+"See how I managed that? I'll manage our wedding too.",
+"I managed it! My heart's pounding. It's also you, a bit."
+]
+},
+"home/Torv did well on the way": {
+"man": [
+"Clever {n}! Our children will get your brains.",
+"How did you manage that, {n}? Show me over supper.",
+"You handled that so calmly, {n}. You'd be a wonderful parent."
+],
+"woman": [
+"You did that so neatly, {n}. Could you build a cradle?",
+"I knew you'd manage it, {n}. I know you by heart.",
+"That was tricky, {n}, and you managed! You're the one."
+]
+},
+"home/I failed on the way": {
+"man": [
+"I botched it on the way. I was daydreaming about us.",
+"That went wrong. I so wanted to impress you.",
+"Don't laugh. A husband ought to manage that."
+],
+"woman": [
+"That went badly. I'll be better at marriage, I promise!",
+"I spoiled it. Will you do the tricky bits for us?",
+"I got that all wrong. You'd still have me, wouldn't you?"
+]
+},
+"home/Torv failed on the way": {
+"man": [
+"So you botched it, {n}. I'd still say yes.",
+"Leave the tricky bits to me, {n}. You choose our house.",
+"It went wrong for {n}. I wanted to hug them."
+],
+"woman": [
+"Never mind that slip, {n}. I'd be patient for decades.",
+"{n} got it wrong, and I fell a bit harder.",
+"Things go wrong for every couple, {n}. Hold my hand."
+]
+},
+"week/I went up a level": {
+"man": [
+"I'm stronger! I could carry you over any doorstep.",
+"Did you see me? I'd make such a husband now.",
+"So much stronger... It must be for you."
+],
+"woman": [
+"Do you like strong brides?",
+"I'm so much better now. It's a sign about us!",
+"Stronger already! Our house needs a wife who can lift beams."
+]
+},
+"week/I could, but my heart isn't in it | Morale too low to level": {
+"man": [
+"Say you'd have me, and I'll get stronger.",
+"I can't better myself. I've even stopped choosing cradles.",
+"I'm ready to improve. My heart's still waiting at the altar."
+],
+"woman": [
+"Would you wait for me? I can't get stronger yet.",
+"There's more in me, but I've lost sight of us.",
+"I'm ready to be better. I just feel so unchosen."
+]
+},
+"week/I got worse | Morale fell": {
+"man": [
+"I'm getting worse at everything. Would you still say yes?",
+"Don't call it off! I used to be better.",
+"My hands forget everything. Hold them a moment?"
+],
+"woman": [
+"Please don't look for another bride. I'll get better again.",
+"I used to be such a catch.",
+"Everything I do goes wrong. Is it a bad sign for us?"
+]
+},
+"week/I got better at my skill": {
+"man": [
+"I did that well. Were you watching, darling?",
+"Good, that's something new to put in my vows.",
+"Better already! Imagine me after forty years with you."
+],
+"woman": [
+"Oh, I've improved! It must be a sign!",
+"I've improved! Am I ready to be a wife now?",
+"See how quickly I learn? I'd learn your habits by spring."
+]
+},
+"week/My training is done": {
+"man": [
+"Lessons finished! Now I'm free to get engaged.",
+"My teacher's done with me. They're invited, of course.",
+"I finished something! I usually only finish guest lists."
+],
+"woman": [
+"I cried at my last lesson. Imagine me at the altar.",
+"I kept my lesson notes. Our eldest can have them.",
+"I finished the course! Should I learn lullabies next?"
+]
+},
+"week/A week of lessons": {
+"man": [
+"My teacher caught me planning our honeymoon again.",
+"I'm studying hard. You deserve a clever husband.",
+"Would my teacher give a speech for us?"
+],
+"woman": [
+"I saved you a seat at my lessons all week.",
+"Ask me what I learnt. Couples ask each other that.",
+"My teacher says I daydream. I said I'm engaged, nearly."
+]
+},
+"week/I taught somebody": {
+"man": [
+"I told my pupil all about us. Twice.",
+"Don't be jealous of my pupil, darling. It's only lessons.",
+"I taught all week. I'll be such a patient father!"
+],
+"woman": [
+"Come and watch me teach. You'll want a family.",
+"My pupil's invited to the wedding. Front row!",
+"Teaching's done. Can we go back to choosing names?"
+]
+},
+"week/A week of work": {
+"man": [
+"Put my week's pay towards the ring.",
+"You looked in on my work, didn't you? I felt it.",
+"Long week. Rub my shoulders, like an old married pair?"
+],
+"woman": [
+"A week's work done. Walk me to my door?",
+"Ask how my week was. I've always wanted somebody to.",
+"I don't mind the work. It's our fort, after all."
+]
+},
+"week/A week without a job": {
+"man": [
+"A whole week free, and you never proposed?",
+"With no work, I planned our honeymoon. Do you like boats?",
+"Nobody sent me out, so I've measured us a bed."
+],
+"woman": [
+"Was I kept free for a reason? Is it a ring?",
+"With nothing to do, I practised signing as your wife.",
+"Idle all week! I got as far as our grandchildren."
+]
+},
+"week/A week in bed": {
+"man": [
+"All week in that sickbed, I listened for your footsteps.",
+"Stuck in bed, I planned our whole garden. You get roses.",
+"Out of bed at last! Help me practise our wedding dance."
+],
+"woman": [
+"I'm up! You didn't find anybody else, did you?",
+"Seven nights in the sickbed. You were in all my dreams.",
+"I've been in bed all week. Is the wedding still on?"
+]
+},
+"week/Came home hurt": {
+"man": [
+"I'm wounded! Quick, say your vows while I'm awake.",
+"It hurts. Tell me about our house again.",
+"I'm hurt, but I can still kneel. Watch me."
+],
+"woman": [
+"Will you do my bandages? Couples do that.",
+"Don't cry, love. Your bride's only wounded.",
+"That was close. I nearly missed our silver anniversary."
+]
+},
+"week/Healed": {
+"man": [
+"The wound's closed. I can go down on one knee!",
+"My wound's gone. When are you free to set a date?",
+"It's healed. Our grandchildren will beg for that story."
+],
+"woman": [
+"All mended! Now, about that ring.",
+"I'm healed! You can hug me as hard as you like.",
+"It's healed, but you can still fuss over me."
+]
+},
+"week/Back from working for a client": {
+"man": [
+"I'm back! Did our week apart feel like years?",
+"The client had to hear all about you.",
+"Never lend me out again. We're practically engaged!"
+],
+"woman": [
+"I'm back! Run to me with your arms open!",
+"The client asked if I was spoken for. I said yes!",
+"I wrote you a letter each night I was away."
+]
+},
+"week/Raised spirits": {
+"man": [
+"I'm so happy! Quick, propose while I'm like this!",
+"This happy, I could even charm your mother.",
+"Do I look happy? That's my face for the altar."
+],
+"woman": [
+"I'm glowing, aren't I? Brides glow.",
+"Everything's been a good sign this week!",
+"I feel so happy I could kiss your hands!"
+]
+},
+"week/Low spirits": {
+"man": [
+"I'm so low, I can't even picture our house.",
+"Always the best man, me. It's making me miserable.",
+"Would you still want me, sad as this?"
+],
+"woman": [
+"Would you just say you'd miss me?",
+"I'm so sad this week. Am I too much for you?",
+"They say I'll scare everybody off. I think they're right."
+]
+},
+"week/Too little food": {
+"man": [
+"I'm starving. Can we at least plan the cake?",
+"Any thinner, and my wedding coat won't fit.",
+"Not enough supper again. Our children must never feel this."
+],
+"woman": [
+"There's so little to eat... Have you had some, love?",
+"I'm still hungry. Will there be enough for our family?",
+"I'm hungry. Take me out to supper?"
+]
+},
+"week/Nothing to drink": {
+"man": [
+"I'm so thirsty. How will I say my vows?",
+"We need more to drink! What would our guests toast with?",
+"I'm parched. Share a cup with me, like newlyweds?"
+],
+"woman": [
+"I'm too thirsty to kiss anybody.",
+"Please find me a drink. I'd love you forever.",
+"I want a well outside our door. I'm so thirsty."
+]
+},
+"week/No way to wash": {
+"man": [
+"I can't propose to anybody smelling like this!",
+"No washing all week... Don't fall for me yet.",
+"Our house will have a bathtub. I've decided."
+],
+"woman": [
+"Don't sniff my hair! Wait until I've had a bath.",
+"I haven't washed all week. Is our engagement still on?",
+"Some water to wash in, please. I want you to hug me."
+]
+},
+"week/No proper clothes": {
+"man": [
+"I can't meet your parents dressed like this!",
+"Would you take my arm, in these clothes?",
+"I need proper clothes. What if you propose this week?"
+],
+"woman": [
+"I can't be a bride in these.",
+"Would you be ashamed to walk in with me like this?",
+"Find me something decent. I'll wear it to our engagement."
+]
+},
+"week/No medicine": {
+"man": [
+"No medicine? But I promised you fifty years!",
+"We need medicine here. What if you caught something?",
+"Without medicine, I'd have to nurse you with soup and kisses."
+],
+"woman": [
+"You'd sit up with me if I got ill, wouldn't you?",
+"No medicine this week. Wrap up warm, for my sake.",
+"Please buy medicine. I can't be a widow already."
+]
+},
+"week/Nothing to do for fun": {
+"man": [
+"It's so dull here! Dance with me, we'll need the practice.",
+"There's nothing to do. Walk with me, arm in arm?",
+"No fun all week. Come and argue over curtains with me."
+],
+"woman": [
+"I'm bored. Come and be courted.",
+"Nothing to do here! Could we hold an engagement party?",
+"It's so dull. Where do you take somebody you love?"
+]
+},
+"week/A bad place to sleep": {
+"man": [
+"That bed's no good. Where would you sleep?",
+"My bed is awful. Ours will have feathers.",
+"I can't carry a bride into that room!"
+],
+"woman": [
+"That awful bed! I dreamt you said no.",
+"My room's not fit for two. I'm asking for us.",
+"A better bed, please. Brides need their sleep."
+]
+},
+"week/Something new to eat | The first time": {
+"man": [
+"What is this? I must learn to cook it for you.",
+"A new dish! We'll have it on our anniversary.",
+"I've never had this before! Does the cook do big parties?"
+],
+"woman": [
+"Can we have this new dish at our engagement supper?",
+"It's new, and it's good! I'll want it when we're eighty.",
+"Taste this with me. I want all our firsts together."
+]
+},
+"week/Something new to drink": {
+"man": [
+"A new drink! Here's to us, darling!",
+"I've never tasted this. My heart's racing, or is that you?",
+"Save some of this new drink. We'll toast our firstborn."
+],
+"woman": [
+"A new drink... Are you courting me?",
+"Is this new drink a love potion? I feel it working.",
+"I like this one! Do you? Couples should agree on things."
+]
+},
+"week/Something new to wash with": {
+"man": [
+"I'll scrub up properly before I propose again.",
+"One whiff and I pictured our whole honeymoon!",
+"Lean in. This is your future husband, clean."
+],
+"woman": [
+"Is this how you'll smell beside me?",
+"Save some for the morning we marry.",
+"You like it? I'll wear it until we're old."
+]
+},
+"week/New clothes": {
+"man": [
+"I practised kneeling in this. It doesn't pinch.",
+"I look engaged. Don't I look engaged?",
+"Would your family trust me in this?"
+],
+"woman": [
+"Would you marry me in this? Be honest.",
+"Does it go with yours? We should match.",
+"I'm keeping it for our eldest daughter."
+]
+},
+"week/New medicine": {
+"man": [
+"Is it safe for babies? I'm only planning.",
+"Does it calm nerves? I've a question for you.",
+"I'll learn the doses. A father ought to know."
+],
+"woman": [
+"Good. I need you alive at eighty.",
+"Is there enough for a whole family? A big one?",
+"New medicine! Let's keep some in our cupboard at home."
+]
+},
+"week/Something new for fun": {
+"man": [
+"Is this our first evening out? I'm counting it.",
+"Sit by me. People should get used to us.",
+"One more go! Then I'll walk you to your door."
+],
+"woman": [
+"Can we still do this when we're grey?",
+"I've told everybody our evenings are taken.",
+"Be my partner tonight. And afterwards, always."
+]
+},
+"week/A better room": {
+"man": [
+"Which side do you sleep on? I'll take the other.",
+"Now, where will your things go?",
+"I'd carry you over that doorstep right now."
+],
+"woman": [
+"It's nearly ready for two.",
+"Do you like it? You'll be living here too.",
+"I left space for a cradle. Don't panic."
+]
+},
+"week/Enjoyed something this week | Any need": {
+"man": [
+"Put that down for our honeymoon!",
+"I grinned so much, people thought you'd said yes.",
+"I'd have given you half. Always half."
+],
+"woman": [
+"I kept turning round to tell you about it.",
+"I was so content, I nearly proposed again.",
+"Remember that one. Our grandchildren will ask."
+]
+},
+"week/We ran out of something": {
+"man": [
+"I'll find us more. Wait for me at the gate!",
+"And I'd sworn you'd never go without.",
+"It ran out, and you're still here. You're the one."
+],
+"woman": [
+"Once we're married, I'll always keep a spare.",
+"We ran out? Our guests mustn't hear of it.",
+"Our very own hard times! Hold my hand."
+]
+},
+"week/Something is running low": {
+"man": [
+"Have mine. A husband goes second.",
+"We'll need far more than this with twins.",
+"Come shopping with me? We'd look like an old couple."
+],
+"woman": [
+"Could we put some by for our guests?",
+"We could share one between us. I'd like that.",
+"Nearly out! It feels like we're keeping house together."
+]
+},
+"week/A new building": {
+"man": [
+"Does it have an aisle? It could have an aisle.",
+"I scratched our initials low down. Nobody will look.",
+"Next, a little cottage behind it. Ours."
+],
+"woman": [
+"Would it hold a hundred guests? I've counted.",
+"Look what we built together. Children next?",
+"I kissed the doorpost. For luck, for us."
+]
+},
+"week/A building got better": {
+"man": [
+"So that's how you'd do up our cottage!",
+"Is there a nice corner in there for proposing?",
+"Wait until our twins run about in there!"
+],
+"woman": [
+"Bigger? You're planning for children too!",
+"You build for the future. I knew I'd chosen well.",
+"Could we dance in there now? Just us two?"
+]
+},
+"week/We made something new | The one who made it": {
+"man": [
+"Our firstborn, in a way. Isn't it lovely?",
+"Next I'll try a ring. What size are you?",
+"Take it. Call it an engagement present."
+],
+"woman": [
+"Do you like it? I'll make us a pair.",
+"It's for our house. The others may borrow it.",
+"Our children will squabble over who gets this."
+]
+},
+"week/We finished somebody's order": {
+"man": [
+"That's their order done. Now, about us...",
+"You say yes to clients so easily. Try me.",
+"My share is going towards your ring."
+],
+"woman": [
+"Is our client married? I always wonder.",
+"Put some of the pay aside. Cottages cost money.",
+"Can we invite the client? To ours, I mean."
+]
+},
+"week/We found a recruit | A new person waits at the door": {
+"man": [
+"My best man, maybe! Or best woman. Hire them!",
+"Do they mind babies crying at night?",
+"How did you find them? Was it fate, like us?"
+],
+"woman": [
+"Can they play the fiddle? We still need music.",
+"Do they cry at weddings? Ask them that.",
+"Say yes to them! I said yes to you instantly."
+]
+},
+"week/We took a captive": {
+"man": [
+"If somebody caged me, you'd come, wouldn't you?",
+"I'm practising my proposal on them. They're very patient.",
+"I'd carry a letter to their sweetheart. May I?"
+],
+"woman": [
+"Are they engaged? Somebody may be waiting up.",
+"When we marry, could you let them out?",
+"Be kind to them. They might dance at our wedding."
+]
+},
+"week/We found a relic": {
+"man": [
+"So old! Imagine us at that age.",
+"Our first heirloom! Wrap it up well.",
+"You and me, finding that? It's destiny."
+],
+"woman": [
+"Can we keep it over our fireplace?",
+"Somebody got this as a wedding present. I just know it.",
+"An old treasure, found this week! Let's set our date."
+]
+},
+"week/A rare recruit": {
+"man": [
+"I proposed first. Make that clear to them.",
+"Get them in! Our twins will need a teacher.",
+"Can they make porridge the way you like it?"
+],
+"woman": [
+"They're remarkable. I still choose you.",
+"Don't fall for them. I've picked our curtains.",
+"Seat them near us at the feast. Our feast!"
+]
+},
+"week/A rare captive": {
+"man": [
+"You'll visit me more than them, won't you?",
+"That would buy the tallest cake in the land!",
+"Worth all that, and nobody to kiss good night."
+],
+"woman": [
+"A fortune? That's our cottage, and an orchard!",
+"I'd pay that much for you. More.",
+"Be careful near that cage. We've got plans."
+]
+},
+"week/A rare relic": {
+"man": [
+"I went down on one knee. It just happened.",
+"I've only stared like this once. At you.",
+"I made a wish on it. You can guess."
+],
+"woman": [
+"Don't sell it. Our grandchildren should see this.",
+"I'd swap it for one yes from you.",
+"It's beautiful. Stand next to it, would you?"
+]
+},
+"week/I'm new here | My first week": {
+"man": [
+"Everybody says slow down. I've been so slow!",
+"My brother's choosing his hat. I wrote about you.",
+"I've known you a whole week! Is spring too soon?"
+],
+"woman": [
+"I've unpacked everything. I'm here for good, darling.",
+"My old friends said I'd rush you. Have I?",
+"Do you remember the day I came? I do."
+]
+},
+"week/Somebody joined us": {
+"man": [
+"Welcome! I'm nearly the leader's husband.",
+"Newcomer! Can you bake a very tall cake?",
+"They thought I was joking about us. I wasn't."
+],
+"woman": [
+"They asked if we're together. I said nearly.",
+"One more guest! Your side or mine?",
+"Are they single? I could find them somebody by spring."
+]
+},
+"week/Somebody became a thrall": {
+"man": [
+"I chose to be yours. They never got to choose.",
+"They can't even plan a cottage now, can they?",
+"Be kind to them. I'm trusting you with my life."
+],
+"woman": [
+"Can a thrall marry here? I'd want that allowed.",
+"They'll sit with our guests. Promise me.",
+"I hope somebody finds them. Like I found you."
+]
+},
+"week/Somebody left us": {
+"man": [
+"They gave up on us. I never will.",
+"Are you sad? Lean on me. That's what I'm for.",
+"One voice fewer to sing when we marry."
+],
+"woman": [
+"Gone? They were on our guest list.",
+"If you've ever had enough, tell me early.",
+"I'll keep them a chair for our big day."
+]
+},
+"week/You sent somebody away": {
+"man": [
+"Are we still all right, you and I?",
+"You wouldn't send a fiancé away, would you?",
+"Was it hard to say? Come here, lean on me."
+],
+"woman": [
+"You ended it? Just... ended it?",
+"If it's ever me, talk to me beforehand.",
+"You can tell me why. I'm nearly your wife."
+]
+},
+"week/Somebody was sold | A thrall or captive": {
+"man": [
+"What if somebody here was sweet on them?",
+"Don't buy our rings with that. Not ever.",
+"I still want you. I just can't look at you."
+],
+"woman": [
+"I can't tell our children you did that.",
+"You sold somebody? I thought I knew you.",
+"Buy them back. Call it my wedding present."
+]
+},
+"week/Somebody escaped": {
+"man": [
+"They ran home to a sweetheart. I just know it.",
+"Would you ever run from me? Be honest.",
+"Gone for good? I'd put them on our guest list!"
+],
+"woman": [
+"I'd picked them out a nice spouse here, too.",
+"They left without goodbye. I've known suitors like that.",
+"Run away with me next! I pack light."
+]
+},
+"week/Torv and I are friends": {
+"man": [
+"{n}, you'll stand beside me at the altar, won't you?",
+"{n} listened to all my plans. Even the curtains!",
+"We sneezed together, {n}. It's a sign!"
+],
+"woman": [
+"{n} asked which baby names I've picked. All of them!",
+"I'll find you somebody lovely, {n}. Leave it to me.",
+"Hold my bouquet someday, {n}?"
+]
+},
+"week/Torv is my best friend": {
+"man": [
+"{n} has heard my vows. All nine pages.",
+"{n} sat with me when I got jilted.",
+"Best friend {n} gives the toast. It's settled!"
+],
+"woman": [
+"{n} knows my ring size. Ask them.",
+"Whoever wants my hand must get past {n} first.",
+"{n} stops me proposing to strangers. Mostly."
+]
+},
+"week/Torv is my rival": {
+"man": [
+"Who'd pick me with {n} standing there?",
+"If I beat you, {n}, will you dance with me?",
+"Always competing, {n} and I! Some couples start this way."
+],
+"woman": [
+"{n} will not reach the altar before me!",
+"I'd catch any bouquet before you, {n}. Sharp elbows.",
+"Watch me, {n}. I'll be somebody's proudest catch!"
+]
+},
+"week/Torv is my enemy": {
+"man": [
+"{n} is off the guest list. I used ink.",
+"{n} said nobody would ever have me.",
+"No cake for {n}. Not one crumb."
+],
+"woman": [
+"{n} called me desperate. I'm only ready!",
+"No baby of mine gets named after {n}.",
+"{n} warned somebody I liked about me."
+]
+},
+"week/Torv and I drifted apart": {
+"man": [
+"{n} was going to give my toast. Who will now?",
+"Did I talk about babies too much, {n}?",
+"I saw a lucky sign, and {n} wasn't there."
+],
+"woman": [
+"I've still got a baby name saved for you, {n}.",
+"Come and plan things with me again, {n}?",
+"{n} used to ask who I'd fallen for."
+]
+},
+"week/Torv and I made peace": {
+"man": [
+"{n} is back on the guest list! Front row!",
+"I kept your invitation, {n}. I couldn't burn it.",
+"See how we made up, {n}? We'd suit marriage!"
+],
+"woman": [
+"You can hold the baby after all, {n}. Someday.",
+"Quarrelling with you spoiled all my daydreams, {n}.",
+"{n} and I hugged! I've got my matchmaker back."
+]
+},
+"week/Torv and I are in love": {
+"man": [
+"{n} didn't run! {n} stayed!",
+"{n} and I are courting! Somebody order a cake!",
+"I used to plan this alone, {n}. Sit with me."
+],
+"woman": [
+"Do you want a garden, {n}? I want a garden.",
+"{n} and I are together! Which month suits everybody?",
+"{n}, I've got a list of names. Don't be frightened."
+]
+},
+"week/Torv and I are engaged": {
+"man": [
+"Lilies or roses, {n}? I've pressed both.",
+"They all teased me. Now {n} is my betrothed!",
+"I've had my vows ready since I was twelve, {n}."
+],
+"woman": [
+"Betrothed! Say it again, {n}. Slower.",
+"I can stop asking strangers. I've got {n}!",
+"Are you quite sure, {n}? I'd rather ask now."
+]
+},
+"week/Torv and I got married": {
+"man": [
+"I cried through my vows, {n}. Did you hear any?",
+"What do I plan now, {n}? Our old age?",
+"Wake up, {n}! We're still wed!"
+],
+"woman": [
+"Twins first, {n}, or one at a time?",
+"I've waited so long for you, {n}. Hello.",
+"Good morning, {n}. I've practised saying that for years."
+]
+},
+"week/Torv and I are in trouble | A couple who quarrel": {
+"man": [
+"{n} and I keep fighting. I never planned for this.",
+"{n} says I listen to signs, never to them.",
+"Our grandchildren won't hear about this, {n}."
+],
+"woman": [
+"I rushed you, {n}. I'm sorry. I can wait.",
+"Are we still growing old together, {n}?",
+"{n} flinches now when I say forever."
+]
+},
+"week/Torv and I broke up": {
+"man": [
+"I'd planned us up to eighty, {n}.",
+"All the signs said {n}. All of them!",
+"I learned to waltz for {n}. Nobody needs it now."
+],
+"woman": [
+"I've put the baby names away, {n}.",
+"They all said I'd scare {n} off.",
+"Did I ask you too often, {n}? Every morning?"
+]
+},
+"week/Torv and I are divorced": {
+"man": [
+"What do I do on our anniversary, {n}?",
+"I still set out two cups. {n} isn't coming.",
+"I'd still say yes, {n}. Isn't that silly?"
+],
+"woman": [
+"I was so proud to be yours, {n}.",
+"I took off {n}'s ring. My finger feels bare.",
+"What shall I do with all those baby names, {n}?"
+]
+},
+"week/Torv and I are together again": {
+"man": [
+"I never cancelled the cake, {n}!",
+"{n} came back! I saw two magpies and I knew!",
+"I'll go slower this time, {n}. Is Thursday too soon?"
+],
+"woman": [
+"I kept our house drawings, {n}. Same front door.",
+"Stay till we're ninety this time, {n}.",
+"Everyone said to forget you, {n}. I couldn't."
+]
+},
+"week/Torv is my family | They find out": {
+"man": [
+"{n} is family! That's my front pew filling up!",
+"Do you cry at vows too, {n}? Is it our blood?",
+"Give me your blessing, {n}. You're allowed to now!"
+],
+"woman": [
+"Oh, {n}! And I nearly proposed to you once!",
+"Which names run in our line, {n}? I'm collecting.",
+"Come to every naming day, {n}. Every single one!"
+]
+},
+"week/My family is in our cage | Kin taken captive": {
+"man": [
+"I wanted you to meet my family. Not like this.",
+"How can my family bless me from in there?",
+"I'd saved my family a pew. Not a cage."
+],
+"woman": [
+"They always asked when I'd settle down. Let them out!",
+"Free my kin, and I'll stop proposing. I swear!",
+"I'd pictured them coming to visit. Never in there."
+]
+},
+"week/The week's news | An event": {
+"man": [
+"It's a sign! I don't know of what yet.",
+"Our grandchildren will never believe this happened.",
+"Propose to me tomorrow. Today I need a lie down."
+],
+"woman": [
+"When it happened, I looked for you first.",
+"I had the whole month planned. Not this!",
+"Things happen so fast here. Why can't engagements?"
+]
+},
+"week/A long event is over": {
+"man": [
+"It's over? Then we can set a date!",
+"We lasted all that time together. That's nearly an anniversary.",
+"I pressed a petal for every day of it."
+],
+"woman": [
+"It's finished. I'd like a honeymoon now, please.",
+"Finally over! Now, where were we? Our house.",
+"I liked facing it with you. Stay close anyway?"
+]
+},
+"week/Spring comes": {
+"man": [
+"Blossom everywhere! Quick, somebody propose!",
+"The birds are nesting already. We're falling behind!",
+"Meet me under the apple blossom. Bring your answer."
+],
+"woman": [
+"Lambs often come in twins. Wouldn't that be lovely?",
+"Spring rain! Share my cloak, and my whole life.",
+"It's spring. I've fallen for three people since breakfast."
+]
+},
+"week/Summer comes": {
+"man": [
+"Strawberries are in! Strawberry cake, then. That's decided.",
+"Summer's here. How about barefoot vows on the grass?",
+"Summer dances, back home! I proposed at every one."
+],
+"woman": [
+"Summer's here! Come swimming, then stay forever.",
+"I was bridesmaid four times one summer. Four!",
+"The grass is warm enough to kneel on. Shall I?"
+]
+},
+"week/Autumn comes": {
+"man": [
+"Autumn already? I'd set my heart on a summer date.",
+"Two chestnuts in one shell! That's you and me.",
+"It's turning chilly. We should share one hearth, forever."
+],
+"woman": [
+"The swallows are off. Where shall we honeymoon?",
+"Plant an acorn with me, for our grandchildren.",
+"I'm making blackberry jam. We'll need forty years' worth."
+]
+},
+"week/Winter comes": {
+"man": [
+"Snow! The whole world's dressed for the aisle!",
+"I'll knit tiny socks until the thaw.",
+"Winter's long. Plenty of time to get engaged!"
+],
+"woman": [
+"My feet are freezing. This is why people pair up.",
+"It's snowing! Carry me over the threshold. For practice.",
+"The pond's icing over. Hold on to me forever?"
+]
+},
+"paper/Goods came in": {
+"man": [
+"Presents already? We haven't even set the date!",
+"Put some aside for our house.",
+"Is it a dowry? I accept!"
+],
+"woman": [
+"Ooh, may I put some in my bottom drawer?",
+"Good things just turn up. You did, too.",
+"Did you wish for this? I wished for you."
+]
+},
+"paper/Goods stolen or spoiled": {
+"man": [
+"Take my hand. Married folk get through worse.",
+"Some of that was for our future!",
+"For better, for worse. This is the worse bit."
+],
+"woman": [
+"Never mind the goods. Nobody's stolen you.",
+"Good thing my bottom drawer has a lock.",
+"We're getting through this as a couple. Hold me?"
+]
+},
+"paper/Gold came in": {
+"man": [
+"That's the ring paid for!",
+"How much does a cradle cost, do you think?",
+"I once saved for a honeymoon. May I start again?"
+],
+"woman": [
+"Gold from nowhere! That's a sign. Ask me now.",
+"Can we afford twins now? I'd love twins.",
+"I've seen a cottage. It has two chairs."
+]
+},
+"paper/Gold stolen": {
+"man": [
+"Our honeymoon was in there!",
+"I'd still have you without a penny.",
+"A small cake will do. I really don't mind."
+],
+"woman": [
+"A ring made of string would suit me.",
+"Poor and in love... I've dreamed about this bit.",
+"Don't lie awake over the gold. Wake me instead."
+]
+},
+"paper/A building does well": {
+"man": [
+"Did two of them fall for each other in there?",
+"I'm taking them flowers. Come with me?",
+"Doing so well! Could we hold our party in there?"
+],
+"woman": [
+"That place is lucky. Propose to me in there!",
+"I kissed their doorpost for luck. It worked!",
+"Could you and I have a little workshop like that?"
+]
+},
+"paper/A building does badly": {
+"man": [
+"Is somebody heartbroken in there? I'll go and listen.",
+"Even good marriages have weeks like that. Go easy.",
+"Worried about them? Lean on your future husband."
+],
+"woman": [
+"Put us both to work there. We'd be so good!",
+"I'll lend them my lucky horseshoe. I was saving it.",
+"Slow in there? Then they've time to hear about us."
+]
+},
+"paper/Somebody works better": {
+"man": [
+"Somebody's smitten. I know that kind of hard work.",
+"They'd make somebody a fine husband or wife.",
+"If I worked that hard, would you say yes?"
+],
+"woman": [
+"Did somebody say yes to them?",
+"Look at them glow! I'd work like that, engaged.",
+"So much energy! Could they do our seating plan?"
+]
+},
+"paper/Somebody works worse": {
+"man": [
+"Are they pining for somebody? Poor heart.",
+"I worked like that the week I was turned down.",
+"Don't scold them. Find out who they're dreaming about."
+],
+"woman": [
+"When I'm that slow, I'm thinking about you.",
+"Be sweet to them. I notice how you do it.",
+"I'll cheer them up. They can help choose our flowers."
+]
+},
+"paper/A whole group works better": {
+"man": [
+"They could build our house by spring!",
+"Is everybody newly engaged? It looks like it.",
+"They're managing so well. Come for a walk with me."
+],
+"woman": [
+"They've all guessed about us, haven't they?",
+"You did this. You'll make a wonderful parent.",
+"So many people working so well! It's a sign."
+]
+},
+"paper/A whole group works worse": {
+"man": [
+"Would an engagement cheer them all up? I'm free.",
+"Did all their hearts break at once?",
+"So much grumbling. I'll need this patience as a father."
+],
+"woman": [
+"Oh no. Did they all hear you're taken?",
+"They need something to look forward to. Us, maybe?",
+"Everybody's so low. Come here, you must be too."
+]
+},
+"paper/Something is free this week | A need costs nothing": {
+"man": [
+"Free all week? Quick, invite the guests!",
+"It costs nothing? Then nothing's stopping us!",
+"Finally, I can treat you. Come and have some."
+],
+"woman": [
+"Take me out! It won't cost you a thing.",
+"Two, please. The other's for my betrothed.",
+"Free? Somebody wants us to be happy."
+]
+},
+"paper/We use less this week": {
+"man": [
+"There's enough over for a little one.",
+"You're so careful with our stores. I chose well.",
+"Is somebody saving up for a feast? Is it ours?"
+],
+"woman": [
+"Is everybody in love? I forget to eat, too.",
+"You and I would never quarrel over the stores.",
+"The stores are lasting. That's a good sign for us."
+]
+},
+"paper/We use more this week": {
+"man": [
+"We're using more? Is somebody expecting?",
+"You and I could share one plate. I'd like that.",
+"Is it my fault? I keep practising our cake."
+],
+"woman": [
+"I've been eating for two. Just practising.",
+"We need a bigger pantry, you and I.",
+"Such big appetites! I want a long, noisy table someday."
+]
+},
+"paper/Quests pay better": {
+"man": [
+"With that pay, I'm quite a catch, aren't I?",
+"Send me! I've a family to think of. Soon.",
+"Good pay! Just be back for supper with me."
+],
+"woman": [
+"Put my share towards a double bed.",
+"Take a good job with me. It's nearly courting.",
+"Such good pay! I knew this was our year."
+]
+},
+"paper/Quests pay worse": {
+"man": [
+"I'm earning less. Would you still have me?",
+"Such poor pay! I'll build our bed myself, then.",
+"Last time my pay shrank, she chose the miller."
+],
+"woman": [
+"Does this push us back to autumn?",
+"I can stretch one wage for two. Watch me.",
+"Pay me less, then. I'm only here for you."
+]
+},
+"paper/Harder enemies, richer loot": {
+"man": [
+"Come back to me. I've already chosen the music.",
+"Kiss me for luck? The cheek will do.",
+"That loot could furnish our whole house. Do be careful!"
+],
+"woman": [
+"Never mind the loot. I'd rather have you.",
+"If there's a ring in that loot, get on one knee.",
+"Nothing out there gets you. I've got plans for spring."
+]
+},
+"paper/The squad starts out weak | Fog, bad air, no sleep": {
+"man": [
+"Going out that tired? I'll worry like a husband.",
+"Rest on my shoulder until you have to go.",
+"I'm worn out too. I was up writing my vows."
+],
+"woman": [
+"Going out so tired... I can't bear to wave.",
+"Send them back to bed. A good wife would.",
+"If I drop out there, catch me. I've pictured it."
+]
+},
+"paper/A useful gift | A potion or something to learn from": {
+"man": [
+"We'll hand it down to our eldest.",
+"Was there a card? Did it say to you both?",
+"Something useful! That's just what newlyweds need."
+],
+"woman": [
+"A present for us both? I'm going to cry.",
+"So you like useful gifts. I'm writing that down.",
+"They must have heard we're settling down!"
+]
+},
+"paper/Somebody learned a lot": {
+"man": [
+"Clever! Could they marry us, do you think?",
+"I learned to waltz that fast. I had a reason.",
+"So much at once! It's like falling for somebody."
+],
+"woman": [
+"So clever! I hope ours take after them.",
+"I learned all your favourites in one night.",
+"Could they teach me? I want to impress you."
+]
+},
+"paper/A lesson went faster": {
+"man": [
+"I'm always told I rush things. Look, rushing works!",
+"See? It needn't take years. Neither do engagements.",
+"Can that teacher help me? My groom's speech is nine pages."
+],
+"woman": [
+"You've got time to spare now. Come and see my plans.",
+"Pupil and teacher have clicked. I felt that with you.",
+"So quick! Could they learn the harp by June?"
+]
+},
+"paper/A stranger at the gate | A recruit": {
+"man": [
+"One more guest for our side!",
+"Careful how you smile at them. I proposed over less.",
+"Are they here for me? I did write some letters."
+],
+"woman": [
+"I turned up like that once. Now look at us.",
+"Ask if they sing. We need somebody for the dancing.",
+"Quick, take my arm. I want them to see us."
+]
+},
+"paper/New captives": {
+"man": [
+"Let them write to their sweetheart. I'll post it.",
+"Be kind to them. I want them cheering for us.",
+"Could they come out for our big day?"
+],
+"woman": [
+"Captives? I'd have let you catch me.",
+"Are they lonely? I could talk about us for hours.",
+"Can we free them by midsummer? I'd want everybody happy."
+]
+},
+"paper/An old thing turned up | A relic": {
+"man": [
+"Is there a ring on it anywhere? Look closely.",
+"Somebody's husband made that. I can feel it.",
+"Lost for ages, then found! Fate did that for us, too."
+],
+"woman": [
+"Can our grandchildren have it after us?",
+"Something old! Now I just need something borrowed.",
+"How old is it? I want us to last longer."
+]
+},
+"paper/A box turned up | A lootbox": {
+"man": [
+"What if it's a ring? I'm not even kneeling!",
+"I'll carry it. I'm practising for the threshold.",
+"It needs a ribbon! I've been saving some."
+],
+"woman": [
+"Please be a cradle. Please be a cradle.",
+"Is it for us? It's early for presents!",
+"Open it with me. We should practise sharing."
+]
+},
+"paper/People came to join us": {
+"man": [
+"Welcome! I'm the leader's future husband.",
+"I still need somebody to hold the rings. You?",
+"Is there a tailor among you? I'm getting married."
+],
+"woman": [
+"More guests! I'll have to redo the seating.",
+"Welcome! Do any of you play the flute?",
+"Will they sit on your side or mine?"
+]
+},
+"paper/A captive may escape": {
+"man": [
+"Stay until spring, captive. There'll be dancing.",
+"Be careful at the cells. I won't be a widower.",
+"Was it my singing? I was rehearsing our first dance."
+],
+"woman": [
+"Is somebody waiting for them? Then I can't be angry.",
+"Would you break out of a cell to marry me?",
+"Escaping? But that captive's on our guest list!"
+]
+},
+"paper/Captives obey better": {
+"man": [
+"One of the captives wished me luck with you!",
+"So well behaved! Save them some of our cake.",
+"They've stopped shouting. I think they approve of us."
+],
+"woman": [
+"So quiet! A baby could sleep through that.",
+"They listen to you. You'll be wonderful with ours.",
+"Would they throw petals for us, if we asked?"
+]
+},
+"paper/Captives obey worse": {
+"man": [
+"All that banging! I was practising my proposal.",
+"Are they lonely? I could find them each somebody nice.",
+"Were they rude to you? I'll defend your honour, darling."
+],
+"woman": [
+"What if they shout right through our vows?",
+"Go and settle them. I'll wait up for you.",
+"Trouble in the cells again... We'll want a quieter house."
+]
+},
+"paper/A faction likes us more": {
+"man": [
+"They like you! Wait until they meet your husband.",
+"A whole land approves of us! Now I only need you.",
+"Is it pretty there? I'd like to propose somewhere pretty."
+],
+"woman": [
+"Can we invite them? All of them?",
+"They think well of you. I've always had good taste.",
+"Could we live there, when we're old?"
+]
+},
+"paper/A faction likes us less": {
+"man": [
+"There goes our honeymoon. I'd already packed!",
+"Do they think I'm beneath you? I'll work harder.",
+"How dare they? That's my future spouse they're insulting!"
+],
+"woman": [
+"But I'd picked out a house for us there!",
+"Must I cross them off the guest list?",
+"If all the lands hated you, I'd still say yes."
+]
+},
+"paper/Factions at war": {
+"man": [
+"If they call me up, I'll write to you daily.",
+"Would they stop fighting for one day? Our day?",
+"Our rings have to come through all that fighting!"
+],
+"woman": [
+"Promise me we'll never fight like that.",
+"War? Then I don't want to wait until spring!",
+"Has nobody got a prince and princess to spare?"
+]
+},
+"paper/Everybody is in a good mood": {
+"man": [
+"Everybody's smiling at me. Did you say yes?",
+"So cheerful! They'll cry beautifully when I marry you.",
+"Remember this laughter, darling. I want it at our silver anniversary."
+],
+"woman": [
+"This is how I want our house to sound.",
+"Can we pick a date while they're all cheerful?",
+"Everyone's so happy! Ask me now. Ask me!"
+]
+},
+"paper/Everybody is in a bad mood": {
+"man": [
+"Cheer up, all of you! You're invited, remember?",
+"Such gloom. Have they all been turned down?",
+"I can't propose with everybody sighing like that."
+],
+"woman": [
+"Are you sad too? Lean on me. I'm practising.",
+"Nobody will dance with me this week. Will you?",
+"I'm baking for everyone. Three layers, with sugar flowers."
+]
+},
+"paper/The thralls are afraid": {
+"man": [
+"Are any of them sweethearts? Don't ever split them up.",
+"They flinched at me! I'm meant to be somebody's gentle husband.",
+"Who scared them? I couldn't marry anyone who did that."
+],
+"woman": [
+"Our children must never see people this scared.",
+"Come with me. We'll both be gentle with them.",
+"I know a cradle song. Would that help them?"
+]
+},
+"paper/The thralls are calm": {
+"man": [
+"One of them hummed our dance tune back to me!",
+"See how they breathe easier? Marry me, you kind thing.",
+"They're not scared of me now. I'll make a good father."
+],
+"woman": [
+"You were kind to them. I chose so well.",
+"They're calmer! I've been telling them about our garden.",
+"Less fear in the fort. We could raise children here."
+]
+},
+"paper/Two became close": {
+"man": [
+"Have they picked a date? They can't have ours.",
+"I knew it before they did! I knew about us, too.",
+"Would they share the altar with us? I wouldn't mind."
+],
+"woman": [
+"Which of them asked? I need to know how.",
+"Do they need a witness? I'm very good.",
+"Those two managed it. Now you and me?"
+]
+},
+"paper/Two are quarrelling": {
+"man": [
+"When you and I quarrel, I'll lose. I've decided already.",
+"Make up quickly, you two! You're both in my procession.",
+"I'll pick them flowers. Our own bouquet can wait."
+],
+"woman": [
+"But I've put them at the same table!",
+"Say sorry before bed, you two. Please.",
+"Did one of them forget an anniversary?"
+]
+},
+"paper/A wedding": {
+"man": [
+"I cried before the couple even came in.",
+"Somebody slapped my back and said I'm next. Am I?",
+"I measured the aisle. You and I would fit."
+],
+"woman": [
+"I went for the bouquet with both elbows.",
+"I said the vows along with them. Quietly.",
+"You've seen how it's done. I'm ready."
+]
+},
+"paper/An extra quest": {
+"man": [
+"Another job? I'll earn that ring yet!",
+"Send me! A husband should bring his wages back.",
+"Does the road go past a chapel? I'm only wondering."
+],
+"woman": [
+"One more trip together! I'll pack for two.",
+"Would the pay cover musicians? I've asked three.",
+"Another job? Just keep the spring clear for us."
+]
+},
+"paper/Good news about me | It happened to them": {
+"man": [
+"That's me! Is that a man you'd marry?",
+"Did you read about me? I'm blushing like a groom.",
+"There's room beside me on that page, darling."
+],
+"woman": [
+"Did you read it? That's your future wife!",
+"Save that page. Our children will want it.",
+"Do you like me more now? Enough to ask?"
+]
+},
+"paper/Bad news about me | It happened to them": {
+"man": [
+"Is the engagement off? Say it quickly.",
+"Don't read it yet! Marry me first.",
+"I'll be a better husband than that page says."
+],
+"woman": [
+"It's true. Better you know before the vows.",
+"Please don't show our children that page.",
+"Nobody will have me now... Will you?"
+]
+},
+"paper/Good news | Anything else": {
+"man": [
+"Kiss me! I mean... what wonderful news.",
+"Such luck! I'm going down on one knee.",
+"I knew it! I dreamt of white doves last night."
+],
+"woman": [
+"Remember the date. It could be our anniversary.",
+"I'm counting that as a blessing on us.",
+"We're so lucky! Quick, who can hear our vows?"
+]
+},
+"paper/Bad news | Anything else": {
+"man": [
+"I'll sell the rings, if it helps us.",
+"A smaller cake, then. I'd marry you over porridge.",
+"It doesn't change my answer. Yes, always yes."
+],
+"woman": [
+"For better or worse, I said. I meant it.",
+"Tell me the worst, like you'd tell your wife.",
+"Does this put us back to autumn? I'll wait."
+]
+}
+},
+"own": {
+"Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm good with seedlings, so I'll be good with babies."
+],
+"You look in on them | On their own page": [
+"Do you sneeze at lilies? It changes the whole ceremony.",
+"I've picked our spot. It gets the morning sun.",
+"You came! What would you carry, roses or daisies?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Two beans in one pod. It's happening this year.",
+"I'm drying petals. Somebody will have to throw them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll start with something for your buttonhole.",
+"Apple trees take years. So you're planning years with me!",
+"We'll need a low fence, for when ours start walking."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You chose me! Keep the last week of May free.",
+"If I find wild honeysuckle, I'm taking it as a yes.",
+"Herbs for cuts, packed. You'll get your husband back whole."
+],
+"Given a relic | They get it to wear or use": [
+"An engagement present! And I've only got you turnips!",
+"Our eldest gets this. The others can have the orchard."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I farm. Rain on a meeting day is lucky for couples!"
+],
+"You look in on them | On their own page": [
+"I asked a daisy about you. It said yes.",
+"Would you mind a bride with soil under her nails?",
+"Meet me by the herbs tonight. Bring your answer."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've grown everybody's bouquets. Nobody ever throws me one.",
+"Four-leaf clover! I'd better see about a veil."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Can I leave room for an aisle? A narrow one?",
+"I'll plant plenty of pumpkins. Wedding guests eat so much.",
+"You want to put down roots with me. I knew it!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Talk to my seedlings. They should know both our voices.",
+"I'll find us an acorn. We can grow old under it.",
+"If it rains, that's me, missing you, my love."
+],
+"Given a relic | They get it to wear or use": [
+"I must let the bees know. They hate missing an engagement.",
+"You're proposing! And I've got soil on my hands!"
+]
+}
+},
+"Athletics": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can carry you over a doorstep. Try me!"
+],
+"You look in on them | On their own page": [
+"I've been practising kneeling. One knee. My balance is perfect.",
+"How big is our house? I'll carry the stones.",
+"Can you dance? I've the legs for all the slow ones."
+],
+"Everyday remark | Now and then, in the fort": [
+"Four laps, four baby names. I'm stopping at a dozen.",
+"I always get the heavy end. I pretend it's my bride."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll get strong enough to carry you and the cake.",
+"You noticed my arms! I'm keeping the whole summer free.",
+"Hard work? Good. You want a husband who lasts!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I'm late, don't get engaged to anybody!",
+"Leaving already? We've barely picked the cake!",
+"I can outrun anything that's keeping me from our honeymoon."
+],
+"Given a relic | They get it to wear or use": [
+"I'll build a shelf for it. Then a house round that.",
+"My heart's pounding, and I never get out of breath! Darling!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm strong. I'll carry the trunks when we move in together."
+],
+"You look in on them | On their own page": [
+"Do you like long walks? I mean forty years long.",
+"I could carry you over the doorstep. Shall we practise?",
+"Everyone picked me for races. Will you pick me for good?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I outran all my suitors. I should have jogged.",
+"I'm off to stretch. Brides stand up all day."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Firewood! For our long winters in! Yes!",
+"Are you seeing if I'd make a good wife?",
+"I'll split the logs. You think about dates."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll run both ways. We've an engagement to announce!",
+"A kiss for luck? Or is that for after the ceremony?",
+"I'll be quick. I'd hate a long engagement."
+],
+"Given a relic | They get it to wear or use": [
+"I've won prizes before. None of them felt like a proposal.",
+"Is it a betrothal gift? Please say it is."
+]
+}
+},
+"Cooking": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've brought my ladle and my whole future. Hungry?"
+],
+"You look in on them | On their own page": [
+"Honey cake or almond? Think hard, there'll be guests.",
+"You'll always get the crusty end. That's my vow.",
+"You came, just as I was thinking of our kitchen!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Soup for two is the hardest thing to measure. I'm practising.",
+"The spoons were lying in pairs this morning. It's starting!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll learn what you like. A husband ought to know.",
+"Can I put hearts on the pies? Only on yours.",
+"It's like feeding all our guests. I'm ready!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm taking salt, bread and a ring, just in case.",
+"When I'm back, we're tasting cakes. Clear an afternoon.",
+"You picked me! Out of everybody! I'm packing our picnic blanket."
+],
+"Given a relic | They get it to wear or use": [
+"It's going in our kitchen, where the children can't reach.",
+"For me? I'd have said yes for a spoon!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I cook, always for two. I've been waiting for you."
+],
+"You look in on them | On their own page": [
+"You looked in on me. That's what spouses do!",
+"I dreamt we were having breakfast. We were so old.",
+"Sweet or salty? I'm planning fifty years of suppers."
+],
+"Everyday remark | Now and then, in the fort": [
+"I burnt the milk. I was thinking about veils.",
+"The dough rose double. That means twins!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes, I do! I mean, yes, I'll cook.",
+"I'll save you the seat by the stove. For life.",
+"Is it my cooking you want, or me? Both?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll bring back a recipe for our anniversary.",
+"When I'm back, can we talk about June?",
+"I'll feed whoever's out there. You start on the seating plan."
+],
+"Given a relic | They get it to wear or use": [
+"I'll polish it for our silver anniversary.",
+"Oh! Yes! A thousand times! What was the question?"
+]
+}
+},
+"Crafting": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I build cradles. Good ones. When would you need it?"
+],
+"You look in on them | On their own page": [
+"Round table or long? Think of the grandchildren.",
+"You came! Does our porch face the sunrise or the sunset?",
+"I know which tree I'd carve our initials on."
+],
+"Everyday remark | Now and then, in the fort": [
+"I found a heart in the grain. I'm keeping that plank.",
+"I've measured the door. We'd fit through arm in arm."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Woodwork! So you do want a house with me!",
+"Can I keep the offcuts? I'm making tiny chairs.",
+"I'll make it all last. We'll want it when we're grey."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll look out for good oak. Our bed needs four posts.",
+"Keep my drawings safe. That's our nursery.",
+"Of course I'm coming back. Our roof isn't even on!"
+],
+"Given a relic | They get it to wear or use": [
+"Something old! Now we only need new, borrowed and blue.",
+"I'll build a house around this. Our house. Two chimneys."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make chairs. Would you grow old in one with me?"
+],
+"You look in on them | On their own page": [
+"Do you snore? I'm deciding how thick our walls are.",
+"Is a garden swing for us too soon? Say it isn't.",
+"You came to see me! I'm counting that as courting."
+],
+"Everyday remark | Now and then, in the fort": [
+"I build arches for other brides. Then I stand under them.",
+"I'm carving a love spoon. I'll know who for soon."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Good! I'll start on seats for our guests.",
+"Where I'm from, giving somebody timber means you're serious.",
+"I'll work hard. You'll be proud to be engaged to me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will you miss me? Say it like a spouse would.",
+"Use my tools. What's mine is yours now, darling.",
+"Don't look under my dust sheet! It's for our anniversary."
+],
+"Given a relic | They get it to wear or use": [
+"Somebody made this for their sweetheart. I'm sure of it.",
+"I accept! The gift, and you, and all of it!"
+]
+}
+},
+"Tailoring": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a tailor. Would you wear white, or cream?"
+],
+"You look in on them | On their own page": [
+"Hold out your hand. I only want your ring size.",
+"My red thread got tangled, and here you are. It's fate.",
+"Would you wear matching socks? I mean for life."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've sewn another tiny bonnet. They'll need one for winter.",
+"I've dressed so many grooms. It's my turn soon."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Mending! I'll do yours the way a husband would.",
+"You trust me with the clothes? We're practically sharing a wardrobe!",
+"Yes! Is there any white silk? I'm only wondering."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've sewn your initials in my collar. Now I can go.",
+"Don't peek in my sewing basket! It's bad luck before.",
+"Wave a handkerchief! That's how you see off a husband."
+],
+"Given a relic | They get it to wear or use": [
+"For me? Quick, ask me properly, I'm already crying!",
+"I'll wear my groom's coat when I show it off."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"May I do your mending? I mean until we're old?"
+],
+"You look in on them | On their own page": [
+"Do you like long trains? Mine's getting rather long.",
+"I hoped it was you. I'd practised looking surprised.",
+"Would you cry at the ceremony? I'm hemming handkerchiefs."
+],
+"Everyday remark | Now and then, in the fort": [
+"Always sewing for the bride, they say. Just wait!",
+"Threaded it in one go! I'll be engaged by spring."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Your socks, too? We really are a couple!",
+"Is this a test for brides? I'm very good at hems.",
+"Gladly! I've dreamt of darning for you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll come back the same size. The dress is fitted!",
+"Hold on to my thimble. It's nearly a ring.",
+"Will you write? Love letters count, even short ones."
+],
+"Given a relic | They get it to wear or use": [
+"Yes! Oh, was it only a gift? Still yes!",
+"Was it your grandmother's? Does this make me family?"
+]
+}
+},
+"Mining": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a miner, and a faithful one. Are you spoken for?"
+],
+"You look in on them | On their own page": [
+"You came! I was deciding where our front door goes.",
+"I snore a little. Could you live with that?",
+"Would you like a house on rock?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I tapped the rock and it tapped back. I'm getting engaged!",
+"Miners marry late, they say. I've waited long enough."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll prop it well. I mean to grow old with you.",
+"Our savings start today, dearest.",
+"Will you come and see what I dig? Couples share things."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You picked me! Would you pick me for good?",
+"If there's rock there, I'm carving our initials in it.",
+"I'll look for your ring stone out there. Green or blue?"
+],
+"Given a relic | They get it to wear or use": [
+"Is this an engagement present? Yes! Yes to all of it!",
+"It's lasted this long. So will we."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a miner. Would you like a spring bride?"
+],
+"You look in on them | On their own page": [
+"My hands are rough. Will you hold them anyway?",
+"I dreamt we had a cottage with its own mine.",
+"Is this about us? Say it's about us."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two seams met in the rock. I cried a little.",
+"I saved the prettiest ore for our mantelpiece."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You trust me with a pick. Marry me!",
+"I'll dig all day and dream up our cellar.",
+"What if I dig up somebody's old wedding cup? I'd cry!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll bring you back a pebble. Put it by our bed.",
+"Miss me a bit. It's good for couples.",
+"If I find a pretty cave, that's our honeymoon."
+],
+"Given a relic | They get it to wear or use": [
+"Our grandchildren will squabble over this.",
+"I've found gold and stayed calm. Now I'm picking baby names!"
+]
+}
+},
+"Artistry": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I sing at other couples' feasts. I'd like one of ours."
+],
+"You look in on them | On their own page": [
+"What's your favourite colour? It's for our bedroom walls.",
+"Oh! I was daydreaming. We had twins.",
+"Slow dance or fast? We should agree before the day."
+],
+"Everyday remark | Now and then, in the fort": [
+"Fiddlers watch everyone else get married. My turn now.",
+"I've mixed a new blue. It's perfect for our shutters."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"May I put a proposal in it? A small one?",
+"I'll make something our children can be proud of.",
+"You believe in me! That's what a spouse does."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Give me one long look. I'll draw you from memory.",
+"I'll paint our front door after this job. Red?",
+"I'm only singing happy songs out there. I've met you now."
+],
+"Given a relic | They get it to wear or use": [
+"Did it belong to a couple like us, do you think?",
+"I'll sing about this at our silver anniversary."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a singer. I've just thought of our duet!"
+],
+"You look in on them | On their own page": [
+"Hum with me. Our voices should get acquainted.",
+"You came! I'd just thought of a verse about you.",
+"Sit with me, like an old married couple."
+],
+"Everyday remark | Now and then, in the fort": [
+"All my songs end at the altar now.",
+"I sang the cat a lullaby. Just practising."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll put the two of us in it, holding hands.",
+"Will you be where I can see you?",
+"So you like what I make. Would you like me, too?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll have a ballad about us when I'm back.",
+"Write to me! I'll set it to music.",
+"Choose our song while I'm out."
+],
+"Given a relic | They get it to wear or use": [
+"I'll paint us with it, old and grey.",
+"You chose this for me? Yes! Yes, I will!"
+]
+}
+},
+"Negotiation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a trader. My travelling days ended when I saw you."
+],
+"You look in on them | On their own page": [
+"What would make you happy? In a husband, I mean.",
+"Town or country? We ought to settle it early.",
+"I've worked out what a small house costs. We can manage!"
+],
+"Everyday remark | Now and then, in the fort": [
+"A customer asked if I was married. I said nearly.",
+"I saw two spoons sold as a pair. I nearly wept."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"If somebody flirts with me, I'll say I'm promised.",
+"I'll ask the married ones how they did it.",
+"Is this a test? I'd be good with your relatives."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell me your ring size before I go.",
+"Lace or linen? I'll have a look around for us.",
+"Will you think about my offer? The big one?"
+],
+"Given a relic | They get it to wear or use": [
+"I've nothing to give you back. Would I do?",
+"Not for sale, ever! Our eldest gets it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a trader. What would you want in a wife?"
+],
+"You look in on them | On their own page": [
+"I've drafted our vows. You may ask for changes.",
+"You want something. Is it me?",
+"I haggle with everyone else. You just get a yes."
+],
+"Everyday remark | Now and then, in the fort": [
+"I got two pillows for the price of one. It's a sign.",
+"I asked what cradles cost. Only asking!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes! I always say yes to you. Have you noticed?",
+"I'll be charming to them. Don't be jealous, darling.",
+"And who do I talk to afterwards? You, I hope."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What shall I bring you? Spouses bring presents.",
+"If somebody there sells double beds, I'm haggling.",
+"I'll haggle hard. We've a cottage to pay for!"
+],
+"Given a relic | They get it to wear or use": [
+"Nobody could buy this off me. You gave it!",
+"I'm putting this in our marriage contract. Half is yours."
+]
+}
+},
+"Leadership": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can keep thirty people together. Imagine me with our six!"
+],
+"You look in on them | On their own page": [
+"Did you eat today? I worry like a husband already.",
+"Who decides things at home, you or me? I don't mind.",
+"There you are! I've put us down for spring."
+],
+"Everyday remark | Now and then, in the fort": [
+"I settled a quarrel today. I'll make a good father.",
+"I've told my squad they're all ushers."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll choose my best man while I'm at it.",
+"Tell me how you like things done, dearest.",
+"Firm but fair. Would you want that in a husband?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Stand at the gate when I'm back. I've dreamt it so.",
+"I'm a careful leader. More so since I met you.",
+"Whoever I lead out there will hear my vows. Twice."
+],
+"Given a relic | They get it to wear or use": [
+"I meant to give you something first. On one knee.",
+"Is this a proposal? Please say it is."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a captain, looking for a company. And a spouse."
+],
+"You look in on them | On their own page": [
+"Come in! My crew says we'd suit each other.",
+"You lead, I lead. Who'll tell the children off?",
+"I was just wondering how you are. Like a wife would!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I told them to pair up. Nobody was left for me.",
+"Two of my recruits are holding hands. I'm next."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You and me in charge? Like proper parents!",
+"Share the work with me. Then share a surname!",
+"I'll need your advice often. Over supper, say."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll be back soon. Have a question ready for me.",
+"If I'm late, save me the place beside you.",
+"That's an order I like. Next, order me to stay forever."
+],
+"Given a relic | They get it to wear or use": [
+"So many hands have held it. Now ours.",
+"I'll be worthy of it. And of you, dearest."
+]
+}
+},
+"Intimidation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I scare people for a living. Would your parents mind?"
+],
+"You look in on them | On their own page": [
+"Would your relatives be afraid of me? I've been worrying.",
+"Am I frightening at breakfast? You'd see me every morning.",
+"Hold my hand? It only gets to make fists."
+],
+"Everyday remark | Now and then, in the fort": [
+"Matchmakers hide when they see me. I only want advice!",
+"Two doves saw me and didn't fly off. Two!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Promise you'll still want me after you hear me shout.",
+"I won't be cruel. I want you proud to marry me.",
+"A husband should be useful. I'll start today!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will you be at the window? I'd walk home faster.",
+"If they run, I'm coming straight back to propose.",
+"Nothing out there scares me. Only your answer does."
+],
+"Given a relic | They get it to wear or use": [
+"I've gone all weak. Don't tell anyone but the priest.",
+"Something precious, for me? Then we're engaged!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"People run from me. You didn't. When shall we marry?"
+],
+"You look in on them | On their own page": [
+"You never flinch at me. I've told my diary.",
+"This is my soft voice. Only you get it.",
+"Closer, please. I only growl at people I'm not marrying."
+],
+"Everyday remark | Now and then, in the fort": [
+"I tried my bride's smile on the cook. They screamed.",
+"A baby smiled at me. At me! It's a sign."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll scowl all day. Save me your evening.",
+"Must I glare? I was practising looking like a bride.",
+"Don't watch me do it. I want you to find me sweet."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell me I'm pretty before I go and roar.",
+"One good glare and I'm back. Plan our honeymoon!",
+"Don't fret, dearest. Trouble runs from your future wife."
+],
+"Given a relic | They get it to wear or use": [
+"Hands off it, everyone! It's from my beloved.",
+"This goes in our bedroom. I'll guard it myself."
+]
+}
+},
+"Lore": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a scholar. Which season would you like for our vows?"
+],
+"You look in on them | On their own page": [
+"I've been looking up what your name means. It suits mine.",
+"Sit with me. I'll read you the part where they elope.",
+"I've drawn our family tree. I left lots of room underneath."
+],
+"Everyday remark | Now and then, in the fort": [
+"Oak ink lasts for centuries. I'm saving it for our vows.",
+"I leave the last page blank, for our grandchildren."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Books! Oh, you do care!",
+"I'll practise my best handwriting. We'll have invitations to send.",
+"All those love stories, and you thought of me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Write back, won't you? Every night?",
+"I'll mark every pretty village. We'll have to live somewhere.",
+"Wait for me! They always do in the old ballads."
+],
+"Given a relic | They get it to wear or use": [
+"So old! So romantic!",
+"In the old days, this would make us engaged!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need a scholar? Or a wife? I'd be both!"
+],
+"You look in on them | On their own page": [
+"Our family needs a motto. Something in the old script?",
+"Was your grandmother happy in marriage? I'm researching.",
+"Sit by me. Couples in old paintings always do."
+],
+"Everyday remark | Now and then, in the fort": [
+"A pressed flower between the pages! It's a sign!",
+"Ink on my finger, right where the band goes!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Copying? Good. Our marriage contract needs two copies.",
+"A quiet library. We could be courting in there!",
+"Books, for you? I do!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll ask how they marry there. We might borrow something.",
+"Keep my notebook safe. Our whole future's in it.",
+"Everyone asks when I'm settling down. After this job!"
+],
+"Given a relic | They get it to wear or use": [
+"An heirloom! Now we need heirs.",
+"I'll look up which bride had this before me."
+]
+}
+},
+"Smithing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a smith. May I measure your ring finger?"
+],
+"You look in on them | On their own page": [
+"My heart's hammering. Stay.",
+"Do you like gold or silver? I can learn either.",
+"I've been planning our kettle. A big one, for six."
+],
+"Everyday remark | Now and then, in the fort": [
+"Matching spoons! We need matching spoons!",
+"I made a tiny horseshoe. It's to hang over the cradle."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Rings! I could practise rings!",
+"Metalwork! A family can live on that, you know.",
+"I'll work hard. I want you proud to introduce me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Any coin I earn smithing goes towards our roof.",
+"My blade's sharp. I'm coming back to you whole.",
+"If I find good iron, I'm forging our garden gate."
+],
+"Given a relic | They get it to wear or use": [
+"I accept! I accept!",
+"It's lasted all this time. So will we."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a smith. Our gate would never squeak, I promise."
+],
+"You look in on them | On their own page": [
+"I won't mind if you snore. I'm used to bellows.",
+"People said no one courts a smith. And here you are!",
+"Stand closer. We look good together."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two sparks flew up together. Lucky couple.",
+"I'm saving my best iron for a marriage bed."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Sharpening? I'll do our cake knife as well.",
+"Joining metal! It's practically a ceremony.",
+"You like a wife with strong arms! I knew it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If their smith flirts with me, I'm taken.",
+"Don't promise yourself to anybody while I'm gone.",
+"Kiss my cheek. Couples do."
+],
+"Given a relic | They get it to wear or use": [
+"I'd mend this for you until we're both grey.",
+"For me? My knees! Catch me, beloved!"
+]
+}
+},
+"Roguery": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm quick with cards. I drew hearts all morning! It's you!"
+],
+"You look in on them | On their own page": [
+"I can't bluff. I adore you.",
+"Cut the cards with me. Red for spring, black for autumn.",
+"Guess what's up my sleeve. It's our guest list."
+],
+"Everyday remark | Now and then, in the fort": [
+"Queen of hearts again! It's a sign!",
+"I've practised slipping a ring on somebody. Very smooth now."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You noticed my clever hands!",
+"Sly work? Fine, but I only flirt with you.",
+"Drinks, tricks, charm... it's all practice for our party!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Kiss my lucky coin?",
+"I'll sneak back early if I can. Leave a candle lit.",
+"I borrowed your handkerchief for luck. We share things now."
+],
+"Given a relic | They get it to wear or use": [
+"Yes! Whatever you're asking, yes!",
+"Our eldest gets this. I won't gamble it, I swear."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I climb in windows. We could elope so easily!"
+],
+"You look in on them | On their own page": [
+"Show me your palm. Ooh, a long marriage!",
+"I've only played a bride for swindles. It suited me.",
+"Did you come alone? Good. Romantic."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two coins stuck together in my purse. Such a sign!",
+"No child of mine will out-sneak me."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"So you do like my winks!",
+"I'd learn any trick to make you laugh at breakfast.",
+"Rich people give newlyweds silver. I'll be very charming!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll use your surname out there. Just to hear it.",
+"Promise you'll worry. Spouses worry.",
+"If I'm caught, I'll say my betrothed is waiting."
+],
+"Given a relic | They get it to wear or use": [
+"Is there a question that goes with this?",
+"I can spot a fake anywhere. This is real, like us."
+]
+}
+},
+"Animal Handling": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I raise cattle. How many cows would you like for us?"
+],
+"You look in on them | On their own page": [
+"Cat or dog? For us, later.",
+"Come closer. I'm gentle, ask any horse.",
+"I saw two swallows building a nest. I thought of us."
+],
+"Everyday remark | Now and then, in the fort": [
+"Swans pair for life. Imagine.",
+"I've sat up with newborn calves. I'm ready for babies."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"We'll need this for our farm!",
+"You've seen how gentle I am. You're thinking ahead, aren't you?",
+"Yes! Visit me there. I'll bring a picnic for two."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can strays live with us?",
+"Geese always come back to their mate. So will I.",
+"I'll ask at every farm about land for two."
+],
+"Given a relic | They get it to wear or use": [
+"Is this an engagement present?",
+"Magpies only bring gifts when they're serious. You're serious!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Horses trust me. Would you, for about fifty years?"
+],
+"You look in on them | On their own page": [
+"Dogs on the bed, or not? We should agree now.",
+"Geese stay together for life. I thought you should know.",
+"Can you milk? Never mind. I'll teach you after the honeymoon."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two ducks walked past like bride and groom. Lovely.",
+"Folk say I'll marry a horse. I've got better plans."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Mucking out? For better, for worse!",
+"I knew you wanted a big family!",
+"I'll get them used to cheering crowds. For our big day."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I see a white horse, I'm proposing.",
+"I'll hurry back. I hate long engagements.",
+"Can I say I'm yours if somebody asks?"
+],
+"Given a relic | They get it to wear or use": [
+"Even a mule would understand what this means. Yes, darling!",
+"It must sit high up, away from our puppies and babies."
+]
+}
+},
+"Doctor": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a doctor. My own heart skipped when I saw you."
+],
+"You look in on them | On their own page": [
+"Quick, feel my pulse. That's you.",
+"Do twins run in your family? I ask as a doctor.",
+"You came to see me! Doctors get flutters too, you know."
+],
+"Everyday remark | Now and then, in the fort": [
+"I cry at every birth. Imagine me at ours!",
+"Two spoons of honey in the medicine. Always two, like us."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll be so patient with them. Picture us at eighty.",
+"I'll find a cough syrup that babies like. For later.",
+"You'd trust me with a fever. I'd trust you with mine."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Stay well. We've got plans.",
+"When I get back, I'm asking you properly. Rest up.",
+"I'll stitch myself up if I must. You're expecting me."
+],
+"Given a relic | They get it to wear or use": [
+"It's for us both, isn't it?",
+"I want this beside us when we're ninety."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Let me in! I'll nurse everybody and marry you."
+],
+"You look in on them | On their own page": [
+"Eat your greens, future spouse.",
+"Is your hand cold? Give it here. Keep it there.",
+"You've a lovely strong heart. I'd like it, please."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've started tying bandages like bridal ribbons.",
+"Old couples catch the same cold. I want that."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll have them all dancing at our feast!",
+"You want me at the bedside! Forever, then?",
+"Nursing! You've seen what a wife I'd be."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Wear a scarf. I'm not being widowed early.",
+"I'll patch them up and hurry back to marry you.",
+"Miss me terribly, please."
+],
+"Given a relic | They get it to wear or use": [
+"I'd have said yes without a present, you know.",
+"Feel my pulse. That's love, and I'm a doctor."
+]
+}
+},
+"Alchemy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My potions sell well. I could support us both!"
+],
+"You look in on them | On their own page": [
+"Would I take your name, or would you take mine?",
+"Is my laugh too loud to live with?",
+"I wrote to my old master about us. He cried."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've mixed the perfect green for our front door.",
+"This powder makes gold sparks. Perfect for our kiss!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You do want a husband who smells nice!",
+"I'll get good at this. You deserve a clever husband.",
+"Is this for our future? I'll start stirring!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If my eyebrows burn off, will you still have me?",
+"Try my new soap while I'm out. It's for our guests.",
+"Only plain bangs out there. The pretty ones are for us."
+],
+"Given a relic | They get it to wear or use": [
+"You're giving me this? I accept! This, you, everything!",
+"My flasks can move over. This is our engagement present!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My flask turned pink at your gate. That's never happened before!"
+],
+"You look in on them | On their own page": [
+"Which smells more like our house, lavender or pine?",
+"I dreamt we had a little potion shop.",
+"Sit with me. We'll practise being old together."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two powders turned pink together. It's a sign!",
+"I've mixed a perfume for walking down the aisle."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You picked me for the bubbles! Is it a proposal?",
+"Bubbles and warm oils... I'll be dreaming of our honeymoon.",
+"I'll save us the rose soap."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll be careful with the fire flasks. We have plans.",
+"Roses or lavender for our pillows? Tell me when I'm back.",
+"A few small bangs, then I'm all yours. Forever, I mean."
+],
+"Given a relic | They get it to wear or use": [
+"It's so old... Let's get old like that.",
+"I've got bubbles in my chest! Is this what brides feel?"
+]
+}
+},
+"Survival": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a trapper. I've been tracking my true love. Hello!"
+],
+"You look in on them | On their own page": [
+"Do you snore? I don't mind. I've slept near bears.",
+"What do you call me when I'm not there? Husband?",
+"They said I'd live alone in the woods. Then, you!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I tanned this hide badly. Our bedroom rug deserves better.",
+"I tied a snare knot this morning and thought of us."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Will you tell people your beloved does this?",
+"Muddy work? For you, gladly, darling.",
+"I've lived alone in the woods. Working for two is lovely."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I find wild strawberries, they're for our cake.",
+"I'll read the tracks. You write the guest list.",
+"Don't worry. I've lived through winters just to meet you."
+],
+"Given a relic | They get it to wear or use": [
+"I've always lived out of a pack. Now we own things!",
+"I'd carry this through a swamp for you, darling."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I trap and forage. I could feed a family of six!"
+],
+"You look in on them | On their own page": [
+"Two swans flew over, then you came. It's a sign!",
+"Would you live in a cabin? With me, I mean.",
+"I've picked our spot. There's a stream and blackberries."
+],
+"Everyday remark | Now and then, in the fort": [
+"Wolves choose one mate for life. Sensible animals.",
+"I found white heather. That's my bouquet settled."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You want me providing for us already? Yes!",
+"I'll put the softest fur aside for our cradle.",
+"I accept! The work, too!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll look out for a good valley for our house.",
+"If I'm lost, follow my marks. Bring a ring!",
+"I've got my snares. Can I have a goodbye kiss?"
+],
+"Given a relic | They get it to wear or use": [
+"Kingfishers bring gifts when they court. Are you courting?",
+"I'll wrap it in rabbit fur until we've got a house."
+]
+}
+},
+"Melee: Two-handed heavy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight with both hands. You can have one, forever."
+],
+"You look in on them | On their own page": [
+"Do you like big dogs? We'd need a big dog.",
+"I was practising my vows. You heard nothing.",
+"Everyone asks me to lift things. Ask me something else, beloved."
+],
+"Everyday remark | Now and then, in the fort": [
+"Would a smaller weapon look better in our portrait?",
+"I split the training post. I was thinking of our cake."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If anyone asks out there, I'm taken.",
+"Do your parents live that way? I'd like their blessing.",
+"I'll hit hard and hurry back. We've got invitations to write."
+],
+"Given a relic | They get it to wear or use": [
+"You trust these clumsy hands? Then trust them with yours.",
+"Oh! I haven't got your engagement present ready yet!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can flatten a shield. Are you spoken for?"
+],
+"You look in on them | On their own page": [
+"May I lift you? It's for the threshold, later.",
+"They say I'd frighten off suitors. Yet here you are!",
+"You visited! I'll remember this for our grandchildren."
+],
+"Everyday remark | Now and then, in the fort": [
+"I swing better when I hum the bridal march.",
+"Both hands full of weapon. Where does the bouquet go?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Nobody's knocking me down before our honeymoon!",
+"Give me a ribbon for my weapon. Sweethearts do that!",
+"I can swing this all day. Imagine me carrying our twins!"
+],
+"Given a relic | They get it to wear or use": [
+"It's going over our fireplace. We'll have a fireplace.",
+"I'll hold it gently. It's practice for the baby."
+]
+}
+},
+"Melee: Two-handed graceful": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My weapon kept leaning towards your gate. It's fate, isn't it?"
+],
+"You look in on them | On their own page": [
+"Say my name the way you'd say it at the altar.",
+"Should we have musicians, or just one good fiddler?",
+"They tease me for sighing. I've got good reason, beloved."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two hands on one hilt. We'd cut the cake like that.",
+"Quick feet matter. People throw rice, you know."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll fight beautifully. People will ask who my beloved is.",
+"You chose me! Say it again, with guests watching.",
+"Write to me, darling. Two words would do. I do."
+],
+"Given a relic | They get it to wear or use": [
+"Is this how you ask? Then yes, yes, yes!",
+"My sword hand's shaking. You do this to me, beloved."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I practise my turns for battle, and for our wedding dance."
+],
+"You look in on them | On their own page": [
+"Do you waltz? We'll have to open the dancing.",
+"Walk beside me a moment. Oh, we match!",
+"This seat's yours. For good, if you like."
+],
+"Everyday remark | Now and then, in the fort": [
+"I stopped my spin facing two doves. That's a sign.",
+"I'm working on a turn that suits a veil."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Save me the first dance. I'll be back for it.",
+"My blade's ready. Kiss me for luck, beloved?",
+"I won't let them scratch my ring finger."
+],
+"Given a relic | They get it to wear or use": [
+"You went down on one knee! No? It felt like it.",
+"I'll dance with it on our anniversary."
+]
+}
+},
+"Melee: Polearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I carry a spear. I'd carry your shopping too, always."
+],
+"You look in on them | On their own page": [
+"Twins would be fine by me. Just so you know.",
+"The others have a bet on us. I said summer.",
+"You walked in on your left foot. That's a son!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Spear drill puts us in pairs. I do like pairs.",
+"My spear won't fit through doors. Our house needs taller ones."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Don't choose the cake without me!",
+"My pike's ready. I'm not. I miss you already, sweetheart.",
+"I'll be careful. I promised you forever, didn't I?"
+],
+"Given a relic | They get it to wear or use": [
+"Did you ask anyone's blessing before giving me this?",
+"Is this for our home? You've been thinking of our home!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a spearwoman, and I believe in love at first sight!"
+],
+"You look in on them | On their own page": [
+"Nobody gets this close to me. Shall we get engaged?",
+"I've been thinking about our garden gate. Blue?",
+"You! My heart said it would be you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two crossed spears make an arch. Imagine walking under it!",
+"I carved two initials on my spear. Guess whose."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Walk me to the gate? Arm in arm?",
+"Don't worry, darling. They can't reach me past the spear.",
+"My spear's sharp. Start planning our honeymoon without me."
+],
+"Given a relic | They get it to wear or use": [
+"You chose this for me? What shall we call our eldest?",
+"Our grandchildren will fight over who gets this."
+]
+}
+},
+"Melee: Weapon and shield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight with a shield. Is spring too soon for us?"
+],
+"You look in on them | On their own page": [
+"Does my shield scare you? It can live in our shed.",
+"You came! Quick, what's our song going to be?",
+"I'd block anything for you. Even your awful cousins."
+],
+"Everyday remark | Now and then, in the fort": [
+"A shield would make a good cradle. I've measured.",
+"Both our names would fit on my shield."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Shield's on. Kiss me goodbye? Too soon?",
+"Keep the spring free! I'm coming back in one piece.",
+"You picked me! Do it again at the altar."
+],
+"Given a relic | They get it to wear or use": [
+"A present! So we're engaged. I'll guard it.",
+"Our eldest gets this. The youngest can have my shield."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"You looked at my shield, then at me. It's fate!"
+],
+"You look in on them | On their own page": [
+"You came to see me! Do we tell everyone now?",
+"Do you snore? I can sleep behind my shield.",
+"I've chosen a name for our eldest. Want to hear?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I've caught four bouquets on this shield. Four!",
+"I saw a shield with two swans on it. A sign!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You chose me! My shield and I accept.",
+"Wait for me. Don't marry anybody quicker!",
+"Will you wave until you can't see my shield?"
+],
+"Given a relic | They get it to wear or use": [
+"You're giving me this? Yes! I do!",
+"My shield's got a rival now. Oh, darling, it's lovely."
+]
+}
+},
+"Melee: Dual wield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight with a weapon either side. The middle's yours."
+],
+"You look in on them | On their own page": [
+"Do you dance? I've got the footwork for our first waltz.",
+"I named my weapons after us. You're the left one.",
+"Would you like a big wedding? I can't do small."
+],
+"Everyday remark | Now and then, in the fort": [
+"I could rock two cradles at once. I've practised.",
+"Twins would suit me. I do everything in twos."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll strike twice as fast and be home for supper, darling.",
+"Choose the cake while I'm gone. Two layers, please.",
+"Learn our first dance. My hands are free after this job."
+],
+"Given a relic | They get it to wear or use": [
+"You gave me this. Now I owe you a house.",
+"For me? Then it's settled. I'll write the invitations."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've a weapon for each hand, and no ring on either."
+],
+"You look in on them | On their own page": [
+"I can sign your surname with either hand now.",
+"Do you sleep on the left? I'm strong on both sides.",
+"Stay a while. We've a whole life to plan."
+],
+"Everyday remark | Now and then, in the fort": [
+"I crossed my weapons and they made a roof. Our roof!",
+"I named my weapons after a couple. They've never quarrelled since."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I see two magpies out there, we're setting a date.",
+"Yes, darling! Anything, darling!",
+"Dream about me tonight. Tell me how many children we had."
+],
+"Given a relic | They get it to wear or use": [
+"You gave me this! Our daughter will want it someday.",
+"This is better than a ring! Is there a ring?"
+]
+}
+},
+"Melee: Single weapon": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One weapon's enough for me. So is one sweetheart. Hello!"
+],
+"You look in on them | On their own page": [
+"Would you mind my weapon over our fireplace?",
+"I've kept one weapon for years. I'm the faithful sort.",
+"Take my free arm. Let's practise walking down the aisle."
+],
+"Everyday remark | Now and then, in the fort": [
+"I practised my lunge. It ends on one knee.",
+"A free arm is for carrying the baby. Obviously."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My free arm's bringing you flowers. Which ones?",
+"I'll go! Shall I look at cottages on the way?",
+"One weapon, one kiss for luck, and I'm off. Well?"
+],
+"Given a relic | They get it to wear or use": [
+"I'll carry it in my free arm, like our firstborn.",
+"Other duellists get flowers. I get a future!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight with one weapon. Would your mother like me?"
+],
+"You look in on them | On their own page": [
+"I've put my weapon away. Talk to me about our garden.",
+"Shall we grow old here, or by the sea?",
+"You came by! I'd wished for it. We're fated!"
+],
+"Everyday remark | Now and then, in the fort": [
+"My ring finger itched all through practice. It's a sign!",
+"Everyone I trained with is married. I've got a lovely lunge."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll write you a letter. You'll want it when we're old.",
+"My weapon's ready. Will your answer be, when I'm back?",
+"Don't fret. I'll come back and marry you."
+],
+"Given a relic | They get it to wear or use": [
+"Give it to my left hand. That's the one for rings.",
+"For me? Let's get married!"
+]
+}
+},
+"Melee: Unarmed": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I throw grown fighters for a living. You, I'd carry."
+],
+"You look in on them | On their own page": [
+"Feel that arm. Three children could swing from it.",
+"My knuckles always heal by spring. Let's say spring.",
+"I'd never throw you. Only the bouquet."
+],
+"Everyday remark | Now and then, in the fort": [
+"I carried a grain sack over the doorstep. For practice.",
+"My throws are getting gentler. I must be ready for fatherhood."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll guard my face. We've a wedding portrait to sit for.",
+"Three good throws, then home to you!",
+"Off I go. Will you practise missing me?"
+],
+"Given a relic | They get it to wear or use": [
+"Our first thing for the house!",
+"See how gently I'm holding it? I'd be a good father."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I wrestle a bit. Is your family the hugging kind?"
+],
+"You look in on them | On their own page": [
+"My knuckles are swollen. Will the ring still fit?",
+"Is tomorrow too soon to marry me?",
+"Stay until I'm asleep. I want to get used to us."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've a good firm grip. It's wasted without someone to hold.",
+"My sparring partner got engaged. Everyone I punch gets engaged!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll mind my ring finger when I punch. Promise!",
+"Wait up for me. We haven't settled the baby's name.",
+"If they ask, I'm fighting for my future spouse. That's you."
+],
+"Given a relic | They get it to wear or use": [
+"I had bare fists and no dowry. Now there's this!",
+"Are you proposing? This feels like proposing."
+]
+}
+},
+"Melee: Natural weapons": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I brought no weapon, only myself. Will you have me?"
+],
+"You look in on them | On their own page": [
+"Will you tie a ribbon on me? For the wedding.",
+"You never flinch at me. Let's set a date.",
+"Is your bed wide? I fight a bit in my sleep."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nobody ever hands me the baby. I'd be so careful.",
+"I'm keeping my weapons nice for the wedding day."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I'm late, start on the guest list.",
+"Whoever I meet, I'll say I'm spoken for.",
+"I'll frighten them, then hurry home to you. Leave a candle?"
+],
+"Given a relic | They get it to wear or use": [
+"Where shall we keep it, out of the children's reach?",
+"I won't put one scratch on it. Or on you, darling."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm the weapon. I'm also very good at cuddling. Marry me?"
+],
+"You look in on them | On their own page": [
+"I'm only sharp at the edges. Sit by me, darling.",
+"Did you dream of me? I dreamt of our anniversary.",
+"You can touch the sharp bits. We're practically engaged."
+],
+"Everyday remark | Now and then, in the fort": [
+"They said I'd only ever marry a bear. How rude.",
+"I've torn every veil I've tried on. I'll go without."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm sharp and ready. Say you'll marry me after?",
+"I'm going! Look after our future, darling.",
+"My mind's on our cradle. Heaven help whoever's in my way!"
+],
+"Given a relic | They get it to wear or use": [
+"You trust me near something this old? Marry me!",
+"Is this from your family? Am I in the family?"
+]
+}
+},
+"Melee: Beast form": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a beast in battle, truly. Would your family mind?"
+],
+"You look in on them | On their own page": [
+"Stay a while. Forty years, say.",
+"Do you mind paw prints? I'm planning our hallway floor.",
+"I've been practising my vows. The growl's nearly gone."
+],
+"Everyday remark | Now and then, in the fort": [
+"Fathers always ask about my claws before my wages.",
+"As a beast, I could carry three toddlers. Easily."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Think about names for the twins. I'm off!",
+"Pack me a lunch? Just once, like a spouse.",
+"If I come back furry, will you still take my arm?"
+],
+"Given a relic | They get it to wear or use": [
+"I accept! Oh. You only meant this.",
+"The beast would bury it. I'm saving it for our grandchildren."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My beast sniffed the air and ran here. She's chosen you!"
+],
+"You look in on them | On their own page": [
+"Could you love a wife who sheds?",
+"Sit closer. The beast in me likes you too.",
+"I've been practising our first dance. On two legs."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody scratched behind my ear once. I nearly proposed.",
+"Would a beast be allowed at the top table?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You picked me! Let's get married when I'm back!",
+"Even with fangs, I'm still your bride. Remember that.",
+"Choose a cake while I'm out biting people."
+],
+"Given a relic | They get it to wear or use": [
+"I've torn up everything I owned. This, I'm growing old with.",
+"Can our bedroom fit this and my beast?"
+]
+}
+},
+"Melee: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I hit people with this. Would your parents mind?"
+],
+"You look in on them | On their own page": [
+"Blue curtains or yellow? For our bedroom, I mean.",
+"Would you hang my weapon over our hearth, or our bed?",
+"You came to see me! Are we courting now?"
+],
+"Everyday remark | Now and then, in the fort": [
+"One day I'll hang my weapon over our own front door.",
+"A stranger smiled at my weapon today. Love's in the air!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes, dear! Oh, that felt natural.",
+"If I pass a nice cottage, I'll ask the price.",
+"Will you miss me by supper? A husband likes to know."
+],
+"Given a relic | They get it to wear or use": [
+"Is it a dowry? I'd have taken you without one!",
+"You chose it for me? I need a minute, darling."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Everyone stares at my weapon. You looked at me. I'm yours!"
+],
+"You look in on them | On their own page": [
+"You came! Shall we go over the guest list?",
+"Come and meet my weapon properly. It's invited to the ceremony.",
+"Stop staring at my weapon and help me choose a month."
+],
+"Everyday remark | Now and then, in the fort": [
+"I could cut our cake with my weapon. Slowly.",
+"They said my weapon would scare off suitors. Did it?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll hit them hard and think of our cottage.",
+"Will you wait for me? Say it like a vow.",
+"My odd weapon and I accept. I do!"
+],
+"Given a relic | They get it to wear or use": [
+"First my weapon, now this. Our house will be so interesting.",
+"This and my silly weapon! Our children will have such stories."
+]
+}
+},
+"Ranged: Bow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I shot an arrow and followed it here. Hello, darling!"
+],
+"You look in on them | On their own page": [
+"Darling! Sorry. It slipped out.",
+"Goose at midwinter, I think. I'll shoot it, you carve.",
+"I dreamt we had a porch. You were old and lovely."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've carved a tiny bow. It's for nobody yet.",
+"Two doves sat on my target. I couldn't shoot after that."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Your surname or mine? Decide while I'm out!",
+"Did you see how calmly I took that? Very fatherly.",
+"Quiver's full, and so is my heart. Goodbye, dearest!"
+],
+"Given a relic | They get it to wear or use": [
+"It can live with my bow until we've a proper cupboard.",
+"I'd swap my best bow for it. Never you, though."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you need an archer? Or a bride? I'm both."
+],
+"You look in on them | On their own page": [
+"I knew your footsteps. Wives do.",
+"Stay. I'll teach you the bow, and we'll grow old.",
+"Should our eldest learn the bow, or the harp?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I missed a shot today. I was naming our second daughter.",
+"Every archer I trained with is a bride by now."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Parting already? We haven't agreed on the flowers!",
+"Quick, a kiss for my bow arm!",
+"Wave me off. I'll look back until you're tiny."
+],
+"Given a relic | They get it to wear or use": [
+"It's perfect! What shall I give you at the altar?",
+"My heart's humming like a bowstring. Yes!"
+]
+}
+},
+"Ranged: Crossbow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My crossbow stops knights. You've just stopped me."
+],
+"You look in on them | On their own page": [
+"I've planned our kitchen. My crossbow has its own hook.",
+"You work too hard. When we're married, you'll have naps.",
+"Does autumn suit you? The bolts can wait. I can't."
+],
+"Everyday remark | Now and then, in the fort": [
+"Winding a crossbow's good for the arms. Babies get heavy.",
+"They tease me for humming wedding marches while I load."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've got my crossbow. You've got my heart. Careful with it!",
+"If I'm late, don't give away my chair beside you.",
+"I'll have a question for you when I'm back. Practise yes."
+],
+"Given a relic | They get it to wear or use": [
+"It's so old! We'll get that old together.",
+"It gets my crossbow's good blanket. We'll buy another, dear."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you like patient women? I shoot a crossbow."
+],
+"You look in on them | On their own page": [
+"I always think of you while I wind my crossbow.",
+"Come in, love. Have you asked your parents yet?",
+"Do you snore? I'd like to be prepared."
+],
+"Everyday remark | Now and then, in the fort": [
+"My crossbow creaks like a cradle. Isn't that sweet?",
+"I only load one bolt at a time. I'm very faithful."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will you write to me? Something soft?",
+"Crossbow's coming. So is my list of baby names.",
+"Don't you dare get engaged while I'm gone!"
+],
+"Given a relic | They get it to wear or use": [
+"Oh! I must sit down. The answer's yes.",
+"It's so beautiful! Did you ask my brother's blessing first?"
+]
+}
+},
+"Ranged: Throwing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a thrower by trade and a husband at heart."
+],
+"You look in on them | On their own page": [
+"My aim goes when you walk in. Isn't that lovely?",
+"Can you dance? I throw well, but I tread on toes.",
+"I was missing you. We'll be one of those couples."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've carved our initials on my target. I aim around them.",
+"Toddlers throw everything, I hear. Mine will have good form."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? I do! I mean, I'll go.",
+"I'll throw straight and hurry back. We've a cottage to find.",
+"Which month suits you? Think it over while I'm throwing things."
+],
+"Given a relic | They get it to wear or use": [
+"I'd never throw it, not even in our worst quarrel.",
+"We can dust it together on Sundays, dear."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I throw blades. Imagine me with a bouquet!"
+],
+"You look in on them | On their own page": [
+"May I call you dearest yet?",
+"Throw a few with me sometime? We could call it courting.",
+"You came by! Old couples do that, you know."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've caught every bouquet since I was twenty. Good arm.",
+"Our guests should throw rice properly. I'll give lessons."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Goodbye, my love! Too soon?",
+"Stand at the gate and wave, like spouses do.",
+"One more job to practise my throw. Then it's the bouquet!"
+],
+"Given a relic | They get it to wear or use": [
+"This isn't for throwing. It's for our mantelpiece.",
+"I've dreamt of this moment! You were kneeling, though."
+]
+}
+},
+"Ranged: Firearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"You didn't flinch at my gun. When's our engagement?"
+],
+"You look in on them | On their own page": [
+"Say it again, louder. Was it a proposal?",
+"Our fireplace needs a gun above it. Mine, say?",
+"Sit with me. My ears are still humming your name."
+],
+"Everyday remark | Now and then, in the fort": [
+"Do babies sleep through gunfire? Somebody must know.",
+"I'd fire the salute at my own ceremony. Twice!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Put my pay aside, please. It's for our cottage.",
+"You're sending your future husband? Then I'll shoot very carefully.",
+"My ears ring after I shoot. Now I'll hear our bells!"
+],
+"Given a relic | They get it to wear or use": [
+"I'm steady with a gun. Look at my hands now, darling!",
+"I'll stop smoking up the rooms. We own nice things now."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I shoot from far away, but I'd live very close."
+],
+"You look in on them | On their own page": [
+"Would you mind a bride who's a little deaf?",
+"I've been thinking about our cottage. No near neighbours, for the gun.",
+"What song do you like? It's for our dance."
+],
+"Everyday remark | Now and then, in the fort": [
+"They say my gun scares suitors off. Only the wrong ones!",
+"Two shots, one hole. Now that's a couple."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll aim well. I've a honeymoon to come home to.",
+"Good, more pay! Our children will need shoes.",
+"Don't say you love me yet. My aim will go!"
+],
+"Given a relic | They get it to wear or use": [
+"For me? Yes! I mean, thank you. No, I mean yes!",
+"This goes in our front room. I've decided."
+]
+}
+},
+"Ranged: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight with this odd thing. Will your parents mind?"
+],
+"You look in on them | On their own page": [
+"I tried your name after mine. It fits!",
+"Shall I teach you my trick? Couples need a hobby.",
+"Would you still introduce me proudly? Even with this thing?"
+],
+"Everyday remark | Now and then, in the fort": [
+"They told me, get a sword, then a wife. I got neither.",
+"Somebody giggled at my aim. They're off the guest list."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If they laugh at me, I'll think of our garden.",
+"Keep the seat beside yours. I'll hit things and hurry back.",
+"I hit what I aim for. I'm aiming for autumn, darling."
+],
+"Given a relic | They get it to wear or use": [
+"It goes on our shelf, beside my funny old thing.",
+"I've nothing so fine to give you. Would a husband do?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I never miss with this odd thing. And I've found you!"
+],
+"You look in on them | On their own page": [
+"Would you carry my weapon for me? In public? That's serious.",
+"Big party or small one? I'm only asking.",
+"I've been told I'm too odd for a bride. Am I?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I've practised throwing the bouquet. I can choose who gets it.",
+"Suitors only ask about my weapon. Ask me about honeymoons!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Kiss my weapon for luck. Or me. Me's better.",
+"If I hit everything, can we tell people about us?",
+"I'll keep my distance from them. Never from you, dearest!"
+],
+"Given a relic | They get it to wear or use": [
+"You chose this for me? Then you've chosen me.",
+"It's odd and I'm odd. We'll all be so happy."
+]
+}
+},
+"Magic: Fire": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My flames jumped when I saw you. It's a sign!"
+],
+"You look in on them | On their own page": [
+"Is it you? My palms went hot. They always know.",
+"I've thought of a name. Ember, if it's a girl.",
+"Stay a bit. I'll keep my fire low for you."
+],
+"Everyday remark | Now and then, in the fort": [
+"The flame leaned left. That means a spring ceremony.",
+"Oh no. I've burnt the guest list."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Are you testing me as a husband? I'll blaze!",
+"My fire's ready. Is there a goodbye kiss?",
+"Leave our hearth unlit. I want to light it myself, darling."
+],
+"Given a relic | They get it to wear or use": [
+"Every anniversary, I'll light a candle beside it.",
+"Let's save it for our eldest. Well away from my flames."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I fight with fire. I'd keep you warm for fifty winters."
+],
+"You look in on them | On their own page": [
+"They say I'm dangerous, and you still came. It's serious!",
+"Candles down the aisle, or torches? I can do both.",
+"I could heat your supper for the next fifty years."
+],
+"Everyday remark | Now and then, in the fort": [
+"Everybody brings me their cold tea. I want one person's, forever.",
+"Two sparks, side by side. I knew it!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will you miss me? My fire's better if you do.",
+"I'm going! You think about where we'll live.",
+"Leave a light in the window for your future wife."
+],
+"Given a relic | They get it to wear or use": [
+"My face is hotter than my hands. Is this a betrothal gift?",
+"I promise not to singe it. I promise you everything, actually."
+]
+}
+},
+"Magic: Frost": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"You spoke, and my ice went soft. Please take me in."
+],
+"You look in on them | On their own page": [
+"Blow on my fingers, would you? Couples do that.",
+"I frosted our initials on a cup. They've melted now.",
+"Could you share a blanket with a frost mage? For years?"
+],
+"Everyday remark | Now and then, in the fort": [
+"With my ice, the cake would keep till our anniversary.",
+"They said frost mages stay bachelors. Not this one!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Keep the chair beside yours warm. I never can.",
+"If anyone flirts with me, I'll frost over. Promise.",
+"Shall I bring you a snowflake? Mine don't melt on the way."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody touches it before our silver anniversary.",
+"So we're betrothed? I'll try not to frost it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make ice. Could we have a house with a pond?"
+],
+"You look in on them | On their own page": [
+"Would my cold feet in bed bother you? Think carefully.",
+"You came, and I stopped shivering. That means something.",
+"Don't go. We haven't settled on a honeymoon."
+],
+"Everyday remark | Now and then, in the fort": [
+"I could freeze a bouquet. The roses would last for years.",
+"They call me an ice queen. I've already chosen my flowers!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Does it snow there? We might want to go back together.",
+"Hold my hand a moment. I'll take the warmth along.",
+"I'll be quick with my ice. We've guests to invite."
+],
+"Given a relic | They get it to wear or use": [
+"It'll stand where our guests can see it.",
+"My hands are so cold. Hold it with me?"
+]
+}
+},
+"Magic: Lightning": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I followed a storm, and it stopped at you. Let me stay!"
+],
+"You look in on them | On their own page": [
+"The hairs on my arm stood up. It's you!",
+"Do storms scare you? You could hold on to me.",
+"Our roof will need a lightning rod. Sorry in advance."
+],
+"Everyday remark | Now and then, in the fort": [
+"Can babies be born sparky? I must ask a healer.",
+"People step back when I sneeze. The right one won't."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If you see a flash, that's me saying goodnight.",
+"Yes! Ask me anything, it's always yes.",
+"I'll strike quickly. I've got our seating to plan."
+],
+"Given a relic | They get it to wear or use": [
+"I'm tingling, and it isn't my magic. I accept!",
+"I'll practise holding it gently. Babies are next."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I call lightning, and it's never struck me like this!"
+],
+"You look in on them | On their own page": [
+"Hello, my dearest. May I call you that yet?",
+"I'm told I rush things. How's next week for you?",
+"Where should we grow old? I'd like a hill with storms."
+],
+"Everyday remark | Now and then, in the fort": [
+"Lightning hit the same tree twice. It just knew, like me.",
+"My dance partners get a little shock. The one will come back."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My lightning's ready. I've been practising my vows, too.",
+"Is it pretty there? I'm still choosing our honeymoon.",
+"Tell me you'll worry. Couples do."
+],
+"Given a relic | They get it to wear or use": [
+"If it thunders tonight, that's the sky approving of this.",
+"No sparks near this. It's for our house."
+]
+}
+},
+"Magic: Dark": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I throw curses. I'd make somebody a very gentle husband."
+],
+"You look in on them | On their own page": [
+"Sit close. Dark magic leaves my hands so cold.",
+"I was planning our evenings. They're lovely and dark.",
+"My shadow's been practising how to bow to your parents."
+],
+"Everyday remark | Now and then, in the fort": [
+"Fathers bolt the door on dark mages. I brought flowers!",
+"Black candles can be romantic. I'll prove it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You chose me! Shadows, did you hear? We're practically engaged!",
+"My shadow's coming with me. My heart's staying here.",
+"Dark roads used to suit me. Now I want a family."
+],
+"Given a relic | They get it to wear or use": [
+"I'd curse anybody who took this from our house.",
+"My shadow's hugging it. Can I hug you?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a dark mage. Are you spoken for?"
+],
+"You look in on them | On their own page": [
+"I'd never curse your mother. I've decided.",
+"Could you sleep with shadows in the house?",
+"You came! My shadow said you would."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'm teaching my shadow to carry a ring.",
+"People expect dark mages to end up alone. Not me!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Shadows, behave. This is for our future house.",
+"I'll curse them quickly. We've got so much to plan.",
+"Nobody's ever waited for a dark mage. Will you be first?"
+],
+"Given a relic | They get it to wear or use": [
+"If it's haunted, the ghost can come to the ceremony.",
+"They said nobody courts a woman with curses. Look at us!"
+]
+}
+},
+"Magic: Elemental": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I work stone and storm. I could build us a house."
+],
+"You look in on them | On their own page": [
+"Do you sleep hot or cold? I can do both.",
+"Snow or sunshine for the wedding? I can manage either.",
+"The air went warm. I knew it was you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Ice flowers! I could make a whole bouquet.",
+"My brother says I fall in love like lightning. He's right."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do I get a goodbye kiss? The wind's not looking.",
+"If you see lightning tonight, that's me missing you.",
+"When I'm back, let's look at cottages. Stone ones."
+],
+"Given a relic | They get it to wear or use": [
+"This belongs over a hearth. Ours, maybe?",
+"Fifty years from now, I'll still be dusting this for you."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I asked my fire about you. It leapt! When's our wedding?"
+],
+"You look in on them | On their own page": [
+"Do you like rain on a roof? Our roof?",
+"Stone's patient. I'm not. Which month suits you?",
+"I asked the wind about us. It didn't say no."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've asked the sky for one dry day in spring.",
+"They call me stormy. I'd be a very calm wife."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! Too quick? The lightning's excited as well.",
+"I'll freeze them. You think about names.",
+"Stand at the gate. I'll send you a warm wind."
+],
+"Given a relic | They get it to wear or use": [
+"You gave me this! Sorry, I've made a breeze.",
+"Is it a proposal? I'd calm any storm for one."
+]
+}
+},
+"Magic: Blood": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I cut my hand for magic. Would you hold it?"
+],
+"You look in on them | On their own page": [
+"Feel my wrist. It does that whenever you visit.",
+"Do you faint at blood? We should know before the wedding.",
+"Would you learn to tie my bandages? For our old age."
+],
+"Everyday remark | Now and then, in the fort": [
+"My thumb bled in a heart shape! That's a sign.",
+"Other suitors bring flowers. I always turn up in bandages."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will you wait up? I'll come back pale, but yours.",
+"I'll be careful with my blood. We've a wedding to dance at.",
+"Learn to tie a bandage while I'm gone. Couples do that."
+],
+"Given a relic | They get it to wear or use": [
+"Put your hand on it too. There. That's us settled.",
+"My blood jumped when I touched it. It approves of us!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I cast with my blood, and it's racing. It's you!"
+],
+"You look in on them | On their own page": [
+"You checked on me! Spouses do that.",
+"My heart's so loud. Blood mages can't hide it.",
+"Give me your hand. No spell, just holding."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'm eating more liver. I plan to grow old with somebody.",
+"They said blood magic frightens off suitors. Does it?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Kiss my fingers for luck? Just the sore ones.",
+"You want my magic? Take my hand as well.",
+"Every drop I spend out there is for our little house."
+],
+"Given a relic | They get it to wear or use": [
+"For me? I'd sign our papers in blood today.",
+"Whose family had this before? It's in ours now."
+]
+}
+},
+"Magic: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My magic's peculiar, but I'm very serious about settling down."
+],
+"You look in on them | On their own page": [
+"Would you help me practise? Couples should share things.",
+"I've done our seating plan. My old teachers sit outside.",
+"Does magic at breakfast bother you? Be honest, it's for life."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody clapped at my magic once. I nearly proposed.",
+"I need a spell that makes in-laws laugh."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Watch for me at the gate? Husbands like that.",
+"I'll go! My magic's all giddy. It knows about us.",
+"If I do well, can I move my things in?"
+],
+"Given a relic | They get it to wear or use": [
+"It's as strange as me. So you do like strange!",
+"Let's put it where we'll both see it every evening."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I do strange magic. Will your parents mind?"
+],
+"You look in on them | On their own page": [
+"I've made a spell for two. Stand closer.",
+"Will you tell our children their mother's magic is normal?",
+"I can't explain my spells. Or why it's you."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'm saving my strangest spell for our first dance.",
+"My old teacher said nobody would have me. Ha!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You trust my odd magic? That's practically a proposal.",
+"If my magic goes strange out there, it's because I'm in love.",
+"My magic showed me a cradle this morning. I'll hurry back!"
+],
+"Given a relic | They get it to wear or use": [
+"Nobody gives the odd mage presents. Are we engaged?",
+"I'll invent a spell with it for our anniversary."
+]
+}
+},
+"Spirit: Fae": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I come with fairies. Did you want a big family?"
+],
+"You look in on them | On their own page": [
+"I'll teach the fairies to knock, once we're living together.",
+"The fairies and I were practising our vows. They giggle.",
+"Do you like small houses? The fairies found us a mushroom."
+],
+"Everyday remark | Now and then, in the fort": [
+"A fairy sat on my shoulder and sighed. Love's coming!",
+"I can get six fairies to bed. I'm ready for fatherhood."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If a fairy comes back early, it's carrying my love.",
+"I've told the fairies I'm a family man now. Nothing reckless.",
+"Me? The fairies are already humming our wedding march!"
+],
+"Given a relic | They get it to wear or use": [
+"What present can I give back? Would I do?",
+"The fairies gasped. They think it's a betrothal gift. Is it?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My fairies want a present for helping. A wedding would do!"
+],
+"You look in on them | On their own page": [
+"Stand still. A fairy's measuring you for something. It's a surprise.",
+"Shh, the fairies are arguing over who carries my train.",
+"Oh, sweetheart! The fairies have been guessing our wedding day."
+],
+"Everyday remark | Now and then, in the fort": [
+"I told the fairies your name. They giggled all night.",
+"Fairies charge extra for petals. I've asked."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You chose us! One fairy's already crying happy tears.",
+"I'm leaving you one fairy. Tell it your favourite names.",
+"Fairies, coats on! The sooner we go, the sooner we're engaged."
+],
+"Given a relic | They get it to wear or use": [
+"Now I owe you a present. Fairy rules. Dinner?",
+"The fairies can't have it. It's for our eldest."
+]
+}
+},
+"Spirit: Holy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My holy light went pink when you said hello!"
+],
+"You look in on them | On their own page": [
+"Would you like a morning ceremony? The light's softest then.",
+"I prayed for somebody kind, and here you are.",
+"Pray with me? Couples do."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've slipped my vows into the evening prayer. Nobody noticed.",
+"When I bless a couple, I take notes for later."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Look for a glow at dusk. That's me, missing you.",
+"You chose me, with the holy light watching!",
+"Pray for me, dearest. I'll be praying for us."
+],
+"Given a relic | They get it to wear or use": [
+"I'll bless it for our grandchildren.",
+"From you? The light and I both say yes!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've blessed so many brides. Take me in, I'm next!"
+],
+"You look in on them | On their own page": [
+"I'd just prayed for you. It's a sign!",
+"Kneel beside me a moment. I'm practising how it feels.",
+"Shall we name our eldest after a saint?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Every bride I bless tells me I'm next.",
+"I've asked heaven for a date. Early summer, please."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me bless you first. Give me your ring hand.",
+"If the light shines on my road, we're engaged!",
+"I'll pray hard and hurry home, darling."
+],
+"Given a relic | They get it to wear or use": [
+"Let me bless it. Then it's properly ours.",
+"Heaven, did you see? They gave me this!"
+]
+}
+},
+"Spirit: Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"The birds sent me to this gate. They meant you!"
+],
+"You look in on them | On their own page": [
+"The willow wants to know when we're moving in together.",
+"Do you like apples? I'm planning our orchard.",
+"You came to see me! The sparrows will talk."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've asked the frogs to sing at the reception.",
+"The oaks say I'm rushing things. I've only picked the month."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If a robin visits you, it's from me. Answer it!",
+"The trees out there will hear all about you.",
+"You picked me! Oh, the birds must sing for us."
+],
+"Given a relic | They get it to wear or use": [
+"Even the tree spirits gasped. You're proposing, aren't you?",
+"It'll live in our cottage, where the birds can see."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I talk with trees. May I tell them we're engaged?"
+],
+"You look in on them | On their own page": [
+"Daughters named after flowers, or after rivers?",
+"I told the river you're my intended. Was that too soon?",
+"Even the ivy leans towards you. Let's get married!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Two acorns on one stem! I'm telling everyone.",
+"I planted a tree for the cradle. They take ages."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Pick me a flower before I go? Any flower.",
+"The spirits will help me. Then let's get married!",
+"Talk to the trees while I'm gone. They're nearly your in-laws!"
+],
+"Given a relic | They get it to wear or use": [
+"I dreamed the spirits brought me this. And you!",
+"You gave me this! Quick, which tree do we marry under?"
+]
+}
+},
+"Spirit: Faith": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Could your fort use prayers? And a husband?"
+],
+"You look in on them | On their own page": [
+"My people's couples jump a fire together. Can you jump?",
+"Would you mind two ceremonies? My gods like their own.",
+"My gods say spring weddings last. Are you free?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Our men carry their sweethearts round the shrine. I've been practising.",
+"I've asked the hearth goddess for a house with two chairs."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My gods heard you choose me. It's nearly official!",
+"Light them a candle, dear. Ask for me back.",
+"Think about our honeymoon meanwhile. My gods like mountains."
+],
+"Given a relic | They get it to wear or use": [
+"I'll have this blessed before our wedding, dearest.",
+"A sign! I'd only prayed for a smile from you."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can bless your squad. And our cradle, later."
+],
+"You look in on them | On their own page": [
+"What are your gods like? The children should know both.",
+"Our marriage goddess is fussy. She hasn't complained about you!",
+"I prayed you'd visit. Next I'll pray for twins!"
+],
+"Everyday remark | Now and then, in the fort": [
+"The offering smoke went straight up. This year, then!",
+"All my friends back home are married. I've reminded the gods."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tie a red thread round my wrist. It's our custom, sweetheart.",
+"I'll pray for sunshine. For the job, and our wedding.",
+"The gods will return me. We've a date to set!"
+],
+"Given a relic | They get it to wear or use": [
+"Among my people, this makes us engaged!",
+"At home the bride gives something back. What would you like?"
+]
+}
+},
+"Spirit: Draconic": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"You opened the gate! I'll ask the dragons to bless us both."
+],
+"You look in on them | On their own page": [
+"Would you like a big hearth? I'd light it myself.",
+"Tell me, where would you build our nest?",
+"Would you mind a baby named after a dragon?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I can light forty candles in one breath. That's the aisle done.",
+"I could warm a baby's milk with one breath."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll burn a heart in the grass on my way back.",
+"You won't be widowed. I've got dragons with me!",
+"If I smell of smoke later, hug me anyway, dearest."
+],
+"Given a relic | They get it to wear or use": [
+"This is the start of our hoard. Yours and mine.",
+"So old! I bet a happy couple had it before."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Dragons choose once, for life. Hello! I've just chosen."
+],
+"You look in on them | On their own page": [
+"Would our children breathe fire? I'd like to be ready.",
+"Do you mind a wife who smokes a little when she's happy?",
+"Stay a while. I'm warmer with you here."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've stopped singeing the pillows. I'm ready to be married.",
+"I dreamed of two dragons in one cave. Soon, then!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Don't fret. Dragons fly home to their mates.",
+"Kiss my cheek first? It's only a little hot.",
+"One job, darling, and then let's get married!"
+],
+"Given a relic | They get it to wear or use": [
+"I'll breathe carefully round this. Our children will want it.",
+"It's warm in my hands already. The dragons approve of us!"
+]
+}
+},
+"Spirit: Animal companion": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My friend here never leaves my side. Would you?"
+],
+"You look in on them | On their own page": [
+"You came to see us! We're nearly a family already.",
+"Practise calling my friend here. You'll be doing it for years.",
+"My friend here will move over once you move in."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'm patient with my friend here. I'd be a patient father.",
+"My friend here yawns whenever I plan the honeymoon."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Wave until we're out of sight, darling! We'll both look back.",
+"Say you'll miss us. My friend here is listening.",
+"Picture us coming home to you, for years and years!"
+],
+"Given a relic | They get it to wear or use": [
+"My friend here likes it. Now we've got a family treasure.",
+"You shouldn't have! Now I must ask you properly."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My friend here likes you. Let's get married!"
+],
+"You look in on them | On their own page": [
+"Would my friend here be gentle with babies? I think so.",
+"Nobody else gets this near my friend here. Marry me!",
+"Sit between us, dear. Just like our wedding portrait!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Suitors used to run from my friend here. The right one won't.",
+"Flowers for my friend here? Or a ribbon? Weddings are hard."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"We fight better with somebody to come home to. You!",
+"We're not leaving without a kiss, sweetheart. One each!",
+"We'll look for a wedding spot on the way!"
+],
+"Given a relic | They get it to wear or use": [
+"Is this for both of us? Then marry us both!",
+"See, my friend? I said they'd propose!"
+]
+}
+},
+"Spirit: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I raise spirits. I'd raise children too, with you."
+],
+"You look in on them | On their own page": [
+"Do you snore, dearest? The spirits won't tell me.",
+"Try my name with yours. Say it out loud.",
+"What was your grandmother called? I'm thinking of our daughter."
+],
+"Everyday remark | Now and then, in the fort": [
+"Our children will inherit my funny spirit caller.",
+"A spirit called me a husband today. I nearly wept."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll ask the ghosts there what makes love last.",
+"Think about our cottage while I'm off calling spirits.",
+"If you miss me, talk. Some spirit will pass it on."
+],
+"Given a relic | They get it to wear or use": [
+"For me? The spirits must witness this. Say it again!",
+"I've nothing so old for you. Will my heart do?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My spirits described you exactly! Which side of the bed?"
+],
+"You look in on them | On their own page": [
+"The spirits knew your footsteps. So did I.",
+"Sit by me. The spirits want to meet my beloved.",
+"You missed me! It's a sign."
+],
+"Everyday remark | Now and then, in the fort": [
+"I asked the spirits for baby names. They're still arguing.",
+"Even ghosts ask about our anniversary."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll ask every spirit out there to bless us.",
+"Is the pay good? We'll need a bigger bed.",
+"Yes! I said yes to you! I'll fetch my spirit things."
+],
+"Given a relic | They get it to wear or use": [
+"A gift from you? Then it's official!",
+"It's old, like we'll be. Together!"
+]
+}
+},
+"Melee": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Rough work? I must mind my ring finger.",
+"I'll be tough all day and yours by supper.",
+"Fighting, me? I cry at weddings. I'll cry at ours."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I've caught every bouquet. I can handle a scuffle.",
+"Do hold my hand afterwards. It'll be sore.",
+"You trust my fists? Now trust me with your heart."
+]
+}
+},
+"Ranged": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Wave to me, darling! I'll spot you anywhere.",
+"I'd never miss an anniversary. I shan't miss here!",
+"A steady hand? Hold it and see, dearest."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'd rather gaze at you, but all right, dearest.",
+"Will you visit me at work? Couples do that.",
+"Keen eyes? I spotted you, didn't I? Let's choose a date."
+]
+}
+},
+"Magic": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"No love potions, dearest. I promise.",
+"Could magic make our rings glow? I'll find out.",
+"A little magic lamp for the nursery. I'll start there."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"If anything glows pink, it means us.",
+"Magic! Our children will be unbearable at school.",
+"What if my eyebrows go before our big day?"
+]
+}
+},
+"Spirit": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Kneeling? I've been practising that for you.",
+"Can I pray for twins, or is that greedy?",
+"I'll practise the blessing for new couples. Come and help."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll pray for us. Twice, in case.",
+"Old ladies at shrines always ask when I'm settling down. Soon!",
+"I'll find out which days are lucky for vows."
+]
+}
+}
+},
+"placeholder": [
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal"
+]
+}

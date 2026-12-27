@@ -1,0 +1,5472 @@
+{
+"voice": "thrall: Violent",
+"lines": {
+"orders/Put to bed hurt | A bed in the Infirmary": {
+"man": [
+"Tie me down and I'll break the bed.",
+"I can still stand! Look! Argh... damn it.",
+"Nobody wake me by hand. I swing."
+],
+"woman": [
+"Bed? I'm not done hitting!",
+"First healer who pokes me loses a tooth.",
+"It hurts. Don't look at me."
+]
+},
+"prestige/Tier 2 | Almost nobody knows them yet": {
+"man": [
+"Whoever laughs at this fort, send them over.",
+"I could kick that wall down. Fix it.",
+"One painting? That's it?"
+],
+"woman": [
+"Small fort. Everybody stands too close.",
+"Don't clap near my ear.",
+"I've wrecked bigger places than this."
+]
+},
+"prestige/Tier 3 | A few people nearby notice them": {
+"man": [
+"Let them come and look. I'm awake.",
+"My old neighbours always sent for the guards.",
+"Some stranger waved at me. I growled."
+],
+"woman": [
+"Neighbours. Keep them off my side.",
+"They noticed us? Let them worry.",
+"One stared over the wall. I stared harder."
+]
+},
+"prestige/Tier 4 | Their name is said in the nearest village": {
+"man": [
+"Who's the strongest in that village?",
+"Say our name nicely. Or run.",
+"Villages used to shout my name. Then throw stones."
+],
+"woman": [
+"What did the village say? Tell me exactly.",
+"If they spit after our name, tell me.",
+"My old village only whispered about me."
+]
+},
+"prestige/Tier 5 | The villages around know them by sight": {
+"man": [
+"Do they bolt the door when I pass?",
+"Know my face? Then keep back from it.",
+"Village lads always want a go. Fine."
+],
+"woman": [
+"Villagers see us and step aside. Good.",
+"Stop waving at them. They'll come closer.",
+"Some villager pointed at me. I'll remember that finger."
+]
+},
+"prestige/Tier 6 | People a day away recognise them": {
+"man": [
+"A day away? Did they hear me shouting?",
+"One day's march. Then I want a fight.",
+"Anyone out there got a problem? Fetch me."
+],
+"woman": [
+"A day's walk, and still no peace.",
+"Who told them? They live a day away!",
+"Take me out there. I'll walk in front."
+]
+},
+"prestige/Tier 7 | The whole district knows them": {
+"man": [
+"Every fair in this district threw me out.",
+"Who's the hardest man in the district? Bring him.",
+"Now they all know where I am. Good."
+],
+"woman": [
+"Somebody in this district still has my tooth.",
+"Every farm knows us? Even the dogs?",
+"Let the district come. One at a time."
+]
+},
+"prestige/Tier 8 | A good name: people trust them": {
+"man": [
+"Somebody robs them, I get the thief. Agreed?",
+"They trust us. Don't leave me alone with them.",
+"I never stole. I hit people. Tell them that."
+],
+"woman": [
+"Cheat these people and I'll bite you.",
+"Put me by their goods. Nobody'll touch them.",
+"They trust us? Nobody ever left me their baby."
+]
+},
+"prestige/Tier 9 | Respected": {
+"man": [
+"Nobody shoves us now. I keep waiting for it.",
+"They listen now. I don't even shout.",
+"Respect us, fine. Don't crowd me."
+],
+"woman": [
+"Respect? I used to punch people for that.",
+"Go on. Laugh at us now.",
+"They lower their voices now. Keep it that way."
+]
+},
+"prestige/Tier 10 | Popular": {
+"man": [
+"Somebody smiled at me. I nearly swung.",
+"No slapping my back. I'll slap harder.",
+"They like us? Keep them behind the gate."
+],
+"woman": [
+"They like us. Tell them no touching.",
+"Somebody's granny patted my arm. I let her.",
+"Waving at me? Stop it."
+]
+},
+"prestige/Tier 11 | Admired: others want to be like them": {
+"man": [
+"They want my place? Let them try.",
+"Who'd want to be me? Who?",
+"Want to be like us? Take a punch."
+],
+"woman": [
+"Don't copy me. I mean it.",
+"My temper? Nobody should want that.",
+"Want to be us? Sleep in my cell."
+]
+},
+"prestige/Tier 12 | People of rank deal with them": {
+"man": [
+"Does a lord hit back?",
+"If some noble insults you, nod at me.",
+"A lord's guard kicked me once. Is he coming?"
+],
+"woman": [
+"Tell their guards. No shoving.",
+"Don't make me curtsy. I'll bite.",
+"Some lord points at me, he loses a finger."
+]
+},
+"prestige/Tier 13 | Every town of the province knows them": {
+"man": [
+"Every town has a fighting pit. Take me.",
+"They all know us? Then who'll fight me?",
+"Some town still owes me a tooth."
+],
+"woman": [
+"Which town talks badly of us? Tell me.",
+"So many towns. All those elbows.",
+"Take me to the roughest town."
+]
+},
+"prestige/Tier 14 | Famous all over the kingdom": {
+"man": [
+"Where's the kingdom's champion? I'm waiting.",
+"Men used to bet against me. They've heard now.",
+"They'll all want to see me growl. No."
+],
+"woman": [
+"The whole kingdom! Stop shouting about it!",
+"Whoever sold me hears our name now.",
+"Every fighter in the kingdom will come. Let them."
+]
+},
+"prestige/Tier 15 | Celebrated wherever they go": {
+"man": [
+"Drums again. My fists go up by themselves.",
+"Cheering sounds like the pit. I hate it.",
+"Next parade, get me out the back. Quick."
+],
+"woman": [
+"No more garlands. I tore up the last one.",
+"Stop singing about us! My head's splitting.",
+"Who pinched my cheek out there? Who?"
+]
+},
+"prestige/Tier 16 | The great of the land praise them": {
+"man": [
+"They praised us. I didn't hit anyone. Grr.",
+"Praise? I only know shouting.",
+"If they take it back, I'll break something."
+],
+"woman": [
+"Read that praise again. The part about fighting.",
+"Some great lady praised us. I growled back.",
+"Enough praise. My skin's crawling."
+]
+},
+"prestige/Tier 17 | The most splendid company of the kingdom": {
+"man": [
+"Who guards all this? Let me.",
+"Who said I don't belong in here?",
+"Don't put me near anything that breaks."
+],
+"woman": [
+"Too shiny. I want to kick it.",
+"Scratch this hall and you'll answer to me.",
+"I hauled stone for this. Don't lean on it."
+]
+},
+"prestige/Tier 18 | The whole world knows them": {
+"man": [
+"The whole world. Tell it to back off.",
+"Strangers everywhere know me. My neck's prickling.",
+"How do they swear over there? Teach me."
+],
+"woman": [
+"My old street must know by now. Hah.",
+"Is there nowhere they haven't heard of us?",
+"My old enemies can find me now. Good."
+]
+},
+"prestige/Tier 19 | Tales are told about them, half untrue": {
+"man": [
+"I never begged in that fight. Who said so?",
+"It was four men. Not ten. Four.",
+"They say I eat raw meat. Let them."
+],
+"woman": [
+"They say I bit a horse. True.",
+"Who put a sweetheart in my tale? Who?",
+"Bring me that storyteller. Now."
+]
+},
+"prestige/Tier 20 | Living legends": {
+"man": [
+"My knuckles ache. Don't tell the singers.",
+"Some young fool will want to beat me now.",
+"If they carve me in stone, show the teeth."
+],
+"woman": [
+"Legend or not, don't touch me.",
+"Living legends. So who dares fight us now?",
+"They said I'd end in a ditch. Legend! Hah!"
+]
+},
+"prestige/Tier 21 | Greater than any company there ever was": {
+"man": [
+"We beat them? All of them? ...Huh.",
+"The very top. My fists won't open.",
+"Top of everything. I'm going to roar."
+],
+"woman": [
+"Anybody climbs up here, I'll push them off.",
+"Nobody's above us? Nobody? Say it again.",
+"Don't hug me. Not even for this."
+]
+},
+"out/A plain job": {
+"man": [
+"Plain work? Fine. Nobody talk to me.",
+"Same as always. Walk wide of me.",
+"Ordinary job. I'll pick a quarrel by noon."
+],
+"woman": [
+"Nothing special? I'll still hit hard.",
+"Just a plain job? My knuckles itch.",
+"Dull one. Grrr."
+]
+},
+"out/Answering the first one | The second voice": {
+"man": [
+"You're talking too close to my ear.",
+"I nearly hit you just then.",
+"Don't look at me when you say that."
+],
+"woman": [
+"What? Were you talking to me?",
+"Grr. Keep walking.",
+"I'm not talking till I've hit something."
+]
+},
+"out/The leader's shout | The front one, as they march": {
+"man": [
+"On! Anybody who passes me gets tripped!",
+"Out of the road! We're coming through!",
+"Feet! Use them!"
+],
+"woman": [
+"Move! Or I'll come back there!",
+"March! Slow ones get my boot!",
+"Stop dawdling! I bite!"
+]
+},
+"out/It could get rough | Some risk of getting hurt": {
+"man": [
+"If I'm hurt, don't hold me down.",
+"Somebody cuts you, show me which one.",
+"Rough, maybe. I bite when it's rough."
+],
+"woman": [
+"Could get ugly. I've had ugly before.",
+"Rough, is it? Me first.",
+"Might get rough. Don't grab me if you fall."
+]
+},
+"out/Somebody will likely get hurt": {
+"man": [
+"If I'm hurt, come at me from the front.",
+"There'll be blood, I'd bet. Theirs first.",
+"One of us might bleed. I'll remember who did it."
+],
+"woman": [
+"Somebody's getting hurt, likely. Get behind me, idiot.",
+"They'll likely hurt one of us. I'm angry already.",
+"If one of us drops, I'm going wild."
+]
+},
+"out/Somebody will surely get hurt": {
+"man": [
+"If it's me, leave me something to bite.",
+"One of us bleeds today. Quit looking at me.",
+"One of us bleeds. Then I stop holding back."
+],
+"woman": [
+"Make it me. I heal fast.",
+"So one of us bleeds? Grrr!",
+"They'll hurt one of us. I'll hurt them all."
+]
+},
+"out/A hard quest | One of the hard ones on the board": {
+"man": [
+"They're strong? Good. I needn't be careful.",
+"I've paced my cell for a job like this.",
+"Good. These ones will hit back."
+],
+"woman": [
+"A hard one. At last!",
+"You picked strong ones. Weak ones just fall over.",
+"Hard job, and you took me. Huh."
+]
+},
+"out/A nightmare quest | The worst one on the board": {
+"man": [
+"Walk close to me. Today only.",
+"Nothing ever scared me. This job does.",
+"The worst one. I couldn't eat. Don't ask."
+],
+"woman": [
+"I said sorry to somebody today. That's how bad.",
+"We're really going? Then I'm in front.",
+"Worst job there is. Nobody shoved me all morning."
+]
+},
+"out/It suits me | They're good against this": {
+"man": [
+"This job wants me. Stand well back.",
+"Always told to calm down. Not for this one.",
+"Finally, something I'm right for."
+],
+"woman": [
+"They need somebody nasty? Here.",
+"I know how to break these.",
+"This one needs my temper. Good."
+]
+},
+"out/It worries me | They're bad against this": {
+"man": [
+"What do I do if hitting's no use?",
+"You hit them. I'll hold them down.",
+"This job's bad for me. Nobody say it."
+],
+"woman": [
+"I hit them and nothing happens? Grrr!",
+"You'll have to drop these ones. I hate that.",
+"Wrong fight for me. I'll bite harder."
+]
+},
+"out/The client wants my skill | An odd job, just right for them": {
+"man": [
+"My way, the client says. Hands off, then.",
+"It's what I'm best at. Don't rush me.",
+"I know this work. Nobody correct me."
+],
+"woman": [
+"My way? Nobody ever asks for that.",
+"My way. So nobody tell me to be nicer.",
+"I got beaten for doing it my way."
+]
+},
+"out/The client wants my people": {
+"man": [
+"Only my folk, they said. So don't shame us.",
+"Just my people. Good. They shout back.",
+"My folk? I've fought half of them."
+],
+"woman": [
+"My folk only? They've seen us angry, then.",
+"Just my folk. Nobody call us savages.",
+"My people only. Whoever mentions home gets my elbow."
+]
+},
+"out/The client wants a skill I lack": {
+"man": [
+"Tried learning that once. Bit the teacher.",
+"Don't know how. I hate that.",
+"Show me once. Don't grab my hands."
+],
+"woman": [
+"Never learned that. First one to laugh gets slapped.",
+"Can't do it. Coming anyway.",
+"Their way? I can't. Stop looking at me."
+]
+},
+"out/The client wants other people": {
+"man": [
+"Let them complain about my folk. I'm listening.",
+"I won't smile just because they wanted others.",
+"Client wants other folk. Keep them off me."
+],
+"woman": [
+"Wrong people, am I? Say it closer.",
+"If the client sneers at my people, I'll spit.",
+"They didn't want my kind. I'm used to it."
+]
+},
+"out/I'm no fighter": {
+"man": [
+"I've got my trade and my teeth.",
+"Give me somebody to copy. Quick.",
+"In a battle, where do my feet go?"
+],
+"woman": [
+"I never learned this. I just get angry.",
+"They never taught me. Said I'm bad enough already.",
+"Never learned fighting. I'll grab and pull."
+]
+},
+"out/A job for my own people": {
+"man": [
+"It's for home. Don't talk to me.",
+"Home used to lock doors on me. Still going.",
+"My own people. I'll behave. I'll try."
+],
+"woman": [
+"Nobody hurts my people. Nobody!",
+"They'll see I'm a thrall. Don't care. Walk.",
+"My own people are asking. Walk faster!"
+]
+},
+"out/A job for my people's enemies": {
+"man": [
+"I bit one of theirs once. Now I help?",
+"Them? I was raised to fight them.",
+"My folk would spit on me for this."
+],
+"woman": [
+"Help them? I used to throw stones at them.",
+"My people's enemies. Grrr.",
+"Keep that client out of my reach."
+]
+},
+"out/Taking a side in a conflict": {
+"man": [
+"If our side shoves me, I'll shove back.",
+"You picked the side. I'll do the rest.",
+"One land will curse us after. Let them."
+],
+"woman": [
+"Which side do I hit? Point.",
+"I don't hate either side. Feels odd.",
+"Two lands brawling. What did they do?"
+]
+},
+"out/A strange time to go | Blood moon, fog, a region in danger": {
+"man": [
+"Rotten week out there. I slept sitting up.",
+"Everything's off out there. Who do I blame?",
+"Whatever's wrong out there, I want to hit it."
+],
+"woman": [
+"My neck's prickling. Bad week.",
+"Bad time to go. Nobody creep up on me.",
+"Wrong week to be out. My teeth ache."
+]
+},
+"out/The enemies are very tough": {
+"man": [
+"This lot's tough. Everybody jump on one.",
+"That strong? Have they met me?",
+"They're tough. Keep hitting. Don't you dare stop."
+],
+"woman": [
+"Tough ones. Go for the knees.",
+"They don't drop easily? I've got all day.",
+"That tough? Grr. Good."
+]
+},
+"out/Standing in the wrong place | An archer in front, a fighter at the back": {
+"man": [
+"Who do I swap with? You. Shift.",
+"I'm no good standing here. Look at me!",
+"Not this spot. I'll go mad here."
+],
+"woman": [
+"Not here! Move me!",
+"Wrong place. I'm going to shove somebody.",
+"I can't hit anyone properly from here."
+]
+},
+"out/I packed something | Carries a battle item": {
+"man": [
+"Don't sit on my pack. We need what's inside.",
+"Shove me and you'll break what I packed.",
+"Yes, I packed something. Quit staring and walk."
+],
+"woman": [
+"I packed something. Touch it, lose a finger.",
+"I packed for us. Don't thank me.",
+"I brought something. It had better work."
+]
+},
+"out/The fort is attacked | A raid at home": {
+"man": [
+"The cook's in there! Get them back!",
+"That's our fort! Bite them! Bite anything!",
+"They're at our fort! Don't let one leave!"
+],
+"woman": [
+"I sleep here! Get out!",
+"They came here? Here? I'll break them!",
+"Raid us, will you? Come here!"
+]
+},
+"lands/Wilderness": {
+"man": [
+"Boars charge at people. Good. So do I.",
+"Next branch in my face gets snapped.",
+"Don't talk. I'm listening for growls."
+],
+"woman": [
+"Good. Room to swing.",
+"I've slept in woods. Nothing came near me.",
+"Snap one more twig. Go on."
+]
+},
+"lands/Mountains": {
+"man": [
+"Goats butt heads up here. I like goats.",
+"How much higher? Answer me!",
+"Offer me an arm and I'll break it."
+],
+"woman": [
+"Stupid mountain. My legs are burning!",
+"Loose rocks. I'll throw the big ones.",
+"Don't shove me up here. Ever."
+]
+},
+"lands/Caves": {
+"man": [
+"Move up! I need elbow room.",
+"If this roof hits me, I'm hitting back.",
+"Give me a torch. I'll burn whatever comes."
+],
+"woman": [
+"Grab me in the dark, you lose fingers.",
+"Breathe quieter. I'm listening.",
+"Dark as my cell. I hate it."
+]
+},
+"lands/Waterside": {
+"man": [
+"Cold water. Good for sore knuckles.",
+"I brawled with sailors. All of them.",
+"Push me in and I'll drown you."
+],
+"woman": [
+"I broke an oar on a ferryman once.",
+"Stupid water. Nothing to hit.",
+"Any fish in there? I'll club one."
+]
+},
+"lands/Wastes": {
+"man": [
+"Fall down and I'll drag you by the ankle.",
+"Walk faster. This place makes me angry.",
+"Give me my water. Don't make me ask."
+],
+"woman": [
+"Whoever spills the water, I'll hurt them.",
+"Nothing out here to break. I hate it.",
+"Too quiet. Somebody shout at me."
+]
+},
+"lands/Ruins": {
+"man": [
+"People ran from here. I wouldn't have.",
+"Something moved. Let me at it!",
+"Who wrecked all this? I want to meet them."
+],
+"woman": [
+"Come out, ghosts! I'll flatten you!",
+"All smashed already. Not fair.",
+"Any doors left? I want to kick one."
+]
+},
+"lands/A town": {
+"man": [
+"Somebody's lying. I'll shake it out of them.",
+"Street dogs like me. People don't.",
+"Clear the street! I'm coming through."
+],
+"woman": [
+"Go on, town. Stare at me.",
+"Every market back home threw me out.",
+"Which house is the trouble in? Point."
+]
+},
+"lands/A stronghold": {
+"man": [
+"Get down off those battlements and face me!",
+"I broke a gaoler's jaw in a keep.",
+"Don't you swap me to this lord."
+],
+"woman": [
+"Big gate. Let me kick it.",
+"If they've got cells, I'm breaking the doors.",
+"Thick stone. I'll still get in."
+]
+},
+"lands/A holy place": {
+"man": [
+"Monks tried to beat it out of me.",
+"Nobody blesses me. Nobody.",
+"If the dead get up, they're mine."
+],
+"woman": [
+"Shush me in here and I'll shout.",
+"The priestess said I'd calm down. I didn't.",
+"I'm not kneeling. Don't push me."
+]
+},
+"lands/Another world": {
+"man": [
+"Is that ground? I'll stamp on it.",
+"Who made this? Bring them here.",
+"I want a wall behind me. A real one."
+],
+"woman": [
+"What is this place? I'll hit it!",
+"Does anything here bleed? I need to know.",
+"My skin's crawling. Nobody come close."
+]
+},
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal": {
+"man": [
+"Move. I'll deal with this."
+],
+"woman": [
+"Mine. Everybody back."
+]
+},
+"foes/Bandits": {
+"man": [
+"Off the road! Or bleed on it.",
+"Outlaws. I grew up with worse.",
+"Where's your boss? I'll start there."
+],
+"woman": [
+"Rob me? I'll have your teeth.",
+"Come here, road scum.",
+"I've been grabbed on roads. They lost fingers."
+]
+},
+"foes/Beasts": {
+"man": [
+"Let them jump. I'll catch one.",
+"Fur in my mouth again. Fine.",
+"Don't run from them. Make them run."
+],
+"woman": [
+"Growl at me. Go on. I'll growl louder.",
+"Go for the throat. They will.",
+"Come on! I'm hungry too!"
+]
+},
+"foes/Celestials": {
+"man": [
+"Put that damned light out!",
+"Judge me and lose your teeth.",
+"Wings break. I'll show you."
+],
+"woman": [
+"I'll pull those feathers out. All of them.",
+"Get down here!",
+"Priests swore you'd come for me. Good."
+]
+},
+"foes/Constructs": {
+"man": [
+"Can't bite metal. I've tried.",
+"Kick its legs out. Then stamp.",
+"Shut that clanking up!"
+],
+"woman": [
+"It won't even scream. I hate that.",
+"Rip its gears out!",
+"Metal. My knuckles will hurt for days."
+]
+},
+"foes/Cultists": {
+"man": [
+"Call your god. I'll hit him too.",
+"Fanatics. They won't run. Good.",
+"Speak up, you robed rats!"
+],
+"woman": [
+"Shut up with that praying!",
+"Grab them by the robes. Pull hard.",
+"A priest tried calming me once. Broke his nose."
+]
+},
+"foes/Demons": {
+"man": [
+"Let me go first. I want a demon.",
+"Horned brutes. My hands are itching.",
+"Back below, or I'll throw you!"
+],
+"woman": [
+"Finally. I don't have to hold back.",
+"Snarl at me, demon. I'll snarl back.",
+"Don't anybody pull me off these demons."
+]
+},
+"foes/Devils": {
+"man": [
+"Keep your deal. I want your teeth.",
+"Contract? I'll stuff it down your throat.",
+"Talk to me and I swing."
+],
+"woman": [
+"No bargains. I just want to hurt you.",
+"Hit them before they finish a sentence.",
+"Your horns. That's all I want, devils."
+]
+},
+"foes/Dragons": {
+"man": [
+"Breathe in. I'll punch your throat shut.",
+"I hate waiting. Burn something already!",
+"Scales come off. I'll find the edge."
+],
+"woman": [
+"I want its eyes. You take the legs.",
+"I've been burnt before. It made me angrier.",
+"Give me a leg up. I'm biting that neck."
+]
+},
+"foes/Eldritch": {
+"man": [
+"What is that? I'm hitting it anyway.",
+"I'll tie you in knots. Then I'll pull.",
+"Make it stop wriggling! I'll make it stop!"
+],
+"woman": [
+"Thumbs in the eyes. Every last one.",
+"Touch me with that and I'll rip it off.",
+"Blink, damn you! All of you!"
+]
+},
+"foes/Ensorcelled thralls": {
+"man": [
+"Find me that enchanter. I'll use my hands.",
+"Hitting them feels wrong. I hate that.",
+"Nobody gets inside my head like that."
+],
+"woman": [
+"Get angry, damn you! Throw it off!",
+"They didn't pick this. Break legs, not necks.",
+"There's no anger in them. Makes me sick."
+]
+},
+"foes/Fae": {
+"man": [
+"They trip you and laugh. I know that sort.",
+"Too pretty. I'll fix that.",
+"A trick got me caught once. Grrr."
+],
+"woman": [
+"No games. I just hit.",
+"Pretty girls laughed at me once. Only once.",
+"I'll take the big ones. Stamp on the rest."
+]
+},
+"foes/Gargoyles": {
+"man": [
+"I've punched walls. I'll punch you.",
+"Push them over! They'll smash.",
+"I want gravel. Nothing but gravel."
+],
+"woman": [
+"I'll have your stone head off.",
+"Stone. Good. I needn't hold back.",
+"I kicked a statue once. Broke my toe."
+]
+},
+"foes/Ghosts": {
+"man": [
+"If you're somebody I killed, line up.",
+"My fist had better land on something.",
+"Stop wailing and get solid!"
+],
+"woman": [
+"How do I hit that?",
+"Enough wailing! Shut it!",
+"Don't you go through me. Don't you dare."
+]
+},
+"foes/Golems": {
+"man": [
+"It never gets angry? Then what's it for?",
+"Don't you loom over me!",
+"Scratch those runes off. I'll climb up."
+],
+"woman": [
+"Fall down, damn you!",
+"I can hit this all day. Good.",
+"You were told to hit me? Then hit me!"
+]
+},
+"foes/Greenskins": {
+"man": [
+"Shove me, orc. Go on, shove me!",
+"I'll throw a goblin at the orcs.",
+"Now that's a brawl. Let me in!"
+],
+"woman": [
+"Yell at me! I'll yell back!",
+"Which one's loudest? That one's mine.",
+"Goblins, don't you grab my ankles."
+]
+},
+"foes/Inquisitors": {
+"man": [
+"Point that finger. I'll bite it off.",
+"Your sort said I was cursed. Say it!",
+"Holy, are you? Bleed, then."
+],
+"woman": [
+"They burnt a woman I knew. Move aside.",
+"Bring a torch near me. You'll eat it.",
+"Tell me to kneel. Go on."
+]
+},
+"foes/Insects": {
+"man": [
+"Get it on its back. I'll stamp.",
+"Quit clicking at me, bug!",
+"Where's the soft bit? Show me."
+],
+"woman": [
+"Crack it open!",
+"Put that leg near me. I'll snap it.",
+"I squash your sort in my cell. Come here."
+]
+},
+"foes/Mermen": {
+"man": [
+"I'll scrape those scales off with my nails.",
+"You stink of sea. Come closer.",
+"I'll nail you up to dry, fish."
+],
+"woman": [
+"Grab a fin and twist.",
+"Somebody held me under once. Never again.",
+"I've bitten fish raw. Come here."
+]
+},
+"foes/Plants": {
+"man": [
+"Grab me, weed. See what's left of you.",
+"I'm tearing off every petal.",
+"Nobody burn them. I want to rip."
+],
+"woman": [
+"Roots and all. I'm pulling it up.",
+"Thorns? I don't feel thorns.",
+"Weeds with teeth. I'll knock them out."
+]
+},
+"foes/Skeletons": {
+"man": [
+"No throats. What do I squeeze?",
+"I'll snap you. Every rib.",
+"Bones don't bruise. That makes me angry."
+],
+"woman": [
+"Which bone hurts most? Tell me.",
+"I want a leg bone. I'll use it.",
+"I'll scatter you. Nobody will sort you out."
+]
+},
+"foes/Slavers": {
+"man": [
+"Leave the slavers to me. All of them.",
+"Try selling me with a broken jaw.",
+"You count heads? I'll crack yours."
+],
+"woman": [
+"Don't let one slaver run. Not one.",
+"Remember me, slaver? You will.",
+"I know your sort's hands. I'll break them."
+]
+},
+"foes/Slimes": {
+"man": [
+"It's got no face to hit!",
+"Burn me, slime. I'll still tear you up.",
+"Nothing in it to break. Damn thing!"
+],
+"woman": [
+"I'll stamp you flat, slime.",
+"It wobbles. Makes me sick.",
+"Burns heal. Let me at that slime."
+]
+},
+"foes/Soldiers": {
+"man": [
+"You, front rank. You're first.",
+"Took six soldiers to hold me, last time.",
+"Stop marching about and come here!"
+],
+"woman": [
+"Where's your captain? I want your captain.",
+"Break ranks, cowards!",
+"Soldiers laughed at me before. Go on, laugh."
+]
+},
+"foes/Spirits": {
+"man": [
+"Don't you judge me, ancestors.",
+"I'm not praying to you. Move.",
+"Back to your trees, spirits! Go!"
+],
+"woman": [
+"Don't you whisper at me, spirit.",
+"Can I grab a spirit? I'm trying it.",
+"Haunt me. Go on."
+]
+},
+"foes/Tribesmen": {
+"man": [
+"Your land? Come and shove me off it.",
+"Yell louder, tribe!",
+"Send me your wildest. I'll wait."
+],
+"woman": [
+"Move, tribe, or I'll bury you here.",
+"No tribe ever wanted me. Fine.",
+"Let me run in screaming. They'll understand that."
+]
+},
+"foes/Vampires": {
+"man": [
+"Quick, are you? Stand still!",
+"Drink from me and you'll choke.",
+"Old, are you? You won't get older."
+],
+"woman": [
+"My blood stays in me. Got that?",
+"Don't sweet-talk me, vampire.",
+"Come near my neck. I'll wring yours."
+]
+},
+"foes/Zombies": {
+"man": [
+"Rotten or not, I'm breaking you.",
+"Walk faster! I'm sick of waiting!",
+"Don't you drip on me."
+],
+"woman": [
+"That arm's loose. Let me pull it.",
+"Get down and rot!",
+"Ugh, that stink. I'll flatten it."
+]
+},
+"foes/Northern Jarldom": {
+"man": [
+"I'll split that round shield. Then you.",
+"Proud, are you, northerners? I'll fix that.",
+"Go and freeze somewhere else."
+],
+"woman": [
+"Where's your longship? I'll kick a hole in it.",
+"My shoulder's going through that shield wall.",
+"Fetch your Jarl. Now."
+]
+},
+"foes/Western Kingdom": {
+"man": [
+"Archers first. I can't stand archers.",
+"Honour? I'll kick you when you're down.",
+"Which knight's the highest? I'll drop that one."
+],
+"woman": [
+"Don't you call me lady, knight.",
+"Shoot, then, archer! Shoot and see!",
+"I'll dent you, knight."
+]
+},
+"foes/Eastern Empire": {
+"man": [
+"Shout, damn you! Say something!",
+"One of you will flinch. I'll see it.",
+"Get angry, Empire!"
+],
+"woman": [
+"So calm. Makes my skin crawl.",
+"Don't stare past me, guard!",
+"Let me loose. I'll wreck their neat drill."
+]
+},
+"foes/Southern Isles": {
+"man": [
+"What are you so cheerful about, islander?",
+"You'll swim home with broken arms.",
+"Too loud, sailors. My head hurts."
+],
+"woman": [
+"Wink at me, sailor, and lose the eye.",
+"Poke that harpoon at me. Go on.",
+"I threw a sailor off a pier. Felt good."
+]
+},
+"foes/Wolfkin Tribes": {
+"man": [
+"I growl too, wolves. Hear it?",
+"Never had a pack. Don't want one.",
+"I'm grabbing the first tail I see."
+],
+"woman": [
+"Who leads your pack? Get out here.",
+"Ears back, wolf. I'm coming.",
+"Let the pack circle me. I want that."
+]
+},
+"foes/Catfolk Bazaar": {
+"man": [
+"Don't you sneak behind me, cat.",
+"No deals. Get over here, cat.",
+"Cats trick me. Then I see red."
+],
+"woman": [
+"Purr at me and I'll wring your neck.",
+"Somebody corner a cat for me.",
+"Hold still, cat!"
+]
+},
+"foes/Elven Woods": {
+"man": [
+"Say it out loud, elf!",
+"I can't hear them. I don't like it.",
+"I'll snap every bow you've got."
+],
+"woman": [
+"So graceful. I want to trip one.",
+"No hiding up trees, elf. Come here.",
+"Too proud to yell, elves? I'm not."
+]
+},
+"foes/Dragon Throne": {
+"man": [
+"Breathe on me, dragon. I dare you.",
+"Sod the gold. Give me the guards.",
+"Guards. I hate guards. Come here."
+],
+"woman": [
+"I want a dragon's horn. For my cell.",
+"Your lord can choke on that hoard.",
+"Do scales crack? I'm finding out."
+]
+},
+"foes/Orc Horde": {
+"man": [
+"At last. Somebody who'll hit me back.",
+"Louder, orc! I'm not scared!",
+"I'll headbutt the biggest orc."
+],
+"woman": [
+"Nobody tells orcs to be quiet. Lucky sods.",
+"Grab me, orc. Lose the arm.",
+"Stay back, squad. I want the orcs myself."
+]
+},
+"boss/Bandits": {
+"man": [
+"Which hand do you steal with, outlaw?",
+"Look at me, outlaw!",
+"Let me through. I want the worst one."
+],
+"woman": [
+"You frighten them? You don't frighten me.",
+"Outlaw. Come here. Closer.",
+"That one's mine. Nobody else touch."
+]
+},
+"boss/Beasts": {
+"man": [
+"Here, beast! Over here!",
+"That beast's stronger than me. I don't care.",
+"Go for my arm, beast. I'll get your eyes."
+],
+"woman": [
+"Growl at me. I'll growl back.",
+"Biggest one. Good. More to hit.",
+"Down, animal! I said down!"
+]
+},
+"boss/Celestials": {
+"man": [
+"Feathers everywhere. That's what I want.",
+"Holy folk beat me once. My turn.",
+"Call me wicked. I am."
+],
+"woman": [
+"I'll pull those wings off.",
+"Too bright. I'll hit it blind.",
+"So sure of yourself. Come down here."
+]
+},
+"boss/Constructs": {
+"man": [
+"It won't flinch. They always flinch.",
+"Whoever built that, I want their fingers.",
+"Out of my way, machine!"
+],
+"woman": [
+"It can't feel pain? I hate that.",
+"Somebody give me a hammer.",
+"I'll rip something loose. Anything."
+]
+},
+"boss/Cultists": {
+"man": [
+"They'd die for you, preacher? Then they can.",
+"Let me at the preacher. Just me.",
+"Don't you tell me what's holy."
+],
+"woman": [
+"Pray faster. I'm coming.",
+"Preach at me and you'll lose teeth.",
+"Shut that one up. Or I will."
+]
+},
+"boss/Demons": {
+"man": [
+"Move! I want that demon!",
+"Horns or no horns, I'm hitting it.",
+"Order me about, demon. Try it."
+],
+"woman": [
+"Finally. Something as angry as me.",
+"Does a demon bruise? I'll find out.",
+"Grr. Come on, demon!"
+]
+},
+"boss/Devils": {
+"man": [
+"Say please, devil, and I'll hit you.",
+"Shut up, devil.",
+"You get nothing from me. Nothing!"
+],
+"woman": [
+"Call me dear and I'll break your jaw.",
+"No bargains, devil. Just your throat.",
+"So polite. It makes my skin itch."
+]
+},
+"boss/Dragons": {
+"man": [
+"Don't you pull me back from those dragons!",
+"Back home they feared dragons. And me.",
+"I'll punch a dragon in the eye."
+],
+"woman": [
+"Where's a dragon soft? Somebody say!",
+"Dragons or not, I'm going first.",
+"I've been burned before. Hurry up."
+]
+},
+"boss/Eldritch": {
+"man": [
+"Has it got a throat? I need a throat.",
+"Don't look at me, thing!",
+"I'm shaking. I'll hit it till I stop."
+],
+"woman": [
+"Get out of my skull!",
+"I don't need to look. I'll just swing.",
+"My head's crawling. Somebody's paying for that."
+]
+},
+"boss/Ensorcelled thralls": {
+"man": [
+"Wake up, or I'll hit you awake!",
+"Can't they even get angry? I'd go mad.",
+"My cell's bad. This spell's worse. Grr."
+],
+"woman": [
+"They're thralls too. Grr. I hate this.",
+"Crawl in my head. See what's there.",
+"Who did this to them? I want blood."
+]
+},
+"boss/Fae": {
+"man": [
+"Don't you smile, fairy.",
+"I bit a fairy once. Tasted sweet.",
+"Your whole court can watch this, fairy."
+],
+"woman": [
+"Pretty face. I'll fix that.",
+"Bored? I'll wake you up.",
+"I'm nobody's toy. Hear me, fairy?"
+]
+},
+"boss/Gargoyles": {
+"man": [
+"Fists are no good. Give me a rock.",
+"I've punched walls. Walls never hit back.",
+"Come on, gargoyle. I'll have your nose off."
+],
+"woman": [
+"Move, gargoyle! I'm not fighting a wall!",
+"You've never been hit properly, statue.",
+"Stone face. I'll smash it in."
+]
+},
+"boss/Ghosts": {
+"man": [
+"What if my fists go right through it?",
+"If I killed you, ghost, I'm not sorry.",
+"Scream at me, ghost. I'll scream louder."
+],
+"woman": [
+"Dead already? I'll kill you again.",
+"I'll be that angry when I'm dead.",
+"Come here and haunt me, coward!"
+]
+},
+"boss/Golems": {
+"man": [
+"I'll take that golem's legs. Move!",
+"Shouting's no use on golems. Grr.",
+"I'll beat that golem till something falls off."
+],
+"woman": [
+"Golem or maker, I'm breaking somebody.",
+"Big lump. Move!",
+"I'll kick that golem to crumbs."
+]
+},
+"boss/Greenskins": {
+"man": [
+"An orc taught me to punch. Come and see.",
+"Look at me, Chief. Not them.",
+"Big mouth, orc. I'll shut it."
+],
+"woman": [
+"Strongest orc? Prove it on me.",
+"Roar, Chief. Then I'll roar.",
+"I want the chief. The goblins can run."
+]
+},
+"boss/Inquisitors": {
+"man": [
+"They always blame me first. Fine, witch hunter.",
+"Put me on trial? I'll bite the judge.",
+"It's not witchcraft. It's my temper."
+],
+"woman": [
+"Call me a witch. Go on.",
+"Guilty. So what? Come here.",
+"Try and burn me. You'll burn too."
+]
+},
+"boss/Insects": {
+"man": [
+"Send your swarm, bug. I'll eat them.",
+"Get away, bug!",
+"Bugs bit me in the cell. You pay."
+],
+"woman": [
+"I'll stamp till it's paste.",
+"If it clicks near my ear, it's dead.",
+"Crunch. That's all I want to hear."
+]
+},
+"boss/Mermen": {
+"man": [
+"I can't punch right in water. Grr.",
+"Your sea won't save you, fish!",
+"I'll hook you through the lip."
+],
+"woman": [
+"I'll gut you like a fish.",
+"Swim off and I'll drag you back.",
+"Slippery, are you? I've got nails."
+]
+},
+"boss/Plants": {
+"man": [
+"I'll rip you out of the ground.",
+"Somebody give me fire. Now!",
+"I've chewed bark. I'll chew you."
+],
+"woman": [
+"I'll strip you down to the stalk.",
+"They threw me in nettles. I came out swinging.",
+"Wilt, you overgrown weed!"
+]
+},
+"boss/Skeletons": {
+"man": [
+"I'll snap you over my knee.",
+"Can the dead feel a bite?",
+"Bones crack loud. I like that."
+],
+"woman": [
+"Which rib do I pull out first?",
+"I'll grind that one down to dust.",
+"Hide behind your bones. I'll kick through."
+]
+},
+"boss/Slavers": {
+"man": [
+"I've got a cell already. You don't scare me.",
+"Count your money with broken fingers.",
+"That slaver's mine. Stay back!"
+],
+"woman": [
+"Look me over, slaver. I dare you.",
+"I'll break you, trader.",
+"I bit the last one who priced me."
+]
+},
+"boss/Slimes": {
+"man": [
+"I'll chew my way out of you.",
+"Spit it out, slime. All of it!",
+"Burst, slime. Burst!"
+],
+"woman": [
+"Hold still, you wobbling lump!",
+"I want something that screams. Not slime.",
+"My fist might stick in there. Don't care."
+]
+},
+"boss/Soldiers": {
+"man": [
+"A commander had me flogged. You'll do.",
+"Finally. The commander.",
+"I don't plan. I'm just coming for you."
+],
+"woman": [
+"Shut up and come here, commander!",
+"Your soldiers can watch you drop.",
+"That commander's mine. Keep off."
+]
+},
+"boss/Spirits": {
+"man": [
+"How do I choke a spirit?",
+"Old ghost. I'm not kneeling.",
+"I've hit walls, spirit. I'll hit air."
+],
+"woman": [
+"Haunt me, then. I don't sleep anyway.",
+"Get solid and face me!",
+"Spirits make my skin crawl. Let me at it."
+]
+},
+"boss/Tribesmen": {
+"man": [
+"You're the best they've got? Show me.",
+"Wise or strong, chief, you'll bleed.",
+"I'd never follow you, chief. I'd bite you."
+],
+"woman": [
+"Mothers called their kids in when I passed, chief.",
+"Eyes on me, chief.",
+"Hold the tribe off. I want their chief."
+]
+},
+"boss/Vampires": {
+"man": [
+"My teeth are worse than yours, vampire.",
+"Drink mine. Choke on it.",
+"Nobody broke your jaw in all those centuries?"
+],
+"woman": [
+"Don't you stare at my neck.",
+"Somebody get me a stake!",
+"You've lived too long, bloodsucker. I'm ending it."
+]
+},
+"boss/Zombies": {
+"man": [
+"I'm not biting that one.",
+"Whoever raised these, I want their hands.",
+"Rotten or not, I'll pull it apart."
+],
+"woman": [
+"If I turn, smash my skull. Don't wait.",
+"You stink. Come here anyway.",
+"I'll stamp until nothing twitches."
+]
+},
+"boss/Northern Jarldom": {
+"man": [
+"The Jarl gets you back in pieces.",
+"Was your Jarl too scared to come?",
+"Shout for your Jarl. Louder!"
+],
+"woman": [
+"The Jarl's best? Good. Hit me.",
+"You're not winning here, Northerner.",
+"After you, I want the Jarl."
+]
+},
+"boss/Western Kingdom": {
+"man": [
+"Tell me your rank without any teeth.",
+"I don't kneel, noble. You will.",
+"I've spat on better lords."
+],
+"woman": [
+"Don't anyone bow to that noble!",
+"A noble had me whipped once. Come here.",
+"That noble's mine! Everybody else, get back!"
+]
+},
+"boss/Eastern Empire": {
+"man": [
+"They told me to breathe slow, Imperial. Doesn't work.",
+"I'll knock that calm off you.",
+"Your Empress won't hear you scream."
+],
+"woman": [
+"Hurry up, Imperial!",
+"Too calm, that one. I'm going in.",
+"Guard up, Imperial!"
+]
+},
+"boss/Southern Isles": {
+"man": [
+"Raiders threw me off a boat. My turn.",
+"Laugh, raider. I'll shut your mouth.",
+"I'll send you home in pieces, raider."
+],
+"woman": [
+"Sing now, raider. You won't be able to later.",
+"That raider's enjoying it. Makes my fists itch.",
+"Raider! Pick on me!"
+]
+},
+"boss/Wolfkin Tribes": {
+"man": [
+"Your pack likes you? Nobody sits by me.",
+"Down, wolf. Down!",
+"Leave that wolf's throat to me."
+],
+"woman": [
+"Snarl at me, wolf. Go on.",
+"I'd never follow you, wolf. Never.",
+"I'll send your pack home howling."
+]
+},
+"boss/Catfolk Bazaar": {
+"man": [
+"Offer me coin. I'll make you swallow it.",
+"What's a broken nose cost, cat?",
+"Count your whiskers, cat. I'm pulling them."
+],
+"woman": [
+"Say my price, cat. See what happens.",
+"Not one word about money, cat!",
+"Don't you size me up, cat."
+]
+},
+"boss/Elven Woods": {
+"man": [
+"Not impressed? Come closer, elf.",
+"Elf ears tear easy.",
+"I won't get old, elf. Don't care."
+],
+"woman": [
+"Elves called me a beast. Fine. I'm a beast.",
+"I'll make you feel every year, elf.",
+"I want that elf scared of me."
+]
+},
+"boss/Dragon Throne": {
+"man": [
+"I stole bread. Come and get me, then.",
+"Hoard guard? I've bitten guards.",
+"I'll dent that gold with your head."
+],
+"woman": [
+"Get away from that hoard and face me!",
+"I'll kick that hoard all over the floor.",
+"Throne or no throne, you're going down."
+]
+},
+"boss/Orc Horde": {
+"man": [
+"You beat orcs. You haven't beaten me.",
+"Climb over me, orc. Try.",
+"Finally, an orc. Hit me hard!"
+],
+"woman": [
+"Orc! Over here! Me first!",
+"Nobody help me with this orc.",
+"Roar all you like, orc. I'm louder."
+]
+},
+"after/Won | Nothing special happened": {
+"man": [
+"They're down. Don't pat my back.",
+"Back home they'd have locked me up for this.",
+"Good. That shut them up."
+],
+"woman": [
+"I'm still angry. Find me some more.",
+"Don't anybody cheer in my ear.",
+"My blood's up. Walk behind me, not beside."
+]
+},
+"after/Nobody was hurt": {
+"man": [
+"I got to them before they got to you.",
+"Check again. Somebody always bleeds around me.",
+"All standing. Even the slow ones."
+],
+"woman": [
+"They never touched me. They knew.",
+"You're all whole. Good. Now give me room.",
+"No blood on our side. Huh."
+]
+},
+"after/Over quickly": {
+"man": [
+"Who said they could lie down?",
+"One growl and it's over. Pah.",
+"Somebody shove me. I need something to shove back."
+],
+"woman": [
+"That's it? I'm not done!",
+"Too quick. Now I'll be foul all night.",
+"Weak! Get me a real one!"
+]
+},
+"after/It took very long": {
+"man": [
+"Stay down. Stay down. Stay down!",
+"First time I've ever had enough.",
+"I'm sitting. Step over me."
+],
+"woman": [
+"They wouldn't drop. I loathed every one of them.",
+"Too tired to snarl. Let me be.",
+"So long... My jaw aches from clenching it."
+]
+},
+"after/Somebody is down | To the one who fell": {
+"man": [
+"Which one did it, {n}? I'll hit them again.",
+"Breathe, {n}! Breathe!",
+"Don't move, {n}. I'm no good at gentle."
+],
+"woman": [
+"Don't you die, {n}. I'll be furious.",
+"Anyone comes near you, {n}, I'll flatten them.",
+"{n}! Open your eyes or I'll slap you."
+]
+},
+"after/I got hurt": {
+"man": [
+"Who put me down? Which one?",
+"My brother used to drop me like that.",
+"I'm bleeding. Don't stare at it."
+],
+"woman": [
+"Don't help me up. I'm up.",
+"Knocked me flat. Me! I'll remember that.",
+"I tasted dirt. Somebody pays for that."
+]
+},
+"after/It was very close | Nearly fell": {
+"man": [
+"I couldn't see straight. I just swung.",
+"Thought I was done. Went cold all over.",
+"They nearly had me. Back off a minute."
+],
+"woman": [
+"My legs shook. Nobody saw that.",
+"I almost dropped. It makes me want to scream.",
+"Who let them get that near me?"
+]
+},
+"after/Barely standing | On their last strength": {
+"man": [
+"Wall. Tree. Anything. I need to lean.",
+"Can't... even growl.",
+"Push me now and you'd win."
+],
+"woman": [
+"Touch me and I'll fall. So don't.",
+"Knees, hold. Hold, damn you!",
+"Don't you dare catch me. I'm standing."
+]
+},
+"after/I felled the boss": {
+"man": [
+"Leader's down. Is the job done? Then move.",
+"You led them. Now lie there.",
+"Tell them in the cells. I got the leader."
+],
+"woman": [
+"I wanted their leader from the start. Got them.",
+"No more orders out of that one.",
+"You point, I hit. Their leader's finished."
+]
+},
+"after/Torv did most of it": {
+"man": [
+"Is everyone scared of {n} now? Not me?",
+"{n} can sleep. I'll growl at anybody who knocks.",
+"You hogged that fight, {n}. Leave me some."
+],
+"woman": [
+"{n} hits harder than me. I hate that.",
+"Nobody bother {n}. They did the most.",
+"I'd not pick a quarrel with {n}. Not today."
+]
+},
+"after/Torv felled one after another": {
+"man": [
+"Again, {n}! Do that again!",
+"And they call me the vicious one, {n}.",
+"I couldn't get near one, {n}. Move over!"
+],
+"woman": [
+"You never even paused, {n}. Good.",
+"All of those, {n}? Now I'm jealous.",
+"I'm not picking a fight with you, {n}."
+]
+},
+"after/I felled several at once": {
+"man": [
+"One go. Look at them all lying there.",
+"That's why nobody sits beside me.",
+"Several? I was only after one of them."
+],
+"woman": [
+"They crowded me. Nobody crowds me.",
+"All of them, flat! Come on, who else?",
+"Should've spread out, you fools!"
+]
+},
+"after/I hit them all": {
+"man": [
+"One of them looked at me. I hit everybody.",
+"Off me! All of you, off!",
+"I hit everyone. I still want more."
+],
+"woman": [
+"Why pick one? I hated them all.",
+"The whole pack felt me. The whole pack!",
+"I went for all of them. Couldn't wait."
+]
+},
+"after/A perfect hit | It felled the enemy": {
+"man": [
+"Once. I only had to hit once.",
+"They went quiet. I like quiet.",
+"Felt that right up to my teeth."
+],
+"woman": [
+"Didn't even think. Just hit. Down.",
+"I've needed a hit like that for days.",
+"Dropped! Get up, I dare you!"
+]
+},
+"after/A perfect hit | It did not fell": {
+"man": [
+"Everybody drops from that one. Everybody!",
+"Perfect hit, and I had to wait. Wait!",
+"I've knocked doors down with less than that."
+],
+"woman": [
+"My hardest, and they stood there. Stood there!",
+"Hit them perfectly. Still standing. I saw red.",
+"That should've dropped them! Why didn't it?"
+]
+},
+"after/Worn down at last | Poison, fire or bleeding did it": {
+"man": [
+"Nobody was hitting them. Makes my skin crawl.",
+"Should have lain down when I hurt them.",
+"I watched them sink. Didn't even growl."
+],
+"woman": [
+"I hurt them early. That finished them.",
+"What I did went on hurting. Good.",
+"Too slow. I like it quick."
+]
+},
+"after/I felled the last one | Out of strength": {
+"man": [
+"I dropped the last. Let me sit. Alone.",
+"I put the last one down. Water. Now.",
+"Last one. Done. Just let me fall."
+],
+"woman": [
+"Got the last. Legs are going...",
+"Finished the last. Can't even make a fist.",
+"Last one's down. Walk me back. Don't talk."
+]
+},
+"after/An enemy's perfect hit": {
+"man": [
+"Argh! Who did that? Who?",
+"That one knew where to hit. Damn them.",
+"Grrr. Perfect hit. I'll remember you."
+],
+"woman": [
+"That hurt! I'll have their teeth!",
+"Ugh. Clean hit. I hate them.",
+"Nobody hits me like that. Nobody!"
+]
+},
+"after/I took a huge blow": {
+"man": [
+"They always hit me hardest. I'm still here.",
+"I saw black. Kept my feet, though.",
+"One big hit. Don't fuss over me."
+],
+"woman": [
+"Biggest hit I ever took. Made me furious.",
+"Didn't go down. Wouldn't give them that.",
+"Who hit me like that? I want their name."
+]
+},
+"after/Torv shielded me": {
+"man": [
+"You got between, {n}? Between me and them?",
+"Don't you bleed for me, {n}. Don't.",
+"You can sit by me, {n}. Only you."
+],
+"woman": [
+"That was my hit to take, {n}!",
+"{n}. I won't hit you today.",
+"I owe you, {n}. I don't like owing."
+]
+},
+"after/Torv healed me": {
+"man": [
+"You touched me, {n}. I didn't bite.",
+"I was going under, {n}. You dragged me back.",
+"Next time warn me, {n}. But... thanks."
+],
+"woman": [
+"It's closed up. Good. Now step back, {n}.",
+"Nobody runs to help me, {n}. You did.",
+"Fine, {n}. You saved me. Stop looking."
+]
+},
+"after/What I packed helped": {
+"man": [
+"Worked first go. I didn't even kick it.",
+"I brought that. It worked. Stop staring.",
+"It helped! Ha! Now give it back."
+],
+"woman": [
+"I packed that. Nobody else touches it.",
+"It worked. See? I do think. Sometimes.",
+"Worth packing. I nearly threw it at somebody."
+]
+},
+"after/We ran | Beaten, or it could not be won": {
+"man": [
+"Legs, damn you! Faster!",
+"You lot first! I'll bite what follows!",
+"Pull me! I won't go otherwise!"
+],
+"woman": [
+"I don't run! I don't... Damn it, run!",
+"Move! Or I'll run over you!",
+"I'll come back for them. I swear it."
+]
+},
+"home/A good quest": {
+"man": [
+"We won. My fists still itch.",
+"Back off. I'm still hot from winning.",
+"They'll remember my teeth. We won."
+],
+"woman": [
+"Good win. Nobody hug me.",
+"They went down hard. When's the next job?",
+"Won. I'll sleep tonight. Don't wake me."
+]
+},
+"home/We won, but it cost us": {
+"man": [
+"I was too slow. Ours got wounded.",
+"Patch them up. Then I'll calm down.",
+"They're beaten. I'd beat them again for that blood."
+],
+"woman": [
+"They drew our blood. I drew more.",
+"Won. Now move! Wounded coming through!",
+"Which one hurt ours? I hope I hit them."
+]
+},
+"home/It failed": {
+"man": [
+"We lost. Walk round me.",
+"Send me back. I'll finish it.",
+"Lost. I'll be punching the wall tonight."
+],
+"woman": [
+"Nobody say smile. We lost.",
+"Lost! I want to break something!",
+"They're laughing at us now. I hate it."
+]
+},
+"home/We turned back in time": {
+"man": [
+"Who called us back? Was it you?",
+"We left them standing. I hate it.",
+"They'll think I ran. I never ran."
+],
+"woman": [
+"We turned back. My jaw's still clenched.",
+"I'd just picked one out. Then we turned round.",
+"Next time we go on. Hear me?"
+]
+},
+"home/The boss fell easily | I did it": {
+"man": [
+"Their boss folded. I felt cheated.",
+"Get up, I said. Their chief didn't.",
+"Their boss went down. I was barely angry."
+],
+"woman": [
+"Their leader laughed at me. Not for long.",
+"Hit their leader. Down. Done.",
+"I dropped their chief. Bring me another."
+]
+},
+"home/The boss fell easily | Torv did it": {
+"man": [
+"{n} dropped their boss. I was still growling.",
+"You flattened their boss, {n}. Now try me.",
+"Next chief is mine, {n}. Hear me?"
+],
+"woman": [
+"Hah! {n} went straight through their leader!",
+"Their chief's down. Growl, {n}! You earned it.",
+"Don't anyone cross {n}. Their boss just folded."
+]
+},
+"home/The boss was hard | I did it": {
+"man": [
+"I got their chief. Let me lie down.",
+"I've never hit anyone that long. Their chief's done.",
+"I had to think. That chief was hard."
+],
+"woman": [
+"I hit that chief till my arms quit.",
+"That leader hit like I do. I hurt everywhere.",
+"Down. Finally down. Nobody touch me."
+]
+},
+"home/The boss was hard | Torv did it": {
+"man": [
+"That boss nearly had you, {n}. I saw red.",
+"Sit down, {n}. That chief's finished.",
+"{n} dropped their chief. My fists won't unclench."
+],
+"woman": [
+"Nobody shove {n} today. They finished that leader.",
+"You wouldn't let go of that chief, {n}. Good.",
+"Long and ugly. But {n} got their leader."
+]
+},
+"home/The boss beat us": {
+"man": [
+"Their boss beat me. Don't say it again.",
+"I couldn't drop their boss. What am I for?",
+"Lost to their chief. Lock me in, quick."
+],
+"woman": [
+"Their leader's still standing. I can't sleep on that.",
+"I hit their leader. They didn't even blink.",
+"Their leader threw us about like sacks!"
+]
+},
+"home/Torv did most of the fighting": {
+"man": [
+"{n} did my share. I don't like owing.",
+"Who made you that angry, {n}? You flattened everyone.",
+"I won't growl at {n} today. They fought hardest."
+],
+"woman": [
+"You took all mine, {n}!",
+"{n} hits and hits. I like that.",
+"Every time I swung, {n} had them down."
+]
+},
+"home/Torv took the blows for us": {
+"man": [
+"Why'd you take those blows, {n}? Nobody asked.",
+"{n} took every blow. Get them a seat. Move!",
+"Get away from {n}! They've been hit enough."
+],
+"woman": [
+"Those hits were mine, {n}. Idiot.",
+"Whoever hit {n}, I hit twice.",
+"{n} took our beating. Nobody shove {n} tonight."
+]
+},
+"home/What a moment Torv had": {
+"man": [
+"{n}. I saw that. Bloody hell.",
+"I backed off, {n}. I never back off.",
+"I forgot to swing. I was watching {n}."
+],
+"woman": [
+"My neck's still prickling, {n}. That was something.",
+"For once they all stared at {n}, not me.",
+"{n}! I howled when you did that!"
+]
+},
+"home/I'm hurt": {
+"man": [
+"I'm bleeding. Where's that healer?",
+"Hold me down. Then let the healer in.",
+"This wound's bad. I've stopped shouting."
+],
+"woman": [
+"Healer! Now! Before I kick something!",
+"It hurts. Get the healer. Nobody else.",
+"I'm hurt. Don't crowd me!"
+]
+},
+"home/Torv is hurt": {
+"man": [
+"{n}'s bleeding. Why's nobody running?",
+"Bite on something, {n}. The healer's coming.",
+"Don't argue, {n}. Healer. Now."
+],
+"woman": [
+"Which one of them hurt {n}? Which one?",
+"Gently with {n}, healer. I'm watching you.",
+"Keep your eyes open, {n}, or I'll slap you."
+]
+},
+"home/I nearly died": {
+"man": [
+"They almost finished me. Me!",
+"Still alive! Hear that? Alive!",
+"I should be dead. Leave me be tonight."
+],
+"woman": [
+"I nearly died. Sit near me. Not close.",
+"I thought I was dead. I'm still shaking. Get back.",
+"They nearly had me. I clawed my way out."
+]
+},
+"home/Torv nearly died": {
+"man": [
+"{n} was nearly gone. I bit my own hand.",
+"Too close, {n}! Never again. You hear me?",
+"Nobody shove {n} tonight. They nearly died."
+],
+"woman": [
+"They nearly killed {n}. I still want their throats.",
+"Don't nearly die near me, {n}. I hated it.",
+"Nearly lost {n}. Give me something to hit."
+]
+},
+"home/All the pay": {
+"man": [
+"Full pay. I had my fists ready.",
+"The whole lot. Smart client.",
+"Whole pay. I sweated for that. Remember it."
+],
+"woman": [
+"Full pay. Good. Is there meat tonight?",
+"Anybody grabs that pay, I grab them.",
+"They paid up. I'd stared hard enough."
+]
+},
+"home/Part of the pay": {
+"man": [
+"They shorted you. Say the word.",
+"Don't thank them for that. It's short.",
+"Short pay. Keep me away from that client."
+],
+"woman": [
+"It's short. Let me visit them.",
+"I got bruised for some of the pay?",
+"Short pay. I bet they smiled, too."
+]
+},
+"home/No pay": {
+"man": [
+"Unpaid. I know what I'd break first.",
+"They cheated you. I'm shaking.",
+"Not one coin? I'll chew my door tonight."
+],
+"woman": [
+"No pay? Point me at their door.",
+"Nothing? I'll have it out of their teeth!",
+"No pay. Nobody ask me to be calm."
+]
+},
+"home/We found something": {
+"man": [
+"Here. Found on the way. Yours.",
+"Look what turned up. I don't trust it.",
+"What we found better be worth the walk."
+],
+"woman": [
+"We found something. Nobody grab.",
+"See what we found? I growled at it first.",
+"Didn't wreck what we found. I was careful."
+]
+},
+"home/What I packed was worth it": {
+"man": [
+"It did its job. I'm packing it again.",
+"I thought before I packed. It helped.",
+"I packed it, we used it. Don't look surprised."
+],
+"woman": [
+"That thing I packed? Nobody else touches it.",
+"I packed right. Say it. Say I was right.",
+"Glad I packed that. I nearly threw it away."
+]
+},
+"home/I never needed what I packed": {
+"man": [
+"Carried it all day. I want to bite it.",
+"Who said pack that? I never used it!",
+"Never needed it. My shoulder's sore. Grr."
+],
+"woman": [
+"Never used what I packed. Stupid thing.",
+"All that way! I could've thrown it!",
+"Packed it for nothing. Take it off me."
+]
+},
+"home/Packed it and got hurt anyway": {
+"man": [
+"What I packed did nothing. Fetch the healer.",
+"Never packing that again. I'm wounded anyway.",
+"I was careful for once! I'm still bleeding!"
+],
+"woman": [
+"I'm burning what I packed. It still hurts!",
+"Packed for it. Hurt anyway. Not one word.",
+"Who said pack that? I'm bleeding! Come here!"
+]
+},
+"home/I did well on the way | At a curio": {
+"man": [
+"My hands behaved. First time ever.",
+"Fiddly work. I got it right. Me!",
+"I can do more than punch. You saw."
+],
+"woman": [
+"I did it. Without hitting anything.",
+"Slow and careful. I hated it. It worked.",
+"You all thought I'd smash through. I didn't."
+]
+},
+"home/Torv did well on the way": {
+"man": [
+"Good hands, {n}. Mine only make fists.",
+"I'd have kicked it. {n} got it right.",
+"That would've driven me mad, {n}. Well done."
+],
+"woman": [
+"How are you that patient, {n}?",
+"I shut everyone up so {n} could manage it.",
+"I'm no good at tricky things. Show me, {n}."
+]
+},
+"home/I failed on the way": {
+"man": [
+"Stupid hands! I nearly had it!",
+"I botched it. I'm growling at myself.",
+"I rushed it, back on the road. Damn!"
+],
+"woman": [
+"It went wrong. So I kicked it.",
+"Laugh at my mess and you'll limp.",
+"Don't give me the fiddly bits! I ruin them!"
+]
+},
+"home/Torv failed on the way": {
+"man": [
+"I nearly bit you, {n}. You botched it.",
+"What was that, {n}? What was that?",
+"You ruined it, {n}. Come punch something with me."
+],
+"woman": [
+"Anyone laughs at {n}'s mistake, I'm coming over.",
+"{n}! I could've ruined that myself!",
+"Quit saying sorry, {n}! It went wrong!"
+]
+},
+"week/I went up a level": {
+"man": [
+"Hit me. I won't even sway now.",
+"Two guards won't hold me now.",
+"Stronger. Good. Let them see it."
+],
+"woman": [
+"I'm stronger. Everybody, move back.",
+"Grr. I could snap a door now.",
+"Somebody big. Bring me somebody big."
+]
+},
+"week/I got better at my skill": {
+"man": [
+"I got it right. Nobody breathe.",
+"I used to break things doing this.",
+"My hands do what I tell them now."
+],
+"woman": [
+"I'm good at this. Say I'm not.",
+"Who called me clumsy? Stand up.",
+"I've got quicker. Don't crowd me."
+]
+},
+"week/My training is done": {
+"man": [
+"My teacher never flinched. I respect that.",
+"Lessons done. Test me. Go on!",
+"No more teacher? Rrgh. I'd got used to them."
+],
+"woman": [
+"Lessons are over. Nobody lost a tooth.",
+"Finished. Don't you dare clap.",
+"I learnt it. Now get off my back."
+]
+},
+"week/A week of lessons": {
+"man": [
+"I punched the wall after every lesson.",
+"All week my teacher stood out of reach.",
+"Stop saying relax, teacher! I am relaxed!"
+],
+"woman": [
+"Do it again, they say. Again! Grr.",
+"I nearly hit my teacher the first day.",
+"Breathe first, then shout. I'm trying."
+]
+},
+"week/I taught somebody": {
+"man": [
+"I shouted at my pupil. I shouldn't have.",
+"Teaching's hard. My jaw aches.",
+"Nobody else hits my pupil. Nobody!"
+],
+"woman": [
+"Pupil! Once more, before I get angry.",
+"Why give me a pupil? I've no patience.",
+"When I was taught, I got slapped."
+]
+},
+"week/A week of work": {
+"man": [
+"My back's on fire. Don't slap it.",
+"I worked hard. Nobody had to shove me.",
+"More work? Load me up."
+],
+"woman": [
+"Worked all week. Still want to hit something.",
+"I'm tired. That makes me worse. Shift.",
+"Don't you ever give me the light load."
+]
+},
+"week/A week without a job": {
+"man": [
+"Everybody's busy. I just pace. Grr.",
+"I punched my wall all day. Nothing else.",
+"A whole week idle. My fists itch."
+],
+"woman": [
+"I get nasty with no work.",
+"I picked three fights. I was bored.",
+"All week, nothing. I bit my nails bloody."
+]
+},
+"week/A week in bed": {
+"man": [
+"Lying there, anybody could've jumped me.",
+"I bit the pillow. Every night.",
+"I woke up swinging. All week."
+],
+"woman": [
+"Tuck me in again and I'll scratch.",
+"I slept with one fist closed all week.",
+"Enough bed. Move, I'm getting up!"
+]
+},
+"week/Came home hurt": {
+"man": [
+"Nobody touches this wound but me.",
+"They got me. I kept hitting.",
+"Clean the wound quick. I'll try not to swing."
+],
+"woman": [
+"Somebody got me. I want their name.",
+"Don't coo at me. It's a wound.",
+"I was too angry to feel it, then."
+]
+},
+"week/Healed": {
+"man": [
+"Wound's gone. Grab me, go on!",
+"I picked at it. It healed anyway.",
+"Nothing hurts. I feel... calm. Huh."
+],
+"woman": [
+"Healed. Now I owe somebody a wound.",
+"I can hit properly again. Good.",
+"It's closed up. Quit fussing over me."
+]
+},
+"week/A better mood | A thrall's fear went down": {
+"man": [
+"I turned my back on a guard today.",
+"You don't hit for nothing. I noticed.",
+"Come in. I won't jump at you."
+],
+"woman": [
+"You came close. I didn't growl.",
+"You can stand there. No nearer.",
+"Your guards can stop jumping. I'm calm."
+]
+},
+"week/A worse mood | A thrall's fear went up": {
+"man": [
+"You scare me. I hate that.",
+"I bite when I'm scared. Stay off.",
+"I don't sleep now. I listen for you."
+],
+"woman": [
+"I hear the guards and my teeth clench.",
+"Don't come in! Don't!",
+"I sleep in the corner now. Facing out."
+]
+},
+"week/Too little food": {
+"man": [
+"That's all I get? That's nothing!",
+"More food. I'm shaking here.",
+"I've bitten people for bread. I would again."
+],
+"woman": [
+"Feed me before I grab somebody's plate.",
+"I'm hungry. Don't eat near me.",
+"I licked the bowl. Then I threw it."
+]
+},
+"week/Nothing for their wellbeing | The goods ran out": {
+"man": [
+"It's the only thing that calms me.",
+"Next time, hide some for me.",
+"I waited my turn. And there's none!"
+],
+"woman": [
+"I had one nice thing here. One!",
+"Somebody used too much. Who was it?",
+"Nothing for us this week? I'm sore. Grr."
+]
+},
+"week/Nothing for their discipline | The goods ran out": {
+"man": [
+"No shouting. My ears feel wrong.",
+"I braced every morning. Nobody came.",
+"Go easy on me and I'll get worse."
+],
+"woman": [
+"No punishment all week. What are you planning?",
+"Come on, guards. I'm ready for you!",
+"Nobody grabbed me all week. I can't settle."
+]
+},
+"week/Something new to eat | The first time": {
+"man": [
+"Don't talk to me. I'm tasting this.",
+"Smells odd. I'll eat it.",
+"What's this called? Tell me. Quick!"
+],
+"woman": [
+"What is this stuff? You try it first.",
+"New food. Mine. Back off.",
+"I growled at it. Then I ate it."
+]
+},
+"week/Something new for their wellbeing | A rug, soap, a cloak": {
+"man": [
+"It felt good. That made me angry.",
+"Show me how it works. Don't laugh.",
+"This new thing's ours. Guards, hands off!"
+],
+"woman": [
+"That's for us? What do you want for it?",
+"I used it. Nobody say a word.",
+"Nobody gives me nice things. I break them."
+]
+},
+"week/Something new for their discipline | Harder work, more guards": {
+"man": [
+"Hit me the old way. Not that!",
+"Whose idea was that? I'll remember you.",
+"That new thing. I dream about it."
+],
+"woman": [
+"Something new to hurt us? Try me.",
+"Use it on me. The others just cry.",
+"I didn't make a sound. Not one."
+]
+},
+"week/We ran out of something": {
+"man": [
+"I reached for it. Nothing. Grr.",
+"None? Then I'm going to shout.",
+"Don't tell me to wait for more."
+],
+"woman": [
+"All gone? Don't look at me!",
+"It's run out. Whose fault? Point!",
+"Who's got more? I'll go and grab it."
+]
+},
+"week/Something is running low": {
+"man": [
+"Send me for more. They won't argue.",
+"Hands off what's left!",
+"I've fought over scraps before. I will again."
+],
+"woman": [
+"Running out? Why's everybody so calm?",
+"I turn nasty when things run short.",
+"Nobody cuts my share. Nobody."
+]
+},
+"week/A new building": {
+"man": [
+"Nobody's locking me in that new place.",
+"I kicked the new door. It held.",
+"Too many new corners. Who's behind them?"
+],
+"woman": [
+"Another building? I'd just learned the ways out.",
+"New place. Don't shut the door behind me.",
+"If that new roof creaks, I'll scream."
+]
+},
+"week/A building got better": {
+"man": [
+"More room. More fools to fill it.",
+"All that hammering. I nearly hit somebody.",
+"Bigger. Good. Stand further off."
+],
+"woman": [
+"Good work, that. There. I said it.",
+"Stronger, is it? Let me shove it.",
+"They made it bigger. I still feel penned in."
+]
+},
+"week/We made something new | The one who made it": {
+"man": [
+"I've only ever broken things before.",
+"Drop that and you'll bleed. I made it.",
+"Nearly smashed it. Twice. It's done now."
+],
+"woman": [
+"Nobody helped me make it. I growled at them.",
+"It fought me. I won.",
+"Say it's ugly. Go on."
+]
+},
+"week/We finished somebody's order": {
+"man": [
+"It's gone? Good. I was sick of it.",
+"If the client moans, send me round.",
+"They've got it. Now leave me alone."
+],
+"woman": [
+"Did the client say thanks? They should.",
+"Next order. Come on. I can't sit still.",
+"It got there whole? Huh. Good."
+]
+},
+"week/We found a recruit | A new person waits at the door": {
+"man": [
+"Tell them about me before they say yes.",
+"If they join, they sleep far from me.",
+"Who is it? Don't surprise me."
+],
+"woman": [
+"Don't hide me when they visit.",
+"Say no if they grin too much.",
+"Do they shout? I can't stand shouters."
+]
+},
+"week/We took a captive": {
+"man": [
+"You in there! Stop looking at me!",
+"Is that one a screamer? I need sleep.",
+"Don't poke them. I hated that."
+],
+"woman": [
+"Let them shout in there. It helped me.",
+"Throw them a blanket and step back.",
+"I know that cage. My knuckles remember."
+]
+},
+"week/We found a relic": {
+"man": [
+"I'd have smashed it. Lucky you found it.",
+"Somebody dead wants that back. Let them come.",
+"Old things make my neck prickle."
+],
+"woman": [
+"Don't wave that old thing near me.",
+"Why's everybody whispering? It's only old.",
+"I want to hold it. Nobody lets me."
+]
+},
+"week/A rare recruit": {
+"man": [
+"They'd better not order me about.",
+"I was the hardest man in my village. Ask them.",
+"Stop whispering about them!"
+],
+"woman": [
+"That good? Let them try me.",
+"Don't hold them up against me. Don't.",
+"Nobody ever fussed like this over me."
+]
+},
+"week/A rare captive": {
+"man": [
+"Stop fussing round that cage! Move!",
+"That one's dangerous. I can smell it.",
+"Nobody was this careful with me."
+],
+"woman": [
+"A fortune in that cage? I'll sleep lightly.",
+"Don't you bow to them. They're caged.",
+"How much? For one person? Grr."
+]
+},
+"week/A rare relic": {
+"man": [
+"Never seen one like it. Shut up. I'm looking.",
+"Quit shoving! I'm looking too!",
+"That's worth more than me. Grr."
+],
+"woman": [
+"If thieves come for that, wake me.",
+"Look at it. Even my fists went loose.",
+"My heart's pounding. Over an old relic!"
+]
+},
+"week/I'm new here | A thrall's first week": {
+"man": [
+"First man to call me tame loses teeth.",
+"Thrall, then. Don't whistle for me.",
+"I still wake up swinging at the bars."
+],
+"woman": [
+"I know my work now. Don't hover.",
+"Thrall. I still growl when I hear it.",
+"I sleep now. Fists shut, but I sleep."
+]
+},
+"week/Somebody joined us": {
+"man": [
+"Warn the new one. Never wake me suddenly.",
+"Who told them I'm dangerous? Good.",
+"Keep the new one out of my reach."
+],
+"woman": [
+"New one! Say your name. Loudly!",
+"I growled at the new one. Didn't mean it.",
+"If the new one hums, I'll snap."
+]
+},
+"week/Somebody became a thrall": {
+"man": [
+"They'll hate you for a while. I did.",
+"Laugh at the new thrall and I'll swing.",
+"New thrall. Don't crowd me."
+],
+"woman": [
+"Put the new thrall by me. I'll growl for them.",
+"They'll want to break something. Let them.",
+"Talk straight to the new thrall. No cooing."
+]
+},
+"week/Somebody left us": {
+"man": [
+"Walked out? And nobody stood in the way?",
+"Who drove them off? Point.",
+"Good. They never stopped looking at me."
+],
+"woman": [
+"They'd had enough? They should've shouted.",
+"Gone for good? Fine. Fine!",
+"Did they slam the door? I hope so."
+]
+},
+"week/You sent somebody away": {
+"man": [
+"I've done worse. Why them?",
+"You threw them out. Now I'm twitchy.",
+"Gone? We weren't done arguing."
+],
+"woman": [
+"If they come back shouting, wake me.",
+"One word and they're gone. That scares me.",
+"You could have warned us!"
+]
+},
+"week/Somebody was sold | A thrall or captive": {
+"man": [
+"Sell me and I'll break the buyer's nose.",
+"Did they go quietly? I wouldn't.",
+"You sold them. Get away from me."
+],
+"woman": [
+"Don't say what they fetched. I'll scream.",
+"If that buyer hits them, I'll find out.",
+"You took coin for them. I feel sick."
+]
+},
+"week/Somebody escaped": {
+"man": [
+"Don't send me after them. I'd hurt them.",
+"Stop counting us! I'm still here!",
+"Good. Hope they knocked somebody flat."
+],
+"woman": [
+"Run, you fool! Don't look back!",
+"Got clean away? Ha!",
+"They ran, and never said a word to me!"
+]
+},
+"week/Torv and I are friends": {
+"man": [
+"Don't creep up, {n}. I'd hate to hit you.",
+"{n} can sit here. Only {n}.",
+"{n} shouted back at me. I like {n}."
+],
+"woman": [
+"{n} never says calm down. That's why.",
+"My friend, {n}. Laugh and you'll limp.",
+"{n}, if somebody hurts you, say who."
+]
+},
+"week/Torv is my best friend": {
+"man": [
+"Where's {n}? I'm worse without {n}.",
+"Best friend. Me. {n} said it out loud.",
+"Hurt {n} and I won't stop hitting."
+],
+"woman": [
+"Only {n} dares sit this close.",
+"I've never once swung at {n}.",
+"{n} grabs my wrist and I stop."
+]
+},
+"week/Torv is my rival": {
+"man": [
+"Arm on the table, {n}. Now.",
+"I was always the strongest. Then came {n}.",
+"They nod at {n}. They should nod at me."
+],
+"woman": [
+"Who says {n} is tougher than me?",
+"Again, {n}. Until one of us drops.",
+"My jaw aches from watching {n} win."
+]
+},
+"week/Torv is my enemy": {
+"man": [
+"I see {n} and my teeth hurt.",
+"Put {n} in my cell. Shut the door.",
+"One more word, {n}. One more."
+],
+"woman": [
+"I know where {n} sleeps.",
+"Don't seat me by {n}. There'll be blood.",
+"{n} again. Somebody hold me back."
+]
+},
+"week/Torv and I drifted apart": {
+"man": [
+"Swear at me, {n}. Say anything.",
+"{n} and me. Gone quiet.",
+"{n} used to shove me back. I miss that."
+],
+"woman": [
+"{n} walks round me now. Like the rest.",
+"I'd have bitten someone for {n}, once.",
+"We never even came to blows, {n}."
+]
+},
+"week/Torv and I made peace": {
+"man": [
+"Leave {n} be. We've settled it.",
+"No more shoving, {n}. I'm tired of it.",
+"I was wrong, {n}. I won't repeat it."
+],
+"woman": [
+"Fine, {n}. I won't break your nose.",
+"Did I hurt you, {n}? Show me.",
+"{n} came close. I kept my fists down."
+]
+},
+"week/Torv and I are in love": {
+"man": [
+"{n} picked me. Me! Nobody picks me.",
+"My heart's banging, {n}. Feel it.",
+"I love {n}. Stop staring!"
+],
+"woman": [
+"{n} touched my face. I didn't bite.",
+"Mine. {n} is mine.",
+"Are you scared of me, {n}? Don't be."
+]
+},
+"week/Torv and I are in trouble | A couple who quarrel": {
+"man": [
+"I can't punch this better, {n}.",
+"Rowed with {n} again. Don't ask.",
+"I shout, {n} shouts. Then nobody talks."
+],
+"woman": [
+"I punched the wall, {n}. Not you.",
+"{n} flinches when I shout now.",
+"I'm sorry, {n}. There. Don't make me shout it."
+]
+},
+"week/Torv and I broke up": {
+"man": [
+"My chest hurts. {n} did that.",
+"Go on, {n}. Go. Before I beg.",
+"We're done, but nobody touches {n}. Hear me?"
+],
+"woman": [
+"Say {n}'s name again. I dare you.",
+"I want to smash something. I've lost {n}.",
+"I was too rough with {n}. I know it."
+]
+},
+"week/Torv and I are together again": {
+"man": [
+"Who said {n} was done with me? Who?",
+"{n} came back. I'd have crawled.",
+"I'll shout less this time, {n}. I swear."
+],
+"woman": [
+"{n} still wants me. Temper and all.",
+"Closer, {n}. I missed your smell.",
+"Nobody gets between me and {n} again."
+]
+},
+"week/Torv is my family | They find out": {
+"man": [
+"Family, {n}? Say that again. Slowly.",
+"I should've been there to guard you, {n}.",
+"We're family, {n}. So shove me. Go on."
+],
+"woman": [
+"Do you bite too, {n}? Our family does.",
+"Hit {n} and you've hit my family.",
+"I could've hurt you, {n}. My own family."
+]
+},
+"week/My family is in our cage | Kin taken captive": {
+"man": [
+"That's my family! Put me in instead!",
+"Who caught my family? Give me a name.",
+"I'll tear those bars out. That's family."
+],
+"woman": [
+"Poke my family and lose the finger.",
+"Get away from that cage! That's my blood!",
+"My family will bite you. I taught them."
+]
+},
+"week/The week's news | An event": {
+"man": [
+"What now? Tell me straight.",
+"Didn't see that coming. I don't like that.",
+"Who do I hit about this week?"
+],
+"woman": [
+"Strange week. My fists won't open.",
+"Don't creep up on me. Not this week.",
+"This week made my neck prickle."
+]
+},
+"week/A long event is over": {
+"man": [
+"Took long enough. Good riddance.",
+"It's over? Nobody tells the cells anything.",
+"All that time. My temper's worn through."
+],
+"woman": [
+"Over? Then my jaw can unclench.",
+"Finished? Good. Everybody get away from me.",
+"It's done. I'll sleep with both eyes shut."
+]
+},
+"week/Spring comes": {
+"man": [
+"Spring. My blood's up. Stand clear.",
+"Rams butt heads in spring. I understand them.",
+"Sing about spring somewhere else."
+],
+"woman": [
+"Spring. Everybody's cheerful. Keep it over there.",
+"I wrestled my brother in spring mud.",
+"Bring me spring flowers and I'll eat them."
+]
+},
+"week/Summer comes": {
+"man": [
+"Summer. Give me rocks to break outside.",
+"Sweat in my eyes. Don't creep up.",
+"Whoever's singing about summer, stop."
+],
+"woman": [
+"Summer flies. I'll kill every one.",
+"Too hot. Nobody lean on me.",
+"Summers, that river was mine. Nobody else swam."
+]
+},
+"week/Autumn comes": {
+"man": [
+"Harvest brawls. I miss those.",
+"Autumn fog. Call out or I swing.",
+"Autumn. Give me an axe and some logs."
+],
+"woman": [
+"Boars get mean in autumn. I like boars.",
+"Don't tell me autumn's pretty. It's cold.",
+"Apples are ripe. I'll kick the tree."
+]
+},
+"week/Winter comes": {
+"man": [
+"Snow. They always sent me out in it.",
+"Ice on the water? I'll punch it.",
+"Winter nights. Shiver quietly, all of you."
+],
+"woman": [
+"Snow. Throw some at me. Go on.",
+"My knuckles split every winter.",
+"Wolves come close now. Let them come."
+]
+},
+"paper/Goods came in": {
+"man": [
+"What fool let go of it?",
+"New stuff? Let me see. Move!",
+"I'm hauling it, aren't I? Then move."
+],
+"woman": [
+"Nobody got hurt for it? Strange.",
+"Touch my share and lose a finger.",
+"Is it heavy? Give me something heavy."
+]
+},
+"paper/Goods stolen or spoiled": {
+"man": [
+"All that hauling. For nothing!",
+"Find who did it. I'll hold them down.",
+"Gone? Grr. I'm kicking a wall."
+],
+"woman": [
+"Give me a name. Just one.",
+"Wasn't me. I'd say so.",
+"If it was rats, I'll stamp on them."
+]
+},
+"paper/Gold came in": {
+"man": [
+"So who got robbed?",
+"I never got a coin without a bruise.",
+"Count it somewhere else. My hands itch."
+],
+"woman": [
+"I've cracked jaws for less gold.",
+"Don't wave it at me.",
+"Buy a stronger door. I kick hard."
+]
+},
+"paper/Gold stolen": {
+"man": [
+"Who had the purse? Bring them here.",
+"My jaw's tight. It wasn't even my gold.",
+"Put me by the chest tonight."
+],
+"woman": [
+"Somebody's ribs will pay for that.",
+"Someone cheated me once. They limp now.",
+"Gold gone? I want to bite somebody."
+]
+},
+"paper/A building does well": {
+"man": [
+"All that banging. My head will split.",
+"Good. Now feed them more.",
+"Leave them be, you lot."
+],
+"woman": [
+"Good week? Then get off my back.",
+"Give me the heaviest job in there.",
+"They'll start singing. I hate singing."
+]
+},
+"paper/A building does badly": {
+"man": [
+"Work, damn you!",
+"Who's in their way? I'll drag them out.",
+"Don't look at me. I hit nobody there."
+],
+"woman": [
+"Shout at me for it. Go on. Try.",
+"I'll stand behind them. They'll hurry.",
+"I want to smash that whole place up."
+]
+},
+"paper/Somebody works better": {
+"man": [
+"That one's got teeth. I like it.",
+"I'll beat that by tomorrow. Watch me.",
+"What are you feeding them?"
+],
+"woman": [
+"What are they so angry about?",
+"Say I should copy them. I'll snarl.",
+"Fast, that one. I'd still catch them."
+]
+},
+"paper/Somebody works worse": {
+"man": [
+"Sulking? Go and punch a post. I do.",
+"Sick? Then lie down, damn it.",
+"Wake up, you!"
+],
+"woman": [
+"I'll growl at them. That works.",
+"They get a bad week. I get yelled at.",
+"Dawdle in my way and I'll shove."
+]
+},
+"paper/A whole group works better": {
+"man": [
+"Too many elbows about. I'll work outside.",
+"Harder! Hit it harder!",
+"Good. Nobody's got time to pick on me."
+],
+"woman": [
+"Rush all you like. Don't bump me.",
+"Who shouted at them? It worked.",
+"So cheerful. It makes my teeth hurt."
+]
+},
+"paper/A whole group works worse": {
+"man": [
+"Don't blame me. I haven't bitten anyone.",
+"Lift your feet!",
+"I've done my share. Who hasn't? Point."
+],
+"woman": [
+"Get up, all of you. Up!",
+"Nobody sigh near me.",
+"First one to moan gets my elbow."
+]
+},
+"paper/Something is free this week | A need costs nothing": {
+"man": [
+"Mine. Hands off.",
+"If a thrall goes without, I'll roar.",
+"Good. Nobody can shout when I take some."
+],
+"woman": [
+"Thralls too? Say it. Thralls too?",
+"I'm first. Try and shift me.",
+"I'm used to snatching. This feels wrong."
+]
+},
+"paper/We use less this week": {
+"man": [
+"Who's going without? Make them eat.",
+"Any left over? I want it.",
+"I've lived on crusts. Don't make me again."
+],
+"woman": [
+"Did you cut the thralls' share? Answer me.",
+"Hunger makes me worse. Remember that.",
+"I took less. Don't thank me."
+]
+},
+"paper/We use more this week": {
+"man": [
+"Pigs, the lot of you.",
+"More sacks to haul. Always my back.",
+"Then send me out for more!"
+],
+"woman": [
+"I eat fast. That's all. Quit staring.",
+"Take my bread and I'll throw the plate.",
+"I went hungry once. I got nasty."
+]
+},
+"paper/Quests pay better": {
+"man": [
+"Whose head is worth that much?",
+"Somebody's scared, to pay like that.",
+"Make them pay first. Then let me loose."
+],
+"woman": [
+"The coin's yours. Give me the hitting.",
+"Take me. Now. Before it drops.",
+"I broke arms for pay once. Good pay."
+]
+},
+"paper/Quests pay worse": {
+"man": [
+"Say no. Slam the door on them.",
+"Take it anyway. I'm going mad indoors.",
+"That's all? Shake them. More falls out."
+],
+"woman": [
+"Cheap swine. I'd spit on their coin.",
+"I don't care. Is there hitting?",
+"They think you're soft. Get angry!"
+]
+},
+"paper/Harder enemies, richer loot": {
+"man": [
+"About time somebody hit me back.",
+"Leave the soft ones home. Take me.",
+"Let them come!"
+],
+"woman": [
+"Good. I hate it when they drop fast.",
+"Tougher? My knuckles itch.",
+"Take the loot. Leave me the big one."
+]
+},
+"paper/The squad starts out weak | Fog, bad air, no sleep": {
+"man": [
+"Sleep, damn you. I'll watch the door.",
+"My legs hurt. My fists don't.",
+"Feed them double. Argue and I'll hit you."
+],
+"woman": [
+"Cold water. On your faces. Now.",
+"Nobody carries me. I'll crawl first.",
+"Worn out? Get angry. It helps."
+]
+},
+"paper/A useful gift | A potion or something to learn from": {
+"man": [
+"Nobody brings me anything. Fine.",
+"Well, use it!",
+"Don't hand me that gift. I'll break it."
+],
+"woman": [
+"Does it have an edge?",
+"I got a ribbon once. I burned it.",
+"Presents make me growl. I don't know why."
+]
+},
+"paper/Somebody learned a lot": {
+"man": [
+"Now teach me. And don't laugh.",
+"I learned one thing. Hit hard.",
+"Anyone who mocks them for it answers to me."
+],
+"woman": [
+"I only learn when it hurts.",
+"My head gets hot just hearing that.",
+"Clever now? Don't you look down at me."
+]
+},
+"paper/A lesson went faster": {
+"man": [
+"Quit bragging and practise.",
+"No stick? And they still learned?",
+"Next lesson's in the yard. With me."
+],
+"woman": [
+"My teacher ran. I'd thrown the stool.",
+"Hurry up, then. I want somebody to spar with.",
+"Sit still that long? I'd smash something."
+]
+},
+"paper/A stranger at the gate | A recruit": {
+"man": [
+"Warn them about me. Somebody always does.",
+"Let me look them over. Alone.",
+"Are they strong? I want to know. Now."
+],
+"woman": [
+"Shout at them. See if they flinch.",
+"Not near me. Put them somewhere else.",
+"If they grin at me, I'll swing."
+]
+},
+"paper/New captives": {
+"man": [
+"Let them shout. I shouted for days.",
+"One of them will try me. Men do.",
+"Keep your hands off my bars, new ones."
+],
+"woman": [
+"Did they kick? I kicked.",
+"Touch my blanket and you bleed.",
+"Not in my cell. Not one."
+]
+},
+"paper/An old thing turned up | A relic": {
+"man": [
+"Old or not, I could break it.",
+"Get that relic away from me.",
+"It cracks, you blame me. I know you."
+],
+"woman": [
+"Is it a weapon? Say it's a weapon.",
+"Hands off that relic. All of you.",
+"Let me hold it. Don't flinch."
+]
+},
+"paper/A box turned up | A lootbox": {
+"man": [
+"Lid's stuck? I've got teeth.",
+"Something jumps out, I bite it.",
+"What's in the box? Tell me. Now."
+],
+"woman": [
+"Fetch me a rock. I'll open it.",
+"Shut lids make me angry.",
+"I'll sit on it. Nobody gets near."
+]
+},
+"paper/People came to join us": {
+"man": [
+"Tell them which cell is mine.",
+"More people? It's too loud already.",
+"Warn the new ones. Never wake me up."
+],
+"woman": [
+"Which newcomer hits hardest? I want that one.",
+"Keep walking, new ones. This corner's mine.",
+"Somebody told them I bite. Good."
+]
+},
+"paper/A captive may escape": {
+"man": [
+"Run, then. Run fast.",
+"Wake me, captive, and you'll regret it.",
+"I'd have gone through the guard. Not round."
+],
+"woman": [
+"Don't hurt the guard, captive. That one's mine.",
+"Put me by that captive's door tonight.",
+"I tried running. I punched the wrong guard."
+]
+},
+"paper/Captives obey better": {
+"man": [
+"They've gone soft. I haven't.",
+"Finally. I can sleep without yelling at them.",
+"Too quiet down there. I don't trust it."
+],
+"woman": [
+"So I'm the only bad one left?",
+"Good. Fewer faces I have to slap.",
+"Who got to them? Tell me."
+]
+},
+"paper/Captives obey worse": {
+"man": [
+"Stop banging! I'm trying to sleep!",
+"Louder! Make them hear you!",
+"Shut up down there! Or I'll shut you!"
+],
+"woman": [
+"I broke my knuckles on that wall. Idiots.",
+"Don't look at me. It's them!",
+"They've got teeth, that lot. I like them."
+]
+},
+"paper/A faction likes us more": {
+"man": [
+"Friends now? So I can't hit them?",
+"Their people had better not pat me.",
+"If that lot visits, lock my door. Quick."
+],
+"woman": [
+"I'm not smiling at them. Don't ask.",
+"They like us? Good. Do they wrestle?",
+"Fine. I won't spit at their lot."
+]
+},
+"paper/A faction likes us less": {
+"man": [
+"Let them come. I'll be up.",
+"What did they call us? Tell me!",
+"They spit at us, I spit back."
+],
+"woman": [
+"Don't you grovel to them. Don't you dare.",
+"Whose jaw do I break for that?",
+"A whole land! My blood's up."
+]
+},
+"paper/Factions at war": {
+"man": [
+"Let them bleed. Stay out of it.",
+"Two whole lands swinging. And I'm in here.",
+"War! My blood's up. Move back."
+],
+"woman": [
+"I threw stones at soldiers. Any soldiers.",
+"They'd better keep off our walls.",
+"Soldiers will come looking for thralls. I'll bite."
+]
+},
+"paper/Everybody is in a good mood": {
+"man": [
+"Fine. Be happy. Over there.",
+"I feel it too. Tell nobody.",
+"Whoever spoils this, I'll break their nose."
+],
+"woman": [
+"I growled, and they still smiled at me.",
+"All this laughing. Is it about me?",
+"Haven't hit anybody all week. Feels strange."
+]
+},
+"paper/Everybody is in a bad mood": {
+"man": [
+"Hit something. It helps.",
+"Kick me over it and I'll bite.",
+"Stop sighing! All of you!"
+],
+"woman": [
+"Now you all scowl like me.",
+"Come and shout at me. I'll shout back.",
+"I can't hit a bad mood. I hate that."
+]
+},
+"paper/The thralls are afraid": {
+"man": [
+"Stop shaking. It's not you I'll hit.",
+"Me, scared? Say that again!",
+"They shuffle further from me every night."
+],
+"woman": [
+"Is it me? Say it's not me.",
+"Sleep. I'm by the door. Nobody gets past.",
+"Who's been hurting them? I'll find out."
+]
+},
+"paper/The thralls are calm": {
+"man": [
+"One sat next to me. I let them.",
+"Good. The crying was driving me mad.",
+"Calm? I'm not calm!"
+],
+"woman": [
+"They've started arguing with me. Good for them.",
+"I growled and nobody jumped. Good.",
+"I don't guard my bowl now. Much."
+]
+},
+"paper/Two became close": {
+"man": [
+"Not by my cell. Go whisper elsewhere.",
+"Nobody sits that close to me.",
+"So close, all day. How do they stand it?"
+],
+"woman": [
+"Somebody held my hand. I broke their fingers.",
+"Leave those two alone. I mean it.",
+"If either one cries, I'm breaking something."
+]
+},
+"paper/Two are quarrelling": {
+"man": [
+"Pull them apart? I'll do it. Roughly.",
+"Took four men to stop my quarrels.",
+"Not by my door. Fight somewhere else."
+],
+"woman": [
+"Don't drag me in. You'll both be sorry.",
+"Who started it? I'll have a word. Loud.",
+"Put them in my cell. They'll agree fast."
+]
+},
+"paper/A wedding": {
+"man": [
+"Nobody spoils this for them. I'm watching.",
+"Throw petals at me and I'll bite.",
+"Married. Good. Now stop the music."
+],
+"woman": [
+"I punched the last one who proposed.",
+"Two in one bed? I'd kick.",
+"I didn't cry at it. Shut up."
+]
+},
+"paper/An extra quest": {
+"man": [
+"Take me. I'm sick of these walls.",
+"Pick me or I'll break something.",
+"More work. More people to hurt. Good."
+],
+"woman": [
+"Don't send somebody soft. Send me.",
+"Take the extra one. My knuckles have healed.",
+"Who gets hit on this job?"
+]
+},
+"paper/Good news about me | It happened to them": {
+"man": [
+"That's me! Read it again!",
+"Why so nice? What do you want?",
+"Nobody ever wrote anything good about me."
+],
+"woman": [
+"Show the guards. Make them read it.",
+"Good? Me? Who wrote that?",
+"Say it's a lie and I'll hit you."
+]
+},
+"paper/Bad news about me | It happened to them": {
+"man": [
+"Stop reading it!",
+"I read it. Now nobody talk to me.",
+"I kicked my wall over that page. Twice."
+],
+"woman": [
+"Whoever's laughing, I can hear you.",
+"Eat that page. Go on. Chew.",
+"That's my bad news. Get your nose out."
+]
+},
+"paper/Good news | Anything else": {
+"man": [
+"Good. Now stop slapping my back.",
+"Hah! I want to punch a wall!",
+"About time! I nearly bit somebody waiting."
+],
+"woman": [
+"Cheer, then! Or I'll make you!",
+"Nobody takes this off us. I'll break fingers.",
+"I yelled so loud the guard jumped."
+]
+},
+"paper/Bad news | Anything else": {
+"man": [
+"Who did this? Name them.",
+"Stop crying. Get up.",
+"Don't pat my shoulder. Just go."
+],
+"woman": [
+"It hurts. I want to hurt it back.",
+"Put me to work. Heavy work. Now.",
+"Grr... Keep away from me tonight."
+]
+}
+},
+"own": {
+"Nature": {
+"man": {
+"You look in on them | On their own page": [
+"Tread on my seedlings and you'll bleed.",
+"What do you want? Beans take weeks.",
+"Closer and I'll throw dung."
+],
+"Everyday remark | Now and then, in the fort": [
+"Slugs. I crush every one.",
+"Some crow ate my peas. I'll wring its neck."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Give me the hard ground. I'll break it.",
+"First one to step on my beds loses teeth.",
+"A field? Good. Nobody stand near me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've swung a scythe. I'll swing anything.",
+"Anyone in my way gets ploughed under.",
+"No more turnips. Let's go."
+],
+"Given a relic | They get it to wear or use": [
+"Mine? I'll bury it. Nobody digs there.",
+"Anyone grabs this, I'll plant them."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Don't pat me. I've got nettle hands.",
+"The ground's too dry. It makes me angry.",
+"You want herbs? Point. Don't pick."
+],
+"Everyday remark | Now and then, in the fort": [
+"Moles again. I'll dig down after them.",
+"Hail. I screamed at it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Digging? Good. My fists need it.",
+"I'll rip roots till my hands bleed.",
+"Beans, turnips, whatever. Just leave me alone."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I've only had worms to hit.",
+"I'm taking the sickle. Don't argue.",
+"If my sprouts die, somebody pays."
+],
+"Given a relic | They get it to wear or use": [
+"I guard my pears. I'll guard this harder.",
+"Mine? Wait. There's soil on my hands."
+]
+}
+},
+"Athletics": {
+"man": {
+"You look in on them | On their own page": [
+"What? I was about to hit something.",
+"You walk too softly. I nearly swung.",
+"Get back. I've got strength to burn."
+],
+"Everyday remark | Now and then, in the fort": [
+"Ran till I was sick. Still angry.",
+"I split a door once. With my head."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Give me the axe. Then step back.",
+"I'll carry it. Nobody helps me. Nobody.",
+"Floors too? Step on a wet one. Try it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How far? I'll run it angry.",
+"Finally! I've been kicking the door all night.",
+"Load me up. Then get moving."
+],
+"Given a relic | They get it to wear or use": [
+"Could I crack a skull with this?",
+"Somebody grabs it, I'll run them down."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Don't sneak up. My legs kick.",
+"Stare at my arms again. Go on.",
+"I can't sit still. It makes me mean."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody took my load to be kind. I growled.",
+"Climbed the roof. Nobody talks up there."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Where's the load? Out of my way.",
+"Nobody say careful to me. I'll snap.",
+"Good. I only sleep when I'm worn out."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Slow ones get left. I mean it.",
+"Somebody runs away? I want that one.",
+"I can march all night. Then I hit."
+],
+"Given a relic | They get it to wear or use": [
+"Grr. Heart's banging. I haven't even run.",
+"I'll sleep with my arms round it. Shut up."
+]
+}
+},
+"Cooking": {
+"man": {
+"You look in on them | On their own page": [
+"If it's about the salt, get out.",
+"Hungry? Then ask. Don't creep up on me.",
+"Don't sniff at me. That's garlic."
+],
+"Everyday remark | Now and then, in the fort": [
+"I beat dough. It's that or somebody's face.",
+"Burnt my thumb. Threw the pan."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"One at a time, or I swing the ladle.",
+"Give me the cleaver. Now back off.",
+"The kitchen? Fingers out of my pots, everybody."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I hit harder hungry. Let's go.",
+"Road food's my job. Complain and starve.",
+"Good. I'm sick of chopping dead things."
+],
+"Given a relic | They get it to wear or use": [
+"Anyone gets grease on this, I boil them.",
+"Mine? Then nobody else breathes on it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Don't taste anything. I'll see your finger.",
+"Nobody said the broth was good. Nobody.",
+"Stamp like that and my bread sinks. Out."
+],
+"Everyday remark | Now and then, in the fort": [
+"Mice in the flour. I'll stamp on them.",
+"They want me smiling when I serve. I growled."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Good. I want something to chop.",
+"Serving? Nobody grabs my arm. Nobody.",
+"They sit, they eat, they shut up."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. That kitchen heat makes me savage.",
+"Wait. I've got dough to punch.",
+"The cleaver's coming with me. Move."
+],
+"Given a relic | They get it to wear or use": [
+"Can I cook with it? No? Grr.",
+"My hands are greasy. Wait. Don't snatch."
+]
+}
+},
+"Crafting": {
+"man": {
+"You look in on them | On their own page": [
+"Knock first. I throw mallets.",
+"Something broken? I probably did it.",
+"Don't lean on my planks. Get off."
+],
+"Everyday remark | Now and then, in the fort": [
+"Bent nail. I hit it till it was flat.",
+"That knot wouldn't split. I used my forehead."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Nails. Lots of them. Now.",
+"Wood. Fine. It can take a beating.",
+"Anyone who laughs at my joints gets a plank."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there a door? I'll go through it.",
+"Good. I'm taking the mallet.",
+"I build carts. I can wreck one faster."
+],
+"Given a relic | They get it to wear or use": [
+"I'll nail it down. Let them pull.",
+"Give it slowly. I snap things."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Speak up. Sawing's made me half deaf.",
+"Blunt saw. Bad day. Be quick.",
+"If it's about my hammering, get out."
+],
+"Everyday remark | Now and then, in the fort": [
+"Splinter. I bit it out.",
+"Green wood. It warps, and I could scream."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Show me the wood and shut up.",
+"Stand behind me and you'll catch an elbow.",
+"Planks. Good. I'll saw till I'm quiet."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll tie them up. Tight. Very tight.",
+"About time. Planks don't hit back.",
+"Somebody touches my chisels, I'll break fingers. Let's go."
+],
+"Given a relic | They get it to wear or use": [
+"Don't tell me how it's made. I'll look.",
+"I could've smashed it. You still brought it."
+]
+}
+},
+"Tailoring": {
+"man": {
+"You look in on them | On their own page": [
+"Something torn? Throw it here. Stay there.",
+"What? I stab cloth. It calms me.",
+"Don't creep up on a man with shears."
+],
+"Everyday remark | Now and then, in the fort": [
+"Knotted thread. I chewed through it.",
+"They laughed at my stitching. Two of them limp."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Leather. Give me leather. I want to stab it.",
+"They rip it, I mend it. Once.",
+"I'll sew. Anybody laughs, I sew their mouth."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I'll make some holes for once.",
+"I can sew skin too. It'll hurt.",
+"Taking the long needle. It goes deep."
+],
+"Given a relic | They get it to wear or use": [
+"It's mine? Say that again. Slowly.",
+"I'll sleep on top of it. Let them try."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Don't call my stitches pretty. Don't.",
+"I've got shears. Say what you want.",
+"Checking if I've stabbed somebody? Not today."
+],
+"Everyday remark | Now and then, in the fort": [
+"Moths. I clap them dead.",
+"My good needle's gone. Nobody move!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Put the rags there. Now go.",
+"If they want lace, I'll spit.",
+"Nobody guides my hand. I'll jab them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm bringing the shears. Don't argue.",
+"Finally. I'm sick of stabbing socks.",
+"Somebody grabs me, they lose fingers."
+],
+"Given a relic | They get it to wear or use": [
+"Don't watch my face. Just leave it.",
+"Somebody stole my thimble. They won't steal this."
+]
+}
+},
+"Mining": {
+"man": {
+"You look in on them | On their own page": [
+"What's caved in?",
+"Too much daylight up here. Makes me snarl.",
+"Want the shaft deeper? Say it and move."
+],
+"Everyday remark | Now and then, in the fort": [
+"That low beam got me again. I punched it.",
+"They hear me digging and clear off. Good."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Nobody stands behind me. I swing wide.",
+"I'll go at it till something cracks.",
+"If the shovel's blunt, I'll use my fists."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've hit stone long enough. I want somebody soft.",
+"My pick goes through helmets.",
+"Good. I can hit things in the dark."
+],
+"Given a relic | They get it to wear or use": [
+"I'll wall it up. Three feet of rock.",
+"You're in my light. I'm looking at it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Did somebody touch my pick?",
+"Say it fast. I'm in a temper.",
+"What? The mine's still standing."
+],
+"Everyday remark | Now and then, in the fort": [
+"I hit rock till my head goes quiet.",
+"Somebody blunted my pick. I'll find them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Where's the hardest ground? I want it.",
+"Good. I need to smash something.",
+"Digging. Fine. Stay out of my hole."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've split granite. Skulls are softer.",
+"Out? Good. These walls make me growl.",
+"If a door's shut, I'll break it."
+],
+"Given a relic | They get it to wear or use": [
+"Mine? Then I'll bite whoever takes it.",
+"I've bled in tunnels for less than this."
+]
+}
+},
+"Artistry": {
+"man": {
+"You look in on them | On their own page": [
+"Hum along and I'll throw you out.",
+"I've got a tune in my head. Hush.",
+"I sing so I don't hit people. Stay."
+],
+"Everyday remark | Now and then, in the fort": [
+"Snapped another string. Threw the fiddle at the wall.",
+"They clap fast when I glare."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"For the others? They'd better like it.",
+"Good. It's that or kick the walls.",
+"Nobody helps me. I'll shove them off."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If they want pretty dancing, I'm kicking shins.",
+"If nobody claps, I'm breaking chairs.",
+"Good. I've bitten through my last paintbrush."
+],
+"Given a relic | They get it to wear or use": [
+"My throat's gone tight. Get out.",
+"I wreck my own work. Not this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Stop staring. I'm not on stage.",
+"Somebody laughed at my dancing. Who?",
+"No songs today. Ask again and I'll bite."
+],
+"Everyday remark | Now and then, in the fort": [
+"I stamp when I dance. Floors crack.",
+"A man whistled at my dancing. He's limping."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Nobody talks while I'm playing. Nobody.",
+"Get me a drum. A big one.",
+"No sweet songs. I'll howl."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll sing loud. Let them hear me coming.",
+"Good. I know a nasty war song.",
+"Don't make me curtsey to anybody."
+],
+"Given a relic | They get it to wear or use": [
+"It's beautiful. Look away. Now.",
+"I'll paint it. Nobody else gets near it."
+]
+}
+},
+"Negotiation": {
+"man": {
+"You look in on them | On their own page": [
+"Don't butter me up. Just say it.",
+"Selling something? I'm not buying.",
+"If that's a bill, I'll eat it."
+],
+"Everyday remark | Now and then, in the fort": [
+"That contract was too long. I punched it.",
+"Shake on it, they say. I squeeze."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll be civil. Till noon.",
+"They pay first. Then I'll listen.",
+"Who's the rudest? I'll start there."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"They get one offer from me. One.",
+"I've been polite for days. Get me out.",
+"Keep me away from anybody who winks."
+],
+"Given a relic | They get it to wear or use": [
+"I grabbed it before I said thanks. Thanks.",
+"Everything I ever got, I shouted for."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Who's been cheating you? Point.",
+"Don't haggle with me today. I'll snap.",
+"Is some trader here? Let me at them."
+],
+"Everyday remark | Now and then, in the fort": [
+"That trader's scales lie. I'll smash them.",
+"I name a price. Then I growl."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"If they pat me, I'll break fingers.",
+"Smile at them? No. I'll just talk.",
+"Put a table between us. For their sake."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Nobody cheats you while I'm there.",
+"What do they want? I'll shake it out.",
+"Good. I'll shout somebody down."
+],
+"Given a relic | They get it to wear or use": [
+"Not for sale! I'll bite the buyer.",
+"I'd have knocked a trader down for this."
+]
+}
+},
+"Leadership": {
+"man": {
+"You look in on them | On their own page": [
+"Need a crowd shifted? I'll get up.",
+"Nobody to shout at. I hate it.",
+"You're the only one I listen to. Talk."
+],
+"Everyday remark | Now and then, in the fort": [
+"They wait till I've started eating. Good.",
+"Somebody mumbled at me. I can't stand mumbling."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Keep up or get trampled.",
+"Count to ten first? I'll get to three.",
+"I never planned. I charged, and they followed."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I go in first. Always have.",
+"If anybody lags, I'm dragging them.",
+"Your word, then my fist. Good."
+],
+"Given a relic | They get it to wear or use": [
+"I'm posting a guard on it. Me.",
+"They'll all want a turn. They're not getting one."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Which one of them complained? Tell me.",
+"You order me. I order them. Go.",
+"What now? I've shouted myself raw."
+],
+"Everyday remark | Now and then, in the fort": [
+"I say move. They move. Good.",
+"I shout once. Then I come over."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Lessons in leading? I shout. They jump.",
+"If somebody cries, I'm not stopping.",
+"Get them in a line. Now!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Anybody who runs answers to me.",
+"You say where. I'll go through it.",
+"Good. Point, then stop talking."
+],
+"Given a relic | They get it to wear or use": [
+"I'll hold it up. They'll shut up.",
+"Why me? I only shout at people."
+]
+}
+},
+"Intimidation": {
+"man": {
+"You look in on them | On their own page": [
+"I'm not angry yet. Be quick.",
+"Not scared? Sit, then.",
+"Does my growling bother you? Too bad."
+],
+"Everyday remark | Now and then, in the fort": [
+"Men square up to me. Then they say sorry.",
+"Somebody stared back today. I didn't like it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Get up close. Breathe on them. Wait.",
+"First, no smiling. Ever.",
+"If anybody giggles, I'm throwing them out."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One look. Then I'm swinging.",
+"Nobody's flinched for days. Let's go.",
+"I'll kick the door in. Then they'll listen."
+],
+"Given a relic | They get it to wear or use": [
+"Anybody touches it, I'm coming through the wall.",
+"I'm not growling. I like it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Everybody else walks round me. Why don't you?",
+"Closer than that, and I growl.",
+"Stop looking at my teeth."
+],
+"Everyday remark | Now and then, in the fort": [
+"My growl's gone hoarse. I hate that.",
+"They sent their biggest man. He ran."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Don't shout. Stare till they shake.",
+"Lessons? I was born growling.",
+"Send me somebody who doesn't faint."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I'm sick of scaring cooks.",
+"If they don't run, I bite.",
+"They'll hear me growl. Then they'll see me."
+],
+"Given a relic | They get it to wear or use": [
+"You're not scared I'll break it?",
+"Grr. Mine. Tell everybody."
+]
+}
+},
+"Lore": {
+"man": {
+"You look in on them | On their own page": [
+"Some dog tore a page. I want a name.",
+"What? You need something read?",
+"Ask your question. Then get out."
+],
+"Everyday remark | Now and then, in the fort": [
+"That map's wrong. I want the liar's neck.",
+"They see my fists. Nobody asks what I've read."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Whoever whispers in there goes through the window.",
+"Ink. Quills. Now clear out.",
+"Wet hands near those pages? I'll break them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I've sat with paper too long.",
+"If the map's wrong, somebody gets hit.",
+"One book's coming. The heavy one."
+],
+"Given a relic | They get it to wear or use": [
+"People killed for this. I would.",
+"Scratch it and I'll scratch you."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Speak up. Mumblers get a slap.",
+"Don't ever read over my shoulder.",
+"I was remembering an old war. Go away."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who scribbled in the margin? I'll skin them!",
+"Nine years, that siege. I'd have climbed over."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Copying? Then nobody jogs my arm. Nobody.",
+"Any pupil yawns, I throw the book.",
+"Whoever's kept a book, I'm coming for it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Anyone touches my shelf, I'll smell it on them.",
+"Nobody folds the map but me.",
+"I know old curses. Loud ones."
+],
+"Given a relic | They get it to wear or use": [
+"This is old. Everyone step back!",
+"There's a name for this. Shut up, I'm thinking."
+]
+}
+},
+"Smithing": {
+"man": {
+"You look in on them | On their own page": [
+"What's broken now? Who broke it?",
+"Blade gone blunt? Leave it. Go.",
+"My hands itch. I need the hammer."
+],
+"Everyday remark | Now and then, in the fort": [
+"That hinge squeals. I'll rip it off.",
+"I hit the anvil. Better than a face."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Dull edges make me sick. Hand them over.",
+"Touch my fire and I'll burn you.",
+"Nobody stands at my elbow. Nobody."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Armour has seams. I know where.",
+"Out of the smoke. Good. Walk faster.",
+"Something needs breaking? Point at it."
+],
+"Given a relic | They get it to wear or use": [
+"I won't break it. I break most things.",
+"Why me? Fine. Let go of it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"My arm's sore. Don't you dare pat it.",
+"You walk loud. I nearly threw something.",
+"Need something hammered? Say so. Quick."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who let my coals go out? Who?",
+"They asked if the hammer's too heavy. I growled."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The big hammer's mine. Nobody else lifts it.",
+"Bring me everything bent. Then go.",
+"If I'm teaching, they duck when I say."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I've made enough blades for other people.",
+"If your helmet dents, shout. I'll bash it out.",
+"If my fire dies while I'm out, somebody pays."
+],
+"Given a relic | They get it to wear or use": [
+"Anybody puts this in a fire, they follow it.",
+"Mine now? Say it again. Louder."
+]
+}
+},
+"Roguery": {
+"man": {
+"You look in on them | On their own page": [
+"I stole nothing. Search me and bleed.",
+"Who said I cheat? Point.",
+"I smile for strangers. Not for you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nice smile, then the elbow. Always works.",
+"Stubborn lock. I kicked it in."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Be charming? They'd better not touch me.",
+"Fine. I'll smile. It hurts.",
+"Slow fingers get slapped. That's how I learned."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go in quiet. I won't stay quiet.",
+"Show me the door. I'll get in.",
+"I lie well. I hit better."
+],
+"Given a relic | They get it to wear or use": [
+"Any thief reaches for this, I break the wrist.",
+"What's the trick? There's always a trick."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You want someone fooled? Or someone hurt?",
+"Cards? Fine. Cheat and I'll bite.",
+"Stuck lock? I'll pick it or kick it."
+],
+"Everyday remark | Now and then, in the fort": [
+"One called me sweetheart. I've got his boots.",
+"I smile and they back off. Good."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"If it's brewing, nobody sips before I say.",
+"I'll learn it. Laugh and I'll trip you.",
+"If some rich fool pats me, I bite."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Point me at the one with the keys.",
+"If they search me, they'll lose teeth.",
+"They won't hear me. Then they'll scream."
+],
+"Given a relic | They get it to wear or use": [
+"I'll hide it. Don't you dare follow me.",
+"Stop watching me. I'm not going to sell it."
+]
+}
+},
+"Animal Handling": {
+"man": {
+"You look in on them | On their own page": [
+"Lower your voice. Beasts hate shouting. So do I.",
+"Who kicked that dog? I want him.",
+"Dogs can stay. You can't."
+],
+"Everyday remark | Now and then, in the fort": [
+"The bull stared at me. He looked away.",
+"Mules kick. I kick back."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Animals. Good. No people near me.",
+"They growl, I growl. We'll manage.",
+"Anyone who pokes them loses the hand."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If there's a mean dog, it's mine.",
+"Don't hurt the horse. Hurt the rider.",
+"I'll smell trouble before you see it."
+],
+"Given a relic | They get it to wear or use": [
+"It's going under my straw. Hands off.",
+"I'll growl at whoever reaches for it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Shh. You'll set the dogs off. And me.",
+"A goose bit me. I bit it back.",
+"What? Is something loose? I'll catch it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who tied that knot? It'll choke a calf!",
+"That cockerel screams again, I'll scream back."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Who had them before me? Were they beaten?",
+"Show me the pens. Then clear off.",
+"If one butts me, I'm butting back."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I've been pacing like a penned bull.",
+"If there's riding, I want the wild one.",
+"Someone milk the cows. Gently, or I'll hear."
+],
+"Given a relic | They get it to wear or use": [
+"No mouse gets its teeth in this. None.",
+"I don't roll over for presents. I'll keep it."
+]
+}
+},
+"Doctor": {
+"man": {
+"You look in on them | On their own page": [
+"Are you hurt? No? Then get out.",
+"Who picked at my stitches? I'll sew his fingers.",
+"Cough on me and I'll dose you."
+],
+"Everyday remark | Now and then, in the fort": [
+"All that screaming over a needle. I nearly hit him.",
+"Who's wiping boots with my bandages? I'll strangle them!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Sick people whine. I'll hold them down.",
+"They'll swallow it. I'll pinch their noses.",
+"Hot water. Clean knives. Move!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Bleed quietly and I'll patch you.",
+"Good. That sickroom stinks.",
+"Whoever goes down, I'll drag them back."
+],
+"Given a relic | They get it to wear or use": [
+"Wipe your hands. Now pass it here.",
+"I'll hurt whoever sneezes on this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"If you've got a fever, say so. Quick.",
+"What? Who's bleeding? Talk faster.",
+"They want a soft voice. I haven't got one."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who's scratching that scab? I heard you!",
+"They thank the soup. I did the sewing!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The ones who kick are mine. I'll win.",
+"Medicine? It'll burn. It's meant to.",
+"Don't expect gentle. They'll live."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. For once I'll make the wounds.",
+"I know which bones snap easy. Good.",
+"I've packed the bone saw. Let's go."
+],
+"Given a relic | They get it to wear or use": [
+"I'll scrub it. Nobody knows who bled on it.",
+"This is for me? What for? Talk."
+]
+}
+},
+"Alchemy": {
+"man": {
+"You look in on them | On their own page": [
+"What? Speak, or I throw something.",
+"The guards won't come near me. You do.",
+"Don't breathe on my powders. Or me."
+],
+"Everyday remark | Now and then, in the fort": [
+"That stink's mine. Complain and I'll hit you.",
+"They had me hauling barrels. I wanted poisons."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Nobody talks while I mix. Nobody.",
+"I'll boil it. Stand near and you'll blister.",
+"Send me a helper and I'll bite him."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll smoke them out, then break their teeth.",
+"Grr. Finally. Where?",
+"Bump my bag and we all burn."
+],
+"Given a relic | They get it to wear or use": [
+"If I blow this up, I'll howl.",
+"I'll lock it up with my poisons."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Touch my flasks and you'll lose skin.",
+"I know nine poisons. Knock next time.",
+"You reek of guards. Stand over there."
+],
+"Everyday remark | Now and then, in the fort": [
+"Next one sniffing my jars gets bitten.",
+"Good bang, that. My ears still hurt."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Soap? I wanted something that burns.",
+"Nobody else touches my fire. Tell them.",
+"Where's the lye?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm bringing the flask that blinds people.",
+"Somebody out there gets acid in the face.",
+"Now? Good. I've got powder that needs throwing."
+],
+"Given a relic | They get it to wear or use": [
+"I'll scrub it with ash. Nobody helps me.",
+"Whoever scratches this drinks my worst bottle."
+]
+}
+},
+"Survival": {
+"man": {
+"You look in on them | On their own page": [
+"Don't block the door. I'll bite through you.",
+"Stop staring. I've hit bears for that.",
+"Empty snares again. Don't ask."
+],
+"Everyday remark | Now and then, in the fort": [
+"Rats again. I stamped on two.",
+"Some fool trod on my herbs. He'll limp."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Where are the traps?",
+"I show it once. After that I hit.",
+"Blood or laundry, I don't care. Move."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Outside. Finally. I'll bite something.",
+"Wake me on the road and I'll swing.",
+"Walk slow and I'll kick you along."
+],
+"Given a relic | They get it to wear or use": [
+"Smells old. Back away from it.",
+"I'll set a snare round it. A nasty one."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Grr. Not so close.",
+"I bit a wolf once. It let go.",
+"Walls stink. What do you want?"
+],
+"Everyday remark | Now and then, in the fort": [
+"These walls stink. I want wet pine.",
+"A trader called my pelts small. I bit him."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Good. Something bleeds today.",
+"I skin alone. Tell the others.",
+"Keep your washing. Let me at the deer."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Whoever they are, I'll smell them out.",
+"No roof! Good. Roofs make me mean.",
+"I eat what I kill. Don't watch."
+],
+"Given a relic | They get it to wear or use": [
+"It smells of dead people. I'm keeping it.",
+"I'll bury it. Anyone who digs loses fingers."
+]
+}
+},
+"Melee: Two-handed heavy": {
+"man": {
+"You look in on them | On their own page": [
+"Don't lean over me. I'll flatten you.",
+"Go. I'm sick of faces.",
+"My back hurts. Pity me and I'll swing."
+],
+"Everyday remark | Now and then, in the fort": [
+"Stupid door. I hit it back.",
+"Somebody moved my weapon. I'll crush his foot."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Point me at the thick of it.",
+"Grr. Let's go. Now.",
+"I want armour to hit. It crunches."
+],
+"Given a relic | They get it to wear or use": [
+"Can I hit people with it?",
+"Mine. I'll break arms over it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You're in reach of my swing. Know that.",
+"Bring me something big to smash.",
+"Staring at my arms? Everyone does. Quit it."
+],
+"Everyday remark | Now and then, in the fort": [
+"That post split too fast. I want another.",
+"Heavier. I want it heavier."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go in through the wall.",
+"Enough logs. Let me hit something that yells.",
+"One thick skull. That's all I want."
+],
+"Given a relic | They get it to wear or use": [
+"Anyone laughs at this, I flatten them.",
+"Set it down. Now back off."
+]
+}
+},
+"Melee: Two-handed graceful": {
+"man": {
+"You look in on them | On their own page": [
+"You lean left. I'd cut you there.",
+"Don't circle me. I'll strike.",
+"Say it and go. I hate being watched."
+],
+"Everyday remark | Now and then, in the fort": [
+"An axeman called my style soft. He bled.",
+"These floors are crooked. I could kill the mason."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Now. Before I cut somebody here.",
+"Big ones are mine. I take the knees.",
+"Someone's losing an ear today."
+],
+"Given a relic | They get it to wear or use": [
+"Don't snatch it back. I'm faster.",
+"It's beautiful. Damn you. Go away."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Two steps closer and I'd have your throat.",
+"You didn't see me stumble. Understood?",
+"I turn without looking. Stand by the wall."
+],
+"Everyday remark | Now and then, in the fort": [
+"I turn faster when I'm angry.",
+"Cut six candles in half. Wanted necks."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I go for throats. You know that.",
+"Which way? Hurry up!",
+"Leave me the fastest one. I want that one."
+],
+"Given a relic | They get it to wear or use": [
+"Whoever drops this, I'll slice their ear.",
+"It stays where my blade can reach."
+]
+}
+},
+"Melee: Polearm": {
+"man": {
+"You look in on them | On their own page": [
+"Your guard's bad. I could run you through.",
+"Poke me and I'll poke back harder.",
+"That's close enough. I jab."
+],
+"Everyday remark | Now and then, in the fort": [
+"Missed the rat. Speared my boot. Grr!",
+"Someone cracked a good shaft. I'll crack him."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll pin them to the nearest tree.",
+"Where? I'll stab it.",
+"Don't walk ahead of me. I thrust hard."
+],
+"Given a relic | They get it to wear or use": [
+"Given? I always had to take things.",
+"I'll run a thief through for this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I was picking where to stick you.",
+"At home I speared boars. You're slower.",
+"What now? Talk."
+],
+"Everyday remark | Now and then, in the fort": [
+"Low ceilings! I keep stabbing the beams.",
+"Straw man's full of holes. I want another."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Riders? Tell me there'll be riders.",
+"I'll stick the biggest one.",
+"Let them run at me. Right onto the point."
+],
+"Given a relic | They get it to wear or use": [
+"I'd have speared someone for this.",
+"I came here at spear point. Now this?"
+]
+}
+},
+"Melee: Weapon and shield": {
+"man": {
+"You look in on them | On their own page": [
+"That's close enough. I ram people with shields.",
+"My shield arm's twitching. Somebody's going to get it.",
+"What? Who needs flattening?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Shield rim in the teeth. That shuts them up.",
+"Strap's rubbed my arm raw. Don't talk to me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Get me my shield. Now.",
+"Good. I'm going through them shield first.",
+"Finally. Somebody to ram."
+],
+"Given a relic | They get it to wear or use": [
+"Thieves get my shield in the face. Hear that?",
+"My last captain only threw boots at me."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Don't creep up. I'll knock you flat.",
+"What? I was thinking about breaking noses.",
+"Talk. From there."
+],
+"Everyday remark | Now and then, in the fort": [
+"Shield down on the toes. Then they scream.",
+"They guard their heads. I go for shins."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Leave me the loudest one.",
+"Whoever spits at me loses teeth.",
+"Shield. Boots. Out of my way."
+],
+"Given a relic | They get it to wear or use": [
+"Is it for hitting? Say so.",
+"Give. Now turn round. Don't watch me."
+]
+}
+},
+"Melee: Dual wield": {
+"man": {
+"You look in on them | On their own page": [
+"Stay in front. I swing both sides.",
+"You again. Want somebody hit twice?",
+"Don't grab my wrist. Either one."
+],
+"Everyday remark | Now and then, in the fort": [
+"Both wrists ache. Somebody's getting kicked instead.",
+"Left blade's blunt again. Too many bones."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Two at once. That's how I want them.",
+"Where? I'll come in swinging.",
+"Walk beside me and you'll lose an ear."
+],
+"Given a relic | They get it to wear or use": [
+"Somebody grabs it, I swing twice.",
+"Grr. It's good. Now stop looking at me."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Back again? I nearly cut you.",
+"Go on, stare. Everybody does, from the door.",
+"Not so close. I've two fists."
+],
+"Everyday remark | Now and then, in the fort": [
+"They watch one blade. The other gets them.",
+"Nobody spars with me now. Cowards."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell them to run. I like chasing.",
+"If they hide behind shields, I go round.",
+"Don't make me wait. I'll hack the gate."
+],
+"Given a relic | They get it to wear or use": [
+"Who else wanted it? I'll fight them.",
+"It's beautiful. I only cut things up."
+]
+}
+},
+"Melee: Single weapon": {
+"man": {
+"You look in on them | On their own page": [
+"What are you staring at? My empty fist?",
+"Grip's sore. I squeeze too hard. What?",
+"I was growling at my weapon. Not you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Grab the hair, then swing. Works every time.",
+"Some fool caught my weapon arm. He's limping now."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One weapon. Give it here and move.",
+"I'll have the first one by the throat.",
+"Are they big? I want a big one."
+],
+"Given a relic | They get it to wear or use": [
+"Reach for it and I swing. You too.",
+"I'll hold it. My other fist stays ready."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I heard boots. Nearly went for you.",
+"What? I've bitten nobody today.",
+"Want to spar? I don't stop at touch."
+],
+"Everyday remark | Now and then, in the fort": [
+"Thumb in the eye, then the blade.",
+"I grab the belt and pull them in."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Give me something heavy. One's enough.",
+"I'll drag one out by the ankle.",
+"Out? Yes. Walls make me vicious."
+],
+"Given a relic | They get it to wear or use": [
+"Old, is it? Nobody's breaking it now.",
+"One weapon, one blanket. Now this."
+]
+}
+},
+"Melee: Unarmed": {
+"man": {
+"You look in on them | On their own page": [
+"Careful. I swing round elbow first.",
+"You stand wrong. One kick and you're down.",
+"I need something to punch. Get me something."
+],
+"Everyday remark | Now and then, in the fort": [
+"Knee, then elbow. Then they stay down.",
+"I kicked a post till my foot bled."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Keep your swords. I've got fists.",
+"At last. My fists hurt from waiting.",
+"Whoever runs, I'll kick their legs out."
+],
+"Given a relic | They get it to wear or use": [
+"My fists are shaking. Take it back, quick.",
+"Who had this? Did you hit them for it?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Quiet. I'm deciding who gets punched.",
+"The wall started it. What?",
+"Elbows still work. What do you want?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Punched the wall. Didn't help. Grr.",
+"Ribs crack easy. Skulls hurt my hand."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll headbutt whoever talks most.",
+"Let them wear armour. I'll find a throat.",
+"Yes. I want to choke somebody."
+],
+"Given a relic | They get it to wear or use": [
+"Somebody takes this, I snap their arm.",
+"If this makes me cry, I'm punching somebody."
+]
+}
+},
+"Melee: Natural weapons": {
+"man": {
+"You look in on them | On their own page": [
+"Hear that growl? It means stop there.",
+"Don't wake me by touching. I lash out.",
+"Everybody else keeps their distance. Why don't you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Guards searched me for a knife. Stupid. Look at me.",
+"Somebody smells scared. Good."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Grrr. Yes. Let me at them.",
+"I don't want a sword. I'll rip them myself.",
+"I'll go. Feed me first, or I'm worse."
+],
+"Given a relic | They get it to wear or use": [
+"Grrr! Get back. You gave it to me.",
+"Smells old. I'm sleeping right beside it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I smelled you coming. Be quick.",
+"Go on, look. Everybody looks. Then get out.",
+"Grrr. ...Oh. You. What?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Tore up a post. Still angry.",
+"Swords snap. I've never needed a smith."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Point me at them and get clear.",
+"I'll come back red. Have water ready.",
+"They'd better lock their doors."
+],
+"Given a relic | They get it to wear or use": [
+"Hide it from me when I'm angry.",
+"Grr... it's nice. Go away now."
+]
+}
+},
+"Melee: Beast form": {
+"man": {
+"You look in on them | On their own page": [
+"Don't show me your teeth like that.",
+"No guard with you? I could change.",
+"Slowly. The beast hates quick hands."
+],
+"Everyday remark | Now and then, in the fort": [
+"I clawed my blanket to rags again.",
+"My brother hit harder. Then I grew claws."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"When I roar, get down.",
+"Let them run. I'll have four legs.",
+"If there's blood on my teeth, don't ask."
+],
+"Given a relic | They get it to wear or use": [
+"It smells of dead hands. I like it.",
+"I've got claws. Why hand me this?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Close enough. I can smell you fine.",
+"You smell nervous. Good.",
+"Don't ever pat me. Not even as the beast."
+],
+"Everyday remark | Now and then, in the fort": [
+"My jaw aches. I want to bite something.",
+"Raw meat. Don't you dare cook it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How many throats?",
+"When I change, nobody stands near me. Nobody.",
+"I'll go. I've wanted blood all week."
+],
+"Given a relic | They get it to wear or use": [
+"Mine. I'll bite any hand that touches it.",
+"Beast likes it too. I can feel it growl."
+]
+}
+},
+"Melee: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"Did somebody complain? Who? I'll dent them.",
+"Say what you want. My arm's twitching.",
+"Don't call it a toy. Ever."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who tidied my weapon up? Who?",
+"Nobody ducks right. They don't know what's coming."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"While they stare at it, I'll hit them.",
+"No plans. I walk up and I smash.",
+"I'm not hiding my weapon under a cloth."
+],
+"Given a relic | They get it to wear or use": [
+"Does it break? Things break near me.",
+"Why me? I only know how to smash."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Stand there. No, further. I swing wide.",
+"What? I haven't hit anybody today.",
+"What needs breaking? I'm in the mood."
+],
+"Everyday remark | Now and then, in the fort": [
+"There's a tooth stuck in my weapon.",
+"They said carry a little knife. Little!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do they wear helmets? I like denting helmets.",
+"Right. I'm swinging before anyone talks.",
+"I'll crack some knees."
+],
+"Given a relic | They get it to wear or use": [
+"Is it heavy? I could hit with it.",
+"Nobody swings this but me."
+]
+}
+},
+"Ranged: Bow": {
+"man": {
+"You look in on them | On their own page": [
+"My bow shoulder's burning. Don't touch it.",
+"If I've shot something, it moved.",
+"New string's rubbish. I want to strangle someone."
+],
+"Everyday remark | Now and then, in the fort": [
+"Snapped an arrow. Then I snapped four more.",
+"Call archers cowards again. Go on."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Put me up high. Then leave me alone.",
+"I'll shoot until my fingers bleed.",
+"I want my arrows back after. All of them."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody aims near this. Nobody.",
+"Arrows break. This had better not."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You walk loud. I'd have hit you twice.",
+"From here I couldn't miss you.",
+"What? My eyes are fine. Stop checking."
+],
+"Everyday remark | Now and then, in the fort": [
+"That crow's laughing at me. Where's my bow?",
+"String bit my arm. I bit it back."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I hope they run. I like them running.",
+"How's the wind there? Answer me.",
+"I'm going for the eyes."
+],
+"Given a relic | They get it to wear or use": [
+"I'd shoot a thief for less than this.",
+"I don't say thanks. I'll guard it."
+]
+}
+},
+"Ranged: Crossbow": {
+"man": {
+"You look in on them | On their own page": [
+"Don't make me jump. Crossbows go off.",
+"Did you touch my crossbow? Look at me.",
+"That's near enough. I'm in a mood."
+],
+"Everyday remark | Now and then, in the fort": [
+"I wind it when I'm angry. It's wound.",
+"Archers! All that fuss and feathers."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let them charge. I'll be wound by then.",
+"I hate the walk. I like the thud.",
+"Once I'm aiming, nobody touches my shoulder."
+],
+"Given a relic | They get it to wear or use": [
+"Does it wind up? I'll wind it hard.",
+"Say it's a loan and I'll bite."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Knock! I nearly put a bolt in you.",
+"A bolt goes through doors, you know.",
+"Don't rush me. I hate that."
+],
+"Everyday remark | Now and then, in the fort": [
+"I punched the winch. Now my hand's bleeding.",
+"Somebody touched my bolts. I counted."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One bolt, then I'm clubbing them with it.",
+"Are their shields thick? I want to see.",
+"Fine. I'll nail one to a tree."
+],
+"Given a relic | They get it to wear or use": [
+"Never owned anything this old. Now go away.",
+"Don't explain it. I'll find out."
+]
+}
+},
+"Ranged: Throwing": {
+"man": {
+"You look in on them | On their own page": [
+"If something's broken, I threw it. So?",
+"What now? My throwing hand's itching.",
+"Shoulder's out. I'll bang it back myself."
+],
+"Everyday remark | Now and then, in the fort": [
+"I scratch my ear and they all duck.",
+"Split another target. Make them thicker!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll take the heavy ones. They go deeper.",
+"If they turn their backs, I'll still throw.",
+"I pull mine out after. Don't look."
+],
+"Given a relic | They get it to wear or use": [
+"Somebody takes this, I'll hunt them for days.",
+"Put it down. Far from my throwing arm."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Move left. You're in my line.",
+"You again. My hand went for a blade.",
+"Nothing in reach to throw. Lucky you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Stop slamming doors! I throw at noise.",
+"I threw my spoon. It stuck in the wall."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. Straw doesn't bleed.",
+"I'll go. I'm not saying please to anybody.",
+"One in each knee. Then I'll talk."
+],
+"Given a relic | They get it to wear or use": [
+"Everything I own has hit somebody. This won't.",
+"Last present I got, I threw at someone."
+]
+}
+},
+"Ranged: Firearm": {
+"man": {
+"You look in on them | On their own page": [
+"What? Louder. The gun ate my hearing.",
+"Don't creep up. I shoot at noises.",
+"Touch my gun and I'll bite you."
+],
+"Everyday remark | Now and then, in the fort": [
+"They all jump when I load. Good.",
+"Barrel burnt my thumb. I kicked it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If it misfires, I'll club them with it.",
+"Tell your people to cover their ears.",
+"One bang and they scatter. I hate that."
+],
+"Given a relic | They get it to wear or use": [
+"Why me? I blow things to bits.",
+"Nobody fires a shot near this. Nobody."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"What do you want shot?",
+"Ten steps back. I like a clear shot.",
+"Somebody's been counting my bullets. Was it you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"That bang gets me in the ribs. Good.",
+"Too long to load. So I bite."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Who's first? I'll load now.",
+"Good. I want smoke in my teeth.",
+"Forget sneaking. This gun wakes everyone."
+],
+"Given a relic | They get it to wear or use": [
+"Whoever scratches it gets shot.",
+"My hands are all powder. I'm holding it anyway."
+]
+}
+},
+"Ranged: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"You're staring at my weapon. Don't.",
+"That's not rubbish. I kill with it.",
+"Somebody yelped? That was my shot."
+],
+"Everyday remark | Now and then, in the fort": [
+"A man called it junk. He limps now.",
+"Got a rat. Right across the yard."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Don't hand me a bow. I'd snap it.",
+"Good. I've been throwing at walls all week.",
+"Stand behind me. I throw hard."
+],
+"Given a relic | They get it to wear or use": [
+"Ugly or not, it's mine.",
+"I thought you came to take my weapon."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Don't ask what it's called. It hurts people.",
+"Move. You're standing where I aim.",
+"I've been practising on your wall. So?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Missed that crow twice. I'm not sleeping.",
+"I learned to aim when I was hungry."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I'll go for the teeth.",
+"No blade. Don't want one. Let's go.",
+"Tell me who. I'll drop them from here."
+],
+"Given a relic | They get it to wear or use": [
+"I could kill somebody with this. Good.",
+"Give it here. Don't you dare laugh."
+]
+}
+},
+"Magic: Fire": {
+"man": {
+"You look in on them | On their own page": [
+"Get back. I'm hot and I'm angry.",
+"Talk fast. I'm smoking.",
+"I burned nothing today. Who says I did?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Wet wood. I could kill somebody over wet wood.",
+"Who hid the kindling?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. Something's going to burn.",
+"Keep your people behind me. Fire doesn't care.",
+"I've held it in for days. Let's go."
+],
+"Given a relic | They get it to wear or use": [
+"You trust me with this? I burned my bed.",
+"Mine. I'll scorch any thief."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"My palms itch. Give me something to burn.",
+"Somebody told me to calm down. They've got blisters.",
+"Go away. I'm still smouldering from yesterday."
+],
+"Everyday remark | Now and then, in the fort": [
+"Ash in my mouth again. I'm spitting black.",
+"That kitchen fire's weak. It makes me furious."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Who burns first? Point.",
+"Is it a wooden place? Say it's wooden.",
+"No buckets. Nobody puts my fire out."
+],
+"Given a relic | They get it to wear or use": [
+"Take it off me when I'm angry. Quick.",
+"It'll stink of smoke by tonight. Tough."
+]
+}
+},
+"Magic: Frost": {
+"man": {
+"You look in on them | On their own page": [
+"You're breathing warm on me. Back off.",
+"Say it before I freeze the floor.",
+"Bring a coat or don't come."
+],
+"Everyday remark | Now and then, in the fort": [
+"Bucket froze solid. I punched it till it cracked.",
+"I hate summer. I'd hit it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I'll crack them like a pond.",
+"Let them run. I'll ice the road.",
+"No campfire for me. I'll sleep cold."
+],
+"Given a relic | They get it to wear or use": [
+"Don't breathe on it. I'll freeze your mouth.",
+"I'd shake your hand. You'd lose fingers."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Who do you want frozen?",
+"My knuckles split from the cold. Don't fuss.",
+"No blankets. I'll rip them up."
+],
+"Everyday remark | Now and then, in the fort": [
+"My soup froze. I bit it anyway.",
+"Who put salt on my ice? Who?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I'll freeze the breath in them.",
+"How many? I've got ice for all.",
+"Nobody walks beside me. They'd lose toes."
+],
+"Given a relic | They get it to wear or use": [
+"You didn't throw it at me. Strange.",
+"Anybody grabs it, I'll freeze their fingers off."
+]
+}
+},
+"Magic: Lightning": {
+"man": {
+"You look in on them | On their own page": [
+"Don't tap my shoulder. The last one dropped.",
+"That burnt smell? That's me, angry.",
+"Want something struck? Say so."
+],
+"Everyday remark | Now and then, in the fort": [
+"Thunder woke me. I shouted back.",
+"I punched a door. Now it's scorched."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. My jaw's been crackling for days.",
+"Give me a name. I'll strike them flat.",
+"Don't call me off early."
+],
+"Given a relic | They get it to wear or use": [
+"If I spark and it cracks, I'll howl.",
+"Is there iron in it? Tell me quick."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Wait there. My arms are still jumping.",
+"You again. I nearly struck you.",
+"Bit my tongue on a spark. What?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Every spoon bites me. I bite back.",
+"I twitch, I spark. Nobody sleeps beside me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Are they in armour? Say yes.",
+"Get me on a hill. Then get down.",
+"Tall ones first. I hate tall ones."
+],
+"Given a relic | They get it to wear or use": [
+"It bit me! No... that was me.",
+"I'm holding it and nothing's burning. Huh."
+]
+}
+},
+"Magic: Dark": {
+"man": {
+"You look in on them | On their own page": [
+"Don't creep up. I curse before I look.",
+"No lamps in here. I'll smash them.",
+"What? I've got curses left."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who's whispering? That'd better be my shadows.",
+"Too much sun. I want to hit it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Keep the torches away from me.",
+"They can beg. The curse stays on.",
+"Good. I'm sick of cursing walls."
+],
+"Given a relic | They get it to wear or use": [
+"Smells of an old curse. Good.",
+"People hide things from me. You brought me this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Make some noise! I almost cursed you.",
+"Get out of my dark.",
+"Keep walking. This curse isn't for you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Whoever lit my corner, I'll curse them blind.",
+"That door slammed again. I'm cursing it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Point at them. I'll put their eyes out.",
+"My shadow's been clawing to get out.",
+"Somebody's getting cursed. Move!"
+],
+"Given a relic | They get it to wear or use": [
+"Anyone touches this, I'll rot their arm.",
+"Does it scream at night? I hope so."
+]
+}
+},
+"Magic: Elemental": {
+"man": {
+"You look in on them | On their own page": [
+"Back up. My hands are sparking.",
+"I could crack this floor. Want to see?",
+"Storm's coming. I can taste it. Good."
+],
+"Everyday remark | Now and then, in the fort": [
+"Some idiot blew on my fire. Blew on it!",
+"Big men go quiet when I shake the ground."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Finally! The wind's been biting at me.",
+"Shout when you want lightning. Then get down.",
+"Walk behind me. Fire spreads."
+],
+"Given a relic | They get it to wear or use": [
+"This? I burn things. You know that.",
+"Nobody gives me things. They fear the lightning."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Say it fast. There's thunder in me.",
+"What? I haven't burned anything.",
+"You want frostbite? Then stop hovering."
+],
+"Everyday remark | Now and then, in the fort": [
+"Next one who says smile gets frozen.",
+"Stone hits back. I like stone."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. I'll drop a rock on them.",
+"Get me outside. I need to throw lightning.",
+"Stay out of my storm. It won't swerve."
+],
+"Given a relic | They get it to wear or use": [
+"I'll freeze the thief who touches this.",
+"How old? Would it live through my fire?"
+]
+}
+},
+"Magic: Blood": {
+"man": {
+"You look in on them | On their own page": [
+"Bring me bandages and I'll bite.",
+"You smell healthy. Keep it that way.",
+"I bit my lip. That's a spell ready."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody fainted at my arm. Weak!",
+"Old fighters brag about scars. I've got more."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let them hit me. It helps.",
+"Don't wrap my arm. We're going.",
+"Good. I'm sick of bleeding for practice."
+],
+"Given a relic | They get it to wear or use": [
+"My blood's going on this. Then it's mine.",
+"Does it cut? I need something that cuts."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Never seen a scar? Stop staring.",
+"Come any closer and I'll use your blood.",
+"What? I'm not faint. Go away."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who touched my knife? Who?",
+"Delicate? Say that again. I'll open your nose."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Where's my knife? Let's go.",
+"One cut from me. They'll get worse.",
+"Don't grab my arm when I cut."
+],
+"Given a relic | They get it to wear or use": [
+"Old. How many bled over it?",
+"I'll break any nose that sniffs at this."
+]
+}
+},
+"Magic: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"Touch my things and lose the hand.",
+"The spell went wrong. I hit the wall.",
+"Don't correct my magic. My teacher tried."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody called me a juggler. I bit him.",
+"I'm practising tonight. Complain and I'll come over."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"No clapping. I'm there to hurt them.",
+"Good. I've got a nasty one ready.",
+"Leave the proper mages here. They'd annoy me."
+],
+"Given a relic | They get it to wear or use": [
+"This looks wrong. I want it.",
+"What's it do? I'll make it hurt."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Quiet! I had a spell in my head.",
+"Come to gawp at the odd one? Out!",
+"Call it a trick. Go on. Say it."
+],
+"Everyday remark | Now and then, in the fort": [
+"One snigger at my magic. So I swung.",
+"Six tries at one spell. I kicked the door."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My magic looks stupid. It hurts.",
+"Move. I've got a spell that breaks knees.",
+"Good. My magic's been itching all night."
+],
+"Given a relic | They get it to wear or use": [
+"Is this a joke about my magic? Is it?",
+"It's strange. Good. Leave it with me."
+]
+}
+},
+"Spirit: Fae": {
+"man": {
+"You look in on them | On their own page": [
+"One's asleep. Wake it and I'll bite.",
+"Mind your feet! They're small.",
+"No present for them? Then go."
+],
+"Everyday remark | Now and then, in the fort": [
+"Fairies bite too. We get on.",
+"Who fed my fairies? They only eat from me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"They want teeth for presents. I'll get some.",
+"Good. They've been biting me all week.",
+"They're awake. I'm angry. Let's go."
+],
+"Given a relic | They get it to wear or use": [
+"For me, or for them? Say it!",
+"I won't smash it. The fairies would sulk."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Shut up. You'll scare the small ones.",
+"They pull my hair. You try it. Go on.",
+"Careful. The fairies are angry too."
+],
+"Everyday remark | Now and then, in the fort": [
+"Swat at my fairies and I'll swat you.",
+"Fairies don't flinch at me. Everyone else does."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll hit low. The fairies go for eyes.",
+"If one fairy gets hurt, I'll kill somebody.",
+"Quick. The fairies get nasty when they wait."
+],
+"Given a relic | They get it to wear or use": [
+"What's it cost me? Fairies always charge.",
+"Is it cursed? I'll make a fairy tell me."
+]
+}
+},
+"Spirit: Holy": {
+"man": {
+"You look in on them | On their own page": [
+"Back up. The light burns hot today.",
+"The light hasn't calmed me down. Go away.",
+"The priests threw me out. I'd punched one."
+],
+"Everyday remark | Now and then, in the fort": [
+"The light never flinches from me.",
+"Somebody laughed during my prayer. I know who."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Out? Now? Open the gate.",
+"No mercy prayers. I don't know any.",
+"Which way? The light's making me angry."
+],
+"Given a relic | They get it to wear or use": [
+"Is it holy? It had better be.",
+"I'll bless it. Get your hands off."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Quiet. I'm not done praying.",
+"The temple kept telling me to smile. Never.",
+"Somebody laughed at my prayers. Give me a name."
+],
+"Everyday remark | Now and then, in the fort": [
+"Split my knuckles. Prayed them shut again.",
+"I pray with my fists closed. Always have."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Nobody tells me to heal and stay back.",
+"I pray first. Then I hit.",
+"They'd better be wicked. I'm not holding back."
+],
+"Given a relic | They get it to wear or use": [
+"If it's cursed, I'll beat that out.",
+"I'll pray with it. Go away now."
+]
+}
+},
+"Spirit: Nature": {
+"man": {
+"You look in on them | On their own page": [
+"Quiet. You'll scare off the small spirits.",
+"Don't creep up. You wouldn't with a bear.",
+"What? Spit it out."
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone snapped a living branch. I'll snap them.",
+"I growled at a badger once. It growled back."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. The brambles can have their legs.",
+"The boar spirit's awake. Somebody's getting gored.",
+"Any old trees there? They break bones."
+],
+"Given a relic | They get it to wear or use": [
+"Give. Don't make me snatch.",
+"I'll bury it. Roots will strangle any thief."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Who's been throwing stones at the birds?",
+"Not now. The spirits are shouting at me.",
+"The river's angry today. So am I."
+],
+"Everyday remark | Now and then, in the fort": [
+"Kick any animal here and I'll kick you.",
+"Storm, come on. Break something."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Out. Real dirt. Move.",
+"I'll wake every wolf on the way.",
+"I walk in front. Others scare the deer."
+],
+"Given a relic | They get it to wear or use": [
+"The crows will watch it. They peck eyes.",
+"Was a tree cut for this? Was it?"
+]
+}
+},
+"Spirit: Faith": {
+"man": {
+"You look in on them | On their own page": [
+"Somebody insulted my gods. Was it you?",
+"You got gods? Can they fight?",
+"Not so close. My gods hate crowding."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who stepped on my offering? Who?",
+"Nobody spits near my altar. Nobody."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I fall, burn me our way. Swear it.",
+"Don't pray for me. I've got gods.",
+"No peace talks. My gods spit on those."
+],
+"Given a relic | They get it to wear or use": [
+"This goes on my altar. Touch it, lose fingers.",
+"My people would've fought over this. Hard."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Say their names wrong and I'll hit you.",
+"What? The gods were talking.",
+"I pray loud. Don't tell me to hush."
+],
+"Everyday remark | Now and then, in the fort": [
+"Our old priestess feared me. She was right.",
+"The gods didn't answer. I kicked the altar."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Wait. I swear my oath first. Then we go.",
+"Whoever it is, my gods hate them already.",
+"Our battle goddess broke necks. Watch me."
+],
+"Given a relic | They get it to wear or use": [
+"Is there a god in this? Answer me.",
+"My gods had better like it. I do."
+]
+}
+},
+"Spirit: Draconic": {
+"man": {
+"You look in on them | On their own page": [
+"Too near. I spit sparks when I'm angry.",
+"My throat's hot. Talk fast.",
+"Dragons hated visitors too."
+],
+"Everyday remark | Now and then, in the fort": [
+"They put the water bucket near me. I noticed.",
+"I'm not your stove. Light it yourselves."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've been swallowing this fire for days. Good.",
+"About time. Which way?",
+"Let me roar before anyone talks."
+],
+"Given a relic | They get it to wear or use": [
+"Anyone steals it, I'll burn their boots off.",
+"I'm guarding this. Walk past and I'll roar."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Step back. I'm hot right through.",
+"Say it. This smoke makes me mean.",
+"I want to roar. Get out or join in."
+],
+"Everyday remark | Now and then, in the fort": [
+"Burned my blanket again. Nobody say a word.",
+"I dreamed I burned a whole hill. Slept well."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Say when. I'll burn it.",
+"Keep everyone out from in front of me.",
+"Is there a gate to burn? I want one."
+],
+"Given a relic | They get it to wear or use": [
+"Does it melt? Tell me before I'm angry.",
+"I scorched the last thing I liked. Careful."
+]
+}
+},
+"Spirit: Animal companion": {
+"man": {
+"You look in on them | On their own page": [
+"Slow hands. We both hate quick ones.",
+"We don't like company. Be quick.",
+"Brought meat for my friend here? No? Out."
+],
+"Everyday remark | Now and then, in the fort": [
+"We growl at the same people.",
+"They feed my friend here before me. Good."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Both of us go, or I fight you.",
+"Good. We need somebody to chase.",
+"My friend here goes low. I go for throats."
+],
+"Given a relic | They get it to wear or use": [
+"If someone takes it, we'll hunt them.",
+"We never had anything. Now we'll fight for this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"We were sleeping. Now we're angry.",
+"Did somebody hit my friend here? Did you?",
+"Nobody puts my friend here outside. Nobody."
+],
+"Everyday remark | Now and then, in the fort": [
+"We fought over a bone. I let go first.",
+"People walk round us. Good. Keep walking."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Open the gate. We'll run.",
+"We've been shut in too long. Point us.",
+"My friend here's hungry. So am I."
+],
+"Given a relic | They get it to wear or use": [
+"It smells old. We both like it.",
+"We don't share. Not even this."
+]
+}
+},
+"Spirit: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"What? Say it or get out.",
+"You scared the spirits off. Happy?",
+"Come to gawp? Gawp, then."
+],
+"Everyday remark | Now and then, in the fort": [
+"That ghost swore at me. I swore back.",
+"Some dead man keeps whispering. I'll thump him."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. Somebody's getting haunted.",
+"If the spirits don't come, I've got fists.",
+"Out of that cell? Move, then!"
+],
+"Given a relic | They get it to wear or use": [
+"Why me? What's the trick? Talk.",
+"Nobody ever handed me anything old. Go away."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Knock! Even the dead knock.",
+"Laugh at my spirits and I'll hit you.",
+"Want a ghost? Say so. Don't creep."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who moved my spirit thing? Who?",
+"I shout at it. The spirits come."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. My spirits want a fight too.",
+"It's coming with me. Nobody laughs.",
+"Anyone grabs my spirit thing, I'll break their fingers."
+],
+"Given a relic | They get it to wear or use": [
+"Mine now. Anyone touches it, they bleed.",
+"Something dead's in this. I'll drag it out."
+]
+}
+},
+"Melee": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Where's the ring? Move.",
+"Men always want to try me. Let them.",
+"I got thrown out of a ring once. Good fight."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Finally. My knuckles itch.",
+"Back home, nobody would wrestle me twice.",
+"Give me the biggest one. Not some weakling."
+]
+}
+},
+"Ranged": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Shooting? I like them close enough to grab.",
+"I threw rocks back home. I never missed.",
+"If I miss, I'm kicking that target down."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Tell that crowd to shut up.",
+"Targets don't scream. Fine. I'll shoot them.",
+"Put a face on it. I'll shoot better."
+]
+}
+},
+"Magic": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"A mage burned me once. My turn.",
+"No whispering. I'll shout the spells.",
+"Long words make me hit people. Warn them."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Does magic hurt people? Good. I'll do it.",
+"Spells? I've always used my fists.",
+"If it glows at me, I'll smash it."
+]
+}
+},
+"Spirit": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"They barred me from the last shrine.",
+"Anybody shushes me, I'm swinging.",
+"Do the gods hit back? Tell me."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Me? Pray? I'll growl it.",
+"If a spirit grabs me, I'm hitting it.",
+"The gods know what I did. I'm not sorry."
+]
+}
+}
+},
+"placeholder": [
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal"
+]
+}

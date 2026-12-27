@@ -1,0 +1,5940 @@
+{
+"voice": "coward",
+"lines": {
+"orders/Hired | Kept in Who stays": {
+"man": [
+"Wait till my father hears. Me, a mercenary!",
+"Any jobs with no swords in? I'll take those.",
+"I'm in? Bagsy guarding the pantry."
+],
+"woman": [
+"Really? You do know I'm a coward?",
+"A bed! Is it near the gate?",
+"My sister's the brave one. You've got me, sorry."
+]
+},
+"orders/Put to bed hurt | A bed in the Infirmary": {
+"man": [
+"Is it bad? Don't make that face!",
+"I ducked. I definitely ducked. How did it get me?",
+"Don't let anyone poke it."
+],
+"woman": [
+"Bed? Yes. Good. How many weeks?",
+"I said I'd get hurt. Didn't I say?",
+"Could you sit here till I stop shaking?"
+]
+},
+"prestige/Tier 2 | Almost nobody knows them yet": {
+"man": [
+"Does a painting mean we're staying? I hadn't unpacked.",
+"Who'd rob a place this poor? Nobody, right?",
+"Let's start with easy jobs. Lost goats, say."
+],
+"woman": [
+"Can we afford a thicker gate now? Please?",
+"I'll stay till spring. Just don't let me get stabbed.",
+"Small fort. Fewer corners to check."
+]
+},
+"prestige/Tier 3 | A few people nearby notice them": {
+"man": [
+"Smile at the neighbours. People don't hit you when you're smiling.",
+"Could we get noticed for something gentle?",
+"A neighbour asked what I do here. I said sacks."
+],
+"woman": [
+"Somebody's noticed us? Who? Were they armed?",
+"I'll stand at the back for this, thanks.",
+"My hands are shaking. I think I'm actually happy."
+]
+},
+"prestige/Tier 4 | Their name is said in the nearest village": {
+"man": [
+"I don't owe anybody in that village. I checked.",
+"If I scream near the village now, somebody might come.",
+"The miller asked who I'd fought. I coughed."
+],
+"woman": [
+"If the village asks, I only carry the bags.",
+"Hang that painting tight. It could fall on somebody.",
+"I told the village we're fierce. I meant you lot."
+]
+},
+"prestige/Tier 5 | The villages around know them by sight": {
+"man": [
+"They'd let me in now, if something chased me.",
+"No more pretending I'm a passing baker, then.",
+"I ran through that village once. Do they remember?"
+],
+"woman": [
+"I used to sneak past villages. Now they wave at me.",
+"So I can't just hide in their haystacks any more?",
+"They'll call us when wolves come, won't they? Oh no."
+]
+},
+"prestige/Tier 6 | People a day away recognise them": {
+"man": [
+"A day away is plenty. Let's stop there.",
+"My old sergeant lives a day from here. Hide me!",
+"Good. Maybe the robbers out there will give up now."
+],
+"woman": [
+"I'd have to run for two days now.",
+"I've wanted to run so often. Look, I'm still here.",
+"A whole day's walk, and they'd still know me?"
+]
+},
+"prestige/Tier 7 | The whole district knows them": {
+"man": [
+"Quick, who in the district is cross with us?",
+"I know every ditch in this district. Good, deep ones.",
+"Can the district only call us in daylight?"
+],
+"woman": [
+"The whole district? But bandits live in the district!",
+"Does a bigger name mean bigger jobs? Be honest.",
+"Let's celebrate with a long rest. Indoors."
+]
+},
+"prestige/Tier 8 | A good name: people trust them": {
+"man": [
+"I'll guard their shop. From inside, with the bolt across.",
+"Don't promise them I'm brave. Promise them I'm careful.",
+"They trust me? I'd better not run, then."
+],
+"woman": [
+"They trust us? Then let's ask them for safer work.",
+"Give me the small errands. Nothing that bites.",
+"You'd all trust me at your backs? Really? Me?"
+]
+},
+"prestige/Tier 9 | Respected": {
+"man": [
+"Good. Now we can talk before anybody draws a sword.",
+"A big fellow stepped aside for me today. For me!",
+"Nobody's called me chicken all week."
+],
+"woman": [
+"Respected! Does that mean they'll stop swinging at us?",
+"Nobody laughed when I asked for a bigger shield.",
+"If we frown hard enough, maybe they'll just surrender?"
+]
+},
+"prestige/Tier 10 | Popular": {
+"man": [
+"They slap my back so hard. Couldn't they just wave?",
+"They like me? Even though I hide?",
+"So many people would let me in now. I'm counting."
+],
+"woman": [
+"Somebody hugged me in the market. I nearly screamed.",
+"If they like us, they'd hide us, wouldn't they?",
+"Walk beside me in the crowds, would you?"
+]
+},
+"prestige/Tier 11 | Admired: others want to be like them": {
+"man": [
+"They want our life? Have they seen the swords?",
+"Could one of them take my place up front?",
+"I got called chicken for years. And now they admire me?"
+],
+"woman": [
+"Tell them to wear a helmet. Please, tell them.",
+"A girl asked me about fighting. I taught her ducking.",
+"I still envy the brave ones. You lot, mostly."
+]
+},
+"prestige/Tier 12 | People of rank deal with them": {
+"man": [
+"Are we allowed to say no to a lord?",
+"Keep us out of the nobles' wars. Promise me.",
+"A knight asked where I'd served. Mostly at the back."
+],
+"woman": [
+"We deal with lords now? Lords have enemies, you know!",
+"Could a lord lend us some guards? Big ones?",
+"Ask them for something quiet. Guarding cheese, maybe."
+]
+},
+"prestige/Tier 13 | Every town of the province knows them": {
+"man": [
+"Do the towns know I'm the careful one? Tell them.",
+"Nobody big picks on me in taverns now. It's wonderful.",
+"I used to hide from companies like ours."
+],
+"woman": [
+"Every town? Then where would I hide?",
+"I know the quickest way out of all those towns.",
+"Let me sit by the wall tonight. This is a lot."
+]
+},
+"prestige/Tier 14 | Famous all over the kingdom": {
+"man": [
+"Does the king know where I sleep?",
+"Everybody who called me a coward has heard of us now.",
+"Famous everywhere! My legs say run. I'm staying."
+],
+"woman": [
+"Famous fighters get challenged. I'm not duelling anyone!",
+"I only meant to stay one winter. Just one.",
+"Who's on the gate tonight? Is it somebody strong?"
+]
+},
+"prestige/Tier 15 | Celebrated wherever they go": {
+"man": [
+"They put me up on their shoulders. It's high up there!",
+"I heard drums and hid. They were for us.",
+"Hold my sleeve when the crowds come. Don't let go."
+],
+"woman": [
+"They cheer, and I'm still looking for the way out.",
+"No more parades, please. Too many high windows.",
+"Can we celebrate here from now on? I know the exits."
+]
+},
+"prestige/Tier 16 | The great of the land praise them": {
+"man": [
+"Will they still praise us if we say no?",
+"I like praise. It doesn't hurt at all.",
+"Did the great lords mention me? Good or bad? Quickly!"
+],
+"woman": [
+"Lovely praise. Would they pay for better armour, too?",
+"They call me careful now. I used to get worse names.",
+"If they ask for a champion, point at somebody else."
+]
+},
+"prestige/Tier 17 | The most splendid company of the kingdom": {
+"man": [
+"How thick are our walls now? Tell me again.",
+"It's splendid, yes. Does every door bolt from inside?",
+"I used to hide in barns. Now I live here."
+],
+"woman": [
+"Look at these walls! I could kiss them.",
+"Thieves will want all this, won't they? Lock up early!",
+"I'd fight for this hall. Please don't make me."
+]
+},
+"prestige/Tier 18 | The whole world knows them": {
+"man": [
+"Do they have bigger swords, over the sea? I'm only asking.",
+"I'm not getting on a ship. The world can come here.",
+"The world's heard of us. Don't let it send for me."
+],
+"woman": [
+"The whole world? There's nowhere left to run to!",
+"I'm scared and I'm proud. Can somebody hold my hand?",
+"Somebody tell the world I bruise easily."
+]
+},
+"prestige/Tier 19 | Tales are told about them, half untrue": {
+"man": [
+"Somebody wanted to see my famous leap. There's no leap!",
+"What if somebody believes the tales and challenges me?",
+"Is the one about the giant true? Is it nearby?"
+],
+"woman": [
+"Who's telling them I'm fearless? Make them stop!",
+"Leave in the bit where I hid. That's true.",
+"Could the tales say I live somewhere else?"
+]
+},
+"prestige/Tier 20 | Living legends": {
+"man": [
+"Stay near me, you legends. I'm safest with you.",
+"Nobody would dare attack legends. Would they? Would they?",
+"I was scared every single day, and we're legends. How?"
+],
+"woman": [
+"Don't legends usually die? We're not doing that, are we?",
+"I'd come back for any of you. Shaking, but I'd come.",
+"Can a legend ask for the safe job? I'm asking."
+]
+},
+"prestige/Tier 21 | Greater than any company there ever was": {
+"man": [
+"There's nothing left to prove. Let's all stay in tomorrow.",
+"The very top. And I don't want to leave.",
+"Nobody's bigger than us now? Then who do I hide behind?"
+],
+"woman": [
+"We're the greatest ever, and I'm still in one piece!",
+"Will everybody want to fight us now? Will they?",
+"I never ran. All this way, and I never ran."
+]
+},
+"out/A plain job": {
+"man": [
+"So nobody's expecting blood? Say it slowly.",
+"Dull job. Lovely. Don't anyone improve it.",
+"If it's that easy, couldn't you manage without me?"
+],
+"woman": [
+"Nobody looks worried. I did check every face.",
+"Could we stay this bored all day?",
+"I'll still walk behind somebody wide."
+]
+},
+"out/Answering the first one | The second voice": {
+"man": [
+"Sorry, I was counting us. What was that?",
+"Is that meant to help?",
+"Maybe, but have we agreed where to run?"
+],
+"woman": [
+"Did you have to say it so loudly?",
+"I'm listening. I'm also looking for trees to climb.",
+"Mm. Can I stand behind you?"
+]
+},
+"out/The leader's shout | The front one, as they march": {
+"man": [
+"Come on! Why is it me in front?",
+"Quick march! Quiet march! Very quiet march!",
+"Keep up! I make a terrible shield!"
+],
+"woman": [
+"Close up! Closer! No, closer than that!",
+"Who said ladies first? Move, all of you!",
+"March! And don't leave me alone up here!"
+]
+},
+"out/It could get rough | Some risk of getting hurt": {
+"man": [
+"I bruise like a pear. Just so you know.",
+"Couldn't we send them a stern letter?",
+"My brothers loved a scrap. I held their coats."
+],
+"woman": [
+"How rough? Bruises rough, or stitches rough?",
+"I'd like the biggest one of you beside me.",
+"My knees have started already."
+]
+},
+"out/Somebody will likely get hurt": {
+"man": [
+"I keep looking round, wondering which of us.",
+"Take it like a man, they say. Take what?",
+"If you drop, I'll drag you. I drag fast."
+],
+"woman": [
+"I don't like those odds. Can we haggle?",
+"Swords go in so easily. People forget that.",
+"I nearly hid under the bed this morning."
+]
+},
+"out/Somebody will surely get hurt": {
+"man": [
+"How much do we lose if we go home?",
+"Father said boys don't cry. Well, watch me.",
+"I hate this. I hate this."
+],
+"woman": [
+"Somebody's going to bleed, and we're all just walking?",
+"I'm scared for all of you. And me. Mostly me.",
+"Can we all agree to run early? Nobody'd think less of us."
+]
+},
+"out/A hard quest | One of the hard ones on the board": {
+"man": [
+"Couldn't we do two small ones instead?",
+"There were easier jobs. I looked. I always look.",
+"Is there an easy part? I'll do that part."
+],
+"woman": [
+"I'd take half the pay for an easier one.",
+"Hard job, then. Who's the biggest? I'm walking with you.",
+"You said hard, and my feet turned round."
+]
+},
+"out/A nightmare quest | The worst one on the board": {
+"man": [
+"Somebody hold my arm. I'll bolt otherwise, I mean it.",
+"I've run away from much smaller jobs than this.",
+"Anyone who bet I'd hide today, you've lost. Just about."
+],
+"woman": [
+"Nobody's teased me for shaking today. That scares me more.",
+"Can we still say no? I'll say it for us!",
+"The worst one? No. No, no... Wait for me!"
+]
+},
+"out/It suits me | They're good against this": {
+"man": [
+"Don't tell them I'm good. They'll aim at me!",
+"Suits me? A nap suits me!",
+"My brothers would be jealous. They can have it!"
+],
+"woman": [
+"Perfect for me? Who's been saying that?",
+"Does being right for it mean going first?",
+"I might only be half terrified today."
+]
+},
+"out/It worries me | They're bad against this": {
+"man": [
+"Who thought of me for this? Was it a joke?",
+"I was taught to say I'm fine. I'm not fine.",
+"Wouldn't I look better at the gate, waving?"
+],
+"woman": [
+"So I'm no use there, and I'm still going?",
+"Swap with me, somebody. I'll do your chores all month.",
+"I'll be behind you. Right behind you."
+]
+},
+"out/The client wants my skill | An odd job, just right for them": {
+"man": [
+"Could I teach one of you by noon?",
+"Me? They really said me?",
+"All that practice, and look where it's got me."
+],
+"woman": [
+"If it's my way, do I say when we leave?",
+"I should've been worse at this.",
+"They picked my best trick. I can't even pretend I'm ill."
+]
+},
+"out/The client wants my people": {
+"man": [
+"Everyone from home to pick from, and they got me.",
+"Do they want us because we're easy to catch?",
+"Back home, the big lads did this sort of thing."
+],
+"woman": [
+"We're not all brave back home. Did nobody warn them?",
+"I could fake an accent. Would that get me out?",
+"My cousins would've been a much better choice."
+]
+},
+"out/The client wants a skill I lack": {
+"man": [
+"I nodded along. I can't do any of it!",
+"Father tried to teach me that. I ran off.",
+"They took one look at me and assumed. I didn't argue."
+],
+"woman": [
+"One of you knows how, don't you? Please nod.",
+"I'll carry things. At the back.",
+"For the first time, I'm glad I never learned."
+]
+},
+"out/The client wants other people": {
+"man": [
+"If they shout at me, do we leave?",
+"I'll keep my head down and my mouth shut.",
+"Wrong fellow for it. But you're my friends, so..."
+],
+"woman": [
+"What if they're cross I came? How cross?",
+"I'm only here because you lot are going.",
+"Not who they wanted, and I still couldn't get out of it."
+]
+},
+"out/I'm no fighter": {
+"man": [
+"Nobody ever tried to stab me at work before.",
+"Do I just stand there? Or lie down?",
+"You're all going, so I'm going. I regret it already."
+],
+"woman": [
+"I picked a trade with no swords in it!",
+"If they come at me, I'll scream. Loudly.",
+"Do I look harmless? Good. I want to look harmless."
+]
+},
+"out/A job for my own people": {
+"man": [
+"I'd run from anything else. Not this one.",
+"Do they still tell the story about me and the goose?",
+"Everyone there expected me to be a soldier. Ha."
+],
+"woman": [
+"They'll remember me. I was the one up the tree.",
+"I know all the good hiding places back home.",
+"I'm scared, but they're my people. Keep walking."
+]
+},
+"out/A job for my people's enemies": {
+"man": [
+"Father would go purple if he saw me now.",
+"You talk to them. I'll study my boots.",
+"Count the money. Then find me the door."
+],
+"woman": [
+"We're helping them? They scare me even when they're friendly.",
+"My gran hid from these people. Now I'm working for them.",
+"If they smile at me, I'm leaving."
+]
+},
+"out/Taking a side in a conflict": {
+"man": [
+"I got between two dogs once. I've still got the scar.",
+"Which side's got the thicker walls?",
+"Can't they just shout at each other?"
+],
+"woman": [
+"Can't we be on nobody's side?",
+"So now half of them want to hurt us?",
+"When my aunts argued, I went and sat outside."
+]
+},
+"out/A strange time to go | Blood moon, fog, a region in danger": {
+"man": [
+"Is nobody going to mention it? Nobody?",
+"My neck's been prickling since we left.",
+"One more odd thing and I'm going home."
+],
+"woman": [
+"Does it feel wrong out here to you, too?",
+"Any sensible animal is down a hole today.",
+"Could we go when it's stopped? Whatever it is?"
+]
+},
+"out/The enemies are very tough": {
+"man": [
+"Has anyone fought them and lived? Can I ask them things?",
+"How fast do they run?",
+"I was hoping for small ones. Sleepy ones."
+],
+"woman": [
+"Tougher than usual? Usual was already too much!",
+"Could we pay them to stay at home?",
+"We need more people. Large ones."
+]
+},
+"out/Standing in the wrong place | An archer in front, a fighter at the back": {
+"man": [
+"Who usually stands here? Are they still alive?",
+"Anyone fancy my place? No? Thought not.",
+"This once, it isn't nerves. I'm no use here."
+],
+"woman": [
+"Did you put me here on purpose?",
+"All I can do from here is get hurt.",
+"Please move me. I'll be ever so quick."
+]
+},
+"out/I packed something | Carries a battle item": {
+"man": [
+"If it goes wrong, shout for me. I've brought something.",
+"Nobody sit on my pack!",
+"This might save my neck. Yours too, if you're close."
+],
+"woman": [
+"Good news! I brought a little something for emergencies.",
+"I lay awake thinking what could go wrong. So I packed.",
+"Is it heavy? Yes. Am I leaving it? No!"
+]
+},
+"out/The fort is attacked | A raid at home": {
+"man": [
+"They're here? Here, here?",
+"I know every way out, and I'm running in!",
+"Get away from my friends! Oh, why did I shout?"
+],
+"woman": [
+"No, no, no! This was the safe place!",
+"I sleep here! They can't come in here!",
+"Somebody big, get in front! I'm right behind you!"
+]
+},
+"lands/Wilderness": {
+"man": [
+"If we shout, who'd even hear us?",
+"My father hunted in places like this. I held the lunch.",
+"Stop. Whose footprint is that?"
+],
+"woman": [
+"What rustled? Somebody say it was you.",
+"I'll walk in the middle, thanks.",
+"I grew up on a street. With doors. I miss doors."
+]
+},
+"lands/Mountains": {
+"man": [
+"Tie me to somebody heavy.",
+"I bragged to a girl that I'd climbed one of these.",
+"Can't we go round?"
+],
+"woman": [
+"How far would I fall? Roughly?",
+"My brothers climbed everything. I've still got all my teeth.",
+"I'm doing this on my hands and knees. Laugh away."
+]
+},
+"lands/Caves": {
+"man": [
+"What's holding the roof up?",
+"If the light goes out, I'm screaming. Fair warning.",
+"This is far enough in for me."
+],
+"woman": [
+"Was that breathing mine?",
+"I'll guard the way out. Somebody should.",
+"Give me your hand. It's not romantic, I'm terrified."
+]
+},
+"lands/Waterside": {
+"man": [
+"Something splashed. Was that one of us?",
+"My father threw me in to teach me. I climbed him.",
+"I'll stay on the dry bit."
+],
+"woman": [
+"You can't run in water. I've tried.",
+"I outswam all my cousins. I thought something was behind me.",
+"Nothing in there bites, does it?"
+]
+},
+"lands/Wastes": {
+"man": [
+"I want a wall. Any wall.",
+"See the world, Grandad said. I've seen it. Let's go.",
+"That's a bone. No, a stone. No, a bone!"
+],
+"woman": [
+"Whoever's widest, I'm walking behind you.",
+"Everything here died of something. What was it?",
+"I can see for miles. So can everybody else."
+]
+},
+"lands/Ruins": {
+"man": [
+"You go in. I'll shout if it falls.",
+"Did something move up there?",
+"When we were boys, I was always the lookout."
+],
+"woman": [
+"Everyone else left. Shouldn't we?",
+"I hope whoever lived here got away in time.",
+"Couldn't we do this job from outside?"
+]
+},
+"lands/A town": {
+"man": [
+"Whatever's wrong here, is it catching?",
+"I knew every alley in my town. Bullies, you see.",
+"Don't let them think I'm the hero."
+],
+"woman": [
+"Ask them what's wrong, then tell me gently.",
+"If I lived here, I'd have packed by now.",
+"My aunts keep telling me to settle somewhere quiet. Not here!"
+]
+},
+"lands/A stronghold": {
+"man": [
+"They've seen us. They must have seen us.",
+"I joined a castle guard for one morning. They had spears!",
+"Let's wait until they're all asleep."
+],
+"woman": [
+"Could we knock and offer them money?",
+"Look at those walls. Why aren't we on their side?",
+"My gran wanted me in a castle. Not like this!"
+]
+},
+"lands/A holy place": {
+"man": [
+"Nobody would hit a man in here, would they?",
+"Sorry! Sorry. I'm only with them.",
+"I nearly joined the monks. Nobody stabs monks. Usually."
+],
+"woman": [
+"Can I ask for shelter here? Starting now?",
+"I'll pray. You lot do the dangerous part.",
+"If there's a crypt, I'm not doing the crypt."
+]
+},
+"lands/Another world": {
+"man": [
+"No. No, no, no. Absolutely not.",
+"Is the ground safe? Somebody heavier try it.",
+"Dad swore there was nothing out there to fear. Dad!"
+],
+"woman": [
+"Nobody let go of my sleeve.",
+"Can I get hurt here? Same as at home?",
+"I always know the way out. I don't know it here!"
+]
+},
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal": {
+"man": [
+"Fine, I'm going. No sudden moves, anybody."
+],
+"woman": [
+"All right, I'll go. Just stay close."
+]
+},
+"foes/Bandits": {
+"man": [
+"Would you rob somebody else for a small fee?",
+"I've been robbed before. I was very good at it.",
+"Can't we pay the toll?"
+],
+"woman": [
+"Who's biggest here? I'm standing behind you.",
+"I always took the long road, just to miss you lot!",
+"Let us by, and I never saw your faces."
+]
+},
+"foes/Beasts": {
+"man": [
+"Nice beasts. I'm all bone, honestly.",
+"Can they climb? I can climb.",
+"Never run from them, I know. My legs don't."
+],
+"woman": [
+"Shoo! Go on! Oh, please shoo.",
+"Everybody stand close. I'll take the middle.",
+"My sister pets anything with teeth. I count the teeth."
+]
+},
+"foes/Celestials": {
+"man": [
+"Wings! Running's no use at all!",
+"I surrender! Do you take surrenders up there?",
+"I'd hoped to meet you much, much later."
+],
+"woman": [
+"Couldn't you have sent us a stern letter?",
+"I've been good! I was too scared not to be!",
+"Mother said heaven was watching. She never said armed."
+]
+},
+"foes/Constructs": {
+"man": [
+"Where's the switch? There must be a switch!",
+"How do you beg a clock for mercy?",
+"I caught my thumb in a mill once. Never again."
+],
+"woman": [
+"Nobody inside? Then who do I surrender to?",
+"I can't talk them round. Talking's all I've got!",
+"My aunt's clock scared me, and it only chimed."
+]
+},
+"foes/Cultists": {
+"man": [
+"Are you taking new members? Only asking.",
+"If they want a volunteer, nobody look at me.",
+"Any chanting and I'm off."
+],
+"woman": [
+"It's always some poor girl on the altar. Not me!",
+"Robes. You can't see what their hands are doing.",
+"Could you worship something a bit nicer?"
+]
+},
+"foes/Demons": {
+"man": [
+"Look at the arms on them! No. No, thank you.",
+"Stand up for yourself, my father said. Against those?",
+"Which of you is the gentle one?"
+],
+"woman": [
+"Give me a door and I'll hold it shut!",
+"I've sat with the wounded. I know what horns do.",
+"Let's go round them. I won't tell anybody."
+]
+},
+"foes/Devils": {
+"man": [
+"What would it cost to skip the fight?",
+"Does your contract cover broken bones?",
+"So polite! The polite ones always hit me hardest."
+],
+"woman": [
+"Don't sign anything! Don't even nod!",
+"A suitor smiled like that once. I left by the window.",
+"What happens if we just say no, thank you?"
+]
+},
+"foes/Dragons": {
+"man": [
+"I cried when I burnt my tongue on soup.",
+"Fire. Why is it fire?",
+"I'm not worth cooking! Ask anybody!"
+],
+"woman": [
+"Girls in stories get a tower. Where's my tower?",
+"Does a shield stop fire? Somebody tell me it does.",
+"Spread out! No, wait, don't leave me alone!"
+]
+},
+"foes/Eldritch": {
+"man": [
+"I'm keeping my eyes shut. Shout if I'm close.",
+"Where's its mouth? No, don't show me!",
+"All those arms, and I've only two to duck with!"
+],
+"woman": [
+"I had a bad dream like this. I woke up, though.",
+"Go back! There must be a door you came through!",
+"So many eyes. How do I sneak off now?"
+]
+},
+"foes/Ensorcelled thralls": {
+"man": [
+"Easy, friend! I don't want to fight you!",
+"If I ever go like that, just sit on me.",
+"Wake up! Somebody'll get hurt, and it'll be me!"
+],
+"woman": [
+"Where's the one doing this? Not near me, I hope.",
+"I know how it is when your legs won't listen.",
+"Hit them gently! And don't let them hit me!"
+]
+},
+"foes/Fae": {
+"man": [
+"I'm not dancing, eating or agreeing to anything.",
+"I'd make a terrible frog. Don't even try.",
+"Beauties never notice me. Why start today?"
+],
+"woman": [
+"Gran nailed iron over her door. I want that door.",
+"Lovely hair. Please don't hurt me.",
+"What would you take to let me go? No, wait!"
+]
+},
+"foes/Gargoyles": {
+"man": [
+"Hit stone? With these fingers?",
+"Statues were the one thing I wasn't scared of.",
+"That one moved. They're all moving! Oh no."
+],
+"woman": [
+"What if one falls on us? Has nobody thought of that?",
+"Has anybody got a hammer? A big one?",
+"Stand very still. Perhaps they'll copy us."
+]
+},
+"foes/Ghosts": {
+"man": [
+"How did you die? I'd like to avoid it.",
+"They go through walls! Where am I meant to hide?",
+"Can they hit us? Does it hurt?"
+],
+"woman": [
+"Were you careful too? Did it not help?",
+"Go round me! Round, not through!",
+"I sat up with Gran when she died. She stayed put."
+]
+},
+"foes/Golems": {
+"man": [
+"They never get tired? I'm tired now!",
+"One step on my foot and I'm finished.",
+"Who made these? Can't we complain to them instead?"
+],
+"woman": [
+"Who's our biggest? Oh. That's not big enough.",
+"There's room to run between their legs. I've looked.",
+"What were they told to do? Is it about us?"
+]
+},
+"foes/Greenskins": {
+"man": [
+"Why are they enjoying this?",
+"Could we settle it with a singing contest?",
+"You win! Well fought, everybody. Off home now?"
+],
+"woman": [
+"My sister would love this. Let's fetch her instead!",
+"I bite! I don't want to, but I do!",
+"One looked at me and I waved. Why did I wave?"
+]
+},
+"foes/Inquisitors": {
+"man": [
+"I confess! What was it I did?",
+"Is there a fine? I'd happily pay a fine.",
+"Innocent men sweat too, you know!"
+],
+"woman": [
+"I haven't even got a cat!",
+"My aunt only sold herbs, and your sort chased her.",
+"No stakes, no bonfires. Can we agree on that?"
+]
+},
+"foes/Insects": {
+"man": [
+"At home I'd be up on a chair by now.",
+"My sisters made me catch the spiders. Me!",
+"Somebody fetch a very, very big cup."
+],
+"woman": [
+"Is there one behind me? Don't say yes.",
+"Everybody thinks I'll scream. Well, I will!",
+"Something touched my neck. Who was that?"
+]
+},
+"foes/Mermen": {
+"man": [
+"Couldn't we just walk uphill? Very far uphill?",
+"Keep the sea! I never wanted it!",
+"My uncle wanted me for a sailor. I hid."
+],
+"woman": [
+"How long can they last out of the water?",
+"I won't even paddle past my knees!",
+"If they grab me, you grab me harder. Promise!"
+]
+},
+"foes/Plants": {
+"man": [
+"Could we come back in winter?",
+"Somebody big go first and flatten them a bit.",
+"Stay! Stay in the ground! Good plants!"
+],
+"woman": [
+"I'd like to fight the smallest one.",
+"Nobody ever gave me flowers. Now I'm glad.",
+"Which ones are plants and which are just plants?"
+]
+},
+"foes/Skeletons": {
+"man": [
+"The war's over! You can all go home!",
+"My uncle wanted me to be a soldier. Look, Uncle!",
+"My bones are staying in, thanks."
+],
+"woman": [
+"Oh, I can see right through them.",
+"They were soldiers. Look what it got them.",
+"Can I faint now and wake up later?"
+]
+},
+"foes/Slavers": {
+"man": [
+"I've got a terrible back! You'd never sell me!",
+"They're not taking any of you. Oh, my legs.",
+"I always find the way out. Cages haven't got one."
+],
+"woman": [
+"Nobody's putting me in a cage. Nobody.",
+"I've got my running shoes on, just so you know.",
+"If they grab me, make a fuss. A big one."
+]
+},
+"foes/Slimes": {
+"man": [
+"Fingers in, everyone.",
+"It's got no face. How do I beg it?",
+"Can they climb? Somebody say they can't climb."
+],
+"woman": [
+"Does it burn a lot or a little?",
+"Don't touch it. Why would anyone touch it?",
+"I think that one just swallowed something."
+]
+},
+"foes/Soldiers": {
+"man": [
+"Recruiters came to our village. I went out the window.",
+"Nobody salute. They might keep us.",
+"Whose side are they on? Can we join it?"
+],
+"woman": [
+"Look at them all in step. I feel sick.",
+"Could we surrender a bit, and see?",
+"I once hid from soldiers in a flour bin."
+]
+},
+"foes/Spirits": {
+"man": [
+"My ancestors were all brave. They'll be furious with me.",
+"We're only passing through! Quickly!",
+"Do walls stop them? I rely on walls."
+],
+"woman": [
+"Grandmother, if that's you, I'm being good!",
+"Can you even stab a spirit? Can it stab me?",
+"We could say sorry and back away slowly."
+]
+},
+"foes/Tribesmen": {
+"man": [
+"Whose land is it? Yours! There, all settled!",
+"Do I look like I'd steal a hill?",
+"Somebody go and ask what they want. Not me."
+],
+"woman": [
+"We could just go around. I like around.",
+"I'd shout back, but then they'd notice me.",
+"My aunts fought like this over a field."
+]
+},
+"foes/Vampires": {
+"man": [
+"I had garlic yesterday. Does that still count?",
+"Nobody get a scratch. Not even a little one.",
+"I need all of mine, thanks!"
+],
+"woman": [
+"My blood's horrible! Ask anyone!",
+"One blinked, and now it's closer.",
+"They're quick. I've only ever been quick at leaving."
+]
+},
+"foes/Zombies": {
+"man": [
+"Watch where I step, somebody. I always trip.",
+"They don't even get scared. I'm quite jealous.",
+"Shoo! Back to bed!"
+],
+"woman": [
+"They're slow. Oh, thank goodness, they're slow.",
+"I can outwalk that. I can outwalk all of them!",
+"What happens if one bites me? Somebody answer!"
+]
+},
+"foes/Northern Jarldom": {
+"man": [
+"I get seasick! You don't want me aboard!",
+"Which one looks least angry? I'll have that one.",
+"Even a blunt axe would do for me."
+],
+"woman": [
+"Axes. Why is it always axes?",
+"You came all this way by boat for this?",
+"I hear they sing about dying. I don't even hum."
+]
+},
+"foes/Western Kingdom": {
+"man": [
+"Is there a rule about hitting a man who's crying?",
+"I nearly became a squire. Then I saw a lance.",
+"If anyone wants a duel, I'm busy."
+],
+"woman": [
+"Do knights still spare ladies? I'm a lady!",
+"Archers. So running away doesn't even work.",
+"Where's the lowest rank? I'll take that one."
+]
+},
+"foes/Eastern Empire": {
+"man": [
+"They're so calm. What do they know?",
+"I'd make a good guard. Indoors, with the door locked.",
+"Not one fidget. I've done nine."
+],
+"woman": [
+"Someone cough. I can't stand this quiet.",
+"I bet not one of them has sweaty hands.",
+"You're guards! Go and guard something!"
+]
+},
+"foes/Southern Isles": {
+"man": [
+"It's lovely and warm where you live! Why leave?",
+"Harpoons have barbs. It's the coming out that hurts.",
+"Keep it friendly! Everyone keep it friendly!"
+],
+"woman": [
+"A harpoon? I'm not a fish!",
+"Stay away from the water, they'll have friends there.",
+"You sound fun! Couldn't we just have dinner?"
+]
+},
+"foes/Wolfkin Tribes": {
+"man": [
+"Which of us looks slowest? It's me, isn't it?",
+"If I had a tail, it'd be tucked under.",
+"I'd climb something if my hands would stop shaking."
+],
+"woman": [
+"Stick close, all of you. Closer than that.",
+"Their ears all turned when I gulped.",
+"A dog bit me when I was six. Just saying."
+]
+},
+"foes/Catfolk Bazaar": {
+"man": [
+"Both my ears stay on. That's my final offer.",
+"Any discount for cowards?",
+"Back to back, everyone! I'll go in the middle."
+],
+"woman": [
+"Knives! You don't even see knives coming.",
+"I've got four coins and a button. Deal?",
+"I like cats. I'd like that remembered."
+]
+},
+"foes/Elven Woods": {
+"man": [
+"I hear they never miss. Couldn't somebody have lied to me?",
+"I'm crouching. I'd advise crouching.",
+"Who's got the widest shoulders? Come and stand here."
+],
+"woman": [
+"I never picked a single leaf, honest!",
+"Find me a tree. A nice fat one.",
+"You've lived for ages! What's your secret?"
+]
+},
+"foes/Dragon Throne": {
+"man": [
+"If these are the guards, I'm not meeting the lord.",
+"Big ones can't turn fast. Can they turn fast?",
+"I'd love some scales. I'd sleep so much better."
+],
+"woman": [
+"Horns and scales? That's hardly fair.",
+"Where do you even poke one of those?",
+"My knees have gone. Hold my arm a minute."
+]
+},
+"foes/Orc Horde": {
+"man": [
+"Stand my ground, they said. Against that?",
+"Nobody say anything clever. Let's all be very dull.",
+"Who's our biggest? Is that all? Oh no."
+],
+"woman": [
+"They're even louder than my heart.",
+"One of those arms is bigger than all of me.",
+"Right. I'm staying. Quick, before I change my mind."
+]
+},
+"boss/Bandits": {
+"man": [
+"I used to pay bullies in apples. Do you like apples?",
+"Even the outlaws are scared of that one!",
+"My knees want to surrender. I'm listening to them."
+],
+"woman": [
+"I cross the road for people like you!",
+"Rob me! I'm very good at being robbed.",
+"What if we all just put everything down?"
+]
+},
+"boss/Beasts": {
+"man": [
+"Why is there always a bigger one?",
+"My uncle said wild animals fear us. Liar.",
+"Which of us looks tastiest? Be honest."
+],
+"woman": [
+"I was scared of my neighbour's goose. Now look!",
+"That's far too much animal!",
+"Has anyone got a sausage? Throw it a long way!"
+]
+},
+"boss/Celestials": {
+"man": [
+"You're right! Whatever it is, you're right!",
+"Could you forgive me from over there?",
+"I've been praying all day. Mostly about not getting stabbed."
+],
+"woman": [
+"Sorry! I'm sorry! For all of it!",
+"You're meant to protect people. I'm people!",
+"They've got wings. I've only got legs."
+]
+},
+"boss/Constructs": {
+"man": [
+"Is there a lever? Tell me there's a lever.",
+"My father wanted me in a workshop. I saw the saws.",
+"Everyone behind me! No, wait, in front!"
+],
+"woman": [
+"Tuck your hair in! I've seen what mills do.",
+"I won't even walk under a windmill.",
+"I'll mind the bags. Over there. Right over there."
+]
+},
+"boss/Cultists": {
+"man": [
+"I'll join! Is there any stabbing?",
+"Nobody volunteer to lie on any tables!",
+"I left the choir because the candles worried me."
+],
+"woman": [
+"No, thank you! We're not interested!",
+"My cousin joined a cult. She lost both eyebrows.",
+"Do you let people leave? Just asking."
+]
+},
+"boss/Demons": {
+"man": [
+"Take my boots! Leave the feet!",
+"I told everyone I'd seen worse. I haven't.",
+"Somebody swing first! Somebody who isn't me!"
+],
+"woman": [
+"Has that one seen me? Don't look at me!",
+"What about a goat? We could fetch you a goat!",
+"I want my bed, and the door bolted."
+]
+},
+"boss/Devils": {
+"man": [
+"What would it cost not to be hit?",
+"If you promise not to hurt me, define hurt.",
+"Don't sign anything! Unless it gets us out."
+],
+"woman": [
+"The last charmer I met, I left by the window.",
+"I'd feel safer if you were rude.",
+"What are you after? Is it in my pocket?"
+]
+},
+"boss/Dragons": {
+"man": [
+"We could say we got lost.",
+"I burnt my thumb on a kettle. I cried for days.",
+"How far does fire reach? Roughly?"
+],
+"woman": [
+"My hair will go up like straw!",
+"I don't even sit near the fire at supper.",
+"Is this about gold? I haven't touched any!"
+]
+},
+"boss/Eldritch": {
+"man": [
+"Give me an ordinary thug with an axe. Please!",
+"My legs left already. I'm just catching up.",
+"Nope. No. Absolutely not."
+],
+"woman": [
+"I'm looking at my shoes. Just my shoes.",
+"I looked under my bed for years. I was right!",
+"What does that even do to a person?"
+]
+},
+"boss/Ensorcelled thralls": {
+"man": [
+"Get out of my head! It's only running in there!",
+"If I charge bravely, I'm enchanted. Stop me!",
+"Let them all go and we'll leave. Fair trade?"
+],
+"woman": [
+"Are you all still you? Say something rude!",
+"Fingers in your ears, everyone! Quick!",
+"I don't want to hurt them. Or get hurt!"
+]
+},
+"boss/Fae": {
+"man": [
+"You look bored. We could leave, if that helps.",
+"Beautiful people have never been kind to me.",
+"So pretty, and I still want the exit."
+],
+"woman": [
+"Please don't turn me into something small.",
+"I always leave parties early. I'm leaving this one.",
+"What do you do to guests, exactly?"
+]
+},
+"boss/Gargoyles": {
+"man": [
+"My sword's just going to bounce, isn't it?",
+"If that one falls on me, I'm a rug.",
+"I'll stand very still. Maybe I'll pass for a cousin."
+],
+"woman": [
+"I always hurried past your sort at the temple.",
+"It's ever so old. Maybe its back hurts.",
+"I kicked a doorstep and limped for a month."
+]
+},
+"boss/Ghosts": {
+"man": [
+"Did it hurt? Dying? No, don't tell me!",
+"Whatever happened to you, I wasn't there!",
+"Who do I hide behind if ghosts go through people?"
+],
+"woman": [
+"Does stabbing even work on those?",
+"Are you cross with us, or just cross?",
+"My gran's dead and she never bothers anyone."
+]
+},
+"boss/Golems": {
+"man": [
+"Are golems quick? Please say they're slow.",
+"Go for the legs! You go, I mean.",
+"One punch and I'm jam."
+],
+"woman": [
+"I bruise if somebody leans on me!",
+"My brother dropped a brick on me. One was plenty.",
+"Stay out of arm's reach! Everybody's arms!"
+]
+},
+"boss/Greenskins": {
+"man": [
+"You're the strongest! I agree! No need to show me!",
+"A shouting contest instead? I scream very well.",
+"My brothers liked a brawl. I liked the roof."
+],
+"woman": [
+"I'm no fun to hit! I just cry!",
+"You win! Well done! Can we go?",
+"Who's our biggest? You? Off you go, then!"
+]
+},
+"boss/Inquisitors": {
+"man": [
+"I confess! What did I do?",
+"I'm no witch. A witch would've vanished by now.",
+"Could we have a trial first? A long one?"
+],
+"woman": [
+"I'll float, I'll sink, whatever you like!",
+"Please, no fire. Anything but fire.",
+"I look guilty when I'm scared. I'm always scared!"
+]
+},
+"boss/Insects": {
+"man": [
+"Where's the sting? Somebody find me the sting!",
+"A wasp got me last summer. I wrote my will.",
+"If that one falls, will the rest leave?"
+],
+"woman": [
+"I shriek at moths. That's no moth!",
+"Crawling's fine. It's the biting I can't stand.",
+"Could we smoke them out? From a distant hill?"
+]
+},
+"boss/Mermen": {
+"man": [
+"Have the sea! I never go in past my knees.",
+"I said no to sailing. My whole street laughed.",
+"Let's talk about this further inland. Much further."
+],
+"woman": [
+"Stay where it's dry! Everybody, stay dry!",
+"You'd hate it up here. It's very dusty.",
+"Drowning's on my list. It's quite near the top."
+]
+},
+"boss/Plants": {
+"man": [
+"Has anybody got an axe? A really long one?",
+"Something's got my ankle! ...No, it's my bootlace.",
+"We'll go round. We don't mind going round!"
+],
+"woman": [
+"Nobody step on anything green. Nobody!",
+"My aunt's roses drew blood. This is much worse.",
+"Has it got roots? Tell me it can't run."
+]
+},
+"boss/Skeletons": {
+"man": [
+"Can we surrender without having to join up?",
+"Who's that rattling? ...Oh. It's my teeth.",
+"My uncles all went for soldiers. I went into turnips."
+],
+"woman": [
+"They're already dead. What do we threaten them with?",
+"I like my bones where they are.",
+"You've got plenty of soldiers. You don't need me!"
+]
+},
+"boss/Slavers": {
+"man": [
+"These shoulders are all padding. I can't lift a thing!",
+"Which way did you come in? I'm just curious.",
+"I've slept by the door since I first heard of slavers."
+],
+"woman": [
+"Don't look at me. I eat loads and I faint.",
+"How much am I... no! Don't answer that!",
+"I'm scared stiff, and I still want you flattened."
+]
+},
+"boss/Slimes": {
+"man": [
+"Can it do stairs? Somebody find me some stairs!",
+"It can have my lunch. Here! Lunch!",
+"I got stuck in a bog once. I screamed all afternoon."
+],
+"woman": [
+"Is anybody still in there? Knock if you are!",
+"I'm not going near that.",
+"How fast is it? Faster than me?"
+]
+},
+"boss/Soldiers": {
+"man": [
+"My father wanted me in the army. I hid in the hayloft.",
+"White flag! Who's got something white?",
+"That one's thought of everything. I hate that."
+],
+"woman": [
+"Commander! What are your terms? I'm very reasonable.",
+"They've been thinking about fighting. I've been thinking about leaving.",
+"Who did you plan to hit first?"
+]
+},
+"boss/Spirits": {
+"man": [
+"Sorry if we woke you. Go back to sleep!",
+"My cousins teased me about ghosts. Who's laughing now?",
+"Go round me! Not through!"
+],
+"woman": [
+"Can we hit it? Can it hit us?",
+"If walls don't stop it, what do I hide behind?",
+"I always left milk out for spirits. Does that count?"
+]
+},
+"boss/Tribesmen": {
+"man": [
+"Could we settle this with a race?",
+"Why's everybody looking at me to go first? Look at me!",
+"Do you ever have guests? We could be guests."
+],
+"woman": [
+"I'd follow that one too. From a long way back.",
+"Best fighter, or cleverest? I don't like either.",
+"Tell your tribe we got lost. We're just leaving."
+]
+},
+"boss/Vampires": {
+"man": [
+"I had garlic for breakfast. I always have garlic for breakfast.",
+"I faint at nosebleeds. This is going to go badly.",
+"Why didn't I buy a thicker collar?"
+],
+"woman": [
+"I need both hands for my neck.",
+"When's sunrise? Does anybody know?",
+"Centuries old? How did you manage it? I just run."
+]
+},
+"boss/Zombies": {
+"man": [
+"Can that one climb? I'm thinking of climbing.",
+"Does a scratch count, or only a bite?",
+"Take my arm! No! I didn't mean that!"
+],
+"woman": [
+"No biting! Can we all agree on no biting?",
+"If I die, don't let that one have me.",
+"Tell me this is one of the slow ones."
+]
+},
+"boss/Northern Jarldom": {
+"man": [
+"Fancy winning at cards instead? I've got cards.",
+"Deep breath. Why am I still here?",
+"What if we both just went missing?"
+],
+"woman": [
+"I'm only shivering. It's the cold.",
+"Haven't you got a long walk home to start?",
+"Who's our best? Go and stand there. Quickly!"
+]
+},
+"boss/Western Kingdom": {
+"man": [
+"Is this a duel? I don't do duels!",
+"I held a knight's horse once. Best job I ever had.",
+"You don't want to hit me. I'm nobody!"
+],
+"woman": [
+"I can curtsey. Would a curtsey help?",
+"Do nobles take prisoners? Nicely, I mean?",
+"You might get blood on you. Think how that'd look!"
+]
+},
+"boss/Eastern Empire": {
+"man": [
+"Shall we have tea first? A really long tea?",
+"I'm sweating buckets, and that one's not even bothered!",
+"Would the Empress mind if we called it a draw?"
+],
+"woman": [
+"No rush. Really. Take all week.",
+"The calm ones hit hardest. I've watched from under tables.",
+"Somebody wide, come here. I need to be behind you."
+]
+},
+"boss/Southern Isles": {
+"man": [
+"My mates wanted to be raiders. I wanted to be sixty.",
+"Somebody sing. I can hear my own heart.",
+"Right, now I'm cross. Cross and frightened."
+],
+"woman": [
+"You're enjoying this? What's wrong with you?",
+"Raiders came to our village. I was first up the hill.",
+"I can't swim, so don't get any ideas."
+]
+},
+"boss/Wolfkin Tribes": {
+"man": [
+"Nobody move. I've got a sausage here somewhere.",
+"A dog kept me up on a roof all night once.",
+"Stick together, you lot. We're a pack too. Sort of."
+],
+"woman": [
+"Nobody limp. They go for the limping one.",
+"If that one goes down, does the pack leave?",
+"I'll be in the middle of our lot. The exact middle."
+]
+},
+"boss/Catfolk Bazaar": {
+"man": [
+"Who do I pay to not get hit?",
+"Dad always said, never argue with a shopkeeper.",
+"Not my fingers. I'm keeping all my fingers!"
+],
+"woman": [
+"You've got a price for me? Is it insulting?",
+"Nobody swap me for anything. I mean it.",
+"Just looking, thanks! Just looking!"
+]
+},
+"boss/Elven Woods": {
+"man": [
+"Are there more up the trees? Somebody look up!",
+"Don't stand in a row! It's easier for them!",
+"They said I'd grow out of being scared. Did you?"
+],
+"woman": [
+"Not impressed? Good. I'm not worth the bother.",
+"You've lived through everything. How? Where did you hide?",
+"My mother gives me that same look."
+]
+},
+"boss/Dragon Throne": {
+"man": [
+"Does the dragon come too, or is it just you?",
+"Where's the nearest water? I want to stand in it.",
+"You work for a dragon? I can't even manage geese."
+],
+"woman": [
+"Thieves? Us? Everybody, show them your empty hands!",
+"I'm standing behind whoever burns slowest.",
+"I'd guard treasure too. From the next valley."
+]
+},
+"boss/Orc Horde": {
+"man": [
+"My brothers fought over everything. I let them have it.",
+"I want my mum.",
+"Haven't you won enough? Have a sit down."
+],
+"woman": [
+"I can't leave my friends with that. Oh, move, legs!",
+"Champion of what? Say dancing!",
+"I'll shout that you won! I'll shout it really loudly!"
+]
+},
+"after/Won | Nothing special happened": {
+"man": [
+"Is that everyone? Did anybody actually count them?",
+"My father said fighting would settle my nerves. When?",
+"I'd like a very boring afternoon now."
+],
+"woman": [
+"Right. Can we leave before somebody else turns up?",
+"Still got all my fingers. I checked twice.",
+"My sisters would never believe I stayed."
+]
+},
+"after/Nobody was hurt": {
+"man": [
+"I had a bandage ready and everything.",
+"Oh, I could cry. Look at you all!",
+"So it can be done without the hurting!"
+],
+"woman": [
+"Not a scratch! Let's stop there, while it's true.",
+"Could they all be like that, please?",
+"I kept waiting for the part that hurts."
+]
+},
+"after/Over quickly": {
+"man": [
+"Over? But I'd just worked out my excuse!",
+"My heart's still going. Someone let it know.",
+"Oh, I like it when they're bad at this."
+],
+"woman": [
+"That's the right length for a fight.",
+"I was scared all morning for that?",
+"Nobody's hurt? Not even me?"
+]
+},
+"after/It took very long": {
+"man": [
+"I was sure they'd go home for supper.",
+"I ran out of places to dodge to.",
+"Does it always take that long? Be honest."
+],
+"woman": [
+"Is anyone still standing? Any of them, I mean?",
+"I had time to be frightened four different ways.",
+"Somebody big, let me lean on you."
+]
+},
+"after/Somebody is down | To the one who fell": {
+"man": [
+"{n}, I've got you. I'm shaking, but I've got you.",
+"Can you hear me, {n}? Blink or something!",
+"I was halfway gone, {n}. Then I saw you fall."
+],
+"woman": [
+"{n}, I'm here. I wanted to run, and I'm here.",
+"Don't you dare die, {n}. I stand behind you!",
+"I've seen the wound, {n}. You keep looking at me."
+]
+},
+"after/I got hurt": {
+"man": [
+"Ow. Swords are exactly as bad as I thought.",
+"I'm up! Don't make me do it again.",
+"Who said it doesn't hurt until later? Liar!"
+],
+"woman": [
+"I knew it would hurt. I said so!",
+"Am I up? Are those my legs?",
+"Never again. I mean it this time."
+]
+},
+"after/It was very close | Nearly fell": {
+"man": [
+"No, no, no. That was much too close.",
+"If I hadn't flinched, I'd be dead. Always flinch!",
+"I'll settle for half pay and a safer spot."
+],
+"woman": [
+"I'd already started saying sorry to my mother.",
+"A bit to the left and I'm dead!",
+"I want a job counting turnips."
+]
+},
+"after/Barely standing | On their last strength": {
+"man": [
+"I'm fine. No, I'm not. Why did I say that?",
+"Whoever's biggest, stand here. Closer. Don't move.",
+"Let me go home. I'll scrub pots for a year."
+],
+"woman": [
+"Can someone carry me? I'm not proud.",
+"I can't even run away. That's what frightens me.",
+"Please say they're all dead. Please check."
+]
+},
+"after/I felled the boss": {
+"man": [
+"My father wanted a hero. He should've seen that!",
+"I was aiming for the way out!",
+"Oh no. You'll expect it every time now."
+],
+"woman": [
+"Their leader? That was the leader? I hit the leader?",
+"I only wanted them to stay away from me!",
+"Job's done, then. Home. Now. Quickly."
+]
+},
+"after/Torv did most of it": {
+"man": [
+"Are you free tomorrow, {n}? And every day after?",
+"I felt almost safe, {n}. It was lovely.",
+"Nobody upset {n}. We need {n}!"
+],
+"woman": [
+"{n}, I'm walking next to you from now on.",
+"{n} did all that? And I'm on their side? Good.",
+"How much to stand behind you every time, {n}?"
+]
+},
+"after/Torv felled one after another": {
+"man": [
+"{n}, how are your hands not shaking?",
+"Let's have {n} sleep by the door from now on.",
+"I nearly felt brave watching you, {n}. It's passed."
+],
+"woman": [
+"Another one, and another! Do you ever stop, {n}?",
+"I stopped looking for the way out, {n}. Nearly.",
+"They should've run from {n}. I would have."
+]
+},
+"after/I felled several at once": {
+"man": [
+"Did anyone else see that? I need witnesses.",
+"Can I stop now? That's plenty for one man.",
+"Dad said I'd never stand my ground. Look, Dad!"
+],
+"woman": [
+"All of them? With one go? Me?",
+"I just panicked in a very wide circle.",
+"Don't put me in front because of this!"
+]
+},
+"after/I hit them all": {
+"man": [
+"Everyone got some. Now can we go?",
+"There were too many, so I hit all of them!",
+"I thought they'd scatter. I would've scattered."
+],
+"woman": [
+"I got everybody! Now they're all angry with me!",
+"There. Nobody gets to creep up on me.",
+"Did I hit any of you? No? Phew."
+]
+},
+"after/A perfect hit | It felled the enemy": {
+"man": [
+"Down in one! Oh, thank goodness. Down in one.",
+"I know where it hurts. I think about it constantly.",
+"One hit, and it can't hit back. That's my favourite."
+],
+"woman": [
+"Is that one really down? Poke it for me.",
+"I had one good hit in me. That was it.",
+"See? Frightened people have very quick hands."
+]
+},
+"after/A perfect hit | It did not fell": {
+"man": [
+"That should've worked! That really should've worked!",
+"It was still coming! With that in it!",
+"I used up all my courage on that hit."
+],
+"woman": [
+"I hit it perfectly, and it looked at me!",
+"Next time, fall over when you're hit!",
+"Lovely hit, that. Worst wait of my life."
+]
+},
+"after/Worn down at last | Poison, fire or bleeding did it": {
+"man": [
+"Oh! Is that from what I did earlier?",
+"I did my part early. Then I hid.",
+"I kept thinking, fall over, fall over. It did!"
+],
+"woman": [
+"That's how I like it. From far away.",
+"Is it finished? I've been watching it for ages.",
+"See, I only had to keep out of reach."
+]
+},
+"after/I felled the last one | Out of strength": {
+"man": [
+"No more? Swear it. Swear there's no more.",
+"I'd run home, but I can't feel my feet.",
+"I kept looking round for someone else to do it!"
+],
+"woman": [
+"I'm sitting down. Somebody guard me.",
+"Why was the last one left to me?",
+"My knees have gone. Is anyone big free to carry me?"
+]
+},
+"after/An enemy's perfect hit": {
+"man": [
+"I dodged! I did dodge! It got me anyway!",
+"That went in just where I'd worried about.",
+"Is there a lot of blood? Don't answer."
+],
+"woman": [
+"They saw the one gap. How did they see it?",
+"It hurts, it hurts, don't touch it!",
+"Why me? There were bigger people to hit!"
+]
+},
+"after/I took a huge blow": {
+"man": [
+"How am I not flat on the ground?",
+"I didn't stand firm. I was too scared to fall!",
+"Uncle always said I had a thick head. Good!"
+],
+"woman": [
+"Everyone said I'd snap like a twig. Well!",
+"That one was meant for somebody twice my size!",
+"Don't clap. Find me a chair."
+]
+},
+"after/Torv shielded me": {
+"man": [
+"{n}, you're mad! You could've been killed!",
+"I froze, {n}. I just froze, and there you were.",
+"That would've gone straight through me, {n}."
+],
+"woman": [
+"{n}! That was coming straight at me!",
+"You can have my pudding for a month, {n}.",
+"Why would you step towards it, {n}? On purpose?"
+]
+},
+"after/Torv healed me": {
+"man": [
+"{n}, I was saying goodbye to my toes.",
+"How close was I, {n}? No, don't say.",
+"You're my favourite person here, {n}. By miles."
+],
+"woman": [
+"Is it all closed up, {n}? Look again, please.",
+"You came right in there for me, {n}?",
+"Where you go, {n}, I go. Very close behind."
+]
+},
+"after/What I packed helped": {
+"man": [
+"And you said I'd never need it!",
+"That's staying in my bag until I'm ninety.",
+"Want to know what else I've got in here?"
+],
+"woman": [
+"Who laughed at my packing? Come on, who?",
+"I knew something horrible would happen. So I packed.",
+"See? Being scared makes you pack properly."
+]
+},
+"after/We ran | Beaten, or it could not be won": {
+"man": [
+"Go, go, go! Mind your heads!",
+"Is anyone missing? Oh no, don't make me go back!",
+"Stop being brave and use your legs!"
+],
+"woman": [
+"Is everyone behind me? Shout if you're behind me!",
+"Finally, something I'm good at! Keep up!",
+"Don't look back, they're faster when you look!"
+]
+},
+"home/A good quest": {
+"man": [
+"Can the next one be exactly like that?",
+"Nobody's bleeding. I checked everyone twice.",
+"I only looked for the way out four times."
+],
+"woman": [
+"My sister owes me an apology. She'd planned my funeral.",
+"I screamed twice. Otherwise it went very well.",
+"Quick, shut the gate before our luck changes."
+]
+},
+"home/We won, but it cost us": {
+"man": [
+"Get the healer! I'll hold the door open.",
+"That could've been me. I feel awful for thinking it.",
+"I can't look. Are they all still breathing?"
+],
+"woman": [
+"Was it worth that? I don't think it was.",
+"I heard somebody cry out, and I kept my head down.",
+"Hot water, clean cloth, hurry! I can do that much."
+]
+},
+"home/It failed": {
+"man": [
+"We lost, but look, I've brought both legs home.",
+"Are they following us? Somebody check behind us!",
+"Don't send us back there. Not tonight, anyway."
+],
+"woman": [
+"Lost! And I was so careful!",
+"I can still hear the shouting. Is that just me?",
+"I ran. I'm not even going to pretend."
+]
+},
+"home/We turned back in time": {
+"man": [
+"Turning back! Best order I ever heard.",
+"For once, everybody ran at my speed.",
+"Call me yellow. I'm home for supper."
+],
+"woman": [
+"I could kiss whoever said turn back!",
+"Another minute and I'd have gone without you.",
+"You're disappointed? I've never been so happy!"
+]
+},
+"home/The boss fell easily | I did it": {
+"man": [
+"Don't you go giving me harder ones now.",
+"I was only trying to get past to the door!",
+"My father won't believe a word of this."
+],
+"woman": [
+"Me? No. Ask again, it must've been someone else.",
+"Tell my sisters. Leave out the squealing.",
+"Oh no. Now you'll all expect things of me."
+]
+},
+"home/The boss fell easily | Torv did it": {
+"man": [
+"{n}, I'm standing behind you from now on.",
+"Is that all it took, {n}? I hid for that!",
+"I'd found a lovely hiding place, and {n} was already done."
+],
+"woman": [
+"{n}, would you mind walking me to my room?",
+"Don't you ever get scared, {n}? Not even a little?",
+"I watched through my fingers, {n}. You were wonderful!"
+]
+},
+"home/The boss was hard | I did it": {
+"man": [
+"It's dead? You're sure? Did anyone poke it?",
+"I kept looking for the door. There wasn't one!",
+"My hands won't stop. Look at them go."
+],
+"woman": [
+"I cried all the way through it. Still won, though.",
+"I'm giving up this work. Ask me again tomorrow.",
+"I thought of my mum and just kept going."
+]
+},
+"home/The boss was hard | Torv did it": {
+"man": [
+"I nearly ran, {n}. Then I saw you still standing.",
+"How is {n} still upright? I'm tired from watching.",
+"Let {n} have the safe job next. I'll even share mine."
+],
+"woman": [
+"Is it finished, {n}? Truly finished? Say it twice.",
+"I kept shouting run, {n}! Why didn't you run?",
+"Get {n} a chair. And me, after."
+]
+},
+"home/The boss beat us": {
+"man": [
+"Too strong! Did you see that? Far too strong!",
+"Let's leave that one alone. Forever, if possible.",
+"I've never hidden behind so many people at once."
+],
+"woman": [
+"Not for double the money. Not for triple.",
+"Couldn't we just pay that one to go away?",
+"I took one look and my stomach knew."
+]
+},
+"home/Torv did most of the fighting": {
+"man": [
+"Where {n} goes, I go. About three steps behind.",
+"Did you leave any for us, {n}? No? Good!",
+"Are you tired, {n}? Don't be tired. Eat something."
+],
+"woman": [
+"Thank you, {n}. I barely had to be there.",
+"Put me on every job with {n}. Every single one.",
+"Where do you get it from, {n}? I was hiding!"
+]
+},
+"home/Torv took the blows for us": {
+"man": [
+"{n}, why didn't you duck? I always duck!",
+"Have my bed tonight, {n}. It's nearest the door.",
+"Nobody ever stood in front of me before, {n}."
+],
+"woman": [
+"What do I owe you, {n}? Anything. Nothing dangerous.",
+"You stood still, {n}! On purpose! Who does that?",
+"Be gentle with {n}, all of you. No back slapping."
+]
+},
+"home/What a moment Torv had": {
+"man": [
+"I came out of hiding just to watch {n}.",
+"Did everyone see {n}? I looked through my fingers!",
+"I'd have been out the door, {n}. Not you, though."
+],
+"woman": [
+"Warn me, {n}, before you do that again!",
+"{n} did that! Our {n}! I've got goosebumps.",
+"For a moment I forgot to be scared, {n}."
+]
+},
+"home/I'm hurt": {
+"man": [
+"Healer! It's a real one this time!",
+"Will it hurt? The mending, I mean. How much, exactly?",
+"This is why I ask how dangerous it is!"
+],
+"woman": [
+"Don't tell me how bad it looks. Lie nicely.",
+"I knew it'd hurt. I didn't know it'd hurt this much!",
+"I need a hand to squeeze. A strong one."
+]
+},
+"home/Torv is hurt": {
+"man": [
+"Healer, quick! {n} first, I can wait.",
+"Is {n} going to be all right? Yes or no?",
+"I went back for {n}. My legs didn't want to."
+],
+"woman": [
+"Don't look at it, {n}. I'm not looking either.",
+"I'm staying with {n}. Even for the nasty bits.",
+"You're not allowed to die, {n}. I'd be hopeless."
+]
+},
+"home/I nearly died": {
+"man": [
+"I saw no way out. There's always a way out!",
+"All I could think was, I never paid my brother back.",
+"Got any jobs guarding a cupboard?"
+],
+"woman": [
+"Am I pale? I feel very pale.",
+"I promised my mum I'd be the careful one.",
+"Does the cook need help? I could start tonight."
+]
+},
+"home/Torv nearly died": {
+"man": [
+"{n}, you scared me worse than they did!",
+"I thought you were gone, {n}. I couldn't move.",
+"You're really all right, {n}? Walk about a bit. Show me."
+],
+"woman": [
+"Don't you dare do that again, {n}!",
+"{n}, I'd already started crying. Now I can't stop.",
+"I've decided, {n}. You and I are retiring."
+]
+},
+"home/All the pay": {
+"man": [
+"Good. Can we spend it on a thicker gate?",
+"I was scared for every one of those coins.",
+"Would they pay the same for something safer?"
+],
+"woman": [
+"The lot? Hide it before somebody wants it back!",
+"I'm buying a soft chair and never leaving it.",
+"My aunts said I'd never earn a thing. Ha!"
+]
+},
+"home/Part of the pay": {
+"man": [
+"Fine, take it. Let's not start a fight.",
+"Part pay? Then I'll do part of the next job.",
+"It's enough for bandages, at least. Isn't it?"
+],
+"woman": [
+"Did they only pay for the brave bits?",
+"That's less than they promised. I listened very carefully.",
+"Share it out fairly. The frightened ones worked hardest."
+]
+},
+"home/No pay": {
+"man": [
+"Nothing? I could've been frightened at home for free!",
+"No pay. Still, nobody chased us for it.",
+"I shook all day for that!"
+],
+"woman": [
+"No coins at all? Check the bag again.",
+"Don't go shouting at the client. They might shout back.",
+"I was offered work minding geese once. I said no!"
+]
+},
+"home/We found something": {
+"man": [
+"Does anybody want this back? Anybody with a sword?",
+"You go near it first. I'll watch from here.",
+"We're keeping that? Inside? With us?"
+],
+"woman": [
+"Has anyone checked it for knives?",
+"Is there a lock on wherever that's going?",
+"Fine, bring it in. Slowly. Slowly!"
+]
+},
+"home/What I packed was worth it": {
+"man": [
+"I packed it because I was scared. It worked!",
+"Good thing one of us expects the worst.",
+"My dad said pack like a man. Glad I didn't."
+],
+"woman": [
+"My mother packed like this. She's never been stabbed once.",
+"Ask me what else I worry about. Go on.",
+"It worked! I could kiss it!"
+]
+},
+"home/I never needed what I packed": {
+"man": [
+"Never needed it. Oh, that's the best news!",
+"I held on to it all the way, though.",
+"Never used it! We're definitely home, right?"
+],
+"woman": [
+"My shoulder aches, and I don't regret a thing.",
+"Just in case, I said. I'd say it again.",
+"Didn't use it. I patted it a lot, though."
+]
+},
+"home/Packed it and got hurt anyway": {
+"man": [
+"It didn't work! Why didn't it work?",
+"So I carried it all that way and still got hurt?",
+"Should I have packed two? I'll pack two."
+],
+"woman": [
+"I did everything right! I still got hurt!",
+"Imagine if I hadn't brought it. No, don't imagine.",
+"Nobody say at least I tried. Fetch the healer."
+]
+},
+"home/I did well on the way | At a curio": {
+"man": [
+"That was me! And nobody was swinging at me!",
+"Can I do only that from now on?",
+"I was so scared I got it right first time."
+],
+"woman": [
+"I did it? I did it! Don't make me repeat it.",
+"Someone usually takes over for me. Glad nobody did.",
+"That counts as my brave thing this month."
+]
+},
+"home/Torv did well on the way": {
+"man": [
+"Well done, {n}! And nobody drew a sword!",
+"More of that, {n}, and less of the fighting.",
+"I'd have made a mess of that, {n}. A loud one."
+],
+"woman": [
+"{n}, that was lovely. I only squeaked once.",
+"Clever {n}! I'd rather have clever than brave.",
+"You didn't rush, {n}. I'd have rushed."
+]
+},
+"home/I failed on the way": {
+"man": [
+"I panicked. You all saw me panic.",
+"Don't pick me for that again. Pick someone calm.",
+"I'd nearly got it! Then I thought about dying."
+],
+"woman": [
+"You were all looking at me! I can't do it watched!",
+"I did tell you I'd be bad at it.",
+"I hurried. I just wanted to be gone."
+]
+},
+"home/Torv failed on the way": {
+"man": [
+"We're all still breathing, {n}. That'll do me.",
+"{n}, I had one foot out the door already.",
+"When {n} said oops, my heart stopped."
+],
+"woman": [
+"Oh, {n}, your face! Come on, breathe.",
+"It's all right, {n}. I screamed enough for both of us.",
+"Nobody be horrible to {n}. It looked frightening."
+]
+},
+"week/I went up a level": {
+"man": [
+"Stronger? Shh, they'll put me in front!",
+"My brothers would never believe this. I hardly do.",
+"Good. I can run further now."
+],
+"woman": [
+"Oh no. You all saw that, didn't you?",
+"My sister used to fight geese. I could manage one now.",
+"I didn't squeak once today!"
+]
+},
+"week/I could, but my heart isn't in it | Morale too low to level": {
+"man": [
+"Not now. I can't be sad and brave together.",
+"I had my chance, and I just sat there.",
+"They'd all expect a braver man. I can't face it."
+],
+"woman": [
+"Can we do it another day? Any other day?",
+"I got as far as standing up.",
+"Everybody's being so kind about it. That makes it harder."
+]
+},
+"week/I got worse | Morale fell": {
+"man": [
+"I'm getting worse. That's how people get killed!",
+"Even my running's gone slow. That scares me.",
+"Don't count on me just now. I mean it."
+],
+"woman": [
+"Don't hand me anything sharp. Please.",
+"I used to hear trouble coming. Now I don't.",
+"What if a friend needs me, and I'm like this?"
+]
+},
+"week/I got better at my skill": {
+"man": [
+"So I'm too useful to risk now, yes?",
+"My uncle said I'd never be good at anything. Ha!",
+"Quick, watch me do it before I get nervous."
+],
+"woman": [
+"Wait, that was me? I did that?",
+"I'll do this, you do the fighting. Deal?",
+"I was so busy I forgot to worry."
+]
+},
+"week/My training is done": {
+"man": [
+"Finished! And I've still got ten fingers.",
+"Is there a test? Does the test hit back?",
+"I didn't run out of a single lesson."
+],
+"woman": [
+"That's it? Nobody jumps out at the end?",
+"I thought I'd faint by the second lesson.",
+"They bet I'd quit. I did pack, once."
+]
+},
+"week/A week of lessons": {
+"man": [
+"My teacher moves very suddenly. I don't like it.",
+"I asked what could go wrong. We ran late.",
+"Wait. If I get good, do I get sent out more?"
+],
+"woman": [
+"I asked for the gentle way. There is one!",
+"My teacher says breathe. I'd forgotten to.",
+"Can we go slower tomorrow? Much slower?"
+]
+},
+"week/I taught somebody": {
+"man": [
+"Me, a teacher! Teachers don't get stabbed, do they?",
+"I said be careful forty times. I counted.",
+"I was scared they'd ask how brave I am."
+],
+"woman": [
+"I kept a table between us. Just in case.",
+"Do they hold grudges, do you think?",
+"I tried my mother's strict voice. I nearly ran off."
+]
+},
+"week/A week of work": {
+"man": [
+"See? I'm far too busy here for jobs.",
+"My back aches. Still beats an arrow in it.",
+"They laugh because I like it indoors. Let them laugh."
+],
+"woman": [
+"Look, a blister! I hope that's my worst injury ever.",
+"I'd do this forever. Shall we shake on it?",
+"They offered to do the heavy bit. I let them."
+]
+},
+"week/A week without a job": {
+"man": [
+"I kept very quiet, and no job found me.",
+"A week off! What's the catch?",
+"Got anything dull for me? The duller the better."
+],
+"woman": [
+"I've had my excuse ready for days.",
+"Don't look at me. Look at them. They're bigger.",
+"I know which floorboards squeak now. All of them."
+]
+},
+"week/A week in bed": {
+"man": [
+"Could I have one more week? To be safe?",
+"Is it supposed to itch? Is that bad?",
+"I jumped whenever somebody came in with a tray."
+],
+"woman": [
+"Are my legs still quick? Let me try them.",
+"I heard every footstep in this fort. Every one.",
+"I held somebody's hand. I don't know whose."
+]
+},
+"week/Came home hurt": {
+"man": [
+"I said this would happen! Didn't I say?",
+"It hurts exactly as much as I always feared.",
+"They're calling me brave. I was trying to leave!"
+],
+"woman": [
+"Ow. Ow. Is somebody coming to help?",
+"My friends were out there. What could I do?",
+"Will it scar? My mother will faint."
+]
+},
+"week/Healed": {
+"man": [
+"It's gone! Quick, nobody touch me.",
+"Healed already? Couldn't we say it still hurts?",
+"If they ask, it was a bear. A big one."
+],
+"woman": [
+"Nobody's fussing over me now. I quite liked the fussing.",
+"I'd given away my best spoon. Can I have it back?",
+"Once was plenty. I'm not doing that again."
+]
+},
+"week/Back from working for a client": {
+"man": [
+"I'm back! Is the gate shut? Shut the gate.",
+"They wanted somebody fearless. You might've warned them.",
+"A week of strangers, and not one hit me!"
+],
+"woman": [
+"Is everybody still alive? Let me count you.",
+"Their stairs had no rail. I went down sitting.",
+"They asked if I was the fighter. I laughed."
+]
+},
+"week/Raised spirits": {
+"man": [
+"I slept with my boots off last night!",
+"I went an hour without looking at the gate.",
+"Do I look taller? I feel taller."
+],
+"woman": [
+"I sang on the stairs. Anybody could've heard me!",
+"Nothing's wrong. I've checked. Nothing at all!",
+"I'm walking down the middle of the hall today."
+]
+},
+"week/Low spirits": {
+"man": [
+"I'm low. Could somebody big sit with me?",
+"I don't even check the locks any more.",
+"They say chin up. That's how you get hit there."
+],
+"woman": [
+"Somebody shouted, and I didn't even jump.",
+"I want my mother. There, I said it.",
+"Can I hold on to your sleeve a minute?"
+]
+},
+"week/Too little food": {
+"man": [
+"I'll trade my good pillow for a pie.",
+"I'd go down a dark cellar for a sausage. Alone!",
+"I looked at my belt today. It's leather, isn't it?"
+],
+"woman": [
+"Who do I beg? I'm very good at begging.",
+"Is anybody finishing that? Anybody? No?",
+"I hid a biscuit for emergencies. It's gone. I ate it."
+]
+},
+"week/Nothing to drink": {
+"man": [
+"Is there anything to drink? Anything not poisoned?",
+"I always thought it'd be an arrow. Not thirst!",
+"I'll fetch some myself! If somebody comes with me."
+],
+"woman": [
+"How long can a person last? Roughly?",
+"Just one cup. I'll owe you. Anything but fighting.",
+"I keep looking at puddles. Stop me."
+]
+},
+"week/No way to wash": {
+"man": [
+"I can't hide anywhere. They'd smell me!",
+"I sweat when I'm frightened. So you can imagine.",
+"Bring me a bucket and I'll do one dangerous thing."
+],
+"woman": [
+"I itch. Is something living on me?",
+"Don't hug me. It's for your own good.",
+"I'd wash in a river. With fish in it!"
+]
+},
+"week/No proper clothes": {
+"man": [
+"This shirt wouldn't stop a thorn!",
+"Could I get something thicker? Much, much thicker?",
+"I can't run holding my trousers up!"
+],
+"woman": [
+"There's a draught on my neck. I keep turning round.",
+"These shoes slap. Everybody hears me coming!",
+"I only asked for sleeves. Are sleeves so much trouble?"
+]
+},
+"week/No medicine": {
+"man": [
+"No medicine? So what happens if I get stabbed?",
+"Keep sharp things off me until there's medicine.",
+"I checked for medicine twice. There's none!"
+],
+"woman": [
+"Not even a bandage? Not a little one?",
+"Then I'm not touching a single knife.",
+"My aunt cured everything with onions. Have we got onions?"
+]
+},
+"week/Nothing to do for fun": {
+"man": [
+"Dull is safe. But this is very dull.",
+"I counted the stones by the gate. Twice.",
+"Could we get some music? Quiet nights make me jumpy."
+],
+"woman": [
+"Somebody say something funny. No ghost stories!",
+"I've had time to imagine everything. Everything!",
+"I'd even dance. With somebody who won't crush my toes."
+]
+},
+"week/A bad place to sleep": {
+"man": [
+"That bed creaks. Any burglar could find me!",
+"I can't even fit under that bed. I tried.",
+"My feet stick out. Anything could grab them!"
+],
+"woman": [
+"Something ran over my foot. What was it?",
+"The wind gets in. So what else gets in?",
+"One leg's loose. I lay very, very still."
+]
+},
+"week/Something new to eat | The first time": {
+"man": [
+"You try it. I'll watch you for a bit.",
+"Does it have bones? People choke on bones.",
+"I ate it! Did you see? I ate it!"
+],
+"woman": [
+"Is it looking at me? It's looking at me.",
+"Who else has had it? Are they well?",
+"Oh! That's good. Don't take it away."
+]
+},
+"week/Something new to drink": {
+"man": [
+"What's in it? No, what's really in it?",
+"Oh, that's nice. And I'm still standing!",
+"You all gulp it if you like. I'm going slowly."
+],
+"woman": [
+"Is it strong? How strong, exactly?",
+"It smells friendly. Is that a trick?",
+"My tongue's tingling. Should it tingle?"
+]
+},
+"week/Something new to wash with": {
+"man": [
+"Is it safe near the eyes? I need my eyes.",
+"My brothers would laugh. My brothers smell awful.",
+"I'm having a long wash. Somebody guard the door."
+],
+"woman": [
+"Does it sting? Tell me before, not after.",
+"Dogs track by smell, you know. This could save me.",
+"Ooh, that's nice. I sweat buckets before a job."
+]
+},
+"week/New clothes": {
+"man": [
+"Has it got a hood? I'd like a hood.",
+"People will expect things of me in this.",
+"Does it come in the colour of a bush?"
+],
+"woman": [
+"It's lovely. Will it stop an arrow?",
+"Nobody aims at the well-dressed one, do they?",
+"I'm not getting this stabbed. I'll stay behind, shall I?"
+]
+},
+"week/New medicine": {
+"man": [
+"I've got a small cut. Does that count?",
+"You try it. I feel perfectly well.",
+"Last time they just said grit your teeth."
+],
+"woman": [
+"Finally! Something for my side of the fight.",
+"How much have we got? Is that enough for me?",
+"Lovely. I still don't want to need it."
+]
+},
+"week/Something new for fun": {
+"man": [
+"I'll let the big ones win. It's healthier.",
+"One more go? Nobody's sleepy, are they?",
+"Don't dare me. I'll only say no."
+],
+"woman": [
+"Can you lose a finger doing it?",
+"An evening where nobody gets hit. My favourite sort.",
+"I'm in! What happens to the loser?"
+]
+},
+"week/A better room": {
+"man": [
+"Come and see! Knock, though. Always knock.",
+"They say I'll never come out now. Correct.",
+"Could it go against the door, do you think?"
+],
+"woman": [
+"Oh, it's lovely. Could I hide behind it?",
+"Send the others. I'm busy enjoying my room.",
+"I checked under it first. Then I smiled."
+]
+},
+"week/Enjoyed something this week | Any need": {
+"man": [
+"I shut both eyes. Both! With people about!",
+"Same again tomorrow? I plan to be alive.",
+"See, this is why I run away."
+],
+"woman": [
+"Can I do that instead of fighting?",
+"My hands stopped shaking. Look! Well, nearly.",
+"If I die tomorrow, I'll be furious. I want more."
+]
+},
+"week/We ran out of something": {
+"man": [
+"Don't all look at me. I only had a bit.",
+"Who's going for more? I've got a bad knee.",
+"Couldn't a trader come to us? Traders like roads."
+],
+"woman": [
+"I noticed days ago. I notice exits and empty shelves.",
+"Is the shop far? Are there bandits?",
+"Somebody large should fetch more. I'll wave."
+]
+},
+"week/Something is running low": {
+"man": [
+"Please, somebody go before it's dark and urgent.",
+"I'd offer to go. Won't anybody stop me?",
+"That won't last. Look at it!"
+],
+"woman": [
+"I counted it twice. I didn't like it twice.",
+"People get nasty when things run short. I've seen it.",
+"I'll use less. See? I'm helping, from indoors."
+]
+},
+"week/A new building": {
+"man": [
+"Is there a cellar? Say there's a cellar.",
+"It's lovely. Would it burn? I always wonder.",
+"So we're staying, then? Good. I like staying."
+],
+"woman": [
+"How many doors has it got? Only asking.",
+"Oh good, another thing to stand behind.",
+"Are we sure the roof stays up?"
+]
+},
+"week/A building got better": {
+"man": [
+"Can they see it from the road? I bet they can.",
+"They wanted me up on the roof. I went pale.",
+"Shut the door. Hear that? Lovely and solid."
+],
+"woman": [
+"Thicker walls? Tell me it's got thicker walls.",
+"More room to run about in. I approve.",
+"I held the ladder. From quite far back."
+]
+},
+"week/We made something new | The one who made it": {
+"man": [
+"Turns out I'm good when nobody's shouting.",
+"Can this be my job now? Please?",
+"Don't lean on it!"
+],
+"woman": [
+"See? I'm far too useful to send into battle.",
+"Shall I make another? I'm free during the next fight.",
+"Nobody lost a finger! I kept counting mine."
+]
+},
+"week/We finished somebody's order": {
+"man": [
+"Did they smile? A real smile, or a thin one?",
+"Who took it all that way? Rather them than me.",
+"I'll start on the next one now. Indoors."
+],
+"woman": [
+"Paid, and nobody swung a sword at me!",
+"Are they happy? Happy clients don't send thugs.",
+"More jobs like that one. Lots more."
+]
+},
+"week/We found a recruit | A new person waits at the door": {
+"man": [
+"Did they ask about the pay or the danger?",
+"Go gently. I nearly bolted when it was me.",
+"What if they run faster than I do?"
+],
+"woman": [
+"Are they big? I could stand behind big.",
+"Should we warn them about the fighting bit?",
+"I'll say hello. From over here. Hello!"
+]
+},
+"week/We took a captive": {
+"man": [
+"They looked at me. Why me?",
+"Feed them well. I'd remember who fed me.",
+"I'm not taking their supper in without a long spoon."
+],
+"woman": [
+"Who checked the lock? Did you pull on it?",
+"I'd have surrendered sooner. I'm very quick at it.",
+"Won't their friends come looking? I would worry."
+]
+},
+"week/We found a relic": {
+"man": [
+"Is it humming? Something's humming.",
+"Could we keep it in a box? With a lid?",
+"In my gran's stories, somebody always picks it up."
+],
+"woman": [
+"Don't touch it! Has somebody touched it?",
+"What happened to the last owner? Does anybody know?",
+"It's very old and still in one piece. Good trick."
+]
+},
+"week/A rare recruit": {
+"man": [
+"I said hello and my voice went all squeaky.",
+"They can have my bed, if it helps.",
+"I wanted to be like that once. For a week."
+],
+"woman": [
+"That one? Joining us? Put me in their squad!",
+"I'd feel safe behind somebody like that.",
+"Everybody's staring at them. Nobody's looking at me. Bliss."
+]
+},
+"week/A rare captive": {
+"man": [
+"They're ever so calm. Why are they so calm?",
+"Be polite! They'll have friends with horses.",
+"I'm sleeping at the other end of the fort."
+],
+"woman": [
+"Worth how much? Somebody's coming to get them, then!",
+"One lock? For that one? Add six.",
+"Sell them back quickly, before an army turns up."
+]
+},
+"week/A rare relic": {
+"man": [
+"Did we really find that? Us?",
+"Nobody brag about it in the tavern. Please.",
+"My brothers never saw anything like that. Ha!"
+],
+"woman": [
+"Every thief for miles will want that. Hide it!",
+"Oh my. I've stopped shaking. Is that it doing that?",
+"Sell it, and we never need to fight again!"
+]
+},
+"week/I'm new here | My first week": {
+"man": [
+"My brothers gave me two days. Ha!",
+"I still sleep in my boots. Maybe next week.",
+"One more week, then. We'll see."
+],
+"woman": [
+"Do weeks get worse? You can be honest.",
+"I packed to leave twice. Then supper smelled good.",
+"I've picked who I'm hiding behind. They don't know yet."
+]
+},
+"week/Somebody joined us": {
+"man": [
+"If you hear somebody running, that's me. Welcome!",
+"Should I act brave, or is it too late?",
+"Did they look nervous? I do hope so."
+],
+"woman": [
+"They've got good strong shoulders, I hope.",
+"They smiled at me. They haven't seen me fight yet.",
+"I'm not the newest now. Somebody else can go first."
+]
+},
+"week/Somebody became a thrall": {
+"man": [
+"I gave them my bread. I couldn't eat it.",
+"They flinched when I walked past. From me!",
+"I'd have said yes too. To anything."
+],
+"woman": [
+"Do they hate us? I'd check my door tonight.",
+"I can't look them in the face yet.",
+"Are they allowed near the knives? Who decided that?"
+]
+},
+"week/Somebody left us": {
+"man": [
+"Did they take a coat? The nights are cold.",
+"Can you do that? Just say enough, and go?",
+"They never once laughed at me for running."
+],
+"woman": [
+"I always thought I'd be the first to go.",
+"That's one less person to stand behind.",
+"On that road, alone? They're braver than me."
+]
+},
+"week/You sent somebody away": {
+"man": [
+"Was there shouting? I didn't hear any. That's worse.",
+"My father pointed me at the door once. I remember.",
+"I'd have begged. On my knees, no shame."
+],
+"woman": [
+"I'll be braver! Starting tomorrow! You'll see!",
+"Out there, by themselves? I feel sick.",
+"You're not looking at me next, are you?"
+]
+},
+"week/Somebody was sold | A thrall or captive": {
+"man": [
+"You could've let them run. I'd have looked away.",
+"I kept quiet. I always do. I hate that.",
+"Could we not do that again? Please?"
+],
+"woman": [
+"You wouldn't get much for me. I shake.",
+"I hid until the buyer had gone. Just in case.",
+"What if they come back angry? With friends?"
+]
+},
+"week/Somebody escaped": {
+"man": [
+"How did they get out? Asking for myself.",
+"They won't come back angry, will they?",
+"Now that's proper running. I'm impressed."
+],
+"woman": [
+"What if they tell somebody where we sleep?",
+"Gone? And nobody got stabbed? Good week.",
+"Don't send me to look for them."
+]
+},
+"week/Torv and I are friends": {
+"man": [
+"If you're in trouble, {n}, I'll come. Slowly, but I'll come.",
+"Friends, {n}? Good. Now never do anything dangerous.",
+"I showed {n} my second best hiding place."
+],
+"woman": [
+"You don't mind that I scream, {n}? Really?",
+"{n} asked what scares me. We were there all evening.",
+"Tell me if you hear a noise, {n}. I'll tell you."
+]
+},
+"week/Torv is my best friend": {
+"man": [
+"I'd go back in for {n}. Horrible, isn't it?",
+"Best friends, {n}! So we both run, agreed?",
+"{n} never once called me a coward. Well, once."
+],
+"woman": [
+"I'd bite somebody for you, {n}. I would!",
+"Where's {n}? Are they back? Are they whole?",
+"{n} knows my scream from everyone else's."
+]
+},
+"week/Torv is my rival": {
+"man": [
+"Beat {n}? Fine. But nothing with swords.",
+"{n} thinks I'll give up. I usually do!",
+"Let's race, {n}. Running, I can win."
+],
+"woman": [
+"What does the loser get, {n}? Not hit, surely?",
+"Count my scars, {n}. None! I win.",
+"You're braver, {n}. I'm quicker. Shall we call it even?"
+]
+},
+"week/Torv is my enemy": {
+"man": [
+"Which way did {n} go? I'll go the other.",
+"I can't stand you, {n}! From over here!",
+"Is {n} still cross? Hitting cross, or just shouting cross?"
+],
+"woman": [
+"Tell {n} I'm out. Tell {n} I've moved away!",
+"I said something rude to {n}. Then I ran.",
+"I'm not scared of you, {n}! I'm a bit scared."
+]
+},
+"week/Torv and I drifted apart": {
+"man": [
+"{n} used to wait for me when I was slow.",
+"Quiet without {n}. I don't like quiet.",
+"I should go and talk to {n}. Tomorrow, maybe."
+],
+"woman": [
+"I had a fright today and nearly told {n}.",
+"Are we still friends, {n}? You can say no. Gently.",
+"Somebody ask how {n} is. Don't say it's me."
+]
+},
+"week/Torv and I made peace": {
+"man": [
+"So nobody's hitting anybody, {n}? Lovely.",
+"I can use the short way past {n} again.",
+"Truce, {n}! You can have my pudding. Half my pudding."
+],
+"woman": [
+"I can breathe again. {n} smiled at me.",
+"You're not cross, {n}? Not even a little?",
+"{n} was scared of talking to me, too! Me!"
+]
+},
+"week/Torv and I are in love": {
+"man": [
+"My heart's pounding, {n}, and nobody's even chasing me.",
+"I nearly ran, {n}. So glad I didn't.",
+"Now I've got two necks to worry about, {n}."
+],
+"woman": [
+"I kissed {n}! Nobody pushed me!",
+"Come back from every job, {n}. Every single one.",
+"{n} says I'm pretty when I'm not screaming."
+]
+},
+"week/Torv and I are engaged": {
+"man": [
+"Can we have a short wedding, {n}? No sword dancing.",
+"Stay in one piece until the wedding, {n}. That's all I ask.",
+"My father said nobody marries a runaway. Well, {n} will!"
+],
+"woman": [
+"Somebody strong walk me to {n}. My legs will go.",
+"What if it rains, {n}? What if there are bandits?",
+"You can still back out, {n}. Don't, though."
+]
+},
+"week/Torv and I got married": {
+"man": [
+"I stood there and said it, {n}! Out loud!",
+"Everyone bet I'd bolt. {n} bet I'd stay.",
+"Married, {n}! Shall we take only safe jobs now?"
+],
+"woman": [
+"We did it, {n}! And no one got hurt!",
+"I cried all over {n}. Happy crying, for a change.",
+"My mother said marry a farmer. Safer. I married {n}."
+]
+},
+"week/Torv and I are in trouble | A couple who quarrel": {
+"man": [
+"{n} says I always leave halfway through. I do.",
+"Don't go quiet, {n}. Quiet scares me more.",
+"I'm staying for the whole argument tonight, {n}. I'm terrified."
+],
+"woman": [
+"{n} and I are shouting again. I hate shouting.",
+"Stop saying I'm hiding, {n}! I'm... all right, I'm hiding.",
+"Somebody tell me how to fix it with {n}."
+]
+},
+"week/Torv and I broke up": {
+"man": [
+"Nobody warned me this hurts too, {n}.",
+"Did I run from {n}? I think I did.",
+"Take care out there, {n}. Duck, won't you?"
+],
+"woman": [
+"Who tells me it's only the wind now, {n}?",
+"I'll be fine, {n}. Don't look at me yet.",
+"I was braver with {n}. Not much. A bit."
+]
+},
+"week/Torv and I are divorced": {
+"man": [
+"I didn't run this time, {n}. I really tried.",
+"I still wake up and listen for {n} breathing.",
+"I promised {n} I'd stay. First promise I ever made."
+],
+"woman": [
+"My aunts will ask about {n}. Hide me.",
+"No shouting, {n}. Let's just be careful with each other.",
+"Weddings are scary. Losing {n} was worse."
+]
+},
+"week/Torv and I are together again": {
+"man": [
+"I came back, {n}! I never go back for anything!",
+"Gently this time, {n}. I bruise.",
+"I practised my speech to {n}, then forgot the lot."
+],
+"woman": [
+"Don't let go this time, {n}. I won't either.",
+"I slept all night, {n}. Didn't even check the window.",
+"Were you scared too, {n}? Say you were."
+]
+},
+"week/Torv is my family | They find out": {
+"man": [
+"{n}'s my family? Do we all run this fast?",
+"So you're stuck with me, {n}. Sorry about that.",
+"Does {n} go pale at blood too? It's inherited!"
+],
+"woman": [
+"You've got me now, {n}. I worry. Get used to it.",
+"Do you scream like me, {n}? Go on, try.",
+"Can I hug you, {n}? I'll be quick."
+]
+},
+"week/My family is in our cage | Kin taken captive": {
+"man": [
+"I'd swap places with them. Oh, why did I say that?",
+"How strong is that cage? No reason.",
+"They saw me. I waved. What else could I do?"
+],
+"woman": [
+"They used to check under my bed for me.",
+"I'm staying by that cage tonight. Shaking, but staying.",
+"What happens to them now? Tell me the truth."
+]
+},
+"week/The week's news | An event": {
+"man": [
+"Did anyone get hurt? Start with that.",
+"I heard the noise and was under the table already.",
+"What a week. Is there another one coming?"
+],
+"woman": [
+"I screamed. Did everyone hear? Good, that's what it's for.",
+"Is it good news? Then why's my heart going?",
+"Not a scratch on me. That's my news."
+]
+},
+"week/A long event is over": {
+"man": [
+"Over? Really over? Who checked?",
+"Let's do nothing next. Nice, safe nothing.",
+"So what's coming next? Will it hurt?"
+],
+"woman": [
+"Nobody move. Let's enjoy it being over.",
+"I was brave for nearly all of that. Nearly.",
+"Ten fingers, ten toes. Oh, well done me!"
+]
+},
+"week/Spring comes": {
+"man": [
+"Birds! I thought that was an arrow.",
+"The bushes have leaves again. Finally, some cover!",
+"Do bees go for the biggest person first?"
+],
+"woman": [
+"Lambs! I like lambs. It's the rams that charge.",
+"My sister climbed for the blossom. I held the ladder.",
+"Are the bulls out in the fields yet?"
+]
+},
+"week/Summer comes": {
+"man": [
+"Everyone's swimming. How deep is it, exactly?",
+"I sweat like this in winter, to be fair.",
+"I've found some shade nobody would ever attack."
+],
+"woman": [
+"Wasp! Where did it go? Where did it go?",
+"I'll paddle. Up to the ankles, that's plenty.",
+"If it thunders tonight, who's sharing with me?"
+]
+},
+"week/Autumn comes": {
+"man": [
+"Something crunched! Oh. Leaves. It's me.",
+"It's getting dark earlier. Who agreed to that?",
+"As a boy, I hid in the haystacks all autumn."
+],
+"woman": [
+"Who's seen the size of the spiders? I have. Help.",
+"When it's foggy, keep talking so I can find you.",
+"I love conkers. Not on the head, though."
+]
+},
+"week/Winter comes": {
+"man": [
+"Is that ice? I'll go round.",
+"I've claimed the spot between the fire and somebody big.",
+"Wolves get hungry in winter. I'm mostly bone, luckily."
+],
+"woman": [
+"Icicles! Don't stand under there!",
+"You go skating. I'll stand by with bandages.",
+"The roof creaked. How much snow can it hold?"
+]
+},
+"paper/Goods came in": {
+"man": [
+"Did we check underneath? Things hide underneath.",
+"Nice. Can I be the one who counts it?",
+"Finally, a delivery I didn't have to run from."
+],
+"woman": [
+"Is somebody coming back for it? Somebody angry?",
+"More of this, please. Less of the sword business.",
+"My aunt called me useless. Look, I'm guarding a pile!"
+]
+},
+"paper/Goods stolen or spoiled": {
+"man": [
+"Right, I'm moving my bed away from the stores.",
+"Why's everyone looking at me? I'm not a guard dog!",
+"Spoiled or stolen? One of those has knives."
+],
+"woman": [
+"Better the stores than my neck.",
+"Can we get a bigger lock? Two bigger locks?",
+"I heard a noise that night. I hid, obviously."
+]
+},
+"paper/Gold came in": {
+"man": [
+"Brilliant! Let's hire somebody enormous.",
+"Don't make me carry it. Robbers go for the carrier.",
+"My brothers bled for their pay. Look at me, not a scratch!"
+],
+"woman": [
+"Shh! Don't let the whole valley hear.",
+"I'd like a shield. A really wide one.",
+"So we can skip a job now, can't we?"
+]
+},
+"paper/Gold stolen": {
+"man": [
+"Oh, that's my new helmet gone.",
+"It wasn't me. I haven't got the nerve!",
+"Let's earn it back slowly. Something with sheep."
+],
+"woman": [
+"Let it go. Please. Gold doesn't bleed.",
+"Does this mean more jobs? Dangerous ones?",
+"I'll sit by what's left. With somebody large."
+]
+},
+"paper/A building does well": {
+"man": [
+"Is there a stool free in there?",
+"My father wanted a soldier. I wanted that job.",
+"Well done, them. And everybody's still got their fingers!"
+],
+"woman": [
+"See? You can earn money with a roof on.",
+"Put me down for that. I'm quick, I'm careful!",
+"I'd be brilliant there. It's got walls."
+]
+},
+"paper/A building does badly": {
+"man": [
+"What went wrong? Did something fall on somebody?",
+"I could help out. It'd get me off sword practice.",
+"Bad luck, that. Still, nobody's bleeding."
+],
+"woman": [
+"Fine, it's slow. Is it still safe, though?",
+"Oh no. Don't make it up with extra fighting.",
+"I'd still rather work there than go out."
+]
+},
+"paper/Somebody works better": {
+"man": [
+"Good for them! Could they walk me to the well?",
+"What are they eating? I'll have some of that.",
+"Don't compare us. My uncle always did, with my cousins."
+],
+"woman": [
+"Lovely. I'll be standing right behind that one.",
+"Can they do my share of the scary bits?",
+"I work fast too, when something's chasing me."
+]
+},
+"paper/Somebody works worse": {
+"man": [
+"Did somebody frighten them? Is that somebody still here?",
+"Keep them off the ladders, at least.",
+"Oh, I know that face. That's my Monday face."
+],
+"woman": [
+"Are they ill? Is it catching?",
+"I'll swap! They take my patrol, I'll take their chair.",
+"Just don't put them on the gate tonight."
+]
+},
+"paper/A whole group works better": {
+"man": [
+"What's got into them? Is it in the soup?",
+"Mind out! Somebody nearly ran me down with a barrow.",
+"Lovely. They can carry me if I faint."
+],
+"woman": [
+"Everybody's so keen. It's making me nervous.",
+"Look at them go! I'd hate to be our enemies.",
+"All right, I'll join in. Which job has no blades?"
+]
+},
+"paper/A whole group works worse": {
+"man": [
+"Even the big ones? Oh, that's bad.",
+"Has anybody tried a nap? I swear by naps.",
+"I'm the lively one now? We're done for."
+],
+"woman": [
+"So who's watching the gate? Is anybody watching the gate?",
+"Then let's all stay in. I'll bring the blankets.",
+"For once it isn't just me!"
+]
+},
+"paper/Something is free this week | A need costs nothing": {
+"man": [
+"Is there a catch? Is the catch a fight?",
+"I'm first in the queue. I've always been a fast runner.",
+"No shoving! Somebody'll lose a tooth."
+],
+"woman": [
+"Free? What do I have to sign?",
+"And I don't have to go outside for it? Wonderful.",
+"I'll have mine now, before something goes wrong."
+]
+},
+"paper/We use less this week": {
+"man": [
+"Well done, us. That's my sort of bravery.",
+"Wait, is somebody not eating? Are they poorly?",
+"I went and looked. Lots left. I looked twice."
+],
+"woman": [
+"Good. We could hide in here for ages.",
+"I've been eating less. It's nerves, but you're welcome.",
+"Can we do it again next week? It's so nice and safe."
+]
+},
+"paper/We use more this week": {
+"man": [
+"Who's having thirds? Own up, I won't hit you.",
+"Can't we have it brought here? Right to the gate?",
+"I'm a nervous nibbler. Some of that's me. Sorry!"
+],
+"woman": [
+"Who's going out for more? Not me, surely.",
+"I'll take smaller helpings if I can skip patrol.",
+"How long have we got? Exactly?"
+]
+},
+"paper/Quests pay better": {
+"man": [
+"Good pay, is it? For the ones who come back?",
+"My brothers would be off already. I'm still sitting down.",
+"Do they pay up front? Before the stabbing?"
+],
+"woman": [
+"Why do they pay more? What's out there?",
+"How much for just holding the horses?",
+"My sister would call me silly for saying no. No."
+]
+},
+"paper/Quests pay worse": {
+"man": [
+"Oh, what a shame. I'll go and unpack.",
+"Did the bandits get cheaper too? No? Thought not.",
+"Have they got anything indoors? I'd do that for less."
+],
+"woman": [
+"There, you see? Hardly worth getting stabbed for.",
+"I nearly lost an ear for more than that.",
+"Then I'm charging extra for standing near the front."
+]
+},
+"paper/Harder enemies, richer loot": {
+"man": [
+"Lads back home would've gone. Lads back home have limps.",
+"I've gone cold all over. Feel my hands!",
+"Fine, I'm coming. But I'm wearing two of everything."
+],
+"woman": [
+"Tougher? They were tough enough already!",
+"What good is treasure if I've got no arms?",
+"I'll wait here and count it when you're back."
+]
+},
+"paper/The squad starts out weak | Fog, bad air, no sleep": {
+"man": [
+"Give them my bed. I'm too scared to sleep anyway.",
+"Who agreed to this? Was it you?",
+"If they go, I go. Oh, why did I say that?"
+],
+"woman": [
+"Postpone it! Say we've all got a rash.",
+"My legs are shaking already, and that's just from reading.",
+"Bring them all home, please. I'll be at the gate."
+]
+},
+"paper/A useful gift | A potion or something to learn from": {
+"man": [
+"Oh, that's nice. I was expecting a severed head.",
+"My uncle gave me a sword. I'd have loved this.",
+"Good. Can I carry it instead of a shield... or a sword?"
+],
+"woman": [
+"Does it stop arrows? I'm only asking.",
+"How kind! What do they want for it?",
+"I'd like to borrow it. Somewhere far from the fighting."
+]
+},
+"paper/Somebody learned a lot": {
+"man": [
+"Quick, ask them how you stop a bleeding nose!",
+"Now they'll want to try it out. Not on me!",
+"All I've learned is which stairs creak."
+],
+"woman": [
+"Did they learn how to get out of a headlock?",
+"I learned everything I know by running from it.",
+"Good. You're clever now, so I'm standing behind you."
+]
+},
+"paper/A lesson went faster": {
+"man": [
+"Did they cover falling over? Falling over's important.",
+"My sword lessons went slowly. I kept hiding in the hayloft.",
+"Hang on, does that mean I'm next?"
+],
+"woman": [
+"Already? Don't rush the part about blocking.",
+"Slow and unhurt, that's how I like a lesson.",
+"Please don't let them practise near me."
+]
+},
+"paper/A stranger at the gate | A recruit": {
+"man": [
+"You open it. I'll be behind the door, helping.",
+"Oh, they look cold. Let them in, but slowly.",
+"If they snore, fine. If they stab, no."
+],
+"woman": [
+"Did anybody check their sleeves? And their boots?",
+"Are they big? Please say they're big.",
+"I'll say hello from up here, thanks."
+]
+},
+"paper/New captives": {
+"man": [
+"Have they got friends? Are the friends coming?",
+"Who's got the key? Hold it tighter.",
+"I nodded hello. From the far end of the yard."
+],
+"woman": [
+"Is it locked? Go and pull on it again.",
+"Which end of the fort? I'm moving to the other.",
+"I'd have surrendered too. Much sooner, actually."
+]
+},
+"paper/An old thing turned up | A relic": {
+"man": [
+"Has anybody checked it for curses? Anybody expendable?",
+"I'll guard it. Nobody attacks the shelf, do they?",
+"Is it sharp?"
+],
+"woman": [
+"My aunt kept relics. The shelf fell on her.",
+"I poked it with a broom. Nothing happened.",
+"Sell it, quick, before some warlord wants it!"
+]
+},
+"paper/A box turned up | A lootbox": {
+"man": [
+"Let's give the big ones first look.",
+"Boxes have springs in them. And needles. I've heard stories.",
+"Nobody shake it!"
+],
+"woman": [
+"Who lost it? Are they big?",
+"I've got small hands. Forget I said that.",
+"Once it's empty, could I hide in it?"
+]
+},
+"paper/People came to join us": {
+"man": [
+"Did somebody check their sleeves for knives?",
+"They walked towards the fighting? On purpose?",
+"Good. More people to stand behind."
+],
+"woman": [
+"Did you tell them about the fighting? Before they said yes?",
+"I nearly turned round at that gate. Twice.",
+"Welcome! The bed by the door's taken."
+]
+},
+"paper/A captive may escape": {
+"man": [
+"Just don't let them come past my room!",
+"I'm not stopping them. I bruise.",
+"They'll be desperate. Desperate people swing things."
+],
+"woman": [
+"Has anybody counted the kitchen knives?",
+"Wake me when it's over. No, wake me before!",
+"They'll want a hostage. I'm very easy to carry."
+]
+},
+"paper/Captives obey better": {
+"man": [
+"Quiet? What are they planning?",
+"One nodded at me. I only jumped a little.",
+"Whoever's keeping them calm, can we keep that person?"
+],
+"woman": [
+"No rattling, no swearing. Oh, it's bliss.",
+"Does this mean the guards can come and guard me?",
+"I'd behave too. I'd have behaved from the start."
+]
+},
+"paper/Captives obey worse": {
+"man": [
+"How thick are those bars, exactly?",
+"Somebody big should have a word with them.",
+"I heard shouting and I was up a ladder already."
+],
+"woman": [
+"Check the locks. Then I'll check you checked.",
+"They all think I'm the one to shout at.",
+"Can they reach through? How long are their arms?"
+]
+},
+"paper/A faction likes us more": {
+"man": [
+"Wonderful! That's a whole land not stabbing me.",
+"Could we visit? I'd like somewhere to run to.",
+"Do they lend out guards? Big ones?"
+],
+"woman": [
+"Is it in writing? Can I carry a copy?",
+"Oh, I could kiss them! From a distance.",
+"Nobody do anything. Don't even sneeze at them."
+]
+},
+"paper/A faction likes us less": {
+"man": [
+"How many swords have they got? Roughly?",
+"How far off are they? On a fast horse?",
+"It wasn't me!"
+],
+"woman": [
+"Do they know what I look like?",
+"If they come, I'm a goose girl. I'm just passing.",
+"And I'd only just started sleeping at night."
+]
+},
+"paper/Factions at war": {
+"man": [
+"Which one's further away? I like that one.",
+"My brothers would've joined up by lunchtime. I'd have hidden.",
+"We're not in it, are we? Are we?"
+],
+"woman": [
+"Can't the two rulers just arm wrestle?",
+"Nobody wave a flag. Not even a hanky.",
+"Last war, Mum and I hid in a hayloft. Nine days."
+]
+},
+"paper/Everybody is in a good mood": {
+"man": [
+"I left my boots off all night. Both of them!",
+"Even I whistled. Quietly, in case anyone heard.",
+"Is it safe to enjoy this?"
+],
+"woman": [
+"I sat with my back to the door. Me!",
+"I slept all night. Wait, who was keeping watch?",
+"You're all so nice when nobody's bleeding."
+]
+},
+"paper/Everybody is in a bad mood": {
+"man": [
+"Careful. Miserable people with axes, that's my nightmare.",
+"I'll be cheerful at everybody, from over here.",
+"I've moved to the bench nearest the door."
+],
+"woman": [
+"Is it me? Tell me gently.",
+"Nobody in a temper should be sharpening anything.",
+"Dad had a temper. I still know which stairs creak."
+]
+},
+"paper/The thralls are afraid": {
+"man": [
+"I know that look. I see it in puddles.",
+"Could we all just lower our voices?",
+"Poor things. I'll show them where I go to breathe."
+],
+"woman": [
+"What do they know that I don't?",
+"I sat with one of them. We both shook.",
+"I'd be under the bed. Has anyone looked there?"
+]
+},
+"paper/The thralls are calm": {
+"man": [
+"Good. It's horrid, having your stomach in knots.",
+"How did they manage it? I'd like lessons.",
+"One hummed as I went by. I nearly hummed back."
+],
+"woman": [
+"One of them told me to breathe. Me!",
+"Don't anybody go slamming doors now.",
+"Can I sit with them? It sounds nice down there."
+]
+},
+"paper/Two became close": {
+"man": [
+"Oh, that's nice. Somebody to run away with.",
+"Is either of them strong? Could I be friends too?",
+"I saw them laughing. I thought it was about me."
+],
+"woman": [
+"Lovely. Now stay indoors, the pair of you.",
+"Which one's the faster runner? They should know that.",
+"I walked in on them chatting and hid. Habit."
+]
+},
+"paper/Two are quarrelling": {
+"man": [
+"Are they armed? Has anybody looked?",
+"I had a friend like that. I should've said sorry sooner.",
+"Sit them at opposite ends. I'll take the far corner."
+],
+"woman": [
+"Could they do it by letter?",
+"My sisters fought with spoons. I've still got the dent.",
+"They each told me their side. I nodded and backed out."
+]
+},
+"paper/A wedding": {
+"man": [
+"For life? And they say I've no nerve. I haven't.",
+"May the worst they ever get is a splinter.",
+"I'd have fainted at the vows."
+],
+"woman": [
+"I caught the flowers by accident. I was ducking.",
+"Now neither of you is allowed to die. Understood?",
+"A whole wedding and nobody got hurt. I checked."
+]
+},
+"paper/An extra quest": {
+"man": [
+"Another one? Who keeps finding these?",
+"Is there one about counting turnips? I'll take turnips.",
+"Can we say no? People do say no."
+],
+"woman": [
+"Is it far? Is it dark? Is it bears?",
+"I'll go if I can hold the horses.",
+"I was only just getting over the last one."
+]
+},
+"paper/Good news about me | It happened to them": {
+"man": [
+"Send it to my father. He bet against me.",
+"Don't print that! They'll expect it again!",
+"Does this mean I can skip the next job?"
+],
+"woman": [
+"Did I do that? I had my eyes shut!",
+"Mum said I wouldn't last a week. Ha!",
+"Not so loud. Somebody might challenge me."
+]
+},
+"paper/Bad news about me | It happened to them": {
+"man": [
+"Who told them? I checked the corridor!",
+"How angry is everybody? Should I pack?",
+"I've been called worse, by bigger people."
+],
+"woman": [
+"Could you print it smaller?",
+"I'm eating in my room until spring.",
+"You'd have done it too. Well, maybe not you."
+]
+},
+"paper/Good news | Anything else": {
+"man": [
+"And nobody got hurt? Not even a bit?",
+"What's the catch? Where's the catch?",
+"Oh, thank goodness. I'd already got under the table."
+],
+"woman": [
+"So I can unpack?",
+"Good! Now nobody celebrate with swords.",
+"I'm keeping this page. It's for the bad nights."
+]
+},
+"paper/Bad news | Anything else": {
+"man": [
+"I knew it. My ears were itching.",
+"Is it coming here? Is it on foot?",
+"I've got a bag packed. It fits two, if you're quick."
+],
+"woman": [
+"Don't tell me the rest. No, tell me.",
+"Mum said come home any time. I'm finding my shoes.",
+"I hate this. What can I carry? Something light?"
+]
+}
+},
+"own": {
+"Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Give me a garden and I'll never ask for a sword."
+],
+"You look in on them | On their own page": [
+"Could we plant thorns along the wall? Thick ones?",
+"Nettles are as much pain as I can take.",
+"Is it trouble? I'll be in the seed shed."
+],
+"Everyday remark | Now and then, in the fort": [
+"I grow yarrow. It stops bleeding. I grow lots.",
+"Tall barley's good. You can lie down in it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Which bed's furthest from the road? I'll start there.",
+"I'll dig twice as much if I can skip patrols.",
+"Can I have the fork with the longest handle?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Are there woods there? I can hide in woods.",
+"Couldn't I stay and weed? I'd weed everything!",
+"All right, I'll go. If it's bad, check the hedges."
+],
+"Given a relic | They get it to wear or use": [
+"Does anyone want this back? Anyone with a sword?",
+"I'll hide it under the cabbage leaves. Nobody robs cabbages."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I grow food. People protect whoever feeds them, don't they?"
+],
+"You look in on them | On their own page": [
+"Please say you only want some parsley.",
+"Do bulls ever get into our fields? I'm only asking.",
+"You're not here about a fight, are you? Ask me about turnips!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Foxglove's pretty. I'm still not touching it.",
+"Who left that rake out? Somebody could lose a tooth!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Somebody else does the scything, agreed? I'll do the rest.",
+"Are there bees? I'll go slowly round the bees.",
+"If the horn blows, I'm dropping everything and running."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You've picked me? I was going to sow peas!",
+"Put me next to somebody big. I'll carry the herbs.",
+"My knees have gone. Give me a moment, I'm coming."
+],
+"Given a relic | They get it to wear or use": [
+"It's lovely. Will it bring robbers to my garden?",
+"Thank you! I don't have to fight for it, do I?"
+]
+}
+},
+"Athletics": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm strong, but I don't fight. Can we agree on that?"
+],
+"You look in on them | On their own page": [
+"People hear I'm strong and shove me to the front.",
+"Has something happened? I can be running in a second.",
+"I've practised climbing your wall. From the inside."
+],
+"Everyday remark | Now and then, in the fort": [
+"Fast legs have saved me more than any shield.",
+"I run every morning. You never know, do you?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Who's swinging the other axe? Are they careful?",
+"Can I stack the logs against the gate?",
+"Heavy work? Yes! Sore arms I can live with."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I just carry the bags? I'm good with bags.",
+"Strong isn't the same as brave! Did anyone mention that?",
+"If someone screams, I'll come running. Shaking, but running."
+],
+"Given a relic | They get it to wear or use": [
+"If there's a fire, I'm grabbing this and going.",
+"Nobody's going to fight me for this, are they?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need somebody who can climb? Not during a battle, though."
+],
+"You look in on them | On their own page": [
+"Everyone says I should be a fighter. Please don't you start.",
+"Run with me tomorrow? I don't like the woods alone.",
+"If it's carrying, yes. If it's fighting, I've got a cramp."
+],
+"Everyday remark | Now and then, in the fort": [
+"Always stretch first. You can't get away on a pulled leg.",
+"Nothing chases you while you're chopping wood. I like that."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Could somebody check the axe head's on tight? Please?",
+"I'll scrub, I'll haul. Just keep me off the roof.",
+"How heavy? I've got toes to think of."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will anybody there chase me? Are they quick?",
+"Oh no. Oh no. Let me stretch my legs first.",
+"All that wood to chop, and you pick me for this?"
+],
+"Given a relic | They get it to wear or use": [
+"Can I still climb a wall with it?",
+"What do I owe you? Not fighting, I hope?"
+]
+}
+},
+"Cooking": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make good stew. Cooks stay indoors, don't they?"
+],
+"You look in on them | On their own page": [
+"You're not here about a job outside, are you?",
+"My uncle wanted a soldier. He got soup.",
+"Oh, it's you! I nearly threw a turnip."
+],
+"Everyday remark | Now and then, in the fort": [
+"The big ones get extra dumplings. I'm making friends.",
+"Hot fat spits! Nobody warns you about that."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The kitchen? Yes! Quick, before you change your mind.",
+"What if they hate the soup? They've got swords.",
+"So I'm too busy to fight now, aren't I?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Couldn't I just pack you some lunch?",
+"I'm bringing the big pot. It covers my chest.",
+"Me? I'm soft! I'm mostly pastry!"
+],
+"Given a relic | They get it to wear or use": [
+"Did the last owner die peacefully? Say yes.",
+"I'll hide it under the flour. Robbers hate flour."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I bake bread. Could I do it behind those walls?"
+],
+"You look in on them | On their own page": [
+"You're not limping. Good. I always check.",
+"My mother lifted hot pots barehanded. I use four cloths.",
+"Do you like soft crusts? Soft is safer."
+],
+"Everyday remark | Now and then, in the fort": [
+"I chop carrots very slowly. I like my thumbs.",
+"Pepper makes me sneeze, and sneezing gives you away."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Kitchen work? Are there any blunt knives?",
+"What if I'm carrying soup and somebody jumps out?",
+"I'll feed them. Just keep the swords off the table."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Am I bringing the food, or am I the food?",
+"If it growls, I'm throwing it the sausages.",
+"Oh no. Oh, all right. I'll get my ladle."
+],
+"Given a relic | They get it to wear or use": [
+"It's not cursed, is it? I handle food!",
+"It's beautiful. It's staying well away from my stove."
+]
+}
+},
+"Crafting": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I do woodwork. I could make your doors much thicker."
+],
+"You look in on them | On their own page": [
+"I could build a bed you can hide inside.",
+"I had a splinter. A deep one! I nearly fainted.",
+"Let me fit a peephole. I'd sleep better."
+],
+"Everyday remark | Now and then, in the fort": [
+"Every chair I make has to face the door.",
+"I like a table I can get under quickly."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll start with shutters. Really solid shutters.",
+"Could I make a boat? In case we need to leave?",
+"Planks all day and no patrols. Is that the deal?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me build them something instead! A fence! Anything!",
+"Give me an hour. I need a thicker shield.",
+"If anyone's trapped, I'll have to saw them out. Oh no."
+],
+"Given a relic | They get it to wear or use": [
+"Who had this before me? Did they die?",
+"It isn't cursed, is it? Did somebody check?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make carts. Good ones, for getting away quickly."
+],
+"You look in on them | On their own page": [
+"Two knocks next time, please! Then I'll know it's you.",
+"Is the gate holding? I could look at the hinges.",
+"If this is about fighting, I've got a chair to finish."
+],
+"Everyday remark | Now and then, in the fort": [
+"I saw slowly. I'm very fond of my fingers.",
+"Nobody fix that creaky floorboard! It warns me."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Can we use the small saw? The big one frightens me.",
+"Let me make nets. You can throw those from far away.",
+"Thank you, thank you! You'll get the best bench ever."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I stay with the cart? Carts need looking after.",
+"I haven't sanded my table yet! Must it be me?",
+"Rope's packed. I want to know we can climb out."
+],
+"Given a relic | They get it to wear or use": [
+"Does it do anything? Suddenly, I mean? Does it snap?",
+"I'd never dare mend this. What if it broke?"
+]
+}
+},
+"Tailoring": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"A needle's the sharpest thing I'll hold. Is that all right?"
+],
+"You look in on them | On their own page": [
+"How much wadding stops a knife? Roughly?",
+"I've knotted some sheets together. For the window. Just in case.",
+"Let me sew everybody thicker coats. I'd worry less."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've mended sword holes. I know exactly where they go in.",
+"Soft soles, that's what I like. Nobody hears you leave."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Sewing? Sitting down? Indoors? I'll take it!",
+"Can I work upstairs, with the door bolted?",
+"I'll darn anyone's socks if they'll take my guard duty."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Wait, I'm sewing another layer into my coat.",
+"Do they need a tailor there? Only a tailor?",
+"I'm going, I'm going! My hands won't hold a needle, though."
+],
+"Given a relic | They get it to wear or use": [
+"I'll throw a ragged blanket over it. Thieves hate rags.",
+"If a robber wants it, I'm handing it over. Fair?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Let me in quickly, please! I'll mend everything you own."
+],
+"You look in on them | On their own page": [
+"Say it's only a button. Please say it's a button.",
+"Don't creep up on me! I might have had scissors.",
+"Nobody's been stabbed, have they? I always get the shirt after."
+],
+"Everyday remark | Now and then, in the fort": [
+"I count my pins every night. One's missing. Nobody move!",
+"Bright red's for brave people. I weave a lot of brown."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do I have to wash the blood out first?",
+"Are the big shears sharp? Could somebody else hold them?",
+"I'll sew till midnight! Just don't send me out there."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What do I wear for this? What doesn't show blood?",
+"Can't we just surrender? I'll offer to hem their trousers!",
+"My legs won't go. Wait. There. I've got my needles."
+],
+"Given a relic | They get it to wear or use": [
+"Does owning this mean I have to be brave?",
+"I only ever get given mending. Is there a catch?"
+]
+}
+},
+"Mining": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a miner. Would I work alone, or with somebody strong?"
+],
+"You look in on them | On their own page": [
+"Has the mine caved in? No? Oh, thank goodness.",
+"Do you trust that roof? I don't.",
+"They bet I'd quit by now. I'm still digging!"
+],
+"Everyday remark | Now and then, in the fort": [
+"No, I won't race you. I like my toes.",
+"I heard the rock creak this morning. I ran."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Has anybody ever been hurt doing this here?",
+"If I find bones, I'm climbing straight out.",
+"Just keep me clear of other people's picks."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there a cave nearby? For hiding, I mean.",
+"I'll do two shifts underground instead! No? Not even three?",
+"I'm going, I'm going. Keep my lamp lit."
+],
+"Given a relic | They get it to wear or use": [
+"I've never dug up anything this good. Will thieves come?",
+"This has lasted ages. I hope I'm that lucky."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I dig. Nobody swings a sword down a mine, right?"
+],
+"You look in on them | On their own page": [
+"I always dig two ways out. Always.",
+"You're not sending me down the deep end, are you?",
+"They laugh at my extra props. I've still got both legs."
+],
+"Everyday remark | Now and then, in the fort": [
+"I knock on every beam. Twice, if it sounds funny.",
+"If my lamp flickers, I'm out. No goodbyes."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"How deep, exactly? Give me a number.",
+"I'll do it, but I'm checking every prop myself.",
+"Can somebody big stand near the way out?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Couldn't I dig a nice deep hole and wait there?",
+"Me? Out there? I'm bringing my pick. And my helmet.",
+"Oh no. All right. If anyone's trapped, I'll dig."
+],
+"Given a relic | They get it to wear or use": [
+"Did this come out of a tomb? Is anybody angry?",
+"I'll bury it where no robber would look."
+]
+}
+},
+"Artistry": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'll sing every night if somebody else guards the gate."
+],
+"You look in on them | On their own page": [
+"It's only you! I nearly hid behind my easel.",
+"My new song's hero runs away. Do you like it?",
+"Mind my hands! I play with those."
+],
+"Everyday remark | Now and then, in the fort": [
+"I can dance backwards. It's handy near a fight.",
+"Everybody wants battle songs. They make me feel sick."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Will anybody be cross if it's bad?",
+"Nobody gets stabbed over a song, do they?",
+"My knees are knocking. I'll dance, then nobody will notice."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? But I'm the singer!",
+"What if they break my fingers? I need those.",
+"If I don't come back, sing something nice. Not sad."
+],
+"Given a relic | They get it to wear or use": [
+"Something this old must have a song. Does everybody die?",
+"Nobody gives singers things like this. What's the catch?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you throw things at singers here? I'm only asking."
+],
+"You look in on them | On their own page": [
+"I only paint battles from very far away.",
+"If they boo, you'll stand in front of me, won't you?",
+"I'd love to paint you. With no swords in it."
+],
+"Everyday remark | Now and then, in the fort": [
+"A lute's no good as a shield. I've tried.",
+"Before I sing, I look for the back door."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Art? And nobody bleeds? I'll start now!",
+"No sword dancing. Anything else, I'll do.",
+"Put me near the door and I'll be wonderful."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Could I just sing at them from a hill?",
+"I'll scream if there's trouble. I've got the lungs.",
+"I've sung with my knees shaking. I can go like this."
+],
+"Given a relic | They get it to wear or use": [
+"It's lovely. Will anybody hit me to get it?",
+"I'll only bring it out for quiet crowds."
+]
+}
+},
+"Negotiation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I settle quarrels by talking. Quickly, before anyone stands up."
+],
+"You look in on them | On their own page": [
+"Are you cross? I can come down on the price.",
+"Could you stand behind me at the next bargain?",
+"Whatever it is, let's settle it calmly."
+],
+"Everyday remark | Now and then, in the fort": [
+"They want me to bang the table. I can't. I'd flinch.",
+"That merchant smiled too much. I sold quickly and left."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"What if they hate my price?",
+"Talking for a living? Where do I sign?",
+"If voices go up, I'm giving them a discount."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can't we just pay somebody to sort it out?",
+"Half the pay, half the way?",
+"I've talked my way out of worse. I think. Oh dear."
+],
+"Given a relic | They get it to wear or use": [
+"If robbers ask for it, I'm handing it over. Sorry.",
+"I'll tell everyone it's worthless. I'm good at that."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can talk almost anyone out of hitting me."
+],
+"You look in on them | On their own page": [
+"Is a buyer angry? Did they bring friends?",
+"Whatever they say I promised, I only said maybe.",
+"I'll swap you anything for a bed near the gate."
+],
+"Everyday remark | Now and then, in the fort": [
+"I never haggle with anyone holding a knife.",
+"They call me sweet. I'm just scared of shouting."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Can they leave their swords outside?",
+"I'd like a wide table between me and them.",
+"I'll take the nice ones, you take the angry ones. Deal?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What would it cost me to stay here?",
+"Can I hire somebody big to walk beside me?",
+"If anybody pulls a knife, I'm offering them my purse."
+],
+"Given a relic | They get it to wear or use": [
+"Will somebody come and want it back? Somebody large?",
+"Is this so I'll do something dangerous? Tell me now."
+]
+}
+},
+"Leadership": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I lead people. Is there somebody big who'd listen to me?"
+],
+"You look in on them | On their own page": [
+"Are they asking for me? Do they sound angry?",
+"I've planned how we'd all get out in a fire.",
+"I gave a brave speech once. Never again. They believed me."
+],
+"Everyday remark | Now and then, in the fort": [
+"No sparring near me! That's an order!",
+"They expect me to go first. I say, after you."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Will they shout back?",
+"No duels, no dares, no climbing. Those are my rules.",
+"I'll keep an eye on them. Who keeps one on me?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've sent others out. I can't say no now, can I?",
+"Legs, that's an order. Move!",
+"If I go quiet out there, I'm counting to ten."
+],
+"Given a relic | They get it to wear or use": [
+"They'll all expect me to be brave now. Oh no.",
+"Let the whole company share it. Then nobody robs just me."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm good at leading people. Mostly away from trouble."
+],
+"You look in on them | On their own page": [
+"They all think I'm brave. You won't tell them, will you?",
+"Do you get scared, giving orders? I do. Every time.",
+"I hate sending anybody where I'd be scared to go."
+],
+"Everyday remark | Now and then, in the fort": [
+"When I shout run, everybody runs. I'm proud of that.",
+"I'm loudest when I'm frightened. They think I'm fierce."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Me, in charge? Does the one in charge get hit?",
+"All right, but everybody learns where the doors are.",
+"Can I have somebody big beside me when I talk?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I say run, nobody argues. Agreed?",
+"I'm terrified. I'm going. Keep the terrified bit quiet.",
+"Who's planning the way out? Me? Good. Let it be me."
+],
+"Given a relic | They get it to wear or use": [
+"Will it make them aim at me? Be honest.",
+"I'll show everybody. Then I'm locking it up. Twice."
+]
+}
+},
+"Intimidation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I scare them off, so I never have to fight."
+],
+"You look in on them | On their own page": [
+"Did I scare you? Sorry. You scared me.",
+"Quick, look frightened of me. Somebody might be watching.",
+"Lads always want to fight the scary one. That's me!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I practised my scowl in a bucket. I jumped.",
+"Why do they always want to wrestle the big one?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"What if somebody shouts back? What do I do then?",
+"Scowling for a living? No swords? I'll take it.",
+"Fine, but I'm growling from over here."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll glare at them. If glaring fails, I'm off.",
+"Could I loom from a long way away?",
+"Shouting, yes. Hitting, no. Are we agreed?"
+],
+"Given a relic | They get it to wear or use": [
+"Does it make me look meaner? I'd like that.",
+"Good, they'll stare at this and not at my knees."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've got a terrifying stare. Can I use it from inside?"
+],
+"You look in on them | On their own page": [
+"Oh, it's you. I'd got my scary face ready.",
+"They used to ask me to smile. They've stopped.",
+"Does my voice wobble when I growl? Be kind."
+],
+"Everyday remark | Now and then, in the fort": [
+"I shouted at a goose once. It shouted back.",
+"If I never blink, they won't notice me shaking."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Be scary all day? Can I sit near the guards?",
+"I'll do the voice. You'll be close by, won't you?",
+"First you look cross. Then you check behind you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll frown all the way there and run back.",
+"I'm going. This is my brave face, by the way.",
+"I learned this scowl walking home alone. It'd better work."
+],
+"Given a relic | They get it to wear or use": [
+"Will this make them run? Before I have to?",
+"Ooh, it's a bit creepy. Can it go in front?"
+]
+}
+},
+"Lore": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you need somebody for the books? Somebody indoors?"
+],
+"You look in on them | On their own page": [
+"I looked up how sieges end. I shouldn't have.",
+"Do you need me? For something indoors, I hope?",
+"Ask me anything! Just don't ask me to fight."
+],
+"Everyday remark | Now and then, in the fort": [
+"I can beg for mercy in five languages.",
+"I skip the battle chapters. Too much detail."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Paper cuts are the worst of it? I'll take it!",
+"Can I have the desk nearest the door?",
+"Heavy books go on the low shelves. Falling ones hurt."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Couldn't I just write about it afterwards?",
+"I'm taking my thickest book. It might stop an arrow.",
+"Fine, I'll go. Let me copy the map first. Twice."
+],
+"Given a relic | They get it to wear or use": [
+"Is there a curse written on it? Let me check.",
+"Nobody's coming to steal this back, are they?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I know history. Mostly who got killed, and where."
+],
+"You look in on them | On their own page": [
+"Is this about a battle? Ask me about poetry instead!",
+"I've found three kings who ran away. They lived for ages!",
+"They call me clever. Then there's shouting, and it's coward."
+],
+"Everyday remark | Now and then, in the fort": [
+"That hero in all the songs? Dead at twenty. I checked.",
+"Chroniclers watch from a hill, far back. Very sensible people."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Can somebody else have the ones about sword fighting?",
+"If the alarm goes, I'm under the big desk.",
+"That ladder's safe? I'm not breaking my neck for poetry."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can't we send a letter? I write lovely letters!",
+"How close to the edge of the map is it?",
+"I'm going. Oh, my knees. I'm going."
+],
+"Given a relic | They get it to wear or use": [
+"Who owned it before me? Did they die in bed?",
+"It's outlived everybody who had it. I want its secret."
+]
+}
+},
+"Smithing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make swords. Other people can swing them, okay?"
+],
+"You look in on them | On their own page": [
+"I could oil the gate hinges. For a quiet exit.",
+"People expect a smith to be brave. Why?",
+"Would you wear a thicker breastplate? I'd sleep better."
+],
+"Everyday remark | Now and then, in the fort": [
+"I test my blades on turnips. Never on my thumb.",
+"I've mended helmets. I've seen the dents. No, thank you."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"So the swords go out and I stay in? Perfect!",
+"I want the thickest gloves we've got.",
+"Can we start with shields? I really believe in shields."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I know how sharp swords are! I make them!",
+"Wait! I need another plate in my shirt.",
+"What if somebody out there has a better smith?"
+],
+"Given a relic | They get it to wear or use": [
+"How thick is it? Would it stop an axe?",
+"I'm forging a bigger lock for my door. Tonight."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make chain mail. Tiny rings, nothing gets through. Want some?"
+],
+"You look in on them | On their own page": [
+"You're not measuring me for a sword, are you?",
+"People see my hammer and want me in front. No!",
+"I dreamt about arrows. I'm making the visors narrower."
+],
+"Everyday remark | Now and then, in the fort": [
+"I once mended a shield with teeth marks in it. Teeth!",
+"I like a big anvil. You can crouch behind it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Let's make spears. Really, really long ones.",
+"Sharp ends towards the wall, everybody!",
+"Who tries the blades out? Could they do it over there?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be axes? I know what an axe weighs.",
+"I'm wearing everything I ever made. Can I still run?",
+"What if somebody's strap snaps out there? Ugh. I'm going."
+],
+"Given a relic | They get it to wear or use": [
+"It's lasted all this time? Nobody ever hit it, then.",
+"I'll build it an iron box. With room for me."
+]
+}
+},
+"Roguery": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I pick locks. Mostly to get out of places."
+],
+"You look in on them | On their own page": [
+"I wasn't leaving! I was only checking the window.",
+"Whatever's missing, I didn't... Oh, you're just visiting?",
+"Don't creep up on me! That's my trick."
+],
+"Everyday remark | Now and then, in the fort": [
+"Anyone with big fists wins at cards. I see to it.",
+"My brothers learned to box. I learned windows."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do I get hit if it goes wrong?",
+"Indoors, and no blades? I'm your man.",
+"Sounds easy. Too easy. What's the catch?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can't I lie to them by letter?",
+"If I'm caught, I'm crying. It usually works.",
+"I'll go, but I'm choosing the way out myself."
+],
+"Given a relic | They get it to wear or use": [
+"What do you want for it? Not my legs?",
+"For me? Nobody's coming to get it back, are they?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I cheat at cards and I'm very quick. Any safe work?"
+],
+"You look in on them | On their own page": [
+"Check your pockets. No, I'm joking! Don't hit me!",
+"Are you cross? That was a cross sort of walk.",
+"Oh, it's you. I had three excuses ready."
+],
+"Everyday remark | Now and then, in the fort": [
+"I know which floorboards squeak. I've made a list.",
+"Four breaths to open that lock. I'd feel safer with three."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Sly work? Sitting down? Oh, thank goodness.",
+"Can I have the seat nearest the stairs?",
+"Yes! Quick, before you think of something with spears."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there a dog? I can do locks, not dogs.",
+"I'll smile at them. It's got me out of worse.",
+"Fine! But I'm going on tiptoe, all the way."
+],
+"Given a relic | They get it to wear or use": [
+"You're giving it to me? I usually have to run.",
+"Is it worth much? Enough to buy off a robber?"
+]
+}
+},
+"Animal Handling": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you keep animals? I could stay home with them."
+],
+"You look in on them | On their own page": [
+"Horses bolt when they're scared. Nobody calls them names.",
+"If you ever buy a horse, buy a fast one.",
+"You walk too quietly! I'll put a cowbell on you."
+],
+"Everyday remark | Now and then, in the fort": [
+"I let the dog go in first. Then I know.",
+"Bulls look so calm. Then you're up a tree."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"How high is the fence? Could it be higher?",
+"I'll go slowly and carry snacks. That's always worked.",
+"Animals? Not bandits? Oh, I could hug you!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I ride there? Riding's quicker. Riding back, too.",
+"Will there be wolves? I'm good with dogs, not wolves!",
+"I'm coming. My legs feel like a new foal's."
+],
+"Given a relic | They get it to wear or use": [
+"I'll hide it under the hay. Nobody robs a stable.",
+"It won't spook the horses, will it? It's spooking me."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can calm an angry bull. From behind a fence."
+],
+"You look in on them | On their own page": [
+"Is something chasing you? No? Then hello!",
+"The dogs would've barked if it was trouble. Wouldn't they?",
+"I like cows. No cow ever asked me to be brave."
+],
+"Everyday remark | Now and then, in the fort": [
+"Never stand behind a mule. Or beside one. Or near one.",
+"Sheep all hide behind one sheep. I want that sheep."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Which end does the damage? I'll work at the other.",
+"Nothing with horns, all right? Or tusks. Or a temper.",
+"Yes! Hay! Hay never hurt anybody!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Could you send a donkey? They're braver than me.",
+"If anything growls, I'm up the nearest tree.",
+"Horses know when to run. Can I go by them?"
+],
+"Given a relic | They get it to wear or use": [
+"Do I pick it up like a hedgehog? Just to be safe?",
+"Did something with teeth own this? Will it want it back?"
+]
+}
+},
+"Doctor": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Could I treat people here? Well away from the fighting?"
+],
+"You look in on them | On their own page": [
+"Are you bleeding? No? Oh, thank goodness.",
+"I know where all the big veins are. It's horrible.",
+"Promise me you'll wear a helmet. I've seen heads."
+],
+"Everyday remark | Now and then, in the fort": [
+"I stitched a whole leg once, then fainted. Then!",
+"My patients say ouch. I say it louder."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The wounded come to me? I don't go to them?",
+"Don't tell me how it happened. Just where it hurts.",
+"Is any of it catching? Tell me now."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Who stitches me up if I get hurt? Who?",
+"I've treated belly wounds! I don't want one!",
+"Can I wait with the bandages? Somewhere far off?"
+],
+"Given a relic | They get it to wear or use": [
+"Has anyone bled on it? I'm washing it first.",
+"Has it got sharp bits? I've stitched enough fingers."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need a doctor? I'm careful. I know how much everything hurts."
+],
+"You look in on them | On their own page": [
+"Is everybody in one piece? Count them again for me.",
+"People want their doctor calm. I practise in the mirror.",
+"Have you been fighting? Couldn't you just shout at them?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Everybody shows me their scars. I never asked!",
+"My teacher said I'd get used to blood. When, though?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes! Bandages! Nobody attacks the bandages!",
+"Who's holding them still? Not me, I'll get kicked.",
+"Sick people lie down. I like that in a person."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Haven't they got a doctor there already? Ask them!",
+"A broken leg takes three months. Three months!",
+"I'm bringing all the bandages. Yes, all of them."
+],
+"Given a relic | They get it to wear or use": [
+"For me? I thought you'd brought me somebody's leg!",
+"Is it heavy? I've set too many broken toes."
+]
+}
+},
+"Alchemy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Alchemist. I brew indoors. Please say it's indoors."
+],
+"You look in on them | On their own page": [
+"Is this about a job? I'm terribly busy brewing.",
+"I've got a salve for sword cuts. Please don't need it.",
+"Stay a minute. I'm braver about acid with you here."
+],
+"Everyday remark | Now and then, in the fort": [
+"They dared me to sniff it. I said no, thanks.",
+"Healing potion stings. I cry every time."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Mixing? Here, inside? Oh, thank you!",
+"Can we do small batches? Small bangs, then.",
+"From today? Then I can't go on any jobs, can I?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? But who'll watch my brews?",
+"Who's out there? Does acid work on them?",
+"I'm packing something for fainting. I'll need it."
+],
+"Given a relic | They get it to wear or use": [
+"Is it breakable? I drop things when I hear shouting.",
+"Thank you! I'll mix something horrible to put thieves off."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make smoke for running away. Need any?"
+],
+"You look in on them | On their own page": [
+"Who's hurt? Do they need a potion? Is it bad?",
+"Could I have a thicker door for my flasks?",
+"Oh, it's you. I thought something had exploded."
+],
+"Everyday remark | Now and then, in the fort": [
+"My teacher called me timid. I've kept all my fingers.",
+"If I ever drop a flask, don't ask. Run."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Could it be mostly soap? Soap's safe.",
+"Which ones go bang? I'd rather know now.",
+"All right, but I'm working next to the window."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm taking the sleeping powder. All of it.",
+"Can I throw things from far away? Very far?",
+"Couldn't we just send them some potions instead?"
+],
+"Given a relic | They get it to wear or use": [
+"I'll keep this well away from my acids. Thank you!",
+"Is anyone going to come and fight me for it?"
+]
+}
+},
+"Survival": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I trap rabbits. Rabbits don't hit back. Need some?"
+],
+"You look in on them | On their own page": [
+"Has anyone seen a wolf? Be honest with me.",
+"If you got lost out there, I'd come. I'd hate it.",
+"Please say you don't need a boar."
+],
+"Everyday remark | Now and then, in the fort": [
+"My brother hunted bears. I picked the mushrooms.",
+"A badger chased me once. Nearly a whole mile."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Rabbits, then? Please say rabbits.",
+"Can I be back before dark? Every day?",
+"All right. But if it growls, I'm coming home."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Couldn't it wait for fog? Nobody sees me in fog.",
+"I can live on roots for weeks. Let me hide.",
+"I'm taking dry tinder. I won't freeze to death as well."
+],
+"Given a relic | They get it to wear or use": [
+"It won't rattle, will it? Rattling gets you eaten.",
+"Me? I've never been trusted with more than a snare."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can hide us in any forest. Interested?"
+],
+"You look in on them | On their own page": [
+"Did you see any tracks near the gate? Big ones?",
+"I've got dried meat hidden, in case we must run.",
+"Sleeping indoors is lovely. Nothing sniffs you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Fresh bear droppings mean go the other way.",
+"People laugh when I climb trees. Boars can't climb."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Nothing with tusks. That's all I ask.",
+"Snares are best. I needn't even be there.",
+"How far from the gate must I go?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Who lives out there? Do they bite?",
+"No big fires, all right? Fires get people found.",
+"I'm scared, but somebody has to read the tracks."
+],
+"Given a relic | They get it to wear or use": [
+"Can I bury it somewhere safe? I know a spot.",
+"This can't go in the woods. Thieves live there."
+]
+}
+},
+"Melee: Two-handed heavy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Yes, I swing the big one. No, I'm not fierce."
+],
+"You look in on them | On their own page": [
+"You won't always put me in front, will you?",
+"If I stopped swinging that great thing, could I stay?",
+"I've oiled my weapon. I hope that's all it needs."
+],
+"Everyday remark | Now and then, in the fort": [
+"I practise on logs. Logs stay where they are.",
+"I heard what it does to a helmet. I felt sick."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"No, no, no. ...Fine. Help me lift my weapon.",
+"Could I just hold it and look cross?",
+"If they surrender quickly, can I come straight home?"
+],
+"Given a relic | They get it to wear or use": [
+"Does keeping this mean I've got to be a hero?",
+"Can I keep it where nobody swings anything?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My weapon's enormous. I'm hoping that scares them off."
+],
+"You look in on them | On their own page": [
+"Nobody's challenged me, have they? People do, you know.",
+"At night I prop my weapon against the door.",
+"Could somebody with a shield stand near me next time?"
+],
+"Everyday remark | Now and then, in the fort": [
+"They all think I'm brave because my weapon's heavy.",
+"I can't run with my weapon. I've tried. Often."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Maybe they'll see my weapon and go away. Maybe?",
+"How many are there? I'm slow between swings.",
+"My hands are shaking. I can still swing, though."
+],
+"Given a relic | They get it to wear or use": [
+"Can't I stay here and guard it? I've got the weapon.",
+"My weapon and this? Which do I drop to run?"
+]
+}
+},
+"Melee: Two-handed graceful": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm lovely to watch in practice. Can we stay at practice?"
+],
+"You look in on them | On their own page": [
+"Would you spar with me? Gently? Stop if I shout.",
+"Tell me honestly, do I look scared when I fight?",
+"I twisted my ankle once. Worst week ever. I couldn't run."
+],
+"Everyday remark | Now and then, in the fort": [
+"I duck in my sleep now.",
+"I only spar with the ones who say sorry."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there any mud? I can't be quick in mud.",
+"One at a time, please. Will they agree to that?",
+"Let me stretch. If I cramp out there, I'm dead."
+],
+"Given a relic | They get it to wear or use": [
+"Has it got sharp bits? Let me look slowly.",
+"You're giving me this? I still flinch at sparring!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm very hard to hit. I've worked on it."
+],
+"You look in on them | On their own page": [
+"Don't creep up! I nearly spun round and hit you.",
+"Is somebody attacking? I can be ready. Or gone.",
+"Am I getting any faster? I need to be faster."
+],
+"Everyday remark | Now and then, in the fort": [
+"Everybody claps the spins. I'm only trying not to get hit.",
+"I practise near the gate. Plenty of room to leave."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there room to dodge? I need lots of room.",
+"Must I hit them? Could I just tire them out?",
+"My weapon's long. I'm staying at the far end of it."
+],
+"Given a relic | They get it to wear or use": [
+"I'd fight for this. Well, I'd dodge for it.",
+"Is it cursed? Will it slow my feet down?"
+]
+}
+},
+"Melee: Polearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I keep trouble at spear's length. Is there much trouble here?"
+],
+"You look in on them | On their own page": [
+"Say your name when you come near! I've got a spear!",
+"If they charge us, how long must I stand there?",
+"I dreamed my spear snapped. Tell me something nice."
+],
+"Everyday remark | Now and then, in the fort": [
+"They told me hold the line. I held somebody's sleeve.",
+"Horsemen are the worst. You feel them in the ground."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Not alone, surely? Spearmen stand in rows. It's the rule!",
+"Could I point at them until they go home?",
+"Give me a moment. My spear's shaking. No, that's me."
+],
+"Given a relic | They get it to wear or use": [
+"What does it do? Does it do it to me?",
+"If somebody grabs this, do I have to chase them?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I use a spear. It's the longest one they had."
+],
+"You look in on them | On their own page": [
+"Can I get a longer spear? Just a bit longer?",
+"I measured the corridor. My spear covers most of it.",
+"Any news? Anything I should point a spear at?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Archers worry me. My spear isn't that long.",
+"Swords are for people who like being close. Ugh."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Are their weapons longer than mine? Did anyone check?",
+"Can I hold a doorway? I'm good in doorways.",
+"Open ground or tunnels? I can't turn round in tunnels."
+],
+"Given a relic | They get it to wear or use": [
+"Can I poke it with my spear? Just to check.",
+"You trust me with this? I run from things!"
+]
+}
+},
+"Melee: Weapon and shield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need a shield fighter? I'd want a spot near the gate."
+],
+"You look in on them | On their own page": [
+"Is it trouble? Let me get my shield!",
+"Could I have a bigger shield? Door-sized, say?",
+"I dreamt I'd left my shield on the road. Horrible."
+],
+"Everyday remark | Now and then, in the fort": [
+"Maces dent shields. I really hate maces.",
+"Found a crack in my shield. I felt quite sick."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be archers? My shield doesn't cover my feet.",
+"Let me guard the way out. I'd guard it beautifully.",
+"All right, I'm going! But the shield stays up."
+],
+"Given a relic | They get it to wear or use": [
+"Is it sturdy? Could I duck under it?",
+"I'd raise my shield for this. I'd be shaking, though."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can block nearly anything. Do you get attacked much?"
+],
+"You look in on them | On their own page": [
+"You're not here to borrow my shield, are you?",
+"Stay on my shield side. I feel better that way.",
+"My shield arm's sore. Can somebody else go next?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I sleep with my shield propped against the door.",
+"Axe marks scare me. Even old ones."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do I have to go first because I've got the shield?",
+"Two shields. Let me take two!",
+"Is there nobody with a thicker shield?"
+],
+"Given a relic | They get it to wear or use": [
+"I'm not blocking anything with this. It's too nice.",
+"For me? You know I hide, don't you?"
+]
+}
+},
+"Melee: Dual wield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One weapon to block, one to block more. Got any room?"
+],
+"You look in on them | On their own page": [
+"Don't creep up! I nearly drew both.",
+"Any safe jobs going? I'd even leave one weapon here.",
+"I've still got all ten fingers. I check every night."
+],
+"Everyday remark | Now and then, in the fort": [
+"Drop one, and you've still got one. That's comforting.",
+"Everyone expects me to charge in. Why? I'm good at parrying!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How many are there? I can only parry two.",
+"Me? With both hands full, how do I open doors?",
+"I'll go. Just put somebody big on my left."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, it's lovely! Does it make me a target?",
+"I'll hide it well. I know all the good corners."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I hit twice, quickly, before they can hurt me. Hiring?"
+],
+"You look in on them | On their own page": [
+"Knock first! I sleep with a weapon on each side.",
+"Sit between me and the door, would you?",
+"Is it bad news? My hands have gone cold."
+],
+"Everyday remark | Now and then, in the fort": [
+"My teacher said attack with both. I never have.",
+"Everyone wants to spar. I keep hiding."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Somewhere close? Somewhere empty?",
+"If I say one weapon's blunt, can I stay here?",
+"If anybody's in trouble, I'll draw both. I promise. Oh dear."
+],
+"Given a relic | They get it to wear or use": [
+"It's so old, and it's survived. I want its luck.",
+"If we have to run, I'm carrying this out."
+]
+}
+},
+"Melee: Single weapon": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One weapon, light on my feet. Is this a safe fort?"
+],
+"You look in on them | On their own page": [
+"Must I spar today? They hit so hard!",
+"Is that a job? Say it's a small one.",
+"I'm working on my reach. Further away is better."
+],
+"Everyday remark | Now and then, in the fort": [
+"A longer weapon, that's what I want. Much longer.",
+"They tease me for sparring near the door. Let them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I fight near the edge? The very edge?",
+"What are they armed with? Not axes. Say it isn't axes.",
+"Fine. My weapon's ready. My knees need a minute."
+],
+"Given a relic | They get it to wear or use": [
+"Me? I haven't done anything brave yet!",
+"It's not cursed, is it? I'll poke it with my weapon."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can duel, if I must. Must I, here?"
+],
+"You look in on them | On their own page": [
+"Did somebody challenge me? Say I've gone out.",
+"Stay and talk. Nobody attacks me while you're here.",
+"Is it quiet out there? Really quiet?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I let them win at sparring. It's over sooner.",
+"They said duelling would give me courage. I'm still waiting."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One weapon against how many? Be honest with me.",
+"Could I try talking first? I'm good at begging.",
+"How far? Could I run back from there?"
+],
+"Given a relic | They get it to wear or use": [
+"I'd fight for this. Once. Quickly.",
+"Oh, a present! I thought you wanted me to fight."
+]
+}
+},
+"Melee: Unarmed": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can throw anyone who grabs me. Don't grab me!"
+],
+"You look in on them | On their own page": [
+"Oh, it's you! I'd made fists already.",
+"My nose has never been broken. I'm very proud of that.",
+"Could I just teach wrestling? Indoors? On something soft?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Swords have reach. I've got elbows. It's not fair!",
+"They want me to punch harder. I want to punch less."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do they have knives? I've only got sleeves!",
+"Give me the unarmed ones. The sleepy, unarmed ones.",
+"I have to get so close to them. Ugh. Let's go."
+],
+"Given a relic | They get it to wear or use": [
+"Finally, something to hold between me and them!",
+"Is it worth much? Could it buy off a bandit?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I know forty ways out of a headlock. Any use?"
+],
+"You look in on them | On their own page": [
+"You made me jump! I nearly elbowed you.",
+"Want to learn how to wriggle free? It's saved me often.",
+"I'm not wrestling anybody today. They bite."
+],
+"Everyday remark | Now and then, in the fort": [
+"I give up early, so nobody's ever broken my arm.",
+"One elbow, then run. That's what I teach everybody."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I borrow gloves? Thick ones? Iron ones?",
+"Not one weapon on me, and you picked me? Why?",
+"What if they've got dogs? I can't wrestle dogs!"
+],
+"Given a relic | They get it to wear or use": [
+"Wait, I've got to unclench my fists. There. It's lovely!",
+"I'll sleep with one fist on it and the door bolted."
+]
+}
+},
+"Melee: Natural weapons": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"No weapons on me. Well, none that come off. Any room?"
+],
+"You look in on them | On their own page": [
+"I didn't scratch anything! What's this about?",
+"Can you get armour made for my sort? All over?",
+"I'm resting my natural weapons. They'd like all week."
+],
+"Everyday remark | Now and then, in the fort": [
+"I can't drop my weapons and surrender. They're attached!",
+"I practised my snarl. It saves so much fighting."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I just growl at them from far off?",
+"My weapons are part of me. They hurt when they're hit!",
+"Will they run if I look nasty? Let's try that."
+],
+"Given a relic | They get it to wear or use": [
+"Does it keep you safe? Even a little bit?",
+"You're giving me this? What do I have to fight?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've got natural weapons and no nerve. Can I hide here?"
+],
+"You look in on them | On their own page": [
+"Are there hunters about? They always look at me strangely.",
+"Move slowly. I lash out when I'm startled.",
+"You'd warn me if a mob came, wouldn't you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Everyone thinks I'm the fierce one. I let them.",
+"I chipped a natural weapon once. I cried for days."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"They'll go for me first. I look like trouble!",
+"Will there be traps? I hate traps.",
+"If they bring out nets, I'm leaving. I mean it."
+],
+"Given a relic | They get it to wear or use": [
+"People usually step back before they hand me anything.",
+"Mine? I'll growl at anybody who comes near it."
+]
+}
+},
+"Melee: Beast form": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Would a beast at your gate scare them off? I'd like that."
+],
+"You look in on them | On their own page": [
+"Check my ears, would you? I dreamt I'd changed.",
+"Could I just growl at them next time? Growling's safe.",
+"Changing back hurts, you know. Nobody warned me."
+],
+"Everyday remark | Now and then, in the fort": [
+"I don't change indoors. The beast can't work the door.",
+"I changed back too early once. Everyone still had swords."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will they run if I roar? Say they'll run.",
+"Fine, but I'm changing early. My own skin's so thin.",
+"Must I bite them? Biting's so close."
+],
+"Given a relic | They get it to wear or use": [
+"If somebody wants this, I'll growl. I won't bite, but I'll growl.",
+"Can I hold it after I've changed back? I get so shaky."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"The beast fights. I just hide inside it. Any room?"
+],
+"You look in on them | On their own page": [
+"Whatever bites the beast hurts me later.",
+"You're not here to see the beast, are you?",
+"Could the beast have armour? Thick armour?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I wish I could grow just the thick hide.",
+"Big teeth, and I still run from geese."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go. If it gets nasty, I'll change and run.",
+"Me? You want the beast. Fine, we'll both go.",
+"Have they got spears? The beast's a big target!"
+],
+"Given a relic | They get it to wear or use": [
+"You're giving me this? Most just back away from me.",
+"Is it lucky? The beast and I need lucky."
+]
+}
+},
+"Melee: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Yes, I fight with this. Swords are sharp, you know."
+],
+"You look in on them | On their own page": [
+"Don't laugh at it. I've still got all my fingers.",
+"Fighting, today? My arm hurts. Both arms.",
+"You're big enough to hide me. Stay a while."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody laughed at it again. Good. Laughing isn't hitting.",
+"My old sergeant gave me a sword. I gave it back."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You've seen what I fight with, and you're still sending me?",
+"If anyone comes close, I'm swinging with my eyes shut.",
+"How far is it? Could I run home from there?"
+],
+"Given a relic | They get it to wear or use": [
+"Could I hit someone with it? Only if they started it.",
+"It's lovely. Does it come with a bodyguard?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"It's not a proper weapon, but it keeps them off me."
+],
+"You look in on them | On their own page": [
+"It sleeps beside my pillow. Don't laugh.",
+"Girls didn't get swords at home. I grabbed what was close.",
+"Does it look heavy enough to you? Be honest."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody offered me a proper axe. I went all cold.",
+"I practise the swing, then the running away."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Couldn't you send somebody with a real sword?",
+"If there's trouble, I'm going for the toes.",
+"Nobody trained me for this. I just panic well."
+],
+"Given a relic | They get it to wear or use": [
+"Is it sturdy? I might need to duck behind it.",
+"It's lasted this long? I want to know how."
+]
+}
+},
+"Ranged: Bow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm an archer. How close do your enemies usually get?"
+],
+"You look in on them | On their own page": [
+"If it's windy tomorrow, I can't go. Arrows drift, you know.",
+"Do you think less of me, shooting from so far?",
+"Couldn't we just shoot and leave?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody offered me sword lessons. I said my wrist hurt.",
+"Two hundred paces today! Nobody could've reached me there."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What if they reach me? A bow's no use up close!",
+"All right, but I pick where I stand.",
+"Give me a head start. I need time to climb something."
+],
+"Given a relic | They get it to wear or use": [
+"Won't the sword lot be jealous? They hit hard.",
+"I'd shoot for this. From a distance, but I would."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Have you got a tower? I've got a bow."
+],
+"You look in on them | On their own page": [
+"What if the other side has a better archer?",
+"Can I have a longer bow? Much longer?",
+"Tell me the wall's getting higher. I'd shoot better."
+],
+"Everyday remark | Now and then, in the fort": [
+"My teacher said stand tall. I learned to shoot kneeling.",
+"I found a lovely spot for shooting and ducking."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Are there trees? I shoot much better behind a tree.",
+"Not open ground! Tell me it's not open ground.",
+"I'll shoot from the back. The very back."
+],
+"Given a relic | They get it to wear or use": [
+"Somebody will want to steal this. I'm stringing my bow.",
+"Thank you! Does it bring archers luck?"
+]
+}
+},
+"Ranged: Crossbow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Got a wall with a narrow slit? I'm your crossbowman."
+],
+"You look in on them | On their own page": [
+"Does a bolt ever bounce back? I keep wondering.",
+"Could we have a crossbow at every window? I'd sleep better.",
+"Was that you walking? I nearly loaded."
+],
+"Everyday remark | Now and then, in the fort": [
+"Twelve breaths to load. I want it down to eight.",
+"They say a crossbow's a coward's weapon. Well, good!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do they run fast? I need time to wind.",
+"If I shoot one, will the rest give up?",
+"Find me a narrow gap and I'll go. Deal?"
+],
+"Given a relic | They get it to wear or use": [
+"Did somebody get shot for this? You can say.",
+"I'll keep it by my crossbow. Then I'll sleep."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hire me? My crossbow stops them before they reach me."
+],
+"You look in on them | On their own page": [
+"Nobody's coming, are they? I'm not loaded.",
+"How long does a man take to run fifty paces?",
+"Who stands in front while I wind?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I practise loading with my eyes shut. They'll be shut anyway.",
+"Some man followed me yesterday. I walked home loaded."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What, me? I'm not loaded!",
+"What if there are two of them? I've one shot!",
+"All right, I'm going. Somebody lend me a big shield."
+],
+"Given a relic | They get it to wear or use": [
+"Is this safe to hold? My crossbow bit me.",
+"Would it stop a bolt? I've seen what bolts do."
+]
+}
+},
+"Ranged: Throwing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Hire me for my aim. Not my nerves. Aim's very good."
+],
+"You look in on them | On their own page": [
+"Couldn't we all throw things? Then nobody need get close.",
+"Sit where I can see you. My hand jumps at shadows.",
+"Is there a job? My throwing arm's resting. All week."
+],
+"Everyday remark | Now and then, in the fort": [
+"They dared me to catch one. I like my fingers!",
+"I'm learning to throw while falling over. It'll happen."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Six steps off. That's as near as I'm getting.",
+"And if I miss? Has anyone thought about that?",
+"Can I shout a warning before I throw? They might just leave."
+],
+"Given a relic | They get it to wear or use": [
+"I wasn't brave, you know. I only threw things. Still mine?",
+"Let me sit down. My throwing hand's gone wobbly."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I throw, then I back away. I'm good at both."
+],
+"You look in on them | On their own page": [
+"What do I do when I've thrown everything?",
+"A few steps is too close. Can I learn the bow?",
+"Who fetches what I throw? Not me, I hope."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody stood by my target today. I felt sick.",
+"The boys laughed at my throwing. I was aiming while running."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I throw from behind somebody wide?",
+"I'm going, I'm going! Look, my throwing hand's shaking already.",
+"When I've nothing left to throw, I'm leaving. Agreed?"
+],
+"Given a relic | They get it to wear or use": [
+"Does it belong to somebody? Somebody with good aim?",
+"It's so old! Nobody ever threw it in a panic?"
+]
+}
+},
+"Ranged: Firearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I shoot from very far away. Any room on your wall?"
+],
+"You look in on them | On their own page": [
+"Oh, it's you! I nearly grabbed my gun.",
+"How far does an arrow fly? My gun must beat it.",
+"Could I have the tower? Nobody gets stabbed in a tower."
+],
+"Everyday remark | Now and then, in the fort": [
+"Everybody expects a gunner to be brave. Why?",
+"If my powder gets damp, I'm dead. Who's got a dry shelf?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One shot, then I'm running. Agreed?",
+"I'll go, I'll go. Look, I'm spilling powder everywhere.",
+"Reloading takes ages! Who's looking after me while I reload?"
+],
+"Given a relic | They get it to wear or use": [
+"For me? What do I have to do for it?",
+"Is it worth a lot? Will robbers come?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a decent shot, from behind somebody large."
+],
+"You look in on them | On their own page": [
+"Could I have more shot? Running low frightens me.",
+"Please say it's only a visit.",
+"My shoulder's sore from the gun. Does that excuse me?"
+],
+"Everyday remark | Now and then, in the fort": [
+"My ears still ring. I can't hear who's behind me!",
+"I practise loading in the dark. Just in case."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there a hill? I'd really love a hill.",
+"Would a loud bang do? Must I hit anybody?",
+"All right, but I'm choosing where I stand."
+],
+"Given a relic | They get it to wear or use": [
+"I'd shoot to keep this. From a window, mind.",
+"Wait, my hands are all powder. Oh, it's beautiful."
+]
+}
+},
+"Ranged: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"No, it's not a sword. Swords mean standing close."
+],
+"You look in on them | On their own page": [
+"They gave me a spear once. I gave it back.",
+"I practise every day. If I miss, they reach me!",
+"Be honest, would you attack a man holding that thing?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Enemies stop to stare at it. That's when I run.",
+"They laughed at it again. Fine. I've still got both ears."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do they have archers? Tell me they don't have archers.",
+"Can I borrow somebody with a shield?",
+"I hope they laugh at it. I'll need the time."
+],
+"Given a relic | They get it to wear or use": [
+"Is it cursed? Tell me now.",
+"You're trusting me with this? I run away, you know."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you take people who fight strangely, from behind a tree?"
+],
+"You look in on them | On their own page": [
+"You haven't brought me a sword, have you?",
+"Don't ever put me in front. That's all I ask.",
+"My aim's fine. It's my knees that worry me."
+],
+"Everyday remark | Now and then, in the fort": [
+"I made a spare. What if somebody grabs the first?",
+"How do you block with a thing like mine?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If anyone gets close, I've got nothing. You know that?",
+"Must I? Fine. I'll look for a good bush.",
+"Do I have to get close enough to see faces?"
+],
+"Given a relic | They get it to wear or use": [
+"Proper fighters will want this. Don't say I've got it!",
+"Mine? Nobody's going to make me stand closer, are they?"
+]
+}
+},
+"Magic: Fire": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I do fire. Nobody dares come close, and I like that."
+],
+"You look in on them | On their own page": [
+"Burns hurt, you know. I've had four.",
+"What is it? Is something on fire? Was it me?",
+"Can I have a bigger window? One I'd fit through?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Straw mattresses! Who thought of that? We'd all go up!",
+"They think fire makes a man bold. It makes me sweat."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it a wooden place? Then I need two ways out.",
+"One big wall of fire, and me well away from it.",
+"Do they have fire too? Say no."
+],
+"Given a relic | They get it to wear or use": [
+"Does it burn? Then don't let me hold it when I'm nervous.",
+"So old, and nobody's burnt it yet. Oh, I'm sweating."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I do fire magic. You'd put big people in front, yes?"
+],
+"You look in on them | On their own page": [
+"If the roof caught, which way would you run?",
+"You look serious. Is it a fight?",
+"I've got a blister. Can a person rest for a blister?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I singed my sleeve and screamed. Everybody came running.",
+"Smoke gets you before the flames do. I sleep low."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Fine. I'm soaking my cloak first.",
+"Can't I just scare them with smoke?",
+"Which way's the wind blowing there? I don't want it back!"
+],
+"Given a relic | They get it to wear or use": [
+"What if I sneeze and it goes up in flames?",
+"I'll keep it by the door, so we both get out."
+]
+}
+},
+"Magic: Frost": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I do ice. Could I do it from your wall?"
+],
+"You look in on them | On their own page": [
+"I iced my door shut last night. I slept beautifully.",
+"Sorry about the cold. I had a bad dream.",
+"Would ice stop an axe? I really need to know."
+],
+"Everyday remark | Now and then, in the fort": [
+"My brother skated. I stood on the bank and shouted.",
+"Cold magic, steady nerves, they say. Feel my pulse!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"This shiver isn't the magic. I really don't want to.",
+"Fine, I'll go. But I'm freezing them from far away.",
+"Oh no. I'd promised to ice the cellar today."
+],
+"Given a relic | They get it to wear or use": [
+"Is it meant to be this cold? Or is that me?",
+"I'll freeze it in a big block. Thieves hate that."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I make walls of ice. I'm very good behind them."
+],
+"You look in on them | On their own page": [
+"Is somebody hurt? Is it bad? I can make ice.",
+"I've frosted my window. Nobody can see in now, can they?",
+"Am I in trouble, or is it a job?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I can't run on my own ice. I've tried.",
+"Ice creaks before it breaks. I listen for that everywhere."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Give me a minute. My fingers are stiff with fright.",
+"I'll go, but somebody warm walks in front.",
+"All right, all right. Which way is back?"
+],
+"Given a relic | They get it to wear or use": [
+"It's so lovely, I forgot to shiver.",
+"You're sure? I drop things when I'm frightened."
+]
+}
+},
+"Magic: Lightning": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Lightning mage, a nervous one. Do you have a cellar?"
+],
+"You look in on them | On their own page": [
+"Was that thunder? That wasn't me!",
+"Lightning hit me once. I know exactly how it feels.",
+"Is my bed under the highest roof? Can I swap?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I never walk under a tall tree. Never.",
+"Everybody wants to see a spark. Nobody asks if I'm scared."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will they wear armour? Lightning likes armour. Better them than me.",
+"If it rains, can I come home? I mean it.",
+"Not somewhere flat! I'd be the tallest thing there!"
+],
+"Given a relic | They get it to wear or use": [
+"It won't draw lightning, will it? I draw enough already.",
+"What if I spark near it? Does it explode?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can drop lightning on people from behind a rock. Useful?"
+],
+"You look in on them | On their own page": [
+"Don't touch me yet! I spark when I'm startled.",
+"Could we put up something taller than my roof? Please?",
+"My arms are prickling. Is there a storm coming?"
+],
+"Everyday remark | Now and then, in the fort": [
+"My own thunder makes me jump. Every single time.",
+"The big fighters hide behind me in storms. Behind me!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will it be wet? Wet ground bites me too!",
+"Put me next to somebody tall. Very tall.",
+"Could one little spark settle it? With nobody hurt?"
+],
+"Given a relic | They get it to wear or use": [
+"Me? There are braver people here, you know.",
+"If anybody grabs it, they'll get a nasty shock."
+]
+}
+},
+"Magic: Dark": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can curse swordsmen. Please have some big friends too."
+],
+"You look in on them | On their own page": [
+"Can shadows be stabbed? I'd love to be one.",
+"If I'm ever stabbed, you can have my curses.",
+"Only you? Good. I thought a curse had come back."
+],
+"Everyday remark | Now and then, in the fort": [
+"They wanted me to learn duelling. I learnt cursing instead.",
+"My old master lost a hand. I think about it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do they have axes? I've no curse for axes.",
+"Couldn't you send a braver warlock?",
+"Can I frighten them off with shadows? Please say yes."
+],
+"Given a relic | They get it to wear or use": [
+"Was the last owner killed? My shadows will ask.",
+"If robbers want it, I'll curse them. Very quietly."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I curse from a distance. A long distance. Any openings?"
+],
+"You look in on them | On their own page": [
+"Oh, it's you! I nearly cursed you. Knock louder!",
+"Couldn't I just curse our enemies from here?",
+"You'd warn me before a fight? Curses take time."
+],
+"Everyday remark | Now and then, in the fort": [
+"Does anyone know a curse that blunts swords?",
+"I've found the darkest corner here. It's mine."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I go at night? I'm harder to hit then.",
+"How far can they shoot? My curses must reach further.",
+"If it goes badly, I'm slipping into the shadows."
+],
+"Given a relic | They get it to wear or use": [
+"Is it cursed? Cursed is fine. Just not sharp.",
+"Nobody would hurt me to get this, would they?"
+]
+}
+},
+"Magic: Elemental": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My fire keeps wolves off. Can you keep swords off?"
+],
+"You look in on them | On their own page": [
+"I can melt a sword now. A small one. Slowly.",
+"I'm trying to make a wind that stops arrows.",
+"If my door's ever frozen shut, I'm in here. Knock."
+],
+"Everyday remark | Now and then, in the fort": [
+"Fog's the kindest weather. Nobody can aim in it.",
+"I might ice the stairs tonight. Let robbers try that."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me start the thunder early. They might leave.",
+"Must I? My fire's no bigger than a candle today.",
+"I'm going, I'm going! Stone, please hold for me."
+],
+"Given a relic | They get it to wear or use": [
+"If my fire spreads, I'll save this. After myself.",
+"Must I throw fire at somebody for this?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I raise stone walls. Then I crouch. You need that, surely?"
+],
+"You look in on them | On their own page": [
+"Is there trouble? I can ice the stairs!",
+"Would you mind if I made these walls thicker?",
+"I dreamt about arrows and woke up holding lightning."
+],
+"Everyday remark | Now and then, in the fort": [
+"I burnt my thumb. My own fire! It really hurts.",
+"Stone's my favourite. Swords don't go through stone."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be archers? Wind can turn arrows. Some arrows.",
+"My hands are shaking. The lightning doesn't mind.",
+"Fine, but I'm putting a wall up straight off."
+],
+"Given a relic | They get it to wear or use": [
+"Does it break? I drop lightning when I'm startled.",
+"If I've got this, will they aim at me?"
+]
+}
+},
+"Magic: Blood": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I do blood magic. Small cuts only, I'm warning you."
+],
+"You look in on them | On their own page": [
+"Do I look pale? Be honest. No, don't.",
+"Don't mention my thumb. I'm trying not to look.",
+"How much blood can a man spare? Roughly?"
+],
+"Everyday remark | Now and then, in the fort": [
+"My cousin got fire magic. I got a little knife.",
+"Ow! Ow! No, wait, I haven't cut it yet."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"But I need my blood! I use it for work!",
+"One cut from me, none from them. Agreed?",
+"All right, I'm coming. Pack bandages. More than that."
+],
+"Given a relic | They get it to wear or use": [
+"Any sharp edges? I've got enough of my own.",
+"It doesn't want blood, does it? Mine's all spoken for."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I cast with my own blood. Is there somewhere to sit?"
+],
+"You look in on them | On their own page": [
+"My teacher used a dagger. I use a pin.",
+"Stay a moment? I've gone a bit wobbly.",
+"This finger's nearly healed. Don't you dare need me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Too sharp. No, too blunt. Oh, I hate choosing a knife.",
+"I've run out of fingers that don't sting."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How many spells is that? I've only got ten fingers.",
+"Couldn't I do one tiny spell and come home?",
+"I'm going, I'm going! Just don't watch me do the cut."
+],
+"Given a relic | They get it to wear or use": [
+"Does it work without cutting me? Then I love it.",
+"It's so old. Did it ever bite its owner?"
+]
+}
+},
+"Magic: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Don't hit me! My magic only looks like a trick."
+],
+"You look in on them | On their own page": [
+"Watch the door for me? I can't cast and listen.",
+"If my spell fails, you'd step in, wouldn't you?",
+"I practised all night. I still don't want to fight."
+],
+"Everyday remark | Now and then, in the fort": [
+"A bully once hit me mid-spell. I cast faster now.",
+"I was meant to be a soldier. Thank goodness for magic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be somebody big? I cast better near them.",
+"Fine! But I'm casting before anybody says hello.",
+"My spells have never failed. Please, not today."
+],
+"Given a relic | They get it to wear or use": [
+"Does it bite? My own spells have bitten me.",
+"Is this a bribe? What sort of fight is coming?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Would you take a strange mage? I don't do swords."
+],
+"You look in on them | On their own page": [
+"I'm inventing a spell for leaving fights. Don't laugh.",
+"Do you get scared? My spells go funny when I do.",
+"I've nearly got swords to miss me. Nearly."
+],
+"Everyday remark | Now and then, in the fort": [
+"They stop and stare at my spells. That's when I run.",
+"Real mages stand their ground, I was told. I didn't."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do they stab strangers? My spells take some explaining.",
+"I'll confuse them, and then I'm off. Agreed?",
+"If they get close, my magic's no use. Remember that!"
+],
+"Given a relic | They get it to wear or use": [
+"Did it just move? No? Good. I'd like it, then.",
+"My magic's odd, but it's never got me stabbed. Will this?"
+]
+}
+},
+"Spirit: Fae": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I bring fairies. They'll want sweets. I'll want a bodyguard."
+],
+"You look in on them | On their own page": [
+"Only you! The fairies swore it was an ogre.",
+"Have you a ribbon? One fairy's threatening to leave me.",
+"Please don't shout. Fairies bolt, and I bolt with them."
+],
+"Everyday remark | Now and then, in the fort": [
+"Fairies love a fight. We argue about that a lot.",
+"I say goodnight to every fairy. They might save me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will they hit back? The fairies always make them angry.",
+"Is it far? Fairies get tired, and I can't fight.",
+"I've promised the fairies buttons. I must live to pay!"
+],
+"Given a relic | They get it to wear or use": [
+"What's it for? Not fighting, please. Fairies do that.",
+"The fairies want it. I'm not arguing, they bite."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Any room for me and some fairies? We startle easily."
+],
+"You look in on them | On their own page": [
+"The fairies heard your boots. I nearly hid!",
+"Got anything shiny? I owe the fairies for guarding me.",
+"The fairies called me chicken again. Tell them I'm careful."
+],
+"Everyday remark | Now and then, in the fort": [
+"A fairy pinched my ear. I thought it was bandits!",
+"I wish I could fly off like the fairies do."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How many swords? The fairies charge more for swords.",
+"Can't a fairy go instead? They're ever so brave.",
+"I'll go. But a fairy's scouting every single corner."
+],
+"Given a relic | They get it to wear or use": [
+"Is anyone dangerous looking for this? Be honest.",
+"Could a fairy hide in it? Could I?"
+]
+}
+},
+"Spirit: Holy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need somebody holy? I'd want a bed near the door."
+],
+"You look in on them | On their own page": [
+"Is something attacking? I can have a prayer ready.",
+"Do you think the light minds that I'm scared?",
+"My old temple had four doors. I loved that temple."
+],
+"Everyday remark | Now and then, in the fort": [
+"Long prayers are for safe places. I know some short ones.",
+"They wanted me blessing swords. I asked to bless shields."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be blades? Holy light doesn't stop blades!",
+"Fine, I'm going. Light, stay close to me. Closer!",
+"Can I shine the light from the doorway?"
+],
+"Given a relic | They get it to wear or use": [
+"Is it blessed? Would it stop an arrow?",
+"For me? I don't have to fight anyone for it?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Holy light, at your service! Who usually stands in front?"
+],
+"You look in on them | On their own page": [
+"Does praying count as work? Safe work, I mean?",
+"People bring me their fears. I've got plenty already.",
+"I prayed for no visitors with swords."
+],
+"Everyday remark | Now and then, in the fort": [
+"Everyone thinks holy women want to be martyrs. I don't!",
+"I've blessed the front gate twice. Somebody check the bolts."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do people there spare somebody who's praying?",
+"Couldn't I bless everyone and wave from the gate?",
+"Is it too late to pray for another job?"
+],
+"Given a relic | They get it to wear or use": [
+"Does anybody dangerous want it back?",
+"I've been praying for a shield. This is nice too."
+]
+}
+},
+"Spirit: Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"The tree spirits help me. Mostly they help me hide."
+],
+"You look in on them | On their own page": [
+"The birds will warn me if trouble comes. I asked them.",
+"Which tree here is easiest to climb? Just in case.",
+"A stag spirit told me to stand and fight. I said no."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nobody calls a hare a coward. The hare spirits understand me.",
+"The badger spirit says dig. I do like a tunnel."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me ask the crows who's waiting there. And how many.",
+"I'll go. But if the birds go quiet, I'm running.",
+"Bear spirit, you're walking in front of me today!"
+],
+"Given a relic | They get it to wear or use": [
+"I'll ask its spirit to be gentle with me.",
+"It's lovely! Nobody's going to hurt me for it, are they?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I call on wild spirits. The gentle ones, if possible."
+],
+"You look in on them | On their own page": [
+"You made me jump! I was listening for the wren spirit.",
+"Is anyone chopping wood? Axes upset the trees. And me.",
+"The willow spirit says I'm too stiff with fright."
+],
+"Everyday remark | Now and then, in the fort": [
+"I told the wolf spirits we all taste horrible.",
+"Grow thicker, brambles. Much thicker."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can't I send a very fierce goose spirit instead?",
+"I'm going! Roots, trip anyone who chases me.",
+"Moss spirits, hush my feet today."
+],
+"Given a relic | They get it to wear or use": [
+"Could I keep it in a hollow tree? Nobody looks there.",
+"Thank you! Don't let the magpie spirits hear."
+]
+}
+},
+"Spirit: Faith": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Can I come in? I'll pray for whoever does the fighting."
+],
+"You look in on them | On their own page": [
+"Has anyone threatened us today? My gods like to know early.",
+"Our shrine back home was in a cave. Very safe.",
+"Sit a minute. I pray better with somebody strong about."
+],
+"Everyday remark | Now and then, in the fort": [
+"We've a god of thunder. I hide from him too.",
+"My elders wanted a warrior priest. I only learned the prayers."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I get stabbed, my gods will hear about it!",
+"I've promised the gods a goat if I come home whole.",
+"Couldn't you send somebody the war god actually likes?"
+],
+"Given a relic | They get it to wear or use": [
+"Are you sure? The last owner didn't die of it?",
+"I hope the war god doesn't notice I've got this."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I keep the old rites. Do you keep good guards?"
+],
+"You look in on them | On their own page": [
+"I'm asking the hearth goddess for a quiet week.",
+"Is it a job? I haven't finished my prayers. Long ones.",
+"I prayed for you. If you fall, who'll protect me?"
+],
+"Everyday remark | Now and then, in the fort": [
+"The other priestesses showed off their scars. I haven't any. Good!",
+"I leave the door goddess a crumb every night."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm going, I'm going! Old ones, don't look away now.",
+"Can the gods even see me from there?",
+"Which god looks after that place? A kind one?"
+],
+"Given a relic | They get it to wear or use": [
+"You're giving me this? The gods will think I'm brave!",
+"Will some god want this back? Angrily?"
+]
+}
+},
+"Spirit: Draconic": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I call on dragons so nobody comes near me. Any room?"
+],
+"You look in on them | On their own page": [
+"Dragons had scales. I've only got skin. It worries me.",
+"Stay a bit. I dreamt a dragon told me to charge.",
+"Was that the alarm? I nearly breathed fire!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Everyone expects the dragon caller to go first. Why?",
+"As a boy I played the dragon. Dragons can fly off."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do they have spears? Dragons hated spears. So do I.",
+"Oh no. Fine. Dragons, I need you loud today.",
+"Can I roar from a hill and come home?"
+],
+"Given a relic | They get it to wear or use": [
+"Would thieves come for it? I can't fight thieves!",
+"It's mine? I'll roar at anyone who touches it. From upstairs."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need somebody who calls on dragons? They scare me too, honestly."
+],
+"You look in on them | On their own page": [
+"I've been practising my growl. Would it scare you?",
+"Even dragons got killed, you know.",
+"Oh, it's you. Could I call the dragons from behind you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Dragons had one soft spot. I'm soft all over!",
+"I practised the dragon's roar and frightened myself. Twice."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell them a dragon's coming. Maybe they'll leave first.",
+"What if the fire won't come? Have you thought of that?",
+"I'm shaking, dragons. We're still going."
+],
+"Given a relic | They get it to wear or use": [
+"Oh, I want it! Even if knights come. Probably.",
+"Dragons got killed over things like this! Can I hide it?"
+]
+}
+},
+"Spirit: Animal companion": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Will you take us? My friend here's the brave one."
+],
+"You look in on them | On their own page": [
+"Can my friend here tell how frightened I get?",
+"We've got a signal for running. Want to learn it?",
+"I only sleep because my friend here listens out."
+],
+"Everyday remark | Now and then, in the fort": [
+"Bullies step back from my friend here. I love that.",
+"The first order I taught my friend here was retreat."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is anything there bigger than my friend here?",
+"My friend here's going? Then I have to. Oh no.",
+"Promise me nobody there shoots at animals. Or at me."
+],
+"Given a relic | They get it to wear or use": [
+"Thank you! It isn't for fighting, is it?",
+"My friend here isn't scared of it. That's a good sign."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My friend here bites. I don't. Can we both join?"
+],
+"You look in on them | On their own page": [
+"You startled me! My friend here never even blinked.",
+"Look how calm my friend here is. How's that done?",
+"Any quiet jobs? For two?"
+],
+"Everyday remark | Now and then, in the fort": [
+"My friend here chased off a robber once. I'd fainted.",
+"I check my friend here for scratches every night. Then me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Both of us? Couldn't we guard something small and dull?",
+"Who patches up animals there? I'm not going without knowing!",
+"If it goes badly, my friend here knows to drag me."
+],
+"Given a relic | They get it to wear or use": [
+"Will it keep us safe? Both of us? Then yes!",
+"If robbers caught us, I'd trade this for my friend here."
+]
+}
+},
+"Spirit: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I call spirits. They fight, I hide. Could that work?"
+],
+"You look in on them | On their own page": [
+"Is it a battle? Say no. My spirits are tired.",
+"Oh, good. You're alive.",
+"My dead captain's forgiven me for running. He said so!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Why must I check the noises? I'll send a ghost.",
+"The brave ones always come when I call. So young, too."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How far is it? Ghosts can't carry me home.",
+"Oh no. Spirits, we're going out.",
+"I'll call twice the spirits for half the danger. Deal?"
+],
+"Given a relic | They get it to wear or use": [
+"For me? You're not softening me up for a battle?",
+"Nobody died of this, did they? I can ask them."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need a spirit caller? I work best from indoors."
+],
+"You look in on them | On their own page": [
+"Oh, it's you! I nearly set a ghost on you.",
+"Is somebody attacking? Should I wake the spirits?",
+"The spirits say I'm safe today. I asked twice."
+],
+"Everyday remark | Now and then, in the fort": [
+"Ghosts can't be stabbed. Lucky things.",
+"I asked the spirits for the quickest way out. They argued."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can't I send a spirit and wait here?",
+"The spirits go in first. Promise me that.",
+"If I run, the spirits are coming with me."
+],
+"Given a relic | They get it to wear or use": [
+"Would somebody rob me for it? I'm hiding it tonight.",
+"Oh, it's lovely! Will the spirit in it protect me?"
+]
+}
+},
+"Melee": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Everybody thinks I must know how to punch. I don't.",
+"Could somebody big stand next to me all day?",
+"Me, with the hitters? Can't I count the spoons?"
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do they know they're not allowed to hit me back?",
+"All right, but I'm standing nearest the door.",
+"Not the nose! Tell them all, not the nose."
+]
+}
+},
+"Ranged": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Standing still, in plain view? Couldn't I crouch?",
+"Nobody charges at me? Promise?",
+"I'm good at looking. It's what comes next I hate."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"So I'd be far away from the swords? Yes!",
+"I always see trouble first. That's why I'm still alive.",
+"Will anybody be shooting back? Be honest."
+]
+}
+},
+"Magic": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll want thick gloves. And a bucket of water.",
+"Is there a spell for vanishing? I'd work day and night.",
+"My friends once dared me to touch something glowing. I ran."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Which of these spells blows up? Show me that first.",
+"Magic took my friend's eyebrows. I like mine.",
+"Is there a spell for not getting hurt? Start there."
+]
+}
+},
+"Spirit": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Good. I've prayed under a lot of tables.",
+"Real spirits? In there? With me?",
+"The spirits won't mind a coward, will they?"
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"These spirits, do they bite?",
+"I'll pray for no more battles. Every morning, out loud.",
+"I promised the spirits plenty while running away. Time to pay."
+]
+}
+}
+},
+"placeholder": [
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal"
+]
+}
