@@ -53,13 +53,21 @@ The prompt was corrected after the pilot of ten (the old life opens with A or An
 
 **Five wolfkin men (point 3195: "draw 5 male wolfkins").** `SET=pilot-wolfkin python3 -B splash.py write | read | prompts`: at random, five dispositions, all four classes; the writer is told the 306 pictures the wolfkin men already have; each is named by his own animal (one fox, four wolves). On the page's first tab. Haiku: limbs, restraints and faces right in all five. Two drawn twice (the first ones in `raw/pics-was`): tiny fairies come out with childlike faces, and "chapel" in a name drew a gold cross. **For the full table: fairies in a splash are floating lights or plainly grown figures, and a name with a religious word gets another one for the picture (`called`).**
 
+**All 663 art concepts (2026-12-28, point 3201: "yup write them. they seem ok. the usual quality pls").** `all.py`, one process a table (`raw/tables.txt` lists the 18): `write` (all thralls of a race and gender side by side, told every picture that race already has) -> `splash/tables/`; `count` (code); `read` (a fresh reader: true to the person, alike in the race, faces); `cross man|woman` (all races side by side); `pick_cross.py` (one of each pair, never a pilot) and `redo`; `recheck.py` (only what changed). `prompts TABLE` and `join` build all 663 prompts and `art-concepts.json`.
+- First read: 33 faults of fact (19 of them the wolfkin men's chest fur), 71 lookalikes in a race; the first look over all races named 90 people. Three more rounds of rewriting, about 260 pictures in all, each read once more; the last faults mended by hand.
+- Left on purpose: about ten loose pairs of different races (two who lie on their dragon, two who draw a bow at the viewer). No plan, place or pose stands twice.
+- The mix: movement 42%, attitude 37%, quiet 21%; at the viewer 67%, low 25%; no shape over a sixth of a table.
+- Building every prompt before asking caught what reading did not: tails the prompt missed or told twice, two horns on a tyrannosaurus who has none, holy words in 30 names that could draw a cross (now cut from the painter's name only), fairies (now told to be grown).
+- The gate has the full table and refuses to draw until the designer's yes stands in D-1103. Page, second tab: https://claude.ai/artifact/JDXvFhiEU7bAuv5CrVMqy1.
+
 ## Verdict
 
-The chain fills the missing thralls at the level of the rows that exist. The designer has seen the ten pilot rows and has not yet accepted the table.
+The chain fills the missing thralls at the level of the rows that exist. The designer said yes to the pilot pictures (points 3195, 3201); the full art concept table waits for the yes.
 
 ## Next
 
-- The designer's look at the table: https://claude.ai/artifact/JDXvFhiEU7bAuv5CrVMqy1 (the 663 new rows, text only; not accepted yet).
-- Then art concepts for the splashes, sprite lines, drawing.
+- **The designer's yes to the 663 art concepts** (the page's second tab). Then put the point and the words in `art-table.json` under `approved`.
+- After the reset (3 January 2027, 10:34): `draw.sh ID` for the 648 not drawn and for `wolfkin-woman~thrall-crossbow-2` (her green bracelet is missing), `look.py`; look at the ones with fairies for childlike faces. About 7% of a Codex week.
+- Sprite lines for the 663 sheets, written like E-0646's; about 7% more.
 - When the game reads them: join these rows with E-0564's by `styles.json`. The disposition mapping of D-1253 was made for groups of five and is not redone for groups of two.
 - Old rows only, seen on the way and left: gentle giant (Spirit of nature), wild barbarian and berserker (two-handed heavy, men) and berserker (dual wield, women) each stand in four or five races.

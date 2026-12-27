@@ -24,7 +24,7 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 
 ## What to ask OpenAI for
 
-**A 14th land is coming: the Wasteland (pts 3181, 3182, 3184, FT-158);** three whole drafts are drawn as ideas, and every "13" below becomes 14.
+**A 14th land is coming: the Wasteland (pts 3181, 3182, 3184, FT-158);** **it covers old battlefields and old ruins (pt 3213)**; three whole drafts are drawn as ideas, and every "13" below becomes 14.
 
 **THE ROAD GOES DOWN (pt 3188), the principle for every land:** the Gate stands at the top of a rise, on a narrow strip of ground. Right behind it the land drops, much or little as the country is, and the whole country lies open below. The road starts at the Gate and goes straight over the edge; it does not wind about in front. This gives the best view through the Gate (pts 3171, 3175). The Taiga, made before it, stays as it is.
 

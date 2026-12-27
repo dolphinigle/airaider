@@ -1,0 +1,25 @@
+{
+ "true": [
+  {
+   "id": "thrall-faith-1",
+   "why": "Look calls for long cream fur on chest and belly, but the tight round-necked undershirt and bib cover both, inviting a wrongly bared torso.",
+   "fix": "Change look to \"long cream fur on face and neck\", dropping chest and belly; keep the undershirt and bib fully covering his torso."
+  }
+ ],
+ "alike": [],
+ "faces": [
+  {
+   "id": "thrall-bow-2",
+   "like": [
+    "thrall-blood-2",
+    "thrall-fae-2"
+   ],
+   "why": "Attentive smile, shut-eyed joy, ears-down disappointment, round-mouthed shock; blood-2 is closest"
+  },
+  {
+   "id": "thrall-lightning-2",
+   "like": [],
+   "why": "Own neutral and angry match: heavy frown and wobbling scowl read alike"
+  }
+ ]
+}

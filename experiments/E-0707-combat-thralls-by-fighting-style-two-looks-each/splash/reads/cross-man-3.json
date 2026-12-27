@@ -1,0 +1,109 @@
+{
+ "Ranged": [],
+ "Spirit": [
+  {
+   "id": "wolfkin-man/thrall-spirit-nature-2",
+   "like": [
+    "easterner-man/thrall-spirit-unorthodox-2"
+   ],
+   "why": "Both kneel sombrely, lowering a small wooden or green thing to fresh earth"
+  },
+  {
+   "id": "northerner-man/thrall-faith-1",
+   "like": [
+    "wolfkin-man/thrall-draconic-2"
+   ],
+   "why": "Both climb stone stairs under a huge back-load, smoke trailing, porters behind"
+  },
+  {
+   "id": "catkin-man/thrall-draconic-2",
+   "like": [
+    "northerner-man/thrall-draconic-2"
+   ],
+   "why": "Both lie back lazily on their own dragon, smiling softly at the viewer"
+  }
+ ],
+ "Magic": [
+  {
+   "id": "catkin-man/thrall-lightning-2",
+   "like": [
+    "wolfkin-man/thrall-lightning-2"
+   ],
+   "why": "Both hold a tool straight up as a lightning bolt strikes it, above thralls"
+  }
+ ],
+ "Melee": [
+  {
+   "id": "wolfkin-man/thrall-melee-unorthodox-2",
+   "like": [
+    "northerner-man/thrall-melee-unorthodox-1"
+   ],
+   "why": "Both slyly steal a ham from the guards' table with a hooked weapon."
+  },
+  {
+   "id": "catkin-man/thrall-two-handed-graceful-2",
+   "like": [
+    "southerner-man/thrall-dual-wield-2"
+   ],
+   "why": "Both shave a nervous, lathered man with an oversized blade, smiling knowingly."
+  },
+  {
+   "id": "westerner-man/thrall-two-handed-heavy-2",
+   "like": [
+    "elf-man/thrall-melee-unorthodox-1"
+   ],
+   "why": "Both sit still at night, tired fighters or captives asleep against their shoulders."
+  }
+ ],
+ "all plans": [
+  {
+   "id": "catkin-man/thrall-two-handed-graceful-2",
+   "like": [
+    "southerner-man/thrall-dual-wield-2"
+   ],
+   "why": "Shaving a nervous, lathered man with his own fighting blade, smiling slyly"
+  },
+  {
+   "id": "westerner-man/thrall-two-handed-heavy-2",
+   "like": [
+    "elf-man/thrall-melee-unorthodox-1"
+   ],
+   "why": "Sits still and upright while worn-out people sleep against both shoulders"
+  },
+  {
+   "id": "northerner-man/thrall-melee-unorthodox-1",
+   "like": [
+    "wolfkin-man/thrall-melee-unorthodox-2"
+   ],
+   "why": "Stealing a ham from the guards' supper with a long hooked weapon"
+  },
+  {
+   "id": "catkin-man/thrall-lightning-2",
+   "like": [
+    "wolfkin-man/thrall-lightning-2"
+   ],
+   "why": "Tool thrust high overhead as a lightning bolt strikes down onto it"
+  },
+  {
+   "id": "northerner-man/thrall-ranged-unorthodox-1",
+   "like": [
+    "orc-man/thrall-fae-2"
+   ],
+   "why": "Leans far back on a taut rope, out-pulling several men in tug-of-war"
+  },
+  {
+   "id": "northerner-man/thrall-two-handed-graceful-1",
+   "like": [
+    "dragonkin-man/thrall-two-handed-graceful-2"
+   ],
+   "why": "Calm, wide long-blade sweep in a sunset arena, several rivals beaten at once"
+  },
+  {
+   "id": "northerner-man/thrall-draconic-2",
+   "like": [
+    "catkin-man/thrall-draconic-2"
+   ],
+   "why": "Lies back lazily on his resting dragon, soft smile to the viewer"
+  }
+ ]
+}

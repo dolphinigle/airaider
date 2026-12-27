@@ -12,11 +12,11 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NOW: tier 4 is good but for three pictures drawn again, which wait for the designer's look (point 3207)
+## NOW: tier 4 is good but for three pictures drawn again, which wait for the designer's look (point 3214)
 
 Tiers 1 to 3 are accepted. Of tier 4 the designer said "the rest looks fine" (point 3207); the Captive Grounds (above and below) and the Port are drawn again (`raw/r59.names`), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
 1. What they say of the three.
-2. Asked, not answered: tier 2's Captive Yard above also has cots outdoors; the Ports of tiers 1 to 3 are sea caves with sky and sea in their mouths; the Guild Hall of tier 3 has its table down the middle; the Alchemy Lab below has a round flask at tiers 1 and 4.
+2. Asked, not answered: tier 2's Captive Yard above also has cots outdoors; the Guild Hall of tier 3 has its table down the middle; the Alchemy Lab below has a round flask at tiers 1 and 4.
 3. Tiers 5 and 6: none yet (2444).
 
 **How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing, two tiers of one building that look alike, a counter whose foot ends above the people's feet, a hall that looks like a street, a beast that could simply step out.
@@ -322,11 +322,15 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
 
-### Round 52: the Captive Grounds and the Port of tier 4 (point 3207)
+### Round 53: what the Captive Grounds and the Port really are (point 3214; replaces round 52)
 
-- **Captive Grounds: look up what the building is before drawing it.** It serves the thralls' Wellbeing (medicines, herb tea, cloaks, gloves; D-1063, D-1064) for thralls off duty; they sleep in the Prison. So benches, cloaks, a healer's chest and tea, **never beds**, and one clear sign of captivity (a locked gate of bars, cuffs along the bench), or it reads as a shop, an inn or a spa. Above: a blue-tiled shelter in a fenced yard. Below: the orange tiled stove between barred walls.
-- **The Port is always deep under the ground, on an underground river** (2258): no sea, sky or daylight. `one_room.py` has a new kind of place, `cove`, for the Port of tier 4; tiers 1 to 3 still use `sea`. The whole ship fits when the row asks for a band of rock above its masts.
-- Six drawings for three pictures: the first Captive pair said too little about captives (the upper one was also drawn before its prompt was fixed), the first Port's middle mast touched the top edge.
+- **Captive Grounds = where captives have fun and relax in their free hours**: not sleep, not nursing. Games and shows, behind a high fence or a locked gate. Above: a puppet theater with benches, a ring toss. Below: a huge orange dragon head to throw balls into, board games.
+- **The Port is a cave port**: a cavern under the fort whose mouth at the back opens onto the sea and the sky, painted, as at tiers 1 to 3 (those are right). `one_room.py`'s `cove` says so for tier 4: rock all round, one cave mouth. The whole ship fits when the row asks for a band of rock above its masts.
+- Four drawings for three pictures: the first dragon was green on a green wall and swallowed the gate.
+
+### Round 52: beds out of the Captive Grounds, a closed cavern for the Port (point 3207): both wrong
+
+I read the thralls' goods (medicines, tea, cloaks) as nursing, and "underground" as closed in. **A place's purpose is asked or read from the designer's words, not worked out from its goods.**
 
 ### Round 51: ten named rooms of tier 4 and their twins (point 3206)
 

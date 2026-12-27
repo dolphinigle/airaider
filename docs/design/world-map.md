@@ -15,7 +15,7 @@
 
 - **Nine kingdoms, one a faction.** Each has its name, colour, outline and the middle for its name.
 - **The border is the river**, or the mountains, the coast, or the Great Wall (points 3178, 3181). A kingdom has nothing on the other bank.
-- **44 lands**, each with one biome and what that gives a fort (Pasture +10%, Farm −10%). 12 of them are **great cities, where no fort can stand** (point 3180). The Wasteland (Mine +10%, Farm −10%) is the dead land and the battlefield (point 3181).
+- **44 lands**, each with one biome and what that gives a fort (Pasture +10%, Farm −10%). 12 of them are **great cities, where no fort can stand** (point 3180). The Wasteland (Mine +10%, Farm −10%) is the dead land: battlefields and old ruins (points 3181, 3213).
 - **360 places.** 225 are drawn landmarks, 135 are ordinary ground that suits them. 12 of the landmarks lie at sea and belong to no land, but to a kingdom.
 - **Every place has a point and its own ground** (points 3199, 3202). The point is where the quest menu's line from the fort ends; a fort's own point is that of the place it stands at. The ground is one piece and follows what is painted, in the cities along walls and streets.
 
@@ -33,4 +33,4 @@ Accepted with these: the prison island's tower stands before a bit of the round 
 
 ## Next
 
-The map screen on this picture: names, borders, the fort, the week's quests with their lines; then the same map as the page where a new company picks its spot ([new-company.md](new-company.md), "Home").
+**The map screen** ([E-0708](../../experiments/E-0708-the-map-screen-for-v6-the-world-map-in-the-bestiary-to-look-/README.md)): only to look around, one of the Bestiary's options (point 3215); three layouts wait for the designer's pick. **The page where a new company picks its spot is done** (point 3216): v6 puts this map into the accepted `screens/start-5-home.jpg` ([new-company.md](new-company.md), "Home"), nothing to mock again.

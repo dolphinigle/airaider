@@ -1,0 +1,121 @@
+{
+ "true": [
+  {
+   "id": "thrall-lightning-1",
+   "why": "Neck and both wrists are locked in a plank and his ankles chained, so he could not climb or work on a steep, wet tower roof.",
+   "fix": "Seat him on a low stone step in the yard below the tower at dawn, pigeons still perched along his plank."
+  },
+  {
+   "id": "thrall-unarmed-1",
+   "why": "\"Small, tired captives\" beside a giant reads as children, so people who are not grown may be drawn.",
+   "fix": "Say \"the weary grown men and women walking beside him\", with adult faces and builds, only shorter than he is."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-fae-2",
+   "like": [
+    "Sitting very still while fairies water his beard"
+   ],
+   "why": "Sour bald man being watered and groomed by tiny fairies again"
+  },
+  {
+   "id": "thrall-two-handed-heavy-2",
+   "like": [
+    "Carrying a beaten gladiator out of the arena"
+   ],
+   "why": "Same walk out of the arena bearing a hurt gladiator"
+  },
+  {
+   "id": "thrall-dual-wield-1",
+   "like": [
+    "A perfect lunge that splits a falling leaf"
+   ],
+   "why": "Same long blade lunge catching a small light thing in mid-air"
+  },
+  {
+   "id": "thrall-spirit-unorthodox-2",
+   "like": [
+    "Kneeling tragedian holds the laughing mask beside his own"
+   ],
+   "why": "Same gesture of holding a mask up beside a face to compare"
+  },
+  {
+   "id": "thrall-blood-2",
+   "like": [
+    "thrall-weapon-and-shield-2"
+   ],
+   "why": "Both smile at viewer, shield held overhead among captives; shield fighter keeps it"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [
+    "thrall-holy-1"
+   ],
+   "why": "Same open smile, big laugh, mild hurt, round eyes; tilted pout is childish"
+  },
+  {
+   "id": "thrall-dual-wield-2",
+   "like": [
+    "thrall-dark-2"
+   ],
+   "why": "Same icy, near-motionless set; its neutral and shocked are also one stare"
+  },
+  {
+   "id": "thrall-elemental-2",
+   "like": [
+    "thrall-animal-companion-2"
+   ],
+   "why": "Same smirk, sneering laugh, bared aggression, and mirth cut short"
+  },
+  {
+   "id": "thrall-throwing-2",
+   "like": [
+    "thrall-polearm-1"
+   ],
+   "why": "Same reassuring half-smile, warm smile, stern glare, and caught breath"
+  },
+  {
+   "id": "thrall-faith-2",
+   "like": [],
+   "why": "Neutral and shocked are the same fixed stare; the swallow barely shows"
+  },
+  {
+   "id": "thrall-unarmed-2",
+   "like": [],
+   "why": "Neutral and angry are both a silent, level, unmoving stare"
+  },
+  {
+   "id": "thrall-dark-1",
+   "like": [],
+   "why": "Neutral and happy are both a closed, sly smile with narrowed eyes"
+  },
+  {
+   "id": "thrall-spirit-unorthodox-2",
+   "like": [],
+   "why": "Neutral and shocked are both a fixed, spellbound gaze"
+  },
+  {
+   "id": "thrall-dual-wield-1",
+   "like": [],
+   "why": "Heavy-lidded half-smile and parted, blushing lips are flirting"
+  },
+  {
+   "id": "thrall-frost-2",
+   "like": [],
+   "why": "Trembling pout with wet eyes reads as a childish angry face"
+  },
+  {
+   "id": "thrall-fae-1",
+   "like": [],
+   "why": "Puffed red cheeks and a starting giggle read as childish"
+  },
+  {
+   "id": "thrall-melee-unorthodox-2",
+   "like": [],
+   "why": "Puffed cheeks with a small puzzled frown read as a childish sulk"
+  }
+ ]
+}

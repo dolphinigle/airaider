@@ -1,0 +1,19 @@
+{
+ "true": [
+  {
+   "id": "thrall-crossbow-1",
+   "why": "The look gives his tail a neat pointed tip, but his own long scarlet tail ends in a golden fur tuft.",
+   "fix": "In look, change the tail to \"long scarlet tail ending in a golden fur tuft\"."
+  }
+ ],
+ "alike": [],
+ "faces": [
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [
+    "thrall-blood-2"
+   ],
+   "why": "Same set jaw, one-fang sneer, full roar, and recoiling dropped jaw"
+  }
+ ]
+}

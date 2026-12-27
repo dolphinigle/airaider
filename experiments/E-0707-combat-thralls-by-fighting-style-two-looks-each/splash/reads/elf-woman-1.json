@@ -1,0 +1,128 @@
+{
+ "true": [
+  {
+   "id": "thrall-blood-1",
+   "why": "Both arms hug her knees, yet the petals must drift from her open palm; the hands are asked to do two things.",
+   "fix": "One arm hugs her knees; the other hand rests palm-up on top of them, petals drifting from it."
+  },
+  {
+   "id": "thrall-two-handed-heavy-2",
+   "why": "The chain joins her two cuffs, so it cannot also run taut over one shoulder to an anchor dragging on the ground behind.",
+   "fix": "She hauls a separate thick tow rope over one shoulder with both cuffed hands, the wrist chain hanging slack; remove 'hooked to the anchor'."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-firearm-2",
+   "like": [
+    "thrall-two-handed-heavy-2",
+    "pulling the plough herself, grinning"
+   ],
+   "why": "Same straining haul, line over shoulder, huge load dragged behind; anchor suits its owner better."
+  },
+  {
+   "id": "thrall-two-handed-graceful-2",
+   "like": [
+    "sleepless blade practice among falling leaves"
+   ],
+   "why": "Same solitary, troubled sword practice, blade sweeping round her in quiet air."
+  },
+  {
+   "id": "thrall-spirit-nature-2",
+   "like": [
+    "racing her hound over a fallen log"
+   ],
+   "why": "Same joyful running leap with a hound-sized animal bounding beside her."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-draconic-2",
+   "like": [
+    "thrall-melee-unorthodox-1"
+   ],
+   "why": "Same lazy half-smile, slow grin, sighing flat look, mild surprise"
+  },
+  {
+   "id": "thrall-weapon-and-shield-1",
+   "like": [
+    "thrall-lightning-1"
+   ],
+   "why": "Same knowing smile, crinkled chuckle, faded smile, amused surprise; fluttering lashes flirt"
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [
+    "thrall-crossbow-2"
+   ],
+   "why": "Same sly smile, hidden delight, cold-eyed smile, blink; its smile barely changes"
+  },
+  {
+   "id": "thrall-holy-2",
+   "like": [
+    "thrall-frost-2"
+   ],
+   "why": "Same blank stare, barely softened, narrowed lids, slow blink"
+  },
+  {
+   "id": "thrall-animal-companion-2",
+   "like": [
+    "thrall-frost-2"
+   ],
+   "why": "Same still gaze, softened eyes, hard stare; neutral and happy nearly match"
+  },
+  {
+   "id": "thrall-unarmed-1",
+   "like": [
+    "thrall-faith-1"
+   ],
+   "why": "Same lowered lids, soft smile, quiet sorrow, gently parted lips"
+  },
+  {
+   "id": "thrall-blood-1",
+   "like": [
+    "thrall-ranged-unorthodox-1"
+   ],
+   "why": "Same bashful peek, tiny hidden smile, trembling upset, scarlet blush"
+  },
+  {
+   "id": "thrall-melee-unorthodox-2",
+   "like": [
+    "thrall-elemental-2"
+   ],
+   "why": "Same defiant scowl, sneer, fierce glare, slipping mask; neutral and happy both sneer"
+  },
+  {
+   "id": "thrall-spirit-nature-2",
+   "like": [
+    "thrall-ranged-unorthodox-2"
+   ],
+   "why": "Same grin, toothy laugh, puffed cheeks, round mouth; puffed cheeks are childish"
+  },
+  {
+   "id": "thrall-ranged-unorthodox-2",
+   "like": [],
+   "why": "Angry face is childish: puffed cheeks"
+  },
+  {
+   "id": "thrall-fire-1",
+   "like": [],
+   "why": "Angry face is childish: puffed cheeks, tiny frown"
+  },
+  {
+   "id": "thrall-polearm-2",
+   "like": [],
+   "why": "Angry face is childish: puffed cheeks, stubborn frown"
+  },
+  {
+   "id": "thrall-dual-wield-2",
+   "like": [],
+   "why": "Neutral face flirts: heavy-lidded eyes, flushed smile"
+  },
+  {
+   "id": "thrall-lightning-2",
+   "like": [],
+   "why": "Happy face flirts with a wink; angry face is a glossy pout"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+// node play.mjs: presses, drags and zooms in each layout of raw/out/page.html and says what happened
+import { createRequire } from 'module'; const { chromium } = createRequire(process.env.HOME + '/airaider/1/v5/package.json')('playwright');
+const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), p = await b.newPage({ viewport: { width: 1920, height: 1160 } }); p.setDefaultTimeout(4000); const er = []; p.on('pageerror', e => er.push(e.message)); await p.goto('file://' + process.cwd() + '/raw/out/page.html'); await p.waitForTimeout(1200);
+const st = () => p.evaluate(() => [location.hash, document.querySelector('#w').style.transform.slice(0, 60), document.querySelector('#card h2')?.textContent ?? '-']), w = n => p.waitForTimeout(n);
+for (const t of ['a', 'b', 'c']) { await p.locator(`nav button[data-t=${t}]`).click(); await w(300); const v = await p.locator('#v').boundingBox(), at = (x, y) => [v.x + v.width * x, v.y + v.height * y]; console.log(t, 'start', ...await st());
+  await p.mouse.click(...at(.82, .5)); await w(900); console.log('  press the Empire', ...await st()); await p.mouse.click(...at(.55, .35)); await w(900); console.log('  press a place', ...await st());
+  await p.mouse.move(...at(.3, .85)); await p.mouse.down(); await p.mouse.move(...at(.45, .7), { steps: 5 }); await p.mouse.up(); await w(100); console.log('  drag', ...await st()); await p.mouse.wheel(0, 300); await w(200); console.log('  wheel out', ...await st());
+  await p.locator('[data-z="0"]').last().click(); await w(900); console.log('  whole map', ...await st()); await p.locator('[data-z="f"]').click(); await w(900); console.log('  fort', ...await st()); await p.locator('[data-nav=museum],[data-nav=relics]').first().click(); console.log('  locked:', await p.locator('#say').textContent()) }
+console.log('errors', er); await b.close();

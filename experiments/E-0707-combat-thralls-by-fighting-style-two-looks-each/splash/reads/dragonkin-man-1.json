@@ -1,0 +1,125 @@
+{
+ "true": [
+  {
+   "id": "thrall-ranged-unorthodox-2",
+   "why": "Hands meet to bind feathers to the dart, but the wrist chain is pulled taut across his abs, which needs his wrists held apart.",
+   "fix": "Keep the pose; change the picture's restraint to a dark chain between the manacles, hanging slack across his lap as he works."
+  },
+  {
+   "id": "thrall-unarmed-1",
+   "why": "Fists wrapped in thick rope coils cannot pinch a needle or stitch carefully; closed fists contradict the delicate handwork.",
+   "fix": "Write the kit as rope coiled round palms and wrists only, fingers free, holding a big needle and thread."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-faith-2",
+   "like": [
+    "thrall-animal-companion-2"
+   ],
+   "why": "Both trudge chained, carrying food, with weary eyes on us; wolverine version is stronger."
+  },
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [
+    "chained fists raised, ordering the yard"
+   ],
+   "why": "Same defiant stand with chained fists before thralls in a prison yard."
+  },
+  {
+   "id": "thrall-unarmed-1",
+   "like": [
+    "Pulling a long stitch tight by lamplight"
+   ],
+   "why": "Same quiet lamplit sewing moment, needle and thread in hand."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-animal-companion-2",
+   "like": [
+    "thrall-faith-2"
+   ],
+   "why": "Same tired stare, grudging half-smile, bared-fang sigh, heavy lids lifting"
+  },
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [
+    "thrall-blood-2"
+   ],
+   "why": "Same set jaw, one-fang scornful sneer, bellowing rage, cracked composure"
+  },
+  {
+   "id": "thrall-bow-1",
+   "like": [
+    "thrall-fae-2"
+   ],
+   "why": "Same wild stare, thin menacing smile, snarl, head jerk with wide nostrils"
+  },
+  {
+   "id": "thrall-single-weapon-2",
+   "like": [
+    "thrall-crossbow-1"
+   ],
+   "why": "Same vain pose, showy delight, identical offended sniff, stunned freeze"
+  },
+  {
+   "id": "thrall-holy-2",
+   "like": [
+    "thrall-fire-2"
+   ],
+   "why": "Same quiet calm, soft contentment, heavy-browed reproach, slow blink with held breath"
+  },
+  {
+   "id": "thrall-unarmed-2",
+   "like": [
+    "thrall-elemental-2"
+   ],
+   "why": "Same worried look, shaky smile, trembling anger, huge frightened eyes"
+  },
+  {
+   "id": "thrall-bow-2",
+   "like": [
+    "thrall-two-handed-graceful-2"
+   ],
+   "why": "Same still calm, smile only in eyes, hardened eyes, parted lips"
+  },
+  {
+   "id": "thrall-magic-unorthodox-2",
+   "like": [
+    "thrall-ranged-unorthodox-1"
+   ],
+   "why": "Same tilted head, eager grin, wide-eyed gasp; tongue tip and puffed cheeks childish"
+  },
+  {
+   "id": "thrall-blood-1",
+   "like": [],
+   "why": "Flirting: heavy lids, knowing mouth and slow gold-fanged smile"
+  },
+  {
+   "id": "thrall-draconic-2",
+   "like": [],
+   "why": "Childish: round cheeks, hurt pout with trembling chin, small wet-eyed mouth"
+  },
+  {
+   "id": "thrall-polearm-2",
+   "like": [],
+   "why": "Childish: puzzled pout for anger, perfect round O for shock"
+  },
+  {
+   "id": "thrall-fae-1",
+   "like": [],
+   "why": "Childish: anger is puffed cheeks with eyes on the floor"
+  },
+  {
+   "id": "thrall-spirit-unorthodox-2",
+   "like": [],
+   "why": "Happy and shocked are both starstruck; copying master reads childish"
+  },
+  {
+   "id": "thrall-natural-weapons-1",
+   "like": [],
+   "why": "Neutral and shocked are both a cold, hard stare"
+  }
+ ]
+}
