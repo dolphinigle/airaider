@@ -35,7 +35,7 @@ The focal point: {r.get('focal') or say} The eye goes to it first: its colors ar
 
 {r.get('second', '')}{full} {'' if r['walls'] == 'none' else f'The walls: {r["walls"]}. '}The mood: {r['mood']}.
 
-{' '.join(x for x in (behind(r), doors(r), SIDES if r.get('open') not in ('gate', 'sea') and not str(r.get('fk', '')).startswith('bars') else '') if x)} One storey, no stairs, clearly lit{'' if o_wall(r) and not r.get('below') else ', no ceiling, roof or beams in view'}.
+{' '.join(x for x in (behind(r), doors(r), SIDES if r.get('open') not in ('gate', 'sea') and not str(r.get('fk', '')).startswith('bars') else '') if x)} It is only one floor, with no way up or down to another, clearly lit{'' if o_wall(r) and not r.get('below') else ', no ceiling, roof or beams in view'}.
 
 The attached picture is only a measure. Its pale figures show how big people are: a table reaches their hip. {floor(r).strip()} Leave out the figures and the pale bust.
 
@@ -57,7 +57,7 @@ def behind(r):
     if o == 'sea': return 'No back wall: the sea and the sky beyond are painted, bright and beautiful.'
     deep = 'The room is very deep: its floor runs a long way back.' if o == 'far' else ''
     if r.get('below'): return (deep+' It lies deep underground, lit by lamps and fires: no windows, no daylight. The rock runs up past the top edge.').strip()
-    return (deep+' The top edge cuts across the back wall, below any ceiling or beams.'+(f' Whatever shows through a window is {m}.' if o == 'glass' or r.get('win') else '')).strip()
+    return (deep+' The top edge cuts across the back wall, below any ceiling or beams.'+(f' Whatever shows through a window is {m}.' if o == 'glass' or r.get('win') else '' if o == 'far' else ' No windows.')).strip()
 def backdrop(im, r):   # the picture fed: plain grey for a room with a back wall; for an open room the opening itself, so that nothing stands behind the people
     from PIL import ImageDraw; d = ImageDraw.Draw(im); W, HH = im.size; o = r.get('open'); y = lambda v: round(RY+v*7.2*Z); x = lambda v: round(RX+v*14.4*Z); ink = (45, 45, 45)
     if r.get('wide'): q = (W*24//100, W+9) if r['pos'][-1] == 'R' else (-9, W*76//100); d.rounded_rectangle([q[0], -40, q[1], y(82)], 30, fill=(214, 214, 214), outline=ink, width=6)   # a side thing that fills nearly the whole room: its bulk

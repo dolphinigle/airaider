@@ -80,6 +80,22 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **A gold level costs a little Prestige too, in v6 (point 3023, FT-153):** its card says so.
 
+**Morale teaches building (point 3026, the designer): needs are served by default, so "serve any need" was no step.** The same fault, a step that is done by itself, is out of the Market ("more gold earned than paid"), the thralls ("more Control than Defiance", "serve any need") and winter ("buy something") too.
+
+**"Someone reaches level X" (point 3027, the designer)** in place of "give somebody the Morale their next level asks for". Level 4, about three needs' Morale (v5 `forLevel`: 9), is *Claude's*; so are level 10 for a thrall and in Growing better.
+
+**A better life, and the levels after it (point 3028, the designer):** buy an upgrade for a new good, stop serving a good, someone reaches level 7; then a path of its own, levels 10, 15, 20 (*Claude's:* its name "Rising higher", marked hard). *Claude's:* "Growing better" went, as it ended at level 10 too; its lesson is now in "Looking for a skill".
+
+**The first recruit (point 3029, the designer):** it has "build an inn" (tier I's name in v6 is the Hostel) and "have people worth 8 manpower" in place of "as many people at work as your manpower allows". 8 is *Claude's*: about level 5 in the core table, and two rooms of beds.
+
+**"Let somebody with that skill stay" is out** of "Looking for a skill" (point 3030, the designer).
+
+**Manpower's stretch goal (point 3031, the designer):** 10, 20, 30, 40 manpower. *Claude's:* its name "A bigger company", marked hard; The first recruit's number went from 8 to 6, as 8 stood too near 10. Now 40 paths, 160 points in all.
+
+**Gold and the Market is unlocked when "The first quest" is done (point 3032, the designer),** no longer after Introduction to Production.
+
+**Fortune's stretch goal (point 3035, the designer):** open a 5★ treasure chest, a 5★ recruit, a 5★ relic. *Claude's:* its name "Five stars", in any order, marked hard. Now 41 paths, 163 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
