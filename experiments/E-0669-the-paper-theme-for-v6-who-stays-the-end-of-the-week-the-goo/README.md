@@ -60,4 +60,6 @@ The one paper came out wholly brown: the prompt's "one ink, no colour at all" fo
 
 **Round 5 (point 2921): only the right side is modular.** The designer on the mock: "yea we want it pretty. this one is less pretty than before." The mock stays as the test of the stack; the look is a painting again: `mock/right_plan.py`, `prompts/week-one-3.txt`, `raw/pics/week-one-3.png` (112 s): left and middle as in the liked `week-one-2`, a straight vine without branches, and on the right a cart band, a log band and a forest that stand alone. Waiting for the designer; then the thrall week the same way.
 
+**Round 6 (point 2924):** new pieces as wide as the column (`prompts/thin-*`: 24 to 33 px high at 490 wide; `low-forest`, `low-land`), `mock/thin_plan.py a|b`, `prompts/week-one-4a.txt` (middle grown) and `-4b.txt` (middle loose, like the right).
+
 Not done: the working end-of-week screen (`week.html`) still has its older look, not the accepted picture's sheets and woodcuts; papers for tiers past 20.
