@@ -21,7 +21,7 @@ Read this whole page before a country is begun and again at every step that cost
 A country is about 18 pictures with its deep ground, **$1.29**; name the price and what is attached in one line before each paid step, and wait for the designer's go.
 
 ### 1. The whole land on Codex
-1. Read the country's accepted picture's row in `views.txt` (what it shows) and `lands.txt` (its seasons).
+1. Read the country's accepted picture's row in `views.txt` (what it shows) and `lands.txt` (its seasons). **Every landmark in the row goes into the prompt** (the Jungle's pyramid, the Riverlands' bridge were forgotten once).
 2. Write `prompts/whole-<c>1.txt` from `prompts/whole-taiga6.txt` (155 words). Keep its frame: 2.4 times as wide as high, straight from the side, the ground cut open along the bottom, clear summer day, the far land calm and soft, no buildings, nobody, no animals, no writing. Change only what the land is.
 3. **Say only where the path STARTS, never where it goes (points 3171, 3175; THE PRINCIPLE for every land, point 3188: the road goes down).** The layout that gave the best Gate view, for every country that can take it: a narrow strip of ground at the Gate, the land dropping away behind it, the path straight over the edge. "Winds back over the summit" gave two wrong Mountains; the draft with the starting point alone was picked. The land behind the Gate is said instead ("only a narrow strip of grass, behind which the mountain drops away"). The words: "a slim footpath of packed earth, just wide enough for one person, about one fiftieth of the picture's width, starts at the front edge in the middle, where the fort's gate stood."
 4. Name only plants that are low in nature (heather, daisies, forget-me-nots). Fireweed, lupines, foxgloves and big ferns come out as high as a floor.
@@ -89,6 +89,10 @@ The link to the designer first; then the README's round, the points word for wor
 | Sky showed between forest and mountains | `gapcheck.py` |
 | Fog as one flat veil (point 3163) | Fog by layer: the fort none, front 0.2, middle 0.6, back 0.86, none in the cut earth |
 | Clouds too low (point 3164) | A cloud stands by its foot, 80 to 210 units from the top |
+| A statue, grave or knight far too large (point 3197); the painter makes small things larger whatever the words say | Clear the front, paint the pieces large on a magenta sheet, set them in small by code (`things.py`), one pass to make them belong, `grew.py` |
+| Sun, rays or mist painted into a dark land (point 3198) | Every land in "plain, even daylight from above, no sun, no rays, no mist, no glow"; its mood is in its materials and its own sky in `LANDS`; then `hours.py` on stills of every hour and weather |
+| A pink tint on stone edges and in small windows | `FLOOR=-99 detint.py` for grey stone, plain `detint.py` where there are flowers |
+| A thing stands in two layers and shows twice (the Wasteland's leaning tower) | In the prompt of the layer behind: "belongs to another layer: leave it out completely"; then ask a cheap look at stills with the camera at both ends whether anything appears twice |
 | Haiku asked which is prettier | It cannot tell; it only finds faults. The designer's eye decides |
 
 ## What is attached in step 1 (settled for the Mountains)
@@ -97,5 +101,6 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 ## Where the countries stand
 - **Taiga:** done, four seasons and deep ground, all full size.
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
-- **Plains:** draft B (`raw/pics/whole-plains8.png`, point 3188), in the moving scene as Codex layers `PNfront PNmid PNfar`, cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`; "plains looks good" (point 3193). Next: step 4 (4 pictures, $0.29), on the designer's go.
-- **Wasteland:** dark, battlefield remnants and ruins (point 3194; the magic lands D, E, F and the first A, B, C are dropped). G `whole-wasteG1`, H `whole-wasteH3`, I `whole-wasteI2`, J `whole-wasteJ1` shown, waiting for the pick. Then step 3, with a dark sky of its own in `taiga.js`.
+- **Plains:** summer at full size, accepted (point 3203). Spring, autumn, winter (`PNS PNA PNW`) and the deep ground (`DPU DPS DPA DPW`) are Codex drafts in the scene. Next, on the designer's go: 14 paid pictures, $1.00 (3 wholes from `pseason-*1`, 9 layers, the deep rock from `deep-plains1`, its join). Cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1` (`FULL=1` paid, `FROST=1` winter), then `detint.py`.
+- **Wasteland:** `raw/pics/whole-wasteH15.png`, four layers `WHfront WHclose WHmid WHfar` from `sp-waste-front2 -close2 -mid3 -far2` (`FARLOW=.33 LOW=778`; `FLOOR=-99 detint.py`; `footcheck.py WHclose WHfront fix`). Waiting on the designer; then full size: 5 pictures, $0.36.
+- **Forest** (`whole-forest5`, `8`), **Jungle** (`whole-jungle10`), **Riverlands** (`whole-riverlands4`, `7`): whole drafts shown, waiting for the picks. Then step 3. The Forest's lake and the Riverlands' river need `water` with their own waterlines. The Jungle has rains and a dry season in place of autumn and winter (`lands.txt`).

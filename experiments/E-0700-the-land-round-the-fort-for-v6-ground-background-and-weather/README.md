@@ -321,7 +321,27 @@ The designer: "codex gets my accepted mountains picture". `whole-mountains1`, `w
 
 The Wasteland needs its own dark sky in the scene (the game's sky is drawn by Godot): colours, weather and light to set once a picture is picked.
 
-- **Waiting on the designer:** the Wasteland's pick; the go for the Plains' summer at full size (4 pictures, $0.29).
+
+### Round 38: the Plains' summer at full size; Wasteland H at true sizes, at every hour and in every weather (points 3197, 3198)
+
+"plains go. H is best, we want that concept i think. but the dead knight scale is wrong, pls fix the scales." "also for H do make sure it works with different time of day / weather"
+
+- **The Plains:** 4 paid pictures, $0.29 (`paid-plains-whole`, `-front`, `-mid`, `-far`). 1 px moved, layers up to 5 px of 3840 lower, no gaps, 61 frames a second. A "1.5 persons" for the grass at the left was the cheap look measuring my own yellow ruler.
+- **H's sizes:** the knight sat over 4 persons high, his sword was over 3 long, graves 2. Three ways, one worked:
+  1. Red person figures in the picture as a measure and words (`whole-wasteH4` to `6`): only shrunk part of the way.
+  2. Flat placeholder shapes at the true size (`dummies.py`, H9, H10): the right places, but painted larger than asked, the knight about twice as large.
+  3. **The pieces painted large on a sheet (`wasteH-things1`, `2`), made small by code and set into the cleared land (`things.py`, H11), then one pass to make them belong (H12, H13): kept.** `grew.py`: knight x1.0, pillar, arch, tree x1.0, graves x0.75 to 1.2. H13 is the one.
+- **The light:** H7 cleared the front and took out sun, rays and mist; the picture is in even daylight. The scene has a sky, sun, dusk and weathers of the Wasteland's own (`LANDS.wasteland` in `taiga.js`) and buttons Day, Dusk, Night. `hours.py` (new): between the ruins and the sky there is a step of 22 (night fog) to 79 (day) of 255; at most 1% of the land nearly black.
+- **Magenta that seeped into small openings** is taken off by `detint.py` (new), for the Plains too.
+- **The designer:** "plains look good. wasteland i think need extra level of parallax ... H is almost good" (points 3203, 3204)
+
+### Round 39: the Plains' other seasons, the Wasteland in four layers with ruins in front, Forest, Jungle, Riverlands begun (points 3203 to 3205)
+
+All on Codex, free.
+- **The Plains:** spring, autumn, winter (`pseason-*1`; 0 to 1 px from the summer), 3 layers each (`ps<season>-*1`), the deep ground (`deep-plains1`, join `deep-plains-join2`). The first join had a line (8.3, where the strip ended); `linecheck.py` caught it before anybody saw it; two new takes 4.0. `FROM=835` leaves out the turf edge above the join.
+- **The Wasteland:** two big ruins painted on a sheet (`wasteH-ruins1`, `2`), set in 5 persons high by `things.py`, made to belong (`whole-wasteH15`, all sizes x1.0 by `grew.py`). **Four layers:** mountains .12, far city .3, near ruins .5 (`WHclose`), front 1; the scene takes a fourth picture for any land (`CLOSE` in `taiga.js`). The first cut showed the leaning tower twice (left in the far city) and a dark patch in the near layer; both painted anew (`sp-waste-mid3`, `-close2`).
+- **Forest** A `whole-forest5`, B `whole-forest8`; **Jungle** `whole-jungle10`; **Riverlands** A `whole-riverlands4`, B `whole-riverlands7`. The first takes had grass and ferns a person high and more (only Riverlands 4 passed); mended once or twice ("cut the grass as short as a lawn"). Jungle 9 (0.7) is not shown. Jungle 1, 2 and Riverlands 1, 2 lacked the accepted landmarks (pyramid, waterfall; bridge, castle town) and are not shown.
+- **Waiting on the designer:** the Plains' seasons, the Wasteland, a pick for each new land; the money: Plains' rest 14 pictures $1.00.
 
 ## Next, in an experiment of its own
 

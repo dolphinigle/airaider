@@ -1,0 +1,9 @@
+"""python3 made.py <picture> ...   for each picture the made things in persons, asked three times: the sitting knight, the tallest gravestone near the front, the right tree; and what light is baked in"""
+import sys, re, statistics as st, look as K, scale as S; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
+B = 'Each red bar is exactly as high as a grown person standing on the front edge of this game landscape. '
+Q = {'knight': ((60, 620), B+'How high is the sitting or lying knight, from the ground to the top of the helmet, in persons (0.5, 1, 2 ...)? Answer exactly: n=<n>'), 'sword': ((60, 620), B+'How long is the sword beside the knight, in persons? 0 if none. Answer exactly: n=<n>'), 'graves left': ((0, 760), B+'How high is the tallest gravestone near the front edge, in persons? 0 if none. Answer exactly: n=<n>'), 'graves middle': ((620, 1380), B+'How high is the tallest gravestone near the front edge, in persons? 0 if none. Answer exactly: n=<n>'), 'graves right': ((1572, 2332), B+'How high is the tallest gravestone near the front edge, in persons? 0 if none. Answer exactly: n=<n>'), 'tree right': ((1572, 2332), B+'How high is the leafless tree at the front, in persons? If its top is cut off say how high the visible part is. Answer exactly: n=<n>')}
+L = 'Is a sun, a moon, sunbeams, mist or fog, or a glow painted in this landscape? And are any small red figures left on the ground? Two short sentences.'
+num = lambda f, k: st.median([float((re.search(r'n\s*=\s*([\d.]+)', R[f, k, i].result()) or [0, '99'])[1]) for i in range(3)])
+with T(6) as e:
+    R = {(f, k, i): e.submit(K.L.ask, [S.crop(f, *c)], q) for f in sys.argv[1:] for k, (c, q) in Q.items() for i in range(3)}; G = {f: e.submit(K.L.ask, [Image.open(f).convert('RGB').resize((1944, 810))], L) for f in sys.argv[1:]}
+    for f in sys.argv[1:]: print('==', f.split('/')[-1], ' | '.join(f'{k} {num(f, k)}' for k in Q), '\n  ', G[f].result()[:330], flush=True)

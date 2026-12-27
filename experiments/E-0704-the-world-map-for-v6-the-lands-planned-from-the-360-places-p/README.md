@@ -2,10 +2,10 @@
 id: E-0704
 title: "The world map for v6: the lands planned from the 360 places, painted as a colour woodcut"
 date: 2026-12-27
-status: running
+status: done
 type: lab
 question: "Does a map planned from v6's own places, painted as a colour woodcut, look right as the game's world map?"
-verdict:
+verdict: works, in the sprite style; one painted map of nine kingdoms with 360 places accepted as the game's core map (pt 3208)
 decisions: [D-1103]
 commit:
 ---
@@ -70,10 +70,16 @@ The pilot (`tile.py`: a city's ground grows to hold all its places, the landmark
 
 **Round 17, the 360 places on the painted map** (demo, the page's first tab). `places.py`: landmarks where they were painted (`read/` through `boxes.json` and `warp.py`), each kingdom's plan bent until its landmarks lie on the painted ones, so the 43 lands follow the painting; the 135 ordinary places on free ground that suits them (candidates by code, the choice by Sonnet on the picture: `spots.txt`), coast and river places at the water; every place its own ground (least 1.7, usually 26 square units). `demo.py`: the shapes for the page; `lookd.mjs`: the page check. **Two landmarks had been painted over by the repairs of round 16** (the orcs' forge mountain by the bridge, the goblin cliff by the purple city's wall), and the check of the repairs had not said so, because it was asked about the repairs only. Found by comparing every landmark's box before and after; the forge was painted anew beside the bridge, the cliff kept from the first join (`keep` in `patches.json`). Map: `raw/pics/world-5.png`. *Claude's:* the hall of heroes counts to the jarl's town, where it was painted.
 
-**Round 18, the designer's corrections to the demo (point 3199).** The mouth of the river between the dead land and the elves painted anew as an open funnel (`mouth` in `patches.json`; map now `raw/pics/world-6.png`; no landmark changed). The colour test had taken moonlit blue pines and snowy cliffs for sea along the Wolfkin and Jarldom coasts: the land it missed is listed in `coast.txt`. The cities had been split by distance, so leftovers fell to whichever place was nearest (the aqueduct had 62 square units): Sonnet traced all twelve cities and every place in them on the painting (`cityref.py` makes the close ups, `raw/look-r/ct/BRIEF.md` the order, `ground.py` -> `ground.txt`), and `places.py` puts these outlines before any distance. A spot chosen on the painting now keeps its place and its land comes to it.
+**Round 18, the designer's corrections to the demo (point 3199).** The mouth of the river between the dead land and the elves painted anew as an open funnel (`mouth` in `patches.json`; map now `raw/pics/world-6.png`; no landmark changed). The colour test had taken moonlit blue pines and snowy cliffs for sea along the Wolfkin and Jarldom coasts: the land it missed is listed in `coast.txt`. The cities had been split by distance, so leftovers fell to whichever place was nearest (the aqueduct had 62 square units): Sonnet traced all twelve cities and every place in them on the painting (`cityref.py` makes the close ups, `raw/look-r/ct/BRIEF.md` the order, `ground.py` -> `ground.txt`), and `places.py` puts these outlines before any distance. A spot chosen on the painting now keeps its place and its land comes to it. `cutcheck.py` lists the landmarks whose picture is not their own ground: eleven at sea had lost their island to a place on the mainland, now none. The prison island and the round sea fort are painted overlapping, both whole enough to read (asked the designer).
 
-**NEXT:** 1. The designer looks at the demo. 2. The accepted map goes into `docs/img/concept-art` and `concept-art.md`, with `map.json` and `map.npz` as the places' data. 3. A mock of the map screen.
+**Round 19, one piece and one point a place (point 3202).** 26 places had loose bits of ground on the far side of a neighbour; `places.py` now gives every loose bit, or one that hangs by a thread, to the place beside it (`pieces.py` checks: none left). `demo.py` writes `points.txt`: every place's point, on its own ground, for the quest menu's line from the fort; the page shows the points and a sample line.
+
+**Accepted (point 3208):** "LGTM this will do. save and record."; "this will serve as the game core map." Home: [docs/design/world-map.md](../../docs/design/world-map.md); `final.py` writes the picture and `world-map.json` there. The old plan and list tabs of the page show earlier city assignments.
 
 ## Verdict
 
+A map planned from the game's own places works, painted a kingdom at a time over a blank map of separators in the sprite style and joined along the rivers. What cost the most rounds was the joining (a river painted by both neighbours) and measuring what is painted: ground, coasts and cities have to be read off the finished picture, not kept from the plan.
+
 ## Next
+
+The map screen, in an experiment of its own.

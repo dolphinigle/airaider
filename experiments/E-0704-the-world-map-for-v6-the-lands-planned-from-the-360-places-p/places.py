@@ -124,6 +124,7 @@ for p in free:
     if p in POLY: w_ = win(POLY[p]); d_ = nd.distance_transform_edt(POLY[p][w_]); j = np.unravel_index(d_.argmax(), d_.shape); spots[p] = ((j[1] + w_[1].start) / K, (j[0] + w_[0].start) / K)
 for p in free:   # a coast place stands at the sea, a river place at a river, in its own land, clear of the landmarks and of the others
     if SITE[p] in ('coast', 'river') and p not in POLY: to = ds if SITE[p] == 'coast' else dr; m = np.argwhere((area == LANDOF[p]) & (block > .5))[::3]; P = m[:, ::-1] / K; o_ = np.min([np.hypot(P[:, 0] - x, P[:, 1] - y) for q, (x, y) in spots.items() if q != p and q not in BOX], 0); c_ = np.abs(to[m[:, 0], m[:, 1]] - 1.1) * 2 + .12 * np.hypot(P[:, 0] - spots[p][0], P[:, 1] - spots[p][1]) + 2 * np.clip(2.6 - o_, 0, None); spots[p] = tuple(P[c_.argmin()])
+spots[343] = hand[343] = (31.9, 12.5)   # the salmon river: at its rapids, read off the painting (the colour test does not see this narrow river)
 for p in hand:   # a spot chosen on the painting stays where it is: its land comes to it
     x, y = hand[p]; iy, ix_ = int(y * 10), int(x * 10)
     if p in POLY or area[iy, ix_] == LANDOF[p] or sea[iy, ix_] or own[iy, ix_] != KEYS.index(KING_OF[p]) or LK[area[iy, ix_]] in CITY: continue
@@ -142,9 +143,37 @@ for i in np.unique(area[area >= 0]):
         elif p in BOX: v = BOX[p]; rx, ry = (v[2] - v[0]) / 2, (v[3] - v[1]) / 2; e = np.hypot((x - mid(v)[0]) / rx, (y - mid(v)[1]) / ry); D.append((e - 1) * min(rx, ry))
         else: D.append(np.hypot(x - spots[p][0], y - spots[p][1]) - .9)
     ids[m[:, 0], m[:, 1]] = np.array(ps)[np.argmin(D, 0)] + 1
+gl, _ = nd.label(~sea); inring = np.zeros((H, W), bool)   # a small island under a landmark of the sea belongs to that landmark, not to a place on the mainland
+for p in SEA_OWNER: v = BOX[p]; inring |= ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2 + .2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2 + .2)) ** 2 < 1.15
+cl = np.bincount(gl.ravel()); cl[0] = 1; isle_ = (np.bincount(gl.ravel(), weights=inring.ravel()) / cl > .5)[gl] & ~sea
 for p in SEA_OWNER:
     if p in POLY: ids[ids == p + 1] = 0; ids[POLY[p]] = p + 1; own[POLY[p]] = KEYS.index(SEA_OWNER[p]); continue
-    v = BOX[p]; e = ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2 + .2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2 + .2)) ** 2; ids[(e < 1) & (sea | (ids == 0))] = p + 1; own[(e < 1.2) & sea] = KEYS.index(SEA_OWNER[p])
+    v = BOX[p]; e = ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2 + .2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2 + .2)) ** 2; t = (e < 1) | (isle_ & (e < 1.5))
+    for q, u in BOX.items():   # beside another landmark each keeps the side nearer to its own middle
+        if q != p and u[0] < v[2] + 1 and u[2] > v[0] - 1 and u[1] < v[3] + 1 and u[3] > v[1] - 1: t &= (e < ((xx - mid(u)[0]) / ((u[2] - u[0]) / 2)) ** 2 + ((yy - mid(u)[1]) / ((u[3] - u[1]) / 2)) ** 2)
+    ids[t] = p + 1; own[(e < 1.2) & sea] = KEYS.index(SEA_OWNER[p])
+# every place is one piece: what hangs loose, or only by a thread, goes to the place beside it (inside a city to one of the city), a lone rock to nobody
+town = np.where(np.isin(area, [LK.index(k) for k in TOWNS]), area, -2); atsea = np.isin(ids, [p + 1 for p in SEA_OWNER])
+for turn in range(5):
+    loose = np.zeros((H, W), bool)
+    for i, w_ in enumerate(nd.find_objects(ids, 360)):
+        if w_ is None: continue
+        m = np.pad(ids[w_] == i + 1, 6); t = nd.distance_transform_edt(m) > 4; g, n = nd.label(t if t.any() else m); c = np.bincount(g.ravel()); c[0] = 0; x, y = spots[i]; j = g[int(np.clip(y * 10 - w_[0].start + 6, 0, g.shape[0] - 1)), int(np.clip(x * 10 - w_[1].start + 6, 0, g.shape[1] - 1))]; j = j if j and c[j] > .25 * c.max() else c.argmax()
+        loose[w_] |= (m & (nd.distance_transform_edt(g != j) > 6))[6:-6, 6:-6]
+    g, n = nd.label(loose, np.ones((3, 3))); c = np.bincount(g.ravel()); loose &= (c > 12)[g]
+    print('loose ground', int(loose.sum()))
+    if not loose.any(): break
+    if turn == 4:   # a strip between a city's wall and the river or border goes to the nearest places of its kingdom, whatever they are
+        for k_ in np.unique(own[loose]):
+            l = loose & (own == k_); src = (ids > 0) & ~loose & (own == k_) & ~atsea; ix = nd.distance_transform_edt(~src, return_indices=True)[1]; ids[l] = ids[ix[0], ix[1]][l]; area[l] = np.array([LANDOF.get(p, -1) for p in range(360)])[ids[l] - 1]
+        for i, w_ in enumerate(nd.find_objects(ids, 360)):   # crumbs left over belong to nobody
+            g, n = nd.label(ids[w_] == i + 1); c = np.bincount(g.ravel()); c[0] = 0; ids[w_][(g > 0) & (g != c.argmax())] = 0
+        break
+    for t in np.unique(town[loose]):
+        for k_ in np.unique(own[loose & (town == t)]):
+            l = loose & (town == t) & (own == k_); src = (ids > 0) & ~loose & (town == t) & (own == k_) & ~atsea
+            if src.any(): ix = nd.distance_transform_edt(~src, return_indices=True)[1]; ids[l] = ids[ix[0], ix[1]][l]
+            if t == -2 and src.any(): area[l] = np.array([LANDOF.get(p, -1) for p in range(360)])[ids[l] - 1]
 size = np.bincount(ids.ravel(), minlength=361)[1:] / 100; print('own ground, units²: least', size.min(), 'median', np.median(size).round(1), 'most', size.max(), 'small', [(p, L[p]['name'], LK[LANDOF[p]] if p in LANDOF else 'sea', round(size[p], 1)) for p in range(360) if size[p] < 2])
 print('ordinary places too near a landmark', [(p, L[p]['name'], round(float(block[int(spots[p][1] * 10), int(spots[p][0] * 10)]), 1)) for p in free if block[int(spots[p][1] * 10), int(spots[p][0] * 10)] < .5]); print('ordinary', len(free), 'landmarks', len(BOX))
 np.savez_compressed('raw/plan/map.npz', own=own, area=area, ids=ids, sea=sea); json.dump(dict(spots={p: [round(float(v), 2) for v in s] for p, s in spots.items()}, box={p: [round(float(q), 2) for q in v] for p, v in BOX.items()}, city={k: [round(float(q), 2) for q in v] for k, v in CBOX.items()}, land={p: LK[i] for p, i in LANDOF.items()}, king=KING_OF, cand={LK[i]: [[round(float(v), 1) for v in q] for q in c] for i, c in CAND.items()}, free=free), open('raw/plan/map.json', 'w'))

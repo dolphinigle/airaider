@@ -1255,7 +1255,7 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 | **Salon** | the blueprints received from the factions, of 18: a race search and a T5 building from each of the nine (point 2994; it was favour) | **Characters** (point 2979): every merc and thrall who was ever in the company *(what counts is Claude's reading)* |
 | **Armory** | the different traits met on anyone who was a merc or thrall of the company (point 2994; it was the skills with a 5★ holder), of about 127 | **Traits** (point 2994): every trait met that way |
 | **Port** | the different items acquired, each rarity by itself (point 2995; it was the gold earned), of 105 | **Items** (point 2995): every item acquired, each rarity by itself |
-| **Zoo** | unchanged: Morale or Terror (point 2994: Claude's other ideas overlap with the Colosseum) | none |
+| **Zoo** | unchanged: Morale or Terror (point 2994: Claude's other ideas overlap with the Colosseum) | none; *proposed:* **the Map** (point 3215) |
 
 - **One menu, the Bestiary, with an option for each collection** (point 2979); a building opens its own option. The Guild Hall's and the Salon's bonuses do not read their collections. The designer: "guild hall should unlock the building bestiary. Salon unlock the character bestiary. Neither prestige depends on those. the bestiary itself is one single menu with several options. all notes for v6. -- its fine to be smoe easy some hard. Garden unlocks goods bestiary,a nd garden effect should instead be based on goods you EVER produce. lower the 15% share to 10% in the core balancing table."
 - **The Guild Hall counts epithet conditions, each once however many meet it** (point 2988, the designer: "guild hall should be based on unique epithet conditions youve unlocked on any merc. we're going to add a bunch later"). Today's conditions ([mercs.md](design/mercs.md) "Epithets"): the first skill at level 20 and a skill at 5★, each by skill, and twenty years' service: 21 + 21 + 1 = 43. **More are to be designed for v6;** full means all of them. *Claude's reading:* thralls count too, since they earn epithets, and a condition once met stays counted when its unit leaves. The first of each kind also fires an event: FT-150.
@@ -1347,9 +1347,9 @@ The designer, verbatim: "add todo for v6 that the auto calculation for the quest
 ## FT-158: the Wasteland, the 14th land (D-1103 point 3182)
 
 The designer: "we are adding a new biome: Wasteland." What a land has in v6, to make for it (nothing is made yet):
-- **Events:** 10 that read the fort's land, and 42 more so that every other land has 10 too (point 3187): Volcanic and Taiga 6, Jungle, Tundra and Savanna 5, Desert 4, Riverlands, Hills and Marsh 3, Mountains and Plains 1; Forest and Waterside have theirs. Through events.md's pipeline (idea, four stories, picture): E-0553 `lands.py`.
+- **Events:** 10 that read the fort's land, and 42 more so that every other land has 10 too (point 3187): Volcanic and Taiga 6, Jungle, Tundra and Savanna 5, Desert 4, Riverlands, Hills and Marsh 3, Mountains and Plains 1; Forest and Waterside have theirs. **Written, in the final list** (e5374 to e5425, 2026-12-28); the pictures wait on the designer's yes to their plan (E-0553 README, last section).
 - **The view round the fort:** concept picture, then the painted strips by season, its weathers (E-0700 HOWTO.md, land-and-sky.md).
-- **Settled (point 3181):** the map (the dead land round the closed city and the endless battlefield) and the bonus, Mine +10%, Farm -10%.
+- **Settled (points 3181, 3213: it covers battlefields and old ruins):** the map (the dead land round the closed city and the endless battlefield) and the bonus, Mine +10%, Farm -10%.
 
 ## FT-159: v6: design the epithets
 

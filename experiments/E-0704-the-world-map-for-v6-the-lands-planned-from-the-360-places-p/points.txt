@@ -1,0 +1,361 @@
+place | name | point x,y on the map (0 to 160, 0 to 90); the quest line from the fort ends here
+0 | The robbers' woods | 128.7,28.0
+1 | The toll pass | 57.9,33.2
+2 | The smugglers' caves | 9.1,53.4
+3 | The pirate cove | 15.2,35.0
+4 | The raiders' oasis | 140.5,62.7
+5 | The outlaw ruins | 11.1,45.1
+6 | The thieves' quarter | 146.9,44.3
+7 | The outlaw fort | 12.5,30.2
+8 | The robbed crypt | 91.5,11.4
+9 | The sky pirates' port | 17.3,40.2
+10 | The hunting woods | 16.6,22.3
+11 | The giant bird's nest | 25.3,18.4
+12 | The wolf den | 21.4,19.6
+13 | The river banks | 17.1,29.5
+14 | The canyon lands | 95.1,74.1
+15 | The rat cellars | 45.2,70.7
+16 | The farmstead | 46.0,33.2
+17 | The king's zoo | 20.3,51.6
+18 | The bear temple | 17.8,17.2
+19 | The lost world | 67.6,73.4
+20 | The sunken machines | 50.5,60.4
+21 | The sealed gate | 65.8,25.8
+22 | The dwarf city | 68.6,37.4
+23 | The great dam | 129.2,42.8
+24 | The buried colossus | 118.9,74.9
+25 | The city of gears | 119.6,39.1
+26 | The toymakers' town | 121.8,43.2
+27 | The turret fort | 109.4,42.7
+28 | The wizard's tower | 22.6,38.9
+29 | The great clock | 108.8,37.1
+30 | The standing stones | 33.4,32.8
+31 | The mountain altar | 63.7,47.6
+32 | The temple under the town | 50.0,32.8
+33 | The drowning cove | 13.1,18.2
+34 | The sun pyramid | 118.1,59.1
+35 | The rebuilt temple | 32.7,54.8
+36 | The masked town | 40.2,34.6
+37 | The cult leader's manor | 52.0,33.9
+38 | The red cathedral | 54.3,50.9
+39 | The dream temple | 81.7,70.6
+40 | The burning forest | 140.8,19.4
+41 | The volcano | 68.4,54.5
+42 | The lava caves | 62.4,58.4
+43 | The boiling lake | 93.8,45.4
+44 | The ash waste | 92.2,50.9
+45 | The cursed city | 73.2,52.3
+46 | The possessed town | 80.0,48.0
+47 | The black iron keep | 84.4,54.6
+48 | The summoning temple | 89.5,43.2
+49 | The Abyss | 100.7,45.4
+50 | The dragon nests | 137.8,12.2
+51 | The dragon's peak | 83.5,44.2
+52 | The hoard cavern | 76.9,44.7
+53 | The serpent cove | 23.2,8.0
+54 | The glass desert | 100.5,76.5
+55 | The melted city | 97.6,50.2
+56 | The tribute town | 80.8,46.0
+57 | The dragon's castle | 87.8,48.4
+58 | The golden dragon temple | 71.2,48.0
+59 | The sky isles | 74.8,40.8
+60 | The twisted forest | 142.4,22.8
+61 | The mountain of eyes | 60.4,36.9
+62 | The monster's belly | 41.4,75.8
+63 | The great whirlpool | 6.6,45.6
+64 | The fallen star | 114.2,62.1
+65 | The elder ruins | 40.2,69.8
+66 | The cursed fishing village | 10.6,23.6
+67 | The old asylum | 35.8,25.6
+68 | The forbidden library | 40.8,62.8
+69 | The star islands | 116.3,70.6
+70 | The garden of thralls | 85.3,67.6
+71 | The marble baths | 63.0,16.2
+72 | The velvet dungeon | 68.0,68.1
+73 | The river barges | 130.0,50.5
+74 | The stone face | 104.6,62.7
+75 | The silk ruins | 86.5,70.2
+76 | The smiling town | 62.3,62.7
+77 | The enchanters' mansion | 72.5,61.6
+78 | The hypnotist's temple | 86.8,63.9
+79 | The puppet stage | 79.0,62.8
+80 | The statue garden | 110.2,21.2
+81 | The carved cliffs | 68.6,32.2
+82 | The tomb of traps | 98.4,60.7
+83 | The lighthouse cliffs | 11.8,40.7
+84 | The valley of statues | 114.0,66.7
+85 | The old museum | 130.8,36.6
+86 | The rooftops | 31.2,47.1
+87 | The cliff watchtowers | 11.0,49.4
+88 | The cathedral spires | 47.5,20.1
+89 | The town turned to stone | 102.5,67.2
+90 | The haunted manor | 54.3,8.5
+91 | The lost camp | 69.8,23.4
+92 | The flooded mine | 31.3,30.4
+93 | The ghost ship | 6.0,19.4
+94 | The ghost town | 108.0,68.7
+95 | The plague city | 79.6,27.0
+96 | The misty village | 51.6,17.3
+97 | The haunted castle | 22.0,32.2
+98 | The empty abbey | 57.1,9.2
+99 | The land of the dead | 95.1,14.8
+100 | The war camp in the woods | 144.5,24.4
+101 | The goblin cliff | 60.2,22.5
+102 | The goblin caves | 17.4,77.6
+103 | The ogre bridge | 35.2,36.4
+104 | The wagon camp | 30.1,74.1
+105 | The junk town | 53.8,78.4
+106 | The raided village | 43.9,32.3
+107 | The captured fort | 24.0,80.5
+108 | The looted temple | 33.5,70.0
+109 | The mushroom forest | 56.7,63.2
+110 | The witch woods | 133.6,26.9
+111 | The road of shrines | 59.9,49.4
+112 | The dungeons | 36.7,42.0
+113 | The prison island | 6.9,36.0
+114 | The crusade camp | 39.6,54.4
+115 | The burned wizards' college | 43.2,45.8
+116 | The town on trial | 51.9,32.1
+117 | The witch hunters' fort | 25.4,54.5
+118 | The white cathedral | 27.2,47.5
+119 | The hall of sins | 132.9,34.1
+120 | The webbed forest | 137.6,24.4
+121 | The wasp cliffs | 58.0,44.4
+122 | The spider caves | 131.6,23.8
+123 | The egg beach | 18.4,11.7
+124 | The sandworm desert | 105.0,72.1
+125 | The termite city | 98.9,71.0
+126 | The locust village | 47.9,31.9
+127 | The ant fort | 96.6,59.0
+128 | The moth temple | 145.9,19.8
+129 | The great hive | 62.5,78.2
+130 | The flooded mangroves | 66.1,79.1
+131 | The frozen fjord | 70.7,9.1
+132 | The underground sea | 74.9,79.5
+133 | The mermaid lagoon | 88.7,73.7
+134 | The dried-up sea | 107.8,77.7
+135 | The sunken city | 155.0,40.5
+136 | The harbour town | 155.0,49.5
+137 | The sea fort | 9.6,33.3
+138 | The drowned temple | 77.7,87.5
+139 | The sea floor | 57.1,86.5
+140 | The strangling jungle | 59.3,71.3
+141 | The giant beanstalk | 69.4,42.8
+142 | The mushroom caves | 60.7,65.3
+143 | The lily lake | 132.2,47.6
+144 | The hungry oasis | 111.2,71.6
+145 | The overgrown city | 59.4,75.5
+146 | The wild orchard | 54.2,40.9
+147 | The thorn castle | 105.9,17.9
+148 | The giant greenhouse | 50.1,37.9
+149 | The great flower | 118.7,25.7
+150 | The burial mounds | 58.0,13.6
+151 | The frozen battlefield | 71.1,27.3
+152 | The catacombs | 80.8,23.8
+153 | The shipwreck beach | 8.0,27.0
+154 | The pharaoh's tomb | 113.0,57.6
+155 | The necropolis | 75.1,23.4
+156 | The old graveyard | 90.8,13.9
+157 | The ruined castle | 26.1,38.3
+158 | The crypt | 90.1,16.8
+159 | The river of the dead | 92.8,22.5
+160 | The trappers' woods | 21.4,21.5
+161 | The frozen quarry | 61.3,27.9
+162 | The salt mines | 94.0,62.4
+163 | The galley docks | 139.5,72.0
+164 | The slavers' camp | 112.9,74.6
+165 | The gladiator school | 32.4,73.9
+166 | The slave market | 75.8,66.5
+167 | The thrall prison | 66.5,63.9
+168 | The cage temple | 89.5,68.3
+169 | The demon bazaar | 78.4,50.4
+170 | The slime swamp | 57.6,67.2
+171 | The jelly terraces | 62.4,32.7
+172 | The sewers | 49.1,71.9
+173 | The tide pools | 11.1,15.3
+174 | The tar pits | 30.7,76.7
+175 | The flooded ruins | 44.0,62.3
+176 | The slime town | 54.2,67.3
+177 | The slime castle | 48.9,67.2
+178 | The alchemist's laboratory | 45.2,65.3
+179 | The candy land | 102.6,31.0
+180 | The forest camp | 27.2,26.5
+181 | The border wall | 64.2,8.2
+182 | The siege tunnels | 40.5,43.1
+183 | The river crossing | 124.1,45.6
+184 | The desert fort | 125.8,74.5
+185 | The besieged city | 45.4,56.3
+186 | The occupied town | 38.2,50.8
+187 | The star fort | 52.1,44.5
+188 | The soldiers' abbey | 49.9,48.3
+189 | The endless battlefield | 52.5,55.2
+190 | The sacred grove | 102.1,18.9
+191 | The peak shrine | 64.8,29.9
+192 | The holy grotto | 98.3,28.4
+193 | The holy lake | 125.2,49.8
+194 | The totem plain | 23.7,76.4
+195 | The old gods' shrine | 149.2,53.7
+196 | The festival village | 102.8,21.6
+197 | The beacon tower | 30.9,37.8
+198 | The bell temple | 152.7,56.4
+199 | The spirit tree | 140.3,52.4
+200 | The city of gold | 62.0,73.3
+201 | The mountain herders' village | 67.4,46.8
+202 | The painted caves | 21.1,80.0
+203 | The stilt village | 128.3,46.4
+204 | The cliff city | 100.4,63.9
+205 | The giants' castle | 126.2,32.8
+206 | The longhouse village | 18.6,26.5
+207 | The hillfort | 27.4,34.5
+208 | The ancestor mound | 26.4,31.1
+209 | The ancestors' hunting grounds | 24.6,71.2
+210 | The fairy woods | 102.2,15.6
+211 | The stone portals | 63.4,42.5
+212 | The troll caves | 97.7,29.9
+213 | The swan lake | 116.6,30.6
+214 | The fairy chimneys | 100.5,58.1
+215 | The upside-down castle | 107.8,25.6
+216 | The empty village | 44.8,35.4
+217 | The glass palace | 113.3,25.2
+218 | The wishing well | 122.2,29.4
+219 | The fairy garden | 109.7,30.4
+220 | The black woods | 48.3,14.9
+221 | The ice palace | 69.8,19.0
+222 | The blood cellars | 39.6,29.5
+223 | The misty lake isle | 43.5,15.5
+224 | The desert inn | 106.1,67.6
+225 | The old noble quarter | 54.7,22.3
+226 | The shuttered town | 41.6,22.9
+227 | The vampire's castle | 52.1,12.5
+228 | The dark convent | 56.5,11.4
+229 | The red-moon ballroom | 51.6,25.9
+230 | The night market | 130.5,61.4
+231 | The caravan pass | 57.0,39.9
+232 | The cave of wonders | 144.9,62.6
+233 | The spice harbour | 130.4,73.3
+234 | The genie's palace | 134.6,71.4
+235 | The ruined baths | 146.6,65.8
+236 | The dyers' town | 124.1,66.1
+237 | The auction house | 126.9,70.2
+238 | The great sphinx | 141.2,66.8
+239 | The mirror bazaar | 131.1,66.0
+240 | The silver forest | 101.8,25.8
+241 | The cloud monastery | 60.9,53.9
+242 | The crystal caves | 131.6,31.2
+243 | The island abbey | 7.1,55.6
+244 | The tower to heaven | 109.3,61.2
+245 | The old observatory | 146.8,30.7
+246 | The hanging gardens | 140.7,33.2
+247 | The flying castle | 136.3,35.8
+248 | The temple of light | 141.8,28.4
+249 | The court of heaven | 136.5,30.0
+250 | The dark carnival | 26.9,22.8
+251 | The witches' mountain | 55.5,16.6
+252 | The prison pit | 92.2,55.1
+253 | The canal palaces | 147.1,48.1
+254 | The crossroads | 37.7,66.2
+255 | The ruined opera house | 43.8,27.2
+256 | The gambling house | 125.5,61.4
+257 | The black courthouse | 68.4,70.4
+258 | The temple of contracts | 135.9,62.2
+259 | The city of hell | 77.1,55.8
+260 | The charcoal woods | 75.2,32.5
+261 | The dragon stairs | 95.7,35.3
+262 | The gold vaults | 90.8,39.8
+263 | The iron shipyard | 77.1,36.4
+264 | The ruby mine | 95.6,67.9
+265 | The dragon graveyard | 97.7,40.2
+266 | The goldsmiths' town | 85.2,38.8
+267 | The dragon palace | 88.0,32.5
+268 | The fire temple | 80.5,40.3
+269 | The sun forge | 81.8,33.5
+270 | The bamboo forest | 145.0,56.1
+271 | The fighting monks' temple | 133.3,53.5
+272 | The clay army tomb | 151.3,34.6
+273 | The misty gorge | 152.3,51.5
+274 | The great wall | 120.8,53.2
+275 | The pagoda ruins | 142.8,45.4
+276 | The tea town | 136.9,45.5
+277 | The winter palace | 142.0,41.2
+278 | The blossom temple | 136.4,41.1
+279 | The moon palace | 145.9,36.8
+280 | The lost woods | 131.0,15.2
+281 | The hidden valley | 107.4,14.0
+282 | The dark elf city | 134.3,19.4
+283 | The fountain of youth | 126.9,11.2
+284 | The petrified forest | 114.8,16.7
+285 | The fallen tree city | 113.7,10.1
+286 | The treetop village | 121.7,18.0
+287 | The tree palace | 125.3,20.9
+288 | The unicorn grove | 118.8,13.1
+289 | The forest of four seasons | 116.1,20.9
+290 | The sleeping giants | 108.8,48.6
+291 | The giants' bridge | 114.7,37.6
+292 | The iron foundry | 105.8,45.1
+293 | The stone giant's harbour | 81.9,76.4
+294 | The clay pits | 112.0,34.4
+295 | The labyrinth | 125.4,38.5
+296 | The golem village | 106.7,52.3
+297 | The walking fortress | 117.8,46.9
+298 | The mad doctor's tower | 114.2,42.9
+299 | The giant chessboard | 120.8,35.2
+300 | The rune forest | 60.6,12.9
+301 | The hot springs | 63.6,12.3
+302 | The ice caves | 63.3,10.9
+303 | The longship harbour | 75.8,10.4
+304 | The iceberg sea | 96.5,6.4
+305 | The longship graves | 70.0,14.6
+306 | The brewery town | 89.4,8.0
+307 | The jarl's hall | 85.6,11.1
+308 | The thunder temple | 80.4,13.1
+309 | The hall of heroes | 74.8,13.0
+310 | The great steppe | 19.5,66.1
+311 | The weapon forges | 36.6,62.2
+312 | The war beast caves | 8.5,65.8
+313 | The war rafts | 20.7,69.2
+314 | The boar racetrack | 19.2,62.4
+315 | The old colosseum | 32.8,65.5
+316 | The rolling town | 13.9,68.1
+317 | The orc fortress | 25.6,64.3
+318 | The drum temple | 18.5,73.2
+319 | The mountain of skulls | 12.4,62.2
+320 | Skull island | 70.0,84.6
+321 | The waterfall cliffs | 75.2,73.9
+322 | The blue grotto | 69.9,79.0
+323 | The great warship | 98.7,87.0
+324 | Treasure island | 63.4,87.0
+325 | The jungle temple | 61.8,68.9
+326 | The boat town | 77.1,82.4
+327 | The prince's palace | 90.1,81.3
+328 | The sea god's temple | 99.8,79.7
+329 | The turtle island | 107.6,85.7
+330 | The king's forest | 22.1,57.9
+331 | The princess's tower | 33.5,48.0
+332 | The secret passages | 34.3,41.7
+333 | The lake castle | 18.8,46.7
+334 | The windmill plain | 41.2,39.2
+335 | The old aqueduct | 33.0,43.8
+336 | The tournament town | 14.4,52.8
+337 | The white castle | 37.8,46.1
+338 | The field of swords | 17.6,55.0
+339 | The storybook land | 25.2,42.5
+340 | The snowy pines | 27.9,16.1
+341 | The hawk cliffs | 39.2,7.6
+342 | The winter dens | 38.6,16.3
+343 | The salmon river | 31.9,12.5
+344 | The mammoth plains | 33.3,16.7
+345 | The wolf gate | 44.6,10.0
+346 | The tribes' gathering | 26.8,11.9
+347 | The tusk fort | 38.2,13.1
+348 | The howling rock | 56.9,6.4
+349 | The moonlit forest | 33.6,10.3
+350 | The scarecrow fields | 98.7,18.2
+351 | The snowed-in inn | 64.9,19.8
+352 | The cold morgue | 78.8,20.4
+353 | The witch's swamp | 55.5,73.4
+354 | The plague pits | 88.7,27.3
+355 | The dead village | 91.0,28.5
+356 | The old hospital | 81.6,20.9
+357 | The necromancer's tower | 76.0,17.6
+358 | The boarded-up church | 84.8,17.1
+359 | The endless street | 85.4,24.3
