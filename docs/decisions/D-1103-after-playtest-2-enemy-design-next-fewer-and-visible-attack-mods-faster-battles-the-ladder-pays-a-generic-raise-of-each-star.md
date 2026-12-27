@@ -6303,3 +6303,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3172. **The Mountains have snow in summer too (2026-12-28, the designer).** "just note that this is summer, theres still nsow in summer because mountains". So the old snow on the summit stays in summer, and winter needs clearly more.
 
 3173. **Tier 3 is accepted; its classroom keeps the painted boards (2026-12-28, the designer, on E-0691 round 47).** "the harsh obedience alssorom, the previous one is bette.r just CHANGE the paintings to paintsinfs of restraints instead of apples adn the likes", then "rest is good". Done: the earlier picture with its four boards painted over (round 48). Tier 4 started: its rows gone through, ten rooms drawn, waiting for their look.
+
+3177. **The Great Hall: big windows, a large table, lots of chairs (2026-12-28, the designer, on E-0691 round 48).** "the great hall concept is bad. it should have big windows at end and lots of chairs and a large table." Drawn again above and below ground (round 49).
