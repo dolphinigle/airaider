@@ -150,3 +150,14 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **What works:** the fed picture has an empty round on the floor where the big thing stands (from the row's `clear` span), and the prompt says both halves, written by `floor()`: the people's floor stays empty; the big thing stands on the round with floor behind it, other things close around it. The iron smithy's forge went from its base at about 80% of the picture's height to 90%, floor behind and beside it. The foundry's forge moved from the back wall to the middle of the floor (*Claude's*, from "in the center").
 - **Doors:** the size line's own example ("a door is a little taller than they are") was drawing them, then "a tall cupboard" drew a cupboard like a door; it now names a table only. The prompt says the way in is from our side and the room has no doors; a row's optional `doors` names those that make sense. None in the four.
 - 21 of 24 places open as drawn, the usual two and the decoration in all four; the rest are spare workers overlapping things. At tier 4 the round came out as an ornate rug; it looks meant.
+
+### Round 10: the forge at the back, and the rows of all 53 buildings (points 2930, 2931)
+
+**The rows, for the designer to read before any drawing:** https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT (slug `ce0f077a-b1d6-4bb6-a6cd-4e89aaf702c6`). The smithy page has the Foundry's new picture (forge against the back wall; six of six places open, no doors).
+
+- **`layouts.txt`** is the source (208 rows; place and size codes are explained at its top), `rows.py` joins it with E-0648's names, moods and small things and prints the counts, `rowspage.py <out>` builds the page, `pageshot.mjs` checks it. The Smithy's four rows stay in `table.txt`.
+- **Places** (212 rooms, the main thing): middle 38, right 38, left 36, across the back 28, back wall 27, back left 18, back right 15, both sides 8, filling the back 4 (the Gate). No building but the Gate has it in one place at all four tiers.
+- **Sizes:** a quarter 28, a third 68, half 69, nearly the whole width 11; the other 36 lie across the back or on both sides. 82 rise past the top.
+- **The Gate:** one huge open gate up past the top edge, a worker on each side, nothing else.
+- The prompt says the round only marks the spot: the thing may be wider and reach out of the top. Not drawn yet with that line, nor with a size. The first Foundry at the back came with a painted bust; the prompt now names it among what to leave out.
+- **Still to do before drawing:** `one_room.py` reads the Smithy only. The other rows need `clear`, the round and the five places made from place, size and each sprite's real width; with a thing of half the room or more, the three extra people of a full room stand in front of it (*Claude's*). Then one picture first. Underground versions after.
