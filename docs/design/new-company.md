@@ -109,6 +109,11 @@ Everything is filled in when it opens; one click begins (2925).
 
 The designer's first words (2026-11-17): "scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too"
 
+### The opening story (2946)
+
+- **One popup over the fort when the first week opens: a picture and a short text that makes the player want to begin,** as RimWorld's first text does. No sequence, no pages.
+- *Claude's, to be judged:* it is written by hand, one per scenario, with the company's and the companions' names set in, and says what happened to you, what you have left and what you want; no AI. Nobody's face shows on the picture, so it fits whoever was rolled. Three versions are drawn (E-0694 `prompts/intro-*.txt`).
+
 ## For the concept art (next)
 
 - **Steps, then a page to confirm** (point 2941; page tab "Concept art", E-0694): the story and how hard (2A), you by rolling (3B) or from scratch (4B), companions (5A), home (6A), name and flag (7A, Claude's pick: "whichever works"), and last everything looked over with Begin (1B, no dice, a ribbon "Your avatar" on the player's own card, 2943). Picked, not yet accepted as finished; 4B's interface is being worked out as a clickable mock, then each is painted whole ([art-on-paper.md](art-on-paper.md)).

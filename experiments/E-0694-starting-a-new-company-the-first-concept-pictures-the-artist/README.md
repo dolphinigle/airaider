@@ -26,6 +26,8 @@ Page: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX. All 15 drew at the firs
 
 **Round 3 (point 2943).** `start-scene-4`: a ribbon "Your avatar" with the crown of the icon set. Three title screens, `title-fort`, `title-folk` (`-2`, `-3`: two figures made older), `title-print`; prompts name the game's name, five choices and the last game on a card.
 
+**Round 4 (point 2946).** The title screen is `title-print` (picked). The last page redrawn as paper and woodcut, `start-print` (`-2`: the flag blue and gold); a cheap reader found it the one page apart from the set. `flag-paper-3`: emblems, pots and die as woodcuts. The opening story: `intro-misfits`, `intro-paid`, `intro-captain`, texts Claude's.
+
 ## Verdict
 
 ## Next

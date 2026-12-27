@@ -253,7 +253,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Opening story | Why the company wants a name |  | FT-004; not designed |  |
+| **To do** | Opening story | Why the company wants a name |  | A popup with a picture and a few lines (point 2946); being drawn, E-0694 |  |
 | **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
 | **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |
