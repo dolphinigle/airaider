@@ -4,14 +4,14 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 53 | 16 | 75 | 8 | 10 | 14 | 176 |
+| 51 | 16 | 78 | 8 | 9 | 14 | 176 |
 
 ## Starting the game
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options |  | v5 has no art here, only words. Being drawn, E-0694 (point 2943) | shell.tsx:551 |
-| **To do** | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin |  | TODO, KEY (pt 2879), NEXT: the system is accepted (pt 2925), docs/design/new-company.md "For the concept art". v5 has only name and difficulty | shell.tsx:579 |
+| Done | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options | `screens/title.jpg` | Accepted (pt 2954, E-0694) | shell.tsx:551 |
+| Done | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin | `screens/start-1-story.jpg` and 7 more | Accepted (pt 2954, E-0694); from scratch: the clickable mock decides | shell.tsx:579 |
 | **To do** | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers |  | Serves save, load, settings and all small questions (pt 2567) | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
 | Needs none | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty |  | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
 | **To do** | Goals at the top right | The goal now, what it asks, ticked when done; the next one |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip. KEY (pt 2879) | common.tsx:70 |
@@ -253,7 +253,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Opening story | Why the company wants a name |  | A popup with a picture and a few lines (point 2946); being drawn, E-0694 |  |
+| Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
 | **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
 | **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |

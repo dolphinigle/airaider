@@ -53,6 +53,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: Jobs, its other states (6)**: the list opened to three columns, the cards hidden, two rows of cards, somebody picked up, a building pressed, a free place pressed | `screens/jobs-2-list-opened.jpg` to `jobs-7-free-place.jpg` | pt 2864 (pt 2853) | the same, `prompts/page-jobs-2, 3, 4, 6, 7, 8.txt` | the same page |
 | **The fort's animations (4)**, a painted storyboard of six frames each: a new place on top and its roofs, a building moved, a new building, a place dug underground | `screens/build-anim-1-new-place.jpg`, `build-anim-2-move.jpg`, `build-anim-3-new-building.jpg`, `build-anim-4-dig.jpg` | pt 2828 (pts 2823, 2826) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md) rounds 13 to 15, `mock/boards.py` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), the four Animation tabs, playable |
 | **Screens: the Build layer and Decorate (2)**, over the bare tier 1 fort: the shelf of signs with a building picked; the chest of decorations with one in hand | `screens/build-3-layer.jpg`, `screens/build-4-decorate.jpg` | pt 2835 (pts 2794, 2795, 2833) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md) rounds 16 to 18, `prompts/page-build-*.txt`, `page-deco-*.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), playable: Build layer, A building picked, Decorate |
+| **Screens: the title screen (1); a new company (7) and its opening story (1)** | `screens/title.jpg`, `screens/start-1..8-*.jpg` | pt 2954 (pts 2928, 2941, 2943, 2946, 2952) | [E-0694](../../experiments/E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/README.md), `prompts/*.txt` | [Starting a new company](https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX), with creating from scratch to click |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -436,6 +437,26 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The goods column** lists only what the bought toggles take, the shortest-lived first; a good pressed lights its rooms.
 - **A room pressed:** its toggles large in the goods column's place, every strength, what each takes a week, what is left; one not bought is bought there.
 - **A card from the row** can be dropped into a room here too.
+
+### The title screen, a new company and its opening story: notes for the v6 implementor
+
+![The title screen](../img/concept-art/screens/title.jpg)
+
+| Picture | What it shows |
+|---|---|
+| ![The story and how hard](../img/concept-art/screens/start-1-story.jpg) `screens/start-1-story.jpg` | The story and how hard |
+| ![You](../img/concept-art/screens/start-2-roll.jpg) `screens/start-2-roll.jpg` | You: roll |
+| ![You](../img/concept-art/screens/start-3-create.jpg) `screens/start-3-create.jpg` | You: create from scratch. The idea only: its interface is the clickable mock |
+| ![The companions](../img/concept-art/screens/start-4-companions.jpg) `screens/start-4-companions.jpg` | The companions, with every fact |
+| ![Home on the map](../img/concept-art/screens/start-5-home.jpg) `screens/start-5-home.jpg` | Home on the map, a colour woodcut |
+| ![Name and flag](../img/concept-art/screens/start-6-flag.jpg) `screens/start-6-flag.jpg` | Name and flag |
+| ![Look it over and begin](../img/concept-art/screens/start-7-begin.jpg) `screens/start-7-begin.jpg` | Look it over and begin: no dice, a ribbon marks your avatar |
+| ![The opening story](../img/concept-art/screens/start-8-opening-story.jpg) `screens/start-8-opening-story.jpg` | The opening story, a popup when the first week opens |
+
+- **The rules are in [new-company.md](new-company.md):** steps, then a last page to confirm (2941). The story's text stands there too.
+- **Creating from scratch: the mock decides** (the page's tab "Create: click it"; E-0694 `mock/`), the painting shows only the idea (2954: "create from scratch is whatever").
+- **People stand on cards with their own background,** never cut out (2941). **The player's own merc wears the ribbon "Your avatar"** (2943).
+- **The opening story's three travellers are seen from behind,** so they fit whoever was rolled *(Claude's)*.
 
 ### The fort's animations: notes for the v6 implementor
 
@@ -846,7 +867,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**The key screens still missing, in order (pt 2879):** (1) ~~End the week?, with the Week plan merged into it~~ done (pt 2899), and the report after it, with and without thralls (pts 2932, 2944); (2) the panorama round the fort: one country in four seasons and two or three others, the rest as instructions; (3) the goals, at the top right and their page; (4) battle items: one for a merc, and the Arsenal; (5) talking with a unit; (6) tickets waiting; (7) the side quest's window, from E-0641's mock; (8) the quest moments, one storyboard: a merc goes down, a failed check, "Quest complete"; (9) **a new company, NEXT:** its system is accepted (pt 2925), see [new-company.md](new-company.md), "For the concept art". **Now too: the title screen** (pt 2943, E-0694). **Later:** the company history. The rest of the [directory](concept-art-directory.md) is minor.
+**The key screens still missing, in order (pt 2879):** (1) ~~End the week?, with the Week plan merged into it~~ done (pt 2899), and the report after it, with and without thralls (pts 2932, 2944); (2) the panorama round the fort: one country in four seasons and two or three others, the rest as instructions; (3) the goals, at the top right and their page; (4) battle items: one for a merc, and the Arsenal; (5) talking with a unit; (6) tickets waiting; (7) the side quest's window, from E-0641's mock; (8) the quest moments, one storyboard: a merc goes down, a failed check, "Quest complete"; (9) ~~a new company, the title screen and the opening story~~ done (pt 2954, E-0694). **Later:** the company history. The rest of the [directory](concept-art-directory.md) is minor.
 
 **Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2365) and the page where the player decides who stays (pt 2332) are accepted. So is the relic page (pt 2351, E-0657). So is the lootbox (E-0647), opened by hand, one at a time (pt 2366): accepted (pts 2379, 2381). So are loot on cards everywhere and the rarity colours on the quest screens (pt 2386, E-0661). So are the Prestige screens (pt 2403, E-0662). So is a unit's own page (pt 2486, E-0663). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw: the [directory](concept-art-directory.md) has the whole list;** here only the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
