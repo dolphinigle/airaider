@@ -113,7 +113,7 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 - **Gender (one):** flavor only (D-0298).
 - **Background (one, after the skills; D-1103 point 1628):** no gameplay effect. The engine offers four backgrounds that suit the merc's best skill (its highest star; then the skills within 1★ of it, three at most; then the rest), one that suits two of them likelier; one merc in ten is offered four that suit none of them. The recruit call picks one and writes the exact trade it is shown as (Laborer → Quarryman); with the AI off the engine's first stands. 38 backgrounds, three or more a skill (`BACKGROUNDS`, data/content.ts).
 - **Style (one per combat skill, so 0 to 2):** how the merc fights with that class ("Polearm", "Bow", "Fire", "Holy"; lists in [combat.md](combat.md)). No effect of its own yet (D-0584). Tied to its class: a merc is never dealt the same style name twice (D-0585). The fighting skill's style is dealt three and the fight call picks one; its skin is the exact weapon or school the AI names ("halberd"), shown as a background's skin is. The second skill's style is the engine's pick at the roll (its background's hint first), with no skin. The fighting style is listed first. A captive buyer never asks for a style (Claude's reading).
-- **Body (0–2 at 70 / 27 / 3%, sketch), one per axis** (D-0298):
+- **Body (0–2 at 70 / 27 / 3%, sketch; v6: up to three, D-1103 point 2914, [new-company.md](new-company.md)), one per axis** (D-0298):
 
   | Axis | One end | Other end |
   |---|---|---|
