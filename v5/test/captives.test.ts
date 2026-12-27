@@ -104,7 +104,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     expect(k.tally.keep).toBe(1);
   });
 
-  it('a captive costs nothing and holds no Job: no wage, no idle flag, never in an assign choice; every Job refuses it (thrall-only ones too)', () => {
+  it('a captive costs nothing and holds no Job: no wage, no idle flag, never in an assign choice; every Job refuses it', () => {
     const s = yard();
     const c = pen(s, 3);
     const gold = week(s).s.gold, without = clone(s);
@@ -112,7 +112,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     expect(gold).toBe(week(without).s.gold); // no wage, no upkeep
     expect(idleUnits(s)).not.toContain(c.id);
     for (const [b, jobs] of Object.entries(JOBS)) for (const j of jobs) expect(canWork(c, j), `${b}/${j.name}`).toBe(false);
-    expect(JOBS.Colosseum!.find(j => j.name === 'Gladiator')!.who).toBe('thrall');
+    expect(JOBS.Colosseum!.find(j => j.name === 'Gladiator')!.who).toBe('any'); // D-1103 point 2874
     expect(JOBS[PIT]!.map(j => j.name)).toEqual(['Trainer']); // D-1096 point 22: no Trainee Job
     expect(JOBS['Torture Chamber']!.find(j => j.name === 'Torturer')!.who).toBe('merc');
     s.base.buildings.Colosseum = makeBuilding('Colosseum');

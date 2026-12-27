@@ -20,7 +20,7 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 | What worked, what didn't, what's still open (lessons across tests) | [findings.md](findings.md) | one cited bullet per lesson | rewritten as evidence changes; every finished experiment must be cited |
 | The goods ledger: every good, where it is made, its recipes and who consumes it (built from D-0299, D-0300, D-0301; until they are accepted it is a working view, not the spec) | [production-chains.html](production-chains.html), published at claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq | interactive page | rewritten with each goods ruling |
 | The inventory system: consumables, their rarity tiers and where each drops (the designer's key reference with the goods ledger, 2026-11-19) | [design/inventory-system.artifact.html](design/inventory-system.artifact.html), published at claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd | interactive page | rewritten with each inventory ruling |
-| The research screen mock: the Prestige research tree and each building's own tree (built from D-0292, D-0300, D-0303, D-0307; a mock, not the spec) | [research-mock.html](research-mock.html), published at claude.ai/artifact/Hfuo9RdbQRkyz3jCXAkiep | interactive page | rewritten with each research ruling |
+| The research screen mock: the Prestige research tree and each building's own tree (built from D-0292, D-0300, D-0303, D-0307; a mock, not the spec) | [research-mock.html](research-mock.html), published at claude.ai/artifact/EwSPXmBASDRhNy9UtAroJs | interactive page | rewritten with each research ruling |
 | The v5 acceptance digest: each proposed v5 decision reduced to what it rules now, and Claude's unruled drafts as numbered questions (2026-11-01) | [v5-digest.html](v5-digest.html), published at claude.ai/artifact/PsMSRta6oMkZbay5sbBHrA | interactive page | replaced once the designer has ruled |
 | The UI mock: v5's 15 screens and the weekly path (D-0320), the GUI's visual target; its images (mock heroes, foes, building sheets) are in [img/](img/) | [ui-mock.html](ui-mock.html), published at claude.ai/artifact/Go5S8KKqys9GzEgaSt8gAv | interactive page | the repo copy is the source; republish with its `img/` files |
 | The particle system: the particle types, the vision read once per image and the renderer, shared by rooms, curios, sprites and buildings (D-1103 points 228-231) | [design/particles.artifact.html](design/particles.artifact.html) (source: `particles.page.html` + `v5/src/web/stage/particles.js`, the one source the game draws with, built by `tools/build-particles-page.py`; the read: `tools/particles-read.mjs`), published at claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL | interactive page | rewritten with each particle ruling |
@@ -60,7 +60,7 @@ Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page wit
 | Quest Rework | [R8vjg8Nqgz79xNqdFC8QYB](https://claude.ai/artifact/R8vjg8Nqgz79xNqdFC8QYB) | design/quest-rework.artifact.html |
 | Loot Catalogue | [VdGhCdUWc6PUMQniHyZ3b4](https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4) | design/loot-catalogue.artifact.html |
 | Inventory System | [GEYcpE5DyhhJgc5nnpkxHd](https://claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd) | design/inventory-system.artifact.html |
-| Prestige ladder | [B6kPRT6k6rLGPeX2Roezpg](https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg) | design/prestige-ladder.artifact.html |
+| Prestige ladder | [HUA39j3zZ42P8MnWPbVQB5](https://claude.ai/artifact/HUA39j3zZ42P8MnWPbVQB5) | design/prestige-ladder.artifact.html |
 | Unit Effects System | [TNVFvjzDNunAumXZtJTQWR](https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR) | design/unit-effects-system.artifact.html |
 | Unit Effects | [FaG48FXj9XuNG9ZTHj7ajj](https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj) | design/unit-effects.artifact.html |
 | Particle System | [LihtHssQDyXZNB1XMSwJkL](https://claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL) | design/particles.page.html |
@@ -71,7 +71,7 @@ Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page wit
 | Page | Link | Source |
 |---|---|---|
 | Airaider Production Chains | [Lvj5kjWmbtN85Yg2YMHoZq](https://claude.ai/artifact/Lvj5kjWmbtN85Yg2YMHoZq) | production-chains.html |
-| Prestige Research Mock | [Hfuo9RdbQRkyz3jCXAkiep](https://claude.ai/artifact/Hfuo9RdbQRkyz3jCXAkiep) | research-mock.html |
+| Prestige Research Mock | [EwSPXmBASDRhNy9UtAroJs](https://claude.ai/artifact/EwSPXmBASDRhNy9UtAroJs) | research-mock.html |
 | v5 Screen Map (UI mock) | [Go5S8KKqys9GzEgaSt8gAv](https://claude.ai/artifact/Go5S8KKqys9GzEgaSt8gAv) | ui-mock.html |
 | v5 acceptance digest | [PsMSRta6oMkZbay5sbBHrA](https://claude.ai/artifact/PsMSRta6oMkZbay5sbBHrA) | v5-digest.html |
 | Loot System | [VwrCiT7wv5emkjL8F9FFcV](https://claude.ai/artifact/VwrCiT7wv5emkjL8F9FFcV) | cited in design/loot-and-values-plan.md |

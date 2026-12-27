@@ -265,7 +265,7 @@ const avenueWeight = (b: string): number => { const k = AVENUE_OF[b]; return k ?
 export function setIgnoreOptional(on: boolean): void { HABITS.ignoreOptional = on; }
 /**
  * BT-011 (D-0428 item 9): what a player ignoring the pens never researches, builds or upgrades: the Captives group (cells, pens, dreads),
- * the Training Pit (thrall XP and captive lessons) and a building whose every worker Job takes thralls only (the Colosseum's Gladiator).
+ * the Training Pit (thrall XP and captive lessons) and a building whose every worker Job takes thralls only (none since the Colosseum's Gladiator takes mercs too, D-1103 point 2874).
  */
 const captivesOnly = (b: string): boolean => category(b) === 'Captives' || b === PIT || ((JOBS[b] ?? []).some(j => j.kind === 'worker') && (JOBS[b] ?? []).filter(j => j.kind === 'worker').every(j => j.who === 'thrall'));
 const ignored = (b: string): boolean => HABITS.ignoreOptional && captivesOnly(b);

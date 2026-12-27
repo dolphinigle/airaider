@@ -1,0 +1,6 @@
+// node look.mjs -> raw/shots/page-N.png: the page in pieces, and what fails to load or sticks out
+import fs from 'fs'; import path from 'path'; const X = path.resolve('..'), { chromium } = await import(path.join(X, fs.readdirSync(X).find(d => d.startsWith('E-0674-'))) + '/browser.mjs')
+const b = await chromium.launch({ args: ['--allow-file-access-from-files'], executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), p = await b.newPage({ viewport: { width: 1280, height: 1100 } }); fs.mkdirSync('raw/shots', { recursive: true })
+await p.goto('file:///mnt/work/airaider/airaider-splash/pages/woodcuts/index.html'); await p.waitForTimeout(1200)
+console.log(await p.evaluate(() => [document.documentElement.scrollHeight, document.documentElement.scrollWidth, [...document.images].filter(i => !i.naturalWidth).map(i => i.src), [...document.querySelectorAll('.sheet')].map(e => e.scrollHeight - e.clientHeight).concat([...document.querySelectorAll('.scroll:has(.shapes)')].map(e => e.scrollWidth - e.clientWidth))]))
+const h = await p.evaluate(() => document.documentElement.scrollHeight); for (let i = 0; i * 1100 < h; i++) { await p.evaluate(y => scrollTo(0, y), i * 1100); await p.waitForTimeout(120); await p.screenshot({ path: `raw/shots/page-${i + 1}.png` }) } await b.close()

@@ -155,8 +155,10 @@ class Run:
         for v, ks in keys.items():
             c = collections.Counter(r['k'] for r in s.rows[v])
             for k in ks:
+                no = {r['t'] for r in s.out.get((v, k), []) if r['why'].startswith('reader')}  # failed by the reader once: never back
                 for r in s.out.get((v, k), []):
                     if c[k] >= L.wants(k): break
+                    if r['t'] in no: continue
                     if not r['why'].startswith('everybody says') or s.jokes.full(r['t'], k, v) or s.near.add(r['t'], k, v): continue
                     s.jokes.add(r['t'], k, v); q = dict(k=k, t=r['t']); s.rows[v].append(q); c[k] += 1; n += 1
                     if not dry: s.log(f'{slug(v)}.jsonl', q)

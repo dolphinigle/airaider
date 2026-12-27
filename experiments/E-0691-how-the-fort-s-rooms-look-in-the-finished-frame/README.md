@@ -1,0 +1,88 @@
+---
+id: E-0691
+title: How the fort's rooms look in the finished frame
+date: 2026-12-27
+status: running           # planned | running | done | abandoned
+type: sim                 # sim | playtest | lab | judge | research
+question: How should every room of the fort be drawn, so that it looks right inside the finished frame, zoomed out and zoomed in?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+# E-0691: how the fort's rooms look in the finished frame
+
+## START HERE (written before anything is designed or drawn)
+
+**The task** (the designer, D-1103 point 2882): design how the rooms should look, based on the finished frame. The frame comes first on purpose, "so we dont make the room wrong again" (point 2655). Nothing is drawn yet; the first thing to show is a proposal and a few samples in the frame, not a bulk run.
+
+**Read, in this order:** [place-art.md](../../docs/design/place-art.md) (Writing a room's prompt, Principles, The six tiers), [scene-art.md](../../docs/design/scene-art.md) ("For the rooms, when they are redone", the layers), [art.md](../../docs/design/art.md) 2 and 5, [concept-art.md](../../docs/design/concept-art.md) section 2, [tables.md](../../docs/design/tables.md) before any table; then look at the concept pictures `docs/img/concept-art/hold/tiers/fort-T1..T6.jpg` and `hold/rooms/`, and at the frame, https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z.
+
+### Settled by the designer
+- **Shape and size:** 6:3, drawn on Codex at 1774 x 887 (points 2657, 2676). In the page a room is 1440 x 720.
+- **People:** two in a room is usual, one and five must look right too (2651, 2657). The tallest person is 60 to 70% of the room's height (2767).
+- **Style:** "it should be richly detailed but redrawn" (2779); the rooms follow the roofs, "i cana make the room art fits there istaed, because the room arts arent that great i think" (2775). The roofs' style is the sprite style, the rendering line of `v5/src/unitart/sprite-prompt.json`. This replaces big and bold (2652, 2660).
+- **It must look good zoomed out and zoomed in** (2647). Contrast was the main fault of the first tries, then everything brown (2640); the colours are asked for in the prompt, never darkened by hand (2647). A room stands darker than its frame, the whole room, and the highlights and shadows on its edges stay (2655, 2660; code does this on the page, "Dark").
+- **What each room is:** 53 buildings, six tiers of names and concepts, final ([place-rooms.md](../../docs/design/place-rooms.md), E-0648 `tiers.txt`); one short prompt a room, never overspecified (2251); a room is a place, not an event; background people few, small and not noticeable; at most one foreground item, in five rooms (2299).
+- **No ceiling** (2301) and no beams in the frame either (2772). Windows and the outdoors are flat magenta (2498). No tier 5 or 6 room yet: tier 4's picture stands in (2444).
+- **How a tier's things are drawn** (2824): from that tier's own concept picture, never from an earlier picture of ours; everything of a tier in one art style.
+
+### What the frame now does to a room (from the page and its rules)
+- The walls beside it are light and one material a tier: honey logs, brown fieldstone, grey blocks, white brick, white marble with gold, pale stone with emerald. The room must stand off from all of that.
+- The walkway crosses its foot and a railing 94 of 720 high stands in front; there are walkers on it. Stairs stand before the wall between two rooms and cover its sides a little.
+- Nothing hangs into it from above.
+
+### Does not fit together yet: settle these first
+1. **Colour.** place-art.md says no colour is assigned to a room (2213); E-0674's accepted look gave each room a dark wall colour of its own in the prompt (`styles.py` `WALL`: slate blue, wine red, indigo), "away from the facade's honey brown". With white frames from tier 4 on, that may need another answer.
+2. **Never dark** (2333) against darker rooms behind the frame (2640, 2660). *Claude's reading:* paint them clear and vibrant, let the game shade them.
+3. **Style against size.** Rich detail reads well close up, big and bold read well from far. The sprite style has three trials only (smithy, cookhouse, mage's study; the page's "Second floor's style").
+4. **Tier 4's rooms inside the white and gold frames of tiers 5 and 6:** never looked at.
+5. **The tier 1 rooms already drawn** (E-0648 `raw/final`, 66 above and 55 below the ground, some of them variants, 16:9, accepted at 2616) are placeholders by point 2652; keep none, some or all is the designer's call.
+6. **The pages to correct after the answers:** place-art.md and scene-art.md still speak of 16:9 bays and Clean Cel B for rooms.
+
+### Tools
+- **See rooms in the frame:** `python3 fill.py <folder of pictures> --out <folder>` in E-0674 (a picture is named for its room, `smithy.png`, `prison-below.png`), or drop a picture on a room on the page. Tested with the finished frame on 2026-12-27 (`fillcheck.mjs`).
+- **Draw:** E-0674 `queue.sh`, `draw.sh` (Codex, six at a time, about 70 s each); the words of the trials in `prompts/wide/`, made by `styles.py`, `wide.py` (who stands where).
+- **Look:** Haiku reads pictures (concept art excepted); `neark.py`, `nearby.mjs`, `light.py`. Browser checks and heavy steps through `./heavy.sh`.
+
+### How to begin (*Claude's proposal*)
+Look at the concept pictures and at the trials in the frame; answer the six points above in one short proposal; then one room, drawn once, shown in the frame of tiers 1 to 4 at both zooms; then three very different rooms; bulk only on the designer's word.
+
+## Result
+
+### Round 1: eight art styles inside the blank frame, tiers 1 and 4 (D-1103 point 2884; 2026-12-27)
+
+**Page: https://claude.ai/artifact/X327uzXcrbxPqZs4SZVTsv** (the designer picked "Like the roofs", the sprite style: point 2890). The real frame, twelve rooms painted behind it, style, tier and one worker switched on it, zoom from far out to one room; under it the artist's own paintings.
+
+**How it was made**
+- The artist gets the finished frame with flat grey rooms, half a fort at a time, six rooms (`scaf.mjs`, 1536 x 1028: a room is 595 x 297). Stairs, rails and lanterns are left out and laid back by the page. 32 pictures kept, Codex, about 90 s each, six at once.
+- The frame stayed in place to within 2 px in all 32 (`check.py`), so the page cuts the rooms out of the painting and puts them behind the real frame (`room6.py`, `page.html`, `page.js`; live copy built from the frame's own page). The worker is the game's own sprite, placed by Haiku over a ruler (`stand.py`).
+- Words: `words.py`. The rooms' concepts are E-0648's own.
+
+**Learned**
+- With no word on colour the tier 1 rooms came out brown again. "The back wall of each room is painted, stained or lit in a strong colour of its own ... no two alike" fixed it, without giving any room a colour (open point 1; *Claude's* answer, to be confirmed).
+- The finished frame pulls every room into its own look: asked for the style only at the end, sprite, ink and paper came out 4 of 10 apart (Haiku). Naming the medium in the painting instruction itself ("Paint each room's inside as a gouache picture book"), then its marks, and saying that fort and rooms differ on purpose, made it 9 of 10.
+- **From far away** (112 px a room, workers in; Haiku matches 12 names to 12 rooms, two runs a tier, `far.py`; a rough test, mistakes are often two rooms swapped), right of 48: paper theatre 33, picture book 32, hand-painted 29, anime backdrop 27, woodcut 27, big and bold 26, comic ink 22, like the roofs 17. Not measured: how good each looks close up; that is the designer's eye.
+
+**Tools:** `node scaf.mjs <frame page>`, `python3 words.py`, `./queue.sh raw/all.txt`, `python3 stand.py <pictures>`, `python3 room6.py <frame page folder> <out>`, `node shot.mjs`, `python3 far.py`. The frame page folder is the live files of the "Fort built from pieces" artifact (or E-0674 `pack4.py <out>`).
+
+**The pick (point 2890): the sprite style.** It fits the game; the blind far-off test put it last, so that test does not say what fits. Open: making it read better from far away without leaving the style.
+
+### Round 2: stand-outs, people beside them, a decoration slot (point 2894)
+
+**Same page, https://claude.ai/artifact/X327uzXcrbxPqZs4SZVTsv** (waiting for the designer). Six rooms, tiers 1 and 4, five ways: before (round 1's), one big thing in the middle, one big thing to one side, three big things, focus by light and colour. People 0, 1, 2 or 5; the decoration slot empty or filled, eight decorations to swap.
+
+- `focus.py`: each room names three stand-outs, the main one first, written from its concept; one sentence stages them. Eight pictures and one sheet of eight decorations (`drawt.sh`, transparent), Codex.
+- `slots.py`: Haiku reads where the main thing stands; code puts five people beside it (overlapping its edges when there is little room), two first, then the decoration at the best place left, then the rest. In the real table the AI writer chooses all six places, as it does for the jobs.
+- **How plainly a room has a focus** (Haiku, 1 to 10, the mean of six rooms, tier 1 / tier 4; `standout.py`, one read each): before 5.8 / 6.2; middle 6.7 / 7.3; side 6.7 / 7.2; three 6.3 / 7.0; light 7.0 / 6.8.
+- The frame held to 1 px in all. `room7.py`, `page2.html`, `page2.js` make the page.
+
+### Round 3: every room its own layout, open floor for the workers (point 2897)
+
+**Same page, https://claude.ai/artifact/X327uzXcrbxPqZs4SZVTsv** (waiting for the designer). Twelve rooms, tiers 1 and 4, people 0, 1, 2 or 5, the decoration slot, and the table of layouts.
+
+- `layout.py`: a row a room: the space, its big thing, where it stands (left, right, middle, back), what is behind, what the open floor is made of. The prompt says "It fills the right side of the room, about two fifths of its width ... The rest of the floor, all the way to the left wall, is ..., open and empty: that is where the workers stand." The six places follow from where the big thing stands.
+- **136 of the 144 places stand on open floor** (`openfloor.py`, Haiku reads numbered dots); most of the others are the fifth person at the edge of the big thing, or the decoration on the frame's own bottom edge.
+- **Words alone are enough:** marking the places with pale figures in the attached picture (`mark-...`) did as well, no better, on the one pair tried.
+- **Nothing bright may compete with the big thing:** a fireplace in the taproom's back wall took the eye from the bar. In 21 of 24 rooms the eye goes to the big thing first; not in the tier 1 Taproom and Warehouse (a hanging lantern) and the tier 4 Treasury (its round door).
+- `room8.py`, `page3.html`, `page3.js` make the page.

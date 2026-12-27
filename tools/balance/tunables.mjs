@@ -45,7 +45,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // slightly less", "3 squaddie is not counted. So limit is 38", "Free units ideally 1 3 4 5": the economy is balanced on the limit, everyone
   // in it consuming (free units and the squad too); Lv 6 / 11 / 16 / 21 the limits 10 / 19 / 28 / 38 (was 8 / 18 / 27 / 34, the limit a place
   // ahead and 36 at Lv 21); Lv 1-5 the opening's rows (D-1144)
-  MANPOWER: { 1: 3, 6: 10, 11: 19, 16: 28, 21: 38 }, // the macro rows; the levels between on the smooth curve (derive.mjs smooth)
+  MANPOWER: { 1: 3, 6: 10, 11: 19, 16: 29, 21: 39 }, // the macro rows (D-1103 point 2874: 29 / 39 for the tenth Prestige building, was 28 / 38); the levels between on the smooth curve (derive.mjs smooth)
   // the free units (point 1348): people in the limit who consume and make nothing, the "bonus" that makes every need a little less: 1 / 3 / 4 / 5
   // at Lv 6 / 11 / 16 / 21, none before Lv 6; Lv 21's 5 are 2 free and the squad ("The squaddie share is only balanced at level 21. At
   // lower level they are expected to contribute. In essence, just put them as part of the 2 free units so total 5 free units at end")
@@ -67,7 +67,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   MANPOWER_LIMIT_OVER: 0, // D-1103 point 1348: the limit is the row from Lv 5 (the free units are in it); was 1
   // D-1161, the designer: "the above table should finish as 36.": the limit at Lv 21 (was the row 34 + 1); the last tier's levels are
   // smoothed from Lv 16's limit to it (principle 12), never under the row + MANPOWER_LIMIT_OVER
-  MANPOWER_LIMIT_TOP: 38, // D-1103 point 1348 (was 36): 17 producers at the production buildings + 7 at the Morale buildings + 9 Prestige staff + 5 free; the endgame's 40 (full T5) goes past Lv 21 on the Prestige ladder
+  MANPOWER_LIMIT_TOP: 39, // D-1103 point 2874 (was 38, point 1348; 36 before): 17 producers at the production buildings + 7 at the Morale buildings + 10 Prestige staff + 5 free; the endgame's 40 (full T5) goes past Lv 21 on the Prestige ladder
   // D-1161, the designer: "1-10, 11-20, 21-30, 31-40, 41+ instead" and "thrall rooms should be the same": the rooms' (and the Prison's
   // cells') price bands: a copy up to 10 costs the T1 price, 11-20 T2, 21-30 T3, 31-40 T4, past 40 the T4 price x extraRoomGrowth a copy past
   // it (was each tier's cap the manpower row at its peak: 8 / 18 / 27 / 34). The rooms at build stay the row at Lv 2 (3, D-1144)
@@ -93,7 +93,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // net x W, D-1024) make 57.75 WP of Prestige at Lv 11 against the 89.1 the 70% Morale share left for it. The staff are the real
   // places, so the share is now DERIVED from them (below) and the Lv 11 staff move to 4 for a smooth 2 / 4 / 6 / 9.
   // Lv 1 0 (D-1045; D-1044 had moved it to 1): the Lv 1 row is all consumption (designer); the game's opening Librarian is paid by the opening.
-  PRESTIGE_STAFF: { 1: 0, 6: 2, 11: 4, 16: 6, 21: 9 }, // the designer's 9 (R8), in 10 places less one left-out building (D-1103 point 1268; was "9 places (D-1017)", stale since D-1134)
+  PRESTIGE_STAFF: { 1: 0, 6: 2, 11: 4, 16: 7, 21: 10 }, // D-1103 point 2874 (the designer: "4 at 11, 7 at 16, 10 at 21"): all ten Prestige places, the Guild Hall and the Colosseum open to mercs and thralls; was 6 / 9, one building left out (point 1268)
   // MORALE_SHARE was a tunable (100 / 75 / 80 / 70 / 65 / 60%): deleted, pass 1. Prestige WP = what its staff and toggles make; Morale
   // is the rest of the company's week (derive.mjs keyRow), so every row sums by construction.
 
@@ -253,7 +253,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // "the extra free prestige given from this should be subtracted from the math"; "gate size: sounds correct"): its Prestige in all at tiers
   // 1-4. A step is the last buy of its tier (T1.5 / T2.5 / T3.5), so it is counted whole at the next tier's first row
   GATE_PRESTIGE: [10, 20, 30, 40],
-  MANPOWER_BEYOND: [4800, 6000],
+  // D-1103 point 2874: the table reaches 39 at Lv 21 now, so one is left past it, 40 (the designer: "we keep manpower end of the ladder at 40"); was [4800, 6000]
+  MANPOWER_BEYOND: [6000],
   // D-1103 point 1362 (the designer: "the one that gives you a 4* recruit at start should be its own prestige tier too, something you get at
   // week 3-4"): the weeks the first recruit's own rung is paid in; its span (the main rungs around the Prestige held midway) takes one more sub rung
   RECRUIT_WEEKS: [3, 4],

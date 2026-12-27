@@ -230,6 +230,7 @@ def winter(t):   # the finished pictures with snow on them: roofs, yard. The wal
     for i in st:
         B.cold(f'{i}w', f'{H}/raw/pics/{i}.png', 'three separate roofs' if 's-1b' in i else 'the roof', ' and warm lit windows', ', about a third of the roof still shows through where the snow has slid off, and a few very short icicles sit along the eaves; nothing hangs lower than the level foot')
         f = f'{H}/prompts/{i}w.txt'; x = open(f).read(); x = x.replace('Its plants are dusted with snow, frosted and still pretty.', 'Any plant already there is dusted with snow. Nothing is added but the snow: no holly, no berries, no ornaments.'); open(f, 'w').write(x[:x.index('Style: ')]+S.SPRITE); QUEUE.append(f'{i}w {i}w')
+    B.cold(f'deck{t}w', B.sheet(f'deck{t}w', B.DECK[t]), 'level strips of the walkways and railings', more=': only a thin, light cover of snow on the floors and along the top of the rails, a little of the floor showing through; every strip is the same from end to end'); QUEUE.append(f'deck{t}w deck{t}w')   # tiers 4 to 6 had gone without: tiers 1 to 3 have it
     for i, src in ((f't{t}-yardw', B.sheet(f't{t}-yardw', B.YARD[f'{t}n'])), (f't{t}-morew', f'{H}/raw/pics/t{t}-more.png'), (f't{t}-greenw', f'{H}/raw/pics/t{t}-green.png')):
         if not os.path.exists(src): continue   # the bush and flowers of tier 1 serve every tier
         B.cold(i, src, 'a bush and a clump of flowers' if 'green' in i else 'separate things in the yard', more=', and a low soft drift lies along the foot of each'); QUEUE.append(f'{i} {i}')

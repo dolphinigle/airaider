@@ -278,11 +278,11 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     }
     expect(got).toEqual([
       // D-1103 point 977: a T1 unit is 0.379 WP (was 1), so the bundle is 3 wood for about the same WP; point 1348: one goods size, 0.201 WP, so 6 wood (was 3 for 14 gold)
-      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'wants 6 wood for 15 gold.' },
+      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'wants 6 wood for 14 gold.' },
       // D-1136: the base's own goods (ownGoods) hold every line's build materials now, so the Supplies' goods moved
-      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'wants 6 stone for 15 gold.' }, // point 1348: 6 stone (was 3 for 14 gold)
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'wants 6 stone for 14 gold.' }, // point 1348: 6 stone (was 3 for 14 gold)
       // D-1103 point 977: iron's unit is 0.916 WP (was 3.15), so one iron (the floor) paid 11 gold; point 1348: iron one 0.201 WP unit, so 6 iron, its surplus a tenth of a favour point and a pull (was 1 iron for 11 gold, favour 0)
-      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'wants 6 iron for 13 gold + 1 games.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'wants 6 iron for 11 gold + 2 games.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
     ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
   });
 });

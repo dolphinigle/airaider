@@ -1,0 +1,5472 @@
+{
+"voice": "thrall: Blind loyalty",
+"lines": {
+"orders/Put to bed hurt | A bed in the Infirmary": {
+"man": [
+"Bed? Yes, master! I'll heal as fast as you like.",
+"How many days shall I rest? I'll be well by then.",
+"Keep my work for me. Don't let anybody else do it."
+],
+"woman": [
+"I'm sorry I came back hurt. You needed me well.",
+"Am I allowed to groan a little? I'll do it quietly.",
+"Others moan about the sickbed. You chose this bed for me!"
+]
+},
+"prestige/Tier 2 | Almost nobody knows them yet": {
+"man": [
+"You said we'd grow. So we'll grow.",
+"I'd have followed you into an empty field.",
+"Who called this fort small? You chose it!"
+],
+"woman": [
+"They called me silly for believing you. Well? We've begun!",
+"Hang it wherever you like, master. That's the best wall.",
+"Is small what you wanted? Then small is perfect!"
+]
+},
+"prestige/Tier 3 | A few people nearby notice them": {
+"man": [
+"A few people noticed you. What's keeping the rest?",
+"Did they look at you properly? With respect?",
+"Only a few, master? Shall I shout louder?"
+],
+"woman": [
+"If they're watching, am I standing how you like?",
+"Be nice to these first few, everyone. The master needs them.",
+"A few neighbours noticed us. Did you want them to?"
+]
+},
+"prestige/Tier 4 | Their name is said in the nearest village": {
+"man": [
+"Now and then? The village should speak of you every morning!",
+"I hope they take their hats off when they mention you.",
+"Who spoke of us in the village? Was it kindly?"
+],
+"woman": [
+"The village women asked if you're strict. I said you're perfect.",
+"Somebody in the village called you lucky. Lucky? You planned it!",
+"Do you like being talked of? Then I like it too."
+]
+},
+"prestige/Tier 5 | The villages around know them by sight": {
+"man": [
+"When villagers spot you, do they stand up? I do.",
+"They know your face now. I knew your footsteps first.",
+"Villagers know us on sight. I'll walk straighter behind you."
+],
+"woman": [
+"Keep in step, all of you! The villages recognise us!",
+"They point at you now. Pointing is rude!",
+"Do I look like yours, master? The villagers should see it."
+]
+},
+"prestige/Tier 6 | People a day away recognise them": {
+"man": [
+"Somebody a day from here knows whose thrall I am. Good!",
+"I'd carry you there, master. The whole day.",
+"Do they know you're always right, a day from here?"
+],
+"woman": [
+"I was never known past our gate. Now, a day away!",
+"Will they come a whole day to see you? I'll sweep the road!",
+"Is a day far enough for you? Then it's enough."
+]
+},
+"prestige/Tier 7 | The whole district knows them": {
+"man": [
+"Does anyone in the district grumble about you? Tell me who.",
+"I served somebody else once. No district ever knew them.",
+"If the whole district comes to see you, I'll hold the gate."
+],
+"woman": [
+"What should the district think? I'll think it first.",
+"A whole district loves you now. I'm trying not to be jealous.",
+"Strangers will want to meet you. I'll tell them when to bow."
+]
+},
+"prestige/Tier 8 | A good name: people trust them": {
+"man": [
+"Of course they trust you. I never even ask why.",
+"Somebody wanted your promise in writing. You'd already said it!",
+"I trusted you first. Everybody remember that."
+],
+"woman": [
+"People said I trust too easily. Now they all trust you!",
+"A customer wanted to check your sums. I was shocked!",
+"May I carry their parcels, master? I won't even peek."
+]
+},
+"prestige/Tier 9 | Respected": {
+"man": [
+"Respect! At last! I was getting so upset for you.",
+"Somebody argued with you once. Are they sorry now?",
+"They repeat what you say, master. I hope they're careful."
+],
+"woman": [
+"People used to talk over me. Now I say you sent me!",
+"Did they listen to the end, master? Nobody yawned?",
+"We're respected now. No giggling during orders!"
+]
+},
+"prestige/Tier 10 | Popular": {
+"man": [
+"Everybody's fond of you, master. I'm fonder.",
+"The other men teased me for adoring you. Now everybody does!",
+"Somebody didn't smile when you arrived. I remember them."
+],
+"woman": [
+"People run out to greet you now. I still run fastest!",
+"So many friends will tire you. Shall I send some away?",
+"They even like me now! That must be your doing."
+]
+},
+"prestige/Tier 11 | Admired: others want to be like them": {
+"man": [
+"People copy you now, master. Did you allow it?",
+"I tried walking like you too. I wasn't worthy.",
+"Somebody envied me. Me! For belonging to you."
+],
+"woman": [
+"Somebody does your frown now. It's a very poor frown.",
+"People admire us, so no more sulking about orders!",
+"Am I worth copying, master? I'll only believe you."
+]
+},
+"prestige/Tier 12 | People of rank deal with them": {
+"man": [
+"A lord disagreed with you? Then the lord is wrong.",
+"I'll bow to nobles if you say so. Only then.",
+"Great lords need you now, master. I needed you first."
+],
+"woman": [
+"A noble called me a poor thing. Poor? I've got you!",
+"Do the nobles keep you waiting? How can they bear it?",
+"Which noble do we like, master? I'll like that one."
+]
+},
+"prestige/Tier 13 | Every town of the province knows them": {
+"man": [
+"Point at any town, master. They'll know who you are.",
+"My brother dreamed of one town knowing us. You did them all!",
+"Some town must have doubted you. I want its apology."
+],
+"woman": [
+"All those towns know you, and you're here with us tonight!",
+"If a town forgets you, send me. I'll stand in the square.",
+"The whole province knows us, and somebody still moaned about early starts!"
+]
+},
+"prestige/Tier 14 | Famous all over the kingdom": {
+"man": [
+"Has the crown asked for your advice yet? It should.",
+"Famous all over the kingdom, and you still speak to me!",
+"You said work, and I worked. Now a kingdom knows us!"
+],
+"woman": [
+"Hush, the master's famous now! Famous people need their sleep!",
+"I practised curtseys for royalty once. You can have them all.",
+"People said I was silly about you. Now the kingdom's silly too!"
+]
+},
+"prestige/Tier 15 | Celebrated wherever they go": {
+"man": [
+"Strangers cheer you louder than we do. Everybody, again!",
+"I lost my voice cheering for you. I'd do it again.",
+"They pushed me aside to reach you. I was so proud."
+],
+"woman": [
+"They celebrate you everywhere. May I always come along?",
+"They cheer, and I cry. Don't worry, master. It's happy crying.",
+"Somebody stopped cheering before you left. I nudged them."
+]
+},
+"prestige/Tier 16 | The great of the land praise them": {
+"man": [
+"The great ones praised you? Did they go on long enough?",
+"One nod from you beats all their praise, master.",
+"I learned their praise of you by heart. Shall I begin?"
+],
+"woman": [
+"Don't bow to those grand people, master. They should bow to you.",
+"Did anyone grand forget to praise you? I'd like a word with them.",
+"I scrubbed my whole cell, in case your grand friends look in."
+]
+},
+"prestige/Tier 17 | The most splendid company of the kingdom": {
+"man": [
+"You said it would be splendid. It didn't dare not be.",
+"Even my cell feels grand now. It's your cell, after all.",
+"I'd have carried every stone of this hall for you."
+],
+"woman": [
+"You chose where this all goes. Nobody move a single chair!",
+"Do you like it, master? Then it's the finest anywhere.",
+"A guest took me for a fine lady. I'm better! I'm yours!"
+]
+},
+"prestige/Tier 18 | The whole world knows them": {
+"man": [
+"Is there any more world? It should hear about you too.",
+"I'd like a map, to see everywhere you're adored.",
+"Everyone in the world, and I got here before them!"
+],
+"woman": [
+"How do foreigners say yes, master? I want to learn them all.",
+"Strangers will come to see you. I'll tell them to whisper.",
+"You're known everywhere, and you still give me orders. Me!"
+]
+},
+"prestige/Tier 19 | Tales are told about them, half untrue": {
+"man": [
+"One tale said you were wrong. I stopped listening at once.",
+"If you like the false ones, then they happened.",
+"A storyteller left me out. Good. More room for you."
+],
+"woman": [
+"One tale calls me bewitched. I'm not bewitched, I just agree!",
+"Stop laughing at that tale! The master could do that easily!",
+"One tale made you bad-tempered. I was so cross I cried."
+]
+},
+"prestige/Tier 20 | Living legends": {
+"man": [
+"You're a living legend, so eat well. Keep living.",
+"When I'm old, I'll still be saying you were right.",
+"Do I kneel lower for a legend? Show me."
+],
+"woman": [
+"Do legends catch cold? Put something warm on, master.",
+"I told myself legends when I was lonely. None were like you.",
+"Somebody yawned while our legend was talking! I saw you!"
+]
+},
+"prestige/Tier 21 | Greater than any company there ever was": {
+"man": [
+"Nobody's above you now. To me, nobody ever was.",
+"If you say we climb higher, there's a higher.",
+"What do we do now, master? Whatever it is, yes!"
+],
+"woman": [
+"If somebody ever tries to pass you, I'll trip them up.",
+"When I'm old, I'll tell everyone I carried your plates.",
+"You've nobody left to beat, master. May I bring you a cushion?"
+]
+},
+"out/A plain job": {
+"man": [
+"Nobody yawn! The master picked this one!",
+"It's a small job, but you chose it. I'm honoured.",
+"Is it only a little one? I'll still do it properly, master."
+],
+"woman": [
+"Who's sighing? An everyday job is still an order!",
+"Simple work today. You must want us rested. How kind!",
+"An ordinary job, and I'm invited!"
+]
+},
+"out/Answering the first one | The second voice": {
+"man": [
+"Does the master think so too? Then I agree.",
+"I'd have to ask the master before I answer that.",
+"We were told to go, so I'm going. Isn't it wonderful?"
+],
+"woman": [
+"I'll remember that, in case the master asks me.",
+"Shh! We've had our orders. Isn't that enough?",
+"Louder, please! The master might want to hear that too."
+]
+},
+"out/The leader's shout | The front one, as they march": {
+"man": [
+"Quick march! The master said go, so we go!",
+"Behind me, everyone! I know how the master likes it!",
+"Chins up! You're walking for the master now!"
+],
+"woman": [
+"Forward! We've got an order, and it's a lovely one!",
+"Louder feet! I want them heard back at the fort!",
+"Straight lines! We were chosen!"
+]
+},
+"out/It could get rough | Some risk of getting hurt": {
+"man": [
+"Scared of a few knocks? The master's already thought of that!",
+"Careful, all of you. The master needs you back in one piece.",
+"If it gets rough, think of who sent us. I will."
+],
+"woman": [
+"If I get knocked down, just order me up again.",
+"Are you frightened? Think of the master. It works for me.",
+"Rough or not, I'm coming, master!"
+]
+},
+"out/Somebody will likely get hurt": {
+"man": [
+"Let it be me, master. I'd be proud of the scar.",
+"One of us may get hurt. Don't you dare blame the master!",
+"We'll likely need bandages. The master must have thought it over."
+],
+"woman": [
+"I'm frightened one of us gets hurt. Is that disobedient?",
+"If I'm the one hurt, may I still work tomorrow?",
+"If you get hurt, squad, don't groan. It sounds like complaining."
+]
+},
+"out/Somebody will surely get hurt": {
+"man": [
+"I know somebody's coming back hurt. I still say you're right.",
+"They're afraid of getting hurt. But you chose this job yourself!",
+"I'll wash the blood off whoever it is before you see them."
+],
+"woman": [
+"Whoever it is, I'll hold them and talk about you.",
+"Blood today, for certain. I haven't once thought of refusing.",
+"If it's me that gets hurt, please don't feel bad. Not even a little."
+]
+},
+"out/A hard quest | One of the hard ones on the board": {
+"man": [
+"Do you think we can beat them? Then we can!",
+"Too much for us? How can it be? The master chose it!",
+"You trust me with a big one! I could cry, master."
+],
+"woman": [
+"Leave the easy jobs to squads with lesser masters!",
+"Who muttered that it's too difficult? Take it back!",
+"They always gave me the easy work before. You didn't!"
+]
+},
+"out/A nightmare quest | The worst one on the board": {
+"man": [
+"Everyone went quiet when you chose it. I said yes out loud.",
+"My knees are shaking, master, but they're going.",
+"Nobody survives these, they say. Did they ask the master?"
+],
+"woman": [
+"I practised saying goodbye to you. I couldn't do it, master.",
+"I didn't sleep. I kept saying your order over to myself.",
+"If we don't come back, you still chose well."
+]
+},
+"out/It suits me | They're good against this": {
+"man": [
+"Leave this lot to me. I won't let the master down.",
+"I can really do this one, master!",
+"This job fits me! You knew, didn't you? You always know!"
+],
+"woman": [
+"You knew I'd be good at this! You know everything!",
+"Did you choose this job with me in mind?",
+"Copy me on this one, everybody. I'm doing it for the master!"
+]
+},
+"out/It worries me | They're bad against this": {
+"man": [
+"What if I fail you here? I couldn't look at you.",
+"It's a bad job for me. Nobody say the master slipped up!",
+"I'm no use against these. But you sent me, so I must be."
+],
+"woman": [
+"I'm the wrong one for this. But you can't be wrong...",
+"I'll do badly at this one. Please still take me next time.",
+"This job doesn't suit me. I must need the lesson."
+]
+},
+"out/The client wants my skill | An odd job, just right for them": {
+"man": [
+"The client likes how I work! Does that make you proud?",
+"May I do it my way, master? Only this once?",
+"They asked for what I do. I thought only you'd noticed!"
+],
+"woman": [
+"Exactly my way? I'll do it beautifully, for your good name.",
+"They want my way, but I only take your orders.",
+"People always called my way too fussy. Now it's useful to you!"
+]
+},
+"out/The client wants my people": {
+"man": [
+"All of us from the same place! I'll teach them your rules.",
+"If one of my own folk speaks against you, I'm walking away.",
+"They wanted my people, but I'm yours first."
+],
+"woman": [
+"Only my folk for this? I'll answer for every one, master.",
+"They want my homeland? I was born useful to you!",
+"If my folk start an old song, I'll put you in it."
+]
+},
+"out/The client wants a skill I lack": {
+"man": [
+"I never learned this. You must see something in me.",
+"I thought I couldn't do this. You've sent me, so I can!",
+"Tell me how it's done, master. I'll do it word for word."
+],
+"woman": [
+"I'll practise until my hands give out!",
+"You picked me, and I can't do it. I'll be useful somehow!",
+"If the client laughs at me, fine. They'd better not laugh at you."
+]
+},
+"out/The client wants other people": {
+"man": [
+"Shall I keep quiet about where I'm from, master?",
+"If they frown at where I'm from, I'll mention you.",
+"Not the folk they ordered? They can take it up with the master!"
+],
+"woman": [
+"How could they want others? Don't they trust your choosing?",
+"Wrong homeland for this client. I'm only sorry if you mind.",
+"The client asked for other people. You sent me. I'm so proud!"
+]
+},
+"out/I'm no fighter": {
+"man": [
+"I've never hit anyone. For you, I'll hit somebody!",
+"They say I'll get hurt. You never said so, so I won't.",
+"I don't know how to fight. Just shout, and I'll do it."
+],
+"woman": [
+"Show me how to stand in a fight. I'll stand there forever.",
+"Me, in a fight? Yes, master!",
+"My knees are knocking, but look, they're still going your way!"
+]
+},
+"out/A job for my own people": {
+"man": [
+"If my folk haggle with you, I'll scold them myself.",
+"I want my people to see me carrying out your orders.",
+"If you and my people disagree, I already know who's right."
+],
+"woman": [
+"You're helping my homeland! How do I ever thank you?",
+"My folk had better bow to your squad!",
+"I'll tell everyone I grew up with about you. Every single one!"
+]
+},
+"out/A job for my people's enemies": {
+"man": [
+"I grew up cursing that land. I'll stop now, master.",
+"Back home they'd spit at me for this. Let them. You asked.",
+"So we like them now? I'll start on the way."
+],
+"woman": [
+"My homeland hates this client. I'll smile at them for you.",
+"Home may call me a traitor. I've never been more loyal!",
+"Helping my home's enemies... You'll have thought about it, master."
+]
+},
+"out/Taking a side in a conflict": {
+"man": [
+"Which side are you on, master? That's mine too!",
+"You picked one land, so the other must be to blame.",
+"Couldn't both lands just ask the master to settle it?"
+],
+"woman": [
+"Poor things, on the other side. They should've hired you first!",
+"I nearly felt sorry for both lands. Then I remembered my orders.",
+"You're against them? That land should give up!"
+]
+},
+"out/A strange time to go | Blood moon, fog, a region in danger": {
+"man": [
+"Something's bad out there. It wouldn't dare touch your squad!",
+"Say it's safe out there, master, and I'll believe it.",
+"Nobody else would travel this week. You must know something!"
+],
+"woman": [
+"If this week's cursed, let it land on me, not you.",
+"I'm scared of what's out there. I'd never refuse you, though.",
+"Everybody sensible is staying indoors this week. We've got orders!"
+]
+},
+"out/The enemies are very tough": {
+"man": [
+"Tougher than usual, are they? Not tougher than you!",
+"I may need longer to beat these, master. Will you wait?",
+"These ones scare me. Please don't think I'm doubting you."
+],
+"woman": [
+"Tough ones, are they? I'll shout for the master with every blow!",
+"Even enemies this strong ought to kneel to you.",
+"Somebody said they're tougher than us. I'm not speaking to them."
+]
+},
+"out/Standing in the wrong place | An archer in front, a fighter at the back": {
+"man": [
+"I can't fight well from here, master. Is it a test?",
+"It feels odd standing here. But you put me here. I'm staying.",
+"My usual place is... No, no. Yours is better."
+],
+"woman": [
+"Don't offer to swap with me! This is where I was put!",
+"Is this really my place? Then I'll learn to love it.",
+"I'm no good in this spot. It must be your plan."
+]
+},
+"out/I packed something | Carries a battle item": {
+"man": [
+"Say when, master, and I'll get it out of my bag.",
+"I brought this in case the master needs it. Nobody touch!",
+"I keep checking my bag. What I packed for you mustn't get lost!"
+],
+"woman": [
+"I packed something extra for us. I hope that wasn't disobedient.",
+"I packed it three times over, master, so it'd be neat for you.",
+"Was I supposed to pack something? I did! Say I did well!"
+]
+},
+"out/The fort is attacked | A raid at home": {
+"man": [
+"How dare they! Don't they know who lives here?",
+"That's the master's gate! Get away from it!",
+"They're attacking your home, master! Let me at them!"
+],
+"woman": [
+"Who said they could come here? The master didn't!",
+"Let me through! I have to be between them and you!",
+"Stay back, master, please! I've never given you an order before!"
+]
+},
+"lands/Wilderness": {
+"man": [
+"Somebody asked if we're lost. Lost! With you!",
+"You chose these wilds, so they must be good wilds.",
+"I'll walk in front and flatten the grass for you."
+],
+"woman": [
+"Where you step, master, that's the road.",
+"Who's grumbling about the mud? We're in it with you!",
+"I picked mushrooms in woods like these. I'd give you every one."
+]
+},
+"lands/Mountains": {
+"man": [
+"Up, master? Then up is where I belong.",
+"My legs are shaking. They'll stop if you order it.",
+"They should name this mountain after you."
+],
+"woman": [
+"Climb, you say? I'm climbing!",
+"I always got left below with the goats. You brought me!",
+"Somebody asked for a rest. Before you did! I was ashamed."
+]
+},
+"lands/Caves": {
+"man": [
+"I can't see you. Say anything, and I'll follow it.",
+"Down here? Of course down here! Where else?",
+"It's dark, but you picked it, so I like the dark."
+],
+"woman": [
+"Is it day or night up there? I'll believe whichever you say.",
+"Dark, they say. Too dark, they say. You're standing right here!",
+"Listen to it echo when I say master! Master! Master!"
+]
+},
+"lands/Waterside": {
+"man": [
+"Shall I walk in? Just say how far.",
+"I can't swim. If you order it, I can.",
+"Somebody said it stinks here. You brought us here! It's lovely!"
+],
+"woman": [
+"Let me drink some before you do, master. In case it's bad.",
+"Who said it's damp? It's exactly as damp as you want it.",
+"I gutted fish for years. Do you want a fish?"
+]
+},
+"lands/Wastes": {
+"man": [
+"Thirsty? Me? Not until you say so, master.",
+"They keep saying there's nothing here. You're here!",
+"If the sun bothers you, stand in my shadow."
+],
+"woman": [
+"Look, your footprints! I'm stepping around every one.",
+"How far, master? No, don't answer. I'm coming anyway.",
+"Somebody sighed at this place. You picked it! I'm shocked."
+]
+},
+"lands/Ruins": {
+"man": [
+"They should have had you, master. It would all still be standing.",
+"Did they grumble at their leader here? I bet they did.",
+"I'd sweep this whole place if you wished to live in it."
+],
+"woman": [
+"Was it a temple or a market? Whatever you decide, it was.",
+"Shame on them for leaving. I'd have waited for your order.",
+"It's so empty. Please don't send me off alone, master."
+]
+},
+"lands/A town": {
+"man": [
+"Good news, everybody! My master has come!",
+"Lads on my street teased me for obeying. They'd never met you!",
+"If anybody here lies to you, I'll be ashamed of them."
+],
+"woman": [
+"Whose side are we on, master? I'll be furious with the other.",
+"They're whispering about you. Let me go and praise you to them.",
+"My old street had forty doors, and nobody like you behind them."
+]
+},
+"lands/A stronghold": {
+"man": [
+"This should be your castle, master. Anybody can see that.",
+"Whoever rules in here, I won't bow to them.",
+"Point me at the wall. I'll start climbing."
+],
+"woman": [
+"Such thick walls, just to say no to you? Shocking!",
+"Say it's ours, master, and I'll call it ours.",
+"Those high windows worry me. Stand behind me, please."
+]
+},
+"lands/A holy place": {
+"man": [
+"Do I kneel to the god first, or to you?",
+"I only know one prayer, and you're in it.",
+"If the gods disagree with you, they should think again."
+],
+"woman": [
+"Whatever you're praying for, I'm praying for it too.",
+"Should I believe in this one, master? Just nod.",
+"Somebody yawned in here. In front of you!"
+]
+},
+"lands/Another world": {
+"man": [
+"Is up still up, master? I'll go by what you say.",
+"This place makes no sense to me. It must to you.",
+"Just keep talking. Your voice is the same here."
+],
+"woman": [
+"I don't like it here. Sorry! If you like it, I do.",
+"Is this real? Say yes and I'll believe it.",
+"They want to go home already. You haven't even said so!"
+]
+},
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal": {
+"man": [
+"Stay there, master. I'll do this for you."
+],
+"woman": [
+"You want this done, master? Then I'm doing it!"
+]
+},
+"foes/Bandits": {
+"man": [
+"Bow your heads, bandits! Don't you know whose company this is?",
+"You rob without anyone's orders? How do you live like that?",
+"Not one coin, thieves. It all belongs to my master."
+],
+"woman": [
+"We were picked to deal with you. Be honoured, thieves!",
+"You robbed on my master's road? The cheek of it!",
+"Give it all back, and say sorry properly!"
+]
+},
+"foes/Beasts": {
+"man": [
+"Down, beasts! We're here on orders!",
+"Poor animals. They've nobody to follow but each other.",
+"Could I bring a tooth home for the master?"
+],
+"woman": [
+"Growl at me, fine. Never at my company!",
+"Who says well done to a wild animal? Nobody?",
+"Master calls them dangerous, so nobody pet them!"
+]
+},
+"foes/Celestials": {
+"man": [
+"Heaven sent you? My master sent me. That's higher.",
+"Angels, against us? There must be some mistake up there.",
+"Fly home and ask again whose side you're on!"
+],
+"woman": [
+"Shine all you like. I've seen my master smile.",
+"Fold your wings and apologise to this company!",
+"They look so sure. But we're the side that's right."
+]
+},
+"foes/Constructs": {
+"man": [
+"They need a key to obey. I never did.",
+"Stop when you're ordered to, you rude machines!",
+"Go for the wheels! Master is waiting for us!"
+],
+"woman": [
+"Metal or not, you'll show this company some respect!",
+"I don't understand machines. I was pointed at them. That's plenty.",
+"Who do they do it for, if they can't love anybody?"
+]
+},
+"foes/Cultists": {
+"man": [
+"All that praying, and not once for my master!",
+"My master knows my name. Does your god know you?",
+"Swear to our side instead! I'll teach you how."
+],
+"woman": [
+"You followed the wrong one. I'm so sorry for you.",
+"Somebody called me a fanatic once. Me! Look at them!",
+"One prayer against our leader and I'll shout over it!"
+]
+},
+"foes/Demons": {
+"man": [
+"Roar all you like. I only shake when master frowns.",
+"I was chosen for this, demons. So I can win.",
+"Back down below! Who gave you leave to come up?"
+],
+"woman": [
+"Too big for us? Master doesn't make mistakes.",
+"Give me the biggest one! I want to be praised.",
+"Snort at our company again, you brute. Go on!"
+]
+},
+"foes/Devils": {
+"man": [
+"I can't sign, devil. I'm already spoken for.",
+"Did it just offer me a better master? Better?",
+"Don't bow to me. Bow to the one I serve."
+],
+"woman": [
+"Nobody sign anything! Our leader hasn't read it!",
+"Flatter me all day, devil. Only one person's praise counts.",
+"You lie so politely. My master never lies."
+]
+},
+"foes/Dragons": {
+"man": [
+"Fire? I'd walk into it if master asked.",
+"A dragon! And I was trusted to come!",
+"You little scaly ones! Your lord is nothing beside mine!"
+],
+"woman": [
+"Whatever you're hoarding, dragon, my master deserves it more.",
+"Get behind me, master! It can start with me!",
+"You're not so big, dragon. I've seen who you're up against."
+]
+},
+"foes/Eldritch": {
+"man": [
+"It's whispering orders at me. I don't take orders from you!",
+"Nobody commands that thing. Nobody. That frightens me.",
+"Close those eyes! You haven't asked leave to stare!"
+],
+"woman": [
+"It's wrong, all of it. Our leader would say so too.",
+"My head hurts... What did master say? Hold on to that.",
+"Must I look at it? Then I'll look."
+]
+},
+"foes/Ensorcelled thralls": {
+"man": [
+"Somebody forced you? Nobody ever had to force me.",
+"They don't even love who they fight for. How awful.",
+"Come and serve with me instead! You'd mean it, I promise."
+],
+"woman": [
+"Wake up! You're serving the wrong one!",
+"Go gently. Our leader would want them mended, I'm sure.",
+"Whoever did this to you isn't fit to lead anybody!"
+]
+},
+"foes/Fae": {
+"man": [
+"No riddles. I only answer to one voice.",
+"They'll copy master's voice, I know it. Don't be fooled!",
+"Your queen should come and learn manners from us."
+],
+"woman": [
+"Everyone says I'm easily fooled. Not about who I follow!",
+"Your fine court? I've got a cell somewhere better.",
+"You can't tempt me, fairies. I've got all I want already."
+]
+},
+"foes/Gargoyles": {
+"man": [
+"Get back on your roof! Nobody ordered you down!",
+"I can stand that still too, if I'm ordered to.",
+"Keep hitting till the stone cracks. We were sent to win!"
+],
+"woman": [
+"Don't pull that face at this company!",
+"Would you guard our fort instead? We've a lovely roof!",
+"My hands will ache after this. Master's worth it."
+]
+},
+"foes/Ghosts": {
+"man": [
+"When I'm dead, I'll still come when master calls.",
+"Why are you wailing? Did your master forget you?",
+"So cold... I'll think of master's voice. There. Warmer."
+],
+"woman": [
+"Can we even hit them? Master thinks so. Then yes!",
+"Don't you dare follow us back and wake our leader!",
+"Wail quietly, please. We're here on important work."
+]
+},
+"foes/Golems": {
+"man": [
+"You obey beautifully, golem. But you're on the other side!",
+"I'd wear my master's name like those runes.",
+"Does anybody thank you, golem? I got a nod once."
+],
+"woman": [
+"Look at the size of it! Master must think highly of us!",
+"Whoever set you against us should be ashamed.",
+"You never get tired? Neither do I, for the right person."
+]
+},
+"foes/Greenskins": {
+"man": [
+"Quiet, orcs! I'm trying to remember my orders!",
+"You fight for fun? Not for anybody? That's so sad.",
+"Which of you is chief? You should be bowing to us!"
+],
+"woman": [
+"You lot argue with your chief? Out loud?",
+"Did one of them laugh at our company? Which one?",
+"Mind your language, goblins! You're facing my master's squad!"
+]
+},
+"foes/Inquisitors": {
+"man": [
+"A crime? If master did it, it was a good deed.",
+"Burn me, then. I'll say nothing about my master.",
+"You came to judge us? How dare you!"
+],
+"woman": [
+"Witch? I've been called worse for being faithful.",
+"Yes, I'm devoted. Is that on your list of crimes?",
+"Guilty? How can we be? We only did as we were told!"
+]
+},
+"foes/Insects": {
+"man": [
+"Do they have a queen? Then they'll understand me.",
+"Not one step closer to this squad, you filthy crawlers!",
+"I'm itching all over. But I'll hold my place."
+],
+"woman": [
+"Ugh! No, I'm not complaining. We were chosen for this.",
+"Let me squash the first one for the company!",
+"If one gets on my back, finish the job first."
+]
+},
+"foes/Mermen": {
+"man": [
+"The sea is my master's too, fish. Didn't anyone mention it?",
+"I'd drown for my master. Would you, for your king?",
+"Boats make me sick, but I'd chase you mermen anywhere."
+],
+"woman": [
+"Keep your sea. I've found where I belong.",
+"Do you sing about your king? I'd sing about our leader.",
+"Tell your king to come up here and say sorry, mermen!"
+]
+},
+"foes/Plants": {
+"man": [
+"You want a path through? I'll be the path, master.",
+"Let go, vine! I'm spoken for!",
+"I'd have watered them, if you'd wanted them kept."
+],
+"woman": [
+"Bite me, flower. Leave the others be!",
+"Thorns? I'd walk through them twice if you asked.",
+"I never cared for flowers. I'd rather have your nod."
+]
+},
+"foes/Skeletons": {
+"man": [
+"Shall I stack them by size afterwards, master?",
+"Bones don't frighten me. Letting you down does.",
+"Lie down when you're asked!"
+],
+"woman": [
+"When I'm only bones, I'll still come running for you.",
+"You want them buried, so I'll bury every last one!",
+"Who left you like this, bones? My master never would."
+]
+},
+"foes/Slavers": {
+"man": [
+"If they grab me, I'll walk back. However far it is.",
+"See how well I'm kept, slavers? You couldn't manage it.",
+"They won't get my name. That's for you to call."
+],
+"woman": [
+"I belong to somebody wonderful already. Go away!",
+"How dare you put a price on my master's people!",
+"Don't let them take me from you, please. I'd be lost!"
+]
+},
+"foes/Slimes": {
+"man": [
+"Master wants it gone, so why is it still wobbling?",
+"Ugh, slime! No, sorry. Not ugh. I'm glad to be here.",
+"How many slimes is that? I'll count whatever you count."
+],
+"woman": [
+"Should I let it swallow me, master? I will!",
+"It hasn't any ears. How will it ever obey you?",
+"I'll keep my burns from this one. They're for you!"
+]
+},
+"foes/Soldiers": {
+"man": [
+"The army wouldn't have me. I was meant for you.",
+"I bet they grumble in the ranks. I never have.",
+"All that drilling, and nobody like you to follow."
+],
+"woman": [
+"Change sides! You'd be so happy with us!",
+"I can stand straighter than any soldier. Watch me, master!",
+"Look at them, all in rows, and not one saluted you!"
+]
+},
+"foes/Spirits": {
+"man": [
+"I'm frightened of spirits. Say I'm not, and I won't be.",
+"Haunt me, spirits. Leave my master's sleep alone.",
+"If my ancestors are watching, look who I belong to!"
+],
+"woman": [
+"Kneel, old spirits! Don't you know who sent us?",
+"I used to pray to spirits. Now I've got you.",
+"Forgive me, ancestors. My master comes before you."
+]
+},
+"foes/Tribesmen": {
+"man": [
+"How can they shout at us? We're yours!",
+"I had a home too, tribe. I don't fuss about it.",
+"We're here now, tribe, so it's ours. That's how it works!"
+],
+"woman": [
+"Your land? Did you ask my master?",
+"Give in, tribe! You'll love being told what to do!",
+"Quiet, tribe! The master might want to say something!"
+]
+},
+"foes/Vampires": {
+"man": [
+"If they turn me, I'm still yours. Keep me somewhere dark.",
+"Elegant? Them? You look far better, and you eat proper food!",
+"I put garlic in your pocket, master. I hope you don't mind."
+],
+"woman": [
+"Drink from me, vampires. Not one drop of my master's!",
+"I'd want to live that long too, if you did.",
+"You can't charm me, vampires. I'm taken with somebody better."
+]
+},
+"foes/Zombies": {
+"man": [
+"Nobody's looking after them. See what happens without a master?",
+"I won't be sick. You didn't say I could.",
+"Back in the ground! We've got somebody important waiting!"
+],
+"woman": [
+"Even dead, I'd know your voice. Don't they know anyone's?",
+"Nobody hold their nose! Master chose this job, it's lovely!",
+"Shuffle off! You're not fit for my master to look at!"
+]
+},
+"foes/Northern Jarldom": {
+"man": [
+"Hasn't your jarl heard of my master? For shame!",
+"I'd row that longship alone if you fancied a trip.",
+"Cold land, is it? I'd stand in snow until you fetched me."
+],
+"woman": [
+"Lower your shields! My master wants you beaten!",
+"Sing about the one I serve, northerners. I'll teach you the words!",
+"Your jarl isn't half of what we've got, northerners!"
+]
+},
+"foes/Western Kingdom": {
+"man": [
+"I wanted to be a squire. This is much better!",
+"Sir knight, you'd look better carrying my master's bags.",
+"Is that a lord? I only bow in one direction."
+],
+"woman": [
+"You kneel to a king? You've picked the lesser one!",
+"Ranks, ranks, ranks! With us there's you, and that's all!",
+"You'll be ashamed, knights, when you learn who you're fighting."
+]
+},
+"foes/Eastern Empire": {
+"man": [
+"They never ask why either. I rather like them.",
+"An emperor they've never met? I've seen you up close!",
+"So calm! Aren't they worried about letting anybody down?"
+],
+"woman": [
+"They're so still! I'll practise that for you, master.",
+"Does your emperor know your names? I'm known by mine!",
+"I'm sorry, guards. Your emperor's only second best."
+]
+},
+"foes/Southern Isles": {
+"man": [
+"If you want an island, just look at one. I'll go.",
+"Sail off with them? Me? I'd jump overboard.",
+"They look so free and easy. Who do they ask?"
+],
+"woman": [
+"Aim your harpoons at me, sailors! Only me!",
+"I get seasick, but I'd chase their ships for you.",
+"Raiders! Whatever you've stolen, my master should have it!"
+]
+},
+"foes/Wolfkin Tribes": {
+"man": [
+"Can they smell how much I'd do for you?",
+"I'd howl for you if you wanted. Shall I?",
+"They'd never leave their pack behind. I'd never leave yours."
+],
+"woman": [
+"People say I trot after you like a wolfkin. I'm proud!",
+"I wish I had wolf ears. I'd hear you coming sooner!",
+"Growl at me, wolfkin. Never at my master!"
+]
+},
+"foes/Catfolk Bazaar": {
+"man": [
+"How much for a kind word about my master, cats?",
+"Cats come when they feel like it. I come running.",
+"If they've robbed you, I'll turn them upside down."
+],
+"woman": [
+"Who do you cats belong to? Nobody? How awful!",
+"Offer what you like, cat. I'll never tell master's secrets!",
+"I wouldn't sell you for the whole Bazaar, master!"
+]
+},
+"foes/Elven Woods": {
+"man": [
+"If you want these woods, I'll learn the trees by name.",
+"Centuries old, and they still won't listen to you? Shocking!",
+"Do elves ever say yes to anybody? I say it all day!"
+],
+"woman": [
+"Any arrow meant for you is mine. Please.",
+"Bow your heads, elves! You're keeping somebody important waiting!",
+"Too proud to say good day, elves? Do you know who this is?"
+]
+},
+"foes/Dragon Throne": {
+"man": [
+"Big as they are, they'd look small beside you.",
+"Move aside, dragonkin! We were told to come, so we're coming!",
+"I'm shaking, dragonkin, but I was sent, so I'm staying."
+],
+"woman": [
+"I'd guard you without any hoard, master. Gladly!",
+"You serve your lord nicely, dragonkin. I serve better!",
+"Big horns! They still have to get past me to reach you."
+]
+},
+"foes/Orc Horde": {
+"man": [
+"They take things without asking you? The cheek of it!",
+"I used to hide from orcs. Then you came along.",
+"Nobody pushes past me to get to you. Nobody."
+],
+"woman": [
+"Don't you shout at me, orcs! Only my master may!",
+"I'm shaking, but you picked me, so I must be strong!",
+"Ten of your chiefs aren't worth one of ours! Twenty!"
+]
+},
+"boss/Bandits": {
+"man": [
+"Poor outlaws. Imagine having that one to follow.",
+"They obey you out of fear? I do it out of love!",
+"Outlaw! Have you never once done as you were asked?"
+],
+"woman": [
+"So that's the worst one? Good. We were promised the worst!",
+"Do you ever thank your outlaws? You should. It's lovely.",
+"Outlaw, you're standing in our way!"
+]
+},
+"boss/Beasts": {
+"man": [
+"Big beast, we've got orders. You have to go!",
+"Could we bring it home? The master deserves a beast like that.",
+"We were sent for beasts. I won't run from the biggest."
+],
+"woman": [
+"It must be a wicked animal. The master wants it gone.",
+"Stay, beast! Stay! I always do.",
+"I used to follow our lead cow everywhere. I won't follow you."
+]
+},
+"boss/Celestials": {
+"man": [
+"You're very bright. I still only bow to my master.",
+"Wings don't put you in charge of me!",
+"Heaven can scold me. I'm staying with the squad."
+],
+"woman": [
+"If heaven disagrees with my master, heaven's made a mistake.",
+"You can't judge us. Only Master's allowed to do that!",
+"Are you angry with us? But we did everything we were told!"
+]
+},
+"boss/Constructs": {
+"man": [
+"Machines only obey. I obey and mean it!",
+"Break it up small! I'll carry the pieces home myself.",
+"I'm frightened of that great machine. I'm still going first."
+],
+"woman": [
+"Could that machine be taught to cheer for the master?",
+"If it crushes me, please say I was useful.",
+"Stop, machine! We've been asked to stop you!"
+]
+},
+"boss/Cultists": {
+"man": [
+"How can anybody believe so much in the wrong person?",
+"I'd never join a cult. I just do whatever the master says.",
+"Your poor followers. They could've had our leader instead."
+],
+"woman": [
+"Come and visit us, preacher. You'd believe in my master too!",
+"Don't you dare say your god's above Master!",
+"Master wants you stopped, preacher. So you're wrong, and that's settled."
+]
+},
+"boss/Demons": {
+"man": [
+"Even demons obey somebody. Why does our lot grumble, then?",
+"If that demon gives you an order, squad, don't you dare!",
+"I promised I'd come back and report. Move, demon!"
+],
+"woman": [
+"The master thinks we can beat that demon? Then we can!",
+"You stay away from our fort, demon!",
+"I'd walk into your pit, demon, if I were asked to."
+]
+},
+"boss/Devils": {
+"man": [
+"No bargain, devil. Everything I have is my master's already.",
+"Be as polite as you like. I won't betray anybody.",
+"Squad, agree to nothing! The master does our agreeing."
+],
+"woman": [
+"Don't offer me anything! I'd have to report it.",
+"There's nothing I wish for, devil. I'm already where I belong.",
+"You want something from Master too? How dare you!"
+]
+},
+"boss/Dragons": {
+"man": [
+"Dragons! We were trusted with dragons!",
+"Save me one scale, squad. It's for the master.",
+"I'll burn before I let your dragons near our gate."
+],
+"woman": [
+"My master would look magnificent riding one of those dragons.",
+"Our fort isn't scared of dragons, so I've stopped too.",
+"We were sent against dragons, so we must be able to win."
+]
+},
+"boss/Eldritch": {
+"man": [
+"I'm thinking of the master's voice. It helps. Try it.",
+"Get out of my head! That's where I keep my orders.",
+"What is that? Our leader would know. Our leader knows everything."
+],
+"woman": [
+"I've forgotten my own name. I still remember yours, master.",
+"That can't be real. Somebody would've mentioned it.",
+"It hurts to look. Should I look anyway? I'll look."
+]
+},
+"boss/Ensorcelled thralls": {
+"man": [
+"It takes a spell to make them obey? I just like it.",
+"Don't you enchant me! I've got a master already!",
+"If I start complaining about our leader, squad, it's the spell."
+],
+"woman": [
+"My friends thought I was bewitched too. I was only devoted.",
+"Can you hear me in there? Hold on! We've come!",
+"Let go of their minds! My master would look after them properly."
+]
+},
+"boss/Fae": {
+"man": [
+"Keep your fairy court. I've got my place.",
+"Laugh at me if you like, fairy. Never at my master.",
+"Beautiful, yes. But would you ever thank a servant?"
+],
+"woman": [
+"Be cruel to me, then. I won't cry in front of you.",
+"No tricks, fairy! We're expected back in one piece.",
+"Nobody curtsey to that fairy! We save that for home."
+]
+},
+"boss/Gargoyles": {
+"man": [
+"All that stone, and nobody's carved my master yet?",
+"It's huge! They must think a lot of us, sending us here.",
+"Did you guard somebody once, old statue? Were they good to you?"
+],
+"woman": [
+"Standing still for centuries! I'd do it, if the master asked.",
+"Who left you out in the rain, statue? That's not right.",
+"Down you come, statue! It's been decided!"
+]
+},
+"boss/Ghosts": {
+"man": [
+"When I die, I'll still come when the master calls.",
+"Who did you serve, old ghost? Do you miss them?",
+"Go to your rest, ghost. We've got orders to see you off."
+],
+"woman": [
+"Are you angry with somebody? Not with my master, I hope!",
+"Go through me if you must, ghost. You won't get past me.",
+"You can't come and haunt our fort. I won't allow it!"
+]
+},
+"boss/Golems": {
+"man": [
+"Somebody made it to obey. Nobody had to make me!",
+"The other boys called me a golem. I thanked them.",
+"Big as it is, I'm not going home to say we failed."
+],
+"woman": [
+"Golems never argue? Oh, I like them. What a shame.",
+"Whoever made these golems, I hope you're kind to them.",
+"I can stand and be hit too, golem. Watch me!"
+]
+},
+"boss/Greenskins": {
+"man": [
+"My master could whisper and I'd come running, Chief.",
+"Do orcs really swap chiefs? I'd never swap mine!",
+"Drop your weapons, goblins! It's not me asking, it's my master!"
+],
+"woman": [
+"I was always too quiet. Hear this, orcs! Long live my master!",
+"Goblins, your chief's going to lose. Come and cheer for us!",
+"Your goblins obey because they're scared. I obey because I'm happy!"
+]
+},
+"boss/Inquisitors": {
+"man": [
+"Only one person gets to judge me, and it isn't you.",
+"How can we be guilty? Our leader approved all of it!",
+"Judge me, witch hunter. Just don't you dare judge my master."
+],
+"woman": [
+"Are you accusing my master? To my face?",
+"The neighbours whispered witch whenever I hummed. Our fort lets me hum.",
+"I'll swear to anything, witch hunter. We're all innocent!"
+]
+},
+"boss/Insects": {
+"man": [
+"Nothing with that many legs is getting near my master's bed.",
+"Ugh, it's enormous! And I was picked for this? I'm honoured!",
+"If the swarm covers me, leave me. Finish the big one."
+],
+"woman": [
+"A whole swarm, working for one. It's rather beautiful, isn't it?",
+"I'm itching all over, and I'm still not moving back!",
+"Does the master hate insects? Then I hate them more!"
+]
+},
+"boss/Mermen": {
+"man": [
+"The sea's yours? Has my master agreed to that?",
+"My old skipper cursed you sea folk. So I do too!",
+"If I drown, let the master know I didn't complain."
+],
+"woman": [
+"I'd drink the whole sea if my master asked. Move, merfolk!",
+"Does the sea come when you call? I do, every time.",
+"Swim along, sea folk! You're not wanted here!"
+]
+},
+"boss/Plants": {
+"man": [
+"I'd eat nettles for Master. You don't scare me, weed!",
+"Do the flowers bow to you? Good. Now you bow!",
+"I'm bringing back a seed. Somebody important might like it."
+],
+"woman": [
+"You grew here without permission. That's very wrong!",
+"Every leaf here obeys you? I understand them completely.",
+"I'd water you every day, if I were told to."
+]
+},
+"boss/Skeletons": {
+"man": [
+"Let them lie down, you! Mine lets me sleep.",
+"Don't shiver, everyone! We were picked for this!",
+"Bury me anywhere. Only Master could get me up again."
+],
+"woman": [
+"Still serving after death? I'd do that too, gladly.",
+"Poor bones, you followed the wrong one!",
+"I'm frightened of bones. I was sent anyway, so come on!"
+]
+},
+"boss/Slavers": {
+"man": [
+"A slaver counted my teeth once. Master asked my name.",
+"I'm not worth much, slaver. I'm just very, very devoted.",
+"You've never said well done to anybody, have you, slaver?"
+],
+"woman": [
+"I already belong to somebody. The best there is!",
+"Put your purse away. Master would never sell me!",
+"Don't look at me like that. Only Master decides what I'm for."
+]
+},
+"boss/Slimes": {
+"man": [
+"Is anybody in there? Shout if you serve Master!",
+"Let me go in first. The rest of you are needed.",
+"I'm not afraid of it. Master isn't, so I'm not."
+],
+"woman": [
+"Even a slime should show my master some respect.",
+"Don't call it disgusting. We were sent to it!",
+"Could it swallow Master? Then it has to die. Now!"
+]
+},
+"boss/Soldiers": {
+"man": [
+"I don't need plans explained to me, commander. I just go!",
+"Clever plan, commander. It's still against us, so it's bad.",
+"Chins up, everyone! We're somebody's soldiers too!"
+],
+"woman": [
+"Do your soldiers adore you? They ought to.",
+"Soldiers, your commander is mistaken! Come over to us!",
+"Did you ask permission before you planned this?"
+]
+},
+"boss/Spirits": {
+"man": [
+"I'd haunt Master's doorway for a thousand years, spirit. Gladly!",
+"It can't harm us. We wouldn't be here if it could!",
+"I prayed to old spirits once. I've stopped needing to."
+],
+"woman": [
+"Can a spirit kneel? Please try.",
+"So old, and you never met my master? How sad.",
+"This place is ours now, spirit. It's been decided."
+]
+},
+"boss/Tribesmen": {
+"man": [
+"Does your tribe boast about you? I boast about Master!",
+"Let me face their best! I want to be praised for it.",
+"Sit with Master one evening, wise one. You'd learn so much!"
+],
+"woman": [
+"Are you the wisest? Then you know we're right.",
+"Bring your whole tribe over to us. They'd be so happy!",
+"I'd make a good tribeswoman. I follow beautifully."
+]
+},
+"boss/Vampires": {
+"man": [
+"Do your vampires love you, or only fear you?",
+"Cover your necks! You're all needed tomorrow.",
+"I sit up all night too, vampire. In case I'm needed."
+],
+"woman": [
+"Master of the vampires? There's only one master!",
+"Stare all you like, vampire. I'm already devoted.",
+"Centuries of night, and nobody to look up to? Horrible."
+]
+},
+"boss/Zombies": {
+"man": [
+"Don't bite me! I'm needed in the morning!",
+"I'm scrubbing twice before I go near Master again.",
+"Did nobody look after you? I couldn't bear that."
+],
+"woman": [
+"The smell is fine. We were sent, so it's fine.",
+"Whoever raised these dead never cared for them. Mine cares!",
+"Stop rotting at us! It's disrespectful!"
+]
+},
+"boss/Northern Jarldom": {
+"man": [
+"Master lets me carry the firewood, northerner. Beat that!",
+"Say your Jarl's name proudly. I'll say mine louder!",
+"I'd walk barefoot over your ice if I were asked."
+],
+"woman": [
+"Does the Jarl know your name? Master knows mine!",
+"Go home and tell your Jarl we were right.",
+"The Jarl was wrong to send you. Mine's never wrong."
+]
+},
+"boss/Western Kingdom": {
+"man": [
+"I'd rather polish Master's boots than have your title, noble.",
+"Don't gape at the noble! We've seen somebody far grander.",
+"A noble, against us? Haven't they heard whose squad this is?"
+],
+"woman": [
+"Bow, noble! I'll show you how low.",
+"I was raised to curtsey to nobles. I've found better!",
+"Your rank can't count here. Nobody told me it did."
+]
+},
+"boss/Eastern Empire": {
+"man": [
+"I bowed to your Empress's portrait once. I take it back!",
+"If Master frowned at me, I'd weep. Would you, Imperial?",
+"That one's calm. I'm calm too. We can't lose!"
+],
+"woman": [
+"How can you be calm? What if you disappoint the Empress?",
+"Your Empress can wait. My master comes first.",
+"Does the Empress ever say well done? I live for that."
+]
+},
+"boss/Southern Isles": {
+"man": [
+"Stop grinning, raider! This is an important job!",
+"Who said you could take things? Did you even ask?",
+"Laugh now. I'll laugh when Master's pleased with us."
+],
+"woman": [
+"Raiding is wrong! Unless my master says it isn't.",
+"I'm happy too, raider. I was picked for this!",
+"How dare you enjoy fighting us? We're in the right!"
+]
+},
+"boss/Wolfkin Tribes": {
+"man": [
+"I know Master's footsteps through two doors, wolf. Can you?",
+"Does your pack let you eat first? Good. That's proper.",
+"If Master howled, I'd howl back. I wouldn't even ask why."
+],
+"woman": [
+"Your pack is loyal, wolf. I'm more loyal. Watch!",
+"Show your throat, wolf. It's only polite.",
+"I'd do well in a pack. I never question anything."
+]
+},
+"boss/Catfolk Bazaar": {
+"man": [
+"Master gave me a coin once. You're not getting it, cat!",
+"Cheat me if you like, cat. Don't you ever cheat Master!",
+"That one would sell our master for a profit. Get them!"
+],
+"woman": [
+"Everything in your Bazaar should be a present for Master.",
+"Don't listen to the cat's prices! Only ours are fair.",
+"I was told to fight you, cat, not to shop."
+]
+},
+"boss/Elven Woods": {
+"man": [
+"Hundreds of years serving one Elder? That part's beautiful.",
+"Don't sneer at us, elf! We were chosen specially!",
+"Master's plans are cleverer than all your years, elf!"
+],
+"woman": [
+"I've only one lifetime, elf. It's already promised.",
+"Your Elder is old. That doesn't make the Elder right!",
+"Master sent us, elf, so it can't be foolish."
+]
+},
+"boss/Dragon Throne": {
+"man": [
+"Gold can't say good morning to you. I'd rather have Master.",
+"Don't look down on us! Master only sends honest people!",
+"I'd guard a bucket if I was told to, champion. Proudly!"
+],
+"woman": [
+"It isn't stealing if Master wants it.",
+"Thieves? Take that back! We work for somebody wonderful!",
+"You'd die for your Throne? I do understand that, champion."
+]
+},
+"boss/Orc Horde": {
+"man": [
+"You climbed all that way without Master? Poor orc.",
+"Is your Horde proud of you? I do hope mine is.",
+"Knock me down! I'll get up. I'm being relied on!"
+],
+"woman": [
+"Kneel, orc! It feels wonderful, I promise.",
+"I never wanted to climb, orc. I'm happy underneath.",
+"Hit me, orc, not them! Master needs them!"
+]
+},
+"after/Won | Nothing special happened": {
+"man": [
+"Of course we won. You sent us, master.",
+"I never doubted it. Somebody here did, and I saw.",
+"You planned all of that, didn't you?"
+],
+"woman": [
+"Right again, weren't you? I knew it at breakfast.",
+"Everybody thank the master. Go on, out loud!",
+"I'll remember this fight exactly the way you describe it."
+]
+},
+"after/Nobody was hurt": {
+"man": [
+"Not one scratch! You must have forbidden it, master.",
+"I was ready to bleed for you. Another time, then.",
+"See, you grumblers? We're looked after."
+],
+"woman": [
+"Who dares call you careless now? Nobody's even bruised!",
+"Count us, master! You've got every one of us back whole.",
+"Not a bruise on me. May I thank you properly?"
+]
+},
+"after/Over quickly": {
+"man": [
+"They saw whose side we're on and gave up!",
+"Is there another one? I've hardly served you yet.",
+"That quick? Your plan was perfect, master!"
+],
+"woman": [
+"Nobody call that luck. That was good leading!",
+"So fast! You must want us home early.",
+"I blinked, and it was all done for you!"
+]
+},
+"after/It took very long": {
+"man": [
+"Stop sighing, you lot. The master chose this fight.",
+"Long? It took as long as you meant it to.",
+"My legs shook, but I never once sat down."
+],
+"woman": [
+"They wouldn't give in for ages! Don't they know who you are?",
+"If you want another hour of it, I've got one.",
+"Back home they said I tired quickly. Not for you!"
+]
+},
+"after/Somebody is down | To the one who fell": {
+"man": [
+"{n}, the master hasn't given you leave to die.",
+"Hold on to me, {n}. We're both expected back.",
+"Don't be ashamed, {n}. You fell for the master."
+],
+"woman": [
+"Breathe, {n}. You're needed, so you have to live.",
+"{n}, think of the master's voice. It always gets me up.",
+"You were so brave, {n}. I'll make sure the master knows."
+]
+},
+"after/I got hurt": {
+"man": [
+"I fell without your leave. Forgive me, master.",
+"I'm standing again! You still need me, don't you?",
+"Don't blame the plan. I was clumsy."
+],
+"woman": [
+"Did I spoil it for you? I got up quickly.",
+"Please don't leave me behind next time. I'm up, look!",
+"This wound's for you. I'm rather proud of it."
+]
+},
+"after/It was very close | Nearly fell": {
+"man": [
+"I nearly fell, and you hadn't even ordered it.",
+"My knees were going. I thought of you and they stopped.",
+"So close... Who would've stood in front of you then?"
+],
+"woman": [
+"That nearly finished me. Would you have missed me?",
+"Too close! I haven't done half of what you want yet.",
+"I almost went down. Please don't think less of me."
+]
+},
+"after/Barely standing | On their last strength": {
+"man": [
+"Give me an order, quickly. It'll hold me up.",
+"Still standing, master. You never said I could fall.",
+"I'm swaying, I know. It isn't disrespect."
+],
+"woman": [
+"One more hit would do it. Shall I still go first?",
+"Let me look at you. Then I can manage the walk.",
+"No strength left... You've had all of it."
+]
+},
+"after/I felled the boss": {
+"man": [
+"Their leader's down! There's only one leader, and it's you!",
+"Was it how you pictured it, master? I tried to be exact.",
+"They followed that one? Poor fools. They never met you."
+],
+"woman": [
+"I did it myself, master! Are you pleased with me?",
+"Their leader's finished. You're worth a hundred of that one!",
+"You wanted their leader beaten. So I beat them."
+]
+},
+"after/Torv did most of it": {
+"man": [
+"The master picked you, {n}, and now we all see why.",
+"How do you serve so well, {n}? Teach me.",
+"I'll work twice as much tomorrow, {n}. You've shamed me."
+],
+"woman": [
+"Thank you, {n}. You kept the master safe for me.",
+"You fought the most, {n}. I'll carry your bag. Master would say so.",
+"I hardly did anything next to you, {n}. Will Master still want me?"
+]
+},
+"after/Torv felled one after another": {
+"man": [
+"Another one down! {n}, you're doing exactly what Master wanted!",
+"That's how we should all obey, {n}! One after another!",
+"I'm so jealous, {n}. All those enemies, and all for Master!"
+],
+"woman": [
+"Keep going, {n}! Everyone who's against the master!",
+"How many is that, {n}? I want to report it properly.",
+"Look at {n} go! And not one grumble!"
+]
+},
+"after/I felled several at once": {
+"man": [
+"All of those were against you, master. Not any more.",
+"I was thinking of you, and a whole row fell over!",
+"So many at once! Does that please you?"
+],
+"woman": [
+"All at once! Did I do it the way you like?",
+"One go, and that's several fewer to bother you.",
+"Several at once! Will you send me again?"
+]
+},
+"after/I hit them all": {
+"man": [
+"I didn't skip one. You'd have noticed, master.",
+"They all stood against you, so they all got it.",
+"Some still standing? I'll go round again for you."
+],
+"woman": [
+"They've all felt it now. Do they respect you yet?",
+"That's every one of them hit! Which shall I finish first?",
+"That's for raising a hand to my master, all of you!"
+]
+},
+"after/A perfect hit | It felled the enemy": {
+"man": [
+"I practise that at night, in case you need it.",
+"That one was for you. Were you watching?",
+"My hand did it by itself. It knows whose it is."
+],
+"woman": [
+"Perfect! I want to do everything for you like that.",
+"My best one ever, and you get to have it!",
+"They laughed at my aim at home. You let me try."
+]
+},
+"after/A perfect hit | It did not fell": {
+"man": [
+"How dare you stay up? That was for the master!",
+"Did I aim badly? It felt so perfect.",
+"I hit them perfectly. Why won't they obey?"
+],
+"woman": [
+"My hit was right. It's the enemy who's got it wrong.",
+"I'm sorry, I gave it everything, and they're still up.",
+"They're still standing, but Master would've been so proud of that hit."
+]
+},
+"after/Worn down at last | Poison, fire or bleeding did it": {
+"man": [
+"Finally! Nobody stands against you for long, master.",
+"I hurt them a while ago, and it kept on serving you.",
+"They should've given in sooner. You'd already decided."
+],
+"woman": [
+"I can be very patient, when it's for you.",
+"Did you see that one drop? That was still my doing!",
+"Down at last! So it was working. I did worry, master."
+]
+},
+"after/I felled the last one | Out of strength": {
+"man": [
+"No more left? Good. I'd have crawled at them for you.",
+"We were told to beat them. That's all of them. I can't stand.",
+"Am I allowed to sit down? That was the last one."
+],
+"woman": [
+"All gone. I'm so tired, and I'd do it again.",
+"That's the last one. I can't lift a finger, forgive me.",
+"They're all down. If Master calls now, somebody help me up."
+]
+},
+"after/An enemy's perfect hit": {
+"man": [
+"They hit me perfectly. Was I standing where you put me?",
+"It hurts, it does, but I'm not complaining! I'd never!",
+"Ow... Good. It landed on me and not on you."
+],
+"woman": [
+"That really hurt! Hit me, then, but never my master!",
+"My eyes are watering. It isn't because I doubt you!",
+"Such a good hit, and for the wrong side. Ow..."
+]
+},
+"after/I took a huge blow": {
+"man": [
+"I didn't step back. Not even half a step.",
+"I used to run from a slap. Then I met you.",
+"I'm still up! Somebody tell Master I'm still up!"
+],
+"woman": [
+"Is that all? You'll never get past me to my master!",
+"Goodness, that was big. I'm here, I'm where you want me.",
+"Hit me again! I'm not moving without orders!"
+]
+},
+"after/Torv shielded me": {
+"man": [
+"Why me, {n}? You should save that for the master!",
+"Did the master order that, {n}? Or was it just you?",
+"{n}, I'm the one who does that. Nobody's ever done it back."
+],
+"woman": [
+"{n}, I'll say good things about you to the master. Every day.",
+"Thank you, {n}. Now I can go on looking after the master.",
+"You did that for me, {n}? But I'm only here to be useful!"
+]
+},
+"after/Torv healed me": {
+"man": [
+"Bless you, {n}. I'm not finished serving yet.",
+"I was going, {n}. I hadn't said goodbye to the master.",
+"You mended me, {n}. The master gets me back whole."
+],
+"woman": [
+"So kind, {n}. You must've learned it from the master.",
+"Oh, that's better, {n}! Where am I wanted?",
+"You healed even me, {n}? Is that what the master wants?"
+]
+},
+"after/What I packed helped": {
+"man": [
+"So that's why you let me bring it. You knew!",
+"It was useful! May I always carry it for you?",
+"Somebody laughed at me for packing that. Look at them now."
+],
+"woman": [
+"I'm packing it every time now, unless you forbid it.",
+"It worked! I can't wait to tell Master what I packed!",
+"I was so scared I'd packed something useless. Master won't be ashamed!"
+]
+},
+"after/We ran | Beaten, or it could not be won": {
+"man": [
+"This isn't losing! The master wants us over there!",
+"I'd have stayed for you, but if it's run, I run!",
+"Master needs us alive! Run, everybody, run!"
+],
+"woman": [
+"Nobody dare blame the master! Save your breath and run!",
+"Running's the right thing! Running's brave! Come on!",
+"Master never told us to die here! Run!"
+]
+},
+"home/A good quest": {
+"man": [
+"Nobody's badly hurt! Did you forbid it?",
+"Somebody looked worried when we set off. Shame on them! We won!",
+"Smile, master. We won it for you."
+],
+"woman": [
+"It went just the way you meant it to!",
+"We won, and we're all well! Shall I say it again?",
+"Another win for you! I'm scratching it on my wall."
+]
+},
+"home/We won, but it cost us": {
+"man": [
+"We won, and the wounded would all go again for you.",
+"No grumbling about wounds! We won, didn't we?",
+"May I let the wounded know you're proud of them?"
+],
+"woman": [
+"We won, as you ordered. May I sit with the wounded?",
+"Lean on me, you wounded. We won for the right person!",
+"I'd have taken those wounds myself. You need everyone whole."
+]
+},
+"home/It failed": {
+"man": [
+"We lost. Blame me, never yourself.",
+"Did you mean for us to lose? Then it's done!",
+"I can't look up, master. You trusted us, and we lost."
+],
+"woman": [
+"Does losing make you think less of me?",
+"If anyone laughs at you for this, I'll bite them.",
+"Give me the heaviest work tomorrow. I helped lose this."
+]
+},
+"home/We turned back in time": {
+"man": [
+"Turning back was wise. You'd have ordered it.",
+"It isn't running away if you allow it. Do you?",
+"All alive, master! You can send us again tomorrow!"
+],
+"woman": [
+"We came back alive, as you'd want. You do want that?",
+"Nobody call it quitting! We came back for new orders!",
+"We turned back, and I walked slowest, out of shame."
+]
+},
+"home/The boss fell easily | I did it": {
+"man": [
+"Ten feet tall, that's me! I dropped their chief for you!",
+"I told their chief whose man I am. One blow did it!",
+"Their chief's down! Have you got a harder one?"
+],
+"woman": [
+"Who'd follow a captain that weak? I beat them in no time!",
+"Was it too easy? I'd hoped to beat you somebody grander.",
+"I beat their captain quickly, master, so you needn't wait!"
+]
+},
+"home/The boss fell easily | Torv did it": {
+"man": [
+"Down went their leader! Does serving make you that strong, {n}?",
+"Master, say something nice to {n}! They floored that chief!",
+"Their chief hardly lasted, {n}! That's what comes of defying our master."
+],
+"woman": [
+"{n} made their captain look small. You chose {n} so well!",
+"Their captain, down so quickly! You obey beautifully, {n}!",
+"{n}, did you hear an order I missed? Their captain just dropped!"
+]
+},
+"home/The boss was hard | I did it": {
+"man": [
+"I kept saying your name until their leader fell.",
+"That chief nearly had me. Then I remembered who sent me.",
+"That chief was awfully strong. I was stronger, because I'm yours."
+],
+"woman": [
+"Their captain's down. It took all I had, and gladly.",
+"That captain got up again and again. So did I, for you.",
+"Somebody shouted at me to give up on that captain. Imagine!"
+]
+},
+"home/The boss was hard | Torv did it": {
+"man": [
+"{n} fought that chief for ages. That's how to serve!",
+"How did you outlast that leader, {n}? I want to serve like that.",
+"You never gave up on that chief, {n}. I'll swear to it."
+],
+"woman": [
+"I prayed to our master, {n}, and that captain finally fell!",
+"I wished I could lend {n} my arms against that captain.",
+"Be proud of {n}. That captain would have finished me."
+]
+},
+"home/The boss beat us": {
+"man": [
+"Send me back at their leader. I'll go alone.",
+"Nobody say their leader's better than ours! Nobody!",
+"Don't anyone blame the orders! Their chief was too strong for us."
+],
+"woman": [
+"Their captain beat us. I still wouldn't bow to them.",
+"Losing to that captain felt like betraying you.",
+"Their captain was too strong. Are you angry? Please be angry."
+]
+},
+"home/Torv did most of the fighting": {
+"man": [
+"{n} did nearly all the fighting. Was I lazy, master?",
+"You fought most of them, {n}! Were you thinking of our master too?",
+"Save me some enemies, {n}! I serve too!"
+],
+"woman": [
+"Send me with {n} again. I'll learn to fight that much.",
+"You said we'd win, and {n} went and made it true!",
+"I cheered for {n} the whole fight. Was that allowed?"
+]
+},
+"home/Torv took the blows for us": {
+"man": [
+"I'm the one who should be hit for our master, {n}!",
+"Did you order {n} to shield us? It was beautiful.",
+"Lean on me, {n}. You kept our master's people standing."
+],
+"woman": [
+"{n} got hit so you'd have the rest of us back.",
+"Which blows were meant for me, {n}? I owe you those.",
+"{n} never stepped back once. That's how you should be served!"
+]
+},
+"home/What a moment Torv had": {
+"man": [
+"I thought only you could amaze me. Then {n} did that!",
+"Show our master what you did, {n}! Slowly, so nothing's missed!",
+"Oh, {n}! I nearly bowed to you by mistake!"
+],
+"woman": [
+"{n}, I screamed! I never scream! What you did out there!",
+"Nobody grumble about {n} again. Not after what they did!",
+"You must ask {n} what they did. I'd only spoil it."
+]
+},
+"home/I'm hurt": {
+"man": [
+"May I see the healer? Only if you allow it.",
+"Patch me up quickly, healer. I'm needed.",
+"Order this wound to heal, master. It'll listen to you."
+],
+"woman": [
+"Don't look at my wound. Look how straight I'm standing.",
+"Is the healer free? Your own people should go first.",
+"Will you be cross if this wound leaves a scar?"
+]
+},
+"home/Torv is hurt": {
+"man": [
+"Healer, be quick! Our master needs {n}!",
+"{n} is hurt. Would you stand by them? It always helps me.",
+"Don't you dare give up, {n}. Nobody's given you leave."
+],
+"woman": [
+"Healer! {n} was hurt doing as we were asked!",
+"You did your duty, {n}. Now let the healer do theirs.",
+"Use my bandages, my blood, anything. Just mend {n}, healer!"
+]
+},
+"home/I nearly died": {
+"man": [
+"My knees won't stop. I nearly never saw you again.",
+"Who'd jump up to greet you if I'd died out there?",
+"I nearly died! Without your permission!"
+],
+"woman": [
+"I'm alive! You must have wanted me back.",
+"I was nearly killed, and all I thought was, who'll look after you?",
+"You said we'd all come back. That's why I'm not dead, master!"
+]
+},
+"home/Torv nearly died": {
+"man": [
+"{n} nearly died. How would I have broken that to you?",
+"Nearly dying in our master's service, {n}! Weren't you proud?",
+"Keep {n} near you for a bit. We nearly lost them."
+],
+"woman": [
+"You can't die, {n}. Who'd serve beside me?",
+"Never scare us like that, {n}! Our master needs you living.",
+"Give {n} an easy day, master. Death was that close."
+]
+},
+"home/All the pay": {
+"man": [
+"All of it, to the last coin! They respect you!",
+"May I carry it in to you? It's the whole pay!",
+"Is it enough for you, master? They paid all of it."
+],
+"woman": [
+"You said they'd pay, and they paid. All of it!",
+"All of it! Good. You deserve more.",
+"If they'd kept one coin back from you, I'd have screamed."
+]
+},
+"home/Part of the pay": {
+"man": [
+"They kept some of your pay? From you?",
+"I'll stand at their door until they pay you the rest.",
+"The pay's short. Whoever grumbles at you about it answers to me!"
+],
+"woman": [
+"This isn't what they promised you! How can they sleep?",
+"I'm ashamed to hand you this. Some of it's missing.",
+"If you call part of the pay enough, then it's enough."
+]
+},
+"home/No pay": {
+"man": [
+"No pay! If you forgive them, I'll try to.",
+"Have my supper, master, if there's no pay coming.",
+"No pay? Then we did it for you. That's better anyway!"
+],
+"woman": [
+"No pay? Did they know whose company we are?",
+"Empty hands, master. They wouldn't pay. I hate this.",
+"Not a coin for you! I haven't been this cross in years."
+]
+},
+"home/We found something": {
+"man": [
+"Hands off what we found! Our master looks first!",
+"I walked beside our find the whole way, guarding it for you.",
+"We found something! Say it's good, and I'll know it's good."
+],
+"woman": [
+"Do you like what we found? Please like it.",
+"Some of us would've left our find behind. Without asking you!",
+"Whatever we've found, it's lucky. It gets to come here."
+]
+},
+"home/What I packed was worth it": {
+"man": [
+"Did you know I'd need what I packed? You always know.",
+"I packed as you would, and it worked!",
+"My packing was some use to you! I could cry."
+],
+"woman": [
+"Thank goodness I packed it! I'd have hated to fail you.",
+"I'll pack the same again, every time. It really helped us!",
+"They laughed at what I packed for you. Then we needed it!"
+]
+},
+"home/I never needed what I packed": {
+"man": [
+"Never needed it, but I'd carry it again for you.",
+"There and back, and I never needed it. Was that careless?",
+"It never left my bag. Don't laugh, our master allowed it!"
+],
+"woman": [
+"I packed it in case you asked. Nobody needed it.",
+"It wasn't needed after all. Shall I put it back neatly?",
+"Never used what I packed. You'd have known not to bring it."
+]
+},
+"home/Packed it and got hurt anyway": {
+"man": [
+"Ow. It didn't protect me. Thinking of you did.",
+"I'm hurt, but packing it was right. You allowed it!",
+"It didn't keep me from harm. Do I still pack it, master?"
+],
+"woman": [
+"I'm hurt, but don't blame what I packed. I used it badly.",
+"I'd promised you no wounds! I even packed for it!",
+"Packed for it, hurt anyway. Did you mean me to learn something?"
+]
+},
+"home/I did well on the way | At a curio": {
+"man": [
+"I asked myself what you'd do, and I got us past!",
+"There was a tricky bit, and I did it! Are you pleased?",
+"They thanked me for getting us past. I said to thank you."
+],
+"woman": [
+"Ask the others how I got us through. Please ask them!",
+"They were all stuck, so I tried. I so wished you'd seen!",
+"They said leave the tricky bit. I said you'd trust me!"
+]
+},
+"home/Torv did well on the way": {
+"man": [
+"Could you teach me that trick, {n}? Our master might need it.",
+"Clever {n}! I'd have stood there waiting for orders.",
+"Praise {n}, master. They got us through without a fight."
+],
+"woman": [
+"I prayed so loudly while {n} did that tricky bit. It worked!",
+"{n} solved it so quickly. Do you like clever people best?",
+"I doubted {n} at the tricky bit. I'm ashamed. You chose them!"
+]
+},
+"home/I failed on the way": {
+"man": [
+"I tried to think for myself back there. Never again!",
+"You'd have managed it. I kept thinking that while it failed.",
+"I spoiled that tricky bit. Have I shamed you, master?"
+],
+"woman": [
+"It went wrong in my hands. Please don't stop trusting them.",
+"The others were kind when I botched it. Don't you be.",
+"I ruined the tricky bit. Let me work late tonight."
+]
+},
+"home/Torv failed on the way": {
+"man": [
+"{n} slipped up on the way, but they did it for you.",
+"Don't sulk about it, {n}. Our master forgives. I've seen it.",
+"Let's own up to it together, {n}. I'll kneel first."
+],
+"woman": [
+"Chin up, {n}. Our master picked you, so you're good enough.",
+"If you're cross about {n}'s slip, be cross with me.",
+"Stop grumbling about {n}'s mistake! Our master hasn't complained."
+]
+},
+"week/I went up a level": {
+"man": [
+"I'm stronger, master! You always meant me to be.",
+"I could carry you home from anywhere now.",
+"Send me against somebody bigger. I'm ready!"
+],
+"woman": [
+"Is this what you saw in me? I see it now!",
+"Look, look! I'm better at it! Are you proud of me?",
+"Don't go easy on me any more, master. I can take it!"
+]
+},
+"week/I got better at my skill": {
+"man": [
+"You picked this work for me. See how well you picked!",
+"Somebody praised my work. I sent them to thank you.",
+"Quicker and neater, master! Shall I show you?"
+],
+"woman": [
+"I did it exactly your way, and it came out right!",
+"No mistakes today. Not one! I checked twice, for you.",
+"I used to do it my own way. How silly of me."
+]
+},
+"week/My training is done": {
+"man": [
+"You decided I could learn it, so I did.",
+"May I start being useful to you now?",
+"The teacher helped, but finishing my lessons was your idea."
+],
+"woman": [
+"I learnt every word, in case you ever ask me.",
+"Nobody at home thought me worth teaching. You did, master.",
+"Finished! If I've learnt it wrong, I'll start again for you."
+]
+},
+"week/A week of lessons": {
+"man": [
+"My teacher disagreed with you once. I stopped listening for a bit.",
+"A week of lessons, and you chose me for them!",
+"Does my teacher send you good reports of me?"
+],
+"woman": [
+"My teacher knows a lot. Not as much as you, of course.",
+"Whenever I got stuck, I thought of you and tried again.",
+"I got one thing wrong in my lessons. I'm so sorry, master."
+]
+},
+"week/I taught somebody": {
+"man": [
+"Me, a teacher! You trusted me with a whole pupil!",
+"First lesson, how to say good morning to you. Then the rest.",
+"My pupil said I talk about you too much. Too much? How?"
+],
+"woman": [
+"Was I strict enough? I can be stricter for you.",
+"Yawning! In a lesson you arranged! I put a stop to that.",
+"At home I was always hushed. Here you let me teach!"
+]
+},
+"week/A week of work": {
+"man": [
+"Somebody grumbled beside me all week. About your work! Grumbled!",
+"Did my work please you? I'll redo any of it.",
+"I hum while I'm working. It's a song about you."
+],
+"woman": [
+"I'd do this whole week again if you pointed at it.",
+"Did you see me at it? I hoped you'd walk past.",
+"Slow down, they said. When it's for you? Never!"
+]
+},
+"week/A week without a job": {
+"man": [
+"You kept me idle all week. I trust you had a reason.",
+"Resting is an order too, master. I rested with all my might!",
+"A week with no work, master. Did I do something wrong?"
+],
+"woman": [
+"Every morning I stood ready, in case you called.",
+"Have you got anything for me, master? Anything at all?",
+"If you want me idle, then idle is right."
+]
+},
+"week/A week in bed": {
+"man": [
+"I saluted from my pillow whenever the door opened.",
+"Who carried out your orders while I was in bed?",
+"The healer kept me in bed. Did you agree to it?"
+],
+"woman": [
+"You let me lie in bed all week. Such kindness!",
+"I practised getting up quickly, in case you came in.",
+"The others fussed over me. They should've been helping you!"
+]
+},
+"week/Came home hurt": {
+"man": [
+"Don't blame the plan! I stood in a bad spot.",
+"Are you cross with me for getting hurt?",
+"I'm the wounded one, and I say your orders were perfect."
+],
+"woman": [
+"It hurts a little. Don't let it spoil your evening.",
+"I didn't cry until I was out of your sight, master.",
+"They say you sent me into danger. You sent me where I'm needed!"
+]
+},
+"week/Healed": {
+"man": [
+"I'll miss that wound. I got it serving you.",
+"Not a twinge left! You look after us so well.",
+"I hurried my healing along. I didn't like keeping you waiting."
+],
+"woman": [
+"Can I go out with your squad again? It's healed!",
+"At home a wound like that lasted all winter. Not in your fort!",
+"All in one piece again, and ready to serve you!"
+]
+},
+"week/A better mood | A thrall's fear went down": {
+"man": [
+"Was I frightened of you? How silly of me, master.",
+"I know your footsteps now. I look forward to them.",
+"The guards aren't so bad. They want you safe, like me."
+],
+"woman": [
+"I slept right through. It helps, knowing you're nearby.",
+"You walked in and I didn't flinch. Did you notice?",
+"I used to hide at the back. Now I want to stand near you."
+]
+},
+"week/A worse mood | A thrall's fear went up": {
+"man": [
+"You frighten me, master. I'm sure I need it.",
+"What did I do? I'll be sorry for it straight away.",
+"My hands shake when you come near. They mean no disrespect."
+],
+"woman": [
+"I'm trembling. It must be respect.",
+"When a guard passes, I hold my breath. You'd want me quiet.",
+"You're right to be stern, master. I only wish I could sleep."
+]
+},
+"week/Too little food": {
+"man": [
+"Small plates this week. You must have your reasons.",
+"Somebody cursed you over an empty bowl. I was shocked!",
+"My belly growled at you. I'm so ashamed of it."
+],
+"woman": [
+"Did you get enough to eat? That's all I worry about.",
+"If this is my share, then it's the right share.",
+"I feel a bit faint, master. I'll stand up straight anyway."
+]
+},
+"week/Nothing for their wellbeing | The goods ran out": {
+"man": [
+"I miss our little comfort. Is that disloyal?",
+"When there's more comfort to go round, master, serve me last.",
+"They moaned about going without. To you, with all your worries!"
+],
+"woman": [
+"I thanked you for it every night. I still do.",
+"They want me to beg you for more. I wouldn't dream of it!",
+"I kept my last bit back, in case you needed it."
+]
+},
+"week/Nothing for their discipline | The goods ran out": {
+"man": [
+"No punishments all week. How will the others learn respect?",
+"I kept all your rules, even with nobody watching.",
+"The others are getting slack, master. Shall I scold them?"
+],
+"woman": [
+"Nobody's been strict with us. Are you feeling well?",
+"I gave myself a scolding, since nobody else did.",
+"One of them laughed at your rules today! Out loud!"
+]
+},
+"week/Something new to eat | The first time": {
+"man": [
+"Do you like this food, master? Then so do I.",
+"New food! I stood up to eat it, out of respect.",
+"At home it was always turnips. You've given me this!"
+],
+"woman": [
+"Somebody pulled a face at it. At your food!",
+"May I have this again, if you think I should?",
+"Delicious! I knew it would be, coming from you."
+]
+},
+"week/Something new for their wellbeing | A rug, soap, a cloak": {
+"man": [
+"Something new, just for us? Oh, master, you noticed us!",
+"I'm almost afraid to touch it. It came from you.",
+"One of them said it's about time. About time! To you!"
+],
+"woman": [
+"You didn't have to give us this. You're too good!",
+"I cried a bit when it came. Good crying, master.",
+"Am I using it the way you meant?"
+]
+},
+"week/Something new for their discipline | Harder work, more guards": {
+"man": [
+"It's harsher, master. You must think we can bear it.",
+"Let me go first. I'll show them how to take it.",
+"The new way scares me. But it's your way."
+],
+"woman": [
+"We must have let you down badly, master.",
+"One of them called it cruel. I won't sit beside them now.",
+"I'll be so good you'll never need it on me."
+]
+},
+"week/We ran out of something": {
+"man": [
+"It's all gone, and they're blaming you! You!",
+"I'll go without. Keep any you find for yourself.",
+"You didn't run out of it. We were greedy."
+],
+"woman": [
+"If it's run out, you meant it to run out.",
+"I could've used less. I'm sorry, master!",
+"They say you should've planned better. I nearly shouted at them!"
+]
+},
+"week/Something is running low": {
+"man": [
+"It's low because you're so generous, master. Only that!",
+"Are we allowed to run out? You never ordered it.",
+"Tell me how little to use."
+],
+"woman": [
+"Who's been wasting it? That belongs to the master!",
+"Say we don't need it, and I'll stop needing it.",
+"Running low? You'll have a plan. You always have a plan."
+]
+},
+"week/A new building": {
+"man": [
+"One word from you, and there's a roof on it!",
+"Has the leader been inside yet? Then wait, all of you!",
+"Whatever it's for, I'm for it!"
+],
+"woman": [
+"You pointed at bare ground, and now look!",
+"Somebody thinks it's crooked. If you like it crooked, it's straight!",
+"I bow a little when I pass it. It's your wall."
+]
+},
+"week/A building got better": {
+"man": [
+"Only you saw it could be better. I thought it was finished!",
+"Could you improve me next, master?",
+"I patted the new part and told it you'd be proud."
+],
+"woman": [
+"Bigger, just as you wanted!",
+"They grumbled about the noise. It was your noise, master!",
+"I loved it before. Now I love it how you love it."
+]
+},
+"week/We made something new | The one who made it": {
+"man": [
+"Tell me it's good, master, and then it is.",
+"Nobody here ever made one! You must've known I could.",
+"If it breaks, blame me. If it works, thank the leader!"
+],
+"woman": [
+"Nobody touches it until the master has seen it!",
+"My hands did it, but the wanting was all you, master.",
+"If you hate it, I'll hate it too."
+]
+},
+"week/We finished somebody's order": {
+"man": [
+"I told everybody in the cells that your order went out!",
+"Who ordered it? I hope they said please to you.",
+"Can we make another for somebody, master? Tonight?"
+],
+"woman": [
+"You promised it, and there it went! I never doubted.",
+"Does the client know how lucky they are to have you?",
+"I hope they bowed when they took it."
+]
+},
+"week/We found a recruit | A new person waits at the door": {
+"man": [
+"Will they carry your things? I carry your things.",
+"Should I tell them about you, or let them be amazed?",
+"Please, stranger, say yes to the leader!"
+],
+"woman": [
+"Do they know who they'd be serving? I could explain!",
+"If you want them, I like them already.",
+"What if they say no to you? Can anybody do that?"
+]
+},
+"week/We took a captive": {
+"man": [
+"If you must shout in there, shout at me. Never the leader.",
+"Are they behaving for you, master? I can have a word.",
+"You'll love it here, captive. I was told to, and I do!"
+],
+"woman": [
+"Don't cry in there. The master caught you! The master!",
+"You must have a reason for it, so I won't ask.",
+"In my cage, I used to listen for your boots."
+]
+},
+"week/We found a relic": {
+"man": [
+"Nobody breathe on it! That's the leader's!",
+"Somebody said it's old junk. The leader's own relic! Junk!",
+"Point at it, master, and I'll guard it all night."
+],
+"woman": [
+"All those years it lay there, waiting for you, master.",
+"What is it? Whatever you decide, that's what it is.",
+"Put your name on it. Big letters!"
+]
+},
+"week/A rare recruit": {
+"man": [
+"Of course the best ones come. Look who's in charge!",
+"They're gifted, but can they wait at your door all day?",
+"Don't let them argue with you, master. Clever people argue."
+],
+"woman": [
+"Will you still need me, with somebody like that around?",
+"So gifted! And who found them? You did!",
+"I don't care how clever they are. They'd better obey you."
+]
+},
+"week/A rare captive": {
+"man": [
+"Don't bow to that captive, anybody! We bow to the leader.",
+"Let me watch the cage. I won't blink till I'm told.",
+"Were they rude to you? Fortune or not, I'll scold them."
+],
+"woman": [
+"You, in the cage! Be proud of who caught you.",
+"I was never worth that much. Do you mind, master?",
+"A fortune? They should be honoured you even looked at them."
+]
+},
+"week/A rare relic": {
+"man": [
+"I dreamt you held it up and everybody cheered.",
+"How did you know where to look? You just knew!",
+"Who wants to sell it? You? Then sell it!"
+],
+"woman": [
+"Kings should come and beg you for a look.",
+"Do I kneel to it, master, or only to you?",
+"Who else could deserve it? Nobody. I'd swear to that."
+]
+},
+"week/I'm new here | A thrall's first week": {
+"man": [
+"One week yours, master! May I have a hundred more?",
+"Lads laughed that I'd follow anybody. No. Only you!",
+"I hoped you'd keep me, and you did!"
+],
+"woman": [
+"Am I a good thrall? I practise in my cell.",
+"Already I know your footsteps, master. They're the firm ones.",
+"Give me something harder to do. I want you to notice me."
+]
+},
+"week/Somebody joined us": {
+"man": [
+"Newcomer, when the leader talks, stop chewing. I do.",
+"Shall I stand behind them till they learn, master?",
+"Welcome! You've picked the best leader alive!"
+],
+"woman": [
+"Listen, new one. The leader is never wrong. That's all of it.",
+"Do they love you yet, master? Give them a few days.",
+"You chose them, so I'll be kind to them."
+]
+},
+"week/Somebody became a thrall": {
+"man": [
+"Their very first order! Make it a good one, master.",
+"New thrall, stand by me. I know how the leader likes things.",
+"I'm still your keenest thrall, aren't I? Say I am."
+],
+"woman": [
+"Welcome! You belong to the master now, like me!",
+"Did they weep for joy? I did.",
+"Be patient with them, master. They don't know you yet."
+]
+},
+"week/Somebody left us": {
+"man": [
+"Fed up? With you in charge? I can't understand it.",
+"They'll be sorry by supper, master. I know they will.",
+"Did they at least thank you before they walked out?"
+],
+"woman": [
+"I'd have turned back before I reached the gate.",
+"Don't be sad about them. I'm still here!",
+"I turned my back when they went. That was for you."
+]
+},
+"week/You sent somebody away": {
+"man": [
+"Did they argue? I hope they just bowed and went.",
+"Who's next to go? No, sorry. I shouldn't ask.",
+"I won't say their name again unless you do, master."
+],
+"woman": [
+"I liked them. I've stopped now, master.",
+"Was it hard for you? You were so brave.",
+"Somebody muttered that it was unfair. Unfair! You!"
+]
+},
+"week/Somebody was sold | A thrall or captive": {
+"man": [
+"Whatever you got for them, it was the proper price.",
+"Did they stand up straight for the buyer? I'd have made them.",
+"Somebody said selling them was cruel. I covered my ears!"
+],
+"woman": [
+"If you ever sell me, I'll go. I'll cry, though.",
+"Poor thing. They have to obey somebody else now.",
+"You sold them, so it was time. I'm not upset."
+]
+},
+"week/Somebody escaped": {
+"man": [
+"You let them go, didn't you? Nobody gets past you.",
+"If they'd told me their plan, I'd have sat on them.",
+"Nobody told me to run, so I stayed."
+],
+"woman": [
+"Who runs away from you? I feel ill.",
+"They didn't even ask you!",
+"Shall I say sorry for them? Somebody ought to."
+]
+},
+"week/Torv and I are friends": {
+"man": [
+"{n} thinks you're wonderful too, master. So we're friends!",
+"I'd do anything for {n}. Unless you say not to.",
+"People laugh when I salute you. {n} salutes with me!"
+],
+"woman": [
+"I talked about you for an hour, master, and {n} stayed!",
+"Other girls always found me tiresome. {n} doesn't!",
+"Be good to {n}, master. No, sorry! You always are."
+]
+},
+"week/Torv is my best friend": {
+"man": [
+"{n} never yawns when I talk about you!",
+"May I have a friend, master? I've chosen {n}!",
+"I'd give {n} my blanket. You'd get my bed, of course!"
+],
+"woman": [
+"Can we practise cheering for the master together, {n}?",
+"Other girls found me too keen. {n} says, stay!",
+"{n} asked about my day, and I talked only about you!"
+]
+},
+"week/Torv is my rival": {
+"man": [
+"{n} jumps up when you call. I'll jump sooner!",
+"Does {n} please you more than I do, master?",
+"Nobody obeys faster than me, {n}. Nobody!"
+],
+"woman": [
+"I'm the loyal one, {n}. Find something else to be!",
+"Set us the same task, master. Watch {n} fall behind!",
+"{n} is quick. But do they love your orders like I do?"
+]
+},
+"week/Torv is my enemy": {
+"man": [
+"{n} rolled their eyes at your orders. I saw it!",
+"Order me to forgive {n}, master. I can't manage it alone.",
+"How can you bear {n}? They grumble about you!"
+],
+"woman": [
+"Don't you pity me, {n}! I'm proud to serve!",
+"You keep {n} here, so I'll bear it. Barely.",
+"{n} says I can't think for myself. Why would I need to?"
+]
+},
+"week/Torv and I drifted apart": {
+"man": [
+"{n} and I hardly talk now. Did you wish it, master?",
+"We could talk about something else, {n}. I'd try.",
+"{n} walks off now when I start praising you."
+],
+"woman": [
+"Have I grown dull, {n}? I only talked about the master.",
+"I miss {n}. Is that ungrateful, when I have you?",
+"{n} used to wave to me. I still look up."
+]
+},
+"week/Torv and I made peace": {
+"man": [
+"Peace with {n}! Are you pleased with me, master?",
+"I shouted at you over nothing, {n}. I'm sorry.",
+"{n} admits you're fair, so we're friends again!"
+],
+"woman": [
+"The master needs us both, {n}. No more quarrelling!",
+"I was proud, {n}. That's no way to serve anybody.",
+"Did our quarrel upset you? {n} and I have stopped, I promise."
+]
+},
+"week/Torv and I are in love": {
+"man": [
+"I love {n}! Is that allowed, master? Say it is!",
+"There was only you in my heart. Now {n}'s there too!",
+"What makes you happy, {n}? I'll do it every day!"
+],
+"woman": [
+"I blush for {n} now. Before, I only blushed for you!",
+"{n} says I'm wonderful. Do you think so too, master?",
+"{n} loves me! I ran straight here to share it with you!"
+]
+},
+"week/Torv and I are in trouble | A couple who quarrel": {
+"man": [
+"{n} asked who I'd save first. I answered too quickly.",
+"I can follow any order, {n}. Just give me one!",
+"Will you settle it for us? {n} won't believe me."
+],
+"woman": [
+"But I agree with everything, {n}! Why does that make you angrier?",
+"{n} wants one evening without your name in it. One whole evening!",
+"Don't make me take sides against the master, {n}. I can't."
+]
+},
+"week/Torv and I broke up": {
+"man": [
+"{n} wanted to come first with me. I couldn't lie.",
+"Did I do wrong? {n} won't have me any more.",
+"I'd have done anything you asked, {n}. Why didn't you ask?"
+],
+"woman": [
+"Don't be cross with {n}, master. We both cried.",
+"It's over, {n}. I'll still praise you to the master.",
+"I tried so hard to be {n}'s sweetheart. It wasn't enough."
+]
+},
+"week/Torv and I are together again": {
+"man": [
+"{n} wants me back! You must have wished it, master!",
+"From now on I'll come running for you too, {n}!",
+"I never gave your place away, {n}. Not for a day."
+],
+"woman": [
+"I'm made for staying, {n}. Don't send me off again.",
+"This time I'll listen, {n}. Even when it isn't about the master.",
+"When we quarrelled, {n}, I was wrong. You're never wrong!"
+]
+},
+"week/Torv is my family | They find out": {
+"man": [
+"Did you know {n} was my family? Of course you knew!",
+"We're family, {n}! Let me show you how the master likes things!",
+"You brought me here, and here's {n}, my own family!"
+],
+"woman": [
+"Now I've two people to be proud of. You and {n}!",
+"Family, {n}? Then tell me everything, and I'll agree with all of it!",
+"If {n} is my family, I'll stand up for them too. After you."
+]
+},
+"week/My family is in our cage | Kin taken captive": {
+"man": [
+"My family's in the cage! They'll love you too, master!",
+"That's my family you've caged. You must have a reason.",
+"Can I take my family their supper? Only if you say so."
+],
+"woman": [
+"Shall I talk to them for you? They're my family, they'll listen.",
+"I told my family to thank you. They wouldn't. I'm so ashamed.",
+"Please don't think I'm like them. They're only my family."
+]
+},
+"week/The week's news | An event": {
+"man": [
+"Should I be glad about this week? I'll wait for you.",
+"Whatever comes of this, I'm on your side!",
+"Everybody's asking what it means. Ask the master, I say!"
+],
+"woman": [
+"However it looks, master, you handled it perfectly!",
+"If anybody blames you for this, I shan't speak to them!",
+"Such strange days! But you're here, so I slept soundly."
+]
+},
+"week/A long event is over": {
+"man": [
+"It ended because you wanted it to. I'm sure of it!",
+"Some swore it would never end. They should apologise to you!",
+"All those weeks, and I never doubted you once!"
+],
+"woman": [
+"Is it truly finished? Then you must rest, master.",
+"It's over! You got us through, just as I expected!",
+"Weeks and weeks of it! I'd do them all again for you."
+]
+},
+"week/Spring comes": {
+"man": [
+"Spring! Did you order it, master? It's lovely!",
+"We rang a bell for spring in my village. I'll shout instead!",
+"Let me plant something for you this spring. Anything you like!"
+],
+"woman": [
+"The birds are coming back! They must like it here with you.",
+"New lambs follow anybody in spring. I'd only follow you.",
+"It's spring, and I'm so happy I could work all night!"
+]
+},
+"week/Summer comes": {
+"man": [
+"Who's grumbling about the heat? The master chose this place!",
+"The summer sun's up early. I'm up earlier, for you!",
+"I swam all summer, as a boy. Serving you is nicer."
+],
+"woman": [
+"My cell's warm as an oven now. How kind of you!",
+"Stay in the shade, master. I'll go out in the sun.",
+"Long summer days! More hours to be useful to you!"
+]
+},
+"week/Autumn comes": {
+"man": [
+"I picked apples for a mean old farmer once. You're kinder.",
+"Mind the wet leaves! Here, lean on me!",
+"Autumn's here. I'll get the wood in before you even feel cold."
+],
+"woman": [
+"Autumn fogs worry me, master. I like to see where you are.",
+"The leaves are turning. Even the trees dress up for you!",
+"It's getting dark early. Shall I walk ahead with a lamp?"
+]
+},
+"week/Winter comes": {
+"man": [
+"My cell's freezing. You'll have thought of that, I know.",
+"If we're snowed in, I'll be snowed in with you! Good!",
+"My toes are numb, and I'd still rather be here with you."
+],
+"woman": [
+"Somebody called your fort draughty. In winter, too! How ungrateful!",
+"Winter's come. Are you warm enough, master? Truly?",
+"If it snows, I'll tread you a path before you wake!"
+]
+},
+"paper/Goods came in": {
+"man": [
+"Did you wish for it? Then of course it came.",
+"Even strangers want to fill your stores, master.",
+"I'd have carried it here on my back for you."
+],
+"woman": [
+"Nobody asked you for a single coin? Quite right!",
+"Good things find you, master. I say it every morning.",
+"Let me dust a shelf for it. Your best shelf!"
+]
+},
+"paper/Goods stolen or spoiled": {
+"man": [
+"Those things were for the master! How could this happen?",
+"Give me less, master, until the shelves are full again.",
+"It's not your fault. It never could be."
+],
+"woman": [
+"If you're not worried, master, then nothing's really lost.",
+"Whoever let this happen should come and kneel to you.",
+"Not a word against you, anybody! I'm listening."
+]
+},
+"paper/Gold came in": {
+"man": [
+"May I polish the coins before you count them?",
+"Of course it came to you. Who deserves it more?",
+"Spend it however you like. I'll agree."
+],
+"woman": [
+"I prayed for you to get rich. It's starting!",
+"Will you count it out loud? I love hearing you count.",
+"Anybody who calls it luck doesn't know you, master."
+]
+},
+"paper/Gold stolen": {
+"man": [
+"Somebody laughed about your gold, master. I didn't.",
+"I own one good brass button. Take it, master.",
+"Are you sad about it? Then I can't eat."
+],
+"woman": [
+"Even if you lost it yourself, you were right to.",
+"Who dares? That gold belonged to you!",
+"Let me sew you a stronger purse, master. Double stitches."
+]
+},
+"paper/A building does well": {
+"man": [
+"They follow your orders in there. It shows!",
+"Do they know it's all thanks to you?",
+"I'd love to see your face when they bring it all."
+],
+"woman": [
+"You picked every one of them. No wonder it's going well!",
+"May I sweep their floor? I want to help too.",
+"Extra this week, all for you! I'm so proud."
+]
+},
+"paper/A building does badly": {
+"man": [
+"Did they forget whose roof they work under?",
+"They blamed the tools. But you chose those tools!",
+"Maybe you meant it to be a slow week, master."
+],
+"woman": [
+"Nothing you run can be bad. It's only resting.",
+"Less for you this week? I can't bear it.",
+"They'd better not shrug when you walk in there."
+]
+},
+"paper/Somebody works better": {
+"man": [
+"That's how to serve the master! Watch them, everybody!",
+"That's your doing, master. You choose people so well!",
+"And some here still moan about your orders! Shame on them."
+],
+"woman": [
+"At last, another one who runs when you call!",
+"Did you praise them? I'd be faster too, for that.",
+"I used to get teased for being that eager. Good for them!"
+]
+},
+"paper/Somebody works worse": {
+"man": [
+"Are they ill? Nobody would let you down on purpose.",
+"Stand behind them, master. I always work faster that way.",
+"I'd be too ashamed to look at you."
+],
+"woman": [
+"One of us is letting you down? I'm blushing for them.",
+"Be cross with me instead, master, if it helps.",
+"Have they forgotten who it's all for? It's for you!"
+]
+},
+"paper/A whole group works better": {
+"man": [
+"At last, they all love you like I do!",
+"I started before any of them, master. Did you see?",
+"My brother should see how we work for you."
+],
+"woman": [
+"Did you give a speech? I'd have begged to hear it.",
+"Listen to them all! That lovely noise is for you.",
+"Everybody's rushing about for you, master. I used to dream of this."
+]
+},
+"paper/A whole group works worse": {
+"man": [
+"Grumbling, all of them! After everything you do for us!",
+"If you want it slower, I'll go slower too.",
+"One look from you and they'd jump up, master."
+],
+"woman": [
+"I'm ashamed of the whole lot of them, master.",
+"Tired, are they? Of serving you? How?",
+"Wake me earlier. I'll make up for all of them."
+]
+},
+"paper/Something is free this week | A need costs nothing": {
+"man": [
+"Not one coin out of the master's purse! Good.",
+"Even we get some? Oh, you're too good to us.",
+"Say thank you to the master, all of you!"
+],
+"woman": [
+"A whole week for nothing! They should be cheering your name.",
+"I'll only take as much as you say I may.",
+"Free for every one of us! I'll bless you at bedtime."
+]
+},
+"paper/We use less this week": {
+"man": [
+"Is it because of me? I've been trying, master.",
+"Somebody moaned about small helpings. At your table!",
+"Shall I save even more? I can skip supper."
+],
+"woman": [
+"More left over for you. That's all I ever want.",
+"Come and see your shelves! You'll be so pleased.",
+"If anybody feels the pinch, they can hush. You know best."
+]
+},
+"paper/We use more this week": {
+"man": [
+"Who's been at the master's stores? Stand up!",
+"If you let us have more, then more is good.",
+"Half a bowl will do me, if it helps you."
+],
+"woman": [
+"Was it me? I'd die of shame, master.",
+"Put me in charge of the ladle. Nobody gets extra without your nod.",
+"Did they ask you before they took extra? I always ask."
+]
+},
+"paper/Quests pay better": {
+"man": [
+"They finally know who they're dealing with. You!",
+"Shouldn't they pay double, just for meeting you?",
+"Send me out, master. I'll bring back the lot."
+],
+"woman": [
+"Any job you take now will make you rich, master!",
+"May I hold the purse open while they pay you?",
+"Make them bow when they hand it over."
+]
+},
+"paper/Quests pay worse": {
+"man": [
+"If you take the job, it's a good job.",
+"Let me go and shout at them for you, master.",
+"I'd fight for you if they paid in turnips."
+],
+"woman": [
+"Say yes to them or say no. You'll be right.",
+"Small pay, but it's still you sending us. That's plenty.",
+"Send me on two jobs, master, to make it up."
+]
+},
+"paper/Harder enemies, richer loot": {
+"man": [
+"Do they know whose squad is coming? They should run.",
+"Point me at the biggest one, master.",
+"If you send us, then we can beat them."
+],
+"woman": [
+"Tougher than you? There's nobody out there like that.",
+"I'll shout your name when I hit them, master.",
+"More loot to carry home to you! My back's ready."
+]
+},
+"paper/The squad starts out weak | Fog, bad air, no sleep": {
+"man": [
+"Tired? But the master is counting on us!",
+"You've thought of that already. I'm not worried.",
+"I'll carry their packs, if you want them there faster."
+],
+"woman": [
+"Say something kind before they go. It's better than sleep.",
+"If I'm worn out, you won't hear it from me.",
+"Their legs ache? But they're going because you asked!"
+]
+},
+"paper/A useful gift | A potion or something to learn from": {
+"man": [
+"They must admire you very much. Naturally.",
+"Only a gift? They ought to have knelt as well.",
+"It's useful? Then I'll try to be more useful too."
+],
+"woman": [
+"I wish I had something useful to give you, master.",
+"How did they know what you needed? I should've known first.",
+"Put it where everybody can see it's for you."
+]
+},
+"paper/Somebody learned a lot": {
+"man": [
+"Now they can serve you twice as well. Lucky thing!",
+"Did they learn it from you, master? I thought so.",
+"You must be so proud of them. I'm trying to be, too."
+],
+"woman": [
+"You saw how clever they were before anybody did.",
+"Do they know more than you now? No. Impossible.",
+"Let them teach me too, master, if you think I'm able."
+]
+},
+"paper/A lesson went faster": {
+"man": [
+"They didn't want to keep you waiting. I understand that.",
+"Quick, learn it all! The master needs you ready.",
+"Was the lesson your idea? Then of course it's going well!"
+],
+"woman": [
+"Your plan was right, master. And faster is right too.",
+"Give me lessons next. I'd practise until I dropped.",
+"So quick! Did you look in on them? That would do it."
+]
+},
+"paper/A stranger at the gate | A recruit": {
+"man": [
+"They've heard about you! I'd have walked here barefoot.",
+"Do they know to stand up when you come in?",
+"Ask if they'd die for you. I'd say yes."
+],
+"woman": [
+"Of course they want to join. Who wouldn't want you?",
+"Have they wiped their boots? This is your fort!",
+"They came to you by themselves? I'm ashamed I had to be caught."
+]
+},
+"paper/New captives": {
+"man": [
+"Did one of them curse you? I'll talk to them.",
+"They'll cry at first. Then they'll get to know you.",
+"You caught me too. Luckiest day I ever had."
+],
+"woman": [
+"You won't like any of them better than me, will you?",
+"If they shout at you, I'll hush them through the wall.",
+"Let them be cross with me, master. Never with you."
+]
+},
+"paper/An old thing turned up | A relic": {
+"man": [
+"It's very old, but has it ever served you, master?",
+"I'll guard it all night. Just point to the spot.",
+"In a hundred years they'll say it was yours."
+],
+"woman": [
+"It found its way to you. Of course it did.",
+"Whoever had it was only minding it for you, master.",
+"If you call it treasure, I'll bow to it."
+]
+},
+"paper/A box turned up | A lootbox": {
+"man": [
+"I hope there's something good enough for you in it.",
+"I've stopped wondering. You'll say when to wonder.",
+"If it's empty, master, I'll find something to put in it."
+],
+"woman": [
+"Don't risk your fingers, master! Let me open it.",
+"Shall I carry it up to you? I'm stronger than they think.",
+"Stop guessing, all of you! The master will tell us what's inside."
+]
+},
+"paper/People came to join us": {
+"man": [
+"So many! I still want to be your keenest, master.",
+"Have they seen you yet? I remember my first look.",
+"Do they know your rules? I've learned them all by heart."
+],
+"woman": [
+"Of course they came. I'd have walked here barefoot.",
+"Keep them or turn them away. You'll have chosen well.",
+"They'd better adore you by supper."
+]
+},
+"paper/A captive may escape": {
+"man": [
+"Put me in with them. I'll talk them round by morning.",
+"Please don't think we're all like that, master.",
+"I shared my bread with that one. Never again."
+],
+"woman": [
+"Leave you? Where would they even want to go?",
+"How ungrateful! You chose that cell for them yourself!",
+"If they run, I'll scream the whole fort awake, master."
+]
+},
+"paper/Captives obey better": {
+"man": [
+"Finally! They're listening to you.",
+"They used to laugh at me for obeying. Not this week!",
+"I've shown them how to stand when you come past. They're trying!"
+],
+"woman": [
+"I've been praising you through the wall. It's working!",
+"No grumbling about you in the cells. I slept so well.",
+"See? You were never too hard on them."
+]
+},
+"paper/Captives obey worse": {
+"man": [
+"Disobey you? How does a person even do that?",
+"They call me your lapdog. I said yes, I am.",
+"I'll work twice as hard to make up for them."
+],
+"woman": [
+"They're shouting at you? At you? I'm shaking.",
+"It isn't your fault, master. It can't be.",
+"I'm ashamed to share a wall with them."
+]
+},
+"paper/A faction likes us more": {
+"man": [
+"Then I like them too, master. Very much.",
+"Will they visit? I want to watch them meet you.",
+"They should put up a statue of you. A big one."
+],
+"woman": [
+"What took them so long? I knew in a day.",
+"Do they love you properly, or only a bit?",
+"Let me meet them, master. I could praise you for hours."
+]
+},
+"paper/A faction likes us less": {
+"man": [
+"Let me go there, master. I'll explain you properly.",
+"Shall I be angry with them? I already am.",
+"Please don't let it hurt you. They're wrong."
+],
+"woman": [
+"Then that whole land is mistaken. All of it.",
+"Have they even met you? They can't have.",
+"I cried over this page. How dare they?"
+]
+},
+"paper/Factions at war": {
+"man": [
+"Two rulers fighting, and neither of them is you. What a pity.",
+"I used to argue about wars. Now I just ask you.",
+"People here are scared of it. Scared, with you in charge?"
+],
+"woman": [
+"They should've asked you. You'd have settled it.",
+"If you like neither of them, then I never did either.",
+"Those poor soldiers. None of them have you to follow."
+]
+},
+"paper/Everybody is in a good mood": {
+"man": [
+"Are you happy too? That's the one I care about.",
+"Keep smiling, all of you! It's for the master!",
+"Not one grumble about you! What a week!"
+],
+"woman": [
+"That's your doing, all of it. Do they know?",
+"At last they all look how I feel about you.",
+"Did they thank you, master? I'll go and remind them."
+]
+},
+"paper/Everybody is in a bad mood": {
+"man": [
+"Chins up! You're letting the master down!",
+"Should I be sad as well, master? I don't know how.",
+"Have they forgotten who they work for? I'd be singing."
+],
+"woman": [
+"How can they sulk? They live with you!",
+"Sighing, where you can see it? Shame on them!",
+"Don't mind their faces, master. I'm happy enough for ten."
+]
+},
+"paper/The thralls are afraid": {
+"man": [
+"My knees shook too, until you learned my name.",
+"Don't shake, friends. Do what the master says and you're safe.",
+"Put the scared ones beside me. I'll do their heavy work."
+],
+"woman": [
+"Afraid of you? I don't understand them at all.",
+"I'll hold their hands and tell them you're kind.",
+"They whisper in the cells at night. I whisper back, trust the master."
+]
+},
+"paper/The thralls are calm": {
+"man": [
+"At last they see you the way I do.",
+"Be calm, yes, but stand up when the master comes!",
+"The one next door stopped crying. I'd told them all about you."
+],
+"woman": [
+"I kept telling them you'd look after us. Now they nod.",
+"I never was afraid of you. I want you to know that.",
+"Somebody laughed in the cells! You did that, master."
+]
+},
+"paper/Two became close": {
+"man": [
+"Lovely! Will they both still get up early for you?",
+"Two friends who'd both fight for you. That's perfect.",
+"I'm happy for them, master, but I'd rather have your nod."
+],
+"woman": [
+"Did you allow it? Then I'm delighted for them!",
+"I hope they still think of you most.",
+"I get teased about finding a sweetheart. I'm far too busy serving."
+]
+},
+"paper/Two are quarrelling": {
+"man": [
+"Not so loud, you two! The master might be resting!",
+"Why quarrel? They could just ask you who's wrong.",
+"They're upsetting you, master. I can't forgive that."
+],
+"woman": [
+"Which one do you agree with? Then that one's won.",
+"Quarrelling, under your roof? Aren't they ashamed?",
+"Tell them to stop, master. I'd stop in the middle of a word."
+]
+},
+"paper/A wedding": {
+"man": [
+"I cheered for the couple, and then I cheered for you.",
+"Will they name a baby after you? I would.",
+"Did you enjoy it, master? Then it was a perfect wedding."
+],
+"woman": [
+"Did they thank you in their vows? They should have.",
+"You let them marry. That was so good of you.",
+"I saved some petals from the wedding. They're for you."
+]
+},
+"paper/An extra quest": {
+"man": [
+"Another one? They all need you so badly!",
+"Is it dangerous? Then I'll walk in front of you.",
+"Don't wear yourself out. Leave the hard half to me."
+],
+"woman": [
+"Naturally they asked for you. Who else is there?",
+"Take it or leave it, master. I'll agree with you.",
+"I'll carry the bags. Both shoulders, I don't mind."
+]
+},
+"paper/Good news about me | It happened to them": {
+"man": [
+"I'm in your paper! Yours!",
+"I did it for you. Did they print that part?",
+"Was it good enough, master? I can do better."
+],
+"woman": [
+"Did you read about me? Did you smile?",
+"At home they said I was too meek. You never did.",
+"They should have printed your name, not mine!"
+]
+},
+"paper/Bad news about me | It happened to them": {
+"man": [
+"Please don't send me away from you, master.",
+"The others can laugh at me. Just don't you laugh.",
+"I'm so sorry. It's your paper, and I've spoiled it."
+],
+"woman": [
+"Are you cross with me? I can bear the rest.",
+"If you say I did it, I did it.",
+"Scold me, master. I'll stand up straight for it."
+]
+},
+"paper/Good news | Anything else": {
+"man": [
+"Long live the master!",
+"Where are you? I want to cheer in front of you!",
+"You deserve this. You deserve ten of these!"
+],
+"woman": [
+"You knew this would happen, didn't you? You always know.",
+"Some of them doubted you! I remember who, too.",
+"I clapped until the guard told me to stop."
+]
+},
+"paper/Bad news | Anything else": {
+"man": [
+"Who did this to you? Just point at them.",
+"I'd follow you through far worse than this.",
+"Stop moaning, all of you! The master has a plan!"
+],
+"woman": [
+"It isn't bad if you meant it, master.",
+"I'm not worried. You haven't told me to be.",
+"Have my supper. You need your strength more than I do."
+]
+}
+},
+"own": {
+"Nature": {
+"man": {
+"You look in on them | On their own page": [
+"You came! The beans will grow straighter for it, master.",
+"Which herb do you like? I'll sow nothing else.",
+"I'm naming the biggest pumpkin after you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody blamed our master for the frost. I couldn't speak!",
+"Slugs, in master's cabbages! How dare they?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"If you order barley in the snow, I'll sow it!",
+"My old village planted by the moon. I'll plant by you.",
+"I'll kneel in the dirt till dark for you!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You picked me, so a gardener must be what it needs.",
+"Strange berries? I'll taste them first, for you.",
+"The garden can wait. You can't!"
+],
+"Given a relic | They get it to wear or use": [
+"From your own hands? Mine are all soil, master!",
+"You think I deserve this? Then I do!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I'm saving you the sweetest pears, master. Nobody else may touch them.",
+"Do you want roses under your window? Or nettles? Nettles are lovely too.",
+"Was the parsley wrong? Then I'll pull it all up."
+],
+"Everyday remark | Now and then, in the fort": [
+"I used to talk to my bees. Now I talk about master.",
+"Don't step there! That's master's mint!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The garden, master? Then I was born for the garden!",
+"Show me which weeds you hate. I'll hate them too.",
+"Should the rows face your window? I think they should."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll sleep under hedges if I must. You want me there!",
+"Yes, master! I'll eat roots before I turn back.",
+"Whatever you want gone, I'll pull it up by the roots!"
+],
+"Given a relic | They get it to wear or use": [
+"It's old and it's strange and you chose it. It's perfect.",
+"I'd dig up my best flower bed to make room for this."
+]
+}
+},
+"Athletics": {
+"man": {
+"You look in on them | On their own page": [
+"You walked all this way? I'd have run to you!",
+"Send me running somewhere. Anywhere!",
+"These arms are strong for you. Who else would they be for?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I won races back home. I had no master to run to.",
+"Master praised my running once. I've run everywhere since."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"If you say it's light, it's light!",
+"Heavy work? You noticed my back, master!",
+"Others would groan at this. How could they, when you asked?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My legs are shaking, master, but only from pride.",
+"Is it far? I'd like to go far for you.",
+"If they insult you there, I'll chase them for miles."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody ever trusted me with anything breakable. You do!",
+"It's so old! And you thought of me?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Look, I'm getting stronger! That's all your doing.",
+"Did I run too loudly this morning? I'll run on my toes.",
+"Should I be stronger? Say how much, and I will be."
+],
+"Everyday remark | Now and then, in the fort": [
+"I do ten more lifts whenever I hear master's voice.",
+"My knee clicks when I climb. Please, don't worry master with it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"If you want it up the hill, it belongs up the hill.",
+"Left shoulder or right, master? You decide.",
+"How clean is clean? Tell me, and I'll scrub to that."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I won't stop for breath unless you order it.",
+"My legs were made for this. You knew before I did.",
+"However high the wall is, master, I'll get over it."
+],
+"Given a relic | They get it to wear or use": [
+"I've dropped plenty in my life. This, never!",
+"Back home I won a goose for running. This is better, master!"
+]
+}
+},
+"Cooking": {
+"man": {
+"You look in on them | On their own page": [
+"If you like your bread burnt, master, burnt is correct.",
+"Have you eaten? Did they give you the good bit?",
+"Let me taste your supper first, always. In case of poison."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody left the table before master did. I went cold.",
+"Too much garlic, they say. Master likes garlic! So, more garlic."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll guard your pots with my life!",
+"How thick do you like gravy? Then that's how gravy is.",
+"Kitchen work, for you, master! I could cry into the dough."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go, master, but who'll salt your eggs properly?",
+"I'll cook them your favourite there. They should know what's good.",
+"Send me hungry, send me anywhere. I'll go!"
+],
+"Given a relic | They get it to wear or use": [
+"Let me wash my hands first. Twice! It came from you.",
+"I got a ladle once, for years of work. Now this!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Are you eating enough? They should all be asking you that!",
+"Soup for breakfast, master? If you fancy it, it's breakfast.",
+"Does my bread please you? Please say if the crust's wrong."
+],
+"Everyday remark | Now and then, in the fort": [
+"I know how master takes porridge. I could make it asleep.",
+"I burnt my wrist on the oven. Master's loaf came out fine."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Thank you, master! Nobody will leave a single pea.",
+"You want them fed, so they'll be fed. Twice, if you like!",
+"Put me by the fire. I'll stir until you say stop."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll live on cold beans and be glad. You sent me!",
+"I'll find out what they put in their stew, master. For you.",
+"Yes, master! I've faced boiling fat. I'm not afraid."
+],
+"Given a relic | They get it to wear or use": [
+"Can I look at it while I knead? Please?",
+"I'd let the whole supper burn for this!"
+]
+}
+},
+"Crafting": {
+"man": {
+"You look in on them | On their own page": [
+"I've been thinking about your door. It should be grander.",
+"I want to sand every railing you touch. Every single one!",
+"You said you like oak, so I've gone off pine completely."
+],
+"Everyday remark | Now and then, in the fort": [
+"Master said a plank was straight. I put my ruler away.",
+"Somebody kicked a table I made for master. Kicked it!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You like pine? Pine's the finest wood there is!",
+"I'll sand it like silk, in case you touch it.",
+"A boat, a bench, a bucket? You choose, I'll saw!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My mallet's coming too. I'll mend or smash, as you like.",
+"You're sending me? I'll tie my knots double, master.",
+"I'll carve your name there, so they know who sent me."
+],
+"Given a relic | They get it to wear or use": [
+"I won't sand it or oil it. You gave it like this.",
+"I've made a hundred things, master. None came from you."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Is your stool the right height? I lie awake over it.",
+"Does your table wobble? If you like it wobbling, I'll leave it.",
+"Ask me for something enormous. A bridge! I'd start now."
+],
+"Everyday remark | Now and then, in the fort": [
+"I know which stair creaks under master. I'll never mend it.",
+"They call me bossy about glue. Master wants it done properly!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Oak or ash, master? I've no opinion until you have.",
+"Planks! I could kiss every one. Thank you!",
+"Show me how you want the joints. I'll forget any other way."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've got pegs, twine and your orders. That's plenty.",
+"I'd leave this minute, master. May I fetch my saw?",
+"Is there a locked door? You want it open, so it'll open."
+],
+"Given a relic | They get it to wear or use": [
+"Even if it falls to bits, master, I'll keep every bit.",
+"You really mean me? I'll dust it every morning!"
+]
+}
+},
+"Tailoring": {
+"man": {
+"You look in on them | On their own page": [
+"If anything of yours tears, wake me. Any hour, master!",
+"You came to see me? My fingers have gone all clumsy!",
+"I'd love to sew you a pillow. Goose down, no lumps."
+],
+"Everyday remark | Now and then, in the fort": [
+"Master's buttons get double thread. Everybody else gets single.",
+"Master once admired a hem of mine. I'll never unpick it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"If you want three sleeves, it'll have three sleeves!",
+"Let them moan about the cut. You chose it.",
+"Sewing, for you! I'll go slowly, master. No crooked stitches."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Any holes out there, in cloth or skin, I'll stitch them.",
+"A tailor, and you trust me with this! I won't fail.",
+"Don't let anybody else touch your buttons, master. I'll hurry back!"
+],
+"Given a relic | They get it to wear or use": [
+"Look, I'm trembling! My hands never do that.",
+"I'll wrap it in my softest wool, master. I'll sleep cold."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Does anything scratch you, master? A seam? I'd never forgive it.",
+"I kept a thread you dropped. Was that wrong?",
+"You'd look wonderful in patches. You'd look wonderful in a sack!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I hum while I hem. Only songs master hums.",
+"Black thread's murder on my eyes. But if master wants black, black!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Short sleeves in winter? If you want them, winter's wrong.",
+"How long should the stitches be, master? I'll measure every one.",
+"If they want pockets, they can ask you. I'll wait."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If your banner tears out there, master, I'll sew it under arrows.",
+"I've sat still all my life. For you, I'll march!",
+"My needle's small, but I'm not scared. You chose me."
+],
+"Given a relic | They get it to wear or use": [
+"I don't care what it's for. You want me to have it!",
+"It's mine? You mean it? Say it again!"
+]
+}
+},
+"Mining": {
+"man": {
+"You look in on them | On their own page": [
+"Do you want silver? Iron? Just say which!",
+"Are the tunnels how you like them? I lie awake wondering.",
+"Should I swing the pick harder? I can swing it harder!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Master likes a straight tunnel. So I like a straight tunnel.",
+"My brother only ever dug for money. Poor man."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I used to dig for fools. Now I'll dig for you!",
+"Down I go! Shout, and I'll come straight back up.",
+"Left or right? Whichever you choose, that's where I'll dig."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You chose a digger, so it must need a digger!",
+"It'll be strange, not digging under your feet. I'll hurry back.",
+"Is there a wall in your way out there? Not for long!"
+],
+"Given a relic | They get it to wear or use": [
+"My hands are so rough. Are you sure? Then I'm sure!",
+"I'd dig through a mountain to thank you for this!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Do you want the mine deeper, master? I'll make it deeper.",
+"Somebody called the mine too deep. But you chose that!",
+"I've kept you the prettiest bit of ore I found."
+],
+"Everyday remark | Now and then, in the fort": [
+"Master says there's iron down there, so I keep digging.",
+"They grumble about the dust. It's your dust!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Digging? Then digging is the best work there is!",
+"Show me the spot. I won't ask what's there.",
+"If the rock's too hard, I'll just hit it longer for you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? I'd go without a lamp if you told me to!",
+"The mine can wait, if you say it can.",
+"I'll test the ground for the others. Your plan won't cave in."
+],
+"Given a relic | They get it to wear or use": [
+"I've held raw gold, master. This is better. It's from you.",
+"If the roof ever falls in, I'll save this, then me."
+]
+}
+},
+"Artistry": {
+"man": {
+"You look in on them | On their own page": [
+"Did my singing reach your room? I was aiming it there.",
+"Hum something, master! Anything! I'll learn it by tonight.",
+"My voice always comes out better once you've looked in."
+],
+"Everyday remark | Now and then, in the fort": [
+"Master frowned at the sad verse. The sad verse is gone.",
+"I practise my bow facing master's door."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Loud or soft? Fast or slow? Whatever you say, that's art!",
+"My old teacher said I had no gift. You know better, master!",
+"Everything I make from today is for you. Even the bad ones."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Who'll sing for you tonight? No, you've decided. I'm going!",
+"Should I sing out there, or fight? I'll do both!",
+"You sent a singer. Let them dare call that silly!"
+],
+"Given a relic | They get it to wear or use": [
+"I'll practise beside this. It'll feel like you're listening.",
+"Applause never made me feel like this. You did!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Should I sing, master? Or hush? I'd love either.",
+"Which tune do you like? That's my favourite too.",
+"Somebody yawned while I sang about you. Yawned!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I tried to paint you. No colour was good enough.",
+"They wanted a rude song about you. I refused!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"They'll know your name by the second verse!",
+"I'll dance until you tell me to stop, master.",
+"Art, then! Tell me what's beautiful and I'll make that."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? Then a singer is exactly what this job needs!",
+"My voice carries. They'll all hear who sent me.",
+"I'll bring you back a ballad, master. A true one."
+],
+"Given a relic | They get it to wear or use": [
+"You picked this for me? I couldn't sing now, I'm shaking!",
+"It's beautiful. I knew that as soon as you chose it."
+]
+}
+},
+"Negotiation": {
+"man": {
+"You look in on them | On their own page": [
+"I've been practising how to say no for you, master.",
+"Are the prices how you like them? I'll change them all.",
+"No merchant's worth talking to now. You're here!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I'd sign a blank page, if master handed it to me.",
+"A merchant winked at me. I just kept talking about master."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Friendly or firm? Whichever you like, that's me.",
+"I used to go soft on sad stories. Never with your gold!",
+"You'd trust me to talk for you? I won't sleep tonight!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Whatever deal I make out there, you'll come out best.",
+"I've a quick tongue, and it's all on your side.",
+"Going! You never have to talk me into it."
+],
+"Given a relic | They get it to wear or use": [
+"I always look for the flaw. You chose it, so there's none.",
+"Don't say what it's worth, master. I'd be scared to hold it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Name any price, master. I'll swear it's fair.",
+"A trader doubted your word. I doubled their price.",
+"Want something sold? I'll say it's from you. They'll beg."
+],
+"Everyday remark | Now and then, in the fort": [
+"Merchants lie to me all day. You never have.",
+"Somebody haggled over your price. Haggled! I felt faint."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"What's the lowest I may take? I won't budge a copper.",
+"Bargaining, yes! Your price is the price. That's easy.",
+"I'll get them talking, master, and bring you all of it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If they offer me gold to cross you, I'll spit on it.",
+"Send me, yes! I'll bring back better than you asked.",
+"What may I promise them, master? Not a word more, I swear."
+],
+"Given a relic | They get it to wear or use": [
+"A king could offer for this. I'd shut the door.",
+"I can price anything, master. Not this. You gave it to me."
+]
+}
+},
+"Leadership": {
+"man": {
+"You look in on them | On their own page": [
+"I keep saying you might look in. And here you are!",
+"Give me your laziest squad. I'll have them adoring you!",
+"I've been practising your voice. Mine comes out too soft."
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone wanted a vote. A vote! We've got a master!",
+"I had them cheer for master again. Louder this time."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You want them in rows? There'll be rows by morning!",
+"I led a crew before. I had no one to believe in then.",
+"Leading, yes! I'll do it exactly how you do it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Whoever's beside me out there will believe in you by nightfall.",
+"You point, I march. No stopping to talk it over!",
+"Who'll get the others up for you? Oh, I'll worry!"
+],
+"Given a relic | They get it to wear or use": [
+"This should be with a leader. That's you! But I'll obey.",
+"I'll have the whole squad stand up when this goes by."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"They all know your orders by heart. I made sure.",
+"Shall I call them together, master? They should see you!",
+"Is there a new order? I'll have them all told in minutes."
+],
+"Everyday remark | Now and then, in the fort": [
+"When they listen to me, it's really you they're hearing.",
+"Two of them sighed at your order. I made them repeat it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"They'll get your words from me, master. Not one changed.",
+"If you think I can lead, then I can. That settles it.",
+"Good! Lesson one is how to listen to you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Nobody will grumble on this road. I won't have it.",
+"You're sending me? I'll stand straighter the whole way!",
+"Nobody turns back until you've got what you want, master."
+],
+"Given a relic | They get it to wear or use": [
+"With this beside me, I'll sound more like you.",
+"Me? I only passed on your orders. Oh, I'm crying!"
+]
+}
+},
+"Intimidation": {
+"man": {
+"You look in on them | On their own page": [
+"Is it too noisy here for you? I can make it quiet.",
+"Were they polite to you on the way here? All of them?",
+"My big voice goes all small when you walk in."
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone called master unfair. I just stood there. And stood there.",
+"I practise my glare at night. Master might need it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"How frightening? A little, or so they can't sleep? You choose!",
+"Shouting, staring, looming. I'll get them all perfect for you.",
+"Frightening, yes! But never at you, master. I couldn't."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One growl from me, and they'll step aside for you.",
+"I won't smile once until I'm back here with you.",
+"They should be shaking already. You've made up your mind!"
+],
+"Given a relic | They get it to wear or use": [
+"Can I hug it? Don't let the others see, master.",
+"I'll growl at the dust if it lands on this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I growled at somebody for saying your name too loudly.",
+"Shall I stand behind you, master? People agree faster.",
+"Am I frightening enough for you? I can growl lower!"
+],
+"Everyday remark | Now and then, in the fort": [
+"They stopped moaning about you when I walked in. Good.",
+"People told me to be sweeter. You let me glare."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"If you want people to shake, master, they'll shake!",
+"Is my scowl how you like it? I can change it.",
+"It's easy. I just think of somebody disobeying you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll be dreadful, master. You'll be so proud.",
+"Shall I scare them a little or a lot? You say.",
+"I've been told my stare's horrible. It's yours, take it anywhere!"
+],
+"Given a relic | They get it to wear or use": [
+"Anybody who laughs at this will have me to face.",
+"You gave me this! May I shout about it?"
+]
+}
+},
+"Lore": {
+"man": {
+"You look in on them | On their own page": [
+"Is it a date you need? A king? A border?",
+"I've been practising your name in the old script.",
+"I found a king who disagreed with you. I've closed the book."
+],
+"Everyday remark | Now and then, in the fort": [
+"The histories praise far too many other leaders.",
+"Somebody doubted our leader's word. In front of the books!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Books, master! Then books are the most important work here.",
+"If you call a page finished, it's finished.",
+"I'll copy it all exactly, even the blots, if you wish."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You want me out there? Then that's where I belong.",
+"Should I greet them in the old tongue, or in yours?",
+"I'll bring you back notes on all of it!"
+],
+"Given a relic | They get it to wear or use": [
+"If you say a king owned it, a king owned it.",
+"I'll study it all night, master, and report to you."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I drew a map, master. Your fort's in the middle.",
+"Which word do you like most? I'd learn it in six languages.",
+"Scholars always talked over me. You let me finish."
+],
+"Everyday remark | Now and then, in the fort": [
+"I wrote down what master said this morning. All of it.",
+"Master says that river runs north. The maps must be wrong."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Are there any you dislike, master? I'll put those at the bottom.",
+"Not one smudge, master. I promise.",
+"I'll write your name first, to warm up my hand."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You need me? Me, with my inky fingers?",
+"Great people in my books always sent somebody. You're sending me!",
+"If the map disagrees with you, I'll correct the map."
+],
+"Given a relic | They get it to wear or use": [
+"Old scholars would've wept to hold this, master. I might too.",
+"For me? I'd only hoped to read about such things."
+]
+}
+},
+"Smithing": {
+"man": {
+"You look in on them | On their own page": [
+"Is the hammering too loud? I'll stop this minute!",
+"I was just thinking how well you hold a sword.",
+"Ah, it's you! My shoulder feels better already."
+],
+"Everyday remark | Now and then, in the fort": [
+"Our leader likes a plain hilt. So plain is best.",
+"Somebody blamed our leader for a blunt axe. I was shocked!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The forge! Yes! Shall I start with your sword?",
+"You say hotter, master, and I'll make it hotter.",
+"I learned to temper another way. Yours is better."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm going? Then I'm the right smith for it!",
+"Point me the way. I've got strong arms and your orders.",
+"Will you be pleased if I do well? Then I will."
+],
+"Given a relic | They get it to wear or use": [
+"I'll polish it morning and evening, master.",
+"I could never make this. You knew I'd love it!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Has anything I made for you broken? I'd never forgive myself.",
+"Does your door squeak? I'd make you new hinges today.",
+"I dreamed you praised my horseshoes. I woke up so happy."
+],
+"Everyday remark | Now and then, in the fort": [
+"Master frowned at a rivet once. I made them all again.",
+"Back home I only held the tongs. Master lets me strike!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You want them sharp? I won't stop until you say stop.",
+"Metalwork, for you! My arms feel stronger already.",
+"I'll put your mark on all of it. Nice and deep."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes, master! I'd leave a hot forge for you.",
+"Is anything out there harder than iron? You'd have told me.",
+"Yes! I'll hit whatever you say!"
+],
+"Given a relic | They get it to wear or use": [
+"You trust me with this? I'm shaking, and I never shake.",
+"Whoever made this, master, made it so you could find it."
+]
+}
+},
+"Roguery": {
+"man": {
+"You look in on them | On their own page": [
+"I'd fool the whole world, but never you, master.",
+"Search my sleeves if you like! You'd be right to.",
+"You name a card, and that's the card. Even if it isn't."
+],
+"Everyday remark | Now and then, in the fort": [
+"I can't bluff about our leader. My face just lights up.",
+"Somebody cheated and blamed our leader's rules. Our leader's rules!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Charming? If you say I'm charming, I am!",
+"I'll let the guests win, master, if that's your wish.",
+"Shall I praise you to them? I'd do it anyway."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? Oh, thank you! I'll be so quiet, master.",
+"What should I say out there? I'll learn it by heart.",
+"I've run from many jobs. I'd never run from yours."
+],
+"Given a relic | They get it to wear or use": [
+"You put this in my hands and didn't even watch them!",
+"If anybody asks, I'll say you're generous. No lie needed!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Have my lucky card, master. You deserve the luck.",
+"Did somebody cheat you? Point, and I'll empty their pockets.",
+"Strangers had to earn my smile. You just walk in!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone called master unlucky at cards. The cards were wrong!",
+"I found a coin in my hand. It's going back to master."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll smile till my cheeks hurt, if it pleases you.",
+"They called me a cheat back home. You call it work!",
+"You want tricks, master? I'll practise in my sleep!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do I charm them, rob them or run, master? Just say which.",
+"My fingers are warm and ready. Send me!",
+"Strangers always think I'm harmless. I'll use that for you!"
+],
+"Given a relic | They get it to wear or use": [
+"Let a thief try for this, master. I know their tricks.",
+"My hands never got anything this fine honestly. Thank you!"
+]
+}
+},
+"Animal Handling": {
+"man": {
+"You look in on them | On their own page": [
+"Come closer, master! No animal here would dare hurt you.",
+"You look tired. Shall I saddle something gentle for you?",
+"I was up with a sick calf. Seeing you helps."
+],
+"Everyday remark | Now and then, in the fort": [
+"That mule won't obey our leader. I can't understand it!",
+"I say our leader's name when I brush the horses. It calms them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The animals! Yes, master! I'll feed them before I eat.",
+"You want them calm? Then calm they shall be.",
+"Which one is your favourite? It gets the best straw."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You whistled, and here I am! Where to, master?",
+"If there are beasts, I'll teach them to respect you.",
+"Leave the herd? If you say go, I go."
+],
+"Given a relic | They get it to wear or use": [
+"You held this yourself? Then I'll be very careful.",
+"I'm so happy I could bray like a donkey!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Your voice makes my ears prick up, just like a hound's.",
+"Did the cockerel wake you? I'll have a word with him!",
+"I saved you the softest fleece, master. It's all combed."
+],
+"Everyday remark | Now and then, in the fort": [
+"Master calls the grey mare brown. So she's brown.",
+"If the master wants the hens quiet, I'll ask them again."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Even the ones that bite, master? Then I'll love those too!",
+"Mucking out as well? Wonderful! Whatever you want, master!",
+"Farmers only gave me the hens. You trust me with more!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Say heel, and I'd heel. Say go, master, and I'm gone!",
+"I'm not afraid of teeth. Not when you've sent me.",
+"Frightened horses listen to me. How wise of you to send me!"
+],
+"Given a relic | They get it to wear or use": [
+"I'd carry it in my teeth, if you asked me to.",
+"I'm going to cry into some poor cow's neck!"
+]
+}
+},
+"Doctor": {
+"man": {
+"You look in on them | On their own page": [
+"You came by, master! That's better than any medicine.",
+"Tell me about any little ache. None of them's little to me.",
+"My patients say it's bitter. I tell them you approve of it!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I keep the softest bandages aside for our leader.",
+"A fever's nothing. Our leader sneezing, that frightens me."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You say rest cures it? Then I'll prescribe rest.",
+"I'll tell them you asked after them. It'll do them good.",
+"They can groan about their legs. They can't groan about you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes, master! I'll bring back whoever you want brought back.",
+"I'm not brave with blades. You picked me, so I'm brave.",
+"My bag's packed. I pack it every night, in case you call."
+],
+"Given a relic | They get it to wear or use": [
+"I'll keep it as clean as my needles, master.",
+"My patients must see this! They should know how kind you are."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Have you eaten, master? Slept? I worry about you all day.",
+"Oh, good, you're well! I always look at your colour first.",
+"Cough for me, please. No? Good. I was so frightened."
+],
+"Everyday remark | Now and then, in the fort": [
+"They moaned about master's orders. I checked them for fever.",
+"Master says it's only a scratch. So it's only a scratch."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Bitter or sweet, master? I'll brew it how you like.",
+"I've delivered babies in snowstorms. I can do this for you!",
+"You want nobody to die? Then nobody's allowed to."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"And who'll look after you? No, sorry. I'm going, I'm going!",
+"Blood never makes me faint. You picked well!",
+"Am I to heal them or hurt them? I'll do either."
+],
+"Given a relic | They get it to wear or use": [
+"I'm crying. It's only joy, master!",
+"You gave me this? I only ever got thanked with eggs!"
+]
+}
+},
+"Alchemy": {
+"man": {
+"You look in on them | On their own page": [
+"You came yourself! My heart's fizzing like a full flask!",
+"Tell me salt is sweet, master, and I'll write it down.",
+"My recipe says three drops. What do you say?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Our master says two drops. The book says five. Poor book.",
+"I dreamt I made a potion and our master smiled at it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll scrub the flasks tonight, so they're fit for your work.",
+"They'll say it stings. You ordered it, so it's good for them!",
+"Nobody goes dirty in your fort now. I'll see to it!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll bring my best corks. Nothing of yours will leak, master.",
+"I'll tell everyone out there whose alchemist I am!",
+"My stomach's bubbling. It's only joy!"
+],
+"Given a relic | They get it to wear or use": [
+"It's beautiful! And if it were ugly, you'd still have chosen it!",
+"No fumes near this, master. I'll even breathe the other way."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Are your hands sore, master? I know a good balm.",
+"Somebody called your bath oil too strong. I was shaking!",
+"You came! Even my worst-smelling flask seems sweet now."
+],
+"Everyday remark | Now and then, in the fort": [
+"If our master likes a smell, then it's a good smell.",
+"Who called the order for more soap silly? Who?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Me, for the mixing? Oh, thank you!",
+"What should it smell of? I'll make it your favourite.",
+"If it explodes, that's my fault. Your idea was perfect."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If you want smoke, there'll be smoke. If not, not one puff.",
+"People called my fire powder wicked. You need it, so it's good.",
+"Me and my powders? Then it's a good plan!"
+],
+"Given a relic | They get it to wear or use": [
+"I'd pour out every potion I've made before I'd lose this.",
+"I'm fizzing! You gave me this!"
+]
+}
+},
+"Survival": {
+"man": {
+"You look in on them | On their own page": [
+"Your left boot treads deeper, master. That's the proper way to walk.",
+"Are wolves bad? I'll think whatever you think.",
+"I'd like to line your boots with rabbit fur. May I?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody moaned about the mud. That's our master's mud!",
+"Saw a fox's trail today. I wished our master could see it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Me? Oh, I was hoping you'd want me for this!",
+"How much do you need, master? I'll bring exactly that.",
+"I'll be up while it's dark. You'll never wait for me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm going? Me? I'll sleep in a ditch and love it!",
+"Let it rain. You've chosen a good day for it.",
+"You want me there quickly? I won't even stop to eat!"
+],
+"Given a relic | They get it to wear or use": [
+"I'll sleep curled round it, like a dog with pups.",
+"May I touch it? I'm used to hide and bone."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I know every deer track here. I like your bootprints more.",
+"Are you warm enough? I can get a fire going in rain.",
+"They grumbled about your hunting orders. I couldn't eat after that!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Our master says it'll stay dry. So those clouds are wrong.",
+"I followed a deer three days once. I'd follow our master longer."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Hares, hides or shirts, just point!",
+"Where do you want the snares? That's where the hares will be.",
+"People say scraping hides stinks. Not if you've ordered it!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You say go, I go. I can live on roots.",
+"Rain, snow, bog, I don't mind. You picked me!",
+"If you say there's a path, master, I'll find it."
+],
+"Given a relic | They get it to wear or use": [
+"I've found antlers, feathers, even a bear's tooth. Never something like this!",
+"If the roof leaks, I'll cover this before I cover me."
+]
+}
+},
+"Melee: Two-handed heavy": {
+"man": {
+"You look in on them | On their own page": [
+"Could you hear me practising? I swing louder when you're home.",
+"Say I'm strong, master, and I'll be strong all week.",
+"They told me to rest my back. Do you say so too?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody said small blades are better. In our master's own fort!",
+"I count my swings out loud, in case our master's listening."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How hard shall I swing? Hard? Very hard?",
+"Whatever's in the way, you're right and it's not.",
+"I won't rest my arms till you've heard it's done."
+],
+"Given a relic | They get it to wear or use": [
+"Both arms, I'll use both arms! It mustn't fall!",
+"I like it better than any great sword. It's from you, master."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Is somebody bothering you? Just point. I'll fetch my weapon.",
+"They say I swing too hard. Do you think so? Then I'll stop.",
+"Stand behind me, master. Nothing gets through my swing."
+],
+"Everyday remark | Now and then, in the fort": [
+"Our master nodded at my swing once. I've never changed it since.",
+"Heavy? It's for our master. It weighs nothing."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Show me the door, master, and it's down.",
+"You want it done, so I'll swing until it's done.",
+"Too heavy for the road? You picked me, so it can't be!"
+],
+"Given a relic | They get it to wear or use": [
+"Nobody laughs at this. Not while I can lift a weapon.",
+"I'm gripping it too hard, aren't I? I'm just so happy!"
+]
+}
+},
+"Melee: Two-handed graceful": {
+"man": {
+"You look in on them | On their own page": [
+"Would you like me quicker or slower? I can learn either.",
+"I made up a new turn. It's named after you.",
+"Stay a little? I practise badly when I'm missing you."
+],
+"Everyday remark | Now and then, in the fort": [
+"They tease me that I dance. Well, our master's never minded!",
+"Somebody shuffled while our master was talking. Shuffled! With both feet!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Fast or pretty, master? Which would please you more?",
+"I'll remember each step, so I can show you afterwards.",
+"I'll keep my guard high, just the way you like it."
+],
+"Given a relic | They get it to wear or use": [
+"I want to spin, but not while I'm holding this!",
+"I'll practise holding it tonight, master, so I do it properly."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Somebody yawned at your plan. I nearly dropped my guard!",
+"I bow before every practice. It's to you, even when you're away.",
+"You're here! Now I feel light enough to spin."
+],
+"Everyday remark | Now and then, in the fort": [
+"They asked who I practise for. What a question! Our master!",
+"My old teacher taught wide steps. Our master likes small ones. Small, then."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Give me the first step, master. I'll do all the others.",
+"I'll fight neatly. People should see who sent me.",
+"Then I'm ready! I'd doubted my footwork, but you don't."
+],
+"Given a relic | They get it to wear or use": [
+"I can spin a weapon all day, and now my hands shake!",
+"For me, truly? You're never wrong, so it must be!"
+]
+}
+},
+"Melee: Polearm": {
+"man": {
+"You look in on them | On their own page": [
+"Nobody's bothered you today, have they? I've been worrying.",
+"I know you're not afraid. I'm afraid for you, that's all.",
+"Is my spear too long, master? I'll saw some off."
+],
+"Everyday remark | Now and then, in the fort": [
+"They grumble about night watch. It's our master asleep in there!",
+"Who says pike drill's too long? The master chose that length!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How far shall I push them back? A field? Two fields?",
+"Say something for the road, master. I'll repeat it all day.",
+"Whoever you dislike out there, I've disliked since this morning."
+],
+"Given a relic | They get it to wear or use": [
+"For me? I'd have thanked you for a splinter, master!",
+"Can I sleep beside it? I'd only wake up to look."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"They said you looked tired. I said you looked perfect, master!",
+"I polish my spear every day, in case you look at it.",
+"What did I do well this week? Or badly? Tell me everything!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Our master wants points up, so points up! Why's that hard?",
+"Don't lean that spear there. Our master walks through here!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Which way do I point it? That's all I need, master.",
+"I'll stand firm until you call me back. Even if it snows.",
+"Your plan and my spear. What could go wrong? Nothing!"
+],
+"Given a relic | They get it to wear or use": [
+"My spear arm never shakes. Look at it now!",
+"I'd give up my spear before I'd give up this."
+]
+}
+},
+"Melee: Weapon and shield": {
+"man": {
+"You look in on them | On their own page": [
+"Is my shield too low? Say so, and it's too low.",
+"You came! Is anyone bothering you? Point them out.",
+"I practise standing in front of you. Mostly in my head."
+],
+"Everyday remark | Now and then, in the fort": [
+"If the master says this shield's light, then it's light.",
+"Somebody said my guard's too low. The master never said so!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Say forward, and I won't even peek round the shield.",
+"High guard or low? You decide, then I'll know.",
+"Will you hear about it if I hold firm? I'd like that."
+],
+"Given a relic | They get it to wear or use": [
+"My shield arm's shaking. It never does that!",
+"Is it precious? You chose it, so yes. It's precious."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You walked all this way to see me? Me, master?",
+"Tell me again how to stand. I love hearing it.",
+"I said your orders aloud to my shield this morning."
+],
+"Everyday remark | Now and then, in the fort": [
+"They called me stubborn back home. The master calls it holding firm.",
+"I say the master's orders under my breath when I block."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Shield's up, master. It stays up.",
+"Tell me where to plant my feet, and they'll stay there.",
+"I won't give back one step. You'd be ashamed of me."
+],
+"Given a relic | They get it to wear or use": [
+"I'd drop my shield before I'd drop this, master.",
+"Somebody will say I don't deserve it. But you've decided!"
+]
+}
+},
+"Melee: Dual wield": {
+"man": {
+"You look in on them | On their own page": [
+"I dreamt you corrected my footwork. You were right, of course.",
+"Did you sleep well? If somebody woke you, I'll speak to them.",
+"Shall I show you my new cut? I named it after you."
+],
+"Everyday remark | Now and then, in the fort": [
+"I always led with my right. Then the master frowned.",
+"The master said slower, so I do everything slower. Even soup."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If it's a bad road, it's still the right one. Going!",
+"I'll strike twice, master. Once for you, and again for you.",
+"I've no hand free for a shield. You're worth it, master."
+],
+"Given a relic | They get it to wear or use": [
+"You like it, so I love it. Look at it!",
+"I'll dream about you giving me this!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I've been good today. Did somebody tell you?",
+"You came yourself! You could've shouted, and I'd have run.",
+"Somebody said you work me too hard. I was so insulted!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I hope the master's eaten. I can't drill properly for wondering.",
+"They kept telling me, pick one blade. The master never has."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm going, master! I'm already going!",
+"Which hand shall I start with? I want you to choose.",
+"Somebody said it's dangerous. You're sending me, so how can it be?"
+],
+"Given a relic | They get it to wear or use": [
+"If somebody calls it old junk, may I be angry?",
+"Tell me what it's for, and that's what it's for."
+]
+}
+},
+"Melee: Single weapon": {
+"man": {
+"You look in on them | On their own page": [
+"Is my grip wrong? Just look cross and I'll change it.",
+"Oh, it's you! Ask me anything. I'll agree.",
+"You know my name. I still think about that at weapon practice."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've practised one thrust all week. The master might walk past.",
+"Somebody yawned at the master's orders. I couldn't hold my weapon straight!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it far? Then far is where I should be.",
+"Whoever they are, they're wrong. My weapon's ready, master.",
+"Was it my lunge you liked? They'll get plenty of lunges!"
+],
+"Given a relic | They get it to wear or use": [
+"Show me where you held it. I'll hold it there.",
+"I'd have been happy with a pebble, if it came from you."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Were you worried about me? I'm sorry. I'll stop worrying you.",
+"Stay and tell me what you think. Then I'll think it.",
+"Any orders? Even a little one would do me good."
+],
+"Everyday remark | Now and then, in the fort": [
+"The master never said carry two. So one is the proper number.",
+"I used to be told I lunge too boldly. The master never minded."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You could've sent anybody, and you said me!",
+"Just the one order? I'll say it over all the way.",
+"One weapon's enough, if it's you who's sending me."
+],
+"Given a relic | They get it to wear or use": [
+"You chose this with me in mind? Me, in your mind?",
+"For this, I'll be twice as good tomorrow!"
+]
+}
+},
+"Melee: Unarmed": {
+"man": {
+"You look in on them | On their own page": [
+"Has anyone been rude to you? I've got both fists here.",
+"My fists open by themselves when you come in.",
+"I'd bow lower, but my back's sore from all the throws."
+],
+"Everyday remark | Now and then, in the fort": [
+"They say kick from the hip. Has anyone asked the master?",
+"At home they were just fists. Now they're the master's fists."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Sore knuckles, for you? I was hoping you'd ask!",
+"I'd wrestle a river if you told me it was wicked.",
+"No weapon, master. Just your word and my two elbows."
+],
+"Given a relic | They get it to wear or use": [
+"My knees have gone. No punch ever did that!",
+"Others just step back from my fists. You bring me presents!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Is somebody grumbling? I can hold them still while you explain.",
+"I knew your step. I've learned it by heart.",
+"Tell me I'm strong, master. Then I will be."
+],
+"Everyday remark | Now and then, in the fort": [
+"They wanted me to hit softer. Has the master said softer? No!",
+"I practise bowing after kicks. The master might be passing."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Point me at the door and I'll go through it.",
+"What should I hit? And what shouldn't I? I'll remember both.",
+"Let them kick me. I've got your orders."
+],
+"Given a relic | They get it to wear or use": [
+"Who said you weren't generous? I'll wrestle them!",
+"May I really touch it? You'd tell me if I shouldn't?"
+]
+}
+},
+"Melee: Natural weapons": {
+"man": {
+"You look in on them | On their own page": [
+"I keep my sharp side turned away from you. Always.",
+"Rest here a while! I'll growl at anyone who bothers you.",
+"You don't flinch at me, so the ones who flinch are wrong."
+],
+"Everyday remark | Now and then, in the fort": [
+"At home they wanted me filed blunt. The master likes me sharp.",
+"Am I sharp enough? I'll wait and hear what the master thinks."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Show me who's against you. I'll go in head first.",
+"Scare them off or tear them up? Whichever you want is right.",
+"I only turn wild when you nod, master. Did you nod?"
+],
+"Given a relic | They get it to wear or use": [
+"I'll hold it with the soft parts of me, master.",
+"If I scratch it, I'll never forgive myself. Would you?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Shall I look fierce or sweet? I can do either for you.",
+"I know your smell from all the others, master.",
+"Shall I fight something for you? Or rest? I'm happy to rest!"
+],
+"Everyday remark | Now and then, in the fort": [
+"They said nobody would keep a thing like me. The master does!",
+"I sparred very carefully today. The master needs us in one piece."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Should I be good out there, or should I be terrible?",
+"Say go, master. Oh, you did say go!",
+"I'll tell them whose I am. I'll tell them loudly."
+],
+"Given a relic | They get it to wear or use": [
+"If anyone takes it, do I have your leave to chase them?",
+"I'll sleep beside it, if you'll let me."
+]
+}
+},
+"Melee: Beast form": {
+"man": {
+"You look in on them | On their own page": [
+"You came yourself? For me? I'll remember this day!",
+"Were you worried about me? The beast is calm, I promise.",
+"Ask me to growl. Please! I only growl if you like it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I was ashamed of the beast once. Then the master wanted it!",
+"Who's grumbling about the food? The beast and I love it!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Which one of me do you want? You can have both!",
+"Don't worry about me, master. Worry for whoever you're cross with!",
+"If you say there's danger, I'll change before you've finished."
+],
+"Given a relic | They get it to wear or use": [
+"I'll sleep curled round it, so nobody else can touch it.",
+"My brother hid his good things from me. You give me this!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You came to see me! Even the beast in me sat up.",
+"Does my beast please you, master? I can make it louder.",
+"Say rest, and we'll both lie down, me and the beast."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody said the beast obeys nobody. It obeys the master!",
+"I've been practising my roar. The master deserves a good one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! Say when to change, and I'll change.",
+"Even as a beast I remember your face, master.",
+"Some beasts run off into the woods. I'll run back to you."
+],
+"Given a relic | They get it to wear or use": [
+"I'll show my beast your gift and tell it to behave.",
+"Even as a beast, I'd know this came from you."
+]
+}
+},
+"Melee: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"Was I too loud at practice? I'll thump more quietly!",
+"Ask me anything! I'll say yes.",
+"I hoped it was you. I hoped so hard!"
+],
+"Everyday remark | Now and then, in the fort": [
+"The master keeps me, so this must be how fighting's done.",
+"I nearly learned the sword. The master likes me like this."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If they stare at what I'm carrying, I'll say you sent me!",
+"You said go. I've never heard a better word!",
+"Me? With this old thing? You're so clever, master!"
+],
+"Given a relic | They get it to wear or use": [
+"What's it for? Whatever you say it's for!",
+"I'll carry it on my other side, away from the bashing."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Do you like how I fight? Then it's the proper way.",
+"If you say it's a weapon, master, it's a weapon.",
+"Come in, come in! I've been practising my big swing for you."
+],
+"Everyday remark | Now and then, in the fort": [
+"A new dent. I'm proud of that, I got it for the master.",
+"They all stare at my weapon. The master nodded at it. Nodded!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You want me, and not somebody with a sword? I could cry!",
+"Go, you said. So I'm going! I'll just grab my weapon.",
+"My funny old weapon and I are yours. Point us somewhere!"
+],
+"Given a relic | They get it to wear or use": [
+"You say it's precious, so it's precious!",
+"The girls I trained with got swords. I got this, from you!"
+]
+}
+},
+"Ranged: Bow": {
+"man": {
+"You look in on them | On their own page": [
+"Is my aim good enough for you? Be as strict as you like!",
+"You've got time for me? An archer from the back?",
+"Name me a target, master. I'll dream about it tonight!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Every arrow I fletch, I think, this one's for the master.",
+"Practice is too long, they said. Too long? For the master?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You said go, so it must be fine weather for arrows!",
+"Every arrow in my quiver is going for you, master!",
+"Me? Really me? My bow arm's shaking, I'm so happy!"
+],
+"Given a relic | They get it to wear or use": [
+"It's so old. It must've been waiting for you to find it!",
+"I'll hang it by my quiver and say good night to it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Should I hold my bow higher? Lower? However you like it.",
+"Is somebody bothering you? Point, and I'll string my bow.",
+"Good, you're here! I've been saving my straightest arrow for you."
+],
+"Everyday remark | Now and then, in the fort": [
+"I missed, and I thought, what if the master saw?",
+"My old teacher never cared if I hit. The master cares!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You want my bow out there? Mine? Oh, thank you!",
+"The wind had better behave. You've sent me!",
+"Pick out whoever you like, master. I've got good eyes."
+],
+"Given a relic | They get it to wear or use": [
+"Is it really mine? I was happy with just the arrows!",
+"Who'll say an archer doesn't deserve it? You chose me!"
+]
+}
+},
+"Ranged: Crossbow": {
+"man": {
+"You look in on them | On their own page": [
+"Does my crossbow's clicking bother you? I'll oil it!",
+"One word from you and I could wind all day.",
+"Tell me where to aim tomorrow. I'll dream about it tonight."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've sorted my bolts by length. The master might look in!",
+"Slow, they called me. The master never said slow, so I'm not."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Where do I aim? Wherever you say is fine!",
+"I'll carry my crossbow all day and never once put it down!",
+"Slow to load, and you still picked me? Oh, master!"
+],
+"Given a relic | They get it to wear or use": [
+"I've gone all weak, and I wind a crossbow every day!",
+"Did I earn this? You think so? Then I did!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Do I load too slowly for you? I'll practise all night!",
+"You like my crossbow, don't you? Then I love it.",
+"You're here! I nearly dropped a bolt on my foot."
+],
+"Everyday remark | Now and then, in the fort": [
+"They say bows are quicker. The master lets me have a crossbow!",
+"Grumbling about the master? I stopped winding, I was so shocked."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll start winding now, so you never have to wait.",
+"You thought of me? And my heavy old crossbow?",
+"Is it dangerous? No, don't say. You chose it, I'm loading up."
+],
+"Given a relic | They get it to wear or use": [
+"I'd step in front of a bolt for this. And for you!",
+"I can't find the words. Will you tell me what to say?"
+]
+}
+},
+"Ranged: Throwing": {
+"man": {
+"You look in on them | On their own page": [
+"You! I was just thinking about you. I always am!",
+"Is my throwing arm what you hoped for? Please say yes!",
+"Other people look in, and I'm polite. But it's you, master!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody grumbled about fetching their blades. I fetched them, for the master.",
+"I used to throw for fun. Now I've got a reason!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You're sending me, so I can't miss. That's how it works!",
+"They'll see my blades coming and know you're cross!",
+"I'll pick up every blade afterwards. You don't like waste."
+],
+"Given a relic | They get it to wear or use": [
+"Too good for me? No, you chose it, so it isn't!",
+"Can everybody see? Can they see what the master gave me?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Stand wherever you like! I'd never throw near you, master.",
+"I say your name when I throw. I hit more that way.",
+"Shall I practise more? Less? You say!"
+],
+"Everyday remark | Now and then, in the fort": [
+"My best throw is saved for whoever insults the master.",
+"They moan about throwing practice. Moan! When the master wants us ready!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Just say throw, and it's already in the air!",
+"I'll pack the heavy ones. You deserve the heavy ones!",
+"I used to throw for coins at fairs. This is for you!"
+],
+"Given a relic | They get it to wear or use": [
+"My fingers let go of things all day. Never of this!",
+"From you, master? It goes above my throwing blades, up high."
+]
+}
+},
+"Ranged: Firearm": {
+"man": {
+"You look in on them | On their own page": [
+"I was a poor shot before I was yours. Truly!",
+"Bangs don't make me jump. You coming to see me does!",
+"Somebody moaned about my gun smoke. It's your smoke! It's lovely smoke!"
+],
+"Everyday remark | Now and then, in the fort": [
+"They grumble about my smoke. It's the master's smoke!",
+"I count my shot at night. Not one goes missing on the master."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If you say it's in range, it's in range.",
+"Me? I'll clean the barrel twice for you!",
+"Say what to aim at. I won't even blink."
+],
+"Given a relic | They get it to wear or use": [
+"Let a thief try. I'd hit him from the far wall.",
+"I'd sooner drop my gun in a river than scratch this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Is there anyone you want shot? I'm only asking, master.",
+"You said keep the powder dry. I've thought of nothing else!",
+"Name any target you like. I'll hate it by supper!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Two pinches of powder, the master said. So it's two pinches.",
+"Sore shoulder again. Good. That's from serving the master."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You picked the gun! Oh, you're so clever.",
+"If I miss, blame me. You chose perfectly.",
+"How many shots may I use? I'll bring back the rest."
+],
+"Given a relic | They get it to wear or use": [
+"If anybody says it's ugly, I'm loading my gun.",
+"My old captain gave me powder and shouting. You give me this!"
+]
+}
+},
+"Ranged: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"Would you like to see me hit something? You choose what!",
+"Somebody called my way of fighting silly. You allow it! How dare they?",
+"You came to see me? Even with the odd way I fight?"
+],
+"Everyday remark | Now and then, in the fort": [
+"The master's never laughed at how I fight. So it isn't funny.",
+"I hit the post from miles back. I do hope the master heard."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let them stare. You chose me, so it's sensible.",
+"When they laugh, may I tell them who sent me?",
+"However far it is, I'd walk double for you!"
+],
+"Given a relic | They get it to wear or use": [
+"If you say I can fight with it, I'll fight with it!",
+"Nobody's to call this odd. They can say that about my things."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Does it embarrass you, how I fight? I'd hate that.",
+"My old teacher wept at how I fight. You kept me!",
+"I hit my mark ten times. I wished you'd seen!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I want a smaller target. The master deserves a better shot.",
+"If I squint, I can hit a button. The master should know."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Should I hide what I fight with until I'm close?",
+"Nobody ever picks the odd one. You did! I'm off!",
+"I won't come back till it's done how you like it."
+],
+"Given a relic | They get it to wear or use": [
+"Could I throw it? No! What am I saying? It's from you!",
+"You gave it, so it's the best thing in this fort."
+]
+}
+},
+"Magic: Fire": {
+"man": {
+"You look in on them | On their own page": [
+"Come closer, please! I'd never let a spark touch you.",
+"I haven't burned a thing today. I did it for you!",
+"Are you cold anywhere? Fingers? Toes? I'm very good at toes!"
+],
+"Everyday remark | Now and then, in the fort": [
+"The master likes a low flame. So I like a low flame.",
+"Back home they kept buckets near me. The master just nods."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll burn what you said, and not a twig more.",
+"You said my name! I'm warm to my toes!",
+"Shall I make it a big fire, or a small one, master?"
+],
+"Given a relic | They get it to wear or use": [
+"I'd put my own arm in the fire before this.",
+"May I look at it by candlelight? I'll hold the candle far off."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Who lights your candles? It should be me. Shouldn't it?",
+"You said be careful with fire, so I whisper to it.",
+"My flames stand taller when you're near!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone blamed the smoke on the master. It was me! Me!",
+"Somebody lit a fire with wet wood. In the master's fort!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Shall I bring you back the ashes, so you can see?",
+"If it rains, I'll burn anyway. You said go.",
+"Let them fetch water. You sent me, so it won't help."
+],
+"Given a relic | They get it to wear or use": [
+"My things always get singed. Not this, I promise you!",
+"If the fort ever burns, I'm saving this. After you, master."
+]
+}
+},
+"Magic: Frost": {
+"man": {
+"You look in on them | On their own page": [
+"Are you too warm, master? I can cool the air for you.",
+"I keep the frost off any path you walk on.",
+"You came into my cold corner! Hardly anybody stays long."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody cursed the cold here. But the master chose this place!",
+"I practise snowflakes at night. The best one's for the master."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll hold them in ice until you say let go.",
+"Send me as far as you like. I don't tire in the cold.",
+"You want my frost? Mine? I'll bring all of it!"
+],
+"Given a relic | They get it to wear or use": [
+"No frost will ever touch it. I swear that to you.",
+"You say it's precious, so I'll breathe the other way."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Did you slip on the way? If there was ice, I'm sorry!",
+"I get colder when I'm happy. You'd better stand back, master!",
+"Do you like my frost, master? Truly?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I've chilled that butter for the master. Hands off, all of you!",
+"I froze a whole pond once. I wish the master had seen."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do you want them frozen to the knee, or the neck?",
+"I'll go now, before my hands warm up!",
+"If it's hot there, I'll manage. You wouldn't send me wrongly."
+],
+"Given a relic | They get it to wear or use": [
+"I always got the cold corner. You give me this!",
+"I'd kneel to thank you, master, but I'd ice the floor."
+]
+}
+},
+"Magic: Lightning": {
+"man": {
+"You look in on them | On their own page": [
+"My arms prickled. I knew it had to be you!",
+"Don't touch me yet! I'd die if I gave you a shock.",
+"If thunder ever bothers you, I'll go out and stop it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nobody back home would sit by me. The master stands quite close!",
+"The master said practise, so I practised. My fingers still buzz."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Who do I strike? No, don't explain. Only point.",
+"Clear sky or not, if you want lightning, there'll be lightning.",
+"You picked me! I'm buzzing all over!"
+],
+"Given a relic | They get it to wear or use": [
+"I'm shaking. It isn't the lightning this time, it's you.",
+"Lightning struck me twice, and this feels bigger."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I hoped for you so hard, the air crackled.",
+"They call me jumpy. I'm just ready for you, master!",
+"Stay away from windows in a storm. Please, for me?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I watch the clouds for the master. Nobody even asked me to!",
+"I shocked somebody at the door. They'd been rude about the master."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One strike or two? I'd like to do it your way.",
+"At home they shut me in when I sparked. You send me out!",
+"Your orders go through me quicker than lightning. I'm off!"
+],
+"Given a relic | They get it to wear or use": [
+"They said nobody gives nice things to a storm witch. You did!",
+"I scorch things, master. But you chose me, so I won't!"
+]
+}
+},
+"Magic: Dark": {
+"man": {
+"You look in on them | On their own page": [
+"You're never afraid of my dark. I noticed that, master.",
+"Say night is day, and I'll go and wake everyone.",
+"People say dark magic is wicked. You allow it, so it can't be."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody called you unfair. My candle went out by itself!",
+"I'm growing my shadow longer, if you'll allow it, master."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! Where you send me is where I should be.",
+"I'll take my darkest curse. This is for you, after all.",
+"You want me? Then my magic's good enough!"
+],
+"Given a relic | They get it to wear or use": [
+"If it's cursed, it's a good curse. You gave it.",
+"These hands have cursed so much. And you trust them with this!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"My shadow bowed to you. I never taught it that!",
+"You came! Even the dark corners look better now.",
+"No shadow here would dare touch you, master."
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone said you make mistakes. I went cold all over.",
+"They say my magic's wicked. It's yours, so how could it be?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me? You've thought it through, so yes, me!",
+"I'm going! The shadows can catch up.",
+"Whoever speaks badly of you there gets nightmares."
+],
+"Given a relic | They get it to wear or use": [
+"If it whispers at night, I'll whisper back about you.",
+"I'll set my shadow to guard it while I sleep."
+]
+}
+},
+"Magic: Elemental": {
+"man": {
+"You look in on them | On their own page": [
+"Did anyone argue with you today? I've gone all stormy.",
+"Say snow, master, and I'll start calling it.",
+"Careful, I spark when I'm happy, and you're here!"
+],
+"Everyday remark | Now and then, in the fort": [
+"They grumbled about your rules. I nearly hailed indoors!",
+"I asked the frost in your name. It came at once!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You picked me! I could light a wet log right now.",
+"Stone, storm, whatever's there, I'll go through it for you.",
+"Is it far? No, don't answer. You've said go."
+],
+"Given a relic | They get it to wear or use": [
+"My hands are shaking. I've held lightning, and they never shook.",
+"The wind can't have this. Nobody can, unless you want it back."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"The wind knows your step. It goes quiet for you.",
+"I've asked the thunder to let you sleep tonight.",
+"Stay, please. The stones like having you here."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody blamed you for the weather. I was so shocked!",
+"If you say it's summer, I'll melt the snow myself."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If you want it done, the wind will just have to help.",
+"Rain or sun for the road? You decide, I'll ask.",
+"I'd walk through my own hail for this. Thank you!"
+],
+"Given a relic | They get it to wear or use": [
+"If it ever rains on this, I'll send the rain away!",
+"I felt thunder in my chest when you said it's mine!"
+]
+}
+},
+"Magic: Blood": {
+"man": {
+"You look in on them | On their own page": [
+"Will you stay? Only if you think it's right.",
+"I felt a bit faint before. Then you came, and it passed!",
+"My blood's yours to spend, master. I only look after it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone said I should save my blood. Save it? From you?",
+"I cried over grazed knees once. I hadn't met you yet."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Every drop's yours, so send me anywhere.",
+"You're sending me! Look, my hands are steady.",
+"How deep should I cut, master? I'll do exactly that."
+],
+"Given a relic | They get it to wear or use": [
+"For me? But I'm the one who gives to you!",
+"I'll wrap my fingers first. Not one drop on this!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Are you hurt anywhere? I'd rather it was me.",
+"I finish all my liver, master, so I'm ready for you.",
+"Somebody felt sorry for me. For me! I bleed for you!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody pitied me. Why? I get to bleed for you!",
+"The next scar's for you. I've picked the spot."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Take as much as you need, master. I'll make more.",
+"How did you know? I've been aching to bleed for you.",
+"You said go, so even my blood's in a hurry."
+],
+"Given a relic | They get it to wear or use": [
+"You say it's for me, so it must be. Oh!",
+"I'd give you a whole bucket of blood for this, master!"
+]
+}
+},
+"Magic: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"Want it done the proper way? I'll unlearn mine today.",
+"I've been practising how to greet you. Good day, master!",
+"Proper mages never visited me. You do, and you're above them all!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I failed the mages' test three times. They never asked you!",
+"My spell went sideways. If you're pleased, it went right."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"They won't know what I'm doing. You trust me, that's enough.",
+"Me, with my sort of magic? You're right. You're always right!",
+"If they say you sent the wrong man, I'll be furious!"
+],
+"Given a relic | They get it to wear or use": [
+"What should I do with it? I'll do only that.",
+"My spells will come out right now. You gave me this!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Does my magic look silly? If you say so, it is!",
+"Stay and watch! It all works better for you.",
+"What should I learn next? I'll start the minute you say."
+],
+"Everyday remark | Now and then, in the fort": [
+"Mages say it isn't magic. You keep me, so it is!",
+"Someone giggled at me. Fine. But then they giggled at you!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I don't know why it works. You trust it, so I'm going!",
+"They'll ask what I'm doing. I'll say, what I was told!",
+"I'll save my best spell for whatever you want most."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody gives the odd woman nice things. You do, master!",
+"You think it suits me? Then it does, master!"
+]
+}
+},
+"Spirit: Fae": {
+"man": {
+"You look in on them | On their own page": [
+"May I walk you back? The fairies can wait for once.",
+"You're here! Hush, fairies, all of you, hush! Sorry, master.",
+"Did a fairy bother you? Point at it. I'll be very stern."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'm teaching the fairies to stand up when you pass.",
+"A fairy said no to me today. No! In your fort!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One fairy's pouting. I'm not, I'm so happy to go!",
+"I've packed their presents already. No fairy will keep you waiting!",
+"I'll miss your voice, master. Fairies don't give proper orders."
+],
+"Given a relic | They get it to wear or use": [
+"I'll show it to every fairy and say it's from you.",
+"I've gone all weepy. You thought of me, master!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"One fairy was rude about you. She gets no honey today.",
+"Would you like a fairy? Take my best one.",
+"Am I too soft with the fairies? Say so and I'll be strict."
+],
+"Everyday remark | Now and then, in the fort": [
+"I taught the fairies your name. They sing it too loudly.",
+"No, little fairy, we don't grumble about orders. We say thank you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll promise them all my sugar. They'll behave for you.",
+"Me and the fairies? Oh, we'll make you so proud!",
+"Moody or not, they're coming. You want this done."
+],
+"Given a relic | They get it to wear or use": [
+"The fairies can't have this one. It's from you, master.",
+"I give all my nice things away. Not this. Never this."
+]
+}
+},
+"Spirit: Holy": {
+"man": {
+"You look in on them | On their own page": [
+"You're in my morning prayer, master. You're the longest part.",
+"If your head ever aches, say so! I'll pray until it stops.",
+"The light feels warmer when you visit. It likes you too!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone yawned during the blessing for our leader. Yawned!",
+"I pray for the leader first. Then the sick, then me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You chose me? Then heaven must agree!",
+"I'll pray in your name out there. Loudly!",
+"Who'll bless your door while I'm away, master?"
+],
+"Given a relic | They get it to wear or use": [
+"It's holy now. You've held it!",
+"Other men carried the holy things at our temple. Never me!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You came yourself? I'd only prayed to hear your voice!",
+"Any doubts today, master? Give them to me. I've got none.",
+"A blessing? Long or short? You decide!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Who left prayers early? Our master might've been watching!",
+"The temple said I knelt too easily. They hadn't met our master."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Who gets healed and who gets burned? Just say, master.",
+"I was afraid this morning. You've picked me, so I'm not.",
+"Yes! I'm praying already!"
+],
+"Given a relic | They get it to wear or use": [
+"I'll kneel beside it tonight and thank you until I'm hoarse.",
+"For me, master? I haven't prayed nearly enough for this!"
+]
+}
+},
+"Spirit: Nature": {
+"man": {
+"You look in on them | On their own page": [
+"Even the birds should hush for you. I've asked them to.",
+"What should the river do, master? It only needs your word.",
+"I named the strongest oak after you. It's so honoured!"
+],
+"Everyday remark | Now and then, in the fort": [
+"A crow was rude about our leader. We've had words.",
+"The leader chose this spot, so it's the best soil there is."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The wind's glad to carry me. It knows who sent me!",
+"Any root that trips me is defying you, master!",
+"I'll bring you a leaf from wherever you send me."
+],
+"Given a relic | They get it to wear or use": [
+"I'll keep it close, like roots around a stone.",
+"No moss will ever grow on this, master. I'll see to it!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I've asked the sparrows to warn me when you're coming!",
+"Do you like rain, master? Then I like rain.",
+"You walked here? The grass must be so proud!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Girls at home wished on the big ash. I wish for orders.",
+"The river spirit wants an offering. I said ask our master first."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You said go, so even the brambles will make way.",
+"Yes, master! I'll wake the roots if anyone disobeys you.",
+"I'll send a bird back, so you won't have to wonder."
+],
+"Given a relic | They get it to wear or use": [
+"The river only gave me pebbles. Thank you, master!",
+"Does it like sun or shade? I'll keep it as you say."
+]
+}
+},
+"Spirit: Faith": {
+"man": {
+"You look in on them | On their own page": [
+"Do my gods please you, master? If not, I'll speak to them.",
+"Our elders waited all their lives for a leader like you.",
+"You come before the thunder god in my prayers. He understands."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody grumbled about the leader on a holy day! I felt faint.",
+"I carried the offering bowl at home. The leader's supper matters more."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll swear by your name out there. The gods won't mind.",
+"You've spoken, master, so it's fate. I'll fetch my prayer beads.",
+"Our warriors left home to drums. Your order sounds better!"
+],
+"Given a relic | They get it to wear or use": [
+"This belongs on an altar. Yours, master, not theirs!",
+"Is it really mine? Our priests never had such a thing."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"My gods never visit. You do!",
+"I pray facing your door now. It felt more polite.",
+"I've put your name in our oldest hymn. It fits!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Our master says the omens are good. I've stopped checking them.",
+"Grumbling about our master, beside my altar! I've had to wash it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The omens said stay home. You said go. I'm going!",
+"Will you be here when I'm back? That's all I'll pray for.",
+"My gods can come too, if you've no objection to them."
+],
+"Given a relic | They get it to wear or use": [
+"Should I kneel? I kneel for holy things, and this came from you.",
+"Can I pray beside it? I'd feel you were listening, master."
+]
+}
+},
+"Spirit: Draconic": {
+"man": {
+"You look in on them | On their own page": [
+"Does my fire bother you? I'll never light it again!",
+"Are you cold, master? Say so, and there'll be fire.",
+"The dragons listen to me, and I listen to you. It works!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody called the leader stubborn. I nearly breathed smoke!",
+"A dragon would guard our leader day and night. So would I."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Shall I burn it all, or only what you say?",
+"You say go, so the fire goes. Simple!",
+"If my fire fails you, master, I'll never forgive it."
+],
+"Given a relic | They get it to wear or use": [
+"If anyone scorches it, I'll be furious. Even if it's me.",
+"It's older than some dragons, and you're trusting me with it?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Say roar and I'll roar. Say hush and I'll hush.",
+"You're not scared of my fire? Then I'm not either!",
+"Somebody called your orders hard. I growled. Was that all right?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Our master hasn't forbidden my hissing. So hissing is good!",
+"Who let that torch go out? Our master walks here!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Point me at it, master. I'll breathe when you say.",
+"Fierce or gentle, master? I've practised both for you.",
+"People say I'm too fierce to take anywhere. You picked me!"
+],
+"Given a relic | They get it to wear or use": [
+"I don't need to know what it does. It's from you!",
+"Dragons only take. You gave! I'll lie awake over it."
+]
+}
+},
+"Spirit: Animal companion": {
+"man": {
+"You look in on them | On their own page": [
+"Would you pat my friend here, master? We'd be so honoured.",
+"If my friend here ever growls at you, I'll growl back.",
+"I've taught my friend here to obey you before me."
+],
+"Everyday remark | Now and then, in the fort": [
+"My friend here kept still while the leader spoke. I was so proud.",
+"People laugh that we both come when called. Why wouldn't we?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Four ears listening, master! Where do you want us?",
+"My friend here and I won't rest until you're pleased.",
+"Come, friend! We've been chosen! Walk nicely, we're the leader's!"
+],
+"Given a relic | They get it to wear or use": [
+"A kind word would've lasted me a year, master. And now this!",
+"For me? Truly? Somebody hold my friend here, I'm going to cry!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Are we in your way? We'll both move!",
+"Do you like my friend here? Oh, please say yes.",
+"Did we do well this week? My friend here worries. So do I."
+],
+"Everyday remark | Now and then, in the fort": [
+"My friend here won't go to strangers. To our master, straight away!",
+"They said I'd never tame my friend here. Our master's tamed both!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If we do well, would you say so to my friend here?",
+"Which of us walks in front? You say, and we'll never swap.",
+"If they ask whether we bite, I'll say only for you."
+],
+"Given a relic | They get it to wear or use": [
+"We'll sleep either side of it, master. Nobody will get near.",
+"I only had my friend here before. Now this, from you!"
+]
+}
+},
+"Spirit: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"One ghost said you're unfair. I sent it straight back!",
+"The spirits go quiet for you. I'm so proud of them.",
+"I was telling a ghost how wise you are. It's still listening!"
+],
+"Everyday remark | Now and then, in the fort": [
+"The old priest hated how I do it. He never met the master.",
+"Spirits, the master wants this fort safe. So keep it safe!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The spirits asked if it's dangerous. I said you've decided!",
+"You said go! I'm going, and so are my ghosts.",
+"The spirits only come when I call. I come when you do!"
+],
+"Given a relic | They get it to wear or use": [
+"You held this, and now I'm holding it!",
+"You say it's mine? Then no ghost is getting it back!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I've told the spirits they answer to you now, master.",
+"Stay a little! The spirits behave better when you're near.",
+"I asked the dead about you. They only said good things!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Hush, spirits! The master might be sleeping.",
+"Grumbling about the master? Even my ghosts are shocked!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If a ghost bars the way, I'll give it your name.",
+"It looks silly, I know, but it'll serve you well out there.",
+"I've been extra polite to the ghosts, in case you needed us."
+],
+"Given a relic | They get it to wear or use": [
+"If a spirit lives in it, that spirit's yours too, master.",
+"For a thrall? You must have a reason. A good one!"
+]
+}
+},
+"Melee": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do I win, master, or lose? I'll do whichever you say.",
+"If the crowd boos you, I'm climbing out after them!",
+"Bruises from your own order? I'll show them to everybody!"
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Fight, you say? Then I'm a fighter!",
+"I say sorry when people bump into me. Shall I stop, master?",
+"Fists, then. I'll be up practising before anybody else, for you!"
+]
+}
+},
+"Ranged": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You say I can shoot, so I can shoot!",
+"I'll shout your name before every arrow. Is that allowed?",
+"How many arrows a day, master? I'll do double."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Where should I aim, master? The middle? The middle, then!",
+"You said targets, so I love targets.",
+"At fairs, strangers always corrected my elbow. Now only you may."
+]
+}
+},
+"Magic": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"So magic is good. I was wrong to be afraid of it.",
+"If the mages say different from you, I won't listen to them.",
+"Will it turn me blue? Blue's fine, if you want blue."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Strange lights don't scare me. You wouldn't send me anywhere bad.",
+"The tower, master? I'm halfway up already!",
+"Magic! My hands are tingling already! Did you do that?"
+]
+}
+},
+"Spirit": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"What do I pray for, master? Give me the exact words.",
+"If a god disagrees with you, do I argue or walk out?",
+"I've got a loud voice. The gods will hear your name first!"
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Which god do you like best, master? I'll like that one.",
+"Prayers, then. I'll kneel until you say stop.",
+"I'll ask the spirits to agree with you. They should already!"
+]
+}
+}
+},
+"placeholder": [
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal"
+]
+}

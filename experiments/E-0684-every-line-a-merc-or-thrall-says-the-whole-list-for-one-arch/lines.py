@@ -26,7 +26,7 @@ def moments(group, v): i = 3 if thrall(v) else 2; return [x[0] for x in SRC[grou
 def own_moments(v): return [x for x in OWN if x not in ('' if not thrall(v) else [OWN[0]])]
 GROUPS = {  # the calls of one voice, in the brief's order; a big group in parts, the slices of its moments
     'prestige': 1, 'own': 0, 'orders': 0, 'week': 3, 'paper': 2, 'out': 1, 'lands': 1, 'foes': 2, 'boss': 2, 'after': 1, 'home': 1, 'curio': 0}  # orders and curio go with lands
-def need(group, title): return {'curio': 1, 'prestige': 5}.get(group, 3)  # three a comment since D-1103 point 2875; Prestige was written with five
+def need(group, title): return {'curio': 1}.get(group, 3)  # three a comment since D-1103 point 2875, Prestige too since it was written again with thinking
 def key(group, sex, title): return f'{group}/{sex}/{title}'  # own lines: own/<skill>/<gender>/<moment>
 def called(v, x=None):  # "ice queen/king" -> "ice king" for a man, "ice queen" for a woman
     n = v.replace('thrall: ', '')

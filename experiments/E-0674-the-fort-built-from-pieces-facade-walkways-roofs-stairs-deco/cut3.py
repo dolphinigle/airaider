@@ -19,13 +19,15 @@ def cold(sheet, parts, K, strip=False):
         c = (im if strip else iso(im, bx, k)).crop((x0, y0, x1, y1))
         if strip and 'rail' not in n: u = Image.new('RGBA', c.size); u.paste(Image.open(f'{O}/{n}.webp').convert('RGBA'), (x-x0, y-y0)); c = over(c, u)
         Q.save(c, n+'w', p[2]+x-x0, p[3]+y-y0, K)
+def deckedge(p, K):   # the snowy floor and rail at a storey's ends
+    for n, src, w in ((p+'edge-deckw', p+'deck-aw', 185), (p+'edge-curbw', p+'curb-aw', 208)): c = Q.ends(n, src, w, K); Q.save(c, n, w, K[src][3], K)
+    for r in 'r0', 'r1': c = Image.open(f'{O}/{p}rail-{r}w.webp').convert('RGBA'); Q.save(c.crop((960, 0, 1280, c.height)).resize((185, c.height), L), f'{p}edge-rail-{r}w', 185, K[f'{p}rail-{r}w'][3], K)
 def winter(ts=(1, 2)):
     K = {}
     for t in ts:
         cold(f'yard{t}w', B.YARD[t], K); cold(f'deck{t}w', B.DECK[t], K, True); p = '' if t == 1 else f't{t}-'
         if not has(f'deck{t}w'): continue
-        for n, src, w in ((p+'edge-deckw', p+'deck-aw', 185), (p+'edge-curbw', p+'curb-aw', 208)): c = Q.ends(n, src, w, K); Q.save(c, n, w, K[src][3], K)
-        for r in 'r0', 'r1': c = Image.open(f'{O}/{p}rail-{r}w.webp').convert('RGBA'); Q.save(c.crop((960, 0, 1280, c.height)).resize((185, c.height), L), f'{p}edge-rail-{r}w', 185, K[f'{p}rail-{r}w'][3], K)
+        deckedge(p, K)
     if 1 in ts: cold('turfw', B.TURF, K)
     if 1 in ts and has('landw'): Image.open(f'{H}/raw/pics/landw.png').convert('RGB').resize(Image.open(f'{O}/land.webp').size, L).save(f'{O}/landw.webp', quality=88)
     for t in ts: things(f'more{t}w', t, K, 'w')
