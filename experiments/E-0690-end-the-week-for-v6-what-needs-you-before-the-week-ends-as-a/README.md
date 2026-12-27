@@ -37,7 +37,7 @@ A playable mock from pictures that exist; nothing is drawn for it. `python3 mock
 | Goods that last two or three more weeks; hungry for the first or second week; winter in some weeks | **Cut** | Not this week; the goods column marks them, the paper announces winter |
 | The quest's level, number of fights and checks, chance to pass the checks, what going down costs | **Cut** | Decided on the squad screen |
 
-**The form:** one sheet of paper with carved strips over the darkened fort, like "Smithy built!" (`screens/build-1-it-stands.jpg`). Left at most five big lines, the worst first, then small ones two a line. A fixed line goes away; with nothing left the sheet shrinks to the quest, next week and the board. End Week always works, and nothing says what the player should have done: only what will happen. What cannot be fixed on the spot opens its screen, and closing that comes back here.
+**The form:** one sheet of paper with carved strips over the darkened fort, like "Smithy built!" (`screens/build-1-it-stands.jpg`). Left at most four big lines, the worst first, then small ones two a line. A fixed line goes away; **the layout is always the same (round 3)**: with nothing left the left side says "All is well" over a woodcut. End Week always works, and nothing says what the player should have done: only what will happen. What cannot be fixed on the spot opens its screen, and closing that comes back here.
 
 Tabs: a busy week (the Jobs mock's middle company), late in the game (133 people), a calm week, no quest picked, a squad one short. Every number is an example.
 
@@ -45,4 +45,6 @@ Tabs: a busy week (the Jobs mock's middle company), late in the game (133 people
 
 **Round 1** (https://claude.ai/artifact/7RaaeK46gkiBgN6kbHAYGH, slug `3405607b-8d59-4124-ae23-35ee798182ba`; `mock/pack.py` makes the one-file page, in `airaider-splash/pages/endweek`). Point 2883: "looks good!" but for the side quest that ends.
 
-**Round 2:** the side quest that ends is a fifth big line: one is a card in words ("The Baker wants 8 grain, 26 in store", Give 8, +95 gold), several are three small notes (who, what against what is there, the gold; a green edge = can be done now). Waiting for the designer's word to paint it.
+**Round 2:** the side quest that ends as a fifth big line with its own button. Refused (point 2883): "side quest end should be like before, the "smaller" news", "its not actionable".
+
+**Round 3:** the side quest that ends is a small dashed line without a button: who asks, what for (green = there, red = short), the gold. The calm week has the same sheet as every other ("the "calm week" is bad. the layout should always be the same, just say nothing or somethign there"): "All is well" over a woodcut. Waiting for the designer.
