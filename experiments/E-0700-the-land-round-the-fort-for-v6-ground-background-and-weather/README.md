@@ -79,14 +79,24 @@ Plains A, Forest A, Jungle A, Riverlands B, Savanna B, Mountains A, Waterside B,
 
 **Round 7 (point 3089):** Hills B (`t-hillsf.png`). The mountains read too much like the taiga (lake, pines), so two new ones: the fort on a bare summit over a deep valley, no trees near (`f-mountains-af`, `f-mountains-bf`; Haiku 9 and 8 of 10 different from the taiga). The plan and prompt carry one more line than the other countries', written straight into `prompts/f-mountains-*.txt`. Then: mountains B (`t-mountainsf.png`). All 13 are final (point 3092): `docs/img/concept-art/hold/land/`; `views.txt` now says what the accepted pictures show.
 
-### Round 8: the road out of the Gate, Taiga (point 3095). Waiting for the designer
+### Round 8: the road out of the Gate, Taiga (point 3095). Turned down: "its ugly"
 
 The accepted picture had no road, and the painter had filled the Gate's opening with a church window and a purple view (the real Gate, E-0691, is an open arch).
 - **First try, the road straight back and out to the right: wrong.** We look down on the land, so beside the fort it came into view at roof height, "ends at the roof" (Haiku; `raw/pics/old-road/`).
 - **Second, kept (*Claude's design*):** a short drive leaves the Gate and meets a country road running left to right just behind the fort. It shows at ground level on both sides, turns back at the right, follows the lake and climbs to the pass. The Gate always stands in the middle of the ground floor, so the road's place in the land is fixed and fits every size of fort. A road that runs sideways can slide with the near land's parallax and still meet the drive (reasoned, not tried in the working scene).
 - **The Gate:** cobbles with wheel tracks run from the hall under the arch without a step; oak doors swung outwards, the portcullis raised.
-- `road.py plan` (the course drawn in flat tan on the accepted picture, the fort's place magenta) > `draw.sh` > `gate.py join`, `plan` > `draw.sh` > `gate.py put`; `gate.mjs` renders the small forts at the tall one's scale and the Gate close by. Checks: `seeroad.py`, `seegate.py` (Haiku). Pictures: `raw/pics/gate-taiga.png`, `-tall.png`, `-small.png`; the land alone `road-taiga-land.png`.
+- Scripts now in `prompts/old-road/`, pictures in `raw/pics/old-road/`. `road.py plan` (the course drawn in flat tan on the accepted picture, the fort's place magenta) > `draw.sh` > `gate.py join`, `plan` > `draw.sh` > `gate.py put`; `gate.mjs` renders the small forts at the tall one's scale and the Gate close by. Checks: `seeroad.py`, `seegate.py` (Haiku). Pictures: `raw/pics/gate-taiga.png`, `-tall.png`, `-small.png`; the land alone `road-taiga-land.png`.
 - **For the strips:** the road crosses the near, middle and far land; each crossing must be hidden behind trees or a rise.
+
+### Round 9: a road piece behind the Gate (point 3103). Waiting for the designer
+
+The designer: the panorama stays as accepted; the Gate is "fully magenta right after it"; the panorama lays a small picture of a road there. All on Codex, about a minute each:
+1. **The Gates 1 and 3** (E-0691's drawings) with their short road made magenta: `raw/pics/gate-t<n>.png`; copies, E-0691's own files are untouched. The other Gates need the same.
+2. **The road piece**, `piece-taiga-b.png` (A was the stiffer one): attached are a plan (the road in tan, the ground in green, the Gate's outline, two guards for size) and the accepted Taiga picture. Cut out on magenta, loose leaves on three sides.
+3. **The join**, `piece-taiga-b-edge.png`: earth and moss over the floor's edge. Made by code it looked like torn paper, so the artist painted it. *In the game it is a narrow strip over the floor, one for each Gate's floor (Claude's).*
+4. **The land without the fort**, `land-taiga-whole.png`: the accepted picture, only the fort's place filled; also of use for the strips.
+
+`round9.sh` has the order. Checks: `seegate.py` (Haiku). The page's guards cast a shadow on the opening; taken off. Not tried: the piece in the moving scene, its other seasons.
 
 ## Next, in an experiment of its own
 

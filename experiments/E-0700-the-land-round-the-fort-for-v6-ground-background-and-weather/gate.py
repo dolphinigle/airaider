@@ -1,26 +1,39 @@
-"""The Gate close by, with the road out of it (round 8), after road.py's land.
-  python3 gate.py join taiga   -> raw/pics/road-taiga-land.png (the land with its road)
-  python3 gate.py plan taiga   -> raw/earth/gate-taiga.png (the real Gate, its opening showing that very piece of land), prompts/gate-taiga.txt; then ./draw.sh gate-taiga 1672x941 raw/earth/gate-taiga.png raw/pics/road-taiga-land.png
-  python3 gate.py put taiga [id]   -> raw/pics/gate-taiga-<tall|small>.png: the forts on the land, the tall one with the painted Gate"""
-import sys, json, numpy as np, earth as E, road as R; from PIL import Image, ImageFilter; from scipy import ndimage as N; H = E.H; G = [752.4, 626.7, 167.1, 83.6]; Q = [216, 141.9, 1240, 620]; Z = Q[2]/G[2]
-op = lambda p: np.asarray(Image.open(p).convert('RGB').resize((1672, 941), Image.LANCZOS), float); sv = lambda a, p: (Image.fromarray(a.clip(0, 255).astype('uint8')).save(p), print(p.split('/')[-1]))[0]; soft = lambda m, r=2: N.gaussian_filter(m.astype(float), r)[..., None]
-TEXT = lambda: """The first attached picture is a close view of one room of a mercenary company's stone castle, cut open like a doll's house: the castle gate. The second is the land around that castle, seen from the same side. Paint the first picture again as a finished, richly detailed game picture at the same framing: the stone walls and walkways round the room, the railing at the front and the two guards stay exactly as they are and where they are. Finish the gate and what is seen through it.
+"""Puts round 9 together: land, road piece, Gate, as the game would.  python3 gate.py rooms <page folder> (the magenta Gates into the page, then: node gate.mjs <page folder> raw/bare; ... tall) ; python3 gate.py put taiga <piece id> -> raw/pics/<piece id>-<near|tall|small|parts>.png"""
+import sys, os, json, numpy as np, earth as E, road as R; from PIL import Image; from scipy import ndimage as N; H = E.H; G, Q, LINE = R.G, R.Q, R.LINE; Z = Q[2]/G[2]
+op = lambda p: np.asarray(Image.open(p).convert('RGB').resize((1672, 941), Image.LANCZOS), float)
+def sv(a, p): Image.fromarray(a.clip(0, 255).astype('uint8')).save(p); print(p.split('/')[-1])
+_g = {'__file__': H + '/cut.py'}; exec(open(H + '/cut.py').read().split('def save')[0].replace('O = sys.argv[1]; os.makedirs(O, exist_ok=True)', ''), _g)
+def key(im, near=0):   # magenta to transparent, and no pink left on the edges
+    b = np.asarray(im.convert('RGB'), float); f = _g['unmix'](im, near).astype(float); hole = N.binary_dilation(f[..., 3] < 25, iterations=4); pk = (np.minimum(b[..., 0], b[..., 2])-b[..., 1] > 60) & hole & (np.abs(b[..., 0]-b[..., 2]) < 60) & (b[..., 1] < 90); f[..., 3][pk & (b[..., 0] > 190)] = 0
+    pu = (np.minimum(b[..., 0], b[..., 2])-b[..., 1])/np.maximum(b[..., :3].max(2), 1); t = np.clip((pu-.5)/.28, 0, 1)*N.binary_dilation(f[..., 3] < 25, iterations=70)*(b.max(2) > 40)*(not near); f[..., 3] *= 1-t   # a person's shadow on the opening: nobody casts one on the land
+    m = hole | ((np.abs(b[..., 0]-b[..., 2]) < 60) & (np.minimum(b[..., 0], b[..., 2]) > 2.2*b[..., 1]+15)); o = np.clip(np.minimum(f[..., 0], f[..., 2])-f[..., 1]-12, 0, None)*m; f[..., 0] -= o; f[..., 2] -= o; return f
+over = lambda lo, f: lo*(1-f[..., 3:]/255)+f[..., :3]*f[..., 3:]/255
+EDGE = """The attached game picture is finished but for one place: the straight line where the stone floor of the gate hall ends and the road outside begins. Paint only that place; everything else stays exactly as it is: the hall, its arch and walls, the guards, the railing, the road, the trees.
 
-The gate: one huge pointed arch of grey castle stone in the back of the room, nearly as wide as the room and as high as it, with the iron spikes of the raised portcullis at its top. Two great oak doors with iron straps stand wide open, swung outwards, one at each side of the road just outside the arch. The hall is empty but for the two guards.
+The road's packed earth runs on over the edge of the stones: worn paving stones lie half sunk in the earth, with moss and short grass in their joints, a few loose pebbles, and the two wheel tracks run on faintly over the first stones. Farther into the hall the floor is clean stone again. Soft daylight falls from outside on those first stones. The change from earth to stone is gradual and uneven; no line, no step, no border.
 
-One road, from our feet to the land: the floor of the hall is paved with worn cobbles, with two shallow wheel tracks in them. The same cobbles and the same tracks run straight on under the arch, without a step, and outside they turn into a short drive of pale packed earth with short grass between the tracks. A few steps on, the drive meets the country road that passes from left to right behind the castle, exactly where the first picture shows it. On the far side of that road: moss, ferns, purple fireweed, boulders with orange lichen and the white trunks of birches, the same land as in the second picture. We look down a little on the ground, so it fills the opening up to the top of the arch; no sky, no lake and no mountains are seen from here.
-
-Daylight falls from outside through the arch onto the cobbles; the hall is warm and lit by its lamps. The guards show how big things are: grass reaches their ankles, ferns and flowers their knees.
-
-""" + json.load(open(H + '/../../v5/src/unitart/illustration-style.json'))['rendering'] + """ Textured materials, layered depth. No window, no glass, no bars across the opening, nobody else, no animals, no writing. No magenta is left.
+Same style as the rest: bold dark outlines, clean digital colouring, hard-edged cel shadows. No writing.
 """
 if __name__ == '__main__':
-    n = sys.argv[2]; c = R.C[n]; I = sys.argv[3] if len(sys.argv) > 3 else f'gate-{n}'
-    if sys.argv[1] == 'join':
-        sv(op(f'{H}/raw/pics/road-{n}.png'), f'{H}/raw/pics/road-{n}-land.png')   # whole: the new painting is as sharp as the accepted one (1.11), and patches of two paintings would show
-    if sys.argv[1] == 'plan':
-        L = Image.open(f'{H}/raw/pics/road-{n}-land.png'); x, y = G[0]-Q[0]/Z, G[1]-Q[1]/Z; v = np.asarray(L.resize((1672, 941), Image.BICUBIC, box=(x, y, x+1672/Z, y+941/Z)), float); f = R.key(Image.open(f'{H}/raw/bare/gate-near-t3.png')).astype(float); a = f[..., 3:]/255; sv(v*(1-a)+f[..., :3]*a, f'{H}/raw/earth/gate-{n}.png'); open(f'{H}/prompts/gate-{n}.txt', 'w').write(TEXT()); print(len(TEXT().split()), 'words')
+    if sys.argv[1] == 'rooms':
+        for t in (1, 3):
+            im = Image.open(f'{H}/raw/pics/gate-t{t}.png'); f = key(im); a = f[..., 3] < 25; mid = a[:, 760:1014]; low = [int(np.nonzero(c)[0].max()) for c in mid.T if c.any()]; print(t, 'hole', f'{a.mean():.0%}', 'its bottom edge', round(np.median(low)/887, 3), 'spread', max(low)-min(low), 'px')
+            for d in 'mn':
+                p = f'{sys.argv[2]}/{d}/gate-t{t}.webp'
+                if os.path.exists(p): os.path.exists(p+'.old') or os.rename(p, p+'.old'); Image.fromarray(f.clip(0, 255).astype('uint8')).resize((1536, 768), Image.LANCZOS).save(p, quality=90)
     if sys.argv[1] == 'put':
-        A, B, fort, up, dn, g = R.bareland(n); A = A.astype(float); L = op(f'{H}/raw/pics/road-{n}-land.png'); keep = soft(N.binary_dilation(fort, iterations=1) | (np.arange(941)[:, None] > g+2), .8); o = L*(1-keep)+A*keep   # the accepted fort, cellars and earth; the new land behind
-        im = Image.open(f'{H}/raw/pics/{I}.png').convert('RGB').resize((1672, 941), Image.LANCZOS); x0, y0, x1, y1 = 752, 627, 920, 706; p = np.asarray(im.resize((x1-x0, y1-y0), Image.LANCZOS, box=(836+(x0-836)*Z, 470.5+(y0-626.7-.53*G[3])*Z, 836+(x1-836)*Z, 470.5+(y1-626.7-.53*G[3])*Z)), float); w = np.zeros((941, 1672)); w[y0+1:y1-1, x0+1:x1-1] = 1; q = np.zeros_like(o); q[y0:y1, x0:x1] = p; w = soft(w, .7); w[:y0] = w[y1:] = 0; w[:, :x0] = w[:, x1:] = 0; sv(o*(1-w)+q*w, f'{H}/raw/pics/{I}-tall.png')
-        f = R.key(Image.open(f'{H}/raw/bare/gate-small-t1.png')).astype(float); a = f[..., 3:]/255; b = np.asarray(Image.open(f'{H}/raw/bare/gate-small-t1.png').convert('RGB'), float); pk = (np.minimum(b[..., 0], b[..., 2])-b[..., 1] > 60) & N.binary_dilation(a[..., 0] < .1, iterations=4); a = np.where(pk[..., None], 0, a); over = np.clip(np.minimum(f[..., 0], f[..., 2])-f[..., 1]-12, 0, None)*(N.binary_dilation(a[..., 0] < .1, iterations=3) | ((b.min(2) == b[..., 1]) & (np.abs(b[..., 0]-b[..., 2]) < 60) & (np.minimum(b[..., 0], b[..., 2]) > 2.2*b[..., 1]+15))); f[..., 0] -= over; f[..., 2] -= over; print('pink taken off', int(pk.sum()), 'px'); sv(L*(1-a)+f[..., :3]*a, f'{H}/raw/pics/{I}-small.png')
+        n, i = sys.argv[2:4]; A = op(f'{H}/../../docs/img/concept-art/hold/land/{n}.jpg'); L = op(f'{H}/raw/pics/land-{n}.png'); P = np.asarray(Image.open(f'{H}/raw/earth/land-{n}.png').convert('RGB'), int); hole = (np.abs(P-R.MAG).max(2) < 6) | (np.abs(P-R.BROWN).max(2) < 6); w = N.gaussian_filter(N.binary_dilation(hole, iterations=2).astype(float), 2)[..., None]; land = A*(1-w)+L*w; sv(land, f'{H}/raw/pics/land-{n}-whole.png')
+        pc = key(Image.open(f'{H}/raw/pics/{i}.png').convert('RGB').resize((1672, 941), Image.LANCZOS), 12)
+        x, y = G[0]-Q[0]/Z, G[1]-Q[1]/Z; near = np.asarray(Image.fromarray(land.clip(0, 255).astype('uint8')).resize((1672, 941), Image.BICUBIC, box=(x, y, x+1672/Z, y+941/Z)), float); near[690:] = 60
+        room = key(Image.open(f'{H}/raw/bare/gate-near-t3.png')); Y, X = np.mgrid[:941, :1672]; LINE = int(np.median([np.nonzero(q < 25)[0].max() for q in room[140:762, 700:980, 3].T]))+141; print('floor begins at', LINE)
+        d = np.clip(1-(Y-LINE)/95, 0, 1)*(Y >= LINE-2)*np.clip((330-np.abs(X-836)+(Y-LINE)*.5)/60, 0, 1)*(room[..., 3] > 200); room[..., :3] = np.clip(room[..., :3]*(1+.35*d[..., None]*np.array([1.05, 1.02, .85])), 0, 255)   # daylight on the hall's floor, the game's own light in v6
+        bot = int(np.median([np.nonzero(q > 200)[0].max() for q in pc[..., 3].T[700:980]])); rng = np.random.default_rng(3); e = N.gaussian_filter1d(rng.normal(size=1672), 5)*22+N.gaussian_filter1d(rng.normal(size=1672), 22)*55; e = 16+e*np.clip((275-np.abs(np.arange(1672)-836))/40, 0, 1); reach = np.clip(e, 2, bot-LINE-1)*np.clip((285-np.abs(np.arange(1672)-836))/30, 0, 1); lip = np.clip((LINE+reach[None]-Y)/2.5, 0, 1)*(Y >= LINE-4)   # earth and grass creep over the edge of the hall's floor
+        sh = np.clip(1-(Y-LINE-reach[None])/7, 0, 1)*(Y > LINE+reach[None])*np.clip((285-np.abs(X-836))/30, 0, 1); room[..., :3] *= 1-.3*sh[..., None]
+        c = over(over(near, pc), room); w = (lip*(pc[..., 3]/255))[..., None]; sv(c, f'{H}/raw/earth/{i}-edge.png'); open(f'{H}/prompts/{i}-edge.txt', 'w').write(EDGE)   # then ./draw.sh <piece id>-edge 1672x941 raw/earth/<piece id>-edge.png, and put again
+        eg = f'{H}/raw/pics/{i}-edge.png'
+        if os.path.exists(eg): q = op(eg); w = np.clip((Y-LINE+26)/14, 0, 1)*np.clip((LINE+82-Y)/26, 0, 1)*np.clip((290-np.abs(X-836))/34, 0, 1); print('the painter moved the rest by', np.abs(q-c)[:LINE-60].mean().round(1)); w = w[..., None]
+        else: q = pc[..., :3]
+        c = c*(1-w)+q*w; sv(c, f'{H}/raw/pics/{i}-near.png'); mg = np.zeros_like(near)+R.MAG; sv(over(mg, room), f'{H}/raw/pics/{i}-gate.png'); sv(over(mg, pc), f'{H}/raw/pics/{i}-piece.png')
+        s = Image.fromarray(pc.clip(0, 255).astype('uint8')).resize((round(1672/Z), round(941/Z)), Image.LANCZOS); lay = Image.new('RGBA', (1672, 941)); lay.paste(s, (round(x), round(y))); lay = np.asarray(lay, float)
+        for k, b in (('small', 'gate-small-t1'), ('small3', 'gate-small-t3')): sv(over(over(land, lay), key(Image.open(f'{H}/raw/bare/{b}.png'))), f'{H}/raw/pics/{i}-{k}.png')
+        x0, y0, x1, y1 = 752, 627, 920, 706; p = np.asarray(Image.fromarray(c.clip(0, 255).astype('uint8')).resize((x1-x0, y1-y0), Image.LANCZOS, box=((x0-x)*Z, (y0-y)*Z, (x1-x)*Z, (y1-y)*Z)), float); o = A.copy(); o[y0:y1, x0:x1] = p; sv(o, f'{H}/raw/pics/{i}-tall.png')   # the accepted picture, only the Gate's room new

@@ -47,6 +47,10 @@ The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, cl
 
 An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. Most countries need all four seasons (pt 3067); one that does not costs less.
 
+## The road behind the Gate
+
+The Gate is open magenta right after its floor. The panorama adds **one small picture there: the start of a road that bends away and is lost between the country's own trees or rocks** (pt 3103); no road runs through the panorama itself. Small, so Codex paints it. Attached to its prompt: a plan (the road's course and width, the Gate's outline, two guards for size) and the country's accepted picture (E-0700 `road.py`). *(C): it stays fixed to the Gate, in the country's four seasons, and a narrow strip of earth goes over the floor's edge so that no line shows.* The Taiga's is drawn, not yet accepted.
+
 ## How the sky works
 
 **One set of values describes the whole air:** the sky's three colours, the clouds' colour and number, the wind, the mist, the light on the land, what falls and how much. Three things set it, in order:
