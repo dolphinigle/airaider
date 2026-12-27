@@ -180,3 +180,9 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - `layouts.txt` has a `behind` field (out, rooms); `layouts-below.txt` holds the 192 underground rows, written from E-0648's agreed underground concepts; `rows.py` `rows(True)` reads them; `readrows.py` has Haiku read rows for unnatural English and for things standing in the way (about 60 remarks, about 40 taken).
 - **Behind, above ground** (212): opens onto a balcony 31, open balcony 28, halls or corridors 18, windows or glass 64, a wall 55, land 8, the sea 4, the road 4. **Underground** (192): a wall of rock 168, halls or corridors 16, a wide view (lake, chasm, shaft) 8.
 - `one_room.py` has the words for each (`behind()`) and the drawn opening for a balcony (`backdrop()`); only the Gate's is tried. The Smithy's underground rooms are written, its rooms above stay as drawn.
+
+### Round 13: deeper rooms, no windows drawn, no side walls (point 2948)
+
+- **`behind: far`**: the room runs on much further back; 38 rows above ground, 25 underground, their spaces rewritten to say so. In the picture fed its floor reaches up to 62% of the height (*Claude's*). `win` in `rows.py` marks rooms with windows, for the page only.
+- **Sketches and picture fed:** no side walls, no windows, no corridors. Open backs now run from edge to edge; the Gate keeps its own posts. The prompt says there are no walls at the left and right, and no longer mentions side walls.
+- **Drawn: the tier 3 Guild Hall** (`table.txt`, `raw/pics/solo-guild-hall-t3.png`), one drawing. Haiku: no side walls, no doors, people, ceiling or bust; the floor meets the back wall at about 60%; three tall windows placed by the artist; all six places on bare floor; magenta 4.5% of the picture, all in the windows, none left after the cut. Seen: the chair is about 45% wide where the row said a quarter; some squiggles on a parchment. On the page with its plan picture.
