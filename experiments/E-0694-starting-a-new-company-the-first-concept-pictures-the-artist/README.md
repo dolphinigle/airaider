@@ -24,6 +24,8 @@ Page: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX. All 15 drew at the firs
 
 **Round 2.** `start-scene-3` (no dice; the first edit left two), `comp-paper-2` (all facts). 4B as a clickable mock on the real rules: `mock/make.{html,css,js}`, pictures by `mock/assets.py` (72 people, 152 woodcut icons of E-0670, the empty room `make-room`, one coin), put on the page by `page.py`, checked by `look2.mjs`: 1,500 random presses never buy below 0, limits of 3, 3 and 1 hold, eight skills and seven traits fit. Fourteen skills at 160 points run 46 px over the sheet.
 
+**Round 3 (point 2943).** `start-scene-4`: a ribbon "Your avatar" with the crown of the icon set. Three title screens, `title-fort`, `title-folk` (`-2`: one figure made older), `title-print`; prompts name the game's name, five choices and the last game on a card.
+
 ## Verdict
 
 ## Next
