@@ -14,10 +14,13 @@ def demo(name, out='raw/shots', n=2):
         L = Image.open(LAND).convert('RGB'); k = max(1774/L.width, 887/L.height); L = L.resize((round(L.width*k), round(L.height*k)), Image.LANCZOS); im = L.crop(((L.width-1774)//3, (L.height-887)//2, (L.width-1774)//3+1774, (L.height-887)//2+887)); im.paste(cut, (0, 0), cut); room = im.copy()
     if r['pos'][-1] in 'LR' and not r['fk']:   # side by side at one edge: the second stands clear of the first, but never far in: a wide pose may overlap a little
         w = [q.width*.9*78*7.2/(190*px)/14.4 for q, px in (C.sprite(*u) for u in F.own(b)[:2])]; x = min(w[0]+w[1]/2, 38); r['people'][1][0] = x if r['people'][0][0] < 50 else 100-x
-    for (kk, ff), (x, hh, y, l) in sorted(list(zip(F.own(b), r['people']))[:4 if b == 'Prison' else n]+[(('deco', ''), r['deco'])], key=lambda q: q[1][2]):
+    def stand(L):
+     for (kk, ff), (x, hh, y, l) in sorted(L, key=lambda q: q[1][2]):
         q, px = bust() if kk == 'deco' else C.sprite(kk, ff); z = .9*hh*7.2/(190*px)*O.Z; q = q.resize((round(q.width*z), round(q.height*z)), Image.LANCZOS); v = q.width/O.Z/14.4; x = x if kk == 'deco' or b == 'Prison' else v/2+.5 if x <= 11 else 99.5-v/2 if x >= 88 else x   # at the edge: as close to it as their own width lets them
         q = q.transpose(Image.FLIP_LEFT_RIGHT) if l else q; im.paste(q, (round(O.RX+x*14.4*O.Z-q.width/2), round(O.RY+y*7.2*O.Z-q.height)), q)
-    if r['fk']: f = front('solo-'+s, room); im.paste(f, (0, 0), f)
+    ppl = list(zip(F.own(b), r['people']))[:4 if b == 'Prison' else n]; bst = [(('deco', ''), r['deco'])]
+    stand(ppl if r['fk'] else ppl+bst)
+    if r['fk']: f = front('solo-'+s, room); im.paste(f, (0, 0), f); stand(bst)   # the decoration stands before the front piece
     im = im.crop((round(O.RX), round(O.RY), round(O.RX+1440*O.Z), round(O.RY+720*O.Z)))   # what the fort's frame shows; its posts and floors hide the rest
     im.save(f'{out}/{s}-demo.webp', quality=92); return s
 if __name__ == '__main__': demo(sys.argv[1], *(sys.argv[2:3] or ['raw/shots']), n=int((sys.argv+['2', '2'])[3]) if len(sys.argv) > 3 else 2)
