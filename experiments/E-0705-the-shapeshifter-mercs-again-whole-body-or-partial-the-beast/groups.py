@@ -1,6 +1,6 @@
 """the table of the 48: who changes how much, into what (Claude's proposal, 2026-12-27)"""
 A={ # animal of each; for the partial ones also what changes
-'northerner-man':{1:'Brown bear',2:'Grey wolf',3:'White stag',4:'Boar'},
+'northerner-man':{1:'Brown bear',2:'Grey wolf',3:'White stag',4:'Boar',5:'Wolf'},
 'northerner-woman':{1:'Elk',2:'Lynx',3:'White ermine',4:('Snow owl','Great white wings, talons for feet')},
 'westerner-man':{1:'Aurochs bull',2:'Dragon',3:'Sabre-tooth cat',4:'Wolverine'},
 'westerner-woman':{1:'Red fox',2:'Golden ram',3:('White doe','Silver antlers, long soft ears, hooves for feet'),4:'Brown bear'},
