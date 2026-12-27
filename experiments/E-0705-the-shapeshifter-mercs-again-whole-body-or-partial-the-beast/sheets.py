@@ -26,23 +26,40 @@ U={
  angry="He hauls at his own chest chains with both fists, snarling.",talk="He leans to the right with a hand half over his mouth, whispering a threat with a grin.",celebrate="He throws back his head and laughs with his arms wide.",a="He raises a wooden practice club high over a gladiator crouched behind a shield, leering.",b="He brings the wooden practice club down on the shield, the gladiator's knees buckling, leering.",other="gladiator",carry="Wooden practice club on the right shoulder",swing="left",
  windup="In the middle of turning into a monitor lizard-beast, he rears back to the left, roaring, arms wrenched apart, his swelling chest snapping the chain harness, broken links flying, green-black scales racing over his skin, his jaw stretching into a lizard's.",attack="Now wholly a feral monitor lizard-beast, huge and hunched, with a real lizard's head, green-black scales all over and a long thick tail, he lunges to the right, jaws wide open and hooked claws first, broken chains trailing from his shoulders, his loincloth still on him."),
 }
-BASE=lambda k:'sheet-northerner-man-1'
+NUM=dict(idle=[1],sad=[2],leisure=[3],rest=[4],surprised=[5],angry=[6],talk=[7],celebrate=[8],work=[9,10],walk=[11,12])
+def load():
+    """the 65 others: sheet_mercs.txt and sheet_thralls.txt; "changed" = the pictures, besides 13 and 14, that show the beast (the designer: "do vary the sprites, eg some gets tnarsformed in their damaged art too, some in work, some in lesiure, some in rest, etc, try to amke sense tho")"""
+    import thrall_splashes as TS
+    for f in ('sheet_mercs.txt','sheet_thralls.txt'):
+        for l in open(f'{H}/{f}'):
+            if l.startswith('#') or not l.strip(): continue
+            k,beast,where,ch,*r=l.rstrip('\n').split('|'); d=dict(c.split(': ',1) if ': ' in c else (c.strip().rstrip(':'),'') for c in r); assert set(d)<=set(K),(k,set(d)-set(K)); d={a:b.strip() for a,b in d.items()}
+            if 'thralls' in f:
+                look,cl,chain=TS.A[k][:3]; g=k.split('-')[1]; b=TS.BODY[g+' '+TS.T[k]['body']].split(' build')[0].split(' ',1)[1]; r0=TS.T[k]['people']; d['who']=f"{r0} {g}, {b} build, with {look}, wearing {cl}; restraints: {chain}"; k='thrall-'+k
+            U[k]=dict(beast=beast,where=where if where not in('PART','FACE') else '',kind=where if where in('PART','FACE') else '',changed=ch.split(),**d)
 def text(k,u):
-    x={**OLD.get(k,{}),**u}; w='woman' in k; He,his,him=('She','her','her') if w else ('He','his','him'); man='orc' if 'orc' in k else 'elf' if 'elf' in k else 'human'; miss=[f for f in K if not x.get(f)]; assert not miss,(k,miss)
-    P=open(H+'/prompts/sheet-northerner-man-1.txt').read().split('\n'); part=x['beast']=='raven' or x.get('partial')
-    P[0]=P[0][:P[0].index('Input 2 is')]+(f"Input 2 is the splash of the character. Its four small portraits on the right show {him} as {he(him)} is in pictures 1 to 12: take the face, hair and skin from them, and the colours and clothes from the splash. The big scene shows {him} changing into {his} beast form: take the beast's look from it for pictures 13 and 14 only. Leave the scenery out." if not x['where'] else f"Input 2 is the splash of the character: take the face, hair, build, colours, clothes and gear from it and leave its scenery out. The {x['beast']} {x['where']} is {his} other form: take its look for pictures 13 and 14 only.")
+    x={**OLD.get(k,{}),**u}; w='woman' in k; He,his,him=('She','her','her') if w else ('He','his','him'); man='orc' if 'orc' in k else 'elf' if 'elf' in k else 'human'; miss=[f for f in K if not x.get(f) and not (f=='other' and f in x)]; assert not miss,(k,miss)
+    P=open(H+'/prompts/sheet-northerner-man-1.txt').read().split('\n'); part=x['beast']=='raven' or x.get('kind')=='PART'; ch=x.get('changed',[]); cn=sorted(n for c in ch for n in NUM[c]); hn=[n for n in range(1,13) if n not in cn]; NL=lambda L: ', '.join(map(str,L[:-1]))+(' and ' if len(L)>1 else '')+str(L[-1]); bn=NL(cn+[13,14]); hs='1 to 12' if not cn else NL(hn)
+    P[0]=P[0][:P[0].index('Input 2 is')]+(f"Input 2 is the splash of the character. Its four small portraits on the right show {him} as {he(him)} is in pictures {hs}: take the face, hair and skin from them, and the colours and clothes from the splash. The big scene shows {him} changing into {his} beast form: take the beast's look from it for pictures {bn} only. Leave the scenery out." if not x['where'] else f"Input 2 is the splash of the character: take the face, hair, build, colours, clothes and gear from it and leave its scenery out. The {x['beast']} {x['where']} is {his} other form: take its look for pictures {bn} only.")
     a,b={'left':('Left arm forward. ','Left arm back. '),'right':('Right arm back. ','Right arm forward. '),'both':('Left arm forward. ','Right arm forward. '),'none':('','')}[x['swing']]
     L={'The character':f"The character: adult {x['who'].rstrip('.')}.",'1. ':f"1. Idle. {x['idle']}",'2. ':f"2. Sad. {x['sad']}",'3. ':f"3. At leisure. {x['leisure']}",'4. ':f"4. Resting. {x['rest']}",'5. ':f"5. Struck by a blow and shocked, clothes torn. {x['surprised']} Torn, plain to see: {x['torn'].rstrip('.')}.",'6. ':f"6. Angry. {x['angry']}",'7. ':f"7. Talking. {x['talk']}",'8. ':f"8. Celebrating. {x['celebrate']}",'9. ':f"9. At work, the movement starts. {x['a']}",'10. ':f"10. At work, the same movement finished. {x['b']}",
      '11. ':f"11. Walking to the right, RIGHT LEG FORWARD. Body turned a little toward us, we see some of {his} chest. {a}{x['carry']}.",'12. ':f"12. Walking to the right, LEFT LEG FORWARD. Body turned a little away from us, we see some of {his} back. {b}{x['carry']}.",'13. ':f"13. The wind-up: {'she' if w else 'he'} is transforming. {x['windup']}",'14. ':f"14. The attack, the same blow landing, reaching to the right through its wide cell. {x['attack']}",
-     'In pictures 1 to 12':f"In pictures 1 to 12 {'she' if w else 'he'} is wholly {'an ordinary '+man+' '+('woman' if w else 'man')}, with {'an orc' if man=='orc' else 'an elf' if man=='elf' else 'a human'}'s skin, hands, ears and feet and not one {'feather or wing' if part else 'beast part, no fur, claws or tail'}, and the face, the size and the clothes stay the same, whole and tidy{' with the same collar and chains' if 'thrall' in k else ''}; only the shocked picture has them torn. The character is turned to the right in three-quarter view; the two walking pictures turn as written there. The {x['other']} is there in both work pictures, 9 and 10, as a flat dark silhouette without a face, a grown adult {'woman' if w else 'man'}."}
+     'In pictures 1 to 12':(f"In picture{'s' if len(cn)>1 else ''} {NL(cn)} {'she' if w else 'he'} is in {his} changed form, the same one as in picture 14, no larger than the other figures of {'her' if w else 'his'} row. " if cn else '')+f"In pictures {hs} {'she' if w else 'he'} is wholly {'an ordinary '+man+' '+('woman' if w else 'man')}, with {'an orc' if man=='orc' else 'an elf' if man=='elf' else 'a human'}'s skin, hands, ears and feet and not one beast part, no {'animal ears, horns, claws, tail or wings' if part else 'fur, muzzle, claws or tail'}, and the face, the size and the clothes stay the same, whole and tidy{' with the same collar and chains' if 'thrall' in k else ''}; only the shocked picture has them torn. The character is turned to the right in three-quarter view; the two walking pictures turn as written there. "+(f"The {x['other'] if x['other'].split()[-1]!='woman' or 'gladiator' not in x['other'] else 'gladiator woman'} is there in both work pictures, 9 and 10, as a flat dark silhouette without a face, a grown adult {'woman' if w else 'man'}." if x['other'] else '')}
     n=0
     for i,l in enumerate(P):
         for s,t in L.items():
-            if i and l.startswith(s): P[i]=t; n+=1; break
+            if i and (l.startswith(s) or s.startswith('In pictures') and l.startswith('In pictures')): P[i]=t; n+=1; break
     assert n==len(L),(k,n,len(L)); return '\n'.join(P),x
 def he(him): return 'she' if him=='her' else 'he'
 if __name__=='__main__':
-    R=[]
+    load(); R=[]; V='/mnt/work/airaider/airaider-splash-v6/pics/'
     for k,u in U.items():
-        t,x=text(k,u); open(f'{H}/prompts/sheet-{k}.txt','w').write(t); s=f'{H}/raw/pics/splash-{k}.png'; shutil.copy(s,f'{H}/raw/in/{k}-all.png'); R.append({'id':'sheet-'+k,'concept':'; '.join(x[f].rstrip('.') for f in ('windup','attack')),'artConcept':' | '.join(f'{f}: {x[f]}' for f in K)}); print(k,len(t.split()))
+        t,x=text(k,u); open(f'{H}/prompts/sheet-{k}.txt','w').write(t); s=f'{H}/raw/pics/splash-{k}.png'; s=s if os.path.exists(s) else f"{V}{k.rsplit('-',1)[0]}/melee-natural-or-beast-{k[-1]}.png"; shutil.copy(s,f'{H}/raw/in/{k}-all.png'); R.append({'id':'sheet-'+k,'changed':x.get('changed',[]),'concept':'; '.join(x[f].rstrip('.') for f in ('windup','attack')),'artConcept':' | '.join(f'{f}: {x[f]}' for f in K)}); 0
     json.dump(R,open(H+'/sheet-lines.json','w'),indent=1,ensure_ascii=False)
+    import collections; print(len(R),'sheets;',dict(collections.Counter(c for r in R for c in r['changed'])),'; none:',sum(not r['changed'] for r in R))
+    bad=re.compile(r"\b(paws?|claws?|clawed|fangs?|tails?|wings?|horns?|antlers?|ears|fur|furry|muzzle|beast|ghostly|spirit|shadow|fins?|hoof|hooves|legs of|feathers?)\b",re.I)
+    for k,u in U.items():
+        x={**OLD.get(k,{}),**u}; ch=x.get('changed',[])
+        for f in K:
+            if f in('windup','attack','other','swing') or (f in ch) or (f in('a','b') and 'work' in ch) : continue
+            if (m:=bad.findall(x[f])): print('  ?',k,f,m,x[f][:150])

@@ -12,12 +12,11 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NOW: tiers 1 and 2 are drawn and accepted, above and below ground (point 3149); the first six of tier 3 wait for the designer's look
+## NOW: tiers 1 to 3 are drawn, above and below ground; tier 3 waits for the designer's look (point 3158)
 
-On top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
-1. What they name in the six: fix the row, then draw anew.
-2. The rest of tier 3 (`raw/pics/solo-<slug>.png` says what exists; the Gate of tier 3 still has the old picture with a road). Its rows are read and changed (round 45).
-3. Tier 4: first `sametiers.py` and `same.py`, as in round 45.
+Tiers 1 and 2 are accepted (point 3149). **All 101 rooms of tier 3 are drawn** (rounds 45 and 46), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
+1. What they name in tier 3: fix the row, then draw anew.
+2. Tier 4: first `sametiers.py` and `same.py` and the row check of round 45 (same main thing above and below ground, seats or holes where people stand), then a handful, then the rest. The Gate of tier 4 still has the old picture with a road.
 
 **How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing, two tiers of one building that look alike, a counter whose foot ends above the people's feet, a hall that looks like a street, a beast that could simply step out.
 
@@ -321,6 +320,14 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 46: all of tier 3 (point 3158)
+
+- **Asked:** "the samples look good." / "except for high envoy office" / "that chinese vases are very weird". The Embassy 3 below now has one enormous foreign flag, a golden sun on blue, over a treaty table.
+- **Drawn:** 80 rooms and eight front pieces; the Gate anew, all magenta past its threshold. Twenty-one pictures of tier 3 from before stay.
+- **Drawn again before the page (11):** Captive Yard 3 and 3 below (stools where people stand), Guild Hall 3 below (its table and benches ran to the front; then a grinning knight on the tapestry, twice), Mage Tower and Reliquary 3 below (a pool and a hole in the middle of the floor: now at the back), Arsenal 3 (weights like dumbbells), Tavern 3 below (a modern drum kit), Contracts Office 3 below (a horn like a gramophone's), Training Ground 3 below (a toy-like horse: now dark oak in armor), Market 3 below (like an open square), Zoo 3 below (lion and lynx behind a rope; a ravine did not come out in the picture: now two crocodiles behind a thick wall).
+- **For the next rows:** a hole or a pool lies at the back, never in the middle of the floor; "drums" becomes a drum kit, so name one hand drum; a board game brings stools; faces on a tapestry grin, so close their helmets; pick a beast the drawn wall can hold.
+- **New question to Haiku for every room:** what reaches down into the lowest 20% of the picture (x and y)? It found the stools, holes and benches the people check had passed.
 
 ### Round 45: tier 3's rows, the first six drawn (point 3149)
 
