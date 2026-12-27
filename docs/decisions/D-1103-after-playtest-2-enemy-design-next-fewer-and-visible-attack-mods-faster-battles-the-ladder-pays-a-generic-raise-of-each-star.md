@@ -6295,3 +6295,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3167. **Every panorama starts with a demo on Codex, and the steps are written down precisely (2026-12-27, the designer, before the Mountains).** "as usual start with codex demo / btw before that / can you record all the stpes precisely / the steps*" and "so that you dont make mistakes again". Written: E-0700 `HOWTO.md`; read it whole before each country.
 
 3169. **The Mountains' first Codex draft gets the accepted Mountains picture attached (2026-12-28, the designer).** "codex gets my accepted mountains picture." Answers the open question of points 3141 and 3144 for the free draft (E-0700 round 32); nothing is said of paid calls or of the other countries.
+
+3173. **Tier 3 is accepted; its classroom keeps the painted boards (2026-12-28, the designer, on E-0691 round 47).** "the harsh obedience alssorom, the previous one is bette.r just CHANGE the paintings to paintsinfs of restraints instead of apples adn the likes", then "rest is good". Done: the earlier picture with its four boards painted over (round 48). Tier 4 started: its rows gone through, ten rooms drawn, waiting for their look.
