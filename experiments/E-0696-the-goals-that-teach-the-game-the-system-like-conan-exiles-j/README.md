@@ -88,6 +88,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **The first recruit (point 3029, the designer):** it has "build an inn" (tier I's name in v6 is the Hostel) and "have people worth 8 manpower" in place of "as many people at work as your manpower allows". 8 is *Claude's*: about level 5 in the core table, and two rooms of beds.
 
+**"Let somebody with that skill stay" is out** of "Looking for a skill" (point 3030, the designer).
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
