@@ -141,3 +141,12 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **Now a row has `clear`,** the span kept for the big thing (35-65 for one in the middle), and `one_room.py` prints every figure's real extent and "TOO FAR IN" if one reaches into it.
 - Tier 3's hammer moved from the right to the back on the right, since two machines at the front left the people only the middle.
 - 21 of 24 places open as drawn; tier 2's three spare workers were moved forward afterwards, all open now. By Haiku's eye nothing covers the big thing at tiers 1 and 4; at tiers 2 and 3 its cover figures counted the whole picture and say nothing about the furnace. The flower barrel covers the legs of tier 1's second worker.
+
+### Round 9: the big thing out on the floor, no doors (point 2927)
+
+**Same page** (waiting for the designer).
+
+- **Why the forge stuck to the wall:** the prompt said "things only along the walls". Taking that out ("stand things anywhere") put anvils and crates on the people's places (1 of 6 open at tiers 1 and 2).
+- **What works:** the fed picture has an empty round on the floor where the big thing stands (from the row's `clear` span), and the prompt says both halves, written by `floor()`: the people's floor stays empty; the big thing stands on the round with floor behind it, other things close around it. The iron smithy's forge went from its base at about 80% of the picture's height to 90%, floor behind and beside it. The foundry's forge moved from the back wall to the middle of the floor (*Claude's*, from "in the center").
+- **Doors:** the size line's own example ("a door is a little taller than they are") was drawing them, then "a tall cupboard" drew a cupboard like a door; it now names a table only. The prompt says the way in is from our side and the room has no doors; a row's optional `doors` names those that make sense. None in the four.
+- 21 of 24 places open as drawn, the usual two and the decoration in all four; the rest are spare workers overlapping things. At tier 4 the round came out as an ornate rug; it looks meant.
