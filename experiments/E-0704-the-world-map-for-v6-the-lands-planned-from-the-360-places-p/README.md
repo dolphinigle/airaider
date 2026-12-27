@@ -56,7 +56,10 @@ On the page now: `map-sprite-5` (cities, western mountains, volcano and hut mend
 - Weak still: the sea fort (137) is small, the ogre (103) sits in a cave mouth instead of under a bridge, the royal castle (337) has no moat, the cloud temple's (39) closed eyes are faint, the boat town (326) is about ten boats, the clay army looks like painted soldiers. Boxes in `read/<kingdom>-1.txt` are of the FIRST painting: read the changed spots again before setting locations (the kingdom's `-4` is of the final one).
 - **`join.py`** puts the nine together along the borders at 25 px a unit (4000 x 2250, `raw/pics/joined.png`): each landmark keeps its whole box though it was painted over the border; sharp joins on land, soft in open water; the 6 % of sea no painting covers comes from the small whole map, enlarged. Haiku: one connected world, no landmark cut or twice; one faint edge in the sea at about 1240-1290, 2000-2200.
 
-**NEXT, after the designer's look:** what they point at; then the locations from the pictures, then the final join.
+**NEXT (the pictures are good, point 3153):**
+1. Sonnet reads the FINAL pictures again (`gridk.py <pic> <kingdom>`, `readk.txt`): `tribes-2`, `jarldom-2`, `woods-4`, `throne-2`, `empire-2`, `horde-2`, `isles-2`, `bazaar-3`; `kingdom-4` is read (`read/kingdom-4.txt`). Save each as `read/<kingdom>-<picture's number>.txt` (`saveat.py` writes `-1`: rename), `join.py` takes the last one.
+2. Boxes to map units: x = box x / (1672 / plan box width) + plan box left (`raw/plan/<kingdom>-1.json`, woods `woods-3.json`). Landmarks and cities take those spots; the ordinary places of each land move to free ground of the right look, off every landmark's box (squeezed today: sacred grove 190, fairy woods 210, twisted forest 60).
+3. Check on a picture that every one of the 360 places has its own area, in its own land; then the final join (`join.py`: the edge in the sea at about 1240-1290, 2000-2200, the blurred sea corners), and the page's design tab on the new picture.
 
 ## Verdict
 
