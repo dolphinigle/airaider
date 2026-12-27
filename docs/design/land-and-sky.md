@@ -60,7 +60,7 @@ The Gate is open magenta right after its floor (pt 3103). **The road is painted 
 
 ## Water (C)
 
-**The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. Winter's own painting may have ice in its place.
+**The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. In winter the same shader makes ice: a pale cover, a still faint mirror, blown snow, no ripples (E-0700 round 30, C, not yet accepted).
 
 **The near shore belongs to the near land** (pt 3120): everything on this side of the water moves with the fort. The middle layer has only the far shore and what stands behind it; its lake is open down to the bottom.
 

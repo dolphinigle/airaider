@@ -242,12 +242,22 @@ The full-size front was cut into two halves of 1920 x 800 (Codex gives back 1942
 - Page: switch "Flowers: Low, new / Before". No paid call.
 - **This way of mending works for every full-size picture:** cut out a piece at Codex's own size, ask for one change, lay the changed spots in.
 
-### Round 29: the front painted by OpenAI with the low flowers (point 3159). Waiting for the designer
+### Round 29: the front painted by OpenAI with the low flowers (point 3159). ACCEPTED, "looks good, finally!" (point 3161)
 
 One paid picture, `paid-taiga-front-low` ($0.07; 7 paid in this experiment, about $0.50): the mended full-size whole (`taiga-low-whole`) attached, round 21's words for the front and one sentence that the flowers stay low.
 - Nothing shifted sideways, up to 4 px of 1,942 lower; tallest purple flower 30 units; path 32 to 40 wide at the front. Pink rim dots 2,301 to 8. Finest detail in the meadow 15.6 (the mend 16.2, the first front 18.5): lower flowers have fewer edges.
 - The painter had run the path down through the earth like a trench in every front since B; `cutsplit.py` covers it with the best fitting earth beside it.
 - The Taiga's layers now: `tg-PLfront`, `tg-POmid`, `tg-POfar`. Page: switch "Front: OpenAI, new / Codex mend, before".
+
+### Round 30: the Taiga's spring, autumn and winter, drafts on Codex (point 3161). Waiting for the designer
+
+"go and creaet the other 3 seasons then demo it". Free, about 1,944 x 809; nothing paid.
+- **The whole first:** `season-<season>1` and `2`, two tries each, the accepted summer (`raw/earth/summer-small.png`) attached, "only the season changes". Nothing shifted (0 px, size within 0.2%). Try 1 is used; try 2 is spare, never shown.
+- **Then three layers from each whole** (`splits.sh`, prompts `ss-<season>-<layer>`), cut by `cutsplit.py` (`TRENCH=1`, winter also `FROST=1`: white twigs had taken the magenta's tint, 15,276 dots to 0). Shift at most 1 px; no gap at any camera place. Layers `SP`, `AU`, `WI` + front, mid, far.
+- **Winter by code:** the lake is ice (pale cover, still mirror, blown snow); the fort is its own snowy version (`WINTER=1 node gate.mjs`, same places); snow takes the place of rain and thunder, in winter only.
+- **The page:** a Season row, a fade of 1.5 seconds, "A year passes" (5 seconds a season); `turn.mjs` presses them. 53 to 61 frames a second; one run of three showed 14, not repeated.
+- **Weak spots:** a faint lilac shade in winter's birches, painted so; faint streaks on the ice; the Gate's own picture is the same in all seasons. Haiku: spring 8, autumn 8.5, winter 7 to 8 of 10; the designer's eye decides.
+- **At full size:** a whole and three layers a season, 9 to 12 paid pictures, about $0.65 to $0.90 (at $0.072).
 
 ## Next, in an experiment of its own
 
