@@ -12,12 +12,17 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NOW: tier 4 is good but for three pictures drawn again, which wait for the designer's look (point 3214)
+## NOW: all 404 rooms of tiers 1 to 4 are drawn and accepted (point 3222); the designer looks at them in the fort
 
-Tiers 1 to 3 are accepted. Of tier 4 the designer said "the rest looks fine" (point 3207); the Captive Grounds (above and below) and the Port are drawn again (`raw/r59.names`), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
-1. What they say of the three.
-2. Asked, not answered: tier 2's Captive Yard above also has cots outdoors; the Guild Hall of tier 3 has its table down the middle; the Alchemy Lab below has a round flask at tiers 1 and 4.
-3. Tiers 5 and 6: none yet (2444).
+- **Every room:** https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. The pictures: `raw/pics/solo-<building>-t<tier>[-below].png`, a front piece `...-front.png`; the people's places: `from_row.py`.
+- **In the fort, with roofs, walkways and stairs:** https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z: 92 rooms, one fort a tier (20, 22, 24, 26 rooms), every building at least once. The plans are the `FORTS` lists in `infort.py`.
+- **Kept as they are** (point 3222, "nah its fine"): the table down the middle of the Guild Hall of tier 3, the round flask of the Alchemy Lab below at tiers 1 and 4.
+
+Next, on the designer's word only:
+1. What they say of the rooms in the fort.
+2. The pictures into the game's assets (`raw/` is outside git): not done.
+3. Tiers 5 and 6 are not drawn before their upgrades are designed (2444, FT-072); tier 4's picture stands in.
+4. Seasons of the open rooms (2258): none drawn.
 
 **How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing, two tiers of one building that look alike, a counter whose foot ends above the people's feet, a hall that looks like a street, a beast that could simply step out.
 
@@ -321,6 +326,17 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 55: the finished rooms in the finished fort (point 3222)
+
+- **How:** `python3 infort.py` (100 s; sprites, cut-outs, `newrooms.json`), then in E-0674 `python3 build4.py`, `python3 pack4.py <out>` (60 s), `./heavy.sh node newfort.mjs <out>/index.html <shots> 1,2,3,4`. Only files that differ from the last build go up (94 of 467).
+- **The Mine and the Port are below ground but have one row**, among those above: `infort.py` gives them no cut-out (the Mine's purple gems had been cut as windows).
+- Haiku on all four forts, whole and close: every room filled, roofs whole, nobody hidden, no pink left. It named the dark figures beside some workers: they belong to those sprites.
+
+### Round 54: a few restraints in the Captive Yards (point 3219)
+
+- The Captive Grounds of round 53 "look good"; **they still show some minor restraints**: cuffs on the fence or wall, a short chain with an ankle cuff at a bench or stool, small beside the main thing. Painted into the liked pictures (`prompts/edit-captive-yard-*.txt`), not drawn anew.
+- Captive Yard 2 above: its cots became a table with a board game and a fiddle (nobody sleeps there), cuffs on the posts.
 
 ### Round 53: what the Captive Grounds and the Port really are (point 3214; replaces round 52)
 

@@ -4,10 +4,39 @@
 import sys, os, json, glob, re, pathlib; import one_room as O, from_row as F, cast as C, demo_row as M; from PIL import Image
 E = os.path.realpath(glob.glob(O.H + '/../E-0674-*')[0]); N = E + '/raw/page/n'
 # column (0 to 4), floor: the room
-FORTS = {1: {'2,0': 'Gate 1', '1,0': 'Kitchen 1', '3,0': 'Farm 1', '1,1': 'Library 1', '2,1': 'Watchtower 1', '2,-1': 'Port 1 below'},
-         2: {'2,0': 'Gate 2', '1,0': 'Pasture 2', '3,0': 'Kitchen 2', '1,1': 'Library 2', '2,1': 'Tournament Grounds 2', '3,1': 'Prison 2'},
-         3: {'2,0': 'Gate 3', '0,0': 'Market 3', '1,0': 'Inn 3', '3,0': 'Guild Hall 3', '4,0': 'Armory 3', '1,1': 'Museum 3', '2,1': 'Laundry 3', '3,1': 'Shrine 3', '2,-1': 'Watchtower 3 below'},
-         4: {'2,0': 'Gate 4', '1,0': 'Inn 4', '3,0': 'War Room 4', '2,1': 'Embassy 4', '1,-1': 'Port 4 below', '2,-1': 'Alchemy Lab 4 below', '3,-1': 'Garden 4 below'}}
+def plan(txt):   # one line a floor, top first: "floor: room, room, .." for the columns 0 to 4, "-" where nothing is built
+    d = {}
+    for t, L in txt.items():
+        d[t] = {}
+        for l in L.strip().split('\n'):
+            y, q = l.split(':'); y = int(y)
+            for x, n in enumerate(q.split(',')):
+                if n.strip() != '-': d[t][f'{x},{y}'] = f'{n.strip()} {t}' + (' below' if y < 0 else '')
+    return d
+FORTS = plan({1: """
+2: -, Watchtower, Mage Tower, -, -
+1: Library, Dormitory, Common Room, Tailor, Hunter's Lodge
+0: Farm, Kitchen, Gate, Tavern, Pasture
+-1: Port, Prison, Brewery, Smithy, Warehouse
+-2: -, Mine, Captive Yard, Training Pit, -""", 2: """
+3: -, -, Watchtower, -, -
+2: -, Salon, Shrine, Tournament Grounds, -
+1: Captive Yard, Atelier, Contracts Office, Infirmary, Inn
+0: Work Yard, Market, Gate, Mess Hall, Farm
+-1: Thrall Mess, Prison, Bathhouse, Laundry, Port
+-2: -, Mine, Common Room, Reliquary, -""", 3: """
+3: -, Mage Tower, -, -, -
+2: Garden, Museum, War Room, Zoo, -
+1: Scriptorium, Embassy, Armory, Broker's Hall, Pillory Hall
+0: Pasture, Guild Hall, Gate, Market, Training Ground
+-1: Port, Colosseum, Arsenal, Alchemy Lab, Tavern
+-2: Mine, Prison, Torture Chamber, Discipline Yard, -""", 4: """
+3: -, -, Tournament Grounds, -, -
+2: Captive Yard, Salon, Embassy, Library, Pillory Hall
+1: Workshop, Apothecary, Dormitory, War Room, Inn
+0: Farm, Kitchen, Gate, Guild Hall, Tavern
+-1: Port, Prison, Captive Yard, Colosseum, Garden
+-2: Mine, Kitchen, Captive Market, Tournament Grounds, Reliquary"""})
 SP, FR = {}, []
 def sprite(k, f):
     n = f'{k}|{f}'
@@ -20,10 +49,10 @@ def q_w(n, k, f):
     return W_[n]
 def cutout(name, s, r):
     im = Image.open(f'{O.H}/raw/pics/solo-{s}.png').convert('RGB').resize((1774, 887), Image.LANCZOS)
-    if r['below'] or M.magenta(im).mean() <= .001: return im, im
+    if r['below'] or name.split(' ')[0] in ('Mine', 'Port') or M.magenta(im).mean() <= .001: return im, im   # below ground a purple gem is no window
     D = pathlib.Path(O.H)/'raw/open'; (D/'pics/rooms').mkdir(parents=True, exist_ok=True); im.save(D/f'pics/rooms/{s}.png'); M.P.RAW = D; M.P.GLASSLESS = (s,); c, a, l = M.P.cut(s); print(s, f'open {a:.1%}, magenta left {l:.2%}'); return im, c
 def room(name):
-    b, t, u = re.match(r'(.+) (\d)( below)?$', name).groups(); u = bool(u) and b != 'Port'; r = F.row(b, int(t), u); s = F.slug(b, t, u)
+    b, t, u = re.match(r'(.+) (\d)( below)?$', name).groups(); u = bool(u) and b not in ('Port', 'Mine'); r = F.row(b, int(t), u); s = F.slug(b, t, u)
     if not os.path.exists(f'{O.H}/raw/pics/solo-{s}.png'): print('NOT DRAWN YET', s); return None
     P_, Q_ = f'{O.H}/raw/pics/solo-{s}.png', f'{N}/{s}.webp'; im = Image.open(P_).convert('RGB').resize((1774, 887), Image.LANCZOS)
     if not os.path.exists(Q_) or os.path.getmtime(Q_) < os.path.getmtime(P_): cutout(name, s, r)[1].resize((1536, 768), Image.LANCZOS).save(Q_, quality=88, method=4)
