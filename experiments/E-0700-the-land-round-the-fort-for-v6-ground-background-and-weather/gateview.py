@@ -1,0 +1,4 @@
+"""python3 gateview.py <gate crop png> ...   what the Gate shows, asked cheaply"""
+import sys; sys.path.insert(0, '.'); import look as K; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
+q = 'The open gate of a game fort, seen from the side; through the opening one looks outdoors. Short: 1 Does the path through it run far away and get lost in the distance, or does it only show a few steps? 2 How far does the land behind look, in metres? 3 How wide is the path at its near end and at its far end, in percent of the opening? 4 Is any plant in the opening too large for its distance? 5 Out of 10: how much does it look like a view far out over open land?'
+with T(4) as x: [print('==', f.split('/')[-1], r[:900], '\n') for f, r in zip(sys.argv[1:], x.map(lambda f: K.L.ask([Image.open(f).convert('RGB')], q), sys.argv[1:]))]
