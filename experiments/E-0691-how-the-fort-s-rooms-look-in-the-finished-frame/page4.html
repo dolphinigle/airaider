@@ -1,7 +1,7 @@
 <style>#rm h1{font-size:28px}#rm .bar b{min-width:72px}#rm button[aria-pressed=true]{background:var(--go);border-color:var(--go);color:#fff}#rm .bar button{min-height:40px}.sc{overflow-x:auto}.sc table{border-collapse:collapse;width:100%;min-width:880px;table-layout:fixed}.sc th,.sc td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line);line-height:1.45}.sc tr>th:first-child{width:116px}[data-ft][hidden]{display:none}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;margin:8px 0 12px}figure{margin:0}figcaption{padding:6px 0}details{margin:4px 0 16px}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;font:inherit;max-width:76ch;line-height:1.5}figure img{width:100%;height:auto;display:block;border-radius:8px;cursor:zoom-in}#big{border:0;padding:0;background:#111;max-width:98vw;max-height:98vh}#big img{display:block;max-width:98vw;max-height:98vh;cursor:zoom-out}#sty[hidden]{display:none}#c{height:min(70vh,900px)}</style>
 <main id="rm">
 <h1>One room, start to finish: the smithy</h1>
-<p>Four tiers, four rooms. The writer fills the rows, the artist gets one picture and the words made from the row, and the game puts the people and the decoration in.</p>
+<p>Four tiers, four rooms. The writer fills the rows. The artist gets one picture and the words made from the row, and paints the room alone. The game adds its own fort in front, the people and the decoration.</p>
 <div class="bar" id="sty" hidden></div>
 <div class="bar"><b>Tier</b><button data-q="1">1, Smithy</button><button data-q="2">2, Iron Smithy</button><button data-q="3">3, Steel Smithy</button><button data-q="4">4, Foundry</button></div>
 <div class="bar"><b>People</b><button data-n="0">None</button><button data-n="1">1</button><button data-n="2">2</button><button data-n="5">5</button><b>Decoration</b><button id="d0">Empty slot</button><button id="d1">Filled</button><button id="dn">Swap it</button><b>See</b><button data-z="one">The smithy</button><button data-z="three">With its neighbours</button><button data-z="fort">Whole fort</button></div>
@@ -11,7 +11,6 @@
 <!--ROWS-->
 <h2>2. What the artist gets, and what comes out</h2>
 <div class="bar"><b>Tier</b><button data-q="1">1, Smithy</button><button data-q="2">2, Iron Smithy</button><button data-q="3">3, Steel Smithy</button><button data-q="4">4, Foundry</button></div>
-<p class="small">These four were drawn with the decoration nearer the wall. It turned out to stand behind the stairs there, so the places moved in to where the rows have them now; the floor was open there too.</p>
 <!--FEED-->
 <dialog id="big"><img alt=""></dialog>
 <div hidden><nav><button data-t="demo" aria-selected="true"></button></nav><section id="demo"></section><section id="side"></section><section id="table"></section><section id="art"></section><section id="how"></section><section id="kit"></section><div id="sets"></div><p id="note"></p><button id="hold"></button><!--OLD--></div>

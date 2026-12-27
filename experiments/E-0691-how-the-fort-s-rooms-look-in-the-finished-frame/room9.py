@@ -24,24 +24,24 @@ def cut(s, t):
         SHEET.setdefault(f'r/{s}-t{t}-{h}', []).append([n, round((x+5)*kx), round((y+6)*ky), round(585*kx), round(292.5*ky)]); R[f'{c},{f}'] = n   # 5 inside the wall on each side, 2:1; the page itself cuts it out of the painting
     return R
 import html as HT
-LAB = [('space', 'Space'), ('big', 'Big thing'), ('stands', 'It stands'), ('behind', 'Behind it'), ('floor', 'Open floor'), ('wall', 'Back wall'), ('mood', 'Mood')]
+LAB = [('space', 'Space'), ('big', 'What stands out, and where'), ('things', 'A few of its things'), ('wall', 'Back wall'), ('mood', 'Mood')]
 def where(r):
     say = lambda x, d='': f"{x}% across" + {'near': ', near', 'mid': ', halfway back', 'far': ', farther back', '': ''}[d]; P = [p.split() for p in r['places'].split('; ')]; return '<br>'.join(f'{i+1}. {say(p[0], p[1])}, facing {"right" if p[2] == "r" else "left"}' for i, p in enumerate(P[:5])), say(P[5][1])+', facing '+('right' if P[5][2] == 'r' else 'left')
 def rows():
-    up = lambda x: HT.escape(x[0].upper()+x[1:]); L = ['<tr><th></th>'+''.join(f'<th>Tier {t}<br>{TAB[t]["name"]}</th>' for t in TI)+'</tr>']
-    for k, n in LAB: L.append(f'<tr><th>{n}</th>'+''.join(f'<td>{up(TAB[t][k])}</td>' for t in TI)+'</tr>')
+    up = lambda x: HT.escape(x[0].upper()+x[1:]); ups = lambda v: '<br>'.join(up(x) for x in v.split('; ')); L = ['<tr><th></th>'+''.join(f'<th>Tier {t}<br>{TAB[t]["name"]}</th>' for t in TI)+'</tr>']
+    for k, n in LAB: L.append(f'<tr><th>{n}</th>'+''.join(f'<td>{ups(TAB[t][k])}</td>' for t in TI)+'</tr>')
     for j, n in ((0, 'Five workers'), (1, 'Decoration')): L.append(f'<tr><th>{n}</th>'+''.join(f'<td>{where(TAB[t])[j]}</td>' for t in TI)+'</tr>')
     return '<div class="sc"><table>'+''.join(L)+'</table></div>'
 def feed(out):
     R = []
     for t in TI:
-        for s, q in ((f'raw/plan/one-{SL}-t{t}', f'in-t{t}'), (f'raw/pics/one-{SL}-t{t}', f'out-t{t}')): Image.open(f'{H}/{s}.png').convert('RGB').save(f'{out}/n/{q}.webp', quality=92, method=4)
-        w = HT.escape(open(f'{H}/prompts/one-{SL}-t{t}.txt').read().strip()); R.append(f'<article data-ft="{t}"><div class="two"><figure><img src="n/in-t{t}.webp" width="1774" height="888" alt="Tier {t}: the blank room in its frame, the places marked with pale figures"><figcaption>In: the one picture the artist gets</figcaption></figure><figure><img src="n/out-t{t}.webp" width="1774" height="887" alt="Tier {t}: the room as the artist painted it"><figcaption>Out: as painted. Pink is cut away, so the land shows through</figcaption></figure></div><details><summary>The words the artist gets</summary><pre>{w}</pre></details></article>')
+        for s, q in ((f'raw/plan/solo-{SL}-t{t}', f'in-t{t}'), (f'raw/pics/solo-{SL}-t{t}', f'out-t{t}')): Image.open(f'{H}/{s}.png').convert('RGB').save(f'{out}/n/{q}.webp', quality=92, method=4)
+        w = HT.escape(open(f'{H}/prompts/solo-{SL}-t{t}.txt').read().strip()); R.append(f'<article data-ft="{t}"><div class="two"><figure><img src="n/in-t{t}.webp" width="1774" height="887" alt="Tier {t}: plain grey with the people and the decoration as pale shapes"><figcaption>In: the one picture the artist gets. Only people&#39;s size and places</figcaption></figure><figure><img src="n/out-t{t}.webp" width="1774" height="887" alt="Tier {t}: the room as the artist painted it"><figcaption>Out: as painted, the room and nothing else. Pink is cut away, so the land shows through</figcaption></figure></div><details><summary>The words the artist gets</summary><pre>{w}</pre></details></article>')
     return ''.join(R)
 ROOM, AT, TI = 'Smithy', '0,0', (1, 2, 3, 4); SL = 'smithy'; TAB = {t: r for (b, t), r in R1.table().items() if b == ROOM}
-def cutroom(t, out):   # the visible inside of the frame, 2:1, its outdoors see-through (E-0651 open.py)
+def cutroom(t, out):   # the whole picture, its outdoors see-through (E-0651 open.py)
     import pathlib; sys.path.insert(0, glob.glob(H + '/../E-0651-*')[0]); import importlib.util as U; q = U.spec_from_file_location('opn', glob.glob(H + '/../E-0651-*/open.py')[0]); O = U.module_from_spec(q); q.loader.exec_module(O)
-    D = pathlib.Path(H)/'raw'/'open'; (D/'pics/rooms').mkdir(parents=True, exist_ok=True); im = Image.open(f'{H}/raw/pics/one-{SL}-t{t}.png').convert('RGB').resize((1774, 888), Image.LANCZOS); im.crop((147, 79, 1627, 819)).save(D/f'pics/rooms/t{t}-{SL}.png'); O.RAW = D; O.GLASSLESS = ('t1',); r, a, l = O.cut(f't{t}-{SL}'); r.resize((1440, 720), Image.LANCZOS).save(out, quality=94, method=4); print('tier', t, f'see-through {a:.1%}, magenta left {l:.2%}')
+    D = pathlib.Path(H)/'raw'/'open'; (D/'pics/rooms').mkdir(parents=True, exist_ok=True); im = Image.open(f'{H}/raw/pics/solo-{SL}-t{t}.png').convert('RGB').resize((1774, 887), Image.LANCZOS); im.save(D/f'pics/rooms/t{t}-{SL}.png'); O.RAW = D; O.GLASSLESS = ('t1',); r, a, l = O.cut(f't{t}-{SL}'); r.save(out, quality=94, method=4); print('tier', t, f'see-through {a:.1%}, magenta left {l:.2%}')
 if __name__ == '__main__':
     SRC, OUT = sys.argv[1:3]; [os.makedirs(f'{OUT}/{d}', exist_ok=True) for d in 'rkn']; h = open(SRC + '/index.html').read()
     i = h.index('const D=')+8; D, e = json.JSONDecoder().raw_decode(h[i:]); S = D['people']['sprites']; who = {}; PEOPLE = []

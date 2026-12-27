@@ -99,3 +99,13 @@ The designer: "yes looks good!" (point 2901).
 - Four drawings, no re-rolls. `ask1.py`: the frame held to 1 px, no people, letters or unpainted grey, magenta only in windows, all 24 places on open floor. `room9.py`, `page4.html`, `page4.js` make the page; the outdoors is cut with E-0651 `open.py` and the land shows through.
 - **Learned:** stairs and barrels in front of a room cover its outer 16% on either side (`cover.mjs`), so people and the decoration stand between 18 and 84% across. The four were drawn before this, with the places farther out; only the rows moved. A decoration has its own height (a suit of armour as tall as a worker), never one height for all.
 - Left: the underground versions (the Smithy may stand below).
+
+### Round 5: the Smithy again, the room alone and a short row (point 2907)
+
+The designer on round 4: the row overspecified ("Behind it", "Open floor"), a room may have several big things, and the artist must not get or draw the facade and corridor. **Same page** (waiting for the designer).
+
+- **The row** (`table.txt`): space; what stands out, one to three, each with where; a few of its things (E-0648's own four); back wall; mood; places. **The prompt** is about 240 to 300 words, was 350 (`one_room.py`).
+- **The picture fed:** plain grey, 1774 x 887, with our people and the decoration as pale shapes at their real size. The room fills all of it: 1774 px wide, was 1480 inside its frame.
+- Four rooms kept, three redrawn once: tier 1 (a "big open hatch" took the eye from the furnace, and roof beams came in), tiers 3 and 4 (the hall so grand that a suit of armour was half a worker's height; tier 3 with a gallery).
+- **Learned:** the shared line "The back wall is far taller than the picture: the top edge cuts straight across its middle, well below any roof or beams" kept the beams out (four of four). "Build everything to their size, so that a suit of armor or a door is as tall as they are ... one storey, close to us, with no gallery" mended the size (tiers 3 and 4; tiers 1 and 2 were drawn without it and are right). A "big" in the space row competes with the big thing.
+- All places on open floor at tiers 1, 2 and 4; at tier 3, between two machines, the two usual workers and the decoration are, the three others overlap things.
