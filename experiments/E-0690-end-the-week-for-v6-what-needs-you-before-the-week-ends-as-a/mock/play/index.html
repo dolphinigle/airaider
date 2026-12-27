@@ -3,7 +3,7 @@ html,body{margin:0;background:#17110d;color:#f3e7cf;font:16px/1.45 system-ui,san
 const g=document.getElementById('g'),nav=document.querySelector('nav'),TB=[
 ['Busy week',()=>show('busy'),'Left, what goes wrong if the week ends now, the worst first; each has its button and goes away once it is done; a side quest that ends is only news. Right, the quest that goes out, and what comes next week. End Week always works. Fix everything and it says so.'],
 ['Late in the game',()=>show('late'),'133 people, 42 workplaces: the same few lines, never longer.'],
-['Calm week',()=>show('busy',{big:[],small:[]}),'The same sheet, always; when nothing goes wrong, the left side says so.'],
+['Calm week',()=>show('busy',{big:[],small:[],nx:null}),'The same sheet, always; when nothing goes wrong, the left side says so, and a week without an event is "Quiet"; both have a vivid woodcut.'],
 ['No quest picked',()=>{const b=S0.busy;show('busy',{q:null,big:b.big.slice(1,3),small:[]})},'The loudest thing on the screen, with the way to the quest board.'],
 ['Squad one short',()=>{const b=S0.busy;show('busy',{q:{...SNOW,sq:['marek','sefa']},big:b.big.slice(1,2),small:b.small})},'A quest is picked, but nobody goes until the squad is full.']];
 const fit=()=>{const z=Math.min(innerWidth/1920,Math.max(360,innerHeight-60)/1080),b=document.getElementById('box');g.style.transform=`scale(${z})`;g.style.left=Math.max(0,(innerWidth-1920*z)/2)+'px';b.style.height=1080*z+'px'};addEventListener('resize',fit);
