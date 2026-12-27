@@ -20,7 +20,7 @@ import {
 import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
 import { BUILDING_NAMES_DATA } from '../data/names';
-import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, buildCost, copyTier, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, startItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -146,7 +146,7 @@ export const goldLevelGate = `opens at T${P.base.goldBranch.fromTier}`;
 export interface GoldLevelView {
   building: string;
   levels: number;          // bought so far
-  cap: number | null;      // at its tier (a Prestige building: P.base.goldBranch.prestigeCap a named step); null: none
+  cap: number;             // the most levels a building takes (P.base.goldBranch.cap)
   cost: Cost;              // the next level (tree.ts goldLevelCost)
   blocked: string | null;  // 'build the Library first' | 'opens at T4' (goldLevelGate) | 'capped' (its next named step raises the cap) | 'short of gold / Prestige (...)' | null
   id: string;              // its choice id on Research: gb<building's ledger place>
@@ -157,7 +157,7 @@ export function goldLevelView(s: GameState): GoldLevelView[] {
   for (const name of BUILDING_NAMES) {
     const b = s.base.buildings[name];
     if (!b || !hasGoldBranch(name)) continue;
-    const levels = b.goldLevels ?? 0, cap = goldLevelCap(name, b.tier), cost = goldLevelCost(name, levels);
+    const levels = b.goldLevels ?? 0, cap = P.base.goldBranch.cap, cost = goldLevelCost(name, levels);
     const sh = shortOf(s, cost);
     const blocked = b.tier < P.base.goldBranch.fromTier ? goldLevelGate : cap != null && levels >= cap ? 'capped' : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; ◆${prestigeFree(s)} free, ${s.gold} g)` : null;
     out.push({ building: name, levels, cap, cost, blocked, id: goldLevelId(name) });

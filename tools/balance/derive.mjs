@@ -1471,8 +1471,8 @@ function deriveOnce(C) {
   { const nProd = C.buildings.filter(b => b.production && b.name !== 'Embassy').length, nPres = C.buildings.filter(b => b.prestige && b.jobs.length).length, G0 = T.GOLD_LEVEL_GOLD, W = D.walks[4];
     const price = k => (k < G0.length ? G0[k] : G0.at(-1) * T.GOLD_LEVEL_GROWTH ** (k - G0.length + 1)), cum = x => { const n = x / T.GOLD_LEVEL_PCT, k = Math.floor(n + 1e-9); let v = 0; for (let i = 0; i < k; i++) v += price(i); return v + (n - k) * price(k); };
     const cost = L => (L <= T.TIER_START[3] ? 0 : nProd * cum(smooth(T.GOLD_LEVELS, L)) + nPres * cum(smooth(T.GOLD_LEVELS, L) - presBonus(L))), n = x => x / T.GOLD_LEVEL_PCT, top = T.GOLD_LEVELS[T.MAX_LEVEL], free = Math.round(n(top));
-    D.goldLevel = { prices: G0, growth: T.GOLD_LEVEL_GROWTH, free, prestigeStep: T.GOLD_LEVEL_PRESTIGE, nProd, nPres, levels: nProd * n(top) + nPres * n(top - PBH), cost: cost(T.MAX_LEVEL) };
-    for (const w of W) { const a = cost(w.L), z = cost(Math.min(T.MAX_LEVEL, w.L + 1)); w.goldLevels = z - a; w.goldStart -= a; w.goldEnd -= z; }
+    D.goldLevel = { prices: G0, growth: T.GOLD_LEVEL_GROWTH, free, prestigeStep: T.GOLD_LEVEL_PRESTIGE, cap: T.GOLD_LEVEL_CAP, nProd, nPres, levels: nProd * n(top) + nPres * n(top - PBH), cost: cost(T.MAX_LEVEL) };
+    for (const w of W) { const a = cost(w.L), z = cost(Math.min(T.MAX_LEVEL, w.L + 1)); const e = w.goldEnd - z; w.goldLevels = z - a; w.levelWait = Math.max(0, -e); w.goldStart = Math.max(0, w.goldStart - a); w.goldEnd = Math.max(0, e); } // a level the gold can't pay yet waits (levelWait), bought in a later row
     D.walkHalves[4].goldAtPeak = W.at(-1).goldEnd; }
   // R40's check: in use never over held (the gate), and at each tier's peak (the jump level the hold is read at) the waiting purchases are
   // bought: at most one purchase's Prestige still waits

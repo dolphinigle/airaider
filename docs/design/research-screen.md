@@ -113,4 +113,4 @@ BUILD MENU, a tree from the centre (one purchase pays its ◆ and its build · d
 ## Open questions
 
 1. **Build from a building's own screen** places on the next free plot (Claude's reading). Should it hand over to the Base's plot pick instead?
-2. **Gold that buys Prestige** (from D-0491): a Prestige building's gold levels stay capped at 5 a named step.
+2. **Gold that buys Prestige** (from D-0491): settled, D-1103 point 3061: 30 gold levels at most, at every building.

@@ -88,9 +88,9 @@ export function checkRules(D, C, ops) {
       for (const [d, has] of [['production', b => PROD.has(b)], ['Prestige', b => PRES.includes(b)]]) { const x = ts.filter(t => has(t.building)); if (x.length > 1) bad('R127', `${g} is the toggle good of ${x.length} ${d} buildings (${x.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); }
       if (ts.length > 2) bad('R127', `${g} is in ${ts.length} toggles (${ts.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); } }
   // R20: gold levels
-  if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 2 || !eqJ(T.GOLD_LEVEL_GOLD, [100, 200, 300, 400, 500, 1000]) || T.GOLD_LEVEL_PRESTIGE !== 10 || !near(T.GOLD_LEVELS[21], 5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, the designer\'s prices, 50% by Lv 21 (D-1103 points 3056, 3057)', 'GOLD_LEVELS');
-  // D-1103 point 3034: the walkthrough pays the row's gold levels: never under 0 gold at a T4 level's start or end
-  for (const w of D.walks[4]) if (w.goldStart < -1 || w.goldEnd < -1) bad('R20', `Lv ${w.L}: the gold levels take the gold to ${Math.round(Math.min(w.goldStart, w.goldEnd))}`, 'GOLD_LEVEL_SHARE');
+  if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 2 || !eqJ(T.GOLD_LEVEL_GOLD, [200, 400, 600, 800, 1000, 2000]) || T.GOLD_LEVEL_PRESTIGE !== 20 || T.GOLD_LEVEL_CAP !== 30 || !near(T.GOLD_LEVELS[21], 5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, the designer\'s prices, 50% by Lv 21, 30 at most (D-1103 points 3056, 3061)', 'GOLD_LEVELS');
+  // D-1103 points 3034, 3061: T4's gold pays the row's gold levels by Lv 21; on the way some may wait for gold
+  { const w = D.walks[4].at(-1); if (w.levelWait > 1) bad('R20', `Lv ${w.L}: ${Math.round(w.levelWait)} gold of the row's gold levels unpaid`, 'GOLD_LEVEL_SHARE'); }
   // D-1103 point 1189: a Prestige building's gold levels (less its unique bonus's half) are T4 only too, and never under 0
   if (presBonus(16, HALF) !== 0 || LEVELS.some(L => smooth(T.GOLD_LEVELS, L) - presBonus(L, HALF) < -1e-9)) bad('R20', `a Prestige building's gold levels: T4 only, ${r2(T.GOLD_LEVELS[T.MAX_LEVEL] - HALF)} by Lv ${T.MAX_LEVEL} (the unique bonus's ${HALF} out of the ${T.GOLD_LEVELS[T.MAX_LEVEL]})`, 'GOLD_LEVELS, P.prestige.bonusEff');
   // R21: the split has no trait source
