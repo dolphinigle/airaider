@@ -53,7 +53,7 @@ The designer: "the undergrounds are all drawn incorrectly" / "the first floor in
 - **How far each follows the camera:** far 0.12, middle 0.3, near 0.6, ground and fort 1.
 - **Weak:** thick fog lies flat over the near trees (Haiku); no sandstorm, ash or blizzard made yet.
 
-**Price of the finals (estimate, not approved).** API, `gpt-image-2.6-sunburst` high, 3840x1280, the widest it makes: about $0.11 a picture (3072x2048 cost $0.112 in E-0439; this size not measured). A panorama is 3 strips x 4 seasons = 12; the ground is one a country x 4. 13 countries: 3 panoramas each = 520 pictures, about $57; 5 each = 832, about $92.
+**Price of the finals (estimate, not approved; replaced by point 3078: one panorama a country, 16 pictures, about $2, all 13 about $23 to $29).** API, `gpt-image-2.6-sunburst` high, 3840x1280, the widest it makes: about $0.11 a picture (3072x2048 cost $0.112 in E-0439; this size not measured). A panorama is 3 strips x 4 seasons = 12; the ground is one a country x 4. 13 countries: 3 panoramas each = 520 pictures, about $57; 5 each = 832, about $92.
 
 ### Round 4: the land at the fort's own size; the system's design (point 3076)
 
