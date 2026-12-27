@@ -98,6 +98,12 @@ The designer: the panorama stays as accepted; the Gate is "fully magenta right a
 
 `round9.sh` has the order. Checks: `seegate.py` (Haiku). The page's guards cast a shadow on the opening; taken off. Not tried: the piece in the moving scene, its other seasons.
 
+### Round 10: the road grown into the land, without the fort (point 3106). Waiting for the designer
+
+`blend.py`: the piece is pasted into the land's middle at three times the size and the artist paints that part as one land (`ask`, `lay`); a second call paints the front edge, where the road ended in a straight line (`front`). Only that middle is put back, the rest stays the accepted picture. Shown: `raw/pics/blend-taiga-bf-land.png` (B; Haiku: nothing pasted), `-small.png` (the small fort in front of it, nothing else laid in). *So the strips need no separate piece at the fort's own scale; close by, the piece of round 9 is the sharp version of the same road (Claude's).* `seeblend.py` checks.
+
+**Ruled (point 3107):** the road is painted into the near land, no separate piece; only the far things have parallax, the near land moves with the fort.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

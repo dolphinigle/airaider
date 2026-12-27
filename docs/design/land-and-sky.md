@@ -14,13 +14,13 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 | 4 | **Far land:** mountains, hills | OpenAI | 0.12 |
 | 5 | Mist | Godot | |
 | 6 | **Middle land:** groups of trees, a lake | OpenAI | 0.3 |
-| 7 | **Near land:** the meadow behind the fort, a few big trees | OpenAI | 0.6 |
+| 7 | **Near land:** the meadow behind the fort, a few big trees, the road behind the Gate | OpenAI | 1 (pt 3107) |
 | 8 | Rain, snow, leaves in the air | Godot | with the near land |
 | 9 | **Ground:** a thin surface, the cut earth under it | OpenAI; Godot repeats it sideways, every other one turned over | 1 |
 | 10 | The fort and its rooms | done already (E-0674, E-0691), in spring and snow | 1 |
 | 11 | Weather touching the fort: splashes, drips, smoke | Godot | 1 |
 
-1 moves with the fort, 0 stands still. Going closer enlarges each layer by the same share, so the far land stays far and sharp.
+1 moves with the fort, 0 stands still. **Only far things have parallax** (pt 3107): the near land moves with the fort, so its road stays at the Gate. Going closer enlarges each layer by the same share, so the far land stays far and sharp.
 
 ## What to ask OpenAI for
 
@@ -49,7 +49,7 @@ An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a pic
 
 ## The road behind the Gate
 
-The Gate is open magenta right after its floor. The panorama adds **one small picture there: the start of a road that bends away and is lost between the country's own trees or rocks** (pt 3103); no road runs through the panorama itself. Small, so Codex paints it. Attached to its prompt: a plan (the road's course and width, the Gate's outline, two guards for size) and the country's accepted picture (E-0700 `road.py`). *(C): it stays fixed to the Gate, in the country's four seasons, and a narrow strip of earth goes over the floor's edge so that no line shows.* The Taiga's is drawn, not yet accepted.
+The Gate is open magenta right after its floor (pt 3103). **The road is painted into the near land** (pt 3107): a small, quiet start of a road where the Gate stands, which bends away and is soon lost between the country's own trees or rocks. No road runs through the rest of the panorama, and the land must look whole without the fort too (pt 3106). The Gate never moves, so the road's place is fixed. *(C): close by, a sharper picture of the same road shows through the Gate, with a narrow strip of earth over the floor's edge.* The Taiga's: E-0700 rounds 9 and 10.
 
 ## How the sky works
 
