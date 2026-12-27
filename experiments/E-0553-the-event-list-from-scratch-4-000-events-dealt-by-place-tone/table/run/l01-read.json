@@ -1,0 +1,1004 @@
+[
+[
+"sense",
+[
+{
+"id": "1e",
+"fault": "Cheer comes from an old soldier's stories, not from spring bringing life to the wasteland.",
+"serious": 3
+},
+{
+"id": "4d",
+"fault": "Washing water runs out there all year, so the desert spring is hardly the reason.",
+"serious": 2
+},
+{
+"id": "8a",
+"fault": "Nobody could climb up and tie down sails spinning that fast in a storm.",
+"serious": 2
+},
+{
+"id": "11d",
+"fault": "Herders lack dry grass but trade beef for water; the need and the trade do not match.",
+"serious": 3
+},
+{
+"id": "14e",
+"fault": "A village in the middle of a spruce forest would hardly run out of firewood.",
+"serious": 2
+},
+{
+"id": "14f",
+"fault": "Furs left hanging for years would be eaten by moths or rotten, not good coats.",
+"serious": 2
+},
+{
+"id": "15d",
+"fault": "The relic is the witch's own stake in a bet, not something the marsh swallowed.",
+"serious": 2
+},
+{
+"id": "16c",
+"fault": "Medicines come from a doctor's chests, not jungle plants; chests and doctor surviving a tall waterfall is unlikely.",
+"serious": 3
+},
+{
+"id": "20b",
+"fault": "Falling off twice and still winning a race is hard to believe, only there for a joke.",
+"serious": 2
+},
+{
+"id": "26c",
+"fault": "Relic comes from a tomb, not the battlefield, and whom the guards fight is unclear.",
+"serious": 2
+},
+{
+"id": "28b",
+"fault": "Leather boot soles scorch or crack on hot rock; they do not melt.",
+"serious": 2
+},
+{
+"id": "28e",
+"fault": "A rock that feels nicely warm cannot burn through trousers without the mercs noticing.",
+"serious": 4
+},
+{
+"id": "33c",
+"fault": "Sitting beside a wild bees' nest all day and taking honey without smoke would mean terrible stings.",
+"serious": 3
+},
+{
+"id": "39c",
+"fault": "Hungry rats eat the candles; the dark, ghostly nights have nothing to do with it.",
+"serious": 2
+},
+{
+"id": "42e",
+"fault": "Never says the furniture is ruined or lost; blocking the gate alone does not cost it.",
+"serious": 2
+},
+{
+"id": "44b",
+"fault": "Mercs with a horse would fetch rope; knotted coats are a poor way to haul a horse.",
+"serious": 2
+},
+{
+"id": "45e",
+"fault": "Smugglers' cargo is not old treasure revealed by low water, and they would not walk past a fort.",
+"serious": 3
+},
+{
+"id": "48b",
+"fault": "People would move the game after the first injury, not keep falling on spear heads.",
+"serious": 2
+},
+{
+"id": "48c",
+"fault": "A patrol wears boots; old rusty arrowheads would not cut everybody's feet.",
+"serious": 3
+},
+{
+"id": "49f",
+"fault": "The storyteller could simply tell stories indoors; the coal is burned for the stories, not the cold.",
+"serious": 3
+}
+]
+],
+[
+"sense",
+[
+{
+"id": "1e",
+"fault": "Funny army stories cheer them, not spring bringing life to the wasteland.",
+"serious": 3
+},
+{
+"id": "2c",
+"fault": "The essence is old ship's cargo; the tundra's deep cold did not make it.",
+"serious": 2
+},
+{
+"id": "6c",
+"fault": "A joke entrant would hardly beat practised hill shearers in a shearing contest.",
+"serious": 2
+},
+{
+"id": "8a",
+"fault": "Nobody can climb up and tie down sails that are spinning that fast.",
+"serious": 3
+},
+{
+"id": "8c",
+"fault": "Grain is the knights' horse feed; the surrounding wheat fields and mills play no part.",
+"serious": 2
+},
+{
+"id": "11d",
+"fault": "Herders lack grass but trade for water, so the reason and the trade do not match.",
+"serious": 3
+},
+{
+"id": "14e",
+"fault": "A village in the middle of a spruce forest would hardly run out of firewood.",
+"serious": 2
+},
+{
+"id": "14f",
+"fault": "Furs left hanging for years would be ruined by moths, damp and animals.",
+"serious": 2
+},
+{
+"id": "17c",
+"fault": "Crows are too light to knock over two full soup pots, and would avoid hot soup.",
+"serious": 3
+},
+{
+"id": "22f",
+"fault": "Racing on stilts to reach nests feels forced, and carrying a bag of eggs that way is unlikely.",
+"serious": 2
+},
+{
+"id": "23f",
+"fault": "Gold is heavy and sinks; a stream would not carry half of it away overnight.",
+"serious": 3
+},
+{
+"id": "26c",
+"fault": "Unclear who the guards fight until sunrise; the reader must guess the dead followed the robber.",
+"serious": 2
+},
+{
+"id": "28b",
+"fault": "Medieval boot soles are leather, which scorches and cracks but does not melt.",
+"serious": 2
+},
+{
+"id": "28e",
+"fault": "Nobody sits through lunch on a rock hot enough to burn trousers without noticing.",
+"serious": 4
+},
+{
+"id": "44b",
+"fault": "Knotted coats are a poor rope for a horse; mercs would fetch real rope or reins.",
+"serious": 2
+},
+{
+"id": "45c",
+"fault": "Thinner leaves reveal the tomb, not the sinking waters the cause names.",
+"serious": 2
+},
+{
+"id": "48b",
+"fault": "After the first injury they would move the game rather than keep falling on spear heads.",
+"serious": 2
+},
+{
+"id": "48c",
+"fault": "Marching mercs wear boots; old rusty arrowheads would not cut the whole patrol's feet.",
+"serious": 2
+},
+{
+"id": "49f",
+"fault": "No reason to hear stories in the freezing yard instead of indoors by the stove.",
+"serious": 3
+}
+]
+],
+[
+"same",
+[
+{
+"ids": [
+"12b",
+"27d"
+],
+"alike": "Seeds we threw away grew into a crop this autumn",
+"serious": 5
+},
+{
+"ids": [
+"3b",
+"4e"
+],
+"alike": "Two rival parties claim one find; we settle it and keep a third",
+"serious": 5
+},
+{
+"ids": [
+"41f",
+"50c"
+],
+"alike": "Mercs take a wagon of our food to a hungry village",
+"serious": 4
+},
+{
+"ids": [
+"42f",
+"41f"
+],
+"alike": "Disaster empties a village; we send a wagon of our own goods",
+"serious": 3
+},
+{
+"ids": [
+"3f",
+"46c"
+],
+"alike": "Client fears battlefield ghosts, so mercs collect for half",
+"serious": 4
+},
+{
+"ids": [
+"4c",
+"3f"
+],
+"alike": "Client too scared to gather, so mercs do it for half",
+"serious": 3
+},
+{
+"ids": [
+"4c",
+"43d"
+],
+"alike": "Picker fears local animals, so mercs come along and share the picking",
+"serious": 3
+},
+{
+"ids": [
+"3d",
+"26f"
+],
+"alike": "Old soldier shows us where something was buried on the battlefield",
+"serious": 4
+},
+{
+"ids": [
+"1e",
+"32b"
+],
+"alike": "Old soldier walks the battlefield with mercs, telling of the past",
+"serious": 4
+},
+{
+"ids": [
+"39e",
+"46e"
+],
+"alike": "Mourner searches the battlefield for a dead or lost brother, with our help",
+"serious": 3
+},
+{
+"ids": [
+"32e",
+"46f"
+],
+"alike": "Ghost armies refight their battle at night below our wall",
+"serious": 4
+},
+{
+"ids": [
+"3c",
+"48e"
+],
+"alike": "Skeletons with swords attack the fort at night and are knocked apart",
+"serious": 4
+},
+{
+"ids": [
+"46b",
+"46e"
+],
+"alike": "Mercs help a lone ghost find peace and gather its essence",
+"serious": 3
+},
+{
+"ids": [
+"15f",
+"26c"
+],
+"alike": "Grave robbers flee the dead; mercs fight the dead and gain a relic",
+"serious": 4
+},
+{
+"ids": [
+"15b",
+"26b"
+],
+"alike": "Mercs dig up an ancient dead king with a relic",
+"serious": 4
+},
+{
+"ids": [
+"22e",
+"25b"
+],
+"alike": "Mercs push a stuck boat free and are paid from its goods",
+"serious": 4
+},
+{
+"ids": [
+"8b",
+"35c"
+],
+"alike": "Overloaded transport cannot pass, so its load is sold to us cheaply",
+"serious": 4
+},
+{
+"ids": [
+"4f",
+"47f"
+],
+"alike": "A merc wins a wrestling match and takes the goods as prize",
+"serious": 4
+},
+{
+"ids": [
+"1c",
+"22c"
+],
+"alike": "Wild bird nests in an old helmet near the fort",
+"serious": 3
+},
+{
+"ids": [
+"28d",
+"48a"
+],
+"alike": "Mercs chase a runaway animal over sharp ground and get torn up",
+"serious": 4
+},
+{
+"ids": [
+"41b",
+"50a"
+],
+"alike": "A wild beast breaks in and eats our food store",
+"serious": 4
+},
+{
+"ids": [
+"34d",
+"34e"
+],
+"alike": "Mercs sleep outside on hot ground where snow melts",
+"serious": 4
+},
+{
+"ids": [
+"9a",
+"9e"
+],
+"alike": "Mercs work on for hours because the sun never sets",
+"serious": 3
+},
+{
+"ids": [
+"8d",
+"14d"
+],
+"alike": "Guards track down thieves with a stolen load and keep it",
+"serious": 3
+},
+{
+"ids": [
+"6a",
+"27a",
+"31b",
+"47b"
+],
+"alike": "Owners cannot keep up with seasonal work; mercs help for a share",
+"serious": 3
+},
+{
+"ids": [
+"28b",
+"28e"
+],
+"alike": "Mercs do not notice hot rock until it burns their clothing",
+"serious": 3
+},
+{
+"ids": [
+"42b",
+"42d"
+],
+"alike": "Furniture used to cross flood water is lost to the river",
+"serious": 3
+},
+{
+"ids": [
+"40a",
+"40c"
+],
+"alike": "A passing herd leaves dung outside and mercs clean it up",
+"serious": 3
+}
+]
+],
+[
+"told",
+[
+{
+"new": "3a",
+"old": "e4301-2",
+"same": "Mercs stumble on an army's forgotten weapon store, still wrapped in oiled cloth",
+"serious": 4
+},
+{
+"new": "4c",
+"old": "e3250-2",
+"same": "Mercs pick spring herbs for somebody who cannot, and keep half",
+"serious": 4
+},
+{
+"new": "5a",
+"old": "e0761-4",
+"same": "Cook buries meat in hot ground overnight and digs up a fine roast",
+"serious": 5
+},
+{
+"new": "6c",
+"old": "e2911-3",
+"same": "Mercs join a village shearing contest for fun and come home with wool",
+"serious": 4
+},
+{
+"new": "8c",
+"old": "e4304-1",
+"same": "Merc side beats knights at jousting and takes goods as the prize",
+"serious": 3
+},
+{
+"new": "10c",
+"old": "e4879-1",
+"same": "Headless dead keeps coming by until our mercs find its missing head",
+"serious": 3
+},
+{
+"new": "11e",
+"old": "e3339-2",
+"same": "Guards see birds circling, go to look, and bring home food",
+"serious": 3
+},
+{
+"new": "12c",
+"old": "e1609-4",
+"same": "Mercs harvest all night with farmers before disaster hits, paid in crop",
+"serious": 4
+},
+{
+"new": "13a",
+"old": "e2565-4",
+"same": "Mercs tie smooth bones under boots and skate every evening for free",
+"serious": 5
+},
+{
+"new": "15e",
+"old": "e0527-4",
+"same": "Dangerous beast is led away with meat while others take the prize",
+"serious": 4
+},
+{
+"new": "21a",
+"old": "e0422-4",
+"same": "Summer mosquitoes bite all the mercs, who scratch all day",
+"serious": 4
+},
+{
+"new": "25a",
+"old": "e5345-4",
+"same": "Dead whale on the shore is boiled down for oil",
+"serious": 5
+},
+{
+"new": "27e",
+"old": "e0806-3",
+"same": "Seller lets ripe fruit go cheaply because it will soon spoil",
+"serious": 3
+},
+{
+"new": "31e",
+"old": "e3783-2",
+"same": "Hunters lose a shooting bet to our side and pay in jerky",
+"serious": 4
+},
+{
+"new": "34c",
+"old": "e1276-3",
+"same": "Hot stones warm the mercs' beds at night",
+"serious": 3
+},
+{
+"new": "36c",
+"old": "e5031-2",
+"same": "Poacher is stuck in a forest trap, and mercs take him captive",
+"serious": 4
+},
+{
+"new": "41e",
+"old": "e3974-4",
+"same": "Summer flies get to our meat and it must be thrown away",
+"serious": 3
+},
+{
+"new": "43a",
+"old": "e0919-2",
+"same": "Two groups of ours bet on who picks more, until dusk",
+"serious": 3
+},
+{
+"new": "47e",
+"old": "e4706-2",
+"same": "Stray animals enter our yard and mercs milk them before the owner is found",
+"serious": 4
+},
+{
+"new": "51a",
+"old": "e1283-1",
+"same": "One of ours pulls a sufferer's terrible tooth and is paid for it",
+"serious": 4
+}
+]
+],
+[
+"told",
+[
+{
+"new": "1b",
+"old": "e2165-4",
+"same": "mercs race little homemade boats on water and it cheers them up",
+"serious": 3
+},
+{
+"new": "4d",
+"old": "e3250-1",
+"same": "spring herbs sprout along our own wall and the guards pick them",
+"serious": 5
+},
+{
+"new": "11b",
+"old": "e2984-2",
+"same": "winter predators kill big game, mercs drive them off with torches, take the meat",
+"serious": 5
+},
+{
+"new": "12d",
+"old": "e2910-3",
+"same": "merc guesses the biggest pumpkin's weight at a fair and wins the vegetables",
+"serious": 5
+},
+{
+"new": "19f",
+"old": "e2122-2",
+"same": "water running off the volcano brings small treasure, which mercs pick out",
+"serious": 3
+},
+{
+"new": "25b",
+"old": "e3844-1",
+"same": "mercs free a stuck ship and are paid from its cargo",
+"serious": 3
+},
+{
+"new": "28d",
+"old": "e4406-4",
+"same": "mercs chase a runaway animal over rough ground and tear their trousers",
+"serious": 4
+},
+{
+"new": "29b",
+"old": "e1325-4",
+"same": "cheeses roll down a hill and mercs keep ones they catch",
+"serious": 3
+},
+{
+"new": "29f",
+"old": "e3308-2",
+"same": "hungry winter wolves come down, mercs guard sheep at night for pay",
+"serious": 5
+},
+{
+"new": "33b",
+"old": "e1082-1",
+"same": "wild bees found in an odd place, smoked, and their honey taken",
+"serious": 3
+},
+{
+"new": "35b",
+"old": "e2549-1",
+"same": "sunken tree jams a mill wheel, mercs rope it out, paid in goods",
+"serious": 5
+},
+{
+"new": "36d",
+"old": "e0702-4",
+"same": "road robbers flee our mercs and the slowest one becomes our captive",
+"serious": 3
+},
+{
+"new": "37f",
+"old": "e2824-1",
+"same": "messenger forced to wait with us likes it and joins the company",
+"serious": 4
+},
+{
+"new": "39b",
+"old": "e4854-1",
+"same": "pilgrims need candles and we give them ours until they are gone",
+"serious": 4
+},
+{
+"new": "43f",
+"old": "e4813-4",
+"same": "wet autumn covers part of our own fort in good mushrooms, easily picked",
+"serious": 4
+},
+{
+"new": "45b",
+"old": "e0621-4",
+"same": "record low water uncovers a sunken vehicle still full of valuable cargo",
+"serious": 3
+},
+{
+"new": "46d",
+"old": "e3576-3",
+"same": "glowing drops left at a haunted place are collected as spirit essence",
+"serious": 3
+},
+{
+"new": "47b",
+"old": "e4223-2",
+"same": "spring cows overwhelm their owners, mercs help and are paid in milk",
+"serious": 4
+},
+{
+"new": "47f",
+"old": "e0440-3",
+"same": "merc wins a local wrestling match and brings home a drink prize",
+"serious": 4
+}
+]
+],
+[
+"told",
+[
+{
+"new": "1c",
+"old": "e0354-2",
+"same": "Swallows nest at our place in spring and the mercs happily watch them",
+"serious": 3
+},
+{
+"new": "2e",
+"old": "e2665-1",
+"same": "Giant serpent sheds its skin beside us and we harvest goods from it",
+"serious": 4
+},
+{
+"new": "4a",
+"old": "e3250-3",
+"same": "Riding mercs chance on a green spring herb spot and fill what they have",
+"serious": 3
+},
+{
+"new": "6a",
+"old": "e0180-3",
+"same": "Shepherds need shearing help, mercs do the work and are paid in wool",
+"serious": 5
+},
+{
+"new": "8e",
+"old": "e2079-4",
+"same": "Farmer rents our storerooms to save grain and pays with part of it",
+"serious": 4
+},
+{
+"new": "10a",
+"old": "e5010-2",
+"same": "Noise all night, nobody sleeps, mercs yawn through their work",
+"serious": 4
+},
+{
+"new": "12a",
+"old": "e1770-1",
+"same": "Farmer's cart fails, our people gather the cabbages and get a share",
+"serious": 3
+},
+{
+"new": "17c",
+"old": "e2807-4",
+"same": "Crows get at the food left standing in the yard and it is lost",
+"serious": 3
+},
+{
+"new": "18e",
+"old": "n0211-4",
+"same": "Mercs wear straw hats against summer sun, and the captain joins in",
+"serious": 4
+},
+{
+"new": "20a",
+"old": "e2934-1",
+"same": "Mercs find a dried-up water bed white with salt and load up",
+"serious": 4
+},
+{
+"new": "22e",
+"old": "e4872-2",
+"same": "Seller's stuck vehicle is pushed free and the seller pays in goods",
+"serious": 3
+},
+{
+"new": "24a",
+"old": "e1731-3",
+"same": "Dust gets in every throat, so mercs drink much more",
+"serious": 4
+},
+{
+"new": "26a",
+"old": "e3090-2",
+"same": "Ghost points to a spot, mercs dig there and find a relic",
+"serious": 5
+},
+{
+"new": "27c",
+"old": "e4639-4",
+"same": "Night thieves steal ripe fruit, waiting mercs end up with their haul",
+"serious": 4
+},
+{
+"new": "28a",
+"old": "e3518-1",
+"same": "Hot particles land on the washing line and burn holes in every shirt",
+"serious": 5
+},
+{
+"new": "30e",
+"old": "e0190-4",
+"same": "People lost in the jungle are shown the way and share their goods",
+"serious": 4
+},
+{
+"new": "36a",
+"old": "e4474-3",
+"same": "Smoke from an empty building leads our people to a surprised wanted outlaw",
+"serious": 5
+},
+{
+"new": "38e",
+"old": "e0035-1",
+"same": "Mercs cheer themselves up with a big snowball fight",
+"serious": 2
+},
+{
+"new": "39c",
+"old": "e4198-3",
+"same": "Hungry rats get at the candles and eat them",
+"serious": 4
+},
+{
+"new": "44a",
+"old": "e2156-2",
+"same": "Mercs fall into deep water and shed heavy gear to swim out",
+"serious": 4
+},
+{
+"new": "44e",
+"old": "e1964-4",
+"same": "Wet clothing hung too close to the fire to dry burns",
+"serious": 4
+},
+{
+"new": "46e",
+"old": "e3576-1",
+"same": "Mercs help reunite loved ones divided by death and receive spirit essence",
+"serious": 3
+},
+{
+"new": "48a",
+"old": "e4406-4",
+"same": "Mercs chase a runaway animal straight through sharp things and pay for it",
+"serious": 3
+},
+{
+"new": "49c",
+"old": "e4004-1",
+"same": "Water supply freezes, and melting ice over fire burns up our coal",
+"serious": 5
+},
+{
+"new": "50a",
+"old": "e1320-1",
+"same": "Hungry taiga beast breaks into the storeroom and eats our preserved food",
+"serious": 4
+},
+{
+"new": "51c",
+"old": "e4909-2",
+"same": "Cheaply acquired unknown bottle turns out to be a healing potion",
+"serious": 3
+}
+]
+],
+[
+"told",
+[
+{
+"new": "3d",
+"old": "e3589-1",
+"same": "Old soldier leads us to his regiment's buried supplies and we dig them up",
+"serious": 4
+},
+{
+"new": "4b",
+"old": "e3250-3",
+"same": "Grazing animals stop at a green spot, which turns out to be good herbs",
+"serious": 4
+},
+{
+"new": "6b",
+"old": "e2911-2",
+"same": "Sheep rub wool off on stones in the heat, mercs collect sacks of it",
+"serious": 4
+},
+{
+"new": "8f",
+"old": "e4280-1",
+"same": "We do two days of building on a farmer's barn, paid in grain",
+"serious": 3
+},
+{
+"new": "11d",
+"old": "e2984-4",
+"same": "Winter fodder runs out, so cattle are slaughtered and we get the beef cheaply",
+"serious": 4
+},
+{
+"new": "14f",
+"old": "e4181-2",
+"same": "Mercs find a trapper's store, forgotten for years, still full of good skins",
+"serious": 4
+},
+{
+"new": "15d",
+"old": "e0531-2",
+"same": "Someone at a strange place offers a treasure for solving riddles, and we win",
+"serious": 3
+},
+{
+"new": "20b",
+"old": "e2920-3",
+"same": "Our merc rides in a camel race, wins, and brings home goods",
+"serious": 3
+},
+{
+"new": "22b",
+"old": "e4756-4",
+"same": "Mercs rescue wild birds' eggs from nests just ahead of a natural disaster",
+"serious": 3
+},
+{
+"new": "24f",
+"old": "e1107-4",
+"same": "Summer heat makes well water taste bad, so everybody drinks from our barrels",
+"serious": 5
+},
+{
+"new": "28b",
+"old": "e4544-4",
+"same": "Hot volcanic ground melts the soles of the mercs' boots",
+"serious": 4
+},
+{
+"new": "30f",
+"old": "e4749-4",
+"same": "Jungle vine grows into the fort, we cut it and keep what it bears",
+"serious": 4
+},
+{
+"new": "31d",
+"old": "e0529-1",
+"same": "Ship must leave soon, so its last unsold goods go for very little",
+"serious": 4
+},
+{
+"new": "32b",
+"old": "e3535-3",
+"same": "Going through a soldier's lost battle to find why it was lost, and learning",
+"serious": 3
+},
+{
+"new": "32f",
+"old": "e4093-4",
+"same": "Practising all night to move silently until nobody can hear a sound",
+"serious": 3
+},
+{
+"new": "36b",
+"old": "e0682-4",
+"same": "Wolves trap a stranger up a tree, mercs drive them off, stranger comes along",
+"serious": 4
+},
+{
+"new": "36f",
+"old": "e4272-3",
+"same": "Lost criminal asks our own people the way and ends up our captive",
+"serious": 4
+},
+{
+"new": "37d",
+"old": "e2214-2",
+"same": "Caravan guard falls out with a bad master, leaves the caravan and joins us",
+"serious": 3
+},
+{
+"new": "38b",
+"old": "e4917-3",
+"same": "The first ship of spring sails in and gladdens everybody",
+"serious": 3
+},
+{
+"new": "38f",
+"old": "e4565-3",
+"same": "Masses of wild geese land by the fort, and the mercs enjoy the noise",
+"serious": 4
+},
+{
+"new": "42b",
+"old": "e0606-1",
+"same": "Flood strands people, mercs build rafts from our own stores to rescue them",
+"serious": 4
+},
+{
+"new": "43d",
+"old": "e0231-4",
+"same": "Mushroom pickers fear a wild animal, we go along as protection and get mushrooms",
+"serious": 5
+},
+{
+"new": "45d",
+"old": "e1994-2",
+"same": "Jewelry thrown into a sacred pool for years is gathered at low water",
+"serious": 4
+},
+{
+"new": "46b",
+"old": "e4161-4",
+"same": "Ghosts still on duty are told it is over, and leave a gift",
+"serious": 4
+},
+{
+"new": "47d",
+"old": "e2863-1",
+"same": "Stuck cow is pulled out, and her owner pays us in milk",
+"serious": 5
+},
+{
+"new": "51d",
+"old": "e4279-4",
+"same": "Healer's runaway mule followed through the night, rewarded with a healing potion",
+"serious": 5
+}
+]
+]
+]

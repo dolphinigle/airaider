@@ -1,0 +1,424 @@
+[
+[
+"sense",
+[
+{
+"id": "1b",
+"fault": "Only the one winner gets free baths, but the effect covers all the mercs.",
+"serious": 3
+},
+{
+"id": "1c",
+"fault": "Never says why our mercs eat at the smith's table every evening.",
+"serious": 2
+},
+{
+"id": "7b",
+"fault": "It is about a quarrel and too few fighters; nobody needs help keeping their word.",
+"serious": 3
+},
+{
+"id": "8a",
+"fault": "Counted by the leg, a horse costs twice as much as a person, not four times.",
+"serious": 4
+},
+{
+"id": "11d",
+"fault": "The wood goes on hosting singers at night, not on the elves' care for trees.",
+"serious": 2
+},
+{
+"id": "12e",
+"fault": "Coins can be wiped dry; no need for two days of fire, and love of heat is not the cause.",
+"serious": 3
+},
+{
+"id": "15e",
+"fault": "The dealer only replaces bad boots, so no load of leather comes to us, least of all from the wolfkin.",
+"serious": 4
+},
+{
+"id": "18d",
+"fault": "They come for our tables; never says they eat our mercs' food.",
+"serious": 2
+},
+{
+"id": "18e",
+"fault": "The cause is noise and lost sleep, not orc hunger or respect for big eaters.",
+"serious": 3
+}
+]
+],
+[
+"sense",
+[
+{
+"id": "1a",
+"fault": "The bath house is still being built, so sweating there all week is doubtful.",
+"serious": 2
+},
+{
+"id": "1b",
+"fault": "Only the one who stays in longest wins free baths, but the effect covers all mercs.",
+"serious": 3
+},
+{
+"id": "1c",
+"fault": "Never says why a smith would feed our whole company supper every evening.",
+"serious": 3
+},
+{
+"id": "4e",
+"fault": "Unclear how they sell the lamp and then do it again; traders would soon notice.",
+"serious": 2
+},
+{
+"id": "7b",
+"fault": "He needs fighters for a quarrel; no given word is at stake, which is the stated cause.",
+"serious": 3
+},
+{
+"id": "9c",
+"fault": "Testing pots is neither a feast nor hospitality, and one round of stew hardly lasts a week.",
+"serious": 3
+},
+{
+"id": "9e",
+"fault": "Musicians only need a sleep, so drumming in their place would not feed everyone for a week.",
+"serious": 2
+},
+{
+"id": "9f",
+"fault": "Cooked food spoils within days in the heat, so it cannot feed the mercs all week.",
+"serious": 2
+},
+{
+"id": "11d",
+"fault": "The wood is lost to a long song evening, not to the elves' care for trees.",
+"serious": 3
+},
+{
+"id": "12e",
+"fault": "Cause is a wet cellar, not love of heat; coins can simply be wiped dry.",
+"serious": 3
+},
+{
+"id": "15e",
+"fault": "The dealer replaces bad boots, so we get boots, not a load of leather.",
+"serious": 4
+},
+{
+"id": "16c",
+"fault": "Customers would pay him in coins; it is not said why he earns charms.",
+"serious": 2
+},
+{
+"id": "18d",
+"fault": "They borrow our hall for its tables; it never says they eat our food.",
+"serious": 2
+},
+{
+"id": "18e",
+"fault": "Cause is sleepless nights from drumming, not orc hunger or respect for big eaters.",
+"serious": 3
+}
+]
+],
+[
+"same",
+[
+{
+"ids": [
+"5a",
+"11c"
+],
+"alike": "Elves find our fort's old deed in an old list and settle it",
+"serious": 4
+},
+{
+"ids": [
+"5a",
+"17d"
+],
+"alike": "Neighbour finds our fort's old kindness in records and repays it",
+"serious": 4
+},
+{
+"ids": [
+"11b",
+"11d"
+],
+"alike": "Elves sing for days while we burn our stored wood",
+"serious": 4
+},
+{
+"ids": [
+"4a",
+"16b"
+],
+"alike": "Catfolk seller pays our mercs for gossip about someone",
+"serious": 4
+},
+{
+"ids": [
+"3c",
+"16e"
+],
+"alike": "Merc haggles until the seller gives everything left for one coin",
+"serious": 4
+},
+{
+"ids": [
+"12a",
+"12f"
+],
+"alike": "Dragonkin guest finds our rooms cold, so coal is piled on",
+"serious": 3
+},
+{
+"ids": [
+"16c",
+"16d"
+],
+"alike": "Merc plays fortune teller himself and is paid in charms",
+"serious": 3
+},
+{
+"ids": [
+"1f",
+"5f"
+],
+"alike": "Two neighbours argue whose is better and court our mercs' verdict",
+"serious": 3
+},
+{
+"ids": [
+"18b",
+"18d"
+],
+"alike": "Eating contest with orcs in it empties our food",
+"serious": 3
+},
+{
+"ids": [
+"10b",
+"10f"
+],
+"alike": "Wolfkin recognise a merc by his smell",
+"serious": 3
+},
+{
+"ids": [
+"6b",
+"6f"
+],
+"alike": "Mercs wrestle or shove orcs daily until they learn how",
+"serious": 3
+},
+{
+"ids": [
+"8c",
+"8f"
+],
+"alike": "Merc's innocent gesture binds him by western custom, and he pays",
+"serious": 3
+},
+{
+"ids": [
+"3b",
+"9e"
+],
+"alike": "Mercs stand in for islanders' missing music and are paid in food",
+"serious": 2
+}
+]
+],
+[
+"told",
+[
+{
+"new": "7a",
+"old": "e2405-1",
+"same": "Someone vowed a night in a haunted place, is scared, pays mercs to come",
+"serious": 5
+},
+{
+"new": "9e",
+"old": "e1529-1",
+"same": "Feast lacks its musicians, our side plays all night instead, paid in food",
+"serious": 4
+},
+{
+"new": "15e",
+"old": "e4089-2",
+"same": "Dealer sold us rotten goods; friendly locals make him replace them",
+"serious": 4
+},
+{
+"new": "13e",
+"old": "e0153-1",
+"same": "Father wants our mercs standing grandly at his daughter's wedding, and pays",
+"serious": 3
+}
+]
+],
+[
+"told",
+[
+{
+"new": "15f",
+"old": "e1335-1",
+"same": "Mercs wrestle Wolfkin for hides or leather, win, and bring it home",
+"serious": 4
+},
+{
+"new": "5f",
+"old": "e5139-4",
+"same": "Two rivals argue whose goods are better, ask us, and we get both",
+"serious": 3
+},
+{
+"new": "4d",
+"old": "e2982-2",
+"same": "Mercs walk between market stalls to keep the thieves away",
+"serious": 3
+},
+{
+"new": "1b",
+"old": "e0278-3",
+"same": "Bath contest over who can stay in the water longest",
+"serious": 3
+},
+{
+"new": "12d",
+"old": "e3904-3",
+"same": "Dragonkin smith works a forge at our fort and burns our coal",
+"serious": 2
+}
+]
+],
+[
+"told",
+[
+{
+"new": "1c",
+"old": "e1524-3",
+"same": "Host lets nobody eat unwashed, so mercs wash every evening before supper",
+"serious": 4
+},
+{
+"new": "2a",
+"old": "e0819-2",
+"same": "Healer in training must treat fifty patients, so ours are treated free",
+"serious": 5
+},
+{
+"new": "3c",
+"old": "e0483-2",
+"same": "Long haggling for fun ends with the seller handing over far more",
+"serious": 3
+},
+{
+"new": "10a",
+"old": "e4708-2",
+"same": "Someone on our wall howls back at night howling; outcome differs",
+"serious": 2
+},
+{
+"new": "10e",
+"old": "e0896-4",
+"same": "Wolfkin share the hunt's meat equally with our mercs",
+"serious": 3
+},
+{
+"new": "12a",
+"old": "e2250-1",
+"same": "Dragonkin visitor, cold hall, hurt pride, so coal is burned",
+"serious": 4
+},
+{
+"new": "13c",
+"old": "e0569-3",
+"same": "Village food contest needs a fair judge, who takes the rest home",
+"serious": 5
+},
+{
+"new": "14a",
+"old": "e3107-1",
+"same": "Rude to leave during polite tea, so mercs lose the day",
+"serious": 5
+},
+{
+"new": "17c",
+"old": "e0450-1",
+"same": "Someone with a trained eye recognises a plain doorstop as a relic",
+"serious": 4
+},
+{
+"new": "18a",
+"old": "e5245-2",
+"same": "Remark about their eating makes mercs overeat to prove it wrong",
+"serious": 4
+},
+{
+"new": "18e",
+"old": "e4427-4",
+"same": "Night noise prevents sleep, so nights are spent eating in the kitchen",
+"serious": 4
+}
+]
+],
+[
+"told",
+[
+{
+"new": "4f",
+"old": "e4771-2",
+"same": "two rivals bid against each other all evening over one chair, we profit",
+"serious": 3
+},
+{
+"new": "6f",
+"old": "e2777-1",
+"same": "daily wrestling with orcs over who goes first, until our mercs fight better",
+"serious": 4
+},
+{
+"new": "12b",
+"old": "e1487-4",
+"same": "dragonkin wanting warmth keeps putting another shovel of our coal on the fire",
+"serious": 4
+},
+{
+"new": "12f",
+"old": "e2301-3",
+"same": "dragonkin cold at night heats the bedroom stove and burns our coal",
+"serious": 3
+},
+{
+"new": "13d",
+"old": "e0707-3",
+"same": "mock joust with brooms for lances and humble stand-ins for warhorses",
+"serious": 3
+},
+{
+"new": "14f",
+"old": "e0565-1",
+"same": "painter makes our people stand still for three days, so little work is done",
+"serious": 5
+},
+{
+"new": "18b",
+"old": "e2673-3",
+"same": "merc eating contest uses up our own food store",
+"serious": 3
+},
+{
+"new": "18f",
+"old": "e5245-1",
+"same": "five meals a day to become strong, and our food goes fast",
+"serious": 5
+}
+]
+]
+]

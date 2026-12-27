@@ -306,9 +306,22 @@ The designer: "codex gets my accepted mountains picture". `whole-mountains1`, `w
 - **The Wasteland, proposed:** three ideas as whole drafts (Codex, free, the full-size Mountains attached for style and layout): A an old battlefield (`whole-wasteA2`), B a dried-up sea (`whole-wasteB2`), C a land burnt by a spell (`whole-wasteC1`). A and B had grass up to 1.5 persons and were mended the same way.
 - **Waiting on the designer:** the Plains' pick, the Wasteland's idea.
 
-### Round 36, under way: Plains B in layers, three bolder Wastelands (points 3188, 3189)
+### Round 36: Plains B moves, three bolder Wastelands (points 3188, 3189)
 
-"B is best for plains. pls record this principle about road going down, its a good principle. wasteland: C is best but still not great. can you make it pretty or otherworldy or cool looking". The state and the next commands: HOWTO.md, "Where the countries stand". The page's live version is `1798394147-baf9`.
+"B is best for plains. pls record this principle about road going down, its a good principle. wasteland: C is best but still not great. can you make it pretty or otherworldy or cool looking"
+
+- **The Plains in three layers** (Codex, free, `whole-plains8` attached): shift 0 px, no gap at any camera place, 0 pink dots, 61 frames a second. Summer only, no deep ground yet. The first cut left the back layer empty: `cutsplit.py` compared it only above the Taiga's height; now `FARLOW` (0.37 here) sets that, and it stops with a message when nothing matches. `together.py`'s "land left out" here was white cloud.
+- **The Wasteland, round two** (Codex, free): D floating islands in a ring (`whole-wasteD2`), E one giant crystal on dark glass (`whole-wasteE4`), F two stone titans (`whole-wasteF3`). The first takes had plants of 0.8 to 1.2 persons. D passed after one mend, E and F after two ("a thin, flat cover ... no higher than a hand"). In E the land does not drop behind the Gate, by the cheap look.
+- **`plants3.py`** (new): the plants' height asked three times in five crops, the middle answer; steadier than `flowersize.py`'s one question. Passed: D2 0.3 to 0.5, E4 0 to 0.5, F3 0.1 to 0.3, Plains B 0.3. `scenelook.py` (new): faults in the scene's stills.
+- **The designer:** "plains looks good. wasteland all looks bad." (points 3193, 3194)
+
+### Round 37: the Wasteland dark, a great war's remains (points 3193, 3194)
+
+"i think wasteland shouldb e things like battlefield remnants, ruins, etc, so dark and cool vibe." "like dark souls vibe". Four whole drafts (Codex, free, the full-size Mountains attached for brushwork and layout, the mood said to be another): G a silent battlefield (`whole-wasteG1`), H a dead cathedral city (`whole-wasteH3`), I the last dragon's bones over a castle (`whole-wasteI2`), J rows of fallen stone kings (`whole-wasteJ1`). "Dry grass no higher than a hand" in the first prompt held in G and J; H and I needed one mend. `plants3.py`: all four 0.3 of a person or less.
+
+The Wasteland needs its own dark sky in the scene (the game's sky is drawn by Godot): colours, weather and light to set once a picture is picked.
+
+- **Waiting on the designer:** the Wasteland's pick; the go for the Plains' summer at full size (4 pictures, $0.29).
 
 ## Next, in an experiment of its own
 

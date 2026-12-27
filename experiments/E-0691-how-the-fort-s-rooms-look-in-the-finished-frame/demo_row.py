@@ -9,7 +9,7 @@ def front(s, room):   # the lifted picture (<s>-front, all but the front piece m
 def bust(): d = Image.open(O.H+'/raw/pics/deco.png').convert('RGBA').crop((768, 0, 1152, 512)); d = d.crop(d.getchannel('A').point(lambda v: 255 if v > 60 else 0).getbbox()); return d, d.height/190   # the decoration, as tall as a person of 190 cm
 def demo(name, out='raw/shots', n=2):
     b, t, u = re.match(r'(.+) (\d)( below)?$', name).groups(); r = F.row(b, int(t), bool(u)); s = F.slug(b, t, bool(u)); room = Image.open(f'{O.H}/raw/pics/solo-{s}.png').convert('RGB').resize((1774, 887), Image.LANCZOS); im = room.copy()
-    if not r['below'] and magenta(room).mean() > .001:   # lilac crystal underground is no window
+    if not r['below'] and (r['open'] in ('gate', 'rail', 'out', 'posts', 'field', 'land', 'glass') or r['win']) and magenta(room).mean() > .001:   # a purple curtain or crystal in a room without windows is no window;  lilac crystal underground is no window
         D = pathlib.Path(O.H)/'raw/open'; (D/'pics/rooms').mkdir(parents=True, exist_ok=True); room.save(D/f'pics/rooms/{s}.png'); P.RAW = D; P.GLASSLESS = (s,); cut, a, l = P.cut(s); print(s, f'see-through {a:.1%}, magenta left {l:.2%}')
         L = Image.open(LAND).convert('RGB'); k = max(1774/L.width, 887/L.height); L = L.resize((round(L.width*k), round(L.height*k)), Image.LANCZOS); im = L.crop(((L.width-1774)//3, (L.height-887)//2, (L.width-1774)//3+1774, (L.height-887)//2+887)); im.paste(cut, (0, 0), cut); room = im.copy()
     if r['pos'][-1] in 'LR' and not r['fk']:   # side by side at one edge: the second stands clear of the first, but never far in: a wide pose may overlap a little
