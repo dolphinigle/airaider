@@ -29,7 +29,7 @@ A country is about 16 pictures, **$1.15**; name the price and what is attached i
 
 ### 2. Checks before the designer sees it
 - `python3 scale.py raw/pics/whole-<c>1.png` and `python3 ruler.py whole-<c>1`: no flower or fern over half a person (27 units); bushes to a person or so.
-- `python3 pathwidth.py raw/pics/whole-<c>1.png`: 32 to 50 units at the front edge, in the middle (1,166).
+- `python3 pathwidth.py raw/pics/whole-<c>1.png`: 32 to 50 units at the front edge, in the middle (1,166). It only works beside green: not in autumn or winter, nor on bare rock, so there measure by eye with the fort stood in.
 - `python3 standin.py raw/pics/whole-<c>1.png <out.jpg>`: the fort stands in it; the path meets the Gate.
 - By a cheap look: no water, trees or shapes that make it the twin of another country.
 - **A fault in one spot is mended, never the whole repainted:** attach the draft, ask for the one change, "everything else line for line". Only the changed spots are taken from the answer (`lowflowers.py` shows how, also for a full-size picture cut into 1920 x 800 pieces).
@@ -40,7 +40,7 @@ A country is about 16 pictures, **$1.15**; name the price and what is attached i
 2. `./draw.sh <layer id> 3840x1600 raw/pics/<picked>.png`, three in parallel.
 3. `python3 splitcheck.py <whole> <front> <mid> <far>`: shift 0 to 1 px (paid: up to 4), size 0.99 to 1.01. The far layer has few marks to find, so its numbers are looser.
 4. `TRENCH=1 NAMES="<X>front <X>mid <X>far" python3 cutsplit.py <whole> <front> <mid> <far> <page folder>` (`FULL=1` for paid pictures, `FROST=1` too for winter). It holds the colours, takes off the pink rim, fills holes in flowers, runs the hills on behind the forest, covers the trench under the path. **"Really empty" holes and a rim that is not near 0 are looked at.**
-5. `python3 gapcheck.py <far.webp> <mid.webp>`: 0 columns with a gap at every camera place. A cheap look misses these gaps.
+5. `python3 fillfar.py <far.webp>` (holes inside the back layer), then `python3 gapcheck.py <far.webp> <mid.webp>`: 0 columns with a gap at every camera place. A cheap look misses these gaps.
 6. The scene (`taiga.js`): front 1 (it is locked to the fort), middle 0.3, back 0.12. The waterline numbers `WL`, `WT` and 505 are the Taiga's; a country without water has no `water()`.
 7. `page.py <page folder>`, then `TG=1 SEASON=<s> shots.mjs` through E-0674's `heavy.sh`: both ends of the camera, zoomed in, both forts, night, each weather, `VIEW=1` for the Gate. Missing files 0, about 60 frames a second (run a low number again: the machine is often busy).
 

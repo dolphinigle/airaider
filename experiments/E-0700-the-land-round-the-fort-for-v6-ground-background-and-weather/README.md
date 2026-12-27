@@ -249,7 +249,7 @@ One paid picture, `paid-taiga-front-low` ($0.07; 7 paid in this experiment, abou
 - The painter had run the path down through the earth like a trench in every front since B; `cutsplit.py` covers it with the best fitting earth beside it.
 - The Taiga's layers now: `tg-PLfront`, `tg-POmid`, `tg-POfar`. Page: switch "Front: OpenAI, new / Codex mend, before".
 
-### Round 30: the Taiga's spring, autumn and winter, drafts on Codex (point 3161). Waiting for the designer
+### Round 30: the Taiga's spring, autumn and winter, drafts on Codex (point 3161). "yes, very good" (point 3162)
 
 "go and creaet the other 3 seasons then demo it". Free, about 1,944 x 809; nothing paid.
 - **The whole first:** `season-<season>1` and `2`, two tries each, the accepted summer (`raw/earth/summer-small.png`) attached, "only the season changes". Nothing shifted (0 px, size within 0.2%). Try 1 is used; try 2 is spare, never shown.
@@ -258,6 +258,17 @@ One paid picture, `paid-taiga-front-low` ($0.07; 7 paid in this experiment, abou
 - **The page:** a Season row, a fade of 1.5 seconds, "A year passes" (5 seconds a season); `turn.mjs` presses them. 53 to 61 frames a second; one run of three showed 14, not repeated.
 - **Weak spots:** a faint lilac shade in winter's birches, painted so; faint streaks on the ice; the Gate's own picture is the same in all seasons. Haiku: spring 8, autumn 8.5, winter 7 to 8 of 10; the designer's eye decides.
 - **At full size:** a whole and three layers a season, 9 to 12 paid pictures, about $0.65 to $0.90 (at $0.072).
+
+### Round 31: spring, autumn and winter at full size; fog in layers; higher clouds (points 3162 to 3165). The Taiga is done
+
+Twelve paid pictures (`paid-<season>-whole`, `-front`, `-mid`, `-far`), $0.86; 19 in this experiment, $1.36. The wholes from the accepted Codex drafts, the layers from the full-size wholes.
+- **Places:** wholes within 1 px of the draft; layers no shift sideways, up to 4 px of 1,942 lower. No gap at any camera place; pink rims to 0. `fillfar.py` (new) fills holes inside the back layer, which `gapcheck.py` does not see.
+- **Size:** tallest flowers 11 units in spring, 30 in autumn (a person 55); path 29 to 45 in spring. `pathwidth.py` cannot tell the path from straw or snow, so autumn and winter rest on the unmoved places.
+- **Fog (point 3163):** the flat veil is gone; fine contrast kept in fog: mountains 11%, forest 37%, near trees 71%, meadow 72%, cut earth 90%.
+- **Clouds (point 3164):** placed by their foot, 80 to 210 units from the top.
+- **The Taiga's twelve layers** in the page folder's `sky/`: `tg-PLfront`, `POmid`, `POfar` (summer), `PSP*`, `PAU*`, `PWI*`; the two snowy forts `tg-fort-*-winter`. 56 to 61 frames a second.
+- **Weak spots left:** a hint of lilac in winter's birches; under rain the sky low down is lighter than the clouds; the Gate's own picture is the same in every season.
+- **The steps for the next country: [HOWTO.md](HOWTO.md) (point 3167).**
 
 ## Next, in an experiment of its own
 
