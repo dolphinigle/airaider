@@ -3,7 +3,7 @@ import re, os, glob, collections; H = os.path.dirname(os.path.abspath(__file__))
 WHERE = {'L': 'on the left', 'R': 'on the right', 'M': 'in the middle of the floor', 'B': 'in the middle of the back wall', 'BL': 'at the back on the left', 'BR': 'at the back on the right', 'A': 'across the whole back', 'S': 'on both sides', 'W': 'filling the back wall'}
 PEOPLE = {'L': 'on the right', 'R': 'on the left', 'M': 'on both sides of it', 'B': 'in front, on both sides', 'BL': 'on the right and in front', 'BR': 'on the left and in front', 'A': 'anywhere along the front', 'S': 'in the middle', 'W': 'close by the gate, one on each side of the opening'}
 SIZE = {'': '', 's': 'about a quarter of the room wide', 'm': 'about a third of the room wide', 'h': 'taking up half of the room', 'w': 'taking up nearly the whole width of the room'}; TOP = 'rising out of the top of the picture'
-STOP = set('a an the of and with on in at big great giant small old tall long wooden iron stone timber carved hardwood red clay brass bronze silver golden its one two to for under plank oak log open rack stand box row rows full table bench desk barrel barrels'.split())
+STOP = set('a an the of and with on in at big great giant small old tall long wooden iron stone timber carved hardwood red clay brass bronze silver golden its one two to for under plank oak log open rack stand box row rows full table bench desk barrel barrels stands stand middle back left right behind whole wall room side sides takes up hangs lies runs over at before that it its them under round line cover covers high floor window windows glass white piled heap heaped stacked everything everybody'.split())
 def old():
     R = {}
     for q in open(X + '/rooms.txt').read().split('\n= '):
@@ -22,7 +22,7 @@ def rows():
         B = [re.match(r'(.+) \(([A-Z]+)(?: [smhw]?\^?)?\)$', x).groups() for x in big.split(' ; ')]; z = re.search(r'\([A-Z]+ ?([smhw]?)(\^?)\)', big); w = {q.rstrip('s') for x, _ in B for q in re.findall(r'[a-z]+', x.lower())}-{q.rstrip('s') for q in STOP}
         r['dropped'] = [] if 'things' in more else [p for p in r['things'] if {q.rstrip('s') for q in re.findall(r'[a-z]+', p.lower())} & w]; r['things'] = [] if more.get('things') == 'none' else more['things'].split(', ') if 'things' in more else [p for p in r['things'] if p not in r['dropped']]
         r.update(space=space, big=B, walls=walls, doors=more.get('doors', ''), people='along the front, before it' if z[1] == 'w' and B[0][1] != 'W' else PEOPLE[B[0][1]], size=z[1], top=bool(z[2]), how=', '.join(q for q in (SIZE[z[1]], TOP if z[2] else '') if q)); 
-        fr = [q.strip() for q in more.get('front', '').split(' ; ')]; r['front'] = fr[0].split(', ', 1)[1] if fr[0].startswith('bars') else re.split(', | before ', B[int(fr[0])-1][0])[0] if fr[0] else ''; r['fk'] = fr[0].split(',')[0]; r['men'] = fr[1].split() if fr[0] else []
+        fr = [q.strip() for q in more.get('front', '').split(' ; ')]; r['front'] = fr[0].split(', ', 1)[1] if fr[0].startswith('bars') else fr[3] if fr[0] else ''; r['fk'] = fr[0].split(',')[0]; r['men'] = fr[1].split() if fr[0] else []
         if fr[0]: r['people'] = fr[2]
         R[b, int(t)] = r
     return R
