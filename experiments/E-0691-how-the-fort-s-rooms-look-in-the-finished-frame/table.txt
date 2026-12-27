@@ -3,6 +3,7 @@
 # walls: their colour and their vibe (clean, sooty, patched ...), for the back and the sides alike
 # people: where they stand, in words, for the reader; the artist sees it in the picture (places)
 # places: five people, the first two are the usual ones, then the decoration: across %, near / mid / far, facing (r / l); people and their tools are wide (17 to 28% each), so they stand out towards the edges
+# round: back, when the big thing stands against the back wall; left out, it stands forward on the floor
 # doors: only where they make sense (a gate, a vault, a corridor behind with doors along it); left out, the prompt says the room has none
 # clear: the part of the room's width kept for the big thing; no figure may reach into it (one_room.py checks)
 = Smithy | the smiths
@@ -35,10 +36,11 @@ clear: 0-34
 places: 46 near l; 78 near l; 45 far l; 64 far l; 88 far l; deco 61 l
 - 4 | Foundry
 space: a grand foundry hall of white brick with tall windows
-big: a huge golden forge carved like a lion's open mouth, full of blue magic fire, standing free in the middle of the floor; a great geared machine, at the back on the right
+big: a huge golden forge carved like a lion's open mouth, full of blue magic fire, against the middle of the back wall; a great geared machine, at the back on the right
 things: suits of armor, fine swords on red cloth, bronze tongs, silver-tipped hammers
 walls: rich wine red, spotless, with gold trim
 mood: masterful and blazing
 people: in front of the forge, on both sides
+round: back
 clear: 35-65
 places: 13 near r; 80 near l; 11 far r; 88 far l; 24 far r; deco 30 r
