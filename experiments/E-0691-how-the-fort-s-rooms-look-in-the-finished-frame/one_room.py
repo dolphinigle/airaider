@@ -45,23 +45,23 @@ No text, letters or numbers{'' if re.search('flag|banner|pennant', say+r['walls'
 """
 # what lies behind the people: closed (a back wall), gate (one huge opening and the road), rail (a balcony, open past a railing), land (the Farm, the Pasture), sea (the Port, painted).  open rooms have NO wall behind them, in the words and in the picture fed
 SIDES = 'No walls at the left and right: it runs on past both edges.'
-def o_wall(r): return r.get('open') in (None, '', 'glass', 'far')   # these say it with their back wall
+def o_wall(r): return r.get('open') in (None, '', 'glass', 'more', 'far')   # these say it with their back wall
 def behind(r):
     o = r.get('open'); m = 'flat magenta, #FF00FF'
     if o == 'gate': return f'No back wall: the gateway is three quarters of the picture wide and open past the top edge, like the magenta in the attached picture. Behind it paint only a short stretch of road; everything above the road is {m}.'
     if o == 'rail': return f'No back wall, only a railing or low wall at the back, behind the figures. Everything beyond it is {m}, up to the top edge.'
     if o == 'out': return f'The back is wide open: the floor runs out onto a balcony with a railing. Everything beyond the railing is {m}, up to the top edge.'
-    if o == 'rooms': return 'Through an opening at the back more of the same building is seen, lamplit and running far back, a little paler. All of it is indoors.'
+    if o == 'rooms': return 'Through an opening at the back a little more of the same building is seen, lamplit and a little paler. It is only a few steps deep, and its own back wall runs straight across, facing us, near and large. All of it is indoors.'
     if o == 'land': return f'Only what lies behind is outdoors. The front, where the figures stand, is indoors: a room with its own floor, its back wide open. Behind it paint its own ground and what grows or stands there, about as far up as in the attached picture; the sky and all the land beyond are {m}.'
     if o == 'deep': return 'It lies deep underground, lit by lamps and fires. No back wall: behind the figures, past the back edge of the floor, the depth is wide open, and its far rock side is small, pale and far away.'
     if o == 'sea': return 'No back wall: the sea and the sky beyond are painted, bright and beautiful.'
-    deep = 'The room is very deep: its floor runs a long way back.' if o == 'far' else ''
+    deep = 'The room is very deep: its floor runs a long way back.' if o == 'far' else 'The room is only a little deeper than usual: a few steps more of open floor, then its back wall, still big and close.' if o == 'more' else ''   # two depths (pt POINT): far, the long view, for the great hall, one library and the mines; more, a normal room stretched a bit
     if r.get('below'): return (deep+' It lies deep underground, lit by lamps and fires: no windows, no daylight. The '+('rock' if re.search('rock|earth|clay|crystal|cave|cavern|grotto', r['walls']+r['space']) else 'wall')+' runs up past the top edge.').strip()
     return (deep+' The top edge cuts across the back wall, below any ceiling or beams.'+(f' Whatever shows through a window is {m}.' if o == 'glass' or r.get('win') else '' if o == 'far' else ' No windows.')).strip()
 def backdrop(im, r):   # the picture fed: plain grey for a room with a back wall; for an open room the opening itself, so that nothing stands behind the people
     from PIL import ImageDraw; d = ImageDraw.Draw(im); W, HH = im.size; o = r.get('open'); y = lambda v: round(RY+v*7.2*Z); x = lambda v: round(RX+v*14.4*Z); ink = (45, 45, 45)
     if r.get('wide'): q = (W*24//100, W+9) if r['pos'][-1] == 'R' else (-9, W*76//100); d.rounded_rectangle([q[0], -40, q[1], y(82)], 30, fill=(214, 214, 214), outline=ink, width=6)   # a side thing that fills nearly the whole room: its bulk
-    if o == 'far': d.rectangle([-9, y(62), W+9, HH+9], fill=(205, 205, 205), outline=ink, width=4)
+    if o in ('far', 'more'): d.rectangle([-9, y(62 if o == 'far' else 71), W+9, HH+9], fill=(205, 205, 205), outline=ink, width=4)
     if o not in ('gate', 'rail', 'land', 'sea', 'out'): return   # windows, glass walls and halls behind are only asked for in words
     a, b = (x(13), x(87)) if o == 'gate' else (-9, W+9); back, far = y(77), y(62 if o == 'gate' else 46); d.rectangle([a, -9, b, back], fill=(150, 200, 235) if o == 'sea' else (255, 0, 255))
     if o == 'land': d.rectangle([a, far, b, back], fill=(150, 170, 110), outline=ink)
