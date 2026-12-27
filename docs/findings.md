@@ -637,3 +637,4 @@ Rules:
 - **Try a background in the fullest real screen, not on a sample sheet.** The samples lay on a wide sheet; the building's is tall and half covered with plates, so the size, the corner and the strength all changed there. (E-0692)
 - **"One ink, no colour" in a prompt spreads to the whole page.** Say first that the page is in full colour and list what is coloured, then what alone is brown. (E-0669)
 - **To match a drawing's hand, attach the others at the same scale.** Style words alone gave lines twice as thick; one drawing of all ornaments at once kept the hand and lost the places. (E-0669)
+- **A colour that carries meaning must stand in the plan picture itself.** "A tint of its border's colour" in words gave two grey and blue people a purple ground, the colour of another rarity; tinted in the plan it came out right. (E-0669)
