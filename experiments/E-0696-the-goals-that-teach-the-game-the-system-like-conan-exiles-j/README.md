@@ -82,6 +82,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Morale teaches building (point 3026, the designer): needs are served by default, so "serve any need" was no step.** The same fault, a step that is done by itself, is out of the Market ("more gold earned than paid"), the thralls ("more Control than Defiance", "serve any need") and winter ("buy something") too.
 
+**"Someone reaches level X" (point 3027, the designer)** in place of "give somebody the Morale their next level asks for". Level 4, about three needs' Morale (v5 `forLevel`: 9), is *Claude's*; so are level 10 for a thrall and in Growing better.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
