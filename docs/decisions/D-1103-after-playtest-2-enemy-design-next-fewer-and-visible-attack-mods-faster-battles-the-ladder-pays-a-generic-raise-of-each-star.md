@@ -6079,3 +6079,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3058. **The goals that teach the game are ACCEPTED (2026-12-27, the designer; E-0696, FT-132).** "it looks fine now", after going through all fifteen families, to "Are the goals accepted as they stand?". 51 paths, 193 points in all; the core document is [design/goals.md](../design/goals.md). *Still open:* the menu's name; the free 10 favor from a new Envoy's Office. Next: the concept art.
 
 3059. **The accepted goals are for v6; their concept art comes next (2026-12-27, the designer; FT-132).** "pls sav eand record these goals for v6. ... after which is concept art on how these are presented, and how the ACTIVE ones are shown in game". On Claude's four screens (the fort with the active goals, a card that opens by itself, the goals menu, a finished path): "yes that 4 things".
+
+3060. **The land's samples show a tall fort: five floors above ground, two below (2026-12-27, the designer, on E-0700's first six pictures).** "for the sample, try with a building with 2 undergrouna and 5 uperbround floors". *Claude's:* uneven columns of 2, 4, 5, 3 and 2 floors, filled with 20 different finished rooms of E-0691.
+
+3062. **The panorama is drafted on Codex; the final ones are drawn on the paid API, for their size (2026-12-27, the designer; E-0700).** "pls add note: for panorama, we want to use codex to draft etc. but for the ifnal one, since th resolution needs to be huge, were gonna need to use api". *Standing rules that still hold:* the size and the $ are proposed and agreed before the API is used.
