@@ -2,10 +2,10 @@
 id: E-0697
 title: Battle items for v6: giving one to a merc, and the Arsenal, as concept pictures
 date: 2026-12-27
-status: running
+status: done
 type: lab
 question: How does the player give a merc one battle item, and what does the Arsenal show?
-verdict:                  # one line, filled in when done: the answer
+verdict: "A panel over the unit list of the squad screen, all three mercs at once, their own items under each and the common ones below; the Arsenal only shows what is there and what is locked. Accepted (point 2993)."
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -39,3 +39,7 @@ Haiku: words, numbers and icons as planned, the three people the same and adult,
 **After round 3** (points 2980, 2981): the panel is accepted ("yup that menu should work. the style specific under them, the common ones at the common area"); "the injury text should be replaced with icon": `mock/injury.py` takes the word off the chip in both pictures -> `raw/pics/panel-icon.png`, `squad-icon.png` (Haiku: heart and number whole, nothing left of the word). The anvil and sickle chip (work lost at home, Claude's own sign, unlabelled) was not understood; Claude proposed to take it off and waits for the answer. Then the finals are saved to `docs/img/concept-art/`.
 
 **Round 4** (points 2983, 2985): the anvil and sickle go ("yes thats useless. take it out"), "the injury text should just occupy that space", "remove the paper there i think, just use the same style as the Risky thing"; "the beasts should be left only", "the top should fully occupied by the merc". `prompts/bar2` (a second round gauge, 35% in red with the broken heart) and `prompts/stage` (the three mercs larger, each above their own seat, no beasts), both laid into the two accepted screens by `mock/round4.py` -> `raw/pics/panel-4.png`, `squad-4.png`; the squad screen now has Mira in seat 3 and her number in the list. `prompts/bar` (one big paper plate) was stopped. Haiku: three adults as in their seats, no trace of the beasts, route whole, no seams, the gauges alike.
+
+## Verdict
+
+Accepted with the lighter squad screen (point 2993: "yes looks good now. save and recor dand update related concept arts"). Saved to `docs/img/concept-art/screens/`: `quest-2-assignment` (replaced), `quest-5-battle-items`, `building-19-arsenal`; notes in [concept-art.md](../../docs/design/concept-art.md), section 5.

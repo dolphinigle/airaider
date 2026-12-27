@@ -641,3 +641,5 @@ Rules:
 - **A colour that carries meaning must stand in the plan picture itself.** "A tint of its border's colour" in words gave two grey and blue people a purple ground, the colour of another rarity; tinted in the plan it came out right. (E-0669)
 - **A picture's proportions come from a picture, not from words.** A frieze asked for as nine times as wide as high came out at 3.4; a plain grey band of the wanted shape on a second attached sheet brought it to 5.2. (E-0695)
 - **To change one thing in an accepted screen, paste the new thing into the accepted picture and give three pictures:** the paste-up, the accepted screen, the thing alone. People, words and numbers stayed the same in all five repaints. (E-0695)
+- **Before a new screen, ask whether a panel over the one in use will do.** The battle items went from a list, to a page of their own, to a panel where the unit list stands; there every number already on the screen answers, and nothing is shown twice. (E-0697)
+- **A repaint changes the whole picture a little; lay only the changed area into the accepted one.** Five changes to one screen left every other pixel as accepted. (E-0697)

@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 50 | 16 | 79 | 8 | 9 | 14 | 176 |
+| 48 | 16 | 81 | 8 | 9 | 14 | 176 |
 
 ## Starting the game
 
@@ -90,7 +90,7 @@
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
 | **To do** | Woodcuts behind the buildings' sheets | Each building's own engraved drawing; three of 53 drawn |  | FT-141 |  |
 | Done | Warehouse: lootboxes | The boxes waiting | `screens/building-5-warehouse-lootboxes.jpg`, `lootbox/warehouse-list.jpg` | Replaced by Fortune (point 2956) |  |
-| **To do** | Arsenal | The battle items unlocked, who can carry each, what it takes and does |  | KEY, with the battle item for a merc (pt 2879) | Building.tsx:450 |
+| Done | Arsenal | The 22 battle items, unlocked or locked, who can carry each, what it takes and does | `screens/building-19-arsenal.jpg` | Read only; unlocking is on the Upgrades tab. Accepted (pt 2993, E-0697) | Building.tsx:450 |
 | **To do** | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567) | Building.tsx:240, 266 |
 | **Part done** | Contracts Office | Its notices and their state | `screens/quest-1-selection.jpg` | The notes stand on the quest board; the office's own room is not drawn | Contracts.tsx:169 |
 | **Part done** | Reliquary | The relics | `relics/relic-page-1-relic-picked.jpg` | The relic page is done; the building's own room and upgrades are not | Building.tsx:301 |
@@ -105,8 +105,8 @@
 | Done | Early board | Three quests | `screens/quest-3-early-board.jpg` |  |  |
 | Done | A week of complications | Conditions, a faction's wish, conflicts, threats | `screens/quest-4-complications.jpg` |  | Board.tsx:140 |
 | **To do** | A week with no quest | The empty board |  |  | Map.tsx:154 |
-| Done | Who to send | The squad, the odds, the summary, the unit list on paper | `screens/quest-2-assignment.jpg` |  | Board.tsx:489 |
-| **To do** | Battle item for a merc | The items with count, price, what they counter, the new odds |  | 22 items. KEY, with the Arsenal (pt 2879) | Board.tsx:362 |
+| Done | Who to send | The squad, the win and injury chance, the unit list on paper | `screens/quest-2-assignment.jpg` | Redone with less on it (pt 2993, E-0697) | Board.tsx:489 |
+| Done | Battle items for the squad | A panel over the unit list: the three mercs and their items, to try and swap; what only they can carry, what anyone can | `screens/quest-5-battle-items.jpg` | Accepted (pt 2993, E-0697) | Board.tsx:362 |
 | **To do** | Filling a side quest | The window over the board: who or what fits, Send, Sell, Deliver |  | A working mock exists (E-0641). KEY (pt 2879); from the mock | Fetch.tsx:63, 224 |
 | **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
 | **To do** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests; a colour woodcut (point 2941) |  |  | Map.tsx:154 |
