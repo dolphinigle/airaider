@@ -6120,3 +6120,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3081. **Background people only in the ten buildings that have them; no others (2026-12-27, the designer, on Claude's proposal of the Shrine, Contracts Office, Embassy and Port).** "all your choices are bad, makes no sense there. ok lets not add any then, nothing seems to need spectators outside of these." The ten: Colosseum, Salon, Tournament Grounds, Museum, Garden, Zoo, Tavern, Captive Market, Market, Inn. *Claude's reading:* only the Colosseum's crowd grows with the tier.
 
 3083. **The goal "Under control" says that Defiance grows with level (2026-12-27, the designer; E-0701, FT-132).** Verbatim: "under control should say defiance grows with level".
+
+3084. **The Colosseum's crowd and the straw dummies are good; each dummy wields something different (2026-12-27, the designer, on E-0691 round 32).** "ciolosseum good. straw dynnt giid," (*Claude reads:* "straw dummy good"); "but for the straw dummy / make them wield diffetn things". *Claude's reading:* with both good, the first handful of tier 1 above ground is drawn, then the designer's look before the rest.
