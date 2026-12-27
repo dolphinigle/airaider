@@ -80,6 +80,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **A gold level costs a little Prestige too, in v6 (point 3023, FT-153):** its card says so.
 
+**Morale teaches building (point 3026, the designer): needs are served by default, so "serve any need" was no step.** The same fault, a step that is done by itself, is out of the Market ("more gold earned than paid"), the thralls ("more Control than Defiance", "serve any need") and winter ("buy something") too.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
