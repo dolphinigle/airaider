@@ -52,7 +52,7 @@ Look at the concept pictures and at the trials in the frame; answer the six poin
 
 ### Round 1: eight art styles inside the blank frame, tiers 1 and 4 (D-1103 point 2884; 2026-12-27)
 
-**Page: https://claude.ai/artifact/X327uzXcrbxPqZs4SZVTsv** (waiting for the designer's pick). The real frame, twelve rooms painted behind it, style, tier and one worker switched on it, zoom from far out to one room; under it the artist's own paintings.
+**Page: https://claude.ai/artifact/X327uzXcrbxPqZs4SZVTsv** (the designer picked "Like the roofs", the sprite style: point 2890). The real frame, twelve rooms painted behind it, style, tier and one worker switched on it, zoom from far out to one room; under it the artist's own paintings.
 
 **How it was made**
 - The artist gets the finished frame with flat grey rooms, half a fort at a time, six rooms (`scaf.mjs`, 1536 x 1028: a room is 595 x 297). Stairs, rails and lanterns are left out and laid back by the page. 32 pictures kept, Codex, about 90 s each, six at once.
@@ -65,3 +65,5 @@ Look at the concept pictures and at the trials in the frame; answer the six poin
 - **From far away** (112 px a room, workers in; Haiku matches 12 names to 12 rooms, two runs a tier, `far.py`; a rough test, mistakes are often two rooms swapped), right of 48: paper theatre 33, picture book 32, hand-painted 29, anime backdrop 27, woodcut 27, big and bold 26, comic ink 22, like the roofs 17. Not measured: how good each looks close up; that is the designer's eye.
 
 **Tools:** `node scaf.mjs <frame page>`, `python3 words.py`, `./queue.sh raw/all.txt`, `python3 stand.py <pictures>`, `python3 room6.py <frame page folder> <out>`, `node shot.mjs`, `python3 far.py`. The frame page folder is the live files of the "Fort built from pieces" artifact (or E-0674 `pack4.py <out>`).
+
+**The pick (point 2890): the sprite style.** It fits the game; the blind far-off test put it last, so that test does not say what fits. Open: making it read better from far away without leaving the style.

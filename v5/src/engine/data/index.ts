@@ -88,16 +88,16 @@ export const quartersPool = (tier: number): string[] => LEDGER.quarters.pools[St
 export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'thrall'; kind: 'worker' | 'patient' | 'trainee'; note: string; anyHand?: true }
 
 /** D-0866: the Jobs every unit they admit may take, its skill held or not (one without it works at the unskilled floor): the
- *  Colosseum's Gladiator, the first Job on a battle skill (Melee), which every thrall may work. */
+ *  Colosseum's Gladiator, the first Job on a battle skill (Melee), which every merc and thrall may work (D-1103 point 2874). */
 // D-1103 point 1054 (the designer: "i tried using training ground. when i click trainer it only offers leadership mer?"): the Training Ground's
 // Trainer teaches on the skill it teaches (teacherSkill), so any merc may take the seat; its card's Leadership is only the seat's own skill
 // D-1244 (D-1103 point 1056): the Training Pit's Trainer too (it teaches what it is better at; Obedience and making a thrall need Intimidation)
 const ANY_HAND_JOBS = new Set(['Colosseum/Gladiator', 'Training Ground/Trainer', 'Training Pit/Trainer']);
 /** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Control buildings' Thrall masters (D-0428, D-1103 point 1786: a Torturer, a Punisher, an Overseer);
- *  D-0845: the Recruiter, the Trader, the Broker and the Steward; D-1068: the Captive Market's Trafficker. D-1103 point 1095: both Trainers
+ *  D-0845: the Recruiter, the Trader and the Broker (the Steward takes thralls too since D-1103 point 2874); D-1068: the Captive Market's Trafficker. D-1103 point 1095: both Trainers
  *  take a thrall too (it teaches any skill but Obedience; a captive's conversion stays a merc's). Points 1644, 1646: the Envoy and the Recruiter too.
  *  FT-109: the Broker's Hall's Handler (as the Captive Market's Trafficker). */
-const MERC_ONLY_JOBS = new Set(["Broker's Hall/Handler", 'Captive Market/Trafficker', 'Torture Chamber/Torturer', 'Pillory Hall/Punisher', 'Watchtower/Overseer', 'Contracts Office/Broker', 'Guild Hall/Steward']);
+const MERC_ONLY_JOBS = new Set(["Broker's Hall/Handler", 'Captive Market/Trafficker', 'Torture Chamber/Torturer', 'Pillory Hall/Punisher', 'Watchtower/Overseer', 'Contracts Office/Broker']);
 
 function normJob(building: string, j: JobRow): JobDef {
   const phrase = j.skill.split(';')[0]!.trim();
