@@ -6227,3 +6227,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3132. **The whole picture is painted from scratch, with only the accepted fort picture attached, never our layers (2026-12-27, the designer, on E-0700 round 19).** "no dont atach layers at all wtf... just attach the diorama or something. let it draw from scratch"
 
 3133. **The whole Taiga is version B, and it is split into three layers on Codex (2026-12-27, the designer, on E-0700 round 20).** "yes much better. do B. go"
+
+3138. **The world map is drawn in the sprite style (2026-12-27, the designer, after three whole maps side by side; E-0704).** It replaces the colour woodcut of point 2941 for the world map. The regions are now painted one at a time, one as a trial first. Verbatim: "sprite style is better. ok go ahead and try painting one region"

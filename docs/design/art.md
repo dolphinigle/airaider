@@ -40,8 +40,8 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 
 The game uses **three styles** (pt 1783). Choose by what the picture depicts, even when several kinds share a file.
 
-1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. Portraits use the splash style with a transparent background.
-2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Shaded Mini G** (pts 1797, 1802, 1923). Placeable hold decorations and quest curios share the sprite settings on transparent cut-outs (pts 233, 1804).
+1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. Portraits use the splash style with a transparent background.
+2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Shaded Mini G** (pts 1797, 1802, 1923). Placeable hold decorations and quest curios share the sprite settings on transparent cut-outs (pts 233, 1804). The world map is in this style too (pt 3138; its words: E-0704 `styles.py`).
 3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. In v6 they are colour woodcuts (pt 2582, [section 8](#8-icons-and-small-art)). Simplify each subject to read at its display size.
 
 **Illustrations use Clean Cel B** ([comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pts 1793, 1801, 1827, E-0585, E-0599). Use sharp controlled linework, hard-edged cel shadows, glossy highlights, expressive eyes and simple shapes in hair and fur. Keep the full painted setting, material detail and the light of the place, hour and weather.
