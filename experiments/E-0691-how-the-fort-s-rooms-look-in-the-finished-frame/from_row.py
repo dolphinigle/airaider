@@ -39,8 +39,8 @@ def row(b, t, below=False):
     r['wide'] = z == 'w' and p in ('L', 'BL', 'R', 'BR'); r['oval'] = (66, 72) if r['wide'] and p[-1] == 'R' else (34, 72) if r['wide'] else None; r['oval'] or r.pop('oval')
     if r['open'] == 'open field': r.update(open='field', out=True)
     r['win'] = not below and bool(re.search('window|wall of glass', r['space']+' '+r['big']))   # its windows show flat magenta, whatever lies behind the room (round 48)
-    if (b, t) == ('Port', 4): r['open'] = 'cove'   # deep under the ground, on an underground river: no sea, no sky (pts 2258, 3207)
-    if (b, t) == ('Captive Yard', 4): r.update(mood='plain, quiet and guarded', walls=r['walls'] if below else 'plain white brick and black iron')
+    if (b, t) == ('Port', 4): r['open'] = 'cove'   # a cave port: the cavern all round, sea and sky only through its mouth at the back
+    if (b, t) == ('Captive Yard', 4): r['mood'] = 'playful and easy, but guarded'   # their free hours: games and shows, never beds or care (pt 3214)
     if b == 'Prison' and t == 4: r['mood'] = 'grim, hard and secure'   # a dungeon is never luxurious (round 51)
     if far_mid(r): r['deco'][0:3:2] = 20, 93   # a table runs down the middle: the decoration stands close to the left one, clear of the chairs (round 49)
     r['folk'] = folk(b, t, below); r['mark'] = 'none' if far or p in 'AS' or r['open'] in ('sea', 'cove') or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
@@ -66,8 +66,8 @@ def fore(im, r):   # the front piece in the picture fed, over the people: plain 
         a, b = [int(v)*w//200 for v in r['fk'].split()[1:]]; f = y(87); d.rectangle([-9, f, w+9, h+9], fill=(205, 205, 205), outline=ink, width=4); [d.rectangle([q, -9, e, f], fill=(165, 165, 165), outline=ink, width=4) for q, e in ((-9, a), (b, w+9))]; [d.rectangle([a+(b-a)*k//10-5, -9, a+(b-a)*k//10+5, f], fill=(120, 120, 120), outline=ink, width=2) for k in range(1, 10)]; d.rectangle([a, f-14, b, f], fill=(120, 120, 120), outline=ink, width=2)
     else: z = {'s': 26, 'm': 36, 'h': 50, 'w': 84}[r['fz']]; q = r['where'][min(int(r['fk'][0]), len(r['where']))-1][-1]; c = z/2 if q == 'L' else 100-z/2 if q == 'R' else 50; d.rounded_rectangle([w*(c-z/2)/100, y(56), w*(c+z/2)/100, y(94)], 14, fill=(205, 205, 205), outline=ink, width=5)
 def words(x, r):   # the factions' banners are copied from a second picture, raw/pics/banners9.png (queue line: solo-x solo-x PIC:banners9)
-    if r.get('mood') == 'plain, quiet and guarded': x = x.replace('only a railing or low wall along the back', 'only the high iron fence along the back').replace('no ceiling, roof or beams in view', 'no ceiling in view')   # its shelter has a roof
-    if r.get('mood') in ('grim, hard and secure', 'plain, quiet and guarded'): x = x.replace("rich and luxurious castle", "strong castle").replace('Richly detailed. Vibrant colors.', 'Richly detailed. Clear colors.')+'Nothing here is rich: no gold, no ornament, no polish.\n'
+    if r.get('mood') == 'playful and easy, but guarded': x = x.replace('only a railing or low wall along the back', 'only the high iron fence along the back').replace('no ceiling, roof or beams in view', 'no ceiling in view').replace(' No doors.', ' No other doors.')
+    if r.get('mood') == 'grim, hard and secure': x = x.replace("rich and luxurious castle", "strong castle").replace('Richly detailed. Vibrant colors.', 'Richly detailed. Clear colors.')+'Nothing here is rich: no gold, no ornament, no polish.\n'
     return x.replace('The attached picture is only a measure.', "The second attached picture shows the nine factions' banners: copy each one's color and its mark, all nine. The first attached picture is only a measure.").replace('in the attached picture', 'in the first attached picture').replace('No text, letters or numbers, no coats of arms: banners are plain cloth.', 'No text, letters or numbers.') if 'nine factions' in r['big'] else x
 if __name__ == '__main__':
     for a in sys.argv[1:]:
