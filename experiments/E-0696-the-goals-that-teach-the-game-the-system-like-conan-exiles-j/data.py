@@ -10,6 +10,7 @@ FAM=[
 ('a','Farmland','Food, drink, cloth and medicine. It all starts with the Farm.'),
 ('i','Industry','Wood, stone, iron and everything made from them. It all starts with the Work Yard.'),
 ('m','Gold and the Market','Gold pays wages, buildings and upgrades. The Market sells you more of what you have already made once.'),
+('o','Fortune','What you win comes covered. Recruits, captives, relics and treasure chests wait on Fortune until you open them.'),
 ('r','Relics','A relic makes the one who holds it stronger. Everybody can hold one.'),
 ('x','Items','An item is used up on somebody: it heals a wound, teaches a skill, or adds a star. The Warehouse keeps them.'),
 ('c','Captives','People caught on quests. Train them and sell them, make them thralls, or win them over as mercs.'),
@@ -39,7 +40,9 @@ P=[
 
 ('p1','The first famous place','Build any Prestige building and put somebody to work there.','',['Prestige','Prestige buildings (eleven)','Build','Building tree','A new building stands','Where rooms may stand'],[],[]),
 ('p19','What makes it better','Raise the one thing in the company that makes your Prestige building better.','p1',['Unique bonus'],[],[]),
-('p2','The first prize','Reach the step of Prestige that brings a treasure chest, and open it.','p1',['Prestige menu','Small steps','Treasure chests','Fortune'],[],[]),
+('p2','The first prize','Reach the first rung of Prestige.','p1',['Prestige menu','Small steps'],[],[]),
+('o1','The first treasure chest','Open a treasure chest on Fortune.','p2',['Treasure chests','Fortune'],[],[]),
+('o2','Five at once','Open five at once.','o1',['Open up to five at once'],[],[]),
 ('p3','The second famous place','Build a second Prestige building, whose bonus fits what your company is good at.','p19',[],[],[]),
 ('p20','The Bestiary','Open a page of the Bestiary, and find something new for it.','p19',['Bestiary'],[],[]),
 ('p4','The Gate','Raise the Gate to tier II. It gives Prestige with nobody working there.','p2 i7 i9',['The Gate'],['Gate'],[]),
@@ -74,7 +77,7 @@ P=[
 ('n11','Back on their feet','Put somebody who came home hurt in a bed, until a wound is healed.','n10',['Heal the injured','Injuries'],['Infirmary'],[]),
 ('n12','A good evening','Build the Common Room and serve it.','n3 a1',['Entertainment'],['Common Room'],[]),
 
-('e1','The first recruit','Open a recruit on Fortune and let them stay.','e0 p5',['Open up to five at once','Who stays','Dismiss'],[],[]),
+('e1','The first recruit','Open a recruit on Fortune and let them stay.','e0 p5',['Who stays','Dismiss'],[],[]),
 ('e0','The right place','Open somebody’s page and give them the job that fits their best skill.','i1',["A unit's page",'Traits and attributes','Stars limit a skill'],[],[]),
 ('e2','More beds','Build another room of the Dormitory, so that four more people have a bed.','e1',['More beds','A free bed is needed'],['Dormitory'],[]),
 ('e10','More people at work','Reach a step of Prestige that raises your manpower.','e1',['Manpower ("command limit")'],[],[]),
@@ -211,3 +214,4 @@ TIP.update({'p5': 'Your first five-star recruit comes with it. Quests grow harde
 TIP.update({'p15':'It opens the Bestiary’s page of traits.','p19': 'Every Prestige building has a bonus of its own: the Garden grows with the kinds of goods you make, the Arena with the enemies you beat, the Beast Pens with Morale.', 'p20': 'Most Prestige buildings open a page of it. What you find stays there in every later game.', 'p7': 'It opens the Bestiary’s page of goods.', 'p8': 'It opens the Bestiary’s page of buildings.', 'p10': 'It opens the Bestiary’s page of places.', 'p11': 'It opens the Bestiary’s page of events.', 'p12': 'It opens the Bestiary’s pages of curios and relics.', 'p13': 'It opens the Bestiary’s page of enemies.', 'p14': 'It opens the Bestiary’s page of characters.'})
 TIP.update({'r8': 'A quick way out of debt.', 'x5': 'A quick way out of debt.'})
 TIP={k:v for k,v in TIP.items() if v}
+TIP.update({'o1':'Its color and its stars show how good it is.','o2':'Fortune opens up to five together. Four and five stars get a moment of their own.'})

@@ -5977,3 +5977,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3003. **The first Prestige path is called "Introduction to Fame" (2026-12-27, the designer, on E-0696; FT-132).** "the first famous place -> Introduction to Fame".
 
 3004. **"Introduction to Fame" ends with its third step: reach a rung (2026-12-27, the designer, on E-0696; FT-132).** "introduciotn to fame should end with step 3: reach rung X instead". *Claude's:* X is rung 1, since rung 3 ("Noticed") opens the next path's first step; the treasure chest has no goal of its own any more.
+
+3005. **Opening chests and the like is a goals family of its own (2026-12-27, the designer, on E-0696; FT-132).** "opening chests etc should be its own lane." *Claude's:* it is called Fortune, with one path, "Introduction to Fortune": open a treasure chest, a recruit, a relic, five at once, and find something of 5 stars.

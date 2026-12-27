@@ -56,6 +56,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Some paths go in any order (point 3001, the designer, "eg well prepared").** `ORDER` in `paths.py` names the 18 whose steps build on one another (*Claude's* choice); the other 24 say "In any order" on their card.
 
+**Fortune is a family of its own (point 3005, the designer: "opening chests etc should be its own lane").** Fifteen families, 43 paths; all bring 169 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
