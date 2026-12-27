@@ -57,7 +57,7 @@ Tabs: a busy week (the Jobs mock's middle company), late in the game (133 people
 
 **The designer on the painting** (point 2888): "painted one is good." **Round 6:** three engravings of this screen's own (`prompts/eng-gate`, `eng-dog`, `eng-road`; Codex, about 75 s each) replace the newspaper's; shown, waiting for the designer. When the calm and late weeks are painted, the plan sent to the artist has empty frames, or these accepted engravings, and the prompt says which.
 
-Refused (point 2889): "style is wrong", the newspaper's engraving is the newspaper's alone. **Round 7:** the same three scenes as Sepia Woodcuts, the Morale page's style (`prompts/wood-gate`, `wood-dog`, `wood-road`; about 60 s each), free on the paper without a frame.
+Refused (point 2889): "style is wrong", the newspaper's engraving is the newspaper's alone. **Round 7:** the same three scenes as Sepia Woodcuts, the Morale page's style (`prompts/wood-gate`, `wood-dog`, `wood-road`; about 60 s each), free on the paper without a frame; their ink toned to the one measured on the Morale page.
 
 ## Next
 

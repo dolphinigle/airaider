@@ -42,7 +42,7 @@ A fourth use, the **Background Woodcut**, is the faint one behind the facts, for
 | Paper | the insides stay mostly empty | nearly all of it covered |
 | Edge | stands free on the sheet, on one ground line; its outline is its edge | a full scene in a box with a thin frame |
 | Subject | few things, large and simple: people at work, a dog, casks, a cart | a whole view with a background |
-| Ink | Sepia: one light warm brown, about #AC7249 on white. Colour: dark brown lines, filled with flat matte inks (red, ochre, green, blue, violet) | one dark brown |
+| Ink | Sepia: one light warm brown; on the cream sheet its lines average #B18051 (measured on Morale), and a drawing that comes out darker or redder is toned to that. Colour: dark brown lines, filled with flat matte inks (red, ochre, green, blue, violet) | one dark brown |
 
 **Asking for one.** Attach the sample picture above of the kind you want, "take only the style", then the scene in two or three plain sentences, then these words:
 
