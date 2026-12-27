@@ -23,7 +23,7 @@ $('#ra').append(...RACES.map(r => new Option(r))); const shift = d => { const l 
 $('.pic .l').onclick = () => shift(-1); $('.pic .r').onclick = () => shift(1); $('#ra').onchange = $('#ge').onchange = () => { const r = $('#ra').value, g = $('#ge').value, l = PEOPLE.filter(p => p.race === r && p.g === g), f = l.filter(p => p.skill === best(M)); setLook((f[0] || l[0]).n); draw(); };
 $('#vo').onchange = e => { voice = e.target.value; draw(); }; $('#nm').oninput = () => { typed = true; }; document.querySelectorAll('[data-b]').forEach(b => b.onclick = () => { B = +b.dataset.b; draw(); });
 M = { skills: {}, attrs: Object.fromEntries(ATTRS.map(a => [a, 10])), traits: [] }; setLook(0); draw();
-// Rolling: three tickets. promise: the skill a companion's ticket holds; lead: the avatar's 4-star fighting skill
+// Rolling: three tickets. promise: the skill a companion's ticket holds; lead: the avatar's 4-star skill, any one
 const T = [{ t: 'You', lead: 1 }, { t: 'Companion', need: ['Cooking'] }, { t: 'Companion', need: ['Leadership'] }].map(x => ({ ...x, g: '', r: '' }));
 function open1(i) {
   const c = T[i], used = T.filter((_, j) => j !== i), l = PEOPLE.filter(p => (!c.g || p.g === c.g) && (!c.r || p.race === c.r)), free = l.filter(p => p.n !== c.p?.n && !used.some(u => u.p?.n === p.n)), one = pick([...new Set(free.map(p => p.race + p.g))]), pool = free.filter(p => p.race + p.g === one);

@@ -109,3 +109,14 @@ The designer on round 4: the row overspecified ("Behind it", "Open floor"), a ro
 - Four rooms kept, three redrawn once: tier 1 (a "big open hatch" took the eye from the furnace, and roof beams came in), tiers 3 and 4 (the hall so grand that a suit of armour was half a worker's height; tier 3 with a gallery).
 - **Learned:** the shared line "The back wall is far taller than the picture: the top edge cuts straight across its middle, well below any roof or beams" kept the beams out (four of four). "Build everything to their size, so that a suit of armor or a door is as tall as they are ... one storey, close to us, with no gallery" mended the size (tiers 3 and 4; tiers 1 and 2 were drawn without it and are right). A "big" in the space row competes with the big thing.
 - All places on open floor at tiers 1, 2 and 4; at tier 3, between two machines, the two usual workers and the decoration are, the three others overlap things.
+
+### Round 6: people the artist can read, walls with a vibe (point 2913)
+
+**Same page** (waiting for the designer). All four Smithies drawn again with one wording.
+
+- **The five white silhouettes did confuse:** a reader could not count them. Now the picture shows two plain standing people and a block for the decoration, apart from each other; it gives the size only. On tier 3, one drawing each, places on open floor went from 3 of 6 to 6 of 6.
+- **Where people stand is said in words,** a column of the row ("on the left", "in the middle, between the two machines"): with two figures and no words a barrel and an anvil took the other places (tier 1, 2 of 6 open).
+- **Walls** replaces "Back wall": colour and vibe ("deep teal planks, smoky and patched up"), "back and sides alike". The side walls take the colour wherever they show.
+- An example in a shared line gets painted: "a suit of armor ... as tall as they are" put one in the tier 1 smithy. It now names a door and a table.
+- 20 of 24 places open as drawn; four nudged in the row afterwards, 23 of 24 now (the fifth person at tier 1 overlaps an anvil's stump).
+- To watch: the smiths' sprites bring their own anvils, and the artist paints another.
