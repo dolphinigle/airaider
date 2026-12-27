@@ -18,20 +18,19 @@ import { makeBuilding } from './actions';
 import { housingCapAt } from './tree';
 import { newHold } from './hold';
 export { OPEN_SLOT, canOpen, cellKey, demolishWhy, firstSlotFor, frontier, holdOrder, moveWhy, newHold, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './hold';
-export type { BoostView } from './actions';
 export type { FedShares } from './week';
 import { dropLessons } from './training';
 import { dropLoans } from '../contracts/read';
 import { joinAccess } from './week';
 
 export { levelText } from './actions';
-export { topUpFor, applyBaseCommand, awayCost, baseChoices, unitJobChoices, boostText, boostTotals, boostView, paybackText, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, floorName, researchId, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, floorSteps, autoKeys, AUTO_WHAT, autoChoices, projectDims, relicChoices, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
+export { topUpFor, applyBaseCommand, awayCost, baseChoices, unitJobChoices, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, floorName, researchId, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, floorSteps, autoKeys, AUTO_WHAT, autoChoices, projectDims, relicChoices, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
 export { gatePrestige, goodLevel, levelCap } from './week';
 export { SHORTAGE_RULE, healFee, healFeeText, accessLock, accessView, goodAccess, hasAccess, holdNobody, joinAccess, setGoodAccess, type AccessView, isConsumed, noFed, rationItems, liftDims, recountPrestige, graceLine, graceShort, graceView, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, relicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
-export { autoFloor, autoKeyOn, autoLevel, autoNodeReady, autoOn, autoPaint, autoPrio, boostMods, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
+export { autoFloor, autoKeyOn, autoLevel, autoNodeReady, autoOn, autoPaint, autoPrio, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
 export { buildingWp, weekTiles, toggleUnits, toggleWork, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, servicePoints, staffTerror, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, ofWord, figText, type Raise } from './wp';
-export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
-export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
+export { RESEARCH_GROUPS, RESEARCH_ORDER, foldText, groupLabel, researchOutline, treeView } from './outline';
+export type { NodeView, OutlineGroup, OutlineRow, TierView } from './outline';
 export { boxRung, boxRungs, boxesPaid, type BoxRung } from './ladder';
 export { claimRungs, firstRelicRung, isMainRung, isRecruitRung, rungReward, limitAfter, manpowerAt, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsHeld, rungsPaid, rungsReached, paidAt, srcRung, prestigeTierOf, standingAt, standingOf, tierAt } from './ladder';
 export { TORTURE, CONTROL_ROOMS, builtControl, controlRoom, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, manpowerFits, manpowerOver, manpowerWarn, overWarning, workBlock, workFits, overWork, workingIds, workingManpower, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './manpower';
@@ -44,7 +43,7 @@ export type { JobWho } from './rules';
 export { LESSON_BUILDINGS, TRAINING, trainingResults, activeLessons, awayNow, canLearnHere, capNote, dropLessons, endFinishedLessons, inLesson, isTrainer, noTeacherWhy, previewOf, replacesText, teachersFor, teachingTrainers, trainerCandidates, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonSummary, lessonsFor, lessonsOf, homeJobsOf, idlesText, paceRule, studentsOf, taughtStudents, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText, type LessonPreview } from './training';
 export type { LessonStatus, TrainingResult } from './training';
 export { LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, type RecipeView } from './tree';
-export { GATE, AUTO_NODE, autoNodeName, BEDS_NODE, WINTER_NODE, bedWord, housingCapAt, CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, ESCAPE_NODE, RELIQUARY, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, buildCost, buildTier, goodValue, stallGold, hasEff, isHousing, itemDrawShare, isProduction, needItems, startItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
+export { GATE, AUTO_NODE, autoNodeName, BEDS_NODE, WINTER_NODE, bedWord, housingCapAt, CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, YARD_NAME, PRISON, DECAY_NODE, ESCAPE_NODE, RELIQUARY, autoNodeCost, baseSlots, goodsOf, buildCost, buildTier, goodValue, stallGold, hasEff, isHousing, itemDrawShare, isProduction, needItems, startItems, nodeCost, treeOf, unitWork, inputUnits, itemPoints, itemWp, rationDraw, NEED_OF } from './tree';
 export type { Cost } from './tree';
 export { MARKET, STALL_FAMILIES, familyGoods, goodFamily } from './tree';
 export { STALL_BASICS, buyGoods, buyTopUp, buyWhy, familyOpen, onStall, recordFirstMade, stallNews, stallUnlock, stallReady, tierOpen, stallCost, stallFamilies, stallGoods, stallSelling, stallTopUp, stallUnit, topUpGoodsText, type StallFamilyView, type StallTopUp, type TopUpGood } from './stall';
@@ -57,7 +56,7 @@ export function newBase(): BaseState {
   P.start.buildings.forEach(b => { buildings[b] = makeBuilding(b); });
   return {
     buildings, hold: newHold(P.start.buildings), research: [...START_RESEARCH],
-    lessons: [], prestige: { held: 0, entries: [], sources: {}, sourceDetails: {}, rungs: 0, boxes: 0, paidLog: [], grace: { left: P.prestige.grace.weeks, week: 0, on: false } }, noAccess: {}, flows: {}, output: {}, wp: {}, made: {}, goldLevelsV: 1, starved: {},
+    lessons: [], prestige: { held: 0, entries: [], sources: {}, sourceDetails: {}, rungs: 0, boxes: 0, paidLog: [], grace: { left: P.prestige.grace.weeks, week: 0, on: false } }, noAccess: {}, flows: {}, output: {}, wp: {}, made: {}, goldLevelsV: 2, starved: {},
   };
 }
 

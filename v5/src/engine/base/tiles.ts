@@ -79,14 +79,8 @@ export function tileTotals(s: GameState): { tiles: number; gold: number } {
 }
 
 /** Units of a good one full tile (1 base WP) makes: the WP's units at the good's own work (D-0302) for the tile's recipe (D-0894;
- *  absent: the good's first recipe); `eff` the building's (with the week's scale), `boost` the good's own boost Effectiveness on the same scale (D-0549). */
-export const tileYield = (good: string, eff: number, boost = 0, recipe?: string[]): number => (eff + boost) / unitWork(good, recipe);
-/** D-0549, D-1018: each good's gold-level Effectiveness at a building: pct × its levels (gold only, so never dimmed). Added to the
- *  building's Effectiveness for that good's tiles only. */
-export function boostMods(_s: GameState, b: BuildingState): Record<string, number> {
-  return Object.fromEntries(Object.entries(b.boosts ?? {}).map(([g, n]) => [g, P.base.goldBranch.pct * n]));
-}
-
+ *  absent: the good's first recipe); `eff` the building's (with the week's scale). */
+export const tileYield = (good: string, eff: number, recipe?: string[]): number => eff / unitWork(good, recipe);
 /** D-1103 point 1224: the building's own Auto tiles upgrades bought (0 none, 1 Auto tiles, 2 Auto tiles II). */
 export const autoLevel = (b: BuildingState | undefined): number => (b && isProduction(b.name) ? b.autoLv ?? 0 : 0);
 /** ... is its next one (`level`) open: the one before it bought and the building at that upgrade's tier (2, then 4)? */
@@ -113,7 +107,6 @@ export interface PlanInput {
   goods: (string | null)[]; // the painting this week
   workers: PlanWorker[];    // the workers present, in slot order
   eff: number;              // units a WP: the building's Effectiveness × Prestige efficiency × the week's Output event (goods only, D-0406)
-  boost?: Record<string, number>; // D-0549: each good's boost Effectiveness, on the same scale (× efficiency × the Output event)
   auto?: boolean;
 }
 
@@ -158,7 +151,7 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
     if (!able.length) return skip('skill');
     const rem = able.length === ws.length ? rest : able.reduce((a, o) => a + o.left, 0); // every worker qualifies: the running sum (D-0549's floats)
     if (rem <= EPS) { idle++; return { ...r, state: 'idle' }; }
-    const pf = tileYield(g, x.eff, x.boost?.[g], recipe), cap = Math.min(1, rem);
+    const pf = tileYield(g, x.eff, recipe), cap = Math.min(1, rem);
     const room = tgt == null ? Infinity : (tgt - have) / pf;
     const sh = (i: string): number => inputUnits(g, recipe, i); // the units of each input a unit draws (data/balance.json)
     const roomIn = Math.min(Infinity, ...recipe.map(i => (stock[i] ?? 0) / (pf * sh(i))));
@@ -233,7 +226,7 @@ export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'go
     if (!g) return keep(cur);
     reach++;
     const key = keyFor(g)!, recipe = tileRecipe(b.name, key) ?? [];
-    const pf = tileYield(g, x.eff, x.boost?.[g], recipe), tgt = targets[g];
+    const pf = tileYield(g, x.eff, recipe), tgt = targets[g];
     const sh = (i: string): number => inputUnits(g, recipe, i);
     const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - left(g)) / pf, ...recipe.map(i => (stock[i] ?? 0) / (pf * sh(i)))));
     let need = fill;

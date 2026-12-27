@@ -1,17 +1,17 @@
-// D-0453, D-1018: every good a production building makes has an endless gold level there (the code's "boost"), holding Prestige past +55%
-// (D-1103 point 3033); every other building with toggles has one for the building, gold alone (points 1635, 3025); Research holds every purchase.
+// Gold levels (D-0491, D-1018, D-1103 points 3056, 3057): one a building with toggles, production too; Research holds every purchase.
 // D-0455: the slot of an unlimited Job costs no Prestige. The text UI's Research outline and its views, the outline's read helpers (D-0462).
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { playIt } from './play';
-import { P, boostCost, boostMods, boostPct, boostGoods, boostTotals, boostView, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView, upkeep } from '../src/engine';
+import { P, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView, upkeep } from '../src/engine';
 import { applyBaseCommand, isPlaceNode, makeBuilding, runHomeWork, unitWork } from '../src/engine/base';
+import { goldLevelView } from '../src/engine/base/actions';
 import { activeNodes, applyEff, buildingModParts, buildingMods, sumMods } from '../src/engine/base/rules';
-import { hasGoldBranch } from '../src/engine/base/tree';
+import { goldLevelCost, hasGoldBranch } from '../src/engine/base/tree';
 import { mendSave } from '../src/engine/text/ai';
 import { BUILDINGS, GOODS } from '../src/engine/data';
 import type { BaseCommand, Choice, GameEvent, GameState } from '../src/engine/types';
 import { openByName, renderScreen, textChoices } from '../src/cli/screen';
-import { HABITS, autoPick } from '../src/cli/policy';
+import { autoPick } from '../src/cli/policy';
 import { roomyHold } from './unlock-helpers';
 
 function run(s: GameState, cmd: BaseCommand): GameEvent[] {
@@ -48,156 +48,82 @@ function made(s: GameState): Record<string, Record<string, number>> {
 // T4."). The tests below exercise a level's mechanics on tier-1 buildings, so the gate is lowered for this file; the first test is the gate's.
 const FROM_TIER = P.base.goldBranch.fromTier;
 describe('gold levels open only in tier 4', () => {
-  it('a building below tier 4 offers no gold level, on a good or on the building; at tier 4 both are offered, +10% a level, the first of a good at P.base.goldBranch.baseGold', () => {
+  it('a building below tier 4 offers none; at tier 4 production and the rest both do, +10% a level', () => {
     expect(FROM_TIER).toBe(4);
     P.base.goldBranch.fromTier = FROM_TIER; // this test alone runs at the real gate
     expect(P.base.goldBranch.pct).toBeCloseTo(0.1); // D-1023
     const s = base();
     s.base.prestige.held = 1e6;
-    const gold = (x: GameState): string[] => allBuys(x).filter(c => c.cmd.t === 'boost' || c.cmd.t === 'goldLevel').map(c => c.id);
-    expect(gold(s)).toEqual([]);
-    expect(boostView(s).filter(v => v.building === 'Work Yard').every(v => v.blocked === 'opens at T4')).toBe(true);
+    const gold = (): string[] => allBuys(s).filter(c => c.cmd.t === 'goldLevel').map(c => (c.cmd as { building: string }).building).sort();
+    expect(gold()).toEqual([]);
     const ev: GameEvent[] = [];
-    applyBaseCommand(s, { t: 'boost', building: 'Work Yard', good: 'wood' }, ev);
-    applyBaseCommand(s, { t: 'goldLevel', building: 'Library' }, ev);
+    for (const building of ['Work Yard', 'Library']) applyBaseCommand(s, { t: 'goldLevel', building }, ev);
     expect(ev.filter(e => e.t === 'error')).toHaveLength(2);
     for (const name of ['Work Yard', 'Library']) { const b = s.base.buildings[name]!; Object.assign(b.nodes, { t2: 1, t3: 1, t4: 1 }); b.tier = 4; }
-    expect(gold(s).length).toBeGreaterThanOrEqual(2);
-    expect(boostCost('Work Yard', 'wood', 0).gold).toBe(P.base.goldBranch.baseGold);
-    expect(boostCost('Work Yard', 'wood', 1).gold).toBe(Math.round(P.base.goldBranch.baseGold * P.base.goldBranch.growth));
-    run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
-    run(s, { t: 'goldLevel', building: 'Library' });
+    expect(gold()).toEqual(['Library', 'Work Yard']);
     P.base.goldBranch.fromTier = 1;
   });
 });
 beforeAll(() => { P.base.goldBranch.fromTier = 1; });
 afterAll(() => { P.base.goldBranch.fromTier = FROM_TIER; });
 
-describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +10% Effectiveness', () => {
-  it('cost gold, compounding a level, never goods, with no cap; no Prestige up to +55% (6 levels), then one T4 upgrade\'s, half of it more a level (point 3033)', () => {
-    const first = P.prestige.purchase[3]!, step = Math.round(first / 2);
-    for (let k = 0; k < 40; k++) {
-      const c = boostCost('Work Yard', 'wood', k);
-      expect(c.gold).toBe(Math.round(P.base.goldBranch.baseGold * P.base.goldBranch.growth ** k));
-      expect(c.prestige).toBe(k < 6 ? 0 : first + step * (k - 6));
-      expect(boostCost('Embassy', 'wood', k).prestige).toBe(0); // no production building here (point 1635)
-      expect(c.wp).toBe(0); expect(c.materials).toEqual([]);
-    }
-    const s = base();
-    s.gold = 1e9;
-    const inUse = prestigeInUse(s), entries = s.base.prestige.entries.length, gold0 = s.gold;
-    for (let k = 0; k < 6; k++) run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
-    expect(s.base.buildings['Work Yard']!.boosts).toEqual({ wood: 6 });
-    const t = boostTotals(s);
-    expect(t.copies).toBe(6);
-    expect(gold0 - s.gold).toBe(t.gold);
-    expect(prestigeInUse(s)).toBe(inUse); // up to +55%: no Prestige held
-    expect(s.base.prestige.entries).toHaveLength(entries);
-    const mods = (): number => buildingMods(s, s.base.buildings['Work Yard']!, activeNodes(s, s.base.buildings['Work Yard']!), 0), before = mods();
-    expect(boostMods(s, s.base.buildings['Work Yard']!).wood).toBeCloseTo(6 * P.base.goldBranch.pct);
-    expect(boostView(s).find(v => v.good === 'wood')!.factor).toBeCloseTo(boostPct(6));
-    s.base.prestige.held = inUse + first - 1; // one short of the seventh's
-    expect(boostView(s).find(v => v.good === 'wood')!.blocked).toMatch(/^short of Prestige/);
-    s.base.prestige.held = 1e6;
-    for (let k = 0; k < 2; k++) run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
-    expect(prestigeInUse(s) - inUse).toBe(first + first + step);
-    expect(s.base.prestige.entries.at(-1)).toMatchObject({ kind: 'level', building: 'Work Yard', node: 'wood#8', cost: first + step });
-    expect(boostMods(s, s.base.buildings['Work Yard']!).wood).toBeCloseTo(8 * P.base.goldBranch.pct);
-    expect(mods()).toBeCloseTo(before, 9); // the entry adds nothing to the whole building
-    expect(upkeep(s)[0]).toMatchObject({ name: 'Work Yard: wood, gold level 8', cost: first + step });
+describe('D-1103 points 3056, 3057: one gold level a building, production too, at the designer\'s prices' , () => {
+  it('100, 200, 300, 400, 500, then 1000 + 10 Prestige, 2000 + 20, 4000 + 30, ... at production; the same gold and no Prestige elsewhere', () => {
+    const at = (b: string): number[][] => Array.from({ length: 10 }, (_, k) => { const c = goldLevelCost(b, k); expect(c.wp).toBe(0); expect(c.materials).toEqual([]); return [c.gold, c.prestige]; });
+    const gold = [100, 200, 300, 400, 500, 1000, 2000, 4000, 8000, 16000];
+    for (const b of ['Farm', 'Work Yard', 'Smithy']) expect(at(b)).toEqual(gold.map((g, k) => [g, Math.max(0, k - 4) * 10]));
+    for (const b of ['Library', 'Mess Hall', 'Training Pit', 'Embassy']) expect(at(b)).toEqual(gold.map(g => [g, 0]));
+    expect(P.base.goldBranch.free * P.base.goldBranch.pct).toBeCloseTo(0.5);
   });
 
-  it('point 3033: a save from before the new prices gets the gold back once, loses the levels of a building without toggles, and holds the Prestige past +55%', () => {
-    const s = base(), old = (n: number): number => Array.from({ length: n }, (_, k) => Math.round(1085 * 1.5 ** k)).reduce((a, x) => a + x, 0), now = (n: number, f: number): number => Array.from({ length: n }, (_, k) => Math.round(f * 1.5 ** k)).reduce((a, x) => a + x, 0);
-    delete s.base.goldLevelsV;
-    s.base.buildings['Work Yard']!.boosts = { wood: 7 };
-    s.base.buildings.Library!.goldLevels = 2;
-    s.base.buildings['War Room'] ??= makeBuilding('War Room'); s.base.buildings['War Room']!.goldLevels = 1;
-    s.base.prestige.entries.push({ id: 'x', kind: 'level', building: 'War Room', node: 'level#1', label: '', cost: 0, disabled: false, eff: 1, week: 1 });
-    const g = P.base.goldBranch, gold = s.gold, use = prestigeInUse(s);
-    mendSave(s);
-    const want = gold + old(7) - now(7, g.baseGold) + old(2) - now(2, g.buildingGold) + old(1);
-    expect(s.gold).toBe(want);
-    expect(prestigeInUse(s) - use).toBe(P.prestige.purchase[3]);
-    expect(s.base.buildings['War Room']!.goldLevels).toBeUndefined();
-    expect(s.base.prestige.entries.some(e => e.building === 'War Room' && e.kind === 'level')).toBe(false);
-    mendSave(s);
-    expect(s.gold).toBe(want);
-  });
-
-  it('point 3025: a building without toggles has no gold levels', () => {
-    const has = Object.keys(BUILDINGS).filter(b => hasGoldBranch(b) || boostGoods(b).length);
-    for (const b of has) expect(treeOf(b).some(n => n.kind === 'toggle'), b).toBe(true);
-    for (const b of ['Inn', 'Captive Market', 'War Room', 'Contracts Office', 'Reliquary']) expect(has, b).not.toContain(b);
-    for (const b of ['Library', 'Mess Hall', 'Dormitory', 'Training Pit', 'Farm', 'Embassy']) expect(has, b).toContain(b);
-  });
-
-  it('add their Effectiveness to that good\'s tiles only: the building\'s WP and the other goods\' tiles stay', () => {
+  it('raises every good the building makes; past the free levels it holds Prestige and is refused without it', () => {
     const s = base(), wy = s.base.buildings['Work Yard']!;
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     wy.tiles = ['wood', 'water', 'wood', 'water'];
     const before = made(s)['Work Yard']!, t0 = JSON.parse(JSON.stringify(s)) as GameState;
     runHomeWork(t0, [], []);
-    const E = t0.base.wp['Work Yard']!.eff;
-    for (let k = 0; k < 3; k++) run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
-    const after = made(s)['Work Yard']!, t1 = JSON.parse(JSON.stringify(s)) as GameState;
-    runHomeWork(t1, [], []);
-    expect(after.wood).toBeCloseTo((before.wood! * (E + 3 * P.base.goldBranch.pct)) / E);
-    expect(after.water).toBeCloseTo(before.water!);
-    expect(t1.base.output['Work Yard']).toBeCloseTo(t0.base.output['Work Yard']!); // the building's work points are untouched
+    const E = t0.base.wp['Work Yard']!.eff, use = prestigeInUse(s), gold = s.gold;
+    for (let k = 0; k < 5; k++) run(s, { t: 'goldLevel', building: 'Work Yard' });
+    expect(gold - s.gold).toBe(1500);
+    expect(prestigeInUse(s)).toBe(use);
+    const after = made(s)['Work Yard']!;
+    for (const g of ['wood', 'water']) expect(after[g]).toBeCloseTo((before[g]! * (E + 0.5)) / E);
+    s.base.prestige.held = use + 9;
+    expect(goldLevelView(s).find(v => v.building === 'Work Yard')!.blocked).toMatch(/^short of Prestige/);
+    s.base.prestige.held = 1e6;
+    for (let k = 0; k < 2; k++) run(s, { t: 'goldLevel', building: 'Work Yard' });
+    expect(prestigeInUse(s) - use).toBe(30);
+    expect(upkeep(s)[0]).toMatchObject({ name: 'Work Yard: gold level 7', cost: 20 });
   });
 
-  it('are never dimmed: a Prestige shortfall leaves them whole', () => {
-    const s = base(), wy = s.base.buildings['Work Yard']!;
-    for (let k = 0; k < 2; k++) run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
-    s.base.prestige.held = 0;
-    applyEff(s);
-    expect(boostMods(s, wy).wood).toBeCloseTo(2 * P.base.goldBranch.pct);
+  it('a save from before is mended once: a good\'s levels and those of a building without toggles are paid back whole, the others the difference', () => {
+    const sum = (n: number, f: (k: number) => number): number => Array.from({ length: n }, (_, k) => f(k)).reduce((a, x) => a + x, 0), old = (k: number): number => Math.round(1085 * 1.5 ** k);
+    const make = (v?: number): GameState => {
+      const s = base();
+      if (v) s.base.goldLevelsV = v; else delete s.base.goldLevelsV;
+      s.base.buildings['Work Yard']!.boosts = { wood: 7 };
+      s.base.buildings.Library!.goldLevels = 2;
+      s.base.prestige.entries.push({ id: 'y', kind: 'level', building: 'Work Yard', node: 'wood#7', label: '', cost: 49, disabled: false, eff: 1, week: 1 });
+      return s;
+    };
+    const s = make(), gold = s.gold, use = prestigeInUse(s);
+    s.base.buildings['War Room'] ??= makeBuilding('War Room'); s.base.buildings['War Room']!.goldLevels = 1;
+    s.base.prestige.entries.push({ id: 'x', kind: 'level', building: 'War Room', node: 'level#1', label: '', cost: 0, disabled: false, eff: 1, week: 1 });
+    for (let k = 0; k < 2; k++) mendSave(s); // the second changes nothing
+    expect(s.gold).toBe(gold + sum(7, old) + sum(2, old) - 300 + old(0));
+    expect(use - prestigeInUse(s)).toBe(49);
+    expect(s.base.buildings['Work Yard']!.boosts).toBeUndefined();
+    expect(s.base.buildings['War Room']!.goldLevels).toBeUndefined();
+    expect(s.base.prestige.entries.some(e => ['War Room', 'Work Yard'].includes(e.building) && e.kind === 'level')).toBe(false);
+    const u = make(1), g1 = u.gold; // saved while a good's levels cost 10 gold
+    mendSave(u);
+    expect(u.gold).toBe(g1 + 10 + 15 + 23 + 34 + 51 + 76 + 114);
+    expect(u.base.buildings.Library!.goldLevels).toBe(2);
   });
 
-  it('is offered only for a good the building makes now, only once the Library stands, and only with the gold', () => {
-    const s = newGame({ seed: 2 });
-    s.phase = 'plan';
-    s.gold = 1e5;
-    expect(boostView(s).every(v => v.blocked === 'build a Prestige building first')).toBe(true); // D-1136 (D-1103 point 557): any Prestige building opens it
-    expect(allBuys(s).some(c => c.cmd.t === 'boost')).toBe(false);
-    run(s, { t: 'build', building: 'Library' });
-    s.base.prestige.held = 100;
-    expect(boostView(s).filter(v => v.building === 'Work Yard').map(v => v.good)).toEqual(['wood']); // water is a yield: not before it is bought
-    expect(boostGoods('Work Yard')).toContain('water');
-    run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
-    expect(boostView(s).filter(v => v.building === 'Work Yard').map(v => v.good)).toEqual(['wood', 'water']);
-    s.gold = P.base.goldBranch.baseGold - 1;
-    expect(boostView(s).find(v => v.good === 'wood')!.blocked).toMatch(/^short of gold/);
-    const ev: GameEvent[] = [];
-    applyBaseCommand(s, { t: 'boost', building: 'Work Yard', good: 'wood' }, ev);
-    expect(ev.some(e => e.t === 'error')).toBe(true);
-    expect(boostGoods('Library')).toEqual([]); // a Prestige building makes no goods
-  });
-
-  it('previews the cost, the output now and next and the payback from last week\'s tile plan', () => {
-    const s = base(), wy = s.base.buildings['Work Yard']!;
-    wy.tiles = ['wood', 'wood', 'wood'];
-    runHomeWork(s, [], []);
-    const units = s.base.made['Work Yard']!.wood!, E = s.base.wp['Work Yard']!.eff;
-    const c = allBuys(s).find(x => x.cmd.t === 'boost' && (x.cmd as { good: string }).good === 'wood')!;
-    expect(c.id).toMatch(/^bo\d+g1$/);
-    expect(c.preview).toMatchObject({ gold: boostCost('Work Yard', 'wood', 0).gold, prestige: 0, copies: 0, factor: 0, next: boostPct(1) });
-    const gain = (units * P.base.goldBranch.pct) / E * unitWork('wood') * P.base.wpToGold; // wood's own work a unit (D-1103 point 977: a T1 unit, no longer 1 WP)
-    expect(c.preview!.payback).toBeCloseTo(boostCost('Work Yard', 'wood', 0).gold / gain, 0);
-  });
-
-  it('caps the gain where last week\'s make-until target or inputs, not the work, stopped the good', () => {
-    const s = base(), wy = s.base.buildings['Work Yard']!;
-    wy.tiles = ['wood', 'wood', 'wood'];
-    wy.targets = { wood: s.stock.wood! + 0.5 }; // the target stops it after half a unit, work left over
-    runHomeWork(s, [], []);
-    const v = boostView(s).find(x => x.good === 'wood')!;
-    expect(v.made).toBeCloseTo(0.5, 1);
-    expect(v).toMatchObject({ capped: true, payback: null, nextMade: v.made });
-    const c = allBuys(s).find(x => x.cmd.t === 'boost' && (x.cmd as { good: string }).good === 'wood')!;
-    expect(c.preview!.payback).toBeNull(); // the auto-player's boostAct skips it
-    expect(c.label).toMatch(/make-until target or inputs, not WP/);
+  it('point 3025: a building without toggles has none, every other has one', () => {
+    for (const b of Object.keys(BUILDINGS)) expect(hasGoldBranch(b), b).toBe(treeOf(b).some(n => n.kind === 'toggle'));
+    for (const b of ['Inn', 'Captive Market', 'War Room', 'Contracts Office', 'Reliquary', 'Prison']) expect(hasGoldBranch(b), b).toBe(false);
   });
 
   it('a building card links to its own upgrade screen (D-1192; the text UI\'s `do research` from the card)', () => {
@@ -207,41 +133,32 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +10%
     expect(c?.id).toBe('research');
     const t = step(s, c!.cmd).state;
     expect(t.screen).toMatchObject({ name: 'research', id: 'Work Yard' });
-    expect(textChoices(t).some(x => x.cmd.t === 'boost')).toBe(true);
+    expect(textChoices(t).some(x => x.cmd.t === 'goldLevel')).toBe(true);
   });
 
-  it('is deterministic: the same buys and week give the same state', () => {
-    const go = (): string => {
-      const s = base(3);
-      for (let k = 0; k < 4; k++) run(s, { t: 'boost', building: 'Work Yard', good: 'wood' });
-      runHomeWork(s, [], []);
-      return JSON.stringify(s);
-    };
-    expect(go()).toBe(go());
-  });
 });
 
-describe('D-0453, D-1192: each building\'s own screen holds its purchases (choice ids ru and bo)', () => {
-  it('lists every buyable tree node of every built building and every boost, with unique ids, each accepted on its own screen', () => {
+describe('D-0453, D-1192: each building\'s own screen holds its purchases (choice ids ru and gb)', () => {
+  it('lists every buyable tree node of every built building and every gold level, with unique ids, each accepted on its own screen', () => {
     const s = base();
     for (const b of ['Farm', 'Mess Hall', 'Workshop']) { run(s, { t: 'build', building: b }); }
     run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
     const cs = allBuys(s), r = (c: Choice): GameState => on(s, (c.cmd as { building: string }).building);
     expect(new Set(cs.map(c => c.id)).size).toBe(cs.length);
-    const buys = cs.filter(c => c.cmd.t === 'buy'), boosts = cs.filter(c => c.cmd.t === 'boost');
+    const buys = cs.filter(c => c.cmd.t === 'buy'), levels = cs.filter(c => c.cmd.t === 'goldLevel');
     expect(buys.every(c => /^ru\d+n\d+$/.test(c.id))).toBe(true);
-    expect(boosts.every(c => /^bo\d+g\d+$/.test(c.id))).toBe(true);
+    expect(levels.every(c => /^gb\d+$/.test(c.id))).toBe(true);
     for (const b of ['Farm', 'Mess Hall', 'Workshop', 'Work Yard']) expect(buys.some(c => (c.cmd as { building: string }).building === b), b).toBe(true);
-    expect(boosts.map(c => (c.cmd as { good: string }).good).sort()).toEqual(['planks', 'vegetables', 'water', 'wood']); // the Workshop starts with planks (D-1103 point 752; was rope, point 330)
-    for (const c of [...buys, ...boosts]) expect(step(r(c), c.cmd).events.filter(e => e.t === 'error'), c.id).toEqual([]);
+    expect(levels.map(c => (c.cmd as { building: string }).building).sort()).toEqual(expect.arrayContaining(['Farm', 'Library', 'Mess Hall', 'Work Yard', 'Workshop']));
+    for (const c of [...buys, ...levels]) expect(step(r(c), c.cmd).events.filter(e => e.t === 'error'), c.id).toEqual([]);
     // the ids stay put as things are bought
-    const after = step(r(boosts[0]!), boosts[0]!.cmd).state;
-    expect(choices(after).find(c => sameGood(c, boosts[0]!))?.id).toBe(boosts[0]!.id);
+    const after = step(r(levels[0]!), levels[0]!.cmd).state;
+    expect(choices(after).find(c => sameGood(c, levels[0]!))?.id).toBe(levels[0]!.id);
   });
 });
 const sameGood = (a: { cmd: unknown }, b: { cmd: unknown }): boolean => JSON.stringify(a.cmd) === JSON.stringify(b.cmd);
 
-describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gold alone, on every other building with toggles', () => {
+describe('D-0491, D-1018: no Effectiveness node; a gold level on every building with toggles', () => {
   it('no tree holds an Effectiveness node, and buy ids keep its retired place (ru<b>n2 is still the second step)', () => {
     for (const b of Object.keys(BUILDINGS)) expect(treeOf(b).some(n => n.id === 'eff'), b).toBe(false);
     const s = base();
@@ -253,21 +170,21 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     const s = base(), lib = s.base.buildings.Library!, n = s.base.prestige.entries.length, g = P.base.goldBranch;
     const c0 = allBuys(s).find(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Library')!;
     expect(c0.id).toMatch(/^gb\d+$/);
-    expect(c0.preview).toMatchObject({ gold: g.buildingGold, prestige: 0 });
-    expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && ['Farm', 'Work Yard', 'Prison'].includes(c.cmd.building))).toBe(false); // D-1136: the Dormitory (Quarters' building) has gold levels now
+    expect(c0.preview).toMatchObject({ gold: 100, prestige: 0 });
+    expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && ['Prison', 'Gate'].includes(c.cmd.building))).toBe(false); // D-1136: the Dormitory (Quarters' building) has gold levels now
     // D-1103 point 1189: the level spends Prestige, so the Library's unique bonus (Prestige spent) moves too; the gold levels' own part here
     const own = (): number => sumMods(buildingModParts(s, lib, activeNodes(s, lib), 0).filter(p => p.label !== 'Unique bonus'));
     const before = own(), gold = s.gold, inUse = prestigeInUse(s);
     run(s, { t: 'goldLevel', building: 'Library' });
     expect(lib.goldLevels).toBe(1);
-    expect(s.gold).toBe(gold - g.buildingGold);
+    expect(s.gold).toBe(gold - 100);
     expect(s.base.prestige.entries).toHaveLength(n + 1);
     expect(s.base.prestige.entries.at(-1)).toMatchObject({ kind: 'level', building: 'Library', cost: 0 });
     expect(prestigeInUse(s) - inUse).toBe(0);
     expect(own()).toBeCloseTo(before + g.pct, 9);
     const g2 = s.gold, u2 = prestigeInUse(s);
     run(s, { t: 'goldLevel', building: 'Library' });
-    expect(g2 - s.gold).toBe(Math.round(g.buildingGold * g.growth));
+    expect(g2 - s.gold).toBe(200);
     expect(prestigeInUse(s) - u2).toBe(0);
     // D-1103 point 1635: nor does any other building's
     run(s, { t: 'build', building: 'Mess Hall' });
@@ -406,7 +323,7 @@ describe('the Research outline (D-0462, engine read helpers)', () => {
   });
 });
 
-describe('the auto-player sinks spare gold into production gold levels (D-0453, D-1018)', () => {
+describe('the auto-player plays on with gold levels open', () => {
   playIt('keeps every pick legal over 20 weeks on seed 8', () => {
     let s = newGame({ seed: 8 }), guard = 0;
     while (s.week <= 20 && guard++ < 20000) {
@@ -415,23 +332,5 @@ describe('the auto-player sinks spare gold into production gold levels (D-0453, 
       expect(r.events.filter(e => e.t === 'error'), `${c.id} week ${s.week}`).toEqual([]);
       s = r.state;
     }
-  }, 120_000);
-  playIt('buys a gold level with gold to spare once last week\'s tiles were bound by the work', () => {
-    let s = base();
-    s.gold = 1e9;
-    s.base.buildings['Work Yard']!.tiles = ['wood', 'wood', 'wood'];
-    s.base.buildings['Work Yard']!.targets = { wood: 1e6 };
-    runHomeWork(s, [], []);
-    let bought = false;
-    const pb = HABITS.boostPaybackWeeks;
-    HABITS.boostPaybackWeeks = 1e9; // one laborer's wood pays a 400 g boost back in centuries: the habit's payback is not the point here
-    for (let k = 0; k < 3000 && !bought && s.phase === 'plan'; k++) {
-      const c = autoPick(s, choices(s))!;
-      if (c.cmd.t === 'endWeek') break;
-      bought = c.cmd.t === 'boost';
-      s = step(s, c.cmd).state;
-    }
-    HABITS.boostPaybackWeeks = pb;
-    expect(bought).toBe(true);
   }, 120_000);
 });

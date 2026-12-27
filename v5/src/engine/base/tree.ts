@@ -162,7 +162,7 @@ function slotTiers(building: string, j: JobDef, max: number): number[] {
  * - housing: tier steps (no effectiveness), the repeatable room/cell (D-0300, D-0318; D-1179: no room or cell relic node);
  * - others: tier steps t2–t4 (each opens its tier's upgrades and adds a tier step's effectiveness), one repeatable slot node per Job,
  *   then each card yield/toggle/special at its tier and the supplies nodes (D-1023; D-1079: no tier-1 step, the T2 step is bought in T1). D-0491: no Effectiveness node (its choice-id place is retired, actions.ts
- *   buyId); the gold-only repeatable branch lives outside the tree (boosts on production buildings, gold levels elsewhere).
+ *   buyId); the gold-only repeatable branch lives outside the tree (the gold levels).
  */
 const TREES = new Map<string, NodeDef[]>();
 /** The tree, built once per building (data only; callers treat it as read-only). */
@@ -432,43 +432,27 @@ function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
   }
 }
 
-// ------------------------------------------------------------ production gold levels (the code's "boosts"; D-0453, D-1018; base.md "Gold levels")
-
-const BOOST_GOODS = new Map<string, string[]>();
-/**
- * D-0453: every good a production building can make (its starting goods, then its yields in tree order), each with its own endless
- * gold level there (D-1018). Data only, built once (callers treat it as read-only); a level is offered only while the good is unlocked
- * (week.ts unlockedGoods). The place in this list is the level's choice id number (bo<building>g<n>).
- */
-export function boostGoods(name: string): string[] {
-  let g = BOOST_GOODS.get(name);
+const GOODS_OF = new Map<string, string[]>();
+/** Every good a production building can make (its starting goods, then its yields in tree order; the Embassy's favours). Data only, built once. */
+export function goodsOf(name: string): string[] {
+  let g = GOODS_OF.get(name);
   if (!g) {
-    g = name === EMBASSY ? [...FAVOUR_KEYS] : isProduction(name) ? [...new Set([...(BUILDINGS[name]?.base.goods ?? []), ...treeOf(name).filter(n => n.kind === 'yield').map(n => n.good!)])] : []; // D-1122: a gold level per faction lobbied
-    BOOST_GOODS.set(name, g);
+    g = name === EMBASSY ? [...FAVOUR_KEYS] : isProduction(name) ? [...new Set([...(BUILDINGS[name]?.base.goods ?? []), ...treeOf(name).filter(n => n.kind === 'yield').map(n => n.good!)])] : [];
+    GOODS_OF.set(name, g);
   }
   return g;
 }
-/** D-0549, D-1018, D-1023: a good's gold-level Effectiveness at a building after `copies` levels: pct a level (never dimmed: gold only). */
-export const boostPct = (copies: number): number => P.base.goldBranch.pct * Math.max(0, copies);
-/** D-1103 point 3033 (the designer: "make it so the first 55% effectiveness from gold cost no prestige, and only start costing prestige from
- *  that point"): the Prestige a gatherer's or workshop's next level of a good holds: none until the good's levels give P.base.goldBranch.freePct
- *  (6 levels), then one tier-4 upgrade's, each next half of it more. The Embassy's hold none (point 1635). */
-export function boostPrestige(building: string, copies: number): number {
-  const g = P.base.goldBranch, free = Math.ceil(g.freePct / g.pct - 1e-9), first = P.prestige.purchase[3]!;
-  return costsPrestige(building) && copies >= free ? first + Math.round(first / 2) * (copies - free) : 0;
-}
-/** D-0549, D-1018: a production good's next gold level: its own first price (a good is a small part of a building's work), ×growth a level, and boostPrestige; never goods; no cap. */
-export const boostCost = (building: string, good: string, copies: number): Cost => ({ ...goldLevelCost(copies, P.base.goldBranch.baseGold), prestige: boostPrestige(building, copies), tier: GOODS[good]?.tier ?? 1 });
 
-// ------------------------------------------------------------ gold levels elsewhere (D-0491, D-1018)
+// ------------------------------------------------------------ gold levels (D-0491, D-1018; base.md "Gold levels")
 
-/** D-0491, D-1018: a building with one gold level for the whole building: neither production (its gold levels are per good) nor housing (no effectiveness). */
-export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && hasEff(name) && treeOf(name).some(n => n.kind === 'toggle') && name !== P.inventory.building && name !== P.items.building && name !== MARKET; // D-1103 point 3025 (the designer: "gold levels should NOT be availble for all buildings without toggles"): the Inn, Captive Market, War Room, Contracts Office and Reliquary have none; point 1294: the Market has only its tier steps; D-0968: the Warehouse has no output for a gold level to raise; D-0978: nor the Arsenal
-/** D-0491, D-1018: the next gold level's cost (one system): gold alone (its first price, P.base.goldBranch.buildingGold unless given, each next
- *  ×growth); never goods, and never Prestige (D-1103 point 1635). */
-export function goldLevelCost(levels: number, first = P.base.goldBranch.buildingGold): Cost {
-  const g = P.base.goldBranch;
-  return { prestige: 0, gold: Math.round(first * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], tier: g.fromTier };
+/** D-1103 point 3056: a building with toggles has one endless gold level, +pct to its whole Effectiveness, production like the rest (no good has its own any more). */
+export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && hasEff(name) && treeOf(name).some(n => n.kind === 'toggle') && name !== P.inventory.building && name !== P.items.building && name !== MARKET; // D-1103 point 3025 (the designer: "gold levels should NOT be availble for all buildings without toggles"): the Inn, Captive Market, War Room, Contracts Office and Reliquary have none; point 1294: the Market has only its tier steps; D-0968: the Warehouse has no output for a gold level to raise; D-0978: nor the Arsenal
+/** The next gold level's cost (D-1103 point 3057, the designer: "for price put: 100, 200, 300, 400, 500, 1000 + 10 p, 2000 + 20p, 4000 + 30p, etc"):
+ *  gold by P.base.goldBranch.gold, then ×growth a level; at a gatherer or workshop (point 1635) each level past the free ones also holds
+ *  Prestige, prestigeStep more a level. Never goods. */
+export function goldLevelCost(name: string, levels: number): Cost {
+  const g = P.base.goldBranch, k = Math.max(0, levels), last = g.gold.length - 1;
+  return { prestige: costsPrestige(name) ? g.prestigeStep * Math.max(0, k + 1 - g.free) : 0, gold: k <= last ? g.gold[k]! : Math.round(g.gold[last]! * Math.pow(g.growth, k - last)), wp: 0, materials: [], tier: g.fromTier };
 }
 /** The cap on a building's gold levels at its tier: a Prestige building P.base.goldBranch.prestigeCap a named step it stands at
  *  (Build the first; the brief's settled lean, so endless gold never buys endless Prestige, D-0453); null: no cap. */

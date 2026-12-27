@@ -94,7 +94,7 @@ describe('each building\'s own screen, from the build menu (D-1192)', () => {
     s = step(s, choices(s).find(x => x.id === researchId(B))!.cmd).state;
     const cs = choices(s), nodes = treeNodes(buildingTree(s, B));
     expect(cs.some(c => c.cmd.t === 'buy' && c.cmd.building === B)).toBe(true);
-    expect(cs.every(c => (c.cmd.t !== 'buy' && c.cmd.t !== 'boost' && c.cmd.t !== 'goldLevel') || (c.cmd as { building: string }).building === B)).toBe(true); // its own buys only
+    expect(cs.every(c => (c.cmd.t !== 'buy' && c.cmd.t !== 'goldLevel') || (c.cmd as { building: string }).building === B)).toBe(true); // its own buys only
     for (const n of nodes.filter(x => x.state === 'ready')) expect(cs.find(c => c.id === n.choice)?.cmd).toEqual(n.cmd);
     expect(cs.some(c => c.cmd.t === 'disable')).toBe(false); // D-1103 point 1291: no Disable
     const card = step(s, cs.find(c => c.id === 'card')!.cmd).state;

@@ -16,18 +16,22 @@ export const T = {
   // the relics' cut freed at Lv 16 / 21 (D-1237) moved here, so EFF holds (was two at 35, three at 45). D-1179 had moved the building relic's
   // half here too (27.5 / 40 / 52.5), undone by D-1103 point 711
   TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 },      // toggles, NET, the designer's 25 / 70 / 135 (one at 25, two at 35, three at 45; D-1023, D-1024); D-1103 point 1348 undid D-1238's move of the relics' cut here (37.5 / 50 a toggle)
-  RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },       // D-1237 (BT-025): a typical held relic's mods, an average over every merc, never the ideal relic (was 5 / 20 / 45)
-  RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },  // D-1237 (the designer: "probably change to 5, 15, 30"; "lower the end game relic eff target to 30"): the relics' share (R72)
+  RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.35 },      // D-1103 point 3056 (the designer: "put the 5% share back to relics"): 35 at Lv 21, was 30; D-1237 (BT-025): a typical held relic's mods, an average over every merc, never the ideal relic (was 5 / 20 / 45)
+  RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.35 },  // D-1103 point 3056: 35 at Lv 21; D-1237 (the designer: "probably change to 5, 15, 30"; "lower the end game relic eff target to 30"): the relics' share (R72)
   // D-1103 point 1189: a Prestige building's gold levels give up P.prestige.bonusEff / 2 (0.15 at Lv 21, ramped as this row) to its unique
   // bonus, so its row holds (derive.mjs presBonus); production buildings keep this row whole
-  // D-1103 point 3034 (the designer: "decrease gold cost of the first few levels of gold level and the upgrade costs or osmething"): the
+  // D-1103 point 3057 (the designer: "for price put: 100, 200, 300, 400, 500, 1000 + 10 p, 2000 + 20p, 4000 + 30p, etc"; "from 1000 the gold
+  // doubles each time, the prestige increase linearly"): a building's gold levels' prices; past the list x GOLD_LEVEL_GROWTH; at production
+  // each level past the row's own (GOLD_LEVELS) holds GOLD_LEVEL_PRESTIGE more
+  GOLD_LEVEL_GOLD: [100, 200, 300, 400, 500, 1000], GOLD_LEVEL_PRESTIGE: 10,
+  // D-1103 points 3034, 3057 (the designer: "decrease gold cost of the first few levels of gold level and the upgrade costs or osmething"): the
   // share of a T4 upgrade's gold part left for the gold levels, so T4's gold pays for the row's levels too (Claude's number)
-  GOLD_LEVEL_SHARE: 0.25,
-  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.55 },                   // gold levels, T4 only, +10% each: the designer's 30 + the points the steps (10, they stop at T4's 30, D-1079) and the relics' cut (15, D-1237) freed, the designer (2026-12-10, D-1103 point 1348): "Eff split: the freed point shoukd mobe to the T21 gold lebels. At low level just make thr eff total lower and well rebalance bazed on that"; was 40 (D-1100 point 17, Claude's)
+  GOLD_LEVEL_SHARE: 0.35,
+  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.5 },                    // D-1103 point 3056 (the designer: "change it to 50%. put the 5% share back to relics"): 50, was 55; gold levels, T4 only, +10% each: the designer's 30 + the points the steps (10, they stop at T4's 30, D-1079) and the relics' cut (15, D-1237) freed, the designer (2026-12-10, D-1103 point 1348): "Eff split: the freed point shoukd mobe to the T21 gold lebels. At low level just make thr eff total lower and well rebalance bazed on that"; was 40 (D-1100 point 17, Claude's)
   TOGGLE_NET: [0.25, 0.35, 0.45],  // the designer's (D-1024); D-1103 point 1348 undid D-1238's [0.25, 0.375, 0.5]
                              // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net (D-1103 point 711: unchanged by D-1179)
   TOGGLE_SHOWN: 2,
-  GOLD_LEVEL_PCT: 0.1, GOLD_LEVEL_GROWTH: 1.5,               // D-1023; "increase exponentially"
+  GOLD_LEVEL_PCT: 0.1, GOLD_LEVEL_GROWTH: 2,                 // D-1023; the growth past GOLD_LEVEL_GOLD's list: D-1103 point 3057 (was 1.5)
   // D-1167 (D-1103 point 671, the designer: "change skill requirement for T2 goods to be 3, for T3 goods to be 6, and for T4 goods to be 10"):
   // a good's Job skill gate by its tier (T1 none); the designer's numbers, replacing D-1164's tier-before peaks (6, 11, 16)
   SKILL_GATE: [1, 3, 6, 10],

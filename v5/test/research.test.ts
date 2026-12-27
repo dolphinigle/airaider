@@ -92,11 +92,11 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     expect(find(buildingTree(s, 'Tavern'), 'toggle:Woodenware').line).toBe('+2 base Drink a merc · woodenware lasts'); // D-0872: woodenware left Food, a durable in Drink
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
     expect(find(farm, 'yield:flax').line).toBe('also grows flax · Needs Nature 2') // D-0552: a gated good says so;
-    expect(find(farm, 'gold:vegetables').line).toMatch(/^\+10% vegetables effectiveness a level/);
-    expect(find(farm, 'gold:vegetables')).toMatchObject({ state: 'locked', gate: 'after Great Estate' }); // gold levels open only in tier 4: after the top step
+    expect(find(farm, 'goldlv')).toMatchObject({ state: 'locked', gate: 'after Great Estate', cmd: { t: 'goldLevel', building: 'Farm' } }); // gold levels open only in tier 4: after the top step
+    expect(find(farm, 'goldlv').line).toMatch(/^\+10% .*a level/);
     expect(find(mess, 'goldlv')).toMatchObject({ name: 'Hearty Portions', line: '+10% Food effectiveness a level', branch: 'gold', cmd: { t: 'goldLevel', building: 'Mess Hall' } });
     expect(find(buildingTree(s, 'Library'), 'goldlv')).toMatchObject({ name: 'Gilded Shelves', line: '+10% Prestige effectiveness a level · up to Lv 5 at Library', max: 5 });
-    expect(treeNodes(farm).some(n => n.key === 'goldlv')).toBe(false); // production: one gold card per good instead
+    expect(treeNodes(farm).filter(n => n.branch === 'gold').map(n => n.key)).toContain('goldlv');
     expect(treeNodes(buildingTree(s, 'Dormitory')).some(n => n.branch === 'gold')).toBe(false);
     for (const b of LANE_BUILDINGS) expect(treeNodes(buildingTree(s, b)).some(n => n.key === 'eff'), b).toBe(false); // D-0491
     expect(find(buildingTree(s, 'Library'), 't2').line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Prestige effectiveness · opens Oil Lamps`); // D-0666: no ◆ by itself
@@ -195,8 +195,7 @@ describe('no source, and a goods building at its make-until target', () => {
     const t = { ...s };
     expect(atTarget(t, 'Farm', 'vegetables')).toBe(true);
     expect(keyValue(t, 'Farm', 'vegetables')).toBeCloseTo(free, 6);
-    const g = treeNodes(buildingTree(t, 'Farm')).find(n => n.key === 'gold:vegetables')!;
-    expect(g.line).not.toMatch(/: 0 → 0 /);
+    const g = treeNodes(buildingTree(t, 'Farm')).find(n => n.key === 'goldlv')!;
     const p = previewBuy(t, g);
     expect(p.key.after).toBeGreaterThan(p.key.before);
   });

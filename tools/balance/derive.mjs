@@ -1465,22 +1465,14 @@ function deriveOnce(C) {
         backlogAtPeak: W.at(-1).backlog };
     }
     D.walk2 = D.walks[2]; }
-  // D-1103 point 3034: the gold levels' price. The row counts GOLD_LEVELS on every production good the company makes at Lv 21 (its needs',
-  // the Prestige, Morale and production toggles' goods, and all their inputs) and that less the unique bonus's half on every Prestige
-  // building. A level's gold grows x GOLD_LEVEL_GROWTH, so n levels cost first x (g^n - 1) / (g - 1) (between two whole levels, their mix). A
-  // building's first level costs a good's x the goods a production building makes. `first` is the most that the gold T4's walkthrough has
-  // left after its upgrades covers at every level's start (Lv 18 to 21; Lv 17 opens T4 and buys its own during it), in whole gold; the walkthrough then pays them.
-  { const made = new Set(), t = tierOf(T.MAX_LEVEL), take = g => { if (made.has(g)) return; const sp = splitOf(g, true); if (!sp) return; made.add(g); for (const [i] of sp.ins) take(i); };
-    const prodT = C.buildings.filter(b => b.production && b.name !== 'Embassy').flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0]).map(n => n.consumes[0]));
-    for (const g of [...needItemsAll.map(i => i.goods[0]), ...prestigeToggles(t), ...moraleToggles(t), ...prodT]) take(g);
-    const makers = new Set([...made].map(g => splitOf(g, true).b)).size, nPres = C.buildings.filter(b => b.prestige && b.jobs.length).length, g = T.GOLD_LEVEL_GROWTH, geo = n => (g ** n - 1) / (g - 1);
-    const cum = x => { const n = x / T.GOLD_LEVEL_PCT, k = Math.floor(n + 1e-9); return geo(k) + (n - k) * (geo(k + 1) - geo(k)); }, per = made.size / makers;
-    const units = L => (L <= T.TIER_START[3] ? 0 : 1) * (made.size * cum(smooth(T.GOLD_LEVELS, L)) + nPres * per * cum(smooth(T.GOLD_LEVELS, L) - presBonus(L))), W = D.walks[4], left = L => W.find(w => w.L === L).goldStart;
-    const caps = W.filter(w => units(w.L) > 1e-9).map(w => ({ L: w.L, left: left(w.L), units: units(w.L), first: left(w.L) / units(w.L) }));
-    const first = Math.floor(Math.min(...caps.map(x => x.first))), building = Math.round(first * per);
-    D.goldLevel = { first, building, growth: g, goods: made.size, makers, buildings: nPres, caps, levels: made.size * (T.GOLD_LEVELS[T.MAX_LEVEL] / T.GOLD_LEVEL_PCT) + nPres * ((T.GOLD_LEVELS[T.MAX_LEVEL] - PBH) / T.GOLD_LEVEL_PCT), cost: first * units(T.MAX_LEVEL), row: Array.from({ length: 6 }, (_, k) => Math.round(first * g ** k)), bRow: Array.from({ length: 6 }, (_, k) => Math.round(building * g ** k)) };
-    if (!(first >= 1)) bad('R20', `T4's gold after its upgrades pays no gold level (${r2(Math.min(...caps.map(x => x.first)))} a first level)`, 'GOLD_LEVEL_SHARE');
-    for (const w of W) { w.goldLevels = first * (units(Math.min(T.MAX_LEVEL, w.L + 1)) - units(w.L)); w.goldStart -= first * units(w.L); w.goldEnd -= first * units(Math.min(T.MAX_LEVEL, w.L + 1)); }
+  // D-1103 points 3056, 3057: the gold levels, one a building, at the designer's prices. The row counts GOLD_LEVELS at every production building
+  // and that less the unique bonus's half at every Prestige building; between two whole levels, their mix. T4's walkthrough buys them from the
+  // gold its upgrades leave (GOLD_LEVEL_SHARE), a level's by its end (Lv 17 opens T4 and buys its own during it)
+  { const nProd = C.buildings.filter(b => b.production && b.name !== 'Embassy').length, nPres = C.buildings.filter(b => b.prestige && b.jobs.length).length, G0 = T.GOLD_LEVEL_GOLD, W = D.walks[4];
+    const price = k => (k < G0.length ? G0[k] : G0.at(-1) * T.GOLD_LEVEL_GROWTH ** (k - G0.length + 1)), cum = x => { const n = x / T.GOLD_LEVEL_PCT, k = Math.floor(n + 1e-9); let v = 0; for (let i = 0; i < k; i++) v += price(i); return v + (n - k) * price(k); };
+    const cost = L => (L <= T.TIER_START[3] ? 0 : nProd * cum(smooth(T.GOLD_LEVELS, L)) + nPres * cum(smooth(T.GOLD_LEVELS, L) - presBonus(L))), n = x => x / T.GOLD_LEVEL_PCT, top = T.GOLD_LEVELS[T.MAX_LEVEL], free = Math.round(n(top));
+    D.goldLevel = { prices: G0, growth: T.GOLD_LEVEL_GROWTH, free, prestigeStep: T.GOLD_LEVEL_PRESTIGE, nProd, nPres, levels: nProd * n(top) + nPres * n(top - PBH), cost: cost(T.MAX_LEVEL) };
+    for (const w of W) { const a = cost(w.L), z = cost(Math.min(T.MAX_LEVEL, w.L + 1)); w.goldLevels = z - a; w.goldStart -= a; w.goldEnd -= z; }
     D.walkHalves[4].goldAtPeak = W.at(-1).goldEnd; }
   // R40's check: in use never over held (the gate), and at each tier's peak (the jump level the hold is read at) the waiting purchases are
   // bought: at most one purchase's Prestige still waits

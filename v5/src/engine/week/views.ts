@@ -19,7 +19,7 @@ import { loanedOut } from '../contracts/read';
 import { askCap, brokerBonus, hallWork, openRequests, payRule, requestAskText } from '../contracts';
 import { arsenalE, unlockedItems } from '../quest/items';
 import { needFree } from '../events/read';
-import { AUTO_NEXT, autoFloor, autoKeyOn, autoOn, autoPrio, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
+import { AUTO_NEXT, autoFloor, autoKeyOn, autoOn, autoPrio, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BATTLE_ITEMS, BUILDINGS, DREADS, GOODS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
 import { controlNow, controlView, setControlProjector, builtControl, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
 import { standingAt, standingOf, tierAt } from '../base/ladder';
@@ -533,13 +533,13 @@ export function tileView(s: GameState, name: string): TileView | null {
   const jobs = jobsOf(name), wi = jobs.findIndex(j => j.kind === 'worker'), skill = jobs[wi]?.skill ?? null;
   const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => !p.gone.has(id)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m);
   const lv = (m: Merc): number => (skill ? Math.round(skillLevel(m, skill as SkillName) * 10) / 10 : 0), best = Math.max(0, ...present.map(lv));
-  const eff = w.eff * goodsMult(s, name), mods = boostMods(s, b), cells = plan.tiles.map((r, i) => tileCell(r, i, b, skill, best));
+  const eff = w.eff * goodsMult(s, name), cells = plan.tiles.map((r, i) => tileCell(r, i, b, skill, best));
   const inputsOf = (xs: string[]): TilePick['inputs'] => [...new Set(xs)].map(x => ({ good: x, icon: goodGlyph(x), have: s.stock[x] ?? 0 }));
   const goods = unlockedGoods(s, b).map((g): TileGood => {
     const gate = tileGate(name, g), gateText = gate > 1 && skill ? `${skill} ${gate}` : null, met = gate <= 1 || best + 1e-9 >= gate;
     const picks = keysCheapFirst(name, g).map((key): TilePick => {
       const rc = tileRecipe(name, key) ?? [];
-      return { key, good: g, label: tileLabel(key), icon: goodGlyph(g), perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * goodsMult(s, name), rc), tiles: plan.tiles.filter(x => x.key === key).length,
+      return { key, good: g, label: tileLabel(key), icon: goodGlyph(g), perTile: tileYield(g, eff, rc), tiles: plan.tiles.filter(x => x.key === key).length,
         ratio: rc.length ? `${rc.map(x => `${figText(inputUnits(g, rc, x))} ${x}`).join(' + ')} → 1 ${g}` : null, inputs: inputsOf(rc), gate, gateText, met, on: autoKeyOn(b, key) }; // E-0363: each input at its share
     });
     return {

@@ -14,7 +14,7 @@ import { activeNodes, activeSlots, activeTier, buildingModParts, hasWorkerJob, j
 import { NEED_OF, TOGGLE_LIFT, goodValue, isDread, hasEff, isHousing, isPrestigeBuilding, isProduction, itemPoints, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
 import { biomeMult } from '../world/map';
-import { autoOn, autoPaint, boostMods, planTiles, type PlanWorker } from './tiles';
+import { autoOn, autoPaint, planTiles, type PlanWorker } from './tiles';
 
 const EPS = 1e-9;
 
@@ -77,11 +77,10 @@ function projectedRun(s: GameState, b: BuildingState, act: Record<string, number
  *  the five gatherers (D-1125, world/map.ts biomeMult). The tile plan, the week's tiles and the Building card's tiles read it. */
 export const goodsMult = (s: GameState, name: string): number => outputMult(s, name) * biomeMult(s, name);
 
-/** D-0549: a production building's tile plan at Effectiveness E (with the week's Prestige efficiency, Output event, biome and boosts). */
+/** D-0549: a production building's tile plan at Effectiveness E (with the week's Prestige efficiency, Output event, biome). */
 function tilePlan(s: GameState, b: BuildingState, st: Staff, E: number): TilePlan {
   const workers = planWorkers(st, b.name), scale = b.eff * goodsMult(s, b.name), eff = E * scale, auto = autoOn(s, b);
-  const boost = Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale]));
-  const ap = auto ? autoPaint(s, b, { workers, eff, boost }) : null, plan = planTiles(s, b, { goods: ap ? ap.tiles : b.tiles, workers, eff, boost, auto }); // D-0549: Auto paints, then the same plan
+  const ap = auto ? autoPaint(s, b, { workers, eff }) : null, plan = planTiles(s, b, { goods: ap ? ap.tiles : b.tiles, workers, eff, auto }); // D-0549: Auto paints, then the same plan
   return ap && Object.keys(ap.wanted).length ? { ...plan, wanted: ap.wanted } : plan; // D-1103 point 1571: what Auto passed over for a short input
 }
 
@@ -231,9 +230,9 @@ export const raisesText = (rs: readonly Raise[]): string => rs.map(raiseText).jo
  * read it: training's awayNow), against the stock now: the workers, the units a WP (Effectiveness × efficiency × the Output event)
  * and the plan buildingWp runs. The auto-player and the Auto previews read it; the week runs the same plan at the building's turn.
  */
-export function weekTiles(s: GameState, name: string, ctx: WpCtx = wpCtx(s, awayNow(s))): { workers: PlanWorker[]; eff: number; boost: Record<string, number>; plan: TilePlan | undefined } {
+export function weekTiles(s: GameState, name: string, ctx: WpCtx = wpCtx(s, awayNow(s))): { workers: PlanWorker[]; eff: number; plan: TilePlan | undefined } {
   const b = s.base.buildings[name];
-  if (!b || !isProduction(name)) return { workers: [], eff: 0, boost: {}, plan: undefined };
-  const st = staffOf(s, b, ctx), w = buildingWp(s, name, { ctx, staff: st }), scale = b.eff * goodsMult(s, name);
-  return { workers: planWorkers(st, name), eff: w.eff * goodsMult(s, name), boost: Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale])), plan: w.tiles };
+  if (!b || !isProduction(name)) return { workers: [], eff: 0, plan: undefined };
+  const st = staffOf(s, b, ctx), w = buildingWp(s, name, { ctx, staff: st });
+  return { workers: planWorkers(st, name), eff: w.eff * goodsMult(s, name), plan: w.tiles };
 }

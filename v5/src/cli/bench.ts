@@ -9,7 +9,7 @@
 // in the main checkout, keyed by that commit's v5 tree hash and the args, so an experiment's main baseline is free after its
 // first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
-import { RARITY, xpBar, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, boostPct, boostTotals, decayLevels, tileTotals, choices, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW } from '../engine/index';
+import { RARITY, xpBar, BEDS_NODE, DECAY_NODE, FOOD_GOODS, P, RATION_GOOD, activeNodes, decayLevels, tileTotals, choices, hasAccess, isHalt, maxHp, medicineOut, needServing, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, servedItems, step, unitStar, wage, workW } from '../engine/index';
 import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '../engine/types';
 import { BASIC_NEEDS, BUILDINGS, DREADS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, goodLevel, workerWp } from '../engine/base';
@@ -88,8 +88,6 @@ interface WeekSeen {
   madeGoods: string[];     // D-0552: the goods home work made this week
   unusedWp: number;
   rawWp: number;
-  boosts: number;          // D-0453, D-1018: production gold levels bought so far (cumulative) and the gold they cost (the gold sink)
-  boostGold: number;
   starUps: number;         // D-0474 (BT-012): Skill Star-ups bought so far (cumulative) and the gold they cost
   starUpGold: number;
   atGate: number;          // D-0512: the share of mercs under the top level whose level is the one their Morale supports (no slack: Morale is the next level's gate)
@@ -122,7 +120,6 @@ function spendCat(s: GameState, cmd: Command): string {
     case 'build': return 'builds';
     case 'buy': return cmd.node === DECAY_NODE ? 'vaults' : cmd.node === BEDS_NODE ? 'unlocks' : 'upgrades';
     case 'goldLevel': return 'goldLevels';
-    case 'boost': return 'boosts';
     case 'buyTile': return 'tiles';
     case 'research': return 'research';
     case 'buyGoods': return 'mktGoods'; // D-1138: the stall sells goods only
@@ -130,7 +127,7 @@ function spendCat(s: GameState, cmd: Command): string {
     default: return 'other';
   }
 }
-const SPEND = ['wages', 'builds', 'upgrades', 'unlocks', 'goldLevels', 'boosts', 'tiles', 'research', 'mktGoods', 'tickets', 'premiums', 'vaults', 'heal', 'starUps', 'other', 'decay'];
+const SPEND = ['wages', 'builds', 'upgrades', 'unlocks', 'goldLevels', 'tiles', 'research', 'mktGoods', 'tickets', 'premiums', 'vaults', 'heal', 'starUps', 'other', 'decay'];
 /**
  * E-0353: a merc's basket as the engine sets it for the week to come (week.ts baskets and draws, without Need Drain,
  * Need Met Free or a short good's share): WP of goods a week (each goods item's share x its tier's budget, D-0791) and item points.
@@ -388,7 +385,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const decayWp = Object.entries(dec?.goods ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const last8 = [...seen.slice(-7).map(x => x.goldIn), goldIn];
       seen.push({ spine: spineSeen, man: manSeen(s), spend, incomeAvg: last8.reduce((a, x) => a + x, 0) / last8.length, tix, mkt: !s.base.buildings.Market ? 0 : (s.base.output.Market ?? 0) > 0 ? 2 : 1, roles, top, decayGold: dec?.gold ?? 0, decayWp, vaults: decayLevels(s), injuries,
-        gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, homeMorale, boughtMorale, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+        gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), starUps: units.starUps, starUpGold: units.gold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, homeMorale, boughtMorale, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0; odds = {}; world = null; spend = {}; tix = [0, 0, 0, 0]; injuries = 0; boughtMorale = 0;
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
@@ -457,18 +454,6 @@ function rationsTable(runs: SeedRun[]): string {
     `weeks out (median a seed): ${Object.values(RATION_GOOD).map(g => `${g} ${med(x => x.out[g] ?? 0)}`).join(', ')} · no medicine ${med(x => x.medOut)} wk · unhealed ${med(x => x.unhealed)} wk`,
     `squad HP at quest start: ${starts.length ? `${pct(median(starts))} median, under 90% in ${pct(starts.filter(v => v < 0.9).length / starts.length)} of ${starts.length} runs` : '-'} · quests won ${pct(sum(x => x.wins) / Math.max(1, sum(x => x.quests)))} (${sum(x => x.wins)}/${sum(x => x.quests)}), with a wounded goer ${pct(sum(x => x.woundedWins) / Math.max(1, sum(x => x.woundedStarts)))} (${sum(x => x.woundedWins)}/${sum(x => x.woundedStarts)})`,
   ].join('\n');
-}
-
-/**
- * D-0453, D-1018 (BT-005, BT-008): the production gold levels as the gold sink, per seed: levels bought, the gold they cost against all
- * gold spent at home, the first level's week, and each good's level bonus at the end (good@building +pct), so the balancer sees the sink.
- */
-function boostsTable(runs: SeedRun[]): string {
-  return runs.map(r => {
-    const t = boostTotals(r.final), spent = r.weeks.reduce((a, w) => a + w.goldSpent, 0), first = r.weeks.find(w => w.boosts > 0)?.week;
-    const mult = Object.values(r.final.base.buildings).flatMap(b => Object.entries(b.boosts ?? {}).map(([g, n]) => `${g}@${b.name} +${Math.round(boostPct(n) * 100)}%`));
-    return `seed ${r.seed}: ${t.copies} gold levels, ${t.gold} g (${pct(t.gold / Math.max(1, spent))} of gold spent at home) · first week ${first ?? '-'} · end factors ${mult.join(', ') || 'none'}`;
-  }).join('\n');
 }
 
 /**
@@ -561,7 +546,7 @@ function trackTable(runs: SeedRun[], weeks: number): string {
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],
     ['relics', w => w.log.relicsPlaced], ['placed', w => w.placed],
     ['pens', w => w.log.pens ?? 0], ['cXP', w => w.pens.xp], ['cSold', w => w.pens.sold], ['cBuy', w => w.pens.buyer], ['cUp', w => w.pens.upgraded], ['cWin', w => w.pens.wonOver], ['cBack', w => w.pens.toPens], ['cGold', w => w.pens.soldGold + w.pens.buyerGold - w.pens.boughtGold],
-    ['rungs', w => w.rungs], ['boosts', w => w.boosts], ['boostG', w => w.boostGold], ['stUp', w => w.starUps], ['stUpG', w => w.starUpGold],
+    ['rungs', w => w.rungs], ['stUp', w => w.starUps], ['stUpG', w => w.starUpGold],
     ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
     ['goldWk', w => w.log.gold / Math.max(1, w.incomeAvg)], // E-0353: gold held in weeks of income (gold in, mean of the last 8 weeks)
   ];
@@ -698,7 +683,7 @@ function pressureTable(runs: SeedRun[], weeks: number): string {
  *  D-0524 (E-0180): and the tuning targets' inputs: at the Morale gate (at), fighters Morale-walled (fw), Job hands and need-chain hands (h, nh),
  *  hungry mercs (hu), wages (wg), gold at the week's end (gold), the goal (gl: 0 none, 1 met, 2 short not of gold, 3 short of gold), starters alive (st), mercs (m).
  *  D-0546 (E-0194): the mercs carrying each unmet-need penalty (un), and the weeks of the Food and Drink leaves (left).
- *  D-0549: gold spent at home (sp), tile and boost gold so far (tg, bg), the production work no tile took and the workers' (uw, rw), the gold wall's depth (gg).
+ *  D-0549: gold spent at home (sp), tile gold so far (tg), the production work no tile took and the workers' (uw, rw), the gold wall's depth (gg).
  *  D-0662: treatment fees paid (tr). */
 function dumpRuns(runs: SeedRun[], file: string): void {
   writeFileSync(file, JSON.stringify(runs.map(r => ({
@@ -707,7 +692,7 @@ function dumpRuns(runs: SeedRun[], file: string): void {
     weeks: r.weeks.map(w => ({ w: w.week, o: Object.fromEntries(Object.entries(w.odds).map(([d, x]) => [d, x!.win])), q: w.log.quest?.difficulty ?? null, out: w.log.quest?.outcome ?? null, g: w.gold.quest, r: w.rungs, med: w.world?.med ?? null, band: w.world?.band ?? null,
       at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, mh: w.moraleHands, mo: Math.round(w.log.moraleAvg * 100) / 100, hu: w.hungry, wg: w.log.wages, tr: w.log.treatment ?? 0, gold: w.log.gold,
       gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
-      sp: w.goldSpent, tg: w.tileGold, bg: w.boostGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null,
+      sp: w.goldSpent, tg: w.tileGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null,
       sc: w.spend, tx: w.tix, mk2: w.mkt, dg: w.decayGold, dw: Math.round(w.decayWp * 100) / 100, hw: Math.round(w.homeWp * 100) / 100, hm: Math.round(w.homeMorale * 100) / 100, bm: Math.round(w.boughtMorale * 100) / 100, /* E-0357, E-0363 */ va: w.vaults, inj: w.injuries, sr: w.spine, /* E-0368 */
       gu: Math.round(w.gateUnused * 100) / 100, mk: w.madeGoods, mp: [w.man.used, w.man.limit, +w.man.full, +w.man.blocked, w.man.thralls, w.man.masters], /* E-0355 */ gs: w.goal?.short.includes('goods') ? { l: w.goal.label, m: w.goal.materials ?? [] } : null })),
   }))));
@@ -855,7 +840,6 @@ function report(runs: SeedRun[], weeks: number): void {
   console.log('\nRations (D-0449 to D-0452):');
   console.log(rationsTable(runs));
   console.log('\nProduction gold levels (D-0453, D-1018: the gold sink, BT-005, BT-008):');
-  console.log(boostsTable(runs));
   console.log('\nUnits are grown, not replaced (D-0468, BT-012; Skill Star-up, D-0474):');
   console.log(unitsTable(runs));
   console.log('\nManpower (D-0813, D-0815; Thrall masters D-0812 point 3):');

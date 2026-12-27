@@ -68,7 +68,7 @@ export function checkRules(D, C, ops) {
   for (const [L, e] of Object.entries(EF)) if (!near(EFF(+L), e)) bad('R16', `Lv ${L}: target Effectiveness ${EFF(+L)}, the designer's ${e}`, 'EFF');
   T.TIER_PEAK.forEach((L, i) => { const want = D.eff.tierStep * Math.min(i + 1, 3); if (!near(smooth(T.STEPS, L), want)) bad('R17', `Lv ${L}: tier steps ${smooth(T.STEPS, L)}, the steps bought by the peak give ${want}`, 'STEPS'); });
   // the designer's split (D-1103 point 711: the relics' share is the unit's relic, which carries it whole; the toggles unchanged)
-  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.15, 0], 21: [0.3, 1.35, 0.3, 0.55] }; // D-1103 point 1348: the designer's toggles 25 / 70 / 135, the relics 5 / 15 / 30 (D-1237), the freed points to Lv 21's gold levels
+  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.15, 0], 21: [0.3, 1.35, 0.35, 0.5] }; // D-1103 point 1348: the designer's toggles 25 / 70 / 135, the relics 5 / 15 / 35 (D-1237; point 3056: 5 of the gold levels' 55 back to them), the freed points to Lv 21's gold levels
   for (const [L, v] of Object.entries(SRC)) if ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].some((x, i) => !near(smooth(x, +L), v[i], 1e-9))) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
   // D-1103 point 1189 ("the 15% addition is only added for T4 in the core balancing table -- subtract it from the "repeatable upgrade"
   // contribution"): a Prestige building's split beside it, the unique bonus's half (P.prestige.bonusEff / 2) at Lv 21 only, out of its gold levels
@@ -88,7 +88,7 @@ export function checkRules(D, C, ops) {
       for (const [d, has] of [['production', b => PROD.has(b)], ['Prestige', b => PRES.includes(b)]]) { const x = ts.filter(t => has(t.building)); if (x.length > 1) bad('R127', `${g} is the toggle good of ${x.length} ${d} buildings (${x.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); }
       if (ts.length > 2) bad('R127', `${g} is in ${ts.length} toggles (${ts.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); } }
   // R20: gold levels
-  if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 5.5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, 55% by Lv 21 (the designer\'s 30 + the freed 25, D-1103 point 1348)', 'GOLD_LEVELS');
+  if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 2 || !eqJ(T.GOLD_LEVEL_GOLD, [100, 200, 300, 400, 500, 1000]) || T.GOLD_LEVEL_PRESTIGE !== 10 || !near(T.GOLD_LEVELS[21], 5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, the designer\'s prices, 50% by Lv 21 (D-1103 points 3056, 3057)', 'GOLD_LEVELS');
   // D-1103 point 3034: the walkthrough pays the row's gold levels: never under 0 gold at a T4 level's start or end
   for (const w of D.walks[4]) if (w.goldStart < -1 || w.goldEnd < -1) bad('R20', `Lv ${w.L}: the gold levels take the gold to ${Math.round(Math.min(w.goldStart, w.goldEnd))}`, 'GOLD_LEVEL_SHARE');
   // D-1103 point 1189: a Prestige building's gold levels (less its unique bonus's half) are T4 only too, and never under 0
