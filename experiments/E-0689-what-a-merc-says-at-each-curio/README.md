@@ -2,13 +2,15 @@
 id: E-0689
 title: What a merc says at each curio
 date: 2026-12-27
-status: running
+status: planned
 type: lab
 question: Can every archetype have its own two lines at every curio, spoken to the person when the curio is one?
 verdict:
 decisions: [D-1103]
 commit:
 ---
+
+**Waits (point 2881): the designer keeps the archetype's one generic curio line (E-0684) for now. Start this only on their word.**
 
 ## Question
 

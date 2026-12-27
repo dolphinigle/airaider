@@ -65,7 +65,7 @@ function draw(){
  const L=S.map(s=>[s.k,s.t,lines(s)]),m=Math.max(...L.map(x=>x[2]));
  $('bars').innerHTML=L.map(x=>`<a href="#${x[0]}"><span>${e(x[1])}</span><i style="width:${x[2]/m*100}%"></i><b>${f(x[2])}</b></a>`).join('');
 }
-$('onep').textContent='Three lines for each comment, five for Prestige. Their own lines are written for each of 46 skills and fighting styles. Every line is split by gender. Whenever the game gets a new comment, every archetype gets its lines for it.';
+$('onep').textContent='Three lines for each comment. Their own lines are written for each of 46 skills and fighting styles. Every line is split by gender. Whenever the game gets a new comment, every archetype gets its lines for it.';
 const v=i=>{document.body.dataset.v=i;for(const k of[3,4,5])$('v'+k).setAttribute('aria-pressed',k===i)};for(const k of[3,4,5])$('v'+k).onclick=()=>v(k);
 
 // the trial's lines
