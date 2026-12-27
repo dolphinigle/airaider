@@ -12,11 +12,12 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NOW: tiers 1 and 2 are drawn, above and below ground (points 3108, 3114, 3123, 3128, 3136, 3146); three rooms drawn again wait for the designer's look
+## NOW: tiers 1 and 2 are drawn and accepted, above and below ground (point 3149); the first six of tier 3 wait for the designer's look
 
-Drawn: all 101 rooms of tier 1 and all 53 of tier 2 above ground (accepted, point 3136), and **all 48 of tier 2 below ground** (the designer: three faults, "rest is good", point 3146; those three are drawn again, round 44), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
-1. What they say of the Woodshop, the Herbalist and the Thrall Mess of tier 2 below ground.
-2. Tiers 3 and 4. First run `sametiers.py` (a building's eight rows side by side) and change the rows it names: many tier 3 and 4 rows still share their main thing above and below ground. The Gates of tiers 3 and 4 still have the old picture with a road.
+On top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
+1. What they name in the six: fix the row, then draw anew.
+2. The rest of tier 3 (`raw/pics/solo-<slug>.png` says what exists; the Gate of tier 3 still has the old picture with a road). Its rows are read and changed (round 45).
+3. Tier 4: first `sametiers.py` and `same.py`, as in round 45.
 
 **How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing, two tiers of one building that look alike, a counter whose foot ends above the people's feet, a hall that looks like a street, a beast that could simply step out.
 
@@ -320,6 +321,12 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 45: tier 3's rows, the first six drawn (point 3149)
+
+- **Rows first:** over forty of tier 3's 101 rows changed: the same main thing above and below ground (Fountain Garden, War Room, Relic Room, Embassy, Workshop, Tavern, Atelier and more), or in two buildings of the tier (`same.py`); long tables with benches moved to the back; the Tiled Wash House's flood drawn back to a pool along the back; the pickle jars out. **Kept alike on purpose:** the Captive Market, the Prison, the pillories, the Apothecary's counter: they say which building it is.
+- **`from_row.py`:** the Colosseum's crowd is now always bearded men, grown women with their hair up and orcs.
+- **Drawn:** Mess Hall, Training Ground, Zoo 3; Colosseum, Bathhouse, Embassy 3 below. No faults in the checks.
 
 ### Round 44: three rooms of tier 2 below ground again (point 3146)
 

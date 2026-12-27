@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Elf blood-mage assistant thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy elf blood mage who speaks softly and shelters behind drifting petals of crimson light.",
+  "personality": "shy, gentle, attentive, soft-spoken",
+  "expression": "a bashful sidelong glance with a light blush and a small, closed-lipped smile",
+  "face": "a fine-boned, ageless adult elf face with pale, cool skin, pointed ears whose tips peek out through her hair, high cheekbones, a long oval jaw, a slender straight nose and soft rose-pink lips; wine-red hair in soft loose curls to the shoulders, a long fringe falling over one eye; silver-grey eyes under dark wine-red lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; smooth, pale, cool-toned skin over bare shoulders, elegant collarbones and a long neck",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder knitted dress",
+  "clothes": "a faded mulberry dress of thick ribbed wool knit, its wide folded neckline worn off both shoulders and leaving the collarbones and upper back bare, overlong sleeves loose to the knuckles with frayed cuffs, the body softly fitted to the waist and hips, the mid-thigh hem unravelling into loose threads; opaque ash-white wool stockings darned at the knees with soot-black yarn, and scuffed soot-black felt ankle boots",
+  "palette": [
+   [
+    "faded mulberry",
+    "#74405c"
+   ],
+   [
+    "ash white",
+    "#cdc6c0"
+   ],
+   [
+    "soot black",
+    "#2d2a2e"
+   ]
+  ],
+  "kit": "a loose drift of glowing crimson light petals, conjured by blood magic from her open palm",
+  "variant": "crimson light petals",
+  "disposition": "Shy",
+  "before": "A blood mage's quiet assistant in a lonely manor",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar circles the base of her bare throat, tied in a small knot at the nape.",
+  "jobPiece": "glowing crimson light petals",
+  "keepsake": "",
+  "work": "Mage: feeds the tower's spell circles with slow, steady petals of crimson light"
+ }
+]

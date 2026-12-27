@@ -583,4 +583,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0703](E-0703-the-general-dialog-for-v6-one-look-for-a-question-a-menu-sav/) | "The general dialog for v6: one look for a question, a menu, saves, options and a name, as a clickable mock" | lab | done | works: one plain sheet between two carved strips; six carvings by purpose, red, gold or blue by mood; five paintings accepted (pt 3104) | 2026-12-27 |
 | [E-0704](E-0704-the-world-map-for-v6-the-lands-planned-from-the-360-places-p/) | "The world map for v6: the lands planned from the 360 places, painted as a colour woodcut" | lab | running |  | 2026-12-27 |
 | [E-0705](E-0705-the-shapeshifter-mercs-again-whole-body-or-partial-the-beast/) | "the shapeshifter mercs again: whole body or partial, the beast in the attack" | lab | running |  | 2026-12-27 |
+| [E-0707](E-0707-combat-thralls-by-fighting-style-two-looks-each/) | combat thralls by fighting style, two looks each | sim | running |  | 2026-12-27 |
 <!-- index:end -->

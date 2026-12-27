@@ -1,9 +1,15 @@
 [
  {
-  "id": "woods-1",
+  "id": "map-sprite-2",
+  "name": "Whole map, new",
+  "img": "raw/pics/map-sprite-5.png",
+  "say": "The whole map in the sprite style, with real mountain ranges: 14 great cities and 51 of the 223 landmarks. The rest come in each kingdom's own picture."
+ },
+ {
+  "id": "woods",
   "name": "Elven Woods",
-  "img": "raw/pics/woods-1.png",
-  "say": "The first region painted on its own, in the sprite style: the Elven Woods with all 24 landmarks and the tree city. The ground at the edges belongs to the neighbours."
+  "img": "raw/pics/woods-4.png",
+  "say": "The Elven Woods, painted again from the new whole map: all 24 landmarks and the tree city. The ground at the edges belongs to the neighbours."
  },
  {
   "id": "map-3",

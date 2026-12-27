@@ -14,7 +14,7 @@
 // is gone (pruneAi).
 
 import { P } from '../params';
-import { mendGoldLevels, repriceEntries } from '../base/rules';
+import { mendGoldLevels, mendNodeNames, repriceEntries } from '../base/rules';
 import { checkOdds, endTalk, ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
 import { endWords, factWords, prizeWords } from '../quest/foresee';
 import { makeFoes } from '../fight';
@@ -238,6 +238,7 @@ export function mendSave(s: GameState): GameState {
     s.ai.requests = s.ai.requests.filter(x => x !== r);
     if (m) { m.offer = [traitOf(m, 'background')]; recruitRequest(s, m); }
   }
+  mendNodeNames(s);
   repriceEntries(s);
   mendGoldLevels(s);
   // the other waiting calls get the theme and feeling they are written with now
