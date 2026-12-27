@@ -1,6 +1,6 @@
 # Drawing the enemies that are left: how to
 
-**Released on 2026-12-27 (D-1103 points 2900, 2903, 2910):** everything is drawn on Codex, no API money, after the quest rooms and curios (E-0676). Order: all splashes, about 20 sheets shown to the designer, then all sheets. The rules for how enemies look: [unit-art.md](../../docs/design/unit-art.md) section 13. Page: https://claude.ai/artifact/S788MuYxvJDQjHMERF2Bve (`page/more.py`).
+**Released on 2026-12-27 (D-1103 points 2900, 2903, 2910, 2951):** everything is drawn on Codex, no API money, after the quest rooms and curios (E-0676). Order: all splashes (running since 14:27, log `enemy2-rest/bulk.txt`; the same line starts it again), then all sheets: ten were shown and are fine. The rules for how enemies look: [unit-art.md](../../docs/design/unit-art.md) section 13. Page: https://claude.ai/artifact/S788MuYxvJDQjHMERF2Bve (`page/more.py`).
 
 **The set:** 36 factions, 16 archetypes; normal in four versions (a to d), elite and boss in two: 4,608 enemies. 824 splashes and 101 sheets were drawn before; `drawn.json` lists what is accepted, `rest.py` prints what is left.
 

@@ -16,7 +16,12 @@ def card(w, i):
     if not os.path.exists(p): print('not drawn', i); return ''
     n = lambda q: q.replace('-', ' ').capitalize()
     return f'''<figure><button class="pic" aria-label="Enlarge"><img src="{i}.webp" width="1024" height="1024" loading="lazy" alt="{e(x['who'])}"></button><figcaption><b>{n(f)}: {n(a).lower()}, {r}</b><span>{e(x['who'])}</span><details><summary>The text behind it</summary><dl>{row('Look', x['look'])}{row('Wears', x['clothes'])}{row('Weapon', x['weapon'])}{row('Pose', s['pose'])}{row('Place', s['place'])}</dl></details>{'<details><summary>Its sprite poses</summary><dl>' + h + '</dl></details>' if (h := sheet(f, k)) else ''}</figcaption></figure>'''
-def part(r): return f'<section id="{r["key"]}"><h2>{e(r["title"])}</h2><p>{e(r["line"])}</p><div class="g">' + ''.join(card(r['folder'], i) for i in r['ids']) + '</div></section>'
+def sheetcard(w, i):   # a sprite sheet, with the splash it was drawn from beside it
+    f, k, x, s = text(i); p = f'{B0}{w}/out/sheet-{i}.png'; o = f'{O}/sheet-{i}.webp'; a, r, v = k.rsplit('-', 2); n = lambda q: q.replace('-', ' ').capitalize()
+    if not os.path.exists(p): print('no sheet', i); return ''
+    if not os.path.exists(o) or os.path.getmtime(p) > os.path.getmtime(o): Image.open(p).convert('RGB').save(o, quality=90, method=4)
+    return f'<figure class="s"><button class="pic" aria-label="Enlarge"><img src="sheet-{i}.webp" width="1280" height="1008" loading="lazy" alt="Sprite sheet: {e(x["who"])}"></button><figcaption><b>{n(f)}: {n(a).lower()}, {r}</b><span>{e(x["who"])}</span><details><summary>Its sprite poses</summary><dl>{sheet(f, k)}</dl></details></figcaption></figure>'
+def part(r): return f'<section id="{r["key"]}"><h2>{e(r["title"])}</h2><p>{e(r["line"])}</p><div class="g">' + ''.join((sheetcard if r.get('sheet') else card)(r['folder'], i) for i in r['ids']) + '</div></section>'
 nav = '<nav>' + ''.join(f'<a href="#{r["key"]}">{e(r["title"])}</a>' for r in R) + '</nav>' if len(R) > 1 else ''
 open(O + '/index.html', 'w').write(f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Enemy splashes</title>

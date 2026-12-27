@@ -1,5 +1,52 @@
 [
  {
+  "key": "sheets1",
+  "sheet": true,
+  "folder": "enemy2-more",
+  "title": "Ten sprite sheets",
+  "line": "The ten new enemies from below, each drawn from its splash. Top row: idle, hurt, debuffed, battle cry. Bottom row: wind-up, attack, defeated. The magenta is cut away in the game.",
+  "ids": [
+   "slavers-animal-master-normal-c",
+   "plants-summoner-normal-c",
+   "vampires-balanced-fighter-normal-c",
+   "fae-sniper-normal-d",
+   "spirits-thrower-normal-c",
+   "cultists-guardian-normal-d",
+   "southern-isles-rogue-normal-d",
+   "elven-woods-heavyweight-normal-c",
+   "skeletons-area-damage-wizard-normal-d",
+   "orc-horde-artillerist-normal-c"
+  ]
+ },
+ {
+  "key": "bulk1",
+  "folder": "enemy2-rest",
+  "title": "The first twenty of the full run",
+  "line": "The first twenty finished, in random order: old and new ones mixed.",
+  "ids": [
+   "dragons-paladin-elite-b",
+   "catfolk-bazaar-alchemist-normal-b",
+   "northern-jarldom-berserker-elite-a",
+   "northern-jarldom-area-damage-wizard-normal-a",
+   "devils-heavyweight-normal-d",
+   "constructs-artillerist-boss-b",
+   "spirits-shooter-normal-a",
+   "plants-summoner-boss-b",
+   "skeletons-area-damage-wizard-boss-a",
+   "greenskins-hexer-normal-d",
+   "celestials-thrower-normal-d",
+   "northern-jarldom-guardian-normal-d",
+   "plants-single-target-wizard-normal-d",
+   "skeletons-frontline-mage-normal-c",
+   "western-kingdom-sniper-normal-d",
+   "fae-area-damage-wizard-elite-a",
+   "mermen-guardian-elite-a",
+   "demons-guardian-normal-d",
+   "cultists-paladin-normal-c",
+   "golems-single-target-wizard-boss-a"
+  ]
+ },
+ {
   "key": "ten",
   "folder": "enemy2-more",
   "title": "NEW: ten by chance, all checks done",
