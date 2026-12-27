@@ -28,7 +28,7 @@ Page: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX. All 15 drew at the firs
 
 **Round 4 (point 2946).** The title screen is `title-print` (picked). The last page redrawn as paper and woodcut, `start-print` (`-2`: the flag blue and gold); a cheap reader found it the one page apart from the set. `flag-paper-3`: emblems, pots and die as woodcuts. The opening story: `intro-misfits`, `intro-paid`, `intro-captain`, texts Claude's.
 
-**Round 5 (point 2952).** `intro-misfits` picked for its style; `-2` has the vaguer text.
+**Round 5 (point 2952).** `intro-misfits` picked for its style; `-2` has the vaguer text but a redrawn woodcut; `-3` (`join_intro.py`) sets those words under the picked woodcut.
 
 ## Verdict
 

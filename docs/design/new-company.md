@@ -113,7 +113,7 @@ The designer's first words (2026-11-17): "scenario can be that your setting is a
 
 - **One popup over the fort when the first week opens: a picture and a short text that makes the player want to begin,** as RimWorld's first text does. No sequence, no pages.
 - **It stays vague:** "one way or another you..." ended up here; never how exactly, so it fits every company. **The aim: the most famous company in the region, to prove them wrong** (2952).
-- **The picture:** SA, a vivid woodcut of three travellers with a handcart looking down at their crooked little fort (E-0694 `intro-misfits-2`). *Claude's:* they are seen from behind, so it fits whoever was rolled.
+- **The picture:** SA, a vivid woodcut of three travellers with a handcart looking down at their crooked little fort (E-0694 `intro-misfits-3`). *Claude's:* they are seen from behind, so it fits whoever was rolled.
 - *Claude's text, to be judged:* "**A fort of your own.** One way or another, the three of you ended up here, with an old fort, a leaking roof and an almost empty purse. Everyone said you would never amount to anything. / Prove them wrong. Make The Iron Larks the most famous company in the region." The company's name is set in by the game; one text a scenario, by hand, no AI.
 
 ## For the concept art (next)
