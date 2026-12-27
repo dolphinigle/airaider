@@ -72,6 +72,14 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Unlocked and Appears are two things (point 3017, the designer).** `UNLOCK`: when a family stands in the menu. `APPEAR`: when the game opens a card by itself, for a need or a first. Round 9 had merged them. Any lacking good opens the Market; Introduction to Production and Introduction to Building never appear. *Claude's:* the moments that only said "the path before is done" are gone too, so 17 of 35 cards appear.
 
+**Building, upgrades, tiles (point 3020, the designer).** Introduction to Building is two steps, open a place and build something anywhere; "Move a room" goes to The first upgrades; "Buy more tiles" joins Introduction to Production. Reread against all 240 features: the Relic Room step was wrong (nobody works there in v6), fixed; not taught and put to the designer: raids, a bed for the hurt, runaway thralls.
+
+**Efficiency redone (point 3021, the designer).** Buy a toggle, reach +70%; Full speed: a second toggle, a stronger one; then gold levels as a third path (*Claude's* reading of "third step"; its "+200%" too). A toggle is on as soon as it is bought. 36 paths, 148 points.
+
+**Three quest paths added (point 3022, the designer):** Healing wounds, Defend the fort, Runaways; each unlocked and shown when it first happens (`EVENT`). The potion step moved there from Items. 39 paths, 157 points.
+
+**A gold level costs a little Prestige too, in v6 (point 3023, FT-153):** its card says so.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).

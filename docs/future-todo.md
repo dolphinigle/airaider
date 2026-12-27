@@ -1101,7 +1101,7 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
 - Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Production (*Claude's*, was Farmland and Industry), Buildings, **Efficiency** (toggles, point 3011), Gold and the Market, **Fortune** (opening chests and the rest, point 3005), **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
 - **A tutorial first, achievements second; never tedious; no step names which building or good to pick, so nobody is forced into one order** (point 3013).
-- **35 paths of 3 or 4 steps, and goals ARE the achievements** (points 2991, 2992): no second list. **Every path pays the same** (point 2998); *Claude's:* 3 points, so any 20 reach 100 and all 35 reach 145; the rest to 160 is open. The list: E-0696 `paths.py`.
+- **39 paths of 2 to 4 steps, and goals ARE the achievements** (points 2991, 2992): no second list. **Every path pays the same** (point 2998); *Claude's:* 3 points, so any 20 reach 100 and all 39 reach 157. The list: E-0696 `paths.py`.
 - **Some paths go in any order,** like "Well prepared" (point 3001); their card says so. The others are numbered.
 - **"A great name" follows "A name for yourself": reach rung 21, 22, 23, 24, 25** (points 3010, 3015); it can be finished once those rungs exist (FT-104).
 - **Every step TEACHES something the player needs to play** (point 3010); opening a screen, like the Bestiary, is never a step.
@@ -1304,3 +1304,13 @@ The designer, verbatim: "add a todo: concept art for bestiary and inventory"
 
 - **The Bestiary:** one menu with an option for each collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items (FT-149). To show: what is met and what is still unknown, how far each collection is, an option whose building does not stand yet, and one entry opened.
 - **The Inventory:** the potions, books and orbs in stock, who or what each can be used on, Sell. It was put down as needing no picture (point 2389); this changes that. With it: using an item, still to do in the [directory](design/concept-art-directory.md).
+
+## FT-153 — v6: a gold level costs a little Prestige
+
+**Status:** open, v6; v5 stays as it is · **Reported:** 2026-12-27 (D-1103 point 3023)
+
+The designer, verbatim: "the gold levels dont cost prestige? it should right like small amt of prestige, theyre late game prestige sinks?"
+
+- Today none does: D-1018 made production's gold levels gold only and the others' also hold Prestige; point 1635 ("only production should cost prestige") then freed the others.
+- *Claude's reading, to confirm:* production buildings only, so point 1635 holds. A Prestige building that costs Prestige could lock a company in a "death spiral" (point 1289).
+- The amount and its growth are the balancer's, small and growing slowly (D-1018, the designer: "the gold cost, prestige cost increase should be flatter/linear ish").
