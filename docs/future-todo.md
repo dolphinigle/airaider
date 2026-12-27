@@ -1223,7 +1223,7 @@ The designer, on the middle of the building tree: "just put our FLAG there or so
 
 **Status:** a note for when v6's buildings are made · **Reported:** 2026-12-26
 
-The designer, verbatim: "btw add note for building later when we do the buildings: building can have decoration slots too." How many slots, what goes in them and whether they do anything is not said yet: ask then. Near it: the trophies from achievements (FT-062) and the hold's decoration layer (D-1195), both cosmetic.
+The designer, verbatim: "btw add note for building later when we do the buildings: building can have decoration slots too." **One slot a room, the same system as the job slots** (D-1103 point 2894; tried in E-0691 round 2). What goes in it (*Claude's reading:* the pieces of the Decorate chest) and whether it does anything is not said yet: ask then. Near it: the trophies from achievements (FT-062) and the hold's decoration layer (D-1195), both cosmetic.
 
 ## FT-145 — v6: the 48 decorations drawn again, in the fort's style
 
