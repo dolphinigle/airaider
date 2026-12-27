@@ -11,7 +11,7 @@ import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
 import { uniqueBonus } from './bonus';
 import { effParts } from '../events/read';
-import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, costsPrestige, treeOf, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, costsPrestige, nodeCost, treeOf, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -44,6 +44,15 @@ export const prestigeCovers = (cost: number, free: number): boolean => cost <= 1
 
 /** D-1103 point 1635: an entry outside production (bought while it still cost some) holds no Prestige; point 2793: nor does any build. */
 const shielded = (e: GameState['base']['prestige']['entries'][number]): boolean => e.kind === 'research' || !costsPrestige(e.building); // points 1635, 2793
+/** D-1103 point 2891 (the designer: "can you fix the save so it just works retroactively?"): every upgrade already bought holds what it would
+ *  hold bought today, whatever it cost then. Run as a save loads (mendSave), so a price change reaches a running game. */
+export function repriceEntries(s: GameState): void {
+  for (const e of s.base.prestige.entries) {
+    if (e.kind !== 'upgrade' || !e.node || !costsPrestige(e.building)) continue; // the rest hold none (shielded)
+    const [id, copy] = e.node.split('#'), n = treeOf(e.building).find(x => x.id === id);
+    if (n) e.cost = nodeCost(e.building, n, copy ? Number(copy) - 1 : 0).prestige;
+  }
+}
 /** What a shortfall is read against: the Prestige in use (point 1291: nothing dims, so every entry counts alike). */
 export const prestigeDimmable = (s: GameState): number => prestigeInUse(s);
 
