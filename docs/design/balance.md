@@ -1953,7 +1953,7 @@ R18, R19.
 | Brewery | Bread Starter | T3 | bread (T3) | 7.5 | - | 13.78 | 23.62 |
 | Brewery | Aged Casks | T4 | hardwood (T4) | 10 | - | - | 23.62 |
 | Shrine | Vestments | T2 | basic clothes (T2) | 5 | 6.56 | 13.78 | 23.62 |
-| Shrine | Incense | T3 | sweet resin (T3) | 7.5 | - | 13.78 | 23.62 |
+| Shrine | Altar Fire | T3 | sweet resin (T3) | 7.5 | - | 13.78 | 23.62 |
 | Shrine | Holy Unguents | T4 | lotions (T4) | 10 | - | - | 23.62 |
 | Mage Tower | Scribed Sigils | T2 | ink (T2) | 5 | 6.56 | 13.78 | 23.62 |
 | Mage Tower | Brewed Reagents | T3 | potion (T3) | 7.5 | - | 13.78 | 23.62 |
