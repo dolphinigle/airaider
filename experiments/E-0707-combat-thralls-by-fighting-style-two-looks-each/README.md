@@ -55,7 +55,7 @@ The chain fills the missing thralls at the level of the rows that exist. The des
 
 ## Next
 
-- The designer's look at the table.
+- The designer's look at the table: https://claude.ai/artifact/JDXvFhiEU7bAuv5CrVMqy1 (the 663 new rows, text only; not accepted yet).
 - Then art concepts for the splashes, sprite lines, drawing.
 - When the game reads them: join these rows with E-0564's by `styles.json`. The disposition mapping of D-1253 was made for groups of five and is not redone for groups of two.
 - Old rows only, seen on the way and left: gentle giant (Spirit of nature), wild barbarian and berserker (two-handed heavy, men) and berserker (dual wield, women) each stand in four or five races.
