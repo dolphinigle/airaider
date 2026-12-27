@@ -271,4 +271,11 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **Farm and Pasture indoors**, all eight rows; the Farm's and the Work Yard's floors are dirt, since their people dig. `land` is no longer used. A closed room above ground says "No windows" unless its row has some.
 - **The other 37 buildings read against what they are for:** about 25 rows changed (keys out of the Warehouse and the Reliquary, few arrows, bright books, the red shield below ground, no giant drum, lion or trunk). Haiku found only painted stone to object to in the 104 rows of the buildings changed; the rest were read by Claude alone.
 - **Seven drawings:** Farm 1, Pasture 2, Gate 1, 3 and 4, Kitchen 1, Library 1.
-- **In the fort:** `infort.py` puts 28 rooms with their own workers into E-0674's page, tiers 1 to 4 (6, 6, 9 and 7 rooms): https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z. People at a stair's edge step past it (`page4.html`, `nw`). `newfort.mjs` takes the pictures. Haiku: nobody hidden, no pink left, every room fits; the same white bust everywhere looks like a stamp. Pasture 2 has its windows painted with a view (drawn before "No windows"). **Waiting for the designer.**
+- **In the fort:** `infort.py` puts 28 rooms with their own workers into E-0674's page, tiers 1 to 4 (6, 6, 9 and 7 rooms): https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z. People at a stair's edge step past it (`page4.html`, `nw`). `newfort.mjs` takes the pictures. Haiku: nobody hidden, no pink left, every room fits; the same white bust everywhere looks like a stamp. Pasture 2 has its windows painted with a view (drawn before "No windows"). The designer (2026-12-27): "all loosk good."
+
+### Round 26: one building at every tier, above and below: the Library
+
+- **Asked:** "next: demo one particular room, have all T1-T4 on both above and below grounds". Six new drawings (tiers 1 and 2 above were there), on top of the rows page.
+- **Rows:** the books of tier 4 and of tiers 2 to 4 below are now named in bright colors.
+- **Rule mended (`from_row.py`):** in a deep room with big things on both sides (14 rows) the people had been put 28% in; now they start from the edges like everywhere else (point 2974).
+- **Haiku:** all eight read as libraries even tiny, above ground each tier richer; no doors, writing or background people. Weaker: below ground tier 3 looks no richer than tier 2, and tiers 3 and 4 below show little rock, so they read as dim halls. **Waiting for the designer.**

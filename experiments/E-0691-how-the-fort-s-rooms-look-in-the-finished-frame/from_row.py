@@ -22,7 +22,7 @@ def places(b, p, z, front, men, far=False, mid=False):   # [(x %, depth, facing)
     face = lambda x: 'l' if p in ('L', 'BL') else 'r' if p in ('R', 'BR') else 'r' if x < 50 else 'l'
     return [(round(x), q, face(x)) for x, q in zip(X, D)], round(d), (round(c[0]), round(c[1]))
 def row(b, t, below=False):
-    r = W.rows(below)[b, t]; (big, p), z = r['big'][0], r['size']; L, d, c = places(b, p, z, r['fk'], r['men'], r['open'] == 'far', any(q == 'M' for _, q in r['big'][1:])); far = r['open'] == 'far'
+    r = W.rows(below)[b, t]; (big, p), z = r['big'][0], r['size']; p = 'A' if p == 'S' and r['open'] == 'far' else p; L, d, c = places(b, p, z, r['fk'], r['men'], r['open'] == 'far', any(q == 'M' for _, q in r['big'][1:])); far = r['open'] == 'far'
     r.update(space=r['space'], big=' ; '.join(x for x, _ in r['big']), focal=r['big'][0][0]+'.', second=''.join(x+'. ' for x, _ in r['big'][1:]), say='. '.join(x for x, _ in r['big'])+'.', n=len(r['big']), things=', '.join(r['things']) or 'none', clear=f'{c[0]}-{c[1]}', people=[[x, *O.SIZE[q], int(f == 'l')] for x, q, f in L], deco=[d, 78, 96 if r['fk'] else 90, 0], pos=p, z=z, where=[q for _, q in r['big']])
     r['wide'] = z == 'w' and p in ('L', 'BL', 'R', 'BR'); r['oval'] = (66, 72) if r['wide'] and p[-1] == 'R' else (34, 72) if r['wide'] else None; r['oval'] or r.pop('oval')
     r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
