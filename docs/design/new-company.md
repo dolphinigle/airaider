@@ -10,8 +10,8 @@
 | Difficulty | done, nothing to design |
 | Home | **decided** (2908) |
 | Name and flag | **decided** (2908) |
-| Rolling | **now: the game's own ticket roll, one system for you and the companions** (2904, 2909) |
-| You, creating from scratch | last |
+| Rolling | **decided:** the game's own ticket roll, one system for you and the companions (2904, 2909, 2912) |
+| You, creating from scratch | now |
 
 System only: no lists of content and no drawing until the whole system is agreed (point 2904).
 
@@ -51,11 +51,11 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 - **Finished goals raise the budget for good, in every later game** (904, 2566): the top-right goals of the first weeks (FT-132). Ordinary achievements come after Early Access (2566; FT-002), some only on Hard (907).
 - No death: injuries stack (D-1112). Units are grown, not replaced (D-0468).
 
-### Rolling, for you and the companions (2909)
+### Rolling, for you and the companions (2909, 2912)
 
 - **A roll is a ticket, opened on the spot:** "just reuse ticket rolling in the game" (quests.md "Tickets"; `newMerc`). Free and as often as the player likes (904, 906), one person at a time, no AI (2902).
 - **The player can filter for two things: gender and race.**
-- *Claude's, waiting:* the filter is set for each person and always holds. Your ticket promises one fighting skill of 4★ or more (Melee, Ranged or Magic: v5's `founderLean`). The companions' tickets are plain, but one promises Cooking and the other Leadership, at any star (v5's `starterSkills`). What a recruit's AI call picks (background, style, move, archetype) the engine picks, as with the AI off. Everything shows at once, no covers as in the foyer, since a player may roll fifty times. Whoever is rolled away is gone.
+- The filter is set for each person and always holds. Your ticket promises **one skill of 4★ or more, any skill**: no forced combat skill (v5's founder has one). A unit without a combat skill fights with its improvised attack (D-0631). The companions' tickets are plain, but one promises Cooking and the other Leadership, at any star (v5's `starterSkills`). What a recruit's AI call picks (background, style, move, archetype) the engine picks, as with the AI off. Everything shows at once, no covers as in the foyer, since a player may roll fifty times. Whoever is rolled away is gone.
 
 ### The companions
 
@@ -102,19 +102,20 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 
 The designer's first words (2026-11-17): "scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too"
 
-## Proposed (Claude's, to be judged)
+## Proposed (Claude's, to be judged): creating from scratch
 
-1. **The avatar keeps a merc's own limits on traits:** up to three of character, two of body, one mood. Bad traits then give 15 at most. Lowered attributes still give up to 40, so 85 points are possible on day one; left as ruled.
-2. **The look is picked from the finished people** (5,501 splashes with four faces, E-0564 and E-0646), those that suit the best skill first; free and offline, and no AI (2902). Once the game runs, a redraw is the same as any merc's. The look brings one of the 165 voices (E-0684), which can be changed.
-3. **The goals take the budget from 30 to 70 at Early Access;** the last 30 wait for the achievements.
-4. **The last avatar is offered again** in the next game: face, name and voice, the points to spend anew.
-5. **Background, fighting style and move:** filled in to fit the skills, as for a recruit, and the player may pick another. Not in the try-out.
-6. **A scenario plays differently, not only reads differently:** the best first ten weeks are not the same in any two. Its card shows what it changes before the pick, in signs rather than a text.
+1. **Who you are is free:** gender, race (with its small plus and minus), face, voice, background, fighting style, move, name and title. The face is picked from the finished people (5,501 splashes with four faces, E-0564 and E-0646), those that suit the best skill first; it brings one of the 165 voices (E-0684), which can be changed.
+2. **What you can do costs points** (ruled 907): skills, attributes, traits, one pool.
+3. Points left over are lost; below zero the game can't begin.
+4. **A merc's own limits on traits:** up to three of character, two of body, one mood. Bad traits then give 15 at most. Lowered attributes still give up to 40, so 85 points are possible on day one; left as ruled.
+5. **Keep 30 to 100.** A roll of yours is worth about 57 (middle), the best of 20 rolls about 98 (E-0693). So at first creating is for who wants one exact person, and with every goal done it equals a lucky roller's best.
+6. **Goals raise only this budget, never the rolls.** To 70 at Early Access, the last 30 with the achievements.
+7. **Your last self is offered again** in the next game: face, voice, name and title, the points to spend anew.
+
+For scenarios, later: the best first ten weeks are not the same in any two, and a card shows what it changes in signs, not a text.
 
 ## Open
 
-- Creating starts at 30 points, a roll of yours is worth about 57 on average (E-0693): more points, or is creating for those who want one exact person?
-- May the avatar fight with Spirit, or not fight at all? (v5: Melee, Ranged or Magic. Claude: yes to both, a companion then fights.)
 - Goals to 70, or to 100?
 - How many handmade scenarios to ship after the first.
 - A sheet for a look that does not suit the best skill: about 1,208 looks have a sprite sheet so far.

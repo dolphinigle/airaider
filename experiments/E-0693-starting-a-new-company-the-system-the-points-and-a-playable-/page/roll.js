@@ -12,10 +12,11 @@ const some = (a, n) => { a = [...a]; const o = []; while (n-- > 0 && a.length) o
 const starAt = lo => { const s = STARS.filter(x => x >= lo); return wt(s, s.map((_, i) => 0.4 ** i)); };
 const attr = () => wt([5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [.1, 1, 5, 13.9, 19, 22, 19, 13.9, 5, 1, .1]);
 function worth(m) { return Object.values(m.skills).reduce((a, s) => a + SPRICE[s], 0) + ATTRS.reduce((a, k) => a + APRICE[m.attrs[k]], 0) + m.traits.reduce((a, t) => a + (BAD.includes(t) ? -5 : 5), 0); }
-function natural(lead, need = []) { // one merc rolled as today; lead: a fighting skill from 4 stars; need: skills it must hold
-  const m = { skills: {}, attrs: Object.fromEntries(ATTRS.map(a => [a, attr()])), traits: [] }, n = wt([2, 3, 4, 5], [5, 55, 37, 3]), f = lead ? 1 : wt([0, 1, 2], [50, 35, 15]), can = FIGHT.filter(k => !lead || k !== 'Spirit');
+function natural(lead, need = []) { // one merc rolled as today; lead: any one skill from 4 stars; need: skills it must hold
+  const m = { skills: {}, attrs: Object.fromEntries(ATTRS.map(a => [a, attr()])), traits: [] }, n = wt([2, 3, 4, 5], [5, 55, 37, 3]), f = wt([0, 1, 2], [50, 35, 15]), held = () => FIGHT.filter(k => m.skills[k]).length;
+  if (lead) m.skills[pick([...FIGHT, ...WORK])] = starAt(4);
   for (const k of need) m.skills[k] = starAt(minStar(k));
-  for (const k of some(can.filter(k => !m.skills[k]), f - need.filter(k => FIGHT.includes(k)).length)) m.skills[k] = starAt(lead ? 4 : minStar(k));
+  for (const k of some(FIGHT.filter(k => !m.skills[k]), f - held())) m.skills[k] = starAt(minStar(k));
   for (const k of some(WORK.filter(k => !m.skills[k]), n - Object.keys(m.skills).length)) m.skills[k] = starAt(minStar(k));
   for (const p of some(BODY, wt([0, 1, 2], [70, 27, 3]))) m.traits.push(pick(p));
   for (const p of some(PAIRS, wt([1, 2, 3], [25, 50, 25]))) m.traits.push(pick(p));
