@@ -21,12 +21,16 @@ def rows():
         t, space, big, walls, *more = [x.strip() for x in l.split(' | ')]; r = dict(O[b, int(t)]); more = dict(x.split(': ', 1) for x in more)
         B = [re.match(r'(.+) \(([A-Z]+)(?: [smhw]?\^?)?\)$', x).groups() for x in big.split(' ; ')]; z = re.search(r'\([A-Z]+ ?([smhw]?)(\^?)\)', big); w = {q.rstrip('s') for x, _ in B for q in re.findall(r'[a-z]+', x.lower())}-{q.rstrip('s') for q in STOP}
         r['dropped'] = [] if 'things' in more else [p for p in r['things'] if {q.rstrip('s') for q in re.findall(r'[a-z]+', p.lower())} & w]; r['things'] = [] if more.get('things') == 'none' else more['things'].split(', ') if 'things' in more else [p for p in r['things'] if p not in r['dropped']]
-        r.update(space=space, big=B, walls=walls, doors=more.get('doors', ''), people='along the front, before it' if z[1] == 'w' and B[0][1] != 'W' else PEOPLE[B[0][1]], size=z[1], top=bool(z[2]), how=', '.join(q for q in (SIZE[z[1]], TOP if z[2] else '') if q)); R[b, int(t)] = r
+        r.update(space=space, big=B, walls=walls, doors=more.get('doors', ''), people='along the front, before it' if z[1] == 'w' and B[0][1] != 'W' else PEOPLE[B[0][1]], size=z[1], top=bool(z[2]), how=', '.join(q for q in (SIZE[z[1]], TOP if z[2] else '') if q)); 
+        fr = [q.strip() for q in more.get('front', '').split(' ; ')]; r['front'] = fr[0][6:] if fr[0].startswith('bars') else re.split(', | before ', B[int(fr[0])-1][0])[0] if fr[0] else ''; r['fk'] = fr[0][:4].strip(); r['men'] = fr[1].split() if fr[0] else []
+        if fr[0]: r['people'] = fr[2]
+        R[b, int(t)] = r
     return R
 if __name__ == '__main__':
     R = rows(); print(len(R), 'rows', len({b for b, _ in R}), 'buildings', 'missing', sorted({b for b, _ in old()}-{b for b, _ in R}))
     print('main thing', collections.Counter(r['big'][0][1] for r in R.values()).most_common()); print('things left', collections.Counter(len(r['things']) for r in R.values()))
     print('size', collections.Counter(r['size'] or 'across / sides' for r in R.values()), 'past the top', sum(r['top'] for r in R.values()))
+    print('in front', {f'{b} {t}': r['front'] for (b, t), r in R.items() if r['front']})
     for t in range(1, 5): print('sizes, tier', t, collections.Counter(r['size'] for (b, k), r in R.items() if k == t).most_common())
     for t in range(1, 5): print('tier', t, collections.Counter(r['big'][0][1] for (b, k), r in R.items() if k == t).most_common())
     for k, r in R.items():

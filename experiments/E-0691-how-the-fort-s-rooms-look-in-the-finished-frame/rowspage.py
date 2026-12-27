@@ -9,12 +9,12 @@ def main(out):
         r = S['Smithy', t]; B = []
         for x in r['big'].split('; '):
             p = next(p for w, p in inv if w in x); B.append((re.sub(r', (standing free |against |at the back |on the |in the ).*$', '', x), p))
-        R['Smithy', t] = dict(name=r['name'], space=r['space'], big=B, walls=r['walls'], doors='', people=r['people_at'], things=r['things'].split(', '), mood=r['mood'], on='above', size='m', top=t == 4, how=W.SIZE['m']+(', '+W.TOP if t == 4 else ''))
+        R['Smithy', t] = dict(name=r['name'], space=r['space'], big=B, walls=r['walls'], doors='', people=r['people_at'], things=r['things'].split(', '), mood=r['mood'], on='above', front='', fk='', men=[], size='m', top=t == 4, how=W.SIZE['m']+(', '+W.TOP if t == 4 else ''))
     order = []; [order.append(b) for b, _ in O2 if b not in order]
     for b in order:
         T = []
         for t in range(1, 5):
-            r = R[b, t]; h = hexof(r['walls']); h or bad.append((b, t, r['walls'])); T.append([r['name'], r['space'], [[x, p, W.WHERE[p]] for x, p in r['big']], r['walls'], h or '#888', r['people'], ', '.join(r['things']), r['mood'], r['doors'], r['size'], r['top'], r['how']])
+            r = R[b, t]; h = hexof(r['walls']); h or bad.append((b, t, r['walls'])); T.append([r['name'], r['space'], [[x, p, W.WHERE[p]] for x, p in r['big']], r['walls'], h or '#888', r['people'], ', '.join(r['things']), r['mood'], r['doors'], r['size'], r['top'], r['how'], r['front'], r['fk'], r['men']])
         D.append([b, T])
     C = collections.Counter(R[b, t]['big'][0][1] for b, t in R); print('sizes', collections.Counter(r['size'] or '-' for r in R.values()), sum(r['top'] for r in R.values())); print('unknown wall colours', bad); print(len(R), C.most_common()); print('largest share', max(C.values()), 'same four', [b for b in order if len({R[b, t]['big'][0][1] for t in range(1, 5)}) < 2])
     os.makedirs(out, exist_ok=True); h = open(W.H + '/rowspage.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False)); open(out + '/index.html', 'w').write(h); print(len(h)//1024, 'KB')

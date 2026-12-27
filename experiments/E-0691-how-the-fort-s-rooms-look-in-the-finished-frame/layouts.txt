@@ -2,6 +2,7 @@
 # tier | the space | what stands out, the main one first, (where) ; ... | the walls: colour and vibe | doors: only where they make sense | things: only when the agreed ones must change
 # where: L left, R right, M middle of the floor, B middle of the back wall, BL / BR at the back on the left / right, A across the whole back, S on both sides, W filling the back wall, up past the top of the picture (the Gate)
 # the main thing's size, after its place: s a quarter of the room wide, m a third, h half of the room, w nearly the whole width; ^ it rises out of the top of the picture (A and S have only ^)
+# front: the one piece people stand behind (pts 2300, 2322): 1 or 2 = that big thing, or bars across the whole front ; the usual two in the sketch, b = behind it ; the same in words
 = Gate
 1 | a bare passage of upright logs | one huge gateway of rough logs, its tall plank gates swung wide open onto the road (W w^) | mossy logs hung with faded blue cloth | doors: the open gate | things: none
 2 | an empty court of rough brown stone | one huge brown stone arch, its iron-studded timber gates folded wide open onto the road (W w^) | brick red plaster, chipped and weathered | doors: the open gate | things: none
@@ -98,10 +99,10 @@
 3 | a grey stone laboratory with leaded windows | loops of glass tubes full of bright liquids (A) ; a stack of round bombs (R) | acid yellow, scorched in one spot
 4 | a half-round white brick laboratory | a tall hardwood cabinet of glowing elixirs (B m^) ; a black flame in a giant jar (L) | deep emerald with gold trim, gleaming
 = Apothecary
-1 | a little plank herb shop | a plank counter with a mortar and bowl (L m) ; bundles of drying herbs (A) | sage green planks, sweet-smelling and tidy
-2 | a brown stone salve kitchen | a timber counter of salve pots (R h) ; a long low hearth with a row of simmering pots (BL) | terracotta, warm and greasy
-3 | a high grey stone shop | colored potions on shelf over shelf (A ^) ; a broad oak counter with brass scales (L) | navy blue, precise and clean
-4 | a round white brick shop | a carved horseshoe counter (M h) ; a wall of a hundred little drawers (A) | jade green with gold trim, spotless
+1 | a little plank herb shop | a plank counter with a mortar and bowl (L m) ; bundles of drying herbs (A) | sage green planks, sweet-smelling and tidy | front: 1 ; 38b 130 ; one behind the counter, one on the right
+2 | a brown stone salve kitchen | a timber counter of salve pots (R h) ; a long low hearth with a row of simmering pots (BL) | terracotta, warm and greasy | front: 1 ; 146b 60 ; one behind the counter, one on the left at the hearth
+3 | a high grey stone shop | a broad oak counter with brass scales (M w) ; colored potions on shelf over shelf (A) | navy blue, precise and clean | front: 1 ; 66b 134b ; both behind the counter
+4 | a round white brick shop | a carved horseshoe counter (M h) ; a wall of a hundred little drawers (A) | jade green with gold trim, spotless | front: 1 ; 100b 176 ; one inside the horseshoe, one on the right
 = Kitchen
 1 | a plank cook-room | a great black pot over an open fire on flat stones (M s) | tomato red planks, smoky and greasy
 2 | a broad brown stone cookhouse | a huge hearth, wide enough for three pots and a spit (BR h^) ; a long chopping table (L) | buttery yellow, sooty over the fire
@@ -138,13 +139,13 @@
 3 | a great grey stone hall with a leaded window | one long oak table piled high with bread (A) ; pickle jars as big as barrels (L) | royal blue, cheerful, hung with shields
 4 | a curved white brick dining hall with tall windows | a great roast on a silver dish on a carved sideboard (L m) ; a dark table in a wide bow (A) | burgundy with gold trim, grand
 = Tavern
-1 | a rough log taproom | a bar of planks on barrels, kegs behind it (L h) ; a long table cut from one trunk (BR) | dark green planks, beer-stained
-2 | a snug brown stone room | one huge hearth with benches pulled close (B h^) ; a small bar (R) | pumpkin orange, smoky and snug
-3 | a grey stone hall | a small raised stage with a harp and drums (BL m) ; an iron-trimmed bar (R) | teal, scuffed by dancing
-4 | a grand white brick room | a long carved hardwood bar with a wall of colored bottles (A ^) ; red booths (S) | deep purple with gold trim, glamorous
+1 | a rough log taproom | a bar of planks on barrels, kegs behind it (L h) ; a long table cut from one trunk (BR) | dark green planks, beer-stained | front: 1 ; 50b 140 ; the barkeep behind the bar, the other on the right
+2 | a snug brown stone room | one huge hearth with benches pulled close (B h^) ; a small timber bar (R) | pumpkin orange, smoky and snug | front: 2 ; 170b 40 ; the barkeep behind the small bar on the right, the other on the left by the fire
+3 | a grey stone hall | an iron-trimmed oak bar (R h) ; a small raised stage with a harp and drums (BL) | teal, scuffed by dancing | front: 1 ; 146b 74 ; the barkeep behind the bar, the other on the left before the stage
+4 | a grand white brick room | a very long carved hardwood bar before a wall of colored bottles (M w) ; red booths (S) | deep purple with gold trim, glamorous | front: 1 ; 100b 184 ; the barkeep behind the middle of the bar, the other at its right end
 = Bathhouse
-1 | a steamy plank washroom | a big wooden tub, steaming (R s) ; a log-fired stove (BL) | sea blue planks, damp and mossy
-2 | a warm brown stone room | one round raised bath, steaming (M h) ; a tiled stove (BR) | coral pink, sweating with steam
+1 | a steamy plank washroom | a big wooden tub, steaming (R m) ; a log-fired stove (BL) | sea blue planks, damp and mossy | front: 1 ; 162b 80 ; one behind the tub, one on the left
+2 | a warm brown stone room | one round raised bath, steaming (M h) ; a tiled stove (BR) | coral pink, sweating with steam | front: 1 ; 100b 24 ; one behind the bath, one on the left
 3 | a grey stone bath hall with a tiled floor | a square pool with stone lions pouring water into it (A) | deep turquoise tiles, wet and clean
 4 | a white brick spa hall with tall windows | a giant sunken pool with a waterfall (M w) ; a carved hardwood steam cabin (BL) | lapis blue tiles with gold trim, luxurious
 = Laundry
@@ -168,10 +169,10 @@
 3 | a grey stone room with a tall leaded window | four oak beds with velvet covers on low steps (S) ; a writing desk under the window (B) | forest green, neat
 4 | a wide white brick hall | a great fireplace with a woven tapestry over it (B m^) ; four carved dark beds with red covers (S) | royal purple with gold trim, noble
 = Prison
-1 | the inside of one big cage of tied logs | four straw beds round a small clay fire pot (A) | dirty yellow planks, scratched all over
-2 | a long cell of rough brown stone with two small barred windows | four plank bunks (A) | mossy green, damp and grimy
-3 | a grey stone cell | two iron bunks on each side (S) ; a barred gate with a long corridor of cells behind it (B) | cold blue, chained and stained | doors: the barred gate, and more cell doors along the corridor behind it
-4 | a half-round white brick cell | four dark wood bunks with red blankets, curving along the wall (A) ; a tall barred window (B) | dark crimson, clean and cold
+1 | the inside of one big cage of tied logs | four straw beds round a small clay fire pot (A) | dirty yellow planks, scratched all over | front: bars, slim poles tied with rope, a little gate of poles on the left ; 64b 136b ; all inside, behind the bars
+2 | a long cell of rough brown stone with two small barred windows | four plank bunks (A) | mossy green, damp and grimy | front: bars, slim upright bars of dark timber, a low heavy gate in the middle ; 50b 130b ; all inside, behind the bars
+3 | a grey stone cell | two iron bunks on each side (S) ; a barred gate with a long corridor of cells behind it (B) | cold blue, chained and stained | doors: the barred gate, and more cell doors along the corridor behind it | front: bars, black iron bars with a big lock, the gate on the right ; 78b 122b ; all inside, behind the bars
+4 | a half-round white brick cell | four dark wood bunks with red blankets, curving along the wall (A) ; a tall barred window (B) | dark crimson, clean and cold | front: bars, polished steel bars with gilded tips, a fine arched gate in the middle ; 60b 150b ; all inside, behind the bars
 = Torture Chamber
 1 | a bare plank room with a small barred window | a heavy timber chair with straps (L s) ; a fire bowl of hot irons (BR) | bruise purple planks, stained
 2 | a long brown stone room | a great timber rack, all ropes and rollers (R h) ; a wide hearth (BL) | sickly green, dripping
@@ -213,10 +214,10 @@
 3 | a grey stone lecture hall | an iron cage beside a raised platform (R h^) ; rows of iron-bound desks (BL) | ink blue, cold
 4 | a bright white brick school hall with an open red carpet | a big slate board in a carved frame (BL m) ; polished hardwood desks (R) | olive green with gold trim, strict and shining
 = War Room
-1 | a small log room | a big map painted on a hide (B m) ; a rough plank table (M) | brown-red planks, stuck with knives
-2 | a square brown stone room | a big timber table heaped with maps (R h) ; a wall of maps, strings and pins (A) | dark teal, full of pin holes
-3 | a round grey stone council room with narrow windows | a round stone table carved with hills and rivers (M h) ; war banners (A) | storm blue, solemn
-4 | a white brick war hall | a table of miniature armies (L m) ; one painted map as wide as the hall (A) | deep red with gold trim, commanding
+1 | a small log room | a rough plank table spread with maps and knives (M m) ; a big map painted on a hide (B) | brown-red planks, stuck with knives | front: 1 ; 100b 164 ; one behind the table, one at its right end
+2 | a square brown stone room | a big timber table heaped with maps (R h) ; a wall of maps, strings and pins (A) | dark teal, full of pin holes | front: 1 ; 142b 60 ; one behind the table, one on the left at its corner
+3 | a round grey stone council room with narrow windows | a round stone table carved with hills and rivers (L h) ; tall war banners (BR) | storm blue, solemn | front: 1 ; 54b 134 ; one behind the table, one on the right
+4 | a white brick war hall | a long carved hardwood table with miniature armies on it (M w) ; one painted map as wide as the hall (A) | deep red with gold trim, commanding | front: 1 ; 66b 134b ; both behind the table, like generals
 = Training Ground
 1 | a plank hall with open shutters | a big straw dummy, full of arrows (L m) ; a long log on blocks to balance on (A) | bright blue planks, chipped
 2 | a brown stone gym | a roped sparring ring (M w) ; a timber climbing wall with pegs (A) | brick orange, sweat-stained

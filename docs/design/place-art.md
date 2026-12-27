@@ -16,6 +16,7 @@ The method every table shares is in [tables.md](tables.md). How a room or a ques
 4. **About four other things, "only a few of them",** believable in a medieval fort. Never where they go (pt 2907): the artist adds the rest.
 5. **The mood:** a feeling in a few words, never an hour, weather or season (pt 2498).
 6. **Where the people stand,** for the reader; the artist sees it in the picture. **They keep to the edges, clear of the big thing** (pt 2922): the row's `clear` is the part of the width nobody reaches into, counted with each sprite's real width (a working smith takes 17 to 28% of the room).
+   - **A front piece,** in the five kinds of room that have one (pts 2300, 2933): the row names it, its place and size, and who stands behind it, different at each tier. Usually one of the two workers is behind it and one beside it; everybody in a Prison is behind its bars.
 7. **Doors only where they make sense** (pt 2927): a gate, a vault, a corridor of cells behind. A row without the field has none; the way in is from our side.
 
 **What the artist gets:**
