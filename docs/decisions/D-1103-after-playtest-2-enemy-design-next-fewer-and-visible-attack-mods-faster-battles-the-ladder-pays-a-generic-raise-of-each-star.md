@@ -5831,3 +5831,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2928. **New company: the artist's own ideas first (2026-12-27, the designer).** In place of rough layouts: "then instead of "rough layout", just do initial concept art of them. like ask ai first to draw what they think it can be to look good etc. pls read how our overall ui feels to be consistent". Fifteen pictures, the layout left to the artist: E-0694, on the page's "Concept art" tab.
 
 2929. **No decoration on the report's left border (2026-12-27, the designer, on E-0669's round 7).** "dont have the decoration on the LEFT border it makes it too busy."
+
+2932. **The report after the week is accepted on one big paper; its title and button in a medieval hand (2026-12-27, the designer, on E-0669's round 8).** "yes it looks good. save it as the concept art for that. but can you stylize the Week 25 so it looks nicer, like a medieval report"; "same for the next week button, it efels out of place". It replaces the sheets of point 2529.

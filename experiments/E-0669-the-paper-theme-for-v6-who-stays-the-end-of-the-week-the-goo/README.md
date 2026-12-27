@@ -66,4 +66,6 @@ The one paper came out wholly brown: the prompt's "one ink, no colour at all" fo
 
 **Round 8 (point 2929): the left border bare.** "dont have the decoration on the LEFT border it makes it too busy": the vine down the left edge and the one along the top are gone; the left has its two separators and the drinkers, now three and large (`prompts/tavern-three.txt`; five in that low strip were tiny and dense). `prompts/week-one-6.txt`, `raw/pics/week-one-6.png`.
 
+**Accepted (point 2932):** "yes it looks good. save it as the concept art for that." Saved as `screens/week-1-merc-company.jpg`; how to build it: concept-art.md, "The end-of-week screen". Asked for with it: the title "like a medieval report" and a Next Week button that is not out of place. Three of each (`prompts/title-*`, `button-*`, `titles.sh`), set into the page by `mock/titles.py`; waiting for the pick, then the picture is saved again and the thrall week painted.
+
 Not done: the working end-of-week screen (`week.html`) still has its older look, not the accepted picture's sheets and woodcuts; papers for tiers past 20.
