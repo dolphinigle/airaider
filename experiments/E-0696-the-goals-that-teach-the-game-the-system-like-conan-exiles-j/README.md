@@ -70,6 +70,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **"Better goods" is tier II, III and IV; "End a week with no good running short" is out (point 3016, the designer).**
 
+**Unlocked and Appears are two things (point 3017, the designer).** `UNLOCK`: when a family stands in the menu. `APPEAR`: when the game opens a card by itself, for a need or a first. Round 9 had merged them. Any lacking good opens the Market; Introduction to Production and Introduction to Building never appear. *Claude's:* the moments that only said "the path before is done" are gone too, so 17 of 35 cards appear.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).

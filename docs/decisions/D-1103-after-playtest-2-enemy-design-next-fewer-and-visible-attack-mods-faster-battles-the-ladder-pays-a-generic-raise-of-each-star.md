@@ -6000,3 +6000,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3015. **"A great name" stands after "A name for yourself": reach rungs 21 to 25 (2026-12-27, the designer, on E-0696; FT-132).** "just put the one after "a name for yourselF' that ask u to reach rung 21 through 25".
 
 3016. **"Better goods" is one good each of tier II, III and IV (2026-12-27, the designer, on E-0696; FT-132).** "better goods should be T2 T3 and T4. remove the "end week without..."". *Claude's:* its card comes up the first time a tier II good is needed; the rule on short goods moves to the toggle's step.
+
+3017. **A goal card APPEARING and being UNLOCKED are two things; any lacking good opens the Market (2026-12-27, the designer, on E-0696; FT-132).** "the first time you lack good should always open market, eragrdless. introduction to production should not have. introduciton to building dont have trigger. pls note APPEAR and UNLOCKED are different". *Claude's reading:* unlocked = it stands in the menu; appears = the game opens it by itself. This corrects Claude's part of point 3014 (every path a moment, a family appearing with its first card): 17 of 35 cards appear.
