@@ -270,6 +270,14 @@ Twelve paid pictures (`paid-<season>-whole`, `-front`, `-mid`, `-far`), $0.86; 1
 - **Weak spots left:** a hint of lilac in winter's birches; under rain the sky low down is lighter than the clouds; the Gate's own picture is the same in every season.
 - **The steps for the next country: [HOWTO.md](HOWTO.md) (point 3167).**
 
+### Round 32: the Mountains begin, two whole drafts on Codex (free)
+
+The designer: "codex gets my accepted mountains picture". `whole-mountains1`, `whole-mountains2`: one prompt, `t-mountainsf.png` attached, one take each.
+- **Kept from the accepted picture:** the tall left peak, the ring of snow peaks, the deep valley with its river thread, the waterfall, crags, old snow. Not the Taiga's twin (a cheap look: 3 and 4 of 10 alike).
+- **Size:** tallest flower about 0.2 to 0.3 of a person; path 42 to 44 units in A, 35 in B (A widens to about 60 at the very front edge). The cut edge at 759 and 769 units, level from side to side, so the fort stands without a mend.
+- **`gatewhole.py` (new):** a whole draft seen At the Gate before it is split. `tabs.mjs` (new): presses every tab and picture button of the page.
+- **Waiting:** the designer's pick, A or B.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

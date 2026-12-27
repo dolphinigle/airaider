@@ -10,7 +10,7 @@ Read this whole page before a country is begun and again at every step that cost
 
 | | Step | Made with | What is attached | Money |
 |---|---|---|---|---|
-| 1 | Summer, the whole land without the fort: two takes | Codex | see "The open question" | free |
+| 1 | Summer, the whole land without the fort: two takes | Codex | the country's accepted fort picture | free |
 | 2 | Checks and mends of step 1 | code, Codex | the draft, for a mend | free |
 | 3 | Its three layers, in the moving scene | Codex | the picked draft | free |
 | 4 | Summer at full size: the whole, then its 3 layers | OpenAI | the draft; then the full-size whole | 4 pictures, $0.29 |
@@ -30,7 +30,7 @@ A country is about 16 pictures, **$1.15**; name the price and what is attached i
 ### 2. Checks before the designer sees it
 - `python3 scale.py raw/pics/whole-<c>1.png` and `python3 ruler.py whole-<c>1`: no flower or fern over half a person (27 units); bushes to a person or so.
 - `python3 pathwidth.py raw/pics/whole-<c>1.png`: 32 to 50 units at the front edge, in the middle (1,166). It only works beside green: not in autumn or winter, nor on bare rock, so there measure by eye with the fort stood in.
-- `python3 standin.py raw/pics/whole-<c>1.png <out.jpg>`: the fort stands in it; the path meets the Gate.
+- `python3 standin.py raw/pics/whole-<c>1.png <out.jpg>`: the fort stands in it; the path meets the Gate. `python3 gatewhole.py raw/pics/whole-<c>1.png <out.jpg>`: the same draft At the Gate.
 - By a cheap look: no water, trees or shapes that make it the twin of another country.
 - **A fault in one spot is mended, never the whole repainted:** attach the draft, ask for the one change, "everything else line for line". Only the changed spots are taken from the answer (`lowflowers.py` shows how, also for a full-size picture cut into 1920 x 800 pieces).
 - Show both takes on the page, each also with the fort. The designer picks.
@@ -79,8 +79,8 @@ The link to the designer first; then the README's round, the points word for wor
 | Clouds too low (point 3164) | A cloud stands by its foot, 80 to 210 units from the top |
 | Haiku asked which is prettier | It cannot tell; it only finds faults. The designer's eye decides |
 
-## The open question, to ask before the next country
-What is attached in step 1. The rule of point 3141 is a white template of lines and nothing else (`template.py`). The Taiga that was accepted broke it: Codex had the country's accepted fort picture attached, and the designer found that one "far better" (point 3144) than the one from the template.
+## What is attached in step 1 (settled for the Mountains)
+The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex gets my accepted mountains picture". The accepted Taiga was made so too (point 3144). This is for the free Codex draft. Paid calls keep to their own rows above, and say what is attached first.
 
 ## The Mountains, next (point 3165)
 - The accepted picture is `raw/pics/t-mountainsf.png` (README round 7): the fort on a bare summit over a deep valley, no trees near, made so because the first ones read too much like the Taiga. Keep it: no lake, no birches, no forest shore.
