@@ -192,6 +192,14 @@ Three calls, each with B attached and nothing else, 131 to 143 words (`prompts/s
 
 **The recipe for every country:** accepted fort picture > the whole land from scratch, that picture attached > the designer picks > three calls, the picked picture attached > `splitcheck.py`, `cutsplit.py`.
 
+### Round 22: the first paid pictures, full size (point 3137). Waiting for the designer's pick
+
+`paid.py` (gpt-image-2.6-sunburst, high, edits, 3840 x 1600), three pictures: B painted again at full size, and the front twice with the same words, once with Codex's B attached and once with the full-size B. About a minute each.
+- **Cost: about $0.07 each, $0.21 in all, half the estimate** (1,955 output and 1,500 picture input tokens; `paid-cost.json`; the picture input is reckoned at $8 a million, not looked up).
+- **Places kept:** within 2 px of 1,942 against B; the front from the full-size B up to 4 px of 1,942 lower down (0.6% taller). Path 36 to 38 wide.
+- **Finest detail at 3,840 wide** (`sharp.py`), front from Codex's B / from the full-size B: leaves 15.8 / 19.8, meadow 13.8 / 18.5, path 11.3 / 15.6, earth 5.5 / 9.8. The small draft blown up: 6.2, 4.9, 3.9, 2.8. More is not always prettier (round 18): the designer picks.
+- `cutsplit.py` with FULL=1. Page: tab "Front, full size" (100% or fit), and a switch "Front" in the moving scene.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

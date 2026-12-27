@@ -6229,3 +6229,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3133. **The whole Taiga is version B, and it is split into three layers on Codex (2026-12-27, the designer, on E-0700 round 20).** "yes much better. do B. go"
 
 3135. **The Taiga split from one picture looks right; the water is left to Godot (2026-12-27, the designer, on E-0700 round 21).** "yes good. the water isnt but thats godot thing yea?" / "ok tell me the plan and how many aclals"
+
+3137. **The whole picture is tried once at full size on the paid API, for sharpness; then the front from it and from Codex's, side by side (2026-12-27, the designer).** "so the whole picture, why not ask openai instead?" / "yes its for sharpness. ok i think try this. do the full image one time in openai, the entire thing. then, ask to get the front part, try both using the codex and and the openai one then show me". Three paid pictures, quality high.
