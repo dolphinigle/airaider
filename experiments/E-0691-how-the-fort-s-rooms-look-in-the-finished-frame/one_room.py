@@ -2,7 +2,7 @@
 The game lays its own frame and walkway over the room's edges. The first way, the room inside its frame, is in git (round 4)."""
 import sys, os, re, glob; H = os.path.dirname(os.path.abspath(__file__)); X = glob.glob(H + '/../E-0648-*')[0]; sys.path[:0] = [H, X]
 import words as T; from PIL import Image
-Z = 1774/1536; RX, RY = 48*Z, 27*Z; SIZE = {'near': (78, 95), 'mid': (74, 91), 'far': (70, 87)}   # height and feet, % of the room; x .9, for somebody of 185 cm: 70% near the front (54% until round 16; the concept fort's people are about 80%)
+Z = 1774/1536; RX, RY = 48*Z, 27*Z; SIZE = {'near': (78, 95), 'mid': (78, 92), 'far': (78, 89)}   # height and feet, % of the room; one scale for everybody, front or back, so that heights compare (pt 2965); x .9, for somebody of 185 cm: 70% near the front (54% until round 16; the concept fort's people are about 80%)
 FORT = {1: "a mercenary company's first home, humble, handmade and cosy", 2: "a mercenary company's small, sturdy castle", 3: "a mercenary company's proud stone castle", 4: "a mercenary company's rich and luxurious castle"}
 def table():
     R = {}; b = r = None

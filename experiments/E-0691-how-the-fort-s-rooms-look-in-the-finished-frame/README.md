@@ -211,3 +211,9 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **Market 3:** two drawings. In words only the wagon filled about half the room; with its bulk drawn as a plain block in the picture fed (`wide` in `from_row.py`: a side place with size `w`) it fills 75% of the width and runs off the right edge and the top. The front strip of floor stays bare; the two usual people stand at the left, the others in front of it.
 - **People:** `SIZE` in `one_room.py` is now 78 / 74 / 70 (x .9: 70% of the room for 185 cm near the front; was 54%), behind a front piece 66. The concept fort by Haiku: 77, 73 and 80% at tiers 2, 3 and 4. `raw/shots/people-size.webp` shows both beside it.
 - The Embassy's picture, drawn for the old size, was given the bigger people without a new drawing. The other eight still show the old size. **On the designer's yes:** the frame page's people (`BIG` in E-0674 page4.html) follow, and all rooms are drawn for the new size.
+
+### Round 17: the pictures fed, at the correct heights (point 2966)
+
+- **One scale for everybody** (`SIZE`: 78 near, middle, far and behind a front piece; only the feet differ, 95 / 92 / 89 / 86): 185 cm is 70% of the room's height, 174 cm 66%, 234 cm (the tallest here, a wolfkin) 89%.
+- `from_row.py`: with bigger people the seldom third to fifth stand in front of a thing at the back wall, and at the edges of one in the middle; in a deeper room only what stands in the middle keeps them away.
+- `plansheet.py` puts the ten pictures fed on the page and writes the heights on the Market's. **Waiting for the designer;** the ten rooms are not drawn again yet.
