@@ -54,6 +54,7 @@ The land's picture has 2.5 floors of earth; the game can go 10 floors down. One 
    **Then the join is always painted anew over an empty band** (`deep.py asks`, `prompts/paid-mountains-deepjoin.txt`, `deep.py lays`): the painter leaves a line where the strip ended. `python3 linecheck.py <front.webp> <deep.webp>`: over 5 is a line, as the designer saw in the Mountains.
 2. The other seasons: the same deep rock, only the join painted anew: `deep.py asks`, `prompts/deep-taiga-winter.txt`, `deep.py lays`.
 3. `python3 lookdeep.py <front.webp> <deep.webp>` (a line at the join?), `node down.mjs <page folder> <out>` (the scene looked down into).
+**Something at a fixed depth (the Riverlands' lake, point 3211):** a flat strip of its colour is laid on the attached picture at that height, and the prompt says it is only a placeholder; scene y = deep picture units + 805. The lowest cellar ends at scene y 1,628.
 **Write in every season's prompt: "The cut-open [granite] below stays exactly as it is, stone for stone."** Then the seasons' ground is about 0.9 alike and ONE deep picture serves all four (`deep.py lay` once for each season's front): 2 more paid pictures a country (the rock, the join), $0.14. The Taiga's seasons had been painted without it and needed 3 joins.
 
 ### 4 and 5. Summer at full size
@@ -93,6 +94,7 @@ The link to the designer first; then the README's round, the points word for wor
 | Sun, rays or mist painted into a dark land (point 3198) | Every land in "plain, even daylight from above, no sun, no rays, no mist, no glow"; its mood is in its materials and its own sky in `LANDS`; then `hours.py` on stills of every hour and weather |
 | A pink tint on stone edges and in small windows | `FLOOR=-99 detint.py` for grey stone, plain `detint.py` where there are flowers |
 | A thing stands in two layers and shows twice (the Wasteland's leaning tower) | In the prompt of the layer behind: "belongs to another layer: leave it out completely"; then ask a cheap look at stills with the camera at both ends whether anything appears twice |
+| A gigantic tree or boulder in front (point 3210; "one mighty old oak", "one giant tree" were my own words) | Never "mighty", "giant", "huge" in front. "Ordinary young trees of a natural size beside a fort, trunks no thicker than the footpath is wide", or an open front |
 | Haiku asked which is prettier | It cannot tell; it only finds faults. The designer's eye decides |
 
 ## What is attached in step 1 (settled for the Mountains)
@@ -102,5 +104,6 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Taiga:** done, four seasons and deep ground, all full size.
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
 - **Plains:** summer at full size, accepted (point 3203). Spring, autumn, winter (`PNS PNA PNW`) and the deep ground (`DPU DPS DPA DPW`) are Codex drafts in the scene. Next, on the designer's go: 14 paid pictures, $1.00 (3 wholes from `pseason-*1`, 9 layers, the deep rock from `deep-plains1`, its join). Cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1` (`FULL=1` paid, `FROST=1` winter), then `detint.py`.
-- **Wasteland:** `raw/pics/whole-wasteH15.png`, four layers `WHfront WHclose WHmid WHfar` from `sp-waste-front2 -close2 -mid3 -far2` (`FARLOW=.33 LOW=778`; `FLOOR=-99 detint.py`; `footcheck.py WHclose WHfront fix`). Waiting on the designer; then full size: 5 pictures, $0.36.
-- **Forest** (`whole-forest5`, `8`), **Jungle** (`whole-jungle10`), **Riverlands** (`whole-riverlands4`, `7`): whole drafts shown, waiting for the picks. Then step 3. The Forest's lake and the Riverlands' river need `water` with their own waterlines. The Jungle has rains and a dry season in place of autumn and winter (`lands.txt`).
+- **Wasteland:** summer at full size (points 3209), four layers `WHfront WHclose WHmid WHfar` from `paid-waste-*` (`FULL=1 FARLOW=.33 LOW=778 HIGH=.76 TRENCH=1`; `FLOOR=-99 detint.py`; `footcheck.py WHclose WHfront fix`). Deep ground `DWS` is a draft. Left: the seasons, if the designer wants them here, and the deep ground at full size.
+- **Riverlands:** draft B picked (`whole-riverlands7`), in the scene as a free draft (`RVfront RVmid RVfar`, `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`), river mask `RVwater`, deep ground with the lake `DRU`. Waiting on the designer; then full size.
+- **Forest** (`whole-forest9`, `10`), **Jungle** (`whole-jungle12`, `13`): new drafts without giants, waiting for the picks. Then step 3. Their lake and river can use `ripple`. The Jungle has rains and a dry season in place of autumn and winter (`lands.txt`).

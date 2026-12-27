@@ -6369,3 +6369,11 @@ Next: the remaining concept art (concept-art.md section 7).
 3207. **Tier 4 is fine but for the Captive Grounds and the Port (2026-12-28, the designer, on E-0691 round 51).** "captive grounds having outdoors bed makes no sense. pls check what captive grounds is for both." / "the rest looks fine" / "port is wrong actually, por tis always UNDERGROUND" / "so it should be a gorrgeous underground port". So: no beds in the Captive Grounds, above or below; the Port is a cavern with no sky and no open sea (point 2258 again). *Claude's reading:* the Captive Grounds are where thralls off duty sit, warm themselves and are looked after, under guard; they sleep in the Prison.
 
 3208. **The world map is accepted: it is the game's core map** (2026-12-28, the designer; E-0704). The painted world with its nine kingdoms, twelve great cities and 360 places, as it stands after round 19; its home is `docs/design/world-map.md` with `world-map.json`. *Claude's reading:* the two small things asked about (the prison island before the sea fort, no courthouse painted) stay as they are. Verbatim: "LGTM this will do. save and record."; "this will serve as the game core map."
+
+3209. **The Wasteland is good; it is painted at full size (2026-12-28, the designer).** "wasteland good, go ahead and openai it."
+
+3210. **No gigantic stones or trees in front of the Forest and the Jungle (2026-12-28, the designer).** "forest has gigantic stone / tree which is weird. jungle too." So what stands on the front ground is of a natural size beside the fort, in every land: a trunk no thicker than the footpath is wide.
+
+3211. **Under the Riverlands' tenth floor lies water (2026-12-28, the designer).** "for the underground section at the very bottom should be water for this, just under the 10th floor."
+
+3212. **The Riverlands' draft B is picked (2026-12-28, the designer).** "riverlands B is good i think".
