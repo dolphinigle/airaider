@@ -9830,8 +9830,27 @@
    "movement": false,
    "place": "At evening, in drifting mist, beneath an old stone bridge"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "fingers silent notes, the moray coiling round it",
+   "hurt": "fish skull string breaks, moray flinching into a knot",
+   "debuffed": "flute dribbles water, moray sinking to the ground",
+   "cry": "pipes one shrill note, moray's jaws stretching open",
+   "blow": "pipes the moray into a straight, biting dart",
+   "defeated": "curled face down, the moray draped over its hump"
+  },
+  "art": {
+   "who": "Scrawny hunchbacked eel-headed monster, mottled green, with long gaping snout, ribbon spine fin, grey wrappings and thin bone flute, with a giant scarred moray floating beside it.",
+   "idle": "It fingers its bone flute in silence, staring slyly, while the giant moray coils slowly around it.",
+   "hurt": "It ducks with both arms over its head, fish skulls scattering, the moray cringing into a tight knot above.",
+   "torn": "fish skull necklace snapped, both arm wrappings ripped to trailing shreds",
+   "debuffed": "It hunches miserably over a flute dribbling water, the moray sinking limply to the ground behind it.",
+   "cry": "It pipes hard with its snout raised, the moray towering above with jaws stretched open.",
+   "windup": "It leans back to the left, flute raised high, the moray coiled tight above its hump.",
+   "attack": "It lunges to the right, piping hard, the moray shooting out straight ahead with its jaws biting.",
+   "defeated": "It lies curled face down, the limp moray draped over its hump, the flute beside them.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "eldritch-animal-master-elite-a": {
   "round": "pilot-splash",
@@ -13479,8 +13498,27 @@
    "movement": true,
    "place": "In the early morning, under a clear sky, in a thatched farmyard"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "sits brooding on a clutch of glowing eggs",
+   "hurt": "honks, neck kinked, an egg popping out behind",
+   "debuffed": "neck drags along the ground, eggs gone dull",
+   "cry": "hisses with flat neck and beating jelly wings",
+   "blow": "slings a glass egg with its whipping neck",
+   "defeated": "goose-shaped puddle around one unbroken egg"
+  },
+  "art": {
+   "who": "Creature: a goose of wobbling lime jelly with a long dripping neck, a flat brown leathery beak, and a row of glass-blue eggs inside its fat belly.",
+   "idle": "It sits brooding on a clutch of glass-blue eggs, neck held tall, glaring to the right.",
+   "hurt": "It honks in outrage, its neck kinked sharply, as a blue egg pops out behind it.",
+   "torn": "",
+   "debuffed": "It waddles weakly with its long neck dragging along the ground, the eggs in its belly dull.",
+   "cry": "It hisses with its neck stretched low and flat, both jelly wings beating high in fury.",
+   "windup": "It coils its long neck far back to the left, a glass-blue egg in its beak, glaring.",
+   "attack": "It whips its long neck out to the right, the blue egg just leaving its beak.",
+   "defeated": "It has melted into a goose-shaped puddle, eyes shut, around one unbroken blue egg.",
+   "grip": "body"
+  },
+  "sheet": "pilot-rest"
  },
  "slimes-shooter-boss-a": {
   "round": "pilot-one",
@@ -20248,8 +20286,27 @@
    "movement": false,
    "place": "golden sunset, a grassy duelling field full of planted broken swords"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "counts the snapped blades on his mantle, longsword grounded",
+   "hurt": "staggers as snapped blades burst from his mantle",
+   "debuffed": "bows beneath his mantle of blades, longsword sagging",
+   "cry": "beckons with one gauntlet, broken blades bristling",
+   "blow": "thrusts the great longsword straight through",
+   "defeated": "empty plate armour amid scattered snapped blades"
+  },
+  "art": {
+   "who": "Tall commanding skeleton knight in scarred full plate, long white hair, gold-stapled cleft skull, mantle of snapped sword blades, great longsword.",
+   "idle": "He rests one hand on his grounded longsword and calmly counts the snapped blades on his shoulder.",
+   "hurt": "He staggers under the blow, teeth clenched, as snapped blades burst loose from his mantle.",
+   "torn": "half the mantle of blades broken off, one shoulder plate gone, waist sash ripped",
+   "debuffed": "He stands bowed under the weight of his mantle of blades, the longsword sagging to the ground.",
+   "cry": "He beckons the enemy with one gauntlet, proud and deadly calm, the blades on his shoulders bristling.",
+   "windup": "He leans back to the left, the great longsword drawn back beside his head in both hands.",
+   "attack": "He drives the great longsword straight out to the right with both hands, his whole weight behind it.",
+   "defeated": "His armour lies empty in a low heap, the skull resting among scattered snapped blades.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "skeletons-single-target-wizard-boss-a": {
   "round": "pilot-one",
@@ -20818,8 +20875,27 @@
    "movement": true,
    "place": "Night, in a stone distillery full of copper stills"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "juggles a hot flask between gloved hands",
+   "hurt": "coughs out sparks, copper buckles popping off",
+   "debuffed": "puffs only thin smoke at a cold flask",
+   "cry": "slams her tail down, glowing flasks held aloft",
+   "blow": "bowls a glowing copper flask low underarm",
+   "defeated": "slumped over her tail, smoke curling from her nostrils"
+  },
+  "art": {
+   "who": "Curvy dragonkin woman, wild dark red hair, two black dragon horns, thick copper-scaled tail, black leather bustier and skirt, round copper flasks.",
+   "idle": "She tosses a hot copper flask from one gloved hand to the other, tail curling, eyes fierce.",
+   "hurt": "She doubles over coughing, cheeks puffed, tail whipping up as copper buckles pop off her bustier.",
+   "torn": "bustier split down one side, skirt ripped to the hip, one glove torn off",
+   "debuffed": "She hunches over a cold copper flask, blowing on it in vain, tail dragging limply.",
+   "cry": "She slams her tail on the ground and lifts a copper flask high in each hand, roaring.",
+   "windup": "She leans back to the left, one arm swung high behind her with a copper flask.",
+   "attack": "She lunges low to the right, bowling the copper flask underarm, just out of her fingers.",
+   "defeated": "She lies slumped face down over her own curled tail, an empty flask beside her.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "vampires-monk-elite-a": {
   "round": "pilot-one",
@@ -23548,8 +23624,27 @@
    "movement": true,
    "place": "Windy, grey dawn, on a wooden pier above rough sea"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "swings the net's weights, measuring her catch",
+   "hurt": "folds over the harpoon shaft, net hooks tearing loose",
+   "debuffed": "reels seasick, gull wings drooping, harpoon trailing",
+   "cry": "hauls in an empty net, beckoning souls",
+   "blow": "hurls the barbed harpoon, its line streaming behind",
+   "defeated": "washed up on her side, gull wings bedraggled"
+  },
+  "art": {
+   "who": "Broad, heavy-thighed angel woman with long damp sea-blue hair, black-tipped white gull wings and gold halo, carrying a weighted gold net and long barbed harpoon.",
+   "idle": "She leans on her upright harpoon, slowly swinging the net's gold weights, with a hungry look.",
+   "hurt": "She folds over her harpoon shaft, winded, her long hair and net thrown forward.",
+   "torn": "net hooks and gold belt tearing loose, wrap ripped at the hip, pearl strings snapped",
+   "debuffed": "She reels seasick, one hand over her mouth, gull wings drooping, the harpoon trailing behind her.",
+   "cry": "She hauls in her empty gold net with one hand and beckons hungrily with the other.",
+   "windup": "She leans back to the left, the barbed harpoon raised high behind her shoulder, its line coiled.",
+   "attack": "She lunges to the right, hurling the barbed harpoon, its line streaming back to her hand.",
+   "defeated": "She lies curled on her side, exhausted, wet hair and bedraggled gull wings spread over her net.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "celestials-single-target-wizard-boss-a": {
   "round": "pilot-one",
@@ -24797,8 +24892,27 @@
    "movement": false,
    "place": "Late afternoon, overcast, a cracked stone quarry with timber cranes"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "measures the squad between his brass dividers",
+   "hurt": "set-squares snap off as his chest strap bursts",
+   "debuffed": "is pulled stooping by his own lead weight",
+   "cry": "drops the plumb weight, making the ground jump",
+   "blow": "swings the lead weight forward on its chain",
+   "defeated": "sprawled on his coat, chained to the sunken weight"
+  },
+  "art": {
+   "who": "Huge muscular dragonkin man with a long narrow dragon's head, brass-capped horns, lead-grey scales, a thick tail, and a giant lead weight on a chain.",
+   "idle": "He squints calmly through his open brass dividers, the great lead weight resting at his feet.",
+   "hurt": "He rocks back on his thick tail, snarling, as his chest strap bursts and set-squares fly.",
+   "torn": "chest strap burst, set-squares snapped, long coat ripped off one shoulder",
+   "debuffed": "He stoops deeply, straining, both arms dragged down by the chain of his lead weight.",
+   "cry": "He drops the huge lead weight and the ground cracks and jumps beneath it, roaring.",
+   "windup": "He leans far to the left, the lead weight swung up high behind him on its chain.",
+   "attack": "He heaves himself right, swinging the huge lead weight out on its short, taut chain.",
+   "defeated": "He lies sprawled on his spread coat, chained to the lead weight sunk in the ground.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "soldiers-balanced-fighter-normal-b": {
   "round": "pilot-one",
@@ -27317,8 +27431,27 @@
    "movement": false,
    "place": "Sunny noon, a walled orchard of old apple trees"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "wipes its long sting clean between hind legs",
+   "hurt": "knocked spiralling backward, wings out of beat",
+   "debuffed": "crawls on the ground, wings stuck together",
+   "cry": "salutes with its sting raised, wings droning",
+   "blow": "thrusts its long sting in a fencer's lunge",
+   "defeated": "nose down, sting stuck upright like a planted sword"
+  },
+  "art": {
+   "who": "Man-sized hornet, a creature hovering upright, broad orange head with heavy black jaws, very narrow waist, yellow and black banded belly ending in a rapier-long sting.",
+   "idle": "It hovers upright, wiping its long sting clean between its hind legs, staring coldly to the right.",
+   "hurt": "It spirals backward through the air, tipped nearly upside down, wings bent in different directions and legs flailing.",
+   "torn": "one wing ripped at the edge, one feeler snapped",
+   "debuffed": "It crawls along the ground on shaky legs, its wings stuck together in a crumpled bundle.",
+   "cry": "It hovers tall with its long sting raised high in salute, wings spread wide, jaws gaping.",
+   "windup": "It hovers coiled back to the left, belly curled tight beneath it, the long sting drawn back.",
+   "attack": "It lunges to the right with its whole body stretched out behind the long sting, jaws open.",
+   "defeated": "It lies crumpled nose down on the ground, wings limp, its long sting sticking straight up.",
+   "grip": "body"
+  },
+  "sheet": "pilot-rest"
  },
  "insects-balanced-fighter-boss-a": {
   "round": "pilot-rest",
@@ -27587,8 +27720,27 @@
    "movement": false,
    "place": "Orange sunset, a cliff ledge over a winding trade road"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "strokes the crossbow's folded mantis limbs like a pet",
+   "hurt": "eyepiece flies off, corset lace snapping",
+   "debuffed": "slumps over the crossbow, its mantis limbs twitching",
+   "cry": "flips up her eyepiece and beckons her target",
+   "blow": "fires the giant crossbow, mantis limbs snapping forward",
+   "defeated": "lies beneath her crossbow, its limbs folded over her"
+  },
+  "art": {
+   "who": "Voluptuous arachne woman, dark-skinned human upper body on a broad black spider body, thick violet curls pinned to one side, black eyepiece, giant crossbow of black mantis limbs.",
+   "idle": "She strokes the folded mantis limbs of her giant crossbow like a pet, coolly watching the right.",
+   "hurt": "She twists away from the blow, startled, her eyepiece flying off and her corset lace snapping.",
+   "torn": "corset laces burst and side split, bust still covered, one elbow glove shredded, eyepiece broken off",
+   "debuffed": "She slumps heavily over her giant crossbow, exhausted, its mantis limbs hanging crookedly.",
+   "cry": "Front spider legs cradling her giant crossbow, she flips up her eyepiece and beckons with one finger.",
+   "windup": "She rears back to the left, hugging the giant crossbow upright, its mantis limbs cocked wide open.",
+   "attack": "She thrusts the giant crossbow out to the right, mantis limbs snapped forward, the bolt just leaving it.",
+   "defeated": "She lies face down beneath her giant crossbow, its mantis limbs folded over her.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "insects-shooter-normal-a": {
   "round": "pilot-rest",
@@ -33647,8 +33799,27 @@
    "movement": true,
    "place": "Smoky sunset, before a broken castle gate of splintered oak"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "sits astride her upended maul, spitting on her palms",
+   "hurt": "tumbles over her maul, cuirass strap bursting",
+   "debuffed": "wipes her face with the neckerchief, maul dragging",
+   "cry": "heaves an arm forward, bellowing the ram-crew's count",
+   "blow": "rams the maul's head forward like a battering ram",
+   "defeated": "lies snoring-flat, head pillowed on the maul"
+  },
+  "art": {
+   "who": "A thickset, powerful siege sergeant, a woman with two short dirty-blonde braids, scratched steel cuirass, yellow neckerchief and mustard hose, and a huge iron-bound oak maul.",
+   "idle": "She sits astride her upended maul, spitting on her palms, eyeing the right with a snarl.",
+   "hurt": "She tumbles backward over her own maul, boots in the air, her cuirass swinging open.",
+   "torn": "cuirass hanging open by one strap over a torn undershirt, hose ripped at both thighs",
+   "debuffed": "She wearily wipes her face with her neckerchief, dragging the maul behind her by its handle.",
+   "cry": "She heaves one arm forward to the right, bellowing, the maul propped on her shoulder.",
+   "windup": "She crouches back to the left, the maul pulled in level at her hip with both hands, snarling.",
+   "attack": "She charges right, ramming the maul's head straight forward at full reach with both hands.",
+   "defeated": "She lies flat on her back, mouth open, her head pillowed on the maul.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "western-kingdom-heavyweight-boss-a": {
   "round": "pilot-rest",
@@ -54775,8 +54946,27 @@
    "movement": true,
    "place": "In the early evening, in soft light, by a street fountain"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "balances a sickle upright on her nose",
+   "hurt": "bounces backward, bell collar bursting, bodysuit seam split",
+   "debuffed": "staggers knock-kneed, one sickle hooked in her bell collar",
+   "cry": "takes a mocking bow, collar bells jingling",
+   "blow": "bowls a spinning sickle underarm",
+   "defeated": "lies heels over head, pointed shoes flopped past her ears"
+  },
+  "art": {
+   "who": "Curvy catfolk woman with silver-grey cat ears and curling tail, two high silver buns, half indigo and half saffron bodysuit, bell collar, silver sickles",
+   "idle": "She balances a silver sickle upright on the tip of her nose, arms spread, playful and sly.",
+   "hurt": "She bounces backward on one foot, startled, silver bells scattering from her burst collar.",
+   "torn": "bell collar burst, bodysuit seam split down one side, one sleeve torn off",
+   "debuffed": "She staggers knock-kneed and dizzy, a silver sickle hooked in her bell collar.",
+   "cry": "She takes a deep mocking bow, one arm swept wide with a sickle, grinning wickedly.",
+   "windup": "She leans far back to the left on one leg, a silver sickle swung high behind her.",
+   "attack": "She lunges low to the right, bowling the sickle underarm, the blade spinning just ahead of her.",
+   "defeated": "She lies folded heels over head, dazed, her pointed shoes flopped past her ears.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "catfolk-bazaar-thrower-boss-a": {
   "round": "pilot-rest",
@@ -58105,8 +58295,27 @@
    "movement": true,
    "place": "Afternoon, windy with fast clouds, on a grassy hilltop"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "whittles a splinter off the ash shaft",
+   "hurt": "bends double around a blow to the midriff",
+   "debuffed": "trails her spearhead behind her, collar fur flattened",
+   "cry": "hops on one leg, whooping, spear shaken sideways",
+   "blow": "sweeps the broad spearhead low through the grass",
+   "defeated": "crumpled on her knees, ash shaft splintered beneath"
+  },
+  "art": {
+   "who": "An athletic wolfkin woman with dark brown skin, grey wolf ears and tail, ash-grey hair shaved at the sides, thick fur collar, broad-bladed spear.",
+   "idle": "She whittles a splinter off the upright spear's shaft with a small bone knife, watchful.",
+   "hurt": "She folds double around a blow to the belly, clutching her spear, teeth gritted.",
+   "torn": "fur collar ripped half off, chest wrap frayed, hide shorts split at the hip",
+   "debuffed": "She trudges along bent and weary, trailing her spearhead on the ground behind her.",
+   "cry": "She hops on one leg, whooping fiercely, shaking her spear sideways above her head.",
+   "windup": "She crouches low, twisted far to the left, the spear drawn back behind her in both hands.",
+   "attack": "She sweeps the spear low to the right at ankle height, lunging deep, jaw set.",
+   "defeated": "She sits crumpled on her knees, head bowed, over her spear's splintered shaft.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "wolfkin-tribes-balanced-fighter-normal-c": {
   "round": "pilot-rest",
@@ -60385,8 +60594,27 @@
    "movement": false,
    "place": "Evening, by torchlight, in a great timber mead hall"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "lets honey drip slowly onto her golden brooch",
+   "hurt": "amber beads burst, mead sloshing over her dress",
+   "debuffed": "sways woozily, horn dribbling its last dull drops",
+   "cry": "raises a mocking toast to the squad's funeral",
+   "blow": "flings a glowing wave of mead from the horn",
+   "defeated": "lies beside her emptied horn, honey pooling"
+  },
+  "art": {
+   "who": "Voluptuous mature wolfkin woman with honey-blonde curls piled high, brown wolf ears and tail, heavy amber beads and a huge carved drinking horn.",
+   "idle": "She tips her huge drinking horn, slowly dripping honey onto her golden brooch with a knowing smirk.",
+   "hurt": "She reels, bead necklace bursting, as mead sloshes from her horn over her dress.",
+   "torn": "amber necklace burst, one dress sleeve torn away, skirt split ripped up to the hip",
+   "debuffed": "She sways woozily, her huge horn hanging upside down and dribbling its last drops.",
+   "cry": "She raises her huge drinking horn high in a mocking toast, smirking wickedly.",
+   "windup": "She twists away to the left, the huge brimming horn drawn back behind her shoulder.",
+   "attack": "She swings the huge horn out to the right, flinging a thick wave of mead from it.",
+   "defeated": "She lies on her side by her emptied horn, honey pooling around it.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "wolfkin-tribes-witch-shaman-normal-a": {
   "round": "pilot-rest",
@@ -63535,8 +63763,27 @@
    "movement": true,
    "place": "Rust-red evening, dry air, between towering heaps of scrap iron"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "checks her sneer in a spoon from her crown",
+   "hurt": "lurches, tin scraps shearing off her gown",
+   "debuffed": "creaks along rusted stiff, junk monster falling apart",
+   "cry": "scrapes the pipe sceptre down her tin gown",
+   "blow": "wrenches the pipe sceptre up, junk jaws rearing",
+   "defeated": "buried in dead scrap, spoon crown on top"
+  },
+  "art": {
+   "who": "Goblin woman, curvy and haughty, with a long crooked nose, rust-orange curls piled high, a crown of bent spoons, tin-scrap gown and rusty pipe sceptre.",
+   "idle": "She admires her own sneer in a spoon plucked from her crown, sceptre propped beside her.",
+   "hurt": "She lurches sideways, outraged, clutching her crown as tin scraps shear off her gown.",
+   "torn": "tin gown sheared open at the thigh and midriff, one shoulder piece gone, chain necklace snapped",
+   "debuffed": "She creaks along rusted stiff, leaning on her sceptre, her junk monster falling apart behind her.",
+   "cry": "She scrapes the pipe sceptre down her tin gown like a washboard, sneering with glee.",
+   "windup": "She crouches to the left, pipe sceptre dragged back low, its end hooked in piled scrap.",
+   "attack": "She wrenches the pipe sceptre up to the right, a jagged-jawed junk monster rearing out ahead.",
+   "defeated": "She lies buried in a heap of dead scrap, one limp hand out, spoon crown on top.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "greenskins-support-mage-normal-a": {
   "round": "pilot-rest",
@@ -71035,8 +71282,27 @@
    "movement": false,
    "place": "rainy night, covered wooden temple porch with lanterns"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "traces a knuckle rune, testing its glow",
+   "hurt": "gives ground lightly, silver clasps bursting, tunic tearing",
+   "debuffed": "hides her fizzling fists under her arms, shivering",
+   "cry": "raises crossed fists, knuckle runes blazing red",
+   "blow": "whips a flaring backfist round, sash flying",
+   "defeated": "sits folded over, unlit fists open in lap"
+  },
+  "art": {
+   "who": "Slender Northern woman, a bare-fisted seeress with a long sleek dark red ponytail, slit slate tunic, wide red sash and red rune tattoos on her forearms.",
+   "idle": "She traces the runes on her raised fist with one fingertip, calm and deadly.",
+   "hurt": "She springs lightly back on her toes, tunic tearing open, silver clasps flying, glaring coldly.",
+   "torn": "tunic torn off one shoulder and at the midriff, skirt panel ripped away, sash shredded",
+   "debuffed": "She hunches over shivering, both fists tucked under her arms, miserable.",
+   "cry": "She raises her crossed fists high before her face, glaring over them in cold fury.",
+   "windup": "She twists far away to the left, one fist coiled back past her shoulder, glaring coldly.",
+   "attack": "She whips the back of that fist out to the right, sash and ponytail flying, merciless.",
+   "defeated": "She sits folded over her knees, head hanging, open hands limp in her lap.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "northern-jarldom-monk-boss-b": {
   "round": "pilot-rest",
@@ -73285,8 +73551,27 @@
    "movement": false,
    "place": "Hot dusk, in a fire temple cut into red rock"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "smoulders with bowed head, green fire dripping",
+   "hurt": "reels, gold collar cracking, scales flying off",
+   "debuffed": "coughs black smoke, unhinged jaw dangling",
+   "cry": "rakes sparks from his gold collar with claws",
+   "blow": "spews one lance of green flame",
+   "defeated": "on his back, green embers dying between ribs"
+  },
+  "art": {
+   "who": "Burly undead dragon-headed man, dull red scales peeling off mould-green hide, two horns, jaw hanging by sinews, rotted-open throat, broad gold collar, red kilt.",
+   "idle": "He stands hunched with his horned head bowed, green fire dripping from his hanging jaw.",
+   "hurt": "He reels with his horned head flung back, gold collar cracking apart, red scales flying off.",
+   "torn": "gold collar cracked in two, kilt ripped high up one thigh, one arm ring snapped",
+   "debuffed": "He doubles over coughing, clutching his rotten throat, his unhinged jaw dangling low.",
+   "cry": "He rakes the claws of both hands down his gold collar, horned head thrown back in fury.",
+   "windup": "He rears back to the left, horned head drawn far behind him, rotten throat swollen full.",
+   "attack": "He lurches far to the right, neck stretched out, spewing one long straight lance of green flame.",
+   "defeated": "He lies crumpled on his back, horned head lolling, claws curled over his bare ribs.",
+   "grip": "body"
+  },
+  "sheet": "pilot-rest"
  },
  "zombies-single-target-wizard-elite-b": {
   "round": "pilot-rest",
@@ -74185,8 +74470,27 @@
    "movement": false,
    "place": "Moonlit night, on a mossy fallen trunk in a deep old forest"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "combs the lynx's mossy fur with hooked claws",
+   "hurt": "skids back, spotted pelt ripping, lynx recoiling",
+   "debuffed": "totters, the lynx tugging her up by her pelt",
+   "cry": "scores the ground with her claws, lynx yowling",
+   "blow": "dives in beside her lynx, claws raking together",
+   "defeated": "lies across her still lynx, moss covering both"
+  },
+  "art": {
+   "who": "Athletic hairless slate-skinned ghoul woman with a half-skull face, long bone claws and a spotted pelt, beside a large dead moss-furred lynx",
+   "idle": "She crouches over her dead lynx, slowly combing its mossy back with hooked claws, watchful.",
+   "hurt": "She skids back on all fours, snarling in pain, as the lynx recoils beside her.",
+   "torn": "spotted pelt ripped open at shoulder and hip, one shin wrap hanging loose",
+   "debuffed": "She totters with drooping arms while the lynx tugs her up by her pelt.",
+   "cry": "She rakes the ground with her claws and shrieks, the lynx yowling beside her.",
+   "windup": "She and her lynx crouch back to the left, her right claws drawn high behind her.",
+   "attack": "She dives low to the right beside her leaping lynx, both raking with outstretched claws.",
+   "defeated": "She lies limp across her still lynx, moss creeping over them both.",
+   "grip": "body"
+  },
+  "sheet": "pilot-rest"
  },
  "zombies-animal-master-boss-a": {
   "round": "pilot-rest",
@@ -74575,8 +74879,27 @@
    "movement": false,
    "place": "In the morning, under a clear sky, in a sandstone city gateway."
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "bars the way, one flat palm raised",
+   "hurt": "clutches her tower crown as turrets break off",
+   "debuffed": "sandstone gown crumbling, she props her gate upright",
+   "cry": "raises her gate shield high, commanding the line",
+   "blow": "swings her gate shield sideways on its edge",
+   "defeated": "toppled face down, carved tower crown crumbled"
+  },
+  "art": {
+   "who": "Living statue of a goddess, a tall, voluptuous woman of honey sandstone, with a crown of small towers, slit gown and tall arched gate-shaped shield.",
+   "idle": "She bars the way with one flat palm raised, her gate shield upright beside her, haughty.",
+   "hurt": "She ducks and clutches her tower crown with one hand as its turrets break off, outraged.",
+   "torn": "crown turrets, one gown shoulder and the skirt's side broken off, bust and hips covered",
+   "debuffed": "She sags wearily against her upright gate shield, propping it with her shoulder, her gown crumbling.",
+   "cry": "She lifts her gate shield high overhead with both hands, shouting a proud command.",
+   "windup": "She twists far back to the left, hauling the upright gate shield behind her shoulder with both hands.",
+   "attack": "She swings the gate shield edge-first to the right at full reach with both hands, coldly furious.",
+   "defeated": "She lies toppled face down over her fallen gate shield, her tower crown in pieces.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "gargoyles-guardian-boss-a": {
   "round": "pilot-rest",
@@ -74905,8 +75228,27 @@
    "movement": true,
    "place": "At dusk, after rain, beside the gutter of a back lane."
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "gnaws a stolen boot heel, eyes up",
+   "hurt": "bowls head over tail, needle teeth scattering",
+   "debuffed": "wobbles in circles, tongue hanging out",
+   "cry": "chatters its needle teeth, hopping on the spot",
+   "blow": "flings itself forward, teeth first, at a knee",
+   "defeated": "lies curled tiny, jaws locked on its tail"
+  },
+  "art": {
+   "who": "A cat-sized granite grotesque, a squat creature with huge ragged ears, a squashed snout, an oversized jaw of needle teeth and a mossy back.",
+   "idle": "It crouches over a stolen boot heel, gnawing it, spiteful eyes watching the right.",
+   "hurt": "It tumbles backward head over tail, needle teeth scattering from its open jaws.",
+   "torn": "several needle teeth knocked out, one ragged ear chipped",
+   "debuffed": "It wobbles dizzily on its bowed legs, head tipping over, tongue hanging out.",
+   "cry": "It hops on the spot, chattering its needle teeth in a spiteful grin.",
+   "windup": "It squats back to the left, tightly bunched, huge jaws gaping, ready to leap.",
+   "attack": "It flings itself low to the right, stretched out flat, needle teeth snapping shut.",
+   "defeated": "It lies curled up tiny on its side, jaws locked on its own stubby tail.",
+   "grip": "body"
+  },
+  "sheet": "pilot-rest"
  },
  "gargoyles-rogue-normal-c": {
   "round": "pilot-rest",
@@ -83444,8 +83786,27 @@
    "movement": true,
    "place": "On a thundery afternoon, on a sharp bare mountain peak"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "holds up the rod, feeling for a storm",
+   "hurt": "convulses, copper armlets uncoiling, waistcloth ripping",
+   "debuffed": "stands rigid, lightning locking his copper-ringed limbs",
+   "cry": "pounds his chest with the rod, thunder answering",
+   "blow": "hurls caught lightning off the rod like a javelin",
+   "defeated": "on his back, bent rod smoking on his chest"
+  },
+  "art": {
+   "who": "Tall, muscular dragonkin man with a sleek cobalt dragon's head, windswept white mane, swept-back horns, bare cream-plated chest and a long bronze rod",
+   "idle": "He holds the long bronze rod high in one hand, sniffing the wind for a storm.",
+   "hurt": "He convulses with his back arched and limbs flung stiff, the copper armlets uncoiling.",
+   "torn": "copper armlets sprung open, waistcloth ripped short, studded belt snapped",
+   "debuffed": "He stands locked rigid, arms clamped to his sides, straining with gritted fangs.",
+   "cry": "He pounds his chest with the bronze rod and roars defiantly at the sky.",
+   "windup": "He leans far back to the left, the long bronze rod drawn behind his shoulder like a javelin.",
+   "attack": "He lunges to the right, whipping the long bronze rod forward at full stretch, roaring.",
+   "defeated": "He lies flat on his back, knees bent, the bent bronze rod across his chest.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "dragons-single-target-wizard-boss-a": {
   "round": "pilot-rest",
@@ -86253,8 +86614,27 @@
    "movement": false,
    "place": "hot hazy afternoon, wet sand under leaning palm trees"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "listens to the rattle against her ear",
+   "hurt": "coral anklets burst as she's swept off her feet",
+   "debuffed": "shakes a silent rattle, its shell plugged with sand",
+   "cry": "shakes the rattle behind her swaying hips",
+   "blow": "swings the rattle low, dragging sand forward",
+   "defeated": "sprawled like a sunbather, rattle's driftwood handle snapped"
+  },
+  "art": {
+   "who": "Curvy island woman, a beach witch with a big loose cloud of black curls, white cowrie halter top, low sand-coloured sarong, large shell rattle on a driftwood handle",
+   "idle": "She leans her head on the big shell rattle, listening to it with a lazy, taunting look.",
+   "hurt": "She is swept off her feet, both legs in the air, coral beads flying, startled.",
+   "torn": "coral anklets burst, sarong torn high up one hip, some cowrie shells broken off the halter",
+   "debuffed": "She stoops and shakes her rattle, wet sand clogging its shell, baffled and weary.",
+   "cry": "She sways her hips and shakes the rattle behind her, taunting the enemy over her shoulder.",
+   "windup": "She twists away to the left, the shell rattle drawn back high behind her, eyes narrowed.",
+   "attack": "She swings the rattle low to the right in a deep lunge, dragging wet sand along, fierce.",
+   "defeated": "She lies sprawled on her back like a sunbather, the rattle beside her with its handle snapped.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "southern-isles-hexer-normal-c": {
   "round": "pilot-rest",
@@ -87663,8 +88043,27 @@
    "movement": false,
    "place": "hot overcast dusk, a wide mudbank among reeds at a river mouth"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "scrubs the crocodile's teeth with a bone",
+   "hurt": "reels into the crocodile's flank, shin wraps tearing",
+   "debuffed": "tugs the hooked pole from his crocodile's stubborn jaws",
+   "cry": "drums the pole on the crocodile's armoured back",
+   "blow": "hooks the pole inward, crocodile's jaws snapping shut",
+   "defeated": "lies draped across the crocodile's back, tooth necklace scattered"
+  },
+  "art": {
+   "who": "Massive muscular man with long matted black hair, crocodile-hide kilt and a necklace of huge white teeth, with a long hooked pole and a monstrous crocodile",
+   "idle": "He scrubs the teeth of his gaping crocodile with a bone, coldly watching the right.",
+   "hurt": "He reels back against the crocodile's flank, teeth gritted, his shin wraps tearing loose.",
+   "torn": "hide kilt ripped up one thigh, shin wraps in tatters, tooth necklace snapped",
+   "debuffed": "He tugs wearily at his hooked pole, stuck fast in the jaws of his stubborn crocodile.",
+   "cry": "He drums the hooked pole on the crocodile's armoured back, roaring, as it lifts its head.",
+   "windup": "He leans back to the left, hooked pole raised high, the crocodile beside him with jaws wide open.",
+   "attack": "He lunges right and hooks with the long pole, the crocodile's jaws snapping shut beside it.",
+   "defeated": "He lies draped face down across his flattened crocodile's back, necklace teeth scattered around them.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "southern-isles-animal-master-boss-b": {
   "round": "pilot-rest",
@@ -89722,8 +90121,27 @@
    "movement": true,
    "place": "stormy midnight, lightning, the open top of a bell tower"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "steadies the hanging bell with one bony palm",
+   "hurt": "thrown against its own bell, skull ringing",
+   "debuffed": "bent double beneath the bell on its back",
+   "cry": "hauls the bell rope, tolling the squad's funeral",
+   "blow": "swings the iron hammer into the cracked bell",
+   "defeated": "buried under the fallen bell, rope-wrapped forearms sticking out"
+  },
+  "art": {
+   "who": "Big hunchbacked skeleton bell-ringer, thick brown bare bones, overlong arms, lopsided skull with one huge green-glowing socket, torn hood, great cracked bronze bell, iron hammer",
+   "idle": "It steadies the great bell hanging from its rope with one palm, brooding, hammer lowered.",
+   "hurt": "It is thrown back against its own great bell, clutching its ringing skull with both hands.",
+   "torn": "hood torn half away, chest ropes snapped, sackcloth at the hips ripped ragged",
+   "debuffed": "It staggers bent double beneath the great bell on its back, one long arm dragging.",
+   "cry": "It hauls down on the bell rope with its whole weight, the great bell swinging, jaw roaring.",
+   "windup": "It twists far to the left, iron hammer raised high behind it, the bell hanging at its right.",
+   "attack": "It smashes the iron hammer rightward into the great cracked bell, whole body behind it, roaring.",
+   "defeated": "It lies buried under the fallen bell, only its long rope-wrapped forearms sticking out.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "skeletons-area-damage-wizard-elite-b": {
   "round": "pilot-rest",
@@ -90712,8 +91130,27 @@
    "movement": false,
    "place": "gloomy evening, a thatched cottage room strung with cobwebs"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "plucks its taut red thread, listening for victims",
+   "hurt": "wool shawl rips, headscarf knocked over its sockets",
+   "debuffed": "wrist bones snarled in knotted thread, apron slipping",
+   "cry": "bites a red thread through, cackling spitefully",
+   "blow": "yanks the glowing red thread back hard",
+   "defeated": "wound up in red thread like a bobbin"
+  },
+  "art": {
+   "who": "Thin hunched adult skeleton spinner, bare bones, hook-chinned skull with a spider in one socket, crooked headscarf, red shawl, wooden drop spindle of red thread.",
+   "idle": "It hunches over its spindle and plucks a taut red thread, listening spitefully.",
+   "hurt": "It reels in a tangle of thread, blinded by the headscarf knocked over its sockets.",
+   "torn": "wool shawl ripped in two, headscarf knocked loose, apron torn to a short rag",
+   "debuffed": "It stoops, tugging miserably at its wrists, tied together in knotted red thread.",
+   "cry": "It bites through a red thread stretched from its raised spindle, cackling with spite.",
+   "windup": "It leans far out to the left, spindle raised high, the red thread slack around it, spiteful.",
+   "attack": "It throws its weight right and yanks the taut red thread down hard with the spindle, gloating.",
+   "defeated": "It lies curled on the ground, wound up tightly in red thread, the spindle beside it.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "skeletons-witch-shaman-normal-c": {
   "round": "pilot-rest",
@@ -94721,8 +95158,27 @@
    "movement": false,
    "place": "A foggy midnight, on the worn steps of a family tomb"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "sorts through his crypt keys, grumbling",
+   "hurt": "stumbles back, mantle ripping, iron keys flying loose",
+   "debuffed": "leans wearily on ghosts too faint to hold him",
+   "cry": "knocks a big iron key on his lantern",
+   "blow": "hauls a pale ghost out of the lantern",
+   "defeated": "sits dead against his dark lantern, hood fallen low"
+  },
+  "art": {
+   "who": "Big-bellied old orc man, a moss-green crypt keeper with a broken tusk, bushy grey beard, hooded brown mantle, huge iron keys and an iron lantern.",
+   "idle": "He sorts through his ring of big iron keys, grumbling, the iron lantern hanging from his arm.",
+   "hurt": "He stumbles back clutching his lantern, his mantle ripping and iron keys flying loose.",
+   "torn": "mantle ripped off one shoulder, rope belt snapped, trousers torn open along one thigh",
+   "debuffed": "He leans wearily on two faint, pale green ghosts that buckle under his weight.",
+   "cry": "He bangs a big iron key against his raised lantern, scowling and bellowing.",
+   "windup": "He twists away to the left, the iron lantern drawn back, one arm plunged deep inside it.",
+   "attack": "He lunges to the right, hauling a whole pale green ghost out of the lantern, scowling.",
+   "defeated": "He sits slumped against his dark lantern, hood fallen low over his face.",
+   "grip": "left hand"
+  },
+  "sheet": "pilot-rest"
  },
  "vampires-summoner-boss-a": {
   "round": "pilot-rest",
@@ -99641,8 +100097,27 @@
    "movement": true,
    "place": "Morning, clear sky, a huge paved parade ground"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "straightens his helmet tassel, spear in his elbow",
+   "hurt": "helmet flies off, red tassel whipping",
+   "debuffed": "marches out of step, long spear wobbling",
+   "cry": "snaps his spear to salute, shouting the count",
+   "blow": "whips the spear shaft down, crimson tassel snapping",
+   "defeated": "lies straight as if on parade, spear alongside"
+  },
+  "art": {
+   "who": "Lean Eastern man, a palace spearman in crimson lamellar and ivory trousers, black helmet with a long red tassel, long straight tasselled spear.",
+   "idle": "He straightens the long tassel of his helmet, the upright spear resting in his elbow, calm and watchful.",
+   "hurt": "His head snaps back as the helmet flies off, its long red tassel whipping, teeth gritted.",
+   "torn": "helmet knocked off, one shoulder plate torn away, cuirass split open across the chest",
+   "debuffed": "He marches out of step, knees buckling, clinging to a long spear that tilts askew, dazed.",
+   "cry": "He snaps the spear upright at his side in salute and shouts, stern and proud.",
+   "windup": "He leans far back to the left, the long spear raised upright in both hands, coldly focused.",
+   "attack": "He lunges low to the right, whipping the long spear down to full reach with both hands.",
+   "defeated": "He lies flat and straight on his back, eyes closed, the spear close alongside him.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "eastern-empire-balanced-fighter-normal-b": {
   "round": "pilot-rest",
@@ -100721,8 +101196,27 @@
    "movement": false,
    "place": "Late night, a tiled palace bath hall with a still, dark pool"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "balances the glowing mirror flat on her fingertips",
+   "hurt": "clutches her slipping gown, armlet flying off",
+   "debuffed": "tugged forward by her own mirror, strength streaming in",
+   "cry": "turns the mirror to show them their weakness",
+   "blow": "scoops the mirror upward, dragging a reflection out",
+   "defeated": "sunk in pooled jade silk, bronze mirror split in half"
+  },
+  "art": {
+   "who": "Curvy Eastern sorceress with glossy black hair in two looped buns, a strapless jade gown slit to the thigh, and a round polished bronze mirror.",
+   "idle": "She balances the round bronze mirror flat on her raised fingertips, with a haughty sidelong stare.",
+   "hurt": "She twists away from the blow, clutching her slipping gown as a gold armlet flies off.",
+   "torn": "gown ripped open up one side to the hip, sash torn loose, one armlet gone",
+   "debuffed": "Her own mirror tugs her forward, stumbling, as she hauls back on it with both hands, alarmed.",
+   "cry": "She thrusts the mirror out at arm's length to show them their own weakness, chin high in scorn.",
+   "windup": "She crouches back to the left, the bronze mirror held low behind her hip, eyeing her prey coldly.",
+   "attack": "She lunges right, scooping the mirror upward and dragging a ghostly green figure out after it.",
+   "defeated": "She sits slumped low in her pooled jade gown, head bowed over the two halves of her mirror.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "eastern-empire-hexer-normal-c": {
   "round": "pilot-rest",
@@ -122989,8 +123483,27 @@
    "movement": true,
    "place": "three in the morning, thin fog, an old graveyard with open graves"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "breathes on a burial coin, rubbing it",
+   "hurt": "spins off balance, shovel strap snapping, coat ripping",
+   "debuffed": "sways, burial coins stuck fast to his fur",
+   "cry": "lays two coins over his eyes, hissing",
+   "blow": "flicks a glowing burial coin off his thumb",
+   "defeated": "laid out like a corpse, shovel alongside"
+  },
+  "art": {
+   "who": "Lean catfolk man with a bony black cat's head, one milky eye, ragged tail, long black funeral coat, shovel on his back, silver burial coins.",
+   "idle": "He holds a burial coin to his mouth and breathes on it, staring hungrily.",
+   "hurt": "He spins off balance on one foot, coat flying, the shovel tumbling off his back.",
+   "torn": "coat ripped open down one side, one sleeve gone, shovel strap snapped",
+   "debuffed": "He sways with sagging knees, plucking weakly at the big coins stuck to his fur.",
+   "cry": "He presses a silver coin over each eye and hisses with his head thrust forward.",
+   "windup": "He twists away to the left, a burial coin cocked on his thumb behind his shoulder.",
+   "attack": "He lunges far to the right, arm outstretched, a burial coin flying just off his thumb.",
+   "defeated": "He lies on his back like a corpse, hands crossed, knees bent, shovel close alongside.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "bandits-witch-shaman-elite-b": {
   "round": "pilot-rest",
@@ -124879,8 +125392,27 @@
    "movement": false,
    "place": "Black night, furnace glow, an iron foundry yard with slag heaps"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "picks an iron bar from his basket, horn chains taut",
+   "hurt": "head wrenched sideways, a horn chain snapping loose",
+   "debuffed": "head dragged low by horn chains, coughing soot",
+   "cry": "roars flame upward, horn chains glowing red",
+   "blow": "hurls a glowing iron bar end over end",
+   "defeated": "kneels, horns chained low over bars gone grey"
+  },
+  "art": {
+   "who": "Adult dragon man, massive, soot-black scales, wide-jawed dragon head, two stubby horns chained to a huge iron collar, heavy tail, hip basket of iron bars.",
+   "idle": "He draws an iron bar from his hip basket, head bowed by taut horn chains, brooding.",
+   "hurt": "His head is wrenched sideways by the blow, one snapped horn chain lashing through the air.",
+   "torn": "one horn chain snapped, arm guard broken open, leather kilt ripped up the thigh",
+   "debuffed": "He stoops with his head dragged low by the horn chains, coughing, hands on his knees.",
+   "cry": "He throws his head back and roars straight up, straining his horn chains, fists clenched.",
+   "windup": "He coils back to the left, a red-hot iron bar raised high behind his head.",
+   "attack": "He hurls the red-hot iron bar to the right, the bar spinning just beyond his open hand.",
+   "defeated": "He kneels in a heap, horned head sunk to the ground over his spilled grey bars.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "slavers-thrower-boss-a": {
   "round": "pilot-rest",
@@ -131618,8 +132150,27 @@
    "movement": false,
    "place": "At night, in an open clay smithy with a glowing charcoal furnace"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "spins a many-bladed knife slowly on its grip",
+   "hurt": "recoils, iron neck rings clanging apart",
+   "debuffed": "bows under the weight of her neck rings",
+   "cry": "rings two many-bladed knives together like bells",
+   "blow": "chops a many-bladed knife down off her shoulder",
+   "defeated": "sits folded over, forehead resting on her neck rings"
+  },
+  "art": {
+   "who": "Slender human woman, blue-black skin, shaved head with copper paint lines, long neck in stacked iron rings, indigo wraps, many-bladed iron throwing knives.",
+   "idle": "She stands tall, slowly spinning a many-bladed knife by its grip, cold and patient.",
+   "hurt": "Her head snaps back on her long neck as the iron rings burst apart, teeth clenched.",
+   "torn": "top neck rings broken open, chest wrap torn along the ribs, loincloth ripped short",
+   "debuffed": "She stoops low, both hands holding up the iron neck rings that drag her head down, weary.",
+   "cry": "She strikes two many-bladed knives together high above her head, icy and proud.",
+   "windup": "She arches back to the left, the many-bladed knife drawn up behind her shoulder.",
+   "attack": "She chops her arm down to the right, bent deep, the many-bladed knife wheeling just past her fingers.",
+   "defeated": "She sits folded over her knees, forehead sunk onto her neck rings, her knife lying beside her.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "tribesmen-thrower-boss-a": {
   "round": "pilot-rest",
@@ -132938,8 +133489,27 @@
    "movement": false,
    "place": "On a murky evening, on a plank path through a black swamp"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "blows on the bone's tip, choosing a victim",
+   "hurt": "spins inside his oversized mask, its rim chipping",
+   "debuffed": "totters blindly, the huge mask sunk to his knees",
+   "cry": "hops up and down, shaking the bone, cackling",
+   "blow": "jabs the burning bone forward like an accusing finger",
+   "defeated": "only stubby feet show from under his round mask"
+  },
+  "art": {
+   "who": "Tiny, wiry yellow-green goblin man with a huge round white wooden mask with red rings, a crooked long nose poking through, big notched ears and a long pointing bone.",
+   "idle": "He hunches over his long bone and blows on its tip, eyeing his next victim spitefully.",
+   "hurt": "He spins on one foot inside his oversized mask, dizzy, his long bone flailing.",
+   "torn": "mask rim chipped and cracked, shaggy loincloth ripped ragged, string of bones snapped",
+   "debuffed": "He totters blindly, the huge mask sunk down to his knees, one hand groping ahead.",
+   "cry": "He hops high with knees up, shaking the long bone overhead, cackling wickedly.",
+   "windup": "He coils low to the left, the long bone drawn back high behind his head, glaring spitefully.",
+   "attack": "He lunges to the right and jabs the long bone out at full stretch like an accusing finger.",
+   "defeated": "He lies flat under his huge round mask, only his stubby feet sticking out, the bone beside him.",
+   "grip": "right hand"
+  },
+  "sheet": "pilot-rest"
  },
  "tribesmen-witch-shaman-normal-b": {
   "round": "pilot-rest",
@@ -138117,8 +138687,27 @@
    "movement": true,
    "place": "grey morning, after rain, a torn-up cobbled lane beside a tall oak barrel"
   },
-  "sprite": {},
-  "art": {}
+  "sprite": {
+   "idle": "juggles one cobblestone, stone sack at his feet",
+   "hurt": "hops clutching one boot, bronze buckle burst",
+   "debuffed": "sinks backward, dragged down by his stone sack",
+   "cry": "bites a chunk off a cobblestone, growling",
+   "blow": "swings his whole stone sack round, cobbles flying",
+   "defeated": "lies belly-up, flat cap over face, sack empty"
+  },
+  "art": {
+   "who": "Stocky adult redcap man, old and barrel-chested, with a flat blood-red cap, bushy grey side-whiskers, a hairy belly and a sack of cobblestones.",
+   "idle": "He juggles one jagged cobblestone in one hand, grumpy, his bulging stone sack at his feet.",
+   "hurt": "He hops on one leg, clutching his other foot in both hands, howling with pain.",
+   "torn": "one boot burst open, leather vest ripped off one shoulder, trouser leg torn away",
+   "debuffed": "He sinks backward, dragged down by the heavy stone sack on his shoulder, straining and miserable.",
+   "cry": "He bites a chunk off a jagged cobblestone, growling furiously.",
+   "windup": "He twists far to the left, the heavy stone sack hauled back behind him in both hands, scowling.",
+   "attack": "He swings the stone sack out to the right with both hands, cobblestones flying from its mouth.",
+   "defeated": "He lies belly-up on the ground, flat cap over his face, the empty sack beside him.",
+   "grip": "both hands"
+  },
+  "sheet": "pilot-rest"
  },
  "fae-thrower-normal-c": {
   "round": "pilot-rest",
@@ -140126,6 +140715,96 @@
    "pose": "She glides closer and offers one open hand to the viewer, the other raised glowing to strike, wistful and deadly tender.",
    "movement": false,
    "place": "last hour before dawn, an abandoned ballroom with broken windows"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "demons-alchemist-normal-b": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "demons-alchemist-normal-b",
+   "faction": "Demons",
+   "archetype": "Alchemist",
+   "rank": "normal",
+   "who": "Succubus who milks poison perfume from her flower-tipped tail into a flask and flings it.",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "voluptuous",
+   "look": "Dusky pink skin, long tail ending in a dripping black lily, plum hair over one shoulder, curled black horns, plum wings, solid magenta eyes",
+   "expression": "drowsy, sultry gaze",
+   "clothes": "Sheer plum wrap slipping off both shoulders over black silk bra and briefs, black ribbon choker",
+   "weapon": "Open crystal flask of glittering pink poison",
+   "colours": [
+    "plum",
+    "black",
+    "pink"
+   ]
+  },
+  "splash": {
+   "pose": "She lets her black lily tail drip poison into the raised crystal flask, giving the viewer a drowsy, sultry gaze.",
+   "movement": false,
+   "place": "Warm moonlit night, in an old glasshouse full of dark flowers."
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "demons-alchemist-normal-d": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "demons-alchemist-normal-d",
+   "faction": "Demons",
+   "archetype": "Alchemist",
+   "rank": "normal",
+   "who": "Horned, hoofed grenadier who lights fuses on his burning tail and lobs round black fantasy-RPG-style bombs.",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "hunk",
+   "look": "Dark red muscular skin, black hooves, tail tipped with flame, cropped black hair, thick sideburns, powder-blackened cheeks, broad horns bent sharply back, brass-yellow eyes",
+   "expression": "wicked, lopsided grin",
+   "clothes": "Two crossed black leather belts of round fantasy-RPG-style bombs over a bare chest, short scorched crimson breeches, brass-buckled waist belt, black gloves",
+   "weapon": "Round black fantasy-RPG-style bombs with sparking fuses",
+   "colours": [
+    "dark red",
+    "iron black",
+    "brass"
+   ]
+  },
+  "splash": {
+   "pose": "He lights the fuse of a round black fantasy-RPG-style bomb on his own burning tail tip, giving the viewer a wicked, lopsided grin.",
+   "movement": false,
+   "place": "Deep night, in a vaulted stone cellar stacked with gunpowder kegs"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "catfolk-bazaar-area-damage-wizard-normal-c": {
+  "round": "pilot-rest",
+  "concept": {
+   "id": "catfolk-bazaar-area-damage-wizard-normal-c",
+   "faction": "Catfolk Bazaar",
+   "archetype": "Area Damage Wizard",
+   "rank": "normal",
+   "who": "Djinn-ring mage whose ten rings throw forked lightning across the whole enemy line",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "look": "Sharp-cheeked cat head, sleek jet-black fur, glowing white eyes, tiny sparks along the whiskers, broad smooth chest",
+   "expression": "proud, blazing glare",
+   "clothes": "Long violet silk mantle pinned at both shoulders with brass discs, bare chest, black sash, close-fitting black trousers, black slippers",
+   "weapon": "ten brass djinn-rings throwing forked white lightning",
+   "colours": [
+    "bazaar violet",
+    "black",
+    "lightning white"
+   ]
+  },
+  "splash": {
+   "pose": "He spreads both arms wide as forked white lightning leaps from all ten brass rings, his proud, blazing glare on the viewer.",
+   "movement": false,
+   "place": "At night, under heavy cloud, among tall standing stones in the desert"
   },
   "sprite": {},
   "art": {}
