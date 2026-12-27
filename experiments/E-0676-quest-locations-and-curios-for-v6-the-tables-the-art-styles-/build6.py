@@ -3,7 +3,8 @@ import re, set1page as P
 f = P.H + '/raw/round3/index.html'; s = open(f).read()
 for i in ('set1', 'pilot', 'pilot1', 'art'):
     s, n = re.subn(rf'<section id="{i}">.*?</section>', '', s, count=1, flags=re.S); assert n == 1, i; s = re.sub(rf'<a href="#{i}">.*?</a>', '', s, count=1)
-s = s.replace('<main>', '<main>' + P.section(), 1).replace('<div class="toc">', '<div class="toc"><a href="#set1">The first pictures</a>', 1).replace('</style>', P.CSS + '</style>', 1).replace('</body>', '<script>' + open(P.H + '/set1page.js').read() + '</script></body>')
+REST = '<section id="rest"><div class="w"><h2>From the rest: 20 pictures by chance</h2><p>The other ten rooms and ten curios of every place are being drawn now. These 20 were picked by chance. On a curio sheet the left is before and the right is after.</p><div id="r-b" aria-live="polite"></div></div></section>'   # sample2.json
+s = s.replace('<main>', '<main>' + REST + P.section(), 1).replace('<div class="toc">', '<div class="toc"><a href="#rest">20 from the rest</a><a href="#set1">The first pictures</a>', 1).replace('</style>', P.CSS + '</style>', 1).replace('</body>', '<script>' + open(P.H + '/set1page.js').read() + '</script></body>')
 s = re.sub(r'(<h1>.*?</h1><p>).*?</p>', r'\1All 360 locations, each with 12 rooms and 13 curios. Every place has its first four pictures; the concepts and art concepts of everything are in the tables below them.</p>', s, count=1, flags=re.S)
 s = re.sub(r'(name="claude:search" content=").*?"', r'\1The 360 quest locations of a fantasy game, ten for each of 36 enemies. Pick an enemy to see its places with four pictures each: a room, the boss room, two curios and a barrier. Below, a searchable table of 12 rooms and 13 curios for each place."', s, count=1)
 open(f, 'w').write(s); print(len(s), re.findall(r'<section id="(\w+)">', s), 'pictures in the page:', len(re.findall('<img src', s)))

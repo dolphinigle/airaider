@@ -11,7 +11,7 @@ R = {
 "Wall of fist holes": "A high grey cliff wall, covered with thousands of dents and handprints beaten into the rock. Fallen stone chips, a few pines and a worn wooden bench.",
 "Room of painted fighters": ("A hall whose white walls are painted all over with hundreds of small fighting monks, who show every kick and blow. Dark wooden beams and a low altar with a bronze bowl.", "brass oil lamps along the walls"),
 "Hall of bronze fighters": ("A dark, high hall with two rows of giant bronze monks, each in a different fighting pose. Massive red pillars, hanging chains and a carved ceiling.", "iron fire bowls between the bronze monks"),
-"Ring above the clouds": "A small round stone platform on the tip of a lonely rock needle, nothing but clouds on every side, with red chains around it. Stone posts with bronze lions, and other rock needles far away.",
+"Ring above the clouds": "The bare round top of a lonely rock needle, high above a sea of clouds. A red chain hangs around its rim from stone posts with small bronze lions, and behind it are only clouds and the tips of other rock needles.",
 }
 C = {
 "Old fist champion": ("A strong old woman with a silver braid, bandaged fists and a champion's broad golden belt, sitting on a stool. She waves eagerly with a hopeful smile.", "She stands in front of the stool, laughing, the champion's belt around her waist and a bag over her shoulder.", None),

@@ -26,5 +26,5 @@ C = {
 "Trough of ant acid": ("A long stone trough full of bubbling green acid, which spits out of it in high, hissing jets.", "The long stone trough is full of dry white crumbs.", 1.3),
 "Ghost with a bugle": ("The pale blue, see-through ghost of an old soldier, a man in a ragged uniform, lifting a brass bugle to his lips with puffed cheeks.", "The ghost stands at ease with a small smile, the bugle under his arm.", None),
 "Ant with open jaws": ("A red soldier ant as big as a horse, lunging forward and snapping its long jaws like a bear trap, low above the ground.", "The red ant stands there puzzled, its long jaws shut tight around a thick branch.", 1.1),
-"Ant with a door head": ("A round doorway in a wall of red earth, plugged by a giant ant with a flat round head like a shield, which fits it exactly.", "The round doorway in the wall of earth is open. The giant ant stands politely beside it, its head as big as the doorway.", 1.8),
+"Ant with a door head": ("A round doorway in a wall of red earth, plugged by a giant ant with a flat round head like a shield, which fits it exactly.", "The round doorway in the earth wall is open. The giant ant, just as big as before, stands politely beside it.", 1.8),
 }

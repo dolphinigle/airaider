@@ -15,7 +15,7 @@ def packs():
         R = []
         for q in Q:
             L = set1.LOC[q]; d = yaml.safe_load(open(f'{H}/final/{L}.yaml')); A = runpy.run_path(f'{H}/art/{L}.py'); P = []
-            for j, (i, n) in enumerate(set1.ids(q).items()):
+            for j, (i, n) in enumerate(set1.first(q).items()):
                 w = (v if isinstance(v := A['R'][n], str) else v[0]) if j < 2 else ' '.join(f'{x}: {A["C"][x][0]}' for x in n.split(' + '))
                 P.append([['Room', 'Boss room', 'Loot and prize', 'What bars the way'][j], n.replace(' + ', ' and '), w, 'data:image/webp;base64,' + base64.b64encode(open(f'{O}/{i}.webp', 'rb').read()).decode()])
             R.append(dict(q=q, n=d['location'], c=CO[d['location']], p=P))

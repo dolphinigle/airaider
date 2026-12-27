@@ -58,7 +58,7 @@ By [tables.md](../../docs/design/tables.md) "Writing an art concept", into `art/
 3. Draw ten at once, look, mend, save after every hundred or so.
 4. Show the designer the places on a page, a location a row.
 
-## Job B, everything else
+## Job B, everything else: IN WORK since 2026-12-27 (point 2880), by `rest.py` and `SET=2 python3 set1.py`; what follows is the older plan
 
 Only on the designer's word, when there are tokens.
 - **Size and price, to propose again first:** Codex takes no size and gives 1672 x 941 for rooms, 1254 x 1254 for square sheets; no charge. On the paid API (GPT Image 2.6 Sunburst, High; measured in E-0666 and E-0670) a room or wide sheet at the event pictures' size is about $0.043, a square sheet $0.054 at 1024 and $0.077 at 1536: about $260 to $300 for what the first set leaves, plus what is drawn again. The paid API only on the designer's word.
