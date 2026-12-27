@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-1",
+  "name": "Wolfkin mountain-rescuer thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery wolfkin mountain rescuer who fights with a thunderous howl and never backs down from anyone.",
+  "personality": "fiery, brave, stubborn, protective, loud",
+  "expression": "blazing glare, fangs bared in a proud, angry snarl",
+  "face": "a handsome, fierce adult husky's face with deep black fur, a clean white muzzle, white brow spots, tall upright black ears, bright ice-blue eyes with dark rims and strong white fangs; a thick spiked snow-white head tuft growing out of his crown fur, swept up and back between the ears",
+  "body": "bara",
+  "bodyText": "bara furry build, towering and powerful, black fur over the back, shoulders and outer arms, a huge white furry chest, sculpted white-furred abs, thick arms and thighs, white forearms and paws, a big bushy husky tail, black with a white tip, curling upward",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug loincloth cut from a faded plum wool blanket, wrapped close around his hips and between his legs, its front smooth and fitted, its edges frayed, tied at both hips with short knots of undyed cord and with nothing hanging from it; thick raw-fleece shin wraps bound from ankle to knee with criss-crossed undyed cord; chest, back, abs, arms and thighs bare, bare paws",
+  "palette": [
+   [
+    "faded plum",
+    "#6B4A5E"
+   ],
+   [
+    "raw fleece",
+    "#CFC3A8"
+   ],
+   [
+    "washed orange",
+    "#C9743A"
+   ]
+  ],
+  "kit": "his own strong white fangs and a thunderous howl, his clawed paws bare and empty",
+  "variant": "thunderous howl",
+  "disposition": "Defiant",
+  "before": "A mountain rescuer who found travellers lost in the snow",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each thick shoulder and through each armpit, crossing at an iron ring between his shoulder blades and pulled tight against his swelling chest, with a separate iron manacle on each wrist and a broad riveted iron collar round his neck with a short broken chain hanging from its front.",
+  "jobPiece": "his own fangs and thunderous howl",
+  "keepsake": "a washed-orange wool scarf knotted round his left upper arm",
+  "lowerGarment": "a snug loincloth cut from a faded plum wool blanket",
+  "mark": "",
+  "work": "Gladiator: stuns armoured challengers with a thunderous howl, then wrestles them to the sand"
+ }
+]

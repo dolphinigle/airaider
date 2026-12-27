@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Slavic highwayman thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A flirtatious Slavic highwayman who fights with paired pistols and saves his warmest smile for the crowd.",
+  "personality": "flirtatious, bold, charming, quick-witted",
+  "expression": "a warm, inviting half-smile that shows one gold tooth, eyes half-lidded",
+  "face": "a Slavic face with fair skin, high wide cheekbones, a straight nose with a slightly rounded tip and a firm, square chin; ash-brown wavy hair in a loose low tail with a few waves falling beside the face; a neatly trimmed moustache and light stubble; bright grey-green eyes under thick, arched brows; one gold upper canine",
+  "body": "hunk",
+  "bodyText": "tall, athletic muscular build with a full chest, defined abs, a narrow waist and strong rider's thighs, fair skin with a light trail of ash-brown hair down the chest and stomach",
+  "mark": "fang or ear: one gold upper canine that shows when he smiles",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted riding coat, tight breeches",
+  "clothes": "a scuffed faded-mustard wool riding coat cut to the hip, buttoned tight over his chest and narrow waist with mismatched dusty-black buttons, a short frayed shoulder cape of the same cloth, close-fitting worn claret breeches with patched inner thighs, a dusty-black cloth sash, battered dusty-black knee-high riding boots with folded cuffs",
+  "palette": [
+   [
+    "faded mustard",
+    "#b8954a"
+   ],
+   [
+    "worn claret",
+    "#6e2f3a"
+   ],
+   [
+    "dusty black",
+    "#35312f"
+   ]
+  ],
+  "kit": "a matched pair of double-barrelled flintlock pistols with dark walnut grips and scratched steel barrels, a small powder flask at the sash",
+  "variant": "paired double-barrelled pistols",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "light",
+  "disposition": "Charmer",
+  "before": "A highwayman who robbed rich coaches on forest roads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A riveted dark iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "pair of double-barrelled flintlock pistols",
+  "keepsake": "",
+  "work": "Marksman: shoots swinging targets with both pistols and bows to the admiring stands"
+ }
+]

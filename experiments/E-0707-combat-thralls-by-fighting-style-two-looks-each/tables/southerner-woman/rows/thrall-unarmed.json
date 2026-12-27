@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Desert noble-wrestler thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Desert lord's daughter who throws her rivals with perfect grace and expects a bow.",
+  "personality": "haughty, graceful, disciplined, proud",
+  "expression": "chin high, cool half-lidded gaze, faint superior smile",
+  "face": "A Desert face, sun-tanned skin, a long elegant oval shape, a slender high-bridged nose with a slight curve, heavy-lidded grey-green eyes, fine high-arched auburn brows, full well-shaped lips, thick henna-red curls to the shoulder blades swept over to one side, a single gold crescent earring on the bared ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth sun-tanned shoulders, arms and midriff",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn sleeveless undyed-cream linen riding shirt with a deep open neckline showing cleavage, its ragged tails knotted firmly at the waist over a sliver of bare midriff, loose faded-jade cotton trousers frayed off at mid-shin, bare ankles and feet",
+  "palette": [
+   [
+    "undyed cream",
+    "#d9ccb0"
+   ],
+   [
+    "faded jade",
+    "#7d9a86"
+   ],
+   [
+    "tarnished gold",
+    "#a88a4a"
+   ]
+  ],
+  "kit": "undyed linen wraps bound round both palms and wrists, fingers bare, no weapon",
+  "variant": "open-palm throws",
+  "work": "Gladiator: throws heavier challengers cleanly to the sand and demands a bow from each",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "A desert lord's daughter taught wrestling by palace guards",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A riveted band of rough dark iron closes round each ankle, one on the left and one on the right, with no chain between them.",
+  "jobPiece": "linen palm wraps",
+  "keepsake": "a single gold crescent earring"
+ }
+]

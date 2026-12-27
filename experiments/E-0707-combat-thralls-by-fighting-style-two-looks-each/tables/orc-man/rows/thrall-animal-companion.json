@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Orc steppe-chief thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A fearless orc steppe chief who fights beside his grown tiger and bows to no master.",
+  "personality": "fearless, proud, commanding, protective, unbending",
+  "expression": "a hard, angry glare with the chin held high",
+  "face": "a proud, handsome adult orc face with sun-bronzed olive-green skin, high wide cheekbones, a strong straight nose and a firm square jaw; thick, sharp ivory tusks; glossy black hair in a long high horsetail bound with washed-red cord; a black moustache and a short pointed beard; straight black brows over bright golden eyes; three healed claw lines across the left cheek",
+  "body": "bara",
+  "bodyText": "huge sculpted muscle, a broad heavy chest, carved abs, thick arms and powerful rider's thighs, sun-bronzed olive-green skin",
+  "mark": "face scar: three healed claw lines across his left cheek",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed, sleeveless faded-indigo felt riding vest cut short at the waist and hanging open over his bare chest and abs, worn washed-red stitching along its torn edges, fitted felt-cream wool breeches patched at the inner thighs, a flat washed-red cloth belt with nothing hanging from it, bare arms and bare feet",
+  "lowerGarment": "fitted felt-cream wool breeches patched at the inner thighs",
+  "palette": [
+   [
+    "faded indigo",
+    "#4A5578"
+   ],
+   [
+    "felt cream",
+    "#CFC3A5"
+   ],
+   [
+    "washed red",
+    "#944B42"
+   ]
+  ],
+  "kit": "a grown orange tiger with bold black stripes in a broad brown hide harness",
+  "variant": "orange tiger",
+  "disposition": "Defiant",
+  "before": "A nomad chief who led his people's herds across the steppe",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy dark iron chain runs over his left shoulder and under his right arm, pulled taut across his bare chest, with a riveted iron collar round his neck, its front smooth and plain all the way round, and a thick rough iron cuff on each wrist.",
+  "jobPiece": "grown orange tiger in a hide harness",
+  "keepsake": "",
+  "work": "Priest: blesses kneeling worshippers with a firm hand while his tiger guards the altar"
+ }
+]
