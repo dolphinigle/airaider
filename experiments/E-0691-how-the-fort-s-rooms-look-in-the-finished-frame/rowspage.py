@@ -20,7 +20,7 @@ def main(out):
     import shutil
     for k in ['guild-hall-t3', 'shrine-t3', 'embassy-t4', 'market-t3', 'port-t1', 'watchtower-t1', 'prison-t2', 'kitchen-t2', 'war-room-t4', 'garden-t4-below']: shutil.copy(f'{W.H}/raw/shots/{k}-demo.webp', f'{out}/p/{k}.webp')
     import glob
-    for k in 'armory-t3 library-t2 museum-t3 inn-t3 laundry-t3 tournament-grounds-t2 gate-t2 farm-t1 port-t4 alchemy-lab-t4-below watchtower-t3-below'.split(): shutil.copy(W.H+f'/raw/shots/{k}-demo.webp', out+f'/p/{k}.webp')
+    for k in 'armory-t3 library-t2 museum-t3 inn-t3 laundry-t3 tournament-grounds-t2 gate-t2 farm-t1 port-t4 alchemy-lab-t4-below watchtower-t3-below inn-t4 pasture-t2'.split(): shutil.copy(W.H+f'/raw/shots/{k}-demo.webp', out+f'/p/{k}.webp')
     for f in glob.glob(W.H+'/raw/shots/plan-*.webp'): shutil.copy(f, out+'/p/')
     shutil.copy(W.H+'/raw/shots/people-size.webp', out+'/p/people-size.webp')
     os.makedirs(out, exist_ok=True); h = open(W.H + '/rowspage.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False)).replace('/*PROMPT2*/', open(W.H+'/prompts/solo-library-t2.txt').read().strip().replace('&', '&amp;').replace('<', '&lt;')).replace('/*PROMPT*/', open(W.H+'/prompts/solo-market-t3.txt').read().strip().replace('&', '&amp;').replace('<', '&lt;')).replace('/*SIGNS*/', ''.join('<div><dt>{}</dt><dd>{}</dd></div>'.format(b, x[0].upper()+x[1:]+'.') for b, x in (l.strip().split(' | ') for l in open(W.H+'/signs.txt') if '|' in l and l[0] != '#'))); open(out + '/index.html', 'w').write(h); print(len(h)//1024, 'KB')

@@ -5962,6 +5962,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2996. **v6, two to-dos: an icon for each rarity of an item (FT-151), and concept art for the Bestiary and the Inventory (FT-152) (2026-12-27, the designer).** Verbatim: "add a todo: items like haling potion that have different rarities shouldhave different icons too" and "add a todo: concept art for bestiary and inventory" The Inventory was "needs none" in the concept art directory (point 2389); now it is to do.
 
+2997. **The Hostel and the Inn conceived again, no keys; the front of the Farm and the Pasture is indoors; no palisade in front of the Guard Post (2026-12-27, the designer, on E-0691 round 22).** Verbatim: "hostel and inn concepts make zero sense. pls rework. what is your fixation with keys"; "for farm/pasture, tell them that the front part is NOT outdoors, only the backyard is"; "guard post has palisade in front". *Claude's reading of the last:* a fault in the picture over the chasm, whose battlement ran along the front edge. *Claude's:* the four tiers of the guest house are a bunk room where travelers eat and sleep, a parlor round a tiled stove, an entrance hall with a red-carpeted staircase, a fireside lobby; the last three keep the corridor of bedrooms. Shown and waiting.
+
 2998. **Every goal path pays the same number of points (2026-12-27, the designer, on E-0696 round 8; FT-132).** "all should award same number of point". *Claude's:* 3 points each: any 20 paths reach the target of 100, all 42 reach 166 ("about 160", point 2923).
 
 2999. **The goal step "Send two together" goes: it is obvious (2026-12-27, the designer, on E-0696; FT-132).** "the "send two together" is not necessary i think, thats obvious."
