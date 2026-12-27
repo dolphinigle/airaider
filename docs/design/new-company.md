@@ -47,9 +47,9 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
   | A skill at 1½★ to 5★ | **4, 5, 7, 10, 14, 19, 26, 36** in all: each half star 1, 2, 3, 4, 5, 7, 10 more (the designer's steps, 2917). 1★ in the three common skills is free |
   | An attribute at 11 to 15 | 5, **12, 22, 37**, 60 in total: each step about half as much again. 10 is free |
   | An attribute at 9 to 5 | gives 2, 4, 6, 8, 10 (ruled 909) |
-  | Body: Strong, Tough, Nimble, Clever, Good-looking / their opposites | 5 / gives 5 (one attribute point) |
-  | Body: Very good-looking / Very ugly | 10 / gives 10 (two points) |
-  | Mood: Sanguine, Optimist, Pessimist, Depressive | 10, 5, gives 5, gives 10 (Morale +2, +1, −1, −2) |
+  | Body: Strong, Tough, Nimble, Clever, Good-looking / their opposites | 5 / gives **3** (one attribute point; a bad one gives half, 2918) |
+  | Body: Very good-looking / Very ugly | 10 / gives **5** (two points) |
+  | Mood: Sanguine, Optimist, Pessimist, Depressive | 10, 5, gives **3**, gives **5** (Morale +2, +1, −1, −2) |
   | Character (Brave, Lazy and so on) | 5: one attribute up, another down; free, they would be the cheapest strength in the game |
 
   - Points given back are **not capped**: "uncapped, lets KISS" (910).
@@ -116,7 +116,7 @@ The designer's first words (2026-11-17): "scenario can be that your setting is a
 1. **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, fighting style, move, name and title. The face is only a picture and no part of this system (2914); it is picked from the finished people (5,501 splashes, E-0564 and E-0646).
 2. **What you can do costs points** (ruled 907): skills, attributes, traits, one pool.
 3. Points left over are lost; below zero the game can't begin.
-4. **A merc's own limits on traits:** up to three of character, **three of body (ruled 2914, for every unit in v6;** in rolls as rare as now: 0 to 3 at 70, 25, 4, 1%, Claude's), one mood. The most one can get back on day one is 70 (four attributes at 5, Very ugly, two more bad bodies, Depressive), so 100 to spend on one skill and little else; uncapped as ruled (910).
+4. **A merc's own limits on traits:** up to three of character, **three of body (ruled 2914, for every unit in v6;** in rolls as rare as now: 0 to 3 at 70, 25, 4, 1%, Claude's), one mood. The most one can get back on day one is 56 (four attributes at 5, Very ugly, two more bad bodies, Depressive), so 86 to spend on one skill and little else; uncapped as ruled (910).
 5. **Keep 30 to 100.** A roll of yours is worth about 59 (middle), the best of 20 rolls about 104 (E-0693). So at first creating is for who wants one exact person, and with every goal done it equals a lucky roller's best.
 6. **Goals raise only this budget, never the rolls.** To 70 at Early Access, the last 30 with the achievements.
 7. **Your last self is offered again** in the next game: voice, name and title, the points to spend anew.
