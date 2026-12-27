@@ -140,9 +140,26 @@ The first plan cleared too little and left the old road's gravel at both sides; 
 - Thick fog now ends softly at the fort's foot, since the ground is no longer a layer of its own.
 - **Full size:** 3840 x 1600. The guide (read 2026-12-27) allows edges to 3840, multiples of 16, up to 3:1 and 8,294,400 dots; it gives no price above 1536. It lists `xhigh` and `max` above `high`; max costs four times high at 1024 (7,024 tokens against 1,756). Not tried.
 
-### Round 15: the lake's near shore moves with the near land (point 3120). Waiting for the designer
+### Round 15: the lake's near shore moves with the near land (point 3120). Good (point 3122)
 
 The grass under the lake was painted in the middle layer (speed 0.3) and showed over 77% of the view, about 34 units high, so ground in front of the lake lagged behind the meadow. `shore.py` moves it by code into the near land and opens the middle layer's lake downward; the game's water lies behind. Measured: all 1,855 patches of the near land move fully with a drag. Weak: the shore is a rather straight line of grass against water. For the full-size strips: the near land's block plan reaches to the water, with reeds and stones at its edge; the far forest's plan has no near shore.
+
+### Round 16: the far forest and the mountains from blocks (point 3122). The forest rejected (point 3124)
+
+`blocks_back.py` (plans and prompts), `backcheck.py`, `cutback.py`. Codex, 2172 x 724. In the scene: far take b, forest take e (switch "Layers": new, before).
+- **Layout 99% and more as planned; detail +24% for the forest (32.8 against 26.5), +53% for the mountains (35.0 against 22.9)**, same places, against the strips painted from the picture.
+- **The forest took three plans.** The old strip had near spruces left in it, up to 85 units over the tree line; as blocks they came back as big pines. `clip_tall` cuts them off. Where the band was thicker at the sides, one big tree filled it: the band is now even and the words say "more rows of the same small trees, never a bigger tree".
+- **The hills under the mountains are drawn by code** as rolling bands in three tones; as cut from the picture they had a ruler-straight shelf.
+- One check saw a "tower" on the mountains; the skyline's numbers and two closer looks found none.
+- **Weak:** the dark rock at the very bottom of the near piece starts in too straight a line (seen in most looks): break it up in its plan. The far lake shore is even and dense.
+
+### Round 17: a prettier far forest (point 3124). Waiting for the designer
+
+The designer: "the forests are noticably less pretty than before." Round 16's plan was one dark even band and its words asked for trees all of one size; I had judged it by its fine detail. `forest.py` makes two plans, each with words asking for a lively forest ("not a wall", no two neighbours alike):
+- **A:** rows one behind another (pale blue, deep blue, green), groups with gaps, sunny sides of crowns, birches, clearings, a shore in bays, all as blocks.
+- **B:** only the outline and the shore; the inside in words.
+
+Two takes each, in the scene beside the old forest (Haiku, asked which is prettier, both orders): A1, A2 and B2 beat the old one both times, B1 once; round 16's once. A2 beat B2 both times. On the page: A (A2), B (B2), the old one. No gap or pink rim found, dragged to both ends, in fog and at night.
 
 ## Next, in an experiment of its own
 

@@ -27,7 +27,7 @@ def folk(b, t, below):   # the few small people painted at the back of a public 
     global G
     if 'G' not in globals():
         q = I.spec_from_file_location('guests', glob.glob(O.H+'/../E-0648-*/rooms.py')[0]); m = I.module_from_spec(q); q.loader.exec_module(m); G = {(x['b'], x['tier'], x['v'] == 'underground'): (x, m) for x in m.load()}
-    if b == 'Garden' or (b, t, below) in (('Tournament Grounds', 3, True), ('Zoo', 1, True)): return ''   # none there, nor in a small den (the Zoo's burrow put them among the pens): background people are only ever far away, and a garden has no far end
+    if b == 'Garden' or (b, t, below) in (('Tournament Grounds', 3, True), ('Zoo', 1, True), ('Tournament Grounds', 2, False)): return ''   # none there, nor in a small den (the Zoo's burrow put them among the pens): background people are only ever far away, and a garden has no far end
     x, m = G.get((b, t, below), (None, None))
     if b == 'Captive Market' and t < 4: return 'Most pens are empty; in the others, behind the bars, only four or five captives in all sit or stand quietly, small in the picture and only part of the background: nondescript, mature, full-grown men and women between thirty and sixty years old, with plain faces, some human, some green-skinned orcs, some elves; the men are bare-chested in plain brown trousers, the women wear plain brown tunics and trousers.'
     return re.sub(r'(?<!only )((?:three or four|five or six) )', r'only \1', x['guests']).replace('Far back, behind all five,', 'Far at the back,').replace('a small group of spectators sits on the benches', CROWD[t-1]).replace('our people', 'the pale figures in the attached picture').replace('good-looking grown adults between twenty and sixty years old', 'good-looking, mature, full-grown adults between thirty and sixty years old') if x and x['guests'] else ''
@@ -41,15 +41,15 @@ def floor(r):   # which part of the floor stays empty; said once
     p = r['pos']; bare = "where they stand, bare down to the picture's bottom edge"
     if r['open'] == 'gate': return 'Keep the whole floor bare.'
     if r['fk'].startswith('bars'): return f"In front is a narrow strip of bare floor, then a wall across the whole picture with the cell's bars in it, as attached: {r['front']}. The bars are slim, nine or ten across, and run up past the top edge. The four stand behind them, on bare floor; beds and things stand along the back."
-    if r['fk']: return f"Near the front stands {r['front']}, as big as the plain block in the attached picture. Keep the floor before and behind it bare."
+    if r['fk']: return f"Near the front stands {r['front']}, as big as the plain block in the attached picture. Keep the floor before it, behind it and on both sides of it bare: no stool, no box."
     if r['wide']: return f"Keep the front of the floor bare from side to side. The plain block shows the focal point's bulk, not its shape: close to us, three quarters of the picture wide, cut off by the {'right' if p[-1] == 'R' else 'left'} edge and the top."
     mark = '' if r['mark'] else " The round marks the focal point's spot, not its size."
     if far_mid(r): return f'Keep the floor on the left and right, {bare}; the middle third is for things.'
     if r['open'] == 'land' and p == 'A': return 'Keep the floor at the front bare from side to side.'
-    if p == 'A' or p[0] == 'B': return f"Keep the front of the floor bare from side to side; the focal point rises behind the figures, above their heads{', on the '+('left' if p[-1] == 'L' else 'right') if len(p) > 1 else ''}.{mark if p[0] == 'B' else ''}"
+    if p == 'A' or p[0] == 'B': return f"Keep the front of the floor bare from side to side, down to the picture's bottom edge; all other things stand along the back; the focal point rises behind the figures, above their heads{', on the '+('left' if p[-1] == 'L' else 'right') if len(p) > 1 else ''}.{mark if p[0] == 'B' else ''}"
     if p == 'S': return f'Keep the middle of the floor, {bare}; the big things stand at the left and right edges.'
     a, b = map(int, r['clear'].split('-')); side = f'right {100-b}% of the floor' if a == 0 else f'left {a}% of the floor' if b == 100 else 'floor on the left and on the right'
-    return f'Keep the {side}, {bare}; all other things stand along the back wall.{mark}'   # round 40: pots and a crate in the front corners, under people's feet
+    return f'Keep the {side}, {bare}; all other things stand along the back.{mark}'   # round 40: pots and a crate in the front corners, under people's feet
 O_floor = O.floor; O.floor = lambda r: floor(r) if 'pos' in r else O_floor(r)
 def fore(im, r):   # the front piece in the picture fed, over the people: plain bars in their wall, or a plain waist-high block
     if not r['fk']: return
