@@ -112,6 +112,7 @@ The designer on tiers 5 and 6 in spring and tier 4's winter: "all very good. fin
 - **Found while finishing, and fixed:** (1) `cut2.py yard` cut by tier 2's fixed boxes and had sliced the wheels and tops of the carts and the sides of the sheds of tiers 2 to 6; now each thing is cut by its own outline (`whole`), and the five snowy yard sheets are drawn again from the whole ones (old: `raw/pics/old-yard`). Tier 5's wall and gate are long and low, so they have heights of their own (`YX` in page4.html). (2) `frame6.py winter` had skipped the snowy walkways and railings; tiers 4 to 6 have them now, like 1 to 3. (3) The cutter looked for a roof's foot at most 170 units down and trimmed deeper cornices; 300 for tiers 5 and 6.
 - **Checks:** `drama.py <ids>` (a drawing), `poles.py <pieces>` (a flagpole's place), `wincheck.py` (a snowy twin), `neark.py "<question>" <pictures>` (views of `nearby.mjs`), `yards.mjs` (the whole yard; roof ends with a fifth argument), `walkw.mjs` (the walkway in winter and the pieces drawn), `cutsome.py <ids>` cuts single roofs. All clean.
 - `NICE=10 ./heavy.sh ...` when the PC is full and the designer waits: the default (nice 19, idle disk class) got no disk time for twenty minutes.
+- **The new rooms (point 3018):** `newrooms.json` and `raw/page/n` from E-0691's `infort.py`; `build4.py`, `pack4.py <out>`, then `newfort.mjs <page> <out>` for pictures.
 - **Not here:** the rooms (E-0691), the company's own flag (FT-143).
 
 ### Tiers 5 and 6: done in spring (point 2873); what was new

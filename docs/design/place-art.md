@@ -35,9 +35,9 @@ The method every table shares is in [tables.md](tables.md). How a room or a ques
 
 - **A front desk brings a rack of keys with it** at an inn: leave the desk out.
 - **"Along its edge" put a battlement at the front edge,** people standing on it (pt 2997): say "at the back".
-- **No stairs in any room** (pt 3008).
+- **A room is only one floor, with no way up or down to another** (pt 3018); steps and ladders inside it, such as to a bunk or an altar, are fine.
 - **A production room shows what the building makes** (pt 3008), at its tier or lower: E-0691 `made.txt`; the Farm many crops, the Pasture many kinds of animals. *Claude's:* `sense.py` checks the rows.
-- **The Farm and the Pasture: only the backyard is outdoors** (pt 2997). The front is a room with its own floor (a shed, a barn, a stable), its back wide open; the prompt says so.
+- **The Farm and the Pasture are indoors** (pt 3018, replaces the backyard of pt 2997). **The floor fits what the people do there:** the Farm's is dirt all the way to the front, since farmers shovel; *Claude's:* the Work Yard's too.
 - **Red and gold lion banners come in by themselves** and turn every room into a throne room from afar: "no banners, flags or coats of arms", unless the row has them.
 
 - **"Streets of shops" behind a room painted a sky and a castle.** Halls behind a room are called indoor, with no sky or houses.
