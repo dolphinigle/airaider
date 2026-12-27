@@ -43,6 +43,7 @@ The big weekly adventure. Quests bring gold, goods, people and relics. Whoever g
 
 **Hard quests**: after Three together and Higher tiers; in order.
 1. Buy the Danger Map in a Map Room of tier III
+1. Buy the Bombs, Scrolls, Coatings or Blessings in the Supply Room. *They open at tier III. Each is made against some of the complications.*
 1. Win a Hard quest. *You can choose how many quests of each kind come.*
 1. Beat a complication with the item made against it. *A complication makes the enemy stronger in one way. There is an item against each.*
 
@@ -177,6 +178,7 @@ Morale decides how far your people can level up. It comes from their needs: the 
 1. Get through a winter with nobody hungry
 
 **A better life**: after Introduction to Morale and The first upgrades; any order.
+- Assign a worker to a Morale building
 - Buy an upgrade that lets a building serve a new good. *Every new good adds Morale.*
 - Stop serving a good. *You can switch any good off, for everybody or for one person. It gives no Morale then, but it stays in your stores.*
 - Someone reaches level 7

@@ -57,3 +57,5 @@ The planks, the two people, the week and what is done are examples. The woodcuts
 - **The points icon is the laurel.** Experience already has a green laurel (E-0670): one of the two has to change, asked.
 
 **Round 5, waiting for the designer (point 3082): the texts.** The fort is accepted. All 169 steps rewritten in `mock/short.py` so that each makes sense alone, and the descriptions in the style of the designer's efficiency line. A cold reader (Opus, knowing nothing of the game) read the steps shuffled, without their cards: 9 lines unclear, 11 descriptions weak; mended, except "The big weekly adventure", the designer's own. No rung numbers: rungs 21 to 25 are "Legends Tier 1" to "5" (`standings` in params.ts). A tab "All 51 cards" shows every text.
+
+**Round 6, waiting for the designer (point 3085): their texts, card by card.** 36 of 51 cards still have a description. Two new steps (171 in all), also in `paths.py` and goals.md. *Claude's:* the texts of "A name for yourself" and "Loved by all nine" went too, for the same reason; "Assign a worker to…" everywhere for "Put somebody to work in…"; "the Items menu" for the inventory menu, as v6 calls it.
