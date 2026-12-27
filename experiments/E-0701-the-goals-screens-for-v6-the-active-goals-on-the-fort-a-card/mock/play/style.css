@@ -48,3 +48,4 @@ nav{display:flex;gap:6px;flex-wrap:wrap;padding:8px 10px 0}#say button{font:inhe
 .sl{position:relative;width:170px;height:170px;display:grid;place-items:center;color:#fff3d8;font-size:34px;font-weight:800;filter:drop-shadow(0 5px 6px #0008);animation:sl .5s cubic-bezier(.3,1.6,.5,1)}.sl svg{position:absolute;inset:0}.sl b{position:relative;text-shadow:0 2px 3px #5a0a06}@keyframes sl{0%{transform:scale(2.4);opacity:0}}
 @media(prefers-reduced-motion:reduce){#g *{animation:none!important}}
 .btn{white-space:nowrap}.dp .btn{font-size:20px;padding:6px 15px}.fl .on.sh2{color:#fff3d8}.fl .on.sh2 em img{filter:invert(.85)}.dp .wc{position:static;margin:auto 0;max-width:100%}.nowo{margin:4px 13px 0;padding:7px 0 5px;border-top:2px solid #8a6a3c70;font-size:19px;color:var(--so)}
+.m1{position:absolute;left:36px;right:22px;top:92px;bottom:22px;display:flex}
