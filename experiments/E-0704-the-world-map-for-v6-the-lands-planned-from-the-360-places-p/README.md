@@ -60,7 +60,9 @@ On the page now: `map-sprite-5` (cities, western mountains, volcano and hut mend
 
 The pilot (`tile.py`: a city's ground grows to hold all its places, the landmarks round it step aside; two pictures, the plan and the blank map's part): `kingdom-5` with two cities (royal about 200 houses, all 31 landmarks there, only the aqueduct and the rose tower weak; read in `read/kingdom-5.txt`). Then ONE city down to the river (point 3157): `kingdom-9`.
 
-**NEXT:** 1. The designer looks at `kingdom-9`. 2. `areas.py`: siege and the five more places become part of royal (today only `tile.py` MERGE and INCITY know it). 3. The other eight. 4. Then as planned before: Sonnet reads the landmarks' spots (`gridk.py`, `readk.txt`), the 360 places move to match, the final join.
+**All nine painted anew** (point 3160; `tile.py`, one Codex call each, about 110 s, $0; the Isles with one fix from `fixes.txt`): `tribes-3`, `jarldom-3`, `woods-5`, `kingdom-9` (accepted), `throne-3`, `empire-3`, `horde-3`, `isles-4`, `bazaar-4`. `tile.py` holds what differs from `areas.py`: MERGE (siege in royal, canal in imperial), the places added to a city (INCITY), places that change spots, the market and the prison as landmarks of the slavers' city. Haiku: every city reads as a great one with its sights inside, all other landmarks there, mountains natural, no words, no children (the Isles' doll puppets redrawn). Weak: the black iron keep half on the edge of the city of hell; the jarl's town about 90 houses; the upper and lower half of the imperial city flow into each other; the Abyss least clear.
+
+**NEXT:** 1. The designer looks at the eight new ones. 2. `areas.py` and `flags.py` take over `tile.py`'s changes (cities' places, two new landmarks); the design tab again. 3. Sonnet reads the landmarks' spots on the final pictures (`gridk.py`, `readk.txt`; read already: `kingdom-5` is not final, `isles-3` is but for the two mended spots), the 360 places move to match. 4. The final join (`join.py` still uses the first paintings).
 
 ## Verdict
 
