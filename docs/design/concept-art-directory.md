@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 55 | 17 | 72 | 8 | 10 | 14 | 176 |
+| 53 | 17 | 74 | 8 | 10 | 14 | 176 |
 
 ## Starting the game
 
@@ -152,8 +152,8 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Week plan | What needs you before the week ends, a fix button each; who does what |  | One screen with "End the week?" (pt 2879) | WeekPlan.tsx:91 |
-| **To do** | End the week? | The last look: quest, idle hands, shortages, gold, Prestige |  | KEY, next (pt 2879); takes in the Week plan | EndWeekConfirm.tsx:61 |
+| Done | Week plan | What needs you before the week ends, a fix button each | `screens/end-week-1-busy.jpg` | One screen with "End the week?" (pts 2879, 2899) | WeekPlan.tsx:91 |
+| Done | End the week? | What goes wrong this week, the quest that goes out, next week; or "All is well" | `screens/end-week-1-busy.jpg`, `screens/end-week-2-calm.jpg` | Accepted (pt 2899); playable: https://claude.ai/artifact/7RaaeK46gkiBgN6kbHAYGH | EndWeekConfirm.tsx:61 |
 | Done | End of the week | On paper, a company of mercs | `screens/week-1-merc-company.jpg` |  | Report.tsx:629 |
 | **Part done** | End of the week with thralls | Terror, Control, side quests | `screens/week-2-thrall-company.jpg` | Accepted, but in the old dark look; to be drawn on paper | Report.tsx:718 |
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |

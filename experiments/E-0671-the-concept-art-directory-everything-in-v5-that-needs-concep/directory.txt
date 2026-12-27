@@ -123,8 +123,8 @@ N | Home without a win | Pulled back, wiped out, failed | | Rare: no picture (pt
 P | The quest in numbers | Damage, healing, kills, the best of the squad, the checks | screens/week-1-merc-company.jpg | The week shows the best one only; whether v6 keeps the rest is open | Reward.tsx:132
 
 ## The week
-T | Week plan | What needs you before the week ends, a fix button each; who does what | | One screen with "End the week?" (pt 2879) | WeekPlan.tsx:91
-T | End the week? | The last look: quest, idle hands, shortages, gold, Prestige | | KEY, next (pt 2879); takes in the Week plan | EndWeekConfirm.tsx:61
+D | Week plan | What needs you before the week ends, a fix button each | screens/end-week-1-busy.jpg | One screen with "End the week?" (pts 2879, 2899) | WeekPlan.tsx:91
+D | End the week? | What goes wrong this week, the quest that goes out, next week; or "All is well" | screens/end-week-1-busy.jpg, screens/end-week-2-calm.jpg | Accepted (pt 2899); playable: https://claude.ai/artifact/7RaaeK46gkiBgN6kbHAYGH | EndWeekConfirm.tsx:61
 D | End of the week | On paper, a company of mercs | screens/week-1-merc-company.jpg | | Report.tsx:629
 P | End of the week with thralls | Terror, Control, side quests | screens/week-2-thrall-company.jpg | Accepted, but in the old dark look; to be drawn on paper | Report.tsx:718
 N | Level-ups, training, goods ledger | v5's popup and tabs in the report | | On the end-of-week screen | Report.tsx:559, 742, 761

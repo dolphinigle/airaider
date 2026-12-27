@@ -2,10 +2,10 @@
 id: E-0690
 title: End the week, for v6: what needs you before the week ends, as a clickable mock (concept art)
 date: 2026-12-27
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: What does the player need to see when they press End Week, and what is too much?
-verdict:                  # one line, filled in when done: the answer
+verdict: One sheet that shows only what goes wrong this week, with the button that mends it, the quest that goes out and next week; accepted, two paintings
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -65,7 +65,8 @@ Refused (point 2889): "style is wrong", the newspaper's engraving is the newspap
 
 **Painted** (Codex, about 2 minutes each): the busy week repaired (`page-1-busy-fix`) and the calm week (`page-3-calm`, the plan's woodcuts named in the prompt as final drawings to copy). What the painter got wrong is mended in code: `tone.py` brings the woodcuts from a darker brown to the plan's sepia, `mend.py` sets "Batlhouse" right (the repaint kept it) and gives the calm week's cloak its fourth star. Final: `raw/pics/page-1-busy-final.png`, `page-3-calm-final.png`, on the page's last two tabs. Both differ from the plan in the same small things: a broken heart for the injury icon, gold leaves on the End Week board.
 
+**Accepted (point 2899)**, saved as `screens/end-week-1-busy.jpg` and `end-week-2-calm.jpg`; notes for the implementor in concept-art.md, "End the week? (2)".
+
 ## Next
 
-1. The designer's word on the calm week's painting; then late in the game painted if wanted, the accepted ones saved in `docs/img/concept-art/screens/` with their lines in concept-art.md.
-2. Then, the designer: "once this done we gonna go back to end of week report (the one after the week) and fix the concept art, its too dirty with woodchip iirc": `screens/week-1-merc-company.jpg`, `week-2-thrall-company.jpg` (E-0669) without the faint woodcuts behind the facts, by the three kinds of woodcut (ui-language.md principle 12); content unchanged.
+The designer: "once this done we gonna go back to end of week report (the one after the week) and fix the concept art, its too dirty with woodchip iirc": `screens/week-1-merc-company.jpg`, `week-2-thrall-company.jpg` (E-0669) by the woodcut guide; content unchanged.

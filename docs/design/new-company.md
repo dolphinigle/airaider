@@ -2,7 +2,18 @@
 
 **The one place for how a game begins** (D-1103 point 2898): the scenario, the difficulty, character creation (the avatar), the companions, the home on the map, the name and the flag. It replaces the Scenarios and Avatar page (in git before 2026-12-27: `docs/design/scenarios-avatar.artifact.html`) and the notes that were spread over future-todo, the blueprint and other pages; they point here. The numbered points are D-1103's, with the designer's exact words; the older decisions stay as records.
 
-**Status, 2026-12-27:** the rules under "Ruled" are the designer's. **"Proposed" is Claude's and waits on the designer.** The screens come after the system is agreed (points 2567, 2879). Page with a playable try-out: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX (E-0693 `page/`).
+**Status, 2026-12-27:** the big picture is ruled (point 2902). The parts are now designed **one by one, the avatar last** ("thats going to be hard one to design"). What stands under "Ruled" is the designer's; **"Proposed" is Claude's and waits.** The screens come after the system (points 2567, 2879). Page with a playable try-out: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX (E-0693 `page/`).
+
+| Part | State |
+|---|---|
+| Scenario | one for now; what others may change is future work, listed below |
+| Difficulty | done, nothing to design |
+| Home | **decided** (2908) |
+| Name and flag | **decided** (2908) |
+| Rolling | **now: the game's own ticket roll, one system for you and the companions** (2904, 2909) |
+| You, creating from scratch | last |
+
+System only: no lists of content and no drawing until the whole system is agreed (point 2904).
 
 ## The start, in order
 
@@ -12,17 +23,22 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 |---|---|---|
 | Scenario | Picks one: the world and who they are in it. One to pick at Early Access | ruled 905, 910 |
 | Difficulty | Hard, Normal or Easy | ruled 906 |
-| You | Makes their own merc: roll, or spend points | ruled 904, 907 |
-| Companions | Rolls the other starters | ruled 906 |
+| You | Makes their own merc: **either** rolls it, **or** creates it from scratch with points | ruled 904, 907, 2902 |
+| Companions | Rolls the other starters; nothing to edit | ruled 906, 2902 |
 | Home | Clicks the base's spot on the map | ruled 451 |
-| Name and flag | A name filled in, with dice; a flag | name ruled 1617; flag open (FT-143) |
+| Name and flag | A name filled in, with dice; a flag of a background motif and an emblem | ruled 1617, 2902 |
 
 ## Ruled
+
+### No AI before the game begins (2902)
+
+- **Nothing on these screens calls the AI,** neither rolling, nor creating, nor the companions: "neither should use ai at all, since this part can be long".
+- **Once the game begins the AI may add flavour,** where it is needed (a move's name, the life story). It never changes the stats of these people: "do NOT change their stats, only flavors, unlike the usual ai decided things". So what a recruit's AI call normally picks (the fighting style, the move, the traits, the background) is dealt by the engine here, and is what the player saw.
 
 ### The avatar
 
 - **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
-- **Two ways to make it** (904). **Roll:** free re-rolls of the whole merc, as in RimWorld; no AI call until the player settles. **Build:** a budget to spend. Either way the name and the looks (body type and the rest) are free input.
+- **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks (body type and the rest) are free input (904; Claude's reading: also after a roll, since they change no stats).
 - **The budget** (907): exactly **30** points at the start, **100** with everything unlocked; one pool.
   - A skill at 1½★ to 5★: **4, 6, 8, 10, 14, 18, 25, 30**. 1★ in the three common skills is free.
   - An attribute: 10 is free. 11 to 15 cost **5, 10, 20, 35, 60** in total (908). 9 to 5 give back **2, 4, 6, 8, 10** (909).
@@ -35,9 +51,15 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 - **Finished goals raise the budget for good, in every later game** (904, 2566): the top-right goals of the first weeks (FT-132). Ordinary achievements come after Early Access (2566; FT-002), some only on Hard (907).
 - No death: injuries stack (D-1112). Units are grown, not replaced (D-0468).
 
+### Rolling, for you and the companions (2909)
+
+- **A roll is a ticket, opened on the spot:** "just reuse ticket rolling in the game" (quests.md "Tickets"; `newMerc`). Free and as often as the player likes (904, 906), one person at a time, no AI (2902).
+- **The player can filter for two things: gender and race.**
+- *Claude's, waiting:* the filter is set for each person and always holds. Your ticket promises one fighting skill of 4★ or more (Melee, Ranged or Magic: v5's `founderLean`). The companions' tickets are plain, but one promises Cooking and the other Leadership, at any star (v5's `starterSkills`). What a recruit's AI call picks (background, style, move, archetype) the engine picks, as with the AI off. Everything shows at once, no covers as in the foyer, since a player may roll fifty times. Whoever is rolled away is gone.
+
 ### The companions
 
-- Not made, only rolled, as in RimWorld, as many as the scenario gives (906). Today two.
+- Not made, only rolled, as in RimWorld, as many as the scenario gives (906, 2902). Today two.
 - The starters' skills keep Cooking and Leadership covered. A Lore starter and the Library first belong only to the tutorial; in the general scenario any Prestige building may be first (1378).
 
 ### Difficulty
@@ -48,18 +70,23 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 
 ### Home
 
-- The player clicks the base's spot on the scenario's one map (451, 453). Its land gives one gatherer +10% and another −10%; plains nothing. The spot under the cursor shows both; water can't be picked. v5 picks it by chance only because it has no such screen. The map itself: [world-map.artifact.html](world-map.artifact.html).
+- The player clicks the base's spot on the scenario's one map (451, 453). Its land gives one gatherer +10% and another −10%; plains nothing. The spot under the cursor shows both; water can't be picked. v5 picks it by chance only because it has no such screen. 
+- **A spot is already picked** when the map opens; any land may be picked except the factions' towns; it is final, the fort never moves (2908).
+- **The spot also decides which events can come** (2908): by its land (357 of 2,157 events read it, some good, some bad) and by whose country it lies in. The picker shows the country beside the land. Events that read the country are still to write: the list has none, and the map already knows each spot's country (`FACTION_LAND`).
+- The map itself: [world-map.artifact.html](world-map.artifact.html).
 
 ### Name and flag
 
 - The name is filled in from 24 ideas, dice deal another, 28 letters, changed at any time, told to the AI (1617). Built in v5.
-- Each company has its own flag and the fort flies it (2812, 2817). A flag is made from one emblem picture and two colours in half a minute: [flag-art.md](flag-art.md).
+- Each company has its own flag and the fort flies it (2812, 2817). **It is a background motif and an emblem, about 100 of each to pick from** (2902). Code makes the waving cloth from the drawn pieces: [flag-art.md](flag-art.md).
+- **Five picks** (2908): the motif, the emblem, two colours for the cloth, one for the emblem. About 16 fixed colours that suit the game; the emblem always has a dark outline. One die for the whole flag. All of it is open from the start, does nothing but show who you are, and can be changed at any time for free.
 
 ### The scenario
 
 - **One pack** (910): a place and a company together (D-0969), for replayability. The mercenary company is the first, built with the same tools as the rest.
 - **Balanced once** (904): a scenario swaps between options of equal worth and never sets a number. The Prestige ladder keeps its numbers; a scenario changes which reward a rung pays.
-- **What it may change:**
+- **Only one for now; the rest is future work** (2902). Planned to change: the world map, the factions, the needs (the thralls' too), the building toggles, the buildings' skills, the Prestige ladder, and small things such as the story.
+- **What it may change, in full:**
   - every building's name, purpose and skills, Prestige buildings too (358, 1175; the Kitchen becomes a field kitchen);
   - what a rung of Prestige pays (an abandoned prison: mostly captives; D-0969), and the names of the tiers (1604, 1608);
   - the toggles, the goods' and items' tiers, which skills jobs and checks ask for, goods that exist only there (331); a tier's toggle still uses that tier's goods;
@@ -77,24 +104,18 @@ The designer's first words (2026-11-17): "scenario can be that your setting is a
 
 ## Proposed (Claude's, to be judged)
 
-1. **A roll is worth exactly your points.** Rolled with today's odds, but only people worth the budget are shown; roll, then change any part, on one screen. Why: with these prices a founder rolled as in v5 is worth about 57 (the best of 20 rolls about 98) against 30 for building, so everybody would re-roll and nobody would build (E-0693 `worth.mjs`).
-2. **Companions are ordinary recruits, always worth 45,** a recruit's average (44.6). A re-roll changes who, not how strong. One die each, so one can be kept. Together they cover what the avatar lacks: a fighter, Cooking, Leadership.
-3. **The avatar keeps a merc's own limits on traits:** up to three of character, two of body, one mood. Bad traits then give 15 at most. Lowered attributes still give up to 40, so 85 points are possible on day one; left as ruled.
-4. **The look is picked from the finished people** (5,501 splashes with four faces, E-0564 and E-0646), those that suit the best skill first; free and offline. With the AI on, the player may describe a look and have it drawn. The look brings one of the 165 voices (E-0684), which can be changed.
-5. **The goals take the budget from 30 to 70 at Early Access;** the last 30 wait for the achievements.
-6. **The last avatar is offered again** in the next game: face, name and voice, the points to spend anew.
-7. **The flag:** an emblem and two colours, changed at any time like the name.
-
-8. **Background, fighting style and move:** filled in to fit the skills, as for a recruit, and the player may pick another. Not in the try-out.
-9. **A scenario plays differently, not only reads differently:** the best first ten weeks are not the same in any two. Its card shows what it changes before the pick, in signs rather than a text.
+1. **The avatar keeps a merc's own limits on traits:** up to three of character, two of body, one mood. Bad traits then give 15 at most. Lowered attributes still give up to 40, so 85 points are possible on day one; left as ruled.
+2. **The look is picked from the finished people** (5,501 splashes with four faces, E-0564 and E-0646), those that suit the best skill first; free and offline, and no AI (2902). Once the game runs, a redraw is the same as any merc's. The look brings one of the 165 voices (E-0684), which can be changed.
+3. **The goals take the budget from 30 to 70 at Early Access;** the last 30 wait for the achievements.
+4. **The last avatar is offered again** in the next game: face, name and voice, the points to spend anew.
+5. **Background, fighting style and move:** filled in to fit the skills, as for a recruit, and the player may pick another. Not in the try-out.
+6. **A scenario plays differently, not only reads differently:** the best first ten weeks are not the same in any two. Its card shows what it changes before the pick, in signs rather than a text.
 
 ## Open
 
-- Proposals 1 and 2, first of all.
-- At 30 points the avatar starts weaker than v5's founder (about 57). Good, or start higher?
+- Creating starts at 30 points, a roll of yours is worth about 57 on average (E-0693): more points, or is creating for those who want one exact person?
 - May the avatar fight with Spirit, or not fight at all? (v5: Melee, Ranged or Magic. Claude: yes to both, a companion then fights.)
 - Goals to 70, or to 100?
-- Who chooses the flag, and what is on it (FT-143)?
 - How many handmade scenarios to ship after the first.
 - A sheet for a look that does not suit the best skill: about 1,208 looks have a sprite sheet so far.
 - What "self-insert" adds beyond name, title, look and voice: perhaps a line about yourself that the AI reads.

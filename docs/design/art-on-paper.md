@@ -4,66 +4,13 @@ A light sheet of paper with a large woodcut in its background, in the subject's 
 
 ![The wolfkin man's paper, behind a merc's facts](../img/concept-art/paper/art-on-paper-wolf.jpg)
 
-**For a few pages only (point 2885):** a unit's page, a production building's page. The designer: "background woodchip is limtied to just a few pages". Everywhere else: the kinds below.
+**This is the guide for a unit's page.** All kinds of woodcut, where each goes, and the buildings' backgrounds: [woodcuts.md](woodcuts.md), read first.
 
 **Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **Drawn:** 18, one for each race and gender, two-handed heavy (point 2542; `v6/paper-drawings/`); until the rest are drawn everybody of that race and gender uses it. **To draw:** one for each race, gender and skill or fighting style, 810 in all, the same for merc, thrall and captive: the strip beside it tells them apart (point 2515); the table is written, 810 rows ([E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. The animals are settled (point 2508, below); the style is the woodcut (points 2510, 2516).
 
 **Paper is the whole game's look for reports and lists** (point 2496; [ui-language.md](ui-language.md) principle 12). Done: the goods list (point 2504), the end of the week (point 2529: one brown ink, fainter in the game than in its picture). Next: Morale and Terror (E-0667).
 
 **Beside a picture** (point 2482): a strip printed from a woodblock in the same hand stands between the two, and neither the picture nor the drawing runs under it. How to write and make one: [wood-carvings.md](wood-carvings.md).
-
-## The kinds of woodcut: names and guide (points 2889, 2892)
-
-All of them side by side with samples: [Woodcut styles](https://claude.ai/artifact/Ws4jHruuqTpQtdtw7MKkS1) ([E-0692](../../experiments/E-0692-woodcut-and-wood-carving-styles-for-v6-the-core-kinds-named-/README.md)).
-
-| Name | Use it for | Style | State |
-|---|---|---|---|
-| **Vivid Woodcut, colour** | Decoration that serves as interface: dividers, the tug of war | A late Gothic book woodcut, hand-coloured | Settled (points 2892, 2895) |
-| **Vivid Woodcut, sepia** | Plain decoration: empty space, a quiet week, the end of a short list | The same drawing in one light brown ink | Settled (points 2892, 2895) |
-| **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a production building's page | The merc card's drawing (point 2892): the rest of this document | Mercs settled; buildings: Farm, Smithy and Embassy have one, 50 to draw (FT-141) |
-| **Wood Carving** | The narrow strip beside a picture or a row | [wood-carvings.md](wood-carvings.md) | Done: 53 buildings, mercs, thralls, captives, relics |
-| **Newspaper Engraving** | The newspaper only | Thin even pen lines, fine parallel shading over everything, a full scene in a thin frame | Style settled; many more pictures to draw (FT-147) |
-
-### Vivid Woodcut
-
-The designer picked it from six medieval styles (E-0690 round 8): "E looks the best"; "we want this to be the key woodchip style for the VIVID ones."
-
-![Vivid Woodcut, colour](../img/concept-art/paper/style-vivid-colour.jpg)
-
-![Vivid Woodcut, sepia](../img/concept-art/paper/style-vivid-sepia.jpg)
-
-- **One style, two inks.** Coloured only where it serves as interface; otherwise sepia.
-- **It stands free on clean paper:** no frame, no sky, nothing behind it; never under a word, a number or a sign.
-- **Full strength.** Sepia lines average #B18051 on the cream sheet (measured on Morale); a drawing that comes out darker or redder is toned to that (E-0690 `mock/assets.py` `wood()`).
-- **The scene must not look like news, an event or a job to do.**
-- **In a mockup sent to the artist** a stand-in is an empty space, or the accepted woodcut itself; the prompt says which.
-
-**Asking for one:** attach the sample above in the ink you want. The prompt, with its scene in capitals:
-
-> The attached picture shows the style: draw a new scene as if the same medieval woodcutter had cut it on the same day. Take nothing else from it.
->
-> SCENE. THE SHAPE (Landscape picture, 4:3; or very wide, 3:1), THEN TWO TO FOUR PLAIN SENTENCES.
->
-> STYLE. A late 15th century book woodcut like the Nuremberg Chronicle: sturdy figures in late Gothic dress, angular folds, little towers and roofs, bold carved outlines, short straight parallel cuts for shade on one side only. The scene stands free on the empty ground: no picture frame, no sky.
-
-- **Sepia** ends: "One ink only, a light warm brown, on plain white; no other colour. No words, no letters."
-- **Colour** says "bold carved dark brown outlines" and ends: "filled with a few flat matte inks: brick red, ochre yellow, leaf green, dull blue, a little violet. No gradients, no shine. Plain white ground. No words, no letters."
-
-The research tree, Terror's tug of war, Morale and "Smithy built!" were painted in an earlier woodcut. Those pictures stay; the game's real pieces are drawn in this style (point 2895).
-
-### Background Woodcut
-
-The style is the merc card's; **the animal is not part of the style, only the subject a merc gets** (point 2895).
-
-- **Line:** a fine old woodcut: clear, confident, even lines.
-- **Paper:** open and airy; most of the sheet is empty, no large filled areas.
-- **Layout:** one large, simple subject at the right, plants in long elegant curves.
-- **Print:** faint, three muted inks mixed over the strokes ("Printing it" below).
-- **Subject:** a merc, thrall or captive has an animal with the thing of their skill; **a production building has the things used there, no animal.**
-
-**Screens of other shapes** (point 2896): plants on every side are cut off when a sheet gets wider or taller. So a building's drawing grows out of the lower right corner alone and thins out to the left and upwards. It is pinned to that corner at the sheet's full height (`background-size:auto 100%; background-position:100% 100%`): a wider sheet only gets more empty paper, a narrower one loses only empty paper. **Or two woodcuts, one at the lower right and one at the upper left,** each a drawing of its own pinned to its own corner. The merc drawings are fine as they are (point 2896): square with plants up into the upper left corner; the merc's sheet keeps its shape and is only scaled. The prompt's layout paragraph (E-0692 `prompts/bg2-*.txt`; the first and the last three are the ones below):
-
-> Everything grows out of the lower right corner: the things are large and simple and stand together at the right, resting on the bottom edge. PLANTS spread from there in long elegant curves, up along the right edge and to the left along the bottom edge, thinner and lower the farther they go, and end before they reach the other corners. The left third and the upper left of the sheet are empty white.
 
 ## Always a woodcut
 
@@ -159,7 +106,7 @@ Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still to
 
 **Plain paper, and a small wood carving at the left end of each row,** as in Who stays: a strip about 20 px wide over the row's whole height, its ground in the rarity's colour, striped in two for a half star. Laurel for a merc, chain for a thrall, bars and rope for a captive, treasures (jewel, ring, goblet, key) for a relic: `docs/img/concept-art/merc/strips/KIND-RARITY[-half].webp`. No picture behind the rows. A wash on a row means something: a thrall's is pale slate-blue, the chosen one's gold. The quest's unit selector, whose cards are opaque, keeps its one woodcut behind them all (point 2534).
 
-**The ink says the rarity (point 2535):** behind a thing with a rarity the woodcut is printed in that rarity's colour (grey, green, blue, violet, amber), in two colours for a half star (a striped band). What has no rarity (gold, Morale, the buildings) is brown. **The exception is a merc's or thrall's own page: its woodcut keeps the unit's own three colours** (point 2539; "Colouring it" above).
+**The ink says the rarity (point 2535):** behind a thing with a rarity the woodcut is printed in that rarity's colour (grey, green, blue, violet, amber), in two colours for a half star (a striped band). What has no rarity (gold, Morale) is brown; a building's own page has three muted inks ([woodcuts.md](woodcuts.md), section 2). **The exception is a merc's or thrall's own page: its woodcut keeps the unit's own three colours** (point 2539; "Colouring it" above).
 
 ## Where else it could go (*Claude's* ideas, none decided)
 

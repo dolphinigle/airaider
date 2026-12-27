@@ -11,7 +11,7 @@
 main{max-width:1120px;margin:0 auto;padding:28px 20px 80px}h1{font-size:34px;line-height:1.15;margin:0 0 6px}h2{font-size:23px;margin:34px 0 10px}p{margin:8px 0;max-width:72ch}a{color:var(--on)}:root[data-theme=dark] a{color:var(--gr)}
 button,select,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--go);outline-offset:2px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 22px}.tabs button{border:2px solid var(--ln);background:none;border-radius:8px;padding:8px 14px;font-weight:700}.tabs button[aria-selected=true]{background:var(--on);border-color:var(--on);color:var(--onink)}
-section[hidden]{display:none}.so{color:var(--so)}.tag{font-size:14px;font-weight:700;border-radius:5px;padding:1px 8px;white-space:nowrap;border:1.5px solid currentColor}.y{color:var(--gr)}.m{color:var(--go)}
+[hidden]{display:none!important}.so{color:var(--so)}.tag{font-size:14px;font-weight:700;border-radius:5px;padding:1px 8px;white-space:nowrap;border:1.5px solid currentColor}.y{color:var(--gr)}.m{color:var(--go)}
 ol.steps{list-style:none;margin:0;padding:0;counter-reset:s;border-top:2px solid var(--ln)}ol.steps li{counter-increment:s;display:grid;grid-template-columns:52px 210px 1fr;gap:4px 14px;padding:14px 0;border-bottom:2px solid var(--ln);align-items:baseline}ol.steps li::before{content:counter(s);font-size:30px;font-weight:800;color:var(--so);line-height:1}ol.steps b{font-size:20px}ol.steps p{margin:0 0 6px}
 .pr{border-top:2px solid var(--ln);padding:14px 0;display:grid;grid-template-columns:52px 1fr;gap:0 14px}.pr>span{font-size:30px;font-weight:800;color:var(--so);line-height:1.1}.pr b{font-size:20px}.pr p{margin:4px 0}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1.5px solid var(--ln);vertical-align:top}th{font-size:15px;color:var(--so)}.num td,.num th{text-align:center;padding:8px 6px;white-space:nowrap}
@@ -20,74 +20,69 @@ ol.steps{list-style:none;margin:0;padding:0;counter-reset:s;border-top:2px solid
 .say{min-height:3.2em;margin:10px 0;font-style:normal}.f{display:grid;grid-template-columns:84px 1fr;gap:8px;align-items:center;text-align:left;margin-top:8px}.f input,.f select{width:100%;padding:6px 8px;border:2px solid var(--ln);border-radius:7px;background:var(--sh)}select option{background:var(--sh);color:var(--ink)}
 .top{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;border-bottom:2px solid var(--ln);padding-bottom:12px}.left{font-size:46px;font-weight:800;line-height:1}.left.bad{color:var(--rd)}.big{background:var(--on);color:var(--onink);border:0;border-radius:9px;font-size:20px;font-weight:800;padding:12px 20px}
 .bud{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.bud button,.ch button,.st button{border:2px solid var(--ln);background:var(--sh);border-radius:7px;font-weight:700}.bud button{padding:5px 11px}.bud [aria-pressed=true],.ch [aria-pressed=true]{background:var(--on);border-color:var(--on);color:var(--onink)}
-.lab{font-weight:800;margin:16px 0 6px}.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:2px 22px}.row{min-height:44px;white-space:nowrap;display:grid;grid-template-columns:34px 1fr auto 40px;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid var(--ln)}.row.off .ic{opacity:.55}
+.lab{font-weight:800;margin:16px 0 6px}.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:2px 22px}.row{min-height:44px;font-size:16px;white-space:nowrap;display:grid;grid-template-columns:34px 1fr auto 40px;gap:8px;align-items:center;padding:4px 0;border-bottom:1px solid var(--ln)}.row.off .ic{opacity:.55}
 .st{display:flex;gap:5px;align-items:center}.st button{width:34px;height:34px;line-height:1;font-size:20px;padding:0}.st button:disabled{opacity:.35;cursor:default}.st b{min-width:52px;text-align:center}.c{text-align:right;font-weight:700}.c.g{color:var(--gr)}
-.ch{display:flex;flex-wrap:wrap;gap:6px}.ch button{padding:4px 10px}.ch .badt{border-style:dashed}.ch button:disabled{opacity:.4;cursor:default}
-.mates{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}.mate{display:grid;grid-template-columns:140px 1fr;gap:14px;border-top:2px solid var(--ln);padding-top:14px}.mate .pp{width:140px;align-self:start;border-radius:6px}.mate p{margin:2px 0}.mate button{border:2px solid var(--ln);background:var(--sh);border-radius:8px;padding:7px 14px;font-weight:700;margin-top:8px}
+.ch{display:flex;flex-wrap:wrap;gap:6px}.ch button{padding:4px 10px}.ch .badt{border-style:dashed}.ch button:disabled:not([aria-pressed=true]){opacity:.4;cursor:default}
+.mates{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px;margin:18px 0}.card{display:flex;flex-direction:column}.card h3{font-size:22px;margin:0 0 8px}.card .pp{width:100%;border-radius:8px;border:2px solid var(--ln)}.card .fl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}.card select{padding:7px 8px;border:2px solid var(--ln);border-radius:7px;background:var(--sh)}.card .big{margin:10px 0 12px}.card .nm{font-size:21px;font-weight:800;margin:0}.card .ln{display:grid;grid-template-columns:34px 1fr auto;gap:8px;align-items:center;border-bottom:1px solid var(--ln);min-height:42px}.card .five{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;margin:10px 0}.card .five b{display:block;font-size:20px}.card .five span{font-size:14px;color:var(--so)}.mate{display:grid;grid-template-columns:140px 1fr;gap:14px;border-top:2px solid var(--ln);padding-top:14px}.mate .pp{width:140px;align-self:start;border-radius:6px}.mate p{margin:2px 0}.mate button{border:2px solid var(--ln);background:var(--sh);border-radius:8px;padding:7px 14px;font-weight:700;margin-top:8px}
 .bars{display:grid;gap:8px;max-width:760px}.bar{display:grid;grid-template-columns:250px 1fr 44px;gap:12px;align-items:center}.bar i{display:block;height:22px;border-radius:0 5px 5px 0;background:var(--on)}.bar i.o{background:var(--go)}
 @media(max-width:820px){.try{grid-template-columns:1fr}ol.steps li{grid-template-columns:40px 1fr}ol.steps li>div{grid-column:2}.bar{grid-template-columns:130px 1fr 40px}}
 </style></head><body><main>
 <h1>Starting a new company</h1>
-<p class="so">The system only; the screens come after you agree. <span class="tag y">yours</span> is what you already ruled, <span class="tag m">mine</span> is my proposal.</p>
+<p class="so">The system, one part at a time. No screens yet. <span class="tag y">yours</span> you have ruled; <span class="tag m">mine</span> is for you to judge.</p>
 <div class="tabs" role="tablist"></div>
 
 <section id="t0" data-t="The start">
 <p>Everything is filled in when it opens. Press <b>Begin</b> at once, or change what you like.</p>
 <ol class="steps">
-<li><b>Scenario</b><div><p>The world and who you are in it. One to pick at Early Access. <span class="tag y">yours</span></p></div></li>
-<li><b>Difficulty</b><div><p>Hard, Normal, Easy: how much your people use up. It can be lowered later, never raised. <span class="tag y">yours</span></p></div></li>
-<li><b>You</b><div><p>Your own merc. Roll, or spend 30 points. Name, title and looks are free. <span class="tag y">yours</span></p><p>Rolling and spending are one screen: roll, then change any part. <span class="tag m">mine</span></p></div></li>
-<li><b>Companions</b><div><p>Two people, rolled as often as you like. <span class="tag y">yours</span></p><p>Each has their own dice, so you can keep one. Together they can do what you can't: fight, cook, recruit. <span class="tag m">mine</span></p></div></li>
-<li><b>Home</b><div><p>Click a spot on the map. The land there helps one gatherer and slows another. <span class="tag y">yours</span></p></div></li>
-<li><b>Name and flag</b><div><p>The name is filled in, with dice for another. <span class="tag y">yours</span></p><p>The flag: pick an emblem and two colours. Name and flag can change at any time. <span class="tag m">mine</span></p></div></li>
+<li><b>Scenario</b><div><p>Only one for now. <span class="tag y">decided</span></p></div></li>
+<li><b>Difficulty</b><div><p>Hard, Normal or Easy. It can be lowered later, never raised. <span class="tag y">decided</span></p></div></li>
+<li><b>You</b><div><p>Either roll, or create from scratch. Never both.</p><p>Rolling: next tab. <span class="tag m">to judge</span> Creating: later.</p></div></li>
+<li><b>Companions</b><div><p>Two people, only rolled, the same way as you. <span class="tag m">to judge</span></p></div></li>
+<li><b>Home</b><div><p>A spot is already picked; click another if you like. Any land will do, except a faction's town. The fort never moves. <span class="tag y">decided</span></p><p>The land helps one gatherer and slows another. The land, and whose country it is, also decide which events can come.</p></div></li>
+<li><b>Name and flag</b><div><p>A name, and a flag of five picks: motif, emblem, two colours for the cloth, one for the emblem. One die for a whole flag. Change either at any time. <span class="tag y">decided</span></p></div></li>
 </ol>
-<h2>What a scenario can change <span class="tag y">yours</span></h2>
-<p>The map and the factions. How many companions, and what everybody needs (vampires: blood). The goods, the buildings and their skills. Who comes to be hired (mostly wolfkin). What Prestige gives (captives in a prison). The names, a deadline such as a yearly rent, and later the ending.</p>
-<p>It only swaps things of equal worth, so the balance is done once.</p>
+<p>None of this uses AI. Once the game begins, it may add words, never stats.</p>
 </section>
 
-<section id="t1" data-t="Try it" hidden>
+<section id="t1" data-t="Rolling" hidden>
+<p><b>A roll is a ticket, opened on the spot.</b> The same roll as for any recruit in the game. Free, as often as you like, one person at a time.</p>
+<div class="mates" id="cards"></div>
+<h2>The rules</h2>
+<div class="pr"><span>1</span><div><b>You can ask for a gender and a race</b> <span class="tag y">yours</span><p>For each person. It always holds.</p></div></div>
+<div class="pr"><span>2</span><div><b>Your ticket promises one thing: a fighting skill of 4★ or more</b> <span class="tag m">mine</span><p>Melee, Ranged or Magic. This is how v5 rolls its captain.</p></div></div>
+<div class="pr"><span>3</span><div><b>Companions have plain tickets</b> <span class="tag m">mine</span><p>One can always cook, the other can always lead. The first weeks need both.</p></div></div>
+<div class="pr"><span>4</span><div><b>Everything is dealt by the game and shown at once</b> <span class="tag m">mine</span><p>Skills, attributes, traits, background, fighting style, move, face, voice and name. No covers to pull off: you may roll fifty times.</p></div></div>
+<div class="pr"><span>5</span><div><b>Whoever you roll away is gone</b> <span class="tag m">mine</span></div></div>
+<div class="pr"><span>6</span><div><b>Luck is luck</b> <span class="tag m">mine</span><p>Some rolls are strong, some weak, as with any ticket. My idea of a fixed worth is dropped.</p></div></div>
+<p class="so">This try-out has four faces for each race and gender, so a face may not suit the skills. The game has about 150 each.</p>
+</section>
+
+<section id="t2" data-t="Create from scratch: later" hidden>
+<p>A rough form with your prices, to have something to argue with. We design it last.</p>
+<p><b>For then:</b> a roll of yours is worth about 57 points on average, and creating starts at 30. So either more points, or creating is for people who want one exact person.</p>
 <div class="try"><div class="who"><div class="pic"><button class="l" aria-label="Look before">‹</button><div id="im" class="pp" role="img"></div><button class="r" aria-label="Next look">›</button></div>
 <p class="say" id="say"></p>
 <div class="f"><label for="nm">Name</label><input id="nm" maxlength="28"></div><div class="f"><label for="ti">Title</label><input id="ti" maxlength="20" value="Captain"></div>
 <div class="f"><label for="ra">Race</label><select id="ra"></select></div><div class="f"><label for="ge">Gender</label><select id="ge"><option value="woman">Woman</option><option value="man">Man</option></select></div><div class="f"><label for="vo">Voice</label><select id="vo"></select></div></div>
-<div><div class="top"><div><span class="left" id="left"></span> points left</div><button class="big" id="roll">🎲 Roll</button><button class="bud0 so" id="clear" style="border:0;background:none;text-decoration:underline">Start empty</button>
+<div><div class="top"><div id="lbox"><span class="left" id="left"></span> points left</div>
 <div class="bud"><span>Points to spend:</span><button data-b="30">30</button><button data-b="50">50</button><button data-b="70">70</button><button data-b="100">100</button></div></div>
 <p class="lab">Skills</p><div class="sk" id="sk"></div>
 <p class="lab">Attributes</p><div class="sk" id="at"></div>
 <p class="lab">Character, up to 3</p><div class="ch" id="tp"></div><p class="lab">Body, up to 2</p><div class="ch" id="tb"></div><p class="lab">Mood, one</p><div class="ch" id="tm"></div>
-<p class="so">A dashed one gives 5 points back.</p></div></div>
-<h2>Your companions</h2><div class="mates" id="mates"></div>
-<p class="so">Four looks for each race and gender here; the game has about 150 each for you to pick from. 165 voices, all of them.</p>
-</section>
-
-<section id="t2" data-t="Six proposals" hidden>
-<div class="pr"><span>1</span><div><b>A roll is worth exactly your points</b><p>With your prices, a free roll as v5 does it is worth about 57 points, and the best of 20 rolls about 98. Spending gives 30. Everybody would roll for an hour and nobody would build.</p><p>So the dice only show people worth your points. Rolling again changes who you are, never how strong.</p></div></div>
-<div class="pr"><span>2</span><div><b>Companions are ordinary recruits, always the same worth</b><p>An ordinary recruit is worth 45 points, so every companion is. You roll until you like the person, not until the numbers are high. Your goals raise only you.</p></div></div>
-<div class="pr"><span>3</span><div><b>You follow a merc's own limits on traits</b><p>Up to three of character, two of body, one mood. Then bad traits give 15 points at most, without a new rule. Lowered attributes still give up to 40, as you ruled: a fighter who is bad at all else can have 85 points on day one. I would leave that.</p></div></div>
-<div class="pr"><span>4</span><div><b>Your look is picked from the drawn people</b><p>5,501 are finished, each with a splash and four faces, so it is free and works offline. The ones that suit your best skill come first. With the AI on, you can describe yourself and have it drawn instead.</p><p>The look brings one of the 165 voices; you can change it.</p></div></div>
-<div class="pr"><span>5</span><div><b>Finished goals give the points</b><p>The top-right goals of the first weeks take you from 30 to 70, kept for good. The last 30 wait for the achievements after Early Access.</p></div></div>
-<div class="pr"><span>6</span><div><b>The game remembers you</b><p>Next time, your last self is offered: same face, name and voice, with your points to spend again. One click.</p></div></div>
-<h2>For you to decide</h2>
-<ol><li>Do you agree with 1 and 2? They change your "free rolls" the most.</li><li>At 30 points you start weaker than v5's founder (about 57), and catch up after the first goals. Good, or start higher?</li><li>May you be a Spirit fighter, or no fighter at all? I'd say yes: a companion then fights.</li><li>Goals to 70 at Early Access, or all the way to 100?</li><li>May the player choose the flag, and change it later? I'd say yes to both.</li></ol>
-</section>
-
-<section id="t3" data-t="Points" hidden>
+<p class="so" id="dash">A dashed one gives 5 points back.</p></div></div>
 <h2>Prices <span class="tag y">yours</span></h2>
 <div class="scroll"><table class="num"><tr><th>A skill at</th><td>1½★</td><td>2★</td><td>2½★</td><td>3★</td><td>3½★</td><td>4★</td><td>4½★</td><td>5★</td></tr><tr><th>costs</th><td>4</td><td>6</td><td>8</td><td>10</td><td>14</td><td>18</td><td>25</td><td>30</td></tr></table></div><br>
 <div class="scroll"><table class="num"><tr><th>An attribute at</th><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr><tr><th>costs</th><td class="y">gives 10</td><td class="y">gives 8</td><td class="y">gives 6</td><td class="y">gives 4</td><td class="y">gives 2</td><td>free</td><td>5</td><td>10</td><td>20</td><td>35</td><td>60</td></tr></table></div>
 <p>A trait costs 5. A bad one gives 5.</p>
-<h2>What people are worth</h2>
-<div class="bars" id="bars"></div>
-<p class="so">Counted from 200,000 rolls with v5's odds. Body marks such as scars are left out; they come with the look.</p>
+
 <h2>What 30 buys</h2>
 <div class="scroll"><table><tr><td><b>The fighter</b></td><td>Melee 4★, Cooking 2★, Survival 2★</td></tr><tr><td><b>The master</b></td><td>Smithing 5★, nothing else</td></tr><tr><td><b>The all-rounder</b></td><td>Ranged 3★, Leadership 3★, Nature 3★</td></tr><tr><td><b>The brute</b></td><td>Melee 4½★, STR 13, Athletics 1½★; INT 5 and CHA 5, Brave, Dim</td></tr></table></div>
 </section>
 
-<section id="t4" data-t="Other games" hidden>
+<section id="t3" data-t="Other games" hidden>
 <div class="scroll"><table><tr><th>Game</th><th>What it does</th><th>What I take</th></tr>
-<tr><td><b>RimWorld</b></td><td>Free re-rolls of each colonist. <a href="https://steamcommunity.com/app/294100/discussions/0/3040481812846772012">Players spend an hour</a> on it, then install a mod with points.</td><td>Dice for each person, but always worth the same.</td></tr>
-<tr><td><b>Prepare Carefully</b> (its mod)</td><td><a href="https://rimworldhub.com/post/prepare_carefully_skip_rimworlds_colonist_lottery">Build people with points</a>; one option gives exactly the worth of the people you rolled.</td><td>One number for rolling and building.</td></tr>
+<tr><td><b>RimWorld</b></td><td>Free re-rolls of each colonist. <a href="https://steamcommunity.com/app/294100/discussions/0/3040481812846772012">Players spend an hour</a> on it, then install a mod with points.</td><td>Dice for each person.</td></tr>
+<tr><td><b>Prepare Carefully</b> (its mod)</td><td><a href="https://rimworldhub.com/post/prepare_carefully_skip_rimworlds_colonist_lottery">Build people with points</a>; one option gives exactly the worth of the people you rolled.</td><td>Points for creating from scratch.</td></tr>
 <tr><td><b>Project Zomboid</b></td><td>Bad traits pay for good ones. <a href="https://www.pcgamer.com/best-traits-project-zomboid">Everybody took the same harmless ones</a>, so they were redone.</td><td>A limit on how many bad traits.</td></tr>
 <tr><td><b>Crusader Kings 3</b></td><td><a href="https://www.pcgamesn.com/crusader-kings-3/ruler-designer-ck3-patch-12">Going over the points</a> is allowed; it only turns off achievements.</td><td>Don't police the lone player much.</td></tr>
 <tr><td><b>State of Decay 2</b></td><td>Three starters, rolled or <a href="https://www.stateofdecay.com/?p=43403">brought from an earlier game</a>.</td><td>Your last self is offered again.</td></tr>

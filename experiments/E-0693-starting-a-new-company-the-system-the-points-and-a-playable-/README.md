@@ -30,6 +30,8 @@ The designer ruled two ways to make the avatar: free re-rolls, or 30 points to s
 - The most a player can have on day one: 30, and 40 from four attributes at 5, and 15 from bad traits inside a merc's limits: 85.
 - A finished person's sheet holds the splash at the left (to about 940 of 1,254 pixels) and the four faces at the right: cut there before using one.
 
+**Round 2 (points 2902 to 2909).** The designer chose the game's own ticket roll, with a filter for gender and race; the fixed worth is dropped. The page's "Rolling" tab does that; `look.mjs` rolled all three people 400 times: your 4★ fighting skill, the cook, the leader and the filters held every time. Creating from scratch stays as a rough form, designed last.
+
 ## Verdict
 
 Waits on the designer: the page is https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX, the document docs/design/new-company.md.
