@@ -1,15 +1,15 @@
 [
  {
+  "id": "all",
+  "name": "All nine joined",
+  "img": "raw/pics/joined.png",
+  "say": "The nine new paintings as one map. The strips where they meet are still being painted over."
+ },
+ {
   "id": "blank",
   "name": "Blank map",
   "img": "raw/pics/blank-map-1.png",
   "say": "The empty world: only coast, rivers, mountains and the ground of every region. Each kingdom will be painted anew on its part of this."
- },
- {
-  "id": "all",
-  "name": "All nine joined",
-  "img": "raw/pics/joined.png",
-  "say": "The FIRST paintings put together, a rough join. It is made again when all nine are painted anew."
  },
  {
   "id": "tribes",
@@ -26,8 +26,8 @@
  {
   "id": "woods",
   "name": "Elven Woods",
-  "img": "raw/pics/woods-5.png",
-  "say": "Painted anew. The tree city holds the treetop village and the living tree palace."
+  "img": "raw/pics/woods-6.png",
+  "say": "Painted anew. The tree city has no wall: its houses stand among the giant trees and thin out into the forest."
  },
  {
   "id": "kingdom",

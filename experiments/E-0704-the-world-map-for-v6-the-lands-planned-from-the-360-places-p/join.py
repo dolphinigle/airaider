@@ -1,32 +1,98 @@
-"""join.py [px a unit = 25]: a rough whole of the nine paintings along the kingdoms' borders -> raw/pics/joined.png. A kingdom's own landmarks (read/<kingdom>-<last>.txt) stay its own even where they were painted over the border."""
-import json, sys, glob, os, numpy as np
+"""join.py [px a unit = 25]: the nine paintings of round 13 as one map -> raw/pics/joined.png. Labels: every kingdom keeps its own land and all its landmarks (read/<kingdom>-<picture>.txt), even where they were painted over the border. In a band along each border the seam runs where the two paintings are most alike (watershed); the pieces are blended in bands (Laplacian pyramid), so that colours meet softly and lines stay sharp. Open sea that no painting covers is filled with their own waves."""
+import json, sys, numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 from areas import *
-K = float(sys.argv[1]) if len(sys.argv) > 1 else 25; W, H = int(160 * K), int(90 * K); Q = 5; h, wd = 90 * Q, 160 * Q   # labels at 5 cells a unit
-PIC = dict(tribes='tribes-2', jarldom='jarldom-2', woods='woods-4', kingdom='kingdom-4', throne='throne-2', empire='empire-2', horde='horde-2', isles='isles-2', bazaar='bazaar-3'); PLAN = {k: k + '-1' for k in PIC} | dict(woods='woods-3')
-PIC = {k: v if os.path.exists(f'raw/pics/{v}.png') else k + '-1' for k, v in PIC.items()}
-z = np.load('raw/plan/world.npz'); w = json.load(open('raw/plan/world.json')); keys = list(PIC); ow = np.full(z['area'].shape, -1)
+K = int(sys.argv[1]) if len(sys.argv) > 1 else 25; W, H = 160 * K, 90 * K; Q = 5; h, wd = 90 * Q, 160 * Q; BAND = 1.3
+PIC = dict(tribes=3, jarldom=3, woods=6, kingdom=9, throne=3, empire=3, horde=3, isles=4, bazaar=4); keys = list(PIC)
+box = {k: json.load(open(f'raw/plan/{"woods-3" if k == "woods" else k + "-1"}.json'))['box'] for k in keys}
+# the painter spread each kingdom over its whole picture (landmarks AND coasts 3 to 27 % apart, all a little too high): every painting is fitted back onto the plan by its landmarks -> its true box
+def fit(k):
+    p = json.load(open(f'raw/plan/{k}-{dict(isles=3, woods=5).get(k, PIC[k])}.json'))['at']; A = []; B = []
+    for r in open(f'read/{k}-{PIC[k]}.txt'):
+        c = [q.strip() for q in r.split('|')]
+        if len(c) > 2 and c[0] in p and c[1].count(',') == 3: v = list(map(float, c[1].split(','))); A.append(p[c[0]][:2]); B.append([(v[0] + v[2]) / 2, (v[1] + v[3]) / 2])
+    A, B = np.array(A, float), np.array(B); wt = np.ones(len(A))
+    for _ in range(8):   # the few that were painted elsewhere count less and less
+        a, b = np.average(A, 0, wt), np.average(B, 0, wt); sc = ((A - a) * (B - b) * wt[:, None]).sum(0) / ((A - a) ** 2 * wt[:, None]).sum(0); m = np.sqrt(sc.prod()); sc = np.clip(sc, m / 1.06, m * 1.06); wt = 1 / (1 + (np.hypot(*((A - a) * sc + b - B).T) / 45) ** 2)
+    q = box[k]; f = 1672 / q[2]; lo = (0 - b) / sc + a; hi = (np.array([1672, 941]) - b) / sc + a; print(k, 'spread', sc.round(2), 'left over', round(float(np.average(np.hypot(*((A - a) * sc + b - B).T)))), 'px'); return [q[0] + lo[0] / f, q[1] + lo[1] / f, (hi[0] - lo[0]) / f, (hi[1] - lo[1]) / f]
+box = {k: fit(k) for k in keys}
+# then the pieces move a little (and shrink or grow a little) until no landmark lies on another kingdom's landmark
+def marks(k):
+    o = []
+    for r in open(f'read/{k}-{PIC[k]}.txt'):
+        c = [q.strip() for q in r.split('|')]
+        if len(c) > 2 and (c[0].isdigit() or c[0].startswith('CITY')) and c[1].count(',') == 3 and c[2] != 'missing': v = np.array(list(map(float, c[1].split(',')))) / [1672, 941, 1672, 941]; o.append([(v[0] + v[2]) / 2, (v[1] + v[3]) / 2, (v[2] - v[0]) / 2, (v[3] - v[1]) / 2])
+    return np.array(o)
+from scipy.optimize import minimize
+MK = {k: marks(k) for k in keys}; B0 = np.array([box[k] for k in keys]); who = np.concatenate([[i] * len(MK[k]) for i, k in enumerate(keys)]); U = np.concatenate([MK[k] for k in keys]); pi, pj = np.nonzero((who[:, None] < who[None]))
+def place(t): t = t.reshape(-1, 3); s_ = 1 + t[:, 2:] / 20; b = B0.copy(); b[:, 2:] *= s_; b[:, :2] += B0[:, 2:] * (1 - s_) / 2 + t[:, :2]; return b
+def bad(t):
+    b = place(t)[who]; x, y = b[:, 0] + U[:, 0] * b[:, 2], b[:, 1] + U[:, 1] * b[:, 3]; a, c = U[:, 2] * b[:, 2], U[:, 3] * b[:, 3]; d = np.hypot((x[pi] - x[pj]) / (a[pi] + a[pj]), (y[pi] - y[pj]) / (c[pi] + c[pj])); pen = np.clip(1.0 - d, 0, None) * np.minimum(np.minimum(a[pi], a[pj]), np.minimum(c[pi], c[pj])) * 2
+    out = np.clip(a - x, 0, None) + np.clip(x + a - 160, 0, None) + np.clip(c - y, 0, None) + np.clip(y + c - 90, 0, None)   # nothing over the edge of the map
+    return (pen ** 2).sum() + .5 * (out ** 2).sum() + .06 * (t.reshape(-1, 3)[:, :2] ** 2).sum() + .25 * (t.reshape(-1, 3)[:, 2] ** 2).sum()
+t = minimize(bad, np.zeros(27), method='L-BFGS-B', bounds=[(-3.5, 3.5), (-3.5, 3.5), (-1.6, 1.2)] * 9).x; print('overlap', round(bad(np.zeros(27)), 1), '->', round(bad(t), 1)); [print('  ', k, 'moved', *t[3 * i:3 * i + 2].round(1), 'size', round(1 + t[3 * i + 2] / 20, 2)) for i, k in enumerate(keys)]; box = {k: list(b) for k, b in zip(keys, place(t))}
+z = np.load('raw/plan/world.npz'); w = json.load(open('raw/plan/world.json')); ow = np.full(z['area'].shape, -1)
 for i, l in enumerate(LANDS): ow[z['area'] == i] = keys.index(l['owner'])
 for p, k in SEA_OWNER.items(): x, y = w['spots'][str(p)]; yy, xx = np.mgrid[0:360, 0:640] / 4; ow[(np.hypot(xx - x, yy - y) < R[p] + 1)] = keys.index(k)
 ix = nd.distance_transform_edt(ow < 0, return_indices=True)[1]; ow = ow[ix[0], ix[1]]; ow = ow[(np.arange(h) * 4 / Q).astype(int)][:, (np.arange(wd) * 4 / Q).astype(int)]; yy, xx = np.mgrid[0:h, 0:wd] / Q
-score = []
+score = []; lock = np.zeros((h, wd), bool)
 for i, k in enumerate(keys):
-    b = json.load(open(f'raw/plan/{PLAN[k]}.json'))['box']; m = ow == i; s = nd.distance_transform_edt(m) - nd.distance_transform_edt(~m); f = 1672 / b[2]
-    for r in open(sorted(glob.glob(f'read/{k}-*.txt'))[-1]):
+    b = box[k]; m = ow == i; s = (nd.distance_transform_edt(m) - nd.distance_transform_edt(~m)) / Q; f = np.array([1672 / b[2], 941 / b[3]] * 2)
+    for r in open(f'read/{k}-{PIC[k]}.txt'):
         c = [q.strip() for q in r.split('|')]
         if len(c) > 2 and (c[0].isdigit() or c[0].startswith('CITY')) and c[1].count(',') == 3 and c[2] != 'missing':
-            u = [float(v) / f for v in c[1].split(',')]; x0, y0, x1, y1 = u[0] + b[0], u[1] + b[1], u[2] + b[0], u[3] + b[1]; e = ((xx - (x0 + x1) / 2) / ((x1 - x0) / 2 + .35)) ** 2 + ((yy - (y0 + y1) / 2) / ((y1 - y0) / 2 + .35)) ** 2; s = np.where(e < 1.25, np.maximum(s, 25 - 8 * e), s)
-    s[(xx < b[0] + .25 * (b[0] > 0)) | (yy < b[1] + .25 * (b[1] > 0)) | (xx > b[0] + b[2] - .25 * (b[0] + b[2] < 159.9)) | (yy > b[1] + b[3] - .25 * (b[1] + b[3] < 89.9))] = -1e6; score.append(s)
-score = np.array(score); lab = score.argmax(0); none = score.max(0) < -1e5; print('not covered', round(none.mean() * 100, 1), '% of the map (open sea at the corners)')
-# in open water the pieces run softly into each other over some units; on land the join stays sharp
-deep = nd.distance_transform_edt(z['sea'] & (z['area'] < 0)) / 4; soft = np.array(Image.fromarray((np.clip((deep - .5) / 2, 0, 1) * 255).astype('uint8')).resize((W, H), Image.BILINEAR), dtype='float32') / 255
-out = np.zeros((H, W, 3), 'float32'); tot = np.zeros((H, W, 1), 'float32')
-base = np.array(Image.open('raw/pics/map-sprite-5.png').convert('RGB').resize((W, H), Image.LANCZOS), dtype='float32')
+            u = np.array(list(map(float, c[1].split(',')))) / f; x0, y0, x1, y1 = u[0] + b[0], u[1] + b[1], u[2] + b[0], u[3] + b[1]; e = ((xx - (x0 + x1) / 2) / ((x1 - x0) / 2 + .35)) ** 2 + ((yy - (y0 + y1) / 2) / ((y1 - y0) / 2 + .35)) ** 2; s = np.where(e < 1.25, np.maximum(s, 40 - 8 * e), s)
+    s[(xx < b[0] + .3 * (b[0] > .05)) | (yy < b[1] + .3 * (b[1] > .05)) | (xx > b[0] + b[2] - .3 * (b[0] + b[2] < 159.9)) | (yy > b[1] + b[3] - .3 * (b[1] + b[3] < 89.9))] = -1e6; score.append(s)
+score = np.array(score); order = np.argsort(-score, 0)[:2]; top = np.take_along_axis(score, order, 0); lab = order[0]; none = top[0] < -1e5
+two = (order[0] < 9) & (top[1] > -1e5) & ~none; print('two landmarks on one spot', round(((top[0] > 29) & (top[1] > 29)).mean() * 100, 2), '%; not covered', round(none.mean() * 100, 1), '%, of it land', round((none & (z['area'][(np.arange(h) * 4 / Q).astype(int)][:, (np.arange(wd) * 4 / Q).astype(int)] >= 0)).mean() * 100, 2), '%')
+# 1. the pieces at the size of the map; for the seam at half of it
+def piece(k, K):
+    b = box[k]; x0, y0 = round(b[0] * K), round(b[1] * K); hh, ww = 90 * K, 160 * K; o = np.array(Image.open(f'raw/pics/{k}-{PIC[k]}.png').convert('RGB').resize((round(b[2] * K), round(b[3] * K)), Image.LANCZOS), dtype='float32')
+    o = o[max(0, -y0):hh - y0, max(0, -x0):ww - x0]; x0, y0 = max(0, x0), max(0, y0); return np.pad(o, ((y0, hh - y0 - o.shape[0]), (x0, ww - x0 - o.shape[1]), (0, 0)), mode='edge')
+k2 = 10; sm = np.stack([nd.gaussian_filter(piece(k, k2), (1, 1, 0)) for k in keys]); big = lambda a, n=k2 // Q: np.kron(a, np.ones((n, n), a.dtype))
+o0, o1 = big(order[0]), big(order[1]); dif = np.abs(np.take_along_axis(sm, o0[None, ..., None], 0)[0] - np.take_along_axis(sm, o1[None, ..., None], 0)[0]).mean(-1)
+free = big(two & (top[0] - top[1] < 2 * BAND)); mark = np.where(free, 0, np.where(big(none), 10, o0 + 1)).astype('int32'); lab2 = nd.watershed_ift((255 - np.clip(nd.gaussian_filter(dif, 1.5) * 3, 0, 255)).astype('uint8'), mark); del sm
+def cut(L_):   # how much of every landmark's box its own kingdom holds
+    for i, k in enumerate(keys):
+        b = box[k]; f = np.array([1672 / b[2], 941 / b[3]] * 2)
+        for r in open(f'read/{k}-{PIC[k]}.txt'):
+            c = [q.strip() for q in r.split('|')]
+            if len(c) > 2 and (c[0].isdigit() or c[0].startswith('CITY')) and c[1].count(',') == 3:
+                u = np.array(list(map(float, c[1].split(',')))) / f; q = L_[int((u[1] + b[1]) * k2):int((u[3] + b[1]) * k2) + 1, int((u[0] + b[0]) * k2):int((u[2] + b[0]) * k2) + 1]; own = (q == i + 1).mean()
+                if own < .93: n = np.bincount(q.ravel(), minlength=11); n[i + 1] = 0; yield k, c[0], FL.MARK.get(int(c[0])) if c[0].isdigit() else '', round(float(own), 2), 'to ' + (keys + ['sea'])[n.argmax() - 1]
+for t in cut(lab2): print('  cut', *t)
+Image.fromarray(lab2.astype('uint8')).save('raw/plan/pieces.png')   # which piece every spot belongs to, 10 px a unit (10 = open sea nobody painted)
+if 'try' in sys.argv:
+    C = np.array([[70,110,110],[200,220,240],[60,150,70],[120,180,90],[170,60,40],[150,210,180],[210,170,60],[200,130,220],[240,190,110],[20,40,80]], 'uint8'); Image.fromarray(C[np.where(big(none), 9, lab2 - 1)]).save('raw/plan/labels.png'); la = big(z['area'][(np.arange(h) * 4 / Q).astype(int)][:, (np.arange(wd) * 4 / Q).astype(int)] >= 0); print('land not covered', round((big(none) & la).sum() / la.sum() * 100, 2), '% of the land'); sys.exit()
+print('change along the seams', round(float(dif[(nd.maximum_filter(lab2, 3) != nd.minimum_filter(lab2, 3)) & ~big(none)].mean()), 1), 'in the whole band', round(float(dif[free].mean()), 1))
+# 2. weights: sharp on land, soft over some units in open water
+deep = nd.distance_transform_edt(z['sea'] & (z['area'] < 0)) / 4; up = lambda a: np.array(Image.fromarray((a * 255).clip(0, 255).astype('uint8')).resize((W, H), Image.BICUBIC), dtype='float32') / 255
+soft = up(np.clip((deep - 1.2) / 2, 0, 1)); L = 5
+def down(a): return nd.gaussian_filter(a, (1.2, 1.2) + (0,) * (a.ndim - 2))[::2, ::2]
+def rise(a, s): r = nd.zoom(a, (2, 2) + (1,) * (a.ndim - 2), order=1, grid_mode=True, mode='nearest')[:s[0], :s[1]]; return np.pad(r, [(0, s[0] - r.shape[0]), (0, s[1] - r.shape[1])] + [(0, 0)] * (a.ndim - 2), mode='edge')
+PCH = 9
+num = [0] * (L + 1); den = [0] * (L + 1)
+def add(img, wt):
+    for n in range(L + 1):
+        if n < L: d = down(img); lap = img - rise(d, img.shape)
+        else: lap = img
+        num[n] = num[n] + lap * wt[..., None]; den[n] = den[n] + wt
+        if n < L: img, wt = d, down(wt)
+B0_ = [box[k] for k in keys]; low = np.zeros((90, 160, 3)); have = np.zeros((90, 160)); waves = None
 for i, k in enumerate(keys):
-    b = json.load(open(f'raw/plan/{PLAN[k]}.json'))['box']; m = np.array(Image.fromarray(((lab == i) & ~none).astype('uint8') * 255).resize((W, H), Image.BILINEAR), dtype='float32') / 255; big = np.array(Image.fromarray((nd.gaussian_filter(((lab == i) & ~none).astype('float32'), 2 * Q) * 255).astype('uint8')).resize((W, H), Image.BILINEAR), dtype='float32') / 255; m = nd.gaussian_filter(m, 5) * (1 - soft) + big * soft
-    x0, y0 = round(b[0] * K), round(b[1] * K); pw, ph = round(b[2] * K), round(b[3] * K); q = np.array(Image.open(f'raw/pics/{PIC[k]}.png').convert('RGB').resize((pw, ph), Image.LANCZOS), dtype='float32'); ph, pw = min(ph, H - y0), min(pw, W - x0); q = q[:ph, :pw]; gy, gx = np.mgrid[0:ph, 0:pw]; e = np.full((ph, pw), 9e9, 'float32')
-    for on, dd in ((b[0] > .1, gx), (b[1] > .1, gy), (b[0] + b[2] < 159.9, round(b[2] * K) - 1 - gx), (b[1] + b[3] < 89.9, round(b[3] * K) - 1 - gy)): e = np.minimum(e, dd) if on else e
-    sf = soft[y0:y0 + ph, x0:x0 + pw]; g = (m[y0:y0 + ph, x0:x0 + pw] * np.clip(e / (4 + 3 * K * sf), 0, 1))[..., None]
-    out[y0:y0 + ph, x0:x0 + pw] += q * g; tot[y0:y0 + ph, x0:x0 + pw] += g
-r = np.clip(1 - tot, 0, 1); out = (out + base * r) / (tot + r); Image.fromarray(out.clip(0, 255).astype('uint8')).save('raw/pics/joined.png'); print('joined', (W, H), PIC)
+    m = lab2 == i + 1; a = up(m); b = up(nd.gaussian_filter(m.astype('float32'), 1.6 * k2)); inside = np.zeros((H, W), 'float32'); q = box[k]; inside[max(0, round(q[1] * K)):max(0, round((q[1] + q[3]) * K)), max(0, round(q[0] * K)):round((q[0] + q[2]) * K)] = 1
+    d = nd.distance_transform_edt(np.pad(inside[::5, ::5] > 0, 1, mode='edge'))[1:-1, 1:-1]; inside = np.array(Image.fromarray(np.clip(d / 12, 0, 1).astype('float32')).resize((W, H), Image.BILINEAR)); img = piece(k, K); wt = a * (1 - soft) + b * soft * inside; add(img, wt)
+    c = m & (big(z['sea'][(np.arange(h) * 4 / Q).astype(int)][:, (np.arange(wd) * 4 / Q).astype(int)]) > 0); g = nd.uniform_filter(c.astype('float32'), k2)[k2 // 2::k2, k2 // 2::k2] > .99; t = img[K // 2::K, K // 2::K]; t = nd.uniform_filter(img, (K, K, 1))[K // 2::K, K // 2::K]; low[g] = t[g]; have[g] = 1
+    e = nd.minimum_filter(((deep > 2.5)[::4, ::4] & (nd.uniform_filter(m.astype('float32'), k2)[k2 // 2::k2, k2 // 2::k2] > .99)).astype('uint8'), 9)   # a clean piece of open sea, 9 x 9 units
+    for y, x in np.argwhere(e):
+        if y < 5 or x < 5 or y > 84 or x > 154 or any((abs(B0_[i_][0] + u_[0] * B0_[i_][2] - x) < u_[2] * B0_[i_][2] + 5.5) and (abs(B0_[i_][1] + u_[1] * B0_[i_][3] - y) < u_[3] * B0_[i_][3] + 5.5) for i_, k_ in enumerate(keys) for u_ in MK[k_]): continue   # nothing painted in it or near it
+        n = img[(y - 4) * K:(y + 5) * K, (x - 4) * K:(x + 5) * K]; g6 = nd.gaussian_filter(n, (6, 6, 0)); v = float(g6.std((0, 1)).mean() + .5 * np.abs(g6 - g6.mean((0, 1))).max())
+        if waves is None or v < waves[0]: waves = (v, n.copy(), k, (int(x), int(y)))
+print('waves taken from', waves[2:], 'unevenness', round(waves[0], 1))
+# 3. the open sea nobody painted: their own waves on the colour of the nearest sea
+j = nd.distance_transform_edt(have == 0, return_indices=True)[1]; c = nd.gaussian_filter(low[j[0], j[1]], (3, 3, 0)).astype('float32'); c = np.stack([np.array(Image.fromarray(c[..., q]).resize((W, H), Image.BICUBIC)) for q in range(3)], -1)
+n = waves[1] - nd.gaussian_filter(waves[1], (20, 20, 0)); n = np.concatenate([n, n[:, ::-1]], 1); n = np.concatenate([n, n[::-1]], 0); n = np.tile(n, (H // n.shape[0] + 1, W // n.shape[1] + 1, 1))[:H, :W]; a = up(lab2 == 10); b = up(nd.gaussian_filter((lab2 == 10).astype('float32'), 1.6 * k2)); add(c + n, a * (1 - soft) + b * soft + 1e-4)
+out = num[L] / den[L][..., None]
+for q in range(L - 1, -1, -1): out = rise(out, num[q].shape) + num[q] / np.maximum(den[q], 1e-6)[..., None]
+Image.fromarray(out.clip(0, 255).astype('uint8')).save('raw/pics/joined.png'); print('joined', (W, H), PIC)
