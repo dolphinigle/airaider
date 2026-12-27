@@ -20,7 +20,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 | Placeable hold decorations and quest curios | [scene-art.md](scene-art.md#quest-curios) | shared sprite settings on transparent cut-outs (pts 233, 1804, E-0398) |
 | Icons, production tiles, chibi building icons, quest papers, faction marks | section 8 below | icon |
 | The company's flag, and the test flag that stands in for it | [flag-art.md](flag-art.md) | emblem drawn, cloth made by code |
-| World map | [world-map.artifact.html](world-map.artifact.html), "Known issues, and how to remake the map" | illustration (section 10) |
+| World map | v6: [world-map.md](world-map.md) (point 3208); v5: [world-map.artifact.html](world-map.artifact.html) | v6: sprite (point 3138); v5: illustration (section 10) |
 | The shared place list | [places.md](places.md) (built from the text concepts) | none: words for prompts |
 | Particles and effects | [presentation.md](presentation.md) "Effects" | code, never painted |
 | Accepted concept art: the Hold (whole base, zoom, rooms) and the Sky Isles quest, every picture in one folder | [concept-art.md](concept-art.md) (files in `docs/img/concept-art/`) | as each set |

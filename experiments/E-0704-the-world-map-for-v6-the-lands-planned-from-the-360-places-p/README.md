@@ -2,10 +2,10 @@
 id: E-0704
 title: "The world map for v6: the lands planned from the 360 places, painted as a colour woodcut"
 date: 2026-12-27
-status: running
+status: done
 type: lab
 question: "Does a map planned from v6's own places, painted as a colour woodcut, look right as the game's world map?"
-verdict:
+verdict: works, in the sprite style; one painted map of nine kingdoms with 360 places accepted as the game's core map (pt 3208)
 decisions: [D-1103]
 commit:
 ---
@@ -74,8 +74,12 @@ The pilot (`tile.py`: a city's ground grows to hold all its places, the landmark
 
 **Round 19, one piece and one point a place (point 3202).** 26 places had loose bits of ground on the far side of a neighbour; `places.py` now gives every loose bit, or one that hangs by a thread, to the place beside it (`pieces.py` checks: none left). `demo.py` writes `points.txt`: every place's point, on its own ground, for the quest menu's line from the fort; the page shows the points and a sample line.
 
-**NEXT:** 1. The designer looks at the demo. 2. The accepted map goes into `docs/img/concept-art` and `concept-art.md`, with `map.json` and `map.npz` as the places' data. 3. A mock of the map screen.
+**Accepted (point 3208):** "LGTM this will do. save and record."; "this will serve as the game core map." Home: [docs/design/world-map.md](../../docs/design/world-map.md); `final.py` writes the picture and `world-map.json` there. The old plan and list tabs of the page show earlier city assignments.
 
 ## Verdict
 
+A map planned from the game's own places works, painted a kingdom at a time over a blank map of separators in the sprite style and joined along the rivers. What cost the most rounds was the joining (a river painted by both neighbours) and measuring what is painted: ground, coasts and cities have to be read off the finished picture, not kept from the plan.
+
 ## Next
+
+The map screen, in an experiment of its own.
