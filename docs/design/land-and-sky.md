@@ -35,15 +35,14 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 
 The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, clouds).
 
-**How many.** The designer wants three to five views a country, by what they cost (pt 3065). *The way to get there (C):* the strips are separate, so any far land goes with any middle and any near land of its country. Two of each give 8 views, three give 27.
+**How many: one panorama a country** (pt 3078); more when there are free credits. Its strips belong together and are never mixed with another's.
 
-| Of each strip, a country | Views a country | Pictures, 13 countries | About |
-|---|---|---|---|
-| 1 | 1 | 208 | $23 |
-| **2 (C: this one)** | 8 | 364 | $40 |
-| 3 | 27 | 520 | $57 |
+| | Pictures | About |
+|---|---|---|
+| One panorama: 4 strips x 4 seasons, 3840 x 1280 each | 16 | $1.80 to $2.20 |
+| All 13 countries | 208 | $23 to $29 |
 
-The ground is one a country. All countries are counted with four seasons; most need them (pt 3067), and one that does not costs less. A new company is dealt its view once and keeps it (C).
+An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. Most countries need all four seasons (pt 3067); one that does not costs less.
 
 ## How the sky works
 
