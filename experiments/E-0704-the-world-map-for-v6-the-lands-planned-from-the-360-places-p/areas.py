@@ -41,7 +41,7 @@ gilded | volcanic | throne | 86,40 | a rich city of golden roofs on black rock |
 hell | volcanic | throne | 76,55 | a proud red city of iron towers, wide stairs and fire | 45 46 169 259
 canal | riverlands | empire | 149,52 | old houses and palaces along dark canals, with a port at its edge | 6 136 253
 bazaarcity | desert | bazaar | 131,64 | a sandstone city of domes and stairs under bright awnings | 230 236 237 239 256
-masters | hills | isles | 72,62 | a spotless town of the same painted houses in rows, with a market square | 72 76 77 166 257
+masters | hills | isles | 72,62 | the grim rich capital of the slavers: black stone, violet roofs, barred pens round a great slave market | 72 76 77 166 257
 slimetown | marsh | horde | 50,68 | an old brick town with coloured slime in its streets | 15 172 176 177 178
 siege | plains | kingdom | 45,55 | a walled city with burning roofs and ladders on its walls | 182 185 186
 imperial | riverlands | empire | 138,46 | a great castle city of curved tiled roofs, with old brick pagodas at its edge | 275 276 277 278
