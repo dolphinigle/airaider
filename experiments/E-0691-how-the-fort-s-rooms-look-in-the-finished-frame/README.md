@@ -14,7 +14,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## NEXT: the designer reads the table, then the drawing (after round 27)
 
-**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
+**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28), waiting for their look. Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
 
 **Each row, asked in this order** (the point says where it was ruled):
 1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
@@ -312,4 +312,10 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 28: twenty rooms, ten with changed rows and ten with untouched ones
+
+- **Asked:** "demo 20 rooms / 10 changed 10 not changed". `raw/demo20.names` has them, the changed ones first; all four tiers, seven below ground. On top of the rows page. `demo20.py` puts the people in and has Haiku look (each picture tiny, whole, and with its people; `raw/demo20.json`).
+- **Haiku:** nearly all are named rightly even tiny; no letters, no living people painted, nobody floating or standing in a thing. Small remarks: a crest on Guild Hall 2's banner and small pennants beside it; two saints in frames in Shrine 4; a plant on Inn 4 below's fireplace; Brewery 3 below has things in both front corners; the floor outside Colosseum 1's ring is planks.
+- **Twenty-one drawings and two edits** (the tub and the bar, lifted for the people behind them). One was wasted: another process's `git pull --autostash` in this folder put the committed, old prompt of Inn 4 below back before it was drawn (the old picture: `raw/pics/old18`). `queue.sh` now keeps the words as queued and refuses a line without a prompt.
 - **The same in the rows:** 64 of the 91 rows of tiers 3 and 4 below that said "rock" no longer do (caves, lakes and chasms keep it); the prompt then says "the wall runs up". Things standing in a way through moved or gone: the Laundry 4, Warehouse 3 and Brewery 3 below, the carpet of the Reliquary 4.
