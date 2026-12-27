@@ -38,17 +38,24 @@ def stairs():
     im = Q.load('t2-stair'); K = {}; z = .93
     for n, c in enumerate((290, 836, 1382)): x0, x1 = max(0, c-275), min(1672, c+275); q = im.crop((x0, 0, x1, 941)); b = q.getbbox(); g = q.crop(b).resize((round((b[2]-b[0])/z), round((b[3]-b[1])/z)), L); save(g, f'stair-{n}', (c-x0-b[0])/z, (884-b[1])/z, K, 94); print('stair', n, g.size)
     return K
+def whole(im, b, B):   # a thing by its own outline: everything whose middle is nearest to this box. A fixed box had sliced the wheels of every tier's cart and the side of its shed
+    import numpy as np; from scipy import ndimage as N
+    a = np.asarray(im).copy(); l, _ = N.label(N.binary_dilation(a[..., 3] > 40, iterations=2)); d = lambda q, x, y: max(q[0]-x, 0, x-q[2])+max(q[1]-y, 0, y-q[3]); k = np.zeros(l.shape, bool)
+    for m, o in enumerate(N.find_objects(l)):
+        x, y = (o[1].start+o[1].stop)/2, (o[0].start+o[0].stop)/2
+        if min(B, key=lambda q: d(q, x, y)) == b: k[o] |= l[o] == m+1
+    a[~k] = 0; from PIL import Image; return Image.fromarray(a)
 def boxes(sheet, B, names, fit, K):
     im = Q.load(sheet)
     for n, (b, k, f) in enumerate(zip(B, names, fit)):
-        c = im.crop((max(0, b[0]-36), max(0, b[1]-40), min(1672, b[2]+36), min(941, b[3]+40))); c = c.crop(c.getbbox()); w, h, mode = f; s = min(w/c.width, h/c.height); c = c.resize((round(c.width*s), round(c.height*s)), L); ay = {'top': 0, 'mid': c.height/2, 'foot': c.height}[mode]; save(c, k, c.width/2, ay, K); print(k, c.size)
+        c = whole(im, b, B) if 'yard' in sheet else im.crop((max(0, b[0]-36), max(0, b[1]-40), min(1672, b[2]+36), min(941, b[3]+40))); c = c.crop(c.getbbox()); w, h, mode = f; s = min(w/c.width, h/c.height); c = c.resize((round(c.width*s), round(c.height*s)), L); ay = {'top': 0, 'mid': c.height/2, 'foot': c.height}[mode]; save(c, k, c.width/2, ay, K); print(k, c.size)
     return K
 def parts():
     B = [(70+n*320, 50, 219+n*320, 347) for n in range(5)]+[(90+n*250, 470, 209+n*250, 555) for n in range(3)]+[(900+n*250, 460, 1051+n*250, 791) for n in range(3)]
     return boxes('t2-parts', B, [f'lamp-{n}' for n in range(5)]+['wrap-1', 'wrap-2', 'wrap-3', 'newel', 'newel-2', 'newel-3'], [(160, 297, 'top')]*5+[(130, 92, 'mid')]*3+[(160, 332, 'foot')]*3, {})
 def yard():
     B = [(50, 60, 816, 429), (900, 60, 1620, 429), (50, 620, 627, 831), (720, 560, 1094, 884), (1200, 600, 1620, 884)]
-    return boxes('t2-yard', B, ('pal-wide', 'pal-gate', 'fence', 'woodpile', 'cart'), ((800, 380, 'foot'), (760, 400, 'foot'), (600, 230, 'foot'), (380, 340, 'foot'), (430, 310, 'foot')), {})
+    return boxes('t2-yard', B, ('pal-wide', 'pal-gate', 'fence', 'woodpile', 'cart'), ((800, 380, 'foot'), (760, 400, 'foot'), (600, 230, 'foot'), (440, 350, 'foot'), (480, 340, 'foot')), {})
 def roofs(only=()):   # one stone (the walls') and one tile colour on every roof of the tier, near the accepted fort's (188 102 87)
     ids = [i for i in json.load(open(H+'/raw/kit/crowns.json')) if i[:2] == 't2' and i[-1] not in 'wp']; ids = [i for i in ids if not only or i in only]; K = Q.crowns(ids)
     for n in K:

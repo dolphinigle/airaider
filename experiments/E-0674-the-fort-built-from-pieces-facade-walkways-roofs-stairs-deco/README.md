@@ -2,10 +2,10 @@
 id: E-0674
 title: The fort built from pieces: facade, walkways, roofs, stairs, decorations and how they join, as a playable tier 1 demo
 date: 2026-12-26
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can one set of drawn pieces a tier, put together by code, look like the accepted fort concept picture for any fort the player builds?
-verdict:                  # one line, filled in when done: the answer
+verdict: The fort is put together by code from drawn pieces, any outline works; all six tiers are drawn, spring and winter, and stand in assets v6/fort (rooms: another agent)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -105,18 +105,18 @@ Looked at close up, the concept picture's edges are handsome because everything 
 ## Next
 
 
-### The dramatic roofs of tiers 5 and 6, and tier 4's winter: on the page (point 2878)
+### DONE: the frame of all six tiers, spring and winter (point 2878, 2026-12-27)
 
-The designer accepted the four samples ("yes thats good."); the other 40 are drawn, cut and on the page (version 1798312099-f5f0), and wait for the designer's look. The first roofs (low domes) are in `raw/pics/old56`, their pieces in `raw/page/old-56`, lists in `raw/kit/*-before-irithyl.json`.
-- Free-standing roofs are up to 3,590 units high (`TALL` in `concept.py`); before, 2,371. New checks: `drama.py <ids>` (Haiku on a drawing), `poles.py <pieces>` (a flagpole's place), `neark.py "<question>" <pictures>` (Haiku on `nearby.mjs` views); `cutsome.py <ids>` cuts single roofs.
-- The cutter looked for a roof's foot at most 170 units down and trimmed a strip off cornices that reach lower; for tiers 5 and 6 it looks 300 down (`pieces3.py`).
-- `NICE=10 ./heavy.sh ...` when the PC is full and the designer waits: the default (nice 19, idle disk class) got no disk time at all for twenty minutes.
-- Checked: nothing lost at any end bracket (`raw/sliced.py`, `corners.mjs`), every railing's end has its pillar (`ends.mjs`), nothing missing in any shape (`try4.mjs` 4, 5, 6), close views clean, skyline 8/10 (Haiku), tier 4's winter clean.
-- Next, on the designer's yes: the winters of tiers 5 and 6 (`frame6.py <t> winter`, queue, `cuttier.py <t> roofs` and the yard's winter, 't5' and 't6' in the tuple in `flags.py`).
+The designer on tiers 5 and 6 in spring and tier 4's winter: "all very good. finish up." Then drawn by the same recipe, not yet seen by them: the winters of tiers 5 and 6. All is on the page and in the assets repo (`v6/fort/t1` to `t6`, `shared`; its README says what is in each `kit.json`).
+- **The dramatic roofs:** free-standing ones up to 3,590 units high (`TALL` in `concept.py`). The first ones (low domes) are in `raw/pics/old56`, `raw/page/old-56`.
+- **Found while finishing, and fixed:** (1) `cut2.py yard` cut by tier 2's fixed boxes and had sliced the wheels and tops of the carts and the sides of the sheds of tiers 2 to 6; now each thing is cut by its own outline (`whole`), and the five snowy yard sheets are drawn again from the whole ones (old: `raw/pics/old-yard`). Tier 5's wall and gate are long and low, so they have heights of their own (`YX` in page4.html). (2) `frame6.py winter` had skipped the snowy walkways and railings; tiers 4 to 6 have them now, like 1 to 3. (3) The cutter looked for a roof's foot at most 170 units down and trimmed deeper cornices; 300 for tiers 5 and 6.
+- **Checks:** `drama.py <ids>` (a drawing), `poles.py <pieces>` (a flagpole's place), `wincheck.py` (a snowy twin), `neark.py "<question>" <pictures>` (views of `nearby.mjs`), `yards.mjs` (the whole yard; roof ends with a fifth argument), `walkw.mjs` (the walkway in winter and the pieces drawn), `cutsome.py <ids>` cuts single roofs. All clean.
+- `NICE=10 ./heavy.sh ...` when the PC is full and the designer waits: the default (nice 19, idle disk class) got no disk time for twenty minutes.
+- **Not here:** the rooms (another agent), the company's own flag (FT-143).
 
 ### Tiers 5 and 6: done in spring (point 2873); what was new
 
-Both wait for the designer's look; then their winters (`frame6.py 5 winter`, draw, `cuttier.py 5 roofs winter`, the tuple in `flags.py`, sheets come by themselves). Tier 4's winter is on the page.
+Both accepted; their winters are done the same way (`frame6.py 5 winter`, draw, `cuttier.py 5 roofs winter`, the tuple in `flags.py`, sheets come by themselves). Tier 4's winter is on the page.
 
 - `P[t]['kind'] == 'pillar'`: `pillar()` draws the plan; the page shows rows 6 to 808 of a wall strip, so the capital ends near row 134 and the base begins near 690. `cuttier.py walls` brings the shaft to 230 wide (the gap between rooms is 214) and keeps the capital's full width.
 - **Never even out two sheets by their middle colour when a piece has several materials** (`Q.like`, the `kf` in `edges`): it turned white marble lilac. Switched off for pillars; `tone` alone brings the stone together.
