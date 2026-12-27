@@ -1345,3 +1345,10 @@ The designer, verbatim: "add todo for v6 that the auto calculation for the quest
 - **What v5 does:** a quest card with no squad chosen shows the chance of the squad Auto-pick would send, which is the units with the most Power, whatever the quest asks for (`quest/index.ts` autoSquad). The chance itself plays the fights out up to 64 times and reads every skill check as passed (`fight/index.ts` playOut). Those test fights are what lagged (points 1570 and 2209).
 - **Smarter (*Claude's reading*, to settle when v6's quests are designed):** the squad behind the number is chosen for this quest: its checks, its foes and their mods, battle items, who is hurt; and the chance counts the checks. Auto-pick sends that same squad, so the card and the button agree.
 - **Cheap (*Claude's idea*):** a quick score per unit and quest narrows the roster to a few squads, and only those are played out.
+
+## FT-158: the Wasteland, the 14th land (D-1103 point 3182)
+
+The designer: "we are adding a new biome: Wasteland." What a land has in v6, to make for it (nothing is made yet):
+- **Events:** about 8 that read the fort's land, through events.md's pipeline (idea, four stories, picture).
+- **The view round the fort:** concept picture, then the painted strips by season, its weathers (E-0700 HOWTO.md, land-and-sky.md).
+- **Settled (point 3181):** the map (the dead land round the closed city and the endless battlefield) and the bonus, Mine +10%, Farm -10%.
