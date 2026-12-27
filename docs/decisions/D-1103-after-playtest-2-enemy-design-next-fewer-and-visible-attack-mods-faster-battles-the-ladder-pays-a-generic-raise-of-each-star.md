@@ -6389,3 +6389,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3216. **Picking the fort's spot needs no new mock: v6 puts the real world map into the accepted page** (2026-12-28, the designer; `screens/start-5-home.jpg`, [new-company.md](../design/new-company.md) "Home"). Verbatim: in point 3215.
 
 3218. **All 78 wolfkin thrall splashes are drawn as the next pilot (2026-12-28, the designer; E-0707).** "ok pilot allt he wolfkin splashes", said after the full table of 663 art concepts was shown. Men and women; the other races wait for the yes to the table. Claude's change to `tools/art-gate.mjs` for it: a named part of a table (`part`) may be drawn on the designer's words when the whole table is written and read; a pilot before that stays at most 30.
+
+3220. **The front of a land is as rich as the Taiga's and the Mountains' (2026-12-28, the designer, on the Forest and the Jungle with an open front).** "jungle has excellent background but the foreground looks really ugly. same with forest. its too empty. pls look at taiga, mountains". So the far lands of both stay; the front is full at both sides, with trees or rocks of a natural size stepping down to an open middle.
+
+3221. **The Riverlands are painted at full size (2026-12-28, the designer).** "riverland looks fine. go openai it."
