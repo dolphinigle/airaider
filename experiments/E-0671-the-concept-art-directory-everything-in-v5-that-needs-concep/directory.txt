@@ -4,8 +4,8 @@
 ## Starting the game
 D | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options | screens/title.jpg | Accepted (pt 2954, E-0694) | shell.tsx:551
 D | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin | screens/start-*.jpg | Accepted (pt 2954, E-0694); from scratch: the clickable mock decides | shell.tsx:579
-T | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers | | Serves save, load, settings and all small questions (pt 2567) | shell.tsx:538, parts.tsx:103, Inventory.tsx:95
-N | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty | | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304
+D | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers | screens/dialog-*.jpg | Accepted (pt 3104, E-0703); its strips change with what it is for and the mood | shell.tsx:538, parts.tsx:103, Inventory.tsx:95
+D | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty | screens/dialog-3-load.jpg, screens/dialog-4-options.jpg | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304
 D | Goals at the top right | Up to five active goals as seals, the step to do now under them; a card the game brings up when it is needed (pt 3014) | screens/goals-1-fort.jpg, screens/goals-2-card.jpg | Accepted (pt 3090, E-0701, FT-132); in place of v5's hint strip | common.tsx:70
 D | The Goals menu, and a goal finished | Your list at the side, the open goals beside it, scrolling; the celebration with the points for character creation | screens/goals-3-menu.jpg, screens/goals-4-finished.jpg | Accepted (pt 3090, E-0701) |
 D | The goals' drawings | A woodcut for each of the 51 goals, and the points star | screens/goals-5-drawings.jpg | Accepted (pt 3090, E-0701); each alone in goals/ |
