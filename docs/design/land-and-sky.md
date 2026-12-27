@@ -24,6 +24,8 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 
 ## What to ask OpenAI for
 
+**START HERE: the exact steps, the checks with their numbers, the price and every mistake already made are in [E-0700's HOWTO.md](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) (pt 3167). Every country starts with a demo on Codex. Where the older text below differs, the how-to is right.** Done: the Taiga in four seasons (pts 3161, 3162, 3165). Next: the Mountains.
+
 **Three strips a country, each in four seasons: far, middle, and the near land with the ground under it as one picture** (pt 3117: both stand still with the fort, so nothing needs them apart). Far and middle are 3:1, the near one 2.4:1 (E-0700 round 14), on flat magenta, with no sky, cloud, mist or falling snow, in even midday light.
 
 0. **First the country's final concept picture, on Codex, until the designer accepts it** (pt 3080): the whole view with the fort in it, in summer on a clear day (E-0700 `views.txt`, `final.py`). Its far, middle, near and ground lines become the three strips, with that picture attached, so one paid call a strip is enough.
@@ -60,7 +62,7 @@ The Gate is open magenta right after its floor (pt 3103). **The road is painted 
 
 ## Water (C)
 
-**The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. Winter's own painting may have ice in its place.
+**The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. In winter the same shader makes ice: a pale cover, a still faint mirror, blown snow, no ripples (E-0700 round 30, accepted, pt 3162).
 
 **The near shore belongs to the near land** (pt 3120): everything on this side of the water moves with the fort. The middle layer has only the far shore and what stands behind it; its lake is open down to the bottom.
 
@@ -76,6 +78,8 @@ Godot glides from the old values to the new over a few seconds, so nothing ever 
 
 **The light:** one colour lies over land, ground and the fort's outside. Rooms keep their own light and nothing falls in them. At night the lit rooms and windows glow.
 
+**Fog comes in layers (pt 3163):** "every parallax becomes fainter and fainter". Each layer is painted over with more of the fog's colour the further back it lies; in the demo (C): fort none, front 0.2, middle 0.6, back 0.86, and none down in the cut earth. **The clouds sit high in the sky (pt 3164)**, in the demo with their foot 80 to 210 units from the top of 941 (C).
+
 **The weather is dealt once a week** from the country's list for that season, clear about half the time (C). It is looks and sound only; no rule of the game reads it (C). Winter's stop on food belongs to the calendar ([base.md](base.md)).
 
 | Weather | Sky and clouds | Mist | In the air | On the fort |
@@ -84,7 +88,7 @@ Godot glides from the old values to the new over a few seconds, so nothing ever 
 | Rain | grey, full | some | rain | splashes on roofs and ground, drips from the eaves |
 | Downpour | dark grey, full | much | heavy rain | the same, stronger; puddles |
 | Thunderstorm | near black, fast | some | slanting rain | as rain; lightning lights the roofs |
-| Fog | pale, few | thick, over the near land too | nothing | lamps glow |
+| Fog | pale, few | in layers: each parallax layer further back is fainter (pt 3163) | nothing | lamps glow |
 | Snow | light grey, full | some | slow flakes | small puffs where flakes land |
 | Blizzard | white-grey, fast | thick | flakes flying sideways | snow blown off the roofs |
 | Sandstorm | brown-yellow, no clouds | thick, brown | sand flying sideways | flags stretched |

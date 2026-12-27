@@ -38,7 +38,7 @@ The designer, on the page of all 48: "sprites are almost all wrong", "most of th
 - **The 24 shapeshifter thralls:** concepts in `thralls.py` -> `thralls.json` (people, body, character, animal, type, clothes, restraint, splash). Approved and being drawn: art concepts and prompts in `thrall_splashes.py`. **The wind-up of 8 of the 24 (`breaksChains`): mid-transformation, breaking the chains; the others only change** (point 3145: "basically like Abomination from darkest dungeon"); the attack is the finished beast.
 
 - **All 53 splashes drawn and looked at by Haiku** (2026-12-27, 23:25): nothing broken; the ferals and the dragon drawn twice (first half-changed and calm, then roaring and tearing; the first ones in `raw/pics/was/`). Accepted: "yup all good."
-- **Sprite sheets:** `sheets.py` (lines and prompts), `sheetlook.py` (Haiku). Six demo sheets first: "demo the sprite sheets first".
+- **Sprite sheets:** `sheets.py` (lines and prompts), `sheetlook.py` (Haiku). Six demo sheets first: "demo the sprite sheets first". Accepted ("yup excellent"). The other 65: lines in `sheet_mercs.txt` and `sheet_thralls.txt` (the fourth field: the extra pictures in beast form); inputs `raw/in/<id>-all.png`; to do list `raw/todo.txt`.
 
 ## Next
 
