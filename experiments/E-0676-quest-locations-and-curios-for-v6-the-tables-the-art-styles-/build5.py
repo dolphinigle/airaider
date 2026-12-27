@@ -25,7 +25,7 @@ PI = json.load(open(H + '/pilots.json'))['pilots']; WHY = ['Five rooms and five 
 pil = ''.join(section(f'pilot{n or ""}', t, ids, WHY[n]) for n, (t, ids) in enumerate(PI))
 import set1
 def place(q):
-    W = list(set1.ids(q).items()); L = set1.LOC[q]; A = runpy.run_path(f'{H}/art/{L}.py'); w = lambda n: E.escape(v if isinstance(v := A['R'][n], str) else v[0]); c = lambda n: '<br>'.join(f'<b>{x}.</b> {E.escape(A["C"][x][0])}' for x in n.split(' + '))
+    W = list(set1.first(q).items()); L = set1.LOC[q]; A = runpy.run_path(f'{H}/art/{L}.py'); w = lambda n: E.escape(v if isinstance(v := A['R'][n], str) else v[0]); c = lambda n: '<br>'.join(f'<b>{x}.</b> {E.escape(A["C"][x][0])}' for x in n.split(' + '))
     return f"<h3>{set1.PK[q]['location']}</h3>" + two(*(shot(i, n, f'<b>{n}</b>{" (boss)" if k else ""}. {w(n)}') for k, (i, n) in enumerate(W[:2]))) + two(*(shot(i, n, c(n)) for i, n in W[2:]))
 SL = json.load(open(H + '/set1-look.json')); pil = f'<section id="set1"><div class="w"><h2>The first set: 20 pictures by chance</h2><p>Five places of those already drawn, picked by chance, with all four pictures of each. On a curio sheet the left is before and the right is after. Press a picture to enlarge it.</p>{"".join(map(place, SL))}</div></section>' + pil
 s = s.replace('<main>', '<main>' + pil, 1)

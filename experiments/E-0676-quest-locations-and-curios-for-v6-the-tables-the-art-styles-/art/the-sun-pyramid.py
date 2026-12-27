@@ -11,7 +11,7 @@ R = {
 "Sun boat room": ("A long painted room with a golden wooden boat on stone blocks, its oars raised like wings. Golden chests, tall jars and painted reeds on the walls.", "rows of golden oil lamps"),
 "Sacrifice well": ("A round hall of red stone with a huge dark well at its back, stone snakes around its rim. Bronze bowls, carved suns and heavy chains.", "sunlight falling into the well"),
 "Idol chamber": ("A high chamber of polished red stone with a giant golden sun god on a throne. Painted pillars, golden bowls and stone lions.", "rows of oil lamps at the god's feet"),
-"Top of the pyramid": "The flat top of a sandstone pyramid, with a stone altar before an enormous golden sun disc. Carved snake heads, bronze fire bowls and the wide desert below.",
+"Top of the pyramid": "The flat top of a sandstone pyramid, high above everything, with a stone altar before an enormous golden sun disc. Carved snake heads, bronze fire bowls and the wide desert below.",
 }
 C = {
 "Sphinx on her gold": ("A sphinx with a grown woman's face and a lion's body, lying on a huge heap of gold coins with a clever smile.", "The sphinx lies there thinking hard, one paw at her chin. The gold is gone.", 1.2),

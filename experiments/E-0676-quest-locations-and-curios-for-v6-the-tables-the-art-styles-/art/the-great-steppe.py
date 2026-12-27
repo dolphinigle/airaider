@@ -26,5 +26,5 @@ C = {
 "Tent about to fly": ("A small round felt tent tossed about by a whirlwind, its ropes whipping around with iron pegs and poles on their ends.", "The tent stands firmly on the ground, thick new ropes and big wooden pegs all around it.", 1.9),
 "Giant eagle under a hood": ("An orc woman pulling the leather hood off a giant eagle on a wooden perch. It spreads its wings and opens its sharp hooked beak.", "The eagle sits asleep on its perch, wings folded, the hood over its eyes. The orc woman stands beside it with empty hands.", 2.2),
 "Steppe wrestler": ("A giant, bare-chested orc man shining with oil, lunging forward with wide open arms for a crushing hug.", "He sits on the ground laughing and holds up one thumb.", None),
-"Tent in the way": ("A big round tent of white felt, pitched tightly between two tall standing stones, its red door flaps laced shut.", "The tent still stands between its two stones, its red flaps tied back, open right through from end to end.", 2.2),
+"Tent in the way": ("A big round tent of white felt, pitched tightly between two tall standing stones, its red door flaps laced shut.", "The tent still stands between its two stones, its red flaps tied back, an empty way leading right through it.", 2.2),
 }

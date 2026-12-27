@@ -26,5 +26,5 @@ C = {
 "Whirling upside-down tree": ("A dead tree standing on its head and spinning like a top, its long roots whipping around in wide circles.", "The dead tree stands still on its head, stuck in a yellow lump of resin, its long roots hanging limp.", 2.0),
 "Eye in a stump": ("An old tree stump with a huge yellow monster's eye in it, wide open and glowing as brightly as a warning lamp.", "The thick lids of the eye in the old stump are shut, and nothing glows any more.", .8),
 "Snake with two heads": ("A thick purple snake with a hissing head at each end of its body, both of them biting out with long fangs.", "The purple snake lies in a ring, and its two heads rub noses with closed eyes.", 1.1),
-"Trees tied in a knot": ("Two thick purple trees tied together into one huge, tight knot that fills the whole gap between them.", "The two purple trees stand upright side by side, a wide gap between them.", 2.4),
+"Trees tied in a knot": ("Two thick purple trees tied together into one huge, tight knot that fills the whole gap between them.", "The two purple trees stand upright and far apart, each with its own straight trunk and its own crown. The gap between them is empty.", 2.4),
 }

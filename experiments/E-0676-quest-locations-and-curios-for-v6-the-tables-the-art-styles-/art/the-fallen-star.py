@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Scorched desert road": "A straight road through a desert of black, burnt sand, with a purple glow far behind it. Charred wooden posts, a burnt-out cart and cracked black stones.",
+"Scorched desert road": "A straight paved road, half blown over, running away through a desert of black, burnt sand, with a purple glow far behind it. Charred wooden posts, a burnt-out cart and cracked black stones.",
 "Bent cactus field": "A field of green cactuses as high as houses, all bent the same way, as if they were running from something. Dry thorn bushes and pale boulders.",
 "Melted village": "A desert village whose mud houses, domes and towers have all melted and run down like candles. Sagging doorways, drooping balconies and puddles of hardened clay.",
 "Pilgrims' tent camp": "A camp of purple cloth tents with star flags on tall poles. Woven prayer mats, big copper lamps, clay jugs and bundles of luggage.",

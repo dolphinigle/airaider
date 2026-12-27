@@ -5,7 +5,7 @@ python3 read.py tally TAG"""
 import json, re, sys, random, time, collections, hashlib
 from concurrent.futures import ThreadPoolExecutor
 import lines as L
-from write import RAW, A, opt, slug, ask, voice
+from write import RAW, A, opt, slug, ask, voice, late
 SIZE = 90
 READER = """You read the spoken lines of a fantasy game before it is sold, as a careful player and editor would. The player leads a company of mercenaries and thralls (captives who are made to work) in a fort. A line is shown in a speech bubble over the speaker's head, alone, for a few seconds. You are told who speaks, what is true at each moment, and the lines that may be shown then. The game picks a line by chance whenever that moment comes, in thousands of different games, so the speaker's looks, trade, race and age differ from game to game. {n} is the name of another person of the company, put in by the game.
 
@@ -42,6 +42,7 @@ def book(v, rows, old):  # the lines of one batch under their moments, the man's
         i += 1; out.append(f'{i}. {t}')
     return '\n'.join(out)
 def read(d, v, part, no, model, POOL, old):
+    if late(): return
     g = random.Random(f'{v}{no}{part[0][1]}'); part = list(part); trap = {}
     for kind in g.sample(['voice', 'moment', 'wrong', 'gender'], 3 if len(part) > 25 else 1):  # each takes the place beside a real line
         at = g.randrange(len(part)); k = part[at][0]; b = L.base(k)
@@ -80,6 +81,9 @@ if __name__ == '__main__':
         print(n, 'put out')
     if A[1] == 'read':
         R = {v: load(d / f'{slug(v)}.jsonl') for v in L.SPEAK}; POOL = dict(k=collections.defaultdict(list), v={v: [(r['k'], r['t']) for r in x] for v, x in R.items()}); jobs = []; t = time.time()
+        if '--base' in A:  # another run's lines to plant from
+            for v in L.SPEAK:
+                for r in load(RAW / opt('--base') / f'{slug(v)}.jsonl'): POOL['v'][v].append((r['k'], r['t'])); POOL['k'][L.base(r['k'])].append((v, r['t']))
         for v, x in R.items():
             for r in x: POOL['k'][L.base(r['k'])].append((v, r['t']))
         for v in V:
