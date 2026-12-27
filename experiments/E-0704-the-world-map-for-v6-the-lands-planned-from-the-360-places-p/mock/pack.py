@@ -29,6 +29,6 @@ B = Image.open('round2/borders.png'); o2 = io.BytesIO(); B.save(o2, 'WEBP', qual
 FORT = [41, 34.5]
 D = dict(borders=b64(o2.getvalue(), 'image/webp'), ids=b64(o.getvalue(), 'image/png'), factions=F, places=P, tabs=T, fort=FORT, quests=[221, 103, 57, 233])
 DES = json.load(open('raw/plan/design.json')); DES['ids'] = b64(open('raw/plan/ids.png', 'rb').read(), 'image/png')
-D['des'] = DES
+D['des'] = DES; D['demo'] = json.load(open('raw/plan/demo.json'))
 h = open('mock/index.html').read().replace('url(mw.woff2)', 'url(' + b64(open('raw/page/mw.woff2', 'rb').read(), 'font/woff2') + ')').replace('<script src="data.js"></script>', '<script>window.MAP=' + json.dumps(D, ensure_ascii=False).replace('</', '<\\/') + '</script>')
 open('raw/out/index.html', 'w').write(h); print(len(h) >> 10, 'KB', os.listdir('raw/out'))

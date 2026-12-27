@@ -1,9 +1,16 @@
 [
  {
+  "id": "places",
+  "name": "The 360 places",
+  "img": "raw/pics/world-5.png",
+  "demo": 1,
+  "say": "Point at a kingdom, press it to go close. There every place has its own ground: point at it to see what it is. Yellow names are drawn landmarks, white names are ordinary places. Dashed gold lines are cities, where no fort can stand."
+ },
+ {
   "id": "all",
   "name": "The whole map",
-  "img": "raw/pics/world-4.png",
-  "say": "The nine paintings as one map, with your five repairs. Press anywhere to go close."
+  "img": "raw/pics/world-5.png",
+  "say": "The map alone. Press anywhere to go close."
  },
  {
   "id": "blank",
