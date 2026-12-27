@@ -47,6 +47,8 @@ D-1103 point 3105: v5's way (the lands are planned from the locations first, the
 
 **Round 11, the Elven Woods from the new map** (`woods-3`): `region.py woods woods-3 map-sprite-3` gives the painter the plan and, as a second picture, the same region cut from the whole map. The tree city became a great city (about 60 houses). The second picture also pulled in the neighbours' castles and moved landmarks to the whole map's places; since then the neighbours are only blurred colour in it. Locations: Sonnet reads boxes off four gridded crops (`at-woods.txt`), all 24 found, 21 sure. `kin.py`: the ground and the painter's words for all nine kingdoms; the other eight plans and texts are ready (`region.py <kingdom> <name> <whole map>`), not painted yet: the designer sees the two new pictures first.
 
+On the page now: `map-sprite-5` (cities, western mountains, volcano and hut mended in two edits; the second took the golden jungle temples away, left so, the whole map is only the guide) and `woods-4` (striped trunks stand, one whole castle on its head, the neighbours' castles gone from the edges). Both looked at by Haiku: no rows of equal cones, no words, no seams seen.
+
 **NEXT, on the designer's yes:** the other eight kingdoms the same way (paint, look, fix, show), then the locations from the pictures, then join the nine along their borders.
 
 ## Verdict
