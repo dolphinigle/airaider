@@ -33,6 +33,7 @@ def brief(i):
     a, b = s.index(FIRST[0]), s.index(FIRST[1])
     s = s[:a] + '''THE FACTION STANDS, AND GETS THIRTY-TWO MORE. Its ninety-six enemies are written, painted and liked: versions a and b of each fighting role at each rank. A player meets the normal ones most of all, so each role gets two more normal enemies, versions c and d, and these are all you write. They fill the same place as a and b and are somebody else altogether: whoever has met a and b must see at a glance that this is another one. Another member of the faction, another trade, age, people, build, creature, garment, weapon or way of fighting; never a or b again as the other sex, in another colour or with one thing changed, and none of the elites and bosses with less.
 Who c and d are follows from the faction: men, women, creatures, whatever would really stand there. No pair is asked for and there is nothing to count; the faction only stays what it is, and a kind marked "few" stays few. They are normal enemies, each one of many: no ruler, no champion, nobody famous.
+THE RANK AND FILE COME FIRST. The obvious ones of a role are gone to a and b, and the temptation is to reach for somebody clever: a court lady with a parlour game, a craftsman with his tool, an entertainer. Do not. Ask who this faction would really SEND TO FIGHT in this role, and who else of that sort there is: another kind of knight, guard, raider, soldier, hunter, war mage or brute, with another real weapon of war, another armour, another body, another way of standing in the line. A plain foe one believes in at once beats a surprising one. Everyday trades and court amusements only where that very faction fights with them, and then no more than four of the thirty-two; what they hold must really hurt, and must work the way it says. Magic comes from somebody one would take for a mage, priest or witch, through a thing that suits that magic. Those of one kind differ in their bodies too: a horn, a leg, a head, a mark or a garment that one of yours has is on no more than two or three of the thirty-two.
 
 ''' + s[b:]
     m = re.search(r'\n\nSeen in other games.*?(?=\n\nTHE OTHER FACTIONS)', s, re.S); s = s[:m.start()] + '\n\nSeen in other games, to wake up your own ideas, never to be taken; many will not suit this faction:\n' + '\n'.join('- ' + x for x in u) + s[m.end():]
@@ -53,7 +54,16 @@ def merge(R, N):
 def old(i): return [x for x in J(f'{HERE}/table/{i}.json') if not new(x['id'])]
 def want(R): return [x['id'][:-1] + v for x in R if x['id'].endswith('-normal-a') for v in 'cd']
 def named(q): return [z for z in q if new(z.get('id'))]
-def reading(i, text, name): return named(F.reading(i, 'Only the versions c and d are new; a, b, the elites and bosses are painted and stay. Name only versions c and d; a likeness to any of the others is a fault of the new one.\n' + text, name))
+def reading(i, text, name): return named(F.reading(i, 'Only the versions c and d are new; a, b, the elites and bosses are painted and stay. Name only versions c and d; a likeness to any of the others is a fault of the new one.\nLook hardest at fault 1. Of each new one ask: would this faction send this one to fight, in this role, dressed so? Would the thing in the hand really hurt somebody, and work as it says? A civilian with the tool of a trade, a court amusement or a joke, where a real fighter of the faction could stand, is a fault.\n' + text, name))
+STOPW = set('nothing rotting rotten bone bones skull spell spellbound glowing wings wing horns horn tail stone shaped with that from into over their they them whose while which each every long short great heavy light small large huge open bare black white gold iron foes foe enemies enemy fight fights hell pit comrades across behind before under through around bound contract'.split())
+def overuse(i, R, N, keys):
+    """a thing far commoner among the thirty-two than among the ninety-six (eight goat-legged pit devils): all beyond the third are named; D-1103 point 2900"""
+    kin = set(re.findall('[a-z]+', ' '.join(str(x[k]) for x in R + N for k in ('member', 'people', 'sex')).lower() + ' ' + F.D[i]['name'].lower() + ' ' + ' '.join(F.ROLES).lower())); kin |= {w.rstrip('s') for w in kin}
+    W = lambda x: {re.sub(r'(ing|ed|s)$', '', w) for k in keys for w in re.findall(r'[a-z]+', str(x.get(k, '')).lower()) if len(w) > 3 and w not in STOPW and w not in kin and w.rstrip('s') not in kin}
+    o, m = C(w for x in R for w in W(x)), C(w for x in N for w in W(x)); q = []
+    for w, c in m.items():
+        if c >= 5 and c / len(N) > 2.5 * (o[w] + 1) / len(R): h = [x['id'] for x in N if w in W(x)]; print(i, 'overused:', w, c, 'of', len(N), 'before', o[w], 'of', len(R), flush=True); q += [{'id': k, 'wrong': f'"{w}" is on {c} of the thirty-two; this one is told apart by something else', 'instead': 'another body, garment or thing, whatever suits who it is'} for k in h[3:]]
+    return q
 def concept(i):
     f = f'more/{i}.json'; S = J(f'{HERE}/{f}') if os.path.exists(f'{HERE}/{f}') else {}; R = old(i); W = want(R); assert len(R) == 96 and len(W) == 32
     if S.get('done'): return
@@ -72,7 +82,7 @@ Reply with one JSON object per enemy, each on ONE line, in this order: {', '.joi
             return [{'id': x['id'], **{k: x.get(k, '') for k in F.KD}} for x in r]
         S['plan'] = P.tries(go, i + ' plan'); _save(S, f)
     if 'read' not in S:
-        Q = merge([short(x) for x in R], S['plan']); q = reading(i, '\n'.join(map(F.line, Q)), i + ' more-draft-read'); S['read'] = len(q); S['plan'] = [x for x in F.mend(i, Q, q, F.KD, False, i + ' plan-mend') if new(x['id'])]; _save(S, f)
+        Q = merge([short(x) for x in R], S['plan']); q = reading(i, '\n'.join(map(F.line, Q)), i + ' more-draft-read'); S['read'] = len(q); q += overuse(i, [short(x) for x in R], S['plan'], ('enemy', 'wears')); S['plan'] = [x for x in F.mend(i, Q, q, F.KD, False, i + ' plan-mend') if new(x['id'])]; _save(S, f)
     if 'rows' not in S:
         msg = know + '\n\nYOUR PLAN of the thirty-two, already read and mended:\n' + '\n'.join(map(F.line, S['plan'])) + f'''\n\nNow write out the thirty-two in full, true to the plan: the same person, creature, weapon and colours. Faces, hair, marks and garments are yours; see that neighbours do not share them, nor share them with a and b. Reply with one JSON object per enemy, in this order, each on ONE line: {{"id", ''' + ', '.join(f'"{k}"' for k in F.KF) + '}.'
         S['rows'] = F.rows(brief(i) + '\n' + F.read('fields.md'), msg, W, F.KF, i, i + ' rows', True); _save(S, f)
@@ -80,6 +90,7 @@ Reply with one JSON object per enemy, each on ONE line, in this order: {', '.joi
 def within(i, T, name):
     q = reading(i, '\n'.join(map(F.full, T)), name); s = [x['id'] for x in T if new(x['id']) and re.search(r'smil|smirk|grin', x['expression'], re.I)]
     q += [{'id': k, 'wrong': 'too many in this faction smile or smirk; change the expression only, keep every other field word for word', 'instead': 'another dangerous expression that suits them'} for k in s[1:]]
+    q += overuse(i, [x for x in T if not new(x['id'])], [x for x in T if new(x['id'])], ('who', 'look', 'clothes', 'weapon'))
     return [x for x in F.mend(i, T, q, F.KF, True, name.replace('read', 'mend')) if new(x['id'])]
 def again(i): T = J(f'{HERE}/table/{i}.json'); _save(merge(T, within(i, T, i + ' more-again-read')), f'table/{i}.json')
 # ---- of a pair with one new enemy in it the new one changes; pairs of old ones were judged before
@@ -138,12 +149,12 @@ def check(I):
 def blind(I):
     """is the writing as good as before: old and new normals mixed, the marker knows nothing"""
     def one(i):
-        R = J(f'{HERE}/table/{i}.json'); r = random.Random('blind' + i); a = r.sample([x for x in R if new(x['id'])], 10) + r.sample([x for x in R if '-normal-' in x['id'] and not new(x['id'])], 10); r.shuffle(a); t = F.MIXN[F.D[i]['name']]
-        s = f'You judge enemies written for a medieval-fantasy mercenary game, all common foes of one faction: {F.D[i]["name"]}. Feel: {t["feel"]} Wear: {t["wear"]} Mark each from 1 to 10 on three things: "sense" (such a one would really be there and really fight so), "look" (a player would want to look again: hot, cool, scary, eerie or cute), "clear" (a painter could draw it at once from these words). Use the whole scale. Reply with one JSON object per enemy, in order, each on ONE line: {{"n", "sense", "look", "clear"}}.'
-        def go(): return P.lastjson(P.ask(s, '\n'.join(f"{k + 1}. " + F.full(x).split(' | ', 1)[1] for k, x in enumerate(a)), effort='low', writes=False)[0], 20)
-        return [(new(x['id']), z) for x, z in zip(a, P.tries(go, 'blind ' + i))]
+        R = J(f'{HERE}/table/{i}.json'); r = random.Random('blind' + i + os.environ.get('SEED', '')); a = r.sample([x for x in R if new(x['id'])], 12) + r.sample([x for x in R if '-normal-' in x['id'] and not new(x['id'])], 12); r.shuffle(a); t = F.MIXN[F.D[i]['name']]
+        s = f'You judge enemies written for a medieval-fantasy mercenary game, all common foes of one faction. The world runs from the middle ages to muskets and cannon, with magic, and people wear little where it suits them; neither is a fault. The faction: {F.D[i]["name"]}. Feel: {t["feel"]} Wear: {t["wear"]} Mark each from 1 to 10 on three things: "sense" (such a one would really be there and really fight so), "look" (a player would want to look again: hot, cool, scary, eerie or cute), "clear" (a painter could draw it at once from these words). Use the whole scale. Reply with one JSON object per enemy, in order, each on ONE line: {{"n", "sense", "look", "clear", "why": "what makes no sense, under 10 words, or empty"}}.'
+        def go(): return P.lastjson(P.ask(s, '\n'.join(f"{k + 1}. " + F.full(x).split(' | ', 1)[1] for k, x in enumerate(a)), effort='low', writes=False)[0], 24)
+        return [(new(x['id']), {**z, 'id': i + '/' + x['id'], 'who': x['who']}) for x, z in zip(a, P.tries(go, 'blind ' + i))]
     with cf.ThreadPoolExecutor(4) as e: M = [z for r in e.map(one, I) for z in r]
-    for w in (False, True): X = [z for k, z in M if k == w]; print('new' if w else 'old', len(X), {k: round(sum(z[k] for z in X) / len(X), 2) for k in ('sense', 'look', 'clear')}, 'lowest', C(min(z['sense'], z['look'], z['clear']) for z in X).most_common())
+    for w in (False, True): X = [z for k, z in M if k == w]; print('new' if w else 'old', len(X), {k: round(sum(z[k] for z in X) / len(X), 2) for k in ('sense', 'look', 'clear')}, {i: round(sum(z['sense'] for z in Y_) / len(Y_), 1) for i in I if (Y_ := [z for z in X if z['id'].startswith(i + '/')])}); [print('   ', z['sense'], z['id'], '|', z['who'], '|', z['why']) for z in sorted(X, key=lambda z: z['sense']) if z['sense'] < 6]
 def run(f, N, I):
     def one(i):
         try: f(i)
