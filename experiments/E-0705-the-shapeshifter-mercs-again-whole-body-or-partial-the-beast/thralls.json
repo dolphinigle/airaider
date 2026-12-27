@@ -11,7 +11,7 @@
   "twist": "A gentle Nordic ice fisher who becomes a huge polar bear and never starts a fight himself.",
   "before": "An ice fisher who spent his winters alone",
   "clothes": "Rags: a grey wool loincloth and fur boots, bare chest",
-  "restraint": "An iron collar",
+  "restraint": "A broad iron collar with a short chain hanging from it",
   "splash": [
    "He sits in the snow of the winter arena and shares his fish with a guard.",
    "Behind him a real, huge polar bear in the same iron collar waits politely for its share."
@@ -29,7 +29,7 @@
   "twist": "A remorseful Slavic monk who becomes a great bison and prays each time that it is the last.",
   "before": "A monk who kept a forest monastery's gate",
   "clothes": "Worn-out: a brown monk's robe, torn open to the waist",
-  "restraint": "Manacles on a short chain",
+  "restraint": "A rough iron cuff on each wrist, the chain between them snapped",
   "splash": [
    "He kneels with his hands folded and asks not to be made to do this.",
    "His shoulders are already a bison's, thick with dark wool, and the chain between his wrists has snapped."
@@ -47,7 +47,7 @@
   "twist": "A sly European poacher who becomes a grey wolf and always knows where the door is.",
   "before": "A poacher who hunted the king's deer",
   "clothes": "Worn-out: a patched green hunting vest, open, and hide trousers",
-  "restraint": "An iron collar with a broken chain",
+  "restraint": "An iron collar with a long chain to a wall ring",
   "splash": [
    "He picks the lock of his own collar and grins when you catch him.",
    "Grey fur runs up his arms, his ears are a wolf's and the lockpick is now a claw."
@@ -65,7 +65,7 @@
   "twist": "A proud Roman commander who spreads an eagle's wings and still gives orders in chains.",
   "before": "A legion commander who refused to surrender",
   "clothes": "Worn-out: a dented bronze breastplate and a faded red kilt",
-  "restraint": "Heavy: a chain from his collar to both wrists",
+  "restraint": "A riveted iron collar, a chain running from it to an iron cuff on each wrist",
   "splash": [
    "He stands straight in his chains as if the arena were his parade ground.",
    "Great brown eagle's wings are spread behind him, and he looks at you as if you're late."
@@ -78,15 +78,15 @@
   "body": "lean",
   "family": "showman",
   "disposition": "Dramatic",
-  "type": "person",
-  "animal": "Golden monkey",
-  "twist": "A dazzling Chinese acrobat who becomes a golden monkey and saves his best trick for last.",
+  "type": "partial",
+  "animal": "Peacock",
+  "twist": "A dazzling Chinese acrobat who spreads a peacock's tail and saves his best trick for last.",
   "before": "The star acrobat of a mountain opera",
   "clothes": "Worn-out: faded red stage silks, open over a bare chest",
-  "restraint": "Thin iron bands on both ankles",
+  "restraint": "A thin iron band on each ankle, a light chain between them",
   "splash": [
    "He bows to the crowd with his arms wide, sure that they came for him.",
-   "Behind him a lean, handsome monkey-man with golden fur, in the same red silks, bows even lower."
+   "A huge peacock's tail fans open behind him, and blue and green feathers run down his arms."
   ]
  },
  {
@@ -101,10 +101,10 @@
   "twist": "A jolly Japanese sake brewer who becomes a black moon bear and fights best before dinner.",
   "before": "A sake brewer from a snowy valley",
   "clothes": "Rags: a white loincloth, a straw rope belt and a rolled headband",
-  "restraint": "A thick rope collar",
+  "restraint": "A thick straw-rope collar, an iron cuff on each wrist with a chain between them",
   "splash": [
    "He warms his hands round a sake cup and laughs at his own joke.",
-   "Behind him sits a real black bear with a white moon on its chest and his straw rope round its neck, eyeing the cup."
+   "Behind him sits a real black bear with a white moon on its chest and his straw-rope collar round its neck, eyeing the cup."
   ]
  },
  {
@@ -114,15 +114,15 @@
   "body": "hunk",
   "family": "kuudere",
   "disposition": "Cold",
-  "type": "animal",
+  "type": "person",
   "animal": "Leopard",
   "twist": "A silent Tribal hunter who becomes a leopard and never wastes a step.",
   "before": "A night hunter who guarded his village's goats",
   "clothes": "Rags: a dark red hip cloth and a bead neck cord",
-  "restraint": "One iron cuff on the left ankle",
+  "restraint": "One iron cuff on his left ankle with a chain hanging down",
   "splash": [
    "He squats on the high arena wall and watches you without a word.",
-   "Behind him a real leopard with the same red cord round its neck watches you just the same."
+   "Behind him stands a lean, handsome, muscular leopard-man in the same red hip cloth, watching you just the same."
   ]
  },
  {
@@ -137,7 +137,7 @@
   "twist": "A devoted Indian palace guard who becomes an armoured rhinoceros and stands where he is told.",
   "before": "A bodyguard at a maharaja's palace",
   "clothes": "Worn-out: faded saffron trousers, a wide green sash, bare chest",
-  "restraint": "Broad iron bracers and a collar",
+  "restraint": "A broad iron collar, a broad iron bracer on each forearm with a chain between them",
   "splash": [
    "He guards a door with his arms crossed, and nobody has told him that he may move.",
    "Behind him a huge, muscular rhinoceros-man with a great horn, in the same green sash, crosses his arms too."
@@ -155,7 +155,7 @@
   "twist": "A kind elf healer who becomes a white unicorn and is sorry for everybody he beats.",
   "before": "A healer who cured villagers and their horses",
   "clothes": "Rags: a sleeveless linen tunic, open at the sides, and a green scarf",
-  "restraint": "A thin hide collar",
+  "restraint": "A thin iron cuff on each wrist, a light chain between them",
   "splash": [
    "He kneels to bandage the man he has just beaten and looks up at you sadly.",
    "Behind him a real white unicorn with his green scarf round its neck lowers its head the same way."
@@ -169,14 +169,14 @@
   "family": "lazy slacker",
   "disposition": "Unruffled",
   "type": "feral",
-  "animal": "Bat",
-  "twist": "A sleepy elf cave guide who becomes a giant bat and only wakes up after dark.",
+  "animal": "Lynx",
+  "twist": "A sleepy elf cave guide who becomes a great lynx and only wakes up after dark.",
   "before": "A guide who led travellers through the caves",
   "clothes": "Worn-out: a long dusty black coat, open over a bare chest",
-  "restraint": "An iron collar",
+  "restraint": "An iron collar with a chain hanging from it",
   "splash": [
-   "He hangs upside down from the arena gate and yawns at you: is it evening yet?",
-   "His arms have stretched into leathery wings, his ears are a bat's and the yawn is full of fangs."
+   "He naps on top of the arena gate and opens one eye: is it evening yet?",
+   "He has a lynx's tufted ears, silver spotted fur runs up his arms and the yawn is full of fangs."
   ]
  },
  {
@@ -186,15 +186,15 @@
   "body": "bara",
   "family": "daddy",
   "disposition": "Enduring",
-  "type": "person",
+  "type": "animal",
   "animal": "Mammoth",
   "twist": "A fatherly orc caravan leader who becomes a woolly mammoth and always walks in front.",
   "before": "A caravan leader on the frozen steppe",
   "clothes": "Worn-out: a heavy brown fur mantle over a bare chest, hide trousers",
-  "restraint": "Heavy: a chain across his bare chest",
+  "restraint": "An iron collar, a heavy chain wound across his bare chest",
   "splash": [
    "He walks into the snowstorm with a rope over his shoulder and tells the others to stay behind him.",
-   "At his back strides a huge, muscular mammoth-man with long tusks and shaggy wool, leaning into the wind the same way."
+   "At his back walks a real, huge woolly mammoth with the same rope round its neck, leaning into the wind too."
   ]
  },
  {
@@ -209,7 +209,7 @@
   "twist": "A sneering orc swamp pirate who becomes a giant lizard and loves to be feared.",
   "before": "A pirate who robbed barges in the swamps",
   "clothes": "Rags: a torn black loincloth and a crooked belt",
-  "restraint": "Heavy: a chain harness round his shoulders",
+  "restraint": "An iron collar, a chain harness round both his shoulders and across his chest",
   "splash": [
    "He crouches in the reeds and enjoys the look on your face.",
    "Green-black scales cover his arms and back, a long tail curls behind him and his smile has grown far too wide."
@@ -227,7 +227,7 @@
   "twist": "A steady Nordic captain who becomes a white wolf and counts her people every night.",
   "before": "A longship captain who sailed the winter routes",
   "clothes": "Worn-out: a blue wool tunic, a wide belt and a blue scarf",
-  "restraint": "Iron cuffs without a chain",
+  "restraint": "An iron cuff on each wrist, a chain between them",
   "splash": [
    "She stands at the arena gate and counts who came back.",
    "Behind her a real white wolf with her blue scarf round its neck counts them too."
@@ -245,7 +245,7 @@
   "twist": "A dazzling Slavic singer who spreads a firebird's wings and never performs without applause.",
   "before": "A singer at the winter court",
   "clothes": "Worn-out: a faded crimson court gown, bare at the shoulders",
-  "restraint": "A thin gold-painted collar",
+  "restraint": "A thin gilded iron collar, a thin chain hanging from it to one wrist",
   "splash": [
    "She throws her arms wide for the last note and waits for the applause.",
    "Her arms are wings of red and gold feathers, burning at the tips."
@@ -263,7 +263,7 @@
   "twist": "A strict European dancing mistress who spreads a black swan's wings and corrects everybody's steps.",
   "before": "A dancing mistress at a royal theatre",
   "clothes": "Worn-out: a black practice dress with a frayed skirt and grey stockings",
-  "restraint": "A black ribbon collar",
+  "restraint": "An iron cuff on each ankle, a light chain between them",
   "splash": [
    "She raises one finger: your feet are wrong again.",
    "Great black swan's wings are folded at her back, and small black feathers grow in her hair."
@@ -281,7 +281,7 @@
   "twist": "A serene Roman temple keeper who becomes a griffin and forgives you afterwards.",
   "before": "A keeper of a temple on a hill",
   "clothes": "Rags: a white wrapped dress with a rope belt and a thin veil",
-  "restraint": "Joined manacles, worn like bracelets",
+  "restraint": "Joined iron manacles on both wrists",
   "splash": [
    "She kneels among flowers that the crowd has thrown and smiles at you kindly.",
    "Behind her a real griffin with her white veil round its neck lays its head beside her."
@@ -299,7 +299,7 @@
   "twist": "A grumpy Chinese gatekeeper who becomes a guardian lion and expects better manners.",
   "before": "A gatekeeper at a mountain temple",
   "clothes": "Worn-out: a short grey padded jacket, a red cord belt and wide trousers",
-  "restraint": "An iron collar",
+  "restraint": "An iron collar with a short chain hanging from it",
   "splash": [
    "She leans in a temple gate with her arms crossed and finds you badly dressed.",
    "Behind her a real guardian lion with a curled golden mane and her red cord round its neck agrees."
@@ -317,7 +317,7 @@
   "twist": "A sweet-voiced Japanese weaver with a spider's legs who never lets go of what she loves.",
   "before": "A silk weaver with a loom of her own",
   "clothes": "Worn-out: a faded violet kimono, off one shoulder",
-  "restraint": "Silk cords round both wrists",
+  "restraint": "An iron cuff on each wrist wound with silk thread, a light chain between them",
   "splash": [
    "She hums at her loom and is making something just for you.",
    "Four long, black spider's legs rise from her back and pull the threads."
@@ -335,7 +335,7 @@
   "twist": "A bright Tribal messenger who becomes a cheetah and races anybody who asks.",
   "before": "A messenger who ran between far villages",
   "clothes": "Rags: a short yellow wrap top and skirt, a yellow headband",
-  "restraint": "One ankle cuff with a broken link",
+  "restraint": "An iron cuff on her right ankle trailing a chain",
   "splash": [
    "She leans forward on the starting line and grins at you: ready?",
    "Behind her a real cheetah with her yellow headband round its neck crouches for the same start."
@@ -353,7 +353,7 @@
   "twist": "A cold Desert poison seller who becomes a black scorpion and never strikes twice.",
   "before": "A poison seller in a back-street bazaar",
   "clothes": "Worn-out: a dark sand-coloured robe, slit at the side, and a black shawl",
-  "restraint": "Middle: a collar and a chain to one wrist",
+  "restraint": "An iron collar, a chain from it to an iron cuff on her left wrist",
   "splash": [
    "She holds up a drop of poison and looks at you to see whether you can pay.",
    "A scorpion's tail arches over her shoulder, shining black plates cover her arms and one hand is a pincer."
@@ -371,7 +371,7 @@
   "twist": "A mouthy elf street thief who becomes a puma and has never come when she was called.",
   "before": "A thief who worked the harbour market",
   "clothes": "Rags: a cropped grey shirt and torn brown shorts",
-  "restraint": "A collar with a broken chain",
+  "restraint": "An iron collar, a chain hanging from it",
   "splash": [
    "She sits on top of the arena wall with a stolen apple and dares you to come up.",
    "Behind her a real puma in the same broken collar lies along the wall and dares you too."
@@ -389,7 +389,7 @@
   "twist": "A dreamy elf stargazer with pale moth wings who always drifts towards the light.",
   "before": "A stargazer who lived alone on a hilltop",
   "clothes": "Rags: a long, thin, cream-coloured dress with a torn hem",
-  "restraint": "A soft cloth collar",
+  "restraint": "A thin iron cuff on each wrist, a light chain between them",
   "splash": [
    "She reaches for the full moon and has forgotten that you're there.",
    "Great pale moth wings glow behind her, and two feathery antennae bend towards the light."
@@ -407,7 +407,7 @@
   "twist": "A soft-hearted orc farmhand who becomes a huge warthog and is always sorry about the fence.",
   "before": "A farmhand who pulled the carts herself",
   "clothes": "Worn-out: a patched blue work dress with the sleeves torn off",
-  "restraint": "Wide iron cuffs",
+  "restraint": "A wide iron cuff on each wrist, a heavy chain between them",
   "splash": [
    "She holds up the arena gate that she has just broken, blushes and says sorry.",
    "Her tusks have grown long and curved, a stiff red mane stands along her back and her feet are hooves."
@@ -424,8 +424,8 @@
   "animal": "Sabre-tooth cat",
   "twist": "A grand-talking orc who calls herself the queen of the ice and becomes a sabre-tooth cat.",
   "before": "A fortune teller at the winter fairs",
-  "clothes": "Rags: a white fur wrap and a paper-gold crown",
-  "restraint": "Heavy: a chain harness that she wears like jewels",
+  "clothes": "Rags: a white fur wrap, fur boots and a paper-gold crown",
+  "restraint": "A chain harness over her shoulders and round her waist, an iron collar",
   "splash": [
    "She sits on a snowdrift as if it were a throne and points at you: kneel.",
    "Long sabre fangs reach past her chin, striped white fur covers her arms and her claws dig into the ice."

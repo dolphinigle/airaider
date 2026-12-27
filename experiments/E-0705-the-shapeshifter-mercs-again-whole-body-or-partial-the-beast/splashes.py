@@ -47,5 +47,5 @@ def make():
         for a,b in FIX:
             if a in s and (not a.startswith((', black split','., ')) or k=='easterner-man-3'): s=s.replace(a,b); used.add(a)
         assert not re.search('genital|crotch|cub\\b|calf across',s),k; open(f'{H}/prompts/splash-{k}.txt','w').write(s); R.append({'id':'splash-'+k,'concept':' '.join(D['concepts'][k]['splash']),'artConcept':f'{v[1]} {place}'})
-    print('unused fixes',[a for a,_ in FIX if a not in used]); json.dump(R,open(H+'/art-concepts.json','w'),indent=1,ensure_ascii=False); print(len(R),'prompts')
+    print('unused fixes',[a for a,_ in FIX if a not in used]); t=H+'/thrall-art.json'; json.dump(R+(json.load(open(t)) if os.path.exists(t) else []),open(H+'/art-concepts.json','w'),indent=1,ensure_ascii=False); print(len(R),'prompts')
 if __name__=='__main__': make()
