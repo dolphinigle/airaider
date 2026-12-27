@@ -56,7 +56,7 @@ def behind(r):
     if o == 'deep': return 'It lies deep underground, lit by lamps and fires. No back wall: behind the figures, past the back edge of the floor, the depth is wide open, and its far rock side is small, pale and far away.'
     if o == 'sea': return 'No back wall: the sea and the sky beyond are painted, bright and beautiful.'
     deep = 'The room is very deep: its floor runs a long way back.' if o == 'far' else ''
-    if r.get('below'): return (deep+' It lies deep underground, lit by lamps and fires: no windows, no daylight. The rock runs up past the top edge.').strip()
+    if r.get('below'): return (deep+' It lies deep underground, lit by lamps and fires: no windows, no daylight. The '+('rock' if re.search('rock|earth|clay|crystal|cave|cavern|grotto', r['walls']+r['space']) else 'wall')+' runs up past the top edge.').strip()
     return (deep+' The top edge cuts across the back wall, below any ceiling or beams.'+(f' Whatever shows through a window is {m}.' if o == 'glass' or r.get('win') else '' if o == 'far' else ' No windows.')).strip()
 def backdrop(im, r):   # the picture fed: plain grey for a room with a back wall; for an open room the opening itself, so that nothing stands behind the people
     from PIL import ImageDraw; d = ImageDraw.Draw(im); W, HH = im.size; o = r.get('open'); y = lambda v: round(RY+v*7.2*Z); x = lambda v: round(RX+v*14.4*Z); ink = (45, 45, 45)
