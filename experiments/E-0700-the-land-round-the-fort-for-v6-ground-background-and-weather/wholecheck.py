@@ -1,0 +1,5 @@
+"""python3 wholecheck.py <picture> ...   a whole picture against its template: path, cut edge, shores; then a cheap look"""
+import sys, subprocess; sys.path.insert(0, '.'); import look as K; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
+print(subprocess.run(['python3', 'pathwidth.py', *sys.argv[1:]], capture_output=True, text=True).stdout)
+q = 'First: a white template of lines (grey ridge, green far shore, blue near shore, two red lines = path, brown = edge of the cut ground). Second: the painting. Short: 1 Heights in percent of far shore, near shore, ground edge in both. 2 Path between the red lines, same width? 3 Any template line, building, person, writing painted? 4 Beauty out of 10, far land calm? 5 Worst thing.'
+with T(3) as x: [print('==', f.split('/')[-1], r, '\n') for f, r in zip(sys.argv[1:], x.map(lambda f: K.L.ask([Image.open('raw/earth/template-taiga.png').convert('RGB').resize((1920, 800)), Image.open(f).convert('RGB').resize((1920, 800))], q), sys.argv[1:]))]
