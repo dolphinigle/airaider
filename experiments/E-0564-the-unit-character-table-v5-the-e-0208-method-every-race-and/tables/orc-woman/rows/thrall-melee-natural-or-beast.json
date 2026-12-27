@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Orc farmhand thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A soft-hearted orc farmhand who becomes a huge warthog and is always sorry about the fence.",
+  "personality": "soft-hearted, clumsy, helpful, shy",
+  "expression": "a blushing, sorry smile",
+  "face": "warm moss-green skin, short thick auburn hair, short rounded tusks, freckles, soft brown eyes",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build: a very full bust, wide hips, soft strong thighs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched blue work dress to the knee with the sleeves torn off, a brown belt, bare feet",
+  "palette": [
+   [
+    "patched blue",
+    "#54749a"
+   ],
+   [
+    "earth brown",
+    "#6b4b34"
+   ],
+   [
+    "iron grey",
+    "#6f7277"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "warthog form",
+  "disposition": "Docile",
+  "before": "A farmhand who pulled the carts herself",
+  "clothesKind": "rags",
+  "restraintWeight": "middle",
+  "restraint": "a wide iron cuff on each wrist, no chain",
+  "breaksChains": false,
+  "form": "feral",
+  "animal": "Warthog",
+  "transform": "herself, feral: long curved tusks, a stiff red mane, bristly arms and hooves, her own face"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Orc fortune-teller thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand-talking orc who calls herself the queen of the ice and becomes a sabre-tooth cat.",
+  "personality": "grand, theatrical, bossy, imaginative",
+  "expression": "a queenly look down at everybody",
+  "face": "cool blue-green skin, long wild white hair, slim sharp tusks, glittering ice-blue eyes",
+  "body": "curvy",
+  "bodyText": "a curvy hourglass build: a full bust, a clear waist, round hips",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a white fur wrap round her bust and hips, a paper-gold crown, white fur boots",
+  "palette": [
+   [
+    "snow fur",
+    "#e8eaec"
+   ],
+   [
+    "paper gold",
+    "#d9b24a"
+   ],
+   [
+    "ice blue",
+    "#7fb2cc"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "sabre-tooth cat form",
+  "disposition": "Dramatic",
+  "before": "A fortune teller at the winter fairs",
+  "clothesKind": "rags",
+  "restraintWeight": "heavy",
+  "restraint": "a chain harness over her shoulders and round her waist, an iron collar",
+  "breaksChains": true,
+  "form": "feral",
+  "animal": "Sabre-tooth cat",
+  "transform": "herself, feral: two giant fangs, cat's ears, striped white fur on arms, shoulders and legs, great claws and a striped tail, broken chain ends, her own face"
+ }
+]

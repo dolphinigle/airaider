@@ -2,10 +2,10 @@
 id: E-0705
 title: "the shapeshifter mercs again: whole body or partial, the beast in the attack"
 date: 2026-12-27
-status: running
+status: done
 type: lab
 question: How are the 48 Beast form mercs drawn so that the splash shows both forms and the attack is the beast?
-verdict:
+verdict: "Four kinds of change; the change itself drawn as a roaring moment with tearing clothes; the beast always in the wind-up and attack, and in one or two calm pictures. All 73 accepted."
 decisions: [D-0586, D-1103]
 commit:
 ---
@@ -42,4 +42,4 @@ The designer, on the page of all 48: "sprites are almost all wrong", "most of th
 
 ## Next
 
-The designer on the 65 sheets (all drawn, looked at by Haiku: every picture shows the ordered form, nothing cut off, no extra limbs; redrawn: lioness, owl woman, badger). Then the rows of the unit table (E-0564): names, forms, the new werewolf, the 24 thralls. The sprites have big heads by style, so do not ask Haiku whether an animal is a cub: it says yes to most.
+Nothing: all 73 splashes and sheets are accepted ("yup all good.", "all amazing. good job", 2026-12-28). `rows.py` put them into the unit table (E-0564: names, `form`, `animal`, `transform`; thralls in `rows/thrall-melee-natural-or-beast.json`); `place.py` put the splashes into `/mnt/work/airaider/airaider-splash-v6` (the 31 old ones in its `replaced/E-0705/`); the sheets are in `airaider-splash/pages/pose10/out/` (old ones in `replaced-E-0705/`). The sprites have big heads by style, so do not ask Haiku whether an animal is a cub: it says yes to most.

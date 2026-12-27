@@ -37,7 +37,9 @@
   "heritage": "nordic",
   "skin": "fair, freckled",
   "dress": "northern",
-  "transform": "a tall, powerful elk-woman with warm brown fur, a cream throat ruff, broad antlers swept low and back, strong hooved legs and gentle blue eyes, her dairy dress and apron stretched to fit"
+  "transform": "a real, huge brown elk with great antlers, the cream apron tied round its neck",
+  "form": "animal",
+  "animal": "Elk"
  },
  {
   "kind": "merc",
@@ -77,7 +79,9 @@
   "heritage": "slavic",
   "skin": "fair",
   "dress": "orcish",
-  "transform": "a huge, muscular lynx-woman with thick rust fur and dark spots, a pale cheek ruff, long black ear tufts, a short tail, heavy clawed paws and blazing yellow-green eyes, her torn jacket and trousers stretched to fit"
+  "transform": "a real, big lynx with spotted red-brown fur and long black ear tufts, the studded strap round its neck",
+  "form": "animal",
+  "animal": "Lynx"
  },
  {
   "kind": "merc",
@@ -117,7 +121,9 @@
   "heritage": "slavic",
   "skin": "porcelain pale",
   "dress": "northern",
-  "transform": "a tall, sleek ermine-woman with snow-white fur, a long supple body, small rounded ears, needle-sharp fangs and claws, a black-tipped tail and glowing rosy eyes, her plum dress stretched to fit"
+  "transform": "a real white ermine as big as a wolf, long and slim, with small sharp teeth, the coral ribbon round its neck",
+  "form": "animal",
+  "animal": "White ermine"
  },
  {
   "kind": "merc",
@@ -126,7 +132,7 @@
   "id": "melee-natural-or-beast-4",
   "name": "Nordic snow-owl-beast noblewoman",
   "archetypeFamily": "kuudere",
-  "twist": "An aloof Nordic noble who becomes a snow owl beast and descends without a sound.",
+  "twist": "An aloof Nordic noble who spreads a snow owl's wings and descends without a sound.",
   "personality": "aloof, composed, observant, proud, quietly caring",
   "expression": "a cool, level gaze, lips closed",
   "face": "a Nordic face, a stately woman in her thirties; snow-pale skin, broad high cheekbones, a high-bridged nose, a smooth strong jaw, pale rose lips; large golden-grey eyes under fine white-blond brows; white-blond hair in feathered layers swept back from the face and falling past the shoulders",
@@ -157,6 +163,8 @@
   "heritage": "nordic",
   "skin": "snow-pale",
   "dress": "elven",
-  "transform": "a majestic snow-owl-woman with dense white plumage flecked with grey, broad wings folded close at her back, a feathered ruff framing her face, curved black talons and bright golden eyes, her ice-blue gown stretched to fit"
+  "transform": "herself with great white owl wings and black talons for feet",
+  "form": "partial",
+  "animal": "Snow owl"
  }
 ]

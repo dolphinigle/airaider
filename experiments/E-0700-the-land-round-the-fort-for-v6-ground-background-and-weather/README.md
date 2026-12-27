@@ -276,7 +276,17 @@ The designer: "codex gets my accepted mountains picture". `whole-mountains1`, `w
 - **Kept from the accepted picture:** the tall left peak, the ring of snow peaks, the deep valley with its river thread, the waterfall, crags, old snow. Not the Taiga's twin (a cheap look: 3 and 4 of 10 alike).
 - **Size:** tallest flower about 0.2 to 0.3 of a person; path 42 to 44 units in A, 35 in B (A widens to about 60 at the very front edge). The cut edge at 759 and 769 units, level from side to side, so the fort stands without a mend.
 - **`gatewhole.py` (new):** a whole draft seen At the Gate before it is split. `tabs.mjs` (new): presses every tab and picture button of the page.
-- **Waiting:** the designer's pick, A or B.
+- **Turned down:** "neither is good. i want the road to go STRAIGHT DOWN to the valley". My words had sent the path winding over the summit.
+
+### Round 33: the Mountains' road, layers and scene; the Taiga's ground eleven floors deep (free; points 3170 to 3172)
+
+- **The whole again:** `whole-mountains3` (A, only where the path starts) and `4` (B, "goes straight down to the valley"). Both say the summit is a narrow strip behind which the mountain drops away. "A is better." Path 30 to 43 units, front edge level at 769.
+- **Its layers:** `sp-mountains-front1`, `-mid3`, `-far2`; shift 0 to 1 px. The first back layer left out the great peak and the first middle layer the snow on its ledges; naming them in the prompt mended it. `together.py` (new) lays the layers together and finds such losses: 11 cells that differed, then none. No gap at any camera place, pink rims 0, 61 frames a second.
+- **The scene holds two countries** (`LANDS` in `taiga.js`), the Mountains in summer only, no water. Fog's lower edge showed as a line over the open valley; it now runs on to the bottom.
+- **The deep ground (`deep.py`, new):** the land's last 120 units on top of an empty picture, Codex paints on below: strip kept, likeness 0.99, moved 0 px, 11.6 floors in all. The four seasons' own ground is only 0.33 to 0.49 alike, so each has a join painted between its strip and the summer's deep rock (moved 1 px). Haiku found no line at the join in any of the four.
+- **The camera goes down** by drag or by "Look underground"; the ten floors are the cellar row repeated, a stand-in. Rain and snow no longer fall in the cut earth.
+- **Weak spots:** one Haiku look calls the deep boulders dense and monotonous; the deep ground is Codex size under full-size land; no deep ground yet for the Mountains.
+- **Waiting on the designer:** both demos.
 
 ## Next, in an experiment of its own
 

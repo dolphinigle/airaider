@@ -34,7 +34,9 @@
   "kit": "bare fists with horn-cream hand wraps",
   "variant": "horned ox beast",
   "work": "Survival: dresses and cures hides from the hunt at the hunters' lodge",
-  "transform": "a towering, full-figured ox-woman with sleek dark brown hide, a long black mane, great forward-curving cream horns, heavy hoofed feet, powerful arms and calm glowing amber eyes, her hide dress and wide belt stretched to fit"
+  "transform": "a real, huge black ox with great horns, the green belt round its neck",
+  "form": "animal",
+  "animal": "Horned ox"
  },
  {
   "kind": "merc",
@@ -71,7 +73,9 @@
   "kit": "a small hooked dagger with a red-wrapped grip",
   "variant": "spotted hyena beast",
   "work": "Roguery: a courtier at the Salon who charms guests with banter and teasing card games",
-  "transform": "a sleek, long-limbed hyena-woman with spotted tan fur, a bristling tawny mane down her back, a dark muzzle with a fanged grin, large round ears, hooked black claws and gleaming yellow eyes, her spotted sheath stretched to fit"
+  "transform": "herself, feral: a spotted mane down her back, big round ears, spotted fur on arms and legs, long hooked claws and fangs, her own face",
+  "form": "feral",
+  "animal": "Spotted hyena"
  },
  {
   "kind": "merc",
@@ -108,7 +112,9 @@
   "kit": "bare hands with pink-lacquered nails",
   "variant": "striped badger beast",
   "work": "Tailoring: sews fur trims and linings onto coats at the tailor's workshop",
-  "transform": "a compact, curvy badger-woman with thick silver-grey fur, a white face with two bold black stripes, long white digging claws, small round ears, a bushy tail and bright pink eyes, her strapless black satin playsuit stretched to fit"
+  "transform": "herself, feral: shaggy black and silver fur on arms, shoulders and back, a striped tail, huge pink-painted claws and fangs, her own face",
+  "form": "feral",
+  "animal": "Striped badger"
  },
  {
   "kind": "merc",
@@ -145,6 +151,8 @@
   "kit": "a pair of heavy dark-iron battle gauntlets with red-enamelled knuckles",
   "variant": "flame-maned bear beast",
   "work": "Smithing: hammers out and enamels armour plates at the forge",
-  "transform": "a mighty, broad-shouldered bear-woman with deep russet fur, a huge mane of living orange flame, thick dark claws, strong fangs, round ears and molten red-gold eyes, her breastplate straps and plated kilt stretched to fit"
+  "transform": "herself, feral: a mane like flame, bear's ears, huge shaggy bear's arms with great clawed paws and fangs, her own face",
+  "form": "feral",
+  "animal": "Flame-maned bear"
  }
 ]

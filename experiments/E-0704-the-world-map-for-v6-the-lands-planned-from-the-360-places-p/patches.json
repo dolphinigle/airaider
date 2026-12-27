@@ -1,0 +1,141 @@
+[
+ {
+  "name": "jarldom",
+  "at": [
+   95,
+   20
+  ],
+  "trace": [
+   [
+    "jarldom/woods/jarldom",
+    80,
+    9,
+    99,
+    30
+   ]
+  ],
+  "do": "Two rivers run side by side from the sea in the north down to the mountains. Take away the LEFT (western) one, the river under the red line, along its whole length from the sea to the mountains. Where it was, the grey dead ground, the snow and the small leafless trees on both sides of it close up and run through, and the coast closes over its mouth. The RIGHT (eastern) river stays as the only river here. The black water with the ferry boats stays."
+ },
+ {
+  "name": "wall",
+  "at": [
+   113,
+   53
+  ],
+  "trace": [
+   [
+    "empire/bazaar/empire",
+    100,
+    48,
+    118,
+    60
+   ]
+  ],
+  "do": "Two rivers run side by side from left to right, one above the long stone wall and one below it. Take away the UPPER one, the river under the red line, from the mountains on the left to the lake on the right. Where it was, the green hills, bushes and bamboo above the wall run on down to the foot of the wall. The lake with the candle boats keeps its shape, with a grassy shore on this side. The LOWER river, below the wall along the desert, stays as the only river here, and the wall stays whole."
+ },
+ {
+  "name": "mend",
+  "round": 2,
+  "at": [
+   113,
+   54
+  ],
+  "take": [
+   1.2,
+   2.8
+  ],
+  "lines": [
+   [
+    [
+     122.05,
+     58.1
+    ],
+    [
+     122.41,
+     58.04
+    ],
+    [
+     122.78,
+     57.98
+    ],
+    [
+     123.15,
+     57.95
+    ],
+    [
+     123.52,
+     57.95
+    ],
+    [
+     123.89,
+     57.95
+    ],
+    [
+     124.26,
+     57.95
+    ],
+    [
+     124.63,
+     57.94
+    ],
+    [
+     125.0,
+     57.9
+    ],
+    [
+     125.36,
+     57.82
+    ],
+    [
+     125.71,
+     57.68
+    ],
+    [
+     126.03,
+     57.5
+    ],
+    [
+     126.33,
+     57.28
+    ],
+    [
+     126.65,
+     57.1
+    ],
+    [
+     127.01,
+     57.0
+    ],
+    [
+     127.38,
+     56.97
+    ],
+    [
+     127.75,
+     56.97
+    ]
+   ],
+   [
+    [
+     98.8,
+     52.4
+    ],
+    [
+     102.4,
+     52.4
+    ]
+   ],
+   [
+    [
+     98.8,
+     54.2
+    ],
+    [
+     102.4,
+     54.2
+    ]
+   ]
+  ],
+  "do": "Two small blurred places are mended. RIGHT red line: the river there is half buried under a smear of sand. Paint it as one clear blue river of the same width as on its left and its right, with a clean green bank above and a clean sandy bank below, so that it runs on without a break. LEFT red lines: a blurred patch of mountains. Paint it as crisp grey rocky mountains like the ones round it."
+ }
+]

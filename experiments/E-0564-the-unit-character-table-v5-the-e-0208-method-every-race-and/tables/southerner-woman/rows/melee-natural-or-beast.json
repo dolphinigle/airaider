@@ -37,7 +37,9 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern",
-  "transform": "a great golden lioness woman, powerful and graceful, short sunlit fur with a cream belly and throat, heavy paws with curved claws, glowing amber eyes, a long tufted tail"
+  "transform": "a real, big golden lioness, the wooden whistle round its neck",
+  "form": "animal",
+  "animal": "Lioness"
  },
  {
   "kind": "merc",
@@ -46,7 +48,7 @@
   "id": "melee-natural-or-beast-2",
   "name": "Desert panther court spy",
   "archetypeFamily": "femme fatale",
-  "twist": "A sultry Desert court spy who turns into a sleek black panther when she strikes.",
+  "twist": "A sultry Desert court spy who grows a black panther's ears, tail and claws when she strikes.",
   "personality": "seductive, patient, cunning, cool-headed",
   "expression": "a slow, knowing half-smile under lowered lashes",
   "face": "a Desert face, fair skin with a warm undertone, high sharp cheekbones, a fine high-bridged nose, full dark-tinted lips, almond green eyes lined thickly in kohl, long sleek straight black hair falling to the waist, held back with a thin gold chain",
@@ -77,7 +79,9 @@
   "heritage": "desert",
   "skin": "fair",
   "dress": "southern",
-  "transform": "a sleek black panther woman, long lithe limbs, glossy short black fur with a faint rosette sheen, gold-tipped claws, narrowed green eyes, a long whipping tail"
+  "transform": "herself with black panther's ears, a long black tail, gold-tipped claws and fangs",
+  "form": "partial",
+  "animal": "Black panther"
  },
  {
   "kind": "merc",
@@ -117,7 +121,9 @@
   "heritage": "beach",
   "skin": "brown",
   "dress": "southern",
-  "transform": "a great sea beast woman, broad shouldered and powerful, smooth storm-blue hide speckled with coral spots, a frilled fin crest down her spine, webbed clawed hands, rows of shark teeth, glinting grey eyes, a long finned tail"
+  "transform": "herself, feral: sharp fins along arms and back, blue-green scales on arms and legs, webbed claws, a long finned tail and shark's teeth, her own face",
+  "form": "feral",
+  "animal": "Sea beast"
  },
  {
   "kind": "merc",
@@ -157,6 +163,8 @@
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern",
-  "transform": "a huge spotted hyena woman, heavy shoulders and a strong curved back, coarse dusty-orange fur with dark brown spots, a short shaggy mane down her neck, blunt powerful claws, a wide grinning jaw, glowing amber eyes"
+  "transform": "a real, big spotted hyena with a bristling mane, the bead collar round its neck",
+  "form": "animal",
+  "animal": "Spotted hyena"
  }
 ]
