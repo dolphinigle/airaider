@@ -401,6 +401,7 @@ Rules:
 - **The quest texts written again for v6's 360 places kept their quality with the same writer, samples and checks: 7,740 in under an hour, 0.8% written again.** A word filter needs a look at the place names first ("school" and The gladiator school ran in circles), and the writer must be told why a text was refused. (E-0683)
 - **Draw only an emblem and let code make the cloth: one picture gives the waving flag, the hanging banner and every still, and a lopsided emblem shows a mirrored or stretched flag at once** (E-0686)
 - **Price a free roll in the same points as the build before setting the budget.** A free re-roll beside a points budget looked fair on paper; 200,000 rolls showed a rolled founder worth 58 points in the middle and 100 at the best of 20, against 30 for building. The designer then set the start, target and stretch (40, 100, 160) knowing it. Price steps are easiest to judge as "this step costs" beside "in all": the bad pattern (a last half star cheaper than the one before) showed only there. (E-0693)
+- **A tutorial's steps are found by playing them through, not by listing features.** For each step ask: is it done by itself, and did an earlier step tell the player to build or buy what it needs? The list of 141 features failed both; the designer found the first gaps, and a small script (`needs.py`) keeps the rest out. (E-0696)
 
 ## Doesn't work
 

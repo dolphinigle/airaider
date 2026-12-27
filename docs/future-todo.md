@@ -1088,7 +1088,7 @@ The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc ar
 
 ## FT-132 — v6: goals at the top right teach the game (the tutorial), like Conan Exiles
 
-**Status:** for Early Access; the design is proposed, waiting for the designer (point 2958; [E-0696](../experiments/E-0696-the-goals-that-teach-the-game-the-system-like-conan-exiles-j/README.md), https://claude.ai/artifact/RAiJ7qvXkuPSptBpxCmKyG); name open · **Reported:** 2026-12-25 (D-1103 point 2566)
+**Status:** for Early Access; **the design is ACCEPTED (point 3058): [design/goals.md](design/goals.md)**; the concept art comes next (point 2958; [E-0696](../experiments/E-0696-the-goals-that-teach-the-game-the-system-like-conan-exiles-j/README.md), https://claude.ai/artifact/RAiJ7qvXkuPSptBpxCmKyG); name open · **Reported:** 2026-12-25 (D-1103 point 2566)
 
 The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form of Achievements, like conan exiles. i.e., you have the "goals" on the top right that when done gives you achievement. For example, an achievement path can be to gain prestige. the first goal is build a prestige building, then staff it, etc." and "they, like the ACTUAL achievmeents, rewards character creation points, in a mini roguelite way".
 
@@ -1106,8 +1106,8 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **"A great name" follows "A name for yourself": reach rung 21, 22, 23, 24, 25** (points 3010, 3015); it can be finished once those rungs exist (FT-104).
 - **Every step TEACHES something the player needs to play** (point 3010); opening a screen, like the Bestiary, is never a step.
 - **Every family has a trigger that unlocks it** (point 3007): Quests from the start, Side quests after the first quest; the others in E-0696 `paths.py` (*Claude's*).
-- **Accepted: the Quests family** (point 3001); the other families are still to be judged.
-- Open: the other trees, 3 points a path, the name, a gift now as well. Concept art to do: the up to five active goals at the top right, a card that comes up, the menu. There are no other achievements (point 2992; FT-002 is closed).
+- **All families accepted** (point 3058). Open: the menu's name (Ambitions, Deeds, Paths, Milestones); whether v6's event for a new Envoy's Office still gives 10 favor, which would finish "Reach 10 favor" by itself.
+- Concept art to do: the up to five active goals at the top right, a card that comes up, the menu, a finished path.
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 

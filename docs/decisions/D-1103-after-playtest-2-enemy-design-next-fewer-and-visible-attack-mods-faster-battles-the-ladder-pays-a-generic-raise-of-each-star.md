@@ -6071,3 +6071,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3052. **Efficiency's stretch goal: reach 250% efficiency (2026-12-27, the designer, on E-0696; FT-132).** "efficiency should have a stretch goal which is reach 250% efficiency". Then: "the last one gold level should be 250%" / "and it should be the "hard" one". So "Gold levels" is: pay for a gold level, have a building work at +250%; marked hard, no path of its own. 50 paths, 190 points.
 
 3053. **Another stretch goal after "Great friends": 1,000 favor with each of the nine factions, in any order (2026-12-27, the designer, on E-0696; FT-132).** "faction add another stretch goal after great friends to reach 1000 favor with each of the 9 factions in any order". *Claude's:* the name "Loved by all nine", marked hard. Now 51 paths, 193 points.
+
+3055. **Introduction to Efficiency asks for +70% twice: a production building and a Prestige building (2026-12-27, the designer, on E-0696; FT-132).** "efficiency: the "70%" efficiency should have a production building and morale buildnig, so two"; told that Morale buildings have no toggles and reach only +30% by tiers: "i mean 70% prestige".
+
+3058. **The goals that teach the game are ACCEPTED (2026-12-27, the designer; E-0696, FT-132).** "it looks fine now", after going through all fifteen families, to "Are the goals accepted as they stand?". 51 paths, 193 points in all; the core document is [design/goals.md](../design/goals.md). *Still open:* the menu's name; the free 10 favor from a new Envoy's Office. Next: the concept art.

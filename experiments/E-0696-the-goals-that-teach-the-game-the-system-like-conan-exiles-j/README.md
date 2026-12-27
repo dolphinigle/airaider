@@ -2,10 +2,10 @@
 id: E-0696
 title: "The goals that teach the game: the system, like Conan Exiles' Journey"
 date: 2026-12-27
-status: running
+status: done
 type: research
 question: How do the goals at the top right teach the game, what are the paths, and what do they pay?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Accepted: 15 families, 51 paths, a tutorial first and the achievements at once; docs/design/goals.md"
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -123,6 +123,10 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 **Efficiency's stretch goal (point 3052, the designer):** reach +250%; it is the last step of Gold levels, now marked hard. 50 paths, 190 points.
 
 **A second stretch goal for Factions (point 3053, the designer):** after Great friends, 1,000 favor with each of the nine, in any order. *Claude's:* its name "Loved by all nine". Now 51 paths, 193 points.
+
+**+70% is two steps, a production building and a Prestige building (point 3055, the designer).** Morale buildings have no toggles, so they cannot get there early.
+
+**ACCEPTED (point 3058, the designer: "it looks fine now").** The design page is `docs/design/goals.md`, written by `doc.py` from `paths.py`. Open: the menu's name; whether the Envoy's Office still gives 10 favor for free. Next: the concept art.
 
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
