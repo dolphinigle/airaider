@@ -4,7 +4,7 @@ secs.forEach((s, i) => { const b = el(`<button role="tab">${s.dataset.t}</button
 const NAMES = { woman: ['Maren', 'Isolde', 'Tova', 'Sable', 'Ines', 'Yuki', 'Ragna', 'Leona'], man: ['Corvin', 'Aldric', 'Bram', 'Osric', 'Dario', 'Kenji', 'Torsten', 'Rafe'] };
 const RACES = [...new Set(PEOPLE.map(p => p.race))], cap = v => (v[0].toUpperCase() + v.slice(1)).replace(/-/g, ' '), starT = s => (s % 1 ? (s > 1 ? Math.floor(s) : '') + '½' : s) + '★', icon = k => `<i class="ic" style="background-position:${ICONS.indexOf(k.toLowerCase().replace(/ /g, '-')) / (ICONS.length - 1) * 100}% 0"></i>`;
 const face = n => `background-image:url(sheet/r${n >> 3}.webp);background-position:${(n & 7) / 7 * 100}% 0`;
-let B = 30, look = 0, voice = 'stoic', typed = false, M = { skills: {}, attrs: {}, traits: [] };
+let B = 40, look = 0, voice = 'stoic', typed = false, M = { skills: {}, attrs: {}, traits: [] };
 const best = m => Object.entries(m.skills).sort((a, b) => b[1] - a[1])[0]?.[0];
 function lookFor(m, keep) { const k = best(m), l = PEOPLE.filter(p => !keep || (p.race === PEOPLE[look].race && p.g === PEOPLE[look].g)), f = l.filter(p => p.skill === k); return pick(f.length ? f : l).n; }
 function setLook(n) { look = n; const p = PEOPLE[n]; if (p.voice && VOICES[p.voice]?.[p.g]) voice = p.voice; if (!VOICES[voice]?.[p.g]) voice = Object.keys(VOICES).find(v => VOICES[v][p.g]); if (!typed) $('#nm').value = pick(NAMES[p.g]); $('#ra').value = p.race; $('#ge').value = p.g; }
