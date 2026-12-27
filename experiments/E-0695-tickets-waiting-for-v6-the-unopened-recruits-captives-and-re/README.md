@@ -27,3 +27,7 @@ One example, eight waiting, in two versions. `python3 mock/assets.py` gathers ac
 ## Result
 
 **Round 1** (https://claude.ai/artifact/DfKKX4WUNipUNXZMibLswX, slug `66873782-adfa-4d09-8ee1-8195a24d821a`, page `mock/page.html`): both painted in about 80 s each. Haiku against the plans: every word, star, chance and icon right; the plain stranger's grey cloak and border came out browner in A, the mage's outline pinker in B. Shown; waiting for the pick, A or B. Claude prefers B. Still open: where on the fort it opens from.
+
+**Round 2:** "A is best but it should be its own page not a popup" (point 2947). Plan `mock/index.html#c`, prompt `page-c`, the round 1 painting attached for the hand (75 s): the paper fills the screen under the top bar, a carved strip at each edge, larger cards. Shown; waiting for the designer.
+
+Haiku found "75%" on the border of two small cards and the grey card pinkish: repainted (`page-c2`), only those three cards laid in (`mock/lay.py`) -> `raw/pics/page-c-final.png`, checked again, clean.
