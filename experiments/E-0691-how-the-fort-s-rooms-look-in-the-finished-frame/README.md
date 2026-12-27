@@ -12,11 +12,11 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NOW: tiers 1 to 3 are drawn, above and below ground; tier 3 waits for the designer's look (point 3158)
+## NOW: tiers 1 to 3 are drawn, above and below ground; nine rooms of tier 3 drawn again wait for the designer's look (point 3166)
 
-Tiers 1 and 2 are accepted (point 3149). **All 101 rooms of tier 3 are drawn** (rounds 45 and 46), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
-1. What they name in tier 3: fix the row, then draw anew.
-2. Tier 4: first `sametiers.py` and `same.py` and the row check of round 45 (same main thing above and below ground, seats or holes where people stand), then a handful, then the rest. The Gate of tier 4 still has the old picture with a road.
+Tiers 1 and 2 are accepted (point 3149), and tier 3 but for nine rooms (point 3166), drawn again (round 47), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
+1. What they say of the nine: fix the row, then draw anew.
+2. Tier 4. **First its rows:** `sametiers.py`, `same.py`, the row check of round 45, and what round 47 asks: the Farm and the Pasture `behind: open field`; both Embassies with the nine factions' banners ("nine factions" in the row, and `PIC:banners9` in the queue line); the Training Grounds without a row of armor (tier 3 has it now); the Museum has the dragon skeleton already. Then a handful, `frontcheck.py` with the other checks, then the rest. The Gate of tier 4 still has the old picture with a road.
 
 **How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing, two tiers of one building that look alike, a counter whose foot ends above the people's feet, a hall that looks like a street, a beast that could simply step out.
 
@@ -320,6 +320,13 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 47: nine rooms of tier 3 again (point 3166)
+
+- **Farm, Pasture:** the land runs far out to a low, distant line, no wall or fence (`behind: open field`, tiers 3 and 4; tiers 1 and 2 are accepted with their fences). The Pasture was "cheap": now a stone stable with arched doors.
+- **"Cheap" for tier 3** (Pasture, Work Yard, Masters' Training Hall): bare dirt or sand, stacks of raw goods, one lone thing. Richer: a floor of polished or cut stone, carved stone, dark oak with iron and gold, a great machine or a built thing. The names stand for two rooms each, so both Work Yards and both Training Halls were redone; the old pictures are `raw/pics/old40/*-r46.png`.
+- **Training Hall below:** no horse; a duelling stage under a fan of swords. **Museum:** the dragon skeleton is tier 4's; tier 3 has a golden winged bull. **Obedience Classroom:** prison irons on red boards and a cage. Leather straps came out as body harnesses: **ask for iron only.**
+- **Embassy below:** the nine factions' banners in their final colors and marks (points 2692, 2714), copied by the artist from a sheet, `raw/pics/banners9.png` (`banners9.py`, from E-0670's marks); Haiku named all nine rightly.
 
 ### Round 46: all of tier 3 (point 3158)
 

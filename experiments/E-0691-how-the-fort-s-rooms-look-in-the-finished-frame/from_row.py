@@ -36,6 +36,7 @@ def row(b, t, below=False):
     r = W.rows(below)[b, t]; (big, p), z = r['big'][0], r['size']; p = 'A' if p == 'S' and r['open'] == 'far' else p; L, d, c = places(b, p, z, r['fk'], r['men'], r['open'] == 'far', any(q == 'M' for _, q in r['big'][1:])); far = r['open'] == 'far'
     r.update(space=r['space'], big=' ; '.join(x for x, _ in r['big']), focal=r['big'][0][0]+'.', second=''.join(x+'. ' for x, _ in r['big'][1:]), say='. '.join(x for x, _ in r['big'])+'.', n=len(r['big']), things=', '.join(r['things']) or 'none', clear=f'{c[0]}-{c[1]}', people=[[x, *O.SIZE[q], int(f == 'l')] for x, q, f in L], deco=[d, 78, 96 if r['fk'] else 90, 0], pos=p, z=z, where=[q for _, q in r['big']])
     r['wide'] = z == 'w' and p in ('L', 'BL', 'R', 'BR'); r['oval'] = (66, 72) if r['wide'] and p[-1] == 'R' else (34, 72) if r['wide'] else None; r['oval'] or r.pop('oval')
+    if r['open'] == 'open field': r.update(open='field', out=True)
     r['folk'] = folk(b, t, below); r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
 def far_mid(r): return r['open'] == 'far' and r['pos'][0] == 'B' and 'M' in r['where']
 def floor(r):   # which part of the floor stays empty; said once
@@ -58,9 +59,11 @@ def fore(im, r):   # the front piece in the picture fed, over the people: plain 
     if r['fk'].startswith('bars'):
         a, b = [int(v)*w//200 for v in r['fk'].split()[1:]]; f = y(87); d.rectangle([-9, f, w+9, h+9], fill=(205, 205, 205), outline=ink, width=4); [d.rectangle([q, -9, e, f], fill=(165, 165, 165), outline=ink, width=4) for q, e in ((-9, a), (b, w+9))]; [d.rectangle([a+(b-a)*k//10-5, -9, a+(b-a)*k//10+5, f], fill=(120, 120, 120), outline=ink, width=2) for k in range(1, 10)]; d.rectangle([a, f-14, b, f], fill=(120, 120, 120), outline=ink, width=2)
     else: z = {'s': 26, 'm': 36, 'h': 50, 'w': 84}[r['fz']]; q = r['where'][min(int(r['fk'][0]), len(r['where']))-1][-1]; c = z/2 if q == 'L' else 100-z/2 if q == 'R' else 50; d.rounded_rectangle([w*(c-z/2)/100, y(56), w*(c+z/2)/100, y(94)], 14, fill=(205, 205, 205), outline=ink, width=5)
+def words(x, r):   # the factions' banners are copied from a second picture, raw/pics/banners9.png (queue line: solo-x solo-x PIC:banners9)
+    return x.replace('The attached picture is only a measure.', "The second attached picture shows the nine factions' banners: copy each one's color and its mark, all nine. The first attached picture is only a measure.").replace('in the attached picture', 'in the first attached picture').replace('No text, letters or numbers, no coats of arms: banners are plain cloth.', 'No text, letters or numbers.') if 'nine factions' in r['big'] else x
 if __name__ == '__main__':
     for a in sys.argv[1:]:
-        b, t, *u = re.match(r'(.+) (\d)( below)?$', a).groups(); u = bool(u[0]); r = row(b, int(t), u); s = slug(b, t, u); open(f'{O.H}/prompts/solo-{s}.txt', 'w').write(O.text(r, int(t))); o = f'{O.H}/raw/plan/solo-{s}.png'; O.mark(b, r, int(t), o)
+        b, t, *u = re.match(r'(.+) (\d)( below)?$', a).groups(); u = bool(u[0]); r = row(b, int(t), u); s = slug(b, t, u); open(f'{O.H}/prompts/solo-{s}.txt', 'w').write(words(O.text(r, int(t)), r)); o = f'{O.H}/raw/plan/solo-{s}.png'; O.mark(b, r, int(t), o)
         im = Image.open(o); fore(im, r)
         if r['fk'].startswith('bars'): O.deco(im, r)
         im.save(o); print(s, r['pos'], r['z'], r['open'], 'people', [q[0] for q in r['people']], 'bust', r['deco'][0], len(O.text(r, int(t)).split()), 'words')
