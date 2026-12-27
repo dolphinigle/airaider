@@ -1,0 +1,32 @@
+---
+id: E-0705
+title: "the shapeshifter mercs again: whole body or partial, the beast in the attack"
+date: 2026-12-27
+status: running
+type: lab
+question: How are the 48 Beast form mercs drawn so that the splash shows both forms and the attack is the beast?
+verdict:
+decisions: [D-0586, D-1103]
+commit:
+---
+
+## Question
+
+The designer, on the page of all 48: "sprites are almost all wrong", "most of the splashes are bad too", "the majority of their concepts are correct, just images" (D-1103 point 3140).
+
+## Setup
+
+- `concept.json`: the two groups (12 partial, the rest entire body: Claude's pick), the concept of each splash and its poses. `prompts/`: the prompts. `art-table.json`: the pilot, for `tools/art-gate.mjs`. `draw.sh ID`: one picture on the Codex subscription.
+- **Entire body:** the merc in front, the beast behind him in the same pose and clothes. Sprites: the wind-up is him TRANSFORMING, the attack is the whole beast; every other picture is the merc.
+- **Partial:** one figure, mid-change or with the parts changed; in the sprites the parts grow in the wind-up and are there in the attack.
+- **Why the old sheets failed:** their prompt says that face, size and clothes stay the same in every picture; that line needs an exception for wind-up and attack.
+- Page: https://claude.ai/artifact/FvhBcrqdSbAvabqbLMxJnE, built by `/mnt/work/airaider/airaider-splash/pages/shapeshifters/build.py`.
+
+## Result
+
+- Two pilot splashes drawn 2026-12-27, waiting for the designer: the Nordic beekeeper (bear behind him) and the Nordic lord (his stag in the mirror; moved from the frozen lake to a dressing chamber). Haiku: both forms plain in both, nothing broken; the bear is partly cut off at the right edge.
+- Combat thralls get styles too (point 3142): `sortct.py` and `cthrall-style.json` are the rough sort of the 362 there are (its input `cthrall.json` = the combat thrall rows of E-0564).
+
+## Next
+
+The beekeeper's sheet from his new splash, then one partial merc (Japanese raven suggested), then the rest of the texts.
