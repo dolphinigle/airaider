@@ -6343,3 +6343,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3193. **The Plains' moving draft is good (2026-12-28, the designer).** "plains looks good." (E-0700 round 36, `whole-plains8` in three layers). Full size is the next step, on the designer's go.
 
 3194. **The Wasteland is dark: battlefield remnants and ruins (2026-12-28, the designer; takes back 3189's broken-magic land).** "wasteland all looks bad. i think wasteland shouldb e things like battlefield remnants, ruins, etc, so dark and cool vibe." and "like dark souls vibe". So grim and majestic: what a great war left behind, great ruins, muted colours; no glowing magic land.
+
+3197. **The Plains go to full size; the Wasteland is H, the dead cathedral city (2026-12-28, the designer).** "plains go. H is best, we want that concept i think. but the dead knight scale is wrong, pls fix the scales." Everything made by people is held to the size of a person (E-0700 `thingsize.py`, round 38).
+
+3198. **The Wasteland must work at every time of day and in every weather (2026-12-28, the designer).** "also for H do make sure it works with different time of day / weather". So its land is painted in even daylight, with no sun, rays, mist or glow in the picture; its darkness is the colour of its stone and ash, and the game adds sun, night, rain, fog and storm.

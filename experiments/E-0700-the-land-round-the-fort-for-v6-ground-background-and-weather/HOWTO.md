@@ -89,6 +89,9 @@ The link to the designer first; then the README's round, the points word for wor
 | Sky showed between forest and mountains | `gapcheck.py` |
 | Fog as one flat veil (point 3163) | Fog by layer: the fort none, front 0.2, middle 0.6, back 0.86, none in the cut earth |
 | Clouds too low (point 3164) | A cloud stands by its foot, 80 to 210 units from the top |
+| A statue, grave or knight far too large (point 3197); the painter makes small things larger whatever the words say | Clear the front, paint the pieces large on a magenta sheet, set them in small by code (`things.py`), one pass to make them belong, `grew.py` |
+| Sun, rays or mist painted into a dark land (point 3198) | Every land in "plain, even daylight from above, no sun, no rays, no mist, no glow"; its mood is in its materials and its own sky in `LANDS`; then `hours.py` on stills of every hour and weather |
+| A pink tint on stone edges and in small windows | `FLOOR=-99 detint.py` for grey stone, plain `detint.py` where there are flowers |
 | Haiku asked which is prettier | It cannot tell; it only finds faults. The designer's eye decides |
 
 ## What is attached in step 1 (settled for the Mountains)
@@ -97,5 +100,5 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 ## Where the countries stand
 - **Taiga:** done, four seasons and deep ground, all full size.
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
-- **Plains:** draft B (`raw/pics/whole-plains8.png`, point 3188), in the moving scene as Codex layers `PNfront PNmid PNfar`, cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`; "plains looks good" (point 3193). Next: step 4 (4 pictures, $0.29), on the designer's go.
-- **Wasteland:** dark, battlefield remnants and ruins (point 3194; the magic lands D, E, F and the first A, B, C are dropped). G `whole-wasteG1`, H `whole-wasteH3`, I `whole-wasteI2`, J `whole-wasteJ1` shown, waiting for the pick. Then step 3, with a dark sky of its own in `taiga.js`.
+- **Plains:** summer done at full size (`paid-plains-*`, layers `PNfront PNmid PNfar`), waiting on the designer's look. Next: spring, autumn, winter on Codex (step 6), the deep ground (3b). Cut with `FULL=1 FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`.
+- **Wasteland:** H, the dead cathedral city (point 3197): `raw/pics/whole-wasteH13.png`, as Codex layers `WHfront WHmid WHfar` in the scene, cut with `FARLOW=.33 LOW=778 HIGH=.76 TRENCH=1`, then `detint.py`. Waiting on the designer's look; then step 4 (4 pictures, $0.29, ask first).
