@@ -6340,4 +6340,10 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3192. **The new combat thralls' splashes: a pilot of ten (2026-12-28, the designer; E-0707).** "ok pilot 10 from this then." Said to the finished table of 663 and to the question whether the art concepts could start. Ten are taken at random over the nine races, both genders and the four classes; art concept, prompt and picture. The full draw waits for the full art concept table and the designer's yes to it (`tools/art-gate.mjs`).
 
+3193. **The Plains' moving draft is good (2026-12-28, the designer).** "plains looks good." (E-0700 round 36, `whole-plains8` in three layers). Full size is the next step, on the designer's go.
+
+3194. **The Wasteland is dark: battlefield remnants and ruins (2026-12-28, the designer; takes back 3189's broken-magic land).** "wasteland all looks bad. i think wasteland shouldb e things like battlefield remnants, ruins, etc, so dark and cool vibe." and "like dark souls vibe". So grim and majestic: what a great war left behind, great ruins, muted colours; no glowing magic land.
+
 3195. **The ten pilot splashes of the new combat thralls "look ok"; five wolfkin men next (2026-12-28, the designer; E-0707).** "they look ok. draw 5 male wolfkins". A second handful of the pilot, not yet the yes to the full table.
+
+3196. **The ideas of the 52 land events and 18 region events, and the pilot of five with pictures, are fine; the other 65 are written next (2026-12-28, the designer; E-0553, FT-158).** "looks fine", to the page with all of them and the question whether the ideas are good and the pilot's writing and art right. *Claude's:* asked in the same message which look the Wasteland gets (3184), the designer did not say; its ten events go on for the old battlefield, as on the world map (3181). The art table of the other 65 is shown before they are drawn.
