@@ -27,7 +27,7 @@ def folk(b, t, below):   # the few small people painted at the back of a public 
     global G
     if 'G' not in globals():
         q = I.spec_from_file_location('guests', glob.glob(O.H+'/../E-0648-*/rooms.py')[0]); m = I.module_from_spec(q); q.loader.exec_module(m); G = {(x['b'], x['tier'], x['v'] == 'underground'): (x, m) for x in m.load()}
-    if b == 'Garden' or (b, t, below) in (('Tournament Grounds', 3, True), ('Zoo', 1, True), ('Tournament Grounds', 2, False)): return ''   # none there, nor in a small den (the Zoo's burrow put them among the pens): background people are only ever far away, and a garden has no far end
+    if b == 'Garden' or (b, t, below) in (('Tournament Grounds', 3, True), ('Zoo', 1, True), ('Tournament Grounds', 2, False), ('Zoo', 2, False)): return ''   # none there, nor in a small den (the Zoo's burrow put them among the pens): background people are only ever far away, and a garden has no far end
     x, m = G.get((b, t, below), (None, None))
     if b == 'Captive Market' and t < 4: return 'Most pens are empty; in the others, behind the bars, only four or five captives in all sit or stand quietly, small in the picture and only part of the background: nondescript, mature, full-grown men and women between thirty and sixty years old, with plain faces, some human, some green-skinned orcs, some elves; the men are bare-chested in plain brown trousers, the women wear plain brown tunics and trousers.'
     return re.sub(r'(?<!only )((?:three or four|five or six) )', r'only \1', x['guests']).replace('Far back, behind all five,', 'Far at the back,').replace('a small group of spectators sits on the benches', CROWD[t-1]).replace('our people', 'the pale figures in the attached picture').replace('good-looking grown adults between twenty and sixty years old', 'good-looking, mature, full-grown adults between thirty and sixty years old') if x and x['guests'] else ''
@@ -41,7 +41,7 @@ def floor(r):   # which part of the floor stays empty; said once
     p = r['pos']; bare = "where they stand, bare down to the picture's bottom edge"
     if r['open'] == 'gate': return 'Keep the whole floor bare.'
     if r['fk'].startswith('bars'): return f"In front is a narrow strip of bare floor, then a wall across the whole picture with the cell's bars in it, as attached: {r['front']}. The bars are slim, nine or ten across, and run up past the top edge. The four stand behind them, on bare floor; beds and things stand along the back."
-    if r['fk']: return f"Near the front stands {r['front']}, as big as the plain block in the attached picture. Keep the floor before it, behind it and on both sides of it bare: no stool, no box."
+    if r['fk']: return f"Near the front, its foot close to the bottom edge of the picture, stands {r['front']}, as big as the plain block in the attached picture and just where the block is. Keep the floor before it, behind it and on both sides of it bare: no stool, no box."
     if r['wide']: return f"Keep the front of the floor bare from side to side. The plain block shows the focal point's bulk, not its shape: close to us, three quarters of the picture wide, cut off by the {'right' if p[-1] == 'R' else 'left'} edge and the top."
     mark = '' if r['mark'] else " The round marks the focal point's spot, not its size."
     if far_mid(r): return f'Keep the floor on the left and right, {bare}; the middle third is for things.'
@@ -56,7 +56,7 @@ def fore(im, r):   # the front piece in the picture fed, over the people: plain 
     d = ImageDraw.Draw(im); w, h = im.size; ink = (45, 45, 45); y = lambda v: round(O.RY+v*7.2*O.Z)
     if r['fk'].startswith('bars'):
         a, b = [int(v)*w//200 for v in r['fk'].split()[1:]]; f = y(87); d.rectangle([-9, f, w+9, h+9], fill=(205, 205, 205), outline=ink, width=4); [d.rectangle([q, -9, e, f], fill=(165, 165, 165), outline=ink, width=4) for q, e in ((-9, a), (b, w+9))]; [d.rectangle([a+(b-a)*k//10-5, -9, a+(b-a)*k//10+5, f], fill=(120, 120, 120), outline=ink, width=2) for k in range(1, 10)]; d.rectangle([a, f-14, b, f], fill=(120, 120, 120), outline=ink, width=2)
-    else: z = {'s': 26, 'm': 36, 'h': 50, 'w': 84}[r['fz']]; d.rounded_rectangle([w*(50-z/2)/100, y(56), w*(50+z/2)/100, y(91)], 14, fill=(205, 205, 205), outline=ink, width=5)
+    else: z = {'s': 26, 'm': 36, 'h': 50, 'w': 84}[r['fz']]; q = r['where'][min(int(r['fk'][0]), len(r['where']))-1][-1]; c = z/2 if q == 'L' else 100-z/2 if q == 'R' else 50; d.rounded_rectangle([w*(c-z/2)/100, y(56), w*(c+z/2)/100, y(94)], 14, fill=(205, 205, 205), outline=ink, width=5)
 if __name__ == '__main__':
     for a in sys.argv[1:]:
         b, t, *u = re.match(r'(.+) (\d)( below)?$', a).groups(); u = bool(u[0]); r = row(b, int(t), u); s = slug(b, t, u); open(f'{O.H}/prompts/solo-{s}.txt', 'w').write(O.text(r, int(t))); o = f'{O.H}/raw/plan/solo-{s}.png'; O.mark(b, r, int(t), o)
