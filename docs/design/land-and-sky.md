@@ -24,6 +24,8 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 
 ## What to ask OpenAI for
 
+**A 14th land is coming: the Wasteland (pt 3182, FT-158);** nothing of it is drawn yet, and every "13" below becomes 14.
+
 **START HERE: the exact steps, the checks with their numbers, the price and every mistake already made are in [E-0700's HOWTO.md](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) (pt 3167). Every country starts with a demo on Codex. Where the older text below differs, the how-to is right.** Done: the Taiga in four seasons (pts 3161, 3162, 3165). Under way: the Mountains (pt 3171).
 
 **Three strips a country, each in four seasons: far, middle, and the near land with the ground under it as one picture** (pt 3117: both stand still with the fort, so nothing needs them apart). Far and middle are 3:1, the near one 2.4:1 (E-0700 round 14), on flat magenta, with no sky, cloud, mist or falling snow, in even midday light.

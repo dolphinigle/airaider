@@ -79,7 +79,7 @@ Everything is filled in when it opens; one click begins (2925).
 
 - The player clicks the base's spot on the scenario's one map (451, 453). Its land gives one gatherer +10% and another −10%; plains nothing. The spot under the cursor shows both; water can't be picked. v5 picks it by chance only because it has no such screen. 
 - **A spot is already picked** when the map opens; any land may be picked except the factions' towns; it is final, the fort never moves (2908).
-- **The spot also decides which events can come** (2908): by its land (357 of 2,157 events read it, some good, some bad) and by whose country it lies in. The picker shows the country beside the land. Events that read the country are still to write: the list has none, and the map already knows each spot's country (`FACTION_LAND`).
+- **The spot also decides which events can come** (2908): by its land (88 of the final v6 list's events read it, 4 to 10 a land; v5's list had 357 of 2,157; the 14th land, the Wasteland, gets its own, pt 3182) and by whose country it lies in. The picker shows the country beside the land. Events that read the country are still to write: the list has none, and the map already knows each spot's country (`FACTION_LAND`).
 - The map itself: [world-map.artifact.html](world-map.artifact.html).
 
 ### Name and flag
