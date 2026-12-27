@@ -41,5 +41,5 @@ PATHS=[
 ('t2','Under control','t1',0,[('Put a torturer to work in the Torture Room','t3'),('Put a punisher to work in the Whipping Yard','t6'),('Put an overseer to work in the Guard Post','t7'),('Build another room of the Prison','t13'),('Buy locks, irons or lanterns against escapes','t12')]),
 ('t3','Terror','t2',1,[('Serve the Thrall Mess','t8'),('Serve the Discipline Yard','t10'),('Serve the Captive Yard','t11'),('Give a thrall the Terror their next level asks for','t8'),('Let two teach the same thrall','t14')]),
 ('f1','The first gift','m1',0,[('Build the Envoy’s Office','f1'),('Put an envoy to work there','f1'),('Send a people a wagon of gifts','f1'),('Win a quest a people asked you for','f2')]),
-('f2','Friends and enemies','f1',1,[('Get a gift from a people','f3'),('Win a people’s quest with the one kind of person it needs','f7'),('Help one of two peoples who are at odds','f4'),('Find a recruit with a people’s blueprint','f5')])]
+('f2','Friends and enemies','f1',1,[('Get a gift from one of the peoples','f3'),('Win a people’s quest with the one kind of person it needs','f7'),('Help one of two peoples who are at odds','f4'),('Find a recruit with a people’s blueprint','f5')])]
 GONE={'c6':'a second trafficker works like the second recruiter','x6':'the great vault only makes the Warehouse better'}
