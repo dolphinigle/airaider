@@ -18,7 +18,12 @@ The map itself is accepted ([world-map.md](../../docs/design/world-map.md)). Its
 
 A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/`: `book.js` (bookmarks, ten chapters, right page), `map.js` (the map's camera and names), `style.css`. Data and pictures: `python3 mock/assets.py` (the page's pieces), `python3 mock/packs.py [chapter ...]` (one pack of real pictures and texts a chapter, `raw/page/p-*.js`; its head names the sources), then `python3 mock/pack.py` -> `raw/out/`. Checks through the heavy lock: `node look.mjs [map-empire enemies-1 places-303 ...]` (pictures in `raw/look/`; what sticks out, is cut or does not load), `node play.mjs` (presses, filters, page turns, links). Page: https://claude.ai/artifact/KYVw9NSgvai5SxcS8qM4qX (slug `962a6237-f937-48b0-aaab-3a16b77e9caa`; 81 MB, so two calls: the six big packs, then the rest). Round 1's mock: `mock/round1/`.
 
+**The paintings (round 3):** `art.py` writes the attached boards (`raw/ref/`: four accepted screens for the feel, our own enemies, relics, the map) and `prompts/*.txt`; `./draw.sh <a line of jobs.txt>` draws on the Codex subscription, 1672 x 941, about two minutes each, three at once, $0. They stand on the same page under "Painted" (`mock/play/art.js`).
+
 ## Result
+
+**Round 3, four paintings (point 3227), waiting for the designer.** The artist designed all of it: only the content, the idea "an open medieval journal, handmade, well travelled" and the feel of our screens were given. `enemies-1`, `map-1`, `relics-1` are the journal; `enemies-2` is a second idea, an illuminated manuscript with cheeky beasts in its borders (*Claude's*). The book's name is not on them: still open. The mock's layout was not shown to the artist.
+
 
 **Round 2, the whole book (point 3224), waiting for the designer.** *All Claude's:*
 
@@ -34,4 +39,4 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Next
 
-The designer's word on the book and its name; then the artist paints the whole page (Codex, 1672 x 941), one chapter first.
+The designer's word on the four paintings and on the book's name; then the look is settled on one chapter and the others follow it.

@@ -1,3 +1,4 @@
+const START=location.hash;   // before the mock writes its own
 // the book: eleven bookmarks, a chapter on the left page, what was pressed on the right page
 {const D=window.M,$=(s,o=document)=>o.querySelector(s),g=$('#g'),src=k=>`i/${k}.webp`,im=(k,c='')=>`<img src="${src(k)}" alt="" class="${c}">`,pic=(u,c='')=>`<img src="${u}" alt="" class="${c}">`,cap=s=>s[0].toUpperCase()+s.slice(1),num=n=>n.toLocaleString('en-US'),K=()=>window.PK,ui=(k,c='')=>K().ui[k]?pic(K().ui[k],c):'';
 const RC=['#6e6152','#475c2c','#315a7f','#754068','#a06406','#8c1e26'],NO='<span class="no">?</span>',NAMES=['Encyclopedia','Codex','Compendium','Collection'];
@@ -77,6 +78,6 @@ g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disab
 g.addEventListener('pointerover',e=>{if(e.pointerType==='touch')return;const b=e.target.closest('[data-tip]');if(b){const r=g.getBoundingClientRect(),k=1920/r.width,q=b.getBoundingClientRect();tips(b.dataset.tip,[(q.left+q.width/2-r.left)*k-20,(q.bottom-r.top)*k-18])}else if(!W)tips(null)});
 $('#n').addEventListener('click',e=>{const d=e.target.closest('button')?.dataset;if(!d)return;if(d.name)name=+d.name;else some=d.some==='1';frame();if(!d.name)show()});
 addEventListener('keydown',e=>{if(e.key==='Escape')W?W.key():ch==='enemies'&&st().k!=null&&(st().k=null,PG.enemies(),hash());else if(e.key==='ArrowRight')turn(1);else if(e.key==='ArrowLeft')turn(-1)});
-const size=()=>{const w=innerWidth>720?Math.min(document.documentElement.clientWidth,(innerHeight-62)*16/9):document.documentElement.clientWidth;g.style.transform=`scale(${w/1920})`;$('#box').style.cssText=`width:${w}px;height:${w*9/16}px`};addEventListener('resize',size);
+const size=()=>{const w=innerWidth>720?Math.min(document.documentElement.clientWidth,(innerHeight-120)*16/9):document.documentElement.clientWidth;g.style.transform=`scale(${w/1920})`;$('#box').style.cssText=`width:${w}px;height:${w*9/16}px`};addEventListener('resize',size);
 $('#say').textContent='A sample: what is found, the names of our people and who had which trait are made up. The pictures and texts are the game’s.';
-goto(location.hash);frame();size();document.fonts.ready.then(show);addEventListener('hashchange',()=>{if(goto(location.hash)){frame();show()}})}
+goto(location.hash);frame();let on=false;window.openBook=()=>{size();if(!on){on=true;document.fonts.ready.then(show)}};addEventListener('hashchange',()=>{if(on&&goto(location.hash)){frame();show()}})}

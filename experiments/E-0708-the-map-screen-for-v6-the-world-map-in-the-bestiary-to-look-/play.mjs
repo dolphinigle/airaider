@@ -2,7 +2,7 @@
 import { createRequire } from 'module'; const { chromium } = createRequire(process.env.HOME + '/airaider/1/v5/package.json')('playwright');
 const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), p = await b.newPage({ viewport: { width: 1920, height: 1160 } }), er = []; p.on('pageerror', e => er.push(e.message)); p.setDefaultTimeout(9000); let bad = 0;
 const ok = (n, v) => { if (!v) bad++; console.log(v ? 'ok ' : 'BAD', n) }, h = () => p.evaluate(() => location.hash), h2 = () => p.locator('#R h2').first().textContent(), h1 = () => p.locator('#L h1').textContent(), nav = async c => { await p.click(`[data-nav=${c}]`); await p.waitForFunction(c => document.querySelector('#g').dataset.ready === c && document.querySelector(`[data-nav=${c}]`).getAttribute('aria-pressed') === 'true', c) };
-await p.goto('file://' + process.cwd() + '/raw/out/index.html'); await p.waitForSelector('.ft');
+await p.goto('file://' + process.cwd() + '/raw/out/index.html#map'); await p.waitForSelector('.ft');
 ok('opens on the map, nine pennants', await p.locator('.nine button').count() === 9);
 await p.click('.nine button >> nth=2'); await p.waitForTimeout(700); ok('a pennant opens a kingdom', (await p.locator('.ls button').count()) > 1);
 await p.click('.ls button >> nth=0'); await p.waitForTimeout(700); await p.mouse.move(700, 600); await p.mouse.down(); await p.mouse.move(640, 560, { steps: 4 }); await p.mouse.up(); await p.mouse.click(700, 600); await p.waitForTimeout(700); const t = await h2(); ok('drag, then a place: ' + t, t.length > 3);
