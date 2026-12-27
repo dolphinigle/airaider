@@ -5838,4 +5838,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2932. **The report after the week is accepted on one big paper; its title and button in a medieval hand (2026-12-27, the designer, on E-0669's round 8).** "yes it looks good. save it as the concept art for that. but can you stylize the Week 25 so it looks nicer, like a medieval report"; "same for the next week button, it efels out of place". It replaces the sheets of point 2529.
 
+2933. **The rooms with a foreground are laid out in the same rows (2026-12-27, the designer, on the 208 rows).** Verbatim: "ok so for some, i rmb we want to foreground them right? like prison? so i think you can use this system to design those layouts too with foregrounds." The rooms stay those of points 2300, 2431 and 2563: Prison, Tavern, War Room, Apothecary, and the Bathhouse where its tub stands free (tiers 1 and 2). *Claude's:* the piece, its place, its size and who stands behind it, different at each tier.
+
 2934. **The report's title and button (2026-12-27, the designer, on three of each).** "looks good. save and record." No number was named, so *Claude* took the recommended pair, the first tab: title 1 (a scribe's red W with pen flourishes, the rest dark brown) and button 1 (the red carved board of "End the week?", saying "Next Week").
