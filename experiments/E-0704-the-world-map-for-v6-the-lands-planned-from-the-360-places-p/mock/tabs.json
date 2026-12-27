@@ -1,9 +1,21 @@
 [
  {
   "id": "map-3",
-  "name": "Whole map painted",
+  "name": "1 Woodcut",
   "img": "raw/pics/map-3.png",
-  "say": "The first painting of the whole map from the design: all 14 great cities, and 51 of the 223 landmarks. The rest come when each kingdom is painted on its own. The names will be written on top by the game."
+  "say": "The colour woodcut of the title screen. The same plan in all three: 14 great cities and 51 of the 223 landmarks; only the style is different."
+ },
+ {
+  "id": "map-sprite",
+  "name": "2 Sprite style",
+  "img": "raw/pics/map-sprite.png",
+  "say": "The style of the small figures: bold dark outlines, chunky shapes, bright colours. The same plan in all three: 14 great cities and 51 of the 223 landmarks; only the style is different."
+ },
+ {
+  "id": "map-event",
+  "name": "3 Event style",
+  "img": "raw/pics/map-event.png",
+  "say": "The style of the event pictures: fine lines, painted light and shadow. The same plan in all three: 14 great cities and 51 of the 223 landmarks; only the style is different."
  },
  {
   "id": "design",
