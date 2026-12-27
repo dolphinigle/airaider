@@ -43,3 +43,5 @@ PATHS=[
 ('f1','The first gift','m1',0,[('Build the Envoy’s Office','f1'),('Put an envoy to work there','f1'),('Send a people a wagon of gifts','f1'),('Win a quest a people asked you for','f2')]),
 ('f2','Friends and enemies','f1',1,[('Get a gift from one of the peoples','f3'),('Win a people’s quest with the one kind of person it needs','f7'),('Help one of two peoples who are at odds','f4'),('Find a recruit with a people’s blueprint','f5')])]
 GONE={'q6':'the designer: useless','q4':'the designer: obvious','c6':'a second trafficker works like the second recruiter','x6':'the great vault only makes the Warehouse better'}
+# paths whose steps build on one another; all others are done in any order (the designer's example: Well prepared)
+ORDER='q1 q3 q4 q5 s1 p1 p6 n2 e2 b2 b4 i2 m1 r1 c1 c2 t1 f1'.split()

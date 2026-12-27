@@ -5967,3 +5967,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2999. **The goal step "Send two together" goes: it is obvious (2026-12-27, the designer, on E-0696; FT-132).** "the "send two together" is not necessary i think, thats obvious."
 
 3000. **The goal step "Send a squad and still have every need served at home" goes (2026-12-27, the designer, on E-0696; FT-132).** ""send a squad and still have..." is useless, remove". *Claude's:* the path takes the two battle item steps in its place and is called "Well prepared".
+
+3001. **Some goal paths can be done in any order (2026-12-27, the designer, on E-0696; FT-132).** "some can be done in any order, eg well prepared. pls note". *Claude's:* 24 of the 42 say "In any order"; the 18 whose steps build on one another are numbered. A step done early counts in both (2987). **The Quests family is accepted:** "quests good."
