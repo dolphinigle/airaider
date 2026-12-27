@@ -2,10 +2,10 @@
 id: E-0694
 title: "Starting a new company: the first concept pictures, the artist's own ideas"
 date: 2026-12-27
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: What does the artist make of the new-company screens when only the feel of our screens and the player's job are given?
-verdict:
+verdict: "All accepted (point 2954): the title screen, seven steps, the opening story."
 decisions: [D-1103]
 commit:
 ---
@@ -28,8 +28,14 @@ Page: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX. All 15 drew at the firs
 
 **Round 4 (point 2946).** The title screen is `title-print` (picked). The last page redrawn as paper and woodcut, `start-print` (`-2`: the flag blue and gold); a cheap reader found it the one page apart from the set. `flag-paper-3`: emblems, pots and die as woodcuts. The opening story: `intro-misfits`, `intro-paid`, `intro-captain`, texts Claude's.
 
+**Round 5 (point 2952).** `intro-misfits` picked for its style; `-2` has the vaguer text but a redrawn woodcut; `-3` (`join_intro.py`) sets those words under the picked woodcut.
+
+**Round 6 (point 2954).** Name and flag back to `flag-paper-2`. Everything accepted.
+
 ## Verdict
+
+Accepted: `title-print`, `scen-paper-2`, `roll-scene`, `make-scene` (the idea; `mock/` is the interface), `comp-paper-2`, `home-paper`, `flag-paper-2`, `start-print-2`, `intro-misfits-3`. Saved as `docs/img/concept-art/screens/title.jpg` and `start-1` to `start-8`.
 
 ## Next
 
-4B's interface judged, then each screen painted whole.
+Nothing here. The next key screens: concept-art.md section 7.

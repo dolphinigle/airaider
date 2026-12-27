@@ -1,0 +1,18 @@
+"""A drawn room as in the game: the magenta cut out over the game's own land, its people in their places, a front piece back over them.  python3 demo_row.py "Shrine 3" [out folder] [how many people, 2]"""
+import sys, re, glob, pathlib, importlib.util as U; import one_room as O, from_row as F, cast as C, numpy as np; from PIL import Image, ImageFilter
+q = U.spec_from_file_location('opn', glob.glob(O.H + '/../E-0651-*/open.py')[0]); P = U.module_from_spec(q); q.loader.exec_module(P)
+LAND = '/tmp/claude-1000/s/986768924743/scratchpad/f/k/land.webp'
+def magenta(im): a = np.asarray(im.convert('RGB')).astype(int); return (a[..., 0] > 150) & (a[..., 2] > 150) & (a[..., 1] < 110) & (abs(a[..., 0]-a[..., 2]) < 90)
+def front(s, room):   # the lifted picture (<s>-front, all but the front piece magenta) laid on the room: its shape found, moved to fit, the ROOM's own pixels taken
+    f = Image.open(f'{O.H}/raw/pics/{s}-front.png').convert('RGB').resize(room.size, Image.LANCZOS); m = ~magenta(f); g = lambda i: np.asarray(i.convert('L').resize((887, 444))).astype(float); A, B, M = g(room), g(f), m[::2, ::2][:444, :887]; best = min((np.abs(np.roll(np.roll(B, dy, 0), dx, 1)-A)[np.roll(np.roll(M, dy, 0), dx, 1)].mean(), dx, dy) for dx in range(-6, 7) for dy in range(-6, 7)); print(s, 'front moved', best[1]*2, best[2]*2, 'difference', round(best[0], 1), 'covers', round(m.mean(), 3))
+    m = np.roll(np.roll(m, best[2]*2, 0), best[1]*2, 1); a = Image.fromarray((m*255).astype('uint8')).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(.8)); o = room.convert('RGBA'); o.putalpha(a); return o
+def demo(name, out='raw/shots', n=2):
+    b, t, u = re.match(r'(.+) (\d)( below)?$', name).groups(); r = F.row(b, int(t), bool(u)); s = F.slug(b, t, bool(u)); room = Image.open(f'{O.H}/raw/pics/solo-{s}.png').convert('RGB').resize((1774, 887), Image.LANCZOS); im = room.copy()
+    if not r['below'] and magenta(room).mean() > .001:   # lilac crystal underground is no window
+        D = pathlib.Path(O.H)/'raw/open'; (D/'pics/rooms').mkdir(parents=True, exist_ok=True); room.save(D/f'pics/rooms/{s}.png'); P.RAW = D; P.GLASSLESS = (s,); cut, a, l = P.cut(s); print(s, f'see-through {a:.1%}, magenta left {l:.2%}')
+        L = Image.open(LAND).convert('RGB'); k = max(1774/L.width, 887/L.height); L = L.resize((round(L.width*k), round(L.height*k)), Image.LANCZOS); im = L.crop(((L.width-1774)//3, (L.height-887)//2, (L.width-1774)//3+1774, (L.height-887)//2+887)); im.paste(cut, (0, 0), cut); room = im.copy()
+    for (kk, ff), (x, hh, y, l) in sorted(list(zip(F.people(b), r['people']))[:4 if b == 'Prison' else n], key=lambda q: q[1][2]):
+        q, px = C.sprite(kk, ff); z = .9*hh*7.2/(185*px)*O.Z; q = q.resize((round(q.width*z), round(q.height*z)), Image.LANCZOS); q = q.transpose(Image.FLIP_LEFT_RIGHT) if l else q; im.paste(q, (round(O.RX+x*14.4*O.Z-q.width/2), round(O.RY+y*7.2*O.Z-q.height)), q)
+    if r['fk']: f = front('solo-'+s, room); im.paste(f, (0, 0), f)
+    im.save(f'{out}/{s}-demo.webp', quality=92); return s
+if __name__ == '__main__': demo(sys.argv[1], *(sys.argv[2:3] or ['raw/shots']), n=int((sys.argv+['2', '2'])[3]) if len(sys.argv) > 3 else 2)

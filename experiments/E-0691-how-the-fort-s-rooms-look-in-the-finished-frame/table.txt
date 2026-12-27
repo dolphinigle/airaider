@@ -59,14 +59,15 @@ doors: the open gate
 places: 20 mid r; 80 mid l; 8 near r; 92 near l; 31 far r; deco 70 l
 = Guild Hall | the Steward
 - 3 | Stately Guild Hall
-space: A long, stately grey stone hall, its bare floor leading far back to a low stage under tall leaded windows
-big: A high-backed chair of carved oak stands alone on the stage; Iron candle stands line both sides
-say: A high-backed chair of carved oak stands alone on the stage. Iron candle stands line both sides.
+space: a long, stately grey stone hall, its bare floor leading far back to one enormous window
+big: one giant window
+say: One giant leaded window fills the whole far wall from side to side, its stone ribs branching like a tree and rising out of the top of the picture. One long oak table for guests, benches along both its sides, runs down the middle of the hall towards it.
 things: velvet banners, a lectern, a bronze horn
 walls: forest green, stately, with velvet banners
 mood: solemn and stately
 people: in front, on both sides
 clear: 36-64
 round: far
+mark: none
 open: far
 places: 12 near r; 87 near l; 23 far r; 77 far l; 97 far l; deco 4 r

@@ -26,7 +26,7 @@ Events include favorable opportunities and adverse conditions, independently of 
 
 ## FT-004 — Opening story motivating Prestige
 
-**Status:** its concept art is being drawn (D-1103 point 2946): one popup with a picture and a few lines, as in RimWorld; [new-company.md](design/new-company.md), "The opening story" · **Reported:** 2026-11-05
+**Status:** designed, its concept art accepted (D-1103 point 2954); to build in v6: one popup with a picture and a few lines, as in RimWorld; [new-company.md](design/new-company.md), "The opening story" · **Reported:** 2026-11-05
 
 A short opening sequence/story could establish why the company wants Prestige and recognition. Prestige remains the visible v5 goal, but story presentation is deferred to keep v5 focused on its core loop.
 

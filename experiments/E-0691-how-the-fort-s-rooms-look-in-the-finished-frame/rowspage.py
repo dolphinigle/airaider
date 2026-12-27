@@ -17,6 +17,7 @@ def main(out):
         D.append([b, T, g])
     C = collections.Counter(R[b, t]['big'][0][1] for b, t in R); print('sizes', collections.Counter(r['size'] or '-' for r in R.values()), sum(r['top'] for r in R.values())); print('unknown wall colours', bad); print(len(R), C.most_common()); print('underground', len(U), collections.Counter(r['big'][0][1] for r in U.values()).most_common(), collections.Counter(r['size'] or '-' for r in U.values())); print('largest share', max(C.values()), 'same four', [b for b in order if len({R[b, t]['big'][0][1] for t in range(1, 5)}) < 2])
     from PIL import Image; os.makedirs(out + '/p', exist_ok=True)
-    for a, b in (('raw/shots/gate-demo.webp', 'gate-t1'), ('raw/plan/solo-gate-t1.png', 'gate-t1-plan'), ('raw/pics/solo-gate-t1.png', 'gate-t1-raw'), ('raw/shots/guild-hall-demo.webp', 'guild-t3'), ('raw/plan/solo-guild-hall-t3.png', 'guild-t3-plan'), ('raw/pics/solo-guild-hall-t3.png', 'guild-t3-raw')): Image.open(f'{W.H}/{a}').convert('RGB').save(f'{out}/p/{b}.webp', quality=92)
+    import shutil
+    for k in ['guild-hall-t3', 'shrine-t3', 'embassy-t4', 'market-t3', 'port-t1', 'watchtower-t1', 'prison-t2', 'kitchen-t2', 'war-room-t4', 'garden-t4-below']: shutil.copy(f'{W.H}/raw/shots/{k}-demo.webp', f'{out}/p/{k}.webp')
     os.makedirs(out, exist_ok=True); h = open(W.H + '/rowspage.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False)); open(out + '/index.html', 'w').write(h); print(len(h)//1024, 'KB')
 if __name__ == '__main__': main(sys.argv[1])
