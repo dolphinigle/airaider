@@ -15,7 +15,7 @@
 
 - **Nine kingdoms, one a faction.** Each has its name, colour, outline and the middle for its name.
 - **The border is the river**, or the mountains, the coast, or the Great Wall (points 3178, 3181). A kingdom has nothing on the other bank.
-- **44 lands**, each with one biome and what that gives a fort (Pasture +10%, Farm −10%). 12 of them are **great cities, where no fort can stand** (point 3180). The Wasteland (Mine +10%, Farm −10%) is the dead land and the battlefield (point 3181).
+- **44 lands**, each with one biome and what that gives a fort (Pasture +10%, Farm −10%). 12 of them are **great cities, where no fort can stand** (point 3180). The Wasteland (Mine +10%, Farm −10%) is the dead land: battlefields and old ruins (points 3181, 3213).
 - **360 places.** 225 are drawn landmarks, 135 are ordinary ground that suits them. 12 of the landmarks lie at sea and belong to no land, but to a kingdom.
 - **Every place has a point and its own ground** (points 3199, 3202). The point is where the quest menu's line from the fort ends; a fort's own point is that of the place it stands at. The ground is one piece and follows what is painted, in the cities along walls and streets.
 
