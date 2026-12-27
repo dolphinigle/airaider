@@ -9,7 +9,7 @@ R = {
 "Spiral cannon ramp": ("A wide brick ramp winding upwards inside a round tower, narrow slits of light in its thick wall. Iron rails, thick ropes, pulleys and a cannon on wheels.", "torches along the brick wall"),
 "Fort water cistern": ("A dark brick vault on many thick pillars standing in still green water. Buckets on long chains, a wooden walkway and stone arches.", "lanterns mirrored in the green water"),
 "Shark pool": "A deep round pool with an iron railing in a brick hall with an open roof, feeding hooks on ropes above it and long scratches all over its walls. Fish buckets and gnawed bones.",
-"Fort roof": "The flat round roof of a stone fort, with a ring of big black cannons, a tall signal mast and the sea on every side. Battlements, wooden buckets and coloured flags.",
+"Fort roof": "The flat top of a round stone fort: a battlement bends around it in a half circle, a big black cannon in every gap, and behind it only the sea. A tall signal mast, wooden buckets and coloured flags.",
 "Commander's round hall": ("A round stone hall with a chandelier made of a ship's wheel, painted sea battles, and a throne of coral and shells on top of the commander's long table. Swords and blue curtains.", "candles on the ship's wheel chandelier"),
 "Great hole in the wall": "The seaward side of a stone fort, its wall torn open from top to bottom, waves rolling in through the gap. Broken floors, hanging beams, huge claw marks and toppled cannons.",
 }

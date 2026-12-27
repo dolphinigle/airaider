@@ -1,8 +1,8 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Edge of the Abyss": ("A bottomless black chasm that stretches to the horizon, thick red fog boiling up out of it. Jagged black rocks, a broken road and burnt wooden posts at its edge.", "a dim red glow in the fog", "thick red fog"),
+"Edge of the Abyss": ("The edge of a bottomless chasm. Right behind the ground, from the left side to the right side, a huge pitch-black pit opens, red fog boiling up out of it. Jagged black rocks and a road broken off at the edge.", "a dim red glow in the fog", "thick red fog"),
 "Floating rocks": ("Dozens of dark rocks floating at all heights in thick red fog, tied to each other with rusty chains. Dead roots and scraps of old walls hang from them.", "a dim red glow in the fog", "thick red fog"),
-"Floating street": ("A torn-off piece of a burned city, hanging alone in thick red fog: one street with five black, roofless houses. Bent street lamps, broken pipes and hanging roots.", "a dim red glow in the fog", "thick red fog"),
+"Floating street": ("One burned street with five black, roofless houses, breaking off to the left and the right into empty red fog. Other torn-off pieces of the city float far away in the fog, earth and roots hanging down from them. Bent street lamps.", "a dim red glow in the fog", "thick red fog"),
 "Broken bridge": ("A great stone bridge whose middle has broken out, the pieces still floating in thick red fog where they broke off. Stone statues, broken railings and iron lamps.", "a dim red glow in the fog", "thick red fog"),
 "Giant chain": ("A rusty iron chain with links as big as houses, running from jagged black rock up into thick red fog. An iron ring as big as a gate, and smaller chains.", "a dim red glow in the fog", "thick red fog"),
 "Hanging church": ("A burned stone church hanging upside down in thick red fog, its bell tower pointing into the depths. Empty pointed windows, a loose bell and broken roof beams.", "a dim red glow in the fog", "thick red fog"),
