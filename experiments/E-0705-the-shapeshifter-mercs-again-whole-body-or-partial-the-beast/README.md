@@ -34,6 +34,9 @@ The designer, on the page of all 48: "sprites are almost all wrong", "most of th
 
 - **The table of all 48** (the designer: "start with a table denoting how many are full body change, how many partial, how many becomes anthro, and put in a table with their animals and their current splahses"): `groups.py` (animals, what changes) and `concept.json` (groups): men 7 real animals, 7 feral anthros, 7 anthros, 3 partial (the designer's numbers); women 14, 5, 0, 5 (point 3145); two rows become dragons (`rows changed` in concept.json; E-0564 is not changed yet). Claude's proposal, waiting for the designer. No splash is drawn before that ("dont start those splashes").
 
+- **The 29 splashes** (point 3145): `splashes.py` holds the art concepts and joins them with the old prompts (`art-concepts.json`, `prompts/`), without the old genital wording for the men's bulge; `lookat.py ID..` is Haiku's look (`raw/look/`).
+- **The 24 shapeshifter thralls:** concepts in `thralls.py` -> `thralls.json` (people, body, character, animal, type, clothes, restraint, splash). Nothing drawn before the designer's word.
+
 ## Next
 
 The designer on the table; then concepts, one beast-person and one partial merc as the next pilots; then the rest of the texts, and the 24 Beast form thralls.
