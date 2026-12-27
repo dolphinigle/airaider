@@ -116,6 +116,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Factions has three paths (point 3048, the designer):** The first gift (the office, an envoy, which faction, 10 favor), then two side by side: a faction's quest and a conflict's quest; a blueprint, a recruit and a gift received. *Claude's:* the names "Quests for factions" and "Gifts from factions". Now 49 paths, 187 points.
 
+**Factions' stretch goal (point 3049, the designer):** 20, 40, 80, 160, 320, 640, 1,000 favor, seven steps. *Claude's:* its name "Great friends", after Gifts from factions, hard. Now 50 paths, 190 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
