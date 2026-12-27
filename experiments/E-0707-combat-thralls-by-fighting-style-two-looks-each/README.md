@@ -60,6 +60,8 @@ The prompt was corrected after the pilot of ten (the old life opens with A or An
 - Building every prompt before asking caught what reading did not: tails the prompt missed or told twice, two horns on a tyrannosaurus who has none, holy words in 30 names that could draw a cross (now cut from the painter's name only), fairies (now told to be grown).
 - The gate has the full table and refuses to draw until the designer's yes stands in D-1103. Page, second tab: https://claude.ai/artifact/JDXvFhiEU7bAuv5CrVMqy1.
 
+**All 38 wolfkin men (2026-12-28, point 3218).** The 33 not yet drawn, five at once, about 95 seconds each, no failures. Haiku on all 38: no broken limbs, no text, no crosses, nobody childlike; restraints there. Small differences, all left: some shirts and coats hang open that were ordered closed, the dark tunnel is lit by lanterns, one lion fighter has a second wrist cuff. On the page's first tab. Some wolfkin women were already started when the designer said "no just the men pls": the new ones lie in `raw/pics` (blood-1, dark-1, dual-wield-2, fae-2, fire-2, natural-weapons-2), not looked at and not shown. The shooting teacher (`wolfkin-woman~thrall-crossbow-2`) was drawn again; her bracelet still does not show clearly, and she stays as she is.
+
 ## Verdict
 
 The chain fills the missing thralls at the level of the rows that exist. The designer said yes to the pilot pictures (points 3195, 3201); the full art concept table waits for the yes.
@@ -67,7 +69,7 @@ The chain fills the missing thralls at the level of the rows that exist. The des
 ## Next
 
 - **The designer's yes to the 663 art concepts** (the page's second tab). Then put the point and the words in `art-table.json` under `approved`.
-- After the reset (3 January 2027, 10:34): `draw.sh ID` for the 648 not drawn and for `wolfkin-woman~thrall-crossbow-2` (her green bracelet is missing), `look.py`; look at the ones with fairies for childlike faces. About 7% of a Codex week.
+- After the reset (3 January 2027, 10:34): `draw.sh ID` for all not yet in `raw/pics`, `look.py`; look at the ones with fairies for childlike faces. About 7% of a Codex week.
 - Sprite lines for the 663 sheets, written like E-0646's; about 7% more.
 - When the game reads them: join these rows with E-0564's by `styles.json`. The disposition mapping of D-1253 was made for groups of five and is not redone for groups of two.
 - Old rows only, seen on the way and left: gentle giant (Spirit of nature), wild barbarian and berserker (two-handed heavy, men) and berserker (dual wield, women) each stand in four or five races.
