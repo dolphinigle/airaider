@@ -172,3 +172,11 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - `one_room.py` has an `open` field: gate, rail, land or sea. The Gate's row is in `table.txt`; only it is tried so far, the other three are written and untested.
 - First drawing: road and magenta right, but the opening 37% wide under a beam. Second, with the opening's width and height in the words and the leaves folded back: 58% wide, open to the top edge, 0% magenta left after the cut. Kept.
 - The page's sketches show open air, sea or road behind the people where there is no wall.
+
+### Round 12: what lies behind, and the underground rooms (point 2945)
+
+**Same page** (waiting for the designer): 404 rooms, with buttons for above ground or underground, what is behind, the place and the size.
+
+- `layouts.txt` has a `behind` field (out, rooms); `layouts-below.txt` holds the 192 underground rows, written from E-0648's agreed underground concepts; `rows.py` `rows(True)` reads them; `readrows.py` has Haiku read rows for unnatural English and for things standing in the way (about 60 remarks, about 40 taken).
+- **Behind, above ground** (212): opens onto a balcony 31, open balcony 28, halls or corridors 18, windows or glass 64, a wall 55, land 8, the sea 4, the road 4. **Underground** (192): a wall of rock 168, halls or corridors 16, a wide view (lake, chasm, shaft) 8.
+- `one_room.py` has the words for each (`behind()`) and the drawn opening for a balcony (`backdrop()`); only the Gate's is tried. The Smithy's underground rooms are written, its rooms above stay as drawn.
