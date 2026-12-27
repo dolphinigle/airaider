@@ -244,3 +244,10 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **17 drawings:** the Library first, then ten, then six again (`raw/pics/old16/solo-*-first.png`): banners by themselves, a ship and a gate a third of the width, a chasm painted as a wall. New kind `deep` in `behind()`: no back wall, the depth open.
 - **At 200 x 100, `thumb.py`, the room alone:** known at once: Library, Laundry, Gate, Alchemy Lab, the ship; at the second guess: Armory, Museum, Tournament Grounds. **Not known:** Inn (keys not read as an inn), Farm (a pantry), Guard Post (an armory). The white sample bust makes a reader say "throne room".
 - Left: the Farm has a beam in view. **Waiting for the designer.**
+
+### Round 22: it makes sense first (point 2990)
+
+- **Why it went wrong:** the line for every focal point said "huge, bold", and the rows were written to be seen, not to be real. The line now: "The eye goes to it first: its colors are strong and it is clear even in a tiny picture."
+- **Conceived again:** Armory 3 (one red shield over neat racks), Inn 3 (three curtained box beds, a small front desk, the corridor), Tournament Grounds 2 (three targets on legs, two or three arrows each), Farm 1 (a pumpkin field in rows). Each has its own small things now; the old lists had jousting lances and a mead tent.
+- **A sense reader before drawing** (the full prompt; "name anything unnatural, forced, or where nobody would put it") and after it (the picture). At 200 x 100 all four are known at the first guess, the Inn as a guest room.
+- **To do with the other rows:** `signs.txt` still has things made giant; each gets the sense question before the rows are rewritten. **Waiting for the designer.**

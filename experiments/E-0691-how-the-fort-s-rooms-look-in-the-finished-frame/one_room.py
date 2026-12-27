@@ -26,14 +26,14 @@ def floor(r):   # an open gate: the way through stays free; both halves: whose f
     return f'The floor where those six stand, {side}, stays completely empty: no anvil, crate or bucket there. The {part} of the room is for things: {big} and other things stand close around it, out on the floor too, not only along the walls. {size}'
 def text(r, t):   # about 200 words: every requirement once, no reasons, nothing about where the small things go (pt 2984)
     big = r['big'].split('; '); *th, z = r['things'].split(', ') if r['things'] != 'none' else ['']; say = r.get('say') or 'What stands out: '+' and '.join(big)+'.'
-    full = f"The room is full of things that belong there; {', '.join(th)+' and '+z if th else z} are only a few of them." if z else 'Nothing else is in the room.'
-    return f"""Background art for a medieval fantasy game: {r['name']}, a room in {FORT[t]}, with nobody in it. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. Seen straight on, as if the front wall were taken away.
+    full = f"{'The place' if r.get('open') == 'land' else 'The room'} is full of things that belong there; {', '.join(th)+' and '+z if th else z} are only a few of them." if z else 'Nothing else is in the room.'
+    return f"""Background art for a medieval fantasy game: {r['name']}, {'out in the open air at' if r.get('open') == 'land' else 'a room in'} {FORT[t]}, with nobody in it. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. Seen straight on, as if the front wall were taken away.
 
 {r['space'][0].upper()+r['space'][1:]}.
 
-The focal point: {r.get('focal') or say} It is huge, bold and in strong colors, recognizable even in a tiny picture. Everything else is smaller and quieter.
+The focal point: {r.get('focal') or say} The eye goes to it first: its colors are strong and it is clear even in a tiny picture. Everything else is quieter.
 
-{r.get('second', '')}{full} The walls: {r['walls']}. The mood: {r['mood']}.
+{r.get('second', '')}{full} {'' if r['walls'] == 'none' else f'The walls: {r["walls"]}. '}The mood: {r['mood']}.
 
 {' '.join(x for x in (behind(r), doors(r), SIDES if r.get('open') not in ('gate', 'sea') and not str(r.get('fk', '')).startswith('bars') else '') if x)} One storey, clearly lit{'' if r.get('below') or o_wall(r) else ', no ceiling, roof or beams in view'}.
 
@@ -44,14 +44,14 @@ Style: {T.STYLES['sprite'][2]}
 No text, letters or numbers{'' if re.search('flag|banner|pennant', say+r['walls']+r['things']) else ', no banners, flags or coats of arms'}.
 """
 # what lies behind the people: closed (a back wall), gate (one huge opening and the road), rail (a balcony, open past a railing), land (the Farm, the Pasture), sea (the Port, painted).  open rooms have NO wall behind them, in the words and in the picture fed
-SIDES = 'No walls at the left and right: the room runs on past both edges.'
+SIDES = 'No walls at the left and right: it runs on past both edges.'
 def o_wall(r): return r.get('open') in (None, '', 'glass', 'far')   # these say it with their back wall
 def behind(r):
     o = r.get('open'); m = 'flat magenta, #FF00FF'
     if o == 'gate': return f'No back wall: the gateway is three quarters of the picture wide and open past the top edge, like the magenta in the attached picture. Behind it paint only a short stretch of road; everything above the road is {m}.'
     if o == 'rail': return f'No back wall, only a railing. Everything beyond it is {m}, up to the top edge.'
     if o == 'out': return f'The back is wide open: the floor runs out onto a balcony with a railing. Everything beyond the railing is {m}, up to the top edge.'
-    if o == 'rooms': return 'The back opens onto more of the same building, lamplit and running far back, a little paler than the room. All of it is indoors.'
+    if o == 'rooms': return 'Through an opening at the back more of the same building is seen, lamplit and running far back, a little paler. All of it is indoors.'
     if o == 'land': return f'No back wall: the ground runs on behind, as far up as in the attached picture. Everything above it is {m}.'
     if o == 'deep': return 'It lies deep underground, lit by lamps and fires. No back wall: beyond the edge the depth is wide open, and its far rock side is small, pale and far away.'
     if o == 'sea': return 'No back wall: the sea and the sky beyond are painted, bright and beautiful.'
