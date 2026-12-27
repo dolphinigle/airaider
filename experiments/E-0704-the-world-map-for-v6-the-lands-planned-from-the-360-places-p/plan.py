@@ -13,27 +13,27 @@ def noise(scale, seed):
         g = nd.gaussian_filter(r.standard_normal((H + 80, W + 80)), scale * S / 2 ** k)[40:-40, 40:-40]; n = n + a * g / g.std(); a *= .5
     return n / 1.6
 n0, n1, wx, wy = noise(9, int(sys.argv[2]) if len(sys.argv) > 2 else 23), noise(3.5, 11), noise(4, 12), noise(4, 13)
-# land: one continent, clear of the four corners, with a bay in the south for the Isles
-f = 1.04 - (np.abs(xx - 79) / 70) ** 3 - (np.abs(yy - 44) / 38) ** 3 + n1 * .1 + n0 * .17 * np.clip(np.maximum(np.abs(xx - 79) / 70, np.abs(yy - 44) / 38) * 2 - .8, 0, 1)
-for cx, cy in ((0, 0), (160, 0), (0, 90), (160, 90)): f -= 1.6 * np.clip(1.25 - np.hypot((xx - cx) / 31, (yy - cy) / 23), 0, 1)
+# land: one continent, with a bay in the south for the Isles
+f = 1.04 - (np.abs(xx - 80) / 73) ** 3.4 - (np.abs(yy - 43.5) / 38.5) ** 3.4 + n1 * .1 + n0 * .17 * np.clip(np.maximum(np.abs(xx - 80) / 73, np.abs(yy - 43.5) / 38.5) * 2 - .8, 0, 1)
+for cx, cy in ((0, 0), (160, 0), (0, 90), (160, 90)): f -= 1.2 * np.clip(1.1 - np.hypot((xx - cx) / 21, (yy - cy) / 15), 0, 1)
 f -= 1.1 * np.exp(-(((xx - 88) / 17) ** 2 + ((yy - 85) / 6.5) ** 2))           # the Isles' bay
 f -= .75 * np.exp(-(((xx - 101) / 4.5) ** 2 + ((yy - 6) / 7) ** 2))                # the iceberg bay
 f -= .6 * np.exp(-(((xx - 149) / 7) ** 2 + ((yy - 43) / 4) ** 2))                # the sunken city's bay
-for x, y, a, b, h in ((12, 39, 12, 2.6, 1.3), (150, 57, 13, 2.4, 1.3), (47, 82, 5, 6, .9), (72, 5, 4, 7, .9)): f -= h * np.exp(-(((xx - x - wx * 1.2) / a) ** 2 + ((yy - y - wy) / b) ** 2))   # gulfs
+for x, y, a, b, h in ((12, 39, 12, 2.6, 1.3), (150, 57, 13, 2.4, 1.3), (46, 82, 4, 8, 1.2), (72, 4, 3.4, 8, 1.2), (131, 82, 4, 7, 1.1), (118, 4, 4, 6, 1.0), (156, 27, 8, 2.6, 1.0)): f -= h * np.exp(-(((xx - x - wx * 1.2) / a) ** 2 + ((yy - y - wy) / b) ** 2))   # gulfs
 land = f > 0
 lab, n = nd.label(land); big = np.argmax(np.bincount(lab.ravel())[1:]) + 1; land = nd.binary_fill_holes(lab == big)
 isle = np.zeros_like(land)
 for x, y, a, b in ISLES: isle |= ((xx - x) / a) ** 2 + ((yy - y) / b) ** 2 + n1 * .18 < 1
 land &= ~nd.binary_dilation(isle, iterations=5)
 lakes = np.zeros_like(land)
-for x, y, a, b in ((114, 53, 4.6, 2.7), (124, 54, 2.2, 1.5), (39, 53, 2.2, 1.3), (110, 22, 2.0, 1.2), (71, 36, 1.9, 1.2), (97, 53, 1.6, 1.1), (62, 74, 1.6, 1.0)): lakes |= ((xx - x) / a) ** 2 + ((yy - y) / b) ** 2 + n1 * .2 < 1
+for x, y, a, b in ((114, 53, 4.6, 2.7), (124, 54, 2.2, 1.5), (39, 53, 2.2, 1.3), (110, 22, 2.0, 1.2), (71, 36, 1.9, 1.2), (62, 74, 1.6, 1.0)): lakes |= ((xx - x) / a) ** 2 + ((yy - y) / b) ** 2 + n1 * .2 < 1
 lakes &= land; ground = land & ~lakes
 if 'shape' in sys.argv:
     for y in range(4, H, 12): print(''.join('~' if lakes[y, x] else '#' if land[y, x] else 'o' if isle[y, x] else '.' for x in range(2, W, 6)))
     sys.exit()
 # the lands: a warped power diagram whose sizes follow the number of places
 k = len(LANDS); X = xx + wx * 1.5; Y = yy + wy * 1.5; idx = np.flatnonzero(ground.ravel()); P = np.stack([X.ravel()[idx], Y.ravel()[idx]], 1)
-C = np.array([l['at'] for l in LANDS]); own = [len(l['places']) * (.62 if l['key'] == 'oldcity' else 1.35 if l['key'] in {h[0] for h in HOMES.values()} else 1) + (3 if l['key'] in {h[0] for h in HOMES.values()} else 0) for l in LANDS]
+C = np.array([l['at'] for l in LANDS]); BIG = 3.4; own = [sum(BIG if q in MARKS else 1 for q in l['places']) + sum(h[3] ** 2 * .75 for h in HOMES.values() if h[0] == l['key']) for l in LANDS]
 want = np.array(own) / sum(own) * len(idx); w = np.zeros(k); D = ((P[:, None] - C[None]) ** 2).sum(2)
 for it in range(240):
     a = np.argmin(D - w, 1); got = np.bincount(a, minlength=k); w += 14 * np.clip((want - got) / want, -1, 1) * (1 if it < 150 else .3)
@@ -60,21 +60,24 @@ for i, l in enumerate(LANDS):
         d = np.hypot(m[:, 1] / S - x, m[:, 0] / S - y); s = m[np.argmin(d + 9 * (dsea[m[:, 0], m[:, 1]] < r * .8))] / S; homes[o] = (float(s[1]), float(s[0]), r)
         c = np.hypot(m[:, 1] / S - s[1], m[:, 0] / S - s[0]) < r; ids[m[c, 0], m[c, 1]] = 1000 + list(HOMES).index(o); m = m[~c]
     if l['key'] == 'isles': m = m[~isle[m[:, 0], m[:, 1]]]
-    pl = [q for q in l['places'] if q != 327]; n = len(pl); Q = m[:: max(1, len(m) // 1500)].astype(float); best = -1
+    pl = [q for q in l['places'] if q != 327]; n = len(pl); cap = np.array([BIG if q in MARKS else 1. for q in pl]); Q = m[:: max(1, len(m) // 1500)].astype(float); best = -1
     for go in range(6):
         c = Q[rng.choice(len(Q), n, replace=False)]; ww = np.zeros(n)
         for it in range(70):
-            a = np.argmin(((Q[:, None] - c[None]) ** 2).sum(2) - ww, 1); g = np.bincount(a, minlength=n); ww += 9 * (len(Q) / n - g) / (len(Q) / n) * S
+            a = np.argmin(((Q[:, None] - c[None]) ** 2).sum(2) - ww, 1); g = np.bincount(a, minlength=n); want1 = cap / cap.sum() * len(Q); ww += 9 * np.clip((want1 - g) / want1, -1.5, 1) * S * cap ** .5
             for j in range(n):
                 if g[j]: c[j] = Q[a == j].mean(0)
                 else: c[j] = Q[rng.integers(len(Q))]; ww[j] = 0
-        if g.min() > best: best, bc, bw = g.min(), c.copy(), ww.copy()
-        if best > .6 * len(Q) / n: break
+        sc = (g / want1).min()
+        if sc > best: best, bc, bw = sc, c.copy(), ww.copy()
+        if best > .7: break
     c, ww = bc, bw
     a = np.argmin(((m[:, None].astype(float) - c[None]) ** 2).sum(2) - ww, 1)
     mid = np.array([m[a == j][np.argmin(((m[a == j] - m[a == j].mean(0)) ** 2).sum(1))] if (a == j).any() else c[j] for j in range(n)]).astype(int)
     ds = np.array([dsea[m[a == j, 0], m[a == j, 1]].min() if (a == j).any() else 9 for j in range(n)])
-    cost = np.array([[min(ds[j], 9) if p in wet else 1.2 * (ds[j] < 1) for j in range(n)] for p in pl]) + rng.random((n, n)) * .5
+    for j in range(n):                                          # a landmark stands at the roomiest point of its plot
+        if cap[j] > 1: k0 = a == j; t = np.zeros((H, W), bool); t[m[k0, 0], m[k0, 1]] = 1; dd = nd.distance_transform_edt(t); mid[j] = np.unravel_index(np.argmax(dd), dd.shape)
+    cost = np.array([[min(ds[j], 9) if p in wet else 1.2 * (ds[j] < 1) for j in range(n)] for p in pl]) + 99. * np.array([[(p in MARKS) != (cap[j] > 1) for j in range(n)] for p in pl]) + rng.random((n, n)) * .5
     for p, j in zip(*linear_sum_assignment(cost)): pid = pl[p]; ids[m[a == j, 0], m[a == j, 1]] = pid + 1; spots[pid] = (float(mid[j][1] / S), float(mid[j][0] / S))
 spots[327] = (83.5, 81.5)
 for p, (x, y, r) in SEA.items(): ids[(np.hypot(xx - x, yy - y) < r) & (area < 0) | (np.hypot(xx - x, yy - y) < r) & isle] = p + 1; spots[p] = (x, y)
@@ -86,6 +89,14 @@ for q, wd in enumerate(WORLDS):
         a = np.argmin(((m[:, None] - c[None]) ** 2).sum(2), 1); c = np.array([m[a == j].mean(0) if (a == j).any() else c[j] for j in range(n)])
     for j, p in enumerate(wd['places']): ids[m[a == j, 0], m[a == j, 1]] = p + 1; spots[p] = (float(c[j][1] / S), float(c[j][0] / S))
 assert len(spots) == 360, len(spots)
+# landmarks keep clear of each other and of the cities: one that is too near changes plots with the freest small place of its own land
+gap = lambda p, at: min([np.hypot(at[0] - v[0], at[1] - v[1]) for q, v in spots.items() if q in MARKS and q != p] + [np.hypot(at[0] - h[0], at[1] - h[1]) - h[2] + 3.3 for h in homes.values()])
+for go in range(2):
+    for l in LANDS:
+        for p in l['places']:
+            if p in MARKS and p not in SEA and gap(p, spots[p]) < 7.6:
+                q = max((q for q in l['places'] if q not in MARKS and q not in SEA and (p not in wet or q in wet)), key=lambda q: gap(p, spots[q]), default=None)
+                if q is not None and gap(p, spots[q]) > gap(p, spots[p]) + .6: a0, b0 = ids == p + 1, ids == q + 1; ids[a0], ids[b0] = q + 1, p + 1; spots[p], spots[q] = spots[q], spots[p]
 RIVERS = [[(66, 44), (60, 50), (63, 57), (69, 63), (73, 70), (80, 77)], [(108, 40), (116, 46), (124, 48), (131, 51), (139, 49), (150, 50)], [(62, 24), (50, 27), (38, 29), (27, 30), (17, 30)], [(43, 40), (40, 47), (38, 53), (30, 58), (22, 62)], [(118, 32), (113, 25), (109, 20), (106, 14), (104, 8)], [(97, 55), (106, 56), (113, 55), (124, 54), (133, 53)]]
 def smooth(p):
     p = np.array(p, float)

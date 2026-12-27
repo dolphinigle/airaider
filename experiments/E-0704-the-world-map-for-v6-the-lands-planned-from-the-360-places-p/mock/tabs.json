@@ -1,2 +1,4 @@
-[{"id":"map","name":"The map","game":true,"img":"raw/pics/map-1.png","say":"Point at any spot to see the place there; point at a city's name to light up its country. The labels are the game's own text, the fort and the four quests are examples."},
- {"id":"plan","name":"The plan it was painted from","img":"raw/plan/plan.png","say":"All 360 places in 32 lands, grouped by what they look like. The words tell the painter what stands where; none of them is in the painting."}]
+[{"id":"map","name":"The map, round 2","game":true,"img":"raw/pics/map-2.png","say":"Point at any spot to see the place there; point at a city's name to light up its kingdom. The labels and borders are the game's own, the fort and the four quests are examples."},
+ {"id":"painting","name":"Only the painting","img":"raw/pics/map-2.png","say":"48 landmarks drawn large, everything else quiet."},
+ {"id":"plan","name":"The plan","img":"raw/plan/plan-borders.png","say":"All 360 places in 31 lands, every land in one of the nine kingdoms. The cream discs are the landmarks."},
+ {"id":"round-1","name":"Round 1","img":"raw/pics/map-1.png","say":"The first painting, with the other worlds in the corners."}]
