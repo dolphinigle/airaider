@@ -1,37 +1,38 @@
 """The lands of v6's world map (D-1103 point 3105). Every one of the 360 places (E-0676 locations.json, by row number) is in exactly one land, by what the place looks like; every land belongs to one of the nine kingdoms (point 3110).
 A row: key | biome | whose country (- nobody's) | x,y of its middle on a 160 x 90 map | the painter's words for the whole land | its places.  Claude's draft."""
 ROWS = """
-jarldom | tundra | jarldom | 88,14 | snow and ice, a cold grey sea with icebergs, dark timber halls | 300-303 305-308 309
-frost | mountains | jarldom | 67,18 | high snowy peaks and glaciers, a palace of blue ice | 21 71 91 101 131 151 161 181 221 351
-wolfkin | taiga | tribes | 46,19 | deep snowy pine forest, mammoths on a frozen plain, hide tents | 340-348 349
-bearwood | taiga | tribes | 31,29 | birch and pine woods, a wide river with beaver dams | 10 11 12 13 18 160 180 206
-greycoast | waterside | tribes | 15,36 | a grey, rainy, rocky coast with wrecks and leaning houses | 53 66 93 123 153 163 173 359
-kingdom | hills | kingdom | 34,50 | green hills, white castles with blue roofs, a clear lake | 330-338 339 86
-cliffs | waterside | kingdom | 21,55 | high white sea cliffs, coves, a lighthouse | 2 3 5 33 83 87 137 9
-farms | plains | kingdom | 49,48 | wheat fields, orchards, hedges and small villages | 16 36 103 106 116 126 146 216 32
-moors | hills | kingdom | 48,36 | bare misty hills with ruined castles, burial mounds and standing stones | 7 30 90 92 97 157 197 205 207 208
-night | forest | tribes | 65,32 | black pine forest and cliffs with a tall black vampire castle, mist | 67 96 98 220 223 225 226 227 228 250 251 229 222 255 88
-dead | plains | jarldom | 84,28 | grey dead fields, a whole city of grey tombs, open graves | 8 95 150 155 156 158 350 354 355 357 358 99 159 152 352 356
-elves | forest | woods | 119,22 | giant old trees with a pale city built in their branches | 280-288 289
-fairy | forest | woods | 104,20 | a bright mossy wood with a silver forest, a swan lake and a glass palace | 80 147 148 215 190 192 195 210 212 213 217 218 240 149 179 219
-dark | forest | woods | 135,31 | dark tangled forest: spider webs, twisted purple trees, one part always burning | 0 17 37 40 50 60 100 110 120 122 128
-peaks | mountains | throne | 67,46 | the highest mountains of the world: a beanstalk into the clouds, monasteries, a mountain with eyes | 1 22 31 61 81 111 121 141 171 191 201 211 241 59
-throne | volcanic | throne | 87,44 | black rock and lava, a gilded palace, dragon skeletons | 260-268 269
-ash | volcanic | throne | 101,49 | a smoking volcano, rivers of lava, ash deserts, burned and melted cities | 41 42 43 44 45 46 47 48 51 52 55 56 57 58 62 252 49 169 259
-gears | hills | empire | 102,34 | hills that are sleeping stone giants, a brass city of gears, a fortress on stone legs | 25 26 27 28 290 291 292 294 295 296 297 298 29 299
-empire | riverlands | empire | 135,49 | misty rock towers along a slow river, red temples, cherry trees, a great wall | 270-278 279
-white | hills | empire | 121,37 | a white hill city of hanging gardens, a castle on a floating rock | 196 198 242 245 246 247 248 119 249 85
-lakes | riverlands | empire | 118,52 | many lakes, rivers and dams, lily pads, a shrine island | 23 73 136 143 183 193 203 199 253 6
-war | plains | kingdom | 58,58 | a trampled plain with a star-shaped fort, a besieged city and a great white cathedral | 35 38 115 117 118 182 185 186 187 188 189 112
-marsh | marsh | horde | 58,70 | green and black swamp with sunken ruins, slime and a hut on chicken legs | 20 65 68 105 170 175 176 177 178 353 109 172 15
-horde | savanna | horde | 34,64 | a sea of yellow grass with felt tents, giant boars and a log fortress with red banners | 310-318 319
-badlands | savanna | horde | 45,73 | dry grass, tar pits, stacks of stones, a wagon ring, tall white banners | 102 104 107 108 114 165 174 194 202 254 209
-thralls | hills | isles | 84,61 | tidy purple gardens, marble palaces and prisons under a round hilltop temple | 70 72 75 76 77 78 166 167 168 39 79 257
-canyon | desert | bazaar | 104,64 | deep red canyons with a city cut in the walls and a giant stone face | 14 74 82 125 127 162 204 214 89
-bazaar | desert | bazaar | 128,64 | golden dunes, a domed oasis city, a colossal stone cat | 230-238 239 256 258
-sands | desert | bazaar | 116,70 | an endless desert: pyramids, a half-buried bronze giant, a white tower into the clouds, a field of green glass | 4 24 34 54 64 84 94 124 144 154 164 184 224 244 69
-jungle | jungle | isles | 74,74 | steaming jungle with stepped golden temples and a waterfall | 130 133 140 142 145 200 321 325 19 129
-isles | waterside | isles | 88,76 | a bright tropical coast and green islands, white domes and stilt houses, ships | 322 326 327 132 134 138 293 139
+jarldom | tundra | jarldom | 89,11 | snow and ice, a cold grey sea with icebergs, dark timber halls | 300-303 305-308 309
+frost | mountains | jarldom | 62,12 | high snowy peaks and glaciers, a palace of blue ice | 21 71 91 101 131 151 161 181 221 351
+wolfkin | taiga | tribes | 33,10 | deep snowy pine forest, mammoths on a frozen plain, hide tents | 340-348 349
+bearwood | taiga | tribes | 24,21 | birch and pine woods, a wide river with beaver dams | 10 11 12 13 18 160 180 206
+greycoast | waterside | tribes | 12,27 | a grey, rainy, rocky coast with wrecks and leaning houses | 53 66 93 123 153 163 173 359
+kingdom | hills | kingdom | 24,45 | green hills, white castles with blue roofs, a clear lake | 330-338 339 86
+cliffs | waterside | kingdom | 10,51 | high white sea cliffs, coves, a lighthouse | 2 3 5 33 83 87 137 9
+farms | plains | kingdom | 43,44 | wheat fields, orchards, hedges and small villages | 16 36 103 106 116 126 146 216 32
+moors | hills | kingdom | 30,35 | bare misty hills with ruined castles, burial mounds and standing stones | 7 30 90 92 97 157 197 205 207 208
+night | forest | tribes | 46,26 | black pine forest and cliffs with a tall black vampire castle, mist | 67 96 98 220 223 225 226 227 228 250 251 229 222 255 88
+dead | plains | jarldom | 78,27 | grey dead fields, a whole city of grey tombs, open graves | 8 95 150 155 156 158 350 354 355 357 358 99 159 152 352 356
+elves | forest | woods | 125,14 | giant old trees with a pale city built in their branches | 280-288 289
+fairy | forest | woods | 105,18 | a bright mossy wood with a silver forest, mushroom rings and a castle in thorns | 80 147 215 190 192 195 210 212 240
+meadows | riverlands | woods | 117,28 | flower meadows and still lakes: a swan lake, a glass palace, flowers as tall as towers | 148 149 179 213 217 218 219
+dark | forest | woods | 143,27 | dark tangled forest: spider webs, twisted purple trees, one part always burning | 0 17 37 40 50 60 100 110 120 122 128
+peaks | mountains | throne | 60,43 | the highest mountains of the world: a beanstalk into the clouds, monasteries, a mountain with eyes | 1 22 31 61 81 111 121 141 171 191 201 211 241 59
+throne | volcanic | throne | 79,41 | black rock and lava, a gilded palace, dragon skeletons | 260-268 269
+ash | volcanic | throne | 97,49 | a smoking volcano, rivers of lava, ash deserts, burned and melted cities | 41 42 43 44 45 46 47 48 51 52 55 56 57 58 62 252 49 169 259
+gears | hills | empire | 110,39 | hills that are sleeping stone giants, a brass city of gears, a fortress on stone legs | 25 26 27 28 290 291 292 294 295 296 297 298 29 299
+empire | riverlands | empire | 144,48 | misty rock towers along a slow river, red temples, cherry trees, a great wall | 270-278 279
+white | hills | empire | 127,36 | a white hill city of hanging gardens, a castle on a floating rock | 196 198 242 245 246 247 248 119 249 85
+lakes | riverlands | empire | 122,54 | many lakes, rivers and dams, lily pads, a shrine island | 23 73 136 143 183 193 203 199 253 6
+war | plains | kingdom | 38,57 | a trampled plain with a star-shaped fort, a besieged city and a great white cathedral | 35 38 115 117 118 182 185 186 187 188 189 112
+marsh | marsh | horde | 49,71 | green and black swamp with sunken ruins, slime and a hut on chicken legs | 20 65 68 105 170 175 176 177 178 353 109 172 15
+horde | savanna | horde | 21,69 | a sea of yellow grass with felt tents, giant boars and a log fortress with red banners | 310-318 319
+badlands | savanna | horde | 34,78 | dry grass, tar pits, stacks of stones, a wagon ring, tall white banners | 102 104 107 108 114 165 174 194 202 254 209
+thralls | hills | isles | 74,61 | tidy purple gardens, marble palaces and prisons under a round hilltop temple | 70 72 75 76 77 78 166 167 168 39 79 257
+canyon | mountains | bazaar | 103,67 | deep red canyons with a city cut in the walls and a giant stone face | 14 74 82 125 127 162 204 214 89
+bazaar | desert | bazaar | 137,69 | golden dunes, a domed oasis city, a colossal stone cat | 230-238 239 256 258
+sands | desert | bazaar | 117,75 | an endless desert: pyramids, a half-buried bronze giant, a white tower into the clouds, a field of green glass | 4 24 34 54 64 84 94 124 144 154 164 184 224 244 69
+jungle | jungle | isles | 68,75 | steaming jungle with stepped golden temples and a waterfall | 130 133 140 142 145 200 321 325 19 129
+isles | waterside | isles | 87,75 | a bright tropical coast and green islands, white domes and stilt houses, ships | 322 326 327 132 134 138 293 139
 """
 # places that stand in the sea: x,y,radius
 SEA = {329: (118, 85, 3.6), 304: (101, 5.5, 3.4), 63: (6, 46, 3.6), 113: (5, 37, 1.7), 243: (6, 57, 1.7), 323: (107, 84, 2.0), 324: (60, 85.5, 1.9), 320: (72, 84.5, 3.8), 328: (100, 82, 1.7), 135: (154, 43, 2.2)}
@@ -60,6 +61,12 @@ HOMES = {  # country: (land, x,y, radius, the painter's line)
  'isles': ('isles', 89, 82.5, 2.2, 'a harbour city of white domes and stilt houses, ships in its bay'),
  'bazaar': ('bazaar', 130, 63, 2.7, 'a domed oasis city of sandstone under silk awnings'),
 }
+# the kingdoms: the middle each grows from, in a 3 x 3 (their homes' compass points), so that each fits one picture
+KING = dict(tribes=(28, 17), jarldom=(78, 14), woods=(127, 18), kingdom=(25, 46), throne=(78, 44), empire=(132, 46), horde=(30, 73), isles=(78, 73), bazaar=(125, 73))
+# short working names, for talking about the lands (Claude's)
+NAME = dict(jarldom='The fjords', frost='The ice mountains', dead='The grave fields', wolfkin='The snowy pines', bearwood='The birch woods', greycoast='The grey coast', night='The black woods', kingdom='The castle hills', cliffs='The white cliffs', farms='The farmlands', moors='The misty moors', war='The war plains', elves='The great trees', fairy='The fairy woods', meadows='The flower lakes', dark='The spider woods', peaks='The high peaks', throne='The gilded mountain', ash='The burning lands', gears='The giants\' hills', empire='The red temples', white='The white hills', lakes='The river lakes', marsh='The slime swamp', horde='The great steppe', badlands='The tar plains', thralls='The purple hills', canyon='The red canyons', bazaar='The oasis dunes', sands='The lost desert', jungle='The jungle', isles='The palm coast')
+# what runs along a border between two kingdoms, so that it reads as a border without a line
+EDGE = {('tribes', 'jarldom'): 'ridge', ('tribes', 'kingdom'): 'river', ('jarldom', 'woods'): 'river', ('jarldom', 'throne'): 'ridge', ('kingdom', 'throne'): 'ridge', ('throne', 'empire'): 'ridge', ('woods', 'empire'): 'river', ('kingdom', 'horde'): 'river', ('isles', 'bazaar'): 'river', ('throne', 'isles'): 'ridge', ('empire', 'bazaar'): 'river', ('throne', 'bazaar'): 'ridge', ('horde', 'isles'): 'river'}
 def nums(s):
     out = []
     for t in s.split():

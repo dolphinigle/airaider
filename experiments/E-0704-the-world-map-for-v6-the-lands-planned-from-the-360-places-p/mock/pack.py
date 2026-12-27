@@ -1,12 +1,12 @@
 """The page: python3 mock/pack.py -> raw/out/index.html + map-*.jpg. Tabs in tabs.json."""
 import base64, json, os, re, io
-from PIL import Image; os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import sys; sys.path.insert(0, '.')
-from areas import LANDS, HOMES
-w = json.load(open('raw/plan/world.json')); fs = open('../../v5/src/engine/data/factions.ts').read(); own = {p: l['owner'] for l in LANDS for p in l['places']} | {int(k): v for k, v in w['seaOwner'].items()}
+from PIL import Image; os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import sys
+sys.path.insert(0, 'round2'); from areas import LANDS, HOMES
+w = json.load(open('round2/world.json')); fs = open('../../v5/src/engine/data/factions.ts').read(); own = {p: l['owner'] for l in LANDS for p in l['places']} | {int(k): v for k, v in w['seaOwner'].items()}
 b64 = lambda b, m: f'data:{m};base64,' + base64.b64encode(b).decode(); 
 # the painter moved some landmarks: their spots on the page follow the painting (found-2.json, read off grid.py's sheets)
 import numpy as np; from areas import MARKS
-found = json.load(open('found-2.json')); A = np.array(Image.open('raw/plan/ids.png')).astype(int); ids = A[..., 0] * 256 + A[..., 1]; yy, xx = np.mgrid[0:360, 0:640] / 4
+found = json.load(open('found-2.json')); A = np.array(Image.open('round2/ids.png')).astype(int); ids = A[..., 0] * 256 + A[..., 1]; yy, xx = np.mgrid[0:360, 0:640] / 4
 circ = lambda x, y, r: np.hypot(xx - x, yy - y) < r
 for k, h in w['homes'].items(): ids[circ(*h['at'])] = 0; h['at'][:2] = found[k]
 for p, (t, _) in MARKS.items():
@@ -25,8 +25,10 @@ P = [dict(n=w['names'][str(i)], d=w['concept'][str(i)], o=own.get(i), x=round(w[
 os.makedirs('raw/out', exist_ok=True); T = json.load(open('mock/tabs.json'))
 for t in T:
     a = Image.open(t['img']).convert('RGB'); n = os.path.basename(t['img']).rsplit('.', 1)[0] + '.jpg'; a.save('raw/out/' + n, quality=92); t['img'] = n
-B = Image.open('raw/plan/borders.png'); o2 = io.BytesIO(); B.save(o2, 'WEBP', quality=85)
+B = Image.open('round2/borders.png'); o2 = io.BytesIO(); B.save(o2, 'WEBP', quality=85)
 FORT = [41, 34.5]
 D = dict(borders=b64(o2.getvalue(), 'image/webp'), ids=b64(o.getvalue(), 'image/png'), factions=F, places=P, tabs=T, fort=FORT, quests=[221, 103, 57, 233])
+DES = json.load(open('raw/plan/design.json')); DES['ids'] = b64(open('raw/plan/ids.png', 'rb').read(), 'image/png')
+D['des'] = DES
 h = open('mock/index.html').read().replace('url(mw.woff2)', 'url(' + b64(open('raw/page/mw.woff2', 'rb').read(), 'font/woff2') + ')').replace('<script src="data.js"></script>', '<script>window.MAP=' + json.dumps(D, ensure_ascii=False).replace('</', '<\\/') + '</script>')
 open('raw/out/index.html', 'w').write(h); print(len(h) >> 10, 'KB', os.listdir('raw/out'))
