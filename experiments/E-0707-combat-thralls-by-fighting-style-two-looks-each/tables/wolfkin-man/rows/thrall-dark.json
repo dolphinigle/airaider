@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Wolfkin shadow baron thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous wolfkin baron who fights with living shadows and treats every opponent with respect.",
+  "personality": "courteous, composed, proud, honourable",
+  "expression": "a calm, level gaze, chin held high, a faint polite smile",
+  "face": "a handsome adult Doberman's face with glossy black fur, a rust-tan muzzle and small rust-tan spots above the eyes, a long straight muzzle with a black nose, tall upright pointed ears, a deep amber right eye and a left eye clouded pale silver, dark plum hair growing out of his crown fur, slicked back neatly between and behind his ears to the nape",
+  "body": "hunk",
+  "bodyText": "hunk furry build, short glossy black fur with a rust-tan furry chest, broad shoulders, firm full pecs, a trim waist, strong arms and long muscular legs, rust-tan fur on his hands, a slim black Doberman's tail",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted ruffled court shirt and high-waisted breeches",
+  "clothes": "a yellowed ivory linen court shirt pulled tight over his chest and upper arms, buttoned to a high collar with a limp ruffle down the front, its long sleeves ending in frayed ruffled cuffs and one shoulder seam neatly mended, close-fitting high-waisted faded-wine wool breeches with two rows of tarnished buttons at the waist and worn shiny knees, scuffed worn-charcoal hide riding boots to just below the knee",
+  "palette": [
+   [
+    "yellowed ivory",
+    "#D8CBA8"
+   ],
+   [
+    "faded wine",
+    "#6A2F3F"
+   ],
+   [
+    "worn charcoal",
+    "#34323C"
+   ]
+  ],
+  "kit": "a slender black lacquered walking cane with a plain rounded dull-silver knob, two small ravens of living black shadow flying out from its tip",
+  "variant": "shadow-raven cane",
+  "disposition": "Captured noble",
+  "before": "A country baron who studied shadow magic in his library",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One plain band of rough dark iron is locked round his left ankle over the boot, its surface smooth all the way round and without any chain.",
+  "jobPiece": "black shadow-raven walking cane",
+  "keepsake": "",
+  "work": "Mage: sends shadow ravens to fetch spell books and politely assists the tower's mages",
+  "mark": "eye: his left eye clouded pale silver"
+ }
+]

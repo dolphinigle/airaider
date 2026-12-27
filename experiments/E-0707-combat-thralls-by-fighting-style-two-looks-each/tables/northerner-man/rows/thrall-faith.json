@@ -1,0 +1,52 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-1",
+  "name": "Nordic shrine-keeper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast Nordic shrine keeper whose deep prayer horn protects everyone who fights beside him.",
+  "personality": "steadfast, devout, calm, protective",
+  "expression": "a calm, level gaze with a firmly closed mouth",
+  "face": "a Nordic face with ruddy fair skin, broad high cheekbones, a strong straight nose and deep-set pale blue eyes under thick platinum brows; platinum hair with shaved sides and one thick braid down the back; a full platinum beard in two short braids, a faded sea-green glass bead on one of them",
+  "body": "bear",
+  "bodyText": "a big, heavy bear build with a broad thick chest, massive shoulders and arms, a solid round belly and strong thighs, ruddy fair skin under thick platinum hair on chest, belly and forearms, bold blue-black knotwork tattooed over the right shoulder and the right side of the chest",
+  "mark": "tattoo: bold blue-black knotwork over the right shoulder and chest",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug driftwood-white sackcloth loincloth with frayed edges, on a wide dull slate-blue cloth waistband with nothing hanging from it, dull slate-blue cloth wraps round the shins, his chest, belly, arms and thighs bare, bare feet",
+  "palette": [
+   [
+    "driftwood white",
+    "#cfc6b4"
+   ],
+   [
+    "dull slate blue",
+    "#56697a"
+   ],
+   [
+    "faded sea green",
+    "#6fa08d"
+   ]
+  ],
+  "kit": "a curved bronze prayer horn, an old shrine relic with a worn, softly gleaming rim",
+  "variant": "bronze prayer horn",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Enduring",
+  "before": "A keeper of a cliff shrine who prayed for sailors",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy dark iron chain runs over his left shoulder, taut across his broad bare chest and under his right arm, a broad flat iron collar sits round his neck, its front smooth and plain all the way round, and a separate rough iron cuff is locked on each thick wrist, the two cuffs not joined.",
+  "jobPiece": "curved bronze prayer horn",
+  "keepsake": "a faded sea-green glass bead in his beard",
+  "work": "Priest: sounds the bronze horn for evening prayer and blesses travellers before long journeys",
+  "lowerGarment": "a snug driftwood-white sackcloth loincloth with frayed edges"
+ }
+]
