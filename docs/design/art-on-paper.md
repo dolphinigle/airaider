@@ -18,11 +18,11 @@ All of them side by side with samples: [Woodcut styles](https://claude.ai/artifa
 
 | Name | Use it for | Style | State |
 |---|---|---|---|
-| **Vivid Woodcut, colour** | Decoration that serves as interface: dividers, the tug of war | A late Gothic book woodcut, hand-coloured | Style picked (point 2892); samples shown |
-| **Vivid Woodcut, sepia** | Plain decoration: empty space, a quiet week, the end of a short list | The same drawing in one light brown ink | Style picked (point 2892); samples shown |
+| **Vivid Woodcut, colour** | Decoration that serves as interface: dividers, the tug of war | A late Gothic book woodcut, hand-coloured | Settled (points 2892, 2895) |
+| **Vivid Woodcut, sepia** | Plain decoration: empty space, a quiet week, the end of a short list | The same drawing in one light brown ink | Settled (points 2892, 2895) |
 | **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a production building's page | The merc card's drawing (point 2892): the rest of this document | Mercs settled; buildings: Farm, Smithy and Embassy have one, 50 to draw (FT-141) |
 | **Wood Carving** | The narrow strip beside a picture or a row | [wood-carvings.md](wood-carvings.md) | Done: 53 buildings, mercs, thralls, captives, relics |
-| **Newspaper Engraving** | The newspaper only | Thin even pen lines, fine parallel shading over everything, a full scene in a thin frame | Done |
+| **Newspaper Engraving** | The newspaper only | Thin even pen lines, fine parallel shading over everything, a full scene in a thin frame | Style settled; many more pictures to draw (FT-147) |
 
 ### Vivid Woodcut
 
@@ -49,11 +49,21 @@ The designer picked it from six medieval styles (E-0690 round 8): "E looks the b
 - **Sepia** ends: "One ink only, a light warm brown, on plain white; no other colour. No words, no letters."
 - **Colour** says "bold carved dark brown outlines" and ends: "filled with a few flat matte inks: brick red, ochre yellow, leaf green, dull blue, a little violet. No gradients, no shine. Plain white ground. No words, no letters."
 
-The research tree, Terror's tug of war, Morale and "Smithy built!" were painted in an earlier woodcut. *Claude's proposal, not settled:* those pictures stay; the game's real pieces are drawn in this style.
+The research tree, Terror's tug of war, Morale and "Smithy built!" were painted in an earlier woodcut. Those pictures stay; the game's real pieces are drawn in this style (point 2895).
 
-### Background Woodcut on a production building
+### Background Woodcut
 
-"for the background ones, we want the style to mimic the one we use for merc cards" (point 2892). The Farm's was already drawn with the merc card's words (E-0675 `prompts/wc-farm.txt`). *Proposed, not settled:* every building gets an animal that belongs there, its things beside it and plants round the edges; samples for the Smithy, Cookhouse and Library in E-0692 (`prompts/bg-*.txt`).
+The style is the merc card's; **the animal is not part of the style, only the subject a merc gets** (point 2895).
+
+- **Line:** a fine old woodcut: clear, confident, even lines.
+- **Paper:** open and airy; most of the sheet is empty, no large filled areas.
+- **Layout:** one large, simple subject at the right, plants in long elegant curves.
+- **Print:** faint, three muted inks mixed over the strokes ("Printing it" below).
+- **Subject:** a merc, thrall or captive has an animal with the thing of their skill; **a production building has the things used there, no animal.**
+
+**Screens of other shapes** (*proposed, not settled*, point 2895): plants on every side are cut off when a sheet gets wider or taller. So a building's drawing grows out of the lower right corner alone and thins out to the left and upwards. It is pinned to that corner at the sheet's full height (`background-size:auto 100%; background-position:100% 100%`): a wider sheet only gets more empty paper, a narrower one loses only empty paper. The merc drawings are square with plants up into the upper left corner; they keep their shape as long as the merc's sheet does. The prompt's layout paragraph (E-0692 `prompts/bg2-*.txt`; the first and the last three are the ones below):
+
+> Everything grows out of the lower right corner: the things are large and simple and stand together at the right, resting on the bottom edge. PLANTS spread from there in long elegant curves, up along the right edge and to the left along the bottom edge, thinner and lower the farther they go, and end before they reach the other corners. The left third and the upper left of the sheet are empty white.
 
 ## Always a woodcut
 

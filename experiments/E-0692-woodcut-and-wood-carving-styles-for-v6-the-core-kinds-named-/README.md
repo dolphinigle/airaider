@@ -24,7 +24,7 @@ The page: https://claude.ai/artifact/Ws4jHruuqTpQtdtw7MKkS1 (slug `f1d681ff-d646
 
 ## Verdict
 
-Open: the designer looks at the samples. To settle: the vivid ones as shown; an animal in every building's background (then the Smithy's old one is redrawn); whether older concept pictures stay as they are.
+"All looks fine to me" (point 2895): the vivid styles are accepted, older concept pictures stay. The animal is only the merc's subject, so the three buildings were drawn again with their things alone and growing from the lower right corner (`prompts/bg2-*`), shown on three sheet shapes beside the old all-round layout. To settle: that layout, and the number of newspaper pictures (FT-147).
 
 ## Next
 
