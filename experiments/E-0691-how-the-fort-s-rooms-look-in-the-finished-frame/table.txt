@@ -44,3 +44,29 @@ people: in front of the forge, on both sides
 round: back
 clear: 35-65
 places: 13 near r; 80 near l; 11 far r; 88 far l; 24 far r; deco 30 r
+= Gate | the guards
+- 1 | Gate
+space: a short passage of upright logs with the road running straight out of its far end
+big: one huge gateway
+say: One huge open gateway is the whole back of the room: two mighty log posts at the far left and far right, going up out of the top of the picture, and between them nothing but the open way. Its plank gates are swung all the way round, flat against the side walls.
+things: none
+walls: mossy logs hung with faded blue cloth
+mood: humble and welcoming
+people: one on each side of the gate
+clear: 36-64
+open: gate
+doors: the open gate
+places: 20 mid r; 80 mid l; 8 near r; 92 near l; 31 far r; deco 70 l
+= Guild Hall | the Steward
+- 3 | Stately Guild Hall
+space: A long, stately grey stone hall, its bare floor leading far back to a low stage under tall leaded windows
+big: A high-backed chair of carved oak stands alone on the stage; Iron candle stands line both sides
+say: A high-backed chair of carved oak stands alone on the stage. Iron candle stands line both sides.
+things: velvet banners, a lectern, a bronze horn
+walls: forest green, stately, with velvet banners
+mood: solemn and stately
+people: in front, on both sides
+clear: 36-64
+round: far
+open: far
+places: 12 near r; 87 near l; 23 far r; 77 far l; 97 far l; deco 4 r

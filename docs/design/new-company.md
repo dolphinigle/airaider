@@ -109,12 +109,19 @@ Everything is filled in when it opens; one click begins (2925).
 
 The designer's first words (2026-11-17): "scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too"
 
+### The opening story (2946)
+
+- **One popup over the fort when the first week opens: a picture and a short text that makes the player want to begin,** as RimWorld's first text does. No sequence, no pages.
+- *Claude's, to be judged:* it is written by hand, one per scenario, with the company's and the companions' names set in, and says what happened to you, what you have left and what you want; no AI. Nobody's face shows on the picture, so it fits whoever was rolled. Three versions are drawn (E-0694 `prompts/intro-*.txt`).
+
 ## For the concept art (next)
 
-- **What to draw:** the whole start: scenario, difficulty, you (roll, or create from scratch), companions, home on the map, name and flag, Begin. First the artist's own ideas (point 2928; drawn, on the page's "Concept art" tab, E-0694, waiting for the designer; one screen or several steps is open), then a mock, then painted whole (concept-art.md; [art-on-paper.md](art-on-paper.md)). Numbers of points need a home that is not a form of plus and minus buttons: "You is LAST, thats going to be hard one to design" (2902).
+- **Steps, then a page to confirm** (point 2941; page tab "Concept art", E-0694): the story and how hard (2A), you by rolling (3B) or from scratch (4B), companions (5A), home (6A), name and flag (7A, Claude's pick: "whichever works"), and last everything looked over with Begin (1B, no dice, a ribbon "Your avatar" on the player's own card, 2943). Picked, not yet accepted as finished; 4B's interface is being worked out as a clickable mock, then each is painted whole ([art-on-paper.md](art-on-paper.md)).
+- **A splash has its own background:** a person always stands in a frame or on a card, never cut out on paper or in the scene (2941).
+- **From scratch, the interface** *(Claude's, to be judged)*: press a skill or an attribute and its levels stand there as stacks of coins, each as tall as its price; press a stack to buy it. What you have is always on one sheet, what can be bought on another with four tabs (skills, body, character, past). `mock/` in E-0694.
 - **Where a roll shows** (2909): one person at a time, everything at once, no covers, a filter for gender and race, its own die; the player may roll fifty times. Accepted cards to start from: the reveal's and Who stays (`opening/`), the unit's page (`merc/`).
 - **People to show:** `/mnt/work/airaider/airaider-splash-v6/keyed/<race>-<gender>/<id>.webp`; the splash is the left part of the sheet (to about 940 of 1,254 pixels), the four faces the right (E-0693 `gather.py` cuts it). Names, skills and archetypes in E-0564 `tables/`; lines in E-0684 `final/`.
-- **The map** is not painted for v6 yet: "World map, whole screen" is on the list too. The home step and it go together.
+- **The world map is a colour woodcut** (2941: "our world map style should be this colored woodchip i think"), as in 6A. It is not painted for v6 yet: "World map, whole screen" is on the list too. The home step and it go together.
 - **The flag's** 100 motifs and 100 emblems: lists and drawings still to do; a few stand-ins are enough for the screen. Method: [flag-art.md](flag-art.md).
 
 ## Open

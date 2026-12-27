@@ -4,13 +4,13 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 53 | 17 | 74 | 8 | 10 | 14 | 176 |
+| 53 | 16 | 75 | 8 | 10 | 14 | 176 |
 
 ## Starting the game
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Later | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options |  | v5 has no art here, only words. Later (pt 2879) | shell.tsx:551 |
+| **To do** | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options |  | v5 has no art here, only words. Being drawn, E-0694 (point 2943) | shell.tsx:551 |
 | **To do** | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin |  | TODO, KEY (pt 2879), NEXT: the system is accepted (pt 2925), docs/design/new-company.md "For the concept art". v5 has only name and difficulty | shell.tsx:579 |
 | **To do** | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers |  | Serves save, load, settings and all small questions (pt 2567) | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
 | Needs none | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty |  | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
@@ -109,7 +109,7 @@
 | **To do** | Battle item for a merc | The items with count, price, what they counter, the new odds |  | 22 items. KEY, with the Arsenal (pt 2879) | Board.tsx:362 |
 | **To do** | Filling a side quest | The window over the board: who or what fits, Send, Sell, Deliver |  | A working mock exists (E-0641). KEY (pt 2879); from the mock | Fetch.tsx:63, 224 |
 | **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
-| **To do** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests |  |  | Map.tsx:154 |
+| **To do** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests; a colour woodcut (point 2941) |  |  | Map.tsx:154 |
 | **To do** | The squad on the map | Small figures walking out and home again |  |  | Map.tsx:208 |
 
 ## During a quest
@@ -155,7 +155,7 @@
 | Done | Week plan | What needs you before the week ends, a fix button each | `screens/end-week-1-busy.jpg` | One screen with "End the week?" (pts 2879, 2899) | WeekPlan.tsx:91 |
 | Done | End the week? | What goes wrong this week, the quest that goes out, next week; or "All is well" | `screens/end-week-1-busy.jpg`, `screens/end-week-2-calm.jpg` | Accepted (pt 2899); playable: https://claude.ai/artifact/7RaaeK46gkiBgN6kbHAYGH | EndWeekConfirm.tsx:61 |
 | Done | End of the week | On one big paper, a company of mercs | `screens/week-1-merc-company.jpg` | Accepted (pts 2932, 2934) | Report.tsx:629 |
-| **Part done** | End of the week with thralls | Terror, Control, side quests | `screens/week-2-thrall-company.jpg` | Accepted, but in the old dark look; to be painted on one big paper like the merc company's (pt 2932), next | Report.tsx:718 |
+| Done | End of the week with thralls | Terror, Control, side quests | `screens/week-2-thrall-company.jpg` | Accepted, on one big paper (pt 2944) | Report.tsx:718 |
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
 | In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
 | Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg`, `screens/paper-2-company-week.jpg`, `screens/paper-3-no-events-week.jpg`, `screens/paper-4-news-popup.jpg` |  | Paper.tsx:38 |
@@ -253,7 +253,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Opening story | Why the company wants a name |  | FT-004; not designed |  |
+| **To do** | Opening story | Why the company wants a name |  | A popup with a picture and a few lines (point 2946); being drawn, E-0694 |  |
 | **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
 | **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |

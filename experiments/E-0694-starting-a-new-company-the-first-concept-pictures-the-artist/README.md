@@ -20,10 +20,16 @@ The designer asked for the artist's own first ideas instead of rough layouts (D-
 
 ## Result
 
-Page: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX. All 15 drew at the first try; four had one figure who could read too young and were mended by an edit (`-2`), checked by a cheap reader. The designer's words: not yet.
+Page: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX. All 15 drew at the first try; four had one figure who could read too young and were mended by an edit (`-2`), checked by a cheap reader. The designer picked 1B (as the last page, without dice), 2A, 3B, 4B (the idea, not its interface), 5A (with more facts), 6A, 7 either (point 2941).
+
+**Round 2.** `start-scene-3` (no dice; the first edit left two), `comp-paper-2` (all facts). 4B as a clickable mock on the real rules: `mock/make.{html,css,js}`, pictures by `mock/assets.py` (72 people, 152 woodcut icons of E-0670, the empty room `make-room`, one coin), put on the page by `page.py`, checked by `look2.mjs`: 1,500 random presses never buy below 0, limits of 3, 3 and 1 hold, eight skills and seven traits fit. Fourteen skills at 160 points run 46 px over the sheet.
+
+**Round 3 (point 2943).** `start-scene-4`: a ribbon "Your avatar" with the crown of the icon set. Three title screens, `title-fort`, `title-folk` (`-2`, `-3`: two figures made older), `title-print`; prompts name the game's name, five choices and the last game on a card.
+
+**Round 4 (point 2946).** The title screen is `title-print` (picked). The last page redrawn as paper and woodcut, `start-print` (`-2`: the flag blue and gold); a cheap reader found it the one page apart from the set. `flag-paper-3`: emblems, pots and die as woodcuts. The opening story: `intro-misfits`, `intro-paid`, `intro-captain`, texts Claude's.
 
 ## Verdict
 
 ## Next
 
-The designer picks; then a mock, then painted whole.
+4B's interface judged, then each screen painted whole.
