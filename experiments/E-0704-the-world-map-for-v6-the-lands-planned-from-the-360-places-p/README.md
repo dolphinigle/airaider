@@ -37,6 +37,8 @@ D-1103 point 3105: v5's way (the lands are planned from the locations first, the
 
 **Round 6, the great cities** (point 3127; round 5's scripts in `round5/`). 14 cities are regions of their own (`CITY`), one round piece each, placed first; their parts stand close together inside (`GAPC`), the ones that can be recognised as landmarks, the others flagged as part of the city. The nine headquarters are places (`SEAT`), the old separate dots are gone. 223 landmarks, two that do not share a city at least 1.4 units apart.
 
+**NEXT (point 3129: the design is good): the concept art, ONE Codex picture of the whole map first**, 1672 x 941, woodcut. To do: (1) a painter's plan from the design with no circles, names or border bands: coast, region colours, rivers, ridges, the 14 cities as roof patches, and a mark for each landmark that the picture can carry (`sheet.py` made round 2's plan with 48; 223 will not fit one 1672-pixel picture at a size one knows, so choose the headquarters, the cities and the biggest, about 50); `sheet.py` and `prompt.py` still read the old names (`HOMES`, `MARKS`) and must take `flags.py` MARK, `SEAT` and `CITY`; (2) `prompt.py map-3`, words from `looks.txt` and `flags.py`; (3) `draw.sh map-3 1672x941 <plan> <start-5-home.jpg>`; (4) a Haiku look (cities, landmarks, no text, no odd figures), then a new tab on the same page. Then the pieces, a kingdom at a time, the Elven Woods first. The page can also get a view with every place's own area outlined (offered, not asked for).
+
 ## Verdict
 
 ## Next
