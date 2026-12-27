@@ -1,14 +1,10 @@
 {
  "about": "The shapeshifter mercs again (D-1103 point 3140). Ids: table-number of E-0564 melee-natural-or-beast-N. 'partial': Claude's pick of twelve; everybody else is 'entire body'. 'beast' of each: real animal or beast-person, varied (point 3145). Four types (the designer, 2026-12-27): partial; full body as real animal, feral anthro (midway: an animal's head, hide and bulk, hunched, runs on all fours and rears up, rags of the merc's clothes) or anthro ('beast-person': upright, in the merc's clothes). Who is which is Claude's pick; whoever is in no list becomes a real animal.",
  "partial": [
-  "northerner-man-2",
   "easterner-woman-1",
   "southerner-woman-2",
-  "orc-man-2",
-  "westerner-man-3",
   "easterner-man-1",
   "westerner-woman-3",
-  "elf-man-3",
   "elf-man-4",
   "easterner-man-3",
   "northerner-woman-4",
@@ -52,10 +48,11 @@
  "beast-person": [
   "southerner-man-1",
   "southerner-man-3",
-  "southerner-man-4",
   "elf-man-1",
   "orc-man-3",
-  "orc-man-4"
+  "orc-man-4",
+  "northerner-man-2",
+  "orc-man-2"
  ],
  "feral anthro": [
   "northerner-man-4",
@@ -65,7 +62,11 @@
   "easterner-woman-3",
   "orc-woman-2",
   "orc-woman-3",
-  "orc-woman-4"
+  "orc-woman-4",
+  "westerner-man-3",
+  "elf-man-3",
+  "southerner-man-4",
+  "westerner-man-1"
  ],
  "rows changed": {
   "westerner-man-2": {
