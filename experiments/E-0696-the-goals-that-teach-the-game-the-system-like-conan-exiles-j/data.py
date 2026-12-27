@@ -4,13 +4,14 @@ FAM=[
 ('q','Quests','The big weekly adventure. Quests bring gold, goods, people and relics. Whoever goes does not work at home that week.'),
 ('s','Side quests','Requests from clients, filled from home while the squad is away. They are how the goods you make become gold.'),
 ('p','Prestige','How famous your company is. You need it for the upgrades of your farms and workshops. As it grows it brings prizes, room for more people, and harder quests with better rewards.'),
-('n','Needs','People eat, drink, wash and rest every week. The better their needs are met, the higher their Morale, and Morale decides how far they can level up.'),
-('e','People','More people do more work and win harder quests. Here you find them, house them and teach them.'),
-('b','The fort','Every building can grow: more places, more goods, better work. Here you learn to build up, down and better.'),
+('n','Morale','Morale decides how far your people can level up. It comes from their needs: every week they eat, drink, wash and rest, and the better you serve them, the higher it gets.'),
+('e','Manpower','Manpower is how many of your people can work at once. A merc takes one, a thrall half. Here you raise it, and find, house and teach the people who fill it.'),
+('b','Buildings','How to build, and how to make a building better: new goods, more places to work, higher tiers.'),
 ('a','Farmland','Food, drink, cloth and medicine. It all starts with the Farm.'),
 ('i','Industry','Wood, stone, iron and everything made from them. It all starts with the Work Yard.'),
 ('m','Gold and the Market','Gold pays wages, buildings and upgrades. The Market sells you more of what you have already made once.'),
-('r','Relics and items','A relic makes the one who holds it stronger. Items change somebody for good. Here you learn to use both.'),
+('r','Relics','A relic makes the one who holds it stronger. Everybody can hold one.'),
+('x','Items','An item is used up on somebody: it heals a wound, teaches a skill, or adds a star. The Warehouse keeps them.'),
 ('c','Captives','People caught on quests. Train them and sell them, make them thralls, or win them over as mercs.'),
 ('t','Thralls','Thralls work without a wage and take half the manpower of a merc. But they must be kept under control.'),
 ('f','Factions','Nine peoples live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.')]
@@ -61,7 +62,8 @@ P=[
 ('n2','Something to drink','Serve drinks in the Taproom.','n1',['Drink'],['Taproom'],[]),
 ('n3','A hot bath','Build the Wash House and serve it.','n2',['Hygiene'],['Wash House'],[]),
 ('n4','The next level','Give somebody the Morale their next level asks for.','n1',['Morale screen','Morale lifts the level limit','Levels and XP'],[],[]),
-('n5','The first winter','Fill the stores, and get through winter with nobody hungry.','n1',['Winter','Four seasons, twelve weeks a year'],[],[]),
+('n15','What is coming','Read the company’s paper, and see what the next weeks bring.','n1',['What is coming',"The company's paper",'Conditions ("This Week")'],[],[]),
+('n5','The first winter','Fill the stores, and get through winter with nobody hungry.','n15',['Winter','Four seasons, twelve weeks a year'],[],[]),
 ('n6','Something better','Serve a second good for the same need, and choose who gets it.','n4',['Serve a need'],[],['Mess Hall: *','Taproom: *','Wash House: *','Laundry: *','Infirmary: *','Common Room: *']),
 ('n13','Served with a smile','Put somebody to work in a building that serves a need.','n4 b4 i10',[],['Mess Hall','Taproom','Wash House','Laundry','Infirmary','Common Room'],[]),
 ('n14','Nothing runs out','End a week with no good running short.','n6 b5',['Short goods: toggles first'],[],[]),
@@ -75,7 +77,7 @@ P=[
 ('e1','The first recruit','Open a recruit on Fortune and let them stay.','e0 p5',['Open up to five at once','Who stays','Dismiss'],[],[]),
 ('e0','The right place','Open somebody’s page and give them the job that fits their best skill.','i1',["A unit's page",'Traits and attributes','Stars limit a skill'],[],[]),
 ('e2','More beds','Build another room of the Dormitory, so that four more people have a bed.','e1',['More beds','A free bed is needed'],['Dormitory'],[]),
-('e10','More people at work','Reach the next step of Prestige that raises your manpower.','e2',['Manpower ("command limit")'],[],[]),
+('e10','More people at work','Reach the next step of Prestige that raises your manpower.','e1',['Manpower ("command limit")'],[],[]),
 ('e3','The Hostel','Build the Hostel. A recruiter there finds somebody new every week.','e0',['Hostel / Inn'],['Hostel'],[]),
 ('e4','Good company','Let two friends work together, or go on a quest together.','e2',['Friends, rivals, lovers, family'],[],[]),
 ('e5','Looking for someone','Put up the Mercs Wanted Sign and find somebody with the skill you need.','e3',['Notices'],['Hostel'],['Hostel: Mercs Wanted Sign','Hostel: Sketched Notice','Hostel: Painted Notice']),
@@ -95,7 +97,6 @@ P=[
 ('b9','Always enough','Tell a building of tier IV how much of each good to keep in store.','b7 b10',['Keep a stock, lower limits, order'],[],[]),
 ('b10','Tier IV','Raise a building to its fourth tier, and pay for its first gold level.','b8 i11 i12 a9',['Gold levels'],[],[]),
 ('b11','Something to look at','Win a decoration and put it up in the fort.','b1 p5',['Decorate the fort','Win decorations'],[],[]),
-('b12','What is coming','Read the company’s paper, and see what the next weeks bring.','b1',['What is coming',"The company's paper",'Conditions ("This Week")'],[],[]),
 
 ('a1','The Farm','Grow vegetables: food for everyone.','p1',[],['Farm'],[]),
 ('a2','The Cookhouse','Raise it to tier II and cook a meal for a Mess Hall of tier II.','a4 i3 b4',['Craft',"A good's card",'Full goods list'],['Cookhouse'],[]),
@@ -130,15 +131,17 @@ P=[
 
 ('r1','The first relic','Build the Relic Room and give somebody a relic.','p5',['Relic Room / Reliquary','Give a relic'],['Relic Room'],[]),
 ('r2','The right hands','Give a worker a relic that helps the building they work in.','r1',['Relics that help a building'],[],[]),
-('r3','The Warehouse','Build the Warehouse, so that less goes bad.','r1',['Warehouse / Treasury','Goods and gold waste away'],['Warehouse'],[]),
 ('r4','The first orb','Use an orb to change what a relic does.','r2',['Orbs on relics'],[],[]),
-('r5','The healing potion','Heal a wound with a healing potion.','r3',['Items','Using an item'],['Warehouse'],[]),
-('r11','A good book','Give somebody a book, and see them get better at a skill.','r5',[],['Warehouse'],[]),
-('r6','Two into one','Raise the Warehouse to tier II, buy the Relic Combining Bench and make one relic out of two.','r3 b4 i7 i9',['Combine two relics'],['Warehouse'],['Warehouse: Relic Combining Bench']),
+('r6','Two into one','Raise the Warehouse to tier II, buy the Relic Combining Bench and make one relic out of two.','r2 x1 b4 i7 i9',['Combine two relics'],['Warehouse'],['Warehouse: Relic Combining Bench']),
 ('r7','Stronger relics','Raise the Relic Room. Every relic in the company grows stronger.','r4 b4',[],['Relic Room'],[]),
-('r8','A new talent','Give somebody a new skill, or one more star.','r11',["Raise a skill's star; add a skill"],[],[]),
-('r9','Spare things','Sell a relic or an item that nobody needs.','r5',['Sell a relic','Sell an item'],[],[]),
-('r10','The great vault','Raise the Warehouse to tier IV and buy the Hundred-Lock Vault, so that even less goes bad.','r6 b10 i14',[],['Warehouse'],['Warehouse: Hundred-Lock Vault']),
+('r8','A spare relic','Sell a relic that nobody needs.','r2',['Sell a relic'],[],[]),
+
+('x1','The Warehouse','Build the Warehouse, so that less goes bad.','r1',['Warehouse / Treasury','Goods and gold waste away'],['Warehouse'],[]),
+('x2','The healing potion','Heal a wound with a healing potion.','x1',['Items','Using an item'],['Warehouse'],[]),
+('x3','A good book','Give somebody a book, and see them get better at a skill.','x2',[],['Warehouse'],[]),
+('x4','A new talent','Give somebody a new skill, or one more star.','x3',["Raise a skill's star; add a skill"],[],[]),
+('x5','A spare item','Sell an item that nobody needs.','x2',['Sell an item'],[],[]),
+('x6','The great vault','Raise the Warehouse to tier IV and buy the Hundred-Lock Vault, so that even less goes bad.','x1 b10 i14',[],['Warehouse'],['Warehouse: Hundred-Lock Vault']),
 
 ('c1','The first captive','Build the Prison and take in your first captive.','p5',['Prison / Dungeon','Capture'],['Prison'],[]),
 ('c2','The Captive Market','Put a trafficker to work and get a captive every week.','c1',['Captive Market / Auction House'],['Captive Market'],[]),
@@ -196,14 +199,15 @@ TIP={
 'e0':'Farm, yard and hunting work is open to everybody. Other jobs need their skill. Stars show how far a skill can grow, traits what helps or hinders.','e1':'Everybody but you gets a wage every week. If somebody does not fit, you can send them away.','e2':'Each tier of the Dormitory allows only so many rooms.',
 'e10':'If more people work than you have manpower for, some must stand idle.','e3':'It needs somebody with Leadership. The better they are, the more stars.','e4':'Friends help each other. Rivals work harder but are unhappier.','e5':'It can also ask for men or women. Later notices make it surer.',
 'e6':'A teacher can only teach up to their own level. A skill far under its limit grows four times as fast.','e8':'','e9':'By a skill of level 20, a five-star skill, or ten years with you.','e7':'',
-'b1':'The Farm and the Pasture stand on the ground. The Quarry and the Dock need a place under it.','b2':'','b5':'A toggle eats goods, so use it when you have plenty.','b6':'Tier II goods need skill 3, tier III skill 6, tier IV skill 10.','b8':'It costs bricks, iron, planks and furniture.','b10':'It costs steel, glass, velvet and rugs.','b12':'It shows raids, winter, and what helps or harms you now.','b9':'','b11':'',
+'b1':'The Farm and the Pasture stand on the ground. The Quarry and the Dock need a place under it.','b2':'','b5':'A toggle eats goods, so use it when you have plenty.','b6':'Tier II goods need skill 3, tier III skill 6, tier IV skill 10.','b8':'It costs bricks, iron, planks and furniture.','b10':'It costs steel, glass, velvet and rugs.','n15':'It shows raids, winter, and what helps or harms you now.','b9':'','b11':'',
 'a1':'The land around your fort helps one kind of gatherer and slows another.','a4':'The animals eat vegetables or grain.','i1':'','i6':'It needs somebody with Spirit.','i8':'It needs somebody with Magic.',
 'm1':'It sells goods you have made once before, and a few plain ones from the start.','m2':'Wages are paid even when you have nothing. Below zero you can buy nothing, and must sell to get out.','m5':'Everything costs double then.',
-'r1':'Thralls can hold one too.','r3':'Goods and gold both waste away a little every week.','r4':'One kind of orb changes what a relic does, a rarer one adds to it.','r5':'','r6':'It is free, once a week, and both old relics are gone.','r8':'Other items trade one strength for another.','r9':'The quickest way out of debt.','r11':'',
+'r1':'Thralls can hold one too.','x1':'Goods and gold both waste away a little every week.','r4':'One kind of orb changes what a relic does, a rarer one adds to it.','x2':'','r6':'It is free, once a week, and both old relics are gone.','x4':'Other items trade one strength for another.','x5':'The quickest way out of debt.','x3':'',
 'c1':'Every captive needs a free pen.','c2':'It needs a merc with Leadership.','c3':'It needs a merc with Intimidation. You can say who is trained first, who is sold after it, and who is left alone.','c5':'','c7':'It needs somebody with Leadership who is good enough.','c4':'',
 't1':'It needs somebody with Intimidation.','t2':'Thralls can do nearly every job, but not guard other thralls or trade in captives.','t3':'It needs a merc with Intimidation.','t5':'At least one merc must go with them.','t6':'It adds to the Control you have.','t7':'It adds to the Control you have.','t8':'It serves with nobody working there. Thralls eat gruel, too.','t12':'',
 'f1':'It needs somebody with Negotiation. When a people likes you well, that fades a little every week.','f3':'This takes many weeks.','f4':'If a people likes you less than nothing, it stays so until you send wagons, and they may come to collect. Allies are easier: helping one pleases both.','f7':'The others hit weakly there, but that one person hits very hard.','f5':''}
 TIP.update({'e4': 'Friends help each other. Rivals work harder but are unhappier. Friends may fall in love.', 'n8': 'Buy Own Comforts in the Dormitory first. These wishes are hard to meet.', 'f1': 'It needs somebody with Negotiation. Each wagon goes to one people. When a people likes you well, that fades a little every week.', 'n11': 'A bed costs a fee, and the worst wound heals first. A wound weakens somebody, and with three they can do nothing but heal.', 't13': 'Each tier of the Prison allows only so many rooms.', 'e5': 'Another notice asks for a people, or for men or women. Later notices make it surer.', 'q8': 'Later you can also rule one kind out.', 't1': 'It needs a merc with Intimidation.', 'c7': 'It needs a merc with Leadership who is good enough.', 't8': 'It serves with nobody working there.', 'b4': 'It costs wood, and stone, clay or hides. The Market sells stone and hides from the start.', 'q4': 'Easy quests take two once five people work for you. Whoever stands in front takes the blows. Magic hits every enemy. Spirit heals and shields.', 'q5': 'A higher Map Room also makes every quest pay better. Somebody with no combat skill still fights, but only half as well.', 'b8': 'Farms and workshops need planks, bricks and iron for it. Other buildings need planks, furniture and rugs.', 'b10': 'Farms and workshops need steel and glass for it. Other buildings need rugs and velvet.', 'i13': 'Halls need them for tier III and IV.', 'i9': 'Farms, workshops and the Gate need them for tier III.', 'i10': 'Halls and workshops need it for tier III.', 'i11': 'Farms and workshops need it for tier IV.', 'i12': 'Farms and workshops need it for tier IV.', 'a9': 'Halls need it for tier IV.', 'f4': 'A quarrel comes about twice a year. If a people likes you less than nothing, it stays so until you send wagons, and they may come to collect. Allies are easier: helping one pleases both.'})
 TIP.update({'p5': 'Your first five-star recruit comes with it. Quests grow harder with your Prestige, not with your people. If they get too hard, hold less Prestige.', 'q4': 'Easy quests take two once five of you are at work. Whoever stands in front takes the blows. Magic hits every enemy. Spirit heals and shields.', 'e6': 'A teacher can only teach up to their own level.', 'e0': 'Farm, yard and hunting work is open to everybody. Other jobs need their skill. Stars show how far a skill can grow, traits what helps or hinders. A skill far under its limit grows four times as fast.', 'e5': 'The Races Wanted Notice asks for a people, or for men or women. Later notices make that one surer.', 'q7': 'An item uses goods from your stores every time. Anybody can carry the first ones, the strongest need their own kind of fighter.', 'b8': 'Workshops cost bricks and iron, the farm and the yards planks and bricks, all others planks and furniture.', 'b10': 'Farms, yards and workshops cost steel and glass, all others rugs and velvet.', 'i13': 'Many big upgrades of the third tier cost rugs.', 'e3': 'It needs somebody with Leadership. The better they are, the more stars. Two people come by themselves a week after it opens.', 'c1': 'The first one comes by themselves a week later. Every captive needs a free pen.', 'f4': 'The paper tells you when two peoples quarrel. If a people likes you less than nothing, it stays so until you send wagons, and they may come to collect. Allies are easier: helping one pleases both.'})
 TIP.update({'p19': 'Every Prestige building has a bonus of its own: the Garden grows with the kinds of goods you make, the Arena with the enemies you beat, the Beast Pens with Morale.', 'p20': 'Most Prestige buildings open a page of it. What you find stays there in every later game.', 'p7': 'It opens the Bestiary’s page of goods.', 'p8': 'It opens the Bestiary’s page of buildings.', 'p10': 'It opens the Bestiary’s page of places.', 'p11': 'It opens the Bestiary’s page of events.', 'p12': 'It opens the Bestiary’s pages of curios and relics.', 'p13': 'It opens the Bestiary’s page of enemies.', 'p14': 'It opens the Bestiary’s page of characters.'})
+TIP.update({'r8': 'A quick way out of debt.', 'x5': 'A quick way out of debt.'})
 TIP={k:v for k,v in TIP.items() if v}

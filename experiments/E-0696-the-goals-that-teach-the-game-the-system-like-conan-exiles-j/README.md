@@ -40,6 +40,8 @@ Round 1, waiting for the designer. **What Conan teaches:** its theme cards teach
 
 The bonuses of the Garden, Guild Hall, Archery Range, Exhibit Room and Arena, and the new path "The Bestiary", follow FT-149 (points 2973 to 2979, ruled in another session the same hour): 140 paths, 240 features. Read the newest points before showing a list like this one.
 
+**Round 7 (point 2986):** the families are named by the designer: Morale (was Needs), Manpower (was People), Relics and Items apart; "The fort" is now Buildings (Claude's name). The paper ("What is coming") stands beside the first winter. Fourteen families, 141 paths.
+
 **Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.
 
 ## Next

@@ -1093,7 +1093,8 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
 - **A menu of its own, and each card explains its subject** (point 2962): what Prestige is and what it is needed for, before any goal.
 - **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
-- Open: the families, their trees, the points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. The ordinary achievements are FT-002, after Early Access.
+- Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Buildings, Farmland, Industry, Gold and the Market, **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
+- Open: the trees, the points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. The ordinary achievements are FT-002, after Early Access.
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 
