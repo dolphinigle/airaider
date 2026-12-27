@@ -26,6 +26,32 @@
   "grip": "right hand"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Door-wide giant isopod, a low broad sea beast with overlapping pale lilac-grey armour plates edged bone white, fourteen hooked black legs, wide-set black eyes.",
+  "idle": "It squats behind its own hunched plates like a shut gate, staring blankly to the right.",
+  "hurt": "It skids backward to the left, hooked legs scraping, as one big back plate splits open.",
+  "torn": "one big back plate split in two, a second plate chipped",
+  "debuffed": "It sags crookedly with its plates gaping apart, half its hooked legs slipping from under it.",
+  "cry": "It rears its front up and raises every plate on its back upright, bristling and menacing.",
+  "windup": "It hunches far back to the left, plates bunched into a tall wall, legs dug in.",
+  "attack": "It rams far forward to the right, stretched out low behind its wall of front plates.",
+  "defeated": "It lies rolled on its back, all its hooked legs curled in over its belly.",
+  "grip": "body"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Adult merman soldier, muscular, in lobster-red shell plate with a two-feelered lobster helmet, carrying a tall blue-black mussel-shell shield and a broad falchion.",
+  "idle": "He stands behind his planted mussel shield, falchion resting across its top, watching the right grimly.",
+  "hurt": "He buckles to one knee behind his tilted shield, teeth gritted, as his shell armour cracks away.",
+  "torn": "lobster breastplate broken off, one shoulder plate shattered, tail-plate skirt cracked half away",
+  "debuffed": "He droops wearily over his shield, armour hanging loose, the helmet's long feelers dangling limp.",
+  "cry": "He hammers the falchion's pommel against his upright shield, bawling an order to hold.",
+  "windup": "He leans back to the left behind his shield, falchion raised high overhead, glaring.",
+  "attack": "He lunges right and hacks the falchion down over the rim of his shield, snarling.",
+  "defeated": "An empty lobster armour lies crumpled on the fallen shield, its helmet rolled aside.",
+  "grip": "right hand"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Ox-sized hermit crab creature living in a huge tilted bronze bell, with two thick blunt claws, stalked black eyes and bristly rust-orange legs.",
   "idle": "It peeks out warily from under the bell's rim, both thick claws resting in front.",
@@ -101,6 +127,32 @@
   "windup": "She squats low, coiled to the left, the anchor swung back between her knees in both hands, snarling.",
   "attack": "She surges up to the right, heaving the anchor high in both hands at full stretch, roaring.",
   "defeated": "She sits slumped against her upright anchor, head hanging and arms slack, worn out.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Towering, massively muscled adult merman with glossy black skin, white eye patches and belly, a long black braid, one bone shoulder guard and a whale-rib greataxe.",
+  "idle": "He slowly drags a whetstone along the edge of his upright greataxe, scowling to the right.",
+  "hurt": "He rocks back one heavy step, growling, as the bone shoulder guard bursts to pieces.",
+  "torn": "bone shoulder guard shattered, war kilt ripped high up one thigh, one shin wrap torn loose",
+  "debuffed": "He sinks onto one knee, breathing hard, the greataxe lying heavy across his thigh.",
+  "cry": "He throws his head back and bellows at the sky, greataxe held upright beside him.",
+  "windup": "He twists far round to the left, the greataxe drawn back high behind his shoulder.",
+  "attack": "He sweeps the greataxe out flat to the right at full reach, his braid flying behind.",
+  "defeated": "He lies face down like a felled tree, the greataxe's snapped shaft beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Tall, curvy adult mermaid with olive-grey skin, bony plates down arms and thighs, black hair in a low knot, broad bronze shoulder plates and a long square-headed warhammer.",
+  "idle": "She buffs the square head of her upright warhammer with her scarf, glowering coldly to the right.",
+  "hurt": "She folds over her dented cuirass, wincing, as bronze strips fly off her skirt.",
+  "torn": "cuirass split down one side, one shoulder plate gone, bronze skirt strips torn away",
+  "debuffed": "She sags against her upright warhammer, cheek on the haft, eyes half shut, scarf slipping off.",
+  "cry": "She points the long warhammer straight out to the right with one arm, coldly commanding.",
+  "windup": "She leans back to the left, the warhammer hauled high over her shoulder, eyes cold.",
+  "attack": "She crashes the warhammer down far to the right, her whole body bent behind it.",
+  "defeated": "She lies toppled stiffly on her side, eyes closed, her split cuirass fallen open over an undershirt.",
   "grip": "both hands"
  },
  {
@@ -182,6 +234,32 @@
   "grip": "both hands"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Muscular adult shark man with a broad-snouted shark head, bronze-grey skin, silver-white fin tips, strong tail and teal sash, carrying a cutlass and a hooked dagger.",
+  "idle": "He twirls the hooked dagger on one finger, cutlass hanging low, sizing up someone to the right.",
+  "hurt": "He reels sideways on one foot, tail whipping out for balance, as his leather baldric snaps.",
+  "torn": "leather baldric snapped, waist sash ripped loose, loincloth torn short",
+  "debuffed": "He sways dizzily, dagger guarding empty air behind him, cutlass tip dragging on the ground.",
+  "cry": "He grips the dagger between his teeth and beckons with his cutlass, daring them closer.",
+  "windup": "He crouches low, twisted to the left, the cutlass drawn back behind his hip.",
+  "attack": "He springs up to the right, the cutlass slashing upward at full reach, jaws wide.",
+  "defeated": "He lies curled on his side, eyes shut, beside a cutlass broken at the hilt.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Waist-high broad shore crab with a mottled green saw-edged shell, orange leg joints, one flat shield-like claw, one slim scissor claw and short-stalked red eyes.",
+  "idle": "It sidles on tiptoe behind its raised flat claw, the slim claw open and waiting.",
+  "hurt": "It tips up steeply onto its left legs, right legs kicking in the air, flat claw chipping.",
+  "torn": "a big chip broken from the flat claw, the shell's edge cracked",
+  "debuffed": "It squats unsteadily, foam dribbling from its mouth, both claws sagging to the ground.",
+  "cry": "It stands tall on the tips of its legs, both mismatched claws spread wide and high.",
+  "windup": "It rocks back to the left behind its flat claw, slim claw cocked high and open.",
+  "attack": "It lunges to the right, the slim claw stretched out far and snipped shut.",
+  "defeated": "It lies flat on its belly, legs splayed limply, both claws dropped in front.",
+  "grip": "body"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Lean mako-shark man, sleek pointed shark head with jutting needle teeth, indigo back, silver belly, sharp back fin, long toothed sawfish-bill sword.",
   "idle": "He paces with a hunched back, running a thumb along the teeth of his raised sword, coldly eager.",
@@ -258,6 +336,32 @@
   "attack": "It springs to the right, all its suckered arms clutching tight in front of its biting beak.",
   "defeated": "It lies in a limp puddle of its own arms, beak pointing up, eyes shut.",
   "grip": "body"
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "Athletic adult shark woman with a matted rust-red mane, jagged protruding teeth, sandy rust-blotched skin, twin back fins and long tail, swinging a barnacled stone on thick rope.",
+  "idle": "She crouches gnawing on her thick rope, the stone weight swinging below, staring hungrily to the right.",
+  "hurt": "She tumbles backward with her legs tangled in her own rope, snarling, her net wrap shredding.",
+  "torn": "net wrap shredded open, breast band frayed but holding, loincloth ripped at one side",
+  "debuffed": "She stoops hugging the heavy stone weight against her belly, panting, her mane hanging over her face.",
+  "cry": "She stretches the rope taut between her teeth and both fists, shrieking through it.",
+  "windup": "She arches back to the left, both hands hauling the roped stone high behind her head.",
+  "attack": "She hurls herself right, slamming the stone down in front of her on its taut rope, howling.",
+  "defeated": "She lies face down in a heap, the rope wound round her wrist, the stone beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Lean adult merman with black-barred silver skin, a tall black hair crest, an underbite of needle teeth, blade-like ear fins, coral war paint and two short barbed harpoons.",
+  "idle": "He crouches on his toes, clicking his two harpoons together, glaring to the right with bared teeth.",
+  "hurt": "He is flung spinning off his feet, limbs flying, shrieking, his loincloth whipping loose at one side.",
+  "torn": "loincloth torn to a short rag still covering him, its black cord frayed",
+  "debuffed": "He slumps forward on bent knees, arms dangling, harpoons trailing, war paint running down his face.",
+  "cry": "He arches his chest forward and shrieks upward, both harpoons flung out wide behind him.",
+  "windup": "He coils low to the left, both harpoons drawn back beside his head, ready to leap.",
+  "attack": "He dives headlong through the air to the right, both harpoons stabbing straight ahead, shrieking.",
+  "defeated": "He lies sprawled on his face, rump in the air, both harpoons stuck upright beside him.",
+  "grip": "one weapon in each hand"
  },
  {
   "id": "berserker-elite-a",
@@ -338,6 +442,32 @@
   "grip": "both hands"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Adult slender angel-shark woman, short wet umber hair, broad flat wing-like fins from shoulder to elbow, weedy green net cape, very wide steel-bowed arbalest.",
+  "idle": "She lies flat on her belly under her net cape, aiming the wide arbalest, unblinking.",
+  "hurt": "She rolls over sideways, clutching the arbalest, her net cape ripping away, teeth gritted.",
+  "torn": "net cape ripped off, bodysuit torn at the waist and hip, one knee pad gone",
+  "debuffed": "She kneels slumped over the arbalest's stock, its wide bow sinking to the ground, eyes half shut.",
+  "cry": "She springs up on one knee and flings her net cape wide open, shouting fiercely.",
+  "windup": "She lies flat on her belly, the arbalest pulled back tight against her shoulder, unblinking.",
+  "attack": "She lies stretched flat, thrusting the arbalest far to the right as its bolt flies out.",
+  "defeated": "She lies face down over her arbalest, its steel bow bare and its string snapped.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Table-wide flat round stingray creature, olive-gold hide with bright blue spots, white rippling edges, raised golden eyes, long whip tail with a venomous barb.",
+  "idle": "It hovers low with rippling edges, its barbed tail swaying high overhead, eyes hooded and cold.",
+  "hurt": "It flips up on its edge, white belly showing, its long tail thrashing in pain.",
+  "torn": "",
+  "debuffed": "It sags low with its edges curled inward, the whip tail trailing limp behind it.",
+  "cry": "It rears its whole front up tall, gill slits flaring and tail lashing, furious.",
+  "windup": "It tilts back to the left, its whip tail coiled high behind it, barb raised, glaring.",
+  "attack": "It lunges to the right, whip tail lashed out over its head, the long barb flying just ahead.",
+  "defeated": "It lies spread flat on the ground, eyes closed, its barbless tail curled limply around it.",
+  "grip": "body"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Pony-sized cone snail, a creature with a tall tapered amber net-patterned shell, rippling cream foot, long tube snout and two tiny stalked eyes.",
   "idle": "It curls its long snout upward, a sharp harpoon tooth sliding slowly out of the tip.",
@@ -413,6 +543,32 @@
   "windup": "She arches far back to the left, cheeks full, the blowpipe at her lips pointing high.",
   "attack": "She lunges to the right, blowing hard through the levelled blowpipe, a striped spine just leaving it.",
   "defeated": "She lies curled on her side under her striped fins, the split blowpipe beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Waist-high crawling sea anemone creature, thick pale peach column on a wide sucker foot, crown of bright green tentacles with swollen purple tips, puckered purple mouth.",
+  "idle": "It creeps along on its wide foot, tentacles reaching and curling in every direction, restless.",
+  "hurt": "Its column squashes sideways and bends to the left, half its tentacles sucked inside, mouth clenched.",
+  "torn": "",
+  "debuffed": "It droops over to one side, its tentacles hanging limp to the ground with shrivelled tips.",
+  "cry": "It swells up tall and fat, every tentacle standing stiffly on end, mouth gaping wide.",
+  "windup": "It bends its column far back to the left, all its tentacles bunched high, tips bulging.",
+  "attack": "It whips its column forward, all tentacles flung out to the right, purple darts flying just ahead.",
+  "defeated": "It has shrunk to a low, wrinkled, tightly closed stump with purple darts scattered around it.",
+  "grip": "body"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Adult curvy spinner-shark woman, bronze skin, white hair in a high swinging ponytail, black-tipped back fin, teal leather vest, lever-worked repeating crossbow.",
+  "idle": "She prowls sideways with the crossbow at her hip, one finger on its lever, scowling.",
+  "hurt": "She ducks behind her raised crossbow, ponytail flying, her vest bursting open at the laces, wincing.",
+  "torn": "vest hanging open over a chest wrap, bolt belt broken, one boot gone",
+  "debuffed": "She sways on bent knees, squinting woozily along her sagging crossbow, one hand on her forehead.",
+  "cry": "She holds the crossbow high overhead and yanks its lever, shouting a sharp challenge.",
+  "windup": "She leans far back to the left, crossbow drawn upright against her shoulder, lever open, scowling.",
+  "attack": "She lunges and thrusts the crossbow out to the right, a white fishbone bolt leaping from it.",
+  "defeated": "She lies curled on her side around her crossbow, eyes closed, fishbone bolts scattered about her.",
   "grip": "both hands"
  },
  {
@@ -494,6 +650,32 @@
   "grip": "right hand"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Adult thick-built mermaid raider with legs, turquoise skin, short curly hot pink hair, fan-shaped ear fins, crossed tan ropes, three-corded bolas with round stones.",
+  "idle": "She knocks two of her bolas stones together, head tilted, sizing up her enemy's shins.",
+  "hurt": "She doubles over, holding her stomach, the ropes across her chest snapping apart, gap teeth clenched.",
+  "torn": "crossed chest ropes snapped, sea-grass kilt ripped short on one side, chest band frayed",
+  "debuffed": "She trudges along with drooping shoulders, dragging her bolas stones on the ground behind her, exhausted.",
+  "cry": "She lifts one knee high and slaps her thigh, yelling a taunt, bolas dangling.",
+  "windup": "She twists far to the left in a crouch, the bolas swung up behind her, glaring fiercely.",
+  "attack": "She lunges low to the right with a backhand throw, the bolas spreading wide just beyond her hand.",
+  "defeated": "She lies on her side, eyes closed, among snapped bolas cords and scattered round stones.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Adult burly wobbegong-shark man, wide flat shark head with a beard of branching skin tassels, thick heavy tail, orange crab-shell breastplate, bronze throwing axes.",
+  "idle": "He combs his tasselled beard with the blade of a bronze axe, growling under his breath.",
+  "hurt": "He stands his ground, chest thrust out as his crab-shell breastplate caves in and shatters, snarling.",
+  "torn": "crab-shell breastplate shattered, hide kilt ripped up one thigh, one forearm band broken",
+  "debuffed": "He wades forward bent and heavy, arms hanging, throwing axes slipping from his belt, panting.",
+  "cry": "He bellows with his head lowered, a throwing axe held out on each side like horns.",
+  "windup": "He twists his bulk to the left, one bronze axe drawn back behind his hip, growling.",
+  "attack": "He hurls himself to the right with a sidearm throw, the bronze axe spinning just beyond his hand.",
+  "defeated": "He lies face down in a heap, tail limp, his axe belt empty beneath him.",
+  "grip": "right hand"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Hulking dull-yellow lemon-shark man, broad short-snouted head, two equal back fins, iron chains round thick forearms, barbed harpoon on a long chain.",
   "idle": "He lets a long harpoon chain run link by link through his fist, glowering pitilessly.",
@@ -569,6 +751,32 @@
   "windup": "She twists far away to the left, a stoppered shell drawn back high behind her, lips pursed.",
   "attack": "She slings the shell sidearm to the right at full stretch, the shell just leaving her fingers.",
   "defeated": "She lies curled up on her side among cracked shells and spilled brew, eyes closed.",
+  "grip": "right hand"
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "Man-long segmented bristle worm creature, rust-red body, pale gold bristles along both sides, glowing green bladders behind the head, four black eyes, hooked jaws.",
+  "idle": "It rears in a slow curve, cradling a glowing green bladder in its bristles, jaws half open.",
+  "hurt": "Its body crumples into tight folds, segments squashed together, bristles snapping off, jaws wrenched open.",
+  "torn": "bristles snapped off along one side, one green bladder split open",
+  "debuffed": "It sags in a limp S shape, head hanging low, its bladders shrunken and dull.",
+  "cry": "It rears up tall with every bristle fanned out wide, gnashing its hooked jaws.",
+  "windup": "It coils its raised body far back to the left, a green bladder gripped in its jaws.",
+  "attack": "It lashes its whole body out to the right, the green bladder flying from its open jaws.",
+  "defeated": "It lies curled in a tight flat spiral, jaws slack, shed bristles strewn around it.",
+  "grip": "body"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Adult big-bellied, muscular sixgill-shark man, blunt round-snouted shark head, long gill slits, red-stained snout cloth, hide apron, net-wrapped green glass floats of red poison.",
+  "idle": "He holds a glass float up to one eye and swirls the red poison inside, spitefully.",
+  "hurt": "He clutches his big jolted belly with both hands, bent over, his hide apron ripping away.",
+  "torn": "hide apron ripped half off, one long glove gone, snout cloth torn loose",
+  "debuffed": "He coughs hard into his snout cloth, hunched over, hugging a glass float to his belly.",
+  "cry": "He shakes a bunch of netted glass floats high over his head, roaring with spite.",
+  "windup": "He leans far back to the left, a netted glass float swung up high behind him, eyes narrowed.",
+  "attack": "He lunges to the right with an underarm throw, the netted glass float just leaving his open hand.",
+  "defeated": "He lies on his back, big belly up, among broken green glass and empty nets.",
   "grip": "right hand"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "body"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Slender adult sharkfolk man with a snake-like frilled-shark head, red-edged gill collar, open black hooded robe and a heavy green bronze handbell.",
+  "idle": "He bows his hooded head close to the bronze handbell, listening solemnly to its hum.",
+  "hurt": "He flails backwards with arms flung wide, the bell swinging wildly and his robe ripping open.",
+  "torn": "one robe sleeve ripped off, the hood torn, the robe's hem in shreds",
+  "debuffed": "He hunches over, clutching his hooded head in pain, the bell dangling from his fingers.",
+  "cry": "He stands stiffly upright and drones a grim psalm, his jaw dropped impossibly wide.",
+  "windup": "He leans far back to the left, bell held high, his free fist cocked behind him.",
+  "attack": "He lunges to the right, bell thrust far out, rapping it hard with his knuckles.",
+  "defeated": "He lies curled on the ground under his robe, the bell toppled beside him.",
+  "grip": "left hand"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Man-high basket star, a sea creature with a small dark red central disc and pale orange arms branching into hundreds of curling ivory tendrils.",
+  "idle": "It stands tall on its branching arms, slowly curling and uncurling its lacy tendrils.",
+  "hurt": "It snaps shut into a tight round basket, broken tendril tips flying off.",
+  "torn": "many ivory tendril tips snapped off, two branching arms broken short",
+  "debuffed": "It sags on bent arms, all its tendrils hanging limply to the ground.",
+  "cry": "It rears up and fans every arm into one enormous, menacing net.",
+  "windup": "It rears back to the left, its net of tendrils drawn high and wide open.",
+  "attack": "It throws itself to the right, its whole net of tendrils clenching shut far in front.",
+  "defeated": "It lies collapsed in a low, tangled heap of broken ivory tendrils.",
+  "grip": "body"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A horse-sized cuttlefish creature, broad oval body with a rippling skirt fin, violet, gold and teal stripes, W-shaped pupils, eight short arms and two long tentacles.",
   "idle": "It hovers upright, skirt fin rippling, slow bands of colour rolling down its skin, staring coldly.",
@@ -725,6 +959,32 @@
   "windup": "She leans far back to the left, conch raised high in both hands, chest swelling with breath.",
   "attack": "She lunges to the right, blowing the conch with all her might, its mouth thrust far forward.",
   "defeated": "She lies face down, half buried in a heap of salt hail, one hand on her conch.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Slender adult sharkfolk woman with smoke-grey skin, knee-length black hair, a curved back fin, a fish-rib collar and a giant squid's ink sac.",
+  "idle": "She slowly kneads the plump ink sac in her arms, watching her enemies with bared teeth.",
+  "hurt": "She doubles over, hugging the ink sac as it squirts, her fish-rib collar snapping apart.",
+  "torn": "fish-rib collar snapped in half, loin drape torn short, chest wrap ripped at one side",
+  "debuffed": "She wobbles blindly with the limp ink sac slumped over her head, ink dripping down her.",
+  "cry": "She hoists the swollen ink sac high above her head, chanting in wild rapture.",
+  "windup": "She arches back to the left, the bulging ink sac lifted high in both hands.",
+  "attack": "She lunges to the right, wringing the ink sac downward as thick black ink bursts out.",
+  "defeated": "She lies face down over the flat, empty ink sac, her long hair spread around her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Mature adult merman with a square grey beard, dark brown skin, mother-of-pearl shoulder scales, a long teal stole and a chest-wide black oyster shell.",
+  "idle": "He peeks sternly into the great oyster shell, holding it open just a crack.",
+  "hurt": "He ducks behind the raised oyster shell as its black rim splinters, gritting his teeth.",
+  "torn": "teal stole ripped in half, loincloth torn short at one side, rope belt frayed",
+  "debuffed": "He strains with buckling knees to hold up the great oyster shell sagging in his arms.",
+  "cry": "He claps the two halves of the oyster shell together overhead, shouting in wrath.",
+  "windup": "He twists away to the left, hugging the closed oyster shell upright against his shoulder.",
+  "attack": "He lunges to the right and throws the great oyster shell wide open at arm's length, shouting.",
+  "defeated": "He lies face down on the ground between two broken halves of the oyster shell.",
   "grip": "both hands"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "right hand"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Muscular adult sharkfolk man with a rounded dusky-grey shark head, spiral blue arm tattoos, tall tail fin, blue half-cape and an ivory fossil tooth.",
+  "idle": "He watches fiercely over his raised fist while a tiny shark made of water circles it.",
+  "hurt": "He skids backward in a low crouch, snarling, his half-cape tearing away and water splashing around him.",
+  "torn": "half-cape torn off the shoulder, tooth-hung belt snapped, loincloth ripped at one side",
+  "debuffed": "He hunches over the fossil tooth, squeezing it desperately as only a thin trickle of water drips out.",
+  "cry": "He bares his teeth and spreads his arms, a huge shark made of water rearing behind him.",
+  "windup": "He coils away to the left, the fossil tooth drawn back high behind his head, glaring fiercely.",
+  "attack": "He lunges far right, thrusting out the fossil tooth, a shark made of water leaping from it.",
+  "defeated": "He lies curled on his side in a puddle, the cracked fossil tooth beside him.",
+  "grip": "right hand"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Voluptuous adult mermaid with an orange-red crown braid, white skin with orange-red patches, billowing veil-like hip fins and a plate-sized gold disc.",
+  "idle": "She tilts the gold disc on her raised fingertips, looking down at her enemies in judgement.",
+  "hurt": "She spins away from the blow, hip fins whirling, gold beads scattering and her skirt tearing.",
+  "torn": "two sheer skirt panels ripped off, one bra strap snapped, gold belt broken",
+  "debuffed": "She stoops over her dull, tarnished disc, rubbing at it anxiously with her palm.",
+  "cry": "She holds the gold disc upright behind her head like a crown, glaring in proud judgement.",
+  "windup": "She leans back to the left, the gold disc drawn up high behind her shoulder.",
+  "attack": "She lunges to the right, thrusting the gold disc out at full reach with a blazing glare.",
+  "defeated": "She lies curled up on her spread hip fins, the dull disc fallen beside her.",
+  "grip": "right hand"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "A giant electric eel, thick as a barrel, smooth dark olive with an orange throat and belly, a broad flat head and tiny eyes.",
   "idle": "It tightens its heavy coils in a tall pile, staring sullenly over the topmost one.",
@@ -884,6 +1170,32 @@
   "grip": "one weapon in each hand"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Huge-chested adult sharkfolk man with a short cone-snouted shark head, blue-grey skin, crescent tail fin, bronze-scale kilt and an axe bladed with green fire.",
+  "idle": "He holds the axe upright and slowly passes his palm through its blade of green fire.",
+  "hurt": "He staggers sideways, roaring, bronze scales flying from his kilt as the axe blade shrinks.",
+  "torn": "round shoulder plate knocked off, chest chain snapped, kilt torn open at one thigh",
+  "debuffed": "He leans wearily on the bare bone haft, only a tiny green flame left at its top.",
+  "cry": "He raises the axe overhead and roars, its blade of green fire towering above him.",
+  "windup": "He twists low to the left, the axe of green fire drawn far back behind him.",
+  "attack": "He surges to the right, ripping the axe of green fire upward from below, roaring.",
+  "defeated": "He lies face down on the ground, slumped over the bare bone haft of his axe.",
+  "grip": "both hands"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Curvy adult mermaid with blunt jaw-length plum hair, scalloped ear fins, salt-crusted shoulders, white mail leotard and stockings, and a jagged salt-crystal longsword.",
+  "idle": "She draws a circle of salt around herself with the point of her longsword, frowning coldly.",
+  "hurt": "She lurches sideways and catches herself on her longsword, white mail scales scattering, her sash tearing.",
+  "torn": "plum sash ripped away, one mail stocking torn down, mail split open at the waist",
+  "debuffed": "She stares in dismay at her drooping longsword as it melts into dripping brine.",
+  "cry": "She clenches one gloved fist before her, stern, a ring of salt spikes standing around her feet.",
+  "windup": "She leans back to the left, the salt longsword raised high over her shoulder.",
+  "attack": "She lunges to the right, driving the salt longsword into the ground as jagged spikes erupt before it.",
+  "defeated": "She lies stretched out on her side, pinned beneath a low cluster of jagged salt crystals.",
+  "grip": "both hands"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Slender, pretty merman with long purple hair, huge flowing scarlet-and-purple betta fins at arms, hips and calves, and a slim two-pronged spear.",
   "idle": "He holds the spear upright and admires his reflection in its two prongs, smirking smugly.",
@@ -959,6 +1271,32 @@
   "windup": "She twists far to the left, the full bowl drawn back high in both hands.",
   "attack": "She lunges right and flings the bowl forward in both hands, water leaping from its rim.",
   "defeated": "She lies curled on her side under her upturned bowl, herb bundles scattered around her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-c",
+  "who": "Adult zebra-shark woman, thick and strong, pale yellow skin with dark brown stripes, long brown locs, very long striped tail, tall whale-rib standard hung with shells.",
+  "idle": "She tilts her tall whale-rib standard close and untangles its hanging shells, calm and watchful.",
+  "hurt": "She clings to her upright standard with her whole body as the blow swings her around it, wincing.",
+  "torn": "shell collar shattered, skirt ripped away on one side, chest wrap torn at the edge",
+  "debuffed": "She buckles at the knees, tangled in the shell strings of her own standard, struggling wearily.",
+  "cry": "She pounds the butt of her standard on the ground, shouting, its shells swinging wildly.",
+  "windup": "She leans far back to the left, the whale-rib standard drawn upright behind her shoulder in both hands.",
+  "attack": "She lunges to the right and thrusts the whale-rib standard high and forward in both hands, shouting.",
+  "defeated": "She kneels slumped against the stump of her snapped standard, head hanging, broken shells around her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Adult whitetip shark man, huge and broad-chested, blunt rounded shark head, bronze-brown skin, large rounded back fin with white tip, tall hooked crozier of pink coral.",
+  "idle": "He leans his tall coral crozier on his shoulder and snaps coral buds off his knuckles, stern.",
+  "hurt": "He braces behind his raised, coral-crusted forearm as the blow breaks the coral apart, teeth gritted.",
+  "torn": "white tabard ripped half away, coral collar broken, rope belt snapped",
+  "debuffed": "He strains to pull free, both legs locked in dull coral, leaning heavily on his crozier.",
+  "cry": "He strikes his coral collar with a coral-covered fist, crozier planted upright, roaring a command.",
+  "windup": "He twists far to the left, the hooked crozier drawn back high in both hands, glaring.",
+  "attack": "He swings the crozier's hook far out to the right with both hands, lunging behind it sternly.",
+  "defeated": "He kneels bowed and lifeless, encased in pale, crumbling coral, his broken crozier beside him.",
   "grip": "both hands"
  },
  {
@@ -1040,6 +1378,32 @@
   "grip": "right hand"
  },
  {
+  "id": "witch-shaman-normal-c",
+  "who": "Adult merman, slender, ash-grey skin tattooed with purple spirals, fishbone mask over the upper face, long thin black braids, kelp doll and long purple urchin spines.",
+  "idle": "He squats and walks the little kelp doll along his knee, a long spine ready, cruelly absorbed.",
+  "hurt": "He tumbles backward, braids flying, hugging the kelp doll tight to his chest with both arms, shocked.",
+  "torn": "bone mask cracked in half, kelp fringe of the loincloth ripped, arm bands snapped",
+  "debuffed": "He hangs limp and crooked on his feet, in the same twisted pose as the doll he holds.",
+  "cry": "He holds out the kelp doll and makes it bow, bowing along with it in cruel mockery.",
+  "windup": "He coils away to the left, holding the spine-stuck kelp doll up high in both hands, staring cruelly.",
+  "attack": "He lunges to the right, arms outstretched, wringing the spine-stuck kelp doll hard between both hands.",
+  "defeated": "He lies curled on his side, his bone mask fallen off, beside the unravelled kelp doll.",
+  "grip": "both hands"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Calf-sized floating vampire squid, blood-maroon skin, black webbing joining its eight arms like a cloak, soft inner spikes, glowing blue arm tips, huge pale blue eyes.",
+  "idle": "It floats upright, lazily juggling small blue sparks from arm tip to arm tip, glaring wide-eyed.",
+  "hurt": "It flips inside out, its webbed arms thrown up over its head, spiky lining showing, eyes bulging.",
+  "torn": "black webbing ripped open between several arms",
+  "debuffed": "It sinks crookedly, eyelids heavy, its dark-tipped arms drooping and dragging on the ground.",
+  "cry": "It flares its webbed cloak wide open, showing the spiky lining, glaring ghoulishly over the top.",
+  "windup": "It leans back to the left, all its webbed arms drawn up high and bunched together, glaring.",
+  "attack": "It flings its webbed arms far out to the right, the cloak snapping open, arm tips spread.",
+  "defeated": "It lies crumpled in a flat heap of webbing and limp arms, its huge eyes dull.",
+  "grip": "body"
+ },
+ {
   "id": "witch-shaman-elite-a",
   "who": "A lean, blue-black merman with enormous pale eyes, rows of glowing dots down his bare torso, a hooded shawl and a fish-skull lantern.",
   "idle": "He feeds a tiny fishbone to the fish-skull lantern in his hand, staring at it hauntedly.",
@@ -1118,6 +1482,32 @@
   "grip": "right hand"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Adult merman hunter, muscular and tanned, short pale gold ponytail, crescent scar on one cheek, crocodile-hide mantle, broad-bladed spear, with a chained moss-green sea crocodile.",
+  "idle": "He crouches beside his chained sea crocodile and points out its prey with his spear, coolly patient.",
+  "hurt": "He jerks sideways from the blow, hanging onto the slack chain as his crocodile flinches beside him.",
+  "torn": "hide mantle ripped off the shoulder, trousers torn open along one thigh, buckle broken",
+  "debuffed": "He slumps exhausted on his upright spear, his crocodile lying flat at his feet with drooping jaws.",
+  "cry": "He bends and unhooks the crocodile's collar, hissing a command as it strains forward with open jaws.",
+  "windup": "He leans back to the left, spear raised high in both hands, his crocodile crouched low before him.",
+  "attack": "He plunges the spear down to the right with both hands, past his lunging crocodile's open jaws.",
+  "defeated": "He lies slumped back against his motionless crocodile, eyes closed, his snapped spear beside them.",
+  "grip": "both hands"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Adult sleeper-shark woman, curvy, frost-grey mottled skin, thick white looped braids, blunt heavy tail, white fur boots, long bone goad, with a tusked walrus in an iron-plated collar.",
+  "idle": "She scrubs her war walrus's tusk with her forearm, bone goad upright in her other hand, stubborn.",
+  "hurt": "She bounces off her walrus's fat side, arms and braids flying, as the walrus bellows.",
+  "torn": "hide loincloth ripped up one hip, stomach strap snapped, fur trim torn from one boot",
+  "debuffed": "She sags wearily over her walrus's neck, goad dangling, while the walrus hangs its tusks low.",
+  "cry": "She hollers orders beside her walrus, goad thrust up high, as it rears with tusks raised.",
+  "windup": "She leans back to the left, goad drawn back in both hands, her walrus rearing up beside her.",
+  "attack": "She jabs the goad far to the right with both hands as her walrus crashes its tusks down.",
+  "defeated": "She lies face down, half buried under the flipper of her collapsed walrus, her goad dropped.",
+  "grip": "both hands"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Burly sharkfolk man with a broad flat head fringed with skin tassels, spotted tan skin, strong tail, leather harness, two leashed teal-grey sharks.",
   "idle": "He stands scowling with two sharks sitting upright at his heels on short, tight leashes.",
@@ -1193,6 +1583,32 @@
   "windup": "She coils far back to the left, right elbow cocked high behind her head, glaring right.",
   "attack": "She lunges right and slashes her right elbow across at head height, snarling.",
   "defeated": "She lies knocked out on her side, curled up, undone cords trailing around her.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Adult goblin-shark man, lean and wiry, pale pink skin, long flat blade-like snout, jaws thrust forward with nail-thin teeth, long tail, bone prayer beads, faded teal loincloth.",
+  "idle": "He sits cross-legged with open hands, his long snout lifted and sniffing toward prey, eerily calm.",
+  "hurt": "He reels with his jaws knocked askew, arms flailing, his prayer beads bursting off his chest.",
+  "torn": "prayer beads burst, loincloth ripped short, forearm wraps torn and trailing",
+  "debuffed": "He stoops and holds up his slack, dangling jaws with both hands, swaying miserably.",
+  "cry": "He presses his palms together in prayer and snaps his long jaws at the sky.",
+  "windup": "He coils low to the left, both open hands drawn back beside his head, jaws pulled in.",
+  "attack": "He pounces far to the right, both hands clamping shut in front of him, jaws shooting out.",
+  "defeated": "He lies folded over his knees as if in prayer, snout on the ground, beads scattered.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Adult mermaid wrestler, voluptuous and powerful, vivid blue skin swirled with orange, copper crown braid, short rounded ear fins, dark green wrestler's jacket, wide orange belt, bare hands.",
+  "idle": "She stands wide and tugs her orange belt tight with both hands, steady and daring.",
+  "hurt": "She rolls over one shoulder with the blow, legs in the air, teeth gritted, already eyeing her attacker.",
+  "torn": "jacket split and hanging off one shoulder, trunks ripped at the hip",
+  "debuffed": "She sways knock-kneed, covered in dark bruises, arms hanging heavy, barely keeping her head up.",
+  "cry": "She yanks her jacket collar wider with both fists and bellows a challenge, chest thrust forward.",
+  "windup": "She coils low to the left, one shoulder tucked, arms drawn back, glaring at her target.",
+  "attack": "She hurls herself far to the right, shoulder first, in a flying tackle, roaring.",
+  "defeated": "She lies flat on her back, arms flopped beside her head, her orange belt unwound around her.",
   "grip": "body"
  },
  {

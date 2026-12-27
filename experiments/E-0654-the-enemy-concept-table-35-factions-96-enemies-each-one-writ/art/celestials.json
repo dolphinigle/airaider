@@ -26,6 +26,32 @@
   "grip": "body"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Adult angel woman, thick build with wide hips and heavy thighs, white goose wings, broad gold ring halo, winged open-faced helmet, very long white-gold halberd.",
+  "idle": "She leans both forearms on her level halberd as if on a gate, staring flatly right.",
+  "hurt": "She skids backwards on her heels, halberd still held crosswise, hip plates bursting and goose feathers flying.",
+  "torn": "both hip plates, one shoulder plate, the azure belt cloth",
+  "debuffed": "She sags heavily over her crosswise halberd, its shaft bowing under her weight, exhausted.",
+  "cry": "She thrusts her neck far forward and hisses furiously, goose wings raised high behind her.",
+  "windup": "She leans far back to the left, the crosswise halberd drawn in tight against her chest, grim.",
+  "attack": "She lunges right and shoves the crosswise halberd shaft straight out at full reach, unstoppable.",
+  "defeated": "She lies flat on her side along the ground, her halberd fallen beside her, eyes closed.",
+  "grip": "both hands"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Adult angel man, massive broad-shouldered older soldier, square grey beard, blue-grey pigeon wings, silver-gold halo, big curved rectangular silver shield and short sword.",
+  "idle": "He crouches behind his upright shield, slowly whetting his short sword along its edge, squinting warily right.",
+  "hurt": "He tumbles onto his backside with his legs in the air, shield knocked aside, startled.",
+  "torn": "the silver scale vest split wide open, one greave, several kilt strips",
+  "debuffed": "He slides wearily down against his upright shield, the short sword dangling from his fingers.",
+  "cry": "He bellows over the rim of his shield, waving his short sword forward to the right.",
+  "windup": "He coils low to the left behind his shield, short sword drawn far back, squinting.",
+  "attack": "He lunges low to the right, stabbing the short sword past his shield's side, grimly determined.",
+  "defeated": "He lies curled up on his side inside his upturned shield, eyes shut, sword fallen beside it.",
+  "grip": "right hand"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Athletic angel woman with huge wings covered in silver plates, an ash-grey crown braid and gold ring halo, holding a narrow silver stabbing sword.",
   "idle": "She peeks out warily through a narrow gap in her closed silver-plated wings, sword held upright.",
@@ -101,6 +127,32 @@
   "windup": "It rears high on its coils and leans far back to the left, blunt head raised.",
   "attack": "It slams its blunt head down to the right, its thick body stretched out behind it.",
   "defeated": "It lies belly up in loose, slack loops, its head upside down on the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Adult angel woman, very tall and voluptuous, thick plum rope braid, vast black-edged white pelican wings, gold halo, iron gauntlets, huge spiked iron ball on a chain.",
+  "idle": "She lets the huge spiked ball swing slowly on its short-held chain, watching the right coldly.",
+  "hurt": "She is spun right around by her own chain, braid and ripped skirt whirling, teeth gritted.",
+  "torn": "the long white skirt ripped short, one iron gauntlet, one shoulder strap",
+  "debuffed": "She sits slumped against her own huge spiked ball, panting, pelican wings hanging slack.",
+  "cry": "She whirls the spiked ball on its chain in a wide ring overhead, roaring.",
+  "windup": "She leans far back to the left, both hands hauling the chained ball up high behind her, straining.",
+  "attack": "She throws her whole body right, both hands crashing the chained spiked ball down onto the ground, furious.",
+  "defeated": "She lies face down with the chain wound around her, the spiked ball resting beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Bull-sized winged white lion on four legs, towering shoulder hump, oversized forelegs stacked with gold bands, coarse sand-coloured mane, short thick wings, gold halo.",
+  "idle": "It sits and rakes its blunt claws clean with its teeth, eyes fixed coldly on the right.",
+  "hurt": "It rolls over backwards onto its hump, huge paws in the air, foreleg bands cracking, snarling.",
+  "torn": "two or three gold foreleg bands cracked and flying off in pieces",
+  "debuffed": "It sways on splayed forelegs, head hanging low, gold bands slipping down to its paws.",
+  "cry": "It rears to full height on its hind legs, forepaws spread wide, roaring to the right.",
+  "windup": "It twists back to the left on its haunches, one huge forepaw raised high, growling.",
+  "attack": "It heaves its humped shoulder to the right, the same huge forepaw clubbing sideways at full reach, roaring.",
+  "defeated": "It lies collapsed over its own folded forepaws, chin on the ground, hump sunken, eyes closed.",
   "grip": "body"
  },
  {
@@ -182,6 +234,32 @@
   "grip": "body"
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Adult angel woman, slender, short feathery coral-red hair, black paint band across the eyes, long pointed white tern wings, silver-gold halo, two curved short swords.",
+  "idle": "She rests both crossed swords behind her neck, pointed wings half open, eyeing the right eagerly.",
+  "hurt": "She cartwheels through the air to the left, upside down, wings tangled, white wrap tearing loose.",
+  "torn": "one side of the white wrap, the coral-red cord belt, one shin guard",
+  "debuffed": "She trudges with bent back, long wings and both swords dragging along the ground, worn out.",
+  "cry": "She shoots straight upward, both curved swords spread wide beside her wings, screaming.",
+  "windup": "She hovers low, twisted to the left, both swords drawn back high over one shoulder, teeth clenched.",
+  "attack": "She skims flat above the ground to the right, both swords slashing out backhanded at full reach, eager.",
+  "defeated": "She lies crumpled on one folded wing, her two swords crossed beneath her, eyes closed.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Adult angel man, slender, star-dusted violet skin, black fringe over one glowing violet eye, dark hood and short cape, mottled nightjar wings, dim halo, long-handled silver sickle.",
+  "idle": "He strokes the inner curve of his long sickle with a thumb, staring coldly right.",
+  "hurt": "He doubles over around a blow to the belly, hood torn, silver dust puffing off him.",
+  "torn": "the dark hood, half the shoulder cape, the wraps of one forearm",
+  "debuffed": "He shrinks shivering into his hood, hugging his sickle, grey dust flaking from his skin.",
+  "cry": "He spreads his nightjar wings wide, face dark under the hood except for two glowing eyes.",
+  "windup": "He crouches very low, twisted to the left, the long sickle held upright behind him, cold.",
+  "attack": "He surges up out of his crouch, hooking the long sickle upward to the right, merciless.",
+  "defeated": "Only his empty dark hood and cape lie on the ground, with the sickle and spilled silver dust.",
+  "grip": "both hands"
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Slender angel woman with long forked blue-black swallow wings, sleek jaw-length hair, a fine gold halo and two long halves of golden shears.",
   "idle": "She draws a gold thread taut between her raised hands and coolly studies its length.",
@@ -257,6 +335,32 @@
   "windup": "He leans far back to the left, the broadsword drawn back beside his hip, staring coldly right.",
   "attack": "He lunges deep to the right, driving the broadsword straight out at arm's length, wings swept back.",
   "defeated": "He is slumped forward on his knees, face down, his brown wings folded over his head.",
+  "grip": "right hand"
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Adult angel woman, curvy, honey-brown skin, glossy black side braid, vivid pink flamingo wings, gold halo, wide rose sash, curved gold-hilted sabre and small round gold buckler.",
+  "idle": "She spins her gold buckler on the point of her upright sabre, glancing right with cool confidence.",
+  "hurt": "She reels backwards behind her dented buckler, back arched, rose sash shredding, eyes wide.",
+  "torn": "the wide rose sash, the white hip drape, one tall boot",
+  "debuffed": "She wobbles on one leg, the other knee drawn up, sabre drooping, dizzy.",
+  "cry": "She sweeps her long rose sash out wide at her side, shouting a dare to the right.",
+  "windup": "She leans back to the left, sabre raised high behind her head, buckler held close, daring.",
+  "attack": "She lunges deep to the right, the sabre cutting diagonally down at full reach, fierce.",
+  "defeated": "She lies limp on her spread pink wings, buckler resting over her heart, eyes closed.",
+  "grip": "right hand"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Adult angel man, muscular, heavy brown moustache, shaggy ash-brown hair, grey-tipped white wings, gold halo, azure surcoat over silver mail, steel war pick and white kite shield.",
+  "idle": "He rests his war pick across his shield's rim, glaring right, a broken mail ring dangling from its beak.",
+  "hurt": "He drops hard to one knee behind his lowered shield, mail rings scattering, wincing.",
+  "torn": "the azure surcoat, the mail over one side of his chest, one knee plate",
+  "debuffed": "He leans bent-backed on his upright war pick, shield hanging from his arm, weary.",
+  "cry": "He hooks his war pick over his shield's rim and hauls it up overhead, bellowing.",
+  "windup": "He leans back to the left behind his shield, war pick raised high over his shoulder, dogged.",
+  "attack": "He throws himself right, chopping the war pick down over his shield's rim at full reach, shouting.",
+  "defeated": "He sprawls face down over his shield, his war pick's beak stuck in the ground beside him.",
   "grip": "right hand"
  },
  {
@@ -338,6 +442,32 @@
   "grip": "both hands"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Adult curvy angel woman with broad mottled buzzard wings, a high chestnut hair knot, one scarred closed eye and a man-long finned gold dart.",
+  "idle": "She hovers upright, dangling the long gold dart point down from her fingertips, watching coldly.",
+  "hurt": "She tumbles sideways through the air, wings flung up, one hand clutching her bursting bodice.",
+  "torn": "bodice laces snapped and hanging open at the sides, hip skirt ripped high, back case split",
+  "debuffed": "She sinks on drooping wings, hugging the upright dart that has grown too heavy for her.",
+  "cry": "She hovers high with wings spread wide, one arm pointing sternly down to the right.",
+  "windup": "She leans back to the left in the air, hoisting the upright dart high overhead.",
+  "attack": "She lunges down to the right, arm outstretched, the long dart just leaving her open hand.",
+  "defeated": "She lies curled on the ground around her dart, which stands stuck upright in the earth.",
+  "grip": "right hand"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Adult muscular angel man with glossy green-black cormorant wings, a waxed black moustache, a long white-gold matchlock musket and a tall white standing shield.",
+  "idle": "He rams a ball down the barrel of his upright musket beside his standing shield, squinting ahead.",
+  "hurt": "He slams back-first against his own tall shield, arms flung wide, powder flasks bursting off him.",
+  "torn": "chest strap snapped with broken flasks, shoulder plate cracked off, hip drape ripped to the thigh",
+  "debuffed": "He doubles over coughing behind his shield, holding the misfired musket away from his face.",
+  "cry": "He rises behind his tall shield and spreads his black wings wide over it, glaring.",
+  "windup": "He leans far back to the left behind his shield, hugging the musket upright, glaring.",
+  "attack": "He lunges to the right against his tipping shield, firing the levelled musket across its top.",
+  "defeated": "He sits slumped against his standing shield, head hanging, the musket fallen between his legs.",
+  "grip": "both hands"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Slender elf woman without wings, pointed ears, waist-length pale green hair, empty white eyes and gold halo, carrying a white horn bow.",
   "idle": "She stands still as a statue, bow lowered, a small bird perched on her arrow.",
@@ -413,6 +543,32 @@
   "windup": "It leans far back to the left, both wings raised high behind it, glaring.",
   "attack": "It lunges to the right and claps both wings forward, sharp silver feathers shooting off their tips.",
   "defeated": "It lies flat on its back, feet sticking up, dropped feathers scattered around it.",
+  "grip": "body"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Adult slender angel woman with bright blue black-striped jay wings, wavy black hair cropped at the ears and a silver repeating crossbow with a top magazine.",
+  "idle": "She works the lever of her upright crossbow with an oily rag, eyes fixed sharply ahead.",
+  "hurt": "She trips backwards over her own feet, bolts spraying from her bursting belts, teeth clenched.",
+  "torn": "both bolt belts snapped, bandeau torn at one side, shorts ripped up the hip",
+  "debuffed": "She hunches over her crossbow, fumbling at the magazine as bolts slip through her fingers.",
+  "cry": "She whirls a bolt belt high overhead, crossbow at her hip, shouting fiercely.",
+  "windup": "She twists away to the left on a bent knee, crossbow drawn back high by her shoulder.",
+  "attack": "She strides far to the right, crossbow thrust out, a fan of bolts just leaving it.",
+  "defeated": "She lies curled on her side among spilled bolts, the empty crossbow beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Shield-sized floating wheel creature with a slim white-gold rim, fine spokes, four small pearl wings and one round sea-green eye at the hub.",
+  "idle": "It rolls along the ground on its tilted rim, little wings out for balance, eye darting suspiciously.",
+  "hurt": "It flips edge over edge like a tossed coin, wings flailing, feathers flying off, eye wide.",
+  "torn": "rim cracked and bent, several spokes snapped, one wing stripped of feathers",
+  "debuffed": "It tilts low over the ground, wings drooping unevenly, its half-shut eye dripping green tears.",
+  "cry": "It spreads all four wings stiffly, green needles bristling outward all around its rim, eye glaring.",
+  "windup": "It tips far back to the left, wings folded tight, its eye squeezed to a slit.",
+  "attack": "It lunges to the right, wings swept back, green needles flying from its wide-open eye.",
+  "defeated": "It lies flat on the ground in split rim pieces, wings limp, its eye dull and glassy.",
   "grip": "body"
  },
  {
@@ -494,6 +650,32 @@
   "grip": "right hand"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Adult big-bellied, hairy angel man with a bald crown, bushy forked russet beard, broad russet-and-white bustard wings and two short gold-headed throwing axes.",
+  "idle": "He combs his thick chest hair with the edge of an axe, chin up, eyes menacing.",
+  "hurt": "He staggers with his belly thrust out and arms flailing, axes spilling from his snapped belt.",
+  "torn": "axe belt snapped, white kilt ripped open up one thigh",
+  "debuffed": "He slumps forward over his belly, wings sagging, both axes dangling from his fingertips.",
+  "cry": "He slaps his bare belly with both hands like a drum, bellowing with his head thrown back.",
+  "windup": "He arches back to the left, both axes raised behind his bald head, roaring.",
+  "attack": "He hurls himself forward to the right, arms outstretched, both axes just leaving his hands.",
+  "defeated": "He sprawls on his back, belly up, wings crumpled under him, axes littered close around.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Adult athletic angel woman with black-banded pearl plover wings, pale blonde hair in two short tails, a long sling and a small silver forearm shield.",
+  "idle": "She holds a star-stone up to inspect it, the long sling hanging ready from her other hand.",
+  "hurt": "She bends far backwards behind her raised forearm shield, breastplate swinging loose, teeth gritted.",
+  "torn": "breastplate strap snapped and plate hanging askew, pearl skirt ripped to the hip",
+  "debuffed": "She sags to one side, dragged down by the bulging stone pouch at her hip, exhausted.",
+  "cry": "She whirls the loaded sling in a wide ring overhead, wings raised, shouting boldly.",
+  "windup": "She coils low to the left, the loaded sling swung back and up high behind her.",
+  "attack": "She lunges right with a rising underarm swing, the star-stone just leaving the stretched sling.",
+  "defeated": "She sits slumped on the ground, head bowed, the limp sling draped over her knees.",
+  "grip": "right hand"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Broad, heavy-thighed angel woman with long damp sea-blue hair, black-tipped white gull wings and gold halo, carrying a weighted gold net and long barbed harpoon.",
   "idle": "She leans on her upright harpoon, slowly swinging the net's gold weights, with a hungry look.",
@@ -572,6 +754,32 @@
   "grip": "body"
  },
  {
+  "id": "artillerist-normal-c",
+  "who": "Adult massive, muscular angel man with black-and-white condor wings, stubbled scalp, thick sideburns and a lion-mouthed bronze cannon carried on his shoulder.",
+  "idle": "He stands with the cannon on his shoulder, patting the bronze lion's muzzle, staring ahead grimly.",
+  "hurt": "He topples backwards under the weight of his cannon, one leg kicked up, grimacing.",
+  "torn": "quilted shoulder pad burst open, waistcloth ripped up one side, one bronze shin plate broken off",
+  "debuffed": "He stoops over the lowered cannon and peers into its sooty lion mouth, face blackened and dismayed.",
+  "cry": "He hoists the lion-mouthed cannon high overhead and roars along with it, wings spread.",
+  "windup": "He twists away to the left, knees bent, the shouldered cannon swung back with its muzzle high.",
+  "attack": "He swings the shouldered cannon hard to the right, a spread of star-shot bursting from its mouth.",
+  "defeated": "He lies on the ground with his head resting against the fallen cannon, wings limp, eyes closed.",
+  "grip": "both hands"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Adult curvy angel woman with speckled grey partridge wings, a thick coiled copper-brown braid and a long gold fire siphon fed by a hip flask.",
+  "idle": "She holds the long siphon upright and coolly watches one white flame-drop balanced on its nozzle.",
+  "hurt": "She recoils with her hip twisted away from the bursting flask, one arm shielding her face.",
+  "torn": "rose drape burnt ragged to the hip, one long glove in tatters",
+  "debuffed": "She stoops and shakes the drooping siphon in frustration, pale drops dribbling from its nozzle.",
+  "cry": "She thrusts the siphon straight up, white fire fountaining high above her, her face pitiless.",
+  "windup": "She leans back to the left, the long siphon raised high over her shoulder, eyes cold.",
+  "attack": "She lunges to the right, siphon tipped down at full reach, white fire pouring from its nozzle.",
+  "defeated": "She lies face down over her bent siphon, sooty wings folded over her, feathers scattered close.",
+  "grip": "both hands"
+ },
+ {
   "id": "artillerist-elite-a",
   "who": "Huge muscular angel man with smoke-grey wings, long black topknot, thick moustache, tarnished gold halo, bare chest, and a cauldron-sized gold censer on a chain.",
   "idle": "He holds the great censer up by its chain and blows on its red coals, brooding.",
@@ -647,6 +855,32 @@
   "windup": "It rears back to the left, both wings wrapped tight around its body, head sunk low.",
   "attack": "It lunges to the right with both barred wings thrown wide open, face thrust forward, glaring.",
   "defeated": "It lies slumped face down in a feathery mound, both halos dropped on the ground beside it.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Mature bronze-skinned angel man with swept-back silver hair, short pointed silver beard, cream wings, gold halo and a tall gold staff with a sunburst head.",
+  "idle": "He holds his tall sunburst staff up toward the sky, gravely following its tip with his eyes.",
+  "hurt": "He doubles over the blow, clutching his staff as amber beads scatter from his waist.",
+  "torn": "stiff mantle split down one side, waistcloth ripped short, amber bead strings snapped",
+  "debuffed": "He stoops under his heavy mantle, leaning on the staff, weary eyes on the ground.",
+  "cry": "He throws his mantle wide open and bares his chest to the sky, solemn and proud.",
+  "windup": "He leans far back to the left, sunburst staff raised high behind his head in both hands.",
+  "attack": "He slams the sunburst staff down to the right with both hands, bent deep behind it, merciless.",
+  "defeated": "He lies curled on his side upon his spread mantle, the blackened sunburst staff beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Horse-long ivory serpent creature with six broad coral-red wings, blunt horned snout, glowing coral throat, molten gold eyes and a flame-rimmed gold halo.",
+  "idle": "It hovers in a loose upright coil, preening one raised wing with its fangs, eyes watchful.",
+  "hurt": "It folds sharply in half in the air, wings flung apart, feathers bursting loose, jaws wide.",
+  "torn": "clumps of coral feathers torn from the wings, two wings left ragged",
+  "debuffed": "It hangs low in the air on drooping, ragged wings, its tail dragging along the ground.",
+  "cry": "It coils into a tight knot, wings wrapped close, glaring out furiously between the feathers.",
+  "windup": "It rears back to the left in a tight coil, all six wings raised high behind it.",
+  "attack": "It lunges to the right, all six wings beaten down and forward, long feathers flying off them.",
+  "defeated": "It lies looped over itself on the ground, wings limp, eyes closed, among fallen grey feathers.",
   "grip": "body"
  },
  {
@@ -728,6 +962,32 @@
   "grip": "both hands"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Voluptuous moth-pale adult angel woman with floor-long wavy silver-lilac hair, tall crescent headdress, powdery grey-white wings and a long silver staff with a crescent head.",
+  "idle": "She leans back languidly against her upright staff, coldly watching a pale moth circle its crescent.",
+  "hurt": "She arches backward from the blow, hair and torn veil sweeping around her, her headdress snapping.",
+  "torn": "crescent headdress snapped in two, veil in shreds, gown's skirt ripped up to the hip",
+  "debuffed": "She droops against her staff with bowed head, the veil fallen forward over her tired face.",
+  "cry": "She holds the staff's crescent before her face, one cold eye showing past its edge.",
+  "windup": "She twists away to the left, the crescent staff drawn back high behind her in both hands.",
+  "attack": "She sweeps the crescent staff out to the right with both hands, a great crescent blade leaving it.",
+  "defeated": "She lies on her back beneath her spread veil, still as a statue, the broken crescent beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Slender tan-skinned adult elf man, wingless, with pointed ears, long pale gold hair, blank glowing azure eyes, gold halo and a white crystal-topped staff.",
+  "idle": "He floats limply upright, toes just off the ground, staff hanging in his hand, face empty.",
+  "hurt": "He jolts sideways in the air like a dropped puppet, limbs flung loose, his face still blank.",
+  "torn": "one wide robe sleeve ripped off, robe hem in tatters, thin belt snapped",
+  "debuffed": "He tilts far to one side, barely standing, head lolling, his clouded crystal sinking toward the ground.",
+  "cry": "He hangs in the air, head tipped back, pale starlight pouring from his wide-open mouth.",
+  "windup": "He leans back to the left, the crystal staff drawn upright behind his shoulder, face blank.",
+  "attack": "He whips the staff down to the right, one long crystal splinter shooting off its tip.",
+  "defeated": "He sits slumped on the ground, chin on his chest, the shattered crystal staff across his lap.",
+  "grip": "right hand"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Giant white cobra, rearing taller than a man, with a broad hood marked by two blue lightning forks, a gold halo behind it and long fangs.",
   "idle": "It sways slowly above its coils, a tiny spark crossing between its bared fangs, coldly patient.",
@@ -803,6 +1063,32 @@
   "windup": "She coils low to the left, the glaive drawn far back behind her in both hands.",
   "attack": "She reaps the glaive low across the ground to the right, stretched out long behind it.",
   "defeated": "She lies crumpled on her folded frosty wings, the glaive's ice blade shattered beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "frontline-mage-normal-c",
+  "who": "Athletic dark-skinned adult angel woman with black hair in tight rows ending in short tails, black-edged grey wings, halo and two short violet lightning swords.",
+  "idle": "She crouches lightly, slowly stroking one short sword along the other, eyes hungry for a fight.",
+  "hurt": "She tumbles sideways out of the air, wings askew, swords flailing, teeth gritted in rage.",
+  "torn": "breast plate cracked across but still covering her bust, hip drape torn short, one greave lost",
+  "debuffed": "She hunches over with cramped, twitching arms, barely holding her two swords, teeth clenched.",
+  "cry": "She flings both swords out wide, wings spread, screaming a battle cry.",
+  "windup": "She leaps up at the left, knees tucked, wings high, both swords raised behind her head.",
+  "attack": "She plunges down to the right, both swords stabbing ahead of her, wings streaming behind, screaming.",
+  "defeated": "She lies face down under her crumpled wings, two bladeless sword hilts beside her.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Muscular very dark-skinned adult angel man with short dense beard, tied-back black locks, white sunburst painted on his chest, ivory wings and a long white-bladed axe.",
+  "idle": "He stands with the long axe upright, warming his open palm at its white blade, stern and calm.",
+  "hurt": "He catches the blow on the axe haft, bent backward under it, his gold pauldron bursting apart.",
+  "torn": "ridged gold pauldron shattered, chest strap snapped, waistcloth torn short on one side",
+  "debuffed": "He trudges bent forward, dragging the axe behind him, its white blade worn to a thin sliver.",
+  "cry": "He stamps the axe haft on the ground, wings thrown open, roaring a stern challenge.",
+  "windup": "He leans back to the left, the long axe raised upright high over his head in both hands.",
+  "attack": "He cleaves the long axe straight down to the right with both hands, his whole body behind it.",
+  "defeated": "He kneels slumped over a bare axe haft, head bowed, ivory wings flat on the ground.",
   "grip": "both hands"
  },
  {
@@ -884,6 +1170,32 @@
   "grip": "both hands"
  },
  {
+  "id": "summoner-normal-c",
+  "who": "Muscular pale adult angel man with neatly parted black hair, trimmed black goatee, white wings with wine-red undersides, gold halo and a large gold-bound book.",
+  "idle": "He reads sternly from his open book while a tiny winged sword circles his head.",
+  "hurt": "He hunches behind his raised book, its gold cover splitting under the blow, loose pages flying.",
+  "torn": "long stole ripped in half, pleated skirt torn at one side, gold book-chain belt snapped",
+  "debuffed": "He sways over his drooping book, searching the page with a lost finger as letters slide off.",
+  "cry": "He holds the open book high, one hand flat on its page, sternly shouting a verse.",
+  "windup": "He twists back to the left, the open book drawn up high in both hands, stern.",
+  "attack": "He thrusts the open book far out to the right, small winged swords streaming from it.",
+  "defeated": "He lies flat on his back, wings limp, the open book face down across his chest.",
+  "grip": "both hands"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Man-high coiled pearl-white serpent creature with wide mint-green fins along neck and back, loose flaking scales, round pale gold eyes, halo and small glowing snakes around it.",
+  "idle": "It rests in tall coils, small glowing snakes threading through them, tongue flicking, eyes watchful.",
+  "hurt": "It buckles sideways around the blow, one broad fin crumpled, loose scales scattering, jaws gaping.",
+  "torn": "one broad fin crumpled and split, patches of scales knocked loose",
+  "debuffed": "It strains halfway out of its own shed skin, stuck fast, fins squashed, head sagging.",
+  "cry": "It rears up tall, every fin fanned wide, hissing with bared fangs.",
+  "windup": "It coils back tightly to the left, head drawn high, fins raised, loose scales standing on end.",
+  "attack": "It whips its long neck out to the right, jaws wide, small glowing snakes flying off its scales.",
+  "defeated": "It lies as a flat, empty white snakeskin in a loose heap, its fins crumpled.",
+  "grip": "body"
+ },
+ {
   "id": "summoner-elite-a",
   "who": "Enormous round silver mother owl, creature, with fluffy pearl breast, tall ear tufts, huge pale yellow eyes, broad halo, and small bright owls in her feathers.",
   "idle": "She tucks small bright owls under her breast feathers with her beak, glowering protectively to the right.",
@@ -959,6 +1271,32 @@
   "windup": "She crouches back to the left on bent hind legs, wings raised high, fangs bared.",
   "attack": "She leaps right at full stretch, wings swept back, her fangs clamping shut on the air.",
   "defeated": "She lies limp on her side, wings crumpled, the crystal at her throat dull and cracked.",
+  "grip": "body"
+ },
+ {
+  "id": "support-mage-normal-c",
+  "who": "Slender adult angel man with amber-brown skin, curly chin-length white hair, slim silvery wings, gold halo, open white vestment and a large silver handbell.",
+  "idle": "He polishes his large silver handbell with his sheer sleeve, eyes lowered, solemn and unhurried.",
+  "hurt": "He spins off balance on one foot, the big handbell swinging wildly out from him, shocked.",
+  "torn": "both sheer sleeves ripped off, vestment torn from one shoulder to the hip",
+  "debuffed": "He stoops wearily and shakes a cracked silver handbell, listening in dismay for its sound.",
+  "cry": "He cradles the upturned handbell in both hands and whispers solemnly down into it.",
+  "windup": "He leans far back to the left, the great silver handbell raised high behind his head, cold-eyed.",
+  "attack": "He lunges to the right and clubs the great silver handbell down at full reach, merciless.",
+  "defeated": "He kneels folded forward over his knees, wings limp, the handbell upside down before him.",
+  "grip": "right hand"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Bear-sized shaggy white lynx, a four-legged beast with a huge ruff, long black ear tufts, silver claws, a halo sunk in its fur and a coat trailing into cloud.",
+  "idle": "It sits upright and blows a stray wisp of cloud off its nose, aloof and half-asleep.",
+  "hurt": "It skids sideways on stiff legs, back arched and ears flat, hissing in outrage.",
+  "torn": "big ragged holes torn through the cloud coat, the ruff ripped open",
+  "debuffed": "It stands shivering and miserable, its coat shorn thin, rain dripping from its belly into a puddle.",
+  "cry": "It yowls with its head low as the mist around it rises into tall standing blades.",
+  "windup": "It rears back to the left on its hind legs, one silver-clawed paw raised high, eyes narrowed.",
+  "attack": "It lunges to the right and rakes the same silver-clawed paw down at full stretch, disdainful.",
+  "defeated": "It lies flat on its belly, chin on the ground, its coat spread around it like low fog.",
   "grip": "body"
  },
  {
@@ -1040,6 +1378,32 @@
   "grip": "right hand"
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Giant, hugely muscled adult angel man in heavy gold plate with great round shoulders, brush-cut dark blond hair, huge gold-tipped white wings, halo and a two-handed gold greatsword.",
+  "idle": "He holds the gold greatsword upright before him and tilts it, frowning calmly along its edge.",
+  "hurt": "He grinds back one step behind his lowered shoulder, teeth clenched, refusing to fall.",
+  "torn": "breastplate cracked across its enamel sun and half fallen away, one shoulder plate gone, half-cape shredded",
+  "debuffed": "He strains with both hands to lift the greatsword, its tip stuck to the ground, exhausted.",
+  "cry": "He plunges the greatsword straight down into the ground with both hands, wings flung wide, fearless.",
+  "windup": "He twists far to the left, the greatsword drawn back upright behind his shoulder in both hands, frowning.",
+  "attack": "He sweeps the greatsword round at waist height to the right, arms at full reach, fearless.",
+  "defeated": "He sits slumped on the ground, head sunk and wings sagging, the greatsword across his knees.",
+  "grip": "both hands"
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Thick-built adult wolfkin woman with human skin, grey wolf ears, bushy tail, wild grey hair, blank amber eyes, gold halo, no wings, a silver morning star and an amber lantern.",
+  "idle": "She dangles the lantern from a raised hand, her head lolling after it, morning star hanging, empty-eyed.",
+  "hurt": "She lurches backward with her head snapped back, lantern and morning star swinging loose, blankly gaping.",
+  "torn": "fur collar ripped away, plate bodice cracked but still covering her bust, tassets hanging in pieces",
+  "debuffed": "She wanders in a stupor, stooped and drooping, the lantern dangling forgotten behind her back.",
+  "cry": "She holds the lantern up close to her face and howls hollowly, head thrown back.",
+  "windup": "She sags back to the left, the morning star flung high behind her head, slack-jawed.",
+  "attack": "She topples forward to the right, flailing the morning star down at full reach, empty-eyed.",
+  "defeated": "She lies curled up tightly around her lantern, tail over her legs, eyes closed.",
+  "grip": "right hand"
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Huge old cream-coloured winged lion on four legs, with an enormous amber mane, scarred muzzle, one clouded eye, frayed wings and dented halo.",
   "idle": "The old lion sits scratching its scarred neck with a hind paw, one eye keeping watch.",
@@ -1118,6 +1482,32 @@
   "grip": "left hand"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Muscular adult angel man with claw scars across his chest, tied-back brown hair, short beard, tawny-tipped white wings, halo, one thickly padded gold arm, a short gold spear and a white griffin.",
+  "idle": "He holds up a strip of meat on his spear tip for the griffin sitting beside him, stern.",
+  "hurt": "He ducks behind his raised padded arm, wincing, while the griffin beside him flinches and screeches.",
+  "torn": "padded arm guard burst open with stuffing spilling out, kilt ripped up one side, belt snapped",
+  "debuffed": "He holds out meat with a shaking hand, hunched and pleading, as the griffin turns its back.",
+  "cry": "He bangs his spear against his padded arm, shouting, the griffin spreading its wings behind him.",
+  "windup": "He leans back to the left, spear drawn back high, the griffin crouched beside him ready to spring.",
+  "attack": "He lunges and points the spear to the right, shouting, the griffin diving claws-first close beside it.",
+  "defeated": "He lies on his side on his padded arm, eyes closed, a few tawny feathers around him.",
+  "grip": "right hand"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Athletic adult angel woman with star-dusted midnight-blue skin, stiff swept-up white crest of hair, dark blue wings, silver halo, a long silver whip and a riderless white winged warhorse.",
+  "idle": "She braids silver stars into the mane of her winged warhorse, the whip coiled at her hip, haughty.",
+  "hurt": "She whirls half round on one heel, whip flailing about her, furious, the warhorse shying behind her.",
+  "torn": "breeches split open down one thigh, one halter strap snapped, one glove torn off",
+  "debuffed": "She hangs by both arms from the warhorse's neck, feet dragging, barely awake.",
+  "cry": "She cracks the whip straight up as the warhorse rears and neighs beside her, imperious.",
+  "windup": "She twists back to the left, whip raised high, her warhorse bunching its hind legs.",
+  "attack": "She lashes the whip out to the right as her warhorse kicks both hind hooves that way.",
+  "defeated": "She lies tangled in her own whip beneath the standing warhorse, which lowers its head to her.",
+  "grip": "right hand"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Burly, round-bellied angel man, a bearded herdsman with a thick topknot, chestnut wings, a long gold-tipped goad and a cream winged bull.",
   "idle": "He leans against his winged bull's flank, the long goad across his shoulders, glowering to the right.",
@@ -1194,6 +1584,32 @@
   "attack": "She slaps her open right palm round to the right at full stretch, coldly composed.",
   "defeated": "She lies on her back, eyes closed, her rose wings spread around her like petals.",
   "grip": "right hand"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Curvy adult angel woman with strong thighs, apricot hair in a tall crest-like tail, apricot wings with black-and-white tips, gold halo and heavy gold greaves with ridged knees and armoured heels.",
+  "idle": "She hovers upright on slowly beating wings, one gold knee drawn up high, remote and unblinking.",
+  "hurt": "She twists sideways in midair, wings askew, clutching her struck knee with a sharp gasp.",
+  "torn": "one gold knee plate split open, hip drape ripped away, shorts torn up one thigh",
+  "debuffed": "She hobbles bent over, dragging her heavy gold greaves like lead weights, wings drooping, worn out.",
+  "cry": "She slams down onto one gold knee, wings spread high, staring ahead without mercy.",
+  "windup": "She hangs in the air leaning back to the left, one gold heel cocked tight against her, focused.",
+  "attack": "She dives feet-first to the right, driving the same gold heel out at full stretch, unblinking.",
+  "defeated": "She lies on her back on her crumpled wings, dented greaves crossed, eyes closed.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Muscular adult angel man with copper skin, long straight black hair in a half-tail, dark brown-and-white osprey wings, halo, bare chest, silver-plated forearms and a long azure waistcloth.",
+  "idle": "He slides one silver forearm slowly along the other like sharpening a knife, silent and severe.",
+  "hurt": "He catches the blow on his crossed silver forearms, knees bending under it, teeth gritted.",
+  "torn": "one silver arm plate buckled and broken open, sash torn loose, waistcloth ripped to the hip",
+  "debuffed": "He sways on his feet behind a sagging guard, head heavy and wings drooping, dazed.",
+  "cry": "He draws a glowing azure line through the air with two stiff fingers, wings raised, coldly intent.",
+  "windup": "He coils back to the left, one stiff open hand raised high beside his head, staring severely.",
+  "attack": "He lunges to the right and chops the same stiff open hand down at full reach, merciless.",
+  "defeated": "He lies face down, wings fallen over his back, silver forearms stretched out ahead of him.",
+  "grip": "body"
  },
  {
   "id": "monk-elite-a",

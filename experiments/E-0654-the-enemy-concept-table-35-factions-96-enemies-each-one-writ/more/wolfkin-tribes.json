@@ -1,0 +1,1000 @@
+{
+ "plan": [
+  {
+   "id": "guardian-normal-c",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "enemy": "A shaggy wolfkin who plants a shield of split logs and chops with a falchion.",
+   "wears": "moss-green hide kilt, wide fur belt",
+   "colours": [
+    "dark brown",
+    "moss green",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "A boar hunter who braces a long crossbarred boar spear and stops every charge.",
+   "wears": "thick ochre hide cuirass, fur hip cloth",
+   "colours": [
+    "ochre",
+    "pelt brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "rogue-normal-c",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "A black-furred night raider who drops from the trees and stabs with two iron spikes.",
+   "wears": "dark grey hide loincloth, corded forearm wraps",
+   "colours": [
+    "black",
+    "charcoal grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "rogue-normal-d",
+   "member": "outcast raider",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "A curvy runaway who vaults over shields and stabs downward with a stolen short sword.",
+   "wears": "torn wine-red cloak, laced hide bra, shorts",
+   "colours": [
+    "wine red",
+    "tan",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "A tall pack warrior who carves wide cuts with a two-handed wooden sword edged with fangs.",
+   "wears": "cream fur bandeau, split ochre hide skirt",
+   "colours": [
+    "cream",
+    "ochre",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "enemy": "A grey-muzzled veteran who parries with a long bone baton and cuts with a broadsword.",
+   "wears": "bone-slat vest, open; forest-green kilt",
+   "colours": [
+    "silver grey",
+    "forest green",
+    "bone"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "A slender wolfkin who leaps screaming onto foes and mauls them with bear-claw gloves.",
+   "wears": "black bearskin gloves, tiny black fur bikini",
+   "colours": [
+    "black",
+    "ivory",
+    "rust red"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "A huge cream-furred warrior who barrels in, battering with a spiked oak club in each fist.",
+   "wears": "ragged brown hide loincloth, rope armbands",
+   "colours": [
+    "cream",
+    "oak brown",
+    "dark red"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "member": "outcast raider",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "enemy": "An exiled soldier who fires a heavy matchlock musket from a forked wooden rest.",
+   "wears": "faded mustard army jacket, hide shorts, powder flasks",
+   "colours": [
+    "mustard",
+    "pelt brown",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "An elk hunter who hurls long heavy darts from far back with a carved spear-thrower.",
+   "wears": "tawny elk-hide shoulder wrap, short fur kilt",
+   "colours": [
+    "tawny",
+    "dark brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "A hill hunter who whirls a braided sling and cracks skulls with stone after stone.",
+   "wears": "slate-grey hide halter, short skirt, stone pouches",
+   "colours": [
+    "slate grey",
+    "ochre",
+    "cream"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "A russet-furred forest hunter who snaps off bolt after bolt from a light hunting crossbow.",
+   "wears": "chest bandolier of bolts, forest-green hide breeches",
+   "colours": [
+    "russet",
+    "forest green",
+    "tan"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "enemy": "A strong-armed front-line warrior who hurls heavy knob-headed clubs that break bones and shields.",
+   "wears": "brown hide bra, fur-trimmed kilt, club belt",
+   "colours": [
+    "chestnut brown",
+    "cream",
+    "moss green"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "enemy": "A stout skirmisher who shelters behind a narrow plank shield and throws barbed bone-tipped darts.",
+   "wears": "grey fur shoulder cape, ochre loincloth",
+   "colours": [
+    "ash grey",
+    "ochre",
+    "bone"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "musclegut",
+   "enemy": "A big-bellied fungus witch who lobs giant dried puffballs that burst into choking spores.",
+   "wears": "hide face wrap, fungus-hung belt, brown loincloth",
+   "colours": [
+    "mushroom brown",
+    "sickly yellow",
+    "cream"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "An adder hunter who hurls birch-bark flasks that splash burning snake venom over her foes.",
+   "wears": "adder-skin bandeau and hip wrap, hide gloves",
+   "colours": [
+    "olive green",
+    "black",
+    "birch white"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "A knot-witch who pulls knots tight in glowing sinew cords, binding enemy arms and legs.",
+   "wears": "knotted cord bodice over hide, long split skirt",
+   "colours": [
+    "plum",
+    "bone",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "enemy": "A heavy old witch who snaps bear jawbones shut, clamping ghostly jaws around enemy legs.",
+   "wears": "shaggy black hide mantle, long grey loincloth",
+   "colours": [
+    "black",
+    "ghostly teal",
+    "ivory"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "enemy": "A burial-ground witch who slams a stone-headed staff, driving bone spikes up beneath everyone.",
+   "wears": "open earth-brown hide robe, vertebra necklace",
+   "colours": [
+    "earth brown",
+    "bone",
+    "stone grey"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "A fang-witch who flings teeth from a hide pouch, swelling into a storm of glowing fangs.",
+   "wears": "white hide halter, red-painted split loincloth",
+   "colours": [
+    "white",
+    "blood red",
+    "wolf grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "A fire witch who aims a great carved tusk and shoots one red firebolt from its tip.",
+   "wears": "scorched red hide sash, low brown wrap",
+   "colours": [
+    "ember red",
+    "ivory",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "enemy": "A marsh witch whose rib-caged staff holds a ball of blue foxfire, which she hurls.",
+   "wears": "dark green hide wrap dress, bare shoulders",
+   "colours": [
+    "foxfire blue",
+    "dark green",
+    "bone"
+   ]
+  },
+  {
+   "id": "summoner-normal-c",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "A grave-witch who beckons with a bone sceptre, raising a giant clawed hand of bones.",
+   "wears": "finger-bone collar, black hide bra, grey skirt",
+   "colours": [
+    "bone",
+    "black",
+    "pale violet"
+   ]
+  },
+  {
+   "id": "summoner-normal-d",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "A bramble shaman who raises a blackthorn staff and calls up snarling wolves of twisted thorns.",
+   "wears": "bramble-wound shoulder pelt, green hide kilt",
+   "colours": [
+    "forest green",
+    "thorn brown",
+    "berry red"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "A war-horn blower whose long wooden horn wraps the pack in golden, strengthening breath.",
+   "wears": "ochre-striped hide stole, short grey fur kilt",
+   "colours": [
+    "wolf grey",
+    "ochre",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "A ward-witch who shakes a staff of small painted hides, casting green spirit shields on packmates.",
+   "wears": "painted hide poncho, short; bare legs",
+   "colours": [
+    "leaf green",
+    "tan",
+    "white"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "musclegut",
+   "enemy": "An ember shaman who blows across a skull bowl of coals, settling cursed cinders on foes.",
+   "wears": "charred bone necklace, soot-black hide skirt",
+   "colours": [
+    "soot black",
+    "ember orange",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "A lash-witch whose whip of vertebrae burns with violet ghost fire and leaves cursed welts.",
+   "wears": "grey hide corset, violet-dyed hip cloth",
+   "colours": [
+    "violet",
+    "wolf grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "member": "hawk-master",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "A cliff falconer who whirls a feathered lure, bringing her peregrine diving onto enemy heads.",
+   "wears": "slate-blue hide vest, falconry glove, fur shorts",
+   "colours": [
+    "slate blue",
+    "cream",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "member": "hawk-master",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "A deep-forest tracker who slips his russet lynx from its leash and follows with a long knife.",
+   "wears": "coiled leash across chest, bark-brown hide leggings",
+   "colours": [
+    "russet",
+    "bark brown",
+    "forest green"
+   ]
+  },
+  {
+   "id": "monk-normal-c",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "A quick wolfkin who fights low on all fours, sweeping legs and springing into two-footed kicks.",
+   "wears": "short forest-green loincloth, hide shin wraps",
+   "colours": [
+    "sandy brown",
+    "forest green",
+    "cream"
+   ]
+  },
+  {
+   "id": "monk-normal-d",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "enemy": "A powerful pack brawler who crashes in with elbows and headbutts, then throws foes over her hip.",
+   "wears": "ochre chest wrap, brown hide shorts, elbow wraps",
+   "colours": [
+    "ochre",
+    "dark brown",
+    "wolf grey"
+   ]
+  }
+ ],
+ "read": 0,
+ "rows": [
+  {
+   "id": "guardian-normal-c",
+   "who": "A shaggy wolfkin warrior who plants a shield of split logs and chops with a falchion.",
+   "member": "pack warriors",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "look": "Wide wolf's head, long shaggy dark brown fur, drooping whiskers, fringe falling over small grey eyes, barrel chest, thick heavy limbs.",
+   "expression": "grumbling, brows lowered",
+   "clothes": "Moss-green hide kilt, wide dark brown fur belt with an iron ring, moss-green cloth bands round the shins, bare shaggy chest.",
+   "weapon": "split-log shield and broad iron falchion",
+   "colours": [
+    "dark brown",
+    "moss green",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "who": "An athletic wolfkin boar hunter who braces a long crossbarred spear and stops every charge.",
+   "member": "hunters",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "look": "Bronze human skin, square adult jaw, dark brown wolf ears and tail, black hair in tight rows of braids, amber eyes, muscular legs.",
+   "expression": "braced, daring them closer",
+   "clothes": "Thick ochre hide cuirass laced at the sides, brown fur hip cloth, bone plates tied over the shins, bare arms and thighs.",
+   "weapon": "long boar spear with an iron crossbar",
+   "colours": [
+    "ochre",
+    "pelt brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "rogue-normal-c",
+   "who": "A black-furred wolfkin night raider who drops from the trees and stabs with two iron spikes.",
+   "member": "pack warriors",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "look": "Sleek adult wolf's head, short jet-black fur, pale bone-coloured claw marks painted down both arms, slitted yellow-green eyes, taut climber's muscles.",
+   "expression": "silent, ears laid flat",
+   "clothes": "Dark grey hide loincloth, charcoal cords wound tightly round both forearms, a coil of climbing cord at the hip, bare chest and feet.",
+   "weapon": "two long iron spikes with bone grips",
+   "colours": [
+    "black",
+    "charcoal grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "rogue-normal-d",
+   "who": "A curvy wolfkin outlaw who darts round the flank and stabs with a steel short sword.",
+   "member": "outcast raiders",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "look": "Golden-tan human skin, sandy wolf ears and tail, tousled dark blonde hair to the shoulders, grey-green eyes, small scar across the chin.",
+   "expression": "sharp, eyeing an opening",
+   "clothes": "Short torn wine-red cloak pinned at one shoulder, tan laced hide bra, short tan hide shorts, scuffed knee boots, scabbard on a belt.",
+   "weapon": "steel short sword with a plain crossguard",
+   "colours": [
+    "wine red",
+    "tan",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "who": "A tall wolfkin warrior who carves wide cuts with a two-handed wooden sword edged with fangs.",
+   "member": "pack warriors",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "look": "Tall, deep tan human skin, cream wolf ears and tail, long dark brown waves swept over one shoulder, dark eyes, ochre-painted lower lip.",
+   "expression": "cold, measuring stare",
+   "clothes": "Cream fur bandeau, long ochre hide skirt split up both thighs, dark brown plaited belt, dark brown hide bands round the upper arms.",
+   "weapon": "two-handed wooden sword edged with fangs",
+   "colours": [
+    "cream",
+    "ochre",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "who": "A grey-muzzled wolfkin veteran who parries with a long bone baton and cuts with a broadsword.",
+   "member": "pack warriors",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "look": "Weathered wolf's head, silver-grey fur, whitened muzzle, short bristling beard, steady dark green eyes, old sword scars slanting across the chest.",
+   "expression": "unhurried, hard-eyed",
+   "clothes": "Open vest of bone slats laced with cord over a bare chest, forest-green kilt, plain hide belt, low fur-lined boots.",
+   "weapon": "steel broadsword and long bone parrying baton",
+   "colours": [
+    "silver grey",
+    "forest green",
+    "bone"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "who": "A slender wolfkin warrior who rushes in screaming and hacks two-handed with a sharpened antler pick.",
+   "member": "pack warriors",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "look": "Ivory human skin, black wolf ears and tail, jagged black hair flying loose, rust-red paint from eyes to jaw, wide pale brown eyes.",
+   "expression": "screaming, eyes huge",
+   "clothes": "Tiny black fur bikini, rust-red cord tied at one thigh, black hide wraps round both forearms, bare midriff and feet.",
+   "weapon": "two-handed war pick with a sharpened antler spike",
+   "colours": [
+    "black",
+    "ivory",
+    "rust red"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "who": "A huge cream-furred wolfkin who barrels in, battering with a spiked oak club in each fist.",
+   "member": "pack warriors",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "look": "Huge, heavy-jawed wolf's head, thick cream fur, dark red paint smeared over muzzle and throat, light blue eyes, massive chest and thighs.",
+   "expression": "roaring, spittle flying",
+   "clothes": "Ragged brown hide loincloth on a knotted rope, one thick frayed rope slung across the massive chest, otherwise bare.",
+   "weapon": "two oak clubs studded with iron spikes",
+   "colours": [
+    "cream",
+    "oak brown",
+    "dark red"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "who": "A thickset wolfkin exile who fires a heavy matchlock musket from a forked wooden rest.",
+   "member": "outcast raiders",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "look": "Ruddy fair human skin, broad adult face, pelt-brown wolf ears and tail, brown hair in a rough low bun, hazel eyes, powder-smudged cheek.",
+   "expression": "flat, unimpressed squint",
+   "clothes": "Faded mustard army jacket with brass buttons, open over a brown hide bra, short hide shorts, belt of wooden powder flasks, worn boots.",
+   "weapon": "heavy matchlock musket and forked wooden rest",
+   "colours": [
+    "mustard",
+    "pelt brown",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "who": "A broad wolfkin elk hunter who hurls long heavy darts from far back with a carved spear-thrower.",
+   "member": "hunters",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "look": "Long-jawed wolf's head, tawny fur with dark brown ears and brow, thick neck ruff, light golden eyes, very broad throwing shoulders.",
+   "expression": "gauging distance, jaw tight",
+   "clothes": "Tawny elk-hide wrap over one shoulder, short dark brown fur kilt, long bone toggles on the belt, dart case across the back.",
+   "weapon": "carved bone spear-thrower and long heavy darts",
+   "colours": [
+    "tawny",
+    "dark brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "who": "An athletic wolfkin hill hunter who whirls a braided sling and cracks skulls with stone after stone.",
+   "member": "hunters",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "look": "Reddish-tan human skin, slate-grey wolf ears and tail, black hair cut short and windblown, ochre dots across the brow, black eyes.",
+   "expression": "sharp, lips pressed thin",
+   "clothes": "Slate-grey hide halter, short slate skirt slit at the side, two bulging ochre stone pouches on the belt, cream fur boots.",
+   "weapon": "long braided sling and smooth river stones",
+   "colours": [
+    "slate grey",
+    "ochre",
+    "cream"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "who": "A russet-furred wolfkin hunter who snaps off bolt after bolt from a light hunting crossbow.",
+   "member": "hunters",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "look": "Fine-boned adult wolf's head, russet fur with a tan throat and belly, tufted cheeks, leaf-green eyes, lean waist, well-cut chest.",
+   "expression": "brisk, bolt between teeth",
+   "clothes": "Tan hide bandolier of bolts across a bare chest, forest-green hide breeches cut off at the knee, tan fingerless gloves, bare feet.",
+   "weapon": "light wooden hunting crossbow with short bolts",
+   "colours": [
+    "russet",
+    "forest green",
+    "tan"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "who": "A broad-backed wolfkin front-line warrior who hurls heavy knob-headed clubs that break bones and shields.",
+   "member": "pack warriors",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "look": "Dark umber human skin, chestnut wolf ears and tail, big coiled hair held by a moss-green band, brown eyes, powerful shoulders and thighs.",
+   "expression": "scornful, nose wrinkled",
+   "clothes": "Chestnut hide bra, moss-green kilt trimmed with cream fur, broad belt with four clubs hanging from loops, cream fur wristbands.",
+   "weapon": "heavy knob-headed wooden throwing clubs",
+   "colours": [
+    "chestnut brown",
+    "cream",
+    "moss green"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "who": "A stout wolfkin skirmisher who shelters behind a narrow plank shield and throws barbed bone-tipped darts.",
+   "member": "pack warriors",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "look": "Short-muzzled wolf's head, fluffy ash-grey fur, dark nose bridge, bushy pale eyebrows, copper-brown eyes, stocky frame with a solid belly.",
+   "expression": "gruff, peering over shield",
+   "clothes": "Grey fur shoulder cape fastened with a bone pin, ochre hide loincloth, thick ochre hide wraps round the shins, bare chest and belly.",
+   "weapon": "barbed bone-tipped darts and narrow plank shield",
+   "colours": [
+    "ash grey",
+    "ochre",
+    "bone"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "who": "A big-bellied wolfkin witch who lobs giant dried puffballs that burst into choking yellow spores.",
+   "member": "bone witches",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "musclegut",
+   "look": "Wolf's head, mushroom-brown fur dusted with yellow spores, small shelf fungi growing on heavy shoulders, cloudy yellow eyes, big hard belly.",
+   "expression": "dull, glowering stare",
+   "clothes": "Cream hide wrap tied over the muzzle, rope belt hung with dried fungus and small bones, brown hide loincloth, bare belly.",
+   "weapon": "giant dried puffballs leaking yellow spores",
+   "colours": [
+    "mushroom brown",
+    "sickly yellow",
+    "cream"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "who": "A slender wolfkin adder hunter who hurls birch-bark flasks that splash burning snake venom.",
+   "member": "hunters",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "look": "Olive human skin, narrow adult face, black wolf ears and tail, thin black braid, yellow-green eyes, black adder zigzag painted down the stomach.",
+   "expression": "venomous, chin lifted",
+   "clothes": "Olive and black patterned adder-skin bandeau, matching low hip wrap, black hide hand wraps, birch-bark flasks hanging from a shoulder strap.",
+   "weapon": "white birch-bark flasks dripping green venom",
+   "colours": [
+    "olive green",
+    "black",
+    "birch white"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "who": "A voluptuous wolfkin marrow-witch who draws enemies' strength out in glowing streams through a hollow bone.",
+   "member": "bone witches",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "look": "Mature adult face, light brown human skin, long loose dark plum-tinted waves, brown wolf ears and tail, plum-coloured eyes, full plum-painted lips.",
+   "expression": "possessive, slow-burning stare",
+   "clothes": "Low plum-dyed hide bodice, long pelt-brown hide skirt split to the hip, brown fur stole around the elbows, split marrow bones hanging from the belt.",
+   "weapon": "long hollow marrow bone drawing in plum-coloured light",
+   "colours": [
+    "plum",
+    "bone",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "who": "A heavy wolfkin witch who snaps bear jawbones shut, clamping ghostly jaws around enemy legs.",
+   "member": "bone witches",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "look": "Massive old wolf's head, faded black fur grizzled at the cheeks, long tangled chin beard, glowing teal eyes, wide sloping shoulders, heavy belly.",
+   "expression": "grim, jaws clenched",
+   "clothes": "Shaggy black hide mantle open over the furry chest, long grey hide loincloth, ivory bear teeth sewn along the belt, bare feet.",
+   "weapon": "hinged ivory bear jawbones glowing ghostly teal",
+   "colours": [
+    "black",
+    "ghostly teal",
+    "ivory"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "who": "A wolfkin earth shaman who slams down a heavy bone staff, driving jagged bone spikes up beneath everyone.",
+   "member": "bone witches",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "look": "Gaunt-cheeked old wolf's head, earth-brown fur streaked with grey, white jagged spikes painted up the belly, glowing dark gold eyes, lean old muscle.",
+   "expression": "stern, fangs clenched",
+   "clothes": "Earth-brown hide wrap knotted low at the hips, row of upright bone spines along a hide shoulder mantle, bare chest and feet.",
+   "weapon": "heavy bone staff, jagged bone spikes erupting from earth",
+   "colours": [
+    "earth brown",
+    "bone",
+    "dark gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "who": "An athletic wolfkin fang-witch who flings teeth from a pouch, swelling into a storm of glowing fangs.",
+   "member": "bone witches",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "look": "Black-brown human skin, wolf-grey ears and tail, short white-dyed hair in spikes, light grey eyes, row of red fangs painted across the jaw.",
+   "expression": "snarling, arm flung wide",
+   "clothes": "White hide halter, white split loincloth painted with blood-red teeth, wolf-grey fur cuffs at the wrists, open hide pouch at the hip.",
+   "weapon": "handful of teeth swelling into glowing fangs",
+   "colours": [
+    "white",
+    "blood red",
+    "wolf grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "who": "A slender wolfkin ice witch who grows one heavy spike of dark ice on an antler and hurls it.",
+   "member": "bone witches",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "slender",
+   "look": "Slim adult wolf's head, dark brown fur, mane tips and whiskers white with frost, glowing pale blue eyes, long clever fingers.",
+   "expression": "intense, muzzle lowered",
+   "clothes": "Midnight-blue hide sash across the bare chest, low dark brown hide wrap at the hips, white fur cuffs at the wrists.",
+   "weapon": "frost-covered antler tipped with a heavy dark ice spike",
+   "colours": [
+    "midnight blue",
+    "frost white",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "who": "A thickset wolfkin marsh witch who hurls a ball of blue foxfire from her rib-caged staff.",
+   "member": "bone witches",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "look": "Soft-jawed adult face, pale olive skin, long damp dark green hair, dark wolf ears and tail, foxfire-blue eyes, glowing blue freckles.",
+   "expression": "brooding, sullen glare",
+   "clothes": "Dark green hide wrap dress leaving the shoulders bare, short at the thighs, bone pins at the side, wide belt of plaited marsh moss.",
+   "weapon": "rib-caged staff holding a ball of blue foxfire",
+   "colours": [
+    "foxfire blue",
+    "dark green",
+    "bone"
+   ]
+  },
+  {
+   "id": "summoner-normal-c",
+   "who": "A curvy wolfkin grave-witch who beckons with a bone sceptre, raising a giant clawed bone hand.",
+   "member": "bone witches",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "look": "Porcelain-pale skin, heart-shaped adult face, black wolf ears and tail, long black hair with a straight centre parting, pale violet eyes, darkened eyelids.",
+   "expression": "cold, beckoning gaze",
+   "clothes": "Wide collar of finger bones, black hide bra, pale violet cords crisscrossing the bare stomach, low grey hide skirt slit at the front.",
+   "weapon": "bone sceptre and a giant clawed skeleton hand",
+   "colours": [
+    "bone",
+    "black",
+    "pale violet"
+   ]
+  },
+  {
+   "id": "summoner-normal-d",
+   "who": "A broad wolfkin bramble shaman whose blackthorn staff calls up snarling wolves of twisted thorns.",
+   "member": "bone witches",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "look": "Rugged wolf's head, thorn-brown fur, berry-red juice smeared across the eyes, leaves caught in a thick mane, deep green eyes.",
+   "expression": "fierce, barking a call",
+   "clothes": "Thorn-brown pelt mantle threaded with living brambles and red berries, forest-green hide kilt, bare muscular chest, bare feet.",
+   "weapon": "blackthorn staff and snarling wolves of thorns",
+   "colours": [
+    "forest green",
+    "thorn brown",
+    "berry red"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "who": "A lean wolfkin horn blower whose long wooden horn wraps the pack in golden, strengthening breath.",
+   "member": "bone witches",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "look": "Long-necked wolf's head, wolf-grey fur, pale gold spirals painted over the ribs, mane shaved to a narrow ridge, bright hazel eyes.",
+   "expression": "cheeks puffed, resolute",
+   "clothes": "Broad ochre-striped hide sash slung from shoulder to hip across the bare chest, short grey fur kilt, ochre cords round the ankles.",
+   "weapon": "long wooden war horn breathing golden light",
+   "colours": [
+    "wolf grey",
+    "ochre",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "who": "A slender wolfkin ward-witch who shakes a staff of painted hides, casting green spirit shields on packmates.",
+   "member": "bone witches",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "look": "Warm tan human skin, high-browed adult face, white wolf ears and tail, light brown hair in two long loose tails, leaf-green eyes.",
+   "expression": "protective, chanting firmly",
+   "clothes": "Short tan hide poncho painted with white and leaf-green shield signs, small white hide loincloth beneath, bare legs, tan ankle wraps.",
+   "weapon": "staff hung with small painted hides, glowing green",
+   "colours": [
+    "leaf green",
+    "tan",
+    "white"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "who": "A big-bellied wolfkin ember shaman who blows cursed cinders onto foes from a skull bowl of coals.",
+   "member": "bone witches",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "musclegut",
+   "look": "Heavy-browed wolf's head, soot-black fur, ash-grey hands and muzzle, glowing orange cracks painted over the great belly, ember-orange eyes.",
+   "expression": "blowing, eyes narrowed",
+   "clothes": "Necklace of charred bones, long soot-black hide skirt with burnt edges, broad ash-grey belt, bare chest and belly.",
+   "weapon": "skull bowl of glowing coals and swirling cinders",
+   "colours": [
+    "soot black",
+    "ember orange",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "who": "A curvy wolfkin lash-witch whose whip of vertebrae burns with violet ghost fire and leaves cursed welts.",
+   "member": "bone witches",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "look": "Cool beige human skin, sharp-chinned adult face, wolf-grey ears and tail, silver-violet hair swept to one side, glowing violet eyes, dark lips.",
+   "expression": "cruel, crooked smirk",
+   "clothes": "Tight wolf-grey hide corset with bone clasps, short violet-dyed hide skirt slit high at the hip, spiny bone shoulder guard, tall hide boots.",
+   "weapon": "whip of vertebrae burning with violet ghost fire",
+   "colours": [
+    "violet",
+    "wolf grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "who": "An athletic wolfkin raven-keeper whose two big ravens mob faces while she chops with a hatchet.",
+   "member": "hawk-masters",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "look": "Weathered copper skin, strong-nosed adult face, brown wolf ears and tail, cream-blonde hair in a short stubby braid, slate-blue eyes, wiry build.",
+   "expression": "shrewd, calling harshly",
+   "clothes": "Slate-blue hide vest closed over the chest with bone toggles, thick claw-scratched hide shoulder pads, short pelt-brown fur shorts, cream fur leg wraps.",
+   "weapon": "iron hatchet and two big dark ravens",
+   "colours": [
+    "slate blue",
+    "raven black",
+    "cream"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "who": "A lean wolfkin tracker who slips his russet lynx from its leash and follows with a long knife.",
+   "member": "hawk-masters",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "look": "Lean wolf's head, bark-brown fur brindled with darker streaks, pale chin, ragged mane tied at the nape, light green eyes, rangy limbs.",
+   "expression": "crouched, sniffing the air",
+   "clothes": "Coiled hide leash across the bare chest, bark-brown hide leggings with a front flap, forest-green hide hood pushed back, soft hide shoes.",
+   "weapon": "long hunting knife and a snarling russet lynx",
+   "colours": [
+    "russet",
+    "bark brown",
+    "forest green"
+   ]
+  },
+  {
+   "id": "monk-normal-c",
+   "who": "A slender wolfkin who ducks inside a weapon's reach and tears with bare claws and fangs.",
+   "member": "pack warriors",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "slender",
+   "look": "Slim adult wolf's head, long white fangs, sandy-brown fur, cream belly and hands, dark stripe down the spine, turquoise eyes, wiry arms.",
+   "expression": "jaws open, eyes locked",
+   "clothes": "Short forest-green loincloth, thick cream hide guards laced from wrist to elbow, thin green cord at the neck, bare chest and feet.",
+   "weapon": "bare hooked claws and snapping fangs",
+   "colours": [
+    "sandy brown",
+    "forest green",
+    "cream"
+   ]
+  },
+  {
+   "id": "monk-normal-d",
+   "who": "A powerful wolfkin brawler who crashes in with elbows and headbutts, then throws foes over her hip.",
+   "member": "pack warriors",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "look": "Light brown human skin, wide adult face, crooked broken nose, dark brown wolf ears and tail, short dark curls, grey-brown eyes, heavy thighs.",
+   "expression": "bullish, forehead lowered",
+   "clothes": "Broad ochre hide band wound tightly round the chest, short dark brown hide shorts, thick wolf-grey fur elbow wraps, bare midriff and feet.",
+   "weapon": "wrapped elbows, hard forehead and gripping hands",
+   "colours": [
+    "ochre",
+    "dark brown",
+    "wolf grey"
+   ]
+  }
+ ],
+ "done": 1
+}

@@ -12,6 +12,18 @@
   "place": "late afternoon, clear sky, a narrow mountain pass between tall rocks"
  },
  {
+  "id": "guardian-normal-c",
+  "pose": "it digs in behind its big round shield, bearded axe hooked over the rim, teeth clenched stubbornly at the viewer.",
+  "movement": false,
+  "place": "frosty dawn, the doorway of a turf-roofed longhouse"
+ },
+ {
+  "id": "guardian-normal-d",
+  "pose": "it squats behind its tiger-faced tower shield, peering warily over the top at the viewer, broad chopper sweeping out low beside it.",
+  "movement": true,
+  "place": "dusty late afternoon, the gate yard of a mud-brick garrison fort"
+ },
+ {
   "id": "guardian-elite-a",
   "pose": "it shoots its long bony neck out from the armoured shell, hooked beak snapping at the viewer with a heavy glare.",
   "movement": true,
@@ -46,6 +58,18 @@
   "pose": "it smashes its huge studded iron club into the ground before the viewer, dirt bursting up, tusked jaw thrust forward in fury",
   "movement": true,
   "place": "hot noon, dry wind, a ruined orc camp of hide tents"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "pose": "it wades forward, sweeping its huge two-handed sword in a wide, low, flat arc toward the viewer, with a swaggering, contemptuous stare.",
+  "movement": true,
+  "place": "hazy noon, a wooden drawbridge before a gatehouse with snapped pikes"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "pose": "it leans on one huge bony fist and hoists its iron-headed battering ram upright like a club, glowering sullenly down at the viewer.",
+  "movement": true,
+  "place": "grey evening, drizzle, a smashed town gate with splintered doors"
  },
  {
   "id": "heavyweight-elite-a",
@@ -84,6 +108,18 @@
   "place": "warm evening, the courtyard of an abandoned roadside inn"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "pose": "it holds its long poleaxe upright before its open visor in a grim duel salute, measuring the viewer with a stern stare.",
+  "movement": false,
+  "place": "clear noon, an old tournament yard with rotting wooden fences"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "pose": "it prowls straight at the viewer, bent low, long broad-bladed spear trailing behind it, gouged skull lowered and sea-green lights staring.",
+  "movement": false,
+  "place": "hot moonlit night, a narrow street of flat-roofed clay houses"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "pose": "it stretches into a long, perfect lunge, rapier point flying at the viewer, parrying dagger held behind, chin haughtily raised",
   "movement": true,
@@ -118,6 +154,18 @@
   "pose": "it pounces down on the viewer from above, long sharpened finger bones spread to claw, shrieking, shroud ends streaming behind it",
   "movement": true,
   "place": "moonlit night, a crowded old graveyard with leaning headstones"
+ },
+ {
+  "id": "berserker-normal-c",
+  "pose": "it leaps high at the viewer with knees drawn up, hooked falx swung back over its skull, howling with jaw flung open.",
+  "movement": true,
+  "place": "wild red dawn, strong wind, the broken stone wall of a hill fort"
+ },
+ {
+  "id": "berserker-normal-d",
+  "pose": "it bursts up from a low crouch, swinging its obsidian-toothed war club upward at the viewer, filed teeth bared in war-crazed fury.",
+  "movement": true,
+  "place": "stormy noon, warm rain, a jungle path beside a stone ball court"
  },
  {
   "id": "berserker-elite-a",
@@ -156,6 +204,18 @@
   "place": "green early morning, soft mist, a mossy old forest full of tall ferns"
  },
  {
+  "id": "sniper-normal-c",
+  "pose": "it bends over its heavy matchlock on the forked rest, sighting patiently down the smoking barrel at the viewer with one teal light.",
+  "movement": false,
+  "place": "still early morning, thin mist, a low dyke beside a canal windmill"
+ },
+ {
+  "id": "sniper-normal-d",
+  "pose": "it faces the viewer squarely, breastbone pressed into its bronze hand ballista, one iron bolt aimed straight out, gaze calm and exact.",
+  "movement": false,
+  "place": "bright forenoon, an earth siege ramp against a white stone wall"
+ },
+ {
   "id": "sniper-elite-a",
   "pose": "he stands parade-straight and levels his very long flintlock rifle at the viewer, disdainful and unblinking behind the brass monocle.",
   "movement": false,
@@ -190,6 +250,18 @@
   "pose": "it runs across the picture and twists back to shoot its small horn bow at the viewer, brisk and alert, kaftan flapping",
   "movement": true,
   "place": "windy noon, dry steppe grass beside a ring of felt tents"
+ },
+ {
+  "id": "shooter-normal-c",
+  "pose": "it rips a paper cartridge open with its teeth, short carbine smoking upright in one hand, staring briskly at the viewer.",
+  "movement": false,
+  "place": "pale winter noon, the yard of an empty cavalry stable"
+ },
+ {
+  "id": "shooter-normal-d",
+  "pose": "it aims one light crossbow at the viewer and one off to the side, spare hands snapping in bolts, its glare twitchy.",
+  "movement": false,
+  "place": "late night, torchlight, a ruined armoury with fallen weapon racks"
  },
  {
   "id": "shooter-elite-a",
@@ -228,6 +300,18 @@
   "place": "late night, lantern light, a wide mine tunnel with timber props"
  },
  {
+  "id": "thrower-normal-c",
+  "pose": "it spins out from behind its long woven shield, a many-bladed knife whirling from its hand toward the viewer, chin thrust out fiercely.",
+  "movement": true,
+  "place": "golden evening, tall dry grass around a lone baobab tree"
+ },
+ {
+  "id": "thrower-normal-d",
+  "pose": "it bends its whole body back and whips the long staff sling overhead, teeth bared at the viewer with the strain.",
+  "movement": true,
+  "place": "cloudy morning, a stony slope below a besieged hill castle"
+ },
+ {
   "id": "thrower-elite-a",
   "pose": "it raises a lead-weighted dart above its tall curved shield, ready to throw, with a hard, disciplined glare at the viewer",
   "movement": false,
@@ -262,6 +346,18 @@
   "pose": "it leans in eagerly under the box launcher on its shoulder as fire arrows hiss out toward the viewer",
   "movement": true,
   "place": "blue evening, a bamboo grove beside flooded rice fields"
+ },
+ {
+  "id": "artillerist-normal-c",
+  "pose": "it squats wide against the recoil, volley gun at its hip blasting seven flames past the viewer, dour behind its clay pipe.",
+  "movement": true,
+  "place": "murky dusk, a brick gun platform on a harbour fort"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "pose": "it lifts the smoking match before its jutting jaw, iron swivel gun hanging from its other fist, squinting surlily at the viewer.",
+  "movement": false,
+  "place": "windy grey morning, a stony beach beside a wrecked wooden warship"
  },
  {
   "id": "artillerist-elite-a",
@@ -300,6 +396,18 @@
   "place": "early morning, a dim crypt lined with stone coffins"
  },
  {
+  "id": "area-damage-wizard-normal-c",
+  "pose": "it slams its stone-headed staff down and a ring of sharp bone spikes bursts up around it, glaring at the viewer in solemn wrath.",
+  "movement": true,
+  "place": "midwinter sunset, a long avenue of tall stones across a bare plain"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "pose": "it tips its blazing brazier staff high over the viewer, embers raining down, its burning stare feverish beneath the flames on its skull.",
+  "movement": true,
+  "place": "windless night, stone river steps stacked with funeral pyres"
+ },
+ {
   "id": "area-damage-wizard-elite-a",
   "pose": "it strikes the great cracked bell with its iron hammer, the air rippling outward, roaring at the viewer with hanging jaw",
   "movement": true,
@@ -334,6 +442,18 @@
   "pose": "it looks aloofly at the viewer over its open bone fan, skull lowered, a pale pink bolt gathering along the edge",
   "movement": false,
   "place": "spring night, a palace garden with paper lanterns and a pond"
+ },
+ {
+  "id": "single-target-wizard-normal-c",
+  "pose": "it stands tall and motionless, slim black wand pointed at the viewer, one violet lance leaving the tip, coldly menacing.",
+  "movement": false,
+  "place": "dead of night, thick fog, a lane between old stone mausoleums"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "pose": "it stands half turned away and levels its glowing jade sceptre back at the viewer, glaring haughtily over one shoulder.",
+  "movement": false,
+  "place": "blazing sunrise, the high top platform of a jungle step pyramid"
  },
  {
   "id": "single-target-wizard-elite-a",
@@ -372,6 +492,18 @@
   "place": "hot evening, a pillared courtyard before a rock-cut tomb"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "pose": "it runs two raised fingers along its straight sword, paper charms bursting into crimson fire behind them, chanting severely at the viewer.",
+  "movement": false,
+  "place": "rainy midnight, an abandoned mountain temple hall with a cold incense burner"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "pose": "it twists far round with its ice-edged war scythe drawn back to reap the viewer, misty sockets bleak above a frozen snarl.",
+  "movement": true,
+  "place": "blue dusk, blizzard, a mountain pass with snow-buried supply wagons"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "pose": "he sweeps the red-hot glaive in a wide glowing arc, bony tail lashing, snarling smoke at the viewer.",
   "movement": true,
@@ -406,6 +538,18 @@
   "pose": "it shakes its huge iron key ring at the viewer, scowling sourly, while two rusty skeleton guards climb up beside it",
   "movement": true,
   "place": "midnight, candlelight, a crypt stairway with open floor slabs"
+ },
+ {
+  "id": "summoner-normal-c",
+  "pose": "it holds its glowing raven skull aloft and stares hungrily at the sky, while a flock of bone ravens dives toward the viewer.",
+  "movement": false,
+  "place": "dark stormy evening, a ploughed field strewn with old shields and helmets"
+ },
+ {
+  "id": "summoner-normal-d",
+  "pose": "it flings a handful of dragon teeth toward the viewer, small spear skeletons sprouting where they land, its jaw sternly pronouncing doom.",
+  "movement": true,
+  "place": "sultry noon, freshly turned red earth beside a ruined country altar"
  },
  {
   "id": "summoner-elite-a",
@@ -444,6 +588,18 @@
   "place": "winter evening, a ruined abbey choir with rotten wooden stalls"
  },
  {
+  "id": "support-mage-normal-c",
+  "pose": "it walks at the viewer, thrusting out its shining silver hand reliquary like a command to halt, its one-eyed gaze grave and imploring.",
+  "movement": false,
+  "place": "chilly sunrise, an army camp of torn canvas tents"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "pose": "it stands rigid with both bone drumsticks raised high over its blue-glowing war drum, its marching stare fixed straight on the viewer.",
+  "movement": false,
+  "place": "foggy noon, a parade ground before empty stone barracks"
+ },
+ {
   "id": "support-mage-elite-a",
   "pose": "He yanks his glowing copper thread upward and a half-wired skeleton jerks upright before him, his narrowed eyes on the viewer.",
   "movement": true,
@@ -478,6 +634,18 @@
   "pose": "it hunches over its drop spindle and tugs a glowing red thread stretched toward the viewer, with a spiteful sideways glare",
   "movement": false,
   "place": "gloomy evening, a thatched cottage room strung with cobwebs"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "pose": "it squats over its wooden effigy, small iron hammer raised above a glowing nail, grinning maliciously up at the viewer.",
+  "movement": false,
+  "place": "greenish twilight, low mist, a black peat bog with sunken logs"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "pose": "it thrusts its rune-cut pole at the viewer, the amber-eyed horse skull looming nearest, its own jaw half open in accusation.",
+  "movement": false,
+  "place": "cold bright night, northern lights, a rocky shore beside a fjord"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -516,6 +684,18 @@
   "place": "rainy noon, a convent yard with a broken wall"
  },
  {
+  "id": "paladin-normal-c",
+  "pose": "it stands square like a gate, iron ringed staff planted upright, glowing prayer beads wound round its raised fist, frowning watchfully at the viewer.",
+  "movement": false,
+  "place": "cool misty morning, a stone stairway up to a cliffside monastery"
+ },
+ {
+  "id": "paladin-normal-d",
+  "pose": "it lifts its candle-rimmed kite shield high like a lamp, spiked flail swinging low beneath, its sleepless, solemn stare on the viewer.",
+  "movement": true,
+  "place": "last hour of night, a bare stone chapel with a knight's tomb"
+ },
+ {
   "id": "paladin-elite-a",
   "pose": "it slams its oak coffin lid down like a wall and lifts its iron warpick over it, staring gravely at the viewer",
   "movement": true,
@@ -550,6 +730,18 @@
   "pose": "it points its wooden crook at the viewer with a slow, menacing head-tilt as the skeletal ram charges headfirst past it",
   "movement": true,
   "place": "soft late afternoon, a green hill pasture with stone walls"
+ },
+ {
+  "id": "animal-master-normal-c",
+  "pose": "it hauls back on the long chain rein, shouting at the viewer, as its armoured stallion skeleton stamps down with both front hooves.",
+  "movement": true,
+  "place": "smoky afternoon, a wide village green with burnt cottages"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "pose": "it stands keenly watching the viewer, leash slack in its glove, as its towering bird skeleton bends its opened axe beak down overhead.",
+  "movement": false,
+  "place": "glaring midday, heat haze, a dry salt flat with an abandoned caravan"
  },
  {
   "id": "animal-master-elite-a",

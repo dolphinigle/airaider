@@ -26,6 +26,32 @@
   "grip": "right hand"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Adult curvy woman, palace guard with deep reddish-brown skin, gilded open-faced helmet, thick black plait, tall woven rattan shield and gilded crescent axe",
+  "idle": "She peers coldly through the weave of her tall planted shield, axe upright beside her.",
+  "hurt": "She braces stubbornly behind her shield as it bursts into loose strands, her helmet knocked crooked.",
+  "torn": "one helmet cheek guard, the side of the white sarong, one end of the coral wrap",
+  "debuffed": "She wearily fans her flushed face with one hand, helmet pushed back, her axe drooping.",
+  "cry": "She rakes the axe haft across her ribbed rattan shield, staring coldly ahead.",
+  "windup": "She leans back to the left behind her shield, the crescent axe raised high behind her.",
+  "attack": "She lunges to the right over her shield's rim, chopping the crescent axe down, cold-faced.",
+  "defeated": "She lies curled on her side, worn out, under her unravelled shield, the axe beside her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Adult hulking bear of a man, sailor with hairy bare chest, bushy brown beard in two plaits, one steel shoulder plate, kite shield and short war hammer",
+  "idle": "He scratches his hairy chest with the hammer's claw, glowering over his lowered kite shield.",
+  "hurt": "He reels with his hammer arm flung wide, roaring, as his steel shoulder plate flies off.",
+  "torn": "the steel shoulder plate, one breeches leg ripped to the thigh, the sand-coloured sash",
+  "debuffed": "He stoops wearily under the kite shield strapped on his back, his hammer dragging.",
+  "cry": "He thumps his dented shoulder plate with the hammer and beckons with his shield arm, surly.",
+  "windup": "He twists back to the left behind his kite shield, the war hammer drawn far back.",
+  "attack": "He swings the war hammer sideways past his shield, far out to the right, snarling.",
+  "defeated": "He lies dazed on his back in the hollow of his kite shield, legs hanging over the edge.",
+  "grip": "right hand"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Towering, thick-necked Southern man with shaved head, black goatee and gold hoop earrings, blue sarong, and a man-high carved teak door-shield with gilded sun boss",
   "idle": "He bars the way with folded arms, his man-high door-shield standing behind him, coolly watchful.",
@@ -101,6 +127,32 @@
   "windup": "She leans far back to the left, fishing knife drawn back high, the rope stretched before her.",
   "attack": "She lunges right, stabbing the fishing knife forward along the taut rope, silent and intent.",
   "defeated": "She lies curled on her side, eyes shut, the slack rope looped loosely around her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "Adult slender man, lithe palace watchman with dark umber skin, dark teal head wrap with one loose tail, tucked-up sarong, two broad triangular punch daggers",
+  "idle": "He squats perfectly still on his toes, both punch daggers hanging between his knees, staring hawkishly.",
+  "hurt": "He folds up in midair around the blow, wincing, his head wrap and sash streaming loose.",
+  "torn": "the black sash, the unwound head wrap, one side of the teal sarong",
+  "debuffed": "He creeps along bent double on his knuckles, exhausted, both punch daggers scraping the ground.",
+  "cry": "He crouches with both punch daggers spread wide and high behind him, shouting fiercely.",
+  "windup": "He hangs curled in midair, leaning back to the left, one punch dagger raised high.",
+  "attack": "He drops from above to the right, plunging the same punch dagger down at full reach.",
+  "defeated": "He slumps on his knees, head hanging, propped on both daggers stuck in the ground.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Adult curvy woman, press-gang sailor with short tousled copper-brown hair, open coral-and-white striped shirt, cut-off breeches, leather cosh and iron marlinspike",
+  "idle": "She pats the leather cosh against her open palm, chin lowered, coolly sizing up her prey.",
+  "hurt": "She bends sharply sideways, gasping, as the marlinspike flies out of her hand.",
+  "torn": "the striped shirt ripped off one shoulder, one breeches leg split to the hip, the belt",
+  "debuffed": "She sways knock-kneed and dizzy, the cosh dangling from its loop around her wrist.",
+  "cry": "She drums the marlinspike on her raised cosh, bawling out a rowdy call.",
+  "windup": "She coils far back to the left, the leather cosh cocked high behind her head.",
+  "attack": "She lunges to the right, whipping the leather cosh down at head height, teeth gritted.",
+  "defeated": "She sits knocked out with her chin on her chest, the cosh limp across her thighs.",
   "grip": "right hand"
  },
  {
@@ -182,6 +234,32 @@
   "grip": "left hand"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Adult muscular man, barracks guardsman with thin black moustache, gilded helmet with tall saffron plume, knee-length saffron sarong, long glaive with broad curved blade",
+  "idle": "He calmly wipes an oiled cloth along the curved blade of his upright glaive.",
+  "hurt": "He staggers with his head snapped back, teeth clenched, his plume breaking and sash tearing away.",
+  "torn": "the tall saffron plume, the blue chest sash, one side of the saffron sarong",
+  "debuffed": "He salutes stiffly in the wrong direction, his helmet slipped down over his eyes.",
+  "cry": "He stands rigidly at attention, glaive held upright before him, barking out an order.",
+  "windup": "He coils back to the left, the glaive raised high over his shoulder, steady and stern.",
+  "attack": "He lunges far to the right, cutting the glaive down in one long diagonal, stern and controlled.",
+  "defeated": "He sinks on hands and knees, head bowed, his plumed helmet and glaive lying beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Adult slender woman, sailor with wavy dark blonde ponytail, tied-up sea teal shirt, short canvas shorts, rope coiled across her body, three-pronged grappling hook and falchion",
+  "idle": "She twirls the grappling hook on a short rope beside her, falchion resting on her shoulder, keen-eyed.",
+  "hurt": "She spins half around from the blow, crying out, rope coils flying off her in loops.",
+  "torn": "shirt knot ripped, its cloth still covering her bust, shorts torn at one hip",
+  "debuffed": "She tugs crossly with both hands at the grappling hook snagged in her own belt.",
+  "cry": "She clangs her falchion against the raised grappling hook, yelling recklessly.",
+  "windup": "She coils back to the left, the grappling hook hoisted high behind her head, falchion low.",
+  "attack": "She throws herself to the right, slamming the grappling hook's prongs down at full reach, fierce.",
+  "defeated": "She sprawls face down over a heap of loose rope, her cheek resting on the flat falchion.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Weathered older sailor man, solid build, grey mutton chops, crooked nose, open sleeveless deep blue coat, striped trousers, notched cutlass and wooden belaying pin",
   "idle": "He twirls his brass whistle on its cord round one finger, glaring sourly, cutlass ready.",
@@ -258,6 +336,32 @@
   "attack": "She lunges far to the right and rips both cargo hooks inward together, howling.",
   "defeated": "She lies curled in a tight ball around her two hooks, eyes shut.",
   "grip": "one weapon in each hand"
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "Adult muscular man with glossy near-black skin, tall crest of black curls, saffron handprint on his chest, long flying sash, two-handed gilded ball mace",
+  "idle": "He winds his long sash end around his fist, glaring, the great mace leaning on his shoulder.",
+  "hurt": "He skids backward on his heels, bellowing, clutching the mace as his shin guard bursts.",
+  "torn": "one gilded shin guard, the saffron sash torn in half, one edge of the loincloth",
+  "debuffed": "He totters giddily, arms and legs tangled in his own long sash, the mace dragging.",
+  "cry": "He thrusts the gilded mace straight up at the sky, roaring, his sash ends whipping.",
+  "windup": "He twists far around to the left, the ball mace drawn back high behind him, bellowing.",
+  "attack": "He whirls to the right, the ball mace sweeping level at full stretch, bellowing, sash flying behind.",
+  "defeated": "He lies curled up around the mace's gilded ball, spent, his sash fallen over him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Adult big-boned, heavy-limbed woman, whale hunter with long matted black hair, blue-inked chin, hide breast band and loincloth, whale tooth necklace, long-poled flensing blade",
+  "idle": "She wipes the broad blade of her upright flensing pole clean with her forearm, scowling.",
+  "hurt": "She crashes down onto one knee, snarling, her whale tooth flying off its snapped cord.",
+  "torn": "the whale tooth cord, one strap of the breast band, one side of the hide loincloth",
+  "debuffed": "She slips with her feet sliding apart, clinging to her upright flensing pole in alarm.",
+  "cry": "She bites down on her whale tooth and shakes the flensing pole overhead, wild-eyed.",
+  "windup": "She rears back to the left, the flensing blade hauled high behind her hunched shoulders, snarling.",
+  "attack": "She heaves her whole weight to the right, dragging the flensing blade down in a long slice.",
+  "defeated": "She lies heavily on her side, eyes shut, her flensing pole snapped in two beside her.",
+  "grip": "both hands"
  },
  {
   "id": "berserker-elite-a",
@@ -338,6 +442,32 @@
   "grip": "both hands"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Slender adult man, a kneeling palace sharpshooter with a big white turban, pointed black chin beard, open saffron vest and a very long curved-stock flintlock on a forked rest",
+  "idle": "He kneels, coldly sighting along the very long flintlock on its forked rest.",
+  "hurt": "He reels on one knee as the forked rest snaps and his unwinding turban whips across his face.",
+  "torn": "the turban unwinding in a long strip, the vest ripped off one shoulder",
+  "debuffed": "He kneels hunched, rubbing his eyes with one fist while the long flintlock slides off its fork.",
+  "cry": "He kneels upright beside the standing flintlock and raises one finger high, coldly commanding silence.",
+  "windup": "He kneels leaning far back to the left, the long flintlock upright against his shoulder.",
+  "attack": "He kneels leaning hard to the right, firing the long flintlock level from its forked rest.",
+  "defeated": "He is folded over his own knees, forehead on the ground, the flintlock lying beside its toppled fork.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Athletic adult woman, a sail-burner with powerful shoulders, a long rope-bound black tail of hair, one-shouldered coral top and a heavy longbow as tall as she is",
+  "idle": "She crouches beside her upright longbow, grimly rolling an arrowhead in a lump of black pitch.",
+  "hurt": "She twists away with her bow arm flung up, the burning arrow spinning out of her grasp.",
+  "torn": "the long leather bracer burst open, the coral top ripped at the side",
+  "debuffed": "She coughs doubled over into her fist, the longbow sagging off her other arm to the ground.",
+  "cry": "She holds a burning pitch arrow upright before her face and glares fiercely over its flame.",
+  "windup": "She leans far back to the left, longbow raised high, drawing the burning arrow deep past her cheek.",
+  "attack": "She lunges to the right behind the outstretched longbow, the burning arrow just leaving its string.",
+  "defeated": "She kneels doubled over her fallen longbow, burnt-out pitch arrows spilled around her knees.",
+  "grip": "left hand"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Giant, hugely muscled copper-skinned man, a spear-fisher, with long loose black curls, fish-scale tattooed arms, a short reed kilt and a man-high bow",
   "idle": "He leans lazily on his upright man-high bow, watching the right like a patient fisherman.",
@@ -414,6 +544,32 @@
   "attack": "She whirls to the right, bow arm at full stretch, the arrow just leaving the string.",
   "defeated": "She lies curled around her empty quiver, eyes shut, her loose hair spread on the ground.",
   "grip": "left hand"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Voluptuous adult woman, a boarding pistoleer with loose black ringlets, a low white blouse, wide blue sash, short striped skirt and a chunky four-barrelled brass pistol",
+  "idle": "She holds the four-barrelled pistol upright and peeks into its barrels with one eye, hip cocked, brazen.",
+  "hurt": "She spins half around on one foot, ringlets and powder flask swinging wide, teeth gritted in anger.",
+  "torn": "one blouse sleeve torn away, the striped skirt ripped up to the hip",
+  "debuffed": "She stoops with knees knocking, shaking the jammed four-barrelled pistol in both hands, frantic.",
+  "cry": "She slaps her thrust-out hip and cocks the four-barrelled pistol upright beside her cheek, brazen and daring.",
+  "windup": "She leans far back to the left, the four-barrelled pistol raised high above her shoulder, brazen.",
+  "attack": "She lunges to the right, firing the four-barrelled pistol level at the full length of her arm.",
+  "defeated": "She lies on her back with knees bent, dazed, the pistol's broken-off barrels scattered around her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Lean adult man, a harbour patrol crossbowman with a flat wide-brimmed gilded helmet, short greying beard, open teal jacket, sand sarong and a light wooden crossbow",
+  "idle": "He tips up his wide hat brim with a bolt, crossbow on his shoulder, squinting drily.",
+  "hurt": "He rocks back on his heels, arms flung wide, as the crossbow's snapped string whips past his face.",
+  "torn": "the teal jacket torn off one shoulder, the sarong ripped up one thigh",
+  "debuffed": "He stands bent double, tugging helplessly at the crossbow string caught on his belt hook.",
+  "cry": "He raps the crossbow's stock against his gilded hat brim, shouting the alarm.",
+  "windup": "He leans back to the left, the loaded crossbow held upright against his shoulder in both hands.",
+  "attack": "He leans hard to the right behind the levelled crossbow, a bolt just leaving it, squinting.",
+  "defeated": "He sits slumped on his rump, chin on his chest, his gilded hat upturned between his feet.",
+  "grip": "both hands"
  },
  {
   "id": "shooter-elite-a",
@@ -494,6 +650,32 @@
   "grip": "right hand"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Thick, sturdy-hipped adult woman, a front-rank boarder with many beaded black braids, saffron bandeau, ragged blue breeches and two crossed hip belts full of short iron hatchets",
+  "idle": "She shaves a splinter off one hatchet's handle with the blade of another, feet planted wide, scowling.",
+  "hurt": "She drops to one knee and catches herself on a planted hatchet, braids flying, snarling.",
+  "torn": "breeches ripped open along one thigh, one hatchet belt snapped and dangling",
+  "debuffed": "She sways bowed and knock-kneed, tugging weakly at a hatchet stuck fast in her belt.",
+  "cry": "She scrapes two hatchet blades together above her head, shouting through clenched teeth.",
+  "windup": "She crouches twisted away to the left, one hatchet swung back high behind her, teeth clenched.",
+  "attack": "She lunges low to the right, slinging the hatchet underhand, and it skims just ahead of her.",
+  "defeated": "She lies flat on her back, eyes shut, hatchets fanned out around her from burst belts.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Huge, bear-bodied adult man, a sea-wall guard with a full curly black beard, hairy belly, padded coral shoulder cape, short sand sarong and a long two-handed staff-sling",
+  "idle": "He leans on his upright staff-sling and weighs a lead ball in his palm, eyeing his target darkly.",
+  "hurt": "He doubles over around his struck belly, cape flying off behind him, bellowing.",
+  "torn": "coral cape torn away, sarong ripped up one thigh, shot bag burst open",
+  "debuffed": "He stands tangled in his own sling cords, arms pinned to the staff, blinking in confusion.",
+  "cry": "He pounds the butt of his upright staff-sling on the ground, chest out, bellowing.",
+  "windup": "He twists far to the left, the loaded staff-sling drawn back high in both hands, scowling.",
+  "attack": "He sweeps the staff-sling flat to the right with both hands, the lead ball flying just ahead.",
+  "defeated": "He sits slumped among spilled lead balls, the cracked staff across his lap, worn out.",
+  "grip": "both hands"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Massive-shouldered handsome Southern man, golden brown skin, black hair in a short knot, gilded sunray collar, coral sash with flying ends, quiver of gilded javelins",
   "idle": "He balances a gilded javelin upright on one fingertip, his other hand on his hip, lofty and sure.",
@@ -569,6 +751,32 @@
   "windup": "She leans back to the left, the loaded bamboo rack held upright on her shoulder, one eye shut.",
   "attack": "She lunges right and tips the bamboo rack forward, a fan of fire arrows leaving it, wincing.",
   "defeated": "She lies crumpled beneath the split bamboo rack, burnt arrows scattered close around her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Athletic, broad-shouldered adult woman, a deck grenadier with curly black hair shaved on one side, open leather jerkin, teal bandeau, bandolier of round brass shells and a stubby brass hand mortar",
+  "idle": "She cradles the hand mortar under one arm and polishes a round brass shell on her jerkin, intent.",
+  "hurt": "She curls her whole body around the hand mortar, shielding it with her shoulder, teeth clenched.",
+  "torn": "leather jerkin torn open down the back, bandolier strap snapped, breeches ripped at one hip",
+  "debuffed": "She stoops over the hand mortar and squints worriedly down its muzzle at a stuck shell.",
+  "cry": "She holds a round brass shell high overhead, the hand mortar on her hip, shouting fiercely.",
+  "windup": "She crouches coiled to the left, hugging the upright hand mortar close with both hands, fiercely focused.",
+  "attack": "She fires the hand mortar up to the right with both hands, the recoil shoving her low.",
+  "defeated": "She lies limp on her back beside the hand mortar, brass shells rolling from her bandolier.",
+  "grip": "both hands"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Huge, muscular adult man, a harbour gate guard with a bull neck, thick black side whiskers, broad gilded neck guard, dark hide apron, crimson sarong and a long bamboo-barrelled fire lance",
+  "idle": "He stands with the fire lance upright beside him, calmly patting embers off his wet hide apron.",
+  "hurt": "He digs in his heels and turns his shoulder into the blow, apron tearing loose, growling.",
+  "torn": "hide apron torn half away, neck guard buckled, sarong ripped up one thigh",
+  "debuffed": "He stoops with sagging shoulders, peering baffled into the soot-black mouth of his dead fire lance.",
+  "cry": "He stamps one foot forward, roaring, the fire lance raised upright in both hands.",
+  "windup": "He leans far back to the left, the fire lance drawn back upright in both hands.",
+  "attack": "He lunges to the right, thrusting the fire lance forward, flame and shot bursting from it.",
+  "defeated": "He kneels slumped over the split bamboo barrel of his fire lance, head hanging, spent.",
   "grip": "both hands"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "right hand"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Mature Southern human man, broad old chest, cropped white hair, short white beard, blue-spotted ray-skin shoulder cape, stingray chest tattoo, barbed staff, ghostly blue stingray",
+  "idle": "He trails his fingers over the ghostly stingray hovering at his hip, staring sternly ahead.",
+  "hurt": "He twists away from the blow, clutching his staff as its barbs snap off, teeth gritted.",
+  "torn": "ray-skin cape ripped in half, sarong torn open up one thigh, coral belt snapped",
+  "debuffed": "He leans hard on his staff and drags one numb leg behind him, grimacing.",
+  "cry": "He spreads his cape wide in both hands like the wings of a ray, shouting sternly.",
+  "windup": "He leans far back to the left, barbed staff raised high, the ghostly stingray curled close.",
+  "attack": "He lunges right, dipping the barbed staff low, the ghostly stingray gliding off its tip.",
+  "defeated": "He lies flat on his belly beneath his spread ray-skin cape, his staff beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Slender adult Southern human woman, long thin face, very long lank green-black hair, amber eyes, kelp-ribbon chest wrap, short brown sarong, crooked driftwood staff trailing living kelp",
+  "idle": "She sways around her upright crooked staff, hair and kelp strands drifting the same way, staring hypnotically.",
+  "hurt": "She curls around her splintering staff as the cut kelp strands whip back at her, wincing.",
+  "torn": "sarong ripped to the hip, amber belt broken, kelp wrap frayed but covering her bust",
+  "debuffed": "She sags against her staff, draped in her own yellow, slimy, drooping kelp, looking sick.",
+  "cry": "She parts a tall curtain of rising kelp with one hand and peers through, coldly eager.",
+  "windup": "She crouches twisted to the left, the crooked staff drawn back in both hands, its kelp coiled close.",
+  "attack": "She rakes the crooked staff upward to the right with both hands, kelp strands lashing from its tip.",
+  "defeated": "She lies on her side, limp and tangled in a heap of washed-up kelp.",
+  "grip": "both hands"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Mature lean island man, a fog-caller with straight ash-grey shoulder-length hair, thin moustache, pale clouded eyes, loose fog-grey robe open to the waist, long silver-banded pipe",
   "idle": "He sits cross-legged with his long pipe, cold mist trickling from his nostrils, heavy-lidded and calm.",
@@ -725,6 +959,32 @@
   "windup": "She coils low to the left, the full salt bowl drawn far back behind her.",
   "attack": "She lunges to the right, sweeping the bowl out at full reach, salt whirling from it.",
   "defeated": "She lies curled up on her side inside a broken ring of salt, exhausted.",
+  "grip": "right hand"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Towering, hugely muscled adult Southern human man, long wavy black hair, wave-tattooed thighs, long teal sarong, white shell collar, thick wooden staff carved as a curling wave",
+  "idle": "He sits at ease on a small curling wave, the staff across his knees, watching sternly.",
+  "hurt": "He doubles over the blow with a roar, one arm across his chest, shells flying from his collar.",
+  "torn": "shell collar shattered, foam-white sash torn away, sarong ripped high up both thighs",
+  "debuffed": "He strains to lift his staff out of a puddle, raising only small ripples, exhausted.",
+  "cry": "He bellows with his staff held high as two walls of water rise on either side.",
+  "windup": "He bends far back to the left, wave-carved staff heaved high, a breaker rearing overhead.",
+  "attack": "He slams the wave-carved staff down to the right, roaring, the breaker crashing before it.",
+  "defeated": "He sprawls face down in a puddle of foam, the carved wave snapped off his staff.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Curvy adult Southern human woman, thick black hair in three knots, grey spirals on her belly, storm-grey halter, coral hip wrap, long pale blue cords, wooden bullroarer on a cord",
+  "idle": "She dangles the bullroarer from one finger above a tiny waterspout circling her toes, fondly absorbed.",
+  "hurt": "She spins on one foot from the blow, arms flung wide, her belt cords snapping, startled.",
+  "torn": "pale blue belt cords snapped, coral hip wrap ripped to the hip, one halter strap broken",
+  "debuffed": "She slumps and blinks in confusion at the bullroarer hanging still on its limp cord.",
+  "cry": "She spins on her toes with arms flung high, belt cords flaring around her, laughing wildly.",
+  "windup": "She leans far back to the left, the bullroarer swung high behind her on its cord, giddy.",
+  "attack": "She lunges right and cracks the bullroarer down on its taut cord, a waterspout bursting up beneath it.",
+  "defeated": "She lies dizzily on her back in a spiral of slack cord, the bullroarer beside her.",
   "grip": "right hand"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "right hand"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Slender adult Southern human man, beautiful smooth face, straight black hair in a high tail, open wide-sleeved white robe, blue sash, shell-hilted sabre with a seawater blade",
+  "idle": "He pours seawater down from the raised shell hilt, watching it become a curved blade, coolly poised.",
+  "hurt": "He arches over backward from the blow, hair and sleeves flying, beads scattering, gasping.",
+  "torn": "white robe torn off one shoulder, one wide sleeve ripped away, aqua bead strings broken",
+  "debuffed": "He wades heavily forward, stooped in his soaked, clinging robe, dragging a murky water blade.",
+  "cry": "He sweeps his sabre forward to order the charge, surf surging at his heels, fiercely proud.",
+  "windup": "He coils low to the left, the water sabre drawn far back behind his shoulder, his glance cold.",
+  "attack": "He glides into a deep lunge to the right, the water sabre slashing level at full reach.",
+  "defeated": "He kneels slumped in a puddle, head bowed, the empty shell hilt lying before him.",
+  "grip": "right hand"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Voluptuous adult Southern human woman, wide strong face, thick red-brown side-swept mane, red coral-branch breastplate, split sand sarong, jagged red fire-coral sword with barbs",
+  "idle": "She squats and toasts a small fish on the burning barbs of her coral sword, hungrily watching.",
+  "hurt": "She hunches over the blow and snarls, one arm holding her cracking coral breastplate to her chest.",
+  "torn": "coral breastplate cracked with its side branches broken off, sarong torn to the hip",
+  "debuffed": "She slouches wearily over her bone-white coral sword, its tip resting on the ground.",
+  "cry": "She licks the flat of her raised coral sword, its barbs standing out, glaring hungrily.",
+  "windup": "She twists far to the left, the coral sword drawn back across her body past her shoulder, glaring.",
+  "attack": "She hacks the coral sword backhand to the right at full reach, barbs bursting from its edge, snarling.",
+  "defeated": "She lies on her side among coral crumbs, her hand still around the bare sword hilt.",
+  "grip": "right hand"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Huge, heavily muscled Southern Isles man, trimmed black beard, short curls, big gold sun disc on his bare chest, saffron sarong, broad curved sword wreathed in golden fire",
   "idle": "He stands sentry, both hands resting on his burning sword, its point on the ground, stern and unblinking.",
@@ -884,6 +1170,32 @@
   "grip": "both hands"
  },
  {
+  "id": "summoner-normal-c",
+  "who": "Heavy adult Southern human man, big hard belly, sloping shoulders, long dripping black moustache, tattered grey sailcloth cloak, dark teal loincloth, rusted anchor chain, drowned sailors of dark seawater",
+  "idle": "He sits gloomily on a pile of coiled anchor chain beside a drowned sailor of dark seawater.",
+  "hurt": "He folds over his big belly with a grunt, hugging the anchor chain, his cloak splitting.",
+  "torn": "sailcloth cloak split in two, rope belt burst with its ship's ring broken off",
+  "debuffed": "He stoops nearly to the ground, the heavy anchor chain wound around his neck, miserable.",
+  "cry": "He shakes the anchor chain above his head, moaning drowned sailors of dark seawater rising behind him.",
+  "windup": "He leans far back to the left, anchor chain over his shoulder, drowned sailors crouching behind.",
+  "attack": "He heaves the anchor chain forward to the right, drowned sailors surging out along it.",
+  "defeated": "He lies belly down, buried under a heap of his own rusted chain, eyes shut.",
+  "grip": "both hands"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Slender adult Southern human woman, long neck, short feathery black hair, white face band, white feather shoulder cape, slit deep blue wrap dress, feathered wand, thundercloud albatross",
+  "idle": "She whispers to a small thundercloud chick perched on her raised wrist, rapt and secretive.",
+  "hurt": "She reels on her toes, shielding her face with one arm, white plumes whirling around her.",
+  "torn": "feather cape burst to a few plumes, dress slit ripped to the hip",
+  "debuffed": "She huddles, hugging herself, under a small drizzling bird-shaped cloud that drops its feathers, wretched.",
+  "cry": "She calls to the sky with arms thrown wide, vast cloud wings unfolding behind her.",
+  "windup": "She leans back to the left, feathered wand held high, the thundercloud albatross poised above her.",
+  "attack": "She lunges right, sweeping the feathered wand down as the thundercloud albatross dives just ahead.",
+  "defeated": "She lies curled up in a pile of shed white feathers, her bent wand beside her.",
+  "grip": "right hand"
+ },
+ {
   "id": "summoner-elite-a",
   "who": "Brawny tan man, a ship's carver with wavy brown hair, open canvas vest and tool belt, carver's mallet, beside a living red-and-gold wooden lion",
   "idle": "He props an elbow on the growling wooden lion and twirls his mallet, cocky and at ease.",
@@ -959,6 +1271,32 @@
   "windup": "She twists far to the left, the heavy gourd drawn back over her shoulder in both hands.",
   "attack": "She swings the gourd out to the right at full stretch, water arcing from its neck, fiercely calm.",
   "defeated": "She lies curled around her cracked gourd in a puddle, eyes closed, petals floating about her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-c",
+  "who": "Adult woman, curvy sun-priestess with wavy black hair under a sheer white veil, saffron slit gown, gold disc on her brow, gilded censer on long chains",
+  "idle": "She drops incense grains from her fingertips into the open censer hanging before her, grave and watchful.",
+  "hurt": "She twists away from the blow, veil flying off, as the censer bursts open on its chain.",
+  "torn": "white veil ripped away, gown skirt torn to the hip, gilded girdle broken open",
+  "debuffed": "She stoops and shakes the censer by its chains, peering worriedly at its dead black coals.",
+  "cry": "She throws back her veil with one arm and chants loudly, the censer raised high.",
+  "windup": "She leans far back to the left, the censer swung up high behind her on its chains.",
+  "attack": "She lunges to the right, flinging the censer out in front of her on its taut chains.",
+  "defeated": "She lies slumped on her side, the open censer tipped over beside her, its ash spilled.",
+  "grip": "right hand"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Adult man, burly and hairy-chested with a big belly, short auburn beard, coral drape over one shoulder, long white sarong, huge spiral conch horn",
+  "idle": "He cradles the great conch against his ear and listens to it, calm and wary.",
+  "hurt": "He doubles over the conch, cheeks bulging, water squirting from it as his shell strings burst.",
+  "torn": "coral drape ripped off the shoulder, shell strings snapped, sarong torn up one thigh",
+  "debuffed": "He tugs hard at his arm, stuck to the wrist inside the great conch, flustered.",
+  "cry": "He shakes a fistful of his shell strings overhead and bellows, the conch under his arm.",
+  "windup": "He leans back to the left, chest swelling with breath, the great conch drawn back upright.",
+  "attack": "He throws himself to the right, blowing the great conch with its wide mouth thrust far forward.",
+  "defeated": "He slumps on his knees, his face sunk in the wide mouth of the conch.",
   "grip": "both hands"
  },
  {
@@ -1040,6 +1378,32 @@
   "grip": "right hand"
  },
  {
+  "id": "witch-shaman-normal-c",
+  "who": "Adult man, muscular sun shaman with a spiky sunray headdress of yellow palm fibre, orange rays painted on his belly, short orange sarong, large round bronze-framed lens",
+  "idle": "He holds the great lens over the bronze disc on his belt, burning a mark, coldly intent.",
+  "hurt": "He takes the blow on the great lens, its frame bending against his chest, teeth gritted.",
+  "torn": "headdress sunrays snapped off, palm-fibre belt broken, sarong ripped high at one side",
+  "debuffed": "He stoops and squints through the fogged lens, held close to his face, baffled.",
+  "cry": "He lifts his face and one open hand to the sky, chanting fiercely, the lens beside him.",
+  "windup": "He bends back to the left, hoisting the great lens high overhead in both hands.",
+  "attack": "He lunges to the right, tilting the great lens down as a white-hot beam shoots out.",
+  "defeated": "He sits slumped over the empty bronze frame, broken glass scattered around him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Adult woman, heavy-hipped witch with frizzy rust-red hair, black lips, fringed rust-red shawl, long slit black skirt strung with iron nails, big ship's nails floating about her",
+  "idle": "She spins one long red-hot nail in the air above her raised fingertip, lip curled bitterly.",
+  "hurt": "She spins round from the blow, snarling, her shawl ripping and nails flying off her skirt.",
+  "torn": "shawl ripped in half, skirt torn open to the hip, nail strings broken",
+  "debuffed": "She hunches under her shawl, dismayed, as rusty nails drop out of the air around her.",
+  "cry": "She raises both arms, shrieking, as a ring of red-hot nails circles her head like a crown.",
+  "windup": "She coils away to the left, the shawl wrapped tight around her, nails hovering behind her shoulder.",
+  "attack": "She lunges to the right, flinging her shawl wide open as red-hot nails fly out before her.",
+  "defeated": "She sits crumpled on the ground, her spread skirt pinned down by her own nails.",
+  "grip": "body"
+ },
+ {
   "id": "witch-shaman-elite-a",
   "who": "Big, heavily muscled grown man, a sorcerer with long dreadlocks, a fanged driftwood half-mask, a rope of small wooden dolls and a clay fire bowl",
   "idle": "He sits cross-legged by his fire bowl, carving a face onto a wooden doll with cruel patience.",
@@ -1118,6 +1482,32 @@
   "grip": "right hand"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Adult woman, athletic boar-handler with a thick black crown braid, gilded shoulder guard, teal bandeau and short kilt, iron-tipped goad, beside a huge curl-tusked brown boar",
+  "idle": "She picks burrs from her huge boar's ear, the goad on her shoulder, keeping a sharp lookout.",
+  "hurt": "She is thrown backwards across her boar's back, legs in the air, her kilt tearing.",
+  "torn": "boar-hide kilt panel torn away, shoulder guard strap snapped, bandeau frayed at the edge",
+  "debuffed": "She prods the goad the wrong way, dizzy, while her boar sits on the hem of her kilt.",
+  "cry": "She leans over her boar and barks an order into its ear as it paws the ground.",
+  "windup": "She leans back to the left, goad drawn far behind her, the boar crouched low beside her.",
+  "attack": "She lunges to the right, jabbing the goad forward as her boar charges close beside her, tusks first.",
+  "defeated": "She lies flat on her face beside her standing boar, the goad snapped in two.",
+  "grip": "right hand"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Adult man, lean and sinewy with blue-black skin, long shaved head, banded snakeskin loincloth, thick woven gauntlets, tall forked pole, giant pale-blue sea snake with black bands",
+  "idle": "He presses the giant snake's fangs over a small jar, milking its venom, unblinking.",
+  "hurt": "He buckles sideways, wincing, as the frightened snake coils tight around his waist.",
+  "torn": "one woven gauntlet unravelling, sand cord belt snapped, snakeskin loincloth ripped at one side",
+  "debuffed": "He fumbles helplessly at the giant snake, which has knotted itself around both his gauntlets.",
+  "cry": "He hoists the forked pole high, the giant snake rearing from its top with jaws wide open.",
+  "windup": "He twists back to the left, the forked pole raised upright, the giant snake coiled around its top.",
+  "attack": "He swings the forked pole down to the right, the giant snake striking off its end, jaws open.",
+  "defeated": "He lies on his back beside the forked pole, the giant snake tied around it in a knot.",
+  "grip": "both hands"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Huge muscular bearded man with a shaved head, heavy gold bracers to the elbow and long blue sarong, with a black panther on a gilded chain",
   "idle": "He stands tall and still, one gold bracer resting on the head of his seated panther.",
@@ -1194,6 +1584,32 @@
   "attack": "She swings a wide hook to the right, her roped right fist at full reach, snarling.",
   "defeated": "She sits slumped and knocked out, chin on her chest, rope lying unwound across her lap.",
   "grip": "right hand"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Adult woman, slender and long-legged with sleek black hair in one coiled bun, backless saffron halter, white sarong split at both hips, wide gold cuffs on wrists and ankles",
+  "idle": "She stands poised on one leg, slowly turning the gold cuff on her wrist, serene.",
+  "hurt": "She bends backwards with the blow, supple as a reed, one gold ankle cuff cracking open.",
+  "torn": "sarong's front panel torn short, one ankle cuff cracked, halter ripped at the waist",
+  "debuffed": "She sags forward, both arms dragged down by her heavy gold wrist cuffs, weary.",
+  "cry": "She leaps high and claps her gold ankle cuffs together in midair, shouting.",
+  "windup": "She coils away to the left on one leg, the kicking knee drawn up tight to her chest.",
+  "attack": "She sweeps a high kick out to the right, her leg stretched full length, calm and sure.",
+  "defeated": "She kneels folded over her own knees, forehead to the ground, her cracked gold cuffs lying open.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Adult man, enormous thick-necked wrestler with a short black mohawk, scarred forehead, teal loincloth, thick coral rope around his waist, sand-coloured knee wraps, kraken tattoo on one thigh",
+  "idle": "He squats deep and wide, slapping his huge thighs with both hands, glowering.",
+  "hurt": "He takes the blow in the belly and folds over it, roaring, his waist rope bursting.",
+  "torn": "coral waist rope burst apart, both knee wraps unravelling, loincloth ripped at the hip",
+  "debuffed": "He hops clumsily on one leg, tangled in his own loose knee wraps, confused.",
+  "cry": "He shakes his whole body, arms flung wide and head thrown back, roaring.",
+  "windup": "He rears back to the left, chest arched and head thrown far back, arms spread to grab.",
+  "attack": "He hurls himself to the right, driving his forehead down and forward in a brutal headbutt.",
+  "defeated": "He lies flat on his face, one palm slapped on the ground in surrender.",
+  "grip": "body"
  },
  {
   "id": "monk-elite-a",

@@ -26,6 +26,32 @@
   "grip": "right hand"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Adult male wolfkin with a wide wolf's head, barrel-chested and thick-limbed, long shaggy dark brown fur, fringe over his eyes, split-log shield, broad iron falchion.",
+  "idle": "He leans over his planted log shield, grumpily picking beetles from its bark with one claw.",
+  "hurt": "He reels behind his shield as its logs burst apart, his kilt ripping, snarling in shock.",
+  "torn": "hide kilt ripped to a short rag, fur belt split, shin bands hanging loose",
+  "debuffed": "He dozes on his feet, chin propped on the shield's top, the falchion drooping from his hand.",
+  "cry": "He hammers the flat of his falchion against the log shield, grumbling loudly.",
+  "windup": "He twists far back to the left behind his log shield, the falchion raised high, glowering.",
+  "attack": "He heaves himself over the log shield and chops the falchion down far to the right, roaring.",
+  "defeated": "He lies flat on his belly under a loose pile of split logs, eyes shut.",
+  "grip": "right hand"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Adult athletic wolfkin woman with bronze human skin, dark brown wolf ears and tail, black hair in tight rows of braids, muscular legs, long crossbarred boar spear.",
+  "idle": "She kneels with her upright spear's butt dug into the ground, beckoning the enemy closer with one hand.",
+  "hurt": "She skids backward on her knees, clinging to her upright spear, teeth gritted as her cuirass bursts open.",
+  "torn": "cuirass burst open down one side, hip cloth ripped short",
+  "debuffed": "She hangs by both arms from the crossbar of her upright spear, knees buckling, exhausted.",
+  "cry": "She stamps the butt of her upright spear on the ground, bellowing with her head thrust forward.",
+  "windup": "She kneels deep, coiled back to the left, the boar spear drawn back and slanting steeply up.",
+  "attack": "She surges up from her knee, driving the boar spear high to the right, shouting.",
+  "defeated": "She lies slumped on her side, curled over her bent spear, eyes closed.",
+  "grip": "both hands"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A huge-armed wolfkin man with a wolf's head, shaggy black fur, a grey chin tuft and a big round belly, carrying a wooden shield faced with a bear skull.",
   "idle": "He scratches his bare belly lazily, one arm resting on his grounded bear-skull shield, snarling low.",
@@ -101,6 +127,32 @@
   "windup": "She crouches far back to the left, haunches high, the bone dagger raised behind her head.",
   "attack": "She pounces to the right, whole body stretched out behind the bone dagger, ravenous.",
   "defeated": "She slumps on her knees, cheek on the ground, haunches up, the dagger lying beside her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "Adult male wolfkin with a sleek wolf's head, lean climber's muscles, short jet-black fur, bone-coloured claw marks painted down both arms, two long iron spikes.",
+  "idle": "He squats low with his knees wide, dangling one iron spike by its grip, silently watching his prey.",
+  "hurt": "He drops backward through the air, limbs flung upward, his climbing cord uncoiling around him, startled.",
+  "torn": "loincloth ripped ragged at one hip, forearm cords snapped and trailing, climbing cord torn loose",
+  "debuffed": "He droops half asleep on his feet, both iron spikes slipping from his limp fingers.",
+  "cry": "He drags one iron spike slowly down the other, ears flat, teeth bared.",
+  "windup": "He coils low to the left, one iron spike drawn far back, ears flat.",
+  "attack": "He lunges low and drives the iron spike straight out to the right, silent and cold.",
+  "defeated": "He lies crumpled face down, his two iron spikes stuck upright in the ground beside him.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Adult curvy wolfkin woman with golden-tan human skin, sandy wolf ears and tail, tousled dark blonde shoulder-length hair, short torn wine-red cloak, steel short sword.",
+  "idle": "She peeks over her raised cloak with sharp eyes, the short sword held low behind her back.",
+  "hurt": "She spins halfway round on one foot as her cloak rips away from her shoulder, gasping.",
+  "torn": "cloak ripped off its pin, one bra strap snapped, shorts torn open up one thigh",
+  "debuffed": "She stumbles over her own boots, arms flailing, her cloak dragging on the ground behind her.",
+  "cry": "She whistles through two fingers and points her short sword at the enemy, eager.",
+  "windup": "She crouches and twists to the left, the short sword drawn back across her body, eyes narrowed.",
+  "attack": "She darts forward and slashes the short sword backhand far out to the right, cloak streaming behind.",
+  "defeated": "She kneels crumpled with her forehead on the ground, the torn cloak fallen over her head.",
   "grip": "right hand"
  },
  {
@@ -182,6 +234,32 @@
   "grip": "both hands"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Tall, voluptuous adult wolfkin woman with deep tan human skin, cream wolf ears and tail, long dark brown waves over one shoulder, two-handed wooden sword edged with fangs.",
+  "idle": "She holds the fanged sword upright before her, slowly touching one fang with a claw, coldly counting.",
+  "hurt": "She staggers sideways, clutching the sword close as its fangs fly off, her long skirt tearing, wincing.",
+  "torn": "long skirt torn away on one side, bandeau ripped at its edge, one arm band snapped",
+  "debuffed": "She stoops wearily under the fanged sword lying across her shoulders, her long hair hanging down.",
+  "cry": "She holds the fanged sword upright beside her face and bares her own teeth in a snarl.",
+  "windup": "She twists far to the left, the fanged sword drawn back upright in both hands, staring coldly.",
+  "attack": "She sweeps the fanged sword level to the right with both arms outstretched, hair and skirt swinging, snarling.",
+  "defeated": "She lies on her side on her spread skirt, loose fangs scattered around her, eyes closed.",
+  "grip": "both hands"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Mature adult male wolfkin with a weathered wolf's head, silver-grey fur, white muzzle, bristling beard, vest of bone slats, steel broadsword, long bone baton.",
+  "idle": "He scratches his muzzle with the bone baton, the broadsword resting on his shoulder, hard-eyed and unhurried.",
+  "hurt": "He rocks back on his heels, the bone baton jolted high, slats flying off his vest, growling.",
+  "torn": "bone-slat vest broken open with half its slats gone, kilt ripped up one thigh, belt snapped",
+  "debuffed": "He leans bent over on the bone baton like a cane, rubbing his sore back, grimacing.",
+  "cry": "He raps the bone baton against his raised broadsword, barking a stern order.",
+  "windup": "He leans far back to the left, broadsword raised behind his head, bone baton held in guard.",
+  "attack": "He lunges and brings the broadsword down far to the right, the bone baton swept behind him.",
+  "defeated": "He lies curled on his side, his broadsword and bone baton crossed on the ground beside him.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "A massive wolf-headed man with glossy black fur, a stiff ochre crest of mane, enormous chest and forearms, bone kneecaps, bearded iron long axe.",
   "idle": "He taps the long axe's blade against his raised bone kneecap, sneering with contempt.",
@@ -258,6 +336,32 @@
   "attack": "She swings the giant thighbone level to the right with both hands, howling, her whole body behind it.",
   "defeated": "She lies curled up on the ground, worn out, her head pillowed on the thighbone.",
   "grip": "both hands"
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "Slender adult wolfkin woman with ivory human skin, black wolf ears and tail, jagged flying black hair, rust-red paint from eyes to jaw, two-handed antler pick.",
+  "idle": "She crouches hugging her upright antler pick and gnaws its shaft, wide-eyed and eager.",
+  "hurt": "She tumbles upside down in midair, still gripping her pick, arm wraps whipping loose, shrieking.",
+  "torn": "forearm wraps unravelled, thigh cord snapped, one bikini strap broken",
+  "debuffed": "She sways on crossed feet with glassy eyes, the antler pick dangling from one limp hand.",
+  "cry": "She shrieks at the sky, clutching her wolf ears, the antler pick clamped under one arm.",
+  "windup": "She crouches twisted far to the left, the antler pick drawn back high in both hands, eyes huge.",
+  "attack": "She flies sideways off the ground, whirling the antler pick out to the right with both hands, screaming.",
+  "defeated": "She lies twisted on her back, mouth open, hair spread out, the antler pick across her belly.",
+  "grip": "both hands"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Huge adult male wolfkin with a heavy-jawed wolf's head, massive chest and thighs, thick cream fur, dark red paint on muzzle and throat, two spiked oak clubs.",
+  "idle": "He rocks from foot to foot with a spiked club on each shoulder, growling impatiently.",
+  "hurt": "He rocks back on one foot, belly out and clubs flung wide, his chest rope snapping, howling.",
+  "torn": "chest rope snapped and flying loose, loincloth ripped to a ragged strip, its knotted rope fraying",
+  "debuffed": "He stoops on buckling legs, dragging two spiked clubs too heavy to lift, tongue hanging out.",
+  "cry": "He bangs both spiked clubs together above his head, roaring.",
+  "windup": "He rears back to the left with both spiked clubs raised high and wide apart, roaring.",
+  "attack": "He barrels forward and slams both spiked clubs together far out to the right, jaws wide open.",
+  "defeated": "He lies flat on his belly, tongue out, his two spiked clubs rolled just out of reach.",
+  "grip": "one weapon in each hand"
  },
  {
   "id": "berserker-elite-a",
@@ -338,6 +442,32 @@
   "grip": "both hands"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Adult wolfkin woman, thickset, human face, brown wolf ears and bushy tail, rough low bun, open mustard jacket, huge heavy matchlock musket.",
+  "idle": "She stands with the heavy musket on her shoulder, scratching her hip, bored and unimpressed.",
+  "hurt": "She doubles over sideways as her jacket bursts open, buttons and powder flasks flying, teeth gritted.",
+  "torn": "mustard jacket ripped off one shoulder, hide shorts split at the hip, flask belt snapped",
+  "debuffed": "She sways cross-eyed on buckling knees, holding an empty powder flask upside down, leaning on her musket.",
+  "cry": "She slams the forked rest upright into the ground and barks an order, musket on her shoulder.",
+  "windup": "She twists far to the left, the musket held by its barrel, butt raised high behind her.",
+  "attack": "She swings the musket by its barrel far out to the right, butt first, snarling.",
+  "defeated": "She lies curled on her side on her spread jacket, eyes shut, the snapped forked rest beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Adult wolfkin man, broad and heavily muscled, long-jawed wolf's head, tawny fur, thick neck ruff, huge shoulders, long dart and bone spear-thrower.",
+  "idle": "He rolls his big throwing shoulder, a long dart upright beside him, calmly watching his prey.",
+  "hurt": "He arches forward with a howl as the dart case on his back bursts, long darts flying.",
+  "torn": "elk-hide wrap torn off the shoulder, fur kilt ripped up one side, dart case burst open",
+  "debuffed": "He hunches over his spear-thrower, fumbling a drooping dart that slips off it, bleary and confused.",
+  "cry": "He lifts the bone spear-thrower straight up high and howls, a long dart upright at his side.",
+  "windup": "He leans far back to the left, the long dart drawn back on the spear-thrower, pointing steeply up.",
+  "attack": "He whips the spear-thrower down to the right, the long dart just leaving it, his whole body following.",
+  "defeated": "He lies curled on his side, the elk hide fallen over his head, a broken dart beside him.",
+  "grip": "right hand"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Lean wolf-headed man with scruffy dark brown fur, one eye sewn shut, a battered tricorne and a very long hide-wrapped flintlock musket.",
   "idle": "He sits hunched over the long musket on his knee, sourly blowing dust from its lock.",
@@ -413,6 +543,32 @@
   "windup": "She twists far away to the left, bow upright, an arrow drawn back to her cheek.",
   "attack": "She snaps round to the right, bow thrust out, the arrow just clear of the string.",
   "defeated": "She lies crumpled on her front over her bow, spent, cream feathers scattered around her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Adult wolfkin woman, athletic, human face, slate-grey wolf ears and tail, short windblown black hair, ochre stone pouches, long braided sling.",
+  "idle": "She lets a stone hang and swing slowly in her long sling, hip cocked, coldly watching her target.",
+  "hurt": "She hops sideways on one bare foot, clutching the other shin, her fur boot flying off, wincing.",
+  "torn": "one fur boot gone, slate skirt torn short up the side, one halter strap snapped",
+  "debuffed": "She stoops and strains to lift one small stone with a trembling arm, worn out, the sling trailing.",
+  "cry": "She knocks two river stones together above her head, yelling fiercely, the sling hanging from her wrist.",
+  "windup": "She coils low to the left, the loaded sling swung up high behind her.",
+  "attack": "She lunges to the right, whipping the sling underarm, the stone just leaving it.",
+  "defeated": "She lies curled up on a spill of river stones, eyes closed, the sling tangled round her wrist.",
+  "grip": "right hand"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Adult wolfkin man, lean and well-muscled, fine-boned wolf's head, russet fur, tufted cheeks, bandolier of bolts, green knee breeches, light wooden crossbow.",
+  "idle": "He runs his thumb along the bolts in his bandolier, crossbow propped on his shoulder, alert and brisk.",
+  "hurt": "He reels, biting the bolt in his teeth in two, his crossbow knocked up into the air.",
+  "torn": "bandolier snapped and hanging, green breeches ripped open along one thigh, one glove torn off",
+  "debuffed": "He slumps with drooping ears, crossbow dangling, bolts slipping from his bandolier to the ground.",
+  "cry": "He throws his head back and yips loudly, waving the pack onward with his crossbow held high.",
+  "windup": "He leans back to the left, hugging the loaded crossbow upright against his shoulder, eyes narrowed.",
+  "attack": "He lunges to the right and shoots, the crossbow kicking up, the short bolt just clear of it.",
+  "defeated": "He lies flat on his back, tongue out, the crossbow with its snapped string on his belly.",
   "grip": "both hands"
  },
  {
@@ -494,6 +650,32 @@
   "grip": "right hand"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Adult wolfkin woman, thick and powerful, dark umber skin, human face, chestnut wolf ears and tail, big coiled hair, heavy knob-headed clubs at her belt.",
+  "idle": "She slaps the knob of a heavy club into her open palm, feet wide apart, scornful.",
+  "hurt": "She topples backwards over a club on the ground, legs kicking up, arms flailing, furious.",
+  "torn": "moss-green kilt ripped high at the thigh, one bra strap snapped, one fur wristband torn off",
+  "debuffed": "She sags wide-legged, head hanging, the heavy clubs on her belt dragging it down, exhausted.",
+  "cry": "She stamps forward and points a heavy club straight at her enemy, roaring with scorn.",
+  "windup": "She twists back to the left in a deep crouch, a knob-headed club swung up high behind her.",
+  "attack": "She lunges deep to the right, arm flung out underarm, the knob-headed club just leaving her hand.",
+  "defeated": "She lies sprawled on her front, cheek on the ground, her clubs scattered close around her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Adult wolfkin man, stout with a solid round belly, short-muzzled wolf's head, fluffy ash-grey fur, bushy pale eyebrows, narrow plank shield, barbed darts.",
+  "idle": "He peers gruffly round his upright plank shield, rolling a barbed dart between his fingers.",
+  "hurt": "His plank shield splits from top to bottom against his belly, and he folds over it, wheezing.",
+  "torn": "fur shoulder cape torn away, one shin wrap unravelled, loincloth ripped ragged at the edge",
+  "debuffed": "He squats shakily behind his upright plank shield, only his drooping ears and frightened eyes showing over it.",
+  "cry": "He growls over his plank shield, scraping a barbed dart along its edge, hackles up.",
+  "windup": "He crouches back to the left behind his plank shield, a barbed dart drawn back high.",
+  "attack": "He lunges to the right past his plank shield, stabbing the barbed dart out at full stretch.",
+  "defeated": "He lies belly-up with his tongue out, the cracked plank shield lying on top of him.",
+  "grip": "right hand"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Muscular wolfkin man with a wolf's head, tawny fur, mane of many thin plaits, green cords crossed over a bare chest, stone bolas and short cudgel.",
   "idle": "He rests the cudgel on his shoulder and dangles the bolas, its stones knocking together, watching intently.",
@@ -569,6 +751,32 @@
   "windup": "She leans far back to the left, one long hogweed stalk drawn back high over her shoulder.",
   "attack": "She lashes the long hogweed stalk out to the right, milky sap flying off its tip.",
   "defeated": "She lies curled on her side among snapped stalks, white blossoms scattered over her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "Adult wolfkin man, huge hard belly, heavy shoulders sprouting shelf fungi, wolf's head with wrapped muzzle, mushroom-brown fur, giant round dried puffball.",
+  "idle": "He cradles a giant puffball against his belly and pats it gently, glowering, yellow dust puffing out.",
+  "hurt": "A giant puffball bursts on his belly, and he reels with arms spread, covered in yellow dust.",
+  "torn": "muzzle wrap torn loose, rope belt snapped, loincloth ripped ragged down one side",
+  "debuffed": "He stoops wheezing, clutching his throat, big mushrooms sprouting from his head, back and arms.",
+  "cry": "He squeezes a giant puffball high over his head with both hands, yellow dust raining down, bellowing.",
+  "windup": "He leans far back to the left, a giant puffball balanced on one palm beside his head.",
+  "attack": "He heaves his whole bulk to the right, arm thrust out, the giant puffball just leaving his palm.",
+  "defeated": "He lies flat on his back, big belly up and dusted yellow, flattened empty puffballs beside him.",
+  "grip": "right hand"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Adult wolfkin woman, slender, human face, black wolf ears and tail, thin black braid, adder zigzag painted down her stomach, white birch-bark flasks.",
+  "idle": "She tilts a birch-bark flask and watches green venom drip slowly to the ground, chin lifted, cruelly calm.",
+  "hurt": "A flask bursts at her hip, and she twists away from the splashing green venom, hissing.",
+  "torn": "hip wrap eaten away along one side, flask strap snapped, one hand wrap in tatters",
+  "debuffed": "She huddles on unsteady feet, hugging herself and shivering, tail wrapped round her legs, her hand wraps charred.",
+  "cry": "She rears up tall with her back arched and hisses, a flask raised high in one hand.",
+  "windup": "She coils back to the left, a birch-bark flask raised high behind her head, eyes full of venom.",
+  "attack": "She lashes forward to the right at full stretch, green venom streaming from the flask in her hand.",
+  "defeated": "She lies limp on her side in a curving S, eyes closed, among crushed birch-bark flasks.",
   "grip": "right hand"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "both hands"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Voluptuous adult wolfkin woman with a human face, brown wolf ears and tail, long loose plum-dark waves and a long hollow marrow bone.",
+  "idle": "She peers through the long hollow bone like a spyglass, slowly choosing her prey.",
+  "hurt": "She folds sideways over the blow, belt bones splitting and her fur stole flying off.",
+  "torn": "fur stole flung off, hide skirt ripped high up the thigh, belt bones split",
+  "debuffed": "Her hips buckle as she clutches the cracked bone, plum liquid dribbling out of it.",
+  "cry": "She licks her fangs slowly, the long bone held upright beside her cheek, hungry.",
+  "windup": "She leans far back to the left, the long hollow bone raised upright in one hand, staring hungrily.",
+  "attack": "She lunges right, sucking a long plum-coloured stream into the hollow bone stretched out from her lips.",
+  "defeated": "She lies curled on her spread fur stole, drained, the hollow bone fallen beside her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Massive heavy-bellied old wolfkin man with a wolf's head, faded black fur, long tangled chin beard, shaggy mantle and huge hinged bear jawbones.",
+  "idle": "He rubs oil into the hinge of the gaping bear jawbones with his thumb, grimly patient.",
+  "hurt": "The bear jawbones snap shut on his own mantle and yank him off balance, furious.",
+  "torn": "shaggy mantle ripped off one shoulder, loincloth torn ragged at the side, tooth belt broken",
+  "debuffed": "He hunches and strains with both hands to pry the jammed jawbones open.",
+  "cry": "He gnashes his teeth and clacks the big jawbones open beside his head.",
+  "windup": "He twists away to the left, holding the bear jawbones wide open high above his shoulder.",
+  "attack": "He lunges right with his whole weight and claps the jawbones shut at arm's length.",
+  "defeated": "He lies sprawled on his great belly, the jawbones broken apart at the hinge beside him.",
+  "grip": "both hands"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A big, broad-chested wolf-headed man with plush dove-grey fur, a long mane, a mauve mantle with painted moth-wing eyes, and a tall bone staff hung with tubes.",
   "idle": "He leans drowsily on his tall staff, stilling one hanging bone tube with a fingertip.",
@@ -726,6 +960,32 @@
   "attack": "She slams the whole drum down onto the earth at her right with both hands, shouting.",
   "defeated": "She lies curled around her cracked drum, eyes shut, the snapped beaters beside her.",
   "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Lean, muscular old wolfkin man with a gaunt wolf's head, grey-streaked brown fur, a row of bone spines on his shoulders and a heavy bone staff.",
+  "idle": "He leans on his bone staff, sternly pushing a small bone spike back underground with one foot.",
+  "hurt": "He lurches sideways, bent over the blow, as the bone spines snap off his shoulders.",
+  "torn": "shoulder mantle split and hanging, bone spines snapped off, hip wrap ripped up one side",
+  "debuffed": "He stoops under his staff, bowed down by crooked bone spikes sprouting all over it.",
+  "cry": "He raises an open claw, howling sternly, as jagged bone spikes rise around his feet.",
+  "windup": "He coils low to the left, the heavy bone staff drawn back upright in both hands.",
+  "attack": "He heaves the staff up and out to the right, jagged bone spikes bursting up before him.",
+  "defeated": "He lies face down over his fallen staff, his broken shoulder spines sticking up.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Athletic adult wolfkin woman with a human face, dark skin, spiky short white hair, grey wolf ears and tail, red fangs painted across her jaw.",
+  "idle": "She holds one long tooth up between two fingers and studies it, coolly picking a favourite.",
+  "hurt": "She spins around from the blow, teeth spraying out of her ripped hip pouch.",
+  "torn": "hip pouch ripped open, one halter strap snapped, loincloth torn short",
+  "debuffed": "She stoops over her open palm, desperately picking through a few crumbling teeth.",
+  "cry": "She snarls with bared fangs, holding up one huge fang as tall as her head.",
+  "windup": "She twists away to the left, a fistful of teeth drawn back high behind her head.",
+  "attack": "She lunges right with one wide sweep of her arm, big fangs flying from her open hand.",
+  "defeated": "She lies face down among strewn teeth, the empty pouch inside out beside her.",
+  "grip": "right hand"
  },
  {
   "id": "area-damage-wizard-elite-a",
@@ -806,6 +1066,32 @@
   "grip": "right hand"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Slender adult wolfkin man with a slim wolf's head, dark brown fur, frost-white mane tips and a frosted antler tipped with a heavy dark ice spike.",
+  "idle": "He turns the antler slowly in his long fingers, watching its dark ice spike with quiet menace.",
+  "hurt": "He arches backwards from the blow as the ice spike on his antler bursts into splinters.",
+  "torn": "chest sash torn in two, hip wrap ripped up the side, one fur cuff gone",
+  "debuffed": "He shivers, hunched, holding up a drooping antler that drips with melting slush.",
+  "cry": "He scrapes the dark ice spike down his bared fangs, eyes narrowed and cruel.",
+  "windup": "He leans far back to the left, the ice-tipped antler raised high behind his shoulder.",
+  "attack": "He whips the antler down to the right, the dark ice spike flying just off its tip.",
+  "defeated": "He lies curled on his side, frost crusting his fur, the bare antler under his hand.",
+  "grip": "right hand"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Thickset adult wolfkin woman with a human face, long damp dark green hair, dark wolf ears and tail, and a staff topped with a rib cage holding a blue fireball.",
+  "idle": "She wrings marsh water from the end of her moss belt, staff on her shoulder, glaring sullenly.",
+  "hurt": "She doubles over the blow, hugging her staff as its rib cage cracks open.",
+  "torn": "dress hem ripped high up the thigh, moss belt snapped, one side of the dress unpinned",
+  "debuffed": "She trudges heavily, knees sagging, dragging herself along on her staff, its blue ball shrunken.",
+  "cry": "She growls over a ball of blue foxfire cupped in her hand under her chin.",
+  "windup": "She twists away to the left, the rib-caged staff drawn back upright in both hands.",
+  "attack": "She slings the staff round to the right at hip height, the blue ball flying just ahead.",
+  "defeated": "She lies slumped on her side, wet hair spread out, the staff's empty rib cage beside her.",
+  "grip": "both hands"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Muscular wolfkin man with a square-muzzled wolf's head, charcoal fur standing on end, a branching blue lightning scar and a charred, split oak staff.",
   "idle": "He picks a charred splinter from the split in his upright oak staff, snarling quietly.",
@@ -881,6 +1167,32 @@
   "windup": "She coils far to the left, the bulging bone bag swung back high in both hands.",
   "attack": "She lunges right, shaking the open bone bag out at full reach, skeleton crows bursting from it.",
   "defeated": "She lies curled on her side under scattered crow bones and black feathers, the empty bag beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Curvy adult wolfkin woman with a pale human face, black wolf ears and tail, long black hair, a bone sceptre and a giant clawed skeleton hand.",
+  "idle": "She lounges back against the upright finger of a giant skeleton hand, sceptre dangling, coldly amused.",
+  "hurt": "She bends backwards from the blow as her finger-bone collar bursts and scatters.",
+  "torn": "finger-bone collar burst, stomach cords snapped, skirt slit ripped to the hip",
+  "debuffed": "She sags limply in the loosening grip of the giant skeleton hand, its fingers crumbling.",
+  "cry": "She clenches her raised fist, and the giant skeleton hand behind her clenches too.",
+  "windup": "She leans away to the left, sceptre raised high, the giant skeleton hand rearing open behind her.",
+  "attack": "She lunges right, sceptre stretched out, as the giant skeleton hand claws down over her head.",
+  "defeated": "She lies face down among the giant hand's scattered finger bones, her sceptre fallen.",
+  "grip": "right hand"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Broad, muscular adult wolfkin man with a rugged wolf's head, thorn-brown fur, leafy thick mane, bramble mantle, blackthorn staff and wolves made of twisted thorns.",
+  "idle": "He plucks a red berry from his bramble mantle, a thorn wolf sitting alert against his leg.",
+  "hurt": "He staggers with one shoulder thrown back, his bramble mantle tearing open and berries scattering.",
+  "torn": "bramble mantle torn off one shoulder, kilt ripped open along the thigh, belt snapped",
+  "debuffed": "He strains, hunched, against his own brambles, which have wound tightly around both his arms.",
+  "cry": "He throws his head forward and barks, a bristling thorn wolf snarling at his side.",
+  "windup": "He coils back to the left, blackthorn staff drawn up high, a thorn wolf crouching beside him.",
+  "attack": "He lunges and thrusts the staff out to the right, the thorn wolf leaping alongside it.",
+  "defeated": "He kneels slumped over his staff, head hanging, his thorn wolf a heap of twigs.",
   "grip": "both hands"
  },
  {
@@ -962,6 +1274,32 @@
   "grip": "both hands"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Lean adult wolfkin man with a long-necked wolf's head, grey fur, narrow ridge of mane, gold rib spirals and a very long wooden horn.",
+  "idle": "He tips his long wooden horn upside down and shakes the spit out, calmly watchful.",
+  "hurt": "He doubles over his long horn, hugging it to his belly, winded and wincing.",
+  "torn": "ochre hide sash ripped loose from the shoulder, fur kilt torn up one side",
+  "debuffed": "He peers with one eye into the mouth of his clogged horn, baffled and worried.",
+  "cry": "He drums on the side of his upright horn and howls at the sky, wild and proud.",
+  "windup": "He twists far to the left, the long horn drawn back high over his shoulder, resolute.",
+  "attack": "He sweeps the long horn round at full stretch to the right, leaning hard behind it, fierce.",
+  "defeated": "He slumps on his knees, his muzzle sunk in the bell of his horn, worn out.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Slender adult wolfkin woman with a human face, white wolf ears and tail, two long loose light brown tails of hair, and a staff hung with painted hides.",
+  "idle": "She paints a sign on a small hide hanging from her upright staff, quiet and wary.",
+  "hurt": "She staggers sideways, clinging to her staff as its painted hides rip away, shocked.",
+  "torn": "hide poncho torn open at one side, one ankle wrap unwound, staff hides ripped",
+  "debuffed": "She huddles low behind her staff and its few hole-ridden hides, frightened but still guarding.",
+  "cry": "She chants behind her upright staff, green spirit shields locked edge to edge into a wall before her.",
+  "windup": "She leans far back to the left, the staff of hides raised high behind her, chanting.",
+  "attack": "She lunges and shakes the staff out to the right, its painted hides flying forward, fierce.",
+  "defeated": "She lies curled on her side beneath her fallen staff and its painted hides, spent.",
+  "grip": "both hands"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Mature wolfkin man with a silver-grey wolf's head, trimmed chin beard, round wire spectacles, open hide robe and a tall splint-bound wooden staff.",
   "idle": "He polishes his round spectacles on his linen wrap, staff leaning on his shoulder, calmly stern.",
@@ -1037,6 +1375,32 @@
   "windup": "She coils far back to the left, glowing finger bones raised high behind her head.",
   "attack": "She lunges far to the right, raking the glowing finger bones down through the air, lip curled.",
   "defeated": "She lies curled on her side, eyes closed, her blackened finger bones scattered by her open hand.",
+  "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Big-bellied adult wolfkin man with a heavy-browed wolf's head, soot-black fur, orange cracks painted on his great belly, and a skull bowl of coals.",
+  "idle": "He toasts a skewered mouse over the coals in his skull bowl, greedy and sly.",
+  "hurt": "He lurches back belly first, coals leaping out of his skull bowl, roaring in anger.",
+  "torn": "charred bone necklace snapping apart, hide skirt ripped up one thigh, belt hanging loose",
+  "debuffed": "He pokes a finger at the dead grey coals in his skull bowl, sagging and glum.",
+  "cry": "He crunches a glowing coal between his teeth, the skull bowl held high, savage.",
+  "windup": "He rears back to the left with the skull bowl by his muzzle, chest hugely swollen with breath.",
+  "attack": "He leans far to the right and blows hard across the outstretched skull bowl, cinders flying, spiteful.",
+  "defeated": "He sits slumped over his great belly, the skull bowl tipped out in his lap, beaten.",
+  "grip": "both hands"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Curvy adult wolfkin woman with a human face, grey wolf ears and tail, silver-violet hair swept to one side, a spiny bone shoulder guard and a whip of vertebrae.",
+  "idle": "She strokes the coiled whip of vertebrae draped over her arm, with a cruel, crooked smirk.",
+  "hurt": "She whirls right around from the blow, hair and bone whip flying about her, furious.",
+  "torn": "hide skirt ripped to the hip, bone shoulder guard broken, corset side laces burst",
+  "debuffed": "She stumbles with her own bone whip tangled round her legs, flustered and angry.",
+  "cry": "She lifts the tip of her bone whip to her lips and kisses it, coldly menacing.",
+  "windup": "She bends back to the left, the bone whip raised high and trailing behind her, gloating.",
+  "attack": "She throws herself forward and lashes the bone whip straight out to the right, cruel and eager.",
+  "defeated": "She lies face down among the scattered vertebrae of her broken whip, limp.",
   "grip": "right hand"
  },
  {
@@ -1118,6 +1482,32 @@
   "grip": "body"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Athletic adult wolfkin woman with a human face, copper skin, brown wolf ears and tail, stubby cream-blonde braid, an iron hatchet and two big dark ravens.",
+  "idle": "She hides the hatchet behind her back and trades a sly sidelong glance with her two ravens.",
+  "hurt": "She throws up an elbow to shield her face as her two ravens scatter, snarling.",
+  "torn": "hide vest burst open at the lower toggles, one shoulder pad torn off, leg wrap shredded",
+  "debuffed": "She swats wildly at her own two ravens flapping round her head, dazed and panicked.",
+  "cry": "She caws at the sky with her hatchet raised, two ravens cawing on her shoulders, wild.",
+  "windup": "She coils back to the left, hatchet high behind her head, two ravens hovering close above, intent.",
+  "attack": "She lunges and chops the hatchet down to the right between her two diving ravens, merciless.",
+  "defeated": "She lies flat on her back beside her dropped hatchet, black feathers scattered over her, senseless.",
+  "grip": "right hand"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Lean, rangy adult wolfkin man with a wolf's head, brindled bark-brown fur, ragged tied mane, green hood pushed back, a long hunting knife and a russet lynx.",
+  "idle": "He crouches and sniffs a pawful of soil while his russet lynx strains at the leash, alert.",
+  "hurt": "He is thrown sideways off his feet as his lynx leaps clear, yelping in pain.",
+  "torn": "green hood ripped half off, one legging torn open at the thigh, leash snapped",
+  "debuffed": "He sneezes hard, bent over with a streaming nose, while his lynx looks up puzzled.",
+  "cry": "He points his long knife at the prey and unclips the leash of his snarling lynx, hungry.",
+  "windup": "He crouches back to the left, long knife drawn behind him, the lynx coiled low beside him, tense.",
+  "attack": "He lunges low to the right, thrusting the long knife behind his bounding lynx, ruthless.",
+  "defeated": "He sprawls on his front, an empty leash trailing from his hand, exhausted.",
+  "grip": "right hand"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "A massive black-furred wolfman with a thick muzzle and tall tufted ears, a knotted wooden club, and an enormous eagle-owl on his shoulder.",
   "idle": "He rests on his upright club and rubs the enormous eagle-owl's breast with one knuckle, brooding.",
@@ -1193,6 +1583,32 @@
   "windup": "She leans far back to the left, one leg raised straight up, heel high overhead.",
   "attack": "She drops her straight leg heel first far out to the right, body thrown behind it, fierce.",
   "defeated": "She lies folded forward over her outstretched legs, face down, ankle bells scattered around her.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Slender, wiry adult wolfkin man with a slim wolf's head, long white fangs, sandy-brown fur, thick cream forearm guards and big hooked claws.",
+  "idle": "He crouches and nibbles one hooked claw to a finer point, eyes fixed on his foe.",
+  "hurt": "He skids backwards on all fours, claws raking the ground, snarling through the pain.",
+  "torn": "one forearm guard burst open, green neck cord snapped, loincloth ragged at the edge",
+  "debuffed": "He wobbles on bent legs, clawed arms hanging and jaw slack, dizzy.",
+  "cry": "He snaps his jaws at the air with his claws spread wide, ravenous.",
+  "windup": "He ducks deep to the left, one clawed hand drawn back low behind him, ready to spring.",
+  "attack": "He springs up to the right, ripping his hooked claws upward at full stretch, jaws wide, savage.",
+  "defeated": "He lies crumpled on his front, his claws sunk in the earth, drained.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Powerful, heavy-thighed adult wolfkin woman with a human face, crooked broken nose, dark brown wolf ears and tail, short dark curls and thick grey fur elbow wraps.",
+  "idle": "She rolls her thick neck and kneads one fur-wrapped elbow, bored and spoiling for a fight.",
+  "hurt": "She staggers back on her heels, one elbow wrap flying off, gritting her teeth stubbornly.",
+  "torn": "chest band frayed but holding, one elbow wrap torn off, shorts ripped at the thigh",
+  "debuffed": "She sags forward with her heavy arms dangling and elbow wraps slipping down, bleary and spent.",
+  "cry": "She scrapes one foot along the ground with her forehead lowered, ready to charge, furious.",
+  "windup": "She twists away to the left, one fur-wrapped elbow cocked high, glaring back over her shoulder.",
+  "attack": "She spins and drives her fur-wrapped elbow backward to the right with her whole weight, bullish.",
+  "defeated": "She lies flat on her back, furred elbows flung wide, knocked out cold.",
   "grip": "body"
  },
  {

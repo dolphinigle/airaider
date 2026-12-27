@@ -26,6 +26,32 @@
   "grip": "right hand"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Cow-sized shield bug, a creature with a flat bronze-green shell shaped like a knight's shield, crimson-tipped shoulder points, small tucked head, six sturdy black legs",
+  "idle": "It leans low behind its broad tilted back, braced and glowering from under the edge.",
+  "hurt": "Its shield-shaped back splits down the middle and one shoulder point snaps off as it buckles.",
+  "torn": "back plate split down the middle, one shoulder point snapped off",
+  "debuffed": "Its shield-shaped back hangs askew, baring its soft side as it sags wearily on bent legs.",
+  "cry": "It grinds its sharp shoulder points along the ground, rump high, screeching with rage.",
+  "windup": "It rears back to the left, its broad shield-shaped back tipped upright, sullen and ready to slam.",
+  "attack": "It slams its upended shield-shaped back forward to the right like a falling wall, glowering.",
+  "defeated": "It lies propped on the edge of its shell, legs curled in, limp and still.",
+  "grip": "body"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Bull-wide flat rock scorpion, a creature with slate-grey plates, two huge slab-like black-edged pincers, rust-orange legs, a very thin short tail and pinprick black eyes",
+  "idle": "It crouches behind its two shut slab pincers, staring coldly through a narrow gap between them.",
+  "hurt": "Its two slab pincers burst apart, chips of shell flying as it flinches between them.",
+  "torn": "chipped edges on both pincers, a cracked plate on the back",
+  "debuffed": "One slab pincer hangs open and useless on the ground while the other shakily guards its face.",
+  "cry": "It raises its two slab pincers and bangs them together, furious, dust jumping off them.",
+  "windup": "It draws back low to the left, both slab pincers shut tight against its face, coldly coiled.",
+  "attack": "It rams both shut slab pincers straight out to the right, its whole flat body shoved behind them.",
+  "defeated": "It lies flat on its belly, both slab pincers fallen wide apart, tail limp.",
+  "grip": "body"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A bull-sized rust-brown ant with an enormous flat disc-shaped head ridged like a shield, tiny amber eyes at its rim, short thick black legs.",
   "idle": "It rests the rim of its enormous disc head on the ground, staring dully over it.",
@@ -101,6 +127,32 @@
   "windup": "It leans far left, one huge thorned hind leg cocked high and tight against its body.",
   "attack": "It swings the same thorned hind leg round to the right in a full-stretch roundhouse kick.",
   "defeated": "It lies flopped on its side, feelers limp, one great thorned leg sticking straight up.",
+  "grip": "body"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Ox-heavy wingless burrowing cockroach, a creature with thick overlapping mahogany plates, a scooped shovel-shaped shield hooding its head, dark red spiked digging legs, short amber feelers",
+  "idle": "It paws a deep furrow in the earth with one spiked foreleg, shovel head lowered in dull menace.",
+  "hurt": "Its shovel head is knocked upward, clods of earth flying off it, its front legs leaving the ground.",
+  "torn": "a chunk broken from the shovel head's rim, two back plates cracked",
+  "debuffed": "It sags with its shovel head sunk in a heap of earth, rump up, exhausted.",
+  "cry": "It heaves its hooded head up high and hisses, sides swollen and plates spread in anger.",
+  "windup": "It hunches back to the left, shovel head dug deep into the earth, its heavy body bunched behind.",
+  "attack": "It heaves its shovel head up and out to the right, throwing a great load of earth.",
+  "defeated": "It lies tipped on its side, legs curled, its shovel head full of spilled earth.",
+  "grip": "body"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Horse-long lumbering dobsonfly, a soft-bodied creature with smoke-grey veined wings folded flat, a flat ochre head, and two enormous dark curved tusks half its body's length",
+  "idle": "It slowly crosses its two enormous curved tusks before it, glaring with brutish patience.",
+  "hurt": "One tusk tip breaks off and its long body twists round from the blow, wings jolted loose.",
+  "torn": "one tusk tip broken off, one veined wing ripped",
+  "debuffed": "Its head hangs to the ground under its crossed tusks, too heavy to lift, wings drooping.",
+  "cry": "It hoists its enormous tusks high and bursts all four veined wings open in brutish fury.",
+  "windup": "It twists its head far back to the left, both enormous tusks raised high for the swing.",
+  "attack": "It reaps both curved tusks sideways to the right at full stretch, its long body swinging behind them.",
+  "defeated": "It lies slumped flat on its belly, wings limp, both tusks snapped off beside its head.",
   "grip": "body"
  },
  {
@@ -182,6 +234,32 @@
   "grip": "one weapon in each hand"
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Goat-sized slim house centipede, a creature with a straw-yellow body, three violet stripes, a fringe of very long brown-banded legs, whip-fine feelers and large violet eyes",
+  "idle": "It draws one very long leg through its fangs to clean it, body curled, jittery and alert.",
+  "hurt": "It springs away in a sharp arch, a handful of its long legs breaking off behind it.",
+  "torn": "a handful of long legs snapped off, one feeler broken short",
+  "debuffed": "It limps low with half its long legs dragging in a tangle, feelers drooping miserably.",
+  "cry": "It rears up and bristles all its long legs out around it, fangs wide, wildly hungry.",
+  "windup": "It coils its body back to the left, head drawn high, venom fangs open and long legs bunched.",
+  "attack": "It streaks low to the right, stretched out full length, raking with its open venom fangs.",
+  "defeated": "It lies curled flat on the ground, loose legs scattered around it, feelers limp.",
+  "grip": "body"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Plank-thin huntsman spider, a creature wide as a cart wheel, with a smooth light-jade back mottled white, long black-and-white banded legs, and a white-rimmed face",
+  "idle": "It sidles on long spread legs, thin body tilted, watching sidelong and ready to bolt.",
+  "hurt": "It skids away sideways, the long legs on the struck side crumpling against its thin body.",
+  "torn": "one long leg snapped off, a crack across the jade back",
+  "debuffed": "Its long legs slide outward and its thin body sinks between them, trembling and weak.",
+  "cry": "It slaps its long front legs down hard on the ground, black fangs bared in threat.",
+  "windup": "It leans back to the left on bent legs, front legs raised high, black fangs drawn and ready.",
+  "attack": "It darts to the right, long legs stretched out behind, stabbing its short black fangs forward.",
+  "defeated": "It lies crumpled on its back, all its long legs folded over to one side.",
+  "grip": "body"
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Man-high delicate orchid mantis, a giant insect, white shell flushed pink, petal-shaped lobes on its legs, upcurled belly, big hooked folding forelegs.",
   "idle": "It sways gently on its petal legs, hooked forelegs folded close, head tilted in a calm stare.",
@@ -257,6 +335,32 @@
   "windup": "It rears up fully, leaning far back to the left, banded front legs high and long fangs bared.",
   "attack": "It pounces far to the right, body stretched long, both long fangs stabbing out ahead of it.",
   "defeated": "It lies slumped on its belly, banded front legs stretched limply along the ground in surrender.",
+  "grip": "body"
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Pony-sized red desert scorpion, a creature with glossy brick-red plates, long slim black-tipped claws, a high curved tail of ridged beads and a venom-yellow sting",
+  "idle": "It feints with one slim claw, the other held back, its yellow sting poised high behind.",
+  "hurt": "One slim claw is knocked wide and its red plates crack as it reels, tail thrown crooked.",
+  "torn": "red plates cracked across the back, one claw tip broken off",
+  "debuffed": "Its slim claws droop to the ground and its sting drags in the sand behind it, spent.",
+  "cry": "It beckons with one raised claw, sting shaking high over its back, hot with anger.",
+  "windup": "It twists back to the left behind raised claws, its tail drawn low behind it, sting cocked.",
+  "attack": "It lunges right, its tail hooked round low past its flank, the yellow sting stabbing far ahead.",
+  "defeated": "It lies sprawled on its side, its long tail wound limply around its slim claws.",
+  "grip": "body"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Pony-sized thorn-covered katydid, a creature with an emerald shell bristling with ivory thorns, a crown of spikes, turquoise eyes and jaws, spiked forelegs and long angled hind legs",
+  "idle": "It sways on its long hind legs, both spiked forelegs cocked to slash, jaws parted.",
+  "hurt": "It buckles sideways, the thorns on its back shattering and its green wings tearing.",
+  "torn": "back thorns snapped to stumps, both green wings ripped",
+  "debuffed": "Its long hind legs fold beneath it and it slumps, thorns and feelers drooping, forelegs propping it up.",
+  "cry": "It rubs its raised wings together with a shrill scream, spiked forelegs spread wide and fierce.",
+  "windup": "It rears back to the left on its long hind legs, both spiked forelegs raised high.",
+  "attack": "It lunges to the right, hooking both spiked forelegs down and inward, turquoise jaws gaping.",
+  "defeated": "It lies tipped over on its side, long hind legs jutting stiffly, forelegs curled.",
   "grip": "body"
  },
  {
@@ -338,6 +442,32 @@
   "grip": "both hands"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "A deer-sized, slender black wasp creature with cream-spotted sides, stilted orange legs, narrow clear wings and a thread-thin tail twice its body's length.",
+  "idle": "It stands motionless on tall legs, slowly lowering the needle of its overarching tail to the right.",
+  "hurt": "It skids sideways on splayed stilted legs, its long tail bent deeply like a reed.",
+  "torn": "one clear wing split, two feelers snapped short",
+  "debuffed": "It sways on crossed, shaky legs, its long tail drooping in wavering loops, the needle pointing nowhere.",
+  "cry": "It rears up with its tail raised straight as a lance, wings snapping wide open.",
+  "windup": "It leans far back to the left, its long tail arched high behind it, needle cocked.",
+  "attack": "It lunges right, tail whipped forward over its head, one black needle flying just off the tip.",
+  "defeated": "It lies flat on its belly in one straight line with its long fallen tail, needle gone.",
+  "grip": "body"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "A deer-sized lead-grey bug creature with a tall toothed half-wheel crest on its back, a narrow tube-like head, long coral-red beak and thin stilted legs.",
+  "idle": "It stands tall and still, slowly folding out its long beak to the right, coldly measuring the distance.",
+  "hurt": "Its head is jolted aside, beak knocked upward, as big teeth break off its crest.",
+  "torn": "three big teeth of the crest broken off, one feeler snapped",
+  "debuffed": "It stoops on buckling legs, crest slumped sideways, yellow venom dribbling from its drooping beak.",
+  "cry": "It rears up and rasps its beak against its chest, the toothed crest bristling high.",
+  "windup": "It crouches back to the left, crest high, its long beak folded tight under its chest.",
+  "attack": "It lunges right with its long beak levelled straight out, shooting a thin jet of yellow venom.",
+  "defeated": "It lies toppled on its broken crest, thin legs folded in the air, beak bent under it.",
+  "grip": "body"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "A small, angular bark-brown spider, two very long front legs spread like a bow with glowing violet silk strung between them, eight violet eyes.",
   "idle": "It plucks the violet silk strung between its long front legs, testing it with unblinking focus.",
@@ -413,6 +543,32 @@
   "windup": "It twists its head and front far back to the left, fangs swollen with green glue.",
   "attack": "It whips its head out to the right, spraying a short zigzag of green glue from its fangs.",
   "defeated": "It lies slumped with its dome cracked open, legs folded, green glue pooling around it.",
+  "grip": "body"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "A knee-high eyeless termite creature with a big dark amber teardrop head ending in a pointed black nozzle, a plump cream-banded belly, thin legs and beaded feelers.",
+  "idle": "It stands braced on thin legs, eyeless head raised, its pointed nozzle sniffing toward the right for enemies.",
+  "hurt": "It tumbles tail over head, legs flailing, sticky amber resin splashing across its own face.",
+  "torn": "one beaded feeler snapped, a belly plate cracked",
+  "debuffed": "It stands with its heavy head hanging to the ground, a hard lump of resin plugging its nozzle.",
+  "cry": "It rears up shuddering, spraying long threads of amber resin straight up from its nozzle.",
+  "windup": "It squats back to the left on bent legs, its big head reared high, nozzle pointing up.",
+  "attack": "It thrusts its whole body right, nozzle levelled, three amber resin darts flying close in front.",
+  "defeated": "It lies curled up small on its side, a bead of resin capping its nozzle.",
+  "grip": "body"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "A waist-high, wedge-shaped leafhopper creature with folded turquoise and scarlet striped wings, a pointed yellow head, wide-set yellow eyes and big spiny hind legs.",
+  "idle": "It crouches ready to spring, waggling its raised tail, a yellow acid drop trembling at the tip.",
+  "hurt": "It spins sideways in midair, legs flung outward, pieces chipping off its striped wing case.",
+  "torn": "a big piece of the striped wing case broken off, one feeler snapped",
+  "debuffed": "It squats flat and miserable, legs splayed, yellow acid dribbling from its tail down its own legs.",
+  "cry": "It turns its back and sticks its loaded tail high, glaring spitefully over its shoulder to the right.",
+  "windup": "It coils low to the left on folded hind legs, its tail tip cocked high behind it.",
+  "attack": "It twists in mid-leap, tail flung out to the right, strewing yellow acid drops close ahead.",
+  "defeated": "It lies pitched on its face, legs crumpled, its tail stuck up and dripping acid.",
   "grip": "body"
  },
  {
@@ -494,6 +650,32 @@
   "grip": "body"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "A calf-sized rust-red ant creature with a broad heart-shaped head, very long straight black jaws, a needle-thin waist, small glossy black belly and wiry legs.",
+  "idle": "It stands tense and low, a grey stone between its long jaws as they creak wider open.",
+  "hurt": "Its head is wrenched around, long jaws knocked crooked, the grey stone tumbling loose.",
+  "torn": "one long jaw chipped at the tip, one feeler snapped",
+  "debuffed": "It sags on bent legs, jaws hanging half shut, the grey stone slipping out of them.",
+  "cry": "It rears up on its hind legs and snaps its long empty jaws together, furious.",
+  "windup": "It rears back to the left, head high, jaws cocked wide around a heavy grey stone.",
+  "attack": "It lunges right, long jaws snapped shut, the heavy grey stone flying just ahead of them.",
+  "defeated": "It lies crumpled on its side around its grey stone, long jaws shut, legs curled in.",
+  "grip": "body"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "A bull-sized, thickset wasp creature with a velvety blue-black shell, broad flame-orange wings, long strong hooked legs and curled black feelers.",
+  "idle": "It hovers heavily, hefting a big sandstone rock in its hooked legs, glaring down to the right.",
+  "hurt": "It tumbles through the air with one wing torn, the sandstone rock falling from its legs.",
+  "torn": "one orange wing torn in half, the other ragged, one feeler snapped",
+  "debuffed": "It sinks low in the air, dragged down by its hanging rock, its ragged wings drooping.",
+  "cry": "It hoists its sandstone rock high overhead, orange wings spread wide, bullying and loud.",
+  "windup": "It hovers tilted back to the left, the sandstone rock swung far behind in its hooked legs.",
+  "attack": "It swoops right, hooked legs flung out straight, the sandstone rock flying just ahead of them.",
+  "defeated": "It lies draped limply over its sandstone rock on the ground, orange wings crumpled, head hanging.",
+  "grip": "body"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Hippo-sized fat antlion grub, dusty grey and bristled with sandy belly folds, six short legs, flat shovel head and huge dark sickle jaws.",
   "idle": "It bounces a heavy rock on its flat head, sickle jaws opening and closing greedily.",
@@ -569,6 +751,32 @@
   "windup": "It leans back to the left, one foreleg cocked high behind it, holding a silk pouch.",
   "attack": "It tips forward to the right, the same foreleg stretched out, the silk pouch just leaving it.",
   "defeated": "It lies curled up tight inside its own torn silk pouch, legs folded in.",
+  "grip": "body"
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "A deer-sized, gaunt mosquito creature with a humped black back, very long white-banded legs, a swollen glass-clear belly of green brew and a sword-long needle beak.",
+  "idle": "It stands high on its long legs, gently swirling the green brew in its clear round belly.",
+  "hurt": "Its long legs buckle beneath it, the green brew sloshing up one side of its clear belly.",
+  "torn": "one narrow wing torn, both feathery feelers broken",
+  "debuffed": "It droops on knocking legs, needle beak sagging to the ground, the brew in its belly murky brown.",
+  "cry": "It rears up with its needle beak raised and wings spread, green brew boiling in its belly.",
+  "windup": "It rears back to the left on its long legs, its needle beak drawn up high.",
+  "attack": "It plunges forward to the right, stabbing its needle beak out at full stretch, dripping green poison.",
+  "defeated": "It lies in a heap of folded long legs around its empty, glassy belly, beak on the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "A horse-long, hot-pink millipede creature with outward spikes on every ring, black seams between the rings, many short pink legs and a small rounded head.",
+  "idle": "It rests its small head on its spiked coils, calm and aloof, pale yellow vapour curling around it.",
+  "hurt": "Its coil is knocked open, the front half flung up and bending back, pink spikes breaking off.",
+  "torn": "a row of pink spikes broken off, two back rings cracked",
+  "debuffed": "It sags in a loose, uneven coil, its pink faded chalky, thin yellow wisps leaking out.",
+  "cry": "It squeezes its coil tight, head raised high, yellow vapour jetting out from every ring.",
+  "windup": "It coils up tightly to the left, its front half reared high and bent back.",
+  "attack": "It unrolls at full length to the right, head thrust low, pushing yellow vapour ahead of it.",
+  "defeated": "It lies on its side in a loose, limp spiral, legs curled, thin yellow vapour settling over it.",
   "grip": "body"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "body"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "A sheep-sized diving bell spider creature, dark brown front, round belly wrapped in a shining silver skin of air, long dripping deep-teal legs, pale eyes.",
+  "idle": "It slowly strokes a big silver bubble resting on its belly, staring dreamily to the right.",
+  "hurt": "It buckles sideways as the silver air around its belly bursts into scattering beads.",
+  "torn": "the silver skin of air around its belly, burst open into beads",
+  "debuffed": "It sags on bent legs inside a shrinking, clouded bubble, dull-eyed and short of air.",
+  "cry": "It rears up with its whole head inside a big silver bubble, jaws wide open.",
+  "windup": "It rears back to the left, hugging a head-sized silver bubble high against its chest.",
+  "attack": "It lunges far to the right, shoving the head-sized silver bubble out with both front legs.",
+  "defeated": "It lies on its back, soaked and curled up tight, one tiny silver bubble beside it.",
+  "grip": "body"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "A man-high morpho butterfly creature, vast mirror-blue wings broadly edged in black, slim black body, coiled tongue, club-tipped feelers, violet eyes.",
+  "idle": "It stands tall with its wings shut behind it, one sliver of mirror blue showing, coldly watchful.",
+  "hurt": "It twists away from the blow as blue pieces break off its wings like mirror glass.",
+  "torn": "big jagged pieces broken out of both mirror-blue wings",
+  "debuffed": "It trudges bent over, dragging its limp wings behind it, their blue gone dull brown.",
+  "cry": "It stands on tiptoe, one wing flung open bright blue, the other half folded and dark.",
+  "windup": "It leans far back to the left, both wings pressed tightly shut and upright behind it.",
+  "attack": "It throws its body to the right, both vast mirror-blue wings snapped wide open, coldly indifferent.",
+  "defeated": "It lies on its side with its legs folded, wings closed flat like a book.",
+  "grip": "body"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Bull-sized giant cicada, a heavy squat insect with blunt wide head, bulging red eyes far apart, moss-green shell, ribbed amber drum belly, long clear veined wings.",
   "idle": "It squats heavily upright, slowly tapping its ribbed drum belly with its forelegs, staring dully.",
@@ -725,6 +959,32 @@
   "windup": "It rears up and back to the left, both front legs high above its head, fangs bared.",
   "attack": "It slams both front legs down far to the right onto its copper threads, fangs wide.",
   "defeated": "It lies on its back, legs curled up and bristles frizzled, copper threads coiled around it.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "A boar-sized whirligig beetle creature, smooth oval steel-black back beaded with water, long front legs, short paddle-shaped hind legs, split sea-blue eyes.",
+  "idle": "It glides in a lazy circle on a small curling eddy of water, eyes fixed on its prey.",
+  "hurt": "It tips up on one edge, knocked out of its spin, water flying off its back.",
+  "torn": "",
+  "debuffed": "It wobbles steeply tilted like a dying top, a thin trickle of water dribbling around it.",
+  "cry": "It rears up wildly and drums its paddle legs, whipping up a ring of spray.",
+  "windup": "It leans back to the left, front legs raised around a towering, upright waterspout.",
+  "attack": "It hurls itself to the right, toppling the towering waterspout forward like a felled tree.",
+  "defeated": "It lies upside down in a puddle, paddle legs splayed out limply.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "A pony-long, flat, wingless ice crawler insect, honey-coloured ringed back rimmed with icicles, two long tail feelers, slender frosted legs, tiny ice-blue eyes.",
+  "idle": "It crouches low with its tail feelers raised, slow white frost curling from its icicle-hung jaws.",
+  "hurt": "Its long body bends sharply under the blow, plates of ice cracking off its back.",
+  "torn": "the icicles and plates of ice on its back, cracked off",
+  "debuffed": "It slumps half thawed on sagging legs, meltwater dripping from its jaws, bleak and weary.",
+  "cry": "It rears its front half up and grinds its icy jaws, frost creeping out beneath it.",
+  "windup": "It rears up and back to the left, jaws clamped shut, its chest swollen with breath.",
+  "attack": "It lunges low to the right, jaws gaping, breathing a rolling wave of white frost along the ground.",
+  "defeated": "It lies curled up stiff inside a cracked lump of ice.",
   "grip": "body"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "body"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "A calf-sized, bullet-shaped jewel beetle creature, mirror-bright green shell with copper-red stripes, raised wing-cases gold inside, large oval copper eyes, short legs.",
+  "idle": "It stands haughtily with its mirrored wing-cases half raised, tilting them to catch the sun.",
+  "hurt": "It lurches sideways as one mirrored wing-case cracks apart, shiny splinters flying off.",
+  "torn": "one mirrored wing-case cracked, with a big piece broken out",
+  "debuffed": "It droops on bent legs, its tarnished wing-cases hanging open crookedly at its sides.",
+  "cry": "It rears up proudly, head high, both golden wing-cases spread wide like a rising sun.",
+  "windup": "It rocks back to the left on its hind legs, mirrored wing-cases raised straight up.",
+  "attack": "It lunges to the right, head down, both mirrored wing-cases tipped forward over its head, glaring.",
+  "defeated": "It lies flat on its belly among mirror shards, its broken wing-cases burnt black.",
+  "grip": "body"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "A goat-sized, slim black stalk-eyed fly creature, wasp-thin waist, arm-long eyestalks stretched sideways with ruby eyes at the ends, amber legs, clear amber wings.",
+  "idle": "It calmly wipes one far-off eye with a foreleg while the other eye stares at its prey.",
+  "hurt": "It staggers from the blow, both long eyestalks whipping sideways, one wing torn.",
+  "torn": "one amber wing ripped to tatters, the other split",
+  "debuffed": "It stands hunched and swaying, its long eyestalks drooping until the eyes dangle by its knees.",
+  "cry": "It rears up with its eyestalks stretched as wide as they go, wings flared, eerily staring.",
+  "windup": "It rears back to the left on its hind legs, stalked head thrown far back, wings raised.",
+  "attack": "It lunges far to the right, whipping its stalked head forward and down, both ruby eyes glaring ahead.",
+  "defeated": "It lies crumpled face down, its long eyestalks crossed limply in front of it.",
+  "grip": "body"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Horse-sized treehopper, small wedge-shaped sapphire body under a tall branching horn of glowing amber globes, long backward spike, clear veined wings, amber eyes.",
   "idle": "It stands with its tall horn held high, one small amber spark hopping between the globes, coldly entranced.",
@@ -881,6 +1167,32 @@
   "windup": "It rears back to the left on its thin legs, egg ball swung high in its jaws.",
   "attack": "It lunges far right, shaking the egg ball in its jaws as cat-sized hatchlings leap out biting.",
   "defeated": "It lies collapsed, its long thin legs folded in a bundle over the empty, torn egg ball.",
+  "grip": "body"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "A bull-long, fat hornworm caterpillar creature, dull green rolls with slanting white stripes, curved red tail horn, back crowded with upright white cocoons, small round head.",
+  "idle": "It rests with its head raised, staring hollowly, as wasp stingers poke out of its cocoons.",
+  "hurt": "Its fat body squashes sideways under the blow, white cocoons knocked loose and tumbling off.",
+  "torn": "several white cocoons ripped off its back, others split open",
+  "debuffed": "It slumps flabby and pale, head hanging, squashed under the weight of its cocoons.",
+  "cry": "It rears its front half straight up, mouth open, the cocoons on its back shaking.",
+  "windup": "It rears back to the left, its front half coiled upright, the cocoons on its back bulging.",
+  "attack": "It heaves to the right with its back humped high, wasps bursting forward from the split cocoons.",
+  "defeated": "It lies as a flat, wrinkled, emptied skin covered in open cocoons.",
+  "grip": "body"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "A hog-sized, bloated flesh fly creature, ash-grey back striped black, sagging chequered belly, huge brick-red eyes, clear wings, bristly dangling legs, sponge-like mouth.",
+  "idle": "It hovers low and heavy, dabbing at its drool with its spongy mouth, greedily watching its prey.",
+  "hurt": "It tumbles sideways in the air, its sagging belly slapped askew, white maggots spilling out.",
+  "torn": "both clear wings ripped, one with a big piece missing",
+  "debuffed": "It crawls along the ground with limp wings, dragging its swollen belly, worn out.",
+  "cry": "It hovers upright, slapping its bloated belly with its legs as white maggots squirm out.",
+  "windup": "It swings back to the left in the air, its swollen belly drawn up behind it.",
+  "attack": "It swings its swollen belly forward to the right, flinging out a clump of hook-mouthed white maggots.",
+  "defeated": "It lies on its back, burst flat like an empty wineskin, white maggots crawling away.",
   "grip": "body"
  },
  {
@@ -962,6 +1274,32 @@
   "grip": "body"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Deer-sized slender tree cricket creature, mint-green body, big glassy pearl-white heart-shaped wings held upright, very long feelers, thin folded jumping legs, soft-gold eyes.",
+  "idle": "It slowly rubs one raised glassy wing against the other, listening intently to the note.",
+  "hurt": "It flinches sideways as one raised glassy wing cracks across, feelers jerking in pain.",
+  "torn": "one glassy wing cracked, a big shard breaking off its edge",
+  "debuffed": "It scrapes its limp, drooping wings together on shaky legs, feelers hanging, miserable.",
+  "cry": "It rears up with wings raised high, whipping its long feelers through the air, fierce.",
+  "windup": "It leans far back to the left, both glassy wings swept back upright behind it, tense.",
+  "attack": "It lunges to the right, fanning both glassy wings wide open in front of it, merciless.",
+  "defeated": "It lies flat on its side, legs folded, its glassy wings in shards around it.",
+  "grip": "body"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Sheep-sized plump ladybird creature, glossy scarlet dome back with glowing gold spots, black head with two pale cheek patches, short black legs, stubby feelers.",
+  "idle": "It twists its head back and taps the gold spots on its back one by one, stern.",
+  "hurt": "It rocks back as its red wing-cases are knocked open, gold spots tumbling off, shocked.",
+  "torn": "one red wing-case chipped and bent, gold spots knocked off",
+  "debuffed": "It stands sagging with a plain spotless back, its dull discs lying flat around its feet.",
+  "cry": "It rears up on its hind legs and clashes two gold discs together, frowning fiercely.",
+  "windup": "It rears back to the left, holding one big gold disc close against its chest, braced.",
+  "attack": "It throws its round body to the right, shoving the big gold disc out ahead, stern.",
+  "defeated": "It lies rolled on its round back, legs curled up, dark discs strewn beside it.",
+  "grip": "body"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Giant black honeypot ant, small neat head with bent feelers, thin straining legs, and a huge round see-through amber belly full of golden nectar.",
   "idle": "It curls around its huge round belly and polishes it slowly with its front legs, placid and dutiful.",
@@ -1037,6 +1375,32 @@
   "windup": "It rears up tall, leaning back to the left, head tucked down and spiny back hunched, sulky.",
   "attack": "It throws itself to the right in a heavy forward roll, spiny back slamming down first.",
   "defeated": "It lies flat and wrinkled on its belly, spines drooping, its tiny face sulking on the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Man-high devil's flower mantis creature, ragged leafy maroon limbs, flared collar, hooked forelegs painted white and iridescent violet inside, tall pointed head, feathered feelers.",
+  "idle": "It stands tall with painted forelegs folded close over a small violet sign, watching coldly.",
+  "hurt": "It twists away with one foreleg flung up, the leafy frill ripping off it, furious.",
+  "torn": "the leafy frill of one foreleg ripped off, the flared collar split",
+  "debuffed": "It stoops with its faded, pale forelegs dangling to the ground, head drooping, drained.",
+  "cry": "It rears to full height, painted forelegs spread wide around its glaring head, imperious.",
+  "windup": "It sways far back to the left, both hooked forelegs drawn up high beside its head, glaring.",
+  "attack": "It lunges to the right, thrusting both hooked forelegs straight out with a violet sign before them.",
+  "defeated": "It kneels folded over its own forelegs, head on the ground, a faint violet sign beneath.",
+  "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Goat-sized lean recluse spider creature, smooth tan body, glowing violet fiddle-shaped mark on its back, long plain dark-brown legs, six small eyes, slim dark fangs.",
+  "idle": "It crouches behind its high drawn-up knees, violet venom dripping slowly from its fangs, malignant.",
+  "hurt": "It curls up tight behind its legs as one slim leg snaps off, wincing.",
+  "torn": "one slim leg snapped off, another cracked at the joint",
+  "debuffed": "It sways on bowed, trembling legs, its head hanging low and its fangs dry.",
+  "cry": "It rises on stretched legs, front legs lifted, fangs spread wide, hissing with malice.",
+  "windup": "It shrinks back low to the left, legs bunched tight, fangs raised and open.",
+  "attack": "It darts to the right with its body stretched long, sinking both fangs forward, vicious.",
+  "defeated": "It lies on its back, shrivelled into a tight knot of legs in a violet puddle.",
   "grip": "body"
  },
  {
@@ -1118,6 +1482,32 @@
   "grip": "body"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Boar-sized stocky spider creature, blunt square black head, dusky-plum back with cream stripes, thick short legs hooked over silk lines, with three smaller matching spiders.",
+  "idle": "It holds three small spiders on short silk leads, all sitting close before it, watchful.",
+  "hurt": "It rears up with a chipped fang as its three small spiders scatter in fright.",
+  "torn": "one stout fang chipped, the silk leads snapped",
+  "debuffed": "It slumps and plucks weakly at a slack thread while its three small spiders lie asleep.",
+  "cry": "It stamps one thick front leg high, its three small spiders lifting theirs too, commanding.",
+  "windup": "It leans back to the left, hauling three taut silk threads, three small spiders crouched before it.",
+  "attack": "It lunges to the right, front legs flung out, three small spiders leaping ahead on their threads.",
+  "defeated": "It lies flat with legs curled in, its three small spiders huddled sadly against it.",
+  "grip": "body"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Calf-sized stout bald-faced hornet creature, glossy black body, ivory mask-like face, ivory tail tip with a sting, smoky-violet wings, with two smaller matching hornets.",
+  "idle": "It hovers with its sting hanging ready, two smaller hornets hovering close behind it, ruthless.",
+  "hurt": "It tumbles backwards through the air into its two smaller hornets, knocking them askew, wings crumpling.",
+  "torn": "one violet wing ripped, a piece of the ivory face mask chipped off",
+  "debuffed": "It sags in the air with drooping wings, two smaller hornets straining to hold it up.",
+  "cry": "It climbs steeply with wings spread, two smaller hornets lining up below it, fierce.",
+  "windup": "It hangs high on the left, sting curled back under it, two smaller hornets close beside it.",
+  "attack": "It dives to the right with its sting thrust out ahead, two smaller hornets diving alongside.",
+  "defeated": "It lies crumpled on its belly, wings limp, between its two fallen smaller hornets.",
+  "grip": "body"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Wagon-long giant centipede creature, flat ribbon body of black plates, burnt-orange head with big venom fangs, dozens of hooked yellow legs, whipping feelers, several smaller centipedes alongside.",
   "idle": "It prowls in a tight loop, head raised hungrily, smaller centipedes weaving between its legs.",
@@ -1193,6 +1583,32 @@
   "windup": "It rears back to the left, one bulbous forefoot cocked high behind its head, trailing silk.",
   "attack": "It lunges low to the right, punching the same bulbous forefoot straight ahead, silk streaming behind it.",
   "defeated": "It lies slumped flat, its head sunk on its two bulbous forefeet like on pillows.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Ram-sized squat ambush bug creature, jagged-edged lemon-yellow shell banded chocolate brown with glowing jade cracks, hugely swollen fist-like forelegs, short sturdy legs, small brown eyes.",
+  "idle": "It presses one swollen foreleg into the other, cracking the joints, steady and unhurried.",
+  "hurt": "It stands its ground, forelegs braced, as its shell splits open along the jade cracks.",
+  "torn": "a big jagged plate of shell broken off, the shell edge splintered",
+  "debuffed": "It trudges with both swollen forelegs dragging on the ground, its shell cracks dark, exhausted.",
+  "cry": "It rears up and thrusts one swollen foreleg straight at the sky, unflinching.",
+  "windup": "It rears back to the left, both swollen forelegs raised high over its head, focused.",
+  "attack": "It throws itself to the right, slamming both swollen forelegs down together in front, unflinching.",
+  "defeated": "It sits slumped with head bowed, swollen forelegs in its lap, its shell crumbled open.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Wolf-sized lean desert spider creature, smooth sand-gold body, long springy legs with burnt-orange joints, papery white shed skin flaking from its back, dark orange eyes.",
+  "idle": "It balances upright on two legs, its other long legs stretched wide like a fan, keen and fearless.",
+  "hurt": "It cartwheels sideways off balance, legs flying, papery white skin ripping off its back.",
+  "torn": "large sheets of papery white skin ripped from its back and legs",
+  "debuffed": "It wobbles knock-kneed, its long legs tangled in its own half-shed papery skin, weary.",
+  "cry": "It springs into a handstand on its front legs, the others spread high, fearless.",
+  "windup": "It tips back to the left on its hind legs, front legs coiled high, ready to spring.",
+  "attack": "It flips upside down to the right, all its long legs kicking out together, fearless.",
+  "defeated": "It lies sprawled on its back, legs limp and bent, beside its crumpled papery skin.",
   "grip": "body"
  },
  {

@@ -12,6 +12,18 @@
   "place": "At night, in a narrow earth tunnel hung with thick webs."
  },
  {
+  "id": "guardian-normal-c",
+  "pose": "It tips its broad shield-shaped back up on edge against the viewer, glowering sullenly from beneath the sharp crimson-tipped shoulder points.",
+  "movement": false,
+  "place": "Rainy noon, a cobbled castle gatehouse yard under a raised portcullis"
+ },
+ {
+  "id": "guardian-normal-d",
+  "pose": "It lies pressed flat behind its two slab-wide pincers, shut like a gate, pinprick eyes staring coldly over them at the viewer.",
+  "movement": false,
+  "place": "Cold dusk, a narrow mountain pass between flat slate cliffs"
+ },
+ {
   "id": "guardian-elite-a",
   "pose": "It pushes its enormous flat round head forward like a closed door, its dull, immovable stare fixed on the viewer.",
   "movement": false,
@@ -46,6 +58,18 @@
   "pose": "It turns its fat back and cocks one huge thorned hind leg to kick, looking round sullenly at the viewer, jaws gaping.",
   "movement": false,
   "place": "Drizzly evening, a fern-filled gully between wet black rocks"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "pose": "It ploughs slowly straight at the viewer, scooped shovel head lowered and heaping up earth, its hooded face full of dull menace.",
+  "movement": true,
+  "place": "Late night, a wide earth-floored granary with burst grain sacks"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "pose": "It swings its flat head and two enormous curved tusks in a wide sideways sweep, glaring at the viewer with slow brutishness.",
+  "movement": true,
+  "place": "Hazy evening, a gravel riverbank beside a beached wooden barge"
  },
  {
   "id": "heavyweight-elite-a",
@@ -84,6 +108,18 @@
   "place": "Deep night, the dark rafters of an old timber inn"
  },
  {
+  "id": "rogue-normal-c",
+  "pose": "It streams head-first down a wall on rippling long legs, venom fangs open, its violet eyes fixed on the viewer in jittery hunger.",
+  "movement": true,
+  "place": "Midnight, a large old tiled bathhouse with empty pools"
+ },
+ {
+  "id": "rogue-normal-d",
+  "pose": "It darts sideways like a crab, thin body tilted and long legs stretched, black fangs bared, eyeing the viewer sidelong.",
+  "movement": true,
+  "place": "Bright noon, a grove of smooth pale trees with peeling bark"
+ },
+ {
   "id": "rogue-elite-a",
   "pose": "It holds as still as a flower while one pink-hooked foreleg unfolds toward the viewer, head tilted in a serene stare.",
   "movement": false,
@@ -118,6 +154,18 @@
   "pose": "It rears with four banded front legs thrown high, red jaws parted over long fangs, tensely daring the viewer to come closer.",
   "movement": false,
   "place": "Humid night, a banana grove beside an empty plank hut"
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "pose": "It lunges side-on, one slim claw flung wide to knock a blow away, venom-yellow sting whipping low past its flank at the viewer, glaring hotly.",
+  "movement": true,
+  "place": "Late morning, the courtyard of a red mud-brick desert fort"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "pose": "It rears tall on its long hind legs and slashes one ivory-spiked foreleg down at the viewer, turquoise jaws parted fiercely.",
+  "movement": true,
+  "place": "Dewy early morning, an overgrown hop field with tall wooden poles"
  },
  {
   "id": "balanced-fighter-elite-a",
@@ -156,6 +204,18 @@
   "place": "Foggy dawn, webs between tall grey lichen-covered trees"
  },
  {
+  "id": "sniper-normal-c",
+  "pose": "It stands motionless on stilted legs, its spear-long tail arched far overhead, the black needle at its tip aimed exactly at the viewer.",
+  "movement": false,
+  "place": "Frosty sunrise, stacks of felled pine trunks on a snowy slope"
+ },
+ {
+  "id": "sniper-normal-d",
+  "pose": "It stands side-on with its long beak levelled, shooting one thin venom-yellow jet, a cold, patient black eye on the viewer.",
+  "movement": false,
+  "place": "Calm grey afternoon, the broad wall walk of an old castle"
+ },
+ {
   "id": "sniper-elite-a",
   "pose": "It crouches behind glowing violet silk strung between its long front legs, a shell spike drawn back at the viewer, breathlessly focused.",
   "movement": false,
@@ -190,6 +250,18 @@
   "pose": "It rocks from side to side, spraying zigzag jets of green glue from its fangs, round eyes eager on the viewer.",
   "movement": true,
   "place": "Rainy night, a stone cellar with stacked wine barrels"
+ },
+ {
+  "id": "shooter-normal-c",
+  "pose": "It braces its small body and thrusts its eyeless head up at the viewer, amber resin darts bursting from the nozzle in bristling alarm.",
+  "movement": true,
+  "place": "Dusty afternoon, a collapsed wooden barn with hollow, eaten beams"
+ },
+ {
+  "id": "shooter-normal-d",
+  "pose": "It twists in mid-leap, raised tail tip flicking a volley of yellow acid drops, glaring back at the viewer with pert spite.",
+  "movement": true,
+  "place": "Breezy bright noon, a terraced hillside of lemon trees"
  },
  {
   "id": "shooter-elite-a",
@@ -228,6 +300,18 @@
   "place": "Golden evening, a stone sheepfold with a low thatched shed"
  },
  {
+  "id": "thrower-normal-c",
+  "pose": "It holds its long black jaws cocked wide around a heavy grey stone, glaring tautly at the viewer, about to snap.",
+  "movement": false,
+  "place": "Hot dusk, a half-built stone watchtower among heaps of rubble"
+ },
+ {
+  "id": "thrower-normal-d",
+  "pose": "It swoops in on flame-orange wings, swinging a heavy sandstone rock forward in its hooked legs, glaring down at the viewer like a bully.",
+  "movement": true,
+  "place": "Clear late afternoon, sandstone bluffs above a dry riverbed"
+ },
+ {
   "id": "thrower-elite-a",
   "pose": "It snaps its flat shovel head upward and flings a heavy rock at the viewer, sickle jaws gaping in a greedy scowl.",
   "movement": true,
@@ -262,6 +346,18 @@
   "pose": "It lobs a glowing silk pouch at the viewer with one raised leg, swollen belly shining, its stare glassy and detached.",
   "movement": true,
   "place": "Late evening, a tanner's shed with hanging hides and wooden vats"
+ },
+ {
+  "id": "alchemist-normal-c",
+  "pose": "It stoops from its very long legs, glowing belly bubbling, and lowers its dripping needle beak toward the viewer with thin malice.",
+  "movement": false,
+  "place": "Steamy night, a half-sunken village on stilts in a mangrove swamp"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "pose": "It lies in a wide spiked coil with its small head raised, yellow vapour seeping from its rings, regarding the viewer with aloof calm.",
+  "movement": false,
+  "place": "Cool green morning, a jungle shrine with mossy stone steps"
  },
  {
   "id": "alchemist-elite-a",
@@ -300,6 +396,18 @@
   "place": "Early evening, a dim stone chapel with broken wooden pews"
  },
  {
+  "id": "hexer-normal-c",
+  "pose": "It pushes one great silver bubble toward the viewer with its dripping front legs, pale eyes glinting behind it in a dreamy, drowning stare.",
+  "movement": false,
+  "place": "Blue moonlit night, a flooded harbour cellar with sunken stone steps"
+ },
+ {
+  "id": "hexer-normal-d",
+  "pose": "It stands upright as its vast mirror-blue wings snap open in a dazzling flash, violet eyes resting on the viewer with remote indifference.",
+  "movement": true,
+  "place": "Late afternoon, a long palace gallery with faded tapestries"
+ },
+ {
   "id": "hexer-elite-a",
   "pose": "It squats heavily and pounds its hollow drum belly, rings of sound shaking the air, its dull, relentless stare on the viewer.",
   "movement": false,
@@ -334,6 +442,18 @@
   "pose": "It slams its front legs onto its copper-bright threads, white lightning racing outward, bristling at the viewer with huge fangs bared.",
   "movement": true,
   "place": "Thunderstorm at night, a bare hilltop ringed by old earthworks"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "pose": "It spins tilted on its smooth back's edge inside a roaring sea-blue waterspout, split eyes blazing at the viewer in wild frenzy.",
+  "movement": true,
+  "place": "Blustery noon, a harbour basin between old stone piers"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "pose": "It creeps low toward the viewer with jaws wide, a rolling wave of white frost pouring out, its tiny eyes bleak and frozen.",
+  "movement": false,
+  "place": "Pale winter noon, a wide blue ice cave under a glacier"
  },
  {
   "id": "area-damage-wizard-elite-a",
@@ -372,6 +492,18 @@
   "place": "Pale early morning, a misty hillside of tea bushes in rows"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "pose": "It raises its mirrored wing-cases high and focuses one blazing gold sunbeam past its head, glaring at the viewer with burning haughtiness.",
+  "movement": false,
+  "place": "Cloudless midday, a hilltop sun temple with broken columns"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "pose": "It leans in square to the viewer, ruby lightning crackling between the eyes at the ends of its long stalks, staring with eerie fixation.",
+  "movement": false,
+  "place": "Stormy dusk, an abandoned hilltop windmill with torn sails"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "pose": "It bows its tall horn toward the viewer, a spear-long amber bolt forming between the glowing globes, its stare cold and entranced.",
   "movement": false,
@@ -406,6 +538,18 @@
   "pose": "It looms on thread-thin legs, shaking hatchlings from the glowing egg ball in its jaws, eyeing the viewer with trembling, protective menace.",
   "movement": true,
   "place": "Dead of night, a tall castle undercroft with cobwebbed arches"
+ },
+ {
+  "id": "summoner-normal-c",
+  "pose": "It humps its fat back high as the white cocoons split and biting wasps burst out, its small face staring hollowly at the viewer.",
+  "movement": false,
+  "place": "Muggy evening, a tobacco field beside an open drying barn"
+ },
+ {
+  "id": "summoner-normal-d",
+  "pose": "It hovers low and heavy, live hook-mouthed maggots dropping from its sagging belly, leering at the viewer with vacant gluttony.",
+  "movement": true,
+  "place": "Sultry noon, a butcher's yard with empty hooks and barrels"
  },
  {
   "id": "summoner-elite-a",
@@ -444,6 +588,18 @@
   "place": "Grey misty afternoon, a mulberry grove with leaning wooden ladders"
  },
  {
+  "id": "support-mage-normal-c",
+  "pose": "It stalks forward with long feelers whipping, raised glassy wings blasting harsh soft-gold song waves at the viewer, eyes rapt and merciless.",
+  "movement": false,
+  "place": "Starry summer night, an open-air stone theatre with grassy steps"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "pose": "It stands firm with small jaws bared as glowing gold discs lift off its back and hover before it, frowning sternly at the viewer.",
+  "movement": false,
+  "place": "Fair morning, a walled kitchen garden with tall bean poles"
+ },
+ {
   "id": "support-mage-elite-a",
   "pose": "It strains under its huge glowing belly and spits a golden arc of nectar to one side, one placid, dutiful eye on the viewer.",
   "movement": false,
@@ -478,6 +634,18 @@
   "pose": "It humps its stubby body up and flares its white-hot glowing spines at the viewer, its tiny face sulky and stubborn.",
   "movement": false,
   "place": "Drizzly noon, a cabbage garden behind a wattle fence"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "pose": "It flares its painted forelegs wide with a violet sign burning in the air between them, glaring at the viewer in imperious accusation.",
+  "movement": false,
+  "place": "Red dawn, a ruined courthouse hall with a high judge's bench"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "pose": "It shrinks back low with long legs drawn in, violet curse-venom dripping from its fangs, staring at the viewer with withdrawn malignance.",
+  "movement": false,
+  "place": "Winter night, a wide dusty attic with old wooden chests"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -516,6 +684,18 @@
   "place": "Breezy afternoon, a rose garden of thick thorny stems"
  },
  {
+  "id": "animal-master-normal-c",
+  "pose": "It plucks a taut silk line with one hooked leg, sending three smaller spiders rushing at the viewer, its eyes shrewd and commanding.",
+  "movement": true,
+  "place": "Cloudy dawn, a deserted hunters' camp of hide tents"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "pose": "It dives steeply at the viewer with ivory-tipped sting swung forward, glaring ruthlessly, two smaller hornets diving tight at its flanks.",
+  "movement": true,
+  "place": "Windy morning, high above a cliff-top beacon tower by the sea"
+ },
+ {
   "id": "animal-master-elite-a",
   "pose": "It pours over the ground in a long winding rush, venom fangs spread ravenously at the viewer, smaller centipedes streaming alongside.",
   "movement": true,
@@ -550,6 +730,18 @@
   "pose": "It drums its bulbous black forefeet at the viewer in a rapid flurry, white silk trailing from each blow, its beady eyes calm and unblinking.",
   "movement": true,
   "place": "Quiet late morning, a weavers' hall with tall idle wooden looms"
+ },
+ {
+  "id": "monk-normal-c",
+  "pose": "It punches one swollen foreleg straight at the viewer with the other cocked back, shell cracks glowing jade, its small eyes steady.",
+  "movement": true,
+  "place": "Quiet dusk, a large old smithy with cold stone forges"
+ },
+ {
+  "id": "monk-normal-d",
+  "pose": "It somersaults upside down through the air, long springy legs kicking out at the viewer, papery skin flying off, its eyes keen and fearless.",
+  "movement": true,
+  "place": "Golden early evening, rippled dunes around a half-buried stone statue"
  },
  {
   "id": "monk-elite-a",

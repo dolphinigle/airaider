@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Line-holder in thick knotted-fibre armour who soaks up blows and thrusts a thorn-edged spear.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "bear",
+  "look": "Light brown skin, heavy round face, flat broad nose, bushy black beard, small dark eyes, hairy thick forearms and thighs, charcoal-painted chin.",
+  "expression": "stolid, brows lowered",
+  "clothes": "Straw-brown knotted-fibre cuirass with charcoal diamonds, tall stiff neck guard rising behind the head, domed fibre helmet, short ochre red loincloth, bare legs.",
+  "weapon": "long wooden spear edged with rows of thorns",
+  "colours": [
+   "straw brown",
+   "charcoal",
+   "ochre red"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Camp defender who knocks blades aside with a narrow hardwood parrying shield, then stabs with a dagger.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "athletic",
+  "look": "Fair human skin, slate-grey wolf ears and bushy tail, jaw-length slate-grey hair shaved on one side, turquoise eyes, white bars down both shins.",
+  "expression": "wary, teeth set",
+  "clothes": "Slate-grey hide bandeau with bone-white stitching, matching loincloth split at both hips, thick bark forearm guards, turquoise bead cord round the waist.",
+  "weapon": "narrow hardwood parrying shield and bone dagger",
+  "colours": [
+   "slate grey",
+   "bone white",
+   "turquoise"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "River-ford defender who blocks and batters with a turtle-shell shield strapped on each arm.",
   "member": "tribal warriors",
@@ -133,6 +167,40 @@
    "ochre red",
    "copper",
    "charcoal"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Hulking river warrior who swings a man-long, paddle-bladed hardwood war club in wide arcs.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Broad dragon's head, copper-brown scales, cream throat and belly, two short upright dragon horns, orange slit eyes, mountainous shoulders, thick tail.",
+  "expression": "slow, rumbling snarl",
+  "clothes": "Dark brown bark-cloth loincloth stamped with bone-white triangles, wide belt of overlapping white shells, dark plaited cords below both knees.",
+  "weapon": "man-long hardwood war club with carved paddle blade",
+  "colours": [
+   "copper brown",
+   "bone white",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Shield-breaker who heaves a long-hafted granite maul overhead and drops it on raised shields.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Deep forest-green skin, square handsome face, long lower tusks, thick black hair in one rope-like braid, grey eyes, charcoal-painted shoulders.",
+  "expression": "straining, tusks clenched",
+  "clothes": "Ochre red hide halter tied behind the neck, charcoal hide loincloth, wide brown leather belt laced tight at the waist, leather palm wraps.",
+  "weapon": "long-hafted maul with huge granite head",
+  "colours": [
+   "ochre red",
+   "charcoal",
+   "granite grey"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Woodland raider who fights two-handed with an angled wooden war club set with an iron spike.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Tanned skin, strong clean-shaven jaw, broken nose, scalp shaved on both sides, brown eyes, upper half of the face painted charcoal.",
+  "expression": "grim, sizing you up",
+  "clothes": "Fringed buckskin loincloth, buckskin thigh leggings tied to the belt, stiff red-dyed deer-hair roach crest on the head, soft hide shoes.",
+  "weapon": "angled wooden war club with iron spike",
+  "colours": [
+   "buckskin tan",
+   "ochre red",
+   "charcoal"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "River-village swordswoman who cuts with a broad leaf-bladed iron sword behind a long wicker shield.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Dark reddish-brown skin, oval face, high forehead, black hair braided into a tall backswept crest, dark eyes, turquoise line down the nose.",
+  "expression": "poised, chin lowered",
+  "clothes": "Turquoise wrap tied across the chest, short straw-yellow raffia skirt, stacked copper anklets, one coiled copper bracelet on the sword arm.",
+  "weapon": "broad leaf-bladed iron sword and long wicker shield",
+  "colours": [
+   "turquoise",
+   "straw yellow",
+   "copper"
+  ]
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Masterful duellist who parries with a feathered buckler and slashes with an obsidian-edged wooden sword.",
   "member": "tribal warriors",
@@ -337,6 +439,40 @@
    "charcoal",
    "scarlet",
    "turquoise"
+  ]
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "Blue-painted hill raider who leaps in close and stabs wildly with two long flint knives.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Pale skin covered in swirling woad-blue paint, lime-stiffened white-blond hair in spikes, long drooping moustache, bright blue eyes, hard scarred torso.",
+  "expression": "frenzied, screaming",
+  "clothes": "Scrap of wolf-grey fur loincloth on a cord, twisted bone-white ring round the neck, otherwise only blue paint, bare feet.",
+  "weapon": "two long flint knives with bone handles",
+  "colours": [
+   "woad blue",
+   "fur grey",
+   "bone white"
+  ]
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Ox-sized tamed ground sloth that rears up and rakes the front rank with long hooked claws.",
+  "member": "war beast",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized ground sloth standing upright, shaggy rust-brown fur, long heavy forearms, blunt pale muzzle, small black eyes, thick propping tail, white spirals painted on chest.",
+  "expression": "bawling, mouth wide open",
+  "clothes": "Thick plaited straw-yellow rope collar hung with bone-white toggles, straw-yellow rope bands round both forearms.",
+  "weapon": "forearm-long hooked claws on both front paws",
+  "colours": [
+   "rust brown",
+   "bone white",
+   "straw yellow"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Highland big-game hunter who spans a wide, heavy wooden crossbow and shoots thick poisoned bolts.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Deep tan skin, broad cheekbones, thin moustache, black hair in a knot above the forehead, dark eyes, thick back and arms.",
+  "expression": "calm, one eye closed",
+  "clothes": "Black woven loincloth with ochre red stripes and a long front flap, curved boar-tusk earplugs, lidded wooden bolt case at the hip.",
+  "weapon": "wide heavy wooden crossbow and thick poisoned bolts",
+  "colours": [
+   "black",
+   "ochre red",
+   "wood brown"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Marsh hunter who sits back, braces a huge bow with both feet, and draws two-handed.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Lightly tanned skin flecked with mud, lean square face, light brown hair in a short braid, green eyes, long muscular legs.",
+  "expression": "straining, gaze fixed",
+  "clothes": "Reed-green woven bandeau, short earth-brown hide shorts, sleek brown otter pelt slung round the hips, thick leather soles strapped to both feet.",
+  "weapon": "huge foot-braced bow and heavy cream-feathered arrows",
+  "colours": [
+   "reed green",
+   "earth brown",
+   "cream"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Grizzled adopted hunter who picks off officers with a looted long flintlock hung with feathers.",
   "member": "tribal warriors",
@@ -541,6 +711,40 @@
    "sunflower yellow",
    "clay red",
    "charcoal"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Marsh raider who flicks short barbed darts in quick succession from a grooved wooden throwing-board.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Narrow dragon's head, charcoal-black scales, ochre red throat and belly, two straight swept-back dragon horns, pale yellow slit eyes, long whip-thin tail.",
+  "expression": "cold stare, jaws parted",
+  "clothes": "Short straw-yellow reed loincloth, wide bamboo dart case tied upright at the hip, broad ochre red woven armband, bare clawed feet.",
+  "weapon": "grooved wooden throwing-board and short barbed cane darts",
+  "colours": [
+   "charcoal",
+   "ochre red",
+   "straw yellow"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Grassland raider who grips spare arrows along her sinew-backed bow and looses them without pause.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Warm copper-tan skin, long face with sharp cheekbones, loose wind-blown black hair, black eyes, ochre red palm print across the mouth.",
+  "expression": "fierce, eyes flicking",
+  "clothes": "Bone-white hide top cropped above the stomach, white fringed loincloth with a black bead edge, one red feather hanging from the hair, hide shoes.",
+  "weapon": "short sinew-backed bow and fistful of arrows",
+  "colours": [
+   "bone white",
+   "ochre red",
+   "black"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Front-rank hurler who drives short, heavy, fire-hardened stakes through shields from a hide quiver.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Dusty brown-green skin, enormous throwing shoulders, wide jaw and stubby tusks below the mask, loose shaggy black hair, charcoal-smeared fists.",
+  "expression": "grunting, jaw thrust forward",
+  "clothes": "Ochre red wooden half mask with carved upward tusks, earth-brown hide loincloth, wide hide quiver at the hip, bristly boar-hide bands round both biceps.",
+  "weapon": "short, heavy wooden stakes with charred points",
+  "colours": [
+   "ochre red",
+   "earth brown",
+   "charcoal"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Hill-fort defender who strides to the front and hurls head-sized stones with both hands.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Warm tan skin, strong shoulders, broad-cheeked face, black hair in two coiled buns, dark eyes, slate-grey paint covering both arms to the elbow.",
+  "expression": "heaving, teeth gritted",
+  "clothes": "Ochre red woven bandeau with turquoise zigzags, short ochre red loincloth, wide hide belt, deep wicker basket of stones strapped on the back.",
+  "weapon": "head-sized round grey stones",
+  "colours": [
+   "ochre red",
+   "slate grey",
+   "turquoise"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Plains cattle-catcher who whirls corded stone bolas to break ribs and tangle legs.",
   "member": "tribal warriors",
@@ -745,6 +983,40 @@
    "pepper red",
    "clay brown",
    "bone white"
+  ]
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "Soot-striped fire-slinger who flings gobs of burning pitch from a long-handled clay scoop.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Dark brown skin striped with soot, massive chest, wide nose, thick black sideburns, short flat-topped hair, brown eyes reddened by smoke.",
+  "expression": "glaring through the smoke",
+  "clothes": "Charcoal bark-cloth loincloth, dripping wet hide wraps from wrist to elbow, lidded clay pitch pot in a brown hide sling at the hip.",
+  "weapon": "long-handled clay scoop heaped with burning pitch",
+  "colours": [
+   "charcoal",
+   "fire orange",
+   "earth brown"
+  ]
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Jungle ambusher who throws cut bamboo tubes that splash blistering, milk-white tree sap over foes.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Golden-brown skin, pointed ears, soft full-cheeked face, brown hair coiled low and pinned with bamboo slivers, leaf-green eyes, slanting bamboo-green stripes over the body.",
+  "expression": "tense, holding her breath",
+  "clothes": "Brown bark-cloth bandeau, short loincloth of long green leaves, bandolier of plugged bamboo tubes across the chest, thick bark-cloth mitts.",
+  "weapon": "bamboo tubes splashing milk-white blistering sap",
+  "colours": [
+   "bamboo green",
+   "milk white",
+   "bark brown"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Oath-shaman who presses glowing iron nails into a carved wooden figure, and foes seize up.",
+  "member": "shaman",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "mature",
+  "look": "Very dark skin, whole face painted bone white, bald head, short white goatee, sunken dark eyes, firm ageing chest and arms.",
+  "expression": "accusing, heavy stare",
+  "clothes": "Long indigo loincloth to the shins with a frayed hem, several heavy rust-brown iron-bead necklaces, indigo cloth band round one arm.",
+  "weapon": "nail-studded wooden figure and glowing iron nails",
+  "colours": [
+   "indigo",
+   "bone white",
+   "rust brown"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Spider-masked shaman who casts glowing webs from a sinew-strung hoop, dragging down enemy arms and legs.",
+  "member": "shaman",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Lightly tanned skin, full lips painted plum, pointed chin below the mask, long dark brown hair, white web lines painted over stomach and thighs.",
+  "expression": "silent, lips pressed thin",
+  "clothes": "Charcoal wooden half mask with eight round white eyes, plum-dyed hide bandeau, low plum loincloth, ragged silver-white spider-silk shawl draped over both forearms.",
+  "weapon": "wide wooden hoop strung with glowing white web",
+  "colours": [
+   "charcoal",
+   "plum",
+   "silver white"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Black-furred ritual hunter whose whirling bullroarer drones until the whole squad slows and sickens.",
   "member": "shamans",
@@ -949,6 +1255,40 @@
    "earth brown",
    "ochre red",
    "bone white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Thunder priestess who raises a carved double-axe staff and brings forked lightning down on everyone.",
+  "member": "shaman",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Rich dark brown skin, full cheeks, strong brows, crimson-painted lips, shoulder-length beaded black braids, brown eyes flashing lightning blue.",
+  "expression": "wrathful, commanding cry",
+  "clothes": "Crimson and white wrap knotted over the chest and short at the thighs, crimson crown fringed with white cowries, long red and white bead strings.",
+  "weapon": "carved wooden double-axe staff crackling with blue lightning",
+  "colours": [
+   "crimson",
+   "white",
+   "lightning blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Fire-mountain priest whose black lava-stone staff throws up burning cinders that rain on the squad.",
+  "member": "shaman",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Brown skin dusted with grey ash, broad smooth chest, heavy jaw below the mask, thick wavy black hair to the shoulders, ember-lit eyes.",
+  "expression": "stony, lips parted",
+  "clothes": "Charcoal wooden half mask with carved flame-shaped brows, black loincloth edged in ember orange, necklace of rough black lava stones, ash-grey ankle wraps.",
+  "weapon": "black lava-stone staff spouting burning cinders",
+  "colours": [
+   "charcoal",
+   "ember orange",
+   "ash grey"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Hot-spring warrior who hacks with an obsidian-bladed axe that bursts into scalding white steam.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Bronze human skin beaded with sweat, two matching ridged dark red dragon horns, black-scaled tail, short choppy black hair, orange slit eyes, chalk-white mineral crust on forearms.",
+  "expression": "fierce, nostrils flared",
+  "clothes": "Black hide halter crossed at the neck, damp ochre red loincloth with a chalk-white hem, belt of shiny obsidian beads, black hide shin wraps.",
+  "weapon": "obsidian-bladed axe wreathed in jets of white steam",
+  "colours": [
+   "black",
+   "steam white",
+   "ochre red"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Puma-headed cliff warrior whose heavy club drags a ring of sharp flying stones into each blow.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Puma's head, smooth sand-brown fur, white muzzle, no mane, turquoise eyes, thick neck, long heavy tail, slate-grey stripes painted over the shoulders.",
+  "expression": "hissing, ears back",
+  "clothes": "Clay-brown loincloth with a turquoise bead hem, broad collar of flat slate beads, rough hide wraps round both wrists.",
+  "weapon": "heavy stone-headed club ringed by sharp flying stones",
+  "colours": [
+   "sand brown",
+   "slate grey",
+   "turquoise"
+  ]
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Masked harvest dancer whose curved sickle-sword throws cutting wind at every turn.",
   "member": "tribal warriors",
@@ -1153,6 +1527,40 @@
    "spirit green",
    "bone white",
    "earth brown"
+  ]
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Ancestor-speaker who lifts a painted ancestral skull and calls pale ghost warriors to spear foes.",
+  "member": "shaman",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Light olive skin, pointed ears, long solemn face, white hair in one waist-long braid, pale blue eyes, ochre red dot on the brow.",
+  "expression": "solemn, whispering",
+  "clothes": "Long bone-white bark-cloth loincloth with an ochre red border, many strings of white shell beads across the bare chest, bark-cloth wristbands.",
+  "weapon": "red-painted ancestral skull, pale blue ghost warriors with spears",
+  "colours": [
+   "bone white",
+   "pale blue",
+   "ochre red"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Rock-painting shaman who slaps a painted stone slab, and glowing red buffalo charge out of it.",
+  "member": "shaman",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Pale sage-green skin, round-cheeked adult face, short neat tusks, chin-length black hair, light brown eyes, both hands stained bright ochre red.",
+  "expression": "fierce, calling shout",
+  "clothes": "Cream hide bandeau printed with ochre red hands, long cream hide loincloth painted with small running beasts, shaggy charcoal buffalo-fur belt, bare feet.",
+  "weapon": "flat painted stone slab, glowing red cave-painting buffalo",
+  "colours": [
+   "ochre red",
+   "cream",
+   "charcoal"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Wind-shaman who sweeps a great eagle-wing fan, wrapping comrades in whirling wind that turns arrows aside.",
+  "member": "shaman",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Deep brown skin, smooth sculpted chest, long clean-shaven face, high cheekbones, dark eyes, sky-blue curling wind lines painted across shoulders and ribs.",
+  "expression": "calm, chin lifted",
+  "clothes": "Close cap of fluffy white eagle down, long earth-brown hide loincloth edged with white feathers, sky-blue bead strings crossed over the chest.",
+  "weapon": "great brown-and-white eagle-wing fan streaming pale blue wind",
+  "colours": [
+   "sky blue",
+   "white",
+   "earth brown"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Cave shaman who holds up a long quartz crystal, casting hard panes of light before comrades.",
+  "member": "shaman",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Dusky brown human skin, large dark brown cat ears, thin tail, straight black hair with a blunt fringe, wide pale turquoise slit eyes.",
+  "expression": "hushed, steady concentration",
+  "clothes": "White hide bandeau, long narrow turquoise loincloth, necklace of clear quartz chips, white hide bands round the calves.",
+  "weapon": "long clear quartz crystal casting panes of light",
+  "colours": [
+   "turquoise",
+   "clear white",
+   "dusky brown"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Totem-bearer whose carved ancestor pole wraps nearby warriors in shields of pale light.",
   "member": "shamans",
@@ -1357,6 +1799,40 @@
    "ochre red",
    "earth brown",
    "cream"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Curse-shaman who aims an antelope skull on a stave, its burning eyes branding whoever they face.",
+  "member": "shaman",
+  "sex": "man",
+  "people": "orc",
+  "body": "lean",
+  "look": "Sallow grey-green skin, sinewy frame, hollow cheeks, thin uneven tusks, long stringy black hair, sickly yellow eyes, charcoal streaks running down the face.",
+  "expression": "baleful, lip curled",
+  "clothes": "Ragged charcoal hide cape over bare shoulders, charcoal loincloth hung with small white bones, heavy collar of bleached vertebrae.",
+  "weapon": "stave topped with antelope skull, eyes burning yellow",
+  "colours": [
+   "charcoal",
+   "bone white",
+   "sickly yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Village curse-woman who flicks a horsetail whisk, sending glowing violet flies to sting and mark foes.",
+  "member": "shaman",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Dark cocoa skin, full mature face covered in rows of white dots, heavy-lidded black eyes, wide lips, hair hidden under a violet headwrap.",
+  "expression": "scornful, sideways look",
+  "clothes": "Black cloth chest wrap, long violet skirt slit high on one thigh, tall knotted violet headwrap, large white shell earrings.",
+  "weapon": "long black horsetail whisk trailing glowing violet flies",
+  "colours": [
+   "black",
+   "violet",
+   "white"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Hyena-handler who lets a huge spotted hyena lunge on its chain, then follows with a cudgel.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Black-brown skin, towering thick-necked build, heavy brow, full short black beard, shaved scalp with one top tuft, brown eyes, bite scars on one shoulder.",
+  "expression": "hard, warning glare",
+  "clothes": "Knee-length kilt of patched ochre red and sandy brown cloth, stacked leather charm pouches round both upper arms, wide leather wrist guard.",
+  "weapon": "huge spotted hyena on iron chain, wooden cudgel",
+  "colours": [
+   "ochre red",
+   "sandy brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Baboon-keeper who shakes a gourd rattle to send fanged baboons leaping, then swings her knobbed stick.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Dark brown skin, sharp-chinned face, arched brows, short ochre-red clay-coated locks, black eyes, two turquoise stripes painted down each cheek.",
+  "expression": "shrill, open-mouthed cry",
+  "clothes": "Turquoise beaded bandeau, short olive-brown hide skirt split at one hip, bulging hide pouch of dried figs at the belt, hide guards on both forearms.",
+  "weapon": "gourd rattle, knobbed stick, two fanged olive-brown baboons",
+  "colours": [
+   "olive brown",
+   "turquoise",
+   "ochre red"
+  ]
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Python-keeper who sends the giant snake from his shoulders to coil round and crush foes.",
   "member": "tribal warriors",
@@ -1561,6 +2071,40 @@
    "bone white",
    "turquoise",
    "ochre red"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Hill boxer who rushes in with elbows, knees and headbutts, breathing his bruises away between rounds.",
+  "member": "tribal warrior",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Brown skin, sinewy build, flattened nose, scarred brows, close-cropped black hair, dark eyes, dense ink-black patterned tattoos covering both thighs.",
+  "expression": "chin tucked, unblinking",
+  "clothes": "Ochre red loincloth rolled tight and high on the hips, rough hemp-cloth wraps on hands and forearms, twisted hemp-cloth headband, bare feet.",
+  "weapon": "cloth-wrapped fists, sharp elbows and knees",
+  "colours": [
+   "ochre red",
+   "hemp tan",
+   "ink black"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Hill brawler who ducks under blades and hammers with stone-studded fists while glowing war paint heals her.",
+  "member": "tribal warrior",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Fair wind-flushed skin, broad shoulders, sturdy thighs, wide face, once-broken nose, dark blonde crown braid, blue-grey eyes, glowing turquoise spirals on arms and legs.",
+  "expression": "fierce glare, jaw clenched",
+  "clothes": "Earth-brown hide chest wrap, short brown hide loincloth with a cream fur edge, wide hide belt, thick rawhide forearm guards, bare feet.",
+  "weapon": "fists bound in rawhide straps studded with river stones",
+  "colours": [
+   "earth brown",
+   "turquoise",
+   "cream"
   ]
  },
  {

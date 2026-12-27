@@ -1,0 +1,1000 @@
+{
+ "plan": [
+  {
+   "id": "guardian-normal-c",
+   "member": "takers",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "A road blocker who pins foes at arm's length with a spiked man-catcher pole.",
+   "wears": "riveted black leather coat, iron shoulder plates",
+   "colours": [
+    "black",
+    "iron",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "A captive arena shield-fighter who crouches behind a tall curved shield and stabs around it.",
+   "wears": "tail-chain, riveted collar, crested helm, brass arm guard",
+   "colours": [
+    "brass",
+    "oxblood",
+    "iron"
+   ]
+  },
+  {
+   "id": "rogue-normal-c",
+   "member": "takers",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "A harbour press-ganger who yanks foes off balance with a boarding hook and stabs them.",
+   "wears": "short tarred leather jacket, bare chest, rope belt",
+   "colours": [
+    "black",
+    "rope tan",
+    "navy"
+   ]
+  },
+  {
+   "id": "rogue-normal-d",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "A captive pack scout who sprints in low and strikes with two iron punch daggers.",
+   "wears": "spiked collar, trailing lead, ringed strap harness, rags",
+   "colours": [
+    "iron",
+    "brown",
+    "dusty grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "member": "takers",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "A prisoner-column guard who hooks legs and thrusts with a long iron billhook.",
+   "wears": "belted oxblood leather coat, thigh boots, iron gorget",
+   "colours": [
+    "oxblood",
+    "iron",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "A captured foot soldier who fights with steady thrusts of the spear chained to his wrist.",
+   "wears": "rope chest harness, ankle ball, broken lamellar skirt",
+   "colours": [
+    "iron",
+    "faded green",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "member": "takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "A pit-raid bruiser who whirls a long hook-ended chain around herself and charges in.",
+   "wears": "crossed leather chest straps, short breeches, heavy boots",
+   "colours": [
+    "black",
+    "oxblood",
+    "iron"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "A captive galley rower who swings the broken, iron-banded oar he is chained to.",
+   "wears": "bench chain, iron waist hoop, wrist shackles, loincloth",
+   "colours": [
+    "iron",
+    "weathered wood brown",
+    "off-white"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "member": "takers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "A manhunt archer whose very tall bow drops runaways with heavy, blunt iron-headed arrows.",
+   "wears": "one-sleeved black leather coat, chest guard, tall boots",
+   "colours": [
+    "black",
+    "brass",
+    "crimson"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "A captured army sharpshooter who fires a heavy musket chained to his collar from a forked rest.",
+   "wears": "gun-chained collar, joined ankle shackles, torn uniform breeches",
+   "colours": [
+    "iron",
+    "faded blue",
+    "brown"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "member": "takers",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "A forest taker who puffs drugged darts from a long blowpipe, one after another.",
+   "wears": "open sleeveless leather coat, dart bandolier, soft boots",
+   "colours": [
+    "dark brown",
+    "rope tan",
+    "moss green"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "member": "takers",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "A river-barge guard who draws and fires pistol after pistol from her chest straps.",
+   "wears": "oxblood bodice, pistol straps, short breeches, cuffed boots",
+   "colours": [
+    "oxblood",
+    "brass",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "A captured sea-raider who hurls hand axes from the front with short-chained wrists.",
+   "wears": "chain-gang belt, joined wrist shackles, fur loincloth",
+   "colours": [
+    "iron",
+    "brown",
+    "slate blue"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "A chained desert warrior who sends many-bladed iron throwing knives spinning into the squad.",
+   "wears": "stacked neck irons, dragged ankle ball, ochre wraps",
+   "colours": [
+    "ochre",
+    "iron",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "member": "takers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "A stockade breaker who throws clay pots of quicklime that burst into blinding, burning dust.",
+   "wears": "lime-dusted leather apron, neck scarf, long gauntlets",
+   "colours": [
+    "chalk white",
+    "brown",
+    "black"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "A captive powder-maker who lights short fuses and throws round iron grenades at the squad.",
+   "wears": "bolted iron half-mask, wrist-to-belt chains, scorched trousers",
+   "colours": [
+    "iron",
+    "soot black",
+    "mustard yellow"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "member": "takers",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "enemy": "A knot-witch who jerks a charmed cord tight, and ghostly ropes bind the squad's limbs.",
+   "wears": "knotted-cord mantle, low leather bodice, slit skirt",
+   "colours": [
+    "rope tan",
+    "black",
+    "pale green"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "A captive orc shaman whose slow drumbeats send out dark ripples that sap foes' strength.",
+   "wears": "drum chained to collar, forearm shackles, hide rags",
+   "colours": [
+    "iron",
+    "hide brown",
+    "dull purple"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "member": "takers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "mature",
+   "enemy": "A tiger-headed raid mage who raises his iron staff and rains glowing nails over everyone.",
+   "wears": "long black leather coat, brass-studded belt, dark trousers",
+   "colours": [
+    "black",
+    "brass",
+    "hot orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "A captive rain priestess who lifts her brass-headed staff and calls scalding rain over the squad.",
+   "wears": "huge hinged collar, crossed chains, torn priestess wrap",
+   "colours": [
+    "iron",
+    "turquoise",
+    "off-white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "member": "takers",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "An iron-mage whose rune-cut gauntlet sends one long floating iron stake straight through armour.",
+   "wears": "fur-collared leather coat, bare chest, rune-cut gauntlet",
+   "colours": [
+    "iron",
+    "oxblood",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "A captive moon priestess who gathers one searing silver beam in her crescent-topped staff.",
+   "wears": "wooden neck yoke, staff-chained wrists, torn midnight-blue gown",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "iron"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-c",
+   "member": "takers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "A swamp-road taker who hacks with a hooked sword dripping glowing green venom.",
+   "wears": "cropped leather coat, brass-buckled bodice, thigh boots",
+   "colours": [
+    "black",
+    "venom green",
+    "brass"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "A shackled temple guard who sweeps the front with a long glaive running with lightning.",
+   "wears": "chained horns, wrist shackles, dented shoulder plate, kilt",
+   "colours": [
+    "iron",
+    "deep blue",
+    "brass"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "member": "takers",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "A war priestess whose pole-borne brazier pours red smoke that hardens the takers' skin.",
+   "wears": "slit oxblood leather robe, brass chain girdle",
+   "colours": [
+    "oxblood",
+    "brass",
+    "ember red"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "enemy": "A captive pack shaman who shakes a bone rattle, wrapping fellow captives in blue spirit fur.",
+   "wears": "iron muzzle, numbered tag, rope harness, ragged hide",
+   "colours": [
+    "iron",
+    "spirit blue",
+    "hide brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "enemy": "A captive bog witch who raises a horned ram skull, its glare burning marks onto foes.",
+   "wears": "iron shoulder cage, dragging ankle chains, ragged black shift",
+   "colours": [
+    "iron",
+    "bone white",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "A captive druid who points a blackened sickle and curses foes with creeping rot.",
+   "wears": "spiked collar, chained upper arms, tattered leaf-green robe",
+   "colours": [
+    "leaf green",
+    "black",
+    "iron"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "member": "takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "A runaway-hunter who looses two spotted hyenas from their chains to drag foes down.",
+   "wears": "studded leather harness, bite-scarred sleeves, black trousers",
+   "colours": [
+    "black",
+    "iron",
+    "sandy yellow"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "A captive bear-tamer chained to her great brown bear, sending it to maul with short calls.",
+   "wears": "iron waist hoop, bear chain, half-mask, fur rags",
+   "colours": [
+    "bear brown",
+    "iron",
+    "forest green"
+   ]
+  },
+  {
+   "id": "monk-normal-c",
+   "member": "takers",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "A bare-knuckle taker who batters captives into line and shrugs off bruises with deep breaths.",
+   "wears": "laced leather bodice, rolled breeches, studded hand straps",
+   "colours": [
+    "oxblood",
+    "rope tan",
+    "black"
+   ]
+  },
+  {
+   "id": "monk-normal-d",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "A captive belt-wrestler who rushes in, hurls foes down, and breathes his strength back.",
+   "wears": "iron collar, padlocked chest chains, wrestling belt, loincloth",
+   "colours": [
+    "iron",
+    "saffron",
+    "dark brown"
+   ]
+  }
+ ],
+ "read": 1,
+ "rows": [
+  {
+   "id": "guardian-normal-c",
+   "who": "A road blocker who pins foes at arm's length with a spiked man-catcher pole.",
+   "member": "takers",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "look": "Huge wolf-headed man, brindled brown-and-black fur, thick neck ruff, blunt heavy muzzle, pale amber eyes, deep furred chest, thick tail",
+   "expression": "immovable, scornful stare",
+   "clothes": "Knee-length black leather coat set with iron rivets, open at the chest, heavy iron shoulder plates, rope-tan cords wound around both forearms, iron-toed black boots",
+   "weapon": "long pole with spiked iron man-catcher jaws",
+   "colours": [
+    "black",
+    "iron",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "who": "A captive arena shield-fighter who crouches behind a tall curved shield and stabs around it.",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "look": "Curvy woman, dusky olive-brown human skin, two matching brass-coloured dragon horns, brass-scaled tail, low thick dark brown braid, copper slit eyes",
+   "expression": "cornered, burning defiance",
+   "clothes": "Thick riveted iron collar, heavy chain padlocked around the tail and dragging behind, dented open-faced brass helm with an oxblood crest, one brass arm guard, oxblood chest band, ragged leather strap skirt",
+   "weapon": "tall curved oxblood shield and short stabbing sword",
+   "colours": [
+    "brass",
+    "oxblood",
+    "iron"
+   ]
+  },
+  {
+   "id": "rogue-normal-c",
+   "who": "A harbour press-ganger who yanks foes off balance with a boarding hook and stabs them.",
+   "member": "takers",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "look": "Lean man, salt-weathered tawny-brown skin, long narrow face, hooked nose, stubbled jaw, short black ponytail, one dark eye, one milky eye",
+   "expression": "sly, calculating squint",
+   "clothes": "Short tarred black leather jacket open on a bare chest, navy headcloth, thick rope belt, close navy breeches, bare calves, black deck shoes",
+   "weapon": "short iron boarding hook and a narrow dagger",
+   "colours": [
+    "black",
+    "rope tan",
+    "navy"
+   ]
+  },
+  {
+   "id": "rogue-normal-d",
+   "who": "A captive pack scout who sprints in low and strikes with two iron punch daggers.",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "look": "Wiry, long-legged woman, deep tan human skin, sandy-brown wolf ears and tail, long matted brown locks, pale grey eyes, dirt-streaked shins",
+   "expression": "teeth bared, desperate hate",
+   "clothes": "Spiked iron collar with a long lead trailing behind, leather strap harness with big iron rings across chest and shoulders, dusty grey chest wrap, ragged brown hip cloth, bare feet",
+   "weapon": "two broad iron punch daggers",
+   "colours": [
+    "iron",
+    "brown",
+    "dusty grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "who": "A prisoner-column guard who hooks legs and thrusts with a long iron billhook.",
+   "member": "takers",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "look": "Tall elf woman, light bronze skin, long straight nose, pointed ears, dark brown hair in two tight braids, cold green eyes",
+   "expression": "flat, superior stare",
+   "clothes": "Oxblood leather coat belted at the waist and split high at the front, polished iron gorget, black leather gloves, bare upper thighs, black thigh boots",
+   "weapon": "long-shafted iron billhook with a thrusting spike",
+   "colours": [
+    "oxblood",
+    "iron",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "who": "A captured foot soldier who fights with steady thrusts of the spear chained to his wrist.",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "look": "Broad-chested man, weathered tan skin, square plain-featured face, small tight black topknot, chin stubble, black eyes, thick forearms",
+   "expression": "grim, worn endurance",
+   "clothes": "Thick rope harness knotted through iron rings over a bare chest, great iron ball chained to one ankle, heavy wrist shackle, broken lamellar skirt laced with faded green cord, bare feet",
+   "weapon": "long iron-headed spear chained to his wrist",
+   "colours": [
+    "iron",
+    "faded green",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "who": "A pit-raid bruiser who whirls a long hook-ended chain around herself and charges in.",
+   "member": "takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "look": "Curvy, strong-armed yellow-green orc woman, wide cheekbones, snub nose, stout uneven tusks, short spiky dark brown hair, orange eyes",
+   "expression": "howling battle rage",
+   "clothes": "Wide black leather straps crossed over a tight oxblood chest band, bare midriff, short oxblood leather breeches, iron-buckled belt, heavy black boots",
+   "weapon": "long whirling iron chain with a hooked end",
+   "colours": [
+    "black",
+    "oxblood",
+    "iron"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "who": "A captive mine convict who charges in swinging a heavy two-handed iron pick with reckless force.",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "look": "Enormous-shouldered man, fair skin streaked with coal dust, hollow-cheeked face, shaggy dark beard, shaved head, sunken grey eyes, black number brand on the chest",
+   "expression": "roaring, broken despair",
+   "clothes": "Thick riveted iron collar with a snapped gang chain flying from it, wide leather chest harness with iron rings, ankle shackles trailing long broken chains, ragged off-white loincloth, bare feet",
+   "weapon": "heavy two-handed mining pick with long iron spikes",
+   "colours": [
+    "iron",
+    "coal black",
+    "off-white"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "who": "A manhunt archer whose very tall bow drops runaways with heavy, blunt iron-headed arrows.",
+   "member": "takers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "look": "Tall slender woman, cool beige skin, long narrow face, thin arched brows, low black ponytail tied with crimson cord, sharp brown eyes",
+   "expression": "calm, disdainful focus",
+   "clothes": "Black leather coat worn on one sleeve, the drawing shoulder bare, brass-edged black chest guard, crimson sash, short black breeches, tall black boots",
+   "weapon": "very tall black bow, blunt iron-headed arrows",
+   "colours": [
+    "black",
+    "brass",
+    "crimson"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "who": "A captured army sharpshooter who fires a heavy musket chained to his collar from a forked rest.",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "look": "Broad-shouldered man, fair skin, one cheek black with powder, cleft chin, messy dark blond hair, blue-grey eyes, hard bare chest",
+   "expression": "hollow-eyed, bitter resolve",
+   "clothes": "Heavy hinged iron collar with a thick chain running to the musket, ankle shackles joined by a short iron bar, torn faded blue uniform breeches, brown powder-horn strap, bare feet",
+   "weapon": "long heavy musket on a forked wooden rest",
+   "colours": [
+    "iron",
+    "faded blue",
+    "brown"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "who": "A forest taker who puffs drugged darts from a long blowpipe, one after another.",
+   "member": "takers",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "look": "Lean elf man, sallow olive skin, sharp hollow cheeks, pointed ears, short choppy brown hair, pale hazel eyes, moss-green paint across the nose",
+   "expression": "cheeks puffed, coldly intent",
+   "clothes": "Sleeveless dark brown leather coat open over a bare chest, rope-tan bandolier full of feathered darts, moss-green trousers, soft brown boots",
+   "weapon": "long wooden blowpipe and feathered darts",
+   "colours": [
+    "dark brown",
+    "rope tan",
+    "moss green"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "who": "A river-barge guard who draws and fires pistol after pistol from her chest straps.",
+   "member": "takers",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "look": "Curvy woman, sun-tanned fair skin, full round face, pointed chin, straw-blonde hair in a messy high ponytail, dark blue eyes",
+   "expression": "wicked, lopsided smirk",
+   "clothes": "Low-laced oxblood leather bodice, crossed black chest straps holding six brass-fitted pistols, bare shoulders, short black breeches, wide-cuffed black boots",
+   "weapon": "brass-fitted flintlock pistols, one in each hand",
+   "colours": [
+    "oxblood",
+    "brass",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "who": "A captured sea-raider driven to the front, who hurls iron hand axes one after another.",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "look": "Burly, hairy-chested man, ruddy pale skin, broad face, forked brown beard, shaved temples, long brown hair, slate-blue knot tattoos on both shoulders",
+   "expression": "bellowing defiance",
+   "clothes": "Thick riveted iron collar with a long chain trailing down his back, wide iron chain-gang belt with cut links swinging from both hips, shaggy brown fur loincloth, slate-blue rags around the shins, bare feet",
+   "weapon": "iron hand axes, spares hung on his belt",
+   "colours": [
+    "iron",
+    "brown",
+    "slate blue"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "who": "A collared arena discus-fighter who strides forward and hurls heavy, sharp-rimmed brass discs.",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "look": "Sinewy woman, very dark brown skin, high forehead ringed by raised dot scars, close-shaved head, near-black eyes, one heavily muscled throwing shoulder",
+   "expression": "proud, level hatred",
+   "clothes": "Spiked iron collar with a large numbered iron tag, leather chest harness with big iron rings, separate iron wrist shackles with snapped links, dented brass guard on the left shoulder, ochre chest wrap, dark brown leather strap skirt, bare feet",
+   "weapon": "sharp-rimmed brass discs, spares in a hip sling",
+   "colours": [
+    "brass",
+    "ochre",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "who": "A ship's tar-man who hurls small smoking kegs that burst into hot, sticky black tar.",
+   "member": "takers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "look": "Big hard-bellied man, weather-reddened skin spattered with tar, bulbous nose, cropped grey hair, bushy grey side-whiskers, pale green eyes",
+   "expression": "mean, narrowed squint",
+   "clothes": "Sleeveless oxblood leather jerkin stretched over the belly, thick rope belt, long tar-blackened leather gauntlets, rope-tan canvas breeches stained black, heavy black sea boots",
+   "weapon": "small rope-bound wooden kegs leaking smoking tar",
+   "colours": [
+    "tar black",
+    "oxblood",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "who": "A stockade-breaker who lights short fuses and throws round iron grenades into the squad.",
+   "member": "takers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "look": "Mature, sinewy-muscled man, lined light brown skin, grey-streaked black hair in a loose knot, singed eyebrows, dark eyes, soot-black forearms",
+   "expression": "cold, contemptuous patience",
+   "clothes": "Scorched sleeveless black leather coat open over a bare chest, wide leather bandolier holding iron grenades, mustard-yellow sash, manacles hanging at the hip, black trousers, heavy black boots",
+   "weapon": "round iron grenades and a smouldering match cord",
+   "colours": [
+    "iron",
+    "soot black",
+    "mustard yellow"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "who": "A night-raid witch whose hooked iron lantern sheds sickly light that makes foes slow and drowsy.",
+   "member": "takers",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "look": "Thick-hipped woman, pale olive human skin, dark brown wolf ears and tail, heavy brows, long loose dark brown hair, glowing pale green eyes",
+   "expression": "gloating, unblinking stare",
+   "clothes": "Black leather cloak with a deep hood thrown back, low dark brown leather bodice, short black skirt, iron-buckled belt hung with spare candles, bare thighs, laced black ankle boots",
+   "weapon": "shuttered iron lantern on a hooked pole, pale green light",
+   "colours": [
+    "black",
+    "pale green",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "who": "A captive orc shaman whose slow drumbeats send out dark ripples that sap foes' strength.",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "look": "Lean-muscled dark olive orc woman, long solemn face, slim tusks, loose wavy black hair with a broad white streak, heavy-lidded dark eyes",
+   "expression": "blank, trance-worn exhaustion",
+   "clothes": "Thick iron collar with two chains holding a great drum at her waist, long iron shackles covering both forearms, hide-brown chest band, ragged hide skirt with dull purple fringe, bare feet",
+   "weapon": "wide hide drum and a heavy bone beater",
+   "colours": [
+    "iron",
+    "hide brown",
+    "dull purple"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "who": "A tiger-headed raid mage who raises his iron staff and rains glowing nails over everyone.",
+   "member": "takers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "mature",
+   "look": "Powerful tiger-headed man, deep orange fur with black stripes, long white cheek ruffs, heavy jaw, gold eyes, white-furred chest, striped tail",
+   "expression": "stern, snarling disdain",
+   "clothes": "Long black leather coat open over a bare furred chest, broad black belt covered in brass studs, brass forearm bands, dark trousers, bare paws",
+   "weapon": "iron staff ringed by floating, glowing orange nails",
+   "colours": [
+    "black",
+    "brass",
+    "hot orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "who": "A captive rain priestess who lifts a steaming brass bowl and calls scalding rain over the squad.",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "look": "Slender woman, warm reddish-brown skin, oval face, long wet black hair strung with turquoise beads and clinging to her shoulders, dark eyes",
+   "expression": "pleading, tearful dread",
+   "clothes": "Huge hinged iron collar as wide as her shoulders, heavy chains crossed over the torso and padlocked at the waist, torn off-white priestess wrap with turquoise borders, one leg bare, bare feet",
+   "weapon": "wide brass rain bowl pouring steam and scalding drops",
+   "colours": [
+    "iron",
+    "turquoise",
+    "off-white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "who": "An iron-mage whose rune-cut gauntlet sends one long floating iron stake straight through armour.",
+   "member": "takers",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "look": "Muscular man, fair skin, long clean-shaven jaw, ash-brown hair combed back into a short braid, pale blue glowing eyes, smooth broad chest",
+   "expression": "detached, taking aim",
+   "clothes": "Oxblood leather coat with a grey fur collar, open over a bare chest, one huge iron gauntlet cut with pale blue runes, iron-buckled belt, black trousers, black boots",
+   "weapon": "long floating iron stake above his rune-cut gauntlet",
+   "colours": [
+    "iron",
+    "oxblood",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "who": "A spell-yoked elf war mage, forced to gather and loose one great sapphire bolt.",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "look": "Full-figured elf woman, dusky brown skin, soft full face, pointed ears, silver-white hair in one thick fraying braid, dull sapphire eyes",
+   "expression": "drained, broken blank stare",
+   "clothes": "Heavy round iron yoke cut with glowing sapphire runes and locked around the neck, long lead chain hanging from it, wide wrist shackles, one dented steel shoulder plate, torn midnight-blue battle robe, low at the bust and ripped to one hip, bare feet",
+   "weapon": "one great sapphire bolt gathering between her shackled hands",
+   "colours": [
+    "midnight blue",
+    "sapphire",
+    "iron"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-c",
+   "who": "A swamp-road taker who hacks with a hooked sword dripping glowing green venom.",
+   "member": "takers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "look": "Slender, long-legged woman, warm tan skin, wide cheekbones, pointed nose, short wavy black hair with a green streak, black eyes, dark green lips",
+   "expression": "venomous, hooded stare",
+   "clothes": "Cropped black leather coat, low black bodice fastened with brass buckles, bare midriff, short black leather skirt, venom-green neck scarf, muddy black thigh boots",
+   "weapon": "hook-tipped sword dripping glowing green venom",
+   "colours": [
+    "black",
+    "venom green",
+    "brass"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "who": "A shackled temple guard who sweeps the front with a long glaive running with lightning.",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "look": "Muscular dragon-headed man, deep blue scales, pale silver chest, long narrow snout, two matching straight dragon horns, white-blue eyes, long tail",
+   "expression": "proud, contained fury",
+   "clothes": "Iron bands locked around both horns with a sagging chain between them, thick wrist shackles trailing long broken chains, dented brass shoulder plate, ragged deep blue temple kilt, bare clawed feet",
+   "weapon": "long brass-fitted glaive crackling with blue lightning",
+   "colours": [
+    "iron",
+    "deep blue",
+    "brass"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "who": "A raiding party's field healer who seals the other takers' wounds with a glowing garnet cautery iron.",
+   "member": "takers",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "look": "Voluptuous woman, rich copper-brown human skin, two matching garnet dragon horns, garnet-scaled tail, straight black hair pinned up roughly, garnet-red slit eyes",
+   "expression": "brisk, pitiless calm",
+   "clothes": "Oxblood leather coat with sleeves rolled to the elbow, low black leather bodice, brass-buckled belt with a roll of surgeon's tools, linen bandages slung across the chest, short black breeches, brown boots",
+   "weapon": "short spade-headed cautery iron glowing garnet red",
+   "colours": [
+    "oxblood",
+    "garnet red",
+    "brass"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "who": "A captive pack shaman who shakes a bone rattle, wrapping fellow captives in blue spirit fur.",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "look": "Mature wolf-headed man, faded tan fur, bushy cream brows, long cream throat fur in two knotted plaits, soft blue eyes, broad shoulders, thin tail",
+   "expression": "sorrowful, steadfast eyes",
+   "clothes": "Iron plate muzzle locked around the snout, large numbered iron tag hanging from a thick neck chain, rope harness tied tight around chest and shoulders, ragged brown hide around the hips, bare feet",
+   "weapon": "long bone rattle trailing glowing blue spirit fur",
+   "colours": [
+    "iron",
+    "spirit blue",
+    "hide brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "who": "A marsh-road witch who raises a horned ram skull, its glare burning marks onto foes.",
+   "member": "takers",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "voluptuous",
+   "look": "Full-figured woman, ashen-pale skin, broad cheekbones, waist-length muddy brown hair in wet tangles, moss-green eyes, black smears around both eyes",
+   "expression": "low, scornful glower",
+   "clothes": "Long black leather coat with a muddy hem, open over a low rope-laced brown bodice, short ragged black skirt, coil of rope and iron manacles at the belt, bare thighs, tall muddy boots",
+   "weapon": "horned ram skull on a short staff, blazing yellow eye sockets",
+   "colours": [
+    "black",
+    "bone white",
+    "sickly yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "who": "A captive desert priest whose swinging censer pours out glowing smoke snakes that bite and burn foes.",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "look": "Slender cat-headed man, very short sand-coloured fur, narrow long-muzzled face, huge wide ears, violet eyes, black fur streaks beneath them, thin whip-like tail",
+   "expression": "quiet, withering hatred",
+   "clothes": "Heavy square wooden neck board locked with iron clasps, wide iron bands on both upper arms joined by a sagging chain across the back, torn white priest's kilt, tarnished brass belt, bare paws",
+   "weapon": "brass censer on a long chain, glowing violet smoke snakes",
+   "colours": [
+    "brass",
+    "white",
+    "violet"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "who": "A runaway-hunter who looses two spotted hyenas from their chains to drag foes down.",
+   "member": "takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "look": "Big-bellied orc, muddy brown-green skin, heavy jowls, short wide tusks, one torn ear, greasy black ponytail, small yellow eyes",
+   "expression": "cruel, impatient scowl",
+   "clothes": "Black leather harness covered in iron studs over a bare chest and belly, thick sandy-yellow leather sleeves full of bite marks, black trousers, heavy black boots",
+   "weapon": "two snarling spotted hyenas on iron chains",
+   "colours": [
+    "black",
+    "iron",
+    "sandy yellow"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "who": "A captive bear-tamer chained to her great brown bear, sending it to maul with short calls.",
+   "member": "warrior thralls",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "look": "Strong-shouldered woman, freckled pale skin, full wind-chapped lips, wild loose hair of bear brown, bright green eyes behind iron eyeholes",
+   "expression": "shouting, desperate defiance",
+   "clothes": "Iron half-mask bolted over brow and nose, mouth bare, broad iron waist hoop with a thick chain to the bear's collar, brown fur chest wrap, ragged forest-green hip cloth, fur-wrapped shins",
+   "weapon": "great brown bear in a massive iron collar",
+   "colours": [
+    "bear brown",
+    "iron",
+    "forest green"
+   ]
+  },
+  {
+   "id": "monk-normal-c",
+   "who": "A bare-knuckle taker who batters captives into line and shrugs off bruises with deep breaths.",
+   "member": "takers",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "look": "Thick, big-armed woman, rosy pale skin, wide face, flattened nose, sandy-blonde hair in a stubby tail, sky-blue eyes, scarred knuckles",
+   "expression": "cocky, chin thrust out",
+   "clothes": "Tightly laced oxblood leather bodice, bare arms and shoulders, rope-tan breeches rolled above the knee, broad black belt, studded black hand straps, black ankle boots",
+   "weapon": "heavy fists in studded leather straps",
+   "colours": [
+    "oxblood",
+    "rope tan",
+    "black"
+   ]
+  },
+  {
+   "id": "monk-normal-d",
+   "who": "A captive temple fighter who blocks with iron forearm shackles and answers in fast open-palm flurries.",
+   "member": "warrior thralls",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "look": "Muscular, narrow-waisted elf man, sun-browned skin, smooth shaved head, pointed ears, straight dark brows, long calm face, light grey eyes, calloused palms",
+   "expression": "controlled, burning defiance",
+   "clothes": "Massive iron shackles covering both forearms from wrist to elbow, thick chain looped twice around the neck and padlocked at the breastbone, large numbered iron tag, torn maroon temple robe knotted around the waist, bare feet",
+   "weapon": "open bare palms and heavy iron forearm shackles",
+   "colours": [
+    "iron",
+    "maroon",
+    "bronze"
+   ]
+  }
+ ],
+ "done": 1
+}

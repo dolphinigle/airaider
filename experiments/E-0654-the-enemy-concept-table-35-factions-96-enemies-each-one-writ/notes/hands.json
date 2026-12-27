@@ -1,38 +1,38 @@
 {
- "dragons": [
+ "devils": [
   {
-   "id": "heavyweight-elite-b",
-   "wrong": "two-handed cleaver takes both hands on its grip, plus another hand pointing at ground"
+   "id": "paladin-normal-d",
+   "wrong": "two-handed bardiche levelled at viewer needs both hands, while one arm stretches back"
   }
  ],
- "fae": [
+ "dragon-throne": [
   {
-   "id": "hexer-elite-a",
-   "wrong": "unrolling the long contract takes both hands, and the held-out quill needs a third"
+   "id": "balanced-fighter-normal-c",
+   "wrong": "spear described as held two-handed, while one open hand stretches toward the viewer"
   }
  ],
- "slavers": [
+ "greenskins": [
   {
-   "id": "balanced-fighter-boss-a",
-   "wrong": "longsword levelled, hooked shield held, and an arm also pulling the collar chain tight"
+   "id": "artillerist-normal-c",
+   "wrong": "Both arms hold the firing cannon; the listed smouldering slow match needs a third hand"
   }
  ],
- "tribesmen": [
+ "inquisitors": [
   {
-   "id": "shooter-boss-a",
-   "wrong": "Both hands draw the bow, yet arms are also spread like wings"
+   "id": "berserker-normal-d",
+   "wrong": "both hands on the ground for all fours, plus a hand gripping the morning star"
   }
  ],
- "vampires": [
+ "soldiers": [
   {
-   "id": "sniper-elite-b",
-   "wrong": "aimed long gun needs two hands, raised lorgnette needs a third"
+   "id": "shooter-normal-d",
+   "wrong": "two-handed blunderbuss kept aimed while another hand holds the paper cartridge being torn"
   }
  ],
- "zombies": [
+ "spirits": [
   {
-   "id": "monk-normal-c",
-   "wrong": "two striking palms blurred into a fan of arms; painter would draw extra arms"
+   "id": "shooter-normal-c",
+   "wrong": "one hand holds bow, one looses arrow, yet a fist also holds spare arrows"
   }
  ]
 }

@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Armoured orc cage-train guard who shoves foes back with an iron tower shield and stabs low",
+  "member": "cage-takers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Dark green skin, long straight-nosed face, slim tusks, black braid coiled at the nape, dark grey eyes, old cut across the chin",
+  "expression": "cold, braced glare",
+  "clothes": "Open-faced black iron helmet, cropped rough iron breastplate over brown hide, short skirt of brown leather strips, bare midriff, iron-toed boots",
+  "weapon": "tall curved iron tower shield, broad short sword",
+  "colours": [
+   "black iron",
+   "leather brown",
+   "dark green"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Fat orc cage-camp gatekeeper who soaks blows on an ox-hide shield and answers with a warhammer",
+  "member": "cage-takers",
+  "sex": "man",
+  "people": "orc",
+  "body": "musclegut",
+  "look": "Olive green skin, wide fleshy face, thick yellowed tusks, shaggy ginger moustache, bald crown with a ginger fringe, sleepy brown eyes, torn ear",
+  "expression": "bored, heavy frown",
+  "clothes": "Broad iron collar, studded raw hide belly-guard, brown loincloth, rust-stained iron wristbands, bare chest and thighs, flat hide sandals",
+  "weapon": "layered ox-hide shield, one-handed iron warhammer",
+  "colours": [
+   "raw hide",
+   "rust brown",
+   "olive green"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Grey-bearded orc tent guard who traps enemy weapons between two hooked iron shields",
   "member": "warband raiders",
@@ -133,6 +167,40 @@
    "horde red",
    "chalk white",
    "raw hide"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Towering orc raider who swings an iron-spiked tree-trunk club in wide, slow, crushing arcs",
+  "member": "warband raiders",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Towering, moss green skin, broad flat-nosed handsome face, wide heavy tusks, loose dark brown hair to the shoulders, pale brown eyes, massive arms",
+  "expression": "slow, brutish scowl",
+  "clothes": "Dark brown fur chest wrap closed with bone toggles, short fur loincloth, thick fur leg warmers, bare belly and feet",
+  "weapon": "huge tree-trunk club studded with iron spikes",
+  "colours": [
+   "bone",
+   "dark brown",
+   "moss green"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Hooded orc headsman who brings a square-tipped, slab-heavy two-handed sword down on necks",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Very dark green skin, huge shoulders, strong bare jaw below the hood, straight white tusks, pale grey eyes in the eyeholes, veined forearms",
+  "expression": "silent, pitiless stare",
+  "clothes": "Black leather executioner's hood, wide black belt with a steel buckle, long horde red loincloth, black leather bracers, bare chest",
+  "weapon": "slab-heavy two-handed sword with a square tip",
+  "colours": [
+   "black",
+   "horde red",
+   "steel grey"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Long-limbed orc spearwoman who thrusts and slashes with a broad-bladed two-handed war spear",
+  "member": "warband raiders",
+  "sex": "woman",
+  "people": "orc",
+  "body": "slender",
+  "look": "Pale green skin, long legs, fine oval face, slim upright tusks, dark brown hair in a short high tail, clear green eyes",
+  "expression": "focused, lips parted",
+  "clothes": "Short sleeveless black mail shirt belted at the waist, horde red neck scarf, black hide wrist guards, bare legs, low hide boots",
+  "weapon": "broad-bladed two-handed war spear",
+  "colours": [
+   "black iron",
+   "horde red",
+   "pale green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Orc taker who tangles a foe's sword arm in a net, then cuts with a falchion",
+  "member": "cage-takers",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Olive green skin, lean-cheeked handsome face, short curved tusks, tousled dark brown hair, short boxed beard, amber eyes, rope tattoo round one biceps",
+  "expression": "sly, watchful glare",
+  "clothes": "One black iron mail sleeve held by a chest strap, tan hide loincloth, iron wristband, tall laced tan sandals, bare chest",
+  "weapon": "weighted tan rope net, broad iron falchion",
+  "colours": [
+   "tan",
+   "black iron",
+   "olive green"
+  ]
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Scarred orc captain who cuts, hooks and trips foes with a long black halberd",
   "member": "warband raiders",
@@ -336,6 +438,40 @@
   "colours": [
    "bright green",
    "horde red",
+   "raw hide"
+  ]
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "Shaggy, hairy orc raider who barrels into the ranks whirling a long two-handed spiked flail",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "bear",
+  "look": "Swamp green skin, thick dark brown hair on chest, shoulders and belly, tangled long beard, wild mane, blunt tusks, bulging green eyes",
+  "expression": "bellowing, spit flying",
+  "clothes": "Ragged dark brown fur loincloth on a rope, spiked black iron wristbands, bare chest, legs and feet",
+  "weapon": "long two-handed flail with a spiked iron head",
+  "colours": [
+   "dark brown",
+   "black iron",
+   "swamp green"
+  ]
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Mud-caked orc raider who storms in hacking at foes with a huge toothed beast jawbone",
+  "member": "warband raiders",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Deep green skin under cracked grey mud, full-lipped sharp-browed face, curved tusks, long dark auburn hair stiff with mud, bright golden eyes",
+  "expression": "savage, bared teeth",
+  "clothes": "Short raw hide apron tied at neck and waist, bare sides and back, tiny hide loincloth beneath, rope anklets, bare muddy feet",
+  "weapon": "huge two-handed beast jawbone, jagged teeth still in it",
+  "colours": [
+   "mud grey",
+   "bone",
    "raw hide"
   ]
  },
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Long-armed orc raider who hurls skull-cracking stones from the back line with a staff sling",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Dark green skin, very long thick arms, craggy long-chinned face, uneven tusks, grey-streaked brown hair tied low, deep-set hazel eyes, thick stubble",
+  "expression": "distant, measuring squint",
+  "clothes": "Short raw hide shoulder cape, heavy stone bag slung at the hip, stone grey loincloth, hide palm straps, bare chest, hide boots",
+  "weapon": "tall wooden staff sling loaded with a round stone",
+  "colours": [
+   "stone grey",
+   "raw hide",
+   "dark green"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Patient orc raider who fires a heavy matchlock musket from a forked iron rest",
+  "member": "warband raiders",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Sage green skin, soft-jawed pretty face, short polished tusks, straight walnut brown hair to the collarbone, light blue eyes, powder smudge on one cheek",
+  "expression": "calm, narrowed gaze",
+  "clothes": "Wide-brimmed black hat, bandolier of small wooden powder flasks, walnut brown hide corset, short black skirt, tall black boots",
+  "weapon": "heavy matchlock musket on a forked iron rest",
+  "colours": [
+   "black",
+   "walnut brown",
+   "sage green"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Orc runaway-hunter who shoots barbed harpoons on a chain and reels his target in",
   "member": "cage-takers",
@@ -541,6 +711,40 @@
    "raw hide",
    "black iron",
    "brick red"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Orc cage-train guard who spans her light crossbow by belt hook and shoots bolt after bolt",
+  "member": "cage-takers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Olive green skin, square-chinned alert face, stubby tusks, short sandy brown hair under the cap, dark blue eyes, thin scar through the upper lip",
+  "expression": "brisk, hard stare",
+  "clothes": "Close iron skullcap, sleeveless iron grey mail cropped at the ribs, brown hide shorts, belt with iron spanning hook, bolt quiver, ankle boots",
+  "weapon": "light wooden crossbow with a foot stirrup",
+  "colours": [
+   "iron grey",
+   "leather brown",
+   "olive green"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Grizzled orc veteran bowman who drums steady armour-piercing arrows from a black steel bow",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "mature",
+  "look": "Grey-green skin, creased hard face, worn tusks, short salt-and-pepper beard, grey hair cropped short, steady dark eyes, corded scarred shoulders",
+  "expression": "grim, unhurried frown",
+  "clothes": "Black iron kettle hat, faded red kilt of leather scales, long black bracer, hip quiver of narrow-headed arrows, bare chest, worn boots",
+  "weapon": "black steel bow, narrow armour-piercing arrows",
+  "colours": [
+   "black iron",
+   "faded red",
+   "grey-green"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Front-line orc raider who hurls short iron hammers from behind a small iron shield",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Deep green skin, bold high-cheeked face, sharp outward-curving tusks, black hair in one long strip, orange-brown eyes, dented nose bridge",
+  "expression": "taunting, tusks thrust out",
+  "clothes": "Riveted black iron plate on the throwing shoulder, wide hide belt hung with short hammers, horde red loincloth, iron-plated boots, bare chest",
+  "weapon": "short-hafted iron throwing hammers, small round iron shield",
+  "colours": [
+   "black iron",
+   "horde red",
+   "deep green"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Bold orc raider who sends many-bladed iron throwing knives spinning into faces and shins",
+  "member": "warband raiders",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Bright green skin, wide-mouthed striking face, long tusks, thick black hair in one high knot, dark amber eyes, red zigzag painted across the collarbones",
+  "expression": "wicked, daring grin",
+  "clothes": "Black iron bra plates on leather straps, horde red hip cloth, hide back sheath of throwing knives, iron armlets, strapped sandals",
+  "weapon": "many-bladed iron throwing knives",
+  "colours": [
+   "black iron",
+   "horde red",
+   "bright green"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Soot-black orc sapper who lobs fizzing iron powder balls into packed ranks",
   "member": "warband raiders",
@@ -745,6 +983,40 @@
    "rust orange",
    "raw hide",
    "moss green"
+  ]
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Orc siege sapper who pumps burning pitch over whole ranks through a long bronze fire-pipe",
+  "member": "warband raiders",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Dark green skin spotted with black pitch, lean hollow-cheeked face, thin tusks, black hair shorn to fuzz, light copper eyes, singed eyebrows",
+  "expression": "grim, squinting through heat",
+  "clothes": "Riveted bronze pitch tank strapped on the back, scorched black leather bodice, short leather breeches, elbow-length thick gloves, heavy black boots",
+  "weapon": "long bronze fire-pipe spraying burning pitch",
+  "colours": [
+   "bronze",
+   "pitch black",
+   "fire orange"
+  ]
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Burly orc siege raider who blasts whole ranks with stone shot from a hooped iron hand-bombard",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "bear",
+  "look": "Brown-green skin, hairy chest and heavy arms, bushy dark grey beard, chipped thick tusks, short bristly hair, black eyes, soot-blackened brow",
+  "expression": "gruff, clenched jaw",
+  "clothes": "Wide leather carrying sling across a bare chest, smoke grey hide kilt, bulging stone-shot bag, iron wristbands, heavy black boots",
+  "weapon": "stubby hooped iron bombard on a timber stock, smouldering match-cord",
+  "colours": [
+   "black iron",
+   "smoke grey",
+   "timber brown"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Orc war-paint shaman who flings cursed white clay that hardens on enemy arms and feet",
+  "member": "blood-shamans and war-drummers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "slender",
+  "look": "Pale green skin, long solemn face painted half white, needle-thin tusks, ash-blonde hair in clay-stiffened strands to the waist, milk-white eyes",
+  "expression": "eerie, faraway stare",
+  "clothes": "Charcoal cloth wound around chest and hips, ragged charcoal loincloth to the shins, white clay bead necklace, forearms coated in dried white clay",
+  "weapon": "wide clay bowl, handfuls of faintly glowing white clay",
+  "colours": [
+   "clay white",
+   "charcoal",
+   "pale green"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Old skull-masked orc shaman who shakes a tusk rattle until enemy arms wither with weakness",
+  "member": "blood-shamans and war-drummers",
+  "sex": "man",
+  "people": "orc",
+  "body": "mature",
+  "look": "Grey-green skin, dull red eyes glowing in the mask's sockets, long wispy grey beard, brown-stained tusks, stringy strong arms ringed with dotted tattoos",
+  "expression": "masked, head tilted low",
+  "clothes": "Horned ox-skull mask, apron of strung bones over a raw hide loincloth, dull red cords on the upper arms, shaggy ox-hair shin covers, bare chest",
+  "weapon": "long bone rattle hung with tusks, glowing dull red",
+  "colours": [
+   "bone",
+   "dull red",
+   "grey-green"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "An orc trophy-breaker who snaps captured swords bare-knuckled and breaks the strength of enemy arms.",
   "member": "warband raiders",
@@ -949,6 +1255,40 @@
    "stone grey",
    "amber",
    "raw hide"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Storm-calling orc blood-shaman who raises a forked iron staff and rains red lightning on everyone",
+  "member": "blood-shamans and war-drummers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Dark green skin, strong high-browed face, full dark lips, curved tusks, thick black hair blown upward, glowing crimson eyes, branching red tattoo on her belly",
+  "expression": "exalted, commanding shout",
+  "clothes": "High collar of black crow feathers, crimson wraps across the chest, long black skirt slit to both hips, thin iron bangles, crow-feather anklets",
+  "weapon": "forked black iron staff crackling with red lightning",
+  "colours": [
+   "crimson",
+   "black",
+   "dark green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Orc iron-mage who lifts rune-cut gauntlets and flings a storm of red-hot iron shards",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "musclegut",
+  "look": "Olive green skin, broad low-browed face, iron-studded tusks, thick black goatee, long dark hair combed straight back, glowing orange eyes, round hard belly",
+  "expression": "straining, nostrils wide",
+  "clothes": "Great black iron gauntlets cut with glowing orange runes, belt hung with runed iron plates, black leather kilt, bare chest, iron-soled boots",
+  "weapon": "runed gauntlets commanding a swarm of red-hot iron shards",
+  "colours": [
+   "black iron",
+   "glowing orange",
+   "olive green"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Orc fire-mage raider who wades into the front line cutting with a burning curved sabre",
+  "member": "warband raiders",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Warm mid-green skin, sharp-chinned beautiful face, bronze-ringed tusks, long copper hair flickering with flame at the ends, flame orange eyes, bare arms tattooed with flames",
+  "expression": "hot, scornful glare",
+  "clothes": "Bronze-edged raw hide bra, singed horde red loincloth on a bronze belt, bronze bracers, hide boots with bronze shin plates",
+  "weapon": "curved sabre wreathed in orange fire",
+  "colours": [
+   "flame orange",
+   "horde red",
+   "bronze"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Orc wind-mage raider whose sweeping rune-cut glaive throws cutting gusts of red dust",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "lean",
+  "look": "Sage green skin dusted red, wiry torso, gaunt sharp-boned face, tusks poking over the scarf, windswept light brown hair, sandy yellow eyes",
+  "expression": "cool, half-closed eyes",
+  "clothes": "Sand-coloured dust scarf over the mouth, broad ochre sash, loose sand trousers bound at the shins with ochre cloth, bare chest",
+  "weapon": "long rune-cut glaive trailing red dust gusts",
+  "colours": [
+   "red ochre",
+   "sand",
+   "sage green"
+  ]
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "An orc blood-shaman who draws a long blade of hardened glowing blood from his unbroken palm and duels.",
   "member": "blood-shamans and war-drummers",
@@ -1153,6 +1527,40 @@
    "smoke red",
    "dented iron",
    "dark orc green"
+  ]
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Orc bone-caller who plants a skull totem and raises skeletal orc warriors to fight",
+  "member": "blood-shamans and war-drummers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Deep green skin, heart-shaped hard-eyed face, short thick tusks, black hair in many short braids, ember red eyes, white dots painted along the cheekbones",
+  "expression": "stern, chin lowered",
+  "clothes": "Rib-bone bodice laced over dark hide, loincloth of strung bones over hide, heavy tusk necklace, bone armlets, dark hide leggings laced up the thighs",
+  "weapon": "tall skull totem and ember-eyed skeletal orc warriors",
+  "colours": [
+   "bone",
+   "ember red",
+   "deep green"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Orc sapper-mage who strikes the ground with a rune-carved slate staff and raises a clay brute",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Moss green skin under cracked red clay paint, wide square face, blunt broad tusks, brown hair plastered flat with clay, dark brown eyes, barrel chest",
+  "expression": "heavy, brooding frown",
+  "clothes": "Clay-stained raw hide kilt, broad hide belt with a digging trowel, thick hide knee wraps, dried clay to the elbows and shins, bare chest",
+  "weapon": "rune-carved slate staff and a hulking red clay brute",
+  "colours": [
+   "clay red",
+   "raw hide",
+   "moss green"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Orc blood-shaman who lifts a bone bowl whose glowing blood hardens into shields for raiders",
+  "member": "blood-shamans and war-drummers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Mid-green skin, broad strong-boned face, big smooth tusks, long dark hair in two loose tails, wine red eyes, red crescent painted on the forehead",
+  "expression": "solemn, unshaken gaze",
+  "clothes": "Carved bone shoulder plates, dark hide wrap across the chest, long blood red loincloth, bone-buckled belt, bare thighs, hide foot wraps",
+  "weapon": "wide bone bowl, glowing blood hardening into floating shields",
+  "colours": [
+   "blood red",
+   "bone",
+   "mid green"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "White-bearded orc healer shaman whose tusk-hung antler staff sheds amber light that closes raiders' wounds",
+  "member": "blood-shamans and war-drummers",
+  "sex": "man",
+  "people": "orc",
+  "body": "mature",
+  "look": "Faded green skin, deeply lined strong face, full white beard to the chest, bald spotted head, cracked ivory tusks, bright amber eyes",
+  "expression": "gruff, patient frown",
+  "clothes": "Pale hide mantle over both shoulders, long pale loincloth sewn with bone beads, herb pouch on a cord, bare chest, hide sandals",
+  "weapon": "tall branching antler staff hung with glowing amber tusks",
+  "colours": [
+   "amber",
+   "pale hide",
+   "faded green"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "An orc standard-bearer whose glowing tusk banner wards his allies and doubles as a spear.",
   "member": "warband raiders",
@@ -1357,6 +1799,40 @@
    "ember orange",
    "ash grey",
    "olive green"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Orc curse-shaman who lifts a burning skull whose gaze sets red marks smouldering on foes",
+  "member": "blood-shamans and war-drummers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "slender",
+  "look": "Dark grey-green skin, fine hollow-cheeked face, small hooked tusks, wavy black hair spilling from the hood, ember orange eyes, black-painted chin",
+  "expression": "hateful, whispering lips",
+  "clothes": "Black hooded shawl, black cloth bands crossed over the chest, tattered black hip wrap, stacked bone bangles, bare midriff and feet",
+  "weapon": "horned bone skull burning with ember red fire",
+  "colours": [
+   "black",
+   "ember red",
+   "bone"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Orc drum-shaman who beats a painted hand drum, each beat raising burning welts on one foe",
+  "member": "blood-shamans and war-drummers",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Dark olive skin, handsome hard-angled face, blackened tusk tips, dark red hair shaved at one side, light green eyes, raised scars on the chest",
+  "expression": "cruel, curled lip",
+  "clothes": "Dark red kilt slung low on a bone-buckled belt, black horsehair tufts hanging from armbands, bare chest, bare feet",
+  "weapon": "flat hand drum painted with a glowing eye, bone beater",
+  "colours": [
+   "glowing orange",
+   "dark red",
+   "black"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Orc tunnel sapper who sends a giant iron-clawed badger burrowing under shields to maul the line",
+  "member": "warband raiders",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Dark green skin, big-jawed weathered face, thick forward-pointing tusks, coarse black hair in a single stiff plait, grey-blue eyes, earth-streaked brawny arms",
+  "expression": "loud, barking order",
+  "clothes": "Earth brown leather bodice, short hide breeches, round black iron cap, thick bite-scarred leather gloves, chain leash at the belt, heavy boots",
+  "weapon": "short iron mattock and a bear-sized badger with iron-capped claws",
+  "colours": [
+   "earth brown",
+   "badger grey",
+   "black iron"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Orc runaway-hunter who unchains a huge spotted hyena and clubs whoever it drags down",
+  "member": "cage-takers",
+  "sex": "man",
+  "people": "orc",
+  "body": "lean",
+  "look": "Pale green skin, tall wiry build, sunken-cheeked face, thin curved tusks, bald head, gold eyes, forked black chin beard, bite scars on one shoulder",
+  "expression": "cold, hungry stare",
+  "clothes": "Dark brown hide loincloth, thick padded hide sleeve on one arm, iron muzzle hung at the belt, bare chest, laced hide boots",
+  "weapon": "iron-studded club and a huge spotted hyena on a chain",
+  "colours": [
+   "spotted tan",
+   "dark brown",
+   "pale green"
+  ]
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "An orc beast-cager who unmuzzles a scarred cave bear and steers it with a hooked pole.",
   "member": "cage-takers",
@@ -1561,6 +2071,40 @@
    "horde red",
    "olive green",
    "bone"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Big-bellied orc brawler who hammers shields down with iron-knuckled fists while glowing tattoos close his cuts",
+  "member": "warband raiders",
+  "sex": "man",
+  "people": "orc",
+  "body": "musclegut",
+  "look": "Dark green skin, thick neck, short stout tusks, black chinstrap beard, fierce blue eyes, glowing red tusk tattoos across chest and belly",
+  "expression": "bull-like, furious glower",
+  "clothes": "Plain black iron half-helmet, studded tan hide guards from wrist to elbow, wide tan rope belt, short black loincloth, bare chest, hide boots",
+  "weapon": "heavy fists in black iron knuckle bands",
+  "colours": [
+   "black iron",
+   "rope tan",
+   "dark green"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Orc taker who slips inside sword reach and drops foes with iron-capped elbows and knees",
+  "member": "cage-takers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Jade green skin, powerful thighs, keen sharp-chinned face, neat pointed tusks, brick red hair in one tight short braid, brown eyes, bruised knuckles",
+  "expression": "intent, sharp exhale",
+  "clothes": "Brown raw hide halter, short brick red loincloth, black iron elbow and knee caps, rope coil and shackles at the belt, ankle boots",
+  "weapon": "iron-capped elbows and knees, bare grabbing hands",
+  "colours": [
+   "raw hide",
+   "brick red",
+   "black iron"
   ]
  },
  {

@@ -26,6 +26,32 @@
   "grip": "body"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "A man-high suit of dented steel plate packed with amber jelly bulging from every joint, crooked visored helm, golden eye-lights, huge tower shield, spiked mace.",
+  "idle": "It straightens its crooked helm with one hand, tower shield planted before it, staring steadily.",
+  "hurt": "Its breastplate caves in and it buckles over the dent, amber jelly squirting from every joint.",
+  "torn": "breastplate caved in, one shoulder plate burst off, blue surcoat ripped to a rag",
+  "debuffed": "It sinks down inside its own armour, the helm swallowed to the visor, shield sagging.",
+  "cry": "It lifts its helm high off its shoulders as amber jelly surges up tall beneath it.",
+  "windup": "It leans back to the left behind its shield, the spiked mace raised high behind its helm.",
+  "attack": "It lunges right over its tower shield, smashing the spiked mace down at full reach.",
+  "defeated": "Its tower shield lies flat over a heap of scattered armour plates and spreading amber jelly.",
+  "grip": "right hand"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "A man-high, sharp-cornered cube of clear violet jelly without face or limbs, swords, shields and a ribcage hanging inside, small plum core in the centre.",
+  "idle": "The cube stands perfectly still, slowly swallowing a sword stuck halfway into its front.",
+  "hurt": "Its upper right corner squashes deep inward, and a trapped sword springs out of its top.",
+  "torn": "",
+  "debuffed": "The cube slumps into a crooked, sweating block, its corners sagging and its trapped weapons tilting.",
+  "cry": "It stretches into a tall, narrow pillar, the trapped swords and shields rising inside it.",
+  "windup": "The whole cube tilts back to the left, balanced on its rear bottom edge, about to tip.",
+  "attack": "The whole cube topples to the right, its flat front slamming down like a falling wall.",
+  "defeated": "It lies melted into a low square puddle, the swords and shields resting in rows.",
+  "grip": "body"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Hulking slime creature of violet jelly filling a broken black oak wagon, four thick slime legs through the wheel hubs, one big lilac eye under torn canvas.",
   "idle": "It crouches behind its planted iron-bound wagon side, one eye peering coldly over the top.",
@@ -104,6 +130,32 @@
   "grip": "right hand"
  },
  {
+  "id": "heavyweight-normal-c",
+  "who": "A towering hollow dead oak trunk walking on root-legs, lime slime oozing from its knotholes, two uneven eyes deep in the largest hollow, one thick knotted bough as its arm.",
+  "idle": "It stands hunched and brooding, its heavy knotted bough resting on the ground, eyes glowering from the hollow.",
+  "hurt": "Its trunk splits down the side and twists away, rotten splinters and lime slime flying out.",
+  "torn": "a long slab of bark split off, the rim of the hollow broken",
+  "debuffed": "Its trunk leans steeply over, dragged down by the bough it can no longer lift.",
+  "cry": "It rears up and groans through its gaping hollow, shaking slabs of dead bark off its trunk.",
+  "windup": "It bends its whole trunk back to the left, the knotted bough heaved upright overhead.",
+  "attack": "It throws its whole trunk to the right, clubbing the knotted bough down onto the ground.",
+  "defeated": "It lies as a split log in a pool of lime slime, its bough snapped off beside it.",
+  "grip": "body"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "An ox-sized, broad-shouldered newt of teal jelly with a blunt wide head, tiny navy eyes and a long muscular tail holding a bronze church bell in its tip.",
+  "idle": "It squats firmly on top of its bronze bell, tail curled around it, glaring jealously.",
+  "hurt": "Its own bronze bell swings back and sinks deep into its bulging side, bending it double.",
+  "torn": "",
+  "debuffed": "It strains forward on its belly, its tail stretched thin by the bell it cannot drag.",
+  "cry": "It holds its tail straight up and tolls the bronze bell high above its head, mouth wide open.",
+  "windup": "It crouches back to the left, its tail raised high behind it with the bronze bell on top.",
+  "attack": "It lunges right and whips its tail over its head, slamming the bronze bell down in front.",
+  "defeated": "It lies flattened into a teal puddle, the bronze bell standing upright on top of it.",
+  "grip": "body"
+ },
+ {
   "id": "heavyweight-elite-a",
   "who": "A thick violet jelly bulging from both sides of an upright, man-high grey millstone, dark purple core in its square hole, two stalked eyes, golden grain floating inside.",
   "idle": "It rocks its huge upright millstone slowly to and fro, scowling patiently to the right.",
@@ -179,6 +231,32 @@
   "windup": "It coils low to the left, back arched high, both stilettos drawn back beside its head.",
   "attack": "It slides low to the right, stretched out long, slashing both stilettos forward just above the ground.",
   "defeated": "It lies melted into a curled teal smear, its two stilettos crossed on top.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "A swarm of two dozen fist-sized lime jelly drops moving as one low heap, each with a dark green core, pinhead eyes and one broken steel knife tip.",
+  "idle": "The slimelings jostle and climb over each other in a restless heap, knife tips poking out everywhere.",
+  "hurt": "The heap bursts apart from the right, slimelings bouncing away like marbles, their knife tips flying.",
+  "torn": "",
+  "debuffed": "The slimelings wobble dizzily in a loose, sagging heap, dragging their knife tips along the ground.",
+  "cry": "The slimelings pile up into a tall, teetering tower, squeaking furiously and bristling with knife tips.",
+  "windup": "The slimelings heap up into a tall wave curling back to the left, knife tips raised.",
+  "attack": "The wave of slimelings topples over to the right, all its knife tips stabbing forward together.",
+  "defeated": "The slimelings lie burst into a cluster of little lime splats, knife tips scattered among them.",
+  "grip": "body"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "A slim, man-high ragged charcoal hooded cloak filled with rose jelly, faceless hood around one crimson core, plump black gloves, two curved silver daggers, slime trail instead of legs.",
+  "idle": "It hovers hunched and silent, both curved daggers crossed beneath its empty hood.",
+  "hurt": "It twists sideways as its cloak rips wide open, rose jelly bulging out through the tear.",
+  "torn": "cloak ripped open down the front, hood half torn away, one glove burst",
+  "debuffed": "It sags in its cloak, its gloves drooping far below the sleeves, daggers dangling from limp fingers.",
+  "cry": "It throws its cloak wide open with both daggers, baring nothing inside but glistening rose jelly.",
+  "windup": "It coils back to the left, one curved dagger raised high behind its hood, the other held low.",
+  "attack": "It sweeps far to the right, slashing the raised dagger down at full reach, cloak streaming behind.",
+  "defeated": "Its cloak lies flat and empty on a rose puddle, the gloves deflated beside the two daggers.",
   "grip": "one weapon in each hand"
  },
  {
@@ -260,6 +338,32 @@
   "grip": "body"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "A brawny adult man of clear rose slime with a huge chest, burgundy core, square jaw, short dripping mohawk, feet melting into a puddle, steel falchion and round jelly shield.",
+  "idle": "He spins his round jelly shield on one fingertip, falchion resting on his shoulder, eager to fight.",
+  "hurt": "His jelly shield shatters in front of him, his huge chest rippling from the blow, teeth gritted.",
+  "torn": "jelly shield shattered, sword belt snapped, loincloth ripped short but still covering his loins",
+  "debuffed": "He sinks onto one melting knee, propped heavily on his falchion, dripping and worn out.",
+  "cry": "He thrusts the falchion skyward, slime from his own chest still stretching to its blade, roaring.",
+  "windup": "He twists far back to the left behind his shield, the broad falchion drawn back upright.",
+  "attack": "He lunges right and swings the broad falchion across at chest height, arm fully stretched, shouting.",
+  "defeated": "He lies sprawled on his back, half melted into a rose puddle, the falchion beside him.",
+  "grip": "right hand"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "A waist-high crayfish of glossy violet jelly, front reared up, stalked eyes, coral feelers, dripping segmented tail, one heavy pincer and one slim one, both hard as glass.",
+  "idle": "It rears up warily behind its raised heavy pincer, the slim one snipping the air.",
+  "hurt": "Its raised heavy pincer cracks under the blow, eyestalks and feelers whipping backwards.",
+  "torn": "heavy pincer cracked open, one coral feeler snapped off",
+  "debuffed": "Its pincers have gone soft and drag limply on the ground, its eyestalks drooping miserably.",
+  "cry": "It rears up tall and fans its tail wide, spraying violet slime, both pincers spread open.",
+  "windup": "It coils back to the left on its curled tail, the slim pincer folded close and open.",
+  "attack": "It shoots forward to the right, its slim pincer stretched far out and snapping shut.",
+  "defeated": "It lies belly up in a violet puddle, legs curled, both pincers fallen open.",
+  "grip": "body"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "A man-tall heron of mirror-bright liquid silver, curved neck, sabre-long straight beak, violet core in its breast, two thin stilt legs ending in ripples.",
   "idle": "It stands on one leg, coolly preening its silver wing with its sabre-long beak, watching sideways.",
@@ -336,6 +440,32 @@
   "attack": "It pitches forward to the right, horns sprung straight, the amber dart flying close in front.",
   "defeated": "It lies melted in a sticky splat, eye closed, its two horns toppled with the string loose.",
   "grip": "body"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Adult waist-high bean-shaped teal jelly creature with enormous round cheeks, rusty nails floating in its see-through belly, two thin tentacles, a long brass blowpipe.",
+  "idle": "It rolls a rusty nail between its pursed lips, blowpipe propped upright beside it, watching slyly.",
+  "hurt": "Its huge cheeks burst flat and rusty nails spray out of its mouth in shock.",
+  "torn": "",
+  "debuffed": "Its empty cheeks hang down to the ground while nails dribble from its drooping pipe, miserable.",
+  "cry": "It puffs its cheeks wider than its own body and lifts the pipe high, fierce.",
+  "windup": "It leans far back to the left, cheeks swollen huge, the blowpipe tilted steeply up at its lips.",
+  "attack": "It lunges right, blowing hard through the levelled pipe, a bunch of nails just leaving the end.",
+  "defeated": "It lies as a flat, saggy teal skin beside its bent brass pipe, eyes shut.",
+  "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Undead creature, a man-high column of clear violet slime with a yellowed skeleton upright inside, bony arms poking out, ragged moss green hood, yew longbow.",
+  "idle": "It holds an arrow ready on the lowered longbow, its skull lolling sideways in the slime.",
+  "hurt": "Its skull pops loose to the left on a long strand of slime, jaw hanging open.",
+  "torn": "the moss green hood ripped off the skull, the leather quiver split open",
+  "debuffed": "Its bones float jumbled inside the sagging slime, the bow arm sinking limply to the ground.",
+  "cry": "It shakes its whole skeleton with bony arms flung up, jaw gaping wide.",
+  "windup": "The slime column bends far back to the left, longbow upright, the arrow drawn to its jaw.",
+  "attack": "The slime column topples to the right behind its longbow, a dripping arrow just leaving the string.",
+  "defeated": "Its skull and loose bones lie in a low violet puddle, the longbow sunk among them.",
+  "grip": "both hands"
  },
  {
   "id": "shooter-elite-a",
@@ -416,6 +546,32 @@
   "grip": "body"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Adult man-high ape-shaped creature of wet olive brown mud, very long arms, sloping back shaggy with duckweed, grey stones studding its shoulders.",
+  "idle": "It sits hunched and thumps a big bog stone into its open palm, glaring.",
+  "hurt": "Its muddy face splashes out sideways to the left as its bog stone drops behind it.",
+  "torn": "",
+  "debuffed": "It sags forward, dazed, its long arms melting into mud puddles around two bog stones.",
+  "cry": "It rears up and cracks two bog stones together over its head, bellowing.",
+  "windup": "It rears back to the left, one long arm stretched behind it, holding a bog stone high.",
+  "attack": "It throws itself to the right, long arm flung out straight, the bog stone just leaving its hand.",
+  "defeated": "It lies slumped as a low mud mound over a small pile of bog stones, eyes closed.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Adult chest-high lopsided amber jelly creature, a mound bristling with a dozen old javelins at all angles, dark russet core, three small eyes, two ropy tentacles.",
+  "idle": "It touches the javelins stuck in its back one by one with a ropy tentacle, scowling.",
+  "hurt": "Its right side caves in deeply and the javelins there snap in half, all three eyes squeezed shut.",
+  "torn": "several javelin shafts snapped in half, broken ends flying",
+  "debuffed": "It sags wearily into a low heap, all its javelins drooping limply towards the ground.",
+  "cry": "It stretches up tall and shakes a javelin at the sky in one tentacle, furious.",
+  "windup": "It leans far back to the left, one ropy tentacle coiled behind it with a javelin held high.",
+  "attack": "It stretches far to the right, tentacle whipped out straight, the javelin just leaving its tip.",
+  "defeated": "It lies melted into a flat amber puddle, a few old javelins leaning crookedly out of it.",
+  "grip": "right hand"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "An ox-sized walrus of cloudy teal brine with white salt tusks, fish skeletons inside, and one thick shoulder tentacle holding a barbed iron harpoon on a teal cord.",
   "idle": "It leans on its upright harpoon, whiskers dripping brine, staring grimly to the right.",
@@ -491,6 +647,32 @@
   "windup": "It coils its long neck far back to the left, a glass-blue egg in its beak, glaring.",
   "attack": "It whips its long neck out to the right, the blue egg just leaving its beak.",
   "defeated": "It has melted into a goose-shaped puddle, eyes shut, around one unbroken blue egg.",
+  "grip": "body"
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "Adult barrel-sized lopsided burnt orange jelly creature smeared with soot, round black bombs inside its belly, coiled match cord on its crown, two stumpy tentacles.",
+  "idle": "It hugs a round black bomb close, one tentacle shielding the cord on its crown, grinning wickedly.",
+  "hurt": "Its belly squashes in from the right, the bombs inside knocking together, its eyes popping wide.",
+  "torn": "the match cord on its crown snapped, loose ends flying",
+  "debuffed": "It slumps glumly, the cord hanging limp over its face, the bombs sunk to its bottom.",
+  "cry": "It bounces up, waving a long burning fuse in each raised tentacle, cackling.",
+  "windup": "It squashes back to the left, a round bomb balanced on its crown, eyes narrowed.",
+  "attack": "It springs far out to the right, butting the round bomb off its crown, wildly gleeful.",
+  "defeated": "It lies splattered flat on the ground, dazed, with round black bombs rolled around it.",
+  "grip": "body"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Adult sheep-sized low sagging teal jelly creature, blistered back pitted with open crater vents, purple toadstools and mustard yellow gas inside, small bloodshot eyes.",
+  "idle": "It squats low and heavy, purple toadstools turning slowly in its belly, glowering through half-shut eyes.",
+  "hurt": "It buckles to the left and coughs whole purple toadstools out of its wide-open mouth.",
+  "torn": "",
+  "debuffed": "It is swollen round as a ball, toadstools jammed in every vent on its back, queasy.",
+  "cry": "It arches its back high and puffs mustard yellow rings from its vents, sneering.",
+  "windup": "It swells up tall and leans back to the left, the vents on its back stretched wide open.",
+  "attack": "It slams itself flat and stretches to the right, mustard yellow gas jetting forward from its back vents.",
+  "defeated": "It lies as an empty, wrinkled teal skin with purple toadstools scattered over it.",
   "grip": "body"
  },
  {
@@ -572,6 +754,32 @@
   "grip": "body"
  },
  {
+  "id": "artillerist-normal-c",
+  "who": "Adult towering steep cone-shaped creature of brown mud under a cracked ochre crust, orange glow in the cracks, open crater on top, two glowing slit eyes.",
+  "idle": "It sits broad and still, fat mud bubbles swelling in its crater, its slit eyes smouldering.",
+  "hurt": "It lurches to the left as its crater rim breaks away and mud slops down one side.",
+  "torn": "a big piece of the crater rim, slabs of ochre crust",
+  "debuffed": "It leans crookedly, dried out and pale, a hard lump of mud plugging its crater.",
+  "cry": "It swells wide and strains upward, glowing cracks splitting open down its slopes, enraged.",
+  "windup": "It squashes down and leans back to the left, its crater bulging with mud, eyes narrowed.",
+  "attack": "It stretches tall and heaves to the right, a thick gout of mud bursting up from its crater.",
+  "defeated": "It lies caved in as a low broken ring of mud and crust, its eyes gone dark.",
+  "grip": "body"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Adult ox-sized beetle-shaped creature of glossy rose jelly, six stout dripping legs, swollen see-through rear raised high with white froth inside, maroon core, short feelers.",
+  "idle": "It taps one front foot impatiently, its swollen rear raised high behind it, glaring.",
+  "hurt": "It tips over onto its back, six legs kicking, white froth squirting from its rear nozzle.",
+  "torn": "one wing case cracked, its broken half flying off",
+  "debuffed": "Its six legs splay out flat and its rear droops to the ground, dripping weakly.",
+  "cry": "It rears up and throws both wing cases wide open, shrieking with rage.",
+  "windup": "It crouches low to the left, rear turned right, nozzle tucked down, glaring back over its shoulder.",
+  "attack": "It thrusts its rear up to the right, blasting white spray, glaring back over its shoulder.",
+  "defeated": "Two empty beetle shell halves lie on a low, flat puddle of rose slime.",
+  "grip": "body"
+ },
+ {
   "id": "artillerist-elite-a",
   "who": "A horse-long violet slime slug with a frilled plum hem and short knobbed eyestalks, a see-through blister of yellow acid on its back, taller than a man.",
   "idle": "It creeps along slowly, carefully balancing the huge wobbling blister on its back, eyestalks trembling.",
@@ -650,6 +858,32 @@
   "grip": "right hand"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "A flat, cart-wide, ankle-deep pool of glossy indigo ooze, pale gold rings across it, lost brown boots stuck upright, two milky bubble eyes.",
+  "idle": "It lazily passes a lost boot around on its slow gold ripples, watching it sleepily.",
+  "hurt": "It splashes up in a tall crown of ooze, lost boots flung loose, eyes wide.",
+  "torn": "",
+  "debuffed": "It has shrunk to a small dull puddle around its tilting boots, eyes half shut.",
+  "cry": "It swirls its gold ripples into a deep whirlpool, the boots circling around its eager eyes.",
+  "windup": "It heaps itself up on the left into one tall curling wave, eyes glaring right.",
+  "attack": "It rolls one great gold-edged wave far out along the ground to the right, eyes glaring.",
+  "defeated": "It lies dried to a thin cracked indigo film around a few empty, toppled boots.",
+  "grip": "body"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "A chest-high lumpy heap of teal jelly, dozens of mismatched ivory eyeballs with sunflower yellow irises drifting all through it, big and small.",
+  "idle": "It slumps at ease, its eyes drifting about while the biggest few stare steadily right.",
+  "hurt": "It caves in around a deep dent on its right side, all its eyes squeezed shut.",
+  "torn": "",
+  "debuffed": "It sags lopsided, its eyes wandering in different directions under heavy, drooping lids.",
+  "cry": "It stretches up tall and whirls its eyes around itself in one wide ring, staring fiercely.",
+  "windup": "It leans far back to the left, swelling tall, all its eyes crowded together at the top.",
+  "attack": "It lunges far to the right, one heavy yellow beam pouring from all its bulging eyes.",
+  "defeated": "It lies spilled in a flat teal puddle, its closed eyes scattered about like pebbles.",
+  "grip": "body"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A creature: a man-high wheel of clear violet jelly standing on edge, an electric blue spiral turning through it, one blank white eye at the centre, dripping rim.",
   "idle": "It rolls gently back and forth on its edge, its empty eye never blinking.",
@@ -725,6 +959,32 @@
   "windup": "It leaps high to the left, reared back and stretched tall, its belly pushed out, gleeful.",
   "attack": "It belly-flops down to the right, spread wide and flat, a ring of brine splashing up.",
   "defeated": "It lies as a shallow drying puddle rimmed with white salt, seashells stranded, eyes shut.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "A waist-high round ball of ice blue jelly crusted with white frost, arm-long clear ice spines all over, a star-shaped cobalt core, no eyes.",
+  "idle": "It tiptoes in place on its lower ice spines, the longest ones pointing warily right.",
+  "hurt": "It tips over to the left, the ice spines on its right side snapping short.",
+  "torn": "ice spines on its right side snapped to stubs",
+  "debuffed": "It squats low and soggy, its long ice spines dripping and bending limply down.",
+  "cry": "It rears up on its lower spines, clinking the others together as they grow longer.",
+  "windup": "It squeezes into a tight ball leaning left, all its ice spines drawn in and bristling upright.",
+  "attack": "It swells toward the right, long ice spines bursting out all around it, the longest foremost.",
+  "defeated": "It has slumped into a low bald dome of slush among melting, broken ice spines.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "A chest-high violet jelly shaped like a fat candle flame, a great open parchment spellbook floating inside it, gold runes, small lavender eyes.",
+  "idle": "It turns a page of the spellbook inside itself, reading sternly with one eye glancing right.",
+  "hurt": "It buckles to the left as the spellbook slams shut inside it, loose pages swirling.",
+  "torn": "loose pages ripped out of the spellbook",
+  "debuffed": "It droops wearily, the spellbook hanging upside down inside it, its gold runes smearing downward.",
+  "cry": "It stretches up tall, whirling pages and gold letters around inside itself, eyes blazing with purpose.",
+  "windup": "It bends far back to the left, the open spellbook raised high inside it, glaring right.",
+  "attack": "It surges to the right, thrusting the open spellbook forward as gold runes stream from its pages.",
+  "defeated": "It lies melted into a flat violet puddle, the soggy spellbook face down in the middle.",
   "grip": "body"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "body"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "An athletic adult slime woman, clear ice-blue all through, with a high dripping frost-white ponytail, a long frozen blade growing from her right forearm, slushy feet.",
+  "idle": "She snaps an icicle off her skirt hem, her frozen blade resting low, eyeing the right coolly.",
+  "hurt": "She twists sharply aside from the blow, ponytail whipping, icicles snapping off her hem, teeth gritted.",
+  "torn": "bandeau torn at one side, skirt ripped to the hip, icicle hem broken off",
+  "debuffed": "She sways on softening knees, staring in dismay at her forearm blade melted to a stub.",
+  "cry": "She beckons her squad onward with the tip of her raised frozen blade, coolly daring.",
+  "windup": "She coils back to the left on bent legs, her forearm blade drawn back high, eyes narrowed.",
+  "attack": "She thrusts her forearm blade far out to the right in a deep, stretched lunge, coldly focused.",
+  "defeated": "She kneels in a pool of slush, slumped wearily over her snapped ice blade.",
+  "grip": "right hand"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "A boar of glossy lime jelly with massive shoulders, a dripping bristle crest, a dark green core and two upcurved tusks of yellow lightning.",
+  "idle": "It roots at the ground with its tusks, snorting, one angry eye on the right.",
+  "hurt": "Its snout squashes flat into its face, its bristle crest splattering backward to the left.",
+  "torn": "",
+  "debuffed": "It plods unsteadily, snout dragging along the ground, its tusks shrunk to thin flickers.",
+  "cry": "It throws its head up and squeals furiously, a jagged yellow arc joining its tusks.",
+  "windup": "It crouches back to the left on its haunches, head low, snorting with fury.",
+  "attack": "It lunges to the right and gores upward with both tusks, front hooves off the ground.",
+  "defeated": "It lies flopped on its side, half melted, its tusks burnt out and black.",
+  "grip": "body"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "A man-high crane-shaped creature of glossy violet jelly, thin stilt legs, long neck and beak, electric yellow eyes, swept wings edged in yellow lightning.",
   "idle": "It paces on its stilt legs, one foot lifted, wings half open, haughty and watchful.",
@@ -884,6 +1170,32 @@
   "grip": "right hand"
  },
  {
+  "id": "summoner-normal-c",
+  "who": "A waist-high domed beehive of coiled straw filled with amber slime, on a creeping slime foot, dripping honeycomb below, two dark eyes in its doorway.",
+  "idle": "It squats grumpily, peering out of its doorway while a few amber jelly bees circle it.",
+  "hurt": "Its straw coils split open on the right, amber slime and jelly bees spurting out.",
+  "torn": "straw coils split wide open, a piece of honeycomb broken off",
+  "debuffed": "The soggy hive sags to one side, eyes drooping, its jelly bees dropping dizzily around it.",
+  "cry": "It rears up on its slime foot, the straw hive shaking and bulging, eyes furious.",
+  "windup": "The hive tips far back to the left, swollen and bulging, bees crowding its doorway.",
+  "attack": "The hive tips hard to the right, pouring a thick swarm of amber bees from its doorway.",
+  "defeated": "The straw hive lies crushed flat, leaking amber slime, one jelly bee crawling over it.",
+  "grip": "body"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "A man-high tapering spike of dark violet slime like a stalagmite, ringed with limestone crust, hung with folded jelly bats, pink core, no eyes.",
+  "idle": "It looms still and cold, sleeping jelly bats hanging from its sides, one stretching a wing.",
+  "hurt": "Its pointed tip breaks off to the left, half-formed jelly bats tumbling out of the break.",
+  "torn": "pointed tip broken off, limestone rings cracked",
+  "debuffed": "It leans over softly like a wilting spike, wingless jelly bats sliding down its sides.",
+  "cry": "It stands at its tallest, countless bat wings spreading open along both its sides, menacing.",
+  "windup": "It bends far back to the left like a drawn bow, bats clinging tight with wings half open.",
+  "attack": "It whips over to the right, flinging a stream of fanged jelly bats swooping from its tip.",
+  "defeated": "It has melted down to a low violet stump, pink fangs strewn around it.",
+  "grip": "body"
+ },
+ {
   "id": "summoner-elite-a",
   "who": "A muscular adult slime man of clear violet jelly, bare-chested, with a dripping forelock, a tankard and dice floating in his chest, legs pouring into a puddle, and two faceless pale copies.",
   "idle": "He arm-wrestles one of his faceless copies over a mound of slime, cocky and unhurried.",
@@ -959,6 +1271,32 @@
   "windup": "He twists far to the left, the tall jug drawn back high in both hands, playful.",
   "attack": "He swings the jug out to the right at full stretch, teal jelly whipping from its mouth.",
   "defeated": "He lies sprawled in a shallow puddle, one arm over the cracked jug, worn out.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-c",
+  "who": "A knee-high pear-shaped creature of glossy rose jelly, narrow top, plump pearl-white belly, long pursed lips, large sky blue eyes, shimmering blue bubbles.",
+  "idle": "It inspects a big blue bubble swelling on its long pursed lips, very serious.",
+  "hurt": "Its bubble bursts and its narrow top is knocked sideways to the left, eyes squeezed shut.",
+  "torn": "",
+  "debuffed": "Its narrow top flops over limply as it dribbles weak suds from its lips, miserable.",
+  "cry": "It stretches up tall and hoots a deep note through its pursed lips, solemn.",
+  "windup": "It leans far back to the left, cheeks and belly swollen with held breath, lips shut tight.",
+  "attack": "It lunges to the right and sprays a stream of small hard blue bubbles from its lips.",
+  "defeated": "It lies flat as an empty rose skin, one last tiny bubble resting on top.",
+  "grip": "body"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "A man-high, slender creature of lime jelly shaped like an upright skittle, emerald core high in its chest, small bright eyes, two tentacles, scarlet and gold banner on a spear.",
+  "idle": "It stands tall with the banner draped around it like a royal cape, chin up, spear upright.",
+  "hurt": "It bends double around its upright banner spear, wincing, as the cloth rips apart.",
+  "torn": "the scarlet banner cloth split down the middle, its gold fringe torn off",
+  "debuffed": "It sags halfway down its upright spear, tangled in the drooping banner, weary.",
+  "cry": "It waves the banner high overhead with both tentacles, shouting proudly.",
+  "windup": "It leans far back to the left, banner spear drawn back in both tentacles, glaring to the right.",
+  "attack": "It lunges to the right and thrusts the banner spear out full length, cloth streaming behind the point.",
+  "defeated": "It has melted into a low lime puddle, soaking through the crumpled banner on top of it.",
   "grip": "both hands"
  },
  {
@@ -1040,6 +1378,32 @@
   "grip": "body"
  },
  {
+  "id": "witch-shaman-normal-c",
+  "who": "A curvy adult slime woman of clear lime jelly, small bones adrift inside, long dripping hair, feet lost in a puddle, wide drooping black witch hat, goat-skull staff.",
+  "idle": "She leans on her staff and lazily stirs a floating green curse-mark with one finger, wicked and patient.",
+  "hurt": "She reels to the left with her back arched, hat flying off, dress splashing open, gasping.",
+  "torn": "hat knocked off, skirt splashed open to the hip, one shoulder of the dress burst",
+  "debuffed": "She clings to her upright staff with both arms, knees buckling, her hat slid down over her eyes.",
+  "cry": "She sweeps off her hat and a swarm of green curse-marks pours out of it, grinning wickedly.",
+  "windup": "She twists far to the left, staff drawn back high in both hands, glaring right.",
+  "attack": "She swings the staff out to the right, a green curse-mark flying off the goat skull.",
+  "defeated": "She has melted into a lime puddle under her big hat, the goat-skull staff lying beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "A chest-high hunched heap of glossy black tar, eyeless, a dozen thin arms with small hands sprouting all over it, ember red palms.",
+  "idle": "It squats and drums its many fingers on the ground, two red palms slowly grasping at the air.",
+  "hurt": "It throws up all its small hands in fright, tar fingers splattering off to the left.",
+  "torn": "",
+  "debuffed": "It slumps with its arms hanging, palms cold and grey, fingers stuck together in sticky clumps.",
+  "cry": "It raises all its hands high at once, every red palm spread open, frenzied.",
+  "windup": "It heaves back to the left, one long arm drawn back high, red palm open.",
+  "attack": "It throws itself to the right, slapping that one red palm out at full stretch.",
+  "defeated": "It lies as a flat patch of tar, its small grey hands resting limply palm up.",
+  "grip": "body"
+ },
+ {
   "id": "witch-shaman-elite-a",
   "who": "A lanky straw scarecrow creature soaked in violet slime, with a sackcloth face, green eyes, burst stitched mouth, twig fingers, crooked black pointed hat, ragged black coat.",
   "idle": "It stoops with its head tilted, a sticky green rune dangling on a slime thread from its lips.",
@@ -1118,6 +1482,32 @@
   "grip": "body"
  },
  {
+  "id": "paladin-normal-c",
+  "who": "A pony-sized, sturdy ram-shaped creature of milk-white slime, thick foam fleece, heavy curled golden horns, pale rose core in its chest, calm golden eyes.",
+  "idle": "It stands square and lowers its heavy golden horns, calmly barring the way.",
+  "hurt": "It braces its legs and takes the blow on its horns, foam fleece bursting off in tufts.",
+  "torn": "big tufts of foam fleece blown off its shoulder and flank, one horn tip chipped",
+  "debuffed": "It stands shorn thin on trembling legs, head dragged down by its heavy horns, tired.",
+  "cry": "It stamps one front hoof and bleats, its foam fleece swelling up into a huge round cloud.",
+  "windup": "It rears up and back to the left on its hind legs, horns tucked down, ready to charge.",
+  "attack": "It rams to the right with its golden horns, neck low, whole body stretched out behind them.",
+  "defeated": "Its golden horns rest in a small pool of milk-white slime, eyes closed.",
+  "grip": "body"
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "A man-high creature of violet jelly with sloping shoulders, two thick arms, white-hot core, steady white eyes, white and gold altar cloth as a tabard, gold sunburst mace.",
+  "idle": "It polishes its upright sunburst mace with a corner of its altar cloth, grave and watchful.",
+  "hurt": "It hunches over and shields its core with one thick arm as its altar cloth tears away.",
+  "torn": "the altar cloth ripped in half down its front, the gold fringe torn off",
+  "debuffed": "It leans heavily on its mace like a crutch, staring gloomily at its dull, dripping palm.",
+  "cry": "It presses its golden palm to its heart and lifts its mace high, solemn and resolute.",
+  "windup": "It leans back to the left, the sunburst mace raised high behind its shoulder, frowning to the right.",
+  "attack": "It lunges to the right and clubs the sunburst mace down at full reach, frowning fiercely.",
+  "defeated": "It lies as a low violet mound under its spread altar cloth, the mace resting on top.",
+  "grip": "right hand"
+ },
+ {
   "id": "paladin-elite-a",
   "who": "A massive warhorse of glossy rose jelly with a crimson core, dripping mane and tail, in polished steel horse armour with a spiked faceplate and torn white cloth skirts.",
   "idle": "The jelly warhorse stands side-on like a wall, head high and steady, its dripping tail swishing.",
@@ -1193,6 +1583,32 @@
   "windup": "It squashes back to the left, its belly sucked in deep around one clenched jelly fist.",
   "attack": "It springs to the right, one giant jelly fist shooting far out of its belly, furious.",
   "defeated": "It lies flat as a teal pancake, dizzy-eyed, the red headband loose on top.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "A chest-high rearing hare-shaped creature of glossy caramel amber jelly, long dripping ears, powerful haunches, cream belly, dark amber core, two hard round forepaws.",
+  "idle": "It sits up on its haunches and wrings out one long ear between its forepaws, glaring sideways.",
+  "hurt": "Its head snaps to the left, long ears whipping, amber drops flying, forepaws still up to box.",
+  "torn": "",
+  "debuffed": "It sways on its haunches, ears flopped over its eyes, its mushy forepaws dripping to the ground.",
+  "cry": "It rears up tall and drums both forepaws on its puffed-out chest, fierce.",
+  "windup": "It coils back to the left on its haunches, one hard forepaw cocked behind its head, glaring.",
+  "attack": "It springs to the right off its hind feet and jabs that hard forepaw straight out.",
+  "defeated": "It lies flat on its back, ears spread limp, its long feet melting into a puddle.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "A powerful, thick-bodied adult slime woman of clear violet jelly, mighty thighs, strong jaw, thick dripping braid, dark plum chest wrap, white loincloth, twisted white rope belt.",
+  "idle": "She stands wide like a wrestler and presses a fist-shaped dent out of her midriff, staring coolly.",
+  "hurt": "She skids back to the left in a low wrestler's crouch, shoulder deeply dented, teeth gritted.",
+  "torn": "chest wrap frayed but still covering her bust, loincloth torn short, one rope end snapped",
+  "debuffed": "She sags forward over her thighs, her heavy palms dripping down to the ground, exhausted.",
+  "cry": "She claps her heavy palms together high above her head, roaring, her braid swinging.",
+  "windup": "She sinks back to the left on bent legs, both heavy palms drawn back beside her ribs.",
+  "attack": "She drives forward to the right and shoves both heavy palms straight out, braid flying behind her.",
+  "defeated": "She slumps on her knees, head hanging, her palms melted flat on the ground.",
   "grip": "body"
  },
  {

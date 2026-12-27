@@ -1,28 +1,19 @@
 {
  "pilot": {
   "ids": [
-   "plants-area-damage-wizard-normal-b",
-   "golems-witch-shaman-elite-a",
-   "slimes-monk-elite-b",
-   "soldiers-shooter-normal-b",
-   "cultists-summoner-elite-a",
-   "skeletons-shooter-boss-b",
-   "gargoyles-balanced-fighter-boss-a",
-   "vampires-balanced-fighter-normal-b",
-   "constructs-monk-boss-b",
-   "spirits-guardian-boss-a",
-   "slavers-shooter-normal-a",
-   "orc-horde-shooter-elite-b",
-   "elven-woods-sniper-normal-a",
-   "dragons-balanced-fighter-elite-a",
-   "bandits-hexer-boss-b",
-   "greenskins-summoner-boss-a",
-   "insects-shooter-normal-b",
-   "wolfkin-tribes-summoner-elite-b",
-   "celestials-area-damage-wizard-boss-a",
-   "zombies-rogue-elite-a"
+   "dragon-throne-guardian-normal-d",
+   "demons-area-damage-wizard-normal-c",
+   "eldritch-artillerist-normal-d",
+   "beasts-alchemist-normal-c",
+   "elven-woods-sniper-normal-a"
   ],
-  "point": 2900,
-  "words": "ok agree with the rest"
+  "point": 2903,
+  "words": "i want to check them with a quick pilot first"
+ },
+ "table": "art-full.json",
+ "reader": "a and b: read in the faction, across all and by the rules (README). c and d: the same readers (more.py), 2026-12-27",
+ "approved": {
+  "point": 2910,
+  "words": "looks good."
  }
 }

@@ -26,6 +26,32 @@
   "grip": "body"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Headless ox-broad monster of layered bone plates over deep purple flesh, forearms like tower shields, a wide sideways gold-glowing maw across its chest.",
+  "idle": "It stands hunched behind its two locked forearm slabs, the chest maw grinding slowly above them.",
+  "hurt": "It twists behind one raised forearm slab as the bone splits in two, chest teeth flying loose.",
+  "torn": "one forearm slab split down the middle, several chest teeth broken off",
+  "debuffed": "It stoops on buckling legs, hugging both forearm slabs tightly over its clenched chest maw.",
+  "cry": "It claps its two huge forearm slabs together in front of it, chest maw gaping in fury.",
+  "windup": "It leans far back to the left, forearm slabs swept behind it, chest maw stretched wide open.",
+  "attack": "It lunges to the right chest first, forearm slabs flung back, the chest maw biting shut.",
+  "defeated": "It lies toppled chest down over its two crossed forearm slabs, a heavy, lifeless heap.",
+  "grip": "body"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Thickset, lopsided adult man-monster, grey flesh melted along one side into a barred iron cell door full of long pallid hands, riveted iron half-mask.",
+  "idle": "He stands hunched behind his cell door, glowering, while long pallid hands feel outward through the bars.",
+  "hurt": "He braces behind his cell door as its bars buckle inward and the pallid hands snatch back.",
+  "torn": "door bars bent and snapped, leather jerkin ripped open, key ring broken off",
+  "debuffed": "He sags sideways from his upright cell door, head drooping, its pallid hands all hanging limp.",
+  "cry": "He turns a big key in his cell door while pallid hands beckon through the bars.",
+  "windup": "He twists away to the left, hauling the cell door back behind him, its pallid hands clawed.",
+  "attack": "He slams the cell door forward to the right with his whole weight, its pallid hands clutching.",
+  "defeated": "He sits slumped against his cell door, chin on chest, pallid hands cradling his head.",
+  "grip": "body"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Crawling wall of fused grey flesh and overlapped iron-rimmed shields, ivory eyes in every gap, helmets along the top, dozens of bent armoured legs beneath.",
   "idle": "It stands braced behind its locked shields, pale eyes peering grimly out of every gap.",
@@ -104,6 +130,32 @@
   "grip": "both hands"
  },
  {
+  "id": "heavyweight-normal-c",
+  "who": "Bloated grey neckless giant man-monster on thick bent legs, both arms melted into one huge oak battering ram studded with green eyes, rusted bucket helm.",
+  "idle": "He stands bowed, the huge ram of his arms hanging low before him, its green eyes roaming.",
+  "hurt": "He reels with his bucket helm knocked askew, the ram jerked upright and splintering along its side.",
+  "torn": "bucket helm dented, mail shirt burst open over the belly, surcoat strips torn away",
+  "debuffed": "He slumps heavily over the grounded ram, knees buckling, all its green eyes rolled up white.",
+  "cry": "He throws back his bucket helm and bellows, heaving the ram upward, its green eyes bulging.",
+  "windup": "He twists far to the left, the huge ram of his arms hauled back high behind him.",
+  "attack": "He sweeps the huge ram round to the right at full reach, his whole bulk swinging behind it.",
+  "defeated": "He lies face down along his fallen ram, a slack grey mound, its green eyes shut.",
+  "grip": "body"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Wagon-sized monstrous cave bear, mangy dark umber fur over humped bone growths, muzzle split into four toothed petals, boulder-sized front paws of knotted bone.",
+  "idle": "It sits hunched and heavy, kneading the ground with its boulder-sized bone paws, split muzzle half open.",
+  "hurt": "It rears and flinches, clutching one cracked bone paw to its chest, the split muzzle clamped shut.",
+  "torn": "one bone paw cracked with chunks breaking off, a back growth snapped",
+  "debuffed": "It sways on all fours with splayed legs, head hanging low, its four jaws dangling open.",
+  "cry": "It rears up and peels its muzzle open into four toothed jaws, roaring in fury.",
+  "windup": "It rears to its full height, leaning back left, both boulder-sized bone paws raised above its head.",
+  "attack": "It crashes down to the right, slamming both boulder-sized bone paws into the ground before it.",
+  "defeated": "It lies sprawled flat on its belly, legs spread wide, four jaws slack on the ground.",
+  "grip": "body"
+ },
+ {
   "id": "heavyweight-elite-a",
   "who": "Faceless towering creature, a bent tower of folded flesh hanging like a monk's robe, empty hood of skin, one colossal overhead tentacle tipped with spiked black bone.",
   "idle": "It stands bowed and silent, slowly dragging its tentacle's bone tip in a circle around itself.",
@@ -179,6 +231,32 @@
   "windup": "It coils back to the left in a deep crouch, both spine daggers held low behind it.",
   "attack": "It springs low to the right, fully stretched, stabbing both spine daggers upward from below.",
   "defeated": "It lies on its back, thin limbs folded over its belly like a dead crab, spines flattened.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "Wiry pallid adult man-monster bent over backwards, belly up on six stick-thin limbs with high knees, head upside down, scattered green eyes, charcoal cloak.",
+  "idle": "He hangs belly-up between high bent limbs, slowly tapping two long stilettos together, staring upside down.",
+  "hurt": "His arched back buckles toward the ground, thin limbs skidding, cloak and dagger belts ripping away.",
+  "torn": "charcoal cloak ripped in half, both dagger belts snapped, hose torn at the thighs",
+  "debuffed": "He creeps belly-up on splayed, trembling limbs, his upside-down head dragging along the ground.",
+  "cry": "He rises high on his thin limbs, belly up, his head twisted right round, hissing.",
+  "windup": "He coils low to the left, belly up, both stilettos drawn back upright beside his arched body.",
+  "attack": "He springs to the right, belly up, stabbing both stilettos forward over his arched belly.",
+  "defeated": "He lies crumpled on his side under his cloak, thin limbs folded, stilettos crossed beside him.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Slender adult woman with dark brown skin, black braids under a ragged magenta hood, a line of gold eyes down her throat, two hooked bronze sickles.",
+  "idle": "She crouches low and barefoot, hooking one sickle through the other, watching sidelong with cold menace.",
+  "hurt": "She spins away from the blow on one bare foot, braids flying, teeth gritted, cape tearing loose.",
+  "torn": "shoulder cape torn off, loincloth ripped shorter, one anklet snapped, chest wraps still holding",
+  "debuffed": "She sways on crossed ankles, head drooping, both sickles dangling from her loose fingers.",
+  "cry": "She slowly draws the blunt back of one sickle across her throat, chin raised, coldly threatening.",
+  "windup": "She coils low to the left, one sickle drawn back high behind her, the other held close.",
+  "attack": "She lunges low to the right, slashing one sickle across at full stretch, the other trailing behind.",
+  "defeated": "She lies face down, braids spilled, one hand still on a sickle hooked in the ground.",
   "grip": "one weapon in each hand"
  },
  {
@@ -260,6 +338,32 @@
   "grip": "right hand"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Broad grey-fleshed man-monster in mercenary dress, whole face a deep spiral of small teeth, wide drooping feathered hat, puffed sleeves full of eyes, wavy greatsword.",
+  "idle": "He holds the wavy greatsword upright at his shoulder, unnaturally still, the eyes in his sleeves peering out.",
+  "hurt": "He buckles sideways around his dented breastplate, one puffed sleeve bursting open around tightly squinting eyes.",
+  "torn": "breastplate dented and hanging loose, one puffed sleeve burst, hose ripped at the thigh",
+  "debuffed": "He stands stooped and swaying, the wavy greatsword sinking crookedly, his spiral of teeth hanging slack.",
+  "cry": "He holds the wavy greatsword straight up before him, his spiral of teeth opening wide.",
+  "windup": "He turns away to the left, the wavy greatsword raised high behind his shoulder in both hands.",
+  "attack": "He strides to the right, cutting the wavy greatsword down and across at full reach, grimly steady.",
+  "defeated": "He lies sprawled on his back, the feathered hat over his face, the greatsword beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Tall, gaunt monster with ridged black hide, three backward-bent legs, one hooked and one bladed ash-white bone arm, head a broken bowl of blue stars.",
+  "idle": "It stands poised on three bent legs, hooked arm held across it, bladed arm cocked high.",
+  "hurt": "It staggers behind its chipped hooked arm, head knocked sideways, small blue stars spilling from the bowl.",
+  "torn": "tip of the hooked arm broken off, a piece of the head's rim shattered",
+  "debuffed": "It totters with its three knees knocked together, both bone arms drooping, its hollow head nearly dark.",
+  "cry": "It tilts its hollow head far back and spreads both bone arms wide, blue stars pouring upward.",
+  "windup": "It leans back to the left, bladed arm raised high behind its head, hooked arm held in front.",
+  "attack": "It lunges to the right, hacking its bladed arm down at full reach past the tucked hooked arm.",
+  "defeated": "It lies collapsed over its three folded legs, bone arms limp, its hollow head dark and empty.",
+  "grip": "body"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Monstrous man: one pair of long booted legs forking at the waist into two gaunt grey torsos, each with half a face, a bone-bladed arm and a whipping feeler.",
   "idle": "One torso stands on guard with its bone blade raised while the other sleeps against it.",
@@ -335,6 +439,32 @@
   "windup": "He kneels and leans back to the left, the loaded bone crossbow raised high on both arms.",
   "attack": "He leans hard to the right, crossbow thrust out level, a long bone needle just leaving it.",
   "defeated": "He lies curled up around his crossbow, his great ear pressed to the ground.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-c",
+  "who": "Pot-bellied plum-black dragonfish creature on long forearms, thick coiling neck, jutting underjaw with one sword-long glassy fang, round red cheek lamps, grey oilskin cape.",
+  "idle": "It crouches with its neck coiled, slowly working a long glassy fang loose with its tongue.",
+  "hurt": "It twists its long neck away in pain as one red cheek lamp bursts.",
+  "torn": "oilskin cape split down the back, silver fang chain snapped, forearm wrappings torn loose",
+  "debuffed": "Its long neck droops almost to the ground, one cheek lamp dark, the other dim.",
+  "cry": "It rears its neck up tall, both red cheek lamps blazing, long fangs bared wide.",
+  "windup": "It coils its long neck far back to the left, the sword-long fang pointing up from its jaw.",
+  "attack": "It whips its neck out to the right, the sword-long fang flying just ahead of its gaping jaw.",
+  "defeated": "It lies slumped over its belly, long neck limp on the ground, jaw open, lamps dark.",
+  "grip": "body"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Lean adult man, a hooded cult marksman in a ragged moss-grey coat, one eye swollen fist-large and glowing gold, with a very long spiral-carved flintlock musket.",
+  "idle": "He kneels behind his very long upright musket, his huge gold eye watching patiently past the barrel.",
+  "hurt": "He spins half around, clutching his musket to his chest as his powder horn bursts open.",
+  "torn": "moss-grey coat ripped off one shoulder, linen shirt in shreds, powder horn burst",
+  "debuffed": "He stoops and rubs his clouded gold eye with his fist, the long musket trailing behind him.",
+  "cry": "He throws back his hood and leans forward, baring his huge gold eye in a mad stare.",
+  "windup": "On one knee, he leans back to the left, the long musket held upright against his shoulder.",
+  "attack": "On one knee, he leans hard into the shot, the very long musket levelled straight to the right.",
+  "defeated": "He lies curled on his back, hood fallen over his eye, the musket across him, powder spilled.",
   "grip": "both hands"
  },
  {
@@ -416,6 +546,32 @@
   "grip": "body"
  },
  {
+  "id": "shooter-normal-c",
+  "who": "Lanky bow-legged changed man with four long arms, a shortbow in each pair, head cleft into two narrow one-eyed halves, split kettle hat, faded-red padded coat.",
+  "idle": "He keeps one shortbow drawn and aimed while his other two hands calmly nock the second.",
+  "hurt": "He buckles sideways, four arms flung out in every direction, as his split hat flies apart.",
+  "torn": "kettle hat in two flying halves, padded coat ripped open, one bowstring snapped",
+  "debuffed": "He sways with his split head lolling two ways, both bows hanging low, arrows sliding from his quivers.",
+  "cry": "He raises both shortbows high and wide, the two halves of his head howling apart.",
+  "windup": "He leans far back to the left, all four arms hauling both shortbows to full draw, aimed high.",
+  "attack": "He lunges to the right, both shortbows thrust out, two arrows just leaving the loosened strings.",
+  "defeated": "He lies crumpled on his side, four limp arms tangled among his bows and spilled arrows.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Low, long, headless liver-purple crawling creature on dozens of finger-like legs, its back crowded with dull-pink flesh chimneys glowing acid yellow inside and holding black thorns.",
+  "idle": "It creeps low on rippling finger-like legs, black thorns peeping out of its upright flesh chimneys.",
+  "hurt": "Its body buckles in the middle, one flesh chimney caving in, its legs clenching in pain.",
+  "torn": "leather straps snapped, rusted buckles flying off, thorns broken",
+  "debuffed": "It sags on splayed legs, its chimneys flopped over and dribbling soft, bent thorns.",
+  "cry": "It rears its front half upright, shaking its rattling buckles, every chimney gaping and glaring acid yellow.",
+  "windup": "It hunches its back into a high arch to the left, chimneys squeezed shut around their black thorns.",
+  "attack": "It heaves its whole back over to the right, long black thorns bursting from its gaping chimneys.",
+  "defeated": "It lies sunk flat, finger-like legs curled inward, its chimneys limp, dark and empty.",
+  "grip": "body"
+ },
+ {
   "id": "shooter-elite-a",
   "who": "Floating creature of three crooked interlocking rings of liver-dark flesh and bone, crowded with yellow eyes and lipless toothy mouths, around an empty black centre.",
   "idle": "It hangs in midair, rings slowly turning, its mouths whispering one to the next, every eye staring outward.",
@@ -491,6 +647,32 @@
   "windup": "It twists far to the left, wrenching a spiked shell off its own shoulder, teeth bared.",
   "attack": "It whips its long arm out sidearm to the right, the spiked shell flying just past its fingers.",
   "defeated": "It lies collapsed beneath its shell-covered back like a low mound, the torn net draped over it.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-c",
+  "who": "Burly storm-blue changed raider man, one arm whip-long with five elbows, smooth bone cap covering his eyes, braided beard, wolf pelt, bearded throwing axes.",
+  "idle": "He stands hunched and brooding, his whip-long arm wound loosely around an upright bearded axe.",
+  "hurt": "He doubles over the blow, bellowing, his whip-long arm flailing overhead as his bone cap cracks.",
+  "torn": "wolf pelt torn away, mail shirt ripped open across the chest, axe baldric snapped",
+  "debuffed": "He trudges bent over, his whip-long arm trailing slack behind him like dropped rope.",
+  "cry": "He beats the flat of an axe against his bone cap, bellowing with his beard thrown up.",
+  "windup": "He twists far back to the left, his whip-long arm coiled high behind him, gripping a bearded axe.",
+  "attack": "He hurls himself to the right, his many-elbowed arm cracked out straight, the axe just leaving his fingers.",
+  "defeated": "He lies face down in a heap, his long arm looped around his scattered axes.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Tall stooping indigo fish creature with a spear-long bill, ragged sail crest from brow to tail, corded arms, turtle-shell breastplate, twisted narwhal-tusk javelins.",
+  "idle": "It stands heron-still on one leg, haughty, a twisted tusk javelin held upright beside it.",
+  "hurt": "It arches backward, long bill flung skyward in a shriek, as its turtle-shell breastplate shatters.",
+  "torn": "turtle-shell breastplate shattered, sealskin kilt ripped up one side, sail crest torn",
+  "debuffed": "It stoops wearily, long bill sunk to its chest, sail crest limp, javelins slipping from its sling.",
+  "cry": "It snaps its sail crest wide open and lifts its long bill, gaping in fury.",
+  "windup": "It rears up tall and leans back to the left, a tusk javelin raised high behind its crest.",
+  "attack": "It stabs its whole body down to the right, the tusk javelin just leaving its outstretched hand.",
+  "defeated": "It lies crumpled beneath its folded sail crest, bill on the ground, tusk javelins spilled around it.",
   "grip": "right hand"
  },
  {
@@ -572,6 +754,32 @@
   "grip": "body"
  },
  {
+  "id": "artillerist-normal-c",
+  "who": "Cart-sized mound of powder-blackened flesh melted around a great bronze cannon, crawling on a dozen strong arms, four blurred human faces behind the breech, crushed tricorne hat.",
+  "idle": "It squats on its many arms, several hands tenderly stroking and swabbing its raised bronze cannon.",
+  "hurt": "It tips over on buckling arms, its cannon knocked askew, all four faces wincing together.",
+  "torn": "brown coat shreds ripped away, bandoliers snapped, tricorne hat knocked loose",
+  "debuffed": "It sags on trembling arms, its cannon drooping to the ground, four faces sliding down its side.",
+  "cry": "It rears up with its cannon high, four faces bawling and many hands pointing to the right.",
+  "windup": "It crouches back to the left on bent arms, hugging its bronze cannon tipped steeply upward.",
+  "attack": "It braces on straining arms, cannon levelled to the right, an iron ball just leaving the muzzle.",
+  "defeated": "It lies melted into a low puddle of flesh and coats, limp hands around the fallen cannon.",
+  "grip": "body"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Wagon-sized floating eyeless bladder creature of slack jaundice-yellow skin with bruise-purple veins, green acid sloshing inside, puckered spouts below, long ragged feelers holding a bent weathervane.",
+  "idle": "It hangs in the air, feelers trailing slowly, green acid beading at its puckered spouts.",
+  "hurt": "Its bladder caves in deeply from the right, its feelers all flung out to the left.",
+  "torn": "clumps of roof thatch shaken loose, weathervane snapped, feelers frayed",
+  "debuffed": "It sinks low, half deflated and wrinkled, its limp feelers dragging the weathervane along the ground.",
+  "cry": "It swells up taut and round, every spout gaping in a wail, feelers spread wide.",
+  "windup": "It draws itself up high and leans left, swollen with acid, its spouts squeezed shut.",
+  "attack": "It lurches to the right, folds clenched tight, green acid pouring down from every open spout.",
+  "defeated": "It lies burst and empty, a flat heap of wrinkled skin draped over the bent weathervane.",
+  "grip": "body"
+ },
+ {
   "id": "artillerist-elite-a",
   "who": "A squat, toad-backed fish creature, kelp-green and barnacled, with an eyeless crested head, a swollen throat sack and mouth feelers wrapped around a conch bigger than its body.",
   "idle": "It hunches over the huge conch, its eyeless head pressed to the opening, listening, perfectly still.",
@@ -650,6 +858,32 @@
   "grip": "both hands"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Mature Eastern man, lean cult censer-bearer, shaved head, thick beard of slow grey feelers, tattered saffron robe off one shoulder, silver censer on a long chain.",
+  "idle": "He stands in a grave trance, the censer hanging low on its chain beside his bare feet.",
+  "hurt": "He twists away from the blow, the censer tipping on its chain and spilling its coals.",
+  "torn": "saffron robe ripped down to the hips, prayer cords snapped, one sandal lost",
+  "debuffed": "He stoops wearily under his own chain, looped heavy over his neck, the censer dragging on the ground.",
+  "cry": "He chants solemnly with the censer held up in both hands before his brow.",
+  "windup": "He leans far back to the left, the censer hauled up high behind him on its chain.",
+  "attack": "He lunges right and heaves the censer forward on its taut chain, grave and merciless.",
+  "defeated": "He lies curled on his side around the tipped censer, eyes closed, the chain slack over him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Towering dove-grey creature, narrow body wrapped in cowl-like skin folds, no face, very long swaying neck lined with lipless plum mouths glowing turquoise inside.",
+  "idle": "It sways its long neck in a slow curve, some mouths humming open, the others closed.",
+  "hurt": "Its long neck kinks double from the blow, the mouths gaping crookedly in pain.",
+  "torn": "",
+  "debuffed": "It stands swaying weakly, its neck sagging in a low loop, every mouth hanging slack.",
+  "cry": "It stretches its neck straight up to full height, every mouth wide open and droning.",
+  "windup": "It coils its long neck high and back to the left, all its mouths pressed tightly shut.",
+  "attack": "It bows its long neck far out to the right, every mouth stretched wide open.",
+  "defeated": "It lies collapsed in its own skin folds, the neck in slack curves, every mouth closed.",
+  "grip": "body"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Gaunt, stooped bearded man in a ragged open purple robe, a column of small eyes up his brow, inky feelers for left fingers, floating open book.",
   "idle": "He feeds a strip of parchment to his floating book, whispering to it feverishly.",
@@ -725,6 +959,32 @@
   "windup": "It arches back to the left, belly swollen full, head thrown high and mouth clamped shut.",
   "attack": "It heaves forward to the right, spewing a cloud of blue lights from its gaping mouth.",
   "defeated": "It lies deflated on the ground, an empty clear skin sagging over its black bones.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Charred black, straight-backed male war mage, skull open above the jaw into a jagged bone crown holding seven small gold stars, scorched midnight-blue robe, broken breastplate.",
+  "idle": "He stands rigid, watching one small gold star hover above his cracked, open palm.",
+  "hurt": "His head snaps sideways from the blow, small gold stars knocked tumbling out of his jagged crown.",
+  "torn": "robe torn open to the waist, breastplate half broken off, spell scrolls ripped away",
+  "debuffed": "He staggers with bent knees, holding his cracked crown together with both gauntlets.",
+  "cry": "He holds a spell scroll up into his burning crown to light it, jaw clenched in fury.",
+  "windup": "He arches far back to the left, his crown of gold stars thrown back behind him, jaw clenched.",
+  "attack": "He whips his jagged crown forward to the right, hurling a spray of small gold stars from it.",
+  "defeated": "He lies crumpled face down in his burnt robe, seven dull black stars scattered close around him.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Mottled brown ray creature standing upright, wide flat disc head merging into huge mantle fins, tiny top-set eyes, toothed slit mouth, green copper rings along the fins.",
+  "idle": "It stands wrapped in its huge fins like a cloak, its tiny eyes staring coldly over the edge.",
+  "hurt": "It buckles sideways behind one raised fin as the edge rips and copper rings fly loose.",
+  "torn": "copper fin rings ripped out, wrist wire unwound, loincloth torn short at one hip",
+  "debuffed": "It trudges hunched and weary, both huge fins dragging limp along the ground like wet sails.",
+  "cry": "It raises both huge fins straight up over its head and rattles their copper rings, mouth gaping.",
+  "windup": "It leans far back to the left, both huge fins swept up high behind it, staring coldly right.",
+  "attack": "It lunges far to the right, clapping both huge fins together in front of it, mouth gaping.",
+  "defeated": "It lies flat on its belly, fins spread limp on the ground, its tiny eyes shut.",
   "grip": "body"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "body"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Curvy adult Northern woman, cult war-priestess, copper-red hair spilling from a ragged teal hood, third eye on her brow, black staff topped with a living eye.",
+  "idle": "She stands motionless with her eyes closed, while the living eye on her upright staff keeps watch.",
+  "hurt": "She doubles over around her staff, wincing, the living eye on its top squeezed shut.",
+  "torn": "robe ripped open along both thighs, one sleeve gone, bone girdle cracked apart",
+  "debuffed": "She sways on her feet, one hand covering her third eye, her staff drooping toward the ground.",
+  "cry": "She thrusts the staff high overhead, its living eye bulging wide open, and shouts a stern command.",
+  "windup": "She twists back to the left, the staff raised high behind her head in both hands.",
+  "attack": "She lunges right and whips the staff down level, its living eye glaring straight ahead.",
+  "defeated": "She lies face down over her fallen staff, its living eye staring blankly at nothing.",
+  "grip": "both hands"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Massive ash-grey kneeling giant, smooth egg-blank head without a face, round hole clean through the chest rimmed with black bone, cracked black stone collar, snapped chain.",
+  "idle": "It kneels upright and utterly still, its huge hands cupped around the hole in its chest.",
+  "hurt": "It rocks back on its knees, clutching its chest as black bone crumbles from the hole's rim.",
+  "torn": "black stone collar split in two, chest rim broken, chain snapped short",
+  "debuffed": "It slumps on its knees over one planted fist, its blank head hanging heavily.",
+  "cry": "It kneels with both arms spread wide and its blank face lifted to the sky, chest thrust open.",
+  "windup": "It kneels leaning far back to the left, shoulders hunched around the hole, both arms drawn back.",
+  "attack": "It heaves its holed chest forward to the right, still kneeling, both arms flung out behind it.",
+  "defeated": "It lies folded forward over its knees, blank head on the ground, arms limp, the hole empty.",
+  "grip": "body"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Fish-like monster, tall and crook-necked, with a swollen glass-clear skull, two green tube eyes inside it, withered webbed arms, a stiff silver collar and a long rotted robe.",
   "idle": "It stands eerily still, arms hanging, its eyes rolled up at cold lights circling inside its skull.",
@@ -881,6 +1167,32 @@
   "windup": "It coils back to the left on its tail, both claws hooked into its tightly closed ribs.",
   "attack": "It lunges to the right, tearing its ribs wide open, three long-fanged ghostly fish pouring out.",
   "defeated": "It lies curled on its side, tangled in its own net, its ribs hanging open, dark and empty.",
+  "grip": "body"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Dull silver fish creature, ribbon-thin neck looping high above narrow shoulders, ragged red mane fin, drooping toothy mouth, tall shell mitre, crimson stole, wide silver basin.",
+  "idle": "It cradles the wide basin level against its chest, one toothed black worm rearing out of it.",
+  "hurt": "Its long neck whips sideways from the blow, black water slopping out of the tilting basin.",
+  "torn": "shell mitre split in half, crimson stole ripped away, pearl ropes broken",
+  "debuffed": "It stands stooped and joyless, its long neck drooping until its face hangs in the basin.",
+  "cry": "It lifts the basin high overhead in grim reverence, toothed black worms rearing over the rim.",
+  "windup": "It twists away to the left, the full basin drawn back high beside its shoulder.",
+  "attack": "It sweeps the basin out to the right, slinging giant toothed black worms close in front of it.",
+  "defeated": "It lies with its long neck coiled around the upturned basin, two black worms limp beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Thin, sickly-white male conjurer, long hairless head with skin grown over the eye sockets, high-collared purple robe, purple feelers from wide sleeves tethering fanged orange eyeballs.",
+  "idle": "He stands with his blind head bowed, fanged eyeballs floating around his collar and staring outward for him.",
+  "hurt": "He reels, clutching at a snapped feeler as its fanged eyeball tumbles away from him.",
+  "torn": "robe torn open down the chest, one wide sleeve shredded, lead tablets broken off",
+  "debuffed": "He stands hunched and lost, groping blindly, his eyeballs sagging to the ground on slack feelers.",
+  "cry": "He raises both wide sleeves and mutters fiercely, the swollen eyeballs above him baring their fangs.",
+  "windup": "He coils back to the left, one wide sleeve drawn high behind him, bunched with fanged eyeballs.",
+  "attack": "He lunges right, casting the same sleeve forward, fanged eyeballs streaming out on taut feelers.",
+  "defeated": "He lies crumpled on his side in his robe, shrunken eyeballs strewn close around his empty-looking sleeves.",
   "grip": "body"
  },
  {
@@ -962,6 +1274,32 @@
   "grip": "both hands"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Sturdy, stooped old adult man, waxen face melted long down to his chest, one pale gold eye, fingers rooted into a tall banner of living skin.",
+  "idle": "He murmurs mournfully from his small prayer book, the skin banner standing tall beside him.",
+  "hurt": "He doubles over the banner pole, wailing, as the banner of skin shrivels into creases.",
+  "torn": "tabard ripped open down the front, stole torn in half, mail coif split",
+  "debuffed": "He trudges bent double, the limp skin banner sagging over his shoulders like a heavy blanket.",
+  "cry": "He lifts the banner high and chants, long jaw hanging, its skin stretched taut.",
+  "windup": "He leans far back to the left, heaving the upright banner high with both hands.",
+  "attack": "He lunges right and slams the foot of the banner pole into the ground, chanting grimly.",
+  "defeated": "He lies folded over his prayer book, the shrivelled skin banner crumpled across his back.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Leaning, man-high column of ribbed dusky-rose flesh, no face or limbs, thick crown of long bone-white feelers around a dark teal mouth, trailing wet membrane skirt.",
+  "idle": "It glides upright, its long feelers slowly combing the empty air as if searching.",
+  "hurt": "Its column buckles in deep creases as all the feelers clamp shut into a tight bud.",
+  "torn": "membrane skirt ripped into ribbons, one long strip torn loose",
+  "debuffed": "Its column leans wearily, all the feelers hanging down limp like wet hair.",
+  "cry": "It stretches tall and throws its whole crown of feelers wide open around the gaping mouth.",
+  "windup": "Its column bends far back to the left, all the feelers swept up and behind it.",
+  "attack": "Its column whips over to the right, all the feelers streaming forward at full stretch.",
+  "defeated": "The column lies toppled and slack on the ground, its colourless feelers fanned out limply.",
+  "grip": "body"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Creature half gaunt pallid body, half tall warped wooden loom, twelve thin arms fanned around it, bowed head sealed in skin, eyes down the breastbone, sea-green woven membrane.",
   "idle": "It stands bowed and still, plucking the threads of its stretched membrane one by one, feeling for tremors.",
@@ -1038,6 +1376,32 @@
   "attack": "She lunges low to the right, whipping the bone rattle down at full reach, jaws wide open.",
   "defeated": "She lies toppled over her own hump, limply clutching a rattle with no teeth left.",
   "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Crooked, adult old woman, arm-long neck bent in three places, matted grey hair, leathery brown face with stacked double eyes, straw poppets hanging from her belt.",
+  "idle": "She winds a long strand of her own hair tightly around a straw poppet, gloating.",
+  "hurt": "Her long neck whips backward, shrieking, as the straw poppets burst apart at her belt.",
+  "torn": "shawl torn off one shoulder, skirts ripped to the thigh, belt of poppets snapped",
+  "debuffed": "She stoops wearily, her crooked neck drooping to her knees, a charred poppet dangling from her hand.",
+  "cry": "She curls her long neck around a raised straw poppet and hisses spitefully into its ear.",
+  "windup": "She leans far back to the left, a straw poppet raised high behind her head.",
+  "attack": "She lunges right, arm flung out, the straw poppet flying just beyond her fingers, hissing.",
+  "defeated": "She lies collapsed in a heap of skirts and shawl, one straw poppet sitting upright on top.",
+  "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Muddy violet adult fish-creature, squat and bare-bellied, huge domed cuttlefish head, cluster of short arms for a mouth, wavy-slit pupils, amber signs on its skin.",
+  "idle": "It squats perfectly still, face arms slowly curling, faint amber signs drifting across its belly.",
+  "hurt": "It cringes behind its raised arms, skin blanched white, face arms splayed in shock.",
+  "torn": "cuttlebone strings snapped and scattering, sealskin mantle ripped away, kelp fringe half torn off",
+  "debuffed": "It sways on bent legs, skin blotched and muddy, its face arms dangling limp.",
+  "cry": "It rears up with arms and face arms spread wide, black skin covered in amber signs.",
+  "windup": "It curls backward to the left, belly sucked in, both arms wrapped tightly over it.",
+  "attack": "It throws both arms wide and thrusts its belly far right, one big amber sign on it.",
+  "defeated": "It lies sprawled flat on its mantle, ash-pale and blank-skinned, face arms spilled loosely.",
+  "grip": "body"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -1118,6 +1482,32 @@
   "grip": "both hands"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Spare, stooped, slate-grey adult man with a hooked bone beak for a face, one forearm grown into a branching bony perch, carrying an eyeless four-winged hawk.",
+  "idle": "He strokes the blind head of the hawk on his perch arm with a single feather.",
+  "hurt": "He twists away, beak agape, his perch arm splintering as the hawk flaps against its tethers.",
+  "torn": "feathered cape ripped away, tunic torn open across the chest, hose split at the thigh",
+  "debuffed": "He stoops wearily, the hawk slumped against his neck, its scarlet tethers trailing on the ground.",
+  "cry": "He shakes his perch arm high, screeching, as the hawk snaps all four wings open.",
+  "windup": "He leans far back to the left, perch arm raised high, the hawk crouching on it.",
+  "attack": "He lunges right, perch arm flung out, the hawk diving talons first just beyond it.",
+  "defeated": "He lies face down, the hawk still perched on his one upraised bony arm.",
+  "grip": "body"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Tall, plank-thin, sand-brown adult fish-creature, both bulging eyes on one cheek, twisted sideways mouth, frilled fins, long hooked pole, beside a towering coral-red spider crab.",
+  "idle": "It sourly scrapes barnacles off the towering spider crab's leg with its hooked pole.",
+  "hurt": "It bends sideways like a struck plank, grimacing, while the spider crab rears away behind it.",
+  "torn": "crab-shell cap cracked in two, rope harness snapped, canvas kilt ripped up one side",
+  "debuffed": "It leans heavily on the spider crab's leg, worn out, its hooked pole trailing on the ground.",
+  "cry": "It jabs its hooked pole upward, bellowing, and the spider crab towers on its hind legs.",
+  "windup": "It leans far left with the hooked pole drawn back, the spider crab's claw raised high.",
+  "attack": "It swings the hooked pole far right, scowling, as the spider crab's claw stabs down ahead.",
+  "defeated": "It lies flat beneath the collapsed spider crab, whose long legs are folded over it.",
+  "grip": "both hands"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Hulking hunched black-brown fish-brute with crocodile jaw, one broken tusk, one green eye and iron collar, chaining a bull-sized anglerfish that walks on taloned fins.",
   "idle": "It winds the rusted chain around its fist, glowering, as the anglerfish strains at the other end.",
@@ -1194,6 +1584,32 @@
   "attack": "It lunges right and rakes both hands down, the long stinging threads falling like rain.",
   "defeated": "It sits slumped cross-legged on the ground, its bell melted flat over its lap.",
   "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Heavy-shouldered, pallid adult man, bare-chested, fists swollen into boulders of lumpy bone, crooked nose, eyes buried under lumpy growths, pale buds across his ribs.",
+  "idle": "He weaves in a low crouch behind his raised bone fists, chin tucked, menacing.",
+  "hurt": "His head snaps aside and his knees buckle, pale growths breaking off his ribs.",
+  "torn": "breeches ripped to the upper thigh, rope belt snapped, hand wraps torn loose",
+  "debuffed": "He sways on his feet, exhausted, his huge bone fists hanging heavily to his knees.",
+  "cry": "He thrusts both huge bone fists straight up to the sky, roaring like a champion.",
+  "windup": "He crouches low and twists to the left, one bone fist drawn far back, teeth gritted.",
+  "attack": "He springs up to the right, driving that bone fist high in a savage uppercut.",
+  "defeated": "He sits slumped with his head on his chest, bone fists lying open-armed beside him.",
+  "grip": "right hand"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Lean, man-high, headless creature of blue-black sinew, smooth between the shoulders, long frog-like legs, bony ridges on forearms and shins, raw-pink mouths in both palms.",
+  "idle": "It crouches low and headless, the mouths in its palms slowly tasting the ground.",
+  "hurt": "It folds in half in midair, long legs flailing, its palm mouths clamped shut.",
+  "torn": "",
+  "debuffed": "It squats limply, arms hanging forward, the dry mouths in its upturned palms panting.",
+  "cry": "It rises on its long legs and lifts both palms high, their mouths shrieking wide.",
+  "windup": "It coils low to the left on folded legs, one open palm drawn far back.",
+  "attack": "It leaps far right, long legs stretched behind, slapping that open palm forward, its mouth gaping.",
+  "defeated": "It lies crumpled over its long folded legs, palms upturned, their mouths hanging slack.",
+  "grip": "right hand"
  },
  {
   "id": "monk-elite-a",

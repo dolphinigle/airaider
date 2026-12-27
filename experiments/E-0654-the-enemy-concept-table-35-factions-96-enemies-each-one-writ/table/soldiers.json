@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Gate knight who turns blows aside with a broad heater shield, then answers with his sword.",
+  "member": "knights",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Pointed ears, long straight nose, warm brown skin, black hair swept back under the helmet, pale grey eyes, thin scar down one cheek",
+  "expression": "cool, measuring stare",
+  "clothes": "Full polished steel plate, close helmet with the visor raised, sleeveless white surcoat with a royal blue hem, brown sword belt",
+  "weapon": "broad royal blue heater shield and straight knightly sword",
+  "colours": [
+   "steel",
+   "white",
+   "royal blue"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Cane-shield soldier who crouches behind a wide round shield and slashes at legs with a sabre.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Wide-cheeked adult face, sun-browned skin, black hair in one long plait looped around her neck, dark brown eyes, strong bare thighs",
+  "expression": "coiled, watchful glare",
+  "clothes": "Short royal blue tunic ending high on the thighs, brass-studded leather vest, royal blue headcloth, straw-coloured leg wraps, flat cloth shoes",
+  "weapon": "wide round woven-cane shield and curved single-edged sabre",
+  "colours": [
+   "royal blue",
+   "straw yellow",
+   "brass"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Siege knight who leads the trench forward behind a musket-proof shield, jabbing with a pick.",
   "member": "knights",
@@ -133,6 +167,40 @@
    "royal blue",
    "white",
    "steel"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Foot knight who splits shields and helmets with slow swings of a long-hafted greataxe.",
+  "member": "knights",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Dark green skin, craggy handsome face, one broken tusk, long black hair in a high tail, dark red eyes, huge bare upper arms",
+  "expression": "slow, contemptuous scowl",
+  "clothes": "Blackened steel breastplate and shoulder plates, bare upper arms, black gauntlets, oxblood half-skirt over plated legs, wide steel-buckled belt",
+  "weapon": "long-hafted greataxe with a broad steel crescent blade",
+  "colours": [
+   "black",
+   "oxblood",
+   "steel"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Line-breaker who batters and impales attackers with a man-high iron-banded club tipped with a spike.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "thick",
+  "look": "Fair human skin, dark brown wolf ears and heavy tail, short curly brown hair, pale green eyes, full cheeks, scarred thick forearms",
+  "expression": "blunt, heavy-browed stare",
+  "clothes": "Steel skullcap with gaps for the ears, short white sleeveless quilted gambeson, dark brown belt and gloves, steel knee guards, heavy boots",
+  "weapon": "man-high iron-banded wooden club with a long steel spike",
+  "colours": [
+   "white",
+   "steel",
+   "dark brown"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Storming-party soldier who sprints first into the breach, hacking with a hatchet and short sword.",
+  "member": "soldiers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "lean",
+  "look": "Gaunt handsome face, pale skin, white-blond hair cropped to stubble, light blue eyes, broken front tooth, ragged scar across his flat stomach",
+  "expression": "wild-eyed, teeth bared",
+  "clothes": "Oxblood jacket hanging open over a bare chest, white cloth armband, tight grey breeches, brown belt, scuffed low boots",
+  "weapon": "steel hatchet and broad short sword",
+  "colours": [
+   "oxblood",
+   "white",
+   "steel"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Novice knight who darts past shields and stabs armour joints with a needle-narrow thrusting sword.",
+  "member": "knights",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Sharp-chinned adult face, light golden human skin, pointed ears, two slim jade dragon horns, jade-scaled tail, sleek dark green bob, amber slit-pupilled eyes",
+  "expression": "tense, darting focus",
+  "clothes": "Light steel cuirass over a sleeveless white shirt, short royal blue arming shorts, bare thighs, slim steel greaves, fingerless blue gloves",
+  "weapon": "long, needle-narrow steel thrusting sword",
+  "colours": [
+   "steel",
+   "royal blue",
+   "jade green"
+  ]
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Siege-tunnel fighter who kills in the dark with a hooked knife and short spike.",
   "member": "soldiers",
@@ -337,6 +439,40 @@
    "steel",
    "oxblood",
    "leather brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Company foot knight who parries with a steel buckler and chops with a short battle-axe.",
+  "member": "knights",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Dragon's head with brass-gold scales, square snout, tall row of spines down the neck, two curled-back dragon horns, dark blue eyes, thick ridged tail",
+  "expression": "hard, ready glower",
+  "clothes": "Brass-edged steel half-plate over chest and shoulders, bare scaled forearms, royal blue waist sash, knee-length mail skirt, open-toed steel greaves",
+  "weapon": "short steel battle-axe and small steel buckler",
+  "colours": [
+   "brass",
+   "steel",
+   "royal blue"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Pike soldier who holds enemies at a distance and drives a very long pike home.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Pointed ears, long oval face, rosy pale skin, straight copper-red hair falling to her waist, dark blue eyes, long bare legs",
+  "expression": "chin down, unflinching",
+  "clothes": "Plain steel breastplate, comb-crested open steel helmet, white short-sleeved shirt, short oxblood breeches, bare thighs, white knee stockings, black buckled shoes",
+  "weapon": "very long ash pike with narrow steel head",
+  "colours": [
+   "oxblood",
+   "steel",
+   "white"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Rifle soldier who kneels, takes careful aim and drops officers with a heavy flintlock rifle.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Soft square adult face, wind-pinked fair skin, dark blonde hair in a low knot, grey-green eyes, full hips, powder-blackened trigger hand",
+  "expression": "still, cold aim",
+  "clothes": "Cropped slate blue rifle jacket with brass buttons, bare midriff, tight dark brown leather breeches, slate blue flat cap, brown ankle boots",
+  "weapon": "heavy long flintlock rifle with brass patch box",
+  "colours": [
+   "slate blue",
+   "dark brown",
+   "brass"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Archer knight who hauls back a tall steel bow and drives iron arrows through plate.",
+  "member": "knights",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Broad regal face, deep black-brown skin, thick black beard squared at the chin, short twisted hair, golden-brown eyes, gold ear studs",
+  "expression": "proud, steady scrutiny",
+  "clothes": "Sleeveless steel scale vest with gold edging, massive bare arms, broad oxblood waist sash, dark knee-length skirt, steel greaves, archer's thumb ring",
+  "weapon": "man-tall steel bow and thick iron arrows",
+  "colours": [
+   "steel",
+   "oxblood",
+   "gold"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Rampart gunner who fires a huge wall-musket from a forked iron rest.",
   "member": "soldiers",
@@ -541,6 +711,40 @@
    "oxblood",
    "steel",
    "leather brown"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Leopard-headed line archer who looses arrow after arrow from a short, strongly curved horn bow.",
+  "member": "soldiers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Leopard's head, golden fur with black rosettes over a muscular body, cream chin and chest, pale green eyes, long spotted tail",
+  "expression": "fast, flicking glance",
+  "clothes": "White sleeveless quilted jack hanging open, royal blue waist sash, white knee-length breeches, brown leather hip quiver, leather bracer, bare clawed feet",
+  "weapon": "short, strongly curved horn bow and white-feathered arrows",
+  "colours": [
+   "white",
+   "royal blue",
+   "spotted gold"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Blunderbuss soldier who walks forward, blasting and quickly reloading from paper cartridges on her belt.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Bright green skin, wide strong-boned face, small sharp tusks, black hair in a spiky short crop, light brown eyes, powder-flecked cleavage",
+  "expression": "nostrils flared, unimpressed",
+  "clothes": "Sleeveless royal blue coat buttoned under the chest, steel gorget, short black breeches, black cartridge belt with brass buckle, black boots",
+  "weapon": "flintlock blunderbuss with wide flaring brass muzzle",
+  "colours": [
+   "royal blue",
+   "brass",
+   "black"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Front-rank dart soldier who hurls lead-weighted war darts clipped inside his oval shield.",
+  "member": "soldiers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Strong wide-jawed face, tan skin, shaggy black hair to the jaw, thick straight brows, black eyes, short stubble, long pale scar down his throwing arm",
+  "expression": "fierce shout, brows knotted",
+  "clothes": "Steel lamellar vest laced with oxblood cord, bare muscular arms, short oxblood kilt, brown leather belt, steel shin guards, strapped sandals",
+  "weapon": "lead-weighted feathered war darts and oval oxblood shield",
+  "colours": [
+   "steel",
+   "oxblood",
+   "lead grey"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Storming soldier who swings clay fire pots by rope loops and hurls them from the front.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Tawny brown human skin, cream-furred cat ears and tail with dark tips, dark chocolate hair in a thick side braid, sky-blue slit-pupilled eyes",
+  "expression": "haughty, narrowed gaze",
+  "clothes": "Sleeveless royal blue jacket buttoned low over the chest, steel gorget, short white breeches, long scorched leather gloves, steel shin guards, brown boots",
+  "weapon": "rope-slung clay fire pots with burning rag stoppers",
+  "colours": [
+   "royal blue",
+   "white",
+   "flame orange"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Armoured knight who hurls all-steel throwing axes from racks on his back.",
   "member": "knights",
@@ -745,6 +983,40 @@
    "oxblood",
    "wood brown",
    "white"
+  ]
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Field gunner who hauls up a light two-wheeled cannon and sprays the squad with grapeshot.",
+  "member": "soldiers",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "bara",
+  "look": "Wolf's head, charcoal fur with a silver-grey chest, one ear bent over, bright orange eyes, huge furry shoulders, bushy dark tail",
+  "expression": "tongue out, straining snarl",
+  "clothes": "Bare furry chest, white crossbelt with a bronze plate, white drag-rope over one shoulder, royal blue breeches, tall black boots",
+  "weapon": "light bronze cannon on two blue wheels, smoking linstock",
+  "colours": [
+   "royal blue",
+   "bronze",
+   "white"
+  ]
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Field ballista gunner who cranks back her wheeled engine and looses a wide sheaf of bolts.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Tanned human skin, pointed ears, two ridged copper dragon horns, heavy copper-scaled tail, auburn waves pinned up in a messy knot, orange slit-pupilled eyes",
+  "expression": "fierce, sizing up targets",
+  "clothes": "Oxblood sleeveless leather jerkin laced low at the chest, one steel shoulder plate, short dark brown breeches, bare thighs, leather bracers, steel shin guards",
+  "weapon": "two-wheeled oak field ballista loaded with a dozen fanned bolts",
+  "colours": [
+   "oxblood",
+   "oak brown",
+   "copper"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Field-works mage who plants a runed rod and turns the ground beneath enemies to sucking mud.",
+  "member": "soldiers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "mature",
+  "look": "Long, strong-nosed handsome face, dark brown skin, short silver-white hair, close white beard, glowing pale green eyes, wet mud coating both forearms",
+  "expression": "grave, sinking stare",
+  "clothes": "Sleeveless royal blue field coat hanging open over a bare chest, steel collar, wide brown leather belt, dark breeches, mud-caked thigh-high boots",
+  "weapon": "tall blue-and-white striped rod, runed iron point dripping mud",
+  "colours": [
+   "royal blue",
+   "mud brown",
+   "white"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Rust mage whose iron-ringed staff sheds red dust that eats through enemy armour and blades.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "voluptuous",
+  "look": "Full-lipped mature face, light beige skin, dark hair in a loose side-swept wave, reddish-brown eyes, rust-red stripe painted down the chin",
+  "expression": "slow, withering look",
+  "clothes": "Low-necked oxblood robe slit high on both thighs, brass shoulder plates, broad brass belt, rust-stained long gloves, brass-toed boots",
+  "weapon": "staff hung with rusted iron rings, shedding red dust",
+  "colours": [
+   "rust red",
+   "oxblood",
+   "brass"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Provost-mage who clamps shackles of blue light on wrists, ankles and drawn weapons.",
   "member": "soldiers",
@@ -949,6 +1255,40 @@
    "oxblood",
    "flame orange",
    "brass"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Siege mage who slams her iron-shod staff down and splits the ground beneath every enemy.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Grey-green skin, strong heart-shaped face, neat upturned tusks, long dark brown dreadlocks, glowing amber eyes, amber crack-lines painted down both arms",
+  "expression": "furious, jaw clenched",
+  "clothes": "Short steel breastplate, bare arms and midriff, short slate grey skirt, wide leather belt with steel plates, heavy steel boots",
+  "weapon": "thick iron-shod staff with glowing amber stone head",
+  "colours": [
+   "slate grey",
+   "steel",
+   "amber"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Signal mage who fires rune-flares overhead that burst and rain burning blue stars on everyone.",
+  "member": "soldiers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Fine-boned adult face, pale skin, long black hair in one tight braid, dark eyes reflecting blue sparks, blue powder stains across one cheek",
+  "expression": "cool, upward glance",
+  "clothes": "Short white battle coat with brass buttons open over a bare chest, royal blue sash, belt of brass flare cartridges, black breeches, tall black boots",
+  "weapon": "rune-carved brass signal tube spitting blue sparks",
+  "colours": [
+   "white",
+   "brass",
+   "bright blue"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Battery mage who swells the ember in his caged brass orb into one roaring fireball.",
+  "member": "soldiers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Rugged long-jawed face, ruddy tanned skin, wavy dark red hair to the collar, short red beard, green eyes reflecting orange fire",
+  "expression": "intense, fire-lit glare",
+  "clothes": "Sleeveless oxblood coat, brass half-cuirass over a bare chest, thick black glove on one hand, tight black breeches, black boots",
+  "weapon": "caged brass orb on a chain, swelling with fire",
+  "colours": [
+   "oxblood",
+   "brass",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Gate-breaker mage who thrusts out her staff and slams one target with a ghostly battering ram.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "High-browed elegant face, warm umber skin, thick black hair in two high puffs, violet-glowing eyes, three violet dots painted across the forehead",
+  "expression": "icy, one brow raised",
+  "clothes": "Royal blue halter robe slit at one thigh, open back, steel shoulder plates, broad steel-buckled belt, laced leather sandals",
+  "weapon": "short steel-capped staff projecting a huge violet ram's head",
+  "colours": [
+   "royal blue",
+   "steel",
+   "violet"
+  ]
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Lance knight on foot who levels his weapon and releases one white thunderbolt.",
   "member": "knights",
@@ -1153,6 +1527,40 @@
    "oxblood",
    "steel",
    "stone grey"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-c",
+  "who": "Lynx-headed spell-knight who thrusts into the front rank with a broad-bladed spear crackling with lightning.",
+  "member": "knights",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Lynx's head, thick sandy-grey fur, black-tufted ears, long pointed neck ruff standing on end, glowing yellow eyes, short stubby tail",
+  "expression": "hissing, ears flattened",
+  "clothes": "Steel half-plate over chest and shoulders, bare furry arms, short royal blue tabard, steel-studded belt, steel thigh plates, open-toed steel boots",
+  "weapon": "broad-bladed steel spear crackling with yellow lightning",
+  "colours": [
+   "steel",
+   "royal blue",
+   "lightning yellow"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Spellblade soldier who hooks and chops with a long war bill crusted in ice.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "elf",
+  "body": "athletic",
+  "look": "Pointed ears, square-chinned lovely face, cool dark brown skin, ice-white hair in a short ragged crop, turquoise eyes, frost across the knuckles",
+  "expression": "grim, breath steaming",
+  "clothes": "White sleeveless arming doublet laced at the front, steel shoulder plates, short blue shorts, bare thighs, steel shin guards, grey boots",
+  "weapon": "long hooked war bill crusted in blue ice",
+  "colours": [
+   "white",
+   "ice blue",
+   "steel"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Arming mage who reads from a steel-bound spellbook, wrapping comrades' weapons and shields in blue fire.",
+  "member": "soldiers",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Smooth olive-green skin, clean-shaven handsome face, slim straight tusks, dark brown hair in a neat side parting, blue-lit eyes, small brass spectacles",
+  "expression": "stern, mid-incantation",
+  "clothes": "Royal blue mage coat open over a bare chest, high brass collar, brass-buckled belt, fitted white breeches, polished black boots",
+  "weapon": "open steel-bound spellbook, blue fire streaming from its pages",
+  "colours": [
+   "royal blue",
+   "brass",
+   "white"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Chaplain's assistant who swings a brass censer, its golden smoke shielding and mending the line.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Round-chinned beautiful face, creamy skin, long loose golden-brown curls under a short white veil, pale blue eyes, freckles across the chest",
+  "expression": "solemn, uplifted gaze",
+  "clothes": "Low-necked white vestment slit high at both sides, fitted steel under-bust cuirass, long oxblood stole with gold crosses, white stockings, plain shoes",
+  "weapon": "brass censer on a long chain, pouring golden smoke",
+  "colours": [
+   "white",
+   "oxblood",
+   "gold"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Company quartermaster who sends spare armour flying from his glowing chest onto battered comrades.",
   "member": "soldiers",
@@ -1357,6 +1799,40 @@
    "white",
    "royal blue",
    "steel"
+  ]
+ },
+ {
+  "id": "paladin-normal-c",
+  "who": "Hospital knight who guards the wounded with a glowing shield and a spiked chain flail.",
+  "member": "knights",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Narrow weathered face, olive skin, cropped salt-and-pepper hair, full grey-streaked beard, deep-set brown eyes, old burn scar over one temple",
+  "expression": "sombre, protective frown",
+  "clothes": "Black sleeveless surcoat with a large white star over steel mail, mail hood pushed back, broad black belt, steel gauntlets and greaves",
+  "weapon": "glowing white-starred black shield and spiked steel chain flail",
+  "colours": [
+   "black",
+   "white",
+   "steel"
+  ]
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Vigil knight who parries with a shining two-handed sword, each parry healing those behind her.",
+  "member": "knights",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Deep brown human skin, black cat ears and slim tail, long straight black hair with gold cords, bright golden slit-pupilled eyes",
+  "expression": "serene, sleepless resolve",
+  "clothes": "White-enamelled breastplate with gold edging, bare upper arms, plated hip guards, bare thighs, short oxblood half-cape, white greaves and gauntlets",
+  "weapon": "long two-handed sword shining with golden light",
+  "colours": [
+   "white",
+   "oxblood",
+   "gold"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Boar handler who looses an armoured war boar to gore and scatter packed enemy ranks.",
+  "member": "soldiers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "musclegut",
+  "look": "Heavy round face, fair skin flushed red, tangled light brown hair and bushy beard, small grey eyes, big hairy belly, tusk scar on it",
+  "expression": "bellowing, furious",
+  "clothes": "Oxblood sleeveless jack hanging open over a bare belly, thick brown leather gauntlets, wide steel-buckled belt, brown trousers, heavy boots",
+  "weapon": "heavy chain leash; huge brown war boar in steel plates",
+  "colours": [
+   "oxblood",
+   "steel",
+   "bristle brown"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Scout handler who points her short spear and sends an armoured leopard leaping at throats.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Long-necked striking face, very dark skin, black hair shorn to a narrow crest, wide-set brown eyes, pale leopard spots painted down her bare shoulder",
+  "expression": "silent, hunting stare",
+  "clothes": "One-shouldered royal blue tunic ending high on the thighs, brown leather belt, wide brass wrist cuffs, brass anklets, soft leather sandals",
+  "weapon": "short brass-collared spear; spotted leopard in brass-studded blue armour",
+  "colours": [
+   "royal blue",
+   "spotted gold",
+   "brass"
+  ]
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Sapper sergeant whose giant badger burrows under shield walls and drags soldiers down by the legs.",
   "member": "soldiers",
@@ -1557,6 +2067,40 @@
   "expression": "calm, half-lidded focus",
   "clothes": "White cloth chest wrap, loose oxblood drill trousers tied at the ankles, brass instructor's whistle at the neck, bare feet",
   "weapon": "bare feet and open hands",
+  "colours": [
+   "white",
+   "oxblood",
+   "brass"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Foot knight trained to fight swordless, rushing inside weapon reach with steel-plated fists and elbows.",
+  "member": "knights",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Sharp-featured handsome face, copper-brown skin, black hair in a short knotted tail, dark eyes, split eyebrow, ropy muscles",
+  "expression": "tight-jawed, locked-in stare",
+  "clothes": "Steel breastplate ending above a bare midriff, full steel arm plates with pointed elbows, royal blue waist sash, fitted white breeches, steel knee guards and greaves",
+  "weapon": "heavy steel gauntlets with studded knuckles, pointed elbow plates",
+  "colours": [
+   "steel",
+   "royal blue",
+   "white"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Battle-sister of the company chapel whose glowing fists dent steel and close her own wounds.",
+  "member": "soldiers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Broad-cheeked handsome face, pale wind-reddened skin, long black hair shaved at one side, ice-grey eyes, massive shoulders, thick scarred knuckles",
+  "expression": "chin tucked, bullish glare",
+  "clothes": "Sleeveless white chapel habit slit high at both sides, short oxblood shoulder cape, wide leather belt with brass prayer medals, white forearm wraps, brown boots",
+  "weapon": "bare fists blazing with white holy light",
   "colours": [
    "white",
    "oxblood",

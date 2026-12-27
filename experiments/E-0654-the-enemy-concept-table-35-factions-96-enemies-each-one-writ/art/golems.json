@@ -26,6 +26,32 @@
   "grip": "both hands"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Ogre-sized stitched creature, a neckless wedge of folded grey rhino hide with a broken horn stump, rope sutures and a huge spiked iron portcullis.",
+  "idle": "It hunches behind its upright portcullis, sullenly picking scraps of hide off the spikes.",
+  "hurt": "It lands heavily on its rump, clutching the portcullis, as iron plates burst off its shoulders.",
+  "torn": "both rusty shoulder plates torn loose, a rope suture snapped open",
+  "debuffed": "It hangs wearily over the top of its portcullis, its thick hide sagging in folds.",
+  "cry": "It grips the bars of its portcullis and shakes them furiously, bellowing between the irons.",
+  "windup": "It crouches far back to the left, the portcullis pulled tight against its chest, glowering.",
+  "attack": "It lunges to the right and shoves the portcullis spikes straight out at full reach.",
+  "defeated": "It lies flat on its belly under its fallen portcullis, head and arms limp.",
+  "grip": "both hands"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Low, bent-over black iron golem under a huge dented dome of a back covered in blunt knobs, with splayed block legs and a small sunken head.",
+  "idle": "It crouches with its huge knobbed dome turned to the right, glaring back over its shoulder.",
+  "hurt": "It ducks tightly under its dome as big iron knobs break off and fly away.",
+  "torn": "three big iron knobs sheared off, a wide crack across the dome",
+  "debuffed": "It sags under the weight of its own dome, knuckles dragging on the ground.",
+  "cry": "It reaches back with both fists and pounds its own iron dome, glaring to the right.",
+  "windup": "It leans far to the left, dome raised high behind it, glaring back over its shoulder.",
+  "attack": "It rams backward to the right, the knobbed dome slamming out first with its whole weight.",
+  "defeated": "It lies overturned on its round dome, short legs and heavy fists limp in the air.",
+  "grip": "body"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Hunchbacked flesh golem, a mound of pallid stitched hides with a tiny bald head sunk between brass-bolted shoulders, barrel-thick arms, man-high oak operating slab with straps.",
   "idle": "It stands hunched with the oak operating slab upright against its shoulder, scowling dully to the right.",
@@ -104,6 +130,32 @@
   "grip": "body"
  },
  {
+  "id": "heavyweight-normal-c",
+  "who": "Towering top-heavy black iron golem, vast sloping shoulders on short thick legs, small bucket-shaped head, rusted waist chain and a tree-long spiked iron club.",
+  "idle": "It stands with its spiked club upright, slowly pulling its waist chain through one fist, glaring down.",
+  "hurt": "Its top-heavy body tips far back on its heels as the waist chain snaps apart.",
+  "torn": "the waist chain snapped in two, a big iron plate broken off one shoulder",
+  "debuffed": "It sways with its huge shoulders drooping, leaning hard on its spiked club like a crutch.",
+  "cry": "It lifts one colossal iron foot high to stomp, glaring down at the ground before it.",
+  "windup": "It leans back to the left, the spiked club raised straight overhead in both hands.",
+  "attack": "It bends deep to the right, smashing the spiked club down onto the ground before it.",
+  "defeated": "It lies toppled face down at full length, the spiked club fallen close beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Broad giant golem of round grey boulders packed in yellow clay, with mossy shoulders, one flat stone for a face and a broken fluted temple column.",
+  "idle": "It stands hugging its temple column upright against its chest, frowning slowly to the right.",
+  "hurt": "A big boulder pops out of its chest, and it grabs for the stone in surprise.",
+  "torn": "a boulder knocked out of the chest, a mossy lump broken off one shoulder",
+  "debuffed": "Its clay runs soft and its boulders slide down as it props itself on its column.",
+  "cry": "It lifts the temple column flat overhead in both hands, frowning in stony anger.",
+  "windup": "It leans back to the left, hugging the temple column upright and high against its shoulder.",
+  "attack": "It throws its weight to the right and brings the long temple column crashing down lengthwise.",
+  "defeated": "It lies collapsed in a low heap of boulders, its stone face drooping over the broken column.",
+  "grip": "both hands"
+ },
+ {
   "id": "heavyweight-elite-a",
   "who": "A black iron hulk shaped like an upturned anvil, with enormous flat shoulders, narrow waist, slab legs, one glowing eye slit and a huge pointed oak timber.",
   "idle": "It carries the huge timber across its shoulders like a yoke, both arms hooked over it, solemn.",
@@ -179,6 +231,32 @@
   "windup": "It twists away to the left behind its shields, the falchion raised high behind its head.",
   "attack": "It shoves the shields aside and chops the falchion down to the right, stumbling after it.",
   "defeated": "It lies in a heap, come apart at the seams, straw spilling out everywhere.",
+  "grip": "right hand"
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Big square golem of stacked red bricks and crumbling cream mortar, chimney-thick arms and legs, small brick block head and a heavy steel halberd.",
+  "idle": "It holds its halberd upright and calmly taps a loose brick back into its chest.",
+  "hurt": "Its square body twists sharply at the waist, bricks flying out, as its halberd shaft cracks.",
+  "torn": "bricks knocked off one shoulder, a hole in the chest, halberd shaft cracked",
+  "debuffed": "It leans crookedly on its halberd, its rows of bricks slipping out of line.",
+  "cry": "It bangs the halberd shaft hard against its own brick chest, shouting a stern alarm.",
+  "windup": "It leans back to the left, the halberd drawn far back, its spike pointing right.",
+  "attack": "It lunges to the right, thrusting the halberd's spike straight out at full reach.",
+  "defeated": "It sits slumped in its own fallen bricks, head sunk, the halberd lying beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Hunched blue-black iron golem with overlapping beetle-like back ridges, a low wedge head with a cross-shaped eye slit, a square block left fist and a long morning star.",
+  "idle": "It hunkers low behind its square fist, the morning star dangling ready, glaring grimly.",
+  "hurt": "It hunches behind its square fist as a big iron ridge cracks off its back.",
+  "torn": "one big back ridge broken off, a second ridge split and hanging",
+  "debuffed": "It stoops with its square fist dragging on the ground, its back ridges hanging loose.",
+  "cry": "It spreads its iron back ridges wide open like beetle wings and roars to the right.",
+  "windup": "It coils low to the left, the morning star swung back high over its ridged back.",
+  "attack": "It pitches forward to the right, slamming the morning star down at the end of its reach.",
+  "defeated": "It lies curled up tightly on its side, iron ridges outward, the morning star dropped beside it.",
   "grip": "right hand"
  },
  {
@@ -260,6 +338,32 @@
   "grip": "body"
  },
  {
+  "id": "berserker-normal-c",
+  "who": "Ox-broad rusty iron golem tilted forward, ribs showing through rust holes, fire glowing inside, a torn slot for a face and huge jagged shoulder spikes.",
+  "idle": "It strains forward with clenched fists, shoulder spikes lowered, snarling and barely holding itself back.",
+  "hurt": "One big shoulder spike snaps off, wrenching its whole body around as it snarls in rage.",
+  "torn": "one shoulder spike snapped off, a rusty chest plate broken open over the ribs",
+  "debuffed": "It has rusted stiff in the middle of a stride, straining helplessly to move its arms.",
+  "cry": "It bends low and drums both fists on the ground, snarling wildly to the right.",
+  "windup": "It rears back to the left, shoulders hunched high, jagged spikes tipped up, ready to charge.",
+  "attack": "It hurls itself low to the right, goring forward with its jagged shoulder spikes.",
+  "defeated": "It lies face down, propped crookedly on its own shoulder spikes, dark and empty inside.",
+  "grip": "body"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Wagon-sized stitched bear creature, dark brown fur patched with bald pale skin, one torn ear, a snapped collar chain and one front paw far bigger than the other.",
+  "idle": "It prowls on all fours, froth dripping from its jaws, the broken collar chain swinging.",
+  "hurt": "Its head is wrenched aside to the left, neck stitches ripping open, as it roars furiously.",
+  "torn": "the iron collar broken open, neck stitches split, a patch of fur hanging loose",
+  "debuffed": "It sways on all fours, its uneven paws buckling and its heavy head hanging low.",
+  "cry": "It rears up on its hind legs and roars, both uneven front paws spread wide.",
+  "windup": "It rears up and leans back to the left, its bigger clawed paw raised high.",
+  "attack": "It throws itself to the right, raking its bigger clawed paw down at full reach, roaring.",
+  "defeated": "It lies curled on its side, eyes shut, its bigger paw limp over its nose.",
+  "grip": "body"
+ },
+ {
   "id": "berserker-elite-a",
   "who": "A lumpy, headless giant of black crusted iron, half-melted shoulders, open orange-glowing chest, a white-hot slit for eyes, two huge dripping molten fists.",
   "idle": "It stands hunched and brooding, molten metal dripping slowly from its huge hanging fists into small pools.",
@@ -338,6 +442,32 @@
   "grip": "both hands"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Towering, leaning slab-bodied creature of chalk-white clay studded with black flints, one very long hollow pipe arm, one stubby arm, single dark eye slit.",
+  "idle": "It slowly slides a long black flint spike into the mouth of its hollow arm, coldly patient.",
+  "hurt": "It buckles sideways around the blow, chunks of chalk bursting from its narrow side.",
+  "torn": "a big bite of chalk broken from its side, several flints knocked out",
+  "debuffed": "It stoops wearily, its long hollow arm hanging to the ground, broken flint trickling out.",
+  "cry": "It lifts its hollow arm to its face like a great horn and blows, chalk dust puffing out.",
+  "windup": "It leans far back to the left, the loaded hollow arm drawn up high, coldly taking aim.",
+  "attack": "It lunges right with the hollow arm levelled, a long flint spike just leaving its mouth.",
+  "defeated": "It lies snapped into a few thick chalk pieces, heaped in white powder.",
+  "grip": "body"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Lopsided, pallid stitched giant, right arm swollen twice as thick, great horn crossbow stapled along the left forearm, long jaw on its chest, one bulging eye.",
+  "idle": "It rests the great horn crossbow across its raised forearm, squinting along the bolt with quiet menace.",
+  "hurt": "It hunches and claps its swollen hand over its bulging eye, the crossbow wrenching loose from its forearm.",
+  "torn": "bolt case ripped open, crossbow staples pulled out, one hide patch hanging loose",
+  "debuffed": "It strains with its swollen arm at the jammed crossbow crank, bent double and exhausted.",
+  "cry": "It holds the crossbow upright and plucks the taut string with one thick finger, its eye bulging madly.",
+  "windup": "It twists back to the left, forearm crossbow held upright, hauling the string with its swollen arm.",
+  "attack": "It lunges and thrusts the forearm crossbow out to the right, a heavy bolt just leaving it.",
+  "defeated": "It lies slumped on its side, the horn crossbow snapped in two beneath it.",
+  "grip": "left hand"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Giant river-clay golem ribbed with driftwood ship timbers, one hugely thick draw arm, low shell-crusted head with a single round eye hole, mast-wood greatbow.",
   "idle": "It whittles the point of a long stake with its thumb, the greatbow standing beside it.",
@@ -413,6 +543,32 @@
   "windup": "It twists far to the left, the side of beef swung back high on its hook.",
   "attack": "It slings the side of beef by its hook far out to the right, roaring.",
   "defeated": "It lies flopped on its belly over its side of beef, arms limp, tongue out.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-c",
+  "who": "Massive T-shaped black iron creature with beam-wide flat shoulders, narrow waist, stumpy legs, small square head, and spiked iron balls hanging from shoulder chains.",
+  "idle": "It hefts one spiked iron ball in its palm, coldly weighing it, the others swaying from its shoulders.",
+  "hurt": "It folds over sideways as its own spiked ball slams into its ribs on its chain.",
+  "torn": "ribs dented deep, one shoulder hook snapped, a chain broken",
+  "debuffed": "It staggers with its wide shoulders steeply tilted, dragged down on one side by its spiked balls.",
+  "cry": "It whirls two spiked balls on their chains high overhead, wide-legged and thunderous.",
+  "windup": "It twists far to the left, one spiked ball swung up high behind it on its chain.",
+  "attack": "It hurls itself to the right, arm flung out, the spiked ball and its chain flying just ahead.",
+  "defeated": "It lies face down across its own wide shoulders, chains and spiked balls tangled around it.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Big, warty ape-armed creature of stitched grey-green troll hide with pallid belly patches, drooping broken nose, chain harness and broad axes on its back.",
+  "idle": "It reaches a long arm over its shoulder to pick an axe from its back, scowling meanly.",
+  "hurt": "It cowers behind one flung-up ape arm, the troll hide splitting open along its seams.",
+  "torn": "arm hide split along the stitches, chain harness snapped, one axe knocked loose",
+  "debuffed": "It stumbles with its long arms caught in its slipped chain harness, axes dangling around its knees.",
+  "cry": "It crosses two broad axes high over its head and hoots, mouth wide open.",
+  "windup": "It coils low to the left, one long arm stretched far back with a huge broad axe.",
+  "attack": "It whips its long arm out low to the right, the huge broad axe flying flat just ahead.",
+  "defeated": "It sits slumped in a heap, long arms trailing on the ground, chin sunk on its chest.",
   "grip": "right hand"
  },
  {
@@ -494,6 +650,32 @@
   "grip": "both hands"
  },
  {
+  "id": "alchemist-normal-c",
+  "who": "Huge egg-round clay creature under a thick, cracked white lime shell, brown clay at the joints, oversized powdery fists, three pale yellow cracks for a face.",
+  "idle": "It grinds lumps of quicklime between its huge fists, white powder trickling down, glaring steadily.",
+  "hurt": "Its head snaps aside as the white lime crust shatters off its face in big flakes.",
+  "torn": "lime crust broken off the face and one shoulder, brown clay bare beneath",
+  "debuffed": "It stoops over its open hands, staring dully as wet white paste dribbles through its fingers.",
+  "cry": "It claps its huge fists together overhead, white powder bursting out between them, furious.",
+  "windup": "It leans back to the left, one huge fist full of white powder raised high behind it.",
+  "attack": "It lunges right and flings its huge hand open, a wide fan of white powder leaving its fingers.",
+  "defeated": "It has crumbled into a low, round white heap, its face sagging and one limp fist poking out.",
+  "grip": "right hand"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Stooping, snail-shaped iron creature with a great round tank cast into its back, green verdigris streaks, drooping snout, bent block legs, huge brass hand-pump.",
+  "idle": "It slowly draws back the handle of its huge brass pump, yellow acid dripping, sourly patient.",
+  "hurt": "It arches in alarm as the round tank on its back splits open, yellow acid spraying out.",
+  "torn": "back tank split wide open, a plate of its iron side broken off",
+  "debuffed": "It sinks on buckling legs eaten full of holes, yellow acid dribbling over them from its pump.",
+  "cry": "It rears up its drooping snout and spits a fat yellow gob at the ground, full of contempt.",
+  "windup": "It rocks back to the left, the brass pump held upright, its handle pulled fully out.",
+  "attack": "It lunges right and rams the brass pump shut, a long jet of yellow acid leaving it.",
+  "defeated": "It lies keeled over on its round tank, legs limp, the brass pump bent double beside it.",
+  "grip": "both hands"
+ },
+ {
   "id": "alchemist-elite-a",
   "who": "Huge round headless clay pot golem, a creature with a wide belly mouth full of burning pitch, two eye holes under the rim, massive arms, squat legs, long iron ladle.",
   "idle": "It slowly stirs the burning pitch in its open belly with the long ladle, greedily watching.",
@@ -569,6 +751,32 @@
   "windup": "It crouches back to the left, the catapult arm on its back cocked low, heaped with rubble.",
   "attack": "It bucks forward to the right, the catapult arm snapped upright, rubble flying close in front.",
   "defeated": "It lies with its legs folded under it, the broken catapult arm drooping over its head.",
+  "grip": "body"
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Hulking, pallid ape-like stitched beast with a flat scorched black back, huge knuckles, short hind legs, and a faded red timber rack of rocket arrows on top.",
+  "idle": "It hunches low on its huge knuckles, the rocket rack on its back tilted forward, teeth gritted.",
+  "hurt": "It flinches down flat with its head tucked in as the rocket rack splinters, red arrows spilling everywhere.",
+  "torn": "timber rocket rack smashed, an iron bracket torn loose, back stitches burst",
+  "debuffed": "It sags on trembling arms under the heavy rack, its rocket arrows drooping over the sides.",
+  "cry": "It pounds both huge knuckles into the ground, roaring, the rockets jolting on its back.",
+  "windup": "It rocks back to the left on its haunches, the full rocket rack pointing steeply upward.",
+  "attack": "It slams forward to the right onto its knuckles, a row of rocket arrows just leaving its back.",
+  "defeated": "It lies collapsed on its chin, limbs splayed, beneath the broken, charred rocket rack.",
+  "grip": "body"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Squat, headless round tower creature of grey stone blocks and brown clay, battlements for shoulders, arrow-slit eyes, thick legs, bronze cannon jutting from its chest.",
+  "idle": "It calmly rolls a big iron cannonball into the square opening in its chest, its slit eyes watchful.",
+  "hurt": "It reels sideways as its chest stones crack apart and the bronze cannon is knocked crooked.",
+  "torn": "chest stones broken out, one shoulder battlement knocked off",
+  "debuffed": "It slouches heavily, its chest cannon sagging toward the ground, wet clay oozing from its joints.",
+  "cry": "It leans back, arms spread wide, and proudly fires its chest cannon up at the sky.",
+  "windup": "It leans its whole bulk back to the left, one leg lifted, the chest cannon tilted upward.",
+  "attack": "It stamps forward to the right, chest thrust out, a cannonball just clear of its bronze cannon.",
+  "defeated": "It lies collapsed into a low pile of stone blocks, the bronze cannon poking out crookedly.",
   "grip": "body"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "body"
  },
  {
+  "id": "area-damage-wizard-normal-c",
+  "who": "A huge stitched flesh golem, creature with an enormous barrel chest in iron hoops, squat legs, shaggy white back, frostbitten blue skin, lipless mouth.",
+  "idle": "It stands heavy and patient, its huge hooped chest swelled full with a slow breath.",
+  "hurt": "It lurches sideways as a chest hoop snaps open, clutching its bulging ribs in shock.",
+  "torn": "one iron chest hoop snapped and sprung wide, another hanging loose",
+  "debuffed": "It stoops wheezing on its squat legs, its great chest sunken flat inside loose hoops.",
+  "cry": "It throws its head back and howls, icicles bristling outward all over its shaggy back.",
+  "windup": "It leans far back to the left, cheeks puffed, its chest swollen enormous with breath.",
+  "attack": "It lunges low to the right and blasts its breath from a gaping mouth, chest squeezed small.",
+  "defeated": "It lies deflated like an empty sack over its loose iron hoops, mouth slack.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "A towering clay golem, creature shaped like a walking desert rock arch, banded gold and sienna, flat mesa shoulders, wind holes through its torso, smooth eroded face.",
+  "idle": "It stands tall and calm, great arms hanging, sand streaming off its flat shoulders.",
+  "hurt": "It twists from the blow, a big bite of its flank bursting away into sand.",
+  "torn": "a large chunk of its flank and the edge of one shoulder",
+  "debuffed": "It sags on thin, worn legs, sand trickling away from its long drooping arms.",
+  "cry": "It raises both great arms high, calling up a tall whirling dust devil on each side.",
+  "windup": "It twists far to the left, both great arms swung back high behind it, trailing sand.",
+  "attack": "It sweeps both great arms round to the right at full stretch, sand streaming off them.",
+  "defeated": "It has crumbled into a low smooth dune, its hollow-eyed face half buried in the sand.",
+  "grip": "body"
+ },
+ {
   "id": "area-damage-wizard-elite-a",
   "who": "A gaunt, towering flesh golem of pale stitched patches, hunched, with tall copper rods in its back, ankle-long arms and a bolted skull.",
   "idle": "It hunches over a small crackling ball of lightning held between its two raised fists, staring wide-eyed.",
@@ -725,6 +959,32 @@
   "windup": "It leans far back to the left, its huge brow tipped up to the sky.",
   "attack": "It pitches its whole body to the right, huge brow thrust out like a battering ram.",
   "defeated": "It lies flat like a fallen standing stone, its brow blank and cracked.",
+  "grip": "body"
+ },
+ {
+  "id": "single-target-wizard-normal-c",
+  "who": "A huge headless iron golem, creature whose torso is one upright rune-carved iron ring, open in the middle, with heavy hanging arms and short block legs.",
+  "idle": "It slowly turns a small blue flame between its heavy hands inside its hollow ring.",
+  "hurt": "It staggers as its ring buckles into a crooked oval, blue fire spilling from the middle.",
+  "torn": "the great ring bent oval and cracked through, a rune plate broken off",
+  "debuffed": "It slouches forward with its arms dangling to the ground, its great ring dark and empty.",
+  "cry": "It bangs both iron fists against the sides of its own ring like a gong, defiant.",
+  "windup": "It leans far back to the left, both hands cupping a ball of blue fire inside its ring.",
+  "attack": "It lunges to the right, both arms thrust forward, a blue comet flying from its ring.",
+  "defeated": "It slumps on its knees, arms limp on the ground, its empty ring filled with frost.",
+  "grip": "body"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "A hulking grey boulder golem, creature with a chest split open down the middle, green crystals lining the hollow, craggy uneven shoulders and a tiny tilted pebble head.",
+  "idle": "It bends its tiny head to peer at the green crystal budding in its open chest.",
+  "hurt": "It reels as its split chest cracks wider, green crystal slivers scattering from the hollow.",
+  "torn": "the chest split cracked down to the belly, a shoulder crag broken off",
+  "debuffed": "It hunches under dull crystals that overgrow its shoulders and clog its chest shut.",
+  "cry": "It squeezes the two halves of its chest together with both hands, grinding them in anger.",
+  "windup": "It rears back to the left, hauling its chest open with both hands around a long crystal spear.",
+  "attack": "It heaves its open chest forward to the right, the green crystal spear shooting out of it.",
+  "defeated": "It lies split into two hollow halves, like an emptied geode, its tiny head between them.",
   "grip": "body"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "right hand"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "A broad stitched flesh golem, creature with massive forearms, brown coffin lids strapped on chest and shoulders, bared long teeth, green-burning eye sockets and two heavy curved blades.",
+  "idle": "It raps the hilt of one curved blade on its coffin-lid chest, the other blade held ready.",
+  "hurt": "It hunches behind its crossed blades as a coffin lid splinters off its shoulder, teeth clenched.",
+  "torn": "the shoulder coffin lid splintered, the chest lid cracked in half, leather straps snapped",
+  "debuffed": "It stoops deep under its heavy coffin lids, both blades dragging on the ground.",
+  "cry": "It spreads both blades wide and breathes pale green fire out between its bared teeth.",
+  "windup": "It twists to the left, one curved blade drawn back high overhead, the other held low.",
+  "attack": "It carves the high blade down and across to the right, lunging with its whole weight.",
+  "defeated": "It lies flat on its back beneath its coffin lids, both blades crossed on top.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "A stocky clay golem, creature stacked from overlapping blue slate slabs with amber light between the layers, jagged plate shoulders, pointed slab head and a broad slate cleaver.",
+  "idle": "It slowly whets its broad amber-edged cleaver along its own stone forearm, scowling.",
+  "hurt": "It buckles sideways as the slates on its flank flake off like shingles, scowling in anger.",
+  "torn": "slates stripped from its flank, one jagged shoulder plate broken in half",
+  "debuffed": "It leans sideways, dragged down by its own cleaver arm, which has turned to dull grey stone.",
+  "cry": "It holds out one fist and crushes a stone hand to gravel in it, scowling.",
+  "windup": "It leans back to the left, the broad cleaver raised high over its head in one hand.",
+  "attack": "It chops the cleaver straight down to the right, its whole heavy body dropping behind it.",
+  "defeated": "It has slid apart into a low stack of loose slates, the cleaver lying on top.",
+  "grip": "right hand"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Hulking stitched flesh golem with an ox-hide back, pallid slab chest closed by copper staples, big copper shoulder bolts, tiny scarred head, and double-bladed great axe.",
   "idle": "It bounces the great axe's shaft in its open palm, snarling and eager to fight.",
@@ -882,6 +1168,32 @@
   "attack": "It bowls low to the right, arm outstretched, the pair of sewn hands scuttling just ahead.",
   "defeated": "It lies face down with its hump sagging empty, sewn hands curled up limply around it.",
   "grip": "right hand"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "A massive black iron golem, creature shaped like a gnarled stooping tree, bare iron branches on its back crowded with iron crows, long heavy arms, ember-eyed knothole face.",
+  "idle": "It holds up one long finger as a perch for an iron crow and studies it, brooding.",
+  "hurt": "It bows under the blow as a big iron branch snaps off its back, crows tumbling down.",
+  "torn": "one big iron branch snapped off, another bent and hanging",
+  "debuffed": "It droops with sagging branches, its iron crows hanging from them upside down, asleep.",
+  "cry": "It shakes its branches with both arms raised, every iron crow cawing with spread wings.",
+  "windup": "It leans far back to the left, its branches drawn upright and full of crouching iron crows.",
+  "attack": "It bows deep to the right, branches whipped forward, a flock of iron crows diving off them.",
+  "defeated": "It lies on the ground like a felled tree, one iron crow perched on top.",
+  "grip": "body"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "A high-shouldered stitched flesh golem, creature with a huge curved ox horn stapled over its mouth, swollen throat, bowed legs, limp patchwork boars strapped over its shoulders.",
+  "idle": "It hauls its harness strap tight with one fist, the limp tusked boars swaying on its shoulders.",
+  "hurt": "It stumbles as a harness strap bursts, grabbing at the limp boars sliding off its shoulder.",
+  "torn": "the chest harness burst open, a shoulder strap snapped and dangling",
+  "debuffed": "It sinks at the knees, bent double under its limp boars, its mouth horn drooping low.",
+  "cry": "It holds up a limp boar in each hand by the scruff and shakes them furiously.",
+  "windup": "It rears back to the left, mouth horn pointing up, throat swollen, boars stirring on its shoulders.",
+  "attack": "It lunges to the right bellowing through its horn, tusked boars leaping off its shoulders in a charge.",
+  "defeated": "It lies buried under a heap of its own limp boars, only its horn and one arm showing.",
+  "grip": "body"
  },
  {
   "id": "summoner-elite-a",
@@ -962,6 +1274,32 @@
   "grip": "body"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Huge stitched flesh golem, a creature with an enormous drum-tight round belly painted with red runes, heavy pallid arms, club-like fists and short bowed legs.",
+  "idle": "It taps a slow rhythm on its huge drum belly with its knuckles, eyes shut, brooding.",
+  "hurt": "It doubles over its struck belly, the drum hoop slipping to its knees, bone toggles flying.",
+  "torn": "wooden drum hoop cracked open, its ropes snapped, bone toggles torn loose",
+  "debuffed": "It sags over its slack, wrinkled belly, the painted runes faded brown, fists dangling wearily.",
+  "cry": "It drums its belly wildly with both fists, head thrown back, chanting at full voice.",
+  "windup": "It leans far back to the left, one club fist raised high above its drum belly.",
+  "attack": "It pounds the club fist into its drum belly, thrusting the belly far out to the right.",
+  "defeated": "It lies flat on its back, the great drum belly split open and sunken, fists limp.",
+  "grip": "body"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Towering black iron golem, a creature shaped like an obelisk with block legs, slab arms, one higher shoulder, a peaked head and gold runes down its chest.",
+  "idle": "It stands guard like a tower, the iron banner sloped on its shoulder, proud and watchful.",
+  "hurt": "It braces behind the iron banner as the banner bends back and a rune plate tears off.",
+  "torn": "iron banner bent, one rune plate ripped off, a shoulder plate cracked away",
+  "debuffed": "It stoops heavily on its banner pole, joints caked in brown rust, its head sinking.",
+  "cry": "It waves the iron banner high overhead in a wide sweep, proud and commanding.",
+  "windup": "It twists away to the left, the iron banner drawn back upright in both hands.",
+  "attack": "It sweeps the iron banner low and far out to the right, its whole weight behind it.",
+  "defeated": "It kneels dark and lifeless, head bowed to the ground, the banner pole snapped short beside it.",
+  "grip": "both hands"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Muscular tanned elf man with pointed ears, long straw-blond hair tied back, blue forearm tattoos, a forest green apron over a bare torso, a glowing chisel and small hammer",
   "idle": "He crouches on one knee, sharpening his glowing chisel on a small whetstone, coolly watching his foe.",
@@ -1037,6 +1375,32 @@
   "windup": "It twists away to the left, the skin poppet raised high in both fists, staring coldly right.",
   "attack": "It lunges right with both long arms stretched out, wringing the skin poppet like a wet rag, cruel.",
   "defeated": "It lies face down in a low heap, back pins bristling upward, the poppet dropped beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Headless flesh golem, a creature with a pallid torso broad as a barn door, one enormous yellow eye filling its chest, long heavy arms and stubby legs.",
+  "idle": "It stands with long arms hanging, its huge chest eye rolled sideways to the right, suspicious.",
+  "hurt": "It hunches up in pain and claps both hands over its huge chest eye, staples popping out.",
+  "torn": "iron staples around the eye bent and torn out, neck stitches burst",
+  "debuffed": "It slouches with dragging arms, the heavy eyelid half shut and big yellow tears running down.",
+  "cry": "It pries the lids of its huge chest eye wide open with both hands, furious.",
+  "windup": "It curls back to the left, arms folded over its chest eye, the lids squeezed almost shut.",
+  "attack": "It thrusts its chest out to the right, a thick yellow beam shooting from its huge eye.",
+  "defeated": "It sits slumped in a heap, long arms limp on the ground, the great eye closed.",
+  "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Haystack-shaped clay golem, a creature of dark umber clay packed with deer, wolf and boar skulls, with thick knobbly arms, wide shapeless feet and an ox-skull staff.",
+  "idle": "It presses a loose wolf skull back into its clay chest, the ox-skull staff upright beside it.",
+  "hurt": "Its clay side caves in deep from the blow, and three skulls pop out, jaws gaping.",
+  "torn": "antlers snapped off, skulls knocked out of the clay, one horn of the staff broken",
+  "debuffed": "It sags like melting mud over its staff, the skulls sinking in with their jaws hanging.",
+  "cry": "It spreads its thick arms wide, every skull on its body howling with jaws wide open.",
+  "windup": "It leans back to the left, the ox-skull staff raised high behind it in both hands.",
+  "attack": "It shoves the ox-skull staff far out to the right, all its skulls howling with it.",
+  "defeated": "It has collapsed into a low mound of clay littered with silent skulls, the staff lying across.",
   "grip": "both hands"
  },
  {
@@ -1118,6 +1482,32 @@
   "grip": "both hands"
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Broad black iron golem, a creature stepped like an altar, with candles crowding its shoulders, white wax down its chest, a low hooded head and a shield-shaped left forearm.",
+  "idle": "It solemnly holds its spiked candlestick mace to a shoulder candle to light it, shield-arm resting low.",
+  "hurt": "It takes the blow on its raised shield-arm, unmoved, as candles snap off its shoulder.",
+  "torn": "shoulder candles snapped off, wax crust broken from its chest, shield-arm rim cracked",
+  "debuffed": "It gropes ahead with its shield-arm, blinded by wax over its eyes, its candles burnt to stubs.",
+  "cry": "It lifts the candlestick mace straight up high like a torch, solemn and unshakable.",
+  "windup": "It leans back to the left behind its shield-arm, the candlestick mace raised high overhead.",
+  "attack": "It smashes the candlestick mace down far to the right, its heavy body leaning into it.",
+  "defeated": "It lies in a slumped iron heap buried in melted wax, one last candle standing on top.",
+  "grip": "right hand"
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Towering round-backed flesh golem, a creature of pallid and brown stitched hides, with a small sunken bald head, one enormous open palm and an arched oak chapel door as shield.",
+  "idle": "It peers gravely around the edge of its chapel door, its enormous palm held open.",
+  "hurt": "It hunches behind its chapel door as the planks splinter inward and its shrouds rip away.",
+  "torn": "door planks splintered, shoulder shroud ripped off, hip shroud torn short but covering the loins",
+  "debuffed": "It leans its whole weight on the chapel door, knees buckling, its enormous palm hanging limp.",
+  "cry": "It knocks hard on its own chapel door with its enormous fist, stern and booming.",
+  "windup": "It turns away to the left, the chapel door hugged back against its shoulder in both hands.",
+  "attack": "It slams the flat of the chapel door far out to the right with both arms, grim.",
+  "defeated": "It sits hunched in a heap under its shrouds, head down, the split chapel door beside it.",
+  "grip": "both hands"
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Iron golem, a hulking domed body of black iron pierced with cross-shaped holes, old-gold disc behind a tiny sunk head, column legs, boulder-sized censer on a chain",
   "idle": "It stands stern and still, the boulder-sized censer turning slowly on its short-held chain beside it.",
@@ -1193,6 +1583,32 @@
   "windup": "It twists far round to the left, one long arm drawn back with its boulder-sized knot held high.",
   "attack": "It whips that long arm out sidelong to the right, the boulder-sized knot at full stretch.",
   "defeated": "It lies in a low, slack coil of loose hide strips, both fists untied.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Egg-shaped polished iron golem, a creature with straight pillar-thick arms, mirror-bright knuckles, molten orange dents, wide-set charcoal legs and a single short eye slit.",
+  "idle": "It leans forward like a boxer, polishing the knuckles of one huge fist with its palm.",
+  "hurt": "Its round chest caves into a deep dent, but it stays planted, fists up, glaring.",
+  "torn": "chest plate caved in, one shoulder plate cracked off, rivets popping out",
+  "debuffed": "It strains to lift its arms, both elbows locked stiff under thick lumps of cooled metal.",
+  "cry": "It holds out one huge fist and beckons with its fingers, cocky and daring.",
+  "windup": "It twists back to the left, one pillar arm cocked far behind it, fist clenched.",
+  "attack": "It drives that pillar arm straight out to the right in a huge punch, body lunging behind.",
+  "defeated": "It lies tipped over like a battered iron ball, both pillar arms splayed on the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Giant golem of smooth grey river boulders hovering slightly apart, a creature with wet brown clay smears, teal light in the gaps, oversized fist stones and one round head stone.",
+  "idle": "It calmly juggles a slow ring of its own river stones between its huge boulder hands.",
+  "hurt": "Its body bursts apart at the middle, boulders scattering to the left, the head stone tilting.",
+  "torn": "one shoulder boulder split in two, clay smears broken off, chest stone cracked",
+  "debuffed": "It droops low, its boulders sagging out of line and its fists scraping along the ground.",
+  "cry": "It stacks all its boulders into one towering pillar, the round head stone looming on top.",
+  "windup": "It twists away to the left, both boulder fists hovering high behind its shoulder.",
+  "attack": "It whirls round to the right, both boulder fists flying out far ahead of its arms.",
+  "defeated": "It has settled into a low, silent pile of river stones, the head stone resting on top.",
   "grip": "body"
  },
  {

@@ -12,6 +12,18 @@
   "place": "At dawn, in light fog, in a narrow sea cave mouth"
  },
  {
+  "id": "guardian-normal-c",
+  "pose": "It barges forward with one slab-like bone forearm raised as a shield, the other swept back, its gold chest maw grinding at the viewer.",
+  "movement": true,
+  "place": "At noon, under dark clouds, in a narrow pass between standing cliffs"
+ },
+ {
+  "id": "guardian-normal-d",
+  "pose": "He blocks the way with his iron cell door turned to the viewer, pallid hands grabbing through its bars, one dull eye glowering.",
+  "movement": false,
+  "place": "At night, in a torchlit dungeon passage with wet stone walls"
+ },
+ {
   "id": "guardian-elite-a",
   "pose": "It grinds forward as one solid wall of shields, broken spears levelled, its countless eyes grimly watching the viewer.",
   "movement": true,
@@ -46,6 +58,18 @@
   "pose": "It swings the huge rusted anchor round in a low, crushing arc, needle teeth bared, dead white eyes fixed on the viewer.",
   "movement": true,
   "place": "At low tide, under heavy clouds, on mudflats beside a poor fishing village."
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "pose": "He looms bowed and heavy, the huge ram of his arms levelled at the viewer, its green eyes rolling to fix ahead.",
+  "movement": false,
+  "place": "On a raw afternoon, in sleet, in a castle courtyard with smashed gates"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "pose": "It rears to its full height over the viewer, both boulder-sized bone paws raised to slam down, four toothed jaws spread in a roar.",
+  "movement": true,
+  "place": "On a late winter noon, in melting snow, before a rocky hillside cave"
  },
  {
   "id": "heavyweight-elite-a",
@@ -84,6 +108,18 @@
   "place": "Late in the evening, in drizzle, under a rotten wooden wharf"
  },
  {
+  "id": "rogue-normal-c",
+  "pose": "It creeps belly-up toward the viewer on bent, stick-thin limbs, two dripping stilettos lifted to stab, its upside-down head staring sidelong.",
+  "movement": false,
+  "place": "Late at night, after rain, in a town alley between leaning timber houses"
+ },
+ {
+  "id": "rogue-normal-d",
+  "pose": "She darts past in a low twist, one bronze sickle slashing toward the viewer, the other trailing behind, her sidelong eyes cold with menace.",
+  "movement": true,
+  "place": "At hot sunset, in blowing dust, in a deserted market lane with cloth awnings"
+ },
+ {
   "id": "rogue-elite-a",
   "pose": "It rears off the ground like a closing hood, rope feelers whipping, every hooked mouth on its underside gaping at the viewer.",
   "movement": true,
@@ -118,6 +154,18 @@
   "pose": "It advances behind its raised eye-marked shield, notched longsword drawn back to stab, its many eyes staring every way, some at the viewer.",
   "movement": false,
   "place": "On a grey morning, in drizzle, on a muddy battlefield with broken stakes."
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "pose": "He holds his wavy greatsword high at his shoulder in drilled stillness, the tooth spiral of his face slowly tightening toward the viewer.",
+  "movement": false,
+  "place": "On a golden autumn afternoon, in a trampled vineyard on a gentle slope"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "pose": "It stalks in with its hooked arm crossed before it and its bladed arm raised high, its hollow, starlit head blankly facing the viewer.",
+  "movement": false,
+  "place": "On a frosty night, beneath the high arches of a broken stone aqueduct"
  },
  {
   "id": "balanced-fighter-elite-a",
@@ -156,6 +204,18 @@
   "place": "In the dead of night, in the loft of an old barn"
  },
  {
+  "id": "sniper-normal-c",
+  "pose": "It crouches on its long forearms, neck coiled back to spit its glassy fang, red cheek lamps shining unblinking at the viewer.",
+  "movement": false,
+  "place": "In the dead of night, at the far end of a long salt warehouse"
+ },
+ {
+  "id": "sniper-normal-d",
+  "pose": "He sits low with his very long musket rested on one raised knee, breath held, his huge gold eye fixed on the viewer.",
+  "movement": false,
+  "place": "On an overcast afternoon, on a mossy forest bank above a cart road"
+ },
+ {
   "id": "sniper-elite-a",
   "pose": "It folds down low with its black bow drawn flat across its body, motionless, eyeless head tilted, long feelers tasting the air.",
   "movement": false,
@@ -190,6 +250,18 @@
   "pose": "It hunches forward, feathers bristling, bone barbs flying from its many gaping beaks, its violet eyes fixed on the viewer.",
   "movement": true,
   "place": "On a bleak winter afternoon, beside an empty gallows on a snowy hill"
+ },
+ {
+  "id": "shooter-normal-c",
+  "pose": "He draws two shortbows at once with four long arms, one aimed high, one low, each half-face staring along its own arrow.",
+  "movement": false,
+  "place": "On a bright, windy noon, on the wooden walkway of a town wall"
+ },
+ {
+  "id": "shooter-normal-d",
+  "pose": "It crawls straight at the viewer on dozens of finger-like legs, headless, black thorns bursting upward from its pulsing yellow-lit back chimneys.",
+  "movement": true,
+  "place": "At dusk, in drizzle, in a wide muddy siege trench with wicker walls"
  },
  {
   "id": "shooter-elite-a",
@@ -228,6 +300,18 @@
   "place": "At low tide, in hot hazy sun, among tide pools"
  },
  {
+  "id": "thrower-normal-c",
+  "pose": "He bellows at the viewer beneath his blind bone cap, his whip-long arm coiled far behind him, a bearded axe ready to fly.",
+  "movement": true,
+  "place": "On a clear winter morning, on a snowy fjord shore beside turf houses"
+ },
+ {
+  "id": "thrower-normal-d",
+  "pose": "It strides in tall and haughty, a twisted tusk javelin poised beside its sail crest, dead ivory eyes glaring down its long bill at the viewer.",
+  "movement": false,
+  "place": "On a breezy noon, on a long sandbank between two tidal channels"
+ },
+ {
   "id": "thrower-elite-a",
   "pose": "It whirls two cracked headstones around itself on long coiling feelers, sideways mouth hanging open, its hunched bulk facing the viewer.",
   "movement": true,
@@ -262,6 +346,18 @@
   "pose": "It swells tight and sprays scalding black brew from every crooked pipe, its stretched face moaning silently at the viewer.",
   "movement": true,
   "place": "By firelight, in a large brick brewery cellar with broken barrels"
+ },
+ {
+  "id": "artillerist-normal-c",
+  "pose": "It bucks backward on a dozen strong arms as its bronze cannon blasts burning shot past the viewer, four blurred faces mouthing orders.",
+  "movement": true,
+  "place": "On a smoky evening, on an earthen gun battery with broken wicker baskets"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "pose": "It sags low in the air above the viewer, slack folds clenching tight, hissing green acid raining from every puckered spout.",
+  "movement": true,
+  "place": "On a yellow, stormy afternoon, above a farmyard with torn thatched roofs"
  },
  {
   "id": "artillerist-elite-a",
@@ -300,6 +396,18 @@
   "place": "At grey noon, in a shuttered parlour with covered furniture"
  },
  {
+  "id": "hexer-normal-c",
+  "pose": "He swings the silver censer round in a slow, wide ring of heavy violet smoke, his grave, heavy-lidded eyes on the viewer.",
+  "movement": true,
+  "place": "Early in the morning, on the steep stone stairs of a mountain temple"
+ },
+ {
+  "id": "hexer-normal-d",
+  "pose": "It curves its long, swaying neck into a tall hook over the viewer, every plum mouth softly humming, turquoise light glowing in each throat.",
+  "movement": false,
+  "place": "On a still, warm night, in an old orchard of crooked apple trees"
+ },
+ {
   "id": "hexer-elite-a",
   "pose": "He whispers feverishly over his floating book, inky feelers beckoning, living black ink spilling from the pages toward the viewer.",
   "movement": false,
@@ -334,6 +442,18 @@
   "pose": "It doubles over and spews drifting clouds of bursting blue light at the viewer, mouth agape, black eyes vacant.",
   "movement": true,
   "place": "On a moonless night, in warm rain, on a muddy fishpond bank"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "pose": "He stands rigid before the viewer, cracked glowing fingers spread, jaw clenched, gold starfire showering in every direction from his burning crown.",
+  "movement": false,
+  "place": "At night, in falling ash, in a burnt town street of black timbers"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "pose": "It flings its huge mantle fins wide, white lightning forking from their edges, its tiny, pitiless eyes fixed on the viewer.",
+  "movement": true,
+  "place": "On a wild night, in driving rain, on a long stone harbour breakwater"
  },
  {
   "id": "area-damage-wizard-elite-a",
@@ -372,6 +492,18 @@
   "place": "By dim lantern light, in an old mine tunnel with broken props"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "pose": "She levels her living-eyed staff straight at the viewer, a heavy black bolt swelling before it, all three eyes sternly focused.",
+  "movement": false,
+  "place": "At windy dusk, before the stone doorway of a grassy burial mound"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "pose": "It kneels, towering and still, blank face lifted skyward, crimson light swirling into a lance inside its holed chest toward the viewer.",
+  "movement": false,
+  "place": "Before dawn, under falling ash, in a wide crater of black rock"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "pose": "It stands in a cold trance, withered arms hanging, eyes upturned, an icy white bolt breaking from its clear skull toward the viewer.",
   "movement": false,
@@ -406,6 +538,18 @@
   "pose": "It pulls its own rib cage open, yellow light flooding out, ghostly long-fanged fish swarming at the viewer, its mouth gaping blindly.",
   "movement": true,
   "place": "At night, in the flooded hold of a wooden ship"
+ },
+ {
+  "id": "summoner-normal-c",
+  "pose": "It tilts its wide silver basin toward the viewer in joyless reverence, giant toothed black worms rising out of the spilling black water.",
+  "movement": false,
+  "place": "On a grey evening, in a flooded village street between empty cottages"
+ },
+ {
+  "id": "summoner-normal-d",
+  "pose": "He throws both wide sleeves forward, fanged orange eyeballs straining toward the viewer on their feeler tethers, his sightless face muttering with effort.",
+  "movement": true,
+  "place": "By candlelight, on the bare stage of an abandoned theatre with torn curtains"
  },
  {
   "id": "summoner-elite-a",
@@ -444,6 +588,18 @@
   "place": "By candlelight, beside a sunken bath in a drowned temple"
  },
  {
+  "id": "support-mage-normal-c",
+  "pose": "He trudges at the viewer beneath his raised banner of living skin, its sign blazing, his long drooping face chanting mournfully.",
+  "movement": false,
+  "place": "On a cold, overcast morning, in a plundered supply yard with broken wagons"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "pose": "It leans close and slowly reaches its long bone-white feelers toward the viewer, rosy light glowing along them, its dark teal mouth opening.",
+  "movement": false,
+  "place": "At daybreak, in a long stone infirmary hall with empty straw beds"
+ },
+ {
   "id": "support-mage-elite-a",
   "pose": "It draws a glowing sea-green membrane wide between its twelve hands like a web, breastbone eyes patiently watching the viewer through it.",
   "movement": false,
@@ -478,6 +634,18 @@
   "pose": "It shakes its bone rattle of teeth overhead, snarling a curse at the viewer, black brine creeping out from beneath it.",
   "movement": true,
   "place": "At night, in warm mist, in a mangrove swamp of tangled roots"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "pose": "She holds out a straw poppet burning with green fire, long crooked neck craning round it, lips curled as she hisses at the viewer.",
+  "movement": false,
+  "place": "At late dusk, outside a crooked turf hut in a dark alder wood"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "pose": "It squats low with both arms spread wide, amber signs blazing across its bare belly, wavy-slit eyes glaring hypnotically at the viewer.",
+  "movement": false,
+  "place": "On a dark night, in sea fog, among sand dunes with tall grass"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -516,6 +684,18 @@
   "place": "At evening, in drifting mist, beneath an old stone bridge"
  },
  {
+  "id": "animal-master-normal-c",
+  "pose": "He flings his bony perch arm forward, the eyeless four-winged hawk bursting off it, scarlet talons spread, his piercing stare on the viewer.",
+  "movement": true,
+  "place": "On a bright, cold morning, on a high hillside of purple heather"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "pose": "It hooks the towering spider crab's foreleg with its long goad and hauls it toward the viewer, scowling sourly with both crowded eyes.",
+  "movement": true,
+  "place": "On a grey, gusty afternoon, on a shingle spit hung with torn fishing nets"
+ },
+ {
   "id": "animal-master-elite-a",
   "pose": "It lets the long rusted chain run loose as its bull-sized anglerfish stalks at the viewer, its one green eye glowering above.",
   "movement": true,
@@ -550,6 +730,18 @@
   "pose": "It balances on one leg in a silent fighting stance, palms raised, stinging threads drifting toward the viewer, its bell slowly pulsing rose.",
   "movement": false,
   "place": "By moonlight, in a flooded monastery wash house with stone basins"
+ },
+ {
+  "id": "monk-normal-c",
+  "pose": "He weaves in low behind one huge bone fist, the other cocked to punch, chin tucked and teeth gritted at the viewer.",
+  "movement": true,
+  "place": "By lantern light, in a tavern cellar fighting pit with plank fences"
+ },
+ {
+  "id": "monk-normal-d",
+  "pose": "It drops from above onto the viewer, headless, long frog-like legs folded, both open palms thrust first, their raw-pink mouths gasping wide.",
+  "movement": true,
+  "place": "At moonrise, under broken clouds, over the tiled roofs of an old town"
  },
  {
   "id": "monk-elite-a",

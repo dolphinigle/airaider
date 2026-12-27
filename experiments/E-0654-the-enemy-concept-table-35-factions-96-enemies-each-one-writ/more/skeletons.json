@@ -1,0 +1,1000 @@
+{
+ "plan": [
+  {
+   "id": "guardian-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Broad barrow house-guard skeleton that locks its round wooden shield forward and chops with an axe.",
+   "wears": "spectacled iron helm, rotten wolf-grey cloak, mail scraps",
+   "colours": [
+    "old iron",
+    "faded ochre",
+    "wolf grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Eastern garrison skeleton that crouches behind a tiger-faced tower shield and hacks with a broad chopper.",
+   "wears": "laced leather plate coat, round brimmed helmet",
+   "colours": [
+    "rust orange",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tall mercenary skeleton that heaves a two-handed sword as long as itself through whole pike ranks.",
+   "wears": "slashed puffed sleeves, dented breastplate, wide feathered beret",
+   "colours": [
+    "wine red",
+    "tarnished steel",
+    "dirty cream"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hunched, long-armed troll skeleton that swings an iron-headed battering ram like a club.",
+   "wears": "broken siege harness, rusty chain belt",
+   "colours": [
+    "moss grey",
+    "rust",
+    "dark wood brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Foot knight skeleton that hooks, stabs and hammers with a poleaxe held in both hands.",
+   "wears": "full rusted plate, snout-visored helmet hanging open",
+   "colours": [
+    "rust",
+    "old iron",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Arena fighter skeleton that snares its foe with a weighted net, then stabs with a trident.",
+   "wears": "bronze shoulder guard, wide belt, sand-coloured loincloth",
+   "colours": [
+    "verdigris",
+    "sand",
+    "bone"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hill clan skeleton painted in blue spirals that leaps in, hacking with a two-handed hooked falx.",
+   "wears": "twisted bronze neck ring, scrap of checked cloth",
+   "colours": [
+    "woad blue",
+    "bone",
+    "bronze"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "member": "skeletal beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Riderless warhorse skeleton that gallops into the line, biting and smashing with iron-shod hooves.",
+   "wears": "cracked iron face plate, shredded crimson horse cloth",
+   "colours": [
+    "dark bone",
+    "faded crimson",
+    "old iron"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Musketeer skeleton that steadies a heavy matchlock on a forked rest and fires one huge ball.",
+   "wears": "floppy wide hat, buff leather coat, powder-bottle bandolier",
+   "colours": [
+    "buff leather",
+    "dull teal",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Eastern archer skeleton that slowly draws a black lacquered bow far taller than itself.",
+   "wears": "one-shouldered indigo robe, black war cap, single armour sleeve",
+   "colours": [
+    "indigo",
+    "black",
+    "ivory"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Dragoon skeleton, long without its horse, that fires and reloads a short flintlock carbine at speed.",
+   "wears": "crested iron helmet, brick-red coat, tall riding boots",
+   "colours": [
+    "brick red",
+    "tarnished brass",
+    "bone"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "member": "bone construct",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Four-armed skeleton wired from two archers, shooting two light crossbows while its spare hands reload.",
+   "wears": "crossed bolt belts, iron skullcap, short dark kilt",
+   "colours": [
+    "mismatched bone",
+    "copper",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Southern warrior skeleton that hurls many-bladed throwing knives from behind a long woven shield.",
+   "wears": "iron neck rings, hide kilt, brass arm coils",
+   "colours": [
+    "dark brown bone",
+    "brass",
+    "brick orange"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Burly siege soldier skeleton that whips fist-sized lead shot overhead with a long staff sling.",
+   "wears": "pointed nasal helmet, padded grey coat, shot bag",
+   "colours": [
+    "lead grey",
+    "faded olive",
+    "rust"
+   ]
+  },
+  {
+   "id": "artillerist-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Fortress gunner skeleton that braces a seven-barrelled volley gun at its hip and sweeps the field.",
+   "wears": "blackened breastplate, leather apron, tasselled fatigue cap",
+   "colours": [
+    "gunmetal",
+    "soot black",
+    "dull mustard"
+   ]
+  },
+  {
+   "id": "artillerist-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "War-galley marine skeleton that pumps liquid fire across the enemy line from a bronze siphon.",
+   "wears": "bronze scale vest, wet-hide hood, copper back tank",
+   "colours": [
+    "verdigris",
+    "flame orange",
+    "sea grey"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Barrow priest skeleton that slams down a stone-headed staff, making bone spikes burst up everywhere.",
+   "wears": "undyed wool mantle, bronze sun disc, bare ribs",
+   "colours": [
+    "stone grey",
+    "bronze",
+    "peat brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pyre mage skeleton with cracked, fire-whitened bones that rains embers from a brazier-topped staff.",
+   "wears": "scorched maroon robe, burnt to the knees",
+   "colours": [
+    "ash white",
+    "maroon",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hooded grave wizard skeleton that aims a slim black wand and looses one violet lance.",
+   "wears": "deep-hooded black robe, silver clasp, trailing sleeves",
+   "colours": [
+    "black",
+    "violet",
+    "pale bone"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Jungle temple priest skeleton that levels a jade-headed sceptre and shoots one bright turquoise bolt.",
+   "wears": "ragged tall feather crest, jade ear discs, painted hip cloth",
+   "colours": [
+    "turquoise",
+    "jade green",
+    "faded red"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Eastern ritual swordmage skeleton that lights paper charms along its straight sword and slashes with crimson fire.",
+   "wears": "tattered yellow ritual robe, square black cap",
+   "colours": [
+    "dull yellow",
+    "crimson",
+    "black"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Winter-dead battle mage skeleton that reaps the front with a war scythe edged in ice.",
+   "wears": "frost-stiff blue half cloak, iron shoulder plates",
+   "colours": [
+    "frost white",
+    "grave blue",
+    "old iron"
+   ]
+  },
+  {
+   "id": "summoner-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Battlefield necromancer's skeleton that holds up a glowing raven skull, calling down flocks of bone ravens.",
+   "wears": "ragged slate mantle, high collar, bone charms",
+   "colours": [
+    "slate",
+    "raven black",
+    "cold white"
+   ]
+  },
+  {
+   "id": "summoner-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ancient earth-priest skeleton that scatters dragon teeth, from which small armed skeletons sprout and charge.",
+   "wears": "clay-stained draped robe, bronze leaf crown, tooth pouch",
+   "colours": [
+    "clay red",
+    "verdigris",
+    "bone"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Army chaplain skeleton that raises a glowing silver hand-shaped reliquary, laying shields of light on comrades.",
+   "wears": "rusty mail under torn white stole, black cassock",
+   "colours": [
+    "black",
+    "tarnished silver",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Regimental drummer skeleton whose deep blue-glowing drumbeats quicken and harden the marching dead.",
+   "wears": "faded striped army coat, crossbelt, dented tall cap",
+   "colours": [
+    "faded green",
+    "dirty white",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bog witch skeleton with peat-black bones that hammers glowing nails into a wooden effigy, crippling foes.",
+   "wears": "dripping reed cape, knotted leather cap",
+   "colours": [
+    "peat black",
+    "reed green",
+    "sickly yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Northern curse-caster skeleton that points a rune-cut pole with a burning-eyed horse skull at victims.",
+   "wears": "heavy blue wool cloak, sealskin hood, amber beads",
+   "colours": [
+    "dark blue",
+    "amber",
+    "driftwood grey"
+   ]
+  },
+  {
+   "id": "paladin-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Eastern temple warrior skeleton that guards with a long-bladed polearm while glowing prayer beads mend comrades.",
+   "wears": "white head cowl, black armour under torn saffron robe",
+   "colours": [
+    "saffron",
+    "off-white",
+    "black"
+   ]
+  },
+  {
+   "id": "paladin-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Vigil knight skeleton that swings a flail behind a candle-rimmed kite shield whose light heals.",
+   "wears": "mail hauberk, open skull-hugging helm, black-white surcoat",
+   "colours": [
+    "black",
+    "wax white",
+    "candle gold"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "War-herd driver skeleton that prods a huge long-horned bull skeleton into the enemy with a goad.",
+   "wears": "ox-hide vest, bronze-studded belt, leather cap",
+   "colours": [
+    "red-brown",
+    "bronze",
+    "chalk white"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "member": "skeleton",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Desert scout skeleton that unleashes a towering, axe-beaked running bird skeleton to peck and kick.",
+   "wears": "wrapped sand-coloured headcloth, long split robe, leash glove",
+   "colours": [
+    "sand",
+    "faded purple",
+    "sun-bleached bone"
+   ]
+  }
+ ],
+ "read": 0,
+ "rows": [
+  {
+   "id": "guardian-normal-c",
+   "who": "Broad barrow house-guard skeleton that locks its round wooden shield forward and chops with an axe.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Broad, short-legged skeleton of dark honey-brown bone, wide skull, front teeth filed with straight grooves, pale gold lights, broken spearhead lodged in the breastbone",
+   "expression": "stubborn, teeth clenched",
+   "clothes": "old-iron helmet with a spectacle guard around the sockets, scraps of mail over the shoulders, rotten wolf-grey cloak, ochre leg wraps",
+   "weapon": "bearded iron axe and big round faded-ochre wooden shield",
+   "colours": [
+    "old iron",
+    "faded ochre",
+    "wolf grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "who": "Eastern garrison skeleton that crouches behind a tiger-faced tower shield and hacks with a broad chopper.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Stocky crouching skeleton of dull cream bone, flat-cheeked round skull, black prison-style brand on the cheekbone, rust-orange lights, one shoulder blade cracked through",
+   "expression": "wary, peering over shield",
+   "clothes": "round wide-brimmed iron helmet with a faded red tassel, black laced leather plate coat hanging loose, rust-orange rags at the hips, cloth shoes",
+   "weapon": "broad heavy chopping sword and painted tiger-faced tower shield",
+   "colours": [
+    "rust orange",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-c",
+   "who": "Tall mercenary skeleton that heaves a two-handed sword as long as itself through whole pike ranks.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall, long-armed skeleton of greyish-cream bone, long skull with a jutting chin, pike-tip holes punched through several ribs, wine-red lights",
+   "expression": "swaggering, contemptuous stare",
+   "clothes": "wide wine-red beret with broken feathers, dented steel breastplate, slashed puffed sleeves of wine red and dirty cream in tatters, one ragged striped hose leg",
+   "weapon": "huge two-handed sword with side spikes above the grip",
+   "colours": [
+    "wine red",
+    "tarnished steel",
+    "dirty cream"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "who": "Hunched, long-armed troll skeleton that swings an iron-headed battering ram like a club.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "House-door-tall hunched troll skeleton, knuckles near the ground, thick moss-grey bones, long sloping skull, huge underbite of crooked teeth, tiny deep-set white lights",
+   "expression": "dull, sullen glower",
+   "clothes": "broken leather siege harness with iron rings across the bare ribs, rusty chain belt, scrap of rotten sacking at the hips",
+   "weapon": "tree-thick wooden battering ram with rusty iron head",
+   "colours": [
+    "moss grey",
+    "rust",
+    "dark wood brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "who": "Foot knight skeleton that hooks, stabs and hammers with a poleaxe held in both hands.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall square-shouldered skeleton of ash-grey bone, long stern skull with a dented forehead, deep blue lights, rust streaks running down like tears",
+   "expression": "stern, measuring stare",
+   "clothes": "full rusted plate armour gaping at the joints, helmet with a pointed snout visor hanging open on one hinge, frayed grave-blue cloth belt",
+   "weapon": "long poleaxe with axe blade, hammer and spike",
+   "colours": [
+    "rust",
+    "old iron",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "who": "Desert city soldier skeleton that thrusts and sweeps with a broad-bladed spear in both hands.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Rangy, long-armed skeleton of warm sand-pale bone, high-cheeked skull with three claw gouges across the face, sea-green lights, one crooked collarbone",
+   "expression": "stalking, head lowered",
+   "clothes": "pointed iron helmet with a torn mail curtain, round iron chest plate strapped over bare ribs, faded plum sash, wide ragged plum trousers, bare feet",
+   "weapon": "long two-handed spear with broad leaf-shaped blade",
+   "colours": [
+    "faded plum",
+    "old iron",
+    "sand"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "who": "Hill clan skeleton that leaps in howling and hacks with a two-handed hooked falx.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Long-shinned skeleton of bright pale bone, woad-blue spirals painted over skull, ribs and limbs, high narrow skull, blazing white-blue lights",
+   "expression": "howling, jaw flung open",
+   "clothes": "thick twisted bronze neck ring, one bronze armband, scrap of faded blue checked cloth knotted at the hips",
+   "weapon": "two-handed falx, long iron hook sharpened on the inside",
+   "colours": [
+    "woad blue",
+    "bone",
+    "bronze"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "who": "Jungle warrior skeleton that bounds in, smashing and tearing with an obsidian-toothed wooden war club.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Compact, deep-ribbed skeleton of reddish-brown bone, broad skull painted black with one marigold-yellow band across the sockets, fierce yellow lights, front teeth filed to points",
+   "expression": "war-crazed, teeth bared",
+   "clothes": "long knotted marigold-yellow loincloth with frayed ends, black cord bands around upper arms and shins, string of obsidian flakes around the neck bones",
+   "weapon": "long flat two-handed war club, edges set with obsidian teeth",
+   "colours": [
+    "obsidian black",
+    "marigold yellow",
+    "reddish-brown bone"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "who": "Musketeer skeleton that steadies a heavy matchlock on a forked rest and fires one huge ball.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Big-framed skeleton of smoke-yellowed bone, long horse-jawed skull, powder burns freckling one cheekbone, one teal light, the other socket plugged with a coin",
+   "expression": "patient, sighting down barrel",
+   "clothes": "floppy wide-brimmed smoke-grey hat, long buff leather coat split at the seams, bandolier of wooden powder bottles, dull teal sash, bucket-topped boots",
+   "weapon": "heavy matchlock musket and forked iron-tipped rest",
+   "colours": [
+    "buff leather",
+    "dull teal",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "who": "Ancient siege soldier skeleton that braces a bronze-framed bolt-thrower against its breastbone and shoots iron bolts.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Long-backed, thick-wristed skeleton of smooth ivory bone, bald oval skull with a bronze plate pinned over one temple, one deep indigo light, one dark socket",
+   "expression": "calm, exact aim",
+   "clothes": "cracked ox-blood leather cuirass with hanging strips at the hips, faded indigo neck cloth, bronze forearm guard, long bolt case on the back, laced ankle boots",
+   "weapon": "bronze-framed hand ballista with twisted sinew springs, iron bolts",
+   "colours": [
+    "bronze",
+    "ox-blood red",
+    "ivory"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "who": "Dragoon skeleton, long without its horse, that fires and reloads a short flintlock carbine at speed.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Bandy-legged skeleton of clean chalky bone, short snub skull with a sabre cut through the cheekbone, brass-yellow lights, a cartridge clenched between its teeth",
+   "expression": "brisk, biting down hard",
+   "clothes": "brass helmet with a ragged black crest, short brick-red coat with tarnished buttons open over the ribs, cartridge box, tall riding boots",
+   "weapon": "short flintlock carbine on a shoulder strap",
+   "colours": [
+    "brick red",
+    "tarnished brass",
+    "bone"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "who": "Four-armed skeleton wired from two archers, shooting two light crossbows while its spare hands reload.",
+   "member": "bone constructs",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Middle-sized four-armed skeleton, upper half pale, lower arms dark brown, copper wire lashing the double shoulders, narrow skull, one copper light, one white",
+   "expression": "twitchy, darting glare",
+   "clothes": "plain iron skullcap, two charcoal leather bolt belts crossed over bare ribs, short ragged charcoal kilt, cracked ankle boots",
+   "weapon": "two light crossbows, spare hands holding bolts",
+   "colours": [
+    "mismatched bone",
+    "copper",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "who": "Southern warrior skeleton that hurls many-bladed throwing knives from behind a long woven shield.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall long-limbed skeleton of dark brown bone, elegant long skull, rows of white dots painted along brow and cheekbones, bright brass-coloured lights",
+   "expression": "fierce, chin thrust out",
+   "clothes": "stack of iron rings around the neck bones, coiled brass on both upper arms, brick-orange hide kilt, spare throwing knives at the back",
+   "weapon": "many-bladed iron throwing knives and long oval woven shield",
+   "colours": [
+    "dark brown bone",
+    "brass",
+    "brick orange"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "who": "Burly siege soldier skeleton that whips fist-sized lead shot overhead with a long staff sling.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Burly thick-armed skeleton of dull grey bone, blocky skull with a lead ball sunk in the temple, olive-green lights, one elbow bound with iron bands",
+   "expression": "straining, teeth bared",
+   "clothes": "pointed rusty helmet with a nose guard, padded grey coat split open down the front, faded olive hood around the neck, heavy shot bag",
+   "weapon": "long wooden staff sling loaded with lead shot",
+   "colours": [
+    "lead grey",
+    "faded olive",
+    "rust"
+   ]
+  },
+  {
+   "id": "artillerist-normal-c",
+   "who": "Fortress gunner skeleton that braces a seven-barrelled volley gun at its hip and sweeps the field.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Wide-hipped, heavy-legged skeleton of grey powder-stained bone, broad skull, clay pipe stub clamped in its teeth, mustard-yellow lights behind drifting smoke",
+   "expression": "dour, braced for recoil",
+   "clothes": "mustard tasselled soft cap, blackened breastplate, long scorched leather apron, one thick shoulder pad, soot-black boots",
+   "weapon": "seven-barrelled flintlock volley gun",
+   "colours": [
+    "gunmetal",
+    "soot black",
+    "mustard"
+   ]
+  },
+  {
+   "id": "artillerist-normal-d",
+   "who": "Hulking ogre skeleton that hefts a fortress swivel gun under one arm and sprays grapeshot everywhere.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Ogre skeleton twice a soldier's height, barrel-wide ribs, thick salt-grey bones, small low-browed skull with a jutting jaw, one broken tusk, flame-orange lights",
+   "expression": "surly, squinting through smoke",
+   "clothes": "ragged grave-blue army coat far too small, split at the shoulders and open over the ribs, rope belt hung with shot bags, sackcloth loincloth, bare feet",
+   "weapon": "heavy iron swivel gun with flared muzzle and smoking match",
+   "colours": [
+    "old iron",
+    "grave blue",
+    "salt grey"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "who": "Barrow priest skeleton that slams down a stone-headed staff, making bone spikes burst up everywhere.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Gaunt big-handed skeleton of peat-brown bone, heavy long skull with a neat round hole cut in the brow, stone-white light shining through it",
+   "expression": "solemn, dreadful wrath",
+   "clothes": "undyed stone-grey wool mantle pinned with a bone pin, large bronze sun disc hanging on the bare ribs, shaggy sheepskin kilt",
+   "weapon": "stone-headed staff raising sharp bone spikes",
+   "colours": [
+    "stone grey",
+    "bronze",
+    "peat brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "who": "Pyre mage skeleton that rains embers over the enemy from a brazier-topped staff.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Thin brittle skeleton of ash-white bone crazed with fine fire cracks, ember glow inside them, blackened teeth, small flames dancing on the bare skull",
+   "expression": "feverish, burning stare",
+   "clothes": "scorched maroon robe with a standing collar, burnt away to the knees and smouldering at the edges, charred cord belt",
+   "weapon": "long iron staff topped with a blazing brazier",
+   "colours": [
+    "ash white",
+    "maroon",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "who": "Hooded grave wizard skeleton that aims a slim black wand and looses one violet lance.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall narrow skeleton of pale bone, long hollow-cheeked skull half lost in shadow, burning violet lights, violet glow creeping along the pointing arm",
+   "expression": "cold, unhurried menace",
+   "clothes": "deep-hooded black robe reaching the ground, tarnished silver clasp shaped like a moth, long trailing torn sleeves",
+   "weapon": "slim black wand shooting a violet lance",
+   "colours": [
+    "black",
+    "violet",
+    "pale bone"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "who": "Jungle temple priest skeleton that levels a jade-headed sceptre and shoots one bright turquoise bolt.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Compact skeleton of red-dusted bone, tall back-sloping skull with small jade discs set in the front teeth, bright turquoise lights",
+   "expression": "haughty, half-turned glare",
+   "clothes": "ragged tall crest of turquoise feathers, large jade ear discs hung from the headband, jade bead collar, fringed faded-red kilt, sandals",
+   "weapon": "short jade-headed sceptre glowing turquoise",
+   "colours": [
+    "turquoise",
+    "jade green",
+    "faded red"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-c",
+   "who": "Eastern ritual swordmage skeleton that lights paper charms along its straight sword and slashes with crimson fire.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Lithe skeleton of old-ivory bone, slim pointed skull with a crimson seal stamped on the forehead, crimson lights, two fingers raised in a sign",
+   "expression": "severe, chanting",
+   "clothes": "stiff square black cap, tattered saffron-yellow ritual robe with black borders open over the ribs, wide black sash full of paper charms",
+   "weapon": "straight sword covered in burning crimson-lit paper charms",
+   "colours": [
+    "saffron yellow",
+    "crimson",
+    "black"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "who": "Winter-dead battle mage skeleton that reaps the front with a war scythe edged in ice.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Long-backed skeleton of frost-white bone, clear ice filling the ribcage, sharp-cheeked bare skull with frozen cracks, pale blue mist pouring from the sockets",
+   "expression": "bleak, frozen snarl",
+   "clothes": "frost-stiff grave-blue half cloak, old-iron plates on both shoulders, frozen leather belt, stiff rags around the shins",
+   "weapon": "straight-bladed war scythe edged with blue ice",
+   "colours": [
+    "frost white",
+    "grave blue",
+    "old iron"
+   ]
+  },
+  {
+   "id": "summoner-normal-c",
+   "who": "Battlefield bone-caller skeleton that holds up a glowing raven skull, calling down flocks of bone ravens.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Stooped, sharp-shouldered skeleton of weathered slate-tinged bone, narrow skull pecked full of small beak holes, cold white light leaking from every hole",
+   "expression": "hungry, skyward stare",
+   "clothes": "ragged slate mantle with a tall stiff collar, strings of small bone charms across the ribs, raven-black torn under-robe",
+   "weapon": "glowing raven skull, flock of small bone ravens",
+   "colours": [
+    "slate",
+    "raven black",
+    "cold white"
+   ]
+  },
+  {
+   "id": "summoner-normal-d",
+   "who": "Ancient earth-priest skeleton that scatters dragon teeth, from which small armed skeletons sprout and charge.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Knobbly-jointed skeleton of clay-red stained bone, broad flat-topped skull, dried clay filling one cheek, warm copper lights, wheat stalks sprouting from the spine",
+   "expression": "stern, pronouncing doom",
+   "clothes": "verdigris bronze leaf crown, clay-stained draped robe over one shoulder, bulging leather tooth pouch at a rope belt, bare feet",
+   "weapon": "handful of dragon teeth, small sprouting spear skeletons",
+   "colours": [
+    "clay red",
+    "verdigris",
+    "bone"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "who": "Army chaplain skeleton that raises a glowing silver hand-shaped reliquary, laying shields of light on comrades.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Medium skeleton of clean cream bone, wide calm skull with a tarnished silver coin fixed over one socket, pale gold light in the other",
+   "expression": "grave, imploring",
+   "clothes": "long black cassock torn open over the ribs, rusty mail collar and sleeves, torn white stole with silver thread, plain black skullcap",
+   "weapon": "silver hand-shaped reliquary shining with pale gold light",
+   "colours": [
+    "black",
+    "tarnished silver",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "who": "Regimental drummer skeleton whose deep blue-glowing drumbeats quicken and harden the marching dead.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Full-grown long-legged skeleton of dirty-white bone, square-chinned skull with a bayonet hole in the cheekbone, blue light pulsing inside the ribs",
+   "expression": "rigid, marching stare",
+   "clothes": "dented tall cap with a bent brass plate, faded green and dirty-white striped army coat, wide crossbelt, buttoned gaiters on bare shins",
+   "weapon": "large blue-glowing war drum and two bone drumsticks",
+   "colours": [
+    "faded green",
+    "dirty white",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "who": "Bog witch skeleton that hammers glowing nails into a wooden effigy, crippling foes.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Squat, twisted skeleton of glossy peat-black bone, lopsided skull, long yellow teeth, sickly yellow lights, pondweed and a small toad inside the ribs",
+   "expression": "malicious toothy grin",
+   "clothes": "dripping reed-green cape of plaited rushes, tight knotted leather cap, old noose-like cord around the neck bones, muddy eel-skin skirt",
+   "weapon": "small iron hammer and wooden effigy with glowing nails",
+   "colours": [
+    "peat black",
+    "reed green",
+    "sickly yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "who": "Northern curse-caster skeleton that points a rune-cut pole with a burning-eyed horse skull at victims.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall raw-boned skeleton of driftwood-grey bone, sunken-templed skull with a row of runes carved down the jaw, one amber stone wedged in a socket",
+   "expression": "accusing, jaw half open",
+   "clothes": "dark blue heavy wool cloak, grey sealskin hood, three strings of amber beads across bare ribs, rough fur-topped shoes",
+   "weapon": "rune-cut pole topped with amber-eyed horse skull",
+   "colours": [
+    "dark blue",
+    "amber",
+    "driftwood grey"
+   ]
+  },
+  {
+   "id": "paladin-normal-c",
+   "who": "Eastern temple warrior skeleton that bars the way with an iron ringed staff, glowing beads mending comrades.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Large deep-chested skeleton of tawny bone, heavy round skull with six small dots burned into the brow, saffron light in the sockets",
+   "expression": "unmoved, watchful frown",
+   "clothes": "off-white linen cowl framing the skull, black laced armour under a torn saffron robe, huge glowing wooden prayer beads, straw sandals",
+   "weapon": "thick iron war staff topped with heavy iron rings",
+   "colours": [
+    "saffron",
+    "off-white",
+    "black"
+   ]
+  },
+  {
+   "id": "paladin-normal-d",
+   "who": "Vigil knight skeleton that swings a flail behind a candle-rimmed kite shield whose light heals.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Sturdy long-armed skeleton of wax-white bone, lean skull with soot-ringed sockets, small steady candle flames burning inside them, wax dripped over the shield arm",
+   "expression": "sleepless, solemn stare",
+   "clothes": "close-fitting open-faced iron helm, loose blackened mail hauberk, tattered surcoat halved black and white, black leather belt, mail leggings",
+   "weapon": "spiked iron flail and tall candle-rimmed kite shield",
+   "colours": [
+    "black",
+    "wax white",
+    "candle gold"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "who": "Warhorse handler skeleton that drives an armoured stallion skeleton on a long chain rein, trampling and kicking.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall, heavy-shouldered skeleton of chalk-white bone, short-faced skull with a deep hoof-shaped dent in the crown, two cracked ribs, dark red lights",
+   "expression": "shouting, jaw wide",
+   "clothes": "blackened mail collar, sleeveless dark red quilted army jack split open over the ribs, wide black belt, thick leather gauntlets, heavy iron-shod boots",
+   "weapon": "long chain rein, unsaddled warhorse skeleton in spiked black head armour",
+   "colours": [
+    "blackened iron",
+    "dark red",
+    "chalk white"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "who": "Desert scout skeleton that unleashes a towering, axe-beaked running bird skeleton to peck and kick.",
+   "member": "skeletons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Slight, long-striding skeleton of sun-bleached bone worn smooth, small fine-jawed skull, faded purple line painted down the chin, lilac-purple lights",
+   "expression": "keen, scanning ahead",
+   "clothes": "sand-coloured headcloth wrapped around skull and neck, long split sand robe with faded purple edging, thick leather leash glove, soft boots",
+   "weapon": "leather leash, towering axe-beaked running bird skeleton",
+   "colours": [
+    "sand",
+    "faded purple",
+    "sun-bleached bone"
+   ]
+  }
+ ],
+ "done": 1
+}

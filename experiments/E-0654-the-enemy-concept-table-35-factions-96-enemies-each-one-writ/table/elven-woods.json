@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Shield-wall knight who locks her tall white kite shield and punches through helmets with a war pick.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "voluptuous",
+  "look": "Creamy fair skin, full mouth, straight dark brows, pointed ears, thick plum-coloured hair spilling from under her helm, dark brown eyes.",
+  "expression": "unimpressed, heavy-browed stare",
+  "clothes": "Open-faced silver helm, low-cut silver scale bodice, short plum cloth skirt over bare thighs, silver gauntlets, tall silver greaves.",
+  "weapon": "tall white kite shield, steel war pick",
+  "colours": [
+   "moon silver",
+   "birch white",
+   "plum"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Heavy-armoured stair guard who traps blades between his ranseur's prongs and shoves attackers back.",
+  "member": "wardens",
+  "sex": "man",
+  "people": "elf",
+  "body": "bara",
+  "look": "Huge, russet-brown skin, heavy brow, pointed ears, bald head, long grey-green beard tied with a bronze ring, pale green eyes, thick bare arms.",
+  "expression": "slow, stony glare",
+  "clothes": "Thick lichen-grey steel breastplate engraved with ferns, great round shoulder guards, moss-green war-kilt, bronze-buckled belt, heavy grey steel greaves.",
+  "weapon": "long three-pronged bronze ranseur",
+  "colours": [
+   "lichen grey",
+   "moss green",
+   "bronze"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Bridge warden who carries a shield on each arm and slams attackers between them.",
   "member": "wardens",
@@ -132,6 +166,40 @@
   "colours": [
    "bark brown",
    "moss green",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Armoured vanguard knight who hooks and hews with a heavy two-handed falx.",
+  "member": "wardens",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Light bronze skin, long straight nose, cleft chin, pointed ears, cropped dark-red hair, sea-green eyes, pale scar across the throat.",
+  "expression": "hard, forward-leaning glare",
+  "clothes": "Engraved bronze breastplate and one large shoulder guard, bare upper arms, dark-green war-kilt, cream waist sash, bronze greaves.",
+  "weapon": "two-handed falx, long blade curving inward",
+  "colours": [
+   "bronze",
+   "deep forest",
+   "cream"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Ironwood clubber who breaks shields and knees with slow swings of a huge studded war club.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "thick",
+  "look": "Dark brown skin, wide jaw, flat broad nose, pointed ears, bleached-gold hair in a tall crest with shaved sides, black eyes, heavy thighs.",
+  "expression": "jaw thrust out, glowering",
+  "clothes": "Black leather chest wrap, black fur hip cloth on an autumn-gold belt, iron bracers, bare midriff, black fur-topped boots.",
+  "weapon": "huge ironwood war club with iron studs",
+  "colours": [
+   "black",
+   "autumn gold",
    "iron grey"
   ]
  },
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Needle-sword duellist who darts in, thrusts once through a gap in the armour, and springs away.",
+  "member": "wardens",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Rosy ivory skin, fine straight features, pointed ears, wavy black hair to the jaw, bright blue eyes, small duelling scar under one eye.",
+  "expression": "cool, appraising look",
+  "clothes": "Short white half-cape over one shoulder, bare chest, tight leaf-green breeches, silver-buckled belt, one white duelling glove, slim white boots.",
+  "weapon": "long needle-thin silver thrusting sword",
+  "colours": [
+   "birch white",
+   "leaf green",
+   "moon silver"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Night stalker who creeps low through the ferns and slashes hamstrings with two short war sickles.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "athletic",
+  "look": "Deep umber skin, lean cheeks, pointed ears, short choppy pale fern-green hair under the hood, wide yellow eyes, charcoal smeared across the jaw.",
+  "expression": "thin, wicked smile",
+  "clothes": "Black-green hooded leather leotard cut high at the hips, charcoal forearm wraps, pale fern-green cord belt, soft charcoal thigh boots.",
+  "weapon": "two short blackened war sickles",
+  "colours": [
+   "black-green",
+   "charcoal",
+   "pale fern"
+  ]
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Silent emissary who bows politely, then slides a thin stiletto between armour plates.",
   "member": "emissaries",
@@ -337,6 +439,40 @@
    "russet",
    "autumn gold",
    "leaf green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Scarred border ranger who hooks shields aside with a bearded war axe and stabs with a knife.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "athletic",
+  "look": "Wind-tanned skin, square jaw, pointed ears, short ragged black hair, grey eyes, three long scars from temple to cheek, muscled stomach.",
+  "expression": "weary, dangerous stare",
+  "clothes": "Short slate-grey cloak, oak-brown leather bustier, hide loincloth, leaf-green waist cord, bare thighs, scuffed brown knee boots.",
+  "weapon": "bearded war axe, long broad knife",
+  "colours": [
+   "slate grey",
+   "oak brown",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Silent emissary who parries with his steel scabbard and cuts with a slim straight sword.",
+  "member": "emissaries",
+  "sex": "man",
+  "people": "elf",
+  "body": "lean",
+  "look": "Cool light-brown skin, narrow clean-shaven face, pointed ears, straight midnight-blue hair falling from his hood, silver eyes, thin silver line painted down his lips.",
+  "expression": "silent, expressionless calm",
+  "clothes": "Long ash-grey hooded sleeveless coat open over a bare chest, midnight-blue sash, close grey trousers, silver wrist guards, soft grey boots.",
+  "weapon": "slim straight sword, plain steel scabbard",
+  "colours": [
+   "ash grey",
+   "moon silver",
+   "midnight blue"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Broad-backed wall archer who heaves back a thick war bow and looses armour-piercing iron arrows.",
+  "member": "wardens",
+  "sex": "man",
+  "people": "elf",
+  "body": "bara",
+  "look": "Enormous shoulders, red-brown skin, hooked nose, pointed ears, black hair in one thick plait, short boxed beard, copper-coloured eyes.",
+  "expression": "teeth gritted with effort",
+  "clothes": "Single bronze shoulder plate strapped over a bare chest, rust-red kilt, black leather belt, black bracer, bronze-studded sandals.",
+  "weapon": "thick black war bow, long iron arrows",
+  "colours": [
+   "rust red",
+   "bronze",
+   "black"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Kneeling arbalester who cranks her windlass crossbow and sends one heavy bolt through plate.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "voluptuous",
+  "look": "Pale freckled skin, strong round chin, pointed ears, straight white-blonde hair cut level at the shoulders, dark blue eyes, small scar across the lips.",
+  "expression": "flat, calculating look",
+  "clothes": "Wide-brimmed silver helmet, padded cream corset pushing up the chest, short deep-green shorts, one silver knee plate, cream gloves, green ankle boots.",
+  "weapon": "heavy silver-limbed crossbow with windlass, long iron bolts",
+  "colours": [
+   "cream",
+   "moon silver",
+   "deep forest"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Night archer with shining pale eyes who sends silent black arrows out of the dark.",
   "member": "wardens",
@@ -541,6 +711,40 @@
    "burnt orange",
    "deep forest",
    "cream"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Armoured line archer who stands his ground and pours steady volleys from a double-curved horn bow.",
+  "member": "wardens",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Smooth deep-brown skin, strong high cheekbones, pointed ears, short black beard along the jaw, long black hair loose below the helm, green eyes.",
+  "expression": "disciplined, level gaze",
+  "clothes": "Open silver helm with a scarlet plume, sleeveless silver scale vest, white war-kilt, scarlet waist cord, bare arms, scarlet knee-high laced sandals.",
+  "weapon": "double-curved horn bow, scarlet-fletched arrows",
+  "colours": [
+   "moon silver",
+   "white",
+   "scarlet"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "War slinger who whirls a long braided sling and cracks skulls with lead bullets.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "athletic",
+  "look": "Golden-olive skin, long narrow face, pointed ears, dark brown hair in a short stubby braid, grey-green eyes, yellow stripe painted down each arm.",
+  "expression": "brows raised, taking aim",
+  "clothes": "Birch-leaf yellow leather breastband, leaf-green hip cloth knotted at one side, lead-grey shot pouch, bare midriff, laced yellow sandals.",
+  "weapon": "long braided sling, lead bullets",
+  "colours": [
+   "birch-leaf yellow",
+   "leaf green",
+   "lead grey"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Front-rank warden who hurls slim leaf-bladed throwing axes, one after another, into the charging enemy.",
+  "member": "wardens",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Tawny skin, long hard-cheeked face, clean-shaven, pointed ears, dark brown hair shaved at the sides and braided back, light grey eyes, scarred forearms.",
+  "expression": "cold, measuring glare",
+  "clothes": "Silver plate on the throwing shoulder, bare chest crossed by one oak-brown axe belt, dark-red leather war-kilt, silver greaves, brown boots.",
+  "weapon": "slim silver throwing axes with leaf-shaped blades",
+  "colours": [
+   "dark red",
+   "oak brown",
+   "moon silver"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Glade hunter who throws heavy bent war sticks that spin low and break shins.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "voluptuous",
+  "look": "Warm fawn-brown skin, wide cheekbones, pointed ears, long loose honey-brown hair with a white streak, dark walnut eyes, white dots across the shoulders.",
+  "expression": "intent, tracking stare",
+  "clothes": "White-spotted fawn deerskin halter, short fringed deerskin skirt, dark walnut leather belt with stick loops, birch-white wrist wraps, bare feet.",
+  "weapon": "heavy bent ironwood throwing sticks",
+  "colours": [
+   "fawn",
+   "birch white",
+   "dark walnut"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "River warden who hurls a barbed fishing spear on a cord and hauls victims in.",
   "member": "wardens",
@@ -745,6 +983,40 @@
    "amber",
    "pine green",
    "bark brown"
+  ]
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "Fungus druid who hurls swollen puffballs that burst into choking clouds of brown spores.",
+  "member": "druids and sages",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Pallid skin dusted with brown spores, heavy-lidded pale brown eyes, pointed ears, shaggy mushroom-white hair to the shoulders, broad muscled chest.",
+  "expression": "dull, unnerving stare",
+  "clothes": "Ochre leather mask over nose and mouth, shoulder mantle of white mushroom caps, bare chest, short ochre hide kilt, dark brown foot wraps.",
+  "weapon": "swollen brown puffballs leaking spores",
+  "colours": [
+   "ochre",
+   "mushroom white",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Bog druidess who hurls stoppered clay pots of black bog acid that eats through leather and skin.",
+  "member": "druids and sages",
+  "sex": "woman",
+  "people": "elf",
+  "body": "athletic",
+  "look": "Dark skin streaked with wet peat, angular face, pointed ears, long black hair in muddy ropes, bright blue eyes, pale splash scars on one shoulder.",
+  "expression": "fierce, daring glare",
+  "clothes": "Wet reed-green woven top, short peat-black skirt, bare midriff, wide rust-brown belt hung with clay pots, long black gloves, peat-black thigh-high wading boots.",
+  "weapon": "stoppered clay pots of smoking black bog acid",
+  "colours": [
+   "peat black",
+   "reed green",
+   "rust brown"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Dusk seer who drives her spiked staff into a fighter's shadow, holding him where he stands.",
+  "member": "druids and sages",
+  "sex": "woman",
+  "people": "elf",
+  "body": "voluptuous",
+  "look": "Birch-white skin, high arched brows, pointed ears, long rowan-red hair in one tight plait, black eyes, dusk-purple paint fading up from her fingertips.",
+  "expression": "strict, satisfied stare",
+  "clothes": "Dusk-purple wrap dress with a plunging neckline and high slit, bare arms, sheer black shoulder veil, broad silver belt, black sandals.",
+  "weapon": "black staff with silver spike, trailing dark shadow",
+  "colours": [
+   "dusk purple",
+   "black",
+   "moon silver"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Frost sage who blows a rime-covered ram's horn, icing boots and weapon hands stiff.",
+  "member": "druids and sages",
+  "sex": "man",
+  "people": "elf",
+  "body": "mature",
+  "look": "Greyish-brown skin, deep-lined cheeks, pointed ears, short swept white hair, long frosted moustache, lavender eyes, frost across a firm bare chest.",
+  "expression": "cheeks full, eyes cold",
+  "clothes": "Frost-stiff lavender-grey robe fallen off both shoulders and belted with a silver sash, silver armlets, frost-white fur boots.",
+  "weapon": "large curled ram's horn covered in rime",
+  "colours": [
+   "lavender grey",
+   "frost white",
+   "moon silver"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Prophet emissary who calmly tells fighters how they will die, turning their hands weak.",
   "member": "emissaries",
@@ -949,6 +1255,40 @@
    "moon silver",
    "pearl white",
    "deep forest"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Autumn druidess who sweeps her golden-leaved staff, driving a gale of razor-sharp leaves through everyone.",
+  "member": "druids and sages",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Warm peach skin, wide full-lipped face, pointed ears, long windblown copper-orange hair, golden-brown eyes, dark brown leaf-vein markings painted across both cheeks.",
+  "expression": "fierce, triumphant glare",
+  "clothes": "Dark brown leather bustier, short autumn-gold skirt slit at one side, bare shoulders and thighs, long copper-orange sash, dark brown laced knee boots.",
+  "weapon": "long branching staff with golden leaves, whirling razor-edged leaves",
+  "colours": [
+   "autumn gold",
+   "copper orange",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Standing-stone druid who slams down a rune-cut stone staff, splitting the ground beneath the whole squad.",
+  "member": "druids and sages",
+  "sex": "man",
+  "people": "elf",
+  "body": "musclegut",
+  "look": "Clay-brown skin, slab-like face, big solid belly, pointed ears, bald crown with long dark side hair, drooping black moustache, moss-green eyes.",
+  "expression": "rumbling, brows crushed down",
+  "clothes": "Granite-grey wool half-robe over one shoulder, bare belly, heavy stone-bead necklace, moss-green belt, clay-caked bare feet.",
+  "weapon": "heavy square-cut stone staff with glowing runes",
+  "colours": [
+   "granite grey",
+   "moss green",
+   "clay brown"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Lake-warden who wades into the front, hewing with a broad curved blade of rushing water.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Reddish-tan skin beaded with water, broad cheekbones, strong chin, pointed ears, dark-brown curls tied high, deep green eyes, white ripple paint on both thighs.",
+  "expression": "aggressive, daring scowl",
+  "clothes": "Lake-blue scale breastplate with an open neckline, short pearl-white pleated skirt, bare thighs, silver wrist guards, tall lake-blue fish-leather boots.",
+  "weapon": "silver sword hilt with broad curved blade of rushing water",
+  "colours": [
+   "lake blue",
+   "pearl white",
+   "moon silver"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Veteran spell-warden who burns through armour with a long-hafted blade of golden sunlight.",
+  "member": "wardens",
+  "sex": "man",
+  "people": "elf",
+  "body": "mature",
+  "look": "Weathered golden skin, deep crow's feet, pointed ears, close-cropped grey hair, grey stubble, light brown eyes, old burn scars over muscular ribs.",
+  "expression": "hardened, fearless stare",
+  "clothes": "Gilded shoulder plates joined by a leaf-green strap, bare chest, long white war-skirt slit at the front, gilded forearm guards, leaf-green boots.",
+  "weapon": "long-hafted blade of golden sunlight",
+  "colours": [
+   "sunlight gold",
+   "white",
+   "leaf green"
+  ]
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Lightning duellist who crackles forward between blows of two charged slim swords.",
   "member": "wardens",
@@ -1153,6 +1527,40 @@
    "pale teal",
    "dove grey",
    "deep forest"
+  ]
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Stag-caller who clashes two shed antlers together, and a spirit stag of green light charges.",
+  "member": "druids and sages",
+  "sex": "woman",
+  "people": "elf",
+  "body": "athletic",
+  "look": "Dark tan skin, long-jawed face, pointed ears, waist-long light brown hair in many thin braids, bright green eyes, green body paint in bold stripes.",
+  "expression": "wild, urging cry",
+  "clothes": "Short sleeveless deerhide tunic open at the sides, bone-white bead belt, bare legs, deerhide ankle wraps, green-painted bare arms.",
+  "weapon": "two shed antlers, charging green spirit stag",
+  "colours": [
+   "spirit green",
+   "deerhide tan",
+   "bone white"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Barrow druid who beats a hollow-log drum, raising one hulking brute of mossy boulders to pound foes.",
+  "member": "druids and sages",
+  "sex": "man",
+  "people": "elf",
+  "body": "lean",
+  "look": "Chalky pale skin, gaunt face with sunken cheeks, pointed ears, long straight black hair, pale violet eyes, black spiral tattoos down both bare arms.",
+  "expression": "hollow, brooding stare",
+  "clothes": "Sleeveless charcoal robe split to both hips, high moss-green collar, broad bark-brown belt, bare arms and thighs, bark-brown leg wraps.",
+  "weapon": "hollow-log drum on a strap, hulking mossy boulder brute",
+  "colours": [
+   "charcoal",
+   "moss green",
+   "boulder grey"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "War harper whose small white harp rings out golden shields around the wardens.",
+  "member": "druids and sages",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Rich brown skin, long graceful neck, pointed ears, golden-blonde hair in tight curls pinned back, hazel eyes, three gold dots painted beneath each eye.",
+  "expression": "composed, commanding look",
+  "clothes": "Long leaf-green gown open down both sides, bare shoulders, broad gold belt, ivory finger guards, flat gold sandals.",
+  "weapon": "small white harp ringing with golden light",
+  "colours": [
+   "leaf green",
+   "ivory",
+   "gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Mist druid whose steaming bronze cauldron pours silver mist that hides wardens from arrows and blades.",
+  "member": "druids and sages",
+  "sex": "man",
+  "people": "elf",
+  "body": "bear",
+  "look": "Massive and hairy-chested, ruddy fair skin, pointed ears, damp ash-brown hair to the shoulders, huge bushy beard, misty grey eyes.",
+  "expression": "grave, watchful frown",
+  "clothes": "Heavy grey-green shawl over the shoulders, bare hairy chest, sage-green wool kilt, broad bronze belt buckle, fur-lined grey boots.",
+  "weapon": "bronze cauldron on chains, pouring silver mist",
+  "colours": [
+   "mist silver",
+   "sage green",
+   "bronze"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Ward-sage who draws glowing leaf signs in the air that shield his allies.",
   "member": "druids and sages",
@@ -1357,6 +1799,40 @@
    "ash grey",
    "ember orange",
    "brown"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Yew witch who scratches a victim's mark on a wooden tablet, and it burns his skin.",
+  "member": "druids and sages",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Sallow olive skin, long severe face, thin brows, pointed ears, sleek dark-green hair to the hips, pale yellow eyes, ember-orange glowing fingertips.",
+  "expression": "contemptuous sideways glance",
+  "clothes": "Backless dark-green gown slit to the hip, crown of red yew berries, berry-red cord belt hung with yew tablets, bare feet.",
+  "weapon": "yew tablet with burning mark, iron stylus",
+  "colours": [
+   "dark yew green",
+   "berry red",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Mistletoe druid who points a golden sickle at one foe, and glowing mistletoe withers his strength.",
+  "member": "druids and sages",
+  "sex": "man",
+  "people": "elf",
+  "body": "bara",
+  "look": "Black-brown skin, powerful neck, wide stern face, pointed ears, short tight silver curls, full silver beard, pale green glowing eyes.",
+  "expression": "solemn, condemning stare",
+  "clothes": "White hooded mantle, massive bare chest, gold belt hung with pale mistletoe, white loincloth, gold armlets, white leg wraps.",
+  "weapon": "golden sickle trailing pale glowing mistletoe",
+  "colours": [
+   "birch white",
+   "gold",
+   "pale mistletoe green"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Antler-helmed oath knight who plants his two-handed sword, spreading a ring of healing green light.",
+  "member": "wardens",
+  "sex": "man",
+  "people": "elf",
+  "body": "lean",
+  "look": "Very tall, weathered fair skin, long clean-shaven face, pointed ears, straight ash-blond hair below the helm, dark grey eyes, burn scar along the jaw.",
+  "expression": "grim, battle-hard glare",
+  "clothes": "Open iron helm with antlers, dark-green breastplate edged in iron, bare upper arms, long dark-green war-skirt split in front, iron gauntlets, plated boots.",
+  "weapon": "broad two-handed iron sword with glowing green runes",
+  "colours": [
+   "deep forest",
+   "iron grey",
+   "glowing green"
+  ]
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Heavy-armoured oath knight who hews with a battle-axe and pours healing amber light from her open gauntlet.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Tawny freckled skin, wide full-lipped face, pointed ears, long ash-brown hair in one heavy rope braid, honey-brown eyes, notch in one eyebrow.",
+  "expression": "vigilant, chin lowered",
+  "clothes": "Copper breastplate engraved with oak leaves, great copper shoulder plates, long cream war-skirt split over one thigh, copper gauntlets, wide brown belt, copper-plated boots.",
+  "weapon": "single-bladed battle-axe, open copper gauntlet streaming amber light",
+  "colours": [
+   "copper",
+   "cream",
+   "glowing amber"
+  ]
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Banner-knight who fights with a bladed standard and lifts the whole line beneath it.",
   "member": "wardens",
@@ -1561,6 +2071,40 @@
    "dark brown",
    "moss green",
    "ivory"
+  ]
+ },
+ {
+  "id": "animal-master-normal-c",
+  "who": "Bull-caller who whirls a roaring bullroarer, sending his huge black wild bull to gore and trample.",
+  "member": "druids and sages",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Deep bronze skin, heavy jaw, full lips, pointed ears, long wavy black hair, short goatee, dark amber eyes, ochre stripes across the chest.",
+  "expression": "head lowered, fierce glare",
+  "clothes": "Black cowhide loincloth, wide bronze belt, bronze arm rings, ochre cord necklace, bare chest, black hide boots.",
+  "weapon": "bullroarer on a cord, huge black wild bull",
+  "colours": [
+   "black",
+   "bronze",
+   "ochre"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Fox-runner scout whose two red foxes tear at ankles while she stabs with a light spear.",
+  "member": "wardens",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Pale skin with wind-reddened cheeks, small sharp chin, pointed ears, tousled rust-orange hair to the shoulders, ice-grey eyes, bite scar on one forearm.",
+  "expression": "sharp, hunting stare",
+  "clothes": "Leaf-green leather halter, bare midriff, tight cream buckskin shorts, rust-orange waist cord, cream forearm wraps, soft green thigh boots.",
+  "weapon": "two snarling red foxes, slim ash-shafted spear",
+  "colours": [
+   "leaf green",
+   "rust orange",
+   "cream"
   ]
  },
  {

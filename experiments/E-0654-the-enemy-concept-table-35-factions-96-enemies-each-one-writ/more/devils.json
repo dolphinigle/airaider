@@ -1,0 +1,1000 @@
+{
+ "plan": [
+  {
+   "id": "guardian-normal-c",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Rhinoceros-headed legionary of hell who locks a spiked tower shield and stabs with a shortsword",
+   "wears": "Black iron lamellar, scarlet war kilt, iron collar",
+   "colours": [
+    "iron black",
+    "devil scarlet",
+    "slate grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "member": "the bound",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Contract-bound bronze-scaled dragonkin guard who bars the way with a poleaxe held crosswise",
+   "wears": "Spiked black full plate, contract nailed to breastplate",
+   "colours": [
+    "bronze",
+    "black",
+    "parchment"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-c",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "bara",
+   "enemy": "Hooded pit executioner who drags a door-wide headsman's axe and brings it down two-handed",
+   "wears": "Black executioner's hood, studded belt, long leather loincloth",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Elephant-headed siege devil with sawn iron-capped tusks who swings a battering ram like a club",
+   "wears": "Riveted iron brow plate, chains, hide loincloth",
+   "colours": [
+    "ash grey",
+    "rust red",
+    "iron black"
+   ]
+  },
+  {
+   "id": "rogue-normal-c",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Contract-bound hired killer who slips past shields with a short sword and long stiletto",
+   "wears": "Wine half-cape, black leather bodice, thigh boots",
+   "colours": [
+    "wine",
+    "black",
+    "ink red"
+   ]
+  },
+  {
+   "id": "rogue-normal-d",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bat-headed winged harrier of the pit who swoops low and slashes with paired iron sickles",
+   "wears": "Crossed chest straps, ragged hip wrap",
+   "colours": [
+    "dark maroon",
+    "soot black",
+    "bone"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "curvy",
+   "enemy": "Goat-legged swordswoman of hell's legions who cuts with a broad falchion behind a spiked buckler",
+   "wears": "Black half-breastplate, scarlet tasset skirt, one pauldron",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "member": "the bound",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Contract-bound brown-furred wolfkin warrior who hews with a bearded axe behind a round shield",
+   "wears": "Open mail vest, wine kilt, glowing ink chains",
+   "colours": [
+    "russet brown",
+    "wine",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "musclegut",
+   "enemy": "Broad pit wall-guard who cranks a massive steel arbalest and shoots chain-trailing bolts",
+   "wears": "Iron kettle helm, leather jack, bolt quiver",
+   "colours": [
+    "brick red",
+    "iron grey",
+    "tan"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "member": "the bound",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Contract-bound army marksman who kneels at the back and fires a long rifled flintlock",
+   "wears": "Faded scarlet soldier's coat, bare chest, burning script",
+   "colours": [
+    "faded scarlet",
+    "parchment",
+    "walnut brown"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "member": "the bound",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Contract-bound Eastern crossbowman who works the lever of a repeating crossbow without pause",
+   "wears": "Black lacquered shoulder guards, wine trousers, seal brand",
+   "colours": [
+    "black",
+    "wine",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "athletic",
+   "enemy": "Long-horned pit archer who strides with the legion, loosing barbed arrows from a short horn bow",
+   "wears": "Black leather chest band, scarlet hip wrap, twin hip quivers",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "horn yellow"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hyena-headed pit skirmisher who runs ahead of the line and hurls barbed iron javelins",
+   "wears": "Javelin harness, spiked collar, short hide kilt",
+   "colours": [
+    "dusty ochre",
+    "blood red",
+    "iron black"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "thick",
+   "enemy": "Burly pit gaoler who hurls a prisoner's iron ball and hauls it back by its chain",
+   "wears": "Black gaoler's vest, key belt, iron bracers",
+   "colours": [
+    "dark crimson",
+    "black",
+    "rust"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "member": "imps",
+   "sex": "woman",
+   "people": "imp",
+   "body": "athletic",
+   "enemy": "Scar-faced imp grenadier who lights iron powder bombs on her smouldering tail and lobs them",
+   "wears": "Tall scarlet grenadier cap, bomb satchel, black coat",
+   "colours": [
+    "scarlet",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Contract-bound elf poisoner who throws glass flasks of green acid that bursts into biting fumes",
+   "wears": "Open black leather coat, flask bandolier, parchment choker",
+   "colours": [
+    "acid green",
+    "black",
+    "parchment"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "voluptuous",
+   "enemy": "Pit binding-witch whose iron staff sends glowing shackles flying to lock around enemies' ankles",
+   "wears": "Slit black robe, chain girdle, iron circlet",
+   "colours": [
+    "maroon",
+    "black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "hunk",
+   "enemy": "Broad-horned pit curse-drummer whose rune-painted war drum sends out violet pulses that sap enemies' strength",
+   "wears": "Bone-white ritual paint, drum harness, long black loincloth",
+   "colours": [
+    "brick red",
+    "curse violet",
+    "bone"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Cobra-headed fire-priest of the pit who raises a brazier staff and rains down burning brimstone",
+   "wears": "Scarlet priest's mantle, heavy gold collar",
+   "colours": [
+    "devil scarlet",
+    "sulphur yellow",
+    "black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Contract-bound Eastern court sorceress whose ringed staff calls red lightning down across the whole squad",
+   "wears": "Off-shoulder black silk robe, gold neck chain",
+   "colours": [
+    "black",
+    "lightning red",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-c",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Horse-headed hell warrior with a burning mane who cleaves with a flaming wave-bladed greatsword",
+   "wears": "Black iron pauldrons, war belt, scarlet loincloth",
+   "colours": [
+    "coal black",
+    "flame orange",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "member": "the bound",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Contract-bound tiger-headed spellblade who leaps in with a broad scimitar crackling with violet lightning",
+   "wears": "Wine sash, loose black trousers, gold shackles",
+   "colours": [
+    "tiger orange",
+    "violet",
+    "wine"
+   ]
+  },
+  {
+   "id": "summoner-normal-c",
+   "member": "the bound",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Contract-bound Southern warlock who opens a chained grimoire and calls out winged scarlet spectres",
+   "wears": "Open wine robe, gold chains, script-covered chest",
+   "colours": [
+    "wine",
+    "spectral scarlet",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "summoner-normal-d",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Eyeless lamprey-mouthed pit conjurer whose bone sceptre raises giant clawed arms of molten rock",
+   "wears": "Tattered black cowl, bone necklaces",
+   "colours": [
+    "raw red",
+    "bone",
+    "molten orange"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "member": "the bound",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Contract-bound elf court mage whose raised crystal orb sets shields of golden light before the devils",
+   "wears": "High-collared black silk robe, script-covered bare chest",
+   "colours": [
+    "black silk",
+    "contract gold",
+    "ivory"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "curvy",
+   "enemy": "Pit war-priestess who blows a huge rune-lit bronze horn, wrapping comrades in rings of ember light",
+   "wears": "Scarlet priestess tabard, bronze chest plate",
+   "colours": [
+    "dark red",
+    "bronze",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Contract-bound orc war-witch who lifts a burning horned skull and sears glowing brands onto enemies",
+   "wears": "Black fur mantle, hide halter, contract-parchment skirt",
+   "colours": [
+    "olive green",
+    "black",
+    "burning red"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "member": "imps",
+   "sex": "woman",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "Crook-nosed imp witch who jabs red-hot pins into a wax doll to burn its likeness",
+   "wears": "Ragged black shawl, pin-stuck wine dress",
+   "colours": [
+    "dusky purple",
+    "wine",
+    "wax yellow"
+   ]
+  },
+  {
+   "id": "paladin-normal-c",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "hunk",
+   "enemy": "Goat-legged hell knight whose two-handed warhammer sheds healing embers over the line with each blow",
+   "wears": "Ornate black plate, horned open helm, scarlet cloak",
+   "colours": [
+    "black",
+    "devil scarlet",
+    "ember gold"
+   ]
+  },
+  {
+   "id": "paladin-normal-d",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Contract-bound Southern temple spearwoman whose round golden sun-shield glows and mends the comrades beside her",
+   "wears": "Gilded breastplate, white pleated skirt, glowing ink chains",
+   "colours": [
+    "contract gold",
+    "white",
+    "ink red"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "bear",
+   "enemy": "Shaggy pit drover who goads an ox-sized, iron-tusked hell boar into charging the enemy line",
+   "wears": "Boar-hide shoulder cape, wide belt, hooked goad",
+   "colours": [
+    "rust red",
+    "bristle brown",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Contract-bound Northern beast-warden who fights beside a huge horned scarlet bear on a glowing chain",
+   "wears": "Wolf-fur collar, black leather bodice, short spear",
+   "colours": [
+    "fur grey",
+    "scarlet",
+    "black"
+   ]
+  }
+ ],
+ "read": 1,
+ "rows": [
+  {
+   "id": "guardian-normal-c",
+   "who": "Rhinoceros-headed legionary of hell who locks a spiked tower shield and stabs with a shortsword",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Upright rhinoceros-headed brute a head taller than a man, folded slate-grey hide, chipped iron-shod nose horn, tiny red eyes, three-toed feet, short spade tail",
+   "expression": "dull, immovable glower",
+   "clothes": "Black iron lamellar over chest and shoulders, scarlet war kilt with iron studs, plain iron collar, heavy forearm guards",
+   "weapon": "spiked black tower shield and broad iron shortsword",
+   "colours": [
+    "iron black",
+    "devil scarlet",
+    "slate grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "who": "Contract-bound bronze-scaled dragonkin guard who bars the way with a poleaxe held crosswise",
+   "member": "the bound",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "look": "Massive bronze-scaled man with a blunt dragon's head, two matching dragon horns, pale throat scales, copper eyes, thick tail, scarred snout",
+   "expression": "grim, silent warning",
+   "clothes": "Spiked black full plate without a helmet, long parchment contract nailed to the breastplate, its script glowing red, black mail skirt",
+   "weapon": "long steel poleaxe with hammer back and top spike",
+   "colours": [
+    "bronze",
+    "black",
+    "parchment"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-c",
+   "who": "Colossal pit gaoler who swings the iron whipping post he chains his prisoners to",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "bara",
+   "look": "Towering scarlet devil, colossal shoulders and arms, heavy square jaw, shaved head, thick horns curving up like a bull's, white eyes, broad clawed feet, spade tail",
+   "expression": "cold, tight-lipped patience",
+   "clothes": "Bare chest, one huge spiked black iron pauldron on a chest strap, wide studded belt, long wine leather loincloth, iron-plated wrist guards",
+   "weapon": "man-long iron whipping post hung with rattling shackles",
+   "colours": [
+    "devil scarlet",
+    "iron black",
+    "wine"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "who": "Elephant-headed siege devil with sawn iron-capped tusks who swings a battering ram like a club",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Twice man-height, ash-grey elephant-headed giant, tattered ears, sawn tusks capped in iron, rust-red war paint down the trunk, pillar legs, vast wrinkled belly",
+   "expression": "trunk raised, trumpeting fury",
+   "clothes": "Riveted iron brow plate, rusty chains slung across the chest, wide iron-ringed belt, rough rust-red hide loincloth",
+   "weapon": "iron-headed battering ram log bound with iron hoops",
+   "colours": [
+    "ash grey",
+    "rust red",
+    "iron black"
+   ]
+  },
+  {
+   "id": "rogue-normal-c",
+   "who": "Contract-bound hired killer who slips past shields with a short sword and long stiletto",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "look": "Lithe human, light olive skin, chin-length auburn hair tucked behind one ear, sharp cheekbones, hazel eyes, burning red script banded across them like a mask",
+   "expression": "cool, contemptuous stare",
+   "clothes": "Wine half-cape over one shoulder, low-laced black leather bodice, black leather shorts, soft black thigh boots, short black gloves",
+   "weapon": "short straight sword and long needle-thin stiletto",
+   "colours": [
+    "wine",
+    "black",
+    "ink red"
+   ]
+  },
+  {
+   "id": "rogue-normal-d",
+   "who": "Bat-headed winged harrier of the pit who swoops low and slashes with paired iron sickles",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Man-sized, wiry bat-headed devil, dark maroon fur, crumpled leaf nose, huge torn ears, bone-white fangs, wide soot-black wings, long grasping toes",
+   "expression": "shrieking, fangs wide",
+   "clothes": "Two crossed black leather straps over the chest, ragged soot-black hip wrap, strips of cloth bound round the shins",
+   "weapon": "paired iron sickles with bone grips",
+   "colours": [
+    "dark maroon",
+    "soot black",
+    "bone"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "who": "Goat-legged swordswoman of hell's legions who cuts with a broad falchion behind a spiked buckler",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "curvy",
+   "look": "Tall, full-hipped scarlet devil, strong arms, short ridged horns curving outward, black hair in a high tail, brass-coloured eyes, notched eyebrow, black goat legs",
+   "expression": "steady, daring glare",
+   "clothes": "Black half-breastplate low at the neck, bare midriff, scarlet leather tasset skirt with brass studs, one spiked black pauldron, brass vambraces",
+   "weapon": "broad heavy falchion and small spiked brass buckler",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "who": "Contract-bound brown-furred wolfkin warrior who hews with a bearded axe behind a round shield",
+   "member": "the bound",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "look": "Broad-chested wolf-headed beast man, russet-brown fur, cream muzzle and throat, torn left ear, yellow-green eyes, small braids in his thick neck ruff",
+   "expression": "low, lip-curled snarl",
+   "clothes": "Sleeveless mail vest open over a furred chest, wine kilt, broad leather belt, chains of glowing gold ink wound around both forearms",
+   "weapon": "bearded axe and wine-painted round shield",
+   "colours": [
+    "russet brown",
+    "wine",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "who": "Broad pit wall-guard who cranks a massive steel arbalest and shoots chain-trailing bolts",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "musclegut",
+   "look": "Heavy-bellied, thick-armed devil, brick-red skin, bushy grey moustache, double chin, horns jutting sideways under the helmet brim, pale grey eyes, bare clawed feet",
+   "expression": "one eye shut, aiming",
+   "clothes": "Wide-brimmed iron kettle helm, sleeveless tan leather jack straining over the belly, grey knee breeches, big bolt quiver at the hip",
+   "weapon": "massive steel arbalest, barbed bolts trailing thin chain",
+   "colours": [
+    "brick red",
+    "iron grey",
+    "tan"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "who": "Contract-bound Southern siege archer who slowly bends a man-high steel bow and looses spear-long arrows",
+   "member": "the bound",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "look": "Tall human, very broad back and shoulders, deep brown skin, short black locks tied back, clean-shaven, dark eyes, burning gold script winding around his drawing arm",
+   "expression": "breath held, dead calm",
+   "clothes": "Bare chest crossed by a black quiver strap, long black steel bracer, knee-length wine wrap kilt, broad gold belt, strapped sandals",
+   "weapon": "man-high black steel bow, spear-long iron arrows",
+   "colours": [
+    "black steel",
+    "wine",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "who": "Contract-bound mercenary who fires a revolving flintlock carbine, turning its cylinder between quick, steady shots",
+   "member": "the bound",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "look": "Muscular human, fair weathered skin, thick black moustache, shoulder-length black hair, broken nose, dark blue eyes, lines of burning red script across his chest",
+   "expression": "steady, jaw set",
+   "clothes": "Wine doublet with puffed, gold-slashed sleeves, hanging open over a bare chest, wide black feathered hat, tight parchment-coloured hose, black boots",
+   "weapon": "brass-cylindered revolving flintlock carbine chained to his wrist by glowing ink",
+   "colours": [
+    "wine",
+    "contract gold",
+    "parchment"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "who": "Long-horned pit archer who strides with the legion, loosing barbed arrows from a short horn bow",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "athletic",
+   "look": "Tall, long-limbed scarlet devil, very long straight antelope horns, shaved temples, black braided crest of hair, narrow yellow eyes, black-striped thighs, tan hooves",
+   "expression": "brisk, hunting stare",
+   "clothes": "Black leather chest band, short scarlet hip wrap, twin black hip quivers, one long black leather archer's sleeve laced to the shoulder",
+   "weapon": "short curved horn bow, black barbed arrows",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "horn yellow"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "who": "Hyena-headed pit skirmisher who runs ahead of the line and hurls barbed iron javelins",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Man-high, sloping-backed hyena-headed devil, dusty ochre fur with dark spots, blood-red mane, crushing jaws, two stubby horns, long sinewy arms, tufted tail",
+   "expression": "cackling, teeth bared",
+   "clothes": "Tall hide quiver bristling with javelins on its back, spiked iron collar, short blood-red hide kilt, black iron armbands",
+   "weapon": "barbed black iron javelins",
+   "colours": [
+    "dusty ochre",
+    "blood red",
+    "iron black"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "who": "Burly pit gaoler who hurls a prisoner's iron ball and hauls it back by its chain",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "thick",
+   "look": "Big, broad-waisted dark crimson devil, heavy arms and thighs, blunt face, crooked nose, rust-red bobbed hair, one horn sawn short, orange eyes, thick tail",
+   "expression": "sour, impatient sneer",
+   "clothes": "Sleeveless black gaoler's vest laced tight over the chest, short black leather breeches, wide belt of rusty keys, iron bracers, ankle boots",
+   "weapon": "head-sized rusty iron ball on a long chain",
+   "colours": [
+    "dark crimson",
+    "black",
+    "rust"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "who": "Imp sapper of hell's legions who lights fused iron firepots and hurls them into shield lines",
+   "member": "imps",
+   "sex": "woman",
+   "people": "imp",
+   "body": "athletic",
+   "look": "Waist-high ash-grey imp, wiry arms, sharp lined face, cropped copper hair, ringed ears, stubby upright horns, small singed wings, spade tail with a smouldering tip",
+   "expression": "fierce, teeth clenched",
+   "clothes": "Scorched black leather jerkin with bare arms, dented iron skullcap, short brown breeches, heavy bandolier of round iron firepots, ankle boots",
+   "weapon": "fused iron firepots leaking burning yellow brimstone",
+   "colours": [
+    "ash grey",
+    "sulphur yellow",
+    "scorched black"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "who": "Contract-bound elf poisoner who throws glass flasks of green acid that bursts into biting fumes",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "look": "Willowy elf, ivory skin, pointed ears, ash-brown hair in a loose knot, pale green eyes, fingertips stained green, small acid scars on one forearm",
+   "expression": "detached, clinical stare",
+   "clothes": "Open black leather coat with rolled sleeves, black chest wrap, fitted black breeches, flask bandolier, choker of parchment glowing with green script",
+   "weapon": "round glass flasks of bubbling green acid",
+   "colours": [
+    "acid green",
+    "black",
+    "parchment"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "who": "Pit binding-witch whose iron staff sends glowing shackles flying to lock around enemies' ankles",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "voluptuous",
+   "look": "Tall maroon-skinned devil with generous curves, heavy horns curling around her ears, long smoke-grey hair, full black lips, ember-orange eyes, tail ringed with iron",
+   "expression": "heavy-lidded, commanding stare",
+   "clothes": "Black robe with a deep neckline and high slits, girdle of iron chain links, plain iron circlet, black sandals",
+   "weapon": "iron staff hung with glowing orange shackles",
+   "colours": [
+    "maroon",
+    "black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "who": "Pit law-priest who raises a black stone tablet whose glowing letters weigh his enemies down",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "hunk",
+   "look": "Muscular brick-red devil, flat sweeping water-buffalo horns, bone-white skull paint over the face, long black dreadlocks, glowing violet eyes, dark hooves",
+   "expression": "stern, pronouncing doom",
+   "clothes": "Black priest's stole with violet lettering over a bare chest, high iron collar, long black loincloth, broad bone-plated belt",
+   "weapon": "heavy black stone tablet with glowing violet letters",
+   "colours": [
+    "brick red",
+    "curse violet",
+    "stone black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "who": "Cobra-headed fire-priest of the pit who raises a brazier staff and rains down burning brimstone",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall, thin cobra-headed devil, black scales, spread hood marked with a sulphur-yellow flame, slit yellow eyes, long bony fingers, thick serpent tail for legs",
+   "expression": "hissing, fangs unfolded",
+   "clothes": "Scarlet priest's mantle with yellow flame embroidery, heavy gold collar, scarlet sash wound around the waist where the tail begins",
+   "weapon": "tall iron brazier staff heaped with burning brimstone",
+   "colours": [
+    "devil scarlet",
+    "sulphur yellow",
+    "black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "who": "Contract-bound Eastern court sorceress whose ringed staff calls red lightning down across the whole squad",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "look": "Curvy human, fair skin, black hair in tall looped coils, blunt fringe, crimson lips, dark eyes sparking red, glowing red script covering both hands to the elbow",
+   "expression": "imperious, chin lifted",
+   "clothes": "Off-shoulder black silk robe with wide sleeves and a high side slit, red silk sash, heavy gold neck chain, gold hairpins",
+   "weapon": "tall gold-ringed staff crackling with red lightning",
+   "colours": [
+    "black",
+    "lightning red",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-c",
+   "who": "Horse-headed hell warrior with a burning mane who cleaves with a flaming wave-bladed greatsword",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Towering horse-headed warrior, coal-black hide, mane and tail of orange flame, scarlet glowing nostrils, sharp teeth, muscular human-like torso, heavy feathered hooves",
+   "expression": "nostrils flared, wild-eyed",
+   "clothes": "Black iron horse-face plate, broad iron gorget over a bare chest, iron-plated war belt, long scarlet loincloth, black shin plates",
+   "weapon": "wave-bladed greatsword wrapped in orange flame",
+   "colours": [
+    "coal black",
+    "flame orange",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "who": "Contract-bound tiger-headed spellblade who leaps in with a broad scimitar crackling with violet lightning",
+   "member": "the bound",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "look": "Huge tiger-headed beast man, orange fur, white chest and cheeks, black stripes broken by lines of glowing violet script, pale blue eyes, long striped tail",
+   "expression": "roaring, ears flat",
+   "clothes": "Bare chest, wide wine silk sash, loose black trousers gathered at the ankle, thick gold shackles with broken links on both wrists",
+   "weapon": "broad scimitar crackling with violet lightning",
+   "colours": [
+    "tiger orange",
+    "violet",
+    "wine"
+   ]
+  },
+  {
+   "id": "summoner-normal-c",
+   "who": "Contract-bound Southern sorcerer who scatters cursed gold coins that rise up as golden spearmen",
+   "member": "the bound",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "look": "Tall older human, dark brown skin, bald head, full white beard, deep-set brown eyes, strong chest, a glowing gold coin-shaped seal branded over his heart",
+   "expression": "stern, commanding stare",
+   "clothes": "Sleeveless floor-length wine robe open over a bare chest, heavy gold collar chained to both gold wrist cuffs, black sash, dark trousers",
+   "weapon": "iron bowl of cursed coins, spearmen of molten gold",
+   "colours": [
+    "wine",
+    "contract gold",
+    "black"
+   ]
+  },
+  {
+   "id": "summoner-normal-d",
+   "who": "Humped pit brood-beast that shakes winged fire serpents loose from the glowing burrows in its back",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Ox-sized, six-legged devil, raw-red hide, high black hump riddled with glowing burrows, eyeless lamprey head with a round tooth-ringed mouth, short spade tail",
+   "expression": "gaping, eyeless hunger",
+   "clothes": "Thick iron collar trailing a snapped chain",
+   "weapon": "swarm of arm-long winged fire serpents, tooth-ringed mouth",
+   "colours": [
+    "raw red",
+    "crust black",
+    "molten orange"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "who": "Contract-bound elf court mage whose raised crystal orb sets shields of golden light before the devils",
+   "member": "the bound",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "look": "Slim, graceful elf, warm ivory skin, pointed ears, waist-long pale gold hair, fine-boned face, grey eyes, one column of golden script down his bare chest",
+   "expression": "aloof, half-closed eyes",
+   "clothes": "Fitted knee-length black silk coat, high-collared and open to the waist, gold embroidered cuffs, ivory silk sash, narrow black trousers, soft black shoes",
+   "weapon": "clear crystal orb casting golden light shields",
+   "colours": [
+    "black silk",
+    "contract gold",
+    "ivory"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "who": "Pit war-priestess whose seal-headed staff stamps glowing round wards into the air before her comrades",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "curvy",
+   "look": "Tall, wide-hipped dark red devil, two smooth horns rising close together like a tall crown, straight black hair to the waist, glowing orange eyes, spade tail",
+   "expression": "fierce, chanting aloud",
+   "clothes": "Black mail halter and short mail skirt under a long, open-sided black silk tabard, parchment stole hung with red wax seals, iron shoulder plates",
+   "weapon": "tall black staff topped with a glowing red seal",
+   "colours": [
+    "wax red",
+    "black silk",
+    "parchment"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "who": "Pit curse-reader who recites from a long black scroll, its burning clauses searing onto enemies",
+   "member": "pit devils",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "voluptuous",
+   "look": "Tall, heavy-curved scarlet devil, tightly spiralled horns pointing straight out sideways, wild white hair, black-painted eyelids, glowing red eyes, soot-black hands, dark goat legs",
+   "expression": "savage, shouting a curse",
+   "clothes": "Low-cut wine leather bodice, ragged black skirt slit to both hips, bone scroll cases hanging from a chain belt, iron neck ring",
+   "weapon": "long black scroll with burning red script",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "wine"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "who": "Crook-nosed imp witch who jabs red-hot pins into a wax doll to burn its likeness",
+   "member": "imps",
+   "sex": "woman",
+   "people": "imp",
+   "body": "slender",
+   "look": "Knee-high dusky purple imp, crooked warty nose, one jutting snaggle tooth, wrinkled cheeks, tangled white hair, horns bent like hooks, moth-eaten wings, pale yellow eyes",
+   "expression": "gloating, narrowed eyes",
+   "clothes": "Ragged black shawl knotted at the chest, long wine dress stuck all over with pins, striped stockings, pointed black shoes",
+   "weapon": "yellow wax doll and long red-hot pins",
+   "colours": [
+    "dusky purple",
+    "wine",
+    "wax yellow"
+   ]
+  },
+  {
+   "id": "paladin-normal-c",
+   "who": "Goat-legged hell knight whose two-handed warhammer sheds healing embers over the line with each blow",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "hunk",
+   "look": "Tall, broad-shouldered scarlet devil, handsome square face, trimmed black beard, glowing gold eyes, thin gold scars on one cheek, dark brown goat legs",
+   "expression": "solemn, resolute frown",
+   "clothes": "Ornate black plate with ember-gold edging, open helm with tall forged horns, long scarlet cloak, black tassets above bare goat legs",
+   "weapon": "two-handed black warhammer shedding golden embers",
+   "colours": [
+    "black",
+    "devil scarlet",
+    "ember gold"
+   ]
+  },
+  {
+   "id": "paladin-normal-d",
+   "who": "Contract-bound orc axe-knight whose chains of glowing ink pour her own strength into wounded comrades",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "look": "Tall, powerfully toned olive-green orc, short white tusks, strong handsome face, black hair shaved at the sides and braided back, amber eyes, scar through one eyebrow",
+   "expression": "unwavering, protective stare",
+   "clothes": "Black plate breastplate with a parchment contract nailed across it, bare midriff, wine tabard skirt, heavy black pauldrons and greaves",
+   "weapon": "long-bladed bardiche, glowing gold ink chains streaming from her wrists",
+   "colours": [
+    "olive green",
+    "black steel",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "who": "Shaggy pit drover who sends an ox-sized black hell ram crashing head-down into the enemy line",
+   "member": "pit devils",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "bear",
+   "look": "Huge, barrel-chested wine-red devil, thick black body hair, bushy forked beard, gap teeth, knobbly little horns, yellow eyes, heavy goat legs",
+   "expression": "bellowing, brows knotted",
+   "clothes": "Shaggy black fleece over one shoulder, bare hairy chest, wide brass-buckled belt hung with a coiled chain, short tan hide kilt",
+   "weapon": "long iron crook, ox-sized black ram with white-hot horns",
+   "colours": [
+    "wine red",
+    "fleece black",
+    "white-hot yellow"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "who": "Contract-bound Northern beast-warden who fights beside a huge horned scarlet bear on a glowing chain",
+   "member": "the bound",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "look": "Sturdy, strong-thighed human, freckled fair skin, copper-red hair in two thick braids, storm-grey eyes, old bite scar on one thigh, red seal brand glowing on one shoulder",
+   "expression": "hard, unafraid scowl",
+   "clothes": "Grey wolf-fur mantle over one shoulder, laced black leather bodice, short grey wool skirt, broad black belt, fur-topped black boots",
+   "weapon": "short spear, horned scarlet bear on glowing red chain",
+   "colours": [
+    "fur grey",
+    "scarlet",
+    "black"
+   ]
+  }
+ ],
+ "done": 1
+}

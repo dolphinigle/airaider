@@ -12,6 +12,18 @@
   "place": "Late morning, in a pearl-white palace hall ankle-deep in water"
  },
  {
+  "id": "guardian-normal-c",
+  "pose": "It shoves forward head-on, overlapping plates hunched into a solid wall, hooked legs digging in, black eyes staring blankly at the viewer.",
+  "movement": false,
+  "place": "Night, in a wide old brick drain tunnel under a harbour town"
+ },
+ {
+  "id": "guardian-normal-d",
+  "pose": "He hacks his broad falchion down over the top of his tall mussel-shell shield, glaring tight-jawed at the viewer.",
+  "movement": true,
+  "place": "Overcast noon, light wind, in a broken gap in a town's sea wall"
+ },
+ {
   "id": "guardian-elite-a",
   "pose": "It hunches under its tilted bronze bell, both blunt claws closed in front like doors, stalked eyes staring warily at the viewer.",
   "movement": false,
@@ -46,6 +58,18 @@
   "pose": "She whirls the ship's anchor round at hip height with her whole body, snarling through gritted teeth at the viewer.",
   "movement": true,
   "place": "Late afternoon, windy, in a ship breaker's yard on the shore"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "pose": "He walks slowly at the viewer, whale-rib greataxe swinging out wide to one side, scowling grimly down from his full height.",
+  "movement": true,
+  "place": "Blue evening, falling snow, between timber longhouses in a whaling village"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "pose": "She steps in with her long bronze warhammer hauled back over one shoulder, about to crash down, glowering coldly at the viewer.",
+  "movement": true,
+  "place": "Late morning, before the tall bronze doors of a stone treasury"
  },
  {
   "id": "heavyweight-elite-a",
@@ -84,6 +108,18 @@
   "place": "Early afternoon, sunny, on a wooden jetty over green water"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "pose": "He circles side-on with his cutlass held low and hooked dagger raised, measuring the viewer with a sidelong glare.",
+  "movement": false,
+  "place": "Late afternoon, sea wind, in a smugglers' cove stacked with wooden crates"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "pose": "It scuttles sideways behind its raised flat claw, slim scissor claw snapping open beside it, red eyes glaring warily at the viewer.",
+  "movement": true,
+  "place": "Morning, light drizzle, on a stone slipway piled with wicker crab pots"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "pose": "He leaps at the viewer with his toothed sawfish sword drawn back to cut, needle teeth bared, coldly eager and focused.",
   "movement": true,
@@ -118,6 +154,18 @@
   "pose": "It flings itself through the air at the viewer, suckered arms spread wide, beak open, yellow eyes bulging with spitting rage.",
   "movement": true,
   "place": "Night, by lantern light, in the wet hold of a ship"
+ },
+ {
+  "id": "berserker-normal-c",
+  "pose": "She charges howling at the viewer, wide-eyed with bloodlust, her barnacled stone weight hurtling out ahead of her on its thick rope.",
+  "movement": true,
+  "place": "Red sunset, strong wind, among fishing nets hung to dry on a beach"
+ },
+ {
+  "id": "berserker-normal-d",
+  "pose": "He dives headfirst through the air at the viewer, stabbing both short harpoons straight ahead, shrieking with needle teeth bared.",
+  "movement": true,
+  "place": "Stormy morning, high wind, on a merchant galley's deck under torn sails"
  },
  {
   "id": "berserker-elite-a",
@@ -156,6 +204,18 @@
   "place": "First light, clear and windy, on a grassy cliff top"
  },
  {
+  "id": "sniper-normal-c",
+  "pose": "She rises on one knee out of the sand, net cape sliding off her shoulders, wide steel arbalest levelled unblinkingly at the viewer.",
+  "movement": false,
+  "place": "Hot noon, hazy sky, among low sand dunes with thin grass"
+ },
+ {
+  "id": "sniper-normal-d",
+  "pose": "It lies flat with edges rippling, whip tail arched high overhead to fling its long barb, hooded golden eyes on the viewer.",
+  "movement": true,
+  "place": "Late afternoon, clear sky, in sandy shallows beneath wooden stilt houses"
+ },
+ {
   "id": "sniper-elite-a",
   "pose": "It stretches its long tube snout from under its cone shell and slowly takes sinister aim, venomous tooth showing, at the viewer.",
   "movement": false,
@@ -190,6 +250,18 @@
   "pose": "She turns half away with the reed blowpipe at her lips, venom spines fanned wide, giving the viewer a sly sidelong glance.",
   "movement": false,
   "place": "Orange sunset, calm, in a coral garden left bare by the tide"
+ },
+ {
+  "id": "shooter-normal-c",
+  "pose": "It bends its thick column toward the viewer, green tentacles bristling wildly as stinging purple darts burst from their swollen tips.",
+  "movement": true,
+  "place": "Grey dawn, sea spray, on worn stone steps below a lighthouse"
+ },
+ {
+  "id": "shooter-normal-d",
+  "pose": "She darts sideways, working her repeating crossbow at the hip and spraying white fishbone bolts, scowling sharply at the viewer.",
+  "movement": true,
+  "place": "Breezy midday, scattered clouds, on a broad plank walkway over a lagoon"
  },
  {
   "id": "shooter-elite-a",
@@ -228,6 +300,18 @@
   "place": "Sunny afternoon, on a mossy harbour step at low tide"
  },
  {
+  "id": "thrower-normal-c",
+  "pose": "She leans back with her stone-weighted bolas whirling in a blur overhead, fiercely sizing up the viewer for the throw.",
+  "movement": true,
+  "place": "Golden morning, clear sky, on a white beach under palm trees"
+ },
+ {
+  "id": "thrower-normal-d",
+  "pose": "He strides heavily at the viewer with a bronze throwing axe raised in each hand, growling through his bristling beard of tassels.",
+  "movement": true,
+  "place": "Smoky dusk, dry wind, at the burning log gate of a coastal fort"
+ },
+ {
   "id": "thrower-elite-a",
   "pose": "He hauls in a taut iron chain with one arm and raises a barbed harpoon in the other, glowering pitilessly at the viewer.",
   "movement": true,
@@ -262,6 +346,18 @@
   "pose": "She winds up to throw a glowing stoppered shell sidearm, lips pursed, her intent eyes on the viewer.",
   "movement": true,
   "place": "Late evening, in a sea cave lined with shelves of jars"
+ },
+ {
+  "id": "alchemist-normal-c",
+  "pose": "It rears up in a twisting curve and flings a glowing green bladder at the viewer, hooked jaws clicking wide.",
+  "movement": true,
+  "place": "Night, in a flooded wine cellar with broken barrels and stone arches"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "pose": "He swings a net-wrapped glass float back low for an underarm lob, narrowed green eyes fixed spitefully on the viewer.",
+  "movement": true,
+  "place": "Muggy evening, red sky, beside the stone well in a fishing town square"
  },
  {
   "id": "alchemist-elite-a",
@@ -300,6 +396,18 @@
   "place": "Soft twilight, calm sea, on a smooth flat rock offshore"
  },
  {
+  "id": "hexer-normal-c",
+  "pose": "He stands stiffly upright, tolling his heavy bronze handbell at arm's length toward the viewer, slack-jawed, with a solemn stare.",
+  "movement": false,
+  "place": "Midnight, thick fog, in a seaside graveyard with leaning headstones"
+ },
+ {
+  "id": "hexer-normal-d",
+  "pose": "It rises on its branching arms and slowly closes hundreds of curling ivory tendrils around the viewer like a living net.",
+  "movement": false,
+  "place": "Late night, pale moonlight, inside a roofless stone watermill with a flooded floor"
+ },
+ {
   "id": "hexer-elite-a",
   "pose": "It hovers head-on, skin flashing in hypnotic bands, two long tentacles snaking out toward the viewer, its cold eyes never blinking.",
   "movement": false,
@@ -334,6 +442,18 @@
   "pose": "She blows her great white conch as salt hail slants down round her, braids flying, looking fiercely at the viewer.",
   "movement": false,
   "place": "Dark afternoon, violent squall, on a bare rocky headland"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "pose": "She wrings the giant ink sac above her head, burning black clouds pouring down around her, chanting through bared teeth at the viewer.",
+  "movement": true,
+  "place": "Pale afternoon, thin cloud, on a white pebble beach below chalk cliffs"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "pose": "He throws open the great black oyster shell before his chest, searing rainbow light blasting out, shouting wrathful doom at the viewer.",
+  "movement": true,
+  "place": "Dark dawn, gathering storm, on the stage of a ruined stone theatre by the sea"
  },
  {
   "id": "area-damage-wizard-elite-a",
@@ -372,6 +492,18 @@
   "place": "Clear night, full moon, on the wide roof of a ruined stone observatory"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "pose": "He thrusts out his ivory fossil tooth and a shark-shaped bolt of water leaps from it, his fierce eyes locked on the viewer.",
+  "movement": true,
+  "place": "Grey afternoon, heavy rain, on a long stone breakwater lashed by waves"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "pose": "She raises her blazing gold disc beside her head and points at the viewer in judgement, one ray of sunlight bursting from it.",
+  "movement": false,
+  "place": "Blazing noon, cloudless sky, on top of a stepped stone sun temple"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "pose": "It lies coiled tight with sparks jumping between its coils, a thunderbolt swelling in its open mouth, staring sullenly at the viewer.",
   "movement": false,
@@ -406,6 +538,18 @@
   "pose": "She crouches low with twin ice daggers crossed below her chin, baring her pointed teeth, icy black eyes on the viewer.",
   "movement": false,
   "place": "Freezing dusk, light snowfall, on a frozen river mouth"
+ },
+ {
+  "id": "frontline-mage-normal-c",
+  "pose": "He rips his bone-hafted axe upward from below, its green sea-fire blade trailing flames, roaring furiously at the viewer.",
+  "movement": true,
+  "place": "Night, clear sky, in the open yard of a bronze foundry near the shore"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "pose": "She drives her salt-crystal longsword down into the ground, jagged white spikes erupting toward the viewer, frowning without mercy.",
+  "movement": true,
+  "place": "White-hot midday, clear sky, on flat salt pans between heaps of salt"
  },
  {
   "id": "frontline-mage-elite-a",
@@ -444,6 +588,18 @@
   "place": "Soft afternoon, light cloud, among drying kelp racks on the shore"
  },
  {
+  "id": "support-mage-normal-c",
+  "pose": "She hoists her whale-rib standard high, its aqua shells casting a glowing shield before her, shouting a war cry at the viewer.",
+  "movement": true,
+  "place": "Early morning, golden haze, in a war camp of hide tents behind a beach"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "pose": "He bars the way with his coral crozier held crosswise, hard pink coral growing up his arms, glaring commandingly at the viewer.",
+  "movement": false,
+  "place": "Late afternoon, sun after rain, on a broken stone bridge over a river mouth"
+ },
+ {
   "id": "support-mage-elite-a",
   "pose": "It rears up with glowing pincers snipping and long white feelers whipping outward, black eyes fussing sharply over the viewer.",
   "movement": true,
@@ -478,6 +634,18 @@
   "pose": "She yanks a glowing knot tight in the long cord stretched between her fists, muttering, with a spiteful frown at the viewer.",
   "movement": false,
   "place": "Grey dusk, damp fog, in a bog under rotten willows"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "pose": "He squats low and drives a long glowing purple spine into the kelp doll, his cruel stare fixed on the doll alone.",
+  "movement": false,
+  "place": "Midnight, by candlelight, in a large driftwood hut hung with dried kelp"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "pose": "It sinks toward the viewer from above, webbed cloak spread wide, burning blue sparks scattering from its arm tips, huge eyes glaring.",
+  "movement": true,
+  "place": "Black night, underwater among the leaning masts of a sunken fleet"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -516,6 +684,18 @@
   "place": "Warm evening, in a tiled courtyard with a lily pond"
  },
  {
+  "id": "animal-master-normal-c",
+  "pose": "He stands ready with his broad hunting spear, coolly watching the viewer as his chained sea crocodile lunges ahead with jaws open.",
+  "movement": true,
+  "place": "Humid early morning, low sun, on a muddy river delta with tall grass"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "pose": "She shoves her shoulder against her tusked war walrus, long bone goad raised high, shouting orders as both face the viewer.",
+  "movement": true,
+  "place": "Bright cold noon, clear sky, in an icebound harbour with ships frozen in"
+ },
+ {
   "id": "animal-master-elite-a",
   "pose": "He leans back hard against the leashes as two fin-walking sharks strain and snap at the viewer, his scowl hard and controlled.",
   "movement": true,
@@ -550,6 +730,18 @@
   "pose": "She flies at the viewer knee first with one cord-wrapped elbow raised to strike, snarling, scrappy and focused.",
   "movement": true,
   "place": "Late night, in a sunken fighting pit ringed with torches"
+ },
+ {
+  "id": "monk-normal-c",
+  "pose": "He pounces low at the viewer, both bare hands reaching to seize, nail-toothed jaws shooting far out beneath blank black eyes.",
+  "movement": true,
+  "place": "Violet twilight, in a wide cliffside cave shrine lit by oil lanterns"
+ },
+ {
+  "id": "monk-normal-d",
+  "pose": "She waits in a deep wrestler's crouch with open hands ready to grapple, glowing water running over her shoulders, daring the viewer steadily.",
+  "movement": false,
+  "place": "Warm evening, clear sky, in a walled temple courtyard beneath a small waterfall"
  },
  {
   "id": "monk-elite-a",

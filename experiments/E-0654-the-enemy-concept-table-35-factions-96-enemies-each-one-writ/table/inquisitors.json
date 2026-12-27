@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "A line knight who plants a long kite shield and stabs over it with a spear.",
+  "member": "knights",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Dark brown skin, black hair in tight cornrows gathered at the nape, broad nose, strong chin, near-black eyes, a pale burn mark on one shoulder",
+  "expression": "braced, daring glare",
+  "clothes": "Sleeveless steel mail bodice, narrow crimson tabard with gold hem, bare upper arms and thighs, plate greaves, steel forearm guards",
+  "weapon": "Long crimson kite shield, straight steel-headed spear",
+  "colours": [
+   "crimson",
+   "steel grey",
+   "gold"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "A burly hooded penitent who holds the line behind a solid oak pavise and spiked cudgel.",
+  "member": "penitents",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "musclegut",
+  "look": "Wide heavy-jowled face under a hood, golden tan skin, long drooping black moustache, small dark eyes, thick neck, big round belly, massive forearms",
+  "expression": "stolid, silent scowl",
+  "clothes": "Crimson hood pulled up, torn white knee-length robe slipping off one heavy shoulder, thick rope belt under the belly, wax-brown shin wraps, bare feet",
+  "weapon": "Chest-high solid oak pavise rimmed with iron, spiked cudgel",
+  "colours": [
+   "oak brown",
+   "white",
+   "crimson"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A tribunal gaoler who shelters behind a torn-off cell door and strikes with a door bar.",
   "member": "inquisitors",
@@ -133,6 +167,40 @@
    "blackened steel",
    "white",
    "wheat blonde"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "A tiger-headed knight who cleaves through shields with slow swings of a huge two-handed falchion.",
+  "member": "knights",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Tiger's head, vivid orange fur with bold black stripes, white cheek ruffs and chest, yellow-green eyes, huge arms, long striped tail",
+  "expression": "low, rumbling growl",
+  "clothes": "One large white shoulder plate on a black chest strap, bare furred chest, blackened plated kilt over white cloth, blackened steel shin plates",
+  "weapon": "Huge two-handed falchion with a broad heavy blade",
+  "colours": [
+   "tiger orange",
+   "white",
+   "blackened steel"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "A heavily armoured shock knight who crushes helmets with a long two-handed flanged great mace.",
+  "member": "knights",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Square handsome face framed by steel, fair skin flushed with heat, dark red hair escaping the helm, black eyebrows, cold blue eyes",
+  "expression": "jaw set, merciless",
+  "clothes": "Full blackened plate shaped to a full figure, silver-edged shoulder plates, closed-style black helm with visor raised, tall crimson plume",
+  "weapon": "Long two-handed steel great mace with flanged head",
+  "colours": [
+   "blackened steel",
+   "crimson",
+   "silver"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "A weathered campaign knight who fights with a basket-hilted broadsword and a cloak-wrapped parrying arm.",
+  "member": "knights",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Creased sun-browned face, long grey-streaked brown hair tied back, short grey-flecked beard, crooked nose, pale brown eyes, sinewy scarred arms",
+  "expression": "wary, seasoned squint",
+  "clothes": "Sleeveless wax-brown leather brigandine with rows of gold rivets, bare arms, steel gorget, dark breeches, wide sword belt, worn brown riding boots",
+  "weapon": "Basket-hilted steel broadsword, thick crimson cloak wound round forearm",
+  "colours": [
+   "wax brown",
+   "crimson",
+   "gold"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "A horned knight who punches through armour with a war pick and parries with a dagger.",
+  "member": "knights",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Light olive human skin, two bronze dragon horns curving upward, bronze scaled tail, wavy dark brown hair to the shoulders, slit copper eyes",
+  "expression": "cocky, lifted chin",
+  "clothes": "White breastplate cropped above a bare midriff, white shoulder and arm plates, short crimson skirt, bronze belt, bare thighs, white plate greaves",
+  "weapon": "Long-beaked steel war pick, broad-guarded parrying dagger",
+  "colours": [
+   "white",
+   "crimson",
+   "bronze"
+  ]
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "An arresting officer who parries with open iron manacles and thrusts with a rapier.",
   "member": "inquisitors",
@@ -337,6 +439,40 @@
    "crimson",
    "ash grey",
    "copper"
+  ]
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "A scourged zealot who sprints at the line, hacking in wide sweeps with a war scythe.",
+  "member": "flagellants",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Deep brown skin, short uneven black twists, hollow cheeks, wide light brown eyes, white ash handprint on the chest, old healed scars across the back",
+  "expression": "shrieking, fearless frenzy",
+  "clothes": "Frayed white chest wrap, torn wax-brown loincloth over white hip wraps, rope belt, crimson cloth strips round the wrists, bare legs and feet",
+  "weapon": "Long war scythe, blade fixed upright on the pole",
+  "colours": [
+   "white",
+   "wax brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "A silent hooded leopard-man who leaps in and batters wildly with a long spiked morning star.",
+  "member": "penitents",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Leopard's head shadowed by a hood, golden fur with black rosettes, cream throat, glowing pale yellow eyes, long spotted tail",
+  "expression": "silent, bared fangs",
+  "clothes": "Torn crimson hood with ragged shoulder cloth, bare furred chest, frayed ash-grey loincloth, knotted rope belt, grey cloth wraps on the shins",
+  "weapon": "Long-shafted morning star with a spiked iron head",
+  "colours": [
+   "spotted gold",
+   "crimson",
+   "ash grey"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "An order markswoman who rests a heavy matchlock on a forked stand and shoots through shields.",
+  "member": "knights",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Smooth ivory skin, black hair in a low coiled bun with a brass pin, rounded cheeks, narrow black eyes, dark red lips",
+  "expression": "composed, level aim",
+  "clothes": "Steel breastplate with brass rivets, bare shoulders, long white skirt split to both hips, black thigh boots, brass powder flasks on a belt",
+  "weapon": "Heavy long-barrelled matchlock musket, forked iron stand",
+  "colours": [
+   "white",
+   "black",
+   "brass"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "A wolf-headed fugitive tracker who drives heavy broadhead arrows from a longbow taller than himself.",
+  "member": "inquisitors",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Wolf's head, brindled grey-brown fur, pale tan muzzle and chest, orange eyes, scarred bridge of the snout, thick shoulders, bushy tail",
+  "expression": "intent, ears pricked forward",
+  "clothes": "Sleeveless wax-brown hooded coat open over a bare furred chest, crimson belt sash, grey breeches, leather bracer, back quiver of long arrows",
+  "weapon": "Very tall yew longbow, heavy broadhead arrows",
+  "colours": [
+   "wax brown",
+   "grey",
+   "crimson"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "A bell-tower marksman who fires blessed silver balls from a long rifle with a spyglass sight.",
   "member": "inquisitors",
@@ -541,6 +711,40 @@
    "brown",
    "white",
    "gold"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "A skirmishing knight who advances firing a short double-barrelled flintlock carbine from the shoulder.",
+  "member": "knights",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Pink-cheeked fair skin, white-blonde hair in a short swinging ponytail, wide jaw, snub nose, bright green eyes, sturdy thighs",
+  "expression": "bold, impatient frown",
+  "clothes": "Black steel cuirass with gold edging, bare arms, tight white shorts, black cartridge belt with gold buckle, tall black boots, black gloves",
+  "weapon": "Short double-barrelled flintlock carbine",
+  "colours": [
+   "black",
+   "white",
+   "gold"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "An orc arrest-squad gunman who empties a many-barrelled pepperbox pistol and clubs whoever gets close.",
+  "member": "inquisitors",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Moss green skin, slicked-back black hair, thick black sideburns, long upright tusks, deep-set pale yellow eyes, slab-like chest, iron ring in one ear",
+  "expression": "menacing, curled lip",
+  "clothes": "Crimson long coat with turned-back black cuffs, open over a bare chest, black breeches, wide black belt, heavy black boots",
+  "weapon": "Many-barrelled flintlock pepperbox pistol, short black truncheon",
+  "colours": [
+   "crimson",
+   "black",
+   "moss green"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "alchemist-normal-c",
+  "who": "A tribunal lime-thrower who hurls linen sacks of quicklime that burst into blinding, burning white clouds.",
+  "member": "inquisitors",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Warm chestnut-brown skin dusted with white powder, long glossy black waves, arched black brows, large dark brown eyes above a face cloth",
+  "expression": "haughty, blazing stare",
+  "clothes": "White cloth tied over nose and mouth, short crimson uniform coat with deep neckline, long black leather gloves, bare thighs, tall black boots",
+  "weapon": "Fist-sized linen sacks of quicklime, large shoulder satchel",
+  "colours": [
+   "crimson",
+   "chalk white",
+   "black"
+  ]
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "A tribunal acid-thrower who hurls wicker-cased glass flasks that burst and eat through armour.",
+  "member": "inquisitors",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Pale skin, pointed ears, chin-length straight white-blond hair tucked behind them, high cheekbones, yellow-green eyes, small pitted acid scars down the neck",
+  "expression": "fastidious, curled-lip disgust",
+  "clothes": "Short fitted white uniform jacket buttoned to one side, brown leather half-apron eaten with small holes, elbow-length brown gloves, tight brown breeches, high boots, padded flask satchel",
+  "weapon": "Round wicker-cased glass flasks of green acid",
+  "colours": [
+   "white",
+   "acid green",
+   "wax brown"
+  ]
+ },
+ {
   "id": "alchemist-elite-a",
   "who": "A smoker-out of hidden covens who swings brimstone smoke pots from a long pole.",
   "member": "inquisitors",
@@ -744,6 +982,40 @@
   "colours": [
    "brown",
    "silver",
+   "white"
+  ]
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "A siege inquisitor who fires a whole box of rocket arrows across the enemy line.",
+  "member": "inquisitors",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Light tan skin, long straight black hair in a low ponytail, small pointed adult face, sharp dark eyes, soot smudge across one cheek",
+  "expression": "eyes narrowed, teeth clenched",
+  "clothes": "Black leather spark-cape over the shoulders, long-sleeved white uniform dress slit to both hips, broad black belt, heavy black gauntlets, tall black boots",
+  "weapon": "Long oak box launcher under one arm, rocket arrows blazing",
+  "colours": [
+   "white",
+   "oak brown",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "A dragon-headed knight who sweeps the enemy line with a fire lance spitting flame and shot.",
+  "member": "knights",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Dragon's head with copper scales, short blunt snout, two matching ridged dragon horns, pale cream chest scales, turquoise eyes, long heavy tail",
+  "expression": "roaring over the blast",
+  "clothes": "Blackened steel shoulder plates, bare scaled chest, white tabard hanging from the belt, blackened gauntlets, blackened plate greaves",
+  "weapon": "Thick iron-tubed fire lance spitting flame and shot",
+  "colours": [
+   "blackened steel",
+   "copper",
    "white"
   ]
  },
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "A tribunal war mage who lowers a floating lead orb, dragging enemy arms and blades down.",
+  "member": "inquisitors",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "mature",
+  "look": "Lined dark brown face, smooth shaved head, neat white beard, heavy brow, clouded grey-brown eyes, broad chest dusted with white hair",
+  "expression": "grave, crushing stare",
+  "clothes": "Black mantle with stiff shoulders, white robe open down the chest, heavy lead chain around the neck, black trousers, black boots",
+  "weapon": "Head-sized lead orb floating beneath his palm",
+  "colours": [
+   "black",
+   "lead grey",
+   "white"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "An elf interrogator whose raised truth-lens casts an amber glare that leaves suspects shaking and weak.",
+  "member": "inquisitors",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Light golden skin, pointed ears, pale gold hair in a smooth high ponytail, sharp cheekbones, cool blue-green eyes, dark rose lips",
+  "expression": "strict, contemptuous gaze",
+  "clothes": "Fitted wax-brown long coat with low neckline, unbuttoned below the waist, white high-cut bodysuit, white gloves, bare thighs, tall brown boots",
+  "weapon": "Head-sized silver-rimmed lens on a long handle, glowing amber",
+  "colours": [
+   "wax brown",
+   "amber",
+   "white"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A weigher of guilt who tips glowing scales until his victims' weapons grow too heavy.",
   "member": "inquisitors",
@@ -949,6 +1255,40 @@
    "white",
    "pale yellow",
    "brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "A battle mage who slams an iron-shod staff, bursting golden light through cracks beneath everyone.",
+  "member": "inquisitors",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Tall, fair skin, loose ash-brown hair with two thin temple braids, strong square chin, glowing gold eyes, defined shoulders and arms",
+  "expression": "mid-shout, brows drawn",
+  "clothes": "White mantle with thick white fur collar, steel corset with gold edging, bare arms, white skirt split at both hips, steel-toed white boots",
+  "weapon": "Heavy iron-shod staff leaking golden light",
+  "colours": [
+   "white",
+   "gold",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "An elf war mage who points a silver sword skyward and rains spectral blades on everyone.",
+  "member": "inquisitors",
+  "sex": "man",
+  "people": "elf",
+  "body": "lean",
+  "look": "Deep tan skin, pointed ears, long wavy black hair loose to the chest, straight dark brows, silver-white eyes, clean narrow jaw",
+  "expression": "imperious, upturned gaze",
+  "clothes": "Crimson robe with high stiff collar, open to the waist over a bare chest, broad silver belt, white trousers, crimson shoes",
+  "weapon": "Slim silver ritual sword engraved with glowing signs",
+  "colours": [
+   "crimson",
+   "silver",
+   "white"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "An orc fire mage whose clenched iron gauntlet drops a pillar of flame on one foe.",
+  "member": "inquisitors",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Dark olive-green skin, loose wavy black hair over one eye, small neat tusks, full lips, bright orange eyes, broad hips",
+  "expression": "smouldering, hateful stare",
+  "clothes": "Black hooded capelet, tight crimson bodice laced at the front, long black skirt slit to one hip, one bare arm, black ankle boots",
+  "weapon": "Clawed black iron gauntlet with flames between the fingers",
+  "colours": [
+   "black",
+   "flame orange",
+   "crimson"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "A duelling sorcerer-hunter who fires one blinding lightning bolt from a short two-pronged iron wand.",
+  "member": "inquisitors",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Fair skin, black hair parted at the side and falling to the jaw, fine sharp features, dark grey eyes, a small mole on one cheekbone",
+  "expression": "cool, deadly composure",
+  "clothes": "White long coat worn open over a bare toned chest, high collar, black gloves, slim black trousers, black belt, polished black boots",
+  "weapon": "Short two-pronged iron wand crackling with blue lightning",
+  "colours": [
+   "white",
+   "black",
+   "lightning blue"
+  ]
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "A lion-headed knight who points his sword and shoots a golden lance of light.",
   "member": "knights",
@@ -1153,6 +1527,40 @@
    "white",
    "pale gold",
    "steel grey"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-c",
+  "who": "An orc knight who wades in swinging a blessed warhammer that glows red-hot and spits sparks.",
+  "member": "knights",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Brownish-green skin shining with sweat, short iron-grey hair, cropped grey beard, thick curved tusks, light hazel eyes, massive chest flecked with spark burns",
+  "expression": "gritted tusks, driving forward",
+  "clothes": "Blackened plate sleeves covering both arms and shoulders, bare chest, scorched wax-brown leather kilt, broad iron-buckled belt, blackened steel boots",
+  "weapon": "Two-handed steel warhammer, head glowing red-hot",
+  "colours": [
+   "blackened steel",
+   "glowing red",
+   "wax brown"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "A quick cat-eared spell-duellist who lunges with a thin rapier crackling with blue lightning.",
+  "member": "inquisitors",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Fair human skin, black cat ears, sleek black tail, short spiky black hair, heart-shaped adult face, vivid blue slit-pupilled eyes",
+  "expression": "keen, predatory focus",
+  "clothes": "White cropped uniform jacket with silver buttons, bare midriff, crimson waist sash with trailing ends, tight black tights, soft white ankle boots",
+  "weapon": "Thin rapier crackling with blue lightning",
+  "colours": [
+   "white",
+   "lightning blue",
+   "crimson"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "A burly war chaplain who chants from a psalter, wrapping comrades in glowing golden scripture.",
+  "member": "priests",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Round ruddy face, big bushy light brown beard, balding crown with curly brown hair, hazel eyes, broad belly, thick brown chest hair",
+  "expression": "deep-voiced, thunderous chant",
+  "clothes": "White cassock open to the waist over a bare hairy chest, wide gold stole, thick wax-brown belt, brown boots",
+  "weapon": "Large open brown psalter shedding golden script",
+  "colours": [
+   "white",
+   "gold",
+   "wax brown"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "A battle mage whose tall candle-staff kindles holy white flames along her comrades' blades.",
+  "member": "inquisitors",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Bronze-brown skin, long dark brown hair in one sleek rope braid, high forehead, bold arched brows, honey-coloured eyes, toned arms and legs",
+  "expression": "alert, commanding look",
+  "clothes": "Crimson hooded mantle over bare shoulders, fitted black leather bodice, long crimson loin-drape on an iron ring belt, bare legs, black sandals",
+  "weapon": "Tall iron staff crowned with seven white-flamed beeswax candles",
+  "colours": [
+   "crimson",
+   "black",
+   "candle white"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "A standard bearer whose great crimson banner sheds a protecting light over the line.",
   "member": "knights",
@@ -1357,6 +1799,40 @@
    "crimson",
    "white",
    "russet"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "A stern grey-haired pyre-priestess who throws consecrated pyre ash that smoulders on whoever it touches.",
+  "member": "priests",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Elegant mature face, fine lines, pale skin, smooth steel-grey hair to the collarbones, thin lips, dark grey eyes, ash-blackened fingers",
+  "expression": "severe, condemning stare",
+  "clothes": "Crimson robe with long sleeves, plunging neckline and high side slits, sheer black veil pinned over the hair, black sash, black sandals",
+  "weapon": "Black iron bowl of smouldering grey ash",
+  "colours": [
+   "crimson",
+   "ash grey",
+   "black"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "A gaunt exorcist who thrusts out an iron sunburst, searing its burning shape onto one foe.",
+  "member": "inquisitors",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Long sharp face, waxy fair skin, untidy dull-brown hair to the ears, sunken cheeks, dark-ringed green eyes, patchy stubble",
+  "expression": "cold, accusing glare",
+  "clothes": "Wax-brown long coat with short shoulder cape, open over a bare chest, narrow white stole, black trousers, scuffed brown boots",
+  "weapon": "Hand-sized black iron sunburst on a chain, blazing pale gold",
+  "colours": [
+   "wax brown",
+   "black",
+   "pale gold"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "paladin-normal-c",
+  "who": "A white-scaled knight who fights with an axe while his oval shield sheds healing light.",
+  "member": "knights",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Dragon's head with pearl white scales, broad noble snout, two matching upswept ivory dragon horns, sky-blue eyes, thick white tail",
+  "expression": "stern, protective glare",
+  "clothes": "Gilded breastplate, bare scaled arms, long crimson cloak, white kilt with gilded plates, gilded shin guards",
+  "weapon": "Single-handed battle axe, great oval shield glowing gold",
+  "colours": [
+   "pearl white",
+   "gold",
+   "crimson"
+  ]
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "A vow-knight who fights with a straight sword while her tall back-banner sheds healing light.",
+  "member": "knights",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Warm beige skin, long oval face, dark brown hair in a thick braid over the chest, straight brows, light brown eyes, firm mouth",
+  "expression": "quiet, iron resolve",
+  "clothes": "Full white plate fitted close to the body, narrow black surcoat split at the thighs, open-faced white helm with gold brow band",
+  "weapon": "Straight double-edged sword, tall back-banner glowing warm gold",
+  "colours": [
+   "white",
+   "black",
+   "warm gold"
+  ]
+ },
+ {
   "id": "paladin-elite-a",
   "who": "A hospitaller knight who carries a healing lantern on his shield and fights with a warhammer.",
   "member": "knights",
@@ -1561,6 +2071,40 @@
    "crimson",
    "white",
    "rope tan"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "An arresting officer who turns blades on steel armguards, then seizes the arm and throws.",
+  "member": "inquisitors",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Sun-bronzed skin, high black topknot with shaved sides, thick straight brows, black eyes, strong cheekbones, short chin beard, powerful shoulders",
+  "expression": "calm, inviting challenge",
+  "clothes": "Sleeveless white quilted jacket studded with steel rivets, open at the throat, wide crimson sash, loose black trousers, steel shin guards, flat black shoes",
+  "weapon": "Gripping bare hands, steel-plated armguards from wrist to elbow",
+  "colours": [
+   "white",
+   "crimson",
+   "black"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "A wolf-eared knight in half-plate who ducks inside a swing and punches with studded gauntlets.",
+  "member": "knights",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "thick",
+  "look": "Light brown human skin, black wolf ears and bushy black tail, choppy black hair with a grey forelock, golden eyes, powerful thighs",
+  "expression": "fangs bared, eager snarl",
+  "clothes": "Blackened steel breastplate and shoulder plates, steel mail skirt over a short white surcoat, bare thighs, steel knee guards, blackened greaves",
+  "weapon": "Close-fitted steel gauntlets with blunt studded knuckles",
+  "colours": [
+   "blackened steel",
+   "steel grey",
+   "white"
   ]
  },
  {

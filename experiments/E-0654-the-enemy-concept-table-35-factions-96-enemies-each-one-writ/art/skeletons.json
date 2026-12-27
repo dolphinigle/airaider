@@ -26,6 +26,32 @@
   "grip": "left hand"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Broad, short-legged skeleton of dark honey-brown bone, wide skull in a spectacle-guard iron helmet, big round ochre wooden shield, bearded axe, wolf-grey cloak.",
+  "idle": "It stands planted behind its round shield, bearded axe hooked over the rim, stubbornly waiting.",
+  "hurt": "It braces stubbornly behind its round shield as the planks split apart and mail scraps fly.",
+  "torn": "round shield split along its planks, shoulder mail ripped open, grey cloak torn",
+  "debuffed": "It stoops wearily, the round shield sliding down its arm and the axe head dragging.",
+  "cry": "It stamps forward behind its round shield, axe raised high, bellowing with its jaw wide open.",
+  "windup": "It leans away to the left behind its round shield, bearded axe drawn back high, stubbornly grim.",
+  "attack": "It lunges to the right over its round shield, chopping the bearded axe down hard, teeth clenched.",
+  "defeated": "It hangs limp by one arm from its upright round shield, skull drooping, axe on the ground.",
+  "grip": "right hand"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Stocky, crouching skeleton of dull cream bone, round flat-cheeked skull under a wide-brimmed iron helmet with red tassel, tiger-faced tower shield, broad chopping sword.",
+  "idle": "It crouches and peeks warily around the edge of its tiger-faced shield, broad chopper cocked behind it.",
+  "hurt": "It shrinks behind its tiger-faced shield as the painted face cracks and its helmet tips askew.",
+  "torn": "tiger-faced shield cracked across, black plate coat burst open, orange hip rags ripped",
+  "debuffed": "It cowers on bent knees, holding the tiger-faced shield over its skull like a roof.",
+  "cry": "It thrusts its tiger-faced shield forward and roars over the top, chopper raised in its other hand.",
+  "windup": "It coils away to the left behind its tiger-faced shield, broad chopper drawn far back, wary.",
+  "attack": "It lunges past its tiger-faced shield, hacking the broad chopper sideways to the right at full stretch.",
+  "defeated": "It lies curled up small behind its toppled tiger-faced shield, the chopper fallen beside it.",
+  "grip": "right hand"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Giant tortoise skeleton, creature, wagon-sized, high cracked domed shell patched with riveted iron plates, moss in the seams, long bony neck, hooked beak, pillar legs.",
   "idle": "It stands heavily on its pillar legs, long neck swaying low, hooked beak half open, glaring.",
@@ -101,6 +127,32 @@
   "windup": "It rears back to the left, the huge club raised high behind its skull in both hands.",
   "attack": "It smashes the huge club down to the ground on the right with both hands, furious.",
   "defeated": "It slumps on its knees, skull down and tusks dug into the dirt, club fallen beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Tall, long-armed skeleton of greyish-cream bone, long skull with jutting chin, wide wine-red feathered beret, steel breastplate, puffed sleeves, two-handed sword as long as itself.",
+  "idle": "It preens the broken feathers of its beret, huge sword resting on its shoulder, full of contempt.",
+  "hurt": "It doubles over in outrage as its breastplate caves in and a puffed sleeve bursts into ribbons.",
+  "torn": "breastplate caved in and split, one puffed sleeve in ribbons, striped hose ripped open",
+  "debuffed": "It totters with bent back under the weight of its huge sword, its striped hose slipping down.",
+  "cry": "It sweeps off its feathered beret in a deep, mocking bow, huge sword upright beside it.",
+  "windup": "It coils far back to the left, the huge sword towering upright over its shoulder, sneering.",
+  "attack": "It throws itself to the right, crashing the huge sword straight down at full reach, roaring with contempt.",
+  "defeated": "It lies stretched out beside its equally long sword, the feathered beret crushed under its skull.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Huge hunched troll skeleton of thick moss-grey bone, knuckles near the ground, long sloping skull, huge crooked underbite, tree-thick battering ram with rusty iron head.",
+  "idle": "It hunches over its grounded battering ram, rolling it slowly under one huge fist, sullen and bored.",
+  "hurt": "It curls over its bursting ribs with a bellow as the leather harness snaps and iron rings fly.",
+  "torn": "leather siege harness snapped, chain belt broken, hip sacking ripped ragged",
+  "debuffed": "It sags forward with long arms trailing on the ground, the battering ram slipping off its shoulder.",
+  "cry": "It butts its own skull against the iron head of its upright battering ram, roaring angrily.",
+  "windup": "It rears back to the left, heaving the battering ram upright high over its shoulder, glowering.",
+  "attack": "It lunges to the right and slams the iron-headed battering ram down like a club, roaring.",
+  "defeated": "It lies flat with its skull wedged under the fallen battering ram, long arms limp.",
   "grip": "both hands"
  },
  {
@@ -182,6 +234,32 @@
   "grip": "right hand"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Tall, square-shouldered skeleton of ash-grey bone in full rusted plate armour, long stern skull, pointed snout visor hanging open, grave-blue cloth belt, long poleaxe.",
+  "idle": "It stands tall with the poleaxe held slantwise across its body, coldly measuring the distance.",
+  "hurt": "Its skull snaps aside as the snout visor tears off and armour plates drop from its ribs.",
+  "torn": "snout visor torn off, breastplate hanging open, one shoulder plate broken away",
+  "debuffed": "It strains, stuck stiffly in its rusted armour, with the poleaxe frozen halfway up.",
+  "cry": "It snaps its snout visor shut with one hand and points the poleaxe forward in grim challenge.",
+  "windup": "It coils away to the left, the poleaxe raised high overhead in both hands, stern and steady.",
+  "attack": "It steps in deep to the right, crashing the poleaxe's hammer down with both hands, merciless.",
+  "defeated": "It kneels lifeless in its locked armour, skull sunk low, propped against its poleaxe.",
+  "grip": "both hands"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Rangy, long-armed skeleton of sand-pale bone, three claw gouges across the skull, pointed iron helmet with mail curtain, ragged wide plum trousers, long broad-bladed spear.",
+  "idle": "It prowls bent low, the broad spear blade skimming just above the ground, staring like a hunter.",
+  "hurt": "It spins half around, snarling, as its chest plate swings loose and its mail curtain rips away.",
+  "torn": "chest plate hanging by one strap, mail curtain ripped off, one plum trouser leg shredded",
+  "debuffed": "It stumbles over its own trailing plum trousers, clutching the wobbling spear for balance.",
+  "cry": "It howls with skull thrown back, whirling its plum sash from the raised spear blade.",
+  "windup": "It coils low to the left, the long spear drawn far back in both hands, staring hard.",
+  "attack": "It lunges long and low to the right, driving the spear forward with both hands, screaming.",
+  "defeated": "It kneels folded forward with its bare skull on the ground, helmet and spear lying beside it.",
+  "grip": "both hands"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Long-limbed skeleton duelling master of polished ivory bone, bullet hole in the forehead, wide hat with drooping white plume, blue doublet, rapier and parrying dagger.",
   "idle": "It stands tall and bends its rapier into a bow between both hands, haughtily judging its foe.",
@@ -260,6 +338,32 @@
   "grip": "body"
  },
  {
+  "id": "berserker-normal-c",
+  "who": "Long-shinned skeleton of bright pale bone painted with woad-blue spirals, high narrow skull, thick twisted bronze neck ring, blue checked hip cloth, two-handed hooked iron falx.",
+  "idle": "It drums its finger bones on its bronze neck ring, hooked falx on its shoulder, itching to fight.",
+  "hurt": "It arches backward, howling in fury, as its bronze armband bursts off and its hip cloth tears.",
+  "torn": "bronze armband burst apart, checked hip cloth ripped to a short rag",
+  "debuffed": "It staggers dizzily with crossed legs, skull lolling, the hooked falx snagged in the ground.",
+  "cry": "It howls at the sky, wrenching at its bronze neck ring with one hand, falx flung wide.",
+  "windup": "It crouches coiled to the left, the hooked falx swung back over its skull in both hands, howling.",
+  "attack": "It leaps to the right, hacking the hooked falx down with both hands in a howling frenzy.",
+  "defeated": "It lies collapsed in a heap of loose ribs around its neck ring, jaw still hanging open.",
+  "grip": "both hands"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Compact, deep-ribbed skeleton of reddish-brown bone, broad black-painted skull with one yellow band across the sockets, long marigold-yellow loincloth, flat war club edged with obsidian teeth.",
+  "idle": "It squats deep on the balls of its feet, war club across its knees, restless and eager.",
+  "hurt": "It buckles sideways, snarling, as its necklace snaps and obsidian teeth break from its war club.",
+  "torn": "obsidian necklace snapped, marigold loincloth ripped short, black arm cords broken",
+  "debuffed": "It sways on bent knees with skull drooping, the war club dangling from a cord at its wrist.",
+  "cry": "It scrapes its filed teeth along the obsidian edge of its war club, wild with rage.",
+  "windup": "It coils away to the left in a deep crouch, war club drawn back low, teeth bared.",
+  "attack": "It bursts from its crouch to the right, ripping the war club upward at full reach, screaming.",
+  "defeated": "It lies sprawled on its back with limbs slack, broken obsidian shards scattered around it.",
+  "grip": "both hands"
+ },
+ {
   "id": "berserker-elite-a",
   "who": "Tall, rangy headless skeleton of bare bones, iron collar on its empty neck, ragged dull-green plaid kilt, its own soot-streaked skull with green eye-lights on a long iron chain.",
   "idle": "The headless skeleton stands cradling its own chained skull under one arm, the skull muttering darkly.",
@@ -335,6 +439,32 @@
   "windup": "It leans deep to the left, longbow fully bent, the barbed arrow drawn back to its jaw.",
   "attack": "It leans hard to the right behind the outstretched longbow, the barbed arrow just off the string.",
   "defeated": "It lies curled up small beneath its mossy cloak, the longbow fallen across it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-c",
+  "who": "Big-framed adult skeleton musketeer, bare yellowed bones, long horse-jawed skull with a coin in one socket, floppy wide-brimmed hat, long coat, heavy matchlock musket.",
+  "idle": "It bends over the musket propped on its forked rest, patiently blowing on the match cord.",
+  "hurt": "It twists away from the blow, clutching its musket as wooden powder bottles tumble all around it.",
+  "torn": "bandolier snapped, hat brim torn half away, coat ripped open down one side",
+  "debuffed": "It sags wearily over the forked rest as the heavy musket slides off toward the ground.",
+  "cry": "It hurls its floppy hat down to the right in furious challenge, musket upright beside it.",
+  "windup": "It leans back to the left behind the levelled musket on its forked rest, sighting grimly.",
+  "attack": "It jolts behind the musket aimed right, the barrel kicking up as one huge ball flies out.",
+  "defeated": "It lies crumpled on its back, boots propped up, the floppy hat covering its skull.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Long-backed adult skeleton siege soldier, bare ivory bones, bald oval skull with a bronze plate on one temple, cracked red cuirass, big bronze-framed hand ballista.",
+  "idle": "It calmly winds the ballista's sinew springs tighter, its gaze fixed on a mark to the right.",
+  "hurt": "It folds in half around the bronze ballista as the frame slams back into its breastbone.",
+  "torn": "neck cloth ripped in two, cuirass split open at the chest, some hip strips torn off",
+  "debuffed": "It hunches miserably over the ballista cradled in its arms, the loose sinew springs dangling.",
+  "cry": "It stands perfectly straight and points one long arm at its victim, ballista held low, coldly calm.",
+  "windup": "It leans back to the left with the loaded ballista raised steeply upright against its breastbone, coldly focused.",
+  "attack": "It drives forward to the right, ballista braced on its breastbone, an iron bolt just leaving the frame.",
+  "defeated": "It lies collapsed face down over the broken bronze ballista, ribs caved in, snapped sinews trailing.",
   "grip": "both hands"
  },
  {
@@ -416,6 +546,32 @@
   "grip": "left hand"
  },
  {
+  "id": "shooter-normal-c",
+  "who": "Bandy-legged adult skeleton dragoon, bare chalky bones, short snub skull, brass helmet with a ragged black crest, short red coat, tall riding boots, flintlock carbine.",
+  "idle": "It stands bowlegged, impatiently thumbing the flint of its upright carbine and glaring to the right.",
+  "hurt": "It spins half around on one heel, carbine swinging on its strap, paper cartridges fluttering everywhere.",
+  "torn": "cartridge box burst open, one coat sleeve ripped off, helmet crest torn in half",
+  "debuffed": "It sways on bowed legs, dazedly pouring powder past the muzzle of its carbine onto the ground.",
+  "cry": "It thrusts its crested helmet high and forward, bareheaded and yelling, ordering a charge to the right.",
+  "windup": "It rears back to the left on a bent leg, the carbine held upright beside its skull, fierce.",
+  "attack": "It lunges low and long to the right, firing the carbine at full stretch in one hand.",
+  "defeated": "It lies in a tangled heap in its carbine strap, its empty riding boots standing beside it.",
+  "grip": "right hand"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Lean adult skeleton with four arms, pale upper bones and dark brown lower arms, copper wire around double shoulders, iron skullcap, ragged kilt, two light crossbows.",
+  "idle": "It aims one crossbow high and one low to the right, its spare hands restlessly fidgeting with bolts.",
+  "hurt": "It jerks sideways in shock, the copper wires snapping and one spare arm flying loose.",
+  "torn": "one crossed bolt belt snapped, kilt ripped short, skullcap knocked off",
+  "debuffed": "It stoops in confusion, all four arms tangled together, both crossbows drooping at the ground.",
+  "cry": "It clacks both crossbows together overhead while its two spare hands beckon the enemy, wildly eager.",
+  "windup": "It coils back to the left, both crossbows drawn up high beside its skull, spare arms tucked in.",
+  "attack": "It throws itself right with both crossbows crossed at full reach, two bolts just leaving them.",
+  "defeated": "It lies limp on its back, four bony arms folded over its ribs, the crossbows dropped beside it.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "shooter-elite-a",
   "who": "Square-shouldered grey skeleton guardsman creature, yellow paper charm on its forehead, pointed iron helmet, laced iron plate coat over violet robe, box-topped lever crossbow.",
   "idle": "It stands rigidly at guard, repeating crossbow held level, one hand resting on the long lever.",
@@ -492,6 +648,32 @@
   "attack": "It throws its whole body right, both hatchets just leaving its outstretched hands, side by side.",
   "defeated": "It sits slumped with its legs out, jaw fallen on its ribs, hatchets spilled around it.",
   "grip": "one weapon in each hand"
+ },
+ {
+  "id": "thrower-normal-c",
+  "who": "Tall long-limbed adult skeleton warrior, bare dark brown bones, white dots painted on a long skull, stacked iron neck rings, orange kilt, long oval woven shield.",
+  "idle": "It proudly hooks a many-bladed knife onto the rim of its tall woven shield, watching the right.",
+  "hurt": "It reels behind the unravelling shield, skull thrown back, iron neck rings springing apart.",
+  "torn": "woven shield half unravelled, neck rings burst apart, kilt ripped up one side",
+  "debuffed": "It slumps against its upright shield, skull sunk low into the neck rings, knives slipping from its fingers.",
+  "cry": "It leaps high into the air, shield and many-bladed knife flung wide apart, howling fiercely.",
+  "windup": "It twists far to the left behind the upright shield, the many-bladed knife drawn back high.",
+  "attack": "It whips its arm out to the right past the shield, the many-bladed knife just leaving its hand.",
+  "defeated": "It lies curled on its back inside the hollow of its fallen woven shield, one arm trailing out.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Burly thick-armed adult skeleton soldier, bare grey bones, blocky skull with a lead ball in the temple, pointed rusty helmet, padded coat, long wooden staff sling.",
+  "idle": "It lazily tosses a lead ball up and down, the long staff sling resting on its shoulder.",
+  "hurt": "It doubles over the blow with gritted teeth, lead balls pouring from its burst shot bag.",
+  "torn": "padded coat split wide open, shot bag burst, olive hood torn to a rag",
+  "debuffed": "It totters backward off balance, dragged by the long staff sling tipping over its shoulder.",
+  "cry": "It hoists its bulging shot bag high overhead in one fist and roars to the right.",
+  "windup": "It arches far back to the left, the loaded staff sling raised high behind it, teeth bared.",
+  "attack": "It bows double to the right, the staff sling whipped down in front, one lead ball flying free.",
+  "defeated": "It lies flat on its belly, arms sprawled, lead balls scattered close around its skull.",
+  "grip": "both hands"
  },
  {
   "id": "thrower-elite-a",
@@ -572,6 +754,32 @@
   "grip": "both hands"
  },
  {
+  "id": "artillerist-normal-c",
+  "who": "Wide heavy-legged adult skeleton gunner, bare grey bones, broad skull with a clay pipe in its teeth, tasselled soft cap, long leather apron, seven-barrelled volley gun.",
+  "idle": "It stands wide and dour, chewing its clay pipe, the volley gun propped upright on its hip.",
+  "hurt": "It rocks back on its heels, skull snapped aside, the clay pipe shattering between its teeth.",
+  "torn": "leather apron torn down the middle, shoulder pad ripped off, breastplate cracked open",
+  "debuffed": "It leans heavily on the upended volley gun, skull hanging, the clay pipe drooping from its teeth.",
+  "cry": "It throws its skull forward and growls, pipe smoke blasting out through both eye sockets.",
+  "windup": "It squats back to the left, hauling the volley gun up steeply against its hip, grimly braced.",
+  "attack": "It heaves its whole weight right behind the levelled volley gun, seven balls bursting from the barrels.",
+  "defeated": "It lies flat on its back, pinned under its own volley gun, the soft cap fallen beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Hulking adult ogre skeleton, huge bare salt-grey bones, barrel-wide ribs, small skull with jutting jaw and one broken tusk, tiny blue army coat, iron swivel gun.",
+  "idle": "It surly slouches, idly swinging the heavy iron gun by its barrel from one huge fist.",
+  "hurt": "It hunches forward with a bellow as the tiny coat bursts off its back, buttons flying.",
+  "torn": "tiny army coat burst apart at the back, one sleeve torn off, rope belt frayed",
+  "debuffed": "It stoops and staggers, dragging the iron gun so that its flared muzzle ploughs the ground.",
+  "cry": "It lifts the iron gun to its jaw and bellows angrily through the barrel to the right.",
+  "windup": "It twists its huge bulk away to the left, the iron gun hauled back high in one fist.",
+  "attack": "It lunges to the right, jabbing the iron gun out one-handed, grapeshot spraying from the muzzle.",
+  "defeated": "It lies collapsed in a low heap of huge bones, the tiny blue coat draped on top.",
+  "grip": "right hand"
+ },
+ {
   "id": "artillerist-elite-a",
   "who": "Thickset barrel-ribbed skeleton bombardier, heat-browned bare bones, iron plate over half the skull, spiked iron helmet, squat iron hand mortar, satchel of round shells",
   "idle": "It scours the mouth of its squat mortar with a rag, gruff and patient.",
@@ -650,6 +858,32 @@
   "grip": "right hand"
  },
  {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Gaunt adult skeleton priest, bare peat-brown bones, long heavy skull with a round hole in the brow, big bronze sun disc on its ribs, stone-headed staff.",
+  "idle": "It warms its big bronze sun disc between its palms, the stone-headed staff leaning on its shoulder, solemn.",
+  "hurt": "It doubles over the blow, clutching at its swinging sun disc as the mantle rips away, furious.",
+  "torn": "wool mantle ripped off one shoulder, bone pin snapped, sheepskin kilt torn ragged",
+  "debuffed": "It clings to its upright staff with both hands, sagging at the knees, its heavy skull drooping wearily.",
+  "cry": "It lifts its bronze sun disc high overhead in both hands, jaw wide open in dreadful wrath.",
+  "windup": "It leans far back to the left, heaving the stone-headed staff overhead with both hands, wrathful.",
+  "attack": "It slams the staff's stone head down at the right, sharp bone spikes bursting from the ground.",
+  "defeated": "It lies curled up on its side in its mantle, hugging the sun disc to its ribs.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Thin adult skeleton mage, bare ash-white bones covered in fine cracks, small flames on its bare skull, scorched maroon robe with standing collar, long iron brazier staff.",
+  "idle": "It feeds a small finger bone to the brazier on its upright staff, staring into it feverishly.",
+  "hurt": "It spins around from the blow, hugging its tipping staff as burning coals spill from the brazier, enraged.",
+  "torn": "standing collar torn away, one maroon sleeve ripped off, robe front split open over the ribs",
+  "debuffed": "It staggers with its brazier staff tilting, only a tiny flame left on its drooping skull.",
+  "cry": "It plunges its skull into the brazier of its upright staff, tall flames soaring up, in a frenzy.",
+  "windup": "It twists away to the left, the brazier staff drawn back high in both hands, raging.",
+  "attack": "It whips the brazier staff to the right with both hands, hurling out glowing coals, jaw gaping.",
+  "defeated": "It lies crumpled in a low heap of ash and maroon rags beside its overturned brazier staff.",
+  "grip": "both hands"
+ },
+ {
   "id": "area-damage-wizard-elite-a",
   "who": "Big hunchbacked skeleton bell-ringer, thick brown bare bones, overlong arms, lopsided skull with one huge green-glowing socket, torn hood, great cracked bronze bell, iron hammer",
   "idle": "It steadies the great bell hanging from its rope with one palm, brooding, hammer lowered.",
@@ -725,6 +959,32 @@
   "windup": "It coils away to the left, the open fan drawn back high behind its skull, aloof.",
   "attack": "It sweeps far to the right, flicking the open fan out at full reach, coldly aloof.",
   "defeated": "It lies face down in its crumpled silk robe, the gauze cap and the shut fan beside it.",
+  "grip": "right hand"
+ },
+ {
+  "id": "single-target-wizard-normal-c",
+  "who": "Tall narrow adult skeleton wizard, bare pale bones, long skull with violet lights deep inside a black hood, floor-length black robe, long torn sleeves, slim black wand.",
+  "idle": "It stands tall and still, rolling the slim black wand between its finger bones, coldly patient.",
+  "hurt": "It bends sideways under the blow, its long torn sleeves whipping across its body, hissing with hate.",
+  "torn": "moth clasp burst, black robe torn open over the ribs, one long sleeve ripped off",
+  "debuffed": "It stoops, propping up its drooping wand arm with its other hand, long sleeves dragging on the ground.",
+  "cry": "It holds the glowing wand upright beneath its hooded skull, lighting its own face from below, coldly menacing.",
+  "windup": "It leans back to the left, the slim black wand raised high above its hood, coldly calm.",
+  "attack": "It sweeps the black wand down to the right, one long violet lance leaving the tip, merciless.",
+  "defeated": "It lies face down, torn sleeves spread like moth wings, the wand fallen beside it.",
+  "grip": "right hand"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Compact adult skeleton priest, bare red-dusted bones, tall back-sloping skull with jade-studded teeth, tall turquoise feather crest, big jade ear discs, short jade-headed sceptre.",
+  "idle": "It stands half turned away, tapping the jade sceptre on its shoulder blade, glaring back haughtily.",
+  "hurt": "It ducks under the blow, grabbing at its feather crest as the feathers shear off, outraged.",
+  "torn": "feather crest sheared in half, one jade ear disc shattered, fringed kilt ripped up one side",
+  "debuffed": "It sways on bent knees, holding up its slipping feather crest with one hand, the sceptre hanging low.",
+  "cry": "It throws back its skull and shrieks at the sky, feather crest fanned wide, sceptre held high.",
+  "windup": "It twists away to the left, the jade sceptre drawn back across its far shoulder, scornful.",
+  "attack": "It whips the jade sceptre backhand to the right, one turquoise bolt shooting from its head, haughty.",
+  "defeated": "It lies face down, turquoise feathers fanned over its skull, the sceptre fallen beside it.",
   "grip": "right hand"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "right hand"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Lithe adult skeleton swordmage, bare old-ivory bones, slim skull with a crimson seal on the forehead, square black cap, open saffron-yellow robe, straight sword hung with paper charms.",
+  "idle": "It sternly picks through a fan of paper charms, the straight sword tucked under one arm.",
+  "hurt": "It arches backward, snarling, as its square cap flies off and paper charms scatter from its sword.",
+  "torn": "square cap knocked off, one wide yellow sleeve ripped away, black sash torn loose",
+  "debuffed": "It gropes forward blindly with its sword, a big paper charm stuck over its eye sockets, knees buckling.",
+  "cry": "It slaps a burning paper charm onto its own forehead, sword held upright, chanting fiercely.",
+  "windup": "It coils low to the left, the charm-covered sword raised high behind its shoulder, severe.",
+  "attack": "It lunges to the right, slashing the charm-covered sword down at full reach, jaw wide open.",
+  "defeated": "It lies flat on its back under scattered burnt paper charms, its square cap upside down beside it.",
+  "grip": "right hand"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Long-backed adult skeleton battle mage, bare frost-white bones, clear ice filling its ribcage, pale mist in its sockets, grave-blue half cloak, iron shoulder plates, ice-edged war scythe.",
+  "idle": "It waits motionless, both hands resting on the upright war scythe, the blade hanging over its skull, bleak.",
+  "hurt": "It drops to one knee, snarling, braced on its scythe as ice splinters off the blade.",
+  "torn": "one iron shoulder plate cracked off, half cloak torn to shreds, frozen belt snapped",
+  "debuffed": "It trudges bent double with the heavy scythe across its back, thick ice crusted over its eye sockets.",
+  "cry": "It holds the scythe out level in both hands, long icicles bursting down from the shaft, roaring bleakly.",
+  "windup": "It twists far around to the left, the war scythe drawn back high in both hands, snarling.",
+  "attack": "It reaps the war scythe around to the right with both hands at full reach, merciless.",
+  "defeated": "It lies frozen stiff on its side, knees drawn up, still gripping the scythe against its body.",
+  "grip": "both hands"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Hulking male dragonkin skeleton with a long fanged dragon skull, two dragon horns, a bony tail, soot-dark ribs and a long red-hot glaive.",
   "idle": "He stands hunched over his upright glaive, bony tail lashing high behind him, snarling.",
@@ -881,6 +1167,32 @@
   "windup": "It twists away to the left, hauling the huge key ring back high over its shoulder.",
   "attack": "It shakes the huge key ring far out to the right, two skeleton guards climbing up beside it.",
   "defeated": "It lies collapsed in its hooded mantle and robe over a pile of rusty keys.",
+  "grip": "right hand"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Stooped, sharp-shouldered adult skeleton, bare slate-grey bones, narrow skull full of small beak holes, ragged slate mantle with tall stiff collar, glowing raven skull in hand, small bone ravens.",
+  "idle": "It strokes the glowing raven skull in its palm, one bone raven perched on its shoulder, hungrily watchful.",
+  "hurt": "It hunches around the raven skull to shield it, bone ravens scattering from its shoulders.",
+  "torn": "tall stiff collar cracked off, slate mantle ripped down the back, bone charm strings snapped",
+  "debuffed": "It huddles over the raven skull on shaking knees, bone ravens lying fallen around its feet, desperate.",
+  "cry": "It caws through the raven skull held before its face, mantle spread wide.",
+  "windup": "It leans far back to the left, raven skull raised high, bone ravens gathering above it.",
+  "attack": "It lunges right and swoops the raven skull down, bone ravens diving close ahead of it.",
+  "defeated": "It lies collapsed in a low heap of mantle and bones, two bone ravens pecking at its charms.",
+  "grip": "right hand"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Knobbly-jointed adult skeleton priest, bare clay-red bones, broad flat-topped skull, bronze leaf crown, wheat stalks growing from its spine, one-shouldered robe, bulging leather tooth pouch.",
+  "idle": "It holds up one big dragon tooth from its open pouch and studies it closely, stern.",
+  "hurt": "It buckles sideways from the blow, clutching its split pouch as small half-grown skeletons tumble out, outraged.",
+  "torn": "leather tooth pouch split open, draped robe torn off the shoulder, robe hem ripped short",
+  "debuffed": "It stoops wearily, hands on its knees, small spear skeletons stuck waist-deep in the ground around it.",
+  "cry": "It raises one great dragon tooth overhead, small skeletons around its feet lifting their spears, pronouncing doom.",
+  "windup": "It twists far back to the left, a fistful of dragon teeth raised high, grim.",
+  "attack": "It lunges right, sowing dragon teeth in one wide sweep, small spear skeletons sprouting close ahead.",
+  "defeated": "Its bones lie in a low pile under the bronze crown, half-sprouted small skeletons drooping around.",
   "grip": "right hand"
  },
  {
@@ -962,6 +1274,32 @@
   "grip": "body"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Medium adult skeleton of clean cream bone, a silver coin over one eye socket, black skullcap and long cassock, white stole, holding a silver hand-shaped reliquary.",
+  "idle": "It gravely polishes the silver hand with the end of its stole, watching its enemies sidelong.",
+  "hurt": "It doubles over around the silver hand, its stole ripping in two and mail sleeve bursting.",
+  "torn": "white stole ripped in two, one mail sleeve burst open, cassock skirt split",
+  "debuffed": "It stoops wearily and leans its brow on the silver hand, as if begging for help.",
+  "cry": "It preaches with jaw wide, drawing a broad blessing in the air with the raised silver hand.",
+  "windup": "It leans far back to the left, the silver hand drawn back high behind its skull.",
+  "attack": "It lunges to the right and thrusts the silver hand out at full reach, sternly commanding.",
+  "defeated": "It lies curled on its side in its cassock, bony fingers clasped with the silver hand.",
+  "grip": "right hand"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Tall long-legged adult skeleton of dirty-white bone, square chin, dented tall cap with a brass plate, striped green army coat, big war drum at its front, two bone drumsticks.",
+  "idle": "It tightens the cords of its war drum, skull cocked to listen for the enemy.",
+  "hurt": "It reels stiffly over its drum as the brass cap plate flies off and the crossbelt snaps.",
+  "torn": "brass cap plate knocked off, crossbelt snapped, one coat sleeve torn away",
+  "debuffed": "It sways blindly, the tall cap slipped over its eye sockets, both drumsticks missing the drum.",
+  "cry": "It points one drumstick at the enemy and drums on with the other, jaw wide open.",
+  "windup": "It arches back to the left, both drumsticks raised high behind its cap, the drum before it.",
+  "attack": "It throws itself to the right and crashes both drumsticks down onto the drum, fierce and rigid.",
+  "defeated": "It kneels slumped over, its skull stuck through the broken drumhead, arms hanging limp.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Slender living man, a necromancer with messy copper-red hair tied back, open grave-grey robe, leather tool harness and a long hooked needle trailing copper thread.",
   "idle": "He bends a wired skeletal hand's fingers one by one, watching them with cold focus.",
@@ -1038,6 +1376,32 @@
   "attack": "It throws its weight right and yanks the taut red thread down hard with the spindle, gloating.",
   "defeated": "It lies curled on the ground, wound up tightly in red thread, the spindle beside it.",
   "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Squat, twisted adult skeleton of glossy peat-black bone, lopsided skull with long yellow teeth, green rush cape, a toad inside its ribs, small iron hammer and wooden effigy.",
+  "idle": "It hunches over the wooden effigy, slowly feeling for its heart with a nail, grinning wickedly.",
+  "hurt": "It spins around hugging the effigy, its rush cape splitting and bog water splashing from its ribs.",
+  "torn": "rush cape split and half gone, leather cap ripped off, eel-skin skirt torn up one side",
+  "debuffed": "It stoops knock-kneed and miserable, the wooden effigy dangling upside down from its fingers.",
+  "cry": "It raps the hammer on its own skull and grins wider, holding up the effigy.",
+  "windup": "It twists far back to the left, hammer raised high over the nail in its effigy.",
+  "attack": "It lunges right and hammers the nail into the outstretched wooden effigy with spiteful glee.",
+  "defeated": "It lies face down in its rush cape, the wooden effigy sitting upright on its back.",
+  "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Tall raw-boned adult skeleton of driftwood-grey bone, amber stone in one eye socket, grey sealskin hood, dark blue cloak, amber beads, rune-cut pole topped with a horse skull.",
+  "idle": "It cuts a fresh rune into the upright horse-skull pole with a small knife, coldly patient.",
+  "hurt": "It buckles around its pole as the amber strings snap and beads pour through its ribs.",
+  "torn": "amber bead strings snapped, blue cloak ripped in half, sealskin hood torn off",
+  "debuffed": "It hangs heavily on its pole, the horse skull drooping low beside its own bowed skull.",
+  "cry": "It plants the pole upright and screams a curse, the horse skull gaping above it.",
+  "windup": "It leans back to the left, the pole raised upright over its shoulder, horse skull high overhead.",
+  "attack": "It lunges to the right, the pole swung down level, the horse skull pointing in furious accusation.",
+  "defeated": "It lies in a heap of bones under its cloak, the horse skull resting against its hood.",
+  "grip": "both hands"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -1118,6 +1482,32 @@
   "grip": "both hands"
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Large deep-chested adult skeleton of tawny bone, round skull with six brow dots, off-white cowl, torn saffron robe over black armour, huge prayer beads, iron ringed staff.",
+  "idle": "It stands square as a gate, slowly turning the planted ringed staff, calm and watchful.",
+  "hurt": "It takes the blow standing, braced on its staff, as armour laces burst and the cowl flies off.",
+  "torn": "black chest armour burst open and hanging, linen cowl torn away, one saffron sleeve ripped off",
+  "debuffed": "It bows low under its huge prayer beads as if under a yoke, clinging to the staff.",
+  "cry": "It bars the way with one raised palm wound in prayer beads, the staff planted, sternly shouting.",
+  "windup": "It twists deep to the left, the ringed staff drawn back upright behind its shoulder.",
+  "attack": "It sweeps the ringed staff across to the right at waist height, its whole weight behind it.",
+  "defeated": "It sits cross-legged on the ground, skull bowed into its lap, the staff lying beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Sturdy long-armed adult skeleton of wax-white bone, soot-ringed eye sockets, open-faced iron helm, black-and-white surcoat over mail, spiked flail, tall kite shield rimmed with candles.",
+  "idle": "It pinches a candle straight on its shield's rim, the flail hanging ready, solemn and sleepless.",
+  "hurt": "It crouches behind the shield, helm knocked askew, its surcoat ripping down the middle.",
+  "torn": "surcoat ripped apart down its black-white seam, one mail sleeve torn off, black belt snapped",
+  "debuffed": "It nods off on its feet, slumped over the shield, its candles drowned in dripping wax.",
+  "cry": "It lifts the shield high and breathes hard across its candles, grimly calling the dead to war.",
+  "windup": "It coils back to the left behind its shield, the spiked flail swung up high behind it.",
+  "attack": "It lunges to the right and whips the flail over the shield's top, the chain stretched straight.",
+  "defeated": "It lies curled around one last standing candle, the flail dropped beside it.",
+  "grip": "right hand"
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Huge square-built adult skeleton crusader, earth-brown bare bones with roots in the joints, flat-topped iron helm, withered funeral wreath, iron warpick, heavy oak coffin lid as shield.",
   "idle": "It stands planted behind its upright coffin lid, staring gravely over the top, warpick on its shoulder.",
@@ -1193,6 +1583,32 @@
   "windup": "It leans back to the left, crook raised high behind it, the skeletal ram crouched with horns lowered.",
   "attack": "It thrusts the crook out to the right, the skeletal ram charging headfirst close in front.",
   "defeated": "It lies curled up against its fallen skeletal ram, hat over its face, the crook beside them.",
+  "grip": "right hand"
+ },
+ {
+  "id": "animal-master-normal-c",
+  "who": "Tall heavy-shouldered adult skeleton of chalk-white bone, hoof-shaped dent in its skull, dark red quilted jack, thick gauntlets, leading a warhorse skeleton in spiked black head armour by a chain rein.",
+  "idle": "It buckles the spiked head armour tighter on its stallion skeleton, both glaring at the enemy.",
+  "hurt": "It is slammed against its stallion's flank, clutching the chain rein, its quilted jack tearing open.",
+  "torn": "quilted jack ripped open and half off, one gauntlet knocked away, black belt snapped",
+  "debuffed": "It sags to its knees, exhausted, while the stallion skeleton tugs it up by the collar.",
+  "cry": "It roars and stamps one iron-shod boot, the stallion skeleton pawing the ground in step.",
+  "windup": "It hauls the chain rein to the left, the stallion bunched beside it, rump to the right.",
+  "attack": "It heaves on the chain rein, shouting, as the stallion's hind hooves kick far out to the right.",
+  "defeated": "It lies flat on the ground beneath the lowered head of its kneeling stallion skeleton.",
+  "grip": "both hands"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Slight long-striding adult skeleton of sun-bleached bone, purple line down its chin, sand-coloured headcloth and split robe, leash glove, leading a towering running bird skeleton with an axe-shaped beak.",
+  "idle": "It leans against its towering bird skeleton's leg, keenly scanning the distance, the leash slack.",
+  "hurt": "It stumbles, tangled in its unravelling headcloth, as the bird skeleton flaps and sheds ribs.",
+  "torn": "headcloth unravelled and trailing, one robe sleeve torn off, robe ripped open over the ribs",
+  "debuffed": "It stands with knocking knees, the great bird skeleton fearfully hiding its beak in its robe.",
+  "cry": "It clacks its jaw at the enemy, the bird skeleton answering overhead with its beak wide open.",
+  "windup": "It leans back to the left, leash arm drawn behind it, the bird's beak reared high above.",
+  "attack": "It flings its leash arm to the right, and the bird skeleton hacks its beak down far ahead.",
+  "defeated": "It lies flat in its spread robe, the bird skeleton collapsed beside it, long neck on the ground.",
   "grip": "right hand"
  },
  {

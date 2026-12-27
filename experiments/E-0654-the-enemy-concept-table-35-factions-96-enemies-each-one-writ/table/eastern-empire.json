@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Heavy infantryman in ankle-length armour who walks into blows and shoves back with an iron-shod staff.",
+  "member": "palace guard",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "bear",
+  "look": "Huge barrel-shaped man, small dark eyes behind the mask slits, greying black beard bushing out below it, thick weathered neck.",
+  "expression": "blank iron-masked stare",
+  "clothes": "Ankle-length black lamellar coat, plain iron face mask, black helmet with a wide flared neck guard, crimson lacing, iron-plated gloves and boots.",
+  "weapon": "thick black staff with heavy iron ends",
+  "colours": [
+   "lacquer black",
+   "iron grey",
+   "crimson"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Stair guard who traps blades in a long hooked iron buckler and stabs with a shortsword.",
+  "member": "palace guard",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Strong-chinned oval face, light olive skin, wavy black hair clipped behind one ear, dark grey eyes, old cut across the lower lip.",
+  "expression": "wary, chin-down glower",
+  "clothes": "Ivory lamellar bodice with bare shoulders, crimson skirt split over both thighs, dark iron armguards, iron-buckled belt, crimson leather boots.",
+  "weapon": "iron buckler with long hooked ends, short straight sword",
+  "colours": [
+   "rice-paper ivory",
+   "crimson",
+   "iron grey"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A treasury door guard who catches weapons in a heavy three-pronged fork and shoves attackers back.",
   "member": "palace guard",
@@ -133,6 +167,40 @@
    "crimson",
    "black",
    "brass"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Gate-breaker guard who smashes shields with a long wooden club studded with iron spikes.",
+  "member": "palace guard",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "bara",
+  "look": "Massive shoulders, copper-brown skin, heavy jaw with a short chin beard, black hair cropped to bristles, dark eyes, flattened nose.",
+  "expression": "nostrils flared, teeth bared",
+  "clothes": "Bare chest crossed by two dark brown leather straps, knee-length jade lamellar kilt, broad iron-plated belt, brown leather wrist guards, heavy brown boots.",
+  "weapon": "man-long wooden club studded with iron spikes",
+  "colours": [
+   "jade",
+   "dark brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Rampart guard who whirls a long-handled iron flail down onto helmets in slow, crushing arcs.",
+  "member": "palace guard",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "voluptuous",
+  "look": "Tall and broad-hipped, bold square face, amber-tan skin, thick black hair in a high wind-tossed tail, black eyes, strong rounded arms.",
+  "expression": "scornful, heavy-lidded glare",
+  "clothes": "Black lamellar halter with a bare back, wide gold sash, ivory skirt slit high on both sides, black shin guards, gold-studded wrist guards.",
+  "weapon": "long-handled flail with a chained iron striking bar",
+  "colours": [
+   "lacquer black",
+   "imperial gold",
+   "rice-paper ivory"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Night-patrol runner who hooks a guard aside with one hook sword and slashes with the other.",
+  "member": "palace guard",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Lean runner's legs, sharp-cheeked face, deep tan skin, short choppy black hair held by a crimson cord, bright brown eyes.",
+  "expression": "sharp, breathless glare",
+  "clothes": "Cropped crimson jacket tied under the bust, bare midriff, tight black shorts, black cloth bindings around the calves, light black running shoes.",
+  "weapon": "pair of steel hook swords with crescent hand guards",
+  "colours": [
+   "crimson",
+   "lacquer black",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Hooded shadow agent who whips a steel dart on a long cord and darts away.",
+  "member": "shadow agents",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Lithe narrow waist, pale skin, smooth sharp-jawed face under the hood, ash-dyed grey fringe, dark eyes ringed in black paint.",
+  "expression": "cold, sidelong stare",
+  "clothes": "Short ash-grey hooded cape over bare shoulders, black chest wrap, bare midriff, tight black leggings, dark crimson cord belt, soft grey boots.",
+  "weapon": "steel dart on a long dark crimson cord",
+  "colours": [
+   "ash grey",
+   "lacquer black",
+   "dark crimson"
+  ]
+ },
+ {
   "id": "rogue-elite-a",
   "who": "A ceiling-climbing assassin who drops onto his target and rips with iron climbing claws.",
   "member": "shadow agents",
@@ -337,6 +439,40 @@
    "jade",
    "black",
    "brass"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Arresting officer of the inner guard who parries and strikes with paired square iron rods.",
+  "member": "palace guard",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "mature",
+  "look": "Handsome long face with deep cheek lines, tan skin, trimmed black moustache, grey temples under the hat, cold brown eyes.",
+  "expression": "stern, accusing stare",
+  "clothes": "Fitted black robe embroidered with gold clouds and split for walking, broad brown leather belt, stiff black brimless hat, tall black boots.",
+  "weapon": "two square-edged iron rods with sword grips",
+  "colours": [
+   "lacquer black",
+   "imperial gold",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Line halberdier who hooks shields down with a beaked bronze dagger-axe, then thrusts over them.",
+  "member": "palace guard",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Slim long-limbed build, wide-set dark eyes, golden-beige skin, straight nose, two thin black braids falling from under the helmet.",
+  "expression": "disciplined, unblinking focus",
+  "clothes": "Bronze lamellar vest over a sleeveless ivory tunic ending at mid-thigh, rounded bronze helmet, jade neck cord and belt, bronze shin guards, ivory shoes.",
+  "weapon": "long bronze dagger-axe with beaked blade and spearpoint",
+  "colours": [
+   "bronze",
+   "rice-paper ivory",
+   "jade"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Masked shadow agent who crouches unseen and blows one poisoned dart from a long bamboo pipe.",
+  "member": "shadow agents",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Fine-boned face, cool beige skin, black hair in a flat knot at the nape, dark green eyes, black paint across the eyelids.",
+  "expression": "patient, predatory stillness",
+  "clothes": "Tight backless black bodysuit with bare thighs, black half-mask lifted above the lips, long dark jade scarf, black dart belt, soft black knee boots.",
+  "weapon": "long bamboo blowpipe and green-tipped darts",
+  "colours": [
+   "lacquer black",
+   "dark jade",
+   "bamboo yellow"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Wall musketeer who rests a long flintlock on a forked stand and fires one heavy ball.",
+  "member": "palace guard",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "musclegut",
+  "look": "Thick-necked man with a firm round belly, reddish-tan skin, bushy black side whiskers, clean chin, long thin braid, creased dark eyes.",
+  "expression": "one eye shut, unhurried",
+  "clothes": "Brass-studded crimson coat hanging open over bare chest and belly, flat black cap, walnut-brown powder belt, black trousers, brown boots.",
+  "weapon": "long walnut flintlock musket and forked iron-tipped stand",
+  "colours": [
+   "crimson",
+   "brass",
+   "walnut brown"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "A masked shadow agent who lies motionless, then fires a single ball from a long matchlock.",
   "member": "shadow agents",
@@ -541,6 +711,40 @@
    "jade",
    "black",
    "horn yellow"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Guard skirmisher who snaps off iron pellets in a rapid stream from a double-stringed bamboo bow.",
+  "member": "palace guard",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Broad-chested, warm brown skin, clean-shaven face with a cleft chin, shaggy black hair to the jaw, crimson stripe under each eye.",
+  "expression": "fierce, fixed concentration",
+  "clothes": "Black lamellar guard on one shoulder, bare chest crossed by its crimson strap, bulging leather pellet bag at the hip, loose ivory trousers, black boots.",
+  "weapon": "long bamboo pellet bow with double string, iron pellets",
+  "colours": [
+   "bamboo yellow",
+   "lacquer black",
+   "crimson"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Carriage escort guard who empties one flintlock pistol after another from her crossed holster belts.",
+  "member": "palace guard",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Tall and long-legged, diamond-shaped face, tawny skin, side-swept black hair to the shoulders, hooded dark eyes, powder smudge on the jaw.",
+  "expression": "cool, daring stare",
+  "clothes": "Fitted jade coat cut to the hips and open at the throat, crossed brown holster belts with brass buckles, black shorts, black thigh boots.",
+  "weapon": "two brass-fitted flintlock pistols, four more in holsters",
+  "colours": [
+   "jade",
+   "lacquer black",
+   "brass"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "alchemist-normal-c",
+  "who": "Firepot alchemist who lights the fuses of round clay bombs and lobs them into crowds.",
+  "member": "alchemists and physicians",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "bara",
+  "look": "Enormous arms flecked with small burn scars, fire-reddened tan skin, singed eyebrows, short curly black hair, thick stubble, brown eyes.",
+  "expression": "gruff, calculating squint",
+  "clothes": "Scorched dark brown leather apron over a bare chest and bare arms, thick elbow-length leather gloves, clay-red trousers, heavy brown boots.",
+  "weapon": "round clay firepots with burning fuses",
+  "colours": [
+   "clay red",
+   "dark brown",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Imperial poisoner who hurls small porcelain bottles that shatter into splashes of burning green poison.",
+  "member": "alchemists and physicians",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "voluptuous",
+  "look": "Sleek high-cheeked face, pale golden skin, glossy black hair combed over one shoulder, yellow-green eyes, two fang scars on the neck.",
+  "expression": "cold, measuring stare",
+  "clothes": "Low-cut black silk dress with a slit to the thigh, green snakeskin sash, long black leather gloves, belt of corked white bottles, black boots.",
+  "weapon": "corked white porcelain bottles leaking glowing green poison",
+  "colours": [
+   "lacquer black",
+   "venom green",
+   "porcelain white"
+  ]
+ },
+ {
   "id": "alchemist-elite-a",
   "who": "An army surgeon who doses comrades with red strength elixir and flings acid at foes.",
   "member": "alchemists and physicians",
@@ -745,6 +983,40 @@
    "jade",
    "leather brown",
    "flame orange"
+  ]
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Rocket alchemist who launches a crow-shaped bamboo rocket bomb from a wooden trough on her shoulder.",
+  "member": "alchemists and physicians",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "thick",
+  "look": "Sturdy wide-hipped build, broad snub-nosed face, sun-browned skin, black hair under a knotted crimson headscarf, dark eyes, sooty cheeks.",
+  "expression": "bracing, gritted teeth",
+  "clothes": "Ivory chest wrap, thick padded ivory guard on one shoulder, bare midriff, loose crimson trousers, bamboo fuse case at the belt, brown ankle boots.",
+  "weapon": "wooden shoulder trough holding a crow-shaped bamboo rocket",
+  "colours": [
+   "rice-paper ivory",
+   "crimson",
+   "bamboo yellow"
+  ]
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Guard gunner who fires all seven barrels of a heavy volley gun across the squad.",
+  "member": "palace guard",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Lantern-jawed face, medium tan skin, short full black moustache, deep-set dark eyes, veined muscular arms, burn mark on one cheek.",
+  "expression": "hard, daring glower",
+  "clothes": "Sleeveless black lamellar coat to the thigh, round gunmetal helmet with cheek guards, crimson neckcloth, black fingerless gloves, black trousers, gunmetal-capped boots.",
+  "weapon": "heavy flintlock volley gun with seven clustered barrels",
+  "colours": [
+   "gunmetal",
+   "lacquer black",
+   "crimson"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Grey-bearded court mage whose horsehair whisk grows long white strands that tangle arms and legs.",
+  "member": "court sorcerers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "mature",
+  "look": "Dignified lined face, fair skin, chest-long grey beard, grey hair in a loose bun, pale brown eyes, lean firm chest.",
+  "expression": "mild, pitying disdain",
+  "clothes": "Flowing jade silk robe open over a bare chest, long ivory inner skirt, white cord belt, plain wooden hairpin, ivory cloth shoes.",
+  "weapon": "horsehair whisk with long, writhing white strands",
+  "colours": [
+   "jade",
+   "white",
+   "rice-paper ivory"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Shadow-binding sorceress who hurls glowing iron spikes into foes' shadows, pinning their feet in place.",
+  "member": "court sorcerers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Long hollow-cheeked beautiful face, ashen-fair skin, black hair in one tall smooth cone, violet eyes, thin violet line down the lips.",
+  "expression": "cold, downcast stare",
+  "clothes": "Black silk gown with bare shoulders, sheer wide sleeves and a high front slit, tight violet sash holding a row of iron spikes, black ribbon-tied sandals.",
+  "weapon": "forearm-long black iron spikes with glowing violet tips",
+  "colours": [
+   "lacquer black",
+   "violet",
+   "iron grey"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Palace geomancer who turns a great stone compass and makes the ground drag at feet",
   "member": "court sorcerers",
@@ -949,6 +1255,40 @@
    "ivory",
    "jade",
    "sky blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Water mage who tips a wide bronze basin and sends a crashing flood over everyone.",
+  "member": "court sorcerers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Full-cheeked face, dewy light brown skin, soaking wet black hair clinging to her shoulders, sea-green eyes, blue waves painted on both upper arms.",
+  "expression": "calm, merciless look",
+  "clothes": "Wet sea-green silk wrap tied over the bust and split at one thigh, bare shoulders, bronze upper-arm rings, foam-white sash, bare feet.",
+  "weapon": "wide bronze basin pouring a huge foaming wave",
+  "colours": [
+   "sea green",
+   "bronze",
+   "foam white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Army war mage who slashes two signal flags, making rows of fire burst from the ground.",
+  "member": "court sorcerers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "bara",
+  "look": "Towering thick-chested man, dark bronze skin, black hair in a stiff upright crest, short pointed beard, burning orange eyes.",
+  "expression": "commanding, full-throated roar",
+  "clothes": "Broad crimson lamellar collar, sleeveless black robe open over the bare chest, wide flame-orange sash, black trousers, crimson-laced boots.",
+  "weapon": "two crimson signal flags trailing orange flame",
+  "colours": [
+   "crimson",
+   "lacquer black",
+   "flame orange"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Battle priest who spears a paper charm on his wooden sword and shoots it as fire.",
+  "member": "court sorcerers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Strong hawk-nosed face, honey-tan skin, thick loose black hair to the nape, short goatee, dark eyes, red charm sign painted on the chest.",
+  "expression": "fierce, chanting scowl",
+  "clothes": "Saffron yellow robe worn off one shoulder baring half the chest, wide black sash stuffed with charms, black trousers, brown cloth boots.",
+  "weapon": "peachwood sword with a burning charm on its tip",
+  "colours": [
+   "saffron yellow",
+   "lacquer black",
+   "peachwood brown"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Jade mage who points a curved jade sceptre and fires one huge spinning jade spike.",
+  "member": "court sorcerers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "voluptuous",
+  "look": "Sculpted wide-browed face, creamy fair skin, black hair in a broad butterfly-shaped knot, clear jade-green eyes, rose-red lips.",
+  "expression": "superior, level stare",
+  "clothes": "Plunging ivory silk gown with a deep side slit, belt of square jade plaques edged in gold, long jade hairpins, gold-embroidered ivory slippers.",
+  "weapon": "curved jade sceptre and one huge spinning jade spike",
+  "colours": [
+   "jade",
+   "rice-paper ivory",
+   "imperial gold"
+  ]
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Court duelling mage who sends a single flying sword at one foe with two pointed fingers",
   "member": "court sorcerers",
@@ -1153,6 +1527,40 @@
    "crimson",
    "white",
    "gold"
+  ]
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Tomb mage who scatters clay figurines that swell into life-sized clay spearmen and attack.",
+  "member": "court sorcerers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "mature",
+  "look": "Weathered square face, dust-streaked tan skin, short iron-grey beard, receding cropped grey hair, brown eyes, broad grey-haired chest.",
+  "expression": "grim, summoning frown",
+  "clothes": "Earth-brown robe open over a bare chest, dark crimson cord belt hung with small clay figurines, dust-grey trousers, cracked brown boots.",
+  "weapon": "handful of clay figurines, clay spearmen rising before him",
+  "colours": [
+   "clay brown",
+   "dust grey",
+   "dark crimson"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Gate sorceress whose glowing bronze ball calls up a stone guardian lion to maul foes.",
+  "member": "court sorcerers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Firm-jawed proud face, reddish-brown skin, thick black curls tied up in a crimson cord, golden-brown eyes, toned legs and shoulders.",
+  "expression": "bold, beckoning glare",
+  "clothes": "Short crimson silk dress with bare shoulders and a slit hem, stone-grey shawl knotted around the hips, bronze bracers, bronze-buckled grey boots.",
+  "weapon": "glowing openwork bronze ball and a snarling stone lion",
+  "colours": [
+   "stone grey",
+   "crimson",
+   "bronze"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Guard physician who draws glowing strength marks on comrades with a thick smouldering herb roll.",
+  "member": "alchemists and physicians",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "musclegut",
+  "look": "Big-bellied man with heavy arms, warm tan skin, bald head, short grizzled beard, thick grey eyebrows, glowing orange marks on his chest.",
+  "expression": "gruff, attentive frown",
+  "clothes": "Ivory cotton jacket open over chest and belly, herb-green waist apron, belt of bulging herb pouches, rolled ivory trousers, brown sandals.",
+  "weapon": "arm-thick smouldering herb roll with a glowing orange tip",
+  "colours": [
+   "rice-paper ivory",
+   "herb green",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Ward sorceress who lifts a great pierced jade disc and throws round light shields before allies.",
+  "member": "court sorcerers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Swan-necked, high-boned narrow face, deep golden skin, jaw-length sleek black hair parted in the middle, dark eyes, gold-painted lower lip.",
+  "expression": "solemn, distant focus",
+  "clothes": "Sleeveless black silk dress with bare shoulders and long side slits, broad gold collar, jade bead belt, gold cuffs, black silk slippers.",
+  "weapon": "great pierced jade disc glowing with round shields",
+  "colours": [
+   "jade",
+   "lacquer black",
+   "imperial gold"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Court ritualist who strikes a rack of bronze chimes, raising ringing shields around allies",
   "member": "court sorcerers",
@@ -1357,6 +1799,40 @@
    "vermilion",
    "black",
    "bamboo yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Venom witch who opens a clay jar and sends glowing cursed centipedes crawling over her victim.",
+  "member": "court sorcerers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Round-chinned sultry face, dusky brown skin, long black hair in many thin silver-beaded braids, poison-green eyes, centipede tattoo around one thigh.",
+  "expression": "gloating, slit-eyed stare",
+  "clothes": "Short dark purple halter dress with bare sides and a ragged hem, stacked silver neck rings, silver belt, jingling silver anklets, bare feet.",
+  "weapon": "open clay jar spilling glowing green centipedes",
+  "colours": [
+   "dark purple",
+   "silver",
+   "venom green"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Funeral mage whose tall white paper-streamer banner burns black curse marks onto those it brushes.",
+  "member": "court sorcerers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Delicate mournful face, chalk-white powdered skin, very long loose black hair, pale grey eyes, black painted tears on both cheeks, smooth slim chest.",
+  "expression": "hollow, grieving stare",
+  "clothes": "Coarse bone-white mourning robe open to the waist, tall pointed white mourning hood, pale grey rope belt, white trousers, bare feet.",
+  "weapon": "tall pole banner of white paper streamers, smoking black",
+  "colours": [
+   "bone white",
+   "ink black",
+   "pale grey"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Temple guard who beats his round bronze shield with an iron mace, each ringing note healing comrades.",
+  "member": "palace guard",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "bara",
+  "look": "Mountainous shoulders, rich brown skin, broad calm face, black hair in a small tight crown knot, long sideburns, gold dot on the brow.",
+  "expression": "steadfast, booming chant",
+  "clothes": "Bronze scale vest with bare massive arms, saffron cloth wrapped around the waist to the knees, black belt, bronze shin guards, heavy black boots.",
+  "weapon": "round bronze shield, glowing when struck, and iron mace",
+  "colours": [
+   "bronze",
+   "saffron yellow",
+   "lacquer black"
+  ]
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Shrine guardswoman who bars the way with a broad-bladed spade staff, its glowing rings closing wounds.",
+  "member": "palace guard",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Serene strong face, smooth bronze skin, black hair shorn to a soft stubble, long dark eyes, three small white dots on the forehead.",
+  "expression": "tranquil, unyielding gaze",
+  "clothes": "Black lamellar bodice with bare arms, long white skirt split at both thighs, large gold prayer beads, gold belt, white-wrapped shins, black shoes.",
+  "weapon": "long staff with broad spade blade and glowing rings",
+  "colours": [
+   "lacquer black",
+   "white",
+   "imperial gold"
+  ]
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Oath-bound shrine guard whose jade-headed mace breaks foes and closes his comrades' wounds",
   "member": "palace guard",
@@ -1561,6 +2071,40 @@
    "ivory",
    "jade",
    "black"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Academy adept who sweeps armoured men off their feet with low kicks, then stamps them down.",
+  "member": "fist adepts",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Long-legged and wiry, narrow hawk-nosed face, light skin, black hair in a high thin tail, dark eyes, old bruises along both forearms.",
+  "expression": "poised, piercing stare",
+  "clothes": "Sleeveless white tunic hanging open over a bare lean chest, slim crimson sash, loose black trousers bound from knee to ankle with white cloth, bare feet.",
+  "weapon": "hard bare feet and cloth-bound shins",
+  "colours": [
+   "white",
+   "lacquer black",
+   "crimson"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Academy grappler who seizes wrists, throws armoured men hard and kneads her own bruises away.",
+  "member": "fist adepts",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "thick",
+  "look": "Powerful thighs and shoulders, wide blunt-nosed face, rosy tan skin, short black hair in a stubby tail, dark eyes, bruised cheekbone.",
+  "expression": "stubborn, taunting scowl",
+  "clothes": "Cropped crimson canvas wrestling jacket belted under the bust with black cloth, bare midriff, tight black shorts, ivory knee wraps, bare feet.",
+  "weapon": "strong bare hands open to grab",
+  "colours": [
+   "crimson",
+   "lacquer black",
+   "rice-paper ivory"
   ]
  },
  {

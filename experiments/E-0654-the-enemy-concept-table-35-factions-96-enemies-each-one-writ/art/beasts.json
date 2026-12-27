@@ -26,6 +26,32 @@
   "grip": "body"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Ox-heavy glyptodon beast with a huge tan domed shell of pebbled bone, a blunt bony-capped head, and a bone-ringed tail ending in a knobbed club",
+  "idle": "It rests its chin on its own knobbed tail club, curled round in front, glowering stubbornly.",
+  "hurt": "It rocks far over to the left inside its tipping dome, wincing, bone plates cracking loose.",
+  "torn": "a few bone rosettes cracked off the dome, a chipped shell rim",
+  "debuffed": "It slumps under its tilted dome, dazed, the tail club dragging on the ground.",
+  "cry": "It beats its own domed shell with its tail club like a gong, bellowing stubbornly.",
+  "windup": "It twists away to the left, the knobbed tail club cocked high behind its dome, glowering right.",
+  "attack": "It swings the knobbed tail club round flat to the right at full stretch, grimly glowering.",
+  "defeated": "It lies with its dome tipped on its rim, head limp, club tail unrolled on the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Bull-heavy giant warthog beast, nearly bald slate hide caked in rust mud, with a shovel-wide warty face, wide out-curved ivory tusks and a thin tan mane",
+  "idle": "It kneels on its front legs behind its wide tusked face, snorting dust off the ground, glowering.",
+  "hurt": "It skids backwards on its front knees, face shoved aside, squinting, chips flying off its warts.",
+  "torn": "chipped brow warts, cakes of dried mud broken off the shoulders",
+  "debuffed": "It kneels lopsided, its heavy warty face sliding sideways to the ground, eyes glazed.",
+  "cry": "It squeals furiously from its front knees, its tufted tail standing straight up.",
+  "windup": "It crouches back to the left on its front knees, tusks scraping the ground, glaring right.",
+  "attack": "It lunges right off its knees, heaving its wide tusks up from the ground in fury.",
+  "defeated": "It lies rolled on its flank, eyes shut, its forelegs still folded as if kneeling.",
+  "grip": "body"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Cart-sized giant pangolin, overlapping bronze scales with sharp dark umber edges, narrow bare tan snout, small black eyes, broad heavy razor-scaled tail.",
   "idle": "It sits half curled, peeking warily to the right over the top of its own plated tail.",
@@ -101,6 +127,32 @@
   "windup": "The aurochs crouches back on its haunches, head twisted far to the left, horns cocked.",
   "attack": "The aurochs lunges to the right, hooking one long horn sideways and up in a savage gore.",
   "defeated": "The aurochs lies sunk on its belly, muzzle flat on the ground, legs splayed, spent.",
+  "grip": "body"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Wagon-heavy bull elephant seal beast, thick rolls of slate-brown hide, a scarred pink creased chest, a swollen drooping trunk-like nose and thick yellow canines",
+  "idle": "It holds its massive neck reared up, swaying slowly, canines bared in a lazy threat.",
+  "hurt": "Its head snaps to the left, nose squashed flat, neck rolls slapping sideways, eyes squeezed shut.",
+  "torn": "",
+  "debuffed": "It lolls low on its belly, dizzy, its limp nose drooping over its canines.",
+  "cry": "It slaps its heavy chest on the ground and bellows, nose swollen and mouth gaping wide.",
+  "windup": "It rears up tall and leans back to the left, chest lifted high, bellowing.",
+  "attack": "It crashes down to the right chest-first with its whole weight, canines gaping in rage.",
+  "defeated": "It lies spread flat like a burst sack, eyes shut, its long nose flopped sideways.",
+  "grip": "body"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Towering old bull giraffe beast, cream hide with near-black umber patches, a very long corded neck, a lumpy heavy skull and two bald blunt horn knobs",
+  "idle": "It stands tall, looking down its nose with disdain, slowly curling its long tongue.",
+  "hurt": "It staggers left on splayed stilt legs, its long neck whipped into a curve, shocked.",
+  "torn": "",
+  "debuffed": "It straddles wide on shaky legs, neck sagging, its heavy skull hanging at its knees.",
+  "cry": "It raises its skull to full height on a straight neck and snorts with contempt.",
+  "windup": "It leans left with its long neck bent far back, knobbed skull held high, eyes cold.",
+  "attack": "It swings its long neck down to the right, clubbing with its knobbed skull, coldly scornful.",
+  "defeated": "It lies folded on the ground, neck looped back over its flank, skull upside down.",
   "grip": "body"
  },
  {
@@ -182,6 +234,32 @@
   "grip": "body"
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Man-long horned sand viper, thick body in sideways loops, rough tan scales with rust crossbars, a flat wedge head, thorn-like brow horns and long curved fangs",
+  "idle": "It lies in tight stacked loops rubbing against each other, horned head raised, staring coldly.",
+  "hurt": "It flips over in mid-loop, pale belly showing, horned head flung left, mouth wrenched open.",
+  "torn": "a few rough scales torn loose along the back",
+  "debuffed": "It lies half uncoiled and slack, head wobbling low, one long fang hanging crooked.",
+  "cry": "It raises its horned head high and gapes, unfolding both long fangs in cold menace.",
+  "windup": "It draws its horned head back to the left above tight loops, neck bent, staring coldly.",
+  "attack": "It shoots out flat to the right from its loops, mouth agape, long fangs first.",
+  "defeated": "It lies limp in a slack S on the ground, its horned head upside down.",
+  "grip": "body"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Goose-sized giant kingfisher, big-headed and short-tailed, deep blue back and wings, rust breast, ragged spiky crest and a long, straight, dagger-sharp slate bill",
+  "idle": "It perches hunched with its head cocked, sighting along its long dagger bill, sharply intent.",
+  "hurt": "It spins to the left in the air, one wing crumpled, blue feathers bursting loose, startled.",
+  "torn": "a clump of blue wing feathers, several spikes of the crest",
+  "debuffed": "It stands puffed up and ragged, eyes drooping, propped on its bill tip against the ground.",
+  "cry": "It throws its long bill wide open in a harsh, mocking cackle, crest spiked up.",
+  "windup": "It hovers leaning back to the left, wings raised high, bill drawn back, glaring right.",
+  "attack": "It dives to the right straight as a dart, wings swept back, stabbing with its bill.",
+  "defeated": "It lies slumped and limp, wings spread flat, its long bill stuck deep in the ground.",
+  "grip": "body"
+ },
+ {
   "id": "rogue-elite-a",
   "who": "A man-long white stoat, a wild beast, rope-thin and supple on short legs, with a flat narrow head, blood-red muzzle and throat, and black tail tip",
   "idle": "The stoat stands bolt upright on its hind legs, neck stretched, watching with murderous focus.",
@@ -257,6 +335,32 @@
   "windup": "It twists its head and shoulders back to the left, jaws wide open, wild-eyed.",
   "attack": "It throws itself to the right, neck outstretched, jaws snapping shut in a mad rage.",
   "defeated": "It lies slumped on its side, tongue out, the snapped chain slack beside it.",
+  "grip": "body"
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "Waist-high wild gamecock, flared gold neck hackles, blood-red wings, black sickle tail plumes, half-plucked bare red breast, ragged comb and long curved leg spurs",
+  "idle": "It pins its own shed feather under one foot and pecks at it, bug-eyed with fury.",
+  "hurt": "It cartwheels backwards to the left, tail plumes snapping, still kicking and shrieking in rage.",
+  "torn": "two snapped black tail plumes, a clump of gold hackles",
+  "debuffed": "It reels on wobbling legs, wings hanging, its comb flopped over one bulging eye.",
+  "cry": "It stretches up on its toes and crows furiously, neck feathers flared all around its head.",
+  "windup": "It leaps up leaning back to the left, wings spread, one long spur cocked high, shrieking.",
+  "attack": "It flies to the right, slashing the same long spur down in a furious kick.",
+  "defeated": "It lies flat on its back, wings spread limp, both spurred legs sticking straight up.",
+  "grip": "body"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Stocky maddened zebra stallion, bold black-and-cream stripes, raw red claw scars on the haunch, a stiff upright mane, foamy black muzzle and big bared teeth",
+  "idle": "It stands tense with its head low, grinding its bared teeth, one hind hoof lifted to kick.",
+  "hurt": "It stumbles sideways to the left, neck wrenched round, eyes rolling, tufts of mane flying.",
+  "torn": "ragged tufts ripped out of the stiff mane",
+  "debuffed": "It stands swaying on crossed forelegs, head hanging, lips slack and eyes dull.",
+  "cry": "It bucks at nothing and brays madly, head thrown up and teeth bared.",
+  "windup": "It leans left onto its forelegs, rump to the right, hind hooves tucked up, glaring back.",
+  "attack": "It lashes both hind hooves out to the right at full stretch, glaring back in fury.",
+  "defeated": "It lies dropped on its side, neck flat on the ground, legs stretched as if galloping.",
   "grip": "body"
  },
  {
@@ -338,6 +442,32 @@
   "grip": "body"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Cart-wide matamata turtle, a low heavy creature with a three-ridged mossy bark-brown shell, long thick fringed neck, flat triangular head and thin snorkel snout",
+  "idle": "It waits perfectly still with its wide mouth gaping, brimming with dark river mud.",
+  "hurt": "It crams its long neck sideways under the rim of its shell, wincing.",
+  "torn": "a knob broken off the shell ridge, strips of moss ripped loose",
+  "debuffed": "It stands sagging, long neck lying along the ground, thin mud dribbling from its mouth.",
+  "cry": "It raises its long neck and blows a huge mud bubble from its mouth.",
+  "windup": "It pulls its long neck back to the left in a tight bend, throat bulging with mud.",
+  "attack": "It whips its long neck out straight to the right, spitting one big slug of mud.",
+  "defeated": "Its shell lies sunk in a puddle of mud, only its thin snout poking out.",
+  "grip": "body"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Boar-sized pistol shrimp, a low creature with an arched rust shell banded cream, fanned tail, long feelers, stalked black eyes and one gigantic slate claw",
+  "idle": "It carefully cleans the hinge of its huge claw with its tiny one, eyes watchful.",
+  "hurt": "It curls up tight around its tail in pain, its back plates splitting apart.",
+  "torn": "two back plates cracked open, one long feeler snapped short",
+  "debuffed": "It slumps wearily over its huge half-shut claw, stalked eyes and feelers drooping.",
+  "cry": "It lifts its huge claw high and clacks it in warning, feelers standing up.",
+  "windup": "It leans far back to the left, its huge claw raised high and wide open.",
+  "attack": "It lunges right with its huge claw snapped shut, a bolt of white water shooting out.",
+  "defeated": "It lies curled on its side, legs folded, its huge claw fallen open on the ground.",
+  "grip": "body"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Man-high giant cobra, a snake with thigh-thick umber coils banded in ochre, a wide hood marked with two black eyespots, and long fangs.",
   "idle": "It sways upright on its coils, hood half open, forked tongue flickering, staring without a blink.",
@@ -413,6 +543,32 @@
   "windup": "It pulls its long neck far back to the left, chin high, both cheeks bulging with green cud.",
   "attack": "It whips its long neck out to the right, spitting a short string of green gobs in contempt.",
   "defeated": "It lies with its legs tucked under, long neck flopped back across its woolly back, eyes shut.",
+  "grip": "body"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Crocodile-long gecko, a lean low creature with velvety black-flecked slate skin, two rows of orange spines down its tail, broad toe pads and red-veined lidless eyes",
+  "idle": "It licks its own eye with a long tongue, spiny tail curled up behind it.",
+  "hurt": "It is peeled up off the ground, toes splayed wide, spines snapping from its tail.",
+  "torn": "several orange tail spines snapped off, a strip of old skin peeling loose",
+  "debuffed": "It strains to lift its feet from a puddle of sticky amber resin, tail drooping.",
+  "cry": "It gapes its bright mouth wide in threat, its raised tail bristling with spines.",
+  "windup": "It crouches back to the left, spiny tail coiled high behind it, eyes fixed ahead.",
+  "attack": "It arches its tail right over its head, the tip squirting amber resin to the right.",
+  "defeated": "It lies flat on its belly, limp, its spiny tail broken off beside it.",
+  "grip": "body"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Stout eagle-sized fulmar, a seabird with white head and belly, slate back, long stiff straight wings, dark smudged eyes and a short hooked orange-stained bill",
+  "idle": "It hovers on stiff raised wings, scowling, orange oil dripping from its hooked bill.",
+  "hurt": "It tumbles tail over head in the air, coughing up a splash of orange oil.",
+  "torn": "long wing feathers snapped off, a tuft of breast feathers torn out",
+  "debuffed": "It barely stays in the air, wings buckling, its white breast matted with orange oil.",
+  "cry": "It throws its head back and cackles harshly, both wings raised high.",
+  "windup": "It rears back to the left in the air, wings high, bill raised, throat swollen.",
+  "attack": "It lunges right with its neck stretched out, spitting a jet of orange oil.",
+  "defeated": "It lies on its breast in an orange puddle, wings crumpled, bill on the ground.",
   "grip": "body"
  },
  {
@@ -494,6 +650,32 @@
   "grip": "body"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Towering rangy ice bear, a creature with shaggy yellowed white fur, long neck, narrow wedge-shaped head, black nose and enormous paws with slate claws",
+  "idle": "It stands upright, tossing a jagged block of ice from paw to paw, eyes cold.",
+  "hurt": "It doubles over sideways from a hit in the ribs, its ice block shattering.",
+  "torn": "the ice block broken into chunks, tufts of shaggy fur torn from its side",
+  "debuffed": "It sags heavily over its melting block of ice, tongue lolling, worn out.",
+  "cry": "It hoists its jagged ice block high overhead in both paws and roars up at it.",
+  "windup": "It rears up leaning far left, the ice block held behind its shoulder in both paws.",
+  "attack": "It throws its whole body right, both paws flung out, the ice block just leaving them.",
+  "defeated": "It lies sprawled on its belly, eyes shut, arms around its broken block of ice.",
+  "grip": "both hands"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Boar-heavy giant raccoon, a hunched thick-bellied creature with grizzled slate-brown fur, black eye mask edged cream, long-fingered black paws and a bushy ringed tail",
+  "idle": "It sits hunched, turning a heavy river rock over in its clever fingers, eyes sly.",
+  "hurt": "It is bowled over backwards onto its ringed tail, the river rock spinning away.",
+  "torn": "clumps of fur torn from its tail and shoulder, a chip broken off the rock",
+  "debuffed": "It trudges bent low, wearily dragging its river rock along the ground behind it.",
+  "cry": "It bangs its river rock on the ground with both paws, baring its fangs.",
+  "windup": "It rears up and twists back to the left, swinging the river rock low between its hind legs.",
+  "attack": "It lunges to the right, both forepaws flung out underarm, snarling, the river rock flying just ahead.",
+  "defeated": "It lies slumped face-down over its river rock, paws and ringed tail limp.",
+  "grip": "both hands"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Huge, muscular boar-man with a boar's head on a massive neck, long even tusks, dark bristles and a fan of heavy spears on his back.",
   "idle": "He tests the edge of a heavy spearhead against his own tusk, glowering sullenly.",
@@ -569,6 +751,32 @@
   "windup": "It leans far to the left, one bent arm drawn back high, green venom dripping from the elbow.",
   "attack": "It leans far right and whips the same arm out, flinging fat green venom drops off its elbow.",
   "defeated": "It lies curled round its own long arms, eyes closed, in a small green puddle.",
+  "grip": "body"
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "Crow-sized pitohui, a songbird with burnt orange back and belly, black hood, wings and tail, spiky crest, strong pointed bill, red eyes and yellow-powdered feathers",
+  "idle": "It perches with its orange belly puffed up, glaring, yellow dust sifting from its feathers.",
+  "hurt": "It is knocked askew in a burst of yellow dust, crest bent, feathers flying.",
+  "torn": "crest feathers snapped, several black wing and tail feathers knocked out",
+  "debuffed": "It sways on its feet, crest drooping, wings hanging and shedding clumps of yellow dust.",
+  "cry": "It leans forward scolding with its bill wide open, orange belly puffed, crest up.",
+  "windup": "It rears back to the left in the air, both dusty wings raised high behind it.",
+  "attack": "It lunges right, both wings clapped forward, driving out a thick puff of yellow dust.",
+  "defeated": "It lies small on its back in yellow dust, feet curled, wings limp.",
+  "grip": "body"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Large-dog-sized platypus, a low thickset creature with slick dark umber fur, wide leathery slate bill, broad paddle tail and purple-stained hind legs with long hooked spurs",
+  "idle": "It grumpily combs its wet fur with one hind leg, the long spur dripping purple venom.",
+  "hurt": "It skids along on its bill, tail in the air, webbed feet kicking wildly.",
+  "torn": "tufts of wet fur torn from its back, the tip of one spur broken off",
+  "debuffed": "It drags itself along on its front feet, hind legs limp, bill hanging open.",
+  "cry": "It rears back on its broad tail, angrily brandishing both dripping hind spurs.",
+  "windup": "It twists low to the left, hind legs drawn in tight, both spurs dripping purple venom.",
+  "attack": "It whirls round and kicks both hind legs out right, spurs flinging an arc of purple venom.",
+  "defeated": "It lies flat on its belly, legs splayed, purple venom pooling under its spurs.",
   "grip": "body"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "body"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Man-high wild peacock with scaly bronze-green neck, slim upright crest, bare pale cheeks, dark umber wings and a vast train of teal eyespots.",
+  "idle": "It struts past with its folded train sweeping behind, glancing sideways to the right, haughty.",
+  "hurt": "It reels from a blow, its raised train crumpling shut and long eye-feathers snapping loose.",
+  "torn": "several long eye-feathers snapped off, train fan broken and gappy",
+  "debuffed": "It trudges along with drooping neck, dragging a limp, wilted train, its feather eyes half-closed.",
+  "cry": "It stands tall and rattles its fully raised train, screaming to the right in fury.",
+  "windup": "It leans far back to the left, its tall train gathered narrow and upright behind it.",
+  "attack": "It lunges to the right and flings its wide-open train forward over its head, glaring.",
+  "defeated": "It lies flat on its belly under its collapsed train, neck limp, feather eyes dark.",
+  "grip": "body"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Mastiff-sized squat koala, woolly slate fur grizzled white, cream chest, huge ragged tufted ears, heavy forearms and thick hooked climbing claws.",
+  "idle": "It sits heavily and flexes its raised hooked claws, pale green mist leaking through its teeth.",
+  "hurt": "It tumbles backwards rump over ears, claws flailing, its eyes suddenly wide awake.",
+  "torn": "tufts of woolly fur knocked loose, one hooked claw snapped off",
+  "debuffed": "It stands swaying and nods over its round belly, long claws dragging on the ground.",
+  "cry": "It thrusts its chin forward and grunts to the right with a huge open mouth, furious.",
+  "windup": "It rears up and leans back to the left, both clawed paws high overhead, yawning hugely.",
+  "attack": "It throws itself to the right, raking both clawed paws down through a veil of green mist.",
+  "defeated": "It lies curled in a tight ball around its own claws, fast asleep and snoring.",
+  "grip": "body"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Slender white fox, wolf-sized, with three long plumed tails, a narrow muzzle, blood-red eyes, a red crescent on the brow and pale blue fireballs.",
   "idle": "It sits upright with three tails fanned, coolly balancing a pale blue fireball on its nose.",
@@ -725,6 +959,32 @@
   "windup": "The fox crouches twisted back to the left, its burning tail curled high over its back, teeth bared.",
   "attack": "The fox shakes its whole body hard towards the right, tail whipping forward, embers scattering ahead.",
   "defeated": "The fox lies flopped on its side, eyes shut, its burnt-out tail crumbling into a trail of ash.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Chest-high, heavy-shouldered red howler monkey with long shaggy rust hair, bare dark face, thick jaw beard, balloon-swollen amber throat and strong curling tail.",
+  "idle": "It squats with its tail curled high, slowly stroking its swollen throat, watching with quiet menace.",
+  "hurt": "It staggers and gulps down its own roar, cheeks puffed, its throat bulging lopsided.",
+  "torn": "clumps of shaggy rust hair and beard knocked loose",
+  "debuffed": "It stoops and clutches its flat, sagging throat with both hands, wheezing miserably, tail limp.",
+  "cry": "It stands upright and pounds its hugely swollen throat with both fists, roaring in rage.",
+  "windup": "It leans far back to the left, arms crossed tight over its hugely swollen throat, cheeks bulging.",
+  "attack": "It lunges to the right, arms flung wide, roaring furiously with its round mouth stretched open.",
+  "defeated": "It sits slumped forward over its knees, head down, throat empty, arms and tail limp.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Pony-long, low-slung black lava iguana with crusted scales, slate salt patches, blunt knobbly head, long flattened tail and a row of ember-orange back spines.",
+  "idle": "It props its chest high and sneezes out salt, grim-faced, thin steam curling from its back spines.",
+  "hurt": "It slams down onto its belly, legs splayed, steam bursting from its cracked back spines.",
+  "torn": "several back spines cracked and broken off, crusted scales chipped away",
+  "debuffed": "It stands on shaky legs with its head sagging and all its back spines flopped over.",
+  "cry": "It rears its blunt head high, mouth wide open, every back spine standing stiff, enraged.",
+  "windup": "It crouches back to the left, head tucked low and back arched high, spines bristling upright.",
+  "attack": "It lunges to the right with its back bowed, spines pointing forward and blasting jets of steam.",
+  "defeated": "It lies flat on its belly, chin on the ground, its back spines grey and drooping.",
   "grip": "body"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "body"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Waist-high, turkey-heavy marsh bird, black back and neck, cream belly, one thin curving forehead quill, orange eyes, thick grey legs, two bony spurs on each wing.",
+  "idle": "It stands tall with its wings crossed before its chest, scraping its wing spurs together, menacing.",
+  "hurt": "It is spun half around, one wing folded backwards and a bony spur flying off.",
+  "torn": "one wing spur broken off, black wing feathers torn loose",
+  "debuffed": "It staggers forward, neck sagging, both wings hanging so low the spurs drag on the ground.",
+  "cry": "It stretches its neck up and screams at the sky, both spurred wings spread high.",
+  "windup": "It twists back to the left on one leg, one spurred wing cocked high behind it.",
+  "attack": "It lunges chest first to the right, hooking that spurred wing across at full stretch, screaming.",
+  "defeated": "It sits collapsed on its spread wings, neck drooping forward, forehead quill touching the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Rowing-boat-long gharial with sleek olive-brown plated hide, cream belly, very long needle-thin snout with a bulbous tip, interlocking teeth and raised green eyes.",
+  "idle": "It holds its long thin jaws raised, water running along them, its tail curled close, menacing.",
+  "hurt": "Its whole body bends like a bow from the blow, thin teeth flying from its jaws.",
+  "torn": "several thin teeth knocked out, a few back plates cracked",
+  "debuffed": "It stands on trembling legs, propping its heavy head up with its snout tip on the ground.",
+  "cry": "It points its long snout steeply upward, jaws parted, bellowing as water spirals around it.",
+  "windup": "It curls its body back to the left, long jaws drawn back high over its shoulder.",
+  "attack": "It lunges to the right, slashing its long jaws flat across in a sheet of rushing water.",
+  "defeated": "It lies limp on its belly in a puddle, long jaws flat on the ground, eyes closed.",
+  "grip": "body"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Horse-sized reindeer on four legs, a deep-chested creature with pale cream fur, thick slate neck ruff and huge antlers tipped with clear ice blades.",
   "idle": "It dips its head in a grave salute, ice-bladed antlers held high, eyes narrowed.",
@@ -881,6 +1167,32 @@
   "windup": "She rears up and leans back to the left, snout high, small rats crouching at her feet.",
   "attack": "She throws herself forward to the right, snout thrust out, squealing, small rats leaping close before her.",
   "defeated": "She lies belly up, paws limp, while two small rats tug at her tail.",
+  "grip": "body"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Thigh-thick heaped rattlesnake, tan with cream-edged dark umber diamonds, broad arrow-shaped head, dark cheek stripe, black-and-white banded tail and big ochre rattle.",
+  "idle": "It rests its chin on its heaped coils, rattle upright behind, watching the right with cold patience.",
+  "hurt": "Its top coil is knocked sliding off the heap, head whipping back, rattle segments scattering.",
+  "torn": "rattle broken apart, several segments flying loose",
+  "debuffed": "It sags over its loose coils, weakly holding up a drooping rattle beside a crumbling dust snake.",
+  "cry": "It rears up from its coils, jaws wide, shaking its rattle high while small dust snakes rise.",
+  "windup": "It rears back to the left, its rattle drawn high behind its head, coils bunched tight.",
+  "attack": "It cracks its tail forward to the right, two dust snakes striking out close before the rattle.",
+  "defeated": "It lies in a loose, flat spiral, head on the ground, its rattle fallen on its side.",
+  "grip": "body"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Waist-high stocky saiga antelope on thin legs, thick pale tan winter wool, drooping bulbous nose, ringed amber horns and dark bulging eyes.",
+  "idle": "It stands proudly, swollen nose raised, as two tiny frost antelopes prance out of its nostrils.",
+  "hurt": "Its head is knocked aside, swollen nose squashed flat, legs skidding, eyes bulging in shock.",
+  "torn": "one ringed horn tip snapped off, clumps of winter wool torn loose",
+  "debuffed": "It stands on buckling legs, head sinking low, its swollen nose clogged with long icicles.",
+  "cry": "It rears up and clashes its ringed horns against those of a rearing white frost antelope.",
+  "windup": "It leans back to the left on bent hind legs, swollen nose tucked low against its chest.",
+  "attack": "It lunges to the right, swinging its nose upward as two frost antelopes leap out close before it.",
+  "defeated": "It lies on its folded legs, eyes closed, its swollen nose resting on the frosty ground.",
   "grip": "body"
  },
  {
@@ -962,6 +1274,32 @@
   "grip": "body"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Adult giant panda, a heavy round-bellied bear with thick cream fur, black limbs and ears, black eye patches, and a thick jade-green bamboo stalk.",
+  "idle": "It sits on its haunches, bamboo stalk propped on one shoulder, chewing a shoot grimly.",
+  "hurt": "It tips over sideways off its haunches, startled, the bamboo stalk splintering between its teeth.",
+  "torn": "the thick bamboo stalk, snapped in two with splintered ends",
+  "debuffed": "It sits slumped over its belly, staring listlessly at the drooping, withered bamboo in its paws.",
+  "cry": "It rears up and cracks a thick bamboo stalk in its jaws, fierce and frowning.",
+  "windup": "It rocks back to the left on its haunches, chest hugely swollen with breath, cheeks bulging.",
+  "attack": "It lunges to the right on its forepaws, neck stretched out, blowing hard through wide-open jaws.",
+  "defeated": "It lies flat on its back, worn out, a chewed bamboo stalk across its round belly.",
+  "grip": "body"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Adult musk deer, small, arch-backed and antlerless, with coarse dark umber fur dappled tan, tall rounded ears, long hind legs and two long white fangs.",
+  "idle": "It stalks forward stiff-legged with its back arched, long fangs bared, coldly watching its enemy.",
+  "hurt": "It springs sideways off all four feet, back arched high and ears flat, alarmed.",
+  "torn": "",
+  "debuffed": "It trembles on widely splayed legs, head hanging low and ears drooping, sick and miserable.",
+  "cry": "It plants its forelegs wide and hisses past its long fangs, every hair bristling.",
+  "windup": "It coils back to the left on bent hind legs, neck curled round to its flank.",
+  "attack": "It lunges to the right, neck swept out at full stretch, fangs bared, coldly fierce.",
+  "defeated": "It lies curled up on its side, limp, the tips of its fangs stuck in the earth.",
+  "grip": "body"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Man-tall, slender crane with snowy plumage, black neck and black trailing wing feathers, a blood-red crown, long spear-like bill and stilt-thin black legs.",
   "idle": "It stands tall on one leg, haughty and calm, a thin ring of wind circling its ankle.",
@@ -1037,6 +1375,32 @@
   "windup": "It crouches back to the left, muzzle reared high, green flame held between its bared teeth.",
   "attack": "It lunges to the right, neck stretched out, frantically spitting green flame from its snapping jaws.",
   "defeated": "It lies in a thin curl on the ground, tail over its paws, ears limp.",
+  "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Adult Tasmanian devil, squat and low with an oversized head, coarse black fur, a crooked white chest bar, thick stiff tail and thin blood-red ears.",
+  "idle": "It crouches over its own black shadow, gnawing the edge like a tough hide, glaring ahead.",
+  "hurt": "It tumbles head over heels across its own shadow, ears flattened, snarling in shock.",
+  "torn": "",
+  "debuffed": "It trudges wearily, straining to lift paws stuck to its shadow by thick black strings.",
+  "cry": "It stamps both forepaws down on its own shadow, blood-red ears upright, screeching in fury.",
+  "windup": "It crouches back to the left over its own black shadow, huge head drawn in, jaws clenched.",
+  "attack": "It lunges to the right, screeching with huge jaws gaping, its shadow streaking ahead in red fire.",
+  "defeated": "It lies flat on its belly, jaws hanging open, on a pale, ash-grey shadow.",
+  "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Adult frilled lizard, lanky and upright on long hind legs, with rough tan scales, slate-banded whip tail, yellow mouth and huge round frill ringed burnt orange.",
+  "idle": "It stands upright on its hind legs, frill half open around its neck, coldly watching its enemy.",
+  "hurt": "It teeters backwards on one leg, frill blown inside out over its head, forelegs flailing.",
+  "torn": "",
+  "debuffed": "It stands stooped, peering out miserably from under the limp frill fallen over its face.",
+  "cry": "It sprints upright on its hind legs, frill spread wide and yellow mouth hissing wildly.",
+  "windup": "It leans far back to the left on its hind legs, frill folded tightly around its neck.",
+  "attack": "It lunges to the right on its hind legs, frill snapped wide open, burning orange rings flying ahead.",
+  "defeated": "It lies face down with limbs sprawled, its huge frill spread flat on the ground.",
   "grip": "body"
  },
  {
@@ -1118,6 +1482,32 @@
   "grip": "body"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Adult chimpanzee leader, sinewy and long-armed, with thin black hair, slate-grizzled back, bald brow and creased tan face, with two smaller, darker male chimpanzees.",
+  "idle": "It grips two bristling, straining male chimpanzees by their scruffs, staring down its enemy.",
+  "hurt": "It topples backwards, legs in the air, into the arms of its two startled males.",
+  "torn": "",
+  "debuffed": "It squats hunched, hooting weakly, while its two males turn their backs on it.",
+  "cry": "It hoots loudly with both long arms flung up, two males stamping wildly beside it.",
+  "windup": "It rears back to the left, both long arms raised overhead, two males crouching beside it.",
+  "attack": "It lunges to the right, wrenching downward with both hands, two males leaping in alongside, fangs bared.",
+  "defeated": "It lies crumpled on its side while one male sadly lifts its limp hand.",
+  "grip": "body"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Adult flightless terror bird, towering and thick-legged, with shaggy umber feathers, stubby wings, huge hooked tan beak and blood-red eye skin, with two smaller terror birds.",
+  "idle": "It towers over two jostling smaller birds, clacking its huge beak at them in stern command.",
+  "hurt": "It reels with its beak knocked skyward, stubby wings flapping, two smaller birds scattering in panic.",
+  "torn": "",
+  "debuffed": "It stoops wearily, beak dragging a furrow in the dirt, two smaller birds backing away.",
+  "cry": "It screeches with neck stretched high and stubby wings spread over two crouching smaller birds.",
+  "windup": "It rears back to the left, huge beak raised high, two smaller birds crouching at its feet.",
+  "attack": "It lunges to the right, hacking its huge beak down between two charging smaller birds.",
+  "defeated": "It lies toppled on its side, neck limp, two smaller birds nudging its beak.",
+  "grip": "body"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "A tall, thick-built, strong woman with one heavy copper braid and a dark bearskin cape, with an iron-shod staff and a huge shaggy brown bear.",
   "idle": "She scratches her huge bear's neck, staff resting on her shoulder, calm and sure of herself.",
@@ -1193,6 +1583,32 @@
   "windup": "It crouches low, twisted to the left, one hooked paw drawn far back, tail bristling.",
   "attack": "It springs up to the right, slapping upward with the same hooked paw, snarling.",
   "defeated": "It lies limp on its belly, legs and ringed tail spread flat, worn out.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Adult red kangaroo, tall and muscular with bulging chest and forearms, short rust fur, cream belly, long narrow face, huge feet and a massive tail.",
+  "idle": "It sits back on its massive tail, rolling its thick shoulders, chin up and steady.",
+  "hurt": "It bends far backwards over its massive tail, forepaws thrown wide, gasping.",
+  "torn": "",
+  "debuffed": "It slouches heavily with forepaws dangling, tail limp and big feet turned in, dazed.",
+  "cry": "It bounces high on its massive tail, both feet off the ground, chest thrust out defiantly.",
+  "windup": "It leans far back to the left on its massive tail, both long feet drawn up tightly.",
+  "attack": "It kicks both long feet straight out to the right, propped on its massive tail, fierce.",
+  "defeated": "It sits folded over its great feet, head down, forepaws hanging open, spent.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Adult serval, a lean cat on very long legs, with golden tan fur, bold black spots, small head, huge upright oval ears and short ringed tail.",
+  "idle": "It sits tall, purring over a scratched shoulder, one hooked forepaw raised, eyes narrowed at its enemy.",
+  "hurt": "It hops back on three legs, back arched and bristling, one forepaw tucked up, spitting.",
+  "torn": "",
+  "debuffed": "It hunches on shaky long legs, neck stretched low, coughing miserably with ears drooping.",
+  "cry": "It rears up on its hind legs, spitting angrily, both forepaws drumming the air.",
+  "windup": "It rears tall on its hind legs, leaning back to the left, right forepaw raised high.",
+  "attack": "It lunges to the right from its hind legs, hammering its right forepaw down, claws hooked.",
+  "defeated": "It lies stretched out long on its side, eyes closed, paws loosely curled.",
   "grip": "body"
  },
  {

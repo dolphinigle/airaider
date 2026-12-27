@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "A broad curly-maned temple-gate lion that plants itself in the way and rams foes back.",
+  "member": "living statue",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pale granite lion, ox-broad and chest-high, flat wide muzzle, mane of tight round curls, bulging blank eyes, faded vermilion in its nostrils, mossy paws",
+  "expression": "immovable, flat-browed glower",
+  "clothes": "Thick collar carved from the same granite, hung with one round stone bell, traces of faded vermilion paint",
+  "weapon": "Broad ramming forehead and heavy stone paws",
+  "colours": [
+   "pale granite",
+   "moss green",
+   "faded vermilion"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "A temple-porch caryatid who blocks the front with a thick carved slab of roof frieze.",
+  "member": "living statue",
+  "sex": "woman",
+  "people": "living statue",
+  "body": "voluptuous",
+  "look": "Honey limestone woman, thick-necked and deep-hipped, full grave face, blank eyes, two heavy carved braids falling forward, soot-darkened shoulders, lichen on one forearm",
+  "expression": "grave, braced patience",
+  "clothes": "Pleated sleeveless gown carved from the same limestone, clinging at chest and hips, one bare knee pushing through, square column capital on her head",
+  "weapon": "Thick slab of carved roof frieze, held two-handed",
+  "colours": [
+   "honey limestone",
+   "soot grey",
+   "pale lichen"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A gatepost stone bear that rears up behind a carved heraldic shield and swats attackers down.",
   "member": "living statues",
@@ -133,6 +167,40 @@
    "dark slate",
    "rust brown",
    "pale lichen"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "A northern hall-gate warrior statue who slowly heaves a stone longaxe down on one foe.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "bear",
+  "look": "Dark basalt giant of a man, thick belly and arms, waist-long beard carved in three plaits, broad nose, deep blank eyes, yellow lichen across his chest",
+  "expression": "grim, heavy-browed menace",
+  "clothes": "Bearskin cloak carved in shaggy locks over bare chest, wide belt with a knotwork buckle, loose stone breeches, wrapped shins, all dark basalt",
+  "weapon": "Long-hafted basalt axe with a broad bearded blade",
+  "colours": [
+   "dark basalt",
+   "lichen yellow",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "A hulking upright crocodile-headed gargoyle that swings a rough stone block on an iron bar.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ogre-sized olive sandstone brute, long crocodile jaws, knobbed plates down neck and back, pale slab belly, ridged dragging tail, rust-stained hands, mossy shoulders",
+  "expression": "cold-blooded, half-open jaws",
+  "clothes": "Short pleated kilt carved from the same olive sandstone, its edge chipped ragged",
+  "weapon": "Rough stone block on a rusty iron bar",
+  "colours": [
+   "olive sandstone",
+   "rust brown",
+   "moss green"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "rogue-normal-c",
+  "who": "A bronze duellist statue who darts in with rapier and dagger, stabbing twice before retreating.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "slender",
+  "look": "Slim weathered bronze man, sharp cheekbones, pointed cast chin-beard, shoulder-length swept hair, smooth blank eyes, verdigris down one side, bright scratches on his forearms",
+  "expression": "cool, one brow raised",
+  "clothes": "Bronze shirt cast open to the navel with rolled sleeves, tight breeches, narrow sword belt, tall folded-top boots, all one weathered metal",
+  "weapon": "Slender bronze rapier and a parrying dagger",
+  "colours": [
+   "weathered bronze",
+   "verdigris",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "A man-long stone marten that pours down walls and bites quickly at throats and wrists.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-long tawny granite marten, ribbon-thin supple body, small flat head, round ears, cream stone throat, charcoal paws and tail tip, fine chiselled fur",
+  "expression": "bright, murderous attention",
+  "clothes": "",
+  "weapon": "Thin stone fangs and quick hooked claws",
+  "colours": [
+   "tawny granite",
+   "cream",
+   "charcoal"
+  ]
+ },
+ {
   "id": "rogue-elite-a",
   "who": "A shingle-backed lizard gargoyle that lies flat as roofing, then springs with hooked foreclaws.",
   "member": "gargoyles",
@@ -337,6 +439,40 @@
    "white marble",
    "faded crimson",
    "weathered bronze"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "A polished diorite palace guard who fights steadily with a hooked bronze sickle-sword.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "hunk",
+  "look": "Polished black diorite man, broad shoulders, narrow waist, smooth beardless face, full lips, long rimmed blank eyes, mirror-bright chest, one chipped knee",
+  "expression": "composed, level stare",
+  "clothes": "Striped headcloth with traces of turquoise, broad collar, short pleated kilt with a stiff front panel, all carved from the same diorite",
+  "weapon": "Hooked sickle-sword of aged bronze",
+  "colours": [
+   "black diorite",
+   "aged bronze",
+   "faded turquoise"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "An upright lynx-headed battlement gargoyle that trades measured blows with a two-handed stone battleaxe.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high mottled granite brute standing upright, lynx head, tall tufted ears, forked cheek ruff, long sinewy arms, bobbed tail, orange lichen on its thighs",
+  "expression": "narrow, calculating snarl",
+  "clothes": "Layered shoulder plates and a broad belt with hanging tabs, carved from slate-blue stone",
+  "weapon": "Two-handed stone battleaxe with a crescent blade",
+  "colours": [
+   "mottled grey granite",
+   "slate blue",
+   "lichen orange"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "A castle-battlement sentry statue who braces a heavy crossbow and sends one slow, crushing bolt.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "mature",
+  "look": "Buff sandstone man, lean weathered face, deep crow's feet, short carved stubble, long broken nose, one blank eye squeezed shut, black rain streaks",
+  "expression": "hard one-eyed squint",
+  "clothes": "Mail hood carved in tiny rings, quilted knee-length coat, open hip quiver of square-headed bolts, plain boots, all buff sandstone",
+  "weapon": "Heavy stone crossbow with a rusted iron bow",
+  "colours": [
+   "buff sandstone",
+   "rain black",
+   "rust"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "A hawk-headed spire gargoyle that crouches on its talons and slowly draws an iron greatbow.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-sized ash-grey stone hawk-beast, short hooked beak, jutting brow ridges, two muscular clawed arms, tight-folded wings, wide-planted taloned feet, barred feather carving, pale lichen",
+  "expression": "piercing, locked-on stare",
+  "clothes": "",
+  "weapon": "Black iron greatbow drawn by hand, long iron arrows",
+  "colours": [
+   "ash grey",
+   "black iron",
+   "pale lichen"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "A one-eyed steeple gargoyle that picks off captains with iron spikes flung from its tail.",
   "member": "gargoyles",
@@ -541,6 +711,40 @@
    "turquoise",
    "ochre",
    "cream"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "An imperial tomb guard statue who pumps a repeating crossbow, sending short bolts without pause.",
+  "member": "living statue",
+  "sex": "woman",
+  "people": "living statue",
+  "body": "slender",
+  "look": "Blue-grey limestone woman, oval adult face, high cheekbones, thin level brows, blank eyes, side-swept carved topknot, faded red lips, beige dust in every groove",
+  "expression": "impassive, tight-lipped",
+  "clothes": "Sleeveless armour of small square scales, knotted neck scarf, long stone skirt slit up both thighs, flat boots, faded red paint between the scales",
+  "weapon": "Lever-worked repeating crossbow with a box of bolts",
+  "colours": [
+   "blue-grey limestone",
+   "faded red",
+   "dust beige"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "An upright rat-headed gutter gargoyle that shoots slate-tipped arrows quickly from a short iron bow.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high purple slate brute on bent haunches, long rat's head, chisel teeth, torn round ears, humped back, wiry clawed arms, bald ringed tail, mossy shoulders",
+  "expression": "beady, teeth-bared glare",
+  "clothes": "Broad belt and hip quiver packed with arrows, both carved from the same purple slate, edges chipped",
+  "weapon": "Short rusty iron bow and slate-tipped arrows",
+  "colours": [
+   "purple slate",
+   "rust brown",
+   "moss green"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "A northern harbour-stone raider statue who strides up front, hurling stone throwing axes overarm.",
+  "member": "living statue",
+  "sex": "woman",
+  "people": "living statue",
+  "body": "athletic",
+  "look": "Green-grey soapstone woman, strong arms, carved stomach muscles, square jaw, freckle-like pits, blank eyes, carved hair swept back as if by sea wind, salt-crusted calves",
+  "expression": "fierce, mid-shout",
+  "clothes": "Fur-textured breastband, short hide skirt split at the hip, axe-filled sling across her back, laced knee boots, all carved from the same sea-darkened soapstone",
+  "weapon": "Stone throwing axes, one raised, more slung behind her",
+  "colours": [
+   "green-grey soapstone",
+   "sea black",
+   "salt white"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "A devil-faced winged gargoyle with massive arms that hoists battlement blocks and hurls them.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high crouching grey limestone gargoyle, hook-nosed fanged devil face, short upright horns, massive knotted arms, arched bat wings, soot-black back, green lichen on its knuckles",
+  "expression": "bellowing, tongue thrust out",
+  "clothes": "",
+  "weapon": "Rough battlement block hoisted overhead in both claws",
+  "colours": [
+   "weathered limestone grey",
+   "soot black",
+   "lichen green"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "A sandstone harvest goddess who sends bronze sickles spinning through the front rank.",
   "member": "living statues",
@@ -745,6 +983,40 @@
    "scorched grey",
    "molten orange",
    "lead grey"
+  ]
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "A marble legion engineer who shoulders a bronze ballista and sprays bolts across the line.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "musclegut",
+  "look": "Yellowed marble man, heavy arms, round solid belly, double chin, close-cropped carved hair, big hooked nose, blank eyes, green bronze stains on one shoulder",
+  "expression": "stubborn, jutting jaw",
+  "clothes": "Segmented shoulder guards, cross-straps over a bare belly, skirt of hanging strips with ochre paint traces, heavy sandals, all yellowed marble",
+  "weapon": "Bronze ballista loaded with a row of bolts",
+  "colours": [
+   "yellowed marble",
+   "green bronze",
+   "ochre"
+  ]
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "A cart-sized fortress tortoise with a bronze mortar set in its shell, lobbing bursting bombs.",
+  "member": "living statue",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cart-sized brown granite tortoise, high shell carved like fortress walls, wrinkled neck, blunt beak, pillar legs, deep moss between shell plates, powder-scorched rim",
+  "expression": "unhurried, sullen glare",
+  "clothes": "",
+  "weapon": "Squat bronze mortar in its shell, bursting bombs",
+  "colours": [
+   "brown granite",
+   "dull bronze",
+   "deep moss"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "A desert tomb priest statue who swings a censer of grey dust that makes limbs heavy.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "lean",
+  "look": "Polished red granite man, long shaven skull, hollow cheeks, high-bridged nose, gold-rimmed blank eyes, long fingers, ash-grey dust coating both arms",
+  "expression": "remote, heavy-lidded disdain",
+  "clothes": "Leopard pelt carved across one shoulder of his bare chest, long pleated kilt, worn gold on armbands and anklets, all red granite",
+  "weapon": "Chained golden censer pouring heavy grey dust",
+  "colours": [
+   "red granite",
+   "ash grey",
+   "worn gold"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "A hunched mouth-pulling gargoyle that stretches its jaws wide and breathes strength-sapping leaden fog.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Dwarf-sized lead-grey stone grotesque, hairless hunched body, fingers hooked in its own enormous mouth, flat nose, drooping ears, knobbly spine, green mould patches",
+  "expression": "grotesque, eyes rolled upward",
+  "clothes": "",
+  "weapon": "Dirty-white leaden fog from its stretched mouth",
+  "colours": [
+   "lead grey",
+   "dirty white",
+   "mould green"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A limestone cloister saint, finger to his lips, who steals voices and slows every step.",
   "member": "living statues",
@@ -949,6 +1255,40 @@
    "ice white",
    "pale blue",
    "holly green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "A cathedral-door prophet statue who raises his staff and calls hailstones down on everyone.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "mature",
+  "look": "Tall cream limestone man, sinewy chest, long wind-swept carved beard and hair, sunken cheeks, fierce blank eyes, brown water stains down his ribs",
+  "expression": "wrathful, eyes raised skyward",
+  "clothes": "Ragged stone mantle hanging from one shoulder and wrapped round the hips, chest bare, bare feet, all cream limestone",
+  "weapon": "Gnarled limestone staff crackling with storm-blue hail",
+  "colours": [
+   "cream limestone",
+   "storm blue",
+   "water-stain brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "A fish-tailed fountain horse that rears and sends an enchanted wave crashing over the squad.",
+  "member": "living statue",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized sea-green marble beast, horse's head and forelegs, finned hooves, long coiling fish tail, wave-shaped mane, limescale streaks, algae between its scales",
+  "expression": "wild, nostrils streaming",
+  "clothes": "Harness of knotted seaweed and scallop shells carved from the same sea-green marble",
+  "weapon": "Enchanted crashing wave, finned hooves, sweeping tail",
+  "colours": [
+   "sea-green marble",
+   "limescale white",
+   "algae green"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "An elven star-seer statue with pointed ears who casts one spear of starlight from her staff.",
+  "member": "living statue",
+  "sex": "woman",
+  "people": "living statue",
+  "body": "slender",
+  "look": "Pale green marble elf woman, pointed ears, delicate angular adult face, blank eyes, straight carved hair to her thighs, ivy winding up one leg",
+  "expression": "aloof, faraway concentration",
+  "clothes": "Backless halter gown carved from the same marble, open along one leg, star-set circlet with worn silver, thin stone bracelets",
+  "weapon": "Slim marble staff tipped with a blazing silver star",
+  "colours": [
+   "pale green marble",
+   "silver",
+   "ivy green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "A coiled salamander gargoyle that swells its glowing throat and spits one white-hot fireball.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Calf-sized dark red porphyry salamander, glossy speckled body coiled round itself, broad flat head, wide lipless mouth, ember-orange swollen throat, soot-black toes",
+  "expression": "straining, bulging-eyed stare",
+  "clothes": "",
+  "weapon": "One white-hot fireball spat from its throat",
+  "colours": [
+   "dark red porphyry",
+   "ember orange",
+   "soot black"
+  ]
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "A rearing cobra idol, tall as a man, that burns one foe with its golden sun-disc.",
   "member": "living statues",
@@ -1153,6 +1527,40 @@
    "blue-grey",
    "frost white",
    "dark slate"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-c",
+  "who": "A black marble battle-sorceress from a war mages' tomb who slashes with a lightning-wreathed longsword.",
+  "member": "living statue",
+  "sex": "woman",
+  "people": "living statue",
+  "body": "curvy",
+  "look": "Black marble woman with jagged white veins, heart-shaped adult face, arched brows, blank eyes glimmering violet, jaw-length carved hair, violet sparks crawling over her collarbones",
+  "expression": "contemptuous, chin lowered",
+  "clothes": "Breastplate with a low neckline, one pauldron, armoured gloves, gown slit to the hip over tall greaves, all carved from the same black marble",
+  "weapon": "Black marble longsword wreathed in violet lightning",
+  "colours": [
+   "black marble",
+   "lightning violet",
+   "white veining"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "An upright drake-headed foundry gargoyle that breathes its iron broadsword white-hot, then hacks through the front rank.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high scorched brown stone brute standing upright, blunt drake's head, jagged crest of spines, wingless, thick scaled arms, heavy tail, throat cracks glowing molten gold",
+  "expression": "smouldering, bared-fang glare",
+  "clothes": "Heavy shoulder plates and a broad belted kilt of overlapping scales, all carved from the same scorched brown stone, charcoal-black edges",
+  "weapon": "Broad black iron sword, its blade glowing white-hot",
+  "colours": [
+   "scorched brown stone",
+   "molten gold",
+   "charcoal"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "A mountain-shrine priest statue who strikes his ringed staff down, raising shields of light around allies.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "bara",
+  "look": "Massive grey-green granite man, bull neck, huge rounded chest, broad calm face, straight bushy eyebrows, blank eyes, short carved moustache, weather-pitted shoulders",
+  "expression": "steady, stern benevolence",
+  "clothes": "Wide-sleeved stone robe dropped from the shoulders and tied at the waist, chest bare, small carved priest's cap, faded saffron in the folds",
+  "weapon": "Tall staff topped with jingling tarnished brass rings",
+  "colours": [
+   "grey-green granite",
+   "tarnished brass",
+   "faded saffron"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "A man-high bronze lectern eagle whose glowing prayer book, borne on its wings, strengthens allies.",
+  "member": "living statue",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high tarnished bronze eagle, crisp cast feathers, wings spread as a book rest, shaggy feathered legs, great hooked beak, verdigris breast, old wax drips",
+  "expression": "stately, disapproving stare",
+  "clothes": "",
+  "weapon": "Glowing bronze prayer book, hooked beak and talons",
+  "colours": [
+   "tarnished bronze",
+   "candle gold",
+   "verdigris"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "A squat bronze incense-burner lion from a temple altar, puffing smoke that turns blows aside.",
   "member": "living statues",
@@ -1357,6 +1799,40 @@
    "weathered grey",
    "moss green",
    "spiral blue"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "A barrow seeress statue who levels her iron staff, burning cursed runes onto her enemies.",
+  "member": "living statue",
+  "sex": "woman",
+  "people": "living statue",
+  "body": "curvy",
+  "look": "Banded blue-grey gneiss woman, wide cheekbones, full mouth, blank eyes crossed by a carved stripe, one rope-like braid to her waist, frost-pale lichen on her throat",
+  "expression": "ominous, knowing stare",
+  "clothes": "Deep hooded cloak open over a low-cut dress, two domed brooches strung with heavy beads, skirt split over one leg, all blue-grey gneiss",
+  "weapon": "Black iron staff, its basket-shaped head glowing rune red",
+  "colours": [
+   "dark blue-grey gneiss",
+   "rune red",
+   "frost-pale lichen"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "A two-headed serpent gargoyle, one head at each end, that spits marks and burning curses.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Mottled green serpentine snake, stout as a log, longer than a man, one viper head at each end, diamond scales, black mouths, glowing yellow venom grooves",
+  "expression": "two venomous, darting glares",
+  "clothes": "",
+  "weapon": "Spat yellow curse-fire and two sets of fangs",
+  "colours": [
+   "mottled green serpentine",
+   "sickly yellow",
+   "black"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "paladin-normal-c",
+  "who": "A spirit-road warrior statue who anchors the line with a golden-glowing glaive that heals allies.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "hunk",
+  "look": "Tall white granite man, powerful upright build, noble long face, thin drooping moustache, narrow chest-long beard, blank eyes, rain-softened edges, one cracked cheek",
+  "expression": "dignified, unyielding resolve",
+  "clothes": "Lamellar armour of carved plates, bare upper arms, helm with small upswept side wings, split stone skirt with worn indigo in its folds",
+  "weapon": "Long broad-bladed glaive glowing holy gold",
+  "colours": [
+   "white granite",
+   "holy gold",
+   "worn indigo"
+  ]
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "A hospice-gate crusader statue who holds the front with a holy flail whose glow heals allies.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "musclegut",
+  "look": "Cream alabaster man, broad and heavy-bellied, shaven head, thick carved moustache, blank eyes, old chisel scar across one brow, candle-soot streaks, plinth corner under one foot",
+  "expression": "gruff, unshakeable resolve",
+  "clothes": "Mail hood pushed back on the shoulders, sleeveless surcoat with a large cross over bare thick arms, wide belt, armoured boots, all cream alabaster, worn gilding",
+  "weapon": "Heavy war flail, its spiked stone head glowing ruby",
+  "colours": [
+   "cream alabaster",
+   "ruby glow",
+   "worn gilding"
+  ]
+ },
+ {
   "id": "paladin-elite-a",
   "who": "A gilded bronze sun saint who smashes with a warhammer while her halo's glow heals allies.",
   "member": "living statues",
@@ -1561,6 +2071,40 @@
    "tawny stone",
    "slate blue",
    "cream"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "A battered bronze boxer statue who hammers out quick punches while his dents spring back out.",
+  "member": "living statue",
+  "sex": "man",
+  "people": "living statue",
+  "body": "bara",
+  "look": "Dark bronze man, massive sloping shoulders, swollen ears, flattened nose, short cast curls and beard, hollow eyes, copper-red scars, dents across his ribs",
+  "expression": "dogged, bruised scowl",
+  "clothes": "Criss-crossed strap wraps from knuckles to elbows, brief loincloth slung low on the hips, all cast in the same dark bronze, verdigris in the creases",
+  "weapon": "Strap-wrapped bronze fists",
+  "colours": [
+   "dark bronze",
+   "copper red",
+   "verdigris"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "A lean horned cloister gargoyle that strikes with open palms and elbows while its cracks close.",
+  "member": "gargoyle",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high speckled granite gargoyle standing upright, wingless, gaunt wrinkled muzzle, long fangs, straight swept-back horns, ropy limbs, bony elbows, chalk-white healed cracks",
+  "expression": "silent, disciplined focus",
+  "clothes": "Short monk's cowl pushed back behind the horns and a ragged loincloth, both carved from the same granite, dry brown moss along the hems",
+  "weapon": "Open clawed palms and sharp stone elbows",
+  "colours": [
+   "speckled grey granite",
+   "chalk white",
+   "dry-moss brown"
   ]
  },
  {

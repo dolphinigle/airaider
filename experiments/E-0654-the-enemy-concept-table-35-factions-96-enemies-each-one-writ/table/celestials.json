@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Broad-hipped, goose-winged gate warden who bars the way with a long halberd held crosswise.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "thick",
+  "look": "Pink-cheeked fair skin, wide jaw, flat freckled nose, thick wheat-blonde fringe, dark grey eyes, heavy white goose wings, broad gold ring halo.",
+  "expression": "flat, immovable stare",
+  "clothes": "Full white-gold plate shaped to wide hips and heavy thighs, open-faced helmet with small gold wings, azure cloth hanging from the belt.",
+  "weapon": "Long white-gold halberd held crosswise in both hands",
+  "colours": [
+   "white gold",
+   "pearl",
+   "azure"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Grey-bearded wall soldier who crouches behind a curved rectangular shield, stabbing with a short sword.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "bara",
+  "look": "Leathery olive skin, square grey beard, receding cropped grey hair, slate-blue eyes, scarred massive shoulders, blue-grey pigeon wings, scratched silver-gold halo.",
+  "expression": "grizzled, wary squint",
+  "clothes": "Sleeveless silver scale vest open at the throat, short white kilt under slate-blue leather strips, silver greaves, heavy strapped sandals.",
+  "weapon": "Curved rectangular silver shield and short stabbing sword",
+  "colours": [
+   "silver",
+   "white",
+   "slate blue"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Angel who closes her silver-plated wings around her like a wall and stabs between them.",
   "member": "angels",
@@ -133,6 +167,40 @@
    "pearl",
    "silver",
    "dawn rose"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Tall, pelican-winged line breaker who whirls a huge spiked iron ball on a chain.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "voluptuous",
+  "look": "Very tall, warm beige skin, heavy-jawed handsome face, dark plum hair in a thick rope braid, brown eyes, vast black-edged pelican wings, gold halo.",
+  "expression": "nostrils flared, straining",
+  "clothes": "Low-cut gold bodice, long white skirt slit to both hips, heavy iron-grey gauntlets to the elbow, iron-toed white boots.",
+  "weapon": "Huge spiked iron ball on a long chain",
+  "colours": [
+   "pearl",
+   "gold",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Hulking, hump-shouldered winged white lion that rears up and slams down both huge forepaws.",
+  "member": "heavenly beast",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized white lion, towering shoulder hump, oversized forelegs, low hindquarters, coarse sand-coloured mane, short thick wings, small copper eyes, gold halo.",
+  "expression": "deep, open-mouthed roar",
+  "clothes": "Thick plain gold bands stacked around both forelegs from wrist to elbow.",
+  "weapon": "Huge slamming forepaws with blunt sand-coloured claws",
+  "colours": [
+   "white",
+   "sand",
+   "gold"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Tern-winged raider who skims low past the line, slashing with two curved short swords.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "slender",
+  "look": "Pale beige skin, foxlike narrow face, short feathery coral-red hair, black eyes, black paint band across the eyes, long pointed white tern wings, silver-gold halo.",
+  "expression": "eager, teeth clenched",
+  "clothes": "Short white wrap crossed over the chest and tied at one hip, coral-red cord belt, silver shin guards, bare feet.",
+  "weapon": "Two curved silver short swords",
+  "colours": [
+   "white",
+   "silver",
+   "coral red"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Star-dusted, nightjar-winged night raider who sweeps out of shadow and hooks throats with a long-handled sickle.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "slender",
+  "look": "Dusky violet skin dusted with stars, fine sharp chin, black fringe falling over one eye, glowing violet eyes, mottled dark nightjar wings, dim halo.",
+  "expression": "cold, shadowed stare",
+  "clothes": "Dark hood with a short shoulder cape, midnight-blue loincloth, silver cloth wraps from wrist to elbow, bare chest, bare feet.",
+  "weapon": "Single long-handled silver sickle, held in both hands",
+  "colours": [
+   "midnight blue",
+   "silver",
+   "violet"
+  ]
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Swallow-winged thread-cutter who snips lives short with two halves of golden shears.",
   "member": "angels",
@@ -337,6 +439,40 @@
    "bronze",
    "pearl",
    "white gold"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Flamingo-winged swordswoman of the host who parries with a small buckler and cuts with a sabre.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "curvy",
+  "look": "Honey-brown skin, beauty mark beside full lips, glossy black hair in a low side braid, rose-brown eyes, vivid pink flamingo wings, gold halo.",
+  "expression": "confident, daring glance",
+  "clothes": "Gold half-cuirass covering the chest and leaving the waist bare, wide rose sash, white hip drape open over one thigh, tall white boots.",
+  "weapon": "Curved gold-hilted sabre and small gold buckler",
+  "colours": [
+   "dawn rose",
+   "gold",
+   "white"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Mail-clad angel soldier who advances behind a kite shield and punches through armour with a war pick.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "hunk",
+  "look": "Fair wind-reddened skin, heavy brown moustache, shaggy ash-brown hair, blue eyes, scar through one eyebrow, white wings with grey tips, gold halo.",
+  "expression": "dogged, brows drawn",
+  "clothes": "Sleeveless silver mail to mid-thigh, open-sided azure surcoat belted over it, mail hood pushed back, mail leggings with steel knee plates, bare muscled arms.",
+  "weapon": "Steel war pick and white kite shield",
+  "colours": [
+   "silver",
+   "azure",
+   "white"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Hovering, buzzard-winged marksman who drops man-long gold darts straight down, one chosen target at a time.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "curvy",
+  "look": "Tawny skin, strong hooked nose, chestnut hair in a rough high knot, one hazel eye, scarred closed other eye, broad mottled buzzard wings, halo.",
+  "expression": "steady downward stare, breath held",
+  "clothes": "Laced white bodice with bare shoulders, short cream hip skirt, chestnut leather back case holding spare darts, long gold gauntlet on the dropping arm, bare feet.",
+  "weapon": "Man-long finned gold dart, held point down",
+  "colours": [
+   "gold",
+   "cream",
+   "chestnut"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Cormorant-winged musketeer who fires slow, heavy shots over the top of a tall standing shield.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "hunk",
+  "look": "Deep olive skin, long straight nose, black hair in a short tail, waxed black moustache, green eyes, glossy green-black cormorant wings, gold halo.",
+  "expression": "cheek to stock, squinting",
+  "clothes": "White hip drape with a dark green border, gold plate on the bracing shoulder, white-gold powder flasks on a chest strap, gold greaves, sandals, bare chest.",
+  "weapon": "Long white-gold matchlock musket and tall white standing shield",
+  "colours": [
+   "pearl",
+   "white gold",
+   "dark green"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Haloed elf warden, motionless at the back, whose white horn bow never wastes an arrow.",
   "member": "the anointed",
@@ -541,6 +711,40 @@
    "pearl",
    "white gold",
    "silver"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Jay-winged patrol soldier who pumps the lever of a repeating crossbow, showering bolts without pause.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "slender",
+  "look": "Medium brown skin, small pointed nose, wavy black hair cropped at the ears, light grey eyes, bright blue black-striped jay wings, small gold halo.",
+  "expression": "brisk, tight-jawed focus",
+  "clothes": "Azure bandeau, two crossed silver bolt belts over a bare midriff, fitted white shorts, silver knee guards, azure cloth wraps around calves and feet.",
+  "weapon": "Silver repeating crossbow with lever and top magazine",
+  "colours": [
+   "bright azure",
+   "silver",
+   "white"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Shield-sized winged wheel whose darting eye blinks out quick needles of light, one after another.",
+  "member": "throne",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Shield-sized floating wheel, one slim white-gold rim with fine spokes, four quick little pearl wings, one round sea-green eye at the hub.",
+  "expression": "darting, suspicious glare",
+  "clothes": "",
+  "weapon": "Quick needles of sea-green light from its eye",
+  "colours": [
+   "white gold",
+   "pearl",
+   "sea green"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Hairy, bustard-winged front fighter who hurls short gold-headed axes from a belt hung with them.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "bear",
+  "look": "Ruddy fair skin, thick russet chest hair, bushy forked russet beard, bald crown, green eyes, broad russet-and-white bustard wings, thick gold halo.",
+  "expression": "shouting, eyes blazing",
+  "clothes": "Short white kilt edged with russet fur, wide leather belt hung with throwing axes, gold upper-arm rings, bare chest, bare hairy legs and feet.",
+  "weapon": "Short gold-headed throwing axes, one in each hand",
+  "colours": [
+   "gold",
+   "white",
+   "russet"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Plover-winged slinger who whirls glowing star-stones from a long sling, a small shield on her forearm.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "athletic",
+  "look": "Sunlit golden skin, snub nose, pale lemon-blonde hair in two short tails, dark brown eyes, pearl plover wings with black bands, slim halo.",
+  "expression": "tongue between teeth, aiming",
+  "clothes": "Silver breastplate held by one shoulder strap, short pearl skirt open at one side, stone pouch on the hip, silver-laced sandals.",
+  "weapon": "Long sling with glowing star-stone, small silver forearm shield",
+  "colours": [
+   "pearl",
+   "silver",
+   "pale yellow"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Gull-winged fisher of souls who casts a weighted gold net, then hurls her harpoon.",
   "member": "angels",
@@ -745,6 +983,40 @@
    "cream",
    "bronze",
    "sky azure"
+  ]
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Condor-winged gunner who shoulders a lion-mouthed bronze cannon and sprays burning star-shot over everyone.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "bara",
+  "look": "Reddish-brown skin, blunt wide face, black stubbled scalp, thick sideburns, amber eyes, powder-burned forearms, black condor wings with white panels, gold halo.",
+  "expression": "bracing, one eye shut",
+  "clothes": "Thick quilted white pad on one shoulder, white waistcloth with an ember-orange belt, broad bronze bracers, heavy bronze shin plates, bare chest and feet.",
+  "weapon": "Lion-mouthed bronze shoulder cannon spraying burning star-shot",
+  "colours": [
+   "bronze",
+   "white",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Partridge-winged siege angel who sweeps white fire across the whole squad from a long gold siphon.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "curvy",
+  "look": "Peach skin, soft chin, full lips, copper-brown hair in a thick coiled braid, cold blue-green eyes, speckled grey partridge wings, gold halo.",
+  "expression": "cool, pitiless downward gaze",
+  "clothes": "Fitted gold bodice with bare shoulders, dawn-rose drape around the hips baring one thigh, long smoke-grey leather gloves, gold greaves, smoke-grey boots.",
+  "weapon": "Long gold fire siphon fed by a hip flask",
+  "colours": [
+   "gold",
+   "dawn rose",
+   "smoke grey"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Silver-haired sun priest who raises a sunburst staff and brings burning pillars of light down everywhere.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "mature",
+  "look": "Tanned bronze skin, lined noble face, swept-back silver hair, short pointed silver beard, amber eyes, cream wings with gold tips, bright gold halo.",
+  "expression": "grave, eyes raised",
+  "clothes": "Stiff white-gold priest's mantle open over a bare firm chest, long white waistcloth with amber beads, flat gold sandals.",
+  "weapon": "Tall gold staff with a blazing sunburst head",
+  "colours": [
+   "white gold",
+   "white",
+   "amber"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Six-winged seraph serpent that uncoils in the air and sheds burning feathers over everyone below.",
+  "member": "heavenly beast",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-long ivory serpent, six broad coral-red wings smouldering at the edges, blunt horned snout, glowing coral throat, molten gold eyes, flame-rimmed gold halo.",
+  "expression": "jaws parted, burning glare",
+  "clothes": "",
+  "weapon": "Burning white-hot feathers shed from six beating wings",
+  "colours": [
+   "ivory",
+   "coral red",
+   "white gold"
+  ]
+ },
+ {
   "id": "area-damage-wizard-elite-a",
   "who": "Man-high winged wheel that spins around its staring eye, flinging white sparks everywhere.",
   "member": "thrones",
@@ -949,6 +1255,40 @@
    "pearl",
    "candle yellow",
    "dawn rose"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-c",
+  "who": "Moth-pale moon priestess who swings a crescent-headed staff, sending one great blade of moonlight flying.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "voluptuous",
+  "look": "Moth-pale skin, long-lashed lavender eyes, soft pale lips, floor-long wavy silver-lilac hair, silver crescent on the brow, powdery grey-white wings, pale halo.",
+  "expression": "languid, icy disdain",
+  "clothes": "Backless silver gown plunging at the front and slit to one hip, tall silver crescent headdress, lavender veil hanging behind, bare feet.",
+  "weapon": "Long silver staff with a sharp crescent head",
+  "colours": [
+   "silver",
+   "pearl",
+   "lavender"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Haloed, wingless, blank-eyed elf mage who fires one long starlight splinter from his crystal-topped staff.",
+  "member": "anointed",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Light tan skin, pointed ears, fine-boned face, long pale gold hair in a loose half-tail, blank glowing azure eyes, gold halo, no wings.",
+  "expression": "hollow, expressionless calm",
+  "clothes": "Wide-sleeved white mage's robe hanging open over a bare chest, azure loincloth, thin pale-gold belt, pale-gold ankle rings, bare feet.",
+  "weapon": "White staff topped with a long starlit crystal",
+  "colours": [
+   "white",
+   "azure",
+   "pale gold"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Shrike-winged storm fighter who leaps into the front with two short swords of crackling lightning.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "athletic",
+  "look": "Dark brown skin, hard lean face, black hair in tight rows ending in short tails, violet eyes, grey shrike wings with black edges, sparking halo.",
+  "expression": "battle cry, eyes wide",
+  "clothes": "Silver breast plate over a bare hard stomach, slate-grey hip drape split at both sides, silver greaves, slate forearm wraps.",
+  "weapon": "Two short swords with crackling violet lightning blades",
+  "colours": [
+   "slate grey",
+   "silver",
+   "electric violet"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Dark-skinned, ivory-winged axeman whose long battle axe has a blade of solid white sunlight.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "hunk",
+  "look": "Very dark skin, short dense beard, black locks tied behind the neck, bright yellow eyes, white sunburst painted on the chest, ivory wings, halo.",
+  "expression": "stern, lit from below",
+  "clothes": "Single ridged gold pauldron on a chest strap, ivory waistcloth hanging to the knee in front, gold greaves, bare torso and feet.",
+  "weapon": "Long gold-hafted battle axe with a white sunlight blade",
+  "colours": [
+   "ivory",
+   "gold",
+   "sun yellow"
+  ]
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Kingfisher-winged rain dancer whose long curved sword is running water that lashes and cuts.",
   "member": "angels",
@@ -1156,6 +1530,40 @@
   ]
  },
  {
+  "id": "summoner-normal-c",
+  "who": "Stern war priest who opens a gold-bound holy book, and winged swords of light fly out.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "hunk",
+  "look": "Pale cream skin, heavy straight brows, neatly parted black hair, trimmed black goatee, wine-red eyes, white wings with wine-red undersides, gold halo.",
+  "expression": "stern, lips mid-verse",
+  "clothes": "Long white priest's stole with wine-red borders over a bare broad chest, pleated white skirt, gold book-chain belt, wine-red sandals.",
+  "weapon": "Gold-bound holy book releasing winged swords of light",
+  "colours": [
+   "white",
+   "gold",
+   "wine red"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Broad-finned, coiled white serpent whose shed scales turn into swarms of small, biting serpents of light.",
+  "member": "heavenly beast",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Coiled pearl serpent, man-high, wide mint-green fins fanning along neck and back, loose flaking scales, round pale gold eyes, small glowing snakes around it, halo.",
+  "expression": "tongue flicking, watchful",
+  "clothes": "",
+  "weapon": "Swarm of small light-serpents, long curved fangs",
+  "colours": [
+   "pearl",
+   "mint",
+   "pale gold"
+  ]
+ },
+ {
   "id": "summoner-elite-a",
   "who": "Enormous mother halo-owl whose hoots gather swarms of small bright owls to attack.",
   "member": "heavenly beasts",
@@ -1254,6 +1662,40 @@
   "colours": [
    "pearl",
    "dawn rose",
+   "silver"
+  ]
+ },
+ {
+  "id": "support-mage-normal-c",
+  "who": "War chaplain who rings a silver handbell, each peal closing a dome of light around an ally.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "slender",
+  "look": "Smooth amber-brown skin, gentle long face, curly chin-length white hair, thick dark lashes, sky-blue eyes, silver earring, slim silvery wings, gold halo.",
+  "expression": "solemn, eyes lowered",
+  "clothes": "White vestment with sheer sleeves, open to the waist over a bare chest and slit at the sides, azure cord belt, silver slippers.",
+  "weapon": "Large silver handbell ringing out light",
+  "colours": [
+   "white",
+   "silver",
+   "sky azure"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Big, long-haired sky lynx whose drifting cloud coat wraps its allies in blade-turning mist.",
+  "member": "heavenly beast",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bear-sized shaggy lynx, white coat trailing into drifting cloud, lilac-shadowed belly, huge ruff, long black ear tufts, silver eyes, halo sunk in fur.",
+  "expression": "aloof, slow-blinking disdain",
+  "clothes": "",
+  "weapon": "Blade-turning mist, broad paws with silver claws",
+  "colours": [
+   "cloud white",
+   "lilac",
    "silver"
   ]
  },
@@ -1360,6 +1802,40 @@
   ]
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Armoured giant who sweeps a two-handed greatsword, then plants it, flooding allies with healing light.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "bara",
+  "look": "Giant with warm tan skin, cleft chin, dark blond brush-cut hair, heavy stubble, deep azure eyes, thick neck, huge gold-tipped white wings, halo.",
+  "expression": "solid, fearless frown",
+  "clothes": "Heavy gold plate from neck to foot, great rounded shoulders, large azure enamel sun across the breastplate, bare head, white half-cape over the left arm.",
+  "weapon": "Two-handed gold greatsword glowing with azure light",
+  "colours": [
+   "gold",
+   "white",
+   "sky azure"
+  ]
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Haloed, wingless, blank-eyed wolfkin who holds the front with a morning star and a healing lantern.",
+  "member": "anointed",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "thick",
+  "look": "Tan human skin, grey wolf ears and bushy tail, wild shoulder-length grey hair, blank glowing amber eyes, powerful thighs, gold halo, no wings.",
+  "expression": "empty-eyed, jaw slack",
+  "clothes": "White plate bodice with silver edges, short white tassets over the hips, white fur collar, silver plate gauntlets, bare thighs, silver greaves, bare feet.",
+  "weapon": "Silver morning star and glowing amber lantern",
+  "colours": [
+   "white",
+   "silver",
+   "warm amber"
+  ]
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Old scarred winged lion whose sunlit mane heals those who fight close beside it.",
   "member": "heavenly beasts",
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Scarred griffin handler who points his short spear, sending a white griffin diving claws-first.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "hunk",
+  "look": "Deep tan skin, three claw scars across the chest, sun-streaked brown hair tied back, short boxed beard, light green eyes, tawny-tipped white wings, halo.",
+  "expression": "barking a command",
+  "clothes": "Thick padded gold guard covering the whole left arm, short white kilt, tawny leather belt with a meat pouch, tawny leather shin wraps, open sandals.",
+  "weapon": "Short gold spear; white griffin with tawny wings",
+  "colours": [
+   "white",
+   "gold",
+   "tawny"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Star-dusted stable warden who looses a riderless winged warhorse to trample and kick the enemy.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "athletic",
+  "look": "Midnight-blue skin dusted with stars, long proud face, white hair in a stiff swept-up crest, pale silver eyes, dark blue wings, silver halo.",
+  "expression": "imperious, head tilted back",
+  "clothes": "Silver halter top baring the midriff, tight white breeches laced at the hips, broad midnight-blue belt with a silver horseshoe buckle, white leather gloves, silver shin guards.",
+  "weapon": "Long silver whip; riderless white winged warhorse",
+  "colours": [
+   "midnight blue",
+   "white",
+   "silver"
+  ]
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Burly herdsman of heaven who drives a winged bull into the enemy with a long goad.",
   "member": "angels",
@@ -1561,6 +2071,40 @@
    "dawn rose",
    "pearl",
    "white gold"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Hoopoe-winged temple fighter who dives feet-first, striking with gold-plated knees and heels, her wounds closing in golden light.",
+  "member": "angel",
+  "sex": "woman",
+  "people": "angel",
+  "body": "curvy",
+  "look": "Warm sandy skin, high round cheekbones, gold eyes, apricot hair in a tall crest-like tail, strong thighs, apricot wings with black-and-white tips, gold halo.",
+  "expression": "remote, unblinking focus",
+  "clothes": "Gold breast band, white hip drape split at both sides over fitted apricot shorts, heavy gold greaves with ridged knee plates and armoured heels, bare midriff.",
+  "weapon": "Gold-plated knees and armoured heels",
+  "colours": [
+   "white",
+   "gold",
+   "apricot"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Osprey-winged temple guard who turns blades on silver-plated forearms and answers with rapid, glowing knife-hand strikes.",
+  "member": "angel",
+  "sex": "man",
+  "people": "angel",
+  "body": "hunk",
+  "look": "Reddish copper skin, broad high-cheekboned face, long straight black hair in a half-tail, dark eyes, azure-glowing scars closing on his chest, dark brown-and-white osprey wings, halo.",
+  "expression": "severe, silent stare",
+  "clothes": "Close-fitting silver arm plates from knuckles to elbow, long azure waistcloth split at the sides, wide white sash, silver shin plates, bare chest, bare feet.",
+  "weapon": "Stiffened open hands in silver-plated gauntlets",
+  "colours": [
+   "silver",
+   "azure",
+   "copper"
   ]
  },
  {

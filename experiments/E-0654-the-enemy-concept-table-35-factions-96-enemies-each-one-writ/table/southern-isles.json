@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Palace stair guard who plants a tall woven rattan shield and chops with a crescent axe",
+  "member": "the Prince's guard",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Deep reddish-brown skin, long oval face, straight nose, black hair in a thick low plait, dark eyes, a coral stripe painted down her nose",
+  "expression": "cold, immovable stare",
+  "clothes": "Gilded open-faced helmet with cheek guards, coral wrap top tied behind the neck, white sarong slit at one thigh, gilt anklets, bare feet",
+  "weapon": "tall woven rattan shield and gilded crescent-bladed axe",
+  "colours": [
+   "coral",
+   "gold",
+   "white"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Prize-crew sailor who holds the gangway behind a captured steel kite shield and war hammer",
+  "member": "ship crews",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bear",
+  "look": "Hulking, sun-reddened brown skin, hairy chest and arms, bushy brown beard in two plaits, long hair tied back, grey eyes, flattened nose",
+  "expression": "surly, daring glower",
+  "clothes": "Dented looted steel plate strapped on one shoulder, deep sea blue breeches rolled to the knee, broad sand-coloured sash, bare hairy chest, bare feet",
+  "weapon": "scratched steel kite shield and short steel war hammer",
+  "colours": [
+   "deep sea blue",
+   "steel grey",
+   "sand"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Door-warden of the Prince's hall who rams attackers back with a man-high gilded teak door-shield",
   "member": "the Prince's guard",
@@ -133,6 +167,40 @@
    "deep sea blue",
    "black",
    "sand"
+  ]
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "Palace roof watchman who leaps down on intruders and stabs with two broad punch daggers",
+  "member": "the Prince's guard",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Lithe, dark umber skin, smooth sharp-cheeked face, clean-shaven, black hair hidden under his wrap, tawny eyes, a gold line painted across both lids",
+  "expression": "hawkish downward stare",
+  "clothes": "Dark teal head wrap with one loose tail, short dark teal sarong tucked up between the legs, black sash, gilt wristbands, bare chest, bare feet",
+  "weapon": "two broad triangular punch daggers with gilt grips",
+  "colours": [
+   "dark teal",
+   "gold",
+   "black"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Press-gang tough who stuns with a weighted leather cosh, then stabs with an iron marlinspike",
+  "member": "ship crews",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Peach-tan skin, broad cheeks, short tousled copper-brown hair, heavy-lidded brown eyes, split lower lip, a row of small rings along one ear",
+  "expression": "sizing up, chin lowered",
+  "clothes": "Coral-and-white striped shirt hanging open over a white bandeau, tight brown breeches cut off at mid-thigh, brown belt with a rope coil, bare feet",
+  "weapon": "weighted leather cosh and pointed iron marlinspike",
+  "colours": [
+   "coral",
+   "white",
+   "brown"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Barracks guardsman who cuts and thrusts in steady drill with a long curved-bladed glaive",
+  "member": "the Prince's guard",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Even mid-brown skin, clean handsome face, strong chin, thin black moustache, short black hair under the helmet, dark brown eyes, muscular chest",
+  "expression": "disciplined, level gaze",
+  "clothes": "Gilded helmet with a tall saffron plume, knee-length saffron sarong, deep sea blue sash crossing his bare chest and tied at the waist, gilded sandals",
+  "weapon": "long glaive with a broad curved blade",
+  "colours": [
+   "saffron",
+   "gold",
+   "deep sea blue"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Grapnel hand who drags shields aside with a short grappling hook and cuts with a falchion",
+  "member": "ship crews",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Golden-tan skin, long-jawed face, high forehead, wavy dark blonde hair in a ponytail, grey-green eyes, a compass rose tattooed on one shoulder",
+  "expression": "keen, reckless glint",
+  "clothes": "Sleeveless sea teal shirt tied high under the chest, short sand-coloured canvas shorts, rust red belt, rope coiled across her body, bare midriff, bare feet",
+  "weapon": "short three-pronged grappling hook and broad falchion",
+  "colours": [
+   "sea teal",
+   "sand",
+   "rust red"
+  ]
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Hard-bitten boatswain who parries with a wooden belaying pin and answers with his cutlass",
   "member": "ship crews",
@@ -337,6 +439,40 @@
    "sea teal",
    "off-white",
    "rust"
+  ]
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "Vanguard guardsman who charges shieldless, swinging a two-handed gilded ball mace in wide arcs",
+  "member": "the Prince's guard",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Glossy near-black skin, wide jaw, shaved sides with a tall crest of tight black curls, flashing brown eyes, saffron handprint painted on his chest",
+  "expression": "bellowing war cry",
+  "clothes": "Short white loincloth, saffron sash with long flying ends, gilded shin guards over bare feet, bare chest and arms",
+  "weapon": "long two-handed mace with a gilded ball head",
+  "colours": [
+   "white",
+   "saffron",
+   "gold"
+  ]
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Whale-flenser who wades in slashing with a long-poled flensing blade made for splitting blubber",
+  "member": "reef hunters",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "thick",
+  "look": "Big-boned, oily dark tan skin, heavy arms and thighs, wide flat-cheeked face, long matted black hair, deep blue eyes, blue-inked chin",
+  "expression": "snarling, nose wrinkled",
+  "clothes": "Oiled dark brown hide breast band, short hide loincloth on a deep sea blue cord, bone-white whale tooth at her neck, bare midriff, bare feet",
+  "weapon": "long-poled flensing blade with a broad steel edge",
+  "colours": [
+   "dark brown",
+   "bone white",
+   "deep sea blue"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Kneeling palace sharpshooter who steadies a very long curved-stock flintlock on a forked rest",
+  "member": "the Prince's guard",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Smooth olive-brown skin, refined narrow face, arched brows, pointed black chin beard, long-lashed black eyes, a small gold stud in one nostril",
+  "expression": "still, breath held",
+  "clothes": "White turban with a gilt pin, open saffron vest on a bare slim chest, loose white trousers, dark brown shot pouch, bare feet",
+  "weapon": "very long curved-stock flintlock on a forked rest",
+  "colours": [
+   "white",
+   "saffron",
+   "dark wood brown"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Sail-burner who draws a heavy longbow slowly and lands one blazing pitch-soaked arrow at a time",
+  "member": "ship crews",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Dark copper skin, powerful shoulders, strong hooked nose, long black hair in a rope-bound tail, amber-brown eyes, pitch stains on her fingers",
+  "expression": "grim, sighting along the arrow",
+  "clothes": "One-shouldered coral top cut above the midriff, short charcoal breeches, long leather bracer, hip quiver of pitch-wrapped arrows, bare feet",
+  "weapon": "heavy longbow with one blazing pitch-soaked arrow",
+  "colours": [
+   "coral",
+   "charcoal",
+   "flame orange"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Huge spear-fisher who draws a man-high bow and shoots barbed arrows long as spears",
   "member": "reef hunters",
@@ -540,6 +710,40 @@
   "colours": [
    "saffron",
    "white",
+   "gold"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Boarding pistoleer who fires shot after shot, turning the barrels of her four-barrelled flintlock pistol",
+  "member": "ship crews",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Rich brown skin, round-cheeked bold face, full dark lips, loose shoulder-length black ringlets, dark eyes, tiny crossed pistols tattooed above one breast",
+  "expression": "brazen, one brow cocked",
+  "clothes": "Low white blouse slipping off one shoulder, wide deep sea blue sash, short blue-and-white striped skirt, brass powder flask at the hip, bare feet",
+  "weapon": "four-barrelled brass flintlock pistol",
+  "colours": [
+   "white",
+   "deep sea blue",
+   "brass"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Harbour patrol crossbowman who spans a light crossbow with his belt hook and shoots steadily",
+  "member": "the Prince's guard",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Weathered light brown skin, hollow cheeks, long straight nose, short greying black beard, crow's feet, dark green eyes, a notch in one ear",
+  "expression": "dry, watchful squint",
+  "clothes": "Flat wide-brimmed gilded helmet, open sea teal jacket on a bare chest, knee-length sand sarong, leather belt with an iron spanning hook, bare feet",
+  "weapon": "light wooden crossbow and short bolts",
+  "colours": [
+   "sea teal",
+   "sand",
    "gold"
   ]
  },
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Front-rank boarder who hurls short throwing hatchets from the two loaded belts across her hips",
+  "member": "ship crews",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "thick",
+  "look": "Tawny brown skin, sturdy hips and thighs, snub nose, heavy brows, black hair in many beaded braids, blue-grey eyes, scar across her chin",
+  "expression": "shouting, teeth clenched",
+  "clothes": "Saffron bandeau, ragged deep sea blue breeches ending above the knee, two crossed leather belts full of hatchets, bare feet",
+  "weapon": "short iron throwing hatchets, one in each hand",
+  "colours": [
+   "saffron",
+   "deep sea blue",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Sea-wall guard who whips fist-sized lead shot at attackers from a long two-handed staff-sling",
+  "member": "the Prince's guard",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bear",
+  "look": "Broad, dark brown skin, thick chest hair, heavy hairy belly over muscle, full curly black beard, short receding hair, light brown eyes",
+  "expression": "heaving, brows knotted",
+  "clothes": "Padded coral shoulder cape with a round brass sun clasp, short sand sarong, heavy leather shot bag at the hip, bare chest, bare feet",
+  "weapon": "long two-handed staff-sling and fist-sized lead shot",
+  "colours": [
+   "coral",
+   "sand",
+   "lead grey"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "The Prince's champion javelin thrower, who hurls gilded javelins from a quiver on his back",
   "member": "the Prince's guard",
@@ -745,6 +983,40 @@
    "saffron",
    "bamboo green",
    "charcoal"
+  ]
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Deck grenadier who braces a stubby flintlock hand mortar and drops bursting shells on everyone",
+  "member": "ship crews",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Sun-browned skin, broad muscled shoulders, wide mouth, short curly black hair shaved on one side, bright hazel eyes, powder burns on her jaw",
+  "expression": "braced, fierce concentration",
+  "clothes": "Open sleeveless brown leather jerkin over a sea teal bandeau, short sand breeches, bandolier of small round brass shells, bare feet",
+  "weapon": "stubby brass flintlock hand mortar and round shells",
+  "colours": [
+   "sea teal",
+   "leather brown",
+   "brass"
+  ]
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Harbour gate guard who sweeps the whole line with a fire lance spewing flame and shot",
+  "member": "the Prince's guard",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Huge, deep bronze skin wet with sweat, bull neck, thick black side whiskers, short brush-cut hair, fire-lit brown eyes, burn-speckled forearms",
+  "expression": "eyes narrowed against heat",
+  "clothes": "Broad gilded neck guard, wet dark hide apron over a bare torso, crimson sarong hitched to the knee, thick leather gloves, bare feet",
+  "weapon": "long bamboo-barrelled fire lance spewing flame and shot",
+  "colours": [
+   "crimson",
+   "gold",
+   "smoke black"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Stingray shaman who points a barbed staff, sending a ghostly ray to sting legs numb",
+  "member": "tide callers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "mature",
+  "look": "Sun-weathered dark brown skin, stern furrowed face, short white beard, cropped white hair, pale blue eyes, broad old chest, blue-spotted stingray tattooed across it",
+  "expression": "stern, unforgiving stare",
+  "clothes": "Short shoulder cape of blue-spotted sand-coloured ray skin, bare chest, deep sea blue sarong knotted at one hip, coral cord belt, bare feet",
+  "weapon": "staff tipped with stingray barbs, gliding ghostly blue stingray",
+  "colours": [
+   "deep sea blue",
+   "sand",
+   "coral"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Kelp-witch whose crooked staff sends living strands of kelp winding around enemy ankles and wrists",
+  "member": "tide callers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Cool brown skin, long thin face, high arched brows, very long lank green-black hair, glowing amber eyes, brown kelp leaves painted up her throat",
+  "expression": "slow, hypnotic stare",
+  "clothes": "Wrap of glossy kelp ribbons around the chest, short brown sarong, belt of amber beads, kelp strand around one calf, bare feet",
+  "weapon": "crooked driftwood staff trailing living kelp strands",
+  "colours": [
+   "kelp green",
+   "brown",
+   "amber"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Fog-caller who breathes cold sea mist from a long pipe, dulling eyes and slowing arms",
   "member": "tide callers",
@@ -949,6 +1255,40 @@
    "salt white",
    "pale coral",
    "sea teal"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Wave-caller who heaves up a wave-carved staff and brings a towering breaker down on everyone",
+  "member": "tide callers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Towering, warm dark brown skin, massive chest, wide nose, long wavy black hair, bare chin, sea-green glowing eyes, curling wave tattoos down both thighs",
+  "expression": "straining, commanding roar",
+  "clothes": "Long sea teal sarong slit at both thighs, foam-white sash over one shoulder, collar of small white shells, bare chest, bare feet",
+  "weapon": "thick dark wooden staff carved as a curling wave",
+  "colours": [
+   "sea teal",
+   "foam white",
+   "dark wood brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Waterspout-witch who whirls a humming bullroarer on its cord, spinning waterspouts through the enemy ranks",
+  "member": "tide callers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Tan-brown skin, broad cheekbones, dimpled chin, thick black hair twisted into three knots, pale blue eyes, grey spirals painted on her belly",
+  "expression": "giddy, head thrown back",
+  "clothes": "Storm-grey halter, coral hip wrap knotted at the side, belt of long pale blue cords flying out around her, bare feet",
+  "weapon": "carved wooden bullroarer whirling on a long cord",
+  "colours": [
+   "storm grey",
+   "coral",
+   "pale blue"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Tide-sworn swordsman who leads the charge with a sabre blade of hard, rushing seawater",
+  "member": "tide callers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Light brown skin, beautiful smooth face, straight black hair in a high tail, aqua eyes, thin blue line tattooed from lip to chin",
+  "expression": "poised, cutting glance",
+  "clothes": "Open white robe with wide sleeves over a bare slim chest, deep sea blue sash, short white trousers, aqua glass beads, bare feet",
+  "weapon": "shell-hilted sabre with a blade of rushing seawater",
+  "colours": [
+   "white",
+   "deep sea blue",
+   "aqua"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Reef-witch who hacks with a living fire-coral sword that sprouts burning barbs on every hit",
+  "member": "tide callers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Dark chestnut skin, wide strong face, full lips, thick red-brown hair in a side-swept mane, mustard-yellow eyes, red dots painted across her forehead",
+  "expression": "hot, hungry glare",
+  "clothes": "Breastplate of woven fire-red coral branches, sand sarong split at both thighs, mustard yellow cord belt, bare feet",
+  "weapon": "jagged living fire-coral sword with glowing barbs",
+  "colours": [
+   "fire coral red",
+   "sand",
+   "mustard yellow"
+  ]
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Dawn guard of the palace whose broad curved sword burns with golden sunfire",
   "member": "the Prince's guard",
@@ -1153,6 +1527,40 @@
    "saffron",
    "deep sea blue",
    "clay red"
+  ]
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Wreck-caller who hauls on a rusted anchor chain, dragging up drowned sailors of dark seawater",
+  "member": "tide callers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "musclegut",
+  "look": "Heavy, dull brown skin, big hard belly, sloping shoulders, long dripping black moustache, thin wet hair, ghostly green glowing eyes, rust-stained hands",
+  "expression": "gloomy, straining grimace",
+  "clothes": "Tattered grey sailcloth cloak, dark teal loincloth, thick rope belt with a rusty ship's ring, bare chest and belly, bare feet",
+  "weapon": "rusted anchor chain and drowned sailors of dark seawater",
+  "colours": [
+   "dark teal",
+   "rust brown",
+   "ghostly green"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Storm-bird caller who lifts a feathered wand and sends down a great albatross of thundercloud",
+  "member": "tide callers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Deep cocoa-dark skin, long neck, fine-boned face, short feathery black hair, bright yellow eyes, a white band painted from ear to ear",
+  "expression": "rapt, gazing upward",
+  "clothes": "White feather shoulder cape, clinging deep sea blue wrap dress slit high on one side, lightning yellow cord at the waist, bare feet",
+  "weapon": "white-feathered wand and a great thundercloud albatross",
+  "colours": [
+   "white",
+   "deep sea blue",
+   "lightning yellow"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Barracks sun-priestess who swings a gilded censer, its glowing smoke wrapping the guards in warm shields",
+  "member": "the Prince's guard",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Glowing amber-brown skin, soft full face, rounded nose, wavy black hair parted in the middle, warm golden-brown eyes, gold disc painted on her brow",
+  "expression": "grave, protective gaze",
+  "clothes": "Saffron backless gown slit to the thigh, broad gilded girdle, sheer white veil over her hair, gold armlets, bare feet",
+  "weapon": "gilded censer on chains pouring glowing golden smoke",
+  "colours": [
+   "saffron",
+   "gold",
+   "white"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Fleet blesser who sounds a great conch horn, ringing his crewmates with shields of sea spray",
+  "member": "tide callers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bear",
+  "look": "Burly, ruddy tan skin, hairy chest and belly, wide friendly-boned face, short thick auburn beard, wavy hair to the jaw, teal eyes",
+  "expression": "cheeks full, eyes resolute",
+  "clothes": "Coral drape over one shoulder, long white sarong, strings of small shells across his bare hairy chest, sea teal wrist cords, bare feet",
+  "weapon": "great spiral conch horn blowing glowing sea spray",
+  "colours": [
+   "coral",
+   "white",
+   "sea teal"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Royal pearl diver who casts glowing pearl nets that settle over his allies as armour",
   "member": "reef hunters",
@@ -1357,6 +1799,40 @@
    "sea teal",
    "flame blue",
    "driftwood grey"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Noon-sun shaman who aims a bronze-framed burning lens and brands foes with smoking sun marks",
+  "member": "tide callers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Sun-darkened red-brown skin, muscled chest, hard square face, short straw-bleached hair, burnt-orange eyes, orange rays painted outward from his navel",
+  "expression": "pitiless, blazing glare",
+  "clothes": "Sunray headdress of straw-yellow palm fibre, short burnt orange sarong, plaited palm-fibre belt with a bronze disc, bare chest, bare feet",
+  "weapon": "large bronze-framed burning lens casting a white-hot beam",
+  "colours": [
+   "burnt orange",
+   "bronze",
+   "straw yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Wreck-witch who sends cursed ship's nails flying, and they glow red-hot wherever they stick",
+  "member": "tide callers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "thick",
+  "look": "Pale brown skin, heavy hips, broad mature face, deep-set black eyes, frizzy rust-red hair to her shoulders, black-painted lips, rust-stained fingertips",
+  "expression": "bitter, curled lip",
+  "clothes": "Fringed rust-red shawl over her shoulders, black bandeau, long black skirt strung with iron nails and slit up one thigh, bare feet",
+  "weapon": "floating iron ship's nails glowing red-hot",
+  "colours": [
+   "rust red",
+   "black",
+   "ember orange"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Guard boar-handler who drives a huge curl-tusked island boar into the enemy with a goad",
+  "member": "the Prince's guard",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Dark golden-brown skin, strong wiry build, short blunt nose, black hair in a thick crown braid, brown eyes, jagged tusk scar across one thigh",
+  "expression": "barking an order",
+  "clothes": "Gilded shoulder guard on a leather strap, sea teal bandeau, short teal kilt with a bristly boar-hide front panel, bare feet",
+  "weapon": "iron-tipped goad and a huge curl-tusked brown boar",
+  "colours": [
+   "sea teal",
+   "gold",
+   "boar brown"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Reef snake-keeper who sends a giant banded sea snake striking from around his forked pole",
+  "member": "reef hunters",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Blue-black skin, sinewy frame, long narrow shaved head, thin lips, pale brown eyes, black bands tattooed around his neck and thighs",
+  "expression": "unblinking, tongue on lip",
+  "clothes": "Loincloth of black-banded pale blue snakeskin, thick woven sand-coloured gauntlets to the elbow, sand cord belt, bare chest, bare feet",
+  "weapon": "forked pole and a giant pale-blue banded sea snake",
+  "colours": [
+   "pale blue",
+   "black",
+   "sand"
+  ]
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Keeper of the palace menagerie who sends a black panther springing from its gilded chain",
   "member": "the Prince's guard",
@@ -1561,6 +2071,40 @@
    "deep sea blue",
    "rope brown",
    "off-white"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Unarmed inner-court guard who twists weapons away, answers with high kicks, and breathes pain off",
+  "member": "the Prince's guard",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Warm cinnamon skin, long strong legs, neat heart-shaped face, sleek black hair in one coiled bun, slanting dark eyes, white dots across her cheekbones",
+  "expression": "serene, slightly lowered lids",
+  "clothes": "High-collared backless saffron halter, white sarong split at both hips, wide gold cuffs on wrists and ankles, bare feet",
+  "weapon": "bare hands and high-kicking bare feet",
+  "colours": [
+   "saffron",
+   "white",
+   "gold"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Deck wrestler who headbutts, grabs and slams foes, then shakes off his hurts with a roar",
+  "member": "ship crews",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Enormous, sandy-tan skin, thick neck, swollen ears, scarred forehead, short black mohawk, heavy stubble, dark blue eyes, kraken tattoo around one thigh",
+  "expression": "roaring, forehead lowered",
+  "clothes": "Tight sea teal wrestling loincloth, thick coral rope tied around the waist, sand-coloured cloth wraps on both knees, bare chest, bare feet",
+  "weapon": "bare grappling hands and scarred forehead",
+  "colours": [
+   "sea teal",
+   "coral",
+   "sand"
   ]
  },
  {

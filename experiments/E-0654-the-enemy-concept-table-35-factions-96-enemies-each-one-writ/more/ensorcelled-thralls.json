@@ -1,0 +1,1000 @@
+{
+ "plan": [
+  {
+   "id": "guardian-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Spellbound phalanx soldier, held rigid by his collar, blocking with a great round bronze shield",
+   "wears": "Bronze collar, crossed leather harness, wine loincloth, greaves",
+   "colours": [
+    "bronze",
+    "wine",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Entranced dragonkin vault warden, tail braced, who holds her kite shield and swings a warhammer",
+   "wears": "Steel collar, chain harness, scale bandeau, hip plates",
+   "colours": [
+    "steel",
+    "violet",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Spellbound headsman, head lolling, whose thread-hauled arms raise and drop a huge executioner's axe",
+   "wears": "Leather half-hood, spiked collar, chest straps, black breeches",
+   "colours": [
+    "black",
+    "wine",
+    "steel"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Sleepwalking palace guardswoman dragging a two-handed iron mace, then swinging it in one crushing arc",
+   "wears": "Gold collar, wine strap harness, slit cream trousers",
+   "colours": [
+    "wine",
+    "gold",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "Spellbound sea-raider, blank eyes streaming mist, who fights with bearded axe and round wooden shield",
+   "wears": "Iron collar, rawhide chest harness, fur-edged grey kilt",
+   "colours": [
+    "dark grey",
+    "steel",
+    "rust red"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Spellbound elven warden, steered by threads of light, thrusting and sweeping with a leaf-bladed spear",
+   "wears": "Leaf green leather harness, silver collar, slit loincloth",
+   "colours": [
+    "leaf green",
+    "silver",
+    "violet"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Spellbound orc raider, runes blazing on his skin, hacking mindlessly with two notched hand axes",
+   "wears": "Studded collar, snapped chains, torn hide loincloth",
+   "colours": [
+    "dark grey",
+    "violet",
+    "bone white"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Spellbound catfolk pit fighter, eyes spinning, who leaps and rips with steel-clawed gauntlets",
+   "wears": "Wine strap bikini, belled collar, thigh straps",
+   "colours": [
+    "wine",
+    "steel",
+    "tawny orange"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Entranced southern archer who sits, braces his giant bow with both feet, and looses spear-long arrows",
+   "wears": "Leather blindfold, rawhide harness, short cream wrap",
+   "colours": [
+    "faded cream",
+    "ochre",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Spellbound matchlock soldier, frozen upright, firing a heavy long-barrelled gun from its forked rest",
+   "wears": "Lacquered collar, violet rope harness, short grey trousers",
+   "colours": [
+    "violet",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Spellbound pistoleer whose jerking arms draw and fire flintlock after flintlock from his chest harness",
+   "wears": "Pistol-hung chest harness, steel collar, grey breeches, tall boots",
+   "colours": [
+    "dark grey",
+    "brass",
+    "wine"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Spellbound orc raider-archer, head thrown back, who shoots rapid arrows from a short horn bow",
+   "wears": "Rawhide bandeau, chained collar, hide skirt, quiver",
+   "colours": [
+    "tan",
+    "bone white",
+    "dark red"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Spellbound leopard-headed skirmisher who lopes forward, slack-jawed, hurling barbed javelins behind a small hide shield",
+   "wears": "Iron collar, crossed javelin straps, wine loincloth",
+   "colours": [
+    "golden tan",
+    "black",
+    "wine"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "enemy": "Spellbound shieldmaiden, runes crawling up her throwing arm, who hurls short iron axes in pairs",
+   "wears": "Mail bandeau, wolf-grey fur kilt, collar, axe belt",
+   "colours": [
+    "steel",
+    "wolf grey",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Spellbound shadow agent who drifts forward, breaking clay pots of choking poison smoke among enemies",
+   "wears": "Lowered black mask, collar, pouch harness, slit trousers",
+   "colours": [
+    "black",
+    "sickly green",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Spellbound siege sapper, eyes burning blankly, who slings pots of flaming pitch with a staff sling",
+   "wears": "Scorched leather corset, iron collar, breeches cut short",
+   "colours": [
+    "soot brown",
+    "flame orange",
+    "steel"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "Spellbound elven court sorcerer whose lead-weighted staff turns enemies' limbs heavy as stone",
+   "wears": "Silver collar, body chains, open slate robe",
+   "colours": [
+    "slate grey",
+    "silver",
+    "dull violet"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "slender",
+   "enemy": "Spellbound rune-caller, muttering without pause, whose floating rune stones freeze enemies' feet in place",
+   "wears": "Leather eye-band, rawhide harness, slit cream skirt",
+   "colours": [
+    "faded cream",
+    "ice blue",
+    "grey"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Spellbound dragonkin earth mage whose iron staff, slammed down, drives stone spikes up beneath everyone",
+   "wears": "Heavy iron collar, chain harness, split ochre robe skirt",
+   "colours": [
+    "ochre",
+    "iron grey",
+    "violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Spellbound wind sorceress, floating limply, whose great iron war fan sends cutting gales over everyone",
+   "wears": "Jade silk rope harness, collar, slit silk skirt",
+   "colours": [
+    "jade",
+    "faded cream",
+    "steel"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "Spellbound storm priest who points an iron rod and drives one great lightning bolt through it",
+   "wears": "Copper collar, leather harness, storm-blue kilt, cuffs",
+   "colours": [
+    "storm blue",
+    "copper",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Spellbound battle mage whose collar's glow runs down her arm into one searing wand beam",
+   "wears": "Pointed hood, violet strap corset, collar, thigh boots",
+   "colours": [
+    "violet",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "summoner-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Spellbound conjurer, chained to his open grimoire, whose droning voice calls up a horned shadow demon",
+   "wears": "Collar chained to book, open black robe, wine sash",
+   "colours": [
+    "black",
+    "wine",
+    "old gold"
+   ]
+  },
+  {
+   "id": "summoner-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Spellbound wolfkin spirit-caller, head thrown back, whose long bone horn summons a charging ghost elk",
+   "wears": "Bone-hung collar, rawhide harness, russet fur bandeau, fur loincloth",
+   "colours": [
+    "russet",
+    "bone white",
+    "pale teal"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "enemy": "Spellbound war chaplain, eyes rolled skyward, whose glowing battle standard shields the thralls beneath it",
+   "wears": "Steel collar, cream priest's stole, chest harness, wine breeches",
+   "colours": [
+    "faded cream",
+    "wine",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Spellbound elven moon priestess who casts healing light over fellow thralls from a silver water bowl",
+   "wears": "Moon-white veil, silver collar, chain harness, sheer skirt",
+   "colours": [
+    "moon white",
+    "silver",
+    "lilac"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Spellbound orc war shaman who holds up a horned skull spitting green fire that clings and curses",
+   "wears": "Tooth-hung collar, chain-looped cuffs, bone-plated belt, long brown loincloth",
+   "colours": [
+    "poison green",
+    "bone white",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Spellbound dragonkin ash priestess whose cupped hands pour out cursed embers that burn on enemies' skin",
+   "wears": "Charcoal leather harness, iron collar, split red skirt",
+   "colours": [
+    "charcoal",
+    "ember red",
+    "pale ash"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Spellbound wolf-headed hawk-master whose thread-jerked arm launches a huge blank-eyed eagle at his foes",
+   "wears": "Long falconer's glove, collar, feather-hung harness, laced leather trousers",
+   "colours": [
+    "dark grey",
+    "tawny brown",
+    "violet"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Spellbound huntress chained by the collar to two entranced leopards that pounce where she stares",
+   "wears": "Gold collar, dark leather harness, short cream wrap",
+   "colours": [
+    "gold",
+    "dark brown",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "monk-normal-c",
+   "member": "spellbound thrall",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Spellbound bare-knuckle prizefighter, dead on his feet, who punches on while glowing bruises close",
+   "wears": "Thick leather collar, belly harness, tight cream knee breeches",
+   "colours": [
+    "faded cream",
+    "brown",
+    "wine"
+   ]
+  },
+  {
+   "id": "monk-normal-d",
+   "member": "spellbound thrall",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Spellbound temple nun, shaven-headed and blindfolded, whose glowing open palms strike fast and heal her",
+   "wears": "Grey blindfold, prayer-bead collar, cord harness, loose grey trousers",
+   "colours": [
+    "ash grey",
+    "saffron",
+    "violet"
+   ]
+  }
+ ],
+ "read": 1,
+ "rows": [
+  {
+   "id": "guardian-normal-c",
+   "who": "Spellbound phalanx soldier, held rigid by his collar, blocking with a great round bronze shield",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "look": "Huge clean-shaven brown man, tight black curls, chin wrenched high by his floating collar, flat bronze light filling both wide eyes",
+   "expression": "rigid, staring over everyone",
+   "clothes": "Heavy bronze collar, dark grey leather harness crossed over his bare chest, short pleated wine loincloth, bronze greaves, sandals",
+   "weapon": "Great round bronze shield and a short thrusting spear",
+   "colours": [
+    "bronze",
+    "wine",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "who": "Entranced dragonkin vault warden, tail braced, who holds her kite shield and swings a warhammer",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "look": "Broad fair-skinned woman, copper bob, two matching steel-grey dragon horns, thick grey-scaled tail, violet light pulsing between her scales, pupils drifting apart",
+   "expression": "dull, lips hanging apart",
+   "clothes": "Locked steel collar, steel chain harness over a faded cream scale bandeau, steel hip plates over cream leather briefs, plated boots",
+   "weapon": "Tall steel kite shield and a one-handed warhammer",
+   "colours": [
+    "steel",
+    "violet",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-c",
+   "who": "Spellbound two-handed swordsman, head lolling, whose thread-hauled arms raise and drop a man-tall wavy-bladed sword",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "look": "Massive tanned man, short sandy hair, broken nose, head rolling on one shoulder, wine-red light-threads hauling both wrists, red glow filling his eyes",
+   "expression": "loose-lipped, blind stare",
+   "clothes": "Locked steel collar, wide wine leather harness on his bare chest, one puffed cream sleeve, slashed wine and cream breeches, heavy boots",
+   "weapon": "Man-tall two-handed sword with a wavy blade",
+   "colours": [
+    "wine",
+    "faded cream",
+    "steel"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "who": "Sleepwalking palace guardswoman dragging a two-handed iron mace, then swinging it in one crushing arc",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "look": "Tall curvy dark-brown woman, high bun of thin braids, leaning backward as she walks, golden smoke seeping from under closed eyelids",
+   "expression": "deep asleep, brow smooth",
+   "clothes": "Broad gold collar, wine leather strap harness over a wine bandeau, faded cream trousers slit from hip to ankle, gold cuffs, pointed slippers",
+   "weapon": "Two-handed iron mace with a heavy ribbed head",
+   "colours": [
+    "wine",
+    "gold",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "who": "Spellbound sea-raider, blank eyes streaming mist, who fights with bearded axe and round wooden shield",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "look": "Brawny fair man, long rust-red hair, short braided beard, torso swaying as if on a deck, grey mist streaming from blank white eyes",
+   "expression": "vacant, salt-cracked lips open",
+   "clothes": "Iron collar with a short broken chain, rawhide harness over his bare chest, fur-edged dark grey kilt, iron wrist cuffs, hide boots",
+   "weapon": "Bearded axe and round rust-red wooden shield",
+   "colours": [
+    "dark grey",
+    "steel",
+    "rust red"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "who": "Spellbound elven warden, steered by threads of light, thrusting and sweeping with a leaf-bladed spear",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "look": "Slender light-brown elf, pointed ears, cropped ash-brown hair, violet threads steering shoulders and knees, glowing leaf-shaped marks drifting across her stomach, pupils hugely wide",
+   "expression": "blank as a doll",
+   "clothes": "Leaf green leather harness over a narrow green breast band, slim silver collar, slit green loincloth, silver ankle cuffs, bare feet",
+   "weapon": "Long spear with a leaf-shaped silver blade",
+   "colours": [
+    "leaf green",
+    "silver",
+    "violet"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "who": "Spellbound orc raider, runes blazing on his skin, hacking mindlessly with two notched hand axes",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "look": "Muscular dark green orc, wild bone-white mane, long tusks, violet runes blazing across chest and thighs, eyes rolling in different directions",
+   "expression": "mad, mindless bellow",
+   "clothes": "Studded dark grey leather collar, snapped chains swinging from iron wrist cuffs, torn dark grey hide loincloth, bone-buckled belt, bare feet",
+   "weapon": "Two notched iron hand axes",
+   "colours": [
+    "dark grey",
+    "violet",
+    "bone white"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "who": "Spellbound mountain bandit, yanked about by her glowing collar, swinging a long spiked iron club wildly",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "look": "Curvy golden-skinned woman, wild black hair flying, scarred thigh, collar yanking her forward off her feet, plum whirlpools of light spinning in her eyes",
+   "expression": "wild, wordless shriek",
+   "clothes": "Plum leather collar, black strap harness over a tight plum chest wrap, black loincloth on a rope belt, black shin wraps, bare feet",
+   "weapon": "Long two-handed iron club covered in spikes",
+   "colours": [
+    "plum",
+    "black",
+    "steel"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "who": "Entranced southern archer who sits, braces his giant bow with both feet, and looses spear-long arrows",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "look": "Long-limbed black-skinned man, short locs, neck stretched stiffly toward his target, two ochre discs of light burning through his blindfold",
+   "expression": "still, mouth fallen open",
+   "clothes": "Dark grey leather blindfold, rawhide harness across his bare chest, rawhide collar with a trailing leash, short faded cream wrap, bare feet",
+   "weapon": "Giant ochre-painted bow with spear-long arrows",
+   "colours": [
+    "faded cream",
+    "ochre",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "who": "Spellbound matchlock soldier, frozen upright, firing a heavy long-barrelled gun from its forked rest",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "look": "Slim ivory-skinned woman, low black ponytail, spine locked straight, ring of violet script turning round her throat, violet sparks dripping from unblinking eyes",
+   "expression": "stiff, waxen, unblinking",
+   "clothes": "Black lacquered collar, violet rope harness over a black breast wrap, short dark grey trousers, brass powder flasks at her belt, black shin guards",
+   "weapon": "Heavy long-barrelled matchlock gun on a forked rest",
+   "colours": [
+    "violet",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "who": "Spellbound pistoleer whose jerking arms draw and fire flintlock after flintlock from his chest harness",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "look": "Muscular tanned man, dark blond hair tied back, scarred chin, elbows jerked outward by wine-red light-threads, wine-red smoke trickling from his nostrils",
+   "expression": "cross-eyed, stunned stare",
+   "clothes": "Steel collar, dark grey leather harness hung with pistols over his bare chest, wine sash, tight grey breeches, tall black boots",
+   "weapon": "Brass-mounted flintlock pistols, one in each hand",
+   "colours": [
+    "dark grey",
+    "brass",
+    "wine"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "who": "Spellbound orc raider-archer, head thrown back, who shoots rapid arrows from a short horn bow",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "look": "Curvy sage-green orc, small tusks, dark red mohawk, head thrown back, dark red light racing down her arm veins into glowing fingertips",
+   "expression": "gazing up at nothing",
+   "clothes": "Tan rawhide bandeau, iron collar chained to her belt, short tan hide skirt, dark red hip quiver, bone-ringed armbands, hide ankle boots",
+   "weapon": "Short curved horn bow with bone-tipped arrows",
+   "colours": [
+    "tan",
+    "bone white",
+    "dark red"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "who": "Spellbound dragonkin wall guard who stomps forward in a daze, hurling fist-sized spiked iron balls",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "look": "Muscular bronze-scaled man, long dragon's head, two matching swept-back dragon horns, thick tail dragging, violet runes sliding down his throwing arm, clouded violet eyes",
+   "expression": "jaws ajar, tongue hanging",
+   "clothes": "Riveted iron collar, one spiked iron shoulder plate strapped over his bare scaled chest, dark grey leather kilt, iron cuffs, bare clawed feet",
+   "weapon": "Spiked iron balls from a chain-mesh hip sack",
+   "colours": [
+    "bronze",
+    "iron grey",
+    "violet"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "who": "Spellbound foot soldier who marches stiffly forward, hurling lead-weighted war darts racked inside her shield",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "look": "Curvy olive-skinned woman, short chestnut hair, chin jerked high, white light beating like a pulse from her collar down her throwing arm, eyes rolled upward",
+   "expression": "wooden, lips hanging open",
+   "clothes": "Open-faced steel helmet, steel collar, slate blue leather corset with buckled shoulder straps, short strip-leather skirt, faded cream thigh wraps, marching sandals",
+   "weapon": "Lead-weighted, finned war darts and an oval slate-blue shield",
+   "colours": [
+    "slate blue",
+    "steel",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "who": "Spellbound shadow agent who glides forward, breaking clay pots of choking poison smoke among his enemies",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "look": "Slender pale man, ragged shoulder-length black hair, gliding with toes barely touching, sickly green smoke pouring from his eye sockets, green-lit fingertips",
+   "expression": "hollow, breathless calm",
+   "clothes": "Black iron half-mask locked over nose and mouth, dark grey leather collar, black pouch harness on his bare chest, slit black trousers, split-toed shoes",
+   "weapon": "Small round clay pots leaking green smoke",
+   "colours": [
+    "black",
+    "sickly green",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "who": "Spellbound plague doctor who shuffles forward, smashing bottles of blistering yellow vapour among her enemies",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "look": "Thick-hipped pale woman, lank dark brown hair, swaying on her heels, yellow vapour spilling from her mouth, glowing yellow veins branching around empty eyes",
+   "expression": "feverish, mouth hanging open",
+   "clothes": "Black beaked mask pushed up on her forehead, brass-ringed black collar, black leather corset, bottle-hung harness, black briefs, long gloves, thigh boots",
+   "weapon": "Round glass bottles of glowing yellow vapour",
+   "colours": [
+    "black",
+    "mustard yellow",
+    "brass"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "who": "Spellbound elven court sorcerer whose lead-weighted staff turns enemies' limbs heavy as stone",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "look": "Tall mature elf, pointed ears, swept-back iron-grey hair, lined handsome face, dull violet glow veining his arms like marble, shoulders dragged low",
+   "expression": "leaden, eyelids sinking",
+   "clothes": "Wide silver collar, silver body chains across his bare chest, open slate grey robe, dull violet loincloth, silver cuffs, grey slippers",
+   "weapon": "Tall staff hung with heavy lead weights",
+   "colours": [
+    "slate grey",
+    "silver",
+    "dull violet"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "who": "Spellbound knot witch whose twitching fingers tighten glowing cords, binding enemies' arms and legs from afar",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "slender",
+   "look": "Slender pale woman, long dark-blonde hair in many thin braids, wine-red knots of light tightening across her skin, fingers twitching alone, pupils swallowed by red",
+   "expression": "vacant, lips barely moving",
+   "clothes": "Ragged charcoal hooded shawl, wine rope collar, knotted wine rope harness over a faded cream breast wrap, slit charcoal skirt, rope anklets, bare feet",
+   "weapon": "Long knotted cord glowing wine-red, stretched between her hands",
+   "colours": [
+    "wine",
+    "charcoal",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "who": "Spellbound dragonkin earth mage whose iron staff strikes the ground, driving stone spikes up beneath everyone",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "look": "Powerful ochre-scaled man, blunt-snouted dragon's head, two matching thick dragon horns, heavy tail, violet light splitting his scales like dry earth, blank violet eyes",
+   "expression": "stony, jaw sagging",
+   "clothes": "Heavy iron collar, iron chain harness across his bare scaled chest, ochre robe skirt split at both sides, iron cuffs, bare clawed feet",
+   "weapon": "Thick iron staff that raises jagged stone spikes",
+   "colours": [
+    "ochre",
+    "iron grey",
+    "violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "who": "Spellbound star sorceress, floating limply, whose spinning brass star-sphere rains burning stars on everyone",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "look": "Full-figured light-skinned woman floating limp, arms trailing, long blue-black hair drifting upward, glowing constellations joined by fine lines across her skin, star-filled eyes",
+   "expression": "awestruck, gazing through everything",
+   "clothes": "Brass collar, fine brass chain harness over a midnight blue silk halter, midnight blue skirt slit to both hips, brass cuffs, bare feet",
+   "weapon": "Floating brass star-sphere of spinning rings, raining violet stars",
+   "colours": [
+    "midnight blue",
+    "brass",
+    "violet"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "who": "Spellbound storm priest who points an iron rod and drives one great lightning bolt through it",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "look": "Broad-shouldered fair man, short silver-blond hair standing on end, thick beard, branching blue lightning flickering beneath his chest skin, eyes flashing white",
+   "expression": "thunderstruck, teeth parted",
+   "clothes": "Copper collar, dark grey leather harness with copper rings on his bare chest, storm-blue wool kilt, copper cuffs, laced leather boots",
+   "weapon": "Long iron rod carrying one great lightning bolt",
+   "colours": [
+    "storm blue",
+    "copper",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "who": "Spellbound battle mage whose collar feeds its glow through her arm into one searing wand beam",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "look": "Lush rosy-skinned woman, honey-blonde waves, violet light flowing from collar into one stiffly lifted arm, the other dangling dead, violet rings pulsing in her eyes",
+   "expression": "adoring, utterly emptied",
+   "clothes": "Pointed black hood, violet strap corset with silver buckles, glowing silver collar, black briefs, long black gloves, black thigh boots",
+   "weapon": "Silver battle wand firing one violet beam",
+   "colours": [
+    "violet",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "summoner-normal-c",
+   "who": "Spellbound conjurer whose floating crystal orb lets out two headless phantom knights to fight for him",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "look": "Mature broad-chested fair man, silver-grey hair, trimmed beard, neck craned toward his orb, misty blue light streaming from his eyes into the crystal",
+   "expression": "mesmerised, jaw slowly dropping",
+   "clothes": "Silver collar, plum leather harness on his bare chest, long plum mage's coat hanging off both elbows, dark trousers, silver wrist cuffs, boots",
+   "weapon": "Floating crystal orb and two headless, collared phantom knights",
+   "colours": [
+    "plum",
+    "silver",
+    "misty blue"
+   ]
+  },
+  {
+   "id": "summoner-normal-d",
+   "who": "Spellbound wolfkin spirit-caller, head thrown back, whose long bone horn summons a charging ghost elk",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "look": "Long-legged tanned woman, russet wolf ears and bushy tail, long tangled russet hair, head thrown back, pale teal mist flooding from her eyes",
+   "expression": "enraptured, cheeks hollowed",
+   "clothes": "Rawhide collar with a carved bone ring, rawhide harness over a russet fur bandeau, russet fur loincloth, leather wrist cuffs, bare feet",
+   "weapon": "Long curved bone horn and a pale teal ghost elk",
+   "colours": [
+    "russet",
+    "bone white",
+    "pale teal"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "who": "Spellbound war chaplain, eyes rolled skyward, whose glowing battle standard shields the thralls beneath it",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "look": "Big hairy fair man, greying brown curls, bushy moustache, eyes rolled skyward, crooked halo of golden script hovering above his tipped-back head",
+   "expression": "rapt, wordless prayer",
+   "clothes": "Steel collar, faded cream priest's stole over a wine leather harness on his bare chest, wine breeches, gold-buckled belt, plain boots",
+   "weapon": "Tall battle standard with a glowing gold sun",
+   "colours": [
+    "faded cream",
+    "wine",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "who": "Spellbound elven war enchantress whose crystal sceptre sets sharpening runes blazing on fellow thralls' weapons",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "look": "Slender deep-tan elf, pointed ears, sleek dark plum hair, sceptre arm raised by a rose light-thread, rose runes orbiting her waist, eyes glowing solid rose",
+   "expression": "adoring, breathless, empty",
+   "clothes": "High charcoal leather collar with a hanging leash, charcoal strap corset with silver rings, sheer rose half-skirt over charcoal briefs, silver cuffs, thigh boots",
+   "weapon": "Long silver sceptre topped with a glowing rose crystal",
+   "colours": [
+    "charcoal",
+    "rose",
+    "silver"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "who": "Spellbound orc war shaman whose horned skull spits green fire that clings and curses",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "look": "Heavy-bellied moss-green orc, one broken tusk, grey beard in bone beads, green handprint of light glowing on his chest, green vapour boiling from his mouth",
+   "expression": "bug-eyed, drooling trance",
+   "clothes": "Wide leather collar studded with teeth, chain loops joining both iron cuffs to it, bone-plated belt, shaggy dark brown fur kilt, bare feet",
+   "weapon": "Horned beast skull spitting green fire",
+   "colours": [
+    "poison green",
+    "bone white",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "who": "Spellbound dragonkin ash priestess whose cupped hands pour out cursed embers that burn on enemies' skin",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "look": "Slender olive-skinned woman, straight ash-white hair, two matching charcoal dragon horns, slim charcoal-scaled tail, glowing embers drifting beneath her skin, smouldering red eyes",
+   "expression": "burnt-out, lips parted",
+   "clothes": "Sleeveless charcoal priestess's tabard, open at the sides, belted with iron chain, black iron collar, ember red underskirt, iron ankle cuffs, bare feet",
+   "weapon": "Glowing cursed embers poured from cupped hands",
+   "colours": [
+    "charcoal",
+    "ember red",
+    "pale ash"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "who": "Spellbound wolf-headed hawk-master whose thread-jerked arm launches a huge blank-eyed eagle at his foes",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "look": "Muscular dark grey wolf-headed man, pale muzzle, gloved arm jerked high by violet threads, head cocked sideways like a bird's, eyes glowing violet",
+   "expression": "glassy, ears drooping",
+   "clothes": "Long tawny falconer's glove, dark grey leather collar, crossed grey leather harness over his furred chest, laced tawny leather trousers, bare paws",
+   "weapon": "Huge tawny eagle wearing a violet glowing collar",
+   "colours": [
+    "dark grey",
+    "tawny brown",
+    "violet"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "who": "Spellbound huntress chained by the collar to two entranced leopards that pounce where she stares",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "look": "Athletic ebony-skinned woman, short coiled hair with gold rings, crouched on her toes, glowing golden leopard spots spreading over her shoulders, burning golden eyes",
+   "expression": "fixed, soulless stare",
+   "clothes": "Broad gold collar with two chains, dark brown leather halter with crossed front laces, short faded cream wrap, gold armbands, bare feet",
+   "weapon": "Two gold-collared leopards on chains",
+   "colours": [
+    "gold",
+    "dark brown",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "monk-normal-c",
+   "who": "Spellbound tiger-headed claw-fighter who springs and rakes bare-handed while his glowing stripes close his wounds",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "look": "Muscular orange-furred tiger-man, notched ear, cream chest, black stripes lighting up amber one after another, head hanging sideways over raised claws, pupils drifting apart",
+   "expression": "muzzle slack, tongue hanging out",
+   "clothes": "Black leather collar with a snapped leash, black strap harness crossed over his bare furred chest, short faded cream loincloth, black forearm wraps, bare paws",
+   "weapon": "Bare hands with long hooked claws",
+   "colours": [
+    "tiger orange",
+    "black",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "monk-normal-d",
+   "who": "Spellbound temple nun, shaven-headed and blindfolded, whose glowing open palms strike fast and heal her",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "look": "Slender golden-skinned woman, smooth shaven head, saffron lotus sign shining through her blindfold, violet light circling her wrists, body tilted weightlessly on one foot",
+   "expression": "serene, completely absent",
+   "clothes": "Ash grey blindfold, collar of large wooden prayer beads, saffron temple sash wound round her chest and one shoulder, violet cord belt, loose grey trousers, bare feet",
+   "weapon": "Open bare palms glowing saffron",
+   "colours": [
+    "ash grey",
+    "saffron",
+    "violet"
+   ]
+  }
+ ],
+ "done": 1
+}

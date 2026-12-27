@@ -26,6 +26,32 @@
   "grip": "right hand"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Adult fae knight woman, voluptuous, with broad ivy-green butterfly wings, waist-long loose auburn waves, a round living bramble shield and a bronze war axe.",
+  "idle": "She feeds a curling shoot of her bramble shield along her axe blade, patient and daring.",
+  "hurt": "She skids backward behind her bramble shield, torn shoots flying off it, teeth gritted.",
+  "torn": "one side of the hip-skirt, one bronze greave, the breastplate's ivy-leaf edge",
+  "debuffed": "She sags wearily behind her brown, leafless bramble shield, wings drooping, axe head resting on the ground.",
+  "cry": "She thrusts her shield high as its brambles burst into long thorny shoots and flowers, shouting fiercely.",
+  "windup": "She leans far back to the left, bronze axe raised high behind her head, glowering.",
+  "attack": "She chops the bronze axe down to the right at full reach, her whole body thrown behind it.",
+  "defeated": "She lies curled up asleep beneath her overgrown bramble shield, its shoots wrapped all around her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Waist-high adult redcap, a wide, burly old man with a swollen potato nose, huge black eyebrows, drooping blood-red cap and a blue shield taller than himself.",
+  "idle": "He scrubs a dent in his huge standing shield with spit and his sleeve, glaring suspiciously sideways.",
+  "hurt": "He tumbles backward, boots in the air, his oversized breastplate sliding up over his ears.",
+  "torn": "one bronze-toed boot, a breeches leg ripped away, the breastplate's side strap",
+  "debuffed": "He totters under the weight of his tipping shield, his red cap slipped down over his eyes.",
+  "cry": "He stands on top of his upright shield, shaking his boar spear and bellowing stubbornly.",
+  "windup": "He squats low to the left behind his tall shield, boar spear drawn back upright, scowling.",
+  "attack": "He springs up past his shield, jabbing the boar spear steeply up to the right, roaring.",
+  "defeated": "He lies curled up inside his big breastplate, only his red cap and boots poking out, sulking.",
+  "grip": "right hand"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Adult satyr man, burly and hairy-chested, with silver-grey goat legs, thick low-swept horns, a heavy moustache, a great round barrel-lid shield and a short bronze cudgel.",
   "idle": "He leans on his upright barrel lid, picking his ear with one finger, staring flatly ahead.",
@@ -104,6 +130,32 @@
   "grip": "both hands"
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Adult fae scout man, slender, with brown butterfly wings shaped like dead leaves, messy dark-blond hair, a leather half-mask and two curved horn knives.",
+  "idle": "He lurks wrapped in his dead-leaf wings, one curved knife peeking out, watching hungrily.",
+  "hurt": "He spins away from the blow, the edges of his leaf wings crumbling to pieces, wincing.",
+  "torn": "the jerkin ripped off one shoulder, the leather half-mask, one breeches leg",
+  "debuffed": "He hunches shivering, hugging himself, his leaf wings curled up and full of holes.",
+  "cry": "He throws his leaf wings wide open, both knives spread, hissing.",
+  "windup": "He crouches twisted to the left, both horn knives drawn back high over his shoulder, staring hungrily.",
+  "attack": "He lunges far to the right, both horn knives crossing in front of him in one fierce slash.",
+  "defeated": "He lies face-down under his crumpled leaf wings, only his hair and one limp hand showing.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Knee-high adult pixie woman, curvy, with raspberry skin, pointed black-green butterfly wings, slicked-back black hair and long black gloves tipped with curved thorn claws.",
+  "idle": "She hovers with crossed legs, combing her black hair with her long thorn claws, smiling wickedly.",
+  "hurt": "She spins sideways through the air, thorn claws snapping off her gloves, shrieking in outrage.",
+  "torn": "one long black glove, rose leaves off the bodice's side, the thigh's thorny stem",
+  "debuffed": "She hovers crookedly on one good wing, her thorn claws bent and dangling, looking queasy.",
+  "cry": "She leans forward in the air, beckoning with one long thorn claw, tittering wickedly.",
+  "windup": "She arches back to the left in midair, one thorn-clawed hand raised high, eyes narrowed with relish.",
+  "attack": "She dives to the right, raking her thorn claws down at full stretch, grinning cruelly.",
+  "defeated": "She lies curled up on a small heap of rose leaves, her thorn claws broken off, pouting.",
+  "grip": "body"
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Adult fae lord, slender, with clear brown-edged butterfly wings, tousled dark brown curls, a marigold blindfold with long trailing ends and a slim glass dagger.",
   "idle": "He hovers blindfolded, counting on the raised fingers of one hand, the glass dagger ready in the other.",
@@ -179,6 +231,32 @@
   "windup": "She coils to the left on her toes, silver sword drawn far back, eyes eager.",
   "attack": "She whirls to the right, silver sword sweeping out at arm's length, wildly excited.",
   "defeated": "She lies curled in fallen petals, worn out, her buckler over her face.",
+  "grip": "right hand"
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Adult fae knight woman, curvy, with black-and-white chequered butterfly wings, deep brown skin, thick coiled black hair tied up high and a long bronze glaive.",
+  "idle": "She stands in a low guard, her long glaive held level across her hips, calm and ready.",
+  "hurt": "She is flung backward through the air, wings crumpling, still clutching her glaive, gasping.",
+  "torn": "half the pleated skirt, the bronze shoulder plate, one bronze knee boot",
+  "debuffed": "She leans sideways on her upright glaive, one chequered wing hanging limp, jaw clenched.",
+  "cry": "She hovers with wings spread, pointing her glaive ahead and shouting the order to advance.",
+  "windup": "She crouches coiled to the left, the glaive drawn back upright beside her, staring ahead coldly.",
+  "attack": "She surges to the right, sweeping the glaive upward at full reach, wings streaming behind her.",
+  "defeated": "She kneels with her head bowed, chequered wings folded around her, over her broken glaive.",
+  "grip": "both hands"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Adult satyr man, muscular, with chestnut goat legs, straight upright horns, a round bronze cap, bare chest, bronze-headed spear and crescent-shaped blue wicker shield.",
+  "idle": "He braces behind his crescent shield, spear levelled over its rim, scowling boldly.",
+  "hurt": "He twists sideways on one hoof, his bronze cap flying off his horns, grimacing.",
+  "torn": "the bronze cap, one side of the hip-cloth, one bronze forearm guard",
+  "debuffed": "He sags on buckling goat legs, propped on his spear, the shield slipping off his arm.",
+  "cry": "He lowers his horns and scrapes his spearhead along the ground, bellowing a challenge.",
+  "windup": "He crouches low to the left on bent goat legs, spear drawn back upright, scowling.",
+  "attack": "He springs to the right off his hooves, driving the spear upward at full reach, roaring.",
+  "defeated": "He lies flat on his back, hooves in the air, his snapped spear beside him, dazed.",
   "grip": "right hand"
  },
  {
@@ -260,6 +338,32 @@
   "grip": "right hand"
  },
  {
+  "id": "berserker-normal-c",
+  "who": "Adult fae knight man, huge and brawny, with great scarlet moth wings barred in black, wild shoulder-long silver hair, bare painted chest and two bronze bearded axes.",
+  "idle": "He prowls hunched forward, both axes hanging low, scarlet wings half raised, glaring hungrily.",
+  "hurt": "He leans chest-first into the blow, his armour strap snapping, howling with rage.",
+  "torn": "the shoulder's armour strap, the silver greave, a long strip of the hip-cloth",
+  "debuffed": "He sways with one axe hand pressed to his brow, war paint smeared, the other axe dragging.",
+  "cry": "He tears the last silver greave off his raised leg, axes tucked under one arm, howling.",
+  "windup": "He rears back to the left, both axes raised high behind his head, wings flared, howling.",
+  "attack": "He hurls himself to the right, crashing both axes down side by side at full reach, raging.",
+  "defeated": "He lies face-down, wings flat over his back, both axes still in his fists.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Knee-high adult pixie woman, athletic, with poppy-red skin, crumpled red-and-black butterfly wings, bristling black hair and a spiked bronze ball flail on a long chain.",
+  "idle": "She hovers, twirling her spiked ball in tight circles beside her, scowling with impatience.",
+  "hurt": "She whirls away through the air, tangled in her own flail chain, screeching furiously.",
+  "torn": "petals off the chest band's edge, half the petal loincloth, one forearm's black cord",
+  "debuffed": "She reels cross-eyed on tiptoe, the flail chain looped around her ankles, wings drooping.",
+  "cry": "She stretches her flail chain tight overhead with both hands, feet kicking in the air, screeching.",
+  "windup": "She twists far round to the left in low flight, the spiked ball swung up behind her, snarling.",
+  "attack": "She spins to the right, whipping the spiked ball low on its short-curved chain, screaming.",
+  "defeated": "She lies wrapped up in her own chain among fallen poppy petals, the spiked ball beside her.",
+  "grip": "right hand"
+ },
+ {
   "id": "berserker-elite-a",
   "who": "Huge muscular adult satyr man with black-furred goat legs, thick ram horns, shaved head, braided black beard and a long maul headed with a wine barrel.",
   "idle": "He paws the ground with one hoof, the barrel maul resting across his shoulders, glaring.",
@@ -336,6 +440,32 @@
   "attack": "She stomps the crossbow's trigger, lunging right, the thorn-tipped bolt shooting out between her boots.",
   "defeated": "She dangles limp by her tunic from the low, upended crossbow, boots trailing on the ground.",
   "grip": "body"
+ },
+ {
+  "id": "sniper-normal-c",
+  "who": "Adult fae man, tall and broad-shouldered, with long slate-blue dragonfly wings, grey hood, short dark beard and a horn longbow as tall as himself.",
+  "idle": "He stands beside his upright longbow, slowly waxing its string with his fingertips, watching ahead coldly.",
+  "hurt": "He folds in half around his longbow from a blow to the belly, hood flying off, teeth gritted.",
+  "torn": "hood and shoulder cape ripped away, quiver strap snapped, breeches torn open along one thigh",
+  "debuffed": "He droops against his longbow, wings hanging, the long arrow slipping off the string, dazed.",
+  "cry": "He holds the longbow upright at arm's length and plucks its string hard, glaring.",
+  "windup": "He leans far back to the left, the towering bow upright, drawing a spear-long arrow, coldly calm.",
+  "attack": "He lunges to the right behind the towering bow, the spear-long arrow just clear of it, staring hard.",
+  "defeated": "He lies curled on his side beneath his unstrung longbow, hood fallen over his eyes.",
+  "grip": "left hand"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Adult satyr woman, curvy, with dark brown goat legs, slim back-curving horns, long honey-blonde curls, a wide pink-plumed hat and a heavy bronze musket.",
+  "idle": "She leans lazily on her forked rest, musket on her shoulder, one eye squinting ahead.",
+  "hurt": "She doubles over sideways on one hoof, clutching her hat to her head, jacket bursting open, furious.",
+  "torn": "pink jacket split down the seams, breeches ripped up one hip, hat plume snapped",
+  "debuffed": "She sways on crossed hooves, shaking clumps of wet powder from her upturned flask, miserable.",
+  "cry": "She waves her plumed hat high overhead, musket in her other hand, shouting an order.",
+  "windup": "She rears back to the left, the musket held by its barrel high behind her head, snarling.",
+  "attack": "She springs to the right, smashing the musket butt down at full reach like a club, yelling.",
+  "defeated": "She lies flat on her back, hat over her face, the musket fallen across her belly.",
+  "grip": "both hands"
  },
  {
   "id": "sniper-elite-a",
@@ -416,6 +546,32 @@
   "grip": "left hand"
  },
  {
+  "id": "shooter-normal-c",
+  "who": "Adult fae man, slender, dark brown skin, short black twists, big white butterfly wings with bright orange tips, and a silver repeating crossbow with a bolt box.",
+  "idle": "He hovers leaning back on spread wings, silver crossbow trained steadily ahead, cold and patient.",
+  "hurt": "He jerks backward in midair, wings crumpling forward, bolts spilling from his burst crossbow box, shocked.",
+  "torn": "white and orange tabard ripped open to the waist, hose torn at one thigh",
+  "debuffed": "He flutters just above the ground, wingtips faded grey, crossbow dangling from one hand, exhausted.",
+  "cry": "He holds the crossbow up beside his face and works its lever hard, sneering a threat.",
+  "windup": "He hovers coiled back to the left, crossbow held upright, hauling its lever down, coldly intent.",
+  "attack": "He thrusts the crossbow out to the right at full reach, one bolt just leaving it, icily focused.",
+  "defeated": "He lies on his back on his folded white wings, the crossbow beside him, its lever snapped off.",
+  "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Adult redcap, a waist-high gaunt old man with a long bent nose, ragged grey beard, blood-red three-cornered hat, long black coat and belts full of pistols.",
+  "idle": "He stands hunched, slowly cocking a raised bronze pistol with his thumb, lip curled in menace.",
+  "hurt": "He lurches sideways on one leg, coat ripping open, his three-cornered hat spinning away, snarling.",
+  "torn": "black coat ripped off one shoulder, hat knocked away, shirt torn open down the front",
+  "debuffed": "He sways on buckling knees, hat sunk over one eye, his pistol wavering and drooping, bleary.",
+  "cry": "He throws his long coat wide open with both hands, baring rows of pistols, jeering.",
+  "windup": "He crouches twisted away to the left, pistol drawn back under his wrapped coat, glowering.",
+  "attack": "He lunges to the right out of his flying coat, pistol thrust out at full reach, snarling.",
+  "defeated": "He lies curled under his ragged coat like a blanket, emptied pistols scattered around him.",
+  "grip": "right hand"
+ },
+ {
   "id": "shooter-elite-a",
   "who": "Tiny mature pixie man, lean and wiry, with bright copper butterfly wings, verdigris-green skin, a bald head, pointed grey beard, peacock-blue feather cape and wishbone bow.",
   "idle": "He hovers with his wishbone bow under one arm, trimming a quill arrow's point with his teeth.",
@@ -491,6 +647,32 @@
   "windup": "She hovers twisted to the left, a fistful of silver forks drawn back high behind her head, furious.",
   "attack": "She lunges right through the air, arm flung out, silver forks flying just ahead of her open hand.",
   "defeated": "She sits collapsed in a heap of smashed china, wings limp, the thimble hat over her nose.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-c",
+  "who": "Adult fae woman, thickset with powerful arms, narrow cobalt-blue damselfly wings, one thick sandy side braid, and two hip belts hung with bronze hatchets.",
+  "idle": "She weighs one bronze hatchet against another in her open hands, choosing, with a fierce scowl.",
+  "hurt": "She twists aside from a blow, braid whipping, her hip belt bursting and hatchets scattering, growling.",
+  "torn": "one hip belt snapped, leather skirt split to the hip, bustier torn along one side",
+  "debuffed": "She plods bent low under her heavy hatchet belts, wings drooping, arms hanging, weary.",
+  "cry": "She clangs two hatchets together high above her head, wings spread, roaring a challenge.",
+  "windup": "She twists far back to the left, one hatchet drawn behind her hip, scowling.",
+  "attack": "She whips her arm out sidearm to the right, the hatchet spinning just beyond her fingers, shouting.",
+  "defeated": "She sits slumped on the ground, chin on her chest, her last hatchet lying in her lap.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Adult pixie man, knee-high but muscular, plum-purple skin, wild straw-yellow mane, narrow amber wasp wings, straw kilt, and blackthorn javelins twice his length.",
+  "idle": "He hovers, scraping an upright javelin's tip sharp against his bark shoulder guard, glaring ahead.",
+  "hurt": "He cartwheels backward through the air upside down, javelins bursting loose from his back, outraged.",
+  "torn": "bark shoulder guard split in two, one side of the straw kilt ripped away, armbands snapped",
+  "debuffed": "He staggers bowed under his huge javelin bundle, wings limp and crooked, straining to stay up.",
+  "cry": "He darts upward, shaking a long javelin at the sky, wings spread wide, screaming with rage.",
+  "windup": "He bends far back to the left in midair, a huge javelin raised behind his head, straining.",
+  "attack": "He flings himself headlong to the right, the huge javelin just leaving his outstretched hand, yelling.",
+  "defeated": "He hangs folded limply over a javelin stuck slanting in the ground, arms and wings dangling.",
   "grip": "right hand"
  },
  {
@@ -572,6 +754,32 @@
   "grip": "both hands"
  },
  {
+  "id": "alchemist-normal-c",
+  "who": "Adult fae man, mature and lean, long swept-back silver hair, beaked silver half-mask, clear green lacewing wings, long green coat and big silver-nosed leather bellows.",
+  "idle": "He drops pink foxglove bells one by one into his upright bellows, calm and cruel.",
+  "hurt": "He recoils with arched back, the bellows splitting open in his arms and spilling pink petals, appalled.",
+  "torn": "green coat torn off one shoulder, pink sash ripped loose, one long glove shredded",
+  "debuffed": "He coughs into his glove, bent double, the flattened bellows sagging from his other hand, sickly.",
+  "cry": "He points his bellows upward and puffs out pink petals in the shape of a skull, gloating.",
+  "windup": "He leans far back to the left, hauling the big bellows wide open, silver nose raised, coldly intent.",
+  "attack": "He lunges to the right, squeezing the bellows shut, silver nose thrust out at full reach, pitiless.",
+  "defeated": "He lies face down across his flattened bellows, wings limp, a few foxglove bells spilled beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Adult redcap, a squat waist-high old woman with frizzy iron-grey hair, blood-red headscarf, snub nose, scorched leather apron and a harness hung with clay pitch pots.",
+  "idle": "She holds an open clay pot under her nose and sniffs the pitch lovingly, grinning wickedly.",
+  "hurt": "She hops on one foot, slapping at her scorched apron with both hands, pots cracking, shrieking.",
+  "torn": "leather apron charred half away, headscarf knocked loose, one dress sleeve ripped off",
+  "debuffed": "She droops with hanging arms, black pitch oozing down over her head and shoulders, wretched.",
+  "cry": "She whirls a long wick rag above her head, stamping one boot and cackling evilly.",
+  "windup": "She leans far back to the left, a clay pitch pot held high behind her head, grinning evilly.",
+  "attack": "She topples forward to the right, arm flung out, the pitch pot just beyond her fingers, cackling.",
+  "defeated": "She lies face down with her rump in the air, a cracked pitch pot stuck over her head.",
+  "grip": "right hand"
+ },
+ {
   "id": "alchemist-elite-a",
   "who": "Slender adult fae man, smoke-grey butterfly wings with pink and gold starbursts, swept-up silver hair, gold sunburst half-mask, pink tailcoat, round paper bombs.",
   "idle": "He hovers with a round paper bomb in one palm, warming his fingers over its fuse, eager.",
@@ -650,6 +858,32 @@
   "grip": "right hand"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Voluptuous adult fae woman with tattered lavender butterfly wings, bronze skin, long wavy raven hair with one silver streak, silver thorn half-mask, crooked blackthorn wand.",
+  "idle": "She lazily lifts her wand while a ghostly silver briar coils round her forearm, coldly amused.",
+  "hurt": "She wrenches round at the waist, hair and torn silk whipping, her thorn mask snapping off.",
+  "torn": "thorn half-mask snapped in two, gown skirt ripped to the hip, one lace glove shredded",
+  "debuffed": "She sags with drooping wings, wrapped in her own slack briars, wand dangling, dazed.",
+  "cry": "She conducts with her wand held high, tall ghostly briars rearing up around her, cruelly thrilled.",
+  "windup": "She leans far back to the left, wand drawn high behind her head, briars trailing, coldly intent.",
+  "attack": "She lunges to the right, wand thrust out at full reach, ghostly briars lashing from its tip.",
+  "defeated": "She lies curled on her side, bound in withered briars, her half-mask on the ground beside her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Tiny slender adult pixie woman with a big head, smoky dragonfly wings, night-blue skin, dripping dark teal hair, hooded brown reed cape, reed lantern on a stick.",
+  "idle": "She hovers with her knees tucked up, whispering secretively to the pale light inside her lantern.",
+  "hurt": "She tumbles upside down through the air, clutching her lantern stick, reeds flying from her cape, shocked.",
+  "torn": "reed cape half stripped, moss dress ripped at the hip, leg cords snapped",
+  "debuffed": "She drifts crookedly just above the ground, wings limp, her nearly dark lantern hanging low, dizzy.",
+  "cry": "She whirls her lantern overhead on its stick, small ghostly wisps swarming out around her, wildly gleeful.",
+  "windup": "She twists away to the left in midair, lantern stick drawn high behind her with both hands, spiteful.",
+  "attack": "She darts to the right, swinging the lantern out at full stretch on its stick, fiercely spiteful.",
+  "defeated": "She lies curled up under her reed cape, the lantern open and empty beside her.",
+  "grip": "both hands"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Adult man, a mature fae lord with bronze butterfly wings, a trimmed black beard, slicked-back hair, a marigold waistcoat, a long paper contract and a black quill.",
   "idle": "He hovers reading the small print of his long contract, quill poised, with a thin evil smile.",
@@ -725,6 +959,32 @@
   "windup": "She leans far back to the left, the open parasol drawn upright behind her shoulder in both hands.",
   "attack": "She lunges to the right, thrusting the whirling open parasol forward, sharp dewdrops flying off its rim.",
   "defeated": "She lies crumpled on the ground behind her torn, open parasol, one limp wing showing above it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Slender adult fae woman with furry frost-white moth wings, light golden skin, straight black hair to her waist, pointed silver diadem, tall silver staff crowned with jagged hail.",
+  "idle": "She stands tall beside her upright staff, rolling one hailstone along her fingertips, coldly bored.",
+  "hurt": "She bends sharply sideways like a reed, clinging to her staff, fur stole flying off, outraged.",
+  "torn": "fur stole torn away, diadem cracked in two, silk gown ripped up one side",
+  "debuffed": "She hunches shivering against her staff, wings wrapped tightly round her, frost creeping up her gown.",
+  "cry": "She breathes out a long freezing breath, wings spread wide, jagged hailstones circling her, full of contempt.",
+  "windup": "She arches back to the left, silver staff raised high overhead in both hands, icily furious.",
+  "attack": "She sweeps the staff down to the right at full reach, jagged hailstones plunging before it, merciless.",
+  "defeated": "She lies curled on her side under a thin sheet of ice, wings folded, eyes closed.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Mature adult satyr man with pewter-grey goat legs, long swept-back horns, long knotted grey beard, shaggy green pine-needle mantle, and a tall pinecone-tipped staff.",
+  "idle": "He counts his wooden beads through his fingers, staff resting in his elbow, stern and watchful.",
+  "hurt": "He stumbles sideways on clattering hooves, his bead strings bursting and beads flying everywhere, teeth gritted.",
+  "torn": "bead strings burst, pine mantle ripped off one shoulder, loincloth ragged at the edge",
+  "debuffed": "He leans heavily on his staff, head bowed, brown needles dropping from his withered mantle, weary.",
+  "cry": "He chants to the sky with arms flung wide, thorny roots writhing up round his hooves, wrathful.",
+  "windup": "He rears back to the left on one hoof, staff lifted high upright in both hands, furious.",
+  "attack": "He leaps forward and stamps the staff down to the right, thorny roots erupting before it, roaring.",
+  "defeated": "He sits slumped like an old stump, roots grown over his hooves, mantle bare, chin on his chest.",
   "grip": "both hands"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "right hand"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Big muscular adult fae man with broad golden dragonfly wings, deep brown skin, long black cornrows, beard, gilded shoulder plates, white pleated war-kilt, curved bronze sword.",
+  "idle": "He holds his curved sword upright and slowly runs his palm along the blade, calm and proud.",
+  "hurt": "He twists away, shielding his eyes with his forearm, sword flung wide, snarling.",
+  "torn": "chest chain snapped, one shoulder plate broken off, war-kilt ripped up the thigh",
+  "debuffed": "He stands stooped, leaning heavily on his dull, lightless curved sword, wings drooping, exhausted but glaring.",
+  "cry": "He roars with chest thrust out and wings flared, his curved sword held level behind his head.",
+  "windup": "He leans back to the left, curved sword raised straight up overhead in both hands, blazing with anger.",
+  "attack": "He lunges to the right, bringing the curved sword straight down at full reach, roaring.",
+  "defeated": "He lies flat on his back, wings crumpled, his curved sword resting across his chest, eyes closed.",
+  "grip": "both hands"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Voluptuous adult fae woman with black butterfly wings paned in glowing amber, sleek chin-length black hair, black horn armour, short honey-yellow skirt, broad black horn sword.",
+  "idle": "She slowly twirls her upright sword, winding thick dripping amber round the blade like honey, menacingly calm.",
+  "hurt": "She lurches back with her chest thrown up, breastplate splitting, amber spattering off her sword, furious.",
+  "torn": "horn breastplate split down one side, one shoulder plate shattered, silk skirt torn short",
+  "debuffed": "She trudges bent over, dragging her sword behind her, its amber dull and lumpy, worn out.",
+  "cry": "She thrusts her sword straight up, wings spread, thick drops of molten amber raining around her, fierce.",
+  "windup": "She coils away to the left, broad sword drawn back high over her shoulder in both hands, menacing.",
+  "attack": "She heaves the sword sideways to the right at full reach, molten amber slinging off it, savage.",
+  "defeated": "She lies on her side, half sealed in a pool of hardened amber, one wing stuck fast.",
+  "grip": "both hands"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Adult satyr man, a muscular dancer with bright red-furred goat legs, short upright horns, a flame-red mohawk, ash-painted bare chest and two curved horn blades",
   "idle": "He bounces on one hoof, the other kicked up, twirling his two horn blades with wild joy.",
@@ -884,6 +1170,32 @@
   "grip": "right hand"
  },
  {
+  "id": "summoner-normal-c",
+  "who": "Slender adult fae man with blackberry-purple swallowtail wings, collar-long violet-black hair, bramble crown with blackberries, long open purple robe, bone-white horn staff, two walking bramble men.",
+  "idle": "He dangles a blackberry above his lips, haughty, while two bramble men stand guard with upright spears.",
+  "hurt": "He doubles up over his staff, blackberries bursting from his crown, robe flying open, gasping.",
+  "torn": "bramble crown broken, purple robe ripped off one shoulder, breeches torn at the thigh",
+  "debuffed": "He clutches his staff with both hands, knees buckling, two bramble men crumbling beside him, sickly.",
+  "cry": "He raps his staff on the ground, chin high, two bramble men crossing spears before him, commanding.",
+  "windup": "He leans back to the left, staff drawn back high, two bramble men crouching with spears pulled back.",
+  "attack": "He lunges and levels his staff to the right, two bramble men thrusting their thorn spears, merciless.",
+  "defeated": "He lies face down in squashed blackberries, wings limp, between two small heaps of dead brambles.",
+  "grip": "right hand"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Tiny voluptuous adult pixie woman with a big head, velvety yellow butterfly wings, lilac skin, dark pansy-shaped eye blotch, marigold curls, frilled petal skirt, long silver hook.",
+  "idle": "She hovers and tickles a big crouching clawed shadow under the chin with her hook, smiling wickedly.",
+  "hurt": "She spins head over heels in midair, hugging her hook, petals ripping off her skirt, shrieking.",
+  "torn": "petal skirt half stripped, gauze shawl ripped away, one black stocking in shreds",
+  "debuffed": "She tugs weakly at her hook with drooping wings, two thin faded shadows slumping behind her, miserable.",
+  "cry": "She cackles with her hook held high, two huge black shadows looming behind her with claws spread.",
+  "windup": "She strains back to the left in midair, hook hauled high behind her, two shadows crouching low, spiteful.",
+  "attack": "She hurls herself to the right, hook swung out at full reach, two shadows lunging claws first, gloating.",
+  "defeated": "She lies flat on her belly, wings limp, two empty shadows puddled beneath her, hook dropped.",
+  "grip": "both hands"
+ },
+ {
   "id": "summoner-elite-a",
   "who": "A slender adult fae man with moth-grey wings marked with scarlet diamonds, ash-grey hair over one eye, scarlet half-mask, ivory playing cards, and flat paper knaves with spears.",
   "idle": "He shuffles ivory cards in a high arc from one hand to the other, coolly calculating.",
@@ -959,6 +1271,32 @@
   "windup": "She hovers coiled to the left, the long needle drawn back over her shoulder, glaring.",
   "attack": "She darts to the right behind her outstretched needle, stabbing furiously, cobweb thread streaming behind her.",
   "defeated": "She lies on the ground wrapped tight in her own cobweb thread, snoring open-mouthed.",
+  "grip": "right hand"
+ },
+ {
+  "id": "support-mage-normal-c",
+  "who": "Adult fae woman, athletic, rich brown skin, close-cropped white hair, wide silver-blue moth wings, silver crescent headdress, tall moon banner on a pole",
+  "idle": "She stands vigil with her brow resting against the tall banner pole, solemn and watchful.",
+  "hurt": "She staggers sideways, clinging to her banner pole to stay up, wings flung wide, grimly unbowed.",
+  "torn": "white tabard ripped away on one side, crescent headdress chipped, one greave split",
+  "debuffed": "She stands hunched, wrapped in her drooping moon banner like a blanket, wings sagging, weary and grim.",
+  "cry": "She sweeps her moon banner wide open above her with both arms, wings spread, fiercely solemn.",
+  "windup": "She leans far back to the left, hoisting the moon banner high overhead in both hands, resolute.",
+  "attack": "She lunges to the right and slams the foot of the banner pole into the ground, unshaken.",
+  "defeated": "She lies curled on her folded wings, eyes closed, the crescent headdress broken in two beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Adult knee-high pixie man, slender, buttercup-yellow skin, white butterfly wings, long curling antennae, swept-back white petal hair, white lily censer on a cord",
+  "idle": "He hovers with his nose deep in his own lily censer, eyes closed, smugly pious.",
+  "hurt": "He somersaults backward in midair, the censer cord tangled round his ankles, utterly scandalised.",
+  "torn": "white petal stole shredded, one petal cuff burst, kilt hem ripped ragged",
+  "debuffed": "He doubles over in a huge sneeze, wings crumpled, the browned, wilted lily censer dangling, miserable.",
+  "cry": "He preaches from midair, one finger raised to heaven, chest puffed out, enormously pompous.",
+  "windup": "He hovers twisted to the left, the lily censer swung high behind him on its cord, haughty.",
+  "attack": "He swoops right, swinging the lily censer out before him on its taut cord, loftily pleased.",
+  "defeated": "He lies flat on his back, hands piously folded over the wilted lily on his chest.",
   "grip": "right hand"
  },
  {
@@ -1040,6 +1378,32 @@
   "grip": "right hand"
  },
  {
+  "id": "witch-shaman-normal-c",
+  "who": "Adult fae woman, curvy, pale freckled skin, wild copper-red hair, smoky brown moth wings with ember-orange edges, ragged black lace gown, bundle of dried henbane",
+  "idle": "She cradles the henbane bundle near her lips and blows softly on it, eyes smouldering with spite.",
+  "hurt": "She whirls away from the blow, hair and wings sweeping round her, glaring back in fury.",
+  "torn": "black lace skirt ripped to the hip, one sleeve torn off, bone necklace scattering",
+  "debuffed": "She hunches coughing over her limp, soggy henbane bundle, her wings grey and drooping, wretched.",
+  "cry": "She circles the henbane bundle high round her head, wings flaring, wild with vengeance.",
+  "windup": "She coils to the left, the henbane bundle drawn back high behind her head, glaring with hatred.",
+  "attack": "She lunges right, slashing the henbane bundle down through the air at full stretch, viciously.",
+  "defeated": "She lies crumpled on her side in ash, the burnt henbane bundle slipping from her fingers.",
+  "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Adult knee-high pixie man, stocky with a round belly, warty olive-green skin, wide mouth, one green hair tuft, stubby brown moth wings, toad skull on a stick",
+  "idle": "He scratches his round, warty belly with the toad skull on its stick, grumpy and suspicious.",
+  "hurt": "He bounces off his rump, legs in the air, cross-eyed with outrage.",
+  "torn": "nettle-leaf cloak ripped in half, snail-shell beads shattering, loincloth edge torn",
+  "debuffed": "He wobbles on bowed legs, cheeks bulging queasily, the toad skull dangling from its stick by one nettle.",
+  "cry": "He squats low and croaks hugely, his throat swollen round as a ball, furious.",
+  "windup": "He leans back to the left on one foot, the skull stick raised high behind him, seething.",
+  "attack": "He hops right and thrusts the skull stick out as far as he can, croaking with rage.",
+  "defeated": "He lies flat on his belly with his legs splayed, the toad skull sitting on his head.",
+  "grip": "right hand"
+ },
+ {
   "id": "witch-shaman-elite-a",
   "who": "Adult satyr man, lean and sinewy, with shaggy white goat legs, crooked uneven horns, a goat-skull mask, a pink foxglove garland and a long bone rattle.",
   "idle": "He squats on his haunches, breathing pink mist from a foxglove, the long bone rattle cradled against him.",
@@ -1118,6 +1482,32 @@
   "grip": "right hand"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Huge adult troll man, enormous round shoulders, shaggy peat-brown fur, long drooping nose, one broken tusk, sheepskin kilt, with an ox-sized cream long-horned billy goat",
+  "idle": "He sullenly tugs his rope belt back from the huge billy goat chewing on its end.",
+  "hurt": "He topples heavily against his huge billy goat, one arm hooked over its back, dully surprised.",
+  "torn": "sheepskin kilt ripped up one thigh, rope belt frayed apart, goat bell's cord snapped",
+  "debuffed": "He stands swaying, bent double with arms dangling, while his huge billy goat nudges his drooping face.",
+  "cry": "He butts foreheads with his huge billy goat, bellowing, both of them stubborn and angry.",
+  "windup": "He leans back to the left, hauling the rope lead tight as his huge goat rears beside him.",
+  "attack": "He heaves the rope lead forward to the right as his huge goat rams ahead, horns lowered.",
+  "defeated": "He lies flat on his back, out cold, while his huge billy goat calmly chews his kilt.",
+  "grip": "right hand"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Adult knee-high pixie woman, athletic, teal skin with chestnut stripes, long fern-green braid, dragonfly wings, one long leather gauntlet, with a wolf-sized chestnut stoat",
+  "idle": "She lounges along her huge stoat's back, twirling the end of its leash, eyes sharp and hungry.",
+  "hurt": "She clings to her huge stoat's tail with both hands, streaming out behind it, teeth gritted.",
+  "torn": "leather gauntlet flying off, fern skirt shredded on one side, one shin wrap unravelling",
+  "debuffed": "She stumbles, bent over, behind her limping huge stoat, the leash slack between them, both exhausted.",
+  "cry": "She whistles through her fingers as her huge stoat rears up snarling beside her, eager to kill.",
+  "windup": "She leans back to the left, gauntleted arm cocked behind her, her huge stoat crouched to spring.",
+  "attack": "She flings her gauntleted arm out to the right as her huge stoat leaps ahead, jaws wide.",
+  "defeated": "She lies curled up small inside the furry coil of her huge sleeping stoat, worn out.",
+  "grip": "body"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Adult redcap man, waist-high and barrel-bodied, with floppy blood-red cap, bushy white beard, bone-hooked crook and a man-tall white gander",
   "idle": "He clamps his grumbling giant gander under one thick arm, crook planted upright, glaring stubbornly.",
@@ -1193,6 +1583,32 @@
   "windup": "She hovers curled up tight, leaning away to the left, one knee pulled to her chest.",
   "attack": "She shoots to the right behind one hard, straight kick, heel first, teeth gritted.",
   "defeated": "She lies face down with her rump in the air, tangled in her striped scarf.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Adult fae woman, athletic, light tan skin, plum hair in two tight buns, clear rose-pink dragonfly wings, rose silk bust wrap, short split plum skirt, bare hands",
+  "idle": "She glides just above the ground, trailing one bare toe along it, palms open, serene and piercing.",
+  "hurt": "She arches backward in midair like a drawn bow, wings thrown wide, teeth clenched.",
+  "torn": "plum sash snapped and flying, skirt ripped at one hip, one silver anklet broken",
+  "debuffed": "She sinks onto her toes, wings drooping, staring in dismay at her one trembling open palm.",
+  "cry": "She rises on spread wings, arms flung out wide, elbows blazing rose pink, fiercely calm.",
+  "windup": "She hovers low, coiled to the left, one bent elbow drawn far back behind her, coldly focused.",
+  "attack": "She swoops low to the right, driving that bent elbow in ahead of her whole body, piercingly calm.",
+  "defeated": "She lies face-down on the ground, dragonfly wings spread flat, her open palms limp.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Adult satyr man, lean, olive skin, glossy black goat legs with sharp hooves, short spiky horns, cropped black hair, marigold cloth wraps from knuckles to elbows",
+  "idle": "He skips lightly on his hooves, shadow-boxing with wrapped fists, chin down and taunting.",
+  "hurt": "He folds double over a punch to the belly, hooves lifting off the ground, eyes bulging.",
+  "torn": "cord belt snapping, loincloth ripped up one side, one arm wrap unravelling",
+  "debuffed": "He sways dizzily on crossed hooves, his wrapped fists sunk to his waist, struggling to focus.",
+  "cry": "He stamps one hoof high and smacks his wrapped fists together, daring them to come closer.",
+  "windup": "He coils back to the left on bent goat legs, one wrapped fist cocked by his jaw, taunting.",
+  "attack": "He springs right off his hooves and snaps that wrapped fist out in a long straight punch, fiercely.",
+  "defeated": "He sits slumped on the ground, chin on his chest, hooves splayed out, knocked senseless.",
   "grip": "body"
  },
  {

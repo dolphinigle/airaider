@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Vampire tomb knight who holds the line behind a long kite shield, swinging a morning star.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "athletic",
+  "look": "strong-nosed handsome adult face, grave-pale skin, dark blonde hair cropped at the ears, thick straight brows, deep red eyes, fangs",
+  "expression": "braced, unyielding glare",
+  "clothes": "fluted black plate armour shaped close to the body, open-faced black helmet, sleeveless crimson surcoat split at both hips, tarnished silver belt",
+  "weapon": "long black kite shield and spiked morning star",
+  "colours": [
+   "black",
+   "crimson",
+   "tarnished silver"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Armoured grey werewolf of the gate who seizes attackers in steel gauntlets and holds them.",
+  "member": "werewolves",
+  "sex": "man",
+  "people": "werewolf",
+  "body": "bara",
+  "look": "hulking wolf-headed man, short steel-grey fur, ash grey throat, blunt heavy muzzle, upright ears, orange-red eyes, thick furred thighs",
+  "expression": "low, warning snarl",
+  "clothes": "dented steel breastplate, spiked steel gorget around the neck, huge steel gauntlets, deep plum loincloth on a wide studded belt, bare clawed feet",
+  "weapon": "huge steel gauntlets with gripping clawed fingers",
+  "colours": [
+   "steel grey",
+   "deep plum",
+   "ash grey"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Vampire crypt knight who shelters behind a carved coffin lid and strikes with a broadsword.",
   "member": "vampire nobles",
@@ -133,6 +167,40 @@
    "blood crimson",
    "silver",
    "ginger"
+  ]
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "Vampire night-stalker of the house who slips in close and slashes with two short hooked knives.",
+  "member": "vampire nobles",
+  "sex": "man",
+  "people": "vampire",
+  "body": "slender",
+  "look": "sharp-cheeked handsome adult face, bluish-pale skin, straight white-blond hair to the jaw, narrow bright red eyes, long fangs, thin scar across the throat",
+  "expression": "silent, sidelong stare",
+  "clothes": "close-fitting black leather jerkin open to the waist, deep plum hood and short shoulder cape, tight black breeches, soft black boots",
+  "weapon": "pair of short hooked steel knives",
+  "colours": [
+   "black",
+   "deep plum",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Bought dragonkin house killer who rushes in low, jabbing fast with two steel punch daggers.",
+  "member": "thralls",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "sharp-chinned adult face, light brown human skin, choppy plum-black hair to the chin, two matching ivory dragon horns, plum-scaled tail, yellow eyes",
+  "expression": "coiled, cutting glare",
+  "clothes": "ivory silk halter top, short deep plum wrap skirt open at one hip, steel collar, ivory cloth wound around the forearms, bare feet",
+  "weapon": "two broad steel punch daggers",
+  "colours": [
+   "ivory",
+   "deep plum",
+   "steel grey"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Vampire palace guard who keeps foes at reach with sweeping cuts of a long glaive.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "curvy",
+  "look": "broad-cheeked beautiful face, cool dark brown skin, black hair in a long high ponytail, bright red eyes, fangs, full lips",
+  "expression": "steady, forbidding stare",
+  "clothes": "polished silver half-breastplate over a low black bodice, long crimson skirt slit high on both sides, steel greaves, black gloves",
+  "weapon": "long glaive with a broad silver blade",
+  "colours": [
+   "crimson",
+   "silver",
+   "black"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Bought southern swordsman of the house guard who fights with a broad two-handed curved sword.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "heavy-jawed handsome face, warm bronze-brown skin, full black beard, long black hair in thick braids, dark eyes, sword scar across the ribs",
+  "expression": "calm, measuring frown",
+  "clothes": "bare chest, one bronze-edged steel pauldron on a leather strap, loose ivory trousers, crimson waist sash, bronze collar, brown sandals",
+  "weapon": "broad two-handed curved sword",
+  "colours": [
+   "ivory",
+   "bronze",
+   "crimson"
+  ]
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Grey-haired vampire fencing master who wears foes down with a perfect rapier, one-handed.",
   "member": "vampire nobles",
@@ -337,6 +439,40 @@
    "dusty rose",
    "blood crimson",
    "ivory"
+  ]
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "Huge shaven-headed thrall, maddened by vampire blood, who swings a two-handed spiked flail without guarding.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "enormous muscles, sallow skin with swollen dark red veins, shaved head, clean-shaven brutish adult face, bloodshot pale eyes, red-stained mouth",
+  "expression": "bulging-eyed, bellowing fury",
+  "clothes": "short ivory loincloth spotted with crimson, wide black leather belt, thick iron collar, heavy black boots, bare chest",
+  "weapon": "two-handed flail with a spiked iron head",
+  "colours": [
+   "ivory",
+   "iron grey",
+   "blood crimson"
+  ]
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Bear-heavy, fox-headed golden bat that crashes into the line and bites at everything it reaches.",
+  "member": "giant bats",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "bear-sized fruit bat, fox-like head, shaggy golden-brown fur, thick black wings, round crimson eyes, big rounded ears, heavy jaws, stocky body",
+  "expression": "wild, gaping bite",
+  "clothes": "",
+  "weapon": "crushing fanged jaws and heavy beating wings",
+  "colours": [
+   "golden brown",
+   "black",
+   "crimson"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Vampire wall sentry who cranks a steel-limbed arbalest and puts heavy bolts through armour.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "athletic",
+  "look": "lean square-chinned face, greyish pale skin, straight chestnut hair falling below the helmet, narrow red eyes, fangs, nicked upper lip",
+  "expression": "cold, steady squint",
+  "clothes": "steel kettle helmet, short sleeveless black mail belted at the waist, deep plum neck scarf, bare thighs, tall black boots, bolt case at the hip",
+  "weapon": "heavy steel-limbed arbalest with a crank",
+  "colours": [
+   "black",
+   "steel grey",
+   "deep plum"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Bought orc tower marksman who levels a massive wall gun and looses one crushing shot.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "heavy-browed handsome face, dark green skin, long lower tusks, black hair shaved to stubble, thick black beard, pale yellow eyes, powder-burned cheek",
+  "expression": "slow, breath-held squint",
+  "clothes": "crimson livery coat with silver buttons and rolled sleeves, open over a bare chest, thick black leather shoulder pad, black breeches, wide silver collar, black boots",
+  "weapon": "massive long-barrelled flintlock wall gun",
+  "colours": [
+   "crimson",
+   "dark green",
+   "tarnished silver"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Estate gamekeeper who stalks trespassers and drops them with a heavy winched crossbow.",
   "member": "thralls",
@@ -541,6 +711,40 @@
    "lilac",
    "black",
    "silver"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Bitten toll-road pistoleer of the nobles who empties pistol after pistol from her chest straps.",
+  "member": "thralls",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "long-jawed attractive adult face, fair skin, ash-brown hair in a thick fishtail braid, grey-green eyes, bite mark below the ear",
+  "expression": "cool, rapid focus",
+  "clothes": "low ivory bodice under crossed black leather pistol straps, short deep plum shoulder cape, tight black riding breeches, black collar, tall cuffed boots",
+  "weapon": "six flintlock pistols, one drawn, five in chest straps",
+  "colours": [
+   "deep plum",
+   "black",
+   "ivory"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Vampire fusilier of the night regiment who fires steady musket shots over a fixed bayonet.",
+  "member": "vampire nobles",
+  "sex": "man",
+  "people": "vampire",
+  "body": "hunk",
+  "look": "clean-cut handsome face, pale skin, light blond hair in a short braided queue, dimpled shaven chin, red eyes, fangs",
+  "expression": "drilled, emotionless stare",
+  "clothes": "crimson uniform coat with black cuffs open over a bare chest, crossed white belts, tall black cap, tight black breeches, white gaiters",
+  "weapon": "flintlock musket with a fixed bayonet",
+  "colours": [
+   "crimson",
+   "white",
+   "black"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Hairy dungeon jailer, bitten and loyal, who hurls short spiked iron maces from his back.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bear",
+  "look": "broad scarred face, fair skin, short dark brown hair, dense dark brown beard, blue eyes, thick hair over chest and belly, bitten forearm",
+  "expression": "grim, taking aim",
+  "clothes": "bare chest crossed by black leather straps, one iron shoulder plate, dark crimson knee breeches, iron collar, ring of cell keys, heavy black boots",
+  "weapon": "short spiked iron throwing maces in a back quiver",
+  "colours": [
+   "dark crimson",
+   "black",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Vampire huntress who whirls and throws weighted bolas that crack shins and tangle legs.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "slender",
+  "look": "sharp foxlike face, ivory skin, wavy ash blonde hair in a half-up knot, bright red eyes, fangs, long lean legs",
+  "expression": "intent, chasing glare",
+  "clothes": "laced dark brown leather bodice, tight ivory hunting shorts, dark brown thigh boots, crimson half-cape on one shoulder, fingerless gloves",
+  "weapon": "bolas of three iron balls on braided cords",
+  "colours": [
+   "dark brown",
+   "ivory",
+   "crimson"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Notorious wager-loving vampire lord who hurls spinning silver hatchets at living targets.",
   "member": "vampire nobles",
@@ -745,6 +983,40 @@
    "ivory",
    "copper",
    "pale blue"
+  ]
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "Bitten southern siege sapper who throws fused clay pots that burst into choking sulphur smoke.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "lean-cheeked rugged face, deep brown skin dusted with yellow powder, short twisted black hair, thick moustache, reddened brown eyes, muscular arms",
+  "expression": "wary, teeth gritted",
+  "clothes": "deep plum padded gambeson with sleeves rolled to the elbow, open over a bare chest, sulphur yellow neckcloth, black breeches, brass collar, pot-filled shoulder bag",
+  "weapon": "round clay smoke pots with burning fuses",
+  "colours": [
+   "deep plum",
+   "sulphur yellow",
+   "clay brown"
+  ]
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Vampire blood distiller who throws glass flasks of boiling black blood that burst and burn.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "curvy",
+  "look": "round-faced beauty, pale skin, black hair pinned in two rolled coils, scarlet eyes, fangs, black splashes on one cheek",
+  "expression": "gleeless, fierce concentration",
+  "clothes": "low crimson bodice with bare shoulders, short black skirt, long black leather apron open at the sides, black elbow gloves, black boots",
+  "weapon": "green glass flasks of boiling black blood",
+  "colours": [
+   "crimson",
+   "black",
+   "glass green"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Vampire enchantress who turns a black hourglass of glowing blood, slowing every fighter it lights.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "voluptuous",
+  "look": "sultry long-lashed face, olive-pale skin, dark brown hair in a thick coil over one shoulder, glowing ruby eyes, fangs, plum-painted lips",
+  "expression": "patient, heavy-lidded menace",
+  "clothes": "deep plum velvet gown with a plunging neckline and thigh slit, pointed silver shoulder collar, long black lace sleeves, tarnished silver girdle",
+  "weapon": "large black hourglass running with glowing red blood",
+  "colours": [
+   "deep plum",
+   "glowing red",
+   "tarnished silver"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Vampire night chaplain who raises a black-sun monstrance whose dark rays sap strength from fighters.",
+  "member": "vampire nobles",
+  "sex": "man",
+  "people": "vampire",
+  "body": "mature",
+  "look": "stern long-lined face, waxy pale skin, short iron-grey hair receding at the temples, clean-shaven, sunken red eyes, fangs, grey chest hair",
+  "expression": "solemn, condemning gaze",
+  "clothes": "floor-length black cassock unbuttoned over a bare chest, long ivory stole, tarnished silver chain belt, black trousers, black gloves",
+  "weapon": "silver monstrance holding a black sun with dark rays",
+  "colours": [
+   "black",
+   "ivory",
+   "tarnished silver"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A collared court violinist whose slow waltz drags at every foot in the hall.",
   "member": "thralls",
@@ -949,6 +1255,40 @@
    "ivory",
    "blood crimson",
    "silver"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-c",
+  "who": "Vampire sorceress who levels a forked iron wand and looses one jagged bolt of crimson lightning.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "slender",
+  "look": "proud high-cheeked face, ashen deep brown skin, very short black curls, bright scarlet eyes, fangs, crimson sparks around her fingers",
+  "expression": "sharp, disdainful aim",
+  "clothes": "narrow black velvet gown with a deep open neckline and both hips slit, tall crimson-lined collar, silver arm cuffs, pointed black boots",
+  "weapon": "long forked iron wand spitting crimson lightning",
+  "colours": [
+   "black",
+   "crimson",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Charmed battle mage who gathers darkness in a black glass orb and looses one piercing ray.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "square handsome adult face, light skin, wavy dark blond hair to the collar, short stubble, eyes clouded wholly black, bite mark over the heart",
+  "expression": "vacant, locked jaw",
+  "clothes": "long ivory mage's coat with gold-trimmed cuffs open over a bare chest, deep plum breeches, gold collar, wide black belt, black boots",
+  "weapon": "black glass orb casting a violet-edged dark ray",
+  "colours": [
+   "ivory",
+   "deep plum",
+   "gold"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Vampire battle witch who wades in swinging a wavy-bladed greatsword wrapped in howling crimson wind.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "thick",
+  "look": "bold broad-browed adult face, pale skin, heavy muscular thighs, wild deep red curls blown back from her shoulders, bright scarlet eyes, fangs",
+  "expression": "wild, shouting fury",
+  "clothes": "black steel corset, crimson skirt split at the front, black steel arm plates, bare shoulders, black thigh stockings, iron-shod boots",
+  "weapon": "wavy-bladed greatsword wrapped in whirling crimson wind",
+  "colours": [
+   "black",
+   "crimson",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Spellbound elf battle mage who fights in front with twin short swords coated in hissing acid.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "chiselled adult face, pointed ears, ashen skin, short swept-back silver hair, glowing green eyes, black rune tattoos down both muscular arms",
+  "expression": "entranced, grim scowl",
+  "clothes": "ash grey mage's robe pulled off both shoulders and hanging from a wide black belt, bare chest, tight black hose, heavy iron collar, black boots",
+  "weapon": "twin short swords dripping glowing green acid",
+  "colours": [
+   "ash grey",
+   "acid green",
+   "black"
+  ]
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Castle glassmaker in bondage who wades in swinging a greatsword of enchanted, ever-molten glass.",
   "member": "thralls",
@@ -1153,6 +1527,40 @@
    "moss green",
    "blood crimson",
    "ash grey"
+  ]
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Vampire shadow witch who lifts a silver skull, and clawed shadows peel away to fight.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "curvy",
+  "look": "heart-shaped sharp-chinned face, dusky ashen skin, long black hair with violet streaks, violet-red eyes, fangs, black-painted eyelids",
+  "expression": "brooding, whispered command",
+  "clothes": "black gown with a deep neckline and high slit, sheer trailing sleeves, wide tarnished silver girdle, black stockings, pointed black shoes",
+  "weapon": "silver skull and two clawed violet-edged shadows",
+  "colours": [
+   "black",
+   "violet",
+   "tarnished silver"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Bitten crypt warlock who strikes his rat-skull staff down and calls swarms of red-eyed rats.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "gaunt weathered face, dirty fair skin, long greasy grey hair, patchy grey beard, watery blue eyes, bite scars across the chest",
+  "expression": "muttering, feverish glare",
+  "clothes": "ragged dark brown hooded robe open over a bare wiry chest, rope belt hung with small bones, torn trousers, iron collar, wrapped feet",
+  "weapon": "rat-skull staff and a swarm of red-eyed rats",
+  "colours": [
+   "dark brown",
+   "bone",
+   "crimson"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Vampire standard-bearer whose enchanted crimson war banner spreads a glowing ward over the line.",
+  "member": "vampire nobles",
+  "sex": "man",
+  "people": "vampire",
+  "body": "bara",
+  "look": "broad noble face, pale skin, thick auburn beard, auburn hair to the jaw, bright red eyes, fangs, massive arms",
+  "expression": "proud, rallying shout",
+  "clothes": "black breastplate with gold edges, open black helmet with a crimson plume, bare upper arms, black gauntlets, tight ivory breeches, black boots",
+  "weapon": "tall crimson war banner glowing with gold light",
+  "colours": [
+   "crimson",
+   "black",
+   "gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Collared ward mage who draws glowing red shield signs before her allies with a silver rod.",
+  "member": "thralls",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "clear oval adult face, tan skin, black hair in one long braid with straight bangs, brown eyes, toned legs",
+  "expression": "composed, exact attention",
+  "clothes": "short deep plum silk robe with a low crossed neckline and wide hanging sleeves, broad black sash, silver collar, bare thighs, black ankle boots",
+  "weapon": "silver rod drawing glowing red shield signs",
+  "colours": [
+   "deep plum",
+   "silver",
+   "glowing red"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "A trusted majordomo who raps his crested staff and raises glowing wards around the household.",
   "member": "thralls",
@@ -1357,6 +1799,40 @@
    "olive green",
    "deep plum",
    "wax yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Bought northern curse-seer who shakes a rune-carved skull staff, burning red runes onto foes.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "craggy broad face, ruddy skin, huge braided grey-blond beard, wild long hair, one milky eye, red runes painted on his hairy belly",
+  "expression": "growling, cursing scowl",
+  "clothes": "shaggy black fur mantle over bare chest and belly, brown hide kilt, bone charms on the belt, black leather collar, fur boots",
+  "weapon": "rune-carved staff topped with a horned ox skull",
+  "colours": [
+   "black",
+   "bone",
+   "ember red"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Vampire coven witch who carves burning crescents in the air with a silver sickle, cursing foes.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "slender",
+  "look": "witchy hook-nosed attractive face, pale skin, frizzy black hair to the elbows, ringed scarlet eyes, long fangs, freckled bare shoulders",
+  "expression": "hissing, spiteful glare",
+  "clothes": "wide-brimmed pointed black hat, ragged low-cut wine-red dress torn high at one thigh, black corded belt, silver charms, laced black boots",
+  "weapon": "silver sickle trailing burning red crescents",
+  "colours": [
+   "wine red",
+   "black",
+   "silver"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Bitten belfry keeper who looses two wolf-sized grey bats from long chains to tear at intruders.",
+  "member": "thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "lean strong-browed adult face, pale freckled skin, dark red hair in a rough high knot, brown eyes, thin claw scratches across both shoulders",
+  "expression": "fierce, urging shout",
+  "clothes": "black leather bodice with one high padded shoulder, short crimson skirt over bare thighs, thick elbow-length leather gauntlets, silver collar, black laced boots",
+  "weapon": "two wolf-sized grey bats on long silver chains",
+  "colours": [
+   "black",
+   "ash grey",
+   "crimson"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Vampire cavalryman on foot who sends his red-eyed black warhorse to trample and bite.",
+  "member": "vampire nobles",
+  "sex": "man",
+  "people": "vampire",
+  "body": "hunk",
+  "look": "dashing high-cheeked face, warm olive-pale skin, thick curled black moustache, black hair in thin side braids, red eyes, fangs",
+  "expression": "bold, sharp command",
+  "clothes": "short black jacket with silver braid open over a bare chest, tight crimson riding breeches, silver-spurred black boots, black gloves",
+  "weapon": "rearing red-eyed black warhorse, long riding whip",
+  "colours": [
+   "black",
+   "crimson",
+   "silver"
+  ]
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Infamous goblin moat-keeper who prods a huge white crocodile into the castle's intruders.",
   "member": "thralls",
@@ -1561,6 +2071,40 @@
    "black",
    "deep plum",
    "bronze"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Blood-fed dragonkin house guard who punches through armour with horn-hard fists while his wounds close.",
+  "member": "thralls",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "muscular scaled beast man with a dragon's head, wine-dark scales, ivory belly scales, two matching black dragon horns, red-glowing amber eyes, thick tail",
+  "expression": "cold, fangs-bared snarl",
+  "clothes": "bare scaled chest, black knee breeches with silver side buttons, wide ivory waist sash, heavy tarnished silver collar, black leather forearm straps, bare clawed feet",
+  "weapon": "bare horn-plated fists with thick black talons",
+  "colours": [
+   "wine red",
+   "ivory",
+   "black"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Vampire wrestler who locks foes in a crushing hold and bites their necks to heal.",
+  "member": "vampire nobles",
+  "sex": "woman",
+  "people": "vampire",
+  "body": "voluptuous",
+  "look": "full-cheeked striking face, creamy pale skin, short tousled platinum curls, hot red eyes, large fangs, powerful bare arms and thighs",
+  "expression": "hungry, open-fanged lunge",
+  "clothes": "ivory bodice laced low at the front, short tight black breeches, blood crimson waist sash, bare arms, flat black laced boots",
+  "weapon": "crushing bare arms and long fangs",
+  "colours": [
+   "ivory",
+   "black",
+   "blood crimson"
   ]
  },
  {

@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Headless star-born hulk that locks two slab-like bone forearms together and bites from its chest.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-broad headless body of layered bone plates over deep purple flesh, forearms like tower shields, wide sideways maw across the chest glowing sick gold.",
+  "expression": "chest maw slowly grinding",
+  "clothes": "",
+  "weapon": "two slab-like bone forearms, biting chest maw",
+  "colours": [
+   "old bone",
+   "deep purple",
+   "sick gold"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Dungeon gaoler fused to his iron cell door, blocking while pallid hands grab through its bars.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Thickset, lopsided man-shape, grey flesh melted along one side into a barred iron door, many long pallid hands reaching out, magenta glow behind the bars.",
+  "expression": "dull, one-eyed glower",
+  "clothes": "Rotted brown leather jerkin with rusted studs, a riveted iron half-mask over the jaw, a big ring of keys at the belt.",
+  "weapon": "barred iron cell door full of grabbing hands",
+  "colours": [
+   "rust brown",
+   "pallid grey",
+   "bruise magenta"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Lost shield wall of soldiers grown into one crawling barrier that blocks, shoves and crushes.",
   "member": "the changed",
@@ -133,6 +167,40 @@
    "stone grey",
    "pallid flesh",
    "sea green"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Changed siege soldier, arms grown around a battering ram, who swings it in slow, crushing sweeps.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bloated grey giant, half again man-high, bowed on thick bent legs, neckless, both arms melted into a tree-long oak ram studded with green-glowing eyes.",
+  "expression": "ram's eyes rolling, fixing ahead",
+  "clothes": "Rusted bucket helm sunk between the shoulders, burst mail shirt over the swollen belly, rotted mustard surcoat in strips, broken ram chains trailing.",
+  "weapon": "oak battering ram with a blunt iron head",
+  "colours": [
+   "rust",
+   "pallid grey",
+   "sick green"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Changed cave bear with a four-way split muzzle that rears and slams down boulder-sized bone paws.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized cave bear, mangy dark umber fur slipping over humped bone growths, muzzle opened in four toothed petals, violet light deep in the throat.",
+  "expression": "four jaws spread, roaring",
+  "clothes": "",
+  "weapon": "two boulder-sized paws of knotted bone",
+  "colours": [
+   "dark umber",
+   "old bone",
+   "sick violet"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Footpad bent over backwards who scuttles spider-like on six thin limbs and stabs with long stilettos.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wiry pallid body arched belly-up, six stick-thin limbs with knees high above it, head hanging upside down, poison-green eyes scattered across the brow.",
+  "expression": "upside-down, sidelong stare",
+  "clothes": "Torn charcoal cloak dragging beneath, a dark scarf tied across the lower face, two crossed dagger belts, ragged grey hose.",
+  "weapon": "two long, thin stilettos dripping green",
+  "colours": [
+   "charcoal",
+   "pallid flesh",
+   "poison green"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Barefoot cult knife-woman who darts in low and slashes with twin sickles, then slips away.",
+  "member": "cultists and mad prophets",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Dark brown skin, sharp-cheeked adult face, tight black braids under the hood, a line of gold eyes opening from chin to breastbone.",
+  "expression": "cold, sidelong menace",
+  "clothes": "Ragged bruise-magenta hood and short shoulder cape, dark wraps bound tight round the chest, a split magenta loincloth, tarnished gold anklets.",
+  "weapon": "two hooked bronze sickles",
+  "colours": [
+   "bruise magenta",
+   "dark brown",
+   "tarnished gold"
+  ]
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Lost ship's sail turned to living skin that slides along the ground, then rears up full of mouths.",
   "member": "the changed",
@@ -337,6 +439,40 @@
    "silver blue",
    "sea green",
    "ivory"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Changed mercenary greatswordsman who cuts down foes in wide, steady, drilled strokes.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Broad, upright soldier-shape of pallid grey flesh, whole face sunk into a deep spiral of small teeth, thick neck, knuckles swollen like roots.",
+  "expression": "tooth spiral slowly tightening",
+  "clothes": "Rotted ochre and rust-red slashed doublet, small eyes bulging through the puffed sleeves, a rusted breastplate, wide drooping feathered hat, torn hose.",
+  "weapon": "long two-handed greatsword with a wavy blade",
+  "colours": [
+   "faded ochre",
+   "rust red",
+   "pallid grey"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Three-legged star stalker that parries with one hooked arm and hacks with the other, a blade.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-and-a-half tall, ridged black hide, three backward-bent legs, ash-white bone arms, head a hollow broken bowl filled with cold blue stars.",
+  "expression": "hollow, starlit blankness",
+  "clothes": "",
+  "weapon": "one hooked bone arm, one bladed bone arm",
+  "colours": [
+   "void black",
+   "ash white",
+   "cold blue"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Dragonfish deep one that lights up a distant foe with red cheek lamps, then spits one long fang.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pot-bellied, plum-black fish-thing crouched on long forearms, thick neck coiled back, jutting underjaw, one glass-clear fang long as a sword, red lamps glowing beneath white eyes.",
+  "expression": "unblinking, red-lit stare",
+  "clothes": "Stiff, salt-crusted grey oilskin cape over the humped back, a tarnished silver chain hung with spare fangs, wet grey wrappings round the forearms.",
+  "weapon": "sword-long glassy fangs spat from its jaw",
+  "colours": [
+   "plum black",
+   "lamp red",
+   "tarnished silver"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Hooded cult marksman who sights patiently along a very long flintlock musket and seldom misses.",
+  "member": "cultists and mad prophets",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Ashen skin, hollow stubbled adult face, lank dark hair, one eye swollen fist-large and glowing star gold, the other squeezed to a slit.",
+  "expression": "breath held, fixed aim",
+  "clothes": "Ragged moss-grey hooded coat, dirty linen shirt open to the waist, powder horn on a strap, worn breeches, cloth-bound boots.",
+  "weapon": "very long flintlock musket carved with spirals",
+  "colours": [
+   "moss grey",
+   "ashen skin",
+   "star gold"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Blind trench archer who feels ripples in the air and looses heavy whalebone arrows.",
   "member": "deep ones",
@@ -541,6 +711,40 @@
    "sand yellow",
    "white",
    "abyss teal"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Changed town archer whose four long arms work two shortbows at once in a constant arrow rain.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Lanky, bow-legged archer-shape, both arms forked at the shoulder into four, bone-coloured skin furred with mould, head cleft into two narrow one-eyed halves.",
+  "expression": "each half-face aiming elsewhere",
+  "clothes": "Mouldy faded-red padded coat with burst shoulder seams, a rusted kettle hat split down the middle, two quivers crossed on the back.",
+  "weapon": "two shortbows drawn by four arms",
+  "colours": [
+   "faded red",
+   "mould green",
+   "old bone"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Low, many-legged crawler whose back of flesh chimneys puffs out black thorns without pause.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cow-long, flat, liver-purple body on dozens of finger-like legs, back crowded with puckered dull-pink chimneys glowing acid yellow inside, no head at either end.",
+  "expression": "headless, chimneys pulsing",
+  "clothes": "Dead soldiers' rusted buckles and rotten leather straps snagged on the thorns along its sides.",
+  "weapon": "black thorns puffed from its back chimneys",
+  "colours": [
+   "liver purple",
+   "dull pink",
+   "acid yellow"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Changed coast raider who hurls bearded axes from the front with one whip-long, many-elbowed arm.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Burly storm-blue-skinned raider, one arm grown whip-long with five elbows, salt-stiff braided beard, upper face overgrown by a smooth bone cap, sick magenta throat glow.",
+  "expression": "bellowing beneath blind bone",
+  "clothes": "Rusted iron-grey mail shirt torn at one shoulder, a rotted wolf pelt across the back, a tarred rope baldric hung with axes, leg wraps.",
+  "weapon": "bearded throwing axes, more on the baldric",
+  "colours": [
+   "iron grey",
+   "storm blue",
+   "sick magenta"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Sail-crested deep one that strides to the front and hurls heavy javelins of twisted narwhal tusk.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall, stooping indigo fish-thing, bill of its snout long as a spear, ragged sail crest from brow to tail, corded arms, flat ivory eyes.",
+  "expression": "haughty, dead-eyed glare",
+  "clothes": "Cracked turtle-shell breastplate tied with gut cord, a wet sealskin kilt, verdigris bronze armbands, a hide javelin sling on the back.",
+  "weapon": "heavy twisted narwhal-tusk javelins",
+  "colours": [
+   "indigo",
+   "ivory",
+   "verdigris"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Swollen gravedigger who whirls cracked headstones around himself on two long feelers and hurls them.",
   "member": "the changed",
@@ -745,6 +983,40 @@
    "ink black",
    "rose pink",
    "deep purple"
+  ]
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Gun crew melted together around their bronze cannon, crawling on many arms and blasting burning shot.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cart-sized mound of powder-blackened flesh wrapped round a great bronze barrel, a dozen strong arms beneath, four blurred faces behind the breech, ember-lit seams.",
+  "expression": "four faces mouthing orders",
+  "clothes": "Shreds of gunners' brown coats stretched across the mound, powder-black bandoliers, one crushed tricorne hat sunk into the flesh.",
+  "weapon": "tarnished bronze cannon blasting burning shot",
+  "colours": [
+   "tarnished bronze",
+   "powder black",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Sagging bladder-thing adrift overhead that clenches its folds and rains hissing acid on everyone.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized, half-slack bladder of jaundiced skin veined in bruise purple, murky green acid sloshing inside, puckered spouts below, long ragged feelers trailing.",
+  "expression": "eyeless, spouts puckering",
+  "clothes": "A bent iron weathervane and clumps of torn roof thatch tangled in the trailing feelers.",
+  "weapon": "hissing green acid rained from its spouts",
+  "colours": [
+   "jaundice yellow",
+   "bruise purple",
+   "murky green"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Cult censer-bearer who swings heavy violet smoke that dulls and slows all who breathe it.",
+  "member": "cultists and mad prophets",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "mature",
+  "look": "Weathered golden skin, lined adult face, shaved head, heavy brows, thick beard of slow grey feelers, violet smoke leaking from the nostrils.",
+  "expression": "heavy-lidded, grave trance",
+  "clothes": "Tattered dirty-saffron robe hanging off one shoulder and bare chest, knotted prayer cords round the waist, straw sandals.",
+  "weapon": "tarnished silver censer swung on a long chain",
+  "colours": [
+   "dirty saffron",
+   "smoke violet",
+   "tarnished silver"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Swaying, stalk-necked thing whose many throat mouths hum foes into leaden sleep.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Twice man-high, narrow dove-grey body under its own cowl-like skin folds, long swaying neck lined with lipless plum mouths, turquoise glow in each throat.",
+  "expression": "every mouth softly humming",
+  "clothes": "",
+  "weapon": "droning hum from a column of mouths",
+  "colours": [
+   "dove grey",
+   "deep plum",
+   "pale turquoise"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Ruined scholar whose floating book drips living ink and makes foes forget their training.",
   "member": "cultists and mad prophets",
@@ -949,6 +1255,40 @@
    "abyss teal",
    "glowing blue",
    "pallid flesh"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Changed war mage with a crown of burning stars for a skull, showering starfire everywhere.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Straight-backed, charred black figure, skull opened above the jaw into jagged bone points, seven small gold stars burning between them, cracked glowing fingers.",
+  "expression": "jaw clenched, stars flaring",
+  "clothes": "Scorched midnight-blue war robe with burnt hems, a broken steel breastplate, a belt of charred spell scrolls, fingerless steel gauntlets blackened by fire.",
+  "weapon": "showers of gold starfire from its crown",
+  "colours": [
+   "midnight blue",
+   "star gold",
+   "charred black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Torpedo-ray deep one that spreads its huge mantle fins and discharges forking lightning into everyone.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Mottled brown ray-thing, disc-like head wide as a table merging into huge mantle fins, tiny top-set eyes, toothed slit mouth beneath, white sparks crawling.",
+  "expression": "tiny-eyed, pitiless stare",
+  "clothes": "Green-crusted copper temple rings pierced along the fin edges, coiled copper wire round both wrists, a dripping black loincloth hanging to the knees.",
+  "weapon": "forking white lightning from its spread fins",
+  "colours": [
+   "mottled brown",
+   "electric white",
+   "green copper"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Cult war-priestess who levels a living-eyed staff and looses one heavy black bolt.",
+  "member": "cultists and mad prophets",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Pale, freckled skin, strong adult face, thick copper-red hair loose from the hood, black-painted lips, a third eye wide open on the brow.",
+  "expression": "stern, three-eyed focus",
+  "clothes": "Ragged abyss-teal hooded robe, low at the chest and slit to one hip, a broad girdle of carved bone, black arm wrappings.",
+  "weapon": "gnarled black staff topped with a living eye",
+  "colours": [
+   "abyss teal",
+   "pale skin",
+   "black"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Kneeling faceless giant whose holed chest gathers crimson light, then looses it as one lance.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ash-grey giant, twice man-high even kneeling, smooth egg-blank head, round hole clean through the chest rimmed with black bone, crimson light swirling inside.",
+  "expression": "blank face, lifted skyward",
+  "clothes": "Cracked collar of black stone round the neck, one long snapped chain trailing from it down the back.",
+  "weapon": "crimson light lance from its holed chest",
+  "colours": [
+   "ash grey",
+   "crimson",
+   "void black"
+  ]
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Clear-skulled trench oracle that gathers cold light inside its head, then looses one piercing bolt.",
   "member": "deep ones",
@@ -1153,6 +1527,40 @@
    "abyss teal",
    "lantern yellow",
    "shell pink"
+  ]
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Oarfish-necked deep one priest who tilts a basin of black water, from which toothed worms rise.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Dull silver fish-thing, long ribbon-thin neck looping high above narrow shoulders, red ragged mane fin, small toothy drooping mouth, round ink-black eyes, long webbed fingers.",
+  "expression": "drooping, joyless reverence",
+  "clothes": "Rotted crimson priest's stole over bare wet scales, ropes of dull pearls, a tall shell mitre, sodden black skirts dragging.",
+  "weapon": "wide silver basin, giant toothed black worms",
+  "colours": [
+   "dull silver",
+   "rotted crimson",
+   "ink black"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Changed conjurer whose sleeves of feelers each tether a fanged, floating eyeball he has called up.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Thin, sickly-white figure with a long hairless head, skin grown shut over empty eye sockets, bundles of purple feelers pouring from each sleeve.",
+  "expression": "sightless, muttering strain",
+  "clothes": "Mildewed deep purple conjurer's robe with wide sleeves, a stiff high collar framing the head, a chain of rune-cut lead tablets round the waist.",
+  "weapon": "floating, fanged blood-orange eyeballs on feeler tethers",
+  "colours": [
+   "deep purple",
+   "sickly white",
+   "blood orange"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Changed war chaplain who raises a banner of living skin that casts shields over nearby allies.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Sturdy, stooped old chaplain, waxen face stretched long and hanging to the chest like melted candle, one pale gold eye, fingers rooted into the banner pole.",
+  "expression": "drooping, mournful chant",
+  "clothes": "Rusted mail under a rotted dirty-white tabard, a frayed gold-edged chaplain's stole, a mail coif, a small prayer book chained at the hip.",
+  "weapon": "banner of living skin with a glowing sign",
+  "colours": [
+   "dirty white",
+   "rust",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Gliding fleshy column whose crown of anemone feelers strokes its allies' wounds shut with rosy light.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Leaning, man-high column of ribbed dusky-rose flesh, thick crown of bone-white anemone feelers, dark teal mouth at the centre, trailing skirt of wet see-through membrane.",
+  "expression": "faceless, feelers slowly searching",
+  "clothes": "",
+  "weapon": "long stroking feelers glowing with rosy light",
+  "colours": [
+   "dusky rose",
+   "bone white",
+   "dark teal"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Weaver grown into its own loom, spinning glowing membrane from its body to shroud its allies.",
   "member": "the changed",
@@ -1357,6 +1799,40 @@
    "kelp green",
    "tooth ivory",
    "brown"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Changed hedge witch who burns hair-bound straw poppets and sets her foes alight with them.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Crooked crone, arm-long neck bent in three places, matted grey hair, leathery brown face with stacked double eyes, sick green fire at her fingertips.",
+  "expression": "lips curled, hissing a curse",
+  "clothes": "Patched soot-black shawl, ragged dead-leaf brown skirts, a cord belt hung with bone charms, dried herbs and more straw poppets.",
+  "weapon": "hair-bound straw poppets burning with green fire",
+  "colours": [
+   "dead-leaf brown",
+   "soot black",
+   "sick green"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Cuttlefish-faced deep one shaman whose skin flashes burning signs that appear branded upon its foes.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Muddy violet fish-thing, swollen domed cuttlefish head, cluster of short arms over a hidden beak, wavy-slit pupils, amber signs flashing across the bare belly.",
+  "expression": "wavy-eyed, hypnotic glare",
+  "clothes": "Chalk-white cuttlebone charms strung across the breast, a frayed sealskin mantle thrown back from the shoulders, a ragged fringe of dried kelp round the hips.",
+  "weapon": "glowing amber signs flashed from its skin",
+  "colours": [
+   "muddy violet",
+   "glowing amber",
+   "chalk white"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Changed falconer who casts his eyeless, four-winged hawk at foes from a perch-grown arm.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Spare, slate-grey figure with a hunter's stoop, one forearm grown into a branching bony perch, face drawn into a hooked beak of bone, dull scarlet eyes set wide.",
+  "expression": "head cocked, piercing stare",
+  "clothes": "Rotted bottle-green hunting tunic, a short feather-trimmed cape, tarnished hawk bells and scarlet tethers hanging from the perch arm, a bait pouch, muddy hose.",
+  "weapon": "eyeless four-winged hawk with scarlet talons",
+  "colours": [
+   "bottle green",
+   "slate grey",
+   "dull scarlet"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Flounder-faced deep one that goads a towering spider crab into the fight with a hooked pole.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall fish-thing thin as a plank from the side, sand-brown speckled skin, bulging eyes crowded together on one cheek, twisted sideways mouth, frilled fins edging the body.",
+  "expression": "lopsided, sour scowl",
+  "clothes": "Tarred rope harness across the chest, a coral-red crab shell worn as a cap, a stiff sea-grey canvas kilt.",
+  "weapon": "long hooked goad, towering coral-red spider crab",
+  "colours": [
+   "sand brown",
+   "coral red",
+   "sea grey"
+  ]
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Scarred abyssal beast keeper that unchains a bull-sized anglerfish stalking on taloned fins.",
   "member": "deep ones",
@@ -1561,6 +2071,40 @@
    "glassy blue",
    "rose pink",
    "indigo"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Changed prizefighter who punches fast with bone-lumped fists while pale growths seal his wounds.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Heavy-shouldered pallid fighter in a low crouch, fists swollen into boulders of bone, crooked broken nose, eyes buried under lumpy growths, pale buds across the ribs.",
+  "expression": "chin tucked, teeth gritted",
+  "clothes": "Torn oxblood canvas breeches held up by a frayed rope, stained hand wraps unravelling from the wrists, bare chest and feet.",
+  "weapon": "two huge fists of lumpy bone",
+  "colours": [
+   "pallid flesh",
+   "old bone",
+   "oxblood"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Lean, headless leaper that strikes open-handed and drinks strength through mouths in its palms.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high, headless, blue-black body of tight sinew, long frog-like legs, bony ridges ringing forearms and shins, raw-pink palm mouths, pale green glowing veins.",
+  "expression": "palm mouths gasping open",
+  "clothes": "",
+  "weapon": "open palms with round, sucking mouths",
+  "colours": [
+   "blue-black",
+   "raw pink",
+   "pale green"
   ]
  },
  {

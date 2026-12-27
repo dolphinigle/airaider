@@ -26,6 +26,32 @@
   "grip": "both hands"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Small, hugely broad-shouldered adult kobold man, obsidian scales, ember-orange belly, two short sideways horns, a shield of sharpened stakes and a short iron spear",
+  "idle": "He whittles a blunt stake of his shield to a fresh point, scowling with care.",
+  "hurt": "He is jolted back on his heels behind his shield as its stakes snap off, teeth gritted.",
+  "torn": "hide vest ripped off one shoulder, leather shoulder roll torn loose, breeches ripped at the thigh",
+  "debuffed": "He hangs over the top of his stake shield, worn out, his spear drooping to the ground.",
+  "cry": "He thumps his bare belly with a fist over the top of his stake shield, bellowing.",
+  "windup": "He crouches behind his stake shield, the short spear drawn far back to the left, glaring.",
+  "attack": "He jabs the short spear far out to the right through his stake shield's gap, snarling.",
+  "defeated": "He sits slumped among snapped stakes, chin on his belly, eyes closed.",
+  "grip": "right hand"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Heavy four-legged dull gold drake, long smooth cream neck, narrow wedge head, crimson eyes, enormously thick tail ringed with upright obsidian plates",
+  "idle": "It lies curled behind the ring of its plated tail, peering coldly over the top.",
+  "hurt": "It whips its long neck back in pain as the plates of its tail crack apart.",
+  "torn": "several upright tail plates cracked and broken off",
+  "debuffed": "It stands sagging, its limp neck draped over its drooping plated tail, eyes half shut.",
+  "cry": "It raises its plated tail high and rattles the spread plates, jaws open in a roar.",
+  "windup": "It rears its long neck high and back to the left behind its curled tail, jaws opening.",
+  "attack": "It strikes over its curled tail, neck stretched far to the right, jaws snapping shut.",
+  "defeated": "It lies flat inside the slack ring of its own tail, neck limp on the ground.",
+  "grip": "body"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Hugely muscled dragonkin man with dark jade scales, blunt-snouted dragon head, thick curled horns and straw kilt, carrying a man-high curved speckled eggshell shield",
   "idle": "He hugs the tall eggshell close and listens with his head against it, scowling protectively.",
@@ -104,6 +130,32 @@
   "grip": "both hands"
  },
  {
+  "id": "heavyweight-normal-c",
+  "who": "Broad, thick-bodied adult dragonkin woman, short maroon mohawk, two bull-curved horns, maroon-scaled tail, a giant obsidian dragon claw lashed to a thick beam",
+  "idle": "She rubs her gloved hands together, the giant claw leaning against her hip, sizing up her enemy grimly.",
+  "hurt": "She staggers sideways, bent around the blow, as her wide belly belt bursts open, grimacing.",
+  "torn": "belly belt burst open, one long glove shredded, hide shorts ripped at the hip",
+  "debuffed": "She stands doubled over, hands on her knees, panting, the giant claw toppled beside her.",
+  "cry": "She hugs the giant claw upright against her body and bellows past its tip.",
+  "windup": "She arches far back to the left, the giant claw hanging behind her head in both hands, straining.",
+  "attack": "She slams the giant claw down to the right with both hands, bent deep behind it, roaring.",
+  "defeated": "She lies crumpled face down, the giant claw stuck upright in the ground beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Towering pot-bellied drake, upright on two pillar legs, rust hide, sand belly, charcoal back stripes, long horse-like head, two giant charcoal thumb spikes",
+  "idle": "It stands tall and slowly knocks its two giant thumb spikes together, staring down its long snout.",
+  "hurt": "It teeters backward on one leg, arms flailing, the tip of one thumb spike broken off.",
+  "torn": "the tip of one thumb spike broken off",
+  "debuffed": "It stoops low, propped on both thumb spikes planted in the ground, its long head hanging.",
+  "cry": "It rears to its full height, both thumb spikes spread wide, bellowing at the sky.",
+  "windup": "It rears back to the left, both thumb spikes raised high over its head, menacing.",
+  "attack": "It topples forward to the right, stabbing both thumb spikes down with all its weight, furious.",
+  "defeated": "It lies crashed on its side, eyes shut, its thumb spikes crossed limply over its belly.",
+  "grip": "body"
+ },
+ {
   "id": "heavyweight-elite-a",
   "who": "An elephant-sized wingless drake monster, a third of it jaw, with scarred obsidian scales, interlocking bone-white teeth, crimson gums, thick hind legs and small milky eyes.",
   "idle": "It crouches with its huge lower jaw resting open on the ground, patiently waiting for prey.",
@@ -179,6 +231,32 @@
   "windup": "It coils back to the left, long neck drawn into a tight curve, jaws just parting.",
   "attack": "It whips its long neck out to the right at full length, needle teeth biting hard.",
   "defeated": "It lies on its back, limp neck coiled beside it, four round toe pads in the air.",
+  "grip": "body"
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "Slender, long-legged adult dragonkin man, matte obsidian scales, crimson throat, short wedge-shaped dragon head, thin tail, long black scarf, two bronze punch daggers",
+  "idle": "He crouches low, wrapping one bronze punch dagger in the end of his scarf, watching coldly.",
+  "hurt": "He is spun right around by the blow, limbs flung out, his black scarf ripping away.",
+  "torn": "black scarf ripped in two, one shin wrap unravelling, loincloth torn ragged at the edge",
+  "debuffed": "He stumbles knock-kneed, tangled in his own trailing scarf, both daggers hanging low, dazed.",
+  "cry": "He yanks his scarf up over his snout with one dagger raised, eyes wide and fierce.",
+  "windup": "He coils low to the left in mid-stride, one punch dagger drawn far back, coldly focused.",
+  "attack": "He lunges to the right at a full sprint, punching the same dagger straight out, scarf streaming behind.",
+  "defeated": "He lies sprawled face down in mid-stride, both daggers still in his limp fists.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Lean, deer-sized four-legged drake, long running legs, narrow waist, pale gold scales with obsidian spots, small streamlined head, long thin razor-edged tail",
+  "idle": "It stands with one foreleg lifted, sharpening its razor tail against the shin, eyes alert.",
+  "hurt": "It skids off its feet, long legs tangling under it, jaws open in a yelp.",
+  "torn": "",
+  "debuffed": "It wobbles on buckling legs, head low, its razor tail dragging along the ground.",
+  "cry": "It plants its legs wide and whirls its razor tail in a loop overhead, shrieking.",
+  "windup": "It crouches with its body twisted to the left, the razor tail coiled high behind it, eyes narrowed.",
+  "attack": "It bounds up and twists, its razor tail slashing around at full length to the right, teeth bared.",
+  "defeated": "It lies in a heap, long legs folded under it, its tail limp on the ground.",
   "grip": "body"
  },
  {
@@ -260,6 +338,32 @@
   "grip": "right hand"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Curvy adult dragonkin woman, two thick chestnut braids, outward-curving tan horns, crimson-scaled tail, bronze helmet, bearded bronze war axe and wing-shaped bronze shield",
+  "idle": "She bares her fangs at her reflection in her polished winged shield, axe resting on her shoulder.",
+  "hurt": "She twists away from the blow, braids flying, as her bronze helmet flies off, teeth clenched.",
+  "torn": "helmet knocked off, scale bodice torn open at one side, skirt ripped up the hip",
+  "debuffed": "She totters with drooping axe, her winged shield dangling from her arm by its strap, exhausted.",
+  "cry": "She bites down on the haft of her axe, growling, her winged shield thrown wide.",
+  "windup": "She crouches behind her winged shield, twisted to the left, the axe drawn back low behind her, glaring.",
+  "attack": "She flings her shield aside and hacks the axe upward to the right at full stretch, teeth bared.",
+  "defeated": "She lies face down over her axe, braids spread out, her helmet on the ground beside her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Horse-sized, deep-chested crimson wyvern, upright on two taloned feet, obsidian leathery wings, gold belly, short hooked snout, long tail with an obsidian barb",
+  "idle": "It stands on one leg, slowly flexing the talons of its raised foot, barbed tail curling behind it.",
+  "hurt": "It tumbles sideways onto one wing, the membrane tearing under it, screeching in pain.",
+  "torn": "one wing membrane torn in long rips",
+  "debuffed": "It hobbles forward on the knuckles of its folded wings, beak hanging open, tail dragging.",
+  "cry": "It stamps one taloned foot, barbed tail arched high over its head, screeching.",
+  "windup": "It leans back to the left on one leg, the other taloned foot pulled up tight.",
+  "attack": "It hops to the right, raking the same taloned foot far out in front, screeching.",
+  "defeated": "It lies on its back, talons curled over its belly, wings crumpled beneath it.",
+  "grip": "body"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Adult dragonkin woman, athletic, olive skin, long scarlet ponytail, two short curved bronze horns, cream-scaled tail, single bronze pauldron, long curved sword",
   "idle": "She sights along her long curved sword at the next challenger, calm and cold.",
@@ -338,6 +442,32 @@
   "grip": "body"
  },
  {
+  "id": "shooter-normal-c",
+  "who": "Adult dragonkin woman, slender archer with a straw-blonde side braid, two thin wavy horns, long rust-scaled tail and a short curved horn bow",
+  "idle": "She draws an arrow's rust feathers slowly between her lips, watching her target calmly.",
+  "hurt": "She twists sharply around from the blow, arrows spilling out of her quiver, wincing.",
+  "torn": "long skirt ripped away up to one hip, bandeau torn at one side, bracer snapped open",
+  "debuffed": "She leans on her upright bow like a cane, knees buckling, head hanging wearily.",
+  "cry": "She leans back and aims her drawn bow straight up at the sky, fiercely proud.",
+  "windup": "She leans far back to the left, bow held sideways, the arrow drawn to her cheek.",
+  "attack": "She lunges low to the right, sideways bow thrust out, the arrow just leaving it.",
+  "defeated": "She sits slumped forward over her folded knees, her unstrung bow lying beside her.",
+  "grip": "left hand"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Small sinewy adult kobold woman with tan striped scales, lean snout, short forward-pointing horns, a padded grey cap and a long leather sling",
+  "idle": "She scratches a mark into a lead bullet with one claw, glaring coldly ahead.",
+  "hurt": "She doubles up over her belly as her pouch bursts and lead bullets fly out.",
+  "torn": "bullet pouch burst open, wool tunic ripped off one shoulder and up the thigh",
+  "debuffed": "She wobbles dizzily on crossed legs, cap over one eye, bullets dribbling from her pouch.",
+  "cry": "She clacks two lead bullets together above her head, jeering with her tongue out.",
+  "windup": "She crouches and twists far to the left, the loaded sling stretched out low behind her.",
+  "attack": "She whips the sling sidearm to the right, bent low, the lead bullet just ahead of it.",
+  "defeated": "She lies flat on her back, limbs spread, dazed among her scattered lead bullets.",
+  "grip": "right hand"
+ },
+ {
   "id": "shooter-elite-a",
   "who": "Slender dragonkin woman with rosy brown skin, tousled short copper hair, two slim upright charcoal horns, long turquoise-scaled tail and a hand-held bronze ring",
   "idle": "She breathes slowly on the bronze ring at her lips, its rim glowing red, her tail curling upward.",
@@ -413,6 +543,32 @@
   "windup": "She leans far back to the left, bucket on her hip, a red-hot coal cocked behind her head.",
   "attack": "She pitches forward to the right, throwing arm at full stretch, the red-hot coal just leaving her mitten.",
   "defeated": "She sits in a heap on the ground, the upturned bucket over her head.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-c",
+  "who": "Adult dragonkin man, broad-shouldered and muscular, copper scales, cream chest, square dragon head with two upturned horns, spined crest and three-balled spiked bolas",
+  "idle": "He lets three spiked iron balls swing from his raised fist, watching his prey coldly.",
+  "hurt": "He is bent far backward by the blow, roaring, his scale cape shattering into pieces.",
+  "torn": "scale cape shattered, wide belt snapped, loincloth torn ragged at one side but still covering him",
+  "debuffed": "He clutches his horned head with one hand, swaying, the bolas slipping from his fingers.",
+  "cry": "He flings both arms wide and roars, spiked bolas swinging from each fist.",
+  "windup": "He coils to the left, the spiked bolas swung up high behind his shoulder.",
+  "attack": "He lunges low to the right, arm flung out, the spiked bolas spinning away at shin height.",
+  "defeated": "He lies toppled heavily on his side, eyes shut, the slack bolas cords across his arm.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Small, thick-armed adult kobold man with mustard scales, a big round belly, bulldog snout with jutting jaw, one broken horn and iron throwing axes",
+  "idle": "He scrapes the crest off a looted axe with his claw, scowling at his enemies.",
+  "hurt": "He lurches forward belly-first, bellowing, as his mail shirt splits and iron rings fly.",
+  "torn": "mail shirt split open over the belly, one axe belt snapped, breeches ripped at the thigh",
+  "debuffed": "He tugs weakly at an axe stuck in his belt, stooped and panting.",
+  "cry": "He slaps his big belly and holds up a fan of throwing axes, bellowing.",
+  "windup": "He twists to the left, one throwing axe drawn back across his body past his far hip.",
+  "attack": "He stomps to the right, arm flung out backhand, the throwing axe spinning just past his fingers.",
+  "defeated": "He lies belly-up with his tongue out, his axes spilled around him.",
   "grip": "right hand"
  },
  {
@@ -494,6 +650,32 @@
   "grip": "body"
  },
  {
+  "id": "alchemist-normal-c",
+  "who": "Adult dragonkin woman, voluptuous, with tousled ember-orange hair, two charcoal corkscrew horns, a thick charcoal-scaled tail and roped clay fire pots",
+  "idle": "She lifts one claw from an open pitch pot and watches it drip, smirking wickedly.",
+  "hurt": "She arches backward from the blow with a cry, her corset laces snapping apart.",
+  "torn": "corset laces burst open, long glove shredded, one thigh plate broken off",
+  "debuffed": "She droops forward, arms limp, thick pitch dribbling from the tilted pot in her hand.",
+  "cry": "She spins a roped fire pot in a wide ring on each side, laughing wickedly.",
+  "windup": "She leans far back to the left, one leg cocked behind her, a pitch pot hanging before her.",
+  "attack": "She kicks high to the right, the clay pitch pot flying just off her boot.",
+  "defeated": "She lies stretched on her back, eyes closed, a snapped pot rope in her fist.",
+  "grip": "body"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Small, slender, long-armed adult kobold woman with burnt-orange scales, thin backswept horns, a cream cloth wound over her snout and tarred weed bundles",
+  "idle": "She pulls tarred twine tight around a weed bundle, glaring coldly over her snout cloth.",
+  "hurt": "She stumbles backward, arms flailing, as her bandolier snaps and weed bundles tumble away.",
+  "torn": "bandolier snapped, leather jack ripped open at the side, breeches torn off at one thigh",
+  "debuffed": "She coughs hard into her loosened snout cloth, hunched over, a weed bundle dangling low.",
+  "cry": "She sweeps a big weed bundle forward like a fan, leaning in with a cold glare.",
+  "windup": "She crouches and turns to the left, a weed bundle swung up high behind her.",
+  "attack": "She lunges to the right, long arm swung up underhand, the weed bundle just leaving her claws.",
+  "defeated": "She lies curled up tightly on her side, snout cloth fallen loose, weed bundles around her.",
+  "grip": "right hand"
+ },
+ {
   "id": "alchemist-elite-a",
   "who": "Small, wiry kobold woman with crimson scales, soot-black face, wide yellow eyes, a big singed wide-brimmed hat and a harness of round bombs",
   "idle": "She holds a round clay bomb under her snout and sniffs it with blissful, half-closed eyes.",
@@ -572,6 +754,32 @@
   "grip": "both hands"
  },
  {
+  "id": "artillerist-normal-c",
+  "who": "Small, lean adult kobold man with oak-brown scales, hooked snout, grey chin tuft, straight spike horns, iron skullcap and a wheeled oak bolt-thrower",
+  "idle": "He greases the crank of his loaded bolt-thrower, slyly eyeing his target.",
+  "hurt": "He bounces off his backside beside his bolt-thrower, legs in the air, grease splattering him.",
+  "torn": "quilted jack burst open at the front, one legging ripped off at the thigh",
+  "debuffed": "He dangles limply from the stuck crank of his bolt-thrower, feet dragging, worn out.",
+  "cry": "He stands on top of his bolt-thrower, waving his wrench high and shouting.",
+  "windup": "He leans far back to the left, hauling the raised crank of his loaded bolt-thrower.",
+  "attack": "He throws his whole weight down on the crank, twelve bolts flying out to the right.",
+  "defeated": "He hangs folded over the empty bolt-thrower, arms dangling, his skullcap on the ground.",
+  "grip": "both hands"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Ox-sized four-legged drake, deep-chested, ochre scales with scarlet stripes, cream throat and a long hollow scarlet crest curving back and flaring like a trumpet",
+  "idle": "It stands tall on all fours, neck arched and throat swollen, humming with half-closed eyes.",
+  "hurt": "It skids back onto its haunches, forelegs braced, squawking with its crest knocked askew.",
+  "torn": "",
+  "debuffed": "It wheezes with its neck sagging, legs splayed, its faded crest drooping to one side.",
+  "cry": "It rears its neck straight up and bellows at the sky, crest flared wide.",
+  "windup": "It rocks back to the left on its haunches, chest swollen, head and crest reared high.",
+  "attack": "It lunges to the right, neck stretched out, crest swung down and forward, roaring wide-mouthed.",
+  "defeated": "It lies collapsed on its belly, neck curled around, its long crest limp on the ground.",
+  "grip": "body"
+ },
+ {
   "id": "artillerist-elite-a",
   "who": "Towering, massively muscled dragonkin man, pewter-grey scales, two thick forward-swept horns, wine-red quilted mitts and waistcloth, giant long-handled obsidian ladle full of lava.",
   "idle": "He stands calmly with the long ladle across his shoulders, its bowl brimming with lava.",
@@ -647,6 +855,32 @@
   "windup": "It crouches back to the left, neck pulled in, huge eyes narrowed to slits.",
   "attack": "It lunges to the right with its neck stretched far out, huge eyes wide open.",
   "defeated": "It lies limp on its belly, toes splayed, its huge eyes rolled up white.",
+  "grip": "body"
+ },
+ {
+  "id": "hexer-normal-c",
+  "who": "Tall, spare-muscled adult dragonkin man with bone-coloured scales, a long gaunt dragon head, two down-swept black horns, an open black robe and a drake-skull staff",
+  "idle": "He slowly strokes the brow of the drake skull on his staff, grim and patient.",
+  "hurt": "He is wrenched halfway round by the blow, robe flying, bone collar plates snapping off, snarling.",
+  "torn": "bone collar plates broken off, one robe sleeve ripped away, robe hem in shreds",
+  "debuffed": "He hangs with his whole weight from his upright staff, knees buckling, head drooping, exhausted.",
+  "cry": "He thrusts the staff high and the drake skull gapes wide, shrieking along with him.",
+  "windup": "He coils far back to the left, staff upright beside him, his free claw drawn back high, pitiless.",
+  "attack": "He lunges to the right, staff upright behind him, his free claw hooked at full reach, wrenching pitilessly.",
+  "defeated": "He lies flat on his back on his spread robe, the drake skull resting on his chest.",
+  "grip": "right hand"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Heavy, long-bodied desert drake creature on four short legs, sand scales with dark brown diamonds, small brow spikes, hooked fangs and a big violet tail rattle",
+  "idle": "It lies coiled in a ring, swaying its raised tail rattle slowly above its head, watching coldly.",
+  "hurt": "It whips its long body into a tight knot, pieces chipping off its rattle, hissing in pain.",
+  "torn": "two rattle rings cracked off, one brow spike snapped",
+  "debuffed": "It sags in loose, slack loops, barely propping up its drooping rattle, dazed and weary.",
+  "cry": "It rears up tall on its hind legs, rattle shaking high behind it, fangs bared in warning.",
+  "windup": "It coils tightly to the left, its tail rattle cocked high and back over its body, glaring.",
+  "attack": "It uncoils to the right and snaps its tail rattle forward over its head at full stretch, hissing.",
+  "defeated": "It lies limp on its side in a loose curl, the rattle dropped flat beside its head.",
   "grip": "body"
  },
  {
@@ -728,6 +962,32 @@
   "grip": "body"
  },
  {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Curvy adult dragonkin woman with copper skin, long windblown ash-blonde hair, lyre-shaped black horns, a black scaled tail, huge ghostly gold wings and a wing-topped staff",
+  "idle": "She stands tall as a small whirlwind turns around her upright staff, hair streaming, calm and proud.",
+  "hurt": "She tumbles backward head over heels, hair and torn tabard flying, ghostly wings crumpling, gasping.",
+  "torn": "tabard ripped to a short rag, one stocking torn open, one forearm wrap unravelled",
+  "debuffed": "She trudges bent over her staff as if against a storm, only one ghostly wing left, weary.",
+  "cry": "She floats up off the ground, ghostly wings spread wide and staff raised high, shouting fiercely.",
+  "windup": "She leans far back to the left, staff upright in both hands, ghostly wings raised high.",
+  "attack": "She lunges to the right, thrusting the staff out in both hands, ghostly wings beating down.",
+  "defeated": "She lies face down over her staff, hair spread out, a few big golden feathers settling on her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Small, bony adult kobold man with cream speckled scales, a long snout, wispy white chin beard, tall thin straight horns, a black poncho and a crooked staff",
+  "idle": "He leans on his crooked staff, peering up at the sky and counting on his claws, muttering.",
+  "hurt": "He rolls over backward, bundled up in his torn poncho, black necklace stones scattering, yelping.",
+  "torn": "poncho ripped open up one side, stone necklaces snapped, cord belt broken",
+  "debuffed": "He cowers under his poncho, holding it over his head as pebbles rain down on him, miserable.",
+  "cry": "He throws his head back and howls at the sky, shaking his crooked staff high above him.",
+  "windup": "He bends far back to the left, crooked staff raised high behind his head, howling.",
+  "attack": "He yanks the crooked staff down to the right, three burning stones plunging beside it, screaming.",
+  "defeated": "He lies sprawled flat on his back, tongue out, the burnt staff across his belly.",
+  "grip": "both hands"
+ },
+ {
   "id": "area-damage-wizard-elite-a",
   "who": "Small, slender adult kobold woman with terracotta scales, one snapped horn, a frizzled crest of black spines, a patchwork shawl and a knobbed obsidian-tipped staff.",
   "idle": "She leans on her staff and warms one lifted foot over a tiny flame spout, watching slyly.",
@@ -804,6 +1064,32 @@
   "attack": "She lunges far to the right, thrusting the long fang out level with both hands.",
   "defeated": "She lies curled up tight around the long fang, its tip burnt black, eyes closed.",
   "grip": "both hands"
+ },
+ {
+  "id": "single-target-wizard-normal-c",
+  "who": "Huge-shouldered adult dragonkin man with cream scales, a heavy-jawed dragon head, back-curling black horns, a high-collared crimson robe and a floating black glass spear",
+  "idle": "He slowly turns the huge glass spear floating upright beside him with one fingertip, stern and thoughtful.",
+  "hurt": "He throws an arm across his face as his glass spear shatters in front of him, grimacing.",
+  "torn": "high collar broken off, robe skirt slashed open to the thigh, glass bead belt snapped",
+  "debuffed": "He strains with both hands to lift a crumbling, half-made glass spear off the ground, shaking.",
+  "cry": "He crushes a lump of black glass in his raised fist, splinters bursting out, roaring.",
+  "windup": "He leans back to the left, the huge glass spear floating upright above his raised hand.",
+  "attack": "He lunges to the right, arm flung down, the glass spear flying just ahead of it.",
+  "defeated": "He kneels slumped forward among black glass splinters, head bowed to the ground, his orb split in two.",
+  "grip": "body"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Ribbon-long, slender drake creature with four small-clawed legs, pearl white scales, a jade mane, long gold whiskers, tiny branching horns and a head-sized glowing pearl",
+  "idle": "It curls around its big pearl, polishing it with one long whisker, aloof and watchful.",
+  "hurt": "It bends double around its pearl to shield it, whiskers whipping and scales flying off, wincing.",
+  "torn": "one horn tip snapped, a tuft of mane torn out, a few scales chipped off",
+  "debuffed": "It plods along with drooping whiskers, dragging its clouded pearl behind it in slack coils, tired.",
+  "cry": "It arches high over its guarded pearl, mane and whiskers bristling, hissing jealously.",
+  "windup": "It rears back to the left in a tight upright spiral, squeezing the pearl high, glaring.",
+  "attack": "It springs out long to the right, thrusting the pearl forward in its coils, jaws wide.",
+  "defeated": "It lies limp in a loose heap like a dropped ribbon, its pearl just out of reach.",
+  "grip": "body"
  },
  {
   "id": "single-target-wizard-elite-a",
@@ -884,6 +1170,32 @@
   "grip": "one weapon in each hand"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Tall, slim wyvern creature on two stilt-long legs, slate blue scales, cream throat, long neck, spiky crest, narrow wings and a flat sword-long bone blade on its tail",
+  "idle": "It curls its tail forward and runs its tongue along the edge of the tail blade, coolly menacing.",
+  "hurt": "It is thrown sideways off its feet, wings flailing, bone chips flying from its tail blade, screeching.",
+  "torn": "tail blade chipped, two crest spikes snapped, one wing edge ragged",
+  "debuffed": "It tugs wearily at its tail blade, stuck deep in the ground behind it, neck drooping.",
+  "cry": "It screeches with its crest raised high, its tail blade arched overhead until the tip almost touches the crest.",
+  "windup": "It crouches low to the left, wings folded, its tail blade drawn back upright behind it, hissing.",
+  "attack": "It somersaults to the right in mid-air, its tail blade slicing upward at full reach, crest flaring.",
+  "defeated": "It lies crashed in a heap of wings and neck, its tail blade planted upright in the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Small, hard-muscled adult kobold woman with dark grey scales, turquoise war paint, small curled horns, a tall crimson feather headband and a flat club edged with obsidian shards",
+  "idle": "She bounces on her toes with the shard club resting across her shoulders, itching for a fight.",
+  "hurt": "She spins off her feet like a top, cotton stuffing and crimson feathers flying, teeth gritted.",
+  "torn": "quilted armour burst open at the midriff and one shoulder, belt snapped, headband feathers torn off",
+  "debuffed": "She hugs her club to her chest, knees knocking, her soaked armour sagging and dripping, wretched.",
+  "cry": "She shrieks through her cupped hand, club held high, crimson feathers standing on end, wild.",
+  "windup": "She twists far round to the left, shard club cocked high in both hands, snarling.",
+  "attack": "She leaps to the right, slashing the shard club out at full stretch in both hands, shrieking.",
+  "defeated": "She lies flat on her belly, feathers bent, her toothless club under one limp hand.",
+  "grip": "both hands"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "A small, lean, stringy adult kobold man with a blunt scarred snout, a glove worn as a cap, and a frosted longsword twice his height.",
   "idle": "He sits astride the huge frost longsword lying on the ground, blowing into his cupped hands, grumpy.",
@@ -962,6 +1274,32 @@
   "grip": "right hand"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Adult dragonkin woman, slender, dark brown skin, close-cropped white hair, two slender white horns, white-scaled tail, carrying a great round bronze mirror",
+  "idle": "She holds the great bronze mirror up beside her and coolly studies her foes in it.",
+  "hurt": "She staggers back behind the great mirror as the blow shakes it, wincing, her veils ripping away.",
+  "torn": "both sheer hip veils ripped away, silk bandeau torn at one side",
+  "debuffed": "She slumps wearily against her dull, tarnished mirror, barely keeping it and herself upright.",
+  "cry": "She spins the great bronze mirror on its rim with one sweeping arm, calm and commanding.",
+  "windup": "She leans far back to the left, hugging the great mirror upright against her chest, gaze steady.",
+  "attack": "She lunges to the right and thrusts the great mirror out at full reach, stern and unwavering.",
+  "defeated": "She lies flat beneath her fallen mirror, only her head, one arm and her tail sticking out.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Small, round adult kobold man, dark red scales, wide jowly snout, drooping cream moustache barbels, carrying a gold-roofed shrine with a flame on his back",
+  "idle": "He reaches back over his shoulder to feed a twig to the shrine's flame, patient and watchful.",
+  "hurt": "He pitches forward onto his toes, yelping, as roof tiles and prayer beads fly off him.",
+  "torn": "robe torn off one shoulder, one shoulder strap snapped, prayer beads burst",
+  "debuffed": "He totters bow-legged under the shrine, which has slipped sideways, its flame tiny, puffing miserably.",
+  "cry": "He claps his palms together in prayer and chants loudly, the shrine's flame towering above him.",
+  "windup": "He twists away to the left, one long sleeve gathered back high beside the shrine's flame, cheeks puffed.",
+  "attack": "He leans far to the right and sweeps his long sleeve forward, fanning hard, doggedly determined.",
+  "defeated": "He lies flat on his belly under the tilted shrine, worn out, one sandal off.",
+  "grip": "body"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Pony-sized, long-necked drake on four legs, dark bronze scales, pearl belly, translucent amber throat, trailing whiskers and a wide finned tail.",
   "idle": "It sits upright with its neck in a tall curve, slowly fanning its tail fins, watchful.",
@@ -1037,6 +1375,32 @@
   "windup": "He twists far to the left, both huge open hands drawn back behind him, glowering.",
   "attack": "He lunges to the right and claps his huge hands together at full reach, roaring.",
   "defeated": "He lies on his back, a great hulk dusted grey, his hands fallen on his belly.",
+  "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Adult dragonkin woman, athletic, ashen skin, crimson paint across the eyes, thick knotted black dreadlocks, jagged bone-white horns, black-scaled tail, holding a dragon-claw wand",
+  "idle": "She crouches and slowly scratches a tally in the air with her claw wand, lip curled.",
+  "hurt": "She doubles over the blow, snarling, dreadlocks flung forward and small bones scattering from her loincloth.",
+  "torn": "loincloth ripped short at one hip, chest wrap fraying loose, jawbone necklace snapped",
+  "debuffed": "She hunches over, clutching the wrist of her wand hand, the wand's claw curled shut, teeth gritted.",
+  "cry": "She drops to all fours like a beast, snarling, claw wand in hand and tail lashing high.",
+  "windup": "She coils back to the left, claw wand raised high behind her head, snarling.",
+  "attack": "She lunges low to the right, raking the claw wand down at full reach, howling with fury.",
+  "defeated": "She lies sprawled on her back, dreadlocks spread, the claw wand snapped in two beside her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Bear-sized carrion wyvern on two legs, soot black scales, ragged wings, long wrinkled raw pink neck, bald head, heavy hooked beak, sickly green eyes",
+  "idle": "It hunches under folded wings, its long neck twisted so its head hangs upside down, leering greedily.",
+  "hurt": "It flaps backward off the ground, squawking in outrage, scales and scraps of wing flying.",
+  "torn": "wing edges ripped ragged, a patch of scales knocked loose",
+  "debuffed": "It retches at the ground, bald neck drooping low and wings dragging, sick and shaky.",
+  "cry": "It spreads its ragged wings and stretches its neck high, hooked beak gaping in a harsh screech.",
+  "windup": "It rears back to the left, wings half raised, long neck drawn up high, beak aimed and greedy.",
+  "attack": "It lunges to the right, long neck whipped out at full length, stabbing its hooked beak down.",
+  "defeated": "It lies in a crumpled heap, bald neck flopped limply over one wing, beak hanging open.",
   "grip": "body"
  },
  {
@@ -1118,6 +1482,32 @@
   "grip": "body"
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Tall, thick-armed adult dragonkin man, deep red scales, white jaw, long dragon head, beard of white spines, ringed horns, with a man-high, shield-wide greatsword",
+  "idle": "He stands with the huge greatsword planted upright, solemnly tracing its engraved prayers with one finger.",
+  "hurt": "He buckles at the waist over the blow, jaw clenched, his scale coat bursting open.",
+  "torn": "scale coat burst open down the chest, scarf torn in half, one gauntlet knocked off",
+  "debuffed": "He trudges bent double with the huge greatsword lying across his back, grim and exhausted.",
+  "cry": "He holds the huge greatsword upright and presses his palm to its engraved prayers, chanting solemnly.",
+  "windup": "He leans back to the left, the huge greatsword held upright against his shoulder, stern and braced.",
+  "attack": "He charges to the right, slamming the flat of the upright greatsword out before him, roaring.",
+  "defeated": "He lies on his back along his fallen greatsword, hands on his chest, eyes closed.",
+  "grip": "both hands"
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Small, wide-hipped, sturdy adult kobold woman, cream scales with crimson speckles, short broad snout, thick side-curving horns, with bronze mace and round flame-painted shield",
+  "idle": "She props up her round shield and touches up its painted flames with one claw, glancing up fiercely.",
+  "hurt": "She bounces on her rump, legs in the air, furious, hood twisted and bronze scales popping off.",
+  "torn": "hood ripped half off, hauberk split up one thigh, sash torn loose",
+  "debuffed": "She peers wearily over her grounded shield, hood sagging over one eye, mace drooping to the ground.",
+  "cry": "She swings her bronze mace high to beat time, chanting at the top of her lungs.",
+  "windup": "She crouches to the left behind her shield, mace drawn back high over her head, scowling.",
+  "attack": "She stomps forward to the right and cracks the mace down past her shield's rim, bellowing.",
+  "defeated": "She kneels slumped with her forehead against her planted shield, eyes shut, the mace lying beside her.",
+  "grip": "right hand"
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Thick, powerful dragonkin woman, brown skin, cropped black curls, gold-tipped black dragon horns, heavy black-scaled tail, long crimson cape, long lance flying a crimson-gold standard.",
   "idle": "She shakes the creases out of the standard on her upright lance, calm and proud.",
@@ -1194,6 +1584,32 @@
   "attack": "He lunges right and flings out his gloved arm, the small wyvern launching claws first just off it.",
   "defeated": "He lies flat on his back, the small wyvern perched on his chest, guarding him.",
   "grip": "left hand"
+ },
+ {
+  "id": "animal-master-normal-c",
+  "who": "Lean adult dragonkin man, umber scales, cream throat, slim long-snouted dragon head, short curved horns, umber cloak, with boar spear and two ember-orange running drakes",
+  "idle": "He crouches with his boar spear upright, letting his two drakes sniff a scrap of cloth, keen-eyed.",
+  "hurt": "He is knocked off his feet backward, shocked, cloak and hunting horn flying, his two drakes scattering.",
+  "torn": "cloak torn off its burst pin, horn strap snapped, loincloth ripped at one side",
+  "debuffed": "He sways on his feet, leaning on his boar spear, both drakes cowering behind his legs.",
+  "cry": "He hoists the boar spear high and howls, his two drakes leaping up at it eagerly.",
+  "windup": "He coils back to the left, boar spear drawn back, his two drakes crouched to spring beside him.",
+  "attack": "He lunges to the right, boar spear thrust at full reach, his two drakes leaping just ahead.",
+  "defeated": "He lies curled on his side, eyes closed, his two drakes tugging worriedly at his cloak.",
+  "grip": "both hands"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Voluptuous adult dragonkin woman, golden skin, hip-length obsidian hair with straight fringe, S-curved horns, obsidian-scaled tail, with a giant crimson-and-gold snake coiled around her",
+  "idle": "She lounges in her giant snake's coils, dangling a glowing ember above its open mouth, sultry and calm.",
+  "hurt": "She doubles over with a gasp, long hair flung forward, her giant snake recoiling behind her.",
+  "torn": "belly chain snapped, skirt ripped high at the hip, one bandeau strap torn",
+  "debuffed": "She tugs in dismay at her giant snake's slack coils while it droops and looks away.",
+  "cry": "She cups her giant snake's head and kisses its snout, its coils rising proudly around her.",
+  "windup": "She leans back to the left, one arm raised high, her giant snake reared up behind her.",
+  "attack": "She points coldly to the right as her giant snake strikes out past her, jaws wide.",
+  "defeated": "She lies with her head pillowed on her limp giant snake, eyes closed, gold armlets scattered around.",
+  "grip": "body"
  },
  {
   "id": "animal-master-elite-a",

@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "A strongroom guard who braces behind a long oval shield and swings a spiked morning star.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Rosy fair human skin, full cheeks, long strawberry-blonde braid, steel-grey eyes, low dragon horns curving back along the head, heavy black tail.",
+  "expression": "daring you to try",
+  "clothes": "Full black iron plate shaped to her deep chest and wide hips, open-faced helm with crimson plume, crimson sash.",
+  "weapon": "long oval black iron shield and spiked morning star",
+  "colours": [
+   "throne black",
+   "deep crimson",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "A crocodile water-gate guard who catches blades on his armoured arm and stabs with a shortsword.",
+  "member": "vault wardens",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "true crocodile head, long heavy snout, ridged brows, no horns, no ears, swamp-green scales, black-banded back, pale green belly, copper slit eyes, heavy ridged tail.",
+  "expression": "patient, jaws slightly parted",
+  "clothes": "One huge plated bronze sleeve from neck to knuckles, black chest strap, dark green loincloth on a bronze-buckled belt, bare thighs and feet.",
+  "weapon": "broad leaf-bladed shortsword and plated bronze arm",
+  "colours": [
+   "forge bronze",
+   "swamp green",
+   "throne black"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A treasury stair keeper with a shield on each arm, battering intruders back down the steps.",
   "member": "vault wardens",
@@ -133,6 +167,40 @@
    "throne black",
    "deep crimson",
    "steel grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "A gatehouse guard who whirls a two-handed war flail, crashing its spiked iron head down.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Sunlit tan human skin, ash-brown hair in a wild shoulder-length mane, orange eyes, chin scar, thick dragon horns jutting sideways, bronze tail.",
+  "expression": "teeth clenched mid-swing",
+  "clothes": "Bronze scale bikini armour, heavy black iron shoulder plates, ember orange cloth hanging from the hip belt, black iron greaves, black leather gloves.",
+  "weapon": "two-handed war flail with spiked iron head",
+  "colours": [
+   "forge bronze",
+   "throne black",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "A big-bellied armour-breaker who drives a long two-handed war pick through helmets and breastplates.",
+  "member": "vault wardens",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "musclegut",
+  "look": "Brick-red scales, great round grey belly, wide underbitten dragon's head with jutting lower tusks, short upright dragon horns, black eyes, club-like tail.",
+  "expression": "surly, heavy-browed scowl",
+  "clothes": "Black iron collar plate over neck and shoulders, bare belly, broad studded belt, knee-length crimson kilt, iron grey shin plates.",
+  "weapon": "long two-handed war pick with iron beak",
+  "colours": [
+   "brick red",
+   "throne black",
+   "iron grey"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "A causeway spearman who thrusts, parries and sweeps with a long winged spear held two-handed.",
+  "member": "vault wardens",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Ivory scales, slim fine-snouted dragon's head, crimson fin crest down the neck, slender S-curved dragon horns, pale gold eyes, long tapering tail.",
+  "expression": "level, measuring gaze",
+  "clothes": "Long gilded scale coat open at the chest and split to the hips for striding, crimson waist sash, ivory trousers, gilded shin guards.",
+  "weapon": "long winged spear with gilded head",
+  "colours": [
+   "hoard gold",
+   "ivory",
+   "deep crimson"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "The appraisers' armed bailiff, who seizes debts by force with war axe and short sword.",
+  "member": "appraisers",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Light brown human skin, jet-black hair slicked into a long ponytail, hazel eyes, split lip scar, close-set dragon horns angled back, black-and-gold tail.",
+  "expression": "hard, collecting stare",
+  "clothes": "Black leather cuirass laced low at the chest, gold scales-shaped badge, crimson silks slung at the hips, bare thighs, black knee boots.",
+  "weapon": "bearded war axe and short sword",
+  "colours": [
+   "throne black",
+   "hoard gold",
+   "deep crimson"
+  ]
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "A sword teacher of the guard who parries and cuts with a curved sabre, one hand behind him.",
   "member": "vault wardens",
@@ -337,6 +439,40 @@
    "deep crimson",
    "forge bronze",
    "rose red"
+  ]
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "A guard stripped of her plate who charges recklessly, hacking two-handed with a snapped-off halberd.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "thick",
+  "look": "Deep umber human skin, close-shaved scalp, pale grey eyes, full lips, old blade scar over one shoulder, long straight dragon horns, iron-grey tail.",
+  "expression": "bitter, reckless glare",
+  "clothes": "Black cloth band across the chest, empty armour straps and buckles hanging loose, black iron collar, ragged crimson loincloth, heavy black boots.",
+  "weapon": "snapped-off halberd with splintered shaft and notched blade",
+  "colours": [
+   "throne black",
+   "iron grey",
+   "deep crimson"
+  ]
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "A breach fighter, first through broken doors, who leaps and rips with two bladed claw-gauntlets.",
+  "member": "vault wardens",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Black scales slashed with blood-red stripes, short savage dragon's muzzle, many old claw scars, forward-hooked dragon horns, blood-red eyes, lashing barbed tail.",
+  "expression": "snarling, ready to pounce",
+  "clothes": "Black loincloth on a bronze-ringed belt, two leather straps crossed over a bare chest, bronze knee caps, bare clawed feet.",
+  "weapon": "two bronze gauntlets with long blade claws",
+  "colours": [
+   "forge bronze",
+   "throne black",
+   "blood red"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "shooter-normal-c",
+  "who": "A rampart musketeer who fires and reloads a long flintlock musket, bayonet fixed for chargers.",
+  "member": "vault wardens",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Charcoal-grey scales, pale grey chest, square-jawed dragon's head with side whisker-spines, powder-blackened cheek, blunt level dragon horns, brass eyes, thick tail.",
+  "expression": "gruff, unhurried frown",
+  "clothes": "Deep crimson soldier's coat with brass buttons worn open over a bare chest, crossed cartridge belts, charcoal breeches, black gaiters.",
+  "weapon": "long flintlock musket with fixed bayonet",
+  "colours": [
+   "deep crimson",
+   "charcoal grey",
+   "brass"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "A gold-convoy guard who fires a short flintlock carbine, snatching paper cartridges from her chest belt.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Cool beige human skin, cropped silver hair swept to one side, ember orange eyes, silver ear rings, thin vertical dragon horns, narrow black tail.",
+  "expression": "brisk, cold-eyed focus",
+  "clothes": "Cropped black leather jacket open over a silver scale bandeau, cartridge belt across the chest, bare midriff, ember orange hip sash, tight black breeches, dusty riding boots.",
+  "weapon": "short flintlock carbine with silver fittings",
+  "colours": [
+   "throne black",
+   "silver",
+   "ember orange"
+  ]
+ },
+ {
   "id": "shooter-elite-a",
   "who": "A rampart archer who sends arrow after arrow from a short, gold-tipped horn bow.",
   "member": "vault wardens",
@@ -541,6 +711,40 @@
    "ember orange",
    "hoard gold",
    "plum purple"
+  ]
+ },
+ {
+  "id": "thrower-normal-c",
+  "who": "A front-line guard who hurls broad-bladed throwing axes, drawing each from a rack of belts.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "thick",
+  "look": "Rich brown human skin, tight dark cornrows ending in bronze rings, light brown eyes, broad nose, stout dragon horns curling outward, dark brown tail.",
+  "expression": "bullish, nostrils flared",
+  "clothes": "Short bronze breastplate, bare midriff, two crossed dark brown belts hung with axes, deep crimson shorts, bronze-plated boots.",
+  "weapon": "broad-bladed bronze throwing axes",
+  "colours": [
+   "forge bronze",
+   "dark brown",
+   "deep crimson"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "A shrine warrior who spins caged iron fireballs on short chains and lets them fly.",
+  "member": "fire priests",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Orange scales banded with black, wedge-shaped dragon's head, black throat, twisted dragon horns, bright gold eyes, singed forearms, black-ringed tail.",
+  "expression": "fierce, eyes on target",
+  "clothes": "Gold shoulder guard strapped across a bare chest, long black leather gloves, orange battle skirt with gold hem, black iron shin guards.",
+  "weapon": "burning iron cage-balls on short chains",
+  "colours": [
+   "ember orange",
+   "iron black",
+   "hoard gold"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "alchemist-normal-c",
+  "who": "A tunnel grenadier who lights fuses with his own breath and tosses round iron powder bombs.",
+  "member": "vault wardens",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "lean",
+  "look": "Rust-red scales smudged with powder, wiry dragon's head, tiny flame between the teeth, short ridged dragon horns, sharp yellow eyes, nicked tail.",
+  "expression": "tense, lips pursed to blow",
+  "clothes": "Bronze skullcap fitted around the horns, wide bomb bandolier across a bare chest, tight black leather trousers, bronze-buckled black boots.",
+  "weapon": "round black iron bombs with lit fuses",
+  "colours": [
+   "throne black",
+   "forge bronze",
+   "rust red"
+  ]
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "A sulphur priestess who smashes sealed clay pots among foes, spreading choking, burning yellow fumes.",
+  "member": "fire priests",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Pale olive human skin, straight pale-yellow hair to the waist, sulphur-yellow eyes, yellow-dusted fingers, dragon horns crusted with yellow crystals, slim black tail.",
+  "expression": "cold stare over mask",
+  "clothes": "Bronze half-mask over nose and mouth, sulphur yellow silk halter, bare midriff, black skirt slit to the hip, bronze anklets, sandals.",
+  "weapon": "wax-sealed clay pots leaking yellow fumes",
+  "colours": [
+   "sulphur yellow",
+   "throne black",
+   "forge bronze"
+  ]
+ },
+ {
   "id": "alchemist-elite-a",
   "who": "A gold assayer who splashes metal-eating test acid from a rack of glass vials.",
   "member": "appraisers",
@@ -745,6 +983,40 @@
    "deep crimson",
    "brass yellow",
    "dark brown"
+  ]
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "A weapon smith who cranks his great bronze spring-launcher and looses a wide fan of bolts.",
+  "member": "forge-masters",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bear",
+  "look": "Soot-brown scales, tan barrel belly, broad dragon's head with bristling jaw spines, chunky square-ended dragon horns, ember orange eyes, stout tail.",
+  "expression": "straining, tongue between teeth",
+  "clothes": "Soot-brown leather apron over a bare chest, bronze shoulder brace, ember orange neckerchief, heavy trousers, bronze-toed work boots.",
+  "weapon": "great bronze crank spring-launcher loaded with many bolts",
+  "colours": [
+   "forge bronze",
+   "soot brown",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "A citadel bombardier who lobs bursting shells over the whole squad from a squat, wide-mouthed mortar-gun.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Creamy tan human skin, glossy burgundy waves pinned off one ear, brass eyes, powder smudge on the jaw, dragon horns looping downward, crimson tail.",
+  "expression": "bold, chin jutting",
+  "clothes": "Black cuirass moulded to her chest, crimson short coat with brass buttons worn open, black short breeches, bare thighs, tall black boots, shell pouch.",
+  "weapon": "squat, wide-mouthed brass mortar-gun held at the hip",
+  "colours": [
+   "throne black",
+   "deep crimson",
+   "brass"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "A funeral priest who tolls a bronze bell hung from his staff, making foes' arms droop.",
+  "member": "fire priests",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "mature",
+  "look": "Faded charcoal scales, hollow-cheeked dragon's head, grey tufted chin, long dragon horns curving down past the jaw, dim crimson eyes, trailing tail.",
+  "expression": "mournful, lowered gaze",
+  "clothes": "Charcoal hooded mantle over the shoulders, bare grey-scaled chest, long crimson waist-cloth, bronze mourning chain, bare feet.",
+  "weapon": "tall staff with a hanging bronze bell",
+  "colours": [
+   "charcoal grey",
+   "forge bronze",
+   "crimson"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "A vault binding-mage who casts glowing spell-chains around foes, dragging down their arms and legs.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Cocoa-brown human skin, violet-black hair in a sculpted side roll, glowing violet eyes, violet chain-link markings around the throat, faceted black dragon horns, glossy violet tail.",
+  "expression": "cold, merciless stare",
+  "clothes": "Black iron half-breastplate over a low-cut black silk war robe slit high on both sides, gold scale collar, black iron bracers, plated black boots.",
+  "weapon": "black iron manacles on a long glowing violet chain",
+  "colours": [
+   "throne black",
+   "bright violet",
+   "hoard gold"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Candle-snuffer priest who puts out one flame after another, and a foe's strength with each.",
   "member": "fire priests",
@@ -949,6 +1255,40 @@
    "deep crimson",
    "ember orange",
    "hoard gold"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "A fire priestess who cracks an immensely long whip of living flame across the entire line.",
+  "member": "fire priests",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Warm honey human skin, hip-length crimson hair, ember orange eyes, gold flame painted on the brow, wide-swept red dragon horns, thick crimson tail.",
+  "expression": "scornful, commanding glare",
+  "clothes": "Gold breast cups joined by fine chains, long crimson loin-silks on a gold hip belt, long gold gloves, gold heeled sandals.",
+  "weapon": "immensely long whip of living flame, gold handle",
+  "colours": [
+   "deep crimson",
+   "hoard gold",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "A crocodile fire priest who opens his long jaws and breathes a broad sheet of flame.",
+  "member": "fire priests",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "true crocodile head, long heavy snout, ridged brows, no horns, no ears, sand-gold scales, white belly, fire-lit throat, orange slit eyes, heavy ridged tail.",
+  "expression": "jaws gaping, eyes blazing",
+  "clothes": "Wide layered gold collar over a bare chest, white pleated kilt with gold belt, gold armbands, bare feet.",
+  "weapon": "broad sheet of flame from his long jaws",
+  "colours": [
+   "sand gold",
+   "white",
+   "ember orange"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "A war mage of the guard who aims a ruby-headed sceptre and fires one crimson ray.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "athletic",
+  "look": "Dark tan human skin, black jaw-length hair with one ruby-red streak, glowing red eyes, sharp cheekbones, backward-hooked dragon horns, dark bronze tail.",
+  "expression": "one eye shut, aiming",
+  "clothes": "Bronze scale bodice, black half-cape over the left shoulder, black hip guards, bare upper thighs, plated bronze thigh boots.",
+  "weapon": "bronze sceptre with a large glowing ruby head",
+  "colours": [
+   "ruby red",
+   "forge bronze",
+   "throne black"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "A battle priest who swells one huge fireball between his staff's bronze prongs, then hurls it.",
+  "member": "fire priests",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Blue-black scales, orange throat and chest, long-jawed dragon's head, bronze rings in the brow ridge, tall arching dragon horns, flame-orange eyes, smooth tail.",
+  "expression": "grimacing with held power",
+  "clothes": "Long orange stole hanging over a bare chest, black pleated trousers, broad bronze belt, bronze wrist cuffs, bare feet.",
+  "weapon": "two-pronged bronze staff holding a huge fireball",
+  "colours": [
+   "ember orange",
+   "forge bronze",
+   "throne black"
+  ]
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Lens-keeper who focuses shrine fire through a disc of ember-glass into one piercing beam.",
   "member": "fire priests",
@@ -1153,6 +1527,40 @@
    "ember orange",
    "amber",
    "deep crimson"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-c",
+  "who": "A rune-smith who breathes on his great crescent axe until it glows, then cleaves burning wounds.",
+  "member": "forge-masters",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Dark brown scales with molten-yellow runes glowing down both arms, blunt-nosed dragon's head, braided chin barbels, broad flat dragon horns, yellow eyes, massive tail.",
+  "expression": "brooding, smoke-breathing glower",
+  "clothes": "Rune-cut bronze shoulder plates on a leather harness, bare chest, soot-brown leather kilt, bronze belt, heavy brown boots.",
+  "weapon": "great crescent axe glowing molten yellow",
+  "colours": [
+   "soot brown",
+   "forge bronze",
+   "molten yellow"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "A stocky vault guard who grows jagged golden crystal along her bardiche and hews with it.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "thick",
+  "look": "Warm russet-brown human skin, blunt black fringe, thick low ponytail, glowing yellow eyes, broad cheekbones, stout dragon horns angled back, blunt bronze-scaled tail.",
+  "expression": "stubborn, heavy-browed glare",
+  "clothes": "Bronze plate cuirass, one large bronze pauldron with golden crystals sprouting from it, black scale skirt cut short, bare thighs, heavy bronze boots.",
+  "weapon": "heavy long-bladed bardiche sheathed in jagged glowing golden crystal",
+  "colours": [
+   "forge bronze",
+   "crystal gold",
+   "throne black"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "A horn-priest who sounds a great curled bronze war horn, its golden flames shielding his comrades.",
+  "member": "fire priests",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Dull gold scales, crimson underbelly, broad dragon's head with puffed cheeks, tightly spiralled dragon horns, dark red eyes, paddle-tipped tail.",
+  "expression": "puffing hard, brows raised",
+  "clothes": "Gold scale mantle across the shoulders, bare chest, crimson battle skirt with bronze studs, wide bronze belt, bronze-strapped sandals.",
+  "weapon": "great curled bronze war horn breathing golden flame",
+  "colours": [
+   "hoard gold",
+   "crimson",
+   "forge bronze"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "A torchbearer priestess who touches her tall torch-staff to guards' weapons, setting them helpfully ablaze.",
+  "member": "fire priests",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Soft cream human skin, peach-coloured hair in one long side plait, light orange eyes, tiny gold scales under the eyes, leaf-thin dragon horns, cream tail.",
+  "expression": "solemn, encouraging nod",
+  "clothes": "Backless ember orange silk gown with cream hem, slit at one leg, gold circlet, gold upper-arm bands, bare feet.",
+  "weapon": "tall gold torch-staff with a bright flame",
+  "colours": [
+   "ember orange",
+   "hoard gold",
+   "cream"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Standard-bearer whose glowing war banner hardens the scales of every guard beneath it.",
   "member": "vault wardens",
@@ -1357,6 +1799,40 @@
    "deep crimson",
    "ember orange",
    "lavender"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "A curse-priest whose dragon-headed bronze staff glares with ember-glass eyes, setting whoever it faces slowly smouldering.",
+  "member": "fire priests",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "lean",
+  "look": "Garnet-red scales, bony hook-snouted dragon's head, gold paint ringing both eyes, rows of small brow spikes, wavy-edged dragon horns, orange eyes, bony tail.",
+  "expression": "malicious, sidelong glare",
+  "clothes": "Gilded scale mantle over narrow shoulders, bare lean chest, long garnet red silk waist-cloth, bronze arm rings, gold-strapped sandals.",
+  "weapon": "dragon-headed bronze staff with glowing ember-glass eyes",
+  "colours": [
+   "garnet red",
+   "forge bronze",
+   "hoard gold"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "A knot witch who burns knotted red cords in a bronze fire-bowl, raising welts on foes.",
+  "member": "fire priests",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Milky human skin, heavy black hair with red cords knotted through it, dark-rimmed scarlet eyes, dragon horns wound in red cord, bronze-black tail.",
+  "expression": "spiteful, cruel half-smile",
+  "clothes": "Crimson cord harness knotted over a low black silk bodice, sheer black skirt over black briefs, bronze belt, cord-wrapped wrists, bare feet.",
+  "weapon": "bronze fire-bowl and burning knotted red cords",
+  "colours": [
+   "deep crimson",
+   "throne black",
+   "forge bronze"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "paladin-normal-c",
+  "who": "An oath-knight who holds the front with a long warhammer, a holy lantern healing those nearby.",
+  "member": "fire priests",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "thick",
+  "look": "Freckled fair human skin, strong round face, short wavy auburn hair, warm brown eyes, sturdy dragon horns rising in a wide V, golden-brown tail.",
+  "expression": "steady, unyielding frown",
+  "clothes": "Full gilded plate over broad hips and chest, crimson surcoat split at the sides, white-glowing lantern hung from her belt, gilded sabatons.",
+  "weapon": "long gilded warhammer and glowing belt lantern",
+  "colours": [
+   "hoard gold",
+   "deep crimson",
+   "warm white"
+  ]
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "A shrine knight who pins attackers with a long war fork, his glowing breastplate healing allies.",
+  "member": "fire priests",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Burnished bronze scales, cream jaw, heavy-chinned dragon's head, three claw scars on one cheek, thick crescent dragon horns, kind orange eyes, strong tail.",
+  "expression": "resolute, protective stare",
+  "clothes": "Black breastplate with a round ember-glass window glowing at its centre, bare scaled arms, long orange war skirt split in front, bronze belt, black greaves.",
+  "weapon": "long three-pronged bronze war fork",
+  "colours": [
+   "throne black",
+   "ember orange",
+   "forge bronze"
+  ]
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Shrine-carrier with a burning altar strapped to his back, holding the front with a poleaxe.",
   "member": "fire priests",
@@ -1561,6 +2071,40 @@
    "deep crimson",
    "hoard gold",
    "ash grey"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "A fasting shrine monk who strikes with stiff, flame-tipped fingers and breathes his wounds closed.",
+  "member": "fire priests",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Ash-grey scales, narrow serene dragon's head, orange dots down the snout, short smooth dragon horns, half-closed orange eyes, thin supple tail.",
+  "expression": "eyes half-shut, tranquil",
+  "clothes": "Crimson robe worn off one shoulder, its hem tucked high into a rope belt, bare thighs, long wooden prayer beads, bare feet.",
+  "weapon": "stiff bare fingers tipped with small flames",
+  "colours": [
+   "crimson",
+   "ash grey",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "An unarmed-combat guard who rushes in close with hammering elbows and headbutts, her cuts steaming shut.",
+  "member": "vault wardens",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Reddish-tan human skin, brick-red hair in two tight boxer braids, dark amber eyes, taped nose, short dragon horns bent close to the skull, brick-red tail.",
+  "expression": "glaring over raised guard",
+  "clothes": "Bronze brow plate, black chest wrap, bare midriff, bronze-studded black short trunks, rope-wrapped forearms, bronze elbow caps, bare feet.",
+  "weapon": "bronze-capped elbows and bronze-plated forehead",
+  "colours": [
+   "throne black",
+   "forge bronze",
+   "brick red"
   ]
  },
  {

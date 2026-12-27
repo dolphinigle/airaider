@@ -26,6 +26,32 @@
   "grip": "one weapon in each hand"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Adult woman knight, athletic, dark brown skin, tight black cornrows, crimson tabard over sleeveless mail, very long crimson kite shield and straight steel-headed spear.",
+  "idle": "She slowly spins her long kite shield on its point with one hand, spear upright, glaring.",
+  "hurt": "She is bowled over sideways to the left, her shield arm flung wide, teeth clenched.",
+  "torn": "crimson tabard ripped down the side, one plate greave broken off, mail torn at the waist",
+  "debuffed": "She trudges bent double under the long shield on her back, leaning wearily on her spear.",
+  "cry": "She vaults up onto the top of her planted shield, spear high, shouting fiercely over it.",
+  "windup": "She coils away to the left behind her planted shield, spear drawn back high, glaring.",
+  "attack": "She lunges over the top of her planted shield, stabbing the spear down to the right.",
+  "defeated": "She lies flat on the ground beneath her long kite shield, only her greaves sticking out.",
+  "grip": "right hand"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Burly adult man, big round belly and massive forearms, crimson hood, long drooping black moustache, torn white robe, chest-high oak pavise and spiked cudgel.",
+  "idle": "He leans his big belly on the standing pavise, spiked cudgel dangling over it, scowling.",
+  "hurt": "He staggers back as his oak pavise bursts into big splinters in front of him, grimacing.",
+  "torn": "white robe torn open off both shoulders, crimson hood ripped, pavise corner broken off",
+  "debuffed": "He sways with his hood fallen over his eyes, groping blindly for the pavise beside him.",
+  "cry": "He hoists the heavy oak pavise high overhead with both arms, lips shut in a grim scowl.",
+  "windup": "He coils away to the left behind his pavise, the spiked cudgel drawn back high, scowling.",
+  "attack": "He swings the spiked cudgel round the side of his pavise, far out to the right, scowling.",
+  "defeated": "He lies on his back across his fallen pavise, belly up, arms limp, the cudgel beside him.",
+  "grip": "right hand"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A huge, bear-bodied human man, a gaoler with a bald head and enormous braided red beard, carrying a barred iron cell door as a shield and a long iron bar.",
   "idle": "He peers out between the bars of his upright cell door, the iron bar on his shoulder, glowering.",
@@ -101,6 +127,32 @@
   "windup": "She coils away to the left, the long axe drawn back upright in both hands, frowning coldly.",
   "attack": "She lunges to the right, sweeping the long axe low along the ground at full reach, grim.",
   "defeated": "She lies face down, plaits spread on the ground, the axe stuck upright beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Huge muscular adult tiger-man, tiger's head, orange fur with black stripes, long striped tail, one large white shoulder plate, blackened plated kilt, enormous broad falchion.",
+  "idle": "He stands with the huge falchion resting across the back of his neck, tail curling, growling low.",
+  "hurt": "He digs his claws into the ground and skids backward, snarling, as plates snap off his kilt.",
+  "torn": "white shoulder plate cracked in half, plates broken off the kilt, its white cloth ripped short",
+  "debuffed": "He sags on bent legs, panting with his tongue out, propped heavily on his upright falchion.",
+  "cry": "He rakes his claws down the blade of his upright falchion, roaring with jaws wide open.",
+  "windup": "He rears up and coils away to the left, the huge falchion raised overhead in both hands.",
+  "attack": "He cleaves the huge falchion straight down to the right with both hands, roaring.",
+  "defeated": "He lies curled on his side, eyes shut, one arm over his falchion, his tail limp.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Voluptuous adult woman knight in full blackened plate with silver-edged shoulders, black helm with raised visor, tall crimson plume, dark red hair, long flanged great mace.",
+  "idle": "She rests the head of her great mace on a crushed helmet, both hands on the shaft, merciless.",
+  "hurt": "She drops hard to one knee, her shoulder plate crumpling, leaning on her mace with gritted teeth.",
+  "torn": "one shoulder plate crumpled, breastplate cracked open over dark cloth, one thigh plate gone",
+  "debuffed": "She fumbles with one hand at her jammed-shut visor, stooping blindly, the great mace dangling low.",
+  "cry": "She lifts a crushed helmet high on the head of her great mace, shouting coldly.",
+  "windup": "She twists far round to the left, the great mace drawn back high in both hands, jaw set.",
+  "attack": "She swings the great mace round at head height, far out to the right with both hands, merciless.",
+  "defeated": "She sits slumped on the ground in dented plate, her crimson plume drooping over her face.",
   "grip": "both hands"
  },
  {
@@ -182,6 +234,32 @@
   "grip": "right hand"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Lean weathered adult man, long grey-streaked brown hair tied back, short beard, sleeveless gold-riveted leather brigandine, crimson cloak wound round one forearm, basket-hilted broadsword.",
+  "idle": "He picks grit from the basket hilt of his upright broadsword, glancing up with a wary squint.",
+  "hurt": "He stumbles sideways, his cloak-wrapped arm thrown up, wincing as gold rivets pop off his brigandine.",
+  "torn": "brigandine burst open across the chest, breeches ripped at the thigh, wide sword belt snapped",
+  "debuffed": "He stumbles over the long crimson cloak trailing loose from his forearm, his broadsword drooping, dazed.",
+  "cry": "He bangs the basket hilt of his broadsword against his steel gorget, shouting hoarsely.",
+  "windup": "He crouches and coils away to the left, the broadsword drawn far back behind his hip, squinting.",
+  "attack": "He cuts the broadsword upward to the right at full stretch, rising from his crouch, teeth bared.",
+  "defeated": "He sits slumped with his chin on his gorget, holding a broadsword snapped off at the hilt.",
+  "grip": "right hand"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Curvy adult dragonkin woman, two upward-curving bronze horns, bronze scaled tail, wavy dark brown hair, cropped white breastplate, short crimson skirt, long-beaked war pick and dagger.",
+  "idle": "She scratches behind one horn with the beak of her war pick, dagger on her hip, cocky.",
+  "hurt": "She is spun right round by the blow, tail and hair whipping about her, snarling.",
+  "torn": "one white shoulder plate split, crimson skirt ripped up the hip, one greave gone",
+  "debuffed": "She reels with one hand clutching her horned head, the war pick dragging behind her.",
+  "cry": "She taps her bare midriff with the tip of her dagger, chin high, shouting a taunt.",
+  "windup": "She coils away to the left, the war pick raised high behind her horns, dagger low, cocky.",
+  "attack": "She lunges and hooks the war pick's beak down to the right, tail streaming behind, fierce.",
+  "defeated": "She lies on her side, worn out, one hand still on the war pick stuck in the ground.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "Adult man, a lean ginger tabby catfolk officer with a cat's head, torn left ear, striped tail, white uniform jacket, crimson sash, rapier and iron manacles.",
   "idle": "He lazily spins an open manacle around one finger, rapier resting on his shoulder, smirking smugly.",
@@ -260,6 +338,32 @@
   "grip": "one weapon in each hand"
  },
  {
+  "id": "berserker-normal-c",
+  "who": "Slender adult woman zealot, deep brown skin, short uneven black twists, white ash handprint on her chest, white chest wrap, torn brown loincloth, long upright-bladed war scythe.",
+  "idle": "She whets the blade of her upright war scythe with a stone, hunched close and wide-eyed with eagerness.",
+  "hurt": "She lunges on into the blow, shrieking, her chest wrap tearing loose and streaming behind her.",
+  "torn": "chest wrap torn to one band covering the bust, loincloth ripped off the hip wraps",
+  "debuffed": "She totters round her upright war scythe, clinging to the pole with both arms, dizzy.",
+  "cry": "She tears at her own hair with one hand, war scythe upright in the other, shrieking with joy.",
+  "windup": "She crouches and coils away to the left, the war scythe drawn back in both hands, shrieking.",
+  "attack": "She sweeps the war scythe wide at knee height to the right with both hands, shrieking.",
+  "defeated": "She lies curled up on the ground around the pole of her war scythe, eyes closed, quiet.",
+  "grip": "both hands"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Muscular adult leopard-man, leopard's head in a ragged crimson hood, golden fur with black rosettes, long spotted tail, grey loincloth, long-shafted spiked morning star.",
+  "idle": "He crouches, slowly rolling the morning star's spiked head under his palm, fangs bared.",
+  "hurt": "He twists in midair, claws spread and tail whipping, his crimson hood ripping apart.",
+  "torn": "crimson hood and shoulder cloth ripped in half, loincloth torn short, shin wraps hanging loose",
+  "debuffed": "He slinks low to the ground, ears flat, dragging the morning star behind him by its shaft.",
+  "cry": "He drops his jaw wide open, fangs bare, shaking the morning star overhead in both hands.",
+  "windup": "He crouches and coils away to the left, the morning star raised high in both hands, fangs bared.",
+  "attack": "He leaps to the right, battering the morning star down with both hands, tail streaming, fangs bared.",
+  "defeated": "He lies crumpled face down, the hood over his face, his tail limp, the morning star beside him.",
+  "grip": "both hands"
+ },
+ {
   "id": "berserker-elite-a",
   "who": "A huge, heavily muscled dark green orc man with a shaved head and one broken tusk, chains across his bare chest, swinging long chains with square iron weights.",
   "idle": "He swings one iron weight idly on its chain beside his ankle, brooding and heavy-browed.",
@@ -335,6 +439,32 @@
   "windup": "She crouches low, twisted away to the left, the heavy crossbow drawn back upright against her shoulder.",
   "attack": "She springs up to the right, crossbow thrust out at full reach, the silver bolt just leaving it.",
   "defeated": "She lies toppled backward over her folded legs, eyes closed, the crossbow fallen beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-c",
+  "who": "Adult human woman, curvy markswoman with a low black bun and brass pin, steel breastplate, long split white skirt, very long matchlock musket and forked iron stand.",
+  "idle": "She calmly pours powder from a brass flask down the barrel of her upright matchlock.",
+  "hurt": "She lurches sideways and grabs at her toppling forked stand, startled, her long skirt ripping.",
+  "torn": "long white skirt ripped up to the hip, one thigh boot split open, powder belt snapped",
+  "debuffed": "She droops wearily over the stock of her upright matchlock, its burnt-out match cord hanging limp.",
+  "cry": "She drums her ramrod hard against her steel breastplate, chin high, coldly daring the enemy.",
+  "windup": "She twists far away to the left, the matchlock held by its barrel, butt high behind her shoulder.",
+  "attack": "She swings the matchlock by its barrel to the right at full stretch, its heavy butt smashing home.",
+  "defeated": "She sits folded over the matchlock in her lap, head down, white skirt pooled around her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Adult wolf-headed man, muscular, brindled grey-brown fur, pricked ears and bushy tail, open sleeveless brown hooded coat, crimson sash, yew longbow taller than himself.",
+  "idle": "He sniffs the feathers of a long arrow, his towering longbow upright beside him, ears pricked.",
+  "hurt": "He yelps with his head flung back, tail tucked, as his hood rips away.",
+  "torn": "hood ripped off, coat split down one side, leather bracer burst open",
+  "debuffed": "He clings to his upright longbow to stay standing, ears drooping and tail hanging limp.",
+  "cry": "He snaps an arrow in two between his jaws, growling, his tall longbow held upright.",
+  "windup": "He rolls back to the left, both feet against the upright longbow, hauling the arrow to his chest.",
+  "attack": "He lies back, legs thrust out to the right against the longbow, the heavy arrow just leaving it.",
+  "defeated": "He lies curled on his side among spilled arrows, eyes shut, his unstrung longbow beside him.",
   "grip": "both hands"
  },
  {
@@ -416,6 +546,32 @@
   "grip": "both hands"
  },
  {
+  "id": "shooter-normal-c",
+  "who": "Adult human woman, thick and sturdy, short white-blonde ponytail, black steel cuirass edged in gold, bare arms, tight white shorts, tall black boots, short double-barrelled carbine.",
+  "idle": "She thumbs two cartridges into her broken-open carbine, frowning impatiently at the enemy.",
+  "hurt": "She twists away from the blow with gritted teeth, ponytail whipping, clutching her carbine close.",
+  "torn": "cuirass cracked open at the side, one glove torn off, white shorts ripped at the hip",
+  "debuffed": "She plods along bent over, worn out, her carbine hanging broken open and empty.",
+  "cry": "She thrusts her carbine straight up at the sky and shouts the advance, one boot forward.",
+  "windup": "She leans far back to the left, the carbine drawn upright against her shoulder, scowling.",
+  "attack": "She lunges to the right behind her levelled carbine, stock at her shoulder, firing both barrels.",
+  "defeated": "She slumps on her knees, head hanging, propped on her carbine with its muzzles in the ground.",
+  "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Huge adult orc man, slab-chested, moss green skin, long upright tusks, thick black sideburns, open crimson long coat, many-barrelled pepperbox pistol and short black truncheon.",
+  "idle": "He slowly turns the barrels of his pepperbox with one thick finger, lip curled in menace.",
+  "hurt": "He grunts as his jaw is knocked sideways, his big body buckling, coat splitting apart.",
+  "torn": "crimson coat split up the back, one sleeve torn off, wide black belt snapped",
+  "debuffed": "He sags forward, dazed, truncheon dangling from his wrist by its strap, coat dragging behind.",
+  "cry": "He bangs his truncheon against the barrels of his pepperbox, bellowing at the enemy.",
+  "windup": "He rears back to the left, truncheon raised high behind his head, pepperbox held low, snarling.",
+  "attack": "He throws his whole weight to the right, clubbing the truncheon down at full reach, snarling.",
+  "defeated": "He lies flat on his spread coat, out cold, the broken pepperbox's barrels scattered around him.",
+  "grip": "right hand"
+ },
+ {
   "id": "shooter-elite-a",
   "who": "A slender elf man, a knight-archer with pointed ears, waist-length straight black hair, short gold breastplate, white half-cape and a short recurved black bow.",
   "idle": "He balances the black bow upright on one fingertip, calm and aloof, his long hair stirring.",
@@ -494,6 +650,32 @@
   "grip": "both hands"
  },
  {
+  "id": "alchemist-normal-c",
+  "who": "Adult human woman, voluptuous, chestnut-brown skin, long glossy black waves, white cloth over nose and mouth, short crimson coat, long black gloves, big satchel of linen sacks.",
+  "idle": "She pulls the cord of a small linen sack tight with her teeth, glaring haughtily.",
+  "hurt": "She stumbles sideways, hair flying, clutching her coat closed as its buttons burst off.",
+  "torn": "face cloth torn loose, crimson coat ripped open at waist and shoulder, one long glove shredded",
+  "debuffed": "She stoops and rubs her streaming eyes, blinded, covered in white powder from head to foot.",
+  "cry": "She claps her gloved hands high before her, white powder bursting out, eyes blazing with scorn.",
+  "windup": "She leans far back to the left, a linen sack of quicklime held high behind her, glaring.",
+  "attack": "She hurls herself to the right, arm outstretched, the linen sack just leaving her hand, trailing powder.",
+  "defeated": "She sits slumped on the ground, head bowed, her empty satchel upside down in her lap.",
+  "grip": "right hand"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Adult elf man, slender, long pointed ears, chin-length white-blond hair, short white uniform jacket, holed brown leather half-apron, elbow-length gloves, round wicker-cased flasks of green acid.",
+  "idle": "He plucks at a fresh hole in his apron with disgust, an acid flask in his other hand.",
+  "hurt": "He curls around his flask satchel, hugging it in alarm, as his white jacket tears open.",
+  "torn": "white jacket torn open across the chest, half-apron ripped in two, one long glove split",
+  "debuffed": "He sags sideways under the weight of his flask satchel, sickly, his gloves eaten into rags.",
+  "cry": "He holds up a steel breastplate and drips green acid through its melted hole, sneering.",
+  "windup": "He coils away to the left, the wicker-cased flask drawn back past his far shoulder, lip curled.",
+  "attack": "He whips his arm backhanded to the right at full stretch, the wicker-cased flask just leaving his fingers.",
+  "defeated": "He lies crumpled on his side among empty wicker casings, his apron eaten to shreds.",
+  "grip": "right hand"
+ },
+ {
   "id": "alchemist-elite-a",
   "who": "A lean, dark-skinned man in a black beaked mask with long tied-back locs, a long grey coat open on his bare chest, and a long pole hung with brimstone pots.",
   "idle": "He slowly turns his upright pole, the brimstone pots swinging around its top, staring without a blink.",
@@ -569,6 +751,32 @@
   "windup": "She twists away to the left, swinging the swivel gun back low by its strap with both hands.",
   "attack": "She heaves the swivel gun up to the right with both hands and fires, teeth gritted.",
   "defeated": "She lies on her back across her gun, limp, silver scrap scattered all around her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Adult human woman, slender, long black low ponytail, soot-smudged cheek, black leather shoulder cape, white uniform dress slit to both hips, heavy black gauntlets, long oak box of rocket arrows.",
+  "idle": "She slots a rocket arrow into the oak box standing upright before her, eyes narrowed.",
+  "hurt": "She turns her back to the blow and wraps herself around the oak box, teeth clenched.",
+  "torn": "one long white sleeve ripped off, dress torn at the side, leather cape in tatters",
+  "debuffed": "She buckles at the knees under the oak box on her back, its rocket arrows dripping wet.",
+  "cry": "She brandishes one burning rocket arrow overhead like a torch, shouting, the oak box under her arm.",
+  "windup": "She leans far back to the left, hugging the loaded oak box upright, teeth clenched.",
+  "attack": "She lunges and thrusts the oak box to the right, rocket arrows bursting out in a tight fan.",
+  "defeated": "She lies face down over the split, empty oak box, her ponytail trailing on the ground.",
+  "grip": "both hands"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Adult dragon-headed man, muscular, copper scales, two ridged horns, blunt snout, long heavy tail, bare cream-scaled chest, blackened shoulder plates, white tabard, thick iron-tubed fire lance.",
+  "idle": "He scrapes soot from the iron mouth of his upright fire lance with one claw, watching the enemy.",
+  "hurt": "He rears sideways, roaring in pain, tail lashing, as his shoulder plate bursts apart.",
+  "torn": "one shoulder plate burst apart, white tabard torn to a short strip, one gauntlet broken",
+  "debuffed": "He slouches with horns drooping and tail limp, the fire lance's mouth sagging between his feet.",
+  "cry": "He roars through the hollow fire lance, holding it to his jaws like a great horn.",
+  "windup": "He leans back to the left on his tail, the fire lance upright beside his horns, jaws clenched.",
+  "attack": "He stamps forward and tips the fire lance down level to the right at full reach, roaring.",
+  "defeated": "He lies on his belly, horns on the ground, tail curled around his burst fire lance.",
   "grip": "both hands"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "right hand"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Adult man, mature broad-chested mage with shaved head and neat white beard, stiff-shouldered black mantle, heavy lead neck chain, head-sized floating lead orb.",
+  "idle": "He stands heavy and still while the lead orb slowly circles his waist, staring gravely.",
+  "hurt": "He folds double around a blow to the belly, his heavy neck chain bursting apart.",
+  "torn": "neck chain burst, black mantle ripped off one shoulder, white robe torn open to the waist",
+  "debuffed": "He stoops low, dragged down by his neck chain toward the lead orb, straining grimly.",
+  "cry": "He presses his palm down over the floating lead orb, crushing an empty helmet flat beneath it.",
+  "windup": "He leans far back to the left, the lead orb floating high beneath his raised palm.",
+  "attack": "He lunges to the right, pressing the floating lead orb down low with his outstretched palm.",
+  "defeated": "He lies flat on his belly, the lead orb sunk heavily into the mantle on his back.",
+  "grip": "right hand"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Adult elf woman, curvy, with pointed ears, high pale gold ponytail, long wax-brown coat, bare thighs and a head-sized amber lens on a long handle.",
+  "idle": "She polishes the big amber lens with her gloved thumb, looking over it with cold contempt.",
+  "hurt": "She doubles over from a blow to the stomach, coat buttons flying, the lens swinging wide.",
+  "torn": "coat burst open and off one shoulder, one glove torn away, one boot ripped down",
+  "debuffed": "She leans wearily on the long handle of her clouded lens, knees buckling, head hanging.",
+  "cry": "She holds the lens upright and crooks one gloved finger, sternly summoning the next suspect.",
+  "windup": "She twists away to the left, the long-handled lens drawn back high behind her shoulder.",
+  "attack": "She sweeps the lens out to the right at full reach, glaring after it with contempt.",
+  "defeated": "She kneels bowed to the ground over the scattered amber shards of her broken lens.",
+  "grip": "right hand"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A lean elf man with pointed ears, waist-long ash-blond hair, an open sleeveless ivory robe, broad gold shoulder collar and golden hand scales with violet pans.",
   "idle": "He holds up the golden scales and sets a feather on one pan, coldly attentive.",
@@ -725,6 +959,32 @@
   "windup": "She twists away to the left, the big open lantern swung far back in one hand.",
   "attack": "She lunges to the right, swinging the big open lantern forward at arm's length, lips pursed.",
   "defeated": "She sits slumped on the ground over her closed, dark lantern, spectacles slipping off.",
+  "grip": "right hand"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Tall adult woman, athletic, with loose ash-brown hair, two thin temple braids, thick white fur collar, steel corset, bare arms and a heavy iron-shod staff.",
+  "idle": "She hugs the upright staff close, warming her bare arms at its glowing head, watching sternly.",
+  "hurt": "She skids backward on her heels, bent forward, clinging to her staff as her fur collar tears.",
+  "torn": "fur collar and mantle half torn off, corset plate dented and hanging, skirt ripped short",
+  "debuffed": "She huddles shivering inside her fur collar, hunched against her dim staff.",
+  "cry": "She stamps one steel-toed boot hard, shouting, as golden cracks race out across the ground.",
+  "windup": "She leans back to the left, staff held upright, one knee raised high to stomp.",
+  "attack": "She stomps the leaning staff down to the right with her boot, shouting furiously.",
+  "defeated": "She lies curled on her side on the cracked ground beside her staff, split lengthwise.",
+  "grip": "both hands"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Adult elf man, lean, with deep tan skin, pointed ears, long wavy black hair, high-collared crimson robe open over a bare chest, slim silver sword.",
+  "idle": "He traces the signs on his upright silver sword with one fingertip, ghostly blades circling him.",
+  "hurt": "He staggers sideways, robe flying open, as his silver belt snaps and the ghostly blades shatter.",
+  "torn": "silver belt snapped, crimson robe ripped off one shoulder, one trouser leg torn open",
+  "debuffed": "He sways on his feet, sword drooping, under ghostly blades that hang crooked above him.",
+  "cry": "He snaps his fingers high, haughtily, and the ghostly blades around him all point right.",
+  "windup": "He arches back to the left, silver sword pointed straight up, ghostly blades hanging above him.",
+  "attack": "He sweeps the silver sword down to the right, ghostly blades plunging close in front of it.",
+  "defeated": "He lies on his back across his spread robe, a few faint ghostly blades fallen beside him.",
   "grip": "right hand"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "right hand"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Adult orc woman, curvy, with olive-green skin, small tusks, wavy black hair over one eye, black hooded capelet, long slit skirt and clawed iron gauntlet.",
+  "idle": "She lets fire drip from one iron claw to the next, watching with smouldering hatred.",
+  "hurt": "She lurches sideways, hair flying, her clawed gauntlet flung wide as her capelet tears away.",
+  "torn": "capelet torn away, bodice laces snapped but still covering the bust, skirt ripped to both hips",
+  "debuffed": "She trudges bent over, her cold iron gauntlet dragging on the ground like a dead weight.",
+  "cry": "She rakes her iron claws down through the air, leaving burning claw marks, snarling.",
+  "windup": "She coils back to the left, her clenched iron gauntlet raised high above her head.",
+  "attack": "She lunges to the right, yanking her clenched iron gauntlet down hard, snarling with hatred.",
+  "defeated": "She lies face down, her iron gauntlet open on the ground, one tiny flame in its palm.",
+  "grip": "body"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Adult man, slender, with jaw-length side-parted black hair, long white high-collared coat open over a bare toned chest, black gloves, short two-pronged iron wand.",
+  "idle": "He stands side-on, coolly drawing a thin bright thread from the wand's two prongs.",
+  "hurt": "He twists side-on to let the blow scrape past, his white coat sleeve ripping away.",
+  "torn": "one coat sleeve ripped off, coat tail in shreds",
+  "debuffed": "He clutches his high collar shut, swaying, the wand dangling loosely from his other hand.",
+  "cry": "He kisses the upright wand in a duellist's salute, his eyes cold and deadly.",
+  "windup": "He leans back to the left, side-on, the wand drawn up high beside his head.",
+  "attack": "He lunges to the right like a duellist, wand thrust out level at full reach, deadly calm.",
+  "defeated": "He lies straight on his back, the wand with its bent prongs resting on his chest.",
+  "grip": "right hand"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Huge muscular lion-headed knight, a man with tawny fur, thick braided dark-gold mane, tufted tail, enormous gold pauldrons, white tabard and a straight longsword.",
   "idle": "He combs his thick mane with his claws, one hand resting on his planted longsword, proud and calm.",
@@ -881,6 +1167,32 @@
   "windup": "She twists far to the left, the light blade drawn back level behind her hip, coldly focused.",
   "attack": "She lunges to the right, slicing the light blade level at full reach, stern and merciless.",
   "defeated": "She kneels slumped over the empty hilt among the broken shards of her light blade, spent.",
+  "grip": "right hand"
+ },
+ {
+  "id": "frontline-mage-normal-c",
+  "who": "Adult orc man, hugely muscular, with brownish-green skin, thick curved tusks, cropped grey beard, bare chest, blackened plate sleeves, leather kilt and a two-handed red-hot warhammer.",
+  "idle": "He leans over his upright warhammer, warming his tusked face at the red-hot head, glowering.",
+  "hurt": "He plows backward, heels digging in, tusks gritted, as his arm plates burst off.",
+  "torn": "arm and shoulder plates burst off, leather kilt torn short, one boot split open",
+  "debuffed": "He slumps heavily over the haft of his grey, cooling warhammer, barely holding himself up.",
+  "cry": "He presses the red-hot hammerhead against his own arm plate, branding it, roaring through his tusks.",
+  "windup": "He crouches low, twisted to the left, the red-hot warhammer dragged back close behind his heel.",
+  "attack": "He heaves the red-hot warhammer up from below to the right, rising behind it, tusks gritted.",
+  "defeated": "He sits slumped on the ground, chin on his chest, the cold grey warhammer across his lap.",
+  "grip": "both hands"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Adult catfolk woman, slender, with black cat ears, sleek black tail, short spiky black hair, white cropped jacket, trailing crimson waist sash and thin rapier.",
+  "idle": "She holds her rapier upright and bats at its tip with one hand, keenly focused.",
+  "hurt": "She springs back off the ground with arched back and puffed-up tail, hissing, her jacket ripping.",
+  "torn": "jacket ripped open but covering the bust, crimson sash shredded",
+  "debuffed": "She sags onto her bending rapier, ears flat and tail limp, struggling to stay up.",
+  "cry": "She slashes a crackling blue zigzag in the air with her rapier, hissing, tail lashing.",
+  "windup": "She coils back to the left on bent legs, rapier raised high behind her, tail curled.",
+  "attack": "She lunges long to the right, flicking the rapier down like a whip, tail straight behind her.",
+  "defeated": "She lies curled up in her crimson sash, tail around her, the snapped rapier beside her.",
   "grip": "right hand"
  },
  {
@@ -962,6 +1274,32 @@
   "grip": "body"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Burly adult man, a war chaplain with a broad belly, big bushy light brown beard, balding curly crown, open white cassock and large brown psalter.",
+  "idle": "He licks his thumb to turn a page of the big open psalter, frowning sternly.",
+  "hurt": "He hunches over the psalter, clamping it shut against his belly as his cassock bursts, grimacing.",
+  "torn": "cassock split off both shoulders, gold stole ripped in half, one long sleeve torn away",
+  "debuffed": "He stoops wearily over the drooping psalter, mumbling, as golden letters slide off its page.",
+  "cry": "He throws his head back and thunders a psalm, golden script pouring from his mouth.",
+  "windup": "He twists away to the left, hugging the open psalter back against his shoulder, glaring right.",
+  "attack": "He lunges right and thrusts the open psalter out, a ribbon of golden script leaping from it.",
+  "defeated": "He lies flat on his back, out cold, the open psalter resting on his round belly.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Athletic adult woman, a battle mage with bronze-brown skin, one long dark rope braid, crimson hooded mantle, and a tall iron staff crowned with seven candles.",
+  "idle": "She holds the tall candle-staff upright and pinches an overlong wick between two fingertips, coolly watchful.",
+  "hurt": "She bends sharply aside around her upright candle-staff, braid flying, the candle flames blown flat, teeth gritted.",
+  "torn": "crimson mantle ripped off one shoulder, loin-drape torn short, bodice split at the side",
+  "debuffed": "She clings to her upright candle-staff with sagging knees, exhausted, melted wax drowning its candles.",
+  "cry": "She levels the candle-staff to the right like a spear, shouting a fierce command.",
+  "windup": "She crouches, coiled to the left, the staff upright behind her, her open hand swept down low.",
+  "attack": "She lunges right and sweeps her open hand high, the candle-staff upright behind her, shouting fiercely.",
+  "defeated": "She lies curled on her side, eyes closed, beside her staff and its seven snapped candles.",
+  "grip": "left hand"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "A muscular dark-skinned man with long black locs, a sculpted gold breastplate and white kilt, carrying a tall gold-tipped pole with a great crimson banner.",
   "idle": "He stands with arms crossed, the tall banner pole resting in his elbow's crook, proud.",
@@ -1038,6 +1376,32 @@
   "attack": "She lunges far to the right, stabbing her pointing finger forward at full stretch, snarling.",
   "defeated": "She lies flat on her belly, both hands over her nose, ears and tail limp.",
   "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Slender adult woman, a mature pyre-priestess with smooth steel-grey collarbone-length hair, sheer black veil, long-sleeved crimson robe with high slits, and a black iron ash bowl.",
+  "idle": "She sifts grey ash slowly through her raised fingers into the iron bowl, coldly severe.",
+  "hurt": "She reels in a half spin, veil ripping away, ash bursting up from her bowl, shocked.",
+  "torn": "black veil ripped in half, one long crimson sleeve torn off",
+  "debuffed": "She sags with bowed head, her veil clinging, ash trickling from the tipped bowl.",
+  "cry": "She smears a stripe of ash across her brow with two fingers, glaring in condemnation.",
+  "windup": "She leans far back to the left, a palm heaped with ash at her lips, cheeks puffed.",
+  "attack": "She bends far forward to the right, blowing a long plume of ash off her outstretched palm.",
+  "defeated": "She kneels bowed to the ground under her veil, cradling the empty iron bowl, defeated.",
+  "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Lean, gaunt adult man, an exorcist with a long sharp face, untidy dull-brown hair, long brown caped coat over a bare chest, and an iron sunburst on a chain.",
+  "idle": "He winds the iron sunburst's chain tight around his raised knuckles, glaring in cold accusation.",
+  "hurt": "He jackknifes at the waist, coat tails flying, the sunburst flailing on its chain, gasping.",
+  "torn": "shoulder cape ripped away, one coat sleeve torn off, white stole ripped short",
+  "debuffed": "He staggers hunched, tangled in his own chain, staring in dread at the blackened sunburst.",
+  "cry": "He dangles the iron sunburst high overhead by its chain, shouting in fury.",
+  "windup": "He coils away to the left, the iron sunburst clutched back beside his ear, glaring right.",
+  "attack": "He lunges right and thrusts the iron sunburst out at full arm's length, shouting in fury.",
+  "defeated": "He lies crumpled on his side, unconscious, the sunburst's chain wound round his limp fist.",
+  "grip": "right hand"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -1118,6 +1482,32 @@
   "grip": "both hands"
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Massive, muscular adult dragonkin man with a white-scaled dragon's head, two upswept ivory horns, thick white tail, crimson cloak, battle axe and great oval shield.",
+  "idle": "He holds his battle axe up before his shield and studies its edge, stern and patient.",
+  "hurt": "He ducks his horned head behind the shield rim, his cloak ripping away, snarling.",
+  "torn": "crimson cloak ripped from its clasps, gilded breastplate broken half away, white kilt torn ragged",
+  "debuffed": "He stoops wearily, tail dragging, the great shield slipping down his arm to the ground.",
+  "cry": "He flares his crimson cloak wide and points his battle axe to the right, bellowing.",
+  "windup": "He coils to the left behind his shield, battle axe raised high behind his horns, snarling.",
+  "attack": "He lunges right past his shield and chops the battle axe down at full reach, roaring.",
+  "defeated": "He lies curled up inside his great upturned shield, tail wrapped around him, eyes closed.",
+  "grip": "right hand"
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Athletic adult woman, a vow-knight in close-fitted white plate and open-faced helm, thick dark braid over her chest, straight sword, and a tall banner on her back.",
+  "idle": "She stands tall with her sword lowered, the banner stirring above her back, quietly resolute.",
+  "hurt": "She rocks sideways on one leg, her shoulder plate cracking off, the back-banner whipping, wincing.",
+  "torn": "one white shoulder plate broken off, black surcoat torn ragged, banner cloth ripped",
+  "debuffed": "She bows under the weight of her back-banner, leaning on her planted sword, exhausted.",
+  "cry": "She pulls her back-banner's cloth forward over her shoulder with one fist, shouting her vow.",
+  "windup": "She coils low to the left, the straight sword drawn back at her hip, coldly focused.",
+  "attack": "She lunges right and thrusts the straight sword out at full reach, back-banner streaming behind, shouting.",
+  "defeated": "She kneels folded over on the ground, her fallen back-banner draped over her like a blanket.",
+  "grip": "right hand"
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Massive silver-grey wolfman knight with a torn ear, heavy neck ruff and long tail, black plate, white tabard, warhammer and black lantern shield.",
   "idle": "He hunches behind his lantern shield, ears pricked, the warhammer held ready at his shoulder.",
@@ -1193,6 +1583,32 @@
   "windup": "She leans far back to the left, one leg raised straight up above her head, glaring.",
   "attack": "She slams her bare heel down to the right like an axe, screaming in wild fury.",
   "defeated": "She lies sprawled on her side, worn out, the loose ropes trailing from her wrists and ankles.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Powerful, broad-shouldered adult man, an arresting officer with a high black topknot, short chin beard, sleeveless white quilted jacket, wide crimson sash and steel forearm guards.",
+  "idle": "He beckons with one open hand from a low stance, one steel armguard raised, calmly daring.",
+  "hurt": "He bends double over his sash, clutching his belly, his jacket splitting open, breath knocked out.",
+  "torn": "quilted jacket split wide open, one trouser leg ripped off",
+  "debuffed": "He sways on buckling knees, his armguards hanging low, head drooping, dazed.",
+  "cry": "He grinds his crossed steel armguards together before his face, roaring a challenge.",
+  "windup": "He twists low to the left, both gripping hands drawn back over his shoulder, glaring right.",
+  "attack": "He heaves both gripping hands over his shoulder and down to the right, bent deep, roaring.",
+  "defeated": "He lies face down, his arms pinned beneath him, topknot undone, out cold.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Thick-built, strong-thighed adult wolfkin woman with a human face, black wolf ears, bushy black tail, choppy black hair with grey forelock, blackened half-plate and studded steel gauntlets.",
+  "idle": "She bobs on bent knees with both studded fists up, tail swishing, snarling eagerly.",
+  "hurt": "She drops hard onto her backside, legs sprawled, mail links scattering, ears flattened, yelping.",
+  "torn": "mail skirt burst open at one side, one shoulder plate knocked off, white surcoat ripped ragged",
+  "debuffed": "She wobbles on crossed legs, gauntlets sagging, tongue lolling, ears drooping, punch-drunk.",
+  "cry": "She pounds her studded gauntlets together before her chest, head thrown back, howling.",
+  "windup": "She ducks low, twisted to the left, one studded fist cocked far behind her, fangs bared.",
+  "attack": "She swings her whole body right, hooking the studded fist sideways at full reach, snarling.",
+  "defeated": "She lies knocked flat on her back, gauntlets fallen open, tail limp, eyes closed.",
   "grip": "body"
  },
  {

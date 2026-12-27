@@ -26,6 +26,32 @@
   "grip": "body"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Huge, broad adult demon man with steel-grey skin, four thick horns, two up and two down, black plate armour, man-high iron shield, spiked tail.",
+  "idle": "He stares stonily over the rim of his planted tower shield, short spear held upright.",
+  "hurt": "He holds his ground behind the shield as the blow wrenches his head round, grimacing.",
+  "torn": "horned helm cracked open, shoulder plate and mail burst off, crimson tabard ripped",
+  "debuffed": "He tilts sideways with his toppling shield, clinging to its rim, four horns bowed wearily.",
+  "cry": "He beats his spear shaft against the front of his iron shield, roaring.",
+  "windup": "He crouches low behind the tower shield, short spear drawn far back to the left, glaring.",
+  "attack": "He lunges out past the shield's edge, driving the short spear steeply upward to the right.",
+  "defeated": "He sits slumped on the ground against his upright shield, head sunk on his chest.",
+  "grip": "right hand"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Towering four-armed walrus demon, blubber over slab muscle, wrinkled slate-blue hide, sword-long ivory tusks, bristling whiskers, two round iron shields and two flanged maces.",
+  "idle": "It scrapes one long tusk clean on the rim of a round shield, glaring sideways.",
+  "hurt": "It hunches behind a buckling round shield, blubber rippling from the blow, bellowing in pain.",
+  "torn": "one round shield bent in half, iron belt plates scattering",
+  "debuffed": "It sags forward with all four arms hanging, shields and maces dragging on the ground.",
+  "cry": "It rears its long tusks high and bellows, all four arms spread wide.",
+  "windup": "It leans back to the left behind its two shields, both maces raised high behind its head.",
+  "attack": "It heaves its bulk forward over its shields, both maces smashing down to the right.",
+  "defeated": "It lies beached flat on its belly, its long tusks propping up its limp head.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Towering muscular black demon man with a bare horse skull for a head, streaming white fire mane, backswept horns, hoofed legs, long crimson half-cape.",
   "idle": "He bars the way with his long glaive held level, still and menacing, half-cape stirring.",
@@ -104,6 +130,32 @@
   "grip": "body"
  },
  {
+  "id": "heavyweight-normal-c",
+  "who": "Giant brick-red adult demon man, vast arms, heavy round belly, black-furred bull legs, short horns, jutting lower tusks, black topknot, barrel-headed iron maul.",
+  "idle": "He idly rolls the maul's huge head under one hoof, leaning on the haft, glowering.",
+  "hurt": "He staggers bent-backed under the weight of his own maul, teeth clenched in pain.",
+  "torn": "spiked shoulder guard bursting apart, chest strap snapped, war kilt torn short",
+  "debuffed": "His bull legs buckle inward as the heavy maul slides down his back, his face exhausted.",
+  "cry": "He headbutts the iron head of his own maul, tusks bared in fury.",
+  "windup": "He leans far back to the left, heaving the huge maul up high behind his head.",
+  "attack": "He throws his whole weight forward, slamming the maul down to the ground on the right.",
+  "defeated": "He lies flat on his back, the huge maul head resting on his round belly.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Towering adult hyena demon with two heads on thick necks, mountainous sloping shoulders, ash-grey spotted fur, bristling mane, huge spiked iron ball on a chain.",
+  "idle": "One hyena head gnaws on the heavy chain while the other keeps watch, snarling.",
+  "hurt": "Its two heads knock hard together from the blow, both yelping, the chain slack in its paws.",
+  "torn": "one spiked collar snapping open, loincloth ripped ragged, rope belt fraying",
+  "debuffed": "It slouches on its feet, one head drooping asleep, the other whimpering beside it.",
+  "cry": "It hugs the spiked ball high against its chest, one head howling skyward, the other snarling.",
+  "windup": "It twists far to the left, the spiked ball hanging behind its shoulder on a short chain.",
+  "attack": "It swings the spiked ball round to the right on the taut chain, both heads snarling.",
+  "defeated": "It lies curled on the ground wrapped in its chain, one head pillowed on the other.",
+  "grip": "both hands"
+ },
+ {
   "id": "heavyweight-elite-a",
   "who": "Obsidian hulk, monster, enormous sloping shoulders, thick bull neck, a huge cracked bronze bell for a head with one red eye inside, anvil fists.",
   "idle": "It stands swaying with its heavy bell head tilted, one red eye staring out from inside.",
@@ -179,6 +231,32 @@
   "windup": "She coils back to the left on bent legs, wings lifted, both long hairpins drawn back high.",
   "attack": "She springs to the right as if into an embrace, stabbing both hairpins forward.",
   "defeated": "She lies curled on her side under one bat wing, her hairpins dropped beside her.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "Panther-sized four-legged hell beast of raw crimson muscle without skin, bare bone-white cat skull, black back spines, hooked claws, long tail ending in a bone blade.",
+  "idle": "It slinks low on all fours, its bladed tail swaying high above its back.",
+  "hurt": "It twists in midair from the blow, back arched and legs flailing, jaws wide in pain.",
+  "torn": "tip of the bone tail blade chipping off, two back spines snapping",
+  "debuffed": "It stands hunched on trembling legs, skull lolling low, its bladed tail dragging behind it.",
+  "cry": "It arches its back tall like a bow, scraping the tail blade along its spines, snarling.",
+  "windup": "It crouches back on its haunches to the left, one clawed forepaw raised high, tail upright.",
+  "attack": "It pounces to the right at full stretch, the same forepaw slashing down with hooked claws.",
+  "defeated": "It lies limp on its side, legs folded, its long tail blade flat on the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Athletic adult demon woman with charcoal skin, narrow falcon-like wings of orange flame, short windswept orange hair, small forward-curving horns, clawed feet, two short curved swords.",
+  "idle": "She crouches with folded flame wings, both curved swords crossed behind her back, watching her prey intently.",
+  "hurt": "She tumbles sideways out of the air, wings crumpled and legs flung up, crying out.",
+  "torn": "one chest strap snapped, hip guard torn at one side, a forearm guard flying off",
+  "debuffed": "She stands stooped and shivering, her flame wings shrunk to tiny tufts, both swords hanging low.",
+  "cry": "She soars upright with flame wings towering above her, both swords flung wide, screaming fiercely.",
+  "windup": "She hovers coiled to the left, wings raised high, one curved sword drawn back behind her head.",
+  "attack": "She dives headfirst to the right, the same curved sword slashing out ahead of her, wings swept back.",
+  "defeated": "She lies face down on the ground, two thin wisps of flame left of her wings.",
   "grip": "one weapon in each hand"
  },
  {
@@ -260,6 +338,32 @@
   "grip": "both hands"
  },
  {
+  "id": "berserker-normal-c",
+  "who": "Huge, thick-built adult demon woman, ash-grey skin, shaggy brown bear legs, wild dark mane, blunt horns, small tusks, red handprint across her face, two heavy cleavers.",
+  "idle": "She scratches her back with the notched edge of one cleaver, the other hanging ready, scowling.",
+  "hurt": "She reels on one bear leg, mane flying, howling in rage at the blow.",
+  "torn": "hide chest band ripped but still covering, fur loincloth torn at the hip, arm cords snapping",
+  "debuffed": "She sways glassy-eyed with drooping shoulders, both cleavers hanging heavily at the ends of her arms.",
+  "cry": "She pounds her chest with the butts of both cleavers, howling with her head thrown back.",
+  "windup": "She arches back to the left, both cleavers swung up behind her head, howling.",
+  "attack": "She hurls herself to the right, hacking both cleavers down together in front of her, wild-eyed.",
+  "defeated": "She lies sprawled face down over her two cleavers, tusks in the dirt.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Broad, low-slung adult wolverine demon, all muscle and shaggy black fur, tawny flank stripes, glowing orange scars, short horns, oversized iron-clawed paws, broken wrist chains.",
+  "idle": "It rakes deep furrows in the ground with one iron-clawed paw, hackles up, growling.",
+  "hurt": "One shoulder is thrown back by the blow, its paw flung high, snarling in pain.",
+  "torn": "iron claw caps popping off one paw, one wrist shackle splitting open",
+  "debuffed": "It sways on its feet, jaws hanging slack, heavy paws and broken chains dangling.",
+  "cry": "It rears up tall and lashes its broken wrist chains skyward, roaring.",
+  "windup": "It coils low to the left, one iron-clawed paw drawn back high behind its head, teeth bared.",
+  "attack": "It lunges far to the right, the same iron-clawed paw raking across, jaws wide open.",
+  "defeated": "It lies collapsed on its chest, tongue hanging out, paws limp and chains slack.",
+  "grip": "body"
+ },
+ {
   "id": "berserker-elite-a",
   "who": "Upright muscular horse demon, a bare horse skull for a head, mane and wings of open flame, glowing ribs, obsidian hide, double-ended axe.",
   "idle": "It stands champing on its broken bit, axe held upright, flame wings half raised, impatient.",
@@ -336,6 +440,32 @@
   "attack": "It lunges to the right, its long tongue lashed down and out, the iron barb striking.",
   "defeated": "It lies on its back, feet curled up, the long tongue spilled in loops around it.",
   "grip": "body"
+ },
+ {
+  "id": "sniper-normal-c",
+  "who": "Lean adult demon man to the hips, horse-sized black scorpion body below, long silver hair, thin swept-back horns, towering stinger tail.",
+  "idle": "He tugs his long glove smooth, coldly watching his prey, the stinger poised high overhead.",
+  "hurt": "He reels from a blow to the throat, scorpion legs skittering backward, silver hair flying.",
+  "torn": "silver collar dented and hanging open, chest strap snapped, one long glove shredded",
+  "debuffed": "He stoops wearily, his heavy tail sagging over his shoulder with a stunted little stinger.",
+  "cry": "He singles out his victim with one gloved finger, cold and certain, tail arched high.",
+  "windup": "He leans back to the left, tail coiled high behind him, its long silver stinger drawn back.",
+  "attack": "His tail whips forward over his head to the right, a spear-long silver stinger just leaving its tip.",
+  "defeated": "He lies slumped over his curled scorpion legs, the long tail limp around him.",
+  "grip": "body"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Towering dun-furred brute with a bare lynx skull for a head, black ear tufts, short upright horns, enormous arms reaching past its knees.",
+  "idle": "It kneels on one knee, calmly sliding a thick iron bolt into its upright man-long arbalest.",
+  "hurt": "It topples sideways off its knee, long arms flailing, iron bolts spilling from its quiver.",
+  "torn": "back strap snapped, knee pad torn off, hide loincloth ripped ragged at one side",
+  "debuffed": "It stands hunched and swaying, knuckles dragging, one hand trailing an arbalest with a snapped string.",
+  "cry": "It drums both long fists on the ground and yowls, skull thrust forward, jaws wide.",
+  "windup": "It leans far back to the left, hauling the loaded arbalest upright against its hip with both hands.",
+  "attack": "It lunges right, arbalest levelled from the hip in both hands, a thick iron bolt just leaving it.",
+  "defeated": "It lies face down in a heap, long arms splayed, skull resting on its arbalest.",
+  "grip": "both hands"
  },
  {
   "id": "sniper-elite-a",
@@ -416,6 +546,32 @@
   "grip": "one weapon in each hand"
  },
  {
+  "id": "shooter-normal-c",
+  "who": "Hip-high adult scarlet imp, pot-bellied and skinny-limbed, with hugely puffed glowing cheeks, bald warty head, nub horns, curled tail and long brass blowpipe.",
+  "idle": "It squats over a glowing brass dart, puffing on it with spiteful care, blowpipe propped upright beside it.",
+  "hurt": "Its puffed cheek is smacked flat, the whole imp spinning on one foot as brass darts scatter.",
+  "torn": "dart belt burst open, black loincloth ripped to a short rag",
+  "debuffed": "It sags at the knees, blowing feebly, a dart dribbling out of its drooping blowpipe.",
+  "cry": "It toots its raised blowpipe like a rude trumpet, belly stuck out, tail curled high.",
+  "windup": "It rears back to the left, cheeks swollen huge, the blowpipe upright at its lips.",
+  "attack": "It lunges right, blowing a close string of red-hot darts from the levelled blowpipe.",
+  "defeated": "It lies flat on its potbelly, cheeks deflated, the bent blowpipe beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Ox-sized four-legged obsidian beast with ember-cracked muscle, a short club tail, and three long snaking necks, each ending in a horned bone-white crocodile skull.",
+  "idle": "Its three skulls squabble over one small lick of flame, necks twisting jealously around each other.",
+  "hurt": "Its three necks are slapped together in a tangle, one skull's jaw knocked loose, forelegs buckling.",
+  "torn": "",
+  "debuffed": "Two of its necks drag along the ground while the third wearily nudges them awake.",
+  "cry": "Its three necks braid into one tall column, all three skulls shrieking upward in fury.",
+  "windup": "It crouches back to the left, all three necks coiled high like springs, jaws clenched shut.",
+  "attack": "It surges right, three necks fanned out at full stretch, a fire bolt leaving each gaping jaw.",
+  "defeated": "It lies sunk on its folded legs, three limp necks curled around it, skulls on the ground.",
+  "grip": "body"
+ },
+ {
   "id": "shooter-elite-a",
   "who": "Pony-sized six-legged hell beast, a creature of bare red muscle, with an eyeless horned skull head and a towering crest of ember-tipped iron quills.",
   "idle": "It kneads the ground with its front claws, iron quills rising along its back, tense and hungry.",
@@ -494,6 +650,32 @@
   "grip": "body"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Tall, broad-shouldered adult demon woman, bronze skin, thick crimson high ponytail, outward-curving black horns, tufted lion's tail, clawed lion feet, bearded throwing axes.",
+  "idle": "She flips a bearded axe above her open hand, scowling at her prey, lion tail lashing.",
+  "hurt": "She catches the blow on her raised bracer, twisting under its force, teeth gritted, ponytail whipping.",
+  "torn": "war skirt ripped to the hip, one bracer shattered, one shoulder of the leather top torn",
+  "debuffed": "She squints blearily at the axe dangling from her hands, its weight bending her double, tail limp.",
+  "cry": "She kisses the blade of one axe while pointing another at her prey, fierce and eager.",
+  "windup": "She twists far to the left, a bearded axe drawn back low behind her hip.",
+  "attack": "She lunges right, arm flung out sidearm, the bearded axe just leaving her fingers.",
+  "defeated": "She lies on her side, spent, eyes closed, among her dropped axes.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Towering rust-brown brute with a bare tusked boar skull, horns curling beneath the jaw, bristling black mane, one hugely overgrown throwing arm, saw-edged iron discs.",
+  "idle": "It runs a slow thumb along the saw teeth of a shield-sized iron disc, savouring the edge.",
+  "hurt": "It is bent double by a blow to the gut, iron discs clattering off its back.",
+  "torn": "leather back harness burst open, chainmail kilt torn ragged, one iron bracer split",
+  "debuffed": "It bows almost to its knees under the stack of discs on its back, huge arm dangling.",
+  "cry": "It grinds two saw-edged discs together above its head, roaring with its jaw wide open.",
+  "windup": "It coils far to the left on one heel, the saw-edged disc drawn back behind it.",
+  "attack": "It whirls to the right, huge arm flung out, the saw-edged disc just leaving its fingers.",
+  "defeated": "It lies face down, buried under its own stack of iron discs, one huge arm sticking out.",
+  "grip": "right hand"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Waist-high spindly crimson fiend creature, smooth eyeless bone face with a long needle nose, three floppy curling horns tipped with brass bells, enormous long-fingered hands.",
   "idle": "It balances a slim knife upright on one long fingertip, head cocked, listening intently.",
@@ -569,6 +751,32 @@
   "windup": "She leans far back to the left, hip out, the open flask drawn high behind her.",
   "attack": "She sways far out to the right, flinging an arc of pink poison from the flask.",
   "defeated": "She lies curled on her spread wrap as if asleep, the empty flask tipped over beside her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "Man-high, wiry grey-furred winged demon with a snarling weasel head on a sinuous neck, short spiked horns, broad leather wings, and a bulging brimstone sack.",
+  "idle": "It hovers on spread wings, sniffing into its open leather sack, muzzle wrinkled in spiteful relish.",
+  "hurt": "It tumbles backward in the air, wings crumpling, yellow brimstone spilling over it from its split sack.",
+  "torn": "chest strap snapped, charcoal loincloth ripped to a short rag, leather sack split open",
+  "debuffed": "It flaps feebly just above the ground, dragged down by the heavy sack hanging from its claws.",
+  "cry": "It chitters shrilly in the air, shaking its sack overhead, wings flung wide.",
+  "windup": "It rears back to the left in the air, hauling the full sack high behind its head.",
+  "attack": "It swoops right, upending the sack at arm's length, lumps of yellow brimstone pouring out.",
+  "defeated": "It lies crumpled under its own limp wings, long neck flat on the ground, empty sack beside it.",
+  "grip": "both hands"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Muscular adult demon man, dark red skin, broad horns bent sharply back, thick sideburns, black hooves, flame-tipped tail, crossed belts of round black bombs.",
+  "idle": "He rolls a round black bomb along his shoulders from arm to arm, grinning wickedly at his prey.",
+  "hurt": "He staggers from the blow, grabbing in alarm at the bombs rolling off his snapped belt.",
+  "torn": "one bomb belt snapped, crimson breeches ripped open along one thigh, one glove in tatters",
+  "debuffed": "He hunches miserably, holding a bomb's dead fuse to the cold, burnt-out tip of his tail.",
+  "cry": "He raises a bomb with a burning fuse high overhead and laughs wickedly up at it.",
+  "windup": "He leans far back to the left, a round black bomb swung high behind him.",
+  "attack": "He lunges right with a high underarm swing, the round bomb just leaving his hand.",
+  "defeated": "He lies sprawled on his back, soot-black and dazed, unexploded bombs scattered close around him.",
   "grip": "right hand"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "body"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Adult demon sorceress, a curvy woman with glossy obsidian skin, a crown of seven short horns, a long moss-green braid and a horned-skull sceptre.",
+  "idle": "She rests the sceptre on her shoulder, its skull peering past her cheek, both scornful.",
+  "hurt": "She twists away from the blow, clutching her slipping horned crown, outraged.",
+  "torn": "brass collar buckled and hanging, one velvet sleeve ripped off, gown skirt torn to the hip",
+  "debuffed": "She bends low under the weight of her horned crown, propped on her sceptre, straining.",
+  "cry": "She thrusts the skull sceptre straight up, its jaw wide open, and shrieks along with it.",
+  "windup": "She leans far back to the left, the skull sceptre raised high overhead, coldly scornful.",
+  "attack": "She lunges right and brings the sceptre down at arm's length, skull foremost, pitiless.",
+  "defeated": "She lies on her side in her spread velvet skirt, eyes closed, the sceptre fallen beside her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Shaggy four-legged buffalo beast with matted ash-grey hair, a long limp neck, an enormous black drooping head, wide sagging horns and dull red eyes.",
+  "idle": "It stands heavily, its huge head hanging to the ground, beard dragging, glaring up balefully.",
+  "hurt": "Its long limp neck whips round to the left, heavy head swinging, tufts of hair flying.",
+  "torn": "",
+  "debuffed": "It sways on splayed forelegs, tongue hanging out, its head flopped on the ground, dazed.",
+  "cry": "It stretches its long neck low along the ground and moans, mouth wide open, mournful.",
+  "windup": "It rocks back on its haunches, its long neck curled to the left, the huge head tucked low.",
+  "attack": "It heaves its huge head up and out to the right, neck fully stretched, red eyes wide open.",
+  "defeated": "It lies collapsed in a shaggy hump, its long neck flat on the ground, eyes shut.",
+  "grip": "body"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Knee-high wrinkled brick-red fiend creature, huge flat iron anvil for a head, tiny yellow eyes beneath it, bow legs, long bony fingers, belt of long nails.",
   "idle": "It hugs a glowing violet nail taller than itself, squinting spitefully to the right.",
@@ -726,6 +960,32 @@
   "attack": "She lunges to the right, one charred hand sweeping a curtain of fire out before her.",
   "defeated": "She kneels slumped on the ground, head hanging, her burnt hands lying open in her lap.",
   "grip": "right hand"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Towering humpbacked demon beast with a long camel skull on an arched neck, corkscrew horns, sand-coloured hide, charcoal forelimbs and enormous wings of orange fire.",
+  "idle": "It chews slowly with its long jaw askew, burning wings folded over its hump, sullen.",
+  "hurt": "Its long neck snaps back from the blow, teeth flying, one burning wing crumpling against its side.",
+  "torn": "",
+  "debuffed": "Its long neck sags to its knees, and both wings trail on the ground, thin and ragged.",
+  "cry": "It stamps one foot and brays at the sky, neck stretched high, wings half open, furious.",
+  "windup": "It rears back to the left, one burning wing raised high above its head, teeth clenched.",
+  "attack": "It throws itself to the right and slams the same burning wing down flat before it, bellowing.",
+  "defeated": "It lies on folded legs like a resting camel, neck on the ground, wings burnt to bare spars.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Adult incubus sorcerer, a muscular man with copper skin, tall spiral horns, long black hair, a pointed beard, black bat wings and an orb-topped staff.",
+  "idle": "He leans on his tall staff, warming one hand at its glass orb, brooding.",
+  "hurt": "He curls behind one bat wing as his staff's glass orb cracks apart, teeth gritted.",
+  "torn": "crimson robe slashed open and off one shoulder, one sleeve torn away, robe hem in ribbons",
+  "debuffed": "He cowers under his own bent wings, arms over his head, as black glass shards fall on him.",
+  "cry": "He flings his open robe wide with both arms, shouting, black glass shards hovering behind him.",
+  "windup": "He leans back to the left, the staff held high overhead in both hands, its orb skyward, glowering.",
+  "attack": "He swings the staff down to the right with both hands, black glass shards raining just before it.",
+  "defeated": "He lies on his back across his spread robe, wings limp, among scattered black glass.",
+  "grip": "both hands"
  },
  {
   "id": "area-damage-wizard-elite-a",
@@ -806,6 +1066,32 @@
   "grip": "body"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Adult demon lady knight, an athletic ash-grey woman with long straight antelope horns, dun-furred hoofed legs, an ash-blonde braid and a huge black smoke sword.",
+  "idle": "She balances on one hoof, the great black sword lying across her shoulders, calm and disdainful.",
+  "hurt": "Struck in mid-leap, she folds around the blow, hooves off the ground, braid flying, wincing.",
+  "torn": "horn shoulder plates split and falling, silk war skirt ripped short",
+  "debuffed": "She stands knock-kneed on trembling legs, her sword's blade thinned to a drooping wisp, dismayed.",
+  "cry": "She stamps one hoof and holds the towering black sword upright in both hands, shouting proudly.",
+  "windup": "She crouches to spring, twisted to the left, the black sword upright behind her in both hands.",
+  "attack": "She bounds to the right, slashing the black sword down before her with both hands, coldly focused.",
+  "defeated": "She kneels slumped in her spread silk skirt, head bowed, holding a sword hilt without a blade.",
+  "grip": "both hands"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Towering slab-muscled demon with a horned cobra's head, wide flaring hood, copper-red scales, cream banded belly, thick serpent tail and two heavy falchions.",
+  "idle": "It holds one falchion up under its open fangs, dripping fire onto the blade, the other lowered, menacing.",
+  "hurt": "Its head is knocked sideways, the hood slapped flat on one side, tail lashing, hissing in pain.",
+  "torn": "iron skirt plates bursting off, brass belt buckle snapped, one brass arm ring broken",
+  "debuffed": "It slouches with its hood shrivelled and fangs dribbling, both falchions dragging on the ground, weary.",
+  "cry": "It rears up tall on its tail, hood spread wide, hissing, both falchions held low and wide.",
+  "windup": "It coils back to the left, one falchion raised high, the other held low, fangs bared.",
+  "attack": "It lunges to the right, chopping the raised falchion down at full reach, the other trailing behind.",
+  "defeated": "It lies sprawled face down on its crossed falchions, hood spread flat on the ground, tail limp.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Lean chalk-white incubus, a man with jagged red lightning wings, black clawed forearms, whip-thin tail, tousled white hair, small black horns and a thin rapier.",
   "idle": "He bends his thin rapier into a bow between both hands, coolly sizing up his enemy.",
@@ -881,6 +1167,32 @@
   "windup": "She turns away to the left, hugging the gold lamp back at her hip, pulling at its stopper.",
   "attack": "She thrusts the open lamp out to the right, one smoky phantom man lunging from its spout.",
   "defeated": "She lies on her back with closed eyes, the tipped lamp beside her trailing one thin wisp.",
+  "grip": "both hands"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Adult human warlock, a voluptuous fair-skinned woman with long wavy wine-red hair, a black corset dress and a chained grimoire, with a hulking wolf-jawed smoke demon.",
+  "idle": "She keeps her page with one finger in the closed grimoire, her hulking demon looming behind her.",
+  "hurt": "She arches back, snatching at her grimoire as its chain snaps and pages fly, gasping.",
+  "torn": "corset lacing burst but still covering the bust, long skirt ripped away at one side",
+  "debuffed": "She leafs frantically through her grimoire, her demon shrunk to a tiny wolf pup at her feet.",
+  "cry": "She shouts from the open grimoire, one arm raised, her hulking demon howling behind her.",
+  "windup": "She twists to the left, hugging the open grimoire with both hands, her demon crouched behind her.",
+  "attack": "She thrusts the open grimoire to the right with both hands, her demon lunging out before it.",
+  "defeated": "She lies on her side among torn pages, eyes closed, one hand on the shut grimoire.",
+  "grip": "both hands"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Gaunt, stooped demon priest with a long bone-white raven skull, twig-like branching horns, ragged black-feathered wings, a crimson stole and a black iron staff.",
+  "idle": "It perches hunched atop its upright staff like a raven, giant bone fingers poking up below, watchful.",
+  "hurt": "It doubles over the blow to its bare ribs, beak chipped, wings flung up, black feathers scattering.",
+  "torn": "crimson stole shredded to strips, waist cloth ripped short but still covering the loins",
+  "debuffed": "It sags helplessly in the fist of its own giant bone hand, staff dangling, head drooping.",
+  "cry": "It caws at the sky, wings spread, two giant bone hands clasped in prayer behind it.",
+  "windup": "It leans back to the left, lifting the iron staff upright high in both hands, beak shut, grim.",
+  "attack": "It drives the staff into the ground to the right, giant bone hands clawing up just before it.",
+  "defeated": "It lies curled up in the open palm of a giant bone hand, wings limp, stole trailing.",
   "grip": "both hands"
  },
  {
@@ -962,6 +1274,32 @@
   "grip": "body"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Towering slab-muscled crimson demon brute with a bare ox skull head, broad gilded horns, black mane, iron-black hooves and a tall crimson war banner",
+  "idle": "It lifts the hem of its tall war banner and breathes on it, proud and watchful.",
+  "hurt": "It staggers sideways into its banner pole and clings to it, jaws wide in pain.",
+  "torn": "leather chest harness burst open, crimson loincloth ripped short, belt hanging broken",
+  "debuffed": "It props its sagging weight on the pole, the banner burnt to a few threads.",
+  "cry": "It bites the edge of its raised banner and tosses its great horns back, furious.",
+  "windup": "It twists far to the left, the banner pole drawn back high in both hands.",
+  "attack": "It sweeps the banner wide to the right with both hands, the cloth curling around, roaring.",
+  "defeated": "It lies in a heap under its scorched banner, only the horns and one hand poking out.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Slender adult incubus man with pearl-white skin, translucent white bat wings veined red, tousled silver hair, gold-ringed horns, barbed tail and a fist-sized floating ruby",
+  "idle": "He reclines in midair on spread wings, lazily watching the ruby float around his ankle.",
+  "hurt": "He spins in midair with wings flung wide, clutching the ruby to his chest, wincing.",
+  "torn": "sheer hip drape ripped away, gold body chain snapped, one gold cuff broken; loincloth stays",
+  "debuffed": "He sinks onto his toes with drooping wings, cupping a clouded ruby, worried.",
+  "cry": "He floats upright with wings raised, lifting the ruby to his brow in both hands, solemn.",
+  "windup": "He leans far back to the left in midair, drawing the ruby behind him in both hands.",
+  "attack": "He lunges to the right through the air, pushing the ruby out ahead with both hands, stern.",
+  "defeated": "He lies curled on the ground under one pale wing, the ruby split in two beside him.",
+  "grip": "both hands"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Hulking soot-black brute with an iron furnace grate in its belly, two hollow chimney horns, beard of dripping molten brass, enormous arms, brass hammer.",
   "idle": "It holds its brass hammer head against its open furnace belly, watching with heavy-browed patience.",
@@ -1038,6 +1376,32 @@
   "attack": "She lunges to the right, driving the iron stylus through the burning bone held out before her.",
   "defeated": "She lies curled on her side among charred bones, the stylus fallen from her open hand.",
   "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Curvy adult demon woman, ash-grey, with large raven wings, wild knotted black hair, crooked ridged horns, bird-clawed feet and a crooked staff hung with skulls",
+  "idle": "She crouches over her crooked staff, tying one more small skull onto it with wicked care.",
+  "hurt": "She doubles over her staff, wings thrown up, feathers and skulls flying loose, shrieking.",
+  "torn": "feather mantle burst apart, chest wrap torn but covering the bust, loincloth ripped ragged",
+  "debuffed": "She hunches with drooping wings, clutching the wrist of her crumbling grey hand in horror.",
+  "cry": "She shakes her skull-hung staff high overhead, wings bristling wide, hissing with rage.",
+  "windup": "She coils away to the left, one open palm drawn back behind her shoulder, hissing.",
+  "attack": "She lunges to the right and shoves the same open palm out at full reach, wild-eyed.",
+  "defeated": "She lies face down under her limp wings among fallen feathers and scattered staff skulls.",
+  "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Towering stooped demon brute with a shaggy brown moose head, vast flat antlers hung with small skulls, maroon hide, long clawed hands and a horned skull bowl",
+  "idle": "It stoops over its skull bowl and slowly stirs the ash with one long claw, brooding.",
+  "hurt": "Its great head snaps aside, antler skulls flying off, ash from the bowl bursting over its muzzle.",
+  "torn": "hide mantle torn off one shoulder, tooth necklace snapped, maroon loincloth ripped short",
+  "debuffed": "It sneezes hard into its own skull bowl, knees buckling, dark blotches all over its hide.",
+  "cry": "It rears up and shakes its vast antlers, the hanging skulls swinging wildly, bellowing.",
+  "windup": "It rears back to the left with a huge breath, the skull bowl held high in both hands.",
+  "attack": "It lunges to the right over the outstretched skull bowl, blowing a long stream of ash from it.",
+  "defeated": "It lies slumped with its head propped on its antlers, the skull bowl overturned beside it.",
+  "grip": "both hands"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -1118,6 +1482,32 @@
   "grip": "body"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Muscular adult demon man, ash-grey, on shaggy white goat legs, with tall ibex horns, long wine-red hair, a barbed spear and a lava-striped sabre-toothed cat",
+  "idle": "He tests the barb of his upright spear with a thumb, haughty, his sabre-toothed cat circling his hooves.",
+  "hurt": "He reels back against his snarling cat, one arm flung up, his spear held tight.",
+  "torn": "spotted pelt torn away, brass chain broken, wine-red sash ripped loose; hip cloth stays",
+  "debuffed": "He leans wearily on his upright spear, head hanging, his dull-striped cat yawning beside him.",
+  "cry": "He calls through cupped hands with his chin high, his cat roaring beside him.",
+  "windup": "He twists to the left, the barbed spear drawn back high in one hand, his cat crouching.",
+  "attack": "He sweeps the barbed spear out to the right at arm's length, his cat leaping past him.",
+  "defeated": "He lies slumped against his sleeping cat, eyes closed, the spear fallen beside them.",
+  "grip": "right hand"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Small spindly rust-red imp with a whiskered rat-like snout, notched round ears, sideways horns, a very long bare tail, a long black whip and several giant rats",
+  "idle": "It counts its giant rats with a pointing finger, the coiled whip under one arm, bossy.",
+  "hurt": "It flies off its feet, limbs and long tail flailing, screeching, as its rats scatter.",
+  "torn": "sackcloth vest ripped to shreds, rope belt snapped; the grey rag stays on",
+  "debuffed": "It wobbles knock-kneed and dizzy, the whip trailing limp, its giant rats drooping around it.",
+  "cry": "It stands atop a heap of giant rats, whip raised high, screeching with spite.",
+  "windup": "It leans far back to the left, the whip raised high behind it, its giant rats crouching.",
+  "attack": "It lunges and cracks the long whip out to the right, screeching, giant rats racing alongside.",
+  "defeated": "It lies on its side tangled up in its own whip, two giant rats sniffing it.",
+  "grip": "right hand"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Tiny scarlet fiend, a creature with huge ragged bat ears, underbite tusks and drooping white moustache, riding a wagon-sized olive three-horned lizard with a nose ring.",
   "idle": "It sits on its huge lizard's head, legs dangling, fussily polishing the middle horn with a rag.",
@@ -1193,6 +1583,32 @@
   "windup": "She leans far back to the left on beating wings, one hooked talon drawn up tight.",
   "attack": "She rakes the same hooked talon high up to the right, her whole body stretched behind the kick.",
   "defeated": "She lies on her front in a small heap, talons curled and wings askew, out cold.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Tall sinewy charcoal demon with glowing body cracks, a horned human-like skull face, a ring of flames around the bare crown, and bone spurs on elbows and shins",
+  "idle": "It stands on one leg, calmly sharpening its long elbow spur with a whetstone.",
+  "hurt": "It bends backward over the blow, chest cracks gaping, big prayer beads flying everywhere, teeth clenched.",
+  "torn": "bone prayer beads broken apart, saffron loincloth ripped short, ankle wraps unravelling",
+  "debuffed": "It sways with hanging arms, its body cracks dark and wide, one tiny flame on its crown.",
+  "cry": "It plants its feet wide, throws its head back and breathes out a tall flame, fierce.",
+  "windup": "It coils low to the left, one bone-spurred elbow drawn back high behind it, grim.",
+  "attack": "It lunges far to the right and drives the same bone-spurred elbow straight ahead, grim.",
+  "defeated": "It sits slumped cross-legged on the ground, head bowed to its chest, its crown bare and dark.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Voluptuous adult succubus woman with deep violet skin, small crimson bat wings, crimson hair in a high bun, short upcurved horns, a long tail and glowing palms",
+  "idle": "She stretches in a deep lunge, one open palm raised high, tail curling, calm and focused.",
+  "hurt": "She folds over the blow at her belly, wings and tail flung up, gasping.",
+  "torn": "chest wrap frayed but covering the bust, one loincloth knot torn, gold anklet snapped",
+  "debuffed": "She huddles on shaky legs, wings wrapped close, shivering and breathing on her cold palms.",
+  "cry": "She stands tall with wings spread, both open palms crossed over her heart, fiercely intent.",
+  "windup": "She coils low to the left, one open palm drawn far back behind her, eyes fixed ahead.",
+  "attack": "She darts low to the right, thrusting the same open palm out at full reach, intent.",
+  "defeated": "She lies curled up small on her side, wings limp, staring weakly at her dim fingertips.",
   "grip": "body"
  },
  {

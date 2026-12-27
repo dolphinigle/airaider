@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Cow-sized shield bug that tilts its broad shield-shaped back to stop every blow.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cow-sized bug, flat bronze-green shell shaped like a knight's shield, sharp crimson-tipped shoulder points, small tucked head, crimson eyes, six sturdy black legs",
+  "expression": "sullen, braced glower",
+  "clothes": "",
+  "weapon": "tilted shield-shaped back with sharp shoulder points",
+  "colours": [
+   "bronze green",
+   "crimson",
+   "black"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Flat rock scorpion that shuts its two slab-wide pincers before it like a gate.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-wide scorpion, slate-flat grey plates, body pressed low, huge slab-like pincers with black edges, rust-orange legs, very thin short tail, pinprick black eyes",
+  "expression": "cold, shut-in stare",
+  "clothes": "",
+  "weapon": "two slab-wide crushing pincers closed like a gate",
+  "colours": [
+   "slate grey",
+   "rust orange",
+   "black"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Door-headed ant that plugs the passage with its flat, round, plate-like head.",
   "member": "giant insects",
@@ -133,6 +167,40 @@
    "amber",
    "dark brown",
    "cream"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Ox-heavy wingless burrowing cockroach that lowers its scooped shovel head and rams slowly through shields.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-heavy wingless cockroach, thick overlapping mahogany plates, scooped shovel-shaped front shield hooding its head, dark red spiked digging legs, short amber feelers",
+  "expression": "dull, plodding menace",
+  "clothes": "",
+  "weapon": "scooped shovel head and spiked digging legs",
+  "colours": [
+   "mahogany",
+   "dark red",
+   "amber"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Lumbering dobsonfly that swings its two enormous curved tusks like a pair of scythes.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-long soft-bodied insect, smoke-grey veined wings folded flat along its back, flat ochre head, wide-set dark eyes, two curved tusks half its body's length",
+  "expression": "slow, brutish glare",
+  "clothes": "",
+  "weapon": "two enormous dark curved tusks swung like scythes",
+  "colours": [
+   "smoke grey",
+   "ochre",
+   "dark brown"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Goat-sized house centipede that flickers past on long thin legs, biting as it runs.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Goat-sized slim centipede, straw-yellow body with three violet stripes, fringe of very long brown-banded legs, whip-fine feelers, large faceted violet eyes",
+  "expression": "jittery, darting hunger",
+  "clothes": "",
+  "weapon": "curved venom fangs beneath its head",
+  "colours": [
+   "straw yellow",
+   "violet",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Plank-thin huntsman spider that darts sideways like a crab, bites a flank and is gone.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Plank-thin spider, wide as a cart wheel, smooth light-jade back mottled white, long crab-bent legs banded black, white-rimmed face with eight black eyes",
+  "expression": "sidelong, ready to bolt",
+  "clothes": "",
+  "weapon": "short black fangs, quick as a stab",
+  "colours": [
+   "light jade",
+   "white",
+   "black"
+  ]
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Orchid mantis that hides as a flower and lunges out with hooked arms.",
   "member": "giant insects",
@@ -337,6 +439,40 @@
    "amber",
    "chitin black",
    "jade green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Red desert scorpion that parries with slim claws and jabs over them with its sting.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized scorpion, glossy brick-red plates, long slim claws with black tips, high curved tail of ridged beads, venom-yellow sting, legs planted wide",
+  "expression": "hot-tempered, squared-up threat",
+  "clothes": "",
+  "weapon": "slim parrying claws and a venom-yellow tail sting",
+  "colours": [
+   "brick red",
+   "black",
+   "venom yellow"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Thorn-covered katydid that slashes with spiked forelegs and bites with strong jaws.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized katydid, emerald shell bristling with ivory thorns, crown of spikes on its head, turquoise eyes and jaws, long angled hind legs, thread-thin feelers",
+  "expression": "fierce, jaws parted",
+  "clothes": "",
+  "weapon": "ivory-spiked forelegs and strong turquoise jaws",
+  "colours": [
+   "emerald",
+   "ivory",
+   "turquoise"
   ]
  },
  {
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Slender sabre wasp that arches its spear-long tail overhead and looses one needle at far targets.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Deer-sized thin black wasp, cream spots down its sides, stilted orange legs, clear narrow wings, thread-thin tail twice its body's length arched overhead",
+  "expression": "motionless, exact aim",
+  "clothes": "",
+  "weapon": "spear-long arched tail loosing one black needle",
+  "colours": [
+   "black",
+   "cream",
+   "orange"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Cog-crested wheel bug that levels its long beak and shoots one searing jet of venom.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Deer-sized lead-grey bug, tall toothed half-wheel crest standing on its back, narrow tube-like head, coral-red feelers and beak, stilted thin legs, black bead eyes",
+  "expression": "cold, patient aim",
+  "clothes": "",
+  "weapon": "long straight beak shooting a venom-yellow jet",
+  "colours": [
+   "lead grey",
+   "coral red",
+   "venom yellow"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Slingshot spider that draws a silk line taut between its legs and shoots one long shell spike.",
   "member": "spiders",
@@ -541,6 +711,40 @@
    "cream",
    "chitin black",
    "venom green"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Knee-high termite soldier that fires quick resin darts from the pointed nozzle on its head.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high eyeless termite, dark amber teardrop head drawn out into a pointed black nozzle, plump cream-banded belly, thin quick legs, beaded feelers",
+  "expression": "blind, bristling alarm",
+  "clothes": "",
+  "weapon": "pointed head nozzle firing sticky amber resin darts",
+  "colours": [
+   "dark amber",
+   "cream",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Sharpshooter leafhopper that flicks burning acid drops from its tail in rapid volleys.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high wedge-shaped leafhopper, folded wings striped turquoise and scarlet, pointed yellow head, wide-set yellow eyes, spine-combed hind legs crouched to spring, tail tip raised",
+  "expression": "pert, spiteful glare",
+  "clothes": "",
+  "weapon": "flicking tail tip flinging yellow acid drops",
+  "colours": [
+   "turquoise",
+   "scarlet",
+   "yellow"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Trap-jaw ant that cocks its long jaws open and snaps heavy stones at the squad.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Calf-sized rust-red ant, broad heart-shaped head, long straight black jaws cocked wide open, needle-thin waist, small glossy black belly, long wiry legs",
+  "expression": "taut, hair-trigger glare",
+  "clothes": "",
+  "weapon": "long snapping jaws that launch heavy grey stones",
+  "colours": [
+   "rust red",
+   "black",
+   "stone grey"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Burly digger wasp that swoops in low and hurls heavy rocks from its hooked legs.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized thickset wasp, velvety blue-black shell, broad flame-orange wings, long strong hooked legs clutching a rock beneath it, curled black feelers, dark oval eyes",
+  "expression": "bullying, downward glare",
+  "clothes": "",
+  "weapon": "heavy sandstone rocks flung from its hooked legs",
+  "colours": [
+   "blue-black",
+   "flame orange",
+   "sandstone"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Bloated antlion grub that shovels rocks onto its flat head and flings them hard.",
   "member": "giant insects",
@@ -745,6 +983,40 @@
    "silk white",
    "venom yellow",
    "chitin black"
+  ]
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "Stilt-legged giant mosquito that brews poison in its clear belly and pumps it into fighters.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Deer-sized gaunt mosquito, humped black back, very long white-banded legs, swollen glass-clear belly bubbling with glowing green brew, narrow smoky wings, feathery feelers, bulging green eyes",
+  "expression": "thin, needling malice",
+  "clothes": "",
+  "weapon": "sword-long needle beak dripping glowing green poison",
+  "colours": [
+   "black",
+   "white",
+   "poison green"
+  ]
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Shocking-pink dragon millipede that seeps drifting clouds of deadly poison vapour.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-long millipede, hot-pink rings edged with outward spikes, black seams between them, many short pink legs, small rounded head, light-yellow vapour curling from its sides",
+  "expression": "aloof, untouchable calm",
+  "clothes": "",
+  "weapon": "light-yellow poison vapour seeping from its spiked rings",
+  "colours": [
+   "hot pink",
+   "black",
+   "light yellow"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Diving bell spider that floats enchanted silver bubbles around fighters' heads, muffling and slowing them.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Sheep-sized spider, dark brown front, belly wrapped in a shining silver skin of air, long dripping deep-teal legs, pale glinting eyes, bubbles drifting round it",
+  "expression": "dreamy, drowning stare",
+  "clothes": "",
+  "weapon": "enchanted silver bubbles big enough to swallow a head",
+  "colours": [
+   "silver",
+   "deep teal",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Man-high morpho butterfly whose flashing wings dazzle fighters until their blows go astray.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high butterfly, vast mirror-blue wings broadly edged in black, violet shimmer along the veins, slim black body, coiled tongue, club-tipped feelers, violet eyes",
+  "expression": "remote, glittering indifference",
+  "clothes": "",
+  "weapon": "dazzling flashes of blue light from its wings",
+  "colours": [
+   "mirror blue",
+   "black",
+   "violet"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A drum-bellied cicada whose pounding drone drags every step to a crawl.",
   "member": "giant insects",
@@ -949,6 +1255,40 @@
    "midnight blue",
    "copper",
    "electric white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Whirligig beetle that spins in tight circles, whirling up a magic waterspout that batters everyone.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Boar-sized beetle, smooth oval steel-black back beaded with water, short paddle-shaped hind legs, long front legs, sea-blue eyes split into upper and lower pairs",
+  "expression": "wild, whirling frenzy",
+  "clothes": "",
+  "weapon": "roaring sea-blue waterspout whirled up by its spinning",
+  "colours": [
+   "steel black",
+   "sea blue",
+   "foam white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Wingless ice crawler from the glaciers that breathes a rolling wave of frost over all.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-long flat wingless insect, honey-coloured ringed back rimmed with icicles, two long tail feelers, frosted slender legs, tiny ice-blue eyes, white mist at its jaws",
+  "expression": "bleak, frozen stare",
+  "clothes": "",
+  "weapon": "rolling wave of white frost from its jaws",
+  "colours": [
+   "honey",
+   "ice blue",
+   "white"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Jewel beetle that gathers sunlight in its mirrored wing-cases and burns one foe with the beam.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Calf-sized bullet-shaped beetle, mirror-bright green shell with copper-red and rainbow stripes, wing-cases raised and blazing gold inside, large oval copper eyes, short legs",
+  "expression": "haughty, burning glare",
+  "clothes": "",
+  "weapon": "gold sunbeam focused by its mirrored wing-cases",
+  "colours": [
+   "iridescent green",
+   "copper red",
+   "gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Stalk-eyed fly that gathers a ruby spark between its eyes and hurls it like lightning.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Goat-sized slim black fly, wasp-thin waist, arm-long eye stalks stretched sideways with ruby eyes at the ends, amber legs, clear amber-tinted wings",
+  "expression": "wide-set, eerie fixation",
+  "clothes": "",
+  "weapon": "ruby lightning gathered between its stalked eyes",
+  "colours": [
+   "ruby red",
+   "black",
+   "amber"
+  ]
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "Globe-horned treehopper that charges the orbs above its head and looses one great amber bolt.",
   "member": "giant insects",
@@ -1153,6 +1527,40 @@
    "cream",
    "amber",
    "chitin black"
+  ]
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Hornworm caterpillar whose back is studded with white cocoons that hatch biting wasps.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-long fat caterpillar, dull green rolls with slanting white stripes, curved red tail horn, back crowded with upright white cocoons, small round head, stumpy gripping legs",
+  "expression": "dazed, hollow stare",
+  "clothes": "",
+  "weapon": "biting wasps hatching from the cocoons on its back",
+  "colours": [
+   "dull green",
+   "white",
+   "red"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Bloated flesh fly that hovers low and drops live, hook-mouthed maggots that crawl and bite.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hog-sized bloated fly, ash-grey back striped black, chequered sagging belly, huge brick-red eyes, clear buzzing wings, bristly dangling legs, sponge-like mouth",
+  "expression": "gluttonous, vacant leer",
+  "clothes": "",
+  "weapon": "sickly white hook-mouthed maggots dropped from its belly",
+  "colours": [
+   "ash grey",
+   "brick red",
+   "sickly white"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Slim tree cricket that raises its glassy wings and sings nestmates faster and fiercer.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Deer-sized slender cricket, mint-green body, glassy pearl-white heart-shaped wings raised upright and trembling, soft-gold eyes, very long feelers, thin folded jumping legs",
+  "expression": "rapt, intent on singing",
+  "clothes": "",
+  "weapon": "ringing soft-gold song waves from its raised wings",
+  "colours": [
+   "mint green",
+   "pearl white",
+   "soft gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Plump ladybird whose glowing spots lift off its back and hover as shields before nestmates.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Sheep-sized plump beetle, glossy scarlet dome back with glowing gold spots, black head with two pale cheek patches, short black legs, stubby feelers",
+  "expression": "stern, motherly frown",
+  "clothes": "",
+  "weapon": "hovering golden disc shields and small sharp jaws",
+  "colours": [
+   "scarlet",
+   "black",
+   "glowing gold"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "A honeypot ant with a glowing belly, spitting enchanted nectar that hardens allies' shells.",
   "member": "giant insects",
@@ -1357,6 +1799,40 @@
    "lime green",
    "chocolate brown",
    "white"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Devil's flower mantis that flares its painted arms, branding one foe with a burning sign.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high mantis, ragged leafy maroon limbs, flared collar, raised forelegs painted white and iridescent violet inside, tall pointed head, feathered feelers, violet eyes",
+  "expression": "imperious, accusing glare",
+  "clothes": "",
+  "weapon": "flared hooked forelegs casting a burning violet sign",
+  "colours": [
+   "maroon",
+   "white",
+   "iridescent violet"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Lean recluse spider whose bite leaves a cursed black mark that spreads and eats strength.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Goat-sized lean spider, smooth tan body, glowing violet fiddle-shaped mark on its back, long plain dark-brown legs, six small eyes in three pairs",
+  "expression": "withdrawn, malignant stare",
+  "clothes": "",
+  "weapon": "slim dark fangs dripping glowing violet curse-venom",
+  "colours": [
+   "tan",
+   "dark brown",
+   "glowing violet"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Stocky pack spider that plucks signals on trailing silk, sending three smaller packmates in to bite.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Boar-sized stocky spider, blunt square black head, dusky-plum back with cream stripes, thick short legs hooked over silk lines, three smaller matching spiders ahead of it",
+  "expression": "shrewd, commanding watchfulness",
+  "clothes": "",
+  "weapon": "three biting packmates on signal threads, stout fangs",
+  "colours": [
+   "dusky plum",
+   "cream",
+   "black"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Bald-faced hornet that leads two smaller hornets in a tight wedge, diving where it dives.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Calf-sized stout hornet, glossy black body, ivory mask-like face and tail tip, smoky-violet wings swept back, two smaller matching hornets flying at its flanks",
+  "expression": "ruthless, diving glare",
+  "clothes": "",
+  "weapon": "ivory-tipped sting and two diving wing-mates",
+  "colours": [
+   "black",
+   "ivory",
+   "smoky violet"
+  ]
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Giant centipede that runs at the head of its pack and drags down whoever it bites first.",
   "member": "giant insects",
@@ -1561,6 +2071,40 @@
    "saffron",
    "chitin black",
    "silk white"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Stocky ambush bug that punches in rapid flurries while its cracked shell glows and knits shut.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ram-sized squat bug, jagged-edged lemon-yellow shell banded chocolate brown, hugely swollen forelegs folded like fists, short sturdy legs, healing cracks glowing jade, small brown eyes",
+  "expression": "steady, unflinching focus",
+  "clothes": "",
+  "weapon": "two swollen, rock-hard punching forelegs",
+  "colours": [
+   "lemon yellow",
+   "chocolate brown",
+   "glowing jade"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Desert flic-flac spider that somersaults in, kicking with every leg, and sheds cracked skin to heal.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wolf-sized lean spider, smooth sand-gold body, long springy legs with burnt-orange joints, papery white shed skin flaking from its back, close-set dark orange eyes",
+  "expression": "keen, fearless focus",
+  "clothes": "",
+  "weapon": "eight long springy kicking legs",
+  "colours": [
+   "sand gold",
+   "white",
+   "burnt orange"
   ]
  },
  {

@@ -26,6 +26,32 @@
   "grip": "body"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "A stone temple lion, ox-broad creature on four legs, pale granite, mane of tight round curls, bulging blank eyes, round stone bell at its collar.",
+  "idle": "It stands four-square and noses the round stone bell at its collar, glowering ahead.",
+  "hurt": "It skids backward on four braced paws, head shoved aside, stone curls crumbling off its mane.",
+  "torn": "a big clump of stone mane curls, one side of the carved collar",
+  "debuffed": "It sways on splayed paws, cross-eyed, its stone curls unwinding down over its brow.",
+  "cry": "It shakes its great mane hard, the stone bell swinging wide from its collar, jaws open.",
+  "windup": "It rears back to the left on its haunches, broad forehead tucked to its chest, glowering.",
+  "attack": "It lunges to the right off its hind legs, butting its broad forehead upward, furious.",
+  "defeated": "It lies flat with its chin on the ground, eyes shut, beside its split stone bell.",
+  "grip": "body"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "An adult woman, a living limestone statue, voluptuous and thick-necked, square column capital on her head, two heavy carved braids, thick slab of carved frieze.",
+  "idle": "She leans her folded arms on top of her upright frieze slab, gravely watching the right.",
+  "hurt": "She bends far backward over her slab, the column capital cracking apart on her head, wincing.",
+  "torn": "half of the column capital, one shoulder of the gown, one side of the skirt",
+  "debuffed": "Her knees buckle as the column capital weighs her head down, the slab propping her up.",
+  "cry": "She heaves the frieze slab up before her, its carved warriors facing right, shouting sternly.",
+  "windup": "She leans far back to the left, hugging the upright frieze slab to her chest, grimly braced.",
+  "attack": "She lunges right and shoves the upright frieze slab out flat at arms' length, teeth clenched.",
+  "defeated": "She lies crumpled on her side among broken column drums, eyes closed, beside her fallen frieze slab.",
+  "grip": "both hands"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Huge russet sandstone bear, a living statue with rough chiselled fur, sloping shoulders, a broad carved stone collar and a man-tall heraldic stone shield.",
   "idle": "It stands upright, scratching its back against its tall planted shield with a grumpy scowl.",
@@ -104,6 +130,32 @@
   "grip": "body"
  },
  {
+  "id": "heavyweight-normal-c",
+  "who": "An adult man, a living dark basalt statue, giant and thick-bellied, waist-long beard in three plaits, shaggy carved bearskin cloak, long-hafted bearded axe.",
+  "idle": "He looms straight as a doorpost, the longaxe upright beside him, glowering from under heavy brows.",
+  "hurt": "He hunches behind his raised shoulder, big shaggy pieces of bearskin shattering off it, growling.",
+  "torn": "the bearskin off one shoulder, the belt buckle, one breeches leg broken off at the thigh",
+  "debuffed": "He flounders in his slipping bearskin, axe arm tangled in it, stumbling and bewildered.",
+  "cry": "He pulls the carved bear's head down over his brow and growls, longaxe upright beside him.",
+  "windup": "He leans back to the left, longaxe heaved high overhead in both hands, glaring grimly.",
+  "attack": "He bends deep to the right, the longaxe slammed down at full reach before him, roaring.",
+  "defeated": "He lies face down in a heap under his bearskin, the longaxe dropped beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "A hulking upright crocodile-headed gargoyle, ogre-sized creature of olive sandstone, long toothy jaws, knobbed back plates, thick dragging tail, stone block on an iron bar.",
+  "idle": "It basks upright with its long jaws agape, one hand on the bar of its resting stone block.",
+  "hurt": "Its long snout whips aside from the blow, stone teeth flying, tail lashing for balance.",
+  "torn": "one side of the pleated stone kilt, several knobbed back plates, a few stone teeth",
+  "debuffed": "It sags on all fours, belly scraping the ground, jaws hanging, its stone block abandoned behind it.",
+  "cry": "It bellows with its long snout raised to the sky, back plates bristling, tail curled up.",
+  "windup": "It twists far to the left, the stone block swung back high on its bar, jaws half open.",
+  "attack": "It swings the stone block round to the right at full reach, tail flung out behind, jaws wide.",
+  "defeated": "It lies flat on its belly, limbs limp and jaws ajar, tail curled close around the stone block.",
+  "grip": "both hands"
+ },
+ {
   "id": "heavyweight-elite-a",
   "who": "Curvy white marble statue woman, blindfolded, hair in a low knot, with a huge two-handed executioner's sword and small carved scales at her belt.",
   "idle": "She calmly holds up her small scales to weigh them, the huge sword standing upright beside her.",
@@ -179,6 +231,32 @@
   "windup": "It squats back to the left, tightly bunched, huge jaws gaping, ready to leap.",
   "attack": "It flings itself low to the right, stretched out flat, needle teeth snapping shut.",
   "defeated": "It lies curled up tiny on its side, jaws locked on its own stubby tail.",
+  "grip": "body"
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "An adult man, a living weathered bronze statue, slender duellist, pointed chin-beard, swept shoulder-length hair, tall folded-top boots, slim rapier and parrying dagger.",
+  "idle": "He poses hip cocked, dagger behind his back, rapier point resting on the ground, coolly bored.",
+  "hurt": "He arches away from the blow on his toes, bronze shirt splitting wide open, gritting his teeth.",
+  "torn": "the bronze shirt split off one shoulder, one breeches leg, one boot top",
+  "debuffed": "He totters on locked knees, blotched with green rot, leaning on his rapier, alarmed.",
+  "cry": "He beckons his enemy closer with the raised parrying dagger, cool and mocking.",
+  "windup": "He coils low to the left, rapier drawn back beside his ear, dagger held forward, eyes narrowed.",
+  "attack": "He lunges low to the right, rapier thrust out at full stretch, dagger flung back, coldly intent.",
+  "defeated": "He lies curled on his side, his hollow bronze chest broken open, the snapped rapier beside him.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "A stone marten, man-long creature of tawny granite, ribbon-thin supple body, small flat head, round ears, cream throat, charcoal paws and tail tip.",
+  "idle": "It stands bolt upright on its hind legs, forepaws dangling, sniffing the air with bright murderous eyes.",
+  "hurt": "It twists its whole long body into a hoop in midair, stone chips flying, shrieking.",
+  "torn": "",
+  "debuffed": "It drags its limp hindquarters along behind its forepaws, head low, panting.",
+  "cry": "It bounces stiff-legged with its back arched high and tail bristling, thin fangs bared.",
+  "windup": "It coils back to the left on its haunches like a spring, hooked foreclaws raised, fangs bared.",
+  "attack": "It corkscrews through the air to the right at full stretch, hooked foreclaws slashing ahead, jaws open.",
+  "defeated": "It lies flat on its belly, legs splayed and tail limp, eyes closed.",
   "grip": "body"
  },
  {
@@ -260,6 +338,32 @@
   "grip": "right hand"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "An adult man, a living polished black diorite statue, broad shoulders, narrow waist, beardless, striped headcloth, short pleated kilt, hooked bronze sickle-sword.",
+  "idle": "He stands tall and still, the hooked sickle-sword crossed over his chest, staring levelly to the right.",
+  "hurt": "He spins half round with the blow, his striped headcloth cracking apart, jaw clenched.",
+  "torn": "half of the striped headcloth, one side of the broad collar, one side of the kilt",
+  "debuffed": "He strains wearily to drag one stuck foot off the ground, the sickle-sword hanging low.",
+  "cry": "He stamps one foot down hard, sickle-sword raised high, shouting in cold command.",
+  "windup": "He twists to the left, the hooked sickle-sword drawn back high behind his shoulder, staring coldly.",
+  "attack": "He steps deep to the right and hooks the sickle-sword round at waist height, arm fully stretched.",
+  "defeated": "He lies shattered in a low heap of black stone, his calm face gazing up from it.",
+  "grip": "right hand"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "An upright lynx-headed gargoyle, man-high creature of mottled grey granite, tall tufted ears, forked cheek ruff, long sinewy arms, bobbed tail, crescent-bladed stone battleaxe.",
+  "idle": "It whets its claws along the crescent blade of its upright battleaxe, eyes narrowed to the right.",
+  "hurt": "It springs backward off the ground, spitting, one tufted ear breaking off, axe clutched close.",
+  "torn": "one tufted ear, one layered shoulder plate, half of the belt's hanging tabs",
+  "debuffed": "It crouches hunched over its grounded battleaxe, clinging to the haft, tufted ears drooping miserably.",
+  "cry": "It yowls over its battleaxe with its back arched high and ears laid flat.",
+  "windup": "It coils to the left, battleaxe raised high over its shoulder in both hands, snarling.",
+  "attack": "It pounces to the right, chopping the battleaxe down diagonally at full reach, fangs bared.",
+  "defeated": "It lies on its belly, chin down and forelegs outstretched, the battleaxe's head snapped off beside it.",
+  "grip": "both hands"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "A muscular man, a living statue of polished purple porphyry, bare-chested and short-bearded, thick stone cloak wound round his left forearm, leaf-bladed sword.",
   "idle": "He winds his stone cloak tighter round his forearm, proudly sizing up someone to the right.",
@@ -338,6 +442,32 @@
   "grip": "body"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Lean adult man, a living statue of buff sandstone, with a carved mail hood, one eye squeezed shut and a huge heavy crossbow with a rusted iron bow.",
+  "idle": "He leans on his upright crossbow with both forearms, squinting coldly into the distance on the right.",
+  "hurt": "He staggers back clutching his crossbow, teeth gritted, as his mail hood shatters into tiny stone rings.",
+  "torn": "mail hood shattered, quilted coat broken open across the chest, one sleeve gone",
+  "debuffed": "He stoops wearily over his lowered crossbow, fumbling a bolt, his sandstone coat crumbling away in lumps.",
+  "cry": "He holds one square-headed bolt high and points it to the right, grimly promising it to someone.",
+  "windup": "He leans far back to the left, hauling the heavy crossbow upright against his shoulder, squinting hard.",
+  "attack": "He lunges to the right, crossbow tilted steeply down, its thick bolt plunging out just ahead.",
+  "defeated": "He lies toppled on his back among spilled bolts, crossbow across his belly, one eye still squinting.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Man-sized hawk-headed gargoyle of ash-grey stone, with a short hooked beak, tight-folded wings, muscular clawed arms, big talons and a huge black iron greatbow.",
+  "idle": "It crouches on its talons, calmly drawing a long iron arrow through its beak, greatbow standing beside it.",
+  "hurt": "It topples backward off its talons, beak wide open, hugging the greatbow tightly to its chest.",
+  "torn": "one wingtip snapped off, chunks of chest feathers broken away",
+  "debuffed": "It stands hunched with its head hanging low and wings drooping, the greatbow's string loose and slack.",
+  "cry": "It holds up the empty greatbow and plucks the string hard, beak open in a harsh scream.",
+  "windup": "It crouches back to the left, greatbow held flat, drawing the long iron arrow all the way back.",
+  "attack": "It lunges low to the right behind the flat greatbow, the iron arrow just clear of the bow.",
+  "defeated": "It lies crumpled on its side, wings and legs tangled in the snapped string of its greatbow.",
+  "grip": "both hands"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Bull-sized ash-grey stone beast with six clawed legs, a narrow horned lizard head, one round eye and a huge scorpion tail bearing iron spikes.",
   "idle": "It crouches under its arched tail, calmly polishing its single round eye with one foreclaw.",
@@ -413,6 +543,32 @@
   "windup": "In stiff profile he leans back to the left, bow raised upright, arrow drawn to his ear.",
   "attack": "In stiff profile he leans far right behind his outstretched bow, the arrow just leaving it.",
   "defeated": "He is a low pile of tumbled bricks, his face on top, one placid eye staring upward.",
+  "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Slender adult woman, a living statue of blue-grey limestone, with a side-swept topknot, square-scaled armour, a long slit skirt and a boxy lever-worked repeating crossbow.",
+  "idle": "She kneels upright on one knee, perfectly still, crossbow resting across her thigh, gazing coldly to the right.",
+  "hurt": "She whirls aside on one foot, tight-lipped, the square scales of her armour scattering around her.",
+  "torn": "scale armour broken open at the waist, neck scarf torn away, skirt ripped short",
+  "debuffed": "She sags heavily over her propped-up crossbow, topknot drooping, red paint peeling off her in big flakes.",
+  "cry": "She draws her scarf up over her mouth with one hand, eyes suddenly wide and menacing.",
+  "windup": "She twists far to the left, crossbow drawn back at her hip, its lever pulled up.",
+  "attack": "She swings the crossbow out to the right, coldly, three short bolts flying close ahead.",
+  "defeated": "She lies curled on her side among scattered armour scales, her crossbow's bolt box burst open beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Man-high rat-headed gargoyle of purple slate, humpbacked on bent haunches, with chisel teeth, torn round ears, a long bald tail and a short rusty iron bow.",
+  "idle": "It squats over its bow, gnawing a slate arrowhead sharper, beady eyes fixed on something to the right.",
+  "hurt": "It hops straight up squealing, tail stiff, arrows spilling out of its hip quiver.",
+  "torn": "hip quiver split open, belt cracked apart, a chunk of one ear gone",
+  "debuffed": "It hunches miserably, scratching its flaking slate hide with one claw, the bow dangling from the other.",
+  "cry": "It thrusts its head forward and gnashes its long front teeth, chips of slate flying from them.",
+  "windup": "It coils low to the left on its haunches, short bow fully drawn, teeth bared.",
+  "attack": "It leaps sideways to the right, stretched out in the air, an arrow just leaving its bow.",
+  "defeated": "It lies limp on its side among snapped slate arrows, tail slack, tongue hanging out.",
   "grip": "both hands"
  },
  {
@@ -494,6 +650,32 @@
   "grip": "right hand"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Athletic adult woman, a living statue of green-grey soapstone, with wind-swept carved hair, strong arms, a short hide skirt and a back sling full of stone throwing axes.",
+  "idle": "She knocks barnacles off one stone axe with another, looking up to the right with a hard stare.",
+  "hurt": "She reels with her back arched, shouting in anger, as the sling bursts and axes tumble behind her.",
+  "torn": "axe sling burst, hide skirt torn high on one side, one knee boot shattered",
+  "debuffed": "She stoops low under the weight of her sling, arms hanging, an axe slipping loose over her shoulder.",
+  "cry": "She sweeps two axes back through the air like oars, chanting fiercely with her mouth wide open.",
+  "windup": "She leans far back to the left, gripping a stone axe in the sling behind her shoulder.",
+  "attack": "She lunges to the right, throwing arm fully stretched, the stone axe spinning just beyond her hand.",
+  "defeated": "She lies face down, cracked into large pieces, with her stone axes heaped over her back.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Man-high crouching gargoyle of grey limestone, with a fanged hook-nosed devil face, short upright horns, massive knotted arms, arched bat wings and a rough battlement block.",
+  "idle": "It sits hunched on its battlement block, chin on one claw, wings folded, glowering to the right.",
+  "hurt": "It lurches sideways, howling, as one bat wing cracks apart into big flat pieces.",
+  "torn": "one bat wing broken to a stump, one horn snapped off",
+  "debuffed": "It totters backward on its heels in alarm, the block held overhead tipping it off balance.",
+  "cry": "It pulls its mouth wide with both claws and sticks out its long stone tongue, wings spread.",
+  "windup": "It bends far back to the left, wings arched, hoisting the battlement block high overhead in both claws.",
+  "attack": "It throws its whole body down to the right, bellowing, the block just leaving its outstretched claws.",
+  "defeated": "It lies slumped and armless on its belly, its broken-off stone arms still gripping the block beside it.",
+  "grip": "both hands"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "A voluptuous sandstone statue woman, a harvest goddess with a wheat-ear crown, a thick side plait, a low-draped stone gown and curved bronze sickles.",
   "idle": "She tests a bronze sickle's edge on a single wheat ear, coldly watching the right.",
@@ -569,6 +751,32 @@
   "windup": "It rears back to the left, belly swollen, cheeks full, mouth clamped shut.",
   "attack": "It heaves its whole body forward to the right, vomiting a thick wave of molten lead.",
   "defeated": "It lies slumped and hollow, its belly burst open, in a puddle of hardened lead.",
+  "grip": "body"
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Heavy adult man, a living statue of yellowed marble, with a round solid belly, big hooked nose, strip skirt and a large green-bronze ballista carried on his shoulder.",
+  "idle": "He cranks the winch of his upright ballista, belly pressed against it, staring stubbornly to the right.",
+  "hurt": "He sits down hard on his backside, mouth open in shock, as his shoulder guards burst apart.",
+  "torn": "shoulder guards burst, cross-straps snapped, half the skirt strips broken off",
+  "debuffed": "He sinks onto one knee, straining, bent under the weight of the ballista on his shoulder.",
+  "cry": "He slaps the side of his ballista and barks an order to the right, jaw jutting.",
+  "windup": "He twists far to the left, stubbornly hugging the loaded ballista on his shoulder, knees bent.",
+  "attack": "He heaves the shouldered ballista round to the right, leaning in hard, bolts fanning out close ahead.",
+  "defeated": "He lies face down over his round belly, among spilled bolts and the broken pieces of his ballista.",
+  "grip": "both hands"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Cart-sized living tortoise of brown granite, with a high shell carved like fortress walls, pillar legs, a blunt beak and a squat bronze mortar set in its shell.",
+  "idle": "It stands planted on its pillar legs, chewing slowly, glaring sullenly to the right beneath its upright mortar.",
+  "hurt": "It tips up onto the rim of its shell, legs paddling in the air, beak gaping.",
+  "torn": "carved battlements broken off the shell, one large shell plate cracked away",
+  "debuffed": "It sags on splayed legs, head drooping to the ground, the mortar tilting loosely sideways in its shell.",
+  "cry": "It rears its neck high and stomps one pillar leg, beak wide open in an angry bellow.",
+  "windup": "It rears back to the left on its hind legs, sullen, the shell's mortar pointing straight up.",
+  "attack": "It slams its front legs down to the right, shell bucking, a round bomb leaving the mortar.",
+  "defeated": "It lies flat on its belly, neck stretched limp on the ground, the mortar rolled out beside it.",
   "grip": "body"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "body"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "Living statue of a lean adult man in polished red granite, long shaven skull, carved leopard pelt over bare chest, long pleated kilt, chained golden censer.",
+  "idle": "He sprinkles a pinch of grey dust into his hanging golden censer with cold disdain.",
+  "hurt": "He twists away from the blow, clutching his bare shoulder as the stone pelt breaks off.",
+  "torn": "leopard pelt cracked off the shoulder, kilt broken open along one thigh, one armband snapped",
+  "debuffed": "He sags forward wearily, his censer dragging on the ground, thick grey dust caking his legs.",
+  "cry": "He chants solemnly with his head thrown back, swinging the censer in a ring of dust around himself.",
+  "windup": "He leans far back to the left, the censer hanging low behind him on its chain.",
+  "attack": "He lunges to the right and flicks the censer upward on its taut chain, grey dust pouring out.",
+  "defeated": "He lies stiff on his back, arms crossed over the censer on his chest.",
+  "grip": "right hand"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Hunched, dwarf-sized gargoyle creature of lead-grey stone, hairless, with an enormous stretchy mouth, drooping ears, a knobbly spine and green mould patches.",
+  "idle": "It squats and clamps its huge mouth shut with both hands, dirty-white fog leaking between its fingers.",
+  "hurt": "It flinches with its eyes squeezed shut, its stretched lip snapping back and its cheek cracking.",
+  "torn": "",
+  "debuffed": "It stoops miserably, pushing its long dangling jaw back up with both hands.",
+  "cry": "It crams both fists into its enormous mouth and howls, eyes rolled upward.",
+  "windup": "It crouches back to the left, hauling its bulging mouth shut with both hands, cheeks full.",
+  "attack": "It lunges to the right, pulling its mouth hugely open with both hands, leaden fog rolling out.",
+  "defeated": "It lies on the ground in two stone halves, split apart along its huge mouth.",
+  "grip": "body"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A lean limestone statue of a monk, a man with a gaunt handsome face, cracked lips, deep cowl over a bare chest, and a small handbell.",
   "idle": "He holds the small handbell upturned before his face and peers coldly into it.",
@@ -725,6 +959,32 @@
   "windup": "She leans far back to the left, drawing a deep breath, one open palm held near her lips.",
   "attack": "She lunges to the right, blowing a long stream of frost across her outstretched open palm, merciless.",
   "defeated": "She lies curled in a puddle of meltwater beside her broken shawl and holly crown.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Living statue of a tall, sinewy adult man in cream limestone, long wind-swept beard and hair, ragged stone mantle over one shoulder, bare feet, gnarled staff.",
+  "idle": "He leans on his gnarled staff and grinds hailstones under his bare heel, glaring at the sky.",
+  "hurt": "He hunches behind his staff, teeth gritted, as the stone mantle bursts off his shoulder.",
+  "torn": "mantle burst off the shoulder, its lower folds broken short around the hips",
+  "debuffed": "He clings to his upright staff with both arms, shivering, frost creeping up his legs.",
+  "cry": "He shakes his raised fist at the sky and shouts in fury, staff planted beside him.",
+  "windup": "He leans back to the left, his staff raised high behind him, glaring wrathfully to the right.",
+  "attack": "He hurls himself forward and sweeps the staff down to the right, hailstones slanting down before it.",
+  "defeated": "He kneels toppled forward with his forehead on the ground, his staff fallen beside him.",
+  "grip": "right hand"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Horse-sized fountain creature of sea-green marble, horse's head and forelegs, finned hooves, long coiling fish tail, wave-shaped mane, seaweed and scallop-shell harness.",
+  "idle": "It sits tall on its coiled fish tail, lazily stirring a small whirlpool with the tail fin.",
+  "hurt": "It twists its neck and chest aside, wild-eyed, as its scallop-shell harness bursts apart.",
+  "torn": "scallop shells shattered off the chest, seaweed harness snapped and hanging",
+  "debuffed": "It slumps over its limp, dry tail, head hanging, the seaweed harness slipping off its shoulders.",
+  "cry": "It arches its neck proudly and snorts two tall jets of water from its nostrils.",
+  "windup": "It rears high and leans back to the left, finned hooves raised, a wave curling up behind it.",
+  "attack": "It crashes down to the right, both hooves striking out, the wave breaking forward beneath them.",
+  "defeated": "It lies on its side in a shallow puddle, its fish tail broken off beside it.",
   "grip": "body"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "body"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "Living statue of a slender adult elf woman in pale green marble, long pointed ears, straight thigh-length hair, star-set circlet, halter gown, slim star-tipped staff.",
+  "idle": "She holds her staff upright and gazes aloofly upward, its silver star floating above her open palm.",
+  "hurt": "She spins away from the blow, hair and torn gown whirling round her, wincing over her shoulder.",
+  "torn": "gown skirt broken away high on both thighs, one halter strap snapped, circlet cracked in half",
+  "debuffed": "She sinks over her staff, worriedly cradling its dim star in her hand.",
+  "cry": "She lifts her staff and her open hand to the sky, head tipped back, solemnly calling.",
+  "windup": "She leans far back to the left, the staff drawn back over her shoulder like a javelin.",
+  "attack": "She lunges to the right, thrusting the staff out overarm, a long spear of starlight leaving its tip.",
+  "defeated": "She lies curled on her side around her staff, its star black and dead.",
+  "grip": "right hand"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Calf-sized salamander gargoyle creature of glossy dark red porphyry, long coiling speckled body, broad flat head, wide lipless mouth, swollen ember-orange throat, soot-black toes.",
+  "idle": "It lies coiled around its own glowing throat, basking in the warmth, its bulging eyes watchful.",
+  "hurt": "It jerks its head back and gulps its fireball down, eyes popping, its throat stone splitting.",
+  "torn": "",
+  "debuffed": "It sags over its own slackened coils, coughing a few tiny embers from its drooping mouth, miserable.",
+  "cry": "It races round after its own tail in a tight ring, mouth gaping fiercely.",
+  "windup": "It rears its head up and back to the left, throat hugely swollen, mouth clamped shut.",
+  "attack": "It slams its throat down and stretches to the right, one white-hot fireball shooting from its gaping mouth.",
+  "defeated": "It lies limp and uncoiled on its back, ash-grey, its throat a burnt black hole.",
+  "grip": "body"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "A man-tall rearing sandstone cobra statue, no arms or legs, thick chipped coils, wide hood with worn turquoise and gold paint, golden sun-disc on its brow",
   "idle": "It sways upright on its coils, hood spread wide, coldly turning its golden sun-disc.",
@@ -882,6 +1168,32 @@
   "attack": "It thrusts the icicle far to the right in a long, low fencer's lunge, fangs bared.",
   "defeated": "It lies sprawled on its back over its crumpled wings, the icicle melted to a puddle.",
   "grip": "right hand"
+ },
+ {
+  "id": "frontline-mage-normal-c",
+  "who": "Living statue of a curvy adult woman in black marble with jagged white veins, jaw-length hair, breastplate, one big pauldron, slit gown, tall greaves, longsword.",
+  "idle": "She lazily draws a circle on the ground with her trailing longsword's tip, coldly contemptuous.",
+  "hurt": "She drops to one knee and braces on her longsword, glaring furiously, as her pauldron shatters.",
+  "torn": "pauldron shattered, gown broken off at the upper thigh, breastplate cracked open at the waist",
+  "debuffed": "She strains to hold her longsword away from herself, wincing as it stings her sword hand.",
+  "cry": "She crushes a jagged violet bolt in her raised fist, sneering, her longsword held low.",
+  "windup": "She coils low to the left, her longsword trailing far behind her, eyes fixed coldly to the right.",
+  "attack": "She lunges to the right, slashing the longsword upward at full reach in one contemptuous stroke.",
+  "defeated": "She lies face down on her spread gown, her longsword broken in two beside her.",
+  "grip": "right hand"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Bulky, man-high upright gargoyle creature of scorched brown stone, blunt drake's head, jagged spine crest, heavy tail, wingless, molten gold throat cracks, broad iron sword.",
+  "idle": "It picks its fangs with the tip of its glowing broadsword, smouldering eyes fixed ahead.",
+  "hurt": "It reels with its tail lashing out for balance, roaring, as its shoulder plate bursts apart.",
+  "torn": "one shoulder plate burst into shards, scale kilt broken away over one thigh",
+  "debuffed": "It hunches and shivers, hugging its dull, cooling broadsword to its chest, tail wrapped round its legs.",
+  "cry": "It bangs its glowing broadsword against its own shoulder plate and roars, fangs bared.",
+  "windup": "It leans back to the left, the white-hot broadsword raised high overhead in both hands, fangs bared.",
+  "attack": "It throws its whole weight to the right, hacking the white-hot broadsword down at full reach.",
+  "defeated": "It lies slumped on its side, its chest cracked open, hollow and black inside.",
+  "grip": "both hands"
  },
  {
   "id": "frontline-mage-elite-a",
@@ -962,6 +1274,32 @@
   "grip": "both hands"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Adult man, a massive living statue of grey-green granite, bull neck, huge bare chest, small priest's cap, short moustache, tall staff topped with brass rings.",
+  "idle": "He stands planted beside his tall staff, stilling its brass rings with one hand, stern and calm.",
+  "hurt": "He skids backward, clinging to his staff as its brass rings fly off, teeth gritted.",
+  "torn": "one wide stone sleeve broken off, robe skirt split to the hip, cap knocked away",
+  "debuffed": "He sags heavily against his upright staff, head bowed, barely holding himself up, weary.",
+  "cry": "He thrusts one open palm to the sky, staff planted beside him, bellowing sternly.",
+  "windup": "He leans back to the left, hoisting the upright staff high in both hands, grimly focused.",
+  "attack": "He slams the staff's butt into the ground to the right, his whole weight behind it, shouting.",
+  "defeated": "He sits slumped with bowed head and palms pressed together, brass rings scattered around him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "A man-high living bronze eagle, a church lectern come alive, with great hooked beak, shaggy feathered legs, and a big open book resting across its spread wings.",
+  "idle": "It turns a page of the big book on its wings with its hooked beak, stately and disapproving.",
+  "hurt": "It hunches under the blow, one wing bent inward, the big book snapping shut, beak wide open.",
+  "torn": "one wing's long feathers snapped off, book cover cracked, breast feathers broken away",
+  "debuffed": "It buckles at the knees under the heavy book on its back, wings drooping, exhausted.",
+  "cry": "It rears up tall and screeches at the sky, the open book held high on its wings.",
+  "windup": "It leans back to the left, both wings raised high behind it, the open book between them, glaring.",
+  "attack": "It lunges to the right, both wings swept forward, thrusting the open book out ahead, screeching.",
+  "defeated": "It lies toppled on its side, wings folded, the book splayed face down beside it.",
+  "grip": "body"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Squat calf-sized bronze lion, a temple incense burner come alive, with tight snail-curl mane, one stubby horn, bulging blank eyes and a hinged vented lid on its back.",
   "idle": "It squats foursquare with its snout raised and cheeks puffed, huffing grumpily through its nostrils.",
@@ -1037,6 +1375,32 @@
   "windup": "It tilts back to the left, one long slab arm swung up high behind it, grim.",
   "attack": "It tips its whole body to the right, the same slab arm flung out straight, grim.",
   "defeated": "It lies flat on its back like a fallen stone, arms limp, its carved spirals dark.",
+  "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Adult woman, a curvy living statue of banded blue-grey stone, deep hooded cloak, one rope-like braid to her waist, black iron staff with a basket-shaped head.",
+  "idle": "She warms one hand at the basket head of her upright iron staff, watching with a knowing look.",
+  "hurt": "She twists away from the blow, clutching her staff, stone beads flying from her chest, gasping.",
+  "torn": "cloak broken off one shoulder, bead strings snapped, skirt split to the hip",
+  "debuffed": "She huddles inside her hooded cloak, clinging to her iron staff with both hands, shivering and drained.",
+  "cry": "She throws back her hood and lifts her iron staff high, screaming a curse, braid flying.",
+  "windup": "She leans far back to the left, the iron staff drawn back level at her hip, basket head foremost, ominous.",
+  "attack": "She lunges to the right, thrusting the iron staff out level at full reach, basket head foremost, fierce.",
+  "defeated": "She lies curled under her cloak like a low mound, only her braid and staff sticking out.",
+  "grip": "both hands"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "A stout green stone snake, thick as a log and longer than a man, with a viper head at each end, diamond scales, black mouths and yellow grooves.",
+  "idle": "Its two heads circle each other above the coiled body, eyeing one another with suspicion.",
+  "hurt": "Its thick body kinks sharply in the middle, scales bursting off, both heads shrieking.",
+  "torn": "a wide patch of belly scales broken off, one fang snapped",
+  "debuffed": "One head strains to stay up, carrying the other head limp across its neck, miserable.",
+  "cry": "Both heads rise high with their necks twisted together, hissing with mouths wide open.",
+  "windup": "It coils back to the left, its rear head arched high overhead like a scorpion's sting, fangs bared.",
+  "attack": "Its rear head whips over the top and strikes far to the right, fangs first, jaws gaping.",
+  "defeated": "It lies in a loose heap, both heads flopped side by side, tongues hanging out.",
   "grip": "body"
  },
  {
@@ -1118,6 +1482,32 @@
   "grip": "both hands"
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Adult man, a tall, powerful living statue of white granite, narrow chest-long beard, winged helm, armour of small plates, bare upper arms, long broad-bladed glaive.",
+  "idle": "He combs his long beard with his fingers, the upright glaive resting in his elbow, dignified and watchful.",
+  "hurt": "He holds his ground, bent sideways around the blow, armour plates scattering, his beard whipping, grimacing.",
+  "torn": "chest armour broken open, one helm wing snapped off, stone skirt torn short on one side",
+  "debuffed": "He stoops low, dragged down by his long beard, propped on his upright glaive, worn out.",
+  "cry": "He flings his long beard over one shoulder and roars, glaive held upright.",
+  "windup": "He twists far to the left, the glaive drawn back upright in both hands, coldly resolved.",
+  "attack": "He sweeps the glaive in a broad arc out to the right with both hands, beard flying, shouting.",
+  "defeated": "He lies curled on his side, eyes closed, his long beard broken off in front of him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Adult man, a broad, heavy-bellied living statue of cream alabaster, shaven head, thick moustache, bare thick arms, surcoat with a large cross, heavy spiked flail.",
+  "idle": "He stands guard like a wall, the heavy flail draped around his thick neck, gruff and patient.",
+  "hurt": "He takes the blow square on his big belly, feet planted, the carved cross cracking, growling.",
+  "torn": "surcoat front broken open over the belly, mail hood split away, wide belt snapped",
+  "debuffed": "He presses the flail's spiked head to his brow with one hand, swaying, feverish and miserable.",
+  "cry": "He holds the flail's spiked head up high like a lantern, bellowing.",
+  "windup": "He leans far back to the left, scowling, the flail raised high, its head hanging behind him.",
+  "attack": "He smashes the flail down to the right, chain taut, belly thrown forward, roaring.",
+  "defeated": "He lies on his side like a felled ox, mail hood fallen over his face, flail beside him.",
+  "grip": "right hand"
+ },
+ {
   "id": "paladin-elite-a",
   "who": "Curvy, strong-shouldered living statue woman of weathered bronze, with a spiked sun-ray halo, a thick solid plait and a huge two-handed warhammer.",
   "idle": "She straightens her spiked halo with one finger, her warhammer standing on the ground, sternly calm.",
@@ -1193,6 +1583,32 @@
   "windup": "It crouches on its forepaws leaning left, both hind legs tucked tight above its back, eyes fixed ahead.",
   "attack": "It somersaults over its forepaws, both taloned hind feet slamming out to the right, tail streaming behind, snarling.",
   "defeated": "It lies curled on its side, limp, its long tail snapped off and lying close beside it.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Adult man, a massive living statue of dark bronze, sloping shoulders, short curls and beard, flattened nose, dented ribs, big strap-wrapped fists, brief loincloth.",
+  "idle": "He presses a dent out of his forearm with his thumb, scowling ahead, ready to fight.",
+  "hurt": "His head snaps sideways from a punch, cheek dented in, fists still up, stubborn.",
+  "torn": "arm straps burst and trailing from both forearms, loincloth ripped short on one side",
+  "debuffed": "He slouches punch-drunk on bent legs, his heavy fists hanging to his knees, dazed.",
+  "cry": "He sticks out his jaw and taps it with one fist, daring someone to hit him.",
+  "windup": "He crouches low, twisted to the left, right fist cocked down behind his hip, scowling.",
+  "attack": "He springs up to the right, driving his right fist high in a huge uppercut, teeth bared.",
+  "defeated": "He sits crumpled in a heap, chin on his dented chest, fists open on the ground, knocked out.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "A lean, man-high, wingless gargoyle of speckled grey granite, straight swept-back horns, gaunt fanged muzzle, ropy limbs, sharp bony elbows, short monk's cowl, ragged loincloth.",
+  "idle": "It balances a pebble on its open clawed palm, perfectly still, eyes fixed ahead.",
+  "hurt": "It rolls its whole body around the blow, back arched, stone chips bursting from its ribs, snarling.",
+  "torn": "cowl broken half away, loincloth ripped to a short rag, one horn tip snapped",
+  "debuffed": "It sways on one leg in a crumbling fighting stance, arms drooping, moss creeping over its elbows.",
+  "cry": "It draws the cowl up over its horns with both claws, glaring from beneath, fangs bared.",
+  "windup": "It coils back to the left, right elbow drawn high behind its head, silent and focused.",
+  "attack": "It steps deep to the right, driving its sharp right elbow far forward, body stretched behind it, fierce.",
+  "defeated": "It lies face down with its forehead on the ground, arms folded under it, both horns broken off.",
   "grip": "body"
  },
  {

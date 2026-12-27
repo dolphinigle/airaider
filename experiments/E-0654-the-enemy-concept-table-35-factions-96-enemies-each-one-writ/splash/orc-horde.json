@@ -12,6 +12,18 @@
   "place": "Hot noon, clear sky, on a dusty road between wheat fields"
  },
  {
+  "id": "guardian-normal-c",
+  "pose": "She braces side-on behind her tall iron tower shield, short sword stabbing low past its edge, glaring coldly at the viewer.",
+  "movement": false,
+  "place": "Grey afternoon, strong wind, on a wide plank bridge over a gorge"
+ },
+ {
+  "id": "guardian-normal-d",
+  "pose": "He bangs his iron warhammer against his ox-hide shield, great belly pushed out, frowning at the viewer with bored, sleepy eyes.",
+  "movement": false,
+  "place": "Muggy evening, low clouds, before the heavy log gate of a camp"
+ },
+ {
   "id": "guardian-elite-a",
   "pose": "He spreads his two hooked iron shields apart like open jaws, watching the viewer calmly with heavy-lidded eyes.",
   "movement": false,
@@ -46,6 +58,18 @@
   "pose": "She walks toward the viewer, dragging the enormous iron pick behind her, sizing them up with a hard squint.",
   "movement": false,
   "place": "Midday, in a white chalk quarry under a pale hazy sky"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "pose": "She winds the huge spiked tree-trunk club far back behind her shoulder, towering over the viewer with a slow, brutish scowl.",
+  "movement": true,
+  "place": "Late morning, pale sun, in an apple orchard with smashed trees"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "pose": "He stands motionless with both hands resting on his upright square-tipped sword, staring down at the viewer in silent, pitiless calm.",
+  "movement": false,
+  "place": "Cold pale dawn, on a wooden scaffold beside a prison tower"
  },
  {
   "id": "heavyweight-elite-a",
@@ -84,6 +108,18 @@
   "place": "Rainy afternoon, on a rutted forest road beside a fallen tree"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "pose": "She leaps high through the air, driving her broad-bladed war spear down at the viewer, lips parted, eyes sharply focused on them.",
+  "movement": true,
+  "place": "Clear morning, on the stone terraces of a hillside vineyard"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "pose": "He circles sideways, swinging the weighted rope net low beside him, falchion raised behind his head, watching the viewer slyly.",
+  "movement": true,
+  "place": "Late afternoon, sea haze, on a pebble beach with upturned fishing boats"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "pose": "He sweeps the long black halberd low across the ground, bent deep into the cut, measuring the viewer through narrowed eyes.",
   "movement": true,
@@ -118,6 +154,18 @@
   "pose": "She shoulders between two broken spear shafts, dragging her long iron axe low behind her, screaming wildly into the viewer's face.",
   "movement": true,
   "place": "Midday, broken clouds, in a gap in a sharpened log palisade"
+ },
+ {
+  "id": "berserker-normal-c",
+  "pose": "He barrels straight at the viewer, the long spiked flail whirling out wide beside him, bellowing with spit flying.",
+  "movement": true,
+  "place": "Grey noon, blowing smoke, among overturned supply carts on a trampled meadow"
+ },
+ {
+  "id": "berserker-normal-d",
+  "pose": "She wades forward through flying mud, twisting hard to swing the huge toothed jawbone round from behind her hip, snarling at the viewer.",
+  "movement": true,
+  "place": "Low sun after rain, in the muddy shallows of a wide brown river"
  },
  {
   "id": "berserker-elite-a",
@@ -156,6 +204,18 @@
   "place": "Early morning, low mist, among tall pines on a slope"
  },
  {
+  "id": "sniper-normal-c",
+  "pose": "He holds a round stone out toward the viewer at arm's length, squinting coldly past it to measure them, staff sling on his shoulder.",
+  "movement": false,
+  "place": "Hazy afternoon, on a high earth rampart facing a distant walled town"
+ },
+ {
+  "id": "sniper-normal-d",
+  "pose": "She bends to her heavy musket on its forked iron rest, muzzle toward the viewer, calm narrowed eyes looking along the barrel.",
+  "movement": false,
+  "place": "Still early morning, white frost, beside a frozen millpond with bare willows"
+ },
+ {
   "id": "sniper-elite-a",
   "pose": "He sits waiting with the harpoon crossbow resting across his raised knee, aimed at the viewer, looking bored and patient.",
   "movement": false,
@@ -190,6 +250,18 @@
   "pose": "She slides in low on one knee, both hand crossbows aimed at the viewer's legs, staring with eager hunger.",
   "movement": true,
   "place": "Dusty late afternoon, at a crossroads with a wooden post"
+ },
+ {
+  "id": "shooter-normal-c",
+  "pose": "She strides at the viewer, shooting her light crossbow from one hand, the next bolt ready in the other, with a hard stare.",
+  "movement": true,
+  "place": "Bright cold morning, on a steep cobbled ramp below a town gate"
+ },
+ {
+  "id": "shooter-normal-d",
+  "pose": "He kneels behind a row of arrows stuck upright in the ground, black steel bow drawn at the viewer, frowning grimly.",
+  "movement": false,
+  "place": "Overcast afternoon, on a heath of purple heather and grey boulders"
  },
  {
   "id": "shooter-elite-a",
@@ -228,6 +300,18 @@
   "place": "Warm evening, clear sky, in a meadow of tall dry grass"
  },
  {
+  "id": "thrower-normal-c",
+  "pose": "He tosses a short iron hammer spinning above his open hand, small shield raised, thrusting his tusks out at the viewer in a taunt.",
+  "movement": true,
+  "place": "Hot afternoon, clear sky, in the yard of a burnt watermill"
+ },
+ {
+  "id": "thrower-normal-d",
+  "pose": "She bends deep to one side, flinging a many-bladed iron knife low and spinning at the viewer, with a wicked, daring grin.",
+  "movement": true,
+  "place": "Red evening, on the wide stone stairs of a looted temple"
+ },
+ {
   "id": "thrower-elite-a",
   "pose": "He bowls a fizzing iron powder ball low along the ground at the viewer, bloodshot eyes bulging with manic, wide-eyed glee.",
   "movement": true,
@@ -262,6 +346,18 @@
   "pose": "She thrusts the giant blunderbuss at the viewer, its gaping rusty mouth huge and near, glowering grumpily over the barrel.",
   "movement": false,
   "place": "Dull afternoon, in a scrap yard of broken wagons and rusty iron"
+ },
+ {
+  "id": "artillerist-normal-c",
+  "pose": "She leans back as her long bronze fire-pipe spouts a high arc of burning pitch over the viewer, squinting grimly through the heat.",
+  "movement": false,
+  "place": "Night, clear sky, on a stone causeway across a castle moat"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "pose": "He lowers the smouldering match-cord to the iron bombard slung against his belly, its mouth toward the viewer, jaw clenched, eyes on them.",
+  "movement": false,
+  "place": "Smoky dawn, in a gun pit walled with earth-filled wicker baskets"
  },
  {
   "id": "artillerist-elite-a",
@@ -300,6 +396,18 @@
   "place": "Foggy evening, in the roofless ruin of a small chapel"
  },
  {
+  "id": "hexer-normal-c",
+  "pose": "She flings a handful of glowing white clay from her wide bowl at the viewer, her milk-white eyes staring eerily through them.",
+  "movement": true,
+  "place": "Pale morning, thin haze, in a wet clay pit below white banks"
+ },
+ {
+  "id": "hexer-normal-d",
+  "pose": "He stoops with his horned skull mask tilted low, shaking the glowing bone rattle beside it, red eyes burning at the viewer.",
+  "movement": false,
+  "place": "Moonless night, by a low fire, in a hall of giant beast bones"
+ },
+ {
   "id": "hexer-elite-a",
   "pose": "He bends a captured longsword between both fists until it cracks with red light, teeth clenched, glaring hard at the viewer.",
   "movement": false,
@@ -334,6 +442,18 @@
   "pose": "She drives her glowing pick into the ground, stone spikes bursting out toward the viewer, teeth gritted, eyes up at them.",
   "movement": true,
   "place": "Late afternoon, dry wind, on a bare plateau of cracked stone"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "pose": "She thrusts her forked iron staff at the sky, red lightning crashing down all around her, shouting a command at the viewer.",
+  "movement": false,
+  "place": "Black storm at night, on a bare ridge of dark volcanic rock"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "pose": "He heaves both rune-lit gauntlets upward, a swarm of red-hot iron shards rising to point at the viewer, nostrils wide with strain.",
+  "movement": false,
+  "place": "Dusk, dry air, in an open iron mine with red earth walls"
  },
  {
   "id": "area-damage-wizard-elite-a",
@@ -372,6 +492,18 @@
   "place": "Rainy night, in a flooded cobbled courtyard with broken pillars"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "pose": "She looks back over her bare shoulder at the viewer with hot scorn, her burning curved sabre held out low beside her.",
+  "movement": false,
+  "place": "Hot dusk, smoky sky, in a wheat field with creeping flames"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "pose": "He spins the long rune-cut glaive in a wheel before him, red dust whipping off its blade, half-closed eyes cool on the viewer.",
+  "movement": true,
+  "place": "Windy afternoon, on a red dust plain with tall wind-carved rocks"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "pose": "He salutes with his long glowing blood sword upright before his face, one brow raised, his focused eyes on the viewer.",
   "movement": false,
@@ -406,6 +538,18 @@
   "pose": "She clashes two dented helmets together before her chest, red smoke ghosts bursting upward, howling in grief and fury at the viewer.",
   "movement": true,
   "place": "Rainy evening, among grass-grown burial mounds"
+ },
+ {
+  "id": "summoner-normal-c",
+  "pose": "She drives the tall skull totem into the ground as ember-eyed skeletal orc warriors claw up around her, staring sternly at the viewer.",
+  "movement": true,
+  "place": "Misty midnight, on an old battlefield with half-buried helmets and spears"
+ },
+ {
+  "id": "summoner-normal-d",
+  "pose": "He stands with his slate staff upright, frowning heavily at the viewer, while a hulking red clay brute reaches over him toward them.",
+  "movement": false,
+  "place": "Grey morning after rain, in a brickmaker's yard with tall clay kilns"
  },
  {
   "id": "summoner-elite-a",
@@ -444,6 +588,18 @@
   "place": "Overcast noon, in a camp cooking ground with smoking fire pits"
  },
  {
+  "id": "support-mage-normal-c",
+  "pose": "She shoves one open palm at the viewer, blood streaming from the bone bowl at her hip and hardening into a glowing shield, gaze solemn.",
+  "movement": false,
+  "place": "Grey late afternoon, light wind, on a shingle riverbank beside beached wooden longboats"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "pose": "He lowers his branching antler staff at the viewer like a stag's horns, its hanging tusks blazing amber, with a gruff, patient frown.",
+  "movement": false,
+  "place": "Golden dawn, light mist, among ferns beside a giant fallen tree"
+ },
+ {
   "id": "support-mage-elite-a",
   "pose": "He levels the spear-tipped banner pole at the viewer, its glowing red flag streaming back past him, his gaze proud and resolute.",
   "movement": false,
@@ -478,6 +634,18 @@
   "pose": "She blows through her hollow horn, a swarm of cursed embers streaming at the viewer, her eyes hard above it.",
   "movement": false,
   "place": "Smoky dusk, in a burnt forest of black tree trunks"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "pose": "She holds the burning horned skull close beside her own face, both staring straight at the viewer, her lips whispering in hatred.",
+  "movement": false,
+  "place": "Deep night, still air, in a sunken lane roofed by twisted hawthorns"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "pose": "He turns the glowing eye on his flat hand drum toward the viewer, bone beater swung back to strike, lip curled cruelly.",
+  "movement": true,
+  "place": "Starry night, beside a great bonfire on a sandy lakeshore"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -516,6 +684,18 @@
   "place": "Hot afternoon, clear sky, among sand dunes and thorn bushes"
  },
  {
+  "id": "animal-master-normal-c",
+  "pose": "She swings her iron mattock high overhead, barking an order at the viewer, while her giant badger beside her rakes its iron claws forward.",
+  "movement": true,
+  "place": "Cloudy midday, drifting dust, before a collapsed stretch of old town wall"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "pose": "He crouches beside his huge spotted hyena, slipping the chain off its neck, studded club ready, both staring hungrily at the viewer.",
+  "movement": false,
+  "place": "Cold moonlit night, on open moorland beside a ruined shepherd's hut"
+ },
+ {
   "id": "animal-master-elite-a",
   "pose": "He holds back his rearing, roaring cave bear with the long hooked pole, braced hard, jaw set, eyes on the viewer.",
   "movement": true,
@@ -550,6 +730,18 @@
   "pose": "She throws a straight punch at the viewer, the red-wrapped fist huge and near, chin tucked low, looking cocky.",
   "movement": true,
   "place": "Evening, in a straw-floored barn lit by hanging lanterns"
+ },
+ {
+  "id": "monk-normal-c",
+  "pose": "He swings both iron-banded fists down together like a hammer at the viewer, tattoos blazing red, glowering like a furious bull.",
+  "movement": true,
+  "place": "Hot noon, clear sky, in the paved stable yard of a manor"
+ },
+ {
+  "id": "monk-normal-d",
+  "pose": "She steps in close, driving an iron-capped elbow at the viewer, other hand reaching to grab, breathing out sharply, eyes intent on them.",
+  "movement": true,
+  "place": "Rainy night, lantern light, under the stone arches of a covered market"
  },
  {
   "id": "monk-elite-a",

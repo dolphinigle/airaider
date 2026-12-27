@@ -1,0 +1,1000 @@
+{
+ "plan": [
+  {
+   "id": "guardian-normal-c",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Door-wide giant sea louse that hunches its overlapping plates into a wall and shoves forward.",
+   "wears": "nothing, only its own armour plates",
+   "colours": [
+    "pale lilac-grey",
+    "bone white",
+    "black"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "member": "humanoid merfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "enemy": "Heavily armoured merman line soldier who locks a tall mussel-shell shield and hacks with a falchion.",
+   "wears": "full lobster-shell plate armour, open-faced helmet",
+   "colours": [
+    "lobster red",
+    "blue-black",
+    "pearl"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-c",
+   "member": "humanoid merfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "bara",
+   "enemy": "Towering orca-marked merman shield breaker who swings a long whale-rib greataxe in wide, slow arcs.",
+   "wears": "black sealskin war kilt, bone shoulder guard",
+   "colours": [
+    "glossy black",
+    "white",
+    "deep teal"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Cow-sized humphead parrotfish that stomps on stout fins and rams with its bony brow.",
+   "wears": "nothing",
+   "colours": [
+    "turquoise green",
+    "dusty pink",
+    "chalk white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "member": "humanoid sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "hunk",
+   "enemy": "Silvertip shark man raider who fights with a salvaged cutlass and a hooked parrying dagger.",
+   "wears": "teal waist sash, short split loincloth, sword baldric",
+   "colours": [
+    "bronze grey",
+    "silver white",
+    "deep teal"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Waist-high shore crab that sidesteps blows, blocks with one claw and snips with the other.",
+   "wears": "nothing",
+   "colours": [
+    "mottled green",
+    "orange",
+    "cream"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "member": "humanoid sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "athletic",
+   "enemy": "Ragged-toothed sand-tiger shark woman who charges howling, slashing with a long-handled whale-flensing blade.",
+   "wears": "torn net breast band, tiny hide loincloth",
+   "colours": [
+    "sandy brown",
+    "rust red",
+    "cream"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "member": "humanoid merfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "lean",
+   "enemy": "Barracuda-striped merman raider who leaps in headlong, stabbing with a short harpoon in each hand.",
+   "wears": "narrow silver fishskin loincloth, war paint",
+   "colours": [
+    "silver",
+    "black",
+    "coral"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "member": "humanoid sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "slender",
+   "enemy": "Flat-finned angel-shark woman who lies prone and shoots a wide, steel-bowed arbalest from ambush.",
+   "wears": "sand-speckled backless bodysuit, trailing net cape",
+   "colours": [
+    "speckled sand",
+    "umber",
+    "sea green"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Table-wide stingray that arches its whip tail overhead and flings one long venomous barb.",
+   "wears": "nothing",
+   "colours": [
+    "olive gold",
+    "bright blue spots",
+    "white"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Waist-high crawling sea anemone that shoots stinging darts one after another from its waving tentacles.",
+   "wears": "nothing",
+   "colours": [
+    "bright green",
+    "purple",
+    "pale peach"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "member": "humanoid sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "curvy",
+   "enemy": "Spinner-shark woman skirmisher who works the lever of a repeating crossbow, spraying fishbone bolts.",
+   "wears": "laced teal leather vest, sharkskin shorts, bolt belt",
+   "colours": [
+    "bronze",
+    "deep teal",
+    "white"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "member": "humanoid merfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "thick",
+   "enemy": "Parrotfish-scaled mermaid raider who whirls and throws stone-weighted bolas to break shins and tangle legs.",
+   "wears": "crossed leather chest straps over band, short kilt",
+   "colours": [
+    "turquoise",
+    "hot pink",
+    "tan"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "member": "humanoid sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "bear",
+   "enemy": "Tassel-bearded wobbegong-shark man, a shock trooper who hurls bronze throwing axes as he strides forward.",
+   "wears": "crab-shell breastplate, short hide kilt, axe belt",
+   "colours": [
+    "mottled ochre",
+    "crab orange",
+    "bronze"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-long bristle worm that rears up and flings glowing bladders that burst into burning slime.",
+   "wears": "nothing",
+   "colours": [
+    "rust red",
+    "glowing green",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "member": "humanoid sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "musclegut",
+   "enemy": "Big-bellied sixgill-shark man who lobs net-wrapped glass floats that burst into choking red-tide poison.",
+   "wears": "oiled hide apron, thick gloves, face cloth",
+   "colours": [
+    "dark brown",
+    "poison red",
+    "glass green"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "member": "humanoid sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "slender",
+   "enemy": "Hooded frilled-shark drowning-priest who tolls a sunken bronze handbell, each note dragging limbs like deep water.",
+   "wears": "open black hooded robe, low verdigris hip cloth",
+   "colours": [
+    "black",
+    "verdigris green",
+    "eel brown"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high basket star that creeps on endlessly branching arms, curling them around limbs and weapons.",
+   "wears": "nothing",
+   "colours": [
+    "pale orange",
+    "ivory",
+    "dark red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "member": "humanoid sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "slender",
+   "enemy": "Silky-shark storm priestess who whirls a humming bullroarer on its cord, raising waterspouts across the field.",
+   "wears": "wrapped grey halter, long side-slit skirt, bone collar",
+   "colours": [
+    "smoke grey",
+    "storm blue",
+    "bone white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "member": "humanoid merfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "mature",
+   "enemy": "Grey-bearded, coral-crusted reef priest who plants his staff, making sharp coral burst up beneath everyone.",
+   "wears": "orange stole on bare chest, long loincloth",
+   "colours": [
+    "coral orange",
+    "deep teal",
+    "chalk white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "member": "humanoid sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "hunk",
+   "enemy": "Dusky-shark war mage who thrusts out a giant fossil tooth, launching one shark-shaped water bolt.",
+   "wears": "deep blue half-cape, tooth-hung belt, loincloth",
+   "colours": [
+    "dusky grey",
+    "deep blue",
+    "ivory"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "member": "humanoid merfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "voluptuous",
+   "enemy": "Goldfish-finned mermaid sun priestess who gathers light in a sunken gold disc and fires one ray.",
+   "wears": "gold-beaded white bra, sheer panelled skirt",
+   "colours": [
+    "sunken gold",
+    "orange-red",
+    "white"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-c",
+   "member": "humanoid sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "bara",
+   "enemy": "Salmon-shark war mage who cleaves with a bone-hafted axe whose blade is burning green sea-fire.",
+   "wears": "bronze scale kilt, one bronze shoulder plate",
+   "colours": [
+    "blue-grey",
+    "sea-fire green",
+    "bronze"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "member": "humanoid merfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "curvy",
+   "enemy": "Mermaid salt-mage who swings a salt-crystal longsword that sprouts jagged spikes with every hit.",
+   "wears": "fitted fish-scale mail leotard, high boots",
+   "colours": [
+    "pale rose",
+    "salt white",
+    "plum"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "member": "humanoid sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "thick",
+   "enemy": "Zebra-shark war priestess who lifts a whale-rib standard, its glowing shells casting shields over allies.",
+   "wears": "yellow wrapped top, black-striped split skirt, shell collar",
+   "colours": [
+    "pale yellow",
+    "dark brown",
+    "glowing aqua"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Sheep-sized giant clam that shuffles on its fleshy foot and opens to bathe allies in healing light.",
+   "wears": "nothing",
+   "colours": [
+    "stone white",
+    "electric blue",
+    "violet"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "member": "humanoid merfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Tattooed, bone-masked curse-priest who drives glowing urchin spines into a kelp doll to torment his victim.",
+   "wears": "kelp-fringed loincloth, half-face fishbone mask",
+   "colours": [
+    "ash grey",
+    "urchin purple",
+    "kelp brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Calf-sized vampire squid that spreads its webbed cloak and scatters clinging blue sparks that burn.",
+   "wears": "nothing",
+   "colours": [
+    "blood maroon",
+    "black",
+    "glowing blue"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "member": "humanoid merfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "enemy": "Scar-cheeked sea-cave hunter with a thick green moray draped over his shoulders, lunging where he points.",
+   "wears": "eel-leather trousers, padded shoulder harness",
+   "colours": [
+    "moss green",
+    "dark leather brown",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "member": "humanoid sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "curvy",
+   "enemy": "Ice-coast sleeper-shark woman who drives a tusked, armour-collared war walrus with a long bone goad.",
+   "wears": "white fur bra, fur-trimmed hide loincloth, fur boots",
+   "colours": [
+    "frost grey",
+    "white",
+    "walrus brown"
+   ]
+  },
+  {
+   "id": "monk-normal-c",
+   "member": "humanoid sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "lean",
+   "enemy": "Long-snouted goblin-shark ascetic who darts in with stiff-fingered jabs, his scratches closing as he breathes.",
+   "wears": "faded teal loincloth, long prayer beads",
+   "colours": [
+    "pale pink",
+    "faded teal",
+    "bone"
+   ]
+  },
+  {
+   "id": "monk-normal-d",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high brawling octopus that stands on four arms and boxes with four tightly curled ones.",
+   "wears": "nothing",
+   "colours": [
+    "brick brown",
+    "sandy cream",
+    "sea green"
+   ]
+  }
+ ],
+ "read": 1,
+ "rows": [
+  {
+   "id": "guardian-normal-c",
+   "who": "Door-wide giant sea louse that hunches its overlapping plates into a wall and shoves forward.",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Door-wide, chest-high giant isopod, overlapping pale lilac-grey armour plates edged bone white, fourteen hooked black legs, short jointed feelers, wide-set faceted black eyes.",
+   "expression": "blank, immovable stare",
+   "clothes": "",
+   "weapon": "Overlapping armour plates and hooked gripping legs",
+   "colours": [
+    "pale lilac-grey",
+    "bone white",
+    "black"
+   ]
+  },
+  {
+   "id": "guardian-normal-d",
+   "who": "Heavily armoured merman line soldier who locks a tall mussel-shell shield and hacks with a falchion.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "look": "Lean-cheeked soldier's face, black stubble, scar through one eyebrow, steel-blue eyes, pearl-pale skin, blue-black scales up the throat, short spiny ear fins.",
+   "expression": "braced, tight-jawed glare",
+   "clothes": "Full plate armour of lobster-red shell with jointed tail-plate skirts, open-faced lobster-shell helmet with two feelers, blue-black padding at the joints.",
+   "weapon": "Tall blue-black mussel-shell shield and broad steel falchion",
+   "colours": [
+    "lobster red",
+    "blue-black",
+    "pearl"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-c",
+   "who": "Towering orca-marked merman shield breaker who swings a whale-rib greataxe in wide, slow arcs.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "bara",
+   "look": "Towering, glossy black skin with white eye patches, white throat and belly, heavy jaw, long black warrior's braid, deep teal eyes, paddle-shaped ear fins.",
+   "expression": "grim, looming scowl",
+   "clothes": "Black sealskin war kilt with a deep teal belt, one carved white bone shoulder guard strapped over a bare chest, black sealskin shin wraps.",
+   "weapon": "Long whale-rib greataxe with a broad iron head",
+   "colours": [
+    "glossy black",
+    "white",
+    "deep teal"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-d",
+   "who": "Tall sturgeon-plated mermaid heavy guard who brings a long bronze warhammer down in slow, armour-crushing blows.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "curvy",
+   "look": "Tall, long-nosed proud face, thick black hair in a low knot, olive-grey skin, rows of pointed bony plates down arms and thighs, hazel eyes.",
+   "expression": "cold, heavy-lidded glower",
+   "clothes": "Fitted bronze cuirass, broad ridged bronze shoulder plates, short burgundy skirt under hanging bronze strips, bronze knee-high greaves, burgundy neck scarf.",
+   "weapon": "Long two-handed bronze warhammer with a blunt, square head",
+   "colours": [
+    "olive grey",
+    "bronze",
+    "burgundy"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-c",
+   "who": "Silvertip shark man raider who fights with a salvaged cutlass and a hooked parrying dagger.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "hunk",
+   "look": "Broad-snouted shark head, bronze-grey skin, silver-white fin tips and belly, round pale green eyes, notched gill slits, carved chest, strong tail.",
+   "expression": "measuring, sidelong glare",
+   "clothes": "Deep teal waist sash over a short split loincloth, worn brown leather sword baldric across the bare chest, teal cloth tied round one bicep.",
+   "weapon": "Salvaged steel cutlass and hooked parrying dagger",
+   "colours": [
+    "bronze grey",
+    "silver white",
+    "deep teal"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-d",
+   "who": "Waist-high shore crab that sidesteps blows, blocks with one claw and snips with the other.",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Waist-high broad crab, mottled green saw-edged shell, orange leg joints, cream underside, one flat shield-like claw, one slim scissor claw, short-stalked red eyes.",
+   "expression": "wary, sideways glare",
+   "clothes": "",
+   "weapon": "One flat blocking claw, one sharp snipping claw",
+   "colours": [
+    "mottled green",
+    "orange",
+    "cream"
+   ]
+  },
+  {
+   "id": "berserker-normal-c",
+   "who": "Ragged-toothed sand-tiger shark woman who charges howling, whirling a barnacled stone net-weight on thick rope.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "athletic",
+   "look": "Wild beautiful face, jagged protruding teeth, yellow eyes, matted rust-red mane, sandy skin with rust blotches, cream stomach, twin back fins, long tail.",
+   "expression": "howling, wide-eyed bloodlust",
+   "clothes": "Torn cream net wound tightly over a rust-red breast band, tiny ragged rust-red loincloth on a cord, bare legs and feet.",
+   "weapon": "Head-sized barnacled stone net-weight on a thick rope",
+   "colours": [
+    "sandy brown",
+    "rust red",
+    "cream"
+   ]
+  },
+  {
+   "id": "berserker-normal-d",
+   "who": "Barracuda-striped merman raider who leaps in headlong, stabbing with a short harpoon in each hand.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "lean",
+   "look": "Long-jawed handsome face, underbite of needle teeth, silver skin barred with black, black hair shaved to a central crest, coral-red eyes, blade-like ear fins.",
+   "expression": "shrieking, teeth bared",
+   "clothes": "Narrow silver fishskin loincloth on a black cord, coral war paint slashed across the face and ribs, nothing else.",
+   "weapon": "Two short barbed harpoons, one in each hand",
+   "colours": [
+    "silver",
+    "black",
+    "coral"
+   ]
+  },
+  {
+   "id": "sniper-normal-c",
+   "who": "Flat-finned angel-shark woman who lies prone and shoots a wide, steel-bowed arbalest from ambush.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "slender",
+   "look": "Wide-cheeked pretty face, flat nose, sand-gold eyes, short umber hair combed back wet, speckled sand skin, broad flat wing-like fins from shoulders to elbows.",
+   "expression": "motionless, unblinking focus",
+   "clothes": "Backless sand-speckled sharkskin bodysuit cut high at the hips, trailing sea-green net cape knotted with weed, umber leather knee and elbow pads.",
+   "weapon": "Heavy arbalest with a wide steel bow",
+   "colours": [
+    "speckled sand",
+    "umber",
+    "sea green"
+   ]
+  },
+  {
+   "id": "sniper-normal-d",
+   "who": "Table-wide stingray that arches its whip tail overhead and flings one long venomous barb.",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Table-wide flat round ray, olive-gold hide covered in bright blue spots, white rippling edges, raised golden eyes, long whip tail tipped with barbs.",
+   "expression": "flat, hooded stare",
+   "clothes": "",
+   "weapon": "Long venomous barb flung from its whip tail",
+   "colours": [
+    "olive gold",
+    "bright blue",
+    "white"
+   ]
+  },
+  {
+   "id": "shooter-normal-c",
+   "who": "Waist-high crawling sea anemone that shoots stinging darts one after another from its waving tentacles.",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Waist-high anemone, thick pale peach column creeping on a wide sucker foot, crown of bright green tentacles with swollen purple tips, puckered purple mouth.",
+   "expression": "eyeless, bristling and restless",
+   "clothes": "",
+   "weapon": "Stinging purple darts shot from its tentacle tips",
+   "colours": [
+    "bright green",
+    "purple",
+    "pale peach"
+   ]
+  },
+  {
+   "id": "shooter-normal-d",
+   "who": "Spinner-shark woman skirmisher who works the lever of a repeating crossbow, spraying fishbone bolts.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "curvy",
+   "look": "Pointed-chinned face, slim nose, bronze skin with a white flank stripe, white hair in a high swinging ponytail, teal eyes, narrow black-tipped back fin.",
+   "expression": "brisk, sharp-eyed scowl",
+   "clothes": "Sleeveless deep teal leather vest laced tight over the chest, short bronze sharkskin shorts, white bolt belt slung across the hips, teal ankle boots.",
+   "weapon": "Lever-worked repeating crossbow with white fishbone bolts",
+   "colours": [
+    "bronze",
+    "deep teal",
+    "white"
+   ]
+  },
+  {
+   "id": "thrower-normal-c",
+   "who": "Parrotfish-scaled mermaid raider who whirls and throws stone-weighted bolas to break shins and tangle legs.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "thick",
+   "look": "Full-cheeked bold face, gap-toothed, hot pink hair in a short curly crop, turquoise skin, pink-edged scales on arms and thighs, fan-shaped ear fins.",
+   "expression": "fierce, sizing up a throw",
+   "clothes": "Turquoise chest band under crossed tan ropes, short kilt of woven tan sea-grass with hot pink edging, spare bolas looped at the hip, bare feet.",
+   "weapon": "Three-corded bolas weighted with round stones",
+   "colours": [
+    "turquoise",
+    "hot pink",
+    "tan"
+   ]
+  },
+  {
+   "id": "thrower-normal-d",
+   "who": "Tassel-bearded wobbegong-shark man, a shock trooper who hurls bronze throwing axes as he strides forward.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "bear",
+   "look": "Wide flat shark head with a beard of branching skin tassels, mottled ochre and brown skin, small golden eyes, burly shoulders, thick heavy tail.",
+   "expression": "bristling, battle-ready growl",
+   "clothes": "Breastplate made from one great orange crab shell, short brown hide kilt, broad belt hung with throwing axes, bronze bands on both forearms.",
+   "weapon": "Bronze throwing axes, one raised in each hand",
+   "colours": [
+    "mottled ochre",
+    "crab orange",
+    "bronze"
+   ]
+  },
+  {
+   "id": "alchemist-normal-c",
+   "who": "Man-long bristle worm that rears up and flings glowing bladders that burst into burning slime.",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Man-long segmented worm, rust-red body, pale gold bristles along both sides, clusters of glowing green bladders behind the head, four black eyes, hooked jaws.",
+   "expression": "writhing, jaws clicking",
+   "clothes": "",
+   "weapon": "Glowing green bladders of burning slime, hooked jaws",
+   "colours": [
+    "rust red",
+    "glowing green",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "alchemist-normal-d",
+   "who": "Big-bellied sixgill-shark man who lobs net-wrapped glass floats that burst into choking red-tide poison.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "musclegut",
+   "look": "Blunt round-snouted shark head, six long gill slits each side, dark brown skin, paler round belly, luminous green eyes, one fin low on the back.",
+   "expression": "narrow-eyed, spiteful concentration",
+   "clothes": "Oiled dark brown hide apron over a bare chest and short loincloth, thick elbow-length gloves, red-stained cloth tied over the snout.",
+   "weapon": "Net-wrapped green glass floats filled with red poison",
+   "colours": [
+    "dark brown",
+    "poison red",
+    "glass green"
+   ]
+  },
+  {
+   "id": "hexer-normal-c",
+   "who": "Hooded frilled-shark drowning-priest who tolls a sunken bronze handbell, each note dragging limbs like deep water.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "slender",
+   "look": "Snake-like frilled-shark head, ruffled red-edged gills like a collar, rows of three-pointed teeth, eel-brown skin, wide verdigris-green eyes, long smooth torso.",
+   "expression": "solemn, slack-jawed stare",
+   "clothes": "Black hooded robe hanging fully open over a bare chest, low verdigris-green hip cloth, black rope belt with bronze rings, bare feet.",
+   "weapon": "Heavy verdigris-crusted bronze handbell",
+   "colours": [
+    "black",
+    "verdigris green",
+    "eel brown"
+   ]
+  },
+  {
+   "id": "hexer-normal-d",
+   "who": "Man-high basket star that creeps on endlessly branching arms, curling them around limbs and weapons.",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Man-high basket star, small dark red central disc with a five-jawed mouth, pale orange arms branching into hundreds of curling ivory tendrils.",
+   "expression": "faceless, slowly grasping",
+   "clothes": "",
+   "weapon": "Hundreds of curling, hook-lined tendrils",
+   "colours": [
+    "pale orange",
+    "ivory",
+    "dark red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-c",
+   "who": "Silky-shark ink-witch who squeezes a giant squid's ink sac, bursting burning black clouds over everyone.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "slender",
+   "look": "Long elegant face, hollow cheeks, pale gold eyes, smooth smoke-grey skin, ink-stained forearms, knee-length black hair, slender curved back fin, pointed teeth.",
+   "expression": "rapt, chanting through bared teeth",
+   "clothes": "Ink-black wrap crossed over the chest, long ink-black loin drape open at both hips, broad collar of bone-white fish ribs, bare feet.",
+   "weapon": "Giant squid's ink sac pouring out burning black clouds",
+   "colours": [
+    "ink black",
+    "smoke grey",
+    "bone white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-d",
+   "who": "Grey-bearded merman pearl-mage who throws open a great oyster shell, blasting everyone with searing rainbow light.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "mature",
+   "look": "Long furrowed handsome face, square-cut grey beard, swept-back grey hair, dark brown skin, shimmering mother-of-pearl scales over shoulders and brow, firm chest.",
+   "expression": "wrathful, pronouncing doom",
+   "clothes": "Deep teal stole hanging down a bare chest, long deep teal loincloth bordered with mother-of-pearl discs, black rope belt, bare feet.",
+   "weapon": "Chest-wide hinged black oyster shell blazing with rainbow light",
+   "colours": [
+    "rainbow pearl",
+    "deep teal",
+    "black"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-c",
+   "who": "Dusky-shark war mage who thrusts out a giant fossil tooth, launching one shark-shaped water bolt.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "hunk",
+   "look": "Heavy-browed rounded shark head, dusky grey skin, ivory throat, glowing deep blue eyes, spiral blue tattoos down both arms, ridged stomach, tall tail fin.",
+   "expression": "fierce, locked on target",
+   "clothes": "Deep blue half-cape over one shoulder, wide belt hung with ivory fossil teeth, short deep blue loincloth, bare chest and legs.",
+   "weapon": "Hand-long ivory fossil tooth, shark-shaped water bolt",
+   "colours": [
+    "dusky grey",
+    "deep blue",
+    "ivory"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-d",
+   "who": "Goldfish-finned mermaid sun priestess who gathers light in a sunken gold disc and fires one ray.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "voluptuous",
+   "look": "Sultry broad-lipped face, golden eyes, orange-red hair in a thick crown braid, warm white skin with orange-red patches, billowing veil-like fins at the hips.",
+   "expression": "blazing, judging stare",
+   "clothes": "White bra heavily beaded with gold, sheer white skirt of loose panels over opaque orange-red briefs, gold belt, gold sun-shaped earrings.",
+   "weapon": "Plate-sized sunken gold disc firing a sunlight ray",
+   "colours": [
+    "sunken gold",
+    "orange-red",
+    "white"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-c",
+   "who": "Salmon-shark war mage who cleaves with a bone-hafted axe whose blade is burning green sea-fire.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "bara",
+   "look": "Short cone-snouted shark head, blue-grey skin, white belly blotched with grey, green-lit eyes, scorch marks on the forearms, enormous chest, crescent tail fin.",
+   "expression": "roaring, fire-lit fury",
+   "clothes": "Knee-length kilt of bronze scales, one round bronze shoulder plate held by a bronze chain across the bare chest, plain bronze wristbands, bare feet.",
+   "weapon": "Bone-hafted axe with a blade of green sea-fire",
+   "colours": [
+    "blue-grey",
+    "sea-fire green",
+    "bronze"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-d",
+   "who": "Mermaid salt-mage who swings a salt-crystal longsword that sprouts jagged spikes with every hit.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "curvy",
+   "look": "Diamond-shaped face, plum lips, plum hair in a blunt jaw-length cut, pale rose skin, white salt crystals glittering over shoulders, scalloped ear fins, lilac eyes.",
+   "expression": "stony, unforgiving frown",
+   "clothes": "Fitted high-cut leotard of salt-white fish-scale mail, plum silk sash knotted at the waist, white mail gloves, thigh-high white mail stockings with plum garters.",
+   "weapon": "Two-handed longsword of jagged white salt crystal",
+   "colours": [
+    "pale rose",
+    "salt white",
+    "plum"
+   ]
+  },
+  {
+   "id": "support-mage-normal-c",
+   "who": "Zebra-shark war priestess who lifts a whale-rib standard, its glowing shells casting shields over allies.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "thick",
+   "look": "Strong wide-nosed face, dark eyes lined in aqua paint, pale yellow skin with dark brown stripes, long dark brown locs, very long striped tail.",
+   "expression": "rallying, mid-shout",
+   "clothes": "Pale yellow cloth wrapped firmly over the chest, black-striped yellow skirt split over both strong thighs, broad layered shell collar, brown sandals.",
+   "weapon": "Tall whale-rib standard hung with glowing aqua shells",
+   "colours": [
+    "pale yellow",
+    "dark brown",
+    "glowing aqua"
+   ]
+  },
+  {
+   "id": "support-mage-normal-d",
+   "who": "Whitetip shark man war chaplain whose glowing coral crozier grows hard coral armour over wounded allies.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "hunk",
+   "look": "Blunt rounded shark head, bronze-brown skin, cream belly, large rounded back fin mottled white at the tip, round golden eyes, broad chest.",
+   "expression": "resolute, commanding glare",
+   "clothes": "White priest's tabard open at both sides over a white loincloth, coral-pink rope belt, heavy coral-pink collar, bare arms and feet.",
+   "weapon": "Tall, heavy hooked crozier of glowing pink coral",
+   "colours": [
+    "coral pink",
+    "white",
+    "bronze brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-c",
+   "who": "Tattooed, bone-masked curse-priest who drives glowing urchin spines into a kelp doll to torment his victim.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "slender",
+   "look": "Sharp-chinned adult face, thin lips, glowing purple eyes, ash-grey skin tattooed with purple spirals, long black hair in thin beaded braids, narrow ragged ear fins.",
+   "expression": "cruel, absorbed stare",
+   "clothes": "Fishbone mask covering the upper half of the face, low brown loincloth fringed with kelp, kelp-cord bands around arms and calves.",
+   "weapon": "Kelp doll and long glowing purple urchin spines",
+   "colours": [
+    "ash grey",
+    "urchin purple",
+    "kelp brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-d",
+   "who": "Calf-sized vampire squid that spreads its webbed cloak and scatters clinging blue sparks that burn.",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Calf-sized floating squid, blood-maroon skin, black webbing joining eight arms like a cloak, soft inner spikes, glowing blue arm tips, huge pale blue eyes.",
+   "expression": "ghoulish, wide-eyed glare",
+   "clothes": "",
+   "weapon": "Clinging, burning blue sparks from its arm tips",
+   "colours": [
+    "blood maroon",
+    "black",
+    "glowing blue"
+   ]
+  },
+  {
+   "id": "animal-master-normal-c",
+   "who": "Scar-cheeked merman hunter who looses a chained sea crocodile, then spears whoever it drags down.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "look": "Rugged face, crescent bite scar on one cheek, pale gold hair tied in a short tail, tanned skin, moss-green scales on neck and flanks.",
+   "expression": "cool, hunting stare",
+   "clothes": "Dark brown crocodile-hide mantle over one shoulder, bare chest and stomach, tight dark brown hide trousers cut off at the knee, pale gold buckle.",
+   "weapon": "Broad-bladed hunting spear, chained moss-green sea crocodile",
+   "colours": [
+    "moss green",
+    "dark brown",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "animal-master-normal-d",
+   "who": "Ice-coast sleeper-shark woman who drives a tusked, armour-collared war walrus with a long bone goad.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "curvy",
+   "look": "Round-jawed handsome face, ice-pale eyes, frost-grey mottled skin, thick white hair in two looped braids, low rounded back fin, blunt heavy tail.",
+   "expression": "stubborn, shouting orders",
+   "clothes": "White fur bra, walrus-brown hide loincloth trimmed with white fur, knee-high white fur boots, brown hide strap across the bare stomach.",
+   "weapon": "Long bone goad, tusked walrus in iron-plated collar",
+   "colours": [
+    "frost grey",
+    "white",
+    "walrus brown"
+   ]
+  },
+  {
+   "id": "monk-normal-c",
+   "who": "Goblin-shark ascetic who seizes fighters bare-handed and bites with shooting jaws, healing with every bite.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "lean",
+   "look": "Goblin-shark head with a long flat blade-like snout, jaws thrust far forward, nail-thin teeth, pale pink skin, tiny black eyes, wiry muscles, long tail.",
+   "expression": "blank-eyed, jaws shooting out",
+   "clothes": "Faded teal loincloth knotted at the front, long loop of bone prayer beads across the bare chest, faded teal wraps on forearms and ankles.",
+   "weapon": "Gripping bare hands and shooting, nail-toothed jaws",
+   "colours": [
+    "pale pink",
+    "faded teal",
+    "bone"
+   ]
+  },
+  {
+   "id": "monk-normal-d",
+   "who": "Mandarinfish-patterned mermaid temple wrestler who trips, throws and chokes armoured fighters, her bruises fading in glowing water.",
+   "member": "humanoid merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "voluptuous",
+   "look": "Strong-jawed beautiful face, green eyes, copper hair in a tight crown braid, vivid blue skin swirled with orange, powerful shoulders and thighs, short rounded ear fins.",
+   "expression": "steady, daring glare",
+   "clothes": "Sleeveless dark green wrestler's jacket belted tight over the chest, bare midriff, short dark green trunks, wide orange cloth belt, bare feet.",
+   "weapon": "Bare grappling hands and strong legs, glowing water",
+   "colours": [
+    "vivid blue",
+    "orange",
+    "dark green"
+   ]
+  }
+ ],
+ "done": 1
+}

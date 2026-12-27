@@ -26,6 +26,32 @@
   "grip": "right hand"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Adult catfolk man, bear-built, with a broad longhaired cat head, shaggy chestnut fur, a thick neck ruff, open steel helmet and long hooked halberd.",
+  "idle": "He stands the halberd upright and picks shield splinters off its hook with suspicious care.",
+  "hurt": "He jolts sideways to the left, growling, his gold key swinging out on its sash.",
+  "torn": "light mail split open down the chest, indigo sash torn to a short rag",
+  "debuffed": "He nods off on his feet, helmet slipping over his eyes, propped on his tilting halberd.",
+  "cry": "He bars the way with his upright halberd, all his fur bristling, roaring to the right.",
+  "windup": "He leans far back to the left, the halberd raised high in both hands, glowering.",
+  "attack": "He lunges right and hauls down the halberd at full reach, its back hook biting inward.",
+  "defeated": "He lies flat on his belly like a shaggy heap across his own halberd.",
+  "grip": "both hands"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Adult voluptuous catfolk woman with human skin, black cat ears and tail, straight black hair, a steel mail veil, tall straw-yellow wicker shield and flanged mace.",
+  "idle": "She crouches beside her tall wicker shield, weaving a loose cane back in, eyes glaring right.",
+  "hurt": "She tumbles backward to the left, legs in the air, as her wicker shield bursts apart.",
+  "torn": "mail hip skirt ripped open at one side, violet bustier torn at the midriff",
+  "debuffed": "She sinks to one knee, wearily holding up the tall wicker shield tipped onto her back.",
+  "cry": "She bursts up from behind her wicker shield, mace held high, yelling to the right.",
+  "windup": "She crouches and coils to the left behind her wicker shield, flanged mace raised high.",
+  "attack": "She lunges low to the right, hammering the flanged mace straight down at full reach.",
+  "defeated": "She sits slumped with her chin on her chest inside her curled, broken wicker shield.",
+  "grip": "right hand"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "Tall, muscular panther-headed catfolk man with glossy black fur, bright yellow eyes, a broad gold collar and a spiked steel buckler on each fist",
   "idle": "He files one claw on the spike of his buckler, coldly bored, watching sidelong.",
@@ -101,6 +127,32 @@
   "windup": "She twists far to the left, the long cleaver drawn back upright in both hands.",
   "attack": "She swings the cleaver sideways to the right with both hands, as if felling a tree.",
   "defeated": "She lies curled on her side, worn out, her bale hook snagged in her trousers.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Adult catfolk man, massively muscled, with a heavy-jawed cat head, short smoke-grey fur, white whiskers, bare chest, rose silk trousers and a huge double-bladed axe.",
+  "idle": "He stands his huge axe upright and gravely strokes a thumb along one blade.",
+  "hurt": "He bends sideways at the waist, teeth gritted, one hand clutching his huge axe.",
+  "torn": "mail mantle ripped off one shoulder, rose trousers torn open along one thigh, one boot split",
+  "debuffed": "He stoops over his upright axe, his forehead resting wearily between its two blades.",
+  "cry": "He splits a round wooden shield in two with his bare hands, roaring to the right.",
+  "windup": "He leans back to the left, heaving the huge double axe high behind his head.",
+  "attack": "He throws his whole weight right, bringing the huge double axe down in a splitting chop.",
+  "defeated": "He lies on his back, knees bent, the huge axe weighing down his chest.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Adult curvy catfolk woman with human skin, wild fire-red hair shaved at one side, dark red ears, bushy red tail and a long iron war hammer.",
+  "idle": "She rolls the war hammer's long haft across her shoulders, sneering restlessly to the right.",
+  "hurt": "She reels back to the left, snarling, as her mail sleeve bursts into loose rings.",
+  "torn": "mail sleeve burst off the arm, saffron loin-drape ripped short, leather bustier split at one side",
+  "debuffed": "She totters backward, dazed, the heavy hammer dragging one shoulder down toward the ground.",
+  "cry": "She stomps a crushed steel helmet flat, hammer held upright, screaming to the right.",
+  "windup": "She twists far round to the left, the war hammer drawn back high behind her shoulder.",
+  "attack": "She whirls round to the right, the war hammer swung out at head height, teeth clenched.",
+  "defeated": "She lies draped backward over her hammer's iron head, arms limp, eyes shut.",
   "grip": "both hands"
  },
  {
@@ -182,6 +234,32 @@
   "grip": "one weapon in each hand"
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Adult slender catfolk man with a wedge-shaped cat head, sleek blue-grey fur, large ears, long neck, black half-mask, indigo trousers and a long weighted saffron scarf.",
+  "idle": "He slowly winds the saffron scarf round one fist, watching the right with hushed hunger.",
+  "hurt": "He crumples sideways over his hip, wincing, the scarf's weighted ends flying up around him.",
+  "torn": "half-mask torn away from one eye, indigo trousers ripped open along one thigh",
+  "debuffed": "He sways on bent knees, clawing weakly at his own scarf tangled round his arms and chest.",
+  "cry": "He draws the taut saffron scarf slowly across his own throat, smiling cruelly to the right.",
+  "windup": "He coils low to the left, the weighted scarf gathered high behind his head in one hand.",
+  "attack": "He lunges right and casts out the weighted scarf, its whole length curling into a snare.",
+  "defeated": "He lies face down in a heap, both wrists caught in his own saffron scarf.",
+  "grip": "right hand"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Adult athletic catfolk woman with human skin, short spiky dark-brown hair, charcoal cat ears and slim tail, cropped saffron vest, indigo shorts and long wavy-bladed knife.",
+  "idle": "She crouches on her toes, tracing the wavy knife's edge with one claw tip, tense and watchful.",
+  "hurt": "She rolls backward over one shoulder, hissing, her knife belt snapping loose in the air.",
+  "torn": "knife belt snapped, saffron vest ripped along the ribs, indigo shorts torn up one hip",
+  "debuffed": "She squats shivering, hugging herself with one arm, the wavy knife drooping against her shin.",
+  "cry": "She slaps the ground with one hand, back arched high, tail up, yowling to the right.",
+  "windup": "She coils low to the left on bent legs, the wavy knife drawn back behind her shoulder.",
+  "attack": "She slides right on one hip, slashing the wavy knife out at knee height, fiercely focused.",
+  "defeated": "She lies crumpled on her side, one leg stretched out, the wavy knife flat beneath her.",
+  "grip": "right hand"
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Lean cheetah man with a small cheetah head, black tear lines, spotted yellow fur, very long legs, long tail, indigo loincloth, two triangular punch daggers",
   "idle": "He crouches in a sprinter's start, both punch daggers resting on the ground, tense and eager.",
@@ -258,6 +336,32 @@
   "attack": "She lunges far to the right, hooking the curved sword inward in a wide, low reaping cut.",
   "defeated": "She lies curled on her side, spent, sword and dagger crossed on the ground beside her.",
   "grip": "one weapon in each hand"
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Adult lion-headed catfolk man, heavily muscled, with tawny gold fur, a short cropped sandy mane, white trousers, a crescent axe and a steel round shield.",
+  "idle": "He combs his mane with the tip of his crescent axe, shield low, staring stubbornly right.",
+  "hurt": "He digs in his heels behind his round shield as it caves inward, teeth bared.",
+  "torn": "mail shirt ripped open across the chest, one trouser leg shredded to the thigh",
+  "debuffed": "He stoops under the weight of his hanging shield, axe dangling, tongue out in exhaustion.",
+  "cry": "He shakes out his mane and roars to the right, axe and shield flung wide.",
+  "windup": "He crouches low and twists to the left, the crescent axe drawn back behind his knee.",
+  "attack": "He surges up to the right, hooking the crescent axe upward at full reach, jaw set.",
+  "defeated": "He lies on his back upon his round shield, mane spread, axe fallen beside him.",
+  "grip": "right hand"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Adult curvy catfolk woman with deep brown skin, long thin black braids, golden-tan cat ears, tufted tail, violet vest, white slit trousers and a long two-handed sabre.",
+  "idle": "She balances the long sabre upright on one fingertip, coolly eyeing the right.",
+  "hurt": "She whirls half round on one foot, braids flying, grimacing, the long sabre swinging wide.",
+  "torn": "gold belt snapped, white trousers ripped away from one leg, violet vest torn at one shoulder",
+  "debuffed": "She staggers with buckling knees, head hanging, trailing the long sabre behind her.",
+  "cry": "She slices a falling silk ribbon in two with her long sabre, chin lifted proudly.",
+  "windup": "She twists away to the left, the long sabre drawn back upright behind her shoulder.",
+  "attack": "She sweeps the long sabre round to the right at waist height, coolly leaning into the cut.",
+  "defeated": "She lies curled on her side, eyes shut, both hands still gripping the sabre's hilt.",
+  "grip": "both hands"
  },
  {
   "id": "balanced-fighter-elite-a",
@@ -338,6 +442,32 @@
   "grip": "left hand"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Stocky adult steppe-cat man, thick frosty grey fur, wide flat head with small low ears, open grey vest, violet sash, huge wooden crossbow",
+  "idle": "He leans on his upright crossbow and sniffs a green-tipped bolt, nose wrinkled in grumpy disgust.",
+  "hurt": "He drops hard onto his seat, legs in the air, bolts spilling from his case, furious.",
+  "torn": "felt vest ripped off one shoulder, trouser leg torn open, violet sash hanging loose",
+  "debuffed": "Foot in the stirrup, he strains weakly at a crossbow string that will not budge, exhausted.",
+  "cry": "He grumbles deeply and thumps the stock of his upright crossbow with a heavy fist.",
+  "windup": "He leans far back to the left, hugging the loaded crossbow upright against his shoulder, squinting coldly.",
+  "attack": "He lunges right behind the levelled crossbow, a green-tipped bolt just leaving its string, teeth bared.",
+  "defeated": "He lies flat on his back, one foot caught in the stirrup of his crossbow, dazed.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Athletic adult catfolk woman, sandy-brown human skin, short thick black braid, spotted sand-brown ears and tail, indigo headscarf, long wooden staff-sling",
+  "idle": "She stands beside her upright staff-sling and gauges the distance past her raised thumb, coolly patient.",
+  "hurt": "She staggers with her back arched, headscarf slipping off, lead balls tumbling from her pouch, wincing.",
+  "torn": "headscarf coming undone, halter torn at one side, skirt ripped up to the hip",
+  "debuffed": "She stoops with buckling knees, cradling a lead ball far too heavy for her, worn out.",
+  "cry": "She clacks two lead balls together high above her head, shouting a fierce warning.",
+  "windup": "She crouches low, twisted to the left, the loaded staff-sling drawn far back behind her, eyes fixed ahead.",
+  "attack": "She sweeps the staff-sling up to the right, the lead ball flying just off its end, snarling.",
+  "defeated": "She sits collapsed with her head hanging, the staff-sling across her shoulders, her empty pouch beside her.",
+  "grip": "both hands"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Slender hairless sphynx catman with wrinkled dusky pink skin, enormous bat-like ears, green eyes, a violet loincloth and a blowpipe longer than he is tall",
   "idle": "He perches hunched on his toes, dipping a dart in a tiny venom vial, staring.",
@@ -414,6 +544,32 @@
   "attack": "She lunges right and points the small crossbow at arm's length, a short bolt just leaving it.",
   "defeated": "She lies flat on her belly, reaching weakly for the small crossbow just beyond her fingertips.",
   "grip": "right hand"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Muscular adult cat-headed man, short red-brown fur, wedge-shaped head with tall ears, crossed leather slings on bare chest, full saffron trousers, three short flintlock carbines",
+  "idle": "He tips powder from his brass flask into an upright carbine, watching ahead with hard eyes.",
+  "hurt": "He twists aside on one leg, shielding his face as his powder flask bursts at his hip.",
+  "torn": "one leather sling snapped, saffron trousers ripped open along one thigh, belt hanging loose",
+  "debuffed": "He sinks to one knee, propped heavily on the butt of a carbine, panting.",
+  "cry": "He lifts a carbine high in each fist and shouts, fierce and ready.",
+  "windup": "He coils low to the left, gripping a carbine still in its sling behind his hip, glaring.",
+  "attack": "He lunges right and fires the carbine at the full stretch of one arm, coldly focused.",
+  "defeated": "He lies sprawled face down across his three crisscrossed carbines, completely spent.",
+  "grip": "right hand"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Slender adult catfolk woman, pale golden human skin, long dark-brown low ponytail, cream ears and thin tail, green half-veil, short indigo wrap dress, small curved horn bow",
+  "idle": "She strokes the feathers of an arrow slowly along her veiled cheek, bow lowered, eyes full of malice.",
+  "hurt": "She bends away sideways like a reed, arrows scattering from her thigh quiver, hissing in pain.",
+  "torn": "wrap dress torn at the side and hem, half-veil ripped, one slipper lost",
+  "debuffed": "She sags over her little horn bow, leaning on it like a crutch, sick and weary.",
+  "cry": "She holds an arrow to her lips and blows a green drop off its tip, wickedly amused.",
+  "windup": "She crouches, turned to the left, the horn bow held low at her thigh with an arrow ready.",
+  "attack": "She stretches far to the right behind the raised horn bow, the arrow just leaving it, eyes merciless.",
+  "defeated": "She lies curled on her side, asleep to the world, her unstrung bow beneath her cheek.",
+  "grip": "left hand"
  },
  {
   "id": "shooter-elite-a",
@@ -494,6 +650,32 @@
   "grip": "right hand"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Huge adult leopard-headed man, golden yellow fur with black rosettes, thick neck, massive arms, indigo loincloth, bronze armlets, many-bladed throwing irons on his back",
+  "idle": "He dangles a many-bladed throwing iron from one hooked claw, watching it sway with quiet menace.",
+  "hurt": "He twists backward with arms flailing, his shoulder guard flying off its broken strap, roaring.",
+  "torn": "shoulder guard torn off, chest strap snapped, loincloth ripped ragged at one side",
+  "debuffed": "Hunched and swaying, he gropes behind his back for a throwing iron and misses, bewildered.",
+  "cry": "He bites down on the grip of a throwing iron, arms flung wide, growling savagely.",
+  "windup": "He winds his whole body to the left, the throwing iron drawn far back across his chest, snarling.",
+  "attack": "He whips his arm out backhand to the right, the bladed iron spinning just off his fingers, roaring.",
+  "defeated": "He sits slumped against his full sling of irons, chin on his chest, one iron in his lap.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Curvy adult catfolk woman, rosy fair human skin, wavy jaw-length plum-brown hair, seal-brown ears and tail, violet halter, cream trousers, steel dart on long crimson cord",
+  "idle": "She swings the steel dart in small lazy circles on its crimson cord, chin lowered, taunting.",
+  "hurt": "She tips backward on her heels, the crimson cord looping wildly around her, gasping in shock.",
+  "torn": "halter ripped at the midriff, trousers torn open at one thigh, hip sash slipping off",
+  "debuffed": "She stoops over her badly knotted cord and picks at it feebly, tired and miserable.",
+  "cry": "She snaps the crimson cord taut and crooks a finger, daring her enemy to come closer.",
+  "windup": "She leans far back to the left, knee drawn up, the corded dart hanging at her foot.",
+  "attack": "She kicks high to the right, the steel dart shooting off her foot on its cord.",
+  "defeated": "She lies on her side, snarled up in her own crimson cord, the dart beside her, beaten.",
+  "grip": "body"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "Massive jaguar-headed man with gold rosetted fur and greying muzzle, bare chest, saffron waist wrap, back quiver of short javelins, small round shield",
   "idle": "He scratches his back with the butt of a short javelin, gruff and watchful, shield on his arm.",
@@ -572,6 +754,32 @@
   "grip": "right hand"
  },
  {
+  "id": "alchemist-normal-c",
+  "who": "Muscular adult cat-headed man, short white fur with yellowed scorch marks, one blue and one orange eye, dark brown hood and shoulder cape, round orange naphtha flasks",
+  "idle": "He swirls a round flask of orange naphtha before his face, watching the oil cling, grimly absorbed.",
+  "hurt": "He hunches over and hugs his flasks tightly to his chest, teeth clenched, his shoulder cape ripping.",
+  "torn": "shoulder cape ripped in half, one long glove shredded, kilt torn up one side",
+  "debuffed": "He stoops and fumbles a dull, cold flask that slides between his slippery gloves, alarmed.",
+  "cry": "He pours a line of orange naphtha across the ground before his boots, growling a grim dare.",
+  "windup": "He crouches to the left, one arm swung far back behind him with a round orange flask, grim.",
+  "attack": "He lunges low to the right, arm flung forward underarm, the orange flask just leaving his glove.",
+  "defeated": "He lies curled on his side in his scorched hood, among broken flasks and small orange puddles.",
+  "grip": "right hand"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Slender adult catfolk woman, pale human skin, messy mouse-brown hair knot, grey-brown striped ears and tail, beaked leather mask, violet bodice, long brass hand pump",
+  "idle": "She oils the plunger of her upright brass pump with one gloved finger, squinting ahead with spite.",
+  "hurt": "She doubles over coughing, her beaked mask knocked sideways, clutching the brass pump to her belly.",
+  "torn": "gloves split open, bodice ripped at the waist, one high boot torn down",
+  "debuffed": "She sags over her drooping pump as yellow acid dribbles weakly from its nozzle, wheezing.",
+  "cry": "She points her brass pump straight up and squirts a tall fountain of yellow acid, gloating.",
+  "windup": "She twists far to the left, the long brass pump drawn back behind her hip, plunger pulled out.",
+  "attack": "She sweeps the pump out to the right, plunger rammed in, spraying a wide fan of yellow acid.",
+  "defeated": "She lies crumpled in a puddle of yellow foam, mask askew, one arm over her brass pump.",
+  "grip": "both hands"
+ },
+ {
   "id": "alchemist-elite-a",
   "who": "Mature catfolk man with a silver-grey cat head, very long drooping whiskers, small round cap, tall copper urn with a long spout strapped on his back",
   "idle": "He pours a long thin stream of tea from a raised spout into a little cup, chillingly polite.",
@@ -647,6 +855,32 @@
   "windup": "She twists away to the left, the string of glass eyes swung high behind her, glaring.",
   "attack": "She lunges to the right and lashes the long string of glass eyes straight out, staring fiercely.",
   "defeated": "She lies curled on her side among dull, scattered glass eyes, worn out.",
+  "grip": "right hand"
+ },
+ {
+  "id": "hexer-normal-c",
+  "who": "Slender adult catwoman with a human face, one black cat ear decked in red poppies, hip-long loose black hair, and a poppy-headed black staff",
+  "idle": "She leans on her poppy staff, slowly crumbling a dried poppy head between two claws, cruelly amused.",
+  "hurt": "She doubles up over the blow, hair flung forward, dried poppy heads bursting off her belt.",
+  "torn": "silk skirt ripped to the hip, one halter strap snapped, belt of poppy heads broken",
+  "debuffed": "She nods off on her feet, sagging with her cheek against the upright poppy staff.",
+  "cry": "She hugs the poppy staff close and hisses a slow lullaby, one clawed hand beckoning.",
+  "windup": "She leans far back to the left, the poppy staff raised high behind her in both hands.",
+  "attack": "She lunges right and shakes the poppy staff downward with both hands, golden dust pouring from it.",
+  "defeated": "She lies curled up fast asleep in a heap of golden dust, her staff beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "Lean, ageing adult catman with a long ink-black cat face, grey muzzle and chin tuft, wide-sleeved open saffron robe and a belt of scrolls",
+  "idle": "He sharpens a reed pen with one long claw, glancing up from it with dry contempt.",
+  "hurt": "He flinches behind one raised wide sleeve as it shreds to ribbons, paper slips flying loose.",
+  "torn": "one wide sleeve in shreds, robe torn off one shoulder, scroll belt burst open",
+  "debuffed": "He stoops wearily under his own paper curse slips, stuck all over him and heavy as lead.",
+  "cry": "He reads a curse aloud from a long unrolled scroll, one clawed finger raised in scorn.",
+  "windup": "He twists away to the left, one wide sleeve full of paper slips drawn back high.",
+  "attack": "He lunges right and whips the wide sleeve forward, paper curse slips streaming out of it.",
+  "defeated": "He sits slumped on the ground, chin on chest, black ink pooling from his limp sleeves.",
   "grip": "right hand"
  },
  {
@@ -728,6 +962,32 @@
   "grip": "one weapon in each hand"
  },
  {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Muscular adult catman with a sleek jet-black cat head, white eyes, bare chest, long violet mantle and a brass ring on every finger",
+  "idle": "He stands proudly, stretching a thin, crackling white thread between two ringed fingers.",
+  "hurt": "He twists away from the blow, his long mantle tearing loose and a brass disc spinning off.",
+  "torn": "violet mantle ripped from one shoulder, black sash snapped, one trouser leg split",
+  "debuffed": "He stands hunched, staring in dismay at the dull rings on his heavy, drooping hands.",
+  "cry": "He thrusts one ringed finger straight up at the sky and roars toward the right, proud and furious.",
+  "windup": "He arches far back to the left, both ringed hands raised high behind his head, glaring.",
+  "attack": "He lunges far to the right, flinging both ringed hands down and forward, fingers spread wide, snarling.",
+  "defeated": "He lies crumpled on his spread violet mantle, his ringed hands limp and open.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Voluptuous adult catwoman with a human face, long thick ash-grey hair orange at the ends, fluffy grey tail, and an iron staff topped with a coal brazier",
+  "idle": "She rolls a live coal across her open palm, brazier staff upright beside her, watching it hungrily.",
+  "hurt": "She stumbles sideways, clutching her tilting brazier staff as coals bounce out of it.",
+  "torn": "silk skirt ripped away on one side, bandeau torn at the edge, gold collar broken",
+  "debuffed": "She huddles on her feet around the brazier staff, shivering over its grey, dying coals.",
+  "cry": "She stamps the brazier staff on the ground and shouts fervently, her long hair streaming upward.",
+  "windup": "She coils far to the left, the brazier staff drawn back high over her shoulder in both hands.",
+  "attack": "She sweeps the brazier staff across to the right with both hands, burning coals showering from it.",
+  "defeated": "She lies curled around her iron staff, eyes closed, a few grey coals scattered beside her.",
+  "grip": "both hands"
+ },
+ {
   "id": "area-damage-wizard-elite-a",
   "who": "Muscular catfolk man with a Bengal cat's head, golden-orange rosetted fur, and a tall pole of coloured paper lanterns strapped to his back.",
   "idle": "He lights a small paper lantern with a flame on his claw tip, coldly intent.",
@@ -806,6 +1066,32 @@
   "grip": "one weapon in each hand"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Massive, broad adult catman with a sand-coloured wild-cat head, big ears, indigo scarf over the muzzle, short pleated kilt and a hooked bronze sickle-sword",
+  "idle": "He holds the sickle-sword upright, coolly balancing a small whirl of sand on its tip.",
+  "hurt": "He skids backward on braced feet, teeth bared, his long scarf torn open and sand scattering.",
+  "torn": "indigo scarf ripped open, pleated kilt torn ragged at one hip, one shin guard broken",
+  "debuffed": "He bends over coughing sand into his scarf, the sickle-sword hanging low from his hand.",
+  "cry": "He yanks the scarf down off his muzzle and roars out a great gust of sand.",
+  "windup": "He coils to the left, the sickle-sword raised high behind his head, sand whirling round it.",
+  "attack": "He lunges right, hooking the sickle-sword down across his body, sand trailing from the blade.",
+  "defeated": "He kneels with his head hanging, beaten, the sickle-sword hooked uselessly over his shoulder.",
+  "grip": "right hand"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Curvy adult catwoman with a human face, dark grey cat ears, long black side ponytail with green ends, thigh boots and a straight longsword dripping green venom",
+  "idle": "She holds her longsword out level, coldly watching one fat drop of venom swell at its point.",
+  "hurt": "She bends sharply sideways around the blow, ponytail whipping, venom vials shattering at her belt.",
+  "torn": "mail bustier split down one side, silk loin-drape ripped short, shoulder plate knocked loose",
+  "debuffed": "She sways on crossed feet, queasy, her longsword sagging until its point drags on the ground.",
+  "cry": "She flicks the longsword upward, hissing, and flings a long arc of green venom off the blade.",
+  "windup": "She coils back to the left, the longsword drawn back level beside her cheek, glaring coldly.",
+  "attack": "She lunges far to the right, thrusting the longsword straight out at full stretch, glaring coldly.",
+  "defeated": "She lies on her side in a puddle of green venom, her longsword fallen beside her.",
+  "grip": "right hand"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Massive, heavily muscled puma-headed man with short dun fur, a leather apron, long thick gloves, and a glowing glass greatsword on an iron blowpipe.",
   "idle": "He puffs hard into the iron blowpipe, the glowing glass greatsword swelling upward from its far end.",
@@ -881,6 +1167,32 @@
   "windup": "She leans far back to the left, both hands holding a rippling rug high behind her.",
   "attack": "She lunges right and flings the rug out flat with both hands, tassels first, fierce.",
   "defeated": "She lies rolled up tight in her own rug, only her dazed head and feet sticking out.",
+  "grip": "both hands"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Slender adult catwoman with a human face, deep brown skin, short silver-white bob, hooded indigo half-cape with ear points, and a pierced brass lantern",
+  "idle": "She holds up her lantern and shapes a panther's head with her other hand, whispering to it.",
+  "hurt": "She falls back against a black shadow panther, which breaks apart into dark shreds behind her.",
+  "torn": "half-cape ripped down the middle, slip dress torn up one thigh, one strap snapped",
+  "debuffed": "She anxiously shakes her dark lantern, one thin, ragged shadow panther drooping at her feet.",
+  "cry": "She lifts the lantern high, and her own black shadow rears up behind her with bared fangs.",
+  "windup": "She leans far back to the left, the lantern swung up high behind her, whispering.",
+  "attack": "She lunges to the right, swinging the lantern forward as two shadow panthers pounce out of it.",
+  "defeated": "She lies curled up beneath her half-cape, the dark lantern tipped over by her hand.",
+  "grip": "right hand"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Powerful, broad adult catman with a big silver tabby cat head, bold black stripes, bare chest, gold scarab pendant, loose white trousers and a bronze casket",
+  "idle": "He sternly buffs the shell of a shield-sized golden scarab perched on his arm with his sash.",
+  "hurt": "He rocks back behind a big golden scarab held up like a shield, its shell cracking.",
+  "torn": "rose sash torn in two, one trouser leg ripped open to the thigh, one armband broken",
+  "debuffed": "He stoops wearily over his open casket, three golden scarabs lying belly-up around his feet.",
+  "cry": "He holds his gold scarab pendant up to the sky, head thrown back, chanting loudly.",
+  "windup": "He twists back to the left, heaving the bronze casket up over his shoulder in both hands.",
+  "attack": "He lunges right, thrusting the open casket forward in both hands, three golden scarabs bursting out, jaws wide.",
+  "defeated": "He lies slumped over the shut casket, arms dangling, empty golden scarab shells around him.",
   "grip": "both hands"
  },
  {
@@ -962,6 +1274,32 @@
   "grip": "right hand"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Adult catfolk woman, curvy shrine priestess with human face, straight black shoulder-length hair, sand-gold cat ears and tail, big crescent-shaped golden plate with a cat's face",
+  "idle": "She breathes on the golden cat-faced plate and wipes its whiskers clean, solemn and watchful.",
+  "hurt": "She flinches behind the raised golden plate, eyes squeezed shut, as her beaded collar bursts apart.",
+  "torn": "broad collar burst into flying beads, sash torn loose, dress ripped up to the hip",
+  "debuffed": "She stoops wearily under the heavy golden plate on her back, its cat eyes shut.",
+  "cry": "She thrusts the cat-faced plate out toward the right with both hands, stern and fearless.",
+  "windup": "She twists far back to the left, the golden plate held upright behind her shoulder in both hands.",
+  "attack": "She heaves the golden plate overhead toward the right, shining round shields fanning out close before her.",
+  "defeated": "She lies flat on her back, knees folded, the golden cat-faced plate covering her own face.",
+  "grip": "both hands"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Adult catfolk man, strong and broad-chested, cat head split half black and half orange, long open saffron coat, tall violet banner stitched with gold spells",
+  "idle": "He mends a gold spell on his upright violet banner with needle and thread, eyes sharp.",
+  "hurt": "He doubles over the bending banner pole, winded, as his mail collar bursts into rings.",
+  "torn": "mail collar burst open, saffron coat ripped off one shoulder, one trouser leg torn open",
+  "debuffed": "He clutches in dismay at the gold stitching peeling off his drooping banner in long threads.",
+  "cry": "He slams the foot of the upright banner pole into the ground, roaring to the right.",
+  "windup": "He twists away to the left, the banner pole held upright behind his shoulder in both hands.",
+  "attack": "He sweeps the banner over and down to the right with both hands, roaring, its cloth streaming.",
+  "defeated": "He kneels slumped against the planted banner pole, head hanging, the violet cloth limp and blank.",
+  "grip": "both hands"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "Tall muscular catfolk man with a noble cream-furred cat's head and long tail, bare chest hung with gold chains, white loin-drape, gold censer on a chain.",
   "idle": "He stands tall and solemn, swinging the gold censer slowly on its chain like a pendulum.",
@@ -1037,6 +1375,32 @@
   "windup": "She twists away to the left, one card raised high behind her head, glaring right.",
   "attack": "She lunges far to the right and slams the card down face up, merciless.",
   "defeated": "She lies on her back on her spread shawl, one card covering her face.",
+  "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Adult catfolk woman, thick-bodied witch with human face, waist-long black dreadlocks, rust-brown cat ears, black painted band across the eyes, giant dried black scorpion tail",
+  "idle": "She squats with the giant scorpion tail curled over her, tickling its sting with one claw.",
+  "hurt": "She tumbles onto her back, legs kicking up, hissing, as scorpion shells snap off her necklace.",
+  "torn": "shell necklace snapped, skirt ripped to the hip, one wrist wrap torn away",
+  "debuffed": "She sways dizzily on her feet, the dried scorpion tail hanging limp around her neck.",
+  "cry": "She scuttles sideways in a low crouch, rattling her necklace of scorpion shells and hissing.",
+  "windup": "She crouches back to the left, the scorpion tail arched high behind her in both hands.",
+  "attack": "She springs to the right, whipping the scorpion tail over her head with both hands, sting first.",
+  "defeated": "She lies curled up tight on her side, the scorpion tail broken in pieces beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Adult catfolk man, heavy and thick-necked with a big round bare belly, round-cheeked chocolate-brown cat head, saffron drape, wide crimson trousers, large black iron handbell",
+  "idle": "He cradles the black iron bell on his belly, drumming his thumb rings on it, smiling wickedly.",
+  "hurt": "He lurches backward, belly wobbling and mouth agape, as his broad gold belt pops open.",
+  "torn": "gold belt popped open, saffron drape torn away, one trouser leg split to the thigh",
+  "debuffed": "He winces with ears flat, stooping, the heavy iron bell dangling from his limp arm.",
+  "cry": "He lifts the iron bell to one ear and listens, with a slow, wicked smile.",
+  "windup": "He leans his great belly back to the left, the iron bell raised high behind his head.",
+  "attack": "He swings the iron bell down hard to the right, his whole belly thrown behind it, gloating.",
+  "defeated": "He lies face down, mounded over his iron bell like a heap, arms limp.",
   "grip": "right hand"
  },
  {
@@ -1118,6 +1482,32 @@
   "grip": "right hand"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Adult catfolk woman, athletic beast handler with human face, dark blonde crown braid, barred tan cat ears, ringed tail, heavy iron chain, huge olive monitor lizard",
+  "idle": "She sits astride her huge monitor lizard, coiling its heavy chain, coolly watching the right.",
+  "hurt": "She topples backward over her lizard's back, legs in the air, her arm guard bursting open.",
+  "torn": "one arm guard burst, bustier ripped at the side, breeches torn open along one thigh",
+  "debuffed": "She leans back weakly on the chain, heels sliding, as her huge lizard drags her along.",
+  "cry": "She rakes the heavy chain across her lizard's scaly back, barking an order, its jaws gaping.",
+  "windup": "She hauls the chain back to the left with both hands, her lizard coiled low beside her.",
+  "attack": "She flings the chain forward to the right with both hands as her lizard lunges, jaws wide.",
+  "defeated": "She lies face down, chain still in hand, her huge lizard sprawled limp against her side.",
+  "grip": "both hands"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Adult catfolk man, strong and bare-chested, lean camel-brown cougar head, wide straw sun hat, open rose vest, long camel stick, war camel in bronze scale armour",
+  "idle": "He holds back his snarling armoured war camel with his long stick across its chest, impatient.",
+  "hurt": "He staggers with half his snapped stick in each hand, grimacing, his silk vest ripping open.",
+  "torn": "silk vest ripped open, straw hat brim broken, one trouser leg torn off above the knee",
+  "debuffed": "He slumps against his war camel's neck, exhausted, his straw hat drooping over his eyes.",
+  "cry": "He waves his straw hat high, whooping, while his armoured war camel bellows beside him.",
+  "windup": "He leans back to the left, stick raised high behind him, his war camel rearing beside him.",
+  "attack": "He swings the stick down to the right, shouting, as his camel's front hooves stamp down ahead.",
+  "defeated": "He lies flat under his straw hat, his war camel standing over him with lowered head.",
+  "grip": "right hand"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Muscular sand cat man with a broad flat cat's head, wide low ears and pale sand fur, bare-chested, with a long hooked iron rod and a pony-sized glossy black scorpion.",
   "idle": "He bends the scorpion's tail down and patiently milks venom from its sting into a small vial.",
@@ -1193,6 +1583,32 @@
   "windup": "She leans back to the left on one foot, the other leg raised straight up overhead.",
   "attack": "She slams the raised leg down to the right, heel first, her whole body thrown behind it.",
   "defeated": "She lies curled on her side, out cold, ribbons trailing from her limp ankles.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Adult catfolk woman, thick-bodied brawler with powerful thighs, human face with flattened nose, tight dark-blonde braids, golden-brown cat ears, thick striped tail, rope-wrapped hands",
+  "idle": "She knocks her rope-wrapped knuckles against her own hard forehead, scowling a dare to the right.",
+  "hurt": "Her head and whole body whip sideways from a blow to the cheek, her rope armband unravelling.",
+  "torn": "rope armband unravelled, hand wraps trailing loose, trunks ripped up one side",
+  "debuffed": "She reels on crossed feet, cross-eyed, swinging a woozy elbow at empty air.",
+  "cry": "She smashes a clay wine jug to pieces with her forehead, yowling.",
+  "windup": "She coils back to the left, her right elbow cocked high above her ear, scowling.",
+  "attack": "She throws herself to the right, driving her sharp right elbow down with all her weight.",
+  "defeated": "She sits folded over her own legs, forehead resting on the ground, arms limp.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Adult catfolk man, slender and fine-boned, long silky white fur, feathered ears, plumed white tail, long slim fingers, long indigo robe worn off one shoulder",
+  "idle": "He balances on one leg, slowly fanning his long stiff fingers, chillingly calm.",
+  "hurt": "He clutches his throat with both hands, choking, eyes wide, his robe slipping down.",
+  "torn": "robe torn open down to the waist, one trouser leg ripped off at the thigh",
+  "debuffed": "He hunches over gasping for breath, staring at his long fingers as they curl up uselessly.",
+  "cry": "He beckons toward the right with two stiff fingers, eyes closed, perfectly calm.",
+  "windup": "He sinks back low to the left, one stiff-fingered hand drawn back behind his hip, calm.",
+  "attack": "He lunges to the right, spearing the same stiff-fingered hand forward and upward, coldly calm.",
+  "defeated": "He lies on his back, eyes closed, one stiff-fingered hand still sticking straight up.",
   "grip": "body"
  },
  {

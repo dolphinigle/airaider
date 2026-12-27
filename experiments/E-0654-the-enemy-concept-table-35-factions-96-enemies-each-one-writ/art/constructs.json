@@ -26,6 +26,32 @@
   "grip": "both hands"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Broad, heavily muscled iron automaton man with a bucket-shaped head, two square lamp eyes, and a tall half-shield fixed on each forearm.",
+  "idle": "He slowly grinds the edges of his two half-shields together, staring grimly over them.",
+  "hurt": "His locked shield wall bursts apart in the middle, flinging both his arms wide open.",
+  "torn": "one half-shield split, copper belt snapped open, one shin plate torn off",
+  "debuffed": "He strains to push his two crooked half-shields together, but the edges will not meet.",
+  "cry": "He slams both half-shields shut in front of his face, lamps glaring over the top.",
+  "windup": "He leans far back to the left, both half-shields locked into one wall against his chest.",
+  "attack": "He rams the locked wall of both half-shields straight out to the right, his whole weight behind it.",
+  "defeated": "He has sunk to his knees, slumped against his locked half-shields, his head hanging and lamps dark.",
+  "grip": "both hands"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Low, ox-sized clockwork bison of dark bronze plates with a high humped back, a mane of rust-red chains and a broad spiked shield-plate on its brow.",
+  "idle": "It paws the earth with one front hoof, spiked brow plate lowered, glowering stubbornly.",
+  "hurt": "It skids back onto its haunches, front hooves braced, spikes snapping off its brow plate.",
+  "torn": "two brow spikes snapped off, one shoulder plate torn loose, mane chains broken",
+  "debuffed": "It stands with legs splayed, the heavy brow plate dragging its chin along the ground.",
+  "cry": "It tosses its spiked brow high, flinging clods of earth into the air, furious.",
+  "windup": "It rocks back to the left on bent hind legs, spiked brow plate tucked low to its chest.",
+  "attack": "It lunges to the right at full stretch, shoving the spiked brow plate out ahead of it.",
+  "defeated": "It lies keeled over on its side, legs stiff, brow spikes stuck in the earth.",
+  "grip": "body"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A walking black iron portcullis machine, a tall gate frame on four thick piston legs, spiked grille inside, toothed gears, two rust-red lamps on top.",
   "idle": "It stands squarely planted, ratcheting its spiked grille up a notch on taut chains, coldly patient.",
@@ -102,6 +128,32 @@
   "attack": "He swings the ingot maul sideways to the right with both hands, his whole bulk behind it.",
   "defeated": "He slumps on his knees, folded over his open belly door, dead cinders spilled before him.",
   "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Towering granite golem man with a thick round belly, mossy shoulders, a small craggy head with black eye pits, and enormous forearms ending in boulder-sized fists.",
+  "idle": "He knocks his two boulder fists together in front of his belly, scowling as grit falls.",
+  "hurt": "He hunches over the blow, a wide crack splitting his chest as his iron collar springs open.",
+  "torn": "iron collar sprung open, one iron hip plate torn off, chunks of shoulder granite broken away",
+  "debuffed": "He sits heavily with his fists resting on the ground, moss creeping over his drooping shoulders.",
+  "cry": "He crushes a boulder to pieces between both fists, scowling with rage.",
+  "windup": "He leans back to the left with both boulder fists raised high together over his head.",
+  "attack": "He smashes both boulder fists down together to the right, his whole body bent over them.",
+  "defeated": "He lies toppled face down, both granite arms broken off and lying beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Cart-sized, hunched machine of rusty iron on four bent legs, with a wide toothed drum of chained iron balls between its raised front arms and a glowing slit for an eye.",
+  "idle": "It squats on its four legs, lazily turning its drum as the chained iron balls swing round.",
+  "hurt": "Its drum is knocked crooked, and the chained iron balls whip back onto its own hunched back.",
+  "torn": "one brass side gear knocked off, drum teeth broken, one chain snapped",
+  "debuffed": "It sags on trembling legs, its chains wound in a tight tangle round the jammed drum.",
+  "cry": "It rears up, spinning its drum so fast that the chained balls stand straight out all round.",
+  "windup": "It rocks back to the left, drum raised high, the chained iron balls swung up behind it.",
+  "attack": "It lurches to the right, drum thrust forward, whipping all its chained iron balls down in front.",
+  "defeated": "It lies collapsed on its buckled legs, the iron balls dropped around it on slack chains.",
+  "grip": "body"
  },
  {
   "id": "heavyweight-elite-a",
@@ -182,6 +234,32 @@
   "grip": "body"
  },
  {
+  "id": "rogue-normal-c",
+  "who": "Shield-sized upright wheel of bright steel, a creature without limbs, with big hooked saw teeth round the rim, curved brass spokes and one round red eye at the hub.",
+  "idle": "It balances upright on its rim, rolling slowly to and fro, its red eye fixed on its prey.",
+  "hurt": "It wobbles on its edge, the right side of its rim bent inward, hooked teeth snapping off.",
+  "torn": "three hooked teeth snapped off, one brass spoke broken loose",
+  "debuffed": "It leans tiredly to one side, teeth snagged in the ground, its red eye half shut.",
+  "cry": "It grinds its teeth deep into the ground, tearing up earth, its red eye bulging wildly.",
+  "windup": "It rolls back to the left and tilts steeply away, hooked teeth biting into the ground.",
+  "attack": "It hurls itself to the right, leaning hard into the slash, hooked teeth cutting ahead of it.",
+  "defeated": "It lies flat on the ground, its eye dark, broken teeth scattered close around it.",
+  "grip": "body"
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "Lean, narrow gunmetal automaton man with a short charcoal hood, a wedge-shaped mask with three acid green lenses, and a long blade on each wrist.",
+  "idle": "He crouches low, sliding one long wrist blade slowly out, coldly watching his target.",
+  "hurt": "He twists away from the blow, his hood torn back and one green lens shattering.",
+  "torn": "hood ripped open, one hip plate torn off, forearm cloth in shreds",
+  "debuffed": "He stoops and tugs at a wrist blade stuck half out, his three lenses looking different ways.",
+  "cry": "He spreads both wrist blades wide like open scissors, head thrust forward, lenses glaring.",
+  "windup": "He coils into a deep crouch to the left, both wrist blades drawn back high behind his head.",
+  "attack": "He pounces headfirst to the right, body stretched out, stabbing both wrist blades down together.",
+  "defeated": "He lies crumpled in a small heap under his hood, both wrist blades sticking out limply.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "rogue-elite-a",
   "who": "Man-high mantis of matte black iron, thin as a rail, four needle legs, narrow wedge head with pale green lens eyes, two long folding forearm blades.",
   "idle": "It stands dead still, drawing one long forearm blade slowly through its mandibles, unblinking.",
@@ -258,6 +336,32 @@
   "attack": "It whirls its crossbar round, slashing the sabre far out to the right.",
   "defeated": "It lies snapped in two, target face down on top of its bent crossbar.",
   "grip": "body"
+ },
+ {
+  "id": "balanced-fighter-normal-c",
+  "who": "Muscular bronze automaton man with a stern moustached mask, a wide-brimmed iron kettle helmet, dark green hip plates and a plain iron halberd.",
+  "idle": "He stands stiffly on sentry duty, halberd upright beside him, his stern head turned to the enemy.",
+  "hurt": "His head snaps sideways and his kettle helmet flies off as his bronze chest caves in.",
+  "torn": "kettle helmet knocked off, one green hip plate torn away, green armband snapped",
+  "debuffed": "He hangs bent over his upright halberd like a run-down toy, one arm dangling.",
+  "cry": "He thrusts his halberd straight up at the sky, bronze jaw dropped open in a shout.",
+  "windup": "He twists back to the left, halberd raised upright over his shoulder in both hands.",
+  "attack": "He chops the halberd down to the right with both hands, lunging stiffly behind the blade.",
+  "defeated": "He lies toppled flat on his back, stiff as a board, halberd still held against his shoulder.",
+  "grip": "both hands"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Empty suit of black lacquered eastern armour walking as a man, with a crimson brass-fanged war mask, a brass crescent on the helmet and a long curved sword.",
+  "idle": "He slowly draws his long curved sword from its scabbard, his snarling mask turned to the enemy.",
+  "hurt": "He arches backward as his crimson laces snap and black plates fly off, showing the hollow inside.",
+  "torn": "one square shoulder guard torn off, chest plates burst open, half the plate skirt gone",
+  "debuffed": "He sways with his mask slipping sideways, laces trailing, the sword point dragging on the ground.",
+  "cry": "He raises his sword upright in both hands, darkness pouring from the mouth of his snarling mask.",
+  "windup": "He turns back to the left, the long curved sword raised high behind his shoulder in both hands.",
+  "attack": "He cuts the long curved sword diagonally down to the right with both hands, lunging deep.",
+  "defeated": "He sits cross-legged and slumped, headless, his war mask and helmet resting in his lap.",
+  "grip": "both hands"
  },
  {
   "id": "balanced-fighter-elite-a",
@@ -338,6 +442,32 @@
   "grip": "body"
  },
  {
+  "id": "sniper-normal-c",
+  "who": "Slender adult clockwork woman of blued-steel plates, smooth round head filled by one huge brass-ringed lens, very long walnut flintlock rifle, open gear waist.",
+  "idle": "She polishes her one great lens with a cloth, the long rifle upright against her shoulder.",
+  "hurt": "She twists away from the blow, shielding her cracked lens as cartridges scatter from her snapped bandolier.",
+  "torn": "snapped leather bandolier, one brass hip plate broken off, breastplate split at the side",
+  "debuffed": "She sags against her upright rifle, clinging to it like a crutch, her lens half shut.",
+  "cry": "She stands tall with her rifle upright and points one finger coldly at her target.",
+  "windup": "She leans far back to the left, the long rifle drawn upright against her shoulder in both hands.",
+  "attack": "She lunges to the right and fires the long rifle held level at full reach, cold and steady.",
+  "defeated": "She sits folded over the long rifle in her lap, head hanging, her lens shuttered closed.",
+  "grip": "both hands"
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "Tall empty suit of mail and plate, a man's shape with darkness under a pointed helm, two yellow eye sparks, floating gauntlets, mustard shoulder cape, man-tall steel bow.",
+  "idle": "He leans his whole weight on the man-tall steel bow, bending it to hook on the string.",
+  "hurt": "He buckles around the blow, mail rings bursting from his side and arrows spilling from his quiver.",
+  "torn": "mail coat ripped open at the side, shoulder cape torn in half, quiver belt snapped",
+  "debuffed": "He sways, clinging to his grounded bow, helm drooping, the yellow eyes under it nearly dark.",
+  "cry": "He plucks the string of his upright steel bow like a harp, helm raised, grim and solemn.",
+  "windup": "He leans back to the left with the tall bow upright, an iron arrow drawn to his helm.",
+  "attack": "He thrusts the steel bow far out to the right, the long iron arrow just leaving the string.",
+  "defeated": "His empty mail coat lies draped over the fallen steel bow, the helm tipped over beside it.",
+  "grip": "both hands"
+ },
+ {
   "id": "sniper-elite-a",
   "who": "Hugely muscled iron automaton man, one sea-green ship's lamp for a head, harpoon gun for a right arm, rope winch in his open chest.",
   "idle": "He raises his harpoon arm upright and tests the barbs with his thumb, bleak and patient.",
@@ -414,6 +544,32 @@
   "attack": "He leans hard to the right behind the levelled crossbow, cranking out a row of bolts, heels skidding.",
   "defeated": "He lies face down, flattened under the big drum on his back, bolts strewn around him.",
   "grip": "both hands"
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "Goose-sized clockwork dragonfly creature, teal enamel body, four copper-ribbed pale steel wings, long jointed tail, huge faceted glass eyes, needle tube under its chin.",
+  "idle": "It hovers with its tail curled under, wiping one huge glass eye with its forelegs, restless and alert.",
+  "hurt": "It spirals sideways through the air, one wing sheared clean off, legs flailing in panic.",
+  "torn": "one steel wing sheared off, another wing bent and split",
+  "debuffed": "It sinks tail-first on drooping wings, steel needles dribbling from its chin tube.",
+  "cry": "It rears up in the air, wings spread wide and tail arched high over its back, furious.",
+  "windup": "It rears back to the left in the air, chin tube raised high, tail coiled tight.",
+  "attack": "It darts to the right, body stretched straight, steel needles streaming from its chin tube.",
+  "defeated": "It lies on its back, wings spread flat, legs curled up, steel needles strewn around it.",
+  "grip": "body"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Curvy adult clockwork woman of copper plates, angular copper mask with narrow amber lamps, open gear waist, two back exhaust pipes, two many-barrelled flintlock pistols.",
+  "idle": "She stands hip cocked, a pistol at each hip, clicking their barrels round with cold patience.",
+  "hurt": "She spins half around from the blow, glaring back over her shoulder as her holsters fly loose.",
+  "torn": "both holster belts snapped, breastplate chipped and cracked at the side, one thigh guard broken off",
+  "debuffed": "She stoops with both arms hanging, the jammed pistols dragging them down, her amber lamps dim.",
+  "cry": "She spins both pistols on her fingers, arms flung wide, glaring a challenge.",
+  "windup": "She twists away to the left, both pistols drawn back high beside her head, glaring to the right.",
+  "attack": "She lunges to the right with both pistols thrust out at full reach, firing them together.",
+  "defeated": "She sits slumped with her head on her chest, both pistols dropped in her lap.",
+  "grip": "one weapon in each hand"
  },
  {
   "id": "shooter-elite-a",
@@ -494,6 +650,32 @@
   "grip": "body"
  },
  {
+  "id": "thrower-normal-c",
+  "who": "Man-high headless iron barrel-bodied machine on two backward-bent legs, one massive brass-sprung arm, ochre chest plate with a single slotted lamp, javelin rack on its back.",
+  "idle": "It weighs an upright iron javelin in its massive hand, swaying slowly on its bent legs, menacing.",
+  "hurt": "It reels on one leg, the brass spring bursting loose from its massive arm in long coils.",
+  "torn": "arm spring snapped loose, lamp glass cracked, ochre chest plate dented and hanging",
+  "debuffed": "It staggers with its massive arm twisted behind its back, tangled among its own javelins.",
+  "cry": "It reaches over its back and rattles a javelin along the rack, stamping one foot in threat.",
+  "windup": "It leans far back to the left, massive arm wound tight behind it, an iron javelin held high.",
+  "attack": "It pitches forward to the right, massive arm whipped fully out, the iron javelin just leaving its hand.",
+  "defeated": "It squats collapsed on its folded legs, the massive arm lying limp and unwound along the ground.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Thick empty suit of heat-blued armour, a stout man's shape, squat pot helm hovering above a wide collar of burning embers, maroon sash, bulging grenade pouches.",
+  "idle": "He pinches the fuse of an iron grenade short between two fingers, holding it close, calm and reckless.",
+  "hurt": "He doubles over the blow, helm bouncing high off his collar as embers spill out.",
+  "torn": "maroon sash torn through, steel collar bent open, one grenade pouch ripped off",
+  "debuffed": "He hunches over his dim collar, holding a grenade's fuse to the dying embers in vain.",
+  "cry": "He shakes a fistful of iron grenades high over his helm, wild and eager.",
+  "windup": "He twists back to the left, one arm swung high behind him with an iron grenade in hand.",
+  "attack": "He lunges low to the right and bowls the iron grenade along the ground, arm fully outstretched.",
+  "defeated": "His armour lies burst open in a heap, the torn maroon sash across it, the helm upturned.",
+  "grip": "right hand"
+ },
+ {
   "id": "thrower-elite-a",
   "who": "A pony-sized squat mechanical frog of green copper plates, with bulging iron eyes, folded wooden spring legs and a long catapult spoon arm on its back.",
   "idle": "It squats low, slowly rolling an iron ball around in its raised spoon arm, goggling ahead.",
@@ -570,6 +752,32 @@
   "attack": "It thrusts its big belly out to the right, a cannonball flying just ahead of the cannon.",
   "defeated": "It lies flopped flat on its belly, all four paws spread, its hatch lying beside it.",
   "grip": "body"
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "Long low walking gun carriage of dark oak on four jointed brass legs, twelve pale steel barrels fanned side by side, brass gearbox behind, two squinting lanterns.",
+  "idle": "It crouches on its four legs, its twelve barrels raised to different heights like organ pipes, watchful.",
+  "hurt": "It tips up onto two legs from the blow, its twelve barrels knocked crooked in every direction.",
+  "torn": "one lantern smashed, two barrels broken loose, oak side plank splintered",
+  "debuffed": "It kneels on its folded front legs, rear in the air, all twelve muzzles nosing the dirt.",
+  "cry": "It tilts all twelve barrels skyward, a burning fuse running along their touchholes, eager and menacing.",
+  "windup": "It squats back to the left on bent hind legs, its whole row of barrels cranked up high.",
+  "attack": "It lurches to the right, legs braced, all twelve barrels slammed level and firing together.",
+  "defeated": "It lies broken in the middle, legs splayed, its barrels spilled in a pile like logs.",
+  "grip": "body"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "Hulking muscular black cast-iron golem man, small blocky head tilted aside, square jaw, one eye slot welded shut, ember-orange arm runes, green bronze fortress cannon on his shoulder.",
+  "idle": "He stands braced with the bronze cannon on his shoulder, patting it slowly like a trusted beast, grim.",
+  "hurt": "He lurches sideways, clutching backwards at the cannon as it slips down his back, jaw clenched.",
+  "torn": "leather shoulder bracket ripped apart, one iron hip plate hanging from a broken chain",
+  "debuffed": "He leans heavily on his upended cannon, head bowed, rust streaking down his chest.",
+  "cry": "He holds the cannon's rear end to his mouth and bellows through it, its muzzle raised high.",
+  "windup": "He leans back to the left, both hands hauling the cannon on his shoulder steeply upright.",
+  "attack": "He leans hard to the right behind the levelled shoulder cannon as it fires, feet skidding, jaw clenched.",
+  "defeated": "He lies flat on his face, pinned under the bronze cannon lying across his back.",
+  "grip": "both hands"
  },
  {
   "id": "artillerist-elite-a",
@@ -650,6 +858,32 @@
   "grip": "body"
  },
  {
+  "id": "area-damage-wizard-normal-c",
+  "who": "Huge leaning blue-grey standing stone, a creature without head or arms, on three blocky legs, one deep round hole through it, spiralling turquoise runes, yellow lichen.",
+  "idle": "It leans on two legs and drums the third on the ground, pebbles hopping around it.",
+  "hurt": "It tips sideways on two legs as a big rune-carved slab shears off its right flank.",
+  "torn": "a big rune-carved slab split off its flank, chips along the edge",
+  "debuffed": "It leans far over like an old gravestone, legs buckling, its runes almost dark.",
+  "cry": "It rears back on its hind legs, its deep round hole turned up to the sky, howling.",
+  "windup": "It tilts far back to the left, its front leg raised high for a stamp.",
+  "attack": "It slams its front leg down to the right, sharp stone spikes bursting up close ahead.",
+  "defeated": "It lies toppled on its side across its three snapped legs, runes dark and lifeless.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "Adult woman automaton, curvy, white enamel plates with black seams, tall pointed silver headdress, narrow silver mask, open waist full of gears, silver staff topped by an ice wheel.",
+  "idle": "She files a long icicle to a sharp point against the ice wheel of her staff, coldly disdainful.",
+  "hurt": "She spins half around from the blow, her tall headdress flying off and her plate skirt cracking apart.",
+  "torn": "tall headdress knocked off, long plate skirt broken short, one shoulder plate cracked away",
+  "debuffed": "She clings to her upright staff with both arms, sagging, its ice wheel melting and dripping.",
+  "cry": "She raises her chin haughtily, arms spread wide, a giant halo of frost spikes behind her.",
+  "windup": "She twists away to the left, the staff drawn back high in both hands, coldly intent.",
+  "attack": "She sweeps the staff far out to the right with both hands, snow pouring off its ice wheel.",
+  "defeated": "She lies face down on the ground beside her staff, its ice wheel shattered to pieces.",
+  "grip": "both hands"
+ },
+ {
   "id": "area-damage-wizard-elite-a",
   "who": "Massive muscled male golem of stacked black basalt blocks, broad chest and heavy legs, lava glowing in every seam, his smooth faceless head split by one burning red crack.",
   "idle": "He stands with his huge arms crossed, slowly grinding one heel into the ground, cold and patient.",
@@ -725,6 +959,32 @@
   "windup": "It tilts back to the left, all its claws clenched tight over its lens like a fist.",
   "attack": "It lunges to the right, claws thrust forward in a ring around one straight white beam.",
   "defeated": "Its empty claw ring lies flat on the ground around a spill of broken glass.",
+  "grip": "body"
+ },
+ {
+  "id": "single-target-wizard-normal-c",
+  "who": "Adult male stone golem, broad-chested and muscular, layered dark slate with sharp split shoulders, flat wedge head with one large ruby eye in a bronze socket, broad bronze belt.",
+  "idle": "He polishes his big ruby eye with his thumb, calm and heavy, the other fist on his hip.",
+  "hurt": "He doubles over the blow, clutching his bursting bronze belt as the slate slabs at his hips shatter.",
+  "torn": "bronze belt burst open, outer hip slabs shattered, one bronze arm band snapped",
+  "debuffed": "He sits slumped on his heels, propping up his drooping head with both hands, his ruby eye dim.",
+  "cry": "He pries his bronze eye socket wide open with both hands, the ruby bulging in fury.",
+  "windup": "He rears back to the left, chest swelling and head drawn far back, his ruby eye burning.",
+  "attack": "He thrusts his head far forward to the right, one straight red bolt shooting from his ruby eye.",
+  "defeated": "He has collapsed into a low heap of slates, his wedge head on top, the ruby dull.",
+  "grip": "body"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "Man-sized empty black iron gauntlet floating by itself, a creature with no body, overlapping finger plates, tarnished gold knuckle studs, wide flared cuff, violet runes along the forefinger.",
+  "idle": "It floats upright, lazily rolling a small glowing violet bead across its iron knuckles.",
+  "hurt": "It reels in the air, fingers bent backwards by the blow, knuckle plates popping loose.",
+  "torn": "two knuckle plates and a fingertip plate knocked loose, the flared cuff cracked",
+  "debuffed": "It hangs limp in the air from its cuff, fingers dangling, only the forefinger half raised.",
+  "cry": "It floats palm up and beckons with its long rune-cut forefinger, slow and menacing.",
+  "windup": "It tilts back to the left, its rune-cut forefinger raised straight up, the other fingers clenched.",
+  "attack": "It slashes its forefinger down to point far right, a violet bolt leaping off the fingertip.",
+  "defeated": "The empty iron cuff lies on the ground, its finger plates scattered close around it.",
   "grip": "body"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "both hands"
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "Horse-sized clockwork centaur, a machine of burnished brass plates and navy enamel flanks, piston legs, smooth faceless helm, tail of thin chains, long lance with a blade of fire.",
+  "idle": "It scrapes the ground with one front hoof, lance held upright, impatient to charge.",
+  "hurt": "Its forelegs buckle under the blow, gears and springs spilling from its broken flank.",
+  "torn": "navy flank plate burst open, one brass shoulder plate torn off, chest plate cracked",
+  "debuffed": "It stands with all four legs splayed, leaning wearily on its lance, the fire blade burned out.",
+  "cry": "It rears high on its hind legs, wheeling the fire lance over its head in triumph.",
+  "windup": "It rocks back to the left on bent hind legs, the lance drawn far back in both hands.",
+  "attack": "It lunges to the right at full gallop, driving the fire lance forward with both hands.",
+  "defeated": "It lies on its side, legs stiff, the burned-out lance on the ground against its chest.",
+  "grip": "both hands"
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "Adult woman stone golem, athletic, deep blue stone with zigzag copper veins, crest of carved stone braids, glowing white eyes, bare stone midriff, two short copper swords.",
+  "idle": "She raises one copper sword, fiercely watching a tiny jagged white bolt dance on its tip.",
+  "hurt": "She arches backwards from the blow, her breastplate splitting and copper bands springing off her arms.",
+  "torn": "breastplate half broken off, bust still covered, one hip plate gone, arm bands snapped",
+  "debuffed": "She sags at the knees, both swords hanging to the ground, their copper turned dull green.",
+  "cry": "She drives both copper swords into the ground before her and roars, head thrown high.",
+  "windup": "She coils away to the left, both copper swords drawn back high over her shoulder, glaring.",
+  "attack": "She lunges low to the right, slashing both copper swords across together at full reach, furious.",
+  "defeated": "She kneels slumped forward, cracked across the waist, head hanging between her two swords stuck in the earth.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "A man-shaped iron golem, huge and heavily muscled, with a brimming crucible for a head, glowing cracks and two long molten blades for forearms.",
   "idle": "He stands hunched and brooding, slowly drawing one molten blade along the other to shape its edge.",
@@ -881,6 +1167,32 @@
   "windup": "Its top half tips far back to the left on the hinge, a knife-carrying little doll crouching inside.",
   "attack": "It pitches to the right, wide open, flinging out a little doll that flies knife first.",
   "defeated": "Its two empty half-shells lie on the ground, the smallest doll lying still between them.",
+  "grip": "body"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "Adult male stone golem, huge and burly, chalk-white limestone with moss in the cracks, long square-cut stone beard, glowing green eyes, rune-carved stone mantle, tall carved stone staff.",
+  "idle": "He solemnly watches a tiny rubble soldier march on his open palm, his staff upright beside him.",
+  "hurt": "He hunches under the blow, his stone mantle breaking in two and sliding off his shoulders.",
+  "torn": "stone mantle broken in two, one hip slab snapped off, a corner of the beard chipped",
+  "debuffed": "He sags backwards, barely standing, while three knee-high rubble soldiers strain to prop him up.",
+  "cry": "He sweeps his staff forward in command, knee-high rubble soldiers shaking their fists at his feet.",
+  "windup": "He leans back to the left, the stone staff lifted high in both hands, frowning grimly.",
+  "attack": "He slams the staff down far to the right, knee-high rubble soldiers springing up before it.",
+  "defeated": "He lies flat on his back beside his snapped staff, two small rubble soldiers mourning him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "Cow-sized bloated mother rat, a machine creature of dark riveted iron, sagging hatch belly lit sickly yellow, round tin ears, long chisel teeth, chain-link tail.",
+  "idle": "It sits up on its haunches and gnaws an iron bar held in its front paws, spiteful.",
+  "hurt": "It rolls back squealing, its belly plates bursting open, small tin rat tails poking through the gaps.",
+  "torn": "two belly plates burst open, one round tin ear bent and torn",
+  "debuffed": "It slumps over its own bloated belly, legs splayed, ears and whiskers drooping.",
+  "cry": "It throws its head back and squeals, small tin rats peering out of its belly hatch.",
+  "windup": "It rears up and back to the left, swollen belly heaved high, the hatch still shut.",
+  "attack": "It throws its belly forward to the right, hatch dropped open, razor-toothed tin rats pouring out.",
+  "defeated": "It lies rolled over on its back, belly open and hollow, small tin rats lying still around it.",
   "grip": "body"
  },
  {
@@ -962,6 +1274,32 @@
   "grip": "both hands"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Creature: a man-high coiled war horn of polished brass on three jointed legs, with a huge flaring mouth and oxblood leather bellows behind.",
+  "idle": "It stands on its three legs, slowly swelling its bellows, its wide brass mouth turned right.",
+  "hurt": "Its brass coil kinks sharply in the middle as the bellows rip open, mouth jerked upward.",
+  "torn": "the leather bellows split wide open, the brass rim of the mouth bent",
+  "debuffed": "It sags on buckling legs, its brass mouth drooping and dribbling dark oil onto the ground.",
+  "cry": "It rears back on its legs and swings its wide mouth skyward, blaring the charge.",
+  "windup": "It leans far back to the left, bellows swollen huge, its brass mouth raised high.",
+  "attack": "It lunges right and blares from its wide mouth, bellows squeezed flat, round golden shields flying out.",
+  "defeated": "It lies unrolled and flattened on the ground, legs folded, its empty bellows collapsed behind it.",
+  "grip": "body"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Creature: a man-wide floating cluster, a head-sized ember orange core in a steel cage, circled by five steel kite shields with cobalt blue runes.",
+  "idle": "The caged ember floats watchfully while its five shields slide past each other in a neat fan.",
+  "hurt": "One shield folds in half around the blow, the caged ember knocked askew behind it.",
+  "torn": "one kite shield bent double, two bars of the steel cage snapped",
+  "debuffed": "The caged ember hangs low and tilted, its five shields drooping and scraping furrows in the dirt.",
+  "cry": "It clashes all five shields together point to point above the caged ember, fierce and proud.",
+  "windup": "The caged ember tilts back to the left, all five shields stacked tightly upright behind it.",
+  "attack": "The caged ember lunges right, flinging its five shields out ahead in a wide fan.",
+  "defeated": "Five shields lie flat on the ground around a broken cage holding a grey cinder.",
+  "grip": "body"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "A huge, muscular Northern man with a thick braided red beard and short red topknot, bare hairy chest in a leather harness, riveting hammer and glowing orange plates.",
   "idle": "He tosses a hot rivet up and gruffly watches it fall toward his glove, hammer on his shoulder.",
@@ -1037,6 +1375,32 @@
   "windup": "It crouches back to the left, head pressed low, the mace-headed horn almost touching the ground.",
   "attack": "It lunges to the right and tosses its mace-headed horn upward, front legs leaving the ground.",
   "defeated": "It lies on its back with all six legs folded in, its green lamp dark.",
+  "grip": "body"
+ },
+ {
+  "id": "paladin-normal-c",
+  "who": "Adult clockwork woman, broad-hipped and thick-thighed, in cream enamel plates, with a rounded barred helm, a small arched hearth in her chest and a cream tower shield.",
+  "idle": "She tightens a loose bolt on her standing tower shield, mace tucked under her arm, eyeing the right.",
+  "hurt": "She braces stubbornly behind her buckling tower shield as her shoulder guard and hip plate fly off.",
+  "torn": "one shoulder guard torn off, one hip plate gone, the shield's brass rim buckled",
+  "debuffed": "She slumps wearily against her upright tower shield, knees sagging, the mace dragging on the ground.",
+  "cry": "She sweeps her tower shield aside and bares her glowing chest-hearth, mace raised, resolute.",
+  "windup": "She crouches and twists left behind her tower shield, the mace drawn back low behind her.",
+  "attack": "She swings the mace up from below to the right, rising hard behind it, grimly resolute.",
+  "defeated": "She sits burnt out on the ground, barred helm bowed over her dark, open hearth.",
+  "grip": "right hand"
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Creature: a cart-sized green bronze tortoise with a high shell of dark stone slabs carved with jade runes, pillar legs, a long wrinkled neck and a hooked beak.",
+  "idle": "It slowly chews on a bent sword blade, neck raised, glaring to the right without hurry.",
+  "hurt": "A slab of its shell splits off as it jerks its neck halfway inside, beak clenched.",
+  "torn": "one big stone slab broken off the shell, another cracked through",
+  "debuffed": "Its legs splay under the weight of its shell, neck sagging, beak hanging open.",
+  "cry": "It slams both forefeet into the ground, neck stretched high, beak wide open in a bellow.",
+  "windup": "It rocks back to the left, long neck drawn up high and curled, beak gaping.",
+  "attack": "It lunges right with its neck at full stretch, hooked beak snapping shut like a trap.",
+  "defeated": "Its shell rests flat on the ground, legs hidden, the long neck lying slack before it.",
   "grip": "body"
  },
  {
@@ -1118,6 +1482,32 @@
   "grip": "body"
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "Adult male golem of dark bronze, huge, thick-armed and round-bellied, with a blunt bearded face, rune-red forearms and two lean iron clockwork wolves on long chains.",
+  "idle": "He winds the spring in one iron wolf's back while the other growls to the right.",
+  "hurt": "He doubles over his dented belly, grunting, as his chain ring rips loose and both wolves cower.",
+  "torn": "the chain ring torn from the belt, one hip plate ripped off, one iron cuff broken",
+  "debuffed": "He sinks into a tired crouch, his two iron wolves dragging him sideways by their chains.",
+  "cry": "He throws back his head and howls, an iron wolf howling on either side of him.",
+  "windup": "He leans far left, whirling a chain high overhead, both iron wolves crouched to spring.",
+  "attack": "He cracks the chain down to the right, one chained iron wolf diving ahead jaws first.",
+  "defeated": "He lies flat on his belly, his two iron wolves slumped lifeless against his sides.",
+  "grip": "right hand"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Adult woman-shaped living armour, slim and narrow-waisted, empty pewter plate with dark gaps at the joints, a narrow visor, plum half-cape, short spear and black iron clockwork panther.",
+  "idle": "She scratches her iron panther under its chin, spear upright in hand, coolly watching the right.",
+  "hurt": "She arches back headless, reaching for her flying helm, while the panther snarls at her feet.",
+  "torn": "the helm knocked off, the half-cape ripped away, one shoulder plate gone",
+  "debuffed": "She sinks onto her upright spear, plates hanging loose, as the panther nudges her with its head.",
+  "cry": "She levels her spear to the right, cold and sure, the panther roaring beside her knee.",
+  "windup": "She leans back to the left, hauling the chain tight on her crouching panther, spear upright.",
+  "attack": "She lunges right, flinging the chain loose as her iron panther pounces ahead, claws out.",
+  "defeated": "Her empty pewter plates lie in a heap, the iron panther curled lifeless among them.",
+  "grip": "left hand"
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "Woman, a curvy bronze automaton with ball joints and gears in her open waist, scarlet-crested helm, stern mask, long black wire whip, brass clockwork lion.",
   "idle": "She rests one foot on her crouching lion's back and slowly coils her wire whip, coldly watchful.",
@@ -1194,6 +1584,32 @@
   "attack": "It leaps to the right, that copper fist shot straight out on its long spring.",
   "defeated": "It lies knocked out flat on its back, ears crossed, loose springs curled around it.",
   "grip": "body"
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "Adult man-shaped living armour, trim empty suit of fluted bright iron with open gaps at the joints, a round helm pierced with holes and a long teal waist sash.",
+  "idle": "He balances upside down on one fist, legs folded in the air, perfectly calm.",
+  "hurt": "He folds around his caved-in breastplate, one gauntlet flying off, the sash ripped loose.",
+  "torn": "the breastplate caved in, one gauntlet flung off, the teal sash torn in half",
+  "debuffed": "He wobbles on one leg in his fighting stance, dented all over, his helm lolling.",
+  "cry": "He drums both palms on his hollow breastplate, feet planted wide, helm lifted in challenge.",
+  "windup": "He coils away to the left on one foot, the kicking knee drawn up tight to his chest.",
+  "attack": "He whips the same foot round in a high kick to the right, sash flying, coldly calm.",
+  "defeated": "He sits cross-legged and headless on the ground, slumped forward, his empty helm in his lap.",
+  "grip": "body"
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "Adult clockwork woman, athletic, strong-shouldered, in blackened iron plates and a mustard yellow breastplate, with a ridged mask, narrow yellow lamp eyes and copper pistons along her forearms.",
+  "idle": "She presses a cracked plate shut on her shoulder, other fist clenched, glaring to the right.",
+  "hurt": "She twists away with a snarl as her yellow breastplate cracks wide and molten copper splashes out.",
+  "torn": "the yellow breastplate cracked open at the side, one hip plate and one knee guard gone",
+  "debuffed": "She stoops forward, both heavy iron arms dangling to the ground, oil dripping from their pistons.",
+  "cry": "She drops to one knee and punches the ground, glaring up fiercely to the right.",
+  "windup": "She twists far to the left, right fist cocked back behind her shoulder, its pistons pulled in tight.",
+  "attack": "She drives her right fist straight out to the right, pistons fully extended, her whole body behind it.",
+  "defeated": "She lies sprawled on her back, knees bent, her piston arms stretched limp on the ground.",
+  "grip": "right hand"
  },
  {
   "id": "monk-elite-a",

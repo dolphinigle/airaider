@@ -26,6 +26,32 @@
   "grip": "body"
  },
  {
+  "id": "guardian-normal-c",
+  "who": "Boar-sized tortoise-shaped plant creature, low and heavy, with a high dome of cracked corky plates, a blunt wooden beak and four stumpy root legs",
+  "idle": "It stands squat under its dome, slowly chewing a splintered shinbone in its wooden beak.",
+  "hurt": "It yanks its beaked head back under the dome as the corky plates crack apart.",
+  "torn": "two big corky dome plates broken loose, leafy vines ripped",
+  "debuffed": "It stands on buckling legs, dome slid crooked to one side, wooden beak hanging slack.",
+  "cry": "It stretches its neck up and clacks its beak, dome plates bristling in anger.",
+  "windup": "It rocks back to the left, head drawn deep under the dome, beak wide open.",
+  "attack": "It lunges to the right, neck stretched far out and low, wooden beak snapping shut.",
+  "defeated": "It lies upside down on its corky dome, stubby root legs curled up, head limp.",
+  "grip": "body"
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "Massive adult oak dryad man, round-bellied and broad, with enormous cork forearms, shaggy cork slabs on his shoulders, a lichen beard and bare rust-red wood chest",
+  "idle": "He plucks a broken sword blade out of his huge cork forearm, gruff and unimpressed.",
+  "hurt": "He takes the blow on his raised forearm, scowling as big chunks of cork burst off.",
+  "torn": "one shoulder's cork slab, chunks of forearm cork, half the oak leaves at his hips",
+  "debuffed": "He stoops wearily, his huge waterlogged cork forearms dragging him down almost to the ground.",
+  "cry": "He holds out one notched forearm and slaps it hard, gruffly daring the next blade.",
+  "windup": "He leans far back to the left, one huge cork elbow raised high above his head.",
+  "attack": "He drops his whole weight to the right behind one huge cork elbow, grimly crushing down.",
+  "defeated": "He sits slumped on the ground, head bowed behind his crossed, crumbling cork forearms.",
+  "grip": "body"
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A creature: a huge upright armoured pinecone of thick overlapping spiked scales, amber resin in the gaps, one dark eye, four short root legs.",
   "idle": "It stands with its upper scales spread open and its lower ones shut, glowering warily.",
@@ -102,6 +128,32 @@
   "attack": "It slams both log arms down on the ground to the right, its whole trunk falling behind them.",
   "defeated": "It lies collapsed as a low stack of split logs, grey leaves scattered on top.",
   "grip": "both hands"
+ },
+ {
+  "id": "heavyweight-normal-c",
+  "who": "Huge elephant-shaped baobab tree creature, swollen grey bark body on four pillar legs, with a long root trunk, two pale broken-branch tusks and a leafy crest",
+  "idle": "It sways placidly, root trunk swinging, one heavy pillar foot kneading the ground.",
+  "hurt": "It staggers with its trunk flung up as its swollen belly splits and water spurts out.",
+  "torn": "a wide split in the belly bark, one tusk snapped, crest boughs broken off",
+  "debuffed": "It stands sagging and exhausted, belly shrunken and wrinkled, root trunk trailing limp on the ground.",
+  "cry": "It throws its head back and trumpets loudly through its upraised root trunk.",
+  "windup": "It rears back to the left, one front pillar foot lifted high, root trunk curled up.",
+  "attack": "It crashes forward to the right, stamping one front pillar foot down flat with all its weight.",
+  "defeated": "It lies collapsed on its side, a great wrinkled, deflated barrel, root trunk limp.",
+  "grip": "body"
+ },
+ {
+  "id": "heavyweight-normal-d",
+  "who": "Towering mangrove tree creature, a small hunched trunk under a waxy leaf canopy, carried on a dozen tall arching stilt roots crusted with white barnacles",
+  "idle": "It looms on its tall stilt roots, drumming the front ones impatiently, dripping mud.",
+  "hurt": "It lurches sideways as its stilt roots buckle under it, barnacles and mud flying off.",
+  "torn": "two stilt roots snapped, barnacle crusts knocked off, a piece of leaf canopy torn away",
+  "debuffed": "It sinks low between its splayed stilt roots, canopy drooping, barnacles gaping open.",
+  "cry": "It rises to its full height, stilt roots spread wide, shaking off mud in menace.",
+  "windup": "It rears back to the left, both front stilt roots lifted high together.",
+  "attack": "It pitches forward to the right, stamping both front stilt roots down together at full stretch.",
+  "defeated": "It lies collapsed in wet mud, a low heap of snapped stilt roots under its canopy.",
+  "grip": "body"
  },
  {
   "id": "heavyweight-elite-a",
@@ -182,6 +234,32 @@
   "grip": "body"
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "Man-high crane-shaped flower creature on two thin stalk legs, with a long curved stem neck, a spear-sharp beak, an orange-and-blue petal crest and two paddle-leaf wings",
+  "idle": "It stands on one stalk leg, haughtily preening a broad paddle-leaf wing with its long beak.",
+  "hurt": "It twists away behind one raised paddle-leaf wing as the leaf shreds to ribbons.",
+  "torn": "one paddle-leaf wing in ribbons, orange crest petals bent and ripped",
+  "debuffed": "It wobbles on bent stalk legs, long neck kinked, beak tip resting on the ground.",
+  "cry": "It fans its orange crest wide and beats both paddle-leaf wings, beak open in a screech.",
+  "windup": "It leans back to the left, long neck coiled tight, beak aimed and ready to stab.",
+  "attack": "It lunges to the right, neck shot out straight, stabbing with its long beak.",
+  "defeated": "It lies crumpled on its folded paddle leaves, long neck looped limply over them.",
+  "grip": "body"
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "Lean adult hazel dryad man of twisted slim brown shoots, with swept-back yellow catkin hair, crinkled green leaves around his hips and a long straight hazel rod",
+  "idle": "He rolls his long hazel rod across his open palms, steadily sizing up his foe.",
+  "hurt": "He doubles over around his hazel rod, wincing, as hazelnuts scatter from his hips.",
+  "torn": "the leafy shoot across his chest, half the leaves and nut clusters at his hips",
+  "debuffed": "He clings to his planted hazel rod with both hands, sagging wearily, his leaves yellowed.",
+  "cry": "He cracks a hazelnut between his teeth, glaring, his hazel rod planted beside him.",
+  "windup": "He twists back to the left, long hazel rod raised high behind his head in both hands.",
+  "attack": "He lunges to the right, cracking the long hazel rod down hard with both hands.",
+  "defeated": "He lies on his back, worn out, his snapped hazel rod across his chest.",
+  "grip": "both hands"
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "A horse-sized scorpion made of ribbed silver-green thistle stems, with jagged leaf pincers, many prickly legs and an arched tail ending in a huge purple thistle head.",
   "idle": "It snips the air with one leaf pincer, its thistle tail arched high overhead, watchful.",
@@ -257,6 +335,32 @@
   "windup": "It rolls back to the left, all its long canes swept up high behind it.",
   "attack": "It hurls itself to the right, all its long canes flogging down together in front, raging.",
   "defeated": "It lies collapsed in a low heap of broken twigs around one closed pink bud.",
+  "grip": "body"
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "Broad-chested adult chilli dryad man of glossy red pepper flesh, with long curved red pepper claws, a crest of curved green stalks and leaves around his hips",
+  "idle": "He holds up his long curved claws and blows on their tips, eyes burning with anger.",
+  "hurt": "He roars in fury, body wrenched around, as one long claw snaps and seeds spray out.",
+  "torn": "one long pepper claw snapped, crest stalks broken, part of the hip leaves ripped away",
+  "debuffed": "He sways, hunched and drained, his red skin dull and wrinkled, his long claws dangling.",
+  "cry": "He beats his chest with his clawed fists, head thrown back, bellowing with rage.",
+  "windup": "He coils back to the left, both clawed hands flung wide and high, roaring.",
+  "attack": "He hurls himself to the right, raking both clawed hands inward across each other in rage.",
+  "defeated": "He lies sprawled face down, spent, his claws shrivelled like dried chillies.",
+  "grip": "body"
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "Goat-sized black seedpod creature, ridged and brittle, its split front sweeping into two enormous curved hooks, with straw bristles along its back and springy wire-thin roots",
+  "idle": "It bobs restlessly on its wiry roots, its two enormous hooks scything the air.",
+  "hurt": "It somersaults backward through the air, hooks over roots, its dry pod splitting open.",
+  "torn": "a wide split along the pod, one hook tip chipped off, straw bristles ripped out",
+  "debuffed": "It tips nose-down, hooks dragging on the ground, its back end wobbling weakly in the air.",
+  "cry": "It bucks madly with its back end kicked high, seeds rattling out of its pod.",
+  "windup": "It crouches back to the left on tightly bent roots, both enormous hooks held low.",
+  "attack": "It springs to the right at full stretch, goring upward with both enormous hooks.",
+  "defeated": "It lies split open and empty, both hooks stuck in the ground, wiry roots limp.",
   "grip": "body"
  },
  {
@@ -338,6 +442,32 @@
   "grip": "body"
  },
  {
+  "id": "shooter-normal-c",
+  "who": "A chest-high leafless shrub creature, crooked grey branches swept forward in a wide fan, spidery yellow ribbon blossoms, beak-shaped woody pods, clawing roots.",
+  "idle": "It creeps on clawing roots, impatiently clicking its beak-shaped pods open and shut.",
+  "hurt": "Its crooked branches snap and bend back to the left, yellow ribbon petals flying.",
+  "torn": "two big crooked branches snapped, a cluster of yellow blossoms ripped off",
+  "debuffed": "It sags on its roots, pods jammed half open, black seeds dropping beneath it.",
+  "cry": "It stamps its clawing roots and spits black seeds straight up from its raised branches.",
+  "windup": "It rears back to the left, its longest branch bent far behind it, pods shut tight.",
+  "attack": "It lashes its longest branch out to the right, open pods shooting black seeds just ahead.",
+  "defeated": "It lies collapsed in a low heap of crooked branches, yellow ribbon petals scattered around.",
+  "grip": "body"
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "Adult dryad man, tall and wide-shouldered, bright orange heartwood under splitting brown bark, left arm grown into a longbow, thorny twig hair, lime leaves at the hips.",
+  "idle": "He calmly watches a long fresh thorn grow out of his open palm, bow arm lowered.",
+  "hurt": "He twists away and hugs his bow arm to his chest, grimacing as lime leaves tear.",
+  "torn": "bark strip split off the shoulder, half the lime hip leaves ripped away, loins still covered",
+  "debuffed": "He strains with gritted teeth to bend his stiff bow arm, knees buckling.",
+  "cry": "He thrusts his longbow arm straight up and shouts, calling for the volley.",
+  "windup": "He coils to the left, his longbow arm drawn back high, a fan of thorns on the string.",
+  "attack": "He sweeps his longbow arm level to the right, a fan of long thorns leaving the string.",
+  "defeated": "He kneels bowed to the ground over his longbow arm, snapped in the middle.",
+  "grip": "left hand"
+ },
+ {
   "id": "shooter-elite-a",
   "who": "Man-high cobra-shaped pitcher plant serpent, thick coiled green stem, wide swollen hood speckled with pale windows, forked crimson leaf tongue, round mouth ringed with thorns.",
   "idle": "It sways upright on its coils, balancing one long thorn on its forked tongue, coldly watching.",
@@ -413,6 +543,32 @@
   "windup": "She leans far back to the left on one leg, a red apple held behind her head, pouting.",
   "attack": "She pitches forward to the right with her whole weight, the red apple just leaving her outstretched hand.",
   "defeated": "She sits slumped on the ground, chin on her chest, fast asleep among bruised apples.",
+  "grip": "right hand"
+ },
+ {
+  "id": "thrower-normal-c",
+  "who": "A bull-sized walking prickly pear, a lopsided stack of flat oval cactus pads, tufts of yellow spines, magenta fruit along the edges, one thick woody root foot.",
+  "idle": "It leans forward and tilts one spiny pad back and forth, taking careful aim.",
+  "hurt": "Its top pads are knocked askew to the left, yellow spines and green pulp flying.",
+  "torn": "the top pad split open, a side pad broken off, magenta fruit burst",
+  "debuffed": "Its whole stack leans over, about to topple, the pads thin, puckered and drooping.",
+  "cry": "It rears up and slaps two spiny pads together overhead like cymbals.",
+  "windup": "It twists its whole stack to the left, one round spiny pad drawn far back.",
+  "attack": "It whips its stack round to the right, the round spiny pad spinning away just ahead.",
+  "defeated": "It lies toppled in a low pile of loose pads and squashed magenta fruit.",
+  "grip": "body"
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "Adult alraune woman, curvy, olive green skin flushed wine red, two curved seed horns, black eyes, toothed diamond-shaped leaves, rising from a wide floating leaf rosette.",
+  "idle": "She lounges on her rosette, sullenly turning a four-horned black caltrop between her fingertips.",
+  "hurt": "She folds sideways over her crumpling rosette, wincing, as black caltrops spill from her arms.",
+  "torn": "hip leaves ripped open, one chest leaf torn short, bust and loins still covered",
+  "debuffed": "She slumps wearily over her yellowing rosette, one arm dragged down by a heavy black caltrop.",
+  "cry": "She bites down on one horn of a black caltrop and snarls around it.",
+  "windup": "She twists low to the left, the black caltrop swung back behind her hip, scowling.",
+  "attack": "She stretches low to the right, skimming the four-horned caltrop underarm, flat and just ahead of her hand.",
+  "defeated": "She lies draped face down over her ragged rosette, black caltrops strewn around her.",
   "grip": "right hand"
  },
  {
@@ -494,6 +650,32 @@
   "grip": "body"
  },
  {
+  "id": "alchemist-normal-c",
+  "who": "A walking shaggy inkcap mushroom, taller than a man, slim white stalk, long bell cap with curling brown-tipped scales, ragged hem melting into black ink, pale thread roots.",
+  "idle": "It stands eerily still, head-like cap tilted, black ink dripping slowly from the curling hem.",
+  "hurt": "Its stalk buckles to the left as the bell cap rips open, shaggy scales flying.",
+  "torn": "bell cap split up one side, a wide piece of the inky hem torn off",
+  "debuffed": "Its pale stalk bows low under a cap melted to dripping black tatters.",
+  "cry": "It stretches tall and lifts its cap wide open like an umbrella, baring black gills.",
+  "windup": "It bends its stalk far to the left, the bell cap twisted tight and closed.",
+  "attack": "It whips its stalk to the right, the bell cap flared wide, flinging an arc of black ink.",
+  "defeated": "Its bare white stalk lies limp and curled in a puddle of black ink.",
+  "grip": "body"
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "Adult alraune woman, curvy, gleaming buttercup-yellow skin, short curls of golden stamens, shining rounded petals over chest and hips, rising from a deep cup-shaped bloom full of amber nectar.",
+  "idle": "She leans on the rim of her bloom, stirring the amber nectar with one finger, sneering.",
+  "hurt": "She clutches the rim of her cracking bloom, shocked, as amber nectar slops out.",
+  "torn": "two big hip petals torn off, one chest petal ripped short, bust still covered",
+  "debuffed": "She sags queasily in her wilting bloom, brown curdled nectar hanging in strings from her hands.",
+  "cry": "She throws both arms up and jeers as amber nectar boils over the rim of her bloom.",
+  "windup": "She twists back to the left, a double handful of amber nectar raised behind her shoulder.",
+  "attack": "She throws herself to the right, both arms outstretched, a splash of amber nectar leaving her hands.",
+  "defeated": "She hangs limp over the rim of her flattened, empty bloom, last nectar dribbling out.",
+  "grip": "both hands"
+ },
+ {
   "id": "alchemist-elite-a",
   "who": "Mature, handsome druid man with long grey-streaked brown hair, a trimmed grey beard, an open leaf green robe over a bare chest, and red clay pots.",
   "idle": "He sniffs the steam from a red clay pot of green sap, one eye squinting and watering.",
@@ -569,6 +751,32 @@
   "windup": "It coils back to the left, trumpet drawn up high, its throat bulging with seeds.",
   "attack": "It thrusts its trumpet out to the right and blasts a thick burst of seeds, furious.",
   "defeated": "It lies in a loose heap of unwound vines, the trumpet flat on the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "artillerist-normal-c",
+  "who": "A cart-wide creeping fungus cluster, about twenty see-through yellow stalks swollen like flasks, each topped with a shiny black cap, on a mat of pale green threads.",
+  "idle": "Its swollen glassy stalks all tilt the same way, black caps slowly seeking a target.",
+  "hurt": "Its front stalks burst and the rest bend back to the left, clear droplets spraying.",
+  "torn": "several glassy stalks burst open, their black caps knocked off",
+  "debuffed": "Its cloudy, flabby stalks droop in every direction, black caps slipping off their tips.",
+  "cry": "It stretches every stalk straight up, thin and tight, black caps straining at the tips.",
+  "windup": "All its swollen stalks bend far back to the left together, black caps held tight.",
+  "attack": "All its stalks jerk out to the right together, black caps shooting off just ahead.",
+  "defeated": "Its stalks lie flat as limp, empty skins, stuck all over with fallen black caps.",
+  "grip": "body"
+ },
+ {
+  "id": "artillerist-normal-d",
+  "who": "A walking bulrush clump, twice man-high, long sword-shaped leaves fanned wide, nine log-thick velvety brown heads splitting over orange embers, muddy white wading roots.",
+  "idle": "It wades slowly forward, its heavy brown heads swinging low on their bending stems.",
+  "hurt": "It reels to the left as one brown head breaks open, pale fluffy down gushing out.",
+  "torn": "one brown head burst open, two stems snapped, several long leaves torn",
+  "debuffed": "Its reed stems fold and buckle, the soaked, mouldy brown heads dangling near the ground.",
+  "cry": "It lifts all its brown heads high at once, orange embers showing through the cracks.",
+  "windup": "It arches back to the left, all its heavy brown heads raised high behind it.",
+  "attack": "It slams all its brown heads down to the right, fluffy down bursting out of them.",
+  "defeated": "It lies flattened, broken reeds and split brown heads half buried under a drift of down.",
   "grip": "body"
  },
  {
@@ -650,6 +858,32 @@
   "grip": "body"
  },
  {
+  "id": "hexer-normal-c",
+  "who": "A man-high walking bat flower, a dark stalk on spidery roots, two vast black bat-wing bracts, purple eye-like blooms, floor-length pale violet whiskers.",
+  "idle": "It stands with black bracts half spread, slowly combing the air with its long whiskers.",
+  "hurt": "It folds its black bracts tightly around itself like a frightened bat, one of them ripping.",
+  "torn": "one black wing bract ripped wide open, several whiskers snapped off",
+  "debuffed": "It stoops on shaky roots, black bracts drooping like wet cloth, its whiskers tangled in knots.",
+  "cry": "It snaps both black bracts wide open and rears up tall, its blooms glaring to the right.",
+  "windup": "It twists far to the left, all its long whiskers swept back and up behind it.",
+  "attack": "It lunges to the right, lashing all its long whiskers out straight in one wide sweep.",
+  "defeated": "It lies flat on its spread black bracts, stalk limp, whiskers fanned out over the ground.",
+  "grip": "body"
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "A slender adult dryad woman of silvery green stems, with waist-long hair of upright lavender spikes, half-closed violet eyes and a long skirt of silvery leaves.",
+  "idle": "She yawns behind one long lavender spike, the other hanging loosely at her side.",
+  "hurt": "She sways far back like a sleepwalker bumped awake, her leaf skirt ripping, florets flying.",
+  "torn": "leaf skirt ripped open to the hip, some chest florets gone, bust still covered",
+  "debuffed": "She droops heavily over her two wilted lavender spikes, leaning on them, barely awake.",
+  "cry": "She hums a lullaby with her head tilted back, slowly raising both lavender spikes out wide.",
+  "windup": "She leans far back to the left, both lavender spikes raised high behind her head.",
+  "attack": "She swings forward to the right, shaking both lavender spikes down hard at full reach.",
+  "defeated": "She sleeps curled up on her side, hugging her lavender spikes like pillows.",
+  "grip": "one weapon in each hand"
+ },
+ {
   "id": "hexer-elite-a",
   "who": "A giant fern creature on a clump of wiry roots, one tall brown-fuzzed stalk ending in a huge coiled lime spiral head, smaller coiled fronds around it.",
   "idle": "It sways slowly, its huge spiral head half unwound toward the right, calm and hypnotic.",
@@ -725,6 +959,32 @@
   "windup": "It bends its split trunk far back to the left, both prongs drawn high.",
   "attack": "It whips its whole trunk down to the right, both prongs stabbing forward in fury.",
   "defeated": "It is only a low scorched stump with limp roots, its two snapped-off prongs lying beside it.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "A chest-high walking bush, round and glossy dark green on scuttling roots, crowned with tall spikes of pink-veined blossoms with long curling stamens.",
+  "idle": "It crouches low on its roots, leaves dripping with oil, its blossom spikes quivering upright.",
+  "hurt": "The whole bush is flattened sideways to the left, roots clinging on, blossoms and leaves scattering.",
+  "torn": "two blossom spikes snapped, a big patch of leaves ripped away to bare twigs",
+  "debuffed": "It sags lopsided on buckling roots, its oily blossom spikes hanging down limp and heavy.",
+  "cry": "It stretches up tall and furious, its whole bush burning as one roaring column of fire.",
+  "windup": "It rears back to the left on its hind roots, flames gathering along its bent-back blossom spikes.",
+  "attack": "It heaves its whole bush forward to the right, a wave of burning oil rolling off its leaves.",
+  "defeated": "It is a low, charred skeleton of bare twigs, slumped among its fallen seed pods.",
+  "grip": "body"
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "A very tall, lean adult dryad man of bundled tan reeds, with rows of hollow pipes rising from both shoulders, a silver plume mane and long reed leaves at the hips.",
+  "idle": "He turns his head to one shoulder and softly blows across his pipes, listening closely.",
+  "hurt": "He folds sharply at the waist like a bent reed, one of his shoulder pipes splitting.",
+  "torn": "one shoulder pipe split open, half the hip leaves ripped away, the loins still covered",
+  "debuffed": "He wheezes, bent over with a hand on his chest, his shoulder pipes clogged with mud.",
+  "cry": "He stands at his full height, chest swollen and arms spread, sounding all his shoulder pipes.",
+  "windup": "He arches far back to the left, chest swelling with a huge breath, shoulder pipes pointing up.",
+  "attack": "He bows deeply to the right, cheeks puffed, blowing hard with his shoulder pipes aimed forward.",
+  "defeated": "He lies folded on the ground like a snapped reed, his shoulder pipes broken around him.",
   "grip": "body"
  },
  {
@@ -806,6 +1066,32 @@
   "grip": "right hand"
  },
  {
+  "id": "single-target-wizard-normal-c",
+  "who": "A man-high walking baneberry, a thin crimson stem on a skirt of fine black roots, side stalks of black-pupilled white berries, one head-sized eye berry on top.",
+  "idle": "It stands thin and still, turning its eye berries one by one to stare right.",
+  "hurt": "Its stem buckles in the middle like a kicked post, white eye berries popping off.",
+  "torn": "two side stalks snapped, several white eye berries knocked off",
+  "debuffed": "It wobbles on a crooked stem, its clouded eye berries drooping and staring every which way.",
+  "cry": "It stretches up tall, its top berry hugely swollen, the black pupil gaping wide.",
+  "windup": "Its stem bends far back to the left like a drawn bow, the great eye berry held high.",
+  "attack": "Its stem whips forward to the right, thrusting the great eye berry out, pupil wide open.",
+  "defeated": "Its red stem lies collapsed in a loose coil among scattered, blankly staring eye berries.",
+  "grip": "body"
+ },
+ {
+  "id": "single-target-wizard-normal-d",
+  "who": "A tall, lean adult dryad man of dark green stems, his gaunt face inside one huge helmet-shaped blue blossom, with a blossom mantle and a crooked black root staff.",
+  "idle": "He carefully drips violet venom from a blossom onto the tip of his upright crooked staff.",
+  "hurt": "He twists aside with his staff clutched close, his blossom mantle tearing open, grimly glaring back.",
+  "torn": "blossom mantle torn off one shoulder, helmet blossom split, some hip leaves ripped away",
+  "debuffed": "He gropes ahead with one hand, his blossom hood slipped down over his eyes.",
+  "cry": "He stands stern and upright, pointing his crooked staff straight ahead like a judge passing sentence.",
+  "windup": "He leans back to the left, his crooked staff raised high behind his shoulder, eyes fixed ahead.",
+  "attack": "He lunges to the right and flicks his crooked staff down, its tip pointing straight ahead.",
+  "defeated": "He lies face down over his crooked staff, his blossom hood covering his head.",
+  "grip": "right hand"
+ },
+ {
   "id": "single-target-wizard-elite-a",
   "who": "A horse-high giant sundew on thin creeping roots, with paddle leaves full of red dew-tipped hairs and one long neck curled around a huge amber dewdrop.",
   "idle": "It stretches its long neck upward and slowly tilts its huge amber dewdrop toward the sun.",
@@ -882,6 +1168,32 @@
   "attack": "She flings the open pouch out to the right with both hands, bramble beasts tumbling from it.",
   "defeated": "She sits slumped with her head down among empty pouches and a withered bramble beast.",
   "grip": "both hands"
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "A horse-high arching tangle of bare golden threads with tiny cream flower knots, holding up two man-high, jagged puppets of grey deadwood with stake arms.",
+  "idle": "It arches over its two deadwood puppets, making one practise a stab while the other hangs waiting.",
+  "hurt": "Its golden tangle is knocked askew, threads snapping, one deadwood puppet losing an arm.",
+  "torn": "a bundle of golden threads snapped, one puppet's stake arm broken off",
+  "debuffed": "It sags in slack golden loops, its two deadwood puppets dangling crookedly with their arms hanging.",
+  "cry": "It rears up and hoists both deadwood puppets high, their stake arms crossed.",
+  "windup": "It leans back to the left, pulling both deadwood puppets back with their stake arms raised high.",
+  "attack": "It surges to the right, its taut threads flinging both deadwood puppets into a deep stab.",
+  "defeated": "Its golden threads lie limp over two low heaps of broken deadwood.",
+  "grip": "body"
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "A curvy adult dryad woman of golden wheat stalks, with thick wheat-ear braids, red poppies behind one ear, a full wheat skirt, and knee-high plaited straw dollies.",
+  "idle": "She briskly plaits a straw arm onto a fidgeting corn dolly, another standing guard with its spike.",
+  "hurt": "She stumbles, clutching a corn dolly to her chest, her straw bands bursting and grain flying.",
+  "torn": "straw chest bands burst to one covering the bust, wheat skirt ripped open along one thigh",
+  "debuffed": "She slumps wearily in her mouldy, drooping wheat skirt, her corn dollies unravelling at her feet.",
+  "cry": "She claps her hands sharply, frowning, and her corn dollies snap into line with spikes raised.",
+  "windup": "She twists to the left, one arm swung high behind her, her corn dollies crouching beside her.",
+  "attack": "She sweeps her arm out to the right, her corn dollies charging close ahead with spikes levelled.",
+  "defeated": "She lies slumped like an untied sheaf of wheat, her limp corn dollies strewn around her.",
+  "grip": "right hand"
  },
  {
   "id": "summoner-elite-a",
@@ -962,6 +1274,32 @@
   "grip": "both hands"
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "Chest-high walking plant shaped like a tiered fountain, round pleated leaf cups with silver scalloped edges, big dewdrops, yellow-green flower froth on top, tiptoeing roots",
+  "idle": "It balances on tiptoe roots, carefully tipping one big dewdrop from a high cup to a lower one.",
+  "hurt": "It lurches sideways on one root, its leaf cups tipping wildly and dew splashing out.",
+  "torn": "two big leaf cups ripped ragged, a flower spray snapped off",
+  "debuffed": "It droops on buckling roots, its pleated leaves half folded and its cups hanging empty.",
+  "cry": "It stretches up on its root tips and fiercely spreads every pleated leaf cup wide.",
+  "windup": "The whole plant leans far back to the left, its brimming leaf cups tilted up high.",
+  "attack": "The whole plant pitches far to the right, all its cups pouring one long cascade of dew.",
+  "defeated": "It lies collapsed in a flat heap of leaves, round dew beads scattered around it.",
+  "grip": "body"
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "Burly adult man, a druid with thick red-blond beard, topknot and shaved sides, leaf tattoos down both arms, bark robe open over a hairy chest, hooked iron billhook",
+  "idle": "He winds a long strip of bark around his fist, the billhook ready in his other hand.",
+  "hurt": "He reels backward with a pained grunt, his robe ripping open and twigs flying from his belt.",
+  "torn": "bark robe split off one shoulder, twine belt snapped, one trouser leg ripped to the thigh",
+  "debuffed": "He sags on one knee, leaning wearily on his billhook, grey bark strips peeling off his arm.",
+  "cry": "He hoists his billhook high and roars, his other arm wrapped in bark to the shoulder.",
+  "windup": "He twists away to the left, a long bark strip trailing from his open hand drawn far back.",
+  "attack": "He lunges to the right and slaps the long bark strip forward with his open palm.",
+  "defeated": "He sits slumped with his chin on his chest, billhook dropped beside him, bark strips unrolled.",
+  "grip": "right hand"
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "A tall walking lily-of-the-valley creature: one arching stem like a shepherd's crook, a row of head-sized white bells, two broad cloak-like leaves, creeping white roots.",
   "idle": "It sways solemnly, two leaves drawn close like a cloak, one bell swinging out.",
@@ -1038,6 +1376,32 @@
   "attack": "She lunges to the right, flinging a big red leaf print overarm from her open palm.",
   "defeated": "She lies face down, arms folded close, faded red leaf prints on the ground around her palms.",
   "grip": "right hand"
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "Low, hog-sized lumpy white fungus creature shaped like a slug, pitted velvety top oozing ruby-red beads, dull pink underside packed with hanging tooth-like spines",
+  "idle": "It creeps along with its front end lifted, fat ruby beads swelling from its pitted back.",
+  "hurt": "Its soft body caves in deeply from the right, tooth-like spines flying loose.",
+  "torn": "a chunk of the white rim torn away, a row of spines snapped off",
+  "debuffed": "It sags wide and thin like melting wax, yellowed, its ruby beads dried to dark crusts.",
+  "cry": "It rears up tall and hungry, baring all the rows of spines on its underside.",
+  "windup": "It rears up and curls its front end far back to the left, heavy with ruby drops.",
+  "attack": "It whips its front end out to the right, flinging a string of fat ruby drops.",
+  "defeated": "It lies shrivelled into a flat white crust, ringed by dull red stains.",
+  "grip": "body"
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "Mature adult man, a dryad of silver-grey driftwood twisted in a spiral, hawkish lined face, long windswept beard of juniper sprigs, orange embers in his chest cracks, berried sprigs around the hips",
+  "idle": "He stands twisted like an old tree, grimly chewing a sprig of juniper berries from his fingers.",
+  "hurt": "He doubles over choking, clutching his throat as juniper sprigs snap off him.",
+  "torn": "shoulder sprigs snapped away, hip sprigs broken short on one side, beard tip broken off",
+  "debuffed": "He hunches over shivering, cupping one last small ember in his palms.",
+  "cry": "He growls a curse with his head thrust forward and his crooked fingers raised like claws.",
+  "windup": "He arches far back to the left, chest swollen, smoke leaking from his tightly shut lips.",
+  "attack": "He lunges to the right, grimly breathing out one long stream of ember-flecked smoke.",
+  "defeated": "He lies curled on the ground like a twisted piece of driftwood, eyes closed.",
+  "grip": "body"
  },
  {
   "id": "witch-shaman-elite-a",
@@ -1118,6 +1482,32 @@
   "grip": "left hand"
  },
  {
+  "id": "paladin-normal-c",
+  "who": "Huge bear-shaped creature of plump dripping bog moss in green and russet cushions, round moss ears, two sunken dark pools for eyes, sundew sprouts along the back, massive paws",
+  "idle": "It sits upright, half asleep, slowly scratching its mossy back with one huge dripping paw.",
+  "hurt": "Its belly squashes deeply inward like a wet sponge, brown water gushing out.",
+  "torn": "a big moss cushion torn from the shoulder, one ear ripped, sundew sprouts snapped",
+  "debuffed": "It slouches on all fours, dry, pale and crumbling, its heavy head nodding to the ground.",
+  "cry": "It pounds the ground with both sodden front paws, water spurting up around them.",
+  "windup": "It rears up and twists to the left, one huge sodden paw drawn back high.",
+  "attack": "It throws its whole weight to the right, swatting the huge sodden paw across at full reach.",
+  "defeated": "It lies slumped into a low mossy mound in a brown puddle, its paws limp.",
+  "grip": "body"
+ },
+ {
+  "id": "paladin-normal-d",
+  "who": "Thick-armed, heavy-bellied adult man, a dryad of gnarled silver-grey olive wood pierced with hollows of golden oil, crown of silvery leaves, olive branches around the hips, big knotted club",
+  "idle": "He calmly rubs golden oil along his upright knotted club with one dripping palm.",
+  "hurt": "He hunches behind his raised club, gritting his teeth as olives and twigs burst off him.",
+  "torn": "leaf crown broken on one side, hip branches snapped short, bark split across the belly",
+  "debuffed": "He trudges with bowed head, dragging his club behind him, shrivelled black olives on his branches.",
+  "cry": "He slams his club upright on the ground and stands firm behind it, shouting.",
+  "windup": "He leans back to the left, the knotted club raised high over his shoulder in both hands.",
+  "attack": "He steps in to the right and smashes the knotted club down with both hands.",
+  "defeated": "He lies curled on his side, his club rolled away and olives scattered around him.",
+  "grip": "both hands"
+ },
+ {
   "id": "paladin-elite-a",
   "who": "A huge, barrel-wide sycamore tree creature with peeling cream and brown patchwork bark, a deep amber hollow in its belly, mossy shoulders and broad branch arms.",
   "idle": "It cups both hands beneath its belly hollow, patiently catching the thick amber sap that drips out.",
@@ -1194,6 +1584,32 @@
   "attack": "She flicks that hand out to the right, crossly flinging a tight stream of bumblebees.",
   "defeated": "She lies curled up in her flattened clover, limp, a few bumblebees resting on her.",
   "grip": "right hand"
+ },
+ {
+  "id": "animal-master-normal-c",
+  "who": "Tall spindly acacia creature, zigzag trunk on thin stilt roots, studded with swollen paired hollow thorns like bull horns, flat feathery leaf crown, big red ants crawling all over",
+  "idle": "It stands poised on its thin stilts while lines of red ants march up and down its thorns.",
+  "hurt": "Its stilt roots skid apart and its trunk bends sharply left, leaves and ants shaken loose.",
+  "torn": "half the leaf crown stripped bare, two big thorns snapped off",
+  "debuffed": "It wobbles knock-kneed on its stilts, crown drooping, its red ants wandering away.",
+  "cry": "It rears up tall, thorns bristling outward, with red ants crowding onto every tip.",
+  "windup": "Its zigzag trunk bends far back to the left, one long pair of thorns cocked high.",
+  "attack": "Its trunk whips to the right, stabbing the long thorns forward as a stream of ants leaps off.",
+  "defeated": "It lies toppled in a tangle of folded stilts, red ants carrying its leaves away.",
+  "grip": "body"
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "Towering ribbed saguaro cactus creature, a thick column with two stout arms, crown of white blossoms, round nest holes all the way up with yellow-eyed little brown owls, shuffling roots",
+  "idle": "It looms still as a watchtower, little owls glaring out of hole after hole.",
+  "hurt": "Its column buckles in the middle and splits open, startled owls tumbling out among loose feathers.",
+  "torn": "a long split down the ribs, one arm tip broken off, half the blossoms gone",
+  "debuffed": "It leans heavily, thin and shrunken, its arms hanging and its owls dozing in their holes.",
+  "cry": "It throws both arms up while an owl screeches furiously from every hole.",
+  "windup": "It leans back to the left, one spiny arm drawn back high with little owls perched along it.",
+  "attack": "It heaves to the right, its spiny arm flung forward, little owls diving off it talons first.",
+  "defeated": "It lies toppled and hollow, its bare ribs showing, owl feathers strewn around it.",
+  "grip": "body"
  },
  {
   "id": "animal-master-elite-a",

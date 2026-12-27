@@ -169,7 +169,7 @@ def sense(i):
         for x, z in zip(a, P.tries(go, f'{i} sense {d}')): V[x['id']].append(z['sense']); W[x['id']].append(z.get('why', ''))
     M = {k: sum(v) / len(v) for k, v in V.items()}; bad = [k for k in M if new(k) and M[k] < 6 and f'{i}-{k}' not in PAINTED]; av = lambda b: round(sum(v for k, v in M.items() if new(k) == b) / sum(new(k) == b for k in M), 2)
     print(i, 'sense old', av(False), 'new', av(True), 'again', [(k, M[k], W[k]) for k in bad], flush=True)
-    if bad: T = F.mend(i, R, [{'id': k, 'wrong': 'does not make sense: ' + '; '.join(w for w in W[k] if w), 'instead': 'a plainer foe one believes in at once, another one if this cannot be saved'} for k in bad], F.KF, True, i + ' sense-mend'); _save(T, f'table/{i}.json')
+    if bad and not os.environ.get('MARK'): T = F.mend(i, R, [{'id': k, 'wrong': 'does not make sense: ' + '; '.join(w for w in W[k] if w), 'instead': 'a plainer foe one believes in at once, another one if this cannot be saved'} for k in bad], F.KF, True, i + ' sense-mend'); _save(T, f'table/{i}.json')
 def stale(i):
     """a new row that changed after its splash, sprite and art texts were written loses them (they are written again by the steps)"""
     if i == 'gargoyles':   # carved of stone, whoever they show: never a "Western human"

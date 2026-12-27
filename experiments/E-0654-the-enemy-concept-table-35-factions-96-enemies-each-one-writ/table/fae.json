@@ -34,6 +34,40 @@
   ]
  },
  {
+  "id": "guardian-normal-c",
+  "who": "An ivy-winged fae knight who snags blades in her living bramble shield, then swings her axe.",
+  "member": "fae knight",
+  "sex": "woman",
+  "people": "fae",
+  "body": "voluptuous",
+  "look": "Broad ivy-green butterfly wings with cream veins, freckled tan skin, full lips, strong nose, loose waist-long auburn waves, hazel eyes",
+  "expression": "patient, daring glower",
+  "clothes": "Low-cut bronze breastplate edged with ivy leaves, short cream hip-skirt split at both sides, bare thighs, bronze greaves, thorn circlet",
+  "weapon": "round living bramble shield and bronze war axe",
+  "colours": [
+   "moss green",
+   "bronze",
+   "cream"
+  ]
+ },
+ {
+  "id": "guardian-normal-d",
+  "who": "A waist-high redcap who crouches behind a man-tall shield and jabs upward with a boar spear.",
+  "member": "redcap",
+  "sex": "man",
+  "people": "redcap",
+  "body": "bear",
+  "look": "Waist-high, wide old man, chapped pinkish skin, swollen potato nose, huge bristling black eyebrows, grey stubble, watery green eyes, hairy forearms",
+  "expression": "stubborn, suspicious glare",
+  "clothes": "Drooping blood-red cap pulled over his ears, dented bronze breastplate far too big for him, faded blue breeches, heavy bronze-toed boots",
+  "weapon": "man-tall faded blue wooden shield, short bronze boar spear",
+  "colours": [
+   "blood red",
+   "bronze",
+   "faded blue"
+  ]
+ },
+ {
   "id": "guardian-elite-a",
   "who": "A burly satyr cellar guard who blocks doorways with a barrel-lid shield and shoves with his horns.",
   "member": "satyr",
@@ -133,6 +167,40 @@
    "foxglove pink",
    "bronze",
    "sky blue"
+  ]
+ },
+ {
+  "id": "rogue-normal-c",
+  "who": "A dead-leaf-winged fae scout who hides among leaves, then rushes in slashing with two knives.",
+  "member": "fae knight",
+  "sex": "man",
+  "people": "fae",
+  "body": "slender",
+  "look": "Brown butterfly wings shaped and veined like dead leaves, tan skin, sharp jaw, messy dark-blond hair, grey-green eyes, moss-green paint on his throat",
+  "expression": "still, hungry watchfulness",
+  "clothes": "Sleeveless russet leather jerkin open on his bare chest, tight dark brown breeches, brown leather half-mask, moss-green sash, soft ankle boots",
+  "weapon": "two curved horn knives",
+  "colours": [
+   "russet",
+   "dark brown",
+   "moss green"
+  ]
+ },
+ {
+  "id": "rogue-normal-d",
+  "who": "A raspberry-skinned pixie cutthroat who lands on shoulders and rakes throats with rose-thorn claws.",
+  "member": "pixie",
+  "sex": "woman",
+  "people": "pixie",
+  "body": "curvy",
+  "look": "Knee-high, pointed black-green butterfly wings, raspberry skin beaded with darker dots, beautiful heart-shaped adult face, slicked-back black hair, solid lime-green eyes",
+  "expression": "wicked, narrow-eyed relish",
+  "clothes": "Tight laced bodice of dark green rose leaves, tiny black shorts, long black gloves tipped with thorns, thorny stem wound round one thigh",
+  "weapon": "long curved rose-thorn claws on both gloves",
+  "colours": [
+   "raspberry pink",
+   "dark green",
+   "black"
   ]
  },
  {
@@ -238,6 +306,40 @@
   ]
  },
  {
+  "id": "balanced-fighter-normal-c",
+  "who": "A black-and-white-winged fae foot knight who cuts and thrusts with a long bronze glaive.",
+  "member": "fae knight",
+  "sex": "woman",
+  "people": "fae",
+  "body": "curvy",
+  "look": "Black-and-white chequered butterfly wings, deep brown skin, rounded jaw, full lips, thick coiled black hair tied up high, golden-brown eyes",
+  "expression": "disciplined, ready stare",
+  "clothes": "Bronze half-breastplate over a white silk bust band, bare midriff, short pleated marigold skirt, one bronze shoulder plate, bronze knee boots",
+  "weapon": "long bronze glaive with a black shaft",
+  "colours": [
+   "marigold",
+   "black",
+   "white"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-d",
+  "who": "A goat-legged satyr foot soldier who fights in line with bronze spear and wicker shield.",
+  "member": "satyr",
+  "sex": "man",
+  "people": "satyr",
+  "body": "hunk",
+  "look": "Chestnut-brown goat legs, dark hooves, straight ridged upright horns, olive skin, cleft chin, short black curls, light green eyes",
+  "expression": "bold, battle-ready scowl",
+  "clothes": "Round bronze cap set between his horns, short peacock-blue hip-cloth, wide leather belt with bronze studs, bronze forearm guards, bare chest",
+  "weapon": "bronze-headed spear and crescent-shaped blue wicker shield",
+  "colours": [
+   "peacock blue",
+   "bronze",
+   "chestnut brown"
+  ]
+ },
+ {
   "id": "balanced-fighter-elite-a",
   "who": "A red-spotted moth-winged pixie sergeant who fights with a silver dinner fork and snail-shell shield.",
   "member": "pixie",
@@ -336,6 +438,40 @@
   "colours": [
    "wine purple",
    "cream",
+   "bronze"
+  ]
+ },
+ {
+  "id": "berserker-normal-c",
+  "who": "A scarlet moth-winged fae knight who throws off his armour and charges with two axes.",
+  "member": "fae knight",
+  "sex": "man",
+  "people": "fae",
+  "body": "bara",
+  "look": "Great scarlet moth wings with black bars, fair flushed skin, heavy jaw, wild shoulder-long silver hair, grey eyes, black war paint across his face",
+  "expression": "howling battle fury",
+  "clothes": "Torn scarlet hip-cloth, one silver greave, snapped armour strap hanging from his shoulder, black war-paint stripes down his bare chest",
+  "weapon": "two bronze bearded axes",
+  "colours": [
+   "scarlet",
+   "silver",
+   "black"
+  ]
+ },
+ {
+  "id": "berserker-normal-d",
+  "who": "A poppy-red pixie who spins screaming through soldiers' legs with a spiked bronze flail.",
+  "member": "pixie",
+  "sex": "woman",
+  "people": "pixie",
+  "body": "athletic",
+  "look": "Knee-high, crumpled red-and-black butterfly wings, poppy-red skin with a black petal blotch on each cheek, fierce lovely adult face, bristling black hair, solid white eyes",
+  "expression": "screaming, wild-eyed frenzy",
+  "clothes": "Ragged poppy-petal band across her chest, torn poppy-petal loincloth, black cord wound round her forearms, bare feet",
+  "weapon": "spiked bronze ball flail on a long chain",
+  "colours": [
+   "poppy red",
+   "black",
    "bronze"
   ]
  },
@@ -442,6 +578,40 @@
   ]
  },
  {
+  "id": "sniper-normal-c",
+  "who": "A slate-blue dragonfly-winged fae longbowman who slowly draws spear-long arrows on a great horn bow.",
+  "member": "fae knight",
+  "sex": "man",
+  "people": "fae",
+  "body": "hunk",
+  "look": "Long slate-blue dragonfly wings, light brown skin, short dark beard, straight brows, black hair under his hood, steel-grey eyes, broad shoulders",
+  "expression": "silent, measuring stare",
+  "clothes": "Grey hood with a short shoulder cape, bare chest crossed by a quiver strap, silver bracer, tight slate-blue breeches, tall grey boots",
+  "weapon": "man-tall horn longbow with spear-long silver-headed arrows",
+  "colours": [
+   "slate blue",
+   "silver",
+   "grey"
+  ]
+ },
+ {
+  "id": "sniper-normal-d",
+  "who": "A goat-legged satyr musketeer who plants her hooves and fires a heavy bronze musket.",
+  "member": "satyr",
+  "sex": "woman",
+  "people": "satyr",
+  "body": "curvy",
+  "look": "Dark brown goat legs, polished hooves, slim back-curving horns, golden-tan skin, full cheeks, long honey-blonde curls, brown eyes, powder smudge on one cheek",
+  "expression": "steady, one-eyed squint",
+  "clothes": "Wide dark brown hat with a pink plume, foxglove-pink jacket open over a white bust band, short brown breeches, powder-flask belt",
+  "weapon": "heavy bronze flintlock musket on a forked rest",
+  "colours": [
+   "foxglove pink",
+   "bronze",
+   "dark brown"
+  ]
+ },
+ {
   "id": "sniper-elite-a",
   "who": "A ruin-dwelling redcap who picks off travellers with a heavy bronze crossbow and bone bolts.",
   "member": "redcap",
@@ -541,6 +711,40 @@
    "turquoise",
    "moon silver",
    "coral"
+  ]
+ },
+ {
+  "id": "shooter-normal-c",
+  "who": "An orange-tipped, white-winged fae crossbowman who pumps out bolt after bolt from a repeating crossbow.",
+  "member": "fae knight",
+  "sex": "man",
+  "people": "fae",
+  "body": "slender",
+  "look": "White butterfly wings with bright orange tips, dark brown skin, narrow handsome face, high cheekbones, short black twists, amber eyes",
+  "expression": "brisk, cold concentration",
+  "clothes": "Short sleeveless tabard halved white and orange, open at the sides, silver gorget, bare arms, tight white hose, silver-buckled low boots",
+  "weapon": "silver lever-worked repeating crossbow with a bolt box",
+  "colours": [
+   "white",
+   "orange",
+   "silver"
+  ]
+ },
+ {
+  "id": "shooter-normal-d",
+  "who": "A gaunt redcap highwayman who fires one bronze flintlock pistol after another from crossed belts.",
+  "member": "redcap",
+  "sex": "man",
+  "people": "redcap",
+  "body": "lean",
+  "look": "Waist-high old man, sallow creased skin, long bent nose, sunken cheeks, ragged grey beard, one milky eye, one burning orange eye",
+  "expression": "cold, curled-lip menace",
+  "clothes": "Blood-red three-cornered hat, ragged long black coat, grubby shirt, two crossed belts stuffed with pistols, black breeches, cracked bronze-buckled riding boots",
+  "weapon": "two bronze flintlock pistols, more in his belts",
+  "colours": [
+   "blood red",
+   "black",
+   "bronze"
   ]
  },
  {
@@ -646,6 +850,40 @@
   ]
  },
  {
+  "id": "thrower-normal-c",
+  "who": "A cobalt damselfly-winged fae axe-thrower who strides up front hurling bronze hatchets from her belts.",
+  "member": "fae knight",
+  "sex": "woman",
+  "people": "fae",
+  "body": "thick",
+  "look": "Narrow cobalt-blue damselfly wings, sun-bronzed skin, strong nose, square chin, sandy hair in one thick side braid, deep blue eyes, powerful arms",
+  "expression": "fierce, challenging scowl",
+  "clothes": "Bronze-studded cobalt leather bustier, short tan leather skirt, two hip belts hung with hatchets, bronze armlets, tall tan boots",
+  "weapon": "bronze throwing hatchets, one raised in each hand",
+  "colours": [
+   "cobalt blue",
+   "bronze",
+   "tan"
+  ]
+ },
+ {
+  "id": "thrower-normal-d",
+  "who": "A plum-skinned, wasp-winged pixie spearman who hurls blackthorn javelins twice his own length.",
+  "member": "pixie",
+  "sex": "man",
+  "people": "pixie",
+  "body": "hunk",
+  "look": "Knee-high, narrow amber wasp wings, plum-purple skin with a pale frosty bloom over the shoulders, square handsome adult face, straw-yellow mane, solid lemon-yellow eyes",
+  "expression": "straining, defiant glare",
+  "clothes": "Black bark guard on his throwing shoulder, short straw-yellow grass kilt, plaited straw armbands, javelin bundle strapped across his bare back",
+  "weapon": "long blackthorn javelins",
+  "colours": [
+   "plum purple",
+   "straw yellow",
+   "black"
+  ]
+ },
+ {
   "id": "thrower-elite-a",
   "who": "A towering quarry troll who slowly lobs boulders from a net on his shoulder.",
   "member": "troll",
@@ -745,6 +983,40 @@
    "dusty rose",
    "marigold",
    "moth grey"
+  ]
+ },
+ {
+  "id": "alchemist-normal-c",
+  "who": "A green lacewing-winged fae court poisoner who pumps choking foxglove smoke from big silver-nosed bellows.",
+  "member": "fae lord",
+  "sex": "man",
+  "people": "fae",
+  "body": "mature",
+  "look": "Long clear green lacewing wings with fine veins, pale lined skin, lean clean-shaven face, long swept-back silver hair, dark green eyes",
+  "expression": "calm, clinical malice",
+  "clothes": "Beaked silver half-mask, poison-green long coat open on his bare chest, foxglove-pink sash, elbow-long green gloves, tight silver-grey breeches",
+  "weapon": "big silver-nosed leather bellows puffing pink foxglove smoke",
+  "colours": [
+   "poison green",
+   "foxglove pink",
+   "silver"
+  ]
+ },
+ {
+  "id": "alchemist-normal-d",
+  "who": "A squat old redcap fire-raiser who lobs clay pots of burning pitch at armoured men.",
+  "member": "redcap",
+  "sex": "woman",
+  "people": "redcap",
+  "body": "thick",
+  "look": "Waist-high old woman, soot-black smears on ruddy wrinkled skin, snub nose, singed-off eyebrows, frizzy iron-grey hair, bright orange eyes",
+  "expression": "evil, gap-toothed grin",
+  "clothes": "Blood-red headscarf knotted at the brow, scorched black leather apron over a clay-orange dress, harness hung with pitch pots, thick boots",
+  "weapon": "clay pots of burning pitch with rag wicks",
+  "colours": [
+   "blood red",
+   "soot black",
+   "clay orange"
   ]
  },
  {
@@ -850,6 +1122,40 @@
   ]
  },
  {
+  "id": "hexer-normal-c",
+  "who": "A tattered lavender-winged fae enchantress whose blackthorn wand winds ghostly briars around enemies' limbs.",
+  "member": "fae lady",
+  "sex": "woman",
+  "people": "fae",
+  "body": "voluptuous",
+  "look": "Tattered lavender butterfly wings, bronze skin, black-painted lips, long wavy raven hair with one silver streak, pale grey eyes, soft round chin",
+  "expression": "languid, cruel stare",
+  "clothes": "Silver half-mask shaped from twisted thorns, lavender silk gown with a deep neckline and hip-high slits, black lace gloves, silver thorn bracelets",
+  "weapon": "crooked blackthorn wand trailing ghostly silver briars",
+  "colours": [
+   "lavender",
+   "silver",
+   "black"
+  ]
+ },
+ {
+  "id": "hexer-normal-d",
+  "who": "A night-blue pixie marsh witch whose ghost-light lantern leaves enemies dazed, lost and stumbling.",
+  "member": "pixie",
+  "sex": "woman",
+  "people": "pixie",
+  "body": "slender",
+  "look": "Knee-high, thin smoky dragonfly wings, night-blue skin with tiny glowing dots along the cheekbones, eerie beautiful adult face, dripping dark teal hair, glowing pale green eyes",
+  "expression": "eerie, beckoning stare",
+  "clothes": "Hooded cape of brown reeds, short clinging dress of wet dark moss, snail-shell clasp, wet reed cords crossed up her bare legs",
+  "weapon": "reed lantern with pale green ghost-light, on a stick",
+  "colours": [
+   "night blue",
+   "pale green",
+   "reed brown"
+  ]
+ },
+ {
   "id": "hexer-elite-a",
   "who": "Bronze-winged bargain maker whose glowing contracts sign away a fighter's strength and speed",
   "member": "fae lord",
@@ -949,6 +1255,40 @@
    "aqua",
    "white",
    "moon silver"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
+  "who": "A frost-white moth-winged fae winter sorceress whose silver staff brings jagged hail down on everyone.",
+  "member": "fae lady",
+  "sex": "woman",
+  "people": "fae",
+  "body": "slender",
+  "look": "Furry frost-white moth wings, light golden skin, long oval face, straight jet-black hair to her waist, ice-blue eyes, frost glittering on her lashes",
+  "expression": "remote, wintry contempt",
+  "clothes": "White fur stole slipping off bare shoulders, ice-blue silk gown slit to the hip, pointed silver diadem, silver high-heeled sandals",
+  "weapon": "tall silver staff crowned with whirling jagged hail",
+  "colours": [
+   "frost white",
+   "ice blue",
+   "silver"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-d",
+  "who": "A goat-legged satyr grove priest who stamps his staff, bursting thorny roots up beneath everyone.",
+  "member": "satyr",
+  "sex": "man",
+  "people": "satyr",
+  "body": "mature",
+  "look": "Pewter-grey goat legs, broad hooves, long swept-back horns, weathered brown skin, handsome lined face, long grey beard tied in knots, ochre eyes",
+  "expression": "stern, chanting wrath",
+  "clothes": "Shaggy mantle of green pine needles over his shoulders, ochre loincloth, long strings of wooden beads on his bare chest",
+  "weapon": "pinecone-tipped staff with thorny roots bursting up around it",
+  "colours": [
+   "pine green",
+   "ochre",
+   "grey"
   ]
  },
  {
@@ -1054,6 +1394,40 @@
   ]
  },
  {
+  "id": "frontline-mage-normal-c",
+  "who": "A golden dragonfly-winged fae sun knight who fights with a curved sword of searing sunlight.",
+  "member": "fae knight",
+  "sex": "man",
+  "people": "fae",
+  "body": "bara",
+  "look": "Broad golden dragonfly wings, deep brown skin, broad nose, strong bearded jaw, long black cornrows, golden eyes, gold sunburst painted on his chest",
+  "expression": "blazing, righteous glare",
+  "clothes": "Gilded bronze shoulder plates joined by a chain across his bare chest, white pleated war-kilt, gold belt, gilded bronze greaves",
+  "weapon": "curved bronze sword blazing with yellow sunlight",
+  "colours": [
+   "gold",
+   "white",
+   "sun yellow"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-d",
+  "who": "A black-and-amber-winged fae knight whose sword drips molten amber that hardens on shields and limbs.",
+  "member": "fae knight",
+  "sex": "woman",
+  "people": "fae",
+  "body": "voluptuous",
+  "look": "Black butterfly wings with glowing amber panes like stained glass, warm beige skin, strong cheekbones, full lips, sleek chin-length black hair, honey-gold eyes",
+  "expression": "fierce, unhurried menace",
+  "clothes": "Low-cut breastplate of polished black horn, bare midriff, short honey-yellow silk skirt split at one hip, black horn shoulder plates and thigh-high leg armour",
+  "weapon": "broad black horn sword coated in glowing molten amber",
+  "colours": [
+   "amber",
+   "black",
+   "honey yellow"
+  ]
+ },
+ {
   "id": "frontline-mage-elite-a",
   "who": "Red-furred goat-legged bonfire dancer who leaps in with two blazing blades of horn",
   "member": "satyr",
@@ -1153,6 +1527,40 @@
    "wine red",
    "black",
    "moon silver"
+  ]
+ },
+ {
+  "id": "summoner-normal-c",
+  "who": "A swallowtail-winged fae sorcerer whose horn staff raises walking bramble men with thorn spears.",
+  "member": "fae lord",
+  "sex": "man",
+  "people": "fae",
+  "body": "slender",
+  "look": "Blackberry-purple swallowtail butterfly wings, light beige skin, hollow cheeks, collar-long violet-black hair, dark eyes, lips stained purple with berry juice",
+  "expression": "haughty, commanding stare",
+  "clothes": "Crown of bramble and ripe blackberries, long blackberry-purple robe open on his bare chest, bone-white tight breeches, thorn-green sash, black shoes",
+  "weapon": "bone-white horn staff, two bramble men with thorn spears",
+  "colours": [
+   "blackberry purple",
+   "thorn green",
+   "bone white"
+  ]
+ },
+ {
+  "id": "summoner-normal-d",
+  "who": "A pansy-faced pixie witch who hooks up soldiers' shadows and sends them clawing at their owners.",
+  "member": "pixie",
+  "sex": "woman",
+  "people": "pixie",
+  "body": "voluptuous",
+  "look": "Knee-high, velvety yellow butterfly wings with black streaks, lilac skin, dark pansy-shaped blotch around both eyes, sultry adult face, short marigold curls, solid white eyes",
+  "expression": "spiteful, gloating stare",
+  "clothes": "Strapless black velvet bodice, short frilled skirt of marigold pansy petals, ragged black gauze shawl, black stockings, pointed marigold slippers",
+  "weapon": "long silver hook, two man-sized black shadows with claws",
+  "colours": [
+   "lilac",
+   "marigold",
+   "black"
   ]
  },
  {
@@ -1258,6 +1666,40 @@
   ]
  },
  {
+  "id": "support-mage-normal-c",
+  "who": "A silver-blue moth-winged fae war priestess whose moon banner casts shields of light over knights.",
+  "member": "fae lady",
+  "sex": "woman",
+  "people": "fae",
+  "body": "athletic",
+  "look": "Wide silver-blue moth wings, rich brown skin, long oval face, close-cropped white hair, pale blue eyes, silver crescent painted on her brow",
+  "expression": "solemn, unshaken resolve",
+  "clothes": "Silver crescent-moon headdress, narrow white tabard open down both sides over a silver-scaled bikini, silver belt, silver knee-high greaves",
+  "weapon": "tall moon banner shining with pale blue light",
+  "colours": [
+   "moon silver",
+   "white",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "support-mage-normal-d",
+  "who": "A buttercup-yellow pixie priest who swings a lily censer, closing his friends' wounds with glowing pollen.",
+  "member": "pixie",
+  "sex": "man",
+  "people": "pixie",
+  "body": "slender",
+  "look": "Knee-high, white butterfly wings with green veins, glossy buttercup-yellow skin, long curling antennae, elegant adult face, swept-back white petal hair, solid leaf-green eyes",
+  "expression": "pompous, lofty piety",
+  "clothes": "Long stole of white petals over his bare chest, short leaf-green kilt, belt of plaited grass, white petal cuffs, bare feet",
+  "weapon": "white lily censer on a cord, spilling glowing pollen",
+  "colours": [
+   "buttercup yellow",
+   "white",
+   "leaf green"
+  ]
+ },
+ {
   "id": "support-mage-elite-a",
   "who": "A storyteller who never went home, reading aloud glowing tales that shield and hearten his listeners.",
   "member": "lured away",
@@ -1357,6 +1799,40 @@
    "black",
    "foxglove pink",
    "wax yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-c",
+  "who": "A smoky moth-winged fae witch whose smouldering henbane bundle brands enemies with burning marks.",
+  "member": "fae lady",
+  "sex": "woman",
+  "people": "fae",
+  "body": "curvy",
+  "look": "Smoky brown moth wings with ember-orange edges, pale freckled skin, wide cheekbones, wild copper-red hair, black-smudged amber eyes",
+  "expression": "smouldering, vengeful stare",
+  "clothes": "Ragged black lace gown falling off both shoulders, lined over chest and hips, torn open along one leg, small-bone necklace, bare feet",
+  "weapon": "smouldering henbane bundle trailing ember-orange burning signs",
+  "colours": [
+   "smoke brown",
+   "black",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-d",
+  "who": "An ugly, warty pixie shaman who shakes a nettle-bound toad skull, raising burning boils.",
+  "member": "pixie",
+  "sex": "man",
+  "people": "pixie",
+  "body": "musclegut",
+  "look": "Knee-high, stubby mottled brown moth wings, warty olive-green skin, wide toad-like mouth, squat nose, bald head with one green tuft, bulging mustard-yellow eyes",
+  "expression": "croaking, cross-eyed outrage",
+  "clothes": "Shaggy nettle-leaf cloak, saggy mustard-yellow loincloth under his round bare belly, heavy strings of snail-shell beads, bare muddy feet",
+  "weapon": "toad skull bound with nettles on a stick",
+  "colours": [
+   "olive green",
+   "nettle green",
+   "mustard yellow"
   ]
  },
  {
@@ -1462,6 +1938,40 @@
   ]
  },
  {
+  "id": "animal-master-normal-c",
+  "who": "A huge, shaggy troll goatherd who sends his ox-sized billy goat charging through the line.",
+  "member": "troll",
+  "sex": "man",
+  "people": "troll",
+  "body": "bear",
+  "look": "Twice man-height, shaggy peat-brown fur, long drooping nose, one broken tusk, tangled fringe hanging over small pale blue eyes, enormous round shoulders",
+  "expression": "slow, sullen frown",
+  "clothes": "Cream sheepskin kilt, thick rope belt, bronze goat bell hung on a cord round his neck, bare furry chest and feet",
+  "weapon": "rope lead, ox-sized cream billy goat with long horns",
+  "colours": [
+   "peat brown",
+   "cream",
+   "bronze"
+  ]
+ },
+ {
+  "id": "animal-master-normal-d",
+  "who": "A teal-skinned pixie hunter who looses a snarling, wolf-sized stoat at her enemies' throats.",
+  "member": "pixie",
+  "sex": "woman",
+  "people": "pixie",
+  "body": "athletic",
+  "look": "Knee-high, chestnut-tipped dragonfly wings, teal skin with chestnut stripes across the cheeks, keen striking adult face, fern-green hair in a long braid, solid silver eyes",
+  "expression": "sharp, predatory focus",
+  "clothes": "Chestnut leather wrap across her chest, short skirt of green fern fronds, one long leather gauntlet, leather shin wraps, bare toes",
+  "weapon": "leather leash, wolf-sized snarling chestnut stoat with white throat",
+  "colours": [
+   "teal",
+   "fern green",
+   "chestnut"
+  ]
+ },
+ {
   "id": "animal-master-elite-a",
   "who": "A broad redcap gooseherd whose man-tall gander breaks bones with its wings and bites hard.",
   "member": "redcap",
@@ -1561,6 +2071,40 @@
    "moss green",
    "honey yellow",
    "brown"
+  ]
+ },
+ {
+  "id": "monk-normal-c",
+  "who": "A rose dragonfly-winged fae unarmed fighter who swoops low, breaking guards with glowing palms and elbows.",
+  "member": "fae knight",
+  "sex": "woman",
+  "people": "fae",
+  "body": "athletic",
+  "look": "Clear rose-pink dragonfly wings, light tan skin, high cheekbones, narrow chin, plum-coloured hair in two tight buns, dark brown eyes, toned stomach",
+  "expression": "serene, piercing focus",
+  "clothes": "Rose silk wrapped tightly over her bust, bare midriff, short plum skirt split at both hips, plum sash, silver anklets, bare feet",
+  "weapon": "open palms and elbows glowing rose pink",
+  "colours": [
+   "rose pink",
+   "silver",
+   "plum"
+  ]
+ },
+ {
+  "id": "monk-normal-d",
+  "who": "A black-furred satyr boxer who jabs fast with wrapped fists and stamps with sharp hooves.",
+  "member": "satyr",
+  "sex": "man",
+  "people": "satyr",
+  "body": "lean",
+  "look": "Glossy black goat legs, narrow sharp hooves, short spike-like horns, olive skin, lean handsome face, cropped black hair, dark-lashed golden eyes, scar through his upper lip",
+  "expression": "taunting, chin-down stare",
+  "clothes": "Narrow marigold loincloth with a black cord belt, marigold cloth wraps from knuckles to elbows, bare sweat-shining chest",
+  "weapon": "marigold-wrapped fists and sharp black hooves",
+  "colours": [
+   "black",
+   "marigold",
+   "olive"
   ]
  },
  {
