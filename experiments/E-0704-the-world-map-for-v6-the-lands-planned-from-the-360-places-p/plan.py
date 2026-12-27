@@ -169,10 +169,14 @@ for k in KK:
     cost += 200 * (kg != KK.index(k)) * ~sink; cost += 1.5 * np.clip(n1, -1, 1) + 1.5; dsk = far(sink)
     todo.sort(key=lambda q: dsk[int(spots[q][1] * S), int(spots[q][0] * S)]); own = sink.copy()
     for q in todo:                                                  # the one nearest the water first; the next flows into it when that is shorter
-        at = (int(spots[q][1] * S), int(spots[q][0] * S)); r = route(cost, at, own); src = (kg == KK.index(k)) & (np.abs(np.hypot(xx - spots[q][0], yy - spots[q][1]) - 6.5) < .4) & (dsk > dsk[at] + 1.5); up = route(cost, at, src) if src.any() else r[:1]
+        at = (int(spots[q][1] * S), int(spots[q][0] * S)); r = route(cost, at, own); src = (kg == KK.index(k)) & (np.abs(np.hypot(xx - spots[q][0], yy - spots[q][1]) - 6.5) < .4) & (dsk > dsk[at] + 1.5)
+        if not src.any():                                           # no higher ground: it comes from the side away from where it flows to
+            t = r[min(len(r) - 1, 12)] - np.array(spots[q]); src = (kg == KK.index(k)) & (np.abs(np.hypot(xx - spots[q][0], yy - spots[q][1]) - 5.5) < .5) & (((xx - spots[q][0]) * t[0] + (yy - spots[q][1]) * t[1]) < -.3 * 5.5 * np.hypot(*t)) & ~sink
+        up = route(cost, at, src) if src.any() else r[:1]
         line = np.vstack([up[::-1], r[1:]]) if len(up) > 1 else r
         own_before = own.copy()
         for x, y in r: own[int(y * S), int(x * S)] = 1
+        print('river', q, 'upstream', len(up), 'down', len(r), end='; ')
         line = np.stack([nd.gaussian_filter1d(line[:, 0], 3, mode='nearest'), nd.gaussian_filter1d(line[:, 1], 3, mode='nearest')], 1); hit = np.argwhere(own_before)[::1]; k0 = np.hypot(hit[:, 1] / S - line[-1, 0], hit[:, 0] / S - line[-1, 1]).argmin(); line = np.vstack([line, [[hit[k0, 1] / S, hit[k0, 0] / S]]]); streams.append(np.vstack([line[:-1:2], line[-1:]]).round(2).tolist())
 json.dump(dict(streams=streams, W=W, H=H, S=S, lands=[dict(l, at=[float(v) for v in C[i]]) for i, l in enumerate(LANDS)], worlds=WORLDS, homes={o: dict(at=homes[o], land=HOMES[o][0], line=HOMES[o][4]) for o in homes}, spots=spots, rivers=rivers, ridges=ridges, edges=edges, sea={p: v for p, v in SEA.items()}, seaOwner=SEA_OWNER, names={i: L[i]['name'] for i in range(360)}, concept={i: L[i]['concept'] for i in range(360)}, enemy={i: L[i]['enemy'] for i in range(360)}), open('raw/plan/world.json', 'w'))
 Image.fromarray(np.dstack([ids // 256, ids % 256, area + 1]).astype('uint8')).save('raw/plan/ids.png'); np.savez_compressed('raw/plan/world.npz', ids=ids, area=area, ground=ground, sea=sea, lakes=lakes, edge=edge0)
