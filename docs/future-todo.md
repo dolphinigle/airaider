@@ -1243,7 +1243,7 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 | **Salon** | unchanged: favour with the factions | **Characters** (point 2979): every merc and thrall who was ever in the company *(what counts is Claude's reading)* |
 
 - **One menu, the Bestiary, with an option for each collection** (point 2979); a building opens its own option. The Guild Hall's and the Salon's bonuses do not read their collections. The designer: "guild hall should unlock the building bestiary. Salon unlock the character bestiary. Neither prestige depends on those. the bestiary itself is one single menu with several options. all notes for v6. -- its fine to be smoe easy some hard. Garden unlocks goods bestiary,a nd garden effect should instead be based on goods you EVER produce. lower the 15% share to 10% in the core balancing table."
-- **The Guild Hall counts epithet conditions, each once however many meet it** (point 2988, the designer: "guild hall should be based on unique epithet conditions youve unlocked on any merc. we're going to add a bunch later"). Today's conditions ([mercs.md](design/mercs.md) "Epithets"): the first skill at level 20 and a skill at 5★, each by skill, and twenty years' service: 21 + 21 + 1 = 43. **More are to be designed for v6;** full means all of them. *Claude's reading:* thralls count too, since they earn epithets, and a condition once met stays counted when its unit leaves. *To watch:* the 5★ conditions are also what the Armory's bonus counts.
+- **The Guild Hall counts epithet conditions, each once however many meet it** (point 2988, the designer: "guild hall should be based on unique epithet conditions youve unlocked on any merc. we're going to add a bunch later"). Today's conditions ([mercs.md](design/mercs.md) "Epithets"): the first skill at level 20 and a skill at 5★, each by skill, and twenty years' service: 21 + 21 + 1 = 43. **More are to be designed for v6;** full means all of them. *Claude's reading:* thralls count too, since they earn epithets, and a condition once met stays counted when its unit leaves. *To watch:* the 5★ conditions are also what the Armory's bonus counts. The first of each kind also fires an event: FT-150.
 - **Two counts, never one:** the bonus starts at nothing in each new game; the collection is one for all games, stored outside the saves.
 - *Claude's reading, to confirm:* "zoo" in the text means the Colosseum, since the Colosseum is named as the one that changes and opens the Bestiary. So the Zoo keeps its Morale or Terror bonus.
 - **A kind of relic is its effect and stars,** 66 × 4 = 264 (point 2977, the designer: "kind of relic is effect x stars yes"). It can group the relics' collection; the Museum's bonus no longer reads it.
@@ -1254,3 +1254,15 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 - **How full each is at Lv 21 in normal play** (Claude's estimate, one quest a week for 366 weeks): Zoo 100%, Port 91%, Library 83%, Colosseum 77%, Tournament Grounds 52 to 70%, Armory about 35%, Museum 15%, Salon about 10%; the Guild Hall waits for the new epithets. The Garden was about 90% on this week's goods; counting goods ever produced can only be higher.
 - **Screens:** the collections' menus have no concept art yet, and the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
 - **The curios have a collection after all** (point 2977, the designer: "have museum unlock curio bestiary and lbirary unlock events bestiary. actually sure just make museum bonus scale with curio completion why not"; this replaces point 2976's no). Goods and buildings came in with point 2979.
+
+## FT-150 — v6: the first epithet of each kind fires an event, and an epithet gained is news
+
+**Status:** to do, v6 · **Reported:** 2026-12-27 (D-1103 point 2989)
+
+The designer, verbatim: "the first time you get an epithet of a kind an event should fire too. (todo)" / "and that epithet gaining should be a news"
+
+- **The event:** the first time in a playthrough that anyone earns an epithet of a kind, an event fires, with its picture and story. It is the same moment the kind starts to count for the Guild Hall's bonus (FT-149).
+- **The news:** the epithet is in the week's newspaper. Point 2005 already asks for small news "per type of epithet or several variations"; that covers the later ones of a kind too *(Claude's reading)*.
+- **After the new epithets are designed:** the list of kinds sets how many events are written and drawn. Point 2005 has the news' variations.
+- **A changed ruling:** an epithet was taken off the events' triggers before ([events.md](design/events.md), "Removed from the triggers"); it comes back for the first of a kind only.
+- **To settle:** whether the event gives anything or only celebrates.
