@@ -27,13 +27,13 @@ def floor(r):   # an open gate: the way through stays free; both halves: whose f
 def text(r, t):   # about 200 words: every requirement once, no reasons, nothing about where the small things go (pt 2984)
     big = r['big'].split('; '); *th, z = r['things'].split(', ') if r['things'] != 'none' else ['']; say = r.get('say') or 'What stands out: '+' and '.join(big)+'.'
     full = f"The room is full of things that belong there; {', '.join(th)+' and '+z if th else z} are only a few of them." if z else 'Nothing else is in the room.'
-    return f"""Background art for a medieval fantasy game: {r['name']}, a room in {FORT[t]}, with nobody in it. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. Seen straight on, as if the front wall were taken away.
+    return f"""Background art for a medieval fantasy game: {r['name']}, a room in {FORT[t]}, {'its front half empty of people' if r.get('folk') else 'with nobody in it'}. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. Seen straight on, as if the front wall were taken away.
 
 {r['space'][0].upper()+r['space'][1:]}.
 
 The focal point: {r.get('focal') or say} The eye goes to it first: its colors are strong and it is clear even in a tiny picture. Everything else is quieter.
 
-{r.get('second', '')}{full} {'' if r['walls'] == 'none' else f'The walls: {r["walls"]}. '}The mood: {r['mood']}.
+{r.get('second', '')}{full} {r['folk']+' ' if r.get('folk') else ''}{'' if r['walls'] == 'none' else f'The walls: {r["walls"]}. '}The mood: {r['mood']}.
 
 {' '.join(x for x in (behind(r), doors(r), SIDES if r.get('open') not in ('gate', 'sea') and not str(r.get('fk', '')).startswith('bars') else '') if x)} It is only one floor, with no way up or down to another, clearly lit{'' if o_wall(r) and not r.get('below') else ', no ceiling, roof or beams in view'}.
 
@@ -55,7 +55,7 @@ def behind(r):
     if o == 'land': return f'Only what lies behind is outdoors. The front, where the figures stand, is indoors: a room with its own floor, its back wide open. Behind it paint its own ground and what grows or stands there, about as far up as in the attached picture; the sky and all the land beyond are {m}.'
     if o == 'deep': return 'It lies deep underground, lit by lamps and fires. No back wall: behind the figures, past the back edge of the floor, the depth is wide open, and its far rock side is small, pale and far away.'
     if o == 'sea': return 'No back wall: the sea and the sky beyond are painted, bright and beautiful.'
-    deep = 'The room is very deep: its floor runs a long way back.' if o == 'far' else 'The room is only a little deeper than usual: a few steps more of open floor, then its back wall, still big and close.' if o == 'more' else ''   # two depths (pt POINT): far, the long view, for the great hall, one library and the mines; more, a normal room stretched a bit
+    deep = 'The room is very deep: its floor runs a long way back.' if o == 'far' else 'The room is only a little deeper than usual: a few steps more of open floor, then its back wall, still big and close.' if o == 'more' else ''   # two depths (pt 3068): far, the long view, for the great hall, one library and the mines; more, a normal room stretched a bit
     if r.get('below'): return (deep+' It lies deep underground, lit by lamps and fires: no windows, no daylight. The '+('rock' if re.search('rock|earth|clay|crystal|cave|cavern|grotto', r['walls']+r['space']) else 'wall')+' runs up past the top edge.').strip()
     return (deep+' The top edge cuts across the back wall, below any ceiling or beams.'+(f' Whatever shows through a window is {m}.' if o == 'glass' or r.get('win') else '' if o == 'far' else ' No windows.')).strip()
 def backdrop(im, r):   # the picture fed: plain grey for a room with a back wall; for an open room the opening itself, so that nothing stands behind the people
