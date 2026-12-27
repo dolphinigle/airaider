@@ -27,4 +27,11 @@ if __name__ == '__main__':
     if sys.argv[1] == 'webp':
         os.makedirs(O, exist_ok=True)
         with ProcessPoolExecutor(3) as ex: print(sum(ex.map(webp, [i for i in set1.J() if set1.has(i)], chunksize=8)), 'made')
+    elif sys.argv[1] == 'sample':   # sample SEED [ids to show as drawn again ..]: 24 of the whole table by chance -> sample2.json, the named ones -> sample3.json
+        import random; N = {i: (q, n) for q in set1.PK for i, n in {**set1.first(q), **set1.rest(q)}.items()}; r = random.Random(int(sys.argv[2])); I = sorted(N); os.makedirs(O, exist_ok=True)
+        def row(i):
+            q, n = N[i]; L = set1.LOC[q]; A = runpy.run_path(f'{H}/art/{L}.py'); w = (v if isinstance(v := A['R'][n], str) else v[0]) if '-r' in i else ' '.join(f'{x}: {A["C"][x][0]}' for x in n.split(' + ')); webp(i)
+            return [yaml.safe_load(open(f'{H}/final/{L}.yaml'))['location'], n.replace(' + ', ' and '), w, 'data:image/webp;base64,' + base64.b64encode(open(f'{O}/{i}.webp', 'rb').read()).decode()]
+        P = r.sample([i for i in I if '-r' in i], 12) + r.sample([i for i in I if '-c' in i], 8) + r.sample([i for i in I if '-w' in i], 4); print(*P)
+        json.dump([row(i) for i in P], open(H + '/raw/round3/sample2.json', 'w'), ensure_ascii=False); json.dump([row(i) for i in sorted(sys.argv[3:], key=lambda i: ('-r' not in i, '-w' in i))], open(H + '/raw/round3/sample3.json', 'w'), ensure_ascii=False)
     else: packs()

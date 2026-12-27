@@ -18,7 +18,7 @@ import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, presti
 import { AUTO_WHAT, ROOM_NODE, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, firstPrestigeText, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
 import { gatePrestige } from '../base/week';
-import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, autoNodeCost, baseSlots, goodsOf, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
+import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, autoNodeCost, baseSlots, goodsOf, buildCost, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
@@ -538,23 +538,18 @@ function makeTree(s: GameState, name: string): RTree {
 
   const gold: RNode[] = [];
   // D-0491, D-1018, D-1103 point 3056: every building with toggles has one gold-level node: +pct to its output a level, for gold (and at production past the free levels Prestige);
-  // a Prestige building's levels are capped a named step (goldLevelCap)
   if (hasGoldBranch(name)) {
     const v = goldLevelView(s).find(x => x.building === name), pct = Math.round(P.base.goldBranch.pct * 100);
-    const capNow = b ? goldLevelCap(name, b.tier) : goldLevelCap(name, 1);
-    const lr = effRaise(multWord(name), pct), line = `${raisesText([lr])} a level${capNow != null ? ` · up to Lv ${capNow} at ${stepName(name, Math.max(1, b?.tier ?? 1))}` : ''}`;
+    const lr = effRaise(multWord(name), pct), line = `${raisesText([lr])} a level · up to Lv ${P.base.goldBranch.cap}`;
     const n = base('goldlv', 'gold', 4, nm.gold ?? 'Gold levels', '🪙', { effect: { lever: 'eff', scope: 'building', amount: pct, unit: '%', cond: null, opens: [], raises: [lr] }, line });
-    n.repeat = true; n.max = capNow; n.cmd = { t: 'goldLevel', building: name };
+    n.repeat = true; n.max = P.base.goldBranch.cap; n.cmd = { t: 'goldLevel', building: name };
     if (!v) { n.cost = goldLevelCost(name, 0); n.chips = costView(s, n.cost); n.gate = 'after Build'; n.why = [`Build ${name} first`]; }
     else {
       n.copies = v.levels; n.cost = v.cost; n.chips = costView(s, v.cost);
       n.idle = (projectedState(s).base.output[name] ?? 0) <= EPS; // nobody works it this week: a level adds nothing yet
       if (!v.blocked) { n.state = 'ready'; n.choice = goldLevelId(name); }
-      else if (v.blocked === 'capped') {
-        const next = (b?.tier ?? 1) + 1;
-        if (next > 4) { n.state = 'owned'; n.cost = null; n.chips = []; }
-        else { n.gate = `after ${stepName(name, next)}`; n.why = [`${stepName(name, next)} first`]; }
-      } else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
+      else if (v.blocked === 'capped') { n.state = 'owned'; n.cost = null; n.chips = []; }
+      else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
       else { n.gate = gateText(name, v.blocked); n.why = [cap(n.gate.startsWith('after ') ? `${n.gate.slice(6)} first` : n.gate)]; } // the top step first (gold levels open at tier 4)
     }
     gold.push(n);

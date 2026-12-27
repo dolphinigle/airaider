@@ -1,6 +1,6 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light, its own sky). C: curio -> before, after, height beside a grown person
 R = {
-"Tall grass trail": "A narrow trail trampled through dry yellow grass that stands twice as high as a person. Seed heads, thistles and a lost cart wheel.",
+"Tall grass trail": "Deep in dry yellow grass that stands twice as high as a person: right behind the trampled trail it rises like a thick wall, with only a strip of sky above. Seed heads, thistles and a lost cart wheel.",
 "Row of stone warriors": "A low, bare hill with a row of old weathered stone warriors, a red cloth tied around every neck. Lichen, small heaps of stones and dry grass.",
 "Boar rope pens": "Huge round pens of thick ropes and painted wooden posts, with mountains of hay and trees rubbed smooth. Water troughs and heaps of turnips.",
 "Round tent camp": "Hundreds of round white and red felt tents on an open grassy plain, thin smoke rising from every roof. Carts, painted wooden doors and cooking pots.",

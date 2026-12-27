@@ -1,0 +1,5 @@
+// The Build layer's shelf for every family, from the accepted clickable version (folder 4's E-0685, read only) -> raw/dest/b-FAM.png
+import fs from 'fs';import path from 'path';import{fileURLToPath}from'url';const H=path.dirname(fileURLToPath(import.meta.url)),X=path.join(H,'..'),{chromium}=(await import('/home/irvan/airaider/1/v5/node_modules/playwright/index.mjs')),R='/mnt/work/airaider/4/experiments/',P=R+fs.readdirSync(R).find(d=>d.startsWith('E-0685-'))+'/mock/play/index.html'
+const b=await chromium.launch({args:['--allow-file-access-from-files'],executablePath:'/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell'}),p=await b.newPage({viewport:{width:1920,height:1180}});p.on('pageerror',e=>console.log('ERR',e.message))
+await p.goto('file://'+P+'#2');await p.waitForTimeout(900)
+for(const f of process.argv.slice(2)){await p.evaluate(f=>{reset();show('layer',{fam:f});g.style.transform='none';g.style.left=0;document.getElementById('box').style.height='1080px'},f);await p.waitForTimeout(250);await(await p.$('#g')).screenshot({path:`${H}/raw/dest/b-${f}.png`});console.log(f)}await b.close()

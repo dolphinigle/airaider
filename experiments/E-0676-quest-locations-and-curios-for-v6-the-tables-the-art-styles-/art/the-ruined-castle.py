@@ -9,7 +9,7 @@ R = {
 "Castle orchard": "A walled garden of wild old apple trees, a broken stone tower looking over the wall. Red apples, leaning ladders, baskets and tall weeds.",
 "Knights' bedroom": ("A long stone room with a row of broken wooden beds, an old suit of armour tucked up under the blanket in every one. Shields over the beds, chests and candlesticks.", "a candle beside every bed"),
 "Ivy chapel": "A small stone chapel with tall empty windows full of ivy, the daylight shining green through the leaves. A mossy altar, broken benches and fallen roof beams.",
-"Tower top": "The flat top of a high round stone tower with broken battlements, far above hills and woods. A bent flagpole, a rusty signal basket and a trapdoor.",
+"Tower top": "The flat top of a high round stone tower: broken battlements bend around it in a half circle, and behind them only sky and the tips of far hills and woods deep below. A bent flagpole, a rusty signal basket and a trapdoor.",
 "Roofless great hall": "A huge stone hall without a roof, with two rows of pointed arches and a long stone table on a platform. Broken high-backed chairs and rags of old banners.",
 "Throne at the edge": "A stone throne room broken off in the middle, its throne at the very edge, the long royal carpet hanging down over the drop. Broken pillars, torn curtains and half a vault.",
 }

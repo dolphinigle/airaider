@@ -10,7 +10,7 @@ R = {
 "Red-hot cells": ("A round cave with an iron stove as big as a house, and cell doors glowing red-hot all around it. Fat stovepipes, coal heaps and shovels.", "the glowing stove and cell doors"),
 "Tunnel of spoons": ("A low crooked tunnel dug by hand through brown clay, hundreds of bent spoons stuck in its walls. Bed boards for props, buckets of earth and rag ropes.", "candle stumps on spoons"),
 "Chain bridge": ("A long iron bridge hanging on giant chains across the middle of a huge round pit, a red glow deep below it. Rock walls full of cell doors, and iron pillars.", "the red glow from below"),
-"Prison master's platform": ("A round iron platform hanging in the middle of a huge pit, with a gigantic black desk and walls of cell doors rising all around. Thick chains, key racks and iron horns.", "iron bowls of red fire"),
+"Prison master's platform": ("The inside of a huge dark round pit: its curved wall fills the whole picture up to the top edge, row above row of small cell doors lit by red fire. Before it stands a gigantic black desk between thick hanging chains. Key racks and iron horns.", "iron bowls of red fire"),
 "Frozen hell": ("A vast black lake frozen hard at the bottom of a pit, with giant chains, doors and horns stuck in walls of blue ice. Long icicles and frozen cages.", "a cold blue glow in the ice"),
 }
 C = {

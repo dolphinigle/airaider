@@ -1,7 +1,7 @@
 # art concepts (docs/design/tables.md "Writing an art concept"). R: room -> words, or (words, its own light). C: curio -> before, after, height beside a grown person (a number for the game, never in the prompt's sentence)
 R = {
 "Fort wall full of holes": "A high fort wall of old grey stone, bored through by giant ants with so many round tunnels that one can see right through it. Broken battlements and heaps of crumbled red earth.",
-"Dry moat": "A deep dry moat below an old grey stone fort. A wide ramp of red earth is built up to a round hole in the fort wall. Brambles, a broken drawbridge and rusty chains.",
+"Dry moat": "Down in a deep dry moat, between two steep stone banks. An old grey fort stands high above, and a wide ramp of red earth climbs to a round hole in its wall. Brambles, a broken drawbridge and rusty chains.",
 "Courtyard of anthills": "The courtyard of an old stone fort, with pointed red anthills standing higher than the roofs of its wooden stables. A stone well, a hay cart and racks of old spears.",
 "Leaf-filled stable": "An old brick stable with a row of wooden stalls, every one of them packed up to the roof with fresh green leaves. Hay forks, old saddles and iron feeding racks.",
 "Ham larder": ("A cool vaulted larder of pale stone, with hundreds of hams, sausages and round cheeses hanging from iron rails in perfectly straight rows. Barrels, clay jars and a heavy butcher's block.", "iron lanterns hanging between the hams"),

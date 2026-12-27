@@ -16,13 +16,13 @@ The goals' design is accepted ([goals.md](../../docs/design/goals.md)). Four scr
 
 ## Setup
 
-A clickable mock, 1920 x 1080: `mock/play/` (`game.js`, `style.css`, `index.html`), pictures and data by `python3 mock/assets.py` (icons E-0670, cards and faces from folder 4's E-0687, steps from E-0696 `paths.py`), one page by `python3 mock/pack.py`. `node look.mjs` (through the heavy lock) takes the pictures and lists what overlaps or sticks out; with no names it also opens all 51 paths and plays the first quest through. Page: https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv (slug `256e2994-c539-4cdd-8973-9126cd3ba05d`, version `1798368718-e9e2`).
+A clickable mock, 1920 x 1080: `mock/play/` (`game.js`, `style.css`, `index.html`), pictures and data by `python3 mock/assets.py` (icons E-0670, cards and faces from folder 4's E-0687, steps from E-0696 `paths.py`), the short step texts by `python3 mock/short.py` (after assets.py), one page by `python3 mock/pack.py`. `node look.mjs` (through the heavy lock) takes the pictures and lists what overlaps or sticks out; with no names it also opens all 51 paths and plays the first quest through. Page: https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv (slug `256e2994-c539-4cdd-8973-9126cd3ba05d`, version `1798369974-fac5`).
 
 **From Conan Exiles** (players on Funcom's forum; its wiki refused to load): they praise that it guides new players, and complain of steps that never say why they matter, of repeated steps and of steps that do not count. So the reason stands under the step that is next.
 
 ## Result
 
-Round 1, waiting for the designer. *All Claude's:*
+**Round 1 (answered, point 3069).** *All Claude's:*
 
 - **Every subject is explained in pictures first,** a row like "bread + Mess Hall → Morale → higher levels", then one or two sentences. On the card and in the menu.
 - **The fort:** one goal is open with its steps and the reason of the next one, the others are one line. Three looks: A see-through like the goods, B small papers, C only seals. "Show me" lights the place.
@@ -32,3 +32,12 @@ Round 1, waiting for the designer. *All Claude's:*
 - **Three explanations added** to "The first quest" in `game.js`, as its steps 1, 3 and 4 had none. Not in `paths.py` until the designer agrees.
 
 The planks, the two people, the week and what is done are examples. The woodcuts are accepted ones standing in.
+
+**Round 2, waiting for the designer (points 3069, 3070).** *All Claude's where the points do not say it:*
+
+- **The fort:** no panel. A one step, white with a black outline; B with the goal's name; C a line for each goal; D only half see-through seals; E seals with the words of one; F seals in a row over the words.
+- **One card** for every path, the same by itself, from the fort and from the menu: no text of its own. Points are the icon and the number.
+- **A green button on every step** leads to the right place. `mock/play/go.js` says where all 169 lead; the mock shows our accepted screens (`dest.mjs` made the Build shelves).
+- **A finished path** is a popup with a garland, celebrating people and falling paper (drawn on Codex, `prompts/celebrate.txt`).
+- **Four menus:** A all on one page, B a book, C a wall of pictures, D flags and a road. 15 new woodcuts, one a subject (`prompts/subjects2.txt`; the first try had people who read young).
+- **The steps' main text** went from 970 to 699 words (`mock/short.py`); the descriptions are the accepted ones. It goes into E-0696 `paths.py` only when the designer agrees. The three explanations added in round 1 are short ones here.

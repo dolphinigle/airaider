@@ -1307,7 +1307,7 @@ The designer, verbatim: "add a todo: concept art for bestiary and inventory"
 
 ## FT-153 — v6: a gold level costs a little Prestige
 
-**Status:** open, v6; built in v5 on the same day (points 3056, 3057: one gold level a building; five free of Prestige, then 10, 20, 30, ... a level): v6 takes the same rule and prices · **Reported:** 2026-12-27 (D-1103 point 3023)
+**Status:** open, v6; built in v5 on the same day (points 3056, 3057, 3061: one gold level a building, 30 at most; five free of Prestige, then 20, 40, 60, ... a level): v6 takes the same rule and prices · **Reported:** 2026-12-27 (D-1103 point 3023)
 
 The designer, verbatim: "the gold levels dont cost prestige? it should right like small amt of prestige, theyre late game prestige sinks?"
 

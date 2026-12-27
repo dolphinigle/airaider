@@ -447,16 +447,13 @@ export function goodsOf(name: string): string[] {
 
 /** D-1103 point 3056: a building with toggles has one endless gold level, +pct to its whole Effectiveness, production like the rest (no good has its own any more). */
 export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && hasEff(name) && treeOf(name).some(n => n.kind === 'toggle') && name !== P.inventory.building && name !== P.items.building && name !== MARKET; // D-1103 point 3025 (the designer: "gold levels should NOT be availble for all buildings without toggles"): the Inn, Captive Market, War Room, Contracts Office and Reliquary have none; point 1294: the Market has only its tier steps; D-0968: the Warehouse has no output for a gold level to raise; D-0978: nor the Arsenal
-/** The next gold level's cost (D-1103 point 3057, the designer: "for price put: 100, 200, 300, 400, 500, 1000 + 10 p, 2000 + 20p, 4000 + 30p, etc"):
+/** The next gold level's cost (D-1103 points 3057, 3061, the designer's: 200, 400, 600, 800, 1000, 2000 + 20 Prestige, 4000 + 40, 8000 + 60, ...; P.base.goldBranch.cap levels at most):
  *  gold by P.base.goldBranch.gold, then ×growth a level; at a gatherer or workshop (point 1635) each level past the free ones also holds
  *  Prestige, prestigeStep more a level. Never goods. */
 export function goldLevelCost(name: string, levels: number): Cost {
   const g = P.base.goldBranch, k = Math.max(0, levels), last = g.gold.length - 1;
   return { prestige: costsPrestige(name) ? g.prestigeStep * Math.max(0, k + 1 - g.free) : 0, gold: k <= last ? g.gold[k]! : Math.round(g.gold[last]! * Math.pow(g.growth, k - last)), wp: 0, materials: [], tier: g.fromTier };
 }
-/** The cap on a building's gold levels at its tier: a Prestige building P.base.goldBranch.prestigeCap a named step it stands at
- *  (Build the first; the brief's settled lean, so endless gold never buys endless Prestige, D-0453); null: no cap. */
-export const goldLevelCap = (name: string, tier: number): number | null => (isPrestigeBuilding(name) ? P.base.goldBranch.prestigeCap * Math.max(1, tier) : null);
 
 // ------------------------------------------------------------ research (prestige.md "The research tree")
 
