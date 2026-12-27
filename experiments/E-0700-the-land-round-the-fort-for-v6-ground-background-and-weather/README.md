@@ -114,7 +114,7 @@ Page: tab "The Taiga, moving" (`taiga.js`, made from `sky.js`). Codex, 2172 x 72
 - **Checked:** `shots.mjs` with TG=1 (no file missing, 60 frames a second), `seetaiga.py` (Haiku, 10 stills: no gap or end at the far left and right, water believed in clear weather, rain and night).
 - **Weak:** the near land is soft when zoomed in (low resolution); fog is thin over near trees; the mirror image is too crisp in rain; winter, spring and autumn not drawn.
 
-### Round 12: the road's size as a number (point 3111). Waiting for the designer
+### Round 12: the road's size as a number (point 3111). Good (point 3113)
 
 The road had been painted 180 to 240 units wide at the front against a Gate's opening of about 80: the blending call of round 10 widened it and nothing measured it. Now `roadsize.py`:
 1. **The course is a table** (`T`): middle and width by height; 44 at the Gate's floor (half the opening), 22 at 54 units farther up.
