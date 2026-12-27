@@ -25,6 +25,8 @@ def shape(m, s, eps, least=60):
         if len(p) < 8 or abs(np.sum(p[:-1, 0] * p[1:, 1] - p[1:, 0] * p[:-1, 1])) / 2 < least: continue
         h = len(p) // 2; t = np.vstack([thin(p[:h + 1], eps)[:-1], thin(p[h:], eps)]) + [x0 - 6 + .5, y0 - 6 + .5]; o += 'M' + 'L'.join(f'{x:.0f} {y:.0f}' for x, y in t[:-1]) + 'Z'
     return o
+def calm(m, r=4):   # no thin spikes on a place's ground
+    y, x = np.nonzero(m); s = (slice(max(0, y.min() - 9), y.max() + 10), slice(max(0, x.min() - 9), x.max() + 10)); q = np.pad(m[s], 9); q = nd.distance_transform_edt(~(nd.distance_transform_edt(q) > r)) < r; o = np.zeros_like(m); o[s] = q[9:-9, 9:-9]; return o if o.sum() > .7 * m.sum() else m
 own, area, ids, sea = z['own'], z['area'], z['ids'], z['sea']; land = area >= 0; MARK = set(map(int, M['box'])); T = {p['n']: p for p in DES['places']}
 L = json.load(open(glob.glob('../E-0676*/locations.json')[0])); names = [L[i]['name'] for i in range(360)]; DP = {i: DES['places'][i] for i in range(360)}; assert all(DP[i]['n'] == names[i] for i in range(360))
 SHORT = dict(FL.MARK) | {166: 'Slave market', 167: 'Prison castle'}
@@ -34,5 +36,5 @@ for i, k in enumerate(KEYS):
     g, n = nd.label(m); c = np.bincount(g.ravel()); c[0] = 0; core = g == c.argmax(); d = nd.distance_transform_edt(core); ys, xs = np.nonzero(m & (nd.distance_transform_edt(~core) < 60)); q = DES['kings'][k]; yy, xx = np.nonzero(d > .8 * d.max()); K[k] = dict(n=q['n'], c=q['c'], p=shape(m, 3, .9), x=round(float(xx.mean())), y=round(float(yy.mean())), b=[int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())])
 def bonus(b): return f'{BON[b][0]} +10%, {BON[b][1]} −10%' if b in BON else 'no bonus'
 LA = [dict(k=l['owner'], n=DES['lands'][i]['n'], b=BN[l['biome']], o=bonus(l['biome']), c=int(l['key'] in CITY), p=shape(area == i, 3 if l['key'] in CITY else 2, .8, 300)) if (area == i).any() else None for i, l in enumerate(LANDS)]
-P = [dict(n=names[i], s=SHORT.get(i) or re.sub('^The ', '', names[i]), d=DP[i]['d'], m=int(i in MARK), k=M['king'][str(i)], l=LK.index(M['land'][str(i)]) if str(i) in M['land'] else -1, x=round(M['spots'][str(i)][0] * 10), y=round(M['spots'][str(i)][1] * 10), h=round((M['box'][str(i)][3] - M['box'][str(i)][1]) * 5) if str(i) in M['box'] else 0, p=shape(ids == i + 1, 1.6, .7, 20)) for i in range(360)]
+P = [dict(n=names[i], s=SHORT.get(i) or re.sub('^The ', '', names[i]), d=DP[i]['d'], m=int(i in MARK), k=M['king'][str(i)], l=LK.index(M['land'][str(i)]) if str(i) in M['land'] else -1, x=round(M['spots'][str(i)][0] * 10), y=round(M['spots'][str(i)][1] * 10), h=round((M['box'][str(i)][3] - M['box'][str(i)][1]) * 5) if str(i) in M['box'] else 0, p=shape(calm(ids == i + 1), 1.6, .7, 20)) for i in range(360)]
 json.dump(dict(k=K, l=LA, p=P), open('raw/plan/demo.json', 'w'), ensure_ascii=False, separators=(',', ':')); import os; print(os.path.getsize('raw/plan/demo.json') >> 10, 'KB; no shape', [p['n'] for p in P if not p['p']]); print({k: (v['n'], v['c'], v['b']) for k, v in K.items()}); print([l['n'] for l in LA if l and l['c']])
