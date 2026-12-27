@@ -1107,7 +1107,7 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **Every step TEACHES something the player needs to play** (point 3010); opening a screen, like the Bestiary, is never a step.
 - **Every family has a trigger that unlocks it** (point 3007): Quests from the start, Side quests after the first quest; the others in E-0696 `paths.py` (*Claude's*).
 - **All families accepted** (point 3058). Open: the menu's name (Ambitions, Deeds, Paths, Milestones); whether v6's event for a new Envoy's Office still gives 10 favor, which would finish "Reach 10 favor" by itself.
-- Concept art to do: the up to five active goals at the top right, a card that comes up, the menu, a finished path.
+- **Next (point 3059):** concept art of how the goals are presented and how the active ones show in game: the up to five active goals at the top right, a card that comes up, the menu, a finished path.
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 
