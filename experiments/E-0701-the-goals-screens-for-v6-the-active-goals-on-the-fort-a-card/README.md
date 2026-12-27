@@ -2,10 +2,10 @@
 id: E-0701
 title: "The goals' screens for v6: the active goals on the fort, a card that opens by itself, the menu, a finished path"
 date: 2026-12-27
-status: running
+status: done
 type: lab
 question: How do the active goals, a card that opens by itself, the menu and a finished path look, so that they teach gently?
-verdict:                  # one line, filled in when done: the answer
+verdict: works: four painted screens, a drawing for each of 51 goals and a star for the points, accepted as final concept art (pt 3090)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -60,7 +60,7 @@ The planks, the two people, the week and what is done are examples. The woodcuts
 
 **Round 6 (accepted, point 3088; point 3085): their texts, card by card.** 36 of 51 cards still have a description. Two new steps (171 in all), also in `paths.py` and goals.md. *Claude's:* the texts of "A name for yourself" and "Loved by all nine" went too, for the same reason; "Assign a worker to…" everywhere for "Put somebody to work in…"; "the Items menu" for the inventory menu, as v6 calls it.
 
-**Round 7, waiting for the designer (point 3088): the paintings.** The words are accepted and stand in E-0696 `paths.py`; `mock/short.py` only hands them to the mock.
+**Round 7 (accepted, point 3090; point 3088): the paintings.** In `docs/img/concept-art/screens/goals-1..5-*.jpg` and `docs/img/concept-art/goals/`; notes for the implementor in [concept-art.md](../../docs/design/concept-art.md). The words are accepted and stand in E-0696 `paths.py`; `mock/short.py` only hands them to the mock.
 
 - **Four screens painted whole** from the mock's plans (`plan.mjs` -> `raw/plan/`, `prompts/page-*.txt`, Codex, 1672 x 941, $0): `raw/pics/menu-final.png`, `fort-final.png`, `page-card.png`, `page-done2.png`. `merge.py` lays the fort's goals into the accepted fort, and one new drawing into the menu.
 - **Every goal its own drawing:** the 15 subjects' for the first goal of each, 36 new (`goal-pictures.py`, sheets `goals-1` to `-3`; `goals-4`: e3, f5 again; `goals-5`: c2 again). The round seals on the fort keep the subject's icon (*Claude's*).
