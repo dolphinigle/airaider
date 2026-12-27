@@ -2,10 +2,10 @@
 id: E-0699
 title: Quest moments for v6: a merc goes down, a failed check, quest complete
 date: 2026-12-27
-status: running
+status: done
 type: lab
 question: What does the mid-quest screen show when a merc goes down, a check fails, and the quest is won?
-verdict:
+verdict: works: four painted screens accepted as final concept art (pt 3045), each an edit of an accepted picture
 decisions: []
 commit:
 ---
@@ -31,4 +31,6 @@ What v5 does (`Run.tsx`, `beats.ts`): at 0 HP a merc is out of the fight, takes 
 
 [Quest moments](https://claude.ai/artifact/85rTvtJzfbNP68pqHu8ZdW), four tabs. Shown: `down-2` (1 had a fourth skeleton), `fail-2` (1 had no gold line), `trap-2` (1: clothes torn at the bust, no Weak and Resists tabs), `complete-2` (1 had lost the kills and damage). Haiku: every word and number right, limbs whole, all adults, no crosses. Off: Tamsin's slip touches the tip of Hesk's axe.
 
-Waiting on the designer.
+## Verdict
+
+Accepted (pt 3045): "all ok. savena dn record". Saved as `docs/img/concept-art/screens/midquest-8..11-*.jpg`, notes for v6 in [concept-art.md](../../docs/design/concept-art.md) section 5.

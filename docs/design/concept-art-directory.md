@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 49 | 16 | 82 | 8 | 8 | 13 | 176 |
+| 46 | 16 | 85 | 8 | 8 | 13 | 176 |
 
 ## Starting the game
 
@@ -124,9 +124,9 @@
 | Done | A merc speaks | Bubble over the head | `screens/midquest-7-merc-speaks.jpg` |  |  |
 | Done | A find | The prize rises and flies to the strip | `loot/found-on-a-quest.jpg` |  | stage/beats.ts:50 |
 | **To do** | An enemy's card | Press an enemy: level, HP, attack, weaknesses, mods |  |  | RunFoe.tsx:62 |
-| **To do** | A merc goes down | The fall, the card in the strip, the injury |  | KEY: one storyboard for the quest moments (pt 2879) | Run.tsx:504 |
-| **To do** | A check fails | A trap goes off, a prize is lost, somebody is hurt |  | KEY: one storyboard for the quest moments (pt 2879) | Run.tsx:113, 520 |
-| **To do** | How it ends | "Quest complete" over the last scene |  | A lost quest's end needs no picture (pt 2389). KEY: one storyboard for the quest moments (pt 2879) | Run.tsx:366 |
+| Done | A merc goes down | The fall, the card in the strip, the injury | `screens/midquest-8-merc-goes-down.jpg` | Accepted (pt 3045, E-0699) | Run.tsx:504 |
+| Done | A check fails | The prize is lost; somebody is hurt | `screens/midquest-9-check-fails-prize-lost.jpg`, `screens/midquest-10-check-fails-injury.jpg` | Accepted (pt 3045, E-0699) | Run.tsx:113, 520 |
+| Done | How it ends | "Quest Complete" over the last scene | `screens/midquest-11-quest-complete.jpg` | Accepted (pt 3045, E-0699). A lost quest's end needs no picture (pt 2389) | Run.tsx:366 |
 | **To do** | Quest log | Everything that happened, line by line |  |  | Run.tsx:540 |
 | **Part done** | Walking between places | The squad on the way, talking | `quest/robbers-woods/robbers-woods-8-after-the-fight.jpg` | Drawn standing, not walking with the interface | stage.ts:263 |
 | Done | A raid on the fort | The fight in one of its rooms | `quest/fort/fort-raid-smithy.jpg` |  | hold/art.ts:38 |
