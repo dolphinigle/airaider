@@ -1,28 +1,36 @@
-"""prompt.py <name>: the painter's text from areas.py and the finished plan -> prompts/<name>.txt"""
+"""prompt.py <name>: the painter's text for the whole map (round 7), from whole.py and the plan -> prompts/<name>.txt. Round 2's: round2/prompt.py."""
 import json, sys
-from areas import *
-w = json.load(open('raw/plan/world.json'))
-def where(x, y): return ('top ' if y < 30 else 'middle ' if y < 60 else 'bottom ') + ('left' if x < 53 else 'centre' if x < 107 else 'right')
-CITY = dict(tribes='LODGE VILLAGE', jarldom='NORDIC TOWN', woods='TREE CITY', kingdom='CASTLE CITY', throne='LAVA FORTRESS', empire='JAPANESE CASTLE CITY', horde='WAR CAMP', isles='HARBOUR CITY', bazaar='OASIS CITY')
-rows = {}
-for p, (t, d) in MARKS.items(): rows.setdefault(where(*w['spots'][str(p)]), []).append(f'{t}: {d}')
-marks = '\n'.join(f'- {k}: ' + '; '.join(rows[k]) + '.' for k in sorted(rows, key=lambda k: (['top', 'middle', 'bottom'].index(k.split()[0]), ['left', 'centre', 'right'].index(k.split()[1]))))
-cities = '; '.join(f'{CITY[k]}: {h[4].split(": ")[-1]}' for k, h in HOMES.items())
-open(f'prompts/{sys.argv[1]}.txt', 'w').write(f"""Draw one complete fantasy world map as a colour woodcut, 16:9 landscape, 1672 x 941 pixels, filling the picture edge to edge. It is the world of a finished, beautiful fantasy game: an illustrated map whose {len(MARKS)} famous landmarks are each known at first glance.
+from whole import *
+w = json.load(open('raw/plan/world.json')); mid = json.load(open('raw/plan/mid.json'))
+KN = dict(tribes='TOP LEFT, a cold northern forest', jarldom='TOP CENTRE, snow and grey dead fields', woods='TOP RIGHT, enchanted forests', kingdom='MIDDLE LEFT, green knightly country', throne='CENTRE, high peaks and burning rock', empire='MIDDLE RIGHT, misty eastern country', horde='BOTTOM LEFT, swamp and dry grass', isles='BOTTOM CENTRE, jungle, palm beaches and islands', bazaar='BOTTOM RIGHT, canyons and desert')
+own = {l['key']: l['owner'] for l in LANDS}; out = []
+for k, t in KN.items():
+    c = [f'{TOWN[q][0]}: {TOWN[q][1]}' for q in TOWN if own[q] == k]; m = [f'{PICK[p][0]}: {PICK[p][1]}' for p in PICK if OWN[p] == k]
+    out.append(f'{t}.\n  Cities: {"; ".join(c) or "none"}.\n  Landmarks: {"; ".join(m)}.')
+ground = '\n'.join(f'- {n[0].upper() + n[1:]}: {what}.' for _, n, what, _ in GROUND)
+open(f'prompts/{sys.argv[1]}.txt', 'w').write(f"""RESULT
+One complete fantasy world map as a colour woodcut, 16:9 landscape, 1672 x 941 pixels, filling the picture edge to edge: the world of a finished, beautiful fantasy game, rich and full of small detail, where every city and landmark is known at first glance.
 
-THE LANDMARKS ARE THE POINT OF THIS MAP. On the plan each has a cream disc with its name in it. Draw each landmark in place of its disc, as LARGE as its disc or a little larger, as one bold, simple shape seen from the side like a chess piece standing on the map: a strong black outline, a few flat colours, clear against quiet ground. A person who sees only its outline must know what it is. Never swap one for a plain castle, tower or village. All {len(MARKS)} of them:
-{marks}
+FIRST PICTURE: THE PLAN
+Keep its coast, islands, lands, lakes, rivers and rows of peaks in the same place, shape and size. Its flat colours say what the ground is:
+{ground}
+- Dark blue: open sea. Light blue: lakes and rivers. Grey triangles: rows of mountains.
+Neighbouring lands flow into each other like real country, yet each is told apart at a glance by its colour and pattern.
 
-THE NINE CITIES are the red circles, each a little larger than a landmark: {cities}.
+THE {len(TOWN)} CITIES
+On the plan each is a patch of small roofs with a red name. Draw each as a whole city filling its patch: dozens of tiny houses packed close, all in that city's own colour, with one larger building in the middle.
 
-FIRST PICTURE: the plan. Keep its coast, its lands, lakes, rivers and islands in the same place, shape and size. Its colours mean:
-- white: snow and ice. Slate green-blue: snowy pine forest. Grey: high rocky mountains. Brown: rolling green-brown hills. Pale yellow-green: farmland and open plains. Green: deep forest. Light green: river meadows.
-- Dark red: black volcanic rock and lava. Orange: sand desert. Dark yellow: dry savanna grass. Olive: swamp. Very dark green: jungle. Pale sand: beaches and sea cliffs. Dark blue: open sea. Light blue: lakes and rivers.
+THE {len(PICK)} LANDMARKS
+On the plan each is a cream disc with its name. Draw the landmark in place of its disc, as large as the disc or a little larger: one bold simple shape seen from the side, strong black outline, few flat colours, known by its outline alone. Its own ground shows round it. The two lists, by part of the map:
+""" + '\n'.join(out) + """
 
-SECOND PICTURE: the style, from this same game. Take from it only how the map is cut and printed: bold carved black lines of changing width, hatching cut with a gouge, a few flat matte inks (deep blue, forest green, ochre, brick red, cream) a little off register, warm paper showing through. No smooth painting, no gradients, no glow, no photo. Do not copy its layout, its panels, its people or its words.
+SECOND PICTURE: THE STYLE
+From this same game. Take only how it is cut and printed: bold carved black lines of changing width, gouged hatching, flat matte inks (deep blue, forest green, ochre, brick red, cream) a little off register, warm paper showing through. Leave its layout, panels, people and words behind.
 
-THE GROUND between the landmarks is quiet and small in scale: forests are carpets of tiny trees, mountains rows of small peaks, fields, dunes and grass only a few strokes. No other buildings, no extra towns, ruins, castles or towers. The lands are told apart at a glance by their colour and pattern.
+THE GROUND BETWEEN
+Small in scale: carpets of tiny trees, rows of small peaks, fields, dunes, waves. Outside the cities and landmarks there are only a few tiny cottages.
 
-The finished map has NO words, letters, numbers, labels, discs, circles, border lines, grid, compass, scroll, frame or panels: only the land, the sea, the nine cities and the {len(MARKS)} landmarks.
+NOT IN THE PICTURE
+Words, letters, numbers, labels, discs, border lines, grid, compass, scroll, frame, panels.
 """)
-print(marks)
+t = open(f'prompts/{sys.argv[1]}.txt').read(); print(t); print(len(t.split()), 'words')
