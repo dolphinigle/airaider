@@ -4,7 +4,7 @@ HEX = {'brown field stones': '#8a6b4c', 'neat grey stone': '#8d9399', 'rough log
 def hexof(w): w = w.lower(); K = [(w.index(k), -len(k), k) for k in HEX if k in w]; return HEX[min(K)[2]] if K else None
 SMITHY = [[('A round clay furnace glows on the right, standing free on the floor', 'R')], [('A great stone forge heaped with glowing coal stands in the very middle, under a wide iron hood', 'M')], [('A tall furnace pours white-hot steel on the left', 'L'), ('A giant geared hammer stands at the back on the right', 'BR')], [("A great forge of magic fire, carved like a lion's open mouth, stands against the middle of the back wall", 'B'), ('A great geared machine stands at the back on the right', 'BR')]]   # table.txt's four, in the page's words
 MADE = {l.split(' | ')[0]: {int(x[1]): x[4:] for x in l.strip().split(' | ')[1:]} for l in open(W.H + '/made.txt') if ' | ' in l}   # what the building makes, by tier
-WAS = '07ed2f0e5'   # the rows before round 31: what changed since is marked, with the old words
+WAS = '8922c6d28'   # the rows before round 38: what changed since is marked, with the old words
 def line(r): return f"{r['space'][0].upper()+r['space'][1:]}. {'. '.join(x for x, _ in r['big'])}. Walls: {r['walls']}. Also: {', '.join(r['things']) or 'nothing else'}."
 def before(o, r): return line(o) if o and line(o) != line(r) else ''
 def demo20(out):   # the twenty rooms drawn after round 27: raw/demo20.names, the first ten changed rows, the last ten not
