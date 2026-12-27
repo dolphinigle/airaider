@@ -6221,11 +6221,13 @@ Next: the remaining concept art (concept-art.md section 7).
 3129. **The world map's design is good; next its concept art, the whole map in one Codex picture first (2026-12-27, the designer, on E-0704).** Verbatim: "ok looks good i think. ready for /compact. then lets get the concept art first from this, using one codex call first." The design: 9 kingdoms, 43 regions (14 of them great cities), 360 places (223 landmarks, 112 part of their land, 25 part of a city), the nine headquarters among the landmarks.
 
 3131. **A country's layers come from one whole picture, attached to three calls (2026-12-27, the designer, on E-0700 round 18).** "still not as good. ok fine i give up, maybe we should still give them the images for those" / "i think for conssitency, for the front also give htem" / "so first, i want you on codex draw the taiga again, the ENTIRE thing, including the road" / "then, three separate calls to get the front, mid, and back yea?" This replaces point 3116 (blocks and no picture).
-3134. **The world map is tried in three styles (2026-12-27, the designer; E-0704 round 8).** The colour woodcut beside the sprite style and the event style, same plan; the style of point 2941 is open again until they choose. Verbatim: "ok try three styles, this, sprite style, and event style"
-
 
 3132. **The whole picture is painted from scratch, with only the accepted fort picture attached, never our layers (2026-12-27, the designer, on E-0700 round 19).** "no dont atach layers at all wtf... just attach the diorama or something. let it draw from scratch"
 
 3133. **The whole Taiga is version B, and it is split into three layers on Codex (2026-12-27, the designer, on E-0700 round 20).** "yes much better. do B. go"
 
+3134. **The world map is tried in three styles (2026-12-27, the designer; E-0704 round 8).** The colour woodcut beside the sprite style and the event style, same plan; the style of point 2941 is open again until they choose. Verbatim: "ok try three styles, this, sprite style, and event style"
+
 3135. **The Taiga split from one picture looks right; the water is left to Godot (2026-12-27, the designer, on E-0700 round 21).** "yes good. the water isnt but thats godot thing yea?" / "ok tell me the plan and how many aclals"
+
+3136. **Upper tier 2 is accepted; tier 2 below ground is to be drawn (2026-12-27, the designer, on E-0691 rounds 42 and 43).** "yup all good now" / "go create the underground". All 48 are drawn and wait for their look. *Claude's choice:* thirteen rows got another main thing first, so that no two tiers of a building share one (point 3128).
