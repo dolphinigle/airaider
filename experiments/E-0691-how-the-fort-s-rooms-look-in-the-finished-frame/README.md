@@ -324,7 +324,7 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 
 ### Round 50: the other 77 rooms of tier 4 (point 3200)
 
-- **77 drawn, 15 of them again before showing.** Faults: couches or a platform where people stand (Salon, Mage Tower, Bathhouse), sun rays, a starry ceiling or a hole in the roof below ground (Zoo, Salon, Colosseum, Prison), a chained dog (both Discipline Yards), modern taps (Prison), gym weights (Training Pit), ribboned gift boxes (Embassy, and then a missing ninth banner), a table without seats (Thrall Mess).
+- **77 drawn, 13 of them again before showing (16 drawings).** Faults: couches or a platform where people stand (Salon, Mage Tower, Bathhouse), sun rays, a starry ceiling or a hole in the roof below ground (Zoo, Salon, Colosseum, Prison), a chained dog (both Discipline Yards), modern taps (Prison), gym weights (Training Pit), ribboned gift boxes (Embassy, and then a missing ninth banner), a table without seats (Thrall Mess).
 - **Most came from the old small things** (E-0648's `rooms.txt`: "a chained guard dog", "bronze taps", "reclining chairs"): a row's own `things:` replaces them.
 - **Below ground, one more question a room:** does anything read as a window, sky or daylight? The Mess Hall below (older, accepted) has a glow far out over its lake.
 - `demo_row.py` cuts the land in only where a room has an opening: it had cut holes into a purple curtain and pink crystals. **The game's own cut-out must do the same.**
