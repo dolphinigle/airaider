@@ -20,4 +20,21 @@ def wood(f, w, thin=0):
 for k, f, s in (('w-road', X('0690') + 'raw/pics/goth-road.png', 900), ('w-gate', X('0690') + 'raw/pics/goth-gate.png', 900), ('w-dog', X('0690') + 'raw/pics/goth-dog.png', 900), ('w-tavern', X('0669') + 'raw/pics/tavern-three.png', 900), ('w-land', X('0669') + 'raw/pics/low-land.png', 1100), ('w-vine', X('0669') + 'raw/pics/thin-logs.png', 1000)): im = wood(f, s); put(k, im); print(k, im.size)
 sys.path.insert(0, X('0696')); import paths as G
 open('raw/page/data.js', 'w').write('const FAM=%s,\nP=%s;\n' % tuple(json.dumps(x, ensure_ascii=False) for x in ([[*f, G.UNLOCK[f[0]]] for f in G.FAM], [[p[0], p[1], p[2].split(), p[3], p[4], p[5], G.APPEAR.get(p[0], '')] for p in G.PATHS])))
-print(sum(not s[1] for p in G.PATHS for s in p[5]), 'steps without a word of explanation:', [(p[1], s[0]) for p in G.PATHS for s in p[5] if not s[1]]); print(len(os.listdir(O)), 'pictures', sum(os.path.getsize(O + f) for f in os.listdir(O)) >> 10, 'KB')
+0 and print(sum(not s[1] for p in G.PATHS for s in p[5]), 'steps without a word of explanation:', [(p[1], s[0]) for p in G.PATHS for s in p[5] if not s[1]]); print(len(os.listdir(O)), 'pictures', sum(os.path.getsize(O + f) for f in os.listdir(O)) >> 10, 'KB')
+# round 2: the fifteen subjects (raw/pics/subjects2.png, three rows of five), the celebration, the screens behind the buttons
+if os.path.exists('raw/pics/subjects2.png'):
+    from scipy import ndimage as nd
+    im = Image.open('raw/pics/subjects2.png').convert('RGB'); a = np.asarray(im).astype(int); ink = a.min(2) < 200; H, L = ink.shape; lab, n = nd.label(nd.binary_dilation(ink, iterations=2)); boxes = nd.find_objects(lab); cells = {}
+    for i, b in enumerate(boxes):
+        if (lab[b] == i + 1).sum() < 60: continue
+        cy, cx = (b[0].start + b[0].stop) / 2, (b[1].start + b[1].stop) / 2; k = min(2, int(cy / H * 3)) * 5 + min(4, int(cx / L * 5)); c = cells.get(k); cells[k] = [min(b[0].start, c[0]), min(b[1].start, c[1]), max(b[0].stop, c[2]), max(b[1].stop, c[3])] if c else [b[0].start, b[1].start, b[0].stop, b[1].stop]
+    print('subjects', im.size, len(cells))
+    for k, (y0, x0, y1, x1) in sorted(cells.items()): put('v-' + 'qspibwnemorxctf'[k], im.crop((x0, y0, x1, y1)), 92); print('qspibwnemorxctf'[k], x1 - x0, y1 - y0, end='; ')
+from scipy import ndimage as nd
+a = np.asarray(Image.open('raw/pics/celebrate.png').convert('RGB')); lab, n = nd.label(nd.binary_dilation(a.min(2) < 200, iterations=3)); B = nd.find_objects(lab)  # its three pieces, so the popup can have any size: the garland, the two at the left, the two at the right
+for k, t in (('c-top', lambda y, x: y.stop < 330), ('c-left', lambda y, x: y.start > 280 and x.stop < 492 and y.stop > 420), ('c-right', lambda y, x: y.start > 300 and x.start > 1050)):
+    g = [i + 1 for i, b in enumerate(B) if t(*b)]; m = np.isin(lab, g); r, c = np.where(m.any(1))[0], np.where(m.any(0))[0]; o = a.copy(); o[~m] = 255; put(k, Image.fromarray(o[r[0]:r[-1] + 1, c[0]:c[-1] + 1]), 92); print(k, c[-1] - c[0], r[-1] - r[0])
+os.makedirs('raw/page/d', exist_ok=True)
+D = {**{f'b-{f}': f'raw/dest/b-{f}.png' for f in 'morale industry prestige quests thralls others'.split()}, **{k: C + v + '.jpg' for k, v in dict(quest='screens/quest-3-early-board', squad='screens/quest-2-assignment', week='screens/end-week-1-busy', side='screens/quest-6-side-quest', prestige='prestige/menu-1', jobs='screens/jobs-1-main', farm='screens/building-1-farm', goods='screens/fort-2-goods-expanded', toggles='screens/toggles-layer-1', morale='screens/mood-1-morale', terror='screens/mood-2-terror', market='screens/market-1-short', fortune='opening/fortune', stays='opening/stays-1-recruit', captives='opening/stays-2-captive', unit='merc/unit-page-2-merc-with-everything', relics='opening/relics', store='screens/building-5-warehouse', embassy='screens/building-13-embassy', warroom='screens/building-14-war-room', arsenal='screens/building-19-arsenal', infirmary='screens/building-17-infirmary', gate='screens/building-15-gate', control='screens/building-11-torture-chamber', training='screens/building-16-training-hall', obey='screens/building-6-obedience-classroom', yard='screens/building-12-training-pit-captive').items()}}
+for k, f in D.items(): im = Image.open(f).convert('RGB'); im.resize((1440, round(1440 * im.height / im.width)), Image.LANCZOS).save(f'raw/page/d/{k}.webp', quality=62, method=6)
+print(len(D), 'screens behind the buttons', sum(os.path.getsize('raw/page/d/' + f) for f in os.listdir('raw/page/d')) >> 10, 'KB')
