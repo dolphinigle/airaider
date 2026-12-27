@@ -17,7 +17,7 @@
 // No result card after each fight (point 186): the full stats show once, on the reward screen.
 
 import { seasonAt } from '../../engine/calendar';
-import { setVictoryMusic } from '../audio/music';
+import { raidPlace, setVictoryMusic } from '../audio/music';
 import { Fragment, memo, useEffect, useRef, useState, type CSSProperties, type MouseEvent as ClickEvent } from 'react';
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
@@ -362,7 +362,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
         case 'sound': stageSound({ name: u.name, kind: 'once', ...(u.volume != null ? { volume: u.volume } : {}), ...(u.rate != null ? { rate: u.rate } : {}) }); break;
         case 'cry': speakAs(u.seed, u.sex, u.voice ?? 'attack'); break;
         case 'fight': c.fighting = u.on; setFighting(u.on); break;
-        case 'victory': if (run0) setVictoryMusic(run0.quest.id, seasonAt(live.current, live.current.week).name.toLowerCase(), atHome(run0.quest) ? 'stronghold' : questLocation(run0.quest).dir); break;
+        case 'victory': if (run0) setVictoryMusic(run0.quest.id, seasonAt(live.current, live.current.week).name.toLowerCase(), atHome(run0.quest) ? raidPlace(run0.quest.foeType) : questLocation(run0.quest).dir); break;
         case 'end': setBanner(u.result === 'win' ? 'Quest complete' : u.result === 'retreat' ? 'The squad pulls back' : u.result === 'wipe' ? 'Wiped out' : 'Quest failed'); break;
       }
     };

@@ -50,6 +50,7 @@ func run() -> void:
     works.append_array(all.victory)
     for pair in all.quest:
         works.append_array([pair.exploration, pair.battle])
+    works.append_array(all.get("raid", {}).values())
     for track in works:
         check(ResourceLoader.exists("res://music/audio/%s.ogg" % track.id), "Unpackaged: " + track.id)
         if track.has("credit_note"):
@@ -101,6 +102,11 @@ func run() -> void:
     director.leave_music()
     director.enter_battle("stronghold")
     check(director._pair.id == all.routes.stronghold and director._voices.size() == 1, "Hold raid missed its battle entrance")
+    for raiders in all.get("raid", {}):
+        director.enter_raid(raiders)
+        check(director._active.stream.resource_path.ends_with(all.raid[raiders].id + ".ogg"), "Wrong raid music: " + raiders)
+    director.enter_raid("nobody")
+    check(director._pair.id == all.routes.stronghold, "A raider without music missed the stronghold's")
     await get_tree().create_timer(1.4).timeout
     check(director._active.playing and not director._active.stream_paused, "Stale fade stopped new playback")
     capture.clear_buffer()

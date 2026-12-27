@@ -13,13 +13,21 @@ interface Catalog {
   victory: Recording[];
   quest: Pair[];
   routes: Record<string, string>;
+  raid?: Record<string, Recording>; // D-1103 point 3071: a raid's battle recording by its raiders' slug ("bandits"); none: the stronghold's
 }
 // A running v5 client can receive the new player before a catalog update.
 export const library: Catalog = { ...catalog, victory: catalog.victory ?? [] };
 // A battle recording may accompany several related named-site scores (D-1252).
-export const recordings = [...new Map([...library.hold, ...library.victory,
+export const recordings = [...new Map([...library.hold, ...library.victory, ...Object.values(library.raid ?? {}),
   ...library.quest.flatMap(pair => [pair.exploration, pair.battle])].map(track => [track.id, track])).values()];
 const pairs = new Map(library.quest.map(pair => [pair.id, pair]));
+/** D-1103 point 3071 (the designer: "raider at the gates should have different music dpeending on the raider"): a raid fought at home
+ *  is a place of its own to the music, by its raiders ("raid/bandits"). */
+export const raidPlace = (foeType: string): string => RAID + foeType.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const RAID = 'raid/', RAID_TERRAIN = 'stronghold';
+/** The quest score a place plays: its own, else its terrain's; a raid at home takes the stronghold's. */
+const pairAt = (at: string): Pair | undefined =>
+  pairs.get(at.startsWith(RAID) ? library.routes[RAID_TERRAIN]! : library.routes[at] ?? library.routes[at.split('/')[0]!]!);
 const FADE = 1.1; // seconds, as in the approved listening demo
 
 interface Voice {
@@ -130,8 +138,7 @@ function sync() {
   } else if (place) {
     // D-1103 point 1837 (the designer: "just use the battle music for the entier quest"; "quests are too short to have two music"):
     // one track, the score's battle recording, plays through every room of the quest (was: exploration, crossfading to battle in fights).
-    const id = library.routes[place] ?? library.routes[place.split('/')[0]!];
-    track = id ? pairs.get(id)?.battle : undefined;
+    track = (place.startsWith(RAID) ? library.raid?.[place.slice(RAID.length)] : undefined) ?? pairAt(place)?.battle;
   } else if (season && !active) {
     if (resume && resume.season !== season) resume = null;
     track = resume?.track ?? nextHold(season);
@@ -188,8 +195,7 @@ export function setGameMusic(homeSeason: string | null, questPlace: string | nul
 // cue of its quest's terrain (the terrain of the score its place routes to), rotating through that terrain's cues; a terrain with none
 // draws from the cues for any place.
 function victoryCues(questPlace: string | null): [string, Recording[]] {
-  const id = questPlace ? library.routes[questPlace] ?? library.routes[questPlace.split('/')[0]!] : undefined;
-  const terrain = (id && pairs.get(id)?.terrain) || '';
+  const terrain = (questPlace && pairAt(questPlace)?.terrain) || '';
   const own = terrain ? library.victory.filter(cue => cue.terrain === terrain) : [];
   if (own.length) return [terrain, own];
   const general = library.victory.filter(cue => !cue.terrain);

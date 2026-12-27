@@ -579,4 +579,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0699](E-0699-quest-moments-for-v6-a-merc-goes-down-a-failed-check-quest-c/) | Quest moments for v6: a merc goes down, a failed check, quest complete | lab | done | works: four painted screens accepted as final concept art (pt 3045), each an edit of an accepted picture | 2026-12-27 |
 | [E-0700](E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/) | The land round the fort for v6: ground, background and weather by country and season, first concept pictures | lab | running |  | 2026-12-27 |
 | [E-0701](E-0701-the-goals-screens-for-v6-the-active-goals-on-the-fort-a-card/) | "The goals' screens for v6: the active goals on the fort, a card that opens by itself, the menu, a finished path" | lab | running |  | 2026-12-27 |
+| [E-0702](E-0702-raid-music-by-raider-new-battle-pieces-for-each-kind-of-raid/) | Raid music by raider: new battle pieces for each kind of raider | research | done | Fifteen new battle recordings, one for each kind of raider and debt-collecting faction, are in the game; unheard, with 20 alternatives to swap. | 2026-12-27 |
 <!-- index:end -->

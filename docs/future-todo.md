@@ -1322,3 +1322,9 @@ The designer, verbatim: "the gold levels dont cost prestige? it should right lik
 The designer, verbatim: "talking with a unit is for after v6 is released so just potspone."
 
 - The screen where the player talks with a merc or a thrall has no concept art (key list item 5, point 2879). None is drawn before v6 is out.
+
+## FT-155: PeriTune's newest music, once v6 ships encrypted
+
+**Status:** waits for v6's release build · **Reported:** 2026-12-27 (D-1103 point 3071, E-0702)
+
+PeriTune's works from March 2026 on may go in a paid game if the files cannot be taken out directly ([terms](https://peritune.com/about/)). Godot can encrypt its package. Then the 22 works E-0489 held back and the newer *Emperor's Capital* and *Snowy Stroll* are free to add; *Relentless* is a full battle piece.

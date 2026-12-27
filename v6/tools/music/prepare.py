@@ -54,6 +54,7 @@ def all_tracks(catalog):
     tracks = list(catalog["hold"]) + list(catalog["victory"])
     for pair in catalog["quest"]:
         tracks.extend((pair["exploration"], pair["battle"]))
+    tracks.extend(catalog.get("raid", {}).values())
     seen = {}
     for track in tracks:
         if track["id"] in seen:
@@ -164,6 +165,13 @@ def validate_catalog(catalog):
     for site, pair_id in routes.items():
         if site.split("/")[0] != pairs[pair_id]:
             raise ValueError(f"Wrong terrain: {site} -> {pair_id}")
+    raiders = {re.sub(r"[^a-z0-9]+", "-", f["name"].lower()) for f in json.loads(
+        (ROOT / "v5/src/engine/data/foes.json").read_text())["types"]}
+    raids = catalog.get("raid", {})
+    if not set(raids) <= raiders:
+        raise ValueError(f"Unknown raiders: {set(raids) - raiders}")
+    if len({t["id"] for t in raids.values()}) != len(raids):
+        raise ValueError("Two raiders share a recording")
     return catalog
 
 
@@ -353,7 +361,7 @@ def check(catalog):
     actual = {p.name for p in AUDIO.glob("*.ogg")}
     if expected != actual:
         raise ValueError(f"Packaged files differ from catalog: {actual ^ expected}")
-    battles = {pair["battle"]["id"] for pair in catalog["quest"]}
+    battles = {pair["battle"]["id"] for pair in catalog["quest"]} | {t["id"] for t in catalog.get("raid", {}).values()}
     for track in tracks:
         path = AUDIO / (track["id"] + ".ogg")
         loudness, peak, duration = check_master(path, target_loudness(track, track["id"] in battles), track.get("clip_seconds"))
@@ -385,6 +393,6 @@ if __name__ == "__main__":
             print(f"{site}\t{pair['exploration']['title']}\t{pair['battle']['title']}")
     else:
         tracks = {t["id"]: t for t in all_tracks(library)}
-        battles = {pair["battle"]["id"] for pair in library["quest"]}
+        battles = {pair["battle"]["id"] for pair in library["quest"]} | {t["id"] for t in library.get("raid", {}).values()}
         for track_id in args.ids or tracks:
             master(tracks[track_id], args.cache, battle=track_id in battles, output=args.output)

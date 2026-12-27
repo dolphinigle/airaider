@@ -6,7 +6,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { speak } from './voice';
 import { redrawGame } from './redraw';
 import { sfx, type Sfx } from './sound';
-import { setGameMusic, setVictoryMusic } from './audio/music';
+import { raidPlace, setGameMusic, setVictoryMusic } from './audio/music';
 import { seasonAt } from '../engine/calendar';
 import { aiRequests, atHome, questLocation, choices, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
@@ -267,10 +267,10 @@ export function App() {
   else if (!runBar.current) runBar.current = game;
   const openingRun = hash === '#kit' ? null : runBar.current?.quest.run;
   const quest = openingRun?.quest;
-  const questPlace = quest ? (atHome(quest) ? 'stronghold' : questLocation(quest).dir) : null;
+  const questPlace = quest ? (atHome(quest) ? raidPlace(quest.foeType) : questLocation(quest).dir) : null;
   const homeSeason = game && hash !== '#kit' && !showRun ? seasonAt(game, game.week).name.toLowerCase() : null;
   const won = !showRun && hash !== '#kit' && game?.screen.name === 'reward' && game.quest.run?.result === 'win' ? game.quest.run.quest : null;
-  const win = won?.id ?? null, winPlace = won ? (atHome(won) ? 'stronghold' : questLocation(won).dir) : null;
+  const win = won?.id ?? null, winPlace = won ? (atHome(won) ? raidPlace(won.foeType) : questLocation(won).dir) : null;
   useEffect(() => {
     if (win && homeSeason) setVictoryMusic(win, homeSeason, winPlace);
     else setGameMusic(homeSeason, questPlace);

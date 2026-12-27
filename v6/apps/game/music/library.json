@@ -203,6 +203,14 @@
     "Jon K. Fite": {
       "label": "Jon K. Fite",
       "url": "https://opengameart.org/users/jkfite01"
+    },
+    "William Hector": {
+      "label": "William Hector on OpenGameArt.org",
+      "url": "https://opengameart.org/users/william-hector"
+    },
+    "Dizzy Crow": {
+      "label": "Dizzy Crow on OpenGameArt.org",
+      "url": "https://opengameart.org/users/dizzy-crow"
     }
   },
   "hold": [
@@ -11043,5 +11051,209 @@
       "loop_start_seconds": 3.6,
       "terrain": "settlement"
     }
-  ]
+  ],
+  "raid": {
+    "bandits": {
+      "id": "raid-youfulca-western",
+      "title": "Macaroni Western Battle",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/14/battle-arms/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3369&asset=7913d1672167c91212a902590d11df1e2613f8351b6287573d04c5d2e3ce2ecd",
+      "source_sha256": "861285d1124d918c631b6a1c330358d9abe597eb5e2079b74b5f31efcb449c1b",
+      "archive_member": "battle-arms_loop/battle-arms_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "source_start_seconds": 9.554421768707483,
+      "clip_seconds": 72.15687074829933,
+      "entry_seconds": 0.0,
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】マカロニウェスタン・バトル！. Selected composer-authored loop body from 9.554422s for 72.156871s; original source retained."
+    },
+    "beasts": {
+      "id": "raid-youfulca-beast",
+      "title": "Beast From Hell",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/14/boss_beast-from-hell/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3139&asset=2bd22b7d1da68d4f77041d07f62df3fb8a1f17f277c824cd7e24b92b1e933a61",
+      "source_sha256": "0d01c03c7bc7486ca6dc4e98b4a88a8d9f2d0e52771cf305bb09740e96406305",
+      "archive_member": "Beast-From-Hell_loop/Beast-From-Hell_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "source_start_seconds": 10.284897959183674,
+      "clip_seconds": 96.00081632653061,
+      "entry_seconds": 0.0,
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】Beast From Hell. Selected composer-authored loop body from 10.284898s for 96.000816s; original source retained."
+    },
+    "greenskins": {
+      "id": "raid-champion-fight",
+      "title": "Champion Fight",
+      "artist": "Spring Spring",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/goblins-soundtrack",
+      "download": "https://opengameart.org/sites/default/files/champion_fight.flac",
+      "source_sha256": "44f3e6f32c40476162b91247407ef1ca1a0acd8b0232b5d9850ca19c8a3b3600",
+      "entry_seconds": 0.0,
+      "credit_note": "Produced by Julie Damsgaard/Spring Spring/Spring Enterprises @ https://spring-enterprises.neocities.org/"
+    },
+    "slavers": {
+      "id": "raid-youfulca-dark",
+      "title": "Grotesques Writhing in the Dark",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/14/battle_dark/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3375&asset=1a13675361c90a4a32193fe4fe8d38c8c5897020b237642f415c695a96949924",
+      "source_sha256": "db24621548f4e54d469af4dcf81da881fcc1c81de0f3bb70ff3ab8fd8679aa0a",
+      "archive_member": "battle-dark_loop/battle-dark_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "source_start_seconds": 11.183854875283446,
+      "clip_seconds": 55.994784580498866,
+      "entry_seconds": 0.0,
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】闇に蠢く異形. Selected composer-authored loop body from 11.183855s for 55.994785s; original source retained."
+    },
+    "soldiers": {
+      "id": "raid-march-of-devils-dome",
+      "title": "The March of Devils Dome",
+      "artist": "Eldritch Grim",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/the-march-of-devils-dome",
+      "download": "https://opengameart.org/sites/default/files/the_march_of_devils_dome_2.mp3",
+      "source_sha256": "fb0de8ebe5fb9db27266c6442cfdee3508134ad0a5e41428afb9bf18ce9d0361",
+      "entry_seconds": 24.3
+    },
+    "tribesmen": {
+      "id": "raid-youfulca-kannagi",
+      "title": "Song of the Kannagi",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/14/boss_kannagi/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3272&asset=d2acf0f336892dc8848fe381da609405fbc280138b75f87d91ce57cc81d3d61c",
+      "source_sha256": "e233d284d95d0c983ad827f63698e54cc146ec5c4d305d1f008f2d0e375efb98",
+      "archive_member": "Battle-kannagi_loop/Battle-kannagi_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "source_start_seconds": 8.183219954648527,
+      "clip_seconds": 87.27272108843538,
+      "entry_seconds": 0.0,
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】神和ぎの詩. Selected composer-authored loop body from 8.183220s for 87.272721s; original source retained."
+    },
+    "northern-jarldom": {
+      "id": "raid-ragnarok",
+      "title": "Ragnarök",
+      "artist": "William Hector",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/ragnar%C3%B6k-epic-fight-music",
+      "download": "https://opengameart.org/sites/default/files/william_hector_-_ragnarok.wav",
+      "source_sha256": "54ecfacec19a01ca9a1591fbd66d59ed6b357833ee7701c1635cd3cb5efb6c44",
+      "entry_seconds": 0.0
+    },
+    "western-kingdom": {
+      "id": "raid-youfulca-noble",
+      "title": "Noble Excution",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/14/battle_noble-excution/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3507&asset=ce75730eb97ff55d60f155b0dca392fbef5e99996be63428225c29e086e42a41",
+      "source_sha256": "cace7674608a9cba91f505d2c88900776c9a23d6e9a578f7f69b00c3437aa63e",
+      "archive_member": "Battle-Noble_loop/Battle-Noble_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "source_start_seconds": 5.134081632653062,
+      "clip_seconds": 93.14684807256236,
+      "entry_seconds": 0.0,
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Noble Excution. Selected composer-authored loop body from 5.134082s for 93.146848s; original source retained."
+    },
+    "eastern-empire": {
+      "id": "raid-youfulca-ayakashi",
+      "title": "Ayakashi of the Purple Cherry",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/14/boss_ayakashi/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3343&asset=2e8288cf203e92c691165a42aa88db6079815980d00b0a465bc3e3a77679eae1",
+      "source_sha256": "f17af9ae823341664d4bce7603865a5497a3e66de2d79cd018074f91e4edddab",
+      "archive_member": "Battle-Ayakashi_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "source_start_seconds": 12.019614512471655,
+      "clip_seconds": 119.03972789115646,
+      "entry_seconds": 0.0,
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】紫桜の妖、千夜の夢の主. Selected composer-authored loop body from 12.019615s for 119.039728s; original source retained."
+    },
+    "southern-isles": {
+      "id": "raid-pirates-orchestra",
+      "title": "Pirate's Orchestra",
+      "artist": "Dizzy Crow",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/pirates-orchestra-208",
+      "download": "https://opengameart.org/sites/default/files/Pirate%27s%20Orchestra.mp3",
+      "source_sha256": "e6bd0af9ad578465e5af715d94763fcb49d05d541feb2b53971049daa97d3948",
+      "entry_seconds": 11.0
+    },
+    "wolfkin-tribes": {
+      "id": "raid-drums-in-the-deepwood",
+      "title": "Drums in the Deepwood",
+      "artist": "Elyvilon",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/dark-forest-tribal-troll-folk-shamanic-music-drums-in-the-deepwood",
+      "download": "https://opengameart.org/sites/default/files/elyvilon_-_drums_in_the_deepwood_-_09_drums_in_the_deepwood.mp3",
+      "source_sha256": "23b8e9868818d6d6f75b26fb3f7e75bfb60b15058a364a163585ce10255f8ac3",
+      "entry_seconds": 0.0
+    },
+    "catfolk-bazaar": {
+      "id": "raid-arabian-princess",
+      "title": "(Cinematic) Arabian Princess",
+      "artist": "Clement Panchout",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/cinematic-arabian-princess",
+      "download": "https://opengameart.org/sites/default/files/modern-_-eastern-_-arabian-princess-_-clement-panchout-2019.mp3",
+      "source_sha256": "4eed8b3a60c1bacbf2a7b8accb3dceaebe54367632b6b3227639562595557ace",
+      "entry_seconds": 12.7,
+      "credit_note": "http://www.clementpanchout.com/"
+    },
+    "elven-woods": {
+      "id": "raid-youfulca-rapier",
+      "title": "The Girl Who Inherits the Rapier",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/14/battle_rapier/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3480&asset=99c97cd29c36bbdc5ea25ad916532b2cf025c1f57d6e2611484916ad71107fe7",
+      "source_sha256": "1ebf2b678b239452429bd36ded49a708d39ff823d0294e9a2d77b0d52a335fa0",
+      "archive_member": "Battle-rapier_loop/Battle-rapier_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "source_start_seconds": 9.5762358276644,
+      "clip_seconds": 62.74501133786848,
+      "entry_seconds": 0.0,
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】レイピアを継ぐ少女. Selected composer-authored loop body from 9.576236s for 62.745011s; original source retained."
+    },
+    "dragon-throne": {
+      "id": "raid-youfulca-masyou",
+      "title": "Decisive Battle with the Demon General",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/14/boss_masyou/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3259&asset=dbe8c3d06848b60e96e1fe00f4eefabf613dca031dd5a320e8dc20ca09353d85",
+      "source_sha256": "15bdd9d742ad33e78e4a7f7f810d96e98c1b92a29150a35bf3700d294de01f7d",
+      "archive_member": "Battle-masyou_loop/Battle-masyou_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "source_start_seconds": 5.730748299319728,
+      "clip_seconds": 134.21056689342404,
+      "entry_seconds": 0.0,
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】魔将決戦. Selected composer-authored loop body from 5.730748s for 134.210567s; original source retained."
+    },
+    "orc-horde": {
+      "id": "raid-march-of-the-horde",
+      "title": "March of the Horde",
+      "artist": "William Hector",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/march-of-the-horde",
+      "download": "https://opengameart.org/sites/default/files/marchofthehorde.mp3",
+      "source_sha256": "e7178fe00859725dd6d2b2bd538a7540c10670809127a0b2cc06283fdaf9b63c",
+      "entry_seconds": 0.0,
+      "credit_note": "The quiet opening 12 seconds are cut.",
+      "source_start_seconds": 12.0
+    }
+  }
 }
