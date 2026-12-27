@@ -1,0 +1,27 @@
+---
+id: E-0709
+title: The increase-tier pictures: every building as a small island of land, tiers 1 to 4
+date: 2026-12-27
+status: running           # planned | running | done | abandoned
+type: sim                 # sim | playtest | lab | judge | research
+question: The one question this answers, ending in a question mark?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+FT-136: the upgrade screen shows a grand picture for a building's next tier. The look is accepted (D-1103 point 2641: the whole building as a small island of land, a colour woodcut). Does it work with the rooms accepted in E-0691, one sheet of tiers I to IV a building? The designer (2026-12-28), to the proposal to start with one sample: "yup go ahead, that should be cheap right?"; "just make sure your image style etc is correct".
+
+## Setup
+
+- `islands.py`: the words of the accepted sheets (E-0675 `tu-smithy-1`, `tu-c-2`, E-0678 `tu-tavern`), now four tiers on one square sheet; what stands in each tier comes from the accepted room's row (E-0691 `layouts.txt`), two or three things. The accepted smithy (houses) or farm (open places) is attached for the style.
+- `./draw.sh tu-<id> 1024x1024 <reference>`: Codex, no money, about 90 s a sheet; it returns 1254 x 1254, so an island is about 600 px (shown at 352 at most).
+- `python3 page.py OUT`: cuts the islands (`raw/cut/<id>-<tier>.webp`) and builds the page. https://claude.ai/artifact/GmhgqthHiK4eGreZAdWNzQ (slug `7fb6e147-d182-41f0-b824-1914712effdd`).
+
+## Result
+
+**Round 1, the Brewery, WAITING FOR THE DESIGNER.** First try. Haiku beside the smithy's and the tavern's sheets: "same set"; the copper a little shinier, the details a little denser; no people or letters, nothing cut off, each tier richer.
+
+**Next, on their yes:** the table for the other buildings (two or three things a tier, from the rooms' rows), shown before the drawing ([tables.md](../../docs/design/tables.md)). Accepted sheets: Farm, Smithy, Tavern, Embassy. The ten of E-0688 were written from the older concepts (`tiers.txt`), before the rooms were conceived again: *Claude's* proposal is to draw them again with the rest, 48 sheets in all.

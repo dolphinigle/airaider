@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""Cuts the islands out of the sheets and builds the page: python3 page.py OUT   (cut: raw/cut/<id>-<tier>.webp, for the game too)"""
+import os, sys, glob, re, html, numpy as np; from PIL import Image; from scipy import ndimage as nd; from islands import B, G; sys.path.insert(0, G('E-0691-*')); import from_row as F
+O = sys.argv[1]; os.makedirs(O, exist_ok=True); os.makedirs('raw/cut', exist_ok=True)
+def islands(k, f, cols, want, out):   # as the Jobs screen's (E-0687 mock/assets.py), for any number of columns; two rows
+    a = np.asarray(Image.open(f).convert('RGB')).astype(float); H, W = a.shape[:2]; bg = np.median(np.concatenate([a[:8].reshape(-1, 3), a[-8:].reshape(-1, 3)]), 0); near = np.abs(a-bg).max(2) < 30; ink = ~near
+    cut = lambda v, n: [0]+[int(len(v)*i/n)-60+int(np.argmin(nd.uniform_filter1d(v.astype(float), 9)[int(len(v)*i/n)-60:int(len(v)*i/n)+60])) for i in range(1, n)]+[len(v)]; ys = cut(ink.sum(1), 2)
+    for r in (0, 1):
+        xs = cut(ink[ys[r]:ys[r+1]].sum(0), cols)
+        for c in range(cols):
+            t = r*cols+c+1
+            if t not in want: continue
+            b = a[ys[r]:ys[r+1], xs[c]:xs[c+1]]; n = near[ys[r]:ys[r+1], xs[c]:xs[c+1]]; L, _ = nd.label(n); edge = set(np.unique(np.concatenate([L[0], L[-1], L[:, 0], L[:, -1]])))-{0}; m = ~np.isin(L, list(edge)); q, z = nd.label(m)
+            if z > 1: s = nd.sum(m, q, range(1, z+1)); m = np.isin(q, [i+1 for i, v in enumerate(s) if v > .004*max(s)])
+            al = np.clip(nd.gaussian_filter(m.astype(float), .8)*1.6-.5, 0, 1); im = Image.fromarray(np.dstack([b, al*255]).astype('uint8'), 'RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255*(v > 40)).getbbox()); im.save(f'{out}/{k}-{t}.webp', quality=92, alpha_quality=100, method=5); print(k, t, im.size)
+S5, S8 = G('E-0675-*')+'/raw/pics/', G('E-0678-*')+'/raw/pics/'
+islands('smithy', S5+'tu-smithy-1.png', 3, (1, 2, 3), O); islands('smithy', S5+'tu-smithy-2.png', 3, (4,), O); islands('tavern', S8+'tu-tavern.png', 3, (1, 2, 3, 4), O)
+for k in B: islands(k, f'raw/pics/tu-{k}.png', 2, (1, 2, 3, 4), 'raw/cut'); [Image.open(f'raw/cut/{k}-{t}.webp').save(f'{O}/{k}-{t}.webp', quality=92, alpha_quality=100) for t in (1, 2, 3, 4)]
+C = ['#6e6152', '#475c2c', '#315a7f', '#754068']; N = ['I', 'II', 'III', 'IV']; nm = lambda b, t: html.escape(F.row(b, t, False)['name'])
+def row(k, b, note, new=''): return f'<section class="{new}"><h2>{b} <span>{note}</span></h2><div class="r">'+''.join(f'<figure><img src="{k}-{t}.webp" alt="{nm(b, t)}"><figcaption><i style="background:{C[t-1]}">{N[t-1]}</i>{nm(b, t)}</figcaption></figure>' for t in (1, 2, 3, 4))+'</div></section>'
+new = [(k, v[0]) for k, v in B.items()]; font = G('E-0687-*/mock/play/mw.woff2'); open(O+'/mw.woff2', 'wb').write(open(font, 'rb').read())
+open(O+'/index.html', 'w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Increase-tier pictures</title><style>
+@font-face{{font-family:Mw;src:url(mw.woff2);font-weight:300 900}}*{{box-sizing:border-box;margin:0}}body{{background:#f3e7cb;color:#2f2015;font:17px/1.45 Mw,Georgia,serif;padding:28px max(16px,calc(50vw - 760px)) 60px}}h1{{font-size:34px;line-height:1.2}}p{{max-width:70ch;margin-top:8px}}h2{{font-size:26px;border-top:2px solid #8a6a3c;padding-top:14px;margin-top:28px}}h2 span{{font-size:17px;font-weight:400}}
+.r{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:10px}}figure{{display:grid;justify-items:center;align-content:end;gap:8px}}figure img{{width:100%;max-width:352px;height:auto;aspect-ratio:1;object-fit:contain}}figcaption{{font-weight:700;text-align:center;line-height:1.25}}i{{font-style:normal;color:#fff;font-size:15px;padding:2px 9px;margin-right:8px;border-radius:3px}}.s{{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;align-items:end}}.s img{{width:150px;height:150px;object-fit:contain}}@media(max-width:700px){{.r{{grid-template-columns:repeat(2,minmax(0,1fr))}}.s img{{width:calc(50% - 7px);height:auto}}}}
+</style></head><body><h1>Increase-tier pictures</h1><p>The picture on a building's upgrade screen for its next tier. New: the Brewery, tiers I to IV. Under it the Smithy and the Tavern, which you accepted, to compare the style.</p>
+{''.join(row(k, b, 'new', 'new') for k, b in new)}<h2>The same at the small size <span>tiers that are not the next one</span></h2><div class="s">{''.join(f'<img src="{k}-{t}.webp" alt="">' for k, _ in new for t in (1, 2, 3, 4))}</div>
+{row('smithy', 'Smithy', 'accepted')}{row('tavern', 'Tavern', 'accepted')}</body></html>''')
+print(sum(os.path.getsize(f'{O}/{f}') for f in os.listdir(O))//1024, 'KB')
