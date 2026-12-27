@@ -42,9 +42,16 @@ The planks, the two people, the week and what is done are examples. The woodcuts
 - **Four menus:** A all on one page, B a book, C a wall of pictures, D flags and a road. 15 new woodcuts, one a subject (`prompts/subjects2.txt`; the first try had people who read young).
 - **The steps' main text** went from 970 to 699 words (`mock/short.py`); the descriptions are the accepted ones. It goes into E-0696 `paths.py` only when the designer agrees. The three explanations added in round 1 are short ones here.
 
-**Round 3, waiting for the designer (point 3074).** *All Claude's where the point does not say it:*
+**Round 3 (answered, point 3077; point 3074).** *All Claude's where the point does not say it:*
 
 - **The fort:** A the words on a dark see-through band; B solid seals; C a row of seals over the words.
 - **Explanations** from 1,562 words to 346 (`mock/short.py`, TIP and FAM): only what a player cannot guess or would lose something by. A subject is explained once, on its first card, with its row of pictures.
 - **The menu** shows only the open cards, whole, scrolling; finished and not yet open ones are not there. A your list at the side, B two tabs, C your list on top. The small flag puts a card on the list.
 - **The points icon:** nine to pick from (`prompts/points.txt`, Codex), on the page's fifth tab. The old one, a jointed wooden figure, is out.
+
+**Round 4, waiting for the designer (point 3077).**
+
+- **The fort:** a row of solid seals, under it the step to do now, white with a soft black glow on the letters only. The mouse on a seal makes that goal the active one and shows all its steps; when it leaves, the step to do now stays.
+- **Every card has a description** (`mock/short.py`, DESC; the designer's own for Morale, Healing wounds and The first quest, the rest Claude's). A step has a text only where it leaves open what to do (TIP, 8 steps). "Hygiene room" is written as the Wash House, its v6 name.
+- **The menu, "Goals":** your list at the side, the other open cards beside it, scrolling.
+- **The points icon is the laurel.** Experience already has a green laurel (E-0670): one of the two has to change, asked.

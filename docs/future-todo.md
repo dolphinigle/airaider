@@ -1328,3 +1328,9 @@ The designer, verbatim: "talking with a unit is for after v6 is released so just
 **Status:** waits for v6's release build · **Reported:** 2026-12-27 (D-1103 point 3071, E-0702)
 
 PeriTune's works from March 2026 on may go in a paid game if the files cannot be taken out directly ([terms](https://peritune.com/about/)). Godot can encrypt its package. Then the 22 works E-0489 held back and the newer *Emperor's Capital* and *Snowy Stroll* are free to add; *Relentless* is a full battle piece.
+
+## FT-156: an event when Prestige first reaches rung 6: raids may soon begin
+
+**Status:** open, for v6's events · **Reported:** 2026-12-27 (D-1103 point 3077)
+
+The designer, verbatim: "that belongs in events, when you first reach rung 6 just have an event saying raids may soon begin". Once a company, the first time it reaches rung 6. Written with the other key events of v6; read [prompts.md](design/prompts.md) "Writing events" first.
