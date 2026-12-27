@@ -14,10 +14,10 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## NEXT: the designer reads the table, then the drawing (after round 27)
 
-**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28): sixteen good; four conceived again and 96 rows changed for it (round 29), waiting for their look. Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
+**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28): sixteen good; four conceived again and 96 rows changed for it (round 29): "the rest looks fine"; Training Ground 2 and Captive Market 2 below again, 40 rows changed (round 30), waiting for their look. Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
 
 **Each row, asked in this order** (the point says where it was ruled):
-1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) What do its people DO: hunters go out, so their lodge has gear and a hearth, no caged beasts; animals live in the Zoo, behind low walls, rails or a ditch, never bars, which come out tangled (3068). Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
+1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) What do its people DO: hunters go out, so their lodge has gear and a hearth, no caged beasts; animals live in the Zoo, behind low walls, rails or a ditch, never bars, which come out tangled (3068). **Nothing modern (3073):** no gym, sport, school, office or shop things; ask what an RPG would have there (a practice ogre, not a climbing wall); `modern.py` asks Haiku. Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
 2. **Is the first thing the focal point, clear from the whole fort?** It says which building this is (2960), its colors are strong and NAMED when it is made of many small things, such as books, bottles, cloth, shields (2984), and differ from the walls'. In a deep room it fills the far end or both sides, never something small far away or halfway (2953).
 3. **Nothing small stands in the middle of a way through** (a carpet, an aisle, a corridor); if the long way back is the sight, leave it alone (3043).
 4. **Does the main thing stand where it really would?** Never moved for variety (2936). Not on the people's places: they start at the left and right edges (2974), so a thing at one side leaves the other side free (2922).
@@ -312,6 +312,12 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 30: nothing modern (point 3073)
+
+- **The designer on round 29:** the climbing wall "breaks the rpg feeling. anything else that does that?"; "the rest looks fine"; Captive Market 2 below again, "its endless".
+- **All 404 rows read for it** (Claude, and Haiku with `modern.py`): 40 changed, marked on the page. Most of Haiku's list was left: museums, tavern games, book colors, notice boards, and the Broker's Hall as a classroom, the designer's own idea (point 2436), now with slates.
+- **Drawn:** Training Ground 2 (a giant straw ogre; two edits took out boxing gloves and a kettlebell, which "leather gloves" in the row had asked for); Captive Market 2 below twice: "two wide openings" were still tunnels, pens "side by side into the rock across the whole back" are not. Old pictures: `raw/pics/old29`.
 
 ### Round 29: two depths, sand to fight on, no bars before animals (point 3068)
 

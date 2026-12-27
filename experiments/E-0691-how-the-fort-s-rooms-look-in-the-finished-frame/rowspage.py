@@ -4,7 +4,7 @@ HEX = {'blue-grey': '#5f7288', 'pale old planks': '#c8b48a', 'dusty blue clay': 
 def hexof(w): w = w.lower(); K = [(w.index(k), -len(k), k) for k in HEX if k in w]; return HEX[min(K)[2]] if K else None
 SMITHY = [[('A round clay furnace glows on the right, standing free on the floor', 'R')], [('A great stone forge heaped with glowing coal stands in the very middle, under a wide iron hood', 'M')], [('A tall furnace pours white-hot steel on the left', 'L'), ('A giant geared hammer stands at the back on the right', 'BR')], [("A great forge of magic fire, carved like a lion's open mouth, stands against the middle of the back wall", 'B'), ('A great geared machine stands at the back on the right', 'BR')]]   # table.txt's four, in the page's words
 MADE = {l.split(' | ')[0]: {int(x[1]): x[4:] for x in l.strip().split(' | ')[1:]} for l in open(W.H + '/made.txt') if ' | ' in l}   # what the building makes, by tier
-WAS = '4387bef4a'   # the rows before round 29: what changed since is marked, with the old words
+WAS = 'e4d54d941'   # the rows before round 30: what changed since is marked, with the old words
 def line(r): return f"{r['space'][0].upper()+r['space'][1:]}. {'. '.join(x for x, _ in r['big'])}. Walls: {r['walls']}. Also: {', '.join(r['things']) or 'nothing else'}."
 def before(o, r): return line(o) if o and line(o) != line(r) else ''
 def demo20(out):   # the twenty rooms drawn after round 27: raw/demo20.names, the first ten changed rows, the last ten not
@@ -13,7 +13,7 @@ def demo20(out):   # the twenty rooms drawn after round 27: raw/demo20.names, th
         b, t, u = re.match(r'(.+) (\d)( below)?$', n).groups(); r = F.row(b, int(t), bool(u)); s = F.slug(b, t, bool(u)); f = f'{W.H}/raw/shots/{s}-demo.webp'
         if not os.path.exists(f): print('NO PICTURE', n); return ''
         shutil.copy(f, f'{out}/p/{s}.webp'); q = e(f"{b}, tier {t}{', below ground' if u else ''}"); x = r['focal']; return f'<figure><button class="z" aria-label="Enlarge {q}"><img src="p/{s}.webp" loading="lazy" width="1774" height="887" alt="{q}: {e(x)}"></button><figcaption><b>{q}</b><br>{e(x)}</figcaption></figure>'
-    G = ['Colosseum 1', 'Training Ground 2', "Hunter's Lodge 4 below", 'Zoo 4', 'Inn 4 below', 'Brewery 3 below']; h += f'<div class="drawn"><h2>Six rooms drawn again after your look</h2><p class="sp">The Arena, the Training Ground, the Hunter\'s Lodge and the Zoo have new ideas. The Inn shows the short hall behind, the Brewery the new depth: a normal room, a bit deeper. Press a picture to enlarge it.</p><div class="ten">{"".join(map(fig, G))}</div></div>'; N = [None if n in G else n for n in N]
+    G = ['Training Ground 2', 'Captive Market 2 below']; h += f'<div class="drawn"><h2>Two rooms drawn again after your look</h2><p class="sp">The Training Ground: a giant practice ogre, no climbing wall. The Captive Market: its pens in the back wall, no tunnels. Press a picture to enlarge it.</p><div class="ten">{"".join(map(fig, G))}</div></div>'; N = [None if n in G else n for n in N]
     for k, (v, w) in enumerate((('The other rooms with changed rows', 'Rows mended in the first pass.'), ('The other rooms with untouched rows', 'Rows the first pass left as they were.'))): h += f'<div class="drawn"><h2>{v}</h2><p class="sp">{w} With the usual two workers and the sample bust. Under each: what should catch the eye. Press a picture to enlarge it.</p><div class="ten">{"".join(map(fig, filter(None, N[k*10:k*10+10])))}</div></div>'
     return h
 def main(out):

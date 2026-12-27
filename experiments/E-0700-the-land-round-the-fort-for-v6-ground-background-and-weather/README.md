@@ -42,3 +42,15 @@ The designer: "for the sample, try with a building with 2 undergrouna and 5 uper
 Drawn at one go, first try each; page updated (version label "Tall fort, 5 up, 2 down"). Again 0 px moved, no magenta, no weather indoors.
 - **At this size (0.12 of a room's own size, a person about 50 px) the painter softens the people.** So `rooms.py <id>:tall-t<n>` lays the real finished rooms back in, tinted to the painter's light by at most 15%: `raw/pics/<id>r.png`, what the page shows. Haiku reads five of six as one picture; the forest's rooms look lit a little apart from its walls.
 - **Haiku's weak points now:** the two lowest rooms sit in the earth with a hard edge; the forest's and jungle's big side trees draw the eye. Left for the designer.
+
+### Round 3: the ground begins at the fences' feet; the sky by code (points 3065, 3067)
+
+The designer: "the undergrounds are all drawn incorrectly" / "the first floor in particular is always incorrect" / "but overall, yes, very good." Haiku's read agreed on five of six: open sand, snow or grass beside the first floor down. `earth.py ask` paints everything under the ground's line flat brown up to the cellar's walls, Codex paints only that, `earth.py lay` puts only that back (`<id>f.png`); `under.py` asks Haiku. All six now have solid earth beside both floors; the seaside took three tries (sandy words read as beach: its earth is now dark grey-brown rock). For a new picture, begin with this brown ground in the plan.
+
+**The sky** ("it also needs parallax", "sky is unlikely drawn and most likely godot doing right", "also most need 4 seasons"): a working scene, the forest, tab "The sky" (`sky.js`, built by `layers.py` > `draw.sh` > `cut.py` > `page.py`; stills and speed by `shots.mjs`, 60 frames a second).
+- **Painted:** far hills, middle land, near land, ground, each a 3:1 strip on magenta without a sky; the fort; twelve clouds on one sheet. Other seasons are edits of the summer strip: 11 of 12 kept the outlines within 4% of the area; the winter near trees 8% (bare twigs).
+- **By code (*Claude's design*):** the sky's three colours by season, covered by the weather's colour; two banks of clouds that drift at two speeds, tinted by weather and hour; sun, moon, stars; mist between the layers; rain, snow, falling leaves and petals behind the fort only; lightning; one light over land and fort, the rooms keep their own. Changes glide. "A week passes" plays one dusk, night and dawn; whether the week should show that is the designer's.
+- **How far each follows the camera:** far 0.12, middle 0.3, near 0.6, ground and fort 1.
+- **Weak:** thick fog lies flat over the near trees (Haiku); no sandstorm, ash or blizzard made yet.
+
+**Price of the finals (estimate, not approved).** API, `gpt-image-2.6-sunburst` high, 3840x1280, the widest it makes: about $0.11 a picture (3072x2048 cost $0.112 in E-0439; this size not measured). A panorama is 3 strips x 4 seasons = 12; the ground is one a country x 4. 13 countries: 3 panoramas each = 520 pictures, about $57; 5 each = 832, about $92.
