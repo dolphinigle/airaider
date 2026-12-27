@@ -411,8 +411,8 @@ function deriveOnce(C) {
       return { L, raw, value, star, bonus: 1, fromLoot }; }; } // D-1238: Value no longer multiplies a relic's effect (it gates the mod types, D-1103 point 994)
   // R11 (D-1134; D-1103 point 1268): the Prestige staff fit the Prestige places a company can fill. The places are the content's (each
   // Prestige building's worker Job places, read from the engine: one each since D-1134), counted for each company by who may take them (a
-  // Job's `who`): a merc company fills the places open to mercs (the Colosseum's Gladiator is thralls only), a thrall company those open to
-  // thralls (the Guild Hall's Steward is mercs only); the staff fit the smaller. Read from the content, never a count written here (the
+  // Job's `who`): a merc company fills the places open to mercs, a thrall company those open to thralls (all ten for both since D-1103 point 2874: the
+  // Colosseum's Gladiator and the Guild Hall's Steward take either); the staff fit the smaller. Read from the content, never a count written here (the
   // paper kept "9 places" after D-1134: point 1268). The Morale staff the same, over the need buildings' worker places (one each, D-1103 point 532)
   { const placesFor = (names, who) => sum(C.buildings.filter(b => names(b)).flatMap(b => b.jobs.filter(j => j.kind === 'worker' && (j.who === 'any' || j.who === who)).map(j => j.max ?? 1)));
     const isP = b => b.prestige, isM = b => b.need && !C.dreads[b.need];
@@ -541,7 +541,7 @@ function deriveOnce(C) {
   // D-1103 point 1269 (the designer: "so now say that this number "3/4" should instead be DERIVED from this mathing, not fixed. if the facts
   // change (eg we change thrallmaster to support 3 instead of 4) this should be re-derived. 0.7 is fine i think, make thralls very slightly
   // better yea?"): z is DERIVED from company parity. A merc company is the row. A thrall company on the same row: the squad and the masters,
-  // (m - squad) / (1 + k h), are mercs; every other place a thrall's (the Morale and Prestige places too; it leaves out the Guild Hall, R11);
+  // (m - squad) / (1 + k h), are mercs; every other place a thrall's (the Morale and Prestige places too, R11);
   // its goods are (the thrall producers + the squad) x p; it draws the Prestige and Dormitory toggles' goods and the decay as the row does, the
   // masters' Torture Chamber toggle goods (base x tog a master, D-1069), a merc's U less its share of the staff's service, a thrall's z (U + w)
   // less its share; the mercs' wages are gold. The staff's service W splits by weight, a merc 1 and a thrall z (point 1269: "a merc counts as
@@ -683,7 +683,7 @@ function deriveOnce(C) {
   const needItemsAll = Object.values(C.needs).flat().filter(i => i.goods.length);
   const basics = C.basicNeeds.map(n => C.needs[n].find(i => i.tier === 1).goods[0]);
   const moraleToggles = t => C.buildings.filter(b => Object.values(C.needBuilding ?? {}).includes(b.name)).flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]));
-  // the Prestige buildings the row's company staffs: a merc company leaves out a building whose Jobs are thralls only (the Colosseum, R11)
+  // the Prestige buildings the row's company staffs: a merc company leaves out a building whose Jobs are thralls only (none since D-1103 point 2874, R11)
   const prestigeToggles = t => C.buildings.filter(b => b.prestige && b.jobs.some(j => j.who !== 'thrall')).flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]));
   // a good's WP split between its maker's work and each input: on the ¼ target in standard units (written false), or on the recipes as
   // written (R80, R79's one-unit cap in), each traced up its first source's first recipe
@@ -864,7 +864,7 @@ function deriveOnce(C) {
     // company and merc company. T21 means every goods is fulfilled"): the Lv 21 row's workers a production building, for the merc company
     // (placesOf, the row) and for a thrall company on the same row (th.company: the squad, the masters and the free units are mercs, every
     // other place a thrall). The thrall company's goods: each merc every need item at its size, each thrall every dread item at the dread
-    // size, the Prestige toggles' goods (its nine Prestige buildings: the Guild Hall is mercs only), the Dormitory's, and the masters'
+    // size, the Prestige toggles' goods (its ten Prestige buildings), the Dormitory's, and the masters'
     // Torture Chamber toggles (base x tog a master, D-1069); traced up the written recipes like the merc company's, the production
     // buildings' own toggles in, at the row's merc WP (a thrall works as a merc, D-1060)
     { const L = T.MAX_LEVEL, r = row(L), t = r.tier, c = th.company[L - 1], written = true, at0 = {};

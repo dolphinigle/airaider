@@ -50,7 +50,7 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
   });
   it('D-1103 points 1149, 1152: the 88 named-skill and random-skill Skill XP rungs are lootboxes, worth the item each replaced, their stars rising with the ladder; one opens at once', () => {
     const boxes = table.filter(([, x]) => x.startsWith('box:')).map(([k, x]) => [k, ...x.split(':').slice(1).map(Number)] as [number, number, number]);
-    expect(boxes).toHaveLength(23); // D-1103 point 1365: on the 104-rung ladder (point 1334: on the 151-rung ladder (point 1278's 155-rung one 33; was 88)
+    expect(boxes).toHaveLength(24); // D-1103 point 2874: 105 rungs, one more box before manpower 39 (was 23); D-1103 point 1365: on the 104-rung ladder (point 1334: on the 151-rung ladder (point 1278's 155-rung one 33; was 88)
     expect(new Set(boxes.map(b => b[2]))).toEqual(new Set([37, 49])); // the 1★ named-skill and random-skill Skill XP items' worth
     expect(items.filter(([, it]) => it?.kind === 'skillXp')).toHaveLength(11); // point 1152: the any-skill ones are Skill XP again (point 1365: 11 on the 104-rung ladder; point 1356: 16 on the 154-rung ladder; point 1334 15; point 1278's 16, was 43)
     expect(boxes.every((b, i) => i === 0 || b[1] >= boxes[i - 1]![1])).toBe(true);

@@ -444,9 +444,9 @@ export const P = {
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
     // when the merc got none of their goods (a ration drawn counts as met, D-0451). Medicine is not listed (no penalty).
-    unmetPenalty: { Food: 2.01, Drink: 2.01, Hygiene: 1.01, Clothing: 1.01 } as Record<string, number>, // balance-numbers.md "misc": UNMET_ITEMS of a tier-1 item's Morale (D-0546); was { Food: 3.79, Drink: 3.79, Hygiene: 1.9, Clothing: 1.9 }
-    cellRelicPerPoint: 1.18, // balance-numbers.md "misc": 5% of Lv 16's Terror for its 3★ anchor relic, the Morale mod a star on a thrall, as Terror (D-1238); was 1.35
-    roomRelicPerPoint: 1.48, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic, the Morale mod a star (D-1238: reuses the held relic's Morale rule, D-1179); was 1.75
+    unmetPenalty: { Food: 1.9, Drink: 1.9, Hygiene: 0.95, Clothing: 0.95 } as Record<string, number>, // balance-numbers.md "misc": UNMET_ITEMS of a tier-1 item's Morale (D-0546); was { Food: 2.01, Drink: 2.01, Hygiene: 1.01, Clothing: 1.01 }
+    cellRelicPerPoint: 1.15, // balance-numbers.md "misc": 5% of Lv 16's Terror for its 3★ anchor relic, the Morale mod a star on a thrall, as Terror (D-1238); was 1.18
+    roomRelicPerPoint: 1.4, // balance-numbers.md "misc": 5% of Lv 16's Morale for its 3★ anchor relic, the Morale mod a star (D-1238: reuses the held relic's Morale rule, D-1179); was 1.48
     // balance.md: Morale needed to reach level L (index L). Every need through T1/2/3/4 ≈ Lv 9/14/18/20 (D-0300). Terror uses it too.
     // E-0039 r3: Lv 10–13 smoothed (12/18/25/34 → 8/14/21/31): the first tier-2 items now lift a level, where 5 → 12 was a
     // cliff the top fighter sat at for weeks (playtest 2); the anchors (Lv 9 / 14 / 18 / 20, D-0300) stay
@@ -462,14 +462,14 @@ export const P = {
     // E-0368 x3: the 1.36x-a-level curve left Lv 10-15 too cheap (Morale 31 / 87 at weeks 60 / 120 for a mean Lv 8 / 11): the middle
     // rises toward main's and past it, the top keeps 220 (the Lv 19 -> 20 step, 60, is 120x the Lv 4 -> 5 one and 9x the Lv 9 -> 10 one)
     // E-0368 x5: at the gate 21-24% and Morale-walled 9% (windows 25-40%, 10-40%): Lv 10-17 up about 15%
-    forLevel: [0, 0, 3, 6, 9, 12, 16, 20, 26, 32, 38, 45, 52, 59, 68, 77, 89, 102, 118, 137, 158, 181], // balance-numbers.md "morale": the Morale to reach L = the greatest convex minorant of 10 x what a merc on the row below gets on the walkthrough less one everyday moodlet's Morale at its level (at most 2: the leeway, D-1103 point 504; D-1132) (Lv 1 at 0), floored, its steps never shrinking (D-1057)
+    forLevel: [0, 0, 3, 6, 9, 12, 15, 19, 25, 31, 38, 45, 52, 59, 66, 74, 84, 96, 111, 130, 150, 172], // balance-numbers.md "morale": the Morale to reach L = the greatest convex minorant of 10 x what a merc on the row below gets on the walkthrough less one everyday moodlet's Morale at its level (at most 2: the leeway, D-1103 point 504; D-1132) (Lv 1 at 0), floored, its steps never shrinking (D-1057)
     traitMorale: { Diligent: -1, Lazy: 1, Depressive: -2, Pessimist: -1, Optimist: 1, Sanguine: 2, Avatar: 2 } as Record<string, number>, // balance-numbers.md "misc": the traits' old Morale points (D-0298); a point is morale.traitShare of the Morale to reach the merc's next level (D-1054)
     pointsPerWp: 10, // balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served
-    levelWp: [0.201, 0.201, 0.201, 0.201], // balance-numbers.md "morale": an item's draw a merc-week, one size at every tier: a merc's Lv 21 Morale goods over every need item (D-1103 point 1348: "Completeness is the goal but ONLy for t21. The 0.3 should be derived from that"); the completeness elsewhere is what the table's goods buy; was [0.379, 1.239, 2.664, 5.513]
-    dreadLevelWp: [0.256, 0.256, 0.256, 0.256], // balance-numbers.md "morale": a dread item's draw a thrall-week, every tier a thrall's dread goods at Lv 21 over every dread option (D-1103 point 1348, pegged to the mercs' one size); T = the thrall share z (0.78, D-1103 point 1269) x a merc's Morale goods and wage (D-1064); was [0.202, 0.661, 1.42, 2.938]
-    thrallWeight: 0.78, // balance-numbers.md "morale": the thrall share z, derived from company parity (D-1103 point 1269): the lowest of a thrall company's parity with a merc company at Lv 11 / 16 / 21 (0.841 / 0.792 / 0.783), rounded down to the hundredth (point 1337); a thrall's weight in the Morale staff's service, a merc's 1; was 0.75
+    levelWp: [0.19, 0.19, 0.19, 0.19], // balance-numbers.md "morale": an item's draw a merc-week, one size at every tier: a merc's Lv 21 Morale goods over every need item (D-1103 point 1348: "Completeness is the goal but ONLy for t21. The 0.3 should be derived from that"); the completeness elsewhere is what the table's goods buy; was [0.201, 0.201, 0.201, 0.201]
+    dreadLevelWp: [0.246, 0.246, 0.246, 0.246], // balance-numbers.md "morale": a dread item's draw a thrall-week, every tier a thrall's dread goods at Lv 21 over every dread option (D-1103 point 1348, pegged to the mercs' one size); T = the thrall share z (0.79, D-1103 point 1269) x a merc's Morale goods and wage (D-1064); was [0.256, 0.256, 0.256, 0.256]
+    thrallWeight: 0.79, // balance-numbers.md "morale": the thrall share z, derived from company parity (D-1103 point 1269): the lowest of a thrall company's parity with a merc company at Lv 11 / 16 / 21 (0.841 / 0.809 / 0.796), rounded down to the hundredth (point 1337); a thrall's weight in the Morale staff's service, a merc's 1; was 0.78
     traitShare: 0.05, // balance-numbers.md "misc": TRAIT_SHARE, an old point's share of the next level's Morale: D-0298's points on a level step of about 10 (D-1054); was 0.1
-    terrorForLevel: [0, 0, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 48, 55, 63, 71, 82, 95, 110, 126, 144], // balance-numbers.md "morale": Terror to reach L = the greatest convex minorant of 10 x what a thrall gets on the row below, its dread goods and its share of the Morale staff's service (T; no master's service, D-1063; the staff serve thralls, D-1067), floored, its steps never shrinking (D-1062)
+    terrorForLevel: [0, 0, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 48, 54, 61, 69, 78, 90, 105, 122, 139], // balance-numbers.md "morale": Terror to reach L = the greatest convex minorant of 10 x what a thrall gets on the row below, its dread goods and its share of the Morale staff's service (T; no master's service, D-1063; the staff serve thralls, D-1067), floored, its steps never shrinking (D-1062)
   },
 
   // ------------------------------------------------------------ D-0426 item 1, D-0449: Food and Drink are requirements (mercs.md "Food and Drink leave", loop.md rule 14; every number a placeholder for the balancer)
@@ -536,30 +536,31 @@ export const P = {
       rungs: [
         [22, 0], [25, 0], [28, 1], [31, 0], [34, 1], [38, 0], [42, 0], [46, 1], [50, 0], [54, 0],
         [59, 1], [64, 0], [70, 0], [76, 1], [82, 0], [88, 0], [94, 1], [101, 0], [108, 0], [115, 1],
-        [123, 0], [132, 0], [141, 1], [150, 0], [159, 0], [168, 1], [179, 0], [190, 0], [202, 1], [214, 0],
-        [226, 0], [238, 1], [253, 0], [268, 0], [283, 1], [300, 0], [317, 0], [334, 1], [351, 0], [370, 0],
-        [389, 1], [412, 0], [435, 0], [458, 1], [482, 0], [507, 0], [533, 1], [560, 0], [588, 0], [616, 1],
-        [644, 0], [672, 0], [701, 1], [735, 0], [770, 0], [805, 1], [841, 0], [878, 0], [915, 1], [958, 0],
-        [1002, 0], [1046, 1], [1094, 0], [1142, 0], [1190, 1], [1246, 0], [1302, 0], [1358, 1], [1420, 0], [1484, 0],
-        [1548, 1], [1619, 0], [1690, 0], [1761, 1], [1842, 0], [1923, 0], [2004, 1], [2093, 0], [2183, 0], [2273, 1],
-        [2374, 0], [2475, 0], [2576, 1], [2688, 0], [2800, 0], [2912, 1], [3033, 0], [3155, 0], [3277, 1], [3408, 0],
-        [3539, 0], [3670, 1], [3810, 0], [3950, 0], [4091, 1], [4240, 0], [4389, 0], [4538, 1], [4689, 0], [4840, 1],
-        [5240, 0], [5640, 0], [6040, 1], [6440, 0],
+        [123, 0], [131, 0], [139, 1], [148, 0], [157, 0], [166, 1], [177, 0], [189, 0], [201, 1], [213, 0],
+        [225, 0], [237, 1], [251, 0], [266, 0], [281, 1], [297, 0], [314, 0], [331, 1], [350, 0], [369, 0],
+        [389, 1], [412, 0], [435, 0], [458, 1], [485, 0], [512, 0], [539, 1], [568, 0], [597, 0], [626, 1],
+        [658, 0], [690, 0], [722, 1], [756, 0], [792, 0], [828, 1], [867, 0], [907, 0], [947, 1], [991, 0],
+        [1036, 0], [1082, 1], [1131, 0], [1180, 0], [1230, 1], [1286, 0], [1343, 0], [1400, 1], [1462, 0], [1524, 0],
+        [1587, 1], [1659, 0], [1732, 0], [1805, 1], [1886, 0], [1968, 0], [2050, 1], [2140, 0], [2231, 0], [2322, 1],
+        [2422, 0], [2523, 0], [2624, 1], [2733, 0], [2843, 0], [2954, 1], [3074, 0], [3195, 0], [3316, 1], [3446, 0],
+        [3577, 0], [3708, 1], [3847, 0], [3987, 0], [4128, 1], [4277, 0], [4427, 0], [4577, 1], [4735, 0], [4895, 0],
+        [5055, 1], [5383, 0], [5711, 0], [6040, 1], [6369, 0],
       ] as [number, number][],
       recruitRung: 2, // balance-numbers.md "prestige": D-1103 point 1362: the first recruit's own rung (the firstStar recruit Unknown), paid in week 3-4
       firstStar: 5,            // D-1103 point 1537 (the designer: "change the first recruit ticket you get from 4* to 5* from the prestige tier rewrad"); was 4, point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
       // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027, D-1178: the first relic prize is a finished relic, the later ones a
       // relic Unknown at the prize's star. A captive pays a recruit while no pens stand (D-0428)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[],
+      tierGiftSwaps: [[15, 16], [18, 19]] as [number, number][], // D-1103 point 2874 (Claude's): the prestige tiers whose gifts trade places (a 4★ captive and a 4★ relic each), as the tiers' events are written for a captive at 15 and 18, a relic at 16 and 19
       recruitTickets: 2,     // D-1028 ("first two tickets should be both recruits"): the first this many unit tickets the ladder pays are recruits, rung 0's counted (so the first captive prize is a recruit)
       // D-1099 point 4 ("add a few new prestige tiers to smooth out the tiers rewarding loot boxes of various rarties and values ... not too
       // big to break the game at that point"): box rungs, each between ladder rung `after` and the next (its Prestige midway, the main
       // ladder's places unmoved), paying a lootbox of `star` worth `worth` gold, opened at once. PLACEHOLDER worths and places: derived by
       // agent 4 (paper), each pegged to the economy where the paper reaches that rung
-      boxes: [{ after: 0, at: 11, star: 1, worth: 9 }, { after: 14, at: 83, star: 2, worth: 68 }, { after: 41, at: 417, star: 3, worth: 307 }, { after: 68, at: 1439, star: 4, worth: 738 }, { after: 102, at: 4761, star: 5, worth: 2853 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
+      boxes: [{ after: 0, at: 11, star: 1, worth: 9 }, { after: 14, at: 83, star: 2, worth: 68 }, { after: 41, at: 417, star: 3, worth: 307 }, { after: 71, at: 1680, star: 4, worth: 738 }, { after: 103, at: 5292, star: 5, worth: 2853 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
       // D-1099 point 25 (the designer: "the ladder keeps only its first two recruit prizes"): every later recruit prize is a lootbox, [rung, star,
       // worth gold]: a week of progress at the level the paper reaches that rung, its star by that level's tier row (D-1099 point 23). Written by the paper
-      prizeBoxes: [[10, 1, 56], [19, 2, 68], [28, 2, 197], [37, 2, 263], [46, 3, 307], [55, 3, 500], [64, 3, 638], [73, 4, 738], [82, 4, 1864], [91, 4, 2169], [99, 5, 2853]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
+      prizeBoxes: [[10, 1, 56], [19, 2, 68], [28, 2, 197], [37, 2, 263], [46, 3, 307], [55, 3, 500], [64, 3, 638], [73, 4, 738], [82, 4, 1864], [91, 4, 2169], [100, 5, 2853]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
       // D-1103 point 333 (the designer: "too many healing potions: instead just give more skill XP of various kinds. id suggest ditribution
       // is like 18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that"): every consumable rung's reward,
       // [rung, reward]: 'item:kind[:form][:star]' (the loot table's spelling; a specific Skill XP item's skill drawn from the rung's own
@@ -594,7 +595,7 @@ export const P = {
         [83, 'box:4:37'], [84, 'item:reroll:4.5'], [85, 'item:addSkill:martial:1'], [86, 'box:4:49'], [87, 'item:skillXp:generic:1'], [88, 'item:raise:best:5'],
         [88, 'item:addSkill:craft:3'], [89, 'item:heal:4.5'], [90, 'item:exalt:5'], [91, 'item:attrTrade'], [92, 'box:4:37'], [93, 'box:4:49'],
         [94, 'item:raise:generic:5'], [94, 'item:addSkill:martial:3'], [95, 'item:reroll:5'], [96, 'item:skillXp:generic:1'], [97, 'item:rerollAttack'], [97, 'item:annul'],
-        [98, 'box:4:37'], [100, 'item:heal:5'], [101, 'item:heal:5'], [103, 'item:reroll:5'],
+        [98, 'box:4:37'], [99, 'box:4:49'], [101, 'item:heal:5'], [102, 'item:heal:5'], [104, 'item:reroll:5'], // D-1103 point 2874: one more rung before manpower 39 (rung 99, Claude's box), the last ones moved with theirs
       ] as [number, string][],
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a relic ticket's); +½★ each full round of the prizes, up to 4★
     },
@@ -602,7 +603,7 @@ export const P = {
     // should be the difficulty cotrol"): the Prestige tiers, [rungs paid at least, name]: tier N makes the quests Lv N (quest/board.ts
     // worldLevel), each starting on the first rung whose landing level on the paper rounds to N (tier 3 on the first recruit's rung, so it
     // does not share tier 2's). The names are the scenario's ("prestige tier names are scenario dependant"). Was 14 standings (D-0629)
-    standings: [[0, 'Unknown'], [1, 'Obscure'], [3, 'Noticed'], [5, 'Mentioned'], [9, 'Familiar'], [14, 'Recognized'], [18, 'Well-Known'], [24, 'Reputable'], [29, 'Respected'], [35, 'Popular'], [40, 'Admired'], [46, 'Prominent'], [51, 'Renowned'], [56, 'Famous'], [62, 'Celebrated'], [67, 'Acclaimed'], [73, 'Illustrious'], [79, 'World-Famous'], [85, 'Fabled'], [91, 'Legendary'], [97, 'Legends Tier 1']] as [number, string][], // balance-numbers.md "prestige": D-1103 point 1603: tier N's first rung
+    standings: [[0, 'Unknown'], [1, 'Obscure'], [3, 'Noticed'], [5, 'Mentioned'], [9, 'Familiar'], [14, 'Recognized'], [18, 'Well-Known'], [24, 'Reputable'], [29, 'Respected'], [34, 'Popular'], [40, 'Admired'], [46, 'Prominent'], [52, 'Renowned'], [58, 'Famous'], [64, 'Celebrated'], [70, 'Acclaimed'], [76, 'Illustrious'], [82, 'World-Famous'], [88, 'Fabled'], [94, 'Legendary'], [100, 'Legends Tier 1']] as [number, string][], // balance-numbers.md "prestige": D-1103 point 1603: tier N's first rung
     lockedTiers: ['Legends Tier 2', 'Legends Tier 3', 'Legends Tier 4', 'Legends Tier 5', 'Legends Tier 6', 'Legends Tier 7', 'Legends Tier 8', 'Legends Tier 9', 'Legends Tier 10'], // the late game's, shown locked: "tiers 21-30 are for the (not yet designed) late game"
     // D-1103 point 1189 (the designer: "i think you can increase their shares from 20% to 30%. pls add half of this into the core balancing
     // table and make note of it"): a Prestige building's unique bonus is Effectiveness, bonusEff x its share (0 to 1, against the most at
@@ -624,7 +625,7 @@ export const P = {
     // one week back at the recount of every week number that is a multiple of `refillWeeks` (12, 24, ...), before that week's spend.
     grace: { weeks: 3, refillWeeks: 12 },
     roomPrestige: 0,        // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
-    purchase: [3, 9, 22, 45], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (never a Job slot, D-1103 point 2533; never a build, point 2793); was [2, 9, 22, 45]
+    purchase: [3, 10, 26, 49], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (never a Job slot, D-1103 point 2533; never a build, point 2793); was [3, 9, 22, 45]
   },
 
   // ------------------------------------------------------------ mercs, thralls, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")

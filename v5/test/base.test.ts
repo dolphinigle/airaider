@@ -98,7 +98,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Librarian', 'Lore', 1]); // D-1017; D-1103 pt 562: Librarian
     expect([job('Apothecary').name, job('Apothecary').skill, job('Apothecary').max]).toEqual(['Apothecary', 'Doctor', null]); // D-1070: the Doctor skill's workshop
-    expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 1, 'thrall']); // D-0866; D-1134: 1 (was 2, D-1017)
+    expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 1, 'any']); // D-0866; D-1103 point 2874: mercs too; D-1134: 1 (was 2, D-1017)
     expect(job('Torture Chamber').who).toBe('merc');
     expect([job('Armory').name, job('Armory').skill, job('Armory').max]).toEqual(['Quartermaster', 'Smithing', 1]); // D-1103 point 1268
     expect([job('Port').name, job('Port').skill, job('Port').max]).toEqual(['Shipwright', 'Crafting', 1]);
@@ -713,7 +713,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(s.base.buildings.Dormitory!.nodes.room).toBe(1);
   });
   it('P14, D-1103 point 2793: an upgrade holds its tier\'s one Prestige price, 3 at tier 1; a build none', () => {
-    expect(P.prestige.purchase).toEqual([3, 9, 22, 45]);
+    expect(P.prestige.purchase).toEqual([3, 10, 26, 49]); // D-1103 point 2874
     for (const b of ['Farm', 'Workshop', 'Mage Tower', 'Tavern']) expect(buildCost(b).prestige, b).toBe(0);
     expect(nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:flax')!, 0).prestige).toBe(3);
     expect(nodeCost('Farm', treeOf('Farm').find(n => n.id === 't2')!, 0).prestige).toBe(3); // D-1079: a tier step is the tier before's purchase
@@ -762,7 +762,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
       expect(treeOf(name).find(n => n.kind === 'slot')?.copyTiers ?? [], name).toEqual(slotTiers);
       expect(treeOf(name).filter(n => n.kind === 'toggle').map(n => `${n.label}:${n.consumes!.join('/')}`), name).toEqual(toggles);
     }
-    expect(JOBS.Colosseum![0]!.who).toBe('thrall');
+    expect(JOBS.Colosseum![0]!.who).toBe('any');
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
     build(s, 'Garden');
     week(s);
@@ -929,10 +929,10 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
 describe('goods (B19, B20, B31)', () => {
   it('balance-numbers.md "goods": a gathered unit is its work; a made good is its inputs + its work (D-1103 point 972: no 5% chain bonus)', () => {
     expect(balanceJson.productionBonus).toBe(0); // D-1103 point 972: "you can ditch the 5%"
-    expect(goodValue('vegetables')).toBeCloseTo(unitWork('vegetables', []), 3); // gathered from nothing
+    expect(Math.abs(goodValue('vegetables') - unitWork('vegetables', []))).toBeLessThan(0.00051); // gathered from nothing (the value kept to 3 places, the work to 4)
     expect(goodValue('vegetables')).toBe(P.morale.levelWp[0]); // D-1103 points 974, 977: a T1 need good's unit is a merc-week of the T1 item (was 1 WP)
     expect(goodValue('linen')).toBeCloseTo(inputUnits('linen', ['flax'], 'flax') * goodValue('flax') + unitWork('linen', ['flax']), 2); // flax -> linen
-    expect(goodValue('feast')).toBe(goodValue('vegetables')); // D-1103 point 1348: one goods size, a need good of any tier is one 0.201 WP unit (R79; was: feast worth more)
+    expect(goodValue('feast')).toBe(goodValue('vegetables')); // D-1103 point 1348: one goods size, a need good of any tier is one 0.19 WP unit (R79; was: feast worth more)
   });
   it('B19: goods never sell for gold; the Market prices a goods ware at the markup', () => {
     const s = rich();

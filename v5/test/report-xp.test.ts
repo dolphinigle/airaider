@@ -71,7 +71,7 @@ describe('report XP (D-0540)', () => {
   it('a Job skill that passes the rest this week levels the unit at once and is about the level-up (D-1094 point 33)', () => {
     const s = clone(s0), m = s.roster.mercs.find(x => { const j = jobOf(s, x.id), k = j && JOBS[j.building]?.[j.job]?.skill; return !!k && !!x.skills[k]; })!;
     const j = jobOf(s, m.id)!, k = JOBS[j.building]![j.job]!.skill!;
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50; s.stock.fruit = 50; // Lv 2's Morale (P.morale.forLevel[2] 3, D-1103 points 1348-1350; was 0): the two Food goods
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50; s.stock.fruit = 50; s.base.buildings.Tavern = makeBuilding('Tavern'); s.stock.water = 50; // Lv 2's Morale (P.morale.forLevel[2] 3, D-1103 points 1348-1350; was 0): the two Food goods and water (point 2874: two goods less the unmet Clothing are 2.85)
     for (const v of Object.values(m.skills)) { v!.level = 1; v!.xp = 0; }
     m.level = 1; m.skills[k]!.xp = skillXpNeed(1) - 0.01; m.moodlets = []; // D-1103 point 1461: a story's −1 from an earlier week would hold Lv 2's Morale back
     resolve(s);
@@ -97,7 +97,7 @@ describe('report skill level-ups (D-0543)', () => {
 
   it('a skill one XP short levels up and is in the report, its comment and the text report', () => {
     const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
-    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50; s.stock.fruit = 50; // Lv 2 is supported (P.morale.forLevel[2] is 3 since D-1103 points 1348-1350, was 0): the two Food goods' Morale
+    s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50; s.stock.fruit = 50; s.base.buildings.Tavern = makeBuilding('Tavern'); s.stock.water = 50; // Lv 2 is supported (P.morale.forLevel[2] is 3 since D-1103 points 1348-1350, was 0): the two Food goods' and water's Morale (point 2874)
     sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = skillXpNeed(1) - 0.01; m.moodlets = []; // D-1103 point 1461: no earlier story's −1
     const other = (Object.keys(m.skills) as SkillName[]).find(x => x !== skill)!; m.skills[other]!.level = Math.max(4, m.skills[other]!.level); // its top skill stays above: no level-up, only the skill-up (D-1158: 4, as a boosted Lv 1 week can carry to Lv 3)
     m.level = Math.max(...Object.values(m.skills).map(v => v!.level));
@@ -132,6 +132,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     resolveWeek(s, [], []);
     for (const x of s.report!.morale) x.before = x.after; // no Morale swing, so no level lost to Morale (D-1101 point 4) in this fixture
     for (const x of Object.values(s.report!.xp ?? {})) delete x.leveled; // no level-up note in this fixture (D-1237: the RNG stream moved; a week's XP levelled one merc)
+    s.report!.skillUps = []; // nor a skill-up's (D-1103 point 2874: the auto-player's week 3 moved with the Morale table)
     const squad = s.roster.mercs.slice(0, 2).map(m => m.id);
     const ticket = { id: 'tq', kind: 'recruit' as const, star: 3, level: 3, leans: [], text: 'Stranger (recruit) ★★★: a drifter', from: 'quest' as const, week: s.week };
     s.quest.run = { squad, result: 'win', quest: { title: 'Rats at the Ford', nodes: [] }, injuries: {}, banked: { gold, goods: {}, tickets: [ticket] }, paid: gold } as unknown as typeof s.quest.run;

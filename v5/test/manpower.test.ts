@@ -5,7 +5,7 @@
 // superseding D-0816's headcount) is tested in thrall-rework.test.ts.
 import { describe, expect, it } from 'vitest';
 import { choices, estimateQuest, newGame, P, step, moraleSources, weekPlan } from '../src/engine';
-import { JOBS } from '../src/engine/data';
+import { JOBS, LEDGER } from '../src/engine/data';
 import {
   applyBaseCommand, canWork, workerWp, claimRungs, consumeNeeds, houseUnit, joinBlock, limitLines, makeBuilding, manpowerFits, manpowerLimit, manpowerUsed,
   manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overWarning, rungAt, rungManpower, runHomeWork, treeOf, workBlock, workFits, overWork, workingIds, workingManpower,
@@ -308,8 +308,8 @@ describe('Thrall masters and the mercs-only Jobs', () => {
     expect(ev.some(e => e.t === 'error')).toBe(true);
     expect(s.base.buildings[TC]!.jobs[0]!.workers).toEqual([]);
   });
-  it('D-0845: the Steward and the Trafficker take mercs only; a thrall cannot, a merc can (D-1103 points 1095, 1644, 1646: both Trainers, the Envoy and the Recruiter take thralls)', () => {
-    const named: [string, string][] = [['Captive Market', 'Trafficker'], ['Guild Hall', 'Steward']]; // D-1122: the Market's Trader is gone
+  it('D-0845: the Trafficker takes mercs only; a thrall cannot, a merc can (D-1103 points 1095, 1644, 1646, 2874: both Trainers, the Envoy, the Recruiter, the Steward and the Gladiator take either)', () => {
+    const named: [string, string][] = [['Captive Market', 'Trafficker']]; // D-1122: the Market's Trader is gone
     const s = game();
     const [t] = thralls(s, 1), m = s.roster.mercs[0]!;
     for (const [b, name] of named) {
@@ -322,6 +322,8 @@ describe('Thrall masters and the mercs-only Jobs', () => {
     // a plain worker Job open to both; D-1103 point 1095: so are both Trainer seats
     expect(JOBS['Work Yard']![0]!.who).toBe('any');
     for (const b of ['Training Ground', 'Training Pit']) expect(JOBS[b]!.find(x => x.name === 'Trainer')!.who, b).toBe('any');
-    expect([JOBS.Inn![0]!.who, JOBS.Embassy![0]!.who]).toEqual(['any', 'any']);
+    expect([JOBS.Inn![0]!.who, JOBS.Embassy![0]!.who, JOBS['Guild Hall']![0]!.who, JOBS.Colosseum![0]!.who]).toEqual(['any', 'any', 'any', 'any']);
+    // point 2874: a company of one kind can staff every Prestige building (the paper's ten staff at Lv 21)
+    for (const b of LEDGER.buildings.filter(x => x.category === 'Prestige')) for (const j of JOBS[b.name] ?? []) expect(j.who, b.name).toBe('any');
   });
 });

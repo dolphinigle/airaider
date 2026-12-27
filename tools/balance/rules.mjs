@@ -37,9 +37,9 @@ export function checkRules(D, C, ops) {
   }
   if (T.INCREMENT !== 0.5 || P(1) !== 1) bad('R2', `INCREMENT ${T.INCREMENT} or Lv 1's WP ${P(1)}`, 'INCREMENT');
   // R8: the designer's manpower and splits
-  const MAN = { 1: T.STARTERS, 6: 10, 11: 19, 16: 28, 21: 38 }; // D-1103 point 1348: the limits at the macro rows (the rows between on the smooth curve)
+  const MAN = { 1: T.STARTERS, 6: 10, 11: 19, 16: 29, 21: 39 }; // D-1103 points 1348, 2874: the limits at the macro rows (the rows between on the smooth curve)
   for (const [L, m] of Object.entries(MAN)) if (row(+L).m !== m) bad('R8', `Lv ${L}: manpower ${row(+L).m}, the designer's ${m}`, 'MANPOWER');
-  for (const [L, sp] of [[6, [2, 5, 2, 1]], [11, [3, 9, 4, 3]], [16, [3, 15, 6, 4]], [21, [3, 24, 9, 5]]]) { const r = row(L), got = [r.squad, Math.round(r.producers * 1e6) / 1e6, r.pStaff, r.free]; if (!eqJ(got, sp)) bad('R8', `Lv ${L}: squad / producers (the Morale staff among them) / Prestige staff / free ${got.join(' / ')}, the designer's ${sp.join(' / ')} (D-1103 point 1348)`, 'the staff rows'); }
+  for (const [L, sp] of [[6, [2, 5, 2, 1]], [11, [3, 9, 4, 3]], [16, [3, 15, 7, 4]], [21, [3, 24, 10, 5]]]) { const r = row(L), got = [r.squad, Math.round(r.producers * 1e6) / 1e6, r.pStaff, r.free]; if (!eqJ(got, sp)) bad('R8', `Lv ${L}: squad / producers (the Morale staff among them) / Prestige staff / free ${got.join(' / ')}, the designer's ${sp.join(' / ')} (D-1103 points 1348, 2874)`, 'the staff rows'); }
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).m < row(L - 1).m) bad('R8', `Lv ${L}: manpower falls`, 'MANPOWER');
   // R9 (D-1105, the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for medium/hard/nightmare quests"): the squad is the
   // difficulty's, easy 2 (1 until the manpower row holds SQUAD_MANPOWER, D-1103 point 925), medium and harder 3, and the row's squad column
@@ -55,7 +55,7 @@ export function checkRules(D, C, ops) {
   // R11: the staff rows
   for (const L of LEVELS) if (L <= 7 && row(L).mStaff !== 0) bad('R11', `Lv ${L}: ${row(L).mStaff} Morale staff before the bought place`, 'MORALE_STAFF');
   for (const L of LEVELS) if (row(L).mStaff !== 0) bad('R11', `Lv ${L}: ${row(L).mStaff} Morale staff apart from the producers (D-1103 point 1348: lumped)`, 'MORALE_STAFF');
-  for (const [L, n] of [[6, 2], [11, 4], [16, 6], [21, 9]]) if (row(L).pStaff !== n) // the macro rows (point 1350: Lv 2's 1 went to the smooth curve) bad('R11', `Lv ${L}: Prestige staff ${row(L).pStaff}, not ${n}`, 'PRESTIGE_STAFF');
+  for (const [L, n] of [[6, 2], [11, 4], [16, 7], [21, 10]]) if (row(L).pStaff !== n) /* the macro rows (point 1350: Lv 2's 1 went to the smooth curve) */ bad('R11', `Lv ${L}: Prestige staff ${row(L).pStaff}, not ${n}`, 'PRESTIGE_STAFF');
   // R13: WP is shown x10; 1 WP = 10 gold
   if (T.POINTS_PER_WP !== 10 || T.WP_TO_GOLD !== 10 || W('morale.pointsPerWp') !== 10 || W('prestige.buildingPerW') !== 10 || C.P.base.wpToGold !== 10) bad('R13', 'Morale, Prestige or gold is not 10 a WP', 'POINTS_PER_WP, WP_TO_GOLD');
   // R14, R15: the tier anchors
@@ -300,7 +300,7 @@ export function checkRules(D, C, ops) {
   // D-1161 (D-1103 point 648: "actually lets just use 10 for good number."; "the above table should finish as 36."): 10 by Lv 4, then the
   // row + 1, 36 at Lv 21 (Lv 17-20 smoothed from Lv 16's), whole and never falling
   const lr = D.prestige.limitRow;
-  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5 }) /* D-1103 point 1358: the early plateau gone */ || T.MANPOWER_LIMIT_OVER !== 0 || T.MANPOWER_LIMIT_TOP !== 38 || D.prestige.manpowerBase !== 5 || lr.at(-1) !== 38) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT'); // D-1103 point 1052: +1 a rung, so 10 comes at ◆47, not by Lv 4
+  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5 }) /* D-1103 point 1358: the early plateau gone */ || T.MANPOWER_LIMIT_OVER !== 0 || T.MANPOWER_LIMIT_TOP !== 39 || D.prestige.manpowerBase !== 5 || lr.at(-1) !== 39 || D.prestige.manpowerBase + D.prestige.rungs.reduce((a, r) => a + r[1], 0) !== 40 /* D-1103 point 2874: the ladder ends at 40 */) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT'); // D-1103 point 1052: +1 a rung, so 10 comes at ◆47, not by Lv 4
   lr.forEach((x, i) => { if (x !== Math.round(x) || (i && x < lr[i - 1]) || (x < Math.round(row(i + 1).m) + T.MANPOWER_LIMIT_OVER)) bad('R77', `Lv ${i + 1}: the limit row is ${x} (whole, never falling, at least the row + ${T.MANPOWER_LIMIT_OVER})`, 'MANPOWER_LIMIT_TOP'); });
   for (let L = 5; L <= T.MAX_LEVEL; L++) if (D.prestige.limitAt[L - 1] + 1e-9 < Math.round(row(L).m) + T.MANPOWER_LIMIT_OVER) bad('R77', `Lv ${L}: the rungs paid by its reach give ${D.prestige.limitAt[L - 1]} manpower, the row + ${T.MANPOWER_LIMIT_OVER} is ${row(L).m + T.MANPOWER_LIMIT_OVER}`, 'RUNG_WEEKS');
   // R121 (D-1103 point 930: "dorm prices go progressively up instead of on ladders"; D-1161: "thrall rooms should be the same"): room k at the

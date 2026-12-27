@@ -104,6 +104,8 @@ function plan(): Plan {
     manpower[a] = 1;
     if (ups.length === 1) { let m = a + 1; for (let k = a + 2; k < end; k++) if (Math.abs(rungAt(k) - mid) < Math.abs(rungAt(m) - mid)) m = k; manpower[m] = 1; }
   }
+  // D-1103 point 2874: tiers whose gifts trade places, so each tier's event (data/tier-events.json, written for its prize) stays true
+  for (const [a, b] of P.prestige.ladder.tierGiftSwaps) swap(T[a - 1]![0] - 1, T[b - 1]![0] - 1);
   plannedFor = P.prestige.standings;
   return (planned = { src, extras, manpower });
 }
