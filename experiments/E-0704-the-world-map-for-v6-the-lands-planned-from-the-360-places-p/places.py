@@ -1,5 +1,5 @@
 """places.py: the 360 places on the painted map (round 17). Landmarks lie where they were painted (read/*.txt through join.py's boxes and warp.py's bend); the lands follow them (each kingdom's plan is bent until its landmarks lie on the painted ones); the ordinary places get free ground in their own land, spread out, on coast or river where they need it. -> raw/plan/map.npz (own = kingdom, area = land, ids = place + 1; 10 px a unit), raw/plan/map.json (spots, boxes, candidates), raw/look-r/pl-<kingdom>.png to look at. A hand choice of the ordinary spots is read from spots.txt (place | x,y)."""
-import json, os, re, numpy as np
+import json, os, re, sys, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage as nd
 from scipy.interpolate import RBFInterpolator
@@ -32,8 +32,9 @@ BOX[311] = [34.2, 59.2, 38.9, 65.1]   # the forge was painted anew beside the gi
 CBOX.pop('siege', None)   # inside the royal city; the canal city is the Empire's lower city
 mid = lambda v: ((v[0] + v[2]) / 2, (v[1] + v[3]) / 2)
 # 2. land and sea of the painting: blue that hangs together with the edge of the map
-yy, xx = np.mgrid[0:H, 0:W] / K; a = np.array(Image.open('raw/pics/world-5.png').convert('RGB').resize((W, H), Image.BOX)).astype(float); lo = nd.gaussian_filter(a, (6, 6, 0)); wat = (lo[..., 2] > lo[..., 0] + 28) & (lo[..., 2] > lo[..., 1] - 6); plan_sea = np.kron(z['sea'], np.ones((5, 5), bool))[::2, ::2]
+yy, xx = np.mgrid[0:H, 0:W] / K; a = np.array(Image.open('raw/pics/world-6.png').convert('RGB').resize((W, H), Image.BOX)).astype(float); lo = nd.gaussian_filter(a, (6, 6, 0)); wat = (lo[..., 2] > lo[..., 0] + 28) & (lo[..., 2] > lo[..., 1] - 6); plan_sea = np.kron(z['sea'], np.ones((5, 5), bool))[::2, ::2]
 far_in = nd.distance_transform_edt(~plan_sea) / K; wat &= far_in < 5; wat |= nd.distance_transform_edt(plan_sea) / K > 5; g, n = nd.label(nd.binary_opening(np.pad(wat, 12, constant_values=True), iterations=4)); sea = (g == g[8, 8])[12:-12, 12:-12]; sea = nd.gaussian_filter(sea.astype(float), 3) > .5
+fix = Image.new('L', (W, H)); [ImageDraw.Draw(fix).polygon([tuple(float(v) * K for v in q.split(',')) for q in l.split()], fill=1) for l in open('coast.txt').read().splitlines()[1:]]; sea &= ~(nd.gaussian_filter(np.array(fix, dtype=float), 2) > .4)
 g, n = nd.label(~sea); c = np.bincount(g.ravel()); c[0] = 0; sea |= (c < 150)[g] & ~sea
 # 3. kingdoms: the pieces of the join, smoothed
 pc = np.array(Image.open('raw/plan/pieces.png')).astype(int) - 1; ix = nd.distance_transform_edt(pc > 8, return_indices=True)[1]; pc = pc[ix[0], ix[1]]; own = np.stack([nd.gaussian_filter((pc == i).astype('float32'), 6) for i in range(9)]).argmax(0)
@@ -86,6 +87,17 @@ for i, l in enumerate(LANDS):
         if LANDOF.get(p) == i: q |= ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2)) ** 2 < .8
     loose = m_ & ~q; area[q] = i
     if loose.any(): v = (area >= 0) & ~loose & (own == k_) & (area != i); ix = nd.distance_transform_edt(~v, return_indices=True)[1]; area[loose] = area[ix[0], ix[1]][loose]
+# ground read off the painting (ground.txt, by Sonnet): a city along its wall, a place along its own buildings; it overrules all distances
+POLY, TOWNS = {}, {}
+for l in open('ground.txt').read().splitlines()[1:] if os.path.exists('ground.txt') else []:
+    c = l.split(' | '); im_ = Image.new('L', (W, H)); ImageDraw.Draw(im_).polygon([tuple(float(v) * K for v in q.split(',')) for q in c[1].split()], fill=1); (TOWNS if c[0].startswith('CITY') else POLY)[c[0][5:] if c[0].startswith('CITY') else int(c[0])] = np.array(im_) > 0
+for k, m in TOWNS.items():
+    i = LK.index(k); k_ = KEYS.index(LANDS[i]['owner']); m = m.copy()
+    for p in POLY:
+        if LANDOF.get(p) == i: m |= POLY[p]
+    m = nd.gaussian_filter(m.astype(float), 2) > .5; g, n = nd.label(m); c = np.bincount(g.ravel()); c[0] = 0; m &= (c > 400)[g]; m &= (own == k_) & ~sea; loose = (area == i) & ~m
+    if loose.any(): v = (area >= 0) & (area != i) & (own == k_); ix = nd.distance_transform_edt(~v, return_indices=True)[1]; area[loose] = area[ix[0], ix[1]][loose]
+    area[m] = i
 missing = [LK[i] for i in range(len(LANDS)) if LK[i] not in MERGE and not (area == i).any()]
 print('sea', round(sea.mean(), 3), 'lands without ground', missing); print({LK[i]: round((area == i).sum() / 100, 1) for i in range(len(LANDS)) if (area == i).any()})
 print('landmarks off their land', [(p, L[p]['name'], LK[LANDOF[p]]) for p in BOX if p in LANDOF and area[int(np.clip(mid(BOX[p])[1] * 10, 0, 899)), int(np.clip(mid(BOX[p])[0] * 10, 0, 1599))] != LANDOF[p]])
@@ -96,7 +108,7 @@ for p, v in BOX.items(): e = np.hypot((xx - mid(v)[0]) / ((v[2] - v[0]) / 2), (y
 spots = {p: mid(v) for p, v in BOX.items()}; free = [p for p in range(360) if p not in BOX]; hand = {}
 if os.path.exists('spots.txt'): hand = {int(r.split('|')[0]): tuple(map(float, r.split('|')[1].split(','))) for r in open('spots.txt') if r.strip() and r[0].isdigit()}
 CAND = {}
-for i in sorted({LANDOF[p] for p in free}):
+for i in sorted({LANDOF[p] for p in free}) if 'look' in sys.argv or len(hand) < len(free) - 4 else []:   # only when places are still to be chosen
     ps = [p for p in free if LANDOF[p] == i]; m = np.argwhere(area == i)[::7]; P = m[:, ::-1] / K; b = block[m[:, 0], m[:, 1]]; e = dl[m[:, 0], m[:, 1]]; val = np.minimum(b, 2.2) + .6 * np.minimum(e, 1.5); got = []; want = len(ps) + 4 + sum(SITE[p] in ('coast', 'river') for p in ps)
     base = np.minimum(b, e + .4)
     for t in range(want):
@@ -107,24 +119,44 @@ for i in sorted({LANDOF[p] for p in free}):
     for p in sorted(ps, key=lambda p: SITE[p] not in ('coast', 'river')):
         f = {'coast': ds, 'river': dr}.get(SITE[p]); j = min(left, key=lambda j: (f[int(got[j][1] * 10), int(got[j][0] * 10)] if f is not None else 0) + .35 * j); left.remove(j); spots[p] = got[j]
 spots.update(hand)
+def win(q, pad=20): y_, x_ = np.nonzero(q); return (slice(max(0, y_.min() - pad), y_.max() + pad + 1), slice(max(0, x_.min() - pad), x_.max() + pad + 1))
+for p in free:
+    if p in POLY: w_ = win(POLY[p]); d_ = nd.distance_transform_edt(POLY[p][w_]); j = np.unravel_index(d_.argmax(), d_.shape); spots[p] = ((j[1] + w_[1].start) / K, (j[0] + w_[0].start) / K)
 for p in free:   # a coast place stands at the sea, a river place at a river, in its own land, clear of the landmarks and of the others
-    if SITE[p] in ('coast', 'river'): to = ds if SITE[p] == 'coast' else dr; m = np.argwhere((area == LANDOF[p]) & (block > .5))[::3]; P = m[:, ::-1] / K; o_ = np.min([np.hypot(P[:, 0] - x, P[:, 1] - y) for q, (x, y) in spots.items() if q != p and q not in BOX], 0); c_ = np.abs(to[m[:, 0], m[:, 1]] - 1.1) * 2 + .12 * np.hypot(P[:, 0] - spots[p][0], P[:, 1] - spots[p][1]) + 2 * np.clip(2.6 - o_, 0, None); spots[p] = tuple(P[c_.argmin()])
+    if SITE[p] in ('coast', 'river') and p not in POLY: to = ds if SITE[p] == 'coast' else dr; m = np.argwhere((area == LANDOF[p]) & (block > .5))[::3]; P = m[:, ::-1] / K; o_ = np.min([np.hypot(P[:, 0] - x, P[:, 1] - y) for q, (x, y) in spots.items() if q != p and q not in BOX], 0); c_ = np.abs(to[m[:, 0], m[:, 1]] - 1.1) * 2 + .12 * np.hypot(P[:, 0] - spots[p][0], P[:, 1] - spots[p][1]) + 2 * np.clip(2.6 - o_, 0, None); spots[p] = tuple(P[c_.argmin()])
+for p in hand:   # a spot chosen on the painting stays where it is: its land comes to it
+    x, y = hand[p]; iy, ix_ = int(y * 10), int(x * 10)
+    if p in POLY or area[iy, ix_] == LANDOF[p] or sea[iy, ix_] or own[iy, ix_] != KEYS.index(KING_OF[p]) or LK[area[iy, ix_]] in CITY: continue
+    area[(np.hypot(xx - x, yy - y) < 2.1) & (own == KEYS.index(KING_OF[p])) & ~sea & (block > .3) & ~np.isin(area, [LK.index(k) for k in TOWNS])] = LANDOF[p]; print('land brought to', L[p]['name'])
+for p in free:   # a place that has its ground stands in the middle of it; one whose land has moved away goes to the nearest free ground of its land
+    if p in POLY: continue
+    x, y = spots[p]
+    if area[int(y * 10), int(x * 10)] != LANDOF[p]: m = np.argwhere((area == LANDOF[p]) & (block > .4))[::3]; P = m[:, ::-1] / K; o_ = np.min([np.hypot(P[:, 0] - a_, P[:, 1] - b_) for q, (a_, b_) in spots.items() if q != p and q not in BOX], 0); spots[p] = tuple(P[(np.hypot(P[:, 0] - x, P[:, 1] - y) + 3 * np.clip(3 - o_, 0, None) + 2 * np.clip(1.2 - np.minimum(ds, dl)[m[:, 0], m[:, 1]], 0, None)).argmin()]); print('moved onto its land', L[p]['name'], (x, y), '->', spots[p])
 print('ordinary spots outside their land', [(p, L[p]['name']) for p in free if area[int(spots[p][1] * 10), int(spots[p][0] * 10)] != LANDOF[p]]); print('coast places from the sea', {L[p]['name']: round(float(ds[int(spots[p][1] * 10), int(spots[p][0] * 10)]), 1) for p in free if SITE[p] == 'coast'}, 'river places from a river', {L[p]['name']: round(float(dr[int(spots[p][1] * 10), int(spots[p][0] * 10)]), 1) for p in free if SITE[p] == 'river'})
 # 6. every place its own ground: in each land the ground nearest to it, a landmark's picture is always its own
 ids = np.zeros((H, W), int)
 for i in np.unique(area[area >= 0]):
-    ps = [p for p in range(360) if LANDOF.get(p) == i]; m = np.argwhere(area == i); x, y = m[:, 1] / K, m[:, 0] / K; D = []
+    ps = [p for p in range(360) if LANDOF.get(p) == i]; m = np.argwhere(area == i); x, y = m[:, 1] / K, m[:, 0] / K; D = []; w_ = win(area == i)
     for p in ps:
-        if p in BOX: v = BOX[p]; rx, ry = (v[2] - v[0]) / 2, (v[3] - v[1]) / 2; e = np.hypot((x - mid(v)[0]) / rx, (y - mid(v)[1]) / ry); D.append((e - 1) * min(rx, ry))
+        if p in POLY: q_ = POLY[p][w_]; assert q_.any(), p; e = nd.distance_transform_edt(~q_) - nd.distance_transform_edt(q_); e = e[m[:, 0] - w_[0].start, m[:, 1] - w_[1].start]; D.append(e / K - (e < 0) * 50)
+        elif p in BOX: v = BOX[p]; rx, ry = (v[2] - v[0]) / 2, (v[3] - v[1]) / 2; e = np.hypot((x - mid(v)[0]) / rx, (y - mid(v)[1]) / ry); D.append((e - 1) * min(rx, ry))
         else: D.append(np.hypot(x - spots[p][0], y - spots[p][1]) - .9)
     ids[m[:, 0], m[:, 1]] = np.array(ps)[np.argmin(D, 0)] + 1
-for p in SEA_OWNER: v = BOX[p]; e = ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2 + .2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2 + .2)) ** 2; ids[(e < 1) & (sea | (ids == 0))] = p + 1; own[(e < 1.2) & sea] = KEYS.index(SEA_OWNER[p])
+gl, _ = nd.label(~sea); inring = np.zeros((H, W), bool)   # a small island under a landmark of the sea belongs to that landmark, not to a place on the mainland
+for p in SEA_OWNER: v = BOX[p]; inring |= ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2 + .2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2 + .2)) ** 2 < 1.15
+cl = np.bincount(gl.ravel()); cl[0] = 1; isle_ = (np.bincount(gl.ravel(), weights=inring.ravel()) / cl > .5)[gl] & ~sea
+for p in SEA_OWNER:
+    if p in POLY: ids[ids == p + 1] = 0; ids[POLY[p]] = p + 1; own[POLY[p]] = KEYS.index(SEA_OWNER[p]); continue
+    v = BOX[p]; e = ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2 + .2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2 + .2)) ** 2; t = (e < 1) | (isle_ & (e < 1.5))
+    for q, u in BOX.items():   # beside another landmark each keeps the side nearer to its own middle
+        if q != p and u[0] < v[2] + 1 and u[2] > v[0] - 1 and u[1] < v[3] + 1 and u[3] > v[1] - 1: t &= (e < ((xx - mid(u)[0]) / ((u[2] - u[0]) / 2)) ** 2 + ((yy - mid(u)[1]) / ((u[3] - u[1]) / 2)) ** 2)
+    ids[t] = p + 1; own[(e < 1.2) & sea] = KEYS.index(SEA_OWNER[p])
 size = np.bincount(ids.ravel(), minlength=361)[1:] / 100; print('own ground, units²: least', size.min(), 'median', np.median(size).round(1), 'most', size.max(), 'small', [(p, L[p]['name'], LK[LANDOF[p]] if p in LANDOF else 'sea', round(size[p], 1)) for p in range(360) if size[p] < 2])
 print('ordinary places too near a landmark', [(p, L[p]['name'], round(float(block[int(spots[p][1] * 10), int(spots[p][0] * 10)]), 1)) for p in free if block[int(spots[p][1] * 10), int(spots[p][0] * 10)] < .5]); print('ordinary', len(free), 'landmarks', len(BOX))
 np.savez_compressed('raw/plan/map.npz', own=own, area=area, ids=ids, sea=sea); json.dump(dict(spots={p: [round(float(v), 2) for v in s] for p, s in spots.items()}, box={p: [round(float(q), 2) for q in v] for p, v in BOX.items()}, city={k: [round(float(q), 2) for q in v] for k, v in CBOX.items()}, land={p: LK[i] for p, i in LANDOF.items()}, king=KING_OF, cand={LK[i]: [[round(float(v), 1) for v in q] for q in c] for i, c in CAND.items()}, free=free), open('raw/plan/map.json', 'w'))
 # 7. pictures to choose by: a kingdom at a time, the lands' edges white, landmarks ringed grey, free spots numbered
 if 'look' in __import__('sys').argv:
-    J = Image.open('raw/pics/world-5.png').convert('RGB'); F_ = lambda s: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', s); num = {}; edge = Image.fromarray(((nd.maximum_filter(area, 3) != nd.minimum_filter(area, 3)) & ~sea).astype('uint8') * 255).resize((4000, 2250), 0); J.paste((255, 255, 255), mask=edge); d = ImageDraw.Draw(J); txt = {k: [] for k in KEYS}; n = 0
+    J = Image.open('raw/pics/world-6.png').convert('RGB'); F_ = lambda s: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', s); num = {}; edge = Image.fromarray(((nd.maximum_filter(area, 3) != nd.minimum_filter(area, 3)) & ~sea).astype('uint8') * 255).resize((4000, 2250), 0); J.paste((255, 255, 255), mask=edge); d = ImageDraw.Draw(J); txt = {k: [] for k in KEYS}; n = 0
     for i in sorted(CAND, key=lambda i: (KEYS.index(LANDS[i]['owner']), i)):
         k = LANDS[i]['owner']; ps = [p for p in free if LANDOF[p] == i]; first = n + 1
         for x, y in CAND[i]: n += 1; num[n] = [round(float(x), 1), round(float(y), 1)]; t = str(n); d.ellipse([x * 25 - 17, y * 25 - 17, x * 25 + 17, y * 25 + 17], fill=(255, 235, 60), outline=(0, 0, 0), width=3); d.text((x * 25, y * 25), t, fill=(0, 0, 0), font=F_(17), anchor='mm')

@@ -1,0 +1,77 @@
+[
+[
+"sense",
+[
+{
+"id": "e5408-2",
+"fault": "Tense slips from \"is over\" to \"was in the way\", and \"it\" seems to mean the feast.",
+"better": "Once the feast was over, the floor was in the way of the boats.",
+"serious": 2
+}
+]
+],
+[
+"same",
+[
+{
+"ids": [
+"e5418-3",
+"e5418-4"
+],
+"alike": "Dry winter lowers the water, mercs enter an old ruin, bring home old jewelry",
+"serious": 3
+},
+{
+"ids": [
+"e5418-1",
+"e5418-4"
+],
+"alike": "Dry winter opens a water-blocked place, someone climbs in, old jewelry comes home",
+"serious": 3
+},
+{
+"ids": [
+"e5379-2",
+"e5404-2"
+],
+"alike": "Storm threatens goods drying outdoors, mercs rescue them, owners give a share",
+"serious": 3
+},
+{
+"ids": [
+"e5400-4",
+"e5404-3"
+],
+"alike": "Owners with surplus food and worn-out gear trade it for our old gear",
+"serious": 2
+},
+{
+"ids": [
+"e5412-2",
+"e5419-4"
+],
+"alike": "Battlefield ghost joins the night guards for a game; only the result differs",
+"serious": 2
+},
+{
+"ids": [
+"e5376-4",
+"e5383-4"
+],
+"alike": "Dead soldiers rise nightly to refight their old battle; only the result differs",
+"serious": 2
+}
+]
+],
+[
+"told",
+[
+{
+"new": "e5408-2",
+"old": null,
+"same": "",
+"serious": 1
+}
+]
+]
+]
