@@ -12,7 +12,17 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NEXT: the designer reads the table, then the drawing (after round 27)
+## AFTER THE COMPACT: draw (point 3101, the designer: "after that you can regenrate")
+
+All 53 of tier 1 above ground are drawn and fine (rounds 33 to 37). The table is rechecked (round 38). In this order:
+1. **The Gate at tier 1 again** (its picture still has a painted road): move `raw/pics/solo-gate-t1.png` to `raw/pics/old35/`, then draw.
+2. **Tier 1 below ground, 48 rooms;** the Library and the Museum are already drawn and stay. One handful first (about six, very different), checked, then the rest. `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, about a minute each.
+3. **Checks:** `bulkcheck.py <names file>`, then `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures). Faults known from tier 1: a room open to the air for no reason, two loose bits of wall, a hall running far away, gloves and other sport things, guests who look too young or stand close (they are always far away). **A faulty picture is drawn anew, not edited.**
+4. **The front pieces** where people stand behind something: Apothecary, Tavern, Bathhouse, Prison, War Room (`front:` in the row); prompts like `prompts/solo-tavern-t1-front.txt`: name only the piece, all above its top is magenta.
+5. The page: a section in `rowspage.py` `demo20()`, build, `top.mjs`, `publish_files` to the same address, show the designer and wait.
+6. **Before tiers 2 to 4:** one room with the new terrace wording (`behind: out`, for example Guild Hall 4), since it is not drawn yet.
+
+## THE CHECKLIST FOR EVERY ROW (after round 27)
 
 **The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28): sixteen good; four conceived again and 96 rows changed for it (rounds 29 to 32), all good since. **All 53 of tier 1 above ground are drawn (rounds 33 to 35, points 3087, 3094); 16 drawn again on the designer's words, waiting for their look.** Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
 
@@ -312,6 +322,13 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 38: the table checked again, the Gate without a road (point 3101)
+
+- **All 351 rows not drawn yet read by Claude against tier 1's mistakes; 56 rows changed** (30 below ground), marked on the page with their old words. Haiku read the changed ones: only its usual complaint left, that painted walls and the stone's color differ.
+- **What was found:** tunnels, passages and halls running away (Mine 3, Prison 3, Markets 2 and 3, below: Mage Tower 1, Contracts Office 1, Arsenal 1, Thrall Mess 2, Markets 1 to 4); things in the wrong place (a cabinet in the Farm, silkworm trays in the meadow, seats inside a fire, straw dummies hanging from roots); main things too small or dull to see from the whole fort (Captive Yards, Pillory 1, Discipline Yards, Shrine 2, Lounge); one layout too often (the tier 2 cooking rooms' hearth at the back, tier 4 below ground from 11 rooms alike to at most 5).
+- **The Gate:** nothing painted past the threshold; words, measure picture and all four rows. Its tier 1 picture is still the old one.
+- **Prompt:** the open yards (`rail`) now also say "no loose piece of wall"; a terrace's opening is one or several, as the row says. No background people in Tournament Grounds 3 below (a chasm, no far place).
 
 ### Round 37: the Garden without people, drawn anew (point 3099)
 

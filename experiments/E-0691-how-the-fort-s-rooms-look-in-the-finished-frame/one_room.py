@@ -33,7 +33,7 @@ def text(r, t):   # about 200 words: every requirement once, no reasons, nothing
 
 The focal point: {r.get('focal') or say} The eye goes to it first: its colors are strong and it is clear even in a tiny picture. Everything else is quieter.
 
-{r.get('second', '')}{full} {r['folk']+' ' if r.get('folk') else ''}{'' if r['walls'] == 'none' else f'{dict(field="The fence", posts="Its colors").get(r.get("open"), "The walls")}: {r["walls"]}. '}The mood: {r['mood']}.
+{r.get('second', '')}{full} {r['folk']+' ' if r.get('folk') else ''}{'' if r['walls'] == 'none' else f'{dict(field="The fence", posts="Its colors", rail="Its colors").get(r.get("open"), "The walls")}: {r["walls"]}. '}The mood: {r['mood']}.
 
 {' '.join(x for x in (behind(r), '' if r.get('open') == 'field' else doors(r), SIDES if r.get('open') not in ('gate', 'sea', 'field', 'posts') and not str(r.get('fk', '')).startswith('bars') else '') if x)}{' It is clearly lit' if r.get('open') == 'field' else ' It is only one floor, with no way up or down to another, clearly lit'}{'' if o_wall(r) and not r.get('below') else ', no ceiling, roof or beams in view'}.
 
@@ -43,14 +43,14 @@ Style: {T.STYLES['sprite'][2]}
 
 No text, letters or numbers{'' if re.search('flag|banner|pennant', say+r['walls']+r['things']) else ', no banners, flags or coats of arms'}.
 """
-# what lies behind the people: closed (a back wall), gate (one huge opening and the road), rail (a balcony, open past a railing), land (the Farm, the Pasture), sea (the Port, painted).  open rooms have NO wall behind them, in the words and in the picture fed
+# what lies behind the people: closed (a back wall), gate (one huge opening, only magenta past the threshold: the panorama draws the path), rail (a balcony, open past a railing), land (the Farm, the Pasture), sea (the Port, painted).  open rooms have NO wall behind them, in the words and in the picture fed
 SIDES = 'No walls at the left and right: it runs on past both edges.'
 def o_wall(r): return r.get('open') in (None, '', 'glass', 'more', 'far')   # these say it with their back wall
 def behind(r):
     o = r.get('open'); m = 'flat magenta, #FF00FF'
-    if o == 'gate': return f'No back wall: the gateway is three quarters of the picture wide and open past the top edge, like the magenta in the attached picture. Behind it paint only a short stretch of road; everything above the road is {m}.'
-    if o == 'rail': return f'No back wall, only a railing or low wall at the back, behind the figures. Everything beyond it is {m}, up to the top edge.'
-    if o == 'out': return f'It is indoors. The back wall runs straight across the whole picture, facing us; a wide opening in it, its top edge in view, leads out onto a balcony with a railing. Everything beyond the railing is {m}.'   # three kinds of open room since round 35: out = indoors with a terrace, posts = half outdoors, field = outdoors
+    if o == 'gate': return f'No back wall: the gateway is three quarters of the picture wide and open past the top edge, like the magenta in the attached picture. The floor ends at its threshold. Everything beyond the threshold is {m}: no road, no ground, no land.'
+    if o == 'rail': return f'It is out in the open: no back wall and no loose piece of wall anywhere, only a railing or low wall along the back from one edge of the picture to the other, behind the figures. Everything beyond it is {m}, up to the top edge.'
+    if o == 'out': return f'It is indoors. The back wall runs straight across the whole picture, facing us; '+('the openings named above are cut into it, their tops in view, and lead' if re.search('arches|doors', r['space']) else 'one wide opening is cut into it, its top edge in view, and leads')+f' out onto a balcony with a railing. Everything beyond the railing is {m}.'   # three kinds of open room since round 35: out = indoors with a terrace, posts = half outdoors, field = outdoors
     if o == 'posts': return f'It is half outdoors: there is no back wall and no piece of wall anywhere. Along the back, from one edge of the picture to the other, stands only a row of slender posts or columns, each running up past the top edge, with a railing between them. Everything between and beyond them is {m}.'
     if o == 'field': return f'It is outdoors under the open sky, on the ground: no walls, no roof. The ground runs on past both edges and back to the fence. Everything beyond the fence is {m}, up to the top edge.'
     if o == 'rooms': return 'Through an opening at the back a little more of the same building is seen, lamplit and a little paler. It is only a few steps deep, and its own back wall runs straight across, facing us, near and large. All of it is indoors.'
@@ -68,7 +68,6 @@ def backdrop(im, r):   # the picture fed: plain grey for a room with a back wall
     if o not in ('gate', 'rail', 'land', 'sea', 'posts', 'field'): return   # windows, glass walls and halls behind are only asked for in words
     a, b = (x(13), x(87)) if o == 'gate' else (-9, W+9); back, far = y(77), y(62 if o == 'gate' else 46); d.rectangle([a, -9, b, back], fill=(150, 200, 235) if o == 'sea' else (255, 0, 255))
     if o == 'land': d.rectangle([a, far, b, back], fill=(150, 170, 110), outline=ink)
-    if o == 'gate': d.polygon([(a, back), (b, back), (b, far), (a, far)], fill=(150, 170, 110)); c = (a+b)//2; k = (b-a)//2; d.polygon([(c-k*7//10, back), (c+k*7//10, back), (c+k//5, far), (c-k//5, far)], fill=(196, 170, 130), outline=ink)
     if o == 'posts': d.rectangle([a, y(68), b, back], fill=(205, 205, 205), outline=ink); d.rectangle([a, y(54), b, y(56)], fill=(120, 120, 120), outline=ink); [d.rectangle([q, y(56), q+8, y(68)], fill=(120, 120, 120), outline=ink) for q in range(a, b, (b-a)//18)]; [d.rectangle([W*k//5-14, -9, W*k//5+14, y(69)], fill=(150, 150, 150), outline=ink, width=3) for k in range(0, 6)]
     if o == 'field': d.rectangle([a, y(60), b, back], fill=(150, 170, 110), outline=ink); d.rectangle([a, y(52), b, y(54)], fill=(120, 120, 120), outline=ink); [d.rectangle([q, y(50), q+12, y(61)], fill=(120, 120, 120), outline=ink) for q in range(a, b, (b-a)//12)]; return
     if o == 'rail': d.rectangle([a, y(60), b, y(62)], fill=(120, 120, 120), outline=ink); [d.rectangle([q, y(62), q+10, back], fill=(120, 120, 120), outline=ink) for q in range(a, b, (b-a)//9)]
