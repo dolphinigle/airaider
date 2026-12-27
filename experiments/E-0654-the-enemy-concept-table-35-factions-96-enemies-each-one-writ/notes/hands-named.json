@@ -1,0 +1,78 @@
+{
+ "demons": [
+  {
+   "id": "support-mage-boss-b",
+   "wrong": "Swinging the censer by its chain while both hands are folded in prayer"
+  }
+ ],
+ "dragons": [
+  {
+   "id": "heavyweight-elite-b",
+   "wrong": "two-handed cleaver takes both hands on its grip, plus another hand pointing at ground"
+  }
+ ],
+ "eastern-empire": [
+  {
+   "id": "hexer-boss-a",
+   "wrong": "man-long brush slashed two-handed, plus open name scroll needing a third hand"
+  }
+ ],
+ "elven-woods": [
+  {
+   "id": "sniper-boss-b",
+   "wrong": "outstretched arm, plus hands to hold the aimed oak bow and draw the sapling"
+  }
+ ],
+ "fae": [
+  {
+   "id": "hexer-elite-a",
+   "wrong": "unrolling the long contract takes both hands, and the held-out quill needs a third"
+  }
+ ],
+ "golems": [
+  {
+   "id": "balanced-fighter-boss-a",
+   "wrong": "greatsword, broadsword, sabre and straight sword all held; line never gives more than two hands"
+  }
+ ],
+ "slavers": [
+  {
+   "id": "balanced-fighter-boss-a",
+   "wrong": "longsword levelled, hooked shield held, and an arm also pulling the collar chain tight"
+  }
+ ],
+ "soldiers": [
+  {
+   "id": "paladin-normal-b",
+   "wrong": "two hands brace the stretcher crosswise; brandy flask at her side, not said slung, needs a third"
+  }
+ ],
+ "tribesmen": [
+  {
+   "id": "shooter-boss-a",
+   "wrong": "Both hands draw the bow, yet arms are also spread like wings"
+  }
+ ],
+ "vampires": [
+  {
+   "id": "sniper-elite-b",
+   "wrong": "aimed long gun needs two hands, raised lorgnette needs a third"
+  }
+ ],
+ "western-kingdom": [
+  {
+   "id": "witch-shaman-normal-a",
+   "wrong": "spear-long brush slashed two-handed, plus a paint pail with no free hand"
+  }
+ ],
+ "zombies": [
+  {
+   "id": "alchemist-normal-b",
+   "wrong": "both arms tip the chained cauldron, leaving no hand for her long ladle"
+  },
+  {
+   "id": "monk-normal-c",
+   "wrong": "two striking palms blurred into a fan of arms; painter would draw extra arms"
+  }
+ ]
+}

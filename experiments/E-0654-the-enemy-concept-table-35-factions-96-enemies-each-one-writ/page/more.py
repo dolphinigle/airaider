@@ -10,7 +10,7 @@ def text(i):
     return f, k, T['table', f][k], T['splash', f][k]
 def card(w, i):
     f, k, x, s = text(i); a, r, v = k.rsplit('-', 2); p = f'{B0}{w}/out/splash-{i}.png'; row = lambda n, t: f'<div><dt>{n}</dt><dd>{e(t[:1].upper() + t[1:])}</dd></div>' if t else ''
-    if os.path.exists(p) and not os.path.exists(f'{O}/{i}.webp'): Image.open(p).convert('RGB').save(f'{O}/{i}.webp', quality=88, method=4)
+    if os.path.exists(p) and (not os.path.exists(f'{O}/{i}.webp') or os.path.getmtime(p) > os.path.getmtime(f'{O}/{i}.webp')): Image.open(p).convert('RGB').save(f'{O}/{i}.webp', quality=88, method=4)
     if not os.path.exists(p): print('not drawn', i); return ''
     n = lambda q: q.replace('-', ' ').capitalize()
     return f'''<figure><button class="pic" aria-label="Enlarge"><img src="{i}.webp" width="1024" height="1024" loading="lazy" alt="{e(x['who'])}"></button><figcaption><b>{n(f)}: {n(a).lower()}, {r}</b><span>{e(x['who'])}</span><details><summary>The text behind it</summary><dl>{row('Look', x['look'])}{row('Wears', x['clothes'])}{row('Weapon', x['weapon'])}{row('Pose', s['pose'])}{row('Place', s['place'])}</dl></details></figcaption></figure>'''
