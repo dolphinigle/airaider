@@ -1334,3 +1334,14 @@ PeriTune's works from March 2026 on may go in a paid game if the files cannot be
 **Status:** open, for v6's events · **Reported:** 2026-12-27 (D-1103 point 3077)
 
 The designer, verbatim: "that belongs in events, when you first reach rung 6 just have an event saying raids may soon begin". Once a company, the first time it reaches rung 6. Written with the other key events of v6; read [prompts.md](design/prompts.md) "Writing events" first.
+
+## FT-157: v6: a smarter automatic success chance for quests, that never lags
+
+**Status:** open, for v6 · **Reported:** 2026-12-27 (D-1103 point 3125)
+
+The designer, verbatim: "add todo for v6 that the auto calculation for the quest success chance should be smarter in v6, but put emphasis on efficiency, cannot lag. lag is a major issue in v5".
+
+- **No lag comes first.** The budgets and rules are [D-1268](decisions/D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md)'s: worked out off the interface thread, a first answer at once and then refined, only what changed worked out again, dropped when the squad changes. Choosing a squad and packing an item go into its performance gate, on the late-game save.
+- **What v5 does:** a quest card with no squad chosen shows the chance of the squad Auto-pick would send, which is the units with the most Power, whatever the quest asks for (`quest/index.ts` autoSquad). The chance itself plays the fights out up to 64 times and reads every skill check as passed (`fight/index.ts` playOut). Those test fights are what lagged (points 1570 and 2209).
+- **Smarter (*Claude's reading*, to settle when v6's quests are designed):** the squad behind the number is chosen for this quest: its checks, its foes and their mods, battle items, who is hurt; and the chance counts the checks. Auto-pick sends that same squad, so the card and the button agree.
+- **Cheap (*Claude's idea*):** a quick score per unit and quest narrows the roster to a few squads, and only those are played out.
