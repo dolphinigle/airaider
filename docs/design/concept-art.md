@@ -256,7 +256,7 @@ Accepted (point 3090; E-0701). The words, the order and the rules are in [goals.
 - **The menu, "Goals"** (points 3074, 3077): the player's list of up to five at the side, the other open cards whole beside it, scrolling. Finished goals are gone, goals not open yet are not shown. *Claude's:* the small flag puts a card on the list or takes it off.
 - **A goal finished** (points 3069, 3074): a popup with a garland, celebrating people and falling paper, the points, and the goals it opens, each with "Put on list".
 - **The points icon is a gold star** (point 3088). *Claude's:* eight points and a red middle, so it is not taken for the stars of rarity. Experience keeps its laurel.
-- **Every goal has its own drawing** (point 3088), in one hand with the page: `goals/<id>-<name>.webp`, on white, to be multiplied onto the paper. *Claude's:* the round seals show the subject's icon, so two goals of one subject look the same there.
+- **Every goal has its own drawing** (point 3088), in one hand with the page: `goals/<id>-<name>.webp`, on white, to be multiplied onto the paper. The round seals show the subject's icon, so two goals of one subject look the same there (point 3093).
 - *In the pictures only:* which goals are on the list and how far each is.
 
 ### The fort screen (6)

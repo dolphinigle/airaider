@@ -6139,6 +6139,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3089. **Hills B; the mountains' fort stands on top of a mountain over a valley (2026-12-27, the designer; E-0700 round 6).** "hils B. mountains and taiga are too similar, mountains should be more smack in the mountains i think, like on top of a mountian overlooking a valley."
 
+3093. **The goals' small seals keep their subject's icon; a new Envoy's Office still gives 10 favor free; the general dialog is next (2026-12-27, the designer; E-0701, FT-132).** Verbatim: "reusing seals is fine. - yes envoy still give 10 faovr foor free its fine - rdy for /compact then lets design general dialog".
+
 3091. **The mountains: version B (2026-12-27, the designer; E-0700 round 7).** "B is better." The whole set of 13 is not called final yet.
 
 3092. **The 13 countries' concept pictures are accepted as final (2026-12-27, the designer; E-0700).** "they all look fine. save and record." They are `docs/img/concept-art/hold/land/`; the painted strips for the game are made from them (points 3078, 3080).

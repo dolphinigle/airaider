@@ -1106,7 +1106,7 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **"A great name" follows "A name for yourself": reach rung 21, 22, 23, 24, 25** (points 3010, 3015); it can be finished once those rungs exist (FT-104).
 - **Every step TEACHES something the player needs to play** (point 3010); opening a screen, like the Bestiary, is never a step.
 - **Every family has a trigger that unlocks it** (point 3007): Quests from the start, Side quests after the first quest; the others in E-0696 `paths.py` (*Claude's*).
-- **All families accepted** (point 3058). Open: the menu's name (Ambitions, Deeds, Paths, Milestones); whether v6's event for a new Envoy's Office still gives 10 favor, which would finish "Reach 10 favor" by itself.
+- **All families accepted** (point 3058). The menu is called "Goals" (3077). The event for a new Envoy's Office still gives 10 favor, although that alone finishes "Reach 10 favor": fine (3093).
 - **Done (point 3059, accepted in 3090):** concept art of how the goals are presented and how the active ones show in game: the up to five active goals at the top right, a card that comes up, the menu, a finished path.
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
