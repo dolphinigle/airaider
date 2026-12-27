@@ -42,6 +42,8 @@ The bonuses of the Garden, Guild Hall, Archery Range, Exhibit Room and Arena, an
 
 **Round 7 (point 2986):** the families are named by the designer: Morale (was Needs), Manpower (was People), Relics and Items apart; "The fort" is now Buildings (Claude's name). The paper ("What is coming") stands beside the first winter. Fourteen families, 141 paths.
 
+**Steps count retroactively and persist between plays (point 2987, the designer):** this replaces round 1's proposal that an unfinished path starts anew in a new company. So a step must be a deed the game can look up later, never "the next" or "see how": two paths reworded.
+
 **Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.
 
 ## Next

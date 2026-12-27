@@ -38,7 +38,7 @@ P=[
 ('s6','A favor for a people','Fill a request that comes from one of the nine peoples.','s2 f2',['Faction side quests'],['Contracts Office'],[]),
 
 ('p1','The first famous place','Build any Prestige building and put somebody to work there.','',['Prestige','Prestige buildings (eleven)','Build','Building tree','A new building stands','Where rooms may stand'],[],[]),
-('p19','What makes it better','See the one thing in the company that makes your Prestige building better, and raise it.','p1',['Unique bonus'],[],[]),
+('p19','What makes it better','Raise the one thing in the company that makes your Prestige building better.','p1',['Unique bonus'],[],[]),
 ('p2','The first prize','Reach the step of Prestige that brings a treasure chest, and open it.','p1',['Prestige menu','Small steps','Treasure chests','Fortune'],[],[]),
 ('p3','The second famous place','Build a second Prestige building, whose bonus fits what your company is good at.','p19',[],[],[]),
 ('p20','The Bestiary','Open a page of the Bestiary, and find something new for it.','p19',['Bestiary'],[],[]),
@@ -77,7 +77,7 @@ P=[
 ('e1','The first recruit','Open a recruit on Fortune and let them stay.','e0 p5',['Open up to five at once','Who stays','Dismiss'],[],[]),
 ('e0','The right place','Open somebody’s page and give them the job that fits their best skill.','i1',["A unit's page",'Traits and attributes','Stars limit a skill'],[],[]),
 ('e2','More beds','Build another room of the Dormitory, so that four more people have a bed.','e1',['More beds','A free bed is needed'],['Dormitory'],[]),
-('e10','More people at work','Reach the next step of Prestige that raises your manpower.','e1',['Manpower ("command limit")'],[],[]),
+('e10','More people at work','Reach a step of Prestige that raises your manpower.','e1',['Manpower ("command limit")'],[],[]),
 ('e3','The Hostel','Build the Hostel. A recruiter there finds somebody new every week.','e0',['Hostel / Inn'],['Hostel'],[]),
 ('e4','Good company','Let two friends work together, or go on a quest together.','e2',['Friends, rivals, lovers, family'],[],[]),
 ('e5','Looking for someone','Put up the Mercs Wanted Sign and find somebody with the skill you need.','e3',['Notices'],['Hostel'],['Hostel: Mercs Wanted Sign','Hostel: Sketched Notice','Hostel: Painted Notice']),
