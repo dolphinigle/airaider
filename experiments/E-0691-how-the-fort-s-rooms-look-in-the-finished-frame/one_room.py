@@ -2,7 +2,7 @@
 The game lays its own frame and walkway over the room's edges. The first way, the room inside its frame, is in git (round 4)."""
 import sys, os, re, glob; H = os.path.dirname(os.path.abspath(__file__)); X = glob.glob(H + '/../E-0648-*')[0]; sys.path[:0] = [H, X]
 import words as T; from PIL import Image
-Z = 1774/1536; RX, RY = 48*Z, 27*Z; SIZE = {'near': (78, 95), 'mid': (78, 92), 'far': (78, 89)}   # height and feet, % of the room; one scale for everybody, front or back, so that heights compare (pt 2965); x .9, for somebody of 185 cm: 70% near the front (54% until round 16; the concept fort's people are about 80%)
+Z = 1774/1536; RX, RY = 48*Z, 27*Z; SIZE = {'near': (78, 95), 'mid': (78, 92), 'far': (78, 89)}   # height and feet, % of the room; one scale for everybody, front or back, so that heights compare (pt 2965); x .9, for a figure of 190 cm, the baseline (pt 2968): 70% (54% until round 16; the concept fort's people are about 80%)
 FORT = {1: "a mercenary company's first home, humble, handmade and cosy", 2: "a mercenary company's small, sturdy castle", 3: "a mercenary company's proud stone castle", 4: "a mercenary company's rich and luxurious castle"}
 def table():
     R = {}; b = r = None
@@ -31,7 +31,7 @@ def text(r, t):
 
 {r['space'][0].upper()+r['space'][1:]}. {r['say']+f' {"The first of these" if r.get("n", 1) > 1 else "This" if r.get("n") else big[0][0].upper()+big[0][1:]} is what the eye goes to: by far the biggest, brightest and most striking thing in the room. Everything else is smaller and quieter.' * (not str(r.get('fk', '')).startswith('bars')) if r.get('say') else ('What stands out is ' if len(big) == 1 else 'What stands out are ')+' and '.join(big)+': big, bold and seen first.'} {full} {'What there is of walls is' if r.get('open') not in (None, '', 'glass', 'far') else 'The walls are'} {r['walls']}. The room feels {r['mood']}.
 
-The attached picture only shows how big our people are, and where {'four' if len(r['people']) == 4 else 'five'} of them and one decoration, a bust, will stand later: a grown person is about three quarters as tall as the picture. Build everything to their size, so that a table reaches their hip. It is one storey, close to us, with no gallery. {floor(r)} Leave out them all, the bust and its pedestal too, with everything they hold or work at: nobody is in the picture.
+The attached picture only shows how big our people are, and where {'four' if len(r['people']) == 4 else 'five'} of them and one decoration, a bust, will stand later: a grown person is about two thirds as tall as the picture, and so is the decoration. Build everything to their size, so that a table reaches their hip. It is one storey, close to us, with no gallery. {floor(r)} Leave out them all, the bust and its pedestal too, with everything they hold or work at: nobody is in the picture.
 
 {doors(r)} The floor runs level to the bottom edge. {SIDES if r.get('open') not in ('gate', 'sea') and not str(r.get('fk', '')).startswith('bars') else ''} {behind(r)} Clearly lit.
 
@@ -63,16 +63,16 @@ def backdrop(im, r):   # the picture fed: plain grey for a room with a back wall
     if o == 'out': d.rectangle([a, y(68), b, back], fill=(205, 205, 205), outline=ink); d.rectangle([a, y(54), b, y(56)], fill=(120, 120, 120), outline=ink); [d.rectangle([q, y(56), q+8, y(68)], fill=(120, 120, 120), outline=ink) for q in range(a, b, (b-a)//12)]
     if o == 'rail': d.rectangle([a, y(60), b, y(62)], fill=(120, 120, 120), outline=ink); [d.rectangle([q, y(62), q+10, back], fill=(120, 120, 120), outline=ink) for q in range(a, b, (b-a)//9)]
     d.line([(a, -9), (a, back), (b, back), (b, -9)], fill=ink, width=5)
-PLAIN = ['westerner-man faith idle', 'westerner-woman leadership idle', 'easterner-man roguery idle', 'easterner-woman leadership idle', 'southerner-woman tailoring idle']
+PLAIN = ['westerner-man cooking-4 idle', 'orc-woman unarmed-1 idle', 'elf-man lore-1 idle', 'southerner-man artistry-3 idle', 'northerner-man artistry-4 idle']   # the five in the picture fed: each about 190 cm as drawn, standing (pt 2968)
 def deco(im, r, deco=2):   # the bust alone, over a front piece
-    d = Image.open(H + '/raw/pics/deco.png').convert('RGBA').crop((deco % 4*384, deco//4*512, deco % 4*384+384, deco//4*512+512)); d = d.crop(d.getchannel('A').point(lambda v: 255 if v > 60 else 0).getbbox()); x, hh, y, l = r['deco']; z = .9*60*7.2*Z/d.height; g, p = ghost(d.resize((round(d.width*z), round(d.height*z)), Image.LANCZOS)); im.paste(g, (round(RX+x*14.4*Z-g.width/2), round(RY+y*7.2*Z-g.height+p)), g)
+    d = Image.open(H + '/raw/pics/deco.png').convert('RGBA').crop((deco % 4*384, deco//4*512, deco % 4*384+384, deco//4*512+512)); d = d.crop(d.getchannel('A').point(lambda v: 255 if v > 60 else 0).getbbox()); x, hh, y, l = r['deco']; z = .9*78*7.2*Z/d.height; g, p = ghost(d.resize((round(d.width*z), round(d.height*z)), Image.LANCZOS)); im.paste(g, (round(RX+x*14.4*Z-g.width/2), round(RY+y*7.2*Z-g.height+p)), g)
 def ghost(q):   # a pale figure with its own lines faintly in it and a dark outline, so that five may overlap and still be five
     from PIL import ImageFilter, ImageOps; p = 5; A = Image.new('L', (q.width+2*p, q.height+2*p)); A.paste(q.getchannel('A').point(lambda v: 255 if v > 110 else 0), (p, p)); g = Image.new('L', A.size, 240); g.paste(ImageOps.grayscale(q.convert('RGB')).point(lambda v: round(196+v*.22)), (p, p), q.getchannel('A'))
     o = Image.merge('RGBA', [Image.new('L', A.size, 45)]*3+[A.filter(ImageFilter.MaxFilter(2*p-1))]); o.paste(g.convert('RGB'), (0, 0), A); return o, p
-def mark(b, r, t, out, who='own', deco=2):   # the five and the decoration (raw/pics/deco.png: 2 the hero's bust) where they will stand
+def mark(b, r, t, out, who='plain', deco=2):   # the five and the decoration (raw/pics/deco.png: 2 the hero's bust) where they will stand
     import cast as C; im = Image.new('RGB', (1774, 887), (185, 185, 185)); backdrop(im, r); L = [C.unit(u) for u in PLAIN] if who == 'plain' else C.five(b, C.cast()); J = []
-    d = Image.open(H + '/raw/pics/deco.png').convert('RGBA').crop((deco % 4*384, deco//4*512, deco % 4*384+384, deco//4*512+512)); d = d.crop(d.getchannel('A').point(lambda v: 255 if v > 60 else 0).getbbox()); x, hh, y, l = r['deco']; J.append((y, x, d, .9*60*7.2*Z/d.height, l))
-    for (kk, ff), (x, hh, y, l) in zip(L, r['people']): q, px = C.sprite(kk, ff); J.append((y, x, q, .9*hh*7.2/(185*px)*Z, l))
+    d = Image.open(H + '/raw/pics/deco.png').convert('RGBA').crop((deco % 4*384, deco//4*512, deco % 4*384+384, deco//4*512+512)); d = d.crop(d.getchannel('A').point(lambda v: 255 if v > 60 else 0).getbbox()); x, hh, y, l = r['deco']; J.append((y, x, d, .9*78*7.2*Z/d.height, l))
+    for (kk, ff), (x, hh, y, l) in zip(L, r['people']): q, px = C.sprite(kk, ff); J.append((y, x, q, .9*hh*7.2/(190*px)*Z, l))
     c0, c1 = map(int, r['clear'].split('-')); S = [(x-q.width*z/Z/28.8, x+q.width*z/Z/28.8) for _, x, q, z, _ in J]; print('tier', t, 'clear', r['clear'], 'figures', [(round(a), round(b)) for a, b in S], 'TOO FAR IN' if any(b > c0+1.5 and a < c1-1.5 for a, b in S) else 'ok')
     from PIL import ImageDraw; m = (max(c0, 4)+min(c1, 96))/2; w = min(c1-c0, 34)-2; m, w = r.get('oval', (m, w)); r.get('open') == 'gate' or r.get('mark') == 'none' or r.get('wide') or ImageDraw.Draw(im).ellipse([RX+(m-w/2)*14.4*Z, RY+{'back': 64, 'far': 61}.get(r.get('round'), 74)*7.2*Z, RX+(m+w/2)*14.4*Z, RY+{'back': 79, 'far': 70}.get(r.get('round'), 93)*7.2*Z], fill=(214, 214, 214), outline=(45, 45, 45), width=4)   # the big thing's place on the floor
     for y, x, q, z, l in sorted(J, key=lambda j: j[0]):
