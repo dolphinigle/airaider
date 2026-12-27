@@ -47,4 +47,15 @@ Tabs: a busy week (the Jobs mock's middle company), late in the game (133 people
 
 **Round 2:** the side quest that ends as a fifth big line with its own button. Refused (point 2883): "side quest end should be like before, the "smaller" news", "its not actionable".
 
-**Round 3:** the side quest that ends is a small dashed line without a button: who asks, what for (green = there, red = short), the gold. The calm week has the same sheet as every other ("the "calm week" is bad. the layout should always be the same, just say nothing or somethign there"): "All is well" over a woodcut. Waiting for the designer.
+**Round 3:** the side quest that ends is a small dashed line without a button: who asks, what for (green = there, red = short), the gold. The calm week has the same sheet as every other ("the "calm week" is bad. the layout should always be the same, just say nothing or somethign there"): "All is well" over a woodcut. Page updated.
+
+**Round 4** (point 2885): the faint woodcut behind the list goes; coloured ones cut from accepted paintings fill the empty places. Refused (point 2886): "colored woodchip bad here. pls think like newspaper on".
+
+**Round 5:** the newspaper's brown engravings in thin frames, cut from `screens/paper-3`. A week without an event has only the engraving, no words: "the quiet one is particlarly bad because it looks like an event named quiet". The busy week goes to the artist (`prompts/page-1-busy.txt`, `draw.sh`).
+
+**The busy week's painting** (`raw/pics/page-1-busy.png`, Codex, 80 s; the page's last tab): waiting for the designer. Haiku against the plan: "Bathhouse" is spelt "Batlhouse", the side quest's scroll became a face, the cloak seems to have three stars for four; all else matches. To mend with a repaint.
+
+## Next
+
+1. The designer's word on round 5 and the painting; then the painting repaired, and the weeks with nothing wrong and late in the game painted (their engravings drawn afresh, not cut from the newspaper).
+2. Then, the designer: "once this done we gonna go back to end of week report (the one after the week) and fix the concept art, its too dirty with woodchip iirc": `screens/week-1-merc-company.jpg`, `week-2-thrall-company.jpg` (E-0669) without the faint woodcuts behind the facts, by the three kinds of woodcut (ui-language.md principle 12); content unchanged.
