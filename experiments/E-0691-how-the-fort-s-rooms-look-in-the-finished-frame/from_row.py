@@ -38,7 +38,7 @@ def row(b, t, below=False):
     r['folk'] = folk(b, t, below); r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
 def far_mid(r): return r['open'] == 'far' and r['pos'][0] == 'B' and 'M' in r['where']
 def floor(r):   # which part of the floor stays empty; said once
-    p = r['pos']; bare = 'where they stand, bare'
+    p = r['pos']; bare = "where they stand, bare down to the picture's bottom edge"
     if r['open'] == 'gate': return 'Keep the whole floor bare.'
     if r['fk'].startswith('bars'): return f"In front is a narrow strip of bare floor, then a wall across the whole picture with the cell's bars in it, as attached: {r['front']}. The bars are slim, nine or ten across, and run up past the top edge. The four stand behind them, on bare floor; beds and things stand along the back."
     if r['fk']: return f"Near the front stands {r['front']}, as big as the plain block in the attached picture. Keep the floor before and behind it bare."
@@ -49,7 +49,7 @@ def floor(r):   # which part of the floor stays empty; said once
     if p == 'A' or p[0] == 'B': return f"Keep the front of the floor bare from side to side; the focal point rises behind the figures, above their heads{', on the '+('left' if p[-1] == 'L' else 'right') if len(p) > 1 else ''}.{mark if p[0] == 'B' else ''}"
     if p == 'S': return f'Keep the middle of the floor, {bare}; the big things stand at the left and right edges.'
     a, b = map(int, r['clear'].split('-')); side = f'right {100-b}% of the floor' if a == 0 else f'left {a}% of the floor' if b == 100 else 'floor on the left and on the right'
-    return f'Keep the {side}, {bare}.{mark}'
+    return f'Keep the {side}, {bare}; all other things stand along the back wall.{mark}'   # round 40: pots and a crate in the front corners, under people's feet
 O_floor = O.floor; O.floor = lambda r: floor(r) if 'pos' in r else O_floor(r)
 def fore(im, r):   # the front piece in the picture fed, over the people: plain bars in their wall, or a plain waist-high block
     if not r['fk']: return
