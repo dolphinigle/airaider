@@ -1,4 +1,4 @@
-"""The painter's plan of the WHOLE map (round 7) from raw/plan/: sheet.py -> plan-3.png, 1672 x 941. Land colours with natural edges, rivers, ridges, cities as grounds of small roofs, landmarks as named discs (round 2's way, 43 of 48 known). Round 2's: round2/sheet.py."""
+"""The painter's plan of the WHOLE map (round 7) from raw/plan/: sheet.py -> plan-5.png (mountains were triangles in plan-3.png, thin bands in plan-4.png: both painted as rows of cones), 1672 x 941. Land colours with natural edges, rivers, ridges, cities as grounds of small roofs, landmarks as named discs (round 2's way, 43 of 48 known). Round 2's: round2/sheet.py."""
 import json, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage as nd
@@ -13,14 +13,10 @@ area = z['area'][sy, sx]; lakes = z['lakes'][sy, sx]; im = np.zeros((OH, OW, 3),
 for i, l in enumerate(LANDS): im[area == i] = rgb('#d9c9a4' if l['key'] in CITY else GC[l['key']])
 im[lakes] = rgb('#8cc6ee'); g = area >= 0; im[nd.binary_dilation(g, iterations=2) & ~g & ~lakes] = (30, 26, 24)
 im = Image.fromarray(im); d = ImageDraw.Draw(im); F = lambda s: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', s)
+at = {p: [v * K for v in w['spots'][str(p)]] for p in PICK}; free = lambda x, y, r: all(np.hypot(x - a, y - b) > r for a, b in at.values())
+import relief; im = Image.fromarray(relief.lay(np.array(im), 0, 0, K)); d = ImageDraw.Draw(im)   # the mountains, a shaded terrain model
 for r in w['streams']: d.line([(x * K, y * K) for x, y in r], fill=rgb('#3d8fd0'), width=3, joint='curve')
 for r in w['rivers']: d.line([(x * K, y * K) for x, y in r], fill=rgb('#3d8fd0'), width=6, joint='curve')
-at = {p: [v * K for v in w['spots'][str(p)]] for p in PICK}; free = lambda x, y, r: all(np.hypot(x - a, y - b) > r for a, b in at.values())
-for r in w['ridges']:
-    last = (-99, -99)
-    for x, y in r:
-        x, y = x * K, y * K
-        if np.hypot(x - last[0], y - last[1]) > 17 and free(x, y, 34) and 0 <= y < OH and g[int(y), int(min(x, OW - 1))]: d.polygon([(x, y - 14), (x - 11, y + 8), (x + 11, y + 8)], fill='#8d898c', outline='black'); last = (x, y)
 mid = {}
 for i, l in enumerate(LANDS):
     if l['key'] not in CITY: continue
@@ -37,7 +33,7 @@ def put(x, y, t, s, fill, back='white'):
     for i, q in enumerate(L): tw = d.textlength(q, font=f); d.text((min(max(x - tw / 2, 3), OW - tw - 3), y - (s + 1) * len(L) / 2 + i * (s + 1)), q, font=f, fill=fill, stroke_width=2, stroke_fill=back)
 for p, (x, y) in at.items(): put(x, y, PICK[p][0], 11, 'black')
 for k, (x, y) in mid.items(): put(x, y, TOWN[k][0], 13, '#a00000')
-im.save('raw/plan/plan-3.png')
+im.save('raw/plan/plan-5.png')
 A = [(PICK[p][0], *at[p]) for p in PICK] + [(TOWN[k][0], *v) for k, v in mid.items()]
 print(len(PICK), 'landmarks', len(mid), 'cities; closer than 62 px:', [(a[0], b[0], round(float(np.hypot(a[1] - b[1], a[2] - b[2])))) for i, a in enumerate(A) for b in A[:i] if np.hypot(a[1] - b[1], a[2] - b[2]) < 62])
 json.dump({k: [round(float(v) / K, 1) for v in m] for k, m in mid.items()}, open('raw/plan/mid.json', 'w'))
