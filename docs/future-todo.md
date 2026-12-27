@@ -1235,7 +1235,7 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 | Building | Its unique bonus grows with, in this playthrough | The collection it opens, kept across playthroughs |
 |---|---|---|
 | **Guild Hall** | the different epithet conditions met by anyone in the company (point 2988; it was the manpower used) | **Buildings** (point 2979): every building at every tier, 53 × 6 = 318 |
-| **Colosseum** | the kinds of enemy defeated: (enemy type, archetype), 36 × 16 = 576 | **Bestiary:** every enemy defeated, each variant by itself: 36 × 96 = 3,456 |
+| **Colosseum** | the kinds of enemy defeated: (enemy type, archetype), 36 × 16 = 576 | **Bestiary:** every enemy defeated, each variant by itself: 36 × 128 = 4,608 (E-0654: four normal, two elite, two boss) |
 | **Tournament Grounds** | the different locations where a quest was completed, of 360 | **Locations:** every room of a completed quest, of 4,320 |
 | **Museum** | the different curios met (point 2977; it was the kinds of relic gained) | **Curios** (point 2977): every curio met, of 4,680; and **Relics:** every relic gained, of 2,112 |
 | **Library** | unchanged: the Prestige spent | **Events** (point 2976): every event met, with its picture and story, of about 6,600 |
