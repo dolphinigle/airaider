@@ -164,3 +164,11 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **The Gate:** one huge open gate up past the top edge, a worker on each side, nothing else.
 - The prompt says the round only marks the spot: the thing may be wider and reach out of the top. Not drawn yet with that line, nor with a size. The first Foundry at the back came with a painted bust; the prompt now names it among what to leave out.
 - **Still to do before drawing:** `one_room.py` reads the Smithy only. The other rows need `clear`, the round and the five places made from place, size and each sprite's real width; with a thing of half the room or more, the three extra people of a full room stand in front of it (*Claude's*). Then one picture first. Underground versions after.
+
+### Round 11: the Gate at tier 1, drawn (point 2942)
+
+**On top of the same page** (waiting for the designer): the Gate with the frame page's land behind it and its two guards (`demo_open.py`), the picture fed, the picture drawn.
+
+- `one_room.py` has an `open` field: gate, rail, land or sea. The Gate's row is in `table.txt`; only it is tried so far, the other three are written and untested.
+- First drawing: road and magenta right, but the opening 37% wide under a beam. Second, with the opening's width and height in the words and the leaves folded back: 58% wide, open to the top edge, 0% magenta left after the cut. Kept.
+- The page's sketches show open air, sea or road behind the people where there is no wall.
