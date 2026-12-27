@@ -1,0 +1,35 @@
+---
+id: E-0693
+title: Starting a new company: the system, the points, and a playable try-out
+date: 2026-12-27
+status: running           # planned | running | done | abandoned
+type: sim                 # sim | playtest | lab | judge | research
+question: With the designer's prices, is a rolled avatar worth the same as a built one?
+verdict:                  # one line, filled in when done: the answer
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer ruled two ways to make the avatar: free re-rolls, or 30 points to spend (D-1103 points 904, 907). If a roll is worth far more than 30, nobody builds.
+
+## Setup
+
+`page/roll.js`: v5's roll (`roster/index.ts` newMerc: slots, star curve, combat skills, attribute odds, traits) in whole attribute points, priced with points 907 to 909; scars and other marks are left out. `node worth.mjs`: 200,000 founders and 200,000 recruits. `gather.py`: 72 finished people (E-0564, the splashes of E-0626), all 165 voices (E-0684), into `raw/page/`. `page/` is the page's source; `node look.mjs` checks the try-out's rules and takes screenshots.
+
+## Result
+
+| | Average | Middle | One in ten under | One in ten over | Best of 20 rolls |
+|---|---|---|---|---|---|
+| Founder, rolled as in v5 | 59.1 | 57 | 36 | 84 | 98 |
+| Recruit | 44.6 | 43 | 22 | 69 | 83 |
+
+- 4% of founders are worth less than 30; 0.7% exactly 30, 1.6% exactly 70, 0.2% exactly 100. So "roll until it is worth the points" takes at most a few hundred tries in code, at once.
+- The try-out: 160 rolls at 30, 50, 70 and 100 points were all worth exactly that, each companion 45, and somebody could always fight, cook and recruit.
+- The most a player can have on day one: 30, and 40 from four attributes at 5, and 15 from bad traits inside a merc's limits: 85.
+- A finished person's sheet holds the splash at the left (to about 940 of 1,254 pixels) and the four faces at the right: cut there before using one.
+
+## Verdict
+
+Waits on the designer: the page is https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX, the document docs/design/new-company.md.

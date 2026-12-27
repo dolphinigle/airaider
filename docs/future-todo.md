@@ -16,9 +16,7 @@ Read D-0389 plus design/requests.md and training.md. Prisoners for preparation/p
 
 Objectives such as hiring a mercenary could supply extra direction and rewards. Record this broader system for later; the current Prestige ladder/integration proposal is [D-0364](decisions/D-0364-show-prestige-milestones-with-an-opening-motivation-and-cont.md), not approval to build a full achievement system now.
 
-**2026-12-02 (D-1103 point 905):** the designer, verbatim: "pls add a ACHIEVEMENT as todo for the early access". Achievements ship in Early Access. Each one unlocked raises the avatar's Build budget for good (point 904). Which achievements, and how many points each adds, are to design; the Scenarios and Avatar page (docs/design/scenarios-avatar.artifact.html) tracks it.
-
-**2026-12-02 (D-1103 point 907):** the designer, verbatim: "achievements will depend on the achievements, some are locked behind hard only. but no need design this for now, as always achievement is the FINAL thing implemented in games". Together they raise the Build budget from 30 to 100. Designed and built last.
+**What they give:** points for the avatar, for good ([design/new-company.md](design/new-company.md)). The designer (point 907), verbatim: "achievements will depend on the achievements, some are locked behind hard only. but no need design this for now, as always achievement is the FINAL thing implemented in games".
 
 ## FT-003 — Random weekly events
 
@@ -159,29 +157,7 @@ In the currency brainstorm (design/currency.md, D-0965) the designer kept items 
 
 ## FT-017 — Scenarios: a setting and a company theme for each game, replacing per-building theming
 
-**The new company screen (2026-12-25, D-1103 point 2567):** character creation and the scenario selection are part of starting a new company; the concept art is to do (concept-art-directory.md). Early Access has one scenario to pick (point 905).
-
-**Status:** for the final game (docs/design/final-game.artifact.html, D-1103 point 334); not designed; brainstorm page docs/design/scenarios-avatar.artifact.html (points 903, 904: balanced once by equivalent swaps; Early Access ships the default only; players generating scenarios with the AI is a to-do) · **Reported:** 2026-11-17 · **When:** the end of v5, or after · **Ruling:** D-0969 (per-building theming is retired, replaced by this)
-
-The designer, 2026-11-17, verbatim: "also add a todo (after v5 or at the end of v5): scenarios. retire the "per building themeing", this replaces it. for example, scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too"
-
-- A scenario is a setting (an abandoned prison) plus a company theme (a military company). It is picked at the start of a game, for replayability.
-- The rooms are named after the scenario's keywords: the Kitchen becomes a field kitchen.
-- The setting shapes the game. In the prison, the Prestige rewards are mostly captive tickets, since the prisoners are found still alive.
-- The AI can generate settings as well as the handmade ones.
-- **Theming is company-wide** (the designer: "we want to keep theming, just that the teming will be company wide"). The company theme themes every building. Per-building theming is removed (D-0969).
-- **Scenarios also cover the starting merc or mercs** (the designer: "scenarios also cover another todo: starting merc(s). probably a character building. probably want to make a \"self insert\" too."). That probably means character building, and a self-insert, the player's own character.
-- **The per-building theme menu stays until scenarios are built,** then goes with them (the designer: "dont bother removing the theme menu on building card, we can do it together when we write scenarios").
-- **A scenario also changes the production rules (release; the designer, 2026-11-25, verbatim):** "pls add a release TODO: when we eventually add "scenarios" (i think its planned), it also should CHANGE what the toggles are etc, so the games feel different with different scenarios." / "it should roughly follow the baseline that T2 toggles are T2 goods, etc." / "(need to have a balance pass for that, including swapping item tiers around later. but yea later just put so we dont forget)" / "(it also includes swappig the skk\\ills required around)" / "(in particular, certain goods may appear only in certain scenarios)". So a scenario re-deals the toggles (each tier's toggle still consumes a good of that tier), may swap item and good tiers, swaps which skills the jobs and checks ask for, and may have goods that exist only in it. It needs its own balance pass (the paper re-derived per scenario), done later.
-- **A scenario can change the needs (the designer, 2026-11-25, verbatim):** "for the scenario do allow modifying needs, e.g., vampires dont need hygiene but need blood, etc". So a scenario (or its peoples) may drop a need and add its own: vampires need no hygiene but need blood, which the base then has to supply. It falls under the same balance pass.
-- **A scenario can have game-wide effects (the designer, 2026-11-25, verbatim):** "and it can have game wide effecg, eg 80% of recruits are wolfkin, etc". So a scenario may set rules for the whole game, such as the recruits' race mix (80% wolfkin).
-- **A scenario can modify or replace buildings (the designer, 2026-12-07, verbatim; D-1103 point 1175):** "btw this is already part of v6 todo right: that scenarios can MODIFY the buildings, e.g., the prestige buildings can be completelyd ifferent with completely diffeerent skillsets". So a scenario may swap a building for another, or change what it does and which skills its Jobs use: the Prestige buildings can be entirely different, worked with different skills. Same balance pass as the production rules.
-- **Once this is designed, the player can re-theme the company** (the designer: "after we design that system, we also want to allow player to re-theme their company").
-- To design then:
-  - what a scenario may change besides names and the Prestige rewards (starting buildings, quests, recruits' leans, the art);
-  - how many handmade scenarios to ship;
-  - how an AI-made one stays balanced;
-  - how the player picks one.
+**Moved (2026-12-27, D-1103 point 2898): everything is in [design/new-company.md](design/new-company.md)**, the one document for starting a new company: the scenario and all it may change, the difficulty, your own merc, the companions, the home on the map, the name and the flag. **Status:** the system is proposed there and waits on the designer; then the screens (point 2567), then v6 builds it. Early Access has the picker with one scenario (point 905). Not to forget when it is built: v5's theme menu on each building goes with it (D-0969).
 
 ## FT-018 — Events that involve certain mercs, and merc comments on the week's event
 
@@ -338,11 +314,7 @@ The designer, verbatim: "pls put a todo: add a more common item that raises a me
 
 ## FT-036 — Difficulty settings for release
 
-**Status:** built in v5 (D-1103 point 971: picked at a new company, lowered from the settings; loop.md "The opening") · **Reported:** 2026-11-25
-
-The designer, verbatim: "add todo for release: difficulty settings: game is balanced on this difficulty (HARD). on lower: increase manpower, reduce overall goods usage." So the balance as it stands is the game's Hard setting; lower settings ease it with two levers: a higher manpower limit (more mercs, P.base's manpower rows) and less goods used overall (the Morale baskets, upkeep and build costs scaled down). To design then: the settings' names and count, each one's two numbers, whether quest difficulty or rewards move too, and that the bench and the paper keep Hard as the reference.
-
-**2026-12-02 (D-1103 point 906), designed:** the designer, verbatim: "difficulty: just have three, four is too much. each step should lower Morale cost only i think. so for exmaple, Hard (default) is 100%, Normal is 75%, Easy is 50%?" / "morale and terror consumption* basically difficultya ffect needs only" / "difficulty can be LOWERED but not INCREASED". So three steps, Hard the default: the Morale and Terror consumption at 100% / 75% / 50%; nothing else moves (the manpower lever above is dropped); it can be lowered mid-game, never raised. The page: docs/design/scenarios-avatar.artifact.html, Difficulty tab.
+**Status:** built in v5 (D-1103 point 971), for v6 too. **The rule is in [design/new-company.md](design/new-company.md), "Difficulty"** (points 906, 971, 975): Hard, Normal, Easy; only the goods Morale and Terror use up; lowered, never raised.
 
 ## FT-037 — A world map
 
@@ -385,7 +357,7 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 
 **Status:** for the real game, not v5 (D-1103 point 496) · **Reported:** 2026-11-25 (D-1103 point 336)
 
-The designer, verbatim: "ending with prestige is fine for now. e.g., ending is reach a certain prestige. later scenario will refine this, each scenario can have an ending." So for now the game ends when the company reaches a set Prestige. Later each scenario sets its own ending (FT-017).
+The designer, verbatim: "ending with prestige is fine for now. e.g., ending is reach a certain prestige. later scenario will refine this, each scenario can have an ending." So for now the game ends when the company reaches a set Prestige. Later each scenario sets its own ending ([design/new-company.md](design/new-company.md)).
 
 ## FT-040 — More enemy types: Spirit in the Weak and Resist table
 
@@ -787,13 +759,7 @@ With the AI off (or its kind switched off, FT-086), every comment a unit makes c
 
 ## FT-088 — Scenarios where the Market opens only on some weeks
 
-**Status:** for the scenarios (FT-017) · **Reported:** 2026-12-08
-
-The designer, verbatim: “pls add to todo: some (harder) scenarios can allwo market to only open on certain weeks.”
-
-A harder scenario can set the weeks the Market opens (a fair every few weeks, or closed in winter), so the company must stock up ahead.
-
-The designer on a winter closing in the default game, 2026-12-08, verbatim: “actually, make market not open on winters by default.” then “ok nvm thats too annoying” and “just reserve for harder scenairos”. So the default game's Market stays open every week; the closed weeks belong to harder scenarios only.
+**In [design/new-company.md](design/new-company.md), "The scenario"** (D-1103 point 1265). The designer (2026-12-08), verbatim: "pls add to todo: some (harder) scenarios can allwo market to only open on certain weeks."; on a winter closing in the default game: "ok nvm thats too annoying", "just reserve for harder scenairos".
 
 ## FT-089 — Pictures for the events
 
@@ -1124,7 +1090,7 @@ The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc ar
 The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form of Achievements, like conan exiles. i.e., you have the "goals" on the top right that when done gives you achievement. For example, an achievement path can be to gain prestige. the first goal is build a prestige building, then staff it, etc." and "they, like the ACTUAL achievmeents, rewards character creation points, in a mini roguelite way".
 
 - A path is a row of goals done one after the other; the current goal stands at the top right of the screen.
-- A finished path is kept for good, across games, and raises the avatar's Build budget (points 904, 907: 30 points, 100 with everything).
+- A finished path is kept for good, across games, and gives points for the avatar in every later game: the budget and how far the goals take it are in [design/new-company.md](design/new-company.md).
 - It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
 - To design: the paths and goals, the points each gives, which show at once, the page with all paths (concept art to do). The ordinary achievements are FT-002, after Early Access.
 
@@ -1200,7 +1166,7 @@ The designer: "pls add todo to draw the woodchips too"; "for the background ones
 
 ## FT-143 — v6: the company's flag
 
-**Status:** to design, v6 · **Reported:** 2026-12-26 (D-1103 point 2812)
+**Status:** to design, v6 · **Reported:** 2026-12-26 (D-1103 point 2812) · **Choosing it** is part of the new company: [design/new-company.md](design/new-company.md)
 
 The designer, on the middle of the building tree: "just put our FLAG there or something" / "(flag is a v6 todo)".
 

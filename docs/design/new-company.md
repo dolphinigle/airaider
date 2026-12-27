@@ -1,0 +1,119 @@
+# Starting a new company: the scenario, the settings, your own merc (the core document)
+
+**The one place for how a game begins** (D-1103 point 2898): the scenario, the difficulty, character creation (the avatar), the companions, the home on the map, the name and the flag. It replaces the Scenarios and Avatar page (in git before 2026-12-27: `docs/design/scenarios-avatar.artifact.html`) and the notes that were spread over future-todo, the blueprint and other pages; they point here. The numbered points are D-1103's, with the designer's exact words; the older decisions stay as records.
+
+**Status, 2026-12-27:** the rules under "Ruled" are the designer's. **"Proposed" is Claude's and waits on the designer.** The screens come after the system is agreed (points 2567, 2879). Page with a playable try-out: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX (E-0693 `page/`).
+
+## The start, in order
+
+Everything is filled in when it opens; one click begins (proposed; the one-click start was goal A4).
+
+| | What the player does | Whose |
+|---|---|---|
+| Scenario | Picks one: the world and who they are in it. One to pick at Early Access | ruled 905, 910 |
+| Difficulty | Hard, Normal or Easy | ruled 906 |
+| You | Makes their own merc: roll, or spend points | ruled 904, 907 |
+| Companions | Rolls the other starters | ruled 906 |
+| Home | Clicks the base's spot on the map | ruled 451 |
+| Name and flag | A name filled in, with dice; a flag | name ruled 1617; flag open (FT-143) |
+
+## Ruled
+
+### The avatar
+
+- **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
+- **Two ways to make it** (904). **Roll:** free re-rolls of the whole merc, as in RimWorld; no AI call until the player settles. **Build:** a budget to spend. Either way the name and the looks (body type and the rest) are free input.
+- **The budget** (907): exactly **30** points at the start, **100** with everything unlocked; one pool.
+  - A skill at 1½★ to 5★: **4, 6, 8, 10, 14, 18, 25, 30**. 1★ in the three common skills is free.
+  - An attribute: 10 is free. 11 to 15 cost **5, 10, 20, 35, 60** in total (908). 9 to 5 give back **2, 4, 6, 8, 10** (909).
+  - A trait costs **5**, a bad one gives **5** (907, 908). Which are bad is redone when the traits are made (910). Placeholder: Weak, Frail, Clumsy, Dim, Ugly, Very Ugly, Pessimist, Depressive.
+  - Points given back are **not capped**: "uncapped, lets KISS" (910).
+  - The skills' lowest stars still hold (Magic, Spirit and seven others 2★, Alchemy 3★).
+- **The AVATAR trait** (904, 906, 910, 911): +2 Morale for good, no wages, never dismissed, never leaves, even when short of Food or Drink. Built in v5.
+- **The title** (904, 914): the scenario gives one (Captain), the player may write another; said once in every AI call that names the avatar, and in place of "boss" in greetings. "just KISS, ie just say its the avatar and has a title ... thats it." Built in v5. Nothing more: the larger proposal (912) was dropped; its survey is [avatar-treatment-games.md](../reference/avatar-treatment-games.md).
+- **It is seen** (344): it runs into the building the player opens, from its left side.
+- **Finished goals raise the budget for good, in every later game** (904, 2566): the top-right goals of the first weeks (FT-132). Ordinary achievements come after Early Access (2566; FT-002), some only on Hard (907).
+- No death: injuries stack (D-1112). Units are grown, not replaced (D-0468).
+
+### The companions
+
+- Not made, only rolled, as in RimWorld, as many as the scenario gives (906). Today two.
+- The starters' skills keep Cooking and Leadership covered. A Lore starter and the Library first belong only to the tutorial; in the general scenario any Prestige building may be first (1378).
+
+### Difficulty
+
+- **Hard** (the default) 100%, **Normal** 75%, **Easy** 50% of the goods Morale and Terror use up; nothing else changes (906). In v5 Hard is 95% (975).
+- Lowered in the settings at any time, never raised (906). The balance and the paper stay on Hard. Built in v5 (971).
+- Difficulty is one of the **settings**, which stand beside the scenario, not in it (910).
+
+### Home
+
+- The player clicks the base's spot on the scenario's one map (451, 453). Its land gives one gatherer +10% and another −10%; plains nothing. The spot under the cursor shows both; water can't be picked. v5 picks it by chance only because it has no such screen. The map itself: [world-map.artifact.html](world-map.artifact.html).
+
+### Name and flag
+
+- The name is filled in from 24 ideas, dice deal another, 28 letters, changed at any time, told to the AI (1617). Built in v5.
+- Each company has its own flag and the fort flies it (2812, 2817). A flag is made from one emblem picture and two colours in half a minute: [flag-art.md](flag-art.md).
+
+### The scenario
+
+- **One pack** (910): a place and a company together (D-0969), for replayability. The mercenary company is the first, built with the same tools as the rest.
+- **Balanced once** (904): a scenario swaps between options of equal worth and never sets a number. The Prestige ladder keeps its numbers; a scenario changes which reward a rung pays.
+- **What it may change:**
+  - every building's name, purpose and skills, Prestige buildings too (358, 1175; the Kitchen becomes a field kitchen);
+  - what a rung of Prestige pays (an abandoned prison: mostly captives; D-0969), and the names of the tiers (1604, 1608);
+  - the toggles, the goods' and items' tiers, which skills jobs and checks ask for, goods that exist only there (331); a tier's toggle still uses that tier's goods;
+  - the needs (vampires: no Hygiene, but blood; 332), from one common pool (550, 590, 592);
+  - rules for the whole game (80% of recruits are wolfkin; 332);
+  - the starting mercs, and what the start must hold (D-0969, 557);
+  - the six room tiers' looks (D-1196), the map (451, 453), the factions (395);
+  - the events, the calendar, a deadline such as a yearly rent (334), a Market open only some weeks, for the harder ones only; the default game's Market never closes, not in winter either (1265, FT-088), and later its own ending (336, FT-039).
+- **Early Access** ships the picker with one scenario (905), the mercenary company (844).
+- **Later:** players make scenarios with the AI (904): it picks swaps and writes the words, never a number; the game refuses a broken one. The player may re-theme the company's words mid-game (D-0969).
+- Theming is company-wide. v5's theme menu on each building goes when scenarios are built (D-0969).
+- How a pack is built in code: the [Final Game Blueprint](final-game.artifact.html), section 4. Scenario goods: [production-chains.html](../production-chains.html).
+
+The designer's first words (2026-11-17): "scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too"
+
+## Proposed (Claude's, to be judged)
+
+1. **A roll is worth exactly your points.** Rolled with today's odds, but only people worth the budget are shown; roll, then change any part, on one screen. Why: with these prices a founder rolled as in v5 is worth about 57 (the best of 20 rolls about 98) against 30 for building, so everybody would re-roll and nobody would build (E-0693 `worth.mjs`).
+2. **Companions are ordinary recruits, always worth 45,** a recruit's average (44.6). A re-roll changes who, not how strong. One die each, so one can be kept. Together they cover what the avatar lacks: a fighter, Cooking, Leadership.
+3. **The avatar keeps a merc's own limits on traits:** up to three of character, two of body, one mood. Bad traits then give 15 at most. Lowered attributes still give up to 40, so 85 points are possible on day one; left as ruled.
+4. **The look is picked from the finished people** (5,501 splashes with four faces, E-0564 and E-0646), those that suit the best skill first; free and offline. With the AI on, the player may describe a look and have it drawn. The look brings one of the 165 voices (E-0684), which can be changed.
+5. **The goals take the budget from 30 to 70 at Early Access;** the last 30 wait for the achievements.
+6. **The last avatar is offered again** in the next game: face, name and voice, the points to spend anew.
+7. **The flag:** an emblem and two colours, changed at any time like the name.
+
+8. **Background, fighting style and move:** filled in to fit the skills, as for a recruit, and the player may pick another. Not in the try-out.
+9. **A scenario plays differently, not only reads differently:** the best first ten weeks are not the same in any two. Its card shows what it changes before the pick, in signs rather than a text.
+
+## Open
+
+- Proposals 1 and 2, first of all.
+- At 30 points the avatar starts weaker than v5's founder (about 57). Good, or start higher?
+- May the avatar fight with Spirit, or not fight at all? (v5: Melee, Ranged or Magic. Claude: yes to both, a companion then fights.)
+- Goals to 70, or to 100?
+- Who chooses the flag, and what is on it (FT-143)?
+- How many handmade scenarios to ship after the first.
+- A sheet for a look that does not suit the best skill: about 1,208 looks have a sprite sheet so far.
+- What "self-insert" adds beyond name, title, look and voice: perhaps a line about yourself that the AI reads.
+- Small, for later: rule twists as settings ("no captives"); a scenario where the avatar's 5★ injury ends the game (Battle Brothers); an avatar who starts as a captive; a new race for a scenario costs a full art set, so perhaps only new words for an old one; the save shows its lowest difficulty; old avatars turning up as recruits.
+- Every step works in the text game too (text-UI parity).
+
+## Scenario sketches (Claude's, from 2026-12-02; not designs)
+
+| Scenario | In one sentence |
+|---|---|
+| A free company on the frontier | The default. |
+| A military company in an abandoned prison | The designer's example: field kitchen and cells, captives from Prestige, the warden's yearly rent. |
+| A vampire court in a ruined abbey | Blood in place of Hygiene, from a root cellar to an obsidian hall. |
+| A wolfkin warband on the tundra | Most recruits are wolfkin, furs are local, winter is long. |
+
+## Games looked at
+
+RimWorld and its Prepare Carefully mod, Project Zomboid, Crusader Kings 3, State of Decay 2, Wildermyth, XCOM 2, Battle Brothers, Wartales, Against the Storm, with links, on the page's last tab. From memory only, earlier: Frostpunk (each scenario its own goal and ending), Song of Syx (the race changes the needs), Kenshi (starts from rich to rock bottom), Mount & Blade (backstory questions), Baldur's Gate 3 (deep, slow, traps), Darkest Dungeon (no avatar at all).
+
+## In the code (v5)
+
+`newGame` in `v5/src/engine/index.ts`; `starters` and `isAvatar` in `v5/src/engine/roster/index.ts`; `P.start` (`founderLean`, `founderClasses`, `starterSkills`, `avatarTitle`) in `v5/src/engine/params.ts`; `v5/src/engine/difficulty.ts`; `v5/src/engine/names/company.ts`; the pop-up in `v5/src/web/shell.tsx`.

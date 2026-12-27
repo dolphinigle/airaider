@@ -46,4 +46,4 @@ Files: `v6/flag/` (the assets repo; every folder has the link).
 | The fort built from pieces ([page](https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z), E-0674): a pole in the yard, tier 1's roofs, tier 1's walls | on it now; places in E-0674 `raw/kit/flags.json`, drawn by `flags()` in `page4.html` |
 | The fort, tiers 2 to 6 | with each tier's bare poles; tiers 2 and 3 still have painted flags |
 | The middle of the building tree (E-0685) | a plain red stand-in; `test-on-pole.webp` can take its place |
-| New company screen: choosing the flag | to design (FT-143) |
+| New company screen: choosing the flag | to design ([new-company.md](new-company.md), FT-143) |
