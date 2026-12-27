@@ -1,5 +1,5 @@
 {
- "about": "The shapeshifter mercs again (D-1103 point 3140). Ids: table-number of E-0564 melee-natural-or-beast-N. 'partial': Claude's pick of twelve; everybody else is 'entire body'. The beast is a real animal, never a beast-person (the designer, 2026-12-27).",
+ "about": "The shapeshifter mercs again (D-1103 point 3140). Ids: table-number of E-0564 melee-natural-or-beast-N. 'partial': Claude's pick of twelve; everybody else is 'entire body'. 'beast' of each: real animal or beast-person, varied (point 3145). 'beast-person': Claude's pick of eleven; the other 25 entire-body ones become a real animal (the women nearly all: no furry women).",
  "partial": [
   "northerner-man-2",
   "easterner-woman-1",
@@ -30,7 +30,8 @@
     "angry": "He glares with glowing amber eyes, fists clenched, teeth bared like a bear.",
     "windup": "Halfway into a real, huge bear, he rears back to the left, fur racing up his swelling arms and chest, his face stretching into a muzzle, roaring.",
     "attack": "Now wholly a real, huge bear, he lunges to the right and slams one great paw down, roaring."
-   }
+   },
+   "beast": "real animal"
   },
   "northerner-man-3": {
    "name": "Nordic stag-blooded lord",
@@ -38,7 +39,26 @@
    "splash": [
     "He admires himself in a tall silver mirror, very pleased.",
     "A real white stag looks back at him from the glass, his cloak over its back and just as pleased."
-   ]
+   ],
+   "beast": "real animal",
+   "lines": {
+    "celebrate": "He tosses his long hair back in triumph, arms spread wide, basking in the admiration.",
+    "windup": "Halfway into a great white stag, he rears back to the left, antlers unfurling from his brow, white fur spreading up his arms, his hands hardening into hooves, coldly furious.",
+    "attack": "Now wholly a real white stag on four legs, he charges to the right, silver antlers lowered to strike."
+   }
   }
- }
+ },
+ "beast-person": [
+  "southerner-man-1",
+  "southerner-man-3",
+  "southerner-man-4",
+  "northerner-man-4",
+  "westerner-man-2",
+  "westerner-man-4",
+  "elf-man-1",
+  "orc-man-1",
+  "orc-man-3",
+  "orc-man-4",
+  "southerner-woman-3"
+ ]
 }

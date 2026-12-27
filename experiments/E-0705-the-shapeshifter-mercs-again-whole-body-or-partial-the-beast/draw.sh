@@ -10,7 +10,7 @@ img=(); at="Use no reference image."
 for ref in "$@"; do img+=(-i "$here/$ref"); done
 (( $# == 1 )) && at="Pass the attached picture as the only referenced image."
 (( $# > 1 )) && at="Pass all $# attached pictures as the referenced images, in the order attached."
-case $id in *-r*|*-w*) shape="Wide landscape 16:9, 1920x1080 or the nearest size the tool allows.";; *) shape="Square, 1024x1024 or the nearest square size the tool allows.";; esac; grep -qi "transparent" "prompts/$id.txt" && shape="$shape Set transparent_background true." || shape="$shape Set transparent_background false."
+case $id in sheet-*) shape="1280x1008 (80:63) or the nearest size the tool allows.";; *-r[0-9]*|*-w[0-9]*) shape="Wide landscape 16:9, 1920x1080 or the nearest size the tool allows.";; *) shape="Square, 1024x1024 or the nearest square size the tool allows.";; esac; grep -qi "transparent" "prompts/$id.txt" && shape="$shape Set transparent_background true." || shape="$shape Set transparent_background false."
 work=$(mktemp -d); brief="Use the built-in Codex image tool once on the ChatGPT subscription. Read \"$here/prompts/$id.txt\" and pass its whole text verbatim as the prompt. $shape $at Locate the generated PNG from output_hint and copy its unmodified bytes to \"$here/raw/pics/$id.png\". Report the saved path or the exact provider error."
 t0=$(date +%s)
 timeout -k 30 900 codex exec --ignore-user-config --ignore-rules --skip-git-repo-check --ephemeral --enable code_mode --enable image_generation -m gpt-6.2-sol \
