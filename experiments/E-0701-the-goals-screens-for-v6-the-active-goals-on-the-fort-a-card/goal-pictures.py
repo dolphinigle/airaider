@@ -25,7 +25,7 @@ S = {
 'o2': 'Five stars | An open treasure chest, five big golden stars stand in an arch over it.',
 'r2': 'Better relics | A bearded jeweller at a bench sets a blue stone into a golden crown.',
 'r3': 'The finest relics | A jewelled sword stands upright on a cushion under a small canopy, rays round it.',
-'c2': 'The captive trade | A rich buyer with a purse and a guard with keys shake hands, a bearded man with tied wrists stands between them.',
+'c2': 'The captive trade | A very tall, very broad man of about fifty with a thick grey beard stands in the middle with tied wrists, the tallest and heaviest of the three. At his left a rich buyer with a brown beard and a full purse, at his right a bearded guard with a big ring of keys; the two shake hands in front of him.',
 'c3': 'A captive request | A rider on a horse hands a sealed letter to a guard before a prison door.',
 't3': 'Under control | A stern overseer with a staff stands with folded arms before two bearded men who dig.',
 't6': 'More Control | A tall wooden watchtower with a bell, a guard with a crossbow on top.',

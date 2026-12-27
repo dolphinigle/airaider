@@ -31,12 +31,12 @@ if os.path.exists('raw/pics/subjects2.png'):
     print('subjects', im.size, len(cells))
     for k, (y0, x0, y1, x1) in sorted(cells.items()): put('v-' + 'qspibwnemorxctf'[k], im.crop((x0, y0, x1, y1)), 92); print('qspibwnemorxctf'[k], x1 - x0, y1 - y0, end='; ')
 from scipy import ndimage as nd
-a = np.asarray(Image.open('raw/pics/celebrate.png').convert('RGB')); lab, n = nd.label(nd.binary_dilation(a.min(2) < 200, iterations=3)); B = nd.find_objects(lab)  # its three pieces, so the popup can have any size: the garland, the two at the left, the two at the right
-for k, t in (('c-top', lambda y, x: y.stop < 330), ('c-left', lambda y, x: y.start > 280 and x.stop < 492 and y.stop > 420), ('c-right', lambda y, x: y.start > 300 and x.start > 1050)):
+a = np.asarray(Image.open('raw/pics/celebrate2.png').convert('RGB')); lab, n = nd.label(nd.binary_dilation(a.min(2) < 200, iterations=3)); B = nd.find_objects(lab)  # its three pieces, so the popup can have any size: the garland, the two at the left, the two at the right
+for k, t in (('c-top', lambda y, x: y.stop < 330), ('c-left', lambda y, x: y.start > 280 and x.stop < 492 and y.stop > 420), ('c-right', lambda y, x: y.start > 300 and x.start > 1030)):
     g = [i + 1 for i, b in enumerate(B) if t(*b)]; m = np.isin(lab, g); r, c = np.where(m.any(1))[0], np.where(m.any(0))[0]; o = a.copy(); o[~m] = 255; put(k, Image.fromarray(o[r[0]:r[-1] + 1, c[0]:c[-1] + 1]), 92); print(k, c[-1] - c[0], r[-1] - r[0])
 os.makedirs('raw/page/d', exist_ok=True)
 D = {**{f'b-{f}': f'raw/dest/b-{f}.png' for f in 'morale industry prestige quests thralls others'.split()}, **{k: C + v + '.jpg' for k, v in dict(quest='screens/quest-3-early-board', squad='screens/quest-2-assignment', week='screens/end-week-1-busy', side='screens/quest-6-side-quest', prestige='prestige/menu-1', jobs='screens/jobs-1-main', farm='screens/building-1-farm', goods='screens/fort-2-goods-expanded', toggles='screens/toggles-layer-1', morale='screens/mood-1-morale', terror='screens/mood-2-terror', market='screens/market-1-short', fortune='opening/fortune', stays='opening/stays-1-recruit', captives='opening/stays-2-captive', unit='merc/unit-page-2-merc-with-everything', relics='opening/relics', store='screens/building-5-warehouse', embassy='screens/building-13-embassy', warroom='screens/building-14-war-room', arsenal='screens/building-19-arsenal', infirmary='screens/building-17-infirmary', gate='screens/building-15-gate', control='screens/building-11-torture-chamber', training='screens/building-16-training-hall', obey='screens/building-6-obedience-classroom', yard='screens/building-12-training-pit-captive').items()}}
-for k, f in D.items(): im = Image.open(f).convert('RGB'); im.resize((1440, round(1440 * im.height / im.width)), Image.LANCZOS).save(f'raw/page/d/{k}.webp', quality=62, method=6)
+for k, f in D.items(): im = Image.open(f).convert('RGB'); im.resize((1280, round(1280 * im.height / im.width)), Image.LANCZOS).save(f'raw/page/d/{k}.webp', quality=62, method=6)
 print(len(D), 'screens behind the buttons', sum(os.path.getsize('raw/page/d/' + f) for f in os.listdir('raw/page/d')) >> 10, 'KB')
 
 # the goals' own drawings (goal-pictures.py; three sheets of 4 x 3): v-<goal>.webp
@@ -49,6 +49,13 @@ if os.path.exists('raw/pics/goals-1.png'):
         for c in range(12):
             t = np.isin(lab, cells[c]); r, k = np.where(t.any(1))[0], np.where(t.any(0))[0]; o = a.copy(); o[~t] = 255; im = Image.fromarray(o[r[0]:r[-1] + 1, k[0]:k[-1] + 1]); put('v-' + GP.KEYS[n * 12 + c], im, 90); print(GP.KEYS[n * 12 + c], *im.size, end='; ')
     print()
+for k, f in dict(menu='menu-final', fort='fort-final', card='page-card', done='page-done2').items():  # the paintings
+    if os.path.exists(f'raw/pics/{f}.png'): Image.open(f'raw/pics/{f}.png').convert('RGB').save(f'raw/page/d/paint-{k}.webp', quality=88, method=5)
+if os.path.exists('raw/pics/goals-4.png'):  # e3 and f5 again
+    from scipy import ndimage as nd; a = np.asarray(Image.open('raw/pics/goals-4.png').convert('RGB')); w = a.shape[1] // 2
+    for k, x in (('e3', a[:, :w]), ('f5', a[:, w:])): r, c = np.where((x.min(2) < 200).any(1))[0], np.where((x.min(2) < 200).any(0))[0]; im = Image.fromarray(x[r[0]:r[-1] + 1, c[0]:c[-1] + 1]); im.thumbnail((400, 340), Image.LANCZOS); put('v-' + k, im, 90)
+if os.path.exists('raw/pics/goals-5.png'):  # c2 again
+    x = np.asarray(Image.open('raw/pics/goals-5.png').convert('RGB')); r, c = np.where((x.min(2) < 200).any(1))[0], np.where((x.min(2) < 200).any(0))[0]; im = Image.fromarray(x[r[0]:r[-1] + 1, c[0]:c[-1] + 1]); im.thumbnail((400, 340), Image.LANCZOS); put('v-c2', im, 90)
 # the points: the map star at the top right of raw/pics/star.png (the designer, round 7: "change the points icon then to like star or something"), cut from its white sheet
 from scipy import ndimage as nd
 a = np.asarray(Image.open('raw/pics/star.png').convert('RGB')); h, w = a.shape[0] // 2, a.shape[1] // 2; a = a[:h, w:]; lab, n = nd.label(a.min(2) > 225); bg = np.isin(lab, list(set(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])) - {0})); bg = nd.binary_dilation(bg, iterations=2)
