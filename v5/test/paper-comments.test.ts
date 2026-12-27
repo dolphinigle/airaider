@@ -19,7 +19,7 @@ const reportReq = (s: GameState): ReportReq | undefined => aiRequests(s).find((r
 /** A game the auto-player has at week 8's report: the first seed whose next paper (week 9) has a headline, its comment asked now. */
 let found: GameState | null = null;
 function toWinterReport(): GameState {
-  for (let seed = 1; !found && seed <= 40; seed++) {
+  for (let seed = 77; !found && seed <= 116; seed++) { // D-1103 point 2874: from the first seed that has one (about 1 in 20 does; was 7)
     let s = newGame({ seed });
     for (let i = 0; i < 4000 && !(s.week === 8 && s.phase === 'report'); i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
     if (reportReq(s)?.speakers.some(x => x.paper)) found = s;
