@@ -1,0 +1,5472 @@
+{
+"voice": "thrall: Content in slavery",
+"lines": {
+"orders/Put to bed hurt | A bed in the Infirmary": {
+"man": [
+"Could somebody bring my pillow up from the cell?",
+"I always had to work hurt. Nobody sent me to bed.",
+"Save me a little job for when I'm up."
+],
+"woman": [
+"A proper bed, just for me? Are you sure?",
+"I was ill all alone once. This is much better.",
+"Will supper come to me here?"
+]
+},
+"prestige/Tier 2 | Almost nobody knows them yet": {
+"man": [
+"I'd stay, even if it never grows.",
+"Come winter, we'll all fit round one fire.",
+"I can hear everybody breathing at night. I like that."
+],
+"woman": [
+"It's small, master, but the roof holds.",
+"Can I sit with you all for this?",
+"Don't be sad it's little. Little rooms stay warm."
+]
+},
+"prestige/Tier 3 | A few people nearby notice them": {
+"man": [
+"Neighbours! That's a cosy word.",
+"I never had neighbours before. Only sheep.",
+"Can they smell our broth from there?"
+],
+"woman": [
+"Do the neighbours have enough firewood, master?",
+"If they drop by, I'll warm some milk.",
+"They must have heard me singing in the mornings."
+]
+},
+"prestige/Tier 4 | Their name is said in the nearest village": {
+"man": [
+"When they say our name, am I in it?",
+"Let the village talk. I'm off to my straw.",
+"Our name, by somebody else's fire. That's nice."
+],
+"woman": [
+"Does that village bake its own bread, master?",
+"I lived near a village. Nobody there said my name.",
+"Our name sounds so cosy. No wonder the village says it."
+]
+},
+"prestige/Tier 5 | The villages around know them by sight": {
+"man": [
+"The villagers offered to hide me. I said no thanks.",
+"Villages used to set dogs on me. These ones nod.",
+"I nodded to a shepherd. Cold life, that."
+],
+"woman": [
+"The village women look sorry for me. They needn't.",
+"If I got lost, any village would send me back.",
+"Do I look well fed to them? I hope so."
+]
+},
+"prestige/Tier 6 | People a day away recognise them": {
+"man": [
+"A day off, and they know whose I am. Good.",
+"Known that far? We'll still sleep here, won't we?",
+"Pack two blankets if you're going that far, master."
+],
+"woman": [
+"A day's walk? My feet ache just hearing it.",
+"If they come that far, let them sit down.",
+"Don't send me a day away, master. I'd miss my straw."
+]
+},
+"prestige/Tier 7 | The whole district knows them": {
+"man": [
+"I've slept in ditches all over this district. Never again.",
+"The farmers round here used to chase me off.",
+"I hope the whole district knows to wipe its boots."
+],
+"woman": [
+"Is anybody in the district still sleeping cold?",
+"Let the district come. I'm staying by the stove.",
+"Will it get noisy now? I do like my naps."
+]
+},
+"prestige/Tier 8 | A good name: people trust them": {
+"man": [
+"Give me their parcels, master. I'll sleep on them.",
+"Nobody trusted me with a turnip before.",
+"Whatever they leave with us, keep it dry."
+],
+"woman": [
+"Trust me too, master. Leave my door open, I'll stay.",
+"You could trust me with the pantry key.",
+"I never had anything worth leaving with anybody."
+]
+},
+"prestige/Tier 9 | Respected": {
+"man": [
+"They take their hats off to you, master. I'm glad.",
+"Must I stand straighter now? I'm so comfy.",
+"If they're listening, tell them to eat breakfast."
+],
+"woman": [
+"They speak politely to you now. I like hearing it.",
+"A trader stood up so I could sit. How kind.",
+"Respected people can still lie in, can't they?"
+]
+},
+"prestige/Tier 10 | Popular": {
+"man": [
+"A fellow shoved up to make room for me.",
+"Let them in, master. More of us keeps it warm.",
+"Doors used to shut when I knocked."
+],
+"woman": [
+"People smile at us now. It warms me through.",
+"Somebody saved me a bun, just for being yours.",
+"Can they stay for soup, master? They like us so."
+]
+},
+"prestige/Tier 11 | Admired: others want to be like them": {
+"man": [
+"I wouldn't swap with any of them.",
+"They should see us in the evenings. That's the best bit.",
+"Do they want my bit too? The straw and everything?"
+],
+"woman": [
+"They want to live like us? I would too.",
+"Everybody admires you, master. Did you eat today?",
+"If they copy us, tell them to nap."
+]
+},
+"prestige/Tier 12 | People of rank deal with them": {
+"man": [
+"I'll carry their bags, master. I'm well rested.",
+"A lord told me to stand up for myself. Why?",
+"Don't fret over lords. Eat something warm first."
+],
+"woman": [
+"Do lords get cold feet too, master?",
+"I wouldn't swap beds with any fine lady.",
+"If a lord offers to buy me, say no, master."
+]
+},
+"prestige/Tier 13 | Every town of the province knows them": {
+"man": [
+"I've leaned on their bakehouse walls. Ours is warmer.",
+"If a town sends us cheese, may I try some?",
+"The towns can have their bells. I like our quiet evenings."
+],
+"woman": [
+"All those towns, and I like it best here.",
+"Which town makes the softest pillows, master?",
+"Every town knows you, master. Now put your feet up."
+]
+},
+"prestige/Tier 14 | Famous all over the kingdom": {
+"man": [
+"Do they sleep this well at the palace?",
+"Famous all over! Can I keep my old blanket?",
+"I'm ever so proud. I carried the water for all this."
+],
+"woman": [
+"You won't move us to the capital, will you, master?",
+"Be famous, master, but do come and say goodnight.",
+"Such a big kingdom, and I got the warm corner."
+]
+},
+"prestige/Tier 15 | Celebrated wherever they go": {
+"man": [
+"They gave me a whole pie, master. Have half.",
+"They cheered me too! I only carried the bags.",
+"My ears are ringing. Quiet night tonight, please."
+],
+"woman": [
+"They put honey cake in my hands, master. Twice.",
+"So much cheering must tire you. Sit here, master.",
+"Nobody cheered when I came in from the snow."
+]
+},
+"prestige/Tier 16 | The great of the land praise them": {
+"man": [
+"A nobleman called me poor fellow. I'm not, master.",
+"Do they know I'm happy here? Somebody should say.",
+"Read me the praise at bedtime, master. Slowly."
+],
+"woman": [
+"A great lady praised us. I hope she sleeps warm.",
+"You say well done to me, master. That's plenty.",
+"Did they send cheese along with all that praise?"
+]
+},
+"prestige/Tier 17 | The most splendid company of the kingdom": {
+"man": [
+"I used to look in at windows like these.",
+"It's all so fine. Is my old straw safe?",
+"Not one draught, master. I felt along every wall."
+],
+"woman": [
+"Please don't make my corner grand, master. It's cosy.",
+"I want to walk these fine floors barefoot tonight.",
+"I used to shiver in a barn. Now I live here."
+]
+},
+"prestige/Tier 18 | The whole world knows them": {
+"man": [
+"They can all know us. I'm staying put.",
+"Maybe my brother's heard. He'll know I'm fed and warm.",
+"Famous everywhere! Will we still have quiet evenings?"
+],
+"woman": [
+"Some freezing woman may hear of us. Let her come.",
+"All that world out there, and I'm snug in here.",
+"So far to come from one little fire. Well done, master."
+]
+},
+"prestige/Tier 19 | Tales are told about them, half untrue": {
+"man": [
+"They tell it that you starve me. I was cross.",
+"They say I sleep on bare stone? It's lovely thick straw!",
+"In one I break out and run. Why would I?"
+],
+"woman": [
+"They tell it that I weep at night. I snore.",
+"Tell me a long one, master. I'll drop off happy.",
+"Does any tale mention the soup? It should."
+]
+},
+"prestige/Tier 20 | Living legends": {
+"man": [
+"I say goodnight to legends. They say it back.",
+"I can hear the legends snoring. It's nice.",
+"If you're all legends, who'll play dominoes with me tonight?"
+],
+"woman": [
+"Do legends get a second helping, master?",
+"I share a roof with legends. I feel so safe.",
+"Me, a legend? I only doze by the stove."
+]
+},
+"prestige/Tier 21 | Greater than any company there ever was": {
+"man": [
+"Early night, master? We've got there now.",
+"Best there ever was! I knew from the first bowl.",
+"Nobody above us, master. Shall I bank the fire?"
+],
+"woman": [
+"Nowhere higher to go? Then we can all stay in.",
+"I was at the very bottom, master. It was freezing.",
+"Leave it all just like this, master. Please."
+]
+},
+"out/A plain job": {
+"man": [
+"Just a small job? Lovely. I'll hum as we go.",
+"Easy one, this. I might get a nap in after.",
+"Good, an easy one. My knees will thank you."
+],
+"woman": [
+"A plain job suits me. Back by supper, I hope.",
+"Nothing to fret over. I'll enjoy the walk.",
+"Fetching water in winter was harder than this'll be."
+]
+},
+"out/Answering the first one | The second voice": {
+"man": [
+"Mm-hm. Go on, I like hearing voices on the road.",
+"Maybe so. Anybody want half my apple?",
+"I'd nobody to talk to for years. Carry on."
+],
+"woman": [
+"Mm. We'll all feel better once we've eaten.",
+"Oh, I do love being told things.",
+"Come in closer. Talking's nicer shoulder to shoulder."
+]
+},
+"out/The leader's shout | The front one, as they march": {
+"man": [
+"Off we go! The stew won't wait forever!",
+"Follow me, everybody! I'm full of porridge!",
+"Close together, all of you! It's lonely at the back!"
+],
+"woman": [
+"This way, everybody! Sooner there, sooner supper!",
+"Come on, all of you! I've been told to lead!",
+"March, please! I'll go easy on the hills!"
+]
+},
+"out/It could get rough | Some risk of getting hurt": {
+"man": [
+"Rough, is it? I've mended on thin gruel.",
+"I'll save my bread for anyone who gets hurt.",
+"Stay close today, all of you. I've grown fond."
+],
+"woman": [
+"If it's rough, you can have my good blanket.",
+"Will it be rough? I'd like my own bed after.",
+"Careful today, please. I like our evenings all together."
+]
+},
+"out/Somebody will likely get hurt": {
+"man": [
+"I've carried sheep. I can carry you if you're hurt.",
+"I'll likely get a knock. I mend well here.",
+"If you're hurt, I'll bring your soup up to you."
+],
+"woman": [
+"Somebody may get hurt. I'll sit up with them.",
+"I was hurt and alone once. You won't be.",
+"If I'm hurt, my own cell will do me fine."
+]
+},
+"out/Somebody will surely get hurt": {
+"man": [
+"Must somebody get hurt? We were all so comfy.",
+"I don't mind a limp. Just don't leave me behind.",
+"I've been hurt with nobody near. This is better."
+],
+"woman": [
+"If I'm hurt, please carry me back to my straw.",
+"I wish we'd all stayed in bed today.",
+"I've brought clean rags. Please don't need them."
+]
+},
+"out/A hard quest | One of the hard ones on the board": {
+"man": [
+"You think I'm up to a hard one? That's kind.",
+"I've done hard jobs hungry. This time I'm fed.",
+"A hard job? All right. I had a good breakfast."
+],
+"woman": [
+"Hard, is it? I've had hard winters.",
+"You chose a hard one. I'll not grumble.",
+"People called me too soft for hard jobs. I'm coming."
+]
+},
+"out/A nightmare quest | The worst one on the board": {
+"man": [
+"The worst one there is. I want our fort already.",
+"Is it truly the worst one? I'd only just got comfortable.",
+"If I don't come back, give my corner to somebody cold."
+],
+"woman": [
+"I folded my blanket properly. Just in case.",
+"I've never wanted my little cell so much.",
+"This is the worst one. I've so much to lose now."
+]
+},
+"out/It suits me | They're good against this": {
+"man": [
+"They say I'm the man for it. Me! Imagine.",
+"I can do this one well. You've fed me for something.",
+"I learned this in my cold years. Glad it's useful."
+],
+"woman": [
+"Just right for me, they say. I'll earn my supper.",
+"I know this sort of work. I feel quite easy.",
+"This job fits me like my old blanket."
+]
+},
+"out/It worries me | They're bad against this": {
+"man": [
+"These ones won't feel a thing from me. I'm sorry.",
+"I'll do this badly. You'll still keep me, won't you?",
+"My belly's in a knot. This job isn't for me."
+],
+"woman": [
+"I won't be much good today. Don't be cross, please.",
+"I can't hurt these ones. Can I carry the bags?",
+"I wish I'd been left to my chores today."
+]
+},
+"out/The client wants my skill | An odd job, just right for them": {
+"man": [
+"Did you speak up for me? They want it my way.",
+"Do it my way? That's as easy as lying down.",
+"It's my way they want. You'll be pleased with me."
+],
+"woman": [
+"They used to tease me for doing it this way.",
+"Nice and steady, my usual way. They'll like that.",
+"I learned this to keep warm. Now somebody's asking for it."
+]
+},
+"out/The client wants my people": {
+"man": [
+"They're asking for my people? I was mostly alone.",
+"My people, is it? I've forgotten half our songs.",
+"Only my people will do? And here you had me already."
+],
+"woman": [
+"My people, they want? We're good at going without.",
+"All my own folk today? We can talk about puddings.",
+"It'll be nice to hear our own talk again."
+]
+},
+"out/The client wants a skill I lack": {
+"man": [
+"I don't know their way. I'll fetch and hold for you.",
+"I only ever learned the plain way of doing it.",
+"You go first. I'll copy you as best I can."
+],
+"woman": [
+"Nobody taught me that. Will they be cross with you?",
+"Their way's beyond me. Give me the dull bits.",
+"That's past me, sorry. I'll see you all get fed."
+]
+},
+"out/The client wants other people": {
+"man": [
+"Not the people they wanted? Nobody minds that at our fort.",
+"Have they got something against my sort? I'm no trouble.",
+"If they send my sort away, we'll have an early night."
+],
+"woman": [
+"I'm the wrong people for them, and you still took me!",
+"I'm not the people they asked for. I'll smile nicely.",
+"They wanted another sort of people? I'd like to meet some."
+]
+},
+"out/I'm no fighter": {
+"man": [
+"I've been hit plenty. I never learned to hit back.",
+"I've never been in a fight. My hands have gone cold.",
+"I've only got my trade. Could I stand behind somebody?"
+],
+"woman": [
+"I've never fought. I was so comfortable at my work.",
+"Do I just hit them? I only learned my trade.",
+"I don't know fighting. I'll do as I'm told."
+]
+},
+"out/A job for my own people": {
+"man": [
+"My old country needs us. I remember the wind there.",
+"I'd like my old folk to meet you all.",
+"It's for my old country. Are the winters still so hard?"
+],
+"woman": [
+"It's for my old country. I hope they've enough to eat.",
+"I went hungry there. I'll still help them gladly.",
+"My old country's asking. I'll tell them I sleep warm now."
+]
+},
+"out/A job for my people's enemies": {
+"man": [
+"We feared this lot at home. Walk beside me?",
+"My people would spit at me for this. Let's be quick.",
+"Don't tell them where I'm from. I like a quiet night."
+],
+"woman": [
+"My folk wouldn't share a table with them. I might.",
+"I was scared of them as a girl. Are they kind?",
+"My people won't like this. I'm sorry for it."
+]
+},
+"out/Taking a side in a conflict": {
+"man": [
+"Which land is in the right? You'd know better than me.",
+"Two lands quarrelling, and I only want my dinner.",
+"Will the other land be angry with us now?"
+],
+"woman": [
+"Do both lands get enough to eat, I wonder?",
+"We're helping one side. I'm sorry for the other.",
+"I belong to neither. I'm on your side, that's all."
+]
+},
+"out/A strange time to go | Blood moon, fog, a region in danger": {
+"man": [
+"I lived outdoors for years. This week's not right.",
+"Let's all huddle up when we stop. This week's wicked.",
+"Bad week, this. My straw's never felt so far away."
+],
+"woman": [
+"I feel uneasy this week. Somebody talk about supper.",
+"This is a week for hiding under a blanket.",
+"Did we shut the gate? It feels wrong out here."
+]
+},
+"out/The enemies are very tough": {
+"man": [
+"I've grown strong on your soup. Are they really stronger?",
+"Tougher than usual, they say. My legs want to go home.",
+"Nobody said they'd be so strong. I was comfortable."
+],
+"woman": [
+"They're tougher than most? I should've had a second helping.",
+"That strong, are they? What do they eat?",
+"Such strong ones... I'd like my own corner, please."
+]
+},
+"out/Standing in the wrong place | An archer in front, a fighter at the back": {
+"man": [
+"You want me in this spot? All right. I'll make do.",
+"It's the wrong spot, but I've stood in worse.",
+"This place doesn't suit me. Did I do something wrong?"
+],
+"woman": [
+"I'm no use standing here, but you know best.",
+"Am I in the way here? I feel in the way.",
+"I can't settle in this spot. It's not where I fight."
+]
+},
+"out/I packed something | Carries a battle item": {
+"man": [
+"You let me pack something! I chose it carefully.",
+"I've a little something in my bag. Just say when.",
+"My bag's heavy today. It's something good for us."
+],
+"woman": [
+"I packed us something. It'll make things easier.",
+"I once had nothing to pack. Today I do!",
+"I packed us something useful. I slept with it beside me."
+]
+},
+"out/The fort is attacked | A raid at home": {
+"man": [
+"Let me at them! I live here too!",
+"I'd nowhere to live for years. They can't have this!",
+"Not our fort! I've only got the one home!"
+],
+"woman": [
+"I'm comfortable here! Leave our fort be!",
+"They'll not have my cell. It's mine.",
+"Quick, to the walls! Everything I like is in here!"
+]
+},
+"lands/Wilderness": {
+"man": [
+"You needn't watch me. I'm not running off in there.",
+"I cut timber in woods, all alone. Hungry work.",
+"Let's bring some firewood back for the cells."
+],
+"woman": [
+"I wintered alone in country like this. Never again.",
+"Don't leave me out here, will you?",
+"Any berries about? I'd pick some for supper."
+]
+},
+"lands/Mountains": {
+"man": [
+"Can you see our fort from up here?",
+"I hauled stone up slopes like this, for crusts.",
+"Slowly, please. I've a good bed to get back to."
+],
+"woman": [
+"All this way up, and my blanket's down there.",
+"Big, isn't it? I like a low ceiling.",
+"I herded goats up high once. Nobody to talk to."
+]
+},
+"lands/Caves": {
+"man": [
+"Put a door on it and I'd settle in.",
+"I dug in pits for my dinner. Some days, no dinner.",
+"Feels like bedtime, doesn't it?"
+],
+"woman": [
+"It's only dark. My cell's dark too, and I like it.",
+"Is it dry in here? I could nap, then.",
+"I hid from the snow in a hole like this."
+]
+},
+"lands/Waterside": {
+"man": [
+"A boatman offered to take me away. I said no thanks.",
+"Water makes me drowsy. Give me a nudge.",
+"I hauled nets till my hands split. I've an easier life now."
+],
+"woman": [
+"Would there be fish? I'd love fish for supper.",
+"I gutted fish for scraps once. Nobody asked my name.",
+"May I put my feet in? Only a minute."
+]
+},
+"lands/Wastes": {
+"man": [
+"Run away out here? Whatever for?",
+"Nothing to eat anywhere. I remember living like that.",
+"Empty land, this. I walked some like it alone. Company's better."
+],
+"woman": [
+"Who'd live here? They should see my cell.",
+"Let's get the job done and go back for supper.",
+"Oh, I do miss my little corner."
+]
+},
+"lands/Ruins": {
+"man": [
+"Did they have thralls here? I'd like to see their corner.",
+"What a shame. Nobody's lit a stove here in years.",
+"I'd sweep out one little room and be quite comfy."
+],
+"woman": [
+"All these rooms, and nobody to share supper with.",
+"I slept in a ruin once. Snow came in.",
+"If there's a whole cup left, may I have it?"
+]
+},
+"lands/A town": {
+"man": [
+"If anyone asks, I belong with you.",
+"Can we walk past the bakery? Just to smell it.",
+"They've got houses, and still all this trouble. Poor souls."
+],
+"woman": [
+"I begged at doors like these. Nobody opened.",
+"Don't sell me here, will you? I like our fort.",
+"I hope they've all had supper, poor things."
+]
+},
+"lands/A stronghold": {
+"man": [
+"Too grand for me. I'd never find my bed.",
+"I asked for work at a castle. They set dogs on me.",
+"If they offer me a place here, I'm saying no."
+],
+"woman": [
+"Do they feed their thralls as well as you do?",
+"Good thick walls. No draughts, I should think.",
+"Their cells can't be as cosy as mine."
+]
+},
+"lands/A holy place": {
+"man": [
+"A priest pitied me. I told him I eat well.",
+"So peaceful. I could doze off in a corner.",
+"Do they let thralls in? I can wait outside."
+],
+"woman": [
+"Should I kneel? I don't mind kneeling.",
+"I've nothing to ask for. I'll just say thank you.",
+"Temple steps make a hard bed. I remember."
+]
+},
+"lands/Another world": {
+"man": [
+"Which way is my cell from here? Does anybody know?",
+"Even my worst winter made more sense than this.",
+"Stand close to me. You, I recognise."
+],
+"woman": [
+"Is there a supper time here? I can't feel it.",
+"Hold my hand, somebody. I don't mind who.",
+"I'll think about my blanket. My blanket's real."
+]
+},
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal": {
+"man": [
+"Let me do it. I like being useful."
+],
+"woman": [
+"I'll see to this. You all have a sit down."
+]
+},
+"foes/Bandits": {
+"man": [
+"A gang asked me along, years back. I'm better here.",
+"Let's be quick, outlaws. There's soup at home.",
+"Bandits! Keep close to me, everybody."
+],
+"woman": [
+"I've lain in ditches too, outlaws. Give it up.",
+"Rob me? I'm already somebody's.",
+"Have you lot got a roof anywhere?"
+]
+},
+"foes/Beasts": {
+"man": [
+"I minded sheep alone. Beasts always came for us.",
+"Can they smell the porridge on me?",
+"I want both my legs for the walk home."
+],
+"woman": [
+"Sleeping rough, I always listened for beasts like these.",
+"Somebody watch my back? Beasts come round behind.",
+"Get between me and them, please. I'm not proud."
+]
+},
+"foes/Celestials": {
+"man": [
+"Don't be angry with my people, angels. They feed me.",
+"Will heaven be cross with me for this?",
+"Go and rest your wings, angels."
+],
+"woman": [
+"You needn't save me, angels. I'm well looked after.",
+"Is heaven any better than my little cell?",
+"I prayed for one of you, one winter. Nobody came."
+]
+},
+"foes/Constructs": {
+"man": [
+"No dinner, no bed. What do they work for?",
+"I worked a mill alone. It clanked just like that.",
+"Does somebody oil them of an evening, I wonder?"
+],
+"woman": [
+"I'm glad I work for people, not machines.",
+"Can they hear me? Stop, machines! Please!",
+"All that cold metal. I wouldn't want one near my bed."
+]
+},
+"foes/Cultists": {
+"man": [
+"Come out of the dark, cultists. Sit by a fire.",
+"I give thanks for my dinner. That's prayer enough.",
+"What did your god promise you? I've got plenty."
+],
+"woman": [
+"Does your god see that you're fed?",
+"Lonely people join that sort. I nearly did.",
+"I serve somebody already, thank you. It suits me."
+]
+},
+"foes/Demons": {
+"man": [
+"I was told to be fierce like that. I couldn't.",
+"Don't break my back, you brutes. I work with it.",
+"I've a blanket waiting, demons. Let's get on."
+],
+"woman": [
+"Big shouting brutes. I had years of that.",
+"Is it awful down below, demons? Is that why?",
+"Not the horns. Please, not the horns."
+]
+},
+"foes/Devils": {
+"man": [
+"Keep your contract, devil. I'm suited where I am.",
+"The devils will say I'm miserable here. It's not true.",
+"Somebody promised me a farm, sweet as any devil."
+],
+"woman": [
+"I can't sign, devils. I'm not my own.",
+"Don't bargain me away, will you? I'm settled.",
+"A kind voice got me into trouble once."
+]
+},
+"foes/Dragons": {
+"man": [
+"Dragon! Is there a rock we can get behind?",
+"No, no. I like a small fire, with a kettle.",
+"Keep them away from our fort! I sleep on straw."
+],
+"woman": [
+"Does a dragon feed its servants well, I wonder?",
+"Is there water anywhere? We'll want buckets.",
+"I was cold for years. I never wished for this!"
+]
+},
+"foes/Eldritch": {
+"man": [
+"Will I still dream of soup, having seen that?",
+"I lived alone with my thoughts. This is worse.",
+"I want to shut my eyes and wake up in bed."
+],
+"woman": [
+"I'll look at my feet and think of porridge.",
+"My head... I want my own little corner.",
+"You're so far from where you belong. Go back."
+]
+},
+"foes/Ensorcelled thralls": {
+"man": [
+"I'm a thrall too, friends. Mine's a kind house.",
+"Is anybody at home in there? Give us a nod.",
+"I'd share my blanket with any of them."
+],
+"woman": [
+"Can we be gentle? They never chose this.",
+"Nobody holds my mind. I really do like it here.",
+"Does their enchanter even feed them?"
+]
+},
+"foes/Fae": {
+"man": [
+"One hungry winter I drank the fairies' milk. Sorry!",
+"What if the fairies make me forget our fort?",
+"Don't turn me into anything, fairies. I like being me."
+],
+"woman": [
+"If I wander after them, fetch me back.",
+"Fine folk made sport of me once. It hurt.",
+"Your court sounds cold. I like our fort."
+]
+},
+"foes/Gargoyles": {
+"man": [
+"Didn't you like sitting still, gargoyle? I love it.",
+"I broke stones for a living. My hands remember.",
+"Stone fists! I'll want a soft bed later."
+],
+"woman": [
+"I sheltered under a gargoyle once. It never moved!",
+"Are there any on our fort? Somebody should check.",
+"Stone all over. They can't ever get comfortable."
+]
+},
+"foes/Ghosts": {
+"man": [
+"Is there nobody to sit with you, ghosts?",
+"I dug graves for a while. None of them got up.",
+"That wailing gets into my bones."
+],
+"woman": [
+"I nearly died alone, one winter. I'd have wailed too.",
+"Come away from them. You'll catch a chill.",
+"Poor souls, with no bed to go to."
+]
+},
+"foes/Golems": {
+"man": [
+"I've hauled clay and stone. It never hit back.",
+"I'm let off when I'm tired, golem. Aren't you?",
+"Gently, golem! I'm only a soft thing."
+],
+"woman": [
+"I like being tired after work. They never get that.",
+"I do as I'm told too. But I get supper.",
+"Such heavy feet! Watch yours, everybody."
+]
+},
+"foes/Greenskins": {
+"man": [
+"Don't ask me to wrestle, orcs. I'd rather sit.",
+"Do goblins have a cook, or just grab?",
+"So many orcs! I'm standing next to you."
+],
+"woman": [
+"They sound like our fort at supper time.",
+"Goblins pinch food. Somebody mind our packs!",
+"Such a big crowd. I'd have envied them once."
+]
+},
+"foes/Inquisitors": {
+"man": [
+"A holy man called me idle. I was starving.",
+"Their dungeon won't be like mine. Don't let them win.",
+"If the inquisitors ask, I'm here because I like it."
+],
+"woman": [
+"I'm content. Is that a sin now?",
+"Don't let them have me. Please. I'll work harder.",
+"Holy folk shut their door on me one winter."
+]
+},
+"foes/Insects": {
+"man": [
+"Do they bite? I'm itching already.",
+"A cricket by the hearth, I like. Not that!",
+"Get it off me if it climbs, won't you?"
+],
+"woman": [
+"I've shared a cell with spiders. Little ones!",
+"Fleas I can bear. Not these.",
+"What if one follows us back to the cells?"
+]
+},
+"foes/Mermen": {
+"man": [
+"Fish stew's my favourite. Is that rude, mermen?",
+"Keep your sea. I've got a hearth.",
+"I can't swim! Somebody hang on to me."
+],
+"woman": [
+"Don't you ever want to be dry, mermen?",
+"Leave me ashore, please. I've a dry bed.",
+"It must be so cold, living in the sea."
+]
+},
+"foes/Plants": {
+"man": [
+"I've lain on thistles before. This is worse.",
+"Can we put any of it in a stew?",
+"Straw never bit me."
+],
+"woman": [
+"I picked nettles for my dinner, plants. You don't frighten me.",
+"Don't you grab me, vine. I'm expected back.",
+"I'll go in first and tread them down for you."
+]
+},
+"foes/Skeletons": {
+"man": [
+"Did nobody feed you, soldiers?",
+"All bones. You must feel the cold something dreadful.",
+"Keep close to me. I don't like the dead walking."
+],
+"woman": [
+"Oh, your poor backs. Have a sit down, soldiers.",
+"That rattling will be in my ears at bedtime.",
+"Which bones do I hit?"
+]
+},
+"foes/Slavers": {
+"man": [
+"Don't let them have me. I like my corner.",
+"I belong to the fort!",
+"Your sort left me out in the rain all night."
+],
+"woman": [
+"I was lucky who caught me. Nobody's lucky with you.",
+"Stand in front of me, somebody. They'll want me.",
+"You'd sell me on to strangers. I couldn't bear it."
+]
+},
+"foes/Slimes": {
+"man": [
+"It looks like the porridge I grew up on.",
+"Is it hungry, poor thing?",
+"I'll want a good wash when this is done."
+],
+"woman": [
+"I've lived with damp walls. Never damp that moved.",
+"Don't burn my hands, slime. I need them for my spoon.",
+"Ooh, it wobbles. I don't like that."
+]
+},
+"foes/Soldiers": {
+"man": [
+"Do they give you a hot meal, soldiers?",
+"Soldiers ate our last goat when I was small.",
+"Go back to your tents, soldiers. We'll do the same."
+],
+"woman": [
+"Somebody tells me where to stand too, soldiers. It's restful.",
+"I followed an army for its scraps. They threw stones.",
+"Do you all get on, soldiers, living that close?"
+]
+},
+"foes/Spirits": {
+"man": [
+"I prayed to spirits for a roof. I got one.",
+"Are they cross with us? I don't like that.",
+"I'd leave you half my bread, spirits."
+],
+"woman": [
+"Come and haunt my cell, spirits. I'd like the company.",
+"We won't stay long, spirits. We've got beds.",
+"I used to talk to you spirits, when I had nobody."
+]
+},
+"foes/Tribesmen": {
+"man": [
+"Is it a good camp you've got, tribe?",
+"You can have your land. I've got my corner.",
+"I lived rough too, tribe. I was no good at it."
+],
+"woman": [
+"Do you all eat from one pot, tribe?",
+"A tribe turned me away one winter. Was it yours?",
+"I don't like shoving folk off their own doorstep."
+]
+},
+"foes/Vampires": {
+"man": [
+"Don't they miss bread, living on blood?",
+"I've only just got some blood in me. Hands off!",
+"Not my neck!"
+],
+"woman": [
+"Let them bite me first. I've been well fed.",
+"Up all night, every night? I couldn't do it.",
+"Fine folk like you stepped over me in the road."
+]
+},
+"foes/Zombies": {
+"man": [
+"I shared a barn with pigs. This smells worse.",
+"Slow ones. We can take our time, can't we?",
+"Don't let that smell get in my straw."
+],
+"woman": [
+"Come on, let's get them settled down again.",
+"Oh, that smell. I'll never manage my soup tonight.",
+"Don't let one lean on me!"
+]
+},
+"foes/Northern Jarldom": {
+"man": [
+"Do you get a dry bed on a longship?",
+"I know frost too, northerners. I don't miss it.",
+"Lovely axes. We could do with one for the firewood."
+],
+"woman": [
+"I gutted herring up north. My fingers never thawed.",
+"I was never proud, northerners. It's much cosier.",
+"That's a lot of axes. Can I stand behind somebody?"
+]
+},
+"foes/Western Kingdom": {
+"man": [
+"Castles are draughty, I've heard. I'd not swap.",
+"I begged at a castle gate. Nobody opened.",
+"Sir knight, I just go where I'm put."
+],
+"woman": [
+"In your Kingdom, the dogs ate ahead of me.",
+"Honour never got me a bed, sir knight.",
+"Archers. I wish I had my good thick walls."
+]
+},
+"foes/Eastern Empire": {
+"man": [
+"So calm. They must get their dinner on time.",
+"Which one's mine? They all look ready.",
+"I'd stand guard like that, if I had a stool."
+],
+"woman": [
+"I'll do just what I'm told. So will they.",
+"They don't even fidget. My feet would be killing me.",
+"I like quiet people. I'm sorry it's you."
+]
+},
+"foes/Southern Isles": {
+"man": [
+"You've got sunshine, islanders. Go and lie in it!",
+"I bet islanders cook a lovely fish.",
+"I like their noise. I had nobody to talk to, before."
+],
+"woman": [
+"An islander gave me an orange, one bad winter.",
+"A bed that rocks? I couldn't, islanders.",
+"Don't let them harpoon me. I'm so comfortable these days."
+]
+},
+"foes/Wolfkin Tribes": {
+"man": [
+"You all curl up together, don't you? That's nice.",
+"I had no pack before the fort.",
+"Let them chase. I'm not running anywhere."
+],
+"woman": [
+"This lot's my pack, wolfkin. You can't have them.",
+"I bet your tails are cosy at night, wolfkin.",
+"Wolves howled round me many a night. I hated it."
+]
+},
+"foes/Catfolk Bazaar": {
+"man": [
+"What's a good pillow cost at your bazaar?",
+"Cats always find the best spot by the fire.",
+"Watch their knives, they're quick!"
+],
+"woman": [
+"I sold my hair at your Bazaar for a hot pie.",
+"Don't put a price on me, cats. I'm settled.",
+"Do you nap in the day, cats? I would."
+]
+},
+"foes/Elven Woods": {
+"man": [
+"Do elves lie on moss? I found it damp.",
+"I ate acorns in the woods. Never again, elves.",
+"You can have your trees. I like walls."
+],
+"woman": [
+"Isn't it lonely, all that quiet? I'd miss the chatter.",
+"I can't see one. Tell me which way to face.",
+"Do elves ever have seconds? I hope so."
+]
+},
+"foes/Dragon Throne": {
+"man": [
+"You serve a lord too? Is yours kind?",
+"I'd not swap my straw for a hoard.",
+"They're so big. Put me next to somebody."
+],
+"woman": [
+"Are scales warm? I'd want to lean on one.",
+"Mind the horns! I can't lie comfy with bruises.",
+"You must get so hungry, being that big."
+]
+},
+"foes/Orc Horde": {
+"man": [
+"Big ones always took my bread. Not today, orcs.",
+"Do orcs like a quiet evening in?",
+"I'll want a long lie down after this noise."
+],
+"woman": [
+"I hid from your sort, alone. I'm not alone now.",
+"Hush, orcs! You'll give me a headache.",
+"You're not having our dinner, orcs. I've looked forward to it."
+]
+},
+"boss/Bandits": {
+"man": [
+"My cell's got a good lock, outlaw. I feel safe there.",
+"Outlaws wouldn't have me. I was too thin.",
+"Is that the worst one? Keep me near you, Leader."
+],
+"woman": [
+"I had a boss like you once. Never again.",
+"Don't let the outlaws have me. I'm settled.",
+"I'd not go back to hungry winters with robbers."
+]
+},
+"boss/Beasts": {
+"man": [
+"Go back to your den, beast. I'm missing mine.",
+"Do the other beasts curl up round you?",
+"A farmer had me guard sheep from beasts. All alone."
+],
+"woman": [
+"Don't let it eat me. I've just got comfortable.",
+"Out in all weathers, that one. Poor wild thing.",
+"I slept in the woods once, listening for beasts."
+]
+},
+"boss/Celestials": {
+"man": [
+"You're wrong about us, bright one. They're good to me.",
+"That light! I'll see spots until bedtime.",
+"Winged ones flew right over me when I was begging."
+],
+"woman": [
+"You needn't save me, bright one. I'm comfortable.",
+"Please don't judge my lot. They feed me.",
+"How do you sleep, bright as that?"
+]
+},
+"boss/Constructs": {
+"man": [
+"Don't swap me for a machine, Leader. I'm useful.",
+"Machines are so noisy. I miss my quiet corner.",
+"I turned a mill wheel by hand. Machines frighten me."
+],
+"woman": [
+"They could've made kettles with all that metal.",
+"I'd sooner scrub floors all week than fight that one.",
+"Stay near me. The others were bad enough."
+]
+},
+"boss/Cultists": {
+"man": [
+"My lot know my name, preacher. Do you learn theirs?",
+"A cult took me in one week. Nobody talked.",
+"All that chanting, and never a nap."
+],
+"woman": [
+"What does your god do about chilblains?",
+"Your followers could all be tucked up in bed.",
+"I prayed on cold floors for years. Supper's better."
+]
+},
+"boss/Demons": {
+"man": [
+"I'll face that demon, Leader. Just keep talking to me.",
+"I already belong somewhere, demon. You can't have me.",
+"I bet the other demons get kicked awake. I was."
+],
+"woman": [
+"So the demons answer to that. Mine's much kinder.",
+"Please, demon, not me. I've only just got settled.",
+"Big demon. I'll just think about my bed."
+]
+},
+"boss/Devils": {
+"man": [
+"Ask my leader, devil. I don't decide things.",
+"The politest boss I had let me starve, devil.",
+"Isn't it tiring, devil, always wanting more?"
+],
+"woman": [
+"I've a bed and supper, devil. What else is there?",
+"Please don't trade me to the devil. I'm comfortable.",
+"Years ago, devil, I'd have signed for a blanket."
+]
+},
+"boss/Dragons": {
+"man": [
+"Dragon or not, I'm going home to my bed.",
+"When a dragon came, my old boss ran without me.",
+"Could your dragons heat a bath, do you think?"
+],
+"woman": [
+"Do you get lonely, being in charge of dragons?",
+"Dragons! And I was so cosy this morning.",
+"Don't burn my lot, dragon. They're all I've got."
+]
+},
+"boss/Eldritch": {
+"man": [
+"I saw things when I was starving. Never that.",
+"Don't let that thing follow us home.",
+"Is it looking at me? I was feeling so well."
+],
+"woman": [
+"Can I hold a sleeve? That thing makes me dizzy.",
+"What is it? No, I'd rather not know.",
+"I feel cold again, just standing near that thing."
+]
+},
+"boss/Ensorcelled thralls": {
+"man": [
+"Keep that spell off me. I'd forget I was comfortable.",
+"Go gently. They're only doing what the spell says.",
+"I went about like that when I was starving. Blank."
+],
+"woman": [
+"Nobody put a spell on me. I just like it here.",
+"Wake up, poor things! Don't you want your supper?",
+"There's room beside me, once the spell's off."
+]
+},
+"boss/Fae": {
+"man": [
+"My mattress is lumpy, fairy, and I love it.",
+"Cruel for fun? I've had that. I won't go back.",
+"Pretty, but I'd never feel safe asleep near you."
+],
+"woman": [
+"Bored? A good day's work would cure you, fairy.",
+"No fairy food for me. I'd go off my porridge.",
+"I don't want your fine court. I've got company."
+]
+},
+"boss/Gargoyles": {
+"man": [
+"I broke rocks one whole year. Never one that big.",
+"Does the moss itch, old statue?",
+"Don't let that statue land on me. I bruise easily."
+],
+"woman": [
+"Out in the rain all those years. You poor statue.",
+"I've slept on stone. I'd hate to be it.",
+"Go and sit down again, old statue. It's restful."
+]
+},
+"boss/Ghosts": {
+"man": [
+"Ghosts! I'm pulling the covers right up tonight.",
+"Don't follow me back, ghost. My cell's only small.",
+"What's keeping you up, old ghost?"
+],
+"woman": [
+"Did you die cold, old ghost? I nearly did.",
+"I'll light you a candle when we're back, ghost.",
+"Were you all alone, ghost? I was, for years."
+]
+},
+"boss/Golems": {
+"man": [
+"If that golem breaks, I'll sweep up. I don't mind.",
+"They worked me like a golem, where I was.",
+"Don't make a golem of me. I'd miss my dinner."
+],
+"woman": [
+"Does anybody thank these golems? I get thanked.",
+"No belly for supper. Poor great golem.",
+"I like work, but golems never get to rest after."
+]
+},
+"boss/Greenskins": {
+"man": [
+"You've got your lot, Chief, and I've got mine.",
+"Orcs! Put me in the middle, Leader. It's cosier.",
+"Loud chiefs make me want a lie down."
+],
+"woman": [
+"Do the little goblins get their share, Chief?",
+"Orcs camp in the mud. I've had my share of mud.",
+"Let's beat that chief, then put our feet up."
+]
+},
+"boss/Inquisitors": {
+"man": [
+"Don't you judge my leader. I'm well looked after.",
+"A judge had me whipped over a turnip. I was starving.",
+"Ask me anything, inquisitor. I'm in bed by dark."
+],
+"woman": [
+"I've got a cell already, judge. I like mine.",
+"Nobody bewitched me, inquisitor. I'm just well fed.",
+"Please don't take my lot away for questions."
+]
+},
+"boss/Insects": {
+"man": [
+"Shake your bedding out tonight, everybody. Bugs get in.",
+"Keep that one away from our flour!",
+"Do they all do what you say? Send them to bed."
+],
+"woman": [
+"Not in my blankets, you don't! Shoo!",
+"I've had fleas and lice. Never bugs like that.",
+"That whole swarm, all snug together. I understand that."
+]
+},
+"boss/Mermen": {
+"man": [
+"Don't drag me into the sea. My cell's lovely and dry.",
+"Is it peaceful under the sea, of an evening?",
+"After all this sea, I want dry socks."
+],
+"woman": [
+"Isn't your bed always wet, down there?",
+"Don't let the sea folk take me. I'd miss supper.",
+"Come out of the damp, sea folk. You'll ache."
+]
+},
+"boss/Plants": {
+"man": [
+"I'd love some of that moss for my bed.",
+"Don't root me here. I've got my own corner.",
+"I lived on boiled roots one winter. Sorry, plant."
+],
+"woman": [
+"Is it nice, having the sun on you all day?",
+"Something like you grew through my old roof.",
+"Don't let it drag anybody off. We're all going home."
+]
+},
+"boss/Skeletons": {
+"man": [
+"I was nearly that thin before the fort.",
+"Don't wake me up when I'm dead. I'll be comfy.",
+"Do they get anything for all that marching?"
+],
+"woman": [
+"I nearly ended up bones in a ditch.",
+"All that rattling would wake our whole corridor.",
+"Put that one down gently."
+]
+},
+"boss/Slavers": {
+"man": [
+"I've got a place already, slaver. A good one.",
+"Did you even feed the people you sold?",
+"A slaver's cart. No straw, no soup. I remember."
+],
+"woman": [
+"Your sort said I'd never fetch much.",
+"Who did you leave out in the rain, slaver?",
+"Others won't land as softly as me. Stop that one!"
+]
+},
+"boss/Slimes": {
+"man": [
+"I know that hunger, slime. It does pass.",
+"Don't swallow me. My blanket's only just gone soft.",
+"It wobbles just like my porridge."
+],
+"woman": [
+"I gulped my food too, before I felt safe.",
+"Oh, don't let it have our cooking pot!",
+"That'd be a cold, wet bed. Keep me out of it."
+]
+},
+"boss/Soldiers": {
+"man": [
+"Do your soldiers get a hot breakfast, commander?",
+"Our leader plans things too, commander. I trust ours.",
+"An officer like you took my coat, one cold march."
+],
+"woman": [
+"Plans muddle me. Just tell me where to stand.",
+"Did you leave time for a nap in your plan?",
+"You planned for fighters. I'm mostly good at carrying."
+]
+},
+"boss/Spirits": {
+"man": [
+"Haven't you anybody to sit with, old spirit?",
+"We won't be long. Then you'll have your quiet.",
+"I talked to spirits when I lived alone. Nobody answered."
+],
+"woman": [
+"You can have my old hut, spirit. It's empty.",
+"I can't stay, spirit. I'm expected back tonight.",
+"I'll hum for you, if it helps you settle."
+]
+},
+"boss/Tribesmen": {
+"man": [
+"I'd make a terrible chief. I like being told.",
+"Let your tribe go and have a rest, chief.",
+"They all follow you? Then be careful with them."
+],
+"woman": [
+"Does your whole tribe eat from one pot?",
+"I never had a tribe. Then I got this lot.",
+"Go back to your fire, chief. I would."
+]
+},
+"boss/Vampires": {
+"man": [
+"Is a coffin comfortable? I've only tried straw.",
+"I'd be lonely, living that long in the dark.",
+"Don't you miss the sun on your back?"
+],
+"woman": [
+"I've only just got my strength up. Don't drink it!",
+"I'd miss breakfast, living like you.",
+"Leave my neck alone. I like it warm."
+]
+},
+"boss/Zombies": {
+"man": [
+"You should be tucked up in the ground.",
+"That's the worst one. No stew for me tonight.",
+"I shared a barn with a dead goat. Same smell."
+],
+"woman": [
+"I've been hungry, but never as hungry as you.",
+"Don't let that smell follow us home.",
+"Oh, I want my blanket over my head."
+]
+},
+"boss/Northern Jarldom": {
+"man": [
+"The Jarl's best? And I've only had porridge.",
+"My toes remember the north. Let's be quick.",
+"I'm nobody's best, northerner. I'm just glad of my place."
+],
+"woman": [
+"Does your Jarl let you sit near the fire?",
+"You left your fireside for this? I'd have stayed in.",
+"Don't take me north. I've done my share of shivering."
+]
+},
+"boss/Western Kingdom": {
+"man": [
+"Do your servants get enough bread, noble?",
+"A noble's dogs ate better than I did.",
+"Being that grand must be tiring."
+],
+"woman": [
+"They know my name at the fort, noble.",
+"I've knelt in the mud for your sort.",
+"I wouldn't swap my cell for your palace, noble."
+]
+},
+"boss/Eastern Empire": {
+"man": [
+"You're nice and calm, Imperial. I'm like that too.",
+"No rush, Imperial. Soup's better for standing a while.",
+"Can we start? My feet want their blanket."
+],
+"woman": [
+"Does your Empress ask if you've eaten?",
+"It took a full belly to make me that calm.",
+"Could I sit down until you're ready, Imperial?"
+]
+},
+"boss/Southern Isles": {
+"man": [
+"You like this, raider? I like a quiet evening.",
+"Don't take me to sea, raider. I'm settled.",
+"How do you rest on a boat, raider?"
+],
+"woman": [
+"Is it always warm on your islands?",
+"Laugh all you like, raider. I'm still going home tonight.",
+"I've been raided. It wasn't fun for me."
+]
+},
+"boss/Wolfkin Tribes": {
+"man": [
+"I like following too, wolf. It's restful.",
+"Does the smallest of your pack get enough to eat?",
+"I've got a pack as well, wolf. They're here."
+],
+"woman": [
+"Is there a warm spot in your den?",
+"Do you all sleep in a heap, wolf? That sounds nice.",
+"If I fall behind, don't let the pack have me."
+]
+},
+"boss/Catfolk Bazaar": {
+"man": [
+"Does your Bazaar sell pillows?",
+"I haven't a single coin, cat. I don't miss them.",
+"Don't swap me for anything shiny, master."
+],
+"woman": [
+"I swapped my boots for oats, cat. Never again.",
+"Don't haggle with that one. I want to get home.",
+"Don't tell me my price, cat. I'd rather not know."
+]
+},
+"boss/Elven Woods": {
+"man": [
+"Hundreds of winters, elf. Were you hungry in any?",
+"This year's my best one yet, elf. What's yours?",
+"You're not impressed? That's all right, elf. I'm comfy."
+],
+"woman": [
+"I never thought I'd get old, elf. Now I might.",
+"My knees ache already, elf. Do yours?",
+"I've slept under trees, elf. Give me a roof."
+]
+},
+"boss/Dragon Throne": {
+"man": [
+"I stole a turnip in a bad winter. Sorry, champion.",
+"Guarding gold all night? You must be worn out.",
+"I'd sooner have bread than a hoard."
+],
+"woman": [
+"Does your dragon give off a nice heat?",
+"We're not here to rob you. Are we?",
+"I wouldn't want a hoard. Two blankets, maybe."
+]
+},
+"boss/Orc Horde": {
+"man": [
+"I'm at the bottom, orc. It's comfy down here.",
+"They always said I should fight my way up. Why?",
+"Does a champion get the best bed, orc?"
+],
+"woman": [
+"I only ever fought over scraps, orc.",
+"Did somebody cook for you when you won?",
+"That's a champion. Don't get hurt, any of you."
+]
+},
+"after/Won | Nothing special happened": {
+"man": [
+"We won. You'll be keeping me on, then?",
+"Good. I like being on the side that's fed.",
+"Everybody talks to me after we win."
+],
+"woman": [
+"We won? Good. I'm hungry now.",
+"I never had a side to win with. I like it.",
+"Can we have a bite to eat while we're stopped?"
+]
+},
+"after/Nobody was hurt": {
+"man": [
+"Same faces round the pot this evening. All of them.",
+"I'll snore easy after this. Not a scratch on us.",
+"Nobody to carry back. That's the best kind of day."
+],
+"woman": [
+"Nobody's hurt. That's all I was fretting about.",
+"Look at you all, standing there. Lovely.",
+"All of us well! I'll eat with a light heart."
+]
+},
+"after/Over quickly": {
+"man": [
+"Is that all? My breakfast hasn't even settled.",
+"Over already? The fire will still be in at home.",
+"Done so soon! Can we walk back slowly?"
+],
+"woman": [
+"Oh, that was less bother than fetching water.",
+"Finished? Can I sit a minute, then?",
+"Short work, that. We might get an early supper."
+]
+},
+"after/It took very long": {
+"man": [
+"Over at last. I want my boots off.",
+"I kept thinking of my bed. It helped.",
+"I've dug ditches all day in the rain. This was longer."
+],
+"woman": [
+"My stomach's been grumbling since the middle of that.",
+"I've had winters that felt shorter.",
+"So long, that was. At least I had company."
+]
+},
+"after/Somebody is down | To the one who fell": {
+"man": [
+"I lay in a ditch once, {n}. Nobody came. I've come.",
+"{n}, think of the fire at home. We're going there.",
+"You're cold, {n}. I'll sit close till you're warm."
+],
+"woman": [
+"I'm here, {n}. You don't have to lie there alone.",
+"{n}, you can have my blanket tonight. I mean it.",
+"Don't you leave us, {n}. I've only just got people."
+]
+},
+"after/I got hurt": {
+"man": [
+"Ow. I'll be lying on my other side for weeks.",
+"It hurts. Will somebody see to it tonight? They usually do.",
+"I went down hard. I'd like to sit by a fire."
+],
+"woman": [
+"You waited for me to get up. Thank you.",
+"I'm on my feet. Can I still have supper?",
+"I thought about my little cell, lying down there."
+]
+},
+"after/It was very close | Nearly fell": {
+"man": [
+"I want to get old in that fort. That was close.",
+"Too close! Who'd have had my bowl?",
+"Oh dear, my heart. Let me sit."
+],
+"woman": [
+"I nearly lost all this. I don't want to.",
+"Oh, my knees. They're like porridge.",
+"Was that nearly me? I've only just got comfortable."
+]
+},
+"after/Barely standing | On their last strength": {
+"man": [
+"Get me to my bed. I'll mend there.",
+"Is there a cart I could lie in? I'm finished.",
+"Don't leave me behind, will you? I can barely stand."
+],
+"woman": [
+"Somebody hold me up, please.",
+"I'm so tired. Is it far to my bed?",
+"I've been this weak from hunger. This hurts more."
+]
+},
+"after/I felled the boss": {
+"man": [
+"Their leader's finished. I like ours much better.",
+"I did that? Nobody ever trusted me with much.",
+"Will you talk about me at table? I got their leader!"
+],
+"woman": [
+"I put their leader down for you. You've fed me.",
+"Was that me? Their leader? I need to sit.",
+"That chief would've spoiled everything we have. I couldn't let them."
+]
+},
+"after/Torv did most of it": {
+"man": [
+"{n}, have the spot by the fire. I'll shift up.",
+"{n} looks after us. I never had that.",
+"Put your feet up, {n}. I'll fetch for you."
+],
+"woman": [
+"{n}, have some of my supper later. You earned it.",
+"{n} must be worn out. Let them sit down.",
+"I hardly had to work, with {n} there."
+]
+},
+"after/Torv felled one after another": {
+"man": [
+"Another, {n}? And another? I just kept behind you.",
+"Rest your arms, {n}. That was one after another!",
+"They'll hear of this at home, {n}. Every single one."
+],
+"woman": [
+"{n}, there was another one down each time I looked!",
+"Another one, {n}? You must be starving by now.",
+"They dropped like apples, {n}. One, then the next."
+]
+},
+"after/I felled several at once": {
+"man": [
+"Several at once! Am I earning my dinners?",
+"That's a whole day's work in one go.",
+"They all went over! I only tried the once."
+],
+"woman": [
+"Oh! That's saved you all some trouble.",
+"A whole heap of them. We'll eat sooner now.",
+"All of those were me? My arms feel like porridge."
+]
+},
+"after/I hit them all": {
+"man": [
+"I gave them all a knock. You do the rest.",
+"I didn't leave any out. Was that right?",
+"Now they're all cross with me. Can I get behind you?"
+],
+"woman": [
+"I reached all of them. Does that help you?",
+"All of them! And I was frightened of just one.",
+"They all got a little, like sharing out porridge."
+]
+},
+"after/A perfect hit | It felled the enemy": {
+"man": [
+"One hit! I was always told I'd be no good.",
+"Down, just like that. Now I can breathe easy.",
+"That's the best thing I've done all year."
+],
+"woman": [
+"One go, and down. I'm stronger than I was.",
+"Oh, that went well! Did anybody see?",
+"Down in one. I can stop fretting about them."
+]
+},
+"after/A perfect hit | It did not fell": {
+"man": [
+"That was a beauty, and they didn't even sit down!",
+"I thought we could all stop, when I landed that one.",
+"That was the best hit I've got. I've no better."
+],
+"woman": [
+"My very best, and still up. I felt rather small.",
+"I couldn't have hit better. They just stood there.",
+"Still standing, after that? I wanted to hide behind you."
+]
+},
+"after/Worn down at last | Poison, fire or bleeding did it": {
+"man": [
+"They went down all alone. I felt bad, seeing that.",
+"So it kept on working? I could've had a rest.",
+"I only hurt them a bit. It must've got worse."
+],
+"woman": [
+"There, that one's dropped. I'd forgotten I'd hurt them.",
+"They got weaker and weaker. I know that feeling.",
+"It was slow, but it worked. I don't mind slow."
+]
+},
+"after/I felled the last one | Out of strength": {
+"man": [
+"That's the last. Somebody walk me home.",
+"All down now. So am I, nearly.",
+"No more after that one? Let me lie here a while."
+],
+"woman": [
+"Is that really all of them? Good. I can't any more.",
+"There, no more. I'm as weak as a kitten.",
+"I've nothing left. Lucky that was the last of them."
+]
+},
+"after/An enemy's perfect hit": {
+"man": [
+"That got me properly. Is it bad? Look for me.",
+"Ow, ow. I'll need a soft chair after that.",
+"Ow! I was having such a good day."
+],
+"woman": [
+"Ow. That went deep. I want my blanket.",
+"That hurt worse than frostbite.",
+"I've got soft, living with you. That really hurt."
+]
+},
+"after/I took a huge blow": {
+"man": [
+"A barn roof fell on me once. It felt like that.",
+"What a thump. I can still chew, I think.",
+"I kept my feet! Did you see? I kept my feet!"
+],
+"woman": [
+"Big knock, that. I'm glad I had breakfast.",
+"I'd have dropped, back when I was hungry.",
+"What a wallop. I'll feel that in bed tonight."
+]
+},
+"after/Torv shielded me": {
+"man": [
+"{n}, you should've let me have it. I mend easily.",
+"I'll carry your load home, {n}. You took my blow.",
+"Get behind me now, {n}. You've had my share."
+],
+"woman": [
+"That was my blow, {n}. Have my supper for it.",
+"Was that for me, {n}? Sit down, let me look at you.",
+"I feel so looked after, {n}. That would have hit me."
+]
+},
+"after/Torv healed me": {
+"man": [
+"{n}, I feel like I've had a week in bed.",
+"Oh, that's eased it. Bless you, {n}.",
+"I was slipping, {n}. Now I'll see our fire again."
+],
+"woman": [
+"Oh, {n}, that's better than a soft pillow.",
+"You got to me, {n}. I was going cold.",
+"{n}, I've been ill with nobody there. Thank you."
+]
+},
+"after/What I packed helped": {
+"man": [
+"I picked that myself. Did you see it work?",
+"I had something to bring, and it helped us!",
+"My bit of packing helped! I'll sleep well tonight."
+],
+"woman": [
+"I'm glad I packed that. I never had things to pack.",
+"That was worth the room in my bag.",
+"See, I packed right. Can I take it again?"
+]
+},
+"after/We ran | Beaten, or it could not be won": {
+"man": [
+"Home! Everybody run for home!",
+"Leave it! We've got a fort to go to!",
+"I'm not dying out here in the open! Run!"
+],
+"woman": [
+"Run! I want to see my cell again!",
+"Never mind winning. Let's just get back for supper.",
+"Run! Don't stop till there's a door to shut!"
+]
+},
+"home/A good quest": {
+"man": [
+"We won! Now for soup and a long snore.",
+"I never won anything when I was on my own.",
+"Put me to work tomorrow. Winning's made me cheerful."
+],
+"woman": [
+"We won! Can we have supper together, all of us?",
+"I'm glad we won. I do like it here.",
+"That's won, then. My cell will feel lovely."
+]
+},
+"home/We won, but it cost us": {
+"man": [
+"I make good broth. Let me, for the wounded.",
+"I'll do the wounded ones' chores. We won, didn't we?",
+"Shall I warm some blankets for the wounded? We did win."
+],
+"woman": [
+"Let the hurt ones eat first tonight.",
+"I can sit up with the wounded. I don't mind.",
+"We won. Will they all mend, do you think?"
+]
+},
+"home/It failed": {
+"man": [
+"We lost. I still walked faster when I saw the fort.",
+"I'll scrub floors tomorrow. It helps when we've lost.",
+"Everybody have some soup. We'll feel less beaten."
+],
+"woman": [
+"We lost. You'll still have me back, won't you?",
+"Lost, then. There's still supper, isn't there?",
+"I'm sorry it failed. You've been so good to me."
+]
+},
+"home/We turned back in time": {
+"man": [
+"I'd have followed you on. Home's better, though.",
+"Don't feel bad for turning back. We're all home.",
+"We turned back, and my feet knew the way home."
+],
+"woman": [
+"Turning back suits me. I was missing my cell.",
+"My old lot never turned back for anybody. You did.",
+"Are you sad we turned back? I could sit with you."
+]
+},
+"home/The boss fell easily | I did it": {
+"man": [
+"Their leader was ever so weak. Don't they eat over there?",
+"I was all ready to be scared. Their leader just fell.",
+"Their leader's beaten, and I'm not even tired. Shall I unload?"
+],
+"woman": [
+"That was quick. Their leader hardly touched me.",
+"Our old goat fought harder than their leader did.",
+"Did you see? I brought their leader down for you."
+]
+},
+"home/The boss fell easily | Torv did it": {
+"man": [
+"I'd just got comfy watching, and {n} had their chief down.",
+"Was their chief that easy for you, {n}?",
+"Nobody will bother our home with {n} about. Poor chief!"
+],
+"woman": [
+"Their leader was no trouble to {n}. I'm glad you're ours.",
+"With {n} beating leaders like that, I'll rest easy.",
+"{n}, you beat their leader so quickly. I felt quite safe."
+]
+},
+"home/The boss was hard | I did it": {
+"man": [
+"I've dug frozen fields. Their chief was harder.",
+"My arms ache from that chief. Can I work sitting down?",
+"That chief was so strong. I was scared the whole time."
+],
+"woman": [
+"Their leader's beaten. Please, may I lie down?",
+"I thought of my little cell, and beat their leader.",
+"I did it, but don't give me another leader soon."
+]
+},
+"home/The boss was hard | Torv did it": {
+"man": [
+"Give {n} the biggest bowl. That chief was hard work.",
+"You got that chief, {n}! I'll rub your shoulders tonight.",
+"We can all sleep sound now. {n} got their chief at last."
+],
+"woman": [
+"{n}, you beat their leader. Now put your feet up.",
+"Have my blanket, {n}. That leader wore you out.",
+"I was so frightened for {n}. That leader wouldn't go down."
+]
+},
+"home/The boss beat us": {
+"man": [
+"Will their chief come here? I like it here.",
+"That chief was too much. Bar the gate tonight, would you?",
+"I've been beaten plenty. Never like their chief did it."
+],
+"woman": [
+"I couldn't stop their leader. I did try for you.",
+"Let's not meet that leader again. I like my life.",
+"I lost to their leader. You'll still have me, won't you?"
+]
+},
+"home/Torv did most of the fighting": {
+"man": [
+"I'm getting spoiled. {n} did nearly all the fighting.",
+"{n} fought, and I mostly kept out of the way.",
+"Nobody used to fight for me. {n} did it all day."
+],
+"woman": [
+"I hardly had to fight. Thank you, {n}.",
+"Let {n} lie in tomorrow. They did most of the fighting.",
+"Sit down, {n}. You fought the most, I'll fetch your soup."
+]
+},
+"home/Torv took the blows for us": {
+"man": [
+"Take my pillow, {n}. You took all our knocks.",
+"Why take a blow for somebody like me, {n}?",
+"Not a bruise on me. That's your doing, {n}."
+],
+"woman": [
+"{n} took the blows for me too. For me!",
+"It was always me who got the blows. Now {n} takes them.",
+"Sit here by me, {n}. You stood in front long enough."
+]
+},
+"home/What a moment Torv had": {
+"man": [
+"I forgot I was tired when {n} did that.",
+"I've lived in some odd places, {n}. Never saw that.",
+"I'll be talking about {n} in the kitchen all week."
+],
+"woman": [
+"Sit by me at supper, {n}. How did you do that?",
+"I'll lie in bed thinking of what {n} did.",
+"I'm so glad I came along and saw {n} do that."
+]
+},
+"home/I'm hurt": {
+"man": [
+"I'm hurt. Could I have a soft bed for it?",
+"Keep my chores for me. I need the healer.",
+"It hurts. Once I'd have had to bind it alone."
+],
+"woman": [
+"It hurts. Will the healer see me too?",
+"May I see the healer? Then I'll go and lie down.",
+"Patch me up, please. I'll be working again soon."
+]
+},
+"home/Torv is hurt": {
+"man": [
+"Lie down, {n}. The healer's good, and the beds are soft.",
+"I'll bring your soup, {n}. You let the healer work.",
+"Can the healer hurry? I don't like {n} hurting."
+],
+"woman": [
+"Healer, please, {n}'s hurt! Be gentle with them.",
+"The healer first, {n}. Then I'll fetch you a pillow.",
+"You're hurt, {n}. They'll look after you here, I promise."
+]
+},
+"home/I nearly died": {
+"man": [
+"Years ago I'd not have minded dying. Today I did.",
+"That nearly finished me. Let me just sit near you all.",
+"Is it silly to cry? I nearly didn't come back."
+],
+"woman": [
+"That was almost the end of me. And I'm so comfortable here!",
+"I thought I was dying. I wanted my own little cell.",
+"I nearly died. Can I sleep by the fire tonight?"
+]
+},
+"home/Torv nearly died": {
+"man": [
+"The fort would feel so empty, {n}. Don't nearly die again.",
+"Come and eat, {n}. I thought we'd lost you.",
+"Are you warm enough, {n}? You came so close to dying."
+],
+"woman": [
+"Let me look at you, {n}. We nearly lost you.",
+"I'll listen for your breathing tonight, {n}. You frightened me.",
+"{n} nearly died. Can they have the good broth?"
+]
+},
+"home/All the pay": {
+"man": [
+"All the pay! Does that mean dumplings?",
+"I once worked for turnips. And you've got full pay!",
+"All the pay? Could we have fresh straw, do you think?"
+],
+"woman": [
+"They paid you all of it? Oh, I am pleased for you.",
+"Full pay! We'll all eat well, then.",
+"All the pay! You can stop fretting now."
+]
+},
+"home/Part of the pay": {
+"man": [
+"They kept some pay? Perhaps they're having a hard year.",
+"You feed all of us. They should've paid the lot.",
+"It's not the whole pay. I can patch my old blanket."
+],
+"woman": [
+"They held some pay back. That wasn't kind to you.",
+"It's only some of the pay, but I've lived on less.",
+"Short pay? We'll have thinner soup and be all right."
+]
+},
+"home/No pay": {
+"man": [
+"No pay? Are we still all right for firewood?",
+"No pay. You won't have to sell anybody, will you?",
+"No pay? I don't mind turnips all week."
+],
+"woman": [
+"No pay? I'll have a smaller bowl, then.",
+"They gave you nothing? After we went all that way?",
+"Don't fret about the pay. I know how to go hungry."
+]
+},
+"home/We found something": {
+"man": [
+"We brought it home. Everything's better off here.",
+"Can I help bring in what we found?",
+"I never found anything good on the road till now."
+],
+"woman": [
+"Is there room for what we found? There was for me.",
+"I'm glad we found it. It was lonely out there.",
+"Look, leader, we found something! Are you pleased with us?"
+]
+},
+"home/What I packed was worth it": {
+"man": [
+"I nearly left it by my bed. I'm glad I packed it.",
+"I felt daft packing it. Then we were glad of it!",
+"Will you tell the cook? What I packed came in handy."
+],
+"woman": [
+"Once I had nothing to pack. Today it helped us.",
+"I packed just the right thing. I'm warm all over.",
+"I only packed it in case. And then we needed it!"
+]
+},
+"home/I never needed what I packed": {
+"man": [
+"I could've packed an extra dumpling instead.",
+"It stayed in my bag all the way. I didn't mind.",
+"Didn't need it. It's nice just having something to pack."
+],
+"woman": [
+"I didn't need it after all. Shall I put it back?",
+"I didn't use what I packed, but it was company.",
+"Are you cross? I never used what I packed."
+]
+},
+"home/Packed it and got hurt anyway": {
+"man": [
+"I did pack for this, and I'm hurt. Don't be cross.",
+"I thought I'd packed enough to stay safe. It stings.",
+"What I packed didn't save me. Will somebody sit with me?"
+],
+"woman": [
+"I'm hurt anyway. Did I use what I packed wrongly?",
+"Hurt, for all my packing. Is there soup?",
+"I packed against it, and I'm sore. Early bed for me."
+]
+},
+"home/I did well on the way | At a curio": {
+"man": [
+"I was so calm on that tricky bit. That's good living.",
+"I managed that tricky bit! I'll go to sleep smiling.",
+"You all waited while I did the tricky bit. That was kind."
+],
+"woman": [
+"Alone, I'd have given up on that tricky bit.",
+"I did the hard bit on the way. Were you pleased?",
+"They said I could only carry. I did the tricky bit!"
+]
+},
+"home/Torv did well on the way": {
+"man": [
+"Thanks to {n}, we didn't have to camp out there.",
+"I'd have sat down and cried there, {n}. Not you.",
+"Can {n} come every time? That bit was hard."
+],
+"woman": [
+"Well done on the way, {n}. I'll save you a seat.",
+"I used to get left behind at bits like that, {n}.",
+"Clever {n}. I'll warm your blanket for that tricky bit."
+]
+},
+"home/I failed on the way": {
+"man": [
+"I was thinking about dinner, and it went wrong. Sorry.",
+"Nobody hit me for getting it wrong. Thank you.",
+"Give me simple jobs for a bit. I botched that one."
+],
+"woman": [
+"I'm sorry, I muddled it. I'll work hard tomorrow.",
+"I did want to get that right for you all.",
+"I got that tricky bit wrong. You're still being nice."
+]
+},
+"home/Torv failed on the way": {
+"man": [
+"I've some honey cake saved, {n}. Forget that tricky bit.",
+"Don't be hard on {n}. I couldn't have done it either.",
+"It's only one thing gone wrong, {n}. Come and get warm."
+],
+"woman": [
+"They'll still feed you, {n}. I've got plenty wrong here.",
+"My old mistress would've shouted, {n}. Nobody's shouting here.",
+"Let {n} be. They did try, on the way."
+]
+},
+"week/I went up a level": {
+"man": [
+"Would I fetch a better price now? Don't sell me.",
+"Lean on me more. I'm sturdy now.",
+"I get winded so much less these days."
+],
+"woman": [
+"That's regular suppers, that is. I'm so much stronger.",
+"Give me more to carry. I can manage it now.",
+"I was so weak when I was free."
+]
+},
+"week/I got better at my skill": {
+"man": [
+"It goes easier now. I could do this for years.",
+"I was clumsy at this. You were patient with me.",
+"Nobody clipped my ear, and I still got better."
+],
+"woman": [
+"Nobody let me practise anything, in my old life.",
+"I did it without my tongue sticking out today.",
+"Shall I do it again, master? I like it now."
+]
+},
+"week/My training is done": {
+"man": [
+"Was my teacher pleased with me, do you think?",
+"I got to finish learning something. That's new for me.",
+"All taught. Back to my own snug corner."
+],
+"woman": [
+"All learnt. Now let me be useful to you.",
+"You let me finish my lessons. That means a lot.",
+"Lessons done. I'll put my feet up this evening."
+]
+},
+"week/A week of lessons": {
+"man": [
+"Sitting down and being taught. What a soft life.",
+"I kept waiting for a clip round the ear.",
+"My teacher never shouted. I slept so well all week."
+],
+"woman": [
+"I go over my lessons in bed. It's cosy.",
+"Learning makes me hungry for supper.",
+"A week of lessons, for a thrall! Imagine that."
+]
+},
+"week/I taught somebody": {
+"man": [
+"Me, a thrall, teaching. You trust me with a lot.",
+"I liked having somebody to sit and teach.",
+"Take your time, I kept saying. We're not going anywhere."
+],
+"woman": [
+"I hope I was gentle enough. My teachers never were.",
+"Let me teach again, if it suits you.",
+"Eat first, then learn. That's how I teach."
+]
+},
+"week/A week of work": {
+"man": [
+"My back's sore, and my bed's close by. Lovely.",
+"I like knowing what my work is every morning.",
+"I whistled all week, and nobody told me to stop."
+],
+"woman": [
+"I've worked harder weeks for a cold barn floor.",
+"I'm tired, but it's a good tired.",
+"Week's work done. Now for a good lie down."
+]
+},
+"week/A week without a job": {
+"man": [
+"I've sat about for days. Don't give me away.",
+"Let me sweep something, at least.",
+"I'm well rested now. Put me to work."
+],
+"woman": [
+"Is there really nothing I can do for you?",
+"I dozed all week. I feel a bit guilty.",
+"Idle weeks meant going hungry, when I was free."
+]
+},
+"week/A week in bed": {
+"man": [
+"I missed my cell. It's cosier than the sickbed.",
+"Did you look in on me? I thought I heard you.",
+"One more day in bed would do me good."
+],
+"woman": [
+"I was ill in a ditch once. This was better.",
+"Did somebody do my work while I was in bed?",
+"Such a soft sickbed. I felt quite grand."
+]
+},
+"week/Came home hurt": {
+"man": [
+"I kept thinking of my blanket the whole way back.",
+"You brought me home hurt. Others would've left me.",
+"Go easy on me tomorrow. This wound stings."
+],
+"woman": [
+"May I lie down a while? It's sore.",
+"Wounded, but I'm back where I belong.",
+"Will somebody see to this wound for me?"
+]
+},
+"week/Healed": {
+"man": [
+"Look, all healed. I can do my share again.",
+"No more wincing when I roll over.",
+"You could've got another thrall. You let me mend."
+],
+"woman": [
+"All mended. I can get comfortable in bed again.",
+"It's healed. What needs doing?",
+"Out in the cold, that wound would've finished me."
+]
+},
+"week/A better mood | A thrall's fear went down": {
+"man": [
+"Come in, sit down. I like it when you visit.",
+"I feel easy here now. My shoulders have come down.",
+"I wished the guard good evening. I wasn't even shaking."
+],
+"woman": [
+"I don't jump at your footsteps now.",
+"I hummed today, and the guards let me.",
+"I was wrong to be scared of you."
+]
+},
+"week/A worse mood | A thrall's fear went up": {
+"man": [
+"I can't enjoy my soup with the guards watching.",
+"I pull the blanket over my head lately.",
+"Don't be angry. I only want a quiet life here."
+],
+"woman": [
+"Have I done something wrong? I'll put it right.",
+"I was so comfortable here. Now I listen for boots.",
+"The guards frighten me lately. I can't settle."
+]
+},
+"week/Too little food": {
+"man": [
+"I ate boiled bark once. Must I again?",
+"I'm too hungry to settle down.",
+"I've sucked my spoon clean, master. Is there no more?"
+],
+"woman": [
+"I didn't think I'd go hungry here, of all places.",
+"Is there any supper left over? Just scrapings?",
+"I've been hungrier, but please, a little more."
+]
+},
+"week/Nothing for their wellbeing | The goods ran out": {
+"man": [
+"My evenings feel a bit bare without it.",
+"Can I help make more of it?",
+"I keep reaching for it, and there's none left."
+],
+"woman": [
+"No little comforts this week. I did miss them.",
+"I lived without comforts for years. I'll manage.",
+"You'd spoilt me. Now I ache for it."
+]
+},
+"week/Nothing for their discipline | The goods ran out": {
+"man": [
+"It's so quiet in the cells. Are you pleased with us?",
+"Don't go soft and send us off, will you?",
+"No punishments? My poor back says thank you."
+],
+"woman": [
+"No punishments? I'll behave just the same.",
+"You needn't be strict with me. I like it here.",
+"Have you forgotten us, down in the cells?"
+]
+},
+"week/Something new to eat | The first time": {
+"man": [
+"I'm saving my last bite for bedtime.",
+"May I lick my fingers? I don't want to waste any.",
+"I only ever smelt food like this, outside other people's kitchens."
+],
+"woman": [
+"What's this called? I'd love it again for supper.",
+"New food, for the likes of me?",
+"I grew up on turnip peel. And now this!"
+]
+},
+"week/Something new for their wellbeing | A rug, soap, a cloak": {
+"man": [
+"You thought of us, down here. That's kind.",
+"Now you'll never get me out of my cell.",
+"My brother wouldn't believe how well I'm looked after."
+],
+"woman": [
+"I'll look forward to this all day long.",
+"Oh, that does feel good.",
+"I had no such comfort when I was free."
+]
+},
+"week/Something new for their discipline | Harder work, more guards": {
+"man": [
+"Must it be this? I was behaving.",
+"That new thing frightens me. I'll go to bed early.",
+"I've had crueller winters than this. Only just, though."
+],
+"woman": [
+"It scares me, but I still don't want to leave.",
+"Could you put it where I can't see it from bed?",
+"I dreamt about that new thing. I never have bad dreams here."
+]
+},
+"week/We ran out of something": {
+"man": [
+"Run out, have we? I know how to stretch things.",
+"I'd go and fetch more, if you sent me.",
+"Did I take too much of it? I'm sorry."
+],
+"woman": [
+"Empty shelves make me nervous. I remember empty shelves.",
+"Will there be more by next week?",
+"Don't fret about us thralls. We'll make do."
+]
+},
+"week/Something is running low": {
+"man": [
+"Running short? I've lived on far less, don't worry.",
+"This still looks like plenty to me.",
+"Should I worry, master? You'd tell me if I should."
+],
+"woman": [
+"I can make a little go far. Let me.",
+"Will it last till somebody goes to market?",
+"Nobody's cross, are they? It's only running low."
+]
+},
+"week/A new building": {
+"man": [
+"Does it let the rain in? No? Lovely.",
+"Need anything carried in? I've a good back.",
+"I'd like a nap against that new wall."
+],
+"woman": [
+"Has it got a hearth? I do love a hearth.",
+"I'll miss the hammering. It was nice company.",
+"Can I eat my dinner beside it tonight?"
+]
+},
+"week/A building got better": {
+"man": [
+"Bigger! My old hut would fit in there twice.",
+"I'd only just learnt where to duck in there.",
+"All this room! Won't it feel lonely at night?"
+],
+"woman": [
+"Is it less draughty now? My toes hope so.",
+"I've never lived anywhere that got bigger.",
+"Can I go in and just stand a bit?"
+]
+},
+"week/We made something new | The one who made it": {
+"man": [
+"I made that. May I show the others?",
+"Let me make another tomorrow. I enjoyed that.",
+"Is it all right? I took my time."
+],
+"woman": [
+"I lay awake thinking how to make it.",
+"Is it useful? I'd like it to be useful.",
+"My hands ache, but nicely. I made something new."
+]
+},
+"week/We finished somebody's order": {
+"man": [
+"Good. My bread will taste better for that.",
+"Give me the next one. I've had my rest.",
+"Were they happy with it? I'd sleep easier knowing."
+],
+"woman": [
+"All delivered. Early night for me, then.",
+"Something from our fort, out in the world. Fancy.",
+"Does that mean we can all breathe out now?"
+]
+},
+"week/We found a recruit | A new person waits at the door": {
+"man": [
+"Mention the porridge. That would win me over.",
+"Are they hungry? People on the road often are.",
+"Do take them in. It's a good life here."
+],
+"woman": [
+"Will you take them? I'd enjoy a new face.",
+"Where are they sleeping tonight? Somewhere dry, I hope.",
+"I was scared my first night here. Be gentle with them."
+]
+},
+"week/We took a captive": {
+"man": [
+"You in there, it gets better. It did for me.",
+"Have they got fresh straw? I can fetch some.",
+"I cried in that cage. Then I got comfortable."
+],
+"woman": [
+"Don't fret, you in the cage. I'm close by.",
+"I hated everybody from in there. It passed.",
+"Are they eating? I wouldn't, to begin with."
+]
+},
+"week/We found a relic": {
+"man": [
+"Poor old thing. It's indoors now.",
+"Shall I find it a dry shelf?",
+"Did it lie out in the rain all that time?"
+],
+"woman": [
+"Can we keep it somewhere near the fire?",
+"I only ever found a spoon.",
+"It gave me a shiver. I'll sit by you a minute."
+]
+},
+"week/A rare recruit": {
+"man": [
+"Somebody that good, eating at our table? Fancy!",
+"They could go anywhere. I'd still pick here.",
+"Would they sit with a thrall?"
+],
+"woman": [
+"Tell them how quiet the nights are here.",
+"Somebody that good? I'll be too shy to eat.",
+"Don't let them go by. Offer them pudding."
+]
+},
+"week/A rare captive": {
+"man": [
+"Fortune or not, they'll want their dinner.",
+"Should they have a softer bed than mine?",
+"You're worth a lot, you in there. Eat something."
+],
+"woman": [
+"I bet they had a feather bed. Poor soul.",
+"I never cost a fortune. You kept me anyway.",
+"Has anybody told our grand captive when breakfast is?"
+]
+},
+"week/A rare relic": {
+"man": [
+"Something that fine, under the same roof as me!",
+"May I look at it, once my work's done?",
+"It's grand. I'd still sooner have my pillow."
+],
+"woman": [
+"Nobody ever let me near anything so fine.",
+"Is it really ours? It can live here?",
+"Lock it up safe, or I'll lie awake worrying."
+]
+},
+"week/I'm new here | A thrall's first week": {
+"man": [
+"Only a week? I feel settled already.",
+"Somebody said goodnight to me. All week long!",
+"Don't send me back out there. I like it here."
+],
+"woman": [
+"I know everybody's footsteps already. It's nice.",
+"Did I do all right, my first few days?",
+"I've stopped waking up scared. Did you notice?"
+]
+},
+"week/Somebody joined us": {
+"man": [
+"Did they rest well? The first days are strange.",
+"One more at the table. I do like the noise.",
+"I remember my first night. I'll go and say hello."
+],
+"woman": [
+"Has the newcomer found a comfy spot yet?",
+"A new voice about the place. I like that.",
+"Shall I show them where the fire's cosiest?"
+]
+},
+"week/Somebody became a thrall": {
+"man": [
+"You'll be all right, new thrall. I was.",
+"Put them next to me. I snore, but I'm friendly.",
+"Have they had a proper meal yet? That helps."
+],
+"woman": [
+"You get your own corner now, new thrall. It's cosy.",
+"Are they sad about it? I can sit with them.",
+"Now I've got somebody to whisper to at night."
+]
+},
+"week/Somebody left us": {
+"man": [
+"They left before dumpling day? Oh, that's a pity.",
+"I've lived out there alone. I wouldn't go back.",
+"Couldn't we have cheered them up? A bath helps me."
+],
+"woman": [
+"Did I miss them going? I'd have waved.",
+"Fed up? With a fire and a full plate?",
+"It'll be quieter at breakfast. I don't like that."
+]
+},
+"week/You sent somebody away": {
+"man": [
+"Am I working hard enough? You'd say, wouldn't you?",
+"I'd sit outside the gate till you let me in.",
+"It's hard out there by yourself. I remember."
+],
+"woman": [
+"I got sent off somewhere too, in winter. It hurt.",
+"I couldn't finish my pudding, after you sent them off.",
+"I'd have begged, master. I'd have held your sleeve."
+]
+},
+"week/Somebody was sold | A thrall or captive": {
+"man": [
+"Please don't sell me. I'm comfortable here.",
+"Will the new people feed them well?",
+"I said goodnight to their empty corner."
+],
+"woman": [
+"Who bought them? Somebody kind, I hope.",
+"I kept my head down till the buyer left.",
+"I'd miss everybody here, if it were me."
+]
+},
+"week/Somebody escaped": {
+"man": [
+"Run away? From here? But there's porridge in the morning.",
+"It's rough out there. Have they even got bread?",
+"They never asked me along. I'd have said no, mind."
+],
+"woman": [
+"All that running, and nowhere to lie down.",
+"They could've said. I'd have talked them round.",
+"I heard a noise that night and turned over."
+]
+},
+"week/Torv and I are friends": {
+"man": [
+"Put your feet up with me, {n}.",
+"I ate alone for so long. Now there's {n}.",
+"Do you like dumplings, {n}? Have one of mine."
+],
+"woman": [
+"{n} doesn't feel sorry for me. We just chat.",
+"Can {n} and I do our chores together tomorrow?",
+"{n} told me a secret. I'm so happy I could burst."
+]
+},
+"week/Torv is my best friend": {
+"man": [
+"I talked to a dog, before. {n} answers back.",
+"I say goodnight to {n} every night now.",
+"{n} saves me the crusty end. That's a best friend."
+],
+"woman": [
+"I never had anybody to share with. Now I've got {n}.",
+"{n}, have half my blanket. I mean it.",
+"If I'm late in, {n} comes looking for me. Imagine!"
+]
+},
+"week/Torv is my rival": {
+"man": [
+"I'm skipping my nap, {n}. You'll see why.",
+"Give me {n}'s jobs too. I'll manage both.",
+"I was happy enough with second, {n}. Not any more."
+],
+"woman": [
+"{n} gets more done than me. I'm getting up earlier.",
+"I was the good worker here, {n}. Me.",
+"I want the praise {n} gets. Just some of it."
+]
+},
+"week/Torv is my enemy": {
+"man": [
+"Leave me be, {n}. I was comfortable.",
+"Can I sit far from {n} at supper?",
+"I sleep badly after a day near {n}."
+],
+"woman": [
+"{n} wants me gone from here. Well, I'm staying.",
+"{n} calls me simple because I like it here.",
+"Even good soup tastes sour near {n}."
+]
+},
+"week/Torv and I drifted apart": {
+"man": [
+"{n} and I had such good talks after supper.",
+"Are you eating all right, {n}? I never hear now.",
+"I still look up at supper, in case it's {n}."
+],
+"woman": [
+"{n} doesn't stop at my door now. I still listen.",
+"I kept half a bun for {n}. It went stale.",
+"Do you still get bad nights, {n}? You used to say."
+]
+},
+"week/Torv and I made peace": {
+"man": [
+"I'll sleep tonight. {n} and I are friends again.",
+"Have the bigger half, {n}. I'm glad that's over.",
+"All peaceful again with {n}. That's how I like it."
+],
+"woman": [
+"{n} said good morning to me! I nearly cried.",
+"Budge up, {n}. I've missed sitting with you.",
+"No more sulking, {n}. We've got it too cosy here."
+]
+},
+"week/Torv and I are in love": {
+"man": [
+"I've got nothing, and {n} still picked me.",
+"Do I snore, {n}? You can kick me.",
+"I wake early now, just to think about {n}."
+],
+"woman": [
+"You're so warm, {n}. Stay there.",
+"All my cold years, and then {n}. Lucky me.",
+"I was told nobody would want me. {n} does."
+]
+},
+"week/Torv and I are in trouble | A couple who quarrel": {
+"man": [
+"I'd sooner haul stone all day than quarrel with {n}.",
+"Tell me what I did, {n}. I'll put it right.",
+"I lie awake going over what {n} said."
+],
+"woman": [
+"{n} says I settle for too little. We rowed again.",
+"Can't we just be cosy again, {n}?",
+"I can't eat when {n} and I are shouting."
+]
+},
+"week/Torv and I broke up": {
+"man": [
+"I'll still ask if you've eaten, {n}.",
+"It's quiet without {n}. I've had quieter, I suppose.",
+"I thought I'd have {n} for good. I'd settled."
+],
+"woman": [
+"Could I work late? {n} and I have parted.",
+"The bed's too big now {n} and I have parted.",
+"You were the best of it, {n}. I'll get by."
+]
+},
+"week/Torv and I are together again": {
+"man": [
+"{n} came back. Nobody ever came back to me before.",
+"I'm no good at being without you, {n}.",
+"{n} and I, together again. Now I'm properly home."
+],
+"woman": [
+"Your side's still yours, {n}. Come and lie down.",
+"No more parting, {n}. I didn't like the draught.",
+"Your feet are freezing, {n}. Oh, I've missed that."
+]
+},
+"week/Torv is my family | They find out": {
+"man": [
+"Do you sleep like a log too, {n}? Family might.",
+"Don't you worry about me, {n}. I'm well fed.",
+"Come and sit, {n}. Tell me who we both come from."
+],
+"woman": [
+"{n}'s my family? And I thought I had nobody.",
+"All that time alone, and I had {n}.",
+"Did you go hungry too, {n}? Family should ask."
+]
+},
+"week/My family is in our cage | Kin taken captive": {
+"man": [
+"My family won't understand why I'm happy here.",
+"I'm just along here. You're not alone in that cage.",
+"That's my family. They'll settle. I did."
+],
+"woman": [
+"Don't be scared, love. They feed us well here.",
+"Can my family have the straw next to mine?",
+"I've been so comfy, and now my family's caged."
+]
+},
+"week/The week's news | An event": {
+"man": [
+"Nobody's moving my bed, are they, after all this?",
+"So much fuss! I want an early night.",
+"Nothing ever happened where I was before. Just weather."
+],
+"woman": [
+"After all that, is there still soup?",
+"We're all still stopping here, aren't we?",
+"Well! I'd like some plain, dull days now."
+]
+},
+"week/A long event is over": {
+"man": [
+"Finished, is it? I'd only just got comfortable with it.",
+"Weeks, that was! I've worn a dip in my straw.",
+"It's over now, leader. You have a good sleep."
+],
+"woman": [
+"It's over? Back to our usual days, then. Lovely.",
+"That was a long one. I want a lie-down.",
+"Does my work go back to how it was?"
+]
+},
+"week/Spring comes": {
+"man": [
+"Other springs, I'd be moving on by now. Not this one.",
+"Spring already? I slept so well all winter.",
+"Want some ground dug? It's gone soft for spring."
+],
+"woman": [
+"Spring used to find me half starved. Not here.",
+"Nettles will be up. I make good nettle soup.",
+"Feel that mild air? I could doze right here."
+]
+},
+"week/Summer comes": {
+"man": [
+"Could we have supper outdoors, now it's summer?",
+"Farms only wanted me in summer. You have me all year.",
+"Cold water on my neck. That's summer for me."
+],
+"woman": [
+"Fresh summer straw smells so sweet. Can I have some?",
+"Will you send me berry picking? I'd come straight back.",
+"It's summer, and I still want my blanket."
+]
+},
+"week/Autumn comes": {
+"man": [
+"Autumn meant finding a barn that wasn't locked.",
+"Longer nights! More sleep for me.",
+"Let me chop the wood. I want plenty by winter."
+],
+"woman": [
+"Autumn used to frighten me. I've got a roof now.",
+"Could I have some extra straw? Autumn's here.",
+"Apples soon! I like mine baked soft."
+]
+},
+"week/Winter comes": {
+"man": [
+"Winter's here. Is everybody indoors?",
+"Can I have more straw, now it's winter?",
+"I'll stop up the draughts tonight. I know where they are."
+],
+"woman": [
+"Winter, and I'm inside. I still can't believe it.",
+"I used to walk all winter, so I wouldn't freeze.",
+"Thick soup weather! Can I stir the pot?"
+]
+},
+"paper/Goods came in": {
+"man": [
+"I begged at doors and never got that much.",
+"And nobody had to go out in the wet for it.",
+"Somebody's been good to us."
+],
+"woman": [
+"Things never just turned up, where I lived.",
+"More for the stores? I'll doze easier now.",
+"May I see it all, once it's put away?"
+]
+},
+"paper/Goods stolen or spoiled": {
+"man": [
+"We've still got the roof, haven't we?",
+"Rats got everything I owned, one winter. You start again.",
+"Are the oats all right? Please say they are."
+],
+"woman": [
+"You can have my spare blanket, to make up.",
+"Give me less this week. I shan't mind.",
+"I used to sleep on my bread, so nobody took it."
+]
+},
+"paper/Gold came in": {
+"man": [
+"Don't go changing anything, will you? I like it here.",
+"Could a bit of it go on firewood?",
+"Good. You can afford to keep me, then."
+],
+"woman": [
+"Get yourself a softer bed with it.",
+"I never held a gold coin. Is it heavy?",
+"Does this mean dumplings?"
+]
+},
+"paper/Gold stolen": {
+"man": [
+"You won't have to sell me, will you?",
+"I'll work late till you've made it up.",
+"Somebody had my boots off me, one winter. That was worse."
+],
+"woman": [
+"Poor you. Go and have a lie down.",
+"I've had no money for years. I'm quite comfortable.",
+"Was it a lot? I can't picture that much."
+]
+},
+"paper/A building does well": {
+"man": [
+"Can I help them carry it all?",
+"I'd like a corner in there, just to sweep.",
+"My last boss wanted that much daily, and fed us turnips."
+],
+"woman": [
+"They'll be hungry after that. Big helpings, please.",
+"Could I work in there? It sounds cheerful.",
+"My old field never gave us half as much."
+]
+},
+"paper/A building does badly": {
+"man": [
+"Is there a draught in there? I'll stuff the gaps.",
+"You're not cross with them, are you?",
+"I'll get up early and give them a start."
+],
+"woman": [
+"Was it me? I'll sit down less, I promise.",
+"Put me there tomorrow. I'm well rested.",
+"Our bad weeks were worse. We ate the seed."
+]
+},
+"paper/Somebody works better": {
+"man": [
+"Don't wear them out, will you?",
+"I'll keep their water jug filled. That's thirsty work.",
+"They must be sleeping well. It makes all the difference."
+],
+"woman": [
+"Give them the thick blanket. They've earned it.",
+"You'll be sore tomorrow. Get to bed early.",
+"I work better here too. It's the regular meals."
+]
+},
+"paper/Somebody works worse": {
+"man": [
+"Lumpy mattress, I expect. I'll give it a good shake.",
+"Bad feet did that to me, one whole spring.",
+"They're not poorly, are they?"
+],
+"woman": [
+"Are they eating? Hunger always made me slow.",
+"I got hit for slow days. Please don't.",
+"Let them lie in a bit. Please?"
+]
+},
+"paper/A whole group works better": {
+"man": [
+"I'll have to get up earlier, to keep up!",
+"Best place I've ever worked, this.",
+"Go easy, everybody. Your dinner won't run away."
+],
+"woman": [
+"Cook a bigger pot. They'll all be starving.",
+"I can hear you from my cell. Lovely noise.",
+"I worked alone for years. This is much better."
+]
+},
+"paper/A whole group works worse": {
+"man": [
+"Soup and an early finish, that's what everybody needs.",
+"You won't shout at them all, will you?",
+"The quarry stopped our dinners for a week like this."
+],
+"woman": [
+"Did you all lie awake? I never do here.",
+"Let them all have a nap. I'll carry on here.",
+"Poor loves. Could I do a bit extra for them?"
+]
+},
+"paper/Something is free this week | A need costs nothing": {
+"man": [
+"Can I queue up with everybody else?",
+"Where I was, they charged you to sit by the fire.",
+"Go and get yours. I'll finish up here."
+],
+"woman": [
+"Is there some for us in the cells?",
+"I'd have walked two days for that once.",
+"It's always free for me. I'm lucky like that."
+]
+},
+"paper/We use less this week": {
+"man": [
+"Plenty put by, then. I doze better knowing that.",
+"I still get my porridge, don't I?",
+"I know what going short is. This isn't it."
+],
+"woman": [
+"Nobody's going hungry, are they? I'd hate that.",
+"One bowl fills me up. I don't need two.",
+"I can use less too. I hardly notice."
+]
+},
+"paper/We use more this week": {
+"man": [
+"Everybody's comfortable, then. I like that.",
+"I'll go easy on the firewood.",
+"Don't throw anything out. I can patch it."
+],
+"woman": [
+"Is it me? I've been having seconds.",
+"One sack did me a whole winter once.",
+"I'll manage on one blanket, if we're short."
+]
+},
+"paper/Quests pay better": {
+"man": [
+"Shall I keep the soup hot while you're all out earning?",
+"Good. You'll all come home cheerful.",
+"I'll carry the bags, if you want more hands."
+],
+"woman": [
+"Then you can all rest longer afterwards.",
+"I don't need any of it. Just save me supper.",
+"More money for the same walk? That's kind of them."
+]
+},
+"paper/Quests pay worse": {
+"man": [
+"We can live small. I know how.",
+"That's a shame. You all walk so far for it.",
+"You needn't feed me so well, if it's tight."
+],
+"woman": [
+"Does it still pay for supper? Then I'm content.",
+"I worked a whole harvest for one cabbage.",
+"Don't go far for so little. It's cosy here."
+]
+},
+"paper/Harder enemies, richer loot": {
+"man": [
+"I don't like you going out in that.",
+"I'd swap all that treasure for a quiet evening in.",
+"I'll keep a good fire in till you're all back."
+],
+"woman": [
+"Must we go? I've just got my bed right.",
+"If they catch me, will you come and fetch me?",
+"Never mind their treasure. Just come back to us."
+]
+},
+"paper/The squad starts out weak | Fog, bad air, no sleep": {
+"man": [
+"Wear two pairs of socks. It does help tired feet.",
+"Soup before you set off. All of you.",
+"Let me carry the bags to the gate, at least."
+],
+"woman": [
+"I've walked miles worn out. At least eat something.",
+"Go slowly, and sit down whenever you can.",
+"I'll hush the whole corridor. Let them have an hour."
+]
+},
+"paper/A useful gift | A potion or something to learn from": {
+"man": [
+"Put it where we can all get at it.",
+"I'd have made do without, but this is nicer.",
+"Where shall we keep it? I'll find somewhere dry."
+],
+"woman": [
+"I was given a spoon once. I was so proud.",
+"Will it make the work easier? My back's hoping.",
+"Fancy us being given things! I feel quite rich."
+]
+},
+"paper/Somebody learned a lot": {
+"man": [
+"They'll go far. I'm all right where I am.",
+"You won't send them off somewhere grand, will you?",
+"I only learned to break stones, and that took ages."
+],
+"woman": [
+"Will they still talk to me, now they're clever?",
+"I know my work and my bed. That'll do me.",
+"Nobody had time for learning, where I grew up."
+]
+},
+"paper/A lesson went faster": {
+"man": [
+"Good. They won't miss their dinner over it.",
+"Whoever's teaching them must be patient. I like that.",
+"Will they teach me a bit, after we've eaten?"
+],
+"woman": [
+"I'm slow at lessons. Nobody minds that here.",
+"I'd make lessons last. You get to sit down.",
+"Do they get a lie-in now? I hope so."
+]
+},
+"paper/A stranger at the gate | A recruit": {
+"man": [
+"Are you keeping them? Oh, do.",
+"I hope they snore. It's cosy, hearing somebody snore.",
+"Tell them it's warm in here. That's what I'd ask."
+],
+"woman": [
+"They want to come in? Well, of course they do.",
+"Somebody mention the suppers. That'll settle it.",
+"If beds are short, there's room in my cell."
+]
+},
+"paper/New captives": {
+"man": [
+"I could show them how things go here.",
+"They'll be missing home. I hadn't one to miss.",
+"Don't fret, you new ones. The porridge is good."
+],
+"woman": [
+"Put one in with me. I'd like the company.",
+"They'll call me soft for liking it here.",
+"I was frightened too. Then I had my supper."
+]
+},
+"paper/An old thing turned up | A relic": {
+"man": [
+"I'd dust it every morning, if you'd let me.",
+"Does it want somewhere dry? My corner's dry.",
+"The oldest thing I had was a spoon."
+],
+"woman": [
+"Put it by the fire, leader. It's been cold long enough.",
+"Is it for sitting on? I do hope so.",
+"It's got a home now. I'm glad for it."
+]
+},
+"paper/A box turned up | A lootbox": {
+"man": [
+"May I have the box after? My straw slides about.",
+"A whole box of cheese. Wouldn't that be nice?",
+"I never owned enough to fill a box."
+],
+"woman": [
+"Is it heavy? Flour's heavy. I hope it's flour.",
+"I'd be glad of just candles, leader.",
+"Whoever carried that box wants a sit down."
+]
+},
+"paper/People came to join us": {
+"man": [
+"They've picked well. The porridge is lovely here.",
+"Let them in. They'll be hungry from the road.",
+"I'll shake out fresh straw for them all."
+],
+"woman": [
+"I've stood at gates like that. Nobody ever opened.",
+"Warm some milk, somebody. They've been standing out there.",
+"Have we enough beds, leader? I can squeeze up."
+]
+},
+"paper/A captive may escape": {
+"man": [
+"Out there, at night, with no dinner? Whatever for?",
+"Let me sit with them. I'll share my bread.",
+"Run off? I've only just got my straw right."
+],
+"woman": [
+"It's bitter cold past that gate. I remember it.",
+"Tell them what's for breakfast. That might settle them.",
+"Oh, don't go. Who'll I say goodnight to?"
+]
+},
+"paper/Captives obey better": {
+"man": [
+"They're settling in. It took me a week too.",
+"Could they have a bit of honey for being good?",
+"It's nice down here when nobody shouts."
+],
+"woman": [
+"So peaceful! I dozed off sitting up.",
+"Could they sit out in the sun a bit, leader?",
+"One of them wished me sweet dreams!"
+]
+},
+"paper/Captives obey worse": {
+"man": [
+"Eat something, you lot. Shouting's hungry work.",
+"It isn't me making trouble, leader. I like it here.",
+"What's the fuss? We get fed every day."
+],
+"woman": [
+"All that banging, and me just dropping off.",
+"They called me soft for liking my bed.",
+"Are they cold, leader? I was horrid when I was cold."
+]
+},
+"paper/A faction likes us more": {
+"man": [
+"Will they send us a ham, do you think?",
+"They should like you. You feed people.",
+"The last house I worked in had no friends at all."
+],
+"woman": [
+"Does that mean more honey at the market?",
+"Good neighbours! I never had any before.",
+"I could've told them you're kind."
+]
+},
+"paper/A faction likes us less": {
+"man": [
+"They've never sat in our kitchen, that's all.",
+"Let that land grumble. I'm not going anywhere.",
+"Oh, I don't like that. I'd just stopped worrying."
+],
+"woman": [
+"Let's stay in by the fire till they've cooled off.",
+"Send them a cake. I can't sulk after cake.",
+"They won't come and spoil things, will they?"
+]
+},
+"paper/Factions at war": {
+"man": [
+"A war came past me one winter. We ate bark.",
+"Shut the gate, and let's all have an evening in.",
+"Two armies lying out in the mud tonight. Poor things."
+],
+"woman": [
+"Who's getting the barley in, while they're all fighting?",
+"I followed an army one year, picking up crusts.",
+"Hungry people will come by, leader. Could we bake extra?"
+]
+},
+"paper/Everybody is in a good mood": {
+"man": [
+"Nobody laughed where I was before. Do carry on.",
+"See? I said it was nice here.",
+"Even my bowl's been fuller, with everyone so cheerful."
+],
+"woman": [
+"Now you all feel how I feel. Good, isn't it?",
+"Don't anybody change a thing. This is just right.",
+"Talk louder, would you? I like hearing you all happy."
+]
+},
+"paper/Everybody is in a bad mood": {
+"man": [
+"Is it your beds? Come and try my straw.",
+"Everybody's so glum, and we've a roof and everything.",
+"A good long nap, that's what you all need."
+],
+"woman": [
+"Come in by the oven, everybody. Warm your hands.",
+"Am I too cheerful for you all? I can hush.",
+"Have we run out of something?"
+]
+},
+"paper/The thralls are afraid": {
+"man": [
+"Budge up, you lot. I'll sit in the middle.",
+"I shook for two days here. Then I ate.",
+"I'm all right, leader. The others aren't eating, though."
+],
+"woman": [
+"Somebody was crying. I held their hand till morning.",
+"Let me stay down here with them today.",
+"Speak softly to us this week, leader."
+]
+},
+"paper/The thralls are calm": {
+"man": [
+"Somebody was humming in the next cell. I hummed back.",
+"They're finishing their bowls now. That's a good sign.",
+"I said it's all right here. Now they believe me."
+],
+"woman": [
+"Thank you, leader. It's easier down here now.",
+"We tell each other our dreams now.",
+"Nobody woke up shouting. We all had a good rest."
+]
+},
+"paper/Two became close": {
+"man": [
+"Somebody to share a crust with. That's the best thing.",
+"Two more who won't want to leave. Lovely.",
+"Let them sit up late together. I'll clear the plates."
+],
+"woman": [
+"Give them the bench by the fire, leader.",
+"I had only a goat to talk to, one winter.",
+"Do they share their pudding yet?"
+]
+},
+"paper/Two are quarrelling": {
+"man": [
+"Two bowls, one table. Sit them down together.",
+"I can hear them arguing from my cell. Poor things.",
+"Some winters I'd have loved somebody to quarrel with."
+],
+"woman": [
+"Did somebody take the bigger slice?",
+"It's chilly at the table with them like that.",
+"I'd say sorry just to have the company back."
+]
+},
+"paper/A wedding": {
+"man": [
+"I cried, carrying the plates in. Lovely wedding.",
+"Married, and under a good roof too. Lucky pair.",
+"I hummed their wedding songs on my straw all night."
+],
+"woman": [
+"Let them lie in all week, leader.",
+"Somebody brought me a slice of cake. Me!",
+"They're staying here, aren't they? They won't move away?"
+]
+},
+"paper/An extra quest": {
+"man": [
+"Another job? I'll pack the apples.",
+"Go carefully, all of you. I'll air your beds.",
+"One more job means a fuller larder. I like that."
+],
+"woman": [
+"Who's going? I'll see they've had breakfast.",
+"Take me if you like. Only bring me home again.",
+"Is it somewhere cold? Pack the thick socks."
+]
+},
+"paper/Good news about me | It happened to them": {
+"man": [
+"Can I have the page? It'd look nice over my straw.",
+"Me, in the paper? I only live downstairs.",
+"Nobody knew my name before here. Now it's printed."
+],
+"woman": [
+"Did you tell them to say that, leader?",
+"I'll read it again in bed, all snug.",
+"Me? In the paper? I need to sit down."
+]
+},
+"paper/Bad news about me | It happened to them": {
+"man": [
+"Oh dear. I'm not being sent away, am I?",
+"I've had worse weeks. At least I've eaten.",
+"I'll go without pudding. That's fair."
+],
+"woman": [
+"I'll say sorry to everybody before we eat.",
+"Oh, that's me. You're not cross, are you, master?",
+"I've had my little cry. I'm ready for my soup."
+]
+},
+"paper/Good news | Anything else": {
+"man": [
+"Good news! That goes nicely with a bit of cheese.",
+"Things just get better here, don't they?",
+"I'll nod off smiling tonight, after that."
+],
+"woman": [
+"Let's all have seconds, leader!",
+"I did land on my feet, coming here.",
+"Tell me again, leader. I'm all comfy now."
+]
+},
+"paper/Bad news | Anything else": {
+"man": [
+"Sit down, leader. I'll fetch you something hot.",
+"I've been through worse, and with no beans.",
+"Oh, that's rotten. And I'd been sleeping so well."
+],
+"woman": [
+"Oh no. And we were all so snug.",
+"Come and get warm. It's worse when you're cold.",
+"I had bad news alone before. This is easier."
+]
+}
+},
+"own": {
+"Nature": {
+"man": {
+"You look in on them | On their own page": [
+"Can't you rest? I know where the chamomile grows.",
+"Do you like peas? I could grow you peas.",
+"On my old field, nobody came by for months."
+],
+"Everyday remark | Now and then, in the fort": [
+"My old field was all stones. This soil's so kind.",
+"Smell that earth. Makes me want my supper."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The garden? I'd hoped you'd say that.",
+"Soft soil, then supper. That suits me.",
+"Could we plant turnips? I do love a turnip."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I know the safe berries. Nobody has to go hungry.",
+"All right. I'll look for mint on the way.",
+"I'd sooner be weeding, but I'll go."
+],
+"Given a relic | They get it to wear or use": [
+"In my own cell? I'll dust it each morning.",
+"I owned a turnip patch once. Never anything like this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Did you want me? I'm ever so comfy here.",
+"When the strawberries come, you're having the biggest.",
+"I put lavender in my pillow. I doze like a cat."
+],
+"Everyday remark | Now and then, in the fort": [
+"Two good meals, and dirt under my nails. Perfect.",
+"They bring me their sickly plants. I like being asked."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Outdoors all day, and my own bed after? Yes, master.",
+"I'll put marigolds by the cabbages. They look so cheerful.",
+"The seedlings will be cosy here. I know I am."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will I get my same cell when I'm back?",
+"If we camp, I'll find us the softest moss.",
+"Dock leaves for sore feet. I'll pick plenty."
+],
+"Given a relic | They get it to wear or use": [
+"I'd have buried this, where I was. Here it's safe.",
+"Oh, you are good to me."
+]
+}
+},
+"Athletics": {
+"man": {
+"You look in on them | On their own page": [
+"My back's stopped aching since I came here.",
+"They let me have seconds. My arms are glad of it.",
+"The quarry worked me harder and fed me less."
+],
+"Everyday remark | Now and then, in the fort": [
+"One more load, then a good long lie down.",
+"I hauled alone at the quarry. Here, somebody says thanks."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Show me the woodpile.",
+"Hard work and a full bowl? That's all right.",
+"I'll plump the pillows well. I went years without one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I can walk all day. Just save me some supper.",
+"You picked me? I'll run, if it needs running.",
+"I'm well fed and rested. My legs will hold."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody gave me presents at the quarry. Thank you.",
+"Can I carry it round and show people?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You could've called. I'd have come running.",
+"I've had a good long stretch. Bliss.",
+"Sit down, you. I'll fetch whatever you're after."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nobody shouts at me to go faster. I do anyway.",
+"I won the tug of war. They gave me pudding!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"That'll give me a good appetite.",
+"Floors too? I like them clean enough for bare feet.",
+"Heavy work's fine. I've a soft bed after it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll carry the tent, if I get to nap in it.",
+"Are there hills? I like a good climb.",
+"A long walk, is it? I'll eat a big breakfast."
+],
+"Given a relic | They get it to wear or use": [
+"I'll hold it tight. I never drop anything.",
+"I'll have a sit down with it. My arms can rest."
+]
+}
+},
+"Cooking": {
+"man": {
+"You look in on them | On their own page": [
+"I could make you dumplings. Just say.",
+"I had seconds again yesterday. Nobody minded.",
+"I once lived on boiled nettles. I don't miss them."
+],
+"Everyday remark | Now and then, in the fort": [
+"They let me lick the spoon here.",
+"Barley wants a slow pot. I'm in no hurry."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"A whole larder? I once cooked with one turnip.",
+"The kitchen's the cosiest room you've got. Thank you.",
+"Can we do porridge with honey? I dream about it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there time to wrap some cheese?",
+"Don't let my stock boil dry, please.",
+"I'll go. Leave a bowl out for me, would you?"
+],
+"Given a relic | They get it to wear or use": [
+"Let me wash my hands first. They smell of garlic.",
+"For me? I was content with second helpings."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"What do you fancy tomorrow? I've been thinking about pies.",
+"My cell smells of cinnamon. Isn't that cosy?",
+"I dreamt about gravy. Such a good dream."
+],
+"Everyday remark | Now and then, in the fort": [
+"My last kitchen, I cooked it all and never tasted any.",
+"They ask if there's more. I love saying yes."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"By the fire all day? Aren't I lucky!",
+"A full plate for everybody, and one for me?",
+"Give me the biggest pot. I like a big stew."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will I miss pudding? Save me a corner, then.",
+"Is there a market there? I'd love some nutmeg.",
+"I'll be back for my pickles. They're nearly ready."
+],
+"Given a relic | They get it to wear or use": [
+"Years ago, I'd have swapped this for soup. Not now.",
+"I'll find it a cosy spot, near the oven."
+]
+}
+},
+"Crafting": {
+"man": {
+"You look in on them | On their own page": [
+"I stopped the draught in my cell. It's lovely and snug.",
+"Could I have some offcuts? I'd like a little stool.",
+"I lived under a cart one winter. This is better."
+],
+"Everyday remark | Now and then, in the fort": [
+"Wood shavings make a fine pillow. Really soft.",
+"My knots held all week. I'm pleased with that."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Planks until supper. I'd like that.",
+"A dry workshop, with a roof? Thank you.",
+"I'll go steady. Rushed chairs wobble."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll take my mallet. Something always needs mending.",
+"Will there be beds? I can knock one together.",
+"Put the lid on my glue, please. I'm coming back."
+],
+"Given a relic | They get it to wear or use": [
+"Old work, this. I'd like to learn from it.",
+"I'll stop making stools and just look at it tonight."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I oiled my cell door. It shuts beautifully now.",
+"Is your chair comfy? I could pad it for you.",
+"Smell my hands. That's pine, that is."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'm knotting myself a hammock. Imagine the naps.",
+"The last lot burned my stools for firewood. Nobody does here."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Which do you need most, tables or benches?",
+"I'll make everybody a footrest. You'll see.",
+"If it's boats, I'll leave room to lie down."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it far? I've just got my cell how I like it.",
+"I'll cut myself a good stick for the walk.",
+"All right. My bunk's made up for after."
+],
+"Given a relic | They get it to wear or use": [
+"I only make plain things. Fancy me having this!",
+"I'll knock up a little box and line it soft."
+]
+}
+},
+"Tailoring": {
+"man": {
+"You look in on them | On their own page": [
+"I've patched my blanket. Feel how thick it is.",
+"Got any mending? I'd like some for after supper.",
+"I wore sacking one whole winter. I don't miss it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I stuffed my pillow with wool ends. Lovely.",
+"Small stitches make my eyes heavy. I'll doze well."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Sitting down to work? You spoil me.",
+"Is there wool? I love working with wool.",
+"A stool, a lamp and a basket of socks. Lovely."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me line my boots first. Then I'm ready.",
+"If a strap tears, I'll stitch it there and then.",
+"Can I take my thick blanket along?"
+],
+"Given a relic | They get it to wear or use": [
+"All I owned was a thimble. Now I've got this.",
+"I don't need it, but it's lovely. Thank you."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Is it chilly where you sleep? I'll knit you something.",
+"I've started a quilt. Everybody here gave me a scrap.",
+"Come in out of the draught and chat."
+],
+"Everyday remark | Now and then, in the fort": [
+"Half this fort's walking about in my darning.",
+"I lined my mittens with rabbit fur. Oh, the comfort!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll do yours before my own.",
+"Thick hems, then. I want everybody snug.",
+"Sewing's what I hoped for. You must have guessed."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"What's the weather like there? I'll pack my shawl.",
+"I'll be quick. My cushion's waiting for me here.",
+"I've darned my walking socks. Off I go, then."
+],
+"Given a relic | They get it to wear or use": [
+"My last place, they'd have said I stole this.",
+"Oh, it's beautiful. I'll dream about it, I will."
+]
+}
+},
+"Mining": {
+"man": {
+"You look in on them | On their own page": [
+"My hands have stopped cracking since I came here.",
+"Is there digging wanted? I'm easy either way.",
+"Snug as a mole, thank you."
+],
+"Everyday remark | Now and then, in the fort": [
+"No pit bell here. I wake up slowly now.",
+"The other lads bragged about ore. I just wanted a pillow."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Tell me when to stop, or I'll dig through dinner.",
+"I'll take it steady. A hot wash afterwards, please?",
+"Will there be somebody to talk to down there?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Dark places don't trouble me. Being away from here does.",
+"Could I take some cheese?",
+"Tell the cook I'll be back for porridge, will you?"
+],
+"Given a relic | They get it to wear or use": [
+"Can I really have it by my bed?",
+"All that digging, and I never kept so much as a pebble."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Do we get soup tonight? I keep thinking about it.",
+"Nobody looked in on me at the old pit.",
+"I'm very well here."
+],
+"Everyday remark | Now and then, in the fort": [
+"I kept a smooth pebble. It lives in my straw.",
+"Somebody carried my basket for me. I just let them!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Will somebody call me up when the soup's ready?",
+"Point, and I'll dig there.",
+"I dug for crusts once. Here I get whole meals."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go. Keep my straw dry, will you?",
+"If it rains, I'll dig myself a dry little corner.",
+"Out there? But I do come back here after?"
+],
+"Given a relic | They get it to wear or use": [
+"It can have the best spot in my corner.",
+"I'll wipe the dust off it every evening."
+]
+}
+},
+"Artistry": {
+"man": {
+"You look in on them | On their own page": [
+"My fingers are warm here. They play better for it.",
+"No audience ever came to see how I was.",
+"Any song you're fond of? I'd like to learn it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I used to sing outside people's windows. It's nicer indoors.",
+"My songs were all about wandering. I've gone off them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Can I sit somewhere warm for it?",
+"I'd have hummed all evening anyway. Now it's my job!",
+"Tell me what you like, and I'll do that."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I know plenty of walking songs. I'll pick a short one.",
+"I'll bring a tune and thick socks.",
+"Back on the road? Only for a bit, isn't it?"
+],
+"Given a relic | They get it to wear or use": [
+"I never had a shelf to put nice things on.",
+"Oh, I could sing! May I?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Shall I hum you something? It's no trouble.",
+"I've got a roof and a tune. I'm well.",
+"Oh, a visitor! That's nice."
+],
+"Everyday remark | Now and then, in the fort": [
+"At the inns they looked at me. Here they listen.",
+"I sing better with soup in me."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"A few songs, then straight to my straw. Perfect.",
+"I sang for scraps once. Here I'm fed anyway.",
+"Can I do gentle ones? They make everybody yawn."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I wandered for years, singing. Now I've a home.",
+"Will there be a fire at night? I'd like that.",
+"I'll sing on the road, and think of my straw."
+],
+"Given a relic | They get it to wear or use": [
+"I owned one tin whistle once. Now this!",
+"Can the others see it too? I'd like to share."
+]
+}
+},
+"Negotiation": {
+"man": {
+"You look in on them | On their own page": [
+"Sit with me a minute. I'm not selling anything.",
+"If you're buying wool, feel it beforehand. Cheap wool itches.",
+"No complaints. You can ask me twice."
+],
+"Everyday remark | Now and then, in the fort": [
+"I slept under my market stall. The draughts were terrible.",
+"Traders said I gave in too soon. I was cold."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Tell me what you want from them. I'll ask nicely.",
+"Strangers used to chase me off. Now I get to welcome them?",
+"I'll ask them what they eat where they come from."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Any bargaining to do, I'll do it. Then back here.",
+"Shall I fetch you anything?",
+"I've slept on enough roads. Is this a short one?"
+],
+"Given a relic | They get it to wear or use": [
+"I'd haggle, but I only want to say thank you.",
+"Traders would pester me for this. They can knock all day."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Are we all right for flour? I do like to know.",
+"Come in. Is there any news from the market?",
+"I've been going over prices in my head. It's restful."
+],
+"Everyday remark | Now and then, in the fort": [
+"A guest called me poor girl. I'd just had seconds!",
+"When onions are cheap, buy plenty. Soup wants them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"What shall I ask them for? We could use butter.",
+"I'll get them comfortable, then we'll talk prices.",
+"Good, I'll hear everybody's news."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll talk nicely and be home sooner.",
+"Could I get some honey on the way?",
+"The road's easier now I've somewhere to come back to."
+],
+"Given a relic | They get it to wear or use": [
+"Sell it if the larder gets low. I won't mind.",
+"Nobody ever gave me goods without a bill."
+]
+}
+},
+"Leadership": {
+"man": {
+"You look in on them | On their own page": [
+"You tell me, I tell them. It's a nice easy life.",
+"You needn't check on me. I like it, though.",
+"Need people gathered up? They come when I call."
+],
+"Everyday remark | Now and then, in the fort": [
+"I used to lie awake over my crew. Not now.",
+"They listen better if you let them finish their porridge."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Could we do it indoors, where it's warm?",
+"I'd sooner follow you. But I'll do it, gladly.",
+"We'll start slowly and stop for tea."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll get it done. Then I'm putting my feet up.",
+"I've led people through worse, and with wet feet.",
+"Leave me some pudding, would you?"
+],
+"Given a relic | They get it to wear or use": [
+"And I just enjoy it? Truly?",
+"My old captain never let us touch such things."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You do the worrying here. I like it that way.",
+"I ran a crew once. I was always hungry.",
+"Do you get any peace? I get plenty."
+],
+"Everyday remark | Now and then, in the fort": [
+"I say sit, they sit, and everybody gets soup.",
+"If somebody can't settle at night, I talk to them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Lessons? Good. I like a room full of people.",
+"Nobody learns on an empty belly. Can we eat beforehand?",
+"Until the soup's on, then?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How many nights away? I'm fond of my own corner.",
+"I'll go where you say. Save my spot.",
+"I marched for years with no home to go to."
+],
+"Given a relic | They get it to wear or use": [
+"Shouldn't this be yours? You're the one in charge.",
+"I only hoped for a second helping. Thank you!"
+]
+}
+},
+"Intimidation": {
+"man": {
+"You look in on them | On their own page": [
+"Come closer. I'm in a good mood, I usually am.",
+"My voice is rough, but I'm well, thank you.",
+"Nobody to frighten? Then I'll have a lie down."
+],
+"Everyday remark | Now and then, in the fort": [
+"I guarded a gate in the sleet. Nobody brought me tea.",
+"When I yawn, people jump. I'm only ready for bed."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Is there much shouting? My throat likes warm milk.",
+"To look fierce, I just remember being cold.",
+"Growling, is it? Sitting down, I hope."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll stand there and loom. Then a hot bath, please?",
+"Folk out there hide from me. I'll miss this place.",
+"Out in the cold? Well, if it's for you."
+],
+"Given a relic | They get it to wear or use": [
+"I'll be careful with it. My hands are gentle, really.",
+"I'd growl at anybody who took this. Thank you."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Was I growling? I was only comfy.",
+"People crossed the road from me once. You visit.",
+"Don't mind my scowl. I'm having a good day."
+],
+"Everyday remark | Now and then, in the fort": [
+"The neighbours called me a witch. Here they pass me bread.",
+"I scowl from habit. I've nothing to scowl about here."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Scowling lessons? I'll want a good breakfast, then.",
+"It's harder to look fierce now I'm well fed.",
+"I learned to growl sleeping in ditches. It's nicer indoors."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do I look cross enough? I've been too comfortable.",
+"Let them see me coming. I want an early night.",
+"I'll go. My straw will keep."
+],
+"Given a relic | They get it to wear or use": [
+"Now I'm smiling. Don't let anybody see.",
+"I'll use my soft voice around this. It's so old."
+]
+}
+},
+"Lore": {
+"man": {
+"You look in on them | On their own page": [
+"Come in. I've half an old story for you.",
+"Is it still light out? I've been lost in history.",
+"A roof and something to read. I'm fine."
+],
+"Everyday remark | Now and then, in the fort": [
+"Ink froze where I lived before. Here it runs.",
+"Nobody ever read to me, so I read aloud."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Books, and indoors too? Thank you.",
+"Will there be a candle? Then I'm happy.",
+"I'd have asked for this, if I ever asked."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go. Leave my bookmark where it is, will you?",
+"A small book for the road, and I'm ready.",
+"Is there a map? I like to see the way back."
+],
+"Given a relic | They get it to wear or use": [
+"This is older than any book I've read.",
+"I never owned a thing. Now I've got this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Don't mind me. I've a good long chapter left.",
+"Could I keep the history book till tomorrow?",
+"They said reading would make me restless. It never did."
+],
+"Everyday remark | Now and then, in the fort": [
+"A whole page, and my stomach never growled.",
+"Queens slept badly, the books say. I don't."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll go slowly and make it nice to read.",
+"Good. I can sit down to this.",
+"Show me the shelf, and I'll settle in."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll read every signpost, so I'm back for dinner.",
+"Me? I've only travelled in books lately.",
+"I'll bring ink. Is there room for my blanket?"
+],
+"Given a relic | They get it to wear or use": [
+"I'd only hoped for a new candle.",
+"Somebody looked after this for ages. Now I will."
+]
+}
+},
+"Smithing": {
+"man": {
+"You look in on them | On their own page": [
+"My arms ache, but it's the good sort.",
+"You look chilly. Go and stand by the forge.",
+"Fed and rested. You needn't worry about me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Best seat in the fort is by the anvil.",
+"I had no fire, winters. Now I mind one."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Give me the dullest blades. I'm in no hurry.",
+"I was only ever asked to lift. This is better.",
+"Metalwork! I'll be good and hungry after."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will I be back in my own bed after?",
+"I'll sharpen what I'm carrying, then I'm ready.",
+"My anvil can have a rest, then. Off I go."
+],
+"Given a relic | They get it to wear or use": [
+"I'll make a good strong hook for it.",
+"I want to see this when I wake up."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"They said I'd hate the hammering. I doze through it.",
+"Feel my arm! That's your good bread.",
+"Anything need mending? I've had a good rest."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've mended the porridge pot. Breakfast's safe.",
+"Coals tick as they cool. It sends me off."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"By the coals all day? Oh, lovely.",
+"Swords, ladles, whatever you like. I'll get comfy.",
+"Is there an apron for me? Then I'm set."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll hang my tongs up, then I'm all yours.",
+"Could I have bread for the road? Hammering makes me hungry.",
+"I'll come. A bit of fresh air after all that smoke."
+],
+"Given a relic | They get it to wear or use": [
+"I've got just the spot, by my bed.",
+"No rust will get near it, I promise."
+]
+}
+},
+"Roguery": {
+"man": {
+"You look in on them | On their own page": [
+"My pockets are empty. My belly's full, though.",
+"Stay a bit. I'll show you how to palm coins.",
+"I used to pinch my bread. Here it's handed to me."
+],
+"Everyday remark | Now and then, in the fort": [
+"I stole bread for years. Here they hand it over.",
+"I found a way out. I went back to bed."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"You'd trust these fingers? I'll behave.",
+"I lied to eat, before. This is much easier.",
+"A bit of charm, and then my dinner? Gladly."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go quietly and come back hungry.",
+"Will they save me some dinner?",
+"Any lock you like. Then it's soup, isn't it?"
+],
+"Given a relic | They get it to wear or use": [
+"I'd have sold it, before. Not now.",
+"I'll sit and look at it till I doze off."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Count your rings, if you like. I've been good.",
+"I know your step now. I don't even hide.",
+"There's nothing up my sleeve but a biscuit."
+],
+"Everyday remark | Now and then, in the fort": [
+"I slept right through. Thieves never do that.",
+"Nobody's chased me in ages. It's lovely."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'm charming when I'm fed, and I'm fed.",
+"All right. Do I get a cushion?",
+"Sly work, and a bed at the end? Yes please."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll be quick. My bed's just got comfy.",
+"Don't worry, I'm coming back. I like it here.",
+"Is there bread for the road? I'd sooner not pinch any."
+],
+"Given a relic | They get it to wear or use": [
+"You're letting me hold it? And walk off?",
+"I won't swap it. Not even for cake."
+]
+}
+},
+"Animal Handling": {
+"man": {
+"You look in on them | On their own page": [
+"I'm fed and brushed, same as the horses.",
+"Did you pass the cows? Were they lying down?",
+"I dreamt I was a calf in clover."
+],
+"Everyday remark | Now and then, in the fort": [
+"A dog leaned on me today. I didn't move.",
+"I wintered beside a cow. She saved me, I think."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"With the animals? I'd have gone there anyway.",
+"Do they like a scratch? I'll find out where.",
+"Good. They're easy company, and so am I."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm like an old horse. I always find home.",
+"Is there a barn there? I can rest in any barn.",
+"I'll go. Give the horses a pat for me."
+],
+"Given a relic | They get it to wear or use": [
+"I'll hide this from the goat. It's too good.",
+"A stray dog trusted me, years back. This feels like that."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I can hear the horses from my bed. It's nice.",
+"There's a cat who naps on my feet now.",
+"How's the herd? I'm fine, me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Cows chew all day and never worry. Sensible.",
+"They send me to the kickers. I just hum."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Muck and all, I'll like it there.",
+"Can I give them names, master? Quiet ones, for bedtime?",
+"Animals? I slept beside a cow one winter. She was lovely."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If there's a dog there, I'll make friends.",
+"I'll go. Who'll do the evening feed?",
+"Long walk, then a good sleep. That suits me."
+],
+"Given a relic | They get it to wear or use": [
+"I'll use the soft brush on it.",
+"For me? I could go and hug a cow."
+]
+}
+},
+"Doctor": {
+"man": {
+"You look in on them | On their own page": [
+"Don't fuss over me. I've all I need.",
+"Any coughs up there? Send them down to me.",
+"I had a fever before, and no visitors. Sit down."
+],
+"Everyday remark | Now and then, in the fort": [
+"My toes never go blue here. I check them.",
+"Honey for a sore throat. I never had that before."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll see they rest. I'm good at resting.",
+"Herbs, blankets, a full kettle. I'm happy already.",
+"So I'm to be useful? That does me good."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Dry socks, a needle, some salve. I'm ready.",
+"Should I pack for blisters? It's mostly blisters.",
+"The air will do me good. So will coming home."
+],
+"Given a relic | They get it to wear or use": [
+"I've no cure for this lump in my throat.",
+"Nothing's wrong. I always cry when I'm given things."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Let me see your tongue. Then you can sit.",
+"I've got blankets to spare. Who needs one?",
+"No fever, good appetite. That's me, I mean."
+],
+"Everyday remark | Now and then, in the fort": [
+"They ask for me when it hurts. Fancy that.",
+"Wounds close better with some pudding in you."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Good. I'll air the beds and get settled.",
+"Nobody sat with me when I was ill. I'll sit.",
+"Will I have my own kettle? Oh, good."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go. Don't give my bed away, will you?",
+"A walk's good for you. So's dinner at the end.",
+"Goose fat on the chest, and out I go."
+],
+"Given a relic | They get it to wear or use": [
+"I'll make room among my jars for it.",
+"I'll sleep well with this near me. Thank you."
+]
+}
+},
+"Alchemy": {
+"man": {
+"You look in on them | On their own page": [
+"Oh, it's you. I was just feeling lucky.",
+"Does your chest feel tight? I've a warm rub for that.",
+"No cough today. It's the dry air in here."
+],
+"Everyday remark | Now and then, in the fort": [
+"A warm flask under the blanket. That's my feet happy.",
+"I mixed in a ditch, before. Rain got in everything."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do I get the spot near the fire?",
+"I'll do it slowly and properly. I like slow work.",
+"May I sit in the leftover warm water, after?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me cork everything first. Then I'm yours.",
+"Will we sleep indoors, do you think?",
+"Please, nobody tidy my flasks. I'll want them after."
+],
+"Given a relic | They get it to wear or use": [
+"It can sit where I'll see it, falling asleep.",
+"For my cell? But it's cosy enough already!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Come in, come in. Mind the powders, they stain.",
+"Do your hands crack in winter? I make a salve.",
+"I've no complaints. Four walls and my own flasks."
+],
+"Everyday remark | Now and then, in the fort": [
+"I used to boil bark for coughs. Here there's honey.",
+"Rotten eggs, that smell. I'm quite at home in it."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Bubbling pots all day? I'll be snug as a cat.",
+"Will there be lavender? I do like lavender.",
+"Hot water for everybody. I went years without."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Don't give my cell away, will you?",
+"Flasks, bandages, a bit of bread. I'm ready.",
+"Will I miss soap day? I do love soap day."
+],
+"Given a relic | They get it to wear or use": [
+"I only had a cracked cup. And now this!",
+"This can live by my straw, away from the fumes."
+]
+}
+},
+"Survival": {
+"man": {
+"You look in on them | On their own page": [
+"I don't sleep with one eye open any more.",
+"Did you eat today? I always notice who hasn't.",
+"Rest your feet. You're always out and about."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nettle tea, then an early night.",
+"My last bed was a hollow tree. Beetles and all."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"May I keep a rabbit skin for my feet?",
+"Don't send anybody looking. I always come back.",
+"Work, and a hot meal after? Yes, please."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll bring snares. Nobody should go hungry out there.",
+"Is it far? I've grown fond of a roof.",
+"I'll mark the way back, every bit of it."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody will pinch it while I'm asleep, will they?",
+"I'll sleep beside it tonight, like a campfire."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Sit a bit. I only had crows to talk to.",
+"You needn't check the door. I'm stopping here.",
+"My toes don't ache any more. That's your roof."
+],
+"Everyday remark | Now and then, in the fort": [
+"I like hearing rain and not being in it.",
+"One bad winter I chewed my own snare cord."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Out in the morning, home by dark. That suits me.",
+"Can I try the marshy side? Ducks like it there.",
+"So I catch it and somebody else cooks it? Perfect."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I know cold ground. I like my straw better.",
+"You'll want a fire in the wet. I'm good at those.",
+"All that sky again. You'll have me back, won't you?"
+],
+"Given a relic | They get it to wear or use": [
+"What's it for? I only know snares and kettles.",
+"Out there you carry what you need. This is just lovely."
+]
+}
+},
+"Melee: Two-handed heavy": {
+"man": {
+"You look in on them | On their own page": [
+"Was I snoring? I sleep deep after all that swinging.",
+"I'm not in anybody's way here, am I?",
+"My back's fine. It likes a dry floor."
+],
+"Everyday remark | Now and then, in the fort": [
+"I got a second bowl today. I never even asked.",
+"I've pulled a plough myself. This weapon's no trouble."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Are you coming with me? I'd like that.",
+"Keep my bowl for me. It's the chipped one.",
+"Right you are. I'll sleep well after this."
+],
+"Given a relic | They get it to wear or use": [
+"I'll go easy with it. I can be gentle.",
+"Where will I put it? I've never had to wonder."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"They feed me properly here. I swing harder for it.",
+"Oh, sit, sit! There's room on the straw for two.",
+"Did you want something heavy shifted? I don't mind."
+],
+"Everyday remark | Now and then, in the fort": [
+"Years ago I was too hungry to lift a hammer.",
+"I hum when I swing. Nobody's asked me to stop."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Fine by me. Could somebody save me some stew?",
+"I used to fight for scraps. This is much better.",
+"My weapon's heavy. I'd better have seconds at breakfast."
+],
+"Given a relic | They get it to wear or use": [
+"Mine? I've got bread, a bed and now this!",
+"My arms have gone all weak. Is it truly mine?"
+]
+}
+},
+"Melee: Two-handed graceful": {
+"man": {
+"You look in on them | On their own page": [
+"My feet are warm. That's half of good footwork.",
+"I nodded off over my stretches. It's so peaceful here.",
+"Are your shoulders stiff? I know a good slow stretch."
+],
+"Everyday remark | Now and then, in the fort": [
+"I like to turn in time with the rain.",
+"I learned my steps on ice. Floors are a treat."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I won't get hurt. I like it here too much.",
+"Is there dancing where we're going? I'd watch a bit.",
+"Just say where. I'll be back for my nap."
+],
+"Given a relic | They get it to wear or use": [
+"Something to look at before I drop off!",
+"Are you sure? I'd be happy just dusting it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"My knees don't crack now. It's the dry floor.",
+"Is it about my footwork? I've been working on it.",
+"I'm well, thank you. Fed, rested, short of nothing."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody clapped at my turns today. I hid my face.",
+"A few slow turns, then bread and a lie down."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'd sooner stay in, but I'll fight well for you.",
+"Is it muddy there? I can't turn nicely in mud.",
+"Keep my practice spot for me. It gets the sun."
+],
+"Given a relic | They get it to wear or use": [
+"I danced for crusts in the market. Never for this.",
+"It'll make my corner feel like a proper room."
+]
+}
+},
+"Melee: Polearm": {
+"man": {
+"You look in on them | On their own page": [
+"All quiet here. I like it quiet.",
+"You needn't knock. I'm always glad of you.",
+"The guard wished me goodnight by name. Imagine!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Spear oiled, boots off, feet up. That's my evening.",
+"A spear point's very good for toasting cheese."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll take my spear and my thick socks.",
+"Wake me early. I'll be ready.",
+"Is it a short one? I'd like my own corner tonight."
+],
+"Given a relic | They get it to wear or use": [
+"Can I really sleep in the same room as this?",
+"I'd a spear and a blanket. I thought that was plenty."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Don't worry about me. I've a blanket and a full belly.",
+"I stood watch alone for years. Visitors are a treat.",
+"Do you need a guard? I could stand by your door."
+],
+"Everyday remark | Now and then, in the fort": [
+"We drill shoulder to shoulder here. I like that.",
+"My spear was my tent pole, in the cold years."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes, of course. Will my blanket still be here?",
+"Let's be quick about it. I like my evenings here.",
+"I've a long reach. I won't come to any harm."
+],
+"Given a relic | They get it to wear or use": [
+"Who had it, I wonder? I hope they were happy.",
+"I've guarded things like this. Nobody gave me one."
+]
+}
+},
+"Melee: Weapon and shield": {
+"man": {
+"You look in on them | On their own page": [
+"Nobody ever looked in on me, where I came from.",
+"Stay a little. I like the company.",
+"My shield arm's well rested, if you need it."
+],
+"Everyday remark | Now and then, in the fort": [
+"There's always somebody beside me in a shield line. I like that.",
+"I'll grease my shield strap, then have a nap."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Right you are. I'll get my shield.",
+"You'll save my place here, won't you?",
+"I'll bring the shield. Can we have a fire at night?"
+],
+"Given a relic | They get it to wear or use": [
+"For me? I never owned a thing out there.",
+"This can live in my corner, where I can see it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Hello! Is it work, or just a chat?",
+"I've no complaints. There's barley in the soup now.",
+"Knock on my shield sometime. It's a lovely sound."
+],
+"Everyday remark | Now and then, in the fort": [
+"I hope it's dumplings. I block well on dumplings.",
+"Beginners can hit my shield. I don't mind."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it a long road? I'll pad my shield strap.",
+"I'll go. Could the cook keep the crusts for me?",
+"Out there again? Well, you know best."
+],
+"Given a relic | They get it to wear or use": [
+"My shield was all I had, once. And now this!",
+"Do I bow? I don't know how you take a treasure."
+]
+}
+},
+"Melee: Dual wield": {
+"man": {
+"You look in on them | On their own page": [
+"You visit me more than anybody ever did.",
+"Hello, you. I'm very comfortable, thank you.",
+"Want something carried? I've two good arms and a full belly."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'll practise my left until the porridge is ready.",
+"They tease me that I eat two handed too."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it far? I do like my own bed.",
+"Could I have some porridge first? I'll swing harder.",
+"I'll fight well. I've got somewhere nice to come back to."
+],
+"Given a relic | They get it to wear or use": [
+"Look at that. My cell's getting ever so homely.",
+"My weapons can shift over. This gets the best spot."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"No more chilblains! I can feel all ten fingers.",
+"Is it about work? I'm happy either way.",
+"I'm very settled, thank you. Even my hands are quiet."
+],
+"Everyday remark | Now and then, in the fort": [
+"My short blade cuts bread beautifully. Anybody want a slice?",
+"Oiling two blades takes all evening. I love those evenings."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will we pass a bakery? I only want to smell it.",
+"Tell the cook I'll be hungry when I'm back.",
+"Put me by whoever's nervous. I've two good hands."
+],
+"Given a relic | They get it to wear or use": [
+"I'll need a shelf. Imagine, me with a shelf!",
+"Can it sleep by me, next to my weapons?"
+]
+}
+},
+"Melee: Single weapon": {
+"man": {
+"You look in on them | On their own page": [
+"Oh, it's you. Good. I'm very cosy here.",
+"I practise in my cell. There's just room to lunge.",
+"Did you know they gave me fresh straw? Lovely stuff."
+],
+"Everyday remark | Now and then, in the fort": [
+"My cell's just long enough to practise a lunge.",
+"All I had to fight with was a stick, back then."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One good weapon and dry socks. That'll do me.",
+"Will somebody air my blanket while I'm gone?",
+"I'll go. Leave me a bowl of something hot, please."
+],
+"Given a relic | They get it to wear or use": [
+"Are you sure? I've already got everything I need.",
+"I'll dust it every morning, when I've practised my lunges."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You've caught me happy. I mostly am, here.",
+"Are you eating enough? You do rush about.",
+"I've had plenty of bread today, thank you."
+],
+"Everyday remark | Now and then, in the fort": [
+"They say I hum when I practise. Do I?",
+"One weapon to clean, then my feet go up."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Oh, lovely. Can I carry the bread bag?",
+"I'll miss my pillow. I'll fight quickly.",
+"My good arm's had plenty of sleep. I'll go."
+],
+"Given a relic | They get it to wear or use": [
+"Does it need oil? I've some for my weapon.",
+"I had a wooden spoon once. I thought that was riches."
+]
+}
+},
+"Melee: Unarmed": {
+"man": {
+"You look in on them | On their own page": [
+"Is your shoulder stiff? I can loosen it for you.",
+"Look how nicely my knuckles have healed here.",
+"I've punched the straw into shape. Try it, it's lovely."
+],
+"Everyday remark | Now and then, in the fort": [
+"Goose fat on the knuckles, then under my blanket.",
+"Here, men say good morning instead of swinging at me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll wrestle anybody you like. Then home, please.",
+"Is it cold there? My knuckles split in the cold.",
+"All right. Don't give my cell to anybody."
+],
+"Given a relic | They get it to wear or use": [
+"I've never been given a thing like this.",
+"Would you put it down for me? I grip too hard."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I hardly make a fist these days. It's so peaceful.",
+"I've everything I want. Well, maybe a second pillow.",
+"May I wrestle the cook tonight? The winner gets seconds."
+],
+"Everyday remark | Now and then, in the fort": [
+"I fought for crusts once. Here they just hand me bread.",
+"The cook lets me punch the dough. It's lovely and soft."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do you want them alive? I can just hold them.",
+"I always walked hungry before. Can we take cheese?",
+"Good, my legs want a stretch. I'll kick nicely."
+],
+"Given a relic | They get it to wear or use": [
+"Isn't it too fine for these hands?",
+"I've fought people for less. You just gave it to me."
+]
+}
+},
+"Melee: Natural weapons": {
+"man": {
+"You look in on them | On their own page": [
+"People used to chase me off. You come and visit.",
+"Have you come to scratch my back?",
+"Nobody's scared of me here. It's so nice."
+],
+"Everyday remark | Now and then, in the fort": [
+"I used to hunt my own dinner. I mostly missed.",
+"Nobody has to find me a weapon. Just porridge."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll be fierce out there, and quiet when I'm home.",
+"I don't need a weapon. Could I have a pie?",
+"I can come back here when it's done, can't I?"
+],
+"Given a relic | They get it to wear or use": [
+"You gave me a roof already. Now this?",
+"I'll wrap it in my blanket, so I don't scratch it."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Listen to my belly. Not one growl!",
+"I've been good. I haven't scratched a thing.",
+"Pat my head, if you like. I don't mind."
+],
+"Everyday remark | Now and then, in the fort": [
+"I caught a rat, and the cook gave me bacon.",
+"I don't growl over my plate now. Nobody takes it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I eat what I catch, or is there stew?",
+"I know the wild. I'll find us somewhere dry.",
+"Whistle when it's time to come in. I'll hear."
+],
+"Given a relic | They get it to wear or use": [
+"May I sniff it? Ooh, it's ever so old.",
+"I had a nest once. There was nothing like this in it."
+]
+}
+},
+"Melee: Beast form": {
+"man": {
+"You look in on them | On their own page": [
+"Is it the beast you want, master, or just me?",
+"I can change back here and nobody runs.",
+"Did I growl last night? Nobody's complained."
+],
+"Everyday remark | Now and then, in the fort": [
+"I used to change back in cold ditches. Now I've a bed.",
+"The beast hates thunder. It's better with a roof on."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Right you are, master. The beast's well rested.",
+"Will there be supper, or does the beast hunt?",
+"Do you want me gentle, or the other way?"
+],
+"Given a relic | They get it to wear or use": [
+"I've torn everything I ever owned. I'll be careful with this.",
+"I could growl, I'm so happy. It's a nice growl."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You don't bring torches when you visit. My village did.",
+"I've got everything, truly. Even the beast has stopped begging.",
+"I can smell what's for supper already. Shall I tell?"
+],
+"Everyday remark | Now and then, in the fort": [
+"The beast hunted all winter. Here somebody just brings a bowl.",
+"Fur's nice, but I'd sooner have my corner."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Don't worry if the beast runs. It always comes back here.",
+"You want the beast along? It'll follow you anywhere.",
+"I'm to go? Keep my straw for me."
+],
+"Given a relic | They get it to wear or use": [
+"So old! I'll put it where the beast can't chew.",
+"This goes where I curl up."
+]
+}
+},
+"Melee: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"I'm well fed, and there's nobody to clobber.",
+"Everybody stares at my weapon. You just say hello.",
+"I gave my weapon a polish earlier. Doesn't it look homely?"
+],
+"Everyday remark | Now and then, in the fort": [
+"The new ones stare at my weapon. I just wave.",
+"I fought over scraps with this thing. Now supper just comes."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Put me up close. That's where my weapon works.",
+"Is it cold there? Swinging my weapon soon sorts that.",
+"Say when, master. I'd like to be back for pudding."
+],
+"Given a relic | They get it to wear or use": [
+"A real treasure? I've only ever picked up junk.",
+"Which end do I hold? I never know with proper things."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You could've sold me for a proper swordswoman. Glad you didn't.",
+"A whole corner, just for me and my funny weapon!",
+"Sit with me a bit. I'll shove my weapon over."
+],
+"Everyday remark | Now and then, in the fort": [
+"Found my weapon on a rubbish heap. Look at us now.",
+"Weapon's wiped. Now a nap."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me and my silly weapon? Oh, we'd like that.",
+"Point, and I'll clobber it. Then back to my straw.",
+"If they ask, say I'm yours. My weapon confuses people."
+],
+"Given a relic | They get it to wear or use": [
+"You gave me this, and I fight with any old rubbish!",
+"This gets the driest spot in my cell."
+]
+}
+},
+"Ranged: Bow": {
+"man": {
+"You look in on them | On their own page": [
+"Do you need more arrows? I like making them here.",
+"Come in, come in. Just don't sit on the arrows.",
+"My bow shoulder's stopped aching. It's the regular meals."
+],
+"Everyday remark | Now and then, in the fort": [
+"I used to shoot with numb fingers. Here there's a fire.",
+"I practised till my belly rumbled. Is it supper yet?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Thick socks, then. Cold feet spoil my aim.",
+"I'll shoot straight, master. I want to come home here.",
+"Is it wet out? I'll keep my bowstring under my hat."
+],
+"Given a relic | They get it to wear or use": [
+"I'd have swapped this for firewood, back then. Not now.",
+"I only ever got given arrows. This is so fine!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Nobody looked in on me when I lived off rabbits.",
+"I'm comfy, thank you. Even my bow's got its own peg.",
+"Supper just comes, here. I don't have to shoot it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Windy nights, I missed my dinner. Here it comes regardless.",
+"A new bowstring and a full belly. That's plenty."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Put me up a tree. I'll be no trouble.",
+"Can I bring my bow and something to nibble?",
+"I'll shoot quick, then. My straw's waiting."
+],
+"Given a relic | They get it to wear or use": [
+"Now I've two good things, this and my bow.",
+"Somebody kept this safe for ages. I'll do the same."
+]
+}
+},
+"Ranged: Crossbow": {
+"man": {
+"You look in on them | On their own page": [
+"My back's better, master. No more winding crossbows in the snow.",
+"My old captain only ever shouted at me to load.",
+"Hello, master. Me and the crossbow are nice and settled."
+],
+"Everyday remark | Now and then, in the fort": [
+"I can wind my crossbow and smell supper from here.",
+"I stood winter watch with a crossbow, all alone. Never again."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is there rain coming? I'll wrap the crossbow up snug.",
+"Point me at one big one. I only like winding once.",
+"I'd so hoped for dumplings tonight. Never mind, I'll go."
+],
+"Given a relic | They get it to wear or use": [
+"I'll sit down with it. I don't like to rush.",
+"It's worth more than me and my crossbow together, master."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Fed and oiled, the crossbow and me. No complaints.",
+"Lovely and quiet, isn't it? I've nothing to shoot at.",
+"Are you hungry? I've a crust put by."
+],
+"Everyday remark | Now and then, in the fort": [
+"Winding that crossbow gives me such an appetite.",
+"Kept some dripping back for my crossbow. Then I ate it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Are there hills? This crossbow and I prefer a flat road.",
+"Outside? Oh. Well, my cell will still be there.",
+"Let me grease the crossbow first."
+],
+"Given a relic | They get it to wear or use": [
+"I'll wipe it every evening, same as my crossbow.",
+"Nobody gave me anything but bolts to carry. Thank you."
+]
+}
+},
+"Ranged: Throwing": {
+"man": {
+"You look in on them | On their own page": [
+"Is it about the marks on the wall? I'll stop.",
+"My aim's come back, master. Eating regular does that.",
+"My throwing arm's rested, and so's the rest of me."
+],
+"Everyday remark | Now and then, in the fort": [
+"I throw a bit, sit a bit, throw a bit more.",
+"I used to throw at my dinner. It mostly got away."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Could the cook save me a plate? Throwing's hungry work.",
+"Let me do ten throws at the post, then I'll go.",
+"I'll throw well for you. You've fed me well."
+],
+"Given a relic | They get it to wear or use": [
+"People threw me scraps, before. You've given me this.",
+"I'm ever so careful with things I don't throw."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I threw for coins in the rain. This is much nicer.",
+"Did my thumping bother you? I'll throw at something softer.",
+"No grumbles. Good straw, good target."
+],
+"Everyday remark | Now and then, in the fort": [
+"Thunk, thunk, then dinner. That's a good day.",
+"I missed, and I still got fed. Imagine that."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Don't give my straw away while I'm off throwing.",
+"Will there be somewhere dry to sit, between throws?",
+"Out we go, then. I'll fetch everything I throw."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody pinches things from my cell. It'll be safe with me.",
+"I throw everything. Not this. This stays by me."
+]
+}
+},
+"Ranged: Firearm": {
+"man": {
+"You look in on them | On their own page": [
+"I'm still touched you trust me with a gun.",
+"Do you mind the noise? I could practise further off.",
+"I'm half deaf, but I always hear the supper bell."
+],
+"Everyday remark | Now and then, in the fort": [
+"Soot up my nose again. There's warm water, though.",
+"I dozed off counting lead balls. Lovely."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll shoot from far back, then home to bed.",
+"The gun's heavy, but I've had porridge. I'll manage.",
+"One loud bang and they might just run. I hope so."
+],
+"Given a relic | They get it to wear or use": [
+"I get to keep this? I only shoot things!",
+"I'll polish it with my softest gun rag, every evening."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Nobody dropped in on me before. Stay a bit.",
+"Mind the powder, master. Sit this side, it's softer.",
+"I still smell of smoke. I find it cosy, don't you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I used to shoot my own dinner. Now somebody cooks it!",
+"They save me old rags for the gun. So kind."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me fetch my powder horn. I'm happy to go.",
+"Is it damp there? Powder hates damp, and so do I.",
+"Will they mind a loud gun?"
+],
+"Given a relic | They get it to wear or use": [
+"I owned a gun and one spoon. Now this!",
+"Can I show the others? They'll be pleased for me."
+]
+}
+},
+"Ranged: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"I'm comfy. My funny weapon's comfy too.",
+"Did my practising bother anyone? I'd hate that.",
+"I've put up a bucket to aim at. Want a go?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I made my weapon one hungry winter. It still hits.",
+"My aim's steadier now I eat every day."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me fetch my funny old weapon.",
+"I'll stay well back and hit whoever you say.",
+"Keep my spot by the fire. I'll be back."
+],
+"Given a relic | They get it to wear or use": [
+"It's a bit peculiar. I love it already.",
+"Nobody gave me presents where I lived. Can I hold it?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"They call me strange here, but they save me a seat.",
+"Could you spare some string? My weapon's coming loose.",
+"I had two dumplings yesterday. Two! I'm still thinking about them."
+],
+"Everyday remark | Now and then, in the fort": [
+"I learned to aim on rats. I was that hungry.",
+"I hit the bucket nine times. Such a nice day."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go. Will you tell the others I'm coming back?",
+"My odd weapon could do with an outing. So could I.",
+"I'll practise on the way. I'd hate to disappoint you."
+],
+"Given a relic | They get it to wear or use": [
+"Once I'd have swapped this for a turnip. Not now.",
+"What does it do? People ask me that, too."
+]
+}
+},
+"Magic: Fire": {
+"man": {
+"You look in on them | On their own page": [
+"I haven't singed a thing today. I'm so happy here.",
+"I always had fire. I never had company round it.",
+"Has your bath gone tepid? I'll see to it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody's soup went tepid, so I held the bowl.",
+"They all shuffle nearer to me at night. I like that."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell me what to burn, then we'll go home.",
+"Is it raining there? My fire hates rain.",
+"Leave the hearth for me. I'll light it when I'm back."
+],
+"Given a relic | They get it to wear or use": [
+"I burned all I owned one winter. I'll never burn this.",
+"It's cosy in my cell already, and now this too!"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I've been careful with my sparks. Nobody's had to shout.",
+"I like lighting the oven for the cook. We chat.",
+"Somebody called me handy yesterday. Me, with my sparks!"
+],
+"Everyday remark | Now and then, in the fort": [
+"I toasted everybody's cheese. I got the crispy bits.",
+"Embers are lovely. I could watch them all evening."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm rested and I'm fed. My fire's good and strong.",
+"Stand behind me when I start. It gets hot.",
+"If anybody's shivering there, I can help with that too."
+],
+"Given a relic | They get it to wear or use": [
+"Such a treasure, and I get to live with it!",
+"I'll keep it at the far end, away from my sparks."
+]
+}
+},
+"Magic: Frost": {
+"man": {
+"You look in on them | On their own page": [
+"I'm cosy. A little frost on the blanket, that's all.",
+"I froze alone for years. Here somebody says good morning.",
+"Did the butter keep? I iced it for you."
+],
+"Everyday remark | Now and then, in the fort": [
+"My tea's iced over. I'll still drink it.",
+"I iced somebody's sore ankle, and they dozed off smiling."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll ice the ground. They won't get near us.",
+"Keep my soup warm. I'll do the freezing.",
+"Just show me who to freeze, and I'll do it."
+],
+"Given a relic | They get it to wear or use": [
+"All I brought here was cold feet. Now I've got this!",
+"I'll keep it away from the frosty end of my cell."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I'm very well, thank you. Even my toes have thawed.",
+"How nice, a visit! I'll try not to chill you.",
+"Has anybody got a fever? I'll gladly sit with them."
+],
+"Everyday remark | Now and then, in the fort": [
+"They let me sit nearest the stove. They know why.",
+"Somebody called my frost pretty. I've been smiling all day."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Snow's no bother. I've got a stove to come home to.",
+"I'll frost them quickly. Then can I have something hot?",
+"I've got thick socks now. I'll go anywhere."
+],
+"Given a relic | They get it to wear or use": [
+"Will frost crack it? I'd be so upset.",
+"I'll put my mittens on before I hold it."
+]
+}
+},
+"Magic: Lightning": {
+"man": {
+"You look in on them | On their own page": [
+"I met every storm outdoors. Now I've got a roof.",
+"I made the spoons jump at supper yesterday. Everybody laughed.",
+"It's good of you to come. People mind the sparks."
+],
+"Everyday remark | Now and then, in the fort": [
+"I love thunder when I'm tucked up indoors.",
+"They ask me if it'll rain. They think I know!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"You want my lightning? Oh, my fingers are fizzing.",
+"Will it be wet there? I worry about sparks and puddles.",
+"I'll strike whoever you point at. Just point clearly."
+],
+"Given a relic | They get it to wear or use": [
+"It gave me a tingle. I think it likes me.",
+"I sheltered from storms with nothing. Now I own this?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Did my crackling wake anybody? I was having a nice dream.",
+"Nothing's wrong, I promise. I'm fed and I'm dry.",
+"Sit down, do. I only spark when I'm startled."
+],
+"Everyday remark | Now and then, in the fort": [
+"Farmers chased me off for my sparks. Nobody does that here.",
+"My spoon sparked again. The porridge was still good."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've saved up a good big spark for this.",
+"One proper strike, then I'll want a lie down.",
+"Are there trees? I'd hate to hit a nice one."
+],
+"Given a relic | They get it to wear or use": [
+"Can it stay where I'll see it every morning?",
+"May I tell everybody at supper? I'm so proud."
+]
+}
+},
+"Magic: Dark": {
+"man": {
+"You look in on them | On their own page": [
+"Did you sleep? I can darken your window for you.",
+"My curses have gone drowsy. It's all this good soup.",
+"My corner's the darkest in the fort. I love it."
+],
+"Everyday remark | Now and then, in the fort": [
+"My shadow's always first to bed.",
+"Folk used to run from my shadows. Here they pass me bread."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Can I take my blanket? Cursing's cold work.",
+"My shadows will miss their corner. So will I.",
+"Bread and cheese, please. Curses leave a nasty taste."
+],
+"Given a relic | They get it to wear or use": [
+"It likes the dark, I think. We'll get on.",
+"Are you sure? People used to hide things from me."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Come in, mind the dark. It's only me.",
+"I can't think of anybody to curse. Isn't that nice?",
+"Could I have a candle end? The shadows play with it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I've made my corner a bit darker. So restful.",
+"My shadows don't shiver any more, not since we came here."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll get my shadows up.",
+"You'll want me back here when it's done, won't you?",
+"Walking in the dark doesn't bother me. I've a bed waiting."
+],
+"Given a relic | They get it to wear or use": [
+"It can have the darkest, safest spot by my bed.",
+"You'd give this to me? I'll put no curses near it."
+]
+}
+},
+"Magic: Elemental": {
+"man": {
+"You look in on them | On their own page": [
+"Feel the wall. I've coaxed the stones warm.",
+"Is it blowing out there? I never notice now.",
+"Thunder couldn't shift me from here."
+],
+"Everyday remark | Now and then, in the fort": [
+"Slept right through the thunder. Me, of all people!",
+"I'd a snowdrift for a pillow one winter. Straw's better."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it sleeping out? I'll warm the ground first.",
+"Could someone air my straw? I'll see to the lightning.",
+"A bit of thunder, then back for a nap."
+],
+"Given a relic | They get it to wear or use": [
+"For me? The wind only ever took things off me.",
+"No lightning near my bed now. Not with this there."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I'm fine, truly. The frost can't find me here.",
+"Any draughts in your room? I'll have a word with the wind.",
+"I begged the rain to stop, once. Here I just listen."
+],
+"Everyday remark | Now and then, in the fort": [
+"I do love rain when there's a roof.",
+"The ice listens better now I'm eating properly."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The fire's willing today. So am I.",
+"You won't give my cell to somebody else, will you?",
+"Shall I bring the frost? It nips my fingers, but I'll manage."
+],
+"Given a relic | They get it to wear or use": [
+"Stay back from this, fire. It's mine.",
+"May I have it by my bed? I'll let no damp in."
+]
+}
+},
+"Magic: Blood": {
+"man": {
+"You look in on them | On their own page": [
+"It only itches. That's a cut mending.",
+"Are you eating enough? I notice blood, that's all.",
+"I've a clean bandage and a blanket. I'm well set up."
+],
+"Everyday remark | Now and then, in the fort": [
+"Liver tonight, I hope. It puts the blood back.",
+"They let me lie down after a spell. Imagine that!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Could I have extra bread first? For the blood.",
+"Will somebody be there to tie my bandage?",
+"Yes, all right. My arm's had a good long rest."
+],
+"Given a relic | They get it to wear or use": [
+"I never owned much but my little knife. Now look!",
+"Oh, it's too good for these cut hands."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"It's only a scratch. I'm well fed, it'll close.",
+"Come and sit. I'm not cutting anything.",
+"Don't you worry. I've plenty of blood these days."
+],
+"Everyday remark | Now and then, in the fort": [
+"My left thumb gets a rest today.",
+"One good dinner and my blood's back by morning."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Could I have liver tonight? It sets me up for travelling.",
+"I'll go. Just let me sit down between spells.",
+"It's only a little cut, master. Don't fret while I'm gone."
+],
+"Given a relic | They get it to wear or use": [
+"For my cell? It'll look so grand in there!",
+"Hold it for me? I don't want to bleed on it."
+]
+}
+},
+"Magic: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"Did my practising wake you? I can do it softer.",
+"They call my magic daft, then budge up for me.",
+"I've a new spell. You get to see it first."
+],
+"Everyday remark | Now and then, in the fort": [
+"I learnt my magic to get through the cold nights.",
+"I've a spell for nodding off. Never need it here."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll fetch my spell things. Don't let my soup go.",
+"Do they know how odd my magic is?",
+"I'll go. I've slept well, and the magic likes that."
+],
+"Given a relic | They get it to wear or use": [
+"Let me find it a nice spot. I've all evening.",
+"I did my magic for crusts once. Nobody gave me treasure."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Nobody chases me off for practising here.",
+"Come and watch, if you like. There's room beside me.",
+"You don't mind my funny magic, do you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"My strange spells come easier on a full belly.",
+"I did my magic in doorways before. Now I've a corner!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Me, with my funny magic? All right, then.",
+"I'll do my spell, then it's straight back to bed.",
+"Would you tell them my magic works? People do wonder."
+],
+"Given a relic | They get it to wear or use": [
+"It's a bit strange, like my magic. It'll fit in here.",
+"People laugh at my odd magic. You bring me this."
+]
+}
+},
+"Spirit: Fae": {
+"man": {
+"You look in on them | On their own page": [
+"They've been fluffing my straw again. It's ever so comfy.",
+"Talk softly. The fairies have only just dropped off.",
+"I share my pudding with the fairies. They only take half."
+],
+"Everyday remark | Now and then, in the fort": [
+"A fairy tucked my blanket in last night. I felt it.",
+"The moody one sang today. It must be the warm."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll have every fairy back in bed after, I promise.",
+"They'll want a present for this. May I take some sugar?",
+"The fairies can ride under my blanket. It's cold out."
+],
+"Given a relic | They get it to wear or use": [
+"The fairies never brought me anything this good.",
+"I've a dry spot by my straw for this."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Got anything shiny? They always ask when you visit.",
+"There's a fairy living in my shoe. I don't mind.",
+"It's never lonely here, with you lot and the fairies."
+],
+"Everyday remark | Now and then, in the fort": [
+"No fairy would stay with me in the hungry years.",
+"Even the fairies have picked out beds here."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go. Leave my corner just as it is, please.",
+"Will there be flowers there? The fairies settle quicker with flowers.",
+"A day out! I'll save my crusts for the fairies."
+],
+"Given a relic | They get it to wear or use": [
+"I'll let the fairies look at it. Only look.",
+"I gave the fairies all my buttons. Now I've got this."
+]
+}
+},
+"Spirit: Holy": {
+"man": {
+"You look in on them | On their own page": [
+"Are you resting enough? I could pray about it.",
+"I was just praying for another year here.",
+"Have you eaten? I pray easier when you have."
+],
+"Everyday remark | Now and then, in the fort": [
+"The holy light comes even down here. Good of it.",
+"My knees like this floor better than the temple's."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be a campfire to pray by?",
+"Save my bowl. The light and I won't dawdle.",
+"Just tell me who needs the light out there."
+],
+"Given a relic | They get it to wear or use": [
+"I only had my prayers. Now there's this.",
+"Is it blessed? I'd gladly see to that."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"If it's about moving me, I'd like to stay.",
+"Shall I call a little light for you? It's soothing.",
+"I prayed you'd sleep well. Did you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I pray lying down now. The light doesn't object.",
+"I used to pray for a dry bed. That's done."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"How many nights away? I sleep best here.",
+"I'll pray for whoever needs it, then straight home.",
+"Can I bring my blanket? I kneel on it."
+],
+"Given a relic | They get it to wear or use": [
+"Let me see it in holy light. Oh, how lovely.",
+"My hands are shaking. Let me say a prayer."
+]
+}
+},
+"Spirit: Nature": {
+"man": {
+"You look in on them | On their own page": [
+"I wintered in a hollow tree. This is much better.",
+"Shall I ask a bird spirit to sing for you?",
+"No complaints from me. The trees hear only good things."
+],
+"Everyday remark | Now and then, in the fort": [
+"A moth spirit shares my bed. Takes no room.",
+"I told the old elm I'm eating every day now."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Out among the trees again. Only visiting, mind.",
+"Don't give my bed away. The fox spirits know the road.",
+"Yes, I'll go. I'll wake the spirits."
+],
+"Given a relic | They get it to wear or use": [
+"The woods only gave me acorns. Thank you.",
+"It can live by my bed, with my river stones."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You needn't check on me. I'm not going anywhere.",
+"The tree spirits asked if I'm homesick. I said no.",
+"Sleeping badly? I can ask the willow spirit to help."
+],
+"Everyday remark | Now and then, in the fort": [
+"A sparrow spirit wants my crusts. We go halves.",
+"Wild spirits never stay in. I can't think why."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will it be outdoors? I've got used to a roof.",
+"I'll ask the trees to see me home early.",
+"The river spirits will come along. I shan't be lonely."
+],
+"Given a relic | They get it to wear or use": [
+"Some old spirit's dozing in this. I'll let it sleep.",
+"I'll ask the mouse spirits not to nibble it."
+]
+}
+},
+"Spirit: Faith": {
+"man": {
+"You look in on them | On their own page": [
+"My gods like it here. They've stopped grumbling.",
+"You came! I was praying you'd look in.",
+"Don't be cross. I gave the gods some soup."
+],
+"Everyday remark | Now and then, in the fort": [
+"The gods get a spoonful of my dinner. I've plenty.",
+"My village prayed for full bellies. I got mine here."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will it be cold? I'll pray to the hearth god.",
+"Don't let my straw get damp while I'm out praying.",
+"If it goes badly, I'll shout for my gods."
+],
+"Given a relic | They get it to wear or use": [
+"I'll lay my hand on it when I pray.",
+"Will you hold it with me while I bless it?"
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"I'd have prayed to come here, if I'd known.",
+"My gods and I were counting our comforts.",
+"Did you want a blessing, or just a sit down?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Our winter prayer's all begging. I only say the thanks now.",
+"I thanked the sleep god again. Lovely night."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do I get supper before I go?",
+"I'll hum the old hymns on the road. They're warming.",
+"The gods and I have somewhere to come back to."
+],
+"Given a relic | They get it to wear or use": [
+"Does it stay in my cell? With me?",
+"I'll say the old prayers beside it, all tucked in."
+]
+}
+},
+"Spirit: Draconic": {
+"man": {
+"You look in on them | On their own page": [
+"I'm as comfy as a dragon on its gold.",
+"Nobody used to look in on me. Only the dragons.",
+"Sit close. Dragon fire's good for sore feet."
+],
+"Everyday remark | Now and then, in the fort": [
+"I was half frozen when the dragons found me.",
+"I breathe slowly, like a dragon does. Then I drop off."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Is it far? The dragons don't mind. My feet might.",
+"I'd sooner be in my straw, but the dragons are willing.",
+"The dragons will see me there and back, master. Don't worry."
+],
+"Given a relic | They get it to wear or use": [
+"I'll lie in bed and tell the dragons about it.",
+"Can it stay by me tonight? I'll sleep even better."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"The dragons grumble in the mornings. I don't.",
+"I've been humming to the dragons. They like it low.",
+"No, I don't need a thing. Nor do the dragons."
+],
+"Everyday remark | Now and then, in the fort": [
+"My cell's a proper little dragon's cave. I love it.",
+"My dragons growl when I skip breakfast. They mean well."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm well rested. The dragons can be loud.",
+"The dragons will stay close to me. I shan't be lonely.",
+"Me and the dragons? Lovely. I'll get my blanket."
+],
+"Given a relic | They get it to wear or use": [
+"It's older than my bed, my bowl, everything I've got.",
+"The dragons had heaps of gold. I've got this. I'm happy."
+]
+}
+},
+"Spirit: Animal companion": {
+"man": {
+"You look in on them | On their own page": [
+"Have you come to sit with us? Please do.",
+"Anything you need from the two of us?",
+"My friend here knows your step. So do I."
+],
+"Everyday remark | Now and then, in the fort": [
+"My friend here's getting fat. I'm so pleased.",
+"My friend here steals the warm spot whenever I get up."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Come on, friend. We've been told to go.",
+"We'll fight hard, then we'll want our dinner.",
+"We've slept in ditches, us two. We'll manage a job."
+],
+"Given a relic | They get it to wear or use": [
+"All I had was my friend here. Now this too.",
+"Careful, friend. This is ours now."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"You'd never house us apart, would you?",
+"We're settled here, the two of us. Truly.",
+"Has my friend here upset anybody? We're so happy here."
+],
+"Everyday remark | Now and then, in the fort": [
+"People ask why we don't run off. Run off where?",
+"My friend here knows every supper noise."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Point us at it. Then we'll come straight home.",
+"Will somebody save supper for two?",
+"We'll guard each other out there, like in the bad winters."
+],
+"Given a relic | They get it to wear or use": [
+"We never had anything to guard before. We'll guard this.",
+"It's going where we sleep, so we can both see it."
+]
+}
+},
+"Spirit: Unorthodox": {
+"man": {
+"You look in on them | On their own page": [
+"Quiet day, thank you. Just one spirit, very polite.",
+"A spirit asked if I was sad here. I laughed.",
+"Were you after me, or one of the spirits?"
+],
+"Everyday remark | Now and then, in the fort": [
+"The spirits like this fort. So do I.",
+"Must save a crust for the spirits."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll ask the spirits to see me home again.",
+"It looks silly, I know, but the spirits do come.",
+"The spirits can come too. They don't eat much."
+],
+"Given a relic | They get it to wear or use": [
+"Thank you. The spirits and I will look after it.",
+"The spirits will crowd in to see it. I'll make room."
+]
+},
+"woman": {
+"You look in on them | On their own page": [
+"Come and sit. The spirits are easy company today.",
+"Shall I ask the spirits anything for you?",
+"Only ghosts called on me once. Now you do."
+],
+"Everyday remark | Now and then, in the fort": [
+"The spirits come quicker when I've eaten well.",
+"I think I'll ask a spirit in tonight."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Don't give my corner away. I'll call spirits and hurry back.",
+"Out calling spirits, with a full belly this time!",
+"My spirits get chilly outdoors. We won't be long, will we?"
+],
+"Given a relic | They get it to wear or use": [
+"Can I have it near me at night? Spirits might visit.",
+"Let me warm it up a bit. Spirits like that."
+]
+}
+},
+"Melee": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do they feed fighters extra? I'd like that.",
+"I don't like hurting anyone. I'll do it for you.",
+"All right. Bruises mend quickly when you eat well."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I fought over scraps once. I still remember how.",
+"Fighting? Could I have a hot bath when I'm done?",
+"Just show me who to hit. I'll manage."
+]
+}
+},
+"Ranged": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I hunted rabbits, badly. Targets sit still, at least.",
+"A crowd? I hope they've all got somewhere warm to sit.",
+"Shooting at straw all day, then lying on it. Suits me."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Nobody goes hungry if I miss? Oh, good.",
+"Could I have a stool for between shots?",
+"All that shooting! I'll be nicely tired by bedtime."
+]
+}
+},
+"Magic": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Up in the tower? Is there a stove up there?",
+"I'll be careful. I'd hate to burn our home down.",
+"Tell the mages I'm tidy and no trouble."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'd love a spell that heats bathwater.",
+"Spells, then. I'll be down again by dinner, won't I?",
+"Magic, me? Nobody even taught me my letters. I'll try hard."
+]
+}
+},
+"Spirit": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Good. I'll pray we're all fed through the winter.",
+"Are there candles? I do like candlelight of an evening.",
+"Kneeling's easy work. Could I take a cushion?"
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll say one for the cook first.",
+"The shrine? It's so peaceful, I might doze off.",
+"I'll say thank you a lot. I've plenty to thank for."
+]
+}
+}
+},
+"placeholder": [
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal"
+]
+}

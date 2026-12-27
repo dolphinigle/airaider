@@ -1,0 +1,5940 @@
+{
+"voice": "zealot",
+"lines": {
+"orders/Hired | Kept in Who stays": {
+"man": [
+"Give me the bed beside your worst sinner.",
+"Four captains sent me away for preaching. You won't?",
+"Half my pay goes to god. Write that down."
+],
+"woman": [
+"I'd have served you for bread. God wants me here.",
+"Point out the doubters. I'll start with them.",
+"They said no company could stand me. Praise god!"
+]
+},
+"orders/Put to bed hurt | A bed in the Infirmary": {
+"man": [
+"Send me a doubter. I can still talk.",
+"Who'll lead the dawn psalm while I'm in bed?",
+"I'm frightened. Don't tell the ones I converted."
+],
+"woman": [
+"I've nursed sinners for years. I hate being the patient.",
+"Put me down gently. God and I need a word.",
+"It hurts, leader. Pray with me until I sleep."
+]
+},
+"prestige/Tier 2 | Almost nobody knows them yet": {
+"man": [
+"God knows us already. That's enough to start with.",
+"Is there a wall free for an altar?",
+"Our first step! Kneel with me!"
+],
+"woman": [
+"Small, poor and unknown. God loves us like this!",
+"Repent now, while we're few. It goes quicker.",
+"Does it frighten you, starting with so little? Pray with me."
+]
+},
+"prestige/Tier 3 | A few people nearby notice them": {
+"man": [
+"Praise god, somebody looked up!",
+"I asked god for one friendly face. He sent several.",
+"I'll knock on their doors before breakfast tomorrow."
+],
+"woman": [
+"Was it my hymns they noticed? I'll sing all night!",
+"God, let those few neighbours be curious.",
+"Repent, neighbours! We're over here!"
+]
+},
+"prestige/Tier 4 | Their name is said in the nearest village": {
+"man": [
+"Do they thank god when they mention us?",
+"Let me preach at the village well. Just one morning.",
+"Holy work, and the village heard!"
+],
+"woman": [
+"Do they speak of us kindly? God, let it be kindly.",
+"Say god first, village! Then us!",
+"My own village called me a nuisance. Bless this one."
+]
+},
+"prestige/Tier 5 | The villages around know them by sight": {
+"man": [
+"Can we bless their fields on our way past?",
+"Heretics will know me on sight now. Good.",
+"Amen to every village!"
+],
+"woman": [
+"God, make my face a kind one. They know it now.",
+"Repent before the next village sees you!",
+"They know us in the villages. Let's bring them to god!"
+]
+},
+"prestige/Tier 6 | People a day away recognise them": {
+"man": [
+"A day's walk, and god was there before us.",
+"Is there a temple out there? A full one?",
+"Strangers know us! Praise god!"
+],
+"woman": [
+"I want to walk out there barefoot, praying all the way.",
+"Somebody a day away knew me by my amen.",
+"Do they pray for us, a whole day away?"
+]
+},
+"prestige/Tier 7 | The whole district knows them": {
+"man": [
+"Ring every bell in the district!",
+"The whole district! How many of them still doubt?",
+"I can't sleep while one farm out there is godless."
+],
+"woman": [
+"My old temple's in this district. They said I'd calm down.",
+"Repent, district! All of you!",
+"God, give me one evening in every farmhouse."
+]
+},
+"prestige/Tier 8 | A good name: people trust them": {
+"man": [
+"They trust us. God, keep my hands clean.",
+"Whoever cheats these people answers to god. And me.",
+"Do they trust god this much? They should."
+],
+"woman": [
+"They trust us. Swear to god you'll deserve it.",
+"They sent for me, not the priest! Praise god!",
+"Now they'll listen when I speak of god. Finally!"
+]
+},
+"prestige/Tier 9 | Respected": {
+"man": [
+"Respect god first. Then us.",
+"I was the odd boy. Now they want my blessing.",
+"Nobody walks out of my sermons now. Praise god!"
+],
+"woman": [
+"Nobody pats my hand now when I speak of god.",
+"A heretic argued with me properly today. Praise god!",
+"God, don't let all this respect make me quiet."
+]
+},
+"prestige/Tier 10 | Popular": {
+"man": [
+"They like me? Even after the sermon?",
+"Somebody saved me a seat at prayers. I nearly wept.",
+"I love them all, god help me. Even the doubters."
+],
+"woman": [
+"They save up their sins for my visits. Bless them!",
+"I was never liked before. God, is it allowed?",
+"Praise god, they invited me back!"
+]
+},
+"prestige/Tier 11 | Admired: others want to be like them": {
+"man": [
+"Don't admire me. Look up!",
+"A young man asked how I stay brave. I pray.",
+"God, don't let me enjoy being admired."
+],
+"woman": [
+"Somebody out there prays as loudly as I do now!",
+"God, watch over everyone who wants this life.",
+"I always copied the saints. Who'd copy me?"
+]
+},
+"prestige/Tier 12 | People of rank deal with them": {
+"man": [
+"Do lords kneel? They will beside me.",
+"I called a lord a sinner. He came back for more.",
+"Bow to god before you bow to any duke."
+],
+"woman": [
+"Repent, my lords! There, I've been practising.",
+"God, don't let fine company make us proud.",
+"Rich folk have such doubts. God, send them all to me!"
+]
+},
+"prestige/Tier 13 | Every town of the province knows them": {
+"man": [
+"Every town! God, give me the voice for it.",
+"One town threw turnips at me once. I'm going back.",
+"Every market square needs a sermon. I'll start tomorrow."
+],
+"woman": [
+"One town's priest called me shrill. He'll hear me again.",
+"God, which town first? I'll walk all night.",
+"I want a chapel in all those towns. Who's helping?"
+]
+},
+"prestige/Tier 14 | Famous all over the kingdom": {
+"man": [
+"Praise god, the whole kingdom's listening!",
+"Famous men forget their prayers. Wake me if I do.",
+"I came here with one prayer book. God, look at this!"
+],
+"woman": [
+"Does the king pray? Has anybody asked him?",
+"Famous! God, keep me on my knees.",
+"Heretics all over the kingdom know our name. Let them tremble!"
+]
+},
+"prestige/Tier 15 | Celebrated wherever they go": {
+"man": [
+"Stop cheering and sing a hymn!",
+"They cheered right through my blessing. I'll do it again.",
+"The crowd went quiet when I knelt. Thank you, god."
+],
+"woman": [
+"They made me dance. God forgive me, I loved it.",
+"Everywhere a feast! I say grace until it's cold.",
+"Praise god, not me! I shout it at every gate."
+]
+},
+"prestige/Tier 16 | The great of the land praise them": {
+"man": [
+"God sent us you. Even the dukes can see it.",
+"All this praise is bad for me. I'm fasting tomorrow.",
+"High priests speak well of me? I fidgeted through prayers!"
+],
+"woman": [
+"They praised my gentle faith. Gentle! Have they heard me?",
+"Repent of that smile! Pride's a sin, even today.",
+"Fine praise. I'm still waiting to hear it from god."
+]
+},
+"prestige/Tier 17 | The most splendid company of the kingdom": {
+"man": [
+"Such splendour! I'll thank god in every single room.",
+"The finest hall in the kingdom. Kneel in it!",
+"God's welcome here. I've kept him a corner."
+],
+"woman": [
+"I slept on temple stone for years. God, look at this!",
+"Is it too grand to pray in? I'll try.",
+"Let the beggars in. God didn't give us this to keep."
+]
+},
+"prestige/Tier 18 | The whole world knows them": {
+"man": [
+"Praise god in every tongue!",
+"Do they know god over there? Somebody should go.",
+"The whole world! And I can only preach in one language."
+],
+"woman": [
+"Find me a ship. I'll convert the sailors first.",
+"Is there anybody left who hasn't heard of god?",
+"I asked god for one village. He gave us the world!"
+]
+},
+"prestige/Tier 19 | Tales are told about them, half untrue": {
+"man": [
+"Half of it's lies! Lying is a sin!",
+"They say I glow when I pray. Do I?",
+"Cut me from the story, but leave god in."
+],
+"woman": [
+"Which heretic made up the one where I doubt?",
+"They've made me meek in the tales. Repent, storytellers!",
+"Heretics are frightened of me in the tales. Praise god!"
+]
+},
+"prestige/Tier 20 | Living legends": {
+"man": [
+"I'm a legend? God did the hard part.",
+"They'll be praying to us next. Don't let them!",
+"Legends still get up for dawn prayers. All of you."
+],
+"woman": [
+"As a girl I read about saints. Is this how it felt?",
+"A legend? I still beg god for patience every night.",
+"Up, legends! Sing to god with me!"
+]
+},
+"prestige/Tier 21 | Greater than any company there ever was": {
+"man": [
+"God's still above us. Remember that.",
+"Let me cry. God brought us all the way up.",
+"No company was ever greater. On your knees, say thanks!"
+],
+"woman": [
+"Praise god! Praise god! I've no other words!",
+"God, we're at the very top. What do you want now?",
+"Nobody's ever stood this high. Hold my hand and pray."
+]
+},
+"out/A plain job": {
+"man": [
+"God loves a small job. So do I.",
+"Even this road was god's idea. Look at it!",
+"I've sung hymns over smaller errands."
+],
+"woman": [
+"An easy one! We'll be back for evening worship.",
+"God, thank you for this dull little job.",
+"Small job, same god. Stand up straight!"
+]
+},
+"out/Answering the first one | The second voice": {
+"man": [
+"Have you told god that? Tell him.",
+"God was listening just then. So was I.",
+"You sound like me, before I found god."
+],
+"woman": [
+"And where's god in that? You left him out.",
+"Good, you're talking. Now, about your soul.",
+"I'll pray for you the whole way. Walk on."
+]
+},
+"out/The leader's shout | The front one, as they march": {
+"man": [
+"March! God's already up the road!",
+"On your feet, sinners! God doesn't dawdle!",
+"March and sing! God likes it loud!"
+],
+"woman": [
+"Forward, you lovely doubters! God wants you moving!",
+"Up! Up! Kneel later, march now!",
+"Behind me, faithful and faithless! March!"
+]
+},
+"out/It could get rough | Some risk of getting hurt": {
+"man": [
+"Confess now, please. It could get rough out there.",
+"God, look after them. They're so careless.",
+"If I fall, finish the hymn for me."
+],
+"woman": [
+"Let me mark your foreheads. It could get rough.",
+"It might be bloody. God, are you watching closely?",
+"I'm frightened for your souls. And your necks."
+]
+},
+"out/Somebody will likely get hurt": {
+"man": [
+"God, if somebody must bleed, let me.",
+"If you're hurt, call god. Then call me.",
+"I'll sit up with whoever's hurt. God will too."
+],
+"woman": [
+"Holy water on any wound. No arguing with me.",
+"I'm scared for you. God knows, I've said so.",
+"God, keep every one of them whole. I'm begging you."
+]
+},
+"out/Somebody will surely get hurt": {
+"man": [
+"God knows who gets hurt. He won't tell me.",
+"Make your peace with god now. One of us will bleed.",
+"I'll carry the hurt one. God, make me strong."
+],
+"woman": [
+"Which of us, god? Please, be gentle.",
+"Give me your hands, all of you. Somebody's getting hurt.",
+"I've knelt at enough sickbeds, god. Must there be another?"
+]
+},
+"out/A hard quest | One of the hard ones on the board": {
+"man": [
+"A hard one! God must think well of us.",
+"You chose this? God whispered it to you!",
+"Strong enemies? God is stronger. March!"
+],
+"woman": [
+"At last, you've picked something worthy of god!",
+"God, I want this hard one badly. Is that pride?",
+"The hard ones make believers. Come on, doubters!"
+]
+},
+"out/A nightmare quest | The worst one on the board": {
+"man": [
+"I fasted all night for this. God, be near.",
+"Give god your soul now. Don't wait.",
+"God, I said I'd go anywhere. I meant it."
+],
+"woman": [
+"Kneel with me, doubters. This is the worst there is.",
+"God, is this the one you've been saving me for?",
+"I've said my last prayers, just in case. Have you?"
+]
+},
+"out/It suits me | They're good against this": {
+"man": [
+"So that's why god taught me this!",
+"God made me for this. I can feel it!",
+"I wondered what god wanted me for. This!"
+],
+"woman": [
+"Hallelujah! This is exactly what I'm good at!",
+"All that practice, god! You knew, didn't you?",
+"They need what I do. Watch god work!"
+]
+},
+"out/It worries me | They're bad against this": {
+"man": [
+"Why me, god? I'm wrong for this one.",
+"I'm badly suited to this. God must do more.",
+"God, my best won't hurt them. Send me something."
+],
+"woman": [
+"My faith's fine. It's my fighting that won't do.",
+"Stand by me, doubter. I can't manage these alone.",
+"Is it sinful to wish they'd sent somebody better?"
+]
+},
+"out/The client wants my skill | An odd job, just right for them": {
+"man": [
+"My way? It's god's. I only borrowed it.",
+"God gave me this skill. The client noticed!",
+"I'll do it my way, and god gets the thanks."
+],
+"woman": [
+"My way exactly? God, don't let me get vain.",
+"They want my way? The chapel always scolded me for it!",
+"They chose my way! This client must be a believer."
+]
+},
+"out/The client wants my people": {
+"man": [
+"Only my people? God remembers where he put us.",
+"My people are stubborn. God finds that useful.",
+"My folk, by request! Glory to god!"
+],
+"woman": [
+"Why just my folk? God isn't so fussy.",
+"They wanted my folk. Did they want one this devout?",
+"My own people, chosen! God, don't let me be proud."
+]
+},
+"out/The client wants a skill I lack": {
+"man": [
+"God, teach me this by the time we arrive.",
+"I'll be clumsy at this. God help the client.",
+"God never gave me that skill. He'll have his reasons."
+],
+"woman": [
+"Which of you knows how? I'll be humble and learn.",
+"Their way's a mystery to me. A holy one, perhaps.",
+"I only know my own way. God, make me useful."
+]
+},
+"out/The client wants other people": {
+"man": [
+"One god made us all. Tell the client.",
+"Wrong homeland, they'll say. Right god, I'll say.",
+"I'm not from their folk. I'll pray for them anyway."
+],
+"woman": [
+"Does the client think god checks where you're born?",
+"I'm not the sort they wanted. I'm coming, amen.",
+"They wanted another people. God, help them bear the disappointment."
+]
+},
+"out/I'm no fighter": {
+"man": [
+"God, I only know my trade. Guide my fists.",
+"Does god mind if I hit badly?",
+"I've wrestled with doubt. Never with a person."
+],
+"woman": [
+"Must I hit them? Couldn't I convert them?",
+"God, I've never struck a soul. I'm trembling.",
+"I'm no fighter. Put me behind somebody faithful."
+]
+},
+"out/A job for my own people": {
+"man": [
+"My own folk! Do they still sing the old hymns?",
+"God is sending me home to help. I could weep.",
+"My people need us. God, make me quick."
+],
+"woman": [
+"We're helping my homeland! Is our old chapel still standing?",
+"My people need us! I learned to pray there.",
+"God, let my own people be proud of me."
+]
+},
+"out/A job for my people's enemies": {
+"man": [
+"Must I love my people's enemies, god? Even these?",
+"Helping my people's rivals stings. God means it to.",
+"They fight my people, and god still sends me there. Why?"
+],
+"woman": [
+"God, I begged you to smite them. Now I'm helping?",
+"We're working for my homeland's rivals. Do they even kneel?",
+"I'll serve them. I won't smile, god. Is that enough?"
+]
+},
+"out/Taking a side in a conflict": {
+"man": [
+"Both lands say god is theirs. Somebody's lying.",
+"I'm on god's side. Which one is that?",
+"God, forgive us if we've picked the wrong side."
+],
+"woman": [
+"I'd lock both lands in one chapel until they made up.",
+"We're helping one side. Who's comforting the other, god?",
+"God, end this quarrel of theirs. Soon, please."
+]
+},
+"out/A strange time to go | Blood moon, fog, a region in danger": {
+"man": [
+"God is angry about something. Was it us?",
+"It's a sign! I've waited years for one!",
+"God, what are you telling us this week?"
+],
+"woman": [
+"God, this week frightens me. Are you still there?",
+"Unholy, all of it! Who wants to be saved now?",
+"A wicked week to travel. Light a candle for us."
+]
+},
+"out/The enemies are very tough": {
+"man": [
+"Tougher than usual? So is my faith.",
+"Let them be strong. They'll tire before god does.",
+"God, lend me your arm. These are tough ones."
+],
+"woman": [
+"Tougher than most? Then I'll call on god louder.",
+"I want them on their knees, however strong they are.",
+"So strong, and so lost. Somebody should save them."
+]
+},
+"out/Standing in the wrong place | An archer in front, a fighter at the back": {
+"man": [
+"God wants me elsewhere in this line. Ask him!",
+"Is this my penance? I fight badly from here.",
+"Wrong place for me. Did god tell you this?"
+],
+"woman": [
+"They always sat me in the wrong pew, too.",
+"Did you mean this place for me? Confess!",
+"I'm no use standing here! God hates waste!"
+]
+},
+"out/I packed something | Carries a battle item": {
+"man": [
+"God told me to pack something. I obeyed.",
+"There's a little miracle in my bag.",
+"In trouble? Ask god. Then ask my bag."
+],
+"woman": [
+"My bag's heavy, god, but we'll be glad of it.",
+"I've packed for us all, believers or not.",
+"I left my blanket behind. God wanted room for something useful."
+]
+},
+"out/The fort is attacked | A raid at home": {
+"man": [
+"My altar's in there! God, hurry my feet!",
+"You attack our home? God saw that!",
+"To the walls! God is up there already!"
+],
+"woman": [
+"God, guard our gate until I get there!",
+"Godless vandals! That's our home!",
+"I've finally found a home, god. Don't let it burn."
+]
+},
+"lands/Wilderness": {
+"man": [
+"God planted all this himself. Tread gently!",
+"Who preaches to the poor souls out here? Nobody?",
+"Sing a psalm with me, so nobody strays."
+],
+"woman": [
+"No road? Good. God can do the steering.",
+"I ran off to the wilds at twenty, to hear god better.",
+"Mind the mud, sinners. I won't bury anyone unsaved."
+]
+},
+"lands/Mountains": {
+"man": [
+"Oh god, what a height! I could weep.",
+"I want to preach from the very top.",
+"My knees ache. Good. God likes a climb."
+],
+"woman": [
+"I feel so small here. God, I love it.",
+"Still doubting? Then who stacked all this up?",
+"Our convent had a steep hill. I climbed it barefoot."
+]
+},
+"lands/Caves": {
+"man": [
+"God sees us down here too. Behave.",
+"I feared the dark until god spoke to me.",
+"Anyone down here? Come out and be saved!"
+],
+"woman": [
+"It's as black as unbelief in here.",
+"I kept vigil in a cellar for a week. God came.",
+"Is anyone frightened? Tell god. Or tell me."
+]
+},
+"lands/Waterside": {
+"man": [
+"Water! Who here still needs baptising?",
+"I tried walking on water at twenty. I sank.",
+"God, send me one sailor to convert."
+],
+"woman": [
+"God parted the waters before. Let me ask him.",
+"They baptised me outdoors. I came up yelling for more.",
+"Oh, I want to kneel right here at the edge."
+]
+},
+"lands/Wastes": {
+"man": [
+"Nothing here but god and us. At last!",
+"Are you thirsty? Offer it up to god.",
+"The prophets starved in places like this. I envy them."
+],
+"woman": [
+"Don't you dare despair out here. God hates it.",
+"So dry... Doubt felt just like this.",
+"I could be a hermit here. Would you visit me?"
+]
+},
+"lands/Ruins": {
+"man": [
+"Did they doubt god, the ones who lived here?",
+"Confess tonight, all of you. Look what happened here!",
+"Give me ten masons. I'd build god's house here."
+],
+"woman": [
+"God's still here. He didn't leave with the others.",
+"Kneel with me a minute. Somebody should remember these dead.",
+"Careful, sinners. I want to find their altar."
+]
+},
+"lands/A town": {
+"man": [
+"There's sin in this town. I can smell it.",
+"Where's the market square? I've a sermon ready.",
+"A town like this threw turnips at me. I preached on."
+],
+"woman": [
+"Somebody here begged god for help. That's us!",
+"Which of these houses has lost its faith?",
+"You take that side. I'll save this one."
+]
+},
+"lands/A stronghold": {
+"man": [
+"Is there a chapel in there? There had better be.",
+"I was thrown out of a castle for preaching at dinner.",
+"Whoever built these walls trusted stone more than god."
+],
+"woman": [
+"Walls won't hide you from god, heretics!",
+"I want whoever rules here on their knees, praying.",
+"Does anyone in there still fear god? I'm worried."
+]
+},
+"lands/A holy place": {
+"man": [
+"I'm shaking. God is so near here.",
+"I wanted to be a priest. They said I'm too loud.",
+"Let me spend the night here, alone with god."
+],
+"woman": [
+"Is the altar cared for? I must see it.",
+"Don't you feel god here? Not even a little?",
+"I ran away to a temple once. God hid me."
+]
+},
+"lands/Another world": {
+"man": [
+"God, are you here too? Answer me!",
+"My god didn't make this place. Who did?",
+"Quick, say a psalm with me. Any psalm!"
+],
+"woman": [
+"Is this how doubting feels? I hate it.",
+"Eyes on me, sinners. Say god's name and walk.",
+"I've read all the scriptures. This isn't in them."
+]
+},
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal": {
+"man": [
+"God is watching. Let me do this right."
+],
+"woman": [
+"God put you here for me. Let's see why."
+]
+},
+"foes/Bandits": {
+"man": [
+"Rob the road and you rob god!",
+"Thieves! God sees your pockets!",
+"I preached on roads like this. The thieves listened best."
+],
+"woman": [
+"Kneel now, thieves, and god might overlook it!",
+"Thou shalt not steal! How hard is that?",
+"Soften them up, god. I'll finish."
+]
+},
+"foes/Beasts": {
+"man": [
+"God made you too. Go home, beasts!",
+"God, shut their mouths!",
+"Let me preach to them. Give me one minute."
+],
+"woman": [
+"Down, beasts! God put us in charge of you!",
+"Saints have tamed wild animals. Why can't I?",
+"I fasted in the woods once. God held the beasts off."
+]
+},
+"foes/Celestials": {
+"man": [
+"Are these yours, god? Tell me quickly.",
+"I've longed to meet you. Why like this?",
+"God, forgive me. I'm about to strike an angel."
+],
+"woman": [
+"Have I misunderstood you all this time, god?",
+"I kneel to god. Never to his servants!",
+"Did god send you? Swear it!"
+]
+},
+"foes/Constructs": {
+"man": [
+"No soul in there. Who do I convert?",
+"Can metal fear god?",
+"God never breathed into these. Break them!"
+],
+"woman": [
+"You move, but god isn't moving you!",
+"Guide my hand between those gears, god.",
+"Poor empty thing. It can't even sin."
+]
+},
+"foes/Cultists": {
+"man": [
+"Heretic! Yes, all of you!",
+"Who got to you before I could?",
+"Come over to god. I'll teach you myself."
+],
+"woman": [
+"Burn those robes and come home to god!",
+"That could've been me. God found me sooner.",
+"Wrong god! Wrong, wrong, wrong!"
+]
+},
+"foes/Demons": {
+"man": [
+"God is bigger than you, brute!",
+"Don't fear their horns. Fear god, and swing hard.",
+"Back to the pit, all of you! God commands it!"
+],
+"woman": [
+"Put your strength in my arm, god. All of it.",
+"Look at me, demon! Do you see god yet?",
+"Smite them, god! Or let me!"
+]
+},
+"foes/Devils": {
+"man": [
+"Liar! Say one true word about god!",
+"If their offer sounds good, come and stand by me.",
+"One tempted me before. I told god straight away."
+],
+"woman": [
+"Who's tempted? Own up. I'll only scold a little.",
+"Sweet words, devil. God speaks plainly to me.",
+"Sign nothing! God reads it all!"
+]
+},
+"foes/Dragons": {
+"man": [
+"You're no god, dragon! Stop acting like one!",
+"Send us rain, god. Quite a lot of it.",
+"It's only fire. God's anger is much worse."
+],
+"woman": [
+"Scales and fire! It's straight out of scripture!",
+"Saints slay dragons. Please, god, let it be my turn.",
+"Crawl, worm! God is looking down on you!"
+]
+},
+"foes/Eldritch": {
+"man": [
+"God made everything. Did he...make this?",
+"Stare, then! God stares harder!",
+"Recite a psalm, squad! Any psalm! Don't stop!"
+],
+"woman": [
+"Hold my mind, god. It's slipping.",
+"Shut your eyes and say god, over and over!",
+"I've had holy visions. None of them had tentacles."
+]
+},
+"foes/Ensorcelled thralls": {
+"man": [
+"Fight it! God's in there with you!",
+"Loosen that grip on them, god. Please, now.",
+"Only god may have a soul like that!"
+],
+"woman": [
+"Say god! Just try, in there! Say it!",
+"They called me bewitched for loving god. This is bewitched.",
+"Lead me to that enchanter, god."
+]
+},
+"foes/Fae": {
+"man": [
+"Who do you fairies thank for the morning?",
+"You all tease me for being solemn. Be solemn now!",
+"So lovely, and so far from god. I could weep."
+],
+"woman": [
+"Don't let me enjoy this, god. They're so beautiful.",
+"You like games, fairies? Try kneeling for an hour.",
+"No tricks! God sees you cheating!"
+]
+},
+"foes/Gargoyles": {
+"man": [
+"False idols! Down you come!",
+"Your place is on god's roof. Get back up!",
+"I scrubbed statues as a temple boy. None ever moved."
+],
+"woman": [
+"Who woke you, stone? It wasn't god!",
+"I used to kiss stone feet. Not these, god!",
+"I told statues all my sins. Were they listening?"
+]
+},
+"foes/Ghosts": {
+"man": [
+"God is waiting for you! Why are you still here?",
+"See, doubters? There is something after!",
+"Come, I'll show you the way to god."
+],
+"woman": [
+"Is it dark there? Tell me you saw god.",
+"Who buried you without a prayer? Shame on them!",
+"God, don't leave me wandering like that when I die."
+]
+},
+"foes/Golems": {
+"man": [
+"You obey so well. If only it were god!",
+"Making life is god's work! Who dared?",
+"Runes aren't scripture! Smash them!"
+],
+"woman": [
+"Even god rested on the seventh day. Let this one rest!",
+"Who made you? I want them at confession!",
+"Fall, giant! God is taller!"
+]
+},
+"foes/Greenskins": {
+"man": [
+"Sing that loudly for god, orcs! I'd weep!",
+"Goblins too, god? Very well. I'll convert them.",
+"I can outshout any orc. I preach outdoors."
+],
+"woman": [
+"Quiet, orcs! God is trying to speak!",
+"Sit down, goblins! I've a psalm for you!",
+"I like them. Oh, god, don't let me like them."
+]
+},
+"foes/Inquisitors": {
+"man": [
+"Guilty? I talk to god before breakfast!",
+"Is that how I look to others? God, is it?",
+"We should be on the same side, inquisitors! God's!"
+],
+"woman": [
+"They called me a witch for hearing god. You too?",
+"I wanted to be an inquisitor. God said no.",
+"Who made you judge? That seat's taken!"
+]
+},
+"foes/Insects": {
+"man": [
+"A plague! Which of us has sinned?",
+"God made them small. Somebody meddled.",
+"I love your creatures, god. Not these."
+],
+"woman": [
+"Not down my neck, god. Please.",
+"What were all the legs for, god?",
+"Back under your stone! God is cross with you!"
+]
+},
+"foes/Mermen": {
+"man": [
+"Has anybody told the sea about god? I will.",
+"They dipped me in a river for god. I'm ready.",
+"Don't let me drown, god. I've so many to convert."
+],
+"woman": [
+"God parted the sea once. He'll part you!",
+"I eat fish on holy days. Is that why they're angry?",
+"Calm the waters, god. And them."
+]
+},
+"foes/Plants": {
+"man": [
+"Weeds! God wants this ground cleared!",
+"I weeded the temple garden for years. Nothing bit.",
+"Do vines sin, or only whoever grew them?"
+],
+"woman": [
+"God planted you to feed bees, not bite us!",
+"Back in the soil, you godless weeds!",
+"Mind the thorns. God grew them sharp for a reason."
+]
+},
+"foes/Skeletons": {
+"man": [
+"Stop, you dead! God has already judged you.",
+"Even my bones will kneel to god.",
+"Who dares call soldiers back from god?"
+],
+"woman": [
+"Your war is over, soldiers. God is waiting.",
+"Did nobody say a prayer over your graves?",
+"I'll sing their bones a proper funeral tonight."
+]
+},
+"foes/Slavers": {
+"man": [
+"They'd price me by my back. God doesn't.",
+"Free your captives, and god may hear you.",
+"God, make my arm heavy today."
+],
+"woman": [
+"I belong to god. You can't sell me.",
+"God saw every sale, slavers!",
+"Lord, keep me from enjoying this. They're slavers."
+]
+},
+"foes/Slimes": {
+"man": [
+"They can't even kneel! How do I convert slime?",
+"I've kissed a leper's hand. I can face slime.",
+"Is there a soul in there, slime?"
+],
+"woman": [
+"God made slime too. I'll ask him why tonight.",
+"Swallow me and I'll preach from the inside!",
+"God, don't let me end inside one of those."
+]
+},
+"foes/Soldiers": {
+"man": [
+"One of you soldiers is doubting. I can feel it!",
+"Kneel, soldiers! That's an order from god!",
+"Fine ranks. We've got god. Stand tall."
+],
+"woman": [
+"Your captain can't forgive your sins, soldiers!",
+"So obedient! God could use every one of them.",
+"Break ranks and march to chapel!"
+]
+},
+"foes/Spirits": {
+"man": [
+"Ancestors, why did you never mention god to us?",
+"I won't bow. Only god gets my knees.",
+"I feared spirits as a boy. Then I found god."
+],
+"woman": [
+"Old ones, have you seen god? What's he like?",
+"Go to your rest, ancestors. God has room.",
+"You're spirits, not gods!"
+]
+},
+"foes/Tribesmen": {
+"man": [
+"God sent me out here for you, tribe!",
+"What's your word for god, tribe? Teach me.",
+"Your elders were wrong, tribe. Repent!"
+],
+"woman": [
+"God made this land. Neither of us did.",
+"Who do you worship out here? Quickly, tell me!",
+"Lay down your spears and be baptised!"
+]
+},
+"foes/Vampires": {
+"man": [
+"Only god lives forever, you thieves!",
+"I fast, vampires. You could learn to.",
+"God, guard my neck. I'll do the rest."
+],
+"woman": [
+"My blood is for god. Not a drop, vampires!",
+"You ran from death. I know who's waiting there.",
+"Lord, send the sunrise early!"
+]
+},
+"foes/Zombies": {
+"man": [
+"That smell! Has hell left a door open?",
+"Strike quickly. God loved them, and so should we.",
+"I promised dying men peace. God, not this."
+],
+"woman": [
+"This isn't the resurrection I was promised!",
+"Somebody raised them, and it wasn't god.",
+"Lord, take them back. Quickly, please."
+]
+},
+"foes/Northern Jarldom": {
+"man": [
+"Your cold doesn't scare me, Northerners. Hell does.",
+"God is my shield, Northerners. Swing your axes!",
+"Too proud to kneel, Northerners? So was I."
+],
+"woman": [
+"How many gods do you Northerners have? Choose one!",
+"God will thaw you, Northerners!",
+"There's no feast hall after death, Northerners. Listen to me!"
+]
+},
+"foes/Western Kingdom": {
+"man": [
+"Which of you knights still says grace?",
+"Honour won't save you, knights. Repent!",
+"Kings die, Westerners. Who will you kneel to then?"
+],
+"woman": [
+"Knights, did you swear to god or a king?",
+"One of your Western bishops called me too loud.",
+"Confess, sir knight! There's still time."
+]
+},
+"foes/Eastern Empire": {
+"man": [
+"Repent, Empire! In step, if you like.",
+"Does your emperor know he'll answer to god?",
+"I'd guard god's door like that. Day and night."
+],
+"woman": [
+"Is your emperor a god? Say no!",
+"So calm. Has the Empire found god without me?",
+"I never stood that still in chapel. I'm ashamed."
+]
+},
+"foes/Southern Isles": {
+"man": [
+"God salted your sea, islanders! Thank him!",
+"Repent, raiders! Return what you stole!",
+"I crossed your sea for god, islanders. Sick throughout."
+],
+"woman": [
+"You only call on god in storms, sailors!",
+"I preached on your docks, islanders. You threw fish!",
+"So loud! What a choir they'd make."
+]
+},
+"foes/Wolfkin Tribes": {
+"man": [
+"I hunt too, wolfkin. I hunt doubters.",
+"Who leads your pack? God wants a word.",
+"God made those tails, wolfkin. Thank him!"
+],
+"woman": [
+"Stay in the flock! The wolves are here.",
+"With ears like that, wolfkin, don't you hear god?",
+"I want that pack in my chapel. All of them."
+]
+},
+"foes/Catfolk Bazaar": {
+"man": [
+"I'll pay you to listen, cats. One sermon.",
+"All I own is my faith, cats. Bad luck!",
+"Watch their knives. God will watch your back."
+],
+"woman": [
+"Salvation is free, cats! Free!",
+"God sees in the dark too, cats.",
+"What did you sell your souls for, catfolk?"
+]
+},
+"foes/Elven Woods": {
+"man": [
+"You're old, elves. God is older.",
+"Answer me, elves! Do you believe or not?",
+"God, I can't bear this quiet. Let me shout!"
+],
+"woman": [
+"Lord, blow their arrows wide.",
+"Pride is a sin, elves! I fight mine daily.",
+"Stop worshipping trees, druids! Thank who made them!"
+]
+},
+"foes/Dragon Throne": {
+"man": [
+"Guarding gold! What a waste of strong believers.",
+"What does your dragon promise you? God promises more.",
+"Leave that throne, dragonkin! God needs guards too."
+],
+"woman": [
+"That hoard should be feeding the poor!",
+"Horns and scales! Just like in my sermons.",
+"Your lord is a dragon, not a god!"
+]
+},
+"foes/Orc Horde": {
+"man": [
+"Take god home with you, orcs! I insist!",
+"Big lads beat me for my hymns, orcs. Still singing!",
+"Repent, orcs, or I'll say it louder!"
+],
+"woman": [
+"Stealing is a sin, orcs! Did nobody say?",
+"God gave me lungs too, orcs!",
+"Lord, orcs frighten me. Keep my legs steady."
+]
+},
+"boss/Bandits": {
+"man": [
+"Confess to me, outlaw. I have all night.",
+"Fear god, you outlaws, not that one!",
+"Stealing is a sin! Did nobody tell you?"
+],
+"woman": [
+"Kneel, outlaw! I'll kneel right beside you.",
+"God saw every robbery. Every single one.",
+"Bring your outlaws to temple! They'd follow you in."
+]
+},
+"boss/Beasts": {
+"man": [
+"Does such a creature know who made it?",
+"God put us above the beasts. Sit!",
+"God made that one on a very angry morning."
+],
+"woman": [
+"God made you magnificent. I'm so sorry about this.",
+"Is this a test, god? It's enormous.",
+"I'll sing it a psalm. Stay behind me."
+]
+},
+"boss/Celestials": {
+"man": [
+"You've stood near god? What is he like?",
+"God, if that one's yours, tell me now.",
+"My hands want to fold. I need them for fighting."
+],
+"woman": [
+"Take god a message from me, winged one!",
+"I'm sure of god too. One of us is wrong!",
+"I sat up nights hoping for an angel. Not you."
+]
+},
+"boss/Constructs": {
+"man": [
+"Have you told your machines about god?",
+"Smash it, squad! God will forgive the mess.",
+"God needed no screws to make me."
+],
+"woman": [
+"I listened for a soul in there. Nothing.",
+"God, show me where it breaks.",
+"Did you build this on a holy day? Shame!"
+]
+},
+"boss/Cultists": {
+"man": [
+"Wrong god! Wrong god, all of you!",
+"You'd have made a fine believer. It hurts me.",
+"Do you lie awake for yours? I do for mine."
+],
+"woman": [
+"Did your god ever answer you? Mine did.",
+"My knees are sorer than yours, false prophet!",
+"God, let me win this one back."
+]
+},
+"boss/Demons": {
+"man": [
+"Back to the pit, demon!",
+"They called me mad for warning them about demons.",
+"Tell your demons who sent me. God did!"
+],
+"woman": [
+"Sing, squad! Demons can't bear a hymn.",
+"Holy water! Who's got the holy water?",
+"I've fasted half my life for this fight, demon."
+]
+},
+"boss/Devils": {
+"man": [
+"My soul's taken, devil. God has it.",
+"Don't thank that devil! Not even to be polite.",
+"I gave up honey for god. Go on, tempt me."
+],
+"woman": [
+"My old abbess warned me about the polite ones.",
+"All I want is god, devil. Can you get him?",
+"Cover your ears, squad! Hum a psalm!"
+]
+},
+"boss/Dragons": {
+"man": [
+"If I burn, god, let me burn singing.",
+"Dragons obey you? And whom do you obey?",
+"God lit the sun, dragon. Yours is a candle."
+],
+"woman": [
+"Every saint's story has a dragon. This one's mine!",
+"God, send rain. Lots of it. Now.",
+"Repent for every roof you dragons burned!"
+]
+},
+"boss/Eldritch": {
+"man": [
+"God didn't make that. He can't have.",
+"My hymn's gone. How does it start? Help me!",
+"There's nothing beyond god. Nothing! Go back!"
+],
+"woman": [
+"God, are you still there? Say something.",
+"That isn't in the scriptures. I've read them all.",
+"I won't doubt. I won't. I won't."
+]
+},
+"boss/Ensorcelled thralls": {
+"man": [
+"God gave them their own minds. Give them back!",
+"Even I never forced god on anybody like this.",
+"Wake them, god! They can't hear me."
+],
+"woman": [
+"Faith has to be chosen! Let them go!",
+"Gently, squad. God wants these ones back.",
+"Fight that spell! God's pulling with you!"
+]
+},
+"boss/Fae": {
+"man": [
+"So beautiful, and never a thank you to god?",
+"Laugh at me, fairies. Villages have laughed harder.",
+"Don't stare, squad! God's sunsets are prettier."
+],
+"woman": [
+"How can you be bored, fairy? God made mornings!",
+"I swore off mirrors for god. Try it, fairy.",
+"God, don't let me envy that one."
+]
+},
+"boss/Gargoyles": {
+"man": [
+"You belong on a temple, gargoyle. Back up you go!",
+"All those years of stone, and no hymns? Poor thing.",
+"Who gave you life, gargoyle? It wasn't god!"
+],
+"woman": [
+"I've knelt on colder stone than you, gargoyle.",
+"False idol! Topple it, squad!",
+"God, please let it be hollow."
+]
+},
+"boss/Ghosts": {
+"man": [
+"God's waiting for you, ghost. You're terribly late.",
+"Was god there, when you died? Tell me!",
+"I'm praying for you, ghost, even while I hit you!"
+],
+"woman": [
+"What still hurts, old ghost? God will listen.",
+"Forgive them, ghost! Then you can go to god.",
+"I'll light you a candle tonight, restless one."
+]
+},
+"boss/Golems": {
+"man": [
+"Only god breathes life into clay! Stop this!",
+"God made me from clay too. He took more care.",
+"Making golems is god's work. You're stealing it!"
+],
+"woman": [
+"Back to dust, golem! It's in the scriptures.",
+"Golems obey their maker. I try so hard to.",
+"I won't bow to mud!"
+]
+},
+"boss/Greenskins": {
+"man": [
+"Imagine orcs singing hymns! I want that chief converted.",
+"Goblins, does that chief love you? God does!",
+"God, that chief scares me. Stay close."
+],
+"woman": [
+"Priests told me to hush. Now hear me, orcs!",
+"All that strength, chief, and none of it for god!",
+"God, make me louder than that one."
+]
+},
+"boss/Inquisitors": {
+"man": [
+"You judge for god? He never mentioned you.",
+"I nearly took your oath, witch hunter. God said no.",
+"God hates your bonfires! He tells me so nightly."
+],
+"woman": [
+"They called me witch for hearing god, inquisitor.",
+"Test me on scripture, witch hunter. Any page!",
+"Judged us already? God hasn't even started, heretic!"
+]
+},
+"boss/Insects": {
+"man": [
+"That swarm obeys better than my congregation ever did.",
+"It's a plague! The scriptures were right, squad!",
+"Tell your swarm to repent. They listen to you."
+],
+"woman": [
+"God, I swore to love all your creatures. I'm trying.",
+"Stamp, squad! Stamp for god!",
+"God made insects small for a reason! Shrink!"
+]
+},
+"boss/Mermen": {
+"man": [
+"All that water, and not one of you baptised!",
+"God, I can't swim. You know that.",
+"Who made the sea, you sea folk? Say it!"
+],
+"woman": [
+"Do you hear god down there, in the deep?",
+"Come ashore and repent! I'll find you a pew.",
+"The sea obeys god. Why won't you?"
+]
+},
+"boss/Plants": {
+"man": [
+"Bow, weed! Even the wheat bows to god.",
+"I've knelt in nettles for god. I'm not scared.",
+"Once you're gone, I'm sowing beans here for god."
+],
+"woman": [
+"God sends your rain. Were you ever grateful?",
+"These plants should obey god, not you!",
+"Out of god's garden, weed!"
+]
+},
+"boss/Skeletons": {
+"man": [
+"Dead or alive, you can still confess to me!",
+"I promised dying soldiers heaven. You've made me a liar!",
+"My bones are promised to god. You can't enlist them!"
+],
+"woman": [
+"Only god calls up the dead!",
+"Those soldiers were on their way to god. Let go!",
+"Are you frightened of meeting god? Is that it?"
+]
+},
+"boss/Slavers": {
+"man": [
+"Kneel, slaver! Beg their forgiveness!",
+"God knows the name of everyone you've sold.",
+"There's still time to pray, slaver. I'd even help you."
+],
+"woman": [
+"People belong to god, heretic!",
+"How will you explain that money to god?",
+"I begged god to let me find you, slaver."
+]
+},
+"boss/Slimes": {
+"man": [
+"Does it have a soul? I must know before I strike.",
+"Back, you wobbling blasphemy!",
+"Swallow me, slime, and I'll preach from inside!"
+],
+"woman": [
+"God, did you really mean to make this one?",
+"Slime! Do you know who made you?",
+"Gluttony is a sin!"
+]
+},
+"boss/Soldiers": {
+"man": [
+"Surrender to god, commander! There's no shame in it.",
+"I never plan, commander. I ask god and go.",
+"God loves your soldiers. Don't spend them on me."
+],
+"woman": [
+"You planned for swords. Did you plan for god?",
+"Commander! Who leads your soldiers' prayers?",
+"My orders come from god."
+]
+},
+"boss/Spirits": {
+"man": [
+"My first chapel had a spirit in it. We argued.",
+"Who did you pray to, spirit, before there were people?",
+"God, is this spirit one of yours?"
+],
+"woman": [
+"You're old. God is older.",
+"Did you watch god make the hills, old one?",
+"No more offerings to this spirit. Only to god!"
+]
+},
+"boss/Tribesmen": {
+"man": [
+"You lead them well. Lead them to god!",
+"If I win, your whole tribe gets baptised!",
+"I prayed for you last night, chief. Did you feel it?"
+],
+"woman": [
+"Chief, lend me your tribe for one sermon!",
+"And who do you follow, chief? Is it god?",
+"God, soften their chief. I'd rather preach than fight."
+]
+},
+"boss/Vampires": {
+"man": [
+"Back, bloodsucker! I've been blessed twice today!",
+"Only god gives eternal life. You stole yours, vampire!",
+"Say amen, vampire! Just once!"
+],
+"woman": [
+"God made the sunrise, and you hide from it!",
+"Did you think god had forgotten you, vampire?",
+"My blood is promised to god."
+]
+},
+"boss/Zombies": {
+"man": [
+"Cover your noses and sing! Evil hates a hymn.",
+"If I rot and rise, burn me and sing loudly.",
+"Lie down! It isn't judgement day yet!"
+],
+"woman": [
+"God, let this one rot in peace.",
+"The dead I washed for god stayed down.",
+"Stand back, rot! I'm full of faith!"
+]
+},
+"boss/Northern Jarldom": {
+"man": [
+"What does the Jarl have that god hasn't?",
+"I was baptised through a hole in the ice, northerner!",
+"Go home to your Jarl alive, northerner. God allows it."
+],
+"woman": [
+"I'd walk barefoot through your snow to preach there.",
+"Northerner, who do you call on in a blizzard?",
+"Leave the Jarl. Serve god!"
+]
+},
+"boss/Western Kingdom": {
+"man": [
+"In heaven you'll queue behind beggars, champion!",
+"Kneel, noble! Not to me. To god!",
+"God made you from mud, champion, same as me!"
+],
+"woman": [
+"Your rank stops at the chapel door.",
+"Pride is a sin, your lordliness!",
+"Nobles had me thrown out for preaching. Not today!"
+]
+},
+"boss/Eastern Empire": {
+"man": [
+"Don't you ever want to shout for joy, Imperial?",
+"I knelt for nine hours once, Imperial. I can wait.",
+"The Empress isn't god! Say it aloud!"
+],
+"woman": [
+"Are you calm because you believe? Please say yes.",
+"They always want me calmer too. God doesn't.",
+"God, light a fire under this one!"
+]
+},
+"boss/Southern Isles": {
+"man": [
+"Give it all back, raider, and god will embrace you!",
+"I was seasick for god, raider. Three whole weeks!",
+"Who blesses your ships, raider? Nobody? That's madness!"
+],
+"woman": [
+"Enjoying it makes the sin worse, raider!",
+"Have you ever robbed a chapel? Answer me, raider!",
+"God made the sea. You only steal on it."
+]
+},
+"boss/Wolfkin Tribes": {
+"man": [
+"Take me first, wolf. The others haven't confessed yet.",
+"I'll follow god straight past that wolf. Who's with me?",
+"Do you pray before you hunt, wolf? We do!"
+],
+"woman": [
+"Keep away from god's flock, wolf!",
+"Your pack would make a fine choir, wolf.",
+"God, steady my knees. That's the one they follow."
+]
+},
+"boss/Catfolk Bazaar": {
+"man": [
+"I've overturned market tables for god, cat. Yours are next!",
+"Does your Bazaar sell the bones of saints? Shame!",
+"Give it all to the poor, cat!"
+],
+"woman": [
+"I own one blanket and a prayer book, cat.",
+"God uses honest scales. Do you?",
+"Name your price for coming to chapel, cat."
+]
+},
+"boss/Elven Woods": {
+"man": [
+"My life is short, elf. God gets all of it.",
+"What still amazes you, elf? For me it's god.",
+"Elders laughed at my first sermon, elf. I preached on."
+],
+"woman": [
+"Not impressed, elf? Then you haven't met god.",
+"Elves die too. Have you made your peace?",
+"I found god in one afternoon, elf. What's keeping you?"
+]
+},
+"boss/Dragon Throne": {
+"man": [
+"God forgives thieves, champion. Why can't you?",
+"Does your hoard love you back? God does.",
+"Serve god, champion! Gold never answered anyone."
+],
+"woman": [
+"God, keep my eyes off that hoard.",
+"Think of the chapels that gold would build!",
+"I've never stolen, champion. God would know."
+]
+},
+"boss/Orc Horde": {
+"man": [
+"Hit me, orc! I'll still forgive you!",
+"They called me too soft for war, orc. God disagreed.",
+"You fought for your place? God gave me mine, unearned."
+],
+"woman": [
+"Fight for god instead, champion! We need you!",
+"God made you strong. Say so!",
+"I'm told I shout like an orc. Praise god!"
+]
+},
+"after/Won | Nothing special happened": {
+"man": [
+"God won that. We only lent him our arms.",
+"Quick, a hymn before we move on!",
+"I'll thank god properly tonight, on both knees."
+],
+"woman": [
+"Which of you still doubts? Come, walk beside me.",
+"We won! Amen, and on to the next.",
+"Victory! And the convent called me too loud for god."
+]
+},
+"after/Nobody was hurt": {
+"man": [
+"Not a drop of our blood! God is here!",
+"I begged god for this. All of us, unhurt.",
+"Nobody's hurt! It's a miracle, say it!"
+],
+"woman": [
+"Not one bruise! On your knees, all of you!",
+"I had the last rites ready. God, you're kind.",
+"He covered us like a hen. I felt feathers."
+]
+},
+"after/Over quickly": {
+"man": [
+"God was in a hurry!",
+"So fast! God did that, not us.",
+"Kneel, everyone! We've finished early, there's time for proper thanks."
+],
+"woman": [
+"Over already? I never reached the amen.",
+"That quick! God must have heard me at breakfast.",
+"Down so soon? I had so much scripture for them!"
+]
+},
+"after/It took very long": {
+"man": [
+"God, I'm so tired. Is it truly over?",
+"My old priest said I'd never last. I lasted!",
+"Did you doubt, in all that time? Tell me."
+],
+"woman": [
+"Amen. Finally, amen.",
+"My voice is gone. God, you'll have to read lips.",
+"I've kept all-night vigils shorter than that fight."
+]
+},
+"after/Somebody is down | To the one who fell": {
+"man": [
+"Stay here, {n}. God can wait for you.",
+"I'm talking to god about you, {n}. Loudly.",
+"{n}, you needn't believe. I'll believe for you."
+],
+"woman": [
+"Say amen, {n}. Just so I hear you.",
+"{n}, follow my voice. Everyone complains that it carries.",
+"Still doubting, {n}? Then stay and argue with me."
+]
+},
+"after/I got hurt": {
+"man": [
+"God put me back on my feet!",
+"Down there I doubted. Only a moment. Forgive me, god.",
+"It hurts, praise god! I can still feel it!"
+],
+"woman": [
+"I'm up. God wasn't finished with me.",
+"Did I curse, lying there? God, I hope not.",
+"Help me find my beads. I fell on them."
+]
+},
+"after/It was very close | Nearly fell": {
+"man": [
+"I nearly met god, with all my sins on me.",
+"God's hand was under me. I felt it!",
+"They call me fearless when I preach. I was afraid."
+],
+"woman": [
+"Was that a warning, god? I'm listening.",
+"I always said I'd go gladly. I wasn't glad.",
+"I saw the gates. They were opening."
+]
+},
+"after/Barely standing | On their last strength": {
+"man": [
+"God is holding me up. My legs aren't.",
+"No sermon tonight. I haven't the breath.",
+"Get me home, god. I can't do it alone."
+],
+"woman": [
+"Amen... That's all I have left.",
+"If I fall, somebody say a psalm. Any psalm.",
+"I fasted nine days once. This is worse."
+]
+},
+"after/I felled the boss": {
+"man": [
+"God chose my hand for their leader. Mine!",
+"I struck down their leader. God, was that right?",
+"I'll light a candle for their leader. Somebody should."
+],
+"woman": [
+"The bishop wanted me quiet. I've just felled their leader!",
+"Did their leader ever pray? I should have asked first.",
+"Their leader kept them from god. I've ended that."
+]
+},
+"after/Torv did most of it": {
+"man": [
+"{n}, god worked hard in you just now.",
+"You did most of it, {n}. I'm envious. I'll confess it.",
+"Most of that was {n}. Thank god for {n}!"
+],
+"woman": [
+"Who sent you to us, {n}? You fought for everyone.",
+"Sit by me at prayers, {n}. You carried us today.",
+"Bless {n}, god. The rest of us hardly had to fight."
+]
+},
+"after/Torv felled one after another": {
+"man": [
+"Another sinner down, {n}! And another!",
+"{n}, is that an angel in your arm?",
+"They fall like wheat, {n}! It's in the scriptures!"
+],
+"woman": [
+"Amen, {n}! Amen! And amen again!",
+"{n} is going through those heretics like holy fire!",
+"Hallelujah, {n}! Don't leave one heretic standing!"
+]
+},
+"after/I felled several at once": {
+"man": [
+"All those sinners in one blow! Glory!",
+"God, that was you! I'm not that strong!",
+"So many at one stroke... I'll need a longer confession."
+],
+"woman": [
+"Down, the lot of you! Down before god!",
+"Be meek, they told me. Look, I've flattened a row!",
+"A full pew of heretics, flat on the floor!"
+]
+},
+"after/I hit them all": {
+"man": [
+"God's wrath, for all of you!",
+"I wish my sermons reached them all like that.",
+"Not one sinner missed! Now give yourselves up!"
+],
+"woman": [
+"There! God has a word for each of you!",
+"Everyone got some. God is generous.",
+"Did you all feel that? That was god!"
+]
+},
+"after/A perfect hit | It felled the enemy": {
+"man": [
+"God guided that! I barely aimed!",
+"That was a perfect blow. Thank him, not me.",
+"Is this pride? That blow was beautiful. God forgive me."
+],
+"woman": [
+"Oh! That one went through me like a hymn.",
+"Amen to that one!",
+"You saw that hit! How can anybody still doubt?"
+]
+},
+"after/A perfect hit | It did not fell": {
+"man": [
+"Still up? What devil is feeding you?",
+"I struck perfectly, god. Why didn't they fall?",
+"Stubborn sinner! That should have converted you!"
+],
+"woman": [
+"I can't strike better, god. Must I do it again?",
+"Years I've prayed for a blow like that. Fall, heretic!",
+"Perfect! Now kneel, heretic. I don't want to hit you again."
+]
+},
+"after/Worn down at last | Poison, fire or bleeding did it": {
+"man": [
+"That slow end was my doing. I'll confess it.",
+"God finished what I began. They're down!",
+"I kept praying for them until they dropped. Somebody should."
+],
+"woman": [
+"It worked away quietly, as god does. Now they're down.",
+"I'd hoped they would repent while there was time.",
+"They fell so long after. God, did it hurt them?"
+]
+},
+"after/I felled the last one | Out of strength": {
+"man": [
+"The last sinner's down. God, let me rest.",
+"The last one took all the strength god lent me.",
+"All down... I've breath for one word. Glory."
+],
+"woman": [
+"I gave it all, god. There's nobody left to fight.",
+"That's the last heretic. Let me lie here with god.",
+"No more heretics... God, hold me up a minute."
+]
+},
+"after/An enemy's perfect hit": {
+"man": [
+"Argh! The devil taught you that!",
+"That hurt! God, did you see that?",
+"You strike well, sinner. Come and serve god instead!"
+],
+"woman": [
+"Ow! Heretic! That was perfect!",
+"God, that hurt. Don't let me hate them.",
+"The saints bore worse. Oh, but it stings!"
+]
+},
+"after/I took a huge blow": {
+"man": [
+"Still standing! That's faith, sinner!",
+"Hit me again! God has hold of me!",
+"God, that was heavy. Thank you for my legs."
+],
+"woman": [
+"God built me to last, heretic!",
+"Oh, that was huge. God, stay close.",
+"I've knelt on cold stone for years. I can take that!"
+]
+},
+"after/Torv shielded me": {
+"man": [
+"{n}, god put you there! Right in front of me!",
+"That blow was my penance, {n}. You shouldn't suffer it.",
+"God will hear what you stopped for me, {n}."
+],
+"woman": [
+"I've found my guardian angel. It's {n}!",
+"You took that for me, {n}? Scripture calls that love.",
+"Show me where it hit, {n}. I'll lay hands on it."
+]
+},
+"after/Torv healed me": {
+"man": [
+"I felt god in your hands, {n}.",
+"{n}, you've healed me! I can preach again!",
+"I begged god for help, {n}, and you came."
+],
+"woman": [
+"Amen, {n}. That came just in time.",
+"{n}, they've made saints for less than that healing.",
+"I was slipping, {n}. You and god pulled me back."
+]
+},
+"after/What I packed helped": {
+"man": [
+"I grumbled about carrying it. Sorry, god. You knew.",
+"I prayed for an hour over what to pack. Worth it!",
+"It came from my bag, but thank god, not me."
+],
+"woman": [
+"It helped! Now laugh at my packing, you doubters!",
+"God, you think of everything. Even my bag.",
+"I blessed everything in my bag. That's why it helped."
+]
+},
+"after/We ran | Beaten, or it could not be won": {
+"man": [
+"Run! God will forgive us, now run!",
+"God, cover our backs! Go, go!",
+"Be martyrs some other day! Run!"
+],
+"woman": [
+"Out, out! God wants you living!",
+"Leave it all! You can't serve god dead!",
+"We've lost, god. Show us the way out!"
+]
+},
+"home/A good quest": {
+"man": [
+"God walked beside us. Did none of you feel him?",
+"Nobody badly hurt! Doubt that, if you dare.",
+"We won. Now will you come to prayers?"
+],
+"woman": [
+"Won, and all of us well! Amen!",
+"You see what faith does? We won, and we're all standing!",
+"God was kind on this job."
+]
+},
+"home/We won, but it cost us": {
+"man": [
+"We won. I'll beg god for the wounded all night.",
+"Don't you dare blame god for these wounds.",
+"Victory, and blood. God, was that needed?"
+],
+"woman": [
+"I can't sing for this win. Not with people bleeding.",
+"Was my faith too small? We won, but look at us.",
+"God loves you wounded ones best."
+]
+},
+"home/It failed": {
+"man": [
+"I'll fast tonight. This defeat is my sin.",
+"Don't lose your faith over one lost job. Please.",
+"We lost. I preached too much and fought too little."
+],
+"woman": [
+"We lost. God, what did you want from us?",
+"Don't say god left us. We lost, that's all.",
+"Send us back, please! That was god's work!"
+]
+},
+"home/We turned back in time": {
+"man": [
+"God said turn round. I argued with him.",
+"Turning back felt like sin. Was it?",
+"We're alive. God must still want us for something."
+],
+"woman": [
+"All alive! Turning back was god's mercy.",
+"I'd have marched on and died for god. Happily.",
+"When do we go back? God's still waiting there."
+]
+},
+"home/The boss fell easily | I did it": {
+"man": [
+"I'd hoped to convert their leader. There wasn't time.",
+"Don't thank me. God struck their leader down.",
+"That heretic led them? I'd barely started my sermon!"
+],
+"woman": [
+"Their chief fell at my feet! Glory!",
+"Send me a worse heretic! That leader was nothing.",
+"Their leader's down, and I'm still singing my hymn!"
+]
+},
+"home/The boss fell easily | Torv did it": {
+"man": [
+"Thank god for that leader, {n}. Out loud, please.",
+"{n}, their leader fell like wheat. Were you chosen?",
+"I'm jealous, {n}. God gave you their leader."
+],
+"woman": [
+"Their chief was nothing to you, {n}. God is great!",
+"Holy work, {n}! Their chief hardly stood a moment!",
+"I shouted praise god so loudly, {n}! Their leader just dropped!"
+]
+},
+"home/The boss was hard | I did it": {
+"man": [
+"One more blow, I begged. God gave it to me.",
+"Their chief's down! I'm still shaking. Praise god!",
+"I'll pray for that chief's soul. What a terrible fight."
+],
+"woman": [
+"Their chief is down. God, that was a long test.",
+"God made me stubborn. Their chief knows it now.",
+"I doubted, god. Right until their chief fell. Forgive me."
+]
+},
+"home/The boss was hard | Torv did it": {
+"man": [
+"Who held you up against that leader, {n}? God did.",
+"What a fight, {n}! Tell me you believe now.",
+"Rest, {n}. I'll thank god for that leader's fall."
+],
+"woman": [
+"Stubborn as a saint, {n}! You wore their chief down!",
+"{n}, that chief fought like a devil. You fought harder.",
+"I ran out of psalms, {n}! That chief wouldn't fall!"
+]
+},
+"home/The boss beat us": {
+"man": [
+"God isn't finished with their leader. Nor am I.",
+"How can a heretic be that strong?",
+"I told their leader to repent. They laughed at me."
+],
+"woman": [
+"Let their chief enjoy it. God saw everything.",
+"I called on god. Their chief was still stronger. Why?",
+"Beaten by their chief, a godless sinner! It burns!"
+]
+},
+"home/Torv did most of the fighting": {
+"man": [
+"{n}, you fought as if god was pushing you.",
+"Did god wake you early, {n}? You fought for everyone!",
+"Rest, {n}. You fought for us, I'll pray for you."
+],
+"woman": [
+"{n}, you did my share of god's work. I'm ashamed.",
+"I prayed for strength, and god gave it all to {n}!",
+"{n} fought hardest. Praise god, and get them a chair!"
+]
+},
+"home/Torv took the blows for us": {
+"man": [
+"Why you, {n}? I've been ready to suffer for years.",
+"Those blows were mine, {n}. I'll fast for you.",
+"God put you in front of us, {n}. I'm certain."
+],
+"woman": [
+"I'm not used to that, {n}. Only god shields me.",
+"Only saints take blows for others, {n}.",
+"God, be good to {n}. They took our blows."
+]
+},
+"home/What a moment Torv had": {
+"man": [
+"That was a miracle, {n}! Don't argue with me!",
+"{n}, did god speak to you out there?",
+"I'm writing to the temple about you, {n}."
+],
+"woman": [
+"{n}! Glory! What did I see out there?",
+"I've waited years for a sign, {n}. That was it!",
+"I screamed amen when you did that, {n}!"
+]
+},
+"home/I'm hurt": {
+"man": [
+"Healer! God has my soul, you take the rest.",
+"Fetch the healer. I'll sing hymns through the stitches.",
+"It hurts. God, it hurts. Where's the healer?"
+],
+"woman": [
+"Get me mended. God's work won't wait.",
+"I'm bleeding, god. Send somebody with clean hands.",
+"They said believers feel no pain. Lies! Help me!"
+]
+},
+"home/Torv is hurt": {
+"man": [
+"Healer, quickly! God isn't ready for {n}!",
+"{n}, say the psalm with me until the healer comes.",
+"Take {n} to the healer. I'll light the candles."
+],
+"woman": [
+"Hold on, {n}! God has your other hand.",
+"Take my strength, god. Give it to {n}. They're hurt.",
+"Does it hurt badly, {n}? Swear if you must. God understands."
+]
+},
+"home/I nearly died": {
+"man": [
+"I nearly met god. I had so many questions ready.",
+"Nearly dead, and I wasn't afraid. Well... a little.",
+"God sent me back. And some of you still doubt!"
+],
+"woman": [
+"Death had me, and god said no! Glory!",
+"Almost dead, and I forgot all my psalms!",
+"I could have died out there. God, what am I for?"
+]
+},
+"home/Torv nearly died": {
+"man": [
+"God gave {n} back. I'd been bargaining hard.",
+"{n} was nearly gone. I was angry with god.",
+"Pray with me now, {n}. You nearly died unblessed!"
+],
+"woman": [
+"I wasn't ready to bury you, {n}. God knew.",
+"Don't you dare die and meet god without me, {n}.",
+"Death came too close, {n}. I'm praying at your door tonight."
+]
+},
+"home/All the pay": {
+"man": [
+"All our pay! Can we build a chapel now?",
+"Full pay. Don't let it come between you and god.",
+"Full pay! Now, how much of it goes to god?"
+],
+"woman": [
+"All our pay! I want candles. Big, holy ones.",
+"The whole pay! Quick, who'll sing praise with me?",
+"Full pay. I begged god for it all night."
+]
+},
+"home/Part of the pay": {
+"man": [
+"Some of our pay's missing. Theft is a sin!",
+"Short pay. God still gets his tenth of mine.",
+"They held some back? Let me tell them about hell."
+],
+"woman": [
+"God counts coins too. That client still owes us.",
+"Let me write to that client. Short pay is wickedness!",
+"They promised us more. God heard that promise."
+]
+},
+"home/No pay": {
+"man": [
+"No pay? Let that client repent, and then pay!",
+"Not paid! God knows what we're owed. I told him.",
+"No pay. Forgive me, god, I'm furious."
+],
+"woman": [
+"No pay? Then we fast! It's good for the soul.",
+"Not paid... Is god angry with us?",
+"Unpaid! Let me preach at that client's door all night."
+]
+},
+"home/We found something": {
+"man": [
+"God put this in our way. Don't argue.",
+"We found this on the road. What does god intend?",
+"Wait! Let me bless what we found."
+],
+"woman": [
+"We weren't looking, and there it was! God is generous!",
+"God, what should we do with what we found?",
+"When we found it, I shouted glory!"
+]
+},
+"home/What I packed was worth it": {
+"man": [
+"I prayed over my pack for an hour. It helped!",
+"It helped us, what I packed. I feel chosen.",
+"God told me to pack that. I nearly didn't listen."
+],
+"woman": [
+"Laugh at my packing, all of you. God didn't!",
+"Let me pack for everyone. God made mine useful!",
+"I want it blessed. What I packed served us well!"
+]
+},
+"home/I never needed what I packed": {
+"man": [
+"All that carrying for nothing. I'll call it penance.",
+"What I packed stayed packed. I trusted god too little.",
+"I didn't need it. God must have been carrying me."
+],
+"woman": [
+"Didn't need it. Faith was enough.",
+"Never used it! Was god testing my back?",
+"Never needed it! Praise god, nothing went that wrong."
+]
+},
+"home/Packed it and got hurt anyway": {
+"man": [
+"Hurt anyway! Did I trust my pack over god?",
+"Ow! I even said a blessing over what I packed!",
+"Hurt, with all I packed! God, was I too proud?"
+],
+"woman": [
+"What I packed didn't save me. Only god saves. Ouch!",
+"Ow! Praise god! Ow! So much for packing!",
+"I'm hurt, packing and all. Pray with me, somebody."
+]
+},
+"home/I did well on the way | At a curio": {
+"man": [
+"I'm no clever man. God got me past that bit.",
+"The monks called me clumsy. I managed that tricky bit!",
+"That tricky bit terrified me. I hummed a psalm throughout."
+],
+"woman": [
+"I did that tricky bit with my eyes on god.",
+"The temple never let me try anything tricky. Look now!",
+"I managed it! My knees knocked, but I believed."
+]
+},
+"home/Torv did well on the way": {
+"man": [
+"I was praying us past it. {n} was quicker.",
+"How did you manage that, {n}? Was it a vision?",
+"I doubted you back there, {n}. Me, doubting! Forgive me."
+],
+"woman": [
+"You never even called on god, {n}! You just managed it!",
+"I wanted to manage that one, {n}. Envy's a sin, sorry.",
+"That tricky bit showed me, {n}. You have god's gift."
+]
+},
+"home/I failed on the way": {
+"man": [
+"I rushed ahead of god, and it went wrong.",
+"Forgive me. I was so sure god said yes.",
+"I failed at that. Please don't think less of god."
+],
+"woman": [
+"I failed, and I swore. Both sins are mine.",
+"I'm better with scripture than with tricky things. Sorry.",
+"I botched it. Don't blame the devil."
+]
+},
+"home/Torv failed on the way": {
+"man": [
+"Don't brood over that mistake, {n}. Come and confess it.",
+"I saw it go wrong, {n}. I prayed too late.",
+"Ask god before you try that again, {n}."
+],
+"woman": [
+"The saints made worse mistakes, {n}. I can list them.",
+"One slip, {n}. I still believe in you.",
+"Some devil spoiled that for you, {n}. I'm sure of it."
+]
+},
+"week/I went up a level": {
+"man": [
+"God made me stronger. Now find me a doubter!",
+"I'm stronger! Quick, what does god want done?",
+"I've grown stronger. Sin had better run."
+],
+"woman": [
+"Is this new strength mine? No. God's only lending it.",
+"I feel god in my very bones.",
+"I asked god for strength. He sent too much! Praise him!"
+]
+},
+"week/I could, but my heart isn't in it | Morale too low to level": {
+"man": [
+"God's offering me strength. I can't lift my hands.",
+"Tell god I'm sorry. I can't rise to it.",
+"I should grow stronger. Pray for me, I've no fire."
+],
+"woman": [
+"There's strength waiting for me. I feel unworthy of it.",
+"I should be rising. I only want to kneel.",
+"Could god lend my strength to somebody happier?"
+]
+},
+"week/I got worse | Morale fell": {
+"man": [
+"I even stumble over my psalms now.",
+"Does god see how badly I'm working?",
+"My hands serve god, and they're failing. I'm ashamed."
+],
+"woman": [
+"I was a sharp blade for god. I've gone blunt.",
+"The doubters will see me fumbling. I can't bear it.",
+"I'm getting worse at everything. Is it a punishment?"
+]
+},
+"week/I got better at my skill": {
+"man": [
+"I've improved! God must have plans for it.",
+"See how well that went? Now do you believe?",
+"My hand didn't shake. Somebody was guiding it."
+],
+"woman": [
+"Should I be proud of this skill? Pride's a sin.",
+"I begged god for this skill. He heard me!",
+"It goes better when I talk to god aloud."
+]
+},
+"week/My training is done": {
+"man": [
+"Lessons over. Now I can serve god properly!",
+"Give me a task. God didn't teach me for nothing.",
+"I've learnt it. Tell the old priest, he'd weep."
+],
+"woman": [
+"I swore an oath I'd finish. I've finished.",
+"My teacher deserves a sainthood. I'm finally done.",
+"All learnt! I went down on my knees and wept."
+]
+},
+"week/A week of lessons": {
+"man": [
+"My teacher never mentioned god. I did.",
+"So many lessons! I said a psalm before each one.",
+"Lessons all week. Does god mind that I struggled?"
+],
+"woman": [
+"I'm learning, god! Be patient with me.",
+"I learn my lessons like scripture. Very loudly.",
+"I prayed to learn faster. God says practise."
+]
+},
+"week/I taught somebody": {
+"man": [
+"We started each lesson with a hymn. A long one.",
+"Was I too fierce a teacher? I get carried away.",
+"I prayed for my pupil every night. By name."
+],
+"woman": [
+"God, grant my pupil patience. I'm a lot to bear.",
+"My pupil has a good soul. I've checked.",
+"I begged god for the right words all week. Teaching's hard!"
+]
+},
+"week/A week of work": {
+"man": [
+"My back aches for god. I'm glad of it.",
+"Did god like my work? Did you?",
+"A week's work, and a hymn for each hour of it."
+],
+"woman": [
+"That week's labour was for god. The blisters too.",
+"I'm worn out. It's a holy sort of tired.",
+"All week I laboured, and nobody joined my psalms."
+]
+},
+"week/A week without a job": {
+"man": [
+"A week idle! The devil loves a man like that.",
+"No work? Send me a doubter, at least.",
+"Nothing to do all week but count my sins."
+],
+"woman": [
+"God, have I displeased you? A whole week without work!",
+"I prayed all week. Now give me something to do.",
+"Heretics out there, and I sat here all week!"
+]
+},
+"week/A week in bed": {
+"man": [
+"Let me up! God's work is piling up.",
+"God healed me! Look, I'm standing! Praise him!",
+"I wept in that sickbed. God sat up with me."
+],
+"woman": [
+"Who looked in on me? I'll mention you to god.",
+"I've preached to that sickroom wall for a week.",
+"I bargained with god in that sickbed. Now I owe him."
+]
+},
+"week/Came home hurt": {
+"man": [
+"Patch me up. God isn't finished with me.",
+"It hurts. Sing me a hymn, would you?",
+"I'm wounded, and still I say god is good!"
+],
+"woman": [
+"I bled, and I didn't curse once!",
+"Was I too proud? Is that why I'm wounded?",
+"Bind it tight. I'll shout psalms."
+]
+},
+"week/Healed": {
+"man": [
+"God mended me. The bandages helped.",
+"The pain's gone. I must light a candle.",
+"I'm healed, and I owe god a very long hymn."
+],
+"woman": [
+"Healed! I can kneel for hours again.",
+"I promised god I'd be kinder if it healed.",
+"Look, it's healed! That's a miracle, you heathen!"
+]
+},
+"week/Back from working for a client": {
+"man": [
+"The client believes now. It took all week.",
+"I'm back! That client had no altar. I built one.",
+"Must you lend me to sinners? I'm worn out."
+],
+"woman": [
+"The client was hiding from me by the third day.",
+"I'm home! Have you all been sinning without me?",
+"I prefer your sins to that client's. Let me stay."
+]
+},
+"week/Raised spirits": {
+"man": [
+"I'm so happy! God must be smiling at me.",
+"I could hug a heretic this morning!",
+"The gloom's gone. Thank god, and thank you for waiting."
+],
+"woman": [
+"I woke up shouting hallelujah. Sorry about that!",
+"Oh god, I'd forgotten what joy is like!",
+"Come here, doubter. Share this joy with me!"
+]
+},
+"week/Low spirits": {
+"man": [
+"God's gone quiet. I'm frightened.",
+"Sit by me. Tell me god's still there.",
+"You all count on my faith. I'm so tired."
+],
+"woman": [
+"What if nobody's listening up there? Don't answer.",
+"I'm too sad to scold a sinner.",
+"I knelt all night. The sorrow didn't lift."
+]
+},
+"week/Too little food": {
+"man": [
+"I know fasting. This is just hunger, and it hurts.",
+"So hungry... Even my hymns come out weak.",
+"Was this a fast? Nobody told me which saint."
+],
+"woman": [
+"I've begged at temple doors. I ate better there.",
+"I'm starving, and gluttony is all I think of.",
+"God, please, some soup. Any soup."
+]
+},
+"week/Nothing to drink": {
+"man": [
+"God sends the rain. Couldn't we catch some?",
+"Water, for god's sake! I mean it.",
+"I dreamt I drank the temple font dry."
+],
+"woman": [
+"Who'll listen to a prophet croaking with thirst?",
+"Is this thirst a trial, god? I'm not winning it.",
+"I'm parched! Even sinners get water."
+]
+},
+"week/No way to wash": {
+"man": [
+"I can't stand before god smelling like this.",
+"My soul's clean. The rest needs water.",
+"A week unwashed! Even the devil would step back."
+],
+"woman": [
+"I itch. The saints never mention the itching.",
+"I'm filthy! Would you take a blessing from me?",
+"Holy water, plain water, I'd wash in either."
+]
+},
+"week/No proper clothes": {
+"man": [
+"God clothed the sheep. Am I less than a sheep?",
+"Who'll listen to a preacher dressed like this?",
+"God loves a humble man. He'd still want me dressed properly!"
+],
+"woman": [
+"Vanity's a sin. So is leaving me in rags!",
+"I'd wear sackcloth gladly. Have you got any?",
+"The sisters at the temple would faint at these clothes."
+]
+},
+"week/No medicine": {
+"man": [
+"No medicine? Then god must watch us closely.",
+"I trust god. I'd still like some medicine in.",
+"Buy medicine! God gave us healers for a reason."
+],
+"woman": [
+"Miracles are rare. Fetch us some medicine.",
+"God, hold off the fevers till we've got medicine.",
+"I've sat with the dying. Please, buy some medicine."
+]
+},
+"week/Nothing to do for fun": {
+"man": [
+"Nothing to do for fun? I know ninety hymns!",
+"Even god rested. Can't we have a game?",
+"I'm bored. Don't tell god."
+],
+"woman": [
+"I'll act out a saint's death. Who'll watch?",
+"Let's dance! God never said we couldn't.",
+"I've had no fun. I've been judging everybody instead."
+]
+},
+"week/A bad place to sleep": {
+"man": [
+"I've slept on temple floors. This bed is worse.",
+"That bed made me swear. Me!",
+"God made the night for sleeping. Find me a better bed."
+],
+"woman": [
+"I'd sooner kneel by that bed than lie in it.",
+"Martyrs had softer beds than mine!",
+"Does god see where you've put me to sleep?"
+]
+},
+"week/Something new to eat | The first time": {
+"man": [
+"God made this too? What else has he hidden?",
+"New food! Wait, let me say grace over it.",
+"All these years, and god never told me about this!"
+],
+"woman": [
+"Is it a sin to like new food this much?",
+"Taste this, doubter, and then argue with me!",
+"God saved this taste for me. I could weep."
+]
+},
+"week/Something new to drink": {
+"man": [
+"What is this drink? I can feel my soul!",
+"God thought of this drink? He's cleverer than I knew.",
+"Is this allowed? I've never drunk it before."
+],
+"woman": [
+"Oh! That went down like a blessing. What is it?",
+"Pour one for the doubters. This new drink will convert them!",
+"Bless whoever made this drink! Bless them twice!"
+]
+},
+"week/Something new to wash with": {
+"man": [
+"Is it vanity to smell this good? I'll ask god.",
+"Some saints never washed. Was I wrong to copy them?",
+"Years of preaching at fish markets, and now I'm clean!"
+],
+"woman": [
+"Smell that! And you still doubt there's a god?",
+"My soul's clean. Now the rest can match.",
+"Thank you, god. I needed that."
+]
+},
+"week/New clothes": {
+"man": [
+"Is this too fine for a servant of god?",
+"They called me the ragged prophet. Not any more!",
+"Some beggar needs this more. Should I give it away?"
+],
+"woman": [
+"God dressed me today. He has good taste.",
+"The temple only handed me dead priests' things.",
+"Will they listen better when I preach in this?"
+]
+},
+"week/New medicine": {
+"man": [
+"I once told a sick man faith was enough. Never again.",
+"God hid a cure in the world, and we found it!",
+"Will it mend my throat? I've sermons to give."
+],
+"woman": [
+"Amen! Fewer deathbeds for me to sit at.",
+"Does it cure doubt? I know who needs some.",
+"Heal up, sinners. God isn't finished with you."
+]
+},
+"week/Something new for fun": {
+"man": [
+"Is it wicked that I'm longing for evening?",
+"God made evenings for this too. I'm almost sure.",
+"One evening without a sermon. I'll try."
+],
+"woman": [
+"Fun isn't a sin. I looked it up.",
+"Enjoy yourselves tonight! Evening prayers come straight after.",
+"God, forgive me. I laughed right through my prayers."
+]
+},
+"week/A better room": {
+"man": [
+"I've slept in ditches for my faith. Now this!",
+"God, don't let me grow soft in there.",
+"Did I earn this, or is god testing me?"
+],
+"woman": [
+"Look what god put in my room!",
+"At the temple I had a mat and a candle.",
+"I cried when I saw my room. God is too kind."
+]
+},
+"week/Enjoyed something this week | Any need": {
+"man": [
+"God was in that. I felt him!",
+"I'd have made a terrible hermit. I liked that too much.",
+"Say what you like, sinner, that was a miracle."
+],
+"woman": [
+"I enjoyed myself. Must I confess that?",
+"Heaven must be like that, only longer.",
+"And some people say there's no god! After that!"
+]
+},
+"week/We ran out of something": {
+"man": [
+"Gone? Then we fast, and we fast gladly!",
+"I asked god for more. He said to ask you.",
+"I've gone without for my faith. I can do it again."
+],
+"woman": [
+"Who took more than their share? God saw you.",
+"We wasted it, didn't we? God forgive us.",
+"I should have prayed over the stores. I'm sorry."
+]
+},
+"week/Something is running low": {
+"man": [
+"God is warning you, leader. Buy more!",
+"I've begged at doors for god. I'll beg for this.",
+"Share what's left, sinners. God hates a hoarder."
+],
+"woman": [
+"Let the others have mine. God keeps me going.",
+"Lord, make it last till market day.",
+"It's running out. Is god angry with somebody here?"
+]
+},
+"week/A new building": {
+"man": [
+"God, keep fire and lightning off this roof.",
+"I want scripture carved over the door. May I?",
+"I've preached in barns. This is a palace!"
+],
+"woman": [
+"Wait! Let me bless the doorstep first.",
+"I'm walking round it seven times. For god.",
+"Every wall of it stands because god allows it."
+]
+},
+"week/A building got better": {
+"man": [
+"I asked god for this! He listened!",
+"Now the faithful and the doubters can both fit.",
+"Don't grow proud of it, leader. I already have."
+],
+"woman": [
+"Bigger! Now god has more room in there.",
+"My voice will carry beautifully in there. Amen!",
+"See how god improves things? You could be next."
+]
+},
+"week/We made something new | The one who made it": {
+"man": [
+"God, I was so sure I'd ruin it.",
+"Take it, doubter. Faith made that.",
+"Years of sermons, and here's something of mine you can touch!"
+],
+"woman": [
+"God made it. He only borrowed my hands.",
+"The first one should go to god. May it?",
+"Check it for faults. God already has."
+]
+},
+"week/We finished somebody's order": {
+"man": [
+"We promised, god heard us, and we delivered!",
+"Give a tenth of the pay to god, leader.",
+"May it serve them well, even if they're heathens."
+],
+"woman": [
+"Did they thank god, or only us?",
+"I hid a little prayer in with their order.",
+"Does our client believe? I could visit."
+]
+},
+"week/We found a recruit | A new person waits at the door": {
+"man": [
+"Is this the one I asked god for?",
+"Somebody took me in, muddy and shouting. Do the same.",
+"I'll whisper. My preaching frightens newcomers."
+],
+"woman": [
+"God has found us somebody. Don't scare them off.",
+"Leave me alone with them. One short sermon.",
+"If they doubt, take them anyway. I'll manage."
+]
+},
+"week/We took a captive": {
+"man": [
+"What sin brought you into a cage, stranger?",
+"They put me in the stocks for preaching. Courage, captive!",
+"Do you believe, captive? I've got all night."
+],
+"woman": [
+"A soul in a cage! Where are my scriptures?",
+"God can see into cages, captive. Take heart.",
+"Be kind to the captive. God is counting."
+]
+},
+"week/We found a relic": {
+"man": [
+"I walked barefoot to see relics. This one came to us!",
+"Is it a sign? God, speak plainly for once!",
+"Old as scripture, maybe. I could weep."
+],
+"woman": [
+"God kept this safe for us. Careful now!",
+"Whose altar did this come from? I must know.",
+"If it's a false god's, I'm watching it."
+]
+},
+"week/A rare recruit": {
+"man": [
+"Is this who the prophets wrote about?",
+"Don't worship them, sinners! There's only one god!",
+"With that one and god beside us, who'd dare fight?"
+],
+"woman": [
+"Lord, I'm jealous. Help me welcome them.",
+"Take them, leader! You don't refuse an angel.",
+"God doesn't make many like that. Open the gate!"
+]
+},
+"week/A rare captive": {
+"man": [
+"The mighty fall, captive. God still wants you.",
+"All that gold! God, get it out of my head.",
+"Was it pride that got you caught, captive?"
+],
+"woman": [
+"Worth a fortune? Their soul's worth more.",
+"That captive will tempt us all to greed.",
+"Let me convert this one. Imagine who'd follow!"
+]
+},
+"week/A rare relic": {
+"man": [
+"Hush! God is very close to this one.",
+"Pilgrims will come! Leader, we'll need more beds.",
+"Sell that and I'll weep, leader. Truly."
+],
+"woman": [
+"Now do you believe? Look at it!",
+"I'm keeping vigil beside it tonight. Don't argue.",
+"God, you let me see this. Me!"
+]
+},
+"week/I'm new here | My first week": {
+"man": [
+"God said to walk until I'm wanted. Can I stop?",
+"Do they call me the preacher yet? I'd like that.",
+"One week here. God, please let them keep me."
+],
+"woman": [
+"So many doubters here! I'm needed.",
+"God was right about this place. I'm staying.",
+"I prayed for a home. Is it this one, god?"
+]
+},
+"week/Somebody joined us": {
+"man": [
+"Welcome, sinner! We're all sinners here. Sit by me.",
+"God, help me not to shout at the new one.",
+"Has anybody warned the newcomer about my dawn sermon?"
+],
+"woman": [
+"Welcome! Do you believe? Take your time. Not too long.",
+"One more soul under our roof. Thank god!",
+"I prayed for somebody new, and here they are!"
+]
+},
+"week/Somebody became a thrall": {
+"man": [
+"Whoever mocks our thrall answers to me, and to god.",
+"God made them free. What have we done?",
+"Scripture says to free the captive. Read it, leader!"
+],
+"woman": [
+"God has no thralls. Remember that, leader.",
+"I serve god gladly. Our thrall never chose this.",
+"The new thrall prays beside me, not behind me."
+]
+},
+"week/Somebody left us": {
+"man": [
+"Go after them, leader! A shepherd would.",
+"I've walked out of towns angry. It's a cold road.",
+"God, why didn't I see they were so unhappy?"
+],
+"woman": [
+"I wasn't finished saving that one!",
+"God, walk with them. They wouldn't have me.",
+"Leave a lamp at the gate. God takes people back."
+]
+},
+"week/You sent somebody away": {
+"man": [
+"God forgives, leader. Couldn't you?",
+"Whole towns have driven me out, leader. It hurts for years.",
+"I'd have begged you to let them stay."
+],
+"woman": [
+"Did god agree to sending them away?",
+"I'm praying for them on the road. Will you join me?",
+"Their soul was my job, leader. I wasn't finished."
+]
+},
+"week/Somebody was sold | A thrall or captive": {
+"man": [
+"That money is cursed, leader. Give it away!",
+"You sold them, and I didn't shout. God, forgive me.",
+"Buy them back! I'll go hungry to pay for it."
+],
+"woman": [
+"You sold a soul, leader. God was watching.",
+"Repent! That was a person you sold!",
+"What price did you take? God will ask."
+]
+},
+"week/Somebody escaped": {
+"man": [
+"I was so close to saving that one!",
+"Run, heretic! God runs faster!",
+"Who will I preach to at night now?"
+],
+"woman": [
+"Runaway, find a temple! They'll feed you there!",
+"God, walk beside that runaway. The roads are cruel.",
+"Who slept on watch? Confess, I'll hold your hand."
+]
+},
+"week/Torv and I are friends": {
+"man": [
+"{n} sat through my whole sermon. Awake!",
+"God picked you for me, {n}. Good choice.",
+"I like {n}. Even the doubting parts."
+],
+"woman": [
+"I caught {n} humming my hymn! My friend!",
+"Tell me your sins, {n}. I'll tell you mine.",
+"Others hush me, {n}. You ask me about god."
+]
+},
+"week/Torv is my best friend": {
+"man": [
+"{n} knows I get scared when god goes quiet.",
+"If heaven won't have {n}, I'll argue.",
+"Scold me, {n}. From you I'll listen."
+],
+"woman": [
+"{n}, if I ever lose my faith, come find me.",
+"No sermon today, {n}. Just stay with me.",
+"God knows my worst sin. Now {n} does too."
+]
+},
+"week/Torv is my rival": {
+"man": [
+"{n} beat me? Then I'll fast and try again.",
+"God is watching us both, {n}. Stand up straight!",
+"I envy {n}. God, burn it out of me!"
+],
+"woman": [
+"Did you practise today, {n}? God saw me practising.",
+"{n} is my holy trial, and I'll pass it!",
+"Pride is a sin, {n}. So stop winning!"
+]
+},
+"week/Torv is my enemy": {
+"man": [
+"Heretic! Yes, you, {n}!",
+"{n} laughed at god. To my face!",
+"God loves {n}. I can't manage it."
+],
+"woman": [
+"Don't you dare say amen beside me, {n}!",
+"{n} called my faith a sickness. I won't forget.",
+"I left {n} out of my blessing. On purpose."
+]
+},
+"week/Torv and I drifted apart": {
+"man": [
+"Did I preach too much, {n}?",
+"{n} used to argue about god with me. I miss it.",
+"I still name {n} to god every night."
+],
+"woman": [
+"Who sings the low part now, {n}? I miss you.",
+"We never quarrelled, {n}. I'd have confessed it.",
+"Only good morning, {n}? We used to talk till prayers."
+]
+},
+"week/Torv and I made peace": {
+"man": [
+"I called {n} a heretic. I've taken it back.",
+"Come here, {n}. All is forgiven. All of it!",
+"God forgave {n} at once. I took longer."
+],
+"woman": [
+"I was proud, {n}. God had words with me.",
+"{n}, I've burned my list of your sins.",
+"Sing with me, {n}. We've wasted enough hymns angry."
+]
+},
+"week/Torv and I are in love": {
+"man": [
+"I keep losing my place in scripture. It's {n}.",
+"{n} loves me! Did you hear that, heaven?",
+"I prayed for courage, and then I kissed {n}!"
+],
+"woman": [
+"I blushed through the whole psalm. {n} was looking.",
+"God is love, they told me. Now I see, {n}!",
+"Does god mind sharing me with you, {n}?"
+]
+},
+"week/Torv and I are engaged": {
+"man": [
+"May I preach at our own wedding, {n}?",
+"I thought I'd only ever have god. Now {n}!",
+"I'll swear it before god, {n}. Loudly."
+],
+"woman": [
+"Choose the wedding hymns with me, {n}. All nine.",
+"I prayed for you before I knew your name, {n}.",
+"Once we're married, {n}, we'll wake at dawn and pray."
+]
+},
+"week/Torv and I got married": {
+"man": [
+"God joined us, {n}. Let anyone try undoing it!",
+"My voice broke on the vows, {n}. Mine!",
+"We'll kneel side by side now, {n}. Every morning."
+],
+"woman": [
+"I shouted amen at our wedding, {n}. No regrets.",
+"Bless this marriage, god. Bless {n} most.",
+"My {n}! Married! God, I'll never ask for more!"
+]
+},
+"week/Torv and I are in trouble | A couple who quarrel": {
+"man": [
+"{n} says I listen to god and nobody else.",
+"I preach at {n} when I should say sorry.",
+"God, teach me to be quiet. {n} needs it."
+],
+"woman": [
+"I forgive sinners all day, {n}. Why not you?",
+"Don't roll your eyes at my psalms, {n}!",
+"When {n} and I quarrel, I can't sing my hymns."
+]
+},
+"week/Torv and I broke up": {
+"man": [
+"{n} wanted less god. There isn't less.",
+"I was sure god meant {n} for me. So sure.",
+"Three days of fasting, and I still miss {n}."
+],
+"woman": [
+"God still has me. {n} doesn't.",
+"Don't say god is testing me. I loved {n}.",
+"I wanted {n} to believe. I wanted it too hard."
+]
+},
+"week/Torv and I are divorced": {
+"man": [
+"I swore to god I'd keep {n}. I didn't.",
+"God, look after {n}. It isn't my place now.",
+"I still leave {n} room when I kneel."
+],
+"woman": [
+"You tell the temple, {n}. I can't say divorced aloud.",
+"I prayed for our marriage, {n}. God said no.",
+"Was I married to god more than you, {n}?"
+]
+},
+"week/Torv and I are together again": {
+"man": [
+"{n} came back! Miracles, you doubters! Miracles!",
+"I've repented, {n}. Of the sulking too.",
+"God gets my mornings, {n}. The evenings are yours."
+],
+"woman": [
+"God, I won't preach {n} out the door again.",
+"You're mine again, {n}! Amen, amen, amen!",
+"I lit a candle for us every night, {n}. It worked!"
+]
+},
+"week/Torv is my family | They find out": {
+"man": [
+"God hid {n} from me all this time!",
+"Tell me, {n}, were any of our family believers?",
+"We're kin, {n}. I'm saving your soul first."
+],
+"woman": [
+"Do we have a family hymn, {n}? We will.",
+"I was alone with god. Now I've family, {n}!",
+"Are you stubborn about god too, {n}? It's our blood!"
+]
+},
+"week/My family is in our cage | Kin taken captive": {
+"man": [
+"Let me in there. I'll kneel with my family.",
+"Heretic or not, that's my family! Open up!",
+"Free my family, or answer to god!"
+],
+"woman": [
+"You caged my family. I can't bless that.",
+"Take my holy book to the cage. That's my family.",
+"I've preached to captives. Never to my own family."
+]
+},
+"week/The week's news | An event": {
+"man": [
+"That was god! Who else would it be?",
+"Doubt me now! Go on, after this week!",
+"A week like that? Everybody repent, to be safe."
+],
+"woman": [
+"God, a quieter week next, please.",
+"This week goes in my holy book. In ink!",
+"Come to my sermon tonight! This week needs explaining."
+]
+},
+"week/A long event is over": {
+"man": [
+"God has ended it at last. Amen!",
+"It's over, and we still believe. Don't we?",
+"Now it's finished, who found god? Hands up!"
+],
+"woman": [
+"All those weeks, god never left. Did you notice?",
+"It's over! I'll sing hymns till my voice goes.",
+"What do you want of me now, god? It's over."
+]
+},
+"week/Spring comes": {
+"man": [
+"Buds on dead wood! Explain that, heretics!",
+"The river's warming up. Who wants to be baptised?",
+"Smell that wet earth. God has been up early."
+],
+"woman": [
+"Hear those birds? That's a spring hymn!",
+"I found god one spring. There was blossom everywhere.",
+"I want a little temple garden this spring. Who'll dig?"
+]
+},
+"week/Summer comes": {
+"man": [
+"You call this summer hot? Hell is hotter. Repent!",
+"I'm preaching outdoors all summer. Bring a hat.",
+"Sunrise comes so early now! More day for god."
+],
+"woman": [
+"Bless every bit of shade this summer.",
+"God turned up the sun! Praise him, and sweat!",
+"Summer already? I've so many souls to reach."
+]
+},
+"week/Autumn comes": {
+"man": [
+"The first loaf of the harvest goes to god.",
+"Hide in the autumn fog, heretic. God still sees you.",
+"Autumn! God is shaking the trees. Listen to him!"
+],
+"woman": [
+"Bring apples to my sermon! It's autumn!",
+"Autumn again. I'll need more candles for evening prayers.",
+"God paints the whole wood red, and you still doubt?"
+]
+},
+"week/Winter comes": {
+"man": [
+"Snow! God has made everything clean.",
+"This floor is like ice. I'll kneel anyway.",
+"Anyone cold tonight, knock. God and I are up."
+],
+"woman": [
+"Frost on the window! God drew that.",
+"God, keep every traveller warm this winter.",
+"The temple was freezing every winter. I loved it."
+]
+},
+"paper/Goods came in": {
+"man": [
+"God sent us all this! Who still doubts him?",
+"Let me carry it in. It's god's gift.",
+"Praise god! Now, who needs it more than we do?"
+],
+"woman": [
+"Kneel first. Unpack after.",
+"I grumbled at god this morning. Now I'm ashamed.",
+"Does anybody still call this luck? Come here."
+]
+},
+"paper/Goods stolen or spoiled": {
+"man": [
+"Thief or mould, god saw it happen.",
+"I'll fast until we've made it good.",
+"Maybe god wants us to need less. I'm trying."
+],
+"woman": [
+"The devil's been in our stores! I can feel it!",
+"Don't curse over it. God has ears.",
+"I'll sleep in the stores with my scripture. Let evil try."
+]
+},
+"paper/Gold came in": {
+"man": [
+"Now we can build god a proper altar!",
+"A tenth of it is god's. I'll carry it there.",
+"Gold frightens me. My mind wanders off from him."
+],
+"woman": [
+"We didn't earn this. God wants something from us.",
+"I'd spend it all on prayer books. Hide it from me.",
+"God didn't send you gold for dice!"
+]
+},
+"paper/Gold stolen": {
+"man": [
+"Somebody sinned here. I'll hear the confession, any hour.",
+"God, forgive whoever did this. I can't yet.",
+"It was only gold. We still have god!"
+],
+"woman": [
+"I'm shaking. God, take this anger off me.",
+"Weep if you must. Then come and kneel with me.",
+"We trusted that purse more than god. I did too."
+]
+},
+"paper/A building does well": {
+"man": [
+"God is working in there! I can feel it!",
+"Holy water on the door. I told you!",
+"Do they know who to thank? I'll go and explain."
+],
+"woman": [
+"Angels! There are angels in the rafters, I'm certain!",
+"Can I say my dawn prayers in there?",
+"They always hush me in there. God isn't hushing now!"
+]
+},
+"paper/A building does badly": {
+"man": [
+"There's a doubter in there. I'll find them.",
+"Do they start work with a psalm? They should.",
+"God, put some strength in those tired hands."
+],
+"woman": [
+"Has anybody said grace in there lately?",
+"Out, devil! Leave that workshop alone!",
+"I'll kneel on their doorstep until it goes better."
+]
+},
+"paper/Somebody works better": {
+"man": [
+"That's god in their arms! I know the signs!",
+"Which psalm do they work to? I must know.",
+"I'm jealous. Forgive me, god, I'm so jealous."
+],
+"woman": [
+"God chose somebody this week. Not me. I'm glad. Truly.",
+"You're shining! That's god, don't wipe it off!",
+"Don't flatter them. Tell them who sent it."
+]
+},
+"paper/Somebody works worse": {
+"man": [
+"Something is eating at their faith. Let me talk to them.",
+"Don't scold them! God is patient. We can be too.",
+"They're in my prayers tonight. First on the list."
+],
+"woman": [
+"Do they doubt? I doubted once, for one afternoon.",
+"Kneel with me, tired one. You needn't talk.",
+"Leave them be. God is wrestling with them."
+]
+},
+"paper/A whole group works better": {
+"man": [
+"So my sermon worked! I'll give a longer one.",
+"This is worship! God, look at them!",
+"Don't stop! I'll bring the hymns to you."
+],
+"woman": [
+"It's a revival! I've waited years for this!",
+"Amen! Amen! Look at them all!",
+"So many busy hands. Now fold them, just once."
+]
+},
+"paper/A whole group works worse": {
+"man": [
+"Wake up, sinners! God is up already!",
+"Was it my sermon? My brother says I go on.",
+"Come to the dawn service. You'll feel better, I swear."
+],
+"woman": [
+"Sloth! It's sloth, and it's catching!",
+"I'll knock on all your doors at dawn. With scripture.",
+"They're losing heart, god. Tell me what to say."
+]
+},
+"paper/Something is free this week | A need costs nothing": {
+"man": [
+"Of course it's free. God made it!",
+"Take yours, and say thank you upwards.",
+"Give the doubters some too. God would."
+],
+"woman": [
+"Not one coin! Now will you believe?",
+"Say grace before you touch it. Free or not.",
+"Such a small thing, and god remembered we need it."
+]
+},
+"paper/We use less this week": {
+"man": [
+"You're fasting! At last, you're all fasting!",
+"Could the spare go to god's poor? I'll take it.",
+"Who's going without? Tell me it's for god."
+],
+"woman": [
+"Not greedy this week! God, did you see them?",
+"In my leanest winter, god sat right beside me.",
+"Was it my sermon on greed? Somebody listened!"
+]
+},
+"paper/We use more this week": {
+"man": [
+"Gluttony! I'll preach on it tonight.",
+"I'll fast for two days. Who'll join me?",
+"We take and take. Did anybody thank god for it?"
+],
+"woman": [
+"Must I read you the verse on greed again?",
+"God fed a crowd on less than this!",
+"Say grace before you take any more!"
+]
+},
+"paper/Quests pay better": {
+"man": [
+"God has opened their purses! Go, go!",
+"Could we buy god a bell now? A big one?",
+"Don't fall in love with the money, sinners!"
+],
+"woman": [
+"God wants us on the road! Boots on!",
+"Is it honest money? God will ask me.",
+"More coin, more candles. Which job is first?"
+]
+},
+"paper/Quests pay worse": {
+"man": [
+"God still pays me the same. I'm going.",
+"Shame on them! God can count, you know.",
+"The poor can't pay more. God would still go."
+],
+"woman": [
+"Misers! Have they no fear of god?",
+"Is a soul worth less this week? Then I'm going.",
+"God, soften their hearts. And my temper."
+]
+},
+"paper/Harder enemies, richer loot": {
+"man": [
+"Stronger, are they? They still don't have god!",
+"Bring me your swords. I'll say god's words over them.",
+"Take the loot, but smash their false idols!"
+],
+"woman": [
+"Good. God didn't make me for easy fights.",
+"Confess before you march. All of you.",
+"Don't die rich and godless out there. Please."
+]
+},
+"paper/The squad starts out weak | Fog, bad air, no sleep": {
+"man": [
+"God, carry them. They're worn out already.",
+"I'll sing hymns while we march. It helps.",
+"My legs are finished. God will have to walk me."
+],
+"woman": [
+"Kneel a moment before you go. It's rest, too.",
+"I've marched for god on no sleep. Stay close.",
+"Let me take somebody's place. God will hold me up."
+]
+},
+"paper/A useful gift | A potion or something to learn from": {
+"man": [
+"God knew just what we lacked!",
+"Does the giver know god? I'll go and tell them.",
+"May I use it for god's work? I'll be careful."
+],
+"woman": [
+"Don't scratch it! That's an answered prayer!",
+"Whoever sent it goes first in my prayers.",
+"Somebody was kind to us. God moved them, I know it."
+]
+},
+"paper/Somebody learned a lot": {
+"man": [
+"God opened their head and poured it in!",
+"Did they see a light? Ask about the light!",
+"It came to me like that. I wept for days."
+],
+"woman": [
+"A revelation! Where were they standing? I'll stand there.",
+"Are they trembling? I trembled. It's only god.",
+"They'll have questions now. Send them to me!"
+]
+},
+"paper/A lesson went faster": {
+"man": [
+"God must be helping with those lessons.",
+"One psalm took me all winter. God, look at them!",
+"Careful, quick one. Pride nearly had me."
+],
+"woman": [
+"God is in a hurry with this one. Why?",
+"Don't hold them back! God lit that fire.",
+"My teacher said I burned too hot. Burn, quick one!"
+]
+},
+"paper/A stranger at the gate | A recruit": {
+"man": [
+"Do they believe? Let me at the gate!",
+"God walked them here. Open up!",
+"Doors slam when they see me coming. Open ours."
+],
+"woman": [
+"A new soul! Quick, how do I sound less frightening?",
+"Stranger, do you know god? Come in, come in!",
+"Please, god, let this one like sermons."
+]
+},
+"paper/New captives": {
+"man": [
+"Don't hurt them! God wants those souls.",
+"Let me read them scripture. They have the time.",
+"Do they know god at all? I'll need more candles."
+],
+"woman": [
+"Heretic or not, god isn't finished with them.",
+"Can they hear my dawn prayers from the cells? Good.",
+"Whatever they've done, god has heard worse."
+]
+},
+"paper/An old thing turned up | A relic": {
+"man": [
+"I walked nine days barefoot to see a relic. Nine!",
+"Don't sell it, leader! You can't sell a blessing.",
+"What if heretics made it? I'd better check."
+],
+"woman": [
+"Did a saint own it? Please say a saint.",
+"God kept it safe all these years, for us!",
+"Let it stand by my bed. I'll guard it."
+]
+},
+"paper/A box turned up | A lootbox": {
+"man": [
+"Repent, then open it. In that order.",
+"If there's a holy book in that box, it's mine!",
+"Whatever's in there, god meant us to have it."
+],
+"woman": [
+"God already knows what's in there.",
+"Wait! Let me say a psalm over that box.",
+"If it's gold, god gets his share."
+]
+},
+"paper/People came to join us": {
+"man": [
+"Repent at the gate, please. It saves time later.",
+"Was I too loud? I was only welcoming them!",
+"One of them must believe already. Just one, please."
+],
+"woman": [
+"Which of the new ones doubts? Seat them by me.",
+"So many souls, and all at our gate!",
+"Newcomers! Do you know god?"
+]
+},
+"paper/A captive may escape": {
+"man": [
+"Was it my preaching? Is that why they're leaving?",
+"Put that plan down, captive, and repent!",
+"God, let us catch them gently."
+],
+"woman": [
+"You can't outrun god. I tried, at sixteen.",
+"Stay! We haven't finished talking about your soul.",
+"God warned us in time. Now bar that cell!"
+]
+},
+"paper/Captives obey better": {
+"man": [
+"I was a quiet prisoner too. I was talking to god.",
+"Be kind to the captives now. God notices manners.",
+"Somebody down there has repented. Which one? I must know!"
+],
+"woman": [
+"God has got into the cells at last!",
+"Are the captives sorry, or only tired? I'll ask.",
+"Let me read scripture to the captives. They're ready."
+]
+},
+"paper/Captives obey worse": {
+"man": [
+"Repent, you lot! Then we can all sleep.",
+"A captive spat on my holy book. I've forgiven it. Nearly.",
+"Don't beat them, leader. God can be firm without it."
+],
+"woman": [
+"Shout all you like, captives. God is louder.",
+"There's a devil in those cells. Let me in.",
+"Are they angry with us, or with god?"
+]
+},
+"paper/A faction likes us more": {
+"man": [
+"I called that land heretic. I may have been hasty.",
+"Let's send them a holy book. I've a spare.",
+"Now behave, everybody! They think we're godly."
+],
+"woman": [
+"God has softened a whole land towards us!",
+"Do they have temples there? May I visit?",
+"Maybe now they'll open up when I knock for god."
+]
+},
+"paper/A faction likes us less": {
+"man": [
+"They've got us wrong! God, show them who we are.",
+"God made them too. I mustn't hate them.",
+"Does that land think god has left us?"
+],
+"woman": [
+"Let them scowl. God still likes us.",
+"Did we wrong that land? Then we must confess it.",
+"My village turned on me too. God didn't."
+]
+},
+"paper/Factions at war": {
+"man": [
+"I marched in a holy war at twenty. Never again.",
+"Put down your swords and repent, both of you!",
+"If people flee here, open the gate. God insists."
+],
+"woman": [
+"Lord, who's going to bury all their dead?",
+"Send me between the armies. I'm loud enough.",
+"I'm lighting a candle for each land. Both."
+]
+},
+"paper/Everybody is in a good mood": {
+"man": [
+"They let me say grace, and nobody groaned!",
+"Keep it up! God loves a noisy fort.",
+"I'm so happy, I haven't called anyone heretic all week."
+],
+"woman": [
+"All this joy! Do you know who sent it?",
+"I've laughed all week. God didn't mind at all.",
+"Stay this glad, and come to my sermon!"
+]
+},
+"paper/Everybody is in a bad mood": {
+"man": [
+"Is it me? I'll preach less. A little less.",
+"Eat some hot soup. God is in there, I promise.",
+"God hasn't left us! Look at me. He hasn't."
+],
+"woman": [
+"So much gloom! Who's stopped talking to god?",
+"When I'm this low, I shout at god. Try it.",
+"Lord, cheer them up. I've tried everything."
+]
+},
+"paper/The thralls are afraid": {
+"man": [
+"I'll preach in a whisper until the thralls feel safe.",
+"God isn't angry with you, thralls. Not with you.",
+"Shame on us! God put them in our care."
+],
+"woman": [
+"Who's frightening the thralls? God sees you, heretic!",
+"I'll sit with the thralls and hum them a psalm.",
+"Lord, take this fear off them. Put it on me."
+]
+},
+"paper/The thralls are calm": {
+"man": [
+"A thrall argued with me about god. Wonderful!",
+"I've stopped shouting repent at breakfast. It's helped the thralls!",
+"Stay gentle with them, leader. God is pleased with you."
+],
+"woman": [
+"A thrall hummed my hymn today! The whole verse!",
+"The thralls are easier. I begged god for that.",
+"They don't hide now when I bring up god."
+]
+},
+"paper/Two became close": {
+"man": [
+"Is it love? God is in that too, you know.",
+"Don't tease them, heretic! It's a holy thing.",
+"I'm glad for them. God, I'm a little jealous."
+],
+"woman": [
+"God pushed those two together. About time!",
+"Do they both believe? Somebody ought to ask.",
+"I never got that close. God kept me busy."
+]
+},
+"paper/Two are quarrelling": {
+"man": [
+"Repent, you two! I don't care who started it.",
+"I've lost people over god. Don't lose yours over this.",
+"It's hard to talk to god with all that sulking."
+],
+"woman": [
+"Two of ours, not speaking? God hates that.",
+"Confession for them both. Same bench.",
+"Which of them is right? God knows. I don't."
+]
+},
+"paper/A wedding": {
+"man": [
+"Everyone thinks god frowns on dancing. I danced!",
+"Married! God bless the bed, the roof and the soup.",
+"Nobody quarrel with the newlyweds. It's a holy week."
+],
+"woman": [
+"Two hearts, and god right there between them!",
+"They asked me for a short sermon. At a wedding!",
+"They promised god too, you know. I'll remind them."
+]
+},
+"paper/An extra quest": {
+"man": [
+"An extra job? Good! I sin when I'm idle.",
+"Is it an honest job? God will want to know.",
+"Send me on this one. My sword's blessed already."
+],
+"woman": [
+"Another job! God isn't finished with us this week.",
+"Take it, leader! That's god knocking.",
+"I begged heaven for more to do. Look!"
+]
+},
+"paper/Good news about me | It happened to them": {
+"man": [
+"God, did you see? They wrote about me!",
+"And nobody called me a nuisance in it! God is good.",
+"Now will you come and talk about god with me?"
+],
+"woman": [
+"It was god. I only lent him my arms.",
+"They called me mad back home. Send them this!",
+"Am I proud? Oh, that's a sin."
+]
+},
+"paper/Bad news about me | It happened to them": {
+"man": [
+"I repent! I repent! Is there more on the back?",
+"Don't blame god for it. That was all me.",
+"God, I let you down. I let them down too."
+],
+"woman": [
+"It's true. God heard it from me already.",
+"Laugh, then. I've been laughed at in every temple.",
+"I'm ashamed. I'll sleep on the stone floor."
+]
+},
+"paper/Good news | Anything else": {
+"man": [
+"Well, heretic? Do you believe me now?",
+"God is good! I've been telling you all week!",
+"I'll give god my supper for this. Gladly!"
+],
+"woman": [
+"Good news! Up on the benches and sing!",
+"I'm crying. God is so good to us.",
+"Don't you dare call it luck. That was god!"
+]
+},
+"paper/Bad news | Anything else": {
+"man": [
+"I don't understand you, god. I'm still yours.",
+"Tell me who's hurting. I'll leave out the scripture.",
+"Don't you dare give up, any of you! God hasn't."
+],
+"woman": [
+"God, what are you asking of us now?",
+"Who needs a candle lit? I've got plenty.",
+"God, I can't sing today. You know why."
+]
+}
+},
+"own": {
+"Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Weeds and doubts, I pull up both. Have you a garden?"
+],
+"You look in on them | On their own page": [
+"Go and smell the turned earth. Then tell me you doubt.",
+"Do you believe yet? Even beans take nine days.",
+"God made mint for bad stomachs. For guilt, there's confession."
+],
+"Everyday remark | Now and then, in the fort": [
+"Slugs again. What did I do wrong, god?",
+"I cried when the peas came up. God does that."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Yes! God was a gardener before he was anything else.",
+"Give me the worst patch. God loves a hard case.",
+"I'll sing psalms to the seeds. Loudly. Warn the others."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Does anything grow there? Then god arrived before me.",
+"There'll be doubters. I'll bring them apples.",
+"Good! I'll sow god's word there, and some clover."
+],
+"Given a relic | They get it to wear or use": [
+"So old, and god never let it rot.",
+"Did a believer own this? I need to know."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Have you soil here? God wants something growing in it."
+],
+"You look in on them | On their own page": [
+"The priest wouldn't let me preach. The cabbages did.",
+"Are you well? I've been asking god about you.",
+"Come and kneel with me. The ground's soft."
+],
+"Everyday remark | Now and then, in the fort": [
+"I told the bees about god. They knew.",
+"I knelt down to weed and stayed to worship."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Holy work! Where's my hoe?",
+"God, make me worthy of these turnips. Amen.",
+"I'll plant by the holy days. Beans go in after the fast."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God made the nettles there too. I'll manage.",
+"God is calling me out of the garden. I'm coming!",
+"I'm frightened. Walk close to me, god."
+],
+"Given a relic | They get it to wear or use": [
+"For me? God, I only wanted rain!",
+"How many hymns has this heard? I'll sing it another."
+]
+}
+},
+"Athletics": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I ran here, singing psalms. Will you have me?"
+],
+"You look in on them | On their own page": [
+"Climb a hill with me. You'll believe by the top.",
+"Everybody asks what I eat. Nobody asks what I believe.",
+"Sleeping badly? That's doubt. Come running with me at dawn."
+],
+"Everyday remark | Now and then, in the fort": [
+"Ten more stairs, ten more sins forgiven.",
+"I carried a sceptic up a hill. Still a sceptic."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Good. I feel god closest when I'm sweating.",
+"Whoever works with me works to hymns.",
+"Let me start now! Idle arms invite the devil."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll run ahead and tell them god is coming!",
+"Load me up. I've carried scripture over mountains.",
+"If my legs give out, god will push."
+],
+"Given a relic | They get it to wear or use": [
+"My arms are shaking. God must have touched this.",
+"Strong men get given work. Never this. Glory to god!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Test my arms. Then I'll test your faith."
+],
+"You look in on them | On their own page": [
+"The holy sisters told me to walk. God said run.",
+"Do you stretch? God wants that body looked after.",
+"Stay a minute. Your soul sounds out of breath."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody called me an ox. God loves oxen.",
+"My knees ache. That's the kneeling, not the running."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Hard work? Hallelujah!",
+"Is it heavy? Please, god, let it be heavy.",
+"Scrubbing is only kneeling with a brush. I'm good at kneeling."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My boots are on. Where does god want me?",
+"I hope it's uphill. I worship better uphill.",
+"I'm strong, but I'm scared. God knows it."
+],
+"Given a relic | They get it to wear or use": [
+"This is holy. What if I squeeze too hard?",
+"I'll climb somewhere high with this, so god can see."
+]
+}
+},
+"Cooking": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I cook, and god does the seasoning. Are you hungry?"
+],
+"You look in on them | On their own page": [
+"Have you thanked god for your breakfast? He noticed.",
+"Don't fast without me. It's lonely work.",
+"I dreamt god wanted more salt. Should I worry?"
+],
+"Everyday remark | Now and then, in the fort": [
+"The bread rose. Explain that without god!",
+"Somebody ate before grace. I saw the crumbs."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Nobody lifts a spoon until god is thanked.",
+"Thank you. There'll be god in the stew.",
+"Warn them. Grace will be long."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll feed whoever I meet. Then we'll discuss god.",
+"God wants me there. I'll bring the salt.",
+"Feed my sourdough, please. God breathes in it."
+],
+"Given a relic | They get it to wear or use": [
+"I've only ever owned ladles. God is spoiling me.",
+"I'll show it at supper and speak about god."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can feed a hundred. God once managed it with less."
+],
+"You look in on them | On their own page": [
+"Did you eat? An empty stomach lets the devil in.",
+"You always mumble the end of grace. I've noticed.",
+"Every loaf that rises is a miracle. You don't see it?"
+],
+"Everyday remark | Now and then, in the fort": [
+"God invented garlic. I'll hear no argument.",
+"Somebody said amen to my gravy! Amen!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Show me the fire. God and I will manage.",
+"Supper will be holy, and there'll be seconds.",
+"Can I read them scripture while they chew?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God, let me be home for supper. Amen.",
+"Good. I've fed believers long enough. Where are the others?",
+"I'll take my ladle. God has won with less."
+],
+"Given a relic | They get it to wear or use": [
+"God saw me, behind all those pots!",
+"I'll fast for a week. I want to deserve this."
+]
+}
+},
+"Crafting": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God made the tree. I can make you the table."
+],
+"You look in on them | On their own page": [
+"Let me build you a chapel. A small one. Please.",
+"You carry too much. Give god one end of it.",
+"I begged god for straight planks. He's teaching me patience."
+],
+"Everyday remark | Now and then, in the fort": [
+"I carve god's mercy under the benches. Somebody will look.",
+"That plank split clean. Thank you, god."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At last! I've been longing to saw for god.",
+"A workshop makes a fine church. Shall we begin?",
+"No crooked joints. God looks underneath."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll take my hammer. Some chapel there may need a roof.",
+"Are there unbelievers? I'll build them an altar.",
+"I'm afraid, I admit it. God has steady hands."
+],
+"Given a relic | They get it to wear or use": [
+"Whoever made this believed. I can tell!",
+"I've built for god all my life. He's answered!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Does your gate sag? God sent you a carpenter."
+],
+"You look in on them | On their own page": [
+"I talk to god while I sand. He never hurries me.",
+"The priest wanted a plain pulpit. I carved it nine angels.",
+"Splinters don't trouble me. Your faith does."
+],
+"Everyday remark | Now and then, in the fort": [
+"I found an angel in the grain. I can't saw it.",
+"Boots on my clean bench? That's blasphemy!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"God, steady my saw. Amen.",
+"Do we have oak? Holy work wants oak.",
+"Wood! I could kiss you. God forgive me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God wants me away from my workbench. I'm going.",
+"I've rope for climbing and scripture for company.",
+"If there's a river, god and I will build a raft."
+],
+"Given a relic | They get it to wear or use": [
+"Hush. God is in this. Listen.",
+"I must build it a shrine. May I?"
+]
+}
+},
+"Tailoring": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I sew, and I save souls. Which of yours is torn?"
+],
+"You look in on them | On their own page": [
+"Your soul has a loose thread. Let me see.",
+"Men laugh at my tiny stitches. God counts them.",
+"Are you warm enough? God worries. So do I."
+],
+"Everyday remark | Now and then, in the fort": [
+"Lost my thimble. That's the devil's work.",
+"Such holes in their stockings! Do they fear nothing?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Thank god! My fingers were itching to serve.",
+"Nobody here will shiver. I've promised god that.",
+"Will there be company? I sew best while preaching."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Sinners get cold feet too. I'll pack wool.",
+"Is it far? My sermon needs four miles.",
+"I'll go gladly! Unbelievers never come to me."
+],
+"Given a relic | They get it to wear or use": [
+"Did god tell you to give me this? Truthfully?",
+"I don't deserve it. I doubted, one winter."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God put a needle in my hand. Have you work for it?"
+],
+"You look in on them | On their own page": [
+"God knitted you himself. Do you ever think of that?",
+"Are you cold? Faith helps. So does flannel.",
+"You've been missing worship. I sewed you a kneeling cushion."
+],
+"Everyday remark | Now and then, in the fort": [
+"God saw that crooked seam. I've unpicked it all.",
+"I sang hymns at the loom until somebody threw a boot."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"May I sew angels on the cuffs? Small ones.",
+"I'll mend their elbows, then their souls.",
+"Holy work, this. God, let my eyes last."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I stitched a banner for god. It's coming with me.",
+"Souls are coming undone out there. I'll hurry.",
+"Walk with me, god. My knees are knocking."
+],
+"Given a relic | They get it to wear or use": [
+"This deserves silk, and a hymn.",
+"I never wanted fine things. God forgive me, I want this."
+]
+}
+},
+"Mining": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I dig mines, friend. God made me for the deep."
+],
+"You look in on them | On their own page": [
+"Sit with me. When did you last repent?",
+"I dreamt god showed me a seam of gold.",
+"Does the dark frighten you? God is there as well."
+],
+"Everyday remark | Now and then, in the fort": [
+"I blessed the new props. Every single one.",
+"Stone dust in my bread again. God must want it there."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Down I go. God, hold the roof up!",
+"Is there a shrine down there? I'll carve one.",
+"Nobody curses in my tunnel. God hears the echo."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Open sky the whole way? God, steady me.",
+"Lay your hand on my pick. Ask god to bless it.",
+"I'll go. Some poor doubter there is waiting for me."
+],
+"Given a relic | They get it to wear or use": [
+"For a sinner like me? God forgive me, I want it.",
+"I'll cut it a shrine in solid rock."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God hides ore in the hills. I dig it out."
+],
+"You look in on them | On their own page": [
+"I found god down a tunnel. Where did you?",
+"Do you believe yet?",
+"My ears still ring from the pick. It sounds like hymns."
+],
+"Everyday remark | Now and then, in the fort": [
+"Coal, tin, silver. God thinks of everything!",
+"Even scoffers call on god when the roof creaks."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"God buried something down there for us. I know it!",
+"Will others be digging? I'll teach them the hymns.",
+"A pick and a psalm. I'm ready!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Are there unbelievers? Please say yes. I'll fetch my pick.",
+"If they bar the door, god and I will dig under.",
+"My pick is sharp. God is with me."
+],
+"Given a relic | They get it to wear or use": [
+"I've kissed every ore I dug. May I kiss this?",
+"Down the tunnel I'll think of this and thank god."
+]
+}
+},
+"Artistry": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a player. I act the prophets, and I mean it."
+],
+"You look in on them | On their own page": [
+"I can't get heaven's light right. It torments me.",
+"Do you dance? God loves dancing. I'm sure of it.",
+"Ask me about the prophets. Any of them. Please!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Red for the martyrs. I'm always short of red.",
+"They saw me weep while I played. God was there!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Will the doubters come? Put them near me.",
+"I know a play where every heretic repents. Let's start!",
+"God made these hands for it. At last, you're using them!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll paint whatever god shows me on the road.",
+"Don't they know the prophets there? I'll act them all out.",
+"I'm trembling, as before a play. God, walk with me."
+],
+"Given a relic | They get it to wear or use": [
+"God, who made this? I'll never be half so good.",
+"I'll have it by me when I play the prophets."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I sing for god. You may listen."
+],
+"You look in on them | On their own page": [
+"Does my singing reach your room? God hopes so.",
+"Be honest. Did my last hymn move you?",
+"Stay! I know one with forty verses."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'm out of gold paint. The saint's halo must wait.",
+"They say I sing sweetly. Listen to the words, heathens!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Finally! This fort is starving for hymns.",
+"I'll do hell first. People always look longer at hell.",
+"God will be in every bit of it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll sing so loudly the heathens drop their swords!",
+"Is it far? I know ninety hymns.",
+"Whoever I meet will learn a psalm."
+],
+"Given a relic | They get it to wear or use": [
+"Whoever made this loved god. Look at it!",
+"I'll write it a hymn tonight. A loud one!"
+]
+}
+},
+"Negotiation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can talk any miser round. God lent me the tongue."
+],
+"You look in on them | On their own page": [
+"What would it take to make you believe? Name it.",
+"I promised a heretic something. God will make me keep it.",
+"I got greedy over a bargain. I've repented since."
+],
+"Everyday remark | Now and then, in the fort": [
+"I talked a pedlar into repenting. It took all afternoon.",
+"Butter's gone up again. Somebody ought to repent."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll ask what they need. Then I'll ask about god.",
+"And if one's a heretic? May I still be friendly?",
+"God, make me patient with the misers."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Whatever I promise there, god will hold you to it.",
+"I'll come home with new friends for god. You'll see!",
+"Every bargain I strike there will begin with a prayer."
+],
+"Given a relic | They get it to wear or use": [
+"Don't let me sell it. God, keep me from temptation!",
+"You ask nothing for it? That's how god does it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you trade here? I could sell faith to a heretic."
+],
+"You look in on them | On their own page": [
+"What does your soul want? I'm good at finding out.",
+"You owe god a prayer. Shall we settle up?",
+"Traders swear on god so easily. It keeps me awake."
+],
+"Everyday remark | Now and then, in the fort": [
+"He swore on god, then lied about the wool!",
+"Crooked scales at market again. God saw. So did I."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Honest prices only. God reads the ledger.",
+"Let me at them! Not one leaves godless.",
+"What if they swear? May I preach at them?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll get good terms. God is on my side.",
+"I'll haggle for their souls too.",
+"Let me talk first. Even a heretic wants something."
+],
+"Given a relic | They get it to wear or use": [
+"What does god want for this? I'll sign anything.",
+"I talk all day, and now... God, I've no words!"
+]
+}
+},
+"Leadership": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I can get a whole company up for dawn prayers."
+],
+"You look in on them | On their own page": [
+"When I speak of god, do they only nod?",
+"I snapped at somebody yesterday. I've begged god's pardon.",
+"Rest a while. God and I can mind them."
+],
+"Everyday remark | Now and then, in the fort": [
+"They stop joking when I come in. Does god mind jokes?",
+"Two of them made peace at last. God heard me!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I'll know all their sins by the end of the week.",
+"Let me have the worst sinner. That one needs me.",
+"They'll stand straight for god. And for you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell me what you want done. God will tell me how.",
+"If anybody's with me, god expects me to bring them back.",
+"Watch over the doubters here. I was getting somewhere!"
+],
+"Given a relic | They get it to wear or use": [
+"God knows I'm not worthy of it. Are you sure?",
+"Would god call this pride? I love it already!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I led forty pilgrims over the mountains. Need a captain?"
+],
+"You look in on them | On their own page": [
+"You carry all of us. Let god carry you.",
+"Am I too hard on them? God won't say.",
+"Who here still doesn't believe? I'm losing sleep."
+],
+"Everyday remark | Now and then, in the fort": [
+"Everybody came to dawn prayers! Well, four did.",
+"I read god their names every night. All of them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"God trusts me with them. So do you. I'm trembling.",
+"We start at dawn, on our knees.",
+"I'll need a bell. A loud one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God goes in front. I'm right behind him.",
+"Say where. I'd lead a march into hell!",
+"Those godless wretches need a firm voice. I'm coming!"
+],
+"Given a relic | They get it to wear or use": [
+"Call everybody in! They should kneel and see this.",
+"Did a saint own this? I'll lead better with it near."
+]
+}
+},
+"Intimidation": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Bandits repent when I roar at them. Could you use that?"
+],
+"You look in on them | On their own page": [
+"Don't back away. I only wanted to talk about god.",
+"I was a frightened boy. Then god found me.",
+"Something weighs on you. Repent, and you'll sleep tonight."
+],
+"Everyday remark | Now and then, in the fort": [
+"Men pick fights with me to look brave. I bless them.",
+"I practised my smile. God, it's worse than the scowl."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Repent! There. Did that shake your bones?",
+"God wants them sorry, not broken. I'll be careful.",
+"I'll stand very still. They'll think of their sins."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. Somebody there has forgotten to fear god.",
+"I'll roar god's name so the hills hear it.",
+"Should I be gentle there? I'll ask god."
+],
+"Given a relic | They get it to wear or use": [
+"God, make my hands gentle. I mustn't break it.",
+"It isn't afraid of me. God bless it!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One look from me and thieves confess. Want me?"
+],
+"You look in on them | On their own page": [
+"Is your conscience clean? Look at me when you answer.",
+"Do I scare you? God scares me.",
+"My throat's sore. Hell takes a lot of describing."
+],
+"Everyday remark | Now and then, in the fort": [
+"I only asked them about god. Why did they run?",
+"Nobody dozes in the sermon when I stand behind them."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"No whips. God made my eyes for this.",
+"I'll describe hell slowly. That usually does it.",
+"The stare comes first. Think of judgement day."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God is angry, and I'm on my way!",
+"Are they wicked? I've been saving my voice.",
+"I'll stare them onto their knees."
+],
+"Given a relic | They get it to wear or use": [
+"It makes me tremble. Me! God is in this.",
+"Any thief who touches it answers to god. And me."
+]
+}
+},
+"Lore": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Have you a library? Are there sinful books in it?"
+],
+"You look in on them | On their own page": [
+"Do you still doubt? I have a book for that.",
+"I found god in a grammar book. Page nine.",
+"I dreamt in the old tongue. God corrected my verbs."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who scribbled on my psalms? Kneel, sinner!",
+"They called me the little priest at school. I was proud."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Books! God wrote one too, you know.",
+"Scripture goes on the lowest shelf. Everybody must reach it.",
+"My hand won't shake. Heaven is reading over my shoulder."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Leave a candle by the scriptures until I'm back.",
+"Will there be unbelievers? I'll pack the thick book.",
+"God knows the road. I've brought a map anyway."
+],
+"Given a relic | They get it to wear or use": [
+"This may be older than our prayers. I'm trembling.",
+"God kept this safe. Now I must."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've read every scripture there is. Ask me about god!"
+],
+"You look in on them | On their own page": [
+"Ask me about any prophet. Please. I'm bursting!",
+"Which psalm do you know by heart? None?",
+"My teachers said I'd read myself godless. Never!"
+],
+"Everyday remark | Now and then, in the fort": [
+"Another king who forgot god. History is full of them.",
+"I miss the convent library. We whispered, even to god."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Hand me any book. I'll find god in it.",
+"Will there be heretics among the authors? I'm ready.",
+"God gave me these eyes for small print."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've read how the prophets travelled. Sore feet, and glad.",
+"Heretics hate being quoted at. I know whole chapters.",
+"God made that country. I've only seen the map."
+],
+"Given a relic | They get it to wear or use": [
+"Is there writing on it? God, let there be writing!",
+"You gave it to me, not to a bishop? Bless you!"
+]
+}
+},
+"Smithing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm a smith. God lit the fire in me."
+],
+"You look in on them | On their own page": [
+"Is your sword sharp? And your faith?",
+"When I hammer, I hear hymns. Do you?",
+"They say I'm a strong man. It's god, swinging my arm."
+],
+"Everyday remark | Now and then, in the fort": [
+"I scratch a prayer under the hilts. Nobody's complained.",
+"Sinners should stand by my forge at noon. They'd kneel."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Bring me the blunt ones. They shame us before heaven.",
+"No swearing near the anvil. God is listening.",
+"We start with a hymn. A loud one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've sharpened my blade and confessed. I'm ready.",
+"I'll carry my hammer. God will carry me.",
+"Are they godless out there? Good. I'm hot as iron!"
+],
+"Given a relic | They get it to wear or use": [
+"Somebody prayed while making this. I can feel it.",
+"Mine? I'm a sooty sinner! Heavens, look at it!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My hammer serves god. Could it serve you too?"
+],
+"You look in on them | On their own page": [
+"Feel these calluses. That's devotion, that is.",
+"I could stare into coals all day. God stares back.",
+"The anvil's my altar. Kneel if you like."
+],
+"Everyday remark | Now and then, in the fort": [
+"Praise god for good coal!",
+"Rust is the devil's breath. I scrub and scrub."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Glory! Give me iron and stand back.",
+"Every edge here will be fit for an angel.",
+"Let god judge my hammering. He's stricter than you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God tempered me for this. I won't snap.",
+"If they've a smith there, I'll bring them to god.",
+"God needs iron out there? He's got me!"
+],
+"Given a relic | They get it to wear or use": [
+"All those years of hammering, and god shows me this!",
+"I'll keep it far from my sparks. I swear to god."
+]
+}
+},
+"Roguery": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you need a liar? I only lie to sinners."
+],
+"You look in on them | On their own page": [
+"I could rob you blind. God won't let me.",
+"Cut the cards. If it's a queen, you'll believe.",
+"I still dream of other people's silver. God, help me."
+],
+"Everyday remark | Now and then, in the fort": [
+"I put a purse back today. Angels sang!",
+"They used to call me a smooth devil. Devil! Me!"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Is it still a sin if you order it?",
+"I'll charm them first. Then I'll save them.",
+"My tricks belong to god now. You may borrow them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If the door's barred, god and I have lockpicks.",
+"I'll go quietly. Only heaven will hear me.",
+"Somebody out there is as lost as I was."
+],
+"Given a relic | They get it to wear or use": [
+"Once I'd have sold this by supper. God, I've changed!",
+"My fingers are itching. God, let it be from joy!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I was a thief until god caught me. Any room?"
+],
+"You look in on them | On their own page": [
+"Don't look so nervous. God has my fingers now.",
+"People trusted my sweet voice. God forgive me, I used it.",
+"Lie to me. Go on. God and I will notice."
+],
+"Everyday remark | Now and then, in the fort": [
+"My fingers itch. Back, devil!",
+"I still count the ways out of a chapel. Forgive me, god."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Trickery, for god? Oh, I've missed this!",
+"God won't mind one little trick. Will he?",
+"Bless these wicked fingers. They're all yours."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If I come back with silver, make me confess.",
+"Quick fingers, quiet feet, and god. I'm packed.",
+"Some heretic has locked god out. I'll open up."
+],
+"Given a relic | They get it to wear or use": [
+"You gave it? I didn't steal it? Praise god!",
+"People used to count the spoons around me. Bless you!"
+]
+}
+},
+"Animal Handling": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Have you animals here? They believe. It's people who doubt."
+],
+"You look in on them | On their own page": [
+"Look a cow in the eye and say there's no god.",
+"The dogs come when I sing hymns. You could too.",
+"I was bitten once for my faith. By a goose."
+],
+"Everyday remark | Now and then, in the fort": [
+"I preached to the horses. Not one walked out.",
+"That rooster's up before me. Does he love god more?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"God fed them until today. Now it's my turn.",
+"Even the strange ones? God made those on purpose.",
+"I'll begin with the stubborn ones. I've converted worse."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Horses follow me, and I follow god. I'm off!",
+"Somebody sing to the herd tonight. Hymns, nothing filthy.",
+"Wolves don't scare me. God made their teeth."
+],
+"Given a relic | They get it to wear or use": [
+"I was happy with straw and psalms. Now this!",
+"Keep it from the goats. They don't even fear god."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I tend animals. God gave me patience, but only for them."
+],
+"You look in on them | On their own page": [
+"You've the look of a lost sheep. Come here.",
+"Foals come at midnight. God and I stay up.",
+"Have you ever heard a cow grieve? God hears it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Praise god, the mare's eating again!",
+"Fleas again. God, why did you make fleas?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Praise god! Which one's hungriest?",
+"God counts every sparrow. I'll count every tail.",
+"Muck and mercy! God, I'm happy."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God will put a stray dog on my road. He always does.",
+"Heretics have horses too. Nobody hurt the horses!",
+"Give me your blessing, and a pocketful of oats."
+],
+"Given a relic | They get it to wear or use": [
+"God, look at it! And me with muck on my hands!",
+"People hand me buckets, not this. God is generous!"
+]
+}
+},
+"Doctor": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Is anybody here dying? I've brought bandages and god."
+],
+"You look in on them | On their own page": [
+"I've felt a stopped heart start again. Don't doubt god.",
+"Does your chest ache? That may be god knocking.",
+"A fever broke once while I knelt. I still shake."
+],
+"Everyday remark | Now and then, in the fort": [
+"Men hide their wounds from me. God sees them, gentlemen!",
+"I lost a patient once. I shouted at heaven all night."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Let the sick come. God and I don't sleep.",
+"Doubters get the same medicine. And a longer talk.",
+"Clean hands, clean soul. Then we begin."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll bandage sinners too, if they hold still.",
+"If anybody bleeds out there, god wants me beside them.",
+"Am I afraid? Feel my pulse. God has it steady."
+],
+"Given a relic | They get it to wear or use": [
+"May the sick touch it? It might wake their faith.",
+"For me? God does the healing. I only sew."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Take me to your sick. God hates to wait."
+],
+"You look in on them | On their own page": [
+"When did you last sleep? God made nights for that.",
+"They'd call for a priest and get me. I did both.",
+"Does anything hurt? God made me nosy about it."
+],
+"Everyday remark | Now and then, in the fort": [
+"I say goodnight to everyone I've lost. God passes it on.",
+"Somebody skipped their medicine. God saw. So did I."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"God hid a cure in some weed. I'll find it.",
+"The devil loves a dirty bandage. He'll get none here.",
+"Praise god! Boil water, and plenty of it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God, let there be nobody I'm too late for.",
+"Keep the sick warm. God will sit up with them.",
+"Plague never scared me. Why would heretics?"
+],
+"Given a relic | They get it to wear or use": [
+"I sat with the dying for years. God remembered me!",
+"Its owner died long ago. God, did anyone nurse them?"
+]
+}
+},
+"Alchemy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My last temple lost its roof. God forgave my powders."
+],
+"You look in on them | On their own page": [
+"Has your soul been washed lately? I worry.",
+"I burned my thumb and shouted god's name. Wrongly.",
+"You look tired. God and I make a strong tonic."
+],
+"Everyday remark | Now and then, in the fort": [
+"The temple boys called me Stinker. God never did.",
+"God gave us noses. Why won't anyone smell my new oil?"
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"May I preach while it simmers?",
+"Give me oil, ash and a believer to stir.",
+"Yes! The first batch is for god."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God, keep my flasks corked until I get there.",
+"I've packed oil for burns. God packed the courage.",
+"One flask for wounds, one for the wicked. Amen."
+],
+"Given a relic | They get it to wear or use": [
+"God, I asked for sulphur, and you sent this!",
+"For me? I've singed everything god ever gave me."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you believe in god? My potions will convince you."
+],
+"You look in on them | On their own page": [
+"You came! Did god send you, or a cough?",
+"The priests called my potions witchcraft. God knew better.",
+"God sent me a new recipe. It needs sulphur."
+],
+"Everyday remark | Now and then, in the fort": [
+"Vinegar and chalk, and it foams! How can anyone doubt?",
+"God made sulphur stink. I trust he had reasons."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Amen! Where are the flasks?",
+"Send me the doubters. They'll leave washed and believing.",
+"God makes things bubble. I'll gladly help him."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Healing potions, plenty of them. Even sinners bleed.",
+"God made sulphur for a reason. This is it!",
+"I've mixed all week and wondered why. God knew!"
+],
+"Given a relic | They get it to wear or use": [
+"You chose me for this? God whispered in your ear.",
+"Some believer made this. I can feel it."
+]
+}
+},
+"Survival": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God sent me out of the forest. Is this the place?"
+],
+"You look in on them | On their own page": [
+"Have you ever fasted? I did, nine days, under a pine.",
+"I set a snare on god's day. It troubles me.",
+"You walk loudly. God must always know where you are."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nettles again. God must want me humble.",
+"The other temple boys smelled of candles. I smelled of fox."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Put me near the stream. God talks there.",
+"I'll be up before god's own sun.",
+"Is it snares? I'll kneel in any mud for god."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Under god's sky again! When do I leave?",
+"Give my bed to some sinner. I'll sleep on moss.",
+"If it rains, I'll know god's walking with me."
+],
+"Given a relic | They get it to wear or use": [
+"God, keep the damp and the mice off this.",
+"I've found antlers, never this. God, look at it!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Seven winters in the wild, alone with god. Let me in!"
+],
+"You look in on them | On their own page": [
+"Sit, sinner. I won't bite.",
+"This roof sits between me and god. I miss the stars.",
+"Are you well? I know a root god made for worry."
+],
+"Everyday remark | Now and then, in the fort": [
+"A wet log burned for me today. Explain that, doubters!",
+"When the owl calls at midnight, I answer with a psalm."
+],
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Snares? God fills them. I only tie the knots.",
+"Even the washing? Good. God hates a stain.",
+"Hides or hares, I'll thank god for each one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God marks the trail. I just read it.",
+"Will there be doubters? A night outdoors cures them.",
+"I've slept in snow with only god for company. I'll manage."
+],
+"Given a relic | They get it to wear or use": [
+"I owned a knife and a psalm book. Now this!",
+"Did god lead you to this? Show me the trail."
+]
+}
+},
+"Melee: Two-handed heavy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Need a door broken, or a soul saved?"
+],
+"You look in on them | On their own page": [
+"I swung badly today. Do you think god saw?",
+"Hold my weapon a moment. Now, do you feel god?",
+"Be honest. Am I too loud about god?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Whoever has my whetstone, god knows your name.",
+"The other fighters bet on my arms. Gambling! Before god!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If they won't hear about god, I've brought my weapon.",
+"Is there a temple on the road? I'd like to kneel.",
+"Point me at the sinners. My arms are ready."
+],
+"Given a relic | They get it to wear or use": [
+"I've smashed idols. This, god wants kept.",
+"Hold my weapon. God wants both my hands for this."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God wanted his biggest weapon carried. So here I am."
+],
+"You look in on them | On their own page": [
+"You look burdened. Hand it to god, or to me.",
+"The temple wanted me to sing softly. I can't.",
+"Is your faith strong? Mine can lift an ox."
+],
+"Everyday remark | Now and then, in the fort": [
+"One amen per swing. I lost my voice by fifty.",
+"They told me god is gentle. Not with my arms."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Shields won't save a heretic from me.",
+"If I fall, tell the temple I fell swinging.",
+"Is it far? God can carry me, I'll carry the steel."
+],
+"Given a relic | They get it to wear or use": [
+"It's older than my temple! I must kneel.",
+"God trusts me with it? Then I'm trembling."
+]
+}
+},
+"Melee: Two-handed graceful": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm light on my feet and firm about god. Hello!"
+],
+"You look in on them | On their own page": [
+"I turned too late today. I was thinking about your soul.",
+"Stronger men laughed at me. God steadied my wrists.",
+"Is it vain to practise by the window? God, is it?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Slowly, slowly. God isn't in a hurry.",
+"I missed a turn. I owe god an hour kneeling."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me kneel first. Then I'll move fast.",
+"Will anyone there listen? I've a blade and a sermon.",
+"I'm ready. God, keep my wrists loose."
+],
+"Given a relic | They get it to wear or use": [
+"God, my hands went still. They never do.",
+"I bowed to it. Was that wrong? God comes first."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My temple forbade dancing. With a blade, god allows it."
+],
+"You look in on them | On their own page": [
+"Stand straight! God is looking at you.",
+"Does god like my dancing? I worry about it.",
+"I was proud of my footwork today. I've confessed it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Nobody hears me coming. God does.",
+"My knees ache from kneeling, not from lunging."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let them laugh at my twirling. God isn't laughing.",
+"Will you worry? Don't. God taught me to dodge.",
+"Both hands on the blade, both eyes on god."
+],
+"Given a relic | They get it to wear or use": [
+"Could you doubt god with this in front of you?",
+"I'll dance around it tonight, and god can watch."
+]
+}
+},
+"Melee: Polearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Does your line need one more spear? God says yes."
+],
+"You look in on them | On their own page": [
+"Have you a moment for god? I'll put my spear down.",
+"My temple only gave me a broom. I practised with it.",
+"I held a bridge once, shouting god's name till dawn."
+],
+"Everyday remark | Now and then, in the fort": [
+"Hit the lamp with my spear again. God, I'm sorry!",
+"New shaft, good ash. God grew it straight for me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me carry god's banner on my spear. Please.",
+"Who'll stand in my place here? Choose a believer.",
+"If they run at me, god help them."
+],
+"Given a relic | They get it to wear or use": [
+"I guarded temple treasures for years. God, now I hold one!",
+"Did you ask god before giving me this? Ask him."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I guarded a temple door with my spear. Now yours?"
+],
+"You look in on them | On their own page": [
+"Come closer. Only doubters get the pointed end.",
+"Did you sleep? I asked god to guard your door.",
+"I miss my temple gate. Nobody slipped past unconverted."
+],
+"Everyday remark | Now and then, in the fort": [
+"My spear points up when I rest it. Towards god!",
+"I drilled until dawn. God kept me company."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"No heretic will come within arm's length.",
+"I'll plant my spear and sing. Let them come!",
+"Are you afraid? I'm not. God stands behind my spear."
+],
+"Given a relic | They get it to wear or use": [
+"You could have sold this. God saw you didn't.",
+"May I show it to the doubters? From a distance."
+]
+}
+},
+"Melee: Weapon and shield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Do you believe? My shield covers doubters too."
+],
+"You look in on them | On their own page": [
+"Sit. Has god spoken to you this week?",
+"You look burdened. Confess, I'm listening.",
+"Still doubting? I lie awake over you."
+],
+"Everyday remark | Now and then, in the fort": [
+"I scratched a hymn inside my shield, for the long fights.",
+"Somebody called my shield a door. Heretic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Stand behind my shield, and trust in god!",
+"Yes! There'll be heretics there, I can feel it.",
+"God picked me. You only said it aloud."
+],
+"Given a relic | They get it to wear or use": [
+"Did god tell you I should have this?",
+"It has outlived so many heretics! I love it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God gave me this shield and sent me here. Let me in!"
+],
+"You look in on them | On their own page": [
+"Come to evening prayers. I've saved you a place.",
+"Rest a while. God's keeping watch, and so am I.",
+"Is your faith holding?"
+],
+"Everyday remark | Now and then, in the fort": [
+"I sing psalms behind my shield. It echoes beautifully.",
+"God, make the new ones lift their shields higher."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God goes in front. My shield and I come next.",
+"Let me bless the road before I set off.",
+"Some poor soul out there needs saving. At last!"
+],
+"Given a relic | They get it to wear or use": [
+"I asked god for a sign. You've brought it!",
+"It's holy. Look, I've got gooseflesh!"
+]
+}
+},
+"Melee: Dual wield": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One weapon for demons, one for heretics. God sent me."
+],
+"You look in on them | On their own page": [
+"Repent of something. Anything. It'll do you good.",
+"Come in! I was just telling god about you.",
+"You've got doubts again. I can tell from your walk."
+],
+"Everyday remark | Now and then, in the fort": [
+"They say I'm showing off. I'm showing god!",
+"I drill my weak hand hardest. It's the sinful one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Will there be unbelievers? Let there be unbelievers.",
+"I've been restless since morning prayers. God, finally!",
+"Tell them god's coming, and he's brought me."
+],
+"Given a relic | They get it to wear or use": [
+"Has it been blessed? I'll do it tonight, twice.",
+"For this I'd fight heretics one-handed."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Left arm, right arm, both sworn to god. Need me?"
+],
+"You look in on them | On their own page": [
+"Did you sin today? You can say.",
+"I'm glad it's you. I worry for your soul.",
+"Sing a hymn with me. You take the low part."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody said one weapon is plenty. Such little faith!",
+"God, forgive my left arm. It was slow today."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God wants me out there? Then I'm gone!",
+"Somebody must lead evening prayers while I'm away. You?",
+"I'm not afraid. God has never once left my side."
+],
+"Given a relic | They get it to wear or use": [
+"I don't deserve this. God must think otherwise.",
+"Some saint owned this once. I'm sure of it."
+]
+}
+},
+"Melee: Single weapon": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"One weapon, one faith. Have you room for me?"
+],
+"You look in on them | On their own page": [
+"God got me up early to practise my footwork.",
+"Are you well? And your soul?",
+"Don't go yet. We haven't talked about your doubts."
+],
+"Everyday remark | Now and then, in the fort": [
+"I shook hands with a heretic. His was quite warm.",
+"One clean parry, and I sang hymns all afternoon."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Good. My sword arm was idle, and idleness is sin.",
+"Where there's sin, send me. I'm quick.",
+"Heaven heard me! I was hoping you'd choose me."
+],
+"Given a relic | They get it to wear or use": [
+"You're so generous. Are you sure you don't believe?",
+"God, look what they've trusted me with!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I carry one weapon and a great deal of scripture."
+],
+"You look in on them | On their own page": [
+"Sit with me. I'll recite you my favourite psalm.",
+"I've been working on my lunge. God likes it low.",
+"What's stopping you from having faith? I want to know."
+],
+"Everyday remark | Now and then, in the fort": [
+"A good thrust is a prayer. Mine mumbled today.",
+"Nobody asks me to dance now. I preached through every one."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Wonderful! Strangers! Do they know god yet?",
+"One weapon, one holy book, and I'm packed.",
+"I'll go. God, steady my sword arm."
+],
+"Given a relic | They get it to wear or use": [
+"Hush. Let me say a blessing over it.",
+"God moved you to give me this. Did you notice?"
+]
+}
+},
+"Melee: Unarmed": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I wrestle heretics until they listen. Could you use that?"
+],
+"You look in on them | On their own page": [
+"Show me your hands. God made those too.",
+"I dreamt I threw the devil. Clean over my hip!",
+"You came! God said somebody would."
+],
+"Everyday remark | Now and then, in the fort": [
+"I pinned a doubter. He said amen to get up.",
+"God is in the hips. Nobody believes me."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go barehanded. God will see to the rest.",
+"Heretics! I'll embrace every one of them, hard.",
+"Bless my knuckles, somebody. I'm off!"
+],
+"Given a relic | They get it to wear or use": [
+"No heretic touches this. I've got fists.",
+"I could weep. I will weep. Thank heaven."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My fists belong to god. You may borrow them."
+],
+"You look in on them | On their own page": [
+"Are you sleeping? A troubled soul never sleeps.",
+"I skinned my knuckles training. Glory be!",
+"If your faith's wobbling, lean on me."
+],
+"Everyday remark | Now and then, in the fort": [
+"The temple told me to unclench my fists. I couldn't.",
+"God, did you see that throw? That was for you."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! Let me wrestle somebody into the light!",
+"Say a prayer for me. Say it out loud.",
+"Fists up, god! We're going!"
+],
+"Given a relic | They get it to wear or use": [
+"All those years punching for god. He noticed!",
+"Oh, it's blessed! My fingers are tingling."
+]
+}
+},
+"Melee: Natural weapons": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God armed me himself. Do you still need proof?"
+],
+"You look in on them | On their own page": [
+"Do you thank god for your body? I do, hourly.",
+"Every weapon god grew on me is sore.",
+"Are you here to repent? I've got time."
+],
+"Everyday remark | Now and then, in the fort": [
+"A priest said the devil made me. He's apologised since.",
+"No smith made my weapons. I tell everyone who did."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let the heretics see what heaven grew on me!",
+"I'll go, and I'll preach the whole way.",
+"God armed me at birth. Where are the heretics?"
+],
+"Given a relic | They get it to wear or use": [
+"How old is it? Did its maker believe?",
+"I could howl for god, I'm so happy!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God made me dangerous for a reason. Is it you?"
+],
+"You look in on them | On their own page": [
+"Don't stand so far off. God made me gentle, too.",
+"I prayed for a plain body once. Shameful.",
+"Rest is holy too. I'm terrible at it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Temple paintings never show a saint armed like me. They should.",
+"I polish what god grew on me every holy day."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"If sinners run from me, I'll preach louder.",
+"Off I go, just as god made me!",
+"Will they stare at me? Good. Then they'll listen."
+],
+"Given a relic | They get it to wear or use": [
+"God gave me this body, and now this? Too much!",
+"The temple never let me near anything so holy."
+]
+}
+},
+"Melee: Beast form": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"If I roar, don't run. It's mostly a psalm."
+],
+"You look in on them | On their own page": [
+"Have you prayed today? The beast and I have.",
+"God loves the beast too. Tell me you believe that.",
+"Every time I change back, I thank god first."
+],
+"Everyday remark | Now and then, in the fort": [
+"I'm fasting for god. The beast hates it.",
+"Some fool threw me a bone. I've prayed for them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God, let me change back afterwards.",
+"The beast will preach louder than I can.",
+"Bless me before I go. Bless the beast too."
+],
+"Given a relic | They get it to wear or use": [
+"God trusts a beast with this? I could weep.",
+"I'll hold it and pray after every change."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God put a beast in me. Let it fight for you."
+],
+"You look in on them | On their own page": [
+"The priest wanted the beast out of me. God didn't.",
+"Do you fear the beast? Fear god instead.",
+"I'm worn out from changing. Read me a psalm?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Who called me a stray? Repent!",
+"I growled a hymn yesterday. God knew the tune."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Praise god! The beast has been so patient.",
+"If they won't repent for me, they'll repent for the beast.",
+"Are there doubters there? I'll talk first, then growl."
+],
+"Given a relic | They get it to wear or use": [
+"Will claws scratch it? God, make me careful.",
+"So old, and god kept it for me!"
+]
+}
+},
+"Melee: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"No smith made this a weapon. God did."
+],
+"You look in on them | On their own page": [
+"You looked at my weapon and doubted. I saw.",
+"My hands ache from fighting and praying. Both are good.",
+"God doesn't care what I swing. Do you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"The swordsmen asked me for lessons. We began with prayer.",
+"I oil my weapon and talk to god. Lovely evening."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God armed me for this. Don't ask how.",
+"Do they know god there? They will.",
+"My weapon's blessed. Which way?"
+],
+"Given a relic | They get it to wear or use": [
+"Strange things always find me. Thank you, god!",
+"I'd fight with this, if god asked me."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"No sword. God gave me this, and I hit hard."
+],
+"You look in on them | On their own page": [
+"Ask me why I fight with it. The answer's god.",
+"The sisters handed me a candle. God handed me my weapon.",
+"I owned a sword once. God wasn't in it."
+],
+"Everyday remark | Now and then, in the fort": [
+"Someone called my weapon junk. Heretic!",
+"Forgive me, god. I've dented it again."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm bringing my weapon and two sermons.",
+"Don't lend me a sword. God would be hurt.",
+"Will they stare? Good! I'll talk to them about god."
+],
+"Given a relic | They get it to wear or use": [
+"Can I hit sinners with it? No? Forgive me.",
+"What's it for? Never mind, god will show me."
+]
+}
+},
+"Ranged: Bow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I shoot a bow. Every arrow goes with a prayer."
+],
+"You look in on them | On their own page": [
+"My bow can wait. Let's talk about your faith.",
+"Say a prayer over my arrows? You've a kind voice.",
+"Do you ever miss? Tell god. It helps."
+],
+"Everyday remark | Now and then, in the fort": [
+"Another archer prayed before shooting today. I nearly cried.",
+"Found a feather. Thank you, god, that's half an arrow!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God, don't let me hit a friend.",
+"I'll go. God has been tugging at my bow arm.",
+"Is there high ground? I like being nearer to god."
+],
+"Given a relic | They get it to wear or use": [
+"It's a sign! Don't you dare say it isn't.",
+"I'll pray beside it every morning before I shoot."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'm an archer. God minds the wind for me."
+],
+"You look in on them | On their own page": [
+"I was too loud for the choir. The archers took me.",
+"Come shooting with me. God is easier to hear outdoors.",
+"I can spot a doubter at two hundred paces. Sit down."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who whistled while I was aiming? Repent!",
+"I say amen when I let go. It flies straighter."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! God sees far, and so do I.",
+"Sing a psalm for me while I'm gone?",
+"God, give me a clear sky and dry arrows."
+],
+"Given a relic | They get it to wear or use": [
+"It goes beside my bow, where god sees both.",
+"For me? Praise god, my aim will shake all day!"
+]
+}
+},
+"Ranged: Crossbow": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God gave me patience, so I took up the crossbow."
+],
+"You look in on them | On their own page": [
+"Did you pray this morning? Be honest with me.",
+"I dreamt god wound my crossbow for me. Lovely.",
+"Let me teach you the crossbow. You'll learn to pray."
+],
+"Everyday remark | Now and then, in the fort": [
+"I scratched a prayer into my crossbow. Tiny letters.",
+"An archer called me slow. God heard that too."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll carry the crossbow. You pray for me.",
+"I asked god for work, and here you are.",
+"Do they pray there? I'll bring spare bolts either way."
+],
+"Given a relic | They get it to wear or use": [
+"I waited, and god sent this. You see?",
+"Who prayed with this before me?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've a crossbow, a strong back and god. Let me in!"
+],
+"You look in on them | On their own page": [
+"Do you still doubt? Sit. I'm used to slow work.",
+"They said a bow was prettier. God never asked for pretty.",
+"I'm stiff from all that winding. God likes me stubborn."
+],
+"Everyday remark | Now and then, in the fort": [
+"That clunk when it locks! That's god saying amen.",
+"I've oiled my crossbow twice. God deserves no squeaking."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Find me a good wall. God will find the target.",
+"Praise god! I'll fetch the heavy bolts.",
+"Come on, sinners. I'm already winding."
+],
+"Given a relic | They get it to wear or use": [
+"How long did god keep this back for me?",
+"I'll keep it by my crossbow and sing to both."
+]
+}
+},
+"Ranged: Throwing": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Stand back. I'll show you how a believer throws."
+],
+"You look in on them | On their own page": [
+"Is your faith steady? My hand is.",
+"I prayed for you between throws. Did you feel it?",
+"I'm not sulking. I'm talking to god."
+],
+"Everyday remark | Now and then, in the fort": [
+"Dropped a blade by my foot. God is awake!",
+"The cook won't lend me knives. I only blessed them!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God, make my arm quick and my temper slow.",
+"God wants me there. My arm's been twitching.",
+"If I throw badly, blame me. Never god."
+],
+"Given a relic | They get it to wear or use": [
+"You're giving this away? God must be in you.",
+"Twenty throws tonight, all to thank god for this!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Got a target? Let me throw. God will convince you."
+],
+"You look in on them | On their own page": [
+"On feast days I threw petals. I always hit the priest.",
+"I threw wide yesterday. I was worrying about your doubts.",
+"My arm's stiff. Sit, and we'll talk about god."
+],
+"Everyday remark | Now and then, in the fort": [
+"Four in the middle! Did you see that, god?",
+"I throw better singing psalms. The others want me to stop."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll get close. They should hear about god properly.",
+"Are they sinners? Never mind, I'll ask them myself.",
+"Praise god! I'll sharpen the lot."
+],
+"Given a relic | They get it to wear or use": [
+"My arm wants to throw it. Get behind me, devil!",
+"I throw away all I own. Never this, I swear to god."
+]
+}
+},
+"Ranged: Firearm": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I shoot for god. Could you use a believer?"
+],
+"You look in on them | On their own page": [
+"I missed a shot this week. I've confessed it.",
+"Come shooting with me. We'll discuss god between shots.",
+"Still doubting? Sit down."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody tore up my psalms for gun wadding. Heretic!",
+"I say amen after the bang. Nobody hears it otherwise."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Bless the powder, bless the shot. I'm ready.",
+"Is there a hill? I aim better nearer god.",
+"Somebody there hasn't heard of god. They'll hear me."
+],
+"Given a relic | They get it to wear or use": [
+"For me? God must have liked my shooting.",
+"No soot will touch it. I swear to god."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God sent you a gunner. Where do I sleep?"
+],
+"You look in on them | On their own page": [
+"I thank god for every shot. Who do you thank?",
+"Learn to load. I'll teach you the psalm for it.",
+"Our old priest feared my gun. God never did."
+],
+"Everyday remark | Now and then, in the fort": [
+"Forgive me, god, I love gunpowder.",
+"Twelve shots, twelve psalms. A proper day!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell me who's wicked there, and I'll load.",
+"Good! My gun was wasted on the faithful.",
+"One gun, one psalm book. Packed!"
+],
+"Given a relic | They get it to wear or use": [
+"Let me thank god for this. I'll fire one shot.",
+"My ears are ringing, and it isn't the gun. God!"
+]
+}
+},
+"Ranged: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Others got bows. God gave me this. May I join?"
+],
+"You look in on them | On their own page": [
+"A priest called me a heretic for how I fight. Me!",
+"Have you a doubt today? Give it here.",
+"I've been practising. God keeps correcting my elbow."
+],
+"Everyday remark | Now and then, in the fort": [
+"Missed! My mind was on supper, not on god.",
+"The smith asked what it was. A gift from god!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Wickedness, at last! Where do I stand?",
+"God picked an odd fighter. So did you. I'm coming!",
+"Show me a sinner at a hundred paces!"
+],
+"Given a relic | They get it to wear or use": [
+"Old and strange, and god kept it whole. Amen.",
+"God finds a use for odd things. Look at me."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My temple wanted me gentle. I throw things for god."
+],
+"You look in on them | On their own page": [
+"You can laugh at what I throw. Not at god.",
+"People stare when I throw, so I preach to them.",
+"Learn a psalm, and I'll teach you my throw."
+],
+"Everyday remark | Now and then, in the fort": [
+"Something new to throw! God is generous!",
+"Why does my left arm throw so badly, god?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Yes! My arm is itching to serve god.",
+"God, steady my arm.",
+"If I run out, I'll throw whatever god provides."
+],
+"Given a relic | They get it to wear or use": [
+"They mock my throwing, and you give me this? Bless you!",
+"I won't throw this. I swear to god."
+]
+}
+},
+"Magic: Fire": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God lit a fire in me. I can throw it, too."
+],
+"You look in on them | On their own page": [
+"God came to me in a fire. How did you meet?",
+"My flame shrinks when I doubt. It's been huge lately!",
+"I'm burning to ask. Do you believe?"
+],
+"Everyday remark | Now and then, in the fort": [
+"God is in those embers. Stop poking him!",
+"I dozed off during a psalm and scorched the pillow."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Fire for the wicked! When do I leave?",
+"God put this fire in me for days like this.",
+"Is it dark there? God and I will see to it."
+],
+"Given a relic | They get it to wear or use": [
+"There's a glow in it. Don't you feel it? That's god.",
+"How many fires has it outlived? God wants it kept."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Too much fire, the convent said. God said come here."
+],
+"You look in on them | On their own page": [
+"Tell me your sins and I'll burn the list.",
+"What do you see in a flame? I see god.",
+"I'm hot to the touch today. God is busy in me."
+],
+"Everyday remark | Now and then, in the fort": [
+"Only a small fire. Thank you, god.",
+"The convent locked up its candles when I sang."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm lit! Show me the godless!",
+"Keep one candle lit for me. God will watch it.",
+"God, let me burn only the right things."
+],
+"Given a relic | They get it to wear or use": [
+"Would god mind if I loved this a little?",
+"I'm burning up with thanks. God, what a gift!"
+]
+}
+},
+"Magic: Frost": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God made winter and lent me some. May I join?"
+],
+"You look in on them | On their own page": [
+"Look at one snowflake and still doubt god. I dare you.",
+"Shiver if you like. It's only god passing.",
+"Did you sleep? Doubt keeps people up, I find."
+],
+"Everyday remark | Now and then, in the fort": [
+"I sang one hymn and the washing water froze. Amen!",
+"We bathed in the winter river for god. I stayed longest."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll chill the wicked until they listen.",
+"Snow or mud, I don't mind. God walks there too.",
+"May I preach there as well? Once they stop shivering?"
+],
+"Given a relic | They get it to wear or use": [
+"How many winters did god carry this through?",
+"God, keep my frost off this. Amen."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've walked far with god and my frost. Take us?"
+],
+"You look in on them | On their own page": [
+"Is your temper hot? I've ice, and a psalm.",
+"Ever heard ice crack? That's god talking.",
+"It's quiet in the frost. I hear god better there."
+],
+"Everyday remark | Now and then, in the fort": [
+"Summer tests my faith.",
+"The sisters kept the milk by me during psalms."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God, make my ice thick and my heart soft.",
+"Yes, send me! My frost is no use to god here.",
+"I'll leave frost on their windows, and a psalm."
+],
+"Given a relic | They get it to wear or use": [
+"I gave up fine things for god. May I keep this?",
+"God would draw such pretty frost on this."
+]
+}
+},
+"Magic: Lightning": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God throws lightning, and he lets me help. Will you?"
+],
+"You look in on them | On their own page": [
+"Something crackled when you came. Is it doubt?",
+"God's lightning just missed me once. I've been cheerful since.",
+"Ask me about thunder. It's god clearing his throat."
+],
+"Everyday remark | Now and then, in the fort": [
+"I miss a good storm. God feels quiet without one.",
+"Others hid under the bed from thunder. I sang back."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"One flash and they'll look up. That's a start.",
+"God strikes where he likes. I'll strike where you like.",
+"God, send me clouds! I'm off to work!"
+],
+"Given a relic | They get it to wear or use": [
+"I felt a jolt! God has touched this.",
+"Why me? Was it the sermons? It was the sermons!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Three towns feared my lightning. God said to try you."
+],
+"You look in on them | On their own page": [
+"Give me your hand. That tingle is god.",
+"Which do you fear, lightning or god? Be honest with me.",
+"The sisters wouldn't hold my hand at hymns. I sparked."
+],
+"Everyday remark | Now and then, in the fort": [
+"Send us thunder, god. This place is too comfortable.",
+"I climbed the bell tower once, in thunder, to sing."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm shaking, but it's only the lightning. God is calm.",
+"Stand back! God has filled me to bursting!",
+"Sing me off, loudly! There are sinners to strike!"
+],
+"Given a relic | They get it to wear or use": [
+"Most people hand me things with tongs. God bless you!",
+"I'll guard it through any thunder, by god."
+]
+}
+},
+"Magic: Dark": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My shadows kneel when I kneel. Will you have us?"
+],
+"You look in on them | On their own page": [
+"My brother says dark magic damns me. He's wrong!",
+"Confess something. The dark keeps secrets, and so do I.",
+"Stay a while. My shadows are gentle with believers."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who needs all these candles? God sees perfectly well!",
+"Mothers pull their children away from me. I'd only bless them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll go. Let the wicked fear their own shadows.",
+"God goes first, then my shadows, then me.",
+"God, forgive the shadows what they're about to do."
+],
+"Given a relic | They get it to wear or use": [
+"All those years in the dark, and god kept it safe.",
+"I'll kneel beside it tonight, with the candles out."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God made the dark too. Let me fight with it."
+],
+"You look in on them | On their own page": [
+"Somebody called me a witch again. I serve god!",
+"Repent here, in the shadows. I won't look.",
+"Do my curses trouble you? They don't trouble god."
+],
+"Everyday remark | Now and then, in the fort": [
+"Praise god for long, dark nights!",
+"Who called my shadows wicked? They're more devout than you!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Praise god! My curses have waited for this.",
+"If anybody repents, I'll lift the curse. I promise.",
+"God can find me, even where it's darkest."
+],
+"Given a relic | They get it to wear or use": [
+"It's so old. Did its owner believe, do you think?",
+"People fear my shadows, and you bring me this. Praise god!"
+]
+}
+},
+"Magic: Elemental": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I bring storms, and god brings me. Let us in!"
+],
+"You look in on them | On their own page": [
+"Ice came when I called. God is good to me!",
+"I shouted at the wind this week. God forgive me.",
+"Sit with me. I'll tell you who made fire."
+],
+"Everyday remark | Now and then, in the fort": [
+"Every stone in this fort knows god. I've checked.",
+"When it rains, I stand out in it and listen."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm burning to go. Point me at the unbelievers!",
+"Good! Somebody out there hasn't seen god's lightning.",
+"Stone, fire, frost, wake up! God needs us."
+],
+"Given a relic | They get it to wear or use": [
+"How many storms has god brought this through?",
+"Blessed thing! My sparks are jumping for joy."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I call down hail on heretics. Let me in!"
+],
+"You look in on them | On their own page": [
+"Thunder scared the others. I ran out to meet god.",
+"Still doubting? I could show you some lightning.",
+"My fire wouldn't answer me today. Have I sinned?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Who's cursing the weather? That's god you're grumbling about!",
+"I froze a whole bucket this morning. Praise god!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'm going! God, have the lightning ready.",
+"Any heretics get one warning, then hail.",
+"Let my fire burn for god today, and burn well."
+],
+"Given a relic | They get it to wear or use": [
+"My hands have gone hot. God is in this!",
+"Praise god! I'll light a fire for this tonight."
+]
+}
+},
+"Magic: Blood": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God filled my veins for a reason. Use me!"
+],
+"You look in on them | On their own page": [
+"Don't fret over my cuts. Fret over your soul.",
+"The knife scared me this week. God knows already.",
+"Would you bleed for god? Think about it tonight."
+],
+"Everyday remark | Now and then, in the fort": [
+"I say god's name before every cut. Every one.",
+"Each scar has its psalm. I can sing them all."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My blood is ready. God, spend it well.",
+"If I go down, say god's name over me.",
+"God, let it be for something worth bleeding over."
+],
+"Given a relic | They get it to wear or use": [
+"I haven't bled enough to deserve this. God knows it!",
+"Who held this before me? God knew their heartbeat."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I bleed for god. I could bleed for you too."
+],
+"You look in on them | On their own page": [
+"Does it hurt? Yes. God knows, and that's enough.",
+"I'm a little dizzy. God feels very near.",
+"My first cut was for god. I wasn't even afraid."
+],
+"Everyday remark | Now and then, in the fort": [
+"Rest your hands, they say. God hasn't said so.",
+"Fainting at one drop? Where's your faith?"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I've eaten well and I've repented. I'm ready to bleed.",
+"Don't count my cuts. God does that.",
+"If I come home pale, praise god with me."
+],
+"Given a relic | They get it to wear or use": [
+"My blood's racing. God is in this, I feel it!",
+"I'd bleed for god, and now for this too."
+]
+}
+},
+"Magic: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Three temples threw me out. God left with me."
+],
+"You look in on them | On their own page": [
+"Is it my magic you doubt, or god?",
+"I've found a new spell! God must be in good spirits.",
+"God sends me such strange spells. I never refuse one."
+],
+"Everyday remark | Now and then, in the fort": [
+"They wanted me to be a proper priest. God wanted this.",
+"The mages have their towers. I've got god."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Somebody out there needs god, and something odd. I'm coming!",
+"God says go, my magic says go. I'm going!",
+"I'm chosen? Me? Thank god!"
+],
+"Given a relic | They get it to wear or use": [
+"This belongs in a temple, and you chose me!",
+"Let me sit up with it. God may explain it."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"People laughed at my magic. God didn't. May I join?"
+],
+"You look in on them | On their own page": [
+"A priest called my magic heresy. Me, a heretic!",
+"Does my magic frighten you? It's only god.",
+"Sit down. I'll show you a spell and you'll believe."
+],
+"Everyday remark | Now and then, in the fort": [
+"Stop staring at my spell and praise god!",
+"I'll teach my magic to anybody who repents first."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God chose the odd one, and so have you!",
+"I'll go. God, please let it work first time.",
+"Strangers always stare at my magic. Good, I'll preach."
+],
+"Given a relic | They get it to wear or use": [
+"Nobody ever trusted me with holy things. Now this!",
+"What a strange old thing. Praise god, so am I."
+]
+}
+},
+"Spirit: Fae": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I serve god, and the fairies serve me. Mostly."
+],
+"You look in on them | On their own page": [
+"Do fairies have souls? I lie awake over it.",
+"One fairy hummed my hymn back to me. My hymn!",
+"Leave them something shiny, would you? God loves a giver."
+],
+"Everyday remark | Now and then, in the fort": [
+"Who's been bribing my fairies? God saw you!",
+"The fairies call me Father Misery. I'm full of god's joy!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Unbelievers! Wait until they meet god's smallest soldiers.",
+"I'll preach. The fairies can pull the sinners' hair.",
+"Yes! A fairy said amen this morning. It's a sign!"
+],
+"Given a relic | They get it to wear or use": [
+"They'll hush for this. They never hush for my sermons.",
+"Any fairy would beg for this. God, keep me humble!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"The fairies picked your gate. I think god nudged them."
+],
+"You look in on them | On their own page": [
+"A fairy asked me about god today. I wept!",
+"Don't mention sins to the fairies. They start boasting.",
+"The fairies say I preach too much. Do I?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Which fairy hid my holy book? Repent, now!",
+"Heretics, the lot of them, but such pretty wings."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"The fairies will behave. I've threatened them with a sermon.",
+"Fairy presents, prayers, boots. I'm ready. Praise god!",
+"God made the fairies too. We'll all serve him out there."
+],
+"Given a relic | They get it to wear or use": [
+"Is this really for me? Praise god, I'm shaking.",
+"The fairies have gone quiet. They feel god in this too."
+]
+}
+},
+"Spirit: Holy": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I'd carry god's light for you. Just open the gate."
+],
+"You look in on them | On their own page": [
+"You look troubled. Shall we ask god about it?",
+"The light came quickly last night. God was listening!",
+"Stay. One psalm. A short one."
+],
+"Everyday remark | Now and then, in the fort": [
+"They come for the light and leave at the sermon.",
+"Somebody yawned during my prayer. I'm praying for them."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God chose me, then. And you agreed with him!",
+"Wherever it's dark there, god will shine through me.",
+"Will there be sinners? I'll bring the long sermon."
+],
+"Given a relic | They get it to wear or use": [
+"Will it shine when I pray? I must find out.",
+"So old! How many prayers has it heard?"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Has anyone in there lost their faith? I've brought light."
+],
+"You look in on them | On their own page": [
+"Tell me your doubts. All of them. I've got time.",
+"You again! God must be nudging you here.",
+"Don't squint. That's only god saying hello."
+],
+"Everyday remark | Now and then, in the fort": [
+"I called the light for a lost button. God found it!",
+"Somebody asked me to glow more quietly. Heretic."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Tell the doubters I'll be back for them.",
+"You're sending me? Oh, god does listen!",
+"Is there a chapel there? There will be."
+],
+"Given a relic | They get it to wear or use": [
+"For me? God saw you do that.",
+"Some saint held this. I can feel it!"
+]
+}
+},
+"Spirit: Nature": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Does anyone here preach to the trees? I could."
+],
+"You look in on them | On their own page": [
+"Listen to a river sometime. That's god talking.",
+"Some people here still doubt. The crows never do.",
+"Go and hug an oak. God's in there."
+],
+"Everyday remark | Now and then, in the fort": [
+"I preached to the frogs. They stayed to the end.",
+"Somebody laughed at me for blessing a beetle. God made it!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"God has creatures out there too. They'll help me.",
+"One tree is enough. God will do the rest.",
+"Good! The spirits are restless, and so am I."
+],
+"Given a relic | They get it to wear or use": [
+"The birds must see this. They'll sing to god!",
+"I'll keep it among green things, where god walks."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God answers me in wind and wings. Do you need that?"
+],
+"You look in on them | On their own page": [
+"Have you confessed to a tree yet? They keep secrets.",
+"You doubt god? Then explain acorns to me.",
+"The wind said your name. God wants you."
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody swatted a wasp. God saw that!",
+"The others knelt in the temple. I knelt in the marsh."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let me go barefoot. God is in the mud.",
+"Me? Yes! The wind's been pushing me all week.",
+"God, let there be birds where I'm going."
+],
+"Given a relic | They get it to wear or use": [
+"God hid this from us for so long. Why now?",
+"Oh! It's like finding a spring. Thank god!"
+]
+}
+},
+"Spirit: Faith": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I've carried my gods a long way. May we rest here?"
+],
+"You look in on them | On their own page": [
+"Let me teach you a hymn. The gods forgive bad singing.",
+"The gods spoke of you last night. Kindly, mostly.",
+"Nobody else here prays to my gods. Would you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"Somebody called my gods a fairy tale. I wept.",
+"I learnt the long prayer as a boy. It still burns."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Do they know my gods there? They're going to.",
+"The gods of my people are coming too. Make way!",
+"The gods are shouting in my ears. They say go!"
+],
+"Given a relic | They get it to wear or use": [
+"Holy! It's holy! Can't you feel it?",
+"I must tell the gods. All of them. Right now!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"Who looks after your souls here? My gods would."
+],
+"You look in on them | On their own page": [
+"You've got a believer's face. Don't argue.",
+"Do you leave your gods anything to eat? You should.",
+"Have you prayed today? My gods have noticed."
+],
+"Everyday remark | Now and then, in the fort": [
+"Only elders could call the gods, they said. The gods came.",
+"Nobody here knows the old words. I'll say them louder."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"There'll be doubters there. When do I leave?",
+"My gods haven't travelled in years. They're so excited!",
+"I'll sing the old prayers all the way. Heretics will hear!"
+],
+"Given a relic | They get it to wear or use": [
+"My people would've walked for days to kneel by this.",
+"Something old lives in this. I'll sing to it tonight."
+]
+}
+},
+"Spirit: Draconic": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I carry a dragon's roar for god. Where shall I stand?"
+],
+"You look in on them | On their own page": [
+"The holy fire kept me awake. God wants something.",
+"Do you fear the dragons? Good. That's how faith starts.",
+"Even my whispered prayers come out smoking."
+],
+"Everyday remark | Now and then, in the fort": [
+"I dreamed of wings again. God is telling me something.",
+"They want me to light the stove. This is holy fire!"
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"I'll carry the holy fire. It won't go out.",
+"Is it far? The dragons will hear me anywhere.",
+"You chose well. God and the dragons agree."
+],
+"Given a relic | They get it to wear or use": [
+"It feels warm! Or is that the holy fire in me?",
+"God, I'm greedy as a dragon for it. Forgive me!"
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I bring god and the dragons. Have you room?"
+],
+"You look in on them | On their own page": [
+"Bow with me. The dragons notice who doesn't.",
+"My blood's running hot. God is near, I know it!",
+"Never call the dragons beasts. They served god."
+],
+"Everyday remark | Now and then, in the fort": [
+"Hot-headed, they call me. I'm full of god!",
+"I said grace in the dragon tongue. The soup boiled."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Let the sinners look up. The dragons are coming!",
+"God gave the dragons teeth. I'll borrow them.",
+"I won't burn anyone who believes. I promise."
+],
+"Given a relic | They get it to wear or use": [
+"God help the thief who touches this. I've got dragons.",
+"Holy! It's holy! I'll show it to my dragons tonight."
+]
+}
+},
+"Spirit: Animal companion": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"My friend here has never doubted god. Have you?"
+],
+"You look in on them | On their own page": [
+"Did you come to pray with us? There's room.",
+"My friend here has a soul. I'll argue with any priest.",
+"We missed you at prayers, both of us."
+],
+"Everyday remark | Now and then, in the fort": [
+"I say grace for two. My friend here never waits.",
+"Somebody told me animals can't pray. Nonsense! Mine does."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Sinners do listen better with my friend here beside me.",
+"Come on, old friend. There's souls out there!",
+"I'll preach all the way there. My friend here never minds."
+],
+"Given a relic | They get it to wear or use": [
+"God is generous! My friend here thinks so too.",
+"Come and see, friend! God has sent us a wonder."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"God led my friend here, and I followed. Let us in?"
+],
+"You look in on them | On their own page": [
+"Do you feel watched? That's god. And my friend here.",
+"I say my prayers aloud. My friend here never interrupts.",
+"God sent me my friend here. What did he send you?"
+],
+"Everyday remark | Now and then, in the fort": [
+"The temple said no animals. So I left the temple.",
+"Does god have fur? I lie awake wondering."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"My friend here smells sin a mile off. Send us.",
+"My friend here and I go where god points.",
+"Two of us, and god makes three. Which way?"
+],
+"Given a relic | They get it to wear or use": [
+"I had god and my friend here. Now this too!",
+"I'll swear my oaths on this. My friend here will witness."
+]
+}
+},
+"Spirit: Unorthodox": {
+"man": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"I bring lost souls to god. Is your fort haunted?"
+],
+"You look in on them | On their own page": [
+"God bless you for coming. The living rarely do.",
+"Is there someone dead you miss? God might allow it.",
+"They wanted a proper priest. God wanted me."
+],
+"Everyday remark | Now and then, in the fort": [
+"That spirit swore! With god listening!",
+"God, that last spirit was so lonely. Be kind to it."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"Out among the unbelievers? Finally, god!",
+"If I fall, call me back. God will allow it.",
+"The dead know every road. God lets me ask them."
+],
+"Given a relic | They get it to wear or use": [
+"Did a heretic own this? I'll bless it twice.",
+"Nobody gives me old treasures. God must have nudged you."
+]
+},
+"woman": {
+"Greeting | The first time you meet: the reveal, Who stays": [
+"The temple banned my spirit calling. God didn't!"
+],
+"You look in on them | On their own page": [
+"Have you repented today? The spirits keep asking me.",
+"God knows I'm not mad. Do you?",
+"Sit by me. God sends the spirits to quiet rooms."
+],
+"Everyday remark | Now and then, in the fort": [
+"One spirit still won't repent. I'll call it again tonight.",
+"I explained god to a spirit. It wept."
+],
+"Sent on a quest | Put in the squad; lent to a client too": [
+"There'll be lonely dead out there. God, let me find them.",
+"If strangers call me a witch, say god sent me.",
+"New ears for god, living and dead!"
+],
+"Given a relic | They get it to wear or use": [
+"So old! I can feel god humming in it.",
+"Who owned this? God willing, I'll call them and ask."
+]
+}
+},
+"Melee": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"God, make me stern, not cruel.",
+"Where do I hit a heretic so they still listen?",
+"Boys at the shrine school punched me. God, I'm ready now."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"God, make my hands hard from today!",
+"Repent or be flattened! Was that loud enough?",
+"The sisters scolded me for hitting. God never did."
+]
+}
+},
+"Ranged": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"God, steady this eager heart.",
+"I once took a goose for an angel. I'll look harder.",
+"Will people be watching me? They should be watching god."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Not one blink, god. I promise.",
+"God sees everything. I'll try to keep up.",
+"May I shout if I spot a sinner?"
+]
+}
+},
+"Magic": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"Do the spells know god made them? They will.",
+"All my life I've wanted to see a miracle. Thank god!",
+"No spell without thanking god first. That's my rule."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"I called magic a sin for years. God, forgive me.",
+"If it glows, god lit it. Show me!",
+"The other mages will repent by supper."
+]
+}
+},
+"Spirit": {
+"man": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"The shrine? God, I could weep!",
+"Is there a cushion? God has had my knees for years.",
+"I'll sit with the shy ones. God was patient with me."
+]
+},
+"woman": {
+"Put to work | By the skill of that job; a lesson and teaching too": [
+"At last! God and I, all day long!",
+"Send me the ones who never come. They'll repent.",
+"Nobody leaves my shrine early. God notices."
+]
+}
+}
+},
+"placeholder": [
+"curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal"
+]
+}
