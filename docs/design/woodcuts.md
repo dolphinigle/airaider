@@ -8,8 +8,8 @@ Read this before asking for, drawing or placing any woodcut in v6. It names the 
 
 | Name | Use it for | Style | What is left |
 |---|---|---|---|
-| **Vivid Woodcut, colour** | Decoration that serves as interface: dividers between groups, the tug of war on Terror | A late Gothic book woodcut, hand-coloured | Drawn when a screen needs one |
-| **Vivid Woodcut, sepia** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list | The same drawing in one light brown ink | Drawn when a screen needs one |
+| **Vivid Woodcut, colour** | Decoration that serves as interface: dividers on a page that is a map or a game board (the research tree), the tug of war on Terror | A late Gothic book woodcut, hand-coloured | Drawn when a screen needs one |
+| **Vivid Woodcut, sepia** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list; separators on a report (the end of the week) | The same drawing in one light brown ink | Drawn when a screen needs one |
 | **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a building's page | The merc card's fine airy line drawing with long curving plants | Units: [art-on-paper.md](art-on-paper.md). **Buildings: all 53, FT-141** |
 | **Wood Carving** | The narrow strip beside a picture or at a row's left end | Cream ornament cut from a coloured ground: [wood-carvings.md](wood-carvings.md) | Nothing: 53 buildings, mercs, thralls, captives and relics are done |
 | **Newspaper Engraving** | The newspaper only | Thin even pen lines, a full scene in a frame | About 350 pictures, FT-147 |
@@ -29,6 +29,8 @@ The designer picked it from six medieval styles (E-0690 round 8): "E looks the b
 - **One style, two inks.** Coloured only where it serves as interface; otherwise sepia.
 - **It stands free on clean paper:** no frame, no sky, nothing behind it; never under a word, a number or a sign.
 - **Full strength.** Sepia lines average #B18051 on the cream sheet (measured on Morale); a drawing that comes out darker or redder is toned to that (E-0690 `mock/assets.py` `wood()`).
+- **As separators on a page of reports they are sepia too** (points 2911 to 2932, the end-of-week report): a thin vine as long as its column, 24 to 35 px high, with one small thing in its middle; each a loose piece that goes up and down with the group under it. Not along the page's outer edge ("it makes it too busy"). Low strips (forest, fields) close a column.
+- **All woodcuts on one page are one hand:** draw a new one with the page's others attached as the style, at the same scale. Drawn apart, the lines came out twice as thick and "obviously very mismatched".
 - **The scene must not look like news, an event or a job to do.**
 - **In a mockup sent to the artist** a stand-in is an empty space, or the accepted woodcut itself; the prompt says which.
 

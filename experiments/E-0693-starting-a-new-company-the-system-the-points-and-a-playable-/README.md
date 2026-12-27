@@ -2,10 +2,10 @@
 id: E-0693
 title: Starting a new company: the system, the points, and a playable try-out
 date: 2026-12-27
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With the designer's prices, is a rolled avatar worth the same as a built one?
-verdict:                  # one line, filled in when done: the answer
+verdict: No. A roll as in the game is worth about 58 points in the middle and 100 at the best of 20; the designer keeps free rolls and lets creating start at 40, aim for 100 and stretch to 160.
 decisions: [D-1103]
 commit:
 ---
@@ -32,6 +32,12 @@ The designer ruled two ways to make the avatar: free re-rolls, or 30 points to s
 
 **Round 2 (points 2902 to 2909).** The designer chose the game's own ticket roll, with a filter for gender and race; the fixed worth is dropped. The page's "Rolling" tab does that; `look.mjs` rolled all three people 400 times: your 4★ fighting skill, the cook, the leader and the filters held every time. Creating from scratch stays as a rough form, designed last.
 
+**Round 3 (points 2912, 2914).** No forced combat skill: 40% of your rolls have none, and in 1 start of 10 none of the three has one. With the final prices (points 2914 to 2920: 5★ 36, a start of 40) a founder's middle is 58, the best of 20 rolls 100, a recruit's middle 42. The most points back on day one: 56, since a bad trait gives half (point 2918).
+
 ## Verdict
 
-Waits on the designer: the page is https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX, the document docs/design/new-company.md.
+The system is accepted (D-1103 point 2925): docs/design/new-company.md. A roll and a creation are not worth the same, and need not be: rolling is luck, creating is one exact person, and finished goals close the gap.
+
+## Next
+
+The screens' concept art ("For the concept art" in new-company.md).

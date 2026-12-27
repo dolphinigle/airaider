@@ -1,0 +1,265 @@
+# Every room's layout, tiers 1 to 4 (above the ground, or below where a building only stands there). The names, moods and small things stay E-0648's (rooms.txt).
+# tier | the space | what stands out, the main one first, (where) ; ... | the walls: colour and vibe | doors: only where they make sense | things: only when the agreed ones must change
+# where: L left, R right, M middle of the floor, B middle of the back wall, BL / BR at the back on the left / right, A across the whole back, S on both sides, W filling the back wall, up past the top of the picture (the Gate)
+# the main thing's size, after its place: s a quarter of the room wide, m a third, h half of the room, w nearly the whole width; ^ it rises out of the top of the picture (A and S have only ^)
+# front: the one piece people stand behind (pts 2300, 2322): 1 or 2 = that big thing, or bars <from> <to>, slightly back, with solid wall on both sides of them (pt 2935), the numbers for the sketch's 200 ; the usual two in the sketch, b = behind it ; the same in words
+= Gate
+1 | a bare passage of upright logs | one huge gateway of rough logs, its tall plank gates swung wide open onto the road (W w^) | mossy logs hung with faded blue cloth | doors: the open gate | things: none
+2 | an empty court of rough brown stone | one huge brown stone arch, its iron-studded timber gates folded wide open onto the road (W w^) | brick red plaster, chipped and weathered | doors: the open gate | things: none
+3 | an empty hall of grey castle stone | one huge pointed arch, its iron portcullis pulled up so only the spikes show at the top, wide open onto the road (W w^) | dark blue, solid, with company banners | doors: the open gate | things: none
+4 | an empty white brick gate hall with a red carpet running out to the road | one huge white arch with gilded edges, its carved hardwood gates standing wide open onto the road (W w^) | deep green with gold trim, polished | doors: the open gate | things: none
+= Library
+1 | a small plank reading room with one window | crooked shelves crammed with second-hand books, a wobbly ladder on them (A ^) ; a small reading table (M) | dusty plum planks, a little crooked
+2 | a long brown stone room with deep window nooks | a stout island of bookshelves with a desk built into it (M h) | forest green, quiet and candle-stained
+3 | a high grey stone library with a leaded window | tall oak bookcases with a rolling ladder (A ^) ; a huge book chained to its stand (R) | midnight blue, studious and tidy | things: stone busts, iron lanterns, a reading chair, piles of notes
+4 | a round white brick library lined with dark carved bookcases | a globe of the world, taller than a man (M m) ; a bronze telescope at the window (BR) | rich burgundy with gold trim
+= Colosseum
+1 | a plank hall with a sawdust floor | rough log benches stepping up behind a log fence (A) ; a big bell on a post (R) | red ochre planks, scuffed and patched
+2 | a raked sand floor in a brown stone hall | stepped stone benches (A ^) ; a giant war drum (L) | dusty turquoise, sun-faded and scratched | doors: a timber gate for the fighters at the back
+3 | a half circle of sand before a curved grey stone wall | an iron portcullis for the fighters, with stands above it (B m^) ; two tall fire bowls (S) | blood red, scarred by blades | doors: the portcullis
+4 | a wide ring of sand under tall white brick arches | a lord's box of carved hardwood draped in red, over the sand (B h) ; a great bronze gong (R) | royal purple with gold trim, spotless
+= Salon
+1 | a cozy plank parlor | a big window seat heaped with pillows (B h) ; a borrowed harp (R) | rose pink planks, homely and mended
+2 | a square brown stone parlor | a big hearth with a carved mantel (B m^) ; a round game table (L) | mustard yellow, warm and lived-in
+3 | a grey stone parlor with tall leaded windows | a towering wine rack (A ^) ; an oak tasting table full of glasses (M) | teal with fine stenciled borders
+4 | a round white brick salon with tall windows | a ring of red velvet couches round a fountain of flowers (M h) ; tall incense burners (S) | powder blue with gold trim, elegant
+= Tournament Grounds
+1 | a plank balcony, open at the back past a log rail | a huge round straw target (L m) ; a prize ham on a tall pole (R) | sky blue planks, weathered
+2 | a deep brown stone balcony, open at the back past a low wall | a striped mead tent (R h) ; painted targets at three distances (BL) | cream plaster with red stripes, a little chipped
+3 | a wide grey stone balcony, open at the back past an iron railing | a great wheel of moving targets on chains (B h^) | deep green with pennants, neat
+4 | a grand white brick balcony, open at the back | giant carved hardwood beasts to shoot at (R h) ; cushioned stands under a canopy (BL) | wine red with gold trim, festive
+= Museum
+1 | a plain plank room with small windows | an enormous mystery bone on the wall (B h) ; one long table of odd finds (R) | pale green planks, freshly painted, a bit uneven
+2 | a brown stone room with one window | crowded timber cabinets of shells and masks (S ^) ; one giant tooth on a stand (B) | burnt orange, covered in souvenirs
+3 | a grey stone hall with leaded windows | a jeweled crown in a glass case, ringed by old runestones (M s) | dark plum, solemn and clean
+4 | a long white brick hall with tall windows | the whole skeleton of a great beast on a hardwood stand (M h^) ; a bronze globe (BR) | peacock blue with gold trim, polished
+= Garden
+1 | a plank room with a wall of windows | log planting boxes of herbs and giant sunflowers (S) ; a scarecrow in a good hat (B) | lime-washed green, damp and mossy
+2 | a brown stone garden room before a wall of glass | a rose arch, thick with blossom (B m^) ; timber frames of climbing roses (S) | warm yellow, half grown over with roses
+3 | a square grey stone hall before a wall of iron and glass | a tall tiered fountain (M m^) ; clipped hedges in stone tubs (S) | sea green, ivy-covered and wet
+4 | a white brick garden hall before a wall of glass | flower terraces with a tiny waterfall and tall crystals (B h) ; a carved bench under hanging orchids (R) | lilac with gold trim, bright and clean
+= Zoo
+1 | a plank room with a straw floor | a big log pen with a fat badger and a fox (B h) ; an owl on a branch (R) | barn red planks, scratched and muddy
+2 | a broad brown stone room | a deep pen with a bear behind its timber gate (B h) ; two wolves in another (R) | leaf green, clawed and patched | doors: the pens' own gates
+3 | a round grey stone floor with a leaded window | a round snake house of leaded glass (M m^) ; roomy cages with rocks and small trees (A) | jungle green, damp, with painted vines
+4 | a round white brick hall | one great hardwood birdcage full of bright parrots (M h^) ; a white tiger behind bars (BL) | turquoise with gold trim, exotic
+= Guild Hall
+1 | a big plank hall with log benches along the walls | the company's banner, as tall as the wall (B m^) ; an iron fire basket (M) | deep red planks, plain and proud
+2 | a broad brown stone hall with patterned carpets | a great hearth hung with drinking horns (B h^) ; the old round shield of the company (R) | navy blue, smoky and warm
+3 | a long grey stone hall with leaded windows | a carved oak chair on a low stage (B s) ; tall iron candle stands (S) | forest green, stately, with velvet banners
+4 | a huge white brick hall with very tall windows | a red-carpeted stage under a wall of coats of arms (B h) ; giant silver candle stands (S) | royal blue with gold trim, gleaming
+= Armory
+1 | a narrow plank storeroom with one small window | a wall of swords and shields on wooden pegs (A ^) ; a big grindstone (L) | slate blue planks, oily and nicked
+2 | a brown stone room | long timber racks bristling with spears and axes (A ^) ; barrels of arrows (R) | rust red, plain and hard-worn
+3 | an eight-sided grey stone room | a sunburst of swords round a great shield (B h^) ; two racks of jousting lances (S) | dark green, proud and well kept
+4 | a long white brick gallery | an armored wooden horse, life size (M m) ; a glass case of jeweled daggers (BR) | deep violet with gold trim, polished
+= Port
+1 | a small sea cave, open to the water at the back | a log jetty with a rowboat tied to it (B h) ; a tall lantern pole (L) | wet blue-green rock, barnacled
+2 | a brown stone slipway in a wide cave mouth | a half-built fishing ship propped on timbers (M h^) ; a steaming tar pot (R) | tar-stained ochre rock, rough
+3 | a long grey stone quay beside a deep channel | a giant wooden cargo crane (R m^) ; a cargo ship at the quay (B) | dark teal stone, salty and solid | doors: a raised iron gate to the sea
+4 | a round harbor of white brick with arches open to the sea | a sleek tea ship with red sails (B w) ; stacks of tea crates and silk (S) | sea blue tiles with gold trim, glittering
+= Farm
+1 | open farmland under a log lean-to | a giant scarecrow over a heap of pumpkins (M m) | sun-bleached yellow planks, tools hung on them
+2 | a broad path through an orchard | a round brown stone well (M s) ; apple and pear trees heavy with fruit (S) | whitewash, with fruit trees trained along it
+3 | grey stone terraces climbing a hillside | terraces of wheat, flax and cabbages (A) ; a big iron plow (R) | warm orange plaster, earthy
+4 | a long glasshouse of white brick and dark wood | a great old apple tree growing through the floor (M h^) ; a carved fruit press (L) | mint green with gold trim, sunny | doors: glass doors at the back, open onto golden wheat
+= Pasture
+1 | a small log barn with straw on the floor | a mountain of hay with hens on it (R h^) ; a wide barn door open onto a meadow with goats (B) | faded red planks, dusty | doors: the open barn door
+2 | a sheepfold with a low stone wall at the back | a fluffy heap of wool sacks beside a shearing bench (L m) ; a gate onto green pasture full of sheep (B) | soft blue limewash, scuffed | doors: the timber gate
+3 | a grey stone stable yard with a meadow behind iron gates | rows of stalls with handsome cattle (S) ; a big white salt block on a post (B) | brick red, scrubbed clean | doors: the iron gates to the meadow
+4 | a covered walk of white brick arches onto a wide meadow | a tall frame of hanging silk skeins in many colors (M m^) ; glossy white cattle beyond the arches (A) | leaf green with gold trim, airy
+= Hunter's Lodge
+1 | a rough plank balcony, open at the back past a log rail | a smoking rack of fish over a fire bowl (R m) ; a great hide stretched on branches (BL) | grey-green planks, hung with furs
+2 | a brown stone balcony, open at the back past a timber rail | a big hearth and chimney with a stew kettle (L m^) ; a stuffed boar (R) | dark orange, smoky
+3 | a wide grey stone balcony, open at the back past an iron railing | a great fire pit with a spit over it (M h) | moss green, covered in antlers
+4 | a white brick balcony between carved hardwood pillars, open at the back | a huge stuffed bear, rearing (L m^) ; a wooden cage of pheasants (BR) | burgundy with gold trim, full of trophies
+= Work Yard
+1 | a broad plank balcony, open at the back past a log rail | a chopping block with an axe in it, in a ring of split wood (M s) ; a great pile of logs (R) | sawdust-yellow planks, splintered
+2 | a brown stone balcony, open at the back | a round brick kiln, glowing (L m) ; timber racks of drying bricks (R) | clay red, splashed with mud
+3 | a grey stone loading balcony, open at the back past an iron railing | a tall treadwheel crane at the edge (B m^) ; neat stacks of cut stone (S) | steel blue, a wall of tools
+4 | a very long white brick balcony, open at the back | a giant hardwood trunk on rollers with a saw taller than a man (M w) | deep green with gold trim, orderly
+= Mine
+1 | a short dirt tunnel with crooked log props | a rough rock face veined with ore (A ^) ; a heap of cut stone (R) | rust brown earth, crumbling
+2 | a low brown stone chamber with a cart track | a black, shining coal seam (A ^) ; a loaded coal cart (L) | blue-black rock, glittering with coal dust
+3 | a round grey stone chamber with tunnels leading away | an iron lift cage over a dark shaft (B m^) ; heaps of white salt and red ore (S) | deep red rock, cut smooth
+4 | a huge cavern sparkling with gems of every color | a great hoist wheel (B h^) ; a crystal cluster as tall as a man (R) | violet rock, studded with gems
+= Workshop
+1 | a plank sawing room with an open shutter window | a whole log on trestles, half sawn (M w) | pale blue planks, deep in sawdust
+2 | a long brown stone workroom with small windows | a long timber workbench (M h) ; a mountain of half-finished chairs and tables (A) | olive green, smeared with glue and paint
+3 | a grey stone workshop | a tall oak cabinet, half built (M m^) ; a small glass furnace, glowing (L) | dark orange, tools in neat rows
+4 | a high white brick workshop with tall windows | a huge hardwood bed, half carved with lions (M h) ; a foot-driven lathe (R) | peacock green with gold trim, bright
+= Tailor
+1 | a narrow plank room with one window | a wooden loom with half a blanket on it (L m) ; patched shirts on a line (BR) | soft pink planks, pinned with patterns
+2 | a square brown stone room with shelves of wool | one huge timber cutting table (M h) | indigo, chalk-marked and busy
+3 | a grey stone tailors' hall with leaded windows | rolls of deep-colored velvet standing like organ pipes (A ^) ; a rack of winter cloaks (R) | saffron yellow, crisp
+4 | an elegant white brick shop with a big bay window | a red-carpeted fitting step under a silk canopy (M m) ; a rail of finished gowns (R) | dusty rose with gold trim, refined
+= Alchemy Lab
+1 | a small plank room with an open window | a scorched table with a bubbling pot on its clay stove (M m) | sickly green planks, burnt and splashed
+2 | a warm brown stone stillroom | a fat copper still on its hearth (B h^) ; deep shelves of jars (S) | purple, stained by a hundred spills
+3 | a grey stone laboratory with leaded windows | loops of glass tubes full of bright liquids (A) ; a stack of round bombs (R) | acid yellow, scorched in one spot
+4 | a half-round white brick laboratory | a tall hardwood cabinet of glowing elixirs (B m^) ; a black flame in a giant jar (L) | deep emerald with gold trim, gleaming
+= Apothecary
+1 | a little plank herb shop | a plank counter with a mortar and bowl (L m) ; bundles of drying herbs (A) | sage green planks, sweet-smelling and tidy | front: 1 ; 38b 130 ; one behind the counter, one on the right
+2 | a brown stone salve kitchen | a timber counter of salve pots (M h) ; a long low hearth with a row of simmering pots (A) | terracotta, warm and greasy | front: 1 ; 100b 176 ; one behind the counter, one at its right end
+3 | a high grey stone shop | a broad oak counter with brass scales (M w) ; colored potions on shelf over shelf (A) | navy blue, precise and clean | front: 1 ; 66b 134b ; both behind the counter
+4 | a round white brick shop | a carved horseshoe counter (M h) ; a wall of a hundred little drawers (A) | jade green with gold trim, spotless | front: 1 ; 100b 176 ; one inside the horseshoe, one on the right
+= Kitchen
+1 | a plank cook-room | a great black pot over an open fire on flat stones (M s) | tomato red planks, smoky and greasy
+2 | a broad brown stone cookhouse | a huge hearth, wide enough for three pots and a spit (B h^) ; a long chopping table (L) | buttery yellow, sooty over the fire
+3 | a grey stone kitchen with a leaded window | two round bread ovens like beehives (B h) ; an oak table full of loaves (R) | blue-green tiles, floury
+4 | a grand white brick kitchen | a great fireplace with a whole ox turning in it (B h^) ; a tower of sweets (L) | cobalt blue tiles with gold trim, shining
+= Brewery
+1 | a plank pressing room with a wide window | a big wooden fruit press, juice running from it (M m) ; two open tubs (R) | plum purple planks, juice-stained
+2 | a brown stone brewhouse | one giant round timber vat with steps up its side (B h^) | mustard, sticky and warm
+3 | a grey stone brewhouse | a tall copper kettle over its fire (B m^) ; oak barrels in rows (S) | bottle green, damp and tidy
+4 | a bright white brick hall with tall windows | a shining copper still with curling pipes (M h^) ; casks with carved fronts (S) | amber with gold trim, polished
+= Shrine
+1 | a bare plank room | an old carved tree trunk, ribbons round it and candles at its foot (M m^) | sky blue planks, simple and hand-painted
+2 | a little brown stone chapel with a round window | a small altar full of candles (B s) ; timber benches (S) | ochre, with faded painted stars
+3 | a tall grey stone chapel with pointed leaded windows | an altar with white lilies (B m) ; a basin of holy water on a carved foot (R) | deep blue, silent and clean
+4 | a white brick temple hall | a white altar with a carved hardwood screen, up wide steps (B h^) ; a hardwood pulpit (L) | soft crimson with gold trim, holy and bright
+= Mage Tower
+1 | a cramped plank study with one small window | a giant glass jar of glowing blue mana (M m) ; piles of notes climbing the wall (A) | purple planks, smeared with chalk
+2 | a square brown stone study | a great black magic circle on the floor, ringed by half-carved runestones (M w) | dark teal, scratched with old runes
+3 | a round grey stone study with a wide open window | a big brass telescope, aimed out of the window (M h) ; shining magic scrolls hung up to dry (A) | star-painted midnight blue
+4 | a many-sided white brick sanctum with high windows | a tall glowing crystal floating over a silver ring (M m^) ; fire and frost in glass jars (S) | deep amethyst with gold trim, humming with magic
+= Scriptorium
+1 | a plank drying room with windows | hides stretched on log frames (A) ; a plank desk with a live goose beside it (M) | pale mustard planks, ink-spotted
+2 | a brown stone writing room with small windows | a long slanted timber desk with candles at every seat (A) ; a high stack of parchment (R) | brick red, wax-dripped
+3 | a grey stone bookbinders' room | a giant iron book press (M m) ; oak shelves of new leather books (A) | dark green, orderly
+4 | a high white brick writing hall with one tall window | one enormous open book on a hardwood stand (M h) ; carved desks (S) | cornflower blue with gold trim, serene
+= Atelier
+1 | a plank studio with one big window | a long table of lumpy clay pots and carved game pieces (M h) ; a half-painted sign (R) | white planks, splashed with every color
+2 | a bright brown stone studio with a huge window | a half-woven rug on a timber loom (R m^) ; a crowd of easels (BL) | sunny yellow, covered in sketches
+3 | a grey stone sculptor's hall with leaded windows | a huge griffin, half out of its block (M h^) ; ladders against the wall (BR) | terracotta, dusty with marble
+4 | a grand white brick studio | one enormous painting of a dragon in flight (B w^) ; a jeweler's bench (R) | plum with gold trim, artful
+= Mess Hall
+1 | a plain plank room with open shutters | a round table cut from a giant tree trunk (M h) | apple green planks, scrubbed and scratched
+2 | a square brown stone hall | a big meat grill, its coals glowing (B h) ; a serving bench hung with sausages (L) | deep red, smoky and greasy
+3 | a great grey stone hall with a leaded window | one long oak table piled high with bread (M w) ; pickle jars as big as barrels (L) | royal blue, cheerful, hung with shields
+4 | a curved white brick dining hall with tall windows | a long dark table in a wide bow (M w) ; a great roast on a silver dish on a carved sideboard (B) | burgundy with gold trim, grand
+= Tavern
+1 | a rough log taproom | a bar of planks on barrels, kegs behind it (L h) ; a long table cut from one trunk (BR) | dark green planks, beer-stained | front: 1 ; 50b 140 ; the barkeep behind the bar, the other on the right
+2 | a snug brown stone room | one huge hearth with benches pulled close (B h^) ; a small timber bar (R) | pumpkin orange, smoky and snug | front: 2 ; 170b 40 ; the barkeep behind the small bar on the right, the other on the left by the fire
+3 | a grey stone hall | an iron-trimmed oak bar (R h) ; a small raised stage with a harp and drums (BL) | teal, scuffed by dancing | front: 1 ; 146b 74 ; the barkeep behind the bar, the other on the left before the stage
+4 | a grand white brick room | a very long carved hardwood bar before a wall of colored bottles (A) ; red booths (S) | deep purple with gold trim, glamorous | front: 1 ; 100b 60 ; the barkeep behind the middle of the bar, the other in front of it
+= Bathhouse
+1 | a steamy plank washroom | a big wooden tub, steaming (M m) ; a log-fired stove (BL) | sea blue planks, damp and mossy | front: 1 ; 100b 160 ; one behind the tub, one on the right
+2 | a warm brown stone room | one round raised bath, steaming (M h) ; a tiled stove (BR) | coral pink, sweating with steam | front: 1 ; 100b 24 ; one behind the bath, one on the left
+3 | a grey stone bath hall with a tiled floor | a square pool with stone lions pouring water into it (A) | deep turquoise tiles, wet and clean
+4 | a white brick spa hall with tall windows | a giant sunken pool with a waterfall (M h) ; a carved hardwood steam cabin (BL) | lapis blue tiles with gold trim, luxurious
+= Laundry
+1 | an airy plank room with a wide open hatch | linen on lines, blowing (A) ; a big washtub (M) | pale yellow planks, soap-splashed
+2 | a brown stone washhouse | a giant copper kettle, steaming (R m^) ; a long stone washing trough (A) | lavender, damp
+3 | a grey stone drying hall with leaded windows | tall iron racks of hanging sheets and shirts (A ^) ; an ironing table (M) | sky blue, crisp and clean
+4 | a white brick hall | a carved hardwood wardrobe, its doors open on fine coats (B m^) ; a round fitting step (M) | peach with gold trim, perfumed
+= Infirmary
+1 | a small plank ward with open windows | a straw bed under a clean blanket (B m) ; a wash basin under drying herbs (L) | mint green planks, scrubbed
+2 | a brown stone ward | timber beds with white sheets (S) ; a warm hearth (B) | soft cream, clean, with a green stripe
+3 | a round grey stone surgery | an operating table between tall standing lamps (M m) ; shelves of potions (A) | pale teal, cold and spotless
+4 | a white brick hall with tall windows | a carved bed bay with red blankets (B h^) ; a tall medicine cabinet of glowing elixirs (L) | gentle blue with gold trim, calm
+= Common Room
+1 | a plank room with a window bench | a round clay fireplace ringed by log seats (M m) | warm orange planks, carved with little animals
+2 | a long brown stone games room | a timber skittle alley (A) ; a dartboard and a cider barrel (R) | dark green, dented by balls
+3 | a grey stone room | a fireplace so big that seats stand inside it (B h^) ; a harp and drums (R) | wine red, cozy, with rugs on it
+4 | a plush white brick lounge | a magician's table of tricks (M s) ; one endless red couch (A) | midnight blue with gold trim, plush
+= Dormitory
+1 | a plank room with hides on the floor | rough double bunks (S) ; a lantern on a barrel (B) | faded blue planks, coats on pegs
+2 | a brown stone room | four solid timber beds side by side (A) ; a round stove, burning (R) | barn red, warm and worn
+3 | a grey stone room with a tall leaded window | four oak beds with velvet covers on low steps (S) ; a writing desk under the window (B) | forest green, neat
+4 | a wide white brick hall | a great fireplace with a woven tapestry over it (B m^) ; four carved dark beds with red covers (S) | royal purple with gold trim, noble
+= Prison
+1 | a small cage of tied logs, slightly back behind a bare plank floor | four straw beds round a small clay fire pot, inside the cage (A) | dirty yellow planks, scratched all over | front: bars 20 160, slim poles tied with rope, a little gate of poles on the left, a stretch of plank wall on each side, the right one wider ; 62b 122b ; all four inside, behind the bars; the floor in front stays empty
+2 | a long cell of rough brown stone with two small barred windows, slightly back behind an empty stone floor | four plank bunks along the cell's back wall (A) | mossy green, damp and grimy | front: bars 30 170, slim upright bars of dark timber, a low heavy gate in the middle, a thick stretch of rough stone wall on each side ; 60b 140b ; all four inside, behind the bars; the floor in front stays empty
+3 | a grey stone cell, slightly back behind an empty flagstone floor | two iron bunks on each side of the cell (S) ; a barred gate with a long corridor of cells behind it (B) | cold blue, chained and stained | doors: the barred gate at the cell's back, and more cell doors along the corridor behind it | front: bars 40 180, black iron bars with a big lock, the gate on the right, a stretch of wall with hanging chains on each side, the left one wider ; 78b 140b ; all four inside, behind the bars; the floor in front stays empty
+4 | a half-round white brick cell, slightly back behind a polished tile floor | four dark wood bunks with red blankets, curving along the cell's wall (A) ; a tall barred window (B) | dark crimson, clean and cold | front: bars 26 174, polished steel bars with gilded tips under a wide arch, a fine gate in the middle, a stretch of wall with a brass lamp on each side ; 62b 138b ; all four inside, behind the bars; the floor in front stays empty
+= Torture Chamber
+1 | a bare plank room with a small barred window | a heavy timber chair with straps (M s) ; a fire bowl of hot irons (R) | bruise purple planks, stained
+2 | a long brown stone room | a great timber rack, all ropes and rollers (M h) ; a wide hearth (B) | sickly green, dripping
+3 | a narrow grey stone hall with a leaded window | a spiked iron chair (M s) ; hanging iron cages (S) | dark red, scratched and grim
+4 | a round white brick chamber with high barred windows | a great raised bowl of glowing coals (M m^) ; an iron coffin, standing open (BR) | black and violet with gold trim, spotless
+= Pillory Hall
+1 | a small plank balcony, open at the back past a log rail | a whipping post on a low stand (M s^) | mud-splashed grey-blue planks
+2 | a wide brown stone balcony, open at the back | timber pillories on a round step (M h) ; a big drum (L) | rust orange, stained
+3 | a grey stone balcony, open at the back past an iron railing | a row of iron-bound pillories on a long stage (A) ; irons in a fire basket (R) | dark violet, black banners on it
+4 | a stately balcony square, open at the back | a tall white brick platform with one carved pillory (M h) ; a judge's bench (R) | blood red with gold trim, stern
+= Watchtower
+1 | a narrow plank lookout, open at the back over a wall of sharp logs | a great signal horn on a post (R s) | sea green planks, wind-worn
+2 | a curved ledge of brown stone, open at the back over a low wall | a warning bell in a timber frame (L m^) ; a brazier (BR) | faded red, chipped by arrows
+3 | a corner rampart, open at the back over grey battlements | a great signal fire in an iron basket (BL m^) ; a big crossbow on a stand (R) | dark blue, solid
+4 | a broad white brick battlement walk, open at the back | a trained eagle on a tall hardwood perch (M s) ; a red-roofed sentry box (BR) | forest green with gold trim, smart | doors: the sentry box's own
+= Thrall Mess
+1 | a bare plank room with straw on the floor and small barred windows | one long log trough of vegetables (M w) ; a water barrel (R) | dull green planks, splashed
+2 | a brown stone room with split-log benches | a gruel pot as big as a bathtub on its hearth (B h) | clay pink, smoky and greasy
+3 | a grey stone canteen | a long serving counter with an iron hatch (A) ; a tall stack of trays (L) | plain mustard, scrubbed
+4 | a plain white brick dining hall with tall windows | two long scrubbed tables (M w) ; one great roast on show (B) | calm blue, simple and clean
+= Discipline Yard
+1 | a bare plank balcony, open at the back past a log rail | huge wooden water butts, one full, one empty (S) ; a big pulley (B) | dusty red planks, cracked
+2 | a brown stone balcony, open at the back | a mound of rocks with heavy hammers (M h) ; open work pens (A) | dark ochre, chipped
+3 | a round grey stone balcony, open at the back | a huge millstone with long iron bars (M h) | iron blue, worn smooth at shoulder height
+4 | a high white brick balcony, open at the back past a railing | a walking wheel of dark hardwood, twice as tall as a man (M h^) ; a bronze gong (L) | dark plum with gold trim, severe
+= Captive Yard
+1 | a wide plank balcony, open at the back past a log rail | a lean-to with rough benches in its shade (L h) ; a pot of herb tea over a fire (R) | pale blue planks, sun-faded
+2 | a brown stone balcony, open at the back past a low wall | a timber frame grown over with vines (A) ; simple cots (S) | peach plaster, peeling and green with leaves
+3 | a half-round grey stone balcony, open at the back past an iron railing | a small round fountain (M s) ; a tea table with cushions (R) | soft violet, quiet
+4 | a white brick garden balcony, open at the back past a dark railing | a swing seat under a small tree (M h^) ; raised flower beds (S) | sea green with gold trim, peaceful
+= Captive Market
+1 | a plank hall with small windows | a low wooden stand with a post and a lantern (B m) ; a strongbox (R) | muddy orange planks, bare
+2 | a square brown stone room with benches along the walls | a round block with timber steps up to it (M s) | dark green, grubby
+3 | a grey stone hall with benches rising at the back | a raised block with an iron rail (B m) ; empty iron pens (S) | cold purple, businesslike
+4 | a white brick auction theater with private boxes | a red stage with a velvet curtain (B h^) ; a carved auctioneer's desk (R) | emerald with gold trim, theatrical
+= Broker's Hall
+1 | a plank classroom with one high window | a big board of chalk drawings (B m) ; log benches (S) | chalky green planks
+2 | a stern brown stone schoolroom | a tall teacher's desk (B m) ; a hearth (R) | dull red, bare and scrubbed
+3 | a grey stone lecture hall | an iron cage beside a raised platform (B h^) ; rows of iron-bound desks (S) | ink blue, cold
+4 | a bright white brick school hall with an open red carpet | a big slate board in a carved frame (B h) ; polished hardwood desks (S) | olive green with gold trim, strict and shining
+= War Room
+1 | a small log room | a rough plank table spread with maps and knives (M m) ; a big map painted on a hide (B) | brown-red planks, stuck with knives | front: 1 ; 100b 164 ; one behind the table, one at its right end
+2 | a square brown stone room | a big timber table heaped with maps (M h) ; a wall of maps, strings and pins (A) | dark teal, full of pin holes | front: 1 ; 100b 24 ; one behind the table, one at its left end
+3 | a round grey stone council room with narrow windows | a round stone table carved with hills and rivers (M h) ; tall war banners (S) | storm blue, solemn | front: 1 ; 80b 122b ; both behind the table
+4 | a white brick war hall | a long carved hardwood table with miniature armies on it (M w) ; one painted map as wide as the hall (A) | deep red with gold trim, commanding | front: 1 ; 66b 134b ; both behind the table, like generals
+= Training Ground
+1 | a plank hall with open shutters | a big straw dummy, full of arrows (L m) ; a long log on blocks to balance on (A) | bright blue planks, chipped
+2 | a brown stone gym | a roped sparring ring (M h) ; a timber climbing wall with pegs (A) | brick orange, sweat-stained
+3 | a long grey stone fencing hall with leaded windows | a man-high iron target on a spinning post (R s) ; racks of blunt swords (BL) | dark green, disciplined
+4 | a white brick academy hall with very tall windows | a carved obstacle course of beams, ropes and walls (A ^) ; a tactics board (L) | navy blue with gold trim, prestigious
+= Training Pit
+1 | a plank hall with a straw floor | a tall log frame hung with heavy sandbags (M h^) | dirt-red planks, dented
+2 | a walled yard of brown stone | padded timber poles like a small forest (M h^) ; a trainer's stand (BL) | grey-blue, scuffed to shoulder height
+3 | a grey stone yard between iron gates | heavy weights swinging from an iron frame (M m^) ; a wall to climb (A) | rust red, brutal | doors: an iron gate at the back
+4 | a square fighting hall with a walk of white pillars at the back | giant racks of fine weapons (S ^) ; a trainer's carved chair up on the walk (B) | dark turquoise with gold trim, fierce
+= Market
+1 | a barn-like plank hall with wide shutters open at the back | a stall heaped with vegetables under a patched awning (R m) ; a loaded cart (BL) | sunny orange planks, patched
+2 | a crooked lane of stalls between brown stone walls | a stall of rugs and spices under a striped awning (L h) ; more awnings, nearly touching (A) | turquoise, sun-faded and crowded
+3 | a grey stone hall of little shops, each in its own arch | giant public scales (M m^) ; shop arches with oak counters (A) | warm red, painted with pictures of goods | doors: small shop doors in the arches at the back
+4 | a white brick arcade with a great round window | shopfronts of silk and glass (A ^) ; a pyramid of tea chests and lamps (M) | rose with gold trim, sparkling | doors: the shops' own, at the back
+= Contracts Office
+1 | a small log room | a plank desk under a wall of nailed-up papers (B m) ; a waiting bench (L) | dull teal planks, full of nails
+2 | a brown stone room | a long timber counter with three serving windows (A) ; a big notice board (R) | mustard, inky and busy
+3 | a grey stone room like a small courtroom | a clerk's tall desk on a platform (B m^) ; an iron strongbox as tall as a man (R) | dark green, strict and tidy
+4 | a white brick trading hall with tall windows | a giant pair of brass scales (B h^) ; dark hardwood bargaining tables (S) | claret with gold trim, wealthy
+= Warehouse
+1 | a crowded plank storeroom with an open loading hatch | a mountain of crates, sacks and barrels (A ^) | dusty green planks, chalk-marked
+2 | a high brown stone storehouse with one window | heavy timber racks to the top (S ^) ; a rope hoist with a bale on its hook (B) | faded blue, dry and dusty
+3 | a grey stone store with barred windows | iron-bound chests piled on stone shelves (S) ; a thick iron door standing open (B) | dark rust, thick and guarded | doors: the thick iron door
+4 | a white brick treasure room with dark cabinets | a counting table heaped with gold coins (M s) ; a round vault door with many locks (B) | deep emerald with gold trim, gleaming | doors: the round vault door | things: chests of coins, silver bars, a velvet jewel tray, a jeweled goblet
+= Embassy
+1 | a plank room made as nice as possible | a letter desk between window boxes of flowers (B s) ; three small foreign flags (R) | cream planks, freshly painted
+2 | a brown stone reception room | a wide hearth with gifts from abroad over it (B m^) ; a timber desk (L) | warm violet, hung with foreign carpets
+3 | a grey stone treaty hall with leaded windows | high-backed oak seats facing each other, a flag over each (S) ; a rack of sealed treaties (B) | burgundy, formal
+4 | a grand white brick reception hall | a hardwood desk between faction banners (B h) ; gifts of state in a tall glass case (R) | sapphire blue with gold trim, majestic
+= Arsenal
+1 | a small plank packing room with a window | a long bench of loaded travel packs (A) ; a crate of torches (R) | brown-green planks, hung with ropes
+2 | a brown stone supply room | big open baskets of bedrolls, ropes and maps (M m) ; timber barrels in rows (A) | brick red, practical
+3 | a grey stone supply room | a grid of deep square holes full of gear (A ^) ; a stone bin of bombs (L) | dark yellow, sturdy and tidy
+4 | a white brick outfitters' room | a giant travel trunk, open and fitted (M h) ; tall drawer cabinets with a ladder (A) | forest green with gold trim, well-stocked
+= Inn
+1 | a shared plank room | a double bunk behind a wooden screen (BL m) ; one long table with tin mugs (R) | soft red planks, scratched by travelers | doors: the open front door, at the back
+2 | a brown stone hostel room | beds built like timber cupboards (A ^) ; a heap of travelers' packs with a dog on it (L) | leaf green, cozy
+3 | a grey stone entrance hall | an oak front desk with a key board (B m) ; an iron-railed ring for testing newcomers (L) | brick orange, busy
+4 | an elegant white brick lobby | a tall fireplace with red armchairs (B h^) ; a carved front desk (R) | teal with gold trim, elegant
+= Reliquary
+1 | a tiny log room with one barred window | an iron-bound chest on a flat stone, in a ring of salt (M s) | ash-violet planks, hung with charms
+2 | a plain brown stone room | rows of niches with a wax-sealed box in each (A ^) ; a pillar wound in paper charms (M) | dark red, wax-dripped | doors: a timber door with seven bolts, at the back
+3 | a round grey stone chamber with grilled windows | a carved stone casket in a ring of glowing runes (M m) ; hanging chains with silver bells (S) | black-blue, runes cut into it
+4 | a white brick treasure chapel with tall narrow windows | a golden mask under glass on a red-draped pillar (M s) ; more relics on dark pillars (A) | imperial purple with gold trim, hushed

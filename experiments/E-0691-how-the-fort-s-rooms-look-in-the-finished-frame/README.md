@@ -109,3 +109,57 @@ The designer on round 4: the row overspecified ("Behind it", "Open floor"), a ro
 - Four rooms kept, three redrawn once: tier 1 (a "big open hatch" took the eye from the furnace, and roof beams came in), tiers 3 and 4 (the hall so grand that a suit of armour was half a worker's height; tier 3 with a gallery).
 - **Learned:** the shared line "The back wall is far taller than the picture: the top edge cuts straight across its middle, well below any roof or beams" kept the beams out (four of four). "Build everything to their size, so that a suit of armor or a door is as tall as they are ... one storey, close to us, with no gallery" mended the size (tiers 3 and 4; tiers 1 and 2 were drawn without it and are right). A "big" in the space row competes with the big thing.
 - All places on open floor at tiers 1, 2 and 4; at tier 3, between two machines, the two usual workers and the decoration are, the three others overlap things.
+
+### Round 6: people the artist can read, walls with a vibe (point 2913)
+
+**Same page** (waiting for the designer). All four Smithies drawn again with one wording.
+
+- **The five white silhouettes did confuse:** a reader could not count them. Now the picture shows two plain standing people and a block for the decoration, apart from each other; it gives the size only. On tier 3, one drawing each, places on open floor went from 3 of 6 to 6 of 6.
+- **Where people stand is said in words,** a column of the row ("on the left", "in the middle, between the two machines"): with two figures and no words a barrel and an anvil took the other places (tier 1, 2 of 6 open).
+- **Walls** replaces "Back wall": colour and vibe ("deep teal planks, smoky and patched up"), "back and sides alike". The side walls take the colour wherever they show.
+- An example in a shared line gets painted: "a suit of armor ... as tall as they are" put one in the tier 1 smithy. It now names a door and a table.
+- 20 of 24 places open as drawn; four nudged in the row afterwards, 23 of 24 now (the fifth person at tier 1 overlaps an anvil's stump).
+- To watch: the smiths' sprites bring their own anvils, and the artist paints another.
+
+The designer: "overall i think it looks good" (point 2916).
+
+### Round 7: all five outlined, a real decoration (point 2916)
+
+**Same page.** The picture fed (`one_room.py`, `mark`): the room's own five workers with their anvils and a hero's bust on its pedestal, pale, their own lines faint in them, each with a dark outline; drawn from the back forward, so they may overlap.
+
+- **24 of 24 places open as drawn, nothing nudged** (round 6: 20 of 24; round 5's flat white five: three of six at tier 3). Nobody painted in. On tier 1, five plain standing people did as well on the floor (6 of 6), but only the real smiths kept a spare anvil off it; use the room's own workers.
+- "People stand" stays in the row for the reader; the artist sees it in the picture, so the prompt no longer says it. Tier 1's prompt says "with the tools and anvils they bring" where the others say "with everything they hold or work at"; the latter is the shared line.
+- Not solved: tier 3's walls come out violet but clean, asked twice ("scorched by the heat", "blackened by heat and smoke"); tier 3 still has one spare anvil, by the hammer.
+
+The designer on round 7: "that is worse. in particular the second room" (point 2922): the people stood in front of the forge.
+
+### Round 8: people at the edges, the big thing clear (point 2922)
+
+**Same page** (waiting for the designer).
+
+- **The cause:** places were written as centres, with no thought for width. A working smith and the anvil take 17 to 28% of the room, so at tiers 2 and 4 the five left 12% of it free in the middle, for a forge a third wide. Round 4's "nobody in the outer 16%, stairs may cover it" had pushed them in; a little covering at the edge is the lesser harm.
+- **Now a row has `clear`,** the span kept for the big thing (35-65 for one in the middle), and `one_room.py` prints every figure's real extent and "TOO FAR IN" if one reaches into it.
+- Tier 3's hammer moved from the right to the back on the right, since two machines at the front left the people only the middle.
+- 21 of 24 places open as drawn; tier 2's three spare workers were moved forward afterwards, all open now. By Haiku's eye nothing covers the big thing at tiers 1 and 4; at tiers 2 and 3 its cover figures counted the whole picture and say nothing about the furnace. The flower barrel covers the legs of tier 1's second worker.
+
+### Round 9: the big thing out on the floor, no doors (point 2927)
+
+**Same page** (waiting for the designer).
+
+- **Why the forge stuck to the wall:** the prompt said "things only along the walls". Taking that out ("stand things anywhere") put anvils and crates on the people's places (1 of 6 open at tiers 1 and 2).
+- **What works:** the fed picture has an empty round on the floor where the big thing stands (from the row's `clear` span), and the prompt says both halves, written by `floor()`: the people's floor stays empty; the big thing stands on the round with floor behind it, other things close around it. The iron smithy's forge went from its base at about 80% of the picture's height to 90%, floor behind and beside it. The foundry's forge moved from the back wall to the middle of the floor (*Claude's*, from "in the center").
+- **Doors:** the size line's own example ("a door is a little taller than they are") was drawing them, then "a tall cupboard" drew a cupboard like a door; it now names a table only. The prompt says the way in is from our side and the room has no doors; a row's optional `doors` names those that make sense. None in the four.
+- 21 of 24 places open as drawn, the usual two and the decoration in all four; the rest are spare workers overlapping things. At tier 4 the round came out as an ornate rug; it looks meant.
+
+### Round 10: the forge at the back, and the rows of all 53 buildings (points 2930, 2931)
+
+**The rows, for the designer to read before any drawing:** https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT (slug `ce0f077a-b1d6-4bb6-a6cd-4e89aaf702c6`). The smithy page has the Foundry's new picture (forge against the back wall; six of six places open, no doors).
+
+- **`layouts.txt`** is the source (208 rows; place and size codes are explained at its top), `rows.py` joins it with E-0648's names, moods and small things and prints the counts, `rowspage.py <out>` builds the page, `pageshot.mjs` checks it. The Smithy's four rows stay in `table.txt`.
+- **Placed by sense** (point 2936). The first two drafts dealt the places round for variety, which put the War Room's table left and right: rejected. 103 of 208 rows were rewritten by asking where the thing would really stand. Never count the places toward a target.
+- **Places now** (212 rooms, the main thing): middle 80, back wall 55, across the back 34, left 13, right 12, both sides 12, filling the back 4, back left 2. **Sizes:** a quarter 19, a third 63, half 69, nearly the whole width 15, the other 46 across the back or on both sides; 81 rise past the top.
+- **The Prison** (point 2935): a strip of floor, a wall with the bars in it slightly back, the cell and its four people behind. The people are then a little smaller and higher than in other rooms; to be fitted at the drawing.
+- **Front pieces** (point 2933): 18 rooms, the `front` field: which big thing (or `bars`) stands before the people, who is behind it. The page has a button for them. Making them stays as settled: the room is painted whole with its piece, then the piece is lifted out by name; a Prison's bars are a picture of their own, slim, nine or ten across.
+- **The Gate:** one huge open gate up past the top edge, a worker on each side, nothing else.
+- The prompt says the round only marks the spot: the thing may be wider and reach out of the top. Not drawn yet with that line, nor with a size. The first Foundry at the back came with a painted bust; the prompt now names it among what to leave out.
+- **Still to do before drawing:** `one_room.py` reads the Smithy only. The other rows need `clear`, the round and the five places made from place, size and each sprite's real width; with a thing of half the room or more, the three extra people of a full room stand in front of it (*Claude's*). Then one picture first. Underground versions after.

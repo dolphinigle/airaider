@@ -1,32 +1,46 @@
 # The room table (round 5): one row a tier. The writer fills it; one_room.py turns a row into the prompt and the one picture the artist gets.
 # big: one to three things that stand out, each with where it stands. things: about four, "only a few of" what is there; never where they go (place-art.md, Writing a room's prompt, 5 and 6)
-# places: five people, the first two are the usual ones, then the decoration: across %, near / mid / far, facing (r / l); all between 18 and 84, since stairs and barrels in front of a room cover its outer 16% on either side (cover.mjs)
+# walls: their colour and their vibe (clean, sooty, patched ...), for the back and the sides alike
+# people: where they stand, in words, for the reader; the artist sees it in the picture (places)
+# places: five people, the first two are the usual ones, then the decoration: across %, near / mid / far, facing (r / l); people and their tools are wide (17 to 28% each), so they stand out towards the edges
+# round: back, when the big thing stands against the back wall; left out, it stands forward on the floor
+# doors: only where they make sense (a gate, a vault, a corridor behind with doors along it); left out, the prompt says the room has none
+# clear: the part of the room's width kept for the big thing; no figure may reach into it (one_room.py checks)
 = Smithy | the smiths
 - 1 | Smithy
 space: a small plank forge room with a small open hatch
-big: a huge round clay furnace full of glowing coals, on the right
+big: a huge round clay furnace full of glowing coals, standing free on the floor on the right
 things: a hand bellows, horseshoes on nails, a water bucket, a sack of charcoal
-wall: deep teal
+walls: deep teal planks, smoky and patched up
 mood: hot and hearty
-places: 52 near r; 35 near r; 44 far r; 27 far r; 60 mid r; deco 19 r
+people: on the left
+clear: 62-100
+places: 46 near r; 14 near r; 25 far r; 39 far r; 51 far r; deco 30 r
 - 2 | Iron Smithy
 space: a square room of rough brown stone with small windows
-big: a great stone forge heaped with glowing coal under a wide iron hood, in the middle
+big: a great stone forge heaped with glowing coal under a wide iron hood, standing free in the very middle of the floor
 things: two pairs of bellows, chains on hooks, iron tools, plow blades
-wall: moss green
+walls: moss green, rough and black with soot
 mood: loud and strong
-places: 26 near r; 71 near l; 18 far r; 79 far l; 36 mid r; deco 84 l
+people: on both sides of the forge
+clear: 35-65
+places: 13 near r; 80 near l; 22 near r; 88 near l; 25 mid r; deco 30 r
 - 3 | Steel Smithy
 space: a long steelworks of neat grey stone with high leaded windows
-big: a tall furnace pouring white-hot steel, on the left; a giant geared hammer, on the right
+big: a tall furnace pouring white-hot steel, on the left; a giant geared hammer, at the back on the right
 things: thick gloves on hooks, racks of blades, iron cages, casting molds
-wall: violet
+walls: violet, blackened by heat and smoke
 mood: fierce and powerful
-places: 43 near l; 60 near r; 30 near l; 52 mid l; 69 mid r; deco 79 l
+people: on the right, the hammer behind them
+clear: 0-34
+places: 46 near l; 78 near l; 45 far l; 64 far l; 88 far l; deco 61 l
 - 4 | Foundry
 space: a grand foundry hall of white brick with tall windows
-big: a huge golden forge carved like a lion's open mouth, full of blue magic fire, in the middle of the back wall; a great geared machine, at the back on the right
+big: a huge golden forge carved like a lion's open mouth, full of blue magic fire, against the middle of the back wall; a great geared machine, at the back on the right
 things: suits of armor, fine swords on red cloth, bronze tongs, silver-tipped hammers
-wall: wine red
+walls: rich wine red, spotless, with gold trim
 mood: masterful and blazing
-places: 27 near r; 71 near l; 19 near r; 79 mid l; 38 mid r; deco 84 l
+people: in front of the forge, on both sides
+round: back
+clear: 35-65
+places: 13 near r; 80 near l; 11 far r; 88 far l; 24 far r; deco 30 r
