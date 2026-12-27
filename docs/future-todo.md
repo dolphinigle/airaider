@@ -1289,7 +1289,8 @@ The designer, verbatim: "add a todo: items like haling potion that have differen
 - **Now:** one icon a kind of item, whatever its stars: a 1★ and a 5★ healing potion look the same (E-0670, "9 kinds of items").
 - **Which:** healing potions, raises, Add a skill, Skill XP, reroll orbs and exalt orbs. An attribute trade, an attack reroll and Annul a skill come in one rarity each and keep one icon.
 - **Why it matters more now:** the items' Bestiary shows each rarity by itself (FT-149).
-- **To settle before drawing:** an icon for every half star (102 in all) or one a whole star; then size and price to the designer, and one picture first.
+- **An icon for every half star** (point 3009, the designer: "it should change every half stars"): 102 in all, 13 kinds of item at 6 to 9 stars each. An item for one skill has one icon for all skills *(Claude's reading)*.
+- **Before drawing:** size and price to the designer, and one kind first at all its stars, to see that neighbours half a star apart can be told from each other at icon size.
 
 ## FT-152 — v6: concept art for the Bestiary and the Inventory
 
