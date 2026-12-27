@@ -26,6 +26,7 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 
 **Four strips a country (far, middle, near, ground), each in four seasons.** Each is 3:1 on flat magenta, with no sky, cloud, mist or falling snow, in even midday light.
 
+0. **First the country's final concept picture, on Codex, until the designer accepts it** (pt 3080): the whole view with the fort in it, in summer on a clear day (E-0700 `views.txt`, `final.py`). Its far, middle, near and ground lines become the four strips, with that picture attached, so one paid call a strip is enough.
 1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes. About $0.11 a picture, an estimate.
 2. **A slice of the real fort with its people stands at the left of the near, middle and ground plans; it is cut off afterwards** (pt 3076). Without it, ferns came out taller than people.
 3. **Say sizes by those people:** grass to the ankles, ferns to the knees, bushes to the chest, a near oak three floors high, a middle tree one and a half; leaves as masses. The far land needs no slice.
