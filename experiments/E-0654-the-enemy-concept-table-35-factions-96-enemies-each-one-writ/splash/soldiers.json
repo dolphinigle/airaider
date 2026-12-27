@@ -55,8 +55,8 @@
  },
  {
   "id": "heavyweight-normal-b",
-  "pose": "She carries her greatsword across both shoulders behind her neck, chin up, sizing up the viewer with cocky, narrowed eyes.",
-  "movement": false,
+  "pose": "She sweeps her greatsword flat and low across in front of her, shearing through pike shafts, cocky, narrowed eyes on the viewer.",
+  "movement": true,
   "place": "Bright noon, clear sky, a trampled barley field with snapped pikes"
  },
  {
@@ -169,8 +169,8 @@
  },
  {
   "id": "balanced-fighter-elite-a",
-  "pose": "He wrenches his worn longsword back over one shoulder for a heavy slanting cut, barking an order full at the viewer.",
-  "movement": true,
+  "pose": "He marches forward with his worn longsword thrust out at the viewer like a pointing finger, barking an order straight at them.",
+  "movement": false,
   "place": "Sunrise, light frost, rows of canvas tents in an army camp"
  },
  {
@@ -433,7 +433,7 @@
  },
  {
   "id": "area-damage-wizard-normal-a",
-  "pose": "He swings his ice-topped staff overhead like a sling, shouting through gritted teeth at the viewer as jagged hail streaks forward.",
+  "pose": "He heaves his ice-topped staff upward before his bare chest, shouting through gritted teeth at the viewer as jagged hail bursts from it.",
   "movement": true,
   "place": "Bitter morning, hailstorm, a frozen river with cracked grey ice"
  },

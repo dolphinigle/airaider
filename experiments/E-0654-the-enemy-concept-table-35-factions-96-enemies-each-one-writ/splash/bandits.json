@@ -205,8 +205,8 @@
  },
  {
   "id": "sniper-normal-c",
-  "pose": "He bends far back with the loaded staff sling stretched out behind him, brow creased, measuring the distance to the viewer.",
-  "movement": true,
+  "pose": "He leans back beside his upright staff sling, dropping a fist-sized lead shot into its hanging pouch, brow creased, measuring the viewer's distance.",
+  "movement": false,
   "place": "cloudy afternoon, steady breeze, old siege earthworks with rotting wooden stakes"
  },
  {
@@ -547,8 +547,8 @@
  },
  {
   "id": "frontline-mage-normal-d",
-  "pose": "She balances on one leg, her long glaive stretched out behind her and shedding frost, watching the viewer with serene, icy focus.",
-  "movement": false,
+  "pose": "She glides forward in a deep, low lunge, sweeping her frost-shedding glaive flat across the ice before her, serene, icy eyes on the viewer.",
+  "movement": true,
   "place": "winter morning, soft snowfall, an icy pool below a frozen waterfall"
  },
  {
@@ -637,7 +637,7 @@
  },
  {
   "id": "witch-shaman-normal-c",
-  "pose": "He whirls his long branding rod overhead, its glowing rune head drawing a ring of embers, chanting with a cruel glare at the viewer.",
+  "pose": "He thrusts his long branding rod straight at the viewer, its glowing rune head huge and close, chanting with a cruel glare.",
   "movement": true,
   "place": "dark night, dry wind, a drovers' camp with low turf huts"
  },

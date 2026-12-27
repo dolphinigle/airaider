@@ -61,7 +61,7 @@
  },
  {
   "id": "heavyweight-normal-c",
-  "pose": "She winds the huge spiked tree-trunk club far back behind her shoulder, towering over the viewer with a slow, brutish scowl.",
+  "pose": "She slams the huge spiked tree-trunk club down into the ground before the viewer, bent over it, with a slow, brutish scowl.",
   "movement": true,
   "place": "Late morning, pale sun, in an apple orchard with smashed trees"
  },
@@ -517,8 +517,8 @@
  },
  {
   "id": "frontline-mage-boss-a",
-  "pose": "He pulls the white-hot greatsword out of the furnace on his back, molten sparks raining down, glowering grimly at the viewer.",
-  "movement": true,
+  "pose": "He holds the white-hot greatsword low across his bare belly, molten sparks dripping from it, furnace blazing behind him, glowering grimly at the viewer.",
+  "movement": false,
   "place": "Night, in a huge soot-black smithy with stone chimneys"
  },
  {

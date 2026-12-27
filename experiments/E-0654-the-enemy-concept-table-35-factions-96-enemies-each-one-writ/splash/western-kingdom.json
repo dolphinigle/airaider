@@ -55,8 +55,8 @@
  },
  {
   "id": "heavyweight-normal-b",
-  "pose": "She whirls the huge war flail in a circle above her head, glowering slowly and scornfully at the viewer.",
-  "movement": true,
+  "pose": "She drags the huge war flail toward the viewer, its spiked head ploughing the dirt beside her, with a slow, scornful glower.",
+  "movement": false,
   "place": "Overcast noon, in a village threshing yard with straw stacks"
  },
  {
@@ -307,8 +307,8 @@
  },
  {
   "id": "alchemist-normal-d",
-  "pose": "She twists back to hurl, the globe of blue fire streaking behind her on its long staff-sling, staring fiercely at the viewer.",
-  "movement": true,
+  "pose": "She holds the long staff-sling out low before her, its globe of blue fire swinging toward the viewer, her stare fierce and calculating.",
+  "movement": false,
   "place": "Starless night, on a pebbled riverbank with beached rowing boats"
  },
  {
@@ -601,8 +601,8 @@
  },
  {
   "id": "support-mage-elite-a",
-  "pose": "He swings the lute back by its neck like a club, gold waves trailing from its strings, with a smouldering sidelong look at the viewer.",
-  "movement": true,
+  "pose": "He strikes a hard chord on the lute at his chest, golden waves bursting toward the viewer, with a smouldering sidelong look.",
+  "movement": false,
   "place": "Late evening, in a tavern yard hung with iron lanterns"
  },
  {
@@ -637,7 +637,7 @@
  },
  {
   "id": "witch-shaman-normal-c",
-  "pose": "He heaves the man-long branding rod overhead in both fists, its red-hot lion brand blazing, glowering cruelly down at the viewer.",
+  "pose": "He thrusts the long branding rod straight at the viewer, its red-hot lion's head glowing huge and close, staring cruelly from lowered brows.",
   "movement": true,
   "place": "Smoky dusk, in a walled prison yard with a burning brazier"
  },

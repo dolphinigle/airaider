@@ -85,7 +85,7 @@
  },
  {
   "id": "heavyweight-boss-a",
-  "pose": "it bends down from its great height, boulder hammer over its shoulder, glaring balefully at the viewer with one blazing blue eye",
+  "pose": "it looms down on one knee, one huge hand reaching to seize the viewer, boulder hammer upright beside it, blue eye baleful",
   "movement": false,
   "place": "red sunset, a high rocky hillside above a ruined watchtower"
  },
@@ -157,7 +157,7 @@
  },
  {
   "id": "berserker-normal-c",
-  "pose": "it leaps high at the viewer with knees drawn up, hooked falx swung back over its skull, howling with jaw flung open.",
+  "pose": "it bounds through the air at the viewer, long falx thrust out ahead, iron hook reaching first, howling with jaw flung open",
   "movement": true,
   "place": "wild red dawn, strong wind, the broken stone wall of a hill fort"
  },
@@ -307,7 +307,7 @@
  },
  {
   "id": "thrower-normal-d",
-  "pose": "it bends its whole body back and whips the long staff sling overhead, teeth bared at the viewer with the strain.",
+  "pose": "it lunges out of its throw, long staff sling whipped down before it, lead shot flying at the viewer, teeth bared, straining",
   "movement": true,
   "place": "cloudy morning, a stony slope below a besieged hill castle"
  },
@@ -499,8 +499,8 @@
  },
  {
   "id": "frontline-mage-normal-d",
-  "pose": "it twists far round with its ice-edged war scythe drawn back to reap the viewer, misty sockets bleak above a frozen snarl.",
-  "movement": true,
+  "pose": "it stalks forward, ice-edged war scythe slanted across its body, breathing freezing blue mist at the viewer through a bleak, frozen snarl",
+  "movement": false,
   "place": "blue dusk, blizzard, a mountain pass with snow-buried supply wagons"
  },
  {
@@ -709,8 +709,8 @@
  },
  {
   "id": "paladin-boss-a",
-  "pose": "it heaves its great warhammer overhead, blue light pouring down over its white armour, looking down at the viewer with stern, commanding wrath",
-  "movement": true,
+  "pose": "it holds its blazing blue warhammer upright at its side, other hand sternly ordering the viewer to kneel, looking down in wrath",
+  "movement": false,
   "place": "stormy sunset, the wide stairs of a fallen order's fortress"
  },
  {

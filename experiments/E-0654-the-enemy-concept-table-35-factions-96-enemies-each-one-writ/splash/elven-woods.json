@@ -61,7 +61,7 @@
  },
  {
   "id": "heavyweight-normal-c",
-  "pose": "He leans hard toward the viewer, heavy falx raised behind him, its hooked blade arching over his head like a sting, glaring.",
+  "pose": "He strides hard toward the viewer, heavy falx held slanting across his chest in both hands, its hooked blade high beside his shoulder, glaring.",
   "movement": false,
   "place": "Red sunset, dry wind, a heath of purple heather beside the woods"
  },
@@ -79,14 +79,14 @@
  },
  {
   "id": "heavyweight-elite-b",
-  "pose": "She twists far back with the long bronze bell hammer behind her, ready to swing, teeth bared at the viewer.",
+  "pose": "She swings the long bronze bell hammer sideways across her front, its round head rushing at the viewer, teeth bared fiercely at the viewer.",
   "movement": true,
   "place": "Stormy evening, an open wooden bell tower high among the treetops"
  },
  {
   "id": "heavyweight-boss-a",
-  "pose": "She stands tall with the double-bladed glaive across her shoulders, golden blades spread wide, staring proudly down at the viewer.",
-  "movement": false,
+  "pose": "She spins the double-bladed glaive upright before her in a wheel of gold, staring down at the viewer with proud command.",
+  "movement": true,
   "place": "Golden late afternoon, clear sky, a broad white stone parade court"
  },
  {
@@ -193,9 +193,9 @@
  },
  {
   "id": "sniper-normal-a",
-  "pose": "She hangs upside down by her bent knees from a thick branch, both hands on the fully drawn longbow, one eye narrowed along the heavy arrow at the viewer.",
+  "pose": "She hangs upside down by her knees from a branch, longbow fully drawn at the viewer, one eye narrowed in stillness.",
   "movement": true,
-  "place": "Calm grey morning, high among the treetops, a wooden platform behind her"
+  "place": "Calm grey morning, high among the treetops beside a wooden platform"
  },
  {
   "id": "sniper-normal-b",

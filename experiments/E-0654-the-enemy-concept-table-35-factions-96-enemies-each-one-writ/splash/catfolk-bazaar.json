@@ -67,7 +67,7 @@
  },
  {
   "id": "heavyweight-normal-d",
-  "pose": "She twists far round with her iron war hammer wound up behind her, teeth clenched and nostrils flared, eyes on the viewer.",
+  "pose": "She swings her long iron war hammer low across in front of her at the viewer, teeth clenched, nostrils flared, eyes locked on them.",
   "movement": true,
   "place": "At sunset, in blowing sand, beside an overturned wagon on a desert track"
  },
@@ -211,8 +211,8 @@
  },
  {
   "id": "sniper-normal-d",
-  "pose": "She whips her long staff-sling over from behind her back, a lead ball in its pouch, measuring the distance past the viewer.",
-  "movement": true,
+  "pose": "She holds her long staff-sling slanted before her, a lead ball hanging in its pouch, brows drawn, measuring the distance to the viewer.",
+  "movement": false,
   "place": "In mid-afternoon, in a light breeze, on a flat roof hung with washing"
  },
  {
@@ -637,8 +637,8 @@
  },
  {
   "id": "witch-shaman-normal-c",
-  "pose": "She crouches like a scorpion, the giant dried tail arched over her head, its glowing sting aimed at the viewer, hissing and wide-eyed.",
-  "movement": false,
+  "pose": "She lunges low and jabs the giant dried scorpion tail forward like a spear, its glowing amber sting at the viewer, hissing, wide-eyed.",
+  "movement": true,
   "place": "At night, under a red moon, in a dry gully of thorn bushes"
  },
  {

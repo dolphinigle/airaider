@@ -109,7 +109,7 @@
 | **To do** | Battle item for a merc | The items with count, price, what they counter, the new odds |  | 22 items. KEY, with the Arsenal (pt 2879) | Board.tsx:362 |
 | **To do** | Filling a side quest | The window over the board: who or what fits, Send, Sell, Deliver |  | A working mock exists (E-0641). KEY (pt 2879); from the mock | Fetch.tsx:63, 224 |
 | **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
-| **To do** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests |  |  | Map.tsx:154 |
+| **To do** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests ; a colour woodcut (point 2941) |  |  | Map.tsx:154 |
 | **To do** | The squad on the map | Small figures walking out and home again |  |  | Map.tsx:208 |
 
 ## During a quest

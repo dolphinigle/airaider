@@ -91,8 +91,8 @@
  },
  {
   "id": "heavyweight-boss-b",
-  "pose": "She towers over the viewer, the great iron hammer slung across her shoulders, chin raised, looking haughtily down.",
-  "movement": false,
+  "pose": "She drops the great iron hammer head-first before her, the ice bursting apart beneath it, looking haughtily down at the viewer, chin raised.",
+  "movement": true,
   "place": "windy noon, cracked frozen lake below dark cliffs"
  },
  {
@@ -151,7 +151,7 @@
  },
  {
   "id": "berserker-normal-b",
-  "pose": "She heaves the broad axe back behind her head for a killing chop, screaming furiously at the viewer.",
+  "pose": "She wrenches her broad axe free of a split shield on the ground before her, screaming up at the viewer, brows knotted.",
   "movement": true,
   "place": "rainy noon, muddy village lane between turf houses"
  },
@@ -163,7 +163,7 @@
  },
  {
   "id": "berserker-normal-d",
-  "pose": "She storms over a ship's rail at the viewer, the studded iron flail head whipping round behind her, roaring, veins standing out.",
+  "pose": "She leaps down from a ship's rail, the war flail stretched out before her, its studded iron head flying at the viewer, roaring.",
   "movement": true,
   "place": "foggy night, lantern light, side deck of a broad merchant ship"
  },
