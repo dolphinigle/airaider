@@ -35,7 +35,7 @@ def floor(r):   # which part of the floor stays empty; said once
     if r['wide']: return f"Keep the front of the floor bare from side to side. The plain block shows the focal point's bulk, not its shape: close to us, three quarters of the picture wide, cut off by the {'right' if p[-1] == 'R' else 'left'} edge and the top."
     mark = '' if r['mark'] else " The round marks the focal point's spot, not its size."
     if far_mid(r): return f'Keep the floor on the left and right, {bare}; the middle third is for things.'
-    if r['open'] == 'land' and p == 'A': return 'Keep the ground at the front bare from side to side.'
+    if r['open'] == 'land' and p == 'A': return 'Keep the floor at the front bare from side to side.'
     if p == 'A' or p[0] == 'B': return f"Keep the front of the floor bare from side to side; the focal point rises behind the figures, above their heads{', on the '+('left' if p[-1] == 'L' else 'right') if len(p) > 1 else ''}.{mark if p[0] == 'B' else ''}"
     if p == 'S': return f'Keep the middle of the floor, {bare}; the big things stand at the left and right edges.'
     a, b = map(int, r['clear'].split('-')); side = f'right {100-b}% of the floor' if a == 0 else f'left {a}% of the floor' if b == 100 else 'floor on the left and on the right'

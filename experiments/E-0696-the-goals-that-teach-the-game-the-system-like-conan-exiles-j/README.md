@@ -48,6 +48,22 @@ The bonuses of the Garden, Guild Hall, Archery Range, Exhibit Room and Arena, an
 
 The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithet; Parlor: blueprints; Weapon Room: traits met).
 
+**Every path pays the same (point 2998, the designer).** *Claude's:* 3 points, so any 20 paths reach 100 and all 42 reach 166. This replaces round 8's 2 and 5.
+
+**"Send two together" is out (point 2999, the designer: obvious).** 42 paths, 175 steps.
+
+**"Send a squad and still have every need served" is out (point 3000, the designer: useless).** *Claude's:* the battle item steps move into that path, now "Well prepared"; the Scout Reports move to "Three together". 42 paths, 174 steps.
+
+**Some paths go in any order (point 3001, the designer, "eg well prepared").** `ORDER` in `paths.py` names the 18 whose steps build on one another (*Claude's* choice); the other 24 say "In any order" on their card.
+
+**Fortune is a family of its own (point 3005, the designer: "opening chests etc should be its own lane").** Fifteen families, 43 paths; all bring 169 points.
+
+**Side quests are three paths, and every family has a trigger (points 3006, 3007).** The first contract (two steps, the designer's), More contracts, Every kind of client; "two in one week" cut. `TRIG` in `paths.py`: the designer's are Quests from the start and Side quests after the first quest; the others are *Claude's*. 44 paths, 172 points.
+
+**The word is "faction", never "people" (point 3002, the designer asked).**
+
+**Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
+
 **Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.
 
 ## Next

@@ -251,3 +251,10 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **Conceived again:** Armory 3 (one red shield over neat racks), Inn 3 (three curtained box beds, a small front desk, the corridor), Tournament Grounds 2 (three targets on legs, two or three arrows each), Farm 1 (a pumpkin field in rows). Each has its own small things now; the old lists had jousting lances and a mead tent.
 - **A sense reader before drawing** (the full prompt; "name anything unnatural, forced, or where nobody would put it") and after it (the picture). At 200 x 100 all four are known at the first guess, the Inn as a guest room.
 - **To do with the other rows:** `signs.txt` still has things made giant; each gets the sense question before the rows are rewritten. **Waiting for the designer.**
+
+### Round 23: a real guest house, the backyard behind, the battlement at the back (point 2997)
+
+- **All eight Inn rows written again** from what the building is for (newcomers arrive, stay and are hired), without a key or a front desk. `behind: wall` in a row means a plain back wall (`rows.py`).
+- **All eight Farm and Pasture rows:** a room in front, its own field, orchard or meadow behind. `behind()` says which part is outdoors; the picture fed shows the ground behind up to 46% instead of 66% (`backdrop()`), without a road.
+- **Guard Post 3 below:** the battlement at the back edge; `deep` and `rail` say "behind the figures".
+- **Seven drawings:** Inn 3, Inn 4, Farm 1, Pasture 2, Guard Post 3; Inn 4 again (its desk had brought some 40 little keys) and the Guard Post again (a ceiling beam). Haiku: no keys, beams or front walls left. **Waiting for the designer.**

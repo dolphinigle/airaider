@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 48 | 16 | 81 | 8 | 8 | 14 | 175 |
+| 50 | 16 | 81 | 8 | 8 | 13 | 176 |
 
 ## Starting the game
 
@@ -210,7 +210,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Needs none | Items | The potions, books and orbs in stock; who or what each can be used on; Sell |  | The Warehouse's Items tab: obvious from the rest (pt 2389) | Inventory.tsx:44 |
+| **To do** | Inventory | The potions, books and orbs in stock; who or what each can be used on; Sell |  | Was "needs none" (pt 2389); asked for in pt 2996 (FT-152) | Inventory.tsx:44 |
 | **To do** | Using an item | The moment it works, and what changed |  |  | Inventory.tsx:105 |
 | Done | Relic page | A relic picked, a person picked, on paper | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` |  | Relics.tsx:292 |
 | **To do** | An orb on a relic | The slots spin, a bonus changes |  |  | Relics.tsx:65, 487 |
@@ -253,6 +253,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
+| **To do** | Bestiary | One menu with an option a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown |  | Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996, FT-152) |  |
 | Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
 | **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
 | **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |

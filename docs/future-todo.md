@@ -1098,9 +1098,12 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
 - **A menu of its own, and each card explains its subject** (point 2962): what Prestige is and what it is needed for, before any goal.
 - **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
-- Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Buildings, Farmland, Industry, Gold and the Market, **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
-- **About 42 paths of 3 to 5 steps each, and goals ARE the achievements** (points 2991, 2992): no second list. *Claude's, to be judged:* 30 ordinary paths at 2 points reach 100, 12 hard ones at 5 reach 160. The list: E-0696 `paths.py`.
-- Open: the trees, the points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. There are no other achievements (point 2992; FT-002 is closed).
+- Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Buildings, Farmland, Industry, Gold and the Market, **Fortune** (opening chests and the rest, point 3005), **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
+- **About 42 paths of 3 to 5 steps each, and goals ARE the achievements** (points 2991, 2992): no second list. **Every path pays the same** (point 2998); *Claude's:* 3 points, so any 20 reach 100 and all 44 reach 172. The list: E-0696 `paths.py`.
+- **Some paths go in any order,** like "Well prepared" (point 3001); their card says so. The others are numbered.
+- **Every family has a trigger that unlocks it** (point 3007): Quests from the start, Side quests after the first quest; the others in E-0696 `paths.py` (*Claude's*).
+- **Accepted: the Quests family** (point 3001); the other families are still to be judged.
+- Open: the other trees, 3 points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. There are no other achievements (point 2992; FT-002 is closed).
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 
@@ -1231,9 +1234,9 @@ The designer, verbatim: "add note for v6: if you are about to build a building w
 - *Claude's:* it warns and does not forbid, for the right person may come later. It names the skill that is missing. No warning for a building without a Job (Prison, War Room, Warehouse), nor for a Job on a common skill, which anyone can take. Somebody already busy elsewhere counts as able.
 - **Where:** the Build layer and the building tree ([concept-art.md](design/concept-art.md), "The Build layer and Decorate"); the text game says it too.
 
-## FT-149 — v6: the bestiaries, and new unique bonuses for seven Prestige buildings
+## FT-149 — v6: the bestiaries, and new unique bonuses for eight Prestige buildings
 
-**Status:** v6 only (v5 stays as it is) · **Reported:** 2026-12-27 (D-1103 points 2973, 2976, 2977, 2979, 2988, 2994)
+**Status:** v6 only (v5 stays as it is) · **Reported:** 2026-12-27 (D-1103 points 2973, 2976, 2977, 2979, 2988, 2994, 2995)
 
 The designer, verbatim: "add note for v6 only: change guild hall to be based on used manpower. change tournament grounds and colosseum this way: zoo is a ROGUELITE based on number of enemy types you defeated, from all the (enemy family, archetype) combination. Colosseum unlocks Bestiary menu which you can see all enemies youve defeated, each variant tracked separately (so the zoo bonus is more "lenient" than the bestiary). The bestiary itself is a "rougelite" element that persists from playthroughs. Tournament Grounds unlock the location version of bestiary that tracks all rooms the player have COMPLETED a quest in, its bonus is based on the number of different LOCATION they have completed a quest in. again, the "bestiary" is rougliet, but the prestige feffect is per playthrough. museum unlocks the relic bestiary, same concept, and museum bonus is based on the fractino of (relic skill, relic type) youve gained throughout the game. relic bestiary similarly persists."
 
@@ -1247,6 +1250,7 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 | **Garden** | the kinds of goods ever produced (point 2979; it was the kinds made this week), of 121 | **Goods** (point 2979): every good ever produced |
 | **Salon** | the blueprints received from the factions, of 18: a race search and a T5 building from each of the nine (point 2994; it was favour) | **Characters** (point 2979): every merc and thrall who was ever in the company *(what counts is Claude's reading)* |
 | **Armory** | the different traits met on anyone who was a merc or thrall of the company (point 2994; it was the skills with a 5★ holder), of about 127 | **Traits** (point 2994): every trait met that way |
+| **Port** | the different items acquired, each rarity by itself (point 2995; it was the gold earned), of 105 | **Items** (point 2995): every item acquired, each rarity by itself |
 | **Zoo** | unchanged: Morale or Terror (point 2994: Claude's other ideas overlap with the Colosseum) | none |
 
 - **One menu, the Bestiary, with an option for each collection** (point 2979); a building opens its own option. The Guild Hall's and the Salon's bonuses do not read their collections. The designer: "guild hall should unlock the building bestiary. Salon unlock the character bestiary. Neither prestige depends on those. the bestiary itself is one single menu with several options. all notes for v6. -- its fine to be smoe easy some hard. Garden unlocks goods bestiary,a nd garden effect should instead be based on goods you EVER produce. lower the 15% share to 10% in the core balancing table."
@@ -1258,9 +1262,10 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 - **Every unique bonus tops at +30%, the Guild Hall's too** (point 2979, the designer: "30% its fine sine its additive"). The +60% it shared with the Colosseum (point 1262) is gone.
 - **Some bonuses are easy and some hard, and that is fine** (point 2979): Claude's proposal of equal full marks and a top of +20% is not taken up, so the top stays +30% and full means all of the count.
 - **For v6's core balancing table: the unique bonus counts +10% at Lv 21, no longer +15%** (point 2979). *Claude's:* the 5% goes back to the Prestige buildings' gold levels, 40% to 45%, since the 15% came out of them (point 1189), so the row's total holds. v5's table and engine stay as they are.
-- **How full each is at Lv 21 in normal play** (Claude's estimate, one quest a week for 366 weeks): Zoo 100%, Port 91%, Garden 90% or more, Armory about 85%, Library 83%, Colosseum 77%, Tournament Grounds 52 to 70%, Museum 15%. The Salon is not worked out: a T5 blueprint asks 1,000 favour with its faction. The Guild Hall waits for the new epithets.
+- **How full each is at Lv 21 in normal play** (Claude's estimate, one quest a week for 366 weeks): Zoo 100%, Garden 90% or more, Armory about 85%, Library 83%, Colosseum 77%, Tournament Grounds 52 to 70%, Port about 45%, Museum 15%. The Salon is not worked out: a T5 blueprint asks 1,000 favour with its faction. The Guild Hall waits for the new epithets.
+- **What counts as an item** *(Claude's reading)*: the consumables of the Inventory, v5's 16 kinds at each star they come in: 105. The items for one skill ("Raise Cooking") count once for all skills. Battle items, tickets, goods and relics are not in it.
 - **What counts as a trait** *(Claude's reading)*: race 9, gender 2, background 38, fighting style 26, personality 24, body 10, body type 12, mark 2, mood 4, as in v5's lists; injuries do not count. A trait stays counted when its unit leaves. More blueprints later (FT-043) raise the Salon's count.
-- **Screens:** the collections' menus have no concept art yet, and the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
+- **Screens:** the Bestiary's menu has no concept art yet (FT-152), and the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
 - **The curios have a collection after all** (point 2977, the designer: "have museum unlock curio bestiary and lbirary unlock events bestiary. actually sure just make museum bonus scale with curio completion why not"; this replaces point 2976's no). Goods and buildings came in with point 2979.
 
 ## FT-150 — v6: the first epithet of each kind fires an event, and an epithet gained is news
@@ -1274,3 +1279,23 @@ The designer, verbatim: "the first time you get an epithet of a kind an event sh
 - **After the new epithets are designed:** the list of kinds sets how many events are written and drawn. Point 2005 has the news' variations.
 - **A changed ruling:** an epithet was taken off the events' triggers before ([events.md](design/events.md), "Removed from the triggers"); it comes back for the first of a kind only.
 - **To settle:** whether the event gives anything or only celebrates.
+
+## FT-151 — v6: an item that comes in several rarities has an icon for each
+
+**Status:** to draw, v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
+
+The designer, verbatim: "add a todo: items like haling potion that have different rarities shouldhave different icons too"
+
+- **Now:** one icon a kind of item, whatever its stars: a 1★ and a 5★ healing potion look the same (E-0670, "9 kinds of items").
+- **Which:** healing potions, raises, Add a skill, Skill XP, reroll orbs and exalt orbs. An attribute trade, an attack reroll and Annul a skill come in one rarity each and keep one icon.
+- **Why it matters more now:** the items' Bestiary shows each rarity by itself (FT-149).
+- **To settle before drawing:** an icon for every half star (102 in all) or one a whole star; then size and price to the designer, and one picture first.
+
+## FT-152 — v6: concept art for the Bestiary and the Inventory
+
+**Status:** to do, v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
+
+The designer, verbatim: "add a todo: concept art for bestiary and inventory"
+
+- **The Bestiary:** one menu with an option for each collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items (FT-149). To show: what is met and what is still unknown, how far each collection is, an option whose building does not stand yet, and one entry opened.
+- **The Inventory:** the potions, books and orbs in stock, who or what each can be used on, Sell. It was put down as needing no picture (point 2389); this changes that. With it: using an item, still to do in the [directory](design/concept-art-directory.md).

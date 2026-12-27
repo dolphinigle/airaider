@@ -43,8 +43,8 @@ bad+=[('names a tier before tiers are taught',[p[0] for p in P for m in re.finda
 # the paths the player sees: 3 to 5 steps, every old single step taught or named in GONE, every path reachable
 at={}; [at.setdefault(o,p[0]) for p in PATHS for _,o in p[4] if o]; Q={p[0]:p for p in PATHS}; reach=set()
 while (new:={p[0] for p in PATHS if set(p[2].split())<=reach}-reach): reach|=new
-bad+=[('path without 3 to 5 steps',[p[0] for p in PATHS if not 3<=len(p[4])<=5]),('step of nothing',[o for o in at if o not in N]),('single step lost',[i for i in N if i not in at and i not in GONE]),('path never opens',[i for i in Q if i not in reach]),('path id twice',[i for i,n in collections.Counter(p[0] for p in PATHS).items() if n>1]),('family unknown',[p[0] for p in PATHS if p[0][0] not in dict((f[0],1) for f in FAM)])]
-pts=lambda h:sum(5 if p[3] else 2 for p in PATHS if p[3]==h); bad+=[('points',[pts(0),pts(1)] if (pts(0),pts(1))!=(60,60) else [])]
+bad+=[('path without 3 to 5 steps',[p[0] for p in PATHS if not 3<=len(p[4])<=5 and p[0]!='s1']),('family without a trigger',[f[0] for f in FAM if f[0] not in TRIG]),('trigger names another path',[k for k,(t,w) in TRIG.items() for root in [next(p for p in PATHS if p[0][0]==k)] if w and (('“'+Q[root[2].split()[0]][1]+'”' not in t) if root[2] else t!='From the start')]),('step of nothing',[o for o in at if o not in N]),('single step lost',[i for i in N if i not in at and i not in GONE]),('path never opens',[i for i in Q if i not in reach]),('order of no path',[i for i in ORDER if i not in Q]),('path id twice',[i for i,n in collections.Counter(p[0] for p in PATHS).items() if n>1]),('family unknown',[p[0] for p in PATHS if p[0][0] not in dict((f[0],1) for f in FAM)])]
+top=40+3*len(PATHS); bad+=[('points far from 160',[top] if not 155<=top<=175 else [])]
 to=lambda i:at.get(i) or at[N[i][3].split()[0]]
 for t,x in bad:
     if x: print('WRONG',t,x)
@@ -58,5 +58,5 @@ seen=set(); OUT=[]
 for p in PATHS:
     L=[]
     for t,o in p[4]: L.append([t,'' if o in seen else ' '.join(re.findall(r'It is better [^.]*\.',N[o][2] if o else '')+[TIP.get(o,'')]).strip()]); seen.add(o)
-    OUT.append([p[0],p[1],p[2],p[3],L])
-s=open('page.html').read().replace('/*DATA*/','const FAM=%s,P=%s,REST=%s,BLD=%s'%tuple(json.dumps(x,ensure_ascii=False) for x in (FAM,OUT,REST,BLD))); open('raw/page/index.html','w').write(s)
+    OUT.append([p[0],p[1],p[2],p[3],L,int(p[0] in ORDER)])
+s=open('page.html').read().replace('/*DATA*/','const FAM=%s,P=%s,REST=%s,BLD=%s'%tuple(json.dumps(x,ensure_ascii=False) for x in ([f+TRIG[f[0]] for f in FAM],OUT,REST,BLD))); open('raw/page/index.html','w').write(s)

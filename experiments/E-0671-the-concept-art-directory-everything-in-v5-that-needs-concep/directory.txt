@@ -169,7 +169,7 @@ D | The covers and the foyer | Cloaks, cages, wrapped relics; six foyers | openi
 D | Lootbox | From landing to the best find | lootbox/open-*.jpg | | BoxReveal.tsx:80
 
 ## Items and relics
-N | Items | The potions, books and orbs in stock; who or what each can be used on; Sell | | The Warehouse's Items tab: obvious from the rest (pt 2389) | Inventory.tsx:44
+T | Inventory | The potions, books and orbs in stock; who or what each can be used on; Sell | | Was "needs none" (pt 2389); asked for in pt 2996 (FT-152) | Inventory.tsx:44
 T | Using an item | The moment it works, and what changed | | | Inventory.tsx:105
 D | Relic page | A relic picked, a person picked, on paper | relics/relic-page-*.jpg | | Relics.tsx:292
 T | An orb on a relic | The slots spin, a bonus changes | | | Relics.tsx:65, 487
@@ -200,6 +200,7 @@ N | Two mercs talking | A scene on the paper or in the fort | | The company's we
 T | Feelings behind a face | Fire for anger, clouds for a dream | | FT-116 |
 
 ## Not in v5, but v6 needs them
+T | Bestiary | One menu with an option a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | | Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996, FT-152) |
 D | Opening story | Why the company wants a name | screens/start-8-opening-story.jpg | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) | 
 T | AI credit | How much is left, buying more | | FT-064; not designed |
 T | Loading | What stands on the screen while the game loads | | Claude's |
