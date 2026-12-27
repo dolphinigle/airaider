@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 44 | 16 | 88 | 8 | 8 | 13 | 177 |
+| 43 | 15 | 90 | 8 | 8 | 13 | 177 |
 
 ## Starting the game
 
@@ -52,8 +52,8 @@
 | Done | The fort's animations | A new place and its roofs, a building moved, a new building, digging underground: four painted storyboards | `screens/build-anim-1-new-place.jpg`, `screens/build-anim-2-move.jpg`, `screens/build-anim-3-new-building.jpg`, `screens/build-anim-4-dig.jpg` | pt 2828; playable in E-0685. To draw for the game: the drape, a pickaxe, the raw hole | hold/raise.tsx:43 |
 | Done | A new building stands | "Smithy built!": what it makes, who can work there, the company celebrating in woodcuts on both sides | `screens/build-1-it-stands.jpg` | pt 2814; the picture still shows the older title | Research.tsx:259 |
 | Done | Decorating | The fort without people, a room icon at each room's top left, a chest for many decorations | `screens/build-4-decorate.jpg` | pt 2835. Not drawn: the 48 decorations in the fort's style (FT-145); trophies later (FT-062) | Hold.tsx:138, 160 |
-| **Part done** | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Autumn and spring only. Missing: summer, winter, every weather (FT-106), night | hold/Backdrop.tsx:13 |
-| **To do** | The land round the fort | Thirteen kinds of country behind it: forest, desert, coast, tundra... |  | v5 has 52 paintings, in v5's look. KEY (pt 2879): one country in four seasons and a few others, the rest as instructions | hold/art.ts:29 |
+| Done | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm, day and night | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Made by the game's code, no picture (pt 3067); designed in land-and-sky.md; working scene in the forest: https://claude.ai/artifact/TfyEr3ia6qsRdmaTD6KtTV | hold/Backdrop.tsx:13 |
+| Done | The land round the fort | Thirteen kinds of country behind it and under it, in summer: forest, desert, coast, tundra... | `hold/land/desert.jpg` and 12 more | Accepted (pt 3092, E-0700). For the game: four strips a country in four seasons, made from these | hold/art.ts:29 |
 | **Part done** | Life in the fort | Work, walk, rest, chat | `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg`, `hold/detail-1-zoom-2x3-mixed-T3.jpg` | Missing: patients in bed, sparring, a lesson, the squad waiting in the War Room, arrivals on the road | hold/Life.tsx:62 |
 | **To do** | A room with an event in it | The room lit up, its people in the scene |  |  | Hold.tsx:116 |
 | **To do** | Pops at the week's end | "+2 Morale", "Level 9!" over the heads in the fort |  |  | hold/Life.tsx:178 |

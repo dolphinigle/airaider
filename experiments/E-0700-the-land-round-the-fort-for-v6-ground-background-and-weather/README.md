@@ -2,10 +2,10 @@
 id: E-0700
 title: The land round the fort for v6: ground, background and weather by country and season, first concept pictures
 date: 2026-12-27
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: How do the fort's ground, the land behind it and the weather look in each country and season?
-verdict:                  # one line, filled in when done: the answer
+verdict: works: 13 countries accepted as final concept art (pt 3092); a working sky with parallax, seasons and weather by code; the system in docs/design/land-and-sky.md
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -77,4 +77,11 @@ Plains A, Forest A, Jungle A, Riverlands B, Savanna B, Mountains A, Waterside B,
 - Also taken out by the same rule, not named by the designer: the plains' windmill and sheep, the forest's deer, the jungle's parrots, the savanna's animals and volcano smoke, the lighthouse, the marsh's herons, the tundra's deer, the camel caravan, the volcano's plume and the lake's steam. Kept: the villages in the plains and at the seaside, the river castle town, the pyramid, the marsh ruin, the standing stones, the half-buried statue.
 - **Clouds:** the same sheet of 12 for all countries today; the clouds in these pictures are not used in the game.
 
-**Round 7 (point 3089):** Hills B (`t-hillsf.png`). The mountains read too much like the taiga (lake, pines), so two new ones: the fort on a bare summit over a deep valley, no trees near (`f-mountains-af`, `f-mountains-bf`; Haiku 9 and 8 of 10 different from the taiga). The plan and prompt carry one more line than the other countries', written straight into `prompts/f-mountains-*.txt`. Then: mountains B (`t-mountainsf.png`). **Waiting for the designer:** the word that all 13 are final.
+**Round 7 (point 3089):** Hills B (`t-hillsf.png`). The mountains read too much like the taiga (lake, pines), so two new ones: the fort on a bare summit over a deep valley, no trees near (`f-mountains-af`, `f-mountains-bf`; Haiku 9 and 8 of 10 different from the taiga). The plan and prompt carry one more line than the other countries', written straight into `prompts/f-mountains-*.txt`. Then: mountains B (`t-mountainsf.png`). All 13 are final (point 3092): `docs/img/concept-art/hold/land/`; `views.txt` now says what the accepted pictures show.
+
+## Next, in an experiment of its own
+
+1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
+2. Two more cloud sheets, thin streaks and storm banks (Claude's proposal, not answered).
+3. Sandstorm, blizzard, ash and downpour in the working sky.
+
