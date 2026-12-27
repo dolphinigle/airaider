@@ -8,10 +8,12 @@
 |---|---|
 | Scenario | one for now; what others may change is future work, listed below |
 | Difficulty | done, nothing to design |
-| Name and flag | next |
-| Companions | next |
-| Home | next |
-| You | last |
+| Home | now |
+| Name and flag | now |
+| Rolling | later: **one system for you and the companions** (point 2904) |
+| You, creating from scratch | last |
+
+System only: no lists of content and no drawing until the whole system is agreed (point 2904).
 
 ## The start, in order
 
