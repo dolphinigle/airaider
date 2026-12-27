@@ -916,5 +916,113 @@
    "total_tokens": 3648
   },
   "usd": 0.0716
+ },
+ {
+  "id": "paid-river-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1637,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 137
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3592
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-river-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1703,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 203
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3658
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-river-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1654,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 154
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3609
+  },
+  "usd": 0.0714
+ },
+ {
+  "id": "paid-river-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1694,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 194
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3649
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-river-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1706,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 206
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3661
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-river-deepjoin",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1674,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 174
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3629
+  },
+  "usd": 0.0715
  }
 ]
