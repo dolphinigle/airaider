@@ -84,6 +84,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **"Someone reaches level X" (point 3027, the designer)** in place of "give somebody the Morale their next level asks for". Level 4, about three needs' Morale (v5 `forLevel`: 9), is *Claude's*; so are level 10 for a thrall and in Growing better.
 
+**A better life, and the levels after it (point 3028, the designer):** buy an upgrade for a new good, stop serving a good, someone reaches level 7; then a path of its own, levels 10, 15, 20 (*Claude's:* its name "Rising higher", marked hard). *Claude's:* "Growing better" went, as it ended at level 10 too; its lesson is now in "Looking for a skill".
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
