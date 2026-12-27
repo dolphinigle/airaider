@@ -114,6 +114,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **"More Control" follows Under control (point 3047, the designer):** a toggle, a second Control building, somebody at work there. Now 48 paths, 184 points.
 
+**Factions has three paths (point 3048, the designer):** The first gift (the office, an envoy, which faction, 10 favor), then two side by side: a faction's quest and a conflict's quest; a blueprint, a recruit and a gift received. *Claude's:* the names "Quests for factions" and "Gifts from factions". Now 49 paths, 187 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
