@@ -1,0 +1,34 @@
+---
+id: E-0701
+title: "The goals' screens for v6: the active goals on the fort, a card that opens by itself, the menu, a finished path"
+date: 2026-12-27
+status: running
+type: lab
+question: How do the active goals, a card that opens by itself, the menu and a finished path look, so that they teach gently?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The goals' design is accepted ([goals.md](../../docs/design/goals.md)). Four screens are approved to draw (point 3059); point 3063: they are a tutorial, so they must explain gently.
+
+## Setup
+
+A clickable mock, 1920 x 1080: `mock/play/` (`game.js`, `style.css`, `index.html`), pictures and data by `python3 mock/assets.py` (icons E-0670, cards and faces from folder 4's E-0687, steps from E-0696 `paths.py`), one page by `python3 mock/pack.py`. `node look.mjs` (through the heavy lock) takes the pictures and lists what overlaps or sticks out; with no names it also opens all 51 paths and plays the first quest through. Page: https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv (slug `256e2994-c539-4cdd-8973-9126cd3ba05d`, version `1798368718-e9e2`).
+
+**From Conan Exiles** (players on Funcom's forum; its wiki refused to load): they praise that it guides new players, and complain of steps that never say why they matter, of repeated steps and of steps that do not count. So the reason stands under the step that is next.
+
+## Result
+
+Round 1, waiting for the designer. *All Claude's:*
+
+- **Every subject is explained in pictures first,** a row like "bread + Mess Hall → Morale → higher levels", then one or two sentences. On the card and in the menu.
+- **The fort:** one goal is open with its steps and the reason of the next one, the others are one line. Three looks: A see-through like the goods, B small papers, C only seals. "Show me" lights the place.
+- **A card that opens by itself** says why now, with the person or the good it is about.
+- **The menu:** 15 subjects, a tree, the picked path. Seal = done, icon = open, padlock = not yet, gold edge = hard.
+- **A finished path:** A a sheet, B in the corner; both list what opens, each with a word on what it is.
+- **Three explanations added** to "The first quest" in `game.js`, as its steps 1, 3 and 4 had none. Not in `paths.py` until the designer agrees.
+
+The planks, the two people, the week and what is done are examples. The woodcuts are accepted ones standing in.

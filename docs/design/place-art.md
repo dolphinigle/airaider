@@ -6,7 +6,7 @@ The method every table shares is in [tables.md](tables.md). How a room or a ques
 
 ## Writing a room's prompt
 
-**The way since 2026-12-27** (pts 2890 to 3043; **the pilots are accepted, pt 3046:** 28 rooms in the finished forts and the Library at all eight tiers; the checklist for a row is "NEXT" in E-0691's README; [E-0691](../../experiments/E-0691-how-the-fort-s-rooms-look-in-the-finished-frame/README.md), `one_room.py` writes the prompt and the picture fed). Where another line on this page says otherwise about the prompt or the people's places, this section holds. *The wording is Claude's.*
+**The way since 2026-12-27** (pts 2890 to 3043; **the pilots are accepted, pt 3046:** 28 rooms in the finished forts and the Library at all eight tiers; the checklist for a row is "NEXT" in E-0691's README, and all 404 rows were read against it in round 27; [E-0691](../../experiments/E-0691-how-the-fort-s-rooms-look-in-the-finished-frame/README.md), `one_room.py` writes the prompt and the picture fed). Where another line on this page says otherwise about the prompt or the people's places, this section holds. *The wording is Claude's.*
 
 **A room's row** (`layouts.txt` and, underground, `layouts-below.txt` in E-0691; names, moods and small things from E-0648 `rooms.txt`):
 

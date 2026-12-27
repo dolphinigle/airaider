@@ -102,7 +102,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
     s.base.output[name] = out;
     // D-0549: the tile plan buildingWp ran (D-0406's Output event is in its units, never in the work output) is the week's making
     const { made, starved } = isProduction(name) && w.tiles ? applyTiles(s, b, w.tiles) : { made: {}, starved: {} };
-    if (Object.keys(made).length) s.base.made[name] = made; // D-0453: the boosts' payback reads last week's making per building
+    if (Object.keys(made).length) s.base.made[name] = made; // last week's making per building
     if (Object.keys(starved).length) s.base.starved[name] = starved; // ... and the goods it skipped for short inputs, with those inputs
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;
@@ -122,7 +122,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
 
 /**
  * D-0549: make what the week's tile plan says (tiles.ts planTiles, run against this stock by buildingWp): each tile's units in, its
- * recipe's inputs out (inputUnits of each a unit made, data/balance.json); the boosts are in the plan's units. `starved`: each good a tile skipped for short
+ * recipe's inputs out (inputUnits of each a unit made, data/balance.json). `starved`: each good a tile skipped for short
  * inputs, with the inputs short. On Auto, the planner's paint stays on the tiles.
  */
 function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; starved: Record<string, string[]> } {

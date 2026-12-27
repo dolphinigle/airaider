@@ -11,7 +11,7 @@ import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
 import { uniqueBonus } from './bonus';
 import { effParts } from '../events/read';
-import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, costsPrestige, boostCost, goldLevelCost, hasGoldBranch, nodeCost, treeOf, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, costsPrestige, goldLevelCost, hasGoldBranch, nodeCost, treeOf, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -53,21 +53,22 @@ export function repriceEntries(s: GameState): void {
     if (n) e.cost = nodeCost(e.building, n, copy ? Number(copy) - 1 : 0).prestige;
   }
 }
-/** D-1103 points 3025, 3033: a save from before the gold levels' new prices, mended once: a building without toggles loses its levels, every
- *  level's gold comes back at the old price less today's (a removed one's whole), and a good's levels past the free ones hold their Prestige. */
+/** D-1103 points 3025, 3056: a save from before today's gold levels, mended once. A building without toggles loses its levels and a good its own
+ *  (production's are its buildings' now), their gold whole back; the other levels get the old price less today's back. goldLevelsV 1: a
+ *  save from the few hours a good's levels cost 10 gold ×1.5 (its buildings' levels stay as paid). */
 export function mendGoldLevels(s: GameState): void {
-  if (s.base.goldLevelsV) return;
-  s.base.goldLevelsV = 1;
-  const old = (k: number): number => Math.round(1085 * Math.pow(1.5, k));
+  const v = s.base.goldLevelsV ?? 0;
+  if (v >= 2) return;
+  s.base.goldLevelsV = 2;
+  const old = (k: number): number => Math.round(1085 * Math.pow(1.5, k)), goods = (k: number): number => (v ? Math.round(10 * Math.pow(1.5, k)) : old(k));
   for (const b of Object.values(s.base.buildings)) {
     const keep = hasGoldBranch(b.name);
-    for (let k = 0; k < (b.goldLevels ?? 0); k++) s.gold += old(k) - (keep ? goldLevelCost(k).gold : 0);
-    if (!keep && b.goldLevels) { delete b.goldLevels; s.base.prestige.entries = s.base.prestige.entries.filter(e => !(e.kind === 'level' && e.building === b.name)); }
-    for (const [good, n] of Object.entries(b.boosts ?? {})) for (let k = 0; k < n; k++) {
-      const c = boostCost(b.name, good, k);
-      s.gold += old(k) - c.gold;
-      if (c.prestige > 0) s.base.prestige.entries.push({ id: `pe${s.nextId++}`, kind: 'level', building: b.name, node: `${good}#${k + 1}`, label: `${b.name}: ${good}, gold level ${k + 1}`, cost: c.prestige, disabled: false, eff: 1, week: s.week });
-    }
+    if (!v) for (let k = 0; k < (b.goldLevels ?? 0); k++) s.gold += old(k) - (keep ? goldLevelCost(b.name, k).gold : 0);
+    if (!keep) delete b.goldLevels;
+    for (const n of Object.values(b.boosts ?? {})) for (let k = 0; k < n; k++) s.gold += goods(k);
+    if (b.boosts) s.base.prestige.entries = s.base.prestige.entries.filter(e => !(e.kind === 'level' && e.building === b.name));
+    if (!keep) s.base.prestige.entries = s.base.prestige.entries.filter(e => !(e.kind === 'level' && e.building === b.name));
+    delete b.boosts;
   }
 }
 /** What a shortfall is read against: the Prestige in use (point 1291: nothing dims, so every entry counts alike). */
@@ -216,7 +217,7 @@ export function buildingMods(s: GameState, b: BuildingState, act: Record<string,
 /** D-1018: a building's gold levels, each counted at its entry's efficiency (held like every Prestige cost, D-0292: a shortfall
  *  dims the newest first; a disabled level adds nothing). */
 const levelEffs = (s: GameState, b: BuildingState): number =>
-  hasGoldBranch(b.name) ? s.base.prestige.entries.reduce((a, e) => a + (e.kind === 'level' && e.building === b.name && !e.disabled ? e.eff : 0), 0) : 0; // a production good's level is its tiles' (tiles.ts boostMods)
+  s.base.prestige.entries.reduce((a, e) => a + (e.kind === 'level' && e.building === b.name && !e.disabled ? e.eff : 0), 0);
 /** The building mods one by one, in the order they add (gold levels, tier steps, running toggles): wp.ts lists them as the building's Effectiveness parts.
  *  `togglesRun`: the running toggles' shown Effectiveness summed (wp.ts toggleShown at each one's step, D-1023, D-1024), each at its node's efficiency. */
 export function buildingModParts(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): { label: string; value: number; source: string }[] {

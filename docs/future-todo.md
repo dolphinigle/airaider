@@ -1265,7 +1265,7 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 - *Claude's reading, to confirm:* the Museum keeps the relics' collection and gets the curios' beside it.
 - **Every unique bonus tops at +30%, the Guild Hall's too** (point 2979, the designer: "30% its fine sine its additive"). The +60% it shared with the Colosseum (point 1262) is gone.
 - **Some bonuses are easy and some hard, and that is fine** (point 2979): Claude's proposal of equal full marks and a top of +20% is not taken up, so the top stays +30% and full means all of the count.
-- **For v6's core balancing table: the unique bonus counts +10% at Lv 21, no longer +15%** (point 2979). *Claude's:* the 5% goes back to the Prestige buildings' gold levels, 40% to 45%, since the 15% came out of them (point 1189), so the row's total holds. v5's table and engine stay as they are.
+- **For v6's core balancing table: the unique bonus counts +10% at Lv 21, no longer +15%** (point 2979). *Claude's:* the 5% goes back to the Prestige buildings' gold levels, 35% to 40% (they were 40 before point 3056), since the 15% came out of them (point 1189), so the row's total holds. v5's table and engine stay as they are.
 - **How full each is at Lv 21 in normal play** (Claude's estimate, one quest a week for 366 weeks): Zoo 100%, Garden 90% or more, Armory about 85%, Library 83%, Colosseum 77%, Tournament Grounds 52 to 70%, Port about 45%, Museum 15%. The Salon is not worked out: a T5 blueprint asks 1,000 favour with its faction. The Guild Hall waits for the new epithets.
 - **What counts as an item** *(Claude's reading)*: the consumables of the Inventory, v5's 16 kinds at each star they come in: 105. The items for one skill ("Raise Cooking") count once for all skills. Battle items, tickets, goods and relics are not in it.
 - **What counts as a trait** *(Claude's reading)*: race 9, gender 2, background 38, fighting style 26, personality 24, body 10, body type 12, mark 2, mood 4, as in v5's lists; injuries do not count. A trait stays counted when its unit leaves. More blueprints later (FT-043) raise the Salon's count.
@@ -1307,7 +1307,7 @@ The designer, verbatim: "add a todo: concept art for bestiary and inventory"
 
 ## FT-153 — v6: a gold level costs a little Prestige
 
-**Status:** open, v6; built in v5 on the same day (points 3033, 3034: the first +55% of a good free of Prestige, then 49 and 25 more a level): v6 takes the same rule · **Reported:** 2026-12-27 (D-1103 point 3023)
+**Status:** open, v6; built in v5 on the same day (points 3056, 3057: one gold level a building; five free of Prestige, then 10, 20, 30, ... a level): v6 takes the same rule and prices · **Reported:** 2026-12-27 (D-1103 point 3023)
 
 The designer, verbatim: "the gold levels dont cost prestige? it should right like small amt of prestige, theyre late game prestige sinks?"
 

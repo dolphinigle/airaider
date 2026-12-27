@@ -122,4 +122,4 @@ export const RESEARCH_SCREEN: Render = (s, viewArg) => {
 };
 
 /** The choice ids the upgrade screen prints inline (the buys and the Prestige switches): its numbered list keeps only the rest. */
-export const RESEARCH_INLINE = new Set(['research', 'build', 'buyAndUpgrade', 'buy', 'boost', 'goldLevel', 'disable', 'enable']);
+export const RESEARCH_INLINE = new Set(['research', 'build', 'buyAndUpgrade', 'buy', 'goldLevel', 'disable', 'enable']);

@@ -113,7 +113,7 @@ function topPath(s: GameState, screen: 'needs' | 'terror'): Choice[] | null {
 /** D-0625, D-0626: how long a merc's line to an action stays up */
 const BARK_MS = 2600;
 /** Buying an upgrade keeps the main button and its notice's chime (the designer, point 1980: "the previuos sound effect was fine"). */
-const UPGRADES: ReadonlySet<Command['t']> = new Set(['buy', 'buyAndUpgrade', 'boost', 'goldLevel', 'research']);
+const UPGRADES: ReadonlySet<Command['t']> = new Set(['buy', 'buyAndUpgrade', 'goldLevel', 'research']);
 /** A side quest delivered or something sold pays gold: the same gold sound (point 1981, the designer: "side quest give you money, so it should just play the gold sound"). */
 const PAID: ReadonlySet<Command['t']> = new Set(['offer', 'brokerFill', 'sell', 'sellItem']);
 /** The commands with a sound of their own, wherever they are pressed (E-0610, D-1103 point 1968): a new room hammers, sending someone away knocks. */
