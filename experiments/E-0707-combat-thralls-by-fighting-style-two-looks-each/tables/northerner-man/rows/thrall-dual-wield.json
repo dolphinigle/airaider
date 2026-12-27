@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Slavic cavalry-farrier thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "This fiery Slavic farrier cannot stand by while anybody weaker is being mistreated.",
+  "personality": "fiery, brave, stubborn, protective",
+  "expression": "an angry glare with clenched teeth",
+  "face": "a Slavic face with fair skin flushed at the cheeks, high angular cheekbones, a short straight nose, a firm pointed chin and a clean-shaven jaw; blazing green eyes under thick slanted red brows; flame-red hair swept up in short spikes",
+  "body": "bara",
+  "bodyText": "massive shoulders and forearms, a huge smooth chest, sharply cut abs and a tight waist, fair skin flushed pink over the chest and shoulders",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless, thickly quilted washed-red jacket ending at the hips, its front torn away from collar to waist to show the bare chest and abs, loose padding at the ragged edges, a scorched-brown cloth belt, straight ash-grey wool trousers with small burn holes at the thighs, scorched-brown ankle boots",
+  "palette": [
+   [
+    "washed red",
+    "#a3493f"
+   ],
+   [
+    "ash grey",
+    "#7f7b75"
+   ],
+   [
+    "scorched brown",
+    "#59402f"
+   ]
+  ],
+  "kit": "a matched pair of short, heavy farrier's hammers with square iron heads and ash-wood handles",
+  "variant": "paired farrier's hammers",
+  "heritage": "slavic",
+  "skin": "fair, flushed",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Defiant",
+  "before": "A farrier who shod a cavalry regiment's horses",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each wrist, the two joined by a short dark chain, and a hinged iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "paired farrier's hammers",
+  "keepsake": "a small bent horseshoe nail on a cord round his neck",
+  "work": "Gladiator: hammers through armour with fast double blows to save a fallen partner"
+ }
+]

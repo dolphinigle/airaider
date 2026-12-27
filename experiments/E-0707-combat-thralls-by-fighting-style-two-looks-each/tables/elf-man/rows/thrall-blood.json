@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Elf warhorse-breeder thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scathing elf warhorse breeder who respects good horses and despises the lords who ride them to death.",
+  "personality": "scathing, principled, bitter, sharp-eyed",
+  "expression": "a cold, scornful look, one brow raised, mouth turned down",
+  "face": "a rugged, handsome mature elf face with weathered light tan skin, pointed ears, lean cheeks, a long high-bridged nose and deep lines beside hard red-brown eyes; dark-auburn hair greying at the temples, tied in a low tail; a short full dark-auburn beard",
+  "body": "mature",
+  "bodyText": "lean-waisted mature build with wide shoulders, a solid chest, strong rider's thighs and sinewy forearms under weathered light tan skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "caped horseman's coat",
+  "clothes": "a loose bottle-green wool horseman's coat falling to the ankles, buttoned shut down the front with dull horn buttons, a broad shoulder cape edged in faded crimson, its hem mud-stained and one elbow patched, a crumpled parchment-coloured neckcloth at the throat, scuffed dark-brown hide riding boots",
+  "palette": [
+   [
+    "bottle green",
+    "#2f4b3e"
+   ],
+   [
+    "faded crimson",
+    "#9b3a3f"
+   ],
+   [
+    "parchment",
+    "#d9cba6"
+   ]
+  ],
+  "kit": "a long cavalry lance of solid, glowing crimson light, floating beside his open palm",
+  "variant": "crimson light lance",
+  "disposition": "Resentful",
+  "before": "A warhorse breeder who judged bloodlines for great lords",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick riveted iron collar sits round his neck over the coat, and a short rough iron chain on each side of it holds an iron manacle on each wrist, keeping both hands up close to the collar.",
+  "jobPiece": "a lance of crimson light",
+  "keepsake": "",
+  "work": "Mage: strikes new warding shields with his crimson lance to test them"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Elf theatre-poet thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "Beauty is the only master this elegant elf poet respects, and he makes even captivity look like theatre.",
+  "personality": "elegant, dramatic, proud, sensitive",
+  "expression": "a sorrowful, knowing half-smile, eyes half closed",
+  "face": "a beautiful, refined adult elf face with porcelain skin, pointed ears with long gold ear drops, sculpted cheekbones, a slim straight nose and full curved lips; dark ruby eyes under fine arched brows; very long rose-pink hair, half gathered in a loose knot",
+  "body": "hunk",
+  "bodyText": "graceful hunk build with broad shoulders, a smooth sculpted chest, defined abs, a trim waist and long legs under porcelain skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "a faded-peach drape of finely pleated silk pinned on the right shoulder with a plain gold pin, falling to the knee at one side, its deep-crimson lining showing along the folds, the left shoulder and half his chest and abs bare, the hem torn, over straight chalk-white trousers and worn white slippers",
+  "palette": [
+   [
+    "faded peach",
+    "#e5b197"
+   ],
+   [
+    "deep crimson",
+    "#8e2338"
+   ],
+   [
+    "chalk white",
+    "#efebe3"
+   ]
+  ],
+  "kit": "a small flock of swallows made of glowing crimson light, rising off his open palm",
+  "variant": "crimson light swallows",
+  "disposition": "Dramatic",
+  "before": "A poet who performed in noble theatres",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough hide cuff tied with cord sits round each wrist, the two linked by a slim iron chain, with a thin hammered iron collar round his bare neck, its front smooth and plain all the way round.",
+  "jobPiece": "a flock of crimson light swallows",
+  "keepsake": "",
+  "work": "Mage: teaches crimson swallows to carry spoken spells between the tower's floors"
+ }
+]

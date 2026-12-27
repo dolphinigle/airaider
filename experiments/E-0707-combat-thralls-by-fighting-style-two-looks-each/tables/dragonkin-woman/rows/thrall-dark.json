@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Dragonkin umbrella-maker thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "Even her own magic startles this nervous dragonkin umbrella maker, who bravely shelters others beneath it.",
+  "personality": "nervous, clumsy, kind, brave for others",
+  "expression": "a worried, wide-eyed look with parted lips and a faint blush",
+  "face": "a soft adult heart-shaped face with milky skin, high cheekbones, a slim straight nose, full lips and worried raised brows; wide teal eyes with slit pupils; fluffy shoulder-length dusty-lilac hair with a small top bun; small rounded black horns",
+  "body": "curvy",
+  "bodyText": "milky skin, an hourglass figure with a full bust, a clear waist and round hips; a heavy dusty-lilac dragon tail covered in smooth scales",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug dull-lilac sackcloth wrap bodice crossed at the front and tied at one side, its short sleeves frayed, over a ragged black apron-skirt of three uneven umbrella-cloth tiers ending at the knee, a washed-rose cloth sash at the waist, black stockings patched with washed rose, flat black cloth shoes",
+  "palette": [
+   [
+    "dull lilac",
+    "#94829f"
+   ],
+   [
+    "faded black",
+    "#38353b"
+   ],
+   [
+    "washed rose",
+    "#b58a8c"
+   ]
+  ],
+  "kit": "a wide black cloth umbrella with a curved wooden handle, pouring soft sheltering shadow from its rim",
+  "variant": "shadow umbrella",
+  "disposition": "Fearful",
+  "before": "An umbrella maker in a rainy market town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is bound twice round her left wrist and twice round her right, with a slack length of rope hanging between them, and a thin hammered iron collar sits round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a black umbrella pouring shadow",
+  "keepsake": "",
+  "work": "Mage: shades light-shy potions and scrolls beneath soft canopies of shadow"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Dragonkin night-scout thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "Grief has made this dragonkin night scout quiet, but anyone sleeping near her is safely guarded.",
+  "personality": "quiet, grieving, watchful, protective, enduring",
+  "expression": "a tired, steady gaze with closed lips",
+  "face": "a lean, handsome adult face with wan olive-beige skin, hollow cheeks, a long straight nose, a firm jaw and faint shadows under sleepless moss-green eyes; chin-length charcoal hair with one grey streak, roughly swept back; matt black horns raked low",
+  "body": "slender",
+  "bodyText": "wan olive-beige skin, a tall, willowy build with long legs, a narrow waist and light muscle; a long charcoal dragon tail covered in scales, heavy at the base, with worn plates",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "slant-buckled hide coat-dress",
+  "clothes": "a narrow coat-dress of scuffed charcoal hide, cut close from a high plain collar to the knee and shut by a slanting line of six small dried-clay straps and dull buckles from shoulder to hip, long tight sleeves, one side vent to mid-thigh over opaque dull-moss hose, soft flat charcoal ankle boots",
+  "palette": [
+   [
+    "scuffed charcoal",
+    "#3d3f42"
+   ],
+   [
+    "dull moss",
+    "#626a4c"
+   ],
+   [
+    "dried clay",
+    "#8d6552"
+   ]
+  ],
+  "kit": "a long, slim spear of solid black shadow with a smoky, leaf-shaped point",
+  "variant": "shadow spear",
+  "disposition": "Enduring",
+  "before": "A night scout who lost her whole patrol",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a spear of black shadow",
+  "keepsake": "a dead comrade's small bone whistle on a cord, worn over her collar",
+  "work": "Mage: pins restless curses inside circles of shadow through the night watch"
+ }
+]

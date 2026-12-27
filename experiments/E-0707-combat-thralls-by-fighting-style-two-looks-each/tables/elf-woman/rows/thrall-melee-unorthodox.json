@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "Elf river-ferrywoman thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easy-going elf ferrywoman who fights with her long oar and never hurries for anyone.",
+  "personality": "easy-going, calm, unhurried, good-natured",
+  "expression": "a lazy half-smile with sleepy, half-closed eyes",
+  "face": "a relaxed, pretty adult elf face with golden-tan skin, pointed ears, a long oval shape, high cheekbones, a slim, slightly rounded nose and a soft, wide mouth; sleepy blue eyes under low brows; long seaweed-green hair in loose waves to the hips, tied near the ends",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, rower's firm shoulders and arms, golden-tan skin on the arms, sides and shins",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless faded river-blue boat tabard falling straight to the hip, with a low, frayed V neckline and open sides laced loosely with rope over a wide reed-yellow chest band; loose driftwood-brown linen trousers rolled to below the knee, patched with river blue; flat woven reed sandals; arms, sides of the waist and shins bare",
+  "palette": [
+   [
+    "faded river blue",
+    "#7390a0"
+   ],
+   [
+    "driftwood",
+    "#a08f78"
+   ],
+   [
+    "reed yellow",
+    "#bcae72"
+   ]
+  ],
+  "kit": "a long, weathered wooden ferry oar with a broad blade tipped in dark iron and a grip bound in reed-yellow cord",
+  "variant": "iron-tipped ferry oar",
+  "disposition": "Unruffled",
+  "before": "A ferrywoman on a slow forest river",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an iron-tipped ferry oar",
+  "keepsake": "a small plain wooden ferry token on a cord",
+  "work": "Gladiator: sweeps charging fighters off their feet with one slow swing of her oar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Elf coach-robber thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rebellious elf coach robber who cracks her long whip and laughs at every master's threat.",
+  "personality": "rebellious, brash, fearless, mocking",
+  "expression": "a mocking sneer with one brow raised and a hard glare",
+  "face": "a fierce, striking adult elf face with sun-bronzed skin, pointed ears, sharp cheekbones, a long straight nose, a pointed chin and thin, curling lips; narrow orange eyes under dark, slanted brows; platinum hair swept right to the collarbone, the left side shaved short",
+  "body": "athletic",
+  "bodyText": "long-legged and lean with toned, sporty muscle, firm bare shoulders, strong wiry arms, a flat stomach and tight thighs, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced riding chaps with a tight waistcoat",
+  "clothes": "a snug, sleeveless faded-rust wool waistcoat, buttoned diagonally in worn black, its short pointed hem ending at the waist; tight dusty-tan breeches under close-fitting worn-black hide riding chaps, laced down the outer legs with faded-rust cord and scuffed at the knees; dusty-tan fingerless riding gloves; cracked worn-black ankle boots; arms and shoulders bare",
+  "palette": [
+   [
+    "faded rust",
+    "#9c5b3f"
+   ],
+   [
+    "worn black",
+    "#34312f"
+   ],
+   [
+    "dusty tan",
+    "#a98f6c"
+   ]
+  ],
+  "kit": "a long braided worn-black coach whip with a stiff wooden handle and a frayed dusty-tan tip",
+  "variant": "braided coach whip",
+  "disposition": "Defiant",
+  "before": "A coach driver who robbed tax collectors",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain looped round each shoulder and through each armpit, crossing at an iron ring between her shoulder blades, and a rough iron cuff locked on each wrist, the two cuffs not joined.",
+  "jobPiece": "a long coach whip",
+  "keepsake": "",
+  "work": "Gladiator: snatches weapons out of her rivals' hands with a crack of her whip"
+ }
+]

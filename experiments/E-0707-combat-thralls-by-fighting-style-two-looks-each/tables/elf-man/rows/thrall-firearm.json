@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Elf admiral thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "Distant and proud, an elf admiral watches the arena as if from the deck of his flagship.",
+  "personality": "proud, distant, composed, commanding",
+  "expression": "cool and remote, chin level, looking down his nose, lips closed",
+  "face": "a noble, ageless adult elf face with pale skin, pointed ears, high sharp cheekbones, a long high-bridged nose and a firm clean-shaven chin; long ash-blond hair in a low tail tied with black ribbon; cool sea-green eyes under fine straight brows",
+  "body": "hunk",
+  "bodyText": "tall and upright, with square shoulders, a firm muscular chest, a narrow waist and long strong legs, pale skin on his neck and hands",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval officer's long coat",
+  "clothes": "a faded jade admiral's long coat, fitted at the shoulders and waist and buttoned to the throat, with broad salt-white lapels fastened back, tarnished silver braid on the cuffs, one fringed epaulette missing and long skirts frayed at the hem; close salt-white breeches; tall scuffed black boots",
+  "palette": [
+   [
+    "faded jade",
+    "#5d8f7c"
+   ],
+   [
+    "tarnished silver",
+    "#b1b4b3"
+   ],
+   [
+    "salt white",
+    "#e5e4dc"
+   ]
+  ],
+  "kit": "a long-barrelled flintlock naval pistol with silver mounts and a dark polished wooden grip",
+  "variant": "long naval pistol",
+  "disposition": "Captured noble",
+  "before": "An admiral captured with his flagship",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A flat iron collar, its front smooth and plain all the way round, sits close under the neck of his coat, and an iron manacle on each wrist is joined to the other by a short dark chain.",
+  "jobPiece": "silver-mounted naval pistol",
+  "keepsake": "a silver anchor button pinned to the lapel",
+  "work": "Marksman: snuffs a row of ship's lanterns with single pistol shots, ignoring the cheers"
+ }
+]

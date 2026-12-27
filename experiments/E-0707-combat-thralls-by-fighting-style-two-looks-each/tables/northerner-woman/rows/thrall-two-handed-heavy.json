@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Slavic woodcutter thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable Slavic woodcutter who is up before dawn and trains until the evening bell.",
+  "personality": "diligent, dependable, honest, eager",
+  "expression": "bright, determined eyes, a small willing smile",
+  "face": "a Slavic face, fair skin rosy from outdoor work, broad cheekbones, a short straight nose, a strong rounded chin and a wide, friendly mouth; clear hazel-green eyes under thick brown brows; chestnut-blond hair in one thick plait over her left shoulder",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm round shoulders, strong forearms and thighs, a trim waist, fair skin with a rosy flush on the bare arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless pinafore-tunic cut from a thick moss-green wool blanket, falling straight to the knee, with a deep square neckline, broad shoulder straps and a frayed hem; a bark-brown rope belt wound twice round the waist, worn-cream cloth wraps from ankle to knee and flat bark-brown bast shoes; arms and collarbones bare",
+  "palette": [
+   [
+    "moss green",
+    "#6F7A4B"
+   ],
+   [
+    "bark brown",
+    "#5B4636"
+   ],
+   [
+    "worn cream",
+    "#D9CCAE"
+   ]
+  ],
+  "kit": "a heavy oak splitting maul with a huge iron-bound wooden head and a long, smooth-worn haft",
+  "variant": "oak splitting maul",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Earnest worker",
+  "before": "A woodcutter who split oak in the royal forest",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A broad cuff of rough brown hide, tied shut with cord, sits snugly round each of her strong wrists, with no chain between them.",
+  "jobPiece": "oak splitting maul",
+  "keepsake": "",
+  "work": "Gladiator: smashes thick oak barriers apart to open the day's fights"
+ }
+]

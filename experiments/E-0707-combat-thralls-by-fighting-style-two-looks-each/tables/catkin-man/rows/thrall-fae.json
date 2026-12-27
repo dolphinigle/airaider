@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Catkin pawnbroker thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "Patient and charming, a catkin pawnbroker trades small favours with guards, captives and fairies alike.",
+  "personality": "patient, charming, shrewd, polite",
+  "expression": "a smooth, knowing half-smile with narrowed eyes",
+  "face": "a sleek adult black panther face with warm black fur and a brown-black muzzle, a straight nose, a clean firm jaw, narrow gold eyes under smooth brows, slicked-back dark-violet hair growing from his crown fur, the rounded ears clear",
+  "body": "hunk",
+  "bodyText": "hunk furry build, square shoulders, firm chest, narrow waist and long strong legs, short warm black fur with a brown-black furry chest",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted velvet doublet and tight hose",
+  "clothes": "a fitted faded-emerald velvet doublet to the hips, shaped to his chest and waist and closed up to a low standing collar with tarnished silver hooks, two of them missing, long tight sleeves rubbed bare at the elbows, slim aubergine hose showing the line of his legs, flat aubergine cloth shoes",
+  "palette": [
+   [
+    "faded emerald",
+    "#3d7057"
+   ],
+   [
+    "aubergine",
+    "#503750"
+   ],
+   [
+    "tarnished silver",
+    "#a7a59d"
+   ]
+  ],
+  "kit": "a pair of silver hand scales, with two tiny glowing adult fairies bargaining over the pans",
+  "variant": "fairy bargain scales",
+  "disposition": "Schemer",
+  "before": "A pawnbroker who dealt with the fairy market",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a neat rope cuff on each wrist, wound three times and knotted flat, with nothing joining the two.",
+  "jobPiece": "silver hand scales",
+  "keepsake": "",
+  "work": "Priest: weighs each offering on his silver scales and repays it with a fairy blessing"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Catkin wandering-tinker thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "Happy under any sky, this catkin tinker stays peaceful in captivity and dreams of long roads.",
+  "personality": "carefree, peaceful, friendly, dreamy",
+  "expression": "a relaxed, faraway smile with soft eyes",
+  "face": "a friendly adult leopard face with sandy-yellow fur and small dark rosettes, a white chin, a broad nose, a strong rounded jaw, clear grey eyes, loose light-brown locks falling behind the rounded ears, two wooden beads threaded in one lock",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms, sandy-yellow fur with small dark rosettes, white furry chest and belly",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-yellow patchwork shirt pieced with faded-coral squares, hanging wide open over his bare chest and round belly, the left sleeve torn away at the shoulder and the right rolled to the elbow, loose dusty-blue trousers with frayed edges at mid-calf, a plain faded-coral cloth belt, bare feet",
+  "palette": [
+   [
+    "washed yellow",
+    "#cdb566"
+   ],
+   [
+    "dusty blue",
+    "#708ba3"
+   ],
+   [
+    "faded coral",
+    "#c07f6c"
+   ]
+  ],
+  "kit": "a long-stemmed white dandelion puff, its glowing seeds ridden by tiny adult fairies on swirling gusts of wind",
+  "variant": "dandelion wind fairies",
+  "disposition": "Serene",
+  "before": "A wandering tinker who mended pots for farmers",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "He wears a single braided cord tied loosely round his left ankle.",
+  "jobPiece": "a long-stemmed dandelion puff",
+  "keepsake": "",
+  "work": "Priest: sends visitors' wishes up past the altar on drifting dandelion seeds"
+ }
+]

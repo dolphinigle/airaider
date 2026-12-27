@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Wolfkin shooting-teacher thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A teasing, confident wolfkin shooting teacher who steadies nervous captives with a hand and a smile.",
+  "personality": "confident, teasing, calm, caring",
+  "expression": "a slow, knowing smile, relaxed half-lowered eyes, one brow raised",
+  "face": "a mature, elegant adult face with olive skin, a soft jaw, high cheekbones, a gently arched nose and full lips; dark chocolate hair in a low twisted knot, loose strands at both sides; chocolate wolf ears; warm hazel-gold eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist, round hips and steady, toned shoulders; olive skin; a plush dark chocolate wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit gown",
+  "clothes": "a cinnamon wool gown in a fine ribbed knit, close-fitted from its high folded neck to the hips, then falling straight to the ankle; long narrow sleeves with ivory darning at both elbows and a slightly unravelled hem; a wide pine-green wool belt tied flat at the waist; an ivory underskirt edge and scuffed brown hide boots",
+  "palette": [
+   [
+    "cinnamon",
+    "#a5623c"
+   ],
+   [
+    "ivory",
+    "#eadfc8"
+   ],
+   [
+    "pine green",
+    "#33513f"
+   ]
+  ],
+  "kit": "a walnut-stocked hunting crossbow with a separate forked iron cocking lever, and a pine-green belt pouch of short bolts",
+  "variant": "lever-drawn hunting crossbow",
+  "disposition": "Unruffled",
+  "before": "A crossbow teacher at a town shooting guild",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a hunting crossbow",
+  "keepsake": "a pine-green ribbon bracelet",
+  "work": "Marksman: teaches nervous newcomers to aim, then wins the final round herself"
+ }
+]

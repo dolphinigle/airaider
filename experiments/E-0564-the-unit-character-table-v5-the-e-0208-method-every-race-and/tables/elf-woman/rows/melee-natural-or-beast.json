@@ -34,7 +34,9 @@
   "kit": "bare hands, no weapon",
   "variant": "snow leopard form",
   "work": "Survival: hunts mountain game for the camp and prepares the pelts",
-  "transform": "a tall, sleek snow-leopard woman with thick white fur marked in smoke-grey rosettes, a pale muzzle, rounded ears, a very long plush tail, curved silver claws and glowing turquoise eyes, her layered white hair kept as a soft mane and the white wrap dress drawn close over her longer, stronger frame"
+  "transform": "a real, big snow leopard with smoke-grey spots and a long thick tail, the silver anklet round one paw",
+  "form": "animal",
+  "animal": "Snow leopard"
  },
  {
   "kind": "merc",
@@ -71,7 +73,9 @@
   "kit": "bare hands, no weapon",
   "variant": "golden lioness form",
   "work": "Animal Handling: feeds and tends the big cats kept at the zoo",
-  "transform": "a powerful, full-figured lioness woman with short golden fur, a cream muzzle, throat and belly, round ears, her tawny hair grown into a great mane, a tufted tail, heavy dark claws, white fangs and burning gold eyes, the hide two-piece stretched tight and the coral hip cloth still hanging behind her"
+  "transform": "a real, big tawny lioness, the coral cloth round its neck",
+  "form": "animal",
+  "animal": "Lioness"
  },
  {
   "kind": "merc",
@@ -108,7 +112,9 @@
   "kit": "bare hands, no weapon",
   "variant": "black wolf form",
   "work": "Tailoring: mends and hems the company's clothes with needle and thread",
-  "transform": "a very tall, broad-shouldered black wolf woman with deep glossy charcoal fur, a thick ruff, a long elegant muzzle, upright ears, a great brushy tail, strong dark claws and bright silver eyes, the loose smock now filled out across her shoulders and ending at the knee, its pale-mist collar lying over the ruff"
+  "transform": "a real, big black wolf, the green felt cap still on its head",
+  "form": "animal",
+  "animal": "Black wolf"
  },
  {
   "kind": "merc",
@@ -145,6 +151,8 @@
   "kit": "a chipped stone knife with a cord-wrapped grip in a hide belt sheath",
   "variant": "tusked boar form",
   "work": "Nature: digs and turns the farm's heavy soil and pulls the root crops",
-  "transform": "a broad, heavily muscled boar woman with coarse dark-brown hide, a short strong snout, two curved ivory tusks, notchless pointed boar ears, a stiff dark-red bristle mane running down her back, thick black claws and fierce brown eyes, the hide top's side lacing pulled wide and the leggings tight over massive thighs"
+  "transform": "a real, big, bristly dark-red boar with curved tusks, the bristle-fur collar round its neck",
+  "form": "animal",
+  "animal": "Boar"
  }
 ]

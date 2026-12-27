@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Slavic shadow-player thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A quick-fingered Slavic theatre player whose playful shadow beasts distract guards from her next plan.",
+  "personality": "clever, playful, watchful, daring",
+  "expression": "a sly, closed-lip smile, one eyebrow raised",
+  "face": "a Slavic face, a grown woman's, with light, even fair skin, high wide cheekbones, a narrow nose and a pointed chin; mischievous grey-green eyes; dark brown hair in a short asymmetrical bob, one long front lock falling past her jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; light, even fair skin on her throat and hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced velvet player's doublet and hose",
+  "clothes": "a faded aubergine velvet player's doublet, hip-long and close to every line, laced down both sides with soot-grey cord, a small standing collar, one tight sleeve in pale orange with a darned elbow, matching aubergine hose worn thin at the knees, and scuffed soft soot-grey ankle-low shoes",
+  "palette": [
+   [
+    "faded aubergine",
+    "#4D3A55"
+   ],
+   [
+    "pale orange",
+    "#D59A62"
+   ],
+   [
+    "soot grey",
+    "#55555A"
+   ]
+  ],
+  "kit": "a small brass hand lamp that casts living shadow animals, a fox, a hare and a crow",
+  "variant": "shadow-animal lamp",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A shadow-theatre player who travelled between towns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron cuff closed round each ankle over the hose, the two cuffs separate, with no chain between them.",
+  "jobPiece": "small brass shadow lamp",
+  "keepsake": "",
+  "work": "Mage: sends shadow animals up the high shelves to fetch spell books"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Nordic star-watcher thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant Nordic star watcher who brings the long polar night with her and explains nothing.",
+  "personality": "distant, silent, exact, calm",
+  "expression": "a still, faraway look, lips closed",
+  "face": "a Nordic face, a mature woman's long oval with moon-pale skin, high smooth cheekbones, a long straight nose and full, unsmiling lips; deep indigo eyes under pale straight brows; silver-white hair in a very long, low ponytail reaching her thighs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; moon-pale skin on her bare shoulders and smooth open back",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-necked gown with an open back and bare shoulders",
+  "clothes": "a faded midnight-blue wool gown with a high neck, a fitted, lined bodice, bare shoulders and a back open to the waist, its straight long skirt frayed at the hem; separate midnight sleeves from upper arm to wrist, stitched with worn pale-silver stars; a thin aurora-green sash and flat midnight cloth shoes",
+  "palette": [
+   [
+    "midnight blue",
+    "#28314F"
+   ],
+   [
+    "aurora green",
+    "#7FB39C"
+   ],
+   [
+    "pale silver",
+    "#C5C9CF"
+   ]
+  ],
+  "kit": "a palm-wide brass star ring, trailing a drifting veil of starless black night",
+  "variant": "polar night veil",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cold",
+  "before": "A star watcher in a tower on the ice",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff on each wrist, the two joined by a long light iron chain, and an iron collar closed over the high neck of her gown, its front smooth and plain all the way round.",
+  "jobPiece": "brass star ring",
+  "keepsake": "",
+  "work": "Mage: darkens the tower's top room so the faintest stars can be charted"
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "Dragonkin master-carver thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "Only the perfect cut matters to this exacting dragonkin master carver, who practises long after the lamps go out.",
+  "personality": "exacting, intense, disciplined, tireless",
+  "expression": "a narrow, fixed, measuring stare",
+  "face": "a sleek, handsome adult dragon face with polished sapphire-blue scales and a silver lower jaw and throat, a long, straight, slim snout, slim faceted silver-grey horns laid straight back, smooth sides to his head, no ears, no head hair, narrow ice-grey eyes",
+  "body": "hunk",
+  "bodyText": "a trim hunk build, firm chest, narrow waist and defined arms, silver-scaled chest and belly, polished sapphire back and limbs, a smooth sapphire tail with a silver blade-shaped tip",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a scuffed aged-cream hide carver's jacket fitted like a second skin, laced with oxblood cord from the waist to the throat, long close sleeves with rubbed oxblood cuffs, faint old sauce stains at the hem, a narrow oxblood belt, close charcoal hose darned at one knee, flat charcoal cloth shoes",
+  "palette": [
+   [
+    "aged cream",
+    "#d9c9a5"
+   ],
+   [
+    "oxblood",
+    "#6b2f2e"
+   ],
+   [
+    "charcoal",
+    "#3f3e42"
+   ]
+  ],
+  "kit": "a matched pair of short, broad butterfly swords with curved hand guards and oxblood cord grips",
+  "variant": "paired butterfly swords",
+  "disposition": "Obsessive",
+  "before": "A master carver at an emperor's banquets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar is tied round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of broad butterfly swords",
+  "keepsake": "",
+  "work": "Gladiator: disarms one challenger after another in clean, exact display bouts"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Dragonkin ice-climber thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "He snaps at any kindness, this proud dragonkin ice climber, then blushes and helps the weaker captives anyway.",
+  "personality": "prickly, proud, brave, secretly kind",
+  "expression": "a cross sideways scowl with a faint blush",
+  "face": "a bold adult dragon face with glassy teal scales and a frost-white lower jaw and throat, a short, broad, strong snout, short sharp white horns swept up and back, short spiky white hair between them, smooth sides to his head, no ears, bright orange eyes",
+  "body": "bara",
+  "bodyText": "a compact, very broad bara build, massive back and climber's forearms, frost-white chest and hard sculpted abs, glassy teal limbs, a strong teal tail tipped with clear ice crystals",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dull-saffron jerkin cut from an old wool blanket, its edges frayed, bound snug to his chest and waist by beige climbing rope crossed over the front and wound twice round the middle, his thick arms bare, narrow granite-grey trousers patched at both knees, beige cloth wraps round his clawed feet",
+  "palette": [
+   [
+    "dull saffron",
+    "#b98a3e"
+   ],
+   [
+    "rope beige",
+    "#c9b48c"
+   ],
+   [
+    "granite grey",
+    "#6c7075"
+   ]
+  ],
+  "kit": "a pair of ice-climbing axes with long toothed steel picks and short ash-wood hafts",
+  "variant": "paired ice axes",
+  "disposition": "Resentful",
+  "before": "A mountain guide who climbed frozen waterfalls",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is knotted round each wrist with a forearm's length of rope between them, and a thick rawhide collar round his neck has a short broken iron chain hanging from it.",
+  "jobPiece": "a pair of ice-climbing axes",
+  "keepsake": "a woven red wristband, worn on the left forearm above the rope",
+  "work": "Gladiator: climbs the wooden siege tower and throws its defenders down into the sand"
+ }
+]

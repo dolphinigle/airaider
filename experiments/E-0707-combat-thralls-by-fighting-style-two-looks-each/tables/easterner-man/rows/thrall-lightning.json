@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Japanese thunder-drummer thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "Loud-hearted and fearless, a Japanese festival drummer stands between the overseers and anyone they bully.",
+  "personality": "fearless, loud, protective, defiant",
+  "expression": "a fierce, challenging glare with bared teeth",
+  "face": "a Japanese face with light tan skin, a strong wedge-shaped jaw, a short bold nose, a wide mouth and firm cheekbones; blazing amber eyes with a sharp upward slant under thick orange brows; flame-orange hair in a tall spiky mane above a scarlet headband; clean-shaven",
+  "body": "bara",
+  "bodyText": "massive bara build, light tan skin, swelling chest, hard sculpted abs, huge drummer's shoulders and arms, thick powerful thighs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed drum straps over a bare chest, festival trousers",
+  "clothes": "two broad frayed faded-scarlet cloth drum straps crossing in an X over his bare chest and joined behind his back, abs and arms bare; close worn-white cotton festival trousers to the ankle with a flat waistband, a faded storm-blue zigzag dyed down each outer leg; storm-blue cloth wraps on both forearms; split-toed cloth shoes",
+  "palette": [
+   [
+    "faded scarlet",
+    "#b5443a"
+   ],
+   [
+    "worn white",
+    "#e0d8c6"
+   ],
+   [
+    "storm blue",
+    "#3f5578"
+   ]
+  ],
+  "kit": "lightning magic: two thick wooden drumsticks crackling with golden lightning that strike out thunder",
+  "variant": "thunder, festival drumsticks",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A lead drummer at summer festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy dark iron chain loops round each shoulder and through each armpit, crossing at an iron ring between his shoulder blades, and a separate rough iron cuff bites into each wrist over the cloth wraps.",
+  "jobPiece": "two thick wooden drumsticks",
+  "keepsake": "a faded scarlet twisted headband",
+  "work": "Mage: drums thunder into copper rods to charge them with lightning",
+  "lowerGarment": "close worn-white cotton festival trousers to the ankle"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Korean cotton-grower thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle, easily startled Korean cotton grower who apologises for his sparks and tries to be brave.",
+  "personality": "gentle, timid, polite, kind",
+  "expression": "wide, worried eyes and a small, brave smile",
+  "face": "a Korean face, clearly a grown man's, with fair skin, a long slim jaw, a neat straight nose, soft lips and wide pale-yellow eyes under anxious straight brows; fluffy lemon-white hair standing up with static, clean-shaven",
+  "body": "lean",
+  "bodyText": "lean build, fair skin, flat firm chest, a narrow waist, wiry field worker's forearms and long legs",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose undyed rough cotton smock hanging to the knees, with a wide flat neckline and roomy elbow-length sleeves, two big pale-yellow patches at the chest and hem, its lower edge frayed, over wide earth-brown cotton trousers rolled to mid-shin, bare feet",
+  "palette": [
+   [
+    "undyed cotton",
+    "#d6ccb2"
+   ],
+   [
+    "pale yellow",
+    "#d9c878"
+   ],
+   [
+    "earth brown",
+    "#6a5644"
+   ]
+  ],
+  "kit": "lightning magic: small pale-yellow static sparks jumping between his open palms",
+  "variant": "static, bare palms",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Fearful",
+  "before": "A cotton grower from a quiet valley",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough cord is tied round his left wrist, with nothing hanging from it.",
+  "jobPiece": "static sparks between his palms",
+  "keepsake": "",
+  "work": "Mage: charges glass storm jars with small, careful sparks from his fingertips"
+ }
+]

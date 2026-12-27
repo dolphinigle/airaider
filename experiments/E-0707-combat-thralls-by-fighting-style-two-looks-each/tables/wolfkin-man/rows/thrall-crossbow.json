@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Wolfkin crossbow-maker thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud wolfkin crossbow maker who trusts his own work and looks after it with care.",
+  "personality": "proud, careful, hardworking, honest",
+  "expression": "a small, satisfied smile with steady eyes",
+  "face": "a handsome adult German shepherd's face with sable fur, tan and black mixed, a black muzzle and tan cheeks, warm hazel-brown eyes under dark brows, tall upright black-edged ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "solid bara furry build, sable fur with a black back and tan furry chest, huge pecs, sculpted abs, thick forearms, strong hands",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "bib-fronted work breeches over a clinging knitted undershirt",
+  "clothes": "snug walnut-brown wool work breeches with a high square bib that covers his abs and lower chest, held up by two broad shoulder straps with wooden buttons, dull-blue patches on both knees, over a close-knitted faded-mustard undershirt that clings to his big chest and arms, its long cuffs unravelling; sturdy brown hide ankle boots",
+  "palette": [
+   [
+    "faded mustard",
+    "#B8923C"
+   ],
+   [
+    "walnut",
+    "#5A4232"
+   ],
+   [
+    "dull blue",
+    "#6A7F99"
+   ]
+  ],
+  "kit": "a hand-made crossbow with two strings and an oiled walnut stock, and a case of short bolts strapped to his right thigh",
+  "variant": "double-strung crossbow",
+  "disposition": "Earnest worker",
+  "before": "A crossbow maker with a village workshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One broad, dark iron cuff is locked round his left wrist over the knitted sleeve, with no chain on it.",
+  "jobPiece": "double-strung crossbow",
+  "keepsake": "",
+  "mark": "",
+  "work": "Marksman: knocks down rows of wooden shields with pairs of bolts"
+ }
+]

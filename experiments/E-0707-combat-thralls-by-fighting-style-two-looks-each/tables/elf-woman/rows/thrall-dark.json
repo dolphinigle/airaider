@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Elf shadow duellist thrall",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive elf shadow duellist who resents her captivity and must beat every opponent.",
+  "personality": "competitive, proud, resentful, disciplined",
+  "expression": "a hard, challenging stare with a tight, scornful half-smile",
+  "face": "a keen, angular adult elf face with fair skin, pointed ears, steep cheekbones, a narrow pointed chin, sharp straight nose and thin mauve lips; narrow violet-blue eyes under low, slanting black brows; indigo-sheened black hair in a high, spiky tail, a sharp-cut lock at each side",
+  "body": "slender",
+  "bodyText": "a tall, lean figure with long legs, a narrow waist, a modest bust and light, wiry muscle; smooth fair skin at the face, hands and upper thighs",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet duelling leotard with stockings and a rear half-skirt",
+  "clothes": "a faded midnight-blue velvet duelling leotard, high-necked, cut high at the hips, with long tight sleeves pointed over the hands, rubbed bare at the elbows; a dusty-mauve half-skirt falling only behind, hip to calf, with worn dull-silver star embroidery; opaque dusty-mauve stockings to the upper thigh, darned at one knee, bare thigh above; midnight ankle boots",
+  "palette": [
+   [
+    "faded midnight",
+    "#39405c"
+   ],
+   [
+    "dull silver",
+    "#9b9da3"
+   ],
+   [
+    "dusty mauve",
+    "#8a7088"
+   ]
+  ],
+  "kit": "a fist-sized floating orb of deep night-blue darkness speckled with fine silver stars, thin ribbons of shadow trailing from it",
+  "variant": "star-speckled night orb",
+  "disposition": "Resentful",
+  "before": "A shadow duellist in the royal mage tournaments",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a star-speckled night orb",
+  "keepsake": "",
+  "work": "Mage: seals cursed relics in shadow, racing to finish before the other mages"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Dragonkin hospice-sister thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "Peace follows this forgiving dragonkin hospice sister, whose soft crimson light folds round friend and foe.",
+  "personality": "forgiving, serene, gentle, selfless",
+  "expression": "a soft, peaceful smile with lowered lids",
+  "face": "a gentle, long oval adult face with warm fair skin, smooth high cheekbones, a slender nose and soft rose lips; peaceful brown-gold eyes with slit pupils; long, gently wavy auburn hair half covered by a loose shawl; slim rose-ivory horns curving back",
+  "body": "slender",
+  "bodyText": "warm fair skin, a tall, graceful build with a narrow waist and long limbs; a long dark-red dragon tail covered in scales, heavy at the base, with a cream fur tuft",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a floor-length pale-oatmeal sackcloth robe with wide, frayed sleeves, worn open down the front over a closed dull-madder wrap dress with a soft, low crossed neckline, bound at the waist by a twisted warm-grey cloth belt; a loose, patched warm-grey shawl over her hair and shoulders, bare feet",
+  "palette": [
+   [
+    "pale oatmeal",
+    "#cdbfa3"
+   ],
+   [
+    "dull madder",
+    "#934440"
+   ],
+   [
+    "warm grey",
+    "#857c74"
+   ]
+  ],
+  "kit": "a long, flowing veil of soft crimson light rising from her open palm",
+  "variant": "crimson light veil",
+  "disposition": "Serene",
+  "before": "A hospice sister who comforted the dying",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a veil of crimson light over one palm",
+  "keepsake": "",
+  "work": "Mage: weaves crimson light into soothing charms for the sick and sleepless"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Dragonkin gingerbread-seller thrall",
+  "archetypeFamily": "airhead",
+  "twist": "Trusting and easily delighted, this dragonkin gingerbread seller sends out glowing hearts and waves at everyone.",
+  "personality": "trusting, cheerful, scatterbrained, affectionate",
+  "expression": "a bright, open-mouthed smile with sparkling eyes",
+  "face": "a pretty, round-cheeked adult face with rosy tan skin, a soft rounded nose, a defined chin and wide glossy lips; big caramel eyes with slit pupils and long lashes; long, loose bubblegum-pink curls behind an icing-white cloth headband; small glossy cherry horns",
+  "body": "voluptuous",
+  "bodyText": "rosy tan skin, a very full bust, a soft waist, wide hips and soft strong thighs; a very thick cherry-red dragon tail covered in smooth scales",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-legged leotard with low back and cut-out sides",
+  "clothes": "a faded-cherry gingham leotard with a firm lining, a sweetheart neckline and small puffed cap sleeves, its low back and cut-out sides edged in icing-white scallops, some of them coming unpicked, a row of ginger-brown cloth buttons down the front and a high-cut leg; bare legs and scuffed low ginger-brown shoes with white bows",
+  "palette": [
+   [
+    "faded cherry",
+    "#ba5359"
+   ],
+   [
+    "ginger brown",
+    "#92613c"
+   ],
+   [
+    "icing white",
+    "#e2d8c8"
+   ]
+  ],
+  "kit": "a cluster of plump, glowing hearts of crimson light floating above her open palm",
+  "variant": "crimson light hearts",
+  "disposition": "Cheerful survivor",
+  "before": "A gingerbread seller at winter fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin red-brown cord is knotted round her bare left ankle.",
+  "jobPiece": "floating hearts of crimson light",
+  "keepsake": "",
+  "work": "Mage: fills small glass charms with warm, glowing hearts of crimson light"
+ }
+]

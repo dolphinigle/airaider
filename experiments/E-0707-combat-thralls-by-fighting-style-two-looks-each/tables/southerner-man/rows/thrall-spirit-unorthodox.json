@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-1",
+  "name": "Indian haunted-puppet puppeteer thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, calm Indian puppeteer who smiles quietly and lets his haunted puppets do the fighting.",
+  "personality": "gentle, calm, patient, obedient, soft-spoken",
+  "expression": "a small, quiet smile with warm eyes",
+  "face": "an Indian face, deep brown skin, thick black hair in one heavy braid down his back, warm steady dark eyes under full soft brows, a broad straight nose, full lips, smooth rounded cheekbones, a clean-shaven wide jaw",
+  "body": "bara",
+  "bodyText": "gigantic sculpted bara build, deep brown skin, mountainous shoulders, bare thick arms, broad heavy chest over firm abs, large careful hands",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless hip-length tunic pieced from broad scraps of faded teal and crimson puppet-stage curtain, stitched snug across his chest and waist with thick brown thread, a strip of worn gold fringe left along one shoulder, narrow wood-brown cotton trousers frayed off above the ankle, bare arms and feet",
+  "palette": [
+   [
+    "curtain teal",
+    "#3a7d80"
+   ],
+   [
+    "faded crimson",
+    "#a63c4a"
+   ],
+   [
+    "wood brown",
+    "#7b5a3c"
+   ]
+  ],
+  "kit": "three hand-sized painted wooden string puppets with softly glowing teal eyes, and their crossed wooden control bar",
+  "variant": "haunted string puppets",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A travelling puppeteer who performed at village fairs",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron ankle irons, one closed round each bare ankle, no chain between them.",
+  "jobPiece": "haunted string puppets",
+  "keepsake": "a painted wooden puppet hand on a cord round his neck",
+  "work": "Priest: hangs small blessed puppets by the altar to guard sleeping families"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Tribal bone-flute maker thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Tribal instrument maker who polishes his flutes daily and gives the ancestors their finest voice.",
+  "personality": "proud, diligent, thoughtful, precise, respectful",
+  "expression": "a focused look with a faint, proud smile",
+  "face": "a Tribal face, rich brown skin, short black twists tipped with orange ochre, thoughtful brown eyes, neat angled brows, high wide cheekbones, a broad soft nose, full lips, a trimmed black goatee on a firm chin",
+  "body": "hunk",
+  "bodyText": "well-knit hunk build, rich brown skin, the inner lines of a square chest showing at the torn neck, strong rounded bare shoulders, sinewy forearms and deft long-fingered hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless pullover of shaggy cream goat hair, closed down the front below a neckline torn ragged to the breastbone, long uneven tufts fringing its hem at the hips, a leaf-brown cotton patch sewn over one side, straight leaf-brown cotton trousers cut off ragged below the knee, bare arms, bare shins and feet",
+  "palette": [
+   [
+    "goat-hair cream",
+    "#d5c6a4"
+   ],
+   [
+    "leaf brown",
+    "#7f5f39"
+   ],
+   [
+    "spirit green",
+    "#7fc2a0"
+   ]
+  ],
+  "kit": "a long polished bone flute carved with small leaf patterns, pale green ancestor ghosts drifting from its end",
+  "variant": "ancestor bone flute",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "An instrument maker who carved flutes for burials",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single thin hide cord knotted snugly round his left wrist.",
+  "jobPiece": "carved bone flute",
+  "keepsake": "a small bone carving tool on a cord round his neck",
+  "work": "Priest: plays the ancestors' farewell song for grieving families on his flute"
+ }
+]

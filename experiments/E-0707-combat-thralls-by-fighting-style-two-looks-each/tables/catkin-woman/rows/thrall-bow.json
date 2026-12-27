@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Catkin archery-champion thrall",
+  "archetypeFamily": "rival",
+  "twist": "A bitter catkin archery champion who begrudges her captors every victory and still refuses to lose.",
+  "personality": "competitive, bitter, proud, determined",
+  "expression": "a hard sidelong glare with tight lips and one brow raised",
+  "face": "an adult woman's face with fair skin, a long firm jaw, a slim straight nose, high cheekbones and thin arched brows; fierce green eyes with slit pupils; dark red hair in a sharp chin-length bob; upright dark red cat ears with black tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm archer's shoulders; fair skin on her neck and hands; a sleek dark red tail with a black tip",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "quilted doublet and close hose",
+  "clothes": "a faded emerald tournament doublet quilted in narrow upright channels, high-collared, long-sleeved and laced tight down both sides, ending at the hip over matching emerald hose fitted close to the leg and darned at one knee, a scuffed ivory arm guard on the left forearm, dark red lacing and worn dark red ankle boots",
+  "palette": [
+   [
+    "faded emerald",
+    "#2f7a5a"
+   ],
+   [
+    "ivory",
+    "#e6dcc3"
+   ],
+   [
+    "dark red",
+    "#7c2430"
+   ]
+  ],
+  "kit": "a tall maple target bow with a dark red cord grip, and a slim hip quiver of ivory-fletched arrows",
+  "variant": "tall target bow",
+  "disposition": "Resentful",
+  "before": "A county archery champion with one great rival",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A hinged dark iron collar sits close round her neck, its front smooth and plain all the way round, and a rough iron cuff on each wrist is joined to the other by a long hanging chain.",
+  "jobPiece": "tall maple target bow",
+  "keepsake": "a tarnished silver arrow pin on her collar",
+  "work": "Marksman: splits the leading rival's arrow in the centre of the target"
+ }
+]

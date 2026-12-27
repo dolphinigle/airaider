@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Desert tent-dancer thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvet-voiced Desert tent dancer whose slow smile makes rivals forget the blade on her silk cord.",
+  "personality": "alluring, composed, clever, dangerous",
+  "expression": "slow knowing smile, eyes half-lidded",
+  "face": "a Desert face, fair skin with a warm golden tint, a slim high-bridged nose, sculpted cheekbones, long golden eyes lined in kohl, tapered dark brows, full wine-red lips, deep burgundy long waves swept over one eye",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft narrow waist, wide hips and soft strong thighs, fair warm-tinted skin at the waist and leg",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a gown with side cutouts and a slit",
+  "clothes": "faded night-blue silk column gown to the ankle, lined bodice with a low square neckline and broad shoulder straps, an oval cutout at each side of the waist, long full sheer smoke-grey sleeves gathered at the wrist, one snagged, dull bronze disc girdle, one slit to mid-thigh with a frayed edge, bare feet",
+  "palette": [
+   [
+    "faded night blue",
+    "#3f4b73"
+   ],
+   [
+    "dull bronze",
+    "#94703f"
+   ],
+   [
+    "smoke grey",
+    "#8a8488"
+   ]
+  ],
+  "kit": "a long smoke-grey silk cord tipped with a small, sharp bronze crescent blade",
+  "variant": "crescent blade on a cord",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A dancer who entertained rival warlords in their tents",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes on each wrist, joined by a short chain, and a thin hammered iron ring collar circles her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a silk cord with a crescent blade",
+  "keepsake": "",
+  "work": "Gladiator: snares sword arms with her silk cord in slow, dancing duels"
+ }
+]

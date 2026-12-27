@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Orc glacier-guide thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Cool and quiet, an orc glacier guide says little and watches over people from a distance.",
+  "personality": "calm, reserved, watchful, quietly caring",
+  "expression": "a cool, level look with a closed, unsmiling mouth",
+  "face": "a lean, handsome adult orc face with cool slate-blue-green skin, a long straight nose, flat cheekbones, level white brows and a clean-shaven narrow jaw; short, neat ivory tusks; straight white chin-length hair tucked behind one pointed ear; ice-blue eyes",
+  "body": "hunk",
+  "bodyText": "athletic climber's build with a firm chest, strong shoulders and forearms, a trim waist and long legs, cool slate-blue-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "ribbed high-necked pullover and tight trousers",
+  "clothes": "a close glacier-blue ribbed wool pullover with a high folded neck, stretched over his chest and arms and ending at the hip, snow-white darning at both elbows, long sleeves pushed up to mid-forearm, tight slate wool trousers rubbed pale at the knees, sturdy slate hide boots bound with snow-white cord",
+  "palette": [
+   [
+    "glacier blue",
+    "#9db9c6"
+   ],
+   [
+    "slate",
+    "#4b5663"
+   ],
+   [
+    "snow white",
+    "#e6e8e6"
+   ]
+  ],
+  "kit": "a long-handled mountain ice pick rimed with frost, raising sharp frozen spikes from the ground",
+  "variant": "frost-rimed ice pick",
+  "disposition": "Cold",
+  "before": "A glacier guide who led travellers over mountain ice",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A riveted iron collar sits round his neck over the pullover's high neck with a short chain hanging from its front, and a rough iron cuff grips each bare wrist.",
+  "jobPiece": "frost-rimed ice pick",
+  "keepsake": "",
+  "work": "Mage: freezes clear ice blocks to keep the tower's rare potions cold"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Dragonkin fort-gunner thrall",
+  "archetypeFamily": "genki",
+  "twist": "Bright and loud, this dragonkin fort gunner takes pride in hard drill and always asks for more.",
+  "personality": "loud, tireless, hardy, cheerful",
+  "expression": "a huge, eager grin with bright, wide-open eyes",
+  "face": "a bold, square-jawed adult face with sunburnt fair skin, a reddened broad nose, thick orange brows and a wide mouth with one small fang; flame-orange hair in a short, spiky ponytail; stout, smooth charcoal horns with orange tips; bright yellow eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, toned arms and strong thighs; sunburnt fair skin, a heavy charcoal dragon tail covered in scales, its tip softly burning orange",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "backless gunner's bib top with split skirt",
+  "clothes": "a faded signal-red canvas bib top with a high buff-edged neck, firm across the bust and buckled behind over a fully bare back, its lower edge singed above the bare midriff; a short powder-charcoal skirt split at both sides over close charcoal shorts, bare thighs, tall buff canvas gaiters with one patched knee, and scuffed black boots",
+  "palette": [
+   [
+    "faded signal red",
+    "#a84a3a"
+   ],
+   [
+    "powder charcoal",
+    "#3b3a3c"
+   ],
+   [
+    "buff",
+    "#c3a777"
+   ]
+  ],
+  "kit": "a heavy flintlock volley gun with seven clustered steel barrels and a thick walnut stock, and a buff canvas shot bag",
+  "variant": "seven-barrelled volley gun",
+  "disposition": "Masochistic",
+  "before": "A gunner who fired salutes from a harbour fort",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A heavy, rough iron cuff on each wrist is joined to the other by a dark iron chain, and a broad riveted iron collar sits at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "her seven-barrelled volley gun",
+  "keepsake": "",
+  "wings": "",
+  "work": "Marksman: fires all seven barrels at a line of clay jars and cheers the smoke"
+ }
+]

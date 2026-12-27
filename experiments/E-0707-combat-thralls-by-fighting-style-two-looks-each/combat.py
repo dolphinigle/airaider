@@ -4,6 +4,7 @@
   python3 combat.py review TABLE            -> the side by side read of the draft (Opus medium) -> tune.json, those lines made new
   python3 combat.py write TABLE             -> tables/TABLE/rows/thrall-<style>.json, five or six looks a call (Opus medium)
   python3 combat.py outfits TABLE           -> the side by side read of the written outfits -> mend.json, new ones for repeats
+  python3 combat.py trim TABLE              -> rows longer than the old ones said in fewer words
   python3 combat.py redo TABLE              -> redo-notes.json {id: why}: those looks made new as other people
   python3 combat.py mend TABLE              -> mend.json {id: note}: new outfits for the same people
   python3 combat.py check [TABLE]           -> counts of a table against the guide, the thralls as a whole
@@ -47,9 +48,9 @@ def cols():
     c = U.cols('thrall'); a = 'bold mark, "<kind>: a few words", or -'; assert c.endswith(a); b = c.index(' | job piece in hand'); return c[:b] + ' | the weapon, tool of magic, spirit or animal, a few words | ' + a + ' | before: ' + ('her' if GEN == 'woman' else 'his') + ' old life in 4 to 10 plain words, opening with A or An ("A coal miner who led a strike")'
 def parse(txt, want):
     out = {}
-    for l in txt.splitlines():
+    for l in txt.replace('\\|', '|').splitlines():
         c = [x.strip() for x in l.strip().strip('|').split('|')]
-        if len(c) == len(C1) and c[0] in want: out[c[0]] = dict(zip(C1, c))
+        if len(c) == len(C1) and c[0] in want: c[-1] = re.sub(r'^before:\s*', '', c[-1]); out[c[0]] = dict(zip(C1, c))
     return out
 def drafts(t=None):
     f = f'{ME}/tables/{t or T}/draft.txt'; return parse(open(f).read(), set(open(f).read().split()) | {l.split(' | ')[0] for l in open(f)}) if os.path.exists(f) else {}
@@ -150,20 +151,21 @@ def scene(new_ids, d=None):
             + '\n\nTHE EMPTY PLACES, style by style; under a style stand the thralls who fight that way in the other tables, whom players meet beside these (be nobody\'s twin: another idea, weapon and outfit):\n' + U.RAW('\n'.join(sl)))
 RULES = ('WHAT A COMBAT THRALL IS: a captive who fights for the crowd in the arena. The style shows in the weapon or the power. "before" is the old life, a plain, believable one that explains how this person came to fight or cast this way, or simply who he was: soldiers and pit fighters, but as often a farmer, a sailor, a court mage, a hunter, a shrine keeper, a thief, a nobleman, a wandering entertainer. No old life comes back in the table. '
          'Two thralls of one style are two different people: another archetype family, disposition, body, clothes, restraint weight and weapon variant, and none of the mercenaries of that style either. Each race has its own take on a style: its own garment, weapon and spirit. '
-         'The words are plain, warm and simple, never clever or cheesy: no invented incident, quirky habit, odd detail or joke. Everyone is a grown, attractive adult, safe for work, and nobody is called young, younger or little. No gags or hoods over a face, no children and no young animals in any word.')
+         'The words are plain, warm and simple, never clever or cheesy: no invented incident, quirky habit, odd detail or joke. Everyone is a grown, attractive adult, safe for work, and nobody is called young, younger or little. Nobody changes shape into an animal (another table has those). No gags or hoods over a face, no children and no young animals in any word.')
 def draft(only=()):
     d = drafts(); want = [i for i in ID if i not in d and (not only or i in only)]
     if not want: return
     n = len(want); left = len(ID) - len(d)
     msg = (f'A TABLE WITH EMPTY PLACES: {RW} {"men" if GEN == "man" else "women"}, combat thralls. {n} new looks are to be made.\n\n' + scene(want, d) + f'\n\nTHE DISTRIBUTION for the {left} new looks this table still needs' + (f' (you make {n} of them now)' if n < left else '') + ': a guide, come close, not exact. With them all the thralls of the table end near the approved mix.\n\n' + guide(left)
-           + '\n\n' + RULES + '\n\nThis is the draft: one short line per look. Think of the person first: who is this, why would a player love to have him, and what would he really wear and carry? Then give him a build, face, hair, outfit and manner that nobody else in the lists has. Use the whole range of colours, garments and hairstyles; rags of one cut are still different garments (a smock, a wrapped blanket, a sleeveless tunic, a sackcloth robe, a loincloth). '
+           + '\n\n' + RULES + '\n\nThis is the draft: one short line per look. Think of the person first: who is this, why would a player love to have him, and what would he really wear and carry? Then give him a build, face, hair, outfit and manner that nobody else in the lists has. The sentence says who somebody is, as one would of a friend: his nature or how he takes this life first, with the weapon, the arena or the old trade only where it belongs, and its shape changes from line to line (at most one in eight is "who fights with ...", few end on "every" or "never"). Use the whole range of colours, garments and hairstyles; rags of one cut are still different garments (a smock, a wrapped blanket, a sleeveless tunic, a sackcloth robe, a loincloth). '
            'Plan it, read the lines against each other, against both lists and against the counts, fix what is off, then write the final lines and nothing after them.\n\n'
            f'One line per look, in the order of the places, {len(C1)} fields split by " | ", no header, no table rules, no bold:\n{cols()}')
     def go(m, all_=True):
-        txt, tok = ask(U.system('thrall'), m, effort='medium'); open(f'{ME}/raw/draft-{T}.txt', 'w').write(txt); c = parse(txt, set(want)); miss = [i for i in want if i not in c]; print(len(c), 'of', n, tok, 'tokens out', flush=True); assert c and not (all_ and miss), miss; return c
+        txt, tok = ask(U.system('thrall'), m, effort='medium'); c = parse(txt, set(want)); open(f'{ME}/raw/draft-{T}{"" if c else "-unread"}.txt', 'w').write(txt); miss = [i for i in want if i not in c]; print(len(c), 'of', n, tok, 'tokens out', flush=True); assert c and not (all_ and miss), (miss[:4], txt[-400:]); return c
     c = U.tries(lambda: go(msg), 'draft ' + T)
+    mine = lambda L: [b for b in L if any(re.search(re.escape(i) + r'\b', b) for i in want) or not re.search(r'thrall-[a-z-]+-\d', b)]
     for r in range(2):
-        bad = report(d | c); print(len(bad), 'to fix:', *bad, sep='\n  ', flush=True)
+        keep(d | c); bad = mine(report(d | c)); print(len(bad), 'to fix:', *bad, sep='\n  ', flush=True)
         if not bad: break
         c.update(U.tries(lambda: go(msg + '\n\nTHE LINES YOU WROTE:\n' + '\n'.join(LINE(c[i]) for i in want) + '\n\nTHE COUNT CHECK FOUND (only your new lines can change):\n' + '\n'.join('- ' + b for b in bad) + '\n\nFix these, changing as few lines as you can and keeping every person a real person, never a swapped label: a new family means a new person. Reply with only the changed lines, whole, in the same form.', False), 'fix ' + T))
     print('left:', *report(d | c), sep='\n  ', flush=True); keep(d | c)
@@ -197,6 +199,7 @@ def norm(x):
     for f in ('heritage', 'dress'):
         if x.get(f): x[f] = x[f].split(': ')[-1].lower().replace('catkin', 'catfolk')
     x['mark'] = '' if x.get('mark') in (None, '-') else re.sub(r'^(fang|ear):', 'fang or ear:', x['mark']); x['keepsake'] = '' if x.get('keepsake') in (None, '-') else x['keepsake']; return x
+LONG = {'clothes': 60, 'face': 50, 'kit': 22, 'bodyText': 34, 'restraint': 46}  # the longest a row should be; the rows of E-0564 average 49, 43, 15, 23 and 23 words
 def bads(x, l):
     """a written row against its draft line and the rules words can show"""
     e = []; t = ' '.join(str(x.get(k, '')) for k in ('name', 'twist', 'personality', 'expression', 'face', 'bodyText', 'clothes', 'kit', 'variant', 'mark', 'restraint', 'before', 'jobPiece', 'keepsake', 'work')); k = kindof(l)
@@ -204,6 +207,8 @@ def bads(x, l):
     if x['clothesKind'] + ', ' + (x['ragsCut'] if x['clothesKind'] == 'rags' else x['clothingFamily']) != k: e.append(f'clothes kind {x["clothesKind"]} {x["ragsCut"]} {x["clothingFamily"]}, the draft says {k}')
     if x['clothesKind'] == 'rags' and x['clothingFamily'] or x['clothesKind'] == 'worn-out' and x['ragsCut']: e.append('rags have only ragsCut, worn-out clothes only clothingFamily')
     if (m := re.search(BADW, t, re.I)): e.append(f'the word "{m.group(0)}"')
+    e += [f'"{f}" has {k} words, over-specified: {lim} at most; drop the smallest details' for f, lim in LONG.items() if (k := len(x[f].split())) > lim]
+    if re.search(r'shape-?shift|transforms?\b|beast form|turns into a', t, re.I): e.append('shapeshifting: that is the Beast form style, which nobody here has')
     if re.search(r'\bleather', x['restraint'], re.I): e.append('"leather" in the restraint; write rawhide or rough hide')
     if not x['name'].endswith('thrall'): e.append('the name ends in "thrall"')
     if GEN == 'man' and x.get('bulge') == 'large' and (not x.get('lowerGarment') or x['clothes'].count(x['lowerGarment']) != 1): e.append('"lowerGarment" does not stand word for word once in "clothes"')
@@ -221,6 +226,19 @@ def bads(x, l):
         if re.search(r'\bmuzzle|\bfurry|fur all over|snout', x['face'] + x['bodyText']): e.append('she is human-skinned: no muzzle, no fur')
     if RACE == 'elf' and not re.search(r'\bears?\b|eared', x['face']): e.append('pointed ears missing in the face')
     return e
+def trim():
+    """rows written longer than the ones that exist: the same person and outfit in fewer words (one Opus medium call)"""
+    R = new(T); by = {x['id']: x for x in R}; d = drafts(); L = {i: [f for f, lim in LONG.items() if len(x[f].split()) > lim] for i, x in by.items()}; L = {i: f for i, f in L.items() if f}; B = [list(L)[i:i + 12] for i in range(0, len(L), 12)]; print(len(L), 'rows to shorten')
+    def one(b):
+        msg = ('Finished character rows whose lines grew too long. Say the same in fewer words: keep the person, every garment, every main colour of the palette, the cut and what shows; drop the small things (which seam, which button, how a hem is frayed), at most two or three signs of wear in all. "clothes" 35 to 55 words, "face" 30 to 45, "kit" 8 to 18, "bodyText" 15 to 25, "restraint" at most 40. A mark, the hair and the eyes stay in "face". "lowerGarment" stays word for word inside "clothes".\n\n'
+               + '\n'.join(json.dumps({k: by[i][k] for k in ('id', 'name', 'mark', 'palette', 'keepsake', 'lowerGarment', *L[i]) if by[i].get(k)}, ensure_ascii=False) for i in b) + '\n\nReply with one JSON object per row, each on ONE line: {"id", and ' + 'the long fields you were given (face, clothes, kit, bodyText, restraint), each whole}.')
+        def go():
+            r = P.lastjson(ask('You shorten rows of a character table for a fantasy mercenary game. Everyone is a grown adult. Plain, concrete words.', msg, effort='medium')[0], len(b)); assert {x['id'] for x in r} == set(b)
+            for x in r: assert set(x) - {'id'} <= set(LONG), x; e = bads(by[x['id']] | x, d[x['id']]); assert not e, (x['id'], e)
+            return r
+        return U.tries(go, f'trim {len(b)}')
+    with cf.ThreadPoolExecutor(3) as ex: [by[x['id']].update(x) for r in ex.map(one, B) for x in r]
+    save(R)
 def example(s):
     c = CLASSOF[s]; L = [x for x in old_combat(T) if x['group'] == 'thrall-' + c]; L.sort(key=lambda x: (x.get('bulge') != 'large', x['clothesKind'] != 'worn-out')); a = L[0]; b = next(x for x in L if x['clothesKind'] != a['clothesKind']); return [{k: v for k, v in x.items() if k not in ('kind', 'group', 'job', 'work')} for x in (a, b)]
 def write(only=None):
@@ -236,8 +254,8 @@ def write(only=None):
                + f'\n\nYOUR JOB: write out these {len(me)} looks in full:\n' + '\n'.join(f'{LINE(d[i])}\n  style: {NAME[ST[i]]}, {CLASSOF[ST[i]]}: {HOW[ST[i]]}' for i in me)
                + '\n\nKeep each person, archetype family, disposition, body, bulge, clothes kind (rags cut or clothing family), restraint weight, weapon, old life and scheme of the draft. Make each one a real, attractive person a player would want. First sketch each look in a few words and read them against each other: clearly different people, faces, silhouettes and outfits, none close to another look above. '
                'Then write one JSON object per look, each on ONE line, with these fields, in the manner of these two finished rows of the table (their form, length and plain voice, never their content):\n' + U.RAW('\n'.join(json.dumps(x, ensure_ascii=False) for x in example(styles[0])))
-               + '\n\n"id". "name": the race or heritage word, who he was or what he fights with in two or three plain words, then "thrall". "twist" is the draft\'s plain sentence, "before" its old life in 4 to 10 plain words. "personality": three to five plain traits. "expression": a few words. "face", "bodyText": as drawn. "mark": the draft\'s bold mark as "<kind>: a few words", or "" (a mark also stands in "face" or "bodyText"). '
-               '"clothes": one line, concrete garments with their colours, fit and what shows; restraints never stand in it. "clothesKind" is "rags" (then "ragsCut", and clothingFamily and clothingSubtype "") or "worn-out" (then "clothingFamily" exactly as in the draft and "clothingSubtype", and ragsCut ""). "restraint": one sentence or "none", with no word "leather". "kit": one line, what is carried, with a spirit or animal; "variant": two or three words; "jobPiece": the same thing in a few words. '
+               + '\n\n"id". "name": the race or heritage word, who he was or what he fights with in two or three plain words, then "thrall". "twist" is the draft\'s plain sentence, "before" its old life in 4 to 10 plain words. "personality": three to five plain traits. "expression": a few words. "face" (30 to 45 words), "bodyText" (15 to 25 words): as drawn. "mark": the draft\'s bold mark as "<kind>: a few words", or "" (a mark also stands in "face" or "bodyText"). '
+               '"clothes": one line of 35 to 55 words, concrete garments with their colours, fit and what shows, two or three telling signs of wear and no more; restraints never stand in it. "clothesKind" is "rags" (then "ragsCut", and clothingFamily and clothingSubtype "") or "worn-out" (then "clothingFamily" exactly as in the draft and "clothingSubtype", and ragsCut ""). "restraint": one sentence or "none", with no word "leather". "kit": 8 to 18 words, what is carried, with a spirit or animal; "variant": two or three words; "jobPiece": the same thing in a few words. '
                '"keepsake" may be "". "work": ' + '; '.join(f'for {c} "{WORK[c].split(":")[0]}: ..."' for c in dict.fromkeys(CLASSOF[ST[i]] for i in me)) + f', the job ({"; ".join(WORK[c].split(": ")[1] for c in dict.fromkeys(CLASSOF[ST[i]] for i in me))}) in 6 to 14 plain words, opening with a verb in the form "throws", "blesses", "lights", done in his own way, each another action. '
                + ('"bulge": "none" or "large"; "lowerGarment" only with a large bulge: the lower garment\'s words exactly as they stand in "clothes". ' if GEN == 'man' else '') + ('"heritage", "skin", "dress"' + (', "bodyHair": "standard", "light" or "none"' if T == 'northerner-man' else '') + ' as section 3 says. ' if HUM else '') + 'No pose, no place, no scenery outside "work".')
         need_ = {k for k in example(styles[0])[0] if k not in ('lowerGarment', 'bodyHair', 'wings', 'tail')} | {'work'} | ({'bodyHair'} if T == 'northerner-man' else set())
@@ -274,15 +292,21 @@ def outfits():
 def mend():
     N = json.load(open(D + '/mend.json')); R = new(T); by = {x['id']: x for x in R}; N = {i: v for i, v in N.items() if i in by}; F = ('clothes', 'clothingSubtype', 'lowerGarment', 'palette', 'bodyText', 'kit', 'restraint', 'keepsake')
     if not N: return
-    msg = ('EVERY THRALL OUTFIT OF THE TABLE:\n' + '\n'.join(f'{x["id"]} | {x["body"]} | {x.get("ragsCut") or x["clothingFamily"]} | {x["clothes"]}' for x in OLD + R if x['kind'] == 'thrall') + '\n\nTHESE OUTFITS REPEAT ANOTHER. Give each person a new one that suits who he is: another main garment in another cut, a silhouette and accent nobody else in the table has. '
-           'Keep the person, body, bulge, clothes kind, rags cut or clothing family, and the colour scheme. Read "bodyText", "kit", "restraint" and "keepsake" again after it and change them only where their words no longer fit the new clothes (a part now covered is not called bare, a belt that is gone holds nothing). Restraints never stand in "clothes"; nothing hangs over the lower garment of a large bulge.\n' + '\n'.join(json.dumps(by[i], ensure_ascii=False) + '\n  repeats: ' + w for i, w in N.items())
+    say = lambda todo, errs: ('EVERY THRALL OUTFIT OF THE TABLE:\n' + '\n'.join(f'{x["id"]} | {x["body"]} | {x.get("ragsCut") or x["clothingFamily"]} | {x["clothes"]}' for x in OLD + R if x['kind'] == 'thrall') + '\n\nTHESE OUTFITS REPEAT ANOTHER. Give each person a new one that suits who he is: another main garment in another cut, a silhouette and accent nobody else in the table has. '
+           'Keep the person, body, bulge, clothes kind, rags cut or clothing family, and the colour scheme. Read "bodyText", "kit", "restraint" and "keepsake" again after it and change them only where their words no longer fit the new clothes (a part now covered is not called bare, a belt that is gone holds nothing). "clothes" has 35 to 55 words and "restraint" 40 at most. Restraints never stand in "clothes"; nothing hangs over the lower garment of a large bulge.\n' + '\n'.join(json.dumps(by[i], ensure_ascii=False) + '\n  repeats: ' + w + (f'\n  your last answer broke a rule: {"; ".join(errs[i])}' if i in errs else '') for i, w in todo.items())
            + '\n\nRead the new outfits against each other and the table, then reply with one JSON object per person, each on ONE line: {"id", "clothes", "palette", "bodyText", "kit", "restraint", "keepsake", and "clothingSubtype", "lowerGarment" where the person has them}.')
-    d = drafts()
-    def go():
-        r = P.lastjson(ask(U.system('thrall'), msg, effort='medium')[0], len(N)); assert {x['id'] for x in r} == set(N)
-        for x in r: e = bads(by[x['id']] | {k: x[k] for k in F if k in x and k in by[x['id']]}, d[x['id']]); assert not e, (x['id'], e)
-        return r
-    for x in U.tries(go, f'mend {len(N)}'): print(x['id'], '|', by[x['id']]['clothes'], '\n   ->', x['clothes']); by[x['id']].update({k: x[k] for k in F if k in x and k in by[x['id']]}); d[x['id']]['clothing'] = kindof(d[x['id']]) + ': ' + x['clothes'].replace('|', '/')[:200]
+    d = drafts(); got = {}; errs = {}
+    def go(todo):
+        r = P.lastjson(ask(U.system('thrall'), say(todo, errs), effort='medium')[0], len(todo)); assert {x['id'] for x in r} == set(todo); return r
+    for _ in range(4):
+        todo = {i: w for i, w in N.items() if i not in got}
+        if not todo: break
+        for x in U.tries(lambda: go(todo), f'mend {len(todo)}'):
+            e = [y for y in bads(by[x['id']] | {k: x[k] for k in F if k in x and k in by[x['id']]}, d[x['id']]) if 'over-specified' not in y]  # trim runs next and holds the lengths
+            if e: errs[x['id']] = e; print('  again', x['id'], e, flush=True)
+            else: got[x['id']] = x
+    assert set(got) == set(N), errs
+    for x in got.values(): print(x['id'], '|', by[x['id']]['clothes'], '\n   ->', x['clothes']); by[x['id']].update({k: x[k] for k in F if k in x and k in by[x['id']]}); d[x['id']]['clothing'] = kindof(d[x['id']]) + ': ' + x['clothes'].replace('|', '/')[:200]
     save(R); keep(d)
 def redo():
     N = json.load(open(D + '/redo-notes.json')); N = {i: v for i, v in N.items() if i in ID}; have = {x['id'] for x in new(T)}
@@ -307,4 +331,4 @@ if __name__ == '__main__':
     if c == 'places': [print(t, sum(map(len, places(t).values())), {s: len(v) for s, v in places(t).items()}) for t in TABLES]; print(sum(len(v) for t in TABLES for v in places(t).values()), {c: sum(len(v) for t in TABLES for s, v in places(t).items() if CLASSOF[s] == c) for c in CLS})
     elif c == 'draft': draft(ARG[2:])
     elif c == 'check': check(ARG[1:] or TABLES); [print(b) for t in ARG[1:2] for b in report(drafts())]
-    else: {'review': review, 'write': write, 'outfits': outfits, 'mend': mend, 'redo': redo}[c]()
+    else: {'review': review, 'write': write, 'outfits': outfits, 'mend': mend, 'redo': redo, 'trim': trim}[c]()

@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Wolfkin river-farm ploughwoman thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, tender-hearted wolfkin ploughwoman who does as she is asked and worries about hurting anyone.",
+  "personality": "gentle, obedient, caring, worried, strong",
+  "expression": "a small, unsure smile with softly raised brows",
+  "face": "a grown woman's wide, open face with ruddy fair skin, wind-reddened cheeks, a strong square jaw, a short straight nose and soft pink lips; soft hazel eyes under thick blond brows; hay-blond hair in two thick low braids; cream wolf ears tilted outward",
+  "body": "thick",
+  "bodyText": "very tall and heavy-set, with broad shoulders, big soft arms, a full bust, a round belly and wide hips; ruddy fair skin; a full cream wolf tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, straight sleeveless pinafore of oat sackcloth to mid-calf, with broad shoulder straps, a square neck and big fern-green patches on the skirt, over a loose soil-brown shift with elbow-length sleeves; the hem frayed and earth-stained, forearms bare, flat rope-soled cloth shoes",
+  "palette": [
+   [
+    "oat",
+    "#c9b68a"
+   ],
+   [
+    "fern green",
+    "#6f8158"
+   ],
+   [
+    "soil brown",
+    "#5a4534"
+   ]
+  ],
+  "kit": "a huge, broad greatsword with a blunt squared tip, a plain iron crossguard and a cord-wrapped grip",
+  "variant": "blunt-tipped greatsword",
+  "disposition": "Docile",
+  "before": "A ploughwoman from a wide river farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is tied loosely round her waist, with one small blank wooden tag hanging from the knot.",
+  "jobPiece": "a broad blunt-tipped greatsword",
+  "keepsake": "a faded green ribbon tied round the end of one braid",
+  "work": "Gladiator: knocks rivals down with the flat of her blade, then helps them up"
+ }
+]

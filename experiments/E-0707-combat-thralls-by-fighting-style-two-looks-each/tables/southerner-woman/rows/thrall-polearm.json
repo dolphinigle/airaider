@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-1",
+  "name": "Island coconut-harvester thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, mild Beach coconut harvester who does as she is told and hates hurting her opponents.",
+  "personality": "mild, obedient, kind, patient",
+  "expression": "soft, slightly worried smile, gentle eyes",
+  "face": "A Pacific islander face, warm brown skin, a broad soft nose, wide cheekbones over round full cheeks, a full gentle mouth, soft brown eyes under thick rounded brows, short fluffy dark brown curls round the ears",
+  "body": "thick",
+  "bodyText": "very tall, heavy-set and soft, a round belly, broad hips and thighs, big strong brown arms",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "roomy smock dress of coarse woven palm fibre in pale straw, falling straight to the shins, a plain round neck, wide elbow-length sleeves, two big front pockets patched in dull leaf green, a bark-brown cloth band stitched round the unravelling hem, bare feet",
+  "palette": [
+   [
+    "pale straw",
+    "#cdb98a"
+   ],
+   [
+    "dull leaf green",
+    "#728058"
+   ],
+   [
+    "bark brown",
+    "#6e5440"
+   ]
+  ],
+  "kit": "a head-high wooden coconut-harvesting pole tipped with a curved iron hook blade",
+  "variant": "hooked harvesting pole",
+  "work": "Gladiator: hooks her rivals' ankles and lowers them carefully onto the sand",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A coconut harvester from a quiet palm village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A rough rawhide cord collar is knotted round her neck, no chain.",
+  "jobPiece": "a long hooked harvesting pole",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Indian-style royal fan-bearer thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A sweet-voiced, watchful Indian fan-bearer who loves her master and wants nobody else near her.",
+  "personality": "sweet-voiced, watchful, possessive, devoted",
+  "expression": "tender smile, fixed unblinking gaze, a faint blush",
+  "face": "An Indian face, fair warm skin, a slim straight nose, a smooth oval jaw, soft full rose lips, pale green eyes under long heavy lashes and fine curved brows, dark plum hair, centre-parted and straight to the waist",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs, fair smooth shoulders, bare arms and bare back",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a bare-backed one-piece with wide trouser legs",
+  "clothes": "a one-piece court costume of faded magenta silk, its firm lined bodice scooped low in front and cut away to the waist behind, broad shoulder straps, a flat dusky-plum waistband, very wide trouser legs falling in soft folds and gathered into dull silver embroidered cuffs at the ankles, one darned knee, bare feet",
+  "palette": [
+   [
+    "faded magenta",
+    "#a4527a"
+   ],
+   [
+    "dull silver",
+    "#a9a8a6"
+   ],
+   [
+    "dusky plum",
+    "#553a52"
+   ]
+  ],
+  "kit": "a slim head-high halberd with a silver crescent blade and a plum silk tassel",
+  "variant": "crescent-bladed halberd",
+  "work": "Gladiator: drives every rival away from her master's side with wide crescent sweeps",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Obsessive",
+  "before": "A fan-bearer who walked beside a rani in processions",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin red cord is tied round her left wrist.",
+  "jobPiece": "a slim crescent-bladed halberd",
+  "keepsake": "a small silver bell on an anklet"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Nordic ski-hunter thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A restless Nordic ski hunter who misses the open snowfields and gazes over the arena wall.",
+  "personality": "restless, dreamy, independent, gentle",
+  "expression": "a wistful, faraway gaze with softly parted lips",
+  "face": "a Nordic face with fair skin and wind-pinked cheeks, broad high cheekbones, a long straight nose and a strong clean-shaven jaw; ash-blond hair in a loose half-tail with stray strands at the temples; distant grey-blue eyes under soft ash brows",
+  "body": "bara",
+  "bodyText": "big, heavily muscled build with a deep chest, sculpted abs, broad archer's back and powerful skier's thighs, fair skin pinked at the shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter furs, pullover coat",
+  "clothes": "a loose knee-length pullover coat of birch-grey reindeer fur, rubbed bare in patches at the elbows and chest, with a wide straight cut, roomy long sleeves and a frayed lichen-green woven band at the hem and cuffs, loose hide-brown wool trousers and soft scuffed hide boots with upturned toes",
+  "palette": [
+   [
+    "birch grey",
+    "#b3afa4"
+   ],
+   [
+    "lichen green",
+    "#7e8a66"
+   ],
+   [
+    "hide brown",
+    "#6e543d"
+   ]
+  ],
+  "kit": "a long flat birchwood hunting bow and a fur-covered hip quiver of grey-feathered arrows",
+  "variant": "flat birchwood bow",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Longing",
+  "before": "A ski hunter who roamed the high snowfields",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each ankle, the two joined by a short iron chain, and a knotted rawhide cord collar round his neck.",
+  "jobPiece": "long birchwood hunting bow",
+  "keepsake": "a white grouse feather tied in his hair",
+  "work": "Marksman: shoots down high-flying clay discs with long, arching bow shots"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Elf ice guide thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A silent elf ice guide who fills the arena with falling snow and keeps her past hidden.",
+  "personality": "silent, cold, watchful, secretive, patient",
+  "expression": "a still, distant gaze with closed lips and no hint of her thoughts",
+  "face": "a striking, ageless adult elf face with deep brown skin, pointed ears, wide high cheekbones, a softly broad nose, a tapered jaw and full plum-brown lips; long, hooded pale icy eyes under straight dark brows; pale mint hair, perfectly straight, centre-parted, falling to the hips",
+  "body": "curvy",
+  "bodyText": "a full bust, a clear waist and round hips under the heavy cloth; smooth deep brown skin over a long neck, strong forearms and slender hands",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a floor-length gown of layered ragged blankets in snow grey and faded slate blue, draped in heavy folds and bound at the waist with dull-pewter cord, a wide cowl across the shoulders, loose sleeves ending above the wrists; dull-pewter cloth foot wraps; only her face, throat, forearms and hands show",
+  "palette": [
+   [
+    "snow grey",
+    "#b4b8ba"
+   ],
+   [
+    "faded slate blue",
+    "#66788a"
+   ],
+   [
+    "dull pewter",
+    "#82817f"
+   ]
+  ],
+  "kit": "a forearm-long hourglass in a dull-pewter frame, snow falling endlessly inside and flakes drifting around it",
+  "variant": "snow hourglass",
+  "disposition": "Cold",
+  "before": "A guide who led travellers across a frozen lake",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes round each wrist, the two joined by a short iron chain, and a broad collar of rough hide tied with cord sits round her bare throat.",
+  "jobPiece": "an hourglass of falling snow",
+  "keepsake": "",
+  "work": "Mage: chills unstable crystals under slow, silent snowfall until they settle"
+ }
+]

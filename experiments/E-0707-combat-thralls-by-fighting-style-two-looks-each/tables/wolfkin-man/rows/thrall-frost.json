@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-1",
+  "name": "Wolfkin sled-driver thrall",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful wolfkin sled driver who calls up snow with his bells and greets everyone loudly.",
+  "personality": "cheerful, loud, friendly, tireless",
+  "expression": "a wide open-mouthed grin, bright eager eyes",
+  "face": "a sunny, handsome adult husky's face with grey fur, a clean white muzzle and white brow spots, big bright blue eyes, thick lively grey brows, a black nose, upright grey ears; a fluffy tangerine head tuft growing out of his crown fur, swept to one side",
+  "body": "musclegut",
+  "bodyText": "big musclegut furry build, grey fur with a white furry chest and belly, heavy shoulders, thick arms, a big round belly, a fluffy curled grey-and-white tail",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted jumper",
+  "clothes": "a shrunken faded-cyan ribbed wool jumper stretched tight over his chest, arms and round belly, with a wide folded collar, one washed-cherry stripe round each upper arm and sleeves that now end at mid-forearm, one elbow darned in cherry wool, thick snow-white wool trousers patched at both knees, worn white felt boots with cherry laces",
+  "palette": [
+   [
+    "faded cyan",
+    "#6FB3C4"
+   ],
+   [
+    "snow white",
+    "#E6E6E0"
+   ],
+   [
+    "washed cherry",
+    "#B5484E"
+   ]
+  ],
+  "kit": "a short strap of round brass sleigh bells white with frost, snowflakes swirling out of them",
+  "variant": "frosted sleigh bells",
+  "disposition": "Cheerful survivor",
+  "before": "A sled driver who carried the winter mail",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "frosted sleigh bells",
+  "keepsake": "",
+  "work": "Mage: rings his bells to cool the tower's overheated spell crystals with fresh snow",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Wolfkin glacier-hunter thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A savage wolfkin glacier hunter who freezes his enemies with his breath and growls at the crowd.",
+  "personality": "savage, proud, fearless, unforgiving",
+  "expression": "a low growl with fangs bared, a hard unblinking stare",
+  "face": "a fierce, handsome adult wolf's face with pale grey fur, a white muzzle and throat, piercing pale yellow eyes under heavy grey brows, long white fangs, tall upright ears; a long wild white mane growing out of his crown fur, two thin braids with bone beads in front",
+  "body": "bara",
+  "bodyText": "towering bara furry build, pale grey fur with a white furry chest, broad indigo tribal bands over chest and arms, huge pecs, sculpted abs, powerful thighs",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "fitted knee-length breeches sewn from glacier-blue and off-white wool blanket squares, snug over the hips and thighs, thick dark-indigo stitches along the seams, one square torn at the left thigh and both hems frayed, a broad rolled blanket waistband with nothing hanging over the front, his chest, abs, arms and shins bare, bare paws",
+  "palette": [
+   [
+    "glacier blue",
+    "#7E9DB5"
+   ],
+   [
+    "blanket white",
+    "#DAD5C6"
+   ],
+   [
+    "dark indigo",
+    "#343A66"
+   ]
+  ],
+  "kit": "freezing breath that pours out as glittering white mist, and a curved frost-covered horn hanging at the side of his hip",
+  "variant": "freezing breath",
+  "disposition": "Menacing",
+  "before": "A clan hunter from the glacier peaks",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "One flat, level wooden plank rests on his shoulders like a very wide collar, his neck through its middle hole and a wrist through the hole at each end, both empty fists beside his face, and a rough iron cuff closes round each ankle.",
+  "jobPiece": "frost-covered horn at the hip",
+  "keepsake": "",
+  "lowerGarment": "fitted knee-length breeches sewn from glacier-blue and off-white wool blanket squares, snug over the hips and thighs",
+  "work": "Mage: breathes frost over raw crystals until they harden into wand tips",
+  "mark": "tattoo: broad indigo tribal bands over chest and arms"
+ }
+]

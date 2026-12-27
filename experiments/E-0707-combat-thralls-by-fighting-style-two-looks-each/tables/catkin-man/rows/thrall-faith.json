@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-1",
+  "name": "Catkin garland-maker thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "Tender and trusting, this catkin garland maker blesses his rivals and worries whether they were hurt.",
+  "personality": "tender, trusting, devoted, caring",
+  "expression": "a soft, concerned smile with a faint blush",
+  "face": "a gentle adult house cat face with long cream fur and pale ginger patches over one eye and one ear, a short cream muzzle, a pink nose, a broad firm jaw, big soft blue eyes, curly ginger hair between the pointed ears",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy rounded shoulders, thick forearms, long soft cream fur with pale ginger patches",
+  "mark": "",
+  "heightCm": 171,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug sage-green sackcloth bib-breeches with two shoulder straps, the bib rounding over his belly, patched in oat at the chest and both knees and ending in frayed hems at mid-calf; beneath them a thin, tight petal-pink undershirt with long sleeves and a round neck, its cuffs unravelling; plain straw sandals",
+  "palette": [
+   [
+    "petal pink",
+    "#c7919a"
+   ],
+   [
+    "sage green",
+    "#869a78"
+   ],
+   [
+    "oat",
+    "#cbb78f"
+   ]
+  ],
+  "kit": "a thick blessed garland of pink and white blossoms, with loose petals drifting softly around it",
+  "variant": "blessed flower garland",
+  "disposition": "Devoted",
+  "before": "A garland maker beside a hill temple",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "He wears one soft, narrow hide band tied round his left wrist, over the cuff.",
+  "jobPiece": "a blossom garland",
+  "keepsake": "a small dried-flower pendant on a thin cord",
+  "work": "Priest: hangs a fresh garland on each visitor and prays for their safe return"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Catkin crypt-caretaker thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "An unimpressed catkin crypt caretaker who expects no miracles but does his work properly anyway.",
+  "personality": "dry, unimpressed, dutiful, thorough",
+  "expression": "a flat, half-lidded look with one brow slightly raised",
+  "face": "a handsome adult orange tiger's face with dull copper fur and faded dark stripes, a grey-white muzzle, a straight nose, half-lidded olive eyes under level brows, rounded ears, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm chest and flat abs, dull copper fur with faded stripes, a grey-white furry chest, strong hands",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide dust-brown sackcloth poncho-robe falling straight from the shoulders to the shins, a flat faded-wine neckband lying below the open throat, baggy dust-brown sleeves with cobweb-grey patches at the elbows, a frayed hem spotted with candle wax, soft cobweb-grey cloth shoes; only his head, throat and hands show",
+  "palette": [
+   [
+    "dust brown",
+    "#8a7560"
+   ],
+   [
+    "faded wine",
+    "#743c49"
+   ],
+   [
+    "cobweb grey",
+    "#aaa69d"
+   ]
+  ],
+  "kit": "a small dark-wood relic casket bound in iron bands, raising a smoky grey barrier when he prays",
+  "variant": "relic casket",
+  "disposition": "Earnest worker",
+  "before": "A caretaker of forgotten relics in a crypt",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "He wears a thin hammered dark iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a small iron-bound relic casket",
+  "keepsake": "",
+  "work": "Priest: dusts the old relics and sets each one straight for the worshippers"
+ }
+]

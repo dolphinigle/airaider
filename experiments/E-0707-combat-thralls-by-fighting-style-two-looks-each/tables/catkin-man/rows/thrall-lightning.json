@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Catkin peat-cutter thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "He looks fierce, but this bashful catkin peat cutter is gentle, quiet and easily flustered.",
+  "personality": "bashful, gentle, quiet, kind",
+  "expression": "a heavy frown over a shy blush, eyes glancing aside",
+  "face": "rugged adult golden tiger face, strawberry-gold fur with soft red-brown stripes, a cream muzzle with two large fangs showing, a pink nose, rounded ears, small copper eyes; shaggy dark-brown hair growing from his crown fur and falling over the brow",
+  "body": "bear",
+  "bodyText": "bear furry build, big and heavy, thick arms, broad soft chest and a solid belly, strawberry-gold fur with red-brown stripes, cream chest and belly, a thick striped tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a great blanket plaid of mud-green check, wrapped in thick folds round the waist and falling to the shins, its upper end thrown over the left shoulder and its hem frayed; a pale-rope belt, a baggy peat-brown homespun shirt with full sleeves and a patched elbow, bare muddy feet",
+  "palette": [
+   [
+    "mud green",
+    "#66704c"
+   ],
+   [
+    "peat brown",
+    "#4f3b2e"
+   ],
+   [
+    "pale rope",
+    "#c0a97c"
+   ]
+  ],
+  "kit": "a long, narrow wooden peat spade with an iron edge, white-gold lightning crackling along its blade",
+  "variant": "peat spade",
+  "disposition": "Shy",
+  "before": "A peat cutter from a stormy upland moor",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long narrow peat spade",
+  "keepsake": "",
+  "work": "Mage: charges rows of copper storm jars gently, one small spark at a time"
+ }
+]

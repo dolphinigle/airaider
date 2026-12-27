@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Chinese stage-acrobat thrall",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Chinese acrobat who spreads a peacock's tail and saves his best trick for last.",
+  "personality": "dazzling, vain, playful, tireless",
+  "expression": "a bright stage smile, eyes wide",
+  "face": "light golden skin, long black hair in a high tail, red paint at the corners of his bright brown eyes",
+  "body": "lean",
+  "bodyText": "a lean build: wiry muscle, long limbs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "faded red stage silks, open over his bare chest, wide red trousers tied at the ankles, soft black shoes",
+  "palette": [
+   [
+    "stage red",
+    "#b23a33"
+   ],
+   [
+    "peacock blue",
+    "#1f6f8c"
+   ],
+   [
+    "gold",
+    "#d0a546"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "peacock form",
+  "disposition": "Dramatic",
+  "before": "The star acrobat of a mountain opera",
+  "clothesKind": "worn-out",
+  "restraintWeight": "light",
+  "restraint": "a thin iron band on each ankle, a light chain between them",
+  "breaksChains": false,
+  "form": "partial",
+  "animal": "Peacock",
+  "transform": "himself with a huge peacock's tail fanned behind him and feathered arms and feet with long claws",
+  "heritage": "chinese",
+  "skin": "light golden",
+  "dress": "eastern"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Japanese sake-brewer thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Japanese sake brewer who becomes a black moon bear and fights best before dinner.",
+  "personality": "jolly, greedy, friendly, unhurried",
+  "expression": "a merry, squinting laugh",
+  "face": "warm tan skin, a black topknot, a short round black beard, merry dark eyes",
+  "body": "musclegut",
+  "bodyText": "a heavy musclegut build: big muscles with a big round belly, heavy shoulders, thick forearms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a white cotton loincloth, a thick straw-rope belt, a rolled white headband, his chest bare",
+  "palette": [
+   [
+    "cotton white",
+    "#e5e0d3"
+   ],
+   [
+    "straw",
+    "#c9a861"
+   ],
+   [
+    "soot black",
+    "#2f2d2c"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "moon bear form",
+  "disposition": "Cheerful survivor",
+  "before": "A sake brewer from a snowy valley",
+  "clothesKind": "rags",
+  "restraintWeight": "middle",
+  "restraint": "a thick straw-rope collar, an iron cuff on each wrist with a chain between them",
+  "breaksChains": false,
+  "form": "animal",
+  "animal": "Moon bear",
+  "transform": "a real, big black moon bear with a white moon on its chest, the straw-rope collar round its neck",
+  "heritage": "japanese",
+  "skin": "warm tan",
+  "dress": "eastern"
+ }
+]

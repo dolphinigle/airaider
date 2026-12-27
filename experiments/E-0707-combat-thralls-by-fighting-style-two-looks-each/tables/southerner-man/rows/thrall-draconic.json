@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Mediterranean hired swordsman thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "Captivity is only another contract to this cold Mediterranean swordsman, whose steel-grey dragon shares his indifference.",
+  "personality": "cold, detached, practical, unsentimental",
+  "expression": "a flat, bored stare, mouth unsmiling",
+  "face": "a Mediterranean face, light olive skin, short sleek ash-grey hair combed flat back, flat pale grey eyes under straight thin dark brows, a long narrow nose, high cheekbones over lean cheeks, thin firm lips, a clean-shaven sharp jaw",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled hunk build, light olive skin, defined bare arms, lean carved flanks, narrow waist and long strong legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts",
+  "clothes": "a scuffed slate-violet hide jerkin, sleeveless, buckled shut down the front under a stiff high collar, both sides cut away from armpit to hip to bare his flanks, one lost buckle replaced by cord, close gunpowder-black wool trousers faded at the knees, black boots with pale steel toe caps",
+  "palette": [
+   [
+    "slate violet",
+    "#585770"
+   ],
+   [
+    "gunpowder black",
+    "#29282c"
+   ],
+   [
+    "pale steel",
+    "#a7adb5"
+   ]
+  ],
+  "kit": "a slender grown steel-grey dragon spirit, tiger-sized, with narrow wings and pale smoke at its jaws",
+  "variant": "steel-grey dragon spirit",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A hired swordsman who served warring city lords",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both bare wrists joined by a short chain, and a plain hinged iron collar closed over the jerkin's high neck, its front smooth and plain all the way round.",
+  "jobPiece": "steel-grey dragon spirit",
+  "keepsake": "",
+  "work": "Priest: lights the altar braziers with his dragon's pale grey fire"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Desert well keeper thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "Kind and dependable, this Desert well keeper shares his water and treats his dragon like family.",
+  "personality": "kind, dependable, generous, loyal, patient",
+  "expression": "a friendly, open smile with soft eyes",
+  "face": "a Desert face, sun-tanned skin, short wavy brown hair falling over the brow, friendly brown eyes with thick lashes, full straight brows, a high-bridged nose, broad cheekbones, a neat short brown beard, a wide kind mouth",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, sun-tanned skin, huge round chest and shoulders, thick heavy arms, broad tanned hands, a hard flat waist, heavy thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close quilted side-laced jacket",
+  "clothes": "a faded brick-pink cotton jacket quilted in wide diamonds, moulded close to his huge chest and waist and ending at the hips, full-length sleeves, a short stand collar, laced shut down his left side with oasis-blue cord, one elbow patched, fitted clay-grey trousers tucked into oasis-blue shin wraps, worn flat sandals",
+  "palette": [
+   [
+    "brick pink",
+    "#c27a68"
+   ],
+   [
+    "clay grey",
+    "#8b8277"
+   ],
+   [
+    "oasis blue",
+    "#4a8fb0"
+   ]
+  ],
+  "kit": "a grown oasis-blue dragon spirit, dog-sized and broad-winged, with clear water rippling along its scales",
+  "variant": "oasis water dragon",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A well keeper at a small desert oasis",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "oasis-blue dragon spirit",
+  "keepsake": "a blue glazed bead on a cord, worn outside his collar",
+  "work": "Priest: pours blessed water over visitors' hands, his dragon cooling the basin"
+ }
+]

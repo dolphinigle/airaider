@@ -6,7 +6,7 @@ The one page for merc, thrall and enemy art (enemies since pt 2276: "they should
 
 Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude's* marks a reading or number the designer has not ruled on.
 
-**Status (2026-12-22): the concept table is final** (pts 1949, 1951): 5,482 looks, 18 crocodiles (pts 2367, 2371) and one merc from play (pt 2862) added since, mercs and thralls, in E-0564 `tables/<race>-<gender>/rows/*.json`; every look is readable at claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Final table". It grows as the designer playtests: add a look by section 12. The mix in section 9 is approved (pt 1748), armour raised since (pt 1928).
+**Status (2026-12-22): the concept table is final** (pts 1949, 1951): 5,482 looks, 18 crocodiles (pts 2367, 2371) one merc from play (pt 2862), the werewolf and the 24 Beast form thralls (pt 3145) added since: 5,526 now, mercs and thralls, in E-0564 `tables/<race>-<gender>/rows/*.json`; every look is readable at claude.ai/artifact/EJSAbCG9azD3oMp97vBnQM, tab "Final table". It grows as the designer playtests: add a look by section 12. The mix in section 9 is approved (pt 1748), armour raised since (pt 1928).
 
 - **The splashes are written, mercs and thralls, all 18 tables** (5,482 looks; pts 1953 to 2050; section 6). The wolfkin men (E-0614, E-0619) and the elf women (E-0620) are approved; the others are approved too (pt 2060), except the dragonkin men, whose new heads wait for a look (E-0625). Then the sprite sheet.
 - **After it:** the faces, the sprite sheet, then the in-game art rules derived from the table (pt 1753). `work` is written again after the camp building concept art (pt 1847).

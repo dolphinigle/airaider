@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-2",
+  "name": "Roman discus-thrower thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy, unashamed Roman discus thrower who mocks her masters and always stands by her friends.",
+  "personality": "rowdy, defiant, shameless, loyal",
+  "expression": "a mocking sneer, chin up, one brow raised in open challenge",
+  "face": "a Roman face with glowing fair skin, a strong high-bridged nose, a square chin, thick angled brows and a wide, full-lipped mouth; bold hazel eyes; dark red-brown hair shaved close on one side, the rest swept over long past the other shoulder",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm waist and round hips, strong throwing shoulders and thighs, glowing fair skin on the bare midriff and legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece",
+  "clothes": "a faded apricot athlete's two-piece of thick woven cloth: a firm, lined breast band with a worn-white border and one mended shoulder strap, and high-cut briefs with a frayed olive-leaf waistband; bare midriff, arms and legs, and scuffed olive-leaf hide sandals laced to below the knee",
+  "palette": [
+   [
+    "faded apricot",
+    "#dba070"
+   ],
+   [
+    "worn white",
+    "#ebe5d6"
+   ],
+   [
+    "olive leaf",
+    "#84895a"
+   ]
+  ],
+  "kit": "a heavy round bronze throwing discus with a worn rim and a plain raised ring in its middle",
+  "variant": "bronze discus",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A discus thrower barred from the games for brawling",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick iron collar rings her neck, short chains hold the iron manacle on each wrist up close to it, and an iron fetter closes on each ankle, the two joined by a short chain.",
+  "jobPiece": "bronze discus",
+  "keepsake": "",
+  "work": "Marksman: throws her discus through hanging clay plates and jeers at the judges"
+ }
+]

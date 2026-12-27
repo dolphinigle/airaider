@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Japanese pagoda-keeper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Patient as old stone, a Japanese pagoda keeper stands through storm and battle without a complaint.",
+  "personality": "patient, steadfast, quiet, dutiful",
+  "expression": "a level, unshaken gaze with a firm, closed mouth",
+  "face": "a Japanese face, a mature woman's, with light tan skin, a long narrow shape, a clean-cut jaw, a slim high-bridged nose and thin firm lips; clear electric-blue single-lidded eyes under straight black brows; long black hair in a high, straight warrior's tail",
+  "body": "slender",
+  "bodyText": "light tan skin, a tall lean build with a narrow waist, long legs and wiry climber's muscle along the bare arm and shoulder",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-wound cotton body wraps",
+  "clothes": "work wraps of deep indigo cotton bands, wound close from the neck to the ankles and fitted to every line, one sleeve torn off at the shoulder to bare the arm, faded storm-yellow quilted knee guards tied with cord, small copper clasps down one side, frayed band ends and flat indigo split-toed cloth boots",
+  "palette": [
+   [
+    "deep indigo",
+    "#333f73"
+   ],
+   [
+    "faded storm yellow",
+    "#d9bf4a"
+   ],
+   [
+    "copper",
+    "#b0693c"
+   ]
+  ],
+  "kit": "a waist-high copper spire rod with stacked rings, calling down thin blue-white bolts of lightning",
+  "variant": "lightning-rod magic",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A pagoda keeper who tended its lightning rod",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough dark iron manacle on each wrist, the two joined by a short chain, and a plain riveted iron collar with a short length of chain hanging from its front.",
+  "jobPiece": "a copper spire rod",
+  "keepsake": "",
+  "work": "Mage: draws storm lightning down her copper rod into the tower's storage jars"
+ }
+]

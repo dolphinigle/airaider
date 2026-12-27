@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-2",
+  "name": "Tribal night-watchman thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Few people ever hear this composed Tribal night watchman speak, though he notices everyone's troubles.",
+  "personality": "composed, silent, observant, quietly caring",
+  "expression": "a cool, level gaze, lips closed, face perfectly still",
+  "face": "a Tribal face, deep brown skin, tight shoulder-length braids dyed ash white, cool pale grey-brown almond eyes, slim straight brows, a long nose with wide nostrils, full closed lips, sharp high cheekbones, a narrow clean-shaven jaw",
+  "body": "lean",
+  "bodyText": "a tall, lean build with long tight muscle, bare deep brown arms, defined shoulders, a narrow waist and long legs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close sleeveless pullover of indigo-black mud-cloth with faint bone-grey line patterns, its high neck folded below the chin, snug over the chest and frayed to loose threads at the waist, narrow bone-grey trousers with one dull-violet knee patch, bare arms and bare feet",
+  "palette": [
+   [
+    "indigo black",
+    "#2a2e42"
+   ],
+   [
+    "bone grey",
+    "#b9b2a3"
+   ],
+   [
+    "dull violet",
+    "#6e6283"
+   ]
+  ],
+  "kit": "a flat iron throwing knife with three curved blades branching from one cord-wrapped grip, a spare at the belt",
+  "variant": "many-bladed throwing iron",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A night watchman who guarded his village granaries",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin, plain rawhide collar worn over the high neck of his pullover, with no ring and no chain.",
+  "jobPiece": "many-bladed throwing iron",
+  "keepsake": "",
+  "work": "Marksman: throws his spinning iron through hanging ropes by dim torchlight, never missing"
+ }
+]

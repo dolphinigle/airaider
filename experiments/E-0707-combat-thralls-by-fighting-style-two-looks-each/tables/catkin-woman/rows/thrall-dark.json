@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Catkin innkeeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm catkin innkeeper who feels at home here and wraps tired fighters in soft, restful darkness.",
+  "personality": "warm, contented, motherly, unhurried",
+  "expression": "a cosy, knowing smile with soft, half-lowered eyes",
+  "face": "a mature, beautiful adult woman's face with olive tan skin, a long oval shape, a strong straight nose, full lips and faint smile lines; warm golden-brown eyes with slit pupils; long dark brown hair gathered loosely over one shoulder; dark brown cat ears",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs; smooth olive tan shoulders; a thick dark brown tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a worn dusky-mauve wool blanket draped as a floor-length gown, hanging from both shoulders in a deep, soft V over a firm soft-black cloth chest band, its loose folds gathered by a knotted soft-black cloth belt; forearms bare, one candle-gold patch near the frayed hem, flat black felt slippers",
+  "palette": [
+   [
+    "dusky mauve",
+    "#86657a"
+   ],
+   [
+    "soft black",
+    "#29252b"
+   ],
+   [
+    "candle gold",
+    "#d0a75a"
+   ]
+  ],
+  "kit": "an unlit iron inn lantern with a ring handle, a soft veil of shadow drifting out of it",
+  "variant": "shadow lantern",
+  "disposition": "Content in slavery",
+  "before": "An innkeeper on a lonely moor road",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "unlit iron lantern",
+  "keepsake": "an old iron inn key on a candle-gold cord",
+  "work": "Mage: dims the resting rooms with soft shadow so tired mages sleep well"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Catkin curse-seller thrall",
+  "archetypeFamily": "brat",
+  "twist": "Spoiled and sharp-tongued, this catkin curse seller pouts prettily until the guards grant her favours.",
+  "personality": "spoiled, sharp-tongued, flirtatious, confident",
+  "expression": "a pretty, calculated pout with one eyebrow raised",
+  "face": "a glamorous grown woman's face with pale skin, high cheekbones, a tapered chin, a slim straight nose and full dull-pink lips; bright emerald eyes with slit pupils and thick lashes; buttercup-blonde hair in a long, curled high side ponytail; blonde cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth pale midriff, shoulders and arms; a sleek, swishing blonde tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped satin bodice with a short tiered skirt over shorts",
+  "clothes": "a faded poison-green satin bodice, boned and cropped above a bare midriff, laced up the front with dull-pink ribbon, its wide shoulder straps edged in crumpled ruffles; a short washed-black skirt in three tiers with a fraying hem over fitted black shorts; laddered black stockings and scuffed black buckled shoes",
+  "palette": [
+   [
+    "poison green",
+    "#6f9a3a"
+   ],
+   [
+    "washed black",
+    "#333036"
+   ],
+   [
+    "dull pink",
+    "#c98a9b"
+   ]
+  ],
+  "kit": "several long black curse ribbons that curl and float like living shadow",
+  "variant": "curse ribbons",
+  "disposition": "Charmer",
+  "before": "A curse seller to jealous nobles",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered band of dark iron sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "black curse ribbons",
+  "keepsake": "",
+  "work": "Mage: ties black curse ribbons round the tower's treasure chests to scare off thieves"
+ }
+]

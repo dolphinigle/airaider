@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-2",
+  "name": "Wolfkin discus-champion thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict wolfkin athlete who throws a bronze discus and repeats every movement until it is right.",
+  "personality": "strict, disciplined, focused, hardworking",
+  "expression": "a stern, concentrated look with a firmly closed mouth",
+  "face": "a handsome adult Doberman's face with sleek red-brown fur, a clean tan muzzle, two tan spots above sharp light-amber eyes, a long, elegant muzzle with a brown nose, tall pointed upright ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, sleek red-brown fur with a tan furry chest and tan paws, firm pecs, tight abs, powerful shoulders, long strong thighs",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless grey-white linen tunic fastened over the left shoulder only, laid in neat narrow pleats and bound snug under the chest and round the waist with flat washed-olive cloth bands, his right shoulder and pec bare, its frayed hem ending at mid-thigh over close olive knee breeches with one mended knee, bare paws",
+  "palette": [
+   [
+    "grey-white linen",
+    "#D2D0C8"
+   ],
+   [
+    "washed olive",
+    "#868A5C"
+   ],
+   [
+    "dull bronze",
+    "#94703F"
+   ]
+  ],
+  "kit": "a heavy, smooth bronze discus with a worn rim, and a small olive cloth pouch of chalk",
+  "variant": "bronze discus",
+  "disposition": "Earnest worker",
+  "before": "A games champion who trained other athletes",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord is knotted round his right ankle.",
+  "jobPiece": "bronze discus",
+  "keepsake": "",
+  "mark": "",
+  "work": "Marksman: throws his discus through standing hoops, farther away each round"
+ }
+]

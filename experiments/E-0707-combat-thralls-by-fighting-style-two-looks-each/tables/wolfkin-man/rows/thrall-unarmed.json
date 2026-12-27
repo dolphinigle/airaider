@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Wolfkin harbour kick-fighter thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive wolfkin kick-fighter who loves hard training and always asks for a stronger opponent.",
+  "personality": "competitive, tireless, proud, hardy",
+  "expression": "eager, fanged grin, bright challenging eyes",
+  "face": "a sharp, handsome adult wolf's face with vivid red fur, a cream muzzle and throat, keen sea-blue eyes with dark rims, slanted dark-red brows, and a small steel ring in his right ear; a short spiked white head tuft growing out of his crown fur between the ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, lean-waisted and athletic, vivid red fur, a cream furry chest and stomach, hard abs, long powerful thighs and calves, a full red tail with a cream tip",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed canvas chest straps over bare skin, striped fighting tights",
+  "clothes": "two wide dirty-white canvas straps crossing in an X over his bare chest and back, frayed at the edges, his shoulders, arms and abs bare; long close-fitting cotton fighting tights in faded-teal and old-yellow vertical stripes, worn pale at the knees, a flat teal waistband, scuffed iron-plated shin guards strapped over the tights, bare paws",
+  "palette": [
+   [
+    "faded teal",
+    "#3f8583"
+   ],
+   [
+    "old yellow",
+    "#cdb04a"
+   ],
+   [
+    "dirty white",
+    "#d6d0c2"
+   ]
+  ],
+  "kit": "no weapon in hand, only his trained high kicks and a pair of scuffed iron-plated shin guards",
+  "variant": "armoured high kicks",
+  "disposition": "Masochistic",
+  "before": "A harbour kick-fighter who always finished second",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat iron collar with a smooth, plain front sits round his neck, short dark chains from its sides hold an iron cuff on each wrist up close to it, and one more chain joins the cuffs above the canvas straps.",
+  "jobPiece": "iron-plated shin guards",
+  "keepsake": "a faded yellow cloth band tied round his left thigh over the striped tights",
+  "lowerGarment": "long close-fitting cotton fighting tights in faded-teal and old-yellow vertical stripes",
+  "mark": "",
+  "work": "Gladiator: kicks through stacked boards, then calls out the strongest fighter there"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Wolfkin mountain-porter wrestler thrall",
+  "archetypeFamily": "joker",
+  "twist": "A joking wolfkin mountain porter who wrestles bare-handed and keeps the other fighters laughing.",
+  "personality": "funny, cheerful, tough, friendly",
+  "expression": "wide, crooked grin, laughing eyes",
+  "face": "a merry, ruggedly handsome adult wolf's face with dark grey fur, a pale grey muzzle and chin, bright copper eyes with laughter lines, lively black brows, and tall dark ears tilted outward; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, towering and thickly muscled, dark grey fur, a huge pale grey furry chest, sculpted abs, massive shoulders and thighs, a shaggy dark grey tail",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "ragged full-length washed pear-green wool trousers, snug across the hips and front, split down both outer legs from hip to ankle and billowing open over his bare thighs, tied at the ankles with straw cord, a flat stone-grey waistband with nothing hanging from it, plaited straw rope round both forearms, chest and paws bare",
+  "palette": [
+   [
+    "washed pear green",
+    "#9da65a"
+   ],
+   [
+    "straw",
+    "#c9b27a"
+   ],
+   [
+    "stone grey",
+    "#97928a"
+   ]
+  ],
+  "kit": "bare hands and a hard forehead, for shoulder throws and headbutts, his forearms padded with straw rope",
+  "variant": "throws and headbutts",
+  "disposition": "Cheerful survivor",
+  "before": "A mountain porter who wrestled in village inns",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "bare hands, straw-rope forearm wraps",
+  "keepsake": "",
+  "lowerGarment": "ragged full-length washed pear-green wool trousers, snug across the hips and front",
+  "mark": "",
+  "work": "Gladiator: throws heavy wrestlers over his shoulder and jokes with the front rows"
+ }
+]

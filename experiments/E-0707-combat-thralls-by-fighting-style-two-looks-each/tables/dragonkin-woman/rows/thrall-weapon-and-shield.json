@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Dragonkin stage-knight thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "In her own mind, this grandly spoken dragonkin stage knight is the realm's last hope against darkness.",
+  "personality": "theatrical, brave, grandiose, sincere",
+  "expression": "a blazing, heroic stare with a bold, certain smile",
+  "face": "a striking adult heart-shaped face with fair rosy skin, a pointed chin, a proud narrow nose and sharply arched crimson brows; bright gold eyes with slit pupils; long, wild layers of crimson hair with black tips; dramatic long black dragon horns sweeping up and back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and strong round hips; fair rosy skin; a heavy scarlet dragon tail covered in scales, with a jagged crest",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "enamelled stage-knight plate",
+  "clothes": "dented stage-knight plate in chipped scarlet enamel edged with tarnished gold: a closed, waisted breastplate, large pointed shoulder plates, plated upper arms, jagged tassets and pointed knee-high greaves, over a fitted black arming tunic and a torn, layered black skirt to the knee with black hose beneath",
+  "palette": [
+   [
+    "chipped scarlet",
+    "#a63a35"
+   ],
+   [
+    "soot black",
+    "#2f2b2d"
+   ],
+   [
+    "tarnished gold",
+    "#a88a48"
+   ]
+  ],
+  "kit": "a round shield embossed with a snarling gilded dragon's face, and a short sword with a wavy steel blade",
+  "variant": "dragon-faced shield, wavy sword",
+  "disposition": "Dramatic",
+  "before": "A stage knight in a travelling pageant",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff sits round each wrist, the two joined by one long slack chain, and a hinged iron collar closes round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a dragon-faced shield and wavy short sword",
+  "keepsake": "",
+  "work": "Gladiator: proclaims her sacred duty to the crowd, then charges behind her dragon-faced shield"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Dragonkin homesteader thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "Hard winters and bandit raids taught this rugged dragonkin homesteader to meet each new day standing.",
+  "personality": "hardy, practical, stubborn, steady",
+  "expression": "a steady, unbowed look with a firm jaw",
+  "face": "a rugged, handsome adult face with sun-browned skin, a square jaw, broad cheekbones, a short strong nose and a wide mouth; steady green eyes with slit pupils; choppy shoulder-length sandy blonde hair tied half up; sturdy matt brown dragon horns, one tip snapped",
+  "body": "athletic",
+  "bodyText": "firm shoulders, toned arms, a hard flat stomach and strong thighs; sun-browned skin; a thick sand-brown dragon tail covered in scales, with bony plates along the top",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a plain two-piece of thick, rough tan hide: a square-cut top with broad shoulder straps, whip-stitched along its edges in dirt-brown cord, one side mended with a dull-teal cloth patch, and high-cut bottoms laced closed at both hips with the same brown cord; shoulders, arms, midriff and the whole length of the legs bare, bare feet",
+  "palette": [
+   [
+    "rough-hide tan",
+    "#b39b70"
+   ],
+   [
+    "dirt brown",
+    "#5c4733"
+   ],
+   [
+    "dull teal",
+    "#4f6b68"
+   ]
+  ],
+  "kit": "a round shield made from an iron-hooped wooden barrel lid, and a thick wooden cudgel studded with nails",
+  "variant": "barrel-lid shield, nailed cudgel",
+  "disposition": "Enduring",
+  "before": "A homesteader from lawless border country",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy, rough dark iron chain runs taut over her left shoulder and under her right arm, crossing her chest and back, and an iron fetter sits round each bare ankle, the two joined by a short chain.",
+  "jobPiece": "a barrel-lid shield and nailed cudgel",
+  "keepsake": "",
+  "work": "Gladiator: outlasts stronger rivals behind her barrel lid until their arms grow tired"
+ }
+]

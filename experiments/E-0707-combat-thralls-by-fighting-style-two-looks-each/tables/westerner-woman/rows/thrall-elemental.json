@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-2",
+  "name": "Roman harbour-watcher thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic Roman harbour watcher who speaks rarely and slips away quietly into her own drifting fog.",
+  "personality": "enigmatic, quiet, distant, watchful",
+  "expression": "a calm, faraway look, lips closed and unreadable",
+  "face": "a Roman face with pale fair skin, a long oval shape, a slender high-bridged nose, deep-set eyelids, soft dark brows and a wide, quiet mouth; very pale grey eyes; long ink-brown hair in loose rippling waves to her waist",
+  "body": "slender",
+  "bodyText": "very tall and willowy, elegant collarbones, a narrow waist, slim hips and long legs with light muscle, pale fair skin on her neck and shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "ribbed knit suit with a boat neck",
+  "clothes": "a close-fitting pearl-grey ribbed wool knit suit in one piece from shoulder to ankle, with a wide boat neck baring the collarbones, long narrow sleeves darned in sea green at both elbows, a deep navy cloth sash wound flat round the waist, and salt-faded navy canvas shoes",
+  "palette": [
+   [
+    "faded pearl grey",
+    "#a9b0b2"
+   ],
+   [
+    "sea green",
+    "#5f8f86"
+   ],
+   [
+    "deep navy",
+    "#34435a"
+   ]
+  ],
+  "kit": "a great spiral conch shell, cream outside and sea green within, breathing out thick white fog",
+  "variant": "fog-breathing conch shell",
+  "work": "Mage: fills the tower stairs with fog to hide its secret rooms",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A harbour watcher who sounded the fog warning",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist with a short slack length between them, and a narrow rawhide collar sits round her neck.",
+  "jobPiece": "great conch shell",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-1",
+  "name": "Slavic horse-wrangler thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive Slavic horse wrangler who must out-throw every rival and never bows to his guards.",
+  "personality": "competitive, proud, defiant, fierce",
+  "expression": "a challenging glare with a hard, mocking sneer",
+  "face": "a Slavic face with wind-tanned fair skin, wide high cheekbones, a strong slightly hooked nose and a broad square jaw; dark ash hair pulled back in a low knot; a long thin moustache drooping past the mouth, chin shaven; sharp grey eyes under slanted dark brows",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled build with a huge chest, sculpted abs and thick rope-puller's arms, wind-tanned fair skin with a light dusting of dark ash chest hair",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed rose-brown felt riding robe with faded-teal trim, slipped off both shoulders and knotted by its sleeves behind the waist so it hangs only at the back, chest, arms and abs bare, snug dust-grey wool breeches patched at the inner knees, a flat faded-teal cloth belt with nothing hanging from it, scuffed low hide boots",
+  "lowerGarment": "snug dust-grey wool breeches",
+  "palette": [
+   [
+    "rose brown",
+    "#9c6b5e"
+   ],
+   [
+    "dust grey",
+    "#8c867c"
+   ],
+   [
+    "faded teal",
+    "#4f7a78"
+   ]
+  ],
+  "kit": "a long lasso of tightly braided dark horsehair with a wide running loop",
+  "variant": "horsehair lasso",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "light",
+  "disposition": "Defiant",
+  "before": "A wrangler who caught wild horses for traders",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy iron chain wound several times round his bare chest and upper arms, pinning them to his sides and pulled taut across the muscle, his forearms free, and a flat iron collar round his neck.",
+  "jobPiece": "braided horsehair lasso",
+  "keepsake": "",
+  "work": "Marksman: ropes fast-rolling barrels with his lasso before any rival can"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Nordic bounty-hunter thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Nordic bounty hunter whose flat, steady stare unsettles captives and guards alike.",
+  "personality": "cold, patient, menacing, detached",
+  "expression": "a flat, unblinking stare with a closed, unsmiling mouth",
+  "face": "a Nordic face with cool fair skin, sharp high cheekbones, a narrow straight nose, thin lips and a lean, hard jaw under short pale stubble; white-blond hair shaved close at the sides and slicked back; the right eye steel-blue, the left eye clouded white",
+  "body": "hunk",
+  "bodyText": "tall, hard muscular build with broad square shoulders, a firm chest, defined abs, corded forearms and a narrow waist, cool fair skin",
+  "mark": "eye: the left eye clouded white",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "padded arming jack",
+  "clothes": "a hip-length faded-slate arming jack, thickly padded in slanting quilted lines, with a stiff high collar and long fitted sleeves, buckled shut down the front with charcoal hide straps, dull-ochre patches on one shoulder and the ribs, straight charcoal wool trousers, a plain charcoal belt and battered tall charcoal boots",
+  "palette": [
+   [
+    "faded slate",
+    "#5a6470"
+   ],
+   [
+    "dull ochre",
+    "#a58443"
+   ],
+   [
+    "charcoal",
+    "#3a3a3c"
+   ]
+  ],
+  "kit": "a wide throwing net of dark knotted cord with small lead weights along its edge",
+  "variant": "weighted throwing net",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Menacing",
+  "before": "A bounty hunter who tracked runaways for silver",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, the two joined by a long chain, and an iron collar round his neck with a short broken chain hanging from its front.",
+  "jobPiece": "lead-weighted throwing net",
+  "keepsake": "",
+  "work": "Marksman: casts his weighted net over running straw dummies, one after another"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-2",
+  "name": "Dragonkin bead-maker thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "Hopeful and hard-working, a dragonkin bead maker trains from dawn and thanks everybody who gives him advice.",
+  "personality": "hopeful, hard-working, polite, eager",
+  "expression": "a bright, attentive look with an eager smile",
+  "face": "a fresh, good-looking adult dragon face with bright teal scales, a pale aqua lower jaw and throat, a straight, medium-long, sturdy snout, a clean firm jawline and wide eager amber eyes; neat short pearl-grey dragon horns, angled back; smooth sides to his head, no ears; no head hair",
+  "body": "hunk",
+  "bodyText": "fit hunk build with square shoulders, a firm scaled chest and strong bare arms; bright teal scales, a pale aqua chest and belly, a medium teal tail with a clear crystal tip",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless hip-length tunic pieced from large washed-lilac and dove-grey linen patches, closed in front with a shallow round neck, laced snug down both sides with faded-apricot cord so it follows his chest and waist, its hem frayed, straight dove-grey trousers with one lilac knee patch, faded-apricot cloth ankle wraps, bare clawed feet",
+  "palette": [
+   [
+    "washed lilac",
+    "#a795b8"
+   ],
+   [
+    "dove grey",
+    "#a7a6a3"
+   ],
+   [
+    "faded apricot",
+    "#d29f74"
+   ]
+  ],
+  "kit": "a floating cluster of plum-sized enchanted glass beads, each glowing a different soft colour",
+  "variant": "enchanted glass beads",
+  "disposition": "Earnest worker",
+  "before": "A bead maker's assistant in a glassworks town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "One narrow iron collar sits close round his neck, with a single small ring at the front and no chain.",
+  "jobPiece": "a cluster of glowing glass beads",
+  "keepsake": "a string of three coloured glass beads round one wrist",
+  "work": "Mage: fills clear glass beads with small spells for the household's charms"
+ }
+]

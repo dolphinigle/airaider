@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "European cloth-shearer thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy European cloth shearer who works steadily, speaks softly and warms slowly to kindness.",
+  "personality": "shy, gentle, steady, quiet",
+  "expression": "a shy sideways glance, blushing, lips softly closed",
+  "face": "a European face, rosy fair skin with a blush across the cheeks, a soft oval adult face, a gently rounded nose, full lips, soft blue eyes under long lashes, soft black shoulder-length waves with a heavy fringe swept to one side",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips, strong hands and forearms from the shears, rosy fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose lilac-grey sackcloth smock falling to mid-calf, gathered under a round wool-cream yoke, with wide drooping sleeves, two big patch pockets in dull teal and pale lint clinging to the front; its hem frayed over bare ankles, with soft wool-cream cloth shoes; only face, neck, hands and ankles show",
+  "palette": [
+   [
+    "lilac grey",
+    "#9a90a3"
+   ],
+   [
+    "wool cream",
+    "#ddd2ba"
+   ],
+   [
+    "dull teal",
+    "#5f8184"
+   ]
+  ],
+  "kit": "a huge pair of two-handed iron cloth shears with broad flat blades and a bowed spring handle",
+  "variant": "giant cloth shears",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A cloth shearer in a wool-finishing workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A soft hide cord tied once round her bare left ankle.",
+  "jobPiece": "huge cloth shears",
+  "keepsake": "a dull teal wool ribbon tied in her hair",
+  "work": "Gladiator: catches enemy blades between her great shears and twists them away"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "European chimney-sweep thrall",
+  "archetypeFamily": "joker",
+  "twist": "A quick-witted European chimney sweep who keeps the other fighters laughing on the longest evenings.",
+  "personality": "witty, cheerful, quick, resilient",
+  "expression": "a lopsided grin with one brow raised and laughing eyes",
+  "face": "a European face, fair skin with a smudge of soot on one cheek, a lean adult face with a pointed chin, a slightly crooked nose, a wide mouth, laughing hazel eyes, lively dark brows, short black hair tousled in every direction",
+  "body": "slender",
+  "bodyText": "a tall, wiry-slim figure with long legs, a narrow waist, a small bust and light climbing muscle in the arms, fair skin smudged with soot at the neck, hands and ankles",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close soot-black sackcloth tunic with a round neck, buttoned along the left shoulder with odd wooden buttons, its long tight sleeves ragged at the wrists; a faded-brick cloth hip-wrap knotted at one side with frayed ends to the knee; tight ash-grey footless hose darned black at both knees; bare ankles, worn flat shoes",
+  "palette": [
+   [
+    "soot black",
+    "#38353a"
+   ],
+   [
+    "ash grey",
+    "#a09c96"
+   ],
+   [
+    "faded brick",
+    "#a5614a"
+   ]
+  ],
+  "kit": "a long rope with a weighted iron ball and a round, stiff-bristled chimney brush at its end",
+  "variant": "sweep's ball and brush",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A chimney sweep in a crowded city",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron fetter on each bare ankle, the two joined by a short iron chain, and a rough hide collar tied at the side of her neck with cord.",
+  "jobPiece": "weighted chimney brush on a rope",
+  "keepsake": "",
+  "work": "Gladiator: swings her weighted brush in wide circles and jokes with the crowd"
+ }
+]

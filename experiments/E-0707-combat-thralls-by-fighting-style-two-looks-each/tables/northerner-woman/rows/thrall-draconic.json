@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Slavic vault-guard thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, merry Slavic vault guard who flirts with the stands beside her proud copper dragon.",
+  "personality": "merry, flirtatious, bold, warm",
+  "expression": "a deep flush, heavy-lidded eyes and an inviting smile",
+  "face": "a Slavic face, adult and inviting, with warm fair skin always flushed pink across full high cheekbones, a softly rounded nose and full smiling lips; rich mahogany-red hair in long loose curls; heavy-lidded golden-brown eyes under softly arched dark brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, warm fair skin flushed pink at the shoulders and midriff",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped guard's jacket with short shorts",
+  "clothes": "a cropped dark-cocoa wool guard's jacket, buttoned tight with dulled copper buttons below a low, wide neckline, its short sleeves frayed and showing a blush-apricot lining; snug faded-copper canvas shorts with one patched pocket, and scuffed cocoa ankle boots; her midriff and legs are bare",
+  "palette": [
+   [
+    "dark cocoa",
+    "#4A3029"
+   ],
+   [
+    "faded copper",
+    "#B8734A"
+   ],
+   [
+    "blush apricot",
+    "#E6B08E"
+   ]
+  ],
+  "kit": "a proud, grown copper dragon spirit the size of a tiger, with softly glowing scales, at her side",
+  "variant": "copper dragon spirit",
+  "work": "Priest: lights the shrine's braziers with her copper dragon's warm breath",
+  "heritage": "slavic",
+  "skin": "fair, warm and flushed",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A night guard of a rich merchant's treasure vault",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar tied close around her neck with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a copper dragon spirit",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Nordic mountain-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Nordic mountain guard who bears captivity as steadily as snow, her white dragon beside her.",
+  "personality": "silent, steady, patient, brave",
+  "expression": "a level, unmoved gaze with calmly closed lips",
+  "face": "a Nordic face, adult and strong-boned, with weathered fair skin, broad high cheekbones, a long straight nose, a square jaw and firm pale lips; dark ash-blond hair in one tight braided tail from the crown; level ice-grey eyes under straight brows",
+  "body": "athletic",
+  "bodyText": "toned, enduring muscle, firm square shoulders, a flat hard stomach and strong climber's thighs, fair skin weathered at the neck and hands",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "military",
+  "clothingSubtype": "double-breasted mountain infantry coat, fitted",
+  "clothes": "a faded pine-blue wool mountain guard's coat to the knee, double-breasted and buttoned shut, fitted at the waist, with a thick wolf-grey fur collar, torn frosted-white shoulder braid and one darned elbow; close grey wool breeches and scuffed grey hide boots; only her face and hands show",
+  "palette": [
+   [
+    "pine blue",
+    "#3F5F6B"
+   ],
+   [
+    "wolf grey",
+    "#8C8D8C"
+   ],
+   [
+    "frosted white",
+    "#DFE5E6"
+   ]
+  ],
+  "kit": "a grown white frost-dragon spirit the size of a tiger, breathing pale frost, at her side",
+  "variant": "white frost-dragon spirit",
+  "work": "Priest: freezes blessed water into small warding charms with her dragon's breath",
+  "heritage": "nordic",
+  "skin": "fair, weathered",
+  "dress": "northern",
+  "disposition": "Enduring",
+  "before": "A mountain border guard who befriended a dragon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each ankle over her boots, the two joined by a short iron chain, and a broad flat rough-hide collar around her neck.",
+  "jobPiece": "a white frost-dragon spirit",
+  "keepsake": "a white dragon scale on a cord around her neck"
+ }
+]

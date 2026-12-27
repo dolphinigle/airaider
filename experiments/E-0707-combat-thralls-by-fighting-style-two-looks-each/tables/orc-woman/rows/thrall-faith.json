@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Orc pilgrim-guide thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A light-hearted orc pilgrim guide who hums through captivity and believes the road still waits.",
+  "personality": "light-hearted, hopeful, curious, devout",
+  "expression": "a bright, easy smile, eyes lifted as if humming",
+  "face": "a lively adult orc woman's face with freckled olive-green skin, a long slim shape, a high-bridged nose, a wide smiling mouth, two small uneven tusks, pointed ears, sea-blue eyes, windblown long light-brown hair with a few small beaded braids",
+  "body": "slender",
+  "bodyText": "tall and lanky, long walker's legs, a narrow waist, light lean muscle, olive-green skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long hooded travel coat",
+  "clothes": "a long, loose sea-green travel coat faded pale at the shoulders, buttoned from the neck to the waist with wooden buttons and falling open below to the shins, a sunset-coral patch on its lowered hood, wide turned-back cuffs, loose ochre trousers gathered at the ankles, scuffed brown walking boots",
+  "palette": [
+   [
+    "sea green",
+    "#5fa08c"
+   ],
+   [
+    "ochre",
+    "#c58a3a"
+   ],
+   [
+    "sunset coral",
+    "#e7846b"
+   ]
+  ],
+  "kit": "a small wooden travelling shrine with a peaked roof, a carrying handle and a row of little brass bells",
+  "variant": "travelling bell shrine",
+  "disposition": "Cheerful survivor",
+  "before": "A pilgrim guide who walked the old coast road",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough hammered iron sits round her neck over the coat's collar, its front smooth and plain all the way round.",
+  "jobPiece": "a small wooden shrine with bells",
+  "keepsake": "a scallop shell on a coral cord, hung from a coat button",
+  "work": "Priest: rings her little shrine's bells over departing travellers and hums them a safe-road prayer"
+ }
+]

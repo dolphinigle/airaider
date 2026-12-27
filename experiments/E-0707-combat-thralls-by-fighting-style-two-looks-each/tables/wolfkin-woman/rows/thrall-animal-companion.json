@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Wolfkin menagerie-heiress thrall",
+  "archetypeFamily": "brat",
+  "twist": "A pampered wolfkin heiress who sighs loudly at arena food and lets her cheetah do the running.",
+  "personality": "spoiled, haughty, sharp-tongued, vain, fond of her cheetah",
+  "expression": "a bored, superior pout with one raised brow",
+  "face": "a fine-boned, haughty adult face with fair skin, high cheekbones, a slim, slightly upturned nose, glossy rose lips and thin arched purple brows; gold eyes with long lashes; silky orchid-purple hair in a long high side ponytail; orchid-purple wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, smooth fair skin, a glossy, well-brushed orchid-purple wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "satin riding dress with waist cutouts",
+  "clothes": "a faded mint satin riding dress with a fitted, closed bodice, an oval cutout baring each side of the waist, long narrow sleeves with rose-gold buttons, a matted white fur collar, a calf-length skirt with one slit to mid-thigh, and white heeled riding boots; the satin snagged and water-stained at the hem, two buttons missing",
+  "palette": [
+   [
+    "faded mint",
+    "#8fd0b8"
+   ],
+   [
+    "fur white",
+    "#eeeae2"
+   ],
+   [
+    "rose gold",
+    "#c08a78"
+   ]
+  ],
+  "kit": "a lean, grown spotted cheetah in a mint satin collar; a slim plaited mint lead with a rose-gold clasp",
+  "variant": "spotted cheetah",
+  "disposition": "Dramatic",
+  "before": "An heiress to a famous royal menagerie",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits close round her throat above the fur, its front smooth and plain all the way round.",
+  "jobPiece": "a slim plaited mint lead",
+  "keepsake": "",
+  "work": "Priest: blesses hunting hounds and hawks with scented water, sighing at muddy paws"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Wolfkin truffle-hunter thrall",
+  "archetypeFamily": "joker",
+  "twist": "A dry-humoured wolfkin truffle hunter who calmly teases her handlers and trusts her great boar completely.",
+  "personality": "dry-humoured, calm, cheeky, practical, loyal",
+  "expression": "a crooked, closed-mouth grin with amused eyes",
+  "face": "a friendly, square-cheeked adult face with light bronze skin, freckles over a short snub nose, a wide mouth and straight thick brows; dark brown eyes with small laugh lines; wheat-brown hair in a short wavy bob tucked behind one side; wheat-brown wolf ears",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist and round hips, strong calves, freckled light bronze shoulders, a thick wheat-brown wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug moss-green homespun tunic-dress shaped close to the body from a round neckline to the knee, short tight sleeves, a broad dull carrot-orange cloth wound twice round the waist and tucked in, bare calves and acorn-brown cloth ankle shoes; one brown patch at the hip and a frayed, earth-stained hem",
+  "palette": [
+   [
+    "moss green",
+    "#66743f"
+   ],
+   [
+    "dull carrot orange",
+    "#d9772f"
+   ],
+   [
+    "acorn brown",
+    "#6e4c30"
+   ]
+  ],
+  "kit": "a large, bristly grown brown boar with curved tusks and a rope collar; a short wooden truffle spade",
+  "variant": "tusked boar",
+  "disposition": "Cheerful survivor",
+  "before": "A truffle hunter in the old oak woods",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short wooden truffle spade",
+  "keepsake": "",
+  "work": "Priest: buries harvest offerings beneath the shrine oak with her boar's help"
+ }
+]

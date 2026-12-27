@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Orc court-sorcerer thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, elegant orc court sorcerer who smiles slowly and enjoys the silence of frightened crowds.",
+  "personality": "cruel, elegant, patient, proud",
+  "expression": "a slow, cold smile under half-lowered eyes",
+  "face": "a lean, aristocratic adult orc face with dark bottle-green skin, sharp cheekbones, a narrow high-bridged nose and thin arched brows; long polished tusks; sleek black hair combed back with one white streak; a pointed black chin beard; glowing red eyes; one silver ear ring",
+  "body": "hunk",
+  "bodyText": "tall, well-muscled build with a firm chest, defined abs, strong shoulders and a narrow waist, smooth dark bottle-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "carmine-lacquered court half-plate with clawed shoulder guards",
+  "clothes": "a chipped carmine-lacquered breastplate moulded to his chest and buckled shut, fitted overlapping belly plates narrowing at the waist, pointed shoulder guards shaped like curling claws with tarnished silver edges, padded worn-black sleeves with scuffed elbows, close black breeches, carmine shin plates over black boots",
+  "palette": [
+   [
+    "carmine",
+    "#8e1f2f"
+   ],
+   [
+    "worn black",
+    "#2a2528"
+   ],
+   [
+    "tarnished silver",
+    "#9a9a9c"
+   ]
+  ],
+  "kit": "a huge floating scythe made of crimson light, its long curved blade glowing brightest along the edge",
+  "variant": "crimson light scythe",
+  "disposition": "Menacing",
+  "before": "A tyrant's court sorcerer whom whole provinces feared",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, dark riveted iron collar grips his neck above the breastplate, and a thick iron cuff on each wrist is chained up close to it on short links, keeping both hands near his collarbones.",
+  "jobPiece": "huge scythe of crimson light",
+  "keepsake": "",
+  "work": "Mage: cuts spell crystals into perfect shapes with a thin crimson blade"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Orc carpet-weaver thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind orc carpet weaver who helps every newcomer and serves his household with a glad heart.",
+  "personality": "kind, helpful, loyal, warm",
+  "expression": "a warm, open smile with friendly eyes",
+  "face": "a broad, pleasant, handsome adult orc face with warm clay-green skin, a rounded strong nose, full cheeks and thick soft brows; short blunt tusks; short wavy russet hair; a neat russet beard along a wide jaw; pointed ears; friendly light-brown eyes",
+  "body": "bara",
+  "bodyText": "big, powerful build with a broad full chest, sculpted abs, round shoulders and thick weaver's forearms, warm clay-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sleeveless tunic to the upper thigh, pieced from worn carpet scraps in faded madder and dull indigo with simple diamond patterns, its armholes frayed, stretched close over his broad chest and waist, a braided oat wool belt, close oat-coloured trousers darned at one knee, soft felt shoes",
+  "palette": [
+   [
+    "faded madder",
+    "#a2483f"
+   ],
+   [
+    "dull indigo",
+    "#46527a"
+   ],
+   [
+    "oat",
+    "#cdb98f"
+   ]
+  ],
+  "kit": "a long wooden loom shuttle trailing many fine glowing threads of crimson light",
+  "variant": "crimson-thread loom shuttle",
+  "disposition": "Devoted",
+  "before": "A carpet weaver with a small family workshop",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "loom shuttle with crimson light threads",
+  "keepsake": "a small wooden thread spool on a cord round his neck",
+  "work": "Mage: weaves protective crimson threads into plain cloaks for the company"
+ }
+]

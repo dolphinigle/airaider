@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-1",
+  "name": "Slavic hostel-keeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-spoken Slavic hostel keeper who does as she is asked and shelters frightened fighters.",
+  "personality": "gentle, obedient, patient, protective",
+  "expression": "a mild, warm look with a small, closed-mouth smile",
+  "face": "a Slavic face, a grown woman's, broad and lovely, with healthy fair skin, wide cheekbones, a straight sturdy nose, a softly squared jaw and full, gentle lips; walnut-brown hair in one very thick waist-long plait; calm brown eyes under soft dark brows",
+  "body": "voluptuous",
+  "bodyText": "tall and large-framed, with broad soft shoulders, a very full bust, wide hips and strong thighs, healthy fair skin on the hands and calves",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick, faded forest-green blanket poncho falling to the knee, its sides sewn shut with coarse flour-white yarn and its wide neck folded over, one large clay-brown patch on the front, over a clay-brown pleated homespun skirt with a ragged mid-calf hem; her hands, lower calves and feet are bare",
+  "palette": [
+   [
+    "faded forest green",
+    "#55705A"
+   ],
+   [
+    "clay brown",
+    "#94694E"
+   ],
+   [
+    "flour white",
+    "#E3DCCB"
+   ]
+  ],
+  "kit": "a smooth, round blessed hearthstone, trailing thin herb smoke, held in a knotted rope sling",
+  "variant": "blessed hearthstone sling",
+  "heritage": "slavic",
+  "skin": "healthy fair",
+  "dress": "northern",
+  "disposition": "Docile",
+  "before": "A pilgrim-hostel keeper on a mountain road",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided rawhide cord tied around her left ankle.",
+  "jobPiece": "a hearthstone in a rope sling",
+  "keepsake": "",
+  "work": "Priest: welcomes weary pilgrims and lays warm blessed stones in their cold hands"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Nordic shrine-attendant thrall",
+  "archetypeFamily": "dandere",
+  "twist": "Shy and earnest, this Nordic shrine attendant lets her white prayer ribbons speak for her.",
+  "personality": "shy, earnest, quiet, devout",
+  "expression": "a lowered, bashful gaze with a faint blush and softly closed lips",
+  "face": "a Nordic face, a grown woman's, delicate and fine-boned, with translucent fair skin, high cheekbones, a slim high-bridged nose and pale rose lips; pale ash-blond hair in a smooth chin-length bob, its fringe nearly touching her lowered lilac-grey eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, a graceful neck and translucent fair skin on the collarbones and calves",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thin but opaque frost-lilac linen shift, wrapped snug at the ribs and waist with crossed undyed white ribbons, a shallow wide neckline showing her collarbones, long narrow sleeves with frayed cuffs, a slim mid-calf skirt with a muted-moss mended band at the hem, and undyed cloth foot wraps",
+  "palette": [
+   [
+    "frost lilac",
+    "#B3ABC2"
+   ],
+   [
+    "undyed white",
+    "#E8E3D6"
+   ],
+   [
+    "muted moss",
+    "#7C8667"
+   ]
+  ],
+  "kit": "a slim, forearm-long birch branch tied with many long, plain white prayer ribbons",
+  "variant": "birch branch, prayer ribbons",
+  "heritage": "nordic",
+  "skin": "translucent fair",
+  "dress": "northern",
+  "disposition": "Shy",
+  "before": "A shrine attendant who tied prayers for sailors",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a ribboned birch branch",
+  "keepsake": "",
+  "work": "Priest: ties a white ribbon to the shrine's birch for each whispered prayer"
+ }
+]

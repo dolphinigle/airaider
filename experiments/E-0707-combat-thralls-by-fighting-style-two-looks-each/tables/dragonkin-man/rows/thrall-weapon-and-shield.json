@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Dragonkin night-watchman thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A neighbourly dragonkin watchman who looks out for everyone and is truly fond of his new household.",
+  "personality": "friendly, dependable, caring, content",
+  "expression": "a warm, easy smile with kind eyes",
+  "face": "a friendly, good-looking adult dragon face with matt moss-green scales and a butter-yellow jaw and throat, a medium-long, rounded, blunt snout, full strong cheeks, warm brown eyes; smooth medium grey-brown horns curving gently back; smooth sides, no ears; no head hair",
+  "body": "musclegut",
+  "bodyText": "a solid musclegut build, heavy shoulders, big arms and a big round butter-yellow belly, matt moss-green scales on the back and limbs, a thick moss-green tail with a low row of rounded plates",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick, boxy washed-blue sackcloth jacket quilted in wide upright channels, ending at the waist and closed over his chest and big belly with chunky wooden toggles, a plain round neck, pebble-grey cuffs turned back at the wrists, straw stuffing poking from one shoulder seam, loose pebble-grey trousers, flat straw sandals",
+  "palette": [
+   [
+    "washed blue",
+    "#7089a0"
+   ],
+   [
+    "pebble grey",
+    "#8e8b84"
+   ],
+   [
+    "old brass",
+    "#b08d45"
+   ]
+  ],
+  "kit": "a broad-bladed falchion with a plain wooden grip and a six-sided bronze shield with a dented rim",
+  "variant": "falchion, six-sided shield",
+  "disposition": "Devoted",
+  "before": "A city watchman who walked the night rounds",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "broad falchion and six-sided bronze shield",
+  "keepsake": "an old brass watch whistle on a cord round his neck",
+  "work": "Gladiator: guards his partner in team bouts and helps fallen opponents up"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Dragonkin militia-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "Frightened captives gather behind this fearless dragonkin militia captain, who still refuses to bow his head.",
+  "personality": "fearless, commanding, protective, stubborn",
+  "expression": "a hard, angry glare with a set jaw",
+  "face": "an adult dragon face with matt crimson scales and a charcoal lower jaw and throat, a deep, square snout, bony plates along the jaw, heavy sabre-curved black horns raked back, smooth sides to his head, no ears, no head hair, blazing gold eyes",
+  "body": "bara",
+  "bodyText": "a towering bara build, huge shoulders and bare arms, a deep charcoal-scaled chest and sculpted abs, matt crimson back and limbs, a thick crimson tail topped with charcoal spikes",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded leather, sleeveless",
+  "clothes": "a scuffed slate-blue hide jack set with rows of dark iron studs, buckled shut down the front from a low round neck to the hips, close over his broad chest and abs, one side patched with buff hide, his heavy arms bare, torn buff breeches ending below the knee, bare clawed feet",
+  "palette": [
+   [
+    "slate blue",
+    "#4c5d72"
+   ],
+   [
+    "faded buff",
+    "#c2a878"
+   ],
+   [
+    "dark iron",
+    "#4a4a4c"
+   ]
+  ],
+  "kit": "a curved short sword and a long, narrow slate-blue shield with an iron spike at its centre",
+  "variant": "spiked long shield",
+  "disposition": "Defiant",
+  "before": "A militia captain who defended three river villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, flat iron collar is locked round his neck, an iron cuff on each wrist is chained up close to it, and an iron fetter sits on each ankle with a short chain between them.",
+  "jobPiece": "curved short sword and spiked long shield",
+  "keepsake": "",
+  "work": "Gladiator: leads the outnumbered side in team battles and shields the fallen"
+ }
+]

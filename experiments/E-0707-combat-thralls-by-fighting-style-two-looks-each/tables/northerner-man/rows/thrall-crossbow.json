@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Nordic country-squire thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous Nordic country squire who accepts captivity quietly and treats every opponent with respect.",
+  "personality": "courteous, calm, resigned, honourable",
+  "expression": "a quiet, polite half-smile with tired, thoughtful eyes",
+  "face": "a handsome, mature Nordic face with fair skin, fine lines at the eyes, high cheekbones, a long high-bridged nose and a firm shaven chin; long silver-blond hair tied low at the nape; a neatly trimmed silver-blond moustache, no beard; thoughtful blue eyes",
+  "body": "mature",
+  "bodyText": "tall, well-kept older man's build with broad shoulders, a firm full chest and strong forearms, fair skin under thick silver-blond chest and body hair",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded hunting mantle",
+  "clothes": "a long heather-brown wool hunting mantle falling to mid-calf, its deep hood down, with wide arm slits, fastened closed down the front with horn-cream toggles, one of them missing, the hem faded and mud-stained, over a faded-forest wool shirt, thick faded-forest wool trousers and worn brown hide boots",
+  "palette": [
+   [
+    "heather brown",
+    "#7d6358"
+   ],
+   [
+    "faded forest",
+    "#57664a"
+   ],
+   [
+    "horn cream",
+    "#cbb994"
+   ]
+  ],
+  "kit": "a walnut hunting crossbow with a small iron crank winder and a belt case of short bolts",
+  "variant": "crank-wound hunting crossbow",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "standard",
+  "disposition": "Resigned",
+  "before": "A country squire who hunted his own land",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "hunting crossbow with a crank winder",
+  "keepsake": "",
+  "work": "Marksman: splits thin wooden wands with single, carefully aimed crossbow bolts"
+ }
+]

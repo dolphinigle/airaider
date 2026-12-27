@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Dragonkin boar-hunter thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "Sunny and willing, a big dragonkin boar hunter beams whenever somebody finds him something useful to do.",
+  "personality": "sunny, willing, simple, good-natured",
+  "expression": "a wide, open, beaming smile",
+  "face": "a cheerful, handsome adult dragon face with glossy bronze-gold scales and a cream jaw and throat, a short, broad, sturdy snout, a strong square chin, bright green eyes; thick short dark-brown horns swept back; smooth sides, no ears; no head hair",
+  "body": "bara",
+  "bodyText": "a huge bara build, a very wide chest, thick arms and sculpted abs in smooth cream, glossy bronze-gold scales on the back and limbs, a thick bronze tail with a row of short spikes",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a stretched sackcloth-tan singlet with a very low scooped neck and huge ragged armholes, baring most of his wide chest and ribs, clinging over his abs and tucked into snug bark-brown breeches, one faded leaf-green patch on the thigh, a flat green cord belt with nothing hanging from it, bare calves and clawed feet",
+  "palette": [
+   [
+    "sackcloth tan",
+    "#b59b72"
+   ],
+   [
+    "bark brown",
+    "#5f4632"
+   ],
+   [
+    "faded leaf green",
+    "#7d8b58"
+   ]
+  ],
+  "kit": "a stout boar spear with a broad leaf-shaped iron head and a short crossbar below it",
+  "variant": "boar spear",
+  "disposition": "Docile",
+  "before": "A beater who drove boar on a lord's hunts",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "broad-headed boar spear",
+  "keepsake": "",
+  "work": "Gladiator: stops charging arena beasts with his spear and waves to the stands",
+  "lowerGarment": "snug bark-brown breeches"
+ }
+]

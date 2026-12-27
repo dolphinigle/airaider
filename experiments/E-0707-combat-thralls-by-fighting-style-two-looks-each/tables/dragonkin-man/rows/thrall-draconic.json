@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Dragonkin standard-bearer thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "Quietly proud and always dependable, a dragonkin standard bearer serves his new master with a steadfast heart.",
+  "personality": "loyal, dependable, dignified, quietly proud",
+  "expression": "a calm, steady gaze with a faint proud smile",
+  "face": "a handsome, noble adult dragon face with glossy ruby-red scales, a silver lower jaw and throat, a long, straight snout, clear grey eyes, and long silver-tipped dragon horns raked back; smooth sides to his head, no ears; no head hair: smooth red scales over his crown",
+  "body": "hunk",
+  "bodyText": "tall scaled build, broad shoulders, firm chest, defined abs, narrow waist, ruby-red scales with a silver belly, a ruby tail with silver plates along the top",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "lamellar coat",
+  "clothes": "a dented silver-blue lamellar coat closed from collar to mid-thigh, its rows of small steel plates laced with faded peach cords, a few plates missing at the hip, square lamellar shoulder guards, close deep-grey padded sleeves, straight deep-grey trousers and scuffed deep-grey boots",
+  "palette": [
+   [
+    "silver blue",
+    "#8199b3"
+   ],
+   [
+    "faded peach",
+    "#d9a684"
+   ],
+   [
+    "deep grey",
+    "#4d5157"
+   ]
+  ],
+  "kit": "a grown white-and-red dragon spirit, tiger-sized, with a ribbon-long body and a flowing red mane",
+  "variant": "ribbon-long dragon spirit",
+  "disposition": "Devoted",
+  "before": "A standard bearer of a disbanded border regiment",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A flat woven hemp cord is tied round his left wrist.",
+  "jobPiece": "a white-and-red dragon spirit",
+  "keepsake": "",
+  "work": "Priest: carries the sacred banner in processions, his dragon spirit winding beside him"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Dragonkin cheese-maker thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "Tender-hearted and trusting, this round dragonkin cheese maker is happy where he is, beside his great gentle dragon.",
+  "personality": "tender, trusting, contented, affectionate",
+  "expression": "a soft, open smile with warm, happy eyes",
+  "face": "a sweet, broad adult dragon face with milk-white scales, a peach lower jaw and throat, a short, broad, rounded snout, big warm hazel eyes, and short, smooth, thick dragon horns curving back; smooth sides to his head, no ears; no head hair: smooth white scales over his crown",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy arms and soft broad shoulders, milk-white scales with a peach chest and belly, a thick, smooth white tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a huge soft mint-green blanket shawl folded over both shoulders to the elbows, crossed high over his chest and round belly and knotted behind his waist, edged with a thick butter-yellow wool fringe, closed to the throat, his heavy forearms bare, very wide cloud-grey pleated trousers frayed at the ankles, bare clawed feet",
+  "palette": [
+   [
+    "soft mint",
+    "#a9c4a4"
+   ],
+   [
+    "cloud grey",
+    "#b9bcc0"
+   ],
+   [
+    "butter yellow",
+    "#dfc67e"
+   ]
+  ],
+  "kit": "a broad, grown lavender dragon spirit, tiger-sized, with a cream belly, folded wings and gentle eyes",
+  "variant": "broad lavender dragon spirit",
+  "disposition": "Content in slavery",
+  "before": "A cheese maker from a misty high valley",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a broad lavender dragon spirit",
+  "keepsake": "a small copper bell on a butter-yellow ribbon",
+  "work": "Priest: offers fresh milk and cheese at the altar beside his gentle dragon spirit"
+ }
+]

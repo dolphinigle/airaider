@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-1",
+  "name": "European charcoal-burner thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling European charcoal burner who resents every bell and bout, and keeps the barracks warm regardless.",
+  "personality": "grumpy, blunt, resentful, dependable",
+  "expression": "a heavy scowl, lips pressed to one side",
+  "face": "a European face with fair skin dusted with soot across the cheeks, a wide jaw, a short sturdy nose, thick low brows and full, sulky lips; scowling green eyes; dark auburn hair in a thick, bushy low tail with rough loose strands",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a clear waist and round hips, strong forearms, fair skin smudged with soot at the hands",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy, loose charcoal-grey sackcloth robe falling to the shins, with a thick rolled collar standing wide of the neck, long broad sleeves turned back in smoke-beige cuffs, a wide scorched-rust cloth belt wound twice round the waist, small ember holes along the frayed hem, and smoke-beige foot wraps in plain wooden clogs",
+  "palette": [
+   [
+    "charcoal grey",
+    "#55514f"
+   ],
+   [
+    "scorched rust",
+    "#94523a"
+   ],
+   [
+    "smoke beige",
+    "#b9ab95"
+   ]
+  ],
+  "kit": "a round black iron brazier basket on a short chain handle, heaped with glowing orange charcoal",
+  "variant": "charcoal brazier basket",
+  "work": "Mage: heats the tower's cauldrons with glowing coals, grumbling at every one",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A charcoal burner who worked the deep forest",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A thick, rough dark iron collar sits round her neck, and two heavy chains run down from its front, one to the iron manacle on her left wrist and one to the iron manacle on her right wrist.",
+  "jobPiece": "brazier basket of glowing charcoal",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Roman fire-hoop performer thrall",
+  "archetypeFamily": "genki",
+  "twist": "Bright from morning to night, this Roman festival performer cheers her opponents as loudly as her friends.",
+  "personality": "cheerful, energetic, generous, fearless",
+  "expression": "a wide, open smile with bright eyes",
+  "face": "a Roman face, grown and lively, with rosy fair skin, a slim oval shape, a high-bridged nose with a rounded tip, lifted dark brows and a broad smiling mouth; sparkling hazel eyes; black curls in a tall, full ponytail with short ringlets at the temples",
+  "body": "slender",
+  "bodyText": "tall and lithe, long legs, a narrow waist, light dancer's muscle along her sides and thighs, rosy fair skin on her bare arms, flanks and legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short dull-orange sacking tabard with a high neck, hanging in one front and one back panel to the upper thigh, both flanks open from underarm to hem and tied at ribs and hip with faded-yellow cords, over close warm-brown cloth drawers, the hem ragged and singed; arms, sides, legs and feet bare",
+  "palette": [
+   [
+    "faded yellow",
+    "#d6b45a"
+   ],
+   [
+    "dull orange",
+    "#c47a45"
+   ],
+   [
+    "warm brown",
+    "#75513a"
+   ]
+  ],
+  "kit": "a pair of arm-wide iron hoops with cloth-wrapped grips, their rims burning with bright orange flame",
+  "variant": "burning hoops",
+  "work": "Mage: lights the tower's high lamps by tossing small rings of flame",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A fire-hoop performer at city festivals",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "pair of burning hoops",
+  "keepsake": "a string of small copper bells round one ankle"
+ }
+]

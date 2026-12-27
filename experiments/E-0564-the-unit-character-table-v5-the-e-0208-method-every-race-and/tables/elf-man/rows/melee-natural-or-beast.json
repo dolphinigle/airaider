@@ -35,7 +35,9 @@
   "kit": "bare fists",
   "variant": "maned lion form",
   "work": "Mining: breaks ore out of the rock face and hauls the full carts at the mine",
-  "transform": "a huge golden lion-man, massively muscled, with short golden fur, a great fiery orange mane, heavy claws, long fangs and burning gold eyes, the purple loincloth and gold arm bands stretched to fit"
+  "transform": "a huge golden lion-man, massively muscled, with short golden fur, a great fiery orange mane, heavy claws, long fangs and burning gold eyes, the purple loincloth and gold arm bands stretched to fit",
+  "form": "anthro",
+  "animal": "Lion"
  },
  {
   "kind": "merc",
@@ -73,7 +75,9 @@
   "kit": "a short black wooden cudgel with a dull silver cap",
   "variant": "black hound form",
   "work": "Cooking: carves the roasts and serves the tables in the mess hall",
-  "transform": "a tall, sleek black hound-man, lean-waisted and deep-chested, with short glossy black fur, upright pointed ears, strong jaws, dark claws and glowing amber eyes, the green jacket strained open at the chest and the black collar band still on"
+  "transform": "a real, huge black hound with short glossy fur and glowing amber eyes, the silver-buckled collar round its neck",
+  "form": "animal",
+  "animal": "Black hound"
  },
  {
   "kind": "merc",
@@ -111,7 +115,9 @@
   "kit": "a plain peat-brown wooden walking stick, waist-high",
   "variant": "white-antlered stag form",
   "work": "Nature: prunes the orchard trees and gathers the fruit on the farm",
-  "transform": "a tall, graceful stag-man, long-limbed and sinewy, with dark brown fur, a pale grey ruff at the neck, white antlers swept back over the head, black hooves and softly glowing pale green eyes, the linen robe drawn tight across the shoulders"
+  "transform": "a feral stag beast, huge and hunched: a real stag's head, giant white antlers, glowing white eyes and dark fur, the rags of his green robe still on him",
+  "form": "feral",
+  "animal": "White-antlered stag"
  },
  {
   "kind": "merc",
@@ -120,7 +126,7 @@
   "id": "melee-natural-or-beast-4",
   "name": "Elf satyr-form reveller",
   "archetypeFamily": "lecher",
-  "twist": "A lusty, laughing elf who becomes a horned satyr beast and flirts before every fight.",
+  "twist": "A lusty, laughing elf who grows a satyr's horns and goat legs and flirts before every fight.",
   "personality": "lusty, merry, shameless, good-natured",
   "expression": "flushed cheeks, an open, hungry grin and half-lidded eyes",
   "face": "tanned skin flushed across the cheeks and nose, pointed ears, thick dark brown curls tumbling over the forehead, a short curly dark beard, hungry violet eyes, thick arched brows, a broad nose, full lips",
@@ -149,7 +155,9 @@
   "kit": "bare hands",
   "variant": "ram-horned satyr form",
   "work": "Alchemy: boils, scents and cuts herbal soap in the alchemy workshop",
-  "transform": "a towering, handsome satyr with a massive bare tanned chest, thick curled ram horns, shaggy tan fur from the hips down, dark cloven hooves, a short tufted tail and glowing violet eyes, the grape toga still pinned at one shoulder and the tan breeches stretched tight and torn off at the knee",
-  "lowerGarment": "tight low tan breeches of fitted wool"
+  "transform": "himself with great curled ram horns and shaggy tan goat legs with dark hooves",
+  "lowerGarment": "tight low tan breeches of fitted wool",
+  "form": "partial",
+  "animal": "Satyr"
  }
 ]

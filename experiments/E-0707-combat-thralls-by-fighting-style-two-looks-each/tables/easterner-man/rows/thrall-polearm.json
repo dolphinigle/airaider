@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Japanese town-constable thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A decent, neighbourly Japanese town constable who would rather catch a man than hurt him.",
+  "personality": "decent, friendly, dutiful, patient",
+  "expression": "a warm, open smile with attentive eyes",
+  "face": "a Japanese face with light tan skin, a clean-shaven rectangular shape, a straight medium nose, a gently rounded chin and smile lines beside a wide mouth; friendly brown eyes under soft straight brows; short, side-swept warm brown hair",
+  "body": "hunk",
+  "bodyText": "a trim, athletic build with a full chest, firm shoulders, a tight waist and strong runner's thighs, light tan skin on the throat and hands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "constable's uniform",
+  "clothes": "a faded slate constable's jacket crossed over the chest and cut close to his chest and waist, elbows patched in darker cloth, its sleeves tied back to the forearm with dull-white cords; a flat black cloth belt; close-fitting worn-black leggings gone grey at the knees; scratched iron-strip shin guards and black split-toed boots",
+  "palette": [
+   [
+    "faded slate",
+    "#5f6f80"
+   ],
+   [
+    "worn black",
+    "#33343a"
+   ],
+   [
+    "dull white",
+    "#cfcabd"
+   ]
+  ],
+  "kit": "a head-high constable's catch pole with a forked iron head, short barbs below it and a dark wooden shaft",
+  "variant": "barbed catch pole",
+  "work": "Gladiator: catches armed opponents by the sleeve and pins them down unhurt",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A town constable who knew every street",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a barbed catch pole",
+  "keepsake": "a white sleeve cord from his old uniform"
+ }
+]

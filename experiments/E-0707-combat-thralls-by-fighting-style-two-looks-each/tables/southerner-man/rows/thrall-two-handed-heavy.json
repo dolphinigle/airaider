@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Indian gong ringer thrall",
+  "archetypeFamily": "daddy",
+  "twist": "Warm and protective, this Indian palace gong ringer keeps frightened new captives close beside him.",
+  "personality": "warm, protective, patient, steady",
+  "expression": "a gentle, reassuring smile with crinkled eyes",
+  "face": "an Indian face, warm brown skin, short black waves streaked with grey, a full rounded black beard greying at the chin, kind dark brown eyes with laugh lines, thick soft brows, a broad straight nose, full cheeks",
+  "body": "bear",
+  "bodyText": "a big, heavy brown body, broad round shoulders, thick strong forearms, a deep soft chest over a wide solid belly, sturdy legs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "palace servant's pull-over livery smock with a contrasting yoke, southern dress",
+  "clothes": "a hip-length faded-marigold palace livery smock pulled on over the head, roomy over his big chest and belly, a broad old-maroon yoke with a worn scalloped edge covering both shoulders, wide sleeves ending at the elbow, one darned side seam, straight worn-cream cotton trousers banded in maroon at the ankles, flat scuffed hide shoes",
+  "palette": [
+   [
+    "faded marigold",
+    "#c9973f"
+   ],
+   [
+    "old maroon",
+    "#6b2e33"
+   ],
+   [
+    "worn cream",
+    "#d9ccb0"
+   ]
+  ],
+  "kit": "a great two-handed gong mallet, its huge round wooden head bound with brass bands",
+  "variant": "brass-bound gong mallet",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A palace gong ringer who raised four sons",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff closes round each thick wrist, the two cuffs separate and with no chain between them.",
+  "jobPiece": "great gong mallet",
+  "keepsake": "a small brass whistle on a cord round his neck",
+  "work": "Gladiator: shields nervous newcomers in team bouts and flattens attackers with his mallet"
+ }
+]

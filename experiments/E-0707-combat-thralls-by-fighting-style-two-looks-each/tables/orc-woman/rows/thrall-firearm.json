@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-1",
+  "name": "Orc levy-deserter thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A brash orc deserter who laughs at the whip and bows to no officer or master.",
+  "personality": "brash, rebellious, fearless, mocking",
+  "expression": "a mocking, crooked sneer, eyes blazing",
+  "face": "a bold adult orc face with dark bottle-green skin, a strong angular jaw, a straight nose with a wide bridge, full dark lips, two large sharp tusks and pointed ears; crimson eyes under slanted pale brows; white-blond hair, one side shaved, the rest swept long to the other",
+  "body": "voluptuous",
+  "bodyText": "a big, powerful figure with a very full bust, wide hips, thick strong thighs and muscular arms, dark bottle-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a storm-teal soldier's shirt with slashed sleeves, open low at the front over firm tar-black cloth wraps that bind the chest, its tails knotted at the waist, a strip of frayed dirty-gold braid left on one shoulder, a wide dirty-gold cloth belt, and loose tar-black trousers ragged at the shins above bare feet",
+  "palette": [
+   [
+    "storm teal",
+    "#2e6f78"
+   ],
+   [
+    "tar black",
+    "#26262a"
+   ],
+   [
+    "dirty gold",
+    "#b8933f"
+   ]
+  ],
+  "kit": "a short flintlock blunderbuss with a flared iron barrel and a dark wooden stock, and a dented powder horn",
+  "variant": "short iron blunderbuss",
+  "disposition": "Defiant",
+  "before": "A levy soldier who struck her cruel captain and deserted",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "Heavy, rough iron bracers cover both her forearms, joined to each other by a thick iron chain, and she wears a riveted iron collar round her neck.",
+  "jobPiece": "a short iron blunderbuss",
+  "keepsake": "",
+  "work": "Marksman: blasts a row of clay jugs to pieces and jeers at the judges"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Orc fort-gunner thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "Her glare alarms strangers, but this bashful orc gunner blushes at praise and loves small animals.",
+  "personality": "bashful, kind, quiet, dependable",
+  "expression": "a stern glare softened by a deep blush",
+  "face": "a striking adult orc face with dusky forest-green skin, a long firm jaw, hollowed cheeks with a faint blush, a sharp straight nose, two long slim tusks and pointed ears; narrow pale yellow eyes; long, straight dark purple hair with a fringe shading the eyes",
+  "body": "athletic",
+  "bodyText": "tall and toned with firm broad shoulders, a strong waist, sporty muscle in the arms and strong thighs, dusky forest-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "banded steel cuirass over quilted sleeves",
+  "clothes": "a closed cuirass of broad, overlapping cocoa-enamelled steel bands, dented and chipped at the edges, shaped to her bust and waist, with matching banded hip guards, over thick quilted canvas-cream sleeves, a soft faded lavender scarf at the neck, straight cream canvas trousers with darned knees, and sturdy cocoa-brown boots",
+  "palette": [
+   [
+    "cocoa",
+    "#5f4436"
+   ],
+   [
+    "canvas cream",
+    "#e8dcc2"
+   ],
+   [
+    "lavender",
+    "#b8a4cf"
+   ]
+  ],
+  "kit": "a heavy long-barrelled matchlock hook gun with an iron hook beneath the barrel and a plain wooden stock",
+  "variant": "long hook gun",
+  "disposition": "Shy",
+  "before": "A fort gunner who guarded a mountain gate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears only a thin rough-hide collar round her neck, tied at the side with a short cord.",
+  "jobPiece": "a heavy long-barrelled hook gun",
+  "keepsake": "",
+  "work": "Marksman: rings a distant bell with one shot, then blushes at the applause"
+ }
+]

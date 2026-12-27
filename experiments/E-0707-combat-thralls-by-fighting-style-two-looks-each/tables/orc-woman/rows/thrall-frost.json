@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Orc ice-sledge driver thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, hearty orc sledge driver who laughs loudly and flirts frankly with the guards.",
+  "personality": "hearty, flirtatious, frank, warm, fearless",
+  "expression": "a flushed, open-mouthed grin with warm half-lidded eyes",
+  "face": "a handsome, full-cheeked adult orc face with fresh mid-green skin and a deep flush over the cheeks and nose, a broad nose, a wide full-lipped mouth, two sturdy short tusks and pointed ears; bright blue eyes; golden-brown hair in big tousled waves, half pinned up",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, sturdy arms and broad shoulders from hauling, fresh green skin flushed pink across the chest",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a weather-stained powder-blue linen blouse, unlaced to a low neckline and slipping off both shoulders, its full sleeves pushed above the elbows, tucked into a wide malt-brown cloth waistband, over a patched malt-brown wool skirt hitched to mid-thigh on one side, with frayed snow-white wool stockings and felt-wrapped shoes",
+  "palette": [
+   [
+    "powder blue",
+    "#a9c6dc"
+   ],
+   [
+    "malt brown",
+    "#80512f"
+   ],
+   [
+    "snow white",
+    "#f4f6f5"
+   ]
+  ],
+  "kit": "a large curved drinking horn with a pewter rim, thick with frost and breathing a stream of icy mist",
+  "variant": "frost-breathing horn",
+  "disposition": "Charmer",
+  "before": "A sledge driver who hauled lake ice to the city",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a frosted drinking horn",
+  "keepsake": "a small brass sledge bell on a cord round her neck",
+  "work": "Mage: cools overheated spell crystals with long icy breaths from her drinking horn"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Elf gamekeeper thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A sweet-voiced elf gamekeeper who adores one chosen master and watches everyone who comes near.",
+  "personality": "sweet, devoted, jealous, watchful",
+  "expression": "a tender closed-lip smile, wide unblinking eyes, a faint blush",
+  "face": "an adult elf face with very pale skin, a smooth oval outline, high cheekbones, a small straight nose and soft rose lips; pointed ears; wide crimson eyes with long dark lashes under thin, gently arched brows; long dusty-pink hair in one low, loose tail with a deep side fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light archer's muscle in the arms, very pale smooth skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug, sleeveless hip-length jerkin cut from an old faded black wool cloak, its ragged high collar round the throat, closed in front with ash-grey cord ties and bound at the waist with ash-grey cloth; close dull-rose wool trousers patched at one thigh; soft faded black cloth shoes tied at the ankle; only arms and face bare",
+  "palette": [
+   [
+    "faded black",
+    "#3a363a"
+   ],
+   [
+    "dull rose",
+    "#a8707c"
+   ],
+   [
+    "ash grey",
+    "#8f8b88"
+   ]
+  ],
+  "kit": "a black lacquered reflex bow with a dull-rose cord grip, and a narrow black quiver of grey-feathered arrows at the hip",
+  "variant": "lacquered reflex bow",
+  "disposition": "Obsessive",
+  "before": "A gamekeeper who lived alone in a remote forest",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope wound several times round each wrist with a short slack length between them, and a rawhide cord collar, its front smooth and plain all the way round.",
+  "jobPiece": "a black lacquered reflex bow",
+  "keepsake": "",
+  "work": "Marksman: splits a row of slim wands with arrows to please her master"
+ }
+]

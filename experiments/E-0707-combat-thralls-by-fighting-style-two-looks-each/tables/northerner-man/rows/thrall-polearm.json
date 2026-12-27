@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Nordic eel-fisherman thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Nordic eel fisherman who stays cheerful as long as there is a good supper ahead.",
+  "personality": "jolly, hearty, hopeful, easily pleased",
+  "expression": "a broad, hungry grin with bright eyes",
+  "face": "a Nordic face with rosy fair skin, freckles across a rounded nose, high full cheeks and a wide smiling mouth; bright blue eyes under light bushy brows; springy strawberry-blond curls, a short round strawberry-blond beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and sturdy legs, rosy freckled fair skin under thick strawberry-blond chest and belly hair",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shrunken patterned jersey tight over the belly",
+  "clothes": "a shrunken old-cream wool fisherman's jersey with bands of faded navy diamonds, stretched tight over his chest and round belly, its neck loose enough to show curling chest hair, sleeves darned at the elbows, close worn-black wool breeches to the knee, thick cream stockings, scuffed black ankle boots",
+  "palette": [
+   [
+    "old cream",
+    "#d3c7a8"
+   ],
+   [
+    "faded navy",
+    "#3e4c66"
+   ],
+   [
+    "worn black",
+    "#33322f"
+   ]
+  ],
+  "kit": "an eel spear with a wide fan of flat barbed iron prongs on a head-high ash pole",
+  "variant": "many-pronged eel spear",
+  "heritage": "nordic",
+  "skin": "fair, rosy, freckled",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Cheerful survivor",
+  "before": "An eel fisherman who smoked his own catch",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "many-pronged eel spear",
+  "keepsake": "",
+  "work": "Gladiator: pins his opponent's weapon to the sand with his wide eel spear"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "Wolfkin tannery street-fighter thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky wolfkin street fighter who swings two iron batons and refuses to kneel to anyone.",
+  "personality": "cocky, rebellious, fearless, hot-tempered",
+  "expression": "mocking sneer that bares his gold fang, hard glare",
+  "face": "a rugged, roguish adult wolf's face with black fur and a smoke-grey muzzle, bright orange eyes, one gold upper fang; a tall cobalt-blue mohawk growing out of his crown fur, standing up between the ears",
+  "body": "bara",
+  "bodyText": "bara furry build, thick neck and huge shoulders, black fur, a smoke-grey furry chest, sculpted abs, powerful thighs, a thick black tail",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "draped knee-length faded-brick wrap trousers made from one long ragged cloth, wound close round his hips, drawn between the legs and tucked flat behind, smooth and snug across the front with nothing hanging from it, a broad soot-black border along the torn hems, an ash-grey wrap round his left calf, chest and paws bare",
+  "palette": [
+   [
+    "faded brick",
+    "#9a4a3a"
+   ],
+   [
+    "ash grey",
+    "#8c8883"
+   ],
+   [
+    "soot black",
+    "#2e2b2b"
+   ]
+  ],
+  "kit": "a matched pair of short, heavy iron batons with ash-grey cloth-wrapped grips",
+  "variant": "paired iron batons",
+  "disposition": "Defiant",
+  "before": "A street fighter from the tannery quarter",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit, taut across his chest, to a ring between his shoulder blades, an iron manacle on each wrist, a riveted iron collar with a smooth, plain front.",
+  "jobPiece": "paired iron batons",
+  "keepsake": "",
+  "lowerGarment": "draped knee-length faded-brick wrap trousers",
+  "work": "Gladiator: beats down bigger opponents with fast batons and taunts the guards",
+  "mark": "fang or ear: one gold upper fang"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Wolfkin hop-farmer thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A hearty wolfkin hop farmer who loves good food and ale and fights with two sickles.",
+  "personality": "hearty, contented, generous, easygoing",
+  "expression": "broad, warm smile, bright contented eyes",
+  "face": "a cheerful, handsome adult Saint Bernard's face with russet-and-white fur, a white muzzle and a white blaze between dark eye patches, warm hazel-brown eyes, folded russet ears; short smooth fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, russet fur, a white furry chest and belly, thick forearms, a bushy white-tipped tail",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested in snug harvest breeches with one shoulder strap",
+  "clothes": "snug faded-amber wool harvest breeches fitted smooth across the front and cut at the knee, green stains on both thighs and a barrel-brown patch at one hip, one broad hop-green cloth strap over his left shoulder, a flat barrel-brown waistband under his belly with nothing hanging from it, chest, belly and arms bare",
+  "palette": [
+   [
+    "faded amber",
+    "#c48a3a"
+   ],
+   [
+    "hop green",
+    "#7c8450"
+   ],
+   [
+    "barrel brown",
+    "#6b4a30"
+   ]
+  ],
+  "kit": "a matched pair of curved hop-cutting sickles with worn barrel-brown wooden handles",
+  "variant": "paired hop sickles",
+  "disposition": "Content in slavery",
+  "before": "A hop farmer who supplied the mountain breweries",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain iron cuff sits on each of his wrists, with no chain between them.",
+  "jobPiece": "paired hop-cutting sickles",
+  "keepsake": "",
+  "lowerGarment": "snug faded-amber wool harvest breeches fitted smooth across the front and cut at the knee",
+  "work": "Gladiator: hooks weapons out of his opponents' hands with two quick sickles",
+  "mark": ""
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Roman magistrate's-escort thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unbending Roman official escort who obeys his master's every word and trusts his vow to shield him.",
+  "personality": "unquestioning, loyal, stern, dutiful",
+  "expression": "a stern, fixed stare with a firmly set jaw",
+  "face": "a Roman face, an imposing man in his thirties; fair skin; black hair in a short, perfectly even fringe; unwavering dark-grey eyes under low straight brows, a large straight nose, a wide clean-shaven jaw and a deep, heavy chin",
+  "body": "bara",
+  "bodyText": "towering, massively muscled build with a huge chest, sculpted abs, a thick neck and pillar-like legs, fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "scale, long black-iron scale coat with a draped official's cloth, western dress",
+  "clothes": "a long coat of overlapping black-iron scales, shut from collarbone to knee and moulded over his huge chest, several scales dented or missing at the hem, short scale sleeves over bare forearms, a faded imperial-purple cloth draped over the left shoulder, a wide dull-bronze belt, bronze-studded sandals with scuffed straps",
+  "palette": [
+   [
+    "black iron",
+    "#3a3b40"
+   ],
+   [
+    "faded imperial purple",
+    "#6c4778"
+   ],
+   [
+    "dull bronze",
+    "#8a6f45"
+   ]
+  ],
+  "kit": "a heavy blank bronze oath tablet as wide as his chest, raising a hazy bronze-coloured ward of vows",
+  "variant": "bronze oath tablet",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A sworn lictor who escorted a city magistrate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin, plain rawhide collar sits close round his neck above the scale coat, tied at the front with a short cord.",
+  "jobPiece": "a heavy blank bronze oath tablet",
+  "keepsake": "",
+  "work": "Priest: witnesses visitors' solemn vows and seals each one upon his bronze tablet"
+ }
+]

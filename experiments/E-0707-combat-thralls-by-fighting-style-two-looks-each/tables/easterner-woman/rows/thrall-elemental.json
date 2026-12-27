@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-2",
+  "name": "Korean tea-picker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "Smiling and dreamy, this Korean tea picker trusts everyone she meets and often forgets which side is hers.",
+  "personality": "dreamy, trusting, cheerful, forgetful",
+  "expression": "a soft, sleepy smile with a faraway look",
+  "face": "a Korean face, a grown woman with fair skin, a wide soft oval face with full cheeks, a low rounded nose and full peach lips; sleepy leaf-green eyes under soft straight brows; fluffy pale-pink hair to the shoulders with a small loose top knot",
+  "body": "voluptuous",
+  "bodyText": "fair skin with a warm flush at the shoulders, a very full bust, a soft waist, wide hips and soft strong thighs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short, loose shift dress of tea-green linen in three ragged tiers, gathered on a thick clay-pink cord along a wide, low neckline below the bare shoulders, cleavage showing, with split, fluttering milky-cream sleeves, one big cream patch on the lowest tier, the frayed hem at mid-thigh; bare legs, straw sandals",
+  "palette": [
+   [
+    "tea green",
+    "#8fae6a"
+   ],
+   [
+    "milky cream",
+    "#f2e8cf"
+   ],
+   [
+    "clay pink",
+    "#c98a74"
+   ]
+  ],
+  "kit": "a round black iron tea kettle with a looped handle, thick pale-green steam curling from its spout",
+  "variant": "tea-steam magic",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A tea picker on a misty hillside farm",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an iron kettle of magic steam",
+  "keepsake": "",
+  "work": "Mage: brews enchanted steam that wakes the tower's sleeping crystals"
+ }
+]

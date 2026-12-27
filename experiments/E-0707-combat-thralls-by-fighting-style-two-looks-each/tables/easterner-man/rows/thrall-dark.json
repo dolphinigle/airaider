@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Chinese shadow-play master thrall",
+  "archetypeFamily": "showman",
+  "twist": "A theatrical Chinese shadow-play master who gives the roughest crowd his very best show.",
+  "personality": "theatrical, proud, charming, tireless",
+  "expression": "a sly, inviting smile with one brow lifted high",
+  "face": "a Chinese face with fair skin, high sharp cheekbones, a slim high-bridged nose, a clean pointed jaw and long dark red-brown eyes lined in black stage paint; black hair with crimson ends, falling long on one side and cut short on the other",
+  "body": "hunk",
+  "bodyText": "graceful hunk build, fair skin, firm rounded chest, defined abs, a trim waist and strong shoulders with long, expressive hands",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "chest cutout, stage robe",
+  "clothes": "a faded black-crimson stage robe to the shins, closed to a stiff high collar, with a large oval opening baring the chest, faded-crimson lining in the wide sleeves, the left one torn to the elbow, worn lamp-amber cloud embroidery along the edges, a flat crimson sash, slim black trousers and scuffed cloth boots",
+  "palette": [
+   [
+    "stage black",
+    "#29262d"
+   ],
+   [
+    "faded crimson",
+    "#92303f"
+   ],
+   [
+    "lamp amber",
+    "#c79345"
+   ]
+  ],
+  "kit": "shadow magic: small flat shadow-play beasts, a tiger and a crane with cut-out patterns, cast from his hands",
+  "variant": "shadow-play beasts",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "A shadow-play master with his own stage",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A narrow dark iron cuff sits on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "shadow-play beasts",
+  "keepsake": "a thin bamboo puppet rod tucked in his sash",
+  "work": "Mage: casts moving shadow beasts on a screen to show apprentices each monster"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Japanese shadow-blade bodyguard thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "Loyal to the marrow, a grave Japanese bodyguard guards his new master as carefully as his old.",
+  "personality": "loyal, grave, watchful, dutiful",
+  "expression": "a level, serious gaze with a firmly closed mouth",
+  "face": "a Japanese face with light tan skin, a broad square jaw, heavy level brows, a strong straight nose and deep-set, single-lidded dark red eyes; blue-black hair in a short topknot and a closely trimmed beard along the jaw",
+  "body": "bara",
+  "bodyText": "massive bara build, light tan skin, a deep, heavy chest, sculpted abs, wide shoulders, thick forearms and solid, powerful thighs",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "samurai armour, lacquered cuirass",
+  "clothes": "a battered plum-black lacquered samurai cuirass, shut high over chest and belly and laced with dull-violet cords, broad chipped plates on both shoulders, a short plated skirt guard, a worn-grey quilted under-jacket with long close sleeves, loose grey trousers tied at the knee, scratched plum-black shin guards and straw sandals",
+  "palette": [
+   [
+    "plum black",
+    "#382c3d"
+   ],
+   [
+    "dull violet",
+    "#7a6a94"
+   ],
+   [
+    "worn grey",
+    "#8d8b8c"
+   ]
+  ],
+  "kit": "shadow magic: a row of black shadow blades rising from the floor, curved like samurai swords",
+  "variant": "rising shadow blades",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A bodyguard to an old lord without heirs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "black shadow blades",
+  "keepsake": "",
+  "work": "Mage: seals dangerous cursed relics inside boxes of solid black shadow"
+ }
+]

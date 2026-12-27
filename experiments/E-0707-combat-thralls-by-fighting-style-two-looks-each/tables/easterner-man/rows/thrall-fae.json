@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Korean pine-forest keeper thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "At peace wherever he sits, a wise old Korean pine keeper trusts the fairies to guide him.",
+  "personality": "wise, serene, patient, kindly",
+  "expression": "a faint, peaceful smile with half-closed eyes",
+  "face": "a Korean face, handsome and mature, with fair, finely lined skin, high smooth cheekbones, a straight slender nose and calm single-lidded sage-green eyes; long silver hair in a loose low knot, a few strands free at the temples; a soft, short silver beard",
+  "body": "mature",
+  "bodyText": "mature, upright build, still firm and well-kept, straight shoulders, a flat chest, lean strong forearms and long hands, fair, finely lined skin",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick moss-green wool blanket wrapped as a long gown to the ankles and pegged over his left shoulder with a plain wooden pin, its edge frayed; under it a pine-brown hemp robe crossed at the chest, with wide wrist-length sleeves and mushroom-beige patches at the elbows; flat straw sandals",
+  "palette": [
+   [
+    "moss green",
+    "#66744d"
+   ],
+   [
+    "pine brown",
+    "#6e4f3a"
+   ],
+   [
+    "mushroom beige",
+    "#c9b79b"
+   ]
+  ],
+  "kit": "a gnarled, shoulder-high pine staff, with three hand-sized fairies in softly glowing mushroom caps floating around it",
+  "variant": "mushroom fairies, pine staff",
+  "work": "Priest: leaves mushroom offerings for the fairies and passes on their quiet advice",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Serene",
+  "before": "A keeper of an ancient pine forest",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a gnarled pine staff that his mushroom fairies follow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Chinese flower-seller thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "Eager to please and quick to learn, a Chinese flower seller thanks his butterfly fairies after each bout.",
+  "personality": "eager, grateful, devoted, hard-working",
+  "expression": "a bright, hopeful smile with attentive eyes",
+  "face": "a Chinese face, a handsome young adult man, with fair skin, a slim defined jaw, a small straight nose, softly arched brows and bright rosy-brown double-lidded eyes; curly apricot hair, short and full on top, with a small low tail at the nape; clean-shaven",
+  "body": "lean",
+  "bodyText": "lean, adult build with light, clear muscle, level shoulders, a trim waist, slim arms and long legs, fair skin at the open neck",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close hip-length patchwork jacket sewn from overlapping leaf-shaped scraps in washed peach and leaf green, their tips frayed and lifting, pegged down the front with small wooden pegs, with a low round neckline and long narrow sleeves ending in points over the hands; slim dull-cream trousers with a ripped hem, thin, worn cloth shoes",
+  "palette": [
+   [
+    "washed peach",
+    "#d6a084"
+   ],
+   [
+    "leaf green",
+    "#728a58"
+   ],
+   [
+    "dull cream",
+    "#ddd1b3"
+   ]
+  ],
+  "kit": "a shallow wicker flower tray, with palm-sized butterfly fairies rising from it in a dazzling, shimmering cloud of glamour",
+  "variant": "butterfly fairies, flower tray",
+  "work": "Priest: weaves fresh flower garlands for the altar while his butterflies choose each bloom",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A flower seller at a city gate",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough hide tied at the back with cord sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wicker flower tray where his butterfly fairies rest",
+  "keepsake": "a dried pink peony tucked between two scraps of his jacket at the chest"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Catkin vineyard-guard thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly catkin vineyard guard who snaps at any kindness and secretly watches over the weaker captives.",
+  "personality": "prickly, defiant, protective, secretly kind",
+  "expression": "an angry scowl with a small fang showing and a faint blush",
+  "face": "an adult woman's face with light tan skin, a softly squared chin, a short nose, full lips and strong slanting brows; sharp violet eyes with slit pupils; rose-gold hair in two long low ponytails with a side-parted fringe; wide rose-gold cat ears",
+  "body": "curvy",
+  "bodyText": "a full bust, a narrow waist, round hips and strong thighs; light tan skin on her bare shoulders, arms and legs; a bristling, thick-furred rose-gold tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless grape-purple sackcloth bodice laced tight up the front with sack-beige cord, its straight neckline frayed, a ragged vine-green skirt gathered up and knotted at one hip to mid-thigh over short beige under-breeches, a beige patch on the skirt, and strips of beige cloth wrapped round her feet; shoulders, arms and legs bare",
+  "palette": [
+   [
+    "grape purple",
+    "#6a4274"
+   ],
+   [
+    "vine green",
+    "#6d8246"
+   ],
+   [
+    "sack beige",
+    "#c9b48c"
+   ]
+  ],
+  "kit": "a light double-stringed pellet crossbow of plain ash wood, and a small cloth pouch of round clay pellets",
+  "variant": "pellet crossbow",
+  "disposition": "Defiant",
+  "before": "A vineyard guard who drove off crop thieves",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar is chained to a rough iron cuff on each wrist, the two chains running down over her laced bodice and along her bare arms, and an iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "double-stringed pellet crossbow",
+  "keepsake": "",
+  "work": "Marksman: knocks a row of clay birds off a rail, one pellet each"
+ }
+]

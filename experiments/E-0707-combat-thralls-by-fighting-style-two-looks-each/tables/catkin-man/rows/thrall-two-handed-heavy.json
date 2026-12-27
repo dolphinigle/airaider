@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Catkin mercenary-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "Captives fall in behind this brave catkin captain, who shields the weak and refuses to bow.",
+  "personality": "brave, commanding, protective, unbending",
+  "expression": "a hard, level glare with his chin raised",
+  "face": "a handsome adult lion's face with tawny-gold fur, a cream muzzle, a straight nose, a firm square jaw, proud amber eyes and a long healed slash from his left brow to his cheek; a thick dark-brown mane swept back from his forehead",
+  "body": "bara",
+  "bodyText": "hugely muscled bara furry build, wide shoulders, heavy arms, sculpted abs, tawny-gold fur with a cream furry chest, a long tail with a dark-brown tuft",
+  "mark": "face scar: a long healed slash from his left brow to his cheek",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "half-plate",
+  "clothes": "a battered half-plate in faded dark crimson, its closed breastplate fluted in upright ridges and dented over the ribs, short hip plates edged in scratched steel, the left shoulder guard missing over a dusty-tan padded sleeve, snug dusty-tan hose torn at one knee, scuffed steel-capped boots",
+  "palette": [
+   [
+    "faded crimson",
+    "#7e2f33"
+   ],
+   [
+    "scratched steel",
+    "#8a8c90"
+   ],
+   [
+    "dusty tan",
+    "#b59a73"
+   ]
+  ],
+  "kit": "a two-handed battle-axe with one broad crescent blade and a long dark ash haft",
+  "variant": "crescent battle-axe",
+  "disposition": "Defiant",
+  "before": "A mercenary captain betrayed by his own paymaster",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar with two rough chains running down from it, one to the thick iron cuff on his left wrist and one to the thick iron cuff on his right wrist.",
+  "jobPiece": "a crescent-bladed battle-axe",
+  "keepsake": "",
+  "work": "Gladiator: leads the weaker fighters in team battles and takes the hardest blows himself"
+ }
+]

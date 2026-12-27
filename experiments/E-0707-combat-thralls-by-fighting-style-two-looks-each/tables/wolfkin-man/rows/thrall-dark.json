@@ -9,14 +9,14 @@
   "twist": "A courteous wolfkin baron who fights with living shadows and treats every opponent with respect.",
   "personality": "courteous, composed, proud, honourable",
   "expression": "a calm, level gaze, chin held high, a faint polite smile",
-  "face": "a handsome adult Doberman's face with glossy black fur, a rust-tan muzzle and small rust-tan spots above the eyes, a long straight muzzle with a black nose, tall upright pointed ears, a deep amber right eye and a left eye clouded pale silver, dark plum hair growing out of his crown fur, slicked back neatly between and behind his ears to the nape",
+  "face": "a handsome adult Doberman's face, glossy black fur, long straight rust-tan muzzle, black nose, rust-tan spots above the eyes, tall pointed ears, deep amber right eye, left eye clouded pale silver, dark plum hair slicked back to the nape",
   "body": "hunk",
-  "bodyText": "hunk furry build, short glossy black fur with a rust-tan furry chest, broad shoulders, firm full pecs, a trim waist, strong arms and long muscular legs, rust-tan fur on his hands, a slim black Doberman's tail",
+  "bodyText": "hunk furry build, short glossy black fur, rust-tan chest and hands, broad shoulders, full pecs, trim waist, strong arms, long muscular legs, slim black tail",
   "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
   "clothingSubtype": "fitted ruffled court shirt and high-waisted breeches",
-  "clothes": "a yellowed ivory linen court shirt pulled tight over his chest and upper arms, buttoned to a high collar with a limp ruffle down the front, its long sleeves ending in frayed ruffled cuffs and one shoulder seam neatly mended, close-fitting high-waisted faded-wine wool breeches with two rows of tarnished buttons at the waist and worn shiny knees, scuffed worn-charcoal hide riding boots to just below the knee",
+  "clothes": "a yellowed ivory linen court shirt pulled tight over his chest and upper arms, high buttoned collar, limp front ruffle, long sleeves with frayed ruffled cuffs; close-fitting high-waisted faded-wine wool breeches with two rows of buttons and shiny worn knees; scuffed worn-charcoal hide riding boots to just below the knee",
   "palette": [
    [
     "yellowed ivory",
@@ -31,7 +31,7 @@
     "#34323C"
    ]
   ],
-  "kit": "a slender black lacquered walking cane with a plain rounded dull-silver knob, two small ravens of living black shadow flying out from its tip",
+  "kit": "a slender black lacquered cane with a round dull-silver knob, two small shadow ravens flying from its tip",
   "variant": "shadow-raven cane",
   "disposition": "Captured noble",
   "before": "A country baron who studied shadow magic in his library",
@@ -43,5 +43,50 @@
   "keepsake": "",
   "work": "Mage: sends shadow ravens to fetch spell books and politely assists the tower's mages",
   "mark": "eye: his left eye clouded pale silver"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Wolfkin shadow shepherd thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A shy, towering wolfkin shepherd whose shadows do the fighting while he looks at his feet.",
+  "personality": "shy, gentle, patient, soft-spoken",
+  "expression": "lowered eyes, a faint blush, a small bashful smile",
+  "face": "a handsome adult wolf's face with dark slate fur and a slightly lighter slate muzzle, a long straight snout, one visible soft violet eye with dark lashes, tall ears tilted outward; soft black bangs growing out of his crown fur and falling over the other eye",
+  "body": "bara",
+  "bodyText": "towering bara furry build, dark slate fur with a bold white blaze down his furry chest, enormous shoulders, huge pecs, sculpted abs, thick arms, big gentle hands",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long night-blue shepherd's blanket wrapped round him as a gown to mid-shin, one end thrown over his left shoulder, his right shoulder and thick right arm bare and a little of the white chest blaze showing, broad fleece-cream stripes along the frayed edges, a dull-heather cloth sash, one heather patch at the knee, bare paws",
+  "palette": [
+   [
+    "faded night blue",
+    "#3D4560"
+   ],
+   [
+    "fleece cream",
+    "#DCD3BD"
+   ],
+   [
+    "dull heather",
+    "#85708F"
+   ]
+  ],
+  "kit": "a shoulder-high black wooden shepherd's crook with soft dark shadows curling like smoke from its hooked end",
+  "variant": "shadow shepherd's crook",
+  "disposition": "Shy",
+  "before": "A shepherd who watched flocks by night",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of braided rawhide cord sits loosely round his neck, tied with a small flat knot at the side.",
+  "jobPiece": "black shadow-casting crook",
+  "keepsake": "",
+  "mark": "",
+  "work": "Mage: lifts heavy spellbooks onto the highest shelves with careful shadow hands"
  }
 ]

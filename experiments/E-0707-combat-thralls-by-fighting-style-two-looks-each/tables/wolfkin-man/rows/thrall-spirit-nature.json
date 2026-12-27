@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-nature",
+  "job": "Nature (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-nature-2",
+  "name": "Wolfkin boar-spirit woodcutter thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful wolfkin woodcutter who serves a boar spirit to make amends to the forest.",
+  "personality": "remorseful, humble, hardworking, gentle",
+  "expression": "a sorrowful, steady look with lowered brows",
+  "face": "a rugged, handsome adult wolf's face with dark brown fur, black ears and a tan muzzle, deep-set moss-green eyes under heavy black brows, a strong jaw and a wide black nose; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "powerful bara furry build, bulging woodcutter's arms, thick pecs over hard sculpted abs, dark brown fur with a black back and tan chest, a bushy black tail",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug pullover of beaten bark-brown bark cloth with a coarse, creased grain, clinging to his chest, abs and long-sleeved arms and ending at the top of his hips, a close ragged hood lying down behind his neck, lichen-grey patches on both elbows; fitted dull-fern wool trousers torn at the ankles, a plain flat waistband, bare paws",
+  "palette": [
+   [
+    "bark brown",
+    "#66503C"
+   ],
+   [
+    "dull fern",
+    "#66794F"
+   ],
+   [
+    "lichen grey",
+    "#B4B8A0"
+   ]
+  ],
+  "kit": "a grown, waist-high boar spirit with a coat of green moss, bark-brown tusks and softly glowing green eyes",
+  "variant": "mossy boar spirit",
+  "disposition": "Resigned",
+  "before": "A woodcutter who felled a sacred grove",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A long chain of rough dark iron is wound several times round his chest and upper arms, taut over the bark cloth across his swelling pecs, pinning his arms to his sides, and a heavy iron cuff sits on each wrist.",
+  "jobPiece": "grown moss-covered boar spirit at his side",
+  "keepsake": "an acorn on a green thread round his neck, lying on the bark cloth",
+  "lowerGarment": "fitted dull-fern wool trousers torn at the ankles",
+  "work": "Priest: plants blessed saplings in the shrine garden with his boar spirit's help",
+  "mark": ""
+ }
+]

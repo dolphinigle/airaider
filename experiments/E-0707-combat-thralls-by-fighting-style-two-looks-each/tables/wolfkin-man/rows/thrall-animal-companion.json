@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Wolfkin leopard-keeper thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful wolfkin menagerie keeper who fights beside his black leopard and never leaves its side.",
+  "personality": "faithful, steady, watchful, gentle",
+  "expression": "a steady, watchful look with a faint warm smile",
+  "face": "a noble, handsome adult Doberman's face, glossy black fur with a deep rust muzzle and rust brow spots, a long straight muzzle, tall pointed ears, calm dark-gold eyes under level brows; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "powerful bara furry build, broad shoulders, heavy pecs over hard sculpted abs, thick arms, glossy black fur with a rust chest and forearms, a slim black tail",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "ring-mail shirt with one padded sleeve",
+  "clothes": "a dull steel ring-mail shirt closed to the neck and falling to the hips, patched at the ribs with darker rings, short on the left arm, with a thick buff padded sleeve scored by claws from right shoulder to wrist; a wide buff hide belt, faded-emerald wool breeches and scuffed brown boots",
+  "palette": [
+   [
+    "dull steel",
+    "#82878C"
+   ],
+   [
+    "faded emerald",
+    "#3F7558"
+   ],
+   [
+    "buff",
+    "#C7AC7C"
+   ]
+  ],
+  "kit": "a grown, living black leopard with faint dark rosettes, green eyes and a plain buff hide collar",
+  "variant": "black leopard",
+  "disposition": "Devoted",
+  "before": "A keeper who tended the royal menagerie's leopards",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One heavy cuff of rough dark iron is locked round his bare left forearm, with no chain.",
+  "jobPiece": "grown black leopard",
+  "keepsake": "a small brass whistle on a green cord round his neck",
+  "work": "Priest: carries offerings to the altar with his leopard walking beside him",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Wolfkin snake-charmer thrall",
+  "archetypeFamily": "showman",
+  "twist": "A grand wolfkin snake charmer who fights beside his giant python and bows to every cheer.",
+  "personality": "grand, dramatic, proud, charming",
+  "expression": "a wide, dazzling smile with one raised brow",
+  "face": "a striking, handsome adult wolf face, black fur with a crisp white muzzle, vivid turquoise eyes with dark rims, arched black brows, small gold rings in both pierced ears; long white hair growing out of his crown fur, slicked back behind his ears to the shoulders",
+  "body": "musclegut",
+  "bodyText": "big musclegut furry build, thick bare arms and round shoulders, heavy chest over a big round belly, black fur with a white chest, a plush black tail",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an old faded-magenta velvet stage curtain wound tight round his chest and big belly and tucked in at one side, its dull gold fringe running slantwise across his chest with gaps where threads are lost, his shoulders and arms bare; snug washed-indigo trousers patched at one thigh and frayed at the ankles; bare black paws",
+  "palette": [
+   [
+    "faded magenta",
+    "#A04A7C"
+   ],
+   [
+    "dull gold fringe",
+    "#BF9A48"
+   ],
+   [
+    "washed indigo",
+    "#474A7C"
+   ]
+  ],
+  "kit": "a grown, living golden python with cream-white markings, as thick as his forearm",
+  "variant": "golden python",
+  "disposition": "Dramatic",
+  "before": "A snake charmer who performed in market squares",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A riveted band of dark iron circles his neck, and an iron manacle on each wrist is joined to the other by a long hanging chain.",
+  "jobPiece": "grown golden python",
+  "keepsake": "",
+  "work": "Priest: throws flower petals over the worshippers, his python round his shoulders",
+  "mark": ""
+ }
+]

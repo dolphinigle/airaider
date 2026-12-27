@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Dragonkin hired-bruiser thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful dragonkin bruiser who welcomes the hardest training and hopes it makes him a better man.",
+  "personality": "remorseful, hardy, humble, determined",
+  "expression": "a solemn, sorrowful gaze with a faint, grateful smile",
+  "face": "a solemn, handsome adult dragon face with glossy black scales and a deep blue-grey jaw and throat, a long, heavy, straight snout, sorrowful grey eyes; massive blunt-angled black horns swept back, the left tip snapped off; smooth sides to his head, no ears; no head hair",
+  "body": "bara",
+  "bodyText": "a towering bara build, huge shoulders and arms, a deep blue-grey scaled chest and sculpted abs, glossy black scales elsewhere, a thick black tail topped with blunt plates",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug ash-grey sackcloth breechclout wrapped close at the hips and patched once in sackcloth brown, a flat brown cord belt with nothing hanging from it, frayed faded-rust cloth wraps round the ankles, chest, abs and thighs bare, bare clawed feet",
+  "palette": [
+   [
+    "ash grey",
+    "#85817b"
+   ],
+   [
+    "sackcloth brown",
+    "#8a6f4f"
+   ],
+   [
+    "faded rust",
+    "#8f5a41"
+   ]
+  ],
+  "kit": "bare fists bound in thick coils of rough brown rope, for heavy body blows",
+  "variant": "rope-wrapped fists",
+  "disposition": "Masochistic",
+  "before": "A hired bruiser who broke a miners' strike",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy dark iron chain is wound several times round his bare chest, taut across the muscle and pinning his upper arms, a broad iron collar with a smooth, plain front is locked round his neck, and an iron cuff sits on each ankle.",
+  "jobPiece": "rope-wrapped fists",
+  "keepsake": "",
+  "work": "Gladiator: takes the hardest blows without complaint and answers with slow, crushing body punches",
+  "lowerGarment": "a snug ash-grey sackcloth breechclout"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Dragonkin clay-pit potter thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "Crowds terrify this mild dragonkin potter, yet his strong arms always reach out for someone in trouble.",
+  "personality": "timid, mild, kind, brave when needed",
+  "expression": "a worried look with raised brows and a small, unsure smile",
+  "face": "a gentle, good-looking adult dragon face with matt clay-brown scales and a pale cream muzzle and throat, a short, broad, rounded snout, full cheeks, anxious soft blue eyes; short thick dark-brown horns curving smoothly back; smooth sides to his head, no ears; no head hair",
+  "body": "musclegut",
+  "bodyText": "a stocky musclegut build, thick strong arms, a heavy chest and big round belly in pale cream, matt clay-brown scales elsewhere, a thick, smooth clay-brown tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "potter's wrap jacket straining over the belly, tight trousers",
+  "clothes": "a washed-mint cotton potter's wrap jacket stretched tight over the chest and round belly, tied at the side and ending at the waist, slip-white cuffs worn thin and pushed up to the elbows, snug clay-red cotton trousers with pale dried slip stains and one darned knee, flat brown hide shoes",
+  "palette": [
+   [
+    "washed mint",
+    "#9dbaa2"
+   ],
+   [
+    "clay red",
+    "#a5644a"
+   ],
+   [
+    "slip white",
+    "#ddd2bf"
+   ]
+  ],
+  "kit": "only his own broad, strong potter's hands, for hip throws and clinches",
+  "variant": "hip throws and clinches",
+  "disposition": "Fearful",
+  "before": "A potter from a quiet clay-pit village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A wide cuff of rough brown hide tied with cord sits snugly on each thick wrist, with no chain between them.",
+  "jobPiece": "bare, open hands",
+  "keepsake": "",
+  "work": "Gladiator: throws charging opponents over his hip, then helps them back to their feet",
+  "lowerGarment": "snug clay-red cotton trousers"
+ }
+]

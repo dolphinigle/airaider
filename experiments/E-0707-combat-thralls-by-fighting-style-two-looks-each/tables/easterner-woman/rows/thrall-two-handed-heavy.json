@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-1",
+  "name": "Japanese temple-carpenter thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "Hard work pleases this easy-going Japanese carpenter, who swings her great axe and gladly asks for another round.",
+  "personality": "easy-going, hardy, cheerful, tireless",
+  "expression": "a broad, satisfied grin, eyes bright and eager",
+  "face": "a Japanese face, an adult woman with light tan skin, a firm rounded jaw, wide cheekbones, a short straight nose and a broad friendly mouth; bright green eyes under thick straight brows; honey-blonde hair in a thick high ponytail with a loose fringe",
+  "body": "athletic",
+  "bodyText": "toned and sporty, light tan skin, firm square shoulders, a strong defined back, hard working arms, a flat stomach and strong thighs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless bib-apron dress of dull pine-green sackcloth, its high, firm bib covering the chest to the collarbones, sawdust-tan cloth straps crossed over a bare back, thick straw rope tied round the waist, the wrapped skirt torn ragged at mid-thigh, one tan patch on the hip; bare arms, legs and feet",
+  "palette": [
+   [
+    "dull pine green",
+    "#4f6b52"
+   ],
+   [
+    "sawdust tan",
+    "#c9a878"
+   ],
+   [
+    "rope straw",
+    "#d8c48e"
+   ]
+  ],
+  "kit": "a huge two-handed timber-hewing axe with a very long, straight-edged iron blade and a thick oak shaft",
+  "variant": "timber-hewing great axe",
+  "work": "Gladiator: splits heavy shields with great axe swings and cheerfully calls for another round",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Masochistic",
+  "before": "A carpenter who raised the beams of temple halls",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron collar, hinged at one side and pinned shut at the other, sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a huge timber-hewing axe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Chinese treasury-guard thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Calm and wordless, this Chinese treasury guard ends her bouts with one sweep of a huge sword.",
+  "personality": "calm, silent, exact, distant",
+  "expression": "blank and cool, lips closed, a level, unblinking gaze",
+  "face": "a Chinese face, an adult woman with fair skin, a long smooth oval shape, high cheekbones, a slim high-bridged nose and full, still lips; pale violet upswept eyes under thin level brows; straight silver-white hair to the waist with a blunt fringe",
+  "body": "voluptuous",
+  "bodyText": "tall and stately, fair skin, a very full bust, a clear waist, wide hips, strong shoulders and soft, powerful thighs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "long lamellar coat, eastern dress",
+  "clothes": "a battered knee-length lamellar coat of small blue-black steel plates laced in close rows with worn silver cord, shaped at the waist and shut from its high collar to the hem, several plates dented, the left shoulder guard missing; torn dull-violet silk sleeves, dull-violet trousers and scuffed black hide boots",
+  "palette": [
+   [
+    "blue-black steel",
+    "#2f3a4c"
+   ],
+   [
+    "dull violet",
+    "#6d5a86"
+   ],
+   [
+    "worn silver",
+    "#a9adb3"
+   ]
+  ],
+  "kit": "a huge horse-cutting great sword with a broad single-edged blade and a long grip wrapped in violet cord",
+  "variant": "horse-cutting great sword",
+  "work": "Gladiator: clears the sand of several rivals with one wide, silent sweep",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A guard of the palace treasury in a northern capital",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a long, heavy chain, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a broad horse-cutting great sword",
+  "keepsake": ""
+ }
+]

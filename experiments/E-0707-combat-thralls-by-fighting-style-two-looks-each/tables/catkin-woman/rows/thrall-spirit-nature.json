@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-nature",
+  "job": "Nature (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-nature-2",
+  "name": "Catkin palace-ceremony thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An exacting catkin mistress of ceremonies whose crane spirit answers her smallest gesture without a mistake.",
+  "personality": "exacting, composed, disciplined, dutiful",
+  "expression": "a cool, attentive gaze, lips neatly closed",
+  "face": "a refined oval adult face with light skin, a smooth high forehead, a straight narrow nose and a small, firm muted-red mouth; long, level pale gold eyes with slit pupils under fine black brows; smooth black hair in a tight low bun; black cat ears with white tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure held very upright, a full bust, a clear waist and round hips, a long neck; light skin; a smooth black tail with a white tip",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "palace ceremony gown",
+  "clothes": "a faded slate-blue wool ceremony gown falling in straight, pressed panels to the ankle, with a high buttoned collar, long straight sleeves ending in neatly darned paper-white cuffs, a flat muted-vermilion waistband with worn edges, a narrow white underskirt just showing at the hem, and flat slate-blue cloth shoes",
+  "palette": [
+   [
+    "slate blue",
+    "#56698a"
+   ],
+   [
+    "paper white",
+    "#eeeae0"
+   ],
+   [
+    "muted vermilion",
+    "#b9523f"
+   ]
+  ],
+  "kit": "a slim white ceremonial wand with a vermilion silk tassel, and a softly glowing white crane spirit",
+  "variant": "ceremonial wand, crane spirit",
+  "disposition": "Perfectly trained",
+  "before": "A palace mistress of ceremonies who trained attendants",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "white ceremonial wand",
+  "keepsake": "",
+  "work": "Priest: leads the daily offering rite, guiding every bow with her wand"
+ }
+]

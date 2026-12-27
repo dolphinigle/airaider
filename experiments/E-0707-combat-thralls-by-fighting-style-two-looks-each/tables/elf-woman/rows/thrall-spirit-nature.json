@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-nature",
+  "job": "Nature (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-nature-2",
+  "name": "Elf river log-driver thrall",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful elf log driver whose river otter spirit splashes through every fight beside her.",
+  "personality": "cheerful, energetic, brave, friendly",
+  "expression": "a wide open grin and bright, eager eyes",
+  "face": "a fresh, broad-cheeked adult elf face with pointed ears, tanned skin, a strong rounded jaw, short straight nose and wide smiling mouth; bright brown eyes under thick aqua brows; aqua-blue hair in short, thick waves to the nape, with one thin side braid",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working arms and strong thighs, tanned skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged, sleeveless faded-teal wool one-piece work garment, cut off unevenly at mid-thigh and hanging open low at the front over a broad, firmly wrapped sandy-tan chest band, its waist drawn in by a twisted bark-brown cloth strip, a bark-brown patch on one hip; bark-brown cloth wraps from ankle to mid-calf and bare feet; arms, collarbones and lower thighs bare",
+  "palette": [
+   [
+    "faded teal",
+    "#5f8a86"
+   ],
+   [
+    "bark brown",
+    "#6b523d"
+   ],
+   [
+    "sandy tan",
+    "#c3aa80"
+   ]
+  ],
+  "kit": "a dog-sized river otter spirit of glowing, clear blue-green water, called with a carved driftwood charm",
+  "variant": "river otter spirit",
+  "disposition": "Cheerful survivor",
+  "before": "A log driver on a rushing forest river",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A single rough dark iron cuff sits on her left wrist, with a short broken chain hanging from it.",
+  "jobPiece": "carved driftwood charm and otter spirit",
+  "keepsake": "",
+  "work": "Priest: fills the shrine's water basins with her otter spirit and washes the offerings"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-1",
+  "name": "Elf ghost-show host thrall",
+  "archetypeFamily": "showman",
+  "twist": "A grand elf showman of ghost tales who treats a frightened crowd as the finest applause.",
+  "personality": "theatrical, proud, playful, commanding",
+  "expression": "a wide, knowing stage smile, brows arched, eyes gleaming",
+  "face": "a dashing older elf face with tawny skin and fine laugh lines, pointed ears, one jet ear stud, a bold arched nose, high cheekbones and a thin waxed moustache; glowing pale-green eyes; voluminous swept-back black hair, white at both temples",
+  "body": "mature",
+  "bodyText": "a tall, elegant mature build with tawny skin, broad shoulders, firm bare arms, a strong muscled back and a trim waist",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless waistcoat with a cut-away back, stage host",
+  "clothes": "a fitted midnight-plum velvet waistcoat worn on bare skin, buttoned up to a high faded-silver collar, its nap rubbed thin at the front, sleeveless to bare his arms and cut away behind to bare his whole back, close trousers striped in plum and faded silver with one split knee, and scuffed black buckled shoes",
+  "palette": [
+   [
+    "midnight plum",
+    "#45294f"
+   ],
+   [
+    "ghost green",
+    "#a5d8b8"
+   ],
+   [
+    "faded silver",
+    "#b9bcc4"
+   ]
+  ],
+  "kit": "a small black lacquered music box with a silver crank, pale green ghost lights drifting out of its lid",
+  "variant": "haunted music box",
+  "disposition": "Dramatic",
+  "before": "A host of travelling midnight ghost shows",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff is locked round each bare wrist, the two joined by a long hanging chain, and a single iron cuff sits round his left ankle.",
+  "jobPiece": "a haunted music box",
+  "keepsake": "a crumpled black silk carnation pinned to his waistcoat",
+  "lowerGarment": "",
+  "work": "Priest: tells the old legends to gathered worshippers while ghost lights act out each scene"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Elf royal tomb-keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Few words come from this composed elf tomb keeper, whose careful service shows how much he cares.",
+  "personality": "composed, reserved, careful, quietly caring",
+  "expression": "a calm, blank face, eyes half-lowered, lips closed",
+  "face": "a serene, beautiful adult elf face with smooth dark-brown skin, pointed ears, a long oval shape, a straight broad-bridged nose, full lips and a clean-shaven jaw; expressionless ice-grey eyes under fine silver brows; straight silver-blue hair to mid-back, parted in the centre",
+  "body": "hunk",
+  "bodyText": "a tall, smoothly muscled hunk build with dark-brown skin, wide shoulders, a firm chest, a narrow waist and long strong arms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an old tomb-grey linen burial shroud wound round him in broad overlapping bands from the neck to the shins, its faded-cobalt border making slanting stripes across chest and hips, the frayed end thrown over the left shoulder and down his back, candle-white sleeves to the elbow beneath, flat woven reed sandals",
+  "palette": [
+   [
+    "tomb grey",
+    "#a09fa3"
+   ],
+   [
+    "faded cobalt",
+    "#3f5a9a"
+   ],
+   [
+    "candle white",
+    "#ece6d6"
+   ]
+  ],
+  "kit": "a wide iron ring of long old tomb keys, small white ghosts circling round it",
+  "variant": "haunted tomb keys",
+  "disposition": "Devoted",
+  "before": "A keeper of royal burial halls",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord collar is tied round his neck above the linen bands, with one small blank bone tag hanging from it.",
+  "jobPiece": "a ring of haunted tomb keys",
+  "keepsake": "a cobalt glass bead on a cord round his right wrist",
+  "lowerGarment": "",
+  "work": "Priest: opens the ancestors' small altar doors with his keys and lays fresh offerings inside"
+ }
+]

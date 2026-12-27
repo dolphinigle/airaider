@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "European fairy-ale brewer thrall",
+  "archetypeFamily": "joker",
+  "twist": "A joking European brewer who keeps the cells laughing, with mischievous fairies always ready to help.",
+  "personality": "playful, cheerful, warm, resilient",
+  "expression": "a wide, merry grin with one eyebrow raised",
+  "face": "a European face, a cheerful grown man; fair, ruddy skin with full pink cheeks; bouncy strawberry-brown hair tied up in a loose topknot, a big fluffy beard to match; twinkling blue-green eyes with laugh lines, a broad rounded nose",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick forearms, heavy shoulders and a broad full chest, fair, ruddy skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy sackcloth shirt in faded pumpkin orange, its neck torn open to the breastbone over a broad chest, wide sleeves ending in frayed edges at the elbows, a malt-tan cloth belt tied under the round belly, baggy malt-tan trousers with large hop-green patches on both knees, bare feet",
+  "palette": [
+   [
+    "faded pumpkin",
+    "#cf7f3c"
+   ],
+   [
+    "hop green",
+    "#8a9a4e"
+   ],
+   [
+    "malt tan",
+    "#b8946a"
+   ]
+  ],
+  "kit": "a big lidless wooden tankard with three tiny green-glowing prankster fairies peeking over its rim",
+  "variant": "tankard fairies",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A country brewer who left cream for fairies",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a big wooden tankard full of fairies",
+  "keepsake": "a braided hop-vine bracelet",
+  "work": "Priest: pours blessed ale for visitors while his fairies lift their spirits"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Roman spring-keeper thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued Roman spring keeper who scolds his fairies, the crowd and himself, then helps anyway.",
+  "personality": "sarcastic, grumpy, weary, secretly caring",
+  "expression": "a dry, unimpressed look with one corner of the mouth turned down",
+  "face": "a Roman face, a rugged man in his late forties; fair skin; a bald crown with thick dark-grey curls at the sides, a dense curly dark-grey beard; sardonic pale-green eyes under heavy brows, a strong high-bridged nose",
+  "body": "bear",
+  "bodyText": "broad, heavy, thickset build with a solid round belly, a wide soft chest, sturdy arms and thick calves, fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose draped gown of coarse waterweed-green wool falling to the calves, one wide fold carried across the chest and over the left shoulder, a deep hood lying down on the back, wide elbow-length sleeves, pond-blue patches near the water-stained hem, a damp-stone grey cloth belt, worn rope sandals",
+  "palette": [
+   [
+    "waterweed green",
+    "#55705a"
+   ],
+   [
+    "pond blue",
+    "#7aa3a8"
+   ],
+   [
+    "damp stone",
+    "#8e8b80"
+   ]
+  ],
+  "kit": "a long-handled bronze water dipper, with two small pale-blue spring fairies hovering over its bowl",
+  "variant": "spring-water fairies",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A keeper of a sacred woodland spring",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Thick rope is wound three times round each wrist with a long slack length of rope joining the two, and a broad rawhide collar fastened by a wooden toggle sits round his neck.",
+  "jobPiece": "a long-handled bronze water dipper",
+  "keepsake": "",
+  "work": "Priest: washes away visitors' curses with spring water, scolding them all the while"
+ }
+]

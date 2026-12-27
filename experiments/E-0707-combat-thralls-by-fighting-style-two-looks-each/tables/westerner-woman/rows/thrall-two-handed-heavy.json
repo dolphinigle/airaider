@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-1",
+  "name": "European fairground-strongwoman thrall",
+  "archetypeFamily": "lusty",
+  "twist": "Flushed and frank, this European fairground strongwoman flirts with anyone who admires her strong arms.",
+  "personality": "flirtatious, frank, merry, confident",
+  "expression": "deeply flushed cheeks, a slow inviting smile and warm half-lidded eyes",
+  "face": "a European face, fair skin with a constant deep flush over the cheeks and nose, a broad adult face with rounded cheekbones, a short straight nose, full lips, thick arched brows, bright hazel eyes, auburn hair in big loose curls pinned high",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful, voluptuous figure with a very full bust, a soft strong bare midriff, wide hips, strong thighs, broad shoulders and thick muscular forearms, fair flushed skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "midriff-baring cropped carnival jacket with full striped trousers, western dress",
+  "clothes": "a cropped jacket of faded carnival red, hooked shut down the front with worn brass hooks and ending at the ribs, a low square neckline, big puffed sleeves gathered above the elbow; low-slung full trousers in red and old-cream stripes, patched at one knee, gathered at the ankle; flat laced shoes; midriff and forearms bare",
+  "palette": [
+   [
+    "faded carnival red",
+    "#b0483f"
+   ],
+   [
+    "old cream",
+    "#e6d8b8"
+   ],
+   [
+    "worn brass",
+    "#a98a4a"
+   ]
+  ],
+  "kit": "a giant fairground mallet with a barrel-shaped oak head bound in iron and a long ash haft",
+  "variant": "fairground mallet",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A strongwoman who toured the country fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "giant mallet",
+  "keepsake": "",
+  "work": "Gladiator: smashes heavy wooden shields with her mallet to open the day's bouts"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "European butchers'-guildmistress thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave European butchers' guildmistress who speaks up for every captive and never lowers her voice.",
+  "personality": "brave, outspoken, protective, stubborn",
+  "expression": "a hard, angry glare with her chin raised and jaw set",
+  "face": "a European face, ruddy fair skin, a wide handsome adult face with full cheeks, a strong straight nose, a firm rounded chin, heavy straight brows, steady blue eyes, dark chestnut hair in one thick braid wound round the crown",
+  "body": "thick",
+  "bodyText": "a heavy-set, soft and strong figure with a round belly, a full bust, broad hips and thighs, thick working arms, ruddy fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless butcher's-brown sacking bodice laced snugly up the front with rough cord, frayed at the armholes, a bone-linen neckband showing above its low round neckline, a close washed-out red skirt to the ankle with two large brown patches and a ragged hem, and plain wooden clogs; arms and shoulders bare",
+  "palette": [
+   [
+    "butcher's brown",
+    "#6e4a3a"
+   ],
+   [
+    "washed-out red",
+    "#96554c"
+   ],
+   [
+    "bone linen",
+    "#d8ccb4"
+   ]
+  ],
+  "kit": "a huge two-handed butcher's cleaver with a broad square blade and a long cord-bound wooden handle",
+  "variant": "great cleaver",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A guildmistress who led the butchers' strike",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to an iron ring between her shoulder blades, pulled taut, with a thick iron cuff on each wrist, not joined, and a smooth-fronted riveted iron collar round her neck.",
+  "jobPiece": "two-handed cleaver",
+  "keepsake": "a red wool guild ribbon tied round her left forearm, just above the cuff",
+  "work": "Gladiator: leads the captives' team into group battles and calls out every order"
+ }
+]

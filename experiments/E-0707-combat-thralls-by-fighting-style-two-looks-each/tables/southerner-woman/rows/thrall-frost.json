@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-1",
+  "name": "Desert ice-house keeper thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "Nothing hurries this drowsy Desert ice-house keeper, who cools the whole arena and strolls home for supper.",
+  "personality": "drowsy, easy-going, unbothered, kind",
+  "expression": "a sleepy half-smile under heavy lids",
+  "face": "a Desert face with tanned skin, a softly curved high-bridged nose, full cheeks, full relaxed lips and thick dark brows; very long, loose, messy ash-brown waves falling past the waist; sleepy blue-grey eyes with long dark lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth tanned skin on the bare shoulders, upper chest and arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a quilted pale ice-blue robe pieced from old blankets, wide-sleeved and knee-length, worn low off both bare shoulders and tied with a faded apricot sash, over a snug dusty-cream chest wrap showing cleavage and loose cream trousers, cotton padding poking out of one frayed cuff",
+  "palette": [
+   [
+    "pale ice blue",
+    "#a9c0c9"
+   ],
+   [
+    "dusty cream",
+    "#d9cdb3"
+   ],
+   [
+    "faded apricot",
+    "#cf9a72"
+   ]
+  ],
+  "kit": "a wide hammered copper bowl brimming with frost mist and clear blocks of ice",
+  "variant": "copper ice bowl",
+  "work": "Mage: fills the tower's cold cellar with slow, thick blocks of ice",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "A keeper of a domed desert ice house",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wide copper bowl of ice",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Tribal hail-caller thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A sorrowful Tribal hail-caller who once ruined a clan's harvest and now accepts her chains without complaint.",
+  "personality": "remorseful, quiet, humble, dutiful",
+  "expression": "a grave, lowered gaze with softly closed lips",
+  "face": "a Tribal face with deep brown skin, high sculpted cheekbones, a broad straight nose, full lips and a long graceful jaw; long thin frost-white twists tied low at the nape; sorrowful dark grey eyes under fine dark brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, deep brown skin on the long neck and slim hands",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ankle-long robe of slate-grey sackcloth falling straight from the shoulders, with a high closed neck and long narrow sleeves, a heavy band of matted grey fur across both shoulders, a faded indigo cloth belt knotted at the waist, one indigo patch at the knee and a ragged hem",
+  "palette": [
+   [
+    "slate grey",
+    "#6a727b"
+   ],
+   [
+    "matted fur grey",
+    "#a39d94"
+   ],
+   [
+    "faded indigo",
+    "#4b5578"
+   ]
+  ],
+  "kit": "a ring of jagged, fist-sized hailstones circling her open hand in a cold pale glow",
+  "variant": "circling hailstones",
+  "work": "Mage: breaks up storm clouds from the tower before hail reaches the fields",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin",
+  "disposition": "Resigned",
+  "before": "A hail-caller who destroyed a rival clan's harvest",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough hide cord is tied round each wrist with a short slack length between them, and a rawhide cord collar sits over the high neck of her robe, its front plain.",
+  "jobPiece": "a ring of circling hailstones",
+  "keepsake": "a dried barley ear on a thread"
+ }
+]

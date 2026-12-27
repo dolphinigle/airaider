@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "Orc totem-carver thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Quiet as the old forest, an orc totem carver bears captivity with patience and deep dignity.",
+  "personality": "quiet, patient, dignified, steadfast",
+  "expression": "a calm, level gaze with a closed mouth",
+  "face": "deep moss-green skin, a strong, solemn adult face with broad high cheekbones, a proud arched nose and a wide clean-shaven jaw, large smooth tusks, waist-long straight black hair, loose and centre-parted, calm dark-brown eyes, pointed ears",
+  "body": "bara",
+  "bodyText": "powerful bara build, deep chest, sculpted abs, thick carver's arms, deep moss-green skin, bold black tattooed clan bands across chest and shoulders",
+  "mark": "tattoo: bold black clan bands across chest and shoulders",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short, wide poncho of woven cedar-red bark cloth hanging to the hips, its neckline torn open to the waist over his bare chest, both sides open over his bare flanks and arms, a rubbed chalk-white zigzag border, rough straight black-brown trousers with ragged hems, bare feet",
+  "palette": [
+   [
+    "cedar red-brown",
+    "#8A4F35"
+   ],
+   [
+    "black-brown",
+    "#372C27"
+   ],
+   [
+    "chalk white",
+    "#D8D2C4"
+   ]
+  ],
+  "kit": "two short-handled carving adzes with curved steel blades and smooth, dark wooden grips",
+  "variant": "paired carving adzes",
+  "disposition": "Enduring",
+  "before": "A totem carver from a coastal forest clan",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "He wears a pair of rough dark iron cuffs, one on each wrist, not joined.",
+  "jobPiece": "paired carving adzes",
+  "keepsake": "",
+  "work": "Gladiator: chops through enemy guards with steady, alternating strokes of both adzes"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Orc galley-marine thrall",
+  "archetypeFamily": "old hand",
+  "twist": "At ease in arena life, a veteran orc galley marine jokes drily and fights with steady skill.",
+  "personality": "relaxed, experienced, dry-humoured, steady",
+  "expression": "a dry half-smile under relaxed eyes",
+  "face": "wind-tanned grey-olive skin, a handsome weathered older face with a firm clean-shaven chin, a strong hooked nose and deep laugh lines, long slightly yellowed tusks, steel-grey hair combed back into a short tail, a long grey moustache, pointed ears, relaxed blue-grey eyes",
+  "body": "mature",
+  "bodyText": "fit older man's build, broad shoulders, firm chest and flat belly, sinewy rower's forearms, strong calves, wind-tanned grey-olive skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-hide cuirass, marine",
+  "clothes": "a cracked russet boiled-hide marine's cuirass, moulded to the chest and flat belly and buckled shut at both sides with old-bronze buckles, short russet hide strips over the shoulders, loose faded-cream shirt sleeves rolled to the elbow, close brown wool knee breeches darned at one knee, bare calves, worn flat brown shoes",
+  "palette": [
+   [
+    "cracked russet",
+    "#8f4a2b"
+   ],
+   [
+    "faded cream",
+    "#d6c8a8"
+   ],
+   [
+    "old bronze",
+    "#8c7440"
+   ]
+  ],
+  "kit": "two matched leaf-bladed short swords with plain old-bronze guards and worn wooden grips",
+  "variant": "paired leaf-bladed swords",
+  "disposition": "Content in slavery",
+  "before": "A galley marine who boarded enemy ships",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "paired leaf-bladed short swords",
+  "keepsake": "",
+  "work": "Gladiator: storms a mock galley deck and clears it with two short swords"
+ }
+]

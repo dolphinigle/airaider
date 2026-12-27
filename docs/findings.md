@@ -403,6 +403,7 @@ Rules:
 - **Price a free roll in the same points as the build before setting the budget.** A free re-roll beside a points budget looked fair on paper; 200,000 rolls showed a rolled founder worth 58 points in the middle and 100 at the best of 20, against 30 for building. The designer then set the start, target and stretch (40, 100, 160) knowing it. Price steps are easiest to judge as "this step costs" beside "in all": the bad pattern (a last half star cheaper than the one before) showed only there. (E-0693)
 - **A tutorial's steps are found by playing them through, not by listing features.** For each step ask: is it done by itself, and did an earlier step tell the player to build or buy what it needs? The list of 141 features failed both; the designer found the first gaps, and a small script (`needs.py`) keeps the rest out. (E-0696)
 - **Stock music can be matched to a kind of enemy by the composer's own words.** YouFulca and OpenGameArt had a battle piece for all 15 raiders (a spaghetti western for bandits, an ethnic chorus for tribesmen); loop files with the composer's loop points beat whole MP3s, and many free battle pieces are under 40 seconds. Fit is not yet heard. (E-0702)
+- **A shapeshifter is drawn in the middle of the change, never half changed. "theyre not HALF transformed, theyre int he MIDDLE of fulling trransfomring": the roar, the swelling and the tearing clothes made it work, calm half-beasts did not.** Name in the sheet prompt which pictures are the beast and which are human, and the sheet keeps to it (E-0705)
 
 ## Doesn't work
 

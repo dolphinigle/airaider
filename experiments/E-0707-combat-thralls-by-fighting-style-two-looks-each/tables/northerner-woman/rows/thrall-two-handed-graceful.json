@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-1",
+  "name": "Nordic reed-cutter thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "Peaceful wherever she is, this Nordic wanderer moves her long glaive like wind over water.",
+  "personality": "peaceful, dreamy, gentle, unattached",
+  "expression": "soft, faraway eyes, a faint peaceful smile",
+  "face": "a Nordic face, pale skin with light freckles across the nose, a long oval shape, high smooth cheekbones, a slim straight nose and soft full lips; quiet grey-green eyes under fine pale brows; pale straw-blond hair, loose and straight to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the slim arms, pale skin lightly freckled on the shoulders",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long, sleeveless reed-green linen robe, washed thin and soft, crossed deep at the front and held by a flat sash of plaited dull-straw cord, its sides split over short mist-grey breeches, its ankle-length hem worn to threads; bare arms and legs, flat straw sandals",
+  "palette": [
+   [
+    "reed green",
+    "#8F9B72"
+   ],
+   [
+    "mist grey",
+    "#A9B0AE"
+   ],
+   [
+    "dull straw",
+    "#C2AB72"
+   ]
+  ],
+  "kit": "a slender moon glaive with a thin crescent blade on a long, pale ash shaft",
+  "variant": "crescent moon glaive",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven",
+  "disposition": "Serene",
+  "before": "A reed cutter who wandered the lake country",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "crescent moon glaive",
+  "keepsake": "",
+  "work": "Gladiator: performs slow, flowing glaive duels that hush the noisy stands"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Nordic royal-bodyguard thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Nordic bodyguard who lost her king and still stands watch through sleepless nights.",
+  "personality": "grave, watchful, loyal, weary, enduring",
+  "expression": "tired, watchful eyes, lips closed in quiet sorrow",
+  "face": "a Nordic face, a mature beauty with fair skin, faint shadows under the eyes, high cheekbones, a high-bridged nose and full, unsmiling lips; deep-set storm-blue eyes under straight brows; ash-brown, shoulder-length waves half tied back, a few strands loose at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm swordswoman's shoulders and arms, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "fluted half-plate",
+  "clothes": "a dented half-plate of fluted dull steel, with a closed breastplate narrowing to the waist, broad shoulder plates edged in tarnished brass, plated upper arms and short hip plates, over a faded burgundy quilted arming dress with long sleeves and a torn calf-length skirt; dull steel shin guards over dark boots",
+  "palette": [
+   [
+    "dull steel",
+    "#8A8F94"
+   ],
+   [
+    "faded burgundy",
+    "#6E3540"
+   ],
+   [
+    "tarnished brass",
+    "#9C8350"
+   ]
+  ],
+  "kit": "a long, straight zweihander with a plain steel crossguard and a worn burgundy-wrapped grip",
+  "variant": "straight zweihander",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A royal bodyguard who outlived her king",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A broad, flat collar of rough dark iron circles her neck, its front smooth and plain all the way round, and a heavy iron cuff on each wrist is joined to the other by a long iron chain.",
+  "jobPiece": "straight zweihander",
+  "keepsake": "a tarnished brass royal badge pinned at her belt",
+  "work": "Gladiator: fights the closing duel and shields the beaten from further blows"
+ }
+]

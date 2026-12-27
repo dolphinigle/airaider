@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-1",
+  "name": "Catkin horse-archer thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary catkin horse archer who steadies the other captives though old battles still trouble his sleep.",
+  "personality": "steady, weary, kind, watchful",
+  "expression": "a tired, level gaze with a faint, reassuring smile",
+  "face": "a rugged, handsome adult orange tiger's face, dusty orange fur with dark stripes, a pale grey muzzle, a long straight nose, tired grey-green eyes, rounded ears, long black hair growing out of his crown fur into a loose braid",
+  "body": "hunk",
+  "bodyText": "hunk furry build, strong shoulders and back, firm chest, a rider's hard thighs, dusty orange striped fur, a pale grey furry throat, a long striped tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-hide cuirass",
+  "clothes": "a closed cuirass of scuffed ochre boiled hide, moulded to his chest and waist and buckled at the side, layered ochre hip flaps below it with one torn short, snug faded-blue wool sleeves darned at the elbows, close dark horsehide-brown riding breeches, low soft brown boots",
+  "palette": [
+   [
+    "scuffed ochre",
+    "#b0803e"
+   ],
+   [
+    "faded blue",
+    "#5c7591"
+   ],
+   [
+    "dark horsehide",
+    "#49372c"
+   ]
+  ],
+  "kit": "a short double-curved horse bow of horn and wood, and a flat hide hip quiver of arrows",
+  "variant": "double-curved horse bow",
+  "disposition": "Enduring",
+  "before": "A horse archer who outlived his whole troop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain dark iron cuff is locked round each ankle over his boots, the two cuffs separate with no chain between them.",
+  "jobPiece": "a short horse bow",
+  "keepsake": "a thin braid of dark horsehair round the wrist",
+  "work": "Marksman: shoots swinging rings at a run, as he once did from horseback"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Catkin river-fisherman thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "This friendly catkin river fisherman learns everybody's name and is glad to help his new household.",
+  "personality": "friendly, helpful, patient, devoted",
+  "expression": "an open, welcoming smile with warm eyes",
+  "face": "a friendly, handsome adult orange tiger's face, light apricot fur with soft brown stripes, a wide cream muzzle and chin, a pink nose, friendly blue eyes, rounded ears, short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and thighs, light apricot striped fur, a wide cream furry chest and belly, a striped tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rough reed-tan linen shirt with wide elbow-length sleeves frayed at the ends, its front slit to the navel and gaping over his furry chest and round belly under loose crossings of cork-brown cord, the hem tucked in; snug river-teal breeches with cork-brown knee patches, a flat cork-brown waistband, bare feet",
+  "palette": [
+   [
+    "reed tan",
+    "#bfa878"
+   ],
+   [
+    "river teal",
+    "#4e8083"
+   ],
+   [
+    "cork brown",
+    "#94694a"
+   ]
+  ],
+  "kit": "a tall plain wooden fishing bow and barbed fishing arrows, each tied to a coil of thin line",
+  "variant": "line-tied fishing bow",
+  "disposition": "Devoted",
+  "before": "A bow fisherman on a broad, slow river",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a tall fishing bow with line-tied arrows",
+  "keepsake": "a carved cork float on a cord",
+  "lowerGarment": "snug river-teal breeches with cork-brown knee patches",
+  "work": "Marksman: spears floating wooden fish and reels them in for the crowd"
+ }
+]

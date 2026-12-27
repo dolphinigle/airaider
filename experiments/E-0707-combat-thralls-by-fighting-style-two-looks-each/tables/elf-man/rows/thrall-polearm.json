@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-1",
+  "name": "Elf reed-cutter thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "Nothing hurries this easygoing elf reed cutter, who treats an arena bout like a slow river afternoon.",
+  "personality": "easygoing, unhurried, confident, friendly",
+  "expression": "a sleepy, half-lidded look with a faint, relaxed smile",
+  "face": "a lean, handsome adult elf face with sun-bronzed skin, pointed ears, chin-length silver-green hair tucked behind one ear and falling loose on the other side, sleepy grey eyes under low straight brows, a long nose, a wide easy mouth",
+  "body": "lean",
+  "bodyText": "lean, rangy build with a flat hard chest, clear abs, wiry forearms and long legs, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose reed-yellow homespun shirt unlaced to the waist, its open front showing his bronzed chest and abs, full sleeves rolled above the elbow and one shoulder seam split; faded river-teal trousers, loose in the leg, with mud-brown stains at the frayed hems; a flat mud-brown cloth belt; bare feet",
+  "palette": [
+   [
+    "reed yellow",
+    "#c2ad62"
+   ],
+   [
+    "faded river teal",
+    "#4f7f7c"
+   ],
+   [
+    "mud brown",
+    "#5e4c39"
+   ]
+  ],
+  "kit": "a reed-cutting glaive with a slim hooked blade on a head-high, water-worn wooden shaft",
+  "variant": "reed-cutting glaive",
+  "disposition": "Unruffled",
+  "before": "A reed cutter on a wide lake",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A flat riveted iron collar sits round his neck above the open shirt, its front smooth and plain all the way round.",
+  "jobPiece": "long-handled reed-cutting glaive",
+  "keepsake": "",
+  "work": "Gladiator: sweeps opponents off their feet with low, lazy glaive strokes"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Elf gaoler thrall",
+  "archetypeFamily": "penitent",
+  "twist": "Sorry for the men he once locked away, a grave elf gaoler accepts his own chains without complaint.",
+  "personality": "remorseful, grave, honest, patient",
+  "expression": "a sorrowful, lowered gaze with a closed, quiet mouth",
+  "face": "a grave, handsome adult elf face with pale skin, pointed ears, black hair cropped short with a straight fringe across the forehead, sorrowful violet eyes with faint shadows beneath, heavy black brows, a strong high-bridged nose, a long square clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall hunk build with broad heavy shoulders, a deep firm chest, strong forearms and big hands, pale skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long ash-brown sackcloth penitent's tunic falling straight to the shins, with a wide folded bone-coloured cowl collar and straight sleeves frayed at the wrists; a broad dull-plum cloth band tied at the waist; one large bone-coloured patch at the hip; plain ash-brown cloth shoes; only the face, throat and hands show",
+  "palette": [
+   [
+    "ash brown",
+    "#7d7063"
+   ],
+   [
+    "bone",
+    "#cfc4ae"
+   ],
+   [
+    "dull plum",
+    "#5f4257"
+   ]
+  ],
+  "kit": "a head-high hooked bill with a dark, heavy iron blade on a plain ash shaft",
+  "variant": "hooked bill",
+  "disposition": "Resigned",
+  "before": "A gaoler in a cold hill fortress",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each wrist, the two joined by a long slack chain, and a thin hammered iron collar sits at his throat, its front smooth and plain all the way round.",
+  "jobPiece": "long hooked bill",
+  "keepsake": "an old brass key on a dull plum cord",
+  "work": "Gladiator: hooks weapons away and spares every beaten man"
+ }
+]

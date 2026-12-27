@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-1",
+  "name": "Orc wandering-duellist thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A courteous, faintly smiling orc duellist who never gives her name and lets nobody read her.",
+  "personality": "courteous, secretive, composed, distant",
+  "expression": "a faint, closed smile with cool, unreadable eyes",
+  "face": "a refined, narrow adult orc face with slate-green skin, a smooth high forehead, a slim straight nose, thin curved lips, small slender tusks, pointed ears, cool grey eyes with pale lashes, and silver-white hair falling straight to the waist with a blunt fringe",
+  "body": "slender",
+  "bodyText": "slate-green skin, a tall and willowy figure with long legs, a narrow waist, light muscle and a long, smooth back",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-collared robe with a bare back",
+  "clothes": "a long, slim robe of faded wisteria silk with a high ash-white collar fastened at the throat, the front fully closed, the back bare to the waist, narrow sleeves frayed at the wrists, a plain ink-black sash, a narrow side slit to the knee, a worn ankle-length hem, flat ink-black cloth slippers",
+  "palette": [
+   [
+    "wisteria",
+    "#8f86b5"
+   ],
+   [
+    "ash white",
+    "#d8d5cd"
+   ],
+   [
+    "ink",
+    "#2b2b3a"
+   ]
+  ],
+  "kit": "a slim long-handled naginata with a narrow curved blade and a worn ink-black lacquered shaft",
+  "variant": "slim naginata",
+  "disposition": "Cold",
+  "before": "A wandering duellist who answered village challenges",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff on each ankle, the two cuffs joined by a walking chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a slim naginata",
+  "keepsake": "a white silk tassel on a cord",
+  "work": "Gladiator: bows to each challenger, then disarms them with one quiet sweep"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Orc show-fencer thrall",
+  "archetypeFamily": "brat",
+  "twist": "A vain orc show fencer who boasts of her skill and charms everyone into praising it.",
+  "personality": "vain, charming, boastful, playful",
+  "expression": "a smug, sparkling smile with one brow raised",
+  "face": "a pretty, polished adult orc face with light pistachio skin, a softly pointed chin, high round cheeks, a small upturned nose, glossy lips, short neat tusks, pointed ears, bright violet eyes, and strawberry-pink hair in big ringlets gathered high at one side",
+  "body": "curvy",
+  "bodyText": "light pistachio skin, an hourglass figure with a full bust, a clear waist and round hips, slim strong forearms and toned legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "fan-fluted parade plate over silk skirts",
+  "clothes": "a scuffed champagne-coloured steel breastplate, closed to the collar and fluted in spreading fan shapes, matching fan-shaped shoulder plates and short hip plates, frayed periwinkle silk ties at the sides, elbow-length faded peach silk sleeves, layered peach silk skirts to mid-calf with a torn hem, dented champagne greaves and pointed steel shoes",
+  "palette": [
+   [
+    "champagne",
+    "#d9c49a"
+   ],
+   [
+    "faded peach",
+    "#e5a58a"
+   ],
+   [
+    "periwinkle",
+    "#8a9bd0"
+   ]
+  ],
+  "kit": "a long curved nodachi with a slender polished blade and a worn grip wrapped in periwinkle silk",
+  "variant": "long nodachi",
+  "disposition": "Charmer",
+  "before": "A show fencer who cut silk scarves at noble banquets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, rough iron cuff on each bare wrist, the two cuffs unjoined and without any chain.",
+  "jobPiece": "a long nodachi",
+  "keepsake": "",
+  "work": "Gladiator: slices tossed silk scarves in the air before her bout begins"
+ }
+]

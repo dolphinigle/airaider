@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Elf cathedral-guard thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless elf cathedral guard who commands rings of holy light and never misses her mark.",
+  "personality": "cold, precise, disciplined, silent",
+  "expression": "a blank, level stare and a closed, unsmiling mouth",
+  "face": "a sculpted, symmetrical adult elf face with pointed ears, fair cool-toned skin, high flat cheekbones, a long straight nose, a firm jaw and pale rose lips; still, light-blue eyes under straight pale-gold brows; pale gold hair braided smoothly into a crown",
+  "body": "slender",
+  "bodyText": "tall and straight-backed, long legs, a narrow waist, lean firm muscle, fair cool-toned skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cathedral guard's coat",
+  "clothes": "a faded ivory wool guard's coat to mid-thigh, closely fitted and closed to a high stand collar, with two rows of tarnished gold buttons, a few missing, gold braid across the chest and cuffs and one worn gold epaulette; close dove-grey breeches; scuffed knee-high dove-grey hide boots",
+  "palette": [
+   [
+    "aged ivory",
+    "#d0c8b4"
+   ],
+   [
+    "tarnished gold",
+    "#a68c4c"
+   ],
+   [
+    "dove grey",
+    "#8e9095"
+   ]
+  ],
+  "kit": "three thin, plate-sized rings of hard white-gold light that float free and spin with bright, sharp edges",
+  "variant": "floating light rings",
+  "disposition": "Cold",
+  "before": "An honour guard at a great cathedral",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff is closed over each coat sleeve at the wrist, the two joined by one long iron chain, and a hinged iron collar sits round her neck over the coat's stand collar.",
+  "jobPiece": "floating rings of light",
+  "keepsake": "a worn white silk glove from her old uniform, tucked into a narrow grey belt",
+  "work": "Priest: sets rings of holy light above the altar in exact, silent order"
+ }
+]

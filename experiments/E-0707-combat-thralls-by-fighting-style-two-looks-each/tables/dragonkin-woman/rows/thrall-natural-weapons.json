@@ -1,0 +1,91 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-1",
+  "name": "Dragonkin honey-gatherer thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "Light-hearted, this winged dragonkin honey gatherer laughs easily, shares her food and still loves open skies.",
+  "personality": "light-hearted, generous, hopeful, independent",
+  "expression": "a bright, open laugh with lifted brows",
+  "face": "an adult dragonkin woman's finely cut face with light golden skin, high cheekbones, a slim straight nose, a pointed chin and a wide, laughing mouth; bright sky-blue eyes with slit pupils; windswept, feathered pale turquoise hair to the collar; slim white horns sweeping back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; light golden skin, a long turquoise dragon tail covered in scales, heavy at the base, with a feathery fur tuft",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a one-piece playsuit cut from old sailcloth-white canvas, its sleeveless front rising to a wide straight neckline on two thin sky-grey rope straps, the back open to the waist, a rounded cutout at each side, one faded-marigold patch on the hip, its short legs cut off high and frayed; arms and legs bare, bare feet",
+  "palette": [
+   [
+    "sailcloth white",
+    "#d0cab9"
+   ],
+   [
+    "sky grey",
+    "#93a4b0"
+   ],
+   [
+    "faded marigold",
+    "#b88b45"
+   ]
+  ],
+  "kit": "no weapon in hand, her own howling gale breathed from her mouth in long pale gusts",
+  "variant": "gale breath",
+  "disposition": "Cheerful survivor",
+  "before": "A gatherer of wild honey on high cliffs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron cuff sits round her bare left ankle, with no chain on it.",
+  "jobPiece": "her own gale breath",
+  "keepsake": "a faded marigold scarf tied round her neck",
+  "wings": "slim turquoise dragon wings with paler membranes, folded behind her back",
+  "work": "Gladiator: blows armoured rivals off their feet with a howling breath of wind"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-2",
+  "name": "Dragonkin foghorn-keeper thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "Loud and sour about everything, this dragonkin foghorn keeper resents her captors and shakes the stands with her roar.",
+  "personality": "loud, sour, stubborn, resentful, blunt",
+  "expression": "a deep scowl with a curled lip",
+  "face": "an adult dragonkin woman's broad, handsome face with ruddy beige skin, a heavy square jaw, a short strong nose and a full, down-turned mouth; stormy grey eyes with slit pupils under thick, lowered brows; ash-brown hair in a thick, untidy bun; heavy dull-grey horns with worn tips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a deep chest, wide hips and thick, strong thighs; ruddy beige skin, a thick fog-grey dragon tail covered in scales with broad plates",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "harbour-keeper's toggle coat",
+  "clothes": "a bulky faded-mustard wool harbour-keeper's coat to the knee, closed from hem to collarbone with tar-brown wooden toggles, with a big turned-down collar, deep sagging pockets and salt-stained, fraying cuffs; thick fog-grey wool stockings darned at one knee, and heavy tar-brown ankle boots; only her throat and hands show",
+  "palette": [
+   [
+    "faded mustard",
+    "#a98a3f"
+   ],
+   [
+    "fog grey",
+    "#8b9090"
+   ],
+   [
+    "tar brown",
+    "#42352c"
+   ]
+  ],
+  "kit": "no weapon in hand, her own deafening dragon roar that rolls out in visible waves",
+  "variant": "deafening roar",
+  "disposition": "Resentful",
+  "before": "A foghorn keeper on a foggy harbour wall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle sits on each wrist, the two joined by a short chain, and a thick rawhide collar tied with cord sits round her neck.",
+  "jobPiece": "her own dragon roar",
+  "keepsake": "",
+  "work": "Gladiator: roars so loudly that her opponents drop their weapons"
+ }
+]

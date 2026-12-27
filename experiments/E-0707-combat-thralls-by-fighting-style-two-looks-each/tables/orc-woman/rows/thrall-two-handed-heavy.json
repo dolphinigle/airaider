@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Orc village-headwoman thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A level-headed orc village headwoman who speaks plainly and keeps frightened captives steady.",
+  "personality": "level-headed, plain-spoken, steady, protective",
+  "expression": "a calm, level look with a small reassuring smile",
+  "face": "a broad, handsome adult orc face with warm sage-green skin, wide cheekbones, a firm rounded chin, a straight broad nose, medium blunt tusks, pointed ears, steady hazel eyes under full auburn brows, and dark auburn hair in a thick braided coil at the nape",
+  "body": "voluptuous",
+  "bodyText": "warm sage-green skin, a very full bust, wide hips and soft strong thighs, with firm shoulders and arms from years of digging",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad breast band cut from a thick barley-coloured wool blanket, wrapped twice and knotted firmly at the back, a short beet-red sackcloth wrap skirt with a frayed hem and one barley patch, dull-teal cloth strips wound round the shins, bare shoulders, midriff and thighs, bare feet",
+  "palette": [
+   [
+    "barley",
+    "#c9ae74"
+   ],
+   [
+    "beet red",
+    "#7a2f45"
+   ],
+   [
+    "dull teal",
+    "#4f7a78"
+   ]
+  ],
+  "kit": "a great two-handed iron mattock with a broad, heavy digging blade and a thick ash haft",
+  "variant": "great mattock",
+  "disposition": "Unruffled",
+  "before": "A village headwoman who dug hill terraces beside her people",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A thick rope cuff wound round each wrist, the two cuffs joined by a slack length of rope, and a broad, flat rawhide collar with a plain, smooth front.",
+  "jobPiece": "a great iron mattock",
+  "keepsake": "",
+  "work": "Gladiator: breaks a rival's guard with slow, heavy swings of her mattock"
+ }
+]

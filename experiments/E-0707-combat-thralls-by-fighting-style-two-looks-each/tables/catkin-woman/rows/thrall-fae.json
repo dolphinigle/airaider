@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Catkin fairy-herald thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandly spoken catkin herald who presents herself as the fairy queen's general and expects salutes.",
+  "personality": "dramatic, proud, imaginative, loyal",
+  "expression": "a lofty, commanding smile, chin raised",
+  "face": "a long, striking adult face with ivory skin, sculpted cheekbones, a slim arched nose and dark plum lips; one gold eye and one purple, both slit-pupilled; straight violet-black hair to the waist with a blunt fringe; tall violet-black cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, slim arms and long hands; smooth ivory skin; a long, sleek violet-black tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a floor-length bramble-black cloak cut from an old curtain, its ragged collar standing high behind the neck and its hem torn into points, worn over a loose leaf-gold sackcloth tunic to the shin with a round neck and long sleeves, a knotted thistle-purple cloth belt, plain black cloth shoes",
+  "palette": [
+   [
+    "bramble black",
+    "#2e2733"
+   ],
+   [
+    "leaf gold",
+    "#b99a3e"
+   ],
+   [
+    "thistle",
+    "#8d6aa3"
+   ]
+  ],
+  "kit": "a short sceptre of twisted black fairy thorn, its tip holding a glowing thistle-purple bloom",
+  "variant": "fairy-thorn sceptre",
+  "disposition": "Dramatic",
+  "before": "A town herald who announced fairs and feasts",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist with a slack length between them, and a rawhide collar sits round her neck with a short iron chain hanging from its front.",
+  "jobPiece": "fairy-thorn sceptre",
+  "keepsake": "a tarnished herald's badge with a plain horn emblem, pinned to her cloak",
+  "work": "Priest: proclaims the fairy queen's blessing over each visitor in a ringing voice"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Catkin fairy-piper thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively catkin piper whose dancing fairies turn even a hard fight into a village feast.",
+  "personality": "lively, cheerful, friendly, tireless",
+  "expression": "a wide, beaming grin with bright eyes",
+  "face": "a warm, heart-shaped adult face with freckled tan skin, full cheekbones, a short rounded nose and a generous smiling mouth with one small fang; sparkling emerald eyes with slit pupils; fluffy pumpkin-orange hair to the shoulders; orange tabby cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a soft waist, round hips and strong dancer's calves; tan skin freckled over the shoulders; a fluffy orange tabby tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cropped off-shoulder blouse pieced from thick marigold and moss-green cloth scraps, its gathered neckline drawn snug with cord, its front tails knotted under the chest, short puffed sleeves, a low-slung moss-green petticoat in tattered layers to the knee, slit on one side to mid-thigh, a twisted berry-red belt; shoulders, midriff and feet bare",
+  "palette": [
+   [
+    "marigold",
+    "#dd9f2e"
+   ],
+   [
+    "moss",
+    "#67783d"
+   ],
+   [
+    "berry red",
+    "#a8384a"
+   ]
+  ],
+  "kit": "a set of reed pipes bound with berry-red thread, and three palm-sized winged fairies of golden light",
+  "variant": "reed pipes, dancing fairies",
+  "disposition": "Cheerful survivor",
+  "before": "A wandering piper who played at village weddings",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin twisted green cord is tied round her left ankle.",
+  "jobPiece": "reed pipes",
+  "keepsake": "a berry-red knitted wool wristband on her right wrist",
+  "work": "Priest: plays merry wedding tunes while her fairies scatter lucky petals over couples"
+ }
+]

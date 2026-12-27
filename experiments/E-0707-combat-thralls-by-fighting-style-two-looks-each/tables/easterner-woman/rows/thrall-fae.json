@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Chinese silk-moth breeder thrall",
+  "archetypeFamily": "yandere",
+  "twist": "Sweet-voiced and possessive, a Chinese silk-moth breeder has eyes for one person in the whole household.",
+  "personality": "sweet-voiced, possessive, patient, intense",
+  "expression": "a tender smile under a fixed, adoring stare",
+  "face": "a Chinese face, pale skin, a slim adult oval with high cheekbones, a narrow straight nose and soft rose lips, wide magenta eyes with long pale lashes, cream-white wavy hair falling to the hips, the upper half tied up",
+  "body": "slender",
+  "bodyText": "pale skin, a tall and willowy build, long legs, a narrow waist, slim shoulders, light muscle, long fine hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk sheath cheongsam",
+  "clothes": "a moth-white silk cheongsam cut skin-close from a high collar to the knee, slanting dried-blood-rose knot buttons from throat to side, long tight sleeves of dusty-mauve lace worn thin at the elbows, frayed side seams, flat dusty-mauve cloth slippers",
+  "palette": [
+   [
+    "moth white",
+    "#ebe4da"
+   ],
+   [
+    "dusty mauve",
+    "#9c7490"
+   ],
+   [
+    "dried blood rose",
+    "#8a3a4c"
+   ]
+  ],
+  "kit": "a wooden silk spindle, with three palm-sized silk-moth fairies with furry white wings spinning pale glowing thread",
+  "variant": "silk-moth fairies",
+  "work": "Priest: ties blessed silk threads round visitors' wrists while her moth fairies spin more",
+  "heritage": "chinese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Obsessive",
+  "before": "A silk-moth breeder on a great estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs close round both wrists, joined by a chain, and a plain rawhide cord collar sits snug round her neck.",
+  "jobPiece": "a wooden spindle of pale silk",
+  "keepsake": "a loop of pale silk thread round one finger"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Japanese firefly rice-farmer thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A timid Japanese rice farmer who jumps at loud noises while her firefly fairies stand guard.",
+  "personality": "timid, clumsy, kind, hard-working",
+  "expression": "a worried, wide-eyed look with a nervous half smile",
+  "face": "a Japanese face, a grown woman's, light tan skin with freckles across the nose and cheeks, a soft heart shape with a defined chin, a short rounded nose and full lips, round blue-violet eyes, warm brown hair in two short uneven braids",
+  "body": "curvy",
+  "bodyText": "light tan skin, freckled shoulders, an hourglass figure, a full bust, a clear waist, round hips, strong farm-worked calves",
+  "mark": "",
+  "heightCm": 157,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a baggy hip-length farm tunic of rice-straw-coloured hemp, crossed high at the collar, with wide loose sleeves and large dull-olive patches, tied with a faded evening-blue cloth belt, over loose hemp trousers gathered below the knee with a frayed edge, flat straw sandals",
+  "palette": [
+   [
+    "rice straw",
+    "#d9c890"
+   ],
+   [
+    "dull olive",
+    "#75743f"
+   ],
+   [
+    "evening blue",
+    "#46587c"
+   ]
+  ],
+  "kit": "a round woven reed cage with a carrying loop, holding thumb-sized firefly fairies that glow yellow-green",
+  "variant": "firefly cage",
+  "work": "Priest: lights the prayer lanterns one by one with her firefly fairies",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Fearful",
+  "before": "A rice farmer from a valley of fireflies",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A rough hide cuff tied with cord sits round each ankle, the two not joined.",
+  "jobPiece": "a reed cage of firefly fairies",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Tribal royal-guard thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "Straight-backed and exact, a Tribal royal guardswoman who still corrects the footwork of the whole barracks.",
+  "personality": "exact, disciplined, proud, dutiful",
+  "expression": "stern level look, chin high, lips pressed together",
+  "face": "a Tribal face, rich brown skin, a long oval shape with a high smooth forehead, a softly rounded nose, full well-cut lips, thin arched brows over stern dark eyes, black tight cornrows drawn back into a low bun at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, rich brown skin, firm upper arms, strong calves",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "scale cuirass",
+  "clothes": "closed sleeveless cuirass of overlapping dark iron leaf-shaped scales, high at the neck and shut down to the waist, several scales dented, a frayed washed-red cloth belt, a faded ochre padded skirt quilted in long rows to the knee and patched at the hem, dark iron shin guards, plain hide sandals",
+  "palette": [
+   [
+    "dark iron",
+    "#4d5054"
+   ],
+   [
+    "faded ochre",
+    "#b58a45"
+   ],
+   [
+    "washed red",
+    "#944a3d"
+   ]
+  ],
+  "kit": "a broad leaf-shaped iron short sword and a tall oval hide shield with a wooden spine",
+  "variant": "leaf-shaped sword and oval shield",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Perfectly trained",
+  "before": "A drill leader in a tribal queen's guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar closes round her throat, its front smooth and plain all the way round, no chain.",
+  "jobPiece": "a leaf-shaped short sword and tall hide shield",
+  "keepsake": "",
+  "work": "Gladiator: blocks every blow in perfect form and answers with one short thrust"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Orc temple lace-maker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A soft-spoken orc lace maker who hides behind her light and slowly learns to trust.",
+  "personality": "shy, gentle, careful, patient",
+  "expression": "a shy downward glance, a light blush, lips slightly parted",
+  "face": "an adult orc woman's face with creamy pale-green skin, a soft oval shape, a small rounded nose, a light blush, full lips over two small neat tusks, pointed ears, soft blue eyes, long peach-blond hair in loose curls falling over one eye",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, slender forearms and hands, creamy pale-green skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple needlewoman's pleated tabard and trousers",
+  "clothes": "a faded butter-yellow temple tabard, sleeveless and knife-pleated front and back, falling to the knee and held by a flat dove-blue cloth belt, over a lace-white blouse with a small round collar and full sleeves edged in yellowed handmade lace, wide dove-blue ankle-length trousers darned at one knee, worn white cloth slippers",
+  "palette": [
+   [
+    "butter yellow",
+    "#efd98f"
+   ],
+   [
+    "lace white",
+    "#f7f3ea"
+   ],
+   [
+    "dove blue",
+    "#8fa7bd"
+   ]
+  ],
+  "kit": "two round lace shields woven from threads of golden light, and a slim wooden lace bobbin",
+  "variant": "golden lace shields",
+  "disposition": "Shy",
+  "before": "A lace maker who sewed for a hill temple",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered collar of rough dark iron sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a lace shield of golden light",
+  "keepsake": "",
+  "work": "Priest: veils the sick in healing lace that she weaves from golden light"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Orc fig-grower thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A sturdy, plain-spoken orc fig grower who stays calm and friendly through every bout.",
+  "personality": "calm, friendly, frank, easy-going",
+  "expression": "a relaxed, lopsided smile and untroubled eyes",
+  "face": "a broad, friendly adult orc woman's face with sun-gold green skin, full cheeks, a short wide nose, laugh lines, two thick rounded tusks, pointed ears, calm orange eyes under thick cream brows, cream-white hair in a loose low ponytail with a wind-tossed fringe",
+  "body": "voluptuous",
+  "bodyText": "tall and sturdy, a very full bust, wide hips, soft strong thighs, rounded farm-strong arms, sun-gold green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose sun-amber sackcloth dress with wide shoulder straps and a deep scooped neckline showing cleavage, two big ivory patches sewn on the skirt, a sea-mist cloth sash knotted at one hip, the frayed knee-length hem split to mid-thigh on one side, arms bare, flat rope sandals",
+  "palette": [
+   [
+    "sun amber",
+    "#e6a23c"
+   ],
+   [
+    "ivory",
+    "#f0e8d6"
+   ],
+   [
+    "sea mist",
+    "#9fc4bd"
+   ]
+  ],
+  "kit": "a wide floating halo of warm amber light, as broad as a round shield",
+  "variant": "amber halo",
+  "disposition": "Unruffled",
+  "before": "A fig grower who dried fruit in the sun",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wide halo of amber light",
+  "keepsake": "",
+  "work": "Priest: warms worshippers' aching backs under her amber halo and chats with them kindly"
+ }
+]

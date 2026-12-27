@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-1",
+  "name": "Dragonkin trick-shooter thrall",
+  "archetypeFamily": "showman",
+  "twist": "Applause is all this dashing dragonkin trick shooter ever wanted, and the arena gives him plenty of it.",
+  "personality": "dashing, confident, cheerful, vain",
+  "expression": "a bright, winning smile with one brow raised",
+  "face": "a dashing adult dragon head with bright scarlet scales, a pale gold throat and lower jaw, a smooth, medium-long snout with a strong chin, glossy dark dragon horns swept back to gilded tips, smooth sides to his head, no ears, brilliant green eyes; no head hair",
+  "body": "hunk",
+  "bodyText": "athletic, muscular scaled build with a full chest, trim waist and strong thighs, bright scarlet scales, a pale gold belly, a long scarlet tail ending in a golden fur tuft",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight striped knit pullover with a laced satin waist-cincher",
+  "clothes": "a tight knitted pullover in broad faded-emerald and cream stripes, stretched over his chest and arms, with a wide boat neck and long sleeves darned at one elbow, a broad tarnished-gold satin waist-cincher laced up the front, its edges fraying, close cream breeches rubbed thin at the knees, scuffed faded-emerald ankle boots",
+  "palette": [
+   [
+    "faded emerald",
+    "#4c8a6a"
+   ],
+   [
+    "tarnished gold",
+    "#b8974b"
+   ],
+   [
+    "cream",
+    "#e6dabd"
+   ]
+  ],
+  "kit": "a light trick crossbow with worn gilding on its curved stock, and a few short gold-feathered bolts",
+  "variant": "gilded trick crossbow",
+  "disposition": "Content in slavery",
+  "before": "A trick shooter with a famous travelling circus",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "gilded trick crossbow",
+  "keepsake": "a gold satin rosette pinned to his chest",
+  "work": "Marksman: shoots spinning hoops backwards over his shoulder to delight the crowd"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Dragonkin siege-loader thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "His master's word is law to this iron-grey dragonkin siege loader, who spans his crossbow only on command.",
+  "personality": "obedient, disciplined, steadfast, serious",
+  "expression": "a level, unblinking stare with a firm jaw",
+  "face": "a solid, handsome adult dragon head with iron-grey scales, a white throat and lower jaw, a short, square, blunt snout, a broad heavy chin, neat bony plates over the brows, thick straight grey dragon horns angled back, smooth sides to his head, no ears, unblinking red eyes; no head hair",
+  "body": "bara",
+  "bodyText": "massive, thickly muscled scaled build with a deep chest, sculpted abs and enormous arms, iron-grey scales, a white belly, a thick grey tail with flat plates along the top",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull-blue tunic cut from a coarse army blanket, high-necked and square at the shoulders, belted tight at the waist with a wide brick-red cloth strip, long close sleeves stretched over his arms and frayed at the wrists, a ragged hem at the upper thigh, narrow dark-umber trousers patched at both knees, umber footwraps",
+  "palette": [
+   [
+    "dull blue",
+    "#586f8f"
+   ],
+   [
+    "dark umber",
+    "#4a3b31"
+   ],
+   [
+    "brick red",
+    "#97503f"
+   ]
+  ],
+  "kit": "a tall, heavy crossbow with three bolts side by side, and an iron spanning lever",
+  "variant": "triple-bolt crossbow",
+  "disposition": "Blind loyalty",
+  "before": "A loader who spanned great crossbows for a siege crew",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord is tied round his thick neck as a collar, plain and smooth all the way round.",
+  "jobPiece": "triple-bolt crossbow",
+  "keepsake": "",
+  "work": "Marksman: spans his heavy crossbow by hand and looses three bolts on command"
+ }
+]

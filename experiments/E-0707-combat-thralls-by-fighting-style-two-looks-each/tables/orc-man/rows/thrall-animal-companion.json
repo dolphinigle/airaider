@@ -9,7 +9,7 @@
   "twist": "A fearless orc steppe chief who fights beside his grown tiger and bows to no master.",
   "personality": "fearless, proud, commanding, protective, unbending",
   "expression": "a hard, angry glare with the chin held high",
-  "face": "a proud, handsome adult orc face with sun-bronzed olive-green skin, high wide cheekbones, a strong straight nose and a firm square jaw; thick, sharp ivory tusks; glossy black hair in a long high horsetail bound with washed-red cord; a black moustache and a short pointed beard; straight black brows over bright golden eyes; three healed claw lines across the left cheek",
+  "face": "proud, handsome adult orc; sun-bronzed olive-green skin, high wide cheekbones, strong straight nose, square jaw; thick ivory tusks; glossy black high horsetail bound in washed-red cord; black moustache, short pointed beard; golden eyes; three healed claw lines across left cheek",
   "body": "bara",
   "bodyText": "huge sculpted muscle, a broad heavy chest, carved abs, thick arms and powerful rider's thighs, sun-bronzed olive-green skin",
   "mark": "face scar: three healed claw lines across his left cheek",
@@ -17,8 +17,8 @@
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a frayed, sleeveless faded-indigo felt riding vest cut short at the waist and hanging open over his bare chest and abs, worn washed-red stitching along its torn edges, fitted felt-cream wool breeches patched at the inner thighs, a flat washed-red cloth belt with nothing hanging from it, bare arms and bare feet",
-  "lowerGarment": "fitted felt-cream wool breeches patched at the inner thighs",
+  "clothes": "a stiff faded-indigo felt saddle blanket with a bold washed-red stepped border, slung diagonally over the right shoulder and ending square at the waist, a knotted felt-cream fringe along its slanting edge, the left half of his chest and both arms bare, a broad washed-red cloth belt, fitted felt-cream wool breeches, bare feet",
+  "lowerGarment": "fitted felt-cream wool breeches",
   "palette": [
    [
     "faded indigo",
@@ -40,9 +40,55 @@
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "heavy",
-  "restraint": "One heavy dark iron chain runs over his left shoulder and under his right arm, pulled taut across his bare chest, with a riveted iron collar round his neck, its front smooth and plain all the way round, and a thick rough iron cuff on each wrist.",
+  "restraint": "One heavy dark iron chain runs over his bare left shoulder and under his right arm, taut across his chest, with a riveted iron collar, its front smooth and plain all the way round, and a rough iron cuff on each wrist.",
   "jobPiece": "grown orange tiger in a hide harness",
   "keepsake": "",
   "work": "Priest: blesses kneeling worshippers with a firm hand while his tiger guards the altar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Orc menagerie-hand thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager orc menagerie hand who trains hard each morning to make his master proud.",
+  "personality": "eager, hard-working, devoted, honest",
+  "expression": "wide, bright eyes and a hopeful, open grin",
+  "face": "a fresh, handsome young adult orc face with olive-green skin, darker green freckles across the cheeks, a firm square jaw, a slightly upturned broad nose and short, sharp white tusks; short, thick black curls; straight dark brows over wide, eager honey-coloured eyes",
+  "body": "hunk",
+  "bodyText": "compact athletic build, firm round chest, flat hard stomach, strong arms and thighs, fresh olive-green skin with darker freckles on the shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close dull-khaki sackcloth pullover with short sleeves and a round neck, stretched over the chest and tucked in tight, one washed-rust patch on the shoulder, snug dark-umber wool breeches to mid-calf, frayed at the hems, thick washed-rust cloth wraps round both forearms, bare feet",
+  "lowerGarment": "snug dark-umber wool breeches to mid-calf",
+  "palette": [
+   [
+    "dull khaki",
+    "#A3966B"
+   ],
+   [
+    "dark umber",
+    "#54402F"
+   ],
+   [
+    "washed rust",
+    "#A4593C"
+   ]
+  ],
+  "kit": "a strong, grown spotted hyena with a dark muzzle, wearing a broad hide collar",
+  "variant": "spotted hyena",
+  "disposition": "Devoted",
+  "before": "A stable hand who fed beasts in a menagerie",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt circles his waist, with a small blank wooden tag tied flat at the left hip and nothing hanging in front.",
+  "jobPiece": "a grown spotted hyena in a hide collar",
+  "keepsake": "",
+  "work": "Priest: carries fresh offerings to the altar, his hyena pulling a small loaded cart"
  }
 ]

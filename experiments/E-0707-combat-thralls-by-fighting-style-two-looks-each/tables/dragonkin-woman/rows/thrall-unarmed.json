@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Dragonkin wrestling-attendant thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "Eager and loyal, this dragonkin wrestler models each hold on the great champion she serves beside.",
+  "personality": "eager, loyal, admiring, hard-working",
+  "expression": "a bright, admiring look with an eager smile",
+  "face": "a fresh, open adult face with rich dark brown skin, round high cheekbones, a broad soft nose, full lips and a firm chin; eager golden-brown eyes with slit pupils; short, curly honey-blonde hair behind a worn-yellow headband; short thick blue-black dragon horns",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat stomach and powerful thighs; rich dark brown skin; a heavy royal-blue dragon tail covered in scales, with small spikes along the top",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece wrestling kit",
+  "clothes": "a two-piece wrestling kit of thick, faded royal-blue cotton: a firm, lined cropped top with wide shoulder straps and worn-yellow edging, and high-waisted, short-legged trunks with a yellow side stripe and one mended seam; scuffed white knee boots laced with blue cord; shoulders, arms, midriff and thighs bare",
+  "palette": [
+   [
+    "faded royal blue",
+    "#46609a"
+   ],
+   [
+    "worn yellow",
+    "#c9ab55"
+   ],
+   [
+    "scuffed white",
+    "#d2cec2"
+   ]
+  ],
+  "kit": "no weapon, only her bare hands, trained in waist-lock throws and shoulder charges",
+  "variant": "waist-lock wrestling",
+  "disposition": "Devoted",
+  "before": "A wrestling-hall attendant who admired a champion",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plaited hide cord is tied round her right wrist.",
+  "jobPiece": "bare wrestling hands",
+  "keepsake": "a faded yellow champion's armband round her left upper arm",
+  "work": "Gladiator: throws challengers by the waist, copying her champion's best-loved hold"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Dragonkin hammock-weaver thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "Arena drums barely wake this unhurried dragonkin hammock weaver, who topples her rivals with one lazy push.",
+  "personality": "unhurried, easy-going, good-natured, unshakable",
+  "expression": "a sleepy half-smile under heavy eyelids",
+  "face": "an adult dragonkin woman's long oval face with olive skin, wide cheekbones, a gently arched nose and full, lazily smiling lips; half-closed honey eyes with slit pupils; long, messy, wavy moss-green hair falling over one eye; smooth dark-olive horns lying back along her head",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and heavy, strong thighs; olive skin, a thick moss-green dragon tail covered in smooth scales",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose practice jacket of coarse faded-sage hammock cloth with hemp-cream stripes, crossed low over the front to show cleavage, its wide sleeves hanging to the elbow in knotted cream fringe, held by a thick plaited hemp belt; short dusty-mauve breeches with frayed edges at the upper thigh, legs bare, bare feet",
+  "palette": [
+   [
+    "faded sage",
+    "#8c9678"
+   ],
+   [
+    "hemp cream",
+    "#c9ba98"
+   ],
+   [
+    "dusty mauve",
+    "#86697a"
+   ]
+  ],
+  "kit": "no weapon, only her bare open hands for soft palm pushes and slow, heavy trips",
+  "variant": "palm pushes and trips",
+  "disposition": "Unruffled",
+  "before": "A hammock weaver from a warm fishing port",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits loosely round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "her bare open hands",
+  "keepsake": "",
+  "work": "Gladiator: topples charging rivals into the sand with one slow, heavy push"
+ }
+]

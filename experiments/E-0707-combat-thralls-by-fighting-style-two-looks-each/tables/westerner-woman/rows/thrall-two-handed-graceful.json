@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Roman mosaic-artist thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "An elegant Roman mosaic artist who fights gracefully and finds real beauty in a clean sword stroke.",
+  "personality": "elegant, expressive, refined, passionate",
+  "expression": "a rapt, soulful look with lifted brows and softly parted lips",
+  "face": "a Roman face, pale ivory skin, a long refined oval shape, a high-bridged aquiline nose, high cheekbones, a slender jaw, finely curved black brows, cool grey eyes, sleek black hair with a centre parting drawn into a low chignon",
+  "body": "slender",
+  "bodyText": "a tall, willowy figure with long legs, a narrow waist, a graceful neck, light muscle along the bare arms and back, pale ivory skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-collared backless silk tunic split at both sides, over loose trousers",
+  "clothes": "a long, sleeveless tunic of faded sea-violet silk with a high standing collar edged in tarnished-gold mosaic-pattern braid, the back bare from nape to waist, both sides split from hip to hem, one mended tear across the front panel, falling to mid-calf over loose chalk-white silk trousers with frayed hems, and flat worn sandals",
+  "palette": [
+   [
+    "faded sea-violet",
+    "#7d78a6"
+   ],
+   [
+    "tarnished gold",
+    "#b39a58"
+   ],
+   [
+    "chalk white",
+    "#e9e4d8"
+   ]
+  ],
+  "kit": "a long, slim two-handed estoc with a straight narrow blade and a plain ringed guard",
+  "variant": "two-handed estoc",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A mosaic artist who decorated wealthy villas",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord is tied round her right wrist.",
+  "jobPiece": "two-handed estoc",
+  "keepsake": "",
+  "work": "Gladiator: performs slow, flowing sword duels that hold the whole crowd silent"
+ }
+]

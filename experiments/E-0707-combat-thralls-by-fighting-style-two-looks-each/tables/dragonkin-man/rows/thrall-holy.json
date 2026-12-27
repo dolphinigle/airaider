@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Dragonkin sun-healer thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "Peace comes easily to this wise dragonkin healer, who finds the same sun shining over the arena.",
+  "personality": "wise, serene, patient, kind",
+  "expression": "a peaceful, knowing smile, eyes soft and half closed",
+  "face": "a noble, handsome adult dragon face with pale antique-gold scales, an ivory jaw and throat, a long, deep, straight snout, tranquil blue eyes, great smooth horns swept back, smooth sides to his head, no ears, and a long ivory mane flowing from his crown",
+  "body": "bear",
+  "bodyText": "broad, heavy scaled build, thick arms, deep chest and solid round belly, antique-gold scales, ivory front, folded golden wings, a heavy tail with a glowing golden tip",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, sleeveless sun-white sackcloth gown falling in soft uneven pleats from a broad, faded sky-blue shoulder yoke to the ankles, closed over the chest and belly, open at the back for his wings, its hem frayed and one side patched in dull gold cloth, thick arms and clawed feet bare",
+  "palette": [
+   [
+    "sun white",
+    "#ece4d0"
+   ],
+   [
+    "faded sky blue",
+    "#9db7c9"
+   ],
+   [
+    "dull gold",
+    "#b99a58"
+   ]
+  ],
+  "kit": "a slow drift of large feathers made of warm golden healing light",
+  "variant": "golden light feathers",
+  "disposition": "Serene",
+  "before": "A healer who kept a desert sun shrine",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "drifting feathers of golden light",
+  "keepsake": "a small bronze sun pin on the shoulder yoke",
+  "work": "Priest: heals tired pilgrims by laying warm feathers of light on their shoulders"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Dragonkin hospital-porter thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A grave, wordless dragonkin hospital porter whose great size and steady hands calm everyone he lifts.",
+  "personality": "quiet, gentle, steady, obedient",
+  "expression": "a grave, calm look, mouth closed, eyes warm",
+  "face": "a strong, handsome adult dragon face with satin black scales, a warm golden jaw and throat, a massive, square, blunt snout, a heavy calm brow, steady deep-gold eyes, broad level horns curving back, smooth sides to his head, no ears, and no head hair",
+  "body": "bara",
+  "bodyText": "towering, massively muscled scaled build, huge shoulders and hands, thick chest, sculpted abs, satin black scales with a golden front, a very thick smooth black tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "infirmary porter's tunic",
+  "clothes": "a short, boxy infirmary-cream cotton porter's tunic hanging straight to the hips, closed down one side with a row of faded-cherry buttons, a low standing collar, wide elbow-length sleeves with faded-cherry edging, thin from many washings and mended at one shoulder, over loose warm-grey trousers and worn grey cloth shoes",
+  "palette": [
+   [
+    "infirmary cream",
+    "#ddd3b4"
+   ],
+   [
+    "warm grey",
+    "#8d857b"
+   ],
+   [
+    "faded cherry",
+    "#ad5b5b"
+   ]
+  ],
+  "kit": "a pair of great open hands shaped from golden light, large enough to lift a man",
+  "variant": "giant light hands",
+  "disposition": "Docile",
+  "before": "A porter in a crowded charity hospital",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, rough dark iron cuff sits on each of his thick wrists, the two cuffs separate, with no chain.",
+  "jobPiece": "great open hands of golden light",
+  "keepsake": "",
+  "work": "Priest: carries the sick to the altar in his great hands of light"
+ }
+]
