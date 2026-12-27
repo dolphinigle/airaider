@@ -72,6 +72,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Unlocked and Appears are two things (point 3017, the designer).** `UNLOCK`: when a family stands in the menu. `APPEAR`: when the game opens a card by itself, for a need or a first. Round 9 had merged them. Any lacking good opens the Market; Introduction to Production and Introduction to Building never appear. *Claude's:* the moments that only said "the path before is done" are gone too, so 17 of 35 cards appear.
 
+**Building, upgrades, tiles (point 3020, the designer).** Introduction to Building is two steps, open a place and build something anywhere; "Move a room" goes to The first upgrades; "Buy more tiles" joins Introduction to Production. Reread against all 240 features: the Relic Room step was wrong (nobody works there in v6), fixed; not taught and put to the designer: raids, a bed for the hurt, runaway thralls.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
