@@ -4,7 +4,7 @@ title: The map screen for v6: the world map in the Bestiary, to look around
 date: 2026-12-28
 status: running           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
-question: What does the page look like where the player looks around the world map?
+question: What does the page with the world map and all collections look like?
 verdict:                  # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
@@ -12,24 +12,46 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## Question
 
-The map itself is accepted ([world-map.md](../../docs/design/world-map.md)). Its screen is only to look around, and is one of the Bestiary's options (point 3215). Which layout does the artist paint?
+The map itself is accepted ([world-map.md](../../docs/design/world-map.md)). Its screen is only to look around, and is one chapter of the page with all collections (points 3215, 3224; FT-149, FT-152). What does that page look like?
 
 ## Setup
 
-A clickable mock, 1920 x 1080, no picture drawn: `mock/play/` (`map.js` has the camera and the names for all layouts, `style.css`), data and pictures by `python3 mock/assets.py` (all accepted pieces), the page's folder by `python3 mock/pack.py` -> `raw/out/`. `node look.mjs` through the heavy lock takes the pictures (`#a`, `#a-empire`, `#a-p157`) and lists names on each other, things sticking out and errors; `node play.mjs` presses, drags and zooms in each layout. Page: https://claude.ai/artifact/KYVw9NSgvai5SxcS8qM4qX (slug `962a6237-f937-48b0-aaab-3a16b77e9caa`, one file: `raw/out/page.html` as index.html).
+A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/`: `book.js` (bookmarks, ten chapters, right page), `map.js` (the map's camera and names), `style.css`. Data and pictures: `python3 mock/assets.py` (the page's pieces), `python3 mock/packs.py [chapter ...]` (one pack of real pictures and texts a chapter, `raw/page/p-*.js`; its head names the sources), then `python3 mock/pack.py` -> `raw/out/`. Checks through the heavy lock: `node look.mjs [map-empire enemies-1 places-303 ...]` (pictures in `raw/look/`; what sticks out, is cut or does not load), `node play.mjs` (presses, filters, page turns, links). Page: https://claude.ai/artifact/KYVw9NSgvai5SxcS8qM4qX (slug `962a6237-f937-48b0-aaab-3a16b77e9caa`; 81 MB, so two calls: the six big packs, then the rest). Round 1's mock: `mock/round1/`.
+
+**The paintings (round 3):** `art.py` writes the attached boards (`raw/ref/`: four accepted screens for the feel, our own enemies, relics, the map) and `prompts/*.txt`; `./draw.sh <a line of jobs.txt>` draws on the Codex subscription, 1672 x 941, about two minutes each, three at once, $0. They stand on the same page under "Painted" (`mock/play/art.js`).
+
+**Browsing everything (round 4):** `nice python3 mock/full.py events relics people enemies curios places`, then `covers`, then `python3 mock/merge.py` (sheets of small pictures in `raw/page/m`, texts in `raw/page/f-*.js`; about ten minutes), then `pack.py`. `look.mjs events-1~2~cook` = page, stage (0 new, 1 halfway, 2 almost all), words to find. The page has 230 files and 225 MB: publish from a copy in a short folder (`airaider-data/j`), under 64 MB a call. Round 2's mock: `mock/round2/`.
 
 ## Result
 
-**Round 1, waiting for the designer.** *All Claude's:*
+**Round 4, how to browse it (point 3229), waiting for the designer.** *All Claude's:*
 
-- **Three layouts:** A the map fills the screen, the Bestiary is a row of see-through buttons at the left as on the fort; B an atlas, the map on the left page, what was pressed on the right one, the Bestiary as bookmarks; C the Embassy's pennants at the left, the Bestiary along the top.
-- **The same in all three:** drag and zoom; kingdoms' names from afar, lands' names closer, places' names closest, a name showing only where it stands free; press a kingdom to go there, a place to read what it is. The fort with its name, the week's quests as red points with a line from the fort.
-- **The kingdoms' colours are the factions' final ones** (point 2692), not those in `world-map.json`.
-- **In B** a place shows a close-up of its bit of the map.
-- **Left out:** picking a quest, favour, marks for quests won (point 1254 took them off v5's map).
-- **The places have no picture of their own yet:** v6's new places are not in v5's rooms.
-- The quests, the fort's spot and what is locked are examples.
+- **The numbers, counted:** 6,286 events told 23,669 ways (E-0553), so a card is an event and its tellings are numbers on the right page. 4,608 enemies = 36 kinds x 128. 4,680 curios = 360 places x 13. 2,112 relics = 66 effects x 32. People have no upper limit.
+- **One shape for every big chapter: Contents, Section, then pages of pictures.** Events: 15 sections (Characters, Backgrounds, Thralls, Buildings and work, Factions ...), each with an index of topics (Cook, Proud, Shrine); each event has one home, its most telling subject. Enemies by kind, relics by effect, curios and places by kingdom, people by company, with an index by what a curio holds, or by merc, thrall and people. Any event is three presses away.
+- **Always there:** Back, the way here (each step can be pressed), Newest, Find.
+- **Newest:** everything in the order it was found, by year; what is not yet looked at says "New", with a count on the bookmark and on the section.
+- **Find:** searches names, texts and subjects in the six big chapters at once, met things only, and offers whole sections that fit. The words under an entry (Cook, Proud) start the same search.
+- **A long list has a slider to jump** (237 pages of newest events late in the game). What is missing: "?" where a set is closed (enemies, relics, rooms), one tile "39 still to find" where it is not.
+- **Goods, buildings, traits and items stay one page each.**
+- **From other games:** Hearthstone's collection stands on tabs, search and the words "new" and "missing"; a Diablo IV player: search helps only if you know what you want; a Palworld mod exists only to show unread entries; Football Manager 26 was panned for too many clicks and no steady way back and home.
+- **Checked:** 22 pages, 3 stages, all presses. Still thin: topics with over 100 events (Any week 301, Conflicts and alliances 276, Stores and finds 167).
+
+
+**Round 3, four paintings (point 3227): the mood is right, and only the mood (point 3229).** The artist designed all of it: only the content, the idea "an open medieval journal, handmade, well travelled" and the feel of our screens were given. `enemies-1`, `map-1`, `relics-1` are the journal; `enemies-2` is a second idea, an illuminated manuscript with cheeky beasts in its borders (*Claude's*). The book's name is not on them: still open. The mock's layout was not shown to the artist.
+
+
+**Round 2, the whole book (point 3224), waiting for the designer.** *All Claude's:*
+
+- **One open book.** Eleven bookmarks on top; the left page is the collection with how much is found; the right page is what was pressed. Built on round 1's layout B. The name can be tried on the page: Encyclopedia (proposed), Codex, Compendium, Collection.
+- **What is not found yet is a plain "?" tile.** A chapter whose building is missing has a lock on its bookmark and says what to build ("Four missing" on the page shows it).
+- **Long lists turn pages with arrows, none scrolls;** filters are icons or short words.
+- **Chapters:** Map (kingdom, land, place; no quests; a visited place shows its picture); Enemies (36 kinds, each opens to its 128); Places (by kingdom; the 12 rooms of each); Curios (before and after, both skills, where it stands; by what it holds); Relics (by stars); Events (picture and story, by kind); Goods (by tier; who makes and uses it); Buildings (the picture and name of each tier built); People; Traits (who had it); Items (every star by itself).
+- **Chapters lead to each other:** a curio to its place, a place to the map and back, a good to its buildings, a trait to its people.
+- **Made up for the sample:** what is found, people's names, levels and stars, who had which trait. Pictures and texts are the game's; the counts' totals are FT-149's.
+- **Checked:** nothing cut or missing on 15 pages, all presses work. Haiku's faults fixed: magenta in rooms and splashes, unknown rooms as broken pictures, labels hidden by the book's edge, raw braces in an event's title.
+
+**Round 1 (only the map).** Three layouts: the map fills the screen; an open book; the Embassy's pennants. The designer picked none: the quests go, "atlas" is the wrong name, and the whole page is to be mocked. Kept: the camera, names that show only where they stand free, the factions' final colours (point 2692).
 
 ## Next
 
-The designer picks a layout and the building that opens the map; then the artist paints the whole page.
+The designer's word on the browsing and on the book's name; then the real screens are designed in the journal's look and painted.

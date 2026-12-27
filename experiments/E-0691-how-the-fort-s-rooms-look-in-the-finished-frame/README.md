@@ -20,7 +20,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 Next, on the designer's word only:
 1. What they say of the rooms in the fort.
-2. The pictures into the game's assets (`raw/` is outside git): not done.
+2. ~~The pictures into the game's assets~~ done (point 3228, round 56): assets repo `v6/fort/rooms`, its README says how a room is put together; the PNGs are in Google Drive too, `fort-rooms-2026-12`.
 3. Tiers 5 and 6 are not drawn before their upgrades are designed (2444, FT-072); tier 4's picture stands in.
 4. Seasons of the open rooms (2258): none drawn.
 
@@ -326,6 +326,13 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 56: the rooms go to the game, the originals to Google Drive (point 3228)
+
+- **`export_rooms.py`** (5 minutes for all, or name buildings): 404 rooms and 34 front pieces as WebP, quality 95, 1774 x 887, outdoors cut out, with `rooms.json` (names, places of people and decoration); 247 MB. `exportcheck.py` counts them against the originals and asks Haiku about 16 by chance. **A room drawn again: run both for its building,** and store the new PNG.
+- **Two rooms have a window their row never says** (Garden 3, Kitchen 2); on the rooms page they still show pink. `demo_row.py` `opening()` now also looks for flat key colour.
+- **Steam over an opening** (Laundry 2, Bathhouse 4) came out as pink patches; it is now half see-through (`slivers()`). A faint tint a few pixels wide is left there and behind the bench of Garden 1.
+- **Google Drive:** `Archives/airaider/fort-rooms-2026-12`, 438 PNGs, 1.15 GB, all compared, one fetched back and equal. `raw/final/` holds the same files (hard links to `raw/pics`, no space of their own). Nothing was removed here.
 
 ### Round 55: the finished rooms in the finished fort (point 3222)
 

@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 41 | 16 | 92 | 8 | 8 | 12 | 177 |
+| 40 | 17 | 92 | 8 | 8 | 12 | 177 |
 
 ## Starting the game
 
@@ -110,7 +110,7 @@
 | Done | Battle items for the squad | A panel over the unit list: the three mercs and their items, to try and swap; what only they can carry, what anyone can | `screens/quest-5-battle-items.jpg` | Accepted (pt 2993, E-0697) | Board.tsx:362 |
 | Done | Filling a side quest | The unit selector slides in over the board: who can go and what each earns | `screens/quest-6-side-quest.jpg` | Accepted (pt 3024, E-0698); captives and goods in its working mock | Fetch.tsx:63, 224 |
 | **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
-| **Part done** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests | `world/world-map.jpg` | The map itself is accepted (pt 3208, E-0704, world-map.md); the screen on it: three layouts wait for a pick (E-0708, pt 3215). Only to look around; one of the Bestiary's options | Map.tsx:154 |
+| **Part done** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests | `world/world-map.jpg` | The map itself is accepted (pt 3208, E-0704, world-map.md); the screen on it is a chapter of the Bestiary, mocked in E-0708 (pts 3215, 3224). Only to look around, no quests; the Zoo opens it | Map.tsx:154 |
 | **To do** | The squad on the map | Small figures walking out and home again |  |  | Map.tsx:208 |
 
 ## During a quest
@@ -254,7 +254,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Bestiary | One menu with an option a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown |  | Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996, FT-152) |  |
+| **Part done** | Bestiary | One menu with an option a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown |  | Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996, FT-152). The whole page is mocked, waiting for the designer (E-0708, pt 3224); its name is open |  |
 | Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
 | **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
 | **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |

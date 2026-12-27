@@ -348,7 +348,26 @@ All on Codex, free.
 - **The Wasteland, paid:** 5 pictures, $0.36 (`paid-waste-whole`, attached `whole-wasteH15`; `-front -close -mid -far`, attached the full-size whole). Pieces x0.95 to 1.1 of the draft, layers 0 to 2 px, no gaps, grass 0.3 to 0.5 person. Its deep ground is a free draft (`deep-waste1`, join `deep-waste-join1`, layer `DWS`). `linecheck.py` says 8.3 at 850 there, but the row changes across the join are even (27.4, 27.5, 27.7) and the cheap look sees no seam: taken as an artefact of the very fine stone made small, not proved.
 - **Riverlands B, free:** layers `sp-river-front1 -mid1 -far1` (0 to 1 px), deep ground `deep-river2` with join `deep-river-join2` (2.0). The water was asked for with a flat blue strip on the attached picture, said to be a placeholder: its surface came out level at 825 units, scene y 1,630; the lowest cellar ends at 1,628. The scene has two new things for any land: `ripple` (a mask of the painted river, `RVwater`: lights drift on it, rain makes rings) and `pool` (the lake's moving rim).
 - **Forest C, D and Jungle B, C, free:** edits of `whole-forest5` and `whole-jungle10`: `whole-forest9`, `whole-jungle12` an open front; `whole-forest10`, `whole-jungle13` slim trees at both ends. "Trunks no thicker than the footpath is wide" held (0.5 to 0.8% of the width).
-- **Waiting on the designer:** the picks for Forest and Jungle, the Riverlands' moving scene; the money: Plains' rest 14 pictures $1.00.
+- **The designer:** points 3220, 3221
+
+### Round 41: the Riverlands at full size; new fronts for the Forest and the Jungle, after the Taiga's (points 3220, 3221)
+
+- **The Riverlands, paid:** 6 pictures, $0.43: `paid-river-whole` (attached: draft B, `whole-riverlands7`), `-front -mid -far` (attached: the full-size whole), `-deep` (attached: the mended draft), `-deepjoin` (attached: the full-size ground above and below a gap). Layers 0 to 5 px, no gaps. The paid join had a line (5.9 at 962) and is not used: the paid rock, painted from a draft whose join was already clean, laid straight under the land gives 2.8, no line. So a join is only paid for when that fails. The lake's surface is level at 824 units.
+- **Why the fronts were ugly, measured (`fullness.py`):** Taiga's sides busy 51, 10 to 11 colours, a third near black; Mountains 40, 5 to 6, 12 to 14%. The Forest and Jungle without giants: busy 16, 6 colours, 42 to 49% near black.
+- **What failed:** asking in words for a grove (`whole-forest11`, `12`, `jungle14`, `15`): trunks 2.5 to 5% of the width, shrubs 3 persons.
+- **What works:** `groves.py` sets the Taiga's own trees and stones in at both sides as size guides; the painter turns each into the country's plants, "as tall and with a trunk as slim as the one it replaces", bright, "the shade never black" (`forest17`, `18`, `jungle20`, `21`: busy 38 to 41, 5 to 9 colours, dark 20 to 29%); one more pass makes the low growth "less than half as high, three times as many" (`forest19`, `20`, `jungle22`, `23`).
+- **Shown:** Forest E = `whole-forest20` (plants 0.3 everywhere), F = `whole-forest19` (0.3, a bush of 1.0 at the left edge), Jungle D = `whole-jungle22` (0.3 to 0.5; the 1.0 read in the middle was the forest behind the strip). Jungle 23 (0.9 to 1.0) failed and is not shown. The far lands kept their likeness, 0.91 to 0.94.
+- **The designer:** points 3225, 3226
+
+### Round 42: the Jungle made from its original concept picture, the Forest's oaks back (points 3225, 3226; free)
+
+- **What had gone wrong:** each edit went further from the accepted pictures (`t-junglef`, `t-forestf`). The Jungle had become a garden with palms, the Forest a birch grove.
+- **`fromart.py` (new):** lays the accepted picture at its exact place and scale in the wide frame (the scene and the fort share their units), cuts the fort out as magenta; the painter fills it. The land that was accepted stays, so do its sizes. `whole-jungle24` to `32`: 7 or 8 of 10 the same place.
+- **The low middle:** ferns of 2 to 3 persons stood there. `lowmiddle.py` cuts the spot out with a flat green strip as high as plants may reach, said to be a placeholder (`jungle33` to `35`): down to about 1. What finished it: **"No grass grows in a rain forest ... the true floor of a jungle: moss, fallen leaves, creeping roots, tiny seedlings"** (`jungle36` to `38`): 0.3 to 0.8.
+- **Darkness:** the sides went to 55% near black over the edits. The original's own sides (a slightly different piece of the picture) have 19 to 24%. `lift.py` lifts the shadows by code to 34%.
+- **The Forest:** the original's giant oaks came back whenever it was painted from the original (`forest21`, `22`: trunks 4 to 5%). So F keeps its places and heights and only the kind of tree changes (`forest27`, `28`), then the halving pass (`forest29`, `30`): trunks 2.5 to 3%, plants 0.3 to 0.6.
+- **Shown:** Forest F, G = `whole-forest29`, H = `whole-forest30`; Jungle E = `whole-jungle36b`, F = `whole-jungle37b`. The trunks of G and H are above the path's width (1.8%); said to the designer.
+- **Waiting on the designer:** the picks; the money: Plains' rest 14 pictures $1.00.
 
 ## Next, in an experiment of its own
 

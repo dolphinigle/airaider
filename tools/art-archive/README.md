@@ -1,6 +1,6 @@
 # Offline art archive
 
-> **Since 2026-12-26 the archive is Google Drive: see [below](#the-archive-in-google-drive-coldpy-drivepy-2026-12-26).** The rest of this page is about the older unit-art originals in Backblaze, until they have moved.
+> **Since 2026-12-26 the archive is Google Drive: see [below](#the-archive-in-google-drive-coldpy-drivepy-2026-12-26).** **Send nothing new to Backblaze.** The rest of this page is only for reading back the older unit-art originals there, until they have moved.
 
 [D-1269](../../docs/decisions/D-1269-archive-completed-offline-unit-art-originals-in-private-back.md) keeps exact, uncut source PNGs recoverable outside the game. The game reads published WebPs in `airaider-assets`. Building and playing require no cloud credentials. A completed run can include holds. Archiving an image does not approve it for play.
 
