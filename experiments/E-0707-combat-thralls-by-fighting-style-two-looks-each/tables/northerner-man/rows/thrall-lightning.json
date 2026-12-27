@@ -53,48 +53,48 @@
   "group": "thrall-lightning",
   "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-lightning-2",
-  "name": "Nordic storm-watchman thrall",
+  "name": "Nordic siege-soldier thrall",
   "archetypeFamily": "stoic warrior",
-  "twist": "Storms and hard years have never moved this quiet Nordic watchman of the mountain pass.",
-  "personality": "quiet, steady, patient, unshakeable",
-  "expression": "a calm, level gaze with a closed, relaxed mouth",
-  "face": "a rugged, handsome adult Nordic face with weathered fair skin, broad high cheekbones, a wide straight nose and fine lines at the eyes; calm storm-grey eyes under thick level brows; dark-blond hair in two thick braids and a full beard cut square",
+  "twist": "A hardy, silent Nordic siege soldier who endures every bout and rises again without complaint.",
+  "personality": "silent, hardy, steady, patient",
+  "expression": "a calm, level look with a firmly set mouth",
+  "face": "a rugged, handsome adult Nordic face with weathered fair skin, broad high cheekbones, a strong straight nose and a square bare chin; calm storm-grey eyes; dark-blond hair cropped very short and a heavy moustache joined to thick sideburns",
   "body": "bara",
-  "bodyText": "massive bara build with a broad chest, sculpted abs, heavy shoulders and thick arms, weathered fair skin with a light dusting of dark-blond chest hair",
+  "bodyText": "massive bara build with a deep chest, sculpted abs and huge bare arms, weathered fair skin with a light dusting of dark-blond hair",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "long-sleeved mail hauberk",
-  "clothes": "a closed knee-length hauberk of blackened iron mail with long sleeves, broad patches of its rings scorched to dull copper, a close mail collar standing round the throat, two rows of copper rings at the hem, a wide faded-brick wool sash at the waist, thick charcoal trousers, scuffed heavy boots",
+  "clothingSubtype": "sleeveless splint coat",
+  "clothes": "a sleeveless knee-length armour coat of long upright dull-iron splints riveted to faded brick-red hide, closed to the base of the throat, two splints bent and the hem scuffed, a wide faded storm-yellow cloth belt, thick arms bare, plain brick-red wool trousers and heavy worn boots",
   "palette": [
    [
-    "blackened iron",
-    "#3f4246"
-   ],
-   [
-    "dull copper",
-    "#9b6244"
+    "dull iron",
+    "#6a6f73"
    ],
    [
     "faded brick",
-    "#8a5548"
+    "#8f5145"
+   ],
+   [
+    "storm yellow",
+    "#b89b4e"
    ]
   ],
-  "kit": "a short iron throwing spear with a broad copper-bound head, crackling with blue-white lightning",
-  "variant": "lightning throwing spear",
+  "kit": "a three-pronged iron siege grappling hook on a long chain, crackling with blue-white lightning",
+  "variant": "lightning grappling hook",
   "heritage": "nordic",
   "skin": "fair, weathered",
   "dress": "northern",
   "bodyHair": "light",
   "disposition": "Enduring",
-  "before": "A watchman who guarded a stormy mountain pass",
+  "before": "A foot soldier who stormed castle walls",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A rough dark iron fetter is locked round each ankle over his boots, with no chain between them.",
-  "jobPiece": "a lightning-charged iron throwing spear",
+  "restraint": "A rough dark hinged iron collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a lightning-charged grappling hook",
   "keepsake": "",
-  "work": "Mage: charges the tower's copper storm rods with slow, steady bolts all night"
+  "work": "Mage: charges the tower's copper storm jars with slow, steady bolts of lightning"
  }
 ]

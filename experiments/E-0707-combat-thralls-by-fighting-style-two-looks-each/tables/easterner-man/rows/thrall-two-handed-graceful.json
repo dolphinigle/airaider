@@ -4,47 +4,47 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Japanese shogun's-heir thrall",
+  "name": "Japanese exiled-prince thrall",
   "archetypeFamily": "aloof prince",
-  "twist": "Proud and distant, a Japanese shogun's heir treats the arena sand like his own palace floor.",
-  "personality": "proud, distant, composed, graceful",
-  "expression": "a cool, level look down his nose with closed lips",
-  "face": "a Japanese face with very fair skin, a long, refined adult oval with a high slim nose, fine cheekbones and a smooth, narrow jaw; cool gold eyes under thin straight brows; pale lilac hair, straight and long, in a high tail",
+  "twist": "A reserved Japanese prince, long exiled to a mountain temple, who speaks softly and lets few people near.",
+  "personality": "reserved, proud, soft-spoken, graceful",
+  "expression": "a cool, distant look with lowered lashes",
+  "face": "a Japanese face with very fair skin, a long refined oval shape, a slim high-bridged nose and a calm narrow mouth; cool grey eyes with long lashes under fine straight brows; straight deep wine-red hair to the waist, tied low, with blunt-cut side locks",
   "body": "slender",
-  "bodyText": "a tall, slender build with straight shoulders, a narrow waist and lean, finely cut muscle, very fair skin showing along the bare flanks",
+  "bodyText": "a tall, slender adult build with long limbs, smooth straight shoulders, light firm muscle and very fair skin on the bare shoulders",
   "mark": "",
-  "heightCm": 182,
+  "heightCm": 179,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "side cutouts",
-  "clothes": "a faded wisteria silk court coat with a stiff high collar and long narrow sleeves, closed down the front but cut away at both sides from armpit to hip to bare his flanks, its tarnished-gold embroidery coming loose; wide pleated old-ivory hakama with a frayed hem; scuffed white split-toed socks and flat sandals",
+  "clothingSubtype": "cutouts",
+  "clothes": "a loose knee-length hunting robe of faded mulberry silk with a round neckline, both shoulders bare through wide openings at the seams, long broad sleeves threaded with old-copper cords, one cord snapped and the hem frayed; a narrow mulberry sash, slim mist-grey trousers, worn straw sandals",
   "palette": [
    [
-    "faded wisteria",
-    "#9c8bb0"
+    "faded mulberry",
+    "#87506a"
    ],
    [
-    "old ivory",
-    "#d8cfb8"
+    "mist grey",
+    "#a9adb0"
    ],
    [
-    "tarnished gold",
-    "#a08a4c"
+    "old copper",
+    "#a06f4a"
    ]
   ],
-  "kit": "a nagamaki with a long, gently curved blade and an equally long hilt wrapped in worn ivory cord",
-  "variant": "long-hilted nagamaki",
-  "work": "Gladiator: duels proud challengers one at a time with slow, flawless cuts",
+  "kit": "a long, deeply curved two-handed tachi with a double-edged tip, an old-copper guard and a grey cord-wrapped grip",
+  "variant": "double-edged-tip tachi",
   "heritage": "japanese",
-  "skin": "very fair",
+  "skin": "fair",
   "dress": "eastern",
   "disposition": "Captured noble",
-  "before": "A shogun's heir taken when his castle fell",
+  "before": "A prince exiled to a quiet mountain temple",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain winds several times round his ribs and both upper arms, pulled taut across his chest and bare flanks and leaving his forearms free, and a separate iron cuff closes round each wrist.",
-  "jobPiece": "a long-hilted nagamaki sword",
-  "keepsake": ""
+  "restraint": "A straight bar of rough dark iron with a closed cuff at each end holds his slim wrists a forearm's length apart, and a hinged iron collar closes round his pale neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long two-handed tachi",
+  "keepsake": "",
+  "work": "Gladiator: bows to each challenger, then ends the duel with one long, flowing cut"
  }
 ]

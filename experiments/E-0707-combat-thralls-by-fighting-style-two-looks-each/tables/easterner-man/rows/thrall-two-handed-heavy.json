@@ -4,47 +4,47 @@
   "group": "thrall-two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-heavy-2",
-  "name": "Korean rebel-farmer thrall",
+  "name": "Korean oar-master thrall",
   "archetypeFamily": "born leader",
-  "twist": "Brave and level-headed, this Korean rice farmer speaks up for the captives and will not bow.",
-  "personality": "brave, level-headed, fair, stubborn",
-  "expression": "a steady, angry glare with a firmly set jaw",
-  "face": "a Korean face with light tan skin, a square jaw under light stubble, a strong straight nose, broad cheekbones and thick level brows; direct single-lidded amber eyes; short, thick dark chestnut hair with closely cropped sides",
+  "twist": "A brave Korean warship oar master whose steady voice gives every captive courage and never begs for mercy.",
+  "personality": "brave, steady, commanding, protective",
+  "expression": "a level, angry glare with a firmly set jaw",
+  "face": "a Korean face with sun-browned light tan skin, a broad square jaw under light stubble, high wide cheekbones and a straight strong nose; steady single-lidded amber eyes under thick level brows; thick wavy dark chestnut hair swept back to the nape",
   "body": "hunk",
-  "bodyText": "broad bare shoulders, a firm muscled chest, a strong bare back and hard flanks, powerful farmer's arms, light tan skin",
+  "bodyText": "broad rower's shoulders and back, a firm full chest, hard abs, strong forearms, sun-browned light tan skin on the bare waist and calves",
   "mark": "",
-  "heightCm": 179,
+  "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a waist-length halter smock of mud-brown sackcloth, tied behind the neck and at the small of the back, its front torn down in a deep V between his chest muscles, his shoulders, sides and whole back bare; loose barley hemp trousers with one faded-red patch on the thigh, bound at the shins with cord, flat straw sandals",
+  "clothes": "a washed sea-blue cotton rower's shirt torn off raggedly just below the chest, its neck ripped wide over the upper chest, loose sleeves to the elbow; bare abs and waist; baggy tar-brown trousers rolled to the knee, one sailcloth patch on the thigh, a flat sailcloth sash; bare feet",
   "palette": [
    [
-    "mud brown",
-    "#6b5540"
+    "washed sea blue",
+    "#55798c"
    ],
    [
-    "barley",
-    "#b8a27a"
+    "tar brown",
+    "#4a3b30"
    ],
    [
-    "faded red",
-    "#9a4a3f"
+    "sailcloth",
+    "#cbbf9f"
    ]
   ],
-  "kit": "a huge two-handed threshing flail with a long wooden shaft and a heavy iron-bound striking bar on a short chain",
-  "variant": "iron threshing flail",
-  "work": "Gladiator: leads the captives' side in mock battles and breaks shields with his flail",
+  "kit": "a two-handed flail with a long thick wooden shaft, a short iron chain and a heavy spiked iron ball",
+  "variant": "long-shafted spiked flail",
   "heritage": "korean",
-  "skin": "light tan",
+  "skin": "tanned",
   "dress": "eastern",
   "disposition": "Defiant",
-  "before": "A rice farmer who led a tax revolt",
+  "before": "An oar master who led a warship's rowers",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "A broad flat collar of rough dark iron sits round his strong neck, its front smooth and plain all the way round, and an iron cuff on each bare wrist is joined to the other by a chain hanging across his stomach.",
-  "jobPiece": "an iron threshing flail",
-  "keepsake": "a faded red cloth headband from the revolt"
+  "restraint": "A broad flat collar of rough dark iron sits round his strong neck, its front smooth and plain all the way round, and a rough iron cuff grips each thick wrist, the two joined by a chain long enough to swing a weapon.",
+  "jobPiece": "a long-shafted spiked flail",
+  "keepsake": "",
+  "work": "Gladiator: leads the captives' side in team battles, breaking shield lines with his flail"
  }
 ]

@@ -17,7 +17,7 @@
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug ash-grey sackcloth breechclout wrapped close at the hips and patched once in sackcloth brown, a flat brown cord belt with nothing hanging from it, frayed faded-rust cloth wraps round the ankles, chest, abs and thighs bare, bare clawed feet",
+  "clothes": "snug one-legged sackcloth-brown breeches, the left leg torn away high on the thigh, the right leg whole to mid-shin with a broad faded-rust stripe down its outer side, a wide, flat ash-grey waistband folded over once with nothing hanging from it, chest, abs, arms and left leg bare, bare clawed feet",
   "palette": [
    [
     "ash grey",
@@ -43,52 +43,52 @@
   "jobPiece": "rope-wrapped fists",
   "keepsake": "",
   "work": "Gladiator: takes the hardest blows without complaint and answers with slow, crushing body punches",
-  "lowerGarment": "a snug ash-grey sackcloth breechclout"
+  "lowerGarment": "snug one-legged sackcloth-brown breeches"
  },
  {
   "kind": "thrall",
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Dragonkin clay-pit potter thrall",
+  "name": "Dragonkin masseur thrall",
   "archetypeFamily": "reluctant hero",
-  "twist": "Crowds terrify this mild dragonkin potter, yet his strong arms always reach out for someone in trouble.",
-  "personality": "timid, mild, kind, brave when needed",
-  "expression": "a worried look with raised brows and a small, unsure smile",
-  "face": "a gentle, good-looking adult dragon face with matt clay-brown scales and a pale cream muzzle and throat, a short, broad, rounded snout, full cheeks, anxious soft blue eyes; short thick dark-brown horns curving smoothly back; smooth sides to his head, no ears; no head hair",
+  "twist": "A nervous dragonkin masseur who dreads every bout, yet keeps winning with his strong, careful hands.",
+  "personality": "nervous, gentle, careful, brave when needed",
+  "expression": "wide, worried eyes and an uneasy, closed mouth",
+  "face": "a kind, handsome adult dragon face with matt walnut-brown scales, a cream lower jaw and throat, a short, broad, rounded snout, full cheeks, anxious soft blue eyes under raised brows; short thick smooth horns angled back; smooth sides to his head, no ears, no head hair",
   "body": "musclegut",
-  "bodyText": "a stocky musclegut build, thick strong arms, a heavy chest and big round belly in pale cream, matt clay-brown scales elsewhere, a thick, smooth clay-brown tail",
+  "bodyText": "a sturdy musclegut build, big soft-edged muscles, large strong hands, a broad chest and big round cream belly, matt walnut-brown scales, a thick smooth brown tail",
   "mark": "",
-  "heightCm": 179,
+  "heightCm": 175,
   "bulge": "large",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "potter's wrap jacket straining over the belly, tight trousers",
-  "clothes": "a washed-mint cotton potter's wrap jacket stretched tight over the chest and round belly, tied at the side and ending at the waist, slip-white cuffs worn thin and pushed up to the elbows, snug clay-red cotton trousers with pale dried slip stains and one darned knee, flat brown hide shoes",
+  "clothingSubtype": "side-buttoned cotton tunic stretched over the belly",
+  "clothes": "a washed tea-green cotton tunic ending at the waist, buttoned down the right side with faded-cinnamon cloth buttons, stretched tight over his chest and round belly, one seam mended with cinnamon thread, short snug sleeves, snug worn-white cotton breeches to the calf, thin at the knees, bare clawed feet",
   "palette": [
    [
-    "washed mint",
-    "#9dbaa2"
+    "washed tea green",
+    "#a3b58a"
    ],
    [
-    "clay red",
-    "#a5644a"
+    "worn white",
+    "#ddd8ca"
    ],
    [
-    "slip white",
-    "#ddd2bf"
+    "faded cinnamon",
+    "#a56b47"
    ]
   ],
-  "kit": "only his own broad, strong potter's hands, for hip throws and clinches",
-  "variant": "hip throws and clinches",
+  "kit": "his strong bare hands, trained in pressure-point grips and wrist throws",
+  "variant": "grips and wrist throws",
   "disposition": "Fearful",
-  "before": "A potter from a quiet clay-pit village",
+  "before": "A masseur who treated tired caravan drivers",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A wide cuff of rough brown hide tied with cord sits snugly on each thick wrist, with no chain between them.",
-  "jobPiece": "bare, open hands",
+  "restraint": "A rough hide cuff tied with cord sits round each ankle, with no chain between them.",
+  "jobPiece": "strong bare hands",
   "keepsake": "",
-  "work": "Gladiator: throws charging opponents over his hip, then helps them back to their feet",
-  "lowerGarment": "snug clay-red cotton trousers"
+  "work": "Gladiator: throws a charging wrestler by the wrist and lowers him softly",
+  "lowerGarment": "snug worn-white cotton breeches to the calf"
  }
 ]

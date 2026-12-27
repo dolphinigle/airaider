@@ -4,47 +4,47 @@
   "group": "thrall-fire",
   "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fire-2",
-  "name": "European fire-breather thrall",
+  "name": "European stage-actor thrall",
   "archetypeFamily": "showman",
-  "twist": "A dramatic European fire-breather who loves applause and gives even the smallest crowd his finest performance.",
-  "personality": "theatrical, proud, generous, tireless",
-  "expression": "a dazzling grin with one brow raised",
-  "face": "a European face with fair skin, high cheekbones, a long straight nose and a wide, expressive mouth; bright copper-red hair in a swept-up crest with short sides; a thin curled copper moustache; arched brows; sparkling green eyes; one gold hoop earring",
+  "twist": "A grand European stage actor who treats every bout as a leading role and loves his audience.",
+  "personality": "theatrical, proud, passionate, charming",
+  "expression": "a grand, dazzling smile with one brow raised",
+  "face": "a European face with fair skin, high cheekbones, a long straight nose, full lips and a clean-shaven, finely cut jaw; long glossy auburn waves swept over one shoulder; arched auburn brows; large, expressive green-hazel eyes",
   "body": "hunk",
-  "bodyText": "muscular hunk build with a full, firm chest, a trim waist, strong shoulders and long legs; fair skin with a warm glow over the chest",
+  "bodyText": "tall, muscular hunk build with a full chest, cut abs, a narrow waist and long strong legs; fair, smooth skin over the chest and throat",
   "mark": "",
-  "heightCm": 181,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "chest cutout, stage costume",
-  "clothes": "a close-fitting stage-scarlet silk top with a high tarnished-gold collar, full sleeves gathered at the wrists and singed along the cuffs, a large diamond-shaped cutout baring the middle of his chest, a frayed gold sash wound flat at the waist, fitted black trousers faded at the knees, scuffed low black boots",
+  "clothingSubtype": "open chest, stage doublet",
+  "clothes": "a faded royal-blue velvet stage doublet open to the waist over his bare chest, tarnished gold cords looped across the gap, one cord snapped, full sleeves slashed to show ash-white lining, frayed at the cuffs, close ash-white hose darned at one knee, soft worn blue shoes",
   "palette": [
    [
-    "stage scarlet",
-    "#c23a2e"
+    "faded royal blue",
+    "#4a5a96"
    ],
    [
     "tarnished gold",
     "#b98d36"
    ],
    [
-    "singed black",
-    "#2d2826"
+    "ash white",
+    "#dedad2"
    ]
   ],
-  "kit": "a short iron torch burning at both ends, and a great curling plume of orange fire breath",
-  "variant": "fire breath, twin-headed torch",
+  "kit": "a long, sweeping cloak made of living orange and gold flame",
+  "variant": "flame cloak",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Dramatic",
-  "before": "A fire-breather who performed at royal fairs",
+  "before": "A leading actor at a royal playhouse",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A smooth iron cuff closes on each wrist, the two joined by one long slack chain, and a single plain iron ring sits round his left ankle.",
-  "jobPiece": "a twin-headed torch",
-  "keepsake": "one gold hoop earring",
-  "work": "Mage: breathes long flames into the tower's great braziers with a flourish"
+  "restraint": "A dark iron fetter closes on each ankle, the two joined by a short chain, and a thin hammered iron ring collar sits on his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a cloak of living flame",
+  "keepsake": "a gilt stage ring on one finger",
+  "work": "Mage: lights the tower's great braziers one by one with sweeping flourishes of flame"
  }
 ]

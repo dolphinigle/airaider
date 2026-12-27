@@ -4,44 +4,45 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Wolfkin margrave's-heir thrall",
+  "name": "Wolfkin river-governor thrall",
   "archetypeFamily": "narcissist",
-  "twist": "A vain wolfkin nobleman who fights with a long sabre and expects everyone to admire him.",
-  "personality": "vain, elegant, proud, demanding",
-  "expression": "smug half-smile, chin raised, half-lidded eyes",
-  "face": "a beautiful adult borzoi's face with silky white fur and cream-gold patches round the ears, a long slim white muzzle, half-lidded sea-blue eyes with dark lashes; pale-gold hair growing out of his crown fur, falling to his waist in a loose low tail",
+  "twist": "A boastful wolfkin governor who fights with a long estoc and freely praises his own skill.",
+  "personality": "vain, boastful, elegant, proud, brave",
+  "expression": "self-satisfied half-smile, chin high, eyes half-lowered",
+  "face": "a refined, handsome adult wolf face with smoky brown fur, a slender cream muzzle and cream throat, long-lashed topaz eyes, slim arched dark brows, tall upright ears; short wavy black hair growing out of his crown fur, parted neatly at the side",
   "body": "slender",
-  "bodyText": "slender furry build, long-legged, narrow-waisted and lightly muscled, silky white fur, a white furry chest, cream-gold patches over the back, a long feathered tail",
+  "bodyText": "slender furry build, tall and graceful, smoky brown fur, a cream furry chest, light firm muscle, a narrow waist, long legs, a sleek smoky brown tail",
   "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "skintight silk duelling jacket and close breeches, courtly",
-  "clothes": "a threadbare faded-jade silk duelling jacket cut skintight from his shoulders to his narrow waist, closed to the throat with a straight row of small pearl buttons, two of them missing, dull-gold willow-leaf embroidery unravelling along the long tight sleeves, close-fitting aged-cream breeches darned at one knee, scuffed dull-gold court shoes",
+  "clothingSubtype": "one-shouldered velvet court tunic with close hose",
+  "clothes": "a skintight faded-copper velvet court tunic ending at the hips, hooked shut along the left shoulder and down the left side, its slanting neckline leaving the right shoulder and arm bare, one long tight left sleeve with a frayed dull-ivory silk cuff, the velvet rubbed bald at the elbow, close worn-black hose darned at one knee, flat black cloth shoes",
   "palette": [
    [
-    "faded jade",
-    "#6fa08a"
+    "faded copper",
+    "#A5683F"
    ],
    [
-    "aged cream",
-    "#ddd0b0"
+    "worn black",
+    "#302D2E"
    ],
    [
-    "dull gold",
-    "#a98b4a"
+    "dull ivory",
+    "#D9CDB4"
    ]
   ],
-  "kit": "a long, slim two-handed sabre with a dull-gold crossguard and a jade silk-wrapped grip",
-  "variant": "long two-handed sabre",
+  "kit": "a slender two-handed estoc with a long stiff narrow blade, a ringed guard and an ivory-wrapped grip",
+  "variant": "two-handed estoc",
   "disposition": "Captured noble",
-  "before": "A margrave's heir who collected fine swords",
+  "before": "A provincial governor who ruled from a river palace",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A single thin hammered-iron collar sits round his neck over the high neck of his jacket, its front smooth and plain all the way round.",
-  "jobPiece": "long two-handed sabre",
-  "keepsake": "a small pearl pin on the breast of his jacket",
-  "work": "Gladiator: duels with wide, elegant sabre cuts and salutes the stands after each win",
+  "restraint": "One thin hinged iron collar sits close round his neck, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "slender two-handed estoc",
+  "keepsake": "a small enamel medal on a faded ivory ribbon, pinned to his chest",
+  "work": "Gladiator: salutes the stands, then wins long duels with clean, elegant thrusts",
+  "lowerGarment": "",
   "mark": ""
  }
 ]

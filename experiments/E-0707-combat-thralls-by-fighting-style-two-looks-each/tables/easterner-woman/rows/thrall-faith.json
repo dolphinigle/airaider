@@ -4,46 +4,46 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-1",
-  "name": "Chinese altar-attendant thrall",
+  "name": "Korean harvest drummer thrall",
   "archetypeFamily": "brainwashed",
-  "twist": "With a fixed, gentle smile, this Chinese altar attendant repeats her prayers and does as she is told.",
-  "personality": "obedient, placid, devout, distant",
-  "expression": "a fixed, gentle smile with empty eyes",
-  "face": "a Chinese face, a grown woman's, flawless porcelain skin, a sculpted oval with a slim jaw, a fine high-bridged nose and evenly curved lips, blank turquoise eyes with no shine, pale mint-green hair falling straight to the chest, evenly cut",
+  "twist": "A calm, obedient Korean harvest drummer who prays in perfect time and believes every word she is given.",
+  "personality": "calm, obedient, trusting, devout",
+  "expression": "a faint, peaceful smile with a distant, unfocused gaze",
+  "face": "a Korean face, sun-browned skin with freckles across the nose, an adult oval face with wide cheekbones, a small straight nose and softly full lips, wide, distant pale-amber single-lidded eyes, black-cherry hair in a short blunt bob with a straight fringe",
   "body": "slender",
-  "bodyText": "smooth porcelain skin, a slender, upright build, straight shoulders, slim arms, a narrow waist, long legs",
+  "bodyText": "sun-browned skin with freckled shoulders, tall and willowy, long legs, a narrow waist, light muscle in the arms",
   "mark": "",
-  "heightCm": 162,
+  "heightCm": 168,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a clean, close hip-length jacket of celadon-grey sackcloth linen, its front one smooth seamless panel with a straight, shoulder-to-shoulder neckline, laced down the back with plain-white cord, long narrow sleeves ending in points over the hands, a muted-jade band round the frayed hem; slim plain-white ankle-length trousers with one neat darn, white cloth shoes",
+  "clothes": "a snug sleeveless one-piece work suit of russet sackcloth, round-necked and tied down the left side with faded sunflower cords, its close-fitting legs ending in frayed hems at the knee, a small patch on one thigh, a wide chalk-white cloth wound flat round the waist, plain hemp shoes",
   "palette": [
    [
-    "celadon grey",
-    "#a5bbae"
+    "russet",
+    "#a4553a"
    ],
    [
-    "plain white",
-    "#f0f0ea"
+    "chalk white",
+    "#ebe7dc"
    ],
    [
-    "muted jade",
-    "#4f8573"
+    "faded sunflower",
+    "#d8b04a"
    ]
   ],
-  "kit": "a fist-sized square jade vow seal, topped with a carved crane, a faint pale-green glow in its grooves",
-  "variant": "jade vow seal",
-  "work": "Priest: presses her jade seal into soft wax to bind each visitor's vow",
-  "heritage": "chinese",
-  "skin": "porcelain",
+  "kit": "a flat round hand drum painted with a plain sunflower, and a short cloth-wrapped beater",
+  "variant": "prayer hand drum",
+  "work": "Priest: leads the evening prayer with a slow, even beat on her drum",
+  "heritage": "korean",
+  "skin": "sun-browned",
   "dress": "eastern",
   "disposition": "Brainwashed",
-  "before": "An altar attendant in a closed mountain temple",
+  "before": "A drummer who led village harvest dances",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "She wears one thin, smooth hide collar, its front plain all the way round.",
-  "jobPiece": "a carved jade seal",
+  "restraint": "She wears one thin cord tied round her right wrist.",
+  "jobPiece": "a flat hand drum",
   "keepsake": ""
  },
  {

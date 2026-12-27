@@ -51,46 +51,46 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Japanese bathhouse-wrestler thrall",
+  "name": "Japanese bonesetter thrall",
   "archetypeFamily": "lusty",
-  "twist": "Flushed and merry, this Japanese bathhouse attendant flirts with everyone and warmly admires a good opponent.",
-  "personality": "flirtatious, merry, warm, confident",
-  "expression": "deeply flushed, a warm inviting smile, eyes half-lidded",
-  "face": "a Japanese face, an adult woman with light tan skin and a deep flush across her cheeks, a rounded jaw, a soft small nose and full, glossy parted lips; heavy-lidded hazel eyes with thick lashes; wavy wine-red hair pinned up loosely with falling strands",
+  "twist": "A flushed, bold Japanese bonesetter who openly admires strong bodies and ends bouts with her fingertips.",
+  "personality": "bold, flirtatious, warm, confident, frank",
+  "expression": "deeply flushed cheeks, a slow parted-lip smile, an openly admiring gaze",
+  "face": "a Japanese face, an adult woman with golden tan skin and deeply flushed cheeks, a soft full oval shape, a low rounded nose and full lips; heavy-lidded rose-brown eyes under soft arched brows; glossy chocolate-brown hair in long loose waves over one shoulder",
   "body": "voluptuous",
-  "bodyText": "lush and strong, light tan skin, a very full bust, a soft waist, wide hips, thick strong thighs and firm wrestler's arms",
+  "bodyText": "soft and strong, golden tan skin, a very full bust, a clear waist, wide hips, full thighs, smooth bare shoulders and firm forearms",
   "mark": "",
-  "heightCm": 166,
+  "heightCm": 164,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "wrap bikini under a short open bathhouse jacket, eastern dress",
-  "clothes": "a faded peach-red cotton wrap bikini, its firm lined top knotted in front and its high-waisted bottom tied at both hips, the cloth washed pale along the seams; a short steam-white bathhouse jacket worn open, with faded aqua collar bands and frayed wide sleeves; worn wooden sandals; cleavage, midriff and legs bare",
+  "clothingSubtype": "backless diamond bib top with low split trousers, eastern dress",
+  "clothes": "a diamond-shaped bib top of thick faded-poppy silk, lined and stiffened across the front, held by a broad old-gold neck band and wide ties crossing the bare back, one edge darned, the sides of the midriff bare; low-waisted faded-aqua cotton trousers, flared below the knee, split up each outer side to mid-thigh, hems frayed; straw sandals",
   "palette": [
    [
-    "faded peach red",
-    "#d9705f"
-   ],
-   [
-    "steam white",
-    "#ece8e2"
+    "faded poppy",
+    "#cf5445"
    ],
    [
     "faded aqua",
     "#7fb0ae"
+   ],
+   [
+    "old gold",
+    "#b8964e"
    ]
   ],
-  "kit": "bare open hands, no weapon, with a faded aqua cloth band wrapped round each palm",
-  "variant": "shoulder locks, hip throws",
+  "kit": "bare hands with free fingertips, a narrow band of faded aqua cloth wound round each wrist",
+  "variant": "pressure-point strikes",
   "heritage": "japanese",
-  "skin": "light tan",
+  "skin": "tanned",
   "dress": "eastern",
   "disposition": "Charmer",
-  "before": "A bathhouse attendant who wrestled on feast days",
+  "before": "A bonesetter who treated wrestlers and soldiers",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "aqua cloth palm wraps for wrestling",
-  "keepsake": "",
-  "work": "Gladiator: throws wrestlers over her hip and praises them as they rise"
+  "jobPiece": "bare hands with faded aqua wrist bands",
+  "keepsake": "a smooth jade thumb ring",
+  "work": "Gladiator: numbs a charging wrestler's arm with two quick fingertip taps, then compliments his shoulders"
  }
 ]

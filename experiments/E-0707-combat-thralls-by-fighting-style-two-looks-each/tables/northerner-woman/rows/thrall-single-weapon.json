@@ -4,46 +4,46 @@
   "group": "thrall-single-weapon",
   "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-single-weapon-2",
-  "name": "Slavic mercenary-rider thrall",
+  "name": "Slavic prison-governor thrall",
   "archetypeFamily": "ruthless pragmatist",
-  "twist": "A cool-headed Slavic mercenary rider who wastes no effort and treats each bout as plain work.",
-  "personality": "cold, practical, efficient, unsentimental",
-  "expression": "a flat, measuring stare, closed lips, one brow slightly raised",
-  "face": "a Slavic face, a grown woman's, cool fair skin, a narrow oval with high sharp cheekbones, a fine straight nose and thin, well-cut lips; steel-grey, slightly tilted eyes under straight dark brows; black-brown hair in a sleek blunt bob ending at the jaw",
+  "twist": "A cold Slavic prison governor who measures every opponent calmly and shows neither anger nor pity.",
+  "personality": "cold, exact, composed, unsentimental",
+  "expression": "a cool, measuring look, lips closed, no feeling shown",
+  "face": "a Slavic face, cool ivory skin, long and finely cut with high sharp cheekbones, a narrow aquiline nose and a pale, well-shaped mouth; heavy-lidded pale hazel eyes under thin arched brows; dark ash-blond hair parted deep on one side and drawn into a smooth low knot",
   "body": "slender",
-  "bodyText": "tall and willowy, long rider's legs, a narrow waist, light firm muscle, cool fair skin on her neck and slim hands",
+  "bodyText": "tall and willowy, long legs, a narrow waist, slim straight shoulders, light muscle in the arms, cool ivory skin on neck and hands",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 179,
   "clothingFamily": "armored, light",
-  "clothingSubtype": "padded gambeson",
-  "clothes": "a knee-length quilted steppe gambeson in faded black, cut narrow and fastened shut from its high collar to the hip with cloth toggles, sewn in close rows of dull ochre stitching, one elbow patched in dust grey, the hem frayed; narrow dust-grey trousers and tall, cracked black hide riding boots",
+  "clothingSubtype": "boiled-hide banded coat",
+  "clothes": "a closed hip-length coat of wide horizontal boiled-hide bands in scuffed slate blue, slim at the waist, with a stiff dull black hide capelet over the shoulders, cracked at one edge, and close bone wool sleeves; a narrow dull black wool skirt ending just above the ankles, its hem frayed, and flat black shoes",
   "palette": [
    [
-    "faded black",
-    "#35343A"
+    "slate blue",
+    "#5A697B"
    ],
    [
-    "dull ochre",
-    "#B08A3E"
+    "dull black",
+    "#302F33"
    ],
    [
-    "dust grey",
-    "#96908A"
+    "bone",
+    "#CFC6B2"
    ]
   ],
-  "kit": "a one-handed horseman's pick with a long, slightly curved steel beak and a slim dark wooden haft",
-  "variant": "long-beaked horseman's pick",
+  "kit": "a one-handed black warden's baton with a steel core, a bone-coloured grip and a plain steel end cap",
+  "variant": "steel-cored warden's baton",
+  "work": "Gladiator: disarms one challenger after another with short, exact baton strikes",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "northern",
   "disposition": "Cold",
-  "before": "A mercenary rider who sold her service by season",
+  "before": "A prison governor in a remote river fortress",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A rough dark iron cuff is locked over each narrow quilted sleeve at the wrist, the two joined by a short iron chain, and a rawhide cord collar is tied round her high quilted collar.",
-  "jobPiece": "horseman's pick",
-  "keepsake": "",
-  "work": "Gladiator: pierces heavy armour with one exact blow and ends the bout early"
+  "restraint": "A hinged collar of rough dark iron is closed round her neck, its front smooth and plain all the way round, and a rough iron cuff is locked on each ankle, the two joined by a short iron chain.",
+  "jobPiece": "black warden's baton",
+  "keepsake": ""
  }
 ]

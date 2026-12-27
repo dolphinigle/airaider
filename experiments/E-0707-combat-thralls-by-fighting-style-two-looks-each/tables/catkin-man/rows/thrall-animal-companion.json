@@ -4,90 +4,90 @@
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-1",
-  "name": "Catkin mountain-innkeeper thrall",
+  "name": "Catkin tortoise-keeper thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A huge, mild catkin innkeeper who does as he is told and dotes on his great white dog.",
-  "personality": "mild, obedient, warm, patient",
-  "expression": "a soft, bashful smile with kind eyes",
-  "face": "a kindly adult snow leopard's face with thick smoke-grey fur and blurred charcoal rosettes, a creamy muzzle and chin, a soft pink-grey nose, gentle golden-brown eyes under soft brows, small rounded ears, plush fur over his crown, no head hair",
+  "twist": "A huge, placid catkin water-garden keeper who follows instructions gently and walks beside his great tortoise.",
+  "personality": "placid, gentle, obedient, patient",
+  "expression": "a mild, sleepy smile with kind eyes",
+  "face": "a kindly, handsome adult lion's face with pale wheat fur, a creamy muzzle, a dusky-pink nose and soft blue-green eyes under heavy lids; a huge, fluffy light-brown mane growing out of his crown fur and spreading over his shoulders, rounded ears showing clear",
   "body": "bear",
-  "bodyText": "bear furry build, huge and heavy, thick arms and shoulders, a big solid belly, plush smoke-grey fur with blurred rosettes, creamy furry chest and belly",
+  "bodyText": "bear furry build, massive and heavy, thick arms, a deep chest and a large soft belly over strong muscle, pale wheat fur, creamy furry chest and belly",
   "mark": "",
   "heightCm": 194,
   "bulge": "large",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "shrunken knitted pullover",
-  "clothes": "a thick faded-red knitted pullover shrunken tight over his chest and round belly, a wool-white band across the shoulders, a rolled neck, sleeves straining over the arms and darned at one elbow, its loose-threaded hem ending at the waist; snug pewter-grey wool trousers, a plain rope belt with nothing hanging from it, scuffed grey felt boots",
+  "clothingSubtype": "straining linen shirt and snug breeches",
+  "clothes": "a waist-length faded-coral linen shirt with a short buttoned neck and long sleeves pushed to the elbows, stretched tight over his chest and great round belly, one side seam mended in pale-sand thread; snug reed-green cotton breeches, water-stained at the knees and ending at mid-calf; flat pale-sand straw sandals, furry forearms and shins bare",
+  "lowerGarment": "snug reed-green cotton breeches",
   "palette": [
    [
-    "faded red",
-    "#a94f4c"
+    "faded coral",
+    "#c77f6b"
    ],
    [
-    "pewter grey",
-    "#73777b"
+    "reed green",
+    "#7a8560"
    ],
    [
-    "wool white",
-    "#dbd5c5"
+    "pale sand",
+    "#d6c8a6"
    ]
   ],
-  "kit": "a grown, shaggy white mountain dog, waist-high and heavy-pawed, in a broad plain hide collar",
-  "variant": "white mountain dog",
+  "kit": "a living, full-grown giant tortoise, waist-high, with a thick domed brown shell and heavy scaled legs",
+  "variant": "giant tortoise",
   "disposition": "Docile",
-  "before": "A keeper of a lonely mountain inn",
+  "before": "A keeper of a prince's water gardens",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a great white mountain dog",
-  "keepsake": "a small brass dog whistle on a cord",
-  "work": "Priest: serves blessed bread and warm broth to tired pilgrims beside his dog",
-  "lowerGarment": "snug pewter-grey wool trousers"
+  "jobPiece": "a full-grown giant tortoise",
+  "keepsake": "",
+  "work": "Priest: washes pilgrims' hands with blessed water, his tortoise resting beside him"
  },
  {
   "kind": "thrall",
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-2",
-  "name": "Catkin bounty-hunter thrall",
+  "name": "Catkin swamp-guide thrall",
   "archetypeFamily": "heartless sellsword",
-  "twist": "Causes and crowds bore this cold catkin bounty hunter, whose only partner is a great monitor lizard.",
-  "personality": "cold, detached, practical, bored",
-  "expression": "a flat, bored stare with a closed, unsmiling mouth",
-  "face": "a lean, handsome adult lynx's face with grey-brown spotted fur, a pale muzzle, a straight nose, flat pale-green eyes under low brows, tall pointed ears with long black tufts, short cropped dark hair growing close over his crown",
+  "twist": "Cold and businesslike, this catkin swamp guide feels nothing for the crowd and wastes no words.",
+  "personality": "cold, practical, silent, unsentimental",
+  "expression": "a flat, indifferent stare with a closed mouth",
+  "face": "a hard, handsome adult black tiger's face with charcoal fur, silver-grey stripes over the brow and cheeks, a dark muzzle, a black nose, rounded black-backed ears and flat pale-yellow eyes; short sleek fur over his crown, no head hair",
   "body": "hunk",
-  "bodyText": "hunk furry build, hard shoulders and chest, tight waist, corded bare arms, grey-brown spotted fur, paler at the throat, a short black-tipped tail",
+  "bodyText": "hunk furry build, wide shoulders, hard chest and a tight waist, long corded arms, charcoal fur with silver-grey stripes, dark grey furry chest",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless sand-brown canvas singlet with a round neck, strapped tight to his chest and waist by gunpowder-grey cloth bands wound crosswise, one side seam coarsely stitched; narrow grey-green trousers close along the thighs and frayed at the ankles, gunpowder-grey foot wraps, his throat, shoulders and arms bare",
+  "clothes": "a close swamp-teal sackcloth shirt ending at the hips, tight across chest and stomach, with one long sleeve on the right and the left torn away at the shoulder to leave that striped arm bare, a dull-clay patch over the ribs; narrow faded-black trousers rolled to the knee and mud-stained, dull-clay cloth wraps round the shins, bare feet",
   "palette": [
    [
-    "sand brown",
-    "#a5875f"
+    "swamp teal",
+    "#4d6a66"
    ],
    [
-    "grey-green",
-    "#62705f"
+    "dull clay",
+    "#9a7d62"
    ],
    [
-    "gunpowder grey",
-    "#4f5054"
+    "faded black",
+    "#3b3a3a"
    ]
   ],
-  "kit": "a grown giant monitor lizard, long as a tiger, with dark pebbled scales and a rough hide harness",
-  "variant": "giant monitor lizard",
+  "kit": "a living, full-grown marsh crocodile, dark olive and tiger-sized, in a thick rope harness",
+  "variant": "marsh crocodile",
   "disposition": "Cold",
-  "before": "A bounty hunter who tracked deserters for pay",
+  "before": "A swamp guide who sold safe passage to smugglers",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "middle",
-  "restraint": "Coarse rope binds each wrist with a long slack length between them, and a thick dark iron collar sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a giant monitor lizard in a hide harness",
+  "restraint": "He wears coarse rope bound round each wrist with a long slack length between them, and a thick dark iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a marsh crocodile in a rope harness",
   "keepsake": "",
-  "work": "Priest: collects the offerings without a word while his lizard guards the chest"
+  "work": "Priest: lights the evening lamps in silence, his crocodile lying across the doorway"
  }
 ]

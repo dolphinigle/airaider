@@ -50,44 +50,44 @@
   "group": "thrall-fire",
   "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fire-2",
-  "name": "Catkin furnace-stoker thrall",
+  "name": "Catkin chimney-sweep thrall",
   "archetypeFamily": "bishop cynic",
-  "twist": "A sharp-tongued catkin furnace stoker who scorns rich bathers and keeps the poor ones warm.",
-  "personality": "sarcastic, weary, proud, secretly kind",
-  "expression": "a dry, crooked sneer under tired, half-lidded eyes",
-  "face": "rugged adult tiger face, deep red-brown fur with charcoal stripes over the brow and cheeks, a smoky tan muzzle, a dark nose, rounded ears, pale yellow-green eyes; black hair growing from his crown fur, slicked straight back between the ears",
+  "twist": "A dry, disrespectful catkin chimney sweep who scoffs at grand houses and looks after the weaker captives.",
+  "personality": "dry, disrespectful, unimpressed, quietly caring",
+  "expression": "a tired, crooked half-smile, one brow raised, eyes half-lidded",
+  "face": "a handsome adult leopard's face, dusky grey-gold fur with dense black rosettes on the brow and cheeks, a smoky tan muzzle, a dark nose, rounded black-backed ears, heavy-lidded pale yellow-green eyes; slicked-back black hair growing out of his crown fur",
   "body": "bara",
-  "bodyText": "bara furry build, massive shoulders, thick chest, sculpted abs and heavy forearms, deep red-brown fur with charcoal stripes, smoky tan chest, a long striped tail",
+  "bodyText": "bara furry build, very broad shoulders, thick chest, sculpted abs and heavy arms, dusky grey-gold fur with dense black rosettes, smoky tan furry chest",
   "mark": "",
-  "heightCm": 189,
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a thick soot-violet sackcloth smock falling straight to the knees, its wide square neck showing the throat and collarbones, broad sleeves cut off at the elbow, a row of small burn holes along the hem and one pale-ash patch on the chest; loose scorched-brown trousers, pale-ash cloth wraps round the feet",
+  "clothes": "a calf-length burnt-umber coat cut from an old diamond-stitched quilt, its wide shawl collar lined in faded ochre, closed down the front with pale-ash cloth ties, long roomy sleeves with scorched cuffs, grey wadding showing at one torn shoulder seam; narrow pale-ash trousers, soot-dark cloth foot wraps",
   "palette": [
    [
-    "soot violet",
-    "#4c4354"
+    "burnt umber",
+    "#5f4636"
    ],
    [
-    "scorched brown",
-    "#6a5042"
+    "faded ochre",
+    "#b28b4a"
    ],
    [
     "pale ash",
     "#bcb7ae"
    ]
   ],
-  "kit": "a long iron coal shovel heaped with burning coals, orange embers streaming from its blade",
-  "variant": "iron coal shovel",
+  "kit": "a shoulder-high wooden chimney brush, its round head of stiff black bristles burning with orange flame",
+  "variant": "burning chimney brush",
   "disposition": "Resigned",
-  "before": "A furnace stoker beneath a grand city bathhouse",
+  "before": "A chimney sweep in a rich city quarter",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "middle",
-  "restraint": "Coarse rope is wound round each wrist with a long slack length between them, and he wears a riveted dark iron collar, its front smooth and plain all the way round.",
-  "jobPiece": "a long iron coal shovel",
+  "restraint": "Coarse rope is wound twice round each of his wrists over the coat cuffs, with a slack length of the same rope joining them, and he wears a riveted dark iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a burning chimney brush",
   "keepsake": "",
-  "work": "Mage: shovels enchanted coals beneath the great cauldron and keeps its heat perfectly even"
+  "work": "Mage: lights the tower's spell braziers with careful sparks flicked from his brush"
  }
 ]

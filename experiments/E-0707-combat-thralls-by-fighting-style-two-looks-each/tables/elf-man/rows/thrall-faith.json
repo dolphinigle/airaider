@@ -4,91 +4,91 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-1",
-  "name": "Elf temple gong-bearer thrall",
+  "name": "Elf spring-keeper thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "Peace follows this huge, soft-voiced elf gong bearer, even into the noise of the arena.",
-  "personality": "serene, gentle, patient, soft-spoken",
-  "expression": "a calm, faint smile with half-lowered eyes",
-  "face": "a broad, noble adult elf face with rich brown skin, pointed ears, a completely shaved head, a smooth high brow, wide cheekbones, a broad rounded nose and full lips; a long black beard in one thick braid; calm honey-coloured eyes under heavy black brows",
+  "twist": "A huge, gentle elf spring keeper who blesses his opponents with water and never loses his calm.",
+  "personality": "gentle, calm, patient, forgiving",
+  "expression": "a soft, peaceful smile with relaxed, kindly eyes",
+  "face": "a broad, handsome adult elf face with olive-brown skin, pointed ears, wide cheekbones, a strong rounded nose and full lips; soft grey-blue eyes under heavy, gentle brows; long, loose moss-green curls falling past the shoulders; a short, full moss-green beard",
   "body": "musclegut",
-  "bodyText": "towering musclegut build, rich brown skin, big muscles with a big round belly, massive sloping shoulders, thick forearms and large hands",
+  "bodyText": "a huge musclegut build with a heavy chest, a big round belly, thick arms and broad sloping shoulders, olive-brown skin all over",
   "mark": "",
-  "heightCm": 195,
+  "heightCm": 194,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a floor-length faded-ochre sackcloth robe draped in heavy folds over both shoulders and falling loose over his round belly, wide sleeves open to the forearm, a broad dull-maroon border along the frayed hem, one long stone-grey patch down the side, a stone-grey cloth sash tied under the belly, flat straw sandals",
+  "clothes": "a loose spring-blue homespun overshirt with wide elbow-length sleeves and a plain round neck, water-faded at the hem and hanging easily over his big belly, above a very full, ankle-length gathered skirt of coarse hemp with a frayed edge and one broad moss-green patch, thick forearms bare, bare feet",
   "palette": [
    [
-    "faded ochre",
-    "#b98a45"
+    "spring blue",
+    "#8fb3bd"
    ],
    [
-    "dull maroon",
-    "#6e2f33"
+    "hemp",
+    "#b5a988"
    ],
    [
-    "stone grey",
-    "#aaa69c"
+    "moss",
+    "#66734f"
    ]
   ],
-  "kit": "a large round hand-held bronze temple gong with a plain face, and a cloth-headed wooden mallet",
-  "variant": "temple gong",
+  "kit": "a large round clay jar of blessed spring water that rises in clear, shielding waves",
+  "variant": "blessed water jar",
   "disposition": "Serene",
-  "before": "A gong bearer in mountain temple processions",
+  "before": "A keeper of a healing spring for pilgrims",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A thin braided straw cord is tied round his left wrist.",
-  "jobPiece": "a large bronze temple gong",
+  "restraint": "A thin cord of plaited rushes is tied round his neck, with nothing hanging from it.",
+  "jobPiece": "a large clay jar of blessed water",
   "keepsake": "",
-  "lowerGarment": "",
-  "work": "Priest: strikes his bronze gong to open and close each prayer"
+  "work": "Priest: pours blessed water slowly over the cupped hands of kneeling visitors",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-2",
-  "name": "Elf shrine-trainee thrall",
+  "name": "Elf road-mender thrall",
   "archetypeFamily": "earnest rookie",
-  "twist": "An eager elf shrine trainee who forgets a prayer, apologises, and practises it again until sunset.",
-  "personality": "eager, earnest, hardworking, apologetic",
-  "expression": "a determined look with brows drawn and lips pressed",
-  "face": "a clean-cut, good-looking young adult elf face with light olive skin, pointed ears, a firm angular jaw, a straight narrow nose and straight dark brows; short dark-teal hair with a tiny tied tail at the nape and a few strands over the brow; determined orange eyes",
+  "twist": "An honest elf road mender, newly sworn to a protector's vow, who works hard to be worthy.",
+  "personality": "honest, hard-working, eager, humble",
+  "expression": "a determined, open look with firmly set lips",
+  "face": "an open, handsome young adult elf face with sun-browned skin, pointed ears, a straight, blunt-tipped nose, firm cheekbones and a clean-shaven square jaw; earnest light-brown eyes under thick, straight brows; short plum-red hair brushed upward from the forehead",
   "body": "hunk",
-  "bodyText": "trim, athletic hunk build, light olive skin, firm square chest, narrow waist, well-cut arms and strong legs",
+  "bodyText": "a solid hunk build with broad shoulders, a firm full chest, strong working arms and a trim waist, sun-browned skin",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 180,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a close washed-white hemp shirt in fine upright pleats, its high neck closed under the chin, narrow sleeves frayed at the wrists, tucked into cloud-grey trousers that rise to the ribs and lace up the front with faded-vermilion cord, snug at his narrow waist, darned at one knee; straw sandals",
+  "clothes": "a snug marl-green blanket-wool tunic with one long tight sleeve and the other arm bare to the shoulder, its frayed hem slanting from one hip down to the opposite knee, bound close at the waist by a brick-red cloth belt, over fitted road-dust linen trousers with patched knees, and flat brick-red cloth shoes",
   "palette": [
    [
-    "washed white",
-    "#e4e0d6"
+    "marl green",
+    "#8c9a72"
    ],
    [
-    "faded vermilion",
-    "#cf5f41"
+    "road dust",
+    "#c9b594"
    ],
    [
-    "cloud grey",
-    "#8d949b"
+    "brick red",
+    "#9c4f3d"
    ]
   ],
-  "kit": "a handful of small pale wooden wish tablets carved with simple birds and waves, floating on his prayers",
-  "variant": "floating wish tablets",
+  "kit": "a ring of smooth, fist-sized prayer stones carved with spirals, circling him as a protective barrier",
+  "variant": "circling prayer stones",
   "disposition": "Earnest worker",
-  "before": "A trainee keeper at a wayside shrine",
+  "before": "A road mender who repaired the pilgrim way",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "floating carved wooden wish tablets",
-  "keepsake": "a faded vermilion tassel tied to the top of his trouser lacing",
-  "lowerGarment": "",
-  "work": "Priest: hangs visitors' wooden wish tablets and prays over each one"
+  "jobPiece": "a ring of spiral-carved prayer stones",
+  "keepsake": "",
+  "work": "Priest: stacks smooth prayer stones before the altar, speaking a vow over each",
+  "lowerGarment": ""
  }
 ]

@@ -50,44 +50,44 @@
   "group": "thrall-bow",
   "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-bow-2",
-  "name": "Dragonkin rooftop-archer thrall",
+  "name": "Dragonkin festival-archer thrall",
   "archetypeFamily": "masked mystery",
-  "twist": "Behind his bronze half-mask, this wordless dragonkin archer waits for a single nod from his master.",
-  "personality": "silent, obedient, watchful, precise",
-  "expression": "a still, unreadable look with the mouth closed",
-  "face": "a sleek adult dragon head with satin black scales, a violet-grey throat and lower jaw, a long, straight, tapered snout, slender black dragon horns lying straight back, smooth sides to his head, no ears, a dark bronze half-mask over his brow, glowing pale green eyes; no head hair",
+  "twist": "A gentle-voiced dragonkin festival archer who hides his past behind a wooden mask and trusts his master completely.",
+  "personality": "gentle, secretive, trusting, loyal",
+  "expression": "a calm, soft gaze through the mask with a faint closed-mouth smile",
+  "face": "a refined, handsome adult dragon's face with satin charcoal scales, an ember-orange lower jaw and throat, a straight, clean-lined snout, slender dragon horns lying straight back, no ears, glowing pale green eyes behind a painted wooden eye mask; no head hair: smooth crown",
   "body": "hunk",
-  "bodyText": "tall, muscular scaled build with wide archer's shoulders and a narrow waist, satin black scales, a violet-grey chest and belly, a long, smooth black tail",
+  "bodyText": "tall, muscular scaled build with strong archer's shoulders and a trim waist, satin charcoal scales, ember-orange chest, a long charcoal tail with a glowing ember tip",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless dull-plum linen tunic ending at the hip, frayed at the armholes, its loose cowl neck lying in soft folds, wound snug from ribs to hips with mist-grey cloth bands, narrow mist-grey trousers mended at one knee, dull-plum footwraps, a scratched dark-bronze half-mask, his scaled arms bare",
+  "clothes": "a snug sleeveless dark madder-red homespun jerkin, closed down the front with charred-brown wooden pegs, its hem cut in long points over the hips and singed at the tips, close wheat-coloured trousers patched at one knee, charred-brown cloth shin wraps, a dark-red wooden eye mask painted with wheat-coloured flames, scaled arms bare",
   "palette": [
    [
-    "dull plum",
-    "#5b4157"
+    "dark madder red",
+    "#7d3b38"
    ],
    [
-    "mist grey",
-    "#a3a3a6"
+    "wheat",
+    "#cdb57c"
    ],
    [
-    "dark bronze",
-    "#7a5c36"
+    "charred brown",
+    "#4a3a30"
    ]
   ],
-  "kit": "a tall, slim black steel bow and a flat plum cloth quiver of black-feathered arrows",
-  "variant": "black steel bow",
+  "kit": "a long red-lacquered flatbow and a plain hip quiver of pitch-wrapped fire arrows",
+  "variant": "fire-arrow flatbow",
   "disposition": "Blind loyalty",
-  "before": "A rooftop archer in a secret royal guard",
+  "before": "An archer who opened harvest festivals with burning arrows",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "One broad, flat band of dark iron is locked round his neck as a collar, its front smooth and plain all the way round, with no chain.",
-  "jobPiece": "black steel bow",
+  "restraint": "A flat hinged iron collar sits close round his neck, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "red-lacquered flatbow",
   "keepsake": "",
-  "work": "Marksman: splits a distant candle wick in silence when his master nods"
+  "work": "Marksman: lights the high tournament braziers with burning arrows before each contest"
  }
 ]
