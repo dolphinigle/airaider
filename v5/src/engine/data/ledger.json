@@ -3640,7 +3640,7 @@
   {
    "building": "Shrine",
    "tier": 3,
-   "label": "Incense",
+   "label": "Altar Fire",
    "good": "sweet resin"
   },
   {
@@ -5660,7 +5660,7 @@
     },
     {
      "kind": "toggle",
-     "name": "Incense",
+     "name": "Altar Fire",
      "tier": 3,
      "consumes": [
       "sweet resin"
