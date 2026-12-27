@@ -5,34 +5,34 @@ jarldom | tundra | jarldom | 89,11 | snow and ice, a cold grey sea with icebergs
 frost | mountains | jarldom | 62,12 | high snowy peaks and glaciers, a palace of blue ice | 21 71 91 101 151 161 181 221 351
 wolfkin | taiga | tribes | 33,10 | deep snowy pine forest, mammoths on a frozen plain, hide tents | 340 341 342 343 344 345 346 347 348 349
 bearwood | taiga | tribes | 24,21 | birch and pine woods, a wide river with beaver dams | 10 11 12 13 18 160 180 206
-greycoast | waterside | tribes | 10,27 | a grey, rainy, rocky coast with wrecks and leaning houses | 33 53 66 153
-kingdom | hills | kingdom | 27,46 | green hills, white castles with blue roofs, a clear lake | 3 17 86 137 330 331 332 333 335 336 337 338 339
-cliffs | waterside | kingdom | 8,49 | high white sea cliffs, coves, a lighthouse | 2 5 9 83 87
+greycoast | waterside | tribes | 10,27 | a grey, rainy, rocky coast with wrecks and leaning houses | 33 53 66 123 153 173
+kingdom | hills | kingdom | 27,46 | green hills, white castles with blue roofs, a clear lake | 17 86 330 331 332 333 335 336 337 338 339
+cliffs | waterside | kingdom | 8,49 | high white sea cliffs, coves, a lighthouse | 2 3 5 9 83 87 137
 farms | plains | kingdom | 43,44 | wheat fields, orchards, hedges and small villages | 16 32 36 37 103 106 116 126 146 148 216 334
-moors | hills | kingdom | 30,35 | bare misty hills with ruined castles, burial mounds and standing stones | 7 30 92 97 157 197 207 208
+moors | hills | kingdom | 30,35 | bare misty hills with ruined castles, burial mounds and standing stones | 7 28 30 92 97 157 197 207 208
 night | forest | tribes | 46,26 | black pine forest and cliffs with a tall black vampire castle, mist | 67 88 90 96 98 150 220 222 223 225 226 227 228 229 250 251 255
 dead | plains | jarldom | 78,27 | grey dead fields, a whole city of grey tombs, open graves | 8 95 99 152 155 156 158 159 350 352 354 355 356 357 358 359
 elves | forest | woods | 125,14 | giant old trees with a pale city built in their branches | 50 280 281 283 284 285 286 287 288 289
 fairy | forest | woods | 105,18 | a bright mossy wood with a silver forest, mushroom rings and a castle in thorns | 80 147 190 192 196 210 212 215 240
 meadows | riverlands | woods | 117,28 | flower meadows and still lakes: a swan lake, a glass palace, flowers as tall as towers | 149 179 213 217 218 219
 dark | forest | woods | 143,27 | dark tangled forest: spider webs, twisted purple trees, one part always burning | 0 40 60 100 110 120 122 128 282
-peaks | mountains | throne | 60,42 | the highest mountains of the world: a beanstalk into the clouds, monasteries, a mountain with eyes | 1 22 31 59 61 81 111 121 141 171 191 201 211 241
+peaks | mountains | throne | 60,42 | the highest mountains of the world: a beanstalk into the clouds, monasteries, a mountain with eyes | 1 22 31 59 61 81 111 121 141 171 191 201 211 231 241
 throne | volcanic | throne | 86,37 | black rock and lava, a gilded palace, dragon skeletons | 260 261 262 263 265 266 267 268 269
-ash | volcanic | throne | 82,54 | a smoking volcano, rivers of lava, ash deserts, burned and melted cities | 41 42 43 44 45 46 47 48 49 51 52 55 56 57 58 169 252 259 264
-gears | hills | empire | 110,39 | hills that are sleeping stone giants, a brass city of gears, a fortress on stone legs | 25 26 27 28 29 205 290 291 292 294 295 296 297 298 299
+ash | volcanic | throne | 82,54 | a smoking volcano, rivers of lava, ash deserts, burned and melted cities | 41 42 43 44 45 46 47 48 49 51 52 55 56 57 58 169 252 259
+gears | hills | empire | 110,39 | hills that are sleeping stone giants, a brass city of gears, a fortress on stone legs | 25 26 27 29 205 290 291 292 294 295 296 297 298 299
 empire | riverlands | empire | 144,48 | misty rock towers along a slow river, red temples, cherry trees, a great wall | 195 198 270 271 272 273 274 275 276 277 278 279
 white | hills | empire | 127,36 | a white hill city of hanging gardens, a castle on a floating rock | 85 119 242 245 246 247 248 249
 lakes | riverlands | empire | 122,54 | many lakes, rivers and dams, lily pads, a shrine island | 6 23 73 136 143 183 193 199 203 253
-war | plains | kingdom | 38,57 | a trampled plain with a star-shaped fort, a besieged city and a great white cathedral | 35 38 112 115 117 118 182 185 186 187 188
-marsh | marsh | horde | 49,71 | green and black swamp with sunken ruins, slime and a hut on chicken legs | 15 20 65 68 105 109 170 172 173 175 176 177 178 353
+war | plains | kingdom | 38,57 | a trampled plain with a star-shaped fort, a besieged city and a great white cathedral | 35 38 112 114 115 117 118 182 185 186 187 188 189
+marsh | marsh | horde | 49,71 | green and black swamp with sunken ruins, slime and a hut on chicken legs | 15 20 65 68 105 109 170 172 175 176 177 178 353
 horde | savanna | horde | 21,69 | a sea of yellow grass with felt tents, giant boars and a log fortress with red banners | 310 311 312 313 314 315 316 317 318 319
-badlands | savanna | horde | 34,78 | dry grass, tar pits, stacks of stones, a wagon ring, tall white banners | 62 102 104 107 108 114 165 174 189 194 202 209 254
+badlands | savanna | horde | 34,78 | dry grass, tar pits, stacks of stones, a wagon ring, tall white banners | 62 102 104 107 108 165 174 194 202 209 254
 thralls | hills | isles | 74,61 | tidy purple gardens, marble palaces and prisons under a round hilltop temple | 39 70 72 75 76 77 78 79 166 167 168 257
-canyon | mountains | bazaar | 103,67 | deep red canyons with a city cut in the walls and a giant stone face | 14 74 82 89 125 127 162 204 214 231
-bazaar | desert | bazaar | 137,69 | golden dunes, a domed oasis city, a colossal stone cat | 163 230 232 233 234 235 236 237 238 239 256 258
-sands | desert | bazaar | 117,75 | an endless desert: pyramids, a half-buried bronze giant, a white tower into the clouds, a field of green glass | 4 24 34 54 64 69 84 94 123 124 134 144 154 164 184 224 244
-jungle | jungle | isles | 68,75 | steaming jungle with stepped golden temples and a waterfall | 19 129 130 133 140 142 145 200 321 325
-isles | waterside | isles | 87,75 | a bright tropical coast and green islands, white domes and stilt houses, ships | 132 138 293 322 326 327
+canyon | mountains | bazaar | 103,67 | deep red canyons with a city cut in the walls and a giant stone face | 14 74 82 89 125 127 162 204 214 264
+bazaar | desert | bazaar | 137,69 | golden dunes, a domed oasis city, a colossal stone cat | 4 163 230 232 233 234 235 236 237 238 239 256 258
+sands | desert | bazaar | 117,75 | an endless desert: pyramids, a half-buried bronze giant, a white tower into the clouds, a field of green glass | 24 34 54 64 69 84 94 124 134 144 154 164 184 224 244
+jungle | jungle | isles | 68,75 | steaming jungle with stepped golden temples and a waterfall | 19 129 130 140 142 145 200 321 325
+isles | waterside | isles | 87,75 | a bright tropical coast and green islands, white domes and stilt houses, ships | 132 133 138 293 322 326 327
 """
 # places that stand in the sea: x,y,radius
 SEA = {93: (7, 26, 2), 139: (52, 86, 2.6), 329: (118, 85, 3.6), 304: (101, 5.5, 3.4), 63: (6, 46, 3.6), 113: (5, 37, 1.7), 243: (6, 57, 1.7), 323: (107, 84, 2.0), 324: (60, 85.5, 1.9), 320: (72, 84.5, 3.8), 328: (100, 82, 1.7), 135: (154, 43, 2.2)}
@@ -86,9 +86,11 @@ if __name__ == '__main__':
     b = collections.Counter(); [b.update({l['biome']: len(l['places'])}) for l in LANDS]; print(b, len(LANDS))
 # how large each is drawn: the radius of its picture in map units (big, small, else middle), and the clear space kept between any two
 BIG = {p for p in MARKS} | {205, 175, 247, 57, 63, 319, 250, 317, 243, 187} - {8, 158}
-SMALL = {8, 15, 92, 102, 103, 110, 112, 114, 116, 122, 142, 154, 158, 160, 164, 166, 172, 182, 191, 195, 197, 202, 208, 212, 218, 222, 224, 254, 283, 332, 352}
-R = {p: 2.05 if p in BIG else 1.25 if p in SMALL else 1.5 for p in range(360)}
-R.update({p: max(R[p], 1.9) for p in SITE if SITE[p] == 'lake'}); GAP = 1.6
+SMALL = {218, 8, 15, 92, 102, 103, 110, 112, 114, 116, 122, 142, 154, 158, 160, 164, 166, 172, 182, 191, 195, 197, 202, 208, 212, 218, 222, 224, 254, 283, 332, 352}
+import flags as FL
+R = {p: (2.35 if p in BIG else 1.6 if p in SMALL else 1.95) if p in FL.MARK else 1.0 for p in range(360)}
+R.update({p: max(R[p], 1.9) for p in SITE if SITE[p] == 'lake'}); GAP = 1.7; GAP0 = .5   # clear ground between two landmarks; between a plain place and anything
+SEEN = {p: FL.MARK.get(p) or FL.OTHER.get(p) or FL.LAND[l['key']] for l in LANDS for p in l['places']} | {p: FL.MARK[p] for p in SEA_OWNER}
 KINDS = dict(moon=r'\bmoon\b', people=r'stone kings|turned to grey stone|statues', statue=r'giant (stone|bronze|human|gold)|stone (giant|kings|cat|bear)|colossal|enormous human', cave=r'\bcave|mine mouth|tunnel', castle=r'castle|keep\b|fort\b|fortress', church=r'church|cathedral|abbey|chapel|convent|monastery', temple=r'temple|shrine|altar', tower=r'\btower\b|lighthouse', town=r'\b(town|village|houses|cottages|huts)\b', camp=r'\btents?\b', wood=r'\b(wood|forest|trees|pines|oaks|firs)\b', grave=r'grave|tomb|crypt|mound', pit=r'\b(pit|crater|chasm|quarry)', ruin=r'ruin|broken|fallen')
 # gentle places and grim ones do not stand side by side (a dream temple beside a burning city)
 GENTLE = {39, 26, 149, 179, 213, 217, 218, 219, 210, 190, 192, 147, 148, 240, 288, 289, 287, 286, 283, 301, 249, 248, 246, 247, 243, 193, 199, 196, 278, 279, 276, 143, 146, 331, 333, 337, 339, 338, 336, 133, 322, 327, 326, 232, 234, 230, 336, 70}

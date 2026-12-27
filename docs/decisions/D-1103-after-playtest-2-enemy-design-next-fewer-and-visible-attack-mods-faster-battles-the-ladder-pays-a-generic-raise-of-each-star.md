@@ -6201,10 +6201,14 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3120. **All the ground in front of the lake moves together with the near land (2026-12-27, the designer).** "uh how about the ground in FRONT of the lake? thats part of parallax no?" / "youre wrong. when i scroll around the taiga moving the ground in front of the lake doesnt move as fast". The designer was right: the lake's near shore was painted in the far forest's layer and lagged. *Claude's reading:* it should move with the meadow, so the near land now reaches to the water.
 
+3121. **Every place is seen on the world map as a landmark or only as part of its land; the design shows only the landmarks; a coast land lies along the beach (2026-12-27, the designer, on E-0704's design).** Verbatim: "ok next, for each location, you need to add a flag indicating how they should be visible on the map. for example: the snowy pines is just pine forest, while ice castle is like landmark: ice castle. ideally within the same region, the non landmarks have similar visible thing" / "but ofc it wont be like that. so just check all make sense, shuffle etc" / "then for the design, only show  the landmarksk" / "in particular, coastal area in the palm coast doesnt make sense, since coast should be close to beach no? theres "in land coast" there". This replaces drawing all 360 as landmarks (point 3115). *Claude's:* 222 landmarks (`flags.py`, E-0704), one common look for each of the 32 regions, the palm coast, grey coast, white cliffs and fjords cut as strips along the shore.
+
 3122. **The movement of the near land is right; the far forest and the mountains are painted from blocks too, on Codex (2026-12-27, the designer, on E-0700 round 15).** "ok everything looks fine. go ahead and paint"
 
 3123. **Upper tier 2 drawn (2026-12-27, the designer: "yup sure draw the 5 above. then i think go ahead and draw upper T2"; E-0691 round 41).** All 53 above ground at tier 2 have a picture, and five tier 1 rooms have a clear floor; waiting for the designer's look.
 
 3124. **The far forest from blocks was less pretty than the old one; it is painted again (2026-12-27, the designer, on E-0700 round 16).** "the forests are noticably less pretty than before."
+
+3125. **A smarter automatic success chance for quests in v6, that never lags (2026-12-27, the designer).** Verbatim: "add todo for v6 that the auto calculation for the quest success chance should be smarter in v6, but put emphasis on efficiency, cannot lag. lag is a major issue in v5". Recorded as FT-157 in [future-todo.md](../future-todo.md), under D-1268's no-lag budgets; v5 is not changed.
 
 3126. **A background is judged as a background, and its prompt is short (2026-12-27, the designer, on E-0700 round 17).** "still nowhere as good as old one." / "the reason is that its prettier close by, but as a background" / "the old one is far better" / "you overspec? pls read prompting guide"
