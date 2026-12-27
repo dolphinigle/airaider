@@ -44,14 +44,18 @@ def behind(r):
     o = r.get('open'); m = 'flat, even magenta, #FF00FF'
     if o == 'gate': return f'There is no back wall. The opening is as wide and as tall as in the attached picture: about three quarters of the picture wide, and open right up to the top edge, since its top is far above the picture. Behind it paint only the ground just outside, a short stretch of road leading away, as far up as the attached picture shows it. Everything above that, the land, the sky and all the rest of the opening right up to the top edge, is {m}, as in the attached picture: no hills, trees or clouds.'
     if o == 'rail': return f'There is no back wall. The room is open at the back past its railing, and the sky and all the land beyond it are gone: {m}, fills their whole place, right up to the top edge, as in the attached picture.'
+    if o == 'out': return f'There is no back wall. The floor runs straight on out of the room onto a balcony at the back; paint the balcony with its things, up to its railing. Beyond the railing the sky and all the land are gone: {m}, fills their whole place, right up to the top edge.'
+    if o == 'rooms': return 'There is no back wall. What lies behind the room is painted too, clear and inviting, running far back, a little paler than the room itself.'
+    if r.get('below'): return 'It lies deep under the ground, lit by its own lamps and fires, bright and clear. There are no windows and no daylight; the rock runs up past the top edge of the picture, with no roof to be seen. The whole picture is painted.'
     if o == 'land': return f'There is no back wall. The ground runs on behind the room; paint it as far up as the attached picture shows it. Everything above that is {m}.'
     if o == 'sea': return 'There is no back wall: the cave opens onto the sea, and the water, the sea and the sky beyond are painted, bright and beautiful.'
     return f'The back wall is far taller than the picture: the top edge cuts straight across its middle, well below any roof or beams. Wherever the outdoors would show through a window or an opening, paint {m}, instead.'
 def backdrop(im, r):   # the picture fed: plain grey for a room with a back wall; for an open room the opening itself, so that nothing stands behind the people
     from PIL import ImageDraw; d = ImageDraw.Draw(im); W, HH = im.size; o = r.get('open'); y = lambda v: round(RY+v*7.2*Z); x = lambda v: round(RX+v*14.4*Z); ink = (45, 45, 45)
-    if not o: return
+    if o not in ('gate', 'rail', 'land', 'sea', 'out'): return   # windows, glass walls and halls behind are only asked for in words
     a, b = (x(13), x(87)) if o == 'gate' else (x(5), x(95)); back, far = y(77), y(62 if o == 'gate' else 66); d.rectangle([a, -9, b, back], fill=(150, 200, 235) if o == 'sea' else (255, 0, 255))
     if o in ('gate', 'land'): d.polygon([(a, back), (b, back), (b, far), (a, far)], fill=(150, 170, 110)); c = (a+b)//2; k = (b-a)//2; d.polygon([(c-k*7//10, back), (c+k*7//10, back), (c+k//5, far), (c-k//5, far)], fill=(196, 170, 130), outline=ink)
+    if o == 'out': d.polygon([(a, back), (b, back), (b-60, y(68)), (a+60, y(68))], fill=(205, 205, 205), outline=ink); d.rectangle([a+60, y(54), b-60, y(56)], fill=(120, 120, 120), outline=ink); [d.rectangle([q, y(56), q+8, y(68)], fill=(120, 120, 120), outline=ink) for q in range(a+60, b-60, (b-a-120)//10)]
     if o == 'rail': d.rectangle([a, y(60), b, y(62)], fill=(120, 120, 120), outline=ink); [d.rectangle([q, y(62), q+10, back], fill=(120, 120, 120), outline=ink) for q in range(a, b, (b-a)//9)]
     d.line([(a, -9), (a, back), (b, back), (b, -9)], fill=ink, width=5)
 PLAIN = ['westerner-man faith idle', 'westerner-woman leadership idle', 'easterner-man roguery idle', 'easterner-woman leadership idle', 'southerner-woman tailoring idle']
