@@ -39,13 +39,19 @@ D = {**{f'b-{f}': f'raw/dest/b-{f}.png' for f in 'morale industry prestige quest
 for k, f in D.items(): im = Image.open(f).convert('RGB'); im.resize((1440, round(1440 * im.height / im.width)), Image.LANCZOS).save(f'raw/page/d/{k}.webp', quality=62, method=6)
 print(len(D), 'screens behind the buttons', sum(os.path.getsize('raw/page/d/' + f) for f in os.listdir('raw/page/d')) >> 10, 'KB')
 
-if os.path.exists('raw/pics/points.png'):  # round 3: nine icons for the points
-    from scipy import ndimage as nd
-    a = np.asarray(Image.open('raw/pics/points.png').convert('RGB')); lo, hi = a.min(2).astype(int), a.max(2).astype(int)  # it came on a grey-white ground: cut out all that is joined to the sheet's edge, and the holes of the wreath
-    lab, n = nd.label((lo > 190) & (hi - lo < 22)); edge = set(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])) - {0}; bg = np.isin(lab, list(edge)); W3 = a.shape[1] // 3; hole = np.zeros_like(bg); cnt = np.bincount(lab.ravel()); hole[W3:2 * W3, :W3] = np.isin(lab[W3:2 * W3, :W3], [k for k in range(1, n + 1) if cnt[k] > 250]); bg = nd.binary_dilation(bg | hole, iterations=2)
-    olab, on = nd.label(nd.binary_dilation(~bg, iterations=3)); O9 = {}
-    for k, b in enumerate(nd.find_objects(olab)):
-        if (olab[b] == k + 1).sum() > 1500: O9.setdefault((b[0].start + b[0].stop) // 2 // W3 * 3 + (b[1].start + b[1].stop) // 2 // W3, []).append(k + 1)
-    for i in range(9): m = np.isin(olab, O9[i]) & ~bg; c = Image.fromarray(np.dstack([a, m * 255]).astype('u1'), 'RGBA'); c = c.crop(c.getchannel('A').getbbox()); c.thumbnail((192, 192), Image.LANCZOS); i == 3 and put('points', c)  # the laurel is the designer's pick (round 4)
+# the goals' own drawings (goal-pictures.py; three sheets of 4 x 3): v-<goal>.webp
+if os.path.exists('raw/pics/goals-1.png'):
+    sys.path.insert(0, '.'); from scipy import ndimage as nd; import importlib; GP = importlib.import_module('goal-pictures')
+    for n in range(3):
+        a = np.asarray(Image.open(f'raw/pics/goals-{n + 1}.png').convert('RGB')); H, L = a.shape[:2]; ink = a.min(2) < 200; lab, m = nd.label(nd.binary_dilation(ink, iterations=2)); cells = {}
+        for q, b in enumerate(nd.find_objects(lab)):
+            if (lab[b] == q + 1).sum() > 60: cells.setdefault(min(2, int((b[0].start + b[0].stop) / 2 / H * 3)) * 4 + min(3, int((b[1].start + b[1].stop) / 2 / L * 4)), []).append(q + 1)
+        for c in range(12):
+            t = np.isin(lab, cells[c]); r, k = np.where(t.any(1))[0], np.where(t.any(0))[0]; o = a.copy(); o[~t] = 255; im = Image.fromarray(o[r[0]:r[-1] + 1, k[0]:k[-1] + 1]); put('v-' + GP.KEYS[n * 12 + c], im, 90); print(GP.KEYS[n * 12 + c], *im.size, end='; ')
+    print()
+# the points: the map star at the top right of raw/pics/star.png (the designer, round 7: "change the points icon then to like star or something"), cut from its white sheet
+from scipy import ndimage as nd
+a = np.asarray(Image.open('raw/pics/star.png').convert('RGB')); h, w = a.shape[0] // 2, a.shape[1] // 2; a = a[:h, w:]; lab, n = nd.label(a.min(2) > 225); bg = np.isin(lab, list(set(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])) - {0})); bg = nd.binary_dilation(bg, iterations=2)
+c = Image.fromarray(np.dstack([a, np.where(bg, 0, 255)]).astype('u1'), 'RGBA'); c = c.crop(c.getchannel('A').getbbox()); c.thumbnail((192, 192), Image.LANCZOS); put('points', c); print('points', c.size, round(np.asarray(c)[..., 3].mean() / 255, 2))
 for f in 'k1 k2 k3 k4 k5 sign-ew f-liss f-fenn market w-vine w-dog w-gate w-road w-tavern w-land celebrate'.split():  # not on the page any more
     if os.path.exists(O + f + '.webp'): os.remove(O + f + '.webp')
