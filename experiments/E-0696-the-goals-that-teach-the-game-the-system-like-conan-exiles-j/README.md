@@ -28,6 +28,8 @@ Round 1, waiting for the designer. **What Conan teaches:** its theme cards teach
 
 **Round 2 (point 2962):** the goals are a menu of their own (an icon in the left column); each of the twelve cards explains its subject, all twelve written; the goal at the top right says how in a line or two; "Show me" lights the place on the fort picture.
 
+**Round 3 (point 2964):** the flat twelve are out: families, each a tree of small paths; a finished path pays points and opens more. Families proposed in the chat first. The page still shows round 2; when it is redone, mend two small faults: the Prestige ring ends too early at the right, the used buttons under the fort are too pale.
+
 ## Next
 
 The designer's word on the name, the gift and the twelve; then the other nine paths' goals; then the concept art (top right, the page, a finished path).
