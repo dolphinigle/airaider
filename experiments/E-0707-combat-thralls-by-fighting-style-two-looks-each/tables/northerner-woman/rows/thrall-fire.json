@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Slavic flame-rose gardener thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A sweet-voiced Slavic rose gardener who adores her master and lets flames bloom for her alone.",
+  "personality": "devoted, sweet-voiced, jealous, intense",
+  "expression": "a soft, adoring smile with wide, unblinking eyes",
+  "face": "a Slavic face, a grown woman's, with very pale skin, high slanting cheekbones, a slim straight nose, a tapered chin and soft rose lips; reddish-hazel eyes under thin dark brows; raven-black hair, long and straight, with a blunt fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; very pale skin on her bare shoulder, arm and calves",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long strip of washed-rose cloth wrapped tight around her from bust to knee, laced down one side with thorn-green cord, with one long close sleeve and the other shoulder and arm bare; charred-brown scorched edges, a small tear at the hem, and charred-brown cloth foot wraps",
+  "palette": [
+   [
+    "washed rose",
+    "#b5727a"
+   ],
+   [
+    "thorn green",
+    "#46583f"
+   ],
+   [
+    "charred brown",
+    "#3f302b"
+   ]
+  ],
+  "kit": "a small bunch of roses made of living flame, with glowing ember petals drifting from them",
+  "variant": "living flame roses",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Obsessive",
+  "before": "A rose gardener at a prince's summer palace",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin rough hide collar round her bare neck, with one small dark iron ring at its front.",
+  "jobPiece": "bunch of flame roses",
+  "keepsake": "",
+  "work": "Mage: lights the tower's lamps and braziers with small burning roses"
+ }
+]

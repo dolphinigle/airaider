@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-1",
+  "name": "Dragonkin warship-bosun thrall",
+  "archetypeFamily": "old hand",
+  "twist": "Storms, wars and arenas are all the same to this gruff dragonkin bosun, who patiently teaches newcomers to survive.",
+  "personality": "gruff, patient, steady, experienced",
+  "expression": "a calm, level look with a slight half-smile",
+  "face": "a rugged adult dragon face with rough rust-red scales and a sandy lower jaw and throat, a wide, heavy, blunt snout, a thick brow, thick scarred dark-brown horns swept back, one tip snapped, smooth sides to his head, no ears, no head hair, steady hazel eyes",
+  "body": "bear",
+  "bodyText": "a big, heavy bear build, thick neck and forearms, a broad sandy-scaled chest and solid round belly, rough rust-red back and limbs, a thick rust-red tail ridged like a crocodile's",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a boxy canvas-grey sailcloth blouse ending straight at the waist, closed over his chest and belly, with a broad square faded sea-green collar lying flat over the shoulders and back, wide tar-stained sleeves to the wrist, very wide tar-brown sailcloth trousers with ragged hems over bare clawed feet",
+  "palette": [
+   [
+    "canvas grey",
+    "#a39d8d"
+   ],
+   [
+    "tar brown",
+    "#3d3029"
+   ],
+   [
+    "faded sea green",
+    "#5f8078"
+   ]
+  ],
+  "kit": "a boarding axe with a broad steel blade, a short back spike and a tarred wooden haft",
+  "variant": "broad boarding axe",
+  "disposition": "Enduring",
+  "before": "A bosun who sailed on royal warships",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A hinged, rough dark iron collar is closed round his bare neck above the blouse's flat cloth collar, its front smooth and plain all the way round.",
+  "jobPiece": "a broad boarding axe",
+  "keepsake": "",
+  "work": "Gladiator: boards the mock ship in staged sea battles, calling orders to the newcomers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-2",
+  "name": "Dragonkin marquis-duellist thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "Even in chains, a splendid dragonkin marquis believes the crowd has come only to admire him.",
+  "personality": "vain, haughty, elegant, confident",
+  "expression": "a smug, self-satisfied smile with the chin raised",
+  "face": "a strikingly beautiful adult dragon face with mirror-bright gold scales and an ivory lower jaw and throat, a long, noble, gently tapering snout, long polished ivory horns swept back, long wavy platinum hair tied back, smooth sides to his head, no ears, violet eyes",
+  "body": "hunk",
+  "bodyText": "a tall, splendid hunk build, wide shoulders, full chest and long strong legs, ivory-scaled chest and abs, mirror-gold back and limbs, a long gold tail with a platinum fur tuft",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "parade half-plate, one-shouldered",
+  "clothes": "a closed parade breastplate in scratched faded-violet enamel with tarnished silver edging, shaped to his chest and waist, one large fluted violet plate on the left shoulder, a worn-rose quilted shirt beneath with close sleeves, short violet hip plates, torn silver-grey hose showing gold scales at one thigh, scuffed violet shoes",
+  "palette": [
+   [
+    "faded violet",
+    "#75619a"
+   ],
+   [
+    "tarnished silver",
+    "#a9adb3"
+   ],
+   [
+    "worn rose",
+    "#b98289"
+   ]
+  ],
+  "kit": "a slim, straight sidesword with an engraved blade and a curled silver hand guard",
+  "variant": "slim engraved sidesword",
+  "disposition": "Captured noble",
+  "before": "A marquis admired at three royal courts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff is locked on each wrist with a long chain hanging between them, and a thin hammered iron ring is closed round his neck as a collar.",
+  "jobPiece": "a slim engraved sidesword",
+  "keepsake": "",
+  "work": "Gladiator: salutes the noble boxes, then fences a champion in the day's main duel"
+ }
+]

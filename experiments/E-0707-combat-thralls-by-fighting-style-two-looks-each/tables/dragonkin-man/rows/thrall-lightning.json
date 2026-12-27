@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Dragonkin kite-flyer thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "Merry and talkative, a dragonkin signal-kite flyer loves rough weather and laughs even behind the arena walls.",
+  "personality": "merry, talkative, carefree, bold",
+  "expression": "an open, laughing grin with bright eyes",
+  "face": "a lively, handsome adult dragon face with storm-violet scales, a silver throat, a slim, gently sloping snout and electric-blue eyes; thin sharp horns swept up and back; smooth sides to his head, no ears; long windswept silver hair growing from his crown",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with broad shoulders, a firm scaled chest and defined abs; storm-violet scales, a silver belly, a long tail ending in a windblown silver fur tuft",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose shirt pieced from big diamond patches of washed-yellow and faded-red kite cloth, unlaced to the waist over his bare scaled chest and abs, the right sleeve torn away at the shoulder, the left long and billowing, loose dusk-grey trousers rolled to the knee and tied with cord, bare clawed feet",
+  "palette": [
+   [
+    "washed yellow",
+    "#d2b765"
+   ],
+   [
+    "faded kite red",
+    "#b4614f"
+   ],
+   [
+    "dusk grey",
+    "#6f7080"
+   ]
+  ],
+  "kit": "a small diamond-shaped storm kite on a silk line that crackles with blue-white lightning",
+  "variant": "storm kite",
+  "disposition": "Cheerful survivor",
+  "before": "A signal-kite flyer at a windy harbour lookout",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A light, rough iron cuff sits round each bare ankle below the rolled trousers, with no chain between them.",
+  "jobPiece": "a storm kite on a silk line",
+  "keepsake": "a strip of blue kite ribbon tied round his bare right upper arm",
+  "work": "Mage: draws lightning down his kite line to charge the tower's storm crystals"
+ }
+]

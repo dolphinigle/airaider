@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Roman fortress-artilleryman thrall",
+  "archetypeFamily": "old hand",
+  "twist": "Gruff but generous, a seasoned Roman artilleryman drills the newest fighters hard and is proud when they improve.",
+  "personality": "gruff, generous, experienced, demanding",
+  "expression": "a stern one-eyed look with a hint of a proud grin",
+  "face": "a rugged Roman face with fair, weathered skin, a big aquiline nose, a wide jaw and deep lines beside the mouth; one sharp blue eye, a plain dark hide patch over the right eye; receding iron-grey hair cropped short; a grey stubble beard",
+  "body": "musclegut",
+  "bodyText": "stocky build of big muscles with a big round belly, a barrel chest, a thick neck and heavy forearms, fair, weathered skin",
+  "mark": "eye: a plain dark hide patch over the right eye",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "bronze scale shirt",
+  "clothes": "a heavy shirt of brown-bronze scales with elbow-length sleeves, sagging over his chest and round belly to the hips, a few scales missing at one shoulder, a wide dark hide belly belt, a faded-teal wool tunic showing below it to the knee with a ragged hem, ash-white cloth shin wraps, heavy strapped sandals",
+  "palette": [
+   [
+    "brown bronze",
+    "#7d6238"
+   ],
+   [
+    "faded teal",
+    "#4d8482"
+   ],
+   [
+    "ash white",
+    "#cfcac0"
+   ]
+  ],
+  "kit": "a hand-carried bronze bolt-thrower with twisted-cord springs and a wooden slider, and a case of stubby iron bolts",
+  "variant": "bronze bolt-thrower",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "An artilleryman on a frontier fortress wall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "An iron fetter round each ankle is joined to the other by a short chain, and a hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a hand-carried bronze bolt-thrower",
+  "keepsake": "",
+  "work": "Marksman: punches heavy bolts through thick oak boards while newer shooters watch"
+ }
+]

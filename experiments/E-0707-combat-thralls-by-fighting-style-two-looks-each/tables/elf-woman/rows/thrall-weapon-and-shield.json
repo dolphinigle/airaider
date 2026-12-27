@@ -9,14 +9,14 @@
   "twist": "A warm, unhurried elf ship guard who fights with cutlass and buckler and gently teases every opponent.",
   "personality": "warm, unhurried, teasing, confident",
   "expression": "a soft, knowing smile under relaxed eyelids",
-  "face": "a mature, lovely adult elf face with sun-bronzed skin, pointed ears, high rounded cheekbones, a straight nose with a soft tip and full coral-brown lips; deep teal hair in one thick, loose side braid to the waist, with wavy strands at the temples; warm amber eyes with heavy lashes under softly arched dark teal brows",
+  "face": "a mature, lovely adult elf face with sun-bronzed skin, pointed ears, high rounded cheekbones, a straight soft-tipped nose and full coral-brown lips; deep teal hair in one thick, loose side braid to the waist; warm amber eyes with heavy lashes under arched dark teal brows",
   "body": "voluptuous",
   "bodyText": "tall and voluptuous, a very full bust, wide hips and soft strong thighs, firm rounded arms, smooth sun-bronzed skin on the shoulders, arms and legs",
   "mark": "",
   "heightCm": 177,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a frayed wrap dress of thick weathered sailcloth, sleeveless with ragged armholes, its deep crossed neckline showing cleavage and edged with a faded sea-teal band, one large sea-teal patch at the hip and broad dull-coral mending stitches along the seams, held at the waist by a thick rope belt, the uneven skirt falling well below the knee and slit up one side to mid-thigh; bare arms and flat, worn rope sandals",
+  "clothes": "a frayed, sleeveless wrap dress of thick weathered sailcloth, its deep crossed neckline showing cleavage and edged in faded sea-teal, with a large sea-teal hip patch and broad dull-coral mending stitches, held by a thick rope belt, the uneven skirt falling well below the knee and slit up one side to mid-thigh; flat rope sandals; arms bare",
   "palette": [
    [
     "weathered sailcloth",
@@ -31,7 +31,7 @@
     "#b8695a"
    ]
   ],
-  "kit": "a broad, slightly curved ship's cutlass with a plain dark iron cup guard, and a small domed steel buckler with a dented rim",
+  "kit": "a broad, slightly curved cutlass with a dark iron cup guard, and a small, dented domed steel buckler",
   "variant": "cutlass and buckler",
   "disposition": "Unruffled",
   "before": "A deck guard on an elven merchant ship",
@@ -42,5 +42,49 @@
   "jobPiece": "a ship's cutlass and buckler",
   "keepsake": "a small coral bead earring",
   "work": "Gladiator: wins slow, playful cutlass duels in the Colosseum and helps beaten opponents up"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Elf castle-knight thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly elf castle knight who scolds everyone and still steps in front of weaker captives.",
+  "personality": "prickly, proud, protective, stubborn",
+  "expression": "an angry glare with flushed cheeks",
+  "face": "a sharp, pretty adult elf face with fair skin, flushed cheeks, pointed ears, defined cheekbones, a short straight nose, slim firm jaw and small, tight mouth; strawberry-blonde hair in two high, curled tails to the shoulder blades and a parted fringe; sharp turquoise eyes under slanted dark-gold brows",
+  "body": "slender",
+  "bodyText": "slim and long-legged, a narrow waist, firm shoulders and light fighting muscle, fair skin on the forearms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "battered mail with torn surcoat",
+  "clothes": "a battered dull-steel mail tunic to mid-thigh with elbow-length sleeves, under a sleeveless faded-coral surcoat with an off-white border, torn to ragged strips above the knee; a round dull-steel plate on each shoulder; a grey hide sword belt tight at the waist; thick off-white wool hose; low, flat grey hide shoes; forearms and hands bare",
+  "palette": [
+   [
+    "dull steel",
+    "#7d8288"
+   ],
+   [
+    "faded coral",
+    "#b86f62"
+   ],
+   [
+    "off-white",
+    "#cfc8ba"
+   ]
+  ],
+  "kit": "a tall oval shield, half off-white, half faded coral, with a dented steel rim, and a one-handed steel war pick",
+  "variant": "war pick, oval shield",
+  "disposition": "Defiant",
+  "before": "A household knight who defended a fallen castle",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad iron collar around her neck with one dark iron chain running from it to an iron cuff on her left wrist and another to an iron cuff on her right wrist, and iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "a war pick and tall oval shield",
+  "keepsake": "",
+  "work": "Gladiator: shields weaker teammates from charging fighters in the Colosseum's group battles"
  }
 ]

@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Indian palm-wine seller thrall",
+  "archetypeFamily": "lusty",
+  "twist": "Flushed and frank, an Indian palm-wine seller who flirts with handsome rivals while her tipsy fairies giggle.",
+  "personality": "bold, frank, merry, warm",
+  "expression": "flushed cheeks, a slow open smile and a bold, warm look",
+  "face": "an Indian face, warm brown skin flushed pink across the cheeks, large heavy-lidded dark honey eyes, thick soft brows, a rounded nose with a small brass stud, full parted lips, tousled black-brown curls falling to her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, smooth brown arms and calves, a warm flush on her chest",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose sleeveless dress of wine-splashed washed-rose cotton, closed down the front with wooden buttons, undone low at the neck to show deep cleavage and open again from mid-thigh to the calf-length hem, belted with rough rope, one big faded-ochre patch at the hip, ragged armholes, bare feet",
+  "palette": [
+   [
+    "washed rose",
+    "#c47b7d"
+   ],
+   [
+    "faded ochre",
+    "#c29a55"
+   ],
+   [
+    "wine stain",
+    "#7b3f4e"
+   ]
+  ],
+  "kit": "a round palm-wine gourd with a cord handle, circled by small glowing blossom fairies",
+  "variant": "wine gourd and blossom fairies",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A palm-wine seller at a roadside grove",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "a hinged dark iron collar closed round her neck, its front smooth and plain all the way round",
+  "jobPiece": "a round palm-wine gourd",
+  "keepsake": "",
+  "work": "Priest: pours palm wine for the shrine's fairies and wins their favour for visitors"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Island king's-sister thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "Captivity has not bent this dignified Beach king's sister, whose orchid fairies still bow before her.",
+  "personality": "dignified, proud, gracious, composed",
+  "expression": "a lifted chin and a calm, regal gaze",
+  "face": "a Polynesian islander face, golden-tanned skin, high broad cheekbones, a straight nose with a broad tip, long hazel-gold eyes under level black brows, a firm full mouth, rich black rippling hair to the hips, held back on one side by a carved comb",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth golden-tanned shoulders and arms, a long straight neck",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder court gown with a slit",
+  "clothes": "a faded orchid-purple court wrap gown of heavy silk, its firm lined bodice cut straight across the bust to leave both shoulders bare, a long skirt with one slit to mid-thigh, pale-shell edging, a short yellow feather collar with feathers missing, a frayed hem, bare feet",
+  "palette": [
+   [
+    "faded orchid",
+    "#9a6fa6"
+   ],
+   [
+    "feather yellow",
+    "#d9b65a"
+   ],
+   [
+    "pale shell",
+    "#e0d2c2"
+   ]
+  ],
+  "kit": "a slim royal wand tipped with yellow feathers, small orchid-winged fairies glowing around her",
+  "variant": "feathered wand and orchid fairies",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "A king's sister who ruled three small islands",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "rough rope bound round each wrist with a short slack length between them, and a thin hammered iron collar high on her neck, its front smooth and plain all the way round",
+  "jobPiece": "a feathered royal wand",
+  "keepsake": "a carved tortoiseshell comb",
+  "work": "Priest: receives the offerings with royal courtesy while her fairies carry them to the altar"
+ }
+]

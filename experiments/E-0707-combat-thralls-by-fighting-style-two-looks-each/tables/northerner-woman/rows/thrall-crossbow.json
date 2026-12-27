@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Nordic bridge-keeper thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Nordic bridge keeper who resents her captors, the cold porridge and the cheering crowd.",
+  "personality": "grumpy, stubborn, blunt, dutiful",
+  "expression": "a deep frown, lips pressed to one side, a hard sidelong look",
+  "face": "a Nordic face, handsome and mature, with ruddy fair skin, full cheeks, a broad straight nose, a strong rounded chin and firm rose lips; ash blond hair in a thick messy bun with loose strands; frowning blue-grey eyes under heavy blond brows",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a full bust, a round belly, broad hips and thighs, thick strong forearms, ruddy fair skin on the neck and hands",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long buttoned greatcoat",
+  "clothes": "a bulky calf-length wool greatcoat in faded bottle green, buttoned shut from collarbone to knee with iron-grey buttons, one of them missing, a wide dull-mustard collar lying flat over the shoulders, a mustard patch on one elbow, a broad iron-grey cloth belt, thick grey wool stockings and scuffed heavy grey boots",
+  "palette": [
+   [
+    "faded bottle green",
+    "#40594A"
+   ],
+   [
+    "dull mustard",
+    "#B3913F"
+   ],
+   [
+    "iron grey",
+    "#5C5F63"
+   ]
+  ],
+  "kit": "a squat, heavy wall crossbow with a wooden cranking wheel on its side, and a pouch of thick bolts",
+  "variant": "wheel-cranked wall crossbow",
+  "work": "Marksman: cranks her heavy crossbow and splits thick oak shields at long range",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Resentful",
+  "before": "A bridge keeper who collected tolls for years",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged collar of rough dark iron closes round her neck, two chains run down from it over the front of her coat to an iron cuff on each wrist, and an iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "her squat wall crossbow",
+  "keepsake": "an old iron toll-gate key on her belt"
+ }
+]

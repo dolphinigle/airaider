@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-1",
+  "name": "Dragonkin crocodile enforcer thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "Freedom or chains, it is all one job to a cold crocodile enforcer with a crushing tail.",
+  "personality": "cold, detached, practical, ruthless",
+  "expression": "a flat, unmoved stare with the mouth closed",
+  "face": "a true crocodile head: a long, broad, heavy snout crossed by one long pale scar, dark olive scales, a pale yellow lower jaw and throat, firm scaly lips that cover his teeth when his mouth is closed, bony brow ridges, flat yellow eyes; no horns, no ears, no hair",
+  "body": "bara",
+  "bodyText": "a massive bara build, a thick neck, a broad pale yellow scaled chest and hard sculpted abs, dark olive scales elsewhere, a huge, heavy ridged crocodile tail",
+  "mark": "face scar: one long pale slash across the snout",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged worn-black fur pelt wrapped low and close round the hips, knotted at the left side and split there high up the thigh, its raw edges bound with rope-tan cord, a frayed dusty-red cloth band wound round the base of his tail, chest, abs and legs bare, bare clawed feet",
+  "palette": [
+   [
+    "worn black",
+    "#302e2d"
+   ],
+   [
+    "dusty red",
+    "#8c4a42"
+   ],
+   [
+    "rope tan",
+    "#b39a6e"
+   ]
+  ],
+  "kit": "no weapon, only his own huge ridged crocodile tail, heavy enough to break shields",
+  "variant": "sweeping crocodile tail",
+  "disposition": "Resigned",
+  "before": "An enforcer hired by rival river smugglers",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick riveted iron collar is locked round his neck, two dark chains run from it down over his bare chest to an iron cuff on each wrist, and a short chain joins the iron cuffs on his ankles.",
+  "jobPiece": "his own ridged tail",
+  "keepsake": "",
+  "work": "Gladiator: sweeps whole rows of fighters off their feet with one swing of his tail",
+  "lowerGarment": "a ragged worn-black fur pelt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-2",
+  "name": "Dragonkin winged-courier thrall",
+  "archetypeFamily": "genki",
+  "twist": "Nothing keeps this bright, tireless dragonkin courier down for long, and he greets the whole arena with a grin.",
+  "personality": "bright, tireless, friendly, hopeful",
+  "expression": "a wide, open grin with sparkling eyes",
+  "face": "a lively, handsome adult dragon face with glossy sky-blue scales and a white muzzle and throat, a straight, slim snout, a firm jaw, sparkling yellow eyes; light ivory horns swept back; smooth sides to his head, no ears; no head hair, low white spines over his crown",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build, strong shoulders, a white scaled chest and defined abs, glossy sky-blue scales elsewhere, wide spread blue wings, a sky-blue tail tipped with a fan of fins",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, cropped courier's jacket",
+  "clothes": "a cropped faded-red wool courier's bolero ending at the ribs, open over the bare scaled chest and abs, its short sleeves edged in rubbed dull-mustard braid and one elbow split, snug off-white linen knee breeches with a mustard waistband and a patched seat, bare calves and clawed feet",
+  "palette": [
+   [
+    "faded red",
+    "#b5534a"
+   ],
+   [
+    "off-white",
+    "#e0d8c6"
+   ],
+   [
+    "dull mustard",
+    "#b6963f"
+   ]
+  ],
+  "kit": "no weapon, only his own broad blue wings and strong clawed feet",
+  "variant": "wing buffets and kicks",
+  "disposition": "Cheerful survivor",
+  "before": "A winged courier who carried letters between mountain towns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord with one small blank wooden tag is tied round his left ankle.",
+  "jobPiece": "his own wings",
+  "keepsake": "a small brass wing badge pinned to the bolero",
+  "work": "Gladiator: dives feet first from above and blows opponents backward with his wings"
+ }
+]

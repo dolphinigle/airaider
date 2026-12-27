@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Elf mountain-courier thrall",
+  "archetypeFamily": "genki",
+  "twist": "A tireless elf mountain courier who loves hard training and bounces up smiling after a fall.",
+  "personality": "energetic, cheerful, hardy, eager",
+  "expression": "a wide, bright grin with eager eyes",
+  "face": "light tan skin with freckles across the nose and cheeks, pointed ears; short spiky lime-green hair swept upward; wide amber eyes under lively dark-green brows; a lean adult face with a pointed chin, a short straight nose and a clean-shaven jaw",
+  "body": "lean",
+  "bodyText": "lean runner's build with a tight defined stomach, wiry arms and strong springy thighs and calves, freckled light tan skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "short saffron-orange linen running shorts, ragged at the upper thigh and patched with undyed linen on one hip, held by a flat linen waistband; dull sky-blue cloth wraps wound from the ankles to just below the knees, their ends frayed; bare chest, stomach, thighs and feet",
+  "palette": [
+   [
+    "saffron orange",
+    "#d38a35"
+   ],
+   [
+    "dull sky blue",
+    "#86a9bf"
+   ],
+   [
+    "linen",
+    "#d9ccb0"
+   ]
+  ],
+  "kit": "bare feet and shins wrapped in dull sky-blue cloth for high flying kicks",
+  "variant": "flying kicks",
+  "disposition": "Masochistic",
+  "before": "A courier who ran letters over mountain passes",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron fetter closes round each ankle over the cloth wraps, the two joined by a long loose chain, and a thin rawhide cord collar is knotted round his neck.",
+  "jobPiece": "cloth-wrapped shins",
+  "keepsake": "",
+  "work": "Gladiator: leaps over bigger opponents and kicks from above until the crowd cheers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Elf debt-enforcer thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cold-smiling elf debt enforcer who takes his time in the ring because he enjoys the fear.",
+  "personality": "cruel, patient, confident, controlled",
+  "expression": "a thin, cold smile under a steady stare",
+  "face": "ash-grey dusky skin, pointed ears; wine-red hair slicked back tight from the brow, shaved close at the sides; narrow silver eyes under sharply angled dark-red brows; a hard handsome adult face with a cleft chin, a hawkish high-bridged nose and thin lips",
+  "body": "hunk",
+  "bodyText": "powerful hunk build with a deep chest, hard abs, heavy rounded shoulders and thick corded forearms, ash-grey dusky skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a scuffed black-cherry hide suit, closed and laced close down the front from high collar to waist and along both legs to the ankle, following every muscle; the sleeves cut off raw at the shoulders, ash-grey laces, small dull-brass buckles at the hips; bare upper arms, cracked black-cherry boots",
+  "palette": [
+   [
+    "black cherry",
+    "#4a1c2b"
+   ],
+   [
+    "ash",
+    "#8e8a88"
+   ],
+   [
+    "dull brass",
+    "#97804a"
+   ]
+  ],
+  "kit": "a pair of close black-cherry hide gloves with ash-grey stitching for joint locks and choke holds",
+  "variant": "joint locks",
+  "disposition": "Menacing",
+  "before": "An enforcer for a ruthless moneylender",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, flat iron collar sits heavy round his neck, and from it two rough dark chains run down over his chest, one to a thick iron manacle on each wrist.",
+  "jobPiece": "hide grappling gloves",
+  "keepsake": "",
+  "work": "Gladiator: locks an opponent's arm and slowly tightens the hold until he yields"
+ }
+]

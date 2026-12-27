@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Nordic sheep-breeder thrall",
+  "archetypeFamily": "rival",
+  "twist": "A proud Nordic sheep breeder who hates losing and enters every bout beside her great ram.",
+  "personality": "proud, competitive, stubborn, hardworking",
+  "expression": "a challenging stare with a raised chin and tight lips",
+  "face": "a Nordic face, adult and spirited, with fair skin freckled all over, wide cheekbones, a short straight nose, a stubborn chin and firm rosy lips; rust-red hair in jaw-length waves pushed back by a cream cloth band; sharp green eyes under angled red brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, sturdy forearms, fair skin freckled over the shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless heather-green homespun dress, snug from shoulder to hip, with a plain square neckline and both sides laced with fleece-cream wool cord, one side patched in undyed cloth, its hem frayed just above the knee; cream wool strips wrapped round her calves and simple hide shoes; her arms and knees are bare",
+  "palette": [
+   [
+    "heather green",
+    "#76845A"
+   ],
+   [
+    "faded raspberry",
+    "#A8506A"
+   ],
+   [
+    "fleece cream",
+    "#E5DABF"
+   ]
+  ],
+  "kit": "a big, grown cream-fleeced ram with great curling horns, standing at her side",
+  "variant": "great horned ram",
+  "work": "Priest: leads her ram around the altar to drive out bad luck",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "disposition": "Resentful",
+  "before": "A champion sheep breeder at the island livestock fairs",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a great horned ram",
+  "keepsake": "a faded raspberry prize ribbon pinned to her dress"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Nordic kennel-mistress thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A stern Nordic kennel mistress who glowers at every guard and is gentle with frightened captives.",
+  "personality": "stern, intimidating, protective, gentle",
+  "expression": "a dark, piercing glower with a set jaw",
+  "face": "a Nordic face, mature and imposing, with fair, lightly wind-tanned skin, strong high cheekbones, a high-bridged nose, a firm jaw and full unsmiling lips; dusky-brown hair, short and thick, swept straight back; piercing pale-grey eyes under heavy dark brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, broad shoulders, wide hips and strong soft thighs, solid upper arms, fair skin lightly wind-tanned on the arms and chest",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless soot-brown sackcloth coat-dress with wide pale-fawn lapels, crossed firmly over a plunging neckline and belted tight with a broad strip of hunter-green cloth, one shoulder seam mended with thick thread, its ragged hem split to mid-thigh; hunter-green cloth wraps round her shins and worn flat hide shoes; her arms are bare",
+  "palette": [
+   [
+    "soot brown",
+    "#4B3F38"
+   ],
+   [
+    "hunter green",
+    "#3C523F"
+   ],
+   [
+    "pale fawn",
+    "#D6C3A1"
+   ]
+  ],
+  "kit": "a massive, grown, short-haired brindle mastiff with a heavy dark muzzle, at her side",
+  "variant": "brindle mastiff",
+  "work": "Priest: blesses the hounds and sick animals that people bring to the shrine",
+  "heritage": "nordic",
+  "skin": "fair, lightly wind-tanned",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A kennel mistress on a great hunting estate",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single rawhide cord tied snugly round her bare left upper arm.",
+  "jobPiece": "a brindle mastiff",
+  "keepsake": "a small brass dog whistle on a cord around her neck"
+ }
+]

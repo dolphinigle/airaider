@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-1",
+  "name": "Catkin steppe-raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "Fierce and unbroken, a catkin steppe raider hurls his clubs at rivals, gates and anyone giving orders.",
+  "personality": "fierce, proud, violent, untamed",
+  "expression": "a savage snarl with bared fangs and burning eyes",
+  "face": "a fierce, handsome adult lion's face, dark ochre fur, a tan muzzle and chin, a dark brown nose, long white fangs, fierce golden eyes, a wild red-brown mane with thick knotted locks, rounded ears clear of the mane",
+  "body": "bara",
+  "bodyText": "bara furry build, enormous chest and arms, sculpted abs, dark ochre fur, a tan furry chest, broad woad-blue war stripes across chest and arms, a tufted tail",
+  "mark": "tattoo: broad woad-blue war stripes across chest and arms",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "knotted net-cord harness over a bare torso",
+  "clothes": "a harness of thick faded woad-blue net cord, knotted in wide diamonds over both shoulders and the upper chest, several cords snapped, his abs and arms bare; brick-red wool trousers close over the hips and loose below to a frayed mid-calf hem, a flat umber hide waistband with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "brick red",
+    "#934736"
+   ],
+   [
+    "dark umber",
+    "#594436"
+   ],
+   [
+    "faded woad",
+    "#4d6c96"
+   ]
+  ],
+  "kit": "a pair of heavy wooden throwing clubs with thick knobbed heads and woad-blue cord grips",
+  "variant": "spinning throwing clubs",
+  "disposition": "Violent",
+  "before": "A steppe raider who burned border forts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One thick iron chain runs over his left shoulder, taut across his chest and under his right arm, with a spiked iron collar round his neck and iron fetters joined by a chain on his ankles.",
+  "jobPiece": "two heavy throwing clubs",
+  "keepsake": "",
+  "lowerGarment": "brick-red wool trousers close over the hips and loose below to a frayed mid-calf hem",
+  "work": "Marksman: smashes rows of clay giants with spinning clubs, roaring at every hit"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-2",
+  "name": "Catkin inquisitor thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "Cruel and soft-spoken, this catkin inquisitor studies his opponents' fear and smiles before he throws.",
+  "personality": "cruel, soft-spoken, observant, patient",
+  "expression": "a thin, gentle smile under cold, half-lowered eyes",
+  "face": "an elegant, handsome adult black panther's face, sleek jet fur, a dark grey muzzle, a long straight nose, fine black whiskers, pale red eyes with narrow pupils, rounded ears, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, defined chest and abs, a narrow waist, long strong legs, sleek jet fur, a dark grey furry throat, a long smooth black tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "skin-close buttoned cassock",
+  "clothes": "a yellowed-white inquisitor's cassock cut skin-close over his chest, abs and thighs, a single row of small faded-black buttons from the high collar to the knee, two of them missing, narrow sleeves with frayed dried-rose red cuffs, its hem threadbare, close faded-black hose, worn flat black shoes",
+  "palette": [
+   [
+    "yellowed white",
+    "#d6ccb2"
+   ],
+   [
+    "faded black",
+    "#37343a"
+   ],
+   [
+    "dried-rose red",
+    "#8d4450"
+   ]
+  ],
+  "kit": "a set of long barbed black steel throwing darts in a narrow roll of dried-rose red cloth",
+  "variant": "barbed steel darts",
+  "disposition": "Menacing",
+  "before": "An inquisitor who questioned a tyrant's prisoners",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Dark iron cuffs on both wrists are joined by a long chain, and a riveted iron collar sits over his high collar with a short broken chain hanging from its front.",
+  "jobPiece": "barbed black steel darts",
+  "keepsake": "",
+  "work": "Marksman: pins falling silk ribbons to a board, one slow dart at a time"
+ }
+]

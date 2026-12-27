@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Wolfkin trick-rider thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling wolfkin trick rider who treats the arena as her show ring and adores applause.",
+  "personality": "dramatic, proud, dazzling, warm-hearted",
+  "expression": "a brilliant stage smile, shining eyes, brows lifted high",
+  "face": "a glamorous adult face with warm brown skin, a heart-shaped outline, high round cheekbones, a straight nose and a wide, full mouth; golden-blond hair in a high, hip-long tail with a curled fringe; golden wolf ears; sky-blue eyes with sweeping dark lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a firm waist, wide hips and powerful rider's thighs; warm brown skin; a long, silky golden wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick horse blanket in broad turquoise and sunset-red stripes, faded at the folds, wrapped snugly as a sleeveless dress with a straight neckline and one wide shoulder strap; a red cloth sash tight at the waist; a ragged cream fringe hem at mid-thigh over short cream breeches; bare arms, cream shin wraps, flat brown shoes",
+  "palette": [
+   [
+    "turquoise",
+    "#3f9fa3"
+   ],
+   [
+    "sunset red",
+    "#c2503c"
+   ],
+   [
+    "cream",
+    "#eee0c2"
+   ]
+  ],
+  "kit": "a long lasso of tightly braided pale rope with a wide running loop and a red-wrapped grip end",
+  "variant": "long braided lasso",
+  "disposition": "Dramatic",
+  "before": "A trick rider at the royal horse fairs",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad cuff of hammered dark iron is locked round each wrist, the two cuffs not joined and with no chain.",
+  "jobPiece": "a long braided lasso",
+  "keepsake": "a red silk rosette from her horse's bridle, pinned at her shoulder strap",
+  "work": "Marksman: ropes moving targets at full gallop and bows for the applause"
+ }
+]

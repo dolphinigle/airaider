@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-1",
+  "name": "Roman fire-captain thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Roman fire-watch captain who checks that everyone has eaten, slept and come back safely.",
+  "personality": "fatherly, dependable, warm, steady",
+  "expression": "a warm, reassuring half-smile, eyes attentive",
+  "face": "a Roman face, fair, warm-toned skin, short salt-and-pepper curls, a thick dark grey moustache over grey stubble, a strong arched nose, a broad jaw, laugh lines, full dark brows, kind brown-green hazel eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a deep chest, thick forearms and sturdy legs, fair, warm-toned skin on the bare arms",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "copper breastplate with rounded belly plate, Roman fire-watch armour",
+  "clothes": "a soot-stained copper breastplate with a rounded belly plate riveted below it, buckled shut at both sides, one large domed copper guard on the left shoulder, a faded-orange wool tunic with short sleeves and a singed hem at mid-thigh, a wide smoke-black hide belt, copper shin guards, heavy smoke-black hide sandals",
+  "palette": [
+   [
+    "sooty copper",
+    "#a5613c"
+   ],
+   [
+    "faded orange",
+    "#cc8450"
+   ],
+   [
+    "smoke black",
+    "#33302e"
+   ]
+  ],
+  "kit": "a head-high fire pike with a straight iron point, a strong curved side hook and a scorched shaft",
+  "variant": "hooked fire pike",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A fire-watch captain in a crowded city",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a hooked fire pike",
+  "keepsake": "",
+  "work": "Gladiator: hooks shields out of opponents' hands and pulls them off balance"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "European haymaker thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "He never wanted a battle, this soft-hearted European haymaker, yet he always steps forward for frightened captives.",
+  "personality": "soft-hearted, modest, worried, brave",
+  "expression": "a worried, earnest look, lips slightly parted",
+  "face": "a handsome adult European face, fair skin tanned light gold across the nose, tousled wheat-brown hair falling over the ears, clean-shaven, a wide jaw, a rounded straight nose, soft thick brows slanting upward, worried green eyes",
+  "body": "bara",
+  "bodyText": "tall and hugely muscled from farm work, broad chest, sculpted abs, great arms bare below the shoulder and strong calves, fair skin lightly golden at the forearms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close hay-yellow homespun jerkin with short frayed cap sleeves, its whole front one wide dull-green panel laced down both edges with thick twine-tan cord, square at the neck and pointed at the waist, narrow dull-green trousers with a hay-yellow knee patch, flat woven straw shoes tied with twine",
+  "palette": [
+   [
+    "hay yellow",
+    "#c9b26a"
+   ],
+   [
+    "dull green",
+    "#66704a"
+   ],
+   [
+    "twine tan",
+    "#a98f6a"
+   ]
+  ],
+  "kit": "a head-high war fork with two long, straight iron prongs on a pale, smooth ash shaft",
+  "variant": "two-pronged war fork",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A haymaker called up by the village levy",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A single thick twisted rope collar sits round the base of his neck, knotted at the back, with no lead.",
+  "jobPiece": "a two-pronged war fork",
+  "keepsake": "",
+  "work": "Gladiator: holds charging beasts away from weaker fighters with his long fork"
+ }
+]

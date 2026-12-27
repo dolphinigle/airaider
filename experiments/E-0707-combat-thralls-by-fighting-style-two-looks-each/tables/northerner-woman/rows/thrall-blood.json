@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Nordic false-healer thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A grave Nordic healer who once sold false cures and now truly protects her fellow fighters.",
+  "personality": "grave, humble, honest, protective",
+  "expression": "a quiet, sorrowful gaze, lips gently closed",
+  "face": "a Nordic face, a woman in her thirties with pale skin, broad high cheekbones, a strong straight nose, a softly rounded chin and full, serious lips; sombre grey eyes with pale copper lashes; long, straight faded-copper hair tied loosely at the nape",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong soft thighs; pale skin on her hands and bare ankles",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long pale-grey sackcloth tabard with frayed edges, sewn at the sides over a dull oxblood linen underdress with a high neck and narrow wrist-length sleeves, one dried-sage patch at the hip, a dried-sage cloth belt tied at the waist, and simple grey foot wraps; only her face, hands and ankles show",
+  "palette": [
+   [
+    "dull oxblood",
+    "#6F3D3A"
+   ],
+   [
+    "pale grey",
+    "#B8B5AE"
+   ],
+   [
+    "dried sage",
+    "#8A8F76"
+   ]
+  ],
+  "kit": "a soft drifting mist of glowing crimson light, rising off her open palm",
+  "variant": "crimson light mist",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Resigned",
+  "before": "A travelling healer who sold false cures",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin loop of rough rope tied loosely round her right wrist, over the end of the sleeve.",
+  "jobPiece": "glowing crimson mist",
+  "keepsake": "small empty glass medicine bottle on a cord round her neck",
+  "work": "Mage: warms healing potions slowly in a cloud of crimson mist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Slavic lady-in-waiting thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A gracious Slavic lady-in-waiting who remembers every secret and keeps her own plans behind a smile.",
+  "personality": "gracious, observant, patient, calculating",
+  "expression": "a polite, knowing smile, eyes slightly narrowed",
+  "face": "a Slavic face, a poised grown woman's, with smooth fair skin, high rounded cheekbones, a slim, slightly tilted nose and a neat, full mouth; narrow brown-gold eyes under fine arched brows; dark honey hair parted in the centre, rolled into a low chignon",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips; smooth fair skin on her face and slender hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "court attendant's waistcoat and trousers",
+  "clothes": "a faded grey-lilac wool attendant's waistcoat, cut close to the bust and waist with a pointed front hem and hidden hooks, over a yellowed pearl-white blouse with a high pleated neck and slim sleeves worn thin at the elbows; slim, high-waisted black-red trousers rubbed shiny at the knees, worn black-red heeled shoes",
+  "palette": [
+   [
+    "grey lilac",
+    "#9A8FA3"
+   ],
+   [
+    "black red",
+    "#4F1F29"
+   ],
+   [
+    "pearl",
+    "#DDD8D2"
+   ]
+  ],
+  "kit": "a ring of slim daggers made of crimson light, floating above her open palm",
+  "variant": "crimson light daggers",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A lady-in-waiting at a quarrelling royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim dark iron cuff on each wrist, the two joined by a short iron chain, and a thin hammered iron ring collar closed round the high neck of her blouse, its front smooth and plain all the way round.",
+  "jobPiece": "ring of crimson light daggers",
+  "keepsake": "",
+  "work": "Mage: seals finished spell scrolls with fine points of crimson light"
+ }
+]

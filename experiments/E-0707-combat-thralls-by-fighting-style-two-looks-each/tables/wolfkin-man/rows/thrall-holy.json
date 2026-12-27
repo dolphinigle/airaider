@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Wolfkin spring-healer thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender, soft-hearted wolfkin healer who shines a warm light over every fighter who falls.",
+  "personality": "tender, trusting, caring, devoted",
+  "expression": "a soft, open smile with shining eyes",
+  "face": "a gentle, handsome adult wolf's face with white fur, cream cheeks and a sturdy white muzzle, a pink-brown nose, large warm hazel eyes under soft pale brows; fluffy honey-blond curls growing out of his crown fur and tumbling between his upright ears",
+  "body": "bear",
+  "bodyText": "stocky bear furry build, a broad soft chest, a thick padded belly over solid muscle, big gentle arms, white fur, a fluffy white tail",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-peach homespun tunic to mid-thigh with short frayed sleeves and a round neck, wrapped snug round his belly and waist with a broad band of cream cloth so that his thick build shows, one pale-gold patch at the hem, close cream linen leggings to the calf, his furry forearms and paws bare",
+  "palette": [
+   [
+    "washed peach",
+    "#DDAA88"
+   ],
+   [
+    "cream",
+    "#EADFC8"
+   ],
+   [
+    "pale gold",
+    "#CDB063"
+   ]
+  ],
+  "kit": "a round clear glass sun-globe, the size of a melon, filled with warm golden healing light",
+  "variant": "glass sun-globe",
+  "disposition": "Devoted",
+  "before": "A healer's helper at a pilgrims' spring",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "glowing glass sun-globe",
+  "keepsake": "",
+  "work": "Priest: blesses sick and tired visitors with the warm light of his sun-globe",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Wolfkin sun-temple knight thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired wolfkin temple knight who has stopped hoping, though his sun disc still shines.",
+  "personality": "weary, cynical, honest, quietly dutiful",
+  "expression": "a tired, level stare with a faint bitter smile",
+  "face": "a hard, handsome adult wolf's face with ash-grey fur and a near-white muzzle, heavy-lidded copper-brown eyes with shadows beneath, a strong jaw, straight dark brows; unkempt straw-blond hair growing out of his crown fur and hanging to the jaw behind his ears",
+  "body": "bara",
+  "bodyText": "towering bara furry build, massive shoulders, deep pecs over sculpted abs, thick arms and thighs, ash-grey fur with a near-white chest, a heavy grey tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "sunburst breastplate, half-plate",
+  "clothes": "a closed iron breastplate shaped to his big chest and embossed with a large sunburst, its gilding worn away to dull iron at the edges, matching dented thigh plates strapped over quilted yellowed-white breeches, a sleeveless yellowed-white padded jacket showing at the neck and shoulders, scuffed iron greaves, his furry arms bare",
+  "palette": [
+   [
+    "worn gilt",
+    "#B59A55"
+   ],
+   [
+    "dull iron",
+    "#6F7072"
+   ],
+   [
+    "yellowed white",
+    "#DDD5BE"
+   ]
+  ],
+  "kit": "a cracked gilded sun disc, broad as a plate, glowing with steady golden light and hanging at the hip",
+  "variant": "cracked sun disc",
+  "disposition": "Resigned",
+  "before": "A temple knight whose sun temple was closed",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Both forearms are pushed through two round holes, side by side, in one short, thick, scarred wooden plank that sits across his wrists like heavy handcuffs, his open hands holding nothing, and a flat dark iron collar with a short broken chain circles his neck.",
+  "jobPiece": "cracked glowing sun disc hanging at the hip",
+  "keepsake": "",
+  "work": "Priest: lights the altar candles each morning from his cracked sun disc",
+  "mark": ""
+ }
+]

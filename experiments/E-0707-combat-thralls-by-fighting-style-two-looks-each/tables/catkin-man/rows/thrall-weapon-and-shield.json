@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Catkin shield-maker thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "An honest, hard-working catkin shield maker who takes pride in sound wood and mends his friends' gear.",
+  "personality": "honest, hard-working, helpful, proud of his craft",
+  "expression": "a warm, closed-mouth smile with attentive eyes",
+  "face": "a handsome adult orange tiger's face, bright orange fur with bold black stripes, a white muzzle and chin, a pink-brown nose, rounded ears, thick dark brow stripes, warm brown eyes; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "big musclegut furry build, thick arms, heavy shoulders and a big round belly, bright orange striped fur, a white furry chest, a thick ringed tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless linden-brown homespun tunic laced snug at both sides over his chest and round belly, its ragged washed-red hem ending at the hip, a faded glue stain on the front, dull-slate work trousers with large linden-brown knee patches and frayed ankles, a plain rope belt, bare arms and bare feet",
+  "palette": [
+   [
+    "linden brown",
+    "#a98b62"
+   ],
+   [
+    "washed red",
+    "#9c5546"
+   ],
+   [
+    "dull slate",
+    "#5d6670"
+   ]
+  ],
+  "kit": "a broad-bladed iron hand axe and a round linden-wood shield with a plain iron boss",
+  "variant": "hand axe and round shield",
+  "disposition": "Earnest worker",
+  "before": "A shield maker in a busy frontier town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough brown hide sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a hand axe and a round wooden shield",
+  "keepsake": "a brass shield rivet on a cord",
+  "work": "Gladiator: catches heavy blows on his own sturdy shield, then chops back steadily"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Catkin travelling-swordsman thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "Relaxed and sure of himself, a catkin swordsman takes the arena as easily as an evening stroll.",
+  "personality": "calm, confident, easy-going, observant",
+  "expression": "a slight, relaxed smirk with half-lidded eyes",
+  "face": "a handsome adult black panther's face, glossy black fur with faint brown rosettes, a black muzzle and nose, a long straight nose bridge, small rounded ears, a clean jaw, bright lime-green eyes; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk furry build, square shoulders, a defined furry chest, tight abs and a narrow waist, glossy black fur with faint brown rosettes, a long sleek tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, high-necked guardsman's tunic",
+  "clothes": "a faded-teal guardsman's tunic buttoned slantwise to a high stiff neck with tarnished pale-copper buttons, one wide diamond window cut out below the chest to bare his abs, long sleeves darned at one elbow, a hip-length hem split at the sides; slim worn-charcoal trousers tucked into scuffed charcoal knee boots",
+  "palette": [
+   [
+    "faded teal",
+    "#3f7f80"
+   ],
+   [
+    "worn charcoal",
+    "#45464c"
+   ],
+   [
+    "pale copper",
+    "#b98562"
+   ]
+  ],
+  "kit": "a curved steel scimitar with a plain copper guard and a small round steel buckler",
+  "variant": "scimitar and buckler",
+  "disposition": "Unruffled",
+  "before": "A travelling swordsman who escorted wealthy merchants",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a scimitar and a small buckler",
+  "keepsake": "",
+  "work": "Gladiator: turns aside each strike with his buckler and answers with one easy cut"
+ }
+]

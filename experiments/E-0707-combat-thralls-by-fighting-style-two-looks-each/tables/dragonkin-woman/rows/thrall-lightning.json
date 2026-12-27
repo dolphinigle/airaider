@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Dragonkin island-queen thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "Chains cannot make this dignified dragonkin island queen lower her eyes, and storms still answer her sceptre.",
+  "personality": "dignified, proud, commanding, gracious, unbending",
+  "expression": "a level, regal stare with a raised chin and firmly closed lips",
+  "face": "a broad adult face with deep golden-brown skin, wide high cheekbones, a strong broad-bridged nose, a full firm mouth and straight black brows; brilliant violet eyes with slit pupils; blue-black hair in a tall coiled braid, long lengths loose behind; long silver horns sweeping back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and strong thighs; deep golden-brown skin; a heavy storm-blue dragon tail covered in scales, sharp plates along its top",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "strapless royal gown with sheer cape sleeves and a split skirt",
+  "clothes": "a faded storm-blue silk royal gown with a firm, boned strapless bodice embroidered in tarnished-silver waves, half the stitching gone, sheer sea-foam cape sleeves hanging torn from bands on the upper arms, a long heavy skirt split at one side to mid-thigh, a salt-stained hem and flat tarnished-silver sandals; shoulders bare",
+  "palette": [
+   [
+    "faded storm blue",
+    "#3e5478"
+   ],
+   [
+    "sea-foam",
+    "#a7c0b5"
+   ],
+   [
+    "tarnished silver",
+    "#94989c"
+   ]
+  ],
+  "kit": "a forearm-long tarnished silver sceptre with bright blue-white lightning crackling at its pointed tip",
+  "variant": "silver storm sceptre",
+  "disposition": "Captured noble",
+  "before": "A queen of small storm-swept islands",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, hinged dark iron collar rings her neck, with one chain running down from it to a rough iron cuff on her left wrist and another chain to a matching cuff on her right wrist.",
+  "jobPiece": "a lightning-tipped silver sceptre",
+  "keepsake": "a tarnished silver signet ring",
+  "work": "Mage: calls lightning down through her sceptre to charge the tower's great crystals"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Dragonkin silver-thread spinner thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "This distant dragonkin thread spinner works in silence and lets nobody learn what she is thinking.",
+  "personality": "distant, silent, secretive, precise",
+  "expression": "a still, unreadable face with a far-off gaze",
+  "face": "a narrow, long adult face with ashen fair skin, faint hollows under high cheekbones, a thin straight nose and pale, closed lips; opaque grey-violet eyes with slit pupils; pale citron hair, straight to the knees, a long fringe; thin pale-grey horns angled straight back",
+  "body": "slender",
+  "bodyText": "tall, willowy, a narrow waist; ashen fair skin; a long rain-grey dragon tail covered in scales, heavy at the base, its tip glowing pale yellow",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose, straight rain-grey sackcloth gown falling in narrow, uneven pleats from a high folded neck to the ankles, long wide sleeves ending just above the wrists and lined in faded-citron cloth, a flat ink-violet cord tied low at the waist, coarse ink-violet patches at both elbows, a frayed hem, bare feet",
+  "palette": [
+   [
+    "rain grey",
+    "#7b8488"
+   ],
+   [
+    "faded citron",
+    "#b5ae66"
+   ],
+   [
+    "ink violet",
+    "#45405a"
+   ]
+  ],
+  "kit": "a slim silver hand spindle casting wide nets of fine, pale-yellow lightning thread",
+  "variant": "silver lightning spindle",
+  "disposition": "Cold",
+  "before": "A spinner of silver thread for temple robes",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A rough hide cuff tied with cord sits on her left wrist and a matching one on her right, with no chain between them.",
+  "jobPiece": "a silver spindle trailing lightning thread",
+  "keepsake": "",
+  "work": "Mage: spins lightning into glowing thread for the tower's protective wards"
+ }
+]

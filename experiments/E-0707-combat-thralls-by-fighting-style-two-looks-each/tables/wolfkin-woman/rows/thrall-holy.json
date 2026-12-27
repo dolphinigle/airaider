@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Wolfkin paladin's-squire thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "Asked what is right, this loyal wolfkin squire repeats her champion's words and follows them completely.",
+  "personality": "loyal, sincere, obedient, brave, unquestioning",
+  "expression": "a proud, earnest look with bright, certain eyes",
+  "face": "a clean-cut adult oval face with light golden skin, a straight nose, a firm chin, defined cheekbones and level apricot brows; bright blue eyes; apricot-blond hair in a neat, jaw-length knight's cut, parted at one side; upright apricot wolf ears with white inner fur",
+  "body": "slender",
+  "bodyText": "tall and lean with long legs, a narrow waist, firm shoulders and light muscle, light golden skin, a trim, well-brushed apricot wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "paladin's half-plate over a padded tunic",
+  "clothes": "a paladin's half-plate of tarnished silver steel with worn gold edging, a closed, fitted breastplate, dented round shoulder guards, forearm plates and knee plates, over a faded cobalt padded tunic to mid-thigh with a low round neckline, slim cobalt breeches and scuffed steel-capped grey boots; only her face, neck and hands show",
+  "palette": [
+   [
+    "tarnished silver",
+    "#a2a8ae"
+   ],
+   [
+    "faded cobalt",
+    "#3f5fa0"
+   ],
+   [
+    "warm gold",
+    "#c9a24e"
+   ]
+  ],
+  "kit": "a long, slender lance of solid golden-white light with a plain silver grip",
+  "variant": "lance of light",
+  "disposition": "Blind loyalty",
+  "before": "A squire to a celebrated paladin",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, flat iron collar sits round her bare neck above the breastplate, its front smooth and plain all the way round.",
+  "jobPiece": "a long lance of light",
+  "keepsake": "a scrap of her paladin's gold-edged white cloak, tied round one upper arm",
+  "work": "Priest: blesses kneeling fighters with her shining lance and her champion's words"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Wolfkin cathedral window-cleaner thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A jumpy, soft-hearted wolfkin who fears the crowd and stumbles, but always raises her light in time.",
+  "personality": "nervous, soft-hearted, clumsy, caring, braver than she thinks",
+  "expression": "a worried, uncertain smile with wide, alert eyes",
+  "face": "a grown woman's broad-cheeked face with light-brown skin, thick freckles over the nose and cheeks, a short straight nose, a soft wide mouth and raised, worried brows; wide hazel eyes; frizzy peach-orange hair in two loose braids; peach-orange wolf ears tilted back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, freckled light-brown shoulders and arms, a puffed-up peach-orange wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized robe sewn from old candle-ivory altar cloths, its wide neckline slipping toward one shoulder, large square patches in dusty sky blue, very wide sleeves open at the forearm with long trailing ends, a thick umber rope belt pulling it in at the waist, a ragged, uneven hem at the shins, bare feet",
+  "palette": [
+   [
+    "candle ivory",
+    "#e8d9b0"
+   ],
+   [
+    "dusty sky blue",
+    "#91aecb"
+   ],
+   [
+    "umber",
+    "#6a4f3a"
+   ]
+  ],
+  "kit": "two floating shields of clear blue, amber and rose light, shaped like arched cathedral window panes",
+  "variant": "coloured light shields",
+  "disposition": "Fearful",
+  "before": "A window cleaner at a great cathedral",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rope is tied round each bare ankle with a slack walking length between them, and a rough hide cuff sits on each wrist, the two cuffs not joined.",
+  "jobPiece": "floating shields of coloured light",
+  "keepsake": "",
+  "work": "Priest: raises panes of gentle coloured light over the sick while they pray"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Orc salt-lake herdsman thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle, enormous orc salt-lake herdsman who obeys kindly and treats his dragon like a brother.",
+  "personality": "gentle, obedient, patient, affectionate",
+  "expression": "a soft, closed-mouth smile and mild, trusting eyes",
+  "face": "a wide, gentle, handsome adult orc face with pale blue-green skin, full smooth cheeks, a clean-shaven round chin and a short broad nose; thick, blunt, low-set tusks; long soft white-blond hair in a loose low tail; pale brows over mild rose-brown eyes",
+  "body": "musclegut",
+  "bodyText": "enormous shoulders, heavy chest and thick arms with a big round belly, smooth pale blue-green skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "one-shouldered wrestling singlet",
+  "clothes": "a one-shouldered herdsman's wrestling singlet with a single wide strap over the left shoulder, scooped so low at front and sides that his chest, flanks and upper belly are bare, running down into snug lilac-grey wool legs to mid-thigh, faded-coral binding along every edge, matted white fleece shin warmers, bare feet",
+  "lowerGarment": "snug lilac-grey wool legs to mid-thigh",
+  "palette": [
+   [
+    "fleece white",
+    "#E4DDD0"
+   ],
+   [
+    "lilac-grey",
+    "#8B829A"
+   ],
+   [
+    "coral",
+    "#D07F6E"
+   ]
+  ],
+  "kit": "a broad, grown coral-pink dragon spirit the size of a tiger, with a heavy blunt head and short wings",
+  "variant": "coral-pink dragon spirit",
+  "disposition": "Docile",
+  "before": "A herdsman on the shores of a salt lake",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord collar sits loosely round his thick neck, with one small blank wooden bead at the front.",
+  "jobPiece": "a coral-pink dragon spirit",
+  "keepsake": "",
+  "work": "Priest: blesses kneeling visitors with a pinch of salt and his dragon's warm breath"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Orc dragon-king actor thrall",
+  "archetypeFamily": "showman",
+  "twist": "A stately, grand-voiced orc actor who gives every bout the dignity of a great stage play.",
+  "personality": "stately, theatrical, proud, generous",
+  "expression": "chin high, one brow raised, a grand, knowing smile",
+  "face": "a long, noble adult orc face with shimmering sea-green skin, high cheekbones, a fine straight nose and a clean-shaven, sculpted jaw; slim, upswept polished tusks; long, smooth black hair with scarlet ends, loose over one shoulder; bright gold-green eyes, a gold ear ring",
+  "body": "hunk",
+  "bodyText": "tall athletic build, broad smooth chest, sharply cut abs, narrow waist and long legs, shimmering sea-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "stage jacket cut away over the chest",
+  "clothes": "a faded turquoise silk stage jacket with an open neck and very wide elbow-length sleeves lined in worn vermilion, its front cut away in a broad curve to bare the chest and abs, frayed dull-gold scale embroidery along the edges, slim worn-vermilion trousers rubbed thin at the knees, flat black cloth shoes",
+  "palette": [
+   [
+    "faded turquoise",
+    "#3FA39B"
+   ],
+   [
+    "worn vermilion",
+    "#C4502F"
+   ],
+   [
+    "dull gold",
+    "#B8923F"
+   ]
+  ],
+  "kit": "a slender, grown turquoise-and-gold dragon spirit, long and ribbon-like, no bigger than a tiger",
+  "variant": "ribbon-like dragon spirit",
+  "disposition": "Dramatic",
+  "before": "A celebrated theatre actor who played dragon kings",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff sits on each bare wrist with a short broken chain hanging from it, and a thin hammered iron collar rings his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a turquoise-and-gold dragon spirit",
+  "keepsake": "",
+  "work": "Priest: recites the old dragon prayers in a grand voice to the gathered worshippers"
+ }
+]

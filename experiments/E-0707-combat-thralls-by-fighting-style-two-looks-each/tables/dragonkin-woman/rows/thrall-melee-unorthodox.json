@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "Dragonkin mill-hand thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "Strong as an ox and mild as milk, this dragonkin mill hand obeys quietly and dislikes hurting anyone.",
+  "personality": "gentle, obedient, patient, soft-hearted",
+  "expression": "a mild, slightly worried smile",
+  "face": "an adult dragonkin woman's wide, soft-featured face with creamy pale skin, a rounded jaw, a small straight nose, dimpled cheeks and a gentle pink mouth; soft brown eyes under light, sloping brows; wheat-blonde hair in one loose, very thick braid; big rounded ivory-brown horns curving back",
+  "body": "voluptuous",
+  "bodyText": "very tall and strong, a very full bust, wide hips, solid arms and thighs; creamy pale skin, a very thick wheat-coloured dragon tail covered in smooth scales",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy smock dress sewn from flour-white sacks, falling straight from a plain round neck to mid-calf, with wide elbow-length sleeves, big faded-berry patches at one shoulder and the skirt, and a frayed hem; flat oat-brown cloth shoes tied with cord; only the forearms, throat and ankles show",
+  "palette": [
+   [
+    "flour white",
+    "#d6cdb8"
+   ],
+   [
+    "faded berry",
+    "#87505b"
+   ],
+   [
+    "oat brown",
+    "#9a7f5c"
+   ]
+  ],
+  "kit": "a small round grey millstone hung on a thick iron chain with a cloth-wrapped grip",
+  "variant": "millstone on chain",
+  "disposition": "Docile",
+  "before": "A mill hand who carried the grain sacks",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A rough rope is wound twice round each wrist and knotted, one on each, with nothing joining them.",
+  "jobPiece": "a small millstone on a chain",
+  "keepsake": "",
+  "work": "Gladiator: swings her millstone in wide circles to keep every rival safely back"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Dragonkin rope-maker thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "First to practice and glad of any advice, this dragonkin rope maker takes honest pride in improving.",
+  "personality": "diligent, honest, eager, modest",
+  "expression": "a focused, hopeful look with a small, firm smile",
+  "face": "an adult dragonkin woman's clean-cut face with medium brown skin, a firm narrow jaw, high rounded cheekbones, a straight nose with a broad tip and full lips; clear orange eyes under straight dark brows; dark teal hair in a neat crown braid; short straight copper horns angled back",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong forearms and thighs; medium brown skin, a heavy teal dragon tail covered in scales with a low row of spikes",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced canvas work suit",
+  "clothes": "a one-piece work suit of faded teal canvas, cut close to the body and laced tight down both sides with rope-yellow cord, with a low round neck, cut off raggedly at the elbows and knees and stained with tar along the front; flat tar-black canvas shoes; forearms and calves bare",
+  "palette": [
+   [
+    "faded teal",
+    "#3f7475"
+   ],
+   [
+    "tar black",
+    "#33302e"
+   ],
+   [
+    "rope yellow",
+    "#b99b62"
+   ]
+  ],
+  "kit": "a long, thick yellow-brown ship's rope with a heavy iron-bound end",
+  "variant": "iron-ended ship's rope",
+  "disposition": "Earnest worker",
+  "before": "A rope maker at a naval ropewalk",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is knotted round her waist, a small blank wooden tag tied at one hip.",
+  "jobPiece": "a thick iron-ended ship's rope",
+  "keepsake": "",
+  "work": "Gladiator: lashes shields aside with her heavy rope and practises each stroke afterwards"
+ }
+]

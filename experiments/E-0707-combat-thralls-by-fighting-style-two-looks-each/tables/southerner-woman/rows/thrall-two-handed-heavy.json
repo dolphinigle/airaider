@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Desert court-executioner thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "Mercy never entered this unsentimental Desert executioner's work, and she ends arena bouts just as quickly.",
+  "personality": "unsentimental, efficient, blunt, composed",
+  "expression": "cold level stare, lips closed and unsmiling",
+  "face": "A Desert face, warm tanned skin, a long high-bridged nose, sharp cheekbones, a firm narrow chin, pale grey eyes under straight black brows, charcoal-black hair in a blunt bob cut level with the jaw",
+  "body": "athletic",
+  "bodyText": "tall, toned and hard-muscled, strong tanned shoulders and arms, a flat firm waist, long powerful thighs",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide headsman's suit",
+  "clothes": "one-piece headsman's suit of cracked charcoal hide, fitted close from its high collar to the ankles, sleeveless with bare arms, laced down both sides with faded brick cord, knees scuffed pale, a broad faded brick belt with a dull steel buckle, flat charcoal boots",
+  "palette": [
+   [
+    "charcoal",
+    "#3b3a3d"
+   ],
+   [
+    "faded brick",
+    "#8a4b3c"
+   ],
+   [
+    "dull steel",
+    "#8d9296"
+   ]
+  ],
+  "kit": "a broad, heavy two-handed executioner's greatsword with a square tip and a brick-red cord grip",
+  "variant": "executioner's greatsword",
+  "work": "Gladiator: finishes each bout with one heavy stroke that splits her rival's shield",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "An executioner who served a desert sultan's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron ankle irons, one closed round each boot at the ankle, no chain.",
+  "jobPiece": "a square-tipped executioner's greatsword",
+  "keepsake": ""
+ }
+]

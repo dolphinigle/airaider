@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Elf broom-maker thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly elf broom maker who greets everyone kindly and gladly helps his fellow captives tidy their cells.",
+  "personality": "friendly, helpful, devoted, modest",
+  "expression": "a warm, open smile with kind eyes",
+  "face": "a friendly, handsome adult elf face with peachy fair skin, pointed ears, a square jaw under light caramel stubble, a straight, slightly broad nose and smile lines at the mouth; short wavy caramel hair pushed off the forehead; warm sea-blue eyes",
+  "body": "hunk",
+  "bodyText": "fit, broad-shouldered hunk build, peachy fair skin, a full firm chest, a flat muscled belly, strong forearms and solid thighs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short-sleeved chestnut homespun shirt pulled snug over his chest and upper arms, its hem frayed, with square faded-buttercup patches on one shoulder and the ribs, belted close at the waist with a soft-green cloth strip, over close-fitting chestnut trousers darned at one knee and plain rope shoes",
+  "palette": [
+   [
+    "chestnut",
+    "#7e4a30"
+   ],
+   [
+    "faded buttercup",
+    "#e0c565"
+   ],
+   [
+    "soft green",
+    "#87a07a"
+   ]
+  ],
+  "kit": "a long birch-twig broom, with a few tiny hearth fairies of warm glittering light around its bristles",
+  "variant": "hearth-fairy broom",
+  "disposition": "Devoted",
+  "before": "A village broom maker befriended by hearth fairies",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a birch broom with hearth fairies",
+  "keepsake": "a small ring of braided birch twig on a string round his neck",
+  "lowerGarment": "",
+  "work": "Priest: sweeps bad luck from the shrine floor with his broom and hearth fairies"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Elf fairy-naturalist thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant elf naturalist who thinks only of the fair folk and fills page after page about them.",
+  "personality": "brilliant, obsessive, restless, curious",
+  "expression": "a wide, fixed stare and an eager half-smile",
+  "face": "a fine-boned, striking adult elf face with freckled golden skin, pointed ears, high cheekbones, a long slim nose and a narrow clean-shaven chin; unruly mint-green hair pushed up from the forehead by round brass spectacles; restless magenta eyes under thin arched brows",
+  "body": "slender",
+  "bodyText": "tall, slender build with freckled golden skin, narrow waist, light wiry muscle, long legs and long, clever hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "slim field jacket with tight breeches, naturalist",
+  "clothes": "a slim faded-teal corduroy field jacket buttoned from waist to collarbone, cut close to his narrow waist and long arms, rows of small flapped pockets down the front, the elbows rubbed bald and one pocket torn loose, over tight fawn breeches with grass-stained knees and tall scuffed fawn hide boots",
+  "palette": [
+   [
+    "faded teal",
+    "#3d7a80"
+   ],
+   [
+    "fawn",
+    "#c5a57c"
+   ],
+   [
+    "glow green",
+    "#a9dc8a"
+   ]
+  ],
+  "kit": "a large two-pronged silver tuning fork, with a few tiny winged fairies of pale green light",
+  "variant": "fairy tuning fork",
+  "disposition": "Obsessive",
+  "before": "A naturalist who catalogued fairy rings",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged dark iron collar is closed round his neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a silver tuning fork",
+  "keepsake": "",
+  "lowerGarment": "",
+  "work": "Priest: rings his silver fork to call fairies down to the offerings"
+ }
+]

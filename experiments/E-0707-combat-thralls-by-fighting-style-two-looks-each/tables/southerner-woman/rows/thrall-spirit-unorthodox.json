@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-1",
+  "name": "Mediterranean urn-painter thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "An elegant Mediterranean urn painter who calls up only graceful ghosts and sighs at clumsy fighting.",
+  "personality": "elegant, dramatic, exacting, sensitive",
+  "expression": "a wistful, faintly pained look with one brow raised",
+  "face": "a Mediterranean face, pale olive skin, a slim face with fine cheekbones, a long straight nose, a small well-shaped mouth, large lilac-grey eyes with dark lashes, raven-black hair in a smooth low chignon with a straight fringe cut above the brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, pale olive skin on her slim bare arms and shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "one long strip of black-dyed linen wound snug from chest to ankle over an ash-cream under-shift that shows as a narrow edge at the top, a worn clay-red key border painted down its length, loose threads at the hem, bare shoulders and arms, bare feet",
+  "palette": [
+   [
+    "black-dyed linen",
+    "#37332f"
+   ],
+   [
+    "clay red",
+    "#b8623f"
+   ],
+   [
+    "ash cream",
+    "#d5c9b1"
+   ]
+  ],
+  "kit": "a two-handled clay funeral urn painted with black dancers, slender pale ghosts dancing out of its mouth",
+  "variant": "painted funeral urn",
+  "work": "Priest: paints farewell scenes on memorial urns for grieving families",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A painter of funeral urns for noble families",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "a thin black cord knotted round her left wrist",
+  "jobPiece": "a painted funeral urn",
+  "keepsake": "a fine-tipped paintbrush tucked through her chignon"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Tribal ancestor-potter thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "Hungry to rise, a Tribal potter studies the arena's champions and sends haunted clay warriors against them.",
+  "personality": "ambitious, observant, proud, shrewd",
+  "expression": "a confident half-smile and a sharp, measuring gaze",
+  "face": "a Tribal face, rich brown skin, a heart-shaped face with a pointed chin, high full cheekbones, a short broad nose, full lips, sharply arched brows, keen dark eyes, dark auburn coily hair in a high round bun ringed with small gold cuffs",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, rich brown skin on her bare shoulders, back and firm potter's arms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a backless bib top with low-slung trousers",
+  "clothes": "a backless bib top of cream mud-cloth printed with faded black zigzags, square across the chest and tied with thick cords at the neck and waist, a strip of midriff bare, baggy burnt-sienna trousers slung low on the hips and gathered below the knee, dried clay on both knees, flat hide sandals",
+  "palette": [
+   [
+    "burnt sienna",
+    "#a85f3a"
+   ],
+   [
+    "mud-cloth cream",
+    "#d4c4a0"
+   ],
+   [
+    "faded black",
+    "#403a36"
+   ]
+  ],
+  "kit": "a band of hand-sized haunted clay warriors with clay spears and round shields, faint amber light in their eyes",
+  "variant": "haunted clay warriors",
+  "work": "Priest: shapes small clay guardians and wakes an ancestor in each at the altar",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "A potter who shaped ancestor figures for chiefs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "a riveted band of rough dark iron round her neck, its front smooth and plain all the way round",
+  "jobPiece": "hand-sized haunted clay warriors",
+  "keepsake": ""
+ }
+]

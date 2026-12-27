@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-1",
+  "name": "Desert fortress lord thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A gracious Desert lord who once hosted travellers in his mountain fortress and bows to every opponent.",
+  "personality": "gracious, courteous, dignified, composed",
+  "expression": "a calm, courteous half-smile, chin level",
+  "face": "a Desert face, fair skin with a light golden tone, long straight black hair half tied back, a short neat black beard, calm grey eyes under fine dark brows, a high-bridged nose, high cheekbones, a noble jaw",
+  "body": "hunk",
+  "bodyText": "a tall, well-proportioned fair-skinned body, square shoulders, a firm muscular chest, a trim waist, strong swordsman's forearms and long legs",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long wide-sleeved lord's robe with a shoulder mantle, southern dress",
+  "clothes": "a long threadbare pearl-white lord's robe to the ankles, crossed shut high on the chest, wide sleeves worn thin at the elbows, a broad tarnished-silver woven sash at the waist, a dusty-plum wool mantle lying over both shoulders with its silver-thread border half unpicked, soft grey cloth boots",
+  "palette": [
+   [
+    "pearl white",
+    "#ddd8cc"
+   ],
+   [
+    "dusty plum",
+    "#6d4a63"
+   ],
+   [
+    "tarnished silver",
+    "#9a9a98"
+   ]
+  ],
+  "kit": "a long two-handed shamshir with a slender, deeply curved steel blade and a plain silvered hilt",
+  "variant": "two-handed shamshir",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "A lord who kept a mountain-pass fortress for travellers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "long two-handed shamshir",
+  "keepsake": "a silver signet ring on a cord round his neck",
+  "work": "Gladiator: salutes each opponent, then wins formal duels with long, sweeping cuts"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Island blade dancer thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "Beauty matters more than victory to this graceful Beach court dancer, even on arena sand.",
+  "personality": "graceful, refined, dramatic, proud of his art",
+  "expression": "a dreamy, lowered gaze with softly parted lips",
+  "face": "a Polynesian islander face, fair skin with a warm glow, loose honey-brown waves to the waist, long-lashed hazel eyes, a small gold ring in one pierced ear, a softly rounded nose, high wide cheekbones, full lips, a smooth clean-shaven jaw",
+  "body": "slender",
+  "bodyText": "a tall, slim fair-skinned dancer's body, smooth shoulders, a long supple back, a narrow waist, light muscle and long toned legs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered backless silk court gown with a side slit, southern dress",
+  "clothes": "a faded-orchid silk court gown printed with large pale orchids, close at the chest and waist, held on his left shoulder alone so the right shoulder and whole back are bare, a snagged hem, one side slit to mid-thigh over fitted leaf-jade leggings, a frayed old-ivory silk sash, bare feet",
+  "palette": [
+   [
+    "faded orchid",
+    "#b77fa8"
+   ],
+   [
+    "leaf jade",
+    "#6f9a7c"
+   ],
+   [
+    "old ivory",
+    "#e0d6bd"
+   ]
+  ],
+  "kit": "a slim long-hafted glaive with a leaf-shaped steel blade and old-ivory silk ribbons tied below it",
+  "variant": "ribboned leaf-bladed glaive",
+  "heritage": "beach",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A blade dancer at an island king's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered dark iron collar sits close round his slender neck, its front smooth and plain all the way round.",
+  "jobPiece": "slim ribboned glaive",
+  "keepsake": "",
+  "work": "Gladiator: dances through show fights, turning every parry into a graceful spin"
+ }
+]

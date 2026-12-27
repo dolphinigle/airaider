@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Tribal elephant-path watcher thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Few things trouble this quiet Tribal elephant-path watcher, who likes the barracks' steady meals and solid roof.",
+  "personality": "calm, quiet, steady, contented",
+  "expression": "a calm, level look with a small contented smile",
+  "face": "a Tribal face, warm brown skin, a short rounded natural black afro, calm brown eyes under soft full brows, a broad nose with a low bridge, wide smooth cheekbones, full lips, a softly rounded strong jaw",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown skin over firm forearms and strong calves",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick goat-hair blanket poncho hanging to the knee, woven in broad dull-rust and goat-cream stripes, both sides sewn shut with dark brown cord, a wide folded neck, its hem frayed and one shoulder patched, over loose dark brown wool leggings gathered at the ankle, worn flat sandals",
+  "palette": [
+   [
+    "dull rust",
+    "#96583f"
+   ],
+   [
+    "goat cream",
+    "#cfc0a2"
+   ],
+   [
+    "dark brown",
+    "#4f3d31"
+   ]
+  ],
+  "kit": "a long wooden forest crossbow with a split stock and a bark quiver of slim bolts",
+  "variant": "split-stock forest crossbow",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Content in slavery",
+  "before": "A watcher who kept elephants off village fields",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long wooden forest crossbow",
+  "keepsake": "",
+  "work": "Marksman: waits out every rival, then pins the farthest target with one bolt"
+ }
+]

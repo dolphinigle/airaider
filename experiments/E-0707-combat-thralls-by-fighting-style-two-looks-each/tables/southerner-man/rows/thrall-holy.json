@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Indian farmer-rebel thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave, level-headed Indian farmer who speaks for all the captives and will not lower his eyes.",
+  "personality": "brave, level-headed, defiant, fair, commanding",
+  "expression": "a steady, angry glare, chin up and jaw set",
+  "face": "an Indian face: deep warm brown skin, thick black hair swept up and back from the forehead, a full trimmed black beard, steady bright brown eyes under strong straight brows, a broad high-bridged nose, firm cheekbones",
+  "body": "hunk",
+  "bodyText": "strong hunk build, wide deep-brown shoulders, one side of his firm chest bare, corded farmer's arms, tight waist",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long turmeric-yellow cotton cloth wound tight across his chest and over the left shoulder, leaving the right shoulder and both arms bare, its loose edge frayed and its yellow washed pale in places, held by a wide earth-brown cloth belt; close-fitting earth-brown trousers torn at one shin; bare feet",
+  "palette": [
+   [
+    "turmeric",
+    "#d2a02f"
+   ],
+   [
+    "earth brown",
+    "#6e4f37"
+   ],
+   [
+    "dawn gold",
+    "#f0cf6e"
+   ]
+  ],
+  "kit": "a short, curved iron harvest sickle with a worn wooden grip, its blade blazing with dawn-gold sunlight",
+  "variant": "sunlit harvest sickle",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A farmer who led a revolt against tax lords",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar round his neck and an iron cuff on each wrist, each cuff held up close to the collar by its own short chain, the chains taut across his chest and his arms flexed.",
+  "jobPiece": "harvest sickle",
+  "keepsake": "",
+  "work": "Priest: blesses farmers' seed grain with warm sunlight before the sowing"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Desert astronomer thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant Desert astronomer who studies sunlight from morning to evening and happily explains it to anyone.",
+  "personality": "brilliant, curious, hard-working, talkative, friendly",
+  "expression": "bright, focused eyes and an eager half-smile",
+  "face": "a Desert face: tanned golden-brown skin, messy brown curls tied in a short tail with strands loose at the temples, a short brown beard, keen amber eyes under lively brows, a long high-bridged nose, lean cheeks",
+  "body": "lean",
+  "bodyText": "lean, wiry build, tanned neck and forearms, narrow waist, light defined muscle, long clever hands",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy dusty-blue cotton scholar's gown hanging loose to the knees, closed at the neck with a cord tie, its wide sleeves pushed up to the elbows, dark ink blots down the front and darker patches on both elbows; loose sand-coloured trousers with frayed hems; flat rope sandals",
+  "palette": [
+   [
+    "dusty blue",
+    "#6c86a6"
+   ],
+   [
+    "ink blot",
+    "#2c3046"
+   ],
+   [
+    "brass gold",
+    "#c7a14c"
+   ]
+  ],
+  "kit": "a palm-sized round brass astrolabe with pierced turning rings, casting soft golden rays of healing sunlight",
+  "variant": "sunlight astrolabe",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "An astronomer in a desert observatory",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "brass astrolabe",
+  "keepsake": "",
+  "work": "Priest: turns his astrolabe to guide healing sunlight onto the sick"
+ }
+]

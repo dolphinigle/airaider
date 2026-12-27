@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-1",
+  "name": "Korean fire-walker thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple Korean fire-walker who serves proudly and is always eager to please his master.",
+  "personality": "sunny, simple, proud, eager to please",
+  "expression": "a wide, open, happy smile with bright eyes",
+  "face": "a Korean face with warm light tan skin, a broad square jaw, a straight rounded nose, full smiling lips and high smooth cheekbones; cheerful single-lidded amber-brown eyes under thick golden-brown brows; thick bright gold hair swept up from the brow; clean-shaven",
+  "body": "bara",
+  "bodyText": "huge bara build, warm light tan skin, heavy rounded chest, deeply sculpted abs, thick arms, powerful thighs and big strong calves",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug ash-white cotton breeches rolled above the knee and tight on the thighs, their hems singed charcoal black and one small burn hole at the hip, a wide flat faded-rust cloth waistband with nothing hanging from it, his chest, abs, arms, calves and feet all bare",
+  "palette": [
+   [
+    "ash white",
+    "#cdc6b8"
+   ],
+   [
+    "faded rust",
+    "#a3573a"
+   ],
+   [
+    "charcoal",
+    "#35322f"
+   ]
+  ],
+  "kit": "fire magic: low waves of orange flame that spread from his stamping bare feet",
+  "variant": "fire-walking, flame waves",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Content in slavery",
+  "before": "A fire-walker who performed at village festivals",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick dark iron chain runs over his left shoulder and under his right arm, pulled taut across his bare chest and back, and a broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "flames from his bare feet",
+  "keepsake": "",
+  "work": "Mage: treads glowing coals to keep the tower's great spell furnace burning hot",
+  "lowerGarment": "snug ash-white cotton breeches rolled above the knee and tight on the thighs"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Korean type-caster thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting Korean type caster who checks each flame twice and obeys every signal perfectly.",
+  "personality": "exacting, disciplined, obedient, reserved",
+  "expression": "a composed, attentive look with closed lips and level brows",
+  "face": "a Korean face with fair clear skin, a refined oval shape, a slender straight nose, a neat firm mouth and a smooth narrow chin; focused single-lidded violet-grey eyes under fine straight brows; sleek plum-black hair in an exact centre parting, cut to the ears; clean-shaven",
+  "body": "hunk",
+  "bodyText": "upright hunk build, fair skin, square shoulders, firm full chest, flat hard stomach, strong forearms and long straight legs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "foundry worker's one-piece belted overall",
+  "clothes": "a loose one-piece foundry overall of heavy faded-wine canvas, buttoned from waist to throat with small dull-bronze buttons under a flat turned-down collar, long full sleeves gathered into scorched cuffs, a wide pale-grey canvas belt drawn level at the waist, the roomy legs neatly darned at the knees and tucked into pale-grey cloth gaiters, dark cloth shoes",
+  "palette": [
+   [
+    "faded wine",
+    "#713f4c"
+   ],
+   [
+    "dull bronze",
+    "#a37b45"
+   ],
+   [
+    "pale grey",
+    "#bdb9b2"
+   ]
+  ],
+  "kit": "fire magic: a long-handled iron casting ladle pouring thin glowing streams of molten bronze",
+  "variant": "molten bronze, casting ladle",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Perfectly trained",
+  "before": "A caster of metal type for printers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "long iron casting ladle",
+  "keepsake": "",
+  "work": "Mage: pours molten bronze into carved moulds to make flawless spell seals"
+ }
+]

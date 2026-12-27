@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Japanese tobacco-seller thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "Nothing ruffles this handsome Japanese tobacco seller, relaxed in any trouble and slow to raise his voice.",
+  "personality": "relaxed, confident, unhurried, easygoing",
+  "expression": "a lazy half-smile under half-lidded eyes",
+  "face": "a handsome Japanese face with light tan skin, a clean strong jaw, a long straight nose, smooth cheekbones and well-shaped lips; half-lidded teal eyes under straight dark brows; teal-black hair, tousled and pushed back from the forehead, a few strands falling at one temple",
+  "body": "hunk",
+  "bodyText": "a tall muscular build with a broad firm chest and defined abs, light tan skin, blue waves and red carp tattooed over the right arm, shoulder and chest",
+  "mark": "tattoo: blue waves and red carp over the right arm, shoulder and chest",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, kimono off one shoulder",
+  "clothes": "a faded peacock-blue cotton kimono worn off the right shoulder, baring that arm, the chest and the upper abs, its left sleeve wide and frayed at the cuff, the skirt split at the front and torn short at the knee; a frayed dull-copper sash, close smoke-grey leggings with one patched knee, worn wooden sandals",
+  "palette": [
+   [
+    "faded peacock",
+    "#2f6f82"
+   ],
+   [
+    "smoke grey",
+    "#85868a"
+   ],
+   [
+    "dull copper",
+    "#a5653f"
+   ]
+  ],
+  "kit": "a giant iron smoking pipe as long as his arm, with a heavy round bowl and a dull-copper mouthpiece",
+  "variant": "giant iron pipe",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "A tobacco seller on a busy harbour street",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a giant iron smoking pipe",
+  "keepsake": "",
+  "work": "Gladiator: hooks an attacker's ankle with the pipe bowl and tips him over without hurrying"
+ }
+]

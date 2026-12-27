@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-1",
+  "name": "Mediterranean discus champion thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "This sporty Mediterranean discus champion loves aching muscles and asks the trainers for another hard round.",
+  "personality": "sporty, hardy, eager, good-humoured",
+  "expression": "a broad, breathless grin with bright, eager eyes",
+  "face": "a Mediterranean face, sun-warmed olive skin, a tousled dark copper pixie cut with short pieces over the brow, bright hazel eyes under straight thick brows, a strong straight nose, lean cheeks, a square chin, a wide grin",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat hard stomach, strong thighs, smooth olive skin on long bare arms and legs",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short one-piece athlete's suit pieced from thick old-white wool scraps, fastened over one shoulder with the other left bare, close at the waist and cut high at the legs, faded laurel-green binding along its frayed edges, a clay-red rope belt, one darned side seam, bare legs and feet",
+  "palette": [
+   [
+    "old white",
+    "#d9d2c0"
+   ],
+   [
+    "faded laurel green",
+    "#7c8c5e"
+   ],
+   [
+    "clay red",
+    "#a7654a"
+   ]
+  ],
+  "kit": "a heavy bronze throwing discus with a sharpened steel edge and a plain grip",
+  "variant": "steel-edged discus",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Masochistic",
+  "before": "A discus champion of a coastal city's games",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron fetters on both ankles joined by a short chain, and a riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a steel-edged bronze discus",
+  "keepsake": "",
+  "work": "Marksman: hurls her heavy discus through a row of posts, then asks for more"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Indian duck-hunter thrall",
+  "archetypeFamily": "joker",
+  "twist": "A dry-humoured Indian duck hunter who meets bad news with a joke and keeps frightened captives laughing.",
+  "personality": "dry-humoured, cheerful, kind, unshaken",
+  "expression": "a dry half-smile with one brow up and laughing eyes",
+  "face": "an Indian face, rich brown skin, wavy black hair in two low looped braids with loose strands at the ears, bright brown eyes under thick curved brows, a rounded high-bridged nose, full cheeks, a dimple beside a wry mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft strong thighs, rich brown skin on the open neckline and toned forearms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a hip-length cross-over jacket of faded mango cotton with wide short sleeves, its two fronts lapped into a deep V that shows cleavage and tied at one side with a washed-brown cord, torn dull lime-green edging, loose washed-brown trousers rolled to mid-calf, a lime-green patch on one knee, bare feet",
+  "palette": [
+   [
+    "faded mango",
+    "#dda252"
+   ],
+   [
+    "dull lime green",
+    "#8f9c55"
+   ],
+   [
+    "washed brown",
+    "#7d5d43"
+   ]
+  ],
+  "kit": "a bamboo pellet bow with a small cloth cradle on its double string and a bag of clay balls",
+  "variant": "bamboo pellet bow",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A duck hunter who supplied the roadside inns",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A rough rope belt tied round her waist over the jacket, with a small blank wooden tag hanging from it at one hip.",
+  "jobPiece": "a bamboo pellet bow",
+  "keepsake": "a reed whistle on a cord",
+  "work": "Marksman: knocks swinging clay pots down with pellets and jokes between shots"
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Orc turtle-coast fisherman thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "This timid orc turtle-coast fisherman hates fighting, yet his big shield always covers a frightened captive.",
+  "personality": "timid, kind, protective, modest",
+  "expression": "a nervous look with raised brows and pressed lips",
+  "face": "soft sea-foam-green skin, a broad, gentle adult face with a wide nose, full cheeks and a heavy jaw, small blunt tusks, curly dark-brown hair to the ears, a short curly dark-brown beard, big worried brown eyes, pointed ears",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, thick forearms, sturdy legs, soft sea-foam-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a kelp-green sackcloth one-piece fitted over his broad chest and round belly, with short sleeves, shell-brown wooden buttons from belly to neck and a wet-sand patch on one shoulder, close knee-length breeches cut in one with the top, frayed at the hems, no belt, bare calves and bare feet",
+  "palette": [
+   [
+    "kelp green",
+    "#5E6F45"
+   ],
+   [
+    "wet sand",
+    "#C2AD84"
+   ],
+   [
+    "shell brown",
+    "#7A5638"
+   ]
+  ],
+  "kit": "a great domed tortoiseshell shield with a rope grip, and a short iron fishing gaff",
+  "variant": "tortoiseshell shield and gaff",
+  "disposition": "Fearful",
+  "before": "A fisherman from a quiet turtle-nesting coast",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "He wears only a thin plain cord tied round his left wrist.",
+  "jobPiece": "tortoiseshell shield and fishing gaff",
+  "keepsake": "a small white cowrie shell on a thread",
+  "work": "Gladiator: shelters his weaker partner behind the great shell in paired bouts",
+  "lowerGarment": "close knee-length breeches cut in one with the top, frayed at the hems"
+ }
+]

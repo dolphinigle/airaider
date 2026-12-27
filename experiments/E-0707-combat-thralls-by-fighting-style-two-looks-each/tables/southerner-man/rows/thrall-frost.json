@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Indian sherbet-seller thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "Nothing hurries this easygoing Indian sherbet seller, who cools hot tempers as easily as drinks.",
+  "personality": "easygoing, composed, friendly, unhurried",
+  "expression": "a relaxed half-smile under lazy eyelids",
+  "face": "an Indian face, tanned golden-brown skin, black hair to the chin loosely slicked back with one strand falling forward, light stubble, relaxed dark eyes with long lashes, thick arched brows, a long straight nose, a wide easy mouth",
+  "body": "bara",
+  "bodyText": "broad sculpted bara build, full heavy pecs, defined abs, thick rounded arms, tanned golden-brown skin on chest and forearms",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose pale-mint cotton kurta to mid-thigh, its front torn open from the collar to the waist over his bare chest and abs, sleeves rolled above the elbows, one silver-grey patch near the hem, thin loose rose-water pink cotton trousers frayed at the ankles, bare feet",
+  "palette": [
+   [
+    "pale mint",
+    "#a9cdb8"
+   ],
+   [
+    "rose-water pink",
+    "#d6a2a4"
+   ],
+   [
+    "cool silver",
+    "#aeb7bd"
+   ]
+  ],
+  "kit": "a small engraved silver sherbet cup, white frost and fine snow pouring over its rim",
+  "variant": "frost sherbet cup",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "A market sherbet seller who made his own ice",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A pair of broad rough iron cuffs, one round his left wrist and one round his right wrist, no chain between them.",
+  "jobPiece": "silver sherbet cup",
+  "keepsake": "",
+  "work": "Mage: chills the potion jars with a slow pour of frost"
+ }
+]

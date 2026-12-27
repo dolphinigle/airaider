@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Wolfkin dragon-shrine novice thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager wolfkin shrine novice who trains daily to be worthy of his dragon spirit.",
+  "personality": "eager, hard-working, honest, respectful",
+  "expression": "a bright, determined smile with wide eyes",
+  "face": "a fresh, handsome young adult German shepherd's face, black-and-tan fur with a dark muzzle and tan brow spots, tall upright ears, bright honey-gold eyes, a straight muzzle; short spiky mint-green hair growing out of his crown fur between his ears",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, firm chest, defined bare arms and a trim waist, tan fur with a bare black back and shoulders, a thick black-topped tail",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close halter top of raw hemp cloth, its high neckline ending at the base of his neck and tied behind with two frayed cords, smooth over his chest and abs, his shoulders, arms and whole back bare, a dusty-coral darn at the ribs; tucked into slim dull-turquoise trousers with a flat hemp waistband and ragged ankles, bare tan paws",
+  "palette": [
+   [
+    "dull turquoise",
+    "#4E8F94"
+   ],
+   [
+    "hemp",
+    "#C2AE84"
+   ],
+   [
+    "dusty coral",
+    "#C2705A"
+   ]
+  ],
+  "kit": "a slim, grown dragon spirit of clear amber light, wolf-sized, with small swept-back horns",
+  "variant": "amber dragon spirit",
+  "disposition": "Earnest worker",
+  "before": "A novice at a mountain dragon shrine",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A flat collar of rough brown hide sits round his neck just above the halter's neckline, its front smooth and plain all the way round.",
+  "jobPiece": "slim amber dragon spirit",
+  "keepsake": "a coral-red prayer ribbon tied round his bare upper arm",
+  "work": "Priest: lights the altar lamps with his dragon spirit's warm amber breath",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Wolfkin dragon-hunter thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A blunt, seasoned wolfkin dragon hunter who blows dragon fire through his horn and welcomes hard fights.",
+  "personality": "blunt, seasoned, tough, good-humoured",
+  "expression": "a rough, satisfied grin with narrowed eyes",
+  "face": "a rugged, handsome, seasoned adult wolf face, reddish-brown fur with a greying muzzle and a full furry chin, heavy dark brows, sharp copper-orange eyes with deep creases at the corners, strong white fangs; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "huge musclegut furry build, thick bare arms, heavy chest and a big round belly, reddish-brown fur with a tan chest, massive thighs, a bushy tail",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "closed cuirass of broad iron hoops with hooped shoulder plates",
+  "clothes": "a closed cuirass of broad, fire-blackened iron hoops stacked from his chest down round his big belly to the waist, joined by worn brass rivets, one hoop buckled and heat-warped, with three-hooped iron plates capping both shoulders above his bare arms; fitted burnt-crimson wool breeches scorched at one thigh, a flat waistband, dark hide boots",
+  "palette": [
+   [
+    "scorched iron",
+    "#4A4646"
+   ],
+   [
+    "burnt crimson",
+    "#873A35"
+   ],
+   [
+    "old brass",
+    "#B08A42"
+   ]
+  ],
+  "kit": "a heavy curved brass hunting horn with a soot-black mouth that breathes red-gold dragon fire",
+  "variant": "brass dragon-fire horn",
+  "disposition": "Masochistic",
+  "before": "A hunter who tracked dragons for mountain lords",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick collar of rough dark iron circles his neck, a chain runs from it to the iron manacle on each wrist, taut across the iron hoops on his chest, and a heavy iron cuff sits round each booted ankle.",
+  "jobPiece": "brass dragon-fire horn",
+  "keepsake": "",
+  "lowerGarment": "fitted burnt-crimson wool breeches scorched at one thigh",
+  "work": "Priest: burns the offerings in the great brazier with his fire horn",
+  "mark": ""
+ }
+]

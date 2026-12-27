@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-1",
+  "name": "Wolfkin furnace-keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A comfortable, motherly wolfkin furnace keeper who has settled in happily and keeps everyone warm.",
+  "personality": "motherly, contented, warm, unhurried",
+  "expression": "a slow, cosy smile with relaxed eyes",
+  "face": "a mature, handsome adult face with deep brown skin, a soft square jaw, a rounded nose, one dimple and full lips; heavy-lidded ember-orange eyes; dark red-brown hair in a loose upswept bun with falling curls; red-brown wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth deep brown skin, rounded firm forearms and bare calves, a thick red-brown wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug, hip-length bathhouse jacket of quilted steam-white cotton, crossed over the bust and tied at one side with soot-dark cords, its short sleeves edged in soot-dark cloth and one shoulder patched in terracotta, over a narrow, close-fitting terracotta skirt with a singed hem at the knee; bare forearms and calves, flat wooden bath sandals",
+  "palette": [
+   [
+    "terracotta",
+    "#b55f3d"
+   ],
+   [
+    "soot",
+    "#3d3735"
+   ],
+   [
+    "steam white",
+    "#e5ded1"
+   ]
+  ],
+  "kit": "a short-handled iron furnace scoop and a handful of glowing hot coals floating above it",
+  "variant": "ember magic, coal scoop",
+  "disposition": "Content in slavery",
+  "before": "A furnace keeper at a mountain bathhouse",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an iron scoop with floating hot coals",
+  "keepsake": "",
+  "work": "Mage: feeds enchanted coals to the tower's spell furnace and keeps its heat even"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Wolfkin fire-breather thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "Walls cannot dim this breezy wolfkin fire-breather, who talks of open roads and befriends whoever listens.",
+  "personality": "breezy, friendly, restless, hopeful",
+  "expression": "an easy, lopsided grin with bright eyes",
+  "face": "a long, lively adult face with tawny brown skin, high cheekbones, a slim nose with a slight bump and a wide, curved mouth; leaf-green eyes; coppery hair in long locs strung with wooden beads; copper wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long bare legs, a narrow waist and light dancer's muscle, smooth tawny brown skin, a bare midriff, a wavy copper wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with a short layered skirt over shorts",
+  "clothes": "a patched sunflower-yellow cotton halter top, lined and tied firmly behind the neck, ending under the ribs above a bare midriff; a short skirt of three faded indigo layers with a singed lowest edge over fitted indigo shorts, a fringed dusty-rose scarf knotted round the hips, and flat, road-worn sandals",
+  "palette": [
+   [
+    "faded sunflower",
+    "#dfb23e"
+   ],
+   [
+    "faded indigo",
+    "#3d3f7a"
+   ],
+   [
+    "dusty rose",
+    "#bd7d80"
+   ]
+  ],
+  "kit": "a short wooden torch with a cloth-wrapped burning head, and long ribbons of breathed orange flame",
+  "variant": "fire breathing, short torch",
+  "disposition": "Cheerful survivor",
+  "before": "A wandering fire-breather who followed the summer roads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single plain ring of rough dark iron is locked round her right ankle, with no chain on it.",
+  "jobPiece": "a short burning torch",
+  "keepsake": "",
+  "work": "Mage: breathes long flames over carved wands until the fire stays inside them"
+ }
+]

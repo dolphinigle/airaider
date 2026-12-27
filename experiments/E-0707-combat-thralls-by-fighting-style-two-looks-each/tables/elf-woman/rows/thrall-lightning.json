@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Elf lighthouse keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A serene, motherly elf lighthouse keeper who holds lightning in a glass orb and calms everyone.",
+  "personality": "serene, motherly, steady, reassuring, gently teasing",
+  "expression": "a warm, knowing smile with relaxed, kind eyes",
+  "face": "a mature, lovely adult elf face with light bronze skin, pointed ears, a gentle oval shape, a straight, slightly long nose and full rose-brown lips; kind golden eyes under full slate-blue brows; long slate-blue hair in a loose, thick braid over one shoulder",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a soft waist and broad round hips; smooth light bronze skin and capable hands",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long oilcloth coat over wool dress",
+  "clothes": "a long, roomy keeper's coat of faded yellow oilcloth reaching the shins, worn open, with a broad turned-down collar, deep patched pockets, wooden toggles with one missing and cracked, pale creases at the elbows, over a thick storm-grey wool dress with a plain round neckline and a straight ankle-length skirt, a sea-white knitted sash at the waist, scuffed storm-grey boots",
+  "palette": [
+   [
+    "faded oilcloth yellow",
+    "#c1a552"
+   ],
+   [
+    "storm grey",
+    "#6d757c"
+   ],
+   [
+    "sea white",
+    "#d2d4ca"
+   ]
+  ],
+  "kit": "a melon-sized glass orb in a worn rope net, a dark storm cloud and white-gold lightning inside",
+  "variant": "storm-filled glass orb",
+  "disposition": "Unruffled",
+  "before": "A lighthouse keeper on a stormy cape",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin, dark iron collar sits round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a storm-filled glass orb",
+  "keepsake": "a small brass lamp key on a string round her neck",
+  "work": "Mage: charges the tower's lamps with lightning from her orb, calmly, one by one"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Elf town hairdresser thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A stylish, chatty elf hairdresser who throws sparks from her bangles and compliments her opponents.",
+  "personality": "chatty, stylish, friendly, upbeat",
+  "expression": "a bright, dimpled smile with one brow playfully raised",
+  "face": "a glamorous adult elf face with deep golden-tan skin, pointed ears with copper studs, wide rounded cheekbones, dimples, a small nose and full glossy pink lips; bright magenta eyes; long honey-blonde hair fading to pink, in big curls in a high side tail, with a swept fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy with long, lightly toned legs, a narrow waist and slim arms; smooth deep golden-tan skin over bare shoulders and thighs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug pale sackcloth wrap dress crossed firmly over the bust and cut short at mid-thigh, its frayed edges neatly folded, faded hot-pink ribbons tied in bows at both shoulders and a wide faded-lemon ribbon wound round the waist and knotted at one hip, faded-pink cloth strips laced round her calves above bare feet; arms, shoulders and legs bare",
+  "palette": [
+   [
+    "pale sackcloth",
+    "#bfae8d"
+   ],
+   [
+    "faded hot pink",
+    "#bd6f8d"
+   ],
+   [
+    "faded lemon",
+    "#cfc27a"
+   ]
+  ],
+  "kit": "a stack of broad copper bangles on each forearm, small pink-white sparks of lightning jumping between them",
+  "variant": "sparking copper bangles",
+  "disposition": "Cheerful survivor",
+  "before": "A hairdresser to fashionable town ladies",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord circles her neck, tied at the front in a small, neat bow.",
+  "jobPiece": "a stack of copper bangles",
+  "keepsake": "",
+  "work": "Mage: charges rows of storm jars with sparks from her bangles while chatting"
+ }
+]

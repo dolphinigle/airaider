@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Slavic laundry-mistress thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm, strong-armed Slavic laundry mistress who steadies her rivals with quiet good humour.",
+  "personality": "calm, warm, capable, teasing, patient",
+  "expression": "a relaxed, knowing half-smile, soft steady eyes",
+  "face": "a Slavic face, a grown woman's, warm fair skin, full cheeks over wide cheekbones, a softly rounded nose and generous lips; soft grey-green eyes with faint laugh lines under curved brows; thick light golden-brown waves tied up in a teal headscarf, loose curls escaping at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs, solid rounded arms and shoulders, a smooth bare back, warm fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short-legged one-piece playsuit cut from washed-blue bed ticking with thin oat stripes, its halter neck tied at the nape, buttoned down the front with wooden buttons, the back open to the waist, a wide oat-linen drawstring round the waist, frayed legs ending high on the thigh with one dull-teal patch, flat rope-soled shoes",
+  "palette": [
+   [
+    "washed ticking blue",
+    "#8FA3B5"
+   ],
+   [
+    "oat linen",
+    "#CDBB98"
+   ],
+   [
+    "dull teal",
+    "#4F7472"
+   ]
+  ],
+  "kit": "bare open hands with strips of oat linen wrapped round the palms and wrists",
+  "variant": "arm locks and throws",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Unruffled",
+  "before": "A laundry mistress in a busy garrison town",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "linen palm wraps",
+  "keepsake": "a faded teal headscarf from her laundry",
+  "work": "Gladiator: twists armed rivals into wringing arm locks and lowers them to the sand"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Slavic village-dancer thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "This gentle Slavic village dancer dislikes fighting, yet her high kicks protect anyone weaker.",
+  "personality": "gentle, modest, dutiful, brave when needed",
+  "expression": "a soft, wistful look, brows slightly raised, lips closed",
+  "face": "a Slavic face, a grown woman's, fair skin with softly pink cheeks, a long heart shape with high cheekbones, a neat straight nose and a tender, full lower lip; gentle blue eyes under fine fair brows; wheat-blond hair in two long plaits tied together behind her back",
+  "body": "athletic",
+  "bodyText": "a dancer's lithe, toned muscle, a long straight back, a trim waist, powerful thighs and calves, fair skin lightly rosy at the knees",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless one-piece wrestler's suit of faded cornflower-blue linen, snug from its wide scooped neck to just above the knee, laced shut down the left side with poppy-red cord, an old-cream patch across one thigh and another over the ribs, frayed armholes and leg hems, faded poppy-red ankle wraps, bare arms and feet",
+  "palette": [
+   [
+    "dull cornflower",
+    "#6D83A8"
+   ],
+   [
+    "faded poppy",
+    "#A9534A"
+   ],
+   [
+    "old cream",
+    "#DDD2B8"
+   ]
+  ],
+  "kit": "bare feet and strong legs, with faded poppy cloth strips bound round both ankles",
+  "variant": "high dance kicks",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Resigned",
+  "before": "A folk dancer from a quiet farming village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff is locked on each bare wrist, the two joined by an iron chain that hangs in front of her waist, and a broad flat rough-hide collar tied with cord sits round her neck.",
+  "jobPiece": "poppy ankle wraps",
+  "keepsake": "",
+  "work": "Gladiator: kicks weapons out of raised hands with high, leaping dance steps"
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Mediterranean cliff-hermit thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Mediterranean cliff hermit who forgives her captors and fights calmly beside her old dragon friend.",
+  "personality": "serene, forgiving, patient, kind",
+  "expression": "a calm, forgiving smile with soft, steady eyes",
+  "face": "a Mediterranean face, light olive skin, a long oval face, a straight high-bridged nose, full calm lips, soft straight brows, pale green eyes with heavy lids, wheat-gold hair falling long, straight and loose to her waist",
+  "body": "voluptuous",
+  "bodyText": "a tall, soft figure with a very full bust, wide hips and soft strong thighs, smooth light olive skin on her neck and hands",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug ankle-length gown of coarse undyed wool with a wide square neckline and long narrow sleeves, laced close down the back with faded olive cord, terracotta patches sewn at the elbows and along the frayed hem, plain rope sandals",
+  "palette": [
+   [
+    "undyed wool",
+    "#d6c9ac"
+   ],
+   [
+    "terracotta",
+    "#b56e4e"
+   ],
+   [
+    "faded olive",
+    "#7f8259"
+   ]
+  ],
+  "kit": "a grown terracotta-red dragon spirit, tiger-sized, with a pale throat and long swept-back horns",
+  "variant": "old terracotta dragon",
+  "work": "Priest: blesses each visitor while her old dragon breathes warmth over the altar",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western",
+  "disposition": "Serene",
+  "before": "A hermit who tended a cliffside shrine",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a terracotta-red dragon spirit",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Desert camel-racer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively Desert camel racer who loves a fair contest and greets every rival like a friend.",
+  "personality": "lively, friendly, sporting, fearless",
+  "expression": "a wide, bright grin with eager eyes",
+  "face": "a Desert face, warm tanned skin, high round cheeks, a fine nose with a gently arched bridge, thick lively brows, a wide smiling mouth, bright green eyes, feathered henna-orange hair to her shoulders with flipped-out ends",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm rider's thighs, warm tanned legs and hands",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "quilted arming jack, racing cut",
+  "clothes": "a thick quilted racing jacket in faded sky blue, stitched all over in sand-gold sunbursts and buckled shut from collar to waist, scuffed at the elbows, a short split sky-blue skirt over saddle-brown riding shorts, bare thighs, worn saddle-brown hide boots to the knee",
+  "palette": [
+   [
+    "faded sky blue",
+    "#7ba3bd"
+   ],
+   [
+    "sand gold",
+    "#cda75c"
+   ],
+   [
+    "saddle brown",
+    "#7a563b"
+   ]
+  ],
+  "kit": "a grown sand-gold dragon spirit, dog-sized and long-legged, with a slim neck and short straight horns",
+  "variant": "long-legged racing dragon",
+  "work": "Priest: leads the festival procession round the shrine, calling everyone to join in",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A camel racer who rode at the desert festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "a flat rawhide collar round her neck with a small blank wooden tag hanging at the front",
+  "jobPiece": "a sand-gold dragon spirit",
+  "keepsake": "a small brass harness bell on a cord at her belt"
+ }
+]

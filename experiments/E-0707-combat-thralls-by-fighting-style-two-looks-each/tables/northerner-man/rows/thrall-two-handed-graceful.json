@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-1",
+  "name": "Nordic royal sword-bearer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Few words ever pass the lips of this composed Nordic swordsman, once a queen's sword-bearer.",
+  "personality": "composed, silent, distant, precise",
+  "expression": "a cool, unreadable look with level eyes and closed lips",
+  "face": "an elegant adult Nordic face with porcelain-fair skin, high sharp cheekbones, a long narrow nose and a fine firm jaw, clean-shaven; pale ice-blue eyes under slim silver brows; straight platinum hair falling smoothly to the waist",
+  "body": "lean",
+  "bodyText": "tall, lean build with firm narrow muscle, straight shoulders, a slim waist and long legs, smooth porcelain-fair skin on the face and hands",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "buttoned knee-length velvet coat",
+  "clothes": "a threadbare ice-grey velvet coat cut skintight from throat to knee, its high collar and whole front closed by one row of tiny tarnished-silver buttons, long narrow sleeves worn thin at the elbows, a short slit behind, faded navy piping along the seams, tall close-fitting dull-navy boots rubbed pale at the ankles",
+  "palette": [
+   [
+    "ice grey",
+    "#aab4bd"
+   ],
+   [
+    "dull navy",
+    "#38445c"
+   ],
+   [
+    "tarnished silver",
+    "#8d8f90"
+   ]
+  ],
+  "kit": "a slim two-handed sword with a long wave-edged blade, a tarnished silver crossguard and a navy cord grip",
+  "variant": "wave-bladed two-hander",
+  "heritage": "nordic",
+  "skin": "fair, porcelain",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Cold",
+  "before": "A queen's sword-bearer in a snowbound palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, joined by a long iron chain, and a thin hammered iron collar over the coat's high collar, its front smooth and plain all the way round.",
+  "jobPiece": "wave-bladed two-handed sword",
+  "keepsake": "",
+  "work": "Gladiator: disarms one challenger after another without a word to the crowd"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Slavic village-swordsmith thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "Patient and proud of honest work, this Slavic swordsmith handles a long blade with real care.",
+  "personality": "patient, careful, hard-working, proud",
+  "expression": "a focused, quietly satisfied look with a slight smile",
+  "face": "a handsome Slavic face with fair, warmly flushed skin, wide cheekbones, a straight nose with a blunt tip and a square jaw; steady green eyes under thick level brows; ash-brown hair in a short rough crop, a short boxed beard",
+  "body": "hunk",
+  "bodyText": "well-built, muscular frame with a firm chest, a trim waist, strong round shoulders and thick smith's forearms, fair skin with a warm flush",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless smoky-linen wrap top crossed snugly over the chest, frayed at the armholes and marked with soot, bound tight at the waist with a wide rust-coloured cloth sash, bare arms, narrow soot-grey trousers with small burn holes at the knees, linen foot wraps",
+  "palette": [
+   [
+    "smoky linen",
+    "#b5a78f"
+   ],
+   [
+    "rust",
+    "#8c4f33"
+   ],
+   [
+    "soot grey",
+    "#4a4745"
+   ]
+  ],
+  "kit": "a long two-handed falchion with a single broad curving edge, a plain iron guard and a rust cloth-wrapped grip",
+  "variant": "two-handed falchion",
+  "heritage": "slavic",
+  "skin": "fair, warm flush",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Earnest worker",
+  "before": "A village swordsmith who tested his own blades",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "long two-handed falchion",
+  "keepsake": "",
+  "work": "Gladiator: cuts rows of rolled straw mats cleanly before his bout begins"
+ }
+]

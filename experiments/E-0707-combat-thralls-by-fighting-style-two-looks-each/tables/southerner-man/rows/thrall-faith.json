@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-1",
+  "name": "Island rain-priest thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "An old Island rain-priest, at peace with the whole world, who brings calm wherever he is taken.",
+  "personality": "serene, wise, patient, kind, unhurried",
+  "expression": "a peaceful, knowing smile and soft, half-lowered eyes",
+  "face": "a Polynesian islander face: tanned golden-brown skin, long flowing white hair, a long full white beard, clear light brown eyes with deep smile lines, wide high cheekbones, a broad soft nose, thick white brows",
+  "body": "bear",
+  "bodyText": "big, heavy bear build, broad sloping shoulders, a wide solid belly, thick tanned forearms, large weathered golden-brown hands",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, shaggy cloak of brown coconut fibre over both shoulders, hanging to the knees and tied at the chest with cloud-white cord, thin and ragged along its lower edge; under it a long, loose lagoon-green cloth gown to the ankles, its colour faded and its hem frayed; bare feet",
+  "palette": [
+   [
+    "coconut fibre",
+    "#8a6a48"
+   ],
+   [
+    "lagoon green",
+    "#6fae9d"
+   ],
+   [
+    "cloud white",
+    "#e4e3da"
+   ]
+  ],
+  "kit": "a long carved bamboo rain stick bound with white cord, a small soft rain cloud gathering above it",
+  "variant": "bamboo rain stick",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Serene",
+  "before": "A rain-priest who blessed the island gardens",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "carved bamboo rain stick",
+  "keepsake": "",
+  "work": "Priest: chants slow rain prayers and sprinkles clean rainwater over worried visitors"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Tribal oath-keeper thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "An earnest Tribal oath-keeper who serves his new master as faithfully as he kept his chief's vows.",
+  "personality": "loyal, earnest, devoted, dutiful, protective",
+  "expression": "an open, attentive look with a faint, proud smile",
+  "face": "a Tribal face: deep brown skin, a short black flat-top with shaved sides, a clean-shaven square jaw, earnest dark brown eyes under straight heavy brows, a broad nose, full lips, high wide cheekbones",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, huge chest and hard abs showing through the wool, thick arms, powerful thighs, deep brown neck and hands",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-necked wool tunic",
+  "clothes": "a close oxblood wool tunic to the hips with a high neck and long sleeves, strained tight over his chest and thick arms, its colour faded at the shoulders and one elbow neatly darned; a flat bark-black cloth belt; fitted bark-black trousers worn shiny at the knees; scuffed low hide boots",
+  "palette": [
+   [
+    "oxblood",
+    "#6e2a2a"
+   ],
+   [
+    "bark black",
+    "#37302b"
+   ],
+   [
+    "knot-cord ochre",
+    "#c08a3a"
+   ]
+  ],
+  "kit": "a thick bundle of long ochre vow cords, tied in many knots, that move by themselves to bind and protect",
+  "variant": "knotted vow cords",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A chief's oath-keeper who knotted clan vows into cords",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thick rawhide cord collar tied snug over the high neck of his tunic, its front smooth and plain all the way round.",
+  "jobPiece": "knotted vow cords",
+  "keepsake": "",
+  "work": "Priest: ties a knot in the shrine's cords for every vow people make"
+ }
+]

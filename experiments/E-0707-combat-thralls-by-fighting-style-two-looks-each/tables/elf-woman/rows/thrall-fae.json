@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Elf fairy-bargain broker thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A smooth-talking elf bargain broker who trades favours with fairies and always comes out ahead.",
+  "personality": "shrewd, charming, patient, calculating",
+  "expression": "a pleasant closed-lip smile, one brow slightly raised, sharp watchful eyes",
+  "face": "a sleek, long adult elf face with pointed ears, golden-brown skin, high slanting cheekbones, a slim straight nose, neat pointed chin and full copper-brown lips; clever, narrow emerald eyes under fine arched brows; caramel hair in a low twisted knot, one long front lock falling past the jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth golden-brown skin on her bare shoulders, arms and the outer sides of her legs",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with slit silk trousers",
+  "clothes": "a faded leaf-green silk blouse off both shoulders, its lined bodice straight across the bust, its short sleeves cut in overlapping pointed petals, frayed at the tips; a high, wide dull-copper waistband laced in front; full, flowing faded-marigold silk trousers, slit along both outer legs from mid-thigh to gathered ankle cuffs; scuffed dull-copper cloth slippers",
+  "palette": [
+   [
+    "faded marigold",
+    "#c29a4b"
+   ],
+   [
+    "leaf green",
+    "#64805a"
+   ],
+   [
+    "dull copper",
+    "#9a6a4a"
+   ]
+  ],
+  "kit": "a handful of glowing fairy-gold coins, each stamped with a plain leaf, that float and circle on trails of golden glamour dust",
+  "variant": "fairy-gold coins",
+  "disposition": "Schemer",
+  "before": "A broker who arranged bargains with fairies",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is tied round her waist over the copper waistband, with one small, plain, blank wooden tag hanging from it at the side.",
+  "jobPiece": "glowing fairy-gold coins",
+  "keepsake": "",
+  "work": "Priest: trades fairy-gold coins at the altar for small blessings from the fair folk"
+ }
+]

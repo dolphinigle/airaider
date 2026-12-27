@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Chinese orchard-guard thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Cool on the surface, a Chinese orchard guard quietly worries about everybody and hopes nobody notices.",
+  "personality": "cool, quiet, observant, secretly caring",
+  "expression": "a still, level look with closed lips",
+  "face": "a Chinese face with fair skin, a clean square jaw, a high-bridged straight nose and smooth high cheekbones; straight moss-green hair parted in the middle and cut blunt at the jaw, one side tucked behind the ear; level dark-green brows; still grey eyes",
+  "body": "hunk",
+  "bodyText": "a trim, muscular build with a firm chest, a narrow waist and broad shoulders, fair skin on the well-defined bare right arm",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a waist-length pear-green archer's jacket quilted in narrow upright rows, fitted close to his chest and waist, with a high neck and pale linen loops fastening it along one shoulder; one long tight sleeve on the left, the right cut off raggedly at the shoulder; slim bark-brown trousers split at one knee, low patched cloth boots",
+  "palette": [
+   [
+    "pear green",
+    "#8f9a5c"
+   ],
+   [
+    "bark brown",
+    "#5e4a38"
+   ],
+   [
+    "pale linen",
+    "#cfc5a8"
+   ]
+  ],
+  "kit": "a slim bamboo pellet bow with a small woven pouch on its string, and a hip bag of round clay shot",
+  "variant": "pellet bow",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A guard who watched over pear orchards",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff is locked round each wrist, the left one over his sleeve, the two joined by a long, loose chain.",
+  "jobPiece": "a bamboo pellet bow",
+  "keepsake": "a small carved pear-wood button on a cord round his neck, lying on the front of his jacket",
+  "work": "Marksman: knocks small clay cups off a high rail with single pellets"
+ }
+]

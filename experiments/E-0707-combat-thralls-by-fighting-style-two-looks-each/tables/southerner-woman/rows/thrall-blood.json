@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Indian-style henna blood-mage thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing Indian henna artist who calms nervous fighters and shields them with glowing crimson patterns.",
+  "personality": "warm, teasing, unhurried, caring",
+  "expression": "a relaxed, knowing smile with one brow raised",
+  "face": "an Indian face with rich brown skin, a softly curved nose, full rounded cheeks, thick arched brows and a wide, full-lipped mouth; thick mahogany hair in a loose braid over one shoulder, soft strands at the temples; heavy-lidded amber eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, smooth rich brown skin on the shoulders, arms and one leg",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a dress with a cleavage window and a slit",
+  "clothes": "a faded henna-orange silk wrap dress, its two front panels crossing in a deep neckline and tying behind the neck, shoulders and arms bare, a broad leaf-green sash at the waist, a long skirt with a side slit to mid-thigh, a worn gold border fraying along the hem, flat sandals",
+  "palette": [
+   [
+    "faded henna orange",
+    "#b96a3c"
+   ],
+   [
+    "deep leaf green",
+    "#4d6045"
+   ],
+   [
+    "worn gold",
+    "#bd9a55"
+   ]
+  ],
+  "kit": "great floating henna patterns of crimson light, petals and paisleys linked into a round shield",
+  "variant": "crimson henna patterns",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "A henna artist who dressed brides for their weddings",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "floating henna patterns of crimson light",
+  "keepsake": "a small brass henna cone",
+  "work": "Mage: draws glowing crimson ward patterns across the tower doors with a steady hand"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Island crimson-tide mage thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A silent Island tide watcher who sends out waves of crimson light and lets nobody read her thoughts.",
+  "personality": "silent, cold, unreadable, patient",
+  "expression": "a cool, distant stare with closed lips",
+  "face": "a Polynesian islander face with deep brown skin, a long, strong jaw, wide sharp cheekbones, a broad straight nose and full, unsmiling lips; ink-black hair slicked back from a high forehead to the waist; narrow red-brown eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, very long legs, a narrow waist, light swimmer's muscle, smooth deep brown skin on the hands and upper thighs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "a high-cut leotard with stockings",
+  "clothes": "a faded coral-red knitted leotard with a high neck and long tight sleeves, cut high at the legs, curved pearl-grey bands stitched across the front like tide lines, worn sea-black stockings to mid-thigh with one long ladder, the cuffs faded pale by salt, flat black cloth shoes",
+  "palette": [
+   [
+    "faded coral red",
+    "#b4524c"
+   ],
+   [
+    "deep sea black",
+    "#2f3a42"
+   ],
+   [
+    "pearl grey",
+    "#c2bfb9"
+   ]
+  ],
+  "kit": "rolling waves of clear crimson light that rise and spread from her open palm",
+  "variant": "crimson light waves",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A tide watcher who foretold tides for fishing villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist is joined by a short chain, and a broad flat iron collar circles her neck, its front smooth and plain all the way round.",
+  "jobPiece": "waves of crimson light",
+  "keepsake": "",
+  "work": "Mage: fills the tower's empty spell crystals with slow, even waves of crimson light"
+ }
+]

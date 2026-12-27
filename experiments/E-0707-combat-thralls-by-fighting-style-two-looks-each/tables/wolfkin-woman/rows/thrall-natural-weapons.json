@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-1",
+  "name": "Wolfkin crime-lord's enforcer thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A smiling, merciless wolfkin who enjoys being feared and lets her prey see the claws first.",
+  "personality": "merciless, confident, playful, patient",
+  "expression": "a slow, wicked smile with one fang showing and half-lowered eyes",
+  "face": "a mature, seductive adult face with pale olive skin, a long straight nose, hollowed cheeks and full dark-rose lips; yellow-green eyes with slit pupils under steep black brows; jet-black hair swept long to one side, one white streak through it; tall black wolf ears",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a narrow waist, wide hips and long, powerful thighs; smooth pale olive skin, bare at the shoulders; a long, glossy black wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "strapless hide corset-leotard with stockings and separate sleeves",
+  "clothes": "a strapless corset-leotard of scuffed dark-jade hide, firmly boned and moulded to the body, cut high at the hips, fastened down the front with rose-copper hooks, two of them missing; separate tight jade hide sleeves from upper arm to wrist, cracked at the elbows, opaque black stockings and worn black ankle boots; shoulders and collarbones bare",
+  "palette": [
+   [
+    "dark jade",
+    "#1f4b42"
+   ],
+   [
+    "black",
+    "#1d1b1e"
+   ],
+   [
+    "rose copper",
+    "#b0705c"
+   ]
+  ],
+  "kit": "her own long, curved claws, lacquered glossy black and filed to fine points, no other weapon",
+  "variant": "black-lacquered claws",
+  "disposition": "Menacing",
+  "before": "An enforcer for a feared crime lord",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad riveted iron collar sits round her throat, a rough dark chain running from it down her front to an iron cuff on each wrist, with iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "black-lacquered claws",
+  "keepsake": "",
+  "work": "Gladiator: stalks her opponents slowly and frightens them into yielding before the crowd"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-2",
+  "name": "Wolfkin wilderness tracker thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly wolfkin tracker who snaps at everyone and gruffly warns weaker fighters of danger.",
+  "personality": "prickly, proud, alert, secretly caring",
+  "expression": "an angry glare with bared fangs and a faint blush",
+  "face": "a fierce, pretty adult face with sun-tanned skin, a firm square chin, a small slightly hooked nose and strong fangs; bright violet eyes under thick, lowered brows; copper-brown hair in two thick low tails with a choppy fringe; copper wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm runner's legs; sun-tanned skin; a thick, bristling copper wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick berry-red wool length, folded double and pinned over the left shoulder with a bone peg, hanging to the top of the thigh; its open sides tied with bone-coloured cord, its lower edge ragged; short hazel hide shorts with one torn hem; right shoulder, flanks, legs and feet bare",
+  "palette": [
+   [
+    "berry red",
+    "#8f3047"
+   ],
+   [
+    "hazel brown",
+    "#7a5c40"
+   ],
+   [
+    "bone",
+    "#ddd0b4"
+   ]
+  ],
+  "kit": "her own sharp fangs and strong, sweeping wolf tail, no other weapon",
+  "variant": "fangs and tail",
+  "disposition": "Defiant",
+  "before": "A wilderness tracker who fed a logging camp",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, the two joined by a dark chain, and a rawhide cord collar knotted at the side of her throat.",
+  "jobPiece": "sharp fangs and sweeping tail",
+  "keepsake": "",
+  "work": "Gladiator: trips armed fighters with her tail and pins them with her fangs"
+ }
+]

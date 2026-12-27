@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "Elf sword-dancer thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A solemn elf ceremonial sword dancer who performs every command flawlessly, his handsome face blank and distant.",
+  "personality": "obedient, solemn, precise, distant",
+  "expression": "a blank, distant gaze with calm closed lips",
+  "face": "deep brown skin, pointed ears with small gold ear rings; straight white hair cut in a blunt chin-length bob; still, pale gold eyes under thin white brows; a smooth oval adult face with high cheekbones, a long straight nose and full lips",
+  "body": "slender",
+  "bodyText": "tall, slender dancer's build with a smooth lightly muscled chest, a narrow waist and long toned legs, deep brown skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a pleated kilt",
+  "clothes": "a broad collar of tarnished gold beads, a few strands missing, lying over his bare chest and shoulders; a short faded-lilac linen kilt in narrow pleats, its ivory hem frayed, held by a flat tarnished-gold belt; bare midriff and thighs; worn ivory sandals laced to the knee",
+  "palette": [
+   [
+    "tarnished gold",
+    "#a98b45"
+   ],
+   [
+    "faded lilac",
+    "#b6a2c9"
+   ],
+   [
+    "ivory",
+    "#e8e0cc"
+   ]
+  ],
+  "kit": "a matched pair of crescent-bladed sickle-swords with tarnished gold hilts and ivory grips",
+  "variant": "crescent sickle-swords",
+  "disposition": "Brainwashed",
+  "before": "A ceremonial sword dancer drilled at a royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "paired crescent sickle-swords",
+  "keepsake": "",
+  "work": "Gladiator: opens the games with a slow, faultless sword dance, then duels on command"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Elf hedge-layer thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A tall, mild elf hedge layer who does as he is told and strikes softly whenever he can.",
+  "personality": "mild, obedient, patient, kind",
+  "expression": "a soft, slightly unsure smile with lowered eyes",
+  "face": "tanned skin, pointed ears peeking out under thick chestnut hair in a rounded bowl cut, short sideburns; soft brown eyes under full, gently sloping brows; a long clean-shaven adult face with a broad chin, a rounded straight nose and a wide mouth",
+  "body": "hunk",
+  "bodyText": "very tall hunk build with wide shoulders, long heavily muscled arms, a full chest and a flat firm stomach, tanned skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless hawthorn-green sackcloth jerkin laced tight down both sides with bark-brown cord, snug over his chest and waist, its armholes frayed and thorn-snagged; rough hawthorn-green trousers with big bark-brown patches on the knees, bound at the shins with brown cloth strips; bare arms, plain rope sandals",
+  "palette": [
+   [
+    "hawthorn green",
+    "#5c7048"
+   ],
+   [
+    "bark brown",
+    "#4f3b2b"
+   ],
+   [
+    "dull berry",
+    "#8c3f48"
+   ]
+  ],
+  "kit": "a pair of broad hooked iron billhooks for hedge laying, with worn ash-wood grips",
+  "variant": "paired billhooks",
+  "disposition": "Docile",
+  "before": "A hedge layer who worked from farm to farm",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rough hide cuff tied with cord sits snugly round each of his thick wrists, with no chain between them.",
+  "jobPiece": "paired hedge-laying billhooks",
+  "keepsake": "a dull berry-red kerchief tied round the neck",
+  "work": "Gladiator: hooks weapons out of his opponents' hands and carefully gives them back"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Wolfkin tavern-owner thrall",
+  "archetypeFamily": "lusty",
+  "twist": "Flushed and frank, this wolfkin tavern owner loves strong drink, loud guns and handsome admirers.",
+  "personality": "frank, flirtatious, merry, bold",
+  "expression": "deeply flushed cheeks, a warm open-lipped smile, heavy-lidded inviting eyes",
+  "face": "a ripe, mature adult face with golden-bronze skin flushed across the cheeks and nose, a rounded jaw, dimples, a small hooked nose and plush lips; big mahogany curls to the shoulders; mahogany wolf ears; honey-coloured eyes under thick, arched brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong, plush thighs; golden-bronze skin flushed at the throat and chest; a thick, curly mahogany wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "riding jacket with a cleavage window over a short pleated skirt",
+  "clothes": "a faded magenta wool riding jacket fitted close to the waist, fastened at the collarbones by one brass clasp above a deep cleavage window, brass buttons below it, one missing, and wide turned-back plum cuffs; a short dark plum pleated skirt with a wine-stained hem over plum shorts, darned dark stockings and worn heeled shoes",
+  "palette": [
+   [
+    "faded magenta",
+    "#b83a74"
+   ],
+   [
+    "dark plum",
+    "#4a2740"
+   ],
+   [
+    "brass",
+    "#b9933f"
+   ]
+  ],
+  "kit": "a short flintlock blunderbuss with a wide flared brass barrel and a dark wood stock, and a small powder horn",
+  "variant": "flared brass blunderbuss",
+  "disposition": "Charmer",
+  "before": "A harbour tavern owner who kept order herself",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of soft brown hide is tied round her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a brass blunderbuss",
+  "keepsake": "",
+  "work": "Marksman: blasts rows of clay jugs and winks at her loudest admirers"
+ }
+]

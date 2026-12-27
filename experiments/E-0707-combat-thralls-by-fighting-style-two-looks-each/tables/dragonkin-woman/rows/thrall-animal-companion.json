@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Dragonkin river-guide thrall",
+  "archetypeFamily": "genki",
+  "twist": "Splashing, cheering and quick to make friends, this dragonkin river guide shares every small victory with her otter.",
+  "personality": "cheerful, energetic, friendly, brave, generous",
+  "expression": "a wide, open-mouthed smile with bright, eager eyes",
+  "face": "a lively adult face with golden freckled skin, round cheekbones, a slightly upturned nose and a broad smiling mouth; sparkling green-blue eyes with slit pupils; bright lemon-blonde hair in two high, short bunched tails with loose damp strands; short, smooth, upswept aqua horns",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and strong round thighs; golden freckled skin, a heavy aqua dragon tail covered in scales with a low fin along the top",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug dull-aqua sackcloth wrap tunic with short cap sleeves and a crossed neckline, drawn tight across the waist and tied in a big knot at one hip, its hem slanting from hip to thigh and bound in faded lemon tape; a narrow otter-brown sackcloth skirt to mid-calf with a frayed kick slit, bare feet",
+  "palette": [
+   [
+    "dull aqua",
+    "#6b9d99"
+   ],
+   [
+    "otter brown",
+    "#6e5140"
+   ],
+   [
+    "faded lemon",
+    "#c9b970"
+   ]
+  ],
+  "kit": "a large grown giant otter with sleek brown fur, a cream-blotched throat, strong webbed paws and sharp teeth",
+  "variant": "giant otter",
+  "disposition": "Cheerful survivor",
+  "before": "A guide who led travellers through river rapids",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single frayed rope cord is tied round her bare left upper arm, just below the sleeve, with no chain.",
+  "jobPiece": "a grown giant otter",
+  "keepsake": "a faded lemon neckerchief",
+  "work": "Priest: sprinkles pilgrims with blessed river water, laughing while her otter carries the bowl"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Dragonkin crocodile-warden thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Patient and hard to frighten, this dragonkin temple warden bears captivity calmly with her old crocodile close by.",
+  "personality": "patient, steady, dignified, fearless, protective",
+  "expression": "a level, unhurried gaze with calmly closed lips",
+  "face": "a stately adult face with dark bronze skin, broad high cheekbones, a long, softly rounded nose and full lips; steady yellow-green eyes with slit pupils under thick straight brows; dense, straight black hair cut level at the shoulders; broad, smooth dark-green horns lying low and back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft, powerful thighs; dark bronze skin, a very thick dark-green dragon tail covered in scales with two rows of short plates",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide band of thick reed-green cloth, doubled and bound firmly across the chest, its lower edge frayed; a mud-brown loin skirt hanging to the knee in front and behind, split at both sides over short mud-brown shorts, tied at the hips with a faded turmeric cloth cord; shoulders, midriff, thighs and feet bare",
+  "palette": [
+   [
+    "reed green",
+    "#6c7a50"
+   ],
+   [
+    "river mud",
+    "#69523d"
+   ],
+   [
+    "faded turmeric",
+    "#b58f43"
+   ]
+  ],
+  "kit": "a large grown crocodile, tiger-sized, with an old, heavy olive-grey hide and a broad, powerful snout",
+  "variant": "old temple crocodile",
+  "disposition": "Enduring",
+  "before": "A warden of a sacred crocodile pool",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff is locked on each wrist, the two joined by a slack iron chain that hangs across her bare midriff, and a thick rawhide collar tied with cord sits round her neck.",
+  "jobPiece": "a grown crocodile",
+  "keepsake": "",
+  "work": "Priest: guards the offering table in silence, her crocodile lying before the altar"
+ }
+]

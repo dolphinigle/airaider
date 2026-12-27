@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "Japanese roof-thatcher thrall",
+  "archetypeFamily": "genki",
+  "twist": "Always on his feet and smiling, a tireless Japanese roof thatcher greets hard training like fresh morning air.",
+  "personality": "energetic, cheerful, hard-working, friendly",
+  "expression": "a bright, toothy smile with wide-awake eyes",
+  "face": "a Japanese face with light tan skin, a lean adult shape with a firm cleft chin, a slightly upturned nose, high cheekbones and dimpled cheeks; bright green eyes under quick, slanted brows; short, fluffy sandy-blond hair",
+  "body": "hunk",
+  "bodyText": "a compact, springy build with round, muscled shoulders, a firm chest, hard abs and strong calves, light tan skin on the throat, hands and bare lower legs",
+  "mark": "",
+  "heightCm": 170,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close dusty-cream hemp pullover with a deep pointed hood lying down on his back, laced at the throat with straw-yellow cord, following his chest and waist to a ragged hem at the hip, its long narrow sleeves frayed off just above the wrists; tight chaff-brown trousers torn off at mid-calf, straw-yellow knee patches, worn straw sandals",
+  "palette": [
+   [
+    "dusty cream",
+    "#d3c7a6"
+   ],
+   [
+    "straw yellow",
+    "#c2a862"
+   ],
+   [
+    "chaff brown",
+    "#84694a"
+   ]
+  ],
+  "kit": "a matched pair of forearm-long hardwood batons, each with a short side handle and worn, rounded ends",
+  "variant": "side-handled batons",
+  "work": "Gladiator: fights several quick bouts in a row and thanks every opponent",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A roof thatcher who worked from village to village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin, rough cord is knotted round his bare left wrist, with nothing hanging from it.",
+  "jobPiece": "a pair of side-handled wooden batons",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Chinese palace-chamberlain thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "Smooth and patient, a Chinese palace chamberlain flatters everyone in the arena and forgets nothing they say.",
+  "personality": "smooth, patient, observant, calculating",
+  "expression": "a polite closed-mouth smile with watchful, narrowed eyes",
+  "face": "a Chinese face with fair skin, a long refined shape, high cheekbones, a slim high-bridged nose and thin, curved lips; narrow green eyes under fine slanted brows; sleek black hair to the shoulder blades, half tied, with one jade-green streak at the front",
+  "body": "lean",
+  "bodyText": "a long, lean build with narrow hips, defined flat abs and light, wiry muscle, fair skin on the throat and hands",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced silk suit",
+  "clothes": "a threadbare jade-black silk palace suit fitted to every line of his chest, waist and legs, laced close down one side from the high throat to the ankle with dull-jade cord, tarnished silver cloud embroidery fraying at the shoulders, tight sleeves worn shiny at the elbows, scuffed soft black shoes",
+  "palette": [
+   [
+    "jade black",
+    "#2f4640"
+   ],
+   [
+    "dull jade",
+    "#6f9a82"
+   ],
+   [
+    "tarnished silver",
+    "#9a9a94"
+   ]
+  ],
+  "kit": "a matched pair of deer-horn knives, each two crossed steel crescents with a jade-corded grip",
+  "variant": "deer-horn crescent knives",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Schemer",
+  "before": "A chamberlain who managed a palace's secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A narrow cuff of rough dark iron closes round each wrist over the tight silk sleeve, the two cuffs separate with no chain between them.",
+  "jobPiece": "paired deer-horn crescent knives",
+  "keepsake": "",
+  "work": "Gladiator: traps an opponent's blade between his crescent knives and twists it away"
+ }
+]

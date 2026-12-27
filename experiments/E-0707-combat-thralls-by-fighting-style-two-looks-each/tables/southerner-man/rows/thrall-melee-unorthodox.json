@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "Island net hauler thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome Island net hauler who glares at everybody and secretly saves scraps for the arena cats.",
+  "personality": "gruff, intimidating, stubborn, secretly tender",
+  "expression": "a heavy, silent glare with a deep frown",
+  "face": "an Island face, weathered tanned skin, black hair tied in a thick top bun above shaved sides, a bushy black beard, one dark right eye, a clouded white left eye under a scarred brow, a wide flat nose, broad heavy cheekbones",
+  "body": "bear",
+  "bodyText": "an enormous tanned chest and thick, soft-edged belly, great round shoulders, rope-hauler's forearms and thighs like tree trunks",
+  "mark": "eye: a clouded white left eye under a scarred brow",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested in trunks with a rope shoulder collar, southern dress",
+  "clothes": "a broad collar of knotted net-brown rope lying across his shoulders and upper chest, frayed at its edge, snug faded kelp-green canvas trunks to mid-thigh with one coral-pink patch on the hip, a flat waistband with nothing hanging from it, bare chest and belly, bare legs and feet",
+  "palette": [
+   [
+    "kelp green",
+    "#55704a"
+   ],
+   [
+    "net brown",
+    "#8c7350"
+   ],
+   [
+    "coral pink",
+    "#d17f70"
+   ]
+  ],
+  "kit": "a heavy round stone net weight, bored through and tied to a long thick rope",
+  "variant": "roped stone weight",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A net hauler on a deep-water fishing boat",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each thick wrist, the two joined by a long iron chain, and a plain rough hide collar tied with cord sits close round his neck.",
+  "jobPiece": "stone weight on a rope",
+  "keepsake": "",
+  "lowerGarment": "snug faded kelp-green canvas trunks to mid-thigh",
+  "work": "Gladiator: swings his stone weight in wide circles until nobody dares come near"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Indian wedding musician thrall",
+  "archetypeFamily": "genki",
+  "twist": "Bouncing with energy, an Indian wedding musician greets the arena crowd as if they were guests.",
+  "personality": "energetic, welcoming, noisy, optimistic",
+  "expression": "a huge open-mouthed smile with raised brows",
+  "face": "an Indian face, warm brown skin, bouncy black ringlets to the ears, sparkling black eyes with long lashes, thick lively brows, a rounded high-bridged nose, dimpled full cheeks, a smooth clean-shaven chin, a small gold hoop in one ear",
+  "body": "musclegut",
+  "bodyText": "a broad brown chest and a big, firm round belly, strong rounded shoulders, thick drummer's arms and sturdy legs",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, braided bandsman's jacket, southern dress",
+  "clothes": "a short faded hot-pink wedding bandsman's jacket with a stand collar and rows of tarnished gold braid, one cuff frayed, worn open over his bare chest and round belly, loose dusty-white cotton trousers gathered at the ankles and patched at one knee, flat gold-stitched slippers",
+  "palette": [
+   [
+    "faded hot pink",
+    "#cf5b86"
+   ],
+   [
+    "tarnished gold",
+    "#b8954a"
+   ],
+   [
+    "dusty white",
+    "#e3dccb"
+   ]
+  ],
+  "kit": "a pair of large brass cymbals with sharpened edges and thick red cloth hand grips",
+  "variant": "edged brass cymbals",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A wedding musician who played in every village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff closes round each wrist, the two cuffs separate, with no chain between them.",
+  "jobPiece": "pair of edged cymbals",
+  "keepsake": "a string of faded cloth marigolds round one wrist",
+  "work": "Gladiator: crashes his cymbals to start each bout and strikes in dancing rhythm"
+ }
+]

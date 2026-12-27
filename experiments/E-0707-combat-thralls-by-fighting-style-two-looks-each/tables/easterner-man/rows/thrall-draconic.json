@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Chinese cavalry-scout thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet, watchful Chinese cavalry scout, still troubled by war, who fights beside his grey dragon spirit.",
+  "personality": "quiet, watchful, enduring, loyal",
+  "expression": "a sober, steady look with a tired eye",
+  "face": "a Chinese face with light tan skin, high cheekbones, a straight strong nose and a lean stubbled jaw; a plain black patch over the left eye, the right eye dark blue and watchful; charcoal hair with a white front lock, tied in a short tail",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad shoulders, firm full chest, flat hard abs, strong rider's thighs, muscular forearms, light tan skin",
+  "mark": "eye: a plain black patch over his left eye",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wool jersey, close riding trousers",
+  "clothes": "a faded deep-blue wool jersey with a high folded neck, stretched close over the chest and arms, its elbows darned in dull-pearl yarn and its hem unravelling; close storm-grey riding trousers with darker cloth patches inside the thighs; a plain grey cloth belt; cracked knee-high black riding boots",
+  "palette": [
+   [
+    "faded deep blue",
+    "#34507a"
+   ],
+   [
+    "storm grey",
+    "#7a838c"
+   ],
+   [
+    "dull pearl",
+    "#c5c6c0"
+   ]
+  ],
+  "kit": "a grown storm-grey dragon spirit, tiger-sized, long and wingless, with a smoky pale mane and pearl eyes",
+  "variant": "storm-grey dragon spirit",
+  "work": "Priest: lights a lamp for each fallen soldier with his dragon's breath",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A cavalry scout from a lost border war",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff sits on each wrist, the two cuffs joined by a chain a forearm long, and a single plain iron ring is locked round his right ankle.",
+  "jobPiece": "his storm-grey dragon spirit",
+  "keepsake": "a dented silver cavalry button on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Korean coastal-governor thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "Gracious even in irons, a Korean governor thanks his guards and gives every opponent a proper bow.",
+  "personality": "gracious, dignified, calm, fair-minded",
+  "expression": "a composed, courteous smile with level eyes",
+  "face": "a Korean face with fair skin, a broad dignified brow, a high-bridged nose, wide cheekbones and a square jaw; calm indigo single-lidded eyes; walnut-brown hair in a neat topknot bound with a plain black band; a trimmed moustache and short beard",
+  "body": "bara",
+  "bodyText": "powerful bara build, very broad shoulders, thick neck, deep heavy chest, sculpted abs, big arms, solid thighs, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long wide-sleeved official's robe",
+  "clothes": "a long, loose faded-celadon governor's robe to the ankles, crossed at the chest under a dull white collar band, with very wide sleeves, its white hem muddied and one sleeve seam split; a scuffed black silk sash; loose off-white under-trousers; worn black cloth shoes",
+  "palette": [
+   [
+    "faded celadon",
+    "#9db39a"
+   ],
+   [
+    "worn black",
+    "#302f33"
+   ],
+   [
+    "muted plum",
+    "#7d5570"
+   ]
+  ],
+  "kit": "a grown jade-white dragon spirit, slender and tiger-sized, with small antlers and a long plum-tinted mane",
+  "variant": "jade-white dragon spirit",
+  "work": "Priest: welcomes each worshipper with a bow and leads the dragon blessing",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Captured noble",
+  "before": "A governor of a peaceful coastal province",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "his slender jade-white dragon spirit",
+  "keepsake": "a muted plum silk tassel at his sash"
+ }
+]

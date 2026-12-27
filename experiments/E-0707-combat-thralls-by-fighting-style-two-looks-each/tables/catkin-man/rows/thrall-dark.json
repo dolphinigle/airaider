@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Catkin shadow-scholar thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A quiet, coolly dismissive catkin scholar who heads an old noble house of shadow mages.",
+  "personality": "quiet, proud, dismissive, learned, self-controlled",
+  "expression": "cool and distant, chin level, eyes half-lowered in mild disdain",
+  "face": "handsome adult white lion's face, pale cream-white fur, a slightly paler muzzle and chin, a dusky-rose nose, rounded ears, cold violet-blue eyes with slit pupils; a long, straight platinum mane growing out of his crown fur and falling smoothly past his shoulders",
+  "body": "hunk",
+  "bodyText": "hunk furry build, wide shoulders, full firm chest, defined abs, long strong arms, pale cream-white fur, a slim tail with a platinum tuft",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, noble scholar's robe",
+  "clothes": "a long, sleeveless robe of faded midnight-blue velvet, fitted to the waist, with a tall stiff collar and a large oval opening that bares his furry chest, tarnished-gold braid coming loose along its edges, the velvet rubbed thin at the hips, slim dusk-grey trousers, scuffed midnight-blue court shoes",
+  "palette": [
+   [
+    "faded midnight blue",
+    "#2f3a63"
+   ],
+   [
+    "tarnished gold",
+    "#a88a4e"
+   ],
+   [
+    "dusk grey",
+    "#6b6b78"
+   ]
+  ],
+  "kit": "three tall, slender spears of solid black shadow with faint midnight-blue edges",
+  "variant": "shadow spears",
+  "disposition": "Captured noble",
+  "before": "A scholarly head of an old shadow-mage house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a gilded iron cuff on each wrist, the gilding worn through to dark iron, joined by a long chain that hangs in a loose curve, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a tall spear of black shadow",
+  "keepsake": "",
+  "work": "Mage: seals dangerous spell books shut with thin locks of black shadow"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Catkin monastery-sweeper thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A silent catkin monastery sweeper with a dreamy gaze who follows every order slowly and exactly.",
+  "personality": "silent, obedient, dreamy, exact",
+  "expression": "peaceful and blank, lips slightly parted, a far-off gaze",
+  "face": "handsome adult white tiger's face, milk-white fur with thin brown stripes over the brow and cheeks, a pure white muzzle, a pink nose, rounded ears, distant pale-gold eyes with wide soft pupils; short sleek fur over his crown, no head hair",
+  "body": "lean",
+  "bodyText": "lean furry build, light clear muscle, a flat stomach and narrow waist, milk-white fur with thin brown stripes, white chest, a long striped tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close charcoal linen tunic to the hip with a plain round neck and tight wrist-length sleeves, bound snug by flat washed-lilac cloth bands that cross over the chest and wrap the waist, frayed band ends, one bleached-linen patch at the elbow, narrow charcoal trousers, bleached-linen foot wraps",
+  "palette": [
+   [
+    "charcoal",
+    "#48464d"
+   ],
+   [
+    "washed lilac",
+    "#a596b3"
+   ],
+   [
+    "bleached linen",
+    "#d3cab8"
+   ]
+  ],
+  "kit": "a smooth black stone pendulum on a long thin cord, sending out slow waves of shadow",
+  "variant": "shadow pendulum",
+  "disposition": "Brainwashed",
+  "before": "A monastery sweeper conditioned by a shadow cult",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a black stone pendulum",
+  "keepsake": "",
+  "work": "Mage: sweeps stray magic off the ritual floor with slow waves of shadow"
+ }
+]

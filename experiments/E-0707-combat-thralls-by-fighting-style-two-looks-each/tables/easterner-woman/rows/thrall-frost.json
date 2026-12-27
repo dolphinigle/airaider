@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-1",
+  "name": "Japanese shaved-ice seller thrall",
+  "archetypeFamily": "genki",
+  "twist": "The coldest morning cannot quiet this Japanese shaved-ice seller, who chats and laughs from dawn until bedtime.",
+  "personality": "cheerful, talkative, tireless, friendly",
+  "expression": "a wide, open laugh with bright, eager eyes",
+  "face": "a Japanese face, a grown woman's, with light tan skin, high rounded cheekbones, a neat pointed chin, a short straight nose and a wide laughing mouth; bright raspberry eyes under quick, expressive brows; sky-blue hair in a bouncy side ponytail",
+  "body": "curvy",
+  "bodyText": "light tan skin, a full bust, a clear waist and round hips, with lightly toned forearms and strong, shapely calves",
+  "mark": "",
+  "heightCm": 158,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "vendor's kimono dress with a waist apron",
+  "clothes": "a loose ice-blue cotton vendor's kimono dress to the knee, crossed neatly at the collar, its wide sleeves tied back with clean white cords to bare the forearms, a faded strawberry apron with a patched pocket tied round the waist, a frayed hem, bare calves and worn wooden sandals",
+  "palette": [
+   [
+    "ice blue",
+    "#a9d3e6"
+   ],
+   [
+    "clean white",
+    "#f2f4f3"
+   ],
+   [
+    "faded strawberry",
+    "#d8566a"
+   ]
+  ],
+  "kit": "a hand-sized iron ice plane that throws out whirling ribbons of fine shaved ice",
+  "variant": "shaved-ice magic",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A shaved-ice seller at summer fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an iron ice plane",
+  "keepsake": "a striped cloth hair ribbon tied round her ponytail",
+  "work": "Mage: chills the tower's potion jars under heaps of fresh shaved ice"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Korean snow-scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "Snow fascinates this withdrawn Korean scholar, who forgets her shyness once somebody asks about it.",
+  "personality": "shy, bookish, curious, sincere",
+  "expression": "a shy sideways glance with a faint blush",
+  "face": "a Korean face, an adult woman's, with pale skin, a long smooth oval shape, flat high cheekbones, a slim low-bridged nose and soft pale-pink lips; large grey-blue eyes under straight, light brows; a messy silver-lilac bob, longer in front",
+  "body": "slender",
+  "bodyText": "pale, cool-toned skin, a tall and willowy build with a small bust, a narrow waist, long legs and fine-boned hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-necked knit dress",
+  "clothes": "a close blue-grey ribbed wool dress from a high folded neck to mid-calf, its long narrow sleeves and soft knit following the arms, waist and hips, ink-navy darning at both elbows, frost-white edging at neck and hem, one unravelling cuff, navy wool stockings and scuffed navy ankle boots",
+  "palette": [
+   [
+    "blue grey",
+    "#7389a0"
+   ],
+   [
+    "frost white",
+    "#e4ecf1"
+   ],
+   [
+    "ink navy",
+    "#27324f"
+   ]
+  ],
+  "kit": "two giant six-pointed snow crystals, each as wide as a shield, floating beside her",
+  "variant": "snow-crystal magic",
+  "heritage": "korean",
+  "skin": "pale",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A weather scholar who studied snow and winter clouds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a rough hide cuff tied with cord on each wrist, the two cuffs not joined.",
+  "jobPiece": "giant six-pointed snow crystals",
+  "keepsake": "a small brass magnifying lens on a cord round her neck",
+  "work": "Mage: grows large snow crystals and draws their shapes for the tower's mages"
+ }
+]

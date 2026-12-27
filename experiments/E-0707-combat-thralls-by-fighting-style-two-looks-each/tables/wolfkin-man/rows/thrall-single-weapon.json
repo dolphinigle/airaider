@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-1",
+  "name": "Wolfkin hussar thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave wolfkin cavalryman who fights with a horseman's hammer and still mourns his lost friends.",
+  "personality": "grave, loyal, disciplined, sorrowful",
+  "expression": "sombre, distant look, jaw set",
+  "face": "a grave, handsome adult wolf's face with chestnut-brown fur and a tan muzzle, the right eye scarred shut by one sabre cut, the left eye deep teal; dark auburn hair growing out of his crown fur, swept back behind the ears to the nape",
+  "body": "hunk",
+  "bodyText": "hunk furry build, a rider's strong thighs and straight back, chestnut-brown fur, a tan furry chest, a trim waist, a long dark-tipped tail",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted hussar jacket, buttoned shut, cavalry",
+  "clothes": "a fitted faded-raspberry wool hussar jacket buttoned shut to the collar, with rows of tarnished-silver braid across the chest, several braid loops torn loose, a ripped seam at the left shoulder, narrow sleeves with pointed silver cuffs, close storm-grey riding breeches patched at the inner knees, tall black riding boots",
+  "palette": [
+   [
+    "faded raspberry",
+    "#8e4358"
+   ],
+   [
+    "tarnished silver",
+    "#9a9a94"
+   ],
+   [
+    "storm grey",
+    "#55595f"
+   ]
+  ],
+  "kit": "a one-handed horseman's war hammer with a steel beak and a storm-grey cloth-wrapped grip",
+  "variant": "horseman's war hammer",
+  "disposition": "Enduring",
+  "before": "A cavalry rider who survived a failed charge",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears an iron manacle on each wrist, the two joined by a hanging chain, and a flat hide collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "horseman's war hammer",
+  "keepsake": "an old brass bridle ring on a cord",
+  "work": "Gladiator: cracks shields and helmets with short, exact hammer blows",
+  "mark": "eye: his right eye scarred shut by a sabre cut"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-2",
+  "name": "Wolfkin court-bailiff thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour wolfkin bailiff who scoffs at everyone but steps in when a weaker fighter falls.",
+  "personality": "sour, blunt, weary, secretly kind",
+  "expression": "flat, unimpressed stare, one corner of the mouth pulled down",
+  "face": "a rugged, handsome adult wolf's face with dark brown fur, a grizzled grey muzzle, tired steel-blue eyes under heavy dark brows, and upright brown ears with greying edges; a shaggy slate-grey mop of hair growing out of his crown fur, falling between the ears to his brows",
+  "body": "bear",
+  "bodyText": "bear furry build, big and heavy-set, thick dark brown fur, a broad grey-brown furry chest, a solid round belly, strong furry forearms, a bushy dark brown tail",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shapeless tar-brown sackcloth coat hanging to the knee, closed up to the throat and tied shut at the waist with thick oat-coloured rope, dull-moss patches on one shoulder and the skirts, wide sleeves fraying out above the wrists, loose oat sackcloth trousers, bare paws, only his head, hands and feet showing",
+  "palette": [
+   [
+    "tar brown",
+    "#4f4034"
+   ],
+   [
+    "dull moss",
+    "#6e7350"
+   ],
+   [
+    "oat",
+    "#c5b48f"
+   ]
+  ],
+  "kit": "a thick one-handed oak cudgel with a dented iron tip and a cord-wrapped grip",
+  "variant": "iron-tipped cudgel",
+  "disposition": "Resigned",
+  "before": "A court bailiff who secretly let debtors go",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single rough hemp cord is knotted round his left wrist.",
+  "jobPiece": "iron-tipped cudgel",
+  "keepsake": "",
+  "mark": "",
+  "work": "Gladiator: knocks weapons out of his opponents' hands with short, hard cudgel blows"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Wolfkin shrine-gatekeeper thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A solemn, low-voiced wolfkin gatekeeper who believes with all her heart she is the dragon's chosen bride.",
+  "personality": "solemn, theatrical, proud, faithful, utterly sincere",
+  "expression": "a grave, burning stare with a slight, knowing smile",
+  "face": "a long, striking adult face with light olive skin, a strong straight nose, a firm chin, level black brows and full dark-red lips; intense red-gold eyes; long straight black hair parted in the centre, its ends vermilion; tall black wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm thighs, light olive skin, a full black wolf tail tipped in vermilion",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scale-stamped hide sheath dress",
+  "clothes": "a sleeveless obsidian-black hide dress stamped all over with dragon scales, moulded from a high stiff collar to mid-thigh, with vermilion hide panels down both sides and tarnished gold hooks at one shoulder, opaque black wool stockings and flat black ankle boots; the scales scuffed grey at the hips, one stocking darned at the knee",
+  "palette": [
+   [
+    "obsidian",
+    "#25222b"
+   ],
+   [
+    "vermilion",
+    "#d0492b"
+   ],
+   [
+    "tarnished gold",
+    "#a88a42"
+   ]
+  ],
+  "kit": "a tiger-sized black dragon spirit with smoky scales, swept-back horns and glowing vermilion eyes; a tarnished gold gate key",
+  "variant": "black dragon spirit",
+  "disposition": "Dramatic",
+  "before": "A gate warden at a mountain dragon shrine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each wrist is joined to the other by a short chain, and a hinged iron collar sits over the high collar of her dress with a short broken chain hanging from its front.",
+  "jobPiece": "a tarnished gold gate key",
+  "keepsake": "",
+  "work": "Priest: announces each worshipper to the dragon in a deep, ceremonial voice"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Wolfkin palace-dancer thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvet-eyed wolfkin palace dancer who can win over a guard, a rival or a dragon.",
+  "personality": "seductive, graceful, confident, observant, persuasive",
+  "expression": "a slow, inviting smile under half-lowered lashes",
+  "face": "a sultry, heart-shaped adult face with rich dark brown skin, rounded cheekbones, a broad soft nose, full lips and high curved brows; bright green slit-pupilled eyes; a glossy black chin-length bob with ends curving in to the jaw; sleek black wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, a supple dancer's waist, smooth rich dark brown skin, a velvety black wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "one long length of dulled emerald cloth, doubled thick, hung from a gold-ochre neck cord, crossed firmly over the chest and tied behind the back, then gathered through a low ochre hip cord to fall as a narrow, ragged front panel to the shins over fitted black trunks; shoulders, midriff, back, legs and feet bare",
+  "palette": [
+   [
+    "dulled emerald",
+    "#1f7a5a"
+   ],
+   [
+    "gold ochre",
+    "#c29b45"
+   ],
+   [
+    "black",
+    "#221f20"
+   ]
+  ],
+  "kit": "a slender, coiling emerald dragon spirit, tiger-long, with a silky ochre mane; a pair of brass finger cymbals",
+  "variant": "coiling emerald dragon",
+  "disposition": "Charmer",
+  "before": "A dancer in a dragon worshipper's palace",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of brass finger cymbals",
+  "keepsake": "",
+  "work": "Priest: dances slow temple dances that draw generous offerings from visitors"
+ }
+]

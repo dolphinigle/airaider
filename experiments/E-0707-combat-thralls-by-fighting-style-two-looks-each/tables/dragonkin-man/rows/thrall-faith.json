@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Dragonkin hostel-keeper thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Sour about lords, crowds and miracles alike, a dragonkin hostel keeper still prays for the weakest first.",
+  "personality": "sour, blunt, weary, quietly caring",
+  "expression": "a tired, unimpressed frown, one brow slightly raised",
+  "face": "a rugged, handsome adult dragon face with matt ash-grey scales, a dark slate jaw and throat, a short, deep, heavy snout, tired ochre eyes, short blunt chin spines, thick weathered horns raked back, smooth sides to his head, no ears, and no head hair",
+  "body": "bear",
+  "bodyText": "stocky, heavy scaled build, thick neck and forearms, broad chest over a solid belly, ash-grey scales with a slate front, a thick tail lined with blunt plates",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hostel keeper's habit and tabard",
+  "clothes": "a loose, worn-grey wool hostel habit falling to the ankles, with a round neckline and wide sleeves turned back at the forearms, under a long, open-sided aubergine tabard gone threadbare at the shoulders, belted over the belly with salt-white cord, one large white patch near the hem, and old rope sandals",
+  "palette": [
+   [
+    "threadbare aubergine",
+    "#55405c"
+   ],
+   [
+    "worn habit grey",
+    "#8c8883"
+   ],
+   [
+    "salt white",
+    "#e2ddd2"
+   ]
+  ],
+  "kit": "a deep wooden bowl of coarse blessed salt, which he pours into protective circles as he prays",
+  "variant": "blessed salt bowl",
+  "disposition": "Resigned",
+  "before": "A keeper of a poor pilgrims' hostel",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist is joined to the other by a forearm's length of chain, with a rough hide collar tied with cord round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden bowl of blessed salt",
+  "keepsake": "",
+  "work": "Priest: pours salt circles round the poorest visitors and mutters a prayer for each"
+ }
+]

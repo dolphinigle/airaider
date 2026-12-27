@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-1",
+  "name": "European river-angler thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy European river angler who never hurries and waits comfortably for the right moment.",
+  "personality": "drowsy, patient, easy-going, content",
+  "expression": "a lazy, comfortable smile, eyelids low, completely at ease",
+  "face": "a European face with fair skin and sun-warmed cheeks, a broad soft shape, a short straight nose, relaxed brows and a wide, full mouth; sleepy hazel eyes; honey-brown hair in a messy half-bun with long loose ends down her back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded arms firm from casting, fair skin warmed by the sun on the shoulders and forearms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose sleeveless smock of faded river-blue canvas, straight to the knee, its neck unlaced to the breastbone over a pale canvas chest band, the armholes frayed, a big reed-brown patch pocket across the front and a water-stained, uneven hem; bare arms, bare calves and flat woven reed sandals",
+  "palette": [
+   [
+    "faded river blue",
+    "#7396a6"
+   ],
+   [
+    "reed brown",
+    "#8b7350"
+   ],
+   [
+    "pale canvas",
+    "#d9cfb6"
+   ]
+  ],
+  "kit": "a long wooden casting rod with a strong line, a simple wooden reel and weighted iron hooks",
+  "variant": "weighted casting rod",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A river angler who sold her catch at market",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "long casting rod",
+  "keepsake": "",
+  "work": "Marksman: hooks small brass rings off distant posts with long, unhurried casts"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "European rocket-maker thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "Always useful and always learning, an ambitious European rocket maker who intends to run the arena someday.",
+  "personality": "ambitious, clever, helpful, calculating",
+  "expression": "a small, knowing smile, eyes bright and measuring, one brow lifted",
+  "face": "a European face with clear fair skin, a long clever shape, a high forehead, a slim nose with a slight bump at the bridge, quick angled brows and a wide, thin-lipped mouth; keen blue eyes; chestnut hair in a sharp bob, longer on one side",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms, clear fair skin at the throat and collarbones",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "back-laced hide peplum jacket and narrow hide skirt",
+  "clothes": "a skintight jacket of scuffed violet-grey hide, laced hard down the whole back with powder-black cord, its front one smooth panel under a square neckline, long tight sleeves with singed-copper elbow patches, flaring in a short pointed peplum over a narrow matching hide skirt to mid-calf, scorched along the hem, and low black boots",
+  "palette": [
+   [
+    "violet grey",
+    "#6c6480"
+   ],
+   [
+    "singed copper",
+    "#a56b45"
+   ],
+   [
+    "powder black",
+    "#37343a"
+   ]
+  ],
+  "kit": "a hand-held copper-banded wooden tube that fires small festival rockets, and a small hide pouch of paper-wrapped rockets on a shoulder strap",
+  "variant": "hand rocket tube",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A rocket maker for royal festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle closes on each wrist, the two joined by a long dark iron chain, and a slim hinged iron collar rings her neck, its front smooth and plain all the way round.",
+  "jobPiece": "hand rocket tube",
+  "keepsake": "a small brass star pin from her workshop, worn at the corner of her neckline",
+  "work": "Marksman: launches coloured rockets at high wooden targets and notes what pleases the crowd"
+ }
+]

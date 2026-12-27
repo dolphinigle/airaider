@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Dragonkin shadow-spy thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "Freedom was a fair price for safety, says this cool-headed dragonkin spy, and he regrets none of it.",
+  "personality": "cool-headed, practical, watchful, unsentimental",
+  "expression": "a level, measuring look with a faint, dry smile",
+  "face": "a sleek, handsome adult dragon face with matt black scales, a cool grey throat, a long, narrow, perfectly straight snout, high cheekbones and sharp silver eyes; short narrow horns pressed flat to the skull; smooth sides to his head, no ears; no head hair",
+  "body": "lean",
+  "bodyText": "tall lean build with a narrow waist, tight wiry muscle and long legs; matt black scales, a cool grey belly, a long slim tail ending in a narrow blade",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced cloth spy's suit",
+  "clothes": "a skintight slate-green cloth spy's suit, its jacket and breeches laced close down both sides, a high collar fastened with dull copper hooks and frayed along its edge, long narrow sleeves to the knuckles, smoke-grey cloth bindings round the forearms and shins, one knee worn thin, soft smoke-grey split-toed shoes",
+  "palette": [
+   [
+    "slate green",
+    "#46584f"
+   ],
+   [
+    "dull copper",
+    "#9a6240"
+   ],
+   [
+    "smoke",
+    "#77757a"
+   ]
+  ],
+  "kit": "thin looped snares of solid black shadow that tighten at a turn of his fingers",
+  "variant": "shadow snares",
+  "disposition": "Willing",
+  "before": "An army spy who traded his freedom for protection",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a looped snare of black shadow",
+  "keepsake": "",
+  "work": "Mage: catches stray curses in shadow snares and seals them inside black jars"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-1",
+  "name": "Japanese charm-seller thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "Tired of promises, a dry Japanese charm seller expects little and still shields the man beside him.",
+  "personality": "dry, weary, doubtful, quietly loyal",
+  "expression": "a tired, sidelong look with a wry half-smile",
+  "face": "a Japanese face, ruggedly handsome, with light, slightly sallow skin, a lean angular jaw under dark stubble, a slightly bent nose, a wide wry mouth and heavy-lidded, tired olive eyes beneath thick, uneven brows; shaggy greenish-black hair to the jaw, parted off-centre",
+  "body": "hunk",
+  "bodyText": "rangy hunk build, wide shoulders, firm chest with strong collarbones showing, a hard flat stomach and sinewy forearms, light, slightly sallow skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sagging olive-grey sackcloth robe to the ankles, pulled on over the head, its wide, loose neckline slipping to show his collarbones and the top of his chest, uneven faded-brick patches on the front and one hip, long hanging sleeves frayed at the ends; a loose cord of plaited rice straw at the waist; bare feet",
+  "palette": [
+   [
+    "olive grey",
+    "#77755f"
+   ],
+   [
+    "faded brick",
+    "#9b5d4a"
+   ],
+   [
+    "rice straw",
+    "#cbb98a"
+   ]
+  ],
+  "kit": "a thick twisted straw warding rope, coiled, with zigzag white cloth streamers that stir when his prayers take hold",
+  "variant": "straw warding rope",
+  "work": "Priest: ties blank paper charms to the shrine rope for anyone who asks",
+  "heritage": "japanese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A charm seller at a failing mountain shrine",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A hinged, rough dark iron collar sits round his neck, its front smooth and plain all the way round, and his two ankles are roped together with a short stride of slack between them.",
+  "jobPiece": "a thick straw warding rope with white cloth streamers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Japanese shrine-attendant thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "Utterly smitten with his master's greatness, a graceful Japanese shrine attendant copies his every word and gesture.",
+  "personality": "adoring, graceful, attentive, single-minded",
+  "expression": "a rapt, tender smile with a fixed, shining gaze",
+  "face": "a Japanese face with very fair skin, a slim oval shape, a fine straight nose, delicate arched brows and a smooth, defined adult jaw; shining aqua single-lidded eyes with long lashes; sky-blue hair, straight to the waist, loosely tied at the nape",
+  "body": "slender",
+  "bodyText": "tall, slender build, narrow waist, light lean muscle over the chest and arms, long legs, graceful hands, very fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-aqua linen tunic wrapped close from throat to hip with narrow strips of the same cloth, its long tight sleeves frayed at the wrists and one elbow patched in worn white; slim worn-white trousers, thin at the knees; plain straw sandals",
+  "palette": [
+   [
+    "washed aqua",
+    "#86aeb0"
+   ],
+   [
+    "worn white",
+    "#dcd9cf"
+   ],
+   [
+    "faded vermilion",
+    "#b45b43"
+   ]
+  ],
+  "kit": "a pair of long white vow ribbons that lift and move with his prayers",
+  "variant": "white vow ribbons",
+  "work": "Priest: ties white vow ribbons to the altar rail for each visitor's wish",
+  "heritage": "japanese",
+  "skin": "very fair",
+  "dress": "eastern",
+  "disposition": "Obsessive",
+  "before": "A shrine attendant who followed a famous healer",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of long white vow ribbons",
+  "keepsake": "a faded vermilion hair cord from his old shrine"
+ }
+]

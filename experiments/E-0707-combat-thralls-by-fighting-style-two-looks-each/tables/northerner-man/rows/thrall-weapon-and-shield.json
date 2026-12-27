@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Slavic caravan-guard thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A dry, seasoned Slavic caravan guard who stays calm behind his shield in any fight.",
+  "personality": "calm, dry, experienced, watchful",
+  "expression": "a steady, faintly amused look with one brow slightly raised",
+  "face": "a ruggedly handsome older Slavic face with lined, wind-tanned fair skin, broad cheekbones, a strong hooked nose and a firm bare chin; keen grey eyes; steel-grey brush-cut hair, a thick drooping silver moustache; the upper half of the left ear gone",
+  "body": "mature",
+  "bodyText": "strong, well-kept older build with broad shoulders, a solid chest and sinewy forearms, wind-tanned fair skin under thick silver-grey chest hair",
+  "mark": "fang or ear: the upper half of the left ear gone, long healed",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "long-sleeved knee-length brigandine",
+  "clothes": "a knee-length brigandine of faded pine-green cloth over iron plates, set with even rows of dull iron rivets, buckled shut from collar to hem, long plated sleeves, a wide saddle-brown hide belt, a few rivets missing and the cloth scuffed at the shoulders, dark brown wool trousers, worn saddle-brown riding boots",
+  "palette": [
+   [
+    "faded pine",
+    "#4f6650"
+   ],
+   [
+    "dull iron",
+    "#6d7073"
+   ],
+   [
+    "saddle brown",
+    "#7a5a3e"
+   ]
+  ],
+  "kit": "a straight single-edged backsword with a plain iron guard and a tall teardrop shield painted faded pine green",
+  "variant": "backsword, teardrop shield",
+  "heritage": "slavic",
+  "skin": "fair, wind-tanned",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Unruffled",
+  "before": "A caravan guard who travelled the long trade roads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff on each wrist, worn over the sleeve ends, with no chain between them.",
+  "jobPiece": "backsword and teardrop shield",
+  "keepsake": "",
+  "work": "Gladiator: blocks every blow with his tall shield until his opponent tires"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Nordic town-gatekeeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A mild, enormous Nordic gatekeeper who would much rather stop a blow than strike one.",
+  "personality": "mild, patient, obedient, protective",
+  "expression": "a soft, patient look with a small closed-mouth smile",
+  "face": "a Nordic face with ruddy fair skin, broad high cheekbones, a large straight nose with a rounded tip and thick, soft copper brows; gentle sky-blue eyes; long copper-red hair loose to the shoulders, a huge, full, wavy copper beard",
+  "body": "bear",
+  "bodyText": "enormous, thick-set build with a broad chest, a heavy solid belly and massive arms, ruddy fair skin under thick copper chest and belly hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad ankle-length coat stitched together from old horse blankets in tan and oat, with wide dull-plum stripes across the chest and hem, a thick folded collar, roomy long sleeves with frayed cuffs, closed all the way down and tied round the belly with a thick rope, oat-coloured cloth-wrapped shoes",
+  "palette": [
+   [
+    "horse-blanket tan",
+    "#a58a66"
+   ],
+   [
+    "dull plum",
+    "#6a4a5a"
+   ],
+   [
+    "oat",
+    "#cdbf9f"
+   ]
+  ],
+  "kit": "a short, thick wooden club and a heavy iron-bound oak shield made from a small door",
+  "variant": "club and door shield",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Docile",
+  "before": "A gatekeeper who minded a walled harbour town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A soft hide band tied round his right wrist with a short piece of cord.",
+  "jobPiece": "wooden club and oak door shield",
+  "keepsake": "",
+  "work": "Gladiator: blocks every blow with his door shield until his opponent tires"
+ }
+]

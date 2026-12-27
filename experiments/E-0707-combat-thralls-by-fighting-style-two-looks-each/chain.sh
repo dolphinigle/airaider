@@ -4,5 +4,5 @@ cd "$(dirname "$0")"; export RUN=1; g=$1; shift
 for r in "$@"; do t=$r-$g; mkdir -p tables/$t
   { nice python3 -B combat.py draft $t && nice python3 -B combat.py review $t; } >> tables/$t/run.log 2>&1 || { echo "$t stopped at the draft"; tail -3 tables/$t/run.log; break; }
   echo "$(date +%H:%M) $t drafted"
-  { nice python3 -B combat.py write $t && nice python3 -B combat.py write $t && nice python3 -B combat.py outfits $t; } >> tables/$t/run.log 2>&1 && echo "$(date +%H:%M) $t written" || echo "$t stopped at the write-out" &
+  { nice python3 -B combat.py write $t && nice python3 -B combat.py write $t && nice python3 -B combat.py outfits $t && nice python3 -B combat.py trim $t; } >> tables/$t/run.log 2>&1 && echo "$(date +%H:%M) $t written" || echo "$t stopped at the write-out" &
 done; wait; echo "$g chain ended"

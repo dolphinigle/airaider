@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Orc windmill-keeper thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A bashful orc windmill keeper who blushes at praise and hopes his bolts hurt nobody badly.",
+  "personality": "shy, kind, gentle, modest",
+  "expression": "a small, bashful smile with a deep blush",
+  "face": "light mint-green skin with rosy cheeks, a broad, sweet-looking adult face with a wide rounded nose and a sturdy jaw, small blunt tusks, fluffy honey-brown hair over the tops of his pointed ears, a soft full honey-brown beard, round blue eyes",
+  "body": "bear",
+  "bodyText": "a big, heavy, soft-edged build with a thick chest, a solid round belly, wide shoulders, strong miller's arms and light mint-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "very high, baggy flour-cream trousers sewn from old flour sacks, their square bib covering his round belly and chest, held by two broad straps with big wooden buttons, over a thick faded-cornflower shirt buttoned to the neck, long full sleeves frayed at the wrists, crust-brown patches on both knees, flat brown cloth shoes",
+  "palette": [
+   [
+    "flour cream",
+    "#DDD2B8"
+   ],
+   [
+    "faded cornflower",
+    "#7D8FB3"
+   ],
+   [
+    "crust brown",
+    "#8C6844"
+   ]
+  ],
+  "kit": "a sturdy wooden crossbow with a forked iron goat's-foot lever, a cloth pouch of blunt wooden-headed bolts",
+  "variant": "goat's-foot lever crossbow",
+  "disposition": "Shy",
+  "before": "A windmill keeper in a quiet green valley",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "He wears a soft, thin hide collar loosely round his neck, just above the shirt's neckline, tied at the front with a short cord.",
+  "jobPiece": "a goat's-foot lever crossbow",
+  "keepsake": "",
+  "work": "Marksman: knocks wooden apples off a turning wheel with blunt bolts"
+ }
+]

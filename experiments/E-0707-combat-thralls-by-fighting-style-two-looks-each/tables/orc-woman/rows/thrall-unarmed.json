@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Orc debt-collector thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A quiet, regretful orc who accepts her captivity and treats her opponents more gently than herself.",
+  "personality": "quiet, regretful, gentle, humble",
+  "expression": "a soft, sorrowful gaze with her lips gently closed",
+  "face": "a gentle, beautiful adult orc face with muted olive-grey skin, a smooth oval shape, soft wide cheekbones, a short rounded nose, full pale lips, two small rounded tusks, pointed ears, downcast dark brown eyes, and straight ash-blond hair cut to the chin with a centre parting",
+  "body": "curvy",
+  "bodyText": "muted olive-grey skin, a soft hourglass figure with a full bust, a clear waist, round hips and smooth, strong forearms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sleeveless hemp bodice with a square neckline and thick shoulder straps, bound round the waist with overlapping ash-mauve cloth strips, close hemp breeches cropped below the knee with a dull-navy patch on one thigh, matching mauve strips wound round the shins, frayed hems, bare arms and feet",
+  "palette": [
+   [
+    "hemp",
+    "#b3a27f"
+   ],
+   [
+    "ash mauve",
+    "#8b7682"
+   ],
+   [
+    "dull navy",
+    "#3c4560"
+   ]
+  ],
+  "kit": "bare open hands with a single band of dull-navy cloth wrapped across each palm",
+  "variant": "open-palm fighting",
+  "disposition": "Resigned",
+  "before": "A debt collector who drove poor families from their homes",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope tied round each wrist with a slack length of rope between them, and a thick rawhide collar tied closed at the back with cord.",
+  "jobPiece": "cloth-wrapped open hands",
+  "keepsake": "",
+  "work": "Gladiator: blocks blows with open palms and pushes her opponent safely out of the ring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Orc festival-pickpocket thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A merry, light-fingered orc who talks her way past guards and wins friends with ease.",
+  "personality": "merry, quick-witted, charming, bold",
+  "expression": "a bright, crooked grin with laughing eyes",
+  "face": "a lively, pretty adult orc face with bright lime-green skin, a slender jaw, prominent cheekbones, a narrow nose with a rounded tip, a wide mobile mouth, two small pointed tusks, pointed ears, sparkling green eyes under quick copper brows, and short, fluffy copper curls",
+  "body": "slender",
+  "bodyText": "bright lime-green skin, a tall, lithe build with long legs, a narrow waist, a flat stomach and light, springy muscle",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped waistcoat with short culottes",
+  "clothes": "a faded tangerine waistcoat cropped at the ribs and buttoned shut with mismatched plum buttons, its low neckline edged in worn mint braid, short flared plum culottes with a patched pocket, one mint-striped stocking to mid-thigh and the other leg bare, soft flat plum shoes, bare arms and midriff",
+  "palette": [
+   [
+    "tangerine",
+    "#dd8445"
+   ],
+   [
+    "plum",
+    "#5b3558"
+   ],
+   [
+    "mint",
+    "#a8cdb5"
+   ]
+  ],
+  "kit": "bare, nimble hands with thin mint cloth strips wound round the knuckles",
+  "variant": "feints and trips",
+  "disposition": "Charmer",
+  "before": "A market pickpocket who worked the festival crowds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A wide, rough rawhide cuff tied with cord on each wrist, the two cuffs unjoined and without any chain.",
+  "jobPiece": "cloth-wrapped nimble hands",
+  "keepsake": "",
+  "work": "Gladiator: ducks under heavy swings and trips her opponent to make the crowd laugh"
+ }
+]

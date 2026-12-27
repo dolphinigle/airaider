@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Catkin mountain-innkeeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, mild catkin innkeeper who does as he is told and dotes on his great white dog.",
+  "personality": "mild, obedient, warm, patient",
+  "expression": "a soft, bashful smile with kind eyes",
+  "face": "a kindly adult snow leopard's face with thick smoke-grey fur and blurred charcoal rosettes, a creamy muzzle and chin, a soft pink-grey nose, gentle golden-brown eyes under soft brows, small rounded ears, plush fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "bear furry build, huge and heavy, thick arms and shoulders, a big solid belly, plush smoke-grey fur with blurred rosettes, creamy furry chest and belly",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shrunken knitted pullover",
+  "clothes": "a thick faded-red knitted pullover shrunken tight over his chest and round belly, a wool-white band across the shoulders, a rolled neck, sleeves straining over the arms and darned at one elbow, its loose-threaded hem ending at the waist; snug pewter-grey wool trousers, a plain rope belt with nothing hanging from it, scuffed grey felt boots",
+  "palette": [
+   [
+    "faded red",
+    "#a94f4c"
+   ],
+   [
+    "pewter grey",
+    "#73777b"
+   ],
+   [
+    "wool white",
+    "#dbd5c5"
+   ]
+  ],
+  "kit": "a grown, shaggy white mountain dog, waist-high and heavy-pawed, in a broad plain hide collar",
+  "variant": "white mountain dog",
+  "disposition": "Docile",
+  "before": "A keeper of a lonely mountain inn",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a great white mountain dog",
+  "keepsake": "a small brass dog whistle on a cord",
+  "work": "Priest: serves blessed bread and warm broth to tired pilgrims beside his dog",
+  "lowerGarment": "snug pewter-grey wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Catkin bounty-hunter thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "Causes and crowds bore this cold catkin bounty hunter, whose only partner is a great monitor lizard.",
+  "personality": "cold, detached, practical, bored",
+  "expression": "a flat, bored stare with a closed, unsmiling mouth",
+  "face": "a lean, handsome adult lynx's face with grey-brown spotted fur, a pale muzzle, a straight nose, flat pale-green eyes under low brows, tall pointed ears with long black tufts, short cropped dark hair growing close over his crown",
+  "body": "hunk",
+  "bodyText": "hunk furry build, hard shoulders and chest, tight waist, corded bare arms, grey-brown spotted fur, paler at the throat, a short black-tipped tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless sand-brown canvas singlet with a round neck, strapped tight to his chest and waist by gunpowder-grey cloth bands wound crosswise, one side seam coarsely stitched; narrow grey-green trousers close along the thighs and frayed at the ankles, gunpowder-grey foot wraps, his throat, shoulders and arms bare",
+  "palette": [
+   [
+    "sand brown",
+    "#a5875f"
+   ],
+   [
+    "grey-green",
+    "#62705f"
+   ],
+   [
+    "gunpowder grey",
+    "#4f5054"
+   ]
+  ],
+  "kit": "a grown giant monitor lizard, long as a tiger, with dark pebbled scales and a rough hide harness",
+  "variant": "giant monitor lizard",
+  "disposition": "Cold",
+  "before": "A bounty hunter who tracked deserters for pay",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope binds each wrist with a long slack length between them, and a thick dark iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a giant monitor lizard in a hide harness",
+  "keepsake": "",
+  "work": "Priest: collects the offerings without a word while his lizard guards the chest"
+ }
+]

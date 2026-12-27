@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "European goose-herder thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "Calm wherever the road leads, a European goose herder who welcomes wandering ghosts as gentle company.",
+  "personality": "serene, open-hearted, unhurried, independent",
+  "expression": "a peaceful, faraway smile with clear, relaxed eyes",
+  "face": "a European face, adult and open, with fair, lightly freckled skin, wide-set clear green eyes, pale arched brows, a small straight nose, a softly squared jaw and full unpainted lips; wheat-gold hair worn long and loose to the waist under a half-crown braid",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs, fair skin lightly freckled on her collarbones and forearms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded periwinkle homespun bodice laced snug up the front with wheat-coloured cord, over a soft-white underblouse with a round neck and full sleeves pushed to the elbow, one cuff torn, and a calf-length wheat homespun skirt gathered close at the hips, patched with two periwinkle squares, its hem frayed; bare feet",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#8c94bd"
+   ],
+   [
+    "wheat",
+    "#cfb67c"
+   ],
+   [
+    "soft white",
+    "#e8e3d6"
+   ]
+  ],
+  "kit": "a shoulder-high willow crook, with a small flock of pale, softly glowing ghost geese",
+  "variant": "crook and ghost geese",
+  "work": "Priest: guides lost ghosts to the altar and sends them peacefully onward",
+  "heritage": "european",
+  "skin": "fair, lightly freckled",
+  "dress": "western",
+  "disposition": "Serene",
+  "before": "A goose herder who walked the country roads",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a willow crook",
+  "keepsake": ""
+ }
+]

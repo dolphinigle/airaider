@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "European village-fletcher thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A soft-hearted European village fletcher who dislikes fighting, yet always steps out before the frightened.",
+  "personality": "gentle, reluctant, brave, selfless",
+  "expression": "a soft, sad half-smile, brows slightly raised, quietly accepting",
+  "face": "a European face with fair, lightly freckled skin, a gentle oval shape with full cheeks, a small rounded nose, soft straight brows and a tender full mouth; gentle hazel eyes; light chestnut hair in a short wavy bob tucked behind the ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft arms with firm forearms, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad dull-russet wool shawl with a frayed edge, crossed low over a firm oat-cream cloth chest band and knotted behind the waist, leaving the collarbones and arms bare; a full bark-brown homespun skirt to the calf with two oat-cream patches near the hem, and flat brown cloth shoes",
+  "palette": [
+   [
+    "dull russet",
+    "#96603f"
+   ],
+   [
+    "oat cream",
+    "#dccfae"
+   ],
+   [
+    "bark brown",
+    "#5d4735"
+   ]
+  ],
+  "kit": "a plain elm bow with a cord-wrapped grip, and a simple cloth quiver of grey goose-feathered arrows",
+  "variant": "elm bow",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A fletcher in a quiet village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A rough hide cuff tied with cord sits round each wrist, the two not joined.",
+  "jobPiece": "elm bow",
+  "keepsake": "a grey goose feather from her old workshop, worn on a cord round her neck",
+  "work": "Marksman: shoots painted straw targets with arrows she feathered herself"
+ }
+]

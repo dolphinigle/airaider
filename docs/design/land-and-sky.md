@@ -24,7 +24,7 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 
 ## What to ask OpenAI for
 
-**START HERE: the exact steps, the checks with their numbers, the price and every mistake already made are in [E-0700's HOWTO.md](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) (pt 3167). Every country starts with a demo on Codex. Where the older text below differs, the how-to is right.** Done: the Taiga in four seasons (pts 3161, 3162, 3165). Next: the Mountains.
+**START HERE: the exact steps, the checks with their numbers, the price and every mistake already made are in [E-0700's HOWTO.md](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) (pt 3167). Every country starts with a demo on Codex. Where the older text below differs, the how-to is right.** Done: the Taiga in four seasons (pts 3161, 3162, 3165). Under way: the Mountains (pt 3171).
 
 **Three strips a country, each in four seasons: far, middle, and the near land with the ground under it as one picture** (pt 3117: both stand still with the fort, so nothing needs them apart). Far and middle are 3:1, the near one 2.4:1 (E-0700 round 14), on flat magenta, with no sky, cloud, mist or falling snow, in even midday light.
 
@@ -77,6 +77,8 @@ The Gate is open magenta right after its floor (pt 3103). **The road is painted 
 Godot glides from the old values to the new over a few seconds, so nothing ever jumps. A new weather is a row of numbers and needs no new picture.
 
 **The light:** one colour lies over land, ground and the fort's outside. Rooms keep their own light and nothing falls in them. At night the lit rooms and windows glow.
+
+**The ground goes at least ten floors down (pt 3170):** the land's picture holds about 2.5 floors of earth; one more picture a country, the deep ground, goes on from its last strip to 11.6 floors. Each season has its own join; the rock below is the same all year (C). It grows darker with depth by code, and no rain, snow or fog falls in it (C).
 
 **Fog comes in layers (pt 3163):** "every parallax becomes fainter and fainter". Each layer is painted over with more of the fog's colour the further back it lies; in the demo (C): fort none, front 0.2, middle 0.6, back 0.86, and none down in the cut earth. **The clouds sit high in the sky (pt 3164)**, in the demo with their foot 80 to 210 units from the top of 941 (C).
 

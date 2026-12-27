@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "European yew-wood bowyer thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A patient European bowyer who takes honest pride in good wood, clean work and a steady shot.",
+  "personality": "patient, honest, careful, proud of his work",
+  "expression": "a focused, level look with a small satisfied smile",
+  "face": "a European face with fair skin, a broad forehead, a straight strong nose and full cheekbones; focused grey-blue eyes under thick level brows; thick dark-brown hair tied back in a short braid; a trimmed full dark-brown beard",
+  "body": "bara",
+  "bodyText": "huge, heavily muscled bara build with a deep chest, sculpted abs, very broad shoulders and thick forearms, fair skin all over",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight laced wool shirt",
+  "clothes": "a close moss-olive wool shirt laced at the neck, stretched tight over his chest and upper arms, its elbows darned with tan thread, a broad scuffed-tan hide girdle buckled flat round the waist, fitted walnut-brown wool trousers rubbed pale at the knees, plain brown ankle boots",
+  "palette": [
+   [
+    "moss olive",
+    "#737443"
+   ],
+   [
+    "scuffed hide tan",
+    "#a67c4e"
+   ],
+   [
+    "walnut",
+    "#5d4230"
+   ]
+  ],
+  "kit": "a broad-limbed flatbow of pale and dark laminated ash and a plain hide hip quiver of arrows",
+  "variant": "laminated ash flatbow",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "A bowyer with a workshop by the yew woods",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a laminated ash flatbow",
+  "keepsake": "a carved yew button on a cord round his neck",
+  "work": "Marksman: shoots slow, careful arrows into the centre of a distant straw target"
+ }
+]

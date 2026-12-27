@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "European love-poet thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A proud, passionate European poet who gives the arena everything she once gave to full halls.",
+  "personality": "proud, passionate, expressive, generous",
+  "expression": "chin lifted, eyes shining, lips parted in a grand smile",
+  "face": "a European face with luminous fair skin, full smooth cheeks, a softly rounded chin, a short straight nose, sweeping auburn brows and full wine-red lips; deep green eyes; long dark auburn waves swept over one side and held by a gilt comb",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong soft thighs, luminous fair skin on her bare back and forearms and in the keyhole of her blouse",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-necked keyhole blouse with an open back, over a long pleated skirt",
+  "clothes": "a faded burgundy velvet concert blouse with a high plain neck, a keyhole over the cleavage, a back open to the waist and full sleeves gathered into gold-braided cuffs at the elbow, tucked into a high-waisted ink-black skirt of deep pleats falling unbroken to the ankle, its hem frayed, and worn black heeled shoes",
+  "palette": [
+   [
+    "faded burgundy",
+    "#7c3040"
+   ],
+   [
+    "ink black",
+    "#352f35"
+   ],
+   [
+    "antique gold",
+    "#b5965a"
+   ]
+  ],
+  "kit": "full-blown roses made of glowing crimson light, blooming and shedding bright petals above her open palm",
+  "variant": "crimson light roses",
+  "work": "Mage: recites verses that make crimson roses bloom over the spell circle",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A celebrated poet who recited love verses to full halls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each bare wrist, the two joined by a long hanging chain, and a thin hammered iron collar sits round the high velvet neck of her blouse.",
+  "jobPiece": "roses of crimson light",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Roman pomegranate-grower thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender Roman fruit grower who loves her new household and protects it with her whole heart.",
+  "personality": "tender, loyal, protective, warm-hearted",
+  "expression": "a loving, open smile with softly lowered lashes",
+  "face": "a Roman face with warm ivory skin, a broad gentle brow, a gracefully arched nose, rounded cheeks with a natural blush, thick soft brows and a full smiling mouth; loving hazel eyes; red-brown hair in one long thick plait down her back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, capable forearms, warm ivory skin on her chest, arms and feet",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded coral linen wrap blouse, its low neckline crossed over the bust and tied at one side, with short loose sleeves frayed at the edge, a cream cloth band wound round the waist, a long orchard-brown homespun skirt with two cream patches and a ragged ankle hem, and bare feet",
+  "palette": [
+   [
+    "faded coral",
+    "#cf8574"
+   ],
+   [
+    "orchard brown",
+    "#7a5a44"
+   ],
+   [
+    "cream",
+    "#e7dac0"
+   ]
+  ],
+  "kit": "a cluster of small floating beads of clear crimson light, shaped like pomegranate seeds",
+  "variant": "crimson seed beads",
+  "work": "Mage: drops beads of crimson light into potions to strengthen tired hearts",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A pomegranate grower with healing gifts",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "beads of crimson light",
+  "keepsake": "a dried pomegranate flower braided into a red thread bracelet"
+ }
+]

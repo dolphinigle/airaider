@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Wolfkin temple-mason thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "As steady as the walls she once built, this quiet wolfkin mason bears each hard day calmly.",
+  "personality": "steady, quiet, patient, resilient",
+  "expression": "a calm, composed look with a level gaze",
+  "face": "a grown woman's sculpted, noble face with dark bronze skin, prominent cheekbones, a broad low-bridged nose, full wide lips and a long, smooth jaw; deep-set pale grey eyes; black hair in tight rows of braids gathered at the nape; black wolf ears",
+  "body": "athletic",
+  "bodyText": "a tall, powerful build with firm broad shoulders, defined arms, a hard flat stomach and strong bare thighs, smooth dark bronze skin; a heavy black wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a fitted one-piece wrestling suit of thick granite-grey sackcloth with wide shoulder straps, a square neckline and a low scooped back, clay-red cloth panels sewn down both sides, its short legs ending ragged high on the thigh, pale lime dust over the front, lime-white cloth strips wound round the palms; arms, legs and feet bare",
+  "palette": [
+   [
+    "granite grey",
+    "#87878a"
+   ],
+   [
+    "clay red",
+    "#93553f"
+   ],
+   [
+    "lime white",
+    "#dcd6c6"
+   ]
+  ],
+  "kit": "no weapon but heavy palm and elbow blows, with lime-white cloth strips round both palms",
+  "variant": "palm and elbow strikes",
+  "disposition": "Enduring",
+  "before": "A stonemason who raised temple walls",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "a dark iron fetter round each bare ankle, joined by an iron chain with walking slack, and a separate rough rawhide cuff tied with cord on each wrist",
+  "jobPiece": "lime-white cloth palm wraps",
+  "keepsake": "",
+  "work": "Gladiator: blocks armed champions with her forearms and topples them with one palm blow"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Wolfkin fairground boxer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly wolfkin fairground boxer who greets her rivals warmly and keeps the whole barracks smiling.",
+  "personality": "bubbly, friendly, tireless, brave",
+  "expression": "a beaming, open grin with bright, eager eyes",
+  "face": "a grown woman's cheerful, full-cheeked face with fair skin, thick freckles over the nose and cheeks, a short rounded nose and a wide mouth; large turquoise eyes; strawberry-pink curls in a big high ponytail; pink-brown wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong, soft thighs, with firm boxer's shoulders; fair freckled skin; a fluffy pink-brown wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped boxing top with short trunks",
+  "clothes": "a faded coral boxing top in thick quilted cotton, cropped under the ribs, with wide shoulder straps and a cream-laced front; short, high-waisted trunks in cream and sky-blue stripes with a patched coral waistband; midriff, arms and legs bare above scuffed, ankle-high cream canvas boots",
+  "palette": [
+   [
+    "faded coral",
+    "#e0785f"
+   ],
+   [
+    "cream",
+    "#efe2c4"
+   ],
+   [
+    "sky blue",
+    "#6fa6c9"
+   ]
+  ],
+  "kit": "bare fists for quick boxing punches, wrapped in cream cotton bands from knuckles to wrists",
+  "variant": "boxing fists",
+  "disposition": "Cheerful survivor",
+  "before": "A fairground boxer who took on all challengers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "cream cotton fist wraps",
+  "keepsake": "",
+  "work": "Gladiator: boxes one challenger after another and gets the whole crowd cheering"
+ }
+]

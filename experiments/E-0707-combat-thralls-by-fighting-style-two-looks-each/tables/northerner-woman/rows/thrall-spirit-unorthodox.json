@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-1",
+  "name": "Nordic mourning-singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A magnificent Nordic mourning singer whose laments wake old ghosts and hold the arena spellbound.",
+  "personality": "magnificent, passionate, proud, expressive",
+  "expression": "a sorrowful, commanding look with softly parted lips",
+  "face": "a Nordic face, adult and majestic, with luminous pale skin, sculpted high cheekbones, a slender straight nose and full dusky-rose lips; ice-blond hair in long glossy waves with two thin braids in front; pale-teal eyes with dark lashes under finely arched brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs, luminous pale skin at the throat and hands",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced velvet peplum jacket with skintight trousers",
+  "clothes": "a faded black velvet mourning jacket laced skintight up the front with ghost-teal cord, a flat antique-bone lace collar at the base of the throat, a torn, pointed peplum lined in ghost teal flaring over the hips, long tight sleeves rubbed thin at the elbows, over skintight black trousers and worn black ankle boots",
+  "palette": [
+   [
+    "faded black",
+    "#2B2A2F"
+   ],
+   [
+    "ghost teal",
+    "#6FA3A1"
+   ],
+   [
+    "antique bone",
+    "#D4C8AE"
+   ]
+  ],
+  "kit": "a small lyre of carved bone, with a few hand-sized pale-teal singing ghosts drifting around its strings",
+  "variant": "bone lyre, singing ghosts",
+  "work": "Priest: sings the evening laments that bring restless spirits peace",
+  "heritage": "nordic",
+  "skin": "fair, luminous pale",
+  "dress": "northern",
+  "disposition": "Dramatic",
+  "before": "A mourning singer at the funerals of jarls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, rough dark iron cuff on each wrist over her sleeves, the two separate, with no chain.",
+  "jobPiece": "a carved bone lyre",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Slavic charm-pedlar thrall",
+  "archetypeFamily": "joker",
+  "twist": "A joking Slavic charm pedlar who keeps the barracks laughing with help from a chattering old skull.",
+  "personality": "joking, cheerful, talkative, resilient",
+  "expression": "a wide, crooked grin with laughing eyes",
+  "face": "a Slavic face, adult and lively, with fair skin warmly flushed over round high cheekbones, a slightly upturned nose, a wide mouth and dimples; reddish-brown hair in a messy bun with a crooked fringe; laughing blue-grey eyes under quick, uneven brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm walker's calves, fair skin with a warm flush",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug waist-length jacket pieced from dull-brick and pewter-grey cloth patches, tied shut down the front with cord, with a small round neckline and tight, frayed short sleeves; a pale-ochre cloth knotted round the waist over close grey breeches ending in ragged edges below the knee; her forearms, calves and feet are bare",
+  "palette": [
+   [
+    "dull brick",
+    "#9A5546"
+   ],
+   [
+    "pewter grey",
+    "#7D8086"
+   ],
+   [
+    "pale ochre",
+    "#CBA967"
+   ]
+  ],
+  "kit": "an old ancestor skull with a chattering jaw, wreathed in soft blue-grey ghost light",
+  "variant": "chattering ancestor skull",
+  "work": "Priest: tells visitors' fortunes with cheerful answers from the old skull",
+  "heritage": "slavic",
+  "skin": "fair, warmly flushed",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A pedlar who sold lucky charms at village fairs",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a chattering ancestor skull",
+  "keepsake": "a string of small painted wooden luck charms at her belt"
+ }
+]

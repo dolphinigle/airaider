@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Catkin masked-bodyguard thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked catkin bodyguard who speaks to nobody, waits for his master's nod and obeys at once.",
+  "personality": "silent, loyal, obedient, watchful",
+  "expression": "a still, unreadable look with a closed mouth and alert eyes",
+  "face": "a fine-boned adult house cat's face, short blue-grey fur, a paler grey chin, a dark grey nose, tall pointed ears, sharp yellow-green eyes, a black lacquer half-mask covering the left side from brow to cheek with a slanted eyehole; long straight black hair in a high tail",
+  "body": "lean",
+  "bodyText": "lean, wiry furry build, firm narrow waist, light hard muscle and long legs, short blue-grey fur with a paler furry chest, a slim smooth tail",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "ribbed knit shirt and side-laced hide breeches",
+  "clothes": "a skin-close ribbed dark-maroon knit shirt, buttoned on a long slant from the left collarbone to the right hip, with a wide folded-down collar and unravelling cuffs; tight lacquer-black hide breeches laced down both outer sides with pale-ash cord, worn pale at the knees; low scuffed black boots, a chipped lacquer-black half-mask",
+  "palette": [
+   [
+    "dark maroon",
+    "#5b2b38"
+   ],
+   [
+    "lacquer black",
+    "#2b292e"
+   ],
+   [
+    "pale ash",
+    "#aaa6a1"
+   ]
+  ],
+  "kit": "a matched pair of three-pronged steel sai with grips bound in pale-ash cord",
+  "variant": "paired sai",
+  "disposition": "Blind loyalty",
+  "before": "A bodyguard who followed a regent unseen",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single dark cord is knotted round his right wrist.",
+  "jobPiece": "a pair of steel sai",
+  "keepsake": "",
+  "work": "Gladiator: traps enemy blades between his sai and disarms rivals at his master's nod"
+ }
+]

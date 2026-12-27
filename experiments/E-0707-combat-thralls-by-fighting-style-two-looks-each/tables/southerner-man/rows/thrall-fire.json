@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Tribal charcoal-burner thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, steady Tribal charcoal burner who has tended fire all his life and fears nothing.",
+  "personality": "silent, steady, fearless, patient",
+  "expression": "a level, unmoved gaze with a closed mouth",
+  "face": "a Tribal face, deep brown skin, thick black locs tied high at the back of the head, a short dense black beard, steady near-black eyes under a heavy brow, a broad flat nose, high wide cheekbones",
+  "body": "bara",
+  "bodyText": "massive sculpted bara build, thick neck, huge shoulders and forearms, hard defined abs, deep brown skin with soot on the hands",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick soot-charcoal blanket tunic hanging square and loose from the shoulders to the knees, wide short sleeves ending at the elbows, square ember-red patches stitched on the chest and one side, a singed ragged hem, an ash-grey cloth tie at the waist, bare shins and bare feet",
+  "palette": [
+   [
+    "soot charcoal",
+    "#3b3836"
+   ],
+   [
+    "ember red",
+    "#b4482e"
+   ],
+   [
+    "ash grey",
+    "#a09b94"
+   ]
+  ],
+  "kit": "a long iron charcoal rake, a stream of glowing red embers swirling round its toothed head",
+  "variant": "ember rake",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A charcoal burner who tended forest kilns",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles, one on his left wrist and one on his right wrist, are joined by a short heavy chain, and a riveted iron collar sits round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "long iron charcoal rake",
+  "keepsake": "",
+  "work": "Mage: feeds the tower's furnaces with embers and keeps their heat even"
+ }
+]

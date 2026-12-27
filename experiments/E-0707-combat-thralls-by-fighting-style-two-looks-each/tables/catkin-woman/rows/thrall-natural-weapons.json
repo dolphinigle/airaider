@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-1",
+  "name": "Catkin olive-grower thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "Nothing worries this drowsy catkin olive grower, who naps between bouts and pounces only when needed.",
+  "personality": "drowsy, easy-going, unworried, good-natured",
+  "expression": "a sleepy, contented half-smile",
+  "face": "a soft oval adult face with golden olive skin, smooth full cheeks, a gently curved Mediterranean nose and full, relaxed lips; sleepy light blue eyes with slit pupils under heavy lids and long lashes; long, fluffy cream-blonde hair tumbling past the shoulders; cream cat ears with dark brown tips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, golden olive skin on one bare shoulder, both arms and shins; a fluffy cream tail tipped dark brown",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded-olive linen bedsheet draped as a dress, gathered into one large knot on the left shoulder, its loose folded neckline dipping low across a lined cream under-bodice, caught under the chest with a twisted clay-pink cloth cord and falling in soft uneven folds to a ragged hem at the knee; arms and feet bare",
+  "palette": [
+   [
+    "faded olive",
+    "#8a8a4e"
+   ],
+   [
+    "cream",
+    "#efe4c8"
+   ],
+   [
+    "clay pink",
+    "#c08a78"
+   ]
+  ],
+  "kit": "her own short, broad claws and the full weight of her sudden pounce, no other weapon",
+  "variant": "short broad claws",
+  "disposition": "Unruffled",
+  "before": "An olive grower on a sunny island",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A thick cuff of coiled rope tied snugly round each wrist, the two cuffs not joined.",
+  "jobPiece": "her own short, broad claws",
+  "keepsake": "",
+  "work": "Gladiator: pounces once from a lazy crouch and pins her rival to the sand"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-2",
+  "name": "Catkin date-picker thrall",
+  "archetypeFamily": "genki",
+  "twist": "Bouncing with energy, this sunny catkin date picker leaps over her rivals and cheers for them afterwards.",
+  "personality": "energetic, sunny, friendly, brave",
+  "expression": "a beaming, open-mouthed smile",
+  "face": "a lively heart-shaped adult face with rich brown skin, high round cheekbones, a short broad nose, full lips and one small fang; bright green eyes with slit pupils; springy dark curls in a big high ponytail; dark spotted cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear firm waist, round hips and springy, strong legs, rich brown skin on midriff and thighs; a long dark spotted tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped halter top with short shorts",
+  "clothes": "a faded lime cotton halter top, lined and firmly banded under the bust, cropped at the ribs and tied behind the neck, short tangerine cotton shorts with a date-brown patch on one hip and sun-bleached seams, a narrow date-brown scarf with a frayed fringe knotted round the hips; shoulders, midriff and legs bare, bare feet",
+  "palette": [
+   [
+    "faded lime",
+    "#a9bf4f"
+   ],
+   [
+    "tangerine",
+    "#e08a3c"
+   ],
+   [
+    "date brown",
+    "#6a3f2a"
+   ]
+  ],
+  "kit": "her own sharp, curved toe claws and high leaping kicks, no other weapon",
+  "variant": "foot claws",
+  "disposition": "Cheerful survivor",
+  "before": "A date picker who climbed tall palm trees",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided cord tied round her left ankle.",
+  "jobPiece": "her own curved toe claws",
+  "keepsake": "",
+  "work": "Gladiator: leaps clean over her rivals and kicks them down from behind"
+ }
+]

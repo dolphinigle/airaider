@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Elf innkeeper thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly elf innkeeper who puts his shield in front of frightened captives before himself.",
+  "personality": "fatherly, warm, protective, steady, brave",
+  "expression": "a warm, reassuring smile with steady eyes",
+  "face": "a broad, handsome adult elf face with ruddy fair skin, pointed ears, copper-brown hair pulled back into a thick short braid, a full bushy copper-brown beard, warm hazel eyes with laugh lines, thick brows, a wide rounded nose",
+  "body": "bear",
+  "bodyText": "big bear build with a thick soft-over-muscle chest, a solid round belly, heavy shoulders and burly forearms, ruddy fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "roomy barley-brown sackcloth bib overalls, the high square bib lying over his big chest and belly, broad shoulder straps fastened with two big wooden buttons, ale-gold patches on both knees and frayed wide legs; a thick, baggy cream wool shirt beneath, its sleeves rolled above burly forearms; heavy scuffed brown shoes",
+  "palette": [
+   [
+    "barley brown",
+    "#8a6a43"
+   ],
+   [
+    "ale gold",
+    "#c4933d"
+   ],
+   [
+    "cream",
+    "#e3d6b8"
+   ]
+  ],
+  "kit": "a round shield made from an oak barrel lid and a short, thick iron-bound cudgel",
+  "variant": "cudgel and barrel-lid shield",
+  "disposition": "Enduring",
+  "before": "An innkeeper on a busy forest road",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A rope belt is knotted round his waist over the overalls, with one small blank wooden tag hanging from it.",
+  "jobPiece": "barrel-lid shield and cudgel",
+  "keepsake": "a small pewter spoon on a cord round the neck",
+  "work": "Gladiator: shields frightened newcomers through their first team battle"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Elf tournament-lord thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain elf tournament lord who is certain the whole arena came only to look at him.",
+  "personality": "vain, proud, glamorous, bold",
+  "expression": "a dazzling, self-satisfied smile with one raised brow",
+  "face": "a strikingly handsome adult elf face with golden skin, pointed ears, long glossy golden-blond hair in heavy waves brushed over one shoulder, sky-blue eyes with thick lashes, sculpted brows, a straight noble nose, full lips, a chiselled clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "statuesque hunk build with wide shoulders, a full proud chest, a trim waist and powerful thighs, golden skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "parade plate",
+  "clothes": "scratched rose-gold parade plate: a closed breastplate with flutes fanning out like a shell, narrow at the waist, large fluted shoulder plates, one dented, plated forearms, thighs and shins; a torn faded-turquoise silk half-skirt hanging only behind; a smoke-white padded collar and fitted smoke-white hose; no helmet",
+  "palette": [
+   [
+    "rose gold",
+    "#c48f7c"
+   ],
+   [
+    "faded turquoise",
+    "#5fa5a3"
+   ],
+   [
+    "smoke white",
+    "#dcd8d2"
+   ]
+  ],
+  "kit": "a morning star with a spiked steel head and a round shield polished like a mirror",
+  "variant": "morning star and mirror shield",
+  "disposition": "Captured noble",
+  "before": "A lord who won beauty and jousting prizes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes round each plated wrist, the two joined by a short chain, and a hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "morning star and mirror-polished shield",
+  "keepsake": "",
+  "work": "Gladiator: dazzles rivals with his mirror shield in the headline bout"
+ }
+]

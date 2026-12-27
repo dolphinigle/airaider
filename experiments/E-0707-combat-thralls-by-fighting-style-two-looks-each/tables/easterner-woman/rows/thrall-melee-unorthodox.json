@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Chinese market-inspector thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "Nothing here is weighed fairly, grumbles this Chinese market inspector, who resents her masters and works slowly.",
+  "personality": "grumpy, blunt, resentful, fair-minded",
+  "expression": "a sour frown, lips pressed tight, a sidelong glare",
+  "face": "a Chinese face, a handsome grown woman with light tan skin, a long narrow shape, flat high cheekbones, a straight strong nose and a firm, downturned mouth; narrow brown eyes under straight heavy brows; dark grey hair in a tight low knot with a straight side fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy, light tan skin, a long neck, straight shoulders, a narrow waist, long legs and lean, strong forearms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy mud-grey sackcloth poncho-mantle falling in stiff folds to the hips, with a wide folded neckline, a dull-teal stripe across the chest and a ragged, uneven edge, over close iron-black sleeves to the wrist; a wide, ankle-length divided skirt in the same grey with square iron-black patches, worn black cloth shoes",
+  "palette": [
+   [
+    "mud grey",
+    "#7a736a"
+   ],
+   [
+    "dull teal",
+    "#3f6e70"
+   ],
+   [
+    "iron black",
+    "#34322f"
+   ]
+  ],
+  "kit": "a long iron weighing beam with a heavy round iron weight hanging on a chain from one end",
+  "variant": "weighing beam and weight",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Resentful",
+  "before": "A market weigher who checked the merchants' scales",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron cuffs on both ankles are joined by a short chain, and a riveted iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long iron weighing beam with a chained weight",
+  "keepsake": "",
+  "work": "Gladiator: sweeps armed fighters off their feet with her swinging iron weight"
+ }
+]

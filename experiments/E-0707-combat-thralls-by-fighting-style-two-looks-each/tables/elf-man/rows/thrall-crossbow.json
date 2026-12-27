@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Elf gamekeeper thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly elf gamekeeper who snaps at praise, blushes, and then helps the next captive anyway.",
+  "personality": "prickly, proud, easily flustered, secretly kind",
+  "expression": "an angry glare with flushed cheeks, jaw set, mouth in a scowl",
+  "face": "a rugged adult elf face with fair, easily flushed skin, pointed ears, the left one's upper half long gone, a broad square jaw, a short straight nose and thick lowered brows; tousled bright orange hair, long bangs to one side; sharp teal eyes",
+  "body": "bara",
+  "bodyText": "massive and heavily muscled, with a huge chest, sculpted abs, thick arms and heavy thighs, fair skin that flushes pink over the shoulders",
+  "mark": "fang or ear: the upper half of the left ear gone, long healed",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless cuirass of overlapping hide scales",
+  "clothes": "a closed sleeveless vest of large rounded russet hide scales, overlapping like a pine cone from collarbones to hips, a few cracked, laced tight down both sides over his huge chest; a rough faded-moss wool shirt beneath, its sleeves rolled to the elbow; dark umber hide trousers with scratched knees; sturdy umber boots",
+  "palette": [
+   [
+    "russet",
+    "#8f4b2c"
+   ],
+   [
+    "faded moss",
+    "#7c8452"
+   ],
+   [
+    "dark umber",
+    "#3b2c24"
+   ]
+  ],
+  "kit": "a gamekeeper's light crossbow with a double string and a small pouch of round shooting stones",
+  "variant": "stone-shooting crossbow",
+  "disposition": "Defiant",
+  "before": "A gamekeeper in a royal deer park",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain is wound three times round his torso, pulled taut across the hide scales on his great chest and pinning both upper arms to his sides, and a heavy iron cuff is locked on each ankle.",
+  "jobPiece": "stone-shooting crossbow",
+  "keepsake": "",
+  "work": "Marksman: knocks swinging wooden deer targets down with crossbow stones, scowling at the applause"
+ }
+]

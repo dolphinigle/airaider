@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Orc mountain-guide thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "Promises mean little to this practical orc mountain guide, who does whatever keeps her alive.",
+  "personality": "practical, cold, unsentimental, alert, self-reliant",
+  "expression": "a flat, measuring stare, mouth set in a hard line",
+  "face": "a hard, handsome adult orc face with cold pine-grey skin, a square jaw, wind-roughened cheeks, a high-bridged nose, firm unpainted lips, two short thick tusks, pointed ears, narrow steel-blue eyes, dark ash-brown hair in two tight braids pinned flat to her head",
+  "body": "athletic",
+  "bodyText": "toned climber's muscle, firm broad shoulders, strong forearms, a flat hard belly, powerful thighs and calves, cold pine-grey skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "knitted climbing jersey and close tights",
+  "clothes": "a scuffed glacier-grey knitted climbing jersey, skin-close with a high ribbed neck and long sleeves, one elbow darned in rust-red wool, tucked into close spruce wool tights worn thin at the knees, two worn hide straps crossing the chest to a broad hide climbing belt, rust-red ankle wraps over low nailed hide boots",
+  "palette": [
+   [
+    "glacier grey",
+    "#a7b1b8"
+   ],
+   [
+    "spruce",
+    "#2f4a45"
+   ],
+   [
+    "rust red",
+    "#a4472f"
+   ]
+  ],
+  "kit": "a grown snow leopard with thick pale-grey spotted fur, a long heavy tail and a plain hide collar",
+  "variant": "snow leopard",
+  "disposition": "Cold",
+  "before": "A mountain guide who led armies through snowy passes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist is joined to the other by a chain, and a flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a grown snow leopard",
+  "keepsake": "",
+  "work": "Priest: carries heavy offering stones to the altar, her leopard following"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Orc cattle-drover thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively orc cattle drover who makes friends quickly and turns dull evenings into dances.",
+  "personality": "lively, friendly, tireless, optimistic",
+  "expression": "a broad, toothy grin, cheeks lifted, eyes bright",
+  "face": "a sunny adult orc face with yellow-green skin, a wide round face with a firm chin, a snub nose with olive freckles, a big laughing mouth, two stubby white tusks, pointed ears, merry hazel eyes, thick russet hair in a messy side ponytail",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a soft bare midriff, round hips, sturdy walker's legs, sunny yellow-green skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, firm chest band of cream-and-chestnut patched cowhide laced shut behind with poppy-red cord, low-slung chestnut hide chaps with ragged fringed outer edges, strapped at the hips over snug cream cloth shorts, one torn knee crookedly stitched in poppy red, bare feet; shoulders, arms, midriff and upper thighs bare",
+  "palette": [
+   [
+    "cow cream",
+    "#efe3c8"
+   ],
+   [
+    "chestnut",
+    "#7d4526"
+   ],
+   [
+    "poppy red",
+    "#d9482b"
+   ]
+  ],
+  "kit": "a big, grown, shaggy black herding dog with a white chest patch and a rope collar",
+  "variant": "shaggy herding dog",
+  "disposition": "Cheerful survivor",
+  "before": "A cattle drover who walked herds to market",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a shaggy black herding dog",
+  "keepsake": "a poppy-red kerchief knotted round her neck",
+  "work": "Priest: leads the harvest blessing dance, her dog trotting round the circle"
+ }
+]

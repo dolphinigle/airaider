@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Wolfkin salt-mine guard thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold wolfkin guard who fights behind his shield and no longer cares who gives the orders.",
+  "personality": "cold, detached, obedient, efficient",
+  "expression": "blank, level stare, mouth closed",
+  "face": "a cold, handsome adult wolf's face with sand-coloured fur and a cream muzzle, a darker brown stripe running from the brow up between the ears, flat pale-grey eyes with dark rims, upright ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, lean-waisted and hard-muscled, sand-coloured fur with a cream furry chest, strong bare arms, firm abs, a straight sandy tail tipped in brown",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "square-panelled boiled-hide armour, sleeveless",
+  "clothes": "a sleeveless armour of stiff salt-bleached hide cut in large square panels laced edge to edge, covering his chest and belly and buckled shut down the front with three dark-tan straps, white salt crust along the seams, one shoulder panel cracked through, straight dusty-blue trousers patched at the shin, plain dark-tan low shoes",
+  "palette": [
+   [
+    "salt white",
+    "#cfc8b8"
+   ],
+   [
+    "dusty blue",
+    "#60758a"
+   ],
+   [
+    "dark tan",
+    "#7a5c3e"
+   ]
+  ],
+  "kit": "a short broad-bladed spear with a dark shaft and an oval shield woven of pale wicker",
+  "variant": "spear and wicker shield",
+  "disposition": "Resigned",
+  "before": "A hired guard at a salt mine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "An iron cuff is locked round each ankle over the trouser legs, the two joined by a short dark chain, and one plain iron cuff sits on his left wrist.",
+  "jobPiece": "short spear and oval wicker shield",
+  "keepsake": "",
+  "work": "Gladiator: catches blows on his wicker shield and ends bouts with one spear thrust",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Wolfkin trial-champion thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady wolfkin champion who fights with a war pick and shields whoever stands behind him.",
+  "personality": "steady, honourable, protective, quiet",
+  "expression": "calm, resolute gaze, mouth firmly closed",
+  "face": "a noble, handsome adult wolf's face with iron-grey fur, a white muzzle and throat, charcoal-black ears, steady forest-green eyes under level black brows, a calm closed mouth; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, towering and broad-shouldered, iron-grey fur with a white furry chest, heavy pecs and sculpted abs, thick arms, a full charcoal-tipped grey tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "long mail hauberk with a belted surcoat, knightly",
+  "clothes": "a knee-length hauberk of scratched steel mail with long sleeves, broken rings at the hem and one elbow, under a sleeveless worn-navy surcoat with a broad faded-yellow chevron across the chest, belted at the waist and frayed at the edges, plain steel shin plates strapped over dark boots",
+  "palette": [
+   [
+    "worn navy",
+    "#34466b"
+   ],
+   [
+    "scratched steel",
+    "#8e959c"
+   ],
+   [
+    "faded yellow",
+    "#c2a44e"
+   ]
+  ],
+  "kit": "a one-handed steel war pick and a dented navy heater shield with a faded-yellow chevron",
+  "variant": "war pick and heater shield",
+  "disposition": "Enduring",
+  "before": "A baron's champion in trials by combat",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "war pick and heater shield",
+  "keepsake": "",
+  "work": "Gladiator: holds the line with his shield while weaker fighters recover behind him",
+  "mark": ""
+ }
+]

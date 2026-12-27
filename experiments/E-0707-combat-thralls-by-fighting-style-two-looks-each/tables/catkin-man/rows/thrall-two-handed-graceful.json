@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-1",
+  "name": "Catkin hired-duellist thrall",
+  "archetypeFamily": "penitent",
+  "twist": "Regret weighs on this quiet catkin duellist, who spares his rivals and asks for no comfort.",
+  "personality": "remorseful, quiet, merciful, disciplined",
+  "expression": "a sorrowful, lowered gaze with a closed mouth",
+  "face": "a finely cut adult black panther's face with soft black fur, a muzzle frosted with grey, high cheekbones, a long straight nose, small rounded ears and sad, pale silver-blue eyes; short sleek fur over his crown, no head hair",
+  "body": "lean",
+  "bodyText": "tall, lean furry build with long limbs, narrow hips and tight, wiry muscle, soft black fur, a grey-frosted furry chest, a long slim black tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a knee-length tunic-coat of ash-violet sackcloth, crossed over the chest and tied down the right side with bone-linen cords, a high closed neck, long narrow sleeves frayed at the wrists, a bone-linen patch on one elbow, soot-grey cloth wound close round both legs to the ankle, bare feet",
+  "palette": [
+   [
+    "ash violet",
+    "#77707f"
+   ],
+   [
+    "bone linen",
+    "#cfc4ae"
+   ],
+   [
+    "soot grey",
+    "#4a474b"
+   ]
+  ],
+  "kit": "a long, straight, slender two-handed sword with a plain steel ring guard and a soot-grey cloth-wrapped grip",
+  "variant": "ring-guard longsword",
+  "disposition": "Resigned",
+  "before": "A hired duellist who settled rich men's quarrels",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain dark iron cuff closed round each wrist, the two cuffs separate, with no chain between them.",
+  "jobPiece": "a long straight two-handed sword",
+  "keepsake": "",
+  "work": "Gladiator: disarms his opponents with clean, careful strokes and spares every one"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Catkin sword-dancer thrall",
+  "archetypeFamily": "lecher",
+  "twist": "Warm and teasing, this catkin sword dancer enjoys arena life, good company and an admiring look.",
+  "personality": "flirtatious, warm, playful, contented",
+  "expression": "a lazy, inviting smile with half-lowered eyes",
+  "face": "a seductive adult jaguar's face with deep golden fur and crisp black rosettes, a cream muzzle, a dark nose, a strong smooth jaw, warm honey-gold eyes and one gold hoop earring; long wavy black hair gathered in a low tail behind his ears",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, firm chest, trim waist, strong dancer's thighs, deep golden fur with black rosettes, cream furry belly, a long spotted tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open back and sides",
+  "clothes": "a hip-length faded burgundy silk dance tunic, high-necked and sleeveless, its back and both sides cut open to the waist over his bare golden fur, tarnished-gold braid fraying along the edges, loose dusky-cream trousers darned at one knee and gathered into burgundy ankle cuffs, worn flat burgundy slippers",
+  "palette": [
+   [
+    "faded burgundy",
+    "#8a3f52"
+   ],
+   [
+    "tarnished gold",
+    "#b08d48"
+   ],
+   [
+    "dusky cream",
+    "#d8c7a4"
+   ]
+  ],
+  "kit": "a long two-handed moon sabre with a curved, broad-tipped blade and a red tassel at the pommel",
+  "variant": "two-handed moon sabre",
+  "disposition": "Content in slavery",
+  "before": "A banquet sword dancer in a rich merchant city",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin brown rawhide collar sits loosely round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a tasselled two-handed moon sabre",
+  "keepsake": "",
+  "work": "Gladiator: dances through each bout with sweeping sabre turns and flirts with the front rows"
+ }
+]

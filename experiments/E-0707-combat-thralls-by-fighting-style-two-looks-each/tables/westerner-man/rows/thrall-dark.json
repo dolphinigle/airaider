@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "European town-burglar thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A smooth European burglar who smiles pleasantly, learns the guards' habits and quietly plans his way out.",
+  "personality": "smooth, patient, observant, cunning",
+  "expression": "a pleasant closed-lip smile with watchful, narrowed eyes",
+  "face": "a European face with fair skin, a slim pointed chin, a long fine nose, hollow cheeks and a clean-shaven jaw; dark-brown hair in a long fringe swept to one side, short at the back; thin arched brows; narrow yellow-green eyes",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a flat hard stomach, narrow hips, long limbs and corded forearms; fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide jerkin and breeches",
+  "clothes": "a scuffed blackberry hide jerkin with long tight sleeves and a low open collar, laced close down both sides with dull-lime cord, matching blackberry hide breeches laced along the outer legs, rubbed pale at the knees, one elbow patched in soot-black cloth, soft split soot-black ankle boots",
+  "palette": [
+   [
+    "blackberry",
+    "#43304f"
+   ],
+   [
+    "soot",
+    "#2f2d33"
+   ],
+   [
+    "dull lime",
+    "#9da35a"
+   ]
+  ],
+  "kit": "a pair of long, grasping hands made of living shadow, stretching out from his own fingertips",
+  "variant": "grasping shadow hands",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A burglar who robbed rich town houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle closes on each wrist, the two joined by a short chain, and a thin rawhide collar sits on his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of shadow hands",
+  "keepsake": "",
+  "work": "Mage: sends shadow hands to fetch spell books from the highest shelves"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "European night-timekeeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A European night timekeeper of few words, cool on the outside and quietly considerate of tired people.",
+  "personality": "calm, reserved, precise, quietly considerate",
+  "expression": "a cool, level gaze with a still, closed mouth",
+  "face": "a European face with very fair skin, a smooth clean-shaven jaw, a straight nose, a firm chin and full, unsmiling lips; straight, glossy black hair in a blunt cut to the jaw, parted in the middle; calm, heavy-lashed violet-grey eyes",
+  "body": "hunk",
+  "bodyText": "tall, muscular hunk build with broad square shoulders, a full chest, a narrow waist and strong hands; very fair skin on the throat and hands",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose moon-grey sackcloth blouse with a high plain neckband and billowing sleeves gathered into deep frayed cuffs, one shoulder mended in blue-black, tucked into full, sharply pleated blue-black trousers that fall to the ankles like a skirt, a broad muted-wine cloth waistband wound flat, plain blue-black cloth shoes",
+  "palette": [
+   [
+    "blue black",
+    "#252c40"
+   ],
+   [
+    "moon grey",
+    "#aab0bb"
+   ],
+   [
+    "muted wine",
+    "#6a3b4b"
+   ]
+  ],
+  "kit": "a dark wooden hourglass as long as his forearm, its black sand drifting out as slow ribbons of shadow",
+  "variant": "black-sand hourglass",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A timekeeper who kept a castle's night hours",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A single riveted band of rough dark iron sits as a collar over the blouse's high neckband, its front smooth and plain all the way round.",
+  "jobPiece": "an hourglass of black sand",
+  "keepsake": "",
+  "work": "Mage: turns his hourglass to spread soft darkness over the resting mages"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Dragonkin dragon-stable-keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Few words and fewer smiles come from this cool dragonkin stable keeper, whose turquoise dragon understands her perfectly.",
+  "personality": "cold, silent, capable, proud, loyal to her dragon",
+  "expression": "a level, unreadable look with closed lips",
+  "face": "an angular adult face with cool fair skin, a clean strong jaw, a high-bridged nose, a wide firm mouth and dark straight brows; still aqua eyes with slit pupils; aquamarine hair, straight and hip-length, in a sleek high tail; long straight turquoise horns angled back",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; cool fair skin, a long turquoise dragon tail covered in scales, heavy at the base, with a tall spined crest",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "hide riding bodice and fitted breeches",
+  "clothes": "a faded turquoise hide riding bodice moulded close from throat to hip and shut with a row of small dull hooks, long tight sleeves scuffed pale at the elbows, narrow pale-sand piping along the seams, fitted deep-slate riding breeches with worn pale-sand patches inside the knees, and tall scratched slate hide riding boots",
+  "palette": [
+   [
+    "faded turquoise",
+    "#4c9490"
+   ],
+   [
+    "deep slate",
+    "#37444f"
+   ],
+   [
+    "pale sand",
+    "#cdbf9e"
+   ]
+  ],
+  "kit": "a grown turquoise dragon spirit, tiger-sized and sleek, with a spined crest and calm aqua eyes",
+  "variant": "turquoise dragon spirit",
+  "disposition": "Cold",
+  "before": "A keeper of a queen's dragon stables",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Iron manacles close round both her wrists, joined by a long dark chain, with a close-fitting iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a grown turquoise dragon spirit",
+  "keepsake": "",
+  "work": "Priest: lights the tall shrine braziers with her dragon's quiet turquoise fire"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Dragonkin dragon-race gambler thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "Threats only amuse this rowdy dragonkin racing gambler, who bares her teeth beside her soot-grey dragon.",
+  "personality": "defiant, rowdy, daring, scornful, loyal to her dragon",
+  "expression": "a fierce glare over a mocking, fanged grin",
+  "face": "a bold adult face with tawny brown skin, a strong chin, a short broad nose and a wide, full mouth; fiery orange-red eyes with slit pupils; ash-grey hair with orange roots, swept long over one shaved side; thick soot-black horns raked back to jagged tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm waist and round hips; tawny brown skin, a heavy soot-grey dragon tail covered in scales with sharp spikes",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless burlap-brown racing vest with a high ragged collar, torn open down the front over tight, faded-orange cloth wraps bound firmly across the chest; low-slung, loose soot-grey trousers with shredded hems, held by a knotted orange rag; arms, midriff and feet bare",
+  "palette": [
+   [
+    "burlap brown",
+    "#8a6f4e"
+   ],
+   [
+    "faded orange",
+    "#bd6f3b"
+   ],
+   [
+    "soot grey",
+    "#4a4a4d"
+   ]
+  ],
+  "kit": "a grown soot-grey dragon spirit, tiger-sized, with ragged wings, ember-orange eyes and smoke curling from its jaws",
+  "variant": "soot-grey racing dragon",
+  "disposition": "Defiant",
+  "before": "A gambler who raced dragons for money",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy riveted iron collar sits round her neck, with a short thick chain running from it to a rough iron cuff on each wrist so her fists stay close below her chin, and a single iron fetter is locked on her left ankle.",
+  "jobPiece": "a soot-grey dragon spirit",
+  "keepsake": "",
+  "work": "Priest: lights the great altar braziers with her dragon's fire, grinning at startled worshippers"
+ }
+]

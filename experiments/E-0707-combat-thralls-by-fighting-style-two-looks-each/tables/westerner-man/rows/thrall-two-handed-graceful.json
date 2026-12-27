@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "European marquis thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud European marquis who treats the arena as calmly as the royal guard he once commanded.",
+  "personality": "proud, composed, distant, disciplined",
+  "expression": "a cool, level gaze, chin slightly raised",
+  "face": "a handsome adult European face, very fair skin, long straight dark-gold hair worn loose to the chest, clean-shaven, a slim straight nose, high cheekbones, a fine firm jaw, thin level brows, cool blue eyes",
+  "body": "slender",
+  "bodyText": "tall and slim with a narrow waist, long legs, straight shoulders and light, firm muscle, very fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted court waistcoat and close hose",
+  "clothes": "a threadbare silver-blue brocade court waistcoat fitted like a second skin from throat to hip, hooked shut along the right side with tarnished silver hooks, long tight midnight-blue sleeves with frayed cuffs, a low standing collar, close midnight-blue hose, scuffed flat midnight-blue court shoes with tarnished silver buckles",
+  "palette": [
+   [
+    "silver blue",
+    "#8fa3bd"
+   ],
+   [
+    "midnight blue",
+    "#27305a"
+   ],
+   [
+    "tarnished silver",
+    "#8d9096"
+   ]
+  ],
+  "kit": "a long palace glaive, its slender curved blade engraved with scrolling leaves, on a dark blue shaft",
+  "variant": "engraved palace glaive",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A marquis who commanded a queen's glaive guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim hinged iron collar round his neck, its front smooth and plain all the way round, and a rough dark iron manacle on each wrist, the two joined by a long chain.",
+  "jobPiece": "an engraved palace glaive",
+  "keepsake": "a silver signet ring on a thin cord",
+  "work": "Gladiator: turns aside every attack with slow, exact sweeps of his glaive"
+ }
+]

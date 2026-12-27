@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Mediterranean mountain-rebel thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "Chains have only made this fiery Mediterranean mountain rebel louder, and lightning answers when she shouts.",
+  "personality": "fiery, stubborn, loud, brave",
+  "expression": "a fierce glare with bared teeth",
+  "face": "a Mediterranean face with olive skin, a strong straight nose, sharp cheekbones, a firm chin and thick angled dark brows; red-black hair in a spiky high ponytail with short jagged strands at the temples; blazing amber-gold eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, olive skin on the bare arms, one bare shoulder and the legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded storm-violet wool tunic fastened over one shoulder, the other shoulder bare, pulled snug to the body by a wide dark-brown hide belt and ending in a torn hem at mid-thigh, short brown breeches beneath, dull-yellow cloth strips bound tight round both shins, worn rope sandals",
+  "palette": [
+   [
+    "faded storm violet",
+    "#6c6391"
+   ],
+   [
+    "dull yellow",
+    "#cfb258"
+   ],
+   [
+    "dark brown",
+    "#4a3b35"
+   ]
+  ],
+  "kit": "a short two-pronged bronze fork with forked violet-white lightning leaping between its prongs",
+  "variant": "bronze lightning fork",
+  "work": "Mage: calls down storm bolts to charge the tower's great copper rods",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A goatherd who led a mountain tax revolt",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, pulled taut to an iron ring between her shoulder blades, and a heavy iron cuff is locked on each wrist.",
+  "jobPiece": "a two-pronged bronze fork",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Tribal eel-fisher thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "Tender and loyal, a Tribal river fisher sends her eels of lightning to protect the household she loves.",
+  "personality": "tender, loyal, gentle, protective",
+  "expression": "a warm, soft smile with shining eyes",
+  "face": "a Tribal face with warm brown skin, round high cheekbones, a broad soft nose, full smiling lips and a dimple in each cheek; dark brown curls gathered in one full puff at the crown; large warm brown eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm brown skin on the bare arms, back, sides and legs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a cut-out leotard with bare legs",
+  "clothes": "a bare-legged leotard of soft river-teal hide, faded along the seams, with broad shoulder straps, a low back and a rounded cut-out at each side of the waist, a long yellow-ochre fringe along the neckline, rows of clay-brown beads down the front, a few missing, a thin beaded band at one ankle",
+  "palette": [
+   [
+    "faded river teal",
+    "#4f8a88"
+   ],
+   [
+    "yellow ochre",
+    "#c99a48"
+   ],
+   [
+    "river-clay brown",
+    "#7d5a47"
+   ]
+  ],
+  "kit": "three slim eels made of bright blue-white lightning, swimming through the air around her hands",
+  "variant": "lightning eels",
+  "work": "Mage: sends glowing eels through the tower to light its dark lamps",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A river fisher who caught eels by night",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plaited reed cord is tied loosely round her left wrist.",
+  "jobPiece": "swimming eels of lightning",
+  "keepsake": "a string of river-shell beads"
+ }
+]

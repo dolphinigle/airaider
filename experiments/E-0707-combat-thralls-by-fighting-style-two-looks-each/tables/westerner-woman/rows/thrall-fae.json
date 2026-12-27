@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "European hat-maker thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "Fashion, gossip and new friends keep this chatty European hat maker cheerful, whatever the arena brings.",
+  "personality": "chatty, cheerful, fashionable, friendly",
+  "expression": "a bright, open smile with lively, interested eyes",
+  "face": "a European face, a grown woman's heart shape with peachy fair skin, high rounded cheekbones, a small straight nose and glossy pink lips; bright blue eyes with long curled lashes; honey-gold hair in bouncing ringlets past the shoulders, tied at one side with a soft-mint ribbon",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; peachy fair skin on her bare forearms and calves",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted shop dress with puffed sleeves",
+  "clothes": "a faded raspberry wool shop dress cut tight from its small round neckline to the knee, buttoned down one side with one button missing, short puffed sleeves edged in pale lemon, a soft-mint sash tied in a flat bow at the back, a darned patch near the hem, and scuffed flat mint cloth shoes",
+  "palette": [
+   [
+    "faded raspberry",
+    "#b8557a"
+   ],
+   [
+    "soft mint",
+    "#a5cbb5"
+   ],
+   [
+    "pale lemon",
+    "#e9dc9e"
+   ]
+  ],
+  "kit": "a slim wooden wand trailing long mint and lemon ribbons, circled by thumb-sized butterfly-winged fairies",
+  "variant": "fairy ribbon wand",
+  "heritage": "european",
+  "skin": "fair, peachy",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A hat maker with a fashionable town shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord is tied round her left wrist with one small plain wooden bead on it.",
+  "jobPiece": "a ribbon wand",
+  "keepsake": "",
+  "work": "Priest: ties bright blessing ribbons round visitors' wrists while her fairies sprinkle them with glamour"
+ }
+]

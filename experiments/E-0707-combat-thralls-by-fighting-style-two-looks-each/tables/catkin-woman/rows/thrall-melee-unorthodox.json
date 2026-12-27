@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Catkin pancake-cook thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, dreamy catkin pancake cook who swings her iron pan happily and forgets the score.",
+  "personality": "sweet, dreamy, cheerful, forgetful",
+  "expression": "a soft, faraway smile with slightly parted lips",
+  "face": "a delicate long oval adult face with rosy fair skin, slim cheekbones, a small straight nose and soft pink lips; wide-set, dreamy sky-blue eyes with slit pupils and pale lashes; strawberry-blonde hair in loose waves to the shoulder blades with soft bangs; fluffy white cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, a modest adult bust, a narrow waist, long legs and lightly muscled forearms, rosy fair skin; a fluffy white tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's dress with a checked apron",
+  "clothes": "a faded custard-yellow cotton cook's dress with a small round collar, short puffed sleeves, a buttoned front and a full skirt to just below the knee, under a washed-blue and white checked bib apron with a singed hem and one darned pocket, iron-grey knitted stockings and worn flat grey cloth shoes; forearms bare",
+  "palette": [
+   [
+    "custard",
+    "#ecd58a"
+   ],
+   [
+    "washed blue",
+    "#7f9fc0"
+   ],
+   [
+    "iron grey",
+    "#55565a"
+   ]
+  ],
+  "kit": "a broad, heavy round iron griddle pan with a long iron handle and a worn wooden grip",
+  "variant": "iron griddle pan",
+  "disposition": "Cheerful survivor",
+  "before": "A pancake cook on a busy town square",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long-handled iron griddle pan",
+  "keepsake": "",
+  "work": "Gladiator: swings her iron pan in wide, happy circles and knocks swords aside"
+ }
+]

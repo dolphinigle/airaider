@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-1",
+  "name": "Dragonkin fossil-collector thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "Ancient creatures delight this withdrawn dragonkin fossil collector, who forgets to be nervous while explaining their bones.",
+  "personality": "shy, studious, curious, gentle, easily absorbed",
+  "expression": "a bashful, sidelong look with a faint blush and a small smile",
+  "face": "a delicate, long adult face with pale sallow-beige skin, a narrow nose, soft thin lips and light shadows under large hazel eyes with slit pupils; round wire spectacles; long, tangled dull petrol-blue hair pushed behind her ears; slender, smooth fossil-cream horns curving back",
+  "body": "slender",
+  "bodyText": "a tall, willowy build with long legs and a narrow waist; pale sallow-beige skin, a long petrol-blue dragon tail covered in scales, heavy at the base, with bony plates",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a huge dust-brown wool shawl-poncho draped from neck to knees in one wide bell shape, pinned shut at the throat with a plain bone pin, a broad fossil-cream band and long, tangled fringe round its edge; beneath it a plain dull-petrol sackcloth underdress with long, narrow sleeves and a frayed ankle hem, flat cloth shoes",
+  "palette": [
+   [
+    "quarry dust",
+    "#9b866c"
+   ],
+   [
+    "fossil cream",
+    "#d2c6a8"
+   ],
+   [
+    "dull petrol",
+    "#41606b"
+   ]
+  ],
+  "kit": "floating, pale blue ghostly bones of ancient sea beasts: a long-jawed skull, curved ribs and paddle-shaped fins",
+  "variant": "ghostly sea-beast bones",
+  "disposition": "Shy",
+  "before": "A fossil collector who lived among her cabinets",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "floating ghostly sea-beast bones",
+  "keepsake": "a small spiral fossil on a cord, worn over her shawl",
+  "work": "Priest: arranges holy relics in their cases, whispering each bone's story to visitors"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Dragonkin ghost-perfumer thrall",
+  "archetypeFamily": "schemer",
+  "twist": "Sweet words and patient plans serve this elegant dragonkin perfumer, who keeps useful ghosts in her bottles.",
+  "personality": "charming, calculating, patient, elegant, observant",
+  "expression": "a sweet, closed-lip smile with knowing, half-lidded eyes",
+  "face": "a refined adult face with smooth almond skin, sculpted cheekbones, a slim, gently arched nose and full rose-brown lips; knowing rose-gold eyes with slit pupils; glossy amethyst hair in an elaborate low chignon, one long curl falling free; polished dark-amethyst horns sweeping back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist and wide, rounded hips; smooth almond skin, a thick peacock-green dragon tail covered in smooth scales, heavy at the base",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed silk blouse with cleavage window and wide trousers",
+  "clothes": "a softly draped smoky-amethyst silk blouse, high at the neck with a teardrop cleavage window, its back open to the waist and its full sleeves gathered at the elbow, rubbed thin along the folds; tucked into very wide, high-waisted, pleated trousers of faded peacock-green silk with an antique rose-gold braid waistband and scuffed hems, green slippers",
+  "palette": [
+   [
+    "faded peacock green",
+    "#2f6f63"
+   ],
+   [
+    "smoky amethyst",
+    "#7a6590"
+   ],
+   [
+    "antique rose-gold",
+    "#b88a72"
+   ]
+  ],
+  "kit": "three cut-glass perfume bottles with rose-gold stoppers, a pale violet ghost curling like scented mist from one",
+  "variant": "ghost perfume bottles",
+  "disposition": "Schemer",
+  "before": "A perfumer who supplied a city's rich widows",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, plain iron bracelet is locked round each of her bare wrists, with no chain between them.",
+  "jobPiece": "ghost-filled perfume bottles",
+  "keepsake": "",
+  "work": "Priest: anoints wealthy worshippers with scented oil, gently drawing out their secrets"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Slavic court-physician thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting Slavic court physician who corrects his own smallest error before anyone else can see it.",
+  "personality": "exacting, diligent, proud, disciplined",
+  "expression": "a cool, critical look with one brow slightly raised",
+  "face": "a sharply handsome adult Slavic face with fair, cool-toned skin, high flat cheekbones, a slim arched nose, a long firm chin and a clean-shaven jaw; sharp ice-green eyes under thin dark brows; neat dark-brown hair combed flat from a side part",
+  "body": "hunk",
+  "bodyText": "upright, broad-shouldered hunk build with a firm chest, flat defined stomach and long strong legs, smooth-toned fair skin with a cool cast",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "physician's coat",
+  "clothes": "a straight knee-length physician's coat in yellowed white linen, buttoned high to a stiff standing collar, faded crimson piping down the front and round the cuffs, one mismatched button and neatly darned elbows, plain dove-grey trousers thin at the knees, thin dove-grey cloth gloves and polished but cracked black shoes",
+  "palette": [
+   [
+    "yellowed white",
+    "#ddd5bf"
+   ],
+   [
+    "faded crimson",
+    "#8e3f45"
+   ],
+   [
+    "dove grey",
+    "#928f8c"
+   ]
+  ],
+  "kit": "an even fan of long, fine needles made of glowing crimson light, floating above an open palm",
+  "variant": "crimson light needles",
+  "heritage": "slavic",
+  "skin": "fair, cool-toned",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Earnest worker",
+  "before": "A court physician who treated a royal family",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a fan of crimson light needles",
+  "keepsake": "",
+  "work": "Mage: stitches torn spell scrolls whole with perfectly even threads of crimson light"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Nordic siege-mage thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Nordic war mage who lost his old company and now guards his new one closely.",
+  "personality": "grave, protective, loyal, weary",
+  "expression": "a tired, watchful look with a faintly furrowed brow",
+  "face": "a hard, handsome adult Nordic face with pale fair skin, a once-broken nose, deep-set eyes, hollowed cheeks and a wide strong jaw; tired deep-blue eyes under low straight brows; cropped iron-blond hair and a short full iron-blond beard",
+  "body": "bara",
+  "bodyText": "huge bara build with a deep chest, sculpted abs and massive arms, pale fair skin, a broad healed burn scar down the right shoulder and arm",
+  "mark": "body scar: a broad healed burn down the right shoulder and arm",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shrunken ash-rose undershirt of ribbed wool with a high close neck, stretched tight over the chest, abs and arms, its long sleeves torn off ragged at mid-forearm, the right shoulder seam split wide open, a flat band-grey cloth waistband, close dark-umber trousers bound from ankle to knee in grey cloth, low umber boots",
+  "palette": [
+   [
+    "ash rose",
+    "#a07a78"
+   ],
+   [
+    "band grey",
+    "#77757a"
+   ],
+   [
+    "dark umber",
+    "#4b3b34"
+   ]
+  ],
+  "kit": "a great two-handed war hammer shaped entirely from solid, glowing crimson light",
+  "variant": "crimson light hammer",
+  "heritage": "nordic",
+  "skin": "fair, pale",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Devoted",
+  "before": "A battle mage who survived a hopeless siege",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A heavy iron cuff sits on each bare wrist, the two joined by a dark iron chain, with a rough rawhide collar over the high neck of his shirt.",
+  "jobPiece": "a great hammer of crimson light",
+  "keepsake": "a faded grey company ribbon tied over the sleeve on the left upper arm",
+  "work": "Mage: shields the younger mages with a crimson barrier during dangerous spell trials"
+ }
+]

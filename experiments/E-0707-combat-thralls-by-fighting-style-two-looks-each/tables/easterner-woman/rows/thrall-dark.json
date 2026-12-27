@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Korean rooftop-thief thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rebellious Korean rooftop thief who mocks the overseers and shares whatever she steals.",
+  "personality": "rebellious, mocking, daring, generous",
+  "expression": "a crooked, mocking sneer under a hard glare",
+  "face": "a Korean face, a grown woman with fair skin, a lean angular face with high flat cheekbones, a sharp chin and a straight narrow nose; mocking lime-green single-lidded eyes; violet hair swept over one side to the jaw, the other side shaved close",
+  "body": "slender",
+  "bodyText": "fair skin, a lean, long-legged climber's figure, a narrow waist, firm bare sides and wiry bare arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged faded-black sleeveless tunic pulled on over the head, its pointed hood thrown back, the neck plunging to the breastbone and loosely laced with toxic-green cord, both sides slashed from underarm to hip and laced the same way over bare skin; tight asphalt-grey breeches ripped across one knee, grey cloth foot wraps",
+  "palette": [
+   [
+    "faded black",
+    "#2a2a30"
+   ],
+   [
+    "toxic green",
+    "#7fae3e"
+   ],
+   [
+    "asphalt grey",
+    "#6a6d73"
+   ]
+  ],
+  "kit": "a cluster of long-fingered grasping hands made of living shadow, edged in faint green light",
+  "variant": "shadow-hand magic",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A rooftop thief in the old capital",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "She wears a rough iron collar with short blunt spikes, an iron cuff on each wrist chained up close to the collar, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "grasping hands of living shadow",
+  "keepsake": "",
+  "work": "Mage: snatches stray curses out of the air with her shadow hands"
+ }
+]

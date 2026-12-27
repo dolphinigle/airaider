@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Catkin mathematician thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "Absorbed in his proofs, this brilliant catkin mathematician barely notices the crowd around him.",
+  "personality": "brilliant, absorbed, restless, precise",
+  "expression": "an intent stare and a slight, excited smile",
+  "face": "handsome adult silver tabby house cat's face, silver fur with bold black swirls on the cheeks, a white chin and muzzle, a dark-pink nose, tall pointed ears, keen yellow eyes; messy dark-grey hair growing out of his crown fur and falling over one eye",
+  "body": "lean",
+  "bodyText": "lean furry build, slim waist, light firm muscle, fine long-fingered hands, silver tabby fur with black swirls, white chest, a long ringed tail",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted court jacket and tight hose",
+  "clothes": "a snug, hip-length court jacket of faded mustard wool, buttoned to a flat square collar, close through the chest and slim waist, with wide cuffs of balding olive velvet, one button missing and ink spots on the right sleeve, tight ink-brown hose showing his lean legs, scuffed olive cloth shoes",
+  "palette": [
+   [
+    "dull mustard",
+    "#b8964b"
+   ],
+   [
+    "faded olive",
+    "#74754a"
+   ],
+   [
+    "ink brown",
+    "#46382f"
+   ]
+  ],
+  "kit": "floating circles, triangles and cubes drawn in thin lines of glowing crimson light",
+  "variant": "crimson geometric figures",
+  "disposition": "Obsessive",
+  "before": "A mathematician at a merchant prince's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a slim, plain iron cuff on each wrist, just below the velvet sleeve cuffs, with no chain between them.",
+  "jobPiece": "a floating cube of crimson light",
+  "keepsake": "",
+  "work": "Mage: measures new spell circles with fine crimson lines and corrects every angle"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Catkin rope-maker thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-spoken catkin rope maker who works patiently and handles everyone with care.",
+  "personality": "gentle, patient, soft-spoken, obedient, careful",
+  "expression": "a soft, closed-mouth smile, eyes kind and attentive",
+  "face": "kind, handsome adult orange tiger's face, deep amber-orange fur with thick black stripes, a white muzzle and chin, a pink nose, small rounded ears, kind green eyes; thick auburn hair growing out of his crown fur, drawn back into a short tail",
+  "body": "bear",
+  "bodyText": "bear furry build, huge and heavy, broad soft chest, big round belly, thick arms, deep amber-orange fur with black stripes, white chest and belly",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy, hip-length smock of dull-blue quilted cloth, padded thick over the shoulders and belly, closed up the front to a low round neck with five brown wooden toggles, wide sleeves turned back at the forearm, stuffing showing at one split seam, loose worn-cream trousers with frayed hems, plain rope sandals",
+  "palette": [
+   [
+    "dull blue",
+    "#6a809a"
+   ],
+   [
+    "worn cream",
+    "#d5c8a8"
+   ],
+   [
+    "toggle brown",
+    "#7d5a3f"
+   ]
+  ],
+  "kit": "thick, tightly twisted ropes of glowing crimson light, rising in loose coils off one open palm",
+  "variant": "crimson light ropes",
+  "disposition": "Docile",
+  "before": "A rope maker in a busy harbour town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single loose cord of undyed hemp is tied round his left wrist.",
+  "jobPiece": "a coil of crimson light rope",
+  "keepsake": "",
+  "work": "Mage: twists crimson light into strong cords that hold floating crystals steady"
+ }
+]

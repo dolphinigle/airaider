@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Chinese umbrella-maker thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "He would rather be home making umbrellas, this mild Chinese craftsman, but he shelters whoever needs him.",
+  "personality": "mild, modest, resigned, dependable",
+  "expression": "a small, rueful smile with tired, gentle eyes",
+  "face": "a Chinese face with light skin, a strong oval jaw, a straight nose with a rounded tip, full lips, level soft brows and warm soft-brown eyes with gentle lids; chestnut hair in one loose, thick plait over the shoulder, short strands loose at the brow; clean-shaven",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad shoulders, a full firm chest, a flat hard stomach, solid upper arms and strong craftsman's hands, light skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a faded lotus-pink cotton shirt with a low standing collar and a row of knotted cloth buttons down the front, stretched tight across his chest and upper arms, the shoulder seams darned in oiled-paper gold thread, the long sleeves rolled to the elbow; straight warm-brown cotton trousers, worn pale at the knees; plain brown cloth shoes",
+  "palette": [
+   [
+    "faded lotus pink",
+    "#c98f98"
+   ],
+   [
+    "oiled-paper gold",
+    "#cda85a"
+   ],
+   [
+    "warm brown",
+    "#705241"
+   ]
+  ],
+  "kit": "a large golden oiled-paper umbrella with bamboo ribs that opens into a wide dome of golden light",
+  "variant": "umbrella of golden light",
+  "work": "Priest: shelters the sick beneath his glowing umbrella until their pain eases",
+  "heritage": "chinese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "An umbrella maker with a canal-side shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is knotted round his waist, with one small, plain, blank wooden tag hanging at his left hip.",
+  "jobPiece": "an oiled-paper umbrella that shields others with golden light",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Japanese temple-guard thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cool, distant Japanese temple guard for hire, dependable in any bout and attached to nobody.",
+  "personality": "cold, distant, disciplined, dependable",
+  "expression": "a flat, level stare with a closed mouth",
+  "face": "a Japanese face with fair skin, a hard square jaw, sharp high cheekbones, a long straight nose, thin firm lips and narrow, single-lidded pale grey eyes under low, straight ash-coloured brows; platinum hair cropped short and close at the sides; clean-shaven",
+  "body": "bara",
+  "bodyText": "towering bara build, a thick neck, very broad shoulders, a massive chest, sculpted abs, heavy arms and powerful thighs, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mail shirt with small steel plates",
+  "clothes": "a long worn-steel mail shirt to mid-thigh, closed to the base of the neck, rows of small square steel plates set into the mail over his chest and belly, flecked with rust and missing one plate at the ribs; elbow-length mail sleeves; a wide dull-gold cloth sash with frayed ends; faded black trousers bound at the shins; black split-toed boots",
+  "palette": [
+   [
+    "worn steel",
+    "#878d92"
+   ],
+   [
+    "dull gold",
+    "#b2924a"
+   ],
+   [
+    "faded black",
+    "#37363a"
+   ]
+  ],
+  "kit": "a short, chest-high spear with a plain black shaft and a straight blade of shining white-gold light",
+  "variant": "short spear of light",
+  "work": "Priest: lights the altar lamps at dusk with the tip of his shining spear",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A temple guard who served whoever paid",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A heavy, rough dark iron cuff is locked round his left wrist and another round his right wrist, the two separate, with no chain.",
+  "jobPiece": "a short spear with a blade of light",
+  "keepsake": ""
+ }
+]

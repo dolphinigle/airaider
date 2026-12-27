@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "European royal-bodyguard thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted European royal bodyguard who has given his master the same faithful heart he gave his king.",
+  "personality": "devoted, dutiful, protective, sincere",
+  "expression": "an earnest, attentive look with a small, proud smile",
+  "face": "a European face with fair skin, a wide square jaw, a cleft chin, a strong straight nose and thick level brows; dark-gold hair clipped short at the sides and brushed back on top; a full, neatly combed moustache; earnest brown-hazel eyes",
+  "body": "bara",
+  "bodyText": "towering bara build with a massive chest, sculpted abs, a thick neck, very broad shoulders and heavy arms; fair skin on the neck and hands",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted royal guardsman's coat",
+  "clothes": "a faded guard-white wool coat ending at mid-thigh, buttoned tight over the huge chest, with deep-crimson facings, a crimson stand collar and crimson cuffs, one fringed epaulette left on the right shoulder, the white cloth rubbed thin at the elbows, close boot-black trousers, tall cracked boot-black boots",
+  "palette": [
+   [
+    "faded guard white",
+    "#d9d5cd"
+   ],
+   [
+    "deep crimson",
+    "#8e2435"
+   ],
+   [
+    "boot black",
+    "#29272a"
+   ]
+  ],
+  "kit": "a tall, curved shield of clear, glowing crimson light spreading from his open palm",
+  "variant": "crimson light shield",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A bodyguard bound by blood oath to a king",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single red-brown cord is knotted round his left wrist.",
+  "jobPiece": "a shield of crimson light",
+  "keepsake": "",
+  "work": "Mage: shields the other mages with crimson light during dangerous spell tests"
+ }
+]

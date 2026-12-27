@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-2",
+  "name": "Elf dam-builder thrall",
+  "archetypeFamily": "born leader",
+  "twist": "Captives fall in behind this level-headed elf dam builder, who still looks every master in the eye.",
+  "personality": "level-headed, commanding, fair, unbowed",
+  "expression": "a steady, angry stare, jaw set, chin high",
+  "face": "a broad, commanding adult elf face with warm brown skin, pointed ears, full cheeks, a wide straight nose, full lips and a strong jaw; bright-green eyes under thick level brows; thick dark-bronze hair in short twists and a short, neatly boxed dark-bronze beard",
+  "body": "musclegut",
+  "bodyText": "massive musclegut build with huge shoulders, thick arms, a heavy broad chest and a big, firm round belly under warm brown skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy sandstone-coloured canvas tunic to mid-thigh, fastened on the left shoulder with a thick cord knot and leaving the right shoulder and half his chest bare, its edge ragged, a broad river-blue cloth belt under his round belly, earth-brown work trousers stained at the knees, thick-soled brown boots",
+  "palette": [
+   [
+    "sandstone",
+    "#c79e6c"
+   ],
+   [
+    "river blue",
+    "#3f73a0"
+   ],
+   [
+    "earth brown",
+    "#5b4331"
+   ]
+  ],
+  "kit": "a builder's brass plumb bob on a long cord, with floating squared stone blocks and rushing water",
+  "variant": "plumb line focus",
+  "disposition": "Defiant",
+  "before": "A dam builder who led three hundred workers",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One thick iron chain runs over his right shoulder, taut across his bare chest and under his left arm, with an iron collar round his neck, a short broken chain hanging from it, and an iron manacle on each wrist joined by a chain.",
+  "jobPiece": "a brass plumb bob on a cord",
+  "keepsake": "",
+  "work": "Mage: raises stone blocks and steers water up to the tower's cisterns"
+ }
+]

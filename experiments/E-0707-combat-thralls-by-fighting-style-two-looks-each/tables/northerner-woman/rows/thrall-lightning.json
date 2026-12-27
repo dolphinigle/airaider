@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Slavic city-mayor thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A steadfast Slavic city mayor who leads her fellow fighters and answers threats with rolling thunder.",
+  "personality": "steadfast, commanding, fair-minded, brave",
+  "expression": "a firm, level gaze with a confident closed mouth",
+  "face": "a Slavic face, a grown woman's, with even fair skin, wide high cheekbones, a straight strong nose, a rounded firm chin and full lips; clear blue eyes under straight dark brows; sleek, shoulder-length deep brown hair with one silver streak",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs on a tall, upright frame; even fair skin on her bare shoulder and arms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered robe of office with a side slit",
+  "clothes": "a floor-length faded purple robe of office draped from one shoulder over a fitted old-ivory bodice, the other shoulder and both arms bare, belted with a wide dull-bronze sash and slit at one side to mid-thigh; its old-ivory border is frayed and the hem torn, above worn flat bronze-brown sandals",
+  "palette": [
+   [
+    "faded purple",
+    "#6a5488"
+   ],
+   [
+    "old ivory",
+    "#e2d8bf"
+   ],
+   [
+    "dull bronze",
+    "#8f7444"
+   ]
+  ],
+  "kit": "a short ceremonial bronze mace with a ribbed round head, white-violet lightning crackling around it",
+  "variant": "lightning ceremonial mace",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A city mayor who kept the gates shut",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a long iron chain, and a flat rough hide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "lightning-charged bronze mace",
+  "keepsake": "a silver shoulder clasp from her old office, pinning her robe",
+  "work": "Mage: charges the tower's copper storm jars with slow, steady bolts"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Nordic ship's-mate thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Nordic ship's mate who snaps at kindness and secretly shares her supper with newcomers.",
+  "personality": "prickly, proud, stubborn, secretly kind",
+  "expression": "an angry glare with a faint blush, teeth set",
+  "face": "a Nordic face, a grown woman's, with sea-flushed fair skin, scattered freckles, broad cheekbones, a short upturned nose and a stubborn square chin; stormy blue-green eyes under fierce ginger brows; bright ginger hair in a high, spiky ponytail",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a toned waist, round hips and firm calves; sea-flushed fair skin, freckled over the shoulders and chest",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ripped storm-grey linen sailor's shirt with rolled sleeves, hanging open over a thick, tightly wrapped dull-navy chest band and a bare midriff; dull-navy breeches cut off raggedly above the knee, a frayed faded-yellow sash knotted at one hip, and bare feet; cleavage, waist and lower legs show",
+  "palette": [
+   [
+    "storm grey",
+    "#7b858f"
+   ],
+   [
+    "dull navy",
+    "#34435c"
+   ],
+   [
+    "faded yellow",
+    "#cdb458"
+   ]
+  ],
+  "kit": "a small copper arrow weathervane on a short wooden rod, crackling with yellow-white lightning",
+  "variant": "copper weathervane rod",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Defiant",
+  "before": "A ship's mate who read the coming storms",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar round her neck, an iron cuff on each wrist held up close to the collar by a short taut chain, and an iron cuff on her left ankle with a short broken chain hanging from it.",
+  "jobPiece": "crackling copper weathervane",
+  "keepsake": "a navy neckerchief from her old ship, tied round her upper arm",
+  "work": "Mage: calls storm lightning down the tower's copper rod and scolds careless helpers"
+ }
+]

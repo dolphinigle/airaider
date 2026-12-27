@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Korean sea-diver thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A demanding Korean diving-crew mistress who trains before sunrise and expects the same care from her companions.",
+  "personality": "strict, hardworking, fair, disciplined",
+  "expression": "a stern, measuring look with firmly set lips",
+  "face": "a Korean adult woman's face with sun-browned skin, a square jaw, wide high cheekbones, a short straight nose and firm natural lips; short wet-look black hair, combed straight back from a clear forehead; stern sea-blue single-lidded eyes under sharp dark brows",
+  "body": "athletic",
+  "bodyText": "a swimmer's toned body with firm broad shoulders, a hard flat waist and strong thighs, sun-browned skin on her bare arms and legs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short sleeveless diver's shift of thick washed-white cotton, held by one broad shoulder strap and cut straight across the chest, its ragged hem ending at the hips and a kelp-green patch at one side; a rope tied round the waist over ragged sea-black shorts to the upper thigh; one shoulder, arms, legs and feet bare",
+  "palette": [
+   [
+    "washed white",
+    "#dfe3df"
+   ],
+   [
+    "sea black",
+    "#26343b"
+   ],
+   [
+    "kelp green",
+    "#5d7150"
+   ]
+  ],
+  "kit": "a round kelp-green cast fishing net edged with small lead weights, with a long rope hand line",
+  "variant": "weighted cast net",
+  "work": "Marksman: nets a row of rolling wooden barrels with one wide, exact cast",
+  "heritage": "korean",
+  "skin": "sun-browned",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A sea diver who led a crew gathering shellfish",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord knotted round her left ankle.",
+  "jobPiece": "a weighted cast fishing net",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Roman statue-model thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "Sunny, simple and obedient, this handsome Roman stands wherever he is told and smiles at everybody.",
+  "personality": "sunny, simple, obedient, good-natured",
+  "expression": "a wide, open smile, bright eyes, not a worry",
+  "face": "a Roman face, fair glowing skin, thick honey-gold curls in a neat sculpted crop, clean-shaven, a straight classical nose running level from the brow, full lips, a rounded strong jaw with a dimpled chin, wide bright blue eyes",
+  "body": "hunk",
+  "bodyText": "statue-like muscle in perfect proportion, a broad smooth chest, clear abs, a narrow waist, long strong legs, fair glowing skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a pleated hero's kilt",
+  "clothes": "a bare oiled chest and bare arms, a short marble-white linen kilt in sharp narrow pleats ending high on the thigh, its hem edged with a faded-rose band and frayed at one side, a broad stiff belt with chipped gilt scales, worn tan hide sandals laced up to the knees",
+  "palette": [
+   [
+    "marble white",
+    "#e4dfd3"
+   ],
+   [
+    "chipped gilt",
+    "#b8943f"
+   ],
+   [
+    "faded rose",
+    "#c08a88"
+   ]
+  ],
+  "kit": "a short leaf-bladed bronze sword and a round, polished bronze shield with a plain raised rim",
+  "variant": "leaf-bladed sword, round shield",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A sculptor's model for statues of heroes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin smooth hide collar sits close round his neck, its front plain all the way round.",
+  "jobPiece": "a leaf-bladed sword and round shield",
+  "keepsake": "",
+  "work": "Gladiator: catches blow after blow on his bronze shield and smiles at the stands"
+ }
+]

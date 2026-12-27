@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Orc highland-king thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave, silent orc highland king who bears his chains upright and gives way to nobody.",
+  "personality": "grave, silent, proud, unyielding",
+  "expression": "a level, solemn gaze with a closed, firm mouth",
+  "face": "a noble, weathered adult orc face with stately deep-olive skin, a long high-bridged nose, strong cheekbones and a broad calm brow, long straight ivory tusks; long dark-gold hair, a full braided dark-gold beard; solemn topaz eyes",
+  "body": "bara",
+  "bodyText": "towering sculpted muscle, a massive chest, hard abs, a thick neck and powerful arms, stately deep-olive skin",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "bronze scale coat with lion shoulder plates",
+  "clothes": "a knee-length coat of overlapping dull-bronze scales, closed to the throat, dented at the ribs and missing a few scales at the hem, broad bronze shoulder plates shaped as lion faces, a torn worn-ivory wool cloak hanging behind, deep-pine wool sleeves and trousers, scuffed brown hide boots",
+  "palette": [
+   [
+    "dull bronze",
+    "#9b7434"
+   ],
+   [
+    "worn ivory",
+    "#dcd3bc"
+   ],
+   [
+    "deep pine",
+    "#2f4a3c"
+   ]
+  ],
+  "kit": "a heavy bronze royal mace, its flanged head blazing with white-gold sunlight",
+  "variant": "sunlit royal mace",
+  "disposition": "Captured noble",
+  "before": "A king who ruled a small highland clan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain is wound three times round his armoured torso and pins both upper arms to his sides, a broad riveted iron collar sits round his neck, and a separate rough iron cuff closes round each wrist.",
+  "jobPiece": "a heavy bronze royal mace",
+  "keepsake": "a plain bronze royal arm-ring on his right forearm",
+  "work": "Priest: raises his shining mace over kneeling visitors and grants them the sun's blessing"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Orc stained-glass-maker thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "Proud of honest craft, an orc stained-glass maker tends his shining shield with patient, careful hands.",
+  "personality": "patient, careful, proud, hard-working",
+  "expression": "a focused, quietly satisfied look",
+  "face": "a square, handsome adult orc face with medium jade skin, a large straight nose, heavy brows and fine creases beside the eyes, thick evenly worn tusks; dark-brown hair in a stubby tail, a broad dark-brown beard greying at the chin; keen teal eyes",
+  "body": "bear",
+  "bodyText": "a big, thickset bear build, heavy shoulders, a broad chest and solid belly, strong careful hands, medium jade skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "full-sleeved glazier's shirt with a hide shoulder yoke and wide pleated trousers",
+  "clothes": "a blousy grey-lilac linen work shirt with very full sleeves gathered into tight scorched cuffs, darned in ruby thread at one elbow, a broad scuffed brown hide yoke lying flat over the shoulders and upper chest, very wide pleated lead-grey wool trousers with a high waist and frayed hems, heavy worn work boots",
+  "palette": [
+   [
+    "grey-lilac",
+    "#8e86a0"
+   ],
+   [
+    "ruby",
+    "#a6354a"
+   ],
+   [
+    "lead grey",
+    "#5b6066"
+   ]
+  ],
+  "kit": "a round stained-glass shield with dark lead seams, casting ruby, blue and gold holy light",
+  "variant": "stained-glass shield",
+  "disposition": "Earnest worker",
+  "before": "A glass maker who built windows for great temples",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged dark iron collar sits close round his neck above the hide yoke, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a round stained-glass shield",
+  "keepsake": "a chip of blue glass on a cord at his neck",
+  "work": "Priest: casts coloured light through his glass shield to heal the sick"
+ }
+]

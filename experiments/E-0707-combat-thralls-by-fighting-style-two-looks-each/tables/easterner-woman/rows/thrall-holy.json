@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Chinese lotus-pond keeper thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful Chinese lotus-pond keeper who forgives her captors and ends every bout without cruelty.",
+  "personality": "peaceful, forgiving, patient, steady",
+  "expression": "a calm, forgiving smile with softened eyes",
+  "face": "a Chinese face, fair skin, a long graceful adult face with smooth cheekbones, a delicate straight nose and full pale-pink lips, calm water-green eyes under light arched brows, light copper hair, very long and straight, loosely tied near the ends",
+  "body": "slender",
+  "bodyText": "fair skin, a slim, long-limbed build, a graceful neck, a narrow waist, light muscle in the arms and calves",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose calf-length smock of pale-yellow linen with a modest round neckline and short wide sleeves, its skirt made of overlapping petal-shaped panels edged in faded lotus pink, pond-green patches along the frayed hem, a thin pond-green cord at the waist, feet bare",
+  "palette": [
+   [
+    "pale yellow",
+    "#eedf9c"
+   ],
+   [
+    "faded lotus pink",
+    "#d99aa5"
+   ],
+   [
+    "pond green",
+    "#6f8f72"
+   ]
+  ],
+  "kit": "a great open lotus blossom of golden light, as wide as a shield, floating above her palm",
+  "variant": "lotus of light",
+  "work": "Priest: heals tired pilgrims by bathing their hands in golden lotus light",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Serene",
+  "before": "A keeper of the lotus pond at a temple",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a lotus blossom of golden light",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-1",
+  "name": "Wolfkin bone-carver thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A quiet, devoted wolfkin tomb attendant who shows her care through service instead of words.",
+  "personality": "quiet, devoted, composed, precise, attentive",
+  "expression": "a still, level gaze with a faint softness at the lips",
+  "face": "a narrow, serene adult face with cool dark-brown skin, long smooth cheeks, a straight low-bridged nose, full unsmiling lips and fine lavender-grey brows; pale blue-white eyes; straight lavender-grey hair cut blunt at the shoulders; slim lavender-grey wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, a long neck, cool dark-brown skin, a neat lavender-grey wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "tomb attendant's fitted dress",
+  "clothes": "a bone-white wool tomb attendant's dress fitted close from shoulder to knee, a high ash-black collar and matching cuffs on long narrow sleeves, a straight row of small bone buttons down the front, a narrow dull-cornflower sash, ash-black stockings and flat black shoes; the elbows worn thin, the hem neatly darned",
+  "palette": [
+   [
+    "bone white",
+    "#ddd5c3"
+   ],
+   [
+    "ash black",
+    "#33323a"
+   ],
+   [
+    "dull cornflower",
+    "#7288b5"
+   ]
+  ],
+  "kit": "a flock of six palm-sized carved bone birds, flying with pale blue spirit light; a small bone-carving knife",
+  "variant": "carved bone birds",
+  "disposition": "Devoted",
+  "before": "A bone carver who tended a royal tomb",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied loosely round her throat over the high black collar, with nothing hanging from it.",
+  "jobPiece": "a small bone-carving knife",
+  "keepsake": "",
+  "work": "Priest: carves small bone charms for grieving families and hands them over silently"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Wolfkin grave-robber thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A sorrowful wolfkin grave robber who accepts her chains and now serves the dead she wronged.",
+  "personality": "remorseful, humble, quiet, honest, resigned",
+  "expression": "lowered, sorrowful eyes and a small, tired smile",
+  "face": "a handsome, square-jawed adult face with light brown skin, hollow cheeks, a slightly arched nose, a soft wide mouth and heavy copper brows; downturned grey-green eyes with faint shadows beneath; long, unkempt dull copper hair, half tied back; dull copper wolf ears",
+  "body": "curvy",
+  "bodyText": "a full bust, a clear waist and round hips, firm bare digger's shoulders and strong forearms, light brown skin, a shaggy, low-hanging dull copper wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a low-necked blouse of earth-brown sackcloth slipping off both shoulders, its drawstring neckline showing cleavage and its full sleeves torn open at the elbows, tucked into a long skirt of overlapping dull-sage and silver-grey burial-cloth strips that hang in uneven ragged points above the ankles, clay stains at the knees; feet bare",
+  "palette": [
+   [
+    "grave earth",
+    "#5c4a3d"
+   ],
+   [
+    "dull sage",
+    "#93a083"
+   ],
+   [
+    "old silver",
+    "#a6a5a0"
+   ]
+  ],
+  "kit": "three floating ancient burial blades of tarnished silver, wrapped in pale green ghost light; a short-handled iron grave spade",
+  "variant": "haunted burial blades",
+  "disposition": "Resigned",
+  "before": "A grave robber who regrets her thefts",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron fetter on each bare ankle is joined to the other by a walking chain, and a riveted iron collar round her neck has a short chain hanging down over the front of her blouse.",
+  "jobPiece": "a short-handled iron grave spade",
+  "keepsake": "a plain silver ring on a cord that she means to return",
+  "work": "Priest: lights a candle for each forgotten grave and asks its forgiveness"
+ }
+]

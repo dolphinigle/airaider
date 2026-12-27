@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-1",
+  "name": "Wolfkin ice-cellar worker thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy wolfkin ice-cellar worker who lived through a long famine and meets each bout calmly.",
+  "personality": "hardy, calm, practical, stubborn",
+  "expression": "a level, steady look with a firmly closed mouth",
+  "face": "a strong, attractive adult face with rosy fair skin, broad cheekbones, a short straight nose, a firm chin and wind-pinked cheeks; ice-green eyes under straight pale brows; frost-blond hair in a short, uneven shag; frost-white wolf ears",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a clear waist, round hips and sturdy thighs, rosy fair skin, a dense frost-white wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-laced one-piece hide work suit",
+  "clothes": "a plain one-piece work suit of thick, faded arctic-blue hide, fitted close from collarbone to ankle and laced shut down the front with dried-red cord, long tight sleeves, ice-grey patches stitched over the knees and elbows, hide rubbed pale at the hips, and blunt ice-grey felt ankle boots",
+  "palette": [
+   [
+    "faded arctic blue",
+    "#5c8db0"
+   ],
+   [
+    "ice grey",
+    "#cfd8dc"
+   ],
+   [
+    "dried red",
+    "#7a3a34"
+   ]
+  ],
+  "kit": "a matched pair of short ice picks conjured from clear, solid blue ice",
+  "variant": "ice magic, paired picks",
+  "disposition": "Enduring",
+  "before": "An ice-cellar worker in a famine-struck city",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is bound round each wrist with a short, slack length of rope between them, and a riveted band of dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of conjured ice picks",
+  "keepsake": "",
+  "work": "Mage: chips frost crystals from a block of enchanted ice and sorts them by strength"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Wolfkin war-mage thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A calculating wolfkin war mage who obeys for now and weighs each favour against her freedom.",
+  "personality": "calculating, composed, patient, unsentimental",
+  "expression": "a cool, measuring gaze with a faint, polite smile",
+  "face": "a narrow, severe and beautiful adult face with light brown skin, hollow cheeks, a long aquiline nose, thin lips and sharply angled brows; silver eyes; short steel-blue hair slicked straight back from a high forehead; steel-grey wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and light muscle, smooth light brown skin, a narrow steel-grey wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight, ankle-length gown cut from old tent-green army canvas, with a high folded neck and long, narrow sleeves reaching the knuckles, broad black-brown stitching down both side seams, a frost-grey rope belt tied flat at the waist, a frayed hem and black-brown cloth foot wraps",
+  "palette": [
+   [
+    "tent green",
+    "#737d62"
+   ],
+   [
+    "frost grey",
+    "#b9c2c6"
+   ],
+   [
+    "black-brown",
+    "#342c28"
+   ]
+  ],
+  "kit": "a dented pewter flask with an open neck, pouring out a low stream of freezing white mist",
+  "variant": "freezing mist, pewter flask",
+  "disposition": "Schemer",
+  "before": "A war mage who froze rivers for armies",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A hinged collar of rough dark iron is closed round her neck over the folded cloth, its front smooth and plain all the way round.",
+  "jobPiece": "a pewter flask of freezing mist",
+  "keepsake": "",
+  "work": "Mage: freezes half-finished spells in clear ice so the mages can study them"
+ }
+]

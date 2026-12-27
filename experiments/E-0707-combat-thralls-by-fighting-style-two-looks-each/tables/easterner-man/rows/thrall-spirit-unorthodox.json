@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Korean funeral-carver thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "Silent behind his wooden half-mask, a Korean funeral carver unnerves the crowd and cares tenderly for the dead.",
+  "personality": "silent, unnerving, patient, reverent",
+  "expression": "a cold, unblinking stare above the mask",
+  "face": "a Korean face with pale skin, a broad forehead, strong cheekbones and straight heavy brows; pale lavender single-lidded eyes; a plain dark walnut half-mask, smooth and unpainted, over the nose, mouth and jaw; black hair in one rope-thick braid down the back",
+  "body": "bara",
+  "bodyText": "towering bara build, massive shoulders, thick chest, sculpted abs, heavy arms with strong carver's hands, powerful thighs, pale skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a mourning-white hemp tunic to the hip, cut off one shoulder and bound tight round the chest and waist with dull-blue cords, its single long sleeve frayed at the cuff and its hem ragged; close ash-grey trousers with a walnut-brown patch on one thigh; white cloth foot wraps",
+  "palette": [
+   [
+    "mourning white",
+    "#d5cfbf"
+   ],
+   [
+    "dull blue",
+    "#56708f"
+   ],
+   [
+    "dark walnut",
+    "#4d3a2e"
+   ]
+  ],
+  "kit": "five hand-sized carved wooden funeral figures, haunted and faintly glowing pale blue, floating in a loose ring",
+  "variant": "haunted funeral figures",
+  "work": "Priest: carves small wooden guardians and sets them out for the newly dead",
+  "heritage": "korean",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A carver of wooden figures for funerals",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A broad collar of rough hide tied at the back with cord sits round his thick neck, its front smooth and plain all the way round, and his two wrists are roped together with a forearm's length of slack between them.",
+  "jobPiece": "a set of hand-sized haunted wooden funeral figures",
+  "keepsake": ""
+ }
+]
