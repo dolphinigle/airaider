@@ -18,7 +18,7 @@ The attached picture is the finished fort on flat magenta. Keep the fort as it i
 
 Behind the fort: {r['behind']}. In this season: {r[s]}. The land lies in three distances, each paler and softer than the one before, and is quieter than the fort, so the fort stands out. The same land is seen through the fort's open gate and windows.
 
-The ground the fort and its yard stand on: {r['ground']}. It meets the foot of the walls and fences naturally. Below it the earth is cut straight through and fills the bottom of the picture to its edges: {r['below']}.
+The ground the fort and its yard stand on: {r['ground']}. It meets the foot of the walls and fences naturally. Below it the earth is cut straight through and fills the bottom of the picture to its edges: {r['below']}. This cut earth is one calm mass in large simple shapes, darker and plainer than the rooms.
 
 The weather: {SKY[w]} The weather stays outdoors: in the air, on the roofs and in the yard. Its light falls on the roofs and the outer walls. The rooms inside stay dry and clearly lit.
 
