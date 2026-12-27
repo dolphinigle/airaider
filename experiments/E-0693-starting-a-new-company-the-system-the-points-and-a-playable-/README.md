@@ -2,10 +2,10 @@
 id: E-0693
 title: Starting a new company: the system, the points, and a playable try-out
 date: 2026-12-27
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With the designer's prices, is a rolled avatar worth the same as a built one?
-verdict:                  # one line, filled in when done: the answer
+verdict: No. A roll as in the game is worth about 58 points in the middle and 100 at the best of 20; the designer keeps free rolls and lets creating start at 40, aim for 100 and stretch to 160.
 decisions: [D-1103]
 commit:
 ---
@@ -36,4 +36,8 @@ The designer ruled two ways to make the avatar: free re-rolls, or 30 points to s
 
 ## Verdict
 
-Waits on the designer: the page is https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX, the document docs/design/new-company.md.
+The system is accepted (D-1103 point 2925): docs/design/new-company.md. A roll and a creation are not worth the same, and need not be: rolling is luck, creating is one exact person, and finished goals close the gap.
+
+## Next
+
+The screens' concept art ("For the concept art" in new-company.md).
