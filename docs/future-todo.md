@@ -1347,7 +1347,7 @@ The designer, verbatim: "add todo for v6 that the auto calculation for the quest
 ## FT-158: the Wasteland, the 14th land (D-1103 point 3182)
 
 The designer: "we are adding a new biome: Wasteland." What a land has in v6, to make for it (nothing is made yet):
-- **Events:** 10 that read the fort's land, and 42 more so that every other land has 10 too (point 3187): Volcanic and Taiga 6, Jungle, Tundra and Savanna 5, Desert 4, Riverlands, Hills and Marsh 3, Mountains and Plains 1; Forest and Waterside have theirs. **Written, in the final list** (e5374 to e5425, 2026-12-28); the pictures wait on the designer's yes to their plan (E-0553 README, last section).
+- **Events:** 10 that read the fort's land, and 42 more so that every other land has 10 too (point 3187): Volcanic and Taiga 6, Jungle, Tundra and Savanna 5, Desert 4, Riverlands, Hills and Marsh 3, Mountains and Plains 1; Forest and Waterside have theirs. **DONE: written, drawn, in the final list** (e5374 to e5425, 2026-12-28; E-0553 README, last section).
 - **The view round the fort:** concept picture, then the painted strips by season, its weathers (E-0700 HOWTO.md, land-and-sky.md).
 - **Settled (points 3181, 3213: it covers battlefields and old ruins):** the map (the dead land round the closed city and the endless battlefield) and the bonus, Mine +10%, Farm -10%.
 

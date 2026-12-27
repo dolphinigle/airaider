@@ -301,9 +301,9 @@ What we now believe, in a sentence or two. What it changes, and any decision it 
 
 Optional. The follow-up it suggests.
 
-## The events of the lands and the factions' regions (2026-12-28; points 3187, 3191; FT-158): ALL WRITTEN; the picture plan WAITS ON THE DESIGNER
+## The events of the lands and the factions' regions (2026-12-28; points 3187, 3191; FT-158): ALL WRITTEN, ALL DRAWN
 
-Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the five drawn, all 70 events with their 280 stories, the plan of the 65 pictures left.
+Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 70 pictures with their events, and all 280 stories.
 
 - **Same procedure as the full run:** one plan call with the whole guide, side by side (`lands.py plan`, `regions.py plan`: Opus medium); fresh readers on sense, sameness and "told already in the whole list" (`read`); replacements for what fell out (`refill`, 39 and 15 new ones), read again (`reread`), the last gaps by hand. Ideas: `table/run/l01-final.jsonl` (lands), `l02-final.jsonl` (regions), four to six standing incidents each.
 - **The mix:** lands 28 / 19 / 5 by star, 38 good, 14 bad, 4 Morale alone; regions 9 / 9, 13 good, 5 bad, 1 Morale alone. Every land has its missing seasons.
@@ -312,6 +312,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 - **The other 65, on "go ahead and write everything then."** (2026-12-28): batches l04 to l08 (`lands_cards.py`), `lands_in.py gather` builds `table/lands/new.jsonl` (70 events, 280 stories) and lays the hand mends over it (`table/lands/mends.json`: 41 stories, 33 of them told anew because a fresh reader found the same incident in the old list or in this set, the others new titles). `lands_in.py read [ids]` is the readers. What they still call alike at 3 of 5 was read and left: another land, another end.
 - **In the final list:** `lands_in.put_in()` runs last in `finalize.py`; `table/final/four.jsonl` has 5,425 events, the old 5,355 unchanged, 10 a land for all 14, 2 a faction's region.
 - **The picture plan** (art concept table): one story of each event, `table/art/lands65.jsonl` (`art_lean.py write lands65`, all 65 in one call, with the pilot's cast in the note). Men and women: 7 or 8 of each people, orc women 5. Read twice by `lands_art_read.py`; "the whale is missing" is no fault, the prompt carries the whole story.
-- **Next, on the designer's yes to the plan:** a point with the words, `approved` in `art-table.json` (the gate stops the drawing until then), prompts (`art_lean.py prompts lands65`), one picture on Codex and a look, then the other 64 (`lands_draw.sh`), Haiku (`lands_look.sh`), then filed with the other event pictures.
-- **Open:** the Wasteland's look (point 3184) is not picked; its ten are written for the old battlefield and the dead city of the world map (point 3181).
+- **Drawn (2026-12-28, plan approved in point 3213):** the 65 on the Codex subscription, eight at a time, about ten minutes, none refused. Haiku looked at each (`lands_look.sh`), then once more at every one it had doubted for a face too young or an extra hand: no child, no wrong limb. Four drawn again with one sentence more in the prompt (first tries in `raw/lands/tries`): e5395-3 (ducklings), e5412-3 (the ghost read as a teenage girl), e5432-3 (no giant spiders), e5417-4 (guards watched the theft).
+- **Filed** by `lands_file.py`: `/mnt/work/airaider-events/pics/STORY.webp`, the prompts beside, marked `lands` in `table/art/drawn.json`. The other three stories of each event have no picture, as everywhere in the list.
+- **The Wasteland is old battlefields and old ruins (point 3213)**; its ten events stand as written.
 

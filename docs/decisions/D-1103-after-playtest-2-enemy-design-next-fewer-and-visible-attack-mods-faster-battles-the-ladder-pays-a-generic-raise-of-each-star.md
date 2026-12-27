@@ -6372,6 +6372,14 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3208. **The world map is accepted: it is the game's core map** (2026-12-28, the designer; E-0704). The painted world with its nine kingdoms, twelve great cities and 360 places, as it stands after round 19; its home is `docs/design/world-map.md` with `world-map.json`. *Claude's reading:* the two small things asked about (the prison island before the sea fort, no courthouse painted) stay as they are. Verbatim: "LGTM this will do. save and record."; "this will serve as the game core map."
 
+3209. **The Wasteland is good; it is painted at full size (2026-12-28, the designer).** "wasteland good, go ahead and openai it."
+
+3210. **No gigantic stones or trees in front of the Forest and the Jungle (2026-12-28, the designer).** "forest has gigantic stone / tree which is weird. jungle too." So what stands on the front ground is of a natural size beside the fort, in every land: a trunk no thicker than the footpath is wide.
+
+3211. **Under the Riverlands' tenth floor lies water (2026-12-28, the designer).** "for the underground section at the very bottom should be water for this, just under the 10th floor."
+
+3212. **The Riverlands' draft B is picked (2026-12-28, the designer).** "riverlands B is good i think".
+
 3213. **The picture plan of the 65 land and region events is approved and they are drawn, one mixed story of each; the Wasteland is battlefields and old ruins (2026-12-28, the designer; E-0553, FT-158).** "ok sounds good. go ahead and draw, the usual, one event draw one variant for the mixed gender one. old battlefield is ok for wasteland. wasteland covers battlefield and old ruins." *Claude's:* the question of point 3184 which country it is, is settled by this; its strips (E-0700) may show both.
 
 3214. **The Captive Grounds are the captives' entertainment and rest; the Port is a cave port open to the sky at the back (2026-12-28, the designer, on E-0691 round 52; corrects point 3207).** "captive grounds concept is where captives get their entertainment / rest needs. not sleep. still not right." / "port is good", then "wait no / port is not good, port should open into the sky at the back / but through caves / its a cave port". So: the Captive Yard and Captive Grounds show how captives have fun and relax; the Port lies in a cave under the fort, its mouth at the back open onto sea and sky. *Claude's:* a puppet theater above ground, a dragon-head throwing game below, both behind a locked gate.
@@ -6381,3 +6389,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3216. **Picking the fort's spot needs no new mock: v6 puts the real world map into the accepted page** (2026-12-28, the designer; `screens/start-5-home.jpg`, [new-company.md](../design/new-company.md) "Home"). Verbatim: in point 3215.
 
 3218. **All 38 wolfkin men's splashes are drawn as the next pilot (2026-12-28, the designer; E-0707).** "ok pilot allt he wolfkin splashes", said after the full table of 663 art concepts was shown; then "no just the men pls". The wolfkin women and the other races wait for the yes to the table. Claude's change to `tools/art-gate.mjs` for it: a named part of a table (`part`) may be drawn on the designer's words when the whole table is written and read; a pilot before that stays at most 30.
+
+3218. **All 78 wolfkin thrall splashes are drawn as the next pilot (2026-12-28, the designer; E-0707).** "ok pilot allt he wolfkin splashes", said after the full table of 663 art concepts was shown. Men and women; the other races wait for the yes to the table. Claude's change to `tools/art-gate.mjs` for it: a named part of a table (`part`) may be drawn on the designer's words when the whole table is written and read; a pilot before that stays at most 30.
+
+3219. **The Captive Grounds keep some minor restraints; the rest of tier 4 is good (2026-12-28, the designer, on E-0691 round 53).** "captive grounds should still have some minor restraints around. looks good. go ahead and draw the rest." *Claude's reading:* "the rest" = tier 2's Captive Yard, whose cots I had asked about; every room of tiers 1 to 4 is drawn, and tiers 5 and 6 wait for their upgrades (point 2444).

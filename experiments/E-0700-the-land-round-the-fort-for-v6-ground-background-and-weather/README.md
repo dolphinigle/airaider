@@ -341,7 +341,14 @@ All on Codex, free.
 - **The Plains:** spring, autumn, winter (`pseason-*1`; 0 to 1 px from the summer), 3 layers each (`ps<season>-*1`), the deep ground (`deep-plains1`, join `deep-plains-join2`). The first join had a line (8.3, where the strip ended); `linecheck.py` caught it before anybody saw it; two new takes 4.0. `FROM=835` leaves out the turf edge above the join.
 - **The Wasteland:** two big ruins painted on a sheet (`wasteH-ruins1`, `2`), set in 5 persons high by `things.py`, made to belong (`whole-wasteH15`, all sizes x1.0 by `grew.py`). **Four layers:** mountains .12, far city .3, near ruins .5 (`WHclose`), front 1; the scene takes a fourth picture for any land (`CLOSE` in `taiga.js`). The first cut showed the leaning tower twice (left in the far city) and a dark patch in the near layer; both painted anew (`sp-waste-mid3`, `-close2`).
 - **Forest** A `whole-forest5`, B `whole-forest8`; **Jungle** `whole-jungle10`; **Riverlands** A `whole-riverlands4`, B `whole-riverlands7`. The first takes had grass and ferns a person high and more (only Riverlands 4 passed); mended once or twice ("cut the grass as short as a lawn"). Jungle 9 (0.7) is not shown. Jungle 1, 2 and Riverlands 1, 2 lacked the accepted landmarks (pyramid, waterfall; bridge, castle town) and are not shown.
-- **Waiting on the designer:** the Plains' seasons, the Wasteland, a pick for each new land; the money: Plains' rest 14 pictures $1.00.
+- **The designer:** points 3209 to 3212
+
+### Round 40: the Wasteland at full size, Riverlands B moving with a lake under the tenth floor, Forest and Jungle without giants (points 3209 to 3212)
+
+- **The Wasteland, paid:** 5 pictures, $0.36 (`paid-waste-whole`, attached `whole-wasteH15`; `-front -close -mid -far`, attached the full-size whole). Pieces x0.95 to 1.1 of the draft, layers 0 to 2 px, no gaps, grass 0.3 to 0.5 person. Its deep ground is a free draft (`deep-waste1`, join `deep-waste-join1`, layer `DWS`). `linecheck.py` says 8.3 at 850 there, but the row changes across the join are even (27.4, 27.5, 27.7) and the cheap look sees no seam: taken as an artefact of the very fine stone made small, not proved.
+- **Riverlands B, free:** layers `sp-river-front1 -mid1 -far1` (0 to 1 px), deep ground `deep-river2` with join `deep-river-join2` (2.0). The water was asked for with a flat blue strip on the attached picture, said to be a placeholder: its surface came out level at 825 units, scene y 1,630; the lowest cellar ends at 1,628. The scene has two new things for any land: `ripple` (a mask of the painted river, `RVwater`: lights drift on it, rain makes rings) and `pool` (the lake's moving rim).
+- **Forest C, D and Jungle B, C, free:** edits of `whole-forest5` and `whole-jungle10`: `whole-forest9`, `whole-jungle12` an open front; `whole-forest10`, `whole-jungle13` slim trees at both ends. "Trunks no thicker than the footpath is wide" held (0.5 to 0.8% of the width).
+- **Waiting on the designer:** the picks for Forest and Jungle, the Riverlands' moving scene; the money: Plains' rest 14 pictures $1.00.
 
 ## Next, in an experiment of its own
 
