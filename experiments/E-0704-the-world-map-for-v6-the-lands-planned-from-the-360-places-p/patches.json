@@ -244,7 +244,13 @@
    ]
   ],
   "do": "Along the red line the dark violet-roofed city on the left meets the grey snowy mountains on the right, and the two are badly stuck together: houses are cut off, and lower down there is a hazy patch. Paint this meeting anew: every house at the edge is whole, the city ends with one continuous dark stone city wall with a few pointed violet-roofed watchtowers, and outside the wall the mountains rise at once from rocky foothills with dark pines, crisp and clear. At the lower end the river comes as a clear small stream out of the rocks at the foot of the mountains.",
-  "whole": 5
+  "whole": 5,
+  "keep": [
+   101,
+   251,
+   88,
+   255
+  ]
  },
  {
   "name": "boat",
@@ -519,5 +525,71 @@
   ],
   "do": "RED line: the border river below the elves' city. It is uneven and smeared in places. Paint it as one clear blue river of even width along the whole red line, with clean banks, without any break. The small arched wooden bridge over it further left stays. YELLOW line: a road. The path that comes down from the elves' city meets the river here. Paint a fine arched elven bridge of pale wood and white stone with small lanterns over the river there, clearly bigger than the small muddy bridge that is there now, which goes. From the bridge's far end a clear dirt road runs on along the yellow line into the land south of the river and joins the paths there, so that one can walk from the elves' city over the bridge to that land.",
   "whole": 3.5
+ },
+ {
+  "name": "forge",
+  "round": 4,
+  "at": [
+   36,
+   60
+  ],
+  "take": [
+   0.3,
+   1.6
+  ],
+  "whole": 3.2,
+  "area": [
+   [
+    [
+     38.8,
+     62.2
+    ],
+    [
+     38.5,
+     63.6
+    ],
+    [
+     37.68,
+     64.62
+    ],
+    [
+     36.55,
+     65.0
+    ],
+    [
+     35.43,
+     64.62
+    ],
+    [
+     34.6,
+     63.6
+    ],
+    [
+     34.3,
+     62.2
+    ],
+    [
+     34.6,
+     60.8
+    ],
+    [
+     35.42,
+     59.78
+    ],
+    [
+     36.55,
+     59.4
+    ],
+    [
+     37.67,
+     59.77
+    ],
+    [
+     38.5,
+     60.8
+    ]
+   ]
+  ],
+  "do": "Inside the red outline a landmark of the orcs' land is missing: the SMOKING FORGE MOUNTAIN. Paint it there exactly as the THIRD picture shows it: a black rocky crag full of forges with glowing orange mouths, chimneys and dark smoke rising from it, giant axes and blades standing in front. It fills the outline, stands on the yellow dry ground, right of the road that comes down from the giant stone bridge, with its smoke drifting up to the right, over the river's far side a little. The giant bridge, its towers, the road and the river stay exactly as they are."
  }
 ]
