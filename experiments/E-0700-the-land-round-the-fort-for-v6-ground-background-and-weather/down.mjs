@@ -4,6 +4,7 @@ const srv = http.createServer((q, r) => { const f = path.join(dir, q.url.split('
 const b = await M.chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), p = await b.newPage({ viewport: { width: 1700, height: 1130 } }); p.on('pageerror', e => console.log('ERROR', e.message)); await p.goto(`http://localhost:${srv.address().port}/`); await p.waitForFunction(() => window.TG && TG.ready(), null, { timeout: 60000 });
 await p.click('nav button:has-text("Moving scene")');
 const on = () => p.evaluate(() => [...document.querySelectorAll('.tg button')].filter(b => !b.hidden && b.getAttribute('aria-pressed') === 'true').map(b => b.textContent).join(', '));
+if (process.env.LAND) { await p.evaluate(v => TG.land(v), process.env.LAND); await p.waitForFunction(() => TG.ready(), null, { timeout: 60000 }) }
 const shot = async (n, s, w, f, c, z, y) => { await p.evaluate(([s, w, f, c, z, y]) => { TG.season(s); TG.set(f, w, c, z); TG.down(y) }, [s, w, f, c, z, y]); await p.waitForTimeout(500); await p.locator('#tg').screenshot({ path: `${out}/${n}.png` }) };
 for (const s of ['spring', 'summer', 'autumn', 'winter']) await shot(s, s, 'clear', 'deep', 0, 1, 330);
 await shot('bottom', 'summer', 'clear', 'deep', 0, 1, 9999); await shot('left', 'summer', 'fog', 'none', -320, 1, 330); await shot('right', 'summer', 'rain', 'none', 320, 1, 200); await shot('close', 'summer', 'clear', 'deep', 100, 2.4, 1400); await shot('top', 'summer', 'rain', 'tall', 0, 1, 0);

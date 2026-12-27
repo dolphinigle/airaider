@@ -5,8 +5,8 @@ from scipy import ndimage as nd
 from areas import *
 w = json.load(open('raw/plan/world.json')); z = np.load('raw/plan/world.npz'); Z = 6; H, W = z['area'].shape; H2, W2 = H * Z, W * Z; U = 4 * Z; rng = np.random.default_rng(5)
 ROOF = dict(royal=(74, 104, 168), nightcity=(74, 58, 84), plague=(120, 120, 112), jarltown=(104, 128, 74), gilded=(214, 160, 40), hell=(170, 44, 36), canal=(150, 84, 62), bazaarcity=(222, 120, 60), masters=(158, 104, 168), slimetown=(96, 140, 60), siege=(196, 84, 40), imperial=(60, 110, 104), treecity=(120, 150, 90), harbourcity=(80, 150, 170))
-COL = dict(plains='#e6df98', forest='#5d9a56', jungle='#1f6a49', riverlands='#a5d47e', savanna='#d8b84e', hills='#bf9f6c', mountains='#a8a5a6', waterside='#f0e2b8', marsh='#7d8a52', taiga='#6b9891', tundra='#f4f7f8', desert='#f0b066', volcanic='#7c372f')
-BN = dict(plains='Plains', forest='Forest', jungle='Jungle', riverlands='Riverlands', savanna='Savanna', hills='Hills', mountains='Mountains', waterside='Coast', marsh='Marsh', taiga='Snowy pine forest', tundra='Snow and ice', desert='Desert', volcanic='Volcanic')
+COL = dict(plains='#e6df98', wasteland='#9c8f7d', forest='#5d9a56', jungle='#1f6a49', riverlands='#a5d47e', savanna='#d8b84e', hills='#bf9f6c', mountains='#a8a5a6', waterside='#f0e2b8', marsh='#7d8a52', taiga='#6b9891', tundra='#f4f7f8', desert='#f0b066', volcanic='#7c372f')
+BN = dict(plains='Plains', wasteland='Wasteland', forest='Forest', jungle='Jungle', riverlands='Riverlands', savanna='Savanna', hills='Hills', mountains='Mountains', waterside='Coast', marsh='Marsh', taiga='Snowy pine forest', tundra='Snow and ice', desert='Desert', volcanic='Volcanic')
 rgb = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5)); fs = open('../../v5/src/engine/data/factions.ts').read(); KK = list(KING); fac = lambda k, r: re.search(r, fs[fs.index(f"id: '{k}'"):])[1]
 KC = {k: fac(k, r"main: '(#\w+)") for k in KK} | dict(tribes='#8a5a2c', jarldom='#3d6c93', kingdom='#24408a', throne='#1d1d1d', horde='#5b1512')
 # natural edges: the plan is read through a small wobble, so no line is straight
@@ -31,13 +31,13 @@ def glyph(b, x, y, r):
     elif b == 'desert': d.arc([x - 1.5 * s, y - .4 * s, x + .5 * s, y + s], 180, 330, fill=c(.8), width=4); d.arc([x, y - .2 * s, x + 2 * s, y + 1.2 * s], 190, 320, fill=c(.8), width=4)
     elif b == 'volcanic': d.polygon([(x - .5 * s, y - 1.2 * s), (x - 1.4 * s, y + s), (x + 1.4 * s, y + s), (x + .5 * s, y - 1.2 * s)], fill=c(.72)); d.line([(x, y - 1.2 * s), (x - .2 * s, y), (x + .3 * s, y + s)], fill=(240, 110, 50), width=4)
     elif b == 'marsh': [d.line([(x + q * s * .6, y + s * .6), (x + q * s, y - s * .8)], fill=c(.66), width=3) for q in (-1, 0, 1)]
-    elif b == 'plains' or b == 'savanna': [d.line([(x + q * s * .5, y + s * .4), (x + q * s * .8, y - s * .4)], fill=c(.78), width=3) for q in (-1, 0, 1)]
+    elif b in ('plains', 'savanna', 'wasteland'): [d.line([(x + q * s * .5, y + s * .4), (x + q * s * .8, y - s * .4)], fill=c(.78), width=3) for q in (-1, 0, 1)]
     elif b == 'riverlands': d.arc([x - s, y - .3 * s, x, y + .5 * s], 180, 360, fill=(84, 146, 190), width=3); d.arc([x, y - .3 * s, x + s, y + .5 * s], 0, 180, fill=(84, 146, 190), width=3)
     elif b == 'tundra': d.line([(x - s, y), (x + s, y)], fill=(190, 205, 214), width=4)
 def roofs(x, y):
     for a, b in sorted([(rng.uniform(-34, 34), rng.uniform(-22, 22)) for _ in range(13)], key=lambda q: q[1]): X, Y = x + a, y + b; d.rectangle([X - 8, Y - 3, X + 8, Y + 9], fill=(214, 200, 170), outline=(70, 52, 40)); d.polygon([(X - 11, Y - 3), (X, Y - 14), (X + 11, Y - 3)], fill=(110, 66, 58), outline=(60, 40, 34))
 TOWNS = [i for l in LANDS if l['key'] == 'farms' for i in l['places'] if i not in FL.MARK]
-STEP = dict(forest=44, jungle=40, taiga=46, mountains=74, hills=80, desert=84, volcanic=92, marsh=60, plains=66, savanna=56, riverlands=66, tundra=66, waterside=9e9); G = []
+STEP = dict(forest=44, jungle=40, taiga=46, mountains=74, hills=80, desert=84, volcanic=92, marsh=60, plains=66, wasteland=66, savanna=56, riverlands=66, tundra=66, waterside=9e9); G = []
 A = np.array(spots)
 for y in range(30, H2 - 20, 20):
     for x in range(30, W2 - 20, 20): G.append((x + rng.uniform(-9, 9), y + rng.uniform(-9, 9)))

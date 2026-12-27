@@ -38,6 +38,7 @@ def row(b, t, below=False):
     r['wide'] = z == 'w' and p in ('L', 'BL', 'R', 'BR'); r['oval'] = (66, 72) if r['wide'] and p[-1] == 'R' else (34, 72) if r['wide'] else None; r['oval'] or r.pop('oval')
     if r['open'] == 'open field': r.update(open='field', out=True)
     r['win'] = not below and bool(re.search('window|wall of glass', r['space']+' '+r['big']))   # its windows show flat magenta, whatever lies behind the room (round 48)
+    if far_mid(r): r['deco'][0:3:2] = 20, 93   # a table runs down the middle: the decoration stands close to the left one, clear of the chairs (round 49)
     r['folk'] = folk(b, t, below); r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
 def far_mid(r): return r['open'] == 'far' and r['pos'][0] == 'B' and 'M' in r['where']
 def floor(r):   # which part of the floor stays empty; said once

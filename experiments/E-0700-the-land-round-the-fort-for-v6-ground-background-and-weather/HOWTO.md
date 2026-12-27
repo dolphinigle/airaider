@@ -18,12 +18,12 @@ Read this whole page before a country is begun and again at every step that cost
 | 6 | Spring, autumn, winter: a whole each, then 3 layers each, in the scene | Codex | the full-size summer made small; then each season's own draft | free |
 | 7 | The three seasons at full size: 3 wholes, then 9 layers | OpenAI | each season's draft; then its full-size whole | 12 pictures, $0.86 |
 
-A country is about 16 pictures, **$1.15**; name the price and what is attached in one line before each paid step, and wait for the designer's go.
+A country is about 17 pictures with its deep ground, **$1.22**; name the price and what is attached in one line before each paid step, and wait for the designer's go.
 
 ### 1. The whole land on Codex
 1. Read the country's accepted picture's row in `views.txt` (what it shows) and `lands.txt` (its seasons).
 2. Write `prompts/whole-<c>1.txt` from `prompts/whole-taiga6.txt` (155 words). Keep its frame: 2.4 times as wide as high, straight from the side, the ground cut open along the bottom, clear summer day, the far land calm and soft, no buildings, nobody, no animals, no writing. Change only what the land is.
-3. **Say only where the path STARTS, never where it goes (point 3171).** "Winds back over the summit" gave two wrong Mountains; the draft with the starting point alone was picked. The land behind the Gate is said instead ("only a narrow strip of grass, behind which the mountain drops away"). The words: "a slim footpath of packed earth, just wide enough for one person, about one fiftieth of the picture's width, starts at the front edge in the middle, where the fort's gate stood."
+3. **Say only where the path STARTS, never where it goes (points 3171, 3175).** The layout that gave the best Gate view, for every country that can take it: a narrow strip of ground at the Gate, the land dropping away behind it, the path straight over the edge. "Winds back over the summit" gave two wrong Mountains; the draft with the starting point alone was picked. The land behind the Gate is said instead ("only a narrow strip of grass, behind which the mountain drops away"). The words: "a slim footpath of packed earth, just wide enough for one person, about one fiftieth of the picture's width, starts at the front edge in the middle, where the fort's gate stood."
 4. Name only plants that are low in nature (heather, daisies, forget-me-nots). Fireweed, lupines, foxgloves and big ferns come out as high as a floor.
 5. `./draw.sh whole-<c>1 3840x1600 <attached picture>`, two takes in parallel.
 
@@ -44,14 +44,14 @@ A country is about 16 pictures, **$1.15**; name the price and what is attached i
 6. The scene (`taiga.js`): front 1 (it is locked to the fort), middle 0.3, back 0.12. The waterline numbers `WL`, `WT` and 505 are the Taiga's; a country without water has no `water()`.
 7. `page.py <page folder>`, then `TG=1 SEASON=<s> shots.mjs` through E-0674's `heavy.sh`: both ends of the camera, zoomed in, both forts, night, each weather, `VIEW=1` for the Gate. Missing files 0, about 60 frames a second (run a low number again: the machine is often busy).
 
-8. **`python3 together.py <whole> <page folder> <prefix>`: the cut layers laid together against the whole.** It shows what no layer took: the Mountains' great peak, and the snow on the valley's ledges, were in none. Then only that layer is asked for again, with the lost thing named.
+8. **`python3 together.py <whole> <page folder> <prefix>`: the cut layers laid together against the whole.** It shows what no layer took: the Mountains' great peak, and the snow on the valley's ledges, were in none. A big thing: that layer is asked for again with the lost thing named. Small spots: `python3 layin.py <whole> <page folder> <prefix>` lays the whole's own pixels in, free. Then `python3 footcheck.py <mid.webp> <front.webp> fix` where the front is low (Mountains, Plains).
 
 ### 3b. The deep ground (point 3170)
 The land's picture has 2.5 floors of earth; the game can go 10 floors down. One more picture:
 1. `python3 deep.py ask <front.webp> deep-<c>`: the land's last strip on top, the rest flat. Prompt from `prompts/deep-taiga1.txt`. `./draw.sh deep-<c>1 3840x1600 raw/earth/deep-<c>-ask.png`; `python3 deep.py lay ...` (likeness of the kept strip near 1, moved 0 or 1).
 2. The other seasons: the same deep rock, only the join painted anew: `deep.py asks`, `prompts/deep-taiga-winter.txt`, `deep.py lays`.
 3. `python3 lookdeep.py <front.webp> <deep.webp>` (a line at the join?), `node down.mjs <page folder> <out>` (the scene looked down into).
-Paid, that is up to 4 more pictures a country, about $0.29; not yet asked of the designer.
+**Write in every season's prompt: "The cut-open [granite] below stays exactly as it is, stone for stone."** Then the seasons' ground is about 0.9 alike and ONE deep picture serves all four (`deep.py lay` once for each season's front): 1 more paid picture a country, $0.07. The Taiga's seasons had been painted without it and needed 3 joins.
 
 ### 4 and 5. Summer at full size
 1. `prompts/paid-<c>-whole.txt` from `paid-taiga-whole.txt` ("paint the same picture again as the full-size final... add nothing"); `python3 paid.py paid-<c>-whole 3840x1600 raw/pics/<picked>.png`.
@@ -91,8 +91,7 @@ The link to the designer first; then the README's round, the points word for wor
 ## What is attached in step 1 (settled for the Mountains)
 The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex gets my accepted mountains picture". The accepted Taiga was made so too (point 3144). This is for the free Codex draft. Paid calls keep to their own rows above, and say what is attached first.
 
-## The Mountains, begun (points 3165, 3169, 3171, 3172)
-- The picked draft is `raw/pics/whole-mountains3.png` (A): the summit is a narrow strip in the middle, the valley opens right behind it, the road goes over the edge.
-- Layers: front, the summit; middle, the valley with its cliffs and waterfall, down to the bottom; back, the great peak and the range. `LOW=775` for `cutsplit.py` (the summit's edge is far lower than the Taiga's meadow). No lake: `LANDS` in `taiga.js` has no `water`.
-- Summer has old snow (point 3172); winter needs clearly more.
-- Weathers: rain, thunder, fog, blizzard. The blizzard is not made yet.
+## Where the countries stand
+- **Taiga:** done, four seasons and deep ground, all full size.
+- **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
+- **Plains:** three whole drafts to pick from; the land drops only a little (point 3175).

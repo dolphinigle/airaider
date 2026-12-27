@@ -1351,7 +1351,4 @@ The designer, verbatim: "add todo for v6 that the auto calculation for the quest
 The designer: "we are adding a new biome: Wasteland." What a land has in v6, to make for it (nothing is made yet):
 - **Events:** about 8 that read the fort's land, through events.md's pipeline (idea, four stories, picture).
 - **The view round the fort:** concept picture, then the painted strips by season, its weathers (E-0700 HOWTO.md, land-and-sky.md).
-- **The world map** (E-0704 `areas.py`): which lands are Wasteland and whose country. *Claude's proposal:* `dead`, `plague` and `badlands`, 27 places.
-- **The gatherer bonus** (point 453): one gatherer +10%, one -10%. *Claude's proposal:* Work Yard +, Pasture -.
-- **The new company's picker** (new-company.md): one more land to start in.
-
+- **Settled (point 3181):** the map (the dead land round the closed city and the endless battlefield) and the bonus, Mine +10%, Farm -10%.

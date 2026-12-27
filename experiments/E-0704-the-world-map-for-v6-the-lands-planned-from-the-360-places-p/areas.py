@@ -11,7 +11,7 @@ cliffs | waterside | kingdom | 8,49 | high white sea cliffs, coves, a lighthouse
 farms | plains | kingdom | 43,44 | wheat fields, orchards, hedges and small villages | 16 32 36 37 103 106 116 126 146 148 216 334
 moors | hills | kingdom | 30,35 | bare misty hills with ruined castles, burial mounds and standing stones | 7 28 30 92 97 157 197 207 208
 night | forest | tribes | 46,26 | black pine forest and cliffs with a tall black vampire castle, mist | 67 90 96 98 150 220 223 227 228 250 251
-dead | plains | jarldom | 78,27 | grey dead fields, a whole city of grey tombs, open graves | 8 99 155 156 158 159 350 354 355 357 358
+dead | wasteland | jarldom | 78,27 | grey dead fields, a whole city of grey tombs, open graves | 8 99 155 156 158 159 350 354 355 357 358
 elves | forest | woods | 125,14 | giant old trees with a pale city built in their branches | 50 280 281 283 284 285 288 289
 fairy | forest | woods | 105,18 | a bright mossy wood with a silver forest, mushroom rings and a castle in thorns | 80 147 190 192 196 210 212 215 240
 meadows | riverlands | woods | 117,28 | flower meadows and still lakes: a swan lake, a glass palace, flowers as tall as towers | 149 179 213 217 218 219
@@ -23,7 +23,7 @@ gears | hills | empire | 110,39 | hills that are sleeping stone giants, a brass 
 empire | riverlands | empire | 144,48 | misty rock towers along a slow river, red temples, cherry trees, a great wall | 195 198 270 271 272 273 274 279
 white | hills | empire | 127,36 | a white hill city of hanging gardens, a castle on a floating rock | 85 119 242 245 246 247 248 249
 lakes | riverlands | empire | 122,54 | many lakes, rivers and dams, lily pads, a shrine island | 23 73 143 183 193 199 203
-war | plains | kingdom | 38,57 | a trampled plain with a star-shaped fort, a besieged city and a great white cathedral | 35 38 114 115 117 118 187 188 189
+war | wasteland | kingdom | 38,57 | a trampled plain with a star-shaped fort, a besieged city and a great white cathedral | 35 38 114 115 117 118 187 188 189
 marsh | marsh | horde | 49,71 | green and black swamp with sunken ruins, slime and a hut on chicken legs | 20 65 68 105 109 170 175 353
 horde | savanna | horde | 21,69 | a sea of yellow grass with felt tents, giant boars and a log fortress with red banners | 310 311 312 313 314 315 316 317 318 319
 badlands | savanna | horde | 34,78 | dry grass, tar pits, stacks of stones, a wagon ring, tall white banners | 62 102 104 107 108 165 174 194 202 209 254
