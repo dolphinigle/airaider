@@ -12,15 +12,13 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## AFTER THE COMPACT: draw (point 3101, the designer: "after that you can regenrate")
+## NOW: all of tier 1 is drawn, above and below ground (point 3108); waiting for the designer's look
 
-All 53 of tier 1 above ground are drawn and fine (rounds 33 to 37). The table is rechecked (round 38). In this order:
-1. **The Gate at tier 1 again** (its picture still has a painted road): move `raw/pics/solo-gate-t1.png` to `raw/pics/old35/`, then draw.
-2. **Tier 1 below ground, 48 rooms;** the Library and the Museum are already drawn and stay. One handful first (about six, very different), checked, then the rest. `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, about a minute each.
-3. **Checks:** `bulkcheck.py <names file>`, then `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures). Faults known from tier 1: a room open to the air for no reason, two loose bits of wall, a hall running far away, gloves and other sport things, guests who look too young or stand close (they are always far away). **A faulty picture is drawn anew, not edited.**
-4. **The front pieces** where people stand behind something: Apothecary, Tavern, Bathhouse, Prison, War Room (`front:` in the row); prompts like `prompts/solo-tavern-t1-front.txt`: name only the piece, all above its top is magenta.
-5. The page: a section in `rowspage.py` `demo20()`, build, `top.mjs`, `publish_files` to the same address, show the designer and wait.
-6. **Before tiers 2 to 4:** one room with the new terrace wording (`behind: out`, for example Guild Hall 4), since it is not drawn yet.
+All 101 rooms of tier 1 have a picture (53 above, 48 below), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. **The 48 below and the new Gate are not yet accepted.** Next, on the designer's word only:
+1. What they name in tier 1 below: fix the row, then draw anew, never edit the picture (3099).
+2. **Before tiers 2 to 4:** one room with the new terrace wording (`behind: out`, for example Guild Hall 4), since it is not drawn yet. Then tier by tier, a handful first.
+
+**How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava.
 
 ## THE CHECKLIST FOR EVERY ROW (after round 27)
 
@@ -322,6 +320,14 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 39: tier 1 below ground, and the Gate without a road (point 3108)
+
+- **The designer:** "realign yourself. then go ahead and draw those".
+- **Drawn:** the Gate (magenta from its threshold to the top edge, the way through 39% of the picture wide with its doors folded back) and 46 rooms below; seven drawn anew. Four front pieces: Apothecary, Tavern, War Room, Prison.
+- **Drawn anew, and why:** Market (a guest who looked too young), Zoo (its visitors stood among the pens: a small den has no far end, so it has none now), Training Ground (a yellow sponge), Atelier (a rubber duck, a teddy bear: "wooden toys" went from its things for carving knives), Inn (a guest who looked too young), Embassy (a hallway running away: now `behind: wall`), Discipline Yard twice ("red mud" was blood, "orange mud" lava; now dark brown mud, pale grey-green clay). Old pictures: `raw/pics/old35`.
+- **Left as it is:** the Tavern barkeep's own raised jug hides their face, above ground too: the sprite's pose, not the room's fault. A chalk sponge lies in the classroom.
+- **Checks:** Haiku on every picture and on every room with its people in; the page: 214 pictures, none broken.
 
 ### Round 38: the table checked again, the Gate without a road (point 3101)
 

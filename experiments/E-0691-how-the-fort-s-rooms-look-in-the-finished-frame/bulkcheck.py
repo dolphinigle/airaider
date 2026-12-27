@@ -5,7 +5,7 @@ def pic(n): b, t, u = re.match(r'(.+) (\d)( below)?$', n).groups(); return f'raw
 def r_(n): return bool(pic(n)[1]['folk'])
 def one(n):
     p, r = pic(n); w = re.search(r'only [^,]*|the stands[^,]*|about \w+ spec[^,]*', r['folk']); g = f'There should be a few small background people: {w[0] if w else r["folk"][:90]}. Say how many there are, how tall one is in % of the picture height, and if anyone could look under twenty or is misdrawn.' if r['folk'] else 'There should be NO living person painted (statues, dummies are fine). Say if there is one.'
-    return n, os.path.getmtime(p), L.ask([p], f'''A painted room of a serious, good-looking medieval fantasy RPG, seen from the front, meant to show: {r["space"]}. {r["say"]} Walls: {r["walls"]}. Flat magenta is open air or a window, on purpose. Look hard and answer in numbered lines of a few words each; write OK when there is no fault.
+    return n, os.path.getmtime(p), L.ask([p], f'''A painted room of a serious, good-looking medieval fantasy RPG, seen from the front, meant to show: {r["space"]}. {r["say"]} Walls: {r["walls"]}. {'It is deep underground: no windows, no magenta.' if n.endswith('below') else 'Flat magenta is open air or a window, on purpose.'} Look hard and answer in numbered lines of a few words each; write OK when there is no fault.
 1. Is a named main thing missing or in another place?
 2. Anything misdrawn, melted, tangled, floating or impossible?
 3. Anything silly, comic or modern (gym, school, office, factory)?
