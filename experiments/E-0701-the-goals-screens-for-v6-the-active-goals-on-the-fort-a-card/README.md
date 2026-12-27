@@ -58,4 +58,12 @@ The planks, the two people, the week and what is done are examples. The woodcuts
 
 **Round 5, waiting for the designer (point 3082): the texts.** The fort is accepted. All 169 steps rewritten in `mock/short.py` so that each makes sense alone, and the descriptions in the style of the designer's efficiency line. A cold reader (Opus, knowing nothing of the game) read the steps shuffled, without their cards: 9 lines unclear, 11 descriptions weak; mended, except "The big weekly adventure", the designer's own. No rung numbers: rungs 21 to 25 are "Legends Tier 1" to "5" (`standings` in params.ts). A tab "All 51 cards" shows every text.
 
-**Round 6, waiting for the designer (point 3085): their texts, card by card.** 36 of 51 cards still have a description. Two new steps (171 in all), also in `paths.py` and goals.md. *Claude's:* the texts of "A name for yourself" and "Loved by all nine" went too, for the same reason; "Assign a worker to…" everywhere for "Put somebody to work in…"; "the Items menu" for the inventory menu, as v6 calls it.
+**Round 6 (accepted, point 3088; point 3085): their texts, card by card.** 36 of 51 cards still have a description. Two new steps (171 in all), also in `paths.py` and goals.md. *Claude's:* the texts of "A name for yourself" and "Loved by all nine" went too, for the same reason; "Assign a worker to…" everywhere for "Put somebody to work in…"; "the Items menu" for the inventory menu, as v6 calls it.
+
+**Round 7, waiting for the designer (point 3088): the paintings.** The words are accepted and stand in E-0696 `paths.py`; `mock/short.py` only hands them to the mock.
+
+- **Four screens painted whole** from the mock's plans (`plan.mjs` -> `raw/plan/`, `prompts/page-*.txt`, Codex, 1672 x 941, $0): `raw/pics/menu-final.png`, `fort-final.png`, `page-card.png`, `page-done2.png`. `merge.py` lays the fort's goals into the accepted fort, and one new drawing into the menu.
+- **Every goal its own drawing:** the 15 subjects' for the first goal of each, 36 new (`goal-pictures.py`, sheets `goals-1` to `-3`; `goals-4`: e3, f5 again; `goals-5`: c2 again). The round seals on the fort keep the subject's icon (*Claude's*).
+- **The points icon:** an eight-pointed star like on an old map, red middle (`prompts/star.txt`, top right), so it is not taken for the stars of rarity (*Claude's*). Experience keeps its laurel.
+- Haiku read every card of the menu against the plan. Drawn again because somebody could be taken for young: the drummer, the captive of "The captive trade". The first fort painting had the wrong goal's words: my prompt and my plan disagreed.
+
