@@ -197,3 +197,11 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **13 room drawings and 2 lifts for the ten:** the Guild Hall twice (the first had a chair as its landmark), the Market twice (a sky and a castle behind its arches), the Guard Post twice (a stool where a worker stands).
 - **Known:** the two usual workers stand clear in all ten; the third to fifth places, seldom used, touch a thing in the Shrine, the Kitchen, the Guard Post and the Crystal Garden. The Dock's sea has small green islands.
 - 15 other deeper rows got a landmark that catches the eye; not drawn.
+
+### Round 15: clear at first glance (point 2960)
+
+- **Redrawn:** Embassy 4 (giant flags on the right half, the corridor on the left), Market 3 (a painted wagon stall), War Room 4 (one giant map, the table before it; its first picture, liked as pretty, is `raw/pics/old11/solo-war-room-t4-table.png`). One Embassy drawing was wasted: a stopped drawing went on by itself and came out with the map asked for before.
+- **All eight Embassy rows and all eight War Room rows** rewritten: flags, maps. `front: 2` = the table is the second thing.
+- **`glance.py`** (a picture at 200 × 100, "what kind of room is this?"): the first Embassy read as a throne room, the scales Market as a market or a court. Now: Market a marketplace, War Room a war room, the Embassy still a throne or audience hall first, its flags seen first.
+- **`glancerows.py`** (only the big thing's words, all 400 rows, against the 53 names): right at first guess 178, in two guesses 232. **`signs.txt`**, one sign a building: 45 of 53 at first guess.
+- **Waiting for the designer:** the 53 signs, on the page. Then the rows are rewritten to them, before any bulk.

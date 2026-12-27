@@ -38,7 +38,7 @@ def fore(im, r):   # the front piece in the picture fed, over the people: plain 
     d = ImageDraw.Draw(im); w, h = im.size; ink = (45, 45, 45); y = lambda v: round(O.RY+v*7.2*O.Z)
     if r['fk'].startswith('bars'):
         a, b = [int(v)*w//200 for v in r['fk'].split()[1:]]; f = y(87); d.rectangle([-9, f, w+9, h+9], fill=(205, 205, 205), outline=ink, width=4); [d.rectangle([q, -9, e, f], fill=(165, 165, 165), outline=ink, width=4) for q, e in ((-9, a), (b, w+9))]; [d.rectangle([a+(b-a)*k//10-5, -9, a+(b-a)*k//10+5, f], fill=(120, 120, 120), outline=ink, width=2) for k in range(1, 10)]; d.rectangle([a, f-14, b, f], fill=(120, 120, 120), outline=ink, width=2)
-    else: z = {'s': 26, 'm': 36, 'h': 50, 'w': 84}[r['z'] or 'm']; d.rounded_rectangle([w*(50-z/2)/100, y(62), w*(50+z/2)/100, y(91)], 14, fill=(205, 205, 205), outline=ink, width=5)
+    else: z = {'s': 26, 'm': 36, 'h': 50, 'w': 84}[r['fz']]; d.rounded_rectangle([w*(50-z/2)/100, y(62), w*(50+z/2)/100, y(91)], 14, fill=(205, 205, 205), outline=ink, width=5)
 if __name__ == '__main__':
     for a in sys.argv[1:]:
         b, t, *u = re.match(r'(.+) (\d)( below)?$', a).groups(); u = bool(u[0]); r = row(b, int(t), u); s = slug(b, t, u); open(f'{O.H}/prompts/solo-{s}.txt', 'w').write(O.text(r, int(t))); o = f'{O.H}/raw/plan/solo-{s}.png'; O.mark(b, r, int(t), o)
