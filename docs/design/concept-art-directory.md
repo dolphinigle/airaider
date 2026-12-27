@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 50 | 16 | 81 | 8 | 8 | 13 | 176 |
+| 49 | 16 | 82 | 8 | 8 | 13 | 176 |
 
 ## Starting the game
 
@@ -107,7 +107,7 @@
 | **To do** | A week with no quest | The empty board |  |  | Map.tsx:154 |
 | Done | Who to send | The squad, the win and injury chance, the unit list on paper | `screens/quest-2-assignment.jpg` | Redone with less on it (pt 2993, E-0697) | Board.tsx:489 |
 | Done | Battle items for the squad | A panel over the unit list: the three mercs and their items, to try and swap; what only they can carry, what anyone can | `screens/quest-5-battle-items.jpg` | Accepted (pt 2993, E-0697) | Board.tsx:362 |
-| **To do** | Filling a side quest | The window over the board: who or what fits, Send, Sell, Deliver |  | A working mock exists (E-0641). KEY (pt 2879); from the mock | Fetch.tsx:63, 224 |
+| Done | Filling a side quest | The unit selector slides in over the board: who can go and what each earns | `screens/quest-6-side-quest.jpg` | Accepted (pt 3024, E-0698); captives and goods in its working mock | Fetch.tsx:63, 224 |
 | **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
 | **To do** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests; a colour woodcut (point 2941) |  |  | Map.tsx:154 |
 | **To do** | The squad on the map | Small figures walking out and home again |  |  | Map.tsx:208 |

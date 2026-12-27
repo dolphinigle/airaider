@@ -643,3 +643,4 @@ Rules:
 - **To change one thing in an accepted screen, paste the new thing into the accepted picture and give three pictures:** the paste-up, the accepted screen, the thing alone. People, words and numbers stayed the same in all five repaints. (E-0695)
 - **Before a new screen, ask whether a panel over the one in use will do.** The battle items went from a list, to a page of their own, to a panel where the unit list stands; there every number already on the screen answers, and nothing is shown twice. (E-0697)
 - **A repaint changes the whole picture a little; lay only the changed area into the accepted one.** Five changes to one screen left every other pixel as accepted. (E-0697)
+- **Wherever the player picks a person, use the game's own unit selector.** A small window of its own for side quests failed on the first question, what happens with more people; the selector already filters, sorts and scrolls. (E-0698)

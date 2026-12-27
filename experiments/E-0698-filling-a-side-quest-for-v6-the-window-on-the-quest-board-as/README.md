@@ -2,10 +2,10 @@
 id: E-0698
 title: Filling a side quest for v6: the window on the quest board, as a mock and a painted page
 date: 2026-12-27
-status: running
+status: done
 type: lab
 question: How does the player fill a side quest from the quest board?
-verdict:
+verdict: "With the game's usual unit selector, sliding in from the left edge of the board, everything irrelevant dark. Accepted (point 3024)."
 decisions: [D-1103]
 commit:
 ---
@@ -32,3 +32,7 @@ What it holds is v5's (`FillPanel` in `Fetch.tsx`): each merc a loan could take 
 **Round 2** (point 3012): "the "who goes" for that unclear what happens if there are more no? probably best just make the pepople selector popup opens which is the usual seelctor thing with filters etc". The small sheet is out. A press on a note opens the squad screen's selector over the posters, left of the notes, so the picked note, the other three and the map stay in view (`mock/index.html`; its people in `mock/people.txt`, 26 mercs, filters and sort work, it scrolls). *Claude's:* it opens sorted by the asked skill; the pay is the one thing added to its cards, on those who can go; the rest are faded (too low, hurt, or on the squad with the seat's number); a press on a card sends them and closes it, a second press later takes them back, so no Send button; the reroll and the XP at its foot. Captives: the same with the captives in it, as tall as it needs. Goods: nobody to choose, a small sheet with Deliver. `prompts/pick` -> `raw/pics/pick.png`, laid into the accepted board by `mock/lay.py pick pick-1 490,48,1053,941` -> `raw/pics/pick-1.png`. Haiku: twelve cards as planned, all adults, no seams, the note whole. Same page updated. Waiting for the designer.
 
 **Round 3** (point 3019): "dont put it at the cente.r make it scroll from left-to-right." / "or right-to-left" / "and darken the irrelevant ones". The selector is a drawer at the left edge that slides in and out (0.28 s and 0.2 s, *Claude's*); the board is dark but for the picked note, the other three can still be pressed; who cannot go is dark instead of faded. No new painting: `mock/drawer.py` moves the painted selector of `raw/pics/pick.png` to the edge and darkens -> `raw/pics/drawer.png`. Haiku: the right five cards dark and readable, edges and glow clean. Same page updated. Waiting for the designer.
+
+## Verdict
+
+Accepted (point 3024: "yes looks good. save and record them"). Saved to `docs/img/concept-art/screens/quest-6-side-quest.jpg`; notes in [concept-art.md](../../docs/design/concept-art.md), section 5.
