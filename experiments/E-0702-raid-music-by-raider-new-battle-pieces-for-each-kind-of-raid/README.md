@@ -45,7 +45,7 @@ One recording a raider, all new to the game:
 
 **Nobody has listened yet:** the fit is judged from titles, tags, the composers' own descriptions and the measurements. **Listening page (local, since YouFulca's pieces may not go on a public listening page):** `raw/listen.html`, 35 numbered players, the first of each raider in the game, 20 alternatives.
 
-**Checks:** all 15 masters at −14 LUFS and loud within the first 3 seconds; the orc march's quiet first 12 seconds are cut; YouFulca's eight play their composer's own loop. v5 typecheck, the music tests and the 18 catalogue tests pass. The Godot player, exported with all 15 raids and a small library, plays each raider's own piece with 0 errors (the full 3 GB library was not exported again: the computer was busy with the drawing). The full check of all 790 recordings (`check_part.py`, two halves) was still running at this commit; the other 775 files are unchanged.
+**Checks:** all 15 masters at −14 LUFS and loud within the first 3 seconds; the orc march's quiet first 12 seconds are cut; YouFulca's eight play their composer's own loop. v5 typecheck, the music tests and the 18 catalogue tests pass. The Godot player, exported with all 15 raids and a small library, plays each raider's own piece with 0 errors (the full 3 GB library was not exported again: the computer was busy with the drawing). The full check of all 790 recordings (`check_part.py`, two halves) found 0 faults.
 
 ## Verdict
 
