@@ -43,6 +43,24 @@
     "windup": "Halfway into a great white stag, he rears back to the left, antlers unfurling from his brow, white fur spreading up his arms, his hands hardening into hooves, coldly furious.",
     "attack": "Now wholly a real white stag on four legs, he charges to the right, silver antlers lowered to strike."
    }
+  },
+  "westerner-man-2": {
+   "splash": [
+    "He has just caught your coin, and he smirks: the price is right.",
+    "He's already changing: black scales run up his arms, horns push through his slick hair and one great wing has burst from his back."
+   ]
+  },
+  "easterner-man-2": {
+   "splash": [
+    "He carries a lost sheep home in his arms and scowls at you for noticing.",
+    "He's halfway to a white tiger, with striped fur, fangs and claws, and still holds the sheep gently."
+   ]
+  },
+  "southerner-man-2": {
+   "splash": [
+    "He stands calmly in front of his herd with his staff, and nobody gets past.",
+    "Behind him stands his other self, a real, huge water buffalo with his green rope belt round its neck, just as calm and twice as hard to move."
+   ]
   }
  },
  "beast-person": [
@@ -79,5 +97,10 @@
    "twist": "A majestic Chinese heiress who becomes a golden dragon and expects the field to bow.",
    "transform": "a real, long golden dragon without wings, with a pale cream belly, two swept-back bronze horns, a flowing crimson mane and bright golden eyes"
   }
+ },
+ "splash": {
+  "westerner-man-2": "To redraw: posed mid-transformation.",
+  "easterner-man-2": "To redraw: posed mid-transformation.",
+  "southerner-man-2": "To redraw: a buffalo calf sits on his shoulders instead of the beast."
  }
 }
