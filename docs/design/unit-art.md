@@ -716,7 +716,7 @@ Everything above holds for enemies except as the table "Who follows what" and th
 
 **Who each faction is:** [enemy-types.md](enemy-types.md) (locked, pt 2703). The Fae, the 36th faction, in Unknown's place (pts 2697, 2704), are written the same way (E-0654 `fae.py`) and accepted, nine splashes drawn (pt 2735).
 
-**The set.** 36 factions × 16 archetypes × 3 ranks (normal, elite, boss), every combination, with two versions each: a man and a woman where it fits, otherwise two distinct ones (pt 1693). That is 96 a faction, 3,456 in all.
+**The set.** 36 factions × 16 archetypes × 3 ranks (normal, elite, boss), every combination, with two versions each for elites and bosses and **four for normals** (pt 2900: a player meets the normals most): men, women or creatures as the faction has them, no quota (pts 1693, 2900). That is 128 a faction, 4,608 in all. Versions c and d are the rank and file first: who the faction would really send to fight, with a real weapon, never a townsman with the tool of a trade (*Claude's*, pt 2903). **A pose never needs more hands than the enemy has** (pt 2905: a bow takes both).
 
 ### Who an enemy is
 

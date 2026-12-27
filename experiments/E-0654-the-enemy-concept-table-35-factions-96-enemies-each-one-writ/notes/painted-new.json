@@ -1,0 +1,402 @@
+{
+ "soldiers-area-damage-wizard-normal-c": {
+  "table": {
+   "id": "area-damage-wizard-normal-c",
+   "who": "Siege mage who slams her iron-shod staff down and splits the ground beneath every enemy.",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "look": "Grey-green skin, strong heart-shaped face, neat upturned tusks, long dark brown dreadlocks, glowing amber eyes, amber crack-lines painted down both arms",
+   "expression": "furious, jaw clenched",
+   "clothes": "Short steel breastplate, bare arms and midriff, short slate grey skirt, wide leather belt with steel plates, heavy steel boots",
+   "weapon": "thick iron-shod staff with glowing amber stone head",
+   "colours": [
+    "slate grey",
+    "steel",
+    "amber"
+   ]
+  },
+  "splash": {
+   "id": "area-damage-wizard-normal-c",
+   "pose": "She drops to one knee and slams her iron-shod staff down, glowing cracks splitting the ground toward the viewer, jaw clenched in fury.",
+   "movement": true,
+   "place": "Sultry afternoon, dark clouds, a dry clay plain below a fortress wall"
+  }
+ },
+ "western-kingdom-artillerist-normal-c": {
+  "table": {
+   "id": "artillerist-normal-c",
+   "who": "A siege mortar gunner who drops bursting iron shells over the front line from a squat mortar.",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "look": "Big-hipped strong woman, broad freckled face, pale skin, blunt-cut brown hair to the jaw, green eyes, powder-grey hands, muscular forearms",
+   "expression": "flat, businesslike scowl",
+   "clothes": "Open-faced steel burgonet, buff leather coat belted tight over the bust, grey linen shirt sleeves rolled to the elbow, tight grey breeches, iron shin guards, buff boots",
+   "weapon": "Squat bronze mortar on a wooden bed, iron shells",
+   "colours": [
+    "buff",
+    "iron grey",
+    "bronze"
+   ]
+  },
+  "splash": {
+   "id": "artillerist-normal-c",
+   "pose": "She kneels beside her squat bronze mortar, lowering an iron shell into its mouth, scowling flatly at the viewer.",
+   "movement": false,
+   "place": "Smoky afternoon, in a walled farmyard beside a broken barn"
+  }
+ },
+ "southern-isles-animal-master-normal-d": {
+  "table": {
+   "id": "animal-master-normal-d",
+   "who": "Reef snake-keeper who sends a giant banded sea snake striking from around his forked pole",
+   "member": "reef hunters",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "look": "Blue-black skin, sinewy frame, long narrow shaved head, thin lips, pale brown eyes, black bands tattooed around his neck and thighs",
+   "expression": "unblinking, tongue on lip",
+   "clothes": "Loincloth of black-banded pale blue snakeskin, thick woven sand-coloured gauntlets to the elbow, sand cord belt, bare chest, bare feet",
+   "weapon": "forked pole and a giant pale-blue banded sea snake",
+   "colours": [
+    "pale blue",
+    "black",
+    "sand"
+   ]
+  },
+  "splash": {
+   "id": "animal-master-normal-d",
+   "pose": "He stands motionless, tongue on his lip, staring unblinking at the viewer as his giant banded sea snake strikes from around his forked pole.",
+   "movement": false,
+   "place": "still blue twilight, shallow water beneath a great natural rock arch"
+  }
+ },
+ "western-kingdom-alchemist-normal-c": {
+  "table": {
+   "id": "alchemist-normal-c",
+   "who": "A siege soldier who hurls clay pots of quicklime that burst into blinding, burning white dust.",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "look": "Broad heavy man dusted chalk white, tan skin beneath, red-rimmed brown eyes between hood and cloth, hard round belly, thick bare upper arms",
+   "expression": "red-eyed, hateful glare",
+   "clothes": "Brown leather hood with a short shoulder cape, white cloth over nose and mouth, bare chest and belly, long leather gloves, brown breeches, heavy boots",
+   "weapon": "Sealed clay pots of quicklime, more in a sling bag",
+   "colours": [
+    "chalk white",
+    "brown",
+    "clay orange"
+   ]
+  },
+  "splash": {
+   "id": "alchemist-normal-c",
+   "pose": "He looms with thick arms spread wide, a clay quicklime pot in each hand leaking white dust, glaring hatefully at the viewer.",
+   "movement": false,
+   "place": "Blazing noon, in a white chalk pit beside old brick lime kilns"
+  }
+ },
+ "western-kingdom-heavyweight-normal-d": {
+  "table": {
+   "id": "heavyweight-normal-d",
+   "who": "A long-limbed house knight who chops through armour with a heavy, broad-bladed two-handed war falchion.",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "look": "Very tall, long-legged woman, lean hard face, pale gold skin, short black hair showing at the nape, narrow grey eyes, thin pressed lips",
+   "expression": "cold, measuring contempt",
+   "clothes": "Steel sallet with raised visor, half plate over chest and arms, short black-and-gold checked surcoat slit at the hips, black hose, steel greaves",
+   "weapon": "Two-handed war falchion with a broad, heavy cleaving blade",
+   "colours": [
+    "black",
+    "lion gold",
+    "polished steel"
+   ]
+  },
+  "splash": {
+   "id": "heavyweight-normal-d",
+   "pose": "She holds her broad war falchion level beside her face, measuring the viewer along its blade with cold contempt.",
+   "movement": false,
+   "place": "Cold clear morning, in a paved castle courtyard with a stone well"
+  }
+ },
+ "southern-isles-rogue-normal-c": {
+  "table": {
+   "id": "rogue-normal-c",
+   "who": "Palace roof watchman who leaps down on intruders and stabs with two broad punch daggers",
+   "member": "the Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "slender",
+   "look": "Lithe, dark umber skin, smooth sharp-cheeked face, clean-shaven, black hair hidden under his wrap, tawny eyes, a gold line painted across both lids",
+   "expression": "hawkish downward stare",
+   "clothes": "Dark teal head wrap with one loose tail, short dark teal sarong tucked up between the legs, black sash, gilt wristbands, bare chest, bare feet",
+   "weapon": "two broad triangular punch daggers with gilt grips",
+   "colours": [
+    "dark teal",
+    "gold",
+    "black"
+   ]
+  },
+  "splash": {
+   "id": "rogue-normal-c",
+   "pose": "He dives down at the viewer from above, one broad punch dagger thrust ahead, the other drawn back, with a hawkish stare.",
+   "movement": true,
+   "place": "bright moonlit night, below the tiled eaves of a tall palace roof"
+  }
+ },
+ "zombies-single-target-wizard-normal-d": {
+  "table": {
+   "id": "single-target-wizard-normal-d",
+   "who": "Swollen war wizard who gathers his bile above a crooked wand and hurls one acid orb",
+   "member": "plague bloats",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "bear",
+   "look": "Acid-green veins on slate flesh, huge corpse, head swollen shut with rot, sunken milky yellow eyes, glowing throat sac, rot-sac hump, tangled brown beard",
+   "expression": "swollen lips retching",
+   "clothes": "Dull-violet wizard's robe burst open over a bare hairy belly, three black iron hoops, torn pointed hood, dark breeches, split boots",
+   "weapon": "crooked black wand below a bubbling acid orb",
+   "colours": [
+    "dull violet",
+    "acid green",
+    "iron black"
+   ]
+  },
+  "splash": {
+   "id": "single-target-wizard-normal-d",
+   "pose": "He retches bile upward into a bubbling acid orb above his crooked wand, swollen body heaving, milky yellow eyes turned on the viewer.",
+   "movement": true,
+   "place": "Late evening, by dying torches, in the vaulted hall of an old wizards' school"
+  }
+ },
+ "soldiers-guardian-normal-c": {
+  "table": {
+   "id": "guardian-normal-c",
+   "who": "Gate knight who turns blows aside with a broad heater shield, then answers with his sword.",
+   "member": "knights",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "look": "Pointed ears, long straight nose, warm brown skin, black hair swept back under the helmet, pale grey eyes, thin scar down one cheek",
+   "expression": "cool, measuring stare",
+   "clothes": "Full polished steel plate, close helmet with the visor raised, sleeveless white surcoat with a royal blue hem, brown sword belt",
+   "weapon": "broad royal blue heater shield and straight knightly sword",
+   "colours": [
+    "steel",
+    "white",
+    "royal blue"
+   ]
+  },
+  "splash": {
+   "id": "guardian-normal-c",
+   "pose": "He stands side-on with his straight sword laid along the top of his blue shield, measuring the viewer with a cool stare.",
+   "movement": false,
+   "place": "Cold bright morning, clear sky, a gravel path before a raised portcullis"
+  }
+ },
+ "southern-isles-summoner-normal-d": {
+  "table": {
+   "id": "summoner-normal-d",
+   "who": "Storm-bird caller who lifts a feathered wand and sends down a great albatross of thundercloud",
+   "member": "tide callers",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "look": "Deep cocoa-dark skin, long neck, fine-boned face, short feathery black hair, bright yellow eyes, a white band painted from ear to ear",
+   "expression": "rapt, gazing upward",
+   "clothes": "White feather shoulder cape, clinging deep sea blue wrap dress slit high on one side, lightning yellow cord at the waist, bare feet",
+   "weapon": "white-feathered wand and a great thundercloud albatross",
+   "colours": [
+    "white",
+    "deep sea blue",
+    "lightning yellow"
+   ]
+  },
+  "splash": {
+   "id": "summoner-normal-d",
+   "pose": "She stretches tall with her feathered wand lifted, gazing raptly upward as a great thundercloud albatross swoops over her toward the viewer.",
+   "movement": false,
+   "place": "darkening afternoon under storm clouds, a grassy sea cliff dotted with seabird nests"
+  }
+ },
+ "soldiers-sniper-normal-c": {
+  "table": {
+   "id": "sniper-normal-c",
+   "who": "Rifle soldier who kneels, takes careful aim and drops officers with a heavy flintlock rifle.",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "look": "Soft square adult face, wind-pinked fair skin, dark blonde hair in a low knot, grey-green eyes, full hips, powder-blackened trigger hand",
+   "expression": "still, cold aim",
+   "clothes": "Cropped slate blue rifle jacket with brass buttons, bare midriff, tight dark brown leather breeches, slate blue flat cap, brown ankle boots",
+   "weapon": "heavy long flintlock rifle with brass patch box",
+   "colours": [
+    "slate blue",
+    "dark brown",
+    "brass"
+   ]
+  },
+  "splash": {
+   "id": "sniper-normal-c",
+   "pose": "She kneels behind her long, heavy flintlock rifle, perfectly still, one cold eye taking aim along the barrel at the viewer.",
+   "movement": false,
+   "place": "Quiet late afternoon, pale sun, a heathery ridge with a low stone sheepfold"
+  }
+ },
+ "plants-hexer-normal-d": {
+  "table": {
+   "id": "hexer-normal-d",
+   "who": "A lavender dryad who shakes a drowsy violet haze from her flower spikes, slowing the squad.",
+   "member": "dryads and alraune",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "slender",
+   "look": "Willowy figure of silvery green stems on a gnarled woody base, soft oval face, half-closed violet eyes, waist-long hair of upright lavender spikes, bees' dust on cheeks",
+   "expression": "drowsy, heavy-lidded calm",
+   "clothes": "Dense lavender florets grown over the chest, narrow silvery leaves hanging in a long soft skirt from the hips",
+   "weapon": "two long lavender spikes shedding glowing violet haze",
+   "colours": [
+    "lavender",
+    "silver green",
+    "deep violet"
+   ]
+  },
+  "splash": {
+   "id": "hexer-normal-d",
+   "pose": "She drifts forward like a sleepwalker, holding out two lavender spikes that pour violet haze, gazing heavy-lidded and calm at the viewer.",
+   "movement": false,
+   "place": "Hazy lilac evening, long lavender rows below a stone farmhouse"
+  }
+ },
+ "zombies-thrower-normal-d": {
+  "table": {
+   "id": "thrower-normal-d",
+   "who": "Swollen rampart defender who heaves head-sized wall stones from a basket on her back",
+   "member": "plague bloats",
+   "sex": "woman",
+   "people": "plague bloat",
+   "body": "thick",
+   "look": "Huge plum-bruised corpse, head swollen shut with rot, sunken milky green eyes, rot-sacs lumping both hips, split forearms showing bone, short grey-brown hair",
+   "expression": "puffed mouth, straining groan",
+   "clothes": "Burst tan leather jerkin strapped across the chest, two iron hoops around the belly, short stone-grey wool skirt split at one hip, wide basket straps, wrapped feet",
+   "weapon": "head-sized grey wall stones from a back basket",
+   "colours": [
+    "bruise plum",
+    "stone grey",
+    "tan leather"
+   ]
+  },
+  "splash": {
+   "id": "thrower-normal-d",
+   "pose": "She leans far over and drops a head-sized wall stone down at the viewer, stone basket on her back, puffed mouth groaning.",
+   "movement": true,
+   "place": "Stormy afternoon, on top of a broken town rampart seen from below"
+  }
+ },
+ "dragon-throne-guardian-normal-d": {
+  "table": {
+   "id": "guardian-normal-d",
+   "who": "A crocodile water-gate guard who catches blades on his armoured arm and stabs with a shortsword.",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "look": "true crocodile head, long heavy snout, ridged brows, no horns, no ears, swamp-green scales, black-banded back, pale green belly, copper slit eyes, heavy ridged tail.",
+   "expression": "patient, jaws slightly parted",
+   "clothes": "One huge plated bronze sleeve from neck to knuckles, black chest strap, dark green loincloth on a bronze-buckled belt, bare thighs and feet.",
+   "weapon": "broad leaf-bladed shortsword and plated bronze arm",
+   "colours": [
+    "forge bronze",
+    "swamp green",
+    "throne black"
+   ]
+  },
+  "splash": {
+   "id": "guardian-normal-d",
+   "pose": "He wades forward behind his raised bronze arm, shortsword held low, jaws slightly parted, patient copper eyes on the viewer.",
+   "movement": false,
+   "place": "moonlit night, a flooded stone water gate with a raised iron grille"
+  }
+ },
+ "demons-area-damage-wizard-normal-c": {
+  "table": {
+   "id": "area-damage-wizard-normal-c",
+   "who": "Tall camel-skulled demon that beats its burning wings, driving waves of fire over the whole squad.",
+   "member": "winged demons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Twice man-high, long camel skull on an arched neck, humped back, sand-coloured hide, charcoal forelimbs, corkscrew horns, enormous wings of flame orange fire, two-toed feet",
+   "expression": "long teeth parted, bellowing",
+   "clothes": "",
+   "weapon": "Waves of fire beaten from its burning wings",
+   "colours": [
+    "sand",
+    "flame orange",
+    "charcoal"
+   ]
+  },
+  "splash": {
+   "id": "area-damage-wizard-normal-c",
+   "pose": "It beats its enormous burning wings forward, rolling a tall wave of fire at the viewer, long teeth parted in a bellow.",
+   "movement": true,
+   "place": "Burning noon, among high sand dunes and half-buried stone columns"
+  }
+ },
+ "eldritch-artillerist-normal-d": {
+  "table": {
+   "id": "artillerist-normal-d",
+   "who": "Sagging bladder-thing adrift overhead that clenches its folds and rains hissing acid on everyone.",
+   "member": "horrors",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Wagon-sized, half-slack bladder of jaundiced skin veined in bruise purple, murky green acid sloshing inside, puckered spouts below, long ragged feelers trailing.",
+   "expression": "eyeless, spouts puckering",
+   "clothes": "A bent iron weathervane and clumps of torn roof thatch tangled in the trailing feelers.",
+   "weapon": "hissing green acid rained from its spouts",
+   "colours": [
+    "jaundice yellow",
+    "bruise purple",
+    "murky green"
+   ]
+  },
+  "splash": {
+   "id": "artillerist-normal-d",
+   "pose": "It sags low in the air above the viewer, slack folds clenching tight, hissing green acid raining from every puckered spout.",
+   "movement": true,
+   "place": "On a yellow, stormy afternoon, above a farmyard with torn thatched roofs"
+  }
+ },
+ "beasts-alchemist-normal-c": {
+  "table": {
+   "id": "alchemist-normal-c",
+   "who": "Flame-bellied pitohui, a crested songbird whose beating wings shake numbing poison dust over fighters below",
+   "member": "wild beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Crow-sized songbird, burnt orange back and belly, black hood, wings and tail, spiky crest, strong pointed bill, red eyes, feathers powdered sickly yellow",
+   "expression": "crest-up, scolding stare",
+   "clothes": "",
+   "weapon": "Numbing yellow poison dust shaken from beating wings",
+   "colours": [
+    "burnt orange",
+    "black",
+    "sickly yellow"
+   ]
+  },
+  "splash": {
+   "id": "alchemist-normal-c",
+   "pose": "It beats its wings high overhead, shaking down a cloud of yellow dust, crest up, red eyes scolding the viewer below.",
+   "movement": true,
+   "place": "At steamy noon, in a sunlit jungle clearing with old carved wooden posts."
+  }
+ }
+}

@@ -70,3 +70,13 @@ How it got here: on the API only one enemy of each faction and archetype was dra
 **The Fae's tables are finished (D-1103 point 2731, 2026-12-26).** After the designer's word on the first pictures, `raw/final.sh` ran: `fae.py pixies` (21 pixies: the looks of 20 written again, hot and plainly faery, four ugly and funny), `again` (nothing found), `tiny` (28 splash rows of pixies and redcaps: their places name things bigger than they are, since a wasp pixie was drawn as a full-sized woman twice), `splashes.py read` (nothing), `across2` (2 mended), `rules2`, `who`, `arts.py read` twice (nothing left). 96 rows, no rule broken, no place twice. Then three more splashes (`PILOT=pilot-fae3`: a fairy godmother, a beetle-driving pixie, a ram-horned satyr) for the designer.
 
 **Accepted: "looks fine." (D-1103 point 2735).** Nine Fae splashes are kept with the others (812 drawn). The Fae's names are in `names/fae.json` (`names.py`, Opus, the briefs of the other 35 types from `tools/pools/specs.mts`). `keep.py` now builds on `drawn.json` and only adds: the early rounds' pictures went to the archive on 2026-12-26, and the old version would have taken those enemies for missing and moved their pictures away.
+
+## Versions c and d of the normals (2026-12-27, D-1103 points 2900 to 2910)
+
+The designer: a player meets few enemies a quest and most of them normals, so each normal gets four versions, "ensure the quality of the writing is the same". `more.py` repeats the steps a and b went through, with every old row locked. What the pilot taught:
+
+- **A blind marker (old and new mixed, not told which) is the check of quality.** The first try read lower on "makes sense" (Western Kingdom 6.0 against 7.1): a and b had taken the plain fighters, and "somebody else altogether" sent the writer to swanherds and chess-mistresses. With "the rank and file come first" in the brief it reads 7.0; the look reads higher than the old (7.6 against 7.0), clear the same.
+- **One trait takes over when thirty-two are written at once** (seven goat-legged devils): `overuse()` counts it and has all beyond the third written again.
+- **178 of 1,152 (15%) were too like an enemy of another faction**, more than the 10% of the first writing; replaced.
+- **Builds** came nearer the merc mix than the old normals by themselves (bara 21% against 12, voluptuous 15 against 2); the designer: "nah its fine".
+- **Hands:** the elf sniper hung from a rope and drew a bow, and was painted with three arms. A reader who only counts hands found 6 more in 2,773 poses (`hands.py`).

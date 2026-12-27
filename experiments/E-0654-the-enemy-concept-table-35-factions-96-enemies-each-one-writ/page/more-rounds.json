@@ -1,0 +1,62 @@
+[
+ {
+  "key": "creatures",
+  "folder": "enemy2-more",
+  "title": "NEW: four that are not human",
+  "line": "A crocodile man, and one each by chance from the Demons, the Eldritch and the Beasts.",
+  "ids": [
+   "dragon-throne-guardian-normal-d",
+   "demons-area-damage-wizard-normal-c",
+   "eldritch-artillerist-normal-d",
+   "beasts-alchemist-normal-c"
+  ]
+ },
+ {
+  "key": "new",
+  "folder": "enemy2-more",
+  "title": "NEW: twelve of the extra normal enemies",
+  "line": "Written today, the third and fourth version of each normal enemy. Picked by chance from the first five factions finished.",
+  "ids": [
+   "soldiers-area-damage-wizard-normal-c",
+   "western-kingdom-artillerist-normal-c",
+   "southern-isles-animal-master-normal-d",
+   "western-kingdom-alchemist-normal-c",
+   "western-kingdom-heavyweight-normal-d",
+   "southern-isles-rogue-normal-c",
+   "zombies-single-target-wizard-normal-d",
+   "soldiers-guardian-normal-c",
+   "southern-isles-summoner-normal-d",
+   "soldiers-sniper-normal-c",
+   "plants-hexer-normal-d",
+   "zombies-thrower-normal-d"
+  ]
+ },
+ {
+  "key": "old",
+  "folder": "enemy2-rest",
+  "title": "The old list: twenty already written",
+  "line": "Picked by chance from the 2,632 that are left to draw, one from each of twenty factions.",
+  "ids": [
+   "plants-area-damage-wizard-normal-b",
+   "golems-witch-shaman-elite-a",
+   "slimes-monk-elite-b",
+   "soldiers-shooter-normal-b",
+   "cultists-summoner-elite-a",
+   "skeletons-shooter-boss-b",
+   "gargoyles-balanced-fighter-boss-a",
+   "vampires-balanced-fighter-normal-b",
+   "constructs-monk-boss-b",
+   "spirits-guardian-boss-a",
+   "slavers-shooter-normal-a",
+   "orc-horde-shooter-elite-b",
+   "elven-woods-sniper-normal-a",
+   "dragons-balanced-fighter-elite-a",
+   "bandits-hexer-boss-b",
+   "greenskins-summoner-boss-a",
+   "insects-shooter-normal-b",
+   "wolfkin-tribes-summoner-elite-b",
+   "celestials-area-damage-wizard-boss-a",
+   "zombies-rogue-elite-a"
+  ]
+ }
+]

@@ -10,8 +10,9 @@ for i in F:
     X = J(f'{H}/table/{i}.json'); s, a = ({x['id']: x for x in J(f'{H}/{t}/{i}.json')} for t in ('splash', 'art')); got = lambda x: (d := D.get(f"{i}-{x['id']}")) and (kind == 'splash' or d['art']); seen = {role(x['id']) for x in X if got(x)}
     for x in X:
         n = f"{i}-{x['id']}"
+        if x['id'] not in s: continue   # not written yet (versions c and d)
         if got(x) or (kind == 'sheet' and n not in D) or (how == 'one' and role(x['id']) in seen): continue
-        seen.add(role(x['id'])); C.append(T.row(i, x)); S.append({**(D[n]['splash'] if n in D else s[x['id']]), 'id': n}); A.append({**a[x['id']], 'id': n}); o = f'{T.W}/out/splash-{n}.png'
+        seen.add(role(x['id'])); C.append(T.row(i, x)); S.append({**(D[n]['splash'] if n in D else s[x['id']]), 'id': n}); A.append({**(a[x['id']] if kind == 'sheet' else a.get(x['id'], {})), 'id': n}); o = f'{T.W}/out/splash-{n}.png'
         if kind == 'sheet' and not os.path.exists(o): os.symlink(f'{V}/{n}.png', o)
 for o, f in ((C, 'concept'), (S, 'splash'), (A, 'art')): json.dump(o, open(f'{E.HERE}/table/{f}.json', 'w'), indent=1, ensure_ascii=False)
 if C:
