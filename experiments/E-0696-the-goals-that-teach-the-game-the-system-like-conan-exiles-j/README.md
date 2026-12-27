@@ -34,6 +34,8 @@ Round 1, waiting for the designer. **What Conan teaches:** its theme cards teach
 
 **Found on the way, for other pages:** the first Prestige building must stand before anything else can be built; tier I names differ from v5's (Map Room, Hostel, Relic Room, Supply Room, Envoy's Office); older pages still say the Library comes first, that a fourth injury kills, that thralls cannot go on quests (the list with the later rulings is at the end of `features-design.md`).
 
+**Round 5 (point 2972):** round 4 hid side quests in one path and never went building by building. `data.py` now has thirteen families and 125 paths. `build.py` stops unless every one of the 239 features, the 53 buildings (E-0685 `data.js`) and the 232 upgrades (`docs/design/place-rooms.md`) has its place, and no path opens before what its building is built after. New tab "Every building". One point a path makes 40 to 165; any 60 reach 100. `look.mjs`: all 125 play through. Paths open at once: 11 to 12 when the oldest are done first, about 26 (worst 39) in a random order, so the menu may still be too much: asked.
+
 ## Next
 
 The designer's word on the families, the trees and the name; then each path's goals and each family's text; then the concept art.
