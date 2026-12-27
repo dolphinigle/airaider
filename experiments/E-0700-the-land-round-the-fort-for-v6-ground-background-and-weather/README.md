@@ -79,6 +79,15 @@ Plains A, Forest A, Jungle A, Riverlands B, Savanna B, Mountains A, Waterside B,
 
 **Round 7 (point 3089):** Hills B (`t-hillsf.png`). The mountains read too much like the taiga (lake, pines), so two new ones: the fort on a bare summit over a deep valley, no trees near (`f-mountains-af`, `f-mountains-bf`; Haiku 9 and 8 of 10 different from the taiga). The plan and prompt carry one more line than the other countries', written straight into `prompts/f-mountains-*.txt`. Then: mountains B (`t-mountainsf.png`). All 13 are final (point 3092): `docs/img/concept-art/hold/land/`; `views.txt` now says what the accepted pictures show.
 
+### Round 8: the road out of the Gate, Taiga (point 3095). Waiting for the designer
+
+The accepted picture had no road, and the painter had filled the Gate's opening with a church window and a purple view (the real Gate, E-0691, is an open arch).
+- **First try, the road straight back and out to the right: wrong.** We look down on the land, so beside the fort it came into view at roof height, "ends at the roof" (Haiku; `raw/pics/old-road/`).
+- **Second, kept (*Claude's design*):** a short drive leaves the Gate and meets a country road running left to right just behind the fort. It shows at ground level on both sides, turns back at the right, follows the lake and climbs to the pass. The Gate always stands in the middle of the ground floor, so the road's place in the land is fixed and fits every size of fort. A road that runs sideways can slide with the near land's parallax and still meet the drive (reasoned, not tried in the working scene).
+- **The Gate:** cobbles with wheel tracks run from the hall under the arch without a step; oak doors swung outwards, the portcullis raised.
+- `road.py plan` (the course drawn in flat tan on the accepted picture, the fort's place magenta) > `draw.sh` > `gate.py join`, `plan` > `draw.sh` > `gate.py put`; `gate.mjs` renders the small forts at the tall one's scale and the Gate close by. Checks: `seeroad.py`, `seegate.py` (Haiku). Pictures: `raw/pics/gate-taiga.png`, `-tall.png`, `-small.png`; the land alone `road-taiga-land.png`.
+- **For the strips:** the road crosses the near, middle and far land; each crossing must be hidden behind trees or a rise.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

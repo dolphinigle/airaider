@@ -31,7 +31,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 12. **Doors only where they make sense** (2927). No banner, coat of arms, clock, cards, portrait, mirror, dressmaker's dummy, writing, unless the row is about it (the Embassy's flags).
 13. **Read aloud: a plain, natural sentence with its place in it** (2938), short, nothing overspecified, no more than three things and about four small ones (2901, 2907). The small things repeat nothing of the big ones, and fit the tier.
 14. **Tiers climb:** each looks richer than the one before, above and below (the Library's tier 3 below did not), and all eight rows of a building are different places (2251).
-15. **Two people usual, in a place, not an event** (2657, 2299); background people only in public rooms, few and small: the prompt adds them by itself from E-0648's `rooms.txt` (`from_row.py` `folk()`), captives in the Captive Market's pens (3075).
+15. **Two people usual, in a place, not an event** (2657, 2299); background people only in public rooms, few and always far away (3099; none in the Garden): the prompt adds them by itself from E-0648's `rooms.txt` (`from_row.py` `folk()`), captives in the Captive Market's pens (3075).
 
 **After changing rows:** `python3 rows.py` (the machine's checks), Haiku on every changed row (`sense.py` for production rooms; the question in round 25 for the rest), build the page (`rowspage.py <out>`), update https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT, and tell the designer what changed, building by building, short. **Drawn and accepted rows keep their picture:** change such a row only so that it says what the picture shows (list: `raw/pics/solo-*.png`, without the Smithy's old four, which are smaller people). **Still open, the designer's:** one sign a building (`signs.txt`, never answered), the bulk order (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early), the Pasture 2's painted windows (needs a redraw).
 
@@ -312,6 +312,11 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 37: the Garden without people, drawn anew (point 3099)
+
+- **Rule: background people are always far away; where there is no far place, there are none.** `folk()` gives the Garden none, at any tier, above or below. The other nine keep "far at the back, a quarter as tall".
+- Drawn from scratch, not edited, as the designer asked. No people, no loose wall, the sunflowers first.
 
 ### Round 36: the Garden's visitors at their true size (point 3096)
 
