@@ -1226,7 +1226,7 @@ The designer, verbatim: "add note for v6: if you are about to build a building w
 
 ## FT-149 — v6: the bestiaries, and new unique bonuses for four Prestige buildings
 
-**Status:** v6 only (v5 stays as it is) · **Reported:** 2026-12-27 (D-1103 points 2973, 2976)
+**Status:** v6 only (v5 stays as it is) · **Reported:** 2026-12-27 (D-1103 points 2973, 2976, 2977)
 
 The designer, verbatim: "add note for v6 only: change guild hall to be based on used manpower. change tournament grounds and colosseum this way: zoo is a ROGUELITE based on number of enemy types you defeated, from all the (enemy family, archetype) combination. Colosseum unlocks Bestiary menu which you can see all enemies youve defeated, each variant tracked separately (so the zoo bonus is more "lenient" than the bestiary). The bestiary itself is a "rougelite" element that persists from playthroughs. Tournament Grounds unlock the location version of bestiary that tracks all rooms the player have COMPLETED a quest in, its bonus is based on the number of different LOCATION they have completed a quest in. again, the "bestiary" is rougliet, but the prestige feffect is per playthrough. museum unlocks the relic bestiary, same concept, and museum bonus is based on the fractino of (relic skill, relic type) youve gained throughout the game. relic bestiary similarly persists."
 
@@ -1235,13 +1235,14 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 | **Guild Hall** | the manpower used: mercs, and thralls at a half | none |
 | **Colosseum** | the kinds of enemy defeated: (enemy type, archetype), 36 × 16 = 576 | **Bestiary:** every enemy defeated, each variant by itself: 36 × 96 = 3,456 |
 | **Tournament Grounds** | the different locations where a quest was completed, of 360 | **Locations:** every room of a completed quest, of 4,320 |
-| **Museum** | the kinds of relic gained | **Relics:** every relic gained, of 2,112 |
-| **Library** *(the building is Claude's pick)* | unchanged: the Prestige spent | **Events** (point 2976): every event met, with its picture and story, of about 6,600 |
+| **Museum** | the different curios met (point 2977; it was the kinds of relic gained) | **Curios** (point 2977): every curio met, of 4,680; and **Relics:** every relic gained, of 2,112 |
+| **Library** | unchanged: the Prestige spent | **Events** (point 2976): every event met, with its picture and story, of about 6,600 |
 
 - **Two counts, never one:** the bonus starts at nothing in each new game; the collection is one for all games, stored outside the saves.
 - *Claude's reading, to confirm:* "zoo" in the text means the Colosseum, since the Colosseum is named as the one that changes and opens the Bestiary. So the Zoo keeps its Morale or Terror bonus.
-- *Claude's reading, to confirm:* v6 relics have no Type any more (point 2588), so "(relic skill, relic type)" is counted as (effect, stars): 66 × 4 = 264.
+- **A kind of relic is its effect and stars,** 66 × 4 = 264 (point 2977, the designer: "kind of relic is effect x stars yes"). It can group the relics' collection; the Museum's bonus no longer reads it.
+- *Claude's reading, to confirm:* the Museum keeps the relics' collection and gets the curios' beside it.
 - *Claude's, to confirm:* the Guild Hall's top is +30% like the others. It had +60% shared with the Colosseum (point 1262), and that pair is gone: thralls now count at the Guild Hall.
 - **The balancer's, later:** what counts as a full bonus. Points 1189 and 1279 measure a bonus against what a company can reach by Lv 21, and one game cannot meet every enemy or place.
 - **Screens:** the collections' menus have no concept art yet, and the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
-- **No collection of curios** (point 2976): they are met the same way as the rooms. The designer: "events is a good idea, add it. curio is basiclaly solved the same way as rooms so its weird." Goods and the fort's rooms were proposed too and not taken up.
+- **The curios have a collection after all** (point 2977, the designer: "have museum unlock curio bestiary and lbirary unlock events bestiary. actually sure just make museum bonus scale with curio completion why not"; this replaces point 2976's no). Goods and the fort's rooms were proposed too and not taken up.
