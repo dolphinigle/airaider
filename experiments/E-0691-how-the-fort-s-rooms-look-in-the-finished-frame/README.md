@@ -12,6 +12,29 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
+## NEXT: read the whole table again against every lesson (point 3046)
+
+**The pilots are accepted** (point 3046): the 28 rooms in the forts and the Library at eight tiers; look, size, prompt and the people's places are settled. **Now, before any bulk drawing:** go through all 404 rows (`layouts.txt` 208 rows and `layouts-below.txt` 196; small things and moods come from E-0648 `rooms.txt`) and mend whatever breaks a lesson below. No drawing in this pass. Read place-art.md "Writing a room's prompt" first, and one building with all its eight rows at a time, never line by line.
+
+**Each row, asked in this order** (the point says where it was ruled):
+1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
+2. **Is the first thing the focal point, clear from the whole fort?** It says which building this is (2960), its colors are strong and NAMED when it is made of many small things, such as books, bottles, cloth, shields (2984), and differ from the walls'. In a deep room it fills the far end or both sides, never something small far away or halfway (2953).
+3. **Nothing small stands in the middle of a way through** (a carpet, an aisle, a corridor); if the long way back is the sight, leave it alone (3043).
+4. **Does the main thing stand where it really would?** Never moved for variety (2936). Not on the people's places: they start at the left and right edges (2974), so a thing at one side leaves the other side free (2922).
+5. **A production room shows what the building makes**, of its tier or lower, many kinds where it makes many (3008; `made.txt`, `sense.py`). The Farm many crops in dirt, the Pasture many kinds of animals in one barn; both indoors (3018).
+6. **The floor fits the work:** dirt where they dig (Farm, Work Yard), sand where they fight or shoot, never bare planks under shovels (3018).
+7. **Is the space there and lovely, not one box refurnished?** What lies behind is part of it (2938, 2945, 2948): balconies above ground, deeper rooms, halls behind both markets, bedrooms behind the Embassy and the Inn; the Shrine and the Laundry open to the air. The main thing never blocks it.
+8. **One floor:** no way up or down to another; bunk ladders, altar steps, stands are fine (3018). Any gallery, upper walk or balcony overhead goes.
+9. **Below ground another place** (2251, 2945), no windows, no daylight; tier 1 earth and logs, tier 2 brown stone or rock, **tiers 3 and 4 built halls**, rock only in a real cave, by a lake or a chasm (3043). The 64 rows changed for this had only their WALLS changed: their spaces and things ("cut into the rock", "in the rock") are still to be read. *The tier 1 and 2 materials are Claude's reading.*
+10. **Balconies:** the battlement or railing at the BACK edge (2997); no hill, forest, hour, weather or season except at the Gate (2498).
+11. **Front pieces only** in the War Room, Tavern, Bathhouse 1 and 2, Prison, Apothecary (2933); the Prison's bars slightly back (2935). **The Gate is one huge gate and nothing else** (2931).
+12. **Doors only where they make sense** (2927). No banner, coat of arms, clock, cards, portrait, mirror, dressmaker's dummy, writing, unless the row is about it (the Embassy's flags).
+13. **Read aloud: a plain, natural sentence with its place in it** (2938), short, nothing overspecified, no more than three things and about four small ones (2901, 2907). The small things repeat nothing of the big ones, and fit the tier.
+14. **Tiers climb:** each looks richer than the one before, above and below (the Library's tier 3 below did not), and all eight rows of a building are different places (2251).
+15. **Two people usual, in a place, not an event** (2657, 2299); background people only in public rooms, few.
+
+**Then:** `python3 rows.py` (the machine's checks), Haiku on every changed row (`sense.py` for production rooms; the question in round 25 for the rest), build the page (`rowspage.py <out>`), update https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT, and tell the designer what changed, building by building, short. **Drawn and accepted rows keep their picture:** change such a row only so that it says what the picture shows (list: `raw/pics/solo-*.png`, without the Smithy's old four, which are smaller people). **Still open, the designer's:** one sign a building (`signs.txt`, never answered), the bulk order (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early), the Pasture 2's painted windows (needs a redraw).
+
 ## START HERE (written before anything is designed or drawn)
 
 **The task** (the designer, D-1103 point 2882): design how the rooms should look, based on the finished frame. The frame comes first on purpose, "so we dont make the room wrong again" (point 2655). Nothing is drawn yet; the first thing to show is a proposal and a few samples in the frame, not a bulk run.
