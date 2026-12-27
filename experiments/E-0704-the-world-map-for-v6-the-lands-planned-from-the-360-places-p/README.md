@@ -58,7 +58,9 @@ On the page now: `map-sprite-5` (cities, western mountains, volcano and hut mend
 
 **Round 13, the blank world** (point 3155; `blank.py blank-map-1`, one Codex call, 83 s, $0; first tab of the page). The cities had come out at any size (`CITY-` boxes against the plan: the dark city 4.5 times its planned ground, the royal city 1.0 with the rose tower and the aqueduct outside its walls; also small: hell, slime town, and the gilded city is a palace without houses; also outside: the demon bazaar, the pagoda ruins, the boat town). So all nine are painted again on a map of the bare terrain. Haiku's check: nothing built or alive, no words, coast, lakes, rivers and ranges in place; soft borders: the snowy and the black pine forest of the Wolfkin, the battlefield and the moors, the white hills and the bamboo country; a row of like cones under the central ring (620-940, 570-660).
 
-**NEXT:** 1. The designer says whether the blank map is good. 2. Pilot, the Western Kingdom: `region.py` with the blank map's part as the second picture (regions only) and larger city grounds that hold all their landmarks, each city's sights named inside its walls. 3. The other eight. 4. Then as planned before: Sonnet reads the landmarks' spots (`gridk.py`, `readk.txt`), the 360 places move to match, the final join.
+The pilot (`tile.py`: a city's ground grows to hold all its places, the landmarks round it step aside; two pictures, the plan and the blank map's part): `kingdom-5` with two cities (royal about 200 houses, all 31 landmarks there, only the aqueduct and the rose tower weak; read in `read/kingdom-5.txt`). Then ONE city down to the river (point 3157): `kingdom-9`.
+
+**NEXT:** 1. The designer looks at `kingdom-9`. 2. `areas.py`: siege and the five more places become part of royal (today only `tile.py` MERGE and INCITY know it). 3. The other eight. 4. Then as planned before: Sonnet reads the landmarks' spots (`gridk.py`, `readk.txt`), the 360 places move to match, the final join.
 
 ## Verdict
 
