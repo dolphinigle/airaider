@@ -1158,11 +1158,11 @@ The designer, verbatim: "add note for v6: allow demolishing foundation as long a
 
 ## FT-141 — v6: two background woodcuts for each building's sheet
 
-**Status:** ready to draw, by another session, not the concept-art one · **Reported:** 2026-12-26 (D-1103 points 2750, 2892, 2895, 2899)
+**Status:** ready to start with the table, by another session, not the concept-art one · **Reported:** 2026-12-26 (D-1103 points 2750, 2892, 2895, 2899)
 
 The designer: "pls add todo to draw the woodchips too"; "for the background ones, we want the style to mimic the one we use for merc cards"; "for building background go with two."
 
-**Everything needed is in [woodcuts.md](design/woodcuts.md), section 2:** the style, the table to fill, the tool (E-0692 `buildings/`), the checks, the strengths on the screen and where the pictures go. **All 53 buildings, 106 drawings;** Smithy, Kitchen and Library are drawn as samples. Until then the inside-building screens borrow the end-of-week paper's (E-0678 `mock/assets.py`).
+**Everything needed is in [woodcuts.md](design/woodcuts.md), section 2:** the style, the table to fill, the tool (E-0692 `buildings/`), the checks, the strengths on the screen and where the pictures go. **All 53 buildings;** Smithy, Kitchen and Library are drawn as samples, 100 drawings are left. The table comes first and needs the designer's yes; the tool stops without it. Until then the inside-building screens borrow the end-of-week paper's (E-0678 `mock/assets.py`).
 
 ## FT-143 — v6: the company's flag
 

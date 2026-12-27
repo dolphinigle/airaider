@@ -106,7 +106,7 @@ Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still to
 
 **Plain paper, and a small wood carving at the left end of each row,** as in Who stays: a strip about 20 px wide over the row's whole height, its ground in the rarity's colour, striped in two for a half star. Laurel for a merc, chain for a thrall, bars and rope for a captive, treasures (jewel, ring, goblet, key) for a relic: `docs/img/concept-art/merc/strips/KIND-RARITY[-half].webp`. No picture behind the rows. A wash on a row means something: a thrall's is pale slate-blue, the chosen one's gold. The quest's unit selector, whose cards are opaque, keeps its one woodcut behind them all (point 2534).
 
-**The ink says the rarity (point 2535):** behind a thing with a rarity the woodcut is printed in that rarity's colour (grey, green, blue, violet, amber), in two colours for a half star (a striped band). What has no rarity (gold, Morale, the buildings) is brown. **The exception is a merc's or thrall's own page: its woodcut keeps the unit's own three colours** (point 2539; "Colouring it" above).
+**The ink says the rarity (point 2535):** behind a thing with a rarity the woodcut is printed in that rarity's colour (grey, green, blue, violet, amber), in two colours for a half star (a striped band). What has no rarity (gold, Morale) is brown; a building's own page has three muted inks ([woodcuts.md](woodcuts.md), section 2). **The exception is a merc's or thrall's own page: its woodcut keeps the unit's own three colours** (point 2539; "Colouring it" above).
 
 ## Where else it could go (*Claude's* ideas, none decided)
 

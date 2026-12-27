@@ -65,24 +65,24 @@ Behind the facts of the fullest sheet (the Kitchen and Library borrow the Smithy
 
 ### Drawing them: the whole job
 
-All of it is in `experiments/E-0692-woodcut-and-wood-carving-styles-for-v6-the-core-kinds-named-/buildings/`. On Codex, no money, about a minute a drawing, 1536 x 1024 (accepted with the samples; the sheet shows it 716 wide, 1432 at 4K).
+All of it is in `experiments/E-0692-woodcut-and-wood-carving-styles-for-v6-the-core-kinds-named-/buildings/`. On Codex, no money, about a minute a drawing, 1536 x 1024 (the samples' size; the sheet shows it 716 wide, 1432 at 4K). **Run every command from the E-0692 folder, not from `buildings/`.**
 
 1. **Fill `table.txt`, a line a building:** `key | things at the lower right | things hanging at the upper left | plants | inks`. The keys are the 53 of the wood carvings (`experiments/E-0678-the-inside-building-screens-in-the-paper-frame-the-tavern-fi/carvings.py`, `NAMES`). Read [tables.md](tables.md) first. What is used in each building: E-0648 `tiers.txt`; the building's goods and its accepted screen (concept-art.md, "The production buildings on paper" and "The other building screens").
    - Things known at once by their outline. If it has to be explained, take another.
-   - Say where each thing stands or hangs: "a hammer lying on the anvil", "hang from iron hooks in a wooden beam". What has no place floats.
+   - Say what each thing rests on or hangs from: "a hammer lying on the anvil", "hang from iron hooks in a wooden beam". What has no place floats. *Here this goes before tables.md's "never where things go":* that rule is for whole scenes, these are a few things on empty paper.
    - The same things for no two buildings; the upper left ones are not a second copy of the lower right ones.
    - The plants belong to the trade: hops for the Brewery, flax for the Tailor.
    - Thrall buildings: tools and iron only, nobody hurt.
    - Inks: green where things grow or cook, red for fire and discipline, blue for books, magic and water, brown for the rest *(Claude's)*.
-2. **Show the designer the table,** a few buildings as samples and the counts, before drawing (point 2836).
+2. **The table is read and approved before anything is drawn** (tables.md "Before anything is drawn"; points 2831, 2836). `python3 buildings/make.py table` counts it and writes `buildings/table.json`. A fresh Opus reader reads all rows side by side. Then the designer sees the table on an artifact page, with the counts and a few rows as samples in chat. Their yes goes into D-1103 as a point, and into `art-table.json` as `"reader": "who, when, what was mended"` and `"approved": {"point": N, "words": "their own words"}`. **`draw.sh` stops without it.** Only the three samples are free to draw now.
 3. `python3 buildings/make.py prompts` writes both prompts of each building.
-4. **One building first:** `bash buildings/draw.sh brewery`, show it, then the rest: `bash buildings/draw.sh key key ...` (four at once; run it again to go on, it skips what is drawn).
-5. `python3 buildings/make.py check` prints FAULT for a wrong size, a second colour, a drawing that fills its empty corner or runs to the far side. Redraw those: delete the picture, run `draw.sh` again.
-6. `python3 buildings/make.py ink`, then `node buildings/show.mjs key ...`: the building's drawings behind the fullest sheet there is, in `raw/shots/`.
+4. **One building first:** `bash buildings/draw.sh brewery`, steps 5 to 7 for it alone (`make.py check brewery`, `make.py ink brewery`, `show.mjs brewery`), and show the designer. Then the rest: `bash buildings/draw.sh key key ...` (four at once; run it again to go on, it skips what is drawn).
+5. `python3 buildings/make.py check` prints FAULT for a wrong size, a second colour, a drawing that fills its empty corner or runs to the far side. Redraw those: delete the picture and run `draw.sh` again; if it is the `-br` one, delete its `-tl` too, which was drawn from it.
+6. `python3 buildings/make.py ink [key ...]`, then `node buildings/show.mjs key ...`: the building's drawings behind the fullest sheet there is, in `raw/shots/`.
 7. **A Haiku agent looks** at the drawings (what floats, melts together or makes no sense; any person, animal or letter) and at the shown sheets (are all numbers easy to read). Never Opus.
-8. **Where they go:** the accepted `raw/ink/<key>-br.webp` and `-tl.webp` to `/mnt/work/airaider/assets/v6/building-woodcuts/` (commit and push there), with a line `v6/building-woodcuts` in `tools/assets.txt`. Then FT-141 is updated.
+8. **Where they go:** the accepted `raw/ink/<key>-br.webp` and `-tl.webp` to `/mnt/work/airaider/assets/v6/building-woodcuts/` (commit and push there), with a line `v6/building-woodcuts` both in `tools/assets.txt` and in `.gitignore`. Then FT-141 is updated.
 
-**All 53 are to be drawn.** The Farm, Smithy and Embassy have an older single drawing with plants on every side (E-0675 `wc-*.png`, E-0673); they get the two like the others. The accepted screens keep their pictures *(Claude's)*.
+**All 53 are to be drawn: 100 drawings are left,** as Smithy, Kitchen and Library stand. The Farm, Smithy and Embassy have an older single drawing with plants on every side (E-0675 `wc-*.png`, E-0673); they get the two like the others. The accepted screens keep their pictures *(Claude's)*.
 
 ### On the screen
 

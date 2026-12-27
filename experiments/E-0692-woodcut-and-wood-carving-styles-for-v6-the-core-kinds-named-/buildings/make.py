@@ -1,10 +1,12 @@
 """The buildings' background woodcuts (D-1103 points 2892-2896): two drawings a building, one from the lower right corner, one from the upper left. Guide: docs/design/woodcuts.md
+Run everything from the experiment's folder.
+python3 buildings/make.py table               table.txt -> buildings/table.json, which the art gate reads; prints the counts and what is missing or used twice
 python3 buildings/make.py prompts [key ...]   table.txt -> prompts/wb-<key>-br.txt, -tl.txt
 bash buildings/draw.sh key ...                draws them on Codex, four buildings at once (the upper left one gets the lower right one attached)
 python3 buildings/make.py check [key ...]     size, one ink, where the ink lies; prints FAULT
 python3 buildings/make.py ink [key ...]       -> raw/ink/<key>-br.webp, -tl.webp: three inks on clear ground, full strength; the screen prints them faint
 node buildings/show.mjs key ...               the real Smithy screen with them behind its facts -> raw/shots/wb-<key>.png"""
-import os, sys, numpy as np
+import json, os, re, sys, numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); T = {}
@@ -42,8 +44,15 @@ def check(k):
     print(k, *o, sep='\n  ')
 def ink(k): # E-0675 mock/parts.py woodcut(), without its fixed size
     os.makedirs('raw/ink', exist_ok=True)
+    if not all(os.path.exists(f'raw/pics/wb-{k}-{s}.png') for s in ('br', 'tl')): return print('not drawn yet', k)
     for s in ('br', 'tl'):
         d = np.asarray(Image.open(f'raw/pics/wb-{k}-{s}.png').convert('L')).astype(float); rn = np.random.RandomState(4); n = np.stack([nd.gaussian_filter(rn.randn(*d.shape), 70) for _ in range(3)]); n /= n.std((1, 2), keepdims=True); C = np.array(INK[T[k][3]])[n.argmax(0)]; Image.fromarray(np.dstack([C, 255 - d]).astype('u1'), 'RGBA').save(f'raw/ink/{k}-{s}.webp', quality=86)
     print('ink', k)
+KEYS = 'gate library colosseum salon tournament museum garden zoo guildhall armory port farm pasture hunter workyard mine workshop tailor smithy alchemy apothecary kitchen brewery shrine magetower scriptorium atelier messhall tavern bathhouse laundry infirmary commonroom dormitory prison torture pillory watchtower thrallmess discipline captiveyard captivemarket broker warroom training trainingpit market contracts warehouse embassy arsenal inn reliquary'.split() # E-0678 carvings.py NAMES
+def table():
+    json.dump([dict(id=k, concept=' '.join(T[k][:2]) if k in T else '', artConcept=f'{T[k][0]} {T[k][1]} Plants: {T[k][2]}. Ink: {T[k][3]}.' if k in T else '') for k in KEYS], open('buildings/table.json', 'w'), indent=1)
+    print(len(T), 'of', len(KEYS), 'rows; missing:', *[k for k in KEYS if k not in T] or ['none']); print('not a building:', *[k for k in T if k not in KEYS] or ['none']); print('no such ink:', *[k for k in T if T[k][3] not in INK] or ['none'])
+    for i, n in ((2, 'plants'), (3, 'inks')): c = {}; [c.setdefault(T[k][i], []).append(k) for k in T]; print(n, {a: len(b) for a, b in sorted(c.items(), key=lambda x: -len(x[1]))})
 if __name__ == '__main__':
+    if sys.argv[1] == 'table': table(); sys.exit()
     for k in sys.argv[2:] or T: dict(prompts=prompts, check=check, ink=ink)[sys.argv[1]](k)
