@@ -26,6 +26,8 @@ Round 1, waiting for the designer. **What Conan teaches:** its theme cards teach
 
 **Claude's proposal:** twelve paths (Prestige, the first quest, food and drink, hiring, Morale, workshops, the first winter, side quests, harder quests, growing a merc, captives, the neighbours), three written out; 5 points a path; no gift in the running game; an unfinished path starts anew with a new company, a finished one stays.
 
+**Round 2 (point 2962):** the goals are a menu of their own (an icon in the left column); each of the twelve cards explains its subject, all twelve written; the goal at the top right says how in a line or two; "Show me" lights the place on the fort picture.
+
 ## Next
 
 The designer's word on the name, the gift and the twelve; then the other nine paths' goals; then the concept art (top right, the page, a finished path).

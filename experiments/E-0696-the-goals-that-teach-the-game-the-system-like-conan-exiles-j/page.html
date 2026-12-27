@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Goals that teach the game</title>
-<meta name="claude:search" content="Design proposal for the goals at the top right of a fantasy company management game: twelve short paths of goals that teach the game, like the Journey in Conan Exiles, and give points for making your own character in later games. It has a try-out on the game's fort screen, the rules, the twelve paths, how other games do it and the open questions.">
+<meta name="claude:search" content="Design proposal for the goals at the top right of a fantasy company management game: twelve short paths of goals that teach the game, like the Journey in Conan Exiles, and give points for making your own character in later games. It has a try-out on the game's fort screen with the goals' own menu, the rules, the twelve cards and their explanations, how other games do it and the open questions.">
 <style>
 @font-face{font-family:Mw;src:url(mw.woff2);font-weight:300 900}
 :root{--pa:#f6ead0;--sh:#fdf6e6;--ink:#2f2015;--so:#6b5238;--ln:#b99a68;--gr:#0c5c3a;--go:#8a5a0c;--on:#175650;--onink:#fff}
@@ -16,21 +16,24 @@ button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px soli
 .goal{position:absolute;right:5%;top:19%;width:31%;min-width:270px;background:#fbf1da;border:2px solid #7a5a30;border-radius:8px;padding:12px 14px;box-shadow:0 4px 18px #0008}
 .goal small,.goal span{font-size:15px;color:#6b5238}.goal b{display:block;font-size:20px;line-height:1.25;margin:4px 0}.goal .h{display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:700}
 .dots{display:inline-flex;gap:5px}.dots i{width:13px;height:13px;border-radius:50%;border:2px solid #7a5a30}.dots i.d{background:#0c5c3a;border-color:#0c5c3a}
-.goal .all,.over button{margin-top:9px;border:2px solid #7a5a30;background:#f0dfb8;border-radius:7px;padding:6px 12px;font-weight:700;font-size:15px}
-.over{position:absolute;inset:0;background:#0009;display:grid;place-items:center;padding:12px;overflow:auto}.sheet{background:#fbf1da;border:3px solid #7a5a30;border-radius:10px;padding:16px 20px;max-width:940px;text-align:center}.sheet:has(.g12){width:100%}.sheet h3{margin:0 0 6px;font-size:26px}.sheet .p5{font-size:30px;font-weight:800;color:#0c5c3a}
-.g12{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;text-align:left;margin-top:8px}.over .g12 button{margin:0;text-align:left;background:#fff8e6;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:46px}.over .g12 button.f{border-color:#0c5c3a;outline:2px solid #0c5c3a}.over .g12 button:disabled{cursor:default;color:#4a3622}.g12 em{font-style:normal;color:#0c5c3a}
+.goal button,.over button{border:2px solid #7a5a30;background:#f0dfb8;border-radius:7px;padding:6px 12px;font-weight:700;font-size:15px}.goal button{margin-top:9px}
+#mi{position:absolute;left:.6%;top:90.6%;width:3.8%;height:6.6%;min-width:34px;min-height:34px;border:2px solid #7a5a30;background:#fbf1da;border-radius:7px;display:grid;place-items:center;padding:0}
+#ring{position:absolute;border:4px solid #ffd34d;border-radius:9px;box-shadow:0 0 0 3px #2f2015,0 0 0 2000px #0007;pointer-events:none}#ring span{position:absolute;left:0;top:calc(100% + 10px);background:#fbf1da;border:2px solid #7a5a30;border-radius:7px;padding:4px 10px;font-weight:700;white-space:nowrap}#ring .up{top:auto;bottom:calc(100% + 10px)}#ring .side{left:calc(100% + 10px);top:0}
+.over{position:absolute;inset:0;background:#0008;display:grid;place-items:center;padding:12px;overflow:auto}.sheet{background:#fbf1da;border:3px solid #7a5a30;border-radius:10px;padding:16px 20px;text-align:center}.sheet:has(.book){width:min(1040px,100%);text-align:left}.sheet h3{margin:0 0 6px;font-size:26px;line-height:1.2}.sheet .p5{font-size:30px;font-weight:800;color:#0c5c3a}.sheet em{font-style:normal;font-weight:700;color:#0c5c3a}
+.book{display:grid;grid-template-columns:270px 1fr;gap:26px}.list button{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:40px;background:none;border-color:transparent;font-size:17px;padding:4px 10px}.list [aria-pressed=true]{background:#f0dfb8;border-color:#7a5a30}
+.page{display:flex;flex-direction:column}.page .h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.page p{margin:0 0 8px;font-size:17px;line-height:1.42}.page .q{color:#6b5238}.page ol{list-style:none;margin:0;padding:0}.page li{display:grid;grid-template-columns:20px 1fr auto;gap:12px;align-items:center;padding:6px 0;border-top:1.5px solid #cdb285;line-height:1.35}.page li i{width:18px;height:18px;border-radius:50%;border:2px solid #7a5a30}.page li.d i{background:#0c5c3a;border-color:#0c5c3a}.page li.n i{background:#ffd34d}.page li b{display:block;font-size:17px}.page li span{font-size:15px;color:#59432c}.page li.d b{color:#59432c;font-weight:400}.page .f{margin-top:auto;padding-top:10px}
 .do{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.do button{border:2px solid var(--ln);background:var(--sh);border-radius:8px;padding:9px 13px;font-weight:700;font-size:16px}.do button:disabled{opacity:.45;cursor:default}
 .pts{font-size:19px;font-weight:700;margin-top:10px}
 ul.r{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}ul.r li{display:grid;grid-template-columns:250px 1fr 90px;gap:4px 18px;padding:12px 0;border-bottom:1.5px solid var(--ln)}ul.r b{font-size:19px;line-height:1.3}ul.r.g li{grid-template-columns:250px 1fr}
-@media(max-width:820px){ul.r li,ul.r.g li{grid-template-columns:1fr}.fort{aspect-ratio:auto;min-height:640px}.goal{left:12px;right:12px;width:auto}}
+@media(max-width:820px){.book{grid-template-columns:1fr}.over{position:fixed;z-index:5;place-items:start center}ul.r li,ul.r.g li{grid-template-columns:1fr}.fort{aspect-ratio:auto;min-height:640px}.goal{left:12px;right:12px;width:auto}}
 </style></head><body><main>
 <h1>Goals that teach the game</h1>
 <p class="so">Twelve short paths of goals in place of a tutorial, like the Journey in Conan Exiles. This is about the rules; the look comes after, as concept art.</p>
 <div class="tabs" role="tablist"></div>
 
 <section data-t="How it works">
-<div class="fort"><div class="goal" id="goal"></div><div class="over" id="over" hidden></div></div>
-<p><b>Try it:</b> do these in any order, as a player would.</p>
+<div class="fort"><div class="goal" id="goal"></div><button id="mi" aria-label="Goals" title="Goals"><svg viewBox="0 0 24 24" width="62%"><path d="M6 22V3M6 4h13l-4 4.5 4 4.5H6" fill="#a3231a" stroke="#2f2015" stroke-width="2" stroke-linejoin="round"/></svg></button><div id="ring" hidden></div><div class="over" id="over" hidden></div></div>
+<p><b>Try it:</b> the red flag at the bottom of the left column opens the goals. Then do these in any order, as a player would.</p>
 <div class="do" id="do"></div>
 <p class="pts" id="pts"></p>
 
@@ -50,12 +53,12 @@ ul.r{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}ul.r li{d
 <ul class="r g">
 <li><b>What is it called?</b><span>I would say <b style="font-size:inherit">Ambitions</b>. Others: Deeds, Paths, Milestones.</span></li>
 <li><b>A gift now as well?</b><span>I would give only the points. A gift would count once and be missing in every later game, so the balance would have to work both with it and without it. Against it: in the very first game the player gets nothing they can use yet.</span></li>
-<li><b>Are these the right twelve?</b><span>See the next tab. After your yes I write the goals of the other nine.</span></li>
+<li><b>Are these the right twelve?</b><span>See the next tab, with each card’s explanation. After your yes I write the goals of the other nine.</span></li>
 </ul>
 </section>
 
 <section data-t="The twelve paths" hidden>
-<p>In the order the game brings them up. What each one teaches, in a sentence.</p>
+<p>In the order the game brings them up. Each with the explanation on its card.</p>
 <ul class="r g" id="paths"></ul>
 <h2>Three written out</h2>
 <div id="full"></div>
@@ -74,48 +77,73 @@ ul.r{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}ul.r li{d
 <script>{
 const $=q=>document.querySelector(q)
 const P=[
-['Prestige','Build a famous place, put someone to work there, and see what a better name brings.',[['Build a Prestige building','A library, a garden or a zoo: a place people talk about.'],['Put someone to work in it','The work done there is your Prestige.'],['Buy an upgrade that needs Prestige','Better farms and workshops hold a part of it.'],['Win a prize for your Prestige','The more you hold, the more prizes come.'],['Become “Noticed”','Your company’s name grows: Unknown, Obscure, Noticed and on.']]],
-['The first quest','Choose a quest, choose who goes, win it, and open what they bring home.',[['Send a squad on a quest','One quest a week. Everyone else stays home and works.'],['Win a quest','The squad brings home gold, goods and tickets.'],['Open a ticket','Inside is a person or a relic.'],['Pass a skill check','A quest asks for more than fighters: a cook, a doctor, a thief.']]],
-['Food and drink','Grow food and serve it, so that nobody goes hungry or thirsty.'],
-['Hiring','Find people with tickets and the Inn, and give them a bed and a job.'],
-['Morale','Give people what they like, so that they can reach their next level.'],
-['Workshops','Make one good out of another, then better ones with upgrades and toggles.'],
-['The first winter','Fill the stores in autumn: for three weeks the farm grows no food and the Market is shut.'],
-['Side quests','Take small orders that pay gold beside the week’s quest.'],
-['Harder quests','Pack the right battle item, win a medium quest, and heal whoever comes home hurt.'],
-['Growing a merc','Make one merc great, with lessons, rare items and a relic.'],
-['Captives','Take a captive, train them, then sell them, keep them as a thrall or win them over.',[['Build a Prison','Captives live in its pens.'],['Take a captive','On a quest, or from the Captive Market.'],['Train a captive fully','The Handlers do it, a little every week.'],['Sell a captive, make a thrall, or win one over','Any of the three counts.']]],
-['The neighbours','Send gifts to a faction until it is your friend.']]
+['Prestige','Prestige is how famous your company is. You need it for the upgrades of your farms and workshops. As it grows it also brings prizes, room for more people, and harder quests with better rewards. It comes from the work done in Prestige buildings.',[
+ ['Build a Prestige building','A library, a garden or a zoo: a place people talk about. Open Build and set one on an empty place in the fort.','build'],
+ ['Put someone to work in it','The work done there is your Prestige. Drag a merc’s card onto the building.','cards'],
+ ['Buy an upgrade that needs Prestige','It holds a part of your Prestige for as long as you keep it. Press a farm or a workshop and open Upgrades.','yard'],
+ ['Win a prize for your Prestige','A prize comes by itself once you have enough. Press Prestige in the top bar to see the next ones.','top'],
+ ['Become “Noticed”','Your company’s name grows: Unknown, Obscure, Noticed and on.','top']]],
+['The first quest','Quests bring the big rewards: gold, goods and new people. You can send one squad a week, and those who go do not work at home that week. A squad can lose and come home hurt, but nobody dies.',[
+ ['Send a squad on a quest','Open Quests, pick one and drag onto it who goes. They leave when you press End Week.','quests'],
+ ['Win a quest','Each quest shows its enemies and your odds before you send anyone.','quests'],
+ ['Open something in Fortune','New people, captives, relics and treasure chests wait there until you open them.','menus'],
+ ['Pass a skill check','A quest asks for more than fighters: a cook, a doctor, a thief. The notice says which.','quests']]],
+['Food and drink','Everyone eats and drinks every week. A merc who gets no food, or no drink, three weeks in a row leaves the company. The Farm grows food, the Mess Hall serves it, and the Tavern serves the drinks.'],
+['Hiring','More people do more work and win harder quests. They come from quests, from prizes and from the Inn. Each merc needs a bed and a weekly wage, and your Prestige sets how many people can work for you.'],
+['Morale','Morale is how content a merc is with food, drink, washing, clothes, medicine and entertainment. A merc needs enough of it to reach the next level. The goods for it are used up every week.'],
+['Workshops','Farms, mines and yards gather goods. Workshops turn them into better ones: wood into planks, planks into furniture. You need the better goods for upgrades and for Morale.'],
+['The first winter','Winter lasts three weeks. No food grows and the Market is shut, so everyone lives on what is in your stores. It comes back every year.'],
+['Side quests','Side quests are small orders from other people: some of your goods, or one of your mercs for a week. They pay gold and need no squad. The Contracts Office brings them.'],
+['Harder quests','The War Room opens medium, hard and nightmare quests, which pay more and need three people. Each of them can carry one battle item from the Arsenal. Whoever comes home hurt gets well in the Infirmary.'],
+['Growing a merc','Mercs get better at whatever they do. Lessons in the Training Hall are faster, rare items can give a skill more stars, and everyone can hold one relic. The more stars a skill has, the further it can go.'],
+['Captives','Captives come from quests and from the Captive Market. A trained one can be sold for gold. One who takes lessons becomes a thrall, who works for you without a wage, or a merc like the others. Thralls need Terror where mercs need Morale.',[
+ ['Build a Prison','Captives live in its pens and thralls in its cells. It is in Build.','build'],
+ ['Take a captive','Some quests show one among their rewards. The Captive Market brings one a week once somebody works there.','quests'],
+ ['Train a captive fully','Put a merc to work in the Handlers’ Hall. It trains one captive after another.','cards'],
+ ['Sell a captive, make a thrall, or win one over','Any of the three counts. The Captive Market sells them, the Training Pit gives the lessons.','build']]],
+['The neighbours','Nine factions live in the lands around you. Their favour opens their own quests, then gifts and help that get better the more they like you. Favour fades with time, and the Embassy wins it back.']]
+const AT={build:[.6,5.6,3.8,6.4,'Build'],cards:[9,79.8,33,19.1,'Drag a card onto the building'],yard:[39.5,49.5,26,26,'Press the building'],top:[14,.2,34,4.4,'Prestige, in the top bar'],quests:[.6,19.9,3.8,6.3,'Quests'],menus:[.4,5.2,4.4,85,'Fortune, among the menus']}
 const RULES=[
 ['A path is a card','A theme and a few goals in a row, four or five as it needs. Finishing it is the achievement.','yours'],
-['One goal at the top right','What to do, and in one line what it is for. Pressing it opens the place where it is done (that part is mine).','yours'],
+['Goals are a menu of their own','An icon in the left column opens it: the twelve cards, and the one you picked beside them.','yours'],
+['A card explains its subject','What Prestige is and what you need it for, before any goal.','yours'],
+['One goal at the top right','The goal now, and in a line or two how it is done. Pressing it opens its card.','yours'],
+['Show me','A button at the goal goes to the right place and lights it up.','mine'],
 ['Everything counts, always','Early, in any order, on every path, also on those not shown. A goal already done is skipped.','mine'],
-['The game picks the next path','In the order of the list. The player can show another one, or none.','mine'],
+['The game picks the next path','In the order of the list. The player can put another one at the top right, or none.','mine'],
 ['Nothing is locked','All twelve can be read from week 1, with what they give.','mine'],
 ['A stamp at once','A goal is ticked the moment it is done. A finished path gets a small celebration.','mine'],
 ['Points for your own character','5 a path, so all twelve take the start from 40 to the target of 100. 5 points buy one trait, or a skill at 2★.','100 yours, 5 mine'],
 ['Finished once, for good','It stays finished in every later game, and the points count from the next company on.','yours'],
 ['Half a path stays behind','A new company begins its unfinished paths anew, for its own fort has to be built too.','mine'],
 ['Somebody new at the computer','A setting shows all the paths again. They pay no second time.','mine'],
-['No advice','A goal says what to do and what it is for, never what would be best.','yours'],
+['No advice','A card says what a thing is and how it is done, never what would be best.','yours'],
 ['One event stays','The first autumn’s event still explains winter.','yours']]
 const DO=[[0,0],[1,0],[10,1],[1,2],[0,1],[1,1],[10,0],[0,3],[1,3],[10,3],[0,2],[10,2],[0,4]]
 const LAB={'0,1':'Put someone to work in the Library','0,0':'Build a Library','1,0':'Send a squad on a quest','10,1':'A quest brings a captive','0,4':'Reach the name “Noticed”','0,2':'Buy a farm upgrade','0,3':'Reach a Prestige prize','10,3':'Make the captive a thrall'}
 const done=new Set;let show=0
 const full=i=>P[i][2]&&P[i][2].every((_,k)=>done.has(i+','+k)),n=()=>P.filter((_,i)=>full(i)).length
-const dots=i=>P[i][2]?`<span class="dots" role="img" aria-label="${P[i][2].filter((_,k)=>done.has(i+','+k)).length} of ${P[i][2].length} done">${P[i][2].map((_,k)=>`<i class="${done.has(i+','+k)?'d':''}"></i>`).join('')}</span>`:'<small style="color:#6b5238">later</small>'
+const dots=i=>P[i][2]?`<span class="dots" role="img" aria-label="${P[i][2].filter((_,k)=>done.has(i+','+k)).length} of ${P[i][2].length} done">${P[i][2].map((_,k)=>`<i class="${done.has(i+','+k)?'d':''}"></i>`).join('')}</span>`:''
 const next=()=>{const i=P.findIndex((x,i)=>x[2]&&!full(i));return i<0?null:i}
+const isDone=(i,k)=>done.has(i+','+k),now=i=>P[i][2]?P[i][2].findIndex((_,k)=>!isDone(i,k)):-1
+let card=0
 function draw(){
- const g=$('#goal');if(show===null)g.innerHTML=next()===null?'<b>All done in this try-out</b><button class="all">All paths</button>':'<button class="all" style="margin:0">All paths</button>'
- else{const s=P[show][2].find((_,k)=>!done.has(show+','+k));g.innerHTML=`<div class="h"><small>${P[show][0]}</small>${dots(show)}</div><b>${s[0]}</b><span>${s[1]}</span><br><button class="all">All paths</button>`}
- g.querySelector('.all').onclick=all
+ const g=$('#goal');g.hidden=show===null
+ if(show!==null){const s=P[show][2][now(show)];g.innerHTML=`<div class="h"><small>${P[show][0]}</small>${dots(show)}</div><b>${s[0]}</b><span>${s[1]}</span><div><button data-o>Open the card</button> <button data-s="${s[2]}">Show me</button></div>`}
  $('#do').innerHTML=DO.map(d=>`<button data-d="${d}" ${done.has(d+'')?'disabled':''}>${LAB[d]||P[d[0]][2][d[1]][0]}</button>`).join('')+'<button data-x>Start over</button>'
  $('#pts').textContent=`Points for your next character: ${40+5*n()} (starts at 40, all twelve paths give 100)`}
-function over(h){const o=$('#over');o.innerHTML='<div class="sheet">'+h+'</div>';o.hidden=false}
-function all(){over(`<h3>All paths</h3><div class="g12">${P.map((x,i)=>`<button data-p="${i}" class="${i===show?'f':''}" ${!x[2]||full(i)?'disabled':''}><span>${x[0]}</span>${full(i)?'<em>done, +5</em>':dots(i)}</button>`).join('')}</div><button data-p="none">Show none</button> <button data-c>Close</button>`)}
-$('#over').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.p)show=b.dataset.p==='none'?null:+b.dataset.p;$('#over').hidden=true;draw()}
-$('#do').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('x' in b.dataset){done.clear();show=0;$('#over').hidden=true;return draw()}
- const i=+b.dataset.d.split(',')[0];done.add(b.dataset.d);if(full(i)){if(show===i)show=next();over(`<h3>${P[i][0]}</h3><p style="margin:0">Path finished</p><p class="p5" style="margin:6px 0">+5 points</p><p style="margin:0">for your own character in every later game</p><button data-c>Go on</button>`)}draw()}
+function over(h){const o=$('#over');o.innerHTML='<div class="sheet">'+h+'</div>';o.hidden=false;$('#ring').hidden=true}
+function menu(){const c=P[card],k0=now(card)
+ over(`<div class="book"><div class="list"><h3>Goals</h3>${P.map((x,i)=>`<button data-p="${i}" aria-pressed="${i===card}"><span>${x[0]}</span>${full(i)?'<em>done</em>':x[2]?dots(i):''}</button>`).join('')}</div>
+ <div class="page"><div class="h"><h3>${c[0]}</h3><em>+5 points</em></div><p>${c[1]}</p>${c[2]?'<ol>'+c[2].map((s,k)=>`<li class="${isDone(card,k)?'d':k===k0?'n':''}"><i></i><div><b>${s[0]}</b>${isDone(card,k)?'':`<span>${s[1]}</span>`}</div>${k===k0?`<button data-s="${s[2]}">Show me</button>`:''}</li>`).join('')+'</ol>':'<p class="q">Its goals come after your yes.</p>'}
+ <div class="f">${c[2]&&!full(card)?(show===card?'<button data-n>Take off the top right</button>':'<button data-t>Put at the top right</button>'):''} <button data-c>Close</button></div></div></div>`)}
+function ring(k){const a=AT[k],o=$('#ring');$('#over').hidden=true;o.style.cssText=`left:${a[0]}%;top:${a[1]}%;width:${a[2]}%;height:${a[3]}%`;o.innerHTML=`<span class="${a[1]>60?'up':a[0]<5?'side':''}">${a[4]}</span>`;o.hidden=false}
+$('#mi').onclick=()=>{if(show!==null)card=show;menu()}
+$('.fort').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.id==='mi'){return}const d=b.dataset
+ if('p' in d){card=+d.p;menu();$(`#over [data-p="${card}"]`).focus()}else if('o' in d){card=show;menu()}else if('s' in d)ring(d.s)
+ else{if('t' in d)show=card;if('n' in d)show=null;$('#over').hidden=true;draw()}})
+$('#do').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('x' in b.dataset){done.clear();show=0;card=0;$('#over').hidden=$('#ring').hidden=true;return draw()}
+ const i=+b.dataset.d.split(',')[0];done.add(b.dataset.d);$('#ring').hidden=$('#over').hidden=true;if(full(i)){if(show===i)show=next();over(`<h3>${P[i][0]}</h3><p style="margin:0">Path finished</p><p class="p5" style="margin:6px 0">+5 points</p><p style="margin:0">for your own character in every later game</p><button data-c>Go on</button>`)}draw()}
 $('#rules').innerHTML=RULES.map(r=>`<li><b>${r[0]}</b><span>${r[1]}</span><span class="${r[2]==='mine'?'m':'y'}">${r[2]}</span></li>`).join('')
 $('#paths').innerHTML=P.map(p=>`<li><b>${p[0]}</b><span>${p[1]}</span></li>`).join('')
 $('#full').innerHTML=P.filter(p=>p[2]).map(p=>`<h2>${p[0]}</h2><ul class="r g">${p[2].map(s=>`<li><b>${s[0]}</b><span>${s[1]}</span></li>`).join('')}</ul>`).join('')

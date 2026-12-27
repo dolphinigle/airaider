@@ -390,6 +390,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The goods column is hidden in both** (pt 2795).
 - **Build shows a bare fort** (pts 2794, 2799): no people, decorations, banners, lanterns or stairs. Pick a sign and its places turn green with a ghost of the room, the others say why not; or press a "+" first and the shelf shows what fits. While nothing is picked, every place that can be opened shows "Add" (above ground) or "Dig" (below) with its price; they are hidden while a building or room is picked (so the painting has none).
 - **The shelf** holds one family at a time, the building meant to be built first at the left (pt 2795); no hint lines.
+- **A warning when nobody can work in it** (pt 2963, FT-148): before a building with a Job is built and nobody in the company may take that Job, the game says so and names the missing skill; not drawn.
 - **A room is moved** by pressing it, then a green one; the drape falls over both (pt 2828).
 - **Demolishing is rare** (pts 2721, 2855; FT-139): a building pressed, or an empty place, has a small demolish button beside the question at the top right, asked once more in red. A building leaves its empty foundation; that can go when nothing stands on it. *The Gate and the last Dormitory stay (Claude's).* No animation is needed; one is welcome in v6, without concept art. The painting does not show the button.
 - **Decorate hides the people only**; each room wears its building's icon at its top left, no name (pt 2794).

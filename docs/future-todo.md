@@ -1091,7 +1091,8 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - A path is a row of goals done one after the other; the current goal stands at the top right of the screen.
 - A finished path is kept for good, across games, and gives points for the avatar in every later game: from 40 to the target of 100 (points 2920, 2923; [design/new-company.md](design/new-company.md)).
 - It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
-- To design: the paths and goals, the points each gives, which show at once, the page with all paths (concept art to do). The ordinary achievements are FT-002, after Early Access.
+- **A menu of its own, and each card explains its subject** (point 2962): what Prestige is and what it is needed for, before any goal.
+- Proposed on the page, open: the name, a gift now as well, the twelve paths. Concept art to do: the goal at the top right, the menu. The ordinary achievements are FT-002, after Early Access.
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 
@@ -1211,3 +1212,13 @@ The designer: "newspaper engraving is NOT done generating, we want way more so t
 - **How many (point 2896):** about 200 adverts, 100 small news, 50 large pictures.
 - **Style:** Newspaper Engraving ([woodcuts.md](design/woodcuts.md), section 4); the sample is `docs/img/concept-art/paper/style-newspaper-engraving.jpg`, the words are in E-0615 `prompts/FPE.txt`.
 - **First:** a table, one plain sentence a picture with its line of text (docs/design/tables.md); then size, why and price to the designer; one picture; then the rest. No children, no young animals; nothing that reads as real company news.
+
+## FT-148 — v6: a warning before building something nobody can work in
+
+**Status:** v6 (the real game) · **Reported:** 2026-12-27 (D-1103 point 2963)
+
+The designer, verbatim: "add note for v6: if you are about to build a building with no eligible worker it shoudl warn you".
+
+- **When:** a building with a Job is about to be built and nobody in the company may take that Job: nobody holds its skill, or only thralls do and the Job is for mercs.
+- *Claude's:* it warns and does not forbid, for the right person may come later. It names the skill that is missing. No warning for a building without a Job (Prison, War Room, Warehouse), nor for a Job on a common skill, which anyone can take. Somebody already busy elsewhere counts as able.
+- **Where:** the Build layer and the building tree ([concept-art.md](design/concept-art.md), "The Build layer and Decorate"); the text game says it too.
