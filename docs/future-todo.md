@@ -1255,7 +1255,7 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 | **Salon** | the blueprints received from the factions, of 18: a race search and a T5 building from each of the nine (point 2994; it was favour) | **Characters** (point 2979): every merc and thrall who was ever in the company *(what counts is Claude's reading)* |
 | **Armory** | the different traits met on anyone who was a merc or thrall of the company (point 2994; it was the skills with a 5★ holder), of about 127 | **Traits** (point 2994): every trait met that way |
 | **Port** | the different items acquired, each rarity by itself (point 2995; it was the gold earned), of 105 | **Items** (point 2995): every item acquired, each rarity by itself |
-| **Zoo** | unchanged: Morale or Terror (point 2994: Claude's other ideas overlap with the Colosseum) | none; *proposed:* **the Map** (point 3215) |
+| **Zoo** | unchanged: Morale or Terror (point 2994: Claude's other ideas overlap with the Colosseum) | **the Map** (point 3224): the world map, only to look around |
 
 - **One menu, the Bestiary, with an option for each collection** (point 2979); a building opens its own option. The Guild Hall's and the Salon's bonuses do not read their collections. The designer: "guild hall should unlock the building bestiary. Salon unlock the character bestiary. Neither prestige depends on those. the bestiary itself is one single menu with several options. all notes for v6. -- its fine to be smoe easy some hard. Garden unlocks goods bestiary,a nd garden effect should instead be based on goods you EVER produce. lower the 15% share to 10% in the core balancing table."
 - **The Guild Hall counts epithet conditions, each once however many meet it** (point 2988, the designer: "guild hall should be based on unique epithet conditions youve unlocked on any merc. we're going to add a bunch later"). Today's conditions ([mercs.md](design/mercs.md) "Epithets"): the first skill at level 20 and a skill at 5★, each by skill, and twenty years' service: 21 + 21 + 1 = 43. **More are to be designed for v6;** full means all of them. *Claude's reading:* thralls count too, since they earn epithets, and a condition once met stays counted when its unit leaves. The first of each kind also fires an event: FT-150.
@@ -1302,7 +1302,7 @@ The designer, verbatim: "add a todo: items like haling potion that have differen
 
 The designer, verbatim: "add a todo: concept art for bestiary and inventory"
 
-- **The Bestiary:** one menu with an option for each collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items (FT-149). To show: what is met and what is still unknown, how far each collection is, an option whose building does not stand yet, and one entry opened.
+- **The Bestiary:** mocked whole in E-0708 round 2 (point 3224), waiting for the designer; its name is open. One menu with an option for each collection: the map, enemies, locations, curios, relics, events, goods, buildings, characters, traits, items (FT-149). To show: what is met and what is still unknown, how far each collection is, an option whose building does not stand yet, and one entry opened.
 - **The Inventory:** the potions, books and orbs in stock, who or what each can be used on, Sell. It was put down as needing no picture (point 2389); this changes that. With it: using an item, still to do in the [directory](design/concept-art-directory.md).
 
 ## FT-153 — v6: a gold level costs a little Prestige
