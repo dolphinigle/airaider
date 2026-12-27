@@ -1314,3 +1314,11 @@ The designer, verbatim: "the gold levels dont cost prestige? it should right lik
 - Today none does: D-1018 made production's gold levels gold only and the others' also hold Prestige; point 1635 ("only production should cost prestige") then freed the others.
 - **Production only, confirmed by the designer:** "just rmb that only production upgrades cost prestige including gold levels." So point 1635 holds. Another session does this work. A Prestige building that costs Prestige could lock a company in a "death spiral" (point 1289).
 - The amount and its growth are the balancer's, small and growing slowly (D-1018, the designer: "the gold cost, prestige cost increase should be flatter/linear ish").
+
+## FT-154: Talking with a unit, after v6 is released
+
+**Status:** waits for v6's release · **Reported:** 2026-12-27 (D-1103 point 3050)
+
+The designer, verbatim: "talking with a unit is for after v6 is released so just potspone."
+
+- The screen where the player talks with a merc or a thrall has no concept art (key list item 5, point 2879). None is drawn before v6 is out.
