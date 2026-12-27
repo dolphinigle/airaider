@@ -4,87 +4,87 @@
   "group": "thrall-melee-unorthodox",
   "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-melee-unorthodox-1",
-  "name": "Wolfkin viscount's-daughter thrall",
+  "name": "Wolfkin captured marchioness thrall",
   "archetypeFamily": "ojou-sama",
-  "twist": "A dignified wolfkin viscount's daughter who keeps her manners, her posture and her pride in chains.",
-  "personality": "dignified, courteous, proud, composed",
-  "expression": "a cool, level gaze with a small, polite smile",
-  "face": "a refined, oval adult face with porcelain-fair skin, a slim straight nose, high smooth cheekbones and softly curved rose lips; sapphire-blue eyes with long golden lashes; honey-gold hair in long, full ringlets, swept back from the brow; golden wolf ears",
+  "twist": "Courteous and unbending, this wolfkin marchioness thanks her guards politely and still expects her proper title.",
+  "personality": "courteous, proud, composed, unbending",
+  "expression": "a gracious, cool smile with a lifted chin",
+  "face": "a grown woman's regal oval face with deep golden-brown skin, sculpted cheekbones, a long straight nose and full, composed lips; pale jade eyes under fine arched brows; glossy black hair in a high looped updo with one long curl; black wolf ears",
   "body": "curvy",
-  "bodyText": "a graceful hourglass figure with a full bust, a slim waist, round hips and smooth, elegant shoulders; porcelain-fair skin; a full, neatly combed golden wolf tail",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and a long, straight back, deep golden-brown skin; a silky black wolf tail",
   "mark": "",
-  "heightCm": 169,
+  "heightCm": 173,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder ballgown with a side slit",
-  "clothes": "a faded peach silk ballgown worn off both shoulders, with short draped sleeves and a firm, boned ivory bodice edged in old-teal ribbon, its low neckline showing cleavage; a full skirt with a dusty hem, torn up one side to mid-thigh over an ivory petticoat; scuffed old-teal heeled shoes",
+  "clothingSubtype": "backless dinner gown with a cleavage keyhole",
+  "clothes": "a faded chartreuse taffeta dinner gown, fitted from a high ruffled pearl collar to the waist, with a keyhole opening at the cleavage, a bare back and long tight sleeves edged in jet-black lace; the full floor-length skirt torn into a split to mid-thigh, its hem frayed; scuffed black satin shoes",
   "palette": [
    [
-    "faded peach",
-    "#eab595"
+    "faded chartreuse",
+    "#b4b750"
    ],
    [
-    "ivory",
-    "#efe6d2"
+    "jet black",
+    "#242227"
    ],
    [
-    "old teal",
-    "#3c6e70"
+    "pearl",
+    "#e8e3da"
    ]
   ],
-  "kit": "a battle parasol with steel ribs, a pointed steel tip and a patched ivory silk canopy",
-  "variant": "battle parasol",
+  "kit": "a heavy five-armed silver candelabrum, as long as her arm, with a thick stem and weighted base",
+  "variant": "silver candelabrum",
   "disposition": "Captured noble",
-  "before": "A viscount's daughter handed over as a hostage",
+  "before": "A marchioness captured when her border castle fell",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A slim iron manacle on each wrist, the two joined by a short chain, and a thin iron collar round her throat, its front smooth and plain all the way round.",
-  "jobPiece": "steel-ribbed battle parasol",
+  "restraint": "A dark iron manacle on each wrist over the sleeve, the two joined by a short chain, and a hinged iron collar round her throat below the ruffle, its front smooth and plain all the way round.",
+  "jobPiece": "five-armed silver candelabrum",
   "keepsake": "",
-  "work": "Gladiator: parries heavy blades with her parasol and curtsies to the stands"
+  "work": "Gladiator: parries swords between the candelabrum's arms and curtsies to each beaten rival"
  },
  {
   "kind": "thrall",
   "group": "thrall-melee-unorthodox",
   "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-melee-unorthodox-2",
-  "name": "Wolfkin river barge-hand thrall",
+  "name": "Wolfkin peat-cutter thrall",
   "archetypeFamily": "tomboy",
-  "twist": "Hard work suits this sturdy, plain-spoken wolfkin barge hand, who jokes with the guards and asks for more.",
-  "personality": "hardy, plain-spoken, good-humoured, stubborn",
-  "expression": "a lopsided, satisfied grin with a raised brow",
-  "face": "a handsome, long adult face with deep tan skin, a strong jaw, a broad straight nose and a wide, easy mouth; clear grey eyes under thick dark-blue brows; short, tousled sea-blue hair, shaved at one side; blue-grey wolf ears",
+  "twist": "A sturdy, good-humoured wolfkin peat cutter who likes the hardest drills and respects every honest opponent.",
+  "personality": "hardy, good-humoured, honest, stubborn",
+  "expression": "a satisfied, crooked grin with steady eyes",
+  "face": "a grown woman's strong, square-jawed face with ruddy, wind-tanned skin, a sturdy straight nose, wide cheekbones and a broad mouth; clear blue-green eyes under straight fair brows; rough, chin-length sandy-blond hair tucked behind her neck; sandy wolf ears",
   "body": "athletic",
-  "bodyText": "broad firm shoulders, thick muscled forearms, a hard stomach and strong bare thighs; deep tan skin; a thick blue-grey wolf tail",
+  "bodyText": "tall and sporty with broad, firm shoulders, corded arms, a hard stomach and strong thighs, ruddy, wind-tanned skin; a coarse, bushy sandy wolf tail",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 177,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a wide poncho-tunic cut from one square of coarse grey-white sailcloth, its split neckline running deep down the breastbone between rust-orange stitched edges, its square corners hanging over the upper arms, roped low on the waist with thick rust-orange cord, the ragged hem at mid-thigh over short petrol-blue trunks; legs and feet bare",
+  "clothes": "a long collarless bog-brown linen work shirt, split open to the waist over a snug heather-pink wool chest wrap, one full sleeve rolled to the elbow and the other torn away at the shoulder, belted with plaited green rushes; ragged rush-green knee breeches with peat-stained knees; calves and feet bare",
   "palette": [
    [
-    "sailcloth grey-white",
-    "#d3cdbd"
+    "bog brown",
+    "#54402f"
    ],
    [
-    "petrol blue",
-    "#24566a"
+    "dull heather pink",
+    "#b27a93"
    ],
    [
-    "rust orange",
-    "#b5622e"
+    "rush green",
+    "#7f8a55"
    ]
   ],
-  "kit": "a small iron ship's anchor with two blunt hooked arms, on a long, heavy iron chain",
-  "variant": "anchor on chain",
+  "kit": "a long iron peat spade with a narrow blade, a sharp side wing and a worn ash shaft",
+  "variant": "winged peat spade",
   "disposition": "Masochistic",
-  "before": "A river barge hand who smuggled captives upstream",
+  "before": "A peat cutter from the wide northern bogs",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "heavy",
-  "restraint": "A body harness of broad rough hide straps is buckled over her tunic round the ribs and waist, joined by one strap down the middle, with a separate iron manacle on each wrist and a hinged iron collar round her throat.",
-  "jobPiece": "small ship's anchor on a chain",
+  "restraint": "A heavy, rough iron bracer covers each forearm, the two joined by a thick chain, with a riveted iron collar, its front smooth and plain all the way round, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "long winged peat spade",
   "keepsake": "",
-  "work": "Gladiator: swings her anchor in wide circles and takes on several fighters at once"
+  "work": "Gladiator: hooks shields aside with her spade and asks for a harder match"
  }
 ]

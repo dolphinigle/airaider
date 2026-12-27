@@ -4,87 +4,87 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-1",
-  "name": "Wolfkin royal sword-bearer thrall",
+  "name": "Wolfkin riding-instructor thrall",
   "archetypeFamily": "strict disciplinarian",
-  "twist": "Every step is exact for this stern wolfkin, once a royal sword-bearer, who expects perfection from herself first.",
-  "personality": "exact, stern, disciplined, dignified",
-  "expression": "a level, composed stare with firmly closed lips",
-  "face": "a grown woman's long, elegant face with deep brown skin, sculpted cheekbones, a slim high-bridged nose, a fine pointed chin and full dark lips; cool violet-grey eyes under sharply arched brows; black hair in a sleek, tight high bun; upright black wolf ears",
+  "twist": "An exacting wolfkin riding instructor who carries out every order perfectly and corrects sloppy sword work at once.",
+  "personality": "exacting, disciplined, composed, obedient",
+  "expression": "a level, appraising look with one brow slightly raised",
+  "face": "a grown woman's long, refined face with light olive skin, a slim aquiline nose, hollow cheeks and firm, well-shaped lips; cool pale blue eyes under thin, angled brows; sleek, straight deep wine-red hair clasped low at the nape; upright wine-red wolf ears",
   "body": "slender",
-  "bodyText": "tall and willowy with a long neck, straight shoulders, a narrow waist, lean arms and very long legs; deep brown skin; a slim, smooth black wolf tail",
+  "bodyText": "tall and willowy with very long legs, a narrow waist, straight shoulders and light rider's muscle, light olive skin; a slim, well-brushed wine-red wolf tail",
   "mark": "",
   "heightCm": 177,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "court sword-bearer's uniform",
-  "clothes": "a faded cerise court tunic cut close from throat to upper thigh, with a stiff standing collar, long tight sleeves, a row of small old-gold buttons and worn gold braid at the cuffs; a neat chalk-white waist sash, slim chalk-white breeches darned at one knee, scuffed black hide riding boots",
+  "clothingSubtype": "riding instructor's waistcoat-dress",
+  "clothes": "a faded chestnut wool waistcoat-dress, sleeveless and close from the shoulders to the hips, buttoned down one side with one button missing, its skirt split to the knee; tight buttermilk linen shirt sleeves darned at the elbows, a neat buttermilk neckcloth, slim pine-black breeches and scuffed pine-black riding boots",
   "palette": [
    [
-    "faded cerise",
-    "#a8324e"
+    "faded chestnut",
+    "#7d4632"
    ],
    [
-    "chalk white",
-    "#e6e0d2"
+    "buttermilk",
+    "#e9dcb5"
    ],
    [
-    "old gold",
-    "#b08d4a"
+    "pine black",
+    "#26302c"
    ]
   ],
-  "kit": "a long two-handed flamberge with a slender wavy blade, an old-gold crossguard and a chalk-white cord grip",
-  "variant": "wavy-bladed flamberge",
+  "kit": "a slender two-handed flamberge with a long wave-edged blade, a plain steel crossguard and a pine-black grip",
+  "variant": "wave-bladed flamberge",
   "disposition": "Perfectly trained",
-  "before": "A ceremonial sword-bearer at a royal court",
+  "before": "An instructor who trained riders for the royal cavalry",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A broad flat band of dark iron sits close round her throat over the tunic's collar, its front smooth and plain all the way round.",
-  "jobPiece": "a long wavy-bladed flamberge",
+  "restraint": "A broad flat band of rough dark iron sits level round her throat as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wave-bladed two-handed flamberge",
   "keepsake": "",
-  "work": "Gladiator: opens the games with a flawless sword salute, then duels by the rules"
+  "work": "Gladiator: turns aside a rival's blade with one precise sweep of her flamberge"
  },
  {
   "kind": "thrall",
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Wolfkin ferry-guard swordswoman thrall",
+  "name": "Wolfkin orchard-guard thrall",
   "archetypeFamily": "lazy / laid-back",
-  "twist": "Nothing hurries this easy-going wolfkin wanderer, who yawns before a bout and wins it gracefully.",
-  "personality": "easy-going, unhurried, confident, good-natured",
-  "expression": "a drowsy, lopsided smile with half-lowered eyelids",
-  "face": "a grown woman's smooth, tapered face with light tan skin, high soft cheekbones, a slim nose, a neat chin and a wide, lazy mouth showing one small fang; long, sleepy amber eyes; long, tousled dark teal hair tied loosely low at one side; relaxed dark teal wolf ears",
+  "twist": "A drowsy, good-natured wolfkin orchard guard who takes arena life calmly and never raises her voice.",
+  "personality": "easy-going, drowsy, good-natured, unhurried",
+  "expression": "a sleepy, contented half-smile under heavy lids",
+  "face": "a grown woman's soft oval face with rosy fair skin, smooth rounded cheeks, a slightly upturned nose and full pink lips; heavy-lidded grey-green eyes under loose, relaxed brows; caramel-brown hair, thick and wavy to the shoulder blades, parted at one side; caramel wolf ears",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and smooth, supple swordswoman's arms; light tan skin; a long, shaggy dark teal wolf tail",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and soft, strong thighs, rosy fair skin; a plush caramel wolf tail",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 166,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a loose hip-length wrap robe of dusty-plum homespun with wide, frayed sleeves, slipping off one shoulder and open to the waist over a firm straw-coloured cloth chest band; a knotted straw rope sash; very wide smoke-grey trousers, patched at one thigh and ragged at the shin; plain straw sandals",
+  "clothes": "a crinkled pear-green linen peasant dress, its low neckline loosened on an untied blossom-white drawstring to show cleavage, loose elbow sleeves, a bark-brown cloth sash at the waist and a soft tiered skirt to the knee, the lowest tier torn into uneven strips, one bark-brown patch at the hip, calves and feet bare",
   "palette": [
    [
-    "dusty plum",
-    "#75506b"
+    "pear green",
+    "#a9b466"
    ],
    [
-    "straw",
-    "#cbb47c"
+    "bark brown",
+    "#665040"
    ],
    [
-    "smoke grey",
-    "#6d6a6a"
+    "blossom white",
+    "#ebe4d6"
    ]
   ],
-  "kit": "a nagamaki with a long, gently curved blade and an equally long hilt wrapped in straw-coloured cord",
-  "variant": "long-hilted nagamaki",
+  "kit": "a long glaive with a broad, swallow-tailed blade and a smooth bark-brown shaft",
+  "variant": "swallow-tailed glaive",
   "disposition": "Unruffled",
-  "before": "A wandering swordswoman who guarded ferry crossings",
+  "before": "An orchard guard who watched over the pear harvest",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a long-hilted curved nagamaki",
+  "jobPiece": "long swallow-tailed glaive",
   "keepsake": "",
-  "work": "Gladiator: sidesteps every charge without hurry and ends the bout with one smooth cut"
+  "work": "Gladiator: turns her glaive in slow, wide circles until her challengers tire"
  }
 ]

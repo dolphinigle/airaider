@@ -4,44 +4,44 @@
   "group": "thrall-lightning",
   "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-lightning-1",
-  "name": "Dragonkin island-queen thrall",
+  "name": "Dragonkin grand-duchess thrall",
   "archetypeFamily": "ojou-sama",
-  "twist": "Chains cannot make this dignified dragonkin island queen lower her eyes, and storms still answer her sceptre.",
-  "personality": "dignified, proud, commanding, gracious, unbending",
-  "expression": "a level, regal stare with a raised chin and firmly closed lips",
-  "face": "a broad adult face with deep golden-brown skin, wide high cheekbones, a strong broad-bridged nose, a full firm mouth and straight black brows; brilliant violet eyes with slit pupils; blue-black hair in a tall coiled braid, long lengths loose behind; long silver horns sweeping back",
+  "twist": "Proud and perfectly mannered, this dragonkin grand duchess meets jeering crowds with a calm, commanding look.",
+  "personality": "proud, well-mannered, composed, commanding, brave",
+  "expression": "a calm, level look with lifted chin and a faint, cool smile",
+  "face": "a stately adult face with fair olive skin, high cheekbones, a long straight nose and full dark-rose lips; deep wine-red eyes with slit pupils under arched brows; champagne-blonde hair in high pinned curls, two long ringlets at the neck; long polished black horns sweeping back",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips and strong thighs; deep golden-brown skin; a heavy storm-blue dragon tail covered in scales, sharp plates along its top",
+  "bodyText": "fair olive skin, very full bust, a defined waist, wide hips and strong thighs; a heavy champagne-gold dragon tail covered in scales with sharp plates",
   "mark": "",
-  "heightCm": 182,
+  "heightCm": 180,
   "clothingFamily": "revealing",
-  "clothingSubtype": "strapless royal gown with sheer cape sleeves and a split skirt",
-  "clothes": "a faded storm-blue silk royal gown with a firm, boned strapless bodice embroidered in tarnished-silver waves, half the stitching gone, sheer sea-foam cape sleeves hanging torn from bands on the upper arms, a long heavy skirt split at one side to mid-thigh, a salt-stained hem and flat tarnished-silver sandals; shoulders bare",
+  "clothingSubtype": "cleavage window: court ball gown with bare arms",
+  "clothes": "a faded champagne brocade court gown with a boned bodice moulded to the waist, a high collar edged in black lace and a cleavage window below it, shoulders and arms bare; a full bell-shaped overskirt torn open at the front over a deep bordeaux satin underskirt, its hem frayed; scuffed black heeled shoes",
   "palette": [
    [
-    "faded storm blue",
-    "#3e5478"
+    "faded champagne",
+    "#bfab82"
    ],
    [
-    "sea-foam",
-    "#a7c0b5"
+    "deep bordeaux",
+    "#5f2a38"
    ],
    [
-    "tarnished silver",
-    "#94989c"
+    "dull black",
+    "#2f2c30"
    ]
   ],
-  "kit": "a forearm-long tarnished silver sceptre with bright blue-white lightning crackling at its pointed tip",
-  "variant": "silver storm sceptre",
+  "kit": "a black lace folding fan with dark ribs, white-gold lightning forking from its edge",
+  "variant": "lace folding fan",
   "disposition": "Captured noble",
-  "before": "A queen of small storm-swept islands",
+  "before": "A grand duchess who held court in a mountain castle",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A broad, hinged dark iron collar rings her neck, with one chain running down from it to a rough iron cuff on her left wrist and another chain to a matching cuff on her right wrist.",
-  "jobPiece": "a lightning-tipped silver sceptre",
-  "keepsake": "a tarnished silver signet ring",
-  "work": "Mage: calls lightning down through her sceptre to charge the tower's great crystals"
+  "restraint": "A broad, riveted dark iron collar with a smooth front sits over the gown's high neck, and from each side of it a heavy chain runs down to a thick iron cuff, one on her left wrist and one on her right.",
+  "jobPiece": "a black lace folding fan",
+  "keepsake": "a single pearl earring",
+  "work": "Mage: charges rows of copper-capped glass jars with lightning from her fan"
  },
  {
   "kind": "thrall",

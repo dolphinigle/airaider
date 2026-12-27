@@ -4,44 +4,44 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-1",
-  "name": "Catkin masked-ball spy thrall",
+  "name": "Catkin painter's-model thrall",
   "archetypeFamily": "femme fatale",
-  "twist": "A velvet-voiced catkin, once a court spy, who fights with paired knives and charms every guard.",
-  "personality": "charming, seductive, observant, self-possessed",
-  "expression": "a slow, knowing smile under half-lowered lashes",
-  "face": "a sultry, heart-shaped adult face with deep brown skin, a softly rounded nose, full plum lips and high, thin arched brows; almond-shaped amber eyes with slit pupils and thick lashes; glossy black hair in long side-swept waves; black cat ears with small gold hoops",
+  "twist": "A velvet-voiced catkin painter's model who knows she is admired and charms every guard with a look.",
+  "personality": "alluring, self-assured, patient, calculating",
+  "expression": "a slow, knowing smile under lowered lashes",
+  "face": "a sultry adult face with pale golden skin, a soft heart shape, a small rounded nose, a wide full mouth and thin, high-arched black brows; heavy-lidded amber eyes with slit pupils; jet-black hair, deeply side-parted and swept over one shoulder in a single smooth wave; sleek black cat ears",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a narrow waist, wide hips and soft strong thighs, smooth deep brown skin at the waist and one leg; a sleek black tail",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, pale golden skin on smooth shoulders and bare upper back; a sleek black tail",
   "mark": "",
-  "heightCm": 173,
+  "heightCm": 168,
   "clothingFamily": "revealing",
-  "clothingSubtype": "high-necked ball gown with waist cutouts and a thigh slit",
-  "clothes": "a faded black velvet ball gown, high-necked and closed at the back, with long tight sleeves worn thin at the elbows, a curved cutout at each side of the waist edged in saffron silk, a row of old bronze buttons down the bodice, a floor-length skirt with a frayed hem and one slit to mid-thigh, scuffed black heeled slippers",
+  "clothingSubtype": "low-backed satin bustle gown with a short front",
+  "clothes": "a faded copper satin bustle gown with a firmly boned bodice, a low square neckline edged in soft black velvet, short fitted sleeves and a bare upper back, its skirt knee-short in front over an old-ivory ruffled petticoat and gathered behind into a trailing, frayed hem, snagged soft-black stockings, scuffed black heeled shoes",
   "palette": [
    [
-    "faded black",
-    "#2f2b30"
+    "faded copper",
+    "#b06a42"
    ],
    [
-    "saffron",
-    "#d79a2f"
+    "soft black",
+    "#2b2629"
    ],
    [
-    "old bronze",
-    "#7d5c34"
+    "old ivory",
+    "#e6dac3"
    ]
   ],
-  "kit": "a matched pair of crescent-bladed steel knives with old bronze grips",
+  "kit": "a matched pair of small crescent-bladed steel knives with round ring handles wrapped in black cord",
   "variant": "paired crescent knives",
   "disposition": "Charmer",
-  "before": "A masked-ball dancer who spied for a prince",
+  "before": "A model who posed for a city's finest painters",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A thin hammered iron collar, its front smooth and plain all the way round, and a slim dark iron cuff on each wrist, the two joined by a long fine iron chain.",
-  "jobPiece": "a pair of crescent knives",
+  "restraint": "Rough rope bound round each wrist with a slack length of rope between them, and a slim hinged iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "paired ring-handled crescent knives",
   "keepsake": "",
-  "work": "Gladiator: dances through slow knife duels that keep the front rows spellbound"
+  "work": "Gladiator: lures her opponent close with a smile, then hooks the weapon away"
  },
  {
   "kind": "thrall",

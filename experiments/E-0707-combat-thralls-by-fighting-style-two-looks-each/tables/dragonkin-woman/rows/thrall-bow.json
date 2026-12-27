@@ -4,44 +4,44 @@
   "group": "thrall-bow",
   "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-bow-2",
-  "name": "Dragonkin archer-captain thrall",
+  "name": "Dragonkin jungle-explorer thrall",
   "archetypeFamily": "born leader",
-  "twist": "Captured with her people, this fearless dragonkin archer captain still speaks for them before any master.",
-  "personality": "fearless, commanding, protective, proud",
-  "expression": "a level, burning glare with a firmly set mouth",
-  "face": "a noble, long adult face with warm tan skin, a firm jaw, a straight high-bridged nose and strong dark brows; mahogany hair in a thick, side-swept mane to the shoulder blades; proud long black horns with garnet tips, raked back; burning copper eyes with slit pupils",
+  "twist": "Clear-voiced and fearless, this dragonkin explorer refuses her masters and keeps every fellow captive standing together.",
+  "personality": "commanding, fearless, loyal, stubborn",
+  "expression": "a level, angry glare with a lifted chin",
+  "face": "a grown woman's strong oval face with warm tan skin, a firm jaw, a straight high-bridged nose and full lips; deep jungle-green hair in a high, thick tail with loose waves; long smooth bone-white horns sweeping back; burning copper eyes with slit pupils",
   "body": "curvy",
-  "bodyText": "a tall hourglass figure with a full bust, firm shoulders and round hips; warm tan skin, a heavy garnet dragon tail covered in scales with a tall crest",
+  "bodyText": "a full-busted hourglass figure with round hips and firm legs; warm tan skin, a heavy jungle-green dragon tail covered in scales with a tall crest",
   "mark": "",
-  "heightCm": 182,
+  "heightCm": 178,
   "clothingFamily": "military",
-  "clothingSubtype": "fitted archer captain's coat",
-  "clothes": "a faded garnet wool captain's coat to mid-thigh, fitted close to the bust and waist, buttoned shut to a high stiff collar and belted in stone-grey hide, tarnished gold braid torn loose across the chest, one cuff ripped; close stone-grey breeches with a patched knee and tall scuffed grey hide boots",
+  "clothingSubtype": "belted army field tunic with breeches",
+  "clothes": "a faded saffron cotton field tunic to the hip, its short standing collar open at the throat, sleeves rolled above the elbow, frayed maroon braid epaulettes and two flap pockets; a broad jungle-green cloth belt pulled tight at the waist; close dull-maroon breeches with one patched knee, scuffed hide boots laced to the knee",
   "palette": [
    [
-    "faded garnet",
-    "#7e3440"
+    "faded saffron",
+    "#c29248"
    ],
    [
-    "tarnished gold",
-    "#aa8d4e"
+    "dull maroon",
+    "#6a3538"
    ],
    [
-    "stone grey",
-    "#7d7f7c"
+    "jungle green",
+    "#4d6350"
    ]
   ],
-  "kit": "a very tall dark wooden great bow, its upper limb longer than the lower, and a hip quiver of grey-fletched arrows",
-  "variant": "uneven great bow",
+  "kit": "a tall palmwood bow with a green cord grip, and a hip quiver of long feathered arrows",
+  "variant": "tall palmwood bow",
   "disposition": "Defiant",
-  "before": "An archer captain who defended a river town",
+  "before": "An army explorer who led expeditions through unmapped jungle",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, pulled taut to an iron ring between her shoulder blades, and a heavy iron cuff sits on each wrist.",
-  "jobPiece": "her tall uneven great bow",
-  "keepsake": "a captain's tarnished gold sash pin, worn at her collar",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit, crossing at an iron ring between her shoulder blades and pulling taut over her tunic, and a separate rough iron cuff with no chain sits on each wrist.",
+  "jobPiece": "her tall palmwood bow",
+  "keepsake": "a small brass compass on a cord round her neck",
   "wings": "",
-  "work": "Marksman: shoots the farthest targets with her great bow and calls each distance aloud"
+  "work": "Marksman: splits swinging gourds with long arrows to open each tournament day"
  }
 ]

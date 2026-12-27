@@ -40,7 +40,7 @@
   "restraintWeight": "none",
   "restraint": "none",
   "jobPiece": "a grown golden eagle",
-  "keepsake": "an old brass falcon bell on a thin cord at her belt",
+  "keepsake": "an old brass falcon bell on a thin cord at her hip",
   "work": "Priest: sends her eagle skyward carrying ribbons for her master's prayers"
  },
  {
@@ -48,43 +48,43 @@
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-2",
-  "name": "Elf mountain-tracker thrall",
+  "name": "Elf deer-park keeper thrall",
   "archetypeFamily": "stoic warrior",
-  "twist": "A quiet elf mountain tracker who endures every bout calmly with her lynx close beside her.",
-  "personality": "quiet, enduring, watchful, steady",
-  "expression": "a calm, level gaze and a closed, unmoved mouth",
-  "face": "a strong-boned adult elf face with pointed ears, sun-bronzed skin, broad high cheekbones, a straight, wide-bridged nose, firm jaw and full, unsmiling lips; calm, narrowed ice-green eyes under dark, straight brows; dark walnut hair in many slim braids, gathered behind and falling to the waist",
+  "twist": "A steady elf deer-park keeper who meets each hard day quietly beside her dappled buck.",
+  "personality": "steady, quiet, patient, enduring, protective",
+  "expression": "a level, calm gaze and firmly closed lips",
+  "face": "a composed, long oval adult elf face with pointed ears, light bronze skin, broad high cheekbones, a strong straight nose, a firm chin and full, unsmiling lips; calm grey-green eyes under straight dark brows; straight dark-chestnut hair cut blunt at the shoulders, parted in the centre",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a firm waist, round hips and strong thighs, sun-bronzed skin on bare shoulders and arms",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, broad round hips and strong bare arms, smooth light bronze skin",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 172,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless faded-pine wool blanket tunic, wrapped snug across the chest to a shallow V, bound under the bust, at the waist and round the hips with lynx-tan hide strips, its fringed hem at mid-thigh; close stone-grey wool leggings frayed off at mid-calf; lynx-tan hide foot wraps; shoulders and arms bare",
+  "clothes": "a snug sleeveless acorn-brown wool tabard, high at the neck and ending at the upper thigh, cross-tied down both sides with bone-coloured cord over a close bone linen undershirt, its hem frayed; narrow lichen-green wool leggings patched at both knees, and bone-coloured cloth strips bound round the feet; arms bare",
   "palette": [
    [
-    "faded pine",
-    "#4f6350"
+    "acorn brown",
+    "#7d6246"
    ],
    [
-    "stone grey",
-    "#8b8a82"
+    "lichen green",
+    "#8f9880"
    ],
    [
-    "lynx tan",
-    "#b39a78"
+    "bone",
+    "#d3c9b3"
    ]
   ],
-  "kit": "a grown tawny lynx with a thick spotted coat, black-tufted ears, heavy paws and pale gold eyes",
-  "variant": "tawny lynx",
+  "kit": "a living, grown fallow buck with a dappled fawn coat and broad antlers, waist-high at the shoulder",
+  "variant": "dappled fallow buck",
   "disposition": "Enduring",
-  "before": "A tracker who guarded high mountain villages",
+  "before": "A keeper of a queen's walled deer park",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "middle",
-  "restraint": "A rough, dark iron cuff sits on each bare ankle, the two joined by a short iron chain, and a thin rawhide collar is tied close round her neck.",
-  "jobPiece": "a grown tawny lynx",
+  "restraint": "A rough iron fetter on each ankle is joined to the other by a short chain, and a thin hammered iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "grown dappled fallow buck",
   "keepsake": "",
-  "work": "Priest: blesses departing hunters with pine smoke while her lynx sits by"
+  "work": "Priest: scatters blessed grain before the altar while her buck stands beside her"
  }
 ]

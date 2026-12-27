@@ -48,43 +48,43 @@
   "group": "thrall-fire",
   "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fire-2",
-  "name": "Wolfkin fire-breather thrall",
+  "name": "Wolfkin volcano-guide thrall",
   "archetypeFamily": "free spirit",
-  "twist": "Walls cannot dim this breezy wolfkin fire-breather, who talks of open roads and befriends whoever listens.",
-  "personality": "breezy, friendly, restless, hopeful",
-  "expression": "an easy, lopsided grin with bright eyes",
-  "face": "a long, lively adult face with tawny brown skin, high cheekbones, a slim nose with a slight bump and a wide, curved mouth; leaf-green eyes; coppery hair in long locs strung with wooden beads; copper wolf ears",
+  "twist": "An open-hearted wolfkin volcano guide who misses the high slopes and still finds joy in each morning.",
+  "personality": "open-hearted, hopeful, adventurous, easy-going",
+  "expression": "a bright, easy smile with faraway eyes",
+  "face": "a lean, lively adult face with dark brown skin, high rounded cheekbones, a broad straight nose and full smiling lips; bright copper eyes under pale brows; short, windswept white-blond hair with orange tips; upright pale cream wolf ears",
   "body": "slender",
-  "bodyText": "tall and willowy with long bare legs, a narrow waist and light dancer's muscle, smooth tawny brown skin, a bare midriff, a wavy copper wolf tail",
+  "bodyText": "tall and willowy with long climber's legs, a narrow waist and light muscle, smooth dark brown skin, a toned midriff, a pale cream wolf tail tipped in orange",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 174,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "halter top with a short layered skirt over shorts",
-  "clothes": "a patched sunflower-yellow cotton halter top, lined and tied firmly behind the neck, ending under the ribs above a bare midriff; a short skirt of three faded indigo layers with a singed lowest edge over fitted indigo shorts, a fringed dusty-rose scarf knotted round the hips, and flat, road-worn sandals",
+  "clothingSubtype": "one-sleeved crop top with short kilt",
+  "clothes": "a faded lagoon-green cotton crop top, thickly woven and snug, with one long sleeve and the other shoulder and arm bare, a bare midriff, a short ash-grey hide kilt with a singed hem over fitted dark grey shorts, a lava-orange cord belt and scuffed ash-grey boots laced to mid-calf",
   "palette": [
    [
-    "faded sunflower",
-    "#dfb23e"
+    "faded lagoon green",
+    "#4fa08e"
    ],
    [
-    "faded indigo",
-    "#3d3f7a"
+    "ash grey",
+    "#8b8784"
    ],
    [
-    "dusty rose",
-    "#bd7d80"
+    "lava orange",
+    "#d9652f"
    ]
   ],
-  "kit": "a short wooden torch with a cloth-wrapped burning head, and long ribbons of breathed orange flame",
-  "variant": "fire breathing, short torch",
+  "kit": "a flock of small, swift birds made of orange flame, trailing sparks from their wings",
+  "variant": "fire magic, flame birds",
   "disposition": "Cheerful survivor",
-  "before": "A wandering fire-breather who followed the summer roads",
+  "before": "A mountain guide who led travellers across a volcano",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A single plain ring of rough dark iron is locked round her right ankle, with no chain on it.",
-  "jobPiece": "a short burning torch",
-  "keepsake": "",
-  "work": "Mage: breathes long flames over carved wands until the fire stays inside them"
+  "restraint": "A thin hammered ring of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a flock of small flame birds",
+  "keepsake": "a polished black lava pebble on a cord",
+  "work": "Mage: lights the high tower lamps by sending up her flame birds"
  }
 ]

@@ -81,11 +81,11 @@ UNLOCK={'q':'From the start','s':'When “The first quest” is done','p':'From 
 # APPEAR: when the game opens a card by itself, once, unless it is completed. Only for a need or a first; every other path just waits in the menu.
 # The designer's: q1, n1, m1 (any good, whether you could make it or not), c2 and t1; none for i1 and b1. The others are Claude's.
 APPEAR={'q6':'The first time somebody comes home hurt','q7':'When the first raid is announced','q8':'The first time somebody runs away','q1':'When the game starts','q2':'The first time a quest asks for a skill','p1':'When the first week is over','p2':'The first time you lack the Prestige for an upgrade',
-'w1':'When a building first reaches tier II','n1':'The first time somebody could level up but lacks Morale','n2':'With the event of the first autumn',
+'w1':'When a building first reaches tier II','n1':'The first time somebody could level up but lacks Morale','n2':'When your first autumn begins',
 'e1':'When your first recruit comes','e2':'The first time nobody has the skill for a job','m1':'The first time you lack a good',
 'o1':'When you win your first covered prize','r1':'When you get your first relic','r2':'When you get your first orb','x1':'When you get your first item','c2':'When you take in your first captive','t1':'When you take in your first captive','t3':'When you have your first thrall','t2':'The first time a thrall could level up but lacks Terror','f2':'The first time two factions quarrel'}
 # unlocked only when they appear; their 'opened by' is just the play-through's stand-in
-EVENT=['q6','q7','q8']
+EVENT=['q6','q7','q8','n2'] # n2, the first winter: with the first autumn, whether Introduction to Morale is done or not (point 3186)
 # TOP: what a card says at its top, under its name; none where the name and the steps say it. Its words and the steps' are the designer's or accepted by them (E-0701, points 3077 to 3088).
 # FAM's texts are not shown in the game: they say what each subject is for whoever works on this. Every step must make sense alone, out of its card.
 TOP={'q1': 'The big weekly adventure.', 'q2': '', 'q3': 'Medium quests are harder and pay better.', 'q4': 'Hard quests pay even better, but require specific battle items.', 'q5': 'Nightmare quests are the hardest. Each stays on the board for four weeks, so you can prepare.', 'q6': 'Injured units have decreased attributes.', 'q7': 'Raiders attack your fort. If they win, you lose gold and Morale.', 'q8': 'Captives and thralls can run away. You have three weeks to catch them.',
@@ -94,7 +94,7 @@ TOP={'q1': 'The big weekly adventure.', 'q2': '', 'q3': 'Medium quests are harde
 'i1': 'Each tile makes one good. With too few tiles, work is lost.', 'i2': 'Goods of higher tiers need workers with a higher skill level.',
 'b1': 'You can dig below the fort or build on top of it.', 'b2': '', 'b3': '',
 'w1': 'Buildings have efficiency: the higher it is, the higher the production. Toggles increase efficiency at the cost of another good.', 'w2': 'The toggles of a building add up. A stronger toggle costs more goods.', 'w3': 'Gold levels increase efficiency at the cost of gold and, later, Prestige.',
-'n1': 'Morale is needed to level up. Serving needs increases it. People who go three weeks without food or drink leave.', 'n2': 'In winter the Farm makes nothing and the Market is closed.', 'n3': 'Every new good you serve increases Morale. Turn a good off to save it.', 'n4': '',
+'n1': 'Morale is needed to level up. Serving needs increases it. People who go three weeks without food or drink leave.', 'n2': 'Winter comes after autumn and lasts three weeks. The Farm grows no food then, and the Market is closed. Food does not spoil, so fill your stores in autumn.', 'n3': 'Every new good you serve increases Morale. Turn a good off to save it.', 'n4': '',
 'e1': 'Recruits need a bed and a weekly wage. Manpower is how many units can work at once.', 'e2': 'Find a recruit with the skill you need.', 'e3': 'Higher Prestige automatically increases your maximum manpower.',
 'm1': 'The Market sells goods you lack, as long as you have produced them once.',
 'o1': 'Chests, recruits and relics you win wait in Fortune until you open them.', 'o2': '',

@@ -4,87 +4,87 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-1",
-  "name": "Catkin dairywoman shield-bearer thrall",
+  "name": "Catkin beekeeper thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A big, mild catkin dairywoman who follows orders quietly and shelters smaller fighters behind her shield.",
-  "personality": "mild, obedient, patient, protective",
-  "expression": "a soft, closed-lipped smile with calm, lowered eyes",
-  "face": "a round, placid adult face with rosy fair skin, a small straight nose, a wide full mouth and a soft double chin; kind dark brown eyes with slit pupils under pale brows; milk-white and brown hair in two thick braids; white cat ears with brown patches",
+  "twist": "A big, patient catkin beekeeper who moves slowly, speaks softly and does whatever she is asked.",
+  "personality": "patient, gentle, obedient, soft-spoken",
+  "expression": "a small, soft smile with lowered eyes",
+  "face": "a handsome adult face with golden-brown skin, a wide forehead, a long rounded nose, full lips, soft cheeks and a gentle double curve under the chin; gentle amber eyes with slit pupils and sleepy lids; thick chestnut hair in one heavy side braid; russet cat ears with cream tufts",
   "body": "thick",
-  "bodyText": "a tall, heavy-set, soft figure with a full bust, a round belly, broad hips and thick strong forearms, rosy fair skin; a white tail with brown patches",
+  "bodyText": "very tall, heavy-set and soft, a round belly, broad hips and thighs, big strong arms, golden-brown skin; a thick russet tail",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 179,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a butter-yellow sackcloth kirtle laced snug up the front over her bust and round belly with brown cord, its calf-length skirt frayed at the hem and patched on one side, an off-white linen shift showing at the rounded neckline, milk-brown undersleeves rolled above the elbows, bare forearms and bare feet",
+  "clothes": "a honey-amber linen gown wrapped across the front and fitted close, its modest crossed neckline and short sleeves edged in wax cream, a wide smoke-brown cloth sash wound several times high round the ribs, the calf-length skirt overlapping at one side, with cream patches and a frayed hem; bare forearms, lower legs and feet",
   "palette": [
    [
-    "butter yellow",
-    "#dcc582"
+    "honey amber",
+    "#d09a3e"
    ],
    [
-    "milk brown",
-    "#8b6547"
+    "smoke brown",
+    "#5e4a3c"
    ],
    [
-    "off-white",
-    "#ece4d2"
+    "wax cream",
+    "#efe0b8"
    ]
   ],
-  "kit": "a tall, broad shield of thick woven wicker and a stout, smooth wooden cudgel",
-  "variant": "wicker shield, cudgel",
+  "kit": "a thick round shield of tightly coiled straw bound with cord, and a heavy long-bladed wooden honey paddle",
+  "variant": "honey paddle, straw shield",
   "disposition": "Docile",
-  "before": "A dairywoman who ran a hill creamery",
+  "before": "A beekeeper who tended hives on a heath",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "A broad flat iron collar, rough and dark, its front smooth and plain all the way round.",
-  "jobPiece": "a tall wicker shield and a wooden cudgel",
+  "restraint": "A wide rough-hide cuff on each wrist, tied shut with cord, the two cuffs not joined.",
+  "jobPiece": "a heavy wooden honey paddle and a coiled-straw shield",
   "keepsake": "",
-  "work": "Gladiator: shelters the newest fighters behind her wicker shield in crowded team bouts"
+  "work": "Gladiator: catches blows on her straw shield and slowly pushes her rival back"
  },
  {
   "kind": "thrall",
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Catkin fort-soldier thrall",
+  "name": "Catkin cavalry-scout thrall",
   "archetypeFamily": "haunted veteran",
-  "twist": "A worn-out catkin soldier who holds up her shield from habit and expects no homecoming.",
-  "personality": "weary, dutiful, quiet, steadfast",
-  "expression": "a tired, distant gaze with a level, unsmiling mouth",
-  "face": "a lean, handsome adult face with light olive skin, wide cheekbones, an arched aquiline nose, a firm narrow chin and straight heavy brows; tired grey-blue eyes with slit pupils; long iron-brown hair, half tied back, the rest loose past the shoulders; dark brown cat ears",
+  "twist": "A quiet catkin cavalry scout who has seen too many wars and expects little from tomorrow.",
+  "personality": "quiet, weary, watchful, dutiful",
+  "expression": "a tired, distant gaze with lips softly closed",
+  "face": "a handsome, mature adult face with olive-brown skin, a square jaw, a long straight nose, wide cheekbones and low, level copper brows; tired dull-gold eyes with slit pupils; faded copper hair in a thick, loose fishtail braid, strands slipping free at the temples; copper-and-black tabby cat ears",
   "body": "athletic",
-  "bodyText": "a toned soldier's build with firm shoulders, a flat stomach and strong thighs, light olive skin on throat and hands; a heavy dark brown tail",
+  "bodyText": "toned, sporty muscle, firm shoulders, lean strong arms and a rider's strong thighs, olive-brown skin on bare arms; a copper-and-black tabby tail",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 173,
   "clothingFamily": "military",
-  "clothingSubtype": "double-breasted infantry coat belted shut",
-  "clothes": "a tattered storm-violet wool infantry coat to mid-thigh, double-breasted and shut to a short standing collar, mismatched buff patches on one sleeve, drawn in by a wide belt with a dull bronze buckle, close faded buff breeches, storm-violet cloth wraps from knee to ankle and cracked brown ankle boots",
+  "clothingSubtype": "sleeveless braided cavalry waistcoat with a half-cape",
+  "clothes": "a snug worn-cream wool cavalry waistcoat, sleeveless and high-collared, closed to the throat with rows of flat rust-brown braid, a frayed faded-olive half-cape hanging from her left shoulder, close faded-olive riding breeches with rust-brown hide patches at the knees and inner thighs, scuffed rust-brown knee-high riding boots, arms bare",
   "palette": [
    [
-    "storm violet",
-    "#5c5470"
+    "faded olive",
+    "#6f7345"
    ],
    [
-    "faded buff",
-    "#bfa67e"
+    "worn cream",
+    "#e2d8bd"
    ],
    [
-    "dull bronze",
-    "#8c6a3a"
+    "rust brown",
+    "#8a4b32"
    ]
   ],
-  "kit": "a short ash-shafted spear with a leaf-shaped iron head and a round, dented bronze shield",
-  "variant": "short spear, round shield",
+  "kit": "a long, narrow thrusting sword with a plain iron hilt, and a tall wing-shaped wooden cavalry shield",
+  "variant": "thrusting sword, winged shield",
   "disposition": "Resigned",
-  "before": "A river-fort soldier who survived a long siege",
+  "before": "A cavalry scout who rode through three long wars",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A riveted iron collar, its front smooth and plain all the way round, and a rough iron manacle on each wrist, the two joined by a long chain hanging in front of her.",
-  "jobPiece": "a short spear and a round bronze shield",
-  "keepsake": "a brass regimental button on a neck cord",
-  "work": "Gladiator: holds a mock fort wall against all challengers in the siege shows"
+  "restraint": "Rough dark iron manacles on both wrists joined by a slack chain, and a broad riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long thrusting sword and wing-shaped shield",
+  "keepsake": "",
+  "work": "Gladiator: turns aside each charge with her shield and answers with one exact thrust"
  }
 ]

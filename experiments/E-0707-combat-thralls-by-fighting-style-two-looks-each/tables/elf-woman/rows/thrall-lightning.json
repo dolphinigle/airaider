@@ -6,42 +6,42 @@
   "id": "thrall-lightning-1",
   "name": "Elf lighthouse keeper thrall",
   "archetypeFamily": "onee-san",
-  "twist": "A serene, motherly elf lighthouse keeper who holds lightning in a glass orb and calms everyone.",
-  "personality": "serene, motherly, steady, reassuring, gently teasing",
-  "expression": "a warm, knowing smile with relaxed, kind eyes",
-  "face": "a mature, lovely adult elf face with light bronze skin, pointed ears, a gentle oval shape, a straight, slightly long nose and full rose-brown lips; kind golden eyes under full slate-blue brows; long slate-blue hair in a loose, thick braid over one shoulder",
+  "twist": "A warm elf lighthouse keeper who guides nervous fighters kindly and stays calm in any storm.",
+  "personality": "warm, calm, patient, reassuring, gently teasing",
+  "expression": "a warm, knowing smile with relaxed, steady eyes",
+  "face": "a lovely mature adult elf face with light olive skin, pointed ears, a gently squared jaw, a long straight nose and wide rosy lips; pale gold eyes under soft dark-red brows; raspberry-red hair in full loose waves to mid-back, half pinned up",
   "body": "curvy",
-  "bodyText": "a tall hourglass figure with a full bust, a soft waist and broad round hips; smooth light bronze skin and capable hands",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist and round hips; smooth light olive skin on her hands and throat",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 175,
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long oilcloth coat over wool dress",
-  "clothes": "a long, roomy keeper's coat of faded yellow oilcloth reaching the shins, worn open, with a broad turned-down collar, deep patched pockets, wooden toggles with one missing and cracked, pale creases at the elbows, over a thick storm-grey wool dress with a plain round neckline and a straight ankle-length skirt, a sea-white knitted sash at the waist, scuffed storm-grey boots",
+  "clothingSubtype": "long caped coat",
+  "clothes": "a loose calf-length keeper's coat of faded spruce-green wool with three tiered shoulder capes edged in foam grey, buttoned down the front with dull brass buttons, one missing, wide turned-back foam-grey cuffs, a salt-bleached hem, darned foam-grey wool stockings and sturdy dark spruce ankle boots",
   "palette": [
    [
-    "faded oilcloth yellow",
-    "#c1a552"
+    "faded spruce",
+    "#55705f"
    ],
    [
-    "storm grey",
-    "#6d757c"
+    "foam grey",
+    "#b9bfba"
    ],
    [
-    "sea white",
-    "#d2d4ca"
+    "dull brass",
+    "#b0924f"
    ]
   ],
-  "kit": "a melon-sized glass orb in a worn rope net, a dark storm cloud and white-gold lightning inside",
-  "variant": "storm-filled glass orb",
+  "kit": "a dull brass storm lantern with a ring handle and clear glass panes, living pale-gold lightning coiling inside it",
+  "variant": "storm lantern",
   "disposition": "Unruffled",
-  "before": "A lighthouse keeper on a stormy cape",
+  "before": "A lighthouse keeper on a stormy elven coast",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A thin, dark iron collar sits round her throat, its front smooth and plain all the way round.",
-  "jobPiece": "a storm-filled glass orb",
-  "keepsake": "a small brass lamp key on a string round her neck",
-  "work": "Mage: charges the tower's lamps with lightning from her orb, calmly, one by one"
+  "restraint": "A broad flat collar of rough brown rawhide sits round her throat above the coat's top button, its front smooth and plain all the way round.",
+  "jobPiece": "a brass storm lantern filled with lightning",
+  "keepsake": "",
+  "work": "Mage: lights the tower's dark glass lamps one by one with small, gentle sparks"
  },
  {
   "kind": "thrall",

@@ -48,43 +48,43 @@
   "group": "thrall-draconic",
   "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-draconic-2",
-  "name": "Catkin royal-treasurer thrall",
+  "name": "Catkin theatre-manager thrall",
   "archetypeFamily": "schemer",
-  "twist": "A gracious catkin treasurer who keeps count of favours and lets her golden dragon settle the debts.",
-  "personality": "gracious, calculating, patient, persuasive",
-  "expression": "a polite, knowing half-smile, eyes slightly narrowed",
-  "face": "a refined adult face with golden tan skin, a tapered jaw, a straight nose with a rounded tip and a full lower lip; long copper eyes with slit pupils; sleek honey-brown hair cut at the collarbone, longer on one side; honey-brown cat ears",
+  "twist": "A shrewd catkin theatre manager who flatters everyone, plans patiently and trusts only her dragon spirit.",
+  "personality": "shrewd, charming, patient, guarded",
+  "expression": "a smooth, knowing half-smile, eyes slightly narrowed",
+  "face": "a polished, heart-shaped adult face with light brown skin, high rounded cheekbones, a neat straight nose and full, well-shaped lips; shrewd yellow-green eyes with slit pupils under thin arched brows; wine-red hair in a sleek, slanted chin-length cut; pointed wine-red cat ears",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth golden tan skin; a sleek honey-brown tail",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft smooth arms; light brown skin; a slim wine-red tail",
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "revealing",
-  "clothingSubtype": "backless gown with a keyhole neckline",
-  "clothes": "a faded copper silk court gown with a high neckband, a keyhole opening at the chest and a wholly bare back, close elbow-length sleeves edged in rubbed treasury-gold braid, a broad ink-black sash wound at the waist, a straight ankle-length skirt with a frayed hem and one neat darn, flat black slippers",
+  "clothingSubtype": "waistcoat-gown with a deep neckline and front slit",
+  "clothes": "a faded oxblood brocade waistcoat-gown, firmly lined and tailored to the waist, closed with mustard cloth buttons, wide dove-grey satin lapels framing a deep V neckline, arms bare, a straight ankle-length skirt slit in front to mid-thigh, the brocade rubbed thin at the hips, its hem frayed, scuffed black ankle boots",
   "palette": [
    [
-    "faded copper",
-    "#b8703f"
+    "oxblood",
+    "#6e2f35"
    ],
    [
-    "treasury gold",
-    "#d6b04c"
+    "mustard",
+    "#c79a3b"
    ],
    [
-    "ink black",
-    "#28262a"
+    "dove grey",
+    "#cfc8c0"
    ]
   ],
-  "kit": "a heavy round gold coin seal stamped with a dragon; a dog-sized golden dragon spirit at her side",
-  "variant": "coin seal, golden dragon",
-  "work": "Priest: weighs the offerings and burns them in her golden dragon's fire",
+  "kit": "a grown, tiger-sized dragon spirit with glowing yellow-and-black banded scales at her side",
+  "variant": "banded dragon spirit",
   "disposition": "Schemer",
-  "before": "A treasurer who managed a king's vaults",
+  "before": "A theatre manager who ran a capital's grandest playhouse",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A flat, dark iron cuff sits round each wrist, the two cuffs not joined.",
-  "jobPiece": "gold coin seal",
-  "keepsake": ""
+  "restraint": "A broad iron collar with a row of rivets along each edge sits round her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "banded dragon spirit",
+  "keepsake": "",
+  "work": "Priest: stages a solemn blessing rite, her dragon spirit circling the kneeling worshippers"
  }
 ]

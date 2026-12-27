@@ -50,45 +50,45 @@
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-2",
-  "name": "Orc charcoal-burner thrall",
+  "name": "Orc brickmaker thrall",
   "archetypeFamily": "earnest rookie",
-  "twist": "An eager orc charcoal burner who trains at dawn with his grey wolf to make his master proud.",
-  "personality": "eager, devoted, honest, hard-working",
-  "expression": "a bright, hopeful look with an open smile",
-  "face": "a fresh, handsome young adult orc face with olive-green skin, darker green freckles over the cheeks and a straight, slightly upturned nose; neat ivory tusks; short sandy-brown hair standing up at the front; a clean-shaven firm jaw; wide bright-blue eyes",
+  "twist": "A hard-working orc brickmaker, new to the arena, who serves his master proudly beside his great monitor lizard.",
+  "personality": "earnest, hard-working, loyal, proud, eager to learn",
+  "expression": "a bright, attentive look with a small, proud smile",
+  "face": "a handsome young adult orc face with warm bronze-green skin, a long firm jaw, a straight nose and high cheekbones; short, smooth tusks; dark wine-red hair in a small topknot, sides cropped close; clean-shaven; earnest light-grey eyes under straight brows",
   "body": "hunk",
-  "bodyText": "an athletic hunk build, firm full chest, flat hard stomach, strong bare arms and thighs, fresh olive-green skin with darker freckles on the shoulders",
+  "bodyText": "athletic hunk build, firm square chest, tight abs, strong shoulders and corded forearms from lifting bricks, warm bronze-green skin",
   "mark": "",
-  "heightCm": 182,
+  "heightCm": 184,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a high-necked sleeveless top stitched from charcoal-grey sacks with thick ash-white seams, close over the chest and ending at the waist, a small tear at the ribs, snug dull-copper wool breeches darned at both knees, a plain cord belt with nothing hanging from it, bare arms, bare calves and bare feet",
-  "lowerGarment": "snug dull-copper wool breeches darned at both knees",
+  "clothes": "a tight straw-coloured sackcloth shirt with short sleeves stretched round his upper arms, cropped at the ribs with a frayed hem, a river-mud brown patch on one shoulder, a strip of bare abs below it, close high-waisted brick-red cotton trousers faded at the knees and ending above the ankles, bare feet",
+  "lowerGarment": "close high-waisted brick-red cotton trousers faded at the knees and ending above the ankles",
   "palette": [
    [
-    "charcoal",
-    "#4a4745"
+    "brick red",
+    "#9A4E39"
    ],
    [
-    "dull copper",
-    "#a0623d"
+    "straw",
+    "#CDB277"
    ],
    [
-    "ash white",
-    "#d3cec4"
+    "river-mud brown",
+    "#5E5046"
    ]
   ],
-  "kit": "a grown grey wolf with a pale chest and amber eyes, in a broad plain hide collar",
-  "variant": "grey wolf",
+  "kit": "a grown, heavy-bodied sand-and-black banded monitor lizard in a rope harness, with a short rope lead",
+  "variant": "great monitor lizard",
   "disposition": "Devoted",
-  "before": "A charcoal burner from a deep pine forest",
+  "before": "A brickmaker from a hot river delta",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "A thin cord collar sits loosely round his neck, with nothing hanging from it.",
-  "jobPiece": "grown grey wolf in a hide collar",
+  "restraint": "A thin hide cord is tied round his bare left ankle, with no collar and no chain.",
+  "jobPiece": "a monitor lizard's short rope lead",
   "keepsake": "",
-  "work": "Priest: lights the incense coals each morning with his wolf beside him"
+  "work": "Priest: presses worshippers' handprints into wet clay bricks and blesses each one"
  }
 ]

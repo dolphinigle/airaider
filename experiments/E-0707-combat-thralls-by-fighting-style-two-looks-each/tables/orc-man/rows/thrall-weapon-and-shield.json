@@ -4,45 +4,45 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Orc town-crier thrall",
+  "name": "Orc sponge-diver thrall",
   "archetypeFamily": "reluctant hero",
-  "twist": "A nervous orc town crier who dreads every bout but steps in front of anyone in danger.",
-  "personality": "nervous, kind, honest, brave when needed",
-  "expression": "a worried look with raised brows and a tight, uncertain smile",
-  "face": "soft sea-foam-green skin, a broad, handsome adult face with full cheeks, a rounded nose and a solid jaw, short blunt tusks under a thick rounded reddish-brown moustache, wavy reddish-brown hair combed to one side, pointed ears, big worried brown eyes",
+  "twist": "A powerful orc sponge diver who fears the arena crowds but never leaves a fellow captive unprotected.",
+  "personality": "nervous, kind, protective, brave when needed",
+  "expression": "a worried, wide-eyed look with a firmly set jaw",
+  "face": "deep blue-green skin, a handsome open adult face with a broad straight nose, full lips and a strong clean-shaven jaw, short smooth rounded tusks, dark-violet hair in short tight curls, pointed ears, soft thick brows over wide pale-aqua eyes",
   "body": "musclegut",
-  "bodyText": "big musclegut build, heavy chest and shoulders, a big round firm belly, thick arms and strong thighs, soft sea-foam-green skin",
+  "bodyText": "huge musclegut build, a deep swimmer's chest and very broad shoulders, thick arms, a big round belly, heavy thighs, smooth deep blue-green skin",
   "mark": "",
-  "heightCm": 189,
+  "heightCm": 191,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "tight waist-length shirt split down the middle, one half dull teal and one half oat, stretched over his chest and round belly, with frayed elbow-length sleeves and a copper-brown patch at one shoulder, snug oat breeches darned at one knee, a flat copper-brown cloth belt with nothing hanging from it, worn copper-brown ankle shoes",
+  "clothes": "snug short-legged one-piece diving suit of faded lagoon-blue knitted wool, stretched over his chest and round belly, with a low scooped neck, broad shoulder straps edged in shell white, two big sponge-yellow patches at the ribs and hip, frayed thigh hems, bare arms, shell-white cloth wraps round both ankles, bare feet",
   "palette": [
    [
-    "dull teal",
-    "#4f7c7a"
+    "faded lagoon blue",
+    "#2f7486"
    ],
    [
-    "oat",
-    "#cdbb94"
+    "sponge yellow",
+    "#c6a65a"
    ],
    [
-    "copper brown",
-    "#8a5636"
+    "shell white",
+    "#dcd5c6"
    ]
   ],
-  "kit": "a copper-faced half-moon shield and a short-handled war hammer with a plain iron head",
-  "variant": "half-moon shield and hammer",
+  "kit": "a domed sea-turtle-shell shield with a rope grip, and a flat wooden sword edged with shark teeth",
+  "variant": "turtle-shell shield, shark-tooth sword",
   "disposition": "Fearful",
-  "before": "A town crier who read the news in market squares",
+  "before": "A sponge diver who worked the warm southern reefs",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "He wears one thin cord tied round his left wrist.",
-  "jobPiece": "copper half-moon shield and short war hammer",
+  "restraint": "He wears one thin flat rawhide collar knotted at the side of his neck, its front smooth and plain all the way round.",
+  "jobPiece": "turtle-shell shield and shark-tooth sword",
   "keepsake": "",
-  "work": "Gladiator: shields a fallen partner from heavy blows until the round is over",
-  "lowerGarment": "snug oat breeches darned at one knee"
+  "work": "Gladiator: shelters a tired fellow fighter behind his broad shell shield until the bell",
+  "lowerGarment": "snug short-legged one-piece diving suit of faded lagoon-blue knitted wool"
  }
 ]

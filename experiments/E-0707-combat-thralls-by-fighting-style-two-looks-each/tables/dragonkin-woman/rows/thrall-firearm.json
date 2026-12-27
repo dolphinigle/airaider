@@ -4,44 +4,44 @@
   "group": "thrall-firearm",
   "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-firearm-2",
-  "name": "Dragonkin fort-gunner thrall",
+  "name": "Dragonkin avalanche-warden thrall",
   "archetypeFamily": "genki",
-  "twist": "Bright and loud, this dragonkin fort gunner takes pride in hard drill and always asks for more.",
-  "personality": "loud, tireless, hardy, cheerful",
-  "expression": "a huge, eager grin with bright, wide-open eyes",
-  "face": "a bold, square-jawed adult face with sunburnt fair skin, a reddened broad nose, thick orange brows and a wide mouth with one small fang; flame-orange hair in a short, spiky ponytail; stout, smooth charcoal horns with orange tips; bright yellow eyes with slit pupils",
+  "twist": "Loud, tireless and cheerful, this dragonkin avalanche warden greets the hardest drills with a delighted shout.",
+  "personality": "loud, tireless, cheerful, hardy",
+  "expression": "a wide, eager grin with bright, fired-up eyes",
+  "face": "a lively adult face with wind-reddened fair skin, wide cheekbones, a rounded nose and a big, open smile; bright orange hair in a short, bouncy cut with a thick fringe; stout smooth white horns with orange tips angled back; bright blue eyes with slit pupils",
   "body": "curvy",
-  "bodyText": "a sturdy hourglass figure with a full bust, toned arms and strong thighs; sunburnt fair skin, a heavy charcoal dragon tail covered in scales, its tip softly burning orange",
+  "bodyText": "a sturdy hourglass figure with a full bust and strong thighs; wind-reddened fair skin, a heavy white dragon tail covered in scales with orange spikes",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 170,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "backless gunner's bib top with split skirt",
-  "clothes": "a faded signal-red canvas bib top with a high buff-edged neck, firm across the bust and buckled behind over a fully bare back, its lower edge singed above the bare midriff; a short powder-charcoal skirt split at both sides over close charcoal shorts, bare thighs, tall buff canvas gaiters with one patched knee, and scuffed black boots",
+  "clothingSubtype": "knitted halter two-piece with stockings",
+  "clothes": "a faded orange two-piece in thick cable knit: a firm, lined halter top with broad straps tied behind the neck, and high-waisted shorts with a pine-blue ribbed waistband; bare shoulders, back and midriff; thick snow-white knitted stockings to mid-thigh, one darned at the knee in orange wool, and scuffed pine-blue felt boots",
   "palette": [
    [
-    "faded signal red",
-    "#a84a3a"
+    "faded orange",
+    "#c97a45"
    ],
    [
-    "powder charcoal",
-    "#3b3a3c"
+    "snow white",
+    "#dcdad3"
    ],
    [
-    "buff",
-    "#c3a777"
+    "pine blue",
+    "#3f5c69"
    ]
   ],
-  "kit": "a heavy flintlock volley gun with seven clustered steel barrels and a thick walnut stock, and a buff canvas shot bag",
-  "variant": "seven-barrelled volley gun",
+  "kit": "a huge flintlock wall gun with a flared iron muzzle and a thick, scratched walnut stock",
+  "variant": "flintlock wall gun",
   "disposition": "Masochistic",
-  "before": "A gunner who fired salutes from a harbour fort",
+  "before": "An avalanche warden who fired guns at snow slopes",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A heavy, rough iron cuff on each wrist is joined to the other by a dark iron chain, and a broad riveted iron collar sits at her throat, its front smooth and plain all the way round.",
-  "jobPiece": "her seven-barrelled volley gun",
+  "restraint": "A heavy iron cuff on each wrist is joined to the other by a thick dark chain, and a broad riveted iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "her huge flintlock wall gun",
   "keepsake": "",
   "wings": "",
-  "work": "Marksman: fires all seven barrels at a line of clay jars and cheers the smoke"
+  "work": "Marksman: knocks down stacked barrels with one thundering shot between the contests"
  }
 ]

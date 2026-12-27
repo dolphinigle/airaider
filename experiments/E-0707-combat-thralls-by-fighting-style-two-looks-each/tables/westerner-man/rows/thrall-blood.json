@@ -4,47 +4,47 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-2",
-  "name": "European regimental-drummer thrall",
+  "name": "European palace-guard thrall",
   "archetypeFamily": "loyal retainer",
-  "twist": "A devoted European army drummer who serves his new master as faithfully as he served his colonel.",
-  "personality": "devoted, steady, sincere, brave",
-  "expression": "an earnest, attentive look with a small, warm smile",
-  "face": "a European face with fair skin, a broad straight nose, a strong square jaw and a clean-shaven, lightly cleft chin; light-brown hair drawn back into one long tight braid at the nape; thick straight brows over earnest moss-green eyes",
+  "twist": "An attentive European palace guard who loves his new household and stands watch over everyone in it.",
+  "personality": "devoted, attentive, protective, dutiful, warm",
+  "expression": "a small, warm smile with watchful eyes",
+  "face": "a European face with fair skin, a broad square jaw, a clean-shaven chin with a slight cleft, a straight, sturdy nose and full lips; black hair in a neat short side parting; straight thick black brows; warm blue eyes",
   "body": "bara",
-  "bodyText": "massive bara build with a huge chest, sculpted abs, very broad shoulders, thick arms and heavy thighs; fair skin on the neck and big hands",
+  "bodyText": "massive bara build with a huge chest, sculpted abs, very broad shoulders, thick arms and heavy thighs; fair, even skin over the chest and arms",
   "mark": "",
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "military",
-  "clothingSubtype": "fitted infantry drummer's coat",
-  "clothes": "a faded buff-yellow wool drummer's coat buttoned tight over his huge chest and cut short at the hips, deep-crimson chevrons down both sleeves, stiff crimson-edged cloth wings at the shoulders, one fraying loose, elbows worn thin, close linen-white breeches, scuffed black knee boots",
+  "clothingSubtype": "infantry, buttoned guardsman's coat",
+  "clothes": "a long faded-lilac wool guardsman's coat, fitted over the huge chest and buttoned from its low standing collar to the knee with dull iron-grey buttons, the elbows neatly darned and the hem frayed, two broad chalk-white cloth belts crossed over the chest, close iron-grey trousers, scuffed black boots",
   "palette": [
    [
-    "faded buff yellow",
-    "#cfae62"
+    "faded lilac",
+    "#9a8db0"
    ],
    [
-    "deep crimson",
-    "#8e2435"
+    "chalk white",
+    "#e2ddd2"
    ],
    [
-    "linen white",
-    "#e4dfd3"
+    "iron grey",
+    "#5d6068"
    ]
   ],
-  "kit": "a wooden side drum and two drumsticks, beating out round waves of glowing crimson light",
-  "variant": "crimson light drum",
+  "kit": "a tall, broad tower shield formed from smooth glowing crimson light, called from his open palm",
+  "variant": "crimson light tower shield",
+  "work": "Mage: raises walls of crimson light around dangerous spell trials to protect the mages",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Devoted",
-  "before": "A regimental drummer who served one colonel for years",
+  "before": "A palace guard who protected an old duchess",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin rawhide collar sits on his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a side drum and drumsticks",
-  "keepsake": "",
-  "work": "Mage: drums a steady beat that fills the tower's crystals with crimson light"
+  "restraint": "A single thin rope cord is knotted round his left wrist, over the cuff of the sleeve, with no chain or lead.",
+  "jobPiece": "a tower shield of crimson light",
+  "keepsake": ""
  }
 ]

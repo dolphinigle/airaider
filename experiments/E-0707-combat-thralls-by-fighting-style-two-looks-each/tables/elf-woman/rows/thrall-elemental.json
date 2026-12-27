@@ -4,43 +4,43 @@
   "group": "thrall-elemental",
   "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-elemental-2",
-  "name": "Elf windmill keeper thrall",
+  "name": "Elf brickmaker thrall",
   "archetypeFamily": "hot-blooded",
-  "twist": "A fiery elf windmill keeper who hurls whirlwinds and stands up to every master.",
-  "personality": "fiery, brave, stubborn, outspoken",
-  "expression": "a fierce glare with bared teeth and flushed cheeks",
-  "face": "a bold adult elf face with sun-browned skin, pointed ears, freckles across a short, broad-bridged nose, a square jaw, strong cheekbones and a wide, expressive mouth; bright jade eyes under thick dark-red brows; scarlet hair in a wild, windswept mane to the shoulders",
+  "twist": "A fiery elf brickmaker who fights with whirling red clay and refuses to kneel to anyone.",
+  "personality": "fiery, proud, stubborn, brave, outspoken",
+  "expression": "a fierce glare with bared teeth and lowered brows",
+  "face": "a striking adult elf face with freckled tan skin, pointed ears poking through her hair, a sharp jaw, a straight narrow nose, lean cheeks and thick slanted black brows; blazing red-orange eyes; jet-black hair in a short, windblown shag with uneven bangs",
   "body": "slender",
-  "bodyText": "a tall, rangy figure with long legs, a narrow waist, firm shoulders and light working muscle in the arms; warm sun-browned skin, freckled over the shoulders and upper chest",
+  "bodyText": "a tall, willowy figure with long legs, a narrow waist and light, wiry muscle; tan skin freckled over her chest, bare shoulder and arms",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 171,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless dress of rough cream mill canvas with a deep open neckline that shows her cleavage, square patches of faded poppy cloth stitched at the ribs and hip, a twisted faded-poppy cloth belt, the long ragged skirt split high at both sides over close-fitting millstone-grey breeches that end below the knee; arms, shoulders and lower calves bare, bare feet",
+  "clothes": "a clay-red linen shirt-dress with one long sleeve rolled to the elbow and the other torn away at the shoulder, its neckline ripped low to show cleavage, a pale-straw cord tied round the waist, the ragged hem knotted at one hip over short kiln-grey breeches, dried clay smears on the cloth, bare legs and bare feet",
   "palette": [
    [
-    "mill canvas",
-    "#c6bb9f"
+    "clay red",
+    "#a2553f"
    ],
    [
-    "faded poppy",
-    "#b0604c"
+    "kiln grey",
+    "#77736f"
    ],
    [
-    "millstone grey",
-    "#7d7c78"
+    "pale straw",
+    "#cdbb8e"
    ]
   ],
-  "kit": "a shoulder-high ash-wood staff topped with four small canvas windmill sails, a pale whirlwind spinning round them",
-  "variant": "windmill-sail staff",
+  "kit": "a whirling ribbon of wet red clay that hardens at its end into flying bricks",
+  "variant": "whirling brick clay",
   "disposition": "Defiant",
-  "before": "A windmill keeper on a high, windy hill",
+  "before": "A brickmaker who built city walls by magic",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "A rough dark iron fetter closes round each bare ankle, the two joined by a short heavy chain, and a single wide iron cuff is locked round her right wrist.",
-  "jobPiece": "a staff topped with small windmill sails",
+  "restraint": "A rough dark iron cuff closes round each wrist, the two joined by a short, heavy chain, and a thin hammered iron collar sits round her bare throat, its front smooth and plain all the way round.",
+  "jobPiece": "whirling wet red clay",
   "keepsake": "",
-  "work": "Mage: drives the tower's great grinding wheels with roaring gusts of wind"
+  "work": "Mage: moulds wet clay into warding bricks and bakes them hard between her hands"
  }
 ]

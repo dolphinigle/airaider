@@ -4,44 +4,44 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-2",
-  "name": "Wolfkin singing-bowl hermit thrall",
+  "name": "Wolfkin travelling-judge thrall",
   "archetypeFamily": "ancient sage",
-  "twist": "A wise, peaceful wolfkin hermit who calms the arena with his singing bowl and quiet prayers.",
-  "personality": "wise, peaceful, patient, kind",
-  "expression": "a calm, gentle smile with half-closed eyes",
-  "face": "a kind, handsome, weathered adult wolf face, silver-grey fur with a paler muzzle, long white brows, a long white chin beard, calm grey-blue eyes with smile lines; long white hair growing out of his crown fur in one thick braid down his back",
+  "twist": "A wise, good-humoured wolfkin judge who shields weaker fighters with his prayers and is slow to blame.",
+  "personality": "wise, good-humoured, fair, patient",
+  "expression": "a calm, knowing smile with warm, half-lowered eyes",
+  "face": "a handsome, wise adult wolf face, russet-red fur with a cream muzzle and throat; calm golden-brown eyes with fine smile creases, upright russet ears with dark tips; a thick dark-brown mane growing out of his crown fur, swept back between the ears to his shoulders",
   "body": "bear",
-  "bodyText": "stocky bear furry build, wide sloping shoulders, thick arms, a deep chest and solid round belly, silver-grey fur with a white chest, a full grey tail",
-  "heightCm": 179,
+  "bodyText": "big, heavy bear furry build, broad round shoulders, thick arms, a solid padded belly, russet-red fur with a cream chest and belly, a bushy tail",
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a shaggy pullover tunic to the knee, covered all over in overlapping rows of short frayed cloth strips like a thatched roof, ash rose at the shoulders fading to dun at the hem, a plain round neck, wide elbow-length sleeves, loose soft plum-grey linen trousers gathered at the ankles, bare grey paws",
+  "clothes": "a broad faded-marigold felt shoulder cape, closed high at the neck and falling to the elbows, its lower edge frayed, over a long-sleeved worn-linen shirt patched at one elbow and roomy over the belly, with very wide washed ink-blue trousers ending ragged just above the ankles; bare paws",
   "palette": [
    [
-    "ash rose",
-    "#B08A86"
+    "faded marigold",
+    "#C49A50"
    ],
    [
-    "dun",
-    "#A08C6C"
+    "washed ink blue",
+    "#46536E"
    ],
    [
-    "soft plum-grey",
-    "#6A5D68"
+    "worn linen",
+    "#D6CBB2"
    ]
   ],
-  "kit": "a round bronze singing bowl with a worn rim and a short cloth-wrapped wooden striker",
-  "variant": "bronze singing bowl",
+  "kit": "a heavy old prayer book with worn wooden covers, its blank, softly glowing pages circling him as a shield",
+  "variant": "heavy prayer book",
   "disposition": "Serene",
-  "before": "A hermit who kept a hilltop temple",
+  "before": "A travelling judge who settled quarrels between villages",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A single braided straw cord is tied loosely round his left wrist.",
-  "jobPiece": "bronze singing bowl",
+  "restraint": "A single rough hemp cord is tied round his left ankle, just below the ragged trouser hem.",
+  "jobPiece": "heavy old prayer book, held in one arm",
   "keepsake": "",
-  "work": "Priest: sings evening prayers over the holy water with his bronze bowl",
+  "work": "Priest: settles visitors' quarrels at the altar and blesses both sides before they leave",
   "mark": ""
  }
 ]

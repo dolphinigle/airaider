@@ -51,46 +51,46 @@
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-2",
-  "name": "Nordic night-watchwoman thrall",
+  "name": "Slavic charcoal-burner thrall",
   "archetypeFamily": "scary softie",
-  "twist": "Strangers fear this glowering Nordic night watchwoman, who speaks softly to her badger and her friends.",
-  "personality": "intimidating, watchful, gruff, tender-hearted",
-  "expression": "a low, cold glare with a hard, closed mouth",
-  "face": "a Nordic face, a grown woman's, with cool pale skin, high hard cheekbones, a long straight nose, a square jaw and full dusky lips; a thick soot-black mane to the shoulders with broad white front locks; piercing ice-blue eyes under heavy black brows",
+  "twist": "Fierce to look at but tender at heart, this Slavic charcoal burner guards frightened captives beside her tiger.",
+  "personality": "fierce-looking, tender, protective, gruff",
+  "expression": "a hard, warning stare under lowered brows, lips firmly closed",
+  "face": "a Slavic face, adult and striking, with fair skin warmed by fire, high wide cheekbones, a strong straight nose and full lips; piercing amber eyes under heavy dark brows; thick, wild black-brown curls to the shoulders",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a firm waist, wide hips and heavy strong thighs, solid shoulders, cool pale skin on the bare stomach and leg",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, sturdy shoulders and firm working arms, fair fire-warmed skin on the chest and arms",
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a cropped charcoal wool bolero with ragged elbow-length sleeves, hanging open over a firm, wide chest band of dusty-white sailcloth; a long narrow charcoal skirt with a faded-lilac waistband, patched at the knee, frayed at the ankle-length hem and split at one side to mid-thigh; bare midriff, one bare leg and bare feet",
+  "clothes": "a scorched soot-brown sleeveless vest with a broad shawl collar, tied snugly under the bust with an ember-ochre cord, its deep neckline showing cleavage, over high-waisted ash-white sackcloth trousers, very wide in the leg, with burnt, frayed hems and one ochre knee patch; her arms and feet are bare",
   "palette": [
    [
-    "charcoal",
-    "#3F3E42"
+    "soot brown",
+    "#453A35"
    ],
    [
-    "dusty white",
-    "#D8D4CA"
+    "ember ochre",
+    "#B9783F"
    ],
    [
-    "faded lilac",
-    "#85719A"
+    "ash white",
+    "#D3CDC2"
    ]
   ],
-  "kit": "a large grown badger, broad and heavy-clawed, with grizzled grey fur and a black-and-white striped face",
-  "variant": "large badger",
-  "heritage": "nordic",
-  "skin": "fair, cool pale",
+  "kit": "a large grown striped tiger with a thick winter coat and a pale, heavy neck ruff",
+  "variant": "winter-coated tiger",
+  "work": "Priest: kindles the shrine's charcoal brazier and wafts its smoke over frightened newcomers",
+  "heritage": "slavic",
+  "skin": "fair, fire-warmed",
   "dress": "northern",
   "disposition": "Menacing",
-  "before": "A night watchwoman at a harbour timber yard",
+  "before": "A charcoal burner from the deep eastern forest",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "very light",
-  "restraint": "A thin rawhide cord knotted round her left ankle.",
-  "jobPiece": "a large grown badger",
-  "keepsake": "",
-  "work": "Priest: burns calming herbs for frightened visitors while her badger lies beside the altar"
+  "restraint": "A narrow rawhide cord tied round her left ankle.",
+  "jobPiece": "a grown winter-coated tiger",
+  "keepsake": ""
  }
 ]

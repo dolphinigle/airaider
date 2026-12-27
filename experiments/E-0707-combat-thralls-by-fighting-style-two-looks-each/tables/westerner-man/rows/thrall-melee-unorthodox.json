@@ -4,48 +4,48 @@
   "group": "thrall-melee-unorthodox",
   "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-melee-unorthodox-2",
-  "name": "European oyster-farmer thrall",
+  "name": "European cheese-maker thrall",
   "archetypeFamily": "foodie",
-  "twist": "A hearty European oyster farmer who loves good food and gladly does whatever he is asked.",
-  "personality": "hearty, obliging, easy-going, generous",
-  "expression": "a broad, warm grin with crinkled eyes",
-  "face": "a European face, fair wind-pinked skin, thick honey-brown hair tied in a short low tail, a round trimmed honey-brown beard, full cheeks, a broad rounded nose, soft thick brows, laugh lines, merry sea-green eyes",
+  "twist": "A placid, contented European cheese maker who savours every meal and does willingly as he is told.",
+  "personality": "placid, contented, obedient, good-natured",
+  "expression": "a mild, contented half-smile, eyes relaxed",
+  "face": "a European face, fair skin, full smooth cheeks with a light rosy flush, short dark chestnut curls, thick dark chestnut sideburns down to the jaw, a clean-shaven round chin, a straight rounded nose, soft full brows, mild hazel eyes",
   "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, heavy rounded shoulders, thick forearms and sturdy legs, fair skin pinked by wind at the neck and hands",
+  "bodyText": "big muscles with a big round belly, thick strong forearms, a broad heavy chest, sturdy thighs, smooth-toned fair skin, pink at the elbows",
   "mark": "",
-  "heightCm": 179,
+  "heightCm": 180,
   "bulge": "large",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "snug sailor's blouse with tight breeches, western dress",
-  "clothes": "a snug faded sea-green wool sailor's blouse stretched over the chest and round belly and ending exactly at the waist, a wide square cream collar edged in brick red, long close sleeves darned at the elbows, tight oyster-cream canvas breeches with salt-stained knees, faded brick-red wool stockings, scuffed hide shoes",
+  "clothingSubtype": "tight embroidered herdsman's jacket and snug breeches, western dress",
+  "clothes": "a faded-black velvet herdsman's jacket buttoned tight over his chest and round belly and ending at the waist, the pile rubbed thin in front, short puffed sleeves, fraying gentian-blue flower embroidery along the collar and edges, snug butter-yellow wool breeches with a patched knee and nothing over the front, cream stockings, scuffed dark shoes",
   "palette": [
    [
-    "faded sea-lettuce green",
-    "#7fa06a"
+    "faded black",
+    "#3b373a"
    ],
    [
-    "oyster cream",
-    "#e3dccb"
+    "butter yellow",
+    "#dcc271"
    ],
    [
-    "brick red",
-    "#a3543f"
+    "gentian blue",
+    "#5a6ca8"
    ]
   ],
-  "kit": "a heavy iron oyster rake with long curved tines on a shoulder-high wooden shaft",
-  "variant": "iron oyster rake",
+  "kit": "a heavy round copper cheese kettle, dented and dull, fixed to a thick iron chain",
+  "variant": "kettle on chain",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Docile",
-  "before": "An oyster farmer on a quiet tidal bay",
+  "before": "A cheese maker in a high mountain village",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a long-handled iron oyster rake",
-  "keepsake": "a small horn spoon on a cord round his neck",
-  "work": "Gladiator: hooks away rivals' shields with his rake, then cheerfully helps them up",
-  "lowerGarment": "tight oyster-cream canvas breeches"
+  "jobPiece": "a copper cheese kettle on a chain",
+  "keepsake": "",
+  "work": "Gladiator: swings his copper kettle in slow, heavy circles to knock shields aside",
+  "lowerGarment": "snug butter-yellow wool breeches with a patched knee"
  }
 ]

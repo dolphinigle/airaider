@@ -4,43 +4,43 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-2",
-  "name": "Wolfkin temple-attendant thrall",
+  "name": "Wolfkin relic-dealer thrall",
   "archetypeFamily": "mysterious",
-  "twist": "Behind her incense smoke, this distant wolfkin temple attendant keeps her thoughts and past to herself.",
-  "personality": "distant, silent, composed, secretive",
-  "expression": "a cool, unreadable gaze with still, closed lips",
-  "face": "a sculpted, mature adult face with golden-brown skin, a strong straight nose, a defined jaw, full lips and thin arched brows; heavy-lidded pale violet eyes; midnight-blue hair, straight to the hips and falling over one eye; tall, narrow midnight-blue wolf ears",
+  "twist": "A cool, guarded wolfkin relic dealer who prays in a low voice and answers no questions.",
+  "personality": "guarded, cool, observant, composed, private",
+  "expression": "a cold, level stare with closed, unsmiling lips",
+  "face": "a sculpted, mature adult face with pale olive skin, a strong straight nose, hollowed cheeks, a rounded jaw and full, dusky lips; cold turquoise eyes under low, dark brows; smoke-grey hair in a heavy, shoulder-length wave swept off her face; charcoal wolf ears",
   "body": "voluptuous",
-  "bodyText": "tall and statuesque, a very full bust, wide hips and soft, strong thighs, one smooth bare golden-brown arm and shoulder, a sleek midnight-blue wolf tail",
+  "bodyText": "tall and stately, a very full bust, a defined waist, wide hips and soft strong thighs, smooth pale olive skin, a long charcoal wolf tail",
   "mark": "",
   "heightCm": 177,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "an aubergine sackcloth robe wrapped tight round the body from the chest to the ankles, one long narrow sleeve to the wrist, the other arm and shoulder bare, dull-jade cord wound flat round the waist and hips, incense-grey mending along the overlapping edge, a frayed hem, flat grey cloth slippers",
+  "clothes": "a sleeveless bodice of deep-petrol blanket cloth bound snugly from bust to hip with flat oxblood cloth ties, a deep folded cowl of the same cloth lying over both shoulders, a close calf-length petrol skirt with a frayed hem and one bone-coloured patch at the knee, bare forearms, bone-coloured foot wraps",
   "palette": [
    [
-    "aubergine",
-    "#3f2c45"
+    "deep petrol",
+    "#274b54"
    ],
    [
-    "incense grey",
-    "#a39c98"
+    "oxblood",
+    "#6b2a2a"
    ],
    [
-    "dull jade",
-    "#5f8d7b"
+    "bone",
+    "#d6cbb2"
    ]
   ],
-  "kit": "a folding fan of dark carved wood, thin incense sticks smoking along its outer ribs",
-  "variant": "smoking incense fan",
+  "kit": "a small, open silver reliquary casket lined in oxblood cloth, an old carved bone relic resting inside",
+  "variant": "silver reliquary casket",
   "disposition": "Cold",
-  "before": "An attendant in a temple sworn to silence",
+  "before": "A relic dealer who supplied distant abbeys",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "middle",
-  "restraint": "Dark iron manacles sit on both wrists, one over the long sleeve and one on bare skin, joined by a chain, and a plain rough hide collar is tied round her neck.",
-  "jobPiece": "a folding fan with smoking incense sticks",
+  "restraint": "Rough rope is tied round each wrist with a short length of rope between them, and a hinged iron collar with a smooth, plain front sits high on her throat above the cowl.",
+  "jobPiece": "an open silver reliquary casket",
   "keepsake": "",
-  "work": "Priest: fans incense smoke over the offerings and keeps a silent vigil beside them"
+  "work": "Priest: blesses kneeling visitors with an old relic, murmuring each prayer under her breath"
  }
 ]

@@ -48,43 +48,43 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Orc festival-pickpocket thrall",
+  "name": "Orc tonic-seller thrall",
   "archetypeFamily": "trickster",
-  "twist": "A merry, light-fingered orc who talks her way past guards and wins friends with ease.",
-  "personality": "merry, quick-witted, charming, bold",
-  "expression": "a bright, crooked grin with laughing eyes",
-  "face": "a lively, pretty adult orc face with bright lime-green skin, a slender jaw, prominent cheekbones, a narrow nose with a rounded tip, a wide mobile mouth, two small pointed tusks, pointed ears, sparkling green eyes under quick copper brows, and short, fluffy copper curls",
+  "twist": "A honey-tongued orc tonic seller who flatters her opponents and has the guards smiling within minutes.",
+  "personality": "charming, sly, playful, quick-witted",
+  "expression": "a sweet, knowing smile with one brow raised",
+  "face": "a charming, narrow adult orc face with light lime-green skin, sculpted cheekbones, a slim straight nose, full curved lips, small pointed tusks, pointed ears, sly violet eyes under thin arched brows, and butter-blond hair in a loose high knot with long sidelocks",
   "body": "slender",
-  "bodyText": "bright lime-green skin, a tall, lithe build with long legs, a narrow waist, a flat stomach and light, springy muscle",
+  "bodyText": "light lime-green skin, a tall and willowy build, a narrow waist, long legs, graceful shoulders and light muscle",
   "mark": "",
-  "heightCm": 170,
+  "heightCm": 178,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "cropped waistcoat with short culottes",
-  "clothes": "a faded tangerine waistcoat cropped at the ribs and buttoned shut with mismatched plum buttons, its low neckline edged in worn mint braid, short flared plum culottes with a patched pocket, one mint-striped stocking to mid-thigh and the other leg bare, soft flat plum shoes, bare arms and midriff",
+  "clothingSubtype": "cropped bustier with a short bubble skirt",
+  "clothes": "a boned and lined bustier of faded emerald satin, rubbed pale at the seams and cropped at the ribs, separate long sleeves striped in raspberry and cream, a short, puffed raspberry bubble skirt with one cream patch, scuffed emerald ankle boots, bare shoulders, midriff and legs",
   "palette": [
    [
-    "tangerine",
-    "#dd8445"
+    "faded emerald",
+    "#2f7d5b"
    ],
    [
-    "plum",
-    "#5b3558"
+    "raspberry",
+    "#b83d66"
    ],
    [
-    "mint",
-    "#a8cdb5"
+    "cream",
+    "#f1e6cc"
    ]
   ],
-  "kit": "bare, nimble hands with thin mint cloth strips wound round the knuckles",
-  "variant": "feints and trips",
+  "kit": "bare open hands with cream cloth wound round the palms, for swaying dodges and sudden backhand slaps",
+  "variant": "dodges and backhand slaps",
   "disposition": "Charmer",
-  "before": "A market pickpocket who worked the festival crowds",
+  "before": "A travelling tonic seller who sold sugared water as medicine",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A wide, rough rawhide cuff tied with cord on each wrist, the two cuffs unjoined and without any chain.",
-  "jobPiece": "cloth-wrapped nimble hands",
+  "restraint": "A slim, hinged collar of dark iron, its front smooth and plain all the way round, without any chain.",
+  "jobPiece": "bare hands wrapped in cream cloth",
   "keepsake": "",
-  "work": "Gladiator: ducks under heavy swings and trips her opponent to make the crowd laugh"
+  "work": "Gladiator: sways away from every punch, then slaps her dizzy rival off balance"
  }
 ]

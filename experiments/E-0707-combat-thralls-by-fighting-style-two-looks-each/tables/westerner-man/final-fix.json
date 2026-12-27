@@ -1,0 +1,21 @@
+[
+ {
+  "id": "thrall-throwing-2",
+  "why": [
+   "Kit puts the spare pots in a \"belt net\", but the outfit has no belt; a net at the hip would fit."
+  ],
+  "changed": {
+   "kit": [
+    "a round clay fire pot with a short burning cloth wick, and two spare pots in a belt net",
+    "a round clay fire pot with a short burning cloth wick, and two spare pots in a cord net at the hip"
+   ]
+  }
+ },
+ {
+  "id": "thrall-polearm-1",
+  "why": [
+   "the outfit is armour or was rewritten later: does \"bodyText\" (or \"mark\") call a part bare that the outfit covers? If all is true, answer with the same text"
+  ],
+  "changed": {}
+ }
+]

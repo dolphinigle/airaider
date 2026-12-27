@@ -4,44 +4,44 @@
   "group": "thrall-throwing",
   "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-throwing-1",
-  "name": "Catkin circus-rider thrall",
+  "name": "Catkin fireworks-performer thrall",
   "archetypeFamily": "idol / diva",
-  "twist": "A sparkling catkin circus star who treats the arena as her ring and lifts everybody's spirits.",
-  "personality": "sparkling, generous, confident, cheerful",
-  "expression": "a dazzling open smile with bright, wide eyes",
-  "face": "a glamorous adult woman's face with deep brown skin, a rounded oval shape, high full cheeks, a broad soft nose and full glossy lips; brilliant blue eyes with slit pupils and long lashes; platinum hair in big glossy rolled curls; fluffy white cat ears",
+  "twist": "A radiant catkin fireworks performer who thrills the arena crowd and keeps the other captives smiling.",
+  "personality": "radiant, warm, confident, encouraging",
+  "expression": "a wide, dazzling smile with shining eyes",
+  "face": "an adult woman's face with deep brown skin, a heart shape, dimpled cheeks, a small rounded nose and a wide, full-lipped mouth; bright gold eyes with slit pupils and long lashes; full coral-pink curls to the shoulders; tall coral-pink cat ears",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a trim waist and a rider's strong round thighs; deep brown skin on her bare shoulders, arms and hands; a plumed white tail",
+  "bodyText": "an hourglass figure, full bust, clear waist, round hips and toned arms; deep brown skin on her arms, shoulders and back; a plumed coral-pink tail",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 172,
   "clothingFamily": "revealing",
-  "clothingSubtype": "off-shoulder spangled circus dress with a waist cincher",
-  "clothes": "a faded cobalt satin circus dress with a straight, lined neckline below bare shoulders, short puffed sleeves and gold spangles fallen away in patches, a worn-gold waist cincher laced up the front, a short, full skirt over crumpled soft-white petticoats, opaque white stockings darned at one knee and scuffed white ankle boots",
+  "clothingSubtype": "backless stage bodice with wide trousers",
+  "clothes": "a fitted, boned turquoise satin stage bodice with a high neck, bare shoulders and a fully open back, joined at a broad spark-orange waistband to wide, flowing turquoise trousers gathered at the ankle; tarnished silver braid round the neck and waist, singed trouser hems and one orange patch at the knee; flat silver slippers",
   "palette": [
    [
-    "faded cobalt",
-    "#3b5ba5"
+    "turquoise",
+    "#3fb0ac"
    ],
    [
-    "worn gold",
-    "#c9a24a"
+    "spark orange",
+    "#e8803a"
    ],
    [
-    "soft white",
-    "#f0ece2"
+    "tarnished silver",
+    "#a8abb0"
    ]
   ],
-  "kit": "a set of flat star-shaped steel throwing blades with worn gilt centres, carried in a small cobalt cloth pouch at her waist",
-  "variant": "star-shaped blades",
+  "kit": "three round clay fire pots with short fuses, bursting in turquoise and orange sparks when they land",
+  "variant": "clay fire pots",
+  "work": "Marksman: throws fire pots through high hoops and ends each round in coloured sparks",
   "disposition": "Cheerful survivor",
-  "before": "A trick rider in a royal circus",
+  "before": "A fireworks performer famous at harbour festivals",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin red cord is tied round her bare left wrist.",
-  "jobPiece": "star-shaped throwing blades",
-  "keepsake": "a white feather hair clip",
-  "work": "Marksman: throws spinning stars through swinging hoops and bows to the stands"
+  "restraint": "A thin red cord is tied round her left wrist.",
+  "jobPiece": "clay fire pots",
+  "keepsake": "a tarnished silver star brooch pinned at her waistband"
  },
  {
   "kind": "thrall",

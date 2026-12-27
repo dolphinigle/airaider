@@ -735,7 +735,7 @@ The designer, verbatim: “add todo: v6 should have a "tutorial"”.
 
 v6 teaches a new player the game as they play it. The design is still open: what it covers (the base and Jobs, the week, the quest board and squad, a fight, the Embassy and factions), and whether it is a guided first stretch of weeks or prompts that fire the first time each screen or feature opens (the unlock-by-clicking upgrades already give each feature a natural first moment).
 
-**Note (2026-12-22, D-1103 point 2013):** the tutorial will probably be told as events, designed later ("the tutorial will be in form of events too i think"; "but not done now, done later when we design it"). The first is in the event list already: the first autumn explains winter (point 2012).
+**Note (2026-12-22, D-1103 point 2013):** the tutorial will probably be told as events, designed later ("the tutorial will be in form of events too i think"; "but not done now, done later when we design it"). The first is in the event list already: the first autumn explains winter (point 2012). **Replaced (2026-12-28, point 3186): tutorial events are deprecated in favour of the goals ([design/goals.md](design/goals.md), FT-132).**
 
 ## FT-085 — Lootbox opening sounds by star, without spoiling it
 
@@ -1096,7 +1096,7 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **The game brings a path's card up the first time the player needs it,** unless it is already completed: the first time a merc could level up but lacks Morale, the Morale card opens (point 3014). The first time a good is lacking, any good, the Market's card opens. **Appearing is not unlocking** (point 3017): a family is unlocked when it stands in the menu; only some cards appear by themselves, never Introduction to Production or Introduction to Building. Lists: E-0696 `paths.py` `UNLOCK`, `APPEAR`.
 - **Every step is tracked retroactively and persists between plays** (point 2987): a deed done before its path opens counts when it opens, and single steps, not only finished paths, stay done in every later company. *Claude's:* so the deeds are tallied from week 1 and kept outside the saves, like the Bestiary (FT-149); a path pays once.
 - A finished path is kept for good, across games, and gives points for the avatar in every later game: from 40 to the target of 100 (points 2920, 2923; [design/new-company.md](design/new-company.md)).
-- It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
+- It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). Tutorial events are deprecated in favour of the goals (point 3186); the first autumn's event on winter (point 2012) is dropped, and the goal "The first winter" opens with the first autumn and explains winter.
 - **A menu of its own, and each card explains its subject** (point 2962): what Prestige is and what it is needed for, before any goal.
 - **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
 - Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Production (*Claude's*, was Farmland and Industry), Buildings, **Efficiency** (toggles, point 3011), Gold and the Market, **Fortune** (opening chests and the rest, point 3005), **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
@@ -1349,6 +1349,15 @@ The designer, verbatim: "add todo for v6 that the auto calculation for the quest
 ## FT-158: the Wasteland, the 14th land (D-1103 point 3182)
 
 The designer: "we are adding a new biome: Wasteland." What a land has in v6, to make for it (nothing is made yet):
-- **Events:** about 8 that read the fort's land, through events.md's pipeline (idea, four stories, picture).
+- **Events:** 10 that read the fort's land, and 42 more so that every other land has 10 too (point 3187): Volcanic and Taiga 6, Jungle, Tundra and Savanna 5, Desert 4, Riverlands, Hills and Marsh 3, Mountains and Plains 1; Forest and Waterside have theirs. Through events.md's pipeline (idea, four stories, picture): E-0553 `lands.py`.
 - **The view round the fort:** concept picture, then the painted strips by season, its weathers (E-0700 HOWTO.md, land-and-sky.md).
 - **Settled (point 3181):** the map (the dead land round the closed city and the endless battlefield) and the bonus, Mine +10%, Farm -10%.
+
+## FT-159: v6: design the epithets
+
+**Status:** to design, v6 · **Reported:** 2026-12-28
+
+The designer, verbatim: "add todo for design for v6: epithets".
+
+- **What there is:** [mercs.md](design/mercs.md) "Epithets": the first skill at level 20, a skill at 5★, twenty years' service, 43 conditions in all. Point 2988: "we're going to add a bunch later".
+- **What hangs on the new list:** the Guild Hall's bonus counts each kind once (FT-149), and the first of each kind fires an event and is news (FT-150). So the epithets are designed before those events are written.
