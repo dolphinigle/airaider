@@ -60,3 +60,19 @@ The designer: "the undergrounds are all drawn incorrectly" / "the first floor in
 The designer: "yes good HOWEVER in your demo, there are hug leaves on the floor making the fort looks weird. the ground also wrong." Cause: size, not resolution: round 3's strips were painted with nothing to show how big a person is (Haiku: ferns taller than people, flowers as big as heads). `scale.py plan` puts a slice of the real fort with its people at the left of the plan; `scale.py cut` takes it off. Near, middle and ground drawn again, 12 pictures, first try each; between seasons 95.7% or more the same area. The ground is now one tile, repeated and turned over. `cut.py` also takes out what the magenta left on bare twigs (8% of the winter near trees).
 
 **The design: [docs/design/land-and-sky.md](../../docs/design/land-and-sky.md)**, and the page's tab "How it works". Haiku still calls the big oak at the right large (about four floors); kept, a real oak's size.
+
+### Round 5: the final concept pictures, all 13 countries (point 3080)
+
+The designer: "you first do the FINAL concept art with openai codex, then we translate it into the panorama, so that one call is enough" / "lets maximize how pretty you can get them". `views.txt` is the table (far, middle, near, ground, earth, colours); `final.py` makes the plan and the prompt; two takes a country, summer, clear, 1672x941, Codex. Order: `final.py plan` > `draw.sh` > `rooms.py` > `final.py soil` > `draw.sh` > `final.py set` (`round6.sh`, `round7.sh`).
+- **Sizes said by the people in the fort** ended the giant leaves (jungle before: leaves 2 to 3 people long, Haiku). Eight near lands were still too big at first and drawn again: plants named one by one (irises, lilies, cattails) come out large; "tiny yellow flowers", "thin reeds no higher than the fences" come out right.
+- **The earth is a second call of its own.** Painted together with the land it came out as a flat slab in nearly all (Haiku); painted alone, with bending layers, roots, a few finds and a shadow round the cellars, Haiku preferred it in 22 of 26.
+- **Checks:** fort moved 0 px in all; solid earth beside both cellars in all 26 (`under.py`). Haiku's one doubt left: savanna B's big rocks.
+
+(Answered in round 6.)
+
+### Round 6: the picks, tidied (point 3086)
+
+Plains A, Forest A, Jungle A, Riverlands B, Savanna B, Mountains A, Waterside B, Marsh A with B's big tree, Taiga A, Tundra A, Desert A, Volcanic B: `raw/pics/t-<country>f.png`. Hills: both turned down ("should be way more hilly"), two new ones drawn (`f-hills-af`, `f-hills-bf`).
+- `tidy.py` takes out what would have to move or stands alone, `tidy2.py` the small leftovers on a piece at twice the size. **An edit softens the whole picture (down to 0.74 of its sharpness), so only the changed spots are taken from it:** 0.97 to 0.99 kept.
+- Also taken out by the same rule, not named by the designer: the plains' windmill and sheep, the forest's deer, the jungle's parrots, the savanna's animals and volcano smoke, the lighthouse, the marsh's herons, the tundra's deer, the camel caravan, the volcano's plume and the lake's steam. Kept: the villages in the plains and at the seaside, the river castle town, the pyramid, the marsh ruin, the standing stones, the half-buried statue.
+- **Clouds:** the same sheet of 12 for all countries today; the clouds in these pictures are not used in the game.

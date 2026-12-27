@@ -14,7 +14,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## NEXT: the designer reads the table, then the drawing (after round 27)
 
-**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28): sixteen good; four conceived again and 96 rows changed for it (rounds 29 to 32), all good since. **The first six of tier 1 above ground are drawn (round 33), waiting for their look; then the rest of tier 1.** Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
+**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28): sixteen good; four conceived again and 96 rows changed for it (rounds 29 to 32), all good since. **All 53 of tier 1 above ground are drawn (rounds 33 and 34, point 3087), waiting for the designer's look.** Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
 
 **Each row, asked in this order** (the point says where it was ruled):
 1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) What do its people DO: hunters go out, so their lodge has gear and a hearth, no caged beasts; animals live in the Zoo, behind low walls, rails or a ditch, never bars, which come out tangled (3068). **Nothing modern (3073):** no gym, sport, school, office or shop things; ask what an RPG would have there; `modern.py` asks Haiku. **No gags (3075):** no comic monsters, grins, geese or giant pickle jars; serious and good-looking. Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
@@ -312,6 +312,14 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 34: all of tier 1 above ground (point 3087)
+
+- **37 rooms drawn in one queue** (Codex, six at a time, about a minute each), one drawing each; the Smithy drawn again, since its rows now stand in `layouts.txt` with the others (they were only in `table.txt`). With the earlier ones that is all 53, on the page with two workers and the bust.
+- **Checks:** `bulkcheck.py` (Haiku on each picture, faults only) and `peoplecheck.py` (Haiku on each room with its people in). They are cheap readings, not a promise: Haiku's small quibbles were left.
+- **Mended:** Museum and Tavern (a guest looking too young: edited), Captive Market (a corridor ran away behind it: drawn again, its pens now in the back wall, and the same words in the rows of tiers 1 to 3 above and 1 and 3 below), Training Ground (boxing gloves and chalk marks like hopscotch: edited, the row's chalk marks became a rack of practice spears).
+- **Guests:** the prompt now says "only three or four" and "mature, full-grown, between thirty and sixty years old"; the Inn and the Captive Market were drawn with it.
+- **Front pieces lifted** for the Apothecary, War Room, Prison and Tavern. The Tavern's first took the kegs behind the bar along and hid the barkeep: say "only the bar counter", and that all above its top is magenta.
 
 ### Round 33: the dummies' weapons, the first six of tier 1 (point 3084)
 
