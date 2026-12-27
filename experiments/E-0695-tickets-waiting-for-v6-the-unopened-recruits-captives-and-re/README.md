@@ -1,0 +1,29 @@
+---
+id: E-0695
+title: Tickets waiting, for v6: the unopened recruits, captives and relics, as concept pictures
+date: 2026-12-27
+status: running
+type: lab                 # sim | playtest | lab | judge | research
+question: Where do unopened recruits, captives and relics wait, and what must the player see of each before opening?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+Item 6 of the key list (D-1103 point 2879). The designer: "ok lets do tickets waiting next. start by drawing initial concept art and present. as usual please take note how our ui usually is designed".
+
+## Setup
+
+One example, eight waiting, in two versions. `python3 mock/assets.py` gathers accepted pieces (E-0656's covers, the foyer, E-0690's paper and board, E-0670's icons), `node mock/plan.mjs` makes the plans `raw/plan/a.png` and `b.png`, `draw.sh` has the artist paint the whole page from the plan (`prompts/page-a`, `page-b`; Codex, 1672 x 941).
+
+**What each one shows** (v5's shelf, `Unknowns.tsx`, and the rulings): its cover, its stars, its leans as icon and chance, where it comes from (point 2685), a captive's level. *Claude's cuts:* the number "#3", the word for the kind (the cover tells it), the week it came, the worth, the flavour line, the "rare" badge (the colour tells it).
+
+- **A, on paper:** the sheet of "End the week?". The five that open next are big, as one opening is at most five (point 2356); the rest small. A press on one opens it alone.
+- **B, in the hall:** the foyer where they are uncovered anyway, so the waiting screen and the reveal's first picture become one; the rest stand behind.
+- *Claude's:* the best stand first; "Open 5".
+
+## Result
+
+**Round 1** (https://claude.ai/artifact/DfKKX4WUNipUNXZMibLswX, slug `66873782-adfa-4d09-8ee1-8195a24d821a`, page `mock/page.html`): both painted in about 80 s each. Haiku against the plans: every word, star, chance and icon right; the plain stranger's grey cloak and border came out browner in A, the mage's outline pinker in B. Shown; waiting for the pick, A or B. Claude prefers B. Still open: where on the fort it opens from.

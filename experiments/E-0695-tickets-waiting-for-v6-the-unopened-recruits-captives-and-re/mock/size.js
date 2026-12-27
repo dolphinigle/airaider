@@ -1,0 +1,1 @@
+window.H={"magic-4-standing": [331, 659, 586], "wolfkin-3-sitting": [326, 446, 437], "melee-3-caged": [305, 644, 494], "relics-5-veiled": [347, 612, null], "relics-3-wrapped": [333, 638, null], "cooking-2-sitting": [329, 498, 532], "roguery-2-tied": [309, 591, 586], "plain-1-standing": [303, 590, 585]};
