@@ -24,7 +24,7 @@ def cut(s, t):
         SHEET.setdefault(f'r/{s}-t{t}-{h}', []).append([n, round((x+5)*kx), round((y+6)*ky), round(585*kx), round(292.5*ky)]); R[f'{c},{f}'] = n   # 5 inside the wall on each side, 2:1; the page itself cuts it out of the painting
     return R
 import html as HT
-LAB = [('space', 'Space'), ('big', 'What stands out, and where'), ('things', 'A few of its things'), ('wall', 'Back wall'), ('mood', 'Mood')]
+LAB = [('space', 'Space'), ('big', 'What stands out, and where'), ('things', 'A few of its things'), ('walls', 'Walls'), ('mood', 'Mood'), ('people_at', 'People stand')]
 def where(r):
     say = lambda x, d='': f"{x}% across" + {'near': ', near', 'mid': ', halfway back', 'far': ', farther back', '': ''}[d]; P = [p.split() for p in r['places'].split('; ')]; return '<br>'.join(f'{i+1}. {say(p[0], p[1])}, facing {"right" if p[2] == "r" else "left"}' for i, p in enumerate(P[:5])), say(P[5][1])+', facing '+('right' if P[5][2] == 'r' else 'left')
 def rows():
@@ -36,7 +36,7 @@ def feed(out):
     R = []
     for t in TI:
         for s, q in ((f'raw/plan/solo-{SL}-t{t}', f'in-t{t}'), (f'raw/pics/solo-{SL}-t{t}', f'out-t{t}')): Image.open(f'{H}/{s}.png').convert('RGB').save(f'{out}/n/{q}.webp', quality=92, method=4)
-        w = HT.escape(open(f'{H}/prompts/solo-{SL}-t{t}.txt').read().strip()); R.append(f'<article data-ft="{t}"><div class="two"><figure><img src="n/in-t{t}.webp" width="1774" height="887" alt="Tier {t}: plain grey with the people and the decoration as pale shapes"><figcaption>In: the one picture the artist gets. Only people&#39;s size and places</figcaption></figure><figure><img src="n/out-t{t}.webp" width="1774" height="887" alt="Tier {t}: the room as the artist painted it"><figcaption>Out: as painted, the room and nothing else. Pink is cut away, so the land shows through</figcaption></figure></div><details><summary>The words the artist gets</summary><pre>{w}</pre></details></article>')
+        w = HT.escape(open(f'{H}/prompts/solo-{SL}-t{t}.txt').read().strip()); R.append(f'<article data-ft="{t}"><div class="two"><figure><img src="n/in-t{t}.webp" width="1774" height="887" alt="Tier {t}: plain grey with the people and the decoration as pale shapes"><figcaption>In: the one picture the artist gets. It only shows people&#39;s size</figcaption></figure><figure><img src="n/out-t{t}.webp" width="1774" height="887" alt="Tier {t}: the room as the artist painted it"><figcaption>Out: as painted, the room and nothing else. Pink is cut away, so the land shows through</figcaption></figure></div><details><summary>The words the artist gets</summary><pre>{w}</pre></details></article>')
     return ''.join(R)
 ROOM, AT, TI = 'Smithy', '0,0', (1, 2, 3, 4); SL = 'smithy'; TAB = {t: r for (b, t), r in R1.table().items() if b == ROOM}
 def cutroom(t, out):   # the whole picture, its outdoors see-through (E-0651 open.py)
