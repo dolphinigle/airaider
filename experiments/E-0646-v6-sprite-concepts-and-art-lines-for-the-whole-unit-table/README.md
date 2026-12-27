@@ -110,3 +110,18 @@ Rows in E-0564 `tables/dragonkin-man/rows`, splash lines in E-0620 `dragonkin-ma
 ## Faelan Dawnpetal, from the designer's playthrough (2026-12-27, D-1103 point 2862)
 
 `elf-man/throwing-5`. The sheet the game drew (run `m1623-my4oh61y`, 1280 x 1008, the same prompt and layout) is in `pose10/out` as it is; his lines are the game's (`look.spec.sprites`), in `concept/new` and `art/new`, only `who` reworded ("pointed ears", never long). Haiku, two reads: 14 figures, one a cell, no wrong limb, the same head. Height and points are in `fx/points.json` (1.50 px a cm, none failed). The way, for the next one: the row (E-0564), the splash line (E-0620 `batches/from-play.json`), `table.py merge`, splash, faces and prompt into the finished set (E-0627), `check/ready.py`, copy the sheet, `check/newsheets.py points`.
+
+## The rest of the sheets (counted 2026-12-28; draw after the Codex reset, 3 January 2027, 10:34)
+
+The designer: "for enemy sprites and merc sprites how many are left to draw", then "save and record".
+
+| | All | Drawn | Left |
+|---|---|---|---|
+| Mercs | 3,606 | 861 | 2,745 |
+| Thralls | 1,920 | 408 | 1,512 |
+| Enemies (E-0654) | 4,608 | 2,146 | 2,462 |
+
+- **Left** = every row of the unit table (E-0564 `tables/*/rows/*.json`) without `airaider-splash/pages/pose10/out/<table>--<id>.png`. All their splashes and pose lines exist; the 73 shapeshifters are drawn (E-0705).
+- **How:** `bulk.py pick 2`, `pick 3` .. `pick 6` (one more merc or thrall of each group a round), then `bulk.py draw 6` (on Codex, $0; 9 to 18 at once also worked in E-0654 and E-0705). Compare `bulk.py state` with the count above before drawing: a round skips people whose sheet exists. `python3 -B pause_at.py` (E-0654) shows how to pause without losing a picture.
+- **Room:** about 90 to 100 pictures a percent of the weekly limit, so about 70% for everything. *Claude's order, not ruled on:* mercs, enemies, thralls.
+- **On top:** the new combat thralls (E-0707), splash and sheet each, once the designer has seen the table.
