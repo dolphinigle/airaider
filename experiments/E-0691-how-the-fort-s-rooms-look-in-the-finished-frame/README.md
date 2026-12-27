@@ -315,7 +315,7 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 
 ### Round 32: a crowd that grows (point 3079)
 
-- The captive men's shirts edited away (`prompts/edit-captive-market-t2-below.txt`), and the men bare-chested in every Captive Market prompt with pens. Colosseum 1 is fine; Colosseum 4 drawn with full stands (`CROWD` in `from_row.py`; its row had no seats). **Waiting for the designer:** Colosseum 4, and which other buildings get people at the back; Claude proposed the Shrine, Contracts Office, Embassy and Port.
+- The captive men's shirts edited away (`prompts/edit-captive-market-t2-below.txt`), and the men bare-chested in every Captive Market prompt with pens. Colosseum 1 is fine; Colosseum 4 drawn with full stands (`CROWD` in `from_row.py`; its row had no seats). **No other building gets people at the back** (point 3081: the Shrine, Contracts Office, Embassy and Port proposed, "makes no sense there"). Waiting for the designer: Colosseum 4.
 
 ### Round 31: no gags, few people at the back, less red (point 3075)
 
