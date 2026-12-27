@@ -6223,3 +6223,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3131. **A country's layers come from one whole picture, attached to three calls (2026-12-27, the designer, on E-0700 round 18).** "still not as good. ok fine i give up, maybe we should still give them the images for those" / "i think for conssitency, for the front also give htem" / "so first, i want you on codex draw the taiga again, the ENTIRE thing, including the road" / "then, three separate calls to get the front, mid, and back yea?" This replaces point 3116 (blocks and no picture).
 
 3132. **The whole picture is painted from scratch, with only the accepted fort picture attached, never our layers (2026-12-27, the designer, on E-0700 round 19).** "no dont atach layers at all wtf... just attach the diorama or something. let it draw from scratch"
+
+3133. **The whole Taiga is version B, and it is split into three layers on Codex (2026-12-27, the designer, on E-0700 round 20).** "yes much better. do B. go"

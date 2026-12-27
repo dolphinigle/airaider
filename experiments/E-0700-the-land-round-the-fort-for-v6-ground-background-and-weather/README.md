@@ -175,12 +175,22 @@ Two takes each, in the scene beside the old forest (Haiku, asked which is pretti
 
 A test begun just before (old forest and mountains repainted from their own pictures, `prompts/again-*`) was overtaken by this and not looked at.
 
-### Round 20: the whole Taiga from scratch (point 3132). Waiting for the designer's pick
+### Round 20: the whole Taiga from scratch (point 3132). B picked, "much better" (point 3133)
 
 Only the accepted Taiga picture (the cut-open fort in its land) is attached; about 155 words (`prompts/whole-taiga5.txt`). Codex, 1942 x 809.
 - **Takes 3 and 4** ("a narrow cart track, half as wide as the gate"): 76 to 88 units wide at the front, wanted 44. **Takes 5 and 6**, only that sentence changed ("a slim footpath, just wide enough for one person, about one fiftieth of the picture's width"): 44 and 37. *The name of the thing sets its size.*
 - `pathwidth.py` measures the path, `standin.py` stands the real fort in: through the Gate the path fills about half the opening, in the middle, and meets the floor.
 - On the page: A (5), B (6), each also with the fort. The ground's cut edge lies at 767 units instead of 748, so the picture slides up by about 2% in the scene.
+
+### Round 21: B split into front, middle and back (point 3133). Waiting for the designer
+
+Three calls, each with B attached and nothing else, 131 to 143 words (`prompts/sp-taiga-<layer>1.txt`): what the layer is, "keep this layer exactly as it is in the picture", where it runs on behind what hides it, the rest flat magenta. Codex, 1944 x 809, two takes each.
+- **All six kept their places:** shift 0 to 1 px, size 0.999 to 1.000 for front and middle (`splitcheck.py`, blocks of the layer looked for in the whole picture). No other way of this experiment came near.
+- `cutsplit.py` cuts them out, holds their colours to B's (the forest had lost some blue), takes off the pink rim and fills the holes the key made in purple flowers. In the scene: front take 1, middle take 1, back take 2 (it goes on far enough down).
+- Checked in the scene: both ends, zoomed in, both forts, rain, fog, night. No gap, pink rim or doubled shore.
+- **Against B:** the front looks the same; sky and lake are the game's own, so the painted clouds and their mirror image are missing.
+
+**The recipe for every country:** accepted fort picture > the whole land from scratch, that picture attached > the designer picks > three calls, the picked picture attached > `splitcheck.py`, `cutsplit.py`.
 
 ## Next, in an experiment of its own
 
