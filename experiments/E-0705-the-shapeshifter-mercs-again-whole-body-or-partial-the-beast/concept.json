@@ -70,8 +70,8 @@
   },
   "westerner-man-1": {
    "splash": [
-    "He charges at you with a joyful roar, the loudest man on the moor.",
-    "His neck and shoulders have swollen into a bull's, long horns curve from his head and his feet are already hooves."
+    "He throws his arms wide on the moor and dares everybody to come at him, laughing.",
+    "Behind him a huge, muscular bull-man with great curved horns throws his arms wide the same way, snorting with joy."
    ]
   },
   "westerner-man-3": {
@@ -133,16 +133,52 @@
     "She charges on all fours, roaring with joy, straight at you.",
     "Her hair bursts into a mane of flame, her arms are a bear's and her gauntlets barely hold the paws."
    ]
+  },
+  "northerner-man-2": {
+   "splash": [
+    "He glowers and blushes while he waits for you to pet his head.",
+    "Behind him his werewolf self, broad, shaggy and handsome in the same open coat, leans in for the petting without any shame."
+   ]
+  },
+  "southerner-man-1": {
+   "splash": [
+    "He lies back in his ferry and doesn't expect much of you.",
+    "Behind him lounges a huge, muscular crocodile-man with the same blue cloth over his shoulder, and he expects even less."
+   ]
+  },
+  "southerner-man-3": {
+   "splash": [
+    "He wipes his knife clean and doesn't look up.",
+    "Over his shoulder stands a lean black jackal-man in the same coat, and he is looking straight at you."
+   ]
+  },
+  "elf-man-1": {
+   "splash": [
+    "He flexes in the midday sun and laughs, sure that nobody is stronger.",
+    "Back to back with him stands a huge, muscular lion-man with a fiery mane and the same gold bands, sure that it's him."
+   ]
+  },
+  "orc-man-2": {
+   "splash": [
+    "He springs over the festival drum, beaming, one hand ready to strike it.",
+    "Behind him leaps a sleek, muscular tiger-man in the same orange cords, to strike it on the same beat."
+   ]
+  },
+  "orc-man-4": {
+   "splash": [
+    "He strikes his favourite hero's pose, chest out and fists up, very pleased with himself.",
+    "Behind him a towering grizzly-man in the same blue breastplate copies it and looks even more heroic."
+   ]
   }
  },
  "beast-person": [
   "southerner-man-1",
   "southerner-man-3",
   "elf-man-1",
-  "orc-man-3",
   "orc-man-4",
   "northerner-man-2",
-  "orc-man-2"
+  "orc-man-2",
+  "westerner-man-1"
  ],
  "feral anthro": [
   "northerner-man-4",
@@ -156,7 +192,7 @@
   "westerner-man-3",
   "elf-man-3",
   "southerner-man-4",
-  "westerner-man-1"
+  "easterner-man-2"
  ],
  "rows changed": {
   "westerner-man-2": {
@@ -175,7 +211,7 @@
   "easterner-man-2": "To redraw: posed mid-transformation.",
   "southerner-man-2": "To redraw: a buffalo calf sits on his shoulders instead of the beast.",
   "northerner-man-4": "To redraw: posed mid-transformation.",
-  "westerner-man-1": "To redraw: posed mid-transformation.",
+  "westerner-man-1": "To redraw: the merc in front, the anthro behind him.",
   "westerner-man-3": "To redraw: posed mid-transformation.",
   "westerner-man-4": "To redraw: posed mid-transformation.",
   "southerner-man-4": "To redraw: posed mid-transformation.",
@@ -185,6 +221,12 @@
   "easterner-woman-3": "To redraw: posed mid-transformation.",
   "orc-woman-2": "To redraw: posed mid-transformation.",
   "orc-woman-3": "To redraw: posed mid-transformation.",
-  "orc-woman-4": "To redraw: posed mid-transformation."
+  "orc-woman-4": "To redraw: posed mid-transformation.",
+  "northerner-man-2": "To redraw: the merc in front, the anthro behind him.",
+  "southerner-man-1": "To redraw: the merc in front, the anthro behind him.",
+  "southerner-man-3": "To redraw: the merc in front, the anthro behind him.",
+  "elf-man-1": "To redraw: the merc in front, the anthro behind him.",
+  "orc-man-2": "To redraw: the merc in front, the anthro behind him.",
+  "orc-man-4": "To redraw: the merc in front, the anthro behind him."
  }
 }
