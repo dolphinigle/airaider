@@ -28,7 +28,7 @@ Everything is filled in when it opens; one click begins (2925).
 
 - **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
 - **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks are free (904; Claude's reading: also after a roll, since they change no stats).
-- **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; about **160** with the very hard achievements (2923); one pool.
+- **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; about **160** with the very hard goals (2923, 2992); one pool.
   - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919); only the character traits' 5 is carried over:
 
   | | Price |
@@ -46,7 +46,7 @@ Everything is filled in when it opens; one click begins (2925).
 - **The AVATAR trait** (904, 906, 910, 911): +2 Morale for good, no wages, never dismissed, never leaves, even when short of Food or Drink. Built in v5.
 - **The title** (904, 914): the scenario gives one (Captain), the player may write another; said once in every AI call that names the avatar, and in place of "boss" in greetings. "just KISS, ie just say its the avatar and has a title ... thats it." Built in v5. Nothing more: the larger proposal (912) was dropped; its survey is [avatar-treatment-games.md](../reference/avatar-treatment-games.md).
 - **It is seen** (344): it runs into the building the player opens, from its left side.
-- **Finished goals raise the budget for good, in every later game; single steps also stay done** (904, 2566, 2987): the top-right goals of the first weeks (FT-132). Ordinary achievements come after Early Access (2566; FT-002), some only on Hard (907).
+- **Finished goals raise the budget for good, in every later game; single steps also stay done** (904, 2566, 2987): the top-right goals of the first weeks (FT-132). **Goals are the achievements** (2992): there is no second list, and the hard goals carry the stretch to 160, some of them only on Hard (907).
 - No death: injuries stack (D-1112). Units are grown, not replaced (D-0468).
 
 ### Rolling, for you and the companions (2909, 2912)
@@ -61,7 +61,7 @@ Everything is filled in when it opens; one click begins (2925).
 - **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
 - Points not spent are lost; below zero the game can't begin.
 - **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 56 points.
-- **Goals and achievements raise only these points, never the rolls.** For comparison: a roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693).
+- **Goals raise only these points, never the rolls.** For comparison: a roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693).
 - **Your last self is offered again** in the next game: voice, name and title, the points to spend anew.
 
 ### The companions

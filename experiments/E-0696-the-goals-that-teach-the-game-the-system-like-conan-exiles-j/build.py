@@ -1,6 +1,7 @@
 # python3 build.py: checks data.py against the features, the 53 buildings, what must stand first, and every upgrade of the v6 rooms; then writes raw/page/index.html
 import json,collections,re,glob
 from data import *
+from paths import *
 R='../../'
 F=[l.split(' | ')[0] for l in open('features/features-design.md') if l.count(' | ')>=4 and not l.startswith('Line')]
 c=collections.Counter([x for p in P for x in p[4]]+[x for r in REST for x in r[2]])
@@ -39,10 +40,23 @@ for b,L in ups.items():
 bad+=[('upgrade of a service building not taught by name',loose),('upgrade unknown',[u for u in taught if not u.endswith(('*','toggles')) and u.split(': ',1)[1] not in ups.get(u.split(': ',1)[0],[])])]
 T={'tier II':'b4','tier III':'b8','tier IV':'b10'}
 bad+=[('names a tier before tiers are taught',[p[0] for p in P for m in re.findall(r'tier I[IV]+',p[2]) if p[0]!=T[m] and T[m] not in before(p[0]) and p[0] not in('i9','i10','i11','i12','a9')])]
+# the paths the player sees: 3 to 5 steps, every old single step taught or named in GONE, every path reachable
+at={}; [at.setdefault(o,p[0]) for p in PATHS for _,o in p[4] if o]; Q={p[0]:p for p in PATHS}; reach=set()
+while (new:={p[0] for p in PATHS if set(p[2].split())<=reach}-reach): reach|=new
+bad+=[('path without 3 to 5 steps',[p[0] for p in PATHS if not 3<=len(p[4])<=5]),('step of nothing',[o for o in at if o not in N]),('single step lost',[i for i in N if i not in at and i not in GONE]),('path never opens',[i for i in Q if i not in reach]),('path id twice',[i for i,n in collections.Counter(p[0] for p in PATHS).items() if n>1]),('family unknown',[p[0] for p in PATHS if p[0][0] not in dict((f[0],1) for f in FAM)])]
+pts=lambda h:sum(5 if p[3] else 2 for p in PATHS if p[3]==h); bad+=[('points',[pts(0),pts(1)] if (pts(0),pts(1))!=(60,60) else [])]
+to=lambda i:at.get(i) or at[N[i][3].split()[0]]
 for t,x in bad:
     if x: print('WRONG',t,x)
 print(len(F),'features,',len(name),'buildings,',sum(map(len,ups.values())),'upgrades,',len(P),'paths',dict(collections.Counter(p[0][0] for p in P)))
 assert not any(x for _,x in bad)
 sec=json.JSONDecoder().raw_decode(s[s.index('window.SEC=')+11:])[0]
-BLD=[[t,[[name[k],first[name[k]],UP.get(name[k],[])] for k in ks]] for _,t,ks in sec]
-if 1: s=open("page.html").read().replace('/*DATA*/','const FAM=%s,P=%s,REST=%s,BLD=%s'%tuple(json.dumps(x,ensure_ascii=False) for x in (FAM,[p[:5]+(TIP.get(p[0],''),) for p in P],REST,BLD))); open('raw/page/index.html','w').write(s)
+uni=lambda L:list(dict.fromkeys(L))
+BLD=[[t,[[name[k],uni(map(to,first[name[k]])),[[u,to(i)] for u,i in UP.get(name[k],[])]] for k in ks]] for _,t,ks in sec]
+print(len(PATHS),'paths shown:',sum(not p[3] for p in PATHS),'ordinary,',sum(p[3] for p in PATHS),'hard;',sum(len(p[4]) for p in PATHS),'steps')
+seen=set(); OUT=[]
+for p in PATHS:
+    L=[]
+    for t,o in p[4]: L.append([t,'' if o in seen else TIP.get(o,'')]); seen.add(o)
+    OUT.append([p[0],p[1],p[2],p[3],L])
+s=open('page.html').read().replace('/*DATA*/','const FAM=%s,P=%s,REST=%s,BLD=%s'%tuple(json.dumps(x,ensure_ascii=False) for x in (FAM,OUT,REST,BLD))); open('raw/page/index.html','w').write(s)

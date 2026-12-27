@@ -10,6 +10,8 @@ Read D-0389 plus design/requests.md and training.md. Prisoners for preparation/p
 
 ## FT-002 — Achievement-like objectives
 
+**DROPPED (2026-12-27, D-1103 point 2992), the designer:** "i think we can ditch achievements -- goals IS achievements". The goals (FT-132) do this job, the very hard ones too. What stands below is history.
+
 **AFTER EARLY ACCESS now (2026-12-25, D-1103 point 2566), the designer:** "achivements also after early access, only the tutorial-ish one will be in game". The tutorial goals are FT-132.
 
 **Status:** for Early Access (D-1103 point 905); placement was discussed in D-0364 (superseded by D-0366) · **Reported:** 2026-11-05
@@ -524,6 +526,8 @@ Then, verbatim (D-1103 point 799): "i think the issue is mostly "presentational"
 **The hold's life and Build mode (D-1200, D-1103 points 829-830):** one worker at a time takes a break; the quest squad waits in the War Room; a timber foundation above ground mirrors digging, with one Build mode; rooms move freely; Dormitory and Prison slots hold beds; a four-season panorama; the week's end plays on the hold.
 
 ## FT-062 — Decorations become trophies from achievements
+
+*Since point 2992 the goals are the achievements, so a trophy would come from a goal (FT-132).*
 
 **Status:** waits for the final game (D-1200). The designer, verbatim (D-1103 point 830): "decoration: trophies is better yea, it should be from ACHIEVEMENTS. a TODO for after we have the final game. For now, can just put them as prestige rewards."
 
@@ -1095,7 +1099,8 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **A menu of its own, and each card explains its subject** (point 2962): what Prestige is and what it is needed for, before any goal.
 - **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
 - Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Buildings, Farmland, Industry, Gold and the Market, **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
-- Open: the trees, the points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. The ordinary achievements are FT-002, after Early Access.
+- **About 42 paths of 3 to 5 steps each, and goals ARE the achievements** (points 2991, 2992): no second list. *Claude's, to be judged:* 30 ordinary paths at 2 points reach 100, 12 hard ones at 5 reach 160. The list: E-0696 `paths.py`.
+- Open: the trees, the points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. There are no other achievements (point 2992; FT-002 is closed).
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 

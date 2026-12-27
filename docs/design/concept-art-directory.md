@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 48 | 16 | 81 | 8 | 9 | 14 | 176 |
+| 48 | 16 | 81 | 8 | 8 | 14 | 175 |
 
 ## Starting the game
 
@@ -257,7 +257,6 @@
 | **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
 | **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |
-| Later | Achievements | The ordinary ones, their list, a trophy won |  | FT-002, FT-062 |  |
 
 ## For Steam: last of all
 

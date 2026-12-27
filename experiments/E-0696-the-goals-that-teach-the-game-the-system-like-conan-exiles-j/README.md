@@ -44,6 +44,8 @@ The bonuses of the Garden, Guild Hall, Archery Range, Exhibit Room and Arena, an
 
 **Steps count retroactively and persist between plays (point 2987, the designer):** this replaces round 1's proposal that an unfinished path starts anew in a new company. So a step must be a deed the game can look up later, never "the next" or "see how": two paths reworded.
 
+**Round 8 (points 2991, 2992):** 140 paths were far too many, and most were single steps. Now `paths.py`: 42 paths of 3 to 5 steps, 176 steps, "The right person" and "The weak point" in one. `data.py`'s 141 are the pool of single steps, still checked against every feature, building and upgrade; two are left out (`GONE`). Goals are the achievements, so *Claude's:* 30 ordinary paths at 2 points (40 to 100), 12 hard ones at 5 (100 to 160). At most 9 open in the play-through, 12 for somebody who does everything at once. **Conan Exiles:** about 48 cards (counted by a search from its wiki's category page, the page itself refused to load), most of those seen with 4 to 13 steps, the first 25; before 2023 ten chapters of about ten steps. Numbers in the hard steps (ten buildings of tier IV, ten people with a relic, level 20) are Claude's.
+
 **Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.
 
 ## Next
