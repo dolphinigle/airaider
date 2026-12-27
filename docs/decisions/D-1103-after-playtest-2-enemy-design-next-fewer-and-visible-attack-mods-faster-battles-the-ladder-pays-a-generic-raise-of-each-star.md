@@ -5813,3 +5813,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2919. **Attribute steps 4, 6, 9, 14, 22; the purely good traits 7 and 18 (2026-12-27, the designer, on E-0693).** "attribute should be: 4, 6, 9, 14 22. the positive only traits should cost more, e.g., 7 and 18. the negative stays 3 and 5." So an attribute at 11 to 15 costs 4, 10, 19, 33, 55 in all (Claude's reading: the numbers are steps, as with the stars). Optimist and Strong, Tough, Nimble, Clever, Good-looking cost 7; Sanguine and Very good-looking 18. The bad ones give 3 and 5 (2918). Character traits stay at 5.
 
 2920. **Creating yourself starts at 40 points (2026-12-27, the designer, on E-0693).** "starting point is 40". Replaces point 907's 30; 100 with everything unlocked stays. A 5★ skill (36) fits without giving anything up.
+
+2922. **People stand closer to the edges, so that the middle has space (2026-12-27, the designer, on E-0691 round 7).** Verbatim: "that is worse. in particular the second room, iron smithy. im actually blaming you, you should palce the characters closer to the edge to give the middle space. there are not enoug space there".

@@ -130,3 +130,14 @@ The designer: "overall i think it looks good" (point 2916).
 - **24 of 24 places open as drawn, nothing nudged** (round 6: 20 of 24; round 5's flat white five: three of six at tier 3). Nobody painted in. On tier 1, five plain standing people did as well on the floor (6 of 6), but only the real smiths kept a spare anvil off it; use the room's own workers.
 - "People stand" stays in the row for the reader; the artist sees it in the picture, so the prompt no longer says it. Tier 1's prompt says "with the tools and anvils they bring" where the others say "with everything they hold or work at"; the latter is the shared line.
 - Not solved: tier 3's walls come out violet but clean, asked twice ("scorched by the heat", "blackened by heat and smoke"); tier 3 still has one spare anvil, by the hammer.
+
+The designer on round 7: "that is worse. in particular the second room" (point 2922): the people stood in front of the forge.
+
+### Round 8: people at the edges, the big thing clear (point 2922)
+
+**Same page** (waiting for the designer).
+
+- **The cause:** places were written as centres, with no thought for width. A working smith and the anvil take 17 to 28% of the room, so at tiers 2 and 4 the five left 12% of it free in the middle, for a forge a third wide. Round 4's "nobody in the outer 16%, stairs may cover it" had pushed them in; a little covering at the edge is the lesser harm.
+- **Now a row has `clear`,** the span kept for the big thing (35-65 for one in the middle), and `one_room.py` prints every figure's real extent and "TOO FAR IN" if one reaches into it.
+- Tier 3's hammer moved from the right to the back on the right, since two machines at the front left the people only the middle.
+- 21 of 24 places open as drawn; tier 2's three spare workers were moved forward afterwards, all open now. By Haiku's eye nothing covers the big thing at tiers 1 and 4; at tiers 2 and 3 its cover figures counted the whole picture and say nothing about the furnace. The flower barrel covers the legs of tier 1's second worker.

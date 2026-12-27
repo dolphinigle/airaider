@@ -37,6 +37,7 @@ def mark(b, r, t, out, who='own', deco=2):   # the five and the decoration (raw/
     import cast as C; im = Image.new('RGB', (1774, 887), (185, 185, 185)); L = [C.unit(u) for u in PLAIN] if who == 'plain' else C.five(b, C.cast()); J = []
     d = Image.open(H + '/raw/pics/deco.png').convert('RGBA').crop((deco % 4*384, deco//4*512, deco % 4*384+384, deco//4*512+512)); d = d.crop(d.getchannel('A').point(lambda v: 255 if v > 60 else 0).getbbox()); x, hh, y, l = r['deco']; J.append((y, x, d, .9*48*7.2*Z/d.height, l))
     for (kk, ff), (x, hh, y, l) in zip(L, r['people']): q, px = C.sprite(kk, ff); J.append((y, x, q, .9*hh*7.2/(185*px)*Z, l))
+    c0, c1 = map(int, r['clear'].split('-')); S = [(x-q.width*z/Z/28.8, x+q.width*z/Z/28.8) for _, x, q, z, _ in J]; print('tier', t, 'clear', r['clear'], 'figures', [(round(a), round(b)) for a, b in S], 'TOO FAR IN' if any(b > c0+1.5 and a < c1-1.5 for a, b in S) else 'ok')
     for y, x, q, z, l in sorted(J, key=lambda j: j[0]):
         q = q.resize((round(q.width*z), round(q.height*z)), Image.LANCZOS); q = q.transpose(Image.FLIP_LEFT_RIGHT) if l else q; g, p = ghost(q); im.paste(g, (round(RX+x*14.4*Z-g.width/2), round(RY+y*7.2*Z-g.height+p)), g)
     im.save(out)

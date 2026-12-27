@@ -2,7 +2,8 @@
 # big: one to three things that stand out, each with where it stands. things: about four, "only a few of" what is there; never where they go (place-art.md, Writing a room's prompt, 5 and 6)
 # walls: their colour and their vibe (clean, sooty, patched ...), for the back and the sides alike
 # people: where they stand, in words, for the reader; the artist sees it in the picture (places)
-# places: five people, the first two are the usual ones, then the decoration: across %, near / mid / far, facing (r / l); all between 18 and 84, since stairs and barrels in front of a room cover its outer 16% on either side (cover.mjs)
+# places: five people, the first two are the usual ones, then the decoration: across %, near / mid / far, facing (r / l); people and their tools are wide (17 to 28% each), so they stand out towards the edges
+# clear: the part of the room's width kept for the big thing; no figure may reach into it (one_room.py checks)
 = Smithy | the smiths
 - 1 | Smithy
 space: a small plank forge room with a small open hatch
@@ -11,7 +12,8 @@ things: a hand bellows, horseshoes on nails, a water bucket, a sack of charcoal
 walls: deep teal planks, smoky and patched up
 mood: hot and hearty
 people: on the left
-places: 45 near r; 30 near r; 37 far r; 24 far r; 50 far r; deco 19 r
+clear: 62-100
+places: 46 near r; 14 near r; 25 far r; 39 far r; 51 far r; deco 30 r
 - 2 | Iron Smithy
 space: a square room of rough brown stone with small windows
 big: a great stone forge heaped with glowing coal under a wide iron hood, in the middle
@@ -19,15 +21,17 @@ things: two pairs of bellows, chains on hooks, iron tools, plow blades
 walls: moss green, rough and black with soot
 mood: loud and strong
 people: on both sides of the forge
-places: 26 near r; 71 near l; 18 near r; 79 near l; 36 mid r; deco 84 l
+clear: 35-65
+places: 13 near r; 80 near l; 22 near r; 88 near l; 25 mid r; deco 30 r
 - 3 | Steel Smithy
 space: a long steelworks of neat grey stone with high leaded windows
-big: a tall furnace pouring white-hot steel, on the left; a giant geared hammer, on the right
+big: a tall furnace pouring white-hot steel, on the left; a giant geared hammer, at the back on the right
 things: thick gloves on hooks, racks of blades, iron cages, casting molds
 walls: violet, blackened by heat and smoke
 mood: fierce and powerful
-people: in the middle, between the two machines
-places: 43 near l; 60 near r; 30 near l; 52 mid l; 69 mid r; deco 79 l
+people: on the right, the hammer behind them
+clear: 0-34
+places: 46 near l; 78 near l; 45 far l; 64 far l; 88 far l; deco 61 l
 - 4 | Foundry
 space: a grand foundry hall of white brick with tall windows
 big: a huge golden forge carved like a lion's open mouth, full of blue magic fire, in the middle of the back wall; a great geared machine, at the back on the right
@@ -35,4 +39,5 @@ things: suits of armor, fine swords on red cloth, bronze tongs, silver-tipped ha
 walls: rich wine red, spotless, with gold trim
 mood: masterful and blazing
 people: in front of the forge, on both sides
-places: 27 near r; 71 near l; 19 near r; 79 mid l; 38 mid r; deco 84 l
+clear: 35-65
+places: 13 near r; 80 near l; 11 far r; 88 far l; 24 far r; deco 30 r
