@@ -48,4 +48,6 @@ A carving on the small square of a carried relic was tried and is out: carvings 
 
 ## Next
 
-Nothing here. Not done: the working end-of-week screen (`week.html`) still has its older look, not the accepted picture's sheets and woodcuts; papers for tiers past 20.
+**The end of the week on clean paper (2026-12-27), waiting for the designer:** "once this done we gonna go back to end of week report (the one after the week) and fix the concept art, its too dirty with woodchip iirc". By the woodcut guide (`docs/design/woodcuts.md`) paper behind facts is clean. `screens/week-1` painted anew with only the ten drawings gone: `prompts/week-clean-1.txt`, `draw.sh`, `raw/pics/week-clean-1.png` (Codex, 114 s). Page: https://claude.ai/artifact/UnTQ26kA8gYvJ3n5CXHjei (slug `e0ff7b2a-f1d3-4bb5-85ab-3aa32d4db233`, folder `airaider-splash/pages/weekreport`). Once accepted: the same for `week-2`, then both saved over the old ones and concept-art.md's notes changed.
+
+Not done: the working end-of-week screen (`week.html`) still has its older look, not the accepted picture's sheets and woodcuts; papers for tiers past 20.
