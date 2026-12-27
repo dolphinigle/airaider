@@ -6000,3 +6000,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3015. **"A great name" stands after "A name for yourself": reach rungs 21 to 25 (2026-12-27, the designer, on E-0696; FT-132).** "just put the one after "a name for yourselF' that ask u to reach rung 21 through 25".
 
 3016. **"Better goods" is one good each of tier II, III and IV (2026-12-27, the designer, on E-0696; FT-132).** "better goods should be T2 T3 and T4. remove the "end week without..."". *Claude's:* its card comes up the first time a tier II good is needed; the rule on short goods moves to the toggle's step.
+
+3019. **The side quest's selector slides in from the side, and what is irrelevant goes dark (2026-12-27, the designer, on E-0698 round 2).** "dont put it at the cente.r make it scroll from left-to-right." / "or right-to-left" / "and darken the irrelevant ones". *Claude's reading:* a drawer at the left edge of the board that slides in when a note is pressed and out when done; from the left, as the notes are at the right. Dark: the whole board but the picked note, and in the selector the cards of those who cannot go.
