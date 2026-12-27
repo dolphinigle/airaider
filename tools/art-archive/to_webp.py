@@ -4,7 +4,7 @@
   to_webp.py plan <folder> [--under dirs.txt]      what would be converted, and what not and why; writes nothing
   to_webp.py convert <folder> [--under dirs.txt]   writes NAME.webp beside each NAME.png and checks it; the PNG stays
 
-Afterwards `cold.py free <set> --if-webp` removes the PNGs that are in Backblaze. The WebP gets its PNG's file time: an equal time
+Afterwards `cold.py free <set> --if-webp` removes the PNGs that are in Google Drive. The WebP gets its PNG's file time: an equal time
 means "made from this very PNG", which is how a second run knows what is done and `free` knows what is safe. A PNG redrawn later is
 newer than its WebP: the run says so, and --again makes that WebP anew.
 Left as they are: sprite sheets on magenta (WebP smears the key colour; cut them first), 16-bit pictures, sides over 16,383 px,
