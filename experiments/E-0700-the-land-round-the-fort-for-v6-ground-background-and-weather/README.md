@@ -140,6 +140,10 @@ The first plan cleared too little and left the old road's gravel at both sides; 
 - Thick fog now ends softly at the fort's foot, since the ground is no longer a layer of its own.
 - **Full size:** 3840 x 1600. The guide (read 2026-12-27) allows edges to 3840, multiples of 16, up to 3:1 and 8,294,400 dots; it gives no price above 1536. It lists `xhigh` and `max` above `high`; max costs four times high at 1024 (7,024 tokens against 1,756). Not tried.
 
+### Round 15: the lake's near shore moves with the near land (point 3120). Waiting for the designer
+
+The grass under the lake was painted in the middle layer (speed 0.3) and showed over 77% of the view, about 34 units high, so ground in front of the lake lagged behind the meadow. `shore.py` moves it by code into the near land and opens the middle layer's lake downward; the game's water lies behind. Measured: all 1,855 patches of the near land move fully with a drag. Weak: the shore is a rather straight line of grass against water. For the full-size strips: the near land's block plan reaches to the water, with reeds and stones at its edge; the far forest's plan has no near shore.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

@@ -57,6 +57,8 @@ The Gate is open magenta right after its floor (pt 3103). **The road is painted 
 
 **The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. Winter's own painting may have ice in its place.
 
+**The near shore belongs to the near land** (pt 3120): everything on this side of the water moves with the fort. The middle layer has only the far shore and what stands behind it; its lake is open down to the bottom.
+
 ## How the sky works
 
 **One set of values describes the whole air:** the sky's three colours, the clouds' colour and number, the wind, the mist, the light on the land, what falls and how much. Three things set it, in order:
