@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Dragonkin fishmonger thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "Dry and haughty, this dragonkin fishmonger looks down on her handlers, yet quietly feeds tired friends.",
+  "personality": "haughty, dry, sharp-tongued, secretly caring",
+  "expression": "an angry sidelong glare with a faint blush",
+  "face": "an adult face with fair, freckled skin, defined cheekbones, a slightly upturned nose, slanted coral brows and full lips set in a scornful line; sea-green eyes with slit pupils; coral-orange hair in two low, thick braids; slender cream dragon horns curving back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips; fair skin with freckled shoulders; a heavy coral dragon tail covered in smooth scales",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted oilcloth coat-dress",
+  "clothes": "a tight, double-breasted coat-dress of faded salmon-pink oilcloth, buttoned from its wide bone-white collar to the waist and closed down to mid-thigh, with long fitted sleeves and cracked, rubbed seams; a wet-slate cloth belt, darned opaque slate stockings and tall, scuffed slate boots with bone-white tops",
+  "palette": [
+   [
+    "faded salmon",
+    "#c4826f"
+   ],
+   [
+    "wet slate",
+    "#4b5860"
+   ],
+   [
+    "bone white",
+    "#d1c9b6"
+   ]
+  ],
+  "kit": "a matched pair of long, slim filleting swords with narrow, slightly curved blades and pale bone grips",
+  "variant": "twin filleting swords",
+  "disposition": "Defiant",
+  "before": "A fishmonger with a busy harbour stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff sits round each wrist, the two joined by one long hanging chain, and a single iron fetter closes round her left ankle over the boot.",
+  "jobPiece": "twin long filleting swords",
+  "keepsake": "a small mother-of-pearl button on a cord round her neck",
+  "work": "Gladiator: slices straps and buckles from her rivals' armour with quick, scornful filleting cuts"
+ }
+]

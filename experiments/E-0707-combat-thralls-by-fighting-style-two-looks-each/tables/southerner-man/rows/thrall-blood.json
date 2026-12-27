@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Desert highland feud-champion thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "Even in chains this savage Desert feud champion roars for a stronger opponent and fears nobody.",
+  "personality": "savage, fearless, proud, loud",
+  "expression": "a fierce, bare-toothed snarl",
+  "face": "a Desert face, brown skin, a huge wild dark red mane, a short rough dark red beard, fierce golden-brown eyes under heavy brows, a strong high-bridged nose, hard cheekbones, three broad healed claw marks across the left cheek",
+  "body": "bara",
+  "bodyText": "towering bara build, massive chest and shoulders, thick arms, hard sculpted abs, powerful thighs, sun-weathered brown skin",
+  "mark": "face scar: three broad healed claw marks across the left cheek",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "tight camel-brown hide shorts with ragged hems, cut high on the thighs, a broad dark-red cloth waistband wound flat with nothing hanging from it, shaggy bone-coloured fur wraps bound round both shins with cord, bare chest, abs and thighs, bare feet",
+  "palette": [
+   [
+    "camel brown",
+    "#9c7447"
+   ],
+   [
+    "dark red",
+    "#8a2a2c"
+   ],
+   [
+    "sun-bleached bone",
+    "#d8c9a6"
+   ]
+  ],
+  "kit": "a huge curved highland blade made wholly of glowing crimson light, with a plain bone grip",
+  "variant": "crimson highland blade",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A mountain clan's champion in long highland feuds",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit, framing his huge chest and meeting at a ring between his shoulder blades, with an iron cuff on his left wrist and another on his right wrist.",
+  "jobPiece": "curved blade of crimson light",
+  "keepsake": "",
+  "work": "Mage: cuts raw crystal into spell stones with his blade of crimson light",
+  "lowerGarment": "tight camel-brown hide shorts with ragged hems"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Tribal war-band sorcerer thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A sorrowful Tribal war-band sorcerer who now uses his crimson magic only to protect other captives.",
+  "personality": "remorseful, quiet, selfless, protective",
+  "expression": "a sad, lowered gaze, lips pressed together",
+  "face": "a Tribal face, brown skin, black hair cropped very short and greying at the temples, sad deep brown eyes under soft straight brows, a broad nose, full lips, high wide cheekbones, a smooth clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall, well-built frame, firm full chest, broad shoulders, strong veined forearms, trim waist, smooth deep brown skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "long ash-white bark-cloth robe falling straight to the shins, a wide neckline showing the collarbones and upper chest, loose sleeves frayed off at the elbows to bare the forearms, faded wine-red stitching in branching lines down the front, earth-brown stains at the hem, bare feet",
+  "palette": [
+   [
+    "ash white",
+    "#cfcabd"
+   ],
+   [
+    "faded wine",
+    "#7a3442"
+   ],
+   [
+    "earth umber",
+    "#6a4e3a"
+   ]
+  ],
+  "kit": "a branching thornwood barrier of glowing crimson light, growing from an open palm",
+  "variant": "crimson thorn barrier",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A war-band sorcerer who burned peaceful villages",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Thick rough rope is wound several times round his left wrist and his right wrist and ties them together with a short length between, old rope burns showing on both bare forearms.",
+  "jobPiece": "thorn barrier of crimson light",
+  "keepsake": "",
+  "work": "Mage: raises crimson thorn wards around the tower's most dangerous experiments"
+ }
+]

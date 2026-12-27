@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-1",
+  "name": "Chinese jungle-hunter thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "Fierce and free-born, a Chinese jungle hunter growls at his keepers and fears nothing in the arena.",
+  "personality": "fierce, proud, untamed, fearless",
+  "expression": "a low growl with bared teeth and a burning stare",
+  "face": "a Chinese face with sun-browned light tan skin, broad high cheekbones, a strong wide nose, a heavy square jaw and full lips; long black hair in many thin braids set with small silver rings; thick slanted black brows; fierce orange eyes; clean-shaven",
+  "body": "bara",
+  "bodyText": "a massive, powerful build with a huge sun-browned light tan chest, sculpted abs, thick arms and heavy bare thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short wrap, hill-clan dress",
+  "clothes": "a stack of tarnished silver rings round the neck; chest, back and arms bare; a short faded-indigo hemp wrap folded round the hips to mid-thigh, its hem banded in frayed dull-red zigzag embroidery, one side mended with rough stitches, held by a wide dull-red woven belt; faded-indigo cloth bands round both calves, bare feet",
+  "palette": [
+   [
+    "faded indigo",
+    "#38426e"
+   ],
+   [
+    "tarnished silver",
+    "#a3a5a6"
+   ],
+   [
+    "dull red",
+    "#96423a"
+   ]
+  ],
+  "kit": "a large hill crossbow with a thick bamboo bow and a dark wooden stock, and a bamboo tube of bolts",
+  "variant": "bamboo hill crossbow",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A jungle hunter from the high hill clans",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rough rope is wound several times round his bare chest and ribs, the muscle swelling between the coils and both arms left free, and one plain dark iron ring is locked round his right ankle.",
+  "jobPiece": "a bamboo hill crossbow",
+  "keepsake": "the tarnished silver neck rings of his clan",
+  "work": "Marksman: shoots straw boars as they are dragged fast across the range"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Japanese clock-maker thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant Japanese clock maker, happiest among gears, who improves his crossbow long after the others sleep.",
+  "personality": "brilliant, curious, hardworking, absent-minded",
+  "expression": "a bright, absorbed look with a small eager smile",
+  "face": "a Japanese face with fair skin, a slim adult jaw, a fine straight nose and a light smudge of oil on one cheek; messy pale blue hair tied up in a loose knot with strands falling round the face; round brass-rimmed spectacles over keen blue eyes",
+  "body": "lean",
+  "bodyText": "a lean, wiry build with a flat toned chest, neat shoulders and a narrow waist, fair skin on the slim, nimble hands",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a boxy hip-length work jacket of oil-stained grey-blue canvas, closed to a high neck with dull-brass hooks, four large square pockets sagging on the front, one torn loose at the corner, its straight sleeves frayed at the wrists; very wide worn-brown trousers, patched in grey-blue and ragged at the ankles, flat straw sandals",
+  "palette": [
+   [
+    "oil grey-blue",
+    "#66788a"
+   ],
+   [
+    "worn brown",
+    "#7a5c42"
+   ],
+   [
+    "dull brass",
+    "#b0904e"
+   ]
+  ],
+  "kit": "a repeating crossbow with a tall wooden bolt box, a side crank and open brass gears along the stock",
+  "variant": "gear-driven repeating crossbow",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A maker of clocks for wealthy houses",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a gear-driven repeating crossbow",
+  "keepsake": "a small brass gear on a cord round his neck, hanging over the front of his jacket",
+  "work": "Marksman: cranks a full box of bolts into one target without a pause"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-1",
+  "name": "Elf orchard-keeper thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A quiet, steady elf orchard keeper who never wanted to fight and misses his apple trees every day.",
+  "personality": "quiet, steady, gentle, homesick",
+  "expression": "wistful and far away, brows slightly raised, a faint sad smile",
+  "face": "an open, handsome adult elf face with rosy fair skin, pointed ears, a wide clean-shaven jaw, a broad straight nose and a soft, full mouth; short brown hair, neatly cropped and brushed back; wistful blue eyes under thick gentle brows",
+  "body": "bara",
+  "bodyText": "very big and powerful, with a wide chest, sculpted abs, heavy round shoulders and thick forearms, rosy fair skin warmed pink at the elbows and neck",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short, wide sackcloth shoulder cape in dull apple red, buttoned down the front with four wooden buttons and ending raggedly at mid-chest, over a baggy straw-coloured shirt with full sleeves gathered at frayed wrists, tucked into full dove-grey trousers gathered at the waist and below the knee; bare shins, straw sandals",
+  "palette": [
+   [
+    "dull apple red",
+    "#a34a3e"
+   ],
+   [
+    "straw",
+    "#d1b774"
+   ],
+   [
+    "dove grey",
+    "#9a9a98"
+   ]
+  ],
+  "kit": "a long wooden staff sling with a cord cradle at its tip and a sack of round stones",
+  "variant": "staff sling",
+  "disposition": "Longing",
+  "before": "An orchard keeper who drove crows from his trees",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough iron cuff is locked round each bare ankle, with no chain between them.",
+  "jobPiece": "wooden staff sling",
+  "keepsake": "",
+  "work": "Marksman: lobs round stones over a high wall into distant apple baskets"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Elf ship's-rigger thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "An open-hearted elf ship's rigger who sings through captivity and dreams of climbing masts again.",
+  "personality": "cheerful, open-hearted, restless, hopeful",
+  "expression": "a broad, easy grin, eyes bright and laughing",
+  "face": "a lively adult elf face with deep golden-tan skin, pointed ears, a strong angular jaw, a slightly crooked nose and a wide smiling mouth; sun-bleached sandy hair in long loose dreadlocks tied back; laughing turquoise eyes under pale brows",
+  "body": "hunk",
+  "bodyText": "a climber's muscular build, with broad shoulders, a hard chest and abs, corded arms, deep golden-tan skin and blue-black waves tattooed over the right shoulder and chest",
+  "mark": "tattoo: bold blue-black waves over the right shoulder and chest",
+  "heightCm": 178,
+  "bulge": "large",
+  "lowerGarment": "fitted faded coral-red knee breeches",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose shirt knotted from old tar-brown fishing net, cut off ragged at the waist, its wide mesh showing his tattooed chest and abs, with sail-white canvas patches over the left shoulder and elbow-length sleeves; fitted faded coral-red knee breeches on a flat sail-white cloth waistband with nothing hanging from it; bare feet",
+  "palette": [
+   [
+    "sail white",
+    "#e2dccb"
+   ],
+   [
+    "faded coral red",
+    "#c9604c"
+   ],
+   [
+    "tar brown",
+    "#3f3029"
+   ]
+  ],
+  "kit": "a long coiled rope dart, a slim pointed iron head tied to a tarred rope",
+  "variant": "rope dart",
+  "disposition": "Cheerful survivor",
+  "before": "A rigger on a fast trading ship",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single tarred rope cord is knotted snugly round his bare left ankle.",
+  "jobPiece": "iron-pointed rope dart",
+  "keepsake": "a white shell on a tarred cord round the neck",
+  "work": "Marksman: snatches coloured flags from tall poles with his rope dart while singing"
+ }
+]

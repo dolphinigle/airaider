@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Roman mountain-guide thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise, peaceful Roman mountain guide who listens more than he speaks, his white dragon beside him.",
+  "personality": "wise, peaceful, patient, attentive",
+  "expression": "a soft, untroubled gaze with a faint closed-mouth smile",
+  "face": "a Roman face, a handsome older man; fair, weathered, finely lined skin; cropped white curls and a short white beard; peaceful pale-blue eyes under straight white brows, a high-bridged nose and lean, strong cheekbones",
+  "body": "mature",
+  "bodyText": "tall, upright older build, lean firm muscle, square shoulders, a flat stomach and strong walker's legs, fair weathered skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat, loose knee-length felt mountain coat with a fleece collar, western dress",
+  "clothes": "a loose mist-blue felt coat falling straight to the knee, closed down the front with four horn toggles, a thick cloud-white fleece collar worn thin at one side, wide straight sleeves with lichen-gold stitched cuffs, a darned patch at one elbow, thick cloud-white wool trousers, scuffed brown hide walking boots",
+  "palette": [
+   [
+    "mist blue",
+    "#a7b9cb"
+   ],
+   [
+    "cloud white",
+    "#ecebe6"
+   ],
+   [
+    "lichen gold",
+    "#b0a25c"
+   ]
+  ],
+  "kit": "a grown, sleek pearl-white dragon spirit as big as a tiger, with a soft white mane and folded wings",
+  "variant": "pearl-white dragon spirit",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Serene",
+  "before": "A guide who led travellers over a mountain pass",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A loose belt of thin rope is knotted round his waist over the felt coat, with one small blank wooden tag hanging at the side.",
+  "jobPiece": "a grown pearl-white dragon spirit",
+  "keepsake": "",
+  "work": "Priest: blesses departing travellers while his white dragon breathes cool, clean mist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "European sea-raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "Growling and fearless, this European sea raider bows to nobody except the great dragon at his side.",
+  "personality": "fierce, fearless, proud, untamed",
+  "expression": "a low glare with bared teeth",
+  "face": "a European face, a ruggedly handsome grown man; fair, wind-roughened skin; shaggy black hair to the shoulders; a heavy drooping black moustache over a stubbled wide jaw; fierce yellow-hazel eyes under low thick brows, a strong blunt nose",
+  "body": "bara",
+  "bodyText": "enormous sculpted muscle, a deep chest, hard carved abs, thick arms and thighs, fair wind-roughened skin, broad blue knotwork tattooed over the chest and shoulders",
+  "mark": "tattoo: broad blue knotwork over the chest and shoulders",
+  "heightCm": 189,
+  "bulge": "large",
+  "lowerGarment": "tight sealskin-grey hide shorts",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "tight sealskin-grey hide shorts ending high on the thighs, torn ragged at both hems and split a little way up one outer thigh, roughly mended there with deep-sea-green cord, a plain rope-tan cord belt with nothing hanging from it, the tattooed chest, stomach, arms and legs bare, bare feet",
+  "palette": [
+   [
+    "sealskin grey",
+    "#6f7478"
+   ],
+   [
+    "deep sea green",
+    "#3f5f5c"
+   ],
+   [
+    "rope tan",
+    "#c2a878"
+   ]
+  ],
+  "kit": "a grown, craggy granite-grey dragon spirit as big as a tiger, with heavy jaws and sea-green fire",
+  "variant": "granite-grey dragon spirit",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Menacing",
+  "before": "A sea-cave raider who boarded passing ships",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick dark iron chain is wound three times round his bare torso, taut under his chest and pinning both upper arms to his sides, and a broad riveted iron collar with a smooth, plain front sits round his neck.",
+  "jobPiece": "a grown granite-grey dragon spirit",
+  "keepsake": "",
+  "work": "Priest: lights the great shrine brazier with his dragon's roaring sea-green fire"
+ }
+]

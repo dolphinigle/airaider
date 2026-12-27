@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Desert foot soldier thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A stern, still Desert foot soldier drilled for years until obeying his master became his only thought.",
+  "personality": "obedient, stern, silent, tireless",
+  "expression": "a blank, unblinking stare straight ahead",
+  "face": "a Desert face, tanned golden-brown skin, black hair pulled back into one long tight braid, blank light brown eyes under straight heavy brows, a high-bridged nose, hard cheekbones, a closed firm mouth, a square clean-shaven jaw",
+  "body": "bara",
+  "bodyText": "a massive tanned body, very broad shoulders, a huge sculpted chest, hard deep-cut abs, thick veined forearms and powerful thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "knee-length mail coat with round chest and belly plates, southern dress",
+  "clothes": "a dented dull-steel mail coat to the knees, closed to the neck, short sleeves baring his thick forearms, one large round steel plate strapped over the chest and a second over the abs, broken rings along the hem, a faded-teal cloth sash wound round the waist, sand-linen trousers tucked into scuffed hide boots",
+  "palette": [
+   [
+    "dull steel",
+    "#8b9196"
+   ],
+   [
+    "faded teal",
+    "#3f7577"
+   ],
+   [
+    "sand linen",
+    "#cdb98f"
+   ]
+  ],
+  "kit": "a bronze sickle-sword with a deeply curved blade and a round domed brass shield",
+  "variant": "sickle-sword and brass shield",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Blind loyalty",
+  "before": "A foot soldier in a desert warlord's border garrison",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "sickle-sword and round shield",
+  "keepsake": "",
+  "work": "Gladiator: advances behind his shield on command and stops the instant he is told"
+ }
+]

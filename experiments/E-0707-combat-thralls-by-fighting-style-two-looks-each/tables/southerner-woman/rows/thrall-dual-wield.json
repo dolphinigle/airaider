@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "Indian bangle-seller thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "Fashion, friends and gossip keep this chatty Indian bangle seller cheerful, even between arena bouts.",
+  "personality": "chatty, stylish, friendly, upbeat",
+  "expression": "bright open smile, brows lifted, eyes sparkling",
+  "face": "an Indian face, warm tanned skin, a soft heart shape with high rounded cheeks, large honey-brown eyes under long curled lashes, a small straight nose, glossy rose lips, caramel-brown big layered curls, half tied up, the rest bouncing round her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and soft thighs, warm tanned arms, belly and legs",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a two-piece under an open waistcoat",
+  "clothes": "a faded hot-pink cotton bikini, its thickly lined halter top and high-cut bottoms covered in small round mirrorwork with a few mirrors missing, under a hip-length sleeveless dull-turquoise waistcoat worn open, frayed old-gold braid down its edges, bare midriff and legs, flat hide sandals with worn gold thread",
+  "palette": [
+   [
+    "faded hot pink",
+    "#cf6f95"
+   ],
+   [
+    "dull turquoise",
+    "#5b9c9b"
+   ],
+   [
+    "old gold",
+    "#b8964f"
+   ]
+  ],
+  "kit": "a pair of wide steel fighting rings, sharp along the outer edge, with cloth-wrapped grips",
+  "variant": "paired fighting rings",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A bangle seller at a crowded city bazaar",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of edged steel fighting rings",
+  "keepsake": "a stack of pink and gold glass bangles",
+  "work": "Gladiator: spins her bright steel rings through quick, showy bouts for the crowd"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Island war-canoe fighter thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary Beach war-canoe fighter who has buried too many friends and still guards whoever stands beside her.",
+  "personality": "weary, protective, steadfast, quiet",
+  "expression": "tired steady gaze, mouth closed, brows slightly drawn",
+  "face": "a Polynesian islander face, deep warm brown skin, wide strong cheekbones, a broad straight nose, deep-set grey eyes with faint shadows beneath, heavy dark brows, full unsmiling lips, black short wavy shag streaked with silver falling round her ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, broad paddler's shoulders, a firm waist and strong thighs, deep warm brown skin on the bare arms, sides, back and legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "one long ragged length of driftwood-grey bark cloth, tied behind the neck, crossed over the chest and wrapped between the legs as a one-piece, thickly lined with ash-blue cotton that shows at the torn edges, a belt of dark knotted fishing net with bone-coloured floats, sides, back, legs and feet bare",
+  "palette": [
+   [
+    "ash blue",
+    "#6d8190"
+   ],
+   [
+    "driftwood grey",
+    "#8f877b"
+   ],
+   [
+    "bone",
+    "#d3c8b1"
+   ]
+  ],
+  "kit": "a matched pair of flat wooden blades edged with rows of white shark teeth",
+  "variant": "twin shark-tooth blades",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A war-canoe fighter from a long island war",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds each of her wrists, with a short slack length between them, and a hinged dark iron collar closes round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "twin shark-tooth-edged wooden blades",
+  "keepsake": "a carved whalebone hook on a cord",
+  "work": "Gladiator: guards her weaker partner in paired bouts and cuts down each attacker"
+ }
+]

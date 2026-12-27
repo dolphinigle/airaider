@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "European fencing-tutor thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A warm-voiced European fencing tutor who flirts with rivals, guards and spectators and enjoys all their blushes.",
+  "personality": "flirtatious, warm, confident, playful",
+  "expression": "a slow, inviting half-smile, one brow raised, cheeks lightly flushed",
+  "face": "a European face, fair skin, wavy auburn hair tied loosely at the nape with a few strands falling by the cheeks, a neat pointed auburn beard and slim moustache, a long elegant nose, high cheekbones, playful heavy-lidded green eyes",
+  "body": "hunk",
+  "bodyText": "a fencer's trim, athletic muscle, a firm defined chest, tight abs, strong shoulders and hard thighs, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, satin fencing jacket",
+  "clothes": "a faded-plum satin fencing jacket cut short at the waist, hanging fully open over his bare chest and abs, with a stand-up collar, frayed quilted shoulders, dull brass buttons with several missing and tight sleeves pushed up the forearms, tight worn-cream breeches with one mended knee, scuffed plum hide knee boots",
+  "palette": [
+   [
+    "faded plum",
+    "#7a4a6c"
+   ],
+   [
+    "worn cream",
+    "#dccfb2"
+   ],
+   [
+    "dull brass",
+    "#a3874c"
+   ]
+  ],
+  "kit": "a slim rapier with a swept brass hilt and a matching parrying dagger with long crossguards",
+  "variant": "rapier and parrying dagger",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A fencing tutor in great noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, the two joined by a long slack chain, and a thin hammered iron collar round his bare neck, its front plain all the way round.",
+  "jobPiece": "a rapier and a parrying dagger",
+  "keepsake": "a pale pink silk ribbon tied round the left forearm just above the manacle",
+  "lowerGarment": "tight worn-cream breeches",
+  "work": "Gladiator: disarms rivals with his parrying dagger, then offers them a charming bow"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Roman debt-collector thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "Debts and pity mean nothing to this cold Roman collector, who treats captivity as another job.",
+  "personality": "cold, businesslike, patient, merciless",
+  "expression": "a flat, unblinking stare, mouth closed and level",
+  "face": "a Roman face, fair sallow skin, black hair oiled straight back from a high forehead, a short boxed black beard with sharp edges, a strong hooked nose, hollow cheeks, straight heavy brows, flat pale-grey eyes",
+  "body": "bara",
+  "bodyText": "massive, dense muscle, a thick chest, sculpted abs, a wide back, huge upper arms and corded bare forearms, fair sallow skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short double-breasted jacket of slate-blue sailcloth, fitted hard to the chest and waist, two rows of tar-black wooden buttons, frayed sleeves ending at the elbow, a broad square wet-sand-beige sailor's collar lying flat over the shoulders and open at the throat, straight tar-stained trousers, beige cloth wraps round bare feet",
+  "palette": [
+   [
+    "slate blue",
+    "#4f5d6e"
+   ],
+   [
+    "tar black",
+    "#2b2a2b"
+   ],
+   [
+    "wet-sand beige",
+    "#b3a083"
+   ]
+  ],
+  "kit": "a matched pair of heavy curved iron cargo hooks with short wooden cross-grips",
+  "variant": "paired cargo hooks",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A debt collector for harbour moneylenders",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A thick riveted iron collar with two long chains running down the front of his jacket, one to a rough iron cuff on each bare wrist, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "two iron cargo hooks",
+  "keepsake": "",
+  "work": "Gladiator: hooks shields aside, drags opponents down and ends the bout without a word"
+ }
+]

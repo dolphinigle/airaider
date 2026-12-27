@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-2",
+  "name": "Roman war-dart centurion thrall",
+  "archetypeFamily": "born leader",
+  "twist": "Captives naturally gather round this brave Roman centurion, who shares every hardship and keeps their courage up.",
+  "personality": "brave, steady, fair, encouraging",
+  "expression": "a firm, reassuring look, chin level, mouth set and calm",
+  "face": "a handsome Roman face with fair skin, a high-bridged straight nose, a clean-shaven strong jaw and firm, well-shaped lips; clear hazel-gold eyes under straight dark brows; neat, short dark-brown hair brushed forward over the brow",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk build with square shoulders, a firm chest, a narrow waist, defined throwing arms and strong legs, fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "layered-linen and hide cuirass",
+  "clothes": "a thick cuirass of bleached layered linen backed with saddle-tan hide, closed at the left side and fitted firmly to chest and waist, faded-lapis edging worn thin, broad shoulder flaps tied down in front, one cracked at the corner, a short-sleeved white tunic frayed above bare knees, laced tan sandals",
+  "palette": [
+   [
+    "bleached linen",
+    "#d9d2bf"
+   ],
+   [
+    "faded lapis",
+    "#41619a"
+   ],
+   [
+    "saddle tan",
+    "#a4754b"
+   ]
+  ],
+  "kit": "a handful of short iron-tipped war darts with round lead weights and stiff grey feather fins",
+  "variant": "lead-weighted darts",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A centurion who refused a cruel order",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff on each wrist is joined to the other by a long slack chain, and a broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a handful of lead-weighted war darts",
+  "keepsake": "",
+  "work": "Marksman: throws weighted darts in quick volleys at a line of standing posts"
+ }
+]

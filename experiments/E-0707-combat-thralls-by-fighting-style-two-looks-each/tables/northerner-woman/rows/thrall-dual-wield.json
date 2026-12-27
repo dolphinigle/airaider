@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Nordic glacier-guide thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty Nordic glacier guide who loves hard training and laughs off her aching arms.",
+  "personality": "sporty, hardy, cheerful, frank, tireless",
+  "expression": "a broad, breathless grin, bright eyes, flushed cheeks",
+  "face": "a Nordic face, a grown woman's, wind-flushed fair skin with freckles across a short straight nose, broad cheekbones, a firm square chin and a wide, easy mouth; clear sky-blue eyes under thick coppery brows; copper-blond hair in a tousled chin-length crop",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, defined shoulders and arms, a firm flat stomach, strong thighs, fair skin flushed pink at the shoulders and knees",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts",
+  "clothes": "a sleeveless faded-orange wool climbing top with a high round neck, cropped just under the bust and darned in snow cream at one side; bare arms and midriff; short, close rock-grey hide shorts with scuffed seams and a cream cord belt; thick snow-cream wool socks to the knee, battered grey hide ankle boots",
+  "palette": [
+   [
+    "faded orange",
+    "#C77B45"
+   ],
+   [
+    "rock grey",
+    "#6D7072"
+   ],
+   [
+    "snow cream",
+    "#E4DFD2"
+   ]
+  ],
+  "kit": "a matched pair of short climbing ice axes with curved iron picks and cord-wrapped ash handles",
+  "variant": "paired ice axes",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Masochistic",
+  "before": "An ice climber who guided travellers over glaciers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A riveted band of rough dark iron sits round her bare neck above the top's round collar, its front smooth and plain all the way round.",
+  "jobPiece": "paired ice axes",
+  "keepsake": "",
+  "work": "Gladiator: hooks shields aside with one ice axe and strikes with the other"
+ }
+]

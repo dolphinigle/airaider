@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-2",
+  "name": "Elf card-performer thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A warm-voiced elf card performer who flirts with rivals and spectators alike and enjoys every admiring look.",
+  "personality": "flirtatious, warm, confident, openly thirsty",
+  "expression": "a slow, inviting smile, one brow raised, eyes warm and hungry",
+  "face": "a smooth, sensual adult elf face with olive-gold skin, pointed ears, one silver ear ring, high cheekbones, a long straight nose, full lips and a trimmed black goatee; glossy black hair in shoulder-length waves; dark plum eyes under arched brows",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and well cut, with a firm full chest, clear abs, a trim waist and strong, supple forearms, smooth olive-gold skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded magenta satin stage shirt with a wide soft collar, open to the navel over his bare chest and abs, its full billowing sleeves gathered at frayed cuffs and one shoulder seam split; snug high-waisted worn-black trousers with tarnished silver piping down the sides; scuffed black heeled shoes",
+  "palette": [
+   [
+    "faded magenta",
+    "#a8487a"
+   ],
+   [
+    "worn black",
+    "#2d2a2e"
+   ],
+   [
+    "tarnished silver",
+    "#a3a5a8"
+   ]
+  ],
+  "kit": "a fan of steel-edged playing cards with plain magenta backs and small ink pictures",
+  "variant": "steel-edged cards",
+  "disposition": "Charmer",
+  "before": "A card-trick performer at a famous supper theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single rough iron cuff is locked round his left wrist, with no chain on it.",
+  "jobPiece": "steel-edged playing cards",
+  "keepsake": "",
+  "work": "Marksman: slices roses from their stems with thrown cards and offers them to spectators"
+ }
+]

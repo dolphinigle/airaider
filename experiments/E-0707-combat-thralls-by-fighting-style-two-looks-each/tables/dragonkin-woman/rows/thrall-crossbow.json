@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Dragonkin fairground-shooter thrall",
+  "archetypeFamily": "joker",
+  "twist": "Bad days grow shorter around this quick-witted dragonkin showwoman, who jokes with fighters, guards and crowd alike.",
+  "personality": "quick-witted, cheerful, friendly, resilient",
+  "expression": "a wide, crooked grin with one brow raised",
+  "face": "a merry, round-cheeked adult face with fair peach skin, a dimple in each cheek, a short rounded nose and a wide, expressive mouth; strawberry-pink hair in a bouncy curled bob; small, smooth upswept navy horns; laughing blue-violet eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips; fair peach skin, a heavy strawberry-red dragon tail covered in scales with rounded plates",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless knee-length dress sewn from fairground awning cloth in broad upright stripes of faded poppy and awning white, laced snugly down the front in dull-navy cord from a square neck to the hips, two big mismatched navy pockets, a sun-bleached scalloped hem frayed at one side; bare arms and calves, flat navy cloth shoes",
+  "palette": [
+   [
+    "faded poppy",
+    "#b45a48"
+   ],
+   [
+    "awning white",
+    "#d5cbb6"
+   ],
+   [
+    "dull navy",
+    "#3f4a63"
+   ]
+  ],
+  "kit": "a light fairground target crossbow with a chipped, flower-painted wooden stock, and a pouch of short blunt bolts",
+  "variant": "fairground target crossbow",
+  "disposition": "Cheerful survivor",
+  "before": "A showwoman who ran a fairground shooting booth",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each wrist is joined to the other by a long, slack iron chain, and a thin rawhide collar is tied with cord round her throat.",
+  "jobPiece": "her painted target crossbow",
+  "keepsake": "",
+  "wings": "",
+  "work": "Marksman: knocks down rows of painted wooden ducks while joking with the stands"
+ }
+]

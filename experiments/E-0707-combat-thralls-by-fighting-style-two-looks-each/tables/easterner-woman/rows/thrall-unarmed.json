@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Korean kick-fighter thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fearless Korean tanner whose temper burns hot, and who will not bow to any master.",
+  "personality": "fiery, fearless, proud, stubborn",
+  "expression": "a fierce glare, brows drawn down, teeth bared",
+  "face": "a Korean face, an adult woman with tanned skin, broad high cheekbones, a firm angular jaw, a short straight nose and a wide, bold mouth; fiery orange single-lidded eyes under thick slanted brows; wild scarlet hair, shoulder-length and swept back from her forehead",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, tanned skin, firm shoulders, defined arms, a hard flat stomach and powerful thighs and calves",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn halter bodice of thick faded sun-yellow sackcloth, high at the neck and bound snug from bust to waist with crossed rust cloth strips, its lower edge ragged; brown wrap trousers, stained dark by the tannery, tied close at the hips and torn off at the knee; rust cloth shin wraps, bare feet, bare arms and shoulders",
+  "palette": [
+   [
+    "faded sun yellow",
+    "#d6a93c"
+   ],
+   [
+    "rust",
+    "#9b4a2a"
+   ],
+   [
+    "tannery brown",
+    "#4d3628"
+   ]
+  ],
+  "kit": "no weapon, only her feet and knees, with thick rust cloth wraps round both shins",
+  "variant": "flying kicks and knees",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A tannery worker who won village kicking contests",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops tightly round each shoulder and through each armpit to an iron ring between her shoulder blades, with a thick iron cuff on each wrist and an iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "thick cloth shin wraps for kicking",
+  "keepsake": "",
+  "work": "Gladiator: knocks down one challenger after another with flying kicks"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Japanese bathhouse-wrestler thrall",
+  "archetypeFamily": "lusty",
+  "twist": "Flushed and merry, this Japanese bathhouse attendant flirts with everyone and warmly admires a good opponent.",
+  "personality": "flirtatious, merry, warm, confident",
+  "expression": "deeply flushed, a warm inviting smile, eyes half-lidded",
+  "face": "a Japanese face, an adult woman with light tan skin and a deep flush across her cheeks, a rounded jaw, a soft small nose and full, glossy parted lips; heavy-lidded hazel eyes with thick lashes; wavy wine-red hair pinned up loosely with falling strands",
+  "body": "voluptuous",
+  "bodyText": "lush and strong, light tan skin, a very full bust, a soft waist, wide hips, thick strong thighs and firm wrestler's arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrap bikini under a short open bathhouse jacket, eastern dress",
+  "clothes": "a faded peach-red cotton wrap bikini, its firm lined top knotted in front and its high-waisted bottom tied at both hips, the cloth washed pale along the seams; a short steam-white bathhouse jacket worn open, with faded aqua collar bands and frayed wide sleeves; worn wooden sandals; cleavage, midriff and legs bare",
+  "palette": [
+   [
+    "faded peach red",
+    "#d9705f"
+   ],
+   [
+    "steam white",
+    "#ece8e2"
+   ],
+   [
+    "faded aqua",
+    "#7fb0ae"
+   ]
+  ],
+  "kit": "bare open hands, no weapon, with a faded aqua cloth band wrapped round each palm",
+  "variant": "shoulder locks, hip throws",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Charmer",
+  "before": "A bathhouse attendant who wrestled on feast days",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "aqua cloth palm wraps for wrestling",
+  "keepsake": "",
+  "work": "Gladiator: throws wrestlers over her hip and praises them as they rise"
+ }
+]

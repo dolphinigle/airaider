@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "European hop-grower thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "Hard work comes naturally to this European hop grower, who trains early and helps sweep up afterwards.",
+  "personality": "diligent, honest, helpful, modest",
+  "expression": "an eager, attentive look with a small determined smile",
+  "face": "a European face, fair skin lightly freckled over the nose, a broad smooth forehead, rounded cheekbones, a short straight nose, a firm chin, earnest hazel eyes under soft full brows, honey-brown hair in two short thick braids behind the ears",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist and round hips, firm working forearms, fair skin freckled on the shoulders",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless hop-green sackcloth jerkin with a short notched collar, closed down the front and tied snug round the ribs and waist with rows of brown twine, over a raw linen shirt with frayed sleeves rolled above the elbows; close earth-brown knee breeches with one green patch, bare calves and flat cloth shoes",
+  "palette": [
+   [
+    "dull hop green",
+    "#7f8a55"
+   ],
+   [
+    "raw linen",
+    "#d3c6a4"
+   ],
+   [
+    "earth brown",
+    "#6a503a"
+   ]
+  ],
+  "kit": "a matched pair of short pruning billhooks with broad hooked iron blades and ash handles",
+  "variant": "paired billhooks",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "A hop grower on a small family farm",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "pair of billhooks",
+  "keepsake": "",
+  "work": "Gladiator: hooks a rival's shield aside with one billhook and strikes with the other"
+ }
+]

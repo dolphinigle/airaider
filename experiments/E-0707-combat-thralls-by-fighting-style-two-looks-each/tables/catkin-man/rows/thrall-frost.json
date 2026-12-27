@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-1",
+  "name": "Catkin glacier-sentinel thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A cold stare is the only warning this silent catkin sentinel gives before the ice rises.",
+  "personality": "silent, cold, watchful, unyielding",
+  "expression": "a hard, unblinking stare, mouth firmly closed",
+  "face": "striking adult black panther face, blue-black fur with a soft sheen, a frost-grey muzzle and chin, a black nose, small rounded ears, piercing pale-blue eyes under a low brow; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, towering shoulders, huge chest and sculpted abs, blue-black fur, a long slash scar of white fur across the chest, a long black tail",
+  "mark": "body scar: a long slash across the chest, regrown in white fur",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, fur collar",
+  "clothes": "a thick matted-white pelt lying over both shoulders like a wide collar, open at the throat and clumped at the edges, over a bare furry chest and abs; heavy faded-navy wool trousers, straight-legged and darned at one knee, a broad worn-hide belt, cracked worn-hide boots",
+  "palette": [
+   [
+    "matted white",
+    "#c9ccca"
+   ],
+   [
+    "faded navy",
+    "#38465f"
+   ],
+   [
+    "worn hide",
+    "#7b6350"
+   ]
+  ],
+  "kit": "jagged plates of pale blue ice growing over his forearms and upper arms like armour",
+  "variant": "ice arm armour",
+  "disposition": "Menacing",
+  "before": "A sentinel who wintered alone in a glacier fort",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "He wears a thick, rough dark iron collar and a heavy iron cuff on each wrist, and a short chain from each cuff holds both wrists up close to the collar.",
+  "jobPiece": "jagged ice armour on his arms",
+  "keepsake": "",
+  "work": "Mage: freezes unstable potions solid in silence before they can burst"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Catkin lake-duke thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "Courteous even in captivity, a catkin duke compliments his opponents and keeps his word to them.",
+  "personality": "courteous, honourable, composed, gracious",
+  "expression": "a small, gracious smile, eyes calm and attentive",
+  "face": "elegant adult snow leopard face, white fur with soft lilac-grey rosettes on the brow and cheeks, a pure white muzzle, a grey-pink nose, small rounded ears, clear lavender eyes; long smooth silver hair growing from his crown fur, tied low at the nape",
+  "body": "slender",
+  "bodyText": "slender furry build, tall and fine-boned, narrow waist, light muscle, white fur with lilac-grey rosettes, white furry chest, a long, thick spotted tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long court coat",
+  "clothes": "a long powder-rose court coat to mid-calf, worn threadbare at the elbows, buttoned shut from chest to waist with one button missing, with wide turned-back silver-grey cuffs and a flared skirt; a softly folded old-ivory neckcloth, straight silver-grey trousers, scuffed old-ivory buckled shoes",
+  "palette": [
+   [
+    "powder rose",
+    "#bb8f98"
+   ],
+   [
+    "silver grey",
+    "#a4a8b0"
+   ],
+   [
+    "old ivory",
+    "#ddd3bd"
+   ]
+  ],
+  "kit": "three mirror-bright panes of clear ice floating in the air, their edges rimmed with frost",
+  "variant": "floating ice panes",
+  "disposition": "Captured noble",
+  "before": "A duke who ruled a mountain lake city",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "floating panes of mirror-bright ice",
+  "keepsake": "a tarnished silver ribbon tying back his hair",
+  "work": "Mage: shapes flawless ice lenses for the scrying table with patient, elegant care"
+ }
+]

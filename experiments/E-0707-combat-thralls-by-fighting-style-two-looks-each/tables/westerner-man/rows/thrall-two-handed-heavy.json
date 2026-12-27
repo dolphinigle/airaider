@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-1",
+  "name": "European headsman thrall",
+  "archetypeFamily": "penitent",
+  "twist": "Sorrowful and gentle, this European headsman accepts his captivity as fair payment for one terrible mistake.",
+  "personality": "remorseful, gentle, quiet, accepting",
+  "expression": "lowered sad eyes, mouth soft and closed",
+  "face": "a European face, fair, ruddy skin, dark chestnut hair cropped short, a full dark chestnut beard cut square, heavy brows drawn up in the middle, a broad straight nose, full cheeks, sad grey eyes with tired lids",
+  "body": "bear",
+  "bodyText": "a huge, heavy build, thick soft-edged muscle over a big solid belly, massive round shoulders and arms, fair skin ruddy at the forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull-black sleeveless headsman's tunic of coarse sackcloth, falling straight over the belly to the knee, with a high closed neckband and a frayed hem, tied shut down the left side with dark maroon cloth strips, heavy arms bare, sackcloth-grey hose with a black patch on each knee, maroon rag-wrapped feet",
+  "palette": [
+   [
+    "dull black",
+    "#35322f"
+   ],
+   [
+    "sackcloth grey",
+    "#9a9184"
+   ],
+   [
+    "dried-blood maroon",
+    "#6b2f30"
+   ]
+  ],
+  "kit": "a broad headsman's axe with a huge crescent blade and a long, dark two-handed wooden haft",
+  "variant": "headsman's axe",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A headsman who executed an innocent man",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a long slack chain, and a broad flat rawhide collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a broad headsman's axe",
+  "keepsake": "",
+  "work": "Gladiator: ends each bout with one great swing, stopped short of the neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Roman house-wrecker thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A glowering Roman house wrecker who growls at everyone and gently looks after hurt and frightened fighters.",
+  "personality": "gruff, intimidating, caring, protective",
+  "expression": "a dark glower, jaw clenched, brows low",
+  "face": "a Roman face, fair skin, black hair shaved close at the sides under a short flat top, heavy black stubble, a strong high-bridged nose, thick low brows, dark hazel eyes, a wide old burn scar over the left cheek and jaw",
+  "body": "bara",
+  "bodyText": "tall and hugely muscled, a massive bare chest, sculpted abs, thick arms and powerful thighs, fair skin with a light film of plaster dust",
+  "mark": "face scar: a wide old burn over the left cheek and jaw",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with work breeches and one shoulder guard",
+  "clothes": "one thick scuffed-brown hide shoulder guard of three stacked plates on the right shoulder, held by a short strap under the arm, chest and abs bare, tight dusty brick-red work breeches worn pale at the knees, a plain brown hide belt with nothing hanging from it, plaster-white cloth shin wraps, cracked brown hide boots",
+  "palette": [
+   [
+    "brick red",
+    "#9a4a38"
+   ],
+   [
+    "plaster white",
+    "#d8d0c0"
+   ],
+   [
+    "scuffed hide brown",
+    "#6e4e34"
+   ]
+  ],
+  "kit": "a giant iron sledgehammer with a square block head, chipped edges and a long thick wooden haft",
+  "variant": "square-headed sledgehammer",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A house wrecker who cleared condemned buildings",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of broad rough hide straps crosses his bare chest and meets at a dark iron ring between the pecs, with a thick riveted iron collar round his neck and a thick rough iron cuff on each wrist.",
+  "jobPiece": "a square-headed iron sledgehammer",
+  "keepsake": "",
+  "lowerGarment": "tight dusty brick-red work breeches",
+  "work": "Gladiator: smashes shields and wooden barricades apart before a roaring crowd"
+ }
+]

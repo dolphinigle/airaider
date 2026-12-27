@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Island bat-shadow mage thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy Island cave dweller who hides from the crowd behind the soft wings of her shadow bats.",
+  "personality": "shy, quiet, gentle, watchful",
+  "expression": "a bashful sideways glance with a faint blush",
+  "face": "a Polynesian islander face with tanned skin, a slim oval shape, high cheekbones, a softly broad nose and full lips; long straight black hair to the waist, a heavy fringe falling over one eye; deep violet eyes under long lashes",
+  "body": "slender",
+  "bodyText": "a tall-necked, willowy grown figure, long legs, a narrow waist, light climber's muscle, smooth tanned skin on the hands and calves",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "an oversized black-violet sailcloth dress falling loose to mid-calf, an attached shoulder cape with a deep folded collar in sea-mist grey, wide sleeves hanging past the fingertips, a dull moss cord tied loosely at the waist, one large moss patch on the skirt, a ragged hem, bare feet",
+  "palette": [
+   [
+    "faded black-violet",
+    "#453f52"
+   ],
+   [
+    "sea-mist grey",
+    "#a3aaa9"
+   ],
+   [
+    "dull moss",
+    "#6c7556"
+   ]
+  ],
+  "kit": "a small flock of fruit bats made of soft black shadow, their wide wings edged in violet",
+  "variant": "shadow bats",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Shy",
+  "before": "A gatherer of swallow nests in sea caves",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thin rough hide collar sits close around her neck, tied at the front with a short plain cord.",
+  "jobPiece": "a flock of shadow bats",
+  "keepsake": "",
+  "work": "Mage: sends her shadow bats to fetch scrolls from the highest tower shelves"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Desert lamp-snuffer attendant thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A gentle, blank Desert palace attendant who brings down the dark whenever her master asks for it.",
+  "personality": "obedient, placid, gentle, empty",
+  "expression": "a small, still smile under empty, unfocused eyes",
+  "face": "a Desert face with fair, warm-toned skin, a long straight nose, softly arched brows, smooth high cheekbones and a calm full mouth; pale sand-blonde hair parted in the centre and sleeked into a low ponytail; empty light blue eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and smooth calves, fair warm-toned skin on the hands and legs",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "a palace attendant's dress",
+  "clothes": "a faded aubergine wool attendant's dress cut close from shoulder to knee, long narrow sleeves, a flat worn-white collar and matching turned-back cuffs, a single row of dull brass buttons down the front with one missing, elbows rubbed thin, plain aubergine cloth slippers",
+  "palette": [
+   [
+    "faded aubergine",
+    "#57405e"
+   ],
+   [
+    "worn white",
+    "#d9d4cb"
+   ],
+   [
+    "dull brass",
+    "#a88d50"
+   ]
+  ],
+  "kit": "a long brass candle snuffer with a bell-shaped cap that pours out smooth black darkness",
+  "variant": "candle snuffer",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Brainwashed",
+  "before": "A palace attendant who put out the lamps nightly",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long brass candle snuffer",
+  "keepsake": "",
+  "work": "Mage: smothers runaway spell flames under calm darkness as soon as she is told"
+ }
+]

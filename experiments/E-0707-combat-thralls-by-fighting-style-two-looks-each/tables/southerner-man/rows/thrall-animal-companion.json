@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Mediterranean mastiff guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Silent and unshakeable, a Mediterranean estate guard trusts his great grey mastiff more than any man.",
+  "personality": "silent, steadfast, watchful, tough, loyal",
+  "expression": "a steady, stern gaze, jaw set",
+  "face": "a Mediterranean face, olive skin, black hair buzzed short, heavy dark stubble over a wide square jaw, deep-set steel-blue eyes under thick low brows, a strong Roman nose, a firm straight mouth, a deep cleft in the chin",
+  "body": "bara",
+  "bodyText": "towering sculpted bara build, olive skin, vast bare chest with a big old bite scar across its right side, hard-cut abs, thick neck and arms",
+  "mark": "body scar: a big old bite scar across the right side of his chest",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "single padded sleeve, bare chest",
+  "clothes": "one thick padded russet hide dog-handler's sleeve covering his left arm from shoulder to wrist, scored by old teeth, held by a stone-beige strap under the opposite arm, chest and belly bare, snug iron-grey wool breeches patched at one knee, a plain hide belt with nothing hanging from it, scuffed russet boots",
+  "palette": [
+   [
+    "iron grey",
+    "#5f6469"
+   ],
+   [
+    "hide russet",
+    "#8f5636"
+   ],
+   [
+    "stone beige",
+    "#c2b59b"
+   ]
+  ],
+  "kit": "a huge grown grey war mastiff with a black muzzle, in a broad russet hide collar",
+  "variant": "grey war mastiff",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "An estate guard who bred fighting mastiffs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick dark iron chain wound three times round his torso just below the chest, pinning both upper arms tight to his sides, and a rough iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "grey war mastiff",
+  "keepsake": "",
+  "lowerGarment": "snug iron-grey wool breeches",
+  "work": "Priest: carries the heaviest offering bowls to the altar, his mastiff beside him"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Desert caracal acrobat thrall",
+  "archetypeFamily": "showman",
+  "twist": "Every bout is a grand performance for this dazzling Desert street acrobat and his leaping caracal.",
+  "personality": "flamboyant, confident, playful, daring, charming",
+  "expression": "a dazzling grin, one brow raised",
+  "face": "a Desert face, golden-tanned skin, long golden-brown curls threaded with small glass beads, flashing green eyes lined with dark kohl, lively arched brows, a fine high-bridged nose, clean-shaven cheeks, a wide bright smile, a gold hoop in one ear",
+  "body": "hunk",
+  "bodyText": "supple, athletic hunk build, golden-tanned skin, firm chest, ridged stomach, rounded shoulders, springy muscular thighs and calves",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "keyhole chest opening",
+  "clothes": "a faded-violet sleeveless silk top ending at the waist, fastened at the throat above a wide keyhole opening that bares his chest, its rim sewn with tarnished gold coins, several missing, snug sunset-orange acrobat's trousers worn pale at the knees, a flat violet waistband with nothing hanging from it, soft orange slippers",
+  "palette": [
+   [
+    "faded violet",
+    "#7d5a9b"
+   ],
+   [
+    "tarnished coin gold",
+    "#c2a04e"
+   ],
+   [
+    "sunset orange",
+    "#d9793d"
+   ]
+  ],
+  "kit": "a sleek grown red-gold caracal with tall black-tufted ears and a thin violet cloth collar",
+  "variant": "leaping caracal",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A street acrobat who performed in desert bazaars",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "red-gold caracal",
+  "keepsake": "",
+  "lowerGarment": "snug sunset-orange acrobat's trousers",
+  "work": "Priest: dances the festival blessing before the altar with his caracal"
+ }
+]

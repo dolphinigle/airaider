@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Orc ox-ploughman thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, patient orc ploughman who follows orders willingly and comforts frightened captives with a gentle voice.",
+  "personality": "patient, gentle, obedient, comforting",
+  "expression": "a soft, reassuring smile with kind eyes",
+  "face": "pale sage skin with sun-browned cheeks, a broad handsome adult face with a strong wide nose and thick soft brows, low rounded tusks, wavy wheat-blond hair to the chin parted in the centre, a broad full blond beard, long pointed ears, gentle grey-blue eyes",
+  "body": "bara",
+  "bodyText": "gigantic bara build, very broad back and shoulders, massive chest, sculpted abs, huge bare arms, pale sage skin browned by sun on the forearms",
+  "mark": "",
+  "heightCm": 200,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless shin-length gown sewn from two heavy dull-blue ox blankets, joined at the shoulders and sides with thick straw-coloured stitches, a wide neck showing the collarbones, huge arms bare, a broad ploughed-earth-brown band along the frayed hem, one brown patch at the hip, brown cloth foot wraps",
+  "palette": [
+   [
+    "dull blue",
+    "#5a7086"
+   ],
+   [
+    "straw",
+    "#c9b27c"
+   ],
+   [
+    "ploughed-earth brown",
+    "#5a4030"
+   ]
+  ],
+  "kit": "a great curved wooden ox yoke with worn iron rings, swung in both hands",
+  "variant": "wooden ox yoke",
+  "disposition": "Docile",
+  "before": "A ploughman who worked heavy valley fields with oxen",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "great wooden ox yoke",
+  "keepsake": "",
+  "work": "Gladiator: sweeps whole rows of fighters off their feet with an ox yoke"
+ }
+]

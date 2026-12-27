@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-1",
+  "name": "Catkin tanner thrall",
+  "archetypeFamily": "berserker",
+  "twist": "Soft-voiced outside the arena, this catkin tanner turns savage once the crowd begins to roar.",
+  "personality": "violent, soft-voiced, brooding, fearless",
+  "expression": "a low, simmering snarl with burning eyes",
+  "face": "a fierce, handsome adult black tiger face, sooty black fur with burnt-orange stripes, a dark smoky muzzle, a black nose, rounded ears, blazing yellow eyes, long white fangs, the upper left one broken short; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "powerful, athletic hunk furry build, hard chest, defined abs and corded forearms, sooty black fur with burnt-orange stripes, a smoky-grey furry chest, a long striped tail",
+  "mark": "fang or ear: the upper left fang broken short",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "low-slung bark-brown hide trousers, shredded at the hems and split up both calves to the knee, streaked with faded-rust tanning stains across the thighs, held at the hips by a knotted bone-coloured cord, his furry chest, abs, arms and paws all bare",
+  "palette": [
+   [
+    "bark brown",
+    "#5c4534"
+   ],
+   [
+    "faded rust",
+    "#9a5636"
+   ],
+   [
+    "bone",
+    "#cdbf9f"
+   ]
+  ],
+  "kit": "no weapon, his own long fangs and thick, hooked, tearing claws",
+  "variant": "fangs and claws",
+  "disposition": "Violent",
+  "before": "A tanner from a crowded river city",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rough rope is wound several times round his bare chest and back, the muscle swelling between the coils, with a dark iron fetter on each ankle joined by a short heavy chain.",
+  "jobPiece": "his own fangs and claws",
+  "keepsake": "",
+  "work": "Gladiator: tears through shields with his claws until the crowd falls silent"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-2",
+  "name": "Catkin herb-climber thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "Simple, sunny and eager to please, this big catkin climber obeys happily and beams when praised.",
+  "personality": "sunny, simple, obedient, eager to please",
+  "expression": "a wide, beaming smile with bright eyes",
+  "face": "a handsome, open adult snow leopard face, pale silver fur with charcoal rosettes on the brow and cheeks, a clean white muzzle and chin, a pink nose, small rounded ears, bright sky-blue eyes; short plush fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "huge bara furry build, massive chest and shoulders, sculpted abs, powerful climber's thighs, pale silver fur with charcoal rosettes, a white furry chest, a very thick, long tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged shrug of undyed fleece, two long shaggy sleeves joined by a narrow band across the shoulders, one elbow torn through, his furry chest and abs bare; snug spruce-green wool knee breeches with a straw-coloured patch on one thigh, a flat straw-coloured waistband with nothing hanging from it, bare paws",
+  "palette": [
+   [
+    "spruce green",
+    "#4c6b58"
+   ],
+   [
+    "undyed fleece",
+    "#d9d0ba"
+   ],
+   [
+    "straw",
+    "#c2a763"
+   ]
+  ],
+  "kit": "no weapon, his own strong legs and curved foot claws for great raking leaps",
+  "variant": "raking foot claws",
+  "disposition": "Docile",
+  "before": "A herb gatherer on steep mountain ledges",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single soft rope cord is knotted loosely round his right ankle.",
+  "jobPiece": "his own foot claws",
+  "keepsake": "",
+  "work": "Gladiator: leaps over his rivals' heads and looks up for praise",
+  "lowerGarment": "snug spruce-green wool knee breeches with a straw-coloured patch on one thigh"
+ }
+]

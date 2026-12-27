@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-1",
+  "name": "Korean night-watch thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful Korean watch keeper who speaks in whispers and feels safest beside a trusted friend.",
+  "personality": "shy, quiet, watchful, loyal",
+  "expression": "a shy sideways look with a faint blush and closed lips",
+  "face": "a Korean adult woman's face with pale skin, a long slim oval shape, smooth high cheekbones, a small straight nose and soft pink lips; long dark-blonde hair falling over one eye, tied loosely at the end; soft blue single-lidded eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, pale skin on her throat, collarbones and slim hands",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized heather-blue wool blanket wrapped as a knee-length coat, its deep folded collar standing round the neck and its wide sleeves roughly stitched, belted at the waist with a twisted oat cloth strip, one large oat patch at the frayed hem; thick soft-grey leggings and oat cloth foot wraps; only the face, throat and hands show",
+  "palette": [
+   [
+    "heather blue",
+    "#7f8fb5"
+   ],
+   [
+    "oat",
+    "#d3c5a6"
+   ],
+   [
+    "soft grey",
+    "#8d8f94"
+   ]
+  ],
+  "kit": "a long-stocked crossbow of pale ash wood with an iron foot stirrup and a small cloth bolt bag",
+  "variant": "stirrup crossbow",
+  "work": "Marksman: snuffs a row of distant candles with quiet, single crossbow bolts",
+  "heritage": "korean",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "A night watch keeper on a quiet hill tower",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long-stocked crossbow with a foot stirrup",
+  "keepsake": "a knitted oat-coloured wrist warmer on her left wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Japanese pasture-guard thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "Her scowl empties a room, yet this Japanese pasture guard is gentle with horses and frightened captives.",
+  "personality": "gruff, intimidating, protective, kind",
+  "expression": "a dark, level scowl with a hard stare",
+  "face": "a Japanese adult woman's face with tanned skin, a strong angular jaw, broad cheekbones, a high-bridged nose and full, unsmiling lips; a thick black mane of hair to mid-back, streaked white at the front; piercing pale-gold eyes under heavy straight brows",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure with a full bust, a clear waist and round hips, tanned skin on her firm bare arms, back, sides and calves",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "stable hand's bib breeches cut from a thick horse blanket in broad horse-brown and faded-cream stripes, the wide, firm bib curving low across the bust to show cleavage, held by rope-tan straps crossed over a bare back, the sides open to the hip, the loose legs frayed just below the knee; flat straw sandals",
+  "palette": [
+   [
+    "horse brown",
+    "#5b3e2e"
+   ],
+   [
+    "faded cream",
+    "#dccdb0"
+   ],
+   [
+    "rope tan",
+    "#a98a5c"
+   ]
+  ],
+  "kit": "a heavy crossbow with two iron bows set one behind the other on a thick dark stock",
+  "variant": "double-bowed crossbow",
+  "work": "Marksman: splits two swinging targets at once with her double-bowed crossbow",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A pasture guard who shot wolves at night",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One rough iron chain runs taut over her left shoulder and under her right arm, crossing her chest and back, with a thick dark iron cuff on each wrist and a riveted iron collar, its front smooth and plain.",
+  "jobPiece": "a heavy double-bowed crossbow",
+  "keepsake": ""
+ }
+]

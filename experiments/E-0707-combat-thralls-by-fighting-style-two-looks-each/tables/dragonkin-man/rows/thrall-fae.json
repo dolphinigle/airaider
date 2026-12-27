@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Dragonkin book-clerk thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "Shy with people but at home among fairies, a round dragonkin book clerk knows all the old tales.",
+  "personality": "shy, bookish, gentle, imaginative",
+  "expression": "a bashful small smile, eyes glancing aside, faint blush",
+  "face": "a soft, handsome adult dragon face with satin dusty-rose scales, a cream jaw and throat, a short, broad, rounded snout, timid lavender eyes, modest smooth horns swept back, smooth sides to his head, no ears, and shaggy plum hair falling over one eye",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick soft-edged arms, dusty-rose scales, a smooth cream chest and belly, a thick smooth tail with a plum fur tuft",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "billowing shirt and knee breeches",
+  "clothes": "a billowing warm-cream linen shirt with full gathered sleeves and a soft turned-down collar, buttoned to the throat and yellowed at the cuffs, tucked loosely into wide faded-teal knee breeches with a patched seat, grey wool stockings darned at both knees, and scuffed flat brown shoes",
+  "palette": [
+   [
+    "warm cream",
+    "#e4d8bd"
+   ],
+   [
+    "faded teal",
+    "#4f7f80"
+   ],
+   [
+    "stocking grey",
+    "#8f8d8a"
+   ]
+  ],
+  "kit": "a small troop of glowing, finger-tall fairy knights in silver armour, each riding a bright dragonfly",
+  "variant": "dragonfly fairy knights",
+  "disposition": "Shy",
+  "before": "A bookshop clerk who collected old fairy tales",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A soft, narrow hide band is tied round his left wrist with a plain knot.",
+  "jobPiece": "glowing fairy knights on dragonflies",
+  "keepsake": "",
+  "work": "Priest: tells old fairy tales to visitors while his tiny knights act them out"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Dragonkin wild-hunt woodcutter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "Silent among the captives, this dragonkin woodcutter becomes a green storm once his fairy huntsmen answer the horn.",
+  "personality": "silent, savage, brooding, relentless",
+  "expression": "a fixed wild stare, brow low, fangs just bared",
+  "face": "a fierce, handsome adult dragon face with deep forest-green scales, a bark-brown jaw and throat, a long, strong, angular snout, sharp cheek ridges, wild glowing green eyes, tall evenly matched brown antlers, smooth sides to his head, no ears, and no head hair",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled scaled build, broad shoulders, a corded bare left arm, narrow waist, forest-green scales with a bark-brown chest, a tail crested with thorn-like spikes",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close leaf-brown hemp wrap wound aslant round chest and waist, rising over the right shoulder into one long, tight sleeve frayed at the knuckles, the left shoulder and arm bare, a ragged moss-green border across the chest, narrow dark-bark sackcloth trousers torn at the shins, bare clawed feet",
+  "palette": [
+   [
+    "leaf brown",
+    "#7a5b35"
+   ],
+   [
+    "moss green",
+    "#69743f"
+   ],
+   [
+    "dark bark",
+    "#3b322b"
+   ]
+  ],
+  "kit": "a curved dark hunting horn that calls a storm of small green fairy huntsmen on spectral hounds",
+  "variant": "wild-hunt horn",
+  "disposition": "Menacing",
+  "before": "A woodcutter bound by pact to the wild hunt",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, taut against his chest, with an iron cuff on each wrist and a riveted iron collar round his neck.",
+  "jobPiece": "a curved dark hunting horn",
+  "keepsake": "",
+  "work": "Priest: sounds his horn at dusk to call the fairy hunt for offerings"
+ }
+]

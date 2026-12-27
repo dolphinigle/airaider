@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-1",
+  "name": "Dragonkin sword-keeper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Her master's word is enough for this steadfast dragonkin sword-keeper, who stands beside her in perfect calm.",
+  "personality": "steadfast, calm, loyal, disciplined",
+  "expression": "a level, untroubled gaze with softly closed lips",
+  "face": "a serene adult oval face with light tan skin, smooth high cheekbones, a slim straight nose and softly curved lips; calm brown eyes with slit pupils under fine level brows; straight dark green hair with a blunt fringe, in a low tail to the waist; long straight brass-tipped black horns",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, clear waist, round hips and firm swordswoman's arms; light tan skin; a heavy pine-green dragon tail covered in smooth scales",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "lacquered lamellar coat",
+  "clothes": "a knee-length lamellar coat of scuffed pine-green lacquered plates laced in worn cream cord, closed high at the throat and shaped to the waist by a dull brass-buckled belt, with broad layered shoulder plates, chipped at the edges; close cream sleeves under pine-green forearm guards; a torn cream underskirt to the ankle, dark cloth boots",
+  "palette": [
+   [
+    "faded pine lacquer",
+    "#3f5a4a"
+   ],
+   [
+    "worn cream",
+    "#d3c8ac"
+   ],
+   [
+    "dull brass",
+    "#9a7f45"
+   ]
+  ],
+  "kit": "a long, straight two-handed sword with small brass rings along its back edge and a cream-corded grip",
+  "variant": "ring-backed long sword",
+  "disposition": "Blind loyalty",
+  "before": "A sword-keeper of an old mountain order",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long ring-backed two-handed sword",
+  "keepsake": "a small brass sword-tassel ring on a cord round her neck",
+  "work": "Gladiator: waits for her master's signal, then ends the duel with one clean cut"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Dragonkin sword-dancer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "Once adored in a royal theatre, this quiet dragonkin sword dancer now performs her steps without hope.",
+  "personality": "quiet, graceful, obedient, sorrowful",
+  "expression": "a distant, weary look with lowered lashes",
+  "face": "a delicate, beautiful adult face with pale porcelain skin, a slender jaw, hollowed high cheekbones, a fine narrow nose and pale rose lips; tired lilac eyes with slit pupils and long white lashes; very long pearl-white hair, loose and parted in the middle; slim pearl horns sweeping back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and a dancer's light muscle; pale porcelain skin; a long lavender dragon tail covered in scales, heavy at the base, with a white fur tuft",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded lavender stage-sheet wrapped and pinned into a long, high-necked gown, folded closely over the bust and tied at the narrow waist with a faded plum cloth sash; long, loose ash-white sleeves trailing in frayed ends past the hands; a soft pleated skirt falling to a ragged ankle hem, bare feet",
+  "palette": [
+   [
+    "dusty lavender",
+    "#9c92ab"
+   ],
+   [
+    "ash white",
+    "#cfcbc5"
+   ],
+   [
+    "faded plum",
+    "#5f4a60"
+   ]
+  ],
+  "kit": "a long, very slim two-handed dancing sword with a fine bright blade and a plum-wrapped grip",
+  "variant": "two-handed dancing sword",
+  "disposition": "Broken will",
+  "before": "A sword dancer from a fallen royal theatre",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle closes round each wrist, the two joined by a long slack chain, and a thin riveted iron collar sits round her neck over the high cloth, its front smooth and plain all the way round.",
+  "jobPiece": "a long, slim dancing sword",
+  "keepsake": "a faded silver ribbon tied in her hair",
+  "work": "Gladiator: dances her old theatre steps through each duel, turning blades aside"
+ }
+]

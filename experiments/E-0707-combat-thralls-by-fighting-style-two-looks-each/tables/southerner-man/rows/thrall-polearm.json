@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Indian elephant driver thrall",
+  "archetypeFamily": "old hand",
+  "twist": "Dry and seasoned, an Indian elephant driver scolds new fighters hard and praises them quietly later.",
+  "personality": "dry, seasoned, demanding, quietly kind",
+  "expression": "a dry, appraising look with one brow raised",
+  "face": "an Indian face, weathered brown skin, thick silver hair swept back from the brow, a thick silver moustache over a clean-shaven chin, sharp dark eyes with deep sun lines, a strong hooked nose, lean cheeks, a firm square jaw",
+  "body": "mature",
+  "bodyText": "a lean, hard-worked older man's body, brown weathered skin, straight broad shoulders, a firm chest, a flat waist, sinewy strong arms",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-hide cuirass with wide shoulder flaps over cotton sleeves, southern dress",
+  "clothes": "a scuffed elephant-grey boiled-hide cuirass covering chest and belly in broad smooth overlapping panels, buckled shut at both sides with dull-brass buckles, wide ear-shaped hide shoulder flaps cracked at the edges, faded brick-red cotton sleeves to the wrist, straight brick-red cotton trousers patched at one knee, worn hide sandals",
+  "palette": [
+   [
+    "elephant-hide grey",
+    "#77726c"
+   ],
+   [
+    "faded brick",
+    "#a4523f"
+   ],
+   [
+    "dull brass",
+    "#a58a4c"
+   ]
+  ],
+  "kit": "a shoulder-high elephant goad with a dark wooden shaft, a steel spike and one curved side hook",
+  "variant": "long elephant goad",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "An elephant driver in a raja's army",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "long hooked elephant goad",
+  "keepsake": "a small brass elephant bell at his belt",
+  "work": "Gladiator: hooks shields aside and trips younger fighters with his long goad"
+ }
+]

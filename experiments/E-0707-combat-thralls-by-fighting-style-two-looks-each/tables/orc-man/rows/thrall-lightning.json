@@ -9,7 +9,7 @@
   "twist": "A warm, fatherly orc lighthouse keeper who fights with steady lightning and looks after the other thralls.",
   "personality": "warm, steady, protective, patient",
   "expression": "a calm, fatherly half-smile with kind, tired eyes",
-  "face": "a handsome, dignified older orc face with weathered sea-green skin, a long straight nose, high cheekbones, fine wind lines at the eyes and a firm square jaw; medium ivory tusks rising neatly from the beard; silver-grey hair, wavy and swept back to the nape; a full, neatly trimmed silver beard; straight silver brows; pointed ears; warm amber eyes",
+  "face": "handsome, dignified older orc; weathered sea-green skin, long straight nose, high cheekbones, firm square jaw; medium ivory tusks; wavy silver-grey hair swept back to the nape; full, neatly trimmed silver beard; pointed ears; warm amber eyes",
   "body": "mature",
   "bodyText": "tall, solid older man's build with broad square shoulders, a firm full chest, strong forearms and a trim waist, weathered sea-green skin",
   "mark": "",
@@ -17,7 +17,7 @@
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
   "clothingSubtype": "long oilcloth storm coat with a shoulder cape",
-  "clothes": "a long weathered sea-teal oilcloth storm coat falling well below the knee with a short attached shoulder cape, cracked at the folds and patched at one elbow, two rows of dull lamp-brass buttons, worn over a salt-white linen shirt with a frayed open collar that shows his throat, straight dark slate wool trousers with mended knees, salt-stained dark hide sea boots",
+  "clothes": "a long weathered sea-teal oilcloth storm coat falling well below the knee, with a short shoulder cape, a patched elbow and two rows of dull lamp-brass buttons, over a salt-white linen shirt open at the throat; straight dark slate wool trousers with mended knees; salt-stained dark hide sea boots",
   "palette": [
    [
     "weathered sea-teal",
@@ -32,7 +32,7 @@
     "#a08444"
    ]
   ],
-  "kit": "a thick round lighthouse lens of ridged clear glass in a hand-held brass frame with a side handle, steady pale-gold lightning streaming from its centre",
+  "kit": "a thick round lighthouse lens in a hand-held brass frame, steady pale-gold lightning streaming from its centre",
   "variant": "brass-framed lighthouse lens",
   "disposition": "Enduring",
   "before": "A lighthouse keeper on a stormy northern cape",
@@ -43,5 +43,51 @@
   "jobPiece": "brass-framed lighthouse lens",
   "keepsake": "a small brass lighthouse key on a cord round his neck",
   "work": "Mage: focuses gentle lightning through his lens to charge rows of storm crystals"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Orc storm-drover thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A loud, fierce orc cattle drover who roars back at thunder and lets nobody tame him.",
+  "personality": "loud, fierce, untamed, fearless",
+  "expression": "a wild glare with a wide, roaring grin",
+  "face": "a rugged, handsome adult orc face with dark thundercloud-green skin, a heavy brow, a broad flat nose and a massive jaw; thick, wide-set tusks; windblown steel-blue hair to the shoulders and a short rough beard; pointed ears; pale electric-yellow eyes",
+  "body": "bara",
+  "bodyText": "massive, sculpted muscles with a huge chest, hard abs and thick arms, dark thundercloud-green skin, a pale branching lightning burn across chest and left shoulder",
+  "mark": "body scar: a branching lightning burn across chest and left shoulder",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug storm-blue fundoshi of thick twisted cloth, knotted behind with nothing hanging in front, frayed dull-copper stitching along its edges, one loose wolf-grey cloth band slung across his bare chest from the right shoulder to the left hip, his abs, arms, thighs, shins and feet bare",
+  "lowerGarment": "a snug storm-blue fundoshi of thick twisted cloth",
+  "palette": [
+   [
+    "storm blue",
+    "#44566e"
+   ],
+   [
+    "wolf grey",
+    "#8d8b86"
+   ],
+   [
+    "dull copper",
+    "#9a6242"
+   ]
+  ],
+  "kit": "a flat carved wooden bullroarer on a long cord, crackling with pale yellow lightning when it whirls",
+  "variant": "thunder bullroarer",
+  "disposition": "Menacing",
+  "before": "A drover of wild cattle on the storm plains",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled taut beside his bare chest, with a broad iron collar round his neck and a thick iron cuff on each wrist.",
+  "jobPiece": "carved wooden bullroarer on a cord",
+  "keepsake": "",
+  "work": "Mage: calls lightning down into the tower's copper storage jars with his bullroarer"
  }
 ]

@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "European steeplejack thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A bitter European steeplejack who has stopped believing in promises and resents every bell and order.",
+  "personality": "bitter, dry, stubborn, distrustful",
+  "expression": "a sour, tired glare with a tight mouth",
+  "face": "a European face with fair, wind-burnt skin, a strong bony nose, deep lines beside the mouth and a heavy square jaw; lank dark hair with grey temples, tucked behind the ears; a thick drooping dark moustache; low brows; tired blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a deep chest, thick climber's arms and heavy thighs; fair skin, wind-burnt red at the neck and hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted jersey",
+  "clothes": "a faded storm-violet ribbed wool jersey stretched tight over his chest, thick arms and round belly, its low rolled neck and long sleeves darned in verdigris yarn, a broad scuffed brown hide belt under the belly, sturdy slate-grey canvas work trousers with worn-pale knees, heavy cracked grey boots",
+  "palette": [
+   [
+    "storm violet",
+    "#5c5478"
+   ],
+   [
+    "verdigris",
+    "#5f9c8a"
+   ],
+   [
+    "slate grey",
+    "#6b7078"
+   ]
+  ],
+  "kit": "a short green-tarnished copper weathervane rod with an arrow tip, hanging at his belt, crackling with violet-white lightning",
+  "variant": "copper weathervane rod",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A steeplejack who repaired cathedral spires",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One flat, level wooden plank rests on his shoulders like a very wide collar, his neck through its middle hole and a wrist through the hole at each end, both empty fists beside his face, and a chain joins the iron cuffs on his ankles.",
+  "jobPiece": "a copper weathervane rod at the belt",
+  "keepsake": "",
+  "work": "Mage: draws storm lightning down the tower's copper rods, grumbling throughout"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Roman coppersmith's-helper thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "Hopeful and hard-working, a Roman coppersmith's helper practises his sparks until his hands stop shaking.",
+  "personality": "hopeful, diligent, humble, determined",
+  "expression": "an eager, determined look with a small smile",
+  "face": "a Roman face, a grown young man's, with fair, lightly freckled skin, a straight high-bridged nose, a firm clean-shaven jaw and a slightly cleft chin; short spiky dark-auburn hair; straight thick brows; wide amber-hazel eyes",
+  "body": "hunk",
+  "bodyText": "fit hunk build with a firm chest, flat stomach, round strong shoulders and defined arms and calves; fair skin with light freckles at the neck and hands",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close one-piece undersuit of faded-apricot linen, fitted from neck to knee with long narrow sleeves, tied shut down the front with a row of small dark-cocoa cloth bows, a copper-brown patch on one hip, scorched ragged edges at the knees, bare calves, thin dark-cocoa cloth shoes",
+  "palette": [
+   [
+    "faded apricot",
+    "#dba06e"
+   ],
+   [
+    "copper",
+    "#b06a3f"
+   ],
+   [
+    "dark cocoa",
+    "#4b3830"
+   ]
+  ],
+  "kit": "a pair of broad hammered copper armbands worn over the sleeves on the forearms, with small golden sparks jumping between them",
+  "variant": "sparking copper armbands",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "A coppersmith's helper who mended temple roofs",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff closes on each bare ankle, with no chain between them.",
+  "jobPiece": "a pair of sparking copper armbands",
+  "keepsake": "",
+  "work": "Mage: charges rows of copper storm jars, one careful spark at a time"
+ }
+]

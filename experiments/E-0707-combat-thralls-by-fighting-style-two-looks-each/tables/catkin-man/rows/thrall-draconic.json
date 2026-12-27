@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Catkin dragon-tough thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "Loud, reckless and true to his dragon, this catkin street tough laughs in the overseers' faces.",
+  "personality": "loud, reckless, defiant, loyal",
+  "expression": "a mocking, fanged sneer with a hot glare",
+  "face": "a rugged adult orange tiger's face with blazing orange fur and bold black stripes, a white muzzle, hot yellow eyes under angled brows, two pierced ears with small iron rings, a tall black mohawk with red tips growing out of his crown fur",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders and arms, a huge white furry chest, deeply sculpted abs, blazing orange fur with bold black stripes",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open sleeveless jacket",
+  "clothes": "a sleeveless scorched-purple hide jacket with a short stand-up collar, hanging wide open over his bare chest and abs, its ragged armholes and hem singed ember orange; tight cracked black-brown hide breeches worn low on the hips, a plain ember-orange cloth belt with nothing hanging from it, bare calves and bare feet",
+  "palette": [
+   [
+    "scorched purple",
+    "#66406f"
+   ],
+   [
+    "black-brown",
+    "#3a2e2b"
+   ],
+   [
+    "ember orange",
+    "#c8652f"
+   ]
+  ],
+  "kit": "a grown black dragon spirit the size of a panther, with glowing ember cracks between its scales and a burning mane",
+  "variant": "ember dragon spirit",
+  "disposition": "Defiant",
+  "before": "A street tough who freed a caged dragon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of rough hide straps and dark iron rings crosses tight over his bare chest and frames the muscle, with a thick iron cuff on each wrist and a heavy weighted iron collar round his neck.",
+  "jobPiece": "a black-and-ember dragon spirit",
+  "keepsake": "",
+  "work": "Priest: lights the great altar fires with a roar from his dragon",
+  "lowerGarment": "tight cracked black-brown hide breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Catkin lake-hermit thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ageless catkin hermit, kind and unhurried, whose calm soothes even the most frightened captives.",
+  "personality": "kind, unhurried, wise, peaceful",
+  "expression": "a calm, gentle smile with softly lowered eyes",
+  "face": "a noble, ageless adult lion's face with pale fawn fur, a white muzzle, a long straight nose, deep calm teal eyes under relaxed brows, rounded ears standing clear, a very long silver mane swept back and tied behind with a lake-blue cord",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, a firm white furry chest, defined abs and a trim waist, short pale fawn fur, long strong arms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed moss-green blanket mantle resting on both shoulders and falling open to the knees, his bare chest and abs showing between its edges, one lake-blue patch near the hem; a long faded-sand linen wrap skirt folded flat at the waist and reaching the ankles, tied with a lake-blue cord, bare feet",
+  "palette": [
+   [
+    "moss green",
+    "#6c7a4f"
+   ],
+   [
+    "faded sand",
+    "#c9b58b"
+   ],
+   [
+    "lake blue",
+    "#648796"
+   ]
+  ],
+  "kit": "a long, grown moss-green dragon spirit the size of a tiger, with a flowing pale mane and smooth antlers",
+  "variant": "lake dragon spirit",
+  "disposition": "Serene",
+  "before": "A lake hermit befriended by an old dragon",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a moss-green dragon spirit",
+  "keepsake": "",
+  "work": "Priest: blesses bowls of clear water with his dragon's breath for troubled visitors"
+ }
+]

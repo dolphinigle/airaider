@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Dragonkin street-conjurer thrall",
+  "archetypeFamily": "trickster",
+  "twist": "Smiles come easily to this sly dragonkin street conjurer, who watches the keys while others watch her hands.",
+  "personality": "sly, observant, patient, charming",
+  "expression": "a small, knowing smile with a sideways glance",
+  "face": "a narrow, fox-like adult face with light beige skin, sharp cheekbones, a slim pointed nose and thin arched brows; uneven jaw-length hair, plum on one side and pale lime on the other; thin, smooth plum horns curving back close to the skull; sly lime eyes with slit pupils",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, supple muscle; light beige skin, a long plum dragon tail covered in scales, heavy at the base, with short spikes",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close long-sleeved top pieced from large, uneven scraps of dull plum and faded lime cloth, cut slantwise to leave one shoulder bare, wound at the waist with a smoke-black cloth band; snug smoke-black hose with a lime patch on one thigh and a plum patch on the other knee, frayed ankles, soft black cloth shoes",
+  "palette": [
+   [
+    "dull plum",
+    "#6a4a68"
+   ],
+   [
+    "faded lime",
+    "#96a05a"
+   ],
+   [
+    "smoke black",
+    "#37333a"
+   ]
+  ],
+  "kit": "a large plum-painted wooden diabolo with sharpened steel rims, and two short black sticks joined by a strong cord",
+  "variant": "steel-edged diabolo",
+  "disposition": "Schemer",
+  "before": "A street conjurer who passed messages for smugglers",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A hinged iron collar, rough and dark, closes round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "her steel-edged diabolo, sticks and cord",
+  "keepsake": "",
+  "wings": "",
+  "work": "Marksman: slings her spinning diabolo from its cord to cut hanging ropes one by one"
+ }
+]

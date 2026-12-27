@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "European hound-countess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A poised European countess who keeps her manners in captivity and trusts her grey hound above anyone.",
+  "personality": "poised, proud, courteous, guarded",
+  "expression": "a cool, level look with a lifted chin and composed lips",
+  "face": "a European face, adult and refined, with porcelain fair skin, a long slender nose, high cheekbones, a neat pointed chin and finely shaped pale-rose lips; cool blue eyes under thin straight brows; golden-brown hair in smooth coiled braids pinned at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, porcelain fair skin on her neck, collarbones and upper arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "back-laced satin court gown",
+  "clothes": "a faded sapphire satin court gown laced tight down the back and fitted close from bust to ankle, with a firm boned bodice, a square neckline edged in torn old lace and narrow shoulder straps, long fitted old-lace gloves above the elbow, one seam mended, tarnished silver braid at the waist; worn satin slippers",
+  "palette": [
+   [
+    "faded sapphire",
+    "#46618f"
+   ],
+   [
+    "old lace",
+    "#e5dcc8"
+   ],
+   [
+    "tarnished silver",
+    "#a3a6a6"
+   ]
+  ],
+  "kit": "a tall grown grey deerhound with a rough wiry coat, long lean legs and dark watchful eyes",
+  "variant": "grey deerhound",
+  "work": "Priest: receives worshippers at the shrine door and presents their offerings with full ceremony",
+  "heritage": "european",
+  "skin": "fair, porcelain",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A countess who bred hounds at her castle",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim, rough dark iron manacle closes round each gloved wrist, the two joined by a short chain, and a hinged iron collar sits at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a grey deerhound",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "European mountain-shepherd thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, cheerful European shepherd who loves regular meals, good company and her faithful grey wolf.",
+  "personality": "cheerful, kind, steady, contented",
+  "expression": "a broad, easy smile with bright, friendly eyes",
+  "face": "a European face, a grown woman's broad round face with fair, outdoor-rosy skin, full cheeks, a short sturdy nose, a dimpled chin and a wide smiling mouth; soft blue eyes under thick chestnut brows; chestnut hair in two long, heavy braids over her chest",
+  "body": "thick",
+  "bodyText": "tall, heavy-set and soft, with a very full bust, a bare round belly, strong plump arms, broad hips and thick thighs, fair rosy skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded moss homespun halter wrap, doubled thick over the bust and knotted behind the neck and back, her shoulders and round belly bare, a short grey-brown skirt with a matted fleece-cream edge and one moss patch over fitted homespun shorts, a plain cord belt, thighs bare, and frayed fleece wraps round her calves",
+  "palette": [
+   [
+    "faded moss",
+    "#83895f"
+   ],
+   [
+    "fleece cream",
+    "#ddd0b3"
+   ],
+   [
+    "grey brown",
+    "#7b6d5e"
+   ]
+  ],
+  "kit": "a grown grey she-wolf with a thick pale ruff, a dark back and calm amber eyes",
+  "variant": "grey she-wolf",
+  "work": "Priest: blesses the shared bread and hands every worshipper a generous piece",
+  "heritage": "european",
+  "skin": "fair, outdoor-rosy",
+  "dress": "western",
+  "disposition": "Content in slavery",
+  "before": "A shepherd on high mountain pastures",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A wide collar of plaited rawhide cord sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a grey she-wolf",
+  "keepsake": "a carved wooden whistle on a cord"
+ }
+]

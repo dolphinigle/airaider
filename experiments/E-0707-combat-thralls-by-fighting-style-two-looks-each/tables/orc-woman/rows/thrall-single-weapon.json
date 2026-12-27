@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-1",
+  "name": "Orc duel-bookmaker thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A confident, smiling orc bookmaker who reads every fighter's weakness and bargains openly with her captors.",
+  "personality": "confident, shrewd, persuasive, patient",
+  "expression": "a knowing half-smile with one brow slightly raised",
+  "face": "a polished adult orc face with pale olive-green skin, a tapered jaw, high cheekbones, a slim arched nose, full dark-rose lips, two slim neat tusks, pointed ears, narrow teal eyes, and black hair in a smooth upswept twist with one curled forelock",
+  "body": "curvy",
+  "bodyText": "pale olive-green skin, an hourglass figure with a full bust, a narrow waist, round hips and smooth, softly toned arms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset-waisted trousers over a close silk blouse",
+  "clothes": "tight tobacco-brown wool trousers with a tall boned corset waist, laced up the front to just under the bust with petrol-blue cord, over a close ivory silk blouse with a small open collar and long fitted sleeves, one cuff frayed, the knees rubbed pale, scuffed low-heeled tobacco ankle boots",
+  "palette": [
+   [
+    "tobacco",
+    "#7b5a3a"
+   ],
+   [
+    "ivory",
+    "#eee4cf"
+   ],
+   [
+    "petrol blue",
+    "#2f5f6b"
+   ]
+  ],
+  "kit": "a long stiletto dagger with a needle-thin steel blade, a small straight crossguard and a petrol-blue wrapped grip",
+  "variant": "long stiletto dagger",
+  "disposition": "Schemer",
+  "before": "A duelling-ground bookmaker who arranged fixed matches",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff on each wrist, the two joined by a slack iron chain, and a thin hammered iron collar with a short broken chain hanging from its front.",
+  "jobPiece": "a long stiletto dagger",
+  "keepsake": "",
+  "work": "Gladiator: studies her opponent's habits, then slips her dagger past the weak guard"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-2",
+  "name": "Orc frontier-ranger thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "The war never quite left this steady orc ranger, who sleeps lightly and protects her barracks mates.",
+  "personality": "steady, watchful, protective, weary",
+  "expression": "a quiet, guarded look with tired, alert eyes",
+  "face": "a handsome, weathered adult orc face with grey-green skin, a broad square jaw, a strong straight nose, level heavy brows, faint shadows under pale blue eyes, two sturdy blunt tusks, pointed ears, and dark brown hair with one silver streak in a loose low tail",
+  "body": "voluptuous",
+  "bodyText": "grey-green skin, a tall, full figure with a very full bust, wide hips, soft strong thighs and firm, capable shoulders",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "military",
+  "clothingSubtype": "frontier cavalry jacket with a riding skirt",
+  "clothes": "a fitted, waist-length cavalry jacket in faded pine-green wool with wide silver-grey lapels buttoned back, faded orange piping and one missing shoulder strap, closed over a grey shirt, a full pine-green riding skirt to mid-calf patched in orange at one knee, a broad hide belt, scuffed dark riding boots",
+  "palette": [
+   [
+    "pine green",
+    "#3f5a45"
+   ],
+   [
+    "weathered silver",
+    "#a9adaa"
+   ],
+   [
+    "faded orange",
+    "#c77a45"
+   ]
+  ],
+  "kit": "a notched old falchion with a broad single-edged blade, a plain iron crossguard and a worn orange-wrapped grip",
+  "variant": "notched falchion",
+  "disposition": "Enduring",
+  "before": "A frontier ranger whose border outpost was overrun",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, flat, dark iron collar, its front smooth and plain all the way round, without any chain.",
+  "jobPiece": "an old notched falchion",
+  "keepsake": "a tarnished regimental button on a cord",
+  "work": "Gladiator: holds the centre of the arena and turns back each charge with her falchion"
+ }
+]

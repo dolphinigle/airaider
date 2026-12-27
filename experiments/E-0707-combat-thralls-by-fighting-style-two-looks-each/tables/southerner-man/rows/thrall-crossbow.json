@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Island reef-fisherman thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "Tired of hoping, an Island reef fisherman shrugs at victory and defeat and simply shoots straight.",
+  "personality": "weary, cynical, dry, steady, resigned",
+  "expression": "a tired, flat look with one corner of the mouth pulled down",
+  "face": "a Polynesian islander face, weathered tanned skin, shoulder-length dark hair streaked with grey in a low tail, dark stubble, weary sea-green eyes with fine creases, heavy straight brows, a wide strong nose, a heavy square jaw",
+  "body": "bara",
+  "bodyText": "a massive sculpted build, one huge tanned shoulder and thick chest muscle showing, hard abs, heavy rower's arms, broad tanned calves",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an old sail-cream sailcloth with broad faded-blue stripes, draped from his left shoulder as a long loose gown to the shins, the right shoulder bare, one square tar-black patch at the hip, a salt-stiff frayed hem, tied at the waist with tarred black cord, bare feet",
+  "palette": [
+   [
+    "sail cream",
+    "#d8cfb6"
+   ],
+   [
+    "faded stripe blue",
+    "#6b8aa5"
+   ],
+   [
+    "tar black",
+    "#35302d"
+   ]
+  ],
+  "kit": "a heavy driftwood-stocked fishing crossbow with a wooden bow and a bundle of long barbed bolts",
+  "variant": "wooden fishing crossbow",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A reef fisherman who lost his boat to debt",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy riveted dark iron collar, with one chain running down from it to a rough iron cuff on his left wrist and a second chain running down to a matching cuff on his right wrist.",
+  "jobPiece": "wooden fishing crossbow",
+  "keepsake": "",
+  "work": "Marksman: spears swinging wooden fish with barbed bolts, one after another, without cheering"
+ }
+]

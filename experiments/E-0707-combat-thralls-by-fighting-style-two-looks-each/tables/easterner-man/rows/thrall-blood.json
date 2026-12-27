@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Korean cloth-dyer thrall",
+  "archetypeFamily": "daddy",
+  "twist": "Warm and patient as a good father, a Korean cloth dyer steadies frightened captives with kind words.",
+  "personality": "warm, patient, steady, protective",
+  "expression": "a soft, reassuring smile with tired, kind eyes",
+  "face": "a Korean face with light tan skin, wide cheekbones, a straight, slightly broad nose, faint laugh lines and kind brown eyes under thick soft brows; wavy rose-brown hair loose to the shoulders and a short, full beard",
+  "body": "hunk",
+  "bodyText": "solid hunk build, light tan skin, broad firm chest, defined abs, strong bare arms and capable hands stained faintly pink at the fingertips",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rough natural-hemp dyer's shirt streaked with safflower pink, its neck torn open to the waist over the bare chest and abs, the sleeves ripped away at the shoulders, a twisted pink cloth belt, loose hemp trousers stained deep madder at the knees and rolled to mid-calf, bare feet",
+  "palette": [
+   [
+    "safflower pink",
+    "#c27a7d"
+   ],
+   [
+    "natural hemp",
+    "#c4b48f"
+   ],
+   [
+    "deep madder",
+    "#7d3238"
+   ]
+  ],
+  "kit": "blood magic: long, sheer veils of crimson light flowing like wet silk from his open palms",
+  "variant": "crimson light veils",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A dyer who coloured cloth with safflower",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds each wrist with a short slack length between them, and a riveted dark iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "veils of crimson light",
+  "keepsake": "",
+  "work": "Mage: steeps plain cloth in crimson light to make protective mage robes"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Chinese cattle-drover thrall",
+  "archetypeFamily": "berserker",
+  "twist": "Gentle with cattle and quiet at rest, a Chinese drover becomes terrifying once the red rage comes.",
+  "personality": "quiet, brooding, fierce, gentle with animals",
+  "expression": "a low, burning stare with bared teeth",
+  "face": "a Chinese face with light tan, wind-roughened skin, a heavy jaw, high flat cheekbones, a broad straight nose and narrow crimson eyes under thick, lowered brows; a wild ash-brown mane of hair falling to the waist, clean-shaven",
+  "body": "bara",
+  "bodyText": "huge bara build, light tan skin, a massive chest crossed by a long healed horn gash running down over the ribs, sculpted abs, thick arms",
+  "mark": "body scar: a long healed horn gash across his chest and ribs",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug ankle-length dun drover's trousers, ragged at the hem and split up the outer calves, with one dried-red patch on the thigh, a flat plaited wool belt with nothing hanging from it, dirty-wool cloth strips wrapped round the feet and ankles, the chest, belly, back and arms bare",
+  "palette": [
+   [
+    "dun",
+    "#a08760"
+   ],
+   [
+    "dried red",
+    "#7c3630"
+   ],
+   [
+    "dirty wool",
+    "#b9b09d"
+   ]
+  ],
+  "kit": "blood magic: huge curved claws of glowing crimson light floating around both his hands",
+  "variant": "crimson light claws",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A cattle drover on the northern plains",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rough iron bracers cover both his forearms, joined by a heavy chain that hangs taut across his bare stomach, and a broad riveted iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "claws of crimson light",
+  "keepsake": "",
+  "work": "Mage: crushes raw magic crystals into fine powder with his crimson claws",
+  "lowerGarment": "snug ankle-length dun drover's trousers, ragged at the hem and split up the outer calves"
+ }
+]

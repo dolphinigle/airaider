@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Korean belt-wrestler thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A warm, confident Korean horse trader who wrestles with skill and compliments every opponent he meets.",
+  "personality": "flirtatious, warm, confident, good-humoured",
+  "expression": "a broad, inviting grin with an openly admiring look",
+  "face": "a Korean face with light tan skin, a wide strong jaw, a broad straight nose, high full cheekbones and a neat caramel moustache over full lips; warm honey-coloured eyes under thick relaxed brows; wavy caramel hair gathered in a topknot, the sides shaved short",
+  "body": "bara",
+  "bodyText": "sculpted abs, a huge round chest, a thick neck, powerful arms and massive wrestler's thighs, light tan skin bare on the chest, stomach, back and left arm",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trousers with one padded training sleeve, bare chest",
+  "clothes": "snug ankle-length faded-coral cotton wrestling trousers, rubbed pale along the thighs and darned at one knee, with a flat honey-brown waistband with nothing hanging from it; one thick quilted worn-white training sleeve padding his right arm from shoulder to wrist, held by a broad strap across his bare chest; bare feet",
+  "lowerGarment": "snug ankle-length faded-coral cotton wrestling trousers",
+  "palette": [
+   [
+    "faded coral",
+    "#c9705f"
+   ],
+   [
+    "worn white",
+    "#ddd6c8"
+   ],
+   [
+    "honey brown",
+    "#96693c"
+   ]
+  ],
+  "kit": "bare, open hands for belt-wrestling holds and throws, no weapon",
+  "variant": "belt wrestling",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Charmer",
+  "before": "A horse trader who wrestled at harvest fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough dark iron rests on his collarbones, its front smooth and plain all the way round.",
+  "jobPiece": "bare wrestler's hands",
+  "keepsake": "",
+  "work": "Gladiator: lifts his opponent by the belt, lays him on the sand and praises his strength"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Chinese boxing-master thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued Chinese boxing master, bitter about his chains, yet careful to teach weaker fighters to survive.",
+  "personality": "bitter, sharp-tongued, disciplined, secretly caring",
+  "expression": "a scornful sideways look with one corner of the mouth pulled down",
+  "face": "a Chinese face with light skin, a lean hard shape, sharp cheekbones, a narrow high-bridged nose and a short pointed black beard; scornful dark brown eyes under steep black brows, a faint crease between them; black hair slicked straight back, white at both temples",
+  "body": "hunk",
+  "bodyText": "a hard, compact muscular build with a deep chest, a tight waist, corded forearms and strong legs, light skin on the neck and hands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted boxing jacket",
+  "clothes": "a faded brown-black cotton boxing jacket cut close over his chest and waist, closed down the front with dull-mustard knotted buttons, one of them missing; a low bone-white neckband, tight sleeves worn thin at the elbows; close brown-black trousers bound at the ankles with bone-white cloth, flat black shoes with frayed edges",
+  "palette": [
+   [
+    "brown black",
+    "#3d322c"
+   ],
+   [
+    "dull mustard",
+    "#a58a3e"
+   ],
+   [
+    "bone",
+    "#d2c7ae"
+   ]
+  ],
+  "kit": "bare fists, with three heavy plain iron training rings round each forearm",
+  "variant": "iron-ring boxing",
+  "heritage": "chinese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Resentful",
+  "before": "A boxing-school master who scorned rich pupils",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick hinged iron collar locks round his neck, and from its front ring two rough dark chains run down across his chest, one to the iron cuff on each wrist.",
+  "jobPiece": "iron forearm rings",
+  "keepsake": "",
+  "work": "Gladiator: strikes with short, fast punches while telling his opponent what he did wrong"
+ }
+]

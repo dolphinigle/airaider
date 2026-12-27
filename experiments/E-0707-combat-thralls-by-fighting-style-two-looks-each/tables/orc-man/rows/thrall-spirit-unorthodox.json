@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-1",
+  "name": "Orc river-oracle thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise, unhurried orc oracle who listens to the ancestors and calms anyone who sits beside him.",
+  "personality": "wise, unhurried, calm, enduring",
+  "expression": "a serene, listening look with a faint smile",
+  "face": "a narrow, dignified, handsome older orc face with faded moss-green skin, fine wrinkles, hollow cheeks and a long, slightly curved nose; slender ivory tusks; very long, straight snow-white hair and a long, thin white beard; peaceful pale-gold eyes under wispy white brows",
+  "body": "mature",
+  "bodyText": "lean, wiry older build, flat firm chest, lightly cut stomach and sinewy arms, faded moss-green skin with fine wrinkles",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed river-clay red wool blanket worn as a shawl over both shoulders and hanging open down a lean bare chest and stomach, a faded ink-blue woven stripe along its edge, a long undyed linen skirt-wrap folded at the waist and falling to the ankles, its hem water-stained, bare feet",
+  "palette": [
+   [
+    "river-clay red",
+    "#A0604A"
+   ],
+   [
+    "undyed linen",
+    "#CFC2A3"
+   ],
+   [
+    "ink blue",
+    "#3C4A66"
+   ]
+  ],
+  "kit": "a round clay ancestor urn with small, pale, calm ghost wisps rising from its mouth like smoke",
+  "variant": "clay ancestor urn",
+  "disposition": "Enduring",
+  "before": "An oracle whom river villages asked for guidance",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round clay ancestor urn",
+  "keepsake": "a polished river stone in a net of ink-blue thread, hung at his neck",
+  "work": "Priest: pours river water before the altar and tells worshippers what the ancestors answer"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Orc castle-caretaker thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A gloomy orc castle caretaker who expects the worst and keeps going with a tired shrug.",
+  "personality": "gloomy, dry, resigned, dependable",
+  "expression": "a tired, sidelong look with heavy eyelids and a flat mouth",
+  "face": "a heavy, ruggedly handsome adult orc face with drab stone-green skin, a deep-lined brow, a large bent nose and a wide stubborn jaw; uneven, dull yellowed tusks; limp mouse-brown hair to the shoulders and a thick, drooping moustache; weary pale-lilac eyes",
+  "body": "musclegut",
+  "bodyText": "thick, broad-backed build with heavy arms, a massive chest and a big round belly, drab stone-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "mismatched half-plate over padding",
+  "clothes": "mismatched dull-steel plates, an old breastplate and broad belly plates buckled shut over the chest and big round belly, one large round shoulder guard spotted with rust on the left, faded forest-green quilted padding showing at the sleeves and hips, loose faded-green trousers patched at one knee, heavy rust-brown hide boots",
+  "palette": [
+   [
+    "dull steel",
+    "#8B9197"
+   ],
+   [
+    "faded forest",
+    "#4D6250"
+   ],
+   [
+    "rust",
+    "#9C5A34"
+   ]
+  ],
+  "kit": "a pair of empty, haunted steel gauntlets floating in the air, wreathed in faint pale ghost light",
+  "variant": "haunted steel gauntlets",
+  "disposition": "Resigned",
+  "before": "A caretaker of the armour hall in an old castle",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles close round both thick wrists, joined by a chain hanging in a low loop, and a rough hide collar tied with cord sits round his neck.",
+  "jobPiece": "a pair of floating haunted gauntlets",
+  "keepsake": "a small rusted castle key on a cord at his belt",
+  "work": "Priest: lights the high altar candles with a sigh, his floating gauntlets holding the tapers"
+ }
+]

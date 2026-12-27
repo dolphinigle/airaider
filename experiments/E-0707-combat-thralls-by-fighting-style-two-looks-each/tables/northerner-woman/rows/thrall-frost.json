@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Nordic harbour-icebreaker thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned, dry-humoured Nordic harbour icebreaker who raises walls of ice and steadies every newcomer.",
+  "personality": "seasoned, dry-humoured, steady, patient",
+  "expression": "a calm look with one corner of her mouth raised",
+  "face": "a mature, handsome Nordic face with wind-tanned fair skin, fine laugh lines at the eyes, broad high cheekbones, a strong straight nose and a wide mouth; calm pale grey-blue eyes; white-blond hair in a long straight tail tied high",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms; wind-tanned fair skin on her shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a strapless one-piece dress of stiff harbour-blue sailcloth, its top edge folded into a band and laced down the back with tar-brown cord, the skirt torn off at the upper thigh, a faded buoy-red diamond patch at one hip, tarred rope wound round the waist, tar-brown canvas foot wraps; shoulders, arms and legs bare",
+  "palette": [
+   [
+    "harbour blue",
+    "#9fb7c2"
+   ],
+   [
+    "tar brown",
+    "#4a3b33"
+   ],
+   [
+    "faded buoy red",
+    "#a34f3d"
+   ]
+  ],
+  "kit": "broad, thick slabs of blue-white harbour ice raised as walls by her magic, no staff or weapon",
+  "variant": "harbour ice walls",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Unruffled",
+  "before": "An icebreaker who kept a northern harbour open",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "raised slabs of harbour ice",
+  "keepsake": "",
+  "work": "Mage: freezes water into clear, even blocks for the tower's cold store"
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-2",
+  "name": "Slavic mercenary-rider thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cool-headed Slavic mercenary rider who wastes no effort and treats each bout as plain work.",
+  "personality": "cold, practical, efficient, unsentimental",
+  "expression": "a flat, measuring stare, closed lips, one brow slightly raised",
+  "face": "a Slavic face, a grown woman's, cool fair skin, a narrow oval with high sharp cheekbones, a fine straight nose and thin, well-cut lips; steel-grey, slightly tilted eyes under straight dark brows; black-brown hair in a sleek blunt bob ending at the jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy, long rider's legs, a narrow waist, light firm muscle, cool fair skin on her neck and slim hands",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "padded gambeson",
+  "clothes": "a knee-length quilted steppe gambeson in faded black, cut narrow and fastened shut from its high collar to the hip with cloth toggles, sewn in close rows of dull ochre stitching, one elbow patched in dust grey, the hem frayed; narrow dust-grey trousers and tall, cracked black hide riding boots",
+  "palette": [
+   [
+    "faded black",
+    "#35343A"
+   ],
+   [
+    "dull ochre",
+    "#B08A3E"
+   ],
+   [
+    "dust grey",
+    "#96908A"
+   ]
+  ],
+  "kit": "a one-handed horseman's pick with a long, slightly curved steel beak and a slim dark wooden haft",
+  "variant": "long-beaked horseman's pick",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cold",
+  "before": "A mercenary rider who sold her service by season",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff is locked over each narrow quilted sleeve at the wrist, the two joined by a short iron chain, and a rawhide cord collar is tied round her high quilted collar.",
+  "jobPiece": "horseman's pick",
+  "keepsake": "",
+  "work": "Gladiator: pierces heavy armour with one exact blow and ends the bout early"
+ }
+]

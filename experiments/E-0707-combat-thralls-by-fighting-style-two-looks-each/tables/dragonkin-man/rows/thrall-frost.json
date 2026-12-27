@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Dragonkin ice-sculptor thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "Honest pride shines in this burly dragonkin ice sculptor, who gives each piece of work his full care.",
+  "personality": "honest, careful, proud, hard-working",
+  "expression": "a focused look with a small, satisfied smile",
+  "face": "a rugged, handsome adult dragon face with white scales edged in pale blue, a blue-grey throat, a long, heavy, square-ended snout, a strong jaw with a short beard of icicle-like spines and clear blue eyes; thick frosted horns raked back; smooth sides to his head, no ears; no head hair",
+  "body": "bear",
+  "bodyText": "stocky bear build with a barrel chest, a solid round belly and thick forearms; white scales edged in pale blue, a heavy tail with blunt ice-blue plates along the top",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "lowerGarment": "snug felt-grey wool trousers",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight buttoned felt work jacket, ice sculptor's",
+  "clothes": "a waist-length faded-cobalt felt jacket, double-breasted with big wooden buttons and stretched tight over his chest and round belly, a short stand collar and turned-back cuffs in worn fox-orange wool, grey darns at both elbows, snug felt-grey wool trousers, a flat belt with nothing hanging from it, scuffed grey felt boots",
+  "palette": [
+   [
+    "faded cobalt",
+    "#4a6aa0"
+   ],
+   [
+    "felt grey",
+    "#8c9198"
+   ],
+   [
+    "worn fox orange",
+    "#b87443"
+   ]
+  ],
+  "kit": "a broad steel chisel rimmed in glowing frost, and a curved blade carved from clear blue ice",
+  "variant": "frost chisel",
+  "disposition": "Earnest worker",
+  "before": "An ice sculptor who carved winter palaces",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord with a small blank wooden tag is tied round his thick right wrist, just below the turned-back cuff.",
+  "jobPiece": "a frost-rimmed chisel",
+  "keepsake": "a small carved crystal fish on a cord round his neck",
+  "work": "Mage: carves enchanted ice into clear lenses and vessels for the other mages"
+ }
+]

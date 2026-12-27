@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Orc sun-court nobleman thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain orc nobleman of the sun court who considers the whole arena his admiring audience.",
+  "personality": "vain, proud, graceful, fearless",
+  "expression": "a lifted chin with a smug, dazzling smile",
+  "face": "a strikingly handsome adult orc face with polished emerald skin, high cheekbones, a straight nose and a smooth, clean-shaven strong jaw; slim gold-tipped tusks; long flowing crimson hair, half pinned up; brilliant blue eyes; pointed ears, both pierced with small gold rings",
+  "body": "bara",
+  "bodyText": "huge, sculpted muscles with a deep broad chest, hard abs, a narrow waist and powerful thighs, polished emerald skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced one-piece court suit",
+  "clothes": "a threadbare faded-marigold brocade court suit in one piece, laced close down both sides from its high collar to the ankles and tight over chest, abs and thighs, long narrow sleeves, frayed peacock-blue feather embroidery across the shoulders, tarnished-gold cord lacing, one split elbow seam, scuffed peacock-blue cloth slippers",
+  "palette": [
+   [
+    "faded marigold",
+    "#d29a3a"
+   ],
+   [
+    "peacock blue",
+    "#2f6c86"
+   ],
+   [
+    "tarnished gold",
+    "#9c7f3c"
+   ]
+  ],
+  "kit": "a wide hand fan with slim gilt ribs, its peacock-tail feathers made of golden flame",
+  "variant": "peacock flame fan",
+  "disposition": "Captured noble",
+  "before": "A nobleman at a splendid southern sun court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A flat, dark iron band sits round his neck over the suit's high collar, its front smooth and plain all the way round.",
+  "jobPiece": "fan of golden flame",
+  "keepsake": "a gilded hair comb with an empty setting, holding up his hair",
+  "work": "Mage: lights the tower's tall braziers with graceful sweeps of his flame fan"
+ }
+]

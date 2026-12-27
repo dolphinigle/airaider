@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Japanese crane-marsh warden thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "Little troubles this relaxed Japanese marsh warden, who teases the guards and calms the frightened.",
+  "personality": "relaxed, teasing, warm, capable",
+  "expression": "an amused half-smile with relaxed, knowing eyes",
+  "face": "a Japanese face, fair skin, a smooth long adult face with soft cheeks, a slim straight nose and full lips, amused copper-brown eyes with long lashes under gently arched brows, dark green hair in a loose low ponytail over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "fair skin, a very full bust, wide hips, soft strong thighs, smooth rounded shoulders, a tall easy build",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered hunting kimono",
+  "clothes": "a faded marsh-teal hunting kimono worn off the right shoulder, with a deep crossed neckline over a firm reed-beige underwrap that shows cleavage, one long sleeve mended at the elbow, a broad crane-red sash, a short frayed hem at mid-thigh over tall grey stockings, and muddied straw sandals",
+  "palette": [
+   [
+    "marsh teal",
+    "#3f8583"
+   ],
+   [
+    "reed beige",
+    "#cdbb93"
+   ],
+   [
+    "crane red",
+    "#b8372f"
+   ]
+  ],
+  "kit": "a tall grown red-crowned crane with white plumage, black wing edges and a long sharp bill",
+  "variant": "red-crowned crane",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "A marsh warden on a lord's crane reserve",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears a rough rope belt tied low over her sash, with one small plain wooden tag hanging at the hip.",
+  "jobPiece": "a grown red-crowned crane",
+  "keepsake": "a white crane feather tucked into her hair tie",
+  "work": "Priest: pours cleansing water over visitors' hands and calmly listens to their worries"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Japanese circus tiger-tamer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling Japanese circus tamer who bows to the stands while her great tiger circles the sand.",
+  "personality": "dazzling, confident, theatrical, generous",
+  "expression": "a brilliant stage smile with sparkling eyes",
+  "face": "a Japanese face, light tan skin, a heart-shaped adult face with defined cheekbones, a small straight nose and glossy coral lips, sparkling emerald eyes with thick dark lashes, bright golden-blonde hair in big rolling curls to the shoulders",
+  "body": "curvy",
+  "bodyText": "light tan skin, an hourglass figure, a full bust, a clear waist, round hips, a toned bare midriff, shapely dancer's legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "satin bikini under an open ringmistress jacket",
+  "clothes": "a faded tangerine satin bikini, its firm lined top edged with frayed gold braid and its low bottoms trimmed with a short gold fringe, under a cropped velvet-black ringmistress jacket worn open, with long sleeves, tarnished gold cuffs and one missing button, scuffed black ankle boots; midriff and legs bare",
+  "palette": [
+   [
+    "faded tangerine",
+    "#e8863c"
+   ],
+   [
+    "velvet black",
+    "#28222a"
+   ],
+   [
+    "frayed gold",
+    "#cfa94f"
+   ]
+  ],
+  "kit": "a great grown orange tiger with bold black stripes, a white chest and a braided gold cord collar",
+  "variant": "striped tiger",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A big-cat tamer in a royal circus",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a grown striped tiger",
+  "keepsake": "",
+  "work": "Priest: leads the festival offering dance with her tiger walking calmly beside her"
+ }
+]

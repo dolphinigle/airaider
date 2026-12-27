@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-1",
+  "name": "Orc sculptor's-model thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple orc sculptor's model who loves to be useful and beams at any compliment.",
+  "personality": "sunny, simple, obliging, trusting",
+  "expression": "a wide, beaming smile with bright eyes",
+  "face": "a classically handsome adult orc face with glowing grass-green skin, a straight statue-like nose, high smooth cheeks and a clean-shaven dimpled chin; small gleaming white tusks; thick curly golden hair over the brow; golden brows; pointed ears; happy sky-blue eyes",
+  "body": "bara",
+  "bodyText": "huge statuesque build with a massive smooth chest, deeply sculpted abs, broad shoulders and heavy thighs, glowing grass-green skin dusted with dry clay",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested sculptor's model in linen trunks",
+  "clothes": "snug clay-smeared white linen trunks ending at the upper thigh, a wide faded-gilt cloth waistband with nothing hanging from it, one worn gilt armband round his left upper arm, scuffed terracotta-brown hide sandals laced up to the calf, his chest, abs, arms and thighs bare",
+  "lowerGarment": "snug clay-smeared white linen trunks",
+  "palette": [
+   [
+    "clay-smeared white",
+    "#e2d9ca"
+   ],
+   [
+    "terracotta",
+    "#bc6e4c"
+   ],
+   [
+    "faded gilt",
+    "#b7974f"
+   ]
+  ],
+  "kit": "a pair of giant floating hands of living terracotta clay, smooth and wet, with thick strong fingers",
+  "variant": "living clay hands",
+  "disposition": "Docile",
+  "before": "A model who posed for a famous sculptor",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "giant floating clay hands",
+  "keepsake": "",
+  "work": "Mage: shapes sturdy clay helpers that carry heavy crates for the mages"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-2",
+  "name": "Orc art-forger thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-witted orc art forger who charms his keepers while he quietly studies the gates.",
+  "personality": "clever, charming, watchful, cunning",
+  "expression": "a sly half-smile with a sidelong look",
+  "face": "a slim, roguish adult orc face with bright turquoise-green skin, a pointed jaw, a fine straight nose and one raised brow; neat sharp tusks, the left one gleaming gold; layered burgundy hair falling over one eye; a thin chin beard; clever green-gold eyes",
+  "body": "hunk",
+  "bodyText": "trim, well-muscled build with a firm chest, flat defined abs, square shoulders and strong forearms, bright turquoise-green skin",
+  "mark": "fang or ear: one gleaming gold tusk",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "painter's tight waistcoat and rolled shirt",
+  "clothes": "a faded cobalt waistcoat splashed with pink and mustard paint, buttoned tight over his chest and narrow waist, one button missing, a close mustard shirt straining at the shoulders with frayed sleeves rolled above the elbow, narrow dark trousers with paint-stained knees, worn low black shoes",
+  "palette": [
+   [
+    "faded cobalt",
+    "#3f5fa0"
+   ],
+   [
+    "mustard",
+    "#c39a35"
+   ],
+   [
+    "paint pink",
+    "#cc7a92"
+   ]
+  ],
+  "kit": "a long enchanted paintbrush with floating splashes of living pink, blue and yellow paint",
+  "variant": "living-paint brush",
+  "disposition": "Schemer",
+  "before": "A painter who forged old masters for merchants",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each bare wrist is joined to the other by a long light chain, and a flat iron collar sits round his neck above the shirt, its front smooth and plain all the way round.",
+  "jobPiece": "enchanted paintbrush with living paint",
+  "keepsake": "",
+  "work": "Mage: paints birds that leave the canvas and carry messages"
+ }
+]

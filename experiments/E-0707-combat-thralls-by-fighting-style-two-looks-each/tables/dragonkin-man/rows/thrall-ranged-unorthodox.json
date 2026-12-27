@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-1",
+  "name": "Dragonkin mill-inventor thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "Captivity hardly troubles a brilliant dragonkin inventor, as long as he has gears, grease and work to do.",
+  "personality": "brilliant, curious, busy, good-natured",
+  "expression": "a wide-eyed, absorbed look with a small pleased smile",
+  "face": "a friendly adult dragon head with jade-green scales, a lemon throat and lower jaw, a short, broad, rounded snout, full strong cheeks, short tidy dark dragon horns angled back to brass-capped tips, smooth sides to his head, no ears, curious round amber eyes; no head hair",
+  "body": "musclegut",
+  "bodyText": "stout, powerful scaled build, big muscles with a big round belly, thick forearms, jade-green scales, a lemon chest and belly, a thick jade tail with a spade tip",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose one-piece work suit of faded-plum sackcloth, buttoned from throat to waist with mismatched brass buttons, roomy over his chest and round belly, sleeves rolled above the elbows, a square oil-brown patch pocket on each thigh, one side scorched, baggy legs tied at the ankles with cord, bare clawed feet",
+  "palette": [
+   [
+    "faded plum",
+    "#7b5a74"
+   ],
+   [
+    "oil brown",
+    "#57452f"
+   ],
+   [
+    "brass",
+    "#b8934a"
+   ]
+  ],
+  "kit": "a wooden disc launcher with a brass hand crank and a stack of thin iron discs",
+  "variant": "hand-cranked disc launcher",
+  "disposition": "Earnest worker",
+  "before": "An inventor who built pumps and water mills",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "hand-cranked disc launcher",
+  "keepsake": "a small brass gear on a cord round his neck",
+  "work": "Marksman: cranks out whirring discs that knock down a whole row of targets"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Dragonkin antelope-hunter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Patient as the desert, this quiet dragonkin hunter bears heat, hunger and chains without a word of complaint.",
+  "personality": "patient, quiet, enduring, calm",
+  "expression": "a calm, steady gaze with a relaxed closed mouth",
+  "face": "a noble adult dragon head with burnt-orange scales, a sand-pale throat and lower jaw, a long, lean, straight snout, high cheekbones, long slim dark-brown dragon horns raked back, smooth sides to his head, no ears, calm dark brown eyes; no head hair",
+  "body": "hunk",
+  "bodyText": "tall, muscular scaled build with a runner's strong legs, burnt-orange scales, a sand-pale chest and belly, three pale claw scars across the chest, a long orange tail with a horn tip",
+  "mark": "body scar: three pale claw scars across the chest",
+  "heightCm": 188,
+  "bulge": "large",
+  "lowerGarment": "fitted faded-indigo cotton trousers",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a woven-reed shoulder collar and trousers",
+  "clothes": "a wide, round shoulder collar of woven dry reed, broken and unravelling along its outer edge, edged with salt-white cord and lying above his bare scaled chest and abs, fitted faded-indigo cotton trousers bleached by salt at the thighs and frayed at the ankles, a flat salt-white cloth waistband, worn reed sandals",
+  "palette": [
+   [
+    "dry reed",
+    "#c4a86a"
+   ],
+   [
+    "faded indigo",
+    "#46527a"
+   ],
+   [
+    "salt white",
+    "#ddd8cc"
+   ]
+  ],
+  "kit": "a carved wooden spear-thrower and a bundle of long, slender darts with white feathers",
+  "variant": "spear-thrower and darts",
+  "disposition": "Enduring",
+  "before": "An antelope hunter from the salt desert",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle is locked on each wrist, the two joined by a dark chain that pulls taut across his bare abs.",
+  "jobPiece": "spear-thrower and darts",
+  "keepsake": "",
+  "work": "Marksman: hurls long darts across the full field into a running straw antelope"
+ }
+]

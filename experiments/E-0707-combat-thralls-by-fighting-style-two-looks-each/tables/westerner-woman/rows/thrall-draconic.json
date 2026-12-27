@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "European cave-guide thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful European cave guide who lets her sapphire dragon do most of the talking.",
+  "personality": "shy, gentle, observant, loyal",
+  "expression": "a shy sideways glance with a soft blush and closed lips",
+  "face": "a European face, a grown woman's soft oval with fair, easily blushing skin, a slim rounded nose, gentle cheekbones and small full lips; one shy green eye showing; dark brown hair half tied back, long bangs falling over the other eye",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair skin on her throat, hands and bare calves",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick dusk-blue blanket poncho hanging loose to the knee, its wide soft neck folded over in deep rolls, one clay-brown patch at the front and a frayed hem, over close clay-brown wool sleeves and a pale-stone sackcloth underskirt ending just below the poncho; flat cloth shoes, calves bare",
+  "palette": [
+   [
+    "dusk blue",
+    "#5a6c94"
+   ],
+   [
+    "clay brown",
+    "#8a6a54"
+   ],
+   [
+    "pale stone",
+    "#cbc4b6"
+   ]
+  ],
+  "kit": "a grown sapphire dragon spirit the size of a tiger, with smooth swept-back horns and softly glowing blue scales",
+  "variant": "sapphire dragon spirit",
+  "work": "Priest: warms the cold altar stones with her dragon's gentle blue breath",
+  "heritage": "european",
+  "skin": "fair, easily blushing",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A cave guide who found a sleeping dragon spirit",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A soft, rough hide cuff tied with cord sits round each wrist over the wool sleeve, the two cuffs separate and not joined.",
+  "jobPiece": "a sapphire dragon spirit",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "European gem-merchant thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing European gem merchant who gently teases new captives, her sleepy jade dragon always beside her.",
+  "personality": "warm, teasing, composed, worldly",
+  "expression": "a slow, knowing smile with warm, half-lowered eyes",
+  "face": "a European face, mature and lovely, with soft rosy fair skin, full smooth cheeks, a straight nose with a rounded tip and a wide, generous mouth; warm hazel eyes under long curved brows; glossy black hair in full waves, pinned back on one side",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, rosy fair skin at her cleavage and along her legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "brocade coat-dress with a cleavage window",
+  "clothes": "a faded amber brocade coat-dress fitted close through the waist, with a standing ivory collar, an oval window over the cleavage edged in dusky-plum braid, long narrow sleeves worn thin at the elbows, and a narrow ankle-length skirt split in front to mid-thigh, its hem frayed; scuffed plum heeled shoes",
+  "palette": [
+   [
+    "faded amber",
+    "#c08a45"
+   ],
+   [
+    "ivory",
+    "#ece3cd"
+   ],
+   [
+    "dusky plum",
+    "#775069"
+   ]
+  ],
+  "kit": "a grown jade-green dragon spirit the size of a tiger, with polished scales, a cream belly and drowsy golden eyes",
+  "variant": "jade dragon spirit",
+  "work": "Priest: polishes the offering gems and sets them round the altar in shining rings",
+  "heritage": "european",
+  "skin": "fair, soft rosy",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A gem merchant who ran a fine jewellery shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a jade dragon spirit",
+  "keepsake": ""
+ }
+]

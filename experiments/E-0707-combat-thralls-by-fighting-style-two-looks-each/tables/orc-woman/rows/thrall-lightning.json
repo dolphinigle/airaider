@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Orc mine-surveyor thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An exacting orc mine surveyor who corrects every mistake sharply and never softens her words.",
+  "personality": "exacting, cold, precise, blunt, proud",
+  "expression": "a level, critical stare with firmly closed lips",
+  "face": "a severe, beautiful adult orc face with cool blue-green skin, a square chin, hollow cheeks, a high-bridged nose, thin straight dark brows, two short, neat white tusks and pointed ears; pale lilac eyes; ice-blue hair in a sleek, slanted bob, longer on one side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and long firm legs, upright shoulders, cool blue-green skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wool leotard with opaque stockings and a shoulder cape",
+  "clothes": "a worn graphite wool leotard, skin-close from its high neck to the hips, with long tight sleeves and pale-lemon piping down the seams, a stiff graphite shoulder cape ending above the upper arms and closed by three steel buttons, thick opaque ice-blue stockings darned at one knee, scuffed graphite ankle boots",
+  "palette": [
+   [
+    "graphite",
+    "#3e434b"
+   ],
+   [
+    "pale lemon",
+    "#efe08a"
+   ],
+   [
+    "ice blue",
+    "#b9dbe8"
+   ]
+  ],
+  "kit": "three fist-sized balls of pale-yellow lightning hovering in an exact, even row, thin sparks linking them",
+  "variant": "hovering ball lightning",
+  "disposition": "Cold",
+  "before": "A mine surveyor who mapped the copper hills",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted iron collar sits over her high wool neckline, a chain running from its front to the iron cuff on each wrist, and a rough iron band is clamped round each sleeved upper arm, below the cape.",
+  "jobPiece": "three hovering balls of lightning",
+  "keepsake": "",
+  "work": "Mage: charges rows of copper spell rods with exactly equal sparks"
+ }
+]

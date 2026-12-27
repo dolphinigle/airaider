@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-1",
+  "name": "Dragonkin border-knight thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "Grave and steady, a dragonkin border knight still keeps watch over his fellow captives at night.",
+  "personality": "grave, steady, watchful, protective",
+  "expression": "a tired, level stare with a firmly closed mouth",
+  "face": "a stern, handsome adult dragon face with matt black scales and a steel-grey jaw and throat, a long, lean, straight snout, one pale amber eye, the left scarred shut by one deep cut; long straight horns raked back; smooth sides, no ears; no head hair",
+  "body": "hunk",
+  "bodyText": "a tall, hard hunk build, broad shoulders, a scaled chest and firm abs in steel grey, matt black back and limbs, a long black blade-tipped tail",
+  "mark": "eye: left eye scarred shut by one deep cut",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "battered blackened half-plate",
+  "clothes": "a battered half-plate of soot-black steel, its closed breastplate covering chest and belly, one rounded shoulder plate deeply dented, over a padded arming jacket with frayed faded pine-green sleeves, close dark grey wool trousers, dented dull-steel greaves and scuffed black hide boots",
+  "palette": [
+   [
+    "soot black",
+    "#2e2d2f"
+   ],
+   [
+    "faded pine green",
+    "#4d6353"
+   ],
+   [
+    "dull steel",
+    "#8b9094"
+   ]
+  ],
+  "kit": "a long two-handed war knife with a gently curved single-edged blade and a green cord-wrapped grip",
+  "variant": "two-handed war knife",
+  "disposition": "Enduring",
+  "before": "A border knight whose fort fell in winter",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle is locked on each wrist with a forearm's length of chain joining the two, and a flat riveted iron collar is closed round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "long curved two-handed war knife",
+  "keepsake": "",
+  "work": "Gladiator: outlasts younger challengers with patient parries and one clean final cut"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Dragonkin blade-dancer thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "Raised in a moon temple, this calm dragonkin blade dancer obeys each order with the same gentle smile.",
+  "personality": "calm, obedient, graceful, gentle",
+  "expression": "a soft, unchanging smile with still, distant eyes",
+  "face": "a beautiful, fine-boned adult dragon face with satin white scales and a pearl-grey jaw and throat, a slim, narrow, softly tapered snout, smooth brows, still lilac eyes; slim pale horns swept close to the skull; smooth sides, no ears; no head hair",
+  "body": "lean",
+  "bodyText": "a lean dancer's build, long limbs, a narrow waist and light, clean muscle, satin white scales with a pearl-grey belly, folded white wings, a long slim white tail with a silky pale-grey tuft",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow ankle-length halter gown of thin bone-white linen, gathered at the neck by a dull-plum cloth band, close over chest and waist, its back cut low for his wings, both sides slit to mid-thigh over close ash-grey trousers, the hem frayed and mended in grey thread, bare clawed feet",
+  "palette": [
+   [
+    "bone white",
+    "#ddd6c6"
+   ],
+   [
+    "dull plum",
+    "#6f5068"
+   ],
+   [
+    "ash grey",
+    "#9a9794"
+   ]
+  ],
+  "kit": "a long, slender glaive with a pale steel blade shaped like a feather and a plum-wrapped shaft",
+  "variant": "feather-bladed glaive",
+  "disposition": "Perfectly trained",
+  "before": "A ceremonial blade dancer raised in a moon temple",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A soft pale cord is tied in a small flat knot round his left wrist.",
+  "jobPiece": "feather-bladed long glaive",
+  "keepsake": "",
+  "work": "Gladiator: performs flowing glaive duels exactly as his master orders them"
+ }
+]

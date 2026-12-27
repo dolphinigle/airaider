@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-2",
+  "name": "Orc desert-outlaw thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "An insolent orc desert outlaw who laughs at his guards and will not kneel to them.",
+  "personality": "insolent, fearless, proud, mocking",
+  "expression": "a mocking sneer with a hard, angry glare",
+  "face": "sun-baked olive-brown skin, a rugged, handsome adult face with hard cheekbones, a strong blunt nose and heavy brows, a long pale slash scar from brow to jaw, thick sharp tusks, rough swept-back bleached sandy hair, a short goatee, mocking gold eyes",
+  "body": "bara",
+  "bodyText": "a towering, powerful build with a massive chest, hard sculpted abs, bulging shoulders, thick bare thighs and sun-baked olive-brown skin",
+  "mark": "face scar: a long pale slash from brow to jaw",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow ochre-brown hide breechclout laced open at both hips with dust-beige cord, its ragged edges tucked close with nothing hanging, one long quilted dull-red cloth throwing sleeve on the right arm from the shoulder to above the wrist, his chest, abs, left arm, legs and feet bare and dusty",
+  "palette": [
+   [
+    "ochre brown",
+    "#9A6A35"
+   ],
+   [
+    "dull red",
+    "#8E3E34"
+   ],
+   [
+    "dust beige",
+    "#C9B48E"
+   ]
+  ],
+  "kit": "three heavy curved hardwood throwing sticks with smooth sharpened edges and dull-red cord grips",
+  "variant": "curved throwing sticks",
+  "disposition": "Defiant",
+  "before": "An outlaw who raided rich desert estates",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rope is wound in tight coils round his bare chest, the muscle swelling between them and both arms free, with a hinged dark iron collar round his neck and a rough iron cuff on each wrist, the cuffs not joined.",
+  "jobPiece": "heavy curved throwing sticks",
+  "keepsake": "",
+  "work": "Marksman: smashes rows of clay jars with curving throws and jeers at the judges",
+  "lowerGarment": "a narrow ochre-brown hide breechclout"
+ }
+]

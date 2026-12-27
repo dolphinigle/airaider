@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Dragonkin cheetah-racer thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "Easygoing in any company, this handsome dragonkin racer goes along with orders and lets his cheetah hurry.",
+  "personality": "relaxed, easygoing, confident, agreeable",
+  "expression": "a lazy half-smile, eyes relaxed and half-lidded",
+  "face": "a sleek, strikingly handsome adult dragon face with sandy gold scales, a white lower jaw and throat, a slim, tapered snout, relaxed turquoise eyes, and sleek dark dragon horns raked low; smooth sides to his head, no ears; glossy black hair slicked back between the horns",
+  "body": "hunk",
+  "bodyText": "lean-waisted, athletic scaled build with a firm chest, defined abs and strong thighs, sandy gold scales with a white belly, a long gold tail with a blade-shaped tip",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted racing jacket",
+  "clothes": "a tight faded-crimson cloth racing jacket buttoned to a short stand collar and ending at the waist, chalk-white panels over the shoulders and upper arms, its elbows rubbed thin and one cuff frayed, slim desert-grey riding trousers patched at the knee, low scuffed grey boots",
+  "palette": [
+   [
+    "faded crimson",
+    "#a8434b"
+   ],
+   [
+    "chalk white",
+    "#e8e2d6"
+   ],
+   [
+    "desert grey",
+    "#8f887e"
+   ]
+  ],
+  "kit": "a living, grown cheetah, long-legged and lean, in a broad hide collar",
+  "variant": "racing cheetah",
+  "disposition": "Docile",
+  "before": "A cheetah racer at royal desert tracks",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a grown cheetah in a broad hide collar",
+  "keepsake": "",
+  "work": "Priest: blesses worshippers' animals with sprinkled water, his cheetah sitting calmly beside him"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Dragonkin pass-warden thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "Expecting nothing from anyone, a gloomy dragonkin pass warden shares his supper with his wolverine and carries on.",
+  "personality": "gloomy, weary, dry, enduring, quietly kind",
+  "expression": "a tired, flat stare, brows low, mouth set in a slight frown",
+  "face": "a rugged adult dragon face with slate-blue scales, a pale grey throat, a heavy, blunt, square snout, bristly dark jaw spines, weary pale yellow eyes, and heavy dragon horns sweeping low behind his skull; smooth sides to his head, no ears; no head hair",
+  "body": "musclegut",
+  "bodyText": "stocky, powerful build, big muscles with a big round belly, thick neck, slate-blue scales with a pale grey belly, a thick tail with dark spikes along the top",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sagging thigh-length pullover sewn from broad strips of rust-brown blanket, hanging loose over his chest and belly, with a thick old-snow-white cowl collar slumped below his throat and overlong sleeves frayed at the ends, baggy wet-slate-grey trousers patched at both knees, bare clawed feet",
+  "palette": [
+   [
+    "rust brown",
+    "#87563c"
+   ],
+   [
+    "wet slate",
+    "#5a636b"
+   ],
+   [
+    "old snow",
+    "#cfd2d1"
+   ]
+  ],
+  "kit": "a living, grown wolverine, stocky and dark brown with pale side stripes, in a hide harness",
+  "variant": "harnessed wolverine",
+  "disposition": "Resigned",
+  "before": "A snow-pass warden the crown stopped paying",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff is locked round each ankle, the two joined by a short heavy chain, and a riveted iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a grown wolverine in a hide harness",
+  "keepsake": "",
+  "work": "Priest: feeds the shrine's sacred fire through the night, his wolverine guarding the offerings"
+ }
+]

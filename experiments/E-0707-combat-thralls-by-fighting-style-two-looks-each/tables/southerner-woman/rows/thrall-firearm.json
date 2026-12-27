@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-1",
+  "name": "Mediterranean pistol countess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A composed Mediterranean countess who loads her own pistols and expects good manners from friend and captor alike.",
+  "personality": "proud, composed, courteous, exacting",
+  "expression": "a cool, lifted-chin look with one brow slightly raised",
+  "face": "a Mediterranean face, light olive skin, chestnut curls pinned high with loose tendrils at the temples and nape, grey-green eyes under fine arched brows, a long straight nose, elegant cheekbones, a full, firmly set mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a narrow waist, round hips, smooth light olive skin, straight shoulders and a long neck",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "riding habit with a cleavage window",
+  "clothes": "a faded oxblood velvet riding habit, its fitted bodice cut with a cleavage window framed in yellowed ivory lace, tarnished silver buttons, long tight sleeves rubbed bare at the elbows, a full-length skirt torn up one side to mid-thigh over ivory stockings, scuffed dark riding boots",
+  "palette": [
+   [
+    "faded oxblood",
+    "#7a3a3d"
+   ],
+   [
+    "yellowed ivory",
+    "#ddd0b0"
+   ],
+   [
+    "tarnished silver",
+    "#9a9a98"
+   ]
+  ],
+  "kit": "a matched pair of silver-mounted flintlock duelling pistols and a small powder flask",
+  "variant": "paired duelling pistols",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A countess who hunted across her own hill estates",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by a short chain, and a hinged iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a silver-mounted duelling pistol",
+  "keepsake": "a small pearl brooch",
+  "work": "Marksman: fires both duelling pistols in turn and salutes her beaten rival politely"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Island rum smuggler thrall",
+  "archetypeFamily": "trickster",
+  "twist": "Always smiling and always counting the exits, a sly Island smuggler charms guards while she plans ahead.",
+  "personality": "sly, charming, patient, observant",
+  "expression": "an easy, crooked smile with sharp sidelong eyes",
+  "face": "a Polynesian islander face, sun-tanned golden skin, sun-bleached sandy brown hair in a choppy chin-length cut with a long side fringe, narrow teal eyes, a short broad nose, high cheekbones, a wide mouth with a crooked smile",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, slim hips, light muscle in sun-tanned arms and calves",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat and breeches",
+  "clothes": "a snug seaweed-green waistcoat, faded along the seams and fastened with mismatched horn buttons, over a tight long-sleeved shirt in faded sand and dull red stripes, buttoned to the collarbones, close-fitted tan breeches darned at one knee, a dull red cloth sash, bare calves and worn flat buckled shoes",
+  "palette": [
+   [
+    "seaweed green",
+    "#58705a"
+   ],
+   [
+    "faded sand",
+    "#c7b088"
+   ],
+   [
+    "dull red",
+    "#a2564b"
+   ]
+  ],
+  "kit": "a double-barrelled flintlock pocket pistol and a small waxed pouch of shot",
+  "variant": "double-barrelled pocket pistol",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A smuggler who ran rum between reef islands",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single pair of rough dark iron cuffs, one round each wrist, with no chain between them.",
+  "jobPiece": "a double-barrelled pocket pistol",
+  "keepsake": "",
+  "work": "Marksman: draws her hidden pistol last and hits two small targets at once"
+ }
+]

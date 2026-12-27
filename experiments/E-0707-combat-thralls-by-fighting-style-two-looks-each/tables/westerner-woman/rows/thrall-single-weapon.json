@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-2",
+  "name": "European regimental-drummer thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A merry, scatterbrained European regimental drummer who cheers for both sides and is glad of any company.",
+  "personality": "merry, scatterbrained, friendly, trusting",
+  "expression": "a wide, sunny smile with bright, slightly lost eyes",
+  "face": "a European face, fair skin with warm pink cheeks, a heart-shaped adult face, a slim upturned nose, full smiling lips, high curved brows, wide green eyes, dark gold hair in heavy waist-length waves tied back with a navy ribbon",
+  "body": "curvy",
+  "bodyText": "a tall, soft hourglass figure with a full bust, a narrow waist, round hips and long shapely legs, fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "military",
+  "clothingSubtype": "drummer's coatee: short, braided and buttoned closed, with striped shoulder caps and white breeches",
+  "clothes": "a faded marigold drummer's coatee, buttoned closed over her full bust and cut short at the waist, with rows of dusty white braid across the chest, a dull navy collar and cuffs, padded shoulder caps striped navy and white, and one darned elbow; close dusty white breeches with a grass-stained knee, and scuffed black knee boots",
+  "palette": [
+   [
+    "faded marigold",
+    "#d09a45"
+   ],
+   [
+    "dusty white",
+    "#ddd6c6"
+   ],
+   [
+    "dull navy",
+    "#46506b"
+   ]
+  ],
+  "kit": "a short, straight infantry sword with a worn brass hilt and a ribbed grip",
+  "variant": "infantry short sword",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A drummer who kept time for marching soldiers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt tied round her waist, with one small blank wooden tag hanging from it at the hip.",
+  "jobPiece": "short infantry sword",
+  "keepsake": "a brass drum button on a cord round her neck",
+  "work": "Gladiator: fences in a steady marching rhythm and cheers every good hit"
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-1",
+  "name": "Japanese whaler thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Few words and great endurance mark this weathered Japanese whaler, steady through storms and arena bouts alike.",
+  "personality": "quiet, enduring, steady, dependable",
+  "expression": "a calm, level gaze with a firmly closed mouth",
+  "face": "a Japanese face with sun-browned light tan skin, a broad forehead, a strong straight nose, wide cheekbones and a square jaw under a short navy beard; calm grey single-lidded eyes with faint weather lines; deep navy hair, long, wavy and loose past the shoulders",
+  "body": "bara",
+  "bodyText": "sculpted abs, a massive chest, very broad shoulders, thick rower's arms and heavy thighs, sun-browned light tan skin all over",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short snug sailcloth hip wrap in broad faded-navy and worn-white stripes, ending high on the thigh with a frayed hem, knotted flat at one side with nothing hanging from it; faded-navy cloth wraps from wrist to elbow, bleached by salt; bare chest, bare shoulders, bare legs and bare feet",
+  "lowerGarment": "a short snug sailcloth hip wrap",
+  "palette": [
+   [
+    "faded navy",
+    "#3f4f70"
+   ],
+   [
+    "worn white",
+    "#d8d4c8"
+   ],
+   [
+    "sea grey",
+    "#7b8688"
+   ]
+  ],
+  "kit": "a broad, heavy one-handed whaler's cutting blade with a straight edge and a sea-grey cord grip",
+  "variant": "whaler's cutting blade",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A whaler who hunted the northern sea",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters close round both bare ankles, joined by a short chain, and a collar of thick twisted rawhide cord sits at the base of his strong neck.",
+  "jobPiece": "a broad whaler's cutting blade",
+  "keepsake": "a carved whalebone bead on a thin cord",
+  "work": "Gladiator: outlasts three challengers in a row, answering each with one heavy cut"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-2",
+  "name": "Korean granary-guard thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Korean granary guard who grumbles at his fellow fighters and looks after them all.",
+  "personality": "prickly, shy, caring, dutiful",
+  "expression": "an embarrassed scowl with a blush across the cheeks",
+  "face": "a handsome adult Korean face with fair skin, a firm angular jaw, a straight nose and a full lower lip set in a frown; hazel single-lidded eyes under thick, sharply lowered brows; cherry-red hair tied in a short spiky tail, uneven bangs across the forehead",
+  "body": "hunk",
+  "bodyText": "an athletic, muscular build with a firm chest, square shoulders, a trim waist and strong, defined arms, fair skin on the bare upper arms",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-hide cuirass",
+  "clothes": "a scuffed dark-teal boiled-hide cuirass moulded to his chest and waist, buckled shut at both sides with dull-brass buckles, one layered teal shoulder guard on the left with a cracked edge; bare upper arms, short teal hide forearm guards, straight faded-sand cotton trousers patched at one knee, worn brown ankle boots",
+  "palette": [
+   [
+    "dark teal",
+    "#2f5a5e"
+   ],
+   [
+    "faded sand",
+    "#c0aa84"
+   ],
+   [
+    "dull brass",
+    "#9c7f45"
+   ]
+  ],
+  "kit": "a one-handed iron rod with ridges like bamboo joints, a small round brass guard and a sand-coloured cord grip",
+  "variant": "bamboo-jointed iron rod",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "A guard at the royal granary",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough brown hide, tied at the back with cord, lies close round his neck.",
+  "jobPiece": "a bamboo-jointed iron rod",
+  "keepsake": "",
+  "work": "Gladiator: blocks blows meant for his arena partner, then scolds him for standing too close"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-1",
+  "name": "European ghost-bugle sergeant thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "Quiet nights are hardest for this grave European sergeant, whose fallen soldiers still answer his call.",
+  "personality": "grave, enduring, dutiful, quiet",
+  "expression": "a tired, distant look with a firmly set mouth",
+  "face": "a European face, a handsome, careworn grown man; fair, tired skin with shadows under the eyes; cropped brown hair with early grey and a short grizzled beard; distant slate-blue eyes, heavy straight brows, a broad straight nose and a square jaw",
+  "body": "bara",
+  "bodyText": "massive soldier's build, very broad shoulders, a deep hard chest, flat strong abs and thick forearms, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a boxy hip-length jacket of army-dun blanket, thickly quilted in broad upright rows with faded brick-red thread, a high padded neck, straight wide sleeves, a slanting front tied shut with three cloth knots, one ghost-blue shoulder patch, very wide dun sackcloth trousers gathered at the ankles, cracked old boots",
+  "palette": [
+   [
+    "army dun",
+    "#8d7f63"
+   ],
+   [
+    "faded brick thread",
+    "#a65343"
+   ],
+   [
+    "ghost blue",
+    "#a9c4cc"
+   ]
+  ],
+  "kit": "a dented brass bugle, with small, knee-high, pale-blue ghost soldiers drifting out of its bell",
+  "variant": "ghost-calling bugle",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A sergeant who buried his whole company",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Iron manacles close round both wrists over the jacket cuffs, joined by a chain, and a broad flat iron collar sits round the high padded neck with a short length of chain hanging from its front.",
+  "jobPiece": "a dented brass bugle",
+  "keepsake": "a dull brass regimental button on a brick-red thread",
+  "work": "Priest: sounds a soft bugle call to honour the dead each evening"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Roman mask-maker thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "Beauty is everything to this Roman mask maker, who studies faces endlessly and speaks tenderly to ancestral spirits.",
+  "personality": "refined, intense, tender, obsessive",
+  "expression": "a fixed, fascinated gaze with softly parted lips",
+  "face": "a Roman face, a strikingly beautiful grown man; fair, smooth skin; glossy dark curls to the shoulders held back by a faded violet cloth band; intense light-grey eyes under fine arched brows, a straight classical nose, full lips and a clean-shaven, sculpted jaw",
+  "body": "hunk",
+  "bodyText": "statue-like build, a smoothly muscled chest, defined abs, rounded shoulders and a trim waist, fair, even skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wax-pink linen half-toga draped over the left shoulder only, falling in soft folds to the knees and leaving the right shoulder, the chest and one side bare, a faded violet border fraying along the edge, a few hardened beeswax-yellow drips near the hem, a twisted violet cloth belt, thin worn sandals",
+  "palette": [
+   [
+    "wax pink",
+    "#dfb3a4"
+   ],
+   [
+    "faded violet",
+    "#8a6ba0"
+   ],
+   [
+    "beeswax yellow",
+    "#d9bb6c"
+   ]
+  ],
+  "kit": "three floating beeswax ancestor masks with calm, noble adult faces, each lit softly from within",
+  "variant": "wax ancestor masks",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Obsessive",
+  "before": "A wax-mask maker for noble funerals",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A slim hammered iron ring collar sits round the base of his neck, its front smooth and plain all the way round.",
+  "jobPiece": "three floating wax ancestor masks",
+  "keepsake": "",
+  "work": "Priest: anoints the wax ancestor masks with scented oil before each funeral rite"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Dragonkin candle-maker thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "An enormous, soft-voiced dragonkin candle maker whose warm lights calm the cells and trouble nobody.",
+  "personality": "gentle, quiet, obedient, patient",
+  "expression": "a soft, sleepy smile with lowered eyes",
+  "face": "a broad, handsome adult dragon face with smooth creamy white scales like candle wax, a honey-gold lower jaw and throat, a short, wide, square snout, a heavy chin and gentle honey eyes; wide smooth ivory horns curving back; smooth sides to his head, no ears; no head hair",
+  "body": "bara",
+  "bodyText": "towering bara build with a huge chest, sculpted abs and massive arms; creamy white scales, a honey-gold belly, a thick smooth tail tipped with a small candle flame",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose ankle-length robe of coarse chestnut sackcloth with a plain round neck and wide frayed sleeves to the forearm, beeswax-yellow drips spotting the chest and cuffs, one beeswax-yellow patch at the knee, a thick dusty-blue rope belt knotted at one hip, bare clawed feet",
+  "palette": [
+   [
+    "chestnut",
+    "#7a5138"
+   ],
+   [
+    "beeswax yellow",
+    "#d1ae5e"
+   ],
+   [
+    "dusty blue",
+    "#7f93a6"
+   ]
+  ],
+  "kit": "a handful of small, steady golden candle flames floating in the air, without candles",
+  "variant": "floating candle flames",
+  "disposition": "Docile",
+  "before": "A candle maker for a busy pilgrim town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "floating candle flames",
+  "keepsake": "",
+  "work": "Mage: lights the tower's spell circles with rings of slow, steady candle flames"
+ }
+]

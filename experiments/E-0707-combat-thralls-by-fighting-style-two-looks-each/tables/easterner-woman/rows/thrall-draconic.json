@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Korean mountain-beacon keeper thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An earnest Korean beacon keeper who reveres the old dragon riders and longs to deserve her dragon.",
+  "personality": "earnest, devoted, admiring, hard-working",
+  "expression": "a bright, hopeful smile with shining eyes",
+  "face": "a Korean face, fair skin flushed by wind over the cheeks and nose, a soft wide adult face with a small rounded nose and full lips, shining single-lidded lilac eyes, golden-brown chin-length hair, windswept, with one thin braid at the temple",
+  "body": "curvy",
+  "bodyText": "fair skin, an hourglass figure, a full bust, a clear waist, round hips, strong calves from mountain paths",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "military",
+  "clothingSubtype": "double-breasted greatcoat",
+  "clothes": "a long faded violet double-breasted greatcoat fitted over the chest and belted tightly at the waist, with broad silver-grey lapels, two rows of dulled beacon-brass buttons, worn silver-grey cuffs and a full skirt to mid-calf, over a high-necked grey shirt, narrow grey trousers and scuffed black knee boots",
+  "palette": [
+   [
+    "faded violet",
+    "#6f56a0"
+   ],
+   [
+    "silver grey",
+    "#b5b8c2"
+   ],
+   [
+    "beacon brass",
+    "#b08a45"
+   ]
+  ],
+  "kit": "a slim grown violet sky-dragon spirit, tiger-sized, with silver-grey feathered wings and a long tail",
+  "variant": "sky dragon",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Devoted",
+  "before": "A keeper of a signal beacon on a mountain pass",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin hemp cord with a small plain wooden tag tied round her left wrist.",
+  "jobPiece": "a violet sky-dragon spirit",
+  "keepsake": "",
+  "work": "Priest: lights the altar lamps each evening with her dragon's gentle violet fire"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Korean volcanic-island castaway thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "Hunger, storms and chains have not beaten this hardy Korean castaway or the rock dragon beside her.",
+  "personality": "hardy, patient, practical, unbroken",
+  "expression": "a level, steady look with a closed, firm mouth",
+  "face": "a Korean face, deeply tanned skin, a lean adult face with wide cheekbones, a firm jaw and a straight low-bridged nose, steady single-lidded dark-green eyes under thick straight brows, sun-bleached sandy hair, long, tangled and half braided",
+  "body": "slender",
+  "bodyText": "deeply tanned skin, tall and willowy, long bare legs, a narrow waist, light wiry muscle on the bare arms and back",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a strapless one-piece romper of thick orange-brown sailcloth, stiff across the bust, laced up the front with volcanic-black cord, its back cut away to the waist, driftwood-grey hide patches at the ribs and hip, the short, rolled legs salt-stained and ending high on the thigh; shoulders, arms, back, legs and feet bare",
+  "palette": [
+   [
+    "driftwood grey",
+    "#8c857b"
+   ],
+   [
+    "orange brown",
+    "#b8652e"
+   ],
+   [
+    "volcanic black",
+    "#2f2a2a"
+   ]
+  ],
+  "kit": "a heavy, wingless, grown rust-brown rock-dragon spirit, tiger-sized, with craggy stone plates and glowing orange cracks",
+  "variant": "rock dragon",
+  "heritage": "korean",
+  "skin": "deeply tanned",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A castaway who survived on a volcanic island",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough dark iron cuff on each ankle, the two joined by a short chain, and a rough hammered iron collar, its front plain all the way round.",
+  "jobPiece": "a rust-brown rock-dragon spirit",
+  "keepsake": "",
+  "work": "Priest: carves small stone guardian charms for travellers who come to pray"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Dragonkin herbarium-maid thrall",
+  "archetypeFamily": "dandere",
+  "twist": "Whispering suits this bashful dragonkin herbarium maid, whose bell-capped fairies gather close when the crowd shouts.",
+  "personality": "shy, gentle, careful, observant",
+  "expression": "a small, bashful smile with lowered eyes and a warm blush",
+  "face": "a soft oval adult face with light cinnamon skin, a small straight nose, full lips and a warm blush; shy leaf-green eyes with slit pupils; bluebell-blue hair in a loose braid with a fringe over her brows; slender leaf-green horns curving back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust and round hips; light cinnamon skin, a heavy bluebell-blue dragon tail covered in scales with a soft-edged crest",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "herbarium maid's pinafore dress",
+  "clothes": "a faded bluebell cotton pinafore dress with broad shoulder straps, a buttoned bib and a full skirt to the calf, two large pressed-leaf green pockets mended at the corners, over a loose soft-cream blouse with a high round collar and full cuffed sleeves; darned cream stockings and scuffed green ankle boots",
+  "palette": [
+   [
+    "faded bluebell",
+    "#6673a8"
+   ],
+   [
+    "pressed-leaf green",
+    "#76835d"
+   ],
+   [
+    "soft cream",
+    "#d9cfb6"
+   ]
+  ],
+  "kit": "a long flowering bluebell stem, circled by a few palm-sized winged fairies in bluebell caps",
+  "variant": "bluebell fairy stem",
+  "disposition": "Shy",
+  "before": "A herbarium maid who pressed rare flowers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plaited rope bracelet is tied round her left wrist.",
+  "jobPiece": "a flowering bluebell stem",
+  "keepsake": "a pressed bluebell in a small glass locket",
+  "work": "Priest: arranges fresh flowers on the altar while her fairies scatter the petals"
+ }
+]

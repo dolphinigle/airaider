@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "European highwaywoman thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "Guards forget their questions around this velvet-voiced European highwaywoman, who smiles and gives nothing away.",
+  "personality": "charming, secretive, confident, seductive",
+  "expression": "a slow closed-lip smile, eyes half lowered, amused and unreadable",
+  "face": "a European face with creamy fair skin, a long smooth oval shape, high cheekbones, a fine straight nose, slim arched brows and full dusky-rose lips; heavy-lidded green eyes with long lashes; black-cherry hair in glossy waves falling over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs, creamy fair skin at the throat, bare shoulders, upper chest and forearms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with a waist cincher and kilted skirt",
+  "clothes": "a loose antique-cream blouse slipping off both shoulders, its gathered neckline low and its full sleeves frayed at the elbow, a wide dusky-rose cloth waist cincher laced at the front, a full faded black-green wool skirt kilted up at one side to mid-thigh over a ragged rose petticoat, and tall, scuffed black-green boots",
+  "palette": [
+   [
+    "faded black-green",
+    "#33483f"
+   ],
+   [
+    "antique cream",
+    "#dfd2b6"
+   ],
+   [
+    "dusky rose",
+    "#a8646c"
+   ]
+  ],
+  "kit": "a single long-barrelled flintlock horse pistol with a dark walnut stock and a worn brass butt cap",
+  "variant": "flintlock horse pistol",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A highwaywoman who robbed rich night travellers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim dark iron cuff closes on each bare wrist, the two not joined.",
+  "jobPiece": "flintlock horse pistol",
+  "keepsake": "",
+  "work": "Marksman: snuffs a row of candles with single shots and smiles at the front seats"
+ }
+]

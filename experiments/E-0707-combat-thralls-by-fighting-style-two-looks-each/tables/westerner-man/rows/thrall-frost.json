@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-1",
+  "name": "European frost-apothecary thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "Lost in his studies of cold, a brilliant European apothecary barely notices his chains or the noisy crowd.",
+  "personality": "brilliant, single-minded, absent-minded, restless",
+  "expression": "a wide-eyed, fascinated stare with a faint smile",
+  "face": "a European face with fair skin, a narrow nose, a firm angular jaw with light stubble and thin, thoughtful lips; untidy ash-brown hair falling over the brow; bright ice-blue eyes with dark circles beneath, behind round wire spectacles",
+  "body": "hunk",
+  "bodyText": "well-built hunk with broad shoulders, a firm chest, a narrow waist and lean, strong forearms; fair skin, pale and cool over the neck and arms",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "apothecary's coat",
+  "clothes": "a straight pale-mint linen apothecary's coat to the knee, buttoned down the front with glass-blue buttons to a high closed collar, blotched with faded blue stains, the frayed cuffs rolled to the forearms, two deep square pockets, plain pewter-grey wool trousers, worn dark grey shoes",
+  "palette": [
+   [
+    "pale mint",
+    "#b5d3c4"
+   ],
+   [
+    "glass blue",
+    "#6d9fb8"
+   ],
+   [
+    "pewter",
+    "#77797d"
+   ]
+  ],
+  "kit": "a round-bellied glass retort with a long bent neck, filled with swirling white frost",
+  "variant": "frost-filled glass retort",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Obsessive",
+  "before": "An apothecary who studied cold and freezing",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough cord is tied round his left wrist, with one small blank wooden tag hanging from it.",
+  "jobPiece": "a frost-filled glass retort",
+  "keepsake": "round wire spectacles",
+  "work": "Mage: distils pure cold into glass flasks, drop by careful drop"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Roman snow-carrier thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet, easily frightened Roman snow carrier who apologises softly and trusts anyone who speaks kindly.",
+  "personality": "gentle, timid, trusting, polite",
+  "expression": "a nervous, hopeful little smile under raised brows",
+  "face": "a Roman face, a handsome grown man's, with fair skin, a high-bridged nose reddened by cold, a broad clean-shaven jaw and full soft lips; soft black waves falling to the jaw; thick gently sloping brows; large grey-green eyes with dark lashes",
+  "body": "bara",
+  "bodyText": "big bara build with a massive chest, sculpted abs, heavy shoulders and thick arms; fair skin with a pink flush at the neck and hands",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick snow-white wool blanket coat wrapped across the body and falling to the knees, its wide folded collar closed at the throat, square faded-lilac patches on the elbows and skirt, a plaited straw-coloured cloth belt, a frayed hem, pale wool leg wraps, bulky white cloth boots with straw poking from the tops",
+  "palette": [
+   [
+    "snow white",
+    "#e9ebee"
+   ],
+   [
+    "faded lilac",
+    "#b2a3c7"
+   ],
+   [
+    "straw",
+    "#c8b27a"
+   ]
+  ],
+  "kit": "a two-handled bronze water jug coated in frost, spilling snowflakes and icy white mist",
+  "variant": "ice-cold bronze jug",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Fearful",
+  "before": "A mountain snow carrier who supplied villa kitchens",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a frosted bronze water jug",
+  "keepsake": "",
+  "work": "Mage: pours soft snow over overheated spell crystals until they cool"
+ }
+]

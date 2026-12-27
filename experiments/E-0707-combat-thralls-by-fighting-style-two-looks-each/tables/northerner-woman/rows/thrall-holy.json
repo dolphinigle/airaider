@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Nordic abbey-prioress thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A dignified Nordic prioress whose posture, prayers and shining staff are all in perfect order.",
+  "personality": "dignified, exact, disciplined, composed",
+  "expression": "a cool, level gaze with one brow slightly raised and composed lips",
+  "face": "a Nordic face, a handsome grown woman's, with clear fair skin, high sculpted cheekbones, a long straight nose, a defined jaw and full, firm lips; light brown hair in a tightly pinned braided bun; piercing blue eyes behind long dark lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear narrow waist and round hips, a long neck and straight shoulders, clear fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted choir jacket over a pleated skirt",
+  "clothes": "a close, thigh-length choir jacket of faded dove-white wool, quilted in narrow upright rows and shaped to the bust and waist, with a small round neckline, a slanting row of dull-bronze hooks and darned elbows, over a narrow, pleated dark teal skirt to the ankle with a thinned hem, plain dark teal cloth shoes",
+  "palette": [
+   [
+    "dove white",
+    "#DEDBD3"
+   ],
+   [
+    "dark teal",
+    "#2F5A5E"
+   ],
+   [
+    "dull bronze",
+    "#94744A"
+   ]
+  ],
+  "kit": "a tall bronze crozier, shoulder-high, its curled head crowned with clear white light",
+  "variant": "shining bronze crozier",
+  "heritage": "nordic",
+  "skin": "clear fair",
+  "dress": "western",
+  "disposition": "Perfectly trained",
+  "before": "An abbey prioress who trained the sisters",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough dark iron around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a tall bronze crozier",
+  "keepsake": "",
+  "work": "Priest: lights the altar candles in exact order and corrects every kneeling worshipper's posture"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Slavic sun-herald thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming Slavic herald who proclaims herself the dawn's chosen champion and salutes the highest seats.",
+  "personality": "theatrical, booming, fearless, proud",
+  "expression": "a wide, triumphant grin with blazing eyes",
+  "face": "a Slavic face, a striking grown woman's, with glowing fair skin, broad high cheekbones, a proud arched nose, a strong chin and a wide full-lipped mouth; an enormous wavy golden-blond mane with flame-red tips; brilliant gold-hazel eyes under bold brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a firm waist, wide hips and soft strong thighs, glowing fair skin on the neck, shoulders and legs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-necked festival robe over a bodice, with side slits",
+  "clothes": "a faded sunrise-pink festival robe with a wide open neckline over a stiff worn-gold bodice showing cleavage, broad flowing sleeves with torn deep-crimson lining, a wide crimson sash, a long skirt slit at both sides to mid-thigh with a sun-bleached, ragged hem, and flat scuffed gold sandals; her thighs show at the slits",
+  "palette": [
+   [
+    "sunrise pink",
+    "#D98A86"
+   ],
+   [
+    "worn gold",
+    "#C9A24E"
+   ],
+   [
+    "deep crimson",
+    "#7D2B36"
+   ]
+  ],
+  "kit": "a spinning, spoked sun wheel of blazing golden light, as wide as a round shield",
+  "variant": "blazing sun wheel",
+  "heritage": "slavic",
+  "skin": "glowing fair",
+  "dress": "northern",
+  "disposition": "Dramatic",
+  "before": "A sun-temple herald who opened the summer festival",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by an iron chain, and a hinged iron collar around her neck.",
+  "jobPiece": "a sun wheel of light",
+  "keepsake": "a sunburst brooch of worn gilt pinned to her sash",
+  "work": "Priest: proclaims the sunrise blessing in a ringing voice and showers worshippers with golden light"
+ }
+]

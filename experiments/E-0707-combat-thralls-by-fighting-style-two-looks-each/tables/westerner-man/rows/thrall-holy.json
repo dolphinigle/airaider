@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "European cathedral-lamplighter thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind European lamplighter who greets everyone by name and brings warm light wherever he is sent.",
+  "personality": "kind, friendly, obedient, dependable",
+  "expression": "a warm, open smile with softly crinkled eyes",
+  "face": "a European face, a friendly man in his thirties; fair, rosy skin with soft full cheeks; short, tidy chestnut hair and a round, full chestnut beard; friendly brown-green eyes under soft straight brows, a short broad nose",
+  "body": "bear",
+  "bodyText": "big, broad, huggable build with a thick chest, a sturdy soft belly, wide shoulders and strong heavy arms, fair, rosy skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight honey-yellow sackcloth coat to mid-calf, closed down the front with chunky wooden pegs, a short honey shoulder cape with a frayed edge, two large chestnut-brown patch pockets, long sleeves with darned cuffs, loose candle-ivory trousers showing below the hem, flat chestnut-brown cloth shoes",
+  "palette": [
+   [
+    "honey",
+    "#d6a953"
+   ],
+   [
+    "chestnut brown",
+    "#6f4a30"
+   ],
+   [
+    "candle ivory",
+    "#f0e3c0"
+   ]
+  ],
+  "kit": "a shoulder-high wooden lamplighter's pole with a small brass hook, its tip glowing with warm golden light",
+  "variant": "lamplighter's pole",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A lamplighter in a cathedral city",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden lamplighter's pole with a glowing tip",
+  "keepsake": "",
+  "work": "Priest: lights the altar lamps and offers a kind blessing to each visitor"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "European paladin's arms-bearer thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "Still full of admiration for his paladin, a European arms-bearer now follows his new master just as eagerly.",
+  "personality": "admiring, eager, devoted, sincere",
+  "expression": "a bright, admiring gaze with an eager smile",
+  "face": "a European face, a handsome adult man in his mid-twenties; fair, clear skin; sunny blond-brown hair in a feathered crop swept off the brow; shining sky-blue eyes, a straight nose, a smooth clean-shaven jaw and a firm chin",
+  "body": "hunk",
+  "bodyText": "fit, well-muscled build with a firm chest, a flat hard stomach, a trim waist and strong round shoulders, fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a fitted hip-length linen coat in four large quarters of washed white and pale sky blue, closed from neck to hem by a tight row of small dull-gold cloth buttons, long narrow sleeves with ragged strips hanging from the elbows, a frayed scalloped hem, tight pale-grey hose, soft worn ankle shoes",
+  "palette": [
+   [
+    "washed white",
+    "#e8e5dc"
+   ],
+   [
+    "pale sky",
+    "#9fc0dc"
+   ],
+   [
+    "dull gold",
+    "#c2a04c"
+   ]
+  ],
+  "kit": "a pair of large polished steel gauntlets, their knuckles and fingers shining with radiant white-gold light",
+  "variant": "radiant gauntlets",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "An arms-bearer to a famous paladin",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope cord is knotted round his left ankle over the hose, its two short ends hanging loose.",
+  "jobPiece": "a pair of radiant steel gauntlets",
+  "keepsake": "a scrap of the paladin's blue cloak tied over the sleeve round one upper arm",
+  "work": "Priest: heals sore and injured visitors with the gentle glow of his gauntlets"
+ }
+]

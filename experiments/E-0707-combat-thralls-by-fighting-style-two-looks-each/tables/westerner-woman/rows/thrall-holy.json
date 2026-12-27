@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Roman sun-priestess thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "Warm sunshine and a good nap content this easy-going Roman sun priestess, even on match days.",
+  "personality": "easy-going, drowsy, warm, unworried",
+  "expression": "a slow, contented smile under half-closed eyes",
+  "face": "a Roman face with sun-kissed fair skin, broad soft cheekbones, a high-bridged nose with a gentle curve, a full lower lip and a rounded chin; drowsy hazel eyes under thick dark brows; bronze-brown hair in big tousled curls to the shoulders",
+  "body": "curvy",
+  "bodyText": "a full bust, a soft clear waist and round hips; sun-kissed fair skin on her bare shoulder, arms and strong calves",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose undyed linen drape sliding off one shoulder, its deep neckline showing cleavage above a snug terracotta cloth breast band, gathered low at the waist by a wide faded-gold sash with frayed ends, the skirt falling in uneven folds to just below the knee with one terracotta patch and a ragged hem; arms and feet bare",
+  "palette": [
+   [
+    "undyed linen",
+    "#e2d6ba"
+   ],
+   [
+    "faded gold",
+    "#c9a75a"
+   ],
+   [
+    "terracotta",
+    "#b0694a"
+   ]
+  ],
+  "kit": "a round golden sun disc, broad as a dinner plate, shining with warm holy light",
+  "variant": "golden sun disc",
+  "heritage": "roman",
+  "skin": "fair, sun-kissed",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A priestess at a small sun temple",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope is knotted loosely round her right ankle, with nothing hanging from it.",
+  "jobPiece": "a golden sun disc",
+  "keepsake": "",
+  "work": "Priest: warms tired worshippers' aching backs with soft sunlight from her golden disc"
+ }
+]

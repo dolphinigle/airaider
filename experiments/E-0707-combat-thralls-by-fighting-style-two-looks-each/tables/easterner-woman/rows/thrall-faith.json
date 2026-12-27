@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-1",
+  "name": "Chinese altar-attendant thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "With a fixed, gentle smile, this Chinese altar attendant repeats her prayers and does as she is told.",
+  "personality": "obedient, placid, devout, distant",
+  "expression": "a fixed, gentle smile with empty eyes",
+  "face": "a Chinese face, a grown woman's, flawless porcelain skin, a sculpted oval with a slim jaw, a fine high-bridged nose and evenly curved lips, blank turquoise eyes with no shine, pale mint-green hair falling straight to the chest, evenly cut",
+  "body": "slender",
+  "bodyText": "smooth porcelain skin, a slender, upright build, straight shoulders, slim arms, a narrow waist, long legs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a clean, close hip-length jacket of celadon-grey sackcloth linen, its front one smooth seamless panel with a straight, shoulder-to-shoulder neckline, laced down the back with plain-white cord, long narrow sleeves ending in points over the hands, a muted-jade band round the frayed hem; slim plain-white ankle-length trousers with one neat darn, white cloth shoes",
+  "palette": [
+   [
+    "celadon grey",
+    "#a5bbae"
+   ],
+   [
+    "plain white",
+    "#f0f0ea"
+   ],
+   [
+    "muted jade",
+    "#4f8573"
+   ]
+  ],
+  "kit": "a fist-sized square jade vow seal, topped with a carved crane, a faint pale-green glow in its grooves",
+  "variant": "jade vow seal",
+  "work": "Priest: presses her jade seal into soft wax to bind each visitor's vow",
+  "heritage": "chinese",
+  "skin": "porcelain",
+  "dress": "eastern",
+  "disposition": "Brainwashed",
+  "before": "An altar attendant in a closed mountain temple",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "She wears one thin, smooth hide collar, its front plain all the way round.",
+  "jobPiece": "a carved jade seal",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Chinese haunted-house exorcist thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "In a ringing voice, this Chinese exorcist declares that heaven sent her here to banish all evil.",
+  "personality": "theatrical, fearless, sincere, proud",
+  "expression": "a grand, daring grin with blazing wide eyes",
+  "face": "a Chinese face, golden tan skin, a strong adult oval face with high cheekbones, a straight nose and a wide expressive mouth, blazing yellow upswept eyes under bold angled brows, long midnight-blue hair in twin high buns with loose tails",
+  "body": "curvy",
+  "bodyText": "golden tan skin, an hourglass figure, a full bust, a clear waist, round hips, smooth bare arms, firm legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a tattered, narrow surcoat pieced from upright bright-ochre and ink-black cloth panels, sleeveless with broad jutting shoulders, its neck plunging to show cleavage and sewn shut below it, tied with a vermilion cord belt and ending in ragged points at the knee; full black trousers gathered at the ankles, worn straw sandals",
+  "palette": [
+   [
+    "exorcist ochre",
+    "#d08a2e"
+   ],
+   [
+    "ink black",
+    "#25232a"
+   ],
+   [
+    "vermilion",
+    "#c23b28"
+   ]
+  ],
+  "kit": "a straight peach-wood exorcist's sword with a vermilion cord grip, sandalwood incense smoke curling along its blade",
+  "variant": "peach-wood sword",
+  "heritage": "chinese",
+  "skin": "golden tan",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "An exorcist who cleared haunted houses for pay",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "She wears a dark iron cuff on each wrist, each trailing a few broken chain links, and a hinged iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a peach-wood exorcist's sword",
+  "keepsake": "a cord of old copper coins hung at her cord belt",
+  "work": "Priest: drives bad spirits out of visitors' belongings with loud chants and incense smoke"
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-1",
+  "name": "Desert dream-smoke seller thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "Drowsy and perfectly content, a Desert dream-smoke seller prefers captivity's regular meals to worldly worries.",
+  "personality": "drowsy, content, easygoing, friendly",
+  "expression": "a sleepy, contented smile, eyes half closed",
+  "face": "a Desert face, warm brown skin, long messy dark brown waves falling past the shoulders, soft dark stubble, half-closed dark amber eyes with long lashes, relaxed thick brows, a gently hooked nose, round cheeks, full smiling lips",
+  "body": "musclegut",
+  "bodyText": "big relaxed muscles, a broad soft-edged chest and thick arms over a big round bare belly, warm brown skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cropped washed-lavender cotton pullover ending ragged above his round bare belly, its neckline torn in a deep V down the chest, very wide sleeves flaring open at the elbows, smoke-blue patches on both shoulders, baggy dull-saffron trousers worn low on the hips and gathered just below the knee, bare calves and feet",
+  "palette": [
+   [
+    "washed lavender",
+    "#a596bd"
+   ],
+   [
+    "dull saffron",
+    "#c48f3f"
+   ],
+   [
+    "smoke blue",
+    "#7f93a3"
+   ]
+  ],
+  "kit": "a small brass water pipe breathing smoke-blue dream smoke that curls into little sleepy birds and fish",
+  "variant": "dream-smoke pipe",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Content in slavery",
+  "before": "A dream-smoke seller in a caravan town",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A loose rope belt with one small plain wooden tag sits low round his hips under his bare belly, with no iron and no chain.",
+  "jobPiece": "small brass water pipe",
+  "keepsake": "",
+  "work": "Mage: bottles sweet dreams as coloured smoke in rows of glass flasks"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-2",
+  "name": "Island living-tattoo warrior thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "Old wars still wake this grave Island warrior, whose living tattoos rise to guard him.",
+  "personality": "grave, watchful, enduring, protective",
+  "expression": "a grave, distant stare",
+  "face": "a Polynesian islander face, rich brown skin, long black hair with one grey streak falling over one shoulder, a short black beard, haunted dark eyes under a strong lined brow, a broad flat nose, high wide cheekbones, full lips",
+  "body": "bara",
+  "bodyText": "massive bara build, deep chest, hard carved abs, rich brown skin, bold black shark and wave tattoos over chest and both arms",
+  "mark": "tattoo: bold black sharks and waves over chest and both arms",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "snug faded-ochre bark-cloth breeches to the knee, printed with worn ink-blue-black wave bands, fitted close over the hips and heavy thighs, one side seam mended with thick cord, hems frayed, a plain cord belt with nothing hanging from it, bare tattooed chest and arms, bare calves and feet",
+  "palette": [
+   [
+    "faded ochre",
+    "#b98a3e"
+   ],
+   [
+    "ink blue-black",
+    "#232b3d"
+   ],
+   [
+    "whale-tooth ivory",
+    "#ddd0b0"
+   ]
+  ],
+  "kit": "two dog-sized living sharks of glossy black ink, risen from the tattoos on his arms",
+  "variant": "living tattoo sharks",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A warrior who fought through long wars between islands",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on his left wrist and another on his right wrist are joined by a short chain, and a thick rawhide cord collar sits close round his neck.",
+  "jobPiece": "living sharks of black ink",
+  "keepsake": "a carved ivory whale-tooth pendant on a cord",
+  "work": "Mage: paints guardian beasts in enchanted ink and wakes them one by one",
+  "lowerGarment": "snug faded-ochre bark-cloth breeches to the knee"
+ }
+]

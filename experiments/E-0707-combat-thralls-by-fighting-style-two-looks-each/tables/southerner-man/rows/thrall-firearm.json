@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Island harbour-militiaman thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Island militiaman who rushes to defend any captive and shouts down the arena masters.",
+  "personality": "fiery, brave, protective, loud, stubborn",
+  "expression": "a fierce glare, teeth bared in an angry challenge",
+  "face": "a Polynesian islander face, sun-tanned skin, short spiky black hair with sun-copper tips, blazing light brown eyes under thick slanted brows, a short broad nose, a wide expressive mouth, a strong clean-shaven chin",
+  "body": "hunk",
+  "bodyText": "an athletic, muscular build, broad shoulders, thick arms, a deep tanned chest, strong tanned hands, a trim waist and strong thighs",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval, waist-length corded militia jacket",
+  "clothes": "a faded palm-green harbour militia jacket cut short at the waist, long sleeves tight over his arms, fastened across the chest with five rows of frayed washed-yellow cord loops, a low turned-down collar, torn yellow cuffs, close salt-white breeches patched at one thigh, palm-green cloth gaiters over scuffed low shoes",
+  "palette": [
+   [
+    "palm green",
+    "#3f7a52"
+   ],
+   [
+    "washed yellow",
+    "#d6b84e"
+   ],
+   [
+    "salt white",
+    "#dcd8ca"
+   ]
+  ],
+  "kit": "a stout flintlock volley pistol with four short brass barrels side by side and a small powder flask",
+  "variant": "four-barrelled volley pistol",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A harbour militiaman who fought off pirate raiders",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A riveted dark iron collar, its front smooth and plain all the way round, and a rough iron manacle on each wrist, the two joined by a short chain.",
+  "jobPiece": "four-barrelled flintlock pistol",
+  "keepsake": "",
+  "work": "Marksman: fires all four barrels at a row of painted pirate targets"
+ }
+]

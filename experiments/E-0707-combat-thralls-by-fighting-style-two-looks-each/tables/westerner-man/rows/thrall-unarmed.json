@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "European salt-hauler thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A towering, quiet European salt hauler who obeys kindly and holds his strength back from smaller opponents.",
+  "personality": "gentle, quiet, obedient, careful",
+  "expression": "a small, shy smile, soft eyes looking down kindly",
+  "face": "a European face, fair skin with pink cheeks, fluffy light-brown hair in a round mop over the brow, a short soft light-brown beard, a wide rounded nose, a broad heavy jaw, thick sloping brows, gentle hazel eyes",
+  "body": "bear",
+  "bodyText": "enormous and heavy-set, a deep broad chest, a thick solid belly, tree-trunk arms and thighs, very large hands, fair pinkish skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug buttermilk linen wrestling one-piece, cut low beneath the bare chest and high on the thighs, held up by one broad faded-cornflower strap over the left shoulder, laced up the right side of the belly with rope-brown cord, its leg edges ragged, arms and thighs bare, bare feet",
+  "palette": [
+   [
+    "buttermilk",
+    "#e2d3a4"
+   ],
+   [
+    "faded cornflower",
+    "#7f93b5"
+   ],
+   [
+    "rope brown",
+    "#8a6840"
+   ]
+  ],
+  "kit": "no weapon, only his huge open palms for shoves and blocks",
+  "variant": "open-palm shoves",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A salt-works hauler who dragged heavy salt sledges",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A wide rawhide cuff laced with cord sits snug round each thick wrist, with no chain between them.",
+  "jobPiece": "bare open hands",
+  "keepsake": "",
+  "lowerGarment": "snug buttermilk linen wrestling one-piece",
+  "work": "Gladiator: pushes opponents out of the ring with open palms and helps them up"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Roman festival-boxer thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A tough, silent Roman boxer who welcomes the hardest rounds and is satisfied by honest exhaustion.",
+  "personality": "tough, silent, tireless, disciplined",
+  "expression": "a calm, steady look, jaw set, faintly satisfied",
+  "face": "a Roman face, fair flushed skin, dark brown hair buzzed very short, clean-shaven, a broad nose flattened by an old break, a heavy brow, a wide square jaw, steady dark-green eyes, the upper half of the right ear gone",
+  "body": "bara",
+  "bodyText": "a boxer's massive build, a very thick neck, rounded heavy bare shoulders, a slab-like chest, hard sculpted abs, fair flushed skin",
+  "mark": "fang or ear: the upper half of the right ear gone",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "one wide band of faded-crimson sackcloth, crossed in a big X over the chest and knotted behind the neck, its frayed edges leaving the shoulders, sides, back and abs bare, tight charcoal wool knee breeches with a chalk-linen patch on one thigh and a plain drawn-in waist, chalk-linen ankle wraps, bare feet",
+  "palette": [
+   [
+    "faded crimson",
+    "#9c3d40"
+   ],
+   [
+    "charcoal",
+    "#3d3b3c"
+   ],
+   [
+    "chalk linen",
+    "#d2c9b8"
+   ]
+  ],
+  "kit": "heavy brown hide cestus straps bound thickly round both fists, with padded ridges over the knuckles",
+  "variant": "hide cestus wraps",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Masochistic",
+  "before": "A boxer who fought at festival games",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each bare shoulder and through each armpit, drawn taut beside the crimson band and crossing at an iron ring between the shoulder blades, with a spiked iron collar and a rough iron cuff on each wrist.",
+  "jobPiece": "hide cestus wraps on both fists",
+  "keepsake": "",
+  "lowerGarment": "tight charcoal wool knee breeches",
+  "work": "Gladiator: trades heavy punches round after round until his opponent tires first"
+ }
+]

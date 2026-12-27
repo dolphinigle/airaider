@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "European organ-tuner thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous European organ tuner who jumps at loud voices and apologises to everyone she startles.",
+  "personality": "nervous, polite, careful, kind",
+  "expression": "wide, worried eyes and a small apologetic smile",
+  "face": "a European face, a grown woman's, with pale fair skin, a long slim shape, a narrow straight nose, delicate cheekbones and thin, raised light-brown brows; wide green eyes; frizzy light-brown hair in a loose bun, slipping to one side with long wisps at the neck",
+  "body": "slender",
+  "bodyText": "tall and willowy, a long neck, narrow shoulders and waist, long legs, slim skilful hands, pale fair skin on her throat and wrists",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "organ tuner's coat-dress",
+  "clothes": "a loose, faded teal wool coat-dress to mid-calf, closed down the front with mismatched brass and wooden buttons, with a round soft-white collar, long straight sleeves frayed at the cuffs, two deep tool pockets and one darned elbow, over thick soft-white wool stockings and scuffed brown hide shoes with worn brass buckles",
+  "palette": [
+   [
+    "faded teal",
+    "#5b8a8a"
+   ],
+   [
+    "soft white",
+    "#e8e4da"
+   ],
+   [
+    "worn brass",
+    "#b2934f"
+   ]
+  ],
+  "kit": "a large two-pronged brass tuning fork, long as her forearm, humming with pale yellow sparks",
+  "variant": "brass tuning fork",
+  "work": "Mage: charges storm crystals one by one with a softly humming fork",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Fearful",
+  "before": "An organ tuner who served country churches",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thin iron collar sits round her neck, its front smooth and plain all the way round, and a loose iron cuff on each wrist is joined to the other by a light chain.",
+  "jobPiece": "large brass tuning fork",
+  "keepsake": "a slim silver organ-pipe pendant on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Roman siege-engineer thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "Cold and direct, a Roman siege engineer who values results and has no patience for ceremony.",
+  "personality": "cold, direct, efficient, unsentimental",
+  "expression": "a flat, measuring stare, mouth set straight",
+  "face": "a Roman face with fair skin, a prominent hooked nose, long flat cheekbones, a narrow angular jaw, low straight black brows and thin firm lips; hard grey eyes; short black hair slicked straight back from a widow's peak",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm waist and round hips, straight shoulders, fair skin on her neck and hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "short engineer's coat with narrow trousers",
+  "clothes": "a faded grey-red wool legion engineer's coat cut short at the hip, buttoned close from the waist to a stiff iron-grey collar, with square shoulder tabs, aged-copper buttons and scorched cuffs, over narrow iron-grey trousers worn pale at the knee and low scuffed black hide shoes",
+  "palette": [
+   [
+    "faded grey-red",
+    "#8c5a56"
+   ],
+   [
+    "iron grey",
+    "#5c6066"
+   ],
+   [
+    "aged copper",
+    "#a8734e"
+   ]
+  ],
+  "kit": "a handful of long square copper nails, white-blue lightning jumping from point to point",
+  "variant": "charged copper nails",
+  "work": "Mage: drives charged copper nails into the tower roof to catch storms",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A siege engineer who broke enemy walls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough dark iron ring sits round each ankle, the two not joined.",
+  "jobPiece": "lightning-charged copper nails",
+  "keepsake": ""
+ }
+]

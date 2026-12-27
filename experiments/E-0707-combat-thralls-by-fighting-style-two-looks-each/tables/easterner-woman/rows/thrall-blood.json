@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Chinese lacquer-carver thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent, distant Chinese lacquer carver who raises crimson screens and shows no feeling at all.",
+  "personality": "silent, distant, exact, composed",
+  "expression": "a still, unreadable face with a level, cool gaze",
+  "face": "a Chinese face, an adult woman with porcelain skin, a long narrow face with sculpted cheekbones, a slim high-bridged nose and thin dark red lips; cool pale-grey eyes under fine level brows; deep burgundy hair, sleek and cut straight at the jaw",
+  "body": "slender",
+  "bodyText": "porcelain skin, a tall willowy figure with a long neck, a narrow waist, long legs and lightly muscled bare arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight-laced silk waistcoat with knee breeches and stockings",
+  "clothes": "a sleeveless waistcoat of thick faded-black silk, tight as a corset, laced from breastbone to its pointed lower edge with dark red cord, its open neckline filled by a dark red silk collar-piece; skin-close black knee breeches with pewter buttons at the side, darned at one hip, clinging dark red stockings, black cloth shoes",
+  "palette": [
+   [
+    "faded black",
+    "#353138"
+   ],
+   [
+    "dark red",
+    "#7c1f2b"
+   ],
+   [
+    "pewter",
+    "#7d8288"
+   ]
+  ],
+  "kit": "three shoulder-high folding screens of glowing crimson light, finely carved with clouds and branches",
+  "variant": "crimson screen magic",
+  "heritage": "chinese",
+  "skin": "porcelain",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A carver of red lacquer screens for rich houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a thin, dark iron cuff on each wrist, the two not joined.",
+  "jobPiece": "carved screens of crimson light",
+  "keepsake": "",
+  "work": "Mage: carves glowing crimson wards into the tower's protective panels"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Japanese clan-heiress thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "Graceful even in chains, a Japanese clan heiress keeps her chin high and her manners perfect.",
+  "personality": "graceful, proud, courteous, unbending",
+  "expression": "a composed, lofty look with a faint polite smile",
+  "face": "a Japanese face, an adult woman with very fair skin, a refined oval face, a small high-bridged nose and full camellia-red lips; dark ruby eyes with long lashes under slender arched brows; long straight black hair in a princess cut with a few red strands",
+  "body": "curvy",
+  "bodyText": "very fair skin, an hourglass figure with a full bust, a clearly drawn waist, round hips and an upright carriage",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "court gown with side cutouts",
+  "clothes": "a faded camellia-red brocade court gown with a high lacquer-black collar, a firm boned bodice and long fitted sleeves ending in frayed ivory lace, a curved cutout baring the skin at each side of the waist, and a full floor-length skirt with black edging and a torn, trailing train",
+  "palette": [
+   [
+    "camellia red",
+    "#a8233f"
+   ],
+   [
+    "lacquer black",
+    "#211c22"
+   ],
+   [
+    "faded ivory",
+    "#e9dcc4"
+   ]
+  ],
+  "kit": "a flight of palm-sized butterflies made of glowing crimson light, rising from her open palm",
+  "variant": "crimson butterfly magic",
+  "heritage": "japanese",
+  "skin": "very fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "An heiress of an old clan of blood mages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a thin iron collar, its front smooth and plain all the way round, and an iron manacle on each wrist, the two joined by a long slender chain.",
+  "jobPiece": "butterflies of crimson light",
+  "keepsake": "a black lacquered hair comb with a red camellia, worn above one ear",
+  "work": "Mage: sends crimson butterflies to carry power between the spell circles"
+ }
+]

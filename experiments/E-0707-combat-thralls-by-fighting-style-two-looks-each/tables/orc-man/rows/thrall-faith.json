@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Orc army-chaplain thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "No longer hoping for home, a quiet orc army chaplain still prays for the soldiers he lost.",
+  "personality": "quiet, mournful, resigned, faithful",
+  "expression": "a tired, lowered gaze with a still mouth",
+  "face": "a heavy, ruggedly handsome adult orc face with lichen-green skin, a broad crooked nose, hollow cheeks and a wide jaw, blunt yellowed tusks; short black hair greying at the temples, a heavy salt-and-pepper beard; tired dark-grey eyes with shadowed lids",
+  "body": "bear",
+  "bodyText": "a huge, heavy bear build, sloping powerful shoulders, a deep chest and thick waist, big worn hands, lichen-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short army-olive blanket cowl with its deep hood lying back, covering only the shoulders, over a thick dull-black jacket quilted in large squares, hip-length and closed down the front with candle-wax-coloured cloth ties, straight sleeves ending ragged at mid-forearm, very wide army-olive trousers with one darned knee, worn rope sandals",
+  "palette": [
+   [
+    "army olive",
+    "#666a48"
+   ],
+   [
+    "dull black",
+    "#35332f"
+   ],
+   [
+    "candle wax",
+    "#d9c9a0"
+   ]
+  ],
+  "kit": "a shoulder-high dark wooden memorial staff hung with rows of small blank bronze tags",
+  "variant": "memorial tag staff",
+  "disposition": "Resigned",
+  "before": "A chaplain who marched with a doomed regiment",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A wide rawhide cuff tied with cord sits round each bare wrist, the two not joined, with no collar and no chain.",
+  "jobPiece": "a wooden memorial staff with blank bronze tags",
+  "keepsake": "a dented tin candle holder hanging from the lowest tie of his jacket",
+  "work": "Priest: recites quiet prayers for the dead beside their grieving families"
+ }
+]

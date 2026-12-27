@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-2",
+  "name": "Orc clock-keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "Nothing ruffles this warm, unhurried orc clock keeper, who teases the anxious until they breathe easily.",
+  "personality": "warm, unhurried, teasing, composed",
+  "expression": "a slow, teasing smile with relaxed, half-lidded eyes",
+  "face": "a beautiful mature orc face with golden-green skin, a soft heart shape, a smooth rounded nose, full rosewood-painted lips and two small, polished tusks; long pointed ears with brass drop earrings; heavy-lidded topaz eyes under arched black brows; glossy black hair in hip-length waves over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, soft waist, wide hips and soft, strong thighs, smooth golden-green skin over rounded bare shoulders and arms",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-cut evening waistcoat with wide velvet trousers",
+  "clothes": "a sleeveless rosewood velvet evening waistcoat, firmly lined and fitted to the waist, with broad pearl satin lapels plunging low over the cleavage to three antique-brass buttons, very wide high-waisted rosewood velvet trousers sweeping the floor like a skirt, faded brass circles embroidered down the outer seams, worn pearl satin slippers; shoulders and arms bare",
+  "palette": [
+   [
+    "rosewood",
+    "#8e4a4f"
+   ],
+   [
+    "antique brass",
+    "#a8843f"
+   ],
+   [
+    "pearl",
+    "#e9e5dc"
+   ]
+  ],
+  "kit": "a heavy brass clock pendulum on a long chain, its round disc trailing slow, pale-gold rings of time magic",
+  "variant": "time pendulum",
+  "disposition": "Unruffled",
+  "before": "A clock keeper in a quiet city tower",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a brass clock pendulum",
+  "keepsake": "",
+  "work": "Mage: slows unstable spells with her pendulum until the other mages can mend them"
+ }
+]

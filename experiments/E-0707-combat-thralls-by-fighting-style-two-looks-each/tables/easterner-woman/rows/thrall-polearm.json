@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Korean firefighter thrall",
+  "archetypeFamily": "genki",
+  "twist": "Always first through the gate, this lively Korean firefighter greets friends and rivals with the same grin.",
+  "personality": "lively, brave, friendly, energetic",
+  "expression": "a wide, open grin, eyes shining",
+  "face": "a Korean face, an adult woman with light tan skin, full high cheekbones, a defined chin, a short rounded nose and a wide smiling mouth; warm brown eyes under quick, expressive brows; short fluffy strawberry-blonde curls held back by a faded cream cloth headband",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure, light tan skin, a full bust, a clear waist, round hips, firm arms and strong climbing legs",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "buttoned fire crew uniform, eastern dress",
+  "clothes": "a hip-length fire crew jacket of thick singed brick-orange cotton, cut close and buttoned from stand collar to hem, with faded-cream piping and turned cuffs, scorch marks along one sleeve, a wide charcoal hide belt, snug charcoal breeches mended at one knee, and tall, scuffed charcoal hide boots",
+  "palette": [
+   [
+    "singed brick orange",
+    "#c2643a"
+   ],
+   [
+    "charcoal",
+    "#3b3a3c"
+   ],
+   [
+    "faded cream",
+    "#e6d6b4"
+   ]
+  ],
+  "kit": "a head-high firefighter's pike with an iron spike, a strong side hook and a smoke-darkened wooden shaft",
+  "variant": "hooked firefighter's pike",
+  "work": "Gladiator: hooks shields out of rivals' hands and pulls the crowd into cheering",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A town firefighter who pulled down burning roofs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single rough hemp cord is knotted round her left wrist.",
+  "jobPiece": "a long hooked firefighter's pike",
+  "keepsake": "a small, plain round brass crew badge"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "Orc palace fan-bearer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Trained to the smallest gesture, this composed orc palace attendant obeys at once and shows no feeling.",
+  "personality": "composed, obedient, exact, reserved",
+  "expression": "a calm, blank face with a level, attentive gaze",
+  "face": "a flawless, serene adult orc face with smooth pale jade skin, a softly squared jaw, high flat cheekbones, a small straight nose, neat red-tinted lips, two short polished tusks, pointed ears, long red-brown eyes under fine straight brows, and blue-black hair in two sleek low buns",
+  "body": "curvy",
+  "bodyText": "smooth pale jade skin, a poised hourglass figure with a full bust, a trim waist, rounded hips and firm, graceful arms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "palace attendant's long fitted waistcoat",
+  "clothes": "a long sleeveless palace livery waistcoat in faded vermilion wool, cut close from its low round neck to the knee, hooked down the middle to the hips and parting below, broad soft-black bands along every edge, over a tight off-white shirt with a high neck and darned narrow sleeves, opaque black stockings, flat black cloth shoes",
+  "palette": [
+   [
+    "faded vermilion",
+    "#b8442f"
+   ],
+   [
+    "off-white",
+    "#ece6da"
+   ],
+   [
+    "soft black",
+    "#2a282b"
+   ]
+  ],
+  "kit": "a great folding iron war fan, as long as her arm, with black ribs and worn vermilion-lacquered panels",
+  "variant": "great iron war fan",
+  "disposition": "Perfectly trained",
+  "before": "A palace fan bearer who served at royal audiences",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a great iron war fan",
+  "keepsake": "",
+  "work": "Gladiator: opens her iron fan on command and sweeps incoming blades aside"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Orc paper-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A tireless, laughing orc paper maker who welcomes hard training and cheers on everyone beside her.",
+  "personality": "tireless, cheerful, hardy, encouraging",
+  "expression": "a wide, open laugh with bright, eager eyes",
+  "face": "a sunny, attractive adult orc face with vivid grass-green skin, a firm rounded jaw, full cheekbones, a short broad nose, a big laughing mouth, two medium upright tusks, pointed ears, warm brown eyes under thick golden brows, and bright yellow-blond hair in a bouncing high ponytail",
+  "body": "athletic",
+  "bodyText": "vivid grass-green skin over toned, sporty muscle, firm round shoulders, a strip of taut bare waist, powerful arms and sturdy thighs",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a one-piece wheat-coloured sackcloth romper held by a single broad strap over the right shoulder, a ragged oval torn open at the left side of the waist, a twisted berry-pink rag belt, short loose legs in straw-brown-patched tatters at the upper thigh, bare feet; left shoulder, arms and legs bare",
+  "palette": [
+   [
+    "wheat",
+    "#d8bd7c"
+   ],
+   [
+    "berry pink",
+    "#b8476a"
+   ],
+   [
+    "straw brown",
+    "#8a6a3e"
+   ]
+  ],
+  "kit": "a giant pale stone pestle, thick as a thigh, with a rounded head and a berry-pink cloth grip",
+  "variant": "giant stone pestle",
+  "disposition": "Masochistic",
+  "before": "A paper maker who pounded bark into pulp",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy, dark iron chain drawn taut over her left shoulder, across her chest and back and under her right arm, a thick iron cuff on each wrist, unjoined, and a riveted iron collar.",
+  "jobPiece": "a giant stone pestle",
+  "keepsake": "",
+  "work": "Gladiator: pounds the arena floor with her pestle until her opponents lose their footing"
+ }
+]

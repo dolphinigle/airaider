@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Indian court curse-maker thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel Indian court curse-maker who fixes on one person at a time and cannot let go.",
+  "personality": "cruel, obsessive, elegant, possessive",
+  "expression": "a slow, hungry smile and a fixed stare",
+  "face": "an Indian face, tanned skin, long glossy black hair parted in the centre and falling past the shoulders, narrow yellow-green eyes under fine sharp brows, a slim high-bridged nose, high cheekbones, clean-shaven, small gold hoops in both pierced ears",
+  "body": "hunk",
+  "bodyText": "tall, elegant hunk build, firm defined chest, tight abs, a narrow waist, long strong arms, tanned skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, court coat",
+  "clothes": "a long black-emerald brocade court coat to the knee, faded along the seams, with a tall collar, close sleeves and tarnished dull-gold vine embroidery trailing loose threads, open to the waist over his bare chest and abs, a flat night-black sash, slim night-black trousers, scuffed black slippers",
+  "palette": [
+   [
+    "black emerald",
+    "#1f4038"
+   ],
+   [
+    "dull gold",
+    "#a88a46"
+   ],
+   [
+    "night black",
+    "#23212a"
+   ]
+  ],
+  "kit": "a short black cobra-headed rod hanging at his hip, two slender cobras of living shadow beside him",
+  "variant": "shadow cobras",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Obsessive",
+  "before": "A court curse-maker who served a jealous raja",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One flat, level wooden plank carried on his shoulders like a very wide collar, his neck through a round hole in its middle, his left and right wrists through round holes at its two ends, both empty fists showing beside his face.",
+  "jobPiece": "cobra-headed rod at the hip",
+  "keepsake": "",
+  "work": "Mage: binds curses into black amulets with his whispering shadow cobras"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Mediterranean curse-lifter thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Sharp-tongued and gloomy, a Mediterranean curse-lifter mocks the whole arena yet still wards his cellmates.",
+  "personality": "sarcastic, gloomy, weary, secretly caring",
+  "expression": "a tired, sardonic half-frown",
+  "face": "a Mediterranean face, olive skin, bushy grey-black curls, an untidy short grey-black beard, heavy-lidded dark eyes with tired shadows beneath, thick slanted brows, a long nose with a rounded tip, full cheeks, a wide wry mouth",
+  "body": "musclegut",
+  "bodyText": "thick muscular forearms and a broad heavy chest over a big round belly, olive skin, strong wide shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull-cobalt sackcloth cape ending at the waist, sewn shut down the front with thick chalk-white stitches, its deep pointed hood lying back on his shoulders, bare forearms coming out through side slits, over a long patch-brown sackcloth skirt wrapped round the belly and hanging in heavy folds to the ankles, bare feet",
+  "palette": [
+   [
+    "dull cobalt",
+    "#3f5688"
+   ],
+   [
+    "patch brown",
+    "#6f5541"
+   ],
+   [
+    "chalk white",
+    "#d8d4c8"
+   ]
+  ],
+  "kit": "a palm-sized black glass evil-eye charm on a cord, dark shadowy curses curling out of it",
+  "variant": "evil-eye charm",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A village curse-lifter whom nobody ever thanked",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on his left wrist and another on his right wrist are joined by a short heavy chain.",
+  "jobPiece": "black glass evil-eye charm",
+  "keepsake": "",
+  "work": "Mage: draws old curses out of enchanted goods into his black glass charm"
+ }
+]

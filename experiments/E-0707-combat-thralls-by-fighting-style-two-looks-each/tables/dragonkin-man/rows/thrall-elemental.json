@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-2",
+  "name": "Dragonkin salt-boiler thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "He looks like a nightmare, but this scarlet-eyed dragonkin salt boiler is soft-hearted and easily frightened himself.",
+  "personality": "timid, soft-hearted, gentle, easily startled",
+  "expression": "a fearsome heavy brow over wide, worried eyes",
+  "face": "a fearsome, handsome adult dragon face with rugged charcoal-black scales, a dark red lower jaw and throat, a long, deep, heavy snout, a heavy brow and glowing scarlet eyes; huge smooth black dragon horns, sharp-tipped and swept back; smooth sides to his head, no ears; no head hair",
+  "body": "hunk",
+  "bodyText": "tall hunk build with broad shoulders and a firm scaled chest; charcoal-black scales, a dark red belly, a thick black tail with tall spikes along the top",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "baggy dull-mustard sackcloth bib overalls with a high square bib, two wide shoulder straps and roomy legs rolled above the ankles, one knee patched in grey, over a loose salt-stained grey linen shirt with a round neck and wide frayed sleeves pushed up to the elbows, bare clawed feet",
+  "palette": [
+   [
+    "dull mustard",
+    "#a88a3c"
+   ],
+   [
+    "salt-stained grey",
+    "#96938c"
+   ],
+   [
+    "faded pink",
+    "#c79297"
+   ]
+  ],
+  "kit": "a floating, bubbling mass of hot-spring mud, steaming and slate-grey",
+  "variant": "hot-spring mud",
+  "disposition": "Fearful",
+  "before": "A salt boiler at steaming mountain springs",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a floating mass of bubbling hot mud",
+  "keepsake": "a faded pink cloth flower pinned to one overall strap",
+  "work": "Mage: warms the tower's cold rooms with basins of bubbling enchanted mud"
+ }
+]
