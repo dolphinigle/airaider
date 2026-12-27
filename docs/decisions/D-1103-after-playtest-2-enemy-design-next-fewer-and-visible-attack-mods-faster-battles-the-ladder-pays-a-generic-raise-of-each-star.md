@@ -6206,9 +6206,10 @@ Next: the remaining concept art (concept-art.md section 7).
 3122. **The movement of the near land is right; the far forest and the mountains are painted from blocks too, on Codex (2026-12-27, the designer, on E-0700 round 15).** "ok everything looks fine. go ahead and paint"
 
 3123. **Upper tier 2 drawn (2026-12-27, the designer: "yup sure draw the 5 above. then i think go ahead and draw upper T2"; E-0691 round 41).** All 53 above ground at tier 2 have a picture, and five tier 1 rooms have a clear floor; waiting for the designer's look.
-
 3124. **The far forest from blocks was less pretty than the old one; it is painted again (2026-12-27, the designer, on E-0700 round 16).** "the forests are noticably less pretty than before."
 
 3125. **A smarter automatic success chance for quests in v6, that never lags (2026-12-27, the designer).** Verbatim: "add todo for v6 that the auto calculation for the quest success chance should be smarter in v6, but put emphasis on efficiency, cannot lag. lag is a major issue in v5". Recorded as FT-157 in [future-todo.md](../future-todo.md), under D-1268's no-lag budgets; v5 is not changed.
 
 3126. **A background is judged as a background, and its prompt is short (2026-12-27, the designer, on E-0700 round 17).** "still nowhere as good as old one." / "the reason is that its prettier close by, but as a background" / "the old one is far better" / "you overspec? pls read prompting guide"
+
+3128. **Upper tier 2 is good but for five rooms (2026-12-27, the designer, on E-0691 round 41).** "the archery range looks too similar to T1 or is it just me? beast pens make no sense. cozy taproom bar location is incorrect, need to be more down i think. walled exercise yard thrall should have different things on the back not all shields. busy market looks not like a room. the rest are good". The five are drawn again (round 42). *Claude's choice:* a stag and peacocks in the pens, painted wooden birds on a mast as the archers' targets.

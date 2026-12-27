@@ -12,13 +12,13 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NOW: tier 1 and upper tier 2 are drawn (points 3108, 3114, 3123); upper tier 2 waits for the designer's look
+## NOW: tier 1 and upper tier 2 are drawn (points 3108, 3114, 3123, 3128); five rooms of tier 2 drawn again wait for the designer's look
 
-Drawn: all 101 rooms of tier 1 (accepted but for the nine drawn again since, on the page) and **all 53 of tier 2 above ground, not yet accepted**, on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
+Drawn: all 101 rooms of tier 1 (accepted but for the nine drawn again since, on the page) and **all 53 of tier 2 above ground** (the designer: five faults, "the rest are good", point 3128; those five are drawn again), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
 1. What they name in tier 2: fix the row, then draw anew.
 2. Tier 2 below ground (48; Library 2 below and Captive Market 2 below are drawn), then tiers 3 and 4. The Gates of tiers 3 and 4 still have the old picture with a road.
 
-**How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing.
+**How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing, two tiers of one building that look alike, a counter whose foot ends above the people's feet, a hall that looks like a street, a beast that could simply step out.
 
 ## THE CHECKLIST FOR EVERY ROW (after round 27)
 
@@ -38,7 +38,7 @@ Drawn: all 101 rooms of tier 1 (accepted but for the nine drawn again since, on 
 11. **Front pieces only** in the War Room, Tavern, Bathhouse 1 and 2, Prison, Apothecary (2933); the Prison's bars slightly back (2935). **The Gate is one huge gate and nothing else** (2931).
 12. **Doors only where they make sense** (2927). No banner, coat of arms, clock, cards, portrait, mirror, dressmaker's dummy, writing, unless the row is about it (the Embassy's flags).
 13. **Read aloud: a plain, natural sentence with its place in it** (2938), short, nothing overspecified, no more than three things and about four small ones (2901, 2907). The small things repeat nothing of the big ones, and fit the tier.
-14. **Tiers climb:** each looks richer than the one before, above and below (the Library's tier 3 below did not), and all eight rows of a building are different places (2251).
+14. **Two tiers of one building never share their main thing** (the archery range had the same round targets on a balcony twice, round 42). **Tiers climb:** each looks richer than the one before, above and below (the Library's tier 3 below did not), and all eight rows of a building are different places (2251).
 15. **Two people usual, in a place, not an event** (2657, 2299); background people only in public rooms, few and always far away (3099; none in the Garden): the prompt adds them by itself from E-0648's `rooms.txt` (`from_row.py` `folk()`), captives in the Captive Market's pens (3075).
 
 **After changing rows:** `python3 rows.py` (the machine's checks), Haiku on every changed row (`sense.py` for production rooms; the question in round 25 for the rest), build the page (`rowspage.py <out>`), update https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT, and tell the designer what changed, building by building, short. **Drawn and accepted rows keep their picture:** change such a row only so that it says what the picture shows (list: `raw/pics/solo-*.png`, without the Smithy's old four, which are smaller people). **Still open, the designer's:** one sign a building (`signs.txt`, never answered), the bulk order (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early), the Pasture 2's painted windows (needs a redraw).
@@ -320,6 +320,16 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 42: five rooms of tier 2 again (point 3128)
+
+- **The designer:** the archery range "looks too similar to T1"; "beast pens make no sense"; the taproom's bar "need to be more down"; the walled exercise yard "should have different things on the back not all shields"; "busy market looks not like a room. the rest are good".
+- **Archery Range 2:** painted wooden birds on a tall mast (popinjay shooting) and a small striped tent. Tier 3's row changed too: an iron wheel with a small target on each spoke.
+- **Beast Pens 2:** first a bear in a rocky den: no low wall holds a bear. Then a great stag behind a chest-high gate, and two peacocks. **Only beasts a low wall really holds**, or a glass house, a pool, a rail well away from them. No visitors: they would stand among the pens.
+- **Taproom 2:** the bar's foot was at 81% of the room's height, the people's feet at 86; all other front pieces reach 93 to 101. `fore()` had put the plain block in the middle whatever the row said; it now stands on the row's side, and the words say "its foot close to the bottom edge". The foot is now at about 91%.
+- **Walled Exercise Yard 2:** a wrapped post, a log on chains, a turning post with arms, one shield. Its row below ground was all shields too: now painted logs on chains.
+- **Market 2:** a hall with a timber floor, shelves on its back wall, no awnings.
+- **Drawn twice:** Archery Range (plush toys among the prizes), Exercise Yard (kettlebells), Taproom (a guest who looked too young), Beast Pens (the bear). Old pictures: `raw/pics/old40`, ending in `-r41` and `-r42`.
 
 ### Round 41: five floors cleared, upper tier 2 (point 3123)
 
