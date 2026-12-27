@@ -49,9 +49,13 @@ The planks, the two people, the week and what is done are examples. The woodcuts
 - **The menu** shows only the open cards, whole, scrolling; finished and not yet open ones are not there. A your list at the side, B two tabs, C your list on top. The small flag puts a card on the list.
 - **The points icon:** nine to pick from (`prompts/points.txt`, Codex), on the page's fifth tab. The old one, a jointed wooden figure, is out.
 
-**Round 4, waiting for the designer (point 3077).**
+**Round 4 (answered, point 3082; point 3077).**
 
 - **The fort:** a row of solid seals, under it the step to do now, white with a soft black glow on the letters only. The mouse on a seal makes that goal the active one and shows all its steps; when it leaves, the step to do now stays.
 - **Every card has a description** (`mock/short.py`, DESC; the designer's own for Morale, Healing wounds and The first quest, the rest Claude's). A step has a text only where it leaves open what to do (TIP, 8 steps). "Hygiene room" is written as the Wash House, its v6 name.
 - **The menu, "Goals":** your list at the side, the other open cards beside it, scrolling.
 - **The points icon is the laurel.** Experience already has a green laurel (E-0670): one of the two has to change, asked.
+
+**Round 5, waiting for the designer (point 3082): the texts.** The fort is accepted. All 169 steps rewritten in `mock/short.py` so that each makes sense alone, and the descriptions in the style of the designer's efficiency line. A cold reader (Opus, knowing nothing of the game) read the steps shuffled, without their cards: 9 lines unclear, 11 descriptions weak; mended, except "The big weekly adventure", the designer's own. No rung numbers: rungs 21 to 25 are "Legends Tier 1" to "5" (`standings` in params.ts). A tab "All 51 cards" shows every text.
+
+**Round 6, waiting for the designer (point 3085): their texts, card by card.** 36 of 51 cards still have a description. Two new steps (171 in all), also in `paths.py` and goals.md. *Claude's:* the texts of "A name for yourself" and "Loved by all nine" went too, for the same reason; "Assign a worker to…" everywhere for "Put somebody to work in…"; "the Items menu" for the inventory menu, as v6 calls it.

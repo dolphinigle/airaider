@@ -14,7 +14,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## NEXT: the designer reads the table, then the drawing (after round 27)
 
-**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28): sixteen good; four conceived again and 96 rows changed for it (rounds 29 to 31), Training Ground 2, Captive Market 2 below and Colosseum 1 drawn last, waiting for their look. Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
+**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28): sixteen good; four conceived again and 96 rows changed for it (rounds 29 to 32), all good since. **The first six of tier 1 above ground are drawn (round 33), waiting for their look; then the rest of tier 1.** Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
 
 **Each row, asked in this order** (the point says where it was ruled):
 1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) What do its people DO: hunters go out, so their lodge has gear and a hearth, no caged beasts; animals live in the Zoo, behind low walls, rails or a ditch, never bars, which come out tangled (3068). **Nothing modern (3073):** no gym, sport, school, office or shop things; ask what an RPG would have there; `modern.py` asks Haiku. **No gags (3075):** no comic monsters, grins, geese or giant pickle jars; serious and good-looking. Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
@@ -312,6 +312,15 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 33: the dummies' weapons, the first six of tier 1 (point 3084)
+
+- Training Ground 2's five dummies wield a sword and shield, an axe, a mace and shield, a bow, two daggers (two edits). The same in the row of tier 1 below.
+- **First handful:** Salon, Tournament Grounds, Shrine, Training Pit, Dormitory, Alchemy Lab, one drawing each. Haiku: all known at a look, the people stand well. The Salon's "three or four guests" came out as six, one of them looking too young: edited to three clearly grown ones. **Count and age-check the people at the back in every public room.**
+
+### Round 32: a crowd that grows (point 3079)
+
+- The captive men's shirts edited away (`prompts/edit-captive-market-t2-below.txt`), and the men bare-chested in every Captive Market prompt with pens. Colosseum 1 is fine; Colosseum 4 drawn with full stands (`CROWD` in `from_row.py`; its row had no seats). **No other building gets people at the back** (point 3081: the Shrine, Contracts Office, Embassy and Port proposed, "makes no sense there"). Colosseum 4 is good (point 3084).
 
 ### Round 31: no gags, few people at the back, less red (point 3075)
 

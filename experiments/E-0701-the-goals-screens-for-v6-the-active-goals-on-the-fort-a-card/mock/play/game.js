@@ -29,7 +29,7 @@ for(const[a,b]of[['pointerover','pointerout'],['focusin','focusout']]){$('#g').a
 const AR='<svg viewBox="0 0 24 24"><path d="M3 12h15M12 5l7 7-7 7" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 const first=p=>of(fam(p))[0]===p,goB=(id,i)=>`<button class="g" data-gox="${id}:${i}" aria-label="Go there" title="${GO[id][i].split('|')[1]}">${AR}</button>`
 // one card, two sizes: the popup, and small in the menu. A subject is explained once, on its first card
-const inner=id=>{const p=N[id],k=fam(p);return `<header>${I('v-'+k,'vg')}<div><h1>${p[1]}${hard(p)}</h1><p>${p[6]}</p></div></header>${first(p)?eq(k):''}<ul class="sp ${p[5].length>5?'many':''}">${p[5].map((s,i)=>`<li class="${is(id,i)?'done':''}"><i class="c">${is(id,i)?'✓':p[4]?i+1:''}</i><div><b>${s[0]}</b>${s[1]&&!is(id,i)?`<small>${s[1]}</small>`:''}</div>${is(id,i)?'<i></i>':goB(id,i)}</li>`).join('')}</ul>`}
+const inner=id=>{const p=N[id],k=fam(p);return `<header>${I('v-'+k,'vg')}<div><h1>${p[1]}${hard(p)}</h1>${p[6]?`<p>${p[6]}</p>`:''}</div></header>${first(p)?eq(k):''}<ul class="sp ${p[5].length>5?'many':''}">${p[5].map((s,i)=>`<li class="${is(id,i)?'done':''}"><i class="c">${is(id,i)?'✓':p[4]?i+1:''}</i><div><b>${s[0]}</b>${s[1]&&!is(id,i)?`<small>${s[1]}</small>`:''}</div>${is(id,i)?'<i></i>':goB(id,i)}</li>`).join('')}</ul>`}
 const card=(id,x,y)=>{const p=N[id],d=S.done.has(id),o=famOpen(id[0])&&opened(id),a=S.act.includes(id)
  return `<div class="sh cd" role="dialog" aria-label="${p[1]}" style="left:${x}px;top:${y}px"><s style="background-image:url(i/strip-${id[0]}.webp)"></s><button class="X" data-shut="1" aria-label="Close">×</button>${inner(id)}<footer><span class="p3">${I('points')}3</span>${d?'<span>Done</span>':o?`<button class="btn ${a?'two':''}" ${a?`data-off="${id}"`:S.act.length>4?'disabled':`data-add="${id}"`}>${a?'Take off':S.act.length>4?'List is full':'Put on list'}</button>`:`<span>${id in LATER?'When it first happens':'After '+p[2].filter(x=>!S.done.has(x)).map(x=>N[x][1]).join(' and ')}</span>`}</footer></div>`}
 function place(){const c=$('.cd');if(c){const h=c.offsetHeight;c.style.top=Math.max(56,Math.round(564-h/2))+'px'}}
@@ -55,10 +55,11 @@ const T=[
 ['1 The fort',fortScr,()=>[['When','when',[['new','Week 2'],['old','Week 14']]]],'Move the mouse over the seals. A press opens the card. <button data-dox="1">Do the step</button>'],
 ['2 The card',fortScr,()=>[['Path','card',[['n1','Introduction to Morale'],['q6','Healing wounds'],['w1','Introduction to Efficiency'],['p3','A name for yourself'],['t3','Under control']]]],'The same card everywhere. Green buttons go to the right place.'],
 ['3 The menu',menuScr,()=>[],'It scrolls. The small flag puts a card on your list, or takes it off.'],
-['4 A path is finished',finScr,()=>[['Which','fin',[['q1','It opens new ones'],['q5','It opens none']]]],'']]
+['4 All 51 cards',()=>{G.h=fort()+'<div class="dim"></div>'+shell(`<div class="m1">${grid(P.map(p=>p[0]),4)}</div>`)},()=>[],'Only for reading: every card in the game, also those not open yet. It scrolls.'],
+['5 A path is finished',finScr,()=>[['Which','fin',[['q1','It opens new ones'],['q5','It opens none']]]],'']]
 const nav=document.querySelectorAll('nav'),fit=()=>{const z=Math.min(innerWidth/1920,Math.max(360,innerHeight-100)/1080),b=$('#box'),g=$('#g');g.style.transform=`scale(${z})`;g.style.left=Math.max(0,(innerWidth-1920*z)/2)+'px';b.style.height=1080*z+'px'}
 function bars(){nav[0].innerHTML=T.map((t,i)=>`<button data-tab="${i}" aria-pressed="${i===tab}">${t[0]}</button>`).join('');nav[1].innerHTML=T[tab][2]().map(o=>`<b>${o[0]}</b>`+o[2].map(x=>`<button data-sub="${o[1]}:${x[0]}" aria-pressed="${sub[o[1]]===x[0]}">${x[1]}</button>`).join('')).join('');$('#say').innerHTML=T[tab][3]}
-function go(i){tab=i;CARD=null;DST=null;TOP=0;FRESH=1;S=i===0?(sub.when==='new'?NEW():OLD()):i===3&&sub.fin==='q1'?NEW():OLD();if(i===1){CARD=sub.card;if(CARD==='n1'||CARD==='m1'){S=NEW();S.done=new Set(['q1','p1']);S.act=['i1',CARD];S.st={};S.on=CARD}}if(i===3&&sub.fin==='q5'){for(const x of['q3','q4','b3'])S.done.add(x)}bars();draw()}
+function go(i){tab=i;CARD=null;DST=null;TOP=0;FRESH=1;S=i===0?(sub.when==='new'?NEW():OLD()):i===4&&sub.fin==='q1'?NEW():OLD();if(i===1){CARD=sub.card;if(CARD==='n1'||CARD==='m1'){S=NEW();S.done=new Set(['q1','p1']);S.act=['i1',CARD];S.st={};S.on=CARD}}if(i===4&&sub.fin==='q5'){for(const x of['q3','q4','b3'])S.done.add(x)}bars();draw()}
 const draw=()=>T[tab][1]()
 const RINGS=[[168,198,424,200],[592,198,336,200],[184,454,408,158],[1294,198,390,200]]
 function dst(id,i){const[c,w]=GO[id][i].split('|');$('#g').insertAdjacentHTML('beforeend',pic((c==='fort'?'<img class="dst" src="i/fort-old.webp" alt="">'+RINGS.map(b=>`<i class="ringed" style="left:${b[0]}px;top:${b[1]}px;width:${b[2]}px;height:${b[3]}px"></i>`).join(''):`<img class="dst" src="d/${c}.webp" alt="">`)+`<button class="bk" data-back="1">← ${w}</button>`));DST=1}
@@ -69,7 +70,7 @@ document.addEventListener('click',e=>{const x=e.target.closest('button,[data-shu
  else if(d.shut){CARD=null;draw()}
  else if(d.on){S.on=d.on;CARD=d.on;draw()}
  else if(d.card){CARD=d.card;if(tab<2)S.on=S.act.includes(CARD)?CARD:S.on;draw()}
- else if(d.dox){const id=S.on,t=$(`.gs [data-card="${id}"]`)||$(`.gs [data-on="${id}"]`);if(CARD||!t)return;t.classList.remove('in');t.classList.add('dn');if(t.matches('.ol'))t.textContent='✓ '+t.textContent;setTimeout(()=>{(S.st[id]||=[]).push(left(id));if(left(id)<0){if(id==='q1'){go(3);return}S.done.add(id);S.act=S.act.filter(q=>q!==id)}draw()},1050)}
+ else if(d.dox){const id=S.on,t=$(`.gs [data-card="${id}"]`)||$(`.gs [data-on="${id}"]`);if(CARD||!t)return;t.classList.remove('in');t.classList.add('dn');if(t.matches('.ol'))t.textContent='✓ '+t.textContent;setTimeout(()=>{(S.st[id]||=[]).push(left(id));if(left(id)<0){if(id==='q1'){go(4);return}S.done.add(id);S.act=S.act.filter(q=>q!==id)}draw()},1050)}
  else if(d.go){tab=0;CARD=null;bars();draw()}
  else if(d.off){S.act=S.act.filter(q=>q!==d.off);draw()}
  else if(d.add){S.act.push(d.add);draw()}
@@ -77,4 +78,4 @@ document.addEventListener('click',e=>{const x=e.target.closest('button,[data-shu
 })
 addEventListener('keydown',e=>{if(e.key==='Escape'){if(DST){DST=null;draw()}else if(CARD){CARD=null;draw()}}})
 addEventListener('resize',fit);fit()
-{const h=location.hash.slice(1).split('-'),i={fort:0,card:1,menu:2,done:3}[h[0]]??0,k=[0,'card',0,'fin'][i];if(h[1]&&k)sub[k]=h[1];if(i===0&&h[1])sub.when=h[1];go(i);if(i===2&&h[1]){CARD=h[1];draw()}if(h[0]==='card'&&h[2])dst(h[1],+h[2])}
+{const h=location.hash.slice(1).split('-'),i={fort:0,card:1,menu:2,all:3,done:4}[h[0]]??0,k=[0,'card',0,0,'fin'][i];if(h[1]&&k)sub[k]=h[1];if(i===0&&h[1])sub.when=h[1];go(i);if(i===2&&h[1]){CARD=h[1];draw()}if(h[0]==='card'&&h[2])dst(h[1],+h[2])}
