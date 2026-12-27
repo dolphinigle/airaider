@@ -19,4 +19,9 @@ for i,p in P.items():
             if n in t:
                 t=t.replace(n,'')
                 if n not in have: bad+=1; print('NOT BUILT YET:',p[1],'|',s,'|',n)
+UP={'Heal a wound in a bed':'“Patient Beds”','Win a quest with a battle item':'any battle item','Fulfill a captive request':'“Captive Buyers’ Board”','Make one relic out of two':'“Relic Combining Bench”','Lend a merc':'Contracts Office to tier II'} # deeds that need an upgrade first (point 3051)
+for d,u in UP.items():
+    for p in P.values():
+        s=[x[0] for x in p[5]]; k=[i for i,x in enumerate(s) if x.startswith(d)]
+        if k and not any(u in x for x in s[:k[0]]): bad+=1; print('NO UPGRADE STEP:',p[1],'|',s[k[0]],'|',u)
 print(len(P),'paths checked,',bad,'missing a build step')

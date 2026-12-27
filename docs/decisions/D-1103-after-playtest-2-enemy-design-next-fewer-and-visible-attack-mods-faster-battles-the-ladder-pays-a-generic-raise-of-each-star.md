@@ -6066,4 +6066,16 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3050. **Talking with a unit waits until v6 is released (2026-12-27, the designer).** "talking with a unit is for after v6 is released so just potspone." So key list item 5 (point 2879) leaves the concept art still to do; it is FT-154.
 
+3051. **"Healing wounds" gets the step "buy the Patient Beds upgrade" (2026-12-27, the designer, on E-0696; FT-132).** "healng wounds is missing one step: buy the patient bed upgrade". *Claude's, the same gap in four more paths:* an upgrade for a battle item (Well prepared), the Contracts Office at tier II (More contracts), the Captive Buyers' Board (A captive request), the Relic Combining Bench (Better relics).
+
+3052. **Efficiency's stretch goal: reach 250% efficiency (2026-12-27, the designer, on E-0696; FT-132).** "efficiency should have a stretch goal which is reach 250% efficiency". Then: "the last one gold level should be 250%" / "and it should be the "hard" one". So "Gold levels" is: pay for a gold level, have a building work at +250%; marked hard, no path of its own. 50 paths, 190 points.
+
+3053. **Another stretch goal after "Great friends": 1,000 favor with each of the nine factions, in any order (2026-12-27, the designer, on E-0696; FT-132).** "faction add another stretch goal after great friends to reach 1000 favor with each of the 9 factions in any order". *Claude's:* the name "Loved by all nine", marked hard. Now 51 paths, 193 points.
+
 3054. **The land round the fort: the panorama and the weather, first concept pictures (2026-12-27, the designer; E-0700).** "yes lets do the panorama AND weather. first pls concept art it intiial. for this, we already have the fort decided, pls go and check. for the buildings, some are already done too, pls use." and "so the key things here is Biome, how it affects the fors grounds and background". So every picture is the real fort (E-0674) with its finished rooms (E-0691), and the country changes the ground it stands on, the earth below it and the land behind it.
+
+3055. **Introduction to Efficiency asks for +70% twice: a production building and a Prestige building (2026-12-27, the designer, on E-0696; FT-132).** "efficiency: the "70%" efficiency should have a production building and morale buildnig, so two"; told that Morale buildings have no toggles and reach only +30% by tiers: "i mean 70% prestige".
+
+3058. **The goals that teach the game are ACCEPTED (2026-12-27, the designer; E-0696, FT-132).** "it looks fine now", after going through all fifteen families, to "Are the goals accepted as they stand?". 51 paths, 193 points in all; the core document is [design/goals.md](../design/goals.md). *Still open:* the menu's name; the free 10 favor from a new Envoy's Office. Next: the concept art.
+
+3059. **The accepted goals are for v6; their concept art comes next (2026-12-27, the designer; FT-132).** "pls sav eand record these goals for v6. ... after which is concept art on how these are presented, and how the ACTIVE ones are shown in game". On Claude's four screens (the fort with the active goals, a card that opens by itself, the goals menu, a finished path): "yes that 4 things".
