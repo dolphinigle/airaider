@@ -8,9 +8,9 @@
 |---|---|
 | Scenario | one for now; what others may change is future work, listed below |
 | Difficulty | done, nothing to design |
-| Home | now |
-| Name and flag | now |
-| Rolling | later: **one system for you and the companions** (point 2904) |
+| Home | **decided** (2908) |
+| Name and flag | **decided** (2908) |
+| Rolling | **now: the game's own ticket roll, one system for you and the companions** (2904, 2909) |
 | You, creating from scratch | last |
 
 System only: no lists of content and no drawing until the whole system is agreed (point 2904).
@@ -51,6 +51,12 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 - **Finished goals raise the budget for good, in every later game** (904, 2566): the top-right goals of the first weeks (FT-132). Ordinary achievements come after Early Access (2566; FT-002), some only on Hard (907).
 - No death: injuries stack (D-1112). Units are grown, not replaced (D-0468).
 
+### Rolling, for you and the companions (2909)
+
+- **A roll is a ticket, opened on the spot:** "just reuse ticket rolling in the game" (quests.md "Tickets"; `newMerc`). Free and as often as the player likes (904, 906), one person at a time, no AI (2902).
+- **The player can filter for two things: gender and race.**
+- *Claude's, waiting:* the filter is set for each person and always holds. Your ticket promises one fighting skill of 4★ or more (Melee, Ranged or Magic: v5's `founderLean`). The companions' tickets are plain, but one promises Cooking and the other Leadership, at any star (v5's `starterSkills`). What a recruit's AI call picks (background, style, move, archetype) the engine picks, as with the AI off. Everything shows at once, no covers as in the foyer, since a player may roll fifty times. Whoever is rolled away is gone.
+
 ### The companions
 
 - Not made, only rolled, as in RimWorld, as many as the scenario gives (906, 2902). Today two.
@@ -64,12 +70,16 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 
 ### Home
 
-- The player clicks the base's spot on the scenario's one map (451, 453). Its land gives one gatherer +10% and another −10%; plains nothing. The spot under the cursor shows both; water can't be picked. v5 picks it by chance only because it has no such screen. The map itself: [world-map.artifact.html](world-map.artifact.html).
+- The player clicks the base's spot on the scenario's one map (451, 453). Its land gives one gatherer +10% and another −10%; plains nothing. The spot under the cursor shows both; water can't be picked. v5 picks it by chance only because it has no such screen. 
+- **A spot is already picked** when the map opens; any land may be picked except the factions' towns; it is final, the fort never moves (2908).
+- **The spot also decides which events can come** (2908): by its land (357 of 2,157 events read it, some good, some bad) and by whose country it lies in. The picker shows the country beside the land. Events that read the country are still to write: the list has none, and the map already knows each spot's country (`FACTION_LAND`).
+- The map itself: [world-map.artifact.html](world-map.artifact.html).
 
 ### Name and flag
 
 - The name is filled in from 24 ideas, dice deal another, 28 letters, changed at any time, told to the AI (1617). Built in v5.
 - Each company has its own flag and the fort flies it (2812, 2817). **It is a background motif and an emblem, about 100 of each to pick from** (2902). Code makes the waving cloth from the drawn pieces: [flag-art.md](flag-art.md).
+- **Five picks** (2908): the motif, the emblem, two colours for the cloth, one for the emblem. About 16 fixed colours that suit the game; the emblem always has a dark outline. One die for the whole flag. All of it is open from the start, does nothing but show who you are, and can be changed at any time for free.
 
 ### The scenario
 
@@ -94,21 +104,16 @@ The designer's first words (2026-11-17): "scenario can be that your setting is a
 
 ## Proposed (Claude's, to be judged)
 
-1. **A roll is worth exactly your points.** Rolled with today's odds, but only people worth the budget are shown. Why: with these prices a founder rolled as in v5 is worth about 57 (the best of 20 rolls about 98) against 30 for building, so everybody would re-roll and nobody would build (E-0693 `worth.mjs`).
-2. **Companions are ordinary recruits, always worth 45,** a recruit's average (44.6). A re-roll changes who, not how strong. One die each, so one can be kept. Together they cover what the avatar lacks: a fighter, Cooking, Leadership.
-3. **The avatar keeps a merc's own limits on traits:** up to three of character, two of body, one mood. Bad traits then give 15 at most. Lowered attributes still give up to 40, so 85 points are possible on day one; left as ruled.
-4. **The look is picked from the finished people** (5,501 splashes with four faces, E-0564 and E-0646), those that suit the best skill first; free and offline, and no AI (2902). Once the game runs, a redraw is the same as any merc's. The look brings one of the 165 voices (E-0684), which can be changed.
-5. **The goals take the budget from 30 to 70 at Early Access;** the last 30 wait for the achievements.
-6. **The last avatar is offered again** in the next game: face, name and voice, the points to spend anew.
-7. **The flag's colours are free,** two for the cloth and one for the emblem; dice fill in a whole flag; it can be changed at any time, like the name.
-
-8. **Background, fighting style and move:** filled in to fit the skills, as for a recruit, and the player may pick another. Not in the try-out.
-9. **A scenario plays differently, not only reads differently:** the best first ten weeks are not the same in any two. Its card shows what it changes before the pick, in signs rather than a text.
+1. **The avatar keeps a merc's own limits on traits:** up to three of character, two of body, one mood. Bad traits then give 15 at most. Lowered attributes still give up to 40, so 85 points are possible on day one; left as ruled.
+2. **The look is picked from the finished people** (5,501 splashes with four faces, E-0564 and E-0646), those that suit the best skill first; free and offline, and no AI (2902). Once the game runs, a redraw is the same as any merc's. The look brings one of the 165 voices (E-0684), which can be changed.
+3. **The goals take the budget from 30 to 70 at Early Access;** the last 30 wait for the achievements.
+4. **The last avatar is offered again** in the next game: face, name and voice, the points to spend anew.
+5. **Background, fighting style and move:** filled in to fit the skills, as for a recruit, and the player may pick another. Not in the try-out.
+6. **A scenario plays differently, not only reads differently:** the best first ten weeks are not the same in any two. Its card shows what it changes before the pick, in signs rather than a text.
 
 ## Open
 
-- Proposals 1 and 2: is a roll, and a companion, always worth the same?
-- At 30 points the avatar starts weaker than v5's founder (about 57). Good, or start higher?
+- Creating starts at 30 points, a roll of yours is worth about 57 on average (E-0693): more points, or is creating for those who want one exact person?
 - May the avatar fight with Spirit, or not fight at all? (v5: Melee, Ranged or Magic. Claude: yes to both, a companion then fights.)
 - Goals to 70, or to 100?
 - How many handmade scenarios to ship after the first.
