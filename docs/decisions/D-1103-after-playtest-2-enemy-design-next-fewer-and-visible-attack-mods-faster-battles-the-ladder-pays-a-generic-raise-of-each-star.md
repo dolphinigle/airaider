@@ -6355,3 +6355,9 @@ Next: the remaining concept art (concept-art.md section 7).
 3198. **The Wasteland must work at every time of day and in every weather (2026-12-28, the designer).** "also for H do make sure it works with different time of day / weather". So its land is painted in even daylight, with no sun, rays, mist or glow in the picture; its darkness is the colour of its stone and ash, and the game adds sun, night, rain, fog and storm.
 
 3200. **The Great Hall below and the first rooms of tier 4 are accepted (2026-12-28, the designer, on E-0691 round 49).** "looks good". The other 77 rooms of tier 4 drawn after it (round 50), waiting for their look.
+
+3203. **The Plains' summer is accepted; the rest of the Plains follows (2026-12-28, the designer).** "plains look good. [...] go with plains with the rest i think." So spring, autumn, winter and the deep ground.
+
+3204. **The Wasteland H is almost good: one more level of parallax, and a ruin in the foreground at the left and the right (2026-12-28, the designer).** "wasteland i think need extra level of parallax. [...] for wasteland fix it first. but yes H is almost good, i think having a ruin in the foreground left/right area is a nice touch too, can you try?"
+
+3205. **Next lands: Forest, Jungle, Riverlands (2026-12-28, the designer).** "do forest next, taking care so the flowers arent as tall as the rooms", then "do jungle as well as riverlands too".
