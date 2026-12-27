@@ -1,0 +1,13 @@
+<style>#rm h1{font-size:28px}#rm .bar b{min-width:72px}#rm button[aria-pressed=true]{background:var(--go);border-color:var(--go);color:#fff}#rm .bar button{min-height:40px}#raw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px;margin-top:8px}#raw img{width:100%;height:auto;display:block;border-radius:8px;cursor:zoom-in}#big{border:0;padding:0;background:#111;max-width:98vw;max-height:98vh}#big img{display:block;max-width:98vw;max-height:98vh;cursor:zoom-out}#sty[hidden]{display:none}#sty{padding:10px 0;margin:0}#c{height:min(70vh,900px)}#lay table{border-collapse:collapse;width:100%}#lay td,#lay th{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}</style>
+<main id="rm">
+<h1>Rooms with one big thing and space to work</h1>
+<p>Every room has its own layout, written before it is drawn: its big thing, where that stands, and which floor stays open for the people and the decoration.</p>
+<div class="bar" id="sty" hidden><b>Focus</b></div>
+<div class="bar"><b>Tier</b><button id="q1">1, logs</button><button id="q4">4, white castle</button><b>People a room</b><button data-n="0">None</button><button data-n="1">1</button><button data-n="2">2</button><button data-n="5">5</button></div>
+<div class="bar"><b>Decoration</b><button id="d0">Empty slot</button><button id="d1">One a room</button><button id="dn">Swap them</button><b>See</b><button data-z="far">Far out</button><button data-z="fort">Whole fort</button><button data-z="three">Two rooms</button><button data-z="one">One room</button></div>
+<div id="wrap"><canvas id="c"></canvas><img id="ref" src="k/ground3.webp" alt="" hidden></div>
+<p class="small">Drag to move, wheel to zoom. <label><input type="checkbox" id="dk" checked> The game shades the rooms, so the frame stands in front</label></p>
+<h2>The layouts</h2><div id="lay"></div>
+<h2>As the artist painted them</h2><p class="small">The frame in these is the artist's copy; the game keeps its own. Press one to see it large.</p><div id="raw"></div><dialog id="big"><img alt=""></dialog>
+<div hidden><nav><button data-t="demo" aria-selected="true"></button></nav><section id="demo"></section><section id="side"></section><section id="table"></section><section id="art"></section><section id="how"></section><section id="kit"></section><div id="sets"></div><p id="note"></p><button id="hold"></button><!--OLD--></div>
+</main>
