@@ -137,5 +137,385 @@
    ]
   ],
   "do": "Two small blurred places are mended. RIGHT red line: the river there is half buried under a smear of sand. Paint it as one clear blue river of the same width as on its left and its right, with a clean green bank above and a clean sandy bank below, so that it runs on without a break. LEFT red lines: a blurred patch of mountains. Paint it as crisp grey rocky mountains like the ones round it."
+ },
+ {
+  "name": "bridge",
+  "round": 3,
+  "at": [
+   33,
+   60
+  ],
+  "take": [
+   0.3,
+   1.6
+  ],
+  "area": [
+   [
+    [
+     29.9,
+     58.0
+    ],
+    [
+     34.1,
+     58.0
+    ],
+    [
+     34.1,
+     61.9
+    ],
+    [
+     29.9,
+     61.9
+    ]
+   ]
+  ],
+  "lines": [
+   [
+    [
+     32,
+     61.6
+    ],
+    [
+     31.7,
+     62.6
+    ],
+    [
+     32.8,
+     63.5
+    ],
+    [
+     34,
+     64.5
+    ]
+   ]
+  ],
+  "do": "Inside the red outline, a giant stone bridge is built over the river. It starts at the city's south gatehouse with the two blue banners and runs straight down over the whole river to the far bank: broad enough for wagons, pale stone, three great arches with the blue water running through under them, thick parapets, a pair of low towers with small blue flags at its far end. From its far end a well-trodden dirt road runs on along the red line into the dry yellow land of the orcs and joins the dirt track there. The broken bridge stump on the river is gone. The river stays one unbroken river of the same width on both sides of the bridge.",
+  "whole": 5
+ },
+ {
+  "name": "night",
+  "round": 3,
+  "at": [
+   56,
+   26
+  ],
+  "take": [
+   1.3,
+   3.2
+  ],
+  "lines": [
+   [
+    [
+     54.6,
+     15.8
+    ],
+    [
+     55.3,
+     18.4
+    ],
+    [
+     56.1,
+     21
+    ],
+    [
+     56.5,
+     23.8
+    ],
+    [
+     56.3,
+     26.4
+    ],
+    [
+     56.9,
+     28.6
+    ],
+    [
+     56.2,
+     30.1
+    ],
+    [
+     55,
+     31.1
+    ],
+    [
+     53.6,
+     31.9
+    ]
+   ]
+  ],
+  "do": "Along the red line the dark violet-roofed city on the left meets the grey snowy mountains on the right, and the two are badly stuck together: houses are cut off, and lower down there is a hazy patch. Paint this meeting anew: every house at the edge is whole, the city ends with one continuous dark stone city wall with a few pointed violet-roofed watchtowers, and outside the wall the mountains rise at once from rocky foothills with dark pines, crisp and clear. At the lower end the river comes as a clear small stream out of the rocks at the foot of the mountains.",
+  "whole": 4.5
+ },
+ {
+  "name": "boat",
+  "round": 3,
+  "at": [
+   98,
+   20
+  ],
+  "take": [
+   0.8,
+   2.0
+  ],
+  "marks": "red and yellow lines",
+  "lines": [
+   [
+    [
+     105,
+     10.6
+    ],
+    [
+     104.8,
+     11.9
+    ],
+    [
+     104,
+     13.2
+    ],
+    [
+     103,
+     14.5
+    ],
+    [
+     102.1,
+     16
+    ],
+    [
+     101.5,
+     17.6
+    ],
+    [
+     100.6,
+     19
+    ],
+    [
+     99.6,
+     20.4
+    ],
+    [
+     98.9,
+     21.8
+    ],
+    [
+     98.4,
+     23.4
+    ],
+    [
+     98,
+     25
+    ],
+    [
+     98.1,
+     26.6
+    ],
+    [
+     97.7,
+     28.2
+    ],
+    [
+     97.3,
+     29.6
+    ],
+    [
+     97,
+     31.6
+    ]
+   ]
+  ],
+  "gone": [
+   [
+    [
+     90.7,
+     29.6
+    ],
+    [
+     90.9,
+     30.5
+    ],
+    [
+     90.6,
+     31.3
+    ]
+   ]
+  ],
+  "more": " No yellow in the result.",
+  "do": "RED line: the border river between the grey dead land on the left and the green elf land on the right. It is broken, thin and half hidden in places and does not reach the sea. Paint it as one clear blue river of even width along the whole red line: it springs from the rocks at the foot of the mountains at the bottom, runs up between the two lands without any break, and opens into the sea at the top through a gap in the coast. Trees and banks stand beside it, never over it. YELLOW line: a stray bit of river among the mountains below the dark lake. Take it away; grey rocky mountain is there instead.",
+  "whole": 3.5
+ },
+ {
+  "name": "noriver",
+  "round": 3,
+  "at": [
+   116,
+   56
+  ],
+  "take": [
+   0.9,
+   2.3
+  ],
+  "lines": [
+   [
+    [
+     100.64,
+     55.8
+    ],
+    [
+     102.2,
+     55.92
+    ],
+    [
+     103.92,
+     55.6
+    ]
+   ],
+   [
+    [
+     109.68,
+     55.76
+    ],
+    [
+     111.0,
+     55.52
+    ],
+    [
+     112.08,
+     55.4
+    ]
+   ],
+   [
+    [
+     119.12,
+     56.72
+    ],
+    [
+     121.0,
+     57.8
+    ],
+    [
+     122.8,
+     58.28
+    ],
+    [
+     124.6,
+     58.08
+    ],
+    [
+     126.4,
+     57.52
+    ],
+    [
+     128.0,
+     56.88
+    ],
+    [
+     129.8,
+     56.72
+    ],
+    [
+     131.52,
+     57.04
+    ]
+   ]
+  ],
+  "do": "There is no river between the green land and the desert any more: the long stone wall is the border. Take away every piece of river under the red lines. LEFT and MIDDLE lines: grey rocky mountains close over them, like the ones round them. RIGHT line: the strip of grass, bushes and pink blossom trees below the wall comes down to it and changes there into the golden sand of the desert, and before the big sandstone city the sand runs up to the city wall and its cat gate. The sea bay at the far right end keeps its shape and is closed off by a sandy shore. The stone wall itself, its watchtowers, the red temple and the city stay exactly as they are."
+ },
+ {
+  "name": "elfbridge",
+  "round": 3,
+  "at": [
+   119.5,
+   30
+  ],
+  "take": [
+   0.75,
+   1.9
+  ],
+  "marks": "red and yellow lines",
+  "more": " No yellow in the result.",
+  "lines": [
+   [
+    [
+     105.92,
+     35.2
+    ],
+    [
+     108.52,
+     33.8
+    ],
+    [
+     111.12,
+     32.92
+    ],
+    [
+     113.52,
+     33.0
+    ],
+    [
+     115.72,
+     33.32
+    ],
+    [
+     117.52,
+     33.4
+    ],
+    [
+     120.52,
+     32.4
+    ],
+    [
+     122.52,
+     31.4
+    ],
+    [
+     124.52,
+     30.68
+    ],
+    [
+     127.12,
+     29.88
+    ],
+    [
+     129.52,
+     29.4
+    ],
+    [
+     132.32,
+     28.28
+    ]
+   ]
+  ],
+  "gone": [
+   [
+    [
+     126.32,
+     28.4
+    ],
+    [
+     127.12,
+     29.68
+    ],
+    [
+     127.92,
+     30.28
+    ],
+    [
+     126.72,
+     31.2
+    ],
+    [
+     125.12,
+     31.6
+    ],
+    [
+     124.12,
+     32.4
+    ],
+    [
+     123.32,
+     33.4
+    ]
+   ]
+  ],
+  "do": "RED line: the border river below the elves' city. It is uneven and smeared in places. Paint it as one clear blue river of even width along the whole red line, with clean banks, without any break. The small arched wooden bridge over it further left stays. YELLOW line: a road. The path that comes down from the elves' city meets the river here. Paint a fine arched elven bridge of pale wood and white stone with small lanterns over the river there, clearly bigger than the small muddy bridge that is there now, which goes. From the bridge's far end a clear dirt road runs on along the yellow line into the land south of the river and joins the paths there, so that one can walk from the elves' city over the bridge to that land."
  }
 ]

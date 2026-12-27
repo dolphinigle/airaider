@@ -78,7 +78,7 @@ Everything is filled in when it opens; one click begins (2925).
 ### Home
 
 - The player clicks the base's spot on the scenario's one map (451, 453). Its land gives one gatherer +10% and another −10%; plains nothing. The spot under the cursor shows both; water can't be picked. v5 picks it by chance only because it has no such screen. 
-- **A spot is already picked** when the map opens; any land may be picked except the factions' towns; it is final, the fort never moves (2908).
+- **A spot is already picked** when the map opens; any land may be picked except inside a city; it is final, the fort never moves (2908). **No fort inside any "city" zone of the world map** (3180): the whole ground of each great city, not only its headquarters. There are twelve: the royal city, the vampires' night city, the closed dead city, the jarl's town, the gilded city, the red city of hell, the imperial city, the bazaar city, the slavers' city, the slime city, the elves' tree city, the island city (E-0704).
 - **The spot also decides which events can come** (2908): by its land (357 of 2,157 events read it, some good, some bad) and by whose country it lies in. The picker shows the country beside the land. Events that read the country are still to write: the list has none, and the map already knows each spot's country (`FACTION_LAND`).
 - The map itself: [world-map.artifact.html](world-map.artifact.html).
 
