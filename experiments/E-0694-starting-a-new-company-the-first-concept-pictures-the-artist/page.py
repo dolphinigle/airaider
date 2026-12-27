@@ -4,17 +4,20 @@ from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); N = glob.glob(H + '/../E-0693*')[0]; O = N + '/raw/page/c'; os.makedirs(O, exist_ok=True)
 SCR = [('start', 'The whole start on one screen'), ('scen', 'The story and how hard'), ('roll', 'You: roll'), ('make', 'You: create from scratch'), ('comp', 'Companions'), ('home', 'Home on the map'), ('flag', 'Name and flag')]
 HOW = dict(paper='made of paper and print', scene='a place in the world', person='everything gathered round the person')
-h = ''
-for i, (k, t) in enumerate(SCR, 1):
-    fig = ''
-    for j, how in enumerate(HOW):
-        f = f'{H}/raw/pics/{k}-{how}.png'; m = f[:-4] + '-2.png'; f = m if os.path.exists(m) else f  # -2: a mended one
-        if not os.path.exists(f): continue
-        Image.open(f).convert('RGB').save(f'{O}/{k}-{how}.webp', quality=92); no = f'{i}{"ABC"[j]}'
-        fig += f'<figure><button class="zo" aria-label="Enlarge {no}"><img src="c/{k}-{how}.webp" width="1672" height="941" loading="lazy" alt="{t}, {HOW[how]}"></button><figcaption><b>{no}</b> {HOW[how]}</figcaption></figure>'
-    h += f'<h2>{i}. {t}</h2><div class="cp">{fig}</div>\n'
+def pic(k, how, no, cap, ver=''):
+    fs = [f'{H}/raw/pics/{k}-{how}{v}.png' for v in (ver, '-2', '') if v is not None]; f = next(x for x in fs if os.path.exists(x)) if ver else next(x for x in (f'{H}/raw/pics/{k}-{how}{v}.png' for v in (('-2', '') if k in ('flag', 'scen') else ('',))) if os.path.exists(x))
+    o = f'{k}-{how}{ver}.webp'; Image.open(f).convert('RGB').save(f'{O}/{o}', quality=92)
+    return f'<figure><button class="zo" aria-label="Enlarge {no}"><img src="c/{o}" width="1672" height="941" loading="lazy" alt="{cap}"></button><figcaption><b>{no}</b> {cap}</figcaption></figure>'
+h = ''.join(f'<h2>{i}. {t}</h2><div class="cp">{pic(k, w, no, c, v)}</div>' for i, (t, k, w, no, c, v) in enumerate([
+    ('The story and how hard', 'scen', 'paper', '2A', 'as picked', ''), ('You: roll', 'roll', 'scene', '3B', 'as picked', ''), ('You: create from scratch', 'make', 'scene', '4B', 'the idea; its new interface is in the next tab, to click', ''),
+    ('Companions', 'comp', 'paper', '5A', 'new: every skill, the five attributes, traits, people', '-2'), ('Home on the map', 'home', 'paper', '6A', 'as picked; the world map is a colour woodcut', ''), ('Name and flag', 'flag', 'paper', '7A', 'my pick of the two: paper, like the steps before it', ''), ('Look it over and begin', 'start', 'scene', '1B', 'new: the last page, without dice', '-3')], 1))
+old = ''.join(f'<h2>{i}. {t}</h2><div class="cp">' + ''.join(pic(k, how, f'{i}{"ABC"[j]}', HOW[how]) for j, how in enumerate(HOW) if os.path.exists(f'{H}/raw/pics/{k}-{how}.png')) + '</div>' for i, (k, t) in enumerate(SCR, 1))
 CSS = '.cp{display:grid;gap:22px}.cp figure{margin:0}.cp img{display:block;width:100%;height:auto;border-radius:8px}.zo{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.cp figcaption{margin-top:6px}#big{border:0;padding:0;background:none;max-width:98vw;max-height:98vh}#big::backdrop{background:#000c}#big img{display:block;max-width:98vw;max-height:98vh;cursor:zoom-out}main:has(#tc:not([hidden])){max-width:1500px}'
-B = f'<!--c--><style>{CSS}</style><section id="tc" data-t="Concept art"><p class="so">The artist\'s own first ideas. It got the feel of our screens, our people and what the player does; the layouts are its own. Names, numbers and pictures on them are examples.</p>{h}<dialog id="big" aria-label="Enlarged picture"><img alt=""></dialog></section><script>addEventListener("click",e=>{{const z=e.target.closest(".zo"),d=document.getElementById("big");if(z){{d.firstChild.src=z.firstChild.src;d.firstChild.alt=z.firstChild.alt;d.showModal()}}else if(e.target.closest("#big"))d.close()}})</script><!--/c-->\n'
-p = N + '/page/index.html'; s = re.sub(r'<!--c-->.*?<!--/c-->\n', '', open(p).read(), flags=re.S); s = s.replace('<section id="t0"', B + '<section id="t0"', 1).replace('id="t0" data-t="The start">', 'id="t0" data-t="The start" hidden>'); open(p, 'w').write(s)
+mk = {e: open(f'{H}/mock/make.{e}').read() for e in ('css', 'html', 'js')}
+open(N + '/raw/page/make.js', 'w').write(mk['js'])
+MOCK = f'<!--m--><style>{mk["css"]}main:has(#tmk:not([hidden])){{max-width:1920px}}</style><section id="tmk" data-t="Create: click it" hidden><p class="so">Press a skill or a number: its levels stand there as stacks of coins. Press a stack to buy it. Points to try: <span class="bud" style="display:inline-flex"><button data-has="40" aria-pressed="true">40</button><button data-has="100" aria-pressed="false">100</button><button data-has="160" aria-pressed="false">160</button></span> <span class="bud" style="display:inline-flex"><button id="mkclear">Start empty</button></span></p>{mk["html"]}</section><!--/m-->\n'
+OLD = f'<!--o--><section id="to" data-t="First ideas" hidden>{old}</section><!--/o-->\n'
+B = f'<!--c--><style>{CSS}</style><section id="tc" data-t="Concept art"><p class="so">The start as steps, with the pictures you picked. Names and numbers on them are examples.</p>{h}<dialog id="big" aria-label="Enlarged picture"><img alt=""></dialog></section><script>addEventListener("click",e=>{{const z=e.target.closest(".zo"),d=document.getElementById("big");if(z){{d.firstChild.src=z.firstChild.src;d.firstChild.alt=z.firstChild.alt;d.showModal()}}else if(e.target.closest("#big"))d.close()}})</script><!--/c-->\n'
+p = N + '/page/index.html'; s = re.sub(r'<!--o-->.*?<!--/o-->\n', '', re.sub(r'<!--m-->.*?<!--/m-->\n', '', re.sub(r'<!--c-->.*?<!--/c-->\n', '', open(p).read(), flags=re.S), flags=re.S), flags=re.S); s = s.replace('<section id="t0"', B + MOCK + OLD + '<section id="t0"', 1).replace('id="t0" data-t="The start">', 'id="t0" data-t="The start" hidden>'); s = s.replace('<script src="page.js"></script></body>', '<script src="page.js"></script><script src="m/icons.js"></script><script src="make.js"></script></body>'); open(p, 'w').write(s)
 for f in ('index.html', 'page.js', 'roll.js'): shutil.copy(f'{N}/page/{f}', f'{N}/raw/page/{f}')
 print(sorted(os.listdir(O)))
