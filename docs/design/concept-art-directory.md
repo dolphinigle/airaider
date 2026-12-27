@@ -201,7 +201,7 @@
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
 | Done | Fortune (tickets waiting) | The unopened recruits, captives, relics and treasure chests; Open 5 | `opening/fortune.jpg` | Says where each comes from, no level (points 2955 to 2957). Where on the fort it opens from is still open | Unknowns.tsx:26 |
-| Done | The reveal | Up to five together, the big card for 4 and 5 stars | `opening/reveal-1-before.jpg` and 5 more | To add: where each comes from (point 2685) | pull.tsx:155, 276 |
+| Done | The reveal | Up to five together, treasure chests too; the big card for 4 and 5 stars | `opening/reveal-1-before.jpg` and 8 more | To add: where each comes from (point 2685) | pull.tsx:155, 276 |
 | Done | Who stays | Hire, dismiss, capture, let go, on paper | `opening/stays-1-recruit.jpg`, `opening/stays-2-captive.jpg`, `opening/stays-3-marked.jpg`, `opening/stays-4-no-bed-free.jpg` | To add: where each comes from (point 2685) | Unknowns.tsx:71 |
 | Done | The covers and the foyer | Cloaks, cages, wrapped relics; six foyers | `opening/covers-1.jpg` and 14 more |  |  |
 | Done | Lootbox | From landing to the best find | `lootbox/open-1-lands.jpg` and 8 more |  | BoxReveal.tsx:80 |

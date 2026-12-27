@@ -639,3 +639,5 @@ Rules:
 - **"One ink, no colour" in a prompt spreads to the whole page.** Say first that the page is in full colour and list what is coloured, then what alone is brown. (E-0669)
 - **To match a drawing's hand, attach the others at the same scale.** Style words alone gave lines twice as thick; one drawing of all ornaments at once kept the hand and lost the places. (E-0669)
 - **A colour that carries meaning must stand in the plan picture itself.** "A tint of its border's colour" in words gave two grey and blue people a purple ground, the colour of another rarity; tinted in the plan it came out right. (E-0669)
+- **A picture's proportions come from a picture, not from words.** A frieze asked for as nine times as wide as high came out at 3.4; a plain grey band of the wanted shape on a second attached sheet brought it to 5.2. (E-0695)
+- **To change one thing in an accepted screen, paste the new thing into the accepted picture and give three pictures:** the paste-up, the accepted screen, the thing alone. People, words and numbers stayed the same in all five repaints. (E-0695)

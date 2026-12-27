@@ -2,10 +2,10 @@
 id: E-0695
 title: Tickets waiting, for v6: the unopened recruits, captives and relics, as concept pictures
 date: 2026-12-27
-status: running
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: Where do unopened recruits, captives and relics wait, and what must the player see of each before opening?
-verdict:
+verdict: "On a page of its own, Fortune: covered cards and closed chests with stars, leans and where each comes from, no level; five open together on the reveal screen, chests too, their finds on loot cards. Accepted (points 2956, 2961)."
 decisions: [D-1103]
 commit:
 ---
@@ -40,4 +40,4 @@ Haiku found "75%" on the border of two small cards and the grey card pinkish: re
 
 **Final:** "remove that "lv 8" though / these dont have levels" (point 2957): the tag painted out (`prompts/page-f2`), and the man climbing the wheel, who could pass for a boy (Haiku), drawn again as a bearded knight (`prompts/frieze3`); both laid into `page-f` by `mock/lay3.py` -> `raw/pics/fortune.png` = `docs/img/concept-art/opening/fortune.jpg`.
 
-**Round 5: the reveal with treasure chests.** Plans: the accepted reveal pictures with the 3-star chest pasted in Runa's place (`mock/reveal.html`, `mock/reveal.mjs`); painted from plan, accepted picture and the chest alone (`prompts/reveal-before`, `-burst`, `-end`). A chest below 4 stars bursts with the others and gets a small plate (gold, finds); at the end a short card with what was in it. **"good except for the treasure chest -- the reward is in the form of color coded cards" (point 2959):** plate and card replaced by the loot cards of the lootbox's opening (`prompts/reveal-burst2`, `reveal-end2`; plan with the accepted cards pasted in, `raw/plan/cards.png` as third picture). Haiku: clean; the flying cloak's tip passes behind the blue card. Shown, waiting for the word to save.
+**Round 5: the reveal with treasure chests.** Plans: the accepted reveal pictures with the 3-star chest pasted in Runa's place (`mock/reveal.html`, `mock/reveal.mjs`); painted from plan, accepted picture and the chest alone (`prompts/reveal-before`, `-burst`, `-end`). A chest below 4 stars bursts with the others and gets a small plate (gold, finds); at the end a short card with what was in it. **"good except for the treasure chest -- the reward is in the form of color coded cards" (point 2959):** plate and card replaced by the loot cards of the lootbox's opening (`prompts/reveal-burst2`, `reveal-end2`; plan with the accepted cards pasted in, `raw/plan/cards.png` as third picture). Haiku: clean; the flying cloak's tip passes behind the blue card. **Accepted: "yes they are good. save and record." (point 2961)** -> `docs/img/concept-art/opening/reveal-chest-1-before`, `-2-burst`, `-3-end.jpg`.
