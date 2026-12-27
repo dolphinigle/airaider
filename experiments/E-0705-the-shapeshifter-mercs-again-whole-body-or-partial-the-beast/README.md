@@ -29,6 +29,9 @@ The designer, on the page of all 48: "sprites are almost all wrong", "most of th
 
 - **The beast is a real animal** (the designer on the first two: "pls note the bear is ana ctual bear, right now its almost a bear anthro on the splash same with the nordic guy"). Both drawn again: a bear on all fours with only the claw necklace, a stag on four legs with the cloak over its back; the first two in `raw/pics/was/`. Haiku: real animals both. Claude uses this for the whole entire-body group.
 
+- **The two sheets** (2026-12-27, waiting for the designer): prompts `sheet-northerner-man-1` and `-3` = the E-0646 texts with new angry / celebrate, wind-up and attack lines, "In pictures 1 to 12 he is fully human", and "the bear behind him is his other form: take its look for pictures 13 and 14 only". Input: the left 75% of the new splash. Haiku: half man half beast in the wind-up, a real bear and a real stag in the attack, much bigger than the man, human everywhere else, nothing cut off.
+- The combat thralls' table is being written by a subagent in its own checkout, without the 24 Beast form thralls.
+
 ## Next
 
-The beekeeper's sheet from his new splash, then one partial merc (Japanese raven suggested), then the rest of the texts.
+The designer on the two sheets; one beast-person and one partial merc (Japanese raven suggested) as the next pilots; then the rest of the texts, and the 24 Beast form thralls.
