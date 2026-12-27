@@ -33,3 +33,11 @@ One example, eight waiting, in two versions. `python3 mock/assets.py` gathers ac
 Haiku found "75%" on the border of two small cards and the grey card pinkish: repainted (`page-c2`), only those three cards laid in (`mock/lay.py`) -> `raw/pics/page-c-final.png`, checked again, clean.
 
 **Round 3:** treasure chests on the same page (point 2949). Plan `mock/index.html#d`, prompt `page-d`; only the chests' part and the fifth card's last line (now "Elven Woods", so that no card says "Lootbox") laid in by `mock/lay2.py` -> `raw/pics/page-d-final.png`. The page is done once its name is picked (point 2950); then the reveal screen with chests.
+
+**Round 4: Fortune.** "Fortuen with the wheel of fortune icon sounds good"; "you definitely want woodchip on the top right to the title with wheel of fortune aesthetics" (point 2955). Icon: four wheels on one sheet (`prompts/icon-wheel`, `draw-icon.sh`), number 2 taken (Haiku at small size: the only one that is no cart or ship's wheel) -> `raw/pics/wheel-2.png`. Woodcut: `prompts/frieze2`, a long low procession to the wheel; the first (`frieze`) came out 3.4 times as wide as high although the words said nine: **a grey band on a blank sheet as the second attached picture (`raw/plan/band.png`) got it to 5.2.** The page painted twice from plans `#e` and `#f`: chests on their own with an Open each (`page-e`), or among the five (`page-f`), as "redo the reveal to allow lootboxes" points to. Shown; waiting for the pick, 1 (= f, Claude's) or 2 (= e).
+
+**Accepted: 1, `page-f` (point 2956).** Next: the reveal screen with chests.
+
+**Final:** "remove that "lv 8" though / these dont have levels" (point 2957): the tag painted out (`prompts/page-f2`), and the man climbing the wheel, who could pass for a boy (Haiku), drawn again as a bearded knight (`prompts/frieze3`); both laid into `page-f` by `mock/lay3.py` -> `raw/pics/fortune.png` = `docs/img/concept-art/opening/fortune.jpg`.
+
+**Round 5: the reveal with treasure chests.** Plans: the accepted reveal pictures with the 3-star chest pasted in Runa's place (`mock/reveal.html`, `mock/reveal.mjs`); painted from plan, accepted picture and the chest alone (`prompts/reveal-before`, `-burst`, `-end`). A chest below 4 stars bursts with the others and gets a small plate (gold, finds); at the end a short card with what was in it.

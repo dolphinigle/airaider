@@ -72,7 +72,7 @@ D | War Room | The mix of quests, Hunt for, Do not drop | screens/building-14-wa
 D | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | screens/building-13-embassy.jpg, screens/building-13-embassy-faction.jpg, screens/building-13-embassy-upgrades.jpg | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123
 D | Warehouse | What spoils, the relic combinator | screens/building-5-warehouse.jpg | | Building.tsx:428
 T | Woodcuts behind the buildings' sheets | Each building's own engraved drawing; three of 53 drawn | | FT-141 | 
-D | Warehouse: lootboxes | The boxes waiting | screens/building-5-warehouse-lootboxes.jpg, lootbox/warehouse-list.jpg | |
+D | Warehouse: lootboxes | The boxes waiting | screens/building-5-warehouse-lootboxes.jpg, lootbox/warehouse-list.jpg | Replaced by Fortune (point 2956) |
 T | Arsenal | The battle items unlocked, who can carry each, what it takes and does | | KEY, with the battle item for a merc (pt 2879) | Building.tsx:450
 T | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender | | One picture for both (pt 2567) | Building.tsx:240, 266
 P | Contracts Office | Its notices and their state | screens/quest-1-selection.jpg | The notes stand on the quest board; the office's own room is not drawn | Contracts.tsx:169
@@ -162,7 +162,7 @@ L | Chronicle | The company's bigger moments, season by season | | Later, togeth
 L | Memorial | Everyone who is gone: who they were, how they went, how long they stayed | | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175
 
 ## Opening the unknown
-T | Tickets waiting | The unopened recruits, captives and relics, Open, Open all | | Each says where it comes from: which quest, a lootbox, a Prestige step (point 2685). Where it opens from is still open. KEY (pt 2879) | Unknowns.tsx:26
+D | Fortune (tickets waiting) | The unopened recruits, captives, relics and treasure chests; Open 5 | opening/fortune.jpg | Says where each comes from, no level (points 2955 to 2957). Where on the fort it opens from is still open | Unknowns.tsx:26
 D | The reveal | Up to five together, the big card for 4 and 5 stars | opening/reveal-*.jpg | To add: where each comes from (point 2685) | pull.tsx:155, 276
 D | Who stays | Hire, dismiss, capture, let go, on paper | opening/stays-*.jpg | To add: where each comes from (point 2685) | Unknowns.tsx:71
 D | The covers and the foyer | Cloaks, cages, wrapped relics; six foyers | opening/covers-*.jpg, opening/sitting-*.jpg, opening/tiers-*.jpg, opening/captives.jpg, opening/relics.jpg, opening/foyer-T*.jpg | |

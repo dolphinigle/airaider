@@ -981,7 +981,7 @@ The designer (2026-12-25), verbatim: "ok make sure everything is written down et
 
 **Status:** open, v6; the boxes' art, the motion and the sounds are done, most items' own pictures are not · **Reported:** 2026-12-25 (D-1103 points 2356, 2366, 2372, 2373, 2379, 2381)
 
-The designer (2026-12-25), verbatim: "and since you already drew the chests etc, pls also put it in notice so the implementor knows what to do". A won box waits on the Warehouse's Lootboxes tab until the player opens it, one at a time; it opens in the fort's foyer and its finds come up on cards. **Start at [concept-art.md, "The lootbox: notes for the v6 implementor"](design/concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118):** the rules, the files, the steps with their times and sounds. Art: `docs/img/concept-art/lootbox/boxes/`.
+The designer (2026-12-25), verbatim: "and since you already drew the chests etc, pls also put it in notice so the implementor knows what to do". **Changed 2026-12-27 (points 2949, 2956): it waits on the page Fortune and opens there with recruits, captives and relics, up to five together.** Before: a won box waits on the Warehouse's Lootboxes tab until the player opens it, one at a time; it opens in the fort's foyer and its finds come up on cards. **Start at [concept-art.md, "The lootbox: notes for the v6 implementor"](design/concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118):** the rules, the files, the steps with their times and sounds. Art: `docs/img/concept-art/lootbox/boxes/`.
 
 ## FT-119 — v6: loot on cards on every screen
 

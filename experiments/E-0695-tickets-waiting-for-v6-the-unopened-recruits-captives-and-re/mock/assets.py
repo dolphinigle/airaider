@@ -11,3 +11,7 @@ for k, n in dict(magic='Skills and attributes / Magic', melee='Skills and attrib
     Image.open(f'{I0}raw/cut/{W[n]}.webp').convert('RGBA').resize((176, 176), Image.LANCZOS).save(f'{O}{k}.webp', quality=90)
 Image.open(C + 'opening/foyer-T3.jpg').convert('RGB').resize((1920, 1080), Image.LANCZOS).save(O + 'foyer.webp', quality=90)
 open('mock/size.js', 'w').write('window.H=' + json.dumps(H) + ';\n'); print(H)
+# round 4: the wheel of the title and the frieze beside it (prompts/icon-wheel, prompts/frieze3), its ink toned to the Morale page's sepia (E-0690 wood())
+import numpy as np
+Image.open('raw/pics/wheel-2.png').save(O + 'wheel.webp', quality=92); im = Image.open('raw/pics/frieze3.png').convert('RGB'); x = np.asarray(im).astype(float); m = x.min(2) < 215; r, c = np.where(m.mean(1) > .002)[0], np.where(m.any(0))[0]; d = 255 - x; ink = np.array([.700, .577, .453]) * 255
+Image.fromarray(np.clip(255 - d * ((255 - ink) / d[m].mean(0)), 0, 255).astype('u1')).crop((c[0], r[0], c[-1] + 1, r[-1] + 1)).save(O + 'frieze.webp', quality=92)
