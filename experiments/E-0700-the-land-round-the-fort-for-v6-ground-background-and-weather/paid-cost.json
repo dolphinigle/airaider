@@ -1,0 +1,56 @@
+[
+ {
+  "id": "paid-taiga-front-fromcodex",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1687,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 187
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3642
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-taiga-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1607,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 107
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3562
+  },
+  "usd": 0.0712
+ },
+ {
+  "id": "paid-taiga-front-fromopenai",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1687,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 187
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3642
+  },
+  "usd": 0.0716
+ }
+]

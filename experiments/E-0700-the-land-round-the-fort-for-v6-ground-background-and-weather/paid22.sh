@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; python3 paid.py paid-taiga-front-fromcodex 3840x1600 raw/pics/whole-taiga6.png & python3 paid.py paid-taiga-whole 3840x1600 raw/pics/whole-taiga6.png; [ -f raw/pics/paid-taiga-whole.png ] && python3 paid.py paid-taiga-front-fromopenai 3840x1600 raw/pics/paid-taiga-whole.png; wait

@@ -31,7 +31,7 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
    - **No lone building** (pt 3086): no single house, tower, windmill, monastery or tent camp. A big city is fine. *Kept (C): villages, and old ruins such as the jungle's pyramid.*
    - **Nothing is paid for until the low-resolution strips are accepted in the moving scene** (pts 3109, 3111). **First the whole country with its road is painted from scratch as one wide picture, without the fort, with only the country's accepted fort picture attached (pt 3132); then three calls, each with that picture attached and a short prompt, take out the front, the middle and the back** (tried on the Taiga: every layer within 1 px of its place, round 21) (pt 3131, replacing the block plans of pt 3116; E-0700 round 19). *(C): the first paid strip is measured before the others are paid for.*
    - **A far layer is judged as a background, at the size it is seen** (pt 3126): calm, big shapes and soft contrast, darker or paler as a whole, never prettiest close by. **Its prompt is short:** what it is, that it is a far background layer, one line of style; the plan gives only the outline (E-0700 round 18, `short.py`). Near trees left in a far plan come back as giants.
-1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes, **at quality high, not max, and only once the designer says go** (pt 3119). About $0.11 a picture, an estimate.
+1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes, **at quality high, not max, and only once the designer says go** (pt 3119). About $0.07 a picture (measured).
 2. **A slice of the real fort with its people stands at the left of the near, middle and ground plans; it is cut off afterwards** (pt 3076). Without it, ferns came out taller than people.
 3. **Say sizes by those people:** grass to the ankles, ferns to the knees, bushes to the chest, a near oak three floors high, a middle tree one and a half; leaves as masses. The far land needs no slice.
 4. **Ground (the lower part of the near strip):** the plan is flat brown below the line of the fort's foot. The surface is a thin edge on that line; from there down it is solid earth, dark and calm (pt 3065).
@@ -45,8 +45,8 @@ The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, cl
 
 | | Pictures | About |
 |---|---|---|
-| One panorama: 3 strips x 4 seasons, 3840 x 1280, the near one 3840 x 1600 (quality high; an estimate) | 12 | $1.40 to $1.80 |
-| All 13 countries | 156 | $18 to $23 |
+| One panorama: 3 layers x 4 seasons, all 3840 x 1600 so that they fit on each other (quality high, about $0.07 each, measured in E-0700 round 22) | 12 | about $0.90 |
+| All 13 countries, at most (fewer where a country has fewer seasons) | 156 | about $11 |
 
 An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. Most countries need all four seasons (pt 3067); one that does not costs less.
 

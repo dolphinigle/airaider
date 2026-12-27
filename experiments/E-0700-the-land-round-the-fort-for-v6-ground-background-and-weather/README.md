@@ -182,7 +182,7 @@ Only the accepted Taiga picture (the cut-open fort in its land) is attached; abo
 - `pathwidth.py` measures the path, `standin.py` stands the real fort in: through the Gate the path fills about half the opening, in the middle, and meets the floor.
 - On the page: A (5), B (6), each also with the fort. The ground's cut edge lies at 767 units instead of 748, so the picture slides up by about 2% in the scene.
 
-### Round 21: B split into front, middle and back (point 3133). Waiting for the designer
+### Round 21: B split into front, middle and back (point 3133). Good, but for the water, which is Godot's to make (point 3135)
 
 Three calls, each with B attached and nothing else, 131 to 143 words (`prompts/sp-taiga-<layer>1.txt`): what the layer is, "keep this layer exactly as it is in the picture", where it runs on behind what hides it, the rest flat magenta. Codex, 1944 x 809, two takes each.
 - **All six kept their places:** shift 0 to 1 px, size 0.999 to 1.000 for front and middle (`splitcheck.py`, blocks of the layer looked for in the whole picture). No other way of this experiment came near.
@@ -191,6 +191,14 @@ Three calls, each with B attached and nothing else, 131 to 143 words (`prompts/s
 - **Against B:** the front looks the same; sky and lake are the game's own, so the painted clouds and their mirror image are missing.
 
 **The recipe for every country:** accepted fort picture > the whole land from scratch, that picture attached > the designer picks > three calls, the picked picture attached > `splitcheck.py`, `cutsplit.py`.
+
+### Round 22: the first paid pictures, full size (point 3137). Waiting for the designer's pick
+
+`paid.py` (gpt-image-2.6-sunburst, high, edits, 3840 x 1600), three pictures: B painted again at full size, and the front twice with the same words, once with Codex's B attached and once with the full-size B. About a minute each.
+- **Cost: about $0.07 each, $0.21 in all, half the estimate** (1,955 output and 1,500 picture input tokens; `paid-cost.json`; the picture input is reckoned at $8 a million, not looked up).
+- **Places kept:** within 2 px of 1,942 against B; the front from the full-size B up to 4 px of 1,942 lower down (0.6% taller). Path 36 to 38 wide.
+- **Finest detail at 3,840 wide** (`sharp.py`), front from Codex's B / from the full-size B: leaves 15.8 / 19.8, meadow 13.8 / 18.5, path 11.3 / 15.6, earth 5.5 / 9.8. The small draft blown up: 6.2, 4.9, 3.9, 2.8. More is not always prettier (round 18): the designer picks.
+- `cutsplit.py` with FULL=1. Page: tab "Front, full size" (100% or fit), and a switch "Front" in the moving scene.
 
 ## Next, in an experiment of its own
 
