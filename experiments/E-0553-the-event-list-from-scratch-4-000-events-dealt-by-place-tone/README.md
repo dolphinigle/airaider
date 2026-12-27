@@ -300,3 +300,15 @@ What we now believe, in a sentence or two. What it changes, and any decision it 
 ## Next
 
 Optional. The follow-up it suggests.
+
+## The events of the lands and the factions' regions (2026-12-28; points 3187, 3191; FT-158): ideas and a pilot of five, WAITING ON THE DESIGNER
+
+Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page.py`): five finished events with pictures, 52 ideas by land, 18 by faction region.
+
+- **Same procedure as the full run:** one plan call with the whole guide, side by side (`lands.py plan`, `regions.py plan`: Opus medium); fresh readers on sense, sameness and "told already in the whole list" (`read`); replacements for what fell out (`refill`, 39 and 15 new ones), read again (`reread`), the last gaps by hand. Ideas: `table/run/l01-final.jsonl` (lands), `l02-final.jsonl` (regions), four to six standing incidents each.
+- **The mix:** lands 28 / 19 / 5 by star, 38 good, 14 bad, 4 Morale alone; regions 9 / 9, 13 good, 5 bad, 1 Morale alone. Every land has its missing seasons.
+- **The region trigger is "our fort stands in the region of X"** and nothing else: a region holds several kinds of land, so no story names a landscape, a season, a ruler, favour or war.
+- **The pilot** (`lands_cards.py l03 l01:10,34,45,33 l02:4`, then four mends by hand): `table/run/l03-done.jsonl`; art rows `table/art/l03.jsonl`; pictures `raw/lands/pics` (`lands_draw.sh`, through the art gate as a pilot; `lands_look.sh`, Haiku). Ids are where they will stand: l01 1 to 52 are e5374 to e5425, l02 1 to 18 are e5426 to e5443.
+- **Next, on the designer's yes:** the other 65 events' stories (`lands_cards.py`, about 13 a call), a last read of repeats against the whole list; `put_in` called last in `finalize.py` (like `both.py`) with the new triggers in `words.py`; one art table for all 70 so that the peoples come out by their shares; the table shown before the 65 pictures.
+- **Open:** the Wasteland's look (point 3184) is not picked; its ten are written for the old battlefield and the dead city of the world map (point 3181).
+

@@ -6338,6 +6338,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3191. **Two events for each faction's region, 18 in all: slice of life, one of 1★ and one of 2★ (2026-12-28, the designer; E-0553; widens point 2908).** "for the "events that dpepends on whose country", i think you can add 2 per faction then. just slice of life thing like 1* event one of them and 2* the other." / "the trigger is fort must be located on that faction's REGION". Same procedure as the land events (3187): idea, four stories, one picture.
 
+3192. **The new combat thralls' splashes: a pilot of ten (2026-12-28, the designer; E-0707).** "ok pilot 10 from this then." Said to the finished table of 663 and to the question whether the art concepts could start. Ten are taken at random over the nine races, both genders and the four classes; art concept, prompt and picture. The full draw waits for the full art concept table and the designer's yes to it (`tools/art-gate.mjs`).
+
 3193. **The Plains' moving draft is good (2026-12-28, the designer).** "plains looks good." (E-0700 round 36, `whole-plains8` in three layers). Full size is the next step, on the designer's go.
 
 3194. **The Wasteland is dark: battlefield remnants and ruins (2026-12-28, the designer; takes back 3189's broken-magic land).** "wasteland all looks bad. i think wasteland shouldb e things like battlefield remnants, ruins, etc, so dark and cool vibe." and "like dark souls vibe". So grim and majestic: what a great war left behind, great ruins, muted colours; no glowing magic land.
