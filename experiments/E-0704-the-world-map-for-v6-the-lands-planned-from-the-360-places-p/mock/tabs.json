@@ -1,2 +1,27 @@
-[{"id":"map","name":"The map","game":true,"img":"raw/pics/map-1.png","say":"Point at any spot to see the place there; point at a city's name to light up its country. The labels are the game's own text, the fort and the four quests are examples."},
- {"id":"plan","name":"The plan it was painted from","img":"raw/plan/plan.png","say":"All 360 places in 32 lands, grouped by what they look like. The words tell the painter what stands where; none of them is in the painting."}]
+[
+ {
+  "id": "design",
+  "name": "The design",
+  "img": "raw/plan/design.jpg",
+  "say": "Nothing here is painted yet. Each circle is one place, at the size its picture will have: yellow ones are drawn bigger, red ones are the nine home cities. Press a kingdom to go close; point at a place to read what will be drawn there."
+ },
+ {
+  "id": "list",
+  "name": "All 360 places",
+  "img": "raw/plan/design.jpg",
+  "say": "What the map will show for every place, land by land."
+ },
+ {
+  "id": "map",
+  "name": "Rough picture, round 2",
+  "game": true,
+  "img": "raw/pics/map-2.png",
+  "say": "The rough concept. Point at any spot to see the place there; point at a city's name to light up its kingdom."
+ },
+ {
+  "id": "round-1",
+  "name": "Round 1",
+  "img": "raw/pics/map-1.png",
+  "say": "The first painting, with the other worlds in the corners."
+ }
+]

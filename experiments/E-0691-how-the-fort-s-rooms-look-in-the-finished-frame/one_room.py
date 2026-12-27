@@ -3,6 +3,7 @@ The game lays its own frame and walkway over the room's edges. The first way, th
 import sys, os, re, glob; H = os.path.dirname(os.path.abspath(__file__)); X = glob.glob(H + '/../E-0648-*')[0]; sys.path[:0] = [H, X]
 import words as T; from PIL import Image
 Z = 1774/1536; RX, RY = 48*Z, 27*Z; SIZE = {'near': (78, 95), 'mid': (78, 92), 'far': (78, 89)}   # height and feet, % of the room; one scale for everybody, front or back, so that heights compare (pt 2965); x .9, for a figure of 190 cm, the baseline (pt 2968): 70% (54% until round 16; the concept fort's people are about 80%)
+NODUMMY = " No mirror and no dressmaker's dummy."   # the artist adds them to every sewing room
 FORT = {1: "a mercenary company's first home, humble, handmade and cosy", 2: "a mercenary company's small, sturdy castle", 3: "a mercenary company's proud stone castle", 4: "a mercenary company's rich and luxurious castle"}
 def table():
     R = {}; b = r = None
@@ -27,7 +28,8 @@ def floor(r):   # an open gate: the way through stays free; both halves: whose f
 def text(r, t):   # about 200 words: every requirement once, no reasons, nothing about where the small things go (pt 2984)
     big = r['big'].split('; '); *th, z = r['things'].split(', ') if r['things'] != 'none' else ['']; say = r.get('say') or 'What stands out: '+' and '.join(big)+'.'
     full = f"{'It' if r.get('open') == 'field' else 'The room'} is full of things that belong there; {', '.join(th)+' and '+z if th else z} are only a few of them." if z else 'Nothing else is in the room.'
-    return f"""Background art for a medieval fantasy game: {r['name']}, {'an open piece of land inside' if r.get('open') == 'field' else 'a room in'} {FORT[t]}, {'its front half empty of people' if r.get('folk') else 'with nobody in it'}. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. Seen straight on{'' if r.get('open') == 'field' else ', as if the front wall were taken away'}.
+    if 'cell' in say+r['space'] and str(r.get('fk', '')).startswith('bars'): full = f'The cell is bare: only {", ".join(th)+" and "+z if th else z}.'   # a prison is nearly empty (round 40: the old words gave it a kitchen)
+    return f"""Background art for a medieval fantasy game: {r['name']}, {'an open piece of land inside' if r.get('open') == 'field' else 'a room in'} {FORT[t].replace(', handmade and cosy', ' and handmade') if str(r.get('fk', '')).startswith('bars') else FORT[t]}, {'its front half empty of people' if r.get('folk') else 'with nobody in it'}. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. Seen straight on{'' if r.get('open') == 'field' else ', as if the front wall were taken away'}.
 
 {r['space'][0].upper()+r['space'][1:]}.
 
@@ -41,7 +43,7 @@ The attached picture is only a measure. Its pale figures show how big people are
 
 Style: {T.STYLES['sprite'][2]}
 
-No text, letters or numbers{'' if re.search('flag|banner|pennant', say+r['walls']+r['things']) else ', no banners, flags or coats of arms'}.
+No text, letters or numbers{', no coats of arms: banners are plain cloth' if re.search('banner|pennant', say+r['walls']+r['things']) else '' if re.search('foreign', say+r['walls']+r['things']) else ', no banners, flags or coats of arms'}.{NODUMMY if r['name'] and re.search('sewing|tailor|laundry|wardrobe', (r['name']+r['space']).lower()) else ''}
 """
 # what lies behind the people: closed (a back wall), gate (one huge opening, only magenta past the threshold: the panorama draws the path), rail (a balcony, open past a railing), land (the Farm, the Pasture), sea (the Port, painted).  open rooms have NO wall behind them, in the words and in the picture fed
 SIDES = 'No walls at the left and right: it runs on past both edges.'

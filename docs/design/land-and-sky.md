@@ -24,15 +24,17 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 
 ## What to ask OpenAI for
 
-**Four strips a country (far, middle, near, ground), each in four seasons.** Each is 3:1 on flat magenta, with no sky, cloud, mist or falling snow, in even midday light.
+**Three strips a country, each in four seasons: far, middle, and the near land with the ground under it as one picture** (pt 3117: both stand still with the fort, so nothing needs them apart). Far and middle are 3:1, the near one 2.4:1 (E-0700 round 14), on flat magenta, with no sky, cloud, mist or falling snow, in even midday light.
 
-0. **First the country's final concept picture, on Codex, until the designer accepts it** (pt 3080): the whole view with the fort in it, in summer on a clear day (E-0700 `views.txt`, `final.py`). Its far, middle, near and ground lines become the four strips, with that picture attached, so one paid call a strip is enough.
+0. **First the country's final concept picture, on Codex, until the designer accepts it** (pt 3080): the whole view with the fort in it, in summer on a clear day (E-0700 `views.txt`, `final.py`). Its far, middle, near and ground lines become the three strips, with that picture attached, so one paid call a strip is enough.
    - **Only what stands still** (pt 3086): no ship, bird, animal, person, smoke, steam or sunbeam; Godot adds what moves later.
    - **No lone building** (pt 3086): no single house, tower, windmill, monastery or tent camp. A big city is fine. *Kept (C): villages, and old ruins such as the jungle's pyramid.*
-1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes. About $0.11 a picture, an estimate.
+   - **Nothing is paid for until the low-resolution strips are accepted in the moving scene** (pts 3109, 3111). **The painter gets a plan in flat blocks made by code from the accepted strip, never the finished picture** (pt 3116; near land tried on Codex, E-0700 round 13, `blocks_plan.py`). *(C): the first paid strip is measured before the others are paid for.*
+   - **A far layer's plan holds only far things** (E-0700 round 16): near trees left in it come back as giants. **But never one even band:** the plan shows rows, groups with gaps, sunny sides, clearings and a curved shore, or the forest comes out as a wall (round 17, pt 3124). A new strip is judged in the scene beside the last accepted one for which is prettier, not by its fine detail.
+1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes, **at quality high, not max, and only once the designer says go** (pt 3119). About $0.11 a picture, an estimate.
 2. **A slice of the real fort with its people stands at the left of the near, middle and ground plans; it is cut off afterwards** (pt 3076). Without it, ferns came out taller than people.
 3. **Say sizes by those people:** grass to the ankles, ferns to the knees, bushes to the chest, a near oak three floors high, a middle tree one and a half; leaves as masses. The far land needs no slice.
-4. **Ground:** the plan is flat brown below the line of the fort's foot. The surface is a thin edge on that line; from there down it is solid earth, dark and calm (pt 3065).
+4. **Ground (the lower part of the near strip):** the plan is flat brown below the line of the fort's foot. The surface is a thin edge on that line; from there down it is solid earth, dark and calm (pt 3065).
 5. **Summer first. The other seasons are edits of the summer picture:** "every tree and stone keeps its place; only the season changes". They then fade into each other.
    - **How a strip is asked for (E-0700 round 11, `strips.py`):** near land first, from the accepted picture. For the others code clears away everything that is not the layer and leaves the rest of it grey: "what is painted there is final, paint only the grey". All strips share one canvas, so that at rest they add up to the picture.
 6. **Checks by code:** the magenta share, the ground's line level, the outlines unmoved between seasons (95% or more the same area). Then one cheap look for sizes.
@@ -43,18 +45,20 @@ The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, cl
 
 | | Pictures | About |
 |---|---|---|
-| One panorama: 4 strips x 4 seasons, 3840 x 1280 each | 16 | $1.80 to $2.20 |
-| All 13 countries | 208 | $23 to $29 |
+| One panorama: 3 strips x 4 seasons, 3840 x 1280, the near one 3840 x 1600 (quality high; an estimate) | 12 | $1.40 to $1.80 |
+| All 13 countries | 156 | $18 to $23 |
 
 An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. Most countries need all four seasons (pt 3067); one that does not costs less.
 
 ## The road behind the Gate
 
-The Gate is open magenta right after its floor (pt 3103). **The road is painted into the near land** (pt 3107): a small, quiet start of a road where the Gate stands, which bends away and is soon lost between the country's own trees or rocks. No road runs through the rest of the panorama, and the land must look whole without the fort too (pt 3106). The Gate never moves, so the road's place is fixed. *(C): close by, a sharper picture of the same road shows through the Gate, with a narrow strip of earth over the floor's edge.* The Taiga's: E-0700 rounds 9 and 10.
+The Gate is open magenta right after its floor (pt 3103). **The road is painted into the near land** (pt 3107): a small, quiet start of a road where the Gate stands, which bends away and is soon lost between the country's own trees or rocks. No road runs through the rest of the panorama, and the land must look whole without the fort too (pt 3106). The Gate never moves, so the road's place is fixed. *(C): close by, a sharper picture of the same road shows through the Gate, with a narrow strip of earth over the floor's edge.* **It is about half as wide as the Gate's opening** (pt 3111; *the half is Claude's*), with grass on both sides. A painter widens a road when only asked in words, so code draws its course into the plan, measures the painted road and corrects it (E-0700 `roadsize.py`). The Taiga's: E-0700 rounds 9 to 12.
 
 ## Water (C)
 
 **The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. Winter's own painting may have ice in its place.
+
+**The near shore belongs to the near land** (pt 3120): everything on this side of the water moves with the fort. The middle layer has only the far shore and what stands behind it; its lake is open down to the bottom.
 
 ## How the sky works
 

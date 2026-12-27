@@ -114,6 +114,53 @@ Page: tab "The Taiga, moving" (`taiga.js`, made from `sky.js`). Codex, 2172 x 72
 - **Checked:** `shots.mjs` with TG=1 (no file missing, 60 frames a second), `seetaiga.py` (Haiku, 10 stills: no gap or end at the far left and right, water believed in clear weather, rain and night).
 - **Weak:** the near land is soft when zoomed in (low resolution); fog is thin over near trees; the mirror image is too crisp in rain; winter, spring and autumn not drawn.
 
+### Round 12: the road's size as a number (point 3111). Good (point 3113)
+
+The road had been painted 180 to 240 units wide at the front against a Gate's opening of about 80: the blending call of round 10 widened it and nothing measured it. Now `roadsize.py`:
+1. **The course is a table** (`T`): middle and width by height; 44 at the Gate's floor (half the opening), 22 at 54 units farther up.
+2. **`plan`:** code clears the old road to flat green and draws the course in flat tan, in the land's middle and in the close picture alike; the prompt says "fills the tan exactly: never wider".
+3. **`measure`:** the painted road row by row. First try, the land's was within 5 units everywhere (46 and 48 at the Gate).
+4. **`lay`:** code nudges it, by at most a fifth, to within 2 units, and puts it into the near land and the ground. In the scene: 44 / 44.
+
+The first plan cleared too little and left the old road's gravel at both sides; clear wider than the old thing. The close picture matches at the Gate and narrows a little faster than planned. **For the paid call:** the finished low-resolution strip is attached and asked for again, finer; one strip first, measured, then the rest. Not tried yet.
+
+### Round 13: the near land painted from flat blocks (point 3116). Waiting for the designer
+
+`blocks_plan.py` turns the accepted near land into eight flat colours (crowns, trunks, spruces, meadow, ferns, boulders, flowers, road) on magenta; the prompt says what each colour is, how big things are, and that it is a plan and not a picture to copy. No finished picture is attached. Codex, 2172 x 724, four takes; take c is in the scene (switch "Near land").
+- **The layout holds:** land and empty space agree with the plan at 95 to 96% of the dots in the takes measured. **Finer:** detail 51.5 against 46.8 for the strip painted from the picture, same places, same size (+10%).
+- **The road, drawn as one band, came back 90 to 105 wide against 44** (takes a and b): the painter knows how wide a cart track is and paints that. **Its two ruts drawn as two thin lines: 47 and 57** (c and d), c without any correction.
+- **My ruler was wrong first:** `widths()` missed the left rut and called take a good; a Haiku look disagreed. `outer()` counts every run of bare earth. By it the accepted round 12 strip is right too (44 to 46).
+- **Cut-out:** `cutnear.py` takes the pink off the crowns (23,091 dots to 2,935) and gives the meadow's front the ground strip's colour. **Weak:** a slight colour step at the grass edge, since the ground strip was painted for the other meadow.
+- Not tried: the other strips from blocks, the paid API, full size.
+
+### Round 14: near land and ground as one picture, from blocks (point 3117). Accepted, "excellent" (point 3118)
+
+`blocks_plan.py taiga front` (plan 2332 x 977 units, down to the bottom of the view; earth, rock and deep earth as three more colours), `frontcheck.py`, `cutnear.py <id> <page> front`. Codex gave 1938 x 812. Take b is in the scene (switch "Near land").
+- **Layout 97.4% as planned; the road 46 against 44, within 2 units in every row; no magenta hole below the meadow; no seam between grass and cut** (the seam of round 13 is gone, there is no second strip).
+- Thick fog now ends softly at the fort's foot, since the ground is no longer a layer of its own.
+- **Full size:** 3840 x 1600. The guide (read 2026-12-27) allows edges to 3840, multiples of 16, up to 3:1 and 8,294,400 dots; it gives no price above 1536. It lists `xhigh` and `max` above `high`; max costs four times high at 1024 (7,024 tokens against 1,756). Not tried.
+
+### Round 15: the lake's near shore moves with the near land (point 3120). Good (point 3122)
+
+The grass under the lake was painted in the middle layer (speed 0.3) and showed over 77% of the view, about 34 units high, so ground in front of the lake lagged behind the meadow. `shore.py` moves it by code into the near land and opens the middle layer's lake downward; the game's water lies behind. Measured: all 1,855 patches of the near land move fully with a drag. Weak: the shore is a rather straight line of grass against water. For the full-size strips: the near land's block plan reaches to the water, with reeds and stones at its edge; the far forest's plan has no near shore.
+
+### Round 16: the far forest and the mountains from blocks (point 3122). The forest rejected (point 3124)
+
+`blocks_back.py` (plans and prompts), `backcheck.py`, `cutback.py`. Codex, 2172 x 724. In the scene: far take b, forest take e (switch "Layers": new, before).
+- **Layout 99% and more as planned; detail +24% for the forest (32.8 against 26.5), +53% for the mountains (35.0 against 22.9)**, same places, against the strips painted from the picture.
+- **The forest took three plans.** The old strip had near spruces left in it, up to 85 units over the tree line; as blocks they came back as big pines. `clip_tall` cuts them off. Where the band was thicker at the sides, one big tree filled it: the band is now even and the words say "more rows of the same small trees, never a bigger tree".
+- **The hills under the mountains are drawn by code** as rolling bands in three tones; as cut from the picture they had a ruler-straight shelf.
+- One check saw a "tower" on the mountains; the skyline's numbers and two closer looks found none.
+- **Weak:** the dark rock at the very bottom of the near piece starts in too straight a line (seen in most looks): break it up in its plan. The far lake shore is even and dense.
+
+### Round 17: a prettier far forest (point 3124). Waiting for the designer
+
+The designer: "the forests are noticably less pretty than before." Round 16's plan was one dark even band and its words asked for trees all of one size; I had judged it by its fine detail. `forest.py` makes two plans, each with words asking for a lively forest ("not a wall", no two neighbours alike):
+- **A:** rows one behind another (pale blue, deep blue, green), groups with gaps, sunny sides of crowns, birches, clearings, a shore in bays, all as blocks.
+- **B:** only the outline and the shore; the inside in words.
+
+Two takes each, in the scene beside the old forest (Haiku, asked which is prettier, both orders): A1, A2 and B2 beat the old one both times, B1 once; round 16's once. A2 beat B2 both times. On the page: A (A2), B (B2), the old one. No gap or pink rim found, dragged to both ends, in fog and at night.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
