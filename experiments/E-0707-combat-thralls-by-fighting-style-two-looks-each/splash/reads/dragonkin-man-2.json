@@ -1,0 +1,39 @@
+{
+ "true": [
+  {
+   "id": "thrall-lightning-2",
+   "why": "The look gives his tail a kite-shaped tip, but his own tail ends in a windblown silver fur tuft.",
+   "fix": "Change the look to \"long violet tail ending in a windblown silver fur tuft\"."
+  },
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "why": "The look gives his tail bony plates, but his own tail is topped with charcoal spikes; the bony plates belong on his jaw.",
+   "fix": "Change the look to \"thick crimson tail topped with charcoal spikes\"."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-unarmed-1",
+   "like": [
+    "Drags a sunken cart from the bog by rope"
+   ],
+   "why": "Same straining forward haul, towing a huge heavy load behind by a line."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-ranged-unorthodox-2",
+   "like": [
+    "thrall-two-handed-graceful-2"
+   ],
+   "why": "Both: still calm, eyes soften, eyes harden, barely visible alertness"
+  },
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [
+    "thrall-blood-2"
+   ],
+   "why": "Both: defiant glare, scornful smirk, bared-teeth fury, open-mouthed recoil"
+  }
+ ]
+}

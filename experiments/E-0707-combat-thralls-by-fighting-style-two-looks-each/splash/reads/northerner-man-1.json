@@ -1,0 +1,97 @@
+{
+ "true": [],
+ "alike": [
+  {
+   "id": "thrall-frost-2",
+   "like": [
+    "Cooling a fevered fellow thrall through the night"
+   ],
+   "why": "Same tender held pose, cooling a suffering fellow thrall's head by hand."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-animal-companion-2",
+   "like": [
+    "thrall-lightning-2",
+    "thrall-faith-1"
+   ],
+   "why": "Same level gaze, faint easing, heavy stare and barely moved shock"
+  },
+  {
+   "id": "thrall-faith-1",
+   "like": [
+    "thrall-lightning-2",
+    "thrall-animal-companion-2"
+   ],
+   "why": "Same stoic set; lightning-2's twitching moustache and storm-dark stare are stronger"
+  },
+  {
+   "id": "thrall-melee-unorthodox-1",
+   "like": [
+    "thrall-two-handed-graceful-1"
+   ],
+   "why": "Same flat stare, barely-there smile, icy anger and minimal shock"
+  },
+  {
+   "id": "thrall-fire-2",
+   "like": [
+    "thrall-firearm-2"
+   ],
+   "why": "Same charmer set, and the smouldering sideways glare reads as flirting"
+  },
+  {
+   "id": "thrall-holy-2",
+   "like": [
+    "thrall-frost-1"
+   ],
+   "why": "Same lifted chin, dazzling smile, flared nostrils and gasp; lowered lashes flirt"
+  },
+  {
+   "id": "thrall-melee-unorthodox-2",
+   "like": [
+    "thrall-spirit-unorthodox-2"
+   ],
+   "why": "Same worried brows, timid smile, trembling brave lip and frightened shock"
+  },
+  {
+   "id": "thrall-dual-wield-2",
+   "like": [
+    "thrall-ranged-unorthodox-1"
+   ],
+   "why": "Same glare, sneer and savage anger; its happy face also looks angry"
+  },
+  {
+   "id": "thrall-two-handed-heavy-2",
+   "like": [
+    "thrall-weapon-and-shield-2"
+   ],
+   "why": "Same mild smile, soft eyes and hurt frown; stuck-out lip is childish"
+  },
+  {
+   "id": "thrall-unarmed-2",
+   "like": [],
+   "why": "Neutral and happy are both the same wide, toothy grin"
+  },
+  {
+   "id": "thrall-fae-1",
+   "like": [],
+   "why": "Neutral and happy are both bashful blushing smiles; puffed-cheek anger is childish"
+  },
+  {
+   "id": "thrall-draconic-2",
+   "like": [],
+   "why": "Angry face is a grumpy pout, which reads as childish"
+  },
+  {
+   "id": "thrall-magic-unorthodox-2",
+   "like": [],
+   "why": "Angry face has puffed cheeks and a pout, which reads as childish"
+  },
+  {
+   "id": "thrall-polearm-2",
+   "like": [],
+   "why": "Puffed-cheek anger reads as childish, like a sulking boy"
+  }
+ ]
+}

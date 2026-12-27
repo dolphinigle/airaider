@@ -6351,3 +6351,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3196. **The ideas of the 52 land events and 18 region events, and the pilot of five with pictures, are fine; the other 65 are written next (2026-12-28, the designer; E-0553, FT-158).** "looks fine", to the page with all of them and the question whether the ideas are good and the pilot's writing and art right. *Claude's:* asked in the same message which look the Wasteland gets (3184), the designer did not say; its ten events go on for the old battlefield, as on the world map (3181). The art table of the other 65 is shown before they are drawn.
 
 3200. **The Great Hall below and the first rooms of tier 4 are accepted (2026-12-28, the designer, on E-0691 round 49).** "looks good". The other 77 rooms of tier 4 drawn after it (round 50), waiting for their look.
+
+3201. **The art concepts of all the new combat thralls are written (2026-12-28, the designer; E-0707).** "yup write them. they seem ok. the usual quality pls", to the fifteen pilot splashes and the question whether the other 648 art concepts should be written. The table is shown before anything is drawn.

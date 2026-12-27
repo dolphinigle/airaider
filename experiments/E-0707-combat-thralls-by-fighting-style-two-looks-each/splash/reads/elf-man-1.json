@@ -1,0 +1,113 @@
+{
+ "true": [
+  {
+   "id": "thrall-dual-wield-1",
+   "why": "The fixed calm smile contradicts his written character: solemn, his face blank and distant while he performs commands.",
+   "fix": "Replace \"wearing a fixed calm smile\" with \"his face solemn, blank and distant\", keeping the glazed eyes on the viewer."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-dark-1",
+   "like": [
+    "thrall-melee-unorthodox-1"
+   ],
+   "why": "Both sit upright awake on a freezing night, weary captives asleep against them."
+  },
+  {
+   "id": "thrall-draconic-2",
+   "like": [
+    "Boiling tea on his burning fist for frozen travellers"
+   ],
+   "why": "Same joke: a burning fist held still as a stove under a pot."
+  },
+  {
+   "id": "thrall-elemental-2",
+   "like": [
+    "Sneering mage hurling a burned house's wall back up"
+   ],
+   "why": "Both angrily cast flying masonry together into a wall."
+  },
+  {
+   "id": "thrall-fae-1",
+   "like": [
+    "Sweeping a blizzard apart into a warm golden path"
+   ],
+   "why": "Same warm, wide sweep pushing a great swirl aside."
+  },
+  {
+   "id": "thrall-frost-2",
+   "like": [
+    "Tender lamplighter bringing light to the thralls' stair"
+   ],
+   "why": "Both kindly bring a glowing lantern to fellow thralls."
+  },
+  {
+   "id": "thrall-ranged-unorthodox-2",
+   "like": [
+    "Gambler escapes on a chandelier rope, winnings flying"
+   ],
+   "why": "Same gleeful swing through the air on a rope, escaping those below."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-draconic-1",
+   "like": [
+    "thrall-melee-unorthodox-1"
+   ],
+   "why": "Same level look, closed mouth, warm eyes, slow stony anger; weaker shock"
+  },
+  {
+   "id": "thrall-frost-2",
+   "like": [
+    "thrall-fae-1"
+   ],
+   "why": "Same kind smile, crinkled eyes, disappointed frown, raised brows; fae-1 is livelier"
+  },
+  {
+   "id": "thrall-holy-2",
+   "like": [
+    "thrall-ranged-unorthodox-2"
+   ],
+   "why": "Same bright grin, big laugh, puffed cheeks, sparkling eyes; puffed cheeks childish"
+  },
+  {
+   "id": "thrall-ranged-unorthodox-2",
+   "like": [],
+   "why": "Better of its pair, but angry face's puffed cheeks are childish"
+  },
+  {
+   "id": "thrall-dark-2",
+   "like": [
+    "thrall-dual-wield-2"
+   ],
+   "why": "Same lowered eyes, bashful smile, pushed-out lips; wet-eyed pout is childish"
+  },
+  {
+   "id": "thrall-two-handed-graceful-2",
+   "like": [],
+   "why": "Angry face is a childish pout"
+  },
+  {
+   "id": "thrall-throwing-2",
+   "like": [],
+   "why": "Flirting faces: bitten lip, hungry grin, charmed parted lips"
+  },
+  {
+   "id": "thrall-polearm-1",
+   "like": [],
+   "why": "Shocked lids lifted halfway repeat the half-lidded neutral"
+  },
+  {
+   "id": "thrall-spirit-unorthodox-2",
+   "like": [],
+   "why": "Neutral and happy are the same blank face, barely softened"
+  },
+  {
+   "id": "thrall-dual-wield-1",
+   "like": [],
+   "why": "Angry and shocked are the same fixed smile, only tiny eye changes"
+  }
+ ]
+}

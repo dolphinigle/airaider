@@ -1,0 +1,265 @@
+{
+ "Ranged": [
+  {
+   "id": "wolfkin-man/thrall-bow-2",
+   "like": [
+    "catkin-man/thrall-firearm-2"
+   ],
+   "why": "Both stand rigidly tall in a yard, weapon upright, cool stare at viewer."
+  },
+  {
+   "id": "easterner-man/thrall-ranged-unorthodox-1",
+   "like": [
+    "elf-man/thrall-ranged-unorthodox-2"
+   ],
+   "why": "Both fling a roped metal point high overhead, rope streaming behind it."
+  },
+  {
+   "id": "westerner-man/thrall-ranged-unorthodox-2",
+   "like": [
+    "southerner-man/thrall-firearm-2"
+   ],
+   "why": "Both fire a heavy weapon, bursting wood to splinters in a walled yard."
+  },
+  {
+   "id": "catkin-man/thrall-bow-2",
+   "like": [
+    "northerner-man/thrall-ranged-unorthodox-1"
+   ],
+   "why": "Both lean far back hauling people on a taut line, facing the viewer."
+  }
+ ],
+ "Spirit": [
+  {
+   "id": "southerner-man/thrall-animal-companion-2",
+   "like": [
+    "wolfkin-man/thrall-animal-companion-1"
+   ],
+   "why": "Man low on his knees while his spotted or tawny cat leaps overhead"
+  },
+  {
+   "id": "catkin-man/thrall-faith-1",
+   "like": [
+    "easterner-man/thrall-fae-2"
+   ],
+   "why": "Reaching out to place a flower garland tenderly on a stern, imposing figure"
+  },
+  {
+   "id": "orc-man/thrall-fae-2",
+   "like": [
+    "westerner-man/thrall-fae-2"
+   ],
+   "why": "Wide sideways ladle swing, a glittering arc flying from it, eyes on viewer"
+  },
+  {
+   "id": "wolfkin-man/thrall-draconic-2",
+   "like": [
+    "dragonkin-man/thrall-fae-2"
+   ],
+   "why": "Blowing a horn hard, wild-eyed, as a magical torrent bursts from it"
+  },
+  {
+   "id": "easterner-man/thrall-animal-companion-1",
+   "like": [
+    "southerner-man/thrall-draconic-2"
+   ],
+   "why": "Seated at lamplit supper, big beast sprawled over his lap eating his food"
+  }
+ ],
+ "Magic": [
+  {
+   "id": "westerner-man/thrall-dark-2",
+   "like": [
+    "orc-man/thrall-dark-1"
+   ],
+   "why": "Raised arm draws shadow over sunrise window while shackled thralls sleep"
+  },
+  {
+   "id": "catkin-man/thrall-lightning-2",
+   "like": [
+    "westerner-man/thrall-lightning-2"
+   ],
+   "why": "Kneeling bashfully, feeding a spark into a copper jar in locked stone storeroom"
+  },
+  {
+   "id": "northerner-man/thrall-lightning-1",
+   "like": [
+    "catkin-man/thrall-fire-1"
+   ],
+   "why": "Grinning at viewer at night, whirling weapon drawing blazing rings round himself"
+  }
+ ],
+ "Melee": [
+  {
+   "id": "easterner-man/thrall-single-weapon-2",
+   "like": [
+    "northerner-man/thrall-melee-unorthodox-1"
+   ],
+   "why": "Both drag a limp fighter off the sand through the arena gate, scowling out."
+  },
+  {
+   "id": "wolfkin-man/thrall-weapon-and-shield-2",
+   "like": [
+    "elf-man/thrall-melee-unorthodox-1"
+   ],
+   "why": "Both sit upright, calm, while worn-out captives sleep against their shoulders."
+  },
+  {
+   "id": "wolfkin-man/thrall-dual-wield-2",
+   "like": [
+    "northerner-man/thrall-two-handed-heavy-2"
+   ],
+   "why": "Both sit low by a fire, cooking food on their weapon, smiling out."
+  },
+  {
+   "id": "wolfkin-man/thrall-unarmed-1",
+   "like": [
+    "easterner-man/thrall-dual-wield-1"
+   ],
+   "why": "Both leap a swinging obstacle at sunrise training, grinning at the viewer."
+  },
+  {
+   "id": "orc-man/thrall-dual-wield-2",
+   "like": [
+    "southerner-man/thrall-dual-wield-2"
+   ],
+   "why": "Both shave a lathered face with a fighting blade, half-smiling at the viewer."
+  },
+  {
+   "id": "catkin-man/thrall-polearm-2",
+   "like": [
+    "westerner-man/thrall-weapon-and-shield-2"
+   ],
+   "why": "Both stand statue-still, their level weapon used as a rack for wet clothing."
+  }
+ ],
+ "all plans": [
+  {
+   "id": "northerner-man/thrall-dual-wield-2",
+   "like": [
+    "dragonkin-man/thrall-blood-2"
+   ],
+   "why": "Furious overhead smash down onto wooden stocks, noon, dusty punishment yard"
+  },
+  {
+   "id": "orc-man/thrall-dark-1",
+   "like": [
+    "westerner-man/thrall-dark-2"
+   ],
+   "why": "Raised arm draws darkness over sunrise windows so thralls sleep on"
+  },
+  {
+   "id": "wolfkin-man/thrall-weapon-and-shield-2",
+   "like": [
+    "elf-man/thrall-melee-unorthodox-1"
+   ],
+   "why": "Sits upright, calm guardian, with exhausted thralls asleep against his shoulder"
+  },
+  {
+   "id": "easterner-man/thrall-holy-2",
+   "like": [
+    "orc-man/thrall-lightning-1",
+    "wolfkin-man/thrall-holy-2"
+   ],
+   "why": "Walks ahead with a shining light, leading a chained gang through darkness"
+  },
+  {
+   "id": "northerner-man/thrall-frost-1",
+   "like": [
+    "elf-man/thrall-dual-wield-1"
+   ],
+   "why": "Spins on one leg, paired blades sweeping wide circles, eyes on viewer"
+  },
+  {
+   "id": "catkin-man/thrall-polearm-2",
+   "like": [
+    "westerner-man/thrall-weapon-and-shield-2"
+   ],
+   "why": "Stands statue-still as a living rack, weapon hung with others' wet things"
+  },
+  {
+   "id": "westerner-man/thrall-blood-2",
+   "like": [
+    "elf-man/thrall-faith-1"
+   ],
+   "why": "Smiling calmly, stops a volley of rotten fruit with a magic barrier"
+  },
+  {
+   "id": "catkin-man/thrall-lightning-2",
+   "like": [
+    "westerner-man/thrall-lightning-2"
+   ],
+   "why": "Kneels at a copper storm jar, nervously feeding a spark into it"
+  },
+  {
+   "id": "southerner-man/thrall-blood-1",
+   "like": [
+    "easterner-man/thrall-crossbow-1"
+   ],
+   "why": "Leans in, teeth bared, out-growling a big beast that shrinks away"
+  },
+  {
+   "id": "dragonkin-man/thrall-crossbow-1",
+   "like": [
+    "southerner-man/thrall-two-handed-graceful-1"
+   ],
+   "why": "Deep, sweeping courtly bow with weapon flung out wide, charming smile"
+  },
+  {
+   "id": "easterner-man/thrall-animal-companion-1",
+   "like": [
+    "southerner-man/thrall-draconic-2"
+   ],
+   "why": "Sits happily at supper, big pet sprawled over his lap eating his food"
+  },
+  {
+   "id": "orc-man/thrall-draconic-1",
+   "like": [
+    "dragonkin-man/thrall-draconic-2"
+   ],
+   "why": "Face-down at morning chores, dragon resting on his back, soft smile"
+  },
+  {
+   "id": "easterner-man/thrall-single-weapon-2",
+   "like": [
+    "northerner-man/thrall-melee-unorthodox-1"
+   ],
+   "why": "Trudges out by the arena gate, dragging a man behind him, crowd watching"
+  },
+  {
+   "id": "easterner-man/thrall-dual-wield-1",
+   "like": [
+    "wolfkin-man/thrall-unarmed-1"
+   ],
+   "why": "Grinning sunrise leap over a swinging training obstacle, tired thralls nearby"
+  },
+  {
+   "id": "easterner-man/thrall-frost-2",
+   "like": [
+    "dragonkin-man/thrall-unarmed-1"
+   ],
+   "why": "Strains forward against taut chains, towing a massive load, weary eyes on viewer"
+  },
+  {
+   "id": "northerner-man/thrall-two-handed-heavy-2",
+   "like": [
+    "wolfkin-man/thrall-dual-wield-2"
+   ],
+   "why": "Smiles by a fire, cooking food on his weapon among arena fighters"
+  },
+  {
+   "id": "orc-man/thrall-dual-wield-2",
+   "like": [
+    "southerner-man/thrall-dual-wield-2"
+   ],
+   "why": "Shaves a lathered face with a fighting blade, wry half-smile at viewer"
+  },
+  {
+   "id": "catkin-man/thrall-two-handed-graceful-2",
+   "like": [
+    "elf-man/thrall-fae-1"
+   ],
+   "why": "Same low ballroom dip of a mock dance partner, smiling at viewer"
+  }
+ ]
+}

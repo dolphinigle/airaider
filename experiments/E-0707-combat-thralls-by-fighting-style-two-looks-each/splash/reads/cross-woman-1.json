@@ -1,0 +1,375 @@
+{
+ "Spirit": [
+  {
+   "id": "westerner-woman/thrall-animal-companion-1",
+   "like": [
+    "orc-woman/thrall-animal-companion-2"
+   ],
+   "why": "Both dance with an upright dog, holding its front paws, in straw-floored quarters."
+  },
+  {
+   "id": "southerner-woman/thrall-spirit-unorthodox-2",
+   "like": [
+    "catkin-woman/thrall-draconic-2"
+   ],
+   "why": "Both crouch in a cell over a miniature gladiator duel, smiling knowingly."
+  },
+  {
+   "id": "orc-woman/thrall-holy-2",
+   "like": [
+    "elf-woman/thrall-animal-companion-2"
+   ],
+   "why": "Both calmly hang wet cloth on their magical or animal companion as a clothesline."
+  }
+ ],
+ "Magic": [
+  {
+   "id": "dragonkin-woman/thrall-blood-1",
+   "like": [
+    "westerner-woman/thrall-blood-2"
+   ],
+   "why": "Both tenderly spread crimson light over sleeping captives, eyes lowered to them."
+  },
+  {
+   "id": "easterner-woman/thrall-frost-2",
+   "like": [
+    "orc-woman/thrall-frost-2"
+   ],
+   "why": "Both spin happily across a scrubbed floor they have just frozen."
+  },
+  {
+   "id": "wolfkin-woman/thrall-dark-2",
+   "like": [
+    "westerner-woman/thrall-dark-2"
+   ],
+   "why": "Both kneel in a cell, smiling, peeling a shadow off the floor like cloth."
+  },
+  {
+   "id": "dragonkin-woman/thrall-lightning-2",
+   "like": [
+    "orc-woman/thrall-elemental-2"
+   ],
+   "why": "Both reach a tool through cell window bars to catch the night storm."
+  },
+  {
+   "id": "wolfkin-woman/thrall-fire-2",
+   "like": [
+    "orc-woman/thrall-fire-2"
+   ],
+   "why": "Both burst beaming from a chimney or hearth, sweeping flaming feathers or birds."
+  }
+ ],
+ "Ranged": [
+  {
+   "id": "northerner-woman/thrall-throwing-2",
+   "like": [
+    "dragonkin-woman/thrall-throwing-2"
+   ],
+   "why": "Both fling slim blades sideways, pinning cloth to a wooden wall, playfully facing viewer."
+  },
+  {
+   "id": "elf-woman/thrall-firearm-2",
+   "like": [
+    "orc-woman/thrall-bow-1"
+   ],
+   "why": "Both shoot food up to captives reaching through a high barred prison window."
+  },
+  {
+   "id": "dragonkin-woman/thrall-bow-2",
+   "like": [
+    "westerner-woman/thrall-bow-2"
+   ],
+   "why": "Both stand with arm spread, shielding cowering captives behind them, facing the viewer."
+  }
+ ],
+ "Melee": [
+  {
+   "id": "easterner-woman/thrall-two-handed-graceful-2",
+   "like": [
+    "dragonkin-woman/thrall-dual-wield-2"
+   ],
+   "why": "Both whirl past a rival whose armour falls off in pieces"
+  },
+  {
+   "id": "northerner-woman/thrall-two-handed-graceful-2",
+   "like": [
+    "southerner-woman/thrall-dual-wield-2"
+   ],
+   "why": "Both block a descending axe above a fallen fighter, weary, in a dusk pit"
+  },
+  {
+   "id": "westerner-woman/thrall-unarmed-1",
+   "like": [
+    "elf-woman/thrall-unarmed-2"
+   ],
+   "why": "Both spin and smash a training post with a bare-bodied strike"
+  },
+  {
+   "id": "orc-woman/thrall-melee-unorthodox-2",
+   "like": [
+    "northerner-woman/thrall-melee-unorthodox-1"
+   ],
+   "why": "Both bear a pole across the shoulders with a person at each end"
+  },
+  {
+   "id": "orc-woman/thrall-two-handed-graceful-2",
+   "like": [
+    "southerner-woman/thrall-dual-wield-1"
+   ],
+   "why": "Both preen happily, using their own raised blade as a mirror"
+  },
+  {
+   "id": "dragonkin-woman/thrall-melee-unorthodox-2",
+   "like": [
+    "elf-woman/thrall-two-handed-heavy-2"
+   ],
+   "why": "Both haul a huge load by a thick rope over one shoulder"
+  },
+  {
+   "id": "wolfkin-woman/thrall-dual-wield-1",
+   "like": [
+    "catkin-woman/thrall-unarmed-2"
+   ],
+   "why": "Both hang from a beam by a looped wrist chain, grinning at viewer"
+  },
+  {
+   "id": "southerner-woman/thrall-unarmed-1",
+   "like": [
+    "easterner-woman/thrall-unarmed-2"
+   ],
+   "why": "Both effortlessly defeat a giant man with a mere fingertip touch, smiling"
+  },
+  {
+   "id": "northerner-woman/thrall-two-handed-graceful-1",
+   "like": [
+    "catkin-woman/thrall-two-handed-graceful-2"
+   ],
+   "why": "Both sweep a long glaive in one wide, slow arc, dreamy and peaceful"
+  },
+  {
+   "id": "orc-woman/thrall-two-handed-graceful-1",
+   "like": [
+    "westerner-woman/thrall-two-handed-graceful-2"
+   ],
+   "why": "Both calmly sweep a long blade, tracing a great circular pattern on the ground"
+  },
+  {
+   "id": "elf-woman/thrall-melee-unorthodox-1",
+   "like": [
+    "dragonkin-woman/thrall-unarmed-2"
+   ],
+   "why": "Both slump full weight on a wooden bar, drowsily smiling at the viewer"
+  }
+ ],
+ "all plans": [
+  {
+   "id": "northerner-woman/thrall-two-handed-graceful-2",
+   "like": [
+    "southerner-woman/thrall-dual-wield-2"
+   ],
+   "why": "Blades crossed over a fallen fighter, stopping a descending axe, weary, at dusk"
+  },
+  {
+   "id": "easterner-woman/thrall-holy-2",
+   "like": [
+    "northerner-woman/thrall-blood-1",
+    "dragonkin-woman/thrall-dark-1"
+   ],
+   "why": "Magic barrier stops cabbages thrown at a helpless captive behind her"
+  },
+  {
+   "id": "southerner-woman/thrall-holy-2",
+   "like": [
+    "catkin-woman/thrall-natural-weapons-2",
+    "easterner-woman/thrall-firearm-2"
+   ],
+   "why": "Smiling, she carries a weak or beaten fellow captive on her back"
+  },
+  {
+   "id": "westerner-woman/thrall-unarmed-1",
+   "like": [
+    "elf-woman/thrall-unarmed-2"
+   ],
+   "why": "Spinning strike shatters a training post while tired thralls look on"
+  },
+  {
+   "id": "easterner-woman/thrall-two-handed-graceful-2",
+   "like": [
+    "dragonkin-woman/thrall-dual-wield-2"
+   ],
+   "why": "She whirls past as her rival's armour drops off in pieces"
+  },
+  {
+   "id": "westerner-woman/thrall-animal-companion-1",
+   "like": [
+    "orc-woman/thrall-animal-companion-2"
+   ],
+   "why": "Dancing with an upright dog, holding its front paws"
+  },
+  {
+   "id": "southerner-woman/thrall-dual-wield-1",
+   "like": [
+    "orc-woman/thrall-two-handed-graceful-2"
+   ],
+   "why": "Preening with her own blade as a mirror, pleased with herself"
+  },
+  {
+   "id": "easterner-woman/thrall-two-handed-heavy-1",
+   "like": [
+    "orc-woman/thrall-faith-2"
+   ],
+   "why": "Striding cheerfully inside a giant turning treadwheel crane"
+  },
+  {
+   "id": "westerner-woman/thrall-blood-2",
+   "like": [
+    "dragonkin-woman/thrall-blood-1",
+    "elf-woman/thrall-faith-1"
+   ],
+   "why": "Tenderly trailing soft magic over sleeping thralls, eyes lowered to them"
+  },
+  {
+   "id": "easterner-woman/thrall-weapon-and-shield-1",
+   "like": [
+    "dragonkin-woman/thrall-ranged-unorthodox-2"
+   ],
+   "why": "Slyly fishing a sleeping guard's keys through the cell bars"
+  },
+  {
+   "id": "northerner-woman/thrall-throwing-2",
+   "like": [
+    "dragonkin-woman/thrall-throwing-2"
+   ],
+   "why": "Sideways fling of slim blades pins cloth to a wooden wall, playfully"
+  },
+  {
+   "id": "northerner-woman/thrall-dark-2",
+   "like": [
+    "elf-woman/thrall-ranged-unorthodox-1"
+   ],
+   "why": "On her back in straw, lifting a small treasure to the night light"
+  },
+  {
+   "id": "westerner-woman/thrall-dark-2",
+   "like": [
+    "wolfkin-woman/thrall-dark-2"
+   ],
+   "why": "Kneeling in a cell, peeling a shadow off the floor like cloth"
+  },
+  {
+   "id": "elf-woman/thrall-two-handed-heavy-2",
+   "like": [
+    "dragonkin-woman/thrall-melee-unorthodox-2"
+   ],
+   "why": "Hauling a huge stuck load by thick rope over one shoulder"
+  },
+  {
+   "id": "orc-woman/thrall-melee-unorthodox-2",
+   "like": [
+    "dragonkin-woman/thrall-firearm-2",
+    "northerner-woman/thrall-melee-unorthodox-1"
+   ],
+   "why": "Strongwoman lifts a long weapon with a person at each end, grinning"
+  },
+  {
+   "id": "orc-woman/thrall-bow-1",
+   "like": [
+    "elf-woman/thrall-firearm-2"
+   ],
+   "why": "Shooting food up to captives reaching through a high barred window"
+  },
+  {
+   "id": "westerner-woman/thrall-single-weapon-2",
+   "like": [
+    "elf-woman/thrall-ranged-unorthodox-2"
+   ],
+   "why": "Leaping with arms flung high, joyfully cheering for her own rival"
+  },
+  {
+   "id": "southerner-woman/thrall-unarmed-1",
+   "like": [
+    "easterner-woman/thrall-unarmed-2"
+   ],
+   "why": "A mere fingertip touch defeats a hulking man, while she smiles"
+  },
+  {
+   "id": "easterner-woman/thrall-frost-2",
+   "like": [
+    "orc-woman/thrall-frost-2"
+   ],
+   "why": "Twirling like a skater on a washed floor she has frozen"
+  },
+  {
+   "id": "dragonkin-woman/thrall-lightning-1",
+   "like": [
+    "catkin-woman/thrall-frost-2",
+    "southerner-woman/thrall-fae-2"
+   ],
+   "why": "Strolling like a grand lady among a miserable captive column"
+  },
+  {
+   "id": "wolfkin-woman/thrall-dual-wield-1",
+   "like": [
+    "catkin-woman/thrall-unarmed-2"
+   ],
+   "why": "Hanging from a ceiling beam by her looped wrist chain, grinning"
+  },
+  {
+   "id": "orc-woman/thrall-two-handed-heavy-2",
+   "like": [
+    "wolfkin-woman/thrall-dark-1"
+   ],
+   "why": "Holding up a collapsing structure while others escape beneath, eyes on viewer"
+  },
+  {
+   "id": "southerner-woman/thrall-ranged-unorthodox-1",
+   "like": [
+    "westerner-woman/thrall-fire-2"
+   ],
+   "why": "Whirling discus throw, grinning widely at the viewer"
+  },
+  {
+   "id": "catkin-woman/thrall-polearm-1",
+   "like": [
+    "orc-woman/thrall-spirit-unorthodox-2"
+   ],
+   "why": "Perched up high, hugging her gear, frightened of one tiny mouse"
+  },
+  {
+   "id": "orc-woman/thrall-elemental-2",
+   "like": [
+    "dragonkin-woman/thrall-lightning-2"
+   ],
+   "why": "Holding her tool out through a barred window to catch the storm"
+  },
+  {
+   "id": "westerner-woman/thrall-fire-1",
+   "like": [
+    "dragonkin-woman/thrall-fire-2",
+    "northerner-woman/thrall-holy-2"
+   ],
+   "why": "Swinging a blazing ring of light around herself at night, thralls nearby"
+  },
+  {
+   "id": "southerner-woman/thrall-dark-2",
+   "like": [
+    "dragonkin-woman/thrall-polearm-1"
+   ],
+   "why": "Reaching a long pole up to a hanging lamp in thralls' sleeping quarters"
+  },
+  {
+   "id": "dragonkin-woman/thrall-bow-2",
+   "like": [
+    "westerner-woman/thrall-bow-2"
+   ],
+   "why": "Bow fighter shields cowering captives with outspread arm, facing the viewer"
+  },
+  {
+   "id": "southerner-woman/thrall-frost-2",
+   "like": [
+    "dragonkin-woman/thrall-two-handed-heavy-2"
+   ],
+   "why": "Kneeling to water one small plant growing from bare stone"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "true": [
+  {
+   "id": "thrall-two-handed-graceful-2",
+   "why": "\"Its chain\" gives the glaive a chain; the only chain she has is the slack one joining her wrist manacles.",
+   "fix": "Write: \"her glaive held level in both hands for balance, the slack chain between her wrists swaying below\"."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [
+    "thrall-melee-unorthodox-2"
+   ],
+   "why": "Same forward-straining haul, rope over shoulder; the rope is the other's own weapon"
+  },
+  {
+   "id": "thrall-dual-wield-2",
+   "like": [
+    "Offering a toasted rice cake on her sai"
+   ],
+   "why": "Same held-out blade with food on its point, offered to someone"
+  },
+  {
+   "id": "thrall-animal-companion-1",
+   "like": [
+    "Clown leaping over the supper line, captives laughing"
+   ],
+   "why": "Same comic high leap over others, empty-handed, before laughing captives"
+  },
+  {
+   "id": "thrall-spirit-unorthodox-1",
+   "like": [
+    "Raising a small puppet that casts giant shadows"
+   ],
+   "why": "Same raised small puppet in hand, same hushed shadow-show moment"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-spirit-unorthodox-2",
+   "like": [
+    "thrall-ranged-unorthodox-2"
+   ],
+   "why": "Same schemer set: soft smile, gleaming eyes, cold-eyed sweetness, stuck smile"
+  },
+  {
+   "id": "thrall-draconic-2",
+   "like": [
+    "thrall-bow-2"
+   ],
+   "why": "Same chin-out, sneer, bared-teeth set; neutral and happy are both sneers"
+  },
+  {
+   "id": "thrall-natural-weapons-1",
+   "like": [
+    "thrall-animal-companion-1"
+   ],
+   "why": "Same breezy grin, big laugh, puffed cheeks, round-mouthed surprise"
+  },
+  {
+   "id": "thrall-blood-2",
+   "like": [
+    "thrall-animal-companion-1"
+   ],
+   "why": "Same huge smile, puffed cheeks, round mouth; wobbly pout is childish"
+  },
+  {
+   "id": "thrall-draconic-1",
+   "like": [
+    "thrall-polearm-2"
+   ],
+   "why": "Same still face, slight eye change, hard stare, single blink"
+  },
+  {
+   "id": "thrall-two-handed-graceful-1",
+   "like": [
+    "thrall-lightning-2"
+   ],
+   "why": "Same still gaze, tiny smile, utter stillness, stirring fringe with parted lips"
+  },
+  {
+   "id": "thrall-natural-weapons-2",
+   "like": [
+    "thrall-two-handed-heavy-2"
+   ],
+   "why": "Same heavy scowl, crooked half-smile, crashing brows, slipping scowl"
+  },
+  {
+   "id": "thrall-melee-unorthodox-1",
+   "like": [
+    "thrall-faith-1"
+   ],
+   "why": "Same attentive gentle smile, warm cheeks, sorry frown, soft parted lips"
+  },
+  {
+   "id": "thrall-frost-1",
+   "like": [
+    "thrall-polearm-1"
+   ],
+   "why": "Same kindly half-smile, warm chuckle, patient reproach, slow blink"
+  },
+  {
+   "id": "thrall-throwing-2",
+   "like": [],
+   "why": "Happy is a flirting wink; angry is a glossy pout"
+  },
+  {
+   "id": "thrall-frost-2",
+   "like": [],
+   "why": "Happy face is flirting: slow smile with lowered lids"
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [],
+   "why": "Bitten smile reads as flirting; small pout reads as childish"
+  },
+  {
+   "id": "thrall-two-handed-graceful-2",
+   "like": [],
+   "why": "Neutral and angry are the same lowered gaze and downcast mouth"
+  },
+  {
+   "id": "thrall-blood-1",
+   "like": [],
+   "why": "Neutral and happy are nearly the same soft smile with lowered lids"
+  }
+ ]
+}

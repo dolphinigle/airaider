@@ -36,12 +36,20 @@ def read():
     w=mod('catkin-man'); L=json.load(open(OUT))
     q='Each entry is the finished person and then the splash picture planned for them, in a medieval-fantasy game where they are captive arena fighters. You know nothing else. Name every fault: something that cannot be drawn; two hands doing three things; hands locked or chained in a way the pose does not allow; a pose against the clothes; a tool or place that has nothing to do with what they do; a picture that contradicts the person; a restraint, garment or colour that differs from the person\'s; two of these pictures that look alike. Reply with one JSON object per fault, each on ONE line: {"id", "fault": under 25 words, "fix": under 25 words}. If there are none, reply NONE.'
     t=w.P.ask(q,'\n\n'.join('PERSON '+json.dumps({k:ROW[x['id']][k] for k in ('id','name','twist','face','bodyText','clothes','restraint','kit','keepsake','disposition')},ensure_ascii=False)+'\nPICTURE '+json.dumps({k:x[k] for k in ('pose','place','out','res','kit','look')},ensure_ascii=False) for x in L),effort='medium',writes=False)[0]; open(f'{H}/splash/{SET}-read.txt','w').write(t); print(t)
+HOLY=r'(?:temple|chapel|church|abbey|altar|shrine|cathedral|convent|monastery|cemetery)[- ]'
+def called(n):
+    """the name as the painter hears it: a holy word drew a gold cross"""
+    return re.sub(HOLY,'',n).replace(' nun ',' fighter ').replace('prioress','matron').replace('dragon-novice','dragon-keeper').replace('- ',' ')
+def tailof(b):
+    """the tail as the body line words it, with its article"""
+    m=re.search(r'\ban? [^,;]*tail[^;]*',b) or re.search(r'\ban? [^,;]*, [^,;]*tail[^;]*',b.split('; ')[-1]) if not re.search(r'(?:^|; |, )(?!an? )(?:thick|heavy|long|stout) [^,;]*tail',b) else re.search(r'(?:thick|heavy|long|stout) [^,;]*tail[^;]*',b)
+    return m and (m.group(0) if re.match('an? ',m.group(0)) else 'a '+m.group(0))
 def prompts():
     L={x['id']:x for x in json.load(open(OUT))}; os.makedirs(H+'/prompts',exist_ok=True); k=lambda s:'\x01'+s.strip().rstrip('.')+'\x02' if s else ''; A=[]
     for i,l in L.items():
-        t,rid=i.split('/'); race,gen=t.rsplit('-',1); w=mod(t); M=w.M; r=dict(ROW[i],id=rid,bulge='none',name=l.get('called') or ROW[i]['name'])  # called: another name for the picture ("chapel" drew a cross)
+        t,rid=i.split('/'); race,gen=t.rsplit('-',1); w=mod(t); M=w.M; r=dict(ROW[i],id=rid,bulge='none',name=l.get('called') or called(ROW[i]['name']))  # called: another name for the picture ("chapel" drew a cross)
         M.rows=lambda kind=None,r=r:[r]
-        q=dict(id=rid,out=k(l['out']),lower='',res=k(l['res']),kit=k(l['kit']),look=k(w.noears(l['look'])),pose=k(('Dynamic action shot: ' if l['kind']=='movement' else '')+l['pose']),place=k(l['place']),faces=[k(f) for f in l['faces']])
+        q=dict(id=rid,out=k(l['out']),lower='',res=k(l['res']),kit=k(l['kit']),look=k(w.noears(re.sub(r', [^,]*\btail\b.*$','',l['look']) if t=='dragonkin-man' else l['look'])),pose=k(('Dynamic action shot: ' if l['kind']=='movement' else '')+l['pose']),place=k(l['place']+(' Every fairy is a tiny grown adult with a mature face.' if re.search('fair(?:y|ies)\\b(?! light)',l['pose']+l['kit']) else '')),faces=[k(f) for f in l['faces']])
         M.ask=lambda a,b,effort='low',q=q:(json.dumps(q,ensure_ascii=False),0); f=f'{H}/raw/tmp/{t}'; os.makedirs(f,exist_ok=True); M.lean(os.path.relpath(f,M.D),[rid]); p=open(f'{f}/prompts/{rid}.txt').read()
         def one(a,c):
             nonlocal p; assert p.count(a)>=1,(i,a); p=p.replace(a,c)
@@ -50,9 +58,9 @@ def prompts():
         if t=='wolfkin-man':
             a=re.search(r"adult ([\w ]*?)(?:'s)? (?:face|head)",ROW[i]['face']); assert a and a.group(1),(i,ROW[i]['face']); one('a furry anthro wolf','a furry anthro '+a.group(1))
         if race=='dragonkin':
-            tail=re.search(r'an? [^,;]*tail[^;]*',ROW[i]['bodyText']); assert tail,i
-            if gen=='woman': one(', a few scales and a thick scaled tail',' and '+tail.group(0))
-            else: one('a thick dragon tail',tail.group(0)); one('the skin never shows.',"the skin never shows. He has two matching horns, one on each side of his head. His head is a beast's head: a full, heavy muzzle juts out well in front of his eyes.")
+            tail=tailof(ROW[i]['bodyText']); assert tail,i
+            if gen=='woman': one(', a few scales and a thick scaled tail',' and '+tail)
+            else: one('a thick dragon tail',tail); one('the skin never shows.',"the skin never shows. "+('He has no horns.' if 'no horns' in l['look'] else 'He has two matching horns, one on each side of his head.')+" His head is a beast's head: a full, heavy muzzle juts out well in front of his eyes.")
         assert '\x01' not in p and '\x02' not in p,i; assert not re.search(r'genital|crotch|slave|\bchild|petite|leather',p),(i,re.findall(r'genital|crotch|slave|\bchild|petite|leather',p)); n=i.replace('/','~'); open(f'{H}/prompts/{n}.txt','w').write(p)
         A.append(dict(id=n,concept=ROW[i]['twist'],artConcept=f"{l['pose']} {l['place']}")); print(n,len(p.split()),'words')
     old=[a for a in json.load(open(H+'/art-concepts.json')) if a['id'] not in {b['id'] for b in A}] if os.path.exists(H+'/art-concepts.json') else []; put(old+A,H+'/art-concepts.json')

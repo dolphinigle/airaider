@@ -1,0 +1,50 @@
+{
+ "true": [],
+ "alike": [
+  {
+   "id": "thrall-melee-unorthodox-1",
+   "like": [
+    "Dragging another sunken guard from the bog",
+    "Dragging off a strongbox by the debt chain"
+   ],
+   "why": "Same trudging haul of a beaten, heavy load on a chain or line"
+  },
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [
+    "Catching a toppling guest, towel still folded"
+   ],
+   "why": "Same gentle one-armed hold of a tipping man, equally mild and composed"
+  },
+  {
+   "id": "thrall-two-handed-heavy-2",
+   "like": [
+    "thrall-single-weapon-2"
+   ],
+   "why": "Both crouch quietly, holding an axe blade flat with food on it"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-weapon-and-shield-1",
+   "like": [
+    "thrall-lightning-2"
+   ],
+   "why": "Same steady look, moustache-hidden amusement, hard stare, and slow blink with lifted brows"
+  },
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [
+    "thrall-weapon-and-shield-2"
+   ],
+   "why": "Own neutral and happy match: both a soft, mild smile"
+  },
+  {
+   "id": "thrall-crossbow-2",
+   "like": [
+    "thrall-crossbow-2"
+   ],
+   "why": "Own neutral and happy match: faint gentle smile; a nod won't show"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "true": [
+  {
+   "id": "thrall-crossbow-2",
+   "why": "The look gives her \"one small fang\", but her finished face has no fang; this mark is not her own.",
+   "fix": "Delete \"one small fang\" from the look; use \"full lips, strong slanting brows\" instead."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-polearm-2",
+   "like": [
+    "Showing the captives one perfect staff lunge"
+   ],
+   "why": "Same full lunge with a long pole, in the same captive setting"
+  },
+  {
+   "id": "thrall-natural-weapons-2",
+   "like": [
+    "Pouncing through the air with claws spread"
+   ],
+   "why": "Same airborne leap with bare claws flashing"
+  },
+  {
+   "id": "thrall-draconic-2",
+   "like": [
+    "Hauling her whole weight against twisting cable"
+   ],
+   "why": "Same whole-body haul on a thick rope"
+  },
+  {
+   "id": "thrall-spirit-nature-2",
+   "like": [
+    "Snipping one rose while a guard hauls water"
+   ],
+   "why": "Same fussy, precise snip of one small piece of plant"
+  },
+  {
+   "id": "thrall-animal-companion-1",
+   "like": [
+    "Resting against her old war dog at dawn"
+   ],
+   "why": "Same quiet rest against her big, loyal beast"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-lightning-2",
+   "like": [
+    "thrall-fire-2"
+   ],
+   "why": "Same blushing sidelong glance and hidden smile; angry pout is childish"
+  },
+  {
+   "id": "thrall-blood-2",
+   "like": [
+    "thrall-animal-companion-1"
+   ],
+   "why": "Same cold stare throughout, barely-there smile, only pupils change when shocked"
+  },
+  {
+   "id": "thrall-animal-companion-2",
+   "like": [
+    "thrall-bow-2"
+   ],
+   "why": "Same sideways scowl, grudging one-corner smirk and lowered angry brows"
+  },
+  {
+   "id": "thrall-dual-wield-1",
+   "like": [
+    "thrall-draconic-2"
+   ],
+   "why": "Same smile staying while eyes harden; lowered lashes are flirting"
+  },
+  {
+   "id": "thrall-throwing-2",
+   "like": [
+    "thrall-draconic-2"
+   ],
+   "why": "Same sly half-smile, knowing grin and cold-eyed angry smile"
+  },
+  {
+   "id": "thrall-two-handed-heavy-2",
+   "like": [
+    "thrall-dual-wield-2"
+   ],
+   "why": "Same proud glare, scornful smile, bared teeth; shocked face barely reads shocked"
+  },
+  {
+   "id": "thrall-weapon-and-shield-1",
+   "like": [
+    "thrall-two-handed-graceful-2"
+   ],
+   "why": "Same lowered-eye smile, drowsy happiness, mild frown and lifting lids"
+  },
+  {
+   "id": "thrall-natural-weapons-2",
+   "like": [
+    "thrall-throwing-1",
+    "thrall-fae-2"
+   ],
+   "why": "Same sunny smile, big laugh, delighted shock; angry pout is childish"
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [
+    "thrall-throwing-1"
+   ],
+   "why": "Same bright grin, bigger grin and puffed cheeks; puffed cheeks are childish"
+  },
+  {
+   "id": "thrall-throwing-1",
+   "like": [],
+   "why": "Best of the cheerful sets, but angry puffed cheeks are childish"
+  },
+  {
+   "id": "thrall-blood-1",
+   "like": [],
+   "why": "Angry puffed pout is childish"
+  },
+  {
+   "id": "thrall-dark-2",
+   "like": [],
+   "why": "Neutral pout is childish; happy lowered lashes are flirting"
+  },
+  {
+   "id": "thrall-melee-unorthodox-2",
+   "like": [],
+   "why": "Angry soft pout is childish"
+  },
+  {
+   "id": "thrall-spirit-unorthodox-2",
+   "like": [],
+   "why": "Neutral and happy are the same smile, by its own wording"
+  }
+ ]
+}

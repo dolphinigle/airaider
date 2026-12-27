@@ -1,0 +1,132 @@
+{
+ "true": [
+  {
+   "id": "thrall-fae-1",
+   "why": "His restraint is none, yet the pose locks his ankles in wooden stocks, a restraint that is not his own.",
+   "fix": "Seat him upright on a mossy stone beside the empty, open stocks, ankles free, fairies circling his staff, same peaceful smile and half-closed eyes."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-single-weapon-2",
+   "like": [
+    "Wanderer steps in and stops an axe"
+   ],
+   "why": "Same instant: stepping in, weapon braced, a big axe stopped to protect someone."
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [
+    "Insect scholar lies in straw, enchanted by a giant moth"
+   ],
+   "why": "Both lie in straw, gazing up enchanted at glowing or giant winged creatures."
+  },
+  {
+   "id": "thrall-lightning-2",
+   "like": [
+    "Silk keeper jumps, and the reel goes flying"
+   ],
+   "why": "Same startled jump in a textile workroom, fluffy work material flying everywhere."
+  },
+  {
+   "id": "thrall-fire-1",
+   "like": [
+    "Mountain god leads the baggage cart like his procession"
+   ],
+   "why": "Same proud, grand march at the head of the company's cart."
+  },
+  {
+   "id": "thrall-dual-wield-2",
+   "like": [
+    "Smiling over his fan at tea"
+   ],
+   "why": "Same seated pose, smiling pleasantly at the viewer over an open fan."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-single-weapon-1",
+   "like": [
+    "thrall-holy-2"
+   ],
+   "why": "Same closed-mouth stoic set; only the eyes and brows move"
+  },
+  {
+   "id": "thrall-dark-2",
+   "like": [
+    "thrall-draconic-1"
+   ],
+   "why": "Same grave gaze, softened eyes, tightened face, wide-eyed held breath"
+  },
+  {
+   "id": "thrall-animal-companion-2",
+   "like": [
+    "thrall-lightning-1"
+   ],
+   "why": "Same glare, sneer, bared-teeth rage and locked-jaw shock"
+  },
+  {
+   "id": "thrall-frost-2",
+   "like": [
+    "thrall-faith-1"
+   ],
+   "why": "Same tired stare, dry half-smile, sour look, eyes finally opening"
+  },
+  {
+   "id": "thrall-holy-1",
+   "like": [
+    "thrall-frost-1"
+   ],
+   "why": "Same gentle smile, shy blush, sad disappointment, mild surprise"
+  },
+  {
+   "id": "thrall-melee-unorthodox-2",
+   "like": [
+    "thrall-fae-1"
+   ],
+   "why": "Same half-lidded smile, near-shut happy eyes, one lid lifting"
+  },
+  {
+   "id": "thrall-fire-1",
+   "like": [
+    "thrall-fae-2"
+   ],
+   "why": "Same eager smile, glowing cheeks, gaping shock; pouting anger is childish"
+  },
+  {
+   "id": "thrall-blood-2",
+   "like": [],
+   "why": "Happy and shocked are both a huge laugh"
+  },
+  {
+   "id": "thrall-faith-2",
+   "like": [],
+   "why": "Neutral and angry both fixed smiling stares; melting, blushing happy face flirts"
+  },
+  {
+   "id": "thrall-unarmed-1",
+   "like": [],
+   "why": "Admiring eyes, hot stare and whistling lips are flirting"
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [],
+   "why": "Angry face, puffed cheeks and wobbling frown, is childish"
+  },
+  {
+   "id": "thrall-lightning-2",
+   "like": [],
+   "why": "Shy giggle and trembling, watery pout are childish"
+  },
+  {
+   "id": "thrall-single-weapon-2",
+   "like": [],
+   "why": "Neutral pouting scowl with pink cheeks is childish"
+  },
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [],
+   "why": "Angry face, puffed cheeks and mock-lion growl, is childish"
+  }
+ ]
+}

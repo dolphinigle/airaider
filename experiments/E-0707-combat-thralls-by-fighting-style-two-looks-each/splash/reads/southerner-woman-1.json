@@ -1,0 +1,101 @@
+{
+ "true": [
+  {
+   "id": "thrall-firearm-2",
+   "why": "She has turned away from the guard, so a pistol behind her back is in his plain sight, and hidden from the viewer.",
+   "fix": "Have her face the waving guard, pistol held behind her back towards the viewer, glancing sidelong over her shoulder at the viewer."
+  },
+  {
+   "id": "thrall-firearm-1",
+   "why": "The hat flies off behind her, but a pistol held out at arm's length points away from him; the short wrist chain prevents aiming backwards.",
+   "fix": "Put the guard beside the targets, ahead of her smoking pistol, his hat flying off; keep her chained hands close together, eyes on the viewer."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [
+    "Her sunlit shield splits a torrent of fire"
+   ],
+   "why": "Same braced shield parting a rushing torrent, with the same unshaken feel."
+  },
+  {
+   "id": "thrall-fae-1",
+   "like": [
+    "Flinging cool water over the dusty, cheering stone-breakers"
+   ],
+   "why": "Same joyful flung arc of water over fellow captives."
+  },
+  {
+   "id": "thrall-dark-1",
+   "like": [
+    "Sharing peaches with the crows she should scare"
+   ],
+   "why": "Same tender hand-feeding of fruit to small dark winged creatures."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-blood-2",
+   "like": [
+    "thrall-two-handed-heavy-2"
+   ],
+   "why": "Same closed-lip stare, barely moved happy face, still anger and slow blink"
+  },
+  {
+   "id": "thrall-animal-companion-2",
+   "like": [
+    "thrall-firearm-2"
+   ],
+   "why": "Same sly smile throughout: stays with cold eyes, then slips"
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [
+    "thrall-firearm-1"
+   ],
+   "why": "Same lifted chin, restrained smile, icy flared nostrils and parted lips"
+  },
+  {
+   "id": "thrall-holy-1",
+   "like": [
+    "thrall-fire-2"
+   ],
+   "why": "Same smug, preening, pouting set; also winks, flutters lashes and sulks childishly"
+  },
+  {
+   "id": "thrall-draconic-2",
+   "like": [
+    "thrall-dual-wield-1"
+   ],
+   "why": "Same bright grin, huge laugh and sparkling shock; puffed cheeks look childish"
+  },
+  {
+   "id": "thrall-two-handed-graceful-2",
+   "like": [
+    "thrall-magic-unorthodox-2"
+   ],
+   "why": "Same attentive eager smile and proud beam; puffed-cheek scowl is childish"
+  },
+  {
+   "id": "thrall-lightning-1",
+   "like": [],
+   "why": "Neutral and shocked are both a glare with teeth showing"
+  },
+  {
+   "id": "thrall-dark-2",
+   "like": [],
+   "why": "Neutral and angry are nearly the same fixed smile"
+  },
+  {
+   "id": "thrall-fae-1",
+   "like": [],
+   "why": "Neutral and happy faces flirt; puffed-cheek anger is childish"
+  },
+  {
+   "id": "thrall-melee-unorthodox-2",
+   "like": [],
+   "why": "Half-lidded slow smile and velvet laugh are flirting"
+  }
+ ]
+}

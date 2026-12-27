@@ -1,0 +1,199 @@
+{
+ "true": [
+  {
+   "id": "thrall-animal-companion-1",
+   "why": "Look says black chest; his own chest and forearms are rust. The bare left forearm shows.",
+   "fix": "Change to \"rust chest and forearms\"; drop \"black chest\"."
+  },
+  {
+   "id": "thrall-dual-wield-1",
+   "why": "Look says rust-brown chest; his own bare chest fur is sand-coloured.",
+   "fix": "Change to \"sand-coloured furry chest\"."
+  },
+  {
+   "id": "thrall-elemental-2",
+   "why": "Look says light grey chest and belly; his own are white, and the teardrop opening shows them.",
+   "fix": "Change to \"white furry chest and belly\"."
+  },
+  {
+   "id": "thrall-natural-weapons-2",
+   "why": "Look says black chest; his own broad chest is dark grey and shows around the narrow strip.",
+   "fix": "Change to \"dark grey furry chest, black belly\"."
+  },
+  {
+   "id": "thrall-throwing-2",
+   "why": "Look says red-brown chest; his own is tan, and his right pec is bare.",
+   "fix": "Change to \"tan furry chest and tan paws\"."
+  },
+  {
+   "id": "thrall-unarmed-2",
+   "why": "Look says dark grey chest; his own huge bare chest is pale grey.",
+   "fix": "Change to \"pale grey furry chest\"."
+  },
+  {
+   "id": "thrall-animal-companion-2",
+   "why": "Look says black chest; his own chest is white, and may show above the wound curtain.",
+   "fix": "Change to \"white chest\"; keep the black arms and shoulders."
+  },
+  {
+   "id": "thrall-blood-2",
+   "why": "Look says charcoal chest; his own bare chest is ash-grey beneath the pale slash.",
+   "fix": "Change to \"ash-grey furry chest\" crossed by the long pale slash."
+  },
+  {
+   "id": "thrall-crossbow-2",
+   "why": "Look says grey-brown chest and belly; his own chest and belly line are cream.",
+   "fix": "Change to \"cream chest and belly line\", or omit since the tunic covers them."
+  },
+  {
+   "id": "thrall-draconic-2",
+   "why": "Look says reddish-brown chest; his own chest is tan.",
+   "fix": "Change to \"tan chest\", or omit since the cuirass covers it."
+  },
+  {
+   "id": "thrall-fae-2",
+   "why": "Look says blue-grey chest; his own chest is white.",
+   "fix": "Change to \"white chest\", or omit since the cloak covers it."
+  },
+  {
+   "id": "thrall-fire-2",
+   "why": "Look says light brown chest; his own is cream, and his lower chest is bare below the yoke.",
+   "fix": "Change to \"cream furry chest\"."
+  },
+  {
+   "id": "thrall-frost-1",
+   "why": "Look says grey chest and belly; his own are white.",
+   "fix": "Change to \"white chest and belly\", or omit since the jumper covers them."
+  },
+  {
+   "id": "thrall-lightning-1",
+   "why": "Look says tawny chest; his own chest is cream.",
+   "fix": "Change to \"cream chest\", or omit since the coat covers it."
+  },
+  {
+   "id": "thrall-natural-weapons-1",
+   "why": "Look says black chest and belly; his own bare chest and abs are white.",
+   "fix": "Change to \"huge white chest, white abs, white forearms and paws\"."
+  },
+  {
+   "id": "thrall-single-weapon-1",
+   "why": "Look says chestnut chest; his own chest is tan.",
+   "fix": "Change to \"tan chest\", or omit since shirt and waistcoat cover it."
+  },
+  {
+   "id": "thrall-spirit-nature-2",
+   "why": "Look says dark brown chest; his own chest is tan.",
+   "fix": "Change to \"tan chest\", or omit since the pullover covers it."
+  },
+  {
+   "id": "thrall-unarmed-1",
+   "why": "Look says golden-brown chest; his own chest is white, and may show around the cropped sleeveless top.",
+   "fix": "Change to \"white furry chest\"."
+  },
+  {
+   "id": "thrall-weapon-and-shield-1",
+   "why": "Look says sand-coloured chest; his own chest is cream.",
+   "fix": "Change to \"cream chest\", or omit since the hide armour covers it."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-fae-1",
+   "like": [
+    "Dreamer lies in a mushroom ring greeting fairy lights"
+   ],
+   "why": "Both lie on their backs, dreamily smiling, with small fairy lights floating above"
+  },
+  {
+   "id": "thrall-crossbow-2",
+   "like": [
+    "Cool officer kneels behind his levelled siege crossbow"
+   ],
+   "why": "Same kneeling aim with a heavy levelled crossbow, same cool composure"
+  },
+  {
+   "id": "thrall-unarmed-1",
+   "like": [
+    "Smiling ascetic punches clean through a stone pillar"
+   ],
+   "why": "Same smiling bare-fist punch, caught as the target bursts apart"
+  },
+  {
+   "id": "thrall-animal-companion-1",
+   "like": [
+    "curled in the straw around his ember spirit"
+   ],
+   "why": "Both lie in straw cuddling their companion creature, same cosy tenderness"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-fae-1",
+   "like": [],
+   "why": "Half-lidded neutral and blushing tongue-tip grin are flirting"
+  },
+  {
+   "id": "thrall-elemental-2",
+   "like": [
+    "thrall-holy-1"
+   ],
+   "why": "Same soft eyes, beaming smile, worried frown, round-mouthed or round-eyed surprise"
+  },
+  {
+   "id": "thrall-blood-2",
+   "like": [
+    "thrall-frost-2"
+   ],
+   "why": "Same unblinking stare, slow fanged smile, full snarl, frozen shock"
+  },
+  {
+   "id": "thrall-natural-weapons-1",
+   "like": [
+    "thrall-dual-wield-1"
+   ],
+   "why": "Same glare, one-fang sneer, flat-eared snarl, ear-jerk shock"
+  },
+  {
+   "id": "thrall-draconic-1",
+   "like": [
+    "thrall-dual-wield-2"
+   ],
+   "why": "Same lolling-tongue joy, puffed cheeks, dropped jaw; angry face is childish"
+  },
+  {
+   "id": "thrall-dark-2",
+   "like": [],
+   "why": "Angry face is a childish pout"
+  },
+  {
+   "id": "thrall-melee-unorthodox-1",
+   "like": [],
+   "why": "Angry lower lip out is childish; neutral and happy both drowsy"
+  },
+  {
+   "id": "thrall-melee-unorthodox-2",
+   "like": [],
+   "why": "Shocked frozen smile reads the same as neutral pleasant smile"
+  },
+  {
+   "id": "thrall-throwing-2",
+   "like": [],
+   "why": "Neutral and angry are both a stern, tight-mouthed stare"
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [],
+   "why": "Shocked barely lifts one ear, so it reads as neutral"
+  },
+  {
+   "id": "thrall-unarmed-1",
+   "like": [],
+   "why": "Shocked turns into a grin, repeating the happy face"
+  },
+  {
+   "id": "thrall-weapon-and-shield-1",
+   "like": [],
+   "why": "Shocked is only a slow blink, same blank face as neutral"
+  }
+ ]
+}

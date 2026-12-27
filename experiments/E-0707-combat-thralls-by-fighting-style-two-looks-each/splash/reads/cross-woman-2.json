@@ -1,0 +1,237 @@
+{
+ "Spirit": [
+  {
+   "id": "westerner-woman/thrall-spirit-unorthodox-2",
+   "like": [
+    "easterner-woman/thrall-faith-1"
+   ],
+   "why": "Both lie on their backs in pen straw at night, smiling peacefully upward."
+  },
+  {
+   "id": "elf-woman/thrall-spirit-nature-2",
+   "like": [
+    "wolfkin-woman/thrall-holy-2"
+   ],
+   "why": "Both teeter high above onlookers, arms flung wide, smiling, with a pail."
+  }
+ ],
+ "Magic": [
+  {
+   "id": "dragonkin-woman/thrall-fire-2",
+   "like": [
+    "catkin-woman/thrall-blood-1"
+   ],
+   "why": "Laughing sweep of a held vessel, glowing ribbon circling her; keep catkin"
+  },
+  {
+   "id": "dragonkin-woman/thrall-lightning-1",
+   "like": [
+    "easterner-woman/thrall-lightning-2"
+   ],
+   "why": "Composed woman sends lightning into surrounding jars, locked stone cellar; keep easterner"
+  },
+  {
+   "id": "wolfkin-woman/thrall-lightning-1",
+   "like": [
+    "westerner-woman/thrall-fire-2"
+   ],
+   "why": "Wide-grinning discus-like throw, element whirling, prisoners behind bars; keep westerner"
+  },
+  {
+   "id": "dragonkin-woman/thrall-blood-2",
+   "like": [
+    "westerner-woman/thrall-blood-1"
+   ],
+   "why": "Arm flung high, beaming, glowing love-tokens bursting out on arena sand; keep westerner"
+  },
+  {
+   "id": "elf-woman/thrall-lightning-1",
+   "like": [
+    "dragonkin-woman/thrall-blood-1"
+   ],
+   "why": "Gently smiling, hands wrapping a band at a huge man's jaw; keep dragonkin"
+  }
+ ],
+ "Ranged": [],
+ "Melee": [
+  {
+   "id": "northerner-woman/thrall-melee-unorthodox-1",
+   "like": [
+    "easterner-woman/thrall-two-handed-graceful-1"
+   ],
+   "why": "Pole across the shoulders like a yoke, a comic load swinging from it"
+  },
+  {
+   "id": "southerner-woman/thrall-melee-unorthodox-2",
+   "like": [
+    "northerner-woman/thrall-melee-unorthodox-2"
+   ],
+   "why": "Soft cloth or cord pulled taut, snaring a straining man's sword arm"
+  },
+  {
+   "id": "westerner-woman/thrall-unarmed-2",
+   "like": [
+    "northerner-woman/thrall-unarmed-1"
+   ],
+   "why": "Standing at ease, holding a huge man bent down by one locked arm"
+  },
+  {
+   "id": "westerner-woman/thrall-two-handed-heavy-2",
+   "like": [
+    "easterner-woman/thrall-two-handed-heavy-1"
+   ],
+   "why": "Huge blade crashing down through a pile of objects, eyes on viewer"
+  },
+  {
+   "id": "westerner-woman/thrall-two-handed-graceful-2",
+   "like": [
+    "elf-woman/thrall-two-handed-graceful-2"
+   ],
+   "why": "Solo flowing sword sweep in a hushed arena, eyes following the blade"
+  },
+  {
+   "id": "orc-woman/thrall-melee-unorthodox-1",
+   "like": [
+    "westerner-woman/thrall-weapon-and-shield-2"
+   ],
+   "why": "Broad guard braced against a comic splatter of flying mess, facing viewer"
+  },
+  {
+   "id": "easterner-woman/thrall-two-handed-heavy-2",
+   "like": [
+    "orc-woman/thrall-two-handed-graceful-1"
+   ],
+   "why": "Long blade held out level as a tray, objects balanced, cool face"
+  },
+  {
+   "id": "elf-woman/thrall-unarmed-1",
+   "like": [
+    "catkin-woman/thrall-natural-weapons-2"
+   ],
+   "why": "Carrying a huge, embarrassed gladiator bodily after the bout, warm and comic"
+  },
+  {
+   "id": "dragonkin-woman/thrall-dual-wield-2",
+   "like": [
+    "catkin-woman/thrall-dual-wield-1"
+   ],
+   "why": "Spinning past an armoured gladiator, paired blades stripping his gear, eyes on viewer"
+  },
+  {
+   "id": "orc-woman/thrall-weapon-and-shield-2",
+   "like": [
+    "dragonkin-woman/thrall-weapon-and-shield-1"
+   ],
+   "why": "High heroic leap over an obstacle with sword and shield flung out"
+  }
+ ],
+ "all plans": [
+  {
+   "id": "wolfkin-woman/thrall-melee-unorthodox-1",
+   "like": [
+    "westerner-woman/thrall-animal-companion-1"
+   ],
+   "why": "Both step regally down from a prison wagon into a muddy yard"
+  },
+  {
+   "id": "northerner-woman/thrall-melee-unorthodox-1",
+   "like": [
+    "easterner-woman/thrall-two-handed-graceful-1",
+    "dragonkin-woman/thrall-firearm-2"
+   ],
+   "why": "Long weapon borne up like a yoke, a load dangling from each end"
+  },
+  {
+   "id": "easterner-woman/thrall-two-handed-heavy-2",
+   "like": [
+    "orc-woman/thrall-two-handed-graceful-1"
+   ],
+   "why": "Long blade held out level, objects balanced on it, cool eyes on viewer"
+  },
+  {
+   "id": "catkin-woman/thrall-dual-wield-1",
+   "like": [
+    "dragonkin-woman/thrall-dual-wield-2"
+   ],
+   "why": "Spinning past a gladiator with paired blades, disarming him, eyes on viewer"
+  },
+  {
+   "id": "dragonkin-woman/thrall-fire-2",
+   "like": [
+    "catkin-woman/thrall-blood-1"
+   ],
+   "why": "Laughing, vessel swung out, a glowing liquid ribbon circling her"
+  },
+  {
+   "id": "orc-woman/thrall-weapon-and-shield-2",
+   "like": [
+    "dragonkin-woman/thrall-weapon-and-shield-1"
+   ],
+   "why": "Same heroic high leap over an obstacle with shield and sword out"
+  },
+  {
+   "id": "orc-woman/thrall-two-handed-graceful-2",
+   "like": [
+    "wolfkin-woman/thrall-firearm-2"
+   ],
+   "why": "Mock-heroic modelling pose for an artist, weapon raised, smiling at viewer"
+  },
+  {
+   "id": "westerner-woman/thrall-two-handed-graceful-2",
+   "like": [
+    "elf-woman/thrall-two-handed-graceful-2"
+   ],
+   "why": "Solitary flowing sword sweep in a quiet arena, eyes following the blade"
+  },
+  {
+   "id": "elf-woman/thrall-lightning-1",
+   "like": [
+    "dragonkin-woman/thrall-blood-1"
+   ],
+   "why": "Gentle hands fastening something round a huge man's jaw, eyes on his face"
+  },
+  {
+   "id": "catkin-woman/thrall-natural-weapons-2",
+   "like": [
+    "easterner-woman/thrall-firearm-2"
+   ],
+   "why": "Smiling piggyback carry of another person, eyes on viewer"
+  },
+  {
+   "id": "catkin-woman/thrall-weapon-and-shield-1",
+   "like": [
+    "easterner-woman/thrall-faith-1",
+    "elf-woman/thrall-frost-2"
+   ],
+   "why": "Lying on her back, quiet and still, her object resting on her belly"
+  },
+  {
+   "id": "westerner-woman/thrall-two-handed-heavy-2",
+   "like": [
+    "easterner-woman/thrall-two-handed-heavy-1"
+   ],
+   "why": "Huge blade crashing down through a pile of things, eyes on viewer"
+  },
+  {
+   "id": "orc-woman/thrall-melee-unorthodox-1",
+   "like": [
+    "westerner-woman/thrall-weapon-and-shield-2"
+   ],
+   "why": "Broad guard held against flying, splattering mess, face turned to viewer"
+  },
+  {
+   "id": "westerner-woman/thrall-blood-1",
+   "like": [
+    "catkin-woman/thrall-throwing-1"
+   ],
+   "why": "Showy upward fling, bright burst overhead, dazzling smile at viewer in arena"
+  },
+  {
+   "id": "southerner-woman/thrall-fae-2",
+   "like": [
+    "catkin-woman/thrall-frost-2"
+   ],
+   "why": "Queenly walk among captives and baggage, chin high, cool eyes on viewer"
+  }
+ ]
+}

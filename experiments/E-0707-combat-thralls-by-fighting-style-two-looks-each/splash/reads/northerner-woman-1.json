@@ -1,0 +1,93 @@
+{
+ "true": [
+  {
+   "id": "thrall-faith-2",
+   "why": "Tying a ribbon high on the bars takes both hands, leaving none for the birch branch, which the pose never places.",
+   "fix": "Tuck the birch branch under her waist ribbons, or rest it on the window sill, leaving both hands free to tie."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-animal-companion-1",
+   "like": [
+    "Laughing raider wrestling a wild bull by the horns"
+   ],
+   "why": "Both strain bodily against a big horned beast's lowered head"
+  },
+  {
+   "id": "thrall-dual-wield-2",
+   "like": [
+    "Hacking her way up a frozen waterfall"
+   ],
+   "why": "Both haul themselves upward on ice axes hooked overhead"
+  },
+  {
+   "id": "thrall-two-handed-heavy-2",
+   "like": [
+    "Smashing the clay furnace open in one blow"
+   ],
+   "why": "Both show a huge blunt swing at impact, big structure bursting apart"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-magic-unorthodox-2",
+   "like": [
+    "thrall-faith-2"
+   ],
+   "why": "Same shy set: averted blush, hair-hidden smile, pink lowered frown, crimson peeking shock"
+  },
+  {
+   "id": "thrall-holy-2",
+   "like": [
+    "thrall-spirit-unorthodox-1"
+   ],
+   "why": "Same theatrical set: noble pose, grand smile, blazing anger, head-back gasp"
+  },
+  {
+   "id": "thrall-unarmed-2",
+   "like": [
+    "thrall-two-handed-graceful-2",
+    "thrall-blood-1"
+   ],
+   "why": "Same sorrowful set: sad eyes, faint sad smile, quiet frown, soft shock"
+  },
+  {
+   "id": "thrall-throwing-2",
+   "like": [
+    "thrall-blood-2"
+   ],
+   "why": "Same smiling mask: lowered-lash smile, cold-eyed anger, smile slipping in shock"
+  },
+  {
+   "id": "thrall-crossbow-2",
+   "like": [],
+   "why": "Neutral and happy are the same scowl; angry barely differs"
+  },
+  {
+   "id": "thrall-dark-2",
+   "like": [],
+   "why": "Neutral and happy are nearly identical: same closed, unmoved lips"
+  },
+  {
+   "id": "thrall-draconic-1",
+   "like": [],
+   "why": "Flirting: lazy warm smile and hot narrowed eyes, flushed throughout"
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [],
+   "why": "Childish angry face: puffed cheeks and a little pout"
+  },
+  {
+   "id": "thrall-melee-unorthodox-2",
+   "like": [],
+   "why": "Childish pout with tossed curls; shocked face flirts with fluttering lashes"
+  },
+  {
+   "id": "thrall-bow-2",
+   "like": [],
+   "why": "Childish angry face: sleepy frown with a small pout"
+  }
+ ]
+}
