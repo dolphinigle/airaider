@@ -9,22 +9,18 @@ BUST = 20   # the decoration's width, % of the room: as tall as a person (pt 296
 def width(u, h): q, px = C.sprite(*u); return q.width*.9*h*7.2/(185*px)/14.4   # % of the room
 def places(b, p, z, front, men, far=False, mid=False):   # [(x %, depth, facing)] for the five, and the decoration's x; greedy: each new one as far as it can from those already standing
     U = people(b)
-    if front.startswith('bars'): return [(28, 'back', 'r'), (72, 'back', 'l'), (43, 'back', 'r'), (57, 'back', 'l')][:len(U)], 11, (0, 0)
-    if front: return [(x, 'back', 'r' if x < 50 else 'l') for x in ([int(m.strip('b'))/2 for m in men]+[50, 17, 83])], 11, (0, 0)
+    if front.startswith('bars'): return [(25, 'back', 'r'), (75, 'back', 'l'), (42, 'back', 'r'), (58, 'back', 'l')][:len(U)], 11, (0, 0)
+    if front: return [(x, 'back', 'r' if x < 50 else 'l') for x in ([int(m.strip('b'))/2 for m in men]+[50, 10, 90])], 11, (0, 0)
     if far and p[0] == 'B': p, z = ('M', 's') if mid else ('A', z)   # the far wall is no hindrance; what stands in the middle is
     side = z == 'w' and p in ('L', 'BL', 'R', 'BR')   # a side thing that fills nearly the whole room: the usual two stand at the free side, the others in front of it
-    w = WIDE[z]; c = (0, 0) if side else {'M': (50-w/2, 50+w/2), 'B': (50-w/2, 50+w/2), 'L': (0, w), 'BL': (0, w), 'R': (100-w, 100), 'BR': (100-w, 100)}.get(p, (0, 0)); free = [(1, 50) if p[-1] == 'R' else (50, 99)] if side else [(18, 82)] if p == 'S' else [(1, 99)] if p == 'A' else [q for q in ((1, c[0]), (c[1], 99)) if q[1]-q[0] > 8]
-    D = ['near', 'near', 'far', 'far', 'mid']; P = []
-    for i, u in enumerate(U):
-        if i == 2 and (side or p[0] == 'B'): free = [(1, 99)]
-        if i == 2 and p == 'M' and w > 26: free = [(1, 50-w/4), (50+w/4, 99)]   # the seldom third to fifth may stand before its edges
-        v = width(u, O.SIZE[D[i]][0]); G = [x for a, e in (free if len(free) < 2 else [free[i % 2]]) for x in ([(a+e)/2] if e-a <= v else [a+v/2+k*(e-a-v)/16 for k in range(17)])]
-        if i == 0: x = min(G, key=lambda x: abs(x-(free[0][0]+(free[0][1]-free[0][0])*(.5 if len(free) == 2 else .27))))
-        else: x = max(G, key=lambda x: min(1.05, min(abs(x-y)/((v+vv)/2) for y, vv in P))*100-abs(x-(100-P[0][0] if len(P) == 1 else 50))*.02)
-        P.append((x, v))
+    w = WIDE[z]; c = (0, 0) if side else {'M': (50-w/2, 50+w/2), 'B': (50-w/2, 50+w/2), 'L': (0, w), 'BL': (0, w), 'R': (100-w, 100), 'BR': (100-w, 100)}.get(p, (0, 0))
+    D = ['near', 'near', 'far', 'far', 'mid']; V = [width(u, O.SIZE[q][0]) for u, q in zip(U, D)]; a, e = (18, 82) if p == 'S' else (0, 100)   # everybody starts from the room's left and right edges and fills inwards, so that the middle stays open (pt 2974)
+    if p[-1] in 'LR':   # the big thing on one side: the usual two at the other edge, side by side; the numbers below are for a thing on the right
+        X = [V[0]/2, V[0]+V[1]/2, V[0]*.5+11]+([100-V[3]/2, 100-V[4]/2-12] if p[0] == 'B' else [V[0]+V[1]/2+11, V[0]+V[1]+V[4]/2+2]); d = 100-BUST/2 if side else V[0]+V[1]+BUST/2
+        if p[-1] == 'L': X = [100-x for x in X]; d = 100-d
+    else: X = [a+V[0]/2, e-V[1]/2, e-V[1]/2-12, a+V[0]/2+11, e-V[1]/2-24]; d = a+V[0]+BUST/2   # the decoration next to the left one
     face = lambda x: 'l' if p in ('L', 'BL') else 'r' if p in ('R', 'BR') else 'r' if x < 50 else 'l'
-    gap = lambda x, Q: min(1, min(abs(x-y)/((v+BUST)/2) for y, v in Q)); over = lambda x: max(0, min(x+BUST/2, c[1])-max(x-BUST/2, c[0]))/BUST; d = max([x for x in range(10, 91) if over(x) <= .6 or not (p == 'M' or w <= 34)], key=lambda x: 3*gap(x, P[:2])+gap(x, P)-over(x))   # clear of the usual two first, then of the rest and of the big thing
-    return [(round(x), D[i], face(x)) for i, (x, v) in enumerate(P)], d, (round(c[0]), round(c[1]))
+    return [(round(x), q, face(x)) for x, q in zip(X, D)], round(d), (round(c[0]), round(c[1]))
 def row(b, t, below=False):
     r = W.rows(below)[b, t]; (big, p), z = r['big'][0], r['size']; L, d, c = places(b, p, z, r['fk'], r['men'], r['open'] == 'far', any(q == 'M' for _, q in r['big'][1:])); far = r['open'] == 'far'
     r.update(space=r['space'], big=' ; '.join(x for x, _ in r['big']), say='. '.join(x for x, _ in r['big'])+'.', n=len(r['big']), things=', '.join(r['things']) or 'none', clear=f'{c[0]}-{c[1]}', people=[[x, *O.SIZE[q], int(f == 'l')] for x, q, f in L], deco=[d, 78, 96 if r['fk'] else 90, 0], pos=p, z=z, where=[q for _, q in r['big']])

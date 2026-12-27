@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Goals that teach the game</title>
-<meta name="claude:search" content="Design proposal for the goals that teach a fantasy company management game: eight families, each a tree of small paths that open one another and pay points for making your own character in later games. The trees can be played through; a checklist shows where every feature of the game is taught; the rules and other games are on further tabs.">
+<meta name="claude:search" content="Design proposal for the goals that teach a fantasy company management game: thirteen families, each a tree of small paths that open one another and pay points for making your own character in later games. The trees can be played through; a checklist shows where every feature of the game is taught; the rules and other games are on further tabs.">
 <style>
 @font-face{font-family:Mw;src:url(mw.woff2);font-weight:300 900}
 :root{--pa:#f6ead0;--sh:#fdf6e6;--ink:#2f2015;--so:#6b5238;--ln:#b99a68;--gr:#0c5c3a;--go:#8a5a0c;--on:#175650;--onink:#fff}
@@ -17,14 +17,14 @@ button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px soli
 .fam{padding:8px 0 20px;border-bottom:2px solid var(--ln);scroll-margin-top:80px}.fam h2{margin:16px 0 2px}.fam>p{margin:0 0 12px}
 .tree{overflow-x:auto;padding:4px 4px 10px}.nd{display:flex;align-items:flex-start}.tree>.nd+.nd{margin-top:12px}.kids{display:flex;flex-direction:column;gap:10px;margin-left:44px;position:relative}
 .kid{position:relative}.kid::before{content:"";position:absolute;left:-22px;top:26px;width:22px;border-top:3px solid var(--ln)}.kid::after{content:"";position:absolute;left:-22px;top:0;bottom:-10px;border-left:3px solid var(--ln)}.kid:first-child::after{top:26px}.kid:last-child::after{bottom:auto;height:26px}.kid:first-child:last-child::after{display:none}.kids::before{content:"";position:absolute;left:-44px;top:26px;width:24px;border-top:3px solid var(--ln)}
-.card{flex:none;width:200px;min-height:56px;text-align:left;background:var(--sh);border:2px solid var(--ln);border-radius:9px;padding:9px 12px;font-size:15px;line-height:1.35}.card b{display:block;font-size:17px;line-height:1.25;margin-bottom:3px}.card small{display:block;color:var(--so);font-size:14px;margin-top:4px}
+.card{flex:none;width:200px;min-height:56px;text-align:left;background:var(--sh);border:2px solid var(--ln);border-radius:9px;padding:9px 12px;font-size:15px;line-height:1.35}.card b{display:block;font-size:17px;line-height:1.25;margin-bottom:3px}.card small{display:block;font-size:15px;font-style:italic;margin-top:4px}
 .play .card{cursor:pointer;border-color:var(--go)}.play .card.done{border-color:var(--gr);background:none}.play .card.done{position:relative}.play .card.done::after{content:"✓";position:absolute;right:7px;bottom:3px;color:var(--gr);font-weight:800}.play .card.shut{border-style:dashed;border-color:var(--ln);background:none;color:var(--so);cursor:default}
-.ck{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}.ck li{display:grid;grid-template-columns:230px 1fr;gap:2px 20px;padding:8px 0;border-bottom:1px solid var(--ln)}
+.ck small{display:block;font-size:16px;line-height:1.45}.ck{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}.ck li{display:grid;grid-template-columns:230px 1fr;gap:2px 20px;padding:8px 0;border-bottom:1px solid var(--ln)}
 ul.r{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}ul.r li{display:grid;grid-template-columns:250px 1fr 90px;gap:4px 18px;padding:12px 0;border-bottom:1.5px solid var(--ln)}ul.r b{font-size:19px;line-height:1.3}ul.r.g li{grid-template-columns:250px 1fr}
 @media(max-width:820px){.ov li,.ck li,ul.r li,ul.r.g li{grid-template-columns:1fr}.bar{position:static}}
 </style></head><body><main>
 <h1>Goals that teach the game</h1>
-<p class="so">Eight families. Each is a tree of small paths, like “The first quest”. A finished path pays points for your own character in later games, and opens the next ones.</p>
+<p class="so">Thirteen families. Each is a tree of small paths, like “The first quest”. A finished path pays points for your own character in later games, and opens the next ones.</p>
 <div class="tabs" role="tablist"></div>
 
 <section data-t="The families">
@@ -33,6 +33,11 @@ ul.r{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}ul.r li{d
 <p>In the second view, press a path to finish it, and see how little a new player has in front of them.</p>
 <div class="bar"><button id="va">Show everything</button><button id="vp">Play from week 1</button><output id="out"></output></div>
 <div id="trees"></div>
+</section>
+
+<section data-t="Every building" hidden>
+<p>All 53 buildings, in the order of the building menu, with the path that teaches each one. The small line is its upgrades and where they are taught.</p>
+<div id="blds"></div>
 </section>
 
 <section data-t="Every feature" hidden>
@@ -62,8 +67,9 @@ const $=q=>document.querySelector(q)
 const RULES=[
 ['Families of small paths','Each family is a tree. A path is small and says exactly what to do, like “The first quest”.','yours'],
 ['A finished path opens the next','So the player has only a few in front of them. In week 1 there are two: the first quest and the first famous place.','yours, the two mine'],
+['Some paths need two others','“A captive to order” opens after “Two at a time” and “Taught to obey”.','mine'],
 ['A path has a few goals','Two to five in a row, as it needs. I write them once the trees are right.','mine'],
-['One point a path','You start with 40 points and your target is 100. That is 60 points, and there are 60 paths.','100 yours, 1 mine'],
+['One point a path','You start with 40. Any 60 paths bring you to your target of 100, so nobody has to keep thralls or love every building. All 125 bring you to 165.','100 and 160 yours, 1 mine'],
 ['Finished once, for good','The points count in every later game.','yours'],
 ['The paths never lock the game','A player can build a Prison before its path is open. When it opens, it is already done and pays at once.','mine'],
 ['A menu of its own','An icon in the left column. Each family explains its subject: what Prestige is, and what you need it for.','yours'],
@@ -71,19 +77,20 @@ const RULES=[
 ['Show me','A button at the goal goes to the right place and lights it up.','mine'],
 ['One event stays','The first autumn’s event still explains winter.','yours']]
 const N=Object.fromEntries(P.map(p=>[p[0],p])),fam=p=>p[0][0],FN=Object.fromEntries(FAM.map(f=>[f[0],f[1]])),done=new Set;let play=false
-const open=p=>!p[3]||done.has(p[3]),roots=k=>P.filter(p=>fam(p)===k&&(!p[3]||p[3][0]!==k)),after=k=>{const r=roots(k)[0];return r[3]?'opens after “'+N[r[3]][1]+'”':'open in week 1'}
-const node=p=>{const o=open(p),d=done.has(p[0]);if(play&&!o)return `<div class="nd"><button class="card shut" disabled><b>${p[1]}</b>not open yet</button></div>`
- const k=P.filter(x=>x[3]===p[0]&&fam(x)===fam(p)),out=[...new Set(P.filter(x=>x[3]===p[0]&&fam(x)!==fam(p)).map(x=>FN[fam(x)]))]
- return `<div class="nd"><${play?'button data-i="'+p[0]+'"':'div'} class="card ${d?'done':''}"><b>${p[1]}</b>${p[2]}${out.length?`<small>also opens ${out.join(', ')}</small>`:''}</${play?'button':'div'}>${k.length?'<div class="kids">'+k.map(x=>'<div class="kid">'+node(x)+'</div>').join('')+'</div>':''}</div>`}
+const ne=p=>p[3]?p[3].split(' '):[],up=p=>ne(p)[0],open=p=>ne(p).every(i=>done.has(i)),roots=k=>P.filter(p=>fam(p)===k&&(!up(p)||N[up(p)][0].charAt(0)!==k)),after=k=>{const r=roots(k)[0];return up(r)?'opens after “'+N[up(r)][1]+'”':'open in week 1'}
+const node=p=>{const o=open(p),d=done.has(p[0]);const al=ne(p).slice(1).map(i=>`<small>also needs “${N[i][1]}”</small>`).join('');if(play&&!o)return `<div class="nd"><button class="card shut" disabled><b>${p[1]}</b>not open yet${al}</button></div>`
+ const k=P.filter(x=>up(x)===p[0]&&fam(x)===fam(p)),out=[...new Set(P.filter(x=>up(x)===p[0]&&fam(x)!==fam(p)).map(x=>FN[fam(x)]))]
+ return `<div class="nd"><${play?'button data-i="'+p[0]+'"':'div'} class="card ${d?'done':''}"><b>${p[1]}</b>${p[2]}${play?'':al}${out.length?`<small>also opens ${out.join(', ')}</small>`:''}</${play?'button':'div'}>${k.length?'<div class="kids">'+k.map(x=>'<div class="kid">'+node(x)+'</div>').join('')+'</div>':''}</div>`}
 function draw(){
  $('#trees').className=play?'play':'';$('#va').setAttribute('aria-pressed',!play);$('#vp').setAttribute('aria-pressed',play)
  $('#trees').innerHTML=FAM.map(f=>{const r=roots(f[0]),shut=play&&!r.some(open);return `<div class="fam" id="f-${f[0]}"><h2>${f[1]}</h2><p class="so">${shut?after(f[0])[0].toUpperCase()+after(f[0]).slice(1):f[2]}</p>${shut?'':'<div class="tree">'+r.map(node).join('')+'</div>'}</div>`}).join('')
- const o=P.filter(p=>open(p)&&!done.has(p[0])).length;$('#out').textContent=play?`${40+done.size} points · ${o} open now`:'60 paths, 1 point each'}
+ const o=P.filter(p=>open(p)&&!done.has(p[0])).length;$('#out').textContent=play?`${40+done.size} points · ${o} open now`:P.length+' paths, 1 point each'}
 $('#va').onclick=()=>{play=false;draw()};$('#vp').onclick=()=>{play=true;done.clear();draw()}
 $('#trees').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const i=b.dataset.i,x=b.closest('.tree').scrollLeft,f=fam(N[i]);done.has(i)||done.add(i);draw();const t=$('#f-'+f+' .tree');t.scrollLeft=x;$(`[data-i="${i}"]`).focus({preventScroll:true})}
-$('#ov').innerHTML=FAM.map(f=>`<li><b><a href="#f-${f[0]}">${f[1]}</a></b><span>${f[2]}</span><span class="so">${P.filter(p=>fam(p)===f[0]).length} paths, ${after(f[0])}</span></li>`).join('')
+$('#ov').innerHTML=FAM.map(f=>`<li><b><a href="#f-${f[0]}">${f[1]}</a></b><span>${f[2]}</span><span>${P.filter(p=>fam(p)===f[0]).length} paths, ${after(f[0])}</span></li>`).join('')
 $('#nf').textContent=P.reduce((a,p)=>a+p[4].length,0)+REST.reduce((a,r)=>a+r[2].length,0)
 $('#taught').innerHTML=FAM.map(f=>`<h2>${f[1]}</h2><ul class="ck">${P.filter(p=>fam(p)===f[0]).map(p=>`<li><b>${p[1]}</b><span>${p[4].join(' · ')||'a harder step of the path before it'}</span></li>`).join('')}</ul>`).join('')
+$('#blds').innerHTML=BLD.map(([t,L])=>`<h2>${t}</h2><ul class="ck">${L.map(([n,ps,us])=>{const g={};us.forEach(([u,i])=>(g[i]=g[i]||[]).push(u));return `<li><b>${n.replace("'",'’')}</b><span>${ps.map(i=>N[i][1]).join(' · ')}<small>${Object.entries(g).map(([i,u])=>u.join(', ').replaceAll("'",'’')+' → '+N[i][1]).join('<br>')}</small></span></li>`}).join('')}</ul>`).join('')
 $('#rest').innerHTML=REST.map(r=>`<li><b>${r[0]}</b><span>${r[1]?r[1]+' ':''}<span class="so">${r[2].join(' · ')}</span></span></li>`).join('')
 $('#rules').innerHTML=RULES.map(r=>`<li><b>${r[0]}</b><span>${r[1]}</span><span class="${r[2]==='mine'?'m':'y'}">${r[2]}</span></li>`).join('')
 const S=[...document.querySelectorAll('section')],T=$('.tabs');T.innerHTML=S.map((s,i)=>`<button role="tab" aria-selected="${!i}">${s.dataset.t}</button>`).join('')

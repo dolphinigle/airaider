@@ -1,9 +1,45 @@
-# python3 build.py: checks data.py against the feature list and writes raw/page/index.html from page.html
-import json,collections
+# python3 build.py: checks data.py against the features, the 53 buildings, what must stand first, and every upgrade of the v6 rooms; then writes raw/page/index.html
+import json,collections,re,glob
 from data import *
-F=[l.split(' | ')[0] for l in open('features/features-design.md') if l.count(' | ')>=4 and not l.startswith('Line') and not l.startswith('Format')]
-U=[x for p in P for x in p[4]]+[x for r in REST for x in r[2]]
-c=collections.Counter(U); bad=[x for x in c if x not in F]; twice=[x for x in c if c[x]>1]; miss=[x for x in F if x not in c]
-print(len(F),'features; not placed:',miss,'; twice:',twice,'; unknown:',bad)
-ids={p[0] for p in P}; assert all(p[3] in ids or p[3]=='' for p in P); print(len(P),'paths',collections.Counter(p[0][0] for p in P)); assert not(miss or twice or bad)
-s=open('page.html').read(); s=s.replace('/*DATA*/','const FAM=%s,P=%s,REST=%s'%tuple(json.dumps(x,ensure_ascii=False) for x in (FAM,P,REST))); open('raw/page/index.html','w').write(s)
+R='../../'
+F=[l.split(' | ')[0] for l in open('features/features-design.md') if l.count(' | ')>=4 and not l.startswith('Line')]
+c=collections.Counter([x for p in P for x in p[4]]+[x for r in REST for x in r[2]])
+bad=[('feature not placed',[x for x in F if x not in c]),('feature unknown',[x for x in c if x not in F]),('feature twice',[x for x in c if c[x]>1])]
+N={p[0]:p for p in P}; bad+=[('path opens after nothing',[p[0] for p in P for x in p[3].split() if x not in N])]
+def before(i,s=None):
+    s=set() if s is None else s
+    for x in N[i][3].split():
+        if x not in s: s.add(x); before(x,s)
+    return s
+s=open(glob.glob(R+'experiments/E-0685-*/mock/play/data.js')[0]).read(); B=json.JSONDecoder().raw_decode(s[s.index('{'):])[0]; name={k:b['n'] for k,b in B.items()}
+first={}
+for p in P:
+    for b in p[5]: first.setdefault(b,[]).append(p[0])
+bad+=[('building without a path',[n for n in name.values() if n not in first]),('building unknown',[b for b in first if b not in name.values()])]
+stand={'Gate','Dormitory','Work Yard','Map Room'}; early=[]
+for k,b in B.items():
+    n=b['n']; i=min(first.get(n,[]),key=lambda i:len(before(i)),default=None); aft=[name[a] for a in b['after']]
+    ok=[a in stand or any(j in before(i) for j in first.get(a,[])) for a in aft] if i else []
+    if ok and not (any(ok) if n in('Captive Yard','Thrall Mess','Discipline Yard') else all(ok)): early.append((n,aft))
+bad+=[('path opens before what it is built after',early)]
+# every upgrade named in the rooms table
+ups={};b=None
+for l in open(R+'docs/design/place-rooms.md'):
+    if l.startswith('### '): b=l[4:].split(' / ')[0].strip()
+    m=re.match(r'^   - \*(.+?):\*',l)
+    if m and '**' not in m[1] and b: ups.setdefault(b,[]).append(m[1])
+taught={u:p[0] for p in P for u in p[6]}; UP={}; loose=[]
+service={'Map Room','Supply Room','Hostel','Market','Contracts Office','Warehouse','Captive Market'}
+for b,L in ups.items():
+    for u in L:
+        i=taught.get(f'{b}: {u}')
+        if not i and b in service: loose.append(f'{b}: {u}')
+        i=i or taught.get(f'{b}: *') or taught['*: toggles']; UP.setdefault(b,[]).append([u,i])
+bad+=[('upgrade of a service building not taught by name',loose),('upgrade unknown',[u for u in taught if not u.endswith(('*','toggles')) and u.split(': ',1)[1] not in ups.get(u.split(': ',1)[0],[])])]
+for t,x in bad:
+    if x: print('WRONG',t,x)
+print(len(F),'features,',len(name),'buildings,',sum(map(len,ups.values())),'upgrades,',len(P),'paths',dict(collections.Counter(p[0][0] for p in P)))
+assert not any(x for _,x in bad)
+sec=json.JSONDecoder().raw_decode(s[s.index('window.SEC=')+11:])[0]
+BLD=[[t,[[name[k],first[name[k]],UP.get(name[k],[])] for k in ks]] for _,t,ks in sec]
+if 1: s=open("page.html").read().replace('/*DATA*/','const FAM=%s,P=%s,REST=%s,BLD=%s'%tuple(json.dumps(x,ensure_ascii=False) for x in (FAM,[p[:5] for p in P],REST,BLD))); open('raw/page/index.html','w').write(s)
