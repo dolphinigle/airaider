@@ -74,6 +74,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Building, upgrades, tiles (point 3020, the designer).** Introduction to Building is two steps, open a place and build something anywhere; "Move a room" goes to The first upgrades; "Buy more tiles" joins Introduction to Production. Reread against all 240 features: the Relic Room step was wrong (nobody works there in v6), fixed; not taught and put to the designer: raids, a bed for the hurt, runaway thralls.
 
+**Efficiency redone (point 3021, the designer).** Buy a toggle, reach +70%; Full speed: a second toggle, a stronger one; then gold levels as a third path (*Claude's* reading of "third step"; its "+200%" too). A toggle is on as soon as it is bought. 36 paths, 148 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
