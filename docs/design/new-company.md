@@ -101,7 +101,7 @@ Everything is filled in when it opens; one click begins (2925).
   - rules for the whole game (80% of recruits are wolfkin; 332);
   - the starting mercs, and what the start must hold (D-0969, 557);
   - the six room tiers' looks (D-1196), the map (451, 453), the factions (395);
-  - the events, the calendar, a deadline such as a yearly rent (334), a Market open only some weeks, for the harder ones only; the default game's Market never closes, not in winter either (1265, FT-088), and later its own ending (336, FT-039).
+  - the events, the calendar, a deadline such as a yearly rent (334), a Market open only some weeks, for the harder ones only; the default game's Market shuts only in winter (1497, which replaced 1265's never; FT-088), and later its own ending (336, FT-039).
 - **Early Access** ships the picker with one scenario (905), the mercenary company (844).
 - **Later:** players make scenarios with the AI (904): it picks swaps and writes the words, never a number; the game refuses a broken one. The player may re-theme the company's words mid-game (D-0969).
 - Theming is company-wide. v5's theme menu on each building goes when scenarios are built (D-0969).
