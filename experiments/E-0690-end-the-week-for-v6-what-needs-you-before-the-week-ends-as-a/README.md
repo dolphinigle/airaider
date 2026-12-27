@@ -1,0 +1,48 @@
+---
+id: E-0690
+title: End the week, for v6: what needs you before the week ends, as a clickable mock (concept art)
+date: 2026-12-27
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: What does the player need to see when they press End Week, and what is too much?
+verdict:                  # one line, filled in when done: the answer
+decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer (D-1103 point 2879): "start with initial concept art for end of week? screen, pls check v5 for tings to include / and decide which ones are useful which ones are too much information / pls check other concept arts too". v5 has two screens for it, the Week Plan and the End Week popup; they become one.
+
+## Setup
+
+A playable mock from pictures that exist; nothing is drawn for it. `python3 mock/assets.py` gathers them (E-0687's cards, faces and paper, E-0670's icons, E-0669's woodcuts, the accepted fort and quests), `mock/play/index.html` is the mock, `node mock/shots.mjs [tabs]` takes the pictures and lists what overlaps or is cut off, `node mock/shots.mjs 0` plays it through.
+
+**The test for each thing in v5's two screens** (*Claude's*): does it go wrong this week if the player presses now, and is it not already in sight on the fort behind or on the screen right after?
+
+| v5 shows | Here | Why |
+|---|---|---|
+| No quest picked; squad not full | **Kept, the loudest** (point 945) | A lost week of quest |
+| Somebody leaves this week | **Kept**, first, on red | Cannot be undone |
+| Idle people, with faces and "Give jobs" | **Kept** (point 999) | They make nothing |
+| Work no tile takes, "Buy all tiles" | **Kept** (points 999, 2165) | Fixed on the spot |
+| Goods short for the needs, needs unmet with their Morale | **Kept, one line**: the worst three, "+27", "Buy all" with its gold | The list is the Market's |
+| Need building empty; lesson paused; offers that vanish; Prestige that dims; thralls not held; over manpower; captive without a cell | **Kept small**, only when it happens, the line itself is the button | Rare, or less is lost |
+| The quest: squad, win chance, injury, gold, finds | **Kept as pictures** | What the week is about |
+| What comes next week | **Kept, one line** (point 1209) | |
+| Everybody's face by what they do (Quest, Working, Teaching ...) | **Cut** | 133 faces late; the Jobs screen and the Jobs layer show it |
+| Every good made, used, net and after | **Cut** | The goods column on the fort, the end of the week after |
+| Gold before and after, income, wages, treatment | **Cut** | The end of the week shows it; the coming gold is "not countable" (point 2675). Only gold that will not cover the wages would come as a line |
+| Prestige before and after | **Cut** | In the top bar |
+| Goods that last two or three more weeks; hungry for the first or second week; winter in some weeks | **Cut** | Not this week; the goods column marks them, the paper announces winter |
+| The quest's level, number of fights and checks, chance to pass the checks, what going down costs | **Cut** | Decided on the squad screen |
+
+**The form:** one sheet of paper with carved strips over the darkened fort, like "Smithy built!" (`screens/build-1-it-stands.jpg`). Left at most five big lines, the worst first, then small ones two a line. A fixed line goes away; with nothing left the sheet shrinks to the quest, next week and the board. End Week always works, and nothing says what the player should have done: only what will happen. What cannot be fixed on the spot opens its screen, and closing that comes back here.
+
+Tabs: a busy week (the Jobs mock's middle company), late in the game (133 people), a calm week, no quest picked, a squad one short. Every number is an example.
+
+## Result
+
+**Round 1** (https://claude.ai/artifact/7RaaeK46gkiBgN6kbHAYGH, slug `3405607b-8d59-4124-ae23-35ee798182ba`; `mock/pack.py` makes the one-file page, in `airaider-splash/pages/endweek`). Point 2883: "looks good!" but for the side quest that ends.
+
+**Round 2:** the side quest that ends is a fifth big line: one is a card in words ("The Baker wants 8 grain, 26 in store", Give 8, +95 gold), several are three small notes (who, what against what is there, the gold; a green edge = can be done now). Waiting for the designer's word to paint it.
