@@ -10,7 +10,7 @@ R = {
 "Cells of light": ("A plain white stone corridor with a row of prison cells, closed with bars of sunlight instead of iron. Stone benches and empty tin bowls.", "the bright bars of the cells"),
 "Wall above the clouds": "The top of a high white castle wall, a row of golden spires and huge towers of cloud beyond it. White battlements, blue flags and golden fire bowls.",
 "Great window room": ("A round room of dark blue stone with a window as big as a house, looking down on the whole world. Star maps, brass spyglasses and carved blue pillars.", "small silver star lamps"),
-"Floating arena": "A round white arena on a floating rock of its own, tall columns around its edge and nothing but sky behind. Low marble seats and golden shields on the columns.",
+"Floating arena": "A round white arena high in the sky: tall columns and low marble seats bend around it in a half circle, and between the columns there is nothing but sky and clouds, with other floating rocks far away. Golden shields on the columns.",
 "Castle's flying stone": ("A vast white marble hall with a glowing blue rock as big as a church floating in it, held down by thick golden chains. Huge golden rings and marble pillars.", "the blue glow of the floating rock"),
 }
 C = {

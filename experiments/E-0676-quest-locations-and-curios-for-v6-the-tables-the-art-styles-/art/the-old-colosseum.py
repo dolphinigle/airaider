@@ -5,7 +5,7 @@ R = {
 "Highest stone seats": "The topmost rows of cracked stone seats, furs and beer barrels on them, high above a ruined city. Gnawed bones, dropped mugs and dry weeds.",
 "Cage cellar": ("A low brick cellar full of rusty iron cages, sand trickling down in thin streams through the planks above. Chains, straw and water bowls.", "a few smoky torches"),
 "Ramp to the sand": ("A steep, vaulted stone ramp leading up to a big wooden trapdoor. Iron rings, old spears in racks and scratched walls.", "bright light around the trapdoor's edges"),
-"Spiked fighting pit": "A deep round pit with walls of spiked logs, a ring of torches along its top edge. Claw marks, broken spears and an iron gate.",
+"Spiked fighting pit": "At the bottom of a deep round pit: a high wall of earth and spiked logs bends around it in a half circle, a row of torches far up along its top edge and the night above. Claw marks, broken spears and an iron gate.",
 "Old sea battle pool": "A flooded stone hall under broken vaults, two half-sunken old wooden warships in green water. Marble columns, water weeds and floating planks.",
 "Chapel of red hands": ("A narrow, dark stone vault covered with red hand prints, around a battered marble statue of a war god. Old helmets, broken swords and dripping wax.", "rows of candles around the statue"),
 "Emperors in orc helmets": "A ruined marble staircase lined with statues of emperors, a rusty orc helmet pushed onto every head. Weeds and broken marble railings.",

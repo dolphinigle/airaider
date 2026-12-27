@@ -10,7 +10,7 @@ R = {
 "Massage room": ("A quiet room of pink marble with folding screens of purple silk. Shelves of oil bottles, stacks of white towels and potted palms.", "round paper lamps"),
 "Perfume store": ("A narrow, very high room of dark wood, its shelves filled up to the ceiling with thousands of little coloured glass bottles. Rolling ladders and brass scales.", "lamps shining through the coloured glass"),
 "Towel laundry": ("A big, bright washroom with wooden tubs and long lines of white and purple towels hanging under the roof. Wicker baskets, washboards and heaps of soap suds.", "bright lamps on the roof beams"),
-"Great purple bath": ("A vast marble hall with a steaming purple pool as big as a lake, two rows of giant columns and a golden ceiling. Marble water nymphs and golden taps.", "golden lamps on the columns"),
+"Great purple bath": ("A vast marble hall with a steaming purple pool as big as a lake, two rows of giant columns and a golden ceiling. Marble dolphins and golden taps.", "golden lamps on the columns"),
 "Cloud terrace baths": "An open terrace of white marble with round steaming pools one above the other, high over a sea of clouds and snowy peaks. Little waterfalls, marble railings and golden bowls.",
 }
 C = {

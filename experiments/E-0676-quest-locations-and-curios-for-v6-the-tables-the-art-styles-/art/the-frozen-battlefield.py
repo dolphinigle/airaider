@@ -2,7 +2,7 @@
 R = {
 "Field of frozen spears": "A wide white field with hundreds of spears, torn banners and dented helmets sticking out of the snow. Split shields, snapped flagpoles and bare grey mountains.",
 "Arrow wood": "A small pine wood with so many arrows stuck in its trunks that every tree looks like a hedgehog. Snow on the branches, empty quivers and broken bows.",
-"Snow trench": "A deep trench dug into the snow, its walls held up by rough planks. Short ladders, long icicles, stacked spears and frozen sandbags.",
+"Snow trench": "A bank of deep white snow, cut straight down and twice as high as a person, seen from the bottom of a trench. A few rough planks and props hold the snow back, and it hangs over their top edge. Short ladders up to the snowfield, long icicles and frozen sandbags.",
 "Snowed-in army camp": "Long rows of pointed army tents, their canvas stiff with ice, half buried in the snow. Cold cooking tripods, weapon racks and frozen flags.",
 "Field of siege machines": "A line of broken wooden catapults, battering rams and long ladders, white with frost, below grey cliffs. Heaps of round stones, snapped ropes and big loose wheels.",
 "River of wagons": "A wide frozen river with wooden supply wagons and a broken wooden bridge locked fast in its ice. Barrels, sacks and wheels sticking out, and snowy banks.",

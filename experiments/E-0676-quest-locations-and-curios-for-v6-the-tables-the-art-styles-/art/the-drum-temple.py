@@ -23,7 +23,7 @@ C = {
 "Wild golden drumsticks": ("Two thick drumsticks of pure gold, set with rubies, dancing in the air close above a small red drum.", "The small red drum stands there alone and silent.", 1.5),
 "Drum bed": ("A broad, low drum used as a bed, covered with blue blankets and pillows, a soft golden glow humming around it.", "The drum has no glow, and the blue blankets and pillows on it are crumpled.", .7),
 "Ring of red stones": ("Seven waist-high red stones in a small circle, a shining sword and shield of golden light floating in the bright glow between them.", "The seven stones are grey and dark, with nothing between them.", 1.5),
-"Black blood altar": ("A black stone altar stained dark red, thick red lightning shooting from its iron horns.", "The altar is clean black stone, its iron horns dark and still.", 1.4),
+"Black blood altar": ("One big square block of black stone, an altar as high as a person's chest, stained dark red, thick red lightning shooting from its iron horns.", "The altar is clean black stone, its iron horns dark and still.", 1.4),
 "Drum that calls": ("A black drum on three tusks, beaten by a glowing red ghostly hand. Armed orcs of red smoke rise out of it.", "The skin of the black drum hangs down slack and shiny. The hand and the smoke are gone.", 2.1),
 "Drummer in a trance": ("An orc man with blank white eyes, swinging a big wooden mallet in each hand wildly around him.", "He stands there blinking and rubs his eyes, both mallets on the ground.", None),
 "War drum in the gateway": ("A huge painted war drum, wedged tightly on its edge between two stone gateposts.", "The drum still stands between its gateposts, with a big hole right through it, as large as a doorway.", 2.1),
