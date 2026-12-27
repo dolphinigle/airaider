@@ -142,9 +142,15 @@ for i in np.unique(area[area >= 0]):
         elif p in BOX: v = BOX[p]; rx, ry = (v[2] - v[0]) / 2, (v[3] - v[1]) / 2; e = np.hypot((x - mid(v)[0]) / rx, (y - mid(v)[1]) / ry); D.append((e - 1) * min(rx, ry))
         else: D.append(np.hypot(x - spots[p][0], y - spots[p][1]) - .9)
     ids[m[:, 0], m[:, 1]] = np.array(ps)[np.argmin(D, 0)] + 1
+gl, _ = nd.label(~sea); inring = np.zeros((H, W), bool)   # a small island under a landmark of the sea belongs to that landmark, not to a place on the mainland
+for p in SEA_OWNER: v = BOX[p]; inring |= ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2 + .2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2 + .2)) ** 2 < 1.15
+cl = np.bincount(gl.ravel()); cl[0] = 1; isle_ = (np.bincount(gl.ravel(), weights=inring.ravel()) / cl > .5)[gl] & ~sea
 for p in SEA_OWNER:
     if p in POLY: ids[ids == p + 1] = 0; ids[POLY[p]] = p + 1; own[POLY[p]] = KEYS.index(SEA_OWNER[p]); continue
-    v = BOX[p]; e = ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2 + .2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2 + .2)) ** 2; ids[(e < 1) & (sea | (ids == 0))] = p + 1; own[(e < 1.2) & sea] = KEYS.index(SEA_OWNER[p])
+    v = BOX[p]; e = ((xx - mid(v)[0]) / ((v[2] - v[0]) / 2 + .2)) ** 2 + ((yy - mid(v)[1]) / ((v[3] - v[1]) / 2 + .2)) ** 2; t = (e < 1) | (isle_ & (e < 1.5))
+    for q, u in BOX.items():   # beside another landmark each keeps the side nearer to its own middle
+        if q != p and u[0] < v[2] + 1 and u[2] > v[0] - 1 and u[1] < v[3] + 1 and u[3] > v[1] - 1: t &= (e < ((xx - mid(u)[0]) / ((u[2] - u[0]) / 2)) ** 2 + ((yy - mid(u)[1]) / ((u[3] - u[1]) / 2)) ** 2)
+    ids[t] = p + 1; own[(e < 1.2) & sea] = KEYS.index(SEA_OWNER[p])
 size = np.bincount(ids.ravel(), minlength=361)[1:] / 100; print('own ground, units²: least', size.min(), 'median', np.median(size).round(1), 'most', size.max(), 'small', [(p, L[p]['name'], LK[LANDOF[p]] if p in LANDOF else 'sea', round(size[p], 1)) for p in range(360) if size[p] < 2])
 print('ordinary places too near a landmark', [(p, L[p]['name'], round(float(block[int(spots[p][1] * 10), int(spots[p][0] * 10)]), 1)) for p in free if block[int(spots[p][1] * 10), int(spots[p][0] * 10)] < .5]); print('ordinary', len(free), 'landmarks', len(BOX))
 np.savez_compressed('raw/plan/map.npz', own=own, area=area, ids=ids, sea=sea); json.dump(dict(spots={p: [round(float(v), 2) for v in s] for p, s in spots.items()}, box={p: [round(float(q), 2) for q in v] for p, v in BOX.items()}, city={k: [round(float(q), 2) for q in v] for k, v in CBOX.items()}, land={p: LK[i] for p, i in LANDOF.items()}, king=KING_OF, cand={LK[i]: [[round(float(v), 1) for v in q] for q in c] for i, c in CAND.items()}, free=free), open('raw/plan/map.json', 'w'))
