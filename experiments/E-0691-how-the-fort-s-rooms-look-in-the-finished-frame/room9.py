@@ -24,12 +24,13 @@ def cut(s, t):
         SHEET.setdefault(f'r/{s}-t{t}-{h}', []).append([n, round((x+5)*kx), round((y+6)*ky), round(585*kx), round(292.5*ky)]); R[f'{c},{f}'] = n   # 5 inside the wall on each side, 2:1; the page itself cuts it out of the painting
     return R
 import html as HT
-LAB = [('space', 'Space'), ('big', 'What stands out, and where'), ('things', 'A few of its things'), ('walls', 'Walls'), ('mood', 'Mood'), ('people_at', 'People stand')]
+none = 'none'
+LAB = [('space', 'Space'), ('big', 'What stands out, and where'), ('things', 'A few of its things'), ('walls', 'Walls'), ('mood', 'Mood'), ('people_at', 'People stand'), ('doors', 'Doors')]
 def where(r):
     say = lambda x, d='': f"{x}% across" + {'near': ', near', 'mid': ', halfway back', 'far': ', farther back', '': ''}[d]; P = [p.split() for p in r['places'].split('; ')]; return '<br>'.join(f'{i+1}. {say(p[0], p[1])}, facing {"right" if p[2] == "r" else "left"}' for i, p in enumerate(P[:5])), say(P[5][1])+', facing '+('right' if P[5][2] == 'r' else 'left')
 def rows():
     up = lambda x: HT.escape(x[0].upper()+x[1:]); ups = lambda v: '<br>'.join(up(x) for x in v.split('; ')); L = ['<tr><th></th>'+''.join(f'<th>Tier {t}<br>{TAB[t]["name"]}</th>' for t in TI)+'</tr>']
-    for k, n in LAB: L.append(f'<tr><th>{n}</th>'+''.join(f'<td>{ups(TAB[t][k])}</td>' for t in TI)+'</tr>')
+    for k, n in LAB: L.append(f'<tr><th>{n}</th>'+''.join(f'<td>{ups(TAB[t].get(k, none))}</td>' for t in TI)+'</tr>')
     for j, n in ((0, 'Five workers'), (1, 'Decoration')): L.append(f'<tr><th>{n}</th>'+''.join(f'<td>{where(TAB[t])[j]}</td>' for t in TI)+'</tr>')
     return '<div class="sc"><table>'+''.join(L)+'</table></div>'
 def feed(out):
