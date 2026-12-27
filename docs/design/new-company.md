@@ -39,7 +39,7 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 
 - **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
 - **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks (body type and the rest) are free input (904; Claude's reading: also after a roll, since they change no stats).
-- **The budget** (907, 2920): exactly **40** points at the start, **100** with everything unlocked; one pool.
+- **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; about **160** with the very hard achievements (2923); one pool.
   - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919); only the character traits' 5 is carried over:
 
   | | Price |
@@ -117,15 +117,14 @@ The designer's first words (2026-11-17): "scenario can be that your setting is a
 2. **What you can do costs points** (ruled 907): skills, attributes, traits, one pool.
 3. Points left over are lost; below zero the game can't begin.
 4. **A merc's own limits on traits:** up to three of character, **three of body (ruled 2914, for every unit in v6;** in rolls as rare as now: 0 to 3 at 70, 25, 4, 1%, Claude's), one mood. The most one can get back on day one is 56 (four attributes at 5, Very ugly, two more bad bodies, Depressive), so 96 to spend on one skill and little else; uncapped as ruled (910).
-5. **40 to 100** (ruled 907, 2920). A roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693). So at first creating is for who wants one exact person, and with every goal done it equals a lucky roller's best.
-6. **Goals raise only this budget, never the rolls.** To 70 at Early Access, the last 30 with the achievements.
+5. **40, 100, 160** (ruled 2920, 2923). A roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693). So at first creating is for who wants one exact person; at the target it equals a lucky roller's best, and past it no roll keeps up.
+6. **Goals and achievements raise only this budget, never the rolls.**
 7. **Your last self is offered again** in the next game: voice, name and title, the points to spend anew.
 
 For scenarios, later: the best first ten weeks are not the same in any two, and a card shows what it changes in signs, not a text.
 
 ## Open
 
-- Goals to 70, or to 100?
 - How many handmade scenarios to ship after the first.
 - A sheet for a look that does not suit the best skill: about 1,208 looks have a sprite sheet so far.
 - What "self-insert" adds beyond name, title, look and voice: perhaps a line about yourself that the AI reads.

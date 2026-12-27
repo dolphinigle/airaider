@@ -16,7 +16,7 @@ Read D-0389 plus design/requests.md and training.md. Prisoners for preparation/p
 
 Objectives such as hiring a mercenary could supply extra direction and rewards. Record this broader system for later; the current Prestige ladder/integration proposal is [D-0364](decisions/D-0364-show-prestige-milestones-with-an-opening-motivation-and-cont.md), not approval to build a full achievement system now.
 
-**What they give:** points for the avatar, for good ([design/new-company.md](design/new-company.md)). The designer (point 907), verbatim: "achievements will depend on the achievements, some are locked behind hard only. but no need design this for now, as always achievement is the FINAL thing implemented in games".
+**What they give:** points for the avatar, for good ([design/new-company.md](design/new-company.md)). The very hard ones carry the stretch from 100 to about 160 (point 2923). The designer (point 907), verbatim: "achievements will depend on the achievements, some are locked behind hard only. but no need design this for now, as always achievement is the FINAL thing implemented in games".
 
 ## FT-003 — Random weekly events
 
@@ -1089,7 +1089,7 @@ The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc ar
 The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form of Achievements, like conan exiles. i.e., you have the "goals" on the top right that when done gives you achievement. For example, an achievement path can be to gain prestige. the first goal is build a prestige building, then staff it, etc." and "they, like the ACTUAL achievmeents, rewards character creation points, in a mini roguelite way".
 
 - A path is a row of goals done one after the other; the current goal stands at the top right of the screen.
-- A finished path is kept for good, across games, and gives points for the avatar in every later game: the budget and how far the goals take it are in [design/new-company.md](design/new-company.md).
+- A finished path is kept for good, across games, and gives points for the avatar in every later game: from 40 to the target of 100 (points 2920, 2923; [design/new-company.md](design/new-company.md)).
 - It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
 - To design: the paths and goals, the points each gives, which show at once, the page with all paths (concept art to do). The ordinary achievements are FT-002, after Early Access.
 
