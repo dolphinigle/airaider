@@ -30,7 +30,7 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
    - **Only what stands still** (pt 3086): no ship, bird, animal, person, smoke, steam or sunbeam; Godot adds what moves later.
    - **No lone building** (pt 3086): no single house, tower, windmill, monastery or tent camp. A big city is fine. *Kept (C): villages, and old ruins such as the jungle's pyramid.*
    - **Nothing is paid for until the low-resolution strips are accepted in the moving scene** (pts 3109, 3111). **The painter gets a plan in flat blocks made by code from the accepted strip, never the finished picture** (pt 3116; near land tried on Codex, E-0700 round 13, `blocks_plan.py`). *(C): the first paid strip is measured before the others are paid for.*
-1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes. About $0.11 a picture, an estimate.
+1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes, **at quality high, not max, and only once the designer says go** (pt 3119). About $0.11 a picture, an estimate.
 2. **A slice of the real fort with its people stands at the left of the near, middle and ground plans; it is cut off afterwards** (pt 3076). Without it, ferns came out taller than people.
 3. **Say sizes by those people:** grass to the ankles, ferns to the knees, bushes to the chest, a near oak three floors high, a middle tree one and a half; leaves as masses. The far land needs no slice.
 4. **Ground (the lower part of the near strip):** the plan is flat brown below the line of the fort's foot. The surface is a thin edge on that line; from there down it is solid earth, dark and calm (pt 3065).

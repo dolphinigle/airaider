@@ -6195,3 +6195,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3117. **The near land and the ground are drawn together, as one picture (2026-12-27, the designer, on E-0700 round 13).** "hmm, since the near land doesnt move, shouldnt you draw them together with the ground?" Both are locked to the fort. So a panorama is three pictures a season: far, middle, near land with ground.
 
 3118. **The Taiga's near land and ground as one picture, painted from blocks, is accepted (2026-12-27, the designer, on E-0700 round 14).** "this one is excellent. btw to make the taiga, you need 3 more layers after this right? the gorund below, then far forest, and the mountains?" *Claude's answer:* two more, the far forest and the mountains; the ground is in this one. The paid call was not answered, so nothing is paid yet.
+
+3119. **The panoramas are paid for at quality high, never max, and only after the designer says go (2026-12-27, the designer).** "no we just want high. max is not worth it for us" / "but later after i said go"
