@@ -4,97 +4,97 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-1",
-  "name": "Island cane cutter thrall",
+  "name": "Island boar catcher thrall",
   "archetypeFamily": "berserker",
-  "twist": "This Island cane cutter is quiet until provoked, then nobody in the arena can hold him.",
-  "personality": "quiet, brooding, fierce, tireless",
-  "expression": "a low, burning stare with the jaw clenched",
-  "face": "an Island face, deep brown skin, wild brown curls to the shoulders bleached gold at the ends by the sun, burning dark eyes under thick low brows, a broad nose, wide cheekbones, a heavy square jaw under dark stubble",
+  "twist": "A fierce Beach boar catcher who grapples like a wild beast until his rage is spent.",
+  "personality": "fierce, wild, fearless, blunt",
+  "expression": "a savage bare-toothed snarl, eyes wide and burning",
+  "face": "a Polynesian islander face, warm brown skin, fierce golden-brown eyes under thick low brows, a broad strong nose, high wide cheekbones, heavy black sideburns, a bare square chin, black hair bound in one short thick braid at the crown",
   "body": "bara",
-  "bodyText": "a huge brown chest over deep-cut abs, thick sloping shoulders, massive cane cutter's arms, heavy bare thighs and calves",
+  "bodyText": "a massive brown chest, deep-cut sculpted abs, a thick neck, huge shoulders and arms, a broad back and powerful bare thighs",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 186,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a short storm-blue cotton dhoti drawn snug between the legs and tucked in at the back, its side folds frayed high on the thighs, an earth-brown patch on one hip, a twisted cane-straw cord at the waist with nothing hanging from it, a plaited cane-leaf band round one calf, bare chest and feet",
+  "clothes": "short snug trunks of plaited palm matting in rust and palm-straw checks, fitted close at the hips and front, the leg ends ragged and splitting high on the thigh, one side patched with rust sackcloth, a plain charcoal-black cord belt with nothing hanging from it, bare chest and abs, bare legs and feet",
   "palette": [
    [
-    "storm blue",
-    "#46607a"
+    "rust",
+    "#9a4a2c"
    ],
    [
-    "cane straw",
-    "#bfa36d"
+    "palm straw",
+    "#cbb27a"
    ],
    [
-    "earth brown",
-    "#3d2f27"
+    "charcoal black",
+    "#2c2a29"
    ]
   ],
-  "kit": "bare fists bound over the knuckles and wrists in rough strips of cane-straw cloth",
-  "variant": "cloth-wrapped fists",
+  "kit": "bare hands and huge arms for bone-breaking holds and bear hugs, no weapon carried",
+  "variant": "bear-hug grappling",
+  "work": "Gladiator: crushes challengers in roaring bear hugs until they yield",
   "heritage": "beach",
   "skin": "brown",
   "dress": "southern",
   "disposition": "Violent",
-  "before": "A sugar-cane cutter who fought in village bouts",
+  "before": "A boar catcher who hunted bare-handed in island forests",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "A harness of broad rough hide straps and dark iron rings frames his bare chest and shoulders, a riveted iron collar closes round his neck, and a rough iron fetter closes round each ankle, joined by a short chain.",
-  "jobPiece": "cloth-wrapped fists",
+  "restraint": "Thick rough rope is wound tight round his bare chest, the muscle swelling between the coils, a rough dark iron collar closes round his neck, and a rough dark iron fetter closes round each ankle, joined by a short chain.",
+  "jobPiece": "bare grappling hands",
   "keepsake": "",
-  "lowerGarment": "a short storm-blue cotton dhoti drawn snug between the legs and tucked in at the back",
-  "work": "Gladiator: charges through shields and drives armoured opponents to the sand"
+  "lowerGarment": "short snug trunks of plaited palm matting in rust and palm-straw checks"
  },
  {
   "kind": "thrall",
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Mediterranean oil wrestler thrall",
+  "name": "Mediterranean village baker thrall",
   "archetypeFamily": "foodie",
-  "twist": "Good suppers and good company keep this hearty Mediterranean oil wrestler happy, even in captivity.",
-  "personality": "hearty, sociable, generous, good-humoured",
-  "expression": "a broad, merry smile with crinkled eyes",
-  "face": "a Mediterranean face, glowing olive skin, short thick chestnut curls, a full chestnut beard, merry brown eyes with laugh lines at the corners, thick relaxed brows, a big rounded nose, full ruddy cheeks and a wide smiling mouth",
+  "twist": "A warm Mediterranean village baker who misses fresh bread and swings his heavy fists with good humour.",
+  "personality": "warm, hearty, good-humoured, resilient",
+  "expression": "a broad, cheerful grin under his moustache",
+  "face": "a Mediterranean face, olive skin, wavy black hair parted at the side, cheerful green-brown eyes with laugh lines, thick dark brows, a big rounded nose, full ruddy cheeks, a large curled black moustache and a bare strong chin",
   "body": "musclegut",
-  "bodyText": "a broad oiled olive chest over a big, firm round belly, thick wrestler's arms, a strong back and heavy thighs",
+  "bodyText": "a thick olive chest over a big round firm belly, heavy sloping shoulders, massive kneading arms and sturdy thighs",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 181,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested in wrestling breeches, southern dress",
-  "clothes": "tight black hide wrestling breeches to the knee, cracked and rubbed grey along the thighs, a thick waistband stitched in tomato-red cord with nothing hanging from it, small oiled-bronze studs round the knee cuffs, bare oiled chest and belly, bare calves and bare feet",
+  "clothingSubtype": "bare-chested with long quilted oven sleeves and fitted breeches, southern dress",
+  "clothes": "long thick flour-white quilted oven sleeves covering both arms from wrist to upper arm, scorched brown at the forearms and tied with crust-brown cord, a fully bare chest and round belly, snug wheat-gold and crust-brown checked cotton knee breeches worn thin at the thighs, a plain brown hide belt with nothing hanging from it, bare calves, wooden-soled sandals",
   "palette": [
    [
-    "worn black",
-    "#2b2927"
+    "wheat gold",
+    "#cfa65a"
    ],
    [
-    "oiled bronze",
-    "#a3763f"
+    "crust brown",
+    "#7d5230"
    ],
    [
-    "tomato red",
-    "#b8402e"
+    "flour white",
+    "#ebe4d6"
    ]
   ],
-  "kit": "bare, oiled hands for wrestling grips and belly throws, with no weapon carried",
-  "variant": "oil wrestling",
+  "kit": "broad bare hands for heavy open-hand slaps and double-fisted hammer blows, no weapon carried",
+  "variant": "open-hand slaps",
+  "work": "Gladiator: slaps opponents off balance, then helps them up with a laugh",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern",
   "disposition": "Cheerful survivor",
-  "before": "A village oil wrestler who also ran an inn",
+  "before": "A village baker who fed a whole hillside",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A broad flat rough iron collar sits close round his thick neck, its front smooth and plain all the way round.",
-  "jobPiece": "bare oiled hands",
+  "restraint": "A broad flat riveted band of rough dark iron closes round his thick neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "broad bare hands",
   "keepsake": "",
-  "lowerGarment": "tight black hide wrestling breeches to the knee",
-  "work": "Gladiator: lifts opponents onto his belly, throws them, and helps them up laughing"
+  "lowerGarment": "snug wheat-gold and crust-brown checked cotton knee breeches"
  }
 ]

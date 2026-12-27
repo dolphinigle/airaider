@@ -4,45 +4,45 @@
   "group": "thrall-natural-weapons",
   "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-natural-weapons-1",
-  "name": "Catkin tanner thrall",
+  "name": "Catkin whaler thrall",
   "archetypeFamily": "berserker",
-  "twist": "Soft-voiced outside the arena, this catkin tanner turns savage once the crowd begins to roar.",
-  "personality": "violent, soft-voiced, brooding, fearless",
-  "expression": "a low, simmering snarl with burning eyes",
-  "face": "a fierce, handsome adult black tiger face, sooty black fur with burnt-orange stripes, a dark smoky muzzle, a black nose, rounded ears, blazing yellow eyes, long white fangs, the upper left one broken short; short sleek fur over his crown, no head hair",
+  "twist": "Loud and reckless, this catkin whaler loves a hard fight and charges in roaring every time.",
+  "personality": "loud, reckless, violent, fearless",
+  "expression": "a wild, roaring grin with blazing eyes",
+  "face": "a fierce, handsome adult lynx face with reddish-brown fur and small dark spots, tall black-tufted ears, a pale muzzle, a dark nose, the upper left fang broken short and blazing yellow eyes; wild, windblown dark-red hair growing out of his crown fur",
   "body": "hunk",
-  "bodyText": "powerful, athletic hunk furry build, hard chest, defined abs and corded forearms, sooty black fur with burnt-orange stripes, a smoky-grey furry chest, a long striped tail",
-  "mark": "fang or ear: the upper left fang broken short",
+  "bodyText": "rangy, hard-muscled hunk furry build, broad shoulders, long powerful arms, tight abs, reddish-brown spotted fur, a pale furry chest, a short black-tipped tail",
+  "mark": "fang or ear: upper left fang broken short",
   "heightCm": 183,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "low-slung bark-brown hide trousers, shredded at the hems and split up both calves to the knee, streaked with faded-rust tanning stains across the thighs, held at the hips by a knotted bone-coloured cord, his furry chest, abs, arms and paws all bare",
+  "clothes": "a short sailcloth-grey kilt cut from an old sail, split up the left side to the upper thigh, its hem ragged and stained with faded rust, a flat faded-rust cloth belt knotted at the hip, tar-black cloth wraps bound round both ankles, bare chest, abs, arms and feet",
   "palette": [
    [
-    "bark brown",
-    "#5c4534"
+    "sailcloth grey",
+    "#b5b0a2"
+   ],
+   [
+    "tar black",
+    "#37322f"
    ],
    [
     "faded rust",
     "#9a5636"
-   ],
-   [
-    "bone",
-    "#cdbf9f"
    ]
   ],
-  "kit": "no weapon, his own long fangs and thick, hooked, tearing claws",
-  "variant": "fangs and claws",
+  "kit": "no weapon, his own long, hooked black claws on both hands for whirling slashes",
+  "variant": "whirling hand claws",
   "disposition": "Violent",
-  "before": "A tanner from a crowded river city",
+  "before": "A whaler on the cold northern seas",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "Thick rough rope is wound several times round his bare chest and back, the muscle swelling between the coils, with a dark iron fetter on each ankle joined by a short heavy chain.",
-  "jobPiece": "his own fangs and claws",
+  "restraint": "Thick rough rope is wrapped several times round his bare chest, the muscle swelling between the coils, with a dark iron fetter on each ankle over the wraps and a short chain joining them.",
+  "jobPiece": "his own hooked claws",
   "keepsake": "",
-  "work": "Gladiator: tears through shields with his claws until the crowd falls silent"
+  "work": "Gladiator: charges straight across the sand and shreds a shield with whirling claws"
  },
  {
   "kind": "thrall",

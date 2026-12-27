@@ -4,47 +4,47 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-1",
-  "name": "Nordic false-healer thrall",
+  "name": "Nordic court-mage thrall",
   "archetypeFamily": "penitent",
-  "twist": "A grave Nordic healer who once sold false cures and now truly protects her fellow fighters.",
-  "personality": "grave, humble, honest, protective",
-  "expression": "a quiet, sorrowful gaze, lips gently closed",
-  "face": "a Nordic face, a woman in her thirties with pale skin, broad high cheekbones, a strong straight nose, a softly rounded chin and full, serious lips; sombre grey eyes with pale copper lashes; long, straight faded-copper hair tied loosely at the nape",
+  "twist": "A sombre Nordic court mage who once served a cruel jarl and now shields anyone in danger.",
+  "personality": "sombre, remorseful, selfless, quietly brave",
+  "expression": "a grave, accepting look, eyes lowered a little, lips softly closed",
+  "face": "a Nordic face, a mature long oval with pale, even skin, high broad cheekbones, a straight high-bridged nose and full, serious lips; deep-set muted green eyes under soft dark brows; dark auburn hair in heavy collarbone-length waves, parted in the middle",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist, wide hips and strong soft thighs; pale skin on her hands and bare ankles",
+  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs; pale, even skin on her neck, hands and ankles",
   "mark": "",
-  "heightCm": 173,
+  "heightCm": 177,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a long pale-grey sackcloth tabard with frayed edges, sewn at the sides over a dull oxblood linen underdress with a high neck and narrow wrist-length sleeves, one dried-sage patch at the hip, a dried-sage cloth belt tied at the waist, and simple grey foot wraps; only her face, hands and ankles show",
+  "clothes": "a roomy, cocoon-shaped ankle-length dress of washed-wine wool, its soft funnel neck folded loosely below the chin, wide batwing sleeves narrowing to frayed cinder-grey cuffs, two tallow patches at one hip, the rounded hem gathered in at the ankles; flat cinder-grey cloth shoes; only her hands and ankles show",
   "palette": [
    [
-    "dull oxblood",
-    "#6F3D3A"
+    "washed wine",
+    "#7B4550"
    ],
    [
-    "pale grey",
-    "#B8B5AE"
+    "cinder grey",
+    "#8B8987"
    ],
    [
-    "dried sage",
-    "#8A8F76"
+    "tallow",
+    "#D8CCB2"
    ]
   ],
-  "kit": "a soft drifting mist of glowing crimson light, rising off her open palm",
-  "variant": "crimson light mist",
+  "kit": "a pair of broad, sheltering wings made of crimson light, spreading from her open palms",
+  "variant": "crimson light wings",
+  "work": "Mage: weaves domes of crimson light that shield the tower's apprentices from stray spells",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern",
   "disposition": "Resigned",
-  "before": "A travelling healer who sold false cures",
+  "before": "A court mage who served a cruel jarl",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A single thin loop of rough rope tied loosely round her right wrist, over the end of the sleeve.",
-  "jobPiece": "glowing crimson mist",
-  "keepsake": "small empty glass medicine bottle on a cord round her neck",
-  "work": "Mage: warms healing potions slowly in a cloud of crimson mist"
+  "restraint": "A thin loop of rough rope tied round her right wrist, with no chain.",
+  "jobPiece": "wings of crimson light",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

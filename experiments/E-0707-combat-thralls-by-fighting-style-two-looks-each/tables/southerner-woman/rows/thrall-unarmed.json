@@ -4,47 +4,47 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-1",
-  "name": "Desert noble-wrestler thrall",
+  "name": "Desert noblewoman-healer thrall",
   "archetypeFamily": "ojou-sama",
-  "twist": "A haughty Desert lord's daughter who throws her rivals with perfect grace and expects a bow.",
-  "personality": "haughty, graceful, disciplined, proud",
-  "expression": "chin high, cool half-lidded gaze, faint superior smile",
-  "face": "A Desert face, sun-tanned skin, a long elegant oval shape, a slender high-bridged nose with a slight curve, heavy-lidded grey-green eyes, fine high-arched auburn brows, full well-shaped lips, thick henna-red curls to the shoulder blades swept over to one side, a single gold crescent earring on the bared ear",
+  "twist": "A gracious Desert noblewoman who wins with light, exact fingertip strikes and treats every opponent with courtesy.",
+  "personality": "gracious, poised, proud, precise, courteous",
+  "expression": "composed, faint polite smile, chin gently lifted",
+  "face": "A Desert face, sun-tanned skin, a slender high-bridged nose, a refined oval jaw, fine tapered brows over long pale turquoise eyes, softly curved lips, sleek bronze-brown hair rolled into a low bun with long loose front locks",
   "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth sun-tanned shoulders, arms and midriff",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, graceful sun-tanned neck, bare shoulder and slim arms",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 168,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "torn sleeveless undyed-cream linen riding shirt with a deep open neckline showing cleavage, its ragged tails knotted firmly at the waist over a sliver of bare midriff, loose faded-jade cotton trousers frayed off at mid-shin, bare ankles and feet",
+  "clothes": "loose robe of coarse tent cloth in broad dusty-lilac and undyed-sand stripes, one long wide sleeve, the other shoulder and arm bare, a deep open neckline edged in tarnished-silver thread, a plain cord belt at the waist, the front split to mid-thigh, a ragged ankle-length hem, one sand-coloured patch, bare feet",
   "palette": [
    [
-    "undyed cream",
-    "#d9ccb0"
+    "dusty lilac",
+    "#a08fae"
    ],
    [
-    "faded jade",
-    "#7d9a86"
+    "undyed sand",
+    "#d2bf9c"
    ],
    [
-    "tarnished gold",
-    "#a88a4a"
+    "tarnished silver",
+    "#969796"
    ]
   ],
-  "kit": "undyed linen wraps bound round both palms and wrists, fingers bare, no weapon",
-  "variant": "open-palm throws",
-  "work": "Gladiator: throws heavier challengers cleanly to the sand and demands a bow from each",
+  "kit": "bare hands, nothing carried, trained for quick fingertip strikes to pressure points",
+  "variant": "fingertip pressure-point strikes",
   "heritage": "desert",
   "skin": "tanned",
   "dress": "southern",
   "disposition": "Captured noble",
-  "before": "A desert lord's daughter taught wrestling by palace guards",
+  "before": "A noblewoman who studied medicine at her family's hospital",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "A riveted band of rough dark iron closes round each ankle, one on the left and one on the right, with no chain between them.",
-  "jobPiece": "linen palm wraps",
-  "keepsake": "a single gold crescent earring"
+  "restraint": "A riveted cuff of rough dark iron sits round each ankle, with no chain between them.",
+  "jobPiece": "bare hands, nothing carried",
+  "keepsake": "a plain silver signet ring",
+  "work": "Gladiator: drops larger rivals with light fingertip strikes, then helps them up"
  },
  {
   "kind": "thrall",

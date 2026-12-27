@@ -340,5 +340,383 @@
    "total_tokens": 3663
   },
   "usd": 0.0717
+ },
+ {
+  "id": "paid-taiga-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1624,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 124
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3579
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-mountains-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1613,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 113
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3568
+  },
+  "usd": 0.0712
+ },
+ {
+  "id": "paid-mountains-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1708,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 208
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3663
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-mountains-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1675,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 175
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3630
+  },
+  "usd": 0.0715
+ },
+ {
+  "id": "paid-taiga-deep-autumn",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1624,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 124
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3579
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-mountains-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1707,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 207
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3662
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-taiga-deep-spring",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1624,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 124
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3579
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-taiga-deep-winter",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1624,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 124
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3579
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-mwinter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1614,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 114
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3569
+  },
+  "usd": 0.0712
+ },
+ {
+  "id": "paid-mspring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1614,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 114
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3569
+  },
+  "usd": 0.0712
+ },
+ {
+  "id": "paid-mautumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1614,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 114
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3569
+  },
+  "usd": 0.0712
+ },
+ {
+  "id": "paid-mspring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1674,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 174
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3629
+  },
+  "usd": 0.0715
+ },
+ {
+  "id": "paid-mautumn-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1706,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 206
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3661
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-mspring-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1706,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 206
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3661
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-mautumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1674,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 174
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3629
+  },
+  "usd": 0.0715
+ },
+ {
+  "id": "paid-mspring-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1708,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 208
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3663
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-mautumn-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1708,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 208
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3663
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-mwinter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1674,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 174
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3629
+  },
+  "usd": 0.0715
+ },
+ {
+  "id": "paid-mwinter-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1708,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 208
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3663
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-mountains-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1622,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 122
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3577
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-mwinter-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1707,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 207
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3662
+  },
+  "usd": 0.0717
  }
 ]

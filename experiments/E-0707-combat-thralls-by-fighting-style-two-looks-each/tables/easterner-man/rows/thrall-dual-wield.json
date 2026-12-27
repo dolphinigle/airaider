@@ -52,47 +52,47 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-2",
-  "name": "Chinese palace-chamberlain thrall",
+  "name": "Chinese chess-master thrall",
   "archetypeFamily": "smiling schemer",
-  "twist": "Smooth and patient, a Chinese palace chamberlain flatters everyone in the arena and forgets nothing they say.",
-  "personality": "smooth, patient, observant, calculating",
-  "expression": "a polite closed-mouth smile with watchful, narrowed eyes",
-  "face": "a Chinese face with fair skin, a long refined shape, high cheekbones, a slim high-bridged nose and thin, curved lips; narrow green eyes under fine slanted brows; sleek black hair to the shoulder blades, half tied, with one jade-green streak at the front",
+  "twist": "A pleasant Chinese chess master who smiles at every rival and always plans several moves ahead.",
+  "personality": "pleasant, clever, patient, calculating",
+  "expression": "a pleasant closed-lip smile with narrowed, watchful eyes",
+  "face": "a Chinese face with fair skin, a lean heart shape, sharp cheekbones, a neat straight nose and a tapered clean-shaven chin; narrow upturned violet eyes under slim arched brows; smooth honey-brown hair cut to the chin, one side tucked behind his ear",
   "body": "lean",
-  "bodyText": "a long, lean build with narrow hips, defined flat abs and light, wiry muscle, fair skin on the throat and hands",
+  "bodyText": "a lean, wiry build with a trim waist, flat defined stomach, neat shoulders, long quick hands and fair skin at the throat",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 174,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced silk suit",
-  "clothes": "a threadbare jade-black silk palace suit fitted to every line of his chest, waist and legs, laced close down one side from the high throat to the ankle with dull-jade cord, tarnished silver cloud embroidery fraying at the shoulders, tight sleeves worn shiny at the elbows, scuffed soft black shoes",
+  "clothingSubtype": "fitted two-tone tunic and breeches",
+  "clothes": "a skin-close hip-length silk tunic split down the middle, one half worn ivory and the other faded ink black, with a low round neckline, long tight sleeves, dull-cinnabar piping and hooks down the back, threads snagged at the ribs; tight faded-black breeches darned at one knee, scuffed black cloth boots",
   "palette": [
    [
-    "jade black",
-    "#2f4640"
+    "worn ivory",
+    "#d9cfb6"
    ],
    [
-    "dull jade",
-    "#6f9a82"
+    "faded ink black",
+    "#34343a"
    ],
    [
-    "tarnished silver",
-    "#9a9a94"
+    "dull cinnabar",
+    "#a8503c"
    ]
   ],
-  "kit": "a matched pair of deer-horn knives, each two crossed steel crescents with a jade-corded grip",
-  "variant": "deer-horn crescent knives",
+  "kit": "a matched pair of iron folding fans with sharpened ribs, one with ivory panels, the other with black",
+  "variant": "paired iron war fans",
   "heritage": "chinese",
   "skin": "fair",
   "dress": "eastern",
   "disposition": "Schemer",
-  "before": "A chamberlain who managed a palace's secrets",
+  "before": "A chess master who played for high stakes",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A narrow cuff of rough dark iron closes round each wrist over the tight silk sleeve, the two cuffs separate with no chain between them.",
-  "jobPiece": "paired deer-horn crescent knives",
+  "restraint": "A single riveted collar of rough dark iron sits close round his slim neck above the low neckline, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a pair of sharpened iron fans",
   "keepsake": "",
-  "work": "Gladiator: traps an opponent's blade between his crescent knives and twists it away"
+  "work": "Gladiator: lures stronger opponents into mistakes and traps their blades between his fans"
  }
 ]

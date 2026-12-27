@@ -53,48 +53,48 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Roman festival-boxer thrall",
+  "name": "Roman crane-walker thrall",
   "archetypeFamily": "stoic warrior",
-  "twist": "A tough, silent Roman boxer who welcomes the hardest rounds and is satisfied by honest exhaustion.",
-  "personality": "tough, silent, tireless, disciplined",
-  "expression": "a calm, steady look, jaw set, faintly satisfied",
-  "face": "a Roman face, fair flushed skin, dark brown hair buzzed very short, clean-shaven, a broad nose flattened by an old break, a heavy brow, a wide square jaw, steady dark-green eyes, the upper half of the right ear gone",
+  "twist": "A silent, steady Roman crane-wheel walker who welcomes the hardest training and finds peace in tired muscles.",
+  "personality": "silent, steady, hardy, disciplined",
+  "expression": "a calm, level gaze with a faint contented smile",
+  "face": "a Roman face, fair skin flushed over high cheekbones, wavy dark chestnut hair pushed back behind the ears, a short full beard, a straight high-bridged nose, a broad calm brow, steady dark-blue eyes, the upper half of the left ear gone",
   "body": "bara",
-  "bodyText": "a boxer's massive build, a very thick neck, rounded heavy bare shoulders, a slab-like chest, hard sculpted abs, fair flushed skin",
-  "mark": "fang or ear: the upper half of the right ear gone",
-  "heightCm": 185,
+  "bodyText": "tall and massively muscled, a deep broad chest, sharply sculpted abs, very thick thighs and calves, fair skin flushed across the chest and shoulders",
+  "mark": "fang or ear: the upper half of the left ear gone",
+  "heightCm": 188,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "one wide band of faded-crimson sackcloth, crossed in a big X over the chest and knotted behind the neck, its frayed edges leaving the shoulders, sides, back and abs bare, tight charcoal wool knee breeches with a chalk-linen patch on one thigh and a plain drawn-in waist, chalk-linen ankle wraps, bare feet",
+  "clothes": "tight faded petrol-blue canvas work breeches, rubbed pale along the thighs, torn open at one knee and frayed at mid-calf, a narrow low bib rising only to the lower ribs on one chalk-linen strap over the right shoulder, the broad chest, sides and both arms bare, chalk-linen foot wraps",
   "palette": [
    [
-    "faded crimson",
-    "#9c3d40"
-   ],
-   [
-    "charcoal",
-    "#3d3b3c"
+    "faded petrol blue",
+    "#41677a"
    ],
    [
     "chalk linen",
     "#d2c9b8"
+   ],
+   [
+    "rope tan",
+    "#a98a5f"
    ]
   ],
-  "kit": "heavy brown hide cestus straps bound thickly round both fists, with padded ridges over the knuckles",
-  "variant": "hide cestus wraps",
+  "kit": "no weapon, only his elbows and knees, both elbows wrapped in thick tan rope",
+  "variant": "elbows and knees",
   "heritage": "roman",
   "skin": "fair",
   "dress": "western",
   "disposition": "Masochistic",
-  "before": "A boxer who fought at festival games",
+  "before": "A crane-wheel walker at a great bridge works",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "heavy",
-  "restraint": "A dark iron chain loops round each bare shoulder and through each armpit, drawn taut beside the crimson band and crossing at an iron ring between the shoulder blades, with a spiked iron collar and a rough iron cuff on each wrist.",
-  "jobPiece": "hide cestus wraps on both fists",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, taut against his chest, crossing at a ring between his shoulder blades, with a broad riveted iron collar, its front plain all the way round, and a thick iron cuff on each wrist.",
+  "jobPiece": "tan rope wraps on both elbows",
   "keepsake": "",
-  "lowerGarment": "tight charcoal wool knee breeches",
-  "work": "Gladiator: trades heavy punches round after round until his opponent tires first"
+  "work": "Gladiator: breaks thick wooden shields with his knees and elbows before a cheering crowd",
+  "lowerGarment": "tight faded petrol-blue canvas work breeches"
  }
 ]

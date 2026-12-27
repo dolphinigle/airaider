@@ -4,44 +4,44 @@
   "group": "thrall-holy",
   "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-holy-1",
-  "name": "Wolfkin spring-healer thrall",
+  "name": "Wolfkin chapel beekeeper thrall",
   "archetypeFamily": "innocent sweetheart",
-  "twist": "A tender, soft-hearted wolfkin healer who shines a warm light over every fighter who falls.",
-  "personality": "tender, trusting, caring, devoted",
-  "expression": "a soft, open smile with shining eyes",
-  "face": "a gentle, handsome adult wolf's face with white fur, cream cheeks and a sturdy white muzzle, a pink-brown nose, large warm hazel eyes under soft pale brows; fluffy honey-blond curls growing out of his crown fur and tumbling between his upright ears",
+  "twist": "A gentle wolfkin beekeeper who fights with a swarm of golden light and trusts everyone he meets.",
+  "personality": "gentle, trusting, patient, devoted",
+  "expression": "a soft, open smile with warm, trusting eyes",
+  "face": "a sweet, handsome adult wolf face, honey-brown fur with a cream muzzle and throat; large warm moss-green eyes, a dark brown nose, upright ears with cream insides; a soft, tousled cream-blond mop growing out of his crown fur, falling loosely over his brow",
   "body": "bear",
-  "bodyText": "stocky bear furry build, a broad soft chest, a thick padded belly over solid muscle, big gentle arms, white fur, a fluffy white tail",
-  "heightCm": 178,
+  "bodyText": "big, stocky bear furry build, heavy rounded chest, soft thick belly over solid muscle, strong forearms, honey-brown fur with a cream belly, a fluffy cream-tipped tail",
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a washed-peach homespun tunic to mid-thigh with short frayed sleeves and a round neck, wrapped snug round his belly and waist with a broad band of cream cloth so that his thick build shows, one pale-gold patch at the hem, close cream linen leggings to the calf, his furry forearms and paws bare",
+  "clothes": "a short-sleeved jacket of washed-sage homespun, tied shut down the front with three soft cloth bows and stretched tight over his heavy chest and round belly, its sleeve hems frayed around his thick arms; cream linen trousers with honey-gold patches on both knees, rolled to mid-shin; bare paws",
   "palette": [
    [
-    "washed peach",
-    "#DDAA88"
+    "washed sage",
+    "#93A183"
    ],
    [
     "cream",
-    "#EADFC8"
+    "#E6DBC0"
    ],
    [
-    "pale gold",
-    "#CDB063"
+    "honey gold",
+    "#C99B45"
    ]
   ],
-  "kit": "a round clear glass sun-globe, the size of a melon, filled with warm golden healing light",
-  "variant": "glass sun-globe",
+  "kit": "an old domed straw beehive with a small round opening, releasing a swarm of bees made of golden light",
+  "variant": "straw beehive",
   "disposition": "Devoted",
-  "before": "A healer's helper at a pilgrims' spring",
+  "before": "A beekeeper who tended hives for a hill chapel",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "glowing glass sun-globe",
+  "jobPiece": "old domed straw beehive",
   "keepsake": "",
-  "work": "Priest: blesses sick and tired visitors with the warm light of his sun-globe",
+  "work": "Priest: lights beeswax candles at the altar and softly blesses each visitor",
   "mark": ""
  },
  {

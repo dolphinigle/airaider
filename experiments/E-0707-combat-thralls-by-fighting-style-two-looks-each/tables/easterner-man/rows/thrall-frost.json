@@ -52,47 +52,47 @@
   "group": "thrall-frost",
   "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-frost-2",
-  "name": "Chinese army-engineer thrall",
+  "name": "Chinese convoy-commander thrall",
   "archetypeFamily": "ruthless pragmatist",
-  "twist": "Practical to the bone, a Chinese army engineer wastes no spell, no strength and no complaint.",
-  "personality": "practical, unsentimental, efficient, resigned",
-  "expression": "a flat, measuring stare with a set mouth",
-  "face": "a Chinese face with light skin, a long rectangular shape, a hard clean-shaven jaw, hollow cheeks under strong cheekbones and a prominent straight nose; deep-set, level ice-grey eyes under heavy dark-grey brows; steel-grey hair in a close, even crop",
+  "twist": "A blunt Chinese convoy commander who accepts hard facts, wastes no effort and offers no false hope.",
+  "personality": "blunt, practical, unsentimental, steady",
+  "expression": "a level, tired stare with a firm, closed mouth",
+  "face": "a Chinese face with light skin, a lean oblong shape, a strong aquiline nose, a broad forehead and slightly hollow cheeks; level dark-grey brows over narrow, single-lidded ice-grey eyes; steel-grey hair combed straight back into a short nape tail, a trimmed grey chin beard",
   "body": "hunk",
-  "bodyText": "hard hunk build, light skin, wide shoulders, dense flat chest, lean waist, corded forearms and strong marching legs",
+  "bodyText": "upright hunk build, light skin, broad square shoulders, a firm full chest, a flat hard stomach, strong forearms and long solid legs",
   "mark": "",
-  "heightCm": 181,
+  "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "military",
-  "clothingSubtype": "infantry, engineer's field coat",
-  "clothes": "a faded grey-green wool engineer's field coat to mid-thigh, buttoned to a high collar with dull ice-blue tabs, two large square chest pockets, one pocket flap missing, a wide iron-grey canvas belt, straight iron-grey trousers with patched knees and scuffed black hide marching boots",
+  "clothingSubtype": "infantry officer's jacket, half-cape and cross-belts",
+  "clothes": "a short faded brick-red officer's jacket buttoned close over the chest and ending at the waist, its standing collar rubbed pale, worn-white cross-belts over it, a ragged iron-grey wool half-cape on the left shoulder, wide iron-grey trousers patched at one knee and tucked into scuffed black boots",
   "palette": [
    [
-    "grey green",
-    "#66756a"
+    "faded brick red",
+    "#94503f"
    ],
    [
     "iron grey",
-    "#4e5358"
+    "#555b61"
    ],
    [
-    "dull ice blue",
-    "#9fb9c4"
+    "worn white",
+    "#d6d3c8"
    ]
   ],
-  "kit": "frost magic: thick, sharp-pointed ice stakes that rise from the ground in straight rows",
-  "variant": "ice stakes, field engineering",
+  "kit": "frost magic: two heavy swinging chains of solid clear ice, thick-linked, with cold mist trailing off them",
+  "variant": "ice chains",
+  "work": "Mage: tests frost charms one by one and sets aside every weak one",
   "heritage": "chinese",
   "skin": "light",
-  "dress": "eastern",
+  "dress": "western",
   "disposition": "Resigned",
-  "before": "An army engineer who froze rivers for crossings",
+  "before": "A commander of supply convoys through snowbound passes",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A riveted dark iron collar sits round his neck over the coat's high collar with a short chain hanging from its front, and a separate rough iron cuff closes round each wrist.",
-  "jobPiece": "sharp-pointed ice stakes",
-  "keepsake": "",
-  "work": "Mage: builds strong ice supports that hold heavy spell stones in place"
+  "restraint": "A rough dark iron cuff sits on each wrist over the jacket sleeve, the two cuffs joined by one long iron chain that hangs in a slack curve.",
+  "jobPiece": "heavy chains of solid ice",
+  "keepsake": ""
  }
 ]

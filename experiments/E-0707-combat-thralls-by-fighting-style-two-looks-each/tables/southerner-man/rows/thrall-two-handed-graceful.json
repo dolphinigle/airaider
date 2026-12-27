@@ -52,47 +52,47 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Island blade dancer thrall",
+  "name": "Island mural painter thrall",
   "archetypeFamily": "aesthete",
-  "twist": "Beauty matters more than victory to this graceful Beach court dancer, even on arena sand.",
-  "personality": "graceful, refined, dramatic, proud of his art",
-  "expression": "a dreamy, lowered gaze with softly parted lips",
-  "face": "a Polynesian islander face, fair skin with a warm glow, loose honey-brown waves to the waist, long-lashed hazel eyes, a small gold ring in one pierced ear, a softly rounded nose, high wide cheekbones, full lips, a smooth clean-shaven jaw",
+  "twist": "A passionate Beach mural painter who sighs loudly at clumsy swordplay and wants every duel to look beautiful.",
+  "personality": "passionate, theatrical, exacting, tender-hearted",
+  "expression": "a grand, wounded sigh, brows lifted and lips parted",
+  "face": "a Polynesian islander face, fair skin, high wide cheekbones, a softly broad nose, full lips, a smooth narrow adult jaw, dramatic dark green eyes under fine arched brows, a sleek wine-red bob cut to the chin with a blunt fringe",
   "body": "slender",
-  "bodyText": "a tall, slim fair-skinned dancer's body, smooth shoulders, a long supple back, a narrow waist, light muscle and long toned legs",
+  "bodyText": "smooth fair shoulders and collarbones, a slim, lightly muscled chest, long graceful arms, a narrow waist and long legs",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 177,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "one-shouldered backless silk court gown with a side slit, southern dress",
-  "clothes": "a faded-orchid silk court gown printed with large pale orchids, close at the chest and waist, held on his left shoulder alone so the right shoulder and whole back are bare, a snagged hem, one side slit to mid-thigh over fitted leaf-jade leggings, a frayed old-ivory silk sash, bare feet",
+  "clothingSubtype": "off-the-shoulder wide-necked painter's shirt with full sleeves, southern dress",
+  "clothes": "a faded-coral linen painter's shirt with a very wide neckline falling off both bare shoulders to the upper chest, full billowing sleeves gathered at the wrists, flecked with old shell-white paint and frayed at the cuffs, tucked into tight sea-grey cotton breeches worn pale at the knees, bare calves, flat rope sandals",
   "palette": [
    [
-    "faded orchid",
-    "#b77fa8"
+    "faded coral",
+    "#d9806a"
    ],
    [
-    "leaf jade",
-    "#6f9a7c"
+    "sea grey",
+    "#6f8487"
    ],
    [
-    "old ivory",
-    "#e0d6bd"
+    "shell white",
+    "#e8e0d2"
    ]
   ],
-  "kit": "a slim long-hafted glaive with a leaf-shaped steel blade and old-ivory silk ribbons tied below it",
-  "variant": "ribboned leaf-bladed glaive",
+  "kit": "a slim two-handed sword with a long tapering blade shaped like a swordfish bill and a shell-white cord grip",
+  "variant": "swordfish-bill two-hander",
+  "work": "Gladiator: performs flowing duels, every long cut placed like a brush stroke",
   "heritage": "beach",
   "skin": "fair",
   "dress": "southern",
   "disposition": "Dramatic",
-  "before": "A blade dancer at an island king's court",
+  "before": "A mural painter who decorated island feast halls",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A thin hammered dark iron collar sits close round his slender neck, its front smooth and plain all the way round.",
-  "jobPiece": "slim ribboned glaive",
-  "keepsake": "",
-  "work": "Gladiator: dances through show fights, turning every parry into a graceful spin"
+  "restraint": "A thin hinged rough dark iron collar sits close round his slender neck, its front smooth and plain all the way round.",
+  "jobPiece": "slim swordfish-bill sword",
+  "keepsake": ""
  }
 ]

@@ -4,46 +4,46 @@
   "group": "thrall-melee-unorthodox",
   "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-melee-unorthodox-1",
-  "name": "Elf canal-keeper thrall",
+  "name": "Elf column-builder thrall",
   "archetypeFamily": "stoic warrior",
-  "twist": "Silent and immovable, an elf canal keeper meets each long day in chains exactly like the last.",
-  "personality": "silent, steady, enduring, dignified",
-  "expression": "a calm, unmoved look with a firmly set mouth",
-  "face": "weathered bronze skin, pointed ears; iron-grey hair in a thick topknot, a short dense grey beard; steady dark green eyes under heavy grey brows; three pale claw marks across the left cheek; a broad rugged adult face with a strong blunt nose",
+  "twist": "A silent elf column builder who meets heavy work and long bouts with the same steady calm.",
+  "personality": "silent, calm, enduring, dependable",
+  "expression": "a level, unmoved gaze with closed lips",
+  "face": "tawny skin, pointed ears; dark-blond hair drawn back into one thick back-length braid; steady pale-grey eyes under heavy level brows; a square clean-shaven jaw, a straight strong nose, firm closed lips; a broad pale slash scar from the right cheekbone to the jaw",
   "body": "bara",
-  "bodyText": "massive bara build with a huge heavy chest, sculpted abs, enormous shoulders and arms and thick thighs, weathered bronze skin",
-  "mark": "face scar: three pale claw marks across the left cheek",
-  "heightCm": 192,
+  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick corded arms and powerful thighs, tawny skin",
+  "mark": "face scar: a broad pale slash from the right cheekbone to the jaw",
+  "heightCm": 194,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with breeches",
-  "clothes": "fitted canal-green canvas breeches to just below the knee, water-stained at the hems and darned on one thigh with rust-coloured thread; a wide cracked rust-brown hide belt with a plain iron buckle and nothing hanging from it; bare chest, abs and arms; heavy scuffed boots in wet-stone grey",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "tight dust-blue canvas work trousers laced open down both outer thighs with dull-ochre cord, thick marble-white quilted pads stitched over the knees, one pad split at the seam; a flat dull-ochre cloth belt with nothing hanging from it; scuffed dust-blue canvas work boots; bare chest, bare abs and bare arms",
   "palette": [
    [
-    "canal green",
-    "#3f5f50"
+    "dust blue",
+    "#71889a"
    ],
    [
-    "rust",
-    "#8f4f2f"
+    "marble white",
+    "#dedbd2"
    ],
    [
-    "wet stone",
-    "#84888a"
+    "dull ochre",
+    "#a98444"
    ]
   ],
-  "kit": "a huge iron sluice-gate key, as long as a greatsword, with a crossbar handle and a square toothed end",
-  "variant": "sluice-gate key",
+  "kit": "a huge pair of two-handed iron stone-lifting tongs with long handles and heavy curved jaws",
+  "variant": "stone-lifting tongs",
   "disposition": "Enduring",
-  "before": "A lock keeper on a great canal",
+  "before": "A builder who raised marble columns for elven temples",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "Rough hide straps joined by dark iron rings cross in an X over his bare chest and pull taut round his ribs, a thick iron cuff sits on each wrist, and iron fetters with a short chain join his ankles over the boots.",
-  "jobPiece": "huge iron sluice-gate key",
+  "restraint": "Thick rope is wound tight round his bare chest, the muscle swelling between the coils, a riveted iron collar sits round his neck, its front smooth and plain all the way round, and iron fetters joined by a short chain hold his ankles over the boots.",
+  "jobPiece": "huge iron stone-lifting tongs",
   "keepsake": "",
-  "lowerGarment": "fitted canal-green canvas breeches to just below the knee",
-  "work": "Gladiator: blocks every charge with his iron key and never gives up a step"
+  "work": "Gladiator: clamps enemy weapons in his great tongs and wrenches them away",
+  "lowerGarment": "tight dust-blue canvas work trousers laced open down both outer thighs"
  },
  {
   "kind": "thrall",

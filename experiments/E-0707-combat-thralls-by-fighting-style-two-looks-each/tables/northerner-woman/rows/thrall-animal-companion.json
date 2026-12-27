@@ -51,46 +51,46 @@
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-2",
-  "name": "Nordic kennel-mistress thrall",
+  "name": "Nordic night-watchwoman thrall",
   "archetypeFamily": "scary softie",
-  "twist": "A stern Nordic kennel mistress who glowers at every guard and is gentle with frightened captives.",
-  "personality": "stern, intimidating, protective, gentle",
-  "expression": "a dark, piercing glower with a set jaw",
-  "face": "a Nordic face, mature and imposing, with fair, lightly wind-tanned skin, strong high cheekbones, a high-bridged nose, a firm jaw and full unsmiling lips; dusky-brown hair, short and thick, swept straight back; piercing pale-grey eyes under heavy dark brows",
+  "twist": "Strangers fear this glowering Nordic night watchwoman, who speaks softly to her badger and her friends.",
+  "personality": "intimidating, watchful, gruff, tender-hearted",
+  "expression": "a low, cold glare with a hard, closed mouth",
+  "face": "a Nordic face, a grown woman's, with cool pale skin, high hard cheekbones, a long straight nose, a square jaw and full dusky lips; a thick soot-black mane to the shoulders with broad white front locks; piercing ice-blue eyes under heavy black brows",
   "body": "voluptuous",
-  "bodyText": "a very full bust, broad shoulders, wide hips and strong soft thighs, solid upper arms, fair skin lightly wind-tanned on the arms and chest",
+  "bodyText": "a very full bust, a firm waist, wide hips and heavy strong thighs, solid shoulders, cool pale skin on the bare stomach and leg",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 176,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless soot-brown sackcloth coat-dress with wide pale-fawn lapels, crossed firmly over a plunging neckline and belted tight with a broad strip of hunter-green cloth, one shoulder seam mended with thick thread, its ragged hem split to mid-thigh; hunter-green cloth wraps round her shins and worn flat hide shoes; her arms are bare",
+  "clothes": "a cropped charcoal wool bolero with ragged elbow-length sleeves, hanging open over a firm, wide chest band of dusty-white sailcloth; a long narrow charcoal skirt with a faded-lilac waistband, patched at the knee, frayed at the ankle-length hem and split at one side to mid-thigh; bare midriff, one bare leg and bare feet",
   "palette": [
    [
-    "soot brown",
-    "#4B3F38"
+    "charcoal",
+    "#3F3E42"
    ],
    [
-    "hunter green",
-    "#3C523F"
+    "dusty white",
+    "#D8D4CA"
    ],
    [
-    "pale fawn",
-    "#D6C3A1"
+    "faded lilac",
+    "#85719A"
    ]
   ],
-  "kit": "a massive, grown, short-haired brindle mastiff with a heavy dark muzzle, at her side",
-  "variant": "brindle mastiff",
-  "work": "Priest: blesses the hounds and sick animals that people bring to the shrine",
+  "kit": "a large grown badger, broad and heavy-clawed, with grizzled grey fur and a black-and-white striped face",
+  "variant": "large badger",
   "heritage": "nordic",
-  "skin": "fair, lightly wind-tanned",
-  "dress": "western",
+  "skin": "fair, cool pale",
+  "dress": "northern",
   "disposition": "Menacing",
-  "before": "A kennel mistress on a great hunting estate",
+  "before": "A night watchwoman at a harbour timber yard",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "very light",
-  "restraint": "A single rawhide cord tied snugly round her bare left upper arm.",
-  "jobPiece": "a brindle mastiff",
-  "keepsake": "a small brass dog whistle on a cord around her neck"
+  "restraint": "A thin rawhide cord knotted round her left ankle.",
+  "jobPiece": "a large grown badger",
+  "keepsake": "",
+  "work": "Priest: burns calming herbs for frightened visitors while her badger lies beside the altar"
  }
 ]

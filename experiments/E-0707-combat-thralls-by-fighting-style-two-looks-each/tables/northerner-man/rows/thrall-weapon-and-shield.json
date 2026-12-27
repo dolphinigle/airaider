@@ -53,48 +53,48 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Nordic town-gatekeeper thrall",
+  "name": "Nordic fjord-ferryman thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A mild, enormous Nordic gatekeeper who would much rather stop a blow than strike one.",
-  "personality": "mild, patient, obedient, protective",
-  "expression": "a soft, patient look with a small closed-mouth smile",
-  "face": "a Nordic face with ruddy fair skin, broad high cheekbones, a large straight nose with a rounded tip and thick, soft copper brows; gentle sky-blue eyes; long copper-red hair loose to the shoulders, a huge, full, wavy copper beard",
+  "twist": "A huge, soft-hearted Nordic ferryman who does as he is told and wishes his rivals well.",
+  "personality": "gentle, obedient, kind, patient",
+  "expression": "a soft, slightly shy smile with kind eyes",
+  "face": "a Nordic face with ruddy fair skin, a broad forehead, full cheeks, a big rounded nose and a wide, kind mouth; soft grey-green eyes under bushy sandy brows; short sandy-red curls and a wide, round sandy-red beard",
   "body": "bear",
-  "bodyText": "enormous, thick-set build with a broad chest, a heavy solid belly and massive arms, ruddy fair skin under thick copper chest and belly hair",
+  "bodyText": "towering, thick-set build with a broad heavy chest, a big solid belly and huge rower's arms, ruddy fair skin under thick sandy-red chest and belly hair",
   "mark": "",
   "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a broad ankle-length coat stitched together from old horse blankets in tan and oat, with wide dull-plum stripes across the chest and hem, a thick folded collar, roomy long sleeves with frayed cuffs, closed all the way down and tied round the belly with a thick rope, oat-coloured cloth-wrapped shoes",
+  "clothes": "a roomy tar-spotted cream sailcloth smock falling loose over the belly to the hips, with a broad square collar in faded river blue and wide elbow-length sleeves frayed at the hems, very wide ankle-length river-blue trousers with one large dull-moss patch on the knee, bare feet",
   "palette": [
    [
-    "horse-blanket tan",
-    "#a58a66"
+    "tar-spotted cream",
+    "#cdc2a6"
    ],
    [
-    "dull plum",
-    "#6a4a5a"
+    "faded river blue",
+    "#5f7f92"
    ],
    [
-    "oat",
-    "#cdbf9f"
+    "dull moss",
+    "#6d7050"
    ]
   ],
-  "kit": "a short, thick wooden club and a heavy iron-bound oak shield made from a small door",
-  "variant": "club and door shield",
+  "kit": "a short iron-shod wooden oar and a small round shield made of old boat planks",
+  "variant": "oar and boat-plank shield",
   "heritage": "nordic",
   "skin": "fair, ruddy",
   "dress": "northern",
   "bodyHair": "standard",
   "disposition": "Docile",
-  "before": "A gatekeeper who minded a walled harbour town",
+  "before": "A ferryman who rowed villagers across a wide fjord",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A soft hide band tied round his right wrist with a short piece of cord.",
-  "jobPiece": "wooden club and oak door shield",
+  "restraint": "A loose rope cord tied round his right wrist.",
+  "jobPiece": "iron-shod oar and boat-plank shield",
   "keepsake": "",
-  "work": "Gladiator: blocks every blow with his door shield until his opponent tires"
+  "work": "Gladiator: nudges his rival back with the plank shield, careful not to hurt him"
  }
 ]

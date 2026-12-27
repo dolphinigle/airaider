@@ -4,98 +4,98 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-1",
-  "name": "Nordic shrine-keeper thrall",
+  "name": "Nordic pilgrim-ship helmsman thrall",
   "archetypeFamily": "stoic warrior",
-  "twist": "A steadfast Nordic shrine keeper whose deep prayer horn protects everyone who fights beside him.",
-  "personality": "steadfast, devout, calm, protective",
-  "expression": "a calm, level gaze with a firmly closed mouth",
-  "face": "a Nordic face with ruddy fair skin, broad high cheekbones, a straight nose and deep-set pale blue eyes; platinum hair, shaved at the sides, in one thick back braid; a full platinum beard in two short braids, one with a faded sea-green glass bead",
+  "twist": "Silent and unshaken, this Nordic pilgrim-ship helmsman prays through every bout and never gives ground.",
+  "personality": "silent, steadfast, devout, enduring",
+  "expression": "a calm, level stare with a firmly closed mouth",
+  "face": "a Nordic face with ruddy, wind-burned fair skin, a broad heavy brow, a strong high-bridged nose and weathered high cheekbones; deep-set steel-blue eyes; ash-blond hair in two long braids, one holding an amber bead; a thick square ash-blond beard",
   "body": "bear",
-  "bodyText": "a heavy bear build with massive shoulders and a round belly, thick platinum body hair, bold blue-black knotwork tattooed over the right shoulder and chest",
-  "mark": "tattoo: bold blue-black knotwork over the right shoulder and chest",
-  "heightCm": 187,
+  "bodyText": "a massive, burly build with a broad hairy chest, thick belly and heavy thighs, ruddy fair skin, a bold black sea serpent tattoo coiled round the right arm and shoulder",
+  "mark": "tattoo: a bold black sea serpent coiled round the right arm and shoulder",
+  "heightCm": 190,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "long driftwood-white sackcloth trousers slung low and snug at the hips, the right leg torn off high on the thigh, the left reaching the ankle with a dull slate-blue patch on the knee, a flat slate-blue cloth waistband with nothing hanging from it, chest, belly, arms and right leg bare, bare feet",
+  "clothes": "a snug sailcloth loincloth patched in tar-red and bleached diamonds, laced closed at both hips with deep-sea-grey cord, its waistband flat with nothing hanging from it and its edges frayed, deep-sea-grey cloth wraps from wrist to elbow, his chest, belly, thighs and calves bare, bare feet",
   "palette": [
    [
-    "driftwood white",
-    "#cfc6b4"
+    "tar red",
+    "#83463b"
    ],
    [
-    "dull slate blue",
-    "#56697a"
+    "bleached sailcloth",
+    "#d0c7b2"
    ],
    [
-    "faded sea green",
-    "#6fa08d"
+    "deep sea grey",
+    "#4f5d66"
    ]
   ],
-  "kit": "a curved bronze prayer horn, an old shrine relic with a worn, softly gleaming rim",
-  "variant": "bronze prayer horn",
+  "kit": "a forearm-long bronze votive ship relic with a small burner in its hull, trailing pale incense smoke",
+  "variant": "votive ship relic",
+  "work": "Priest: blesses departing travellers with incense smoke and a low sea prayer",
   "heritage": "nordic",
-  "skin": "fair, ruddy",
+  "skin": "fair, ruddy and wind-burned",
   "dress": "northern",
   "bodyHair": "standard",
   "disposition": "Enduring",
-  "before": "A keeper of a cliff shrine who prayed for sailors",
+  "before": "A helmsman who sailed pilgrims to island shrines",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "One heavy dark iron chain runs over his left shoulder, taut across his bare chest and under his right arm, a broad flat iron collar, its front smooth and plain, rings his neck, and a separate iron cuff sits on each wrist.",
-  "jobPiece": "curved bronze prayer horn",
-  "keepsake": "a faded sea-green glass bead in his beard",
-  "work": "Priest: sounds the bronze horn for evening prayer and blesses travellers before long journeys",
-  "lowerGarment": "long driftwood-white sackcloth trousers slung low and snug at the hips, the right leg torn off high on the thigh"
+  "restraint": "One heavy dark chain runs over his left shoulder and under his right arm, taut across his bare chest, with a broad smooth-fronted iron collar round his neck and a separate rough iron cuff on each wrist, the two cuffs not joined.",
+  "jobPiece": "bronze votive ship relic",
+  "keepsake": "an amber bead braided into his hair",
+  "lowerGarment": "a snug sailcloth loincloth patched in tar-red and bleached diamonds"
  },
  {
   "kind": "thrall",
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-2",
-  "name": "Slavic penitent-judge thrall",
+  "name": "Slavic temple-robber thrall",
   "archetypeFamily": "penitent",
-  "twist": "A remorseful Slavic judge who serves others humbly and prays for the people he judged unfairly.",
-  "personality": "remorseful, humble, devoted, patient",
-  "expression": "a sorrowful, gentle look with lowered brows",
-  "face": "a rugged Slavic face with ruddy fair skin, wide flat cheekbones, a strong slightly hooked nose and a deep-lined brow; sorrowful deep-set blue-grey eyes; shaggy chestnut-ash hair hanging loose round the ears; a long untrimmed chestnut-ash beard reaching the chest",
+  "twist": "A contrite Slavic temple robber who now prays sincerely and gives his new master honest service.",
+  "personality": "remorseful, humble, sincere, devoted",
+  "expression": "a soft, sorrowful look with slightly lowered brows",
+  "face": "a Slavic face with pale fair skin, high angular cheekbones, a slightly bent narrow nose, a full lower lip and a strong cleft chin showing through a short dense dark-brown beard; remorseful dark-green eyes with dark lashes; dark-brown hair cropped close",
   "body": "bara",
-  "bodyText": "a towering, powerful build with a massive chest, sculpted abs and thick forearms, ruddy fair skin with a light dusting of chestnut hair",
+  "bodyText": "a powerful muscular build with a massive chest, sculpted abs and thick arms, pale fair skin with a light dusting of dark hair on the chest",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a coarse goat-hair-grey pilgrim's robe with a shaggy weave, loose and straight to the shins, long sleeves frayed at the cuffs, a ragged undyed-cream shoulder cape with torn edges, a thick cream rope tied round the waist, one dull-moss patch on the chest, bare shins and feet",
+  "clothes": "a boxy, knee-length coat woven from old rag rugs in broad crosswise stripes of dull blue-violet, sand and faded terracotta, closed down the front with cloth ties, a high round neck, straight wide sleeves with ragged ends, wide sand-coloured linen trousers patched at one knee, plain rope sandals",
   "palette": [
    [
-    "goat-hair grey",
-    "#8f877a"
+    "dull blue-violet",
+    "#66658a"
    ],
    [
-    "undyed cream",
-    "#cbbfa5"
+    "sand",
+    "#c6b38f"
    ],
    [
-    "dull moss",
-    "#666b4a"
+    "faded terracotta",
+    "#a5654f"
    ]
   ],
-  "kit": "a flat, plain wooden prayer board on a cord, with a small round-headed wooden mallet",
-  "variant": "prayer board and mallet",
-  "work": "Priest: hears confessions and prays beside those who ask for forgiveness",
+  "kit": "a heavy three-armed bronze altar candlestick with thick cream prayer candles trailing grey smoke",
+  "variant": "altar candlestick",
+  "work": "Priest: lights a candle for each visitor who regrets a wrong",
   "heritage": "slavic",
-  "skin": "fair, ruddy",
+  "skin": "fair, pale",
   "dress": "northern",
   "bodyHair": "light",
   "disposition": "Devoted",
-  "before": "A town judge who took bribes from the rich",
+  "before": "A thief who robbed temple treasuries",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "light",
-  "restraint": "A collar of rough hide sits round his neck, tied at the back with cord, its front smooth and plain all the way round.",
-  "jobPiece": "wooden prayer board and mallet",
+  "restraint": "A wide collar of rough hide sits round his neck just above the coat's neckline, tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "bronze altar candlestick with smoking candles",
   "keepsake": ""
  }
 ]

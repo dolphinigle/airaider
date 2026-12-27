@@ -50,44 +50,44 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Orc monastery-trainer thrall",
+  "name": "Orc mosaic-maker thrall",
   "archetypeFamily": "strict perfectionist",
-  "twist": "A stern orc monastery trainer who practises each palm strike until it is perfectly clean.",
-  "personality": "stern, disciplined, exacting, hard-working",
-  "expression": "a level, critical stare with closed lips",
-  "face": "clay-brown skin with a green cast, a severe handsome adult face with high flat cheekbones, a long straight nose, sharp black brows and a clean-shaven angular jaw, slim even tusks, glossy black hair in a tight high topknot, pointed ears, sharp pale-green eyes",
+  "twist": "An exacting orc mosaic maker who practises each blow as carefully as he once set his tiles.",
+  "personality": "exacting, diligent, disciplined, sincere",
+  "expression": "a focused, measuring look with firmly closed lips",
+  "face": "cool slate-green skin, a refined adult face with a narrow straight nose, defined cheekbones and a firm square chin, small even tusks, short dark-auburn hair in a sharp side parting, a narrow trimmed auburn moustache, pointed ears, keen hazel eyes",
   "body": "hunk",
-  "bodyText": "upright hunk build, square shoulders, hard defined chest and abs, narrow waist, strong forearms, calloused palms, clay-brown skin with a green cast",
+  "bodyText": "trim hunk build, square shoulders, firm chest, narrow waist, defined bare arms, strong calves, cool slate-green skin",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a fitted bone-white canvas jacket with long narrow sleeves, crossed diagonally over the chest and closed by a slanting row of washed-black cloth knots from shoulder to side, its cuffs frayed and one elbow neatly darned, close stone-grey trousers, washed-black cloth wraps from ankle to knee, bare feet",
+  "clothes": "close sleeveless top of even chalk-white and tile-blue cloth squares sewn edge to edge, a few squares faded paler, following his chest and narrow waist, bare arms, snug knee-length clay-red trousers with one neat square patch at the thigh and frayed hems, flat chalk-white cloth wraps round the hands, bare calves and feet",
   "palette": [
    [
-    "bone white",
-    "#d5cdb8"
+    "chalk white",
+    "#d8d3c5"
    ],
    [
-    "washed black",
-    "#3a3a3e"
+    "tile blue",
+    "#4e7391"
    ],
    [
-    "stone grey",
-    "#85847f"
+    "clay red",
+    "#a85f48"
    ]
   ],
-  "kit": "no weapon, only his bare calloused hands for iron-palm strikes and open-hand blocks",
-  "variant": "iron-palm strikes",
+  "kit": "no weapon, only his cloth-wrapped fists and bare feet for hammer-fist blows and low leg sweeps",
+  "variant": "sweeps and hammer fists",
   "disposition": "Earnest worker",
-  "before": "A fighting trainer at a remote mountain monastery",
+  "before": "A mosaic maker who laid floors in grand bath houses",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "bare hands",
+  "jobPiece": "cloth-wrapped fists",
   "keepsake": "",
-  "work": "Gladiator: breaks shields with his open palms in exhibition bouts"
+  "work": "Gladiator: sweeps opponents off their feet with one low, perfectly timed kick"
  }
 ]

@@ -4,45 +4,45 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-1",
-  "name": "Orc court-sorcerer thrall",
+  "name": "Orc pit-owner thrall",
   "archetypeFamily": "sadistic villain",
-  "twist": "A cruel, elegant orc court sorcerer who smiles slowly and enjoys the silence of frightened crowds.",
-  "personality": "cruel, elegant, patient, proud",
-  "expression": "a slow, cold smile under half-lowered eyes",
-  "face": "a lean, aristocratic adult orc face with dark bottle-green skin, sharp cheekbones, a narrow high-bridged nose and thin arched brows; long polished tusks; sleek black hair combed back with one white streak; a pointed black chin beard; glowing red eyes; one silver ear ring",
+  "twist": "A brutal, grinning orc pit owner who enjoys frightening strong fighters and laughs loudly at his own chains.",
+  "personality": "cruel, loud, fearless, domineering",
+  "expression": "a wide, wicked grin with a hungry stare",
+  "face": "a brutally handsome adult orc face with sallow olive-green skin, a heavy clean-shaven jaw, a broad blunt nose and thick low brows; stout, wide-set yellowed tusks; bone-blond hair slicked straight back over shaved sides; pointed ears; pale orange eyes",
   "body": "hunk",
-  "bodyText": "tall, well-muscled build with a firm chest, defined abs, strong shoulders and a narrow waist, smooth dark bottle-green skin",
+  "bodyText": "powerful, well-cut build with a deep chest, wide shoulders, hard abs and thick forearms, sallow olive-green skin on his arms and neck",
   "mark": "",
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "carmine-lacquered court half-plate with clawed shoulder guards",
-  "clothes": "a chipped carmine-lacquered breastplate moulded to his chest and buckled shut, fitted overlapping belly plates narrowing at the waist, pointed shoulder guards shaped like curling claws with tarnished silver edges, padded worn-black sleeves with scuffed elbows, close black breeches, carmine shin plates over black boots",
+  "clothingSubtype": "hooped cuirass with one spiked shoulder guard",
+  "clothes": "a dented cuirass of broad dark-brass hoops buckled shut over his chest and belly, one dark-brass shoulder guard with short thick spikes on the right, oxblood padded sleeves torn open at the elbows, straight worn-black wool trousers, dark-brass shin guards over scuffed black hide boots",
   "palette": [
    [
-    "carmine",
-    "#8e1f2f"
+    "dark brass",
+    "#8f7336"
+   ],
+   [
+    "oxblood",
+    "#6e2a2c"
    ],
    [
     "worn black",
-    "#2a2528"
-   ],
-   [
-    "tarnished silver",
-    "#9a9a9c"
+    "#2b2828"
    ]
   ],
-  "kit": "a huge floating scythe made of crimson light, its long curved blade glowing brightest along the edge",
-  "variant": "crimson light scythe",
+  "kit": "a huge pair of snapping, saw-toothed trap jaws made of glowing crimson light",
+  "variant": "crimson trap jaws",
   "disposition": "Menacing",
-  "before": "A tyrant's court sorcerer whom whole provinces feared",
+  "before": "A fighting-pit owner who staged cruel matches",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A broad, dark riveted iron collar grips his neck above the breastplate, and a thick iron cuff on each wrist is chained up close to it on short links, keeping both hands near his collarbones.",
-  "jobPiece": "huge scythe of crimson light",
+  "restraint": "A broad, riveted dark iron collar sits round his neck, and a thick iron cuff on each wrist is chained up close to it on a few short, heavy links, holding both fists near his collarbones.",
+  "jobPiece": "snapping trap jaws of crimson light",
   "keepsake": "",
-  "work": "Mage: cuts spell crystals into perfect shapes with a thin crimson blade"
+  "work": "Mage: clamps cracked ward stones back together with jaws of crimson light"
  },
  {
   "kind": "thrall",

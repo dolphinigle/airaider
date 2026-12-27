@@ -288,6 +288,17 @@ The designer: "codex gets my accepted mountains picture". `whole-mountains1`, `w
 - **Weak spots:** one Haiku look calls the deep boulders dense and monotonous; the deep ground is Codex size under full-size land; no deep ground yet for the Mountains.
 - **Waiting on the designer:** both demos.
 
+### Round 34: the Mountains at full size in four seasons, both undergrounds; the Plains begun again (points 3174, 3175)
+
+"mountains is amazing. taiga works. ok go ahead and create underground for both." and "for mountains go ahead and make everything in the opeani". 21 paid pictures, about $1.50 (`paid-cost.json`).
+- **Mountains:** the whole from draft A, three seasons from free Codex drafts of the finished summer (`mseason-*1`, 0 px moved), each whole again at full size (1 to 2 px), three layers each (0 to 1 px sideways, up to 4 lower). `mount.sh` pays and cuts.
+- **The granite "stays exactly as it is, stone for stone"** in the season prompts kept the cut ground 0.90 to 0.93 alike (the Taiga, without those words: 0.33 to 0.49), so ONE deep picture serves all four seasons. Say it for every country.
+- **Mended free:** autumn's and spring's middle layer lost the snow on its ledges; `layin.py` lays the whole's own pixels in where the seen layer differs (7.0% and 3.7% of the picture). `footcheck.py`: can one look under the middle layer over the summit's edge; its foot runs on down.
+- **The Taiga's deep ground:** one summer picture and three joins from the Codex drafts; strip 0.92 to 0.95 alike, moved 0 to 1 px, no line seen.
+- **Checks:** 0 missing files, 61 frames a second, no gap at any camera place, pink rims 0, underground clean in four seasons (Haiku). A mirrored strip at the picture's foot made the granite zigzag; the deep ground is now always drawn there.
+- **The Plains again:** `whole-plains1` and `2` ran on level (not shown); `3`, `5` (words: "as one sees it from the top of a hill as high as a house") and `4` (the Mountains attached as a second picture for the layout) are A, B, C on the page. Haiku disagrees with itself on how far they drop; the designer's eye decides.
+- **Waiting on the designer:** the Mountains' seasons and both undergrounds; the Plains' pick.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

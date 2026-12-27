@@ -49,44 +49,44 @@
   "group": "thrall-single-weapon",
   "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-single-weapon-2",
-  "name": "Orc tournament-squire thrall",
+  "name": "Orc arena-usher thrall",
   "archetypeFamily": "hero otaku",
-  "twist": "Legends of great knights fill the heart of this big, eager orc squire, who thinks of little else.",
-  "personality": "eager, devoted to legends, earnest, single-minded",
-  "expression": "a wide, thrilled smile with shining eyes",
-  "face": "fresh apple-green skin, a good-looking young adult face with a strong square jaw, a short straight nose, thick golden brows and a clean-shaven chin, short clean white tusks, tousled golden-blond hair falling over the brow, pointed ears, shining violet eyes",
+  "twist": "A devoted orc arena usher who knows every famous gladiator's bouts and longs to fight as they did.",
+  "personality": "devoted, excitable, intense, knowledgeable",
+  "expression": "a wide, starstruck smile with a fixed, shining gaze",
+  "face": "fresh apple-green skin, a striking adult face with high cheekbones, a long straight nose and a strong clean-shaven jaw, smooth upcurved medium tusks, shoulder-length golden-blond waves pushed back behind pointed ears, thick blond brows, shining violet eyes",
   "body": "bara",
-  "bodyText": "big bara build, heavy chest and broad shoulders, sculpted abs, thick arms and thighs, smooth fresh apple-green skin",
+  "bodyText": "towering bara build, very broad shoulders, massive chest, sculpted abs, thick powerful forearms and calves, fresh apple-green skin",
   "mark": "",
-  "heightCm": 193,
+  "heightCm": 195,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a half-circle cape cut from an old tournament tent, in broad upright stripes of faded sky blue and tent white, closed down the left side with wooden toggles and ending at the waist in a frayed scalloped hem, over a washed-red linen shirt with long close sleeves, full grey linen trousers gathered at the ankles, flat grey cloth shoes",
+  "clothes": "wide calf-length caftan sewn from old awning-sand arena canvas, sun-faded across his broad shoulders, one broad washed-red band running down the middle from neck to hem, a plain round neckline edged in dusty-blue cord, broad loose sleeves with frayed ends showing his forearms, a dusty-blue patch near the hem, flat rope sandals",
   "palette": [
    [
-    "faded sky blue",
-    "#7c97b0"
-   ],
-   [
-    "tent white",
-    "#d9d4c6"
+    "awning sand",
+    "#cdb58a"
    ],
    [
     "washed red",
     "#a2524a"
+   ],
+   [
+    "dusty blue",
+    "#6f87a0"
    ]
   ],
-  "kit": "a straight knightly arming sword with a brightly polished cross-hilt and a round steel pommel",
-  "variant": "knightly arming sword",
+  "kit": "one forward-curving single-edged gladiator's sword with a worn bronze hooked grip",
+  "variant": "forward-curving sword",
   "disposition": "Obsessive",
-  "before": "A squire who served knights at grand tournaments",
+  "before": "An usher who watched every great arena champion",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "He wears only a thin rope belt low round his hips, just below the hem of the cape, with one small blank wooden tag tied to it.",
-  "jobPiece": "polished arming sword",
+  "restraint": "He wears a plain rope belt tied round his waist with one small blank wooden tag hanging at the side.",
+  "jobPiece": "forward-curving gladiator's sword",
   "keepsake": "",
-  "work": "Gladiator: duels by the old tournament rules and salutes every opponent"
+  "work": "Gladiator: recreates the winning sword strokes of famous champions for the crowd"
  }
 ]

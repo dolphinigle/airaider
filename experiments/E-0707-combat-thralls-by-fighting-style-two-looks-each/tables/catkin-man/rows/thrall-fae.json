@@ -4,89 +4,89 @@
   "group": "thrall-fae",
   "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fae-1",
-  "name": "Catkin pawnbroker thrall",
+  "name": "Catkin palace-perfumer thrall",
   "archetypeFamily": "smiling schemer",
-  "twist": "Patient and charming, a catkin pawnbroker trades small favours with guards, captives and fairies alike.",
-  "personality": "patient, charming, shrewd, polite",
-  "expression": "a smooth, knowing half-smile with narrowed eyes",
-  "face": "a sleek adult black panther face with warm black fur and a brown-black muzzle, a straight nose, a clean firm jaw, narrow gold eyes under smooth brows, slicked-back dark-violet hair growing from his crown fur, the rounded ears clear",
+  "twist": "Pleasant and always well informed, a catkin perfumer flatters guards and captives while he plans ahead.",
+  "personality": "charming, observant, patient, calculating",
+  "expression": "a smooth, knowing smile with narrowed eyes",
+  "face": "a handsome adult black panther's face with glossy plum-black fur, a dark grey muzzle, a black nose, clear rounded ears and narrow green eyes; straight pale-blond hair growing out of his crown fur, parted at one side and falling to the chin",
   "body": "hunk",
-  "bodyText": "hunk furry build, square shoulders, firm chest, narrow waist and long strong legs, short warm black fur with a brown-black furry chest",
+  "bodyText": "hunk furry build, broad shoulders, firm chest, flat stomach and a narrow waist, glossy plum-black fur with a dark grey furry chest",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted velvet doublet and tight hose",
-  "clothes": "a fitted faded-emerald velvet doublet to the hips, shaped to his chest and waist and closed up to a low standing collar with tarnished silver hooks, two of them missing, long tight sleeves rubbed bare at the elbows, slim aubergine hose showing the line of his legs, flat aubergine cloth shoes",
+  "clothingSubtype": "fitted velvet court shirt and hose",
+  "clothes": "a snug faded-orchid velvet shirt with a high round neck, closed along both shoulders by small tarnished-silver buttons, two of them missing, its long sleeves rubbed bare at the elbows and ending just above the wrists, the velvet close over chest and waist; slim dark-plum hose darned at one knee, scuffed low plum cloth shoes",
   "palette": [
    [
-    "faded emerald",
-    "#3d7057"
+    "faded orchid",
+    "#a0688f"
    ],
    [
-    "aubergine",
-    "#503750"
+    "dark plum",
+    "#4a3346"
    ],
    [
     "tarnished silver",
     "#a7a59d"
    ]
   ],
-  "kit": "a pair of silver hand scales, with two tiny glowing adult fairies bargaining over the pans",
-  "variant": "fairy bargain scales",
+  "kit": "a cut-crystal perfume bottle with a silver stopper, releasing a curling ribbon of shimmering pink fairy glamour",
+  "variant": "fairy perfume bottle",
   "disposition": "Schemer",
-  "before": "A pawnbroker who dealt with the fairy market",
+  "before": "A palace perfumer who heard every courtier's secrets",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "He wears a neat rope cuff on each wrist, wound three times and knotted flat, with nothing joining the two.",
-  "jobPiece": "silver hand scales",
+  "restraint": "He wears a neat cuff of tightly wound rope on each wrist, with nothing joining the two.",
+  "jobPiece": "a cut-crystal perfume bottle",
   "keepsake": "",
-  "work": "Priest: weighs each offering on his silver scales and repays it with a fairy blessing"
+  "work": "Priest: scents the altar with fairy perfume while visitors tell him their troubles"
  },
  {
   "kind": "thrall",
   "group": "thrall-fae",
   "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fae-2",
-  "name": "Catkin wandering-tinker thrall",
+  "name": "Catkin honey-gatherer thrall",
   "archetypeFamily": "free spirit",
-  "twist": "Happy under any sky, this catkin tinker stays peaceful in captivity and dreams of long roads.",
-  "personality": "carefree, peaceful, friendly, dreamy",
-  "expression": "a relaxed, faraway smile with soft eyes",
-  "face": "a friendly adult leopard face with sandy-yellow fur and small dark rosettes, a white chin, a broad nose, a strong rounded jaw, clear grey eyes, loose light-brown locks falling behind the rounded ears, two wooden beads threaded in one lock",
+  "twist": "Easy-hearted and calm, this catkin honey gatherer feels at home anywhere and wishes everybody well.",
+  "personality": "easygoing, peaceful, friendly, open-hearted",
+  "expression": "a soft, contented smile with relaxed eyes",
+  "face": "a good-looking adult red-brown tiger's face with soft red-brown fur, dark stripes over the brow, a cream muzzle, a pink-brown nose and clear grey eyes; loose light-brown locks growing out of his crown fur to the shoulders, two wooden beads in one lock",
   "body": "musclegut",
-  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms, sandy-yellow fur with small dark rosettes, white furry chest and belly",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy shoulders and thick bare arms, red-brown fur with dark stripes, cream furry chest and belly",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a washed-yellow patchwork shirt pieced with faded-coral squares, hanging wide open over his bare chest and round belly, the left sleeve torn away at the shoulder and the right rolled to the elbow, loose dusty-blue trousers with frayed edges at mid-calf, a plain faded-coral cloth belt, bare feet",
+  "clothes": "a loose sleeveless washed-amber sackcloth smock to the hips, its neck torn low over his cream furry chest, both sides open from armpit to hip and held by one faded-clover cloth tie each, showing his flanks and the curve of his belly; baggy bark-brown trousers with a clover patch on one knee, frayed at mid-calf, bare feet",
   "palette": [
    [
-    "washed yellow",
-    "#cdb566"
+    "washed amber",
+    "#c99f52"
    ],
    [
-    "dusty blue",
-    "#708ba3"
+    "bark brown",
+    "#665040"
    ],
    [
-    "faded coral",
-    "#c07f6c"
+    "faded clover",
+    "#9a7f93"
    ]
   ],
-  "kit": "a long-stemmed white dandelion puff, its glowing seeds ridden by tiny adult fairies on swirling gusts of wind",
-  "variant": "dandelion wind fairies",
+  "kit": "a round shield of glowing golden honeycomb, with three tiny fairies riding plump bees around it",
+  "variant": "honeycomb shield and bee-riding fairies",
   "disposition": "Serene",
-  "before": "A wandering tinker who mended pots for farmers",
+  "before": "A wild honey gatherer who lived in the forest",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "very light",
-  "restraint": "He wears a single braided cord tied loosely round his left ankle.",
-  "jobPiece": "a long-stemmed dandelion puff",
+  "restraint": "He wears a single thin braided cord tied round his left ankle.",
+  "jobPiece": "a glowing honeycomb shield",
   "keepsake": "",
-  "work": "Priest: sends visitors' wishes up past the altar on drifting dandelion seeds"
+  "work": "Priest: pours honey into the offering bowls and wishes every visitor good health"
  }
 ]

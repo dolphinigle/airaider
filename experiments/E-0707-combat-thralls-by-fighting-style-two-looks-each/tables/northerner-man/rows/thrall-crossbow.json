@@ -4,48 +4,48 @@
   "group": "thrall-crossbow",
   "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-crossbow-2",
-  "name": "Nordic country-squire thrall",
+  "name": "Nordic royal envoy thrall",
   "archetypeFamily": "gentleman",
-  "twist": "A courteous Nordic country squire who accepts captivity quietly and treats every opponent with respect.",
-  "personality": "courteous, calm, resigned, honourable",
-  "expression": "a quiet, polite half-smile with tired, thoughtful eyes",
-  "face": "a handsome, mature Nordic face with fair skin, fine lines at the eyes, high cheekbones, a long high-bridged nose and a firm shaven chin; long silver-blond hair tied low at the nape; a neatly trimmed silver-blond moustache, no beard; thoughtful blue eyes",
+  "twist": "Captivity has not changed the quiet good manners of this Nordic royal envoy, who expects no rescue.",
+  "personality": "courteous, calm, resigned, dignified",
+  "expression": "a faint, polite smile with tired, gentle eyes",
+  "face": "a Nordic face with fair skin, a long high-bridged nose, high cheekbones and fine lines at the brow; short silver-ash hair combed back from the forehead; a neat, pointed silver beard; gentle slate-blue eyes under level grey brows",
   "body": "mature",
-  "bodyText": "tall, well-kept older man's build with broad shoulders, a firm full chest and strong forearms, fair skin under thick silver-blond chest and body hair",
+  "bodyText": "tall, upright mature build with broad shoulders, a firm chest and a trim waist, fair skin with thick silver-ash hair over the chest and belly",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "hooded hunting mantle",
-  "clothes": "a long heather-brown wool hunting mantle falling to mid-calf, its deep hood down, with wide arm slits, fastened closed down the front with horn-cream toggles, one of them missing, the hem faded and mud-stained, over a faded-forest wool shirt, thick faded-forest wool trousers and worn brown hide boots",
+  "clothingSubtype": "long pleated gown, fur collar",
+  "clothes": "a full, ankle-length envoy's gown of faded juniper-blue wool, closed to the throat with tarnished pewter clasps and falling in deep pleats from the chest, wide hanging sleeves with frayed edges, a broad flat brown fur collar rubbed bare in patches, low brown hide shoes",
   "palette": [
    [
-    "heather brown",
-    "#7d6358"
+    "faded juniper blue",
+    "#4d6878"
    ],
    [
-    "faded forest",
-    "#57664a"
+    "worn fur brown",
+    "#72594a"
    ],
    [
-    "horn cream",
-    "#cbb994"
+    "tarnished pewter",
+    "#96958f"
    ]
   ],
-  "kit": "a walnut hunting crossbow with a small iron crank winder and a belt case of short bolts",
-  "variant": "crank-wound hunting crossbow",
+  "kit": "a folding travelling crossbow with a slim steel bow and a flat hide case of short bolts",
+  "variant": "folding travelling crossbow",
   "heritage": "nordic",
   "skin": "fair",
-  "dress": "western",
+  "dress": "northern",
   "bodyHair": "standard",
   "disposition": "Resigned",
-  "before": "A country squire who hunted his own land",
+  "before": "A royal envoy who carried treaties between northern courts",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A broad flat iron collar round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "hunting crossbow with a crank winder",
+  "restraint": "A plain rough iron cuff on each ankle, the two cuffs separate with no chain between them.",
+  "jobPiece": "folding travelling crossbow",
   "keepsake": "",
-  "work": "Marksman: splits thin wooden wands with single, carefully aimed crossbow bolts"
+  "work": "Marksman: bows to his opponent, then splits a hanging apple with one bolt"
  }
 ]

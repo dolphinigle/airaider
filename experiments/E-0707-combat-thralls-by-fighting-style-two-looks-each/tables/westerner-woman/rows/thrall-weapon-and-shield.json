@@ -4,46 +4,46 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Roman villa-guard thrall",
+  "name": "European army-laundress thrall",
   "archetypeFamily": "blind loyalist",
-  "twist": "A faithful Roman villa guard who trusts her master completely and stands wherever she needs her.",
-  "personality": "faithful, trusting, obedient, gentle",
-  "expression": "a soft, trusting smile with calm, attentive eyes",
-  "face": "a Roman face, smooth fair skin, a full oval adult face with soft cheeks, a straight high-bridged nose, a rounded chin, full calm lips, smooth dark brows, calm blue eyes, dark brown hair in a braided bun low at the nape",
+  "twist": "A trusting European army laundress who adored her general and now believes every word her master says.",
+  "personality": "trusting, devoted, obedient, warm",
+  "expression": "a soft, adoring smile with wide, believing eyes",
+  "face": "a European face, a grown woman with rosy fair skin, freckles across a gently rounded nose, high soft cheekbones, full pink lips, slim arched brows, bright grey-green eyes, thick auburn waves to the shoulders held back by a faded salmon cloth band",
   "body": "voluptuous",
-  "bodyText": "a tall, statuesque figure with a very full bust, a clear waist, wide hips, soft strong thighs and firm rounded arms, smooth fair skin",
+  "bodyText": "a voluptuous build with a very full bust, wide hips and soft strong thighs, sturdy washerwoman's forearms, rosy fair skin",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 168,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "sleeveless laced-plate vest over a tunic, western (Roman) dress",
-  "clothes": "a closed sleeveless vest of small dulled tinned-bronze plates laced in even rows with dull plum cord, a few plates dented, covering chest and belly down to the hip, over a faded olive wool tunic with short sleeves and a darned hem at the knee, a broad dull-plum cloth belt and worn strapped sandals; forearms and shins bare",
+  "clothingSubtype": "hooped corselet: broad blackened-steel hoops over a full laundress's work dress, western dress",
+  "clothes": "a closed corselet of broad blackened-steel hoops, scratched and dented, shaped to her full bust and waist and buckled shut down the front, over a full faded-salmon wool laundress's dress with a round neckline, sleeves rolled above the elbow, a patched skirt to the ankle, and scuffed black hide ankle boots",
   "palette": [
    [
-    "tinned bronze",
-    "#a39a80"
+    "blackened steel",
+    "#4b4d52"
    ],
    [
-    "faded olive",
-    "#757a4c"
+    "faded salmon",
+    "#d08f80"
    ],
    [
-    "dull plum",
-    "#6b4a5c"
+    "faded sky blue",
+    "#7f9fc0"
    ]
   ],
-  "kit": "a long straight cavalry sword and a large oval wooden shield painted in plum and olive bands",
-  "variant": "cavalry sword, oval shield",
-  "heritage": "roman",
+  "kit": "a one-handed flail with a spiked iron ball and a crescent-shaped shield of blackened steel",
+  "variant": "spiked flail, crescent shield",
+  "work": "Gladiator: catches heavy blows on her crescent shield whenever her master calls",
+  "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Devoted",
-  "before": "A villa guard who served one family for years",
+  "before": "An army laundress who followed a beloved general to war",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A broad flat iron collar sits round her bare neck, its front smooth and plain all the way round, with no chain.",
-  "jobPiece": "cavalry sword and oval shield",
-  "keepsake": "a small bronze gate token on a cord at her belt",
-  "work": "Gladiator: shields a weaker partner through paired bouts until the final bell"
+  "restraint": "A broad, rough dark iron cuff on each bare wrist, the two not joined and with no chain.",
+  "jobPiece": "spiked flail and crescent shield",
+  "keepsake": "a faded sky-blue silk neck scarf from her general"
  }
 ]
