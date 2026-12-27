@@ -6313,3 +6313,9 @@ Next: the remaining concept art (concept-art.md section 7).
 3177. **The Great Hall: big windows, a large table, lots of chairs (2026-12-28, the designer, on E-0691 round 48).** "the great hall concept is bad. it should have big windows at end and lots of chairs and a large table." Drawn again above and below ground (round 49).
 
 3179. **No windows below ground; the Great Hall above is good (2026-12-28, the designer, on E-0691 round 49).** "windows underground make no sense.", then "the upperground is good, just have to move the statue to the left". The one below drawn again without windows; the decoration moved left in the deep halls with a table down the middle.
+
+3183. **The Plains are drawn again: the flowers were as tall as the first floor; the Taiga stays (2026-12-28, the designer).** "all your plains bad because the flowers are as tall as the first floor again" and "the taiga one is fine i think". No draft with plants over half a person is shown again (E-0700 `flowersize.py`).
+
+3184. **A new kind of country is added: the Wasteland (2026-12-28, the designer).** "also we are adding a new biome: wasteland. pls als propose its concepta rt". Three ideas proposed (E-0700 round 35): an old battlefield, a dried-up sea, a land burnt by a spell. What it does in play, its events and its place on the map are not decided here.
+
+3185. **The Mountains' ground and underground must join without a line (2026-12-28, the designer).** "for mountains, the connection from ground floor to the basement is broken? i see a line." Mended in all four seasons (E-0700 round 35).

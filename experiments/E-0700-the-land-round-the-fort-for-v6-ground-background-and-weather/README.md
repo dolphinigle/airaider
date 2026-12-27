@@ -299,6 +299,13 @@ The designer: "codex gets my accepted mountains picture". `whole-mountains1`, `w
 - **The Plains again:** `whole-plains1` and `2` ran on level (not shown); `3`, `5` (words: "as one sees it from the top of a hill as high as a house") and `4` (the Mountains attached as a second picture for the layout) are A, B, C on the page. Haiku disagrees with itself on how far they drop; the designer's eye decides.
 - **Waiting on the designer:** the Mountains' seasons and both undergrounds; the Plains' pick.
 
+### Round 35: the Mountains' line mended, the Plains with real-sized flowers, a new country proposed (points 3183 to 3185)
+
+- **The line:** the designer saw it, the checks had not. The painter drew a thin dark line where the finished strip ended (row excess 33; the slabs did not carry on). The three Taiga seasons made with an EMPTY BAND between strip and deep rock had none. So the Mountains got the same (`deep.py asks`, `paid-mountains-deepjoin`, $0.07): 2.0 to 2.7 in all four seasons. `linecheck.py` (new): over 5 is a line. A Taiga join was paid too ($0.07) before the designer said "the taiga one is fine i think"; not used, the Taiga is unchanged.
+- **The Plains:** "all your plains bad because the flowers are as tall as the first floor again". `ruler.py` had said so and they were shown all the same. `flowersize.py` (new) measures flower heads and plants: heads 11 to 12 units before, 3.6 to 4.8 now; plants 0.6 to 2.1 persons before, 0.4 at most in the three shown. A = `whole-plains7` (new words: "a grazed pasture, ankle-high ... only tiny specks of colour"), B and C = `8`, `9`, the earlier A and B with only the meadow painted again.
+- **The Wasteland, proposed:** three ideas as whole drafts (Codex, free, the full-size Mountains attached for style and layout): A an old battlefield (`whole-wasteA2`), B a dried-up sea (`whole-wasteB2`), C a land burnt by a spell (`whole-wasteC1`). A and B had grass up to 1.5 persons and were mended the same way.
+- **Waiting on the designer:** the Plains' pick, the Wasteland's idea.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
