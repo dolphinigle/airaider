@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Elf ship-guard thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, unhurried elf ship guard who fights with cutlass and buckler and gently teases every opponent.",
+  "personality": "warm, unhurried, teasing, confident",
+  "expression": "a soft, knowing smile under relaxed eyelids",
+  "face": "a mature, lovely adult elf face with sun-bronzed skin, pointed ears, high rounded cheekbones, a straight nose with a soft tip and full coral-brown lips; deep teal hair in one thick, loose side braid to the waist, with wavy strands at the temples; warm amber eyes with heavy lashes under softly arched dark teal brows",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, wide hips and soft strong thighs, firm rounded arms, smooth sun-bronzed skin on the shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed wrap dress of thick weathered sailcloth, sleeveless with ragged armholes, its deep crossed neckline showing cleavage and edged with a faded sea-teal band, one large sea-teal patch at the hip and broad dull-coral mending stitches along the seams, held at the waist by a thick rope belt, the uneven skirt falling well below the knee and slit up one side to mid-thigh; bare arms and flat, worn rope sandals",
+  "palette": [
+   [
+    "weathered sailcloth",
+    "#c9bd9f"
+   ],
+   [
+    "faded sea-teal",
+    "#4f7f80"
+   ],
+   [
+    "dull coral",
+    "#b8695a"
+   ]
+  ],
+  "kit": "a broad, slightly curved ship's cutlass with a plain dark iron cup guard, and a small domed steel buckler with a dented rim",
+  "variant": "cutlass and buckler",
+  "disposition": "Unruffled",
+  "before": "A deck guard on an elven merchant ship",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff locked on her left wrist and another on her right wrist, a short broken chain hanging from each cuff, and a broad riveted iron collar around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a ship's cutlass and buckler",
+  "keepsake": "a small coral bead earring",
+  "work": "Gladiator: wins slow, playful cutlass duels in the Colosseum and helps beaten opponents up"
+ }
+]

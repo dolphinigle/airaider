@@ -87,14 +87,14 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(goodValue('charms')).toBeGreaterThan(0);
     expect(GOODS['spirit essence']).toMatchObject({ tier: 4, sources: [{ building: 'Shrine', recipes: [['holy water', 'incense', 'mana']] }] });
   });
-  it('the Shrine opens at tier 1 with honey; charms a tier-2 yield, spirit essence a tier-4 one; its toggles Vestments (basic clothes), Incense (sweet resin), Holy Unguents (D-1103 point 1125: no toggle draws its own good)', () => {
+  it('the Shrine opens at tier 1 with honey; charms a tier-2 yield, spirit essence a tier-4 one; its toggles Vestments (basic clothes), Altar Fire (sweet resin; was Incense, D-1103 point 3143), Holy Unguents (D-1103 point 1125: no toggle draws its own good)', () => {
     const shrine = BUILDINGS.Shrine!;
     // D-1136: the Shrine opens at T1 (D-1103 point 548), its goods and toggles the page's; D-1103 point 1356: honey its base good, charms a T2 yield, the T2 toggle Vestments (D-1103 point 1620)
     expect(buildTier('Shrine')).toBe(1);
     expect(shrine.base.goods).toEqual(['honey']);
     expect(shrine.upgrades.filter(u => u.kind === 'yield').map(u => [u.name, u.tier])).toEqual([['charms', 2], ['candles', 2], ['incense', 3], ['holy water', 3], ['spirit essence', 4]]);
-    expect(toggles('Shrine')).toEqual([['Vestments', 2, ['basic clothes']], ['Incense', 3, ['sweet resin']], ['Holy Unguents', 4, ['lotions']]]);
-    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Vestments', 2], ['Incense', 3], ['Holy Unguents', 4]]);
+    expect(toggles('Shrine')).toEqual([['Vestments', 2, ['basic clothes']], ['Altar Fire', 3, ['sweet resin']], ['Holy Unguents', 4, ['lotions']]]);
+    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Vestments', 2], ['Altar Fire', 3], ['Holy Unguents', 4]]);
   });
   it.skip('the Museum\'s tier-3 toggle is Talismans (charms); the Pasture\'s Salt Lick is tier 3', () => {
     expect(toggles('Museum')).toEqual([['Draping', 2, ['linen']], ['Talismans', 3, ['charms']], ['Vitrines', 4, ['glassware']]]);

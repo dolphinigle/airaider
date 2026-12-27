@@ -190,15 +190,31 @@ Three calls, each with B attached and nothing else, 131 to 143 words (`prompts/s
 - Checked in the scene: both ends, zoomed in, both forts, rain, fog, night. No gap, pink rim or doubled shore.
 - **Against B:** the front looks the same; sky and lake are the game's own, so the painted clouds and their mirror image are missing.
 
-**The recipe for every country:** accepted fort picture > the whole land from scratch, that picture attached > the designer picks > three calls, the picked picture attached > `splitcheck.py`, `cutsplit.py`.
+**The recipe for every country (corrected by point 3141):** white template of lines > the whole land from scratch, only the template attached > the designer picks > three calls, the picked picture attached > `splitcheck.py`, `cutsplit.py`.
 
-### Round 22: the first paid pictures, full size (point 3137). Waiting for the designer's pick
+### Round 22: the first paid pictures, full size (point 3137). The one from the full-size picture is better (point 3139)
 
 `paid.py` (gpt-image-2.6-sunburst, high, edits, 3840 x 1600), three pictures: B painted again at full size, and the front twice with the same words, once with Codex's B attached and once with the full-size B. About a minute each.
 - **Cost: about $0.07 each, $0.21 in all, half the estimate** (1,955 output and 1,500 picture input tokens; `paid-cost.json`; the picture input is reckoned at $8 a million, not looked up).
 - **Places kept:** within 2 px of 1,942 against B; the front from the full-size B up to 4 px of 1,942 lower down (0.6% taller). Path 36 to 38 wide.
 - **Finest detail at 3,840 wide** (`sharp.py`), front from Codex's B / from the full-size B: leaves 15.8 / 19.8, meadow 13.8 / 18.5, path 11.3 / 15.6, earth 5.5 / 9.8. The small draft blown up: 6.2, 4.9, 3.9, 2.8. More is not always prettier (round 18): the designer picks.
 - `cutsplit.py` with FULL=1. Page: tab "Front, full size" (100% or fit), and a switch "Front" in the moving scene.
+
+### Round 23: the whole Taiga at full size from a white template only (point 3141). Not picked: the one from Codex's is far better (point 3144)
+
+**The rule from here on: no finished picture is attached to a whole picture.** Rounds 20 and 22 broke it (the accepted fort picture; Codex's B). `template.py` draws the white template: ridge grey, far shore green, near shore blue, the path's two edges red, the ground's edge brown; the prompt (216 words) says what each marks and that none is painted.
+- **Two free checks on Codex first.** Without "just wide enough for one person, about one fiftieth of the picture's width" the path came out 85 to 145 wide between lines 46 apart; with it 43 and 49. The lines alone do not hold a width; line and words together do.
+- **Paid, once** (`paid-taiga-template`, 3840 x 1600, $0.07): path 38 to 50 wide at the front; far shore and ground's edge on their lines; the near shore lower than its line by a few percent (a cheap look's guess). No line painted.
+- **Finest detail** against the full-size picture made from B: leaves 11.6 / 16.9, meadow 13.2 / 16.6, mountains 6.0 / 14.6, far forest 4.8 / 13.3. Calmer, the far land most of all.
+- `wholecheck.py` checks a whole picture against its template. Page: tab "The Taiga, full size": new, new with the fort, the last one.
+- Paid so far in this experiment: four pictures, about $0.29.
+
+### Round 24: the picked Taiga in three moving layers, full size (point 3144). Waiting for the designer
+
+The picture is `paid-taiga-whole` (Codex's B at full size). The front was there (`paid-taiga-front-fromopenai`, picked in point 3139); the middle and the back were drawn now, one paid call each, with that picture attached and the words of round 21.
+- **Places:** no shift sideways, 3 px of 1,942 at most up or down.
+- **The back stopped too early:** hills to 213 units, forest tops down to 232, so sky showed through the forest's notches in 647 of 3,840 columns, up to 19 units. The cheap look missed it or called it "a distant lake"; `gapcheck.py` found it. `cutsplit.py` now runs the hills on to 490 behind the forest: no gap at any camera place. Run `gapcheck.py` on every country.
+- Scene: 60 frames a second, no file missing. Paid so far in this experiment: 6 pictures, about $0.43.
 
 ## Next, in an experiment of its own
 

@@ -37,7 +37,7 @@ def ours(e, L, t):  # which capital names in a story are our building
         if 'our' in [w.lower().strip(',.') for w in before] or e.get('row', '').startswith(('Winter', 'Spring', 'The first autumn', 'The season')): out.add(m[1])
     return out
 def switch(v5, s):
-    s = OTHER.get(s, s); return next((n for o, n in B[v5]['switches'].items() if o.lower() == s.lower()), None)
+    s = 'Altar Fire' if (v5, s.lower()) == ('Shrine', 'incense') else OTHER.get(s, s); return next((n for o, n in B[v5]['switches'].items() if o.lower() == s.lower()), None)
 def event(e, left):
     L = linked(e); e = dict(e)
     if e.get('row') != 'A building grows a step':

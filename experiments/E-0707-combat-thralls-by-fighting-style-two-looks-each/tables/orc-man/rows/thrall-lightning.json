@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Orc lighthouse-keeper thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly orc lighthouse keeper who fights with steady lightning and looks after the other thralls.",
+  "personality": "warm, steady, protective, patient",
+  "expression": "a calm, fatherly half-smile with kind, tired eyes",
+  "face": "a handsome, dignified older orc face with weathered sea-green skin, a long straight nose, high cheekbones, fine wind lines at the eyes and a firm square jaw; medium ivory tusks rising neatly from the beard; silver-grey hair, wavy and swept back to the nape; a full, neatly trimmed silver beard; straight silver brows; pointed ears; warm amber eyes",
+  "body": "mature",
+  "bodyText": "tall, solid older man's build with broad square shoulders, a firm full chest, strong forearms and a trim waist, weathered sea-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long oilcloth storm coat with a shoulder cape",
+  "clothes": "a long weathered sea-teal oilcloth storm coat falling well below the knee with a short attached shoulder cape, cracked at the folds and patched at one elbow, two rows of dull lamp-brass buttons, worn over a salt-white linen shirt with a frayed open collar that shows his throat, straight dark slate wool trousers with mended knees, salt-stained dark hide sea boots",
+  "palette": [
+   [
+    "weathered sea-teal",
+    "#4f7f7c"
+   ],
+   [
+    "salt-white",
+    "#d9d5c7"
+   ],
+   [
+    "dull lamp-brass",
+    "#a08444"
+   ]
+  ],
+  "kit": "a thick round lighthouse lens of ridged clear glass in a hand-held brass frame with a side handle, steady pale-gold lightning streaming from its centre",
+  "variant": "brass-framed lighthouse lens",
+  "disposition": "Enduring",
+  "before": "A lighthouse keeper on a stormy northern cape",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged dark iron collar sits round his neck inside the open shirt collar, its front smooth and plain all the way round.",
+  "jobPiece": "brass-framed lighthouse lens",
+  "keepsake": "a small brass lighthouse key on a cord round his neck",
+  "work": "Mage: focuses gentle lightning through his lens to charge rows of storm crystals"
+ }
+]
