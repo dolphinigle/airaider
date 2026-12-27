@@ -24,12 +24,18 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 
 ## What to ask OpenAI for
 
+**START HERE: the exact steps, the checks with their numbers, the price and every mistake already made are in [E-0700's HOWTO.md](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) (pt 3167). Every country starts with a demo on Codex. Where the older text below differs, the how-to is right.** Done: the Taiga in four seasons (pts 3161, 3162, 3165). Next: the Mountains.
+
 **Three strips a country, each in four seasons: far, middle, and the near land with the ground under it as one picture** (pt 3117: both stand still with the fort, so nothing needs them apart). Far and middle are 3:1, the near one 2.4:1 (E-0700 round 14), on flat magenta, with no sky, cloud, mist or falling snow, in even midday light.
 
 0. **First the country's final concept picture, on Codex, until the designer accepts it** (pt 3080): the whole view with the fort in it, in summer on a clear day (E-0700 `views.txt`, `final.py`). Its far, middle, near and ground lines become the three strips, with that picture attached, so one paid call a strip is enough.
    - **Only what stands still** (pt 3086): no ship, bird, animal, person, smoke, steam or sunbeam; Godot adds what moves later.
    - **No lone building** (pt 3086): no single house, tower, windmill, monastery or tent camp. A big city is fine. *Kept (C): villages, and old ruins such as the jungle's pyramid.*
-   - **Nothing is paid for until the low-resolution strips are accepted in the moving scene** (pts 3109, 3111). **The Taiga itself is the exception (pt 3144): of the two full-size pictures the designer picked the one painted from Codex's version B, as far better than the one from the white template. Ask before the next country which way it goes.** **THE RULE FOR EVERY PANORAMA (pt 3141): the whole country with its road is painted from scratch, without the fort, from words and a white template that has only a few lines on it (the ground's edge, the path, the lake's shores). Never attach a finished picture to it: not the accepted fort picture, not a Codex draft, not our layers. The same on Codex and on the paid API.** Only the split comes with a picture: three calls, each with that whole picture attached and a short prompt, take out the front, the middle and the back (tried on the Taiga: every layer within 1 px of its place, E-0700 round 21) (pt 3131, replacing the block plans of pt 3116; E-0700 round 19). *(C): the first paid strip is measured before the others are paid for.*
+   - **Nothing is paid for until the low-resolution strips are accepted in the moving scene** (pts 3109, 3111). **SCALE (pts 3147, 3156):** measure plants against the fort before a picture is shown or paid for: a floor is 84 units (picture = 2,332 wide), a person 55, a flower or fern at most half a person; name low plants, a plant's name sets its height. A full-size picture is mended free in pieces of Codex's own size (E-0700 round 28).
+
+**AT THE GATE THE GAME PULLS THE LAND BACK (pt 3154; "looks good methinks", pt 3156).** The land stays three layers with one front piece. On a screen close to the Gate (the end of a quest, for example) a plain zoom would show only grass through the opening; there each layer gets a smaller size of its own, so that the opening shows meadow and path, water, forest, whole mountains and sky. Sizes tried on the Taiga: E-0700 round 27. (A flat ledge with a valley as a fourth layer was built and turned down, "its ugly", pts 3148, 3151.)
+
+**The Taiga itself is the exception (pt 3144): of the two full-size pictures the designer picked the one painted from Codex's version B, as far better than the one from the white template. The Mountains' free Codex draft goes the same way: the accepted fort picture is attached (pt 3169).** **THE RULE FOR EVERY PANORAMA (pt 3141): the whole country with its road is painted from scratch, without the fort, from words and a white template that has only a few lines on it (the ground's edge, the path, the lake's shores). Never attach a finished picture to it: not the accepted fort picture, not a Codex draft, not our layers. The same on Codex and on the paid API.** Only the split comes with a picture: three calls, each with that whole picture attached and a short prompt, take out the front, the middle and the back (tried on the Taiga: every layer within 1 px of its place, E-0700 round 21) (pt 3131, replacing the block plans of pt 3116; E-0700 round 19). *(C): the first paid strip is measured before the others are paid for.*
    - **A far layer is judged as a background, at the size it is seen** (pt 3126): calm, big shapes and soft contrast, darker or paler as a whole, never prettiest close by. **Its prompt is short:** what it is, that it is a far background layer, one line of style; the plan gives only the outline (E-0700 round 18, `short.py`). Near trees left in a far plan come back as giants.
 1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes, **at quality high, not max, and only once the designer says go** (pt 3119). About $0.07 a picture (measured).
 2. **A slice of the real fort with its people stands at the left of the near, middle and ground plans; it is cut off afterwards** (pt 3076). Without it, ferns came out taller than people.
@@ -56,7 +62,7 @@ The Gate is open magenta right after its floor (pt 3103). **The road is painted 
 
 ## Water (C)
 
-**The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. Winter's own painting may have ice in its place.
+**The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. In winter the same shader makes ice: a pale cover, a still faint mirror, blown snow, no ripples (E-0700 round 30, accepted, pt 3162).
 
 **The near shore belongs to the near land** (pt 3120): everything on this side of the water moves with the fort. The middle layer has only the far shore and what stands behind it; its lake is open down to the bottom.
 
@@ -72,6 +78,8 @@ Godot glides from the old values to the new over a few seconds, so nothing ever 
 
 **The light:** one colour lies over land, ground and the fort's outside. Rooms keep their own light and nothing falls in them. At night the lit rooms and windows glow.
 
+**Fog comes in layers (pt 3163):** "every parallax becomes fainter and fainter". Each layer is painted over with more of the fog's colour the further back it lies; in the demo (C): fort none, front 0.2, middle 0.6, back 0.86, and none down in the cut earth. **The clouds sit high in the sky (pt 3164)**, in the demo with their foot 80 to 210 units from the top of 941 (C).
+
 **The weather is dealt once a week** from the country's list for that season, clear about half the time (C). It is looks and sound only; no rule of the game reads it (C). Winter's stop on food belongs to the calendar ([base.md](base.md)).
 
 | Weather | Sky and clouds | Mist | In the air | On the fort |
@@ -80,7 +88,7 @@ Godot glides from the old values to the new over a few seconds, so nothing ever 
 | Rain | grey, full | some | rain | splashes on roofs and ground, drips from the eaves |
 | Downpour | dark grey, full | much | heavy rain | the same, stronger; puddles |
 | Thunderstorm | near black, fast | some | slanting rain | as rain; lightning lights the roofs |
-| Fog | pale, few | thick, over the near land too | nothing | lamps glow |
+| Fog | pale, few | in layers: each parallax layer further back is fainter (pt 3163) | nothing | lamps glow |
 | Snow | light grey, full | some | slow flakes | small puffs where flakes land |
 | Blizzard | white-grey, fast | thick | flakes flying sideways | snow blown off the roofs |
 | Sandstorm | brown-yellow, no clouds | thick, brown | sand flying sideways | flags stretched |

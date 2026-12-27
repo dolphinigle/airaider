@@ -1,9 +1,75 @@
 [
  {
-  "id": "woods-1",
+  "id": "all",
+  "name": "The whole map",
+  "img": "raw/pics/joined.png",
+  "say": "The nine new paintings as one map. Press anywhere to go close."
+ },
+ {
+  "id": "blank",
+  "name": "Blank map",
+  "img": "raw/pics/blank-map-1.png",
+  "say": "The empty world: only coast, rivers, mountains and the ground of every region. Each kingdom will be painted anew on its part of this."
+ },
+ {
+  "id": "tribes",
+  "name": "Wolfkin Tribes",
+  "img": "raw/pics/tribes-3.png",
+  "say": "Painted anew. The old asylum with its tentacles now stands inside the dark city."
+ },
+ {
+  "id": "jarldom",
+  "name": "Northern Jarldom",
+  "img": "raw/pics/jarldom-3.png",
+  "say": "Painted anew. The streets of tombs are the dead city's upper quarter, inside its wall."
+ },
+ {
+  "id": "woods",
   "name": "Elven Woods",
-  "img": "raw/pics/woods-1.png",
-  "say": "The first region painted on its own, in the sprite style: the Elven Woods with all 24 landmarks and the tree city. The ground at the edges belongs to the neighbours."
+  "img": "raw/pics/woods-6.png",
+  "say": "Painted anew. The tree city has no wall: its houses stand among the giant trees and thin out into the forest."
+ },
+ {
+  "id": "kingdom",
+  "name": "Western Kingdom",
+  "img": "raw/pics/kingdom-9.png",
+  "say": "Painted anew on the blank map. The royal city and the besieged city are one great city down to the river, with nine sights inside its wall; its lower right part burns."
+ },
+ {
+  "id": "throne",
+  "name": "Dragon Throne",
+  "img": "raw/pics/throne-3.png",
+  "say": "Painted anew. The gilded city and the city of hell are whole cities round all their sights; the black iron keep stands inside the city of hell."
+ },
+ {
+  "id": "empire",
+  "name": "Eastern Empire",
+  "img": "raw/pics/empire-3.png",
+  "say": "Painted anew. One great city: the palace and the pink blossom above, the canals and the port below at the coast, the ruined pagodas between them."
+ },
+ {
+  "id": "horde",
+  "name": "Orc Horde",
+  "img": "raw/pics/horde-3.png",
+  "say": "Painted anew. The slime town is a whole town round its castle."
+ },
+ {
+  "id": "isles",
+  "name": "Southern Isles",
+  "img": "raw/pics/isles-4.png",
+  "say": "Painted anew. The masters' city is a grim slavers' capital round its slave market; the boat town is moored to the island city as its floating half."
+ },
+ {
+  "id": "bazaar",
+  "name": "Catfolk Bazaar",
+  "img": "raw/pics/bazaar-4.png",
+  "say": "Painted anew. The bazaar city holds all its markets, the gambling house and the temple of contracts."
+ },
+ {
+  "id": "guide",
+  "name": "Whole map, the guide",
+  "img": "raw/pics/map-sprite-5.png",
+  "say": "The small painting of the whole world that the nine kingdoms were painted from."
  },
  {
   "id": "map-3",

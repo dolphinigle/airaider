@@ -1,14 +1,10 @@
 {
- "about": "The shapeshifter mercs again (D-1103 point 3140). Ids: table-number of E-0564 melee-natural-or-beast-N. 'partial': Claude's pick of twelve; everybody else is 'entire body'. 'beast' of each: real animal or beast-person, varied (point 3145). 'beast-person': Claude's pick of eleven; the other 25 entire-body ones become a real animal (the women nearly all: no furry women).",
+ "about": "The shapeshifter mercs again (D-1103 point 3140). Ids: table-number of E-0564 melee-natural-or-beast-N. 'partial': Claude's pick of twelve; everybody else is 'entire body'. 'beast' of each: real animal or beast-person, varied (point 3145). Four types (the designer, 2026-12-27): partial; full body as real animal, feral anthro (midway: an animal's head, hide and bulk, hunched, runs on all fours and rears up, rags of the merc's clothes) or anthro ('beast-person': upright, in the merc's clothes). Who is which is Claude's pick; whoever is in no list becomes a real animal.",
  "partial": [
-  "northerner-man-2",
   "easterner-woman-1",
   "southerner-woman-2",
-  "orc-man-2",
-  "westerner-man-3",
   "easterner-man-1",
   "westerner-woman-3",
-  "elf-man-3",
   "elf-man-4",
   "easterner-man-3",
   "northerner-woman-4",
@@ -47,19 +43,247 @@
     "windup": "Halfway into a great white stag, he rears back to the left, antlers unfurling from his brow, white fur spreading up his arms, his hands hardening into hooves, coldly furious.",
     "attack": "Now wholly a real white stag on four legs, he charges to the right, silver antlers lowered to strike."
    }
+  },
+  "westerner-man-2": {
+   "splash": [
+    "He is in the middle of turning into a great dark dragon.",
+    "Rearing back and roaring at the sky, arms flung wide, huge black wings tearing out of his back, his cuirass bursting off his swelling chest, olive-black scales racing over his skin, horns driving up through his slick hair, his jaw stretching into a dragon's, gold coins flying."
+   ]
+  },
+  "easterner-man-2": {
+   "splash": [
+    "He has fully become a feral white tiger-beast.",
+    "Huge, hunched and terrifying, a real tiger's head with a roaring, fang-filled mouth, thick black-striped white fur all over, long claws dug into the snow, crouched on all fours over a sheep he guards, the torn scarf and the rags of his loincloth still on him, his eyes burning."
+   ]
+  },
+  "southerner-man-2": {
+   "splash": [
+    "He stands calmly in front of his herd with his staff, and nobody gets past.",
+    "Behind him stands his other self, a real, huge water buffalo with his green rope belt round its neck, just as calm and twice as hard to move."
+   ]
+  },
+  "northerner-man-4": {
+   "splash": [
+    "He is in the middle of turning into a huge, savage boar.",
+    "Doubled forward and bellowing at the viewer, jacket and belt bursting off his swelling back, a bristling black mane tearing through, his face stretching into a snout with great curved tusks, hooves splitting his boots, smashed barrels flying around him."
+   ]
+  },
+  "westerner-man-1": {
+   "splash": [
+    "He throws his arms wide on the moor and dares everybody to come at him, laughing.",
+    "Behind him a huge, muscular bull-man with great curved horns throws his arms wide the same way, snorting with joy."
+   ]
+  },
+  "westerner-man-3": {
+   "splash": [
+    "He has fully become a feral sabre-tooth beast.",
+    "Huge, hunched and terrifying, a real sabre-tooth cat's head with two giant fangs, shaggy tawny fur all over, crouched on top of his wrecked workbench with his claws through the wood, roaring at the viewer, the shreds of his grey coat hanging from his shoulders, broken vials glowing."
+   ]
+  },
+  "westerner-man-4": {
+   "splash": [
+    "He is caught in the middle of his change, hunched forward and roaring at the viewer, arms flung wide, clawed fingers spread, every muscle swelling, his clothes ripping apart and scraps flying.",
+    "His face is stretching into a wolverine's fanged muzzle, wolverine's ears, thick dark fur bursting out over his shoulders, back and arms, long hooked claws, his eyes burning."
+   ]
+  },
+  "southerner-man-4": {
+   "splash": [
+    "He is in the middle of turning into a monstrous shark.",
+    "Bursting out of the wave with his arms flung wide, roaring with laughter at the viewer, a huge fin tearing up from his back, grey hide racing over his swelling chest and arms, his jaw stretching wide with rows of teeth, his breeches ripping at the thighs, a shark's tail lashing."
+   ]
+  },
+  "elf-man-3": {
+   "splash": [
+    "He is in the middle of turning into a giant, dreadful stag.",
+    "On his knees, back arched, head thrown back in a deep bellow, huge white antlers branching out of his brow, his robe ripping open over his swelling chest, dark fur bursting through, his face stretching, one hand hardening into a hoof, his eyes glowing white."
+   ]
+  },
+  "orc-man-1": {
+   "splash": [
+    "He has fully become a feral black wolf-beast.",
+    "Huge, hunched and terrifying, a real wolf's head with bared, dripping fangs, black fur all over, leaping over the broken barricade with his long claws spread, the rags of his army shirt and trousers streaming from him, his eyes burning."
+   ]
+  },
+  "southerner-woman-3": {
+   "splash": [
+    "She is in the middle of turning into a sea beast.",
+    "Leaping out of a crashing wave, arms flung wide, roaring at the viewer, sharp fins tearing open along her arms and back, blue-green scales racing over her skin, her hip wrap ripping to shreds, shark's teeth bared, a long finned tail whipping, her eyes burning."
+   ]
+  },
+  "easterner-woman-3": {
+   "splash": [
+    "She is in the middle of turning into a tiger and fighting it.",
+    "Doubled over, gripping her own wrist, roaring at the viewer through bared fangs, her coat sleeves bursting, orange striped fur racing up her swelling arms, her hands great striped paws, tiger ears, both eyes burning gold."
+   ]
+  },
+  "orc-woman-2": {
+   "splash": [
+    "She is in the middle of turning into a hyena.",
+    "Back arched, head tipped, screaming with laughter at the viewer, a spotted mane bursting down her back through her ripping dress, spotted fur racing over her arms, long hooked claws, big round ears, a mouth full of fangs, her eyes glowing."
+   ]
+  },
+  "orc-woman-3": {
+   "splash": [
+    "She is in the middle of turning into a badger.",
+    "Standing over a heap of beaten brawlers with her arms flung down and claws spread, snarling at the viewer, black and silver fur racing over her swelling arms and shoulders, her gloves bursting, huge badger claws still painted pink, silver stripes running through her hair, fangs bared."
+   ]
+  },
+  "orc-woman-4": {
+   "splash": [
+    "She is in the middle of turning into a giant bear.",
+    "Arms flung wide, head thrown back, roaring with joy, her breastplate straps snapping, her gauntlets bursting off huge, shaggy brown bear's arms, her hair flaring into a mane like flame, bear's ears, great claws, fangs bared."
+   ]
+  },
+  "northerner-man-2": {
+   "splash": [
+    "He glowers and blushes while he waits for you to pet his head.",
+    "Behind him his werewolf self, broad, shaggy and handsome in the same open coat, leans in for the petting without any shame."
+   ]
+  },
+  "southerner-man-1": {
+   "splash": [
+    "He lies back in his ferry and doesn't expect much of you.",
+    "Behind him lounges a huge, muscular crocodile-man with the same blue cloth over his shoulder, and he expects even less."
+   ]
+  },
+  "southerner-man-3": {
+   "splash": [
+    "He wipes his knife clean and doesn't look up.",
+    "Over his shoulder stands a lean black jackal-man in the same coat, and he is looking straight at you."
+   ]
+  },
+  "elf-man-1": {
+   "splash": [
+    "He flexes in the midday sun and laughs, sure that nobody is stronger.",
+    "Back to back with him stands a huge, muscular lion-man with a fiery mane and the same gold bands, sure that it's him."
+   ]
+  },
+  "orc-man-2": {
+   "splash": [
+    "He springs over the festival drum, beaming, one hand ready to strike it.",
+    "Behind him leaps a sleek, muscular tiger-man in the same orange cords, to strike it on the same beat."
+   ]
+  },
+  "orc-man-4": {
+   "splash": [
+    "He strikes his favourite hero's pose, chest out and fists up, very pleased with himself.",
+    "Behind him a towering grizzly-man in the same blue breastplate copies it and looks even more heroic."
+   ]
+  },
+  "easterner-man-1": {
+   "splash": [
+    "He reclines in his candlelit salon, chin on his hand, and smiles as if he knows your secret.",
+    "Nine white fox tails fan out behind him, fox ears stand in his hair and his fingertips burn with pale fire."
+   ]
+  },
+  "easterner-man-3": {
+   "splash": [
+    "He perches on a boundary stone of his mountain pass and doesn't believe a word you say.",
+    "Great black wings are open on his back and his hands and feet are a raven's talons."
+   ]
+  },
+  "elf-man-4": {
+   "splash": [
+    "He lounges among heaped grapes and pats the spot beside him.",
+    "Thick ram horns curl from his hair, and from the hips down he has shaggy goat legs with hooves."
+   ]
+  },
+  "westerner-woman-3": {
+   "splash": [
+    "She kneels by a still pool in a ruined temple and already knows why you came.",
+    "Slender silver antlers rise from her hair, her ears are a doe's and her feet are dark hooves."
+   ]
+  },
+  "northerner-woman-4": {
+   "splash": [
+    "She glides down through her tower library without a sound, looking coolly at you.",
+    "Broad snow-white owl wings carry her, and her feet are black talons."
+   ]
+  },
+  "easterner-woman-1": {
+   "splash": [
+    "She stands on a moonlit walkway, wrapped in her own tail like a fur stole, and teases you with a smile.",
+    "The huge silver tail is hers, and so are the tall fox ears and the long dark claws that stroke it."
+   ]
+  },
+  "easterner-woman-2": {
+   "splash": [
+    "She rests in a ruined shrine and watches you with an unblinking half-smile.",
+    "From the waist down she is a giant black serpent, and she reclines on her own coils."
+   ]
+  },
+  "southerner-woman-2": {
+   "splash": [
+    "She draws her veil across her chin on a silk divan, and you've already said too much.",
+    "Panther ears stand in her hair, a long black tail curls round her and gold-tipped claws hold the veil."
+   ]
   }
  },
  "beast-person": [
   "southerner-man-1",
   "southerner-man-3",
-  "southerner-man-4",
-  "northerner-man-4",
-  "westerner-man-2",
-  "westerner-man-4",
   "elf-man-1",
-  "orc-man-1",
-  "orc-man-3",
   "orc-man-4",
-  "southerner-woman-3"
- ]
+  "northerner-man-2",
+  "orc-man-2",
+  "westerner-man-1"
+ ],
+ "feral anthro": [
+  "northerner-man-4",
+  "westerner-man-4",
+  "orc-man-1",
+  "southerner-woman-3",
+  "easterner-woman-3",
+  "orc-woman-2",
+  "orc-woman-3",
+  "orc-woman-4",
+  "westerner-man-3",
+  "elf-man-3",
+  "southerner-man-4",
+  "easterner-man-2",
+  "northerner-man-5"
+ ],
+ "rows changed": {
+  "westerner-man-2": {
+   "name": "European dragon-blooded hireling",
+   "twist": "A smirking European hireling who becomes a great dark dragon for the agreed price.",
+   "transform": "a real dragon with broad wings, dark olive-black scales, a pale bone belly, two swept-back horns and slit grey-gold eyes"
+  },
+  "easterner-woman-4": {
+   "name": "Chinese golden-dragon heiress",
+   "twist": "A majestic Chinese heiress who becomes a golden dragon and expects the field to bow.",
+   "transform": "a real, long golden dragon without wings, with a pale cream belly, two swept-back bronze horns, a flowing crimson mane and bright golden eyes"
+  }
+ },
+ "splash": {
+  "westerner-man-2": "To redraw: posed mid-transformation.",
+  "easterner-man-2": "To redraw: posed mid-transformation.",
+  "southerner-man-2": "To redraw: a buffalo calf sits on his shoulders instead of the beast.",
+  "northerner-man-4": "To redraw: posed mid-transformation.",
+  "westerner-man-1": "To redraw: the merc in front, the anthro behind him.",
+  "westerner-man-3": "To redraw: posed mid-transformation.",
+  "westerner-man-4": "To redraw: posed mid-transformation.",
+  "southerner-man-4": "To redraw: posed mid-transformation.",
+  "elf-man-3": "To redraw: posed mid-transformation.",
+  "orc-man-1": "To redraw: posed mid-transformation.",
+  "southerner-woman-3": "To redraw: posed mid-transformation.",
+  "easterner-woman-3": "To redraw: posed mid-transformation.",
+  "orc-woman-2": "To redraw: posed mid-transformation.",
+  "orc-woman-3": "To redraw: posed mid-transformation.",
+  "orc-woman-4": "To redraw: posed mid-transformation.",
+  "northerner-man-2": "To redraw: the merc in front, the anthro behind him.",
+  "southerner-man-1": "To redraw: the merc in front, the anthro behind him.",
+  "southerner-man-3": "To redraw: the merc in front, the anthro behind him.",
+  "elf-man-1": "To redraw: the merc in front, the anthro behind him.",
+  "orc-man-2": "To redraw: the merc in front, the anthro behind him.",
+  "orc-man-4": "To redraw: the merc in front, the anthro behind him.",
+  "easterner-man-1": "To redraw: one figure, the changed parts plain to see.",
+  "easterner-man-3": "To redraw: one figure, the changed parts plain to see.",
+  "elf-man-4": "To redraw: one figure, the changed parts plain to see.",
+  "westerner-woman-3": "To redraw: one figure, the changed parts plain to see.",
+  "northerner-woman-4": "To redraw: one figure, the changed parts plain to see.",
+  "easterner-woman-1": "To redraw: one figure, the changed parts plain to see.",
+  "easterner-woman-2": "To redraw: one figure, the changed parts plain to see.",
+  "southerner-woman-2": "To redraw: one figure, the changed parts plain to see."
+ }
 }

@@ -1,0 +1,91 @@
+# A country's panorama, step by step (the Taiga's way, D-1103 point 3167)
+
+Read this whole page before a country is begun and again at every step that costs money. It is what was really run for the Taiga, the one accepted panorama (rounds 20 to 31 of README.md), with the mistakes it cost. The design rules are in `docs/design/land-and-sky.md`. Work in this folder. `<c>` is the country in small letters.
+
+**Units:** a picture is 2,332 units wide whatever its size. A floor of the fort is 84, a person 55, the Gate's opening about 80.
+**Free:** everything on Codex (`draw.sh`), about 1,944 x 809 (a Codex picture cannot be asked for a size). **Paid:** `paid.py`, 3840 x 1600, high, about $0.07 and one minute a picture.
+**The designer looks four times:** after steps 1, 3, 5 and 7. "Looks good" with changes means: make them, show again.
+
+## The steps
+
+| | Step | Made with | What is attached | Money |
+|---|---|---|---|---|
+| 1 | Summer, the whole land without the fort: two takes | Codex | the country's accepted fort picture | free |
+| 2 | Checks and mends of step 1 | code, Codex | the draft, for a mend | free |
+| 3 | Its three layers, in the moving scene | Codex | the picked draft | free |
+| 4 | Summer at full size: the whole, then its 3 layers | OpenAI | the draft; then the full-size whole | 4 pictures, $0.29 |
+| 5 | Checks; the full-size summer in the scene | code | | free |
+| 6 | Spring, autumn, winter: a whole each, then 3 layers each, in the scene | Codex | the full-size summer made small; then each season's own draft | free |
+| 7 | The three seasons at full size: 3 wholes, then 9 layers | OpenAI | each season's draft; then its full-size whole | 12 pictures, $0.86 |
+
+A country is about 16 pictures, **$1.15**; name the price and what is attached in one line before each paid step, and wait for the designer's go.
+
+### 1. The whole land on Codex
+1. Read the country's accepted picture's row in `views.txt` (what it shows) and `lands.txt` (its seasons).
+2. Write `prompts/whole-<c>1.txt` from `prompts/whole-taiga6.txt` (155 words). Keep its frame: 2.4 times as wide as high, straight from the side, the ground cut open along the bottom, clear summer day, the far land calm and soft, no buildings, nobody, no animals, no writing. Change only what the land is.
+3. The path, word for word: "a slim footpath of packed earth, just wide enough for one person, about one fiftieth of the picture's width, starts at the front edge [in the middle, where the Gate stands] and winds back until it is lost".
+4. Name only plants that are low in nature (heather, daisies, forget-me-nots). Fireweed, lupines, foxgloves and big ferns come out as high as a floor.
+5. `./draw.sh whole-<c>1 3840x1600 <attached picture>`, two takes in parallel.
+
+### 2. Checks before the designer sees it
+- `python3 scale.py raw/pics/whole-<c>1.png` and `python3 ruler.py whole-<c>1`: no flower or fern over half a person (27 units); bushes to a person or so.
+- `python3 pathwidth.py raw/pics/whole-<c>1.png`: 32 to 50 units at the front edge, in the middle (1,166). It only works beside green: not in autumn or winter, nor on bare rock, so there measure by eye with the fort stood in.
+- `python3 standin.py raw/pics/whole-<c>1.png <out.jpg>`: the fort stands in it; the path meets the Gate. `python3 gatewhole.py raw/pics/whole-<c>1.png <out.jpg>`: the same draft At the Gate.
+- By a cheap look: no water, trees or shapes that make it the twin of another country.
+- **A fault in one spot is mended, never the whole repainted:** attach the draft, ask for the one change, "everything else line for line". Only the changed spots are taken from the answer (`lowflowers.py` shows how, also for a full-size picture cut into 1920 x 800 pieces).
+- Show both takes on the page, each also with the fort. The designer picks.
+
+### 3. Three layers and the moving scene, still free
+1. Prompts from `prompts/sp-taiga-front1.txt`, `-mid1`, `-far2`: say what the layer is in this country, "keep this layer exactly as it is", where it runs on behind what hides it, the rest flat magenta. No plan, no list of things.
+2. `./draw.sh <layer id> 3840x1600 raw/pics/<picked>.png`, three in parallel.
+3. `python3 splitcheck.py <whole> <front> <mid> <far>`: shift 0 to 1 px (paid: up to 4), size 0.99 to 1.01. The far layer has few marks to find, so its numbers are looser.
+4. `TRENCH=1 NAMES="<X>front <X>mid <X>far" python3 cutsplit.py <whole> <front> <mid> <far> <page folder>` (`FULL=1` for paid pictures, `FROST=1` too for winter). It holds the colours, takes off the pink rim, fills holes in flowers, runs the hills on behind the forest, covers the trench under the path. **"Really empty" holes and a rim that is not near 0 are looked at.**
+5. `python3 fillfar.py <far.webp>` (holes inside the back layer), then `python3 gapcheck.py <far.webp> <mid.webp>`: 0 columns with a gap at every camera place. A cheap look misses these gaps.
+6. The scene (`taiga.js`): front 1 (it is locked to the fort), middle 0.3, back 0.12. The waterline numbers `WL`, `WT` and 505 are the Taiga's; a country without water has no `water()`.
+7. `page.py <page folder>`, then `TG=1 SEASON=<s> shots.mjs` through E-0674's `heavy.sh`: both ends of the camera, zoomed in, both forts, night, each weather, `VIEW=1` for the Gate. Missing files 0, about 60 frames a second (run a low number again: the machine is often busy).
+
+### 4 and 5. Summer at full size
+1. `prompts/paid-<c>-whole.txt` from `paid-taiga-whole.txt` ("paint the same picture again as the full-size final... add nothing"); `python3 paid.py paid-<c>-whole 3840x1600 raw/pics/<picked>.png`.
+2. Checks of step 2 again, on the full size. **The plants' height is measured BEFORE the layers are paid.** Mend it free first.
+3. Then the three layers, the full-size whole attached, never the draft (it gives a sharper layer: 18.5 against 13.8).
+4. Checks of step 3. `sharp.py` for the finest detail.
+
+### 6 and 7. The other seasons
+1. The finished summer, front layer laid in, made 1,942 wide, is attached to every season (`raw/earth/summer-small.png` was the Taiga's).
+2. Prompts from `season-spring1`, `season-autumn1`, `season-winter1`: "the very same place... only the season changes", then what each season does to this country's plants, water and mountains; "nothing on the ground is taller than in the summer picture".
+3. `splitcheck.py <summer> <season>`: 0 px shift. The seasons fade into each other, so a moved tree would show double.
+4. `splits.sh` for the layers. In spring and winter the front's prompt says that blossom, snow and frost on twigs belong to it.
+5. Winter: the fort is its snowy version (`WINTER=1 node gate.mjs`, made once, in the page folder), water is ice, snow falls in place of rain and thunder.
+6. `node turn.mjs <page folder> <out>`: every season's button and "A year passes".
+7. After the designer's yes, step 7 as steps 4 and 5.
+
+### Last
+The link to the designer first; then the README's round, the points word for word, `land-and-sky.md`, commit, push.
+
+## Mistakes already made, so they are not made again
+
+| What went wrong | What to do |
+|---|---|
+| A finished picture was attached to a paid call without a word (point 3141) | Say what is attached before every paid call |
+| Layers painted one by one from words, plans and blocks never fitted (rounds 11 to 18) | The whole first, then its layers from it |
+| Prompts of 300 words that listed every tree gave an ugly far land (point 3126) | About 150 words; far land "calm and soft"; judge it at the size seen |
+| Flowers as high as a floor, found after three paid pictures (point 3147) | Steps 2 and 4: measure before showing and before paying |
+| The path far too wide | "Just wide enough for one person, about one fiftieth"; never "road" or "cart track" |
+| Repainting the whole to mend one thing made the meadow bare or moved the land | Mend the spot, lay only the spot in |
+| The front moved more slowly than the fort (points 3107, 3117) | The front and its ground are one piece, locked to the fort |
+| Through the Gate only grass was seen | The game pulls each layer back there (point 3154); no ledge, no fourth layer ("its ugly") |
+| Sky showed between forest and mountains | `gapcheck.py` |
+| Fog as one flat veil (point 3163) | Fog by layer: the fort none, front 0.2, middle 0.6, back 0.86, none in the cut earth |
+| Clouds too low (point 3164) | A cloud stands by its foot, 80 to 210 units from the top |
+| Haiku asked which is prettier | It cannot tell; it only finds faults. The designer's eye decides |
+
+## What is attached in step 1 (settled for the Mountains)
+The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex gets my accepted mountains picture". The accepted Taiga was made so too (point 3144). This is for the free Codex draft. Paid calls keep to their own rows above, and say what is attached first.
+
+## The Mountains, next (point 3165)
+- The accepted picture is `raw/pics/t-mountainsf.png` (README round 7): the fort on a bare summit over a deep valley, no trees near, made so because the first ones read too much like the Taiga. Keep it: no lake, no birches, no forest shore.
+- `views.txt` has the words: a ring of jagged snow peaks at the fort's own height; a very deep green valley with a silver thread of river and tiny fields, sheer cliffs, a long thin waterfall; a bare rocky summit with crags, old snow and tiny flowers, then "the edge and empty air".
+- The layers, a first plan: front, the summit up to its edge, with the path; middle, the valley and its cliffs; back, the peaks. The path cannot wind off into a meadow: it goes over the summit's edge and is lost there.
+- **Look out:** a flat ledge with a valley behind it was built for the Taiga and turned down, "its ugly" (points 3148, 3154). Here the valley is the accepted picture itself; show the draft with the fort AND at the Gate before splitting it.
+- No lake: `water()` is off. The river's thread is painted; the waterfall's movement is Godot's later.
+- Weathers: rain, thunder, fog, blizzard. The blizzard is not made yet.

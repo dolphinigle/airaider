@@ -106,5 +106,239 @@
    "total_tokens": 3646
   },
   "usd": 0.0716
+ },
+ {
+  "id": "paid-taiga-front-low",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1718,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 218
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3673
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1608,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 108
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3563
+  },
+  "usd": 0.0712
+ },
+ {
+  "id": "paid-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1608,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 108
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3563
+  },
+  "usd": 0.0712
+ },
+ {
+  "id": "paid-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1608,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 108
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3563
+  },
+  "usd": 0.0712
+ },
+ {
+  "id": "paid-spring-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1691,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 191
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3646
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-autumn-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1681,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 181
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3636
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1707,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 207
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3662
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-spring-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1681,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 181
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3636
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1687,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 187
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3642
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-winter-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1679,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 179
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3634
+  },
+  "usd": 0.0715
+ },
+ {
+  "id": "paid-winter-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1691,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 191
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3646
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-autumn-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1691,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 191
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3646
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1708,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 208
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3663
+  },
+  "usd": 0.0717
  }
 ]

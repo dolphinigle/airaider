@@ -24,7 +24,7 @@ for k, h in w['homes'].items():
 P = [dict(n=w['names'][str(i)], d=w['concept'][str(i)], o=own.get(i), x=round(w['spots'][str(i)][0], 2), y=round(w['spots'][str(i)][1], 2)) for i in range(360)]
 os.makedirs('raw/out', exist_ok=True); T = json.load(open('mock/tabs.json'))
 for t in T:
-    a = Image.open(t['img']).convert('RGB'); n = os.path.basename(t['img']).rsplit('.', 1)[0] + '.jpg'; a.save('raw/out/' + n, quality=92); t['img'] = n
+    a = Image.open(t['img']).convert('RGB'); n = os.path.basename(t['img']).rsplit('.', 1)[0] + '.jpg'; a.save('raw/out/' + n, quality=90); t['img'] = n
 B = Image.open('round2/borders.png'); o2 = io.BytesIO(); B.save(o2, 'WEBP', quality=85)
 FORT = [41, 34.5]
 D = dict(borders=b64(o2.getvalue(), 'image/webp'), ids=b64(o.getvalue(), 'image/png'), factions=F, places=P, tabs=T, fort=FORT, quests=[221, 103, 57, 233])

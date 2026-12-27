@@ -209,12 +209,74 @@ Three calls, each with B attached and nothing else, 131 to 143 words (`prompts/s
 - `wholecheck.py` checks a whole picture against its template. Page: tab "The Taiga, full size": new, new with the fort, the last one.
 - Paid so far in this experiment: four pictures, about $0.29.
 
-### Round 24: the picked Taiga in three moving layers, full size (point 3144). Waiting for the designer
+### Round 24: the picked Taiga in three moving layers, full size (point 3144). Not accepted: the scale is bad (point 3147)
 
 The picture is `paid-taiga-whole` (Codex's B at full size). The front was there (`paid-taiga-front-fromopenai`, picked in point 3139); the middle and the back were drawn now, one paid call each, with that picture attached and the words of round 21.
 - **Places:** no shift sideways, 3 px of 1,942 at most up or down.
 - **The back stopped too early:** hills to 213 units, forest tops down to 232, so sky showed through the forest's notches in 647 of 3,840 columns, up to 19 units. The cheap look missed it or called it "a distant lake"; `gapcheck.py` found it. `cutsplit.py` now runs the hills on to 490 behind the forest: no gap at any camera place. Run `gapcheck.py` on every country.
 - Scene: 60 frames a second, no file missing. Paid so far in this experiment: 6 pictures, about $0.43.
+
+### Rounds 25 and 26: the scale, and the ledge at the Gate (points 3147, 3148, 3151). Turned down: "nvm its ugly" (point 3154)
+
+All free, on Codex. Units: the picture is 2,332 wide; a floor of the fort is 84, a person about 55.
+- **The fault:** B's tallest flowers were 98 to 104 units, as high as a floor; through the Gate one saw a slope with the path's first steps. `scale.py` measures flowers and the path, `ruler.py` has a cheap look read plants off a ruler.
+- **Round 25 (17 pictures, `scale-taiga-*`): the scale.** "A grown person is one eighteenth of the picture's height" shrank everything but left the meadow bare. Naming fireweed and lupines brought rich colour and tall spikes back (1 to 2 persons); heather, forget-me-nots, buttercups and daisies stayed low. **The name of a plant sets its height.** Two samples (j1, i2) shown: "both still bad": the land still rose like a slope behind the Gate.
+- **Round 26 (`ledge-taiga-*`, `lp-*`): the designer's build.** The Gate's floor goes on as a flat ledge, 40 units deep (half the Gate), locked to the fort; behind its edge a valley, lower and far. `template2.py` draws the lines. "Paler with air" turned the valley into mist; "clear sunshine, tiny with distance, groves like toys" worked (p1, then q2 with the tall plants at the sides gone).
+- **Repainting a picture wears the ledge away:** in q2 it was 6 units deep, though the cheap look at the Gate had said a third of the opening; the split showed it. The ledge comes from its parent k2 (`lp-ledge3`: 40 deep, path 36 to 48 wide), valley, forest and mountains from q2.
+- `cutsplit.py`: the valley runs on behind the trees and down behind the ledge; the earth is laid over a trench the painter had run down under the path.
+- Scene (`taiga.js`): ledge 1, valley 0.6, far forest 0.3, mountains 0.12. No gap (`gapcheck.py`), 61 frames a second.
+
+### Round 27: back to round 24's Taiga, and the land pulled back at the Gate (point 3154). "looks good methinks" (point 3156)
+
+`taiga.js` and `page.py` are round 24's again (Codex's B at full size, three layers), with a second view, "At the Gate": E-0691's Gate of tier 3 fills the screen, its opening cut out, and each layer gets its own size there instead of the zoom's. The slider runs from a plain zoom to fully pulled back.
+- **Sizes (a layer's scale; the fort at rest = 1):** near land 7.4 to 0.95, forest 2.92 to 0.82, mountains 1.77 to 0.8; near land's front edge held to the Gate's floor. Moving sideways: Gate 1, near land 0.52, forest 0.25, mountains 0.1.
+- **Seen through the opening (a cheap look):** meadow about 0 to 37%, lake to 57%, forest to 70%, mountains to 81%, sky above. With a plain zoom: only grass.
+- Weak: the path is about 5% of the opening's width, a footpath; the grass meets the hall's floor in a hard line (round 9 painted a soft join, `piece-taiga-b-edge.png`).
+- No paid call, no new picture. 57 frames a second.
+
+### Round 28: only the tall flowers changed, at full size, free (point 3156). "looks ok i think" (point 3159)
+
+The full-size front was cut into two halves of 1920 x 800 (Codex gives back 1942 x 809, so one to one), each repainted with one change: tall spikes and ferns become low flowers of the same colours. Both came back with nothing moved by a pixel. `lowflowers.py` lays only the changed spots into the paid picture (38% of the two halves, all in the meadow).
+- **Tallest purple flowers:** 102 units before, 43 now, most under 35 (a floor 84, a person 55). The first mask looked for purple only and left a clump of blue lupines and two ferns; the cheap look beside the fort found them. No single flower or fern near the fort is over half a person now; flowering bushes stay.
+- **Sharpness** where new: 16.2 of 18.5 (finest detail); leaves, path and earth as before.
+- Page: switch "Flowers: Low, new / Before". No paid call.
+- **This way of mending works for every full-size picture:** cut out a piece at Codex's own size, ask for one change, lay the changed spots in.
+
+### Round 29: the front painted by OpenAI with the low flowers (point 3159). ACCEPTED, "looks good, finally!" (point 3161)
+
+One paid picture, `paid-taiga-front-low` ($0.07; 7 paid in this experiment, about $0.50): the mended full-size whole (`taiga-low-whole`) attached, round 21's words for the front and one sentence that the flowers stay low.
+- Nothing shifted sideways, up to 4 px of 1,942 lower; tallest purple flower 30 units; path 32 to 40 wide at the front. Pink rim dots 2,301 to 8. Finest detail in the meadow 15.6 (the mend 16.2, the first front 18.5): lower flowers have fewer edges.
+- The painter had run the path down through the earth like a trench in every front since B; `cutsplit.py` covers it with the best fitting earth beside it.
+- The Taiga's layers now: `tg-PLfront`, `tg-POmid`, `tg-POfar`. Page: switch "Front: OpenAI, new / Codex mend, before".
+
+### Round 30: the Taiga's spring, autumn and winter, drafts on Codex (point 3161). "yes, very good" (point 3162)
+
+"go and creaet the other 3 seasons then demo it". Free, about 1,944 x 809; nothing paid.
+- **The whole first:** `season-<season>1` and `2`, two tries each, the accepted summer (`raw/earth/summer-small.png`) attached, "only the season changes". Nothing shifted (0 px, size within 0.2%). Try 1 is used; try 2 is spare, never shown.
+- **Then three layers from each whole** (`splits.sh`, prompts `ss-<season>-<layer>`), cut by `cutsplit.py` (`TRENCH=1`, winter also `FROST=1`: white twigs had taken the magenta's tint, 15,276 dots to 0). Shift at most 1 px; no gap at any camera place. Layers `SP`, `AU`, `WI` + front, mid, far.
+- **Winter by code:** the lake is ice (pale cover, still mirror, blown snow); the fort is its own snowy version (`WINTER=1 node gate.mjs`, same places); snow takes the place of rain and thunder, in winter only.
+- **The page:** a Season row, a fade of 1.5 seconds, "A year passes" (5 seconds a season); `turn.mjs` presses them. 53 to 61 frames a second; one run of three showed 14, not repeated.
+- **Weak spots:** a faint lilac shade in winter's birches, painted so; faint streaks on the ice; the Gate's own picture is the same in all seasons. Haiku: spring 8, autumn 8.5, winter 7 to 8 of 10; the designer's eye decides.
+- **At full size:** a whole and three layers a season, 9 to 12 paid pictures, about $0.65 to $0.90 (at $0.072).
+
+### Round 31: spring, autumn and winter at full size; fog in layers; higher clouds (points 3162 to 3165). The Taiga is done
+
+Twelve paid pictures (`paid-<season>-whole`, `-front`, `-mid`, `-far`), $0.86; 19 in this experiment, $1.36. The wholes from the accepted Codex drafts, the layers from the full-size wholes.
+- **Places:** wholes within 1 px of the draft; layers no shift sideways, up to 4 px of 1,942 lower. No gap at any camera place; pink rims to 0. `fillfar.py` (new) fills holes inside the back layer, which `gapcheck.py` does not see.
+- **Size:** tallest flowers 11 units in spring, 30 in autumn (a person 55); path 29 to 45 in spring. `pathwidth.py` cannot tell the path from straw or snow, so autumn and winter rest on the unmoved places.
+- **Fog (point 3163):** the flat veil is gone; fine contrast kept in fog: mountains 11%, forest 37%, near trees 71%, meadow 72%, cut earth 90%.
+- **Clouds (point 3164):** placed by their foot, 80 to 210 units from the top.
+- **The Taiga's twelve layers** in the page folder's `sky/`: `tg-PLfront`, `POmid`, `POfar` (summer), `PSP*`, `PAU*`, `PWI*`; the two snowy forts `tg-fort-*-winter`. 56 to 61 frames a second.
+- **Weak spots left:** a hint of lilac in winter's birches; under rain the sky low down is lighter than the clouds; the Gate's own picture is the same in every season.
+- **The steps for the next country: [HOWTO.md](HOWTO.md) (point 3167).**
+
+### Round 32: the Mountains begin, two whole drafts on Codex (free)
+
+The designer: "codex gets my accepted mountains picture". `whole-mountains1`, `whole-mountains2`: one prompt, `t-mountainsf.png` attached, one take each.
+- **Kept from the accepted picture:** the tall left peak, the ring of snow peaks, the deep valley with its river thread, the waterfall, crags, old snow. Not the Taiga's twin (a cheap look: 3 and 4 of 10 alike).
+- **Size:** tallest flower about 0.2 to 0.3 of a person; path 42 to 44 units in A, 35 in B (A widens to about 60 at the very front edge). The cut edge at 759 and 769 units, level from side to side, so the fort stands without a mend.
+- **`gatewhole.py` (new):** a whole draft seen At the Gate before it is split. `tabs.mjs` (new): presses every tab and picture button of the page.
+- **Waiting:** the designer's pick, A or B.
 
 ## Next, in an experiment of its own
 
