@@ -58,6 +58,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Fortune is a family of its own (point 3005, the designer: "opening chests etc should be its own lane").** Fifteen families, 43 paths; all bring 169 points.
 
+**Side quests are three paths, and every family has a trigger (points 3006, 3007).** The first contract (two steps, the designer's), More contracts, Every kind of client; "two in one week" cut. `TRIG` in `paths.py`: the designer's are Quests from the start and Side quests after the first quest; the others are *Claude's*. 44 paths, 172 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
