@@ -68,6 +68,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **"A great name" is on the page after "A name for yourself": rungs 21 to 25 (point 3015, the designer).** 35 paths, 112 steps, 145 points. Those rungs come with the late game (FT-104).
 
+**"Better goods" is tier II, III and IV; "End a week with no good running short" is out (point 3016, the designer).**
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
