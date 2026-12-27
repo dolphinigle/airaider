@@ -11,7 +11,7 @@ Every number on this page is a starting sketch that testing may change (D-0321).
 - **Prestige is the key driver of the game; early on, merc levels are.** The two feed each other: Prestige unlocks more things, more things raise Morale and levels, levels take harder quests, and those bring more Prestige (D-0292). Spine: [loop.md](loop.md).
 - **Every quantity is weekly:** Prestige held is recomputed each week from what the base has and did that week (D-0300).
 - **Prestige opens with the Library.** Until the Library is built, the Prestige bar and the Research screen stay closed (D-0300, D-0307); the text UI's Research still lists the builds then, with the rest marked closed (D-0453 build).
-- **Prestige is ultimately limited, so unlimited upgrades never cost it** (the designer, D-0453): a production building's gold levels cost no Prestige and hold no entry (D-0453, D-1018, built). **No Job slot costs Prestige on any building** (the designer, 2026-12-25: "job slots dont cost prestige anymore"; D-1103 point 2533). No gold level costs Prestige on any building (D-1103 point 1635; off production they did, D-1018).
+- **Prestige is ultimately limited, so unlimited upgrades never cost it** (the designer, D-0453): a production building's gold levels cost no Prestige and hold no entry (D-0453, D-1018, built). **No Job slot costs Prestige on any building** (the designer, 2026-12-25: "job slots dont cost prestige anymore"; D-1103 point 2533). No gold level costs Prestige on any building (D-1103 point 1635; off production they did, D-1018). **v6: a gold level costs a small amount, as the late game's Prestige sink** (point 3023; [FT-153](../future-todo.md)).
 
 ## Approved next iteration — pending the staged feature/balance work (D-0363)
 

@@ -13,6 +13,6 @@ for t,x in bad:
 assert not any(x for _,x in bad)
 print(len(F),'families,',len(PATHS),'paths,',len(steps),'steps;',sum(p[3] for p in PATHS),'hard; all bring',40+PAY*len(PATHS),'points; at most',max(len(s) for s in steps),'letters a step')
 print('steps that name a building or an upgrade, outside Quests and Side quests:',[s[0] for p in PATHS if p[0][0] not in 'qs' for s in p[5] if re.search(r'[a-z] [A-Z][a-z]+( [A-Z]|$)|the [A-Z]',s[0])])
-OUT=[[p[0],p[1],p[2],p[3],p[5],p[4],APPEAR.get(p[0],'')] for p in PATHS]
+OUT=[[p[0],p[1],p[2],p[3],p[5],p[4],APPEAR.get(p[0],''),int(p[0] in EVENT)] for p in PATHS]
 FAM=[[*f,UNLOCK[f[0]],int('is done' in UNLOCK[f[0]])] for f in FAM]; print(len(APPEAR),'cards appear by themselves')
 s=open('page.html').read().replace('/*DATA*/','const FAM=%s,P=%s,REST=%s,PAY=%d'%(*(json.dumps(x,ensure_ascii=False) for x in (FAM,OUT,REST)),PAY)); open('raw/page/index.html','w').write(s)
