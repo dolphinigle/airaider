@@ -112,6 +112,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **A step never needs a building no step told the player to build (point 3044, the designer):** added: the Envoy's Office (The first gift), the Captive Market (The captive trade), the Training Hall (Looking for a skill), the Warehouse at tier II (Better relics). *Claude's:* the Captive Order Book went from step to card text, to keep five steps. `needs.py` checks it.
 
+**"More Control" follows Under control (point 3047, the designer):** a toggle, a second Control building, somebody at work there. Now 48 paths, 184 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
