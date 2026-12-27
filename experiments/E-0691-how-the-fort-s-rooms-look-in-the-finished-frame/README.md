@@ -76,3 +76,13 @@ Look at the concept pictures and at the trials in the frame; answer the six poin
 - `slots.py`: Haiku reads where the main thing stands; code puts five people beside it (overlapping its edges when there is little room), two first, then the decoration at the best place left, then the rest. In the real table the AI writer chooses all six places, as it does for the jobs.
 - **How plainly a room has a focus** (Haiku, 1 to 10, the mean of six rooms, tier 1 / tier 4; `standout.py`, one read each): before 5.8 / 6.2; middle 6.7 / 7.3; side 6.7 / 7.2; three 6.3 / 7.0; light 7.0 / 6.8.
 - The frame held to 1 px in all. `room7.py`, `page2.html`, `page2.js` make the page.
+
+### Round 3: every room its own layout, open floor for the workers (point 2897)
+
+**Same page, https://claude.ai/artifact/X327uzXcrbxPqZs4SZVTsv** (waiting for the designer). Twelve rooms, tiers 1 and 4, people 0, 1, 2 or 5, the decoration slot, and the table of layouts.
+
+- `layout.py`: a row a room: the space, its big thing, where it stands (left, right, middle, back), what is behind, what the open floor is made of. The prompt says "It fills the right side of the room, about two fifths of its width ... The rest of the floor, all the way to the left wall, is ..., open and empty: that is where the workers stand." The six places follow from where the big thing stands.
+- **136 of the 144 places stand on open floor** (`openfloor.py`, Haiku reads numbered dots); most of the others are the fifth person at the edge of the big thing, or the decoration on the frame's own bottom edge.
+- **Words alone are enough:** marking the places with pale figures in the attached picture (`mark-...`) did as well, no better, on the one pair tried.
+- **Nothing bright may compete with the big thing:** a fireplace in the taproom's back wall took the eye from the bar. In 21 of 24 rooms the eye goes to the big thing first; not in the tier 1 Taproom and Warehouse (a hanging lantern) and the tier 4 Treasury (its round door).
+- `room8.py`, `page3.html`, `page3.js` make the page.
