@@ -50,45 +50,45 @@
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-2",
-  "name": "Elf map-seller thrall",
+  "name": "Elf jewel-thief thrall",
   "archetypeFamily": "sly rogue",
-  "twist": "A crafty elf map seller who smiles at everyone, plans ahead and trusts his great eagle owl.",
-  "personality": "crafty, charming, watchful, patient",
-  "expression": "a slow, knowing half-smile under lowered lids",
-  "face": "a sleek, roguishly handsome adult elf face with light amber-brown skin, pointed ears, high slanting cheekbones, a slim straight nose and a clean-shaven, tapered jaw; heavy-lidded copper eyes under arched brows; dusky rose-brown hair, loose to the collarbones and tucked behind the ears",
+  "twist": "A quick-witted elf jewel thief who charms his guards, plans ahead and trusts his great raven.",
+  "personality": "quick-witted, charming, patient, watchful",
+  "expression": "a sly, closed-lipped half smile, one brow raised, eyes alert",
+  "face": "a handsome, clever adult elf face with smooth olive skin, pointed ears, tousled pale-ash hair to the jaw swept over one brow, sly violet-grey eyes, slanted dark brows, high cheekbones, a slim straight nose and a narrow pale-ash chin beard",
   "body": "hunk",
-  "bodyText": "a sleek hunk build with a smoothly muscled chest, defined abs, strong shoulders and long, firm thighs, light amber-brown skin",
+  "bodyText": "an agile hunk build, smooth olive skin, a firm broad chest, clearly cut abs, a trim waist, strong shoulders and muscular thighs",
   "mark": "",
-  "heightCm": 185,
+  "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "snug soot-teal wool trousers sitting low on the hips, one leg torn away raggedly at the upper thigh to bare the whole leg, the other close to the ankle with a dull-amber patch on the knee, a frayed parchment-coloured canvas strip knotted as a belt, chest, belly and arms bare, parchment-coloured cloth foot wraps",
+  "clothes": "snug thigh-length shorts pieced from faded-damson and ash-grey homespun patches, one hem frayed, drawn in at the hips by a worn dull-gold cord, chest, abs and lower legs bare, long dark-damson cloth wraps wound closely from the knuckles to the elbows with ravelled ends, bare feet",
   "palette": [
    [
-    "soot teal",
-    "#2f5357"
+    "faded damson",
+    "#6a3f5c"
    ],
    [
-    "parchment",
-    "#d6c49c"
+    "ash grey",
+    "#9b9896"
    ],
    [
-    "dull amber",
-    "#b98234"
+    "dull gold",
+    "#b0924c"
    ]
   ],
-  "kit": "a large, grown eagle owl with tall ear tufts, mottled brown plumage and strong talons",
-  "variant": "eagle owl",
+  "kit": "a living, full-grown great black raven, large as an eagle, with a heavy beak and glossy feathers",
+  "variant": "great black raven",
   "disposition": "Schemer",
-  "before": "A map seller who sold false treasure maps",
+  "before": "A jewel thief who robbed rich hillside villas",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "middle",
-  "restraint": "A rough dark iron manacle is locked on each wrist, the two joined by a long slack chain, with a flat riveted iron collar round his neck, its front smooth and plain.",
-  "jobPiece": "a grown eagle owl",
+  "restraint": "A rough hide cuff is tied with cord round each wrist, the two joined by a long slack rope, and a thin hammered iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a great black raven",
   "keepsake": "",
-  "work": "Priest: reads omens for worshippers from the feathers his eagle owl drops",
-  "lowerGarment": ""
+  "lowerGarment": "",
+  "work": "Priest: reads omens for worshippers from his raven's flight, in a smooth, persuasive voice"
  }
 ]

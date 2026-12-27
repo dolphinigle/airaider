@@ -4,43 +4,43 @@
   "group": "thrall-two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-heavy-2",
-  "name": "Orc village-headwoman thrall",
+  "name": "Orc battering-ram captain thrall",
   "archetypeFamily": "born leader",
-  "twist": "A level-headed orc village headwoman who speaks plainly and keeps frightened captives steady.",
-  "personality": "level-headed, plain-spoken, steady, protective",
-  "expression": "a calm, level look with a small reassuring smile",
-  "face": "a broad, handsome adult orc face with warm sage-green skin, wide cheekbones, a firm rounded chin, a straight broad nose, medium blunt tusks, pointed ears, steady hazel eyes under full auburn brows, and dark auburn hair in a thick braided coil at the nape",
+  "twist": "Nothing hurries this orc battering-ram captain, who gives short, clear orders that other fighters gladly follow.",
+  "personality": "calm, decisive, steady, fair",
+  "expression": "a level, unhurried gaze with a slight, sure smile",
+  "face": "a commanding, handsome adult orc face with warm umber-green skin, a broad brow, wide cheekbones, a strong rounded chin, full lips, thick straight tusks, pointed ears, calm hazel eyes under low dark brows, and short, tousled mahogany hair brushed back from the brow",
   "body": "voluptuous",
-  "bodyText": "warm sage-green skin, a very full bust, wide hips and soft strong thighs, with firm shoulders and arms from years of digging",
+  "bodyText": "warm umber-green skin, a very full bust, a firm waist, wide hips, soft strong thighs, broad shoulders and powerful arms",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 184,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a broad breast band cut from a thick barley-coloured wool blanket, wrapped twice and knotted firmly at the back, a short beet-red sackcloth wrap skirt with a frayed hem and one barley patch, dull-teal cloth strips wound round the shins, bare shoulders, midriff and thighs, bare feet",
+  "clothes": "a scorched halter of thick tent canvas, its two broad bands crossed over the bust and tied behind the neck, a soot-blue kilt of overlapping ragged canvas strips to mid-thigh over short canvas breeches, a wide rust-brown cloth belt, rust-brown shin wraps, bare midriff, arms and feet",
   "palette": [
    [
-    "barley",
-    "#c9ae74"
+    "tent canvas",
+    "#cbb994"
    ],
    [
-    "beet red",
-    "#7a2f45"
+    "soot blue",
+    "#46566b"
    ],
    [
-    "dull teal",
-    "#4f7a78"
+    "rust brown",
+    "#8a4b32"
    ]
   ],
-  "kit": "a great two-handed iron mattock with a broad, heavy digging blade and a thick ash haft",
-  "variant": "great mattock",
+  "kit": "a huge two-handed great axe with a crescent-shaped iron blade and a thick, cloth-wrapped oak haft",
+  "variant": "crescent great axe",
   "disposition": "Unruffled",
-  "before": "A village headwoman who dug hill terraces beside her people",
+  "before": "A siege captain who led a battering-ram crew",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "middle",
-  "restraint": "A thick rope cuff wound round each wrist, the two cuffs joined by a slack length of rope, and a broad, flat rawhide collar with a plain, smooth front.",
-  "jobPiece": "a great iron mattock",
+  "restraint": "A wide, hinged collar of rough dark iron with a smooth, plain front, and a thick iron manacle on each wrist, the two manacles joined by one long, slack chain.",
+  "jobPiece": "a crescent-bladed great axe",
   "keepsake": "",
-  "work": "Gladiator: breaks a rival's guard with slow, heavy swings of her mattock"
+  "work": "Gladiator: breaks down a mock fortress gate while calling orders to her team"
  }
 ]

@@ -48,43 +48,43 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Elf castle-knight thrall",
+  "name": "Elf tournament-jouster thrall",
   "archetypeFamily": "tsundere",
-  "twist": "A prickly elf castle knight who scolds everyone and still steps in front of weaker captives.",
-  "personality": "prickly, proud, protective, stubborn",
-  "expression": "an angry glare with flushed cheeks",
-  "face": "a sharp, pretty adult elf face with fair skin, flushed cheeks, pointed ears, defined cheekbones, a short straight nose, slim firm jaw and small, tight mouth; strawberry-blonde hair in two high, curled tails to the shoulder blades and a parted fringe; sharp turquoise eyes under slanted dark-gold brows",
+  "twist": "A proud elf jouster who quarrels with every master and hides how much she enjoys company.",
+  "personality": "proud, quarrelsome, brave, secretly fond",
+  "expression": "an angry sideways glare with pink cheeks and a tight mouth",
+  "face": "a sharp, pretty adult elf face with fair skin and rosy cheeks, pointed ears, high cheekbones, a slim straight nose and a small, firm mouth; ash-lilac hair in a sleek jaw-length bob with a blunt fringe; sharp turquoise eyes under thin, angled brows",
   "body": "slender",
-  "bodyText": "slim and long-legged, a narrow waist, firm shoulders and light fighting muscle, fair skin on the forearms",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light rider's muscle in the thighs and shoulders, fair skin",
   "mark": "",
-  "heightCm": 169,
+  "heightCm": 171,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "battered mail with torn surcoat",
-  "clothes": "a battered dull-steel mail tunic to mid-thigh with elbow-length sleeves, under a sleeveless faded-coral surcoat with an off-white border, torn to ragged strips above the knee; a round dull-steel plate on each shoulder; a grey hide sword belt tight at the waist; thick off-white wool hose; low, flat grey hide shoes; forearms and hands bare",
+  "clothingSubtype": "painted jousting half-plate with one large shoulder guard",
+  "clothes": "a dented jousting breastplate and backplate, shut at the sides, their jonquil-yellow paint chipped to dull iron; one oversized rounded guard on the left shoulder only, long dusty-black padded sleeves, a dull iron gauntlet on the left hand, a torn knee-length riding skirt in jonquil and dusty-black checks, dusty-black hose and flat riding shoes",
   "palette": [
    [
-    "dull steel",
-    "#7d8288"
+    "faded jonquil",
+    "#c4a956"
    ],
    [
-    "faded coral",
-    "#b86f62"
+    "dull iron",
+    "#6f7378"
    ],
    [
-    "off-white",
-    "#cfc8ba"
+    "dusty black",
+    "#38363a"
    ]
   ],
-  "kit": "a tall oval shield, half off-white, half faded coral, with a dented steel rim, and a one-handed steel war pick",
-  "variant": "war pick, oval shield",
+  "kit": "a short wooden jousting lance with a dull iron tip and a small notched tilting shield in chipped yellow",
+  "variant": "short lance, tilting shield",
   "disposition": "Defiant",
-  "before": "A household knight who defended a fallen castle",
+  "before": "A tournament jouster who rode at royal fairs",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A broad iron collar around her neck with one dark iron chain running from it to an iron cuff on her left wrist and another to an iron cuff on her right wrist, and iron fetters on both ankles joined by a short chain.",
-  "jobPiece": "a war pick and tall oval shield",
+  "restraint": "A dark iron chain harness over both shoulders and round her ribs, crossing at one iron ring on the front of her breastplate, a broad iron collar around her neck, and an iron fetter on each ankle, joined by a short chain.",
+  "jobPiece": "a short jousting lance and a small tilting shield",
   "keepsake": "",
-  "work": "Gladiator: shields weaker teammates from charging fighters in the Colosseum's group battles"
+  "work": "Gladiator: charges on foot with her lance and knocks challengers flat before the crowd"
  }
 ]

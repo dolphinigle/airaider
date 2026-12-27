@@ -4,43 +4,43 @@
   "group": "thrall-spirit-nature",
   "job": "Nature (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-nature-2",
-  "name": "Elf river log-driver thrall",
+  "name": "Elf bridge-mender thrall",
   "archetypeFamily": "genki",
-  "twist": "A cheerful elf log driver whose river otter spirit splashes through every fight beside her.",
-  "personality": "cheerful, energetic, brave, friendly",
-  "expression": "a wide open grin and bright, eager eyes",
-  "face": "a fresh, broad-cheeked adult elf face with pointed ears, tanned skin, a strong rounded jaw, short straight nose and wide smiling mouth; bright brown eyes under thick aqua brows; aqua-blue hair in short, thick waves to the nape, with one thin side braid",
+  "twist": "A lively elf bridge mender who greets every morning gladly and fights beside her squirrel spirit.",
+  "personality": "cheerful, energetic, friendly, brave",
+  "expression": "a wide, bright grin and eager, shining eyes",
+  "face": "a cheerful heart-shaped adult elf face with pointed ears, light brown skin, full cheeks, a short rounded nose and a wide mouth; bright brown eyes under thick golden brows; sunny yellow hair in two short, fluffy low bunches with loose wisps at the forehead",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working arms and strong thighs, tanned skin with freckled shoulders",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm climber's thighs, light brown skin with freckled shoulders",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 167,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a ragged, sleeveless faded-teal wool one-piece work garment, cut off unevenly at mid-thigh and hanging open low at the front over a broad, firmly wrapped sandy-tan chest band, its waist drawn in by a twisted bark-brown cloth strip, a bark-brown patch on one hip; bark-brown cloth wraps from ankle to mid-calf and bare feet; arms, collarbones and lower thighs bare",
+  "clothes": "a sleeveless faded-pumpkin linen tunic with a deep V neckline laced loosely with rope over a firm bark-brown chest band, belted with pale-lichen cord, its hem falling in a ragged point at the front and back, over short bark-brown shorts with frayed edges and one pale-lichen patch; arms and legs bare, barefoot",
   "palette": [
    [
-    "faded teal",
-    "#5f8a86"
+    "faded pumpkin",
+    "#bd7a45"
    ],
    [
     "bark brown",
-    "#6b523d"
+    "#5f4a3a"
    ],
    [
-    "sandy tan",
-    "#c3aa80"
+    "pale lichen",
+    "#b4bb98"
    ]
   ],
-  "kit": "a dog-sized river otter spirit of glowing, clear blue-green water, called with a carved driftwood charm",
-  "variant": "river otter spirit",
+  "kit": "a large glowing red squirrel spirit, as big as a wolfhound, with a sweeping bushy tail of light",
+  "variant": "red squirrel spirit",
   "disposition": "Cheerful survivor",
-  "before": "A log driver on a rushing forest river",
+  "before": "A rope-bridge mender high among the treetops",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "A single rough dark iron cuff sits on her left wrist, with a short broken chain hanging from it.",
-  "jobPiece": "carved driftwood charm and otter spirit",
-  "keepsake": "",
-  "work": "Priest: fills the shrine's water basins with her otter spirit and washes the offerings"
+  "restraint": "One broad cuff of rough dark iron is locked round her left wrist, with no chain.",
+  "jobPiece": "glowing red squirrel spirit",
+  "keepsake": "a polished acorn on a string round her neck",
+  "work": "Priest: ties blessing ropes along the shrine beams with her squirrel spirit's help"
  }
 ]

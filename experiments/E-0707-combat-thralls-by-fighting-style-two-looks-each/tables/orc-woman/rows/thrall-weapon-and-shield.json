@@ -4,43 +4,43 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Orc town-militiawoman thrall",
+  "name": "Orc chariot-stablehand thrall",
   "archetypeFamily": "hero worshipper",
-  "twist": "A loyal orc militiawoman who loves songs of a legendary shield heroine and tries to match her.",
-  "personality": "loyal, eager, brave, sincere",
-  "expression": "an eager, shining look with a determined smile",
-  "face": "a fresh, open adult orc face with bright emerald skin, a neat square chin, firm cheekbones, a short straight nose, small sturdy tusks, pointed ears, wide amber eyes under straight brows, and chestnut hair in a swept-back bob with two thin front braids",
+  "twist": "This eager orc stablehand reveres the great charioteer she once served and fights with the same courage.",
+  "personality": "eager, loyal, brave, admiring",
+  "expression": "a bright, admiring smile with shining eyes",
+  "face": "an open, attractive adult orc face with bright emerald skin, a long straight nose, lean cheeks, a firm narrow chin, a wide mouth, short slim tusks, pointed ears, shining blue-green eyes, and short, tight auburn curls behind a worn black cloth headband",
   "body": "athletic",
-  "bodyText": "bright emerald skin over toned, sporty muscle, firm shoulders, a flat hard stomach, strong thighs and well-worked forearms",
+  "bodyText": "bright emerald skin over toned, sporty muscle, firm shoulders, a flat stomach, a trim waist and strong rider's thighs",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 173,
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "ribbed arming tunic with tight breeches",
-  "clothes": "a snug, hip-length arming tunic of faded crimson wool, quilted in narrow upright ribs, with a low standing collar, long close sleeves darned at the elbows and a row of worn brass buttons along one shoulder, tight cream breeches patched at one knee, a plain brown cloth belt, scuffed brown calf-high hide boots",
+  "clothingSubtype": "close-fitting wool racing dress",
+  "clothes": "a close-fitting faded turquoise wool racing dress with a high round neck, long tight sleeves darned at the elbows, worn black panels down both sides and chalk-white piping along the seams, its calf-length skirt split at both sides over snug black wool hose, scuffed flat black hide boots",
   "palette": [
    [
-    "faded crimson",
-    "#a2403c"
+    "faded turquoise",
+    "#4f9c9a"
    ],
    [
-    "cream",
-    "#e6dcc0"
+    "worn black",
+    "#2b2a2d"
    ],
    [
-    "worn brass",
-    "#b08d3e"
+    "chalk white",
+    "#ece8dc"
    ]
   ],
-  "kit": "a six-sided bronze shield with a raised plain rim and a short flanged iron mace",
-  "variant": "hexagonal shield, flanged mace",
+  "kit": "a tall figure-eight shield of black-and-white cowhide and a short, leaf-bladed bronze sword",
+  "variant": "figure-eight shield, leaf-bladed sword",
   "disposition": "Devoted",
-  "before": "A militiawoman who stood watch on the town wall",
+  "before": "A stablehand who cared for a famous charioteer's horses",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A single thin hemp cord tied round her left wrist, with no iron and no chain.",
-  "jobPiece": "a bronze shield and mace",
-  "keepsake": "",
-  "work": "Gladiator: blocks every blow for her team, then strikes back with her mace"
+  "restraint": "A thin, plain cord tied round her left wrist, over the sleeve.",
+  "jobPiece": "a figure-eight hide shield and a short sword",
+  "keepsake": "a chalk-white racing ribbon tied round her right upper arm",
+  "work": "Gladiator: races a circling chariot on foot and strikes its shield in passing"
  }
 ]

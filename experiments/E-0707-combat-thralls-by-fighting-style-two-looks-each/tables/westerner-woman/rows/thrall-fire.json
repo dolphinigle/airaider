@@ -51,46 +51,46 @@
   "group": "thrall-fire",
   "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fire-2",
-  "name": "Roman fire-hoop performer thrall",
+  "name": "Roman tile-maker thrall",
   "archetypeFamily": "genki",
-  "twist": "Bright from morning to night, this Roman festival performer cheers her opponents as loudly as her friends.",
-  "personality": "cheerful, energetic, generous, fearless",
-  "expression": "a wide, open smile with bright eyes",
-  "face": "a Roman face, grown and lively, with rosy fair skin, a slim oval shape, a high-bridged nose with a rounded tip, lifted dark brows and a broad smiling mouth; sparkling hazel eyes; black curls in a tall, full ponytail with short ringlets at the temples",
+  "twist": "A lively Roman tile maker who greets every opponent warmly and fights with tireless good cheer.",
+  "personality": "lively, friendly, tireless, good-hearted",
+  "expression": "a bright open grin, eyes wide and eager",
+  "face": "a Roman face, grown and lively, with warm ivory skin, rosy cheeks, a slim high-bridged nose, defined cheekbones and straight dark brows; bright green eyes; light chestnut hair in one long high-set braid, with a loose side-swept fringe",
   "body": "slender",
-  "bodyText": "tall and lithe, long legs, a narrow waist, light dancer's muscle along her stomach and thighs, rosy fair skin on her bare midriff, forearms and legs",
+  "bodyText": "tall and slim, long legs, a narrow waist, light muscle on her arms and flat midriff, warm ivory skin with rosy shoulders",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 169,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a cropped dull-orange sacking top with a straight boat neck and short, wide, ragged sleeves, ending at the ribs, and short, full bloomers pieced from faded-yellow and dull-orange diamond patches, puffed out and gathered at mid-thigh with warm-brown cords, the edges singed; midriff, forearms, lower legs and feet bare",
+  "clothes": "a clay-stained crop top of thick faded clay-pink linen, fastened over one shoulder and banded firmly under the bust, the other shoulder and midriff bare; a short sand sackcloth apron-skirt with a frayed hem over dull-blue cloth shorts patched at one hip; legs bare above flat rope-soled sandals",
   "palette": [
    [
-    "faded yellow",
-    "#d6b45a"
+    "faded clay pink",
+    "#c08a76"
    ],
    [
-    "dull orange",
-    "#c47a45"
+    "sand",
+    "#d8c49a"
    ],
    [
-    "warm brown",
-    "#75513a"
+    "dull blue",
+    "#66809a"
    ]
   ],
-  "kit": "a pair of arm-wide iron hoops with cloth-wrapped grips, their rims burning with bright orange flame",
-  "variant": "burning hoops",
-  "work": "Mage: lights the tower's high lamps by tossing small rings of flame",
+  "kit": "a handful of curved clay roof tiles, glowing red-hot and spinning in rings of orange flame",
+  "variant": "red-hot roof tiles",
+  "work": "Mage: bakes clay spell tablets hard inside a spinning ring of flame",
   "heritage": "roman",
   "skin": "fair",
   "dress": "western",
   "disposition": "Cheerful survivor",
-  "before": "A fire-hoop performer at city festivals",
+  "before": "A tile maker at a busy riverside kiln",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "pair of burning hoops",
-  "keepsake": "a string of small copper bells round one ankle"
+  "jobPiece": "red-hot clay roof tiles",
+  "keepsake": ""
  }
 ]

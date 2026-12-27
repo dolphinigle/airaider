@@ -4,44 +4,44 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-1",
-  "name": "Catkin innkeeper thrall",
+  "name": "Catkin chimney-sweep thrall",
   "archetypeFamily": "onee-san",
-  "twist": "A warm catkin innkeeper who feels at home here and wraps tired fighters in soft, restful darkness.",
-  "personality": "warm, contented, motherly, unhurried",
-  "expression": "a cosy, knowing smile with soft, half-lowered eyes",
-  "face": "a mature, beautiful adult woman's face with olive tan skin, a long oval shape, a strong straight nose, full lips and faint smile lines; warm golden-brown eyes with slit pupils; long dark brown hair gathered loosely over one shoulder; dark brown cat ears",
+  "twist": "A mellow, teasing catkin chimney sweep who enjoys her easier life here and spoils the nervous fighters.",
+  "personality": "mellow, teasing, generous, contented",
+  "expression": "a lazy, knowing smile with warm half-lidded eyes",
+  "face": "a mature, beautiful adult face with olive skin, high cheekbones, a long, elegant nose and wide, full lips; ash-silver hair in a loose low bun with falling strands; silver cat ears with black tips; plum eyes with slit pupils under dark arched brows",
   "body": "voluptuous",
-  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs; smooth olive tan shoulders; a thick dark brown tail",
+  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs; smooth olive shoulders lightly smudged with soot; a long silver tail",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 175,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a worn dusky-mauve wool blanket draped as a floor-length gown, hanging from both shoulders in a deep, soft V over a firm soft-black cloth chest band, its loose folds gathered by a knotted soft-black cloth belt; forearms bare, one candle-gold patch near the frayed hem, flat black felt slippers",
+  "clothes": "a soot-streaked dove-blue sackcloth wrap blouse worn off both shoulders, its deep neckline crossed over a firm lining, with loose sleeves ragged at the elbow; a wide brick-red waist cloth; a full soot-black skirt with a torn hem, tucked up at one side to mid-thigh over a darned brick-red stocking; flat black cloth shoes",
   "palette": [
    [
-    "dusky mauve",
-    "#86657a"
+    "dove blue",
+    "#8197a8"
    ],
    [
-    "soft black",
-    "#29252b"
+    "soot black",
+    "#29272a"
    ],
    [
-    "candle gold",
-    "#d0a75a"
+    "brick",
+    "#9a5440"
    ]
   ],
-  "kit": "an unlit iron inn lantern with a ring handle, a soft veil of shadow drifting out of it",
-  "variant": "shadow lantern",
+  "kit": "a round, stiff-bristled chimney sweep's brush on a short wooden handle, trailing soft soot-black shadow",
+  "variant": "shadow sweep's brush",
   "disposition": "Content in slavery",
-  "before": "An innkeeper on a lonely moor road",
+  "before": "A chimney sweep who worked a city's rich quarter",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "unlit iron lantern",
-  "keepsake": "an old iron inn key on a candle-gold cord",
-  "work": "Mage: dims the resting rooms with soft shadow so tired mages sleep well"
+  "jobPiece": "round chimney sweep's brush",
+  "keepsake": "",
+  "work": "Mage: sweeps lingering curses out of old enchanted objects with her shadow brush"
  },
  {
   "kind": "thrall",

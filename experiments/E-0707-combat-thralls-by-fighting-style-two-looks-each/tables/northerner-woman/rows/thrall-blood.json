@@ -4,46 +4,46 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-1",
-  "name": "Nordic court-mage thrall",
+  "name": "Nordic thief-taker thrall",
   "archetypeFamily": "penitent",
-  "twist": "A sombre Nordic court mage who once served a cruel jarl and now shields anyone in danger.",
-  "personality": "sombre, remorseful, selfless, quietly brave",
-  "expression": "a grave, accepting look, eyes lowered a little, lips softly closed",
-  "face": "a Nordic face, a mature long oval with pale, even skin, high broad cheekbones, a straight high-bridged nose and full, serious lips; deep-set muted green eyes under soft dark brows; dark auburn hair in heavy collarbone-length waves, parted in the middle",
+  "twist": "A remorseful Nordic thief-taker who once hunted runaways and now shields her fellow captives without complaint.",
+  "personality": "remorseful, quiet, protective, patient",
+  "expression": "a soft, sorrowful look, eyes slightly lowered, lips closed",
+  "face": "a Nordic face with pale, faintly freckled skin, broad high cheekbones, a straight strong nose and full, serious lips; muted green eyes under low, soft brows; smoky ash-brown hair, long and straight to the shoulder blades, tucked behind her ears",
   "body": "voluptuous",
-  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs; pale, even skin on her neck, hands and ankles",
+  "bodyText": "tall, with a very full bust, wide hips and soft, strong thighs; pale skin with faint freckles on her shoulders and forearms",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 174,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a roomy, cocoon-shaped ankle-length dress of washed-wine wool, its soft funnel neck folded loosely below the chin, wide batwing sleeves narrowing to frayed cinder-grey cuffs, two tallow patches at one hip, the rounded hem gathered in at the ankles; flat cinder-grey cloth shoes; only her hands and ankles show",
+  "clothes": "a loose, hip-length smock of oat-grey sacking with a deep, draped cowl collar and long sleeves frayed at the cuffs, over a full ankle-length skirt in three tiers of dried-plum and faded-pine cloth, patched at one knee; flat dried-plum cloth shoes; only her face, throat and hands show",
   "palette": [
    [
-    "washed wine",
-    "#7B4550"
+    "dried plum",
+    "#6B4A58"
    ],
    [
-    "cinder grey",
-    "#8B8987"
+    "oat grey",
+    "#A39C8E"
    ],
    [
-    "tallow",
-    "#D8CCB2"
+    "faded pine",
+    "#5C6F62"
    ]
   ],
-  "kit": "a pair of broad, sheltering wings made of crimson light, spreading from her open palms",
-  "variant": "crimson light wings",
-  "work": "Mage: weaves domes of crimson light that shield the tower's apprentices from stray spells",
+  "kit": "a wide casting net woven of glowing crimson light, spreading from her open palm",
+  "variant": "crimson light nets",
+  "work": "Mage: catches stray sparks of wild magic in a fine crimson net",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern",
   "disposition": "Resigned",
-  "before": "A court mage who served a cruel jarl",
+  "before": "A thief-taker who hunted runaway thralls for pay",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A thin loop of rough rope tied round her right wrist, with no chain.",
-  "jobPiece": "wings of crimson light",
+  "restraint": "A thin loop of rough rope tied round her right wrist, over the frayed sleeve cuff.",
+  "jobPiece": "net of crimson light",
   "keepsake": ""
  },
  {

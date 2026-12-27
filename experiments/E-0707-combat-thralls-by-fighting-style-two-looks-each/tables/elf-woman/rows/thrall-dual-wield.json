@@ -4,43 +4,43 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-2",
-  "name": "Elf harbour-smuggler thrall",
+  "name": "Elf love-poet thrall",
   "archetypeFamily": "lusty",
-  "twist": "A flushed, bold elf smuggler who fights with paired hook swords and flirts with every rival.",
-  "personality": "bold, flirtatious, merry, daring",
-  "expression": "a warm, inviting smile with parted lips and deeply flushed cheeks",
-  "face": "a sultry adult elf face with golden skin, deeply flushed cheeks and nose, pointed ears, high rounded cheekbones, a short straight nose and full, soft lips; dark cherry-red hair in big loose waves to mid-back, parted at one side; heavy-lidded hot amber eyes under arched dark-red brows",
+  "twist": "A blushing elf love poet who speaks her desires frankly and soon wins over her guards.",
+  "personality": "frank, flirtatious, warm, playful",
+  "expression": "a flushed, inviting smile with heavy-lidded eyes",
+  "face": "a sensual adult elf face with warm brown skin, a deep flush across the cheeks and nose, pointed ears, rounded high cheekbones, a softly curved nose and very full lips; champagne-blonde hair in thick, heavy curls to the waist; soft violet eyes with long lashes",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a soft narrow waist, wide hips and soft strong thighs, warm golden skin on the shoulders, back and legs",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, warm brown skin glowing on the bare shoulders, midriff and legs",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 166,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a short, ragged bib-apron dress of thick faded-cherry cotton, its broad lined bib low across the bust, tied behind the neck with dull-cream cloth, wrapping the hips to a big dull-cream knot at the back, with one large sackcloth-brown front pocket and a torn upper-thigh hem; snug sackcloth-brown shorts beneath; shoulders, arms, back, legs and feet bare",
+  "clothes": "a thick dusty-rose bed curtain, lined in faded ink blue, torn into two pieces: a firm, doubled band wrapped straight across the bust and knotted at the back, and a short wrapped skirt to the upper thigh over fitted ink-blue shorts, its hem edged in patchy tarnished-gold fringe; shoulders, midriff, legs and feet bare",
   "palette": [
    [
-    "faded cherry",
-    "#a34a50"
+    "dusty rose",
+    "#b5737f"
    ],
    [
-    "sackcloth brown",
-    "#8a7355"
+    "tarnished gold",
+    "#a98c4f"
    ],
    [
-    "dull cream",
-    "#d3c5a8"
+    "faded ink blue",
+    "#4d5a76"
    ]
   ],
-  "kit": "a matched pair of steel hook swords with curved hooked tips, crescent hand guards and grips bound in faded cherry cloth",
-  "variant": "paired hook swords",
+  "kit": "a matched pair of short iron batons with round ring guards and grips wrapped in ink-blue cloth",
+  "variant": "paired ring-guard batons",
   "disposition": "Charmer",
-  "before": "A harbour smuggler who fought off customs guards",
+  "before": "A poet who wrote love verses for taverns",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "light",
-  "restraint": "A broad flat iron collar around her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a pair of hook swords",
+  "restraint": "A rough dark iron cuff locked on each wrist, the two cuffs separate, with no chain on either.",
+  "jobPiece": "a pair of short iron batons",
   "keepsake": "",
-  "work": "Gladiator: hooks a rival's blade aside and winks at the cheering front row"
+  "work": "Gladiator: recites a love verse to her opponent, then disarms them with both batons"
  }
 ]

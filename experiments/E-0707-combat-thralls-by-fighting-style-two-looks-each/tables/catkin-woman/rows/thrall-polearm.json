@@ -48,43 +48,43 @@
   "group": "thrall-polearm",
   "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-polearm-2",
-  "name": "Catkin tournament-squire thrall",
+  "name": "Catkin armour-polisher thrall",
   "archetypeFamily": "hero worshipper",
-  "twist": "An eager catkin squire who found a new idol in the arena champion and copies her stance.",
-  "personality": "eager, admiring, loyal, hard-working",
-  "expression": "a bright, admiring smile with shining eyes",
-  "face": "a fresh, handsome adult face with light tan skin, a long clean jaw, high cheekbones, a narrow straight nose, a wide smiling mouth and level sandy brows; shining cornflower-blue eyes with slit pupils; sandy hair in a short, layered, windswept cut; sandy cat ears with white tips",
+  "twist": "An admiring catkin armour polisher who adores the arena champion and carefully studies every move she makes.",
+  "personality": "admiring, attentive, loyal, eager",
+  "expression": "a bright, admiring gaze with softly parted lips",
+  "face": "a graceful adult face with fair, lightly freckled skin, a long oval shape, a slim straight nose, soft cheekbones and fine ash-blonde brows; shining violet-grey eyes with slit pupils; long straight ash-blonde hair in a low tail, parted at the side; ash-grey cat ears",
   "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, light tan skin on her neck and hands; a slim sandy tail with a white tip",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, fair skin with faint freckles on her hands; a slim ash-grey tail",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 169,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "squire's half-plate over a padded skirt",
-  "clothes": "a scuffed squire's half-plate of pale steel, its plain closed breastplate and jointed belly plates buckled shut at the sides, small round shoulder plates and dented forearm guards over faded cornflower padded sleeves, a quilted cornflower skirt to mid-thigh, a faded lemon cloth sash, patched lemon hose and pale steel knee guards over flat brown boots",
+  "clothingSubtype": "fluted tournament plate with a hooped steel skirt",
+  "clothes": "an old foot-tournament armour in bright, dented steel: a slim fluted breastplate closed to a high steel collar, flaring from the waist into a bell-shaped skirt of overlapping steel hoops to mid-thigh; faded apricot quilted sleeves, full at the shoulder and patched at the elbows; close walnut wool hose, darned at one knee, and scuffed walnut ankle boots",
   "palette": [
    [
-    "pale steel",
-    "#b9c0c6"
+    "bright steel",
+    "#b4bcc2"
    ],
    [
-    "cornflower",
-    "#6f8fc4"
+    "faded apricot",
+    "#dea678"
    ],
    [
-    "faded lemon",
-    "#dccb7a"
+    "walnut",
+    "#5f4330"
    ]
   ],
-  "kit": "a partisan with a broad, tapering steel blade, two small side points and a blue-painted shaft",
-  "variant": "broad-bladed partisan",
+  "kit": "a slim awl pike, head-high, with a long needle-pointed steel spike, a small round handguard and a walnut shaft",
+  "variant": "awl pike",
   "disposition": "Devoted",
-  "before": "A squire to a famous tournament lancer",
+  "before": "An armoury maid who polished famous knights' armour",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a broad-bladed partisan",
+  "jobPiece": "a slim awl pike",
   "keepsake": "",
-  "work": "Gladiator: performs the champion's famous spear thrusts in the opening bouts"
+  "work": "Gladiator: thrusts her awl pike at a rival, copying the champion's favourite attack"
  }
 ]

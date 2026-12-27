@@ -4,44 +4,44 @@
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-1",
-  "name": "Dragonkin river-guide thrall",
+  "name": "Dragonkin coconut-picker thrall",
   "archetypeFamily": "genki",
-  "twist": "Splashing, cheering and quick to make friends, this dragonkin river guide shares every small victory with her otter.",
-  "personality": "cheerful, energetic, friendly, brave, generous",
-  "expression": "a wide, open-mouthed smile with bright, eager eyes",
-  "face": "a lively adult face with golden freckled skin, round cheekbones, a slightly upturned nose and a broad smiling mouth; sparkling green-blue eyes with slit pupils; bright lemon-blonde hair in two high, short bunched tails with loose damp strands; short, smooth, upswept aqua horns",
+  "twist": "Bright and tireless, this dragonkin coconut picker cheers up the whole barracks and fights beside her loyal mandrill.",
+  "personality": "bright, tireless, friendly, brave",
+  "expression": "a wide, open grin with sparkling eyes",
+  "face": "a lively adult face with deep golden-brown skin, high round cheekbones, a short broad nose and a wide, full-lipped mouth; sparkling yellow-hazel eyes with slit pupils; coppery brown hair in a short, springy mass of curls; short stout brown horns with yellow tips, raked back",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and strong round thighs; golden freckled skin, a heavy aqua dragon tail covered in scales with a low fin along the top",
+  "bodyText": "a firm hourglass figure, full bust, strong climber's thighs; deep golden-brown skin; heavy palm-green dragon tail covered in scales, with rounded plates along the top",
   "mark": "",
-  "heightCm": 169,
+  "heightCm": 168,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug dull-aqua sackcloth wrap tunic with short cap sleeves and a crossed neckline, drawn tight across the waist and tied in a big knot at one hip, its hem slanting from hip to thigh and bound in faded lemon tape; a narrow otter-brown sackcloth skirt to mid-calf with a frayed kick slit, bare feet",
+  "clothes": "a snug faded palm-green sackcloth blouse with short frayed sleeves and a round neckline, its front tails knotted tightly at the waist; a washed-yellow cloth wound close round the hips and tied at one side, over tight coconut-brown leggings ending in a ragged edge at the shin; one brown shoulder patch, bare feet",
   "palette": [
    [
-    "dull aqua",
-    "#6b9d99"
+    "faded palm green",
+    "#7d9460"
    ],
    [
-    "otter brown",
-    "#6e5140"
+    "coconut brown",
+    "#6b4a35"
    ],
    [
-    "faded lemon",
-    "#c9b970"
+    "washed yellow",
+    "#d0ae55"
    ]
   ],
-  "kit": "a large grown giant otter with sleek brown fur, a cream-blotched throat, strong webbed paws and sharp teeth",
-  "variant": "giant otter",
+  "kit": "a large grown mandrill with a bright blue-and-red face, thick olive-brown fur and a plaited rope collar",
+  "variant": "grown mandrill",
   "disposition": "Cheerful survivor",
-  "before": "A guide who led travellers through river rapids",
+  "before": "A coconut picker on a windy palm coast",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "A single frayed rope cord is tied round her bare left upper arm, just below the sleeve, with no chain.",
-  "jobPiece": "a grown giant otter",
-  "keepsake": "a faded lemon neckerchief",
-  "work": "Priest: sprinkles pilgrims with blessed river water, laughing while her otter carries the bowl"
+  "restraint": "A single frayed rope cord is tied snugly round her left upper arm.",
+  "jobPiece": "a large grown mandrill",
+  "keepsake": "",
+  "work": "Priest: hangs flower garlands high on the shrine beams with her mandrill's help"
  },
  {
   "kind": "thrall",

@@ -4,44 +4,44 @@
   "group": "thrall-holy",
   "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-holy-1",
-  "name": "Wolfkin paladin's-squire thrall",
+  "name": "Wolfkin temple-trumpeter thrall",
   "archetypeFamily": "hero worshipper",
-  "twist": "Asked what is right, this loyal wolfkin squire repeats her champion's words and follows them completely.",
-  "personality": "loyal, sincere, obedient, brave, unquestioning",
-  "expression": "a proud, earnest look with bright, certain eyes",
-  "face": "a clean-cut adult oval face with light golden skin, a straight nose, a firm chin, defined cheekbones and level apricot brows; bright blue eyes; apricot-blond hair in a neat, jaw-length knight's cut, parted at one side; upright apricot wolf ears with white inner fur",
+  "twist": "A devoted wolfkin temple trumpeter who reveres her warrior saint and trusts every command without question.",
+  "personality": "devoted, trusting, brave, disciplined, earnest",
+  "expression": "a proud, faithful smile with shining, upturned eyes",
+  "face": "a fine-boned adult face with rich dark brown skin, high rounded cheekbones, a softly broad nose, full lips and a firm chin; shining hazel eyes under slim arched brows; pale gold hair in close, neat rows of braids ending at the shoulders; upright pale gold wolf ears",
   "body": "slender",
-  "bodyText": "tall and lean with long legs, a narrow waist, firm shoulders and light muscle, light golden skin, a trim, well-brushed apricot wolf tail",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms and shoulders, smooth rich dark brown skin, a trim pale gold wolf tail",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 173,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "paladin's half-plate over a padded tunic",
-  "clothes": "a paladin's half-plate of tarnished silver steel with worn gold edging, a closed, fitted breastplate, dented round shoulder guards, forearm plates and knee plates, over a faded cobalt padded tunic to mid-thigh with a low round neckline, slim cobalt breeches and scuffed steel-capped grey boots; only her face, neck and hands show",
+  "clothingSubtype": "mail tunic under a feather-etched shoulder-and-chest plate",
+  "clothes": "a tarnished copper-toned mail tunic to the hip with elbow-length sleeves, under a closed pale steel plate that covers the shoulders and chest and is etched with rows of feathers, a dull violet wool skirt falling to mid-calf with a torn hem, plain steel shin guards over dark cloth boots; the etching rubbed faint, one shoulder dented",
   "palette": [
    [
-    "tarnished silver",
-    "#a2a8ae"
+    "copper",
+    "#a9694a"
    ],
    [
-    "faded cobalt",
-    "#3f5fa0"
+    "dull violet",
+    "#6a5a8c"
    ],
    [
-    "warm gold",
-    "#c9a24e"
+    "pale steel",
+    "#b1b6ba"
    ]
   ],
-  "kit": "a long, slender lance of solid golden-white light with a plain silver grip",
-  "variant": "lance of light",
+  "kit": "a long, curved silver war horn with a flared bell, sounding broad waves of golden holy light",
+  "variant": "silver war horn",
   "disposition": "Blind loyalty",
-  "before": "A squire to a celebrated paladin",
+  "before": "A trumpeter who marched behind a warrior saint",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A broad, flat iron collar sits round her bare neck above the breastplate, its front smooth and plain all the way round.",
-  "jobPiece": "a long lance of light",
-  "keepsake": "a scrap of her paladin's gold-edged white cloak, tied round one upper arm",
-  "work": "Priest: blesses kneeling fighters with her shining lance and her champion's words"
+  "restraint": "A smooth, close-fitting iron cuff sits round each wrist, the two separate and not joined to each other.",
+  "jobPiece": "a silver war horn",
+  "keepsake": "",
+  "work": "Priest: sounds the dawn hymn on her horn to call worshippers to prayer"
  },
  {
   "kind": "thrall",

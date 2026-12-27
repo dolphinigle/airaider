@@ -4,45 +4,45 @@
   "group": "thrall-natural-weapons",
   "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-natural-weapons-1",
-  "name": "Catkin whaler thrall",
+  "name": "Catkin canyon-bandit thrall",
   "archetypeFamily": "berserker",
-  "twist": "Loud and reckless, this catkin whaler loves a hard fight and charges in roaring every time.",
-  "personality": "loud, reckless, violent, fearless",
-  "expression": "a wild, roaring grin with blazing eyes",
-  "face": "a fierce, handsome adult lynx face with reddish-brown fur and small dark spots, tall black-tufted ears, a pale muzzle, a dark nose, the upper left fang broken short and blazing yellow eyes; wild, windblown dark-red hair growing out of his crown fur",
+  "twist": "A fierce catkin canyon bandit who fights in a blind fury and answers every order with a roar.",
+  "personality": "violent, furious, reckless, untamed",
+  "expression": "a wide, snarling roar with blazing eyes",
+  "face": "a fierce, handsome adult lynx face, silver-grey fur with faint dark spots, a white muzzle, tall black-tufted ears, a lean hard jaw, burning orange eyes, the upper left fang broken short; wild ash-white hair growing out of his crown fur in rough spikes",
   "body": "hunk",
-  "bodyText": "rangy, hard-muscled hunk furry build, broad shoulders, long powerful arms, tight abs, reddish-brown spotted fur, a pale furry chest, a short black-tipped tail",
+  "bodyText": "hard, athletic hunk furry build, wide shoulders, tight abs and strong thighs, silver-grey faintly spotted fur, a white furry chest, a short black-tipped tail",
   "mark": "fang or ear: upper left fang broken short",
-  "heightCm": 183,
+  "heightCm": 178,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a short sailcloth-grey kilt cut from an old sail, split up the left side to the upper thigh, its hem ragged and stained with faded rust, a flat faded-rust cloth belt knotted at the hip, tar-black cloth wraps bound round both ankles, bare chest, abs, arms and feet",
+  "clothes": "a short ragged skirt of knotted canyon-red cloth strips, uneven and frayed at the ends, over snug dull-aubergine shorts that end high on the thigh, a twisted dust-tan cloth belt, dusty tan cloth wraps bound round both shins and torn at the edges, bare feet, chest, abs and arms bare",
   "palette": [
    [
-    "sailcloth grey",
-    "#b5b0a2"
+    "canyon red",
+    "#a4553c"
    ],
    [
-    "tar black",
-    "#37322f"
+    "dust tan",
+    "#c9ab84"
    ],
    [
-    "faded rust",
-    "#9a5636"
+    "dull aubergine",
+    "#4a3b47"
    ]
   ],
-  "kit": "no weapon, his own long, hooked black claws on both hands for whirling slashes",
-  "variant": "whirling hand claws",
+  "kit": "no weapon, his own long hooked claws and strong fangs, the upper left one broken short",
+  "variant": "claws and bite",
   "disposition": "Violent",
-  "before": "A whaler on the cold northern seas",
+  "before": "A bandit who robbed tax wagons in the canyons",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "Thick rough rope is wrapped several times round his bare chest, the muscle swelling between the coils, with a dark iron fetter on each ankle over the wraps and a short chain joining them.",
-  "jobPiece": "his own hooked claws",
+  "restraint": "Thick rough rope winds several times round his bare chest, the muscle swelling between the coils and both arms left free, with a heavy dark iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "his own claws and fangs",
   "keepsake": "",
-  "work": "Gladiator: charges straight across the sand and shreds a shield with whirling claws"
+  "work": "Gladiator: charges low at armed rivals and claws their shields to splinters"
  },
  {
   "kind": "thrall",

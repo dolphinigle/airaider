@@ -4,43 +4,43 @@
   "group": "thrall-two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-heavy-2",
-  "name": "Wolfkin river-farm ploughwoman thrall",
+  "name": "Wolfkin road-builder thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A big, tender-hearted wolfkin ploughwoman who does as she is asked and worries about hurting anyone.",
-  "personality": "gentle, obedient, caring, worried, strong",
-  "expression": "a small, unsure smile with softly raised brows",
-  "face": "a grown woman's wide, open face with ruddy fair skin, wind-reddened cheeks, a strong square jaw, a short straight nose and soft pink lips; soft hazel eyes under thick blond brows; hay-blond hair in two thick low braids; cream wolf ears tilted outward",
+  "twist": "A patient, soft-voiced wolfkin road builder who follows orders quietly and slows her steps for tired captives.",
+  "personality": "patient, gentle, obedient, considerate",
+  "expression": "a soft, closed-mouth smile with lowered, kindly eyes",
+  "face": "a grown woman's wide, calm face with deep brown skin, round full cheeks, a broad low nose and a soft, generous mouth; warm brown eyes under thick straight brows; dark slate-grey hair in a thick rolled crown braid; slate-grey wolf ears",
   "body": "thick",
-  "bodyText": "very tall and heavy-set, with broad shoulders, big soft arms, a full bust, a round belly and wide hips; ruddy fair skin; a full cream wolf tail",
+  "bodyText": "tall, heavy-set and soft with a round belly, broad hips, thick thighs and strong rounded arms, deep brown skin; a heavy, thick-furred slate-grey wolf tail",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 177,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a wide, straight sleeveless pinafore of oat sackcloth to mid-calf, with broad shoulder straps, a square neck and big fern-green patches on the skirt, over a loose soil-brown shift with elbow-length sleeves; the hem frayed and earth-stained, forearms bare, flat rope-soled cloth shoes",
+  "clothes": "a loose limestone-grey sackcloth dress falling in three gathered tiers to mid-calf, with a wide flat square collar and long full sleeves gathered at the wrists, square brick-red patches on the skirt and one elbow, a frayed hem, a tar-brown cloth belt and plain tar-brown ankle boots",
   "palette": [
    [
-    "oat",
-    "#c9b68a"
+    "limestone grey",
+    "#b4ada0"
    ],
    [
-    "fern green",
-    "#6f8158"
+    "brick red",
+    "#97503f"
    ],
    [
-    "soil brown",
-    "#5a4534"
+    "tar brown",
+    "#43362e"
    ]
   ],
-  "kit": "a huge, broad greatsword with a blunt squared tip, a plain iron crossguard and a cord-wrapped grip",
-  "variant": "blunt-tipped greatsword",
+  "kit": "a huge paving rammer with a long timber shaft, a crossbar grip and a heavy iron foot",
+  "variant": "paving rammer",
   "disposition": "Docile",
-  "before": "A ploughwoman from a wide river farm",
+  "before": "A road builder who paved the king's highway",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A thin rope belt is tied loosely round her waist, with one small blank wooden tag hanging from the knot.",
-  "jobPiece": "a broad blunt-tipped greatsword",
-  "keepsake": "a faded green ribbon tied round the end of one braid",
-  "work": "Gladiator: knocks rivals down with the flat of her blade, then helps them up"
+  "restraint": "a soft rope cord tied loosely round her left wrist",
+  "jobPiece": "iron-footed paving rammer",
+  "keepsake": "",
+  "work": "Gladiator: slams her rammer into the sand and knocks armoured opponents off their feet"
  }
 ]

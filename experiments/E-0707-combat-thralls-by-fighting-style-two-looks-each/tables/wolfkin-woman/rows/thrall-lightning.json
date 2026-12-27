@@ -4,44 +4,44 @@
   "group": "thrall-lightning",
   "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-lightning-1",
-  "name": "Wolfkin mountain-courier thrall",
+  "name": "Wolfkin coffee-waitress thrall",
   "archetypeFamily": "genki",
-  "twist": "A quick, chattering wolfkin courier who bounds out of bed and cheers up tired fighters.",
-  "personality": "energetic, talkative, cheerful, brave",
-  "expression": "a wide, open-mouthed smile with sparkling eyes",
-  "face": "a bright, heart-shaped adult face with dark brown skin, sculpted cheekbones, a broad short nose, full lips and one small fang; large electric-blue eyes under quick arched brows; short, springy black curls with golden tips; black wolf ears",
+  "twist": "An energetic wolfkin coffee-house waitress who greets everyone loudly and brightens the whole barracks.",
+  "personality": "energetic, friendly, loud, cheerful, quick",
+  "expression": "a wide, beaming grin with sparkling eyes",
+  "face": "a bright, heart-shaped adult face with light golden skin, defined cheekbones, a small straight nose and a wide mouth with one small fang; vivid green eyes; bright orange hair in a short, flipped-out cut with a side fringe; perky orange wolf ears",
   "body": "slender",
-  "bodyText": "lean and long-legged with a narrow waist, light runner's muscle and firm calves, smooth dark brown skin, a black wolf tail with a golden tip",
+  "bodyText": "tall and slim with long quick legs, a narrow waist and lightly toned arms, smooth light golden skin, a springy bright orange wolf tail",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 169,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "courier's fitted jacket and leggings",
-  "clothes": "a faded courier-red wool jacket buttoned tight from hip to short stand collar, with sun-yellow piping along the seams and cuffs, darned elbows and one odd wooden button, over close-fitting dove-grey leggings scuffed at the knees, a narrow yellow cloth belt and worn, flat-soled red ankle boots",
+  "clothingSubtype": "coffee-house server's waistcoat and trousers",
+  "clothes": "a faded coffee-brown serving waistcoat buttoned close to the bust and waist, one button mismatched, over a snug lemon-cream shirt with a small turned-down collar and sleeves rolled to the elbow, slim plum trousers cropped above the ankle with one patched knee, and scuffed flat brown buckled shoes",
   "palette": [
    [
-    "faded courier red",
-    "#c4483a"
+    "faded coffee brown",
+    "#6b4a36"
    ],
    [
-    "sun yellow",
-    "#e8c04a"
+    "lemon cream",
+    "#eee0a0"
    ],
    [
-    "dove grey",
-    "#b3b0aa"
+    "plum",
+    "#6d3f5b"
    ]
   ],
-  "kit": "two slim, arm-long javelins made of crackling blue-white lightning",
-  "variant": "lightning magic, javelins",
+  "kit": "a round silver serving tray, spinning and charged with crackling yellow-white lightning round its rim",
+  "variant": "lightning magic, serving tray",
   "disposition": "Cheerful survivor",
-  "before": "A mountain courier who outran summer storms",
+  "before": "A waitress at a crowded city coffee house",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a pair of lightning javelins",
-  "keepsake": "a plain, blank brass courier's badge",
-  "work": "Mage: throws small lightning bolts into copper jars until every jar is charged"
+  "jobPiece": "a silver serving tray crackling with lightning",
+  "keepsake": "",
+  "work": "Mage: charges rows of glass storm jars with sparks from her spinning tray"
  },
  {
   "kind": "thrall",

@@ -4,43 +4,43 @@
   "group": "thrall-spirit-nature",
   "job": "Nature (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-nature-2",
-  "name": "Catkin palace-ceremony thrall",
+  "name": "Catkin head-gardener thrall",
   "archetypeFamily": "strict disciplinarian",
-  "twist": "An exacting catkin mistress of ceremonies whose crane spirit answers her smallest gesture without a mistake.",
-  "personality": "exacting, composed, disciplined, dutiful",
-  "expression": "a cool, attentive gaze, lips neatly closed",
-  "face": "a refined oval adult face with light skin, a smooth high forehead, a straight narrow nose and a small, firm muted-red mouth; long, level pale gold eyes with slit pupils under fine black brows; smooth black hair in a tight low bun; black cat ears with white tips",
+  "twist": "An exacting catkin head gardener who obeys at once and expects the same of her ivy spirit.",
+  "personality": "exacting, obedient, orderly, composed",
+  "expression": "a cool, appraising look, chin level, lips pressed neatly together",
+  "face": "a handsome, composed adult face with rich brown skin, broad high cheekbones, a short straight nose, full firm lips and smooth arched brows; cool grey-green eyes with slit pupils; dark bronze hair in a tight coil at the crown; upright bronze cat ears",
   "body": "curvy",
-  "bodyText": "an hourglass figure held very upright, a full bust, a clear waist and round hips, a long neck; light skin; a smooth black tail with a white tip",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, upright shoulders and capable hands; rich brown skin; a smooth, sleek bronze tail",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 171,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "palace ceremony gown",
-  "clothes": "a faded slate-blue wool ceremony gown falling in straight, pressed panels to the ankle, with a high buttoned collar, long straight sleeves ending in neatly darned paper-white cuffs, a flat muted-vermilion waistband with worn edges, a narrow white underskirt just showing at the hem, and flat slate-blue cloth shoes",
+  "clothingSubtype": "head gardener's buttoned dress with apron",
+  "clothes": "a faded bottle-green cotton gardener's dress, buttoned from its small turned-down collar to the calf-length hem and fitted at the waist, long sleeves with neatly darned cuffs, a terracotta neckerchief, a stained buff canvas bib apron with two deep pockets, thick buff stockings and scuffed brown ankle boots",
   "palette": [
    [
-    "slate blue",
-    "#56698a"
+    "bottle green",
+    "#2f5140"
    ],
    [
-    "paper white",
-    "#eeeae0"
+    "buff",
+    "#cdb385"
    ],
    [
-    "muted vermilion",
-    "#b9523f"
+    "terracotta",
+    "#b5623f"
    ]
   ],
-  "kit": "a slim white ceremonial wand with a vermilion silk tassel, and a softly glowing white crane spirit",
-  "variant": "ceremonial wand, crane spirit",
+  "kit": "long iron garden shears; a glowing green ivy spirit, its trailing vines neatly clipped into a slim heron's shape",
+  "variant": "garden shears, ivy spirit",
   "disposition": "Perfectly trained",
-  "before": "A palace mistress of ceremonies who trained attendants",
+  "before": "A head gardener who ran a duke's great gardens",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "white ceremonial wand",
+  "jobPiece": "long iron garden shears",
   "keepsake": "",
-  "work": "Priest: leads the daily offering rite, guiding every bow with her wand"
+  "work": "Priest: drapes the altar with fresh ivy garlands and trims every leaf even"
  }
 ]

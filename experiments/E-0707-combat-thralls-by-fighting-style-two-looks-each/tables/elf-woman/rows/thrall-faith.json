@@ -48,43 +48,43 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-2",
-  "name": "Elf tax-collector thrall",
+  "name": "Elf temple-thief thrall",
   "archetypeFamily": "penitent",
-  "twist": "A sorrowful elf who fights to keep her vows and accepts every hardship without complaint.",
-  "personality": "remorseful, quiet, devout, accepting",
-  "expression": "sad lowered eyes, brows slightly drawn, lips gently closed",
-  "face": "a long oval adult elf face with pointed ears, fair skin, high cheekbones, a slim straight nose and a small downturned mouth; sad, heavy-lidded deep-blue eyes; dark plum hair to mid-back, side-parted and tied low at the nape",
+  "twist": "A sorrowful elf temple thief who prays for forgiveness and accepts every hard bout quietly.",
+  "personality": "remorseful, quiet, humble, devout, enduring",
+  "expression": "lowered sad eyes, softly drawn brows, closed lips, a quiet acceptance",
+  "face": "a long, softly angular adult elf face with pointed ears, dusky grey-brown skin, high cheekbones, a slim straight nose and full, downturned lips; sad dark violet eyes with heavy lids under straight brows; pale sandy hair in two low, loose braids over her shoulders",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, smooth fair skin at the throat, collarbones and hands",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft strong thighs, smooth dusky grey-brown skin on her neck and calves",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 169,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug penitent's tunic of coarse brown sackcloth with a wide round neckline, a pointed hood set back, long tight sleeves, sides laced with ash-grey cord, and a ragged hem at the top of the thighs; narrow ash-grey wool hose with faded-violet patches; coarse brown cloth foot wraps",
+  "clothes": "a snug hip-length sackcloth shirt with a wide square neckline, taken in close at the waist, its long faded-madder sleeves laced with soot-brown cord from elbow to wrist; close calf-length soot-brown breeches laced down the outer sides over narrow strips of bare skin, one knee patched in madder, the hems frayed; bare feet",
   "palette": [
    [
-    "coarse brown",
-    "#7b634b"
+    "sackcloth",
+    "#a8987a"
    ],
    [
-    "ash",
-    "#a09b92"
+    "faded madder",
+    "#94564f"
    ],
    [
-    "faded violet",
-    "#75678a"
+    "soot brown",
+    "#4a403a"
    ]
   ],
-  "kit": "a long, thick ash-grey rope of large prayer knots, with strips of faded violet cloth caught in them",
-  "variant": "knotted vow rope",
+  "kit": "a wide two-handled silver offering cup, pale blessed water pouring from it into a soft curved shield",
+  "variant": "silver offering cup",
   "disposition": "Resigned",
-  "before": "A tax collector who ruined many poor farmers",
+  "before": "A thief who stole offerings from forest temples",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "middle",
-  "restraint": "Rough rope is wound several times round each wrist over the sleeve ends, a short length of the same rope joining the two, and a plain riveted iron collar sits round her bare neck, its front smooth and plain all the way round.",
-  "jobPiece": "a rope of knotted prayer vows",
+  "restraint": "A rough dark iron cuff sits on each wrist over the laced sleeve, the two joined by a chain, and a knotted rawhide cord collar circles her neck.",
+  "jobPiece": "two-handled silver offering cup",
   "keepsake": "",
-  "work": "Priest: ties visitors' promises into knotted cords and hangs them beside the altar"
+  "work": "Priest: pours blessed water over visitors' hands and prays for their forgiveness"
  }
 ]

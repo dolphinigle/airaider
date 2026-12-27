@@ -4,43 +4,43 @@
   "group": "thrall-bow",
   "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-bow-2",
-  "name": "Catkin archery-champion thrall",
+  "name": "Catkin marsh-fowler thrall",
   "archetypeFamily": "rival",
-  "twist": "A bitter catkin archery champion who begrudges her captors every victory and still refuses to lose.",
-  "personality": "competitive, bitter, proud, determined",
-  "expression": "a hard sidelong glare with tight lips and one brow raised",
-  "face": "an adult woman's face with fair skin, a long firm jaw, a slim straight nose, high cheekbones and thin arched brows; fierce green eyes with slit pupils; dark red hair in a sharp chin-length bob; upright dark red cat ears with black tips",
+  "twist": "A bitter catkin marsh fowler who envies the arena's favourites and practises until she can beat them.",
+  "personality": "bitter, competitive, proud, hard-working",
+  "expression": "a narrow, resentful sidelong glare with her lips pressed tight",
+  "face": "an adult woman's face with freckled fair skin, a firm angular jaw, a straight, slightly upturned nose and full, tight-set lips; sharp yellow-green eyes with slit pupils under low dark brows; dark brown hair in a high, blunt-cut ponytail; upright brown barred cat ears",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm archer's shoulders; fair skin on her neck and hands; a sleek dark red tail with a black tip",
+  "bodyText": "an hourglass figure, full bust, clear waist, round hips and firm shoulders; freckled fair skin on her collarbones and thighs; a brown barred tail",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 167,
   "clothingFamily": "skintight",
-  "clothingSubtype": "quilted doublet and close hose",
-  "clothes": "a faded emerald tournament doublet quilted in narrow upright channels, high-collared, long-sleeved and laced tight down both sides, ending at the hip over matching emerald hose fitted close to the leg and darned at one knee, a scuffed ivory arm guard on the left forearm, dark red lacing and worn dark red ankle boots",
+  "clothingSubtype": "close knit dress with thigh-high waders",
+  "clothes": "a skin-close dress of thick, opaque mallard-teal knit, faded at the elbows, with a wide boat neck, long narrow sleeves and a feather-white ribbed hem at mid-thigh, darned in white at one hip; a narrow mud-brown hide belt; a band of bare thigh above scuffed mud-brown thigh-high hide waders",
   "palette": [
    [
-    "faded emerald",
-    "#2f7a5a"
+    "mallard teal",
+    "#2f6f78"
    ],
    [
-    "ivory",
-    "#e6dcc3"
+    "mud brown",
+    "#6b5139"
    ],
    [
-    "dark red",
-    "#7c2430"
+    "feather white",
+    "#e8e4d8"
    ]
   ],
-  "kit": "a tall maple target bow with a dark red cord grip, and a slim hip quiver of ivory-fletched arrows",
-  "variant": "tall target bow",
+  "kit": "a slim fowling bow bound with brown cord, and a few fork-headed arrows with white feathers",
+  "variant": "slim fowling bow",
+  "work": "Marksman: splits tossed feathers with forked arrows to outshoot the crowd's favourite",
   "disposition": "Resentful",
-  "before": "A county archery champion with one great rival",
+  "before": "A marsh fowler who supplied a royal kitchen",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A hinged dark iron collar sits close round her neck, its front smooth and plain all the way round, and a rough iron cuff on each wrist is joined to the other by a long hanging chain.",
-  "jobPiece": "tall maple target bow",
-  "keepsake": "a tarnished silver arrow pin on her collar",
-  "work": "Marksman: splits the leading rival's arrow in the centre of the target"
+  "restraint": "Rough dark iron fetters close round both ankles over her waders, joined by a short chain, with a hinged iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "slim fowling bow",
+  "keepsake": ""
  }
 ]

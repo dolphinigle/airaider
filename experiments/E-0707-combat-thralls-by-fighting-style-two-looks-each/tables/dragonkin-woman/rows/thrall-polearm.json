@@ -4,87 +4,87 @@
   "group": "thrall-polearm",
   "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-polearm-1",
-  "name": "Dragonkin spear-sergeant thrall",
+  "name": "Dragonkin city-lamplighter thrall",
   "archetypeFamily": "old hand",
-  "twist": "Newcomers learn quickly from this seasoned dragonkin spear sergeant, who scolds them kindly and shares her bread.",
-  "personality": "seasoned, patient, frank, motherly",
-  "expression": "a wry, knowing half-smile with one brow raised",
-  "face": "a handsome mature face with weathered golden-tan skin, a broad firm jaw, full cheeks, a strong slightly arched nose and fine lines beside a generous mouth; warm hazel eyes with slit pupils; iron-grey hair in one thick braid over the shoulder; broad bronze horns curving back",
+  "twist": "A seasoned dragonkin lamplighter who has seen hard years and patiently shows newcomers how to last.",
+  "personality": "patient, seasoned, steady, kind",
+  "expression": "a calm, knowing half-smile",
+  "face": "a handsome, mature adult face with weathered golden-tan skin, full cheeks, a rounded nose and fine lines beside a wide mouth; warm hazel eyes with slit pupils; steel-grey hair in a short, full, wavy cut swept back; broad brass-coloured horns curving back",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, strong soft thighs and sturdy arms; weathered golden-tan skin; a thick bronze dragon tail covered in scales, with short spikes along the top",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; weathered golden-tan skin; a thick soot-black dragon tail covered in scales, its heavy tip glowing like an ember",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 173,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a hip-length jerkin cut from a faded olive army blanket, patched in rust brown at the ribs and buttoned snug over the bust and waist with plain wooden buttons; undyed linen shirt sleeves rolled above the elbow; close rust-brown knee breeches with frayed hems, linen shin wraps and worn flat hide shoes; forearms bare",
+  "clothes": "a snug wrap-over jacket cut from a faded brass-yellow blanket, crossed at the collarbones and bound flat with a broad smoky-blue cloth belt, its close sleeves singed at the cuffs; a narrow soot-black wool skirt to mid-calf with two smoky-blue patches; thick black stockings and low, worn hide boots",
   "palette": [
    [
-    "faded olive",
-    "#6f7050"
+    "faded brass yellow",
+    "#b3934f"
    ],
    [
-    "undyed linen",
-    "#c6b797"
+    "soot black",
+    "#34312f"
    ],
    [
-    "rust brown",
-    "#7d4c34"
+    "smoky blue",
+    "#64788a"
    ]
   ],
-  "kit": "a winged spear with a broad leaf-shaped blade, two short iron side lugs and a worn ash shaft",
-  "variant": "broad-bladed winged spear",
+  "kit": "a head-high lamplighter's pike with a brass spearhead, a small side hook and a burning wick below the point",
+  "variant": "lamplighter's pike",
   "disposition": "Enduring",
-  "before": "A spear sergeant who trained frontier recruits",
+  "before": "A lamplighter who walked an old city's streets",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "One broad flat band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round, with no chain.",
-  "jobPiece": "a broad-bladed winged spear",
+  "restraint": "One broad, flat band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a brass-headed lamplighter's pike",
   "keepsake": "",
-  "work": "Gladiator: holds charging rivals off with her spear while calling advice to younger fighters"
+  "work": "Gladiator: lights the arena's fire bowls mid-bout and holds opponents back with flame"
  },
  {
   "kind": "thrall",
   "group": "thrall-polearm",
   "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-polearm-2",
-  "name": "Dragonkin palace-sentinel thrall",
+  "name": "Dragonkin toll-officer thrall",
   "archetypeFamily": "kuudere",
-  "twist": "Precise, silent and perfectly composed, this dragonkin palace sentinel carries out each order the moment it comes.",
-  "personality": "precise, silent, composed, obedient",
-  "expression": "a level, unreadable gaze, lips lightly closed",
-  "face": "an adult oval face with cool ivory skin, high even cheekbones, a slim straight nose and a small, composed mouth; pale blue eyes with slit pupils; navy hair in a sleek chin-length bob with a straight fringe; short polished silver dragon horns angled back",
+  "twist": "Cool and exact, this dragonkin toll officer needs to hear an order once and wastes no words.",
+  "personality": "cool, exact, obedient, reserved",
+  "expression": "a level, unreadable look with closed lips",
+  "face": "a composed adult face with cool ivory skin, a softly squared chin, smooth cheeks, a small straight nose and even lips; light grey eyes with slit pupils under flat dark brows; green-black hair, side-parted, pinned into a smooth low roll; short straight pewter horns angled back",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; cool ivory skin; a heavy lapis dragon tail covered in smooth scales",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; cool ivory skin; a heavy bottle-green dragon tail covered in smooth scales",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 168,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "palace guard jacket with long uniform skirt",
-  "clothes": "a waist-length palace guard's jacket of faded lapis wool, cut tight, with a broad worn-white front panel between two rows of tarnished silver buttons, a standing collar, narrow sleeves with one darned cuff and tarnished silver shoulder cords; a straight, ankle-length lapis uniform skirt, smooth over the hips and deeply pleated behind; scuffed white ankle boots",
+  "clothingSubtype": "toll officer's fitted uniform",
+  "clothes": "a tight, sleeveless faded bottle-green wool tunic with a low stand collar and one straight row of dull pewter buttons, buff shoulder tabs rubbed thin at the edges, close buff shirt sleeves with darned elbows, a narrow pewter-buckled belt, a slim bottle-green skirt to the knee, dark grey stockings and scuffed black ankle boots",
   "palette": [
    [
-    "faded lapis",
-    "#40598a"
+    "faded bottle green",
+    "#3f6151"
    ],
    [
-    "worn white",
-    "#d8d5cb"
+    "buff",
+    "#c9b48c"
    ],
    [
-    "tarnished silver",
-    "#8d9193"
+    "dull pewter",
+    "#83878a"
    ]
   ],
-  "kit": "a head-high spear with a slim steel point crossed by two short side blades, on a dark blue shaft",
-  "variant": "cross-bladed spear",
+  "kit": "a head-high ranseur with a long narrow point, two curved side blades and a straight dark-green shaft",
+  "variant": "ranseur",
   "disposition": "Perfectly trained",
-  "before": "A ceremonial sentinel at a southern palace",
+  "before": "A canal toll officer who checked passing barges",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a cross-bladed spear",
+  "jobPiece": "a ranseur with two side blades",
   "keepsake": "",
-  "work": "Gladiator: turns aside every blow with small, exact spear parries before the silent stands"
+  "work": "Gladiator: catches a rival's blade between her side blades and disarms on command"
  }
 ]

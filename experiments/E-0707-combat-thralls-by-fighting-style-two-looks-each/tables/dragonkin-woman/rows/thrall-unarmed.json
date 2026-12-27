@@ -15,8 +15,8 @@
   "mark": "",
   "heightCm": 177,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "two-piece wrestling kit",
-  "clothes": "a two-piece wrestling kit of thick, faded royal-blue cotton: a firm, lined cropped top with wide shoulder straps and worn-yellow edging, and high-waisted, short-legged trunks with a yellow side stripe and one mended seam; scuffed white knee boots laced with blue cord; shoulders, arms, midriff and thighs bare",
+  "clothingSubtype": "one-shouldered crop top with a wound grappling girdle",
+  "clothes": "a thick, faded royal-blue canvas grappling girdle wound in broad flat coils round the hips over short, close blue breeches, knotted behind above the tail; a cropped one-shouldered top of scuffed white canvas, firmly lined and laced down one side with worn yellow cord; midriff, legs and feet bare",
   "palette": [
    [
     "faded royal blue",
@@ -48,43 +48,43 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Dragonkin hammock-weaver thrall",
+  "name": "Dragonkin hot-spring-keeper thrall",
   "archetypeFamily": "lazy / laid-back",
-  "twist": "Arena drums barely wake this unhurried dragonkin hammock weaver, who topples her rivals with one lazy push.",
-  "personality": "unhurried, easy-going, good-natured, unshakable",
-  "expression": "a sleepy half-smile under heavy eyelids",
-  "face": "an adult dragonkin woman's long oval face with olive skin, wide cheekbones, a gently arched nose and full, lazily smiling lips; half-closed honey eyes with slit pupils; long, messy, wavy moss-green hair falling over one eye; smooth dark-olive horns lying back along her head",
+  "twist": "Easy-going to the bone, this dragonkin hot-spring keeper hugs her rivals until they give up.",
+  "personality": "easy-going, drowsy, friendly, unhurried",
+  "expression": "a sleepy, contented smile with half-closed eyes",
+  "face": "a soft, rounded adult face with rosy olive skin, a short broad nose, full lips and heavy eyelids; drowsy brown eyes with slit pupils; long, damp-looking clay-pink hair piled in a loose topknot with falling strands; smooth stone-grey horns lying low and back",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist, wide hips and heavy, strong thighs; olive skin, a thick moss-green dragon tail covered in smooth scales",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and rounded arms; rosy olive skin; a thick steam-blue dragon tail covered in smooth scales",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 178,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a loose practice jacket of coarse faded-sage hammock cloth with hemp-cream stripes, crossed low over the front to show cleavage, its wide sleeves hanging to the elbow in knotted cream fringe, held by a thick plaited hemp belt; short dusty-mauve breeches with frayed edges at the upper thigh, legs bare, bare feet",
+  "clothes": "a sleeveless cowl-necked top draped from one old steam-blue waffle-weave bath sheet, its deep loose folds falling low to show cleavage over a firm clay-pink under-band, its frayed fringe ending at the waist; full wet-stone-grey balloon breeches gathered at mid-thigh with clay-pink cord, one steam-blue patch; bare arms, calves and feet",
   "palette": [
    [
-    "faded sage",
-    "#8c9678"
+    "steam blue",
+    "#8fa6b0"
    ],
    [
-    "hemp cream",
-    "#c9ba98"
+    "clay pink",
+    "#b88474"
    ],
    [
-    "dusty mauve",
-    "#86697a"
+    "wet stone",
+    "#5b5f60"
    ]
   ],
-  "kit": "no weapon, only her bare open hands for soft palm pushes and slow, heavy trips",
-  "variant": "palm pushes and trips",
+  "kit": "no weapon, only her bare hands and strong arms for slow bear hugs and full-weight pins",
+  "variant": "bear-hug wrestling",
   "disposition": "Unruffled",
-  "before": "A hammock weaver from a warm fishing port",
+  "before": "A hot-spring keeper at a quiet mountain inn",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "A thin hammered iron collar sits loosely round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "her bare open hands",
+  "restraint": "A thin hammered ring of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "bare hands, no weapon",
   "keepsake": "",
-  "work": "Gladiator: topples charging rivals into the sand with one slow, heavy push"
+  "work": "Gladiator: squeezes a charging wrestler in a slow bear hug until he yields"
  }
 ]

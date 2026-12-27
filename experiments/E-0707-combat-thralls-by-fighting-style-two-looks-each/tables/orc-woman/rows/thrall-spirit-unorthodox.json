@@ -4,43 +4,43 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-2",
-  "name": "Orc puppet-mender thrall",
+  "name": "Orc haunted-manor maid thrall",
   "archetypeFamily": "dojikko / anxious klutz",
-  "twist": "A timid orc puppet mender who jumps at shouting and apologises to guards and ghosts alike.",
-  "personality": "timid, gentle, apologetic, clumsy, skilled with her hands",
-  "expression": "worried upturned brows, a small nervous smile, lips slightly parted",
-  "face": "a gentle adult orc face with pale celery-green skin, a narrow jaw, soft hollows under high cheekbones, a long slim nose, a thin uncertain mouth, two slender little tusks, drooping pointed ears, worried turquoise eyes, short fluffy lilac hair with stray cowlicks",
+  "twist": "An easily startled, clumsy orc manor maid who trusts her old household ghosts to keep her safe.",
+  "personality": "nervous, clumsy, gentle, dutiful, trusting",
+  "expression": "brows raised in worry, lips slightly parted, an uneasy glance to one side",
+  "face": "an adult orc woman's face with pale duck-egg green skin, a long delicate oval shape, fine high cheekbones, a slim straight nose, soft lips over two small slender tusks, pointed ears, wide grey-violet eyes, mousy brown hair in a slipping bun with loose strands",
   "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, slim shoulders, long careful fingers, light muscle, pale celery-green skin",
+  "bodyText": "tall and willowy, long legs, a narrow waist, graceful shoulders, light muscle on the arms, smooth pale duck-egg green skin",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 176,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "an oversized, shin-length dress pieced from broad panels of dusty-aqua and faded-plum velvet stage curtain, with a high gathered neck, wide sleeves falling past the knuckles, a candle-cream curtain cord tied loosely at the waist, one crooked seam and a ragged hem with a few tassels left, bare feet; only her face, fingertips and ankles show",
+  "clothes": "a loose floor-length gown sewn from old dust-white furniture sheets, its high neck gathered with a pewter-blue cord, long full sleeves tied at the wrists, an elbow-length capelet edged in frayed old-gold curtain braid, two large pewter-blue patches on the skirt, an uneven ragged hem over flat grey cloth shoes",
   "palette": [
    [
-    "dusty aqua",
-    "#7fa9a8"
+    "dust white",
+    "#dfdacd"
    ],
    [
-    "faded plum",
-    "#7a5068"
+    "pewter blue",
+    "#7d8fa3"
    ],
    [
-    "candle cream",
-    "#f0e2bd"
+    "old gold",
+    "#b39a5b"
    ]
   ],
-  "kit": "a small, forearm-high haunted wooden knight puppet with chipped silver paint, a thin wooden sword and glowing aqua eyes",
-  "variant": "haunted knight puppet",
+  "kit": "a great iron ring, wide as a dinner plate, hung with haunted old keys trailing pale ghost wisps",
+  "variant": "haunted key ring",
   "disposition": "Fearful",
-  "before": "A puppet mender for a travelling theatre",
+  "before": "A chambermaid who cleaned a haunted manor's closed rooms",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A single soft, cloth-wrapped cord is tied loosely round her right wrist, with nothing hanging from it.",
-  "jobPiece": "a haunted wooden knight puppet",
+  "restraint": "A thin collar of rough hide, tied with cord at the nape, sits round her neck just above the gown's gathered edge, its front smooth and plain all the way round.",
+  "jobPiece": "a great iron ring of haunted keys",
   "keepsake": "",
-  "work": "Priest: mends broken spirit puppets so their restless ghosts can sleep"
+  "work": "Priest: soothes restless house ghosts with whispered prayers and a small bowl of incense"
  }
 ]

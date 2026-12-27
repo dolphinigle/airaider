@@ -4,44 +4,43 @@
   "group": "thrall-ranged-unorthodox",
   "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-ranged-unorthodox-2",
-  "name": "Dragonkin street-conjurer thrall",
+  "name": "Dragonkin map-swindler thrall",
   "archetypeFamily": "trickster",
-  "twist": "Smiles come easily to this sly dragonkin street conjurer, who watches the keys while others watch her hands.",
-  "personality": "sly, observant, patient, charming",
-  "expression": "a small, knowing smile with a sideways glance",
-  "face": "a narrow, fox-like adult face with light beige skin, sharp cheekbones, a slim pointed nose and thin arched brows; uneven jaw-length hair, plum on one side and pale lime on the other; thin, smooth plum horns curving back close to the skull; sly lime eyes with slit pupils",
+  "twist": "A smooth-talking dragonkin map swindler who charms her guards, watches everything and waits for her chance.",
+  "personality": "smooth-talking, watchful, patient, charming, sly",
+  "expression": "a soft, closed-lipped smile with sharp, measuring eyes",
+  "face": "a fine-boned adult face with warm beige skin, high cheekbones, a long slim nose and a neat, narrow chin; dark raspberry hair, jaw-length and wavy, swept to one side; slim, smooth parchment-pale horns angled back; bright grey-green eyes with slit pupils",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light, supple muscle; light beige skin, a long plum dragon tail covered in scales, heavy at the base, with short spikes",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; warm beige skin, a long verdigris dragon tail covered in scales, heavy at the base, with a low crest",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 174,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a close long-sleeved top pieced from large, uneven scraps of dull plum and faded lime cloth, cut slantwise to leave one shoulder bare, wound at the waist with a smoke-black cloth band; snug smoke-black hose with a lime patch on one thigh and a plum patch on the other knee, frayed ankles, soft black cloth shoes",
+  "clothes": "a close, long-sleeved top of faded verdigris sackcloth, high at the neck with both shoulders cut bare, tied snug at the waist with dull-raspberry cord; a narrow parchment wrap skirt slanting from knee to mid-thigh, its hem frayed and one raspberry patch at the hip; parchment cloth strips bound round the shins, flat verdigris cloth shoes",
   "palette": [
    [
-    "dull plum",
-    "#6a4a68"
+    "faded verdigris",
+    "#5e8577"
    ],
    [
-    "faded lime",
-    "#96a05a"
+    "dull raspberry",
+    "#9a4f66"
    ],
    [
-    "smoke black",
-    "#37333a"
+    "parchment",
+    "#cfc09c"
    ]
   ],
-  "kit": "a large plum-painted wooden diabolo with sharpened steel rims, and two short black sticks joined by a strong cord",
-  "variant": "steel-edged diabolo",
+  "kit": "a handful of sharp-pointed iron spinning tops and a long braided whipcord with a short wooden grip",
+  "variant": "whipcord spinning tops",
   "disposition": "Schemer",
-  "before": "A street conjurer who passed messages for smugglers",
+  "before": "A swindler who sold false treasure maps in harbour inns",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "A hinged iron collar, rough and dark, closes round her throat, its front smooth and plain all the way round.",
-  "jobPiece": "her steel-edged diabolo, sticks and cord",
+  "restraint": "One broad, rough dark iron cuff is locked round her right wrist, with no chain.",
+  "jobPiece": "her iron spinning tops and whipcord",
   "keepsake": "",
-  "wings": "",
-  "work": "Marksman: slings her spinning diabolo from its cord to cut hanging ropes one by one"
+  "work": "Marksman: whips spinning tops across a long table to knock down numbered pegs"
  }
 ]

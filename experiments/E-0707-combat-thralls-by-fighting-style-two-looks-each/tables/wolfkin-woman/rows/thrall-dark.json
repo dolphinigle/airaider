@@ -48,43 +48,43 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-2",
-  "name": "Wolfkin night-gardener thrall",
+  "name": "Wolfkin sundial-keeper thrall",
   "archetypeFamily": "otaku / NEET",
-  "twist": "A reclusive wolfkin night-flower gardener who blushes at crowds and relaxes only when talking about plants.",
-  "personality": "reclusive, shy, knowledgeable, gentle",
-  "expression": "a shy, sideways look with a deep blush",
-  "face": "a long, delicate adult face with cool beige skin, a slim jaw, a narrow nose, thin lips and a blush across the cheekbones; pale aqua eyes under a heavy fringe; long dark moss-green hair, half tied up; moss-green wolf ears with ruffled fur",
+  "twist": "A bashful wolfkin sundial keeper who loves studying shadows and speaks softly when anyone asks about them.",
+  "personality": "shy, studious, gentle, observant",
+  "expression": "a small, bashful smile with a warm blush",
+  "face": "a soft heart-shaped adult face with fair beige skin, a faint blush, a neat rounded nose and full, shy lips; honey-gold eyes under a heavy fringe; soft, shaggy dark moss-green hair to the jaw; moss-green wolf ears with cream inner fur",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, cool beige skin, slim forearms and long fingers, a ruffled moss-green wolf tail",
+  "bodyText": "a slim, long-legged figure with a narrow waist, gentle curves and light muscle, smooth fair beige skin, a fluffy, low-hanging moss-green wolf tail",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 165,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "estate gardener's pinafore dress",
-  "clothes": "a faded plum cotton gardener's pinafore dress falling straight to mid-calf, with broad shoulder straps, a high square bib and big patched tool pockets, over a loose pale-aqua blouse with a small round collar and full sleeves rolled to the elbow, the hem stained with soil, and worn soil-black clogs",
+  "clothingSubtype": "observatory keeper's smock and trousers",
+  "clothes": "a loose, thigh-length observatory keeper's smock in dusty-mauve wool, faded at the shoulders, with a round buttoned collar and turned-back cuffs in pale sun yellow and two deep, sagging front pockets, over baggy slate trousers patched at one knee and gathered above bare ankles, and flat slate cloth shoes",
   "palette": [
    [
-    "faded plum",
-    "#6f4a68"
+    "dusty mauve",
+    "#8e7280"
    ],
    [
-    "pale aqua",
-    "#8fc2bd"
+    "pale sun yellow",
+    "#e3cc84"
    ],
    [
-    "soil black",
-    "#2e2927"
+    "slate",
+    "#464c57"
    ]
   ],
-  "kit": "curling black vines of living shadow with dark, half-open flowers, growing from a small clay pot",
-  "variant": "shadow magic, shadow vines",
+  "kit": "a palm-wide bronze hand sundial with a tall pointer that casts long, blade-shaped shadows",
+  "variant": "shadow magic, hand sundial",
   "disposition": "Shy",
-  "before": "A gardener who grew night-blooming flowers for an estate",
+  "before": "A sundial keeper at a royal observatory",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin cord with a small blank wooden tag is tied round her left ankle.",
-  "jobPiece": "a clay pot of shadow vines",
+  "restraint": "A soft cord with a small blank wooden tag is tied round her left ankle.",
+  "jobPiece": "a bronze hand sundial",
   "keepsake": "",
-  "work": "Mage: grows shadow vines over the shelves to shade potions that light would spoil"
+  "work": "Mage: coaxes long shadows off a bronze sundial and folds them into glass jars"
  }
 ]

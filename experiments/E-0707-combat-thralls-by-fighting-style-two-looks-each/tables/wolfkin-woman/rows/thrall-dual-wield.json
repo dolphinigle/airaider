@@ -4,44 +4,44 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-1",
-  "name": "Wolfkin stage-magician thrall",
+  "name": "Wolfkin map-swindler thrall",
   "archetypeFamily": "trickster",
-  "twist": "A sly, charming wolfkin stage magician whose clever hands are always one move ahead of her captors.",
-  "personality": "sly, charming, quick-witted, patient",
-  "expression": "a sly, crooked smile with one raised brow",
-  "face": "a grown woman's long, elegant face with fair skin, a slim straight nose, a smooth narrow jaw and expressive lips; heavy-lidded rosy pink eyes under high arched brows; silver-lilac hair in a slanted bob, longer on one side; silver wolf ears",
+  "twist": "A smooth-talking wolfkin map seller who jokes with every guard and patiently plans her way out.",
+  "personality": "charming, quick-witted, patient, sly",
+  "expression": "a crooked, friendly smile with watchful, half-narrowed eyes",
+  "face": "a grown woman's lean, heart-shaped face with bronze skin, freckles across the cheeks, a slightly upturned nose and a wide, full-lipped mouth; bright orange-amber eyes; dark teal hair in a slanted cut, short on one side and chin-length on the other; dark teal wolf ears",
   "body": "slender",
-  "bodyText": "tall and willowy with long legs, a narrow waist, a smooth bare back and slim, nimble hands, fair skin; a sleek silver wolf tail",
+  "bodyText": "slim and supple with long legs, a narrow waist, a smooth bare back and lightly muscled arms, freckled bronze skin; a narrow, lively dark teal wolf tail",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 168,
   "clothingFamily": "revealing",
-  "clothingSubtype": "bare-backed magician's tailcoat",
-  "clothes": "a scuffed black magician's tailcoat with satin lapels, cut away behind to leave the whole back bare, its two long tails frayed at the ends; worn open over a firmly boned faded-lilac satin bodice with a low straight neckline and tarnished silver buttons; slim black trousers rubbed shiny at the knees, black heeled ankle boots",
+  "clothingSubtype": "halter one-piece with a bare back",
+  "clothes": "a one-piece of faded coral linen with a firm, lined halter bodice tied behind the neck, the back bare to the waist, and wide flowing trouser legs frayed at the hems and patched in ink blue at one knee; a broad parchment-coloured waist sash, flat ink-blue cloth shoes; shoulders and arms bare",
   "palette": [
    [
-    "stage black",
-    "#262329"
+    "faded coral",
+    "#c9705a"
    ],
    [
-    "faded lilac",
-    "#a58bc0"
+    "parchment",
+    "#e2d1a4"
    ],
    [
-    "tarnished silver",
-    "#9a9a9d"
+    "ink blue",
+    "#2f3f5e"
    ]
   ],
-  "kit": "a matched pair of three-pronged steel sai with lilac cloth-wrapped grips",
-  "variant": "paired sai",
+  "kit": "a matched pair of punch daggers with broad triangular steel blades and crossbar grips wrapped in ink-blue cord",
+  "variant": "paired punch daggers",
   "disposition": "Schemer",
-  "before": "A stage magician who toured the royal fairs",
+  "before": "A swindler who sold false treasure maps to sailors",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "a rough iron manacle on each wrist, joined by one long, slack iron chain that lets her arms spread wide",
-  "jobPiece": "a pair of three-pronged sai",
-  "keepsake": "a silver conjuring coin on a thin cord round her neck",
-  "work": "Gladiator: twists swords out of rivals' hands with her sai and bows grandly"
+  "restraint": "A rough iron manacle closes round each bare wrist, the two joined by a long, loose iron chain, with a thin iron collar round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of broad-bladed punch daggers",
+  "keepsake": "a small brass compass on a cord",
+  "work": "Gladiator: lures an opponent into a false opening, then strikes with both punch daggers"
  },
  {
   "kind": "thrall",

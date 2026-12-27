@@ -4,50 +4,50 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-1",
-  "name": "Nordic pilgrim-ship helmsman thrall",
+  "name": "Nordic mountain-porter thrall",
   "archetypeFamily": "stoic warrior",
-  "twist": "Silent and unshaken, this Nordic pilgrim-ship helmsman prays through every bout and never gives ground.",
-  "personality": "silent, steadfast, devout, enduring",
-  "expression": "a calm, level stare with a firmly closed mouth",
-  "face": "a Nordic face with ruddy, wind-burned fair skin, a broad heavy brow, a strong high-bridged nose and weathered high cheekbones; deep-set steel-blue eyes; ash-blond hair in two long braids, one holding an amber bead; a thick square ash-blond beard",
+  "twist": "A hardy Nordic mountain porter who bears every hardship calmly and draws his strength from prayer.",
+  "personality": "calm, hardy, devout, patient",
+  "expression": "a calm, level gaze with a firm closed mouth",
+  "face": "a Nordic face with ruddy, frost-weathered fair skin, wide cheekbones, a short broad nose and fine weather lines beside deep-set grey-green eyes; silver-blond hair loose to the shoulders; a broad full silver-blond beard with two thin braids",
   "body": "bear",
-  "bodyText": "a massive, burly build with a broad hairy chest, thick belly and heavy thighs, ruddy fair skin, a bold black sea serpent tattoo coiled round the right arm and shoulder",
-  "mark": "tattoo: a bold black sea serpent coiled round the right arm and shoulder",
-  "heightCm": 190,
+  "bodyText": "a huge, heavy build with a thick chest, solid round belly and massive thighs, ruddy fair skin under thick silver-blond body hair, black mountain-peak tattoo round the left shoulder",
+  "mark": "tattoo: bold black mountain peaks banded round the left shoulder and upper arm",
+  "heightCm": 188,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug sailcloth loincloth patched in tar-red and bleached diamonds, laced closed at both hips with deep-sea-grey cord, its waistband flat with nothing hanging from it and its edges frayed, deep-sea-grey cloth wraps from wrist to elbow, his chest, belly, thighs and calves bare, bare feet",
+  "clothes": "snug knitted wool drawers in faded pine green, ending at mid-thigh and darned across both legs in broad undyed-wool bands, with a flat ribbed waistband and nothing hanging from it, ragged juniper-berry-blue felt boots to mid-calf with matted undyed fur tops, his chest, belly, arms and thighs bare",
   "palette": [
    [
-    "tar red",
-    "#83463b"
+    "faded pine green",
+    "#56694f"
    ],
    [
-    "bleached sailcloth",
-    "#d0c7b2"
+    "undyed wool",
+    "#cfc4aa"
    ],
    [
-    "deep sea grey",
-    "#4f5d66"
+    "juniper-berry blue",
+    "#4c5674"
    ]
   ],
-  "kit": "a forearm-long bronze votive ship relic with a small burner in its hull, trailing pale incense smoke",
-  "variant": "votive ship relic",
-  "work": "Priest: blesses departing travellers with incense smoke and a low sea prayer",
+  "kit": "a thick cord-bound bundle of smouldering juniper branches, its sacred grey smoke rising as a shielding wall",
+  "variant": "smouldering juniper bundle",
   "heritage": "nordic",
-  "skin": "fair, ruddy and wind-burned",
+  "skin": "fair, ruddy",
   "dress": "northern",
   "bodyHair": "standard",
   "disposition": "Enduring",
-  "before": "A helmsman who sailed pilgrims to island shrines",
+  "before": "A porter who carried pilgrims' loads to a mountain shrine",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "One heavy dark chain runs over his left shoulder and under his right arm, taut across his bare chest, with a broad smooth-fronted iron collar round his neck and a separate rough iron cuff on each wrist, the two cuffs not joined.",
-  "jobPiece": "bronze votive ship relic",
-  "keepsake": "an amber bead braided into his hair",
-  "lowerGarment": "a snug sailcloth loincloth patched in tar-red and bleached diamonds"
+  "restraint": "A heavy iron chain crosses his bare chest and back, over the left shoulder and under the right arm, a broad iron collar with a smooth, plain front sits round his neck, and a separate rough iron cuff sits on each wrist, not joined.",
+  "jobPiece": "bundle of smouldering juniper branches",
+  "keepsake": "",
+  "work": "Priest: wafts sacred juniper smoke slowly over each worshipper to cleanse them",
+  "lowerGarment": "snug knitted wool drawers in faded pine green"
  },
  {
   "kind": "thrall",
