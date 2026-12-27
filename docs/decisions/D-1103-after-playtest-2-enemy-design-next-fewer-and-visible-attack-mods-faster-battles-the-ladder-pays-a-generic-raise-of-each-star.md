@@ -5963,3 +5963,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2996. **v6, two to-dos: an icon for each rarity of an item (FT-151), and concept art for the Bestiary and the Inventory (FT-152) (2026-12-27, the designer).** Verbatim: "add a todo: items like haling potion that have different rarities shouldhave different icons too" and "add a todo: concept art for bestiary and inventory" The Inventory was "needs none" in the concept art directory (point 2389); now it is to do.
 
 2998. **Every goal path pays the same number of points (2026-12-27, the designer, on E-0696 round 8; FT-132).** "all should award same number of point". *Claude's:* 3 points each: any 20 paths reach the target of 100, all 42 reach 166 ("about 160", point 2923).
+
+2999. **The goal step "Send two together" goes: it is obvious (2026-12-27, the designer, on E-0696; FT-132).** "the "send two together" is not necessary i think, thats obvious."
