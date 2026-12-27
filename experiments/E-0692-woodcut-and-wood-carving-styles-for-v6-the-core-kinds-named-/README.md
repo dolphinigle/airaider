@@ -26,6 +26,8 @@ The page: https://claude.ai/artifact/Ws4jHruuqTpQtdtw7MKkS1 (slug `f1d681ff-d646
 
 "All looks fine to me" (point 2895): the vivid styles are accepted, older concept pictures stay. The animal is only the merc's subject, so the three buildings were drawn again with their things alone and growing from the lower right corner (`prompts/bg2-*`), shown on three sheet shapes beside the old all-round layout. Both settled (point 2896): one corner, or two woodcuts in two corners; 200 adverts, 100 small news, 50 large newspaper pictures (FT-147).
 
+The two-corner version, asked for by the designer ("umm my suggesiton about having two woodcuts, one bottom right one top left what happens to it"), is drawn for the same three buildings (`prompts/tl-*`, the lower right drawing attached, printed at 78% of the sheet's height) and shown beside the other two layouts. Waiting: one corner or two as the standard.
+
 ## Next
 
 FT-141 (50 building backgrounds) and FT-147 (350 newspaper pictures): each a table first. E-0690 goes on.
