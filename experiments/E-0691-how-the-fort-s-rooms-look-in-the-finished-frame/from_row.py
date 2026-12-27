@@ -23,21 +23,22 @@ def places(b, p, z, front, men, far=False, mid=False):   # [(x %, depth, facing)
     return [(round(x), q, face(x)) for x, q in zip(X, D)], round(d), (round(c[0]), round(c[1]))
 def row(b, t, below=False):
     r = W.rows(below)[b, t]; (big, p), z = r['big'][0], r['size']; L, d, c = places(b, p, z, r['fk'], r['men'], r['open'] == 'far', any(q == 'M' for _, q in r['big'][1:])); far = r['open'] == 'far'
-    r.update(space=r['space'], big=' ; '.join(x for x, _ in r['big']), say='. '.join(x for x, _ in r['big'])+'.', n=len(r['big']), things=', '.join(r['things']) or 'none', clear=f'{c[0]}-{c[1]}', people=[[x, *O.SIZE[q], int(f == 'l')] for x, q, f in L], deco=[d, 78, 96 if r['fk'] else 90, 0], pos=p, z=z, where=[q for _, q in r['big']])
+    r.update(space=r['space'], big=' ; '.join(x for x, _ in r['big']), focal=r['big'][0][0]+'.', second=''.join(x+'. ' for x, _ in r['big'][1:]), say='. '.join(x for x, _ in r['big'])+'.', n=len(r['big']), things=', '.join(r['things']) or 'none', clear=f'{c[0]}-{c[1]}', people=[[x, *O.SIZE[q], int(f == 'l')] for x, q, f in L], deco=[d, 78, 96 if r['fk'] else 90, 0], pos=p, z=z, where=[q for _, q in r['big']])
     r['wide'] = z == 'w' and p in ('L', 'BL', 'R', 'BR'); r['oval'] = (66, 72) if r['wide'] and p[-1] == 'R' else (34, 72) if r['wide'] else None; r['oval'] or r.pop('oval')
     r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
 def far_mid(r): return r['open'] == 'far' and r['pos'][0] == 'B' and 'M' in r['where']
-def floor(r):   # which part of the floor stays empty, and where things may stand
-    p = r['pos']; e = 'stays completely empty: nothing stands on it. '
-    if r['fk'].startswith('bars'): return f"In front is a narrow strip of empty floor. Then comes a wall across the whole picture with the cell's bars set in it, as in the attached picture: {r['front']}. The bars are slim, nine or ten across, and run up out of the top of the picture. Behind them is the cell, where the four stand; its floor {e}Its beds and things stand along its back and sides. "
-    if r['fk']: return f"Near the front stands {r['front']}, as wide and as tall as the plain block in the attached picture; it hides the legs of the people behind it. The floor behind it, and the strip of floor before it, {e}Other things stand further back. "
-    if r['wide']: return f"The front of the floor, right across, {e}The big thing stands right behind it, very close to us. The plain pale block in the attached picture shows its bulk, not its shape: it fills that whole space, about three quarters of the picture's width, is cut off by the {'right' if p[-1] == 'R' else 'left'} edge and goes on up out of the top, so big that we see only part of it. Only a narrow strip of the room is left to see beside it. "
-    if far_mid(r): return f'The floor where those six stand, on the left and on the right, {e}What stands in the middle keeps to the middle third. The far end of the room stays in full view. '
-    if p == 'A' or p[0] == 'B': return f"The front of the floor, right across, {e}Everything stands further back, behind those six, with the big thing rising above their heads{', on the '+('left' if p[-1] == 'L' else 'right') if len(p) > 1 else ''}. {'The empty round marks its spot; it may be wider, and as tall as it likes. ' if p[0] == 'B' and not r['mark'] else ''}"
-    if p == 'S': return f'The middle of the floor, where those six stand, {e}The big things stand at the left and right edges and run back from there. '
-    a, b = map(int, r['clear'].split('-')); side = f'the whole right part of the room, {100-b}% of its width,' if a == 0 else f'the whole left part of the room, {a}% of its width,' if b == 100 else 'on the left and on the right'; part = 'left side' if a == 0 else 'right side' if b == 100 else 'middle'
-    how = 'the big thing stands there with floor behind it' if r['mark'] else 'the big thing stands at the back, where the empty round is drawn' if r['round'] else 'the big thing stands out on the floor where the empty round is drawn, with floor behind it'
-    return f"The floor where those six stand, {side.rstrip(',')}, {e}No stool, table, barrel or crate there. The {part} of the room is for things: {how}, and other things stand close around it. {'' if r['mark'] else 'The round only marks the spot: the big thing may be wider than it, and as tall as it likes, up and out of the top of the picture. '}"
+def floor(r):   # which part of the floor stays empty; said once
+    p = r['pos']; bare = 'where they stand, bare'
+    if r['open'] == 'gate': return 'Keep the whole floor bare.'
+    if r['fk'].startswith('bars'): return f"In front is a narrow strip of bare floor, then a wall across the whole picture with the cell's bars in it, as attached: {r['front']}. The bars are slim, nine or ten across, and run up past the top edge. The four stand behind them, on bare floor; beds and things stand along the back."
+    if r['fk']: return f"Near the front stands {r['front']}, as big as the plain block in the attached picture. Keep the floor before and behind it bare."
+    if r['wide']: return f"Keep the front of the floor bare from side to side. The plain block shows the focal point's bulk, not its shape: close to us, three quarters of the picture wide, cut off by the {'right' if p[-1] == 'R' else 'left'} edge and the top."
+    mark = '' if r['mark'] else " The round marks the focal point's spot, not its size."
+    if far_mid(r): return f'Keep the floor on the left and right, {bare}; the middle third is for things.'
+    if p == 'A' or p[0] == 'B': return f"Keep the front of the floor bare from side to side; the focal point rises behind the figures, above their heads{', on the '+('left' if p[-1] == 'L' else 'right') if len(p) > 1 else ''}.{mark if p[0] == 'B' else ''}"
+    if p == 'S': return f'Keep the middle of the floor, {bare}; the big things stand at the left and right edges.'
+    a, b = map(int, r['clear'].split('-')); side = f'right {100-b}% of the floor' if a == 0 else f'left {a}% of the floor' if b == 100 else 'floor on the left and on the right'
+    return f'Keep the {side}, {bare}.{mark}'
 O_floor = O.floor; O.floor = lambda r: floor(r) if 'pos' in r else O_floor(r)
 def fore(im, r):   # the front piece in the picture fed, over the people: plain bars in their wall, or a plain waist-high block
     if not r['fk']: return

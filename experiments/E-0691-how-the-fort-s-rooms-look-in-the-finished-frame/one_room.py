@@ -16,7 +16,7 @@ def table():
         P = [p.split() for p in r['places'].split('; ')]; r['people'] = [[int(x), *SIZE[d], int(f == 'l')] for x, d, f in P[:5]]; r['deco'] = [int(P[5][1]), 42, 96, int(P[5][2] == 'l')]
     return R
 def doors(r):   # none by default; a row says so where they make sense: a gate, a vault, a corridor behind with doors along it
-    return 'The gate in the bars is the only door.' if str(r.get('fk', '')).startswith('bars') else 'The open gate is the only door.' if r.get('open') == 'gate' else f"The only doors are {r['doors']}." if r.get('doors') else f'The way in is from our side, so the room has no doors.'
+    return '' if str(r.get('fk', '')).startswith('bars') or r.get('open') == 'gate' else f"The only doors are {r['doors']}." if r.get('doors') else 'No doors.'
 def floor(r):   # an open gate: the way through stays free; both halves: whose floor stays empty, and where things may stand out in the room (the row's clear span)
     if r.get('open') == 'gate': return 'The floor is completely empty, and the way through the gate is wide open: nothing stands on it.'
     a, b = map(int, r['clear'].split('-')); part, side = ('right side', 'on the left') if b == 100 else ('left side', 'on the right') if a == 0 else ('middle', 'on the left and on the right')
@@ -24,35 +24,40 @@ def floor(r):   # an open gate: the way through stays free; both halves: whose f
     if r.get('mark') == 'none': return f'The floor where those six stand, {side}, stays completely empty: no anvil, crate or bucket there. Other things stand further back and out on the floor in the {part} of the room, never hiding the view to its far end.'
     size = 'The round only marks the spot: the big thing may be wider than it, and as tall as it likes, up and out of the top of the picture.'
     return f'The floor where those six stand, {side}, stays completely empty: no anvil, crate or bucket there. The {part} of the room is for things: {big} and other things stand close around it, out on the floor too, not only along the walls. {size}'
-def text(r, t):
-    big = r['big'].split('; '); *th, z = r['things'].split(', ') if r['things'] != 'none' else ['']
-    full = f"Make the room richly detailed and full of things that belong there; {', '.join(th)+' and '+z if th else z} are only a few of them." if z else 'Nothing else is in the room: no furniture, nothing on the floor. The gate, the walls and the floor are richly detailed.'
-    return f"""A room in a medieval fantasy game, seen straight on from the side as if its front wall were taken away: {r['name']}, in {FORT[t]}. Landscape, 1774 × 887 pixels (2:1). The room fills the whole picture, edge to edge.
+def text(r, t):   # about 200 words: every requirement once, no reasons, nothing about where the small things go (pt 2984)
+    big = r['big'].split('; '); *th, z = r['things'].split(', ') if r['things'] != 'none' else ['']; say = r.get('say') or 'What stands out: '+' and '.join(big)+'.'
+    full = f"The room is full of things that belong there; {', '.join(th)+' and '+z if th else z} are only a few of them." if z else 'Nothing else is in the room.'
+    return f"""Background art for a medieval fantasy game: {r['name']}, a room in {FORT[t]}, with nobody in it. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. Seen straight on, as if the front wall were taken away.
 
-{r['space'][0].upper()+r['space'][1:]}. {r['say']+f' {"The first of these" if r.get("n", 1) > 1 else "This" if r.get("n") else big[0][0].upper()+big[0][1:]} is what the eye goes to: by far the biggest, brightest and most striking thing in the room. Everything else is smaller and quieter.' * (not str(r.get('fk', '')).startswith('bars')) if r.get('say') else ('What stands out is ' if len(big) == 1 else 'What stands out are ')+' and '.join(big)+': big, bold and seen first.'} {full} {'What there is of walls is' if r.get('open') not in (None, '', 'glass', 'far') else 'The walls are'} {r['walls']}. The room feels {r['mood']}.
+{r['space'][0].upper()+r['space'][1:]}.
 
-The attached picture only shows how big our people are, and where {'four' if len(r['people']) == 4 else 'five'} of them and one decoration, a bust, will stand later: a grown person is about two thirds as tall as the picture, and so is the decoration. Build everything to their size, so that a table reaches their hip. It is one storey, close to us, with no gallery. {floor(r)} Leave out them all, the bust and its pedestal too, with everything they hold or work at: nobody is in the picture.
+The focal point: {r.get('focal') or say} It is huge, bold and in strong colors, recognizable even in a tiny picture. Everything else is smaller and quieter.
 
-{doors(r)} The floor runs level to the bottom edge. {SIDES if r.get('open') not in ('gate', 'sea') and not str(r.get('fk', '')).startswith('bars') else ''} {behind(r)} Clearly lit.
+{r.get('second', '')}{full} The walls: {r['walls']}. The mood: {r['mood']}.
+
+{' '.join(x for x in (behind(r), doors(r), SIDES if r.get('open') not in ('gate', 'sea') and not str(r.get('fk', '')).startswith('bars') else '') if x)} One storey, clearly lit{'' if r.get('below') or o_wall(r) else ', no ceiling, roof or beams in view'}.
+
+The attached picture is only a measure. Its pale figures show how big people are: a table reaches their hip. {floor(r).strip()} Leave out the figures and the pale bust.
 
 Style: {T.STYLES['sprite'][2]}
 
-No text, letters or numbers anywhere.
+No text, letters or numbers{'' if re.search('flag|banner|pennant', say+r['walls']+r['things']) else ', no banners, flags or coats of arms'}.
 """
 # what lies behind the people: closed (a back wall), gate (one huge opening and the road), rail (a balcony, open past a railing), land (the Farm, the Pasture), sea (the Port, painted).  open rooms have NO wall behind them, in the words and in the picture fed
-SIDES = 'There are no walls at the left and right: the room simply runs on past both edges of the picture.'
+SIDES = 'No walls at the left and right: the room runs on past both edges.'
+def o_wall(r): return r.get('open') in (None, '', 'glass', 'far')   # these say it with their back wall
 def behind(r):
-    o = r.get('open'); m = 'flat, even magenta, #FF00FF'
-    if o == 'gate': return f'There is no back wall. The opening is as wide and as tall as in the attached picture: about three quarters of the picture wide, and open right up to the top edge, since its top is far above the picture. Behind it paint only the ground just outside, a short stretch of road leading away, as far up as the attached picture shows it. Everything above that, the land, the sky and all the rest of the opening right up to the top edge, is {m}, as in the attached picture: no hills, trees or clouds.'
-    if o == 'rail': return f'There is no back wall. The room is open at the back past its railing, and the sky and all the land beyond it are gone: {m}, fills their whole place, right up to the top edge, as in the attached picture.'
-    if o == 'out': return f'The back of the room is wide open. The floor runs straight on out onto a balcony; paint the balcony with its things, up to its railing. Beyond the railing the sky and all the land are gone: {m}, fills their whole place, right up to the top edge.'
-    if o == 'rooms': return 'The back of the room is open. What lies behind it is all indoors, more of the same building: walls, lamps and floor running far back, clear and inviting, a little paler than the room itself. No sky, daylight, houses or land are seen anywhere.'
-    if o == 'far': deep = 'The room is much deeper than an ordinary one: its floor runs a long way back, as far up as the attached picture shows it, and the back wall stands far away. '; o = ''
-    else: deep = ''
-    if r.get('below'): return deep+ 'It lies deep under the ground, lit by its own lamps and fires, bright and clear. There are no windows and no daylight; the rock runs up past the top edge of the picture, with no roof to be seen. The whole picture is painted.'
-    if o == 'land': return f'There is no back wall. The ground runs on behind the room; paint it as far up as the attached picture shows it. Everything above that is {m}.'
-    if o == 'sea': return 'There is no back wall: the cave opens onto the sea, and the water, the sea and the sky beyond are painted, bright and beautiful.'
-    return deep+f'The back wall {"still runs up out of the top of the picture, so no roof or beams show" if deep else "is far taller than the picture: the top edge cuts straight across its middle, well below any roof or beams"}. Wherever the outdoors would show through a window or an opening, paint {m}, instead.'
+    o = r.get('open'); m = 'flat magenta, #FF00FF'
+    if o == 'gate': return f'No back wall: the gateway is three quarters of the picture wide and open past the top edge, like the magenta in the attached picture. Behind it paint only a short stretch of road; everything above the road is {m}.'
+    if o == 'rail': return f'No back wall, only a railing. Everything beyond it is {m}, up to the top edge.'
+    if o == 'out': return f'The back is wide open: the floor runs out onto a balcony with a railing. Everything beyond the railing is {m}, up to the top edge.'
+    if o == 'rooms': return 'The back opens onto more of the same building, lamplit and running far back, a little paler than the room. All of it is indoors.'
+    if o == 'land': return f'No back wall: the ground runs on behind, as far up as in the attached picture. Everything above it is {m}.'
+    if o == 'deep': return 'It lies deep underground, lit by lamps and fires. No back wall: beyond the edge the depth is wide open, and its far rock side is small, pale and far away.'
+    if o == 'sea': return 'No back wall: the sea and the sky beyond are painted, bright and beautiful.'
+    deep = 'The room is very deep: its floor runs a long way back.' if o == 'far' else ''
+    if r.get('below'): return (deep+' It lies deep underground, lit by lamps and fires: no windows, no daylight. The rock runs up past the top edge.').strip()
+    return (deep+' The top edge cuts across the back wall, below any ceiling or beams.'+(f' Whatever shows through a window is {m}.' if o == 'glass' or r.get('win') else '')).strip()
 def backdrop(im, r):   # the picture fed: plain grey for a room with a back wall; for an open room the opening itself, so that nothing stands behind the people
     from PIL import ImageDraw; d = ImageDraw.Draw(im); W, HH = im.size; o = r.get('open'); y = lambda v: round(RY+v*7.2*Z); x = lambda v: round(RX+v*14.4*Z); ink = (45, 45, 45)
     if r.get('wide'): q = (W*24//100, W+9) if r['pos'][-1] == 'R' else (-9, W*76//100); d.rounded_rectangle([q[0], -40, q[1], y(82)], 30, fill=(214, 214, 214), outline=ink, width=6)   # a side thing that fills nearly the whole room: its bulk
