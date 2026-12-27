@@ -12,9 +12,9 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NEXT: read the whole table again against every lesson (point 3046)
+## NEXT: the designer reads the table, then the drawing (after round 27)
 
-**The pilots are accepted** (point 3046): the 28 rooms in the forts and the Library at eight tiers; look, size, prompt and the people's places are settled. **Now, before any bulk drawing:** go through all 404 rows (`layouts.txt` 208, `layouts-below.txt` 192, and the Smithy's four above ground in `table.txt` and `SMITHY` in `rowspage.py`; small things and moods come from E-0648 `rooms.txt`) and mend whatever breaks a lesson below. No drawing in this pass. Read place-art.md "Writing a room's prompt" first, and one building with all its eight rows at a time, never line by line.
+**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
 
 **Each row, asked in this order** (the point says where it was ruled):
 1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
@@ -33,7 +33,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 14. **Tiers climb:** each looks richer than the one before, above and below (the Library's tier 3 below did not), and all eight rows of a building are different places (2251).
 15. **Two people usual, in a place, not an event** (2657, 2299); background people only in public rooms, few.
 
-**Then:** `python3 rows.py` (the machine's checks), Haiku on every changed row (`sense.py` for production rooms; the question in round 25 for the rest), build the page (`rowspage.py <out>`), update https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT, and tell the designer what changed, building by building, short. **Drawn and accepted rows keep their picture:** change such a row only so that it says what the picture shows (list: `raw/pics/solo-*.png`, without the Smithy's old four, which are smaller people). **Still open, the designer's:** one sign a building (`signs.txt`, never answered), the bulk order (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early), the Pasture 2's painted windows (needs a redraw).
+**After changing rows:** `python3 rows.py` (the machine's checks), Haiku on every changed row (`sense.py` for production rooms; the question in round 25 for the rest), build the page (`rowspage.py <out>`), update https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT, and tell the designer what changed, building by building, short. **Drawn and accepted rows keep their picture:** change such a row only so that it says what the picture shows (list: `raw/pics/solo-*.png`, without the Smithy's old four, which are smaller people). **Still open, the designer's:** one sign a building (`signs.txt`, never answered), the bulk order (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early), the Pasture 2's painted windows (needs a redraw).
 
 ## START HERE (written before anything is designed or drawn)
 
@@ -303,4 +303,13 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **Rule mended (`from_row.py`):** in a deep room with big things on both sides (14 rows) the people had been put 28% in; now they start from the edges like everywhere else (point 2974).
 - **Haiku:** all eight read as libraries even tiny, above ground each tier richer; no doors, writing or background people. Weaker: below ground tier 3 looks no richer than tier 2, and tiers 3 and 4 below show little rock, so they read as dim halls (right for those tiers: point 3043).
 - **The designer (point 3043):** no more rock; the globe out of tier 4 below, "the endless corridor is striking". Taken out by editing the picture (`prompts/edit-library-t4-below.txt`; the old one in `raw/pics/old17`).
+
+### Round 27: the whole table read again against every lesson (asked at point 3046)
+
+- **Done:** every building's eight rooms read side by side by Claude, then by Haiku (400; the Smithy's four above ground by Claude alone), then the machine's checks. 267 of 404 rows changed; no accepted picture is contradicted. No drawing.
+- **What was wrong, most often:** the main thing had no named color, or was many small things without one; the big things stood at both edges, on the people's places; something small stood in the middle of a way through, or the main thing was tiny at the far end; "in the rock" was still in the sentences of tiers 3 and 4 below; banners left over in the small things; a room above and below that was one room twice (Guild Hall 1, Armory 1 and 3, Colosseum 2 and 3, Scriptorium 3, Atelier 1 and 3, Hunter's Lodge 4, Inn 3 and 4, Workshop 4, Work Yard 4, Tailor 3, Infirmary 3); one thing said twice in a row.
+- **Made no sense, gone:** a scarecrow and a telescope under the ground, a fire pot between straw beds, fires on carpets, horseshoes in the Dock, a mead tent in a cave, dressmaker's stands at the Tailor's, a way down in the Quarry, galleries over the Training Pit.
+- **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
+- **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
+- **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
 - **The same in the rows:** 64 of the 91 rows of tiers 3 and 4 below that said "rock" no longer do (caves, lakes and chasms keep it); the prompt then says "the wall runs up". Things standing in a way through moved or gone: the Laundry 4, Warehouse 3 and Brewery 3 below, the carpet of the Reliquary 4.

@@ -1,7 +1,7 @@
 """The 53 buildings' room rows, tiers 1 to 4: layouts.txt (what stands out, where, the walls, doors) joined with E-0648's agreed names, moods and small things.  python3 rows.py -> checks and counts"""
-import re, os, glob, collections; H = os.path.dirname(os.path.abspath(__file__)); X = glob.glob(H + '/../E-0648-*')[0]
+import re, os, glob, collections, subprocess; H = os.path.dirname(os.path.abspath(__file__)); X = glob.glob(H + '/../E-0648-*')[0]
 WHERE = {'L': 'on the left', 'R': 'on the right', 'M': 'in the middle of the floor', 'B': 'in the middle of the back wall', 'BL': 'at the back on the left', 'BR': 'at the back on the right', 'A': 'across the whole back', 'S': 'on both sides', 'W': 'filling the back wall'}
-PEOPLE = {'L': 'on the right', 'R': 'on the left', 'M': 'on both sides of it', 'B': 'in front, on both sides', 'BL': 'on the right and in front', 'BR': 'on the left and in front', 'A': 'anywhere along the front', 'S': 'in the middle', 'W': 'close by the gate, one on each side of the opening'}
+PEOPLE = {'L': 'from the right edge inwards', 'R': 'from the left edge inwards', 'M': 'at the left and right edges', 'B': 'at the left and right edges', 'BL': 'from the right edge inwards', 'BR': 'from the left edge inwards', 'A': 'at the left and right edges', 'S': 'at the left and right edges', 'W': 'close by the gate, one on each side of the opening'}
 OPEN = {'Gate': 'gate', 'Port': 'sea', **{b: 'rail' for b in ('Tournament Grounds', "Hunter's Lodge", 'Work Yard', 'Pillory Hall', 'Watchtower', 'Discipline Yard', 'Captive Yard')}}   # no wall behind the people (one_room.py behind(), backdrop())
 ROOMS = ('Market', 'Captive Market', 'Embassy', 'Inn')
 SIZE = {'': '', 's': 'about a quarter of the room wide', 'm': 'about a third of the room wide', 'h': 'taking up half of the room', 'w': 'taking up nearly the whole width of the room'}; TOP = 'rising out of the top of the picture'
@@ -14,9 +14,9 @@ def old(want='above'):
             m = re.match(r'(\d) \| (\w+) \| (.+)', x); f = dict(l.split(': ', 1) for l in x.split('\n')[1:] if ': ' in l); k = (b, int(m[1]))
             if m[2] == want or k not in R: R[k] = {'name': m[3], 'mood': f['mood'].rstrip('.').lower(), 'things': f['props'].split(', '), 'on': m[2]}
     return R
-def rows(below=False):
+def rows(below=False, was=None):   # was: a commit, for the rows as they stood there
     O = old('underground' if below else 'above'); R = {}; b = None
-    for l in open(H + ('/layouts-below.txt' if below else '/layouts.txt')):
+    for l in (subprocess.check_output(['git', 'show', f"{was}:./layouts{'-below' if below else ''}.txt"], text=True, cwd=H).split('\n') if was else open(H + ('/layouts-below.txt' if below else '/layouts.txt'))):
         l = l.rstrip()
         if l.startswith('= '): b = l[2:]; continue
         if not l or l[0] == '#': continue
