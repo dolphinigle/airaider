@@ -12,46 +12,48 @@ A light sheet of paper with a large woodcut in its background, in the subject's 
 
 **Beside a picture** (point 2482): a strip printed from a woodblock in the same hand stands between the two, and neither the picture nor the drawing runs under it. How to write and make one: [wood-carvings.md](wood-carvings.md).
 
-## The kinds of woodcut: names and guide (point 2889)
+## The kinds of woodcut: names and guide (points 2889, 2892)
 
-**Colour Woodcut and Sepia Woodcut are the same drawing style; one is coloured, the other is not.** Newspaper Engraving is another style and belongs to the newspaper alone.
+All of them side by side with samples: [Woodcut styles](https://claude.ai/artifact/Ws4jHruuqTpQtdtw7MKkS1) ([E-0692](../../experiments/E-0692-woodcut-and-wood-carving-styles-for-v6-the-core-kinds-named-/README.md)).
 
-| Name | Use it for | Where it is accepted |
-|---|---|---|
-| **Colour Woodcut** | Decoration that serves as interface: dividers, a picture that shows a state | the building tree's dividers, the tug of war on Terror |
-| **Sepia Woodcut** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list, behind a top row | Morale and Terror: the bottom right, the top row |
-| **Newspaper Engraving** | The newspaper only | the paper's week with no events |
+| Name | Use it for | Style | State |
+|---|---|---|---|
+| **Vivid Woodcut, colour** | Decoration that serves as interface: dividers, the tug of war | A late Gothic book woodcut, hand-coloured | Style picked (point 2892); samples shown |
+| **Vivid Woodcut, sepia** | Plain decoration: empty space, a quiet week, the end of a short list | The same drawing in one light brown ink | Style picked (point 2892); samples shown |
+| **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a production building's page | The merc card's drawing (point 2892): the rest of this document | Mercs settled; buildings: Farm, Smithy and Embassy have one, 50 to draw (FT-141) |
+| **Wood Carving** | The narrow strip beside a picture or a row | [wood-carvings.md](wood-carvings.md) | Done: 53 buildings, mercs, thralls, captives, relics |
+| **Newspaper Engraving** | The newspaper only | Thin even pen lines, fine parallel shading over everything, a full scene in a thin frame | Done |
 
-A fourth use, the **Background Woodcut**, is the faint one behind the facts, for a few pages only (a unit's page, a production building's page): the rest of this document.
+### Vivid Woodcut
 
-**Colour Woodcut**
-![Colour Woodcut](../img/concept-art/paper/style-colour-woodcut.jpg)
+The designer picked it from six medieval styles (E-0690 round 8): "E looks the best"; "we want this to be the key woodchip style for the VIVID ones."
 
-**Sepia Woodcut**
-![Sepia Woodcut](../img/concept-art/paper/style-sepia-woodcut.jpg)
+![Vivid Woodcut, colour](../img/concept-art/paper/style-vivid-colour.jpg)
 
-**Newspaper Engraving** (never outside the newspaper)
-![Newspaper Engraving](../img/concept-art/paper/style-newspaper-engraving.jpg)
+![Vivid Woodcut, sepia](../img/concept-art/paper/style-vivid-sepia.jpg)
 
-**How to tell them apart**
+- **One style, two inks.** Coloured only where it serves as interface; otherwise sepia.
+- **It stands free on clean paper:** no frame, no sky, nothing behind it; never under a word, a number or a sign.
+- **Full strength.** Sepia lines average #B18051 on the cream sheet (measured on Morale); a drawing that comes out darker or redder is toned to that (E-0690 `mock/assets.py` `wood()`).
+- **The scene must not look like news, an event or a job to do.**
+- **In a mockup sent to the artist** a stand-in is an empty space, or the accepted woodcut itself; the prompt says which.
 
-| | Colour and Sepia Woodcut | Newspaper Engraving |
-|---|---|---|
-| Lines | bold, swell and taper, carved | thin and even, drawn with a pen |
-| Shade | a few short carved strokes on the dark side | fine parallel lines over every surface, the sky too |
-| Paper | the insides stay mostly empty | nearly all of it covered |
-| Edge | stands free on the sheet, on one ground line; its outline is its edge | a full scene in a box with a thin frame |
-| Subject | few things, large and simple: people at work, a dog, casks, a cart | a whole view with a background |
-| Ink | Sepia: one light warm brown; on the cream sheet its lines average #B18051 (measured on Morale), and a drawing that comes out darker or redder is toned to that. Colour: dark brown lines, filled with flat matte inks (red, ochre, green, blue, violet) | one dark brown |
+**Asking for one:** attach the sample above in the ink you want. The prompt, with its scene in capitals:
 
-**Asking for one.** Attach the sample picture above of the kind you want, "take only the style", then the scene in two or three plain sentences, then these words:
+> The attached picture shows the style: draw a new scene as if the same medieval woodcutter had cut it on the same day. Take nothing else from it.
+>
+> SCENE. THE SHAPE (Landscape picture, 4:3; or very wide, 3:1), THEN TWO TO FOUR PLAIN SENTENCES.
+>
+> STYLE. A late 15th century book woodcut like the Nuremberg Chronicle: sturdy figures in late Gothic dress, angular folds, little towers and roofs, bold carved outlines, short straight parallel cuts for shade on one side only. The scene stands free on the empty ground: no picture frame, no sky.
 
-> An old woodcut, printed from a carved block of wood: bold lines that swell and taper, short carved strokes for the dark sides, white cuts for the light ones. Open and airy: the insides of things stay mostly empty paper, no large filled areas. The things are large, simple and few. They stand free on the empty paper on one ground line, their outer shape is the edge of the picture: no sky, no shading behind them, no frame.
+- **Sepia** ends: "One ink only, a light warm brown, on plain white; no other colour. No words, no letters."
+- **Colour** says "bold carved dark brown outlines" and ends: "filled with a few flat matte inks: brick red, ochre yellow, leaf green, dull blue, a little violet. No gradients, no shine. Plain white ground. No words, no letters."
 
-- Sepia ends with: "One ink, a light warm brown, on plain white. No other colour, no words, no letters."
-- Colour ends with: "Dark brown lines, filled with a few flat matte inks, on plain white. No words, no letters."
-- In a mockup sent to the artist, a stand-in is an empty space, or the accepted woodcut itself; the prompt says which.
-- The scene must not look like news, an event or a job to do.
+The research tree, Terror's tug of war, Morale and "Smithy built!" were painted in an earlier woodcut. *Claude's proposal, not settled:* those pictures stay; the game's real pieces are drawn in this style.
+
+### Background Woodcut on a production building
+
+"for the background ones, we want the style to mimic the one we use for merc cards" (point 2892). The Farm's was already drawn with the merc card's words (E-0675 `prompts/wc-farm.txt`). *Proposed, not settled:* every building gets an animal that belongs there, its things beside it and plants round the edges; samples for the Smithy, Cookhouse and Library in E-0692 (`prompts/bg-*.txt`).
 
 ## Always a woodcut
 
