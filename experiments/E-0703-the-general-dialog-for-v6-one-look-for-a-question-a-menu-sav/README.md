@@ -33,4 +33,4 @@ Looks, round 1 (all *Claude's*): **A** two carved strips; **B** a sepia woodcut 
 
 ## Result
 
-Round 1 waits for the designer.
+**Round 1: A, two carved strips** (point 3097: "two carved strips is best for sure."), and no woodcut on it, those are for custom boxes (point 3098). `plan.mjs` makes the plans, `draw.sh` paints them (1672 x 941, Codex): the question first, then Load, Options and the menu.
