@@ -29,6 +29,11 @@ The designer, on the page of all 48: "sprites are almost all wrong", "most of th
 
 - **The beast is a real animal** (the designer on the first two: "pls note the bear is ana ctual bear, right now its almost a bear anthro on the splash same with the nordic guy"). Both drawn again: a bear on all fours with only the claw necklace, a stag on four legs with the cloak over its back; the first two in `raw/pics/was/`. Haiku: real animals both. Claude uses this for the whole entire-body group.
 
+- **The two sheets** (2026-12-27; the designer: "yes excellent! only change i ask is make his resting into a bear too. the lord one is perfect"; the resting picture alone was drawn again as an edit of the sheet and set in by code, the other 13 untouched): prompts `sheet-northerner-man-1` and `-3` = the E-0646 texts with new angry / celebrate, wind-up and attack lines, "In pictures 1 to 12 he is fully human", and "the bear behind him is his other form: take its look for pictures 13 and 14 only". Input: the left 75% of the new splash. Haiku: half man half beast in the wind-up, a real bear and a real stag in the attack, much bigger than the man, human everywhere else, nothing cut off.
+- The combat thralls' table is being written by a subagent in its own checkout, without the 24 Beast form thralls.
+
+- **The table of all 48** (the designer: "start with a table denoting how many are full body change, how many partial, how many becomes anthro, and put in a table with their animals and their current splahses"): `groups.py` (animals, what changes) and `concept.json` (groups): 25 real animals, 11 beast-people, 12 partial. Claude's proposal, waiting for the designer. No splash is drawn before that ("dont start those splashes").
+
 ## Next
 
-The beekeeper's sheet from his new splash, then one partial merc (Japanese raven suggested), then the rest of the texts.
+The designer on the table; then concepts, one beast-person and one partial merc as the next pilots; then the rest of the texts, and the 24 Beast form thralls.
