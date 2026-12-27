@@ -86,3 +86,16 @@ Look at the concept pictures and at the trials in the frame; answer the six poin
 - **Words alone are enough:** marking the places with pale figures in the attached picture (`mark-...`) did as well, no better, on the one pair tried.
 - **Nothing bright may compete with the big thing:** a fireplace in the taproom's back wall took the eye from the bar. In 21 of 24 rooms the eye goes to the big thing first; not in the tier 1 Taproom and Warehouse (a hanging lantern) and the tier 4 Treasury (its round door).
 - `room8.py`, `page3.html`, `page3.js` make the page.
+
+The designer: "yes looks good!" (point 2901).
+
+### Round 4: one room to the end, the Smithy, tiers 1 to 4 (point 2901)
+
+**Same page, https://claude.ai/artifact/X327uzXcrbxPqZs4SZVTsv** (waiting for the designer): the rows, the one picture the artist gets, its words, the result, and the room in the fort.
+
+- **The row** (`table.txt`): space, big thing, where it stands, behind it, open floor, back wall, mood, five workers' places, the decoration's place. Concepts are E-0648's own; the furnace stands right, middle, left and at the back, so the four tiers are four rooms.
+- **The picture fed** (`room.mjs`, then `one_room.py`): one, the blank room in its own tier's finished frame, 1774 x 887, the places marked with pale figures. A room alone is 1480 x 740 px, the size the game shows (1440 x 720); in the six-room pictures it was 595 x 297.
+- *Claude's, for the designer to confirm:* **the wall's colour is a column of the row.** "No two alike" works only when the artist paints several rooms at once; a room drawn alone needs its colour from the writer, who sees all the rooms side by side.
+- Four drawings, no re-rolls. `ask1.py`: the frame held to 1 px, no people, letters or unpainted grey, magenta only in windows, all 24 places on open floor. `room9.py`, `page4.html`, `page4.js` make the page; the outdoors is cut with E-0651 `open.py` and the land shows through.
+- **Learned:** stairs and barrels in front of a room cover its outer 16% on either side (`cover.mjs`), so people and the decoration stand between 18 and 84% across. The four were drawn before this, with the places farther out; only the rows moved. A decoration has its own height (a suit of armour as tall as a worker), never one height for all.
+- Left: the underground versions (the Smithy may stand below).

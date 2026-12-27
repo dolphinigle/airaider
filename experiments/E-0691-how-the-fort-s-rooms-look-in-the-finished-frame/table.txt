@@ -1,0 +1,39 @@
+# The room table (round 4): one row a tier. The writer fills it; one_room.py turns a row into the prompt and the marked picture.
+# places: five people, the first two are the usual ones, then the decoration: across %, near / mid / far, facing (r / l); all between 18 and 84, since stairs and barrels in front of a room cover its outer 16% on either side (cover.mjs)
+= Smithy | the smiths
+- 1 | Smithy
+space: a small plank forge room with a big open hatch in its back wall
+big: a huge round clay furnace full of glowing coals, its bellows beside it
+stands: right
+behind: horseshoes and tongs on nails, a water bucket and a sack of charcoal in the far corner
+floor: bare flat stones
+wall: planks stained deep teal
+mood: hot and hearty
+places: 52 near r; 35 near r; 44 far r; 27 far r; 60 mid r; deco 19 r
+- 2 | Iron Smithy
+space: a square room of rough brown stone with small windows high up
+big: a great stone forge heaped with glowing coal under a wide iron hood
+stands: middle
+behind: chains and iron tools on hooks, plow blades leaning in a row, two pairs of bellows
+floor: worn brown stone slabs
+wall: plaster painted moss green
+mood: loud and strong
+places: 26 near r; 71 near l; 18 far r; 79 far l; 36 mid r; deco 84 l
+- 3 | Steel Smithy
+space: a long steelworks of neat grey stone with high leaded windows
+big: a tall iron furnace pouring white-hot steel in one bright stream
+stands: left
+behind: a giant geared hammer at the far end, racks of blades, thick gloves on hooks
+floor: smooth grey flagstones
+wall: stone painted violet
+mood: fierce and powerful
+places: 48 near l; 65 near l; 56 far l; 73 far l; 40 mid l; deco 81 l
+- 4 | Foundry
+space: a grand foundry hall of white brick with a tall window on each side
+big: a huge golden forge carved like a lion's open mouth, full of blue magic fire
+stands: back
+behind: fine swords on red cloth, suits of armor on stands, a bronze geared machine
+floor: polished dark stone slabs
+wall: brick painted wine red
+mood: masterful and blazing
+places: 27 near r; 71 near l; 18 far r; 79 far l; 38 far r; deco 84 l
