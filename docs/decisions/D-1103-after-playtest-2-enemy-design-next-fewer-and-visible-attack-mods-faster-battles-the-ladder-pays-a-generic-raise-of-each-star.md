@@ -6136,3 +6136,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3087. **All of tier 1 above ground is to be drawn; guests in the public rooms are an excellent idea (2026-12-27, the designer, on E-0691 round 33).** "looks fine now. salon etc having guests is an excelelnt idea. ok go ahead and draw all T1 above ground".
 
 3090. **The goals' concept art is accepted: the four painted screens, a drawing for every goal, the star (2026-12-27, the designer; E-0701, FT-132).** Verbatim: "yup all of them are accepted. save and record as concept arts." Not answered: whether the small seals on the fort differ per goal too; until then they keep the subject's icon.
+
+3089. **Hills B; the mountains' fort stands on top of a mountain over a valley (2026-12-27, the designer; E-0700 round 6).** "hils B. mountains and taiga are too similar, mountains should be more smack in the mountains i think, like on top of a mountian overlooking a valley."
