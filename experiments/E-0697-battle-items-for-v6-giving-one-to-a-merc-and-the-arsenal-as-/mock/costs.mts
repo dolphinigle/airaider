@@ -1,0 +1,4 @@
+// the Arsenal's upgrade prices and each item's goods for a week's quest, v5's own: from v5/: npx tsx ../experiments/E-0697-*/mock/costs.mts
+import { treeOf, nodeCost } from '../../../v5/src/engine/base/tree'; import { materialUnits } from '../../../v5/src/engine/base/rules'; import { P } from '../../../v5/src/engine/params'; import { BATTLE_ITEMS } from '../../../v5/src/engine/data'; import { goodValue } from '../../../v5/src/engine/base';
+for (const t of treeOf('Arsenal') as any[]) { const c: any = nodeCost('Arsenal', t, 0); console.log(t.kind, t.label ?? '', 'tier', t.tier, 'gold', c.gold, materialUnits(c).map((u: any) => u.good + ' ' + Math.ceil(u.units - 1e-9)).join(', ')); }
+const wp = +(process.argv[2] ?? 6), e = 1 + .1 * 2; for (const d of BATTLE_ITEMS) console.log(d.id, d.tier, d.who, d.goods.map(g => g + ' ' + (P.quest.itemWp[d.tier - 1] * wp / d.goods.length / goodValue(g) / e).toFixed(1)).join(' + '));
