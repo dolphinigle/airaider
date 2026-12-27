@@ -27,7 +27,8 @@ def floor(r):   # an open gate: the way through stays free; both halves: whose f
 def text(r, t):   # about 200 words: every requirement once, no reasons, nothing about where the small things go (pt 2984)
     big = r['big'].split('; '); *th, z = r['things'].split(', ') if r['things'] != 'none' else ['']; say = r.get('say') or 'What stands out: '+' and '.join(big)+'.'
     full = f"{'It' if r.get('open') == 'field' else 'The room'} is full of things that belong there; {', '.join(th)+' and '+z if th else z} are only a few of them." if z else 'Nothing else is in the room.'
-    return f"""Background art for a medieval fantasy game: {r['name']}, {'an open piece of land inside' if r.get('open') == 'field' else 'a room in'} {FORT[t]}, {'its front half empty of people' if r.get('folk') else 'with nobody in it'}. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. Seen straight on{'' if r.get('open') == 'field' else ', as if the front wall were taken away'}.
+    if 'cell' in say+r['space'] and str(r.get('fk', '')).startswith('bars'): full = f'The cell is bare: only {", ".join(th)+" and "+z if th else z}.'   # a prison is nearly empty (round 40: the old words gave it a kitchen)
+    return f"""Background art for a medieval fantasy game: {r['name']}, {'an open piece of land inside' if r.get('open') == 'field' else 'a room in'} {FORT[t].replace(', handmade and cosy', ' and handmade') if str(r.get('fk', '')).startswith('bars') else FORT[t]}, {'its front half empty of people' if r.get('folk') else 'with nobody in it'}. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. Seen straight on{'' if r.get('open') == 'field' else ', as if the front wall were taken away'}.
 
 {r['space'][0].upper()+r['space'][1:]}.
 
