@@ -146,7 +146,7 @@ export interface BoostView {
   copies: number;          // bought so far (no cap)
   factor: number;          // the good's gold-level Effectiveness now (0.1 = +10%; tiles.ts boostMods)
   next: number;            // ... after one more copy
-  cost: Cost;              // the next level: gold only (D-1018)
+  cost: Cost;              // the next level: gold, and Prestige held past the free levels (point 3033)
   made: number;            // units of the good it made last week
   nextMade: number;        // ... with one more copy (the tiles the work bound, not a target or an input, make more)
   gainGold: number;        // the extra units a week at the good's own work (its inputs are spent again), in gold (P.base.wpToGold)
@@ -169,14 +169,14 @@ export function boostView(s: GameState): BoostView[] {
     const E = b.eff > 1e-9 ? (w?.eff ?? 1) / b.eff : 1;
     all.forEach((good, k) => {
       if (!open.has(good)) return;
-      const copies = b.boosts?.[good] ?? 0, cost = boostCost(good, copies), mod = mods[good] ?? 0, pct = P.base.goldBranch.pct;
+      const copies = b.boosts?.[good] ?? 0, cost = boostCost(name, good, copies), mod = mods[good] ?? 0, pct = P.base.goldBranch.pct;
       const rows = w?.tiles?.tiles.filter(r => r.good === good) ?? [];
       const made = rows.reduce((a, r) => a + r.units, 0), bound = rows.filter(r => r.state === 'worked' || (r.state === 'part' && !r.needs?.length)).reduce((a, r) => a + r.units, 0);
       const nextMade = made + (E + mod > 1e-9 ? (bound * pct) / (E + mod) : 0);
       // D-0894: each tile's extra units at its own recipe's work
       const gainGold = (E + mod > 1e-9 ? rows.filter(r => r.state === 'worked' || (r.state === 'part' && !r.needs?.length)).reduce((a, r) => a + ((r.units * pct) / (E + mod)) * unitWork(good, r.recipe), 0) : 0) * P.base.wpToGold;
       const sh = shortOf(s, cost);
-      const blocked = !libraryOpen(s) ? firstPrestigeText : b.tier < P.base.goldBranch.fromTier ? goldLevelGate : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; have ${s.gold} g)` : null;
+      const blocked = !libraryOpen(s) ? firstPrestigeText : b.tier < P.base.goldBranch.fromTier ? goldLevelGate : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; ${cost.prestige > 0 ? `◆${prestigeFree(s)} free, ` : 'have '}${s.gold} g)` : null;
       out.push({
         building: name, good, tier: cost.tier, copies, factor: round2(mod), next: round2(mod + pct), cost, made: round1(made), nextMade: round1(nextMade),
         gainGold: round1(gainGold), payback: gainGold > 1e-9 ? round1(cost.gold / gainGold) : null, capped: bound < made - 1e-9, blocked, id: boostId(name, k),
@@ -192,7 +192,7 @@ export interface GoldLevelView {
   building: string;
   levels: number;          // bought so far
   cap: number | null;      // at its tier (a Prestige building: P.base.goldBranch.prestigeCap a named step); null: none
-  cost: Cost;              // the next level: gold and Prestige held (D-1018)
+  cost: Cost;              // the next level: gold (point 1635)
   blocked: string | null;  // 'build the Library first' | 'opens at T4' (goldLevelGate) | 'capped' (its next named step raises the cap) | 'short of gold / Prestige (...)' | null
   id: string;              // its choice id on Research: gb<building's ledger place>
 }
@@ -219,7 +219,7 @@ const round2 = (x: number): number => Math.round(x * 100) / 100;
 /** D-0453, D-1018: the production gold levels bought so far over the base (copies) and the gold they cost (each at its price then: boostCost is a pure function of the level). */
 export function boostTotals(s: GameState): { copies: number; gold: number } {
   let copies = 0, gold = 0;
-  for (const b of Object.values(s.base.buildings)) for (const [g, n] of Object.entries(b.boosts ?? {})) for (let k = 0; k < n; k++) { copies++; gold += boostCost(g, k).gold; }
+  for (const b of Object.values(s.base.buildings)) for (const [g, n] of Object.entries(b.boosts ?? {})) for (let k = 0; k < n; k++) { copies++; gold += boostCost(b.name, g, k).gold; }
   return { copies, gold };
 }
 /** A production gold level's payback words (both UIs): the weeks, or why it would have made no more last week. */
@@ -228,7 +228,7 @@ export const paybackText = (v: BoostView): string =>
     : v.made > 0 ? 'no more last week: its make-until target or inputs, not WP, stopped it' : 'none made last week';
 /** One production gold level as a line (both UIs' text): "wood at Work Yard: Lv 1, +5% → +10% effectiveness · next 225 g · made 6 → 6.3 last week · pays back in ~16 wk". */
 export const boostText = (v: BoostView): string =>
-  `${v.good} at ${v.building}: Lv ${v.copies}, +${Math.round(v.factor * 100)}% → +${Math.round(v.next * 100)}% effectiveness · next ${v.cost.gold} g · made ${v.made} → ${v.nextMade} last week · ${paybackText(v)}`;
+  `${v.good} at ${v.building}: Lv ${v.copies}, +${Math.round(v.factor * 100)}% → +${Math.round(v.next * 100)}% effectiveness · next ${v.cost.prestige > 0 ? `◆${v.cost.prestige} held + ` : ''}${v.cost.gold} g · made ${v.made} → ${v.nextMade} last week · ${paybackText(v)}`;
 
 /**
  * Next week's projected Prestige held if `delta` changes now (relic moves), and the entries it would dim (D-0292, D-0308).
@@ -429,12 +429,12 @@ function treeBuyChoices(s: GameState, name: string): Choice[] {
   });
   return out;
 }
-/** D-0453, D-1018: the production gold levels that can be bought now (gold only), each with its cost, output now and next, and payback. */
+/** D-0453, D-1018: the production gold levels that can be bought now, each with its cost, output now and next, and payback. */
 function boostChoices(s: GameState): Choice[] {
   return boostView(s).filter(v => !v.blocked).map(v => ({
-    id: v.id, label: `Gold level ${v.copies + 1} for ${v.good} at ${v.building} (+${Math.round(v.factor * 100)}% → +${Math.round(v.next * 100)}% ${v.good} effectiveness; ${v.cost.gold} g; ${paybackText(v)})`,
+    id: v.id, label: `Gold level ${v.copies + 1} for ${v.good} at ${v.building} (+${Math.round(v.factor * 100)}% → +${Math.round(v.next * 100)}% ${v.good} effectiveness; ${v.cost.prestige > 0 ? `◆${v.cost.prestige} held + ` : ''}${v.cost.gold} g; ${paybackText(v)})`,
     group: 'boost', cmd: { t: 'boost', building: v.building, good: v.good },
-    preview: { gold: v.cost.gold, prestige: 0, copies: v.copies, factor: v.factor, next: v.next, made: v.made, nextMade: v.nextMade, payback: v.payback, capped: v.capped },
+    preview: { gold: v.cost.gold, prestige: v.cost.prestige, copies: v.copies, factor: v.factor, next: v.next, made: v.made, nextMade: v.nextMade, payback: v.payback, capped: v.capped },
   }));
 }
 
@@ -810,14 +810,15 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       buyTopUp(s, v.topUp, v.what, ev);
       return applyBaseCommand(s, cmd.node == null ? { t: 'build', building: cmd.building } : { t: 'buy', building: cmd.building, node: cmd.node }, ev);
     }
-    case 'boost': { // D-0549, D-1018: a production good's gold level: gold only (no Prestige entry: never dims, no Disable), no cap
+    case 'boost': { // D-0549, D-1018: a production good's gold level, no cap: gold, and past the free levels Prestige held (an entry; point 3033)
       const b = s.base.buildings[cmd.building], v = boostView(s).find(x => x.building === cmd.building && x.good === cmd.good);
       if (!b || !v) return err(ev, `${cmd.building} makes no ${cmd.good} for a gold level now.`);
       if (v.blocked) return err(ev, `${cmd.good} gold level at ${cmd.building}: ${v.blocked}.`);
       s.gold -= v.cost.gold;
       b.boosts = { ...(b.boosts ?? {}), [cmd.good]: v.copies + 1 };
+      if (v.cost.prestige > 0) newEntry(s, { kind: 'level', building: b.name, node: `${cmd.good}#${v.copies + 1}`, label: `${b.name}: ${cmd.good}, gold level ${v.copies + 1}`, cost: v.cost.prestige });
       tally(s, 'boost');
-      ev.push({ t: 'upgraded', building: b.name, node: `boost:${cmd.good}`, text: `${b.name}: ${cmd.good} +${Math.round(v.next * 100)}% effectiveness (gold level ${v.copies + 1}: ${v.cost.gold} g).` });
+      ev.push({ t: 'upgraded', building: b.name, node: `boost:${cmd.good}`, text: `${b.name}: ${cmd.good} +${Math.round(v.next * 100)}% effectiveness (gold level ${v.copies + 1}: ${v.cost.prestige > 0 ? `◆${v.cost.prestige} held, ` : ''}${v.cost.gold} g).` });
       return;
     }
     case 'goldLevel': { // D-0491, D-1018: a building's gold level: gold and Prestige held (an entry: dims newest first, D-0292; Disable/Enable); a Prestige building capped a named step

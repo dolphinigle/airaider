@@ -20,6 +20,9 @@ export const T = {
   RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },  // D-1237 (the designer: "probably change to 5, 15, 30"; "lower the end game relic eff target to 30"): the relics' share (R72)
   // D-1103 point 1189: a Prestige building's gold levels give up P.prestige.bonusEff / 2 (0.15 at Lv 21, ramped as this row) to its unique
   // bonus, so its row holds (derive.mjs presBonus); production buildings keep this row whole
+  // D-1103 point 3034 (the designer: "decrease gold cost of the first few levels of gold level and the upgrade costs or osmething"): the
+  // share of a T4 upgrade's gold part left for the gold levels, so T4's gold pays for the row's levels too (Claude's number)
+  GOLD_LEVEL_SHARE: 0.25,
   GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.55 },                   // gold levels, T4 only, +10% each: the designer's 30 + the points the steps (10, they stop at T4's 30, D-1079) and the relics' cut (15, D-1237) freed, the designer (2026-12-10, D-1103 point 1348): "Eff split: the freed point shoukd mobe to the T21 gold lebels. At low level just make thr eff total lower and well rebalance bazed on that"; was 40 (D-1100 point 17, Claude's)
   TOGGLE_NET: [0.25, 0.35, 0.45],  // the designer's (D-1024); D-1103 point 1348 undid D-1238's [0.25, 0.375, 0.5]
                              // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net (D-1103 point 711: unchanged by D-1179)

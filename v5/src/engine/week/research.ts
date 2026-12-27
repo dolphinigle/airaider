@@ -549,7 +549,7 @@ function makeTree(s: GameState, name: string): RTree {
     n.repeat = true; n.max = null; n.goals = ['Goods']; n.cmd = { t: 'boost', building: name, good };
     if (!v) {
       const y = treeOf(name).find(x => x.kind === 'yield' && x.good === good);
-      n.cost = boostCost(good, b?.boosts?.[good] ?? 0); n.chips = costView(s, n.cost); // shut, its first level's price still shows
+      n.cost = boostCost(name, good, b?.boosts?.[good] ?? 0); n.chips = costView(s, n.cost); // shut, its first level's price still shows
       n.gate = !b ? 'after Build' : y ? `after ${nodeName(name, y)}` : 'after Build';
       n.why = [cap(n.gate.startsWith('after ') ? `${n.gate.slice(6)} first` : n.gate)];
       return n;

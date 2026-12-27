@@ -339,23 +339,24 @@ export const P = {
     // E-0039 r7: tier-2 wood 4 / 4 / 2 / 1.5 → 3 / 3 / 1.5 / 1 (playtest 5: wood the wall all game, one laborer making most of
     // it; the bench bought 20–25 wood a decade at the stall in weeks 21–40); moving it to gold instead made gold the wall in 53–84%
     cost: {
-      half: [[0.8, 15], [1.1, 21], [3, 59], [4.3, 86], [7.8, 155], [10.2, 203], [28.1, 562], [39.9, 799]], // balance-numbers.md "prices": D-1165 (D-1103 point 662): one price a half-tier T1 to T4.5, the key table's at the half's middle week (point 669: a half lasts as long as its purchases take; rows 4 / 5.72 / 7.37 / 9.87 / 12.16 / 14.66 / 17.35 / 19.67, lerp between), goods included ([WP of materials, gold], split as a tier's price)
+      half: [[0.8, 15], [1.1, 21], [3, 59], [4.3, 86], [7.8, 155], [10.2, 203], [28.1, 422], [39.9, 599]], // T4's and T4.5's gold x 0.75: a quarter is left for the gold levels (D-1103 point 3034; were 562, 799); balance-numbers.md "prices": D-1165 (D-1103 point 662): one price a half-tier T1 to T4.5, the key table's at the half's middle week (point 669: a half lasts as long as its purchases take; rows 4 / 5.72 / 7.37 / 9.87 / 12.16 / 14.66 / 17.35 / 19.67, lerp between), goods included ([WP of materials, gold], split as a tier's price)
       tierStep: [[1.1, 23], [5.1, 102], [12.3, 246]], // balance-numbers.md "prices": D-1103 point 620: a tier step at its tier's peak row's price (Lv 6 / 11 / 16), between the tier prices (index 0: the T1 -> T2 step); was [[1.1, 23], [5.2, 103], [16.5, 329]]
       // D-1066: an unlimited Job's slot copy k (see base.slotCopyTiers): the key table's price at Lv 2 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21
-      slotCopy: [[0.1, 3], [0.6, 12], [1.1, 23], [2.8, 56], [5.1, 102], [7.6, 153], [12.3, 246], [26.5, 531], [47.5, 951]] as [number, number][], // balance-numbers.md "prices": D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv 1 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21 ([WP of materials, gold], split as a tier's price)
+      slotCopy: [[0.1, 3], [0.6, 12], [1.1, 23], [2.8, 56], [5.1, 102], [7.6, 153], [12.3, 246], [26.5, 398], [47.5, 713]] as [number, number][], // T4's gold x 0.75 (D-1103 point 3034); balance-numbers.md "prices": D-1066 ("T1 early, T1 mid, T1 late, ..."): the key table's price at Lv 1 / 3 / 6 / 7 / 11 / 12 / 16 / 17 / 21 ([WP of materials, gold], split as a tier's price)
       // D-1103 point 930 ("dorm prices go progressively up instead of on ladders"): room k of the Dormitory or Prison (base.housing), D-1066's way
       room: [[0.3, 7], [0.9, 19], [3.3, 65], [4.4, 88], [7.6, 153], [9.3, 186], [26.5, 531], [36.2, 723], [47.5, 951]] as [number, number][], // balance-numbers.md "manpower": D-1103 point 930 ("dorm prices go progressively up instead of on ladders", D-1066's way): room k (a hold slot of base.housing.beds) at the key table's price at the level the manpower row first passes its beds, Lv 2 / 5 / 8 / 10 / 12 / 14 / 17 / 19 / 21, the last for every further room ([WP of materials, gold], split as a tier's price; x base.housing.price)
-      slot: [[0.6, 12], [3.7, 75], [9.3, 186], [36.2, 723]], // balance-numbers.md "prices": one price a tier, the key table's at the tier's middle row (a worker slot keeps its own ladder, D-1066, D-1165); was [[0.6, 12], [3.8, 76], [12.5, 249], [74.7, 1494]]
+      slot: [[0.6, 12], [3.7, 75], [9.3, 186], [36.2, 542]], // T4's gold x 0.75 (D-1103 point 3034); balance-numbers.md "prices": one price a tier, the key table's at the tier's middle row (a worker slot keeps its own ladder, D-1066, D-1165); was [[0.6, 12], [3.8, 76], [12.5, 249], [74.7, 1494]]
     } as Record<string, [number, number][]>,
     // D-1136 (FT-048): the build materials moved to the page (production-chains DEFAULT.materialLines, data costMaterials): by line and half-tier (D-1165), every one required
-    // D-0491, D-0549, D-1018: the gold level, the one endless sink (the designer: "they are the same. its just, for non production
-    // buildings, in addition to the gold cost, it ALSO costs prestige"): +pct a level, gold compounding; on a production building one
-    // per good it makes (+pct to that good's tiles, gold only; the code's "boost", tiles.ts boostMods), on every other building but
-    // housing one per building (+pct to its mods) that ALSO holds Prestige, about linear; placeholders for the balancer
+    // D-0491, D-0549, D-1018: the gold level, the one endless sink: +pct a level, gold compounding. A production building has one per good it
+    // makes (+pct to that good's tiles; the code's "boost", tiles.ts boostMods); every other building with toggles one for the building, gold
+    // alone (D-1103 points 1635, 3025). A good's levels past freePct also hold Prestige (tree.ts boostPrestige; point 3033)
     goldBranch: {
       fromTier: 4, // balance-numbers.md "effectiveness": gold levels open in T4 only
       pct: 0.1, // balance-numbers.md "effectiveness": a gold level (D-1023); was +5%, D-0549): a good's tiles (production) or the building's mods (rules.ts buildingMods)
-      baseGold: 1085, // balance-numbers.md "effectiveness": the first gold level costs one T4 purchase; was 2241
+      freePct: 0.55, // balance-numbers.md "effectiveness": the gold levels' share of the Lv 21 row: up to it a production level holds no Prestige (D-1103 point 3033)
+      baseGold: 10, // balance-numbers.md "effectiveness": a production good's first gold level: what T4's gold pays for the row's levels on every good (D-1103 point 3034); was 1085
+      buildingGold: 74, // balance-numbers.md "effectiveness": a whole building's first gold level: a good's x the goods a production building makes (D-1103 point 3034); was 1085
       growth: 1.5, // balance-numbers.md "effectiveness": each next gold level
       prestigeCap: 5,        // a Prestige building's levels are capped at this many a named step it stands at (Build counts as the first; the 2026-11-09 brief's settled lean)
     },

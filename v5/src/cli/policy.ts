@@ -2985,8 +2985,9 @@ function boostAct(s: GameState): Act | null {
   if (!cs.length) return null;
   const top = candidates(s)[0];
   const keep = goldReserve(s) + rationBaseGold(s) + (top?.gold ?? 0) + HABITS.boostKeepWeeks * weeklyWages(s);
-  const best = cs.map(({ at, c }) => ({ at, c, gold: Number(c.preview?.gold ?? 0), pb: c.preview?.payback as number | null | undefined }))
-    .filter(x => x.pb != null && x.pb <= HABITS.boostPaybackWeeks && s.gold - x.gold >= keep)
+  const spare = Math.max(0, prestigeFree(s) - (top?.prestige ?? 0) - HABITS.prestigeMargin * s.base.prestige.held); // point 3033: past the free levels a level holds Prestige
+  const best = cs.map(({ at, c }) => ({ at, c, gold: Number(c.preview?.gold ?? 0), pr: Number(c.preview?.prestige ?? 0), pb: c.preview?.payback as number | null | undefined }))
+    .filter(x => x.pb != null && x.pb <= HABITS.boostPaybackWeeks && s.gold - x.gold >= keep && x.pr <= spare)
     .sort((a, b) => a.pb! - b.pb! || a.gold - b.gold)[0];
   return best ? { at: best.at, cmd: best.c.cmd } : null;
 }

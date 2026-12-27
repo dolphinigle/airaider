@@ -89,6 +89,8 @@ export function checkRules(D, C, ops) {
       if (ts.length > 2) bad('R127', `${g} is in ${ts.length} toggles (${ts.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); } }
   // R20: gold levels
   if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 5.5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, 55% by Lv 21 (the designer\'s 30 + the freed 25, D-1103 point 1348)', 'GOLD_LEVELS');
+  // D-1103 point 3034: the walkthrough pays the row's gold levels: never under 0 gold at a T4 level's start or end
+  for (const w of D.walks[4]) if (w.goldStart < -1 || w.goldEnd < -1) bad('R20', `Lv ${w.L}: the gold levels take the gold to ${Math.round(Math.min(w.goldStart, w.goldEnd))}`, 'GOLD_LEVEL_SHARE');
   // D-1103 point 1189: a Prestige building's gold levels (less its unique bonus's half) are T4 only too, and never under 0
   if (presBonus(16, HALF) !== 0 || LEVELS.some(L => smooth(T.GOLD_LEVELS, L) - presBonus(L, HALF) < -1e-9)) bad('R20', `a Prestige building's gold levels: T4 only, ${r2(T.GOLD_LEVELS[T.MAX_LEVEL] - HALF)} by Lv ${T.MAX_LEVEL} (the unique bonus's ${HALF} out of the ${T.GOLD_LEVELS[T.MAX_LEVEL]})`, 'GOLD_LEVELS, P.prestige.bonusEff');
   // R21: the split has no trait source
@@ -194,7 +196,7 @@ export function checkRules(D, C, ops) {
   // forging and captive selling are progress "slots" too): shown in the Core Balancing Table, not an indicator
   // R49: purchases a week and one price a tier, goods inside
   if (!eqJ(T.PURCHASES, [2, 2, 2, 2])) bad('R49', 'PURCHASES moved', 'PURCHASES'); // the designer's, D-1103 point 1463 (point 979: 2 / 2 / 1.5 / 1; was 2 / 1.5 / 1 / 0.5)
-  D.cost.row.forEach(([g, gold], i) => { if (Math.abs(g * T.WP_TO_GOLD + gold - D.priceGold[i]) > 6) bad('R49', `T${i + 1}: goods ${g} WP + ${gold} gold is not the price ${D.priceGold[i]}`, 'derive.mjs prices'); });
+  D.cost.row.forEach(([g, gold], i) => { if (Math.abs(g * T.WP_TO_GOLD + gold / (i === 3 ? 1 - T.GOLD_LEVEL_SHARE : 1) - D.priceGold[i]) > 6) bad('R49', `T${i + 1}: goods ${g} WP + ${gold} gold is not the price ${D.priceGold[i]}`, 'derive.mjs prices'); });
   // R122 (D-1165, D-1103 points 661-669): the half-tiers. A half lasts as long as its purchases take (point 669): TX ends at the week where
   // the tier's TX purchases run out at their rate, the tier's weeks x tx / (tx + tx5); each half is priced at its middle week's row (row L
   // at the middle of its weeks, lerp between), split as a tier's price; the boundary the prices read is the one the purchases give (the
@@ -209,7 +211,7 @@ export function checkRules(D, C, ops) {
     D.halfMid.forEach((L, h) => { const lo = Math.floor(L), hi = Math.min(T.MAX_LEVEL, lo + 1), want = row(lo).price + (L - lo) * (row(hi).price - row(lo).price);
       if (!near(D.halfWp[h], want)) bad('R122', `T${1 + h / 2}: the price ${r2(D.halfWp[h])} is not its middle row's (${r2(L)}) ${r2(want)}`, 'derive.mjs prices');
       if (U && Math.abs(U.mid[h] - L) > 1e-12) bad('R122', `T${1 + h / 2}: priced at row ${r2(L)}, its middle week reads ${r2(U.mid[h])}`, 'derive.mjs prices');
-      const [g, gold] = D.cost.half[h]; if (Math.abs(g * T.WP_TO_GOLD + gold - D.halfGold[h]) > 6) bad('R122', `T${1 + h / 2}: goods ${g} WP + ${gold} gold is not the price ${D.halfGold[h]}`, 'derive.mjs prices'); });
+      const [g, gold] = D.cost.half[h]; if (Math.abs(g * T.WP_TO_GOLD + gold / (h > 5 ? 1 - T.GOLD_LEVEL_SHARE : 1) - D.halfGold[h]) > 6) bad('R122', `T${1 + h / 2}: goods ${g} WP + ${gold} gold is not the price ${D.halfGold[h]}`, 'derive.mjs prices'); });
   }
   // R50: Lv 20 the grind, Lv 21 the cap
   if (!near(D.weeks[T.SOFT_CAP - 1], D.pace[T.SOFT_CAP - 1] * T.GRIND) || D.weeks[T.MAX_LEVEL - 1] !== 0 || T.SOFT_CAP !== 20) bad('R50', 'the soft cap or the grind moved', 'SOFT_CAP, GRIND');

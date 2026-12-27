@@ -346,8 +346,8 @@ function deriveOnce(C) {
   D.priceGold = D.priceWp.map(x => Math.round(x * T.WP_TO_GOLD));
   // the written price a tier: its goods part (GOODS_SHARE of the price, to the half WP) and its gold part (section 9 prints it)
   // the goods part to the tenth WP (D-1055: the half-WP floor made T1's goods part 55% of a 0.9 WP price)
-  const split = wp => { const goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD))]; };
-  const priceRow = i => split(D.priceWp[i]);
+  const split = (wp, t4 = false) => { const goodsWp = Math.max(0.1, Math.round(wp * T.GOODS_SHARE * 10) / 10); return [goodsWp, Math.max(0, Math.round((wp - goodsWp) * T.WP_TO_GOLD * (t4 ? 1 - T.GOLD_LEVEL_SHARE : 1)))]; }; // T4's gold part leaves the gold levels' share (D-1103 point 3034)
+  const priceRow = i => split(D.priceWp[i], i === 3);
   D.cost = { row: [0, 1, 2, 3].map(priceRow) };
   // D-1165 (D-1103 point 662, the designer: "The GOLD value should also be adjusted"): every upgrade but a worker slot and a tier step is
   // priced at its half-tier's middle week (point 669, below; the first pass HALF_MID), split into goods and gold as a tier's one price is; a fractional row is
@@ -359,7 +359,7 @@ function deriveOnce(C) {
   D.halfMid = HBu ? HBu.mid : HALF_MID;
   D.halfWp = D.halfMid.map(L => atRow(r => r.price, L));
   D.halfGold = D.halfWp.map(x => Math.round(x * T.WP_TO_GOLD));
-  D.cost.half = D.halfWp.map(split);
+  D.cost.half = D.halfWp.map((x, h) => split(x, halfTier(h) === 4));
   // D-1103 point 620 (the designer: "in general, the T1->T2, T2->T3 etc upgrade that gives 10% ef should be priced between the two tier
   // prices" and "it should be the final upgrade purchased for that"; Claude's reading, D-1144, to confirm): a tier step is the key table's
   // price at its tier's peak row (Lv 6 / 11 / 16, the jump level where it is bought, D-1079, principle 12), between the tier middles'; the
@@ -371,7 +371,7 @@ function deriveOnce(C) {
   // T5 to come: the last for every further copy. The price splits into goods and gold as a tier's one price does.
   D.slotCopyLevels = [T.TIER_START[0], T.TIER_MID[0], T.TIER_PEAK[0], ...[1, 2, 3].flatMap(i => [T.TIER_START[i], T.TIER_PEAK[i]])];
   D.slotCopyTiers = D.slotCopyLevels.map(tierOf);
-  D.cost.slotCopy = D.slotCopyLevels.map(L => split(row(L).price));
+  D.cost.slotCopy = D.slotCopyLevels.map(L => split(row(L).price, tierOf(L) === 4));
   // D-1103 point 930 (the designer: "in general you should make so dorm prices go progressively up instead of on ladders"), D-1066's way:
   // the Dormitory's (and Prison's) bought room k (0-based; a hold slot of P.base.housing.beds, the first comes with the build) costs the
   // key table's price at the level it is bought, the first row whose manpower passes the beds it adds to (beds x (k + 1)): the rooms the
@@ -379,7 +379,7 @@ function deriveOnce(C) {
   // engine charges the designer's gold (base.housing.gold); these rows give each room's materials their share of it
   { const beds = (D.roomBeds = C.P.base.housing.beds); D.roomLevels = [];
     for (let k = 0; ; k++) { const r = rows.find(x => x.m > beds * (k + 1)); if (!r) break; D.roomLevels.push(r.L); }
-    D.cost.room = D.roomLevels.map(L => split(row(L).price)); }
+    D.cost.room = D.roomLevels.map(L => split(row(L).price)); } // (no gold levels' share taken: only its materials' share is read)
   // the surplus's use (D-1052, D-1053; the designer: "there can still be surplus but it has to be recomputed after the 0.5 change"): the producers
   // pay the purchases' goods part (D-1048 point 5), PURCHASES a week x the written goods part; it is its own column, never a hidden slice
   // D-1054: the quest's pay split. Its 1x part in Morale goods (D-1049); of its surplus over 1x, the share in build materials that pays the
@@ -1108,7 +1108,6 @@ function deriveOnce(C) {
   // ---------------------------------------------------------- 9. prices: one a half-tier (goods included), by kind (D-1165)
   // the materials a purchase of each half pays by line: its goods part over the line's half's materials, in units of each
   D.cost.materials = Array.from({ length: HALVES }, (_, h) => Object.entries(LINES).map(([line, l]) => ({ line, mats: l.halves[h].map(g => ({ good: g, units: r2(D.cost.half[h][0] / l.halves[h].length / val(g)) })) })));
-  D.goldLevel = { first: D.priceGold[3], growth: T.GOLD_LEVEL_GROWTH, threeCost: Math.round(D.priceGold[3] * (1 + T.GOLD_LEVEL_GROWTH + T.GOLD_LEVEL_GROWTH ** 2)) };
 
   // ---------------------------------------------------------- 10. the opening (R24-R26, R80): the T1 ledger by good, the Lv 1-2 shortfall
   // (designer: "the level 1/2 part should be smoothed out by starting stock/gold"). A physical ledger of what a company that plays the table
@@ -1466,6 +1465,23 @@ function deriveOnce(C) {
         backlogAtPeak: W.at(-1).backlog };
     }
     D.walk2 = D.walks[2]; }
+  // D-1103 point 3034: the gold levels' price. The row counts GOLD_LEVELS on every production good the company makes at Lv 21 (its needs',
+  // the Prestige, Morale and production toggles' goods, and all their inputs) and that less the unique bonus's half on every Prestige
+  // building. A level's gold grows x GOLD_LEVEL_GROWTH, so n levels cost first x (g^n - 1) / (g - 1) (between two whole levels, their mix). A
+  // building's first level costs a good's x the goods a production building makes. `first` is the most that the gold T4's walkthrough has
+  // left after its upgrades covers at every level's start (Lv 18 to 21; Lv 17 opens T4 and buys its own during it), in whole gold; the walkthrough then pays them.
+  { const made = new Set(), t = tierOf(T.MAX_LEVEL), take = g => { if (made.has(g)) return; const sp = splitOf(g, true); if (!sp) return; made.add(g); for (const [i] of sp.ins) take(i); };
+    const prodT = C.buildings.filter(b => b.production && b.name !== 'Embassy').flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0]).map(n => n.consumes[0]));
+    for (const g of [...needItemsAll.map(i => i.goods[0]), ...prestigeToggles(t), ...moraleToggles(t), ...prodT]) take(g);
+    const makers = new Set([...made].map(g => splitOf(g, true).b)).size, nPres = C.buildings.filter(b => b.prestige && b.jobs.length).length, g = T.GOLD_LEVEL_GROWTH, geo = n => (g ** n - 1) / (g - 1);
+    const cum = x => { const n = x / T.GOLD_LEVEL_PCT, k = Math.floor(n + 1e-9); return geo(k) + (n - k) * (geo(k + 1) - geo(k)); }, per = made.size / makers;
+    const units = L => (L <= T.TIER_START[3] ? 0 : 1) * (made.size * cum(smooth(T.GOLD_LEVELS, L)) + nPres * per * cum(smooth(T.GOLD_LEVELS, L) - presBonus(L))), W = D.walks[4], left = L => W.find(w => w.L === L).goldStart;
+    const caps = W.filter(w => units(w.L) > 1e-9).map(w => ({ L: w.L, left: left(w.L), units: units(w.L), first: left(w.L) / units(w.L) }));
+    const first = Math.floor(Math.min(...caps.map(x => x.first))), building = Math.round(first * per);
+    D.goldLevel = { first, building, growth: g, goods: made.size, makers, buildings: nPres, caps, levels: made.size * (T.GOLD_LEVELS[T.MAX_LEVEL] / T.GOLD_LEVEL_PCT) + nPres * ((T.GOLD_LEVELS[T.MAX_LEVEL] - PBH) / T.GOLD_LEVEL_PCT), cost: first * units(T.MAX_LEVEL), row: Array.from({ length: 6 }, (_, k) => Math.round(first * g ** k)), bRow: Array.from({ length: 6 }, (_, k) => Math.round(building * g ** k)) };
+    if (!(first >= 1)) bad('R20', `T4's gold after its upgrades pays no gold level (${r2(Math.min(...caps.map(x => x.first)))} a first level)`, 'GOLD_LEVEL_SHARE');
+    for (const w of W) { w.goldLevels = first * (units(Math.min(T.MAX_LEVEL, w.L + 1)) - units(w.L)); w.goldStart -= first * units(w.L); w.goldEnd -= first * units(Math.min(T.MAX_LEVEL, w.L + 1)); }
+    D.walkHalves[4].goldAtPeak = W.at(-1).goldEnd; }
   // R40's check: in use never over held (the gate), and at each tier's peak (the jump level the hold is read at) the waiting purchases are
   // bought: at most one purchase's Prestige still waits
   for (const w of [...D.walk, ...D.walks[2], ...D.walks[3], ...D.walks[4]]) {
