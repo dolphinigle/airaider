@@ -46,6 +46,6 @@ if os.path.exists('raw/pics/points.png'):  # round 3: nine icons for the points
     olab, on = nd.label(nd.binary_dilation(~bg, iterations=3)); O9 = {}
     for k, b in enumerate(nd.find_objects(olab)):
         if (olab[b] == k + 1).sum() > 1500: O9.setdefault((b[0].start + b[0].stop) // 2 // W3 * 3 + (b[1].start + b[1].stop) // 2 // W3, []).append(k + 1)
-    for i in range(9): m = np.isin(olab, O9[i]) & ~bg; c = Image.fromarray(np.dstack([a, m * 255]).astype('u1'), 'RGBA'); c = c.crop(c.getchannel('A').getbbox()); c.thumbnail((192, 192), Image.LANCZOS); put(f'pt-{i}', c); print('pt', i, c.size, len(O9[i]), round(np.asarray(c)[..., 3].mean() / 255, 2))
-for f in 'k1 k2 k3 k4 k5 sign-ew f-liss f-fenn market w-vine w-dog w-gate w-road w-tavern w-land celebrate points'.split():  # not on the page any more
+    for i in range(9): m = np.isin(olab, O9[i]) & ~bg; c = Image.fromarray(np.dstack([a, m * 255]).astype('u1'), 'RGBA'); c = c.crop(c.getchannel('A').getbbox()); c.thumbnail((192, 192), Image.LANCZOS); i == 3 and put('points', c)  # the laurel is the designer's pick (round 4)
+for f in 'k1 k2 k3 k4 k5 sign-ew f-liss f-fenn market w-vine w-dog w-gate w-road w-tavern w-land celebrate'.split():  # not on the page any more
     if os.path.exists(O + f + '.webp'): os.remove(O + f + '.webp')
