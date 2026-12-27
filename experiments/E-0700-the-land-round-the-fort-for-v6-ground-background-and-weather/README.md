@@ -209,12 +209,22 @@ Three calls, each with B attached and nothing else, 131 to 143 words (`prompts/s
 - `wholecheck.py` checks a whole picture against its template. Page: tab "The Taiga, full size": new, new with the fort, the last one.
 - Paid so far in this experiment: four pictures, about $0.29.
 
-### Round 24: the picked Taiga in three moving layers, full size (point 3144). Waiting for the designer
+### Round 24: the picked Taiga in three moving layers, full size (point 3144). Not accepted: the scale is bad (point 3147)
 
 The picture is `paid-taiga-whole` (Codex's B at full size). The front was there (`paid-taiga-front-fromopenai`, picked in point 3139); the middle and the back were drawn now, one paid call each, with that picture attached and the words of round 21.
 - **Places:** no shift sideways, 3 px of 1,942 at most up or down.
 - **The back stopped too early:** hills to 213 units, forest tops down to 232, so sky showed through the forest's notches in 647 of 3,840 columns, up to 19 units. The cheap look missed it or called it "a distant lake"; `gapcheck.py` found it. `cutsplit.py` now runs the hills on to 490 behind the forest: no gap at any camera place. Run `gapcheck.py` on every country.
 - Scene: 60 frames a second, no file missing. Paid so far in this experiment: 6 pictures, about $0.43.
+
+### Rounds 25 and 26: the scale, and the ledge at the Gate (points 3147, 3148, 3151). Waiting for the designer
+
+All free, on Codex. Units: the picture is 2,332 wide; a floor of the fort is 84, a person about 55.
+- **The fault:** B's tallest flowers were 98 to 104 units, as high as a floor; through the Gate one saw a slope with the path's first steps. `scale.py` measures flowers and the path, `ruler.py` has a cheap look read plants off a ruler.
+- **Round 25 (17 pictures, `scale-taiga-*`): the scale.** "A grown person is one eighteenth of the picture's height" shrank everything but left the meadow bare. Naming fireweed and lupines brought rich colour and tall spikes back (1 to 2 persons); heather, forget-me-nots, buttercups and daisies stayed low. **The name of a plant sets its height.** Two samples (j1, i2) shown: "both still bad": the land still rose like a slope behind the Gate.
+- **Round 26 (`ledge-taiga-*`, `lp-*`): the designer's build.** The Gate's floor goes on as a flat ledge, 40 units deep (half the Gate), locked to the fort; behind its edge a valley, lower and far. `template2.py` draws the lines. "Paler with air" turned the valley into mist; "clear sunshine, tiny with distance, groves like toys" worked (p1, then q2 with the tall plants at the sides gone).
+- **Repainting a picture wears the ledge away:** in q2 it was 6 units deep, though the cheap look at the Gate had said a third of the opening; the split showed it. The ledge comes from its parent k2 (`lp-ledge3`: 40 deep, path 36 to 48 wide), valley, forest and mountains from q2.
+- `cutsplit.py`: the valley runs on behind the trees and down behind the ledge; the earth is laid over a trench the painter had run down under the path.
+- Scene (`taiga.js`): ledge 1, valley 0.6, far forest 0.3, mountains 0.12. No gap (`gapcheck.py`), 61 frames a second.
 
 ## Next, in an experiment of its own
 

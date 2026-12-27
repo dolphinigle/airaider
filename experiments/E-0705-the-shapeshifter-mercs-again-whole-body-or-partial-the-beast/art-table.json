@@ -9,5 +9,15 @@
   ],
   "point": 3140,
   "words": "for shapeshifter, we want to split to two groups: entire body, and partial."
+ },
+ "table": "art-concepts.json",
+ "reader": "Claude, 2026-12-27: written from the approved two-line concepts, read side by side; code checks that every row has both; the 24 thralls the same way (thrall_splashes.py), read side by side the same evening",
+ "approved": {
+  "point": 3145,
+  "words": "ok the concepts look fine. redraw them"
+ },
+ "approvedThralls": {
+  "point": 3145,
+  "words": "go ahead and draw them. for the thralls, at least one pose should be them mid transform breaking off their chains"
  }
 }
