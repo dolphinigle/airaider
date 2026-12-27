@@ -5,5 +5,5 @@ p.on('pageerror', e => console.log('ERROR', e.message)); await p.goto('file://' 
 await p.screenshot({ path: 'raw/shots/all.png', fullPage: true }); console.log('trees wider than the page:', await p.evaluate(() => [...document.querySelectorAll('.tree')].map(t => t.scrollWidth - t.clientWidth).join(' ')))
 await p.click('#vp'); console.log(await p.textContent('#out')); let most = 0, n = 0
 for (;;) { const c = await p.$('.play .card:not(.done):not(.shut)'); if (!c) break; await c.evaluate(e => e.click()); n++; most = Math.max(most, +(await p.textContent('#out')).match(/(\d+) open/)[1]); if (n === 6) await p.screenshot({ path: 'raw/shots/play6.png', fullPage: true }) } console.log('finished', n, 'most open at once', most, '|', await p.textContent('#out'))
-for (const i of [2, 3, 4]) { await p.click(`.tabs button:nth-child(${i})`); await p.screenshot({ path: `raw/shots/tab${i}.png`, fullPage: true }) }
-await p.setViewportSize({ width: 390, height: 900 }); for (const i of [1, 2, 3, 4, 5]) { await p.click(`.tabs button:nth-child(${i})`); console.log('phone', i, await p.evaluate(() => document.documentElement.scrollWidth)) } await b.close()
+for (const i of [2, 3]) { await p.click(`.tabs button:nth-child(${i})`); await p.screenshot({ path: `raw/shots/tab${i}.png`, fullPage: true }) }
+await p.setViewportSize({ width: 390, height: 900 }); for (const i of [1, 2, 3, 4]) { await p.click(`.tabs button:nth-child(${i})`); console.log('phone', i, await p.evaluate(() => document.documentElement.scrollWidth)) } await b.close()

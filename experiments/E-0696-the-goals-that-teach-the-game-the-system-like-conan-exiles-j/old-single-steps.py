@@ -44,7 +44,7 @@ P=[
 ('o1','The first treasure chest','Open a treasure chest on Fortune.','p2',['Treasure chests','Fortune'],[],[]),
 ('o2','Five at once','Open five at once.','o1',['Open up to five at once'],[],[]),
 ('p3','The second famous place','Build a second Prestige building, whose bonus fits what your company is good at.','p19',[],[],[]),
-('p20','The Bestiary','Open a page of the Bestiary, and find something new for it.','p19',['Bestiary'],[],[]),
+('p20','The Bestiary','Open a page of the Bestiary, and find something new for it.','p19',[],[],[]),
 ('p4','The Gate','Raise the Gate to tier II. It gives Prestige with nobody working there.','p2 i7 i9',['The Gate'],['Gate'],[]),
 ('p5','Noticed','Become “Noticed”, the third name your company earns.','p2',['A new Prestige tier','Quests grow with Prestige','Events that must come'],[],[]),
 ('p18','Recognized','Become “Recognized”, the sixth name.','p5',[],[],[]),
@@ -176,10 +176,10 @@ P=[
 ('f5','People of their own','Get a faction’s blueprint, and put up the Races Wanted Notice for them.','f3 e5',["A people's blueprint"],['Hostel'],['Hostel: Races Wanted Notice']),
 ]
 # not taught by a path: title, why, features
-REST=[
+REST=[('Later','“A great name” in Prestige: rungs 21 to 25, once they exist.',[]),
 ('Before the first week','The screens of a new company, already accepted.',['Title screen','Story (scenario)','Difficulty','You: roll your character','You: create from scratch','More character creation points',"Your character's special standing",'Two companions','Home on the map','Company name','Company flag','Opening story']),
 ('The goals themselves','',['Goal at the top right','Goals menu',"A goal's card explains its subject",'"Show me"']),
-('Seen by using the screen','A goal for these would only say “look here”.',['Tooltips','Warning before a building nobody can work in','Top bar','Menus at the left','Goods column','Unit tray','Layers of the fort','Data view','Life in the fort','A unit answers an order','Small notes (toasts) and pops','Seasons and weather at the fort','Who works here; how the numbers add up','Buy all missing tiles','Loot cards','Rarity and tier colours','End Week','"End the week?"','End-of-week report','Year in review','Mercs comment on quests','The AI paints your fort']),
+('Seen by using the screen','A goal for these would only say “look here”.',['Bestiary','Tooltips','Warning before a building nobody can work in','Top bar','Menus at the left','Goods column','Unit tray','Layers of the fort','Data view','Life in the fort','A unit answers an order','Small notes (toasts) and pops','Seasons and weather at the fort','Who works here; how the numbers add up','Buy all missing tiles','Loot cards','Rarity and tier colours','End Week','"End the week?"','End-of-week report','Year in review','Mercs comment on quests','The AI paints your fort']),
 ('Happens to the player','An event or the report explains these when they come. Nobody sets out to do them.',['Weekly event','A room with an event in it','Extra quests from events','A lost quest','Moods for a while','Debt and bad favour',"Debtor's raid",'Escapes','Relic request','Weddings','Family of a newcomer']),
 ('Needs the AI','With the AI off such a path could never be finished.',['Talk to your people','Redraw somebody with AI','AI credit','Waiting for the AI']),
 ('A step back','Useful now and then, but nothing to aim for.',['Back to the pens','Demolish']),
