@@ -19,7 +19,7 @@ Size: the people in the fort are the measure. Grass reaches their ankles, flower
 
 The ground: along the brown's top line, level with the foot of the fences, lies only a thin edge of {r['ground']}. Right under it, against the walls of both cellar floors and down to the bottom of the picture, is solid earth: {r['earth']}. It is one calm mass in large simple shapes, darker and plainer than the rooms.
 
-{ST} Textured materials, layered depth. No writing, no new people, no buildings close to the fort. No magenta and no flat brown is left.
+{ST} Textured materials, layered depth. No animals, birds, ships or people in the land, no lone building, no smoke, no beams of light. No writing, no buildings close to the fort. No magenta and no flat brown is left.
 """
 ROCK = ('Mountains', 'Waterside', 'Desert', 'Volcanic')
 EXTRA = {'Plains': 'a few old roots, a buried clay pot', 'Forest': 'winding roots of the big trees, round mossy stones', 'Jungle': 'hanging roots, drops of water, a carved stone face half hidden', 'Riverlands': 'bands of smooth river pebbles, a few shells', 'Savanna': 'termite tunnels, old bleached bones', 'Hills': 'white chalk with dark flints in rows', 'Mountains': 'big blocks of granite, a few small pale crystals', 'Waterside': 'thick ledges of rock with old spiral shells', 'Marsh': 'sunken black logs, thin threads of water', 'Taiga': 'big rounded boulders, thin roots', 'Tundra': 'wedges of clear blue ice, a mammoth tusk', 'Desert': 'curving bands of coloured sandstone, old bones', 'Volcanic': 'columns of black basalt, thin glowing cracks low down'}

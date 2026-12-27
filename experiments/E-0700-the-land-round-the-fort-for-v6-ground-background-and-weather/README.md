@@ -68,4 +68,11 @@ The designer: "you first do the FINAL concept art with openai codex, then we tra
 - **The earth is a second call of its own.** Painted together with the land it came out as a flat slab in nearly all (Haiku); painted alone, with bending layers, roots, a few finds and a shadow round the cellars, Haiku preferred it in 22 of 26.
 - **Checks:** fort moved 0 px in all; solid earth beside both cellars in all 26 (`under.py`). Haiku's one doubt left: savanna B's big rocks.
 
-**Waiting for the designer:** A or B for each country.
+(Answered in round 6.)
+
+### Round 6: the picks, tidied (point 3086)
+
+Plains A, Forest A, Jungle A, Riverlands B, Savanna B, Mountains A, Waterside B, Marsh A with B's big tree, Taiga A, Tundra A, Desert A, Volcanic B: `raw/pics/t-<country>f.png`. Hills: both turned down ("should be way more hilly"), two new ones drawn (`f-hills-af`, `f-hills-bf`).
+- `tidy.py` takes out what would have to move or stands alone, `tidy2.py` the small leftovers on a piece at twice the size. **An edit softens the whole picture (down to 0.74 of its sharpness), so only the changed spots are taken from it:** 0.97 to 0.99 kept.
+- Also taken out by the same rule, not named by the designer: the plains' windmill and sheep, the forest's deer, the jungle's parrots, the savanna's animals and volcano smoke, the lighthouse, the marsh's herons, the tundra's deer, the camel caravan, the volcano's plume and the lake's steam. Kept: the villages in the plains and at the seaside, the river castle town, the pyramid, the marsh ruin, the standing stones, the half-buried statue.
+- **Clouds:** the same sheet of 12 for all countries today; the clouds in these pictures are not used in the game.
