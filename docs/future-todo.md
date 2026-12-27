@@ -1331,9 +1331,7 @@ PeriTune's works from March 2026 on may go in a paid game if the files cannot be
 
 ## FT-156: an event when Prestige first reaches rung 6: raids may soon begin
 
-**Status:** open, for v6's events · **Reported:** 2026-12-27 (D-1103 point 3077)
-
-The designer, verbatim: "that belongs in events, when you first reach rung 6 just have an event saying raids may soon begin". Once a company, the first time it reaches rung 6. Written with the other key events of v6; read [prompts.md](design/prompts.md) "Writing events" first.
+**REPLACED BY A GOAL (2026-12-28, D-1103 point 3190):** "Defend the fort" unlocks and appears when the company first reaches rung 6, and its card explains raids ([goals.md](design/goals.md)). No event is written.
 
 ## FT-157: v6: a smarter automatic success chance for quests, that never lags
 

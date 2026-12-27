@@ -66,8 +66,8 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - Heal an injury in the Infirmary
 - Heal an injury with a healing potion
 
-**Defend the fort**: unlocked when the first raid is announced; in order. Appears: when the first raid is announced.
-"Raiders attack your fort. If they win, you lose gold and Morale."
+**Defend the fort**: unlocked when you first reach Prestige rung 6; in order. Appears: when you first reach Prestige rung 6.
+"From now on, raiders sometimes come for your gold. A raid waits on the quest board for four weeks: send a squad to fight it off. If you lose or do nothing, you lose gold and Morale."
 1. Choose a squad to fight the raiders
 1. Beat the raiders
 
@@ -394,6 +394,6 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 ## Not taught by a goal
 
 - **Each single building:** Its own page says what it does, who works there and what it makes. A goal that names them would force one way to play.
-- **Raids, weddings, quarrels:** Their own events explain them when they come.
+- **Weddings, quarrels:** Their own events explain them when they come.
 - **Menus and screens:** Found by using them.
 - **The Bestiary:** A collection. It is of no use in play.
