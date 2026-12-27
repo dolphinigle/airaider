@@ -236,3 +236,11 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - One drawing each, plus the Prison's bars and the War Room's table lifted (no shift); the old ones in `raw/pics/old16/`. The zoomed-out test: great hall, chapel, harbour, prison cell, war room, each at the first guess.
 - **War Room 4:** the table takes about 90% of the width and the map about half (it filled the back wall in the earlier drawing), so the table is the eye-catcher, not the map. The white bust is what the eye meets first in the Guild Hall and the Dock.
 - `demo_row.py` stands the decoration in front of a front piece (bars, table), not behind it. **Waiting for the designer.**
+
+### Round 21: the short prompt, a focal point seen from far, one room per kind of "behind" (point 2984)
+
+- **The prompt** (`text()`, `behind()` in `one_room.py`, `floor()` in `from_row.py`): 370 to 470 words before, 224 to 311 now (`prompts/old20/` has the old ones). "The focal point: ..." has its own paragraph. Ten readers with no context each read one: "empty room" against "full of things" and a brown arch as focal point were mended.
+- **Eleven rows rewritten** with one strong, colorful focal point: Armory 3, Library 2, Museum 3, Laundry 3, Tournament Grounds 2, Inn 3, Gate 2 (banners added), Farm 1, Port 4, and underground Alchemy Lab 4, Watchtower 3. **The other rows are not rewritten yet.**
+- **17 drawings:** the Library first, then ten, then six again (`raw/pics/old16/solo-*-first.png`): banners by themselves, a ship and a gate a third of the width, a chasm painted as a wall. New kind `deep` in `behind()`: no back wall, the depth open.
+- **At 200 x 100, `thumb.py`, the room alone:** known at once: Library, Laundry, Gate, Alchemy Lab, the ship; at the second guess: Armory, Museum, Tournament Grounds. **Not known:** Inn (keys not read as an inn), Farm (a pantry), Guard Post (an armory). The white sample bust makes a reader say "throne room".
+- Left: the Farm has a beam in view. **Waiting for the designer.**

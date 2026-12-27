@@ -1228,14 +1228,14 @@ The designer, verbatim: "add note for v6: if you are about to build a building w
 
 ## FT-149 — v6: the bestiaries, and new unique bonuses for five Prestige buildings
 
-**Status:** v6 only (v5 stays as it is) · **Reported:** 2026-12-27 (D-1103 points 2973, 2976, 2977, 2979)
+**Status:** v6 only (v5 stays as it is) · **Reported:** 2026-12-27 (D-1103 points 2973, 2976, 2977, 2979, 2988)
 
 The designer, verbatim: "add note for v6 only: change guild hall to be based on used manpower. change tournament grounds and colosseum this way: zoo is a ROGUELITE based on number of enemy types you defeated, from all the (enemy family, archetype) combination. Colosseum unlocks Bestiary menu which you can see all enemies youve defeated, each variant tracked separately (so the zoo bonus is more "lenient" than the bestiary). The bestiary itself is a "rougelite" element that persists from playthroughs. Tournament Grounds unlock the location version of bestiary that tracks all rooms the player have COMPLETED a quest in, its bonus is based on the number of different LOCATION they have completed a quest in. again, the "bestiary" is rougliet, but the prestige feffect is per playthrough. museum unlocks the relic bestiary, same concept, and museum bonus is based on the fractino of (relic skill, relic type) youve gained throughout the game. relic bestiary similarly persists."
 
 | Building | Its unique bonus grows with, in this playthrough | The collection it opens, kept across playthroughs |
 |---|---|---|
-| **Guild Hall** | the manpower used: mercs, and thralls at a half | **Buildings** (point 2979): every building at every tier, 53 × 6 = 318 |
-| **Colosseum** | the kinds of enemy defeated: (enemy type, archetype), 36 × 16 = 576 | **Bestiary:** every enemy defeated, each variant by itself: 36 × 96 = 3,456 |
+| **Guild Hall** | the different epithet conditions met by anyone in the company (point 2988; it was the manpower used) | **Buildings** (point 2979): every building at every tier, 53 × 6 = 318 |
+| **Colosseum** | the kinds of enemy defeated: (enemy type, archetype), 36 × 16 = 576 | **Bestiary:** every enemy defeated, each variant by itself: 36 × 128 = 4,608 (E-0654: four normal, two elite, two boss) |
 | **Tournament Grounds** | the different locations where a quest was completed, of 360 | **Locations:** every room of a completed quest, of 4,320 |
 | **Museum** | the different curios met (point 2977; it was the kinds of relic gained) | **Curios** (point 2977): every curio met, of 4,680; and **Relics:** every relic gained, of 2,112 |
 | **Library** | unchanged: the Prestige spent | **Events** (point 2976): every event met, with its picture and story, of about 6,600 |
@@ -1243,13 +1243,26 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 | **Salon** | unchanged: favour with the factions | **Characters** (point 2979): every merc and thrall who was ever in the company *(what counts is Claude's reading)* |
 
 - **One menu, the Bestiary, with an option for each collection** (point 2979); a building opens its own option. The Guild Hall's and the Salon's bonuses do not read their collections. The designer: "guild hall should unlock the building bestiary. Salon unlock the character bestiary. Neither prestige depends on those. the bestiary itself is one single menu with several options. all notes for v6. -- its fine to be smoe easy some hard. Garden unlocks goods bestiary,a nd garden effect should instead be based on goods you EVER produce. lower the 15% share to 10% in the core balancing table."
+- **The Guild Hall counts epithet conditions, each once however many meet it** (point 2988, the designer: "guild hall should be based on unique epithet conditions youve unlocked on any merc. we're going to add a bunch later"). Today's conditions ([mercs.md](design/mercs.md) "Epithets"): the first skill at level 20 and a skill at 5★, each by skill, and twenty years' service: 21 + 21 + 1 = 43. **More are to be designed for v6;** full means all of them. *Claude's reading:* thralls count too, since they earn epithets, and a condition once met stays counted when its unit leaves. *To watch:* the 5★ conditions are also what the Armory's bonus counts. The first of each kind also fires an event: FT-150.
 - **Two counts, never one:** the bonus starts at nothing in each new game; the collection is one for all games, stored outside the saves.
 - *Claude's reading, to confirm:* "zoo" in the text means the Colosseum, since the Colosseum is named as the one that changes and opens the Bestiary. So the Zoo keeps its Morale or Terror bonus.
 - **A kind of relic is its effect and stars,** 66 × 4 = 264 (point 2977, the designer: "kind of relic is effect x stars yes"). It can group the relics' collection; the Museum's bonus no longer reads it.
 - *Claude's reading, to confirm:* the Museum keeps the relics' collection and gets the curios' beside it.
-- **Every unique bonus tops at +30%, the Guild Hall's too** (point 2979, the designer: "30% its fine sine its additive"). The +60% it shared with the Colosseum (point 1262) is gone: thralls now count at the Guild Hall.
+- **Every unique bonus tops at +30%, the Guild Hall's too** (point 2979, the designer: "30% its fine sine its additive"). The +60% it shared with the Colosseum (point 1262) is gone.
 - **Some bonuses are easy and some hard, and that is fine** (point 2979): Claude's proposal of equal full marks and a top of +20% is not taken up, so the top stays +30% and full means all of the count.
 - **For v6's core balancing table: the unique bonus counts +10% at Lv 21, no longer +15%** (point 2979). *Claude's:* the 5% goes back to the Prestige buildings' gold levels, 40% to 45%, since the 15% came out of them (point 1189), so the row's total holds. v5's table and engine stay as they are.
-- **How full each is at Lv 21 in normal play** (Claude's estimate, one quest a week for 366 weeks): Zoo 100%, Guild Hall 98%, Port 91%, Library 83%, Colosseum 77%, Tournament Grounds 52 to 70%, Armory about 35%, Museum 15%, Salon about 10%. The Garden was about 90% on this week's goods; counting goods ever produced can only be higher.
+- **How full each is at Lv 21 in normal play** (Claude's estimate, one quest a week for 366 weeks): Zoo 100%, Port 91%, Library 83%, Colosseum 77%, Tournament Grounds 52 to 70%, Armory about 35%, Museum 15%, Salon about 10%; the Guild Hall waits for the new epithets. The Garden was about 90% on this week's goods; counting goods ever produced can only be higher.
 - **Screens:** the collections' menus have no concept art yet, and the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
 - **The curios have a collection after all** (point 2977, the designer: "have museum unlock curio bestiary and lbirary unlock events bestiary. actually sure just make museum bonus scale with curio completion why not"; this replaces point 2976's no). Goods and buildings came in with point 2979.
+
+## FT-150 — v6: the first epithet of each kind fires an event, and an epithet gained is news
+
+**Status:** to do, v6 · **Reported:** 2026-12-27 (D-1103 point 2989)
+
+The designer, verbatim: "the first time you get an epithet of a kind an event should fire too. (todo)" / "and that epithet gaining should be a news"
+
+- **The event:** the first time in a playthrough that anyone earns an epithet of a kind, an event fires, with its picture and story. It is the same moment the kind starts to count for the Guild Hall's bonus (FT-149).
+- **The news:** the epithet is in the week's newspaper. Point 2005 already asks for small news "per type of epithet or several variations"; that covers the later ones of a kind too *(Claude's reading)*.
+- **After the new epithets are designed:** the list of kinds sets how many events are written and drawn. Point 2005 has the news' variations.
+- **A changed ruling:** an epithet was taken off the events' triggers before ([events.md](design/events.md), "Removed from the triggers"); it comes back for the first of a kind only.
+- **To settle:** whether the event gives anything or only celebrates.
