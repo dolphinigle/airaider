@@ -4,44 +4,44 @@
   "group": "thrall-firearm",
   "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-firearm-2",
-  "name": "Orc firework-maker thrall",
+  "name": "Orc telescope-maker thrall",
   "archetypeFamily": "genius scientist",
-  "twist": "Always busy and full of ideas, a brilliant orc firework maker builds better rockets from scraps.",
-  "personality": "brilliant, busy, curious, cheerful",
-  "expression": "a bright, excited grin with wide, keen eyes",
-  "face": "yellow-green skin, a lively, handsome adult face with a high forehead, a big arched nose and full cheeks, short wide-set tusks, wild silver-white hair standing up, singed silver eyebrows, bushy silver side whiskers with a clean-shaven chin, bright magenta eyes",
+  "twist": "A calm, brilliant orc telescope maker who studies the wind and learns something from every shot.",
+  "personality": "brilliant, calm, curious, diligent",
+  "expression": "a quiet, interested look with one brow slightly raised",
+  "face": "mossy yellow-green skin, a broad, thoughtful face with a strong rounded nose, heavy level brows and faint smile lines, short thick tusks with blunt tips, thick mahogany hair in a loose bun, a broad mahogany beard, clear pale-blue eyes",
   "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, a deep chest, thick shoulders, strong heavy forearms and yellow-green skin",
+  "bodyText": "big muscles with a big round belly, broad sloping shoulders, thick forearms, sturdy legs and mossy yellow-green skin",
   "mark": "",
-  "heightCm": 182,
+  "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "loose workshop coat",
-  "clothes": "a loose powdery-plum canvas workshop coat falling to the knees, buttoned over the round belly with sulphur-yellow wooden buttons, a wide turned-down collar, deep bulging pockets, singed cuffs and pale powder stains down the front, straight soot-grey trousers ending above the ankles, and flat scuffed grey shoes",
+  "clothingSubtype": "buttoned short cape over a loose shirt and wide trousers",
+  "clothes": "a hip-length cape of faded petrol-blue wool with a small turned-down collar, buttoned down the front with walnut buttons and frayed at the hem, a baggy cream linen shirt with full sleeves and one patched elbow, wide walnut-brown trousers ending above the ankles, and low worn brown shoes",
   "palette": [
    [
-    "powdery plum",
-    "#6E5270"
+    "faded petrol blue",
+    "#35606B"
    ],
    [
-    "sulphur yellow",
-    "#C9B04C"
+    "cream",
+    "#E3D8BE"
    ],
    [
-    "soot grey",
-    "#4C4B50"
+    "walnut brown",
+    "#6B4A34"
    ]
   ],
-  "kit": "a short, wide-mouthed bronze rocket gun with a flintlock and wooden grip, several stubby yellow paper rockets in his pockets",
-  "variant": "bronze rocket gun",
+  "kit": "a long flintlock rifle with a slim brass spyglass sight fixed along the top of its barrel",
+  "variant": "spyglass flintlock rifle",
+  "work": "Marksman: measures the wind, then snuffs out a distant candle with one shot",
   "disposition": "Earnest worker",
-  "before": "A firework maker who lit up royal festivals",
+  "before": "A telescope maker for a hilltop observatory",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "He wears one rough dark iron cuff round his left ankle, plain and with no chain.",
-  "jobPiece": "a hand-held bronze rocket gun",
-  "keepsake": "",
-  "work": "Marksman: bursts high straw targets into coloured sparks with his homemade rockets"
+  "restraint": "He wears one rough dark iron cuff on his bare left ankle, with no chain on it.",
+  "jobPiece": "a long flintlock rifle with a spyglass sight",
+  "keepsake": "a small round glass lens on a cord"
  }
 ]

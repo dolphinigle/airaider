@@ -4,45 +4,45 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-1",
-  "name": "Elf mountain-courier thrall",
+  "name": "Elf peat-cutter thrall",
   "archetypeFamily": "genki",
-  "twist": "A tireless elf mountain courier who loves hard training and bounces up smiling after a fall.",
-  "personality": "energetic, cheerful, hardy, eager",
-  "expression": "a wide, bright grin with eager eyes",
-  "face": "light tan skin with freckles across the nose and cheeks, pointed ears; short spiky lime-green hair swept upward; wide amber eyes under lively dark-green brows; a lean adult face with a pointed chin, a short straight nose and a clean-shaven jaw",
+  "twist": "A loud, merry elf peat cutter who throws himself into heavy training and loves honest tired muscles.",
+  "personality": "loud, merry, tireless, hardy, friendly",
+  "expression": "a wide, breathless grin with shining eyes",
+  "face": "rosy tanned skin, pointed ears sticking out through short, fluffy apricot-orange curls; bright grass-green eyes under lively orange brows; a wide white grin, a lean, strong, clean-shaven adult jaw, high wind-reddened cheekbones and a short straight nose",
   "body": "lean",
-  "bodyText": "lean runner's build with a tight defined stomach, wiry arms and strong springy thighs and calves, freckled light tan skin",
+  "bodyText": "lean, wiry build, tight flat abs, a defined chest and shoulders, sinewy forearms and strong runner's calves, rosy tanned skin",
   "mark": "",
   "heightCm": 177,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "short saffron-orange linen running shorts, ragged at the upper thigh and patched with undyed linen on one hip, held by a flat linen waistband; dull sky-blue cloth wraps wound from the ankles to just below the knees, their ends frayed; bare chest, stomach, thighs and feet",
+  "clothes": "snug knee-length drawers cut from old mattress cloth in faded cornflower and cream stripes, gathered at the waist on a peat-brown drawstring tied flat, frayed at both knees, with one square peat-brown patch on the left thigh; bare chest, bare belly, bare calves and bare feet",
   "palette": [
    [
-    "saffron orange",
-    "#d38a35"
+    "faded cornflower",
+    "#7f97bd"
    ],
    [
-    "dull sky blue",
-    "#86a9bf"
+    "cream",
+    "#e6dcc3"
    ],
    [
-    "linen",
-    "#d9ccb0"
+    "peat brown",
+    "#59432f"
    ]
   ],
-  "kit": "bare feet and shins wrapped in dull sky-blue cloth for high flying kicks",
-  "variant": "flying kicks",
+  "kit": "bare hands and quick, strong legs for low running tackles and ankle sweeps",
+  "variant": "tackles and sweeps",
   "disposition": "Masochistic",
-  "before": "A courier who ran letters over mountain passes",
+  "before": "A peat cutter on a windy moor",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "middle",
-  "restraint": "A dark iron fetter closes round each ankle over the cloth wraps, the two joined by a long loose chain, and a thin rawhide cord collar is knotted round his neck.",
-  "jobPiece": "cloth-wrapped shins",
+  "restraint": "A dark iron fetter sits round each bare ankle, the two joined by a long chain, and a rawhide cord collar is tied round his neck.",
+  "jobPiece": "bare hands",
   "keepsake": "",
-  "work": "Gladiator: leaps over bigger opponents and kicks from above until the crowd cheers"
+  "work": "Gladiator: charges in low and tackles bigger opponents off their feet"
  },
  {
   "kind": "thrall",

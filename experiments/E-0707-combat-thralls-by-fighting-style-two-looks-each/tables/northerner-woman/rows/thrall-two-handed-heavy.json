@@ -4,46 +4,46 @@
   "group": "thrall-two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-heavy-2",
-  "name": "Slavic woodcutter thrall",
+  "name": "Slavic bell-ringer thrall",
   "archetypeFamily": "earnest hard worker",
-  "twist": "A dependable Slavic woodcutter who is up before dawn and trains until the evening bell.",
-  "personality": "diligent, dependable, honest, eager",
-  "expression": "bright, determined eyes, a small willing smile",
-  "face": "a Slavic face, fair skin rosy from outdoor work, broad cheekbones, a short straight nose, a strong rounded chin and a wide, friendly mouth; clear hazel-green eyes under thick brown brows; chestnut-blond hair in one thick plait over her left shoulder",
+  "twist": "An eager Slavic bell ringer who takes pride in honest work and thanks everyone who teaches her.",
+  "personality": "eager, diligent, grateful, honest, sturdy",
+  "expression": "bright attentive eyes, an open, willing smile",
+  "face": "a Slavic face, fair skin lightly flushed, an open adult oval with wide cheekbones, a straight nose with a rounded tip and a generous mouth; bright hazel eyes under thick soft brows; light ash-brown hair in a short feathery crop swept off the brow",
   "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm round shoulders, strong forearms and thighs, a trim waist, fair skin with a rosy flush on the bare arms",
+  "bodyText": "toned, sporty muscle, broad shoulders, a strong back and forearms, a firm bare midriff, sturdy thighs, fair skin lightly flushed",
   "mark": "",
   "heightCm": 174,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless pinafore-tunic cut from a thick moss-green wool blanket, falling straight to the knee, with a deep square neckline, broad shoulder straps and a frayed hem; a bark-brown rope belt wound twice round the waist, worn-cream cloth wraps from ankle to knee and flat bark-brown bast shoes; arms and collarbones bare",
+  "clothes": "a faded verdigris linen peasant blouse, cropped at the ribs, with a deep slit neckline laced across the bust with chalk-white cord and full sleeves frayed at the elbow; a wide chalk-white cloth binder wound round the waist; roomy bell-bronze trousers gathered at the knee with one patched knee, bare calves and feet",
   "palette": [
    [
-    "moss green",
-    "#6F7A4B"
+    "faded verdigris",
+    "#6F9488"
    ],
    [
-    "bark brown",
-    "#5B4636"
+    "bell bronze",
+    "#8C6B3F"
    ],
    [
-    "worn cream",
-    "#D9CCAE"
+    "chalk white",
+    "#DDD8CA"
    ]
   ],
-  "kit": "a heavy oak splitting maul with a huge iron-bound wooden head and a long, smooth-worn haft",
-  "variant": "oak splitting maul",
+  "kit": "a huge iron bell clapper with a long rope-wrapped shaft and a heavy pear-shaped striking end",
+  "variant": "iron bell clapper",
+  "work": "Gladiator: swings the great bell clapper in wide, ringing blows that thrill the stands",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "northern",
   "disposition": "Earnest worker",
-  "before": "A woodcutter who split oak in the royal forest",
+  "before": "A bell ringer in a tall city tower",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "A broad cuff of rough brown hide, tied shut with cord, sits snugly round each of her strong wrists, with no chain between them.",
-  "jobPiece": "oak splitting maul",
-  "keepsake": "",
-  "work": "Gladiator: smashes thick oak barriers apart to open the day's fights"
+  "restraint": "A wide cuff of rough undyed hide tied with cord is fastened round each wrist, with no chain between them.",
+  "jobPiece": "iron bell clapper",
+  "keepsake": ""
  }
 ]

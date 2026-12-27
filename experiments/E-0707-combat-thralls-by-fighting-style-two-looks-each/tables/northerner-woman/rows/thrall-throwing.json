@@ -4,47 +4,47 @@
   "group": "thrall-throwing",
   "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-throwing-1",
-  "name": "Slavic fireworks-maker thrall",
+  "name": "Slavic stable-groom thrall",
   "archetypeFamily": "dojikko / anxious klutz",
-  "twist": "A jumpy, warm-hearted Slavic fireworks maker who trembles at the gate and still aims bravely.",
-  "personality": "nervous, warm-hearted, clumsy, brave",
-  "expression": "wide worried eyes, blushing cheeks, a small shaky smile",
-  "face": "a Slavic face, a grown woman's, with pale skin and a quick pink blush, high wide cheekbones, a slim, slightly upturned nose and a soft, expressive mouth; mousy brown hair, uneven and shoulder-length with curling ends; wide brown-green eyes under raised brows",
+  "twist": "A timid Slavic stable groom who fumbles when the crowd roars and still throws bravely for her friends.",
+  "personality": "timid, clumsy, kind, loyal, brave for others",
+  "expression": "a worried look with raised brows, blushing cheeks, lips slightly parted",
+  "face": "a Slavic face, a grown woman's, with milky fair skin blushing over high wide cheekbones, a slim soft-tipped nose, a tapered jaw and full pale-pink lips; flaxen hair in a fluffy chin-length bob with one crooked side braid; wide grey-blue eyes",
   "body": "curvy",
-  "bodyText": "an hourglass figure under loose, padded cloth, a full bust, a clear waist and round hips, slim skilful hands, pale skin that blushes easily",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm arms from stable work, milky fair skin on the neck and hands",
   "mark": "",
-  "heightCm": 165,
+  "heightCm": 167,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a bulky, hip-length sackcloth jacket in slate violet, padded in uneven rolls and tied shut down one side with faded-coral cloth bows, with a tall soft collar and wide sleeves singed at the cuffs; very wide ash-white sackcloth trousers dotted with small burn holes, gathered at the ankles with coral cord, flat worn cloth shoes",
+  "clothes": "a high-waisted ankle-length pinafore cut from an old saddle blanket, hay yellow with broad saddle-brown stripes, one square brown patch on the skirt and a frayed hem, over a faded rose-grey linen blouse with a high buttoned neck and full sleeves tied at the wrists, scuffed flat saddle-brown boots",
   "palette": [
    [
-    "slate violet",
-    "#67627D"
+    "hay yellow",
+    "#c0a866"
    ],
    [
-    "faded coral",
-    "#C5806D"
+    "dusty rose grey",
+    "#a98d8c"
    ],
    [
-    "ash white",
-    "#D5D2C9"
+    "saddle brown",
+    "#6a4a36"
    ]
   ],
-  "kit": "a small rope-handled basket of round clay fire pots with short cord fuses",
-  "variant": "clay fire pots",
-  "work": "Marksman: lobs fire pots that burst into coloured sparks above distant marker posts",
+  "kit": "a set of heavy iron throwing horseshoes, the spare ones strung on a rope loop at her waist",
+  "variant": "throwing horseshoes",
   "heritage": "slavic",
   "skin": "fair",
   "dress": "northern",
   "disposition": "Fearful",
-  "before": "A fireworks maker in a crowded city workshop",
+  "before": "A groom at a busy roadside coaching stable",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "light",
-  "restraint": "A loose cuff of rough dark iron hangs on each wrist, a little too wide for her, with no chain between them.",
-  "jobPiece": "her basket of clay fire pots",
-  "keepsake": ""
+  "restraint": "A broad flat collar of rough brown hide sits over the high neck of her blouse, tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "her heavy iron throwing horseshoes",
+  "keepsake": "",
+  "work": "Marksman: rings a distant iron stake with horseshoes, gasping whenever one lands"
  },
  {
   "kind": "thrall",

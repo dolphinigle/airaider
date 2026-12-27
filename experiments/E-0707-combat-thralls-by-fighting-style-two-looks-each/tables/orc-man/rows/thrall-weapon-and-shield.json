@@ -4,45 +4,45 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Orc turtle-coast fisherman thrall",
+  "name": "Orc town-crier thrall",
   "archetypeFamily": "reluctant hero",
-  "twist": "This timid orc turtle-coast fisherman hates fighting, yet his big shield always covers a frightened captive.",
-  "personality": "timid, kind, protective, modest",
-  "expression": "a nervous look with raised brows and pressed lips",
-  "face": "soft sea-foam-green skin, a broad, gentle adult face with a wide nose, full cheeks and a heavy jaw, small blunt tusks, curly dark-brown hair to the ears, a short curly dark-brown beard, big worried brown eyes, pointed ears",
+  "twist": "A nervous orc town crier who dreads every bout but steps in front of anyone in danger.",
+  "personality": "nervous, kind, honest, brave when needed",
+  "expression": "a worried look with raised brows and a tight, uncertain smile",
+  "face": "soft sea-foam-green skin, a broad, handsome adult face with full cheeks, a rounded nose and a solid jaw, short blunt tusks under a thick rounded reddish-brown moustache, wavy reddish-brown hair combed to one side, pointed ears, big worried brown eyes",
   "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, thick forearms, sturdy legs, soft sea-foam-green skin",
+  "bodyText": "big musclegut build, heavy chest and shoulders, a big round firm belly, thick arms and strong thighs, soft sea-foam-green skin",
   "mark": "",
-  "heightCm": 188,
+  "heightCm": 189,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a kelp-green sackcloth one-piece fitted over his broad chest and round belly, with short sleeves, shell-brown wooden buttons from belly to neck and a wet-sand patch on one shoulder, close knee-length breeches cut in one with the top, frayed at the hems, no belt, bare calves and bare feet",
+  "clothes": "tight waist-length shirt split down the middle, one half dull teal and one half oat, stretched over his chest and round belly, with frayed elbow-length sleeves and a copper-brown patch at one shoulder, snug oat breeches darned at one knee, a flat copper-brown cloth belt with nothing hanging from it, worn copper-brown ankle shoes",
   "palette": [
    [
-    "kelp green",
-    "#5E6F45"
+    "dull teal",
+    "#4f7c7a"
    ],
    [
-    "wet sand",
-    "#C2AD84"
+    "oat",
+    "#cdbb94"
    ],
    [
-    "shell brown",
-    "#7A5638"
+    "copper brown",
+    "#8a5636"
    ]
   ],
-  "kit": "a great domed tortoiseshell shield with a rope grip, and a short iron fishing gaff",
-  "variant": "tortoiseshell shield and gaff",
+  "kit": "a copper-faced half-moon shield and a short-handled war hammer with a plain iron head",
+  "variant": "half-moon shield and hammer",
   "disposition": "Fearful",
-  "before": "A fisherman from a quiet turtle-nesting coast",
+  "before": "A town crier who read the news in market squares",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "He wears only a thin plain cord tied round his left wrist.",
-  "jobPiece": "tortoiseshell shield and fishing gaff",
-  "keepsake": "a small white cowrie shell on a thread",
-  "work": "Gladiator: shelters his weaker partner behind the great shell in paired bouts",
-  "lowerGarment": "close knee-length breeches cut in one with the top, frayed at the hems"
+  "restraint": "He wears one thin cord tied round his left wrist.",
+  "jobPiece": "copper half-moon shield and short war hammer",
+  "keepsake": "",
+  "work": "Gladiator: shields a fallen partner from heavy blows until the round is over",
+  "lowerGarment": "snug oat breeches darned at one knee"
  }
 ]

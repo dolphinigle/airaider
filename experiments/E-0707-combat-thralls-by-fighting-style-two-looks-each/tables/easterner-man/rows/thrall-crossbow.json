@@ -52,47 +52,47 @@
   "group": "thrall-crossbow",
   "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-crossbow-2",
-  "name": "Japanese clock-maker thrall",
+  "name": "Japanese coastal-mapmaker thrall",
   "archetypeFamily": "genius scientist",
-  "twist": "A brilliant Japanese clock maker, happiest among gears, who improves his crossbow long after the others sleep.",
-  "personality": "brilliant, curious, hardworking, absent-minded",
-  "expression": "a bright, absorbed look with a small eager smile",
-  "face": "a Japanese face with fair skin, a slim adult jaw, a fine straight nose and a light smudge of oil on one cheek; messy pale blue hair tied up in a loose knot with strands falling round the face; round brass-rimmed spectacles over keen blue eyes",
+  "twist": "A brilliant Japanese coastal mapmaker who judges wind and distance perfectly and works gladly at any task.",
+  "personality": "brilliant, curious, precise, willing",
+  "expression": "a bright, focused look with a small eager smile",
+  "face": "a Japanese face with light tan skin, a clean adult jaw, a slim straight nose and high smooth cheekbones; short windblown pale blue hair with a long fringe swept to one side; straight dark-blue brows; keen dark blue eyes behind round brass-rimmed spectacles",
   "body": "lean",
-  "bodyText": "a lean, wiry build with a flat toned chest, neat shoulders and a narrow waist, fair skin on the slim, nimble hands",
+  "bodyText": "a lean, wiry build with a flat light tan chest, lightly cut abs, narrow hips and sinewy light tan forearms",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 177,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a boxy hip-length work jacket of oil-stained grey-blue canvas, closed to a high neck with dull-brass hooks, four large square pockets sagging on the front, one torn loose at the corner, its straight sleeves frayed at the wrists; very wide worn-brown trousers, patched in grey-blue and ragged at the ankles, flat straw sandals",
+  "clothes": "a round rain cape of oiled tan cloth, closed to the throat with a row of flat driftwood buttons and falling loose to the knees, its hem ragged and one shoulder mended with a large chart-blue patch, over narrow driftwood-grey trousers with chart-blue patches at both knees, and plain straw sandals",
   "palette": [
    [
-    "oil grey-blue",
-    "#66788a"
+    "oiled tan",
+    "#b59a68"
    ],
    [
-    "worn brown",
-    "#7a5c42"
+    "chart blue",
+    "#5d7f9e"
    ],
    [
-    "dull brass",
-    "#b0904e"
+    "driftwood grey",
+    "#8a8379"
    ]
   ],
-  "kit": "a repeating crossbow with a tall wooden bolt box, a side crank and open brass gears along the stock",
-  "variant": "gear-driven repeating crossbow",
+  "kit": "a slim long-range crossbow with a pale wooden stock and a curved brass sighting arc",
+  "variant": "long-range sighted crossbow",
   "heritage": "japanese",
-  "skin": "fair",
+  "skin": "light tan",
   "dress": "eastern",
   "disposition": "Earnest worker",
-  "before": "A maker of clocks for wealthy houses",
+  "before": "A mapmaker who charted the island coasts",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a gear-driven repeating crossbow",
-  "keepsake": "a small brass gear on a cord round his neck, hanging over the front of his jacket",
-  "work": "Marksman: cranks a full box of bolts into one target without a pause"
+  "jobPiece": "a slim crossbow with a brass sighting arc",
+  "keepsake": "a small dented brass compass on a cord round his neck",
+  "work": "Marksman: measures the wind with a ribbon, then hits the farthest target"
  }
 ]

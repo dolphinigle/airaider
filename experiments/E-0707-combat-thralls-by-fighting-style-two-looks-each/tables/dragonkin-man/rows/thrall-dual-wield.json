@@ -4,45 +4,45 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-1",
-  "name": "Dragonkin master-carver thrall",
+  "name": "Dragonkin war-drummer thrall",
   "archetypeFamily": "strict perfectionist",
-  "twist": "Only the perfect cut matters to this exacting dragonkin master carver, who practises long after the lamps go out.",
-  "personality": "exacting, intense, disciplined, tireless",
-  "expression": "a narrow, fixed, measuring stare",
-  "face": "a sleek, handsome adult dragon face with polished sapphire-blue scales and a silver lower jaw and throat, a long, straight, slim snout, slim faceted silver-grey horns laid straight back, smooth sides to his head, no ears, no head hair, narrow ice-grey eyes",
+  "twist": "An exacting dragonkin war drummer who practises every beat and blow until no mistake remains.",
+  "personality": "exacting, intense, tireless, proud",
+  "expression": "a fixed, burning stare with a tightly set jaw",
+  "face": "a sharp, striking adult dragon face with polished sapphire-blue scales, a silver throat, a medium, wedge-shaped snout with crisp edges, a hard clean jaw, intense ice-grey eyes; slim sabre-curved horns laid close back; smooth sides to his head, no ears, no head hair",
   "body": "hunk",
-  "bodyText": "a trim hunk build, firm chest, narrow waist and defined arms, silver-scaled chest and belly, polished sapphire back and limbs, a smooth sapphire tail with a silver blade-shaped tip",
+  "bodyText": "a compact, hard hunk build, strong rounded shoulders, powerful forearms, a tight waist, polished sapphire-blue scales, silver chest and belly, a blue tail with a silver spade tip",
   "mark": "",
-  "heightCm": 185,
+  "heightCm": 178,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced hide",
-  "clothes": "a scuffed aged-cream hide carver's jacket fitted like a second skin, laced with oxblood cord from the waist to the throat, long close sleeves with rubbed oxblood cuffs, faint old sauce stains at the hem, a narrow oxblood belt, close charcoal hose darned at one knee, flat charcoal cloth shoes",
+  "clothingSubtype": "skintight velvet doublet, military drummer",
+  "clothes": "a skintight faded-raspberry velvet doublet, its front one smooth unbroken panel from the low standing collar to the hips, hooked down the back, the velvet rubbed threadbare over the chest, clinging sleeves with tarnished brass braid at the cuffs, tight old-ivory breeches, scuffed raspberry ankle boots",
   "palette": [
    [
-    "aged cream",
-    "#d9c9a5"
+    "faded raspberry",
+    "#a04a62"
    ],
    [
-    "oxblood",
-    "#6b2f2e"
+    "old ivory",
+    "#ddd0b4"
    ],
    [
-    "charcoal",
-    "#3f3e42"
+    "tarnished brass",
+    "#a8894a"
    ]
   ],
-  "kit": "a matched pair of short, broad butterfly swords with curved hand guards and oxblood cord grips",
-  "variant": "paired butterfly swords",
+  "kit": "a matched pair of short steel maces with smooth round heads and ivory-wrapped grips",
+  "variant": "paired round-headed maces",
   "disposition": "Obsessive",
-  "before": "A master carver at an emperor's banquets",
+  "before": "A war drummer who set the pace for an imperial army",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin rawhide collar is tied round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a pair of broad butterfly swords",
+  "restraint": "A thin rawhide collar is tied close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "paired steel maces",
   "keepsake": "",
-  "work": "Gladiator: disarms one challenger after another in clean, exact display bouts"
+  "work": "Gladiator: beats an even, unbroken rhythm of mace blows on a rival's shield"
  },
  {
   "kind": "thrall",

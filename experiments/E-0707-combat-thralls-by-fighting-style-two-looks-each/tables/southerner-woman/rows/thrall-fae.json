@@ -4,47 +4,47 @@
   "group": "thrall-fae",
   "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-fae-1",
-  "name": "Indian palm-wine seller thrall",
+  "name": "Indian village matchmaker thrall",
   "archetypeFamily": "lusty",
-  "twist": "Flushed and frank, an Indian palm-wine seller who flirts with handsome rivals while her tipsy fairies giggle.",
-  "personality": "bold, frank, merry, warm",
-  "expression": "flushed cheeks, a slow open smile and a bold, warm look",
-  "face": "an Indian face, warm brown skin flushed pink across the cheeks, large heavy-lidded dark honey eyes, thick soft brows, a rounded nose with a small brass stud, full parted lips, tousled black-brown curls falling to her shoulders",
+  "twist": "A flushed, warm-hearted Indian matchmaker who openly admires handsome fighters and charms them with her fairies.",
+  "personality": "warm-hearted, flirtatious, frank, merry",
+  "expression": "flushed cheeks, a parted smile and a warm, openly admiring look",
+  "face": "an Indian face, warm brown skin with a deep flush over full cheeks, large heavy-lidded dark honey eyes under thick arched brows, a softly rounded nose, full lips, one dimple, deep wine-brown thick waves cut to the jaw",
   "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, smooth brown arms and calves, a warm flush on her chest",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a soft brown midriff, smooth rounded brown shoulders and arms",
   "mark": "",
-  "heightCm": 163,
+  "heightCm": 166,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a loose sleeveless dress of wine-splashed washed-rose cotton, closed down the front with wooden buttons, undone low at the neck to show deep cleavage and open again from mid-thigh to the calf-length hem, belted with rough rope, one big faded-ochre patch at the hip, ragged armholes, bare feet",
+  "clothes": "a ragged sari pieced from faded ruby and dull parrot-green cotton patches, drawn between the legs and draped trouser-style to the calves, its frayed loose end slipped down to one elbow, below a low-cut, firmly lined soft-cream bodice with short sleeves and a mended neckline, cleavage and midriff showing",
   "palette": [
    [
-    "washed rose",
-    "#c47b7d"
+    "faded ruby",
+    "#a34a55"
    ],
    [
-    "faded ochre",
-    "#c29a55"
+    "dull parrot green",
+    "#7d9a58"
    ],
    [
-    "wine stain",
-    "#7b3f4e"
+    "soft cream",
+    "#e0d3b8"
    ]
   ],
-  "kit": "a round palm-wine gourd with a cord handle, circled by small glowing blossom fairies",
-  "variant": "wine gourd and blossom fairies",
+  "kit": "a long-necked silver rosewater sprinkler, circled by hand-sized grown fairy women with bright green parakeet wings",
+  "variant": "rosewater sprinkler and parakeet fairies",
   "heritage": "indian",
   "skin": "brown",
   "dress": "southern",
   "disposition": "Charmer",
-  "before": "A palm-wine seller at a roadside grove",
+  "before": "A matchmaker who arranged weddings across many villages",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "a hinged dark iron collar closed round her neck, its front smooth and plain all the way round",
-  "jobPiece": "a round palm-wine gourd",
+  "restraint": "a hinged collar of rough dark iron closed round her neck, its front smooth and plain all the way round, with no chain",
+  "jobPiece": "a silver rosewater sprinkler",
   "keepsake": "",
-  "work": "Priest: pours palm wine for the shrine's fairies and wins their favour for visitors"
+  "work": "Priest: sprinkles rosewater over couples who come to have their match blessed"
  },
  {
   "kind": "thrall",

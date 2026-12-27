@@ -4,45 +4,46 @@
   "group": "thrall-lightning",
   "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-lightning-1",
-  "name": "Wolfkin storm-scholar thrall",
+  "name": "Wolfkin spark-physician thrall",
   "archetypeFamily": "genius scientist",
-  "twist": "A brilliant wolfkin storm scholar who thinks of nothing but lightning and forgets where he is.",
-  "personality": "brilliant, obsessive, absent-minded, excitable",
-  "expression": "a wide fascinated stare, a small distracted smile",
-  "face": "a striking, handsome adult wolf's face with silver fur, a slim white muzzle, bright copper eyes with tired dark shadows beneath them, thin raised grey brows, tall silver ears; wild lilac hair growing out of his crown fur, standing on end with static",
+  "twist": "An intense wolfkin physician who fights with crackling sparks and studies each one with eager eyes.",
+  "personality": "brilliant, intense, curious, single-minded",
+  "expression": "wide fixed eyes, one brow raised, an eager half-smile",
+  "face": "a refined, handsome adult wolf's face with tawny fur, a cream muzzle and throat, a black nose, wide bright teal eyes under fine dark brows, upright tawny ears with dark rims; neat, short white hair growing out of his crown fur, parted at the side and combed smooth",
   "body": "hunk",
-  "bodyText": "fit hunk furry build, silver fur with a white furry chest, broad shoulders, firm chest, long strong arms, fur raised by static on his forearms and tail",
-  "heightCm": 180,
+  "bodyText": "trim hunk furry build, tawny fur with a cream furry chest, square shoulders, firm chest, narrow waist, strong forearms, a full tawny wolf's tail",
+  "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long scholar's coat",
-  "clothes": "a loose faded-verdigris wool scholar's coat to the shins, buttoned at the waist with dull copper buttons, with wide lapels, two big sagging hip pockets and a jagged burnt hem, over a rumpled parchment linen shirt with a crooked open collar and one scorched cuff, loose parchment trousers, low worn copper-brown shoes",
+  "clothingSubtype": "physician's wrap coat",
+  "clothes": "a faded-plum wool physician's wrap coat to the knee, crossed high over the chest, with a broad aged-cream collar lying flat to the shoulders, wide turned-back cuffs speckled with tiny scorch holes, one elbow patched, a broad plum cloth belt with a tarnished brass buckle, loose aged-cream linen trousers, scuffed brown hide shoes",
   "palette": [
    [
-    "faded verdigris",
-    "#5C8C80"
+    "faded plum",
+    "#75506E"
    ],
    [
-    "parchment",
-    "#D8C9A0"
+    "aged cream",
+    "#DCD0B6"
    ],
    [
-    "copper",
-    "#A8643C"
+    "tarnished brass",
+    "#A88A48"
    ]
   ],
-  "kit": "a thick glass storm jar with a copper cap and rod, a small bolt of violet-white lightning crackling inside",
-  "variant": "copper-capped storm jar",
+  "kit": "a hand-cranked glass spark wheel in a small tarnished brass frame, blue-white sparks crackling round its rim",
+  "variant": "glass spark wheel",
   "disposition": "Obsessive",
-  "before": "A university scholar who studied storms",
+  "before": "A court physician who treated his patients with sparks",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A rough dark iron cuff closes round each ankle just above the shoes, the two joined by a short iron chain, and one plain iron cuff sits on his right wrist without any chain.",
-  "jobPiece": "copper-capped storm jar",
+  "restraint": "A rough dark iron manacle closes round each wrist, the two joined by a short iron chain, and a thin hammered-iron ring sits round his neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "hand-cranked glass spark wheel",
   "keepsake": "",
-  "work": "Mage: catches lightning from the tower's roof and stores it in glass jars",
-  "mark": ""
+  "lowerGarment": "",
+  "mark": "",
+  "work": "Mage: charges the tower's glass jars with sparks and compares how brightly each glows"
  },
  {
   "kind": "thrall",

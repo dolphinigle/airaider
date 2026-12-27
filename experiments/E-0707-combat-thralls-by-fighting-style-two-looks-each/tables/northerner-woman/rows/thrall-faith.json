@@ -4,47 +4,47 @@
   "group": "thrall-faith",
   "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-faith-1",
-  "name": "Slavic hostel-keeper thrall",
+  "name": "Slavic shrine-painter thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A big, soft-spoken Slavic hostel keeper who does as she is asked and shelters frightened fighters.",
-  "personality": "gentle, obedient, patient, protective",
-  "expression": "a mild, warm look with a small, closed-mouth smile",
-  "face": "a Slavic face, a grown woman's, broad and lovely, with healthy fair skin, wide cheekbones, a straight sturdy nose, a softly squared jaw and full, gentle lips; walnut-brown hair in one very thick waist-long plait; calm brown eyes under soft dark brows",
+  "twist": "A big, mild Slavic shrine painter who does as she is asked and prays before every bout.",
+  "personality": "mild, obedient, devout, patient",
+  "expression": "a soft, attentive look with a small shy smile",
+  "face": "a Slavic face, a mature woman's, with warm fair skin, broad cheekbones, a softly rounded nose, a strong wide jaw and full gentle lips; dark honey-blond hair in two thick braids coiled low behind the ears; soft brown eyes under thick straight brows",
   "body": "voluptuous",
-  "bodyText": "tall and large-framed, with broad soft shoulders, a very full bust, wide hips and strong thighs, healthy fair skin on the hands and calves",
+  "bodyText": "a tall, big-framed figure with broad shoulders, a very full bust, wide hips and soft strong arms, warm fair skin",
   "mark": "",
   "heightCm": 180,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a thick, faded forest-green blanket poncho falling to the knee, its sides sewn shut with coarse flour-white yarn and its wide neck folded over, one large clay-brown patch on the front, over a clay-brown pleated homespun skirt with a ragged mid-calf hem; her hands, lower calves and feet are bare",
+  "clothes": "a straight, T-shaped gown of coarse lime-white linen falling loose to the ankles, with a wide round neckline and broad sleeves to the wrist; wide bands of faded madder and dull leaf-green painted leaves cross the shoulders and hem, the paint cracked, one elbow patched; only her face, neck, hands and bare feet show",
   "palette": [
    [
-    "faded forest green",
-    "#55705A"
+    "lime white",
+    "#DCD6C5"
    ],
    [
-    "clay brown",
-    "#94694E"
+    "faded madder",
+    "#A45B4D"
    ],
    [
-    "flour white",
-    "#E3DCCB"
+    "dull leaf green",
+    "#6E8364"
    ]
   ],
-  "kit": "a smooth, round blessed hearthstone, trailing thin herb smoke, held in a knotted rope sling",
-  "variant": "blessed hearthstone sling",
+  "kit": "a heavy chest-high prayer post of carved oak, painted with leaves in faded red and green",
+  "variant": "carved prayer post",
   "heritage": "slavic",
-  "skin": "healthy fair",
+  "skin": "fair, warm",
   "dress": "northern",
   "disposition": "Docile",
-  "before": "A pilgrim-hostel keeper on a mountain road",
+  "before": "A painter who restored wooden shrines in the forest",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A thin braided rawhide cord tied around her left ankle.",
-  "jobPiece": "a hearthstone in a rope sling",
+  "restraint": "A thin rawhide cord tied loosely round her neck.",
+  "jobPiece": "a carved and painted oak prayer post",
   "keepsake": "",
-  "work": "Priest: welcomes weary pilgrims and lays warm blessed stones in their cold hands"
+  "work": "Priest: blesses kneeling visitors with a soft brush dipped in scented oil"
  },
  {
   "kind": "thrall",

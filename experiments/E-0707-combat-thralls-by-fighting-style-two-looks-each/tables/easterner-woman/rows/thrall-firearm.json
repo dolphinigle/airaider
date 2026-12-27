@@ -4,46 +4,46 @@
   "group": "thrall-firearm",
   "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-firearm-2",
-  "name": "Chinese fortress-gunner thrall",
+  "name": "Chinese powder-wagon driver thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "Big, soft-voiced and obedient, a Chinese fortress gunner carries the heavy loads for smaller captives.",
-  "personality": "gentle, obedient, patient, strong",
-  "expression": "a small, kind smile with soft, attentive eyes",
-  "face": "a Chinese adult woman's face with light tan skin, a broad handsome shape, full smooth cheeks, a wide soft nose and generous lips; dark brown hair in two thick looped braids; kind dark-brown double-lidded eyes under thick, gently sloping brows",
+  "twist": "A big, patient Chinese wagon driver who follows orders quietly and walks beside anyone who is afraid.",
+  "personality": "patient, gentle, obedient, steady",
+  "expression": "a soft, closed-mouth smile with calm, kind eyes",
+  "face": "a Chinese adult woman's face with tanned skin, a broad, softly squared jaw, full cheeks, a low straight nose and a gentle mouth; chestnut hair in a big loose bun low at the neck with soft wisps; kind grey-green eyes under long, level brows",
   "body": "thick",
-  "bodyText": "big, heavy-set and soft, with broad shoulders, a full bust, a round belly, wide hips and thick strong arms, light tan skin",
+  "bodyText": "tall, heavy-set and soft, with a full bust, a round belly, broad hips and thighs, and tanned skin on her strong, thick forearms",
   "mark": "",
   "heightCm": 172,
   "clothingFamily": "military",
-  "clothingSubtype": "buttoned artillery gunner's jacket with wide trousers",
-  "clothes": "a faded brick-brown gunner's jacket with a short standing collar and washed-navy cuffs, buttoned snugly over the round belly with a single row of dull bronze buttons, square navy patches on both elbows and powder scorches on one cuff; a broad navy cloth belt, wide loose washed-navy trousers gathered at the ankle and scuffed black cloth boots",
+  "clothingSubtype": "loose infantry surcoat",
+  "clothes": "a loose, knee-length sleeveless army surcoat of faded teal cotton with a broad rust border, closed down the front with cloth ties and belted with a wide rust sash, over a patched oatmeal shirt with rolled sleeves; loose oatmeal trousers with frayed hems and scuffed flat boots; only her forearms bare",
   "palette": [
    [
-    "faded brick brown",
-    "#95614a"
+    "faded teal",
+    "#4d7f80"
    ],
    [
-    "washed navy",
-    "#3d4a66"
+    "rust",
+    "#9c5232"
    ],
    [
-    "bronze",
-    "#9a7a45"
+    "oatmeal",
+    "#d8cbb0"
    ]
   ],
-  "kit": "a heavy bronze hand cannon with a thick bamboo-bound barrel, a wooden stock and a coiled slow match",
-  "variant": "bamboo-bound hand cannon",
-  "work": "Marksman: blasts stacked clay barrels apart with one booming shot from her hand cannon",
+  "kit": "a shoulder-high pole gun with three short iron barrels bound together on a thick wooden shaft, with a coiled slow match",
+  "variant": "three-barrelled pole gun",
   "heritage": "chinese",
-  "skin": "light tan",
+  "skin": "tanned",
   "dress": "eastern",
   "disposition": "Docile",
-  "before": "A fortress gunner who served the gate cannon",
+  "before": "A wagon driver who hauled powder for the army",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A broad, flat collar of rough brown hide tied at the back with cord, its front smooth and plain all the way round.",
-  "jobPiece": "a heavy bamboo-bound hand cannon",
-  "keepsake": ""
+  "restraint": "One broad, flat collar of rough brown hide, its front smooth and plain all the way round.",
+  "jobPiece": "a three-barrelled pole gun",
+  "keepsake": "",
+  "work": "Marksman: fires three slow, steady shots at far targets, then helps nervous shooters reload"
  }
 ]

@@ -4,47 +4,47 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-1",
-  "name": "Korean fencing-teacher thrall",
+  "name": "Korean royal-courier thrall",
   "archetypeFamily": "tsundere",
-  "twist": "A proud Korean fencing teacher who scolds the weaker captives, then quietly shows them how to survive.",
-  "personality": "proud, sharp-tongued, defiant, secretly caring",
-  "expression": "an angry glare, chin raised, a faint blush on the cheeks",
-  "face": "a Korean face, an adult woman with fair skin, a slim angular shape, high cheekbones, a fine straight nose and a firm, thin-lipped mouth; sharp blue-green single-lidded eyes under slanted copper brows; copper-red hair in two long low tails",
+  "twist": "A sharp-tongued Korean royal courier who defies every guard and blushes whenever a fellow captive thanks her.",
+  "personality": "sharp-tongued, defiant, proud, secretly kind",
+  "expression": "an angry sideways glare, lips pressed tight, a faint blush",
+  "face": "a Korean face, an adult woman with fair skin, a slim oval shape, high cheekbones, a small straight nose and a pointed chin; sharp upturned amber eyes under thin angled brows; dark teal hair in one thick high braid, short loose strands at the temples",
   "body": "slender",
-  "bodyText": "tall and willowy, fair skin, long legs, a narrow waist, a modest bust, straight shoulders and light, wiry muscle in the arms",
+  "bodyText": "tall and willowy, fair skin, long legs, a narrow waist, a modest bust and the light, firm muscle of a rider",
   "mark": "",
   "heightCm": 169,
   "clothingFamily": "skintight",
-  "clothingSubtype": "laced one-piece quilted fencing suit, eastern dress",
-  "clothes": "a worn one-piece fencing suit of faded crimson-pink quilted cotton, skin-close from its high chalk-white collar to the ankles, laced on a diagonal from right shoulder to left hip with chalk-white cord, long tight sleeves with frayed cuffs, dark slate patches on both knees, a narrow dark slate sash and flat slate cloth shoes",
+  "clothingSubtype": "laced hide riding jacket with close breeches, eastern dress",
+  "clothes": "a skin-close riding jacket of faded cobalt hide with a short stand collar, buckled shut down the left side with burnt-orange straps, its long sleeves spiral-laced from shoulder to wrist with burnt-orange cord, one elbow scraped pale; close dove-grey wool breeches patched at the knee, and scuffed tall dove-grey riding boots",
   "palette": [
    [
-    "faded crimson pink",
-    "#b84a62"
+    "faded cobalt",
+    "#4f69ad"
    ],
    [
-    "chalk white",
-    "#e8e2d8"
+    "dove grey",
+    "#b9b8bb"
    ],
    [
-    "dark slate",
-    "#3e4450"
+    "burnt orange",
+    "#b5602f"
    ]
   ],
-  "kit": "a long, straight two-handed sword with a plain steel ring pommel and a slate-wrapped grip",
-  "variant": "ring-pommelled long sword",
-  "work": "Gladiator: disarms stronger rivals with precise turns of the blade, then scolds their footwork",
+  "kit": "a long slender glaive with a slim curved blade at each end and a worn grey cord grip",
+  "variant": "double-bladed glaive",
   "heritage": "korean",
   "skin": "fair",
   "dress": "eastern",
   "disposition": "Defiant",
-  "before": "A fencing teacher at a mountain sword hall",
+  "before": "A royal courier who carried letters through enemy country",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A riveted iron collar sits round her neck, a chain running from its front ring to the thick iron cuff on each wrist, and a heavy iron shackle is locked round each ankle.",
-  "jobPiece": "a long ring-pommelled sword",
-  "keepsake": ""
+  "restraint": "A thick, rough iron bracer covers each forearm, the two joined by a heavy dark chain, with a riveted iron collar round her neck, its front smooth and plain all the way round, and a separate iron cuff on each ankle.",
+  "jobPiece": "a long glaive with a slim blade at each end",
+  "keepsake": "",
+  "work": "Gladiator: spins her twin-bladed glaive in wide circles and drives two opponents back at once"
  },
  {
   "kind": "thrall",

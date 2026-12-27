@@ -4,46 +4,46 @@
   "group": "thrall-magic-unorthodox",
   "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-magic-unorthodox-2",
-  "name": "Nordic map-maker thrall",
+  "name": "Nordic board-game-scholar thrall",
   "archetypeFamily": "otaku / NEET",
-  "twist": "A bookish Nordic map maker who dreads the crowd and forgets it once her ink moves.",
-  "personality": "shy, bookish, careful, absorbed",
-  "expression": "a shy, blushing half-smile, eyes glancing aside",
-  "face": "a Nordic face, a grown woman's, with pale indoor skin, blushing broad cheekbones, a short straight nose and a soft wide mouth; large blue-grey eyes behind round brass spectacles; dull ash-blond hair in a long, messy side braid held by a pen",
+  "twist": "A shy Nordic board-game scholar who avoids every gaze until her enchanted pieces take the field.",
+  "personality": "shy, clever, absorbed, patient",
+  "expression": "a sidelong, bashful glance with a light blush, lips pressed together",
+  "face": "a Nordic face, adult and softly heart-shaped, with pale indoor skin, faint freckles, wide cheekbones, a small straight nose and a full lower lip; soft warm grey eyes; strawberry-brown hair in a thick, uneven bob falling over one eye",
   "body": "curvy",
-  "bodyText": "a full bust, a clear waist and round hips under loose cloth; pale indoor skin on her forearms, her fingertips stained ink blue",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; pale indoor skin with faint freckles on her hands",
   "mark": "",
-  "heightCm": 170,
+  "heightCm": 168,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a baggy, ankle-length robe sewn from parchment-coloured map canvas, splashed with old ink-blue stains, its wide sleeves rolled to the elbows, a high soft cowl in faded sienna folded round her neck, two large sienna patches at the knees, a frayed hem and ink-blue cloth foot wraps; only her forearms and hands show",
+  "clothes": "a layered, elbow-length shoulder cape of faded walnut wool with ragged edges, over an old-ivory linen blouse buttoned high to the throat, its long sleeves darned at the elbows; very wide, ankle-length dusty-teal sackcloth trousers tied at the waist with walnut cord; flat walnut cloth shoes",
   "palette": [
    [
-    "parchment",
-    "#D3C39C"
+    "faded walnut",
+    "#6C5241"
    ],
    [
-    "ink blue",
-    "#33476B"
+    "old ivory",
+    "#E0D5BB"
    ],
    [
-    "faded sienna",
-    "#A06A48"
+    "dusty teal",
+    "#5E8385"
    ]
   ],
-  "kit": "an unrolled parchment map whose living blue ink rises up as small waves and mountains",
-  "variant": "living ink map",
+  "kit": "giant enchanted game pieces of carved bone, a tower, a ship and a horse's head, floating close around her",
+  "variant": "giant bone game pieces",
+  "work": "Mage: moves enchanted pieces across a great board to test new battle spells",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern",
   "disposition": "Shy",
-  "before": "A map maker who charted the cold coast",
+  "before": "A board-game expert who wrote books of winning moves",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A plain rope belt knotted round her waist, with one small blank wooden tag hanging at the hip.",
-  "jobPiece": "living ink map",
-  "keepsake": "brass compass on a cord round her neck",
-  "work": "Mage: paints moving ink maps that show the tower's mages distant coasts"
+  "restraint": "A thin cord tied round her left wrist, with no chain.",
+  "jobPiece": "floating bone game pieces",
+  "keepsake": "a small carved bone game piece on a teal cord round her neck"
  }
 ]

@@ -4,95 +4,95 @@
   "group": "thrall-holy",
   "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-holy-1",
-  "name": "Indian farmer-rebel thrall",
+  "name": "Indian signal-tower captain thrall",
   "archetypeFamily": "born leader",
-  "twist": "A brave, level-headed Indian farmer who speaks for all the captives and will not lower his eyes.",
-  "personality": "brave, level-headed, defiant, fair, commanding",
-  "expression": "a steady, angry glare, chin up and jaw set",
-  "face": "an Indian face: deep warm brown skin, thick black hair swept up and back from the forehead, a full trimmed black beard, steady bright brown eyes under strong straight brows, a broad high-bridged nose, firm cheekbones",
+  "twist": "A resolute Indian signal-tower captain who steadies his fellow captives and stares down every arena master.",
+  "personality": "resolute, commanding, protective, proud, level-headed",
+  "expression": "a hard, unblinking glare, jaw set and chin high",
+  "face": "an Indian face: warm brown skin, straight black hair swept back to the shoulders, a strong thick black moustache above a bare square chin, bright amber-brown eyes, straight heavy brows, a high-bridged nose, firm full lips",
   "body": "hunk",
-  "bodyText": "strong hunk build, wide deep-brown shoulders, one side of his firm chest bare, corded farmer's arms, tight waist",
+  "bodyText": "tall, muscular hunk build, broad brown chest and square shoulders, firm abs, a trim waist, strong brown forearms and long legs",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 183,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a long turmeric-yellow cotton cloth wound tight across his chest and over the left shoulder, leaving the right shoulder and both arms bare, its loose edge frayed and its yellow washed pale in places, held by a wide earth-brown cloth belt; close-fitting earth-brown trousers torn at one shin; bare feet",
+  "clothes": "a tight signal-orange cotton tunic with a square neck edged in faded dawn-gold braid, moulded to his chest and stomach, elbow-length sleeves frayed at the ends, its torn hem knotted at one hip, narrow charcoal cotton trousers worn thin at the knees, bare feet",
   "palette": [
    [
-    "turmeric",
-    "#d2a02f"
+    "signal orange",
+    "#cf6f35"
    ],
    [
-    "earth brown",
-    "#6e4f37"
+    "charcoal",
+    "#3a3a3f"
    ],
    [
     "dawn gold",
     "#f0cf6e"
    ]
   ],
-  "kit": "a short, curved iron harvest sickle with a worn wooden grip, its blade blazing with dawn-gold sunlight",
-  "variant": "sunlit harvest sickle",
+  "kit": "a signal banner of golden light on a short, plain wooden staff no taller than his shoulder",
+  "variant": "light signal banner",
   "heritage": "indian",
   "skin": "brown",
   "dress": "southern",
   "disposition": "Defiant",
-  "before": "A farmer who led a revolt against tax lords",
+  "before": "A signal-tower captain who warned villages of raiders",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "heavy",
-  "restraint": "A riveted dark iron collar round his neck and an iron cuff on each wrist, each cuff held up close to the collar by its own short chain, the chains taut across his chest and his arms flexed.",
-  "jobPiece": "harvest sickle",
+  "restraint": "Thick rough dark iron bracers locked round both flexed forearms and joined by one heavy chain, and a riveted iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "short-staffed signal banner",
   "keepsake": "",
-  "work": "Priest: blesses farmers' seed grain with warm sunlight before the sowing"
+  "work": "Priest: raises a golden signal light that calls the company to the evening blessing"
  },
  {
   "kind": "thrall",
   "group": "thrall-holy",
   "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-holy-2",
-  "name": "Desert astronomer thrall",
+  "name": "Desert lens grinder thrall",
   "archetypeFamily": "genius scientist",
-  "twist": "A brilliant Desert astronomer who studies sunlight from morning to evening and happily explains it to anyone.",
-  "personality": "brilliant, curious, hard-working, talkative, friendly",
-  "expression": "bright, focused eyes and an eager half-smile",
-  "face": "a Desert face: tanned golden-brown skin, messy brown curls tied in a short tail with strands loose at the temples, a short brown beard, keen amber eyes under lively brows, a long high-bridged nose, lean cheeks",
+  "twist": "A brilliant Desert lens grinder who works with light all day and shares every discovery gladly.",
+  "personality": "brilliant, curious, hard-working, generous, talkative",
+  "expression": "a bright, eager smile, eyes wide with interest",
+  "face": "a Desert face: sun-tanned golden skin, short frizzy dark red hair standing out round his head, freckles across the nose and cheeks, wide hazel eyes, a slim high-bridged nose, lively arched brows, a narrow clean-shaven jaw",
   "body": "lean",
-  "bodyText": "lean, wiry build, tanned neck and forearms, narrow waist, light defined muscle, long clever hands",
+  "bodyText": "lean, wiry adult build, tanned freckled shoulders, a flat firm chest and stomach, sinewy tanned forearms, long deft fingers",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 176,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a roomy dusty-blue cotton scholar's gown hanging loose to the knees, closed at the neck with a cord tie, its wide sleeves pushed up to the elbows, dark ink blots down the front and darker patches on both elbows; loose sand-coloured trousers with frayed hems; flat rope sandals",
+  "clothes": "a boxy thigh-length jacket of old tent cloth in broad faded-blue and sun-bleached cream stripes, closed to the neck with wooden toggles, long straight sleeves frayed at the cuffs, very full camel cotton trousers patched at one knee and gathered at the ankles, flat woven-straw sandals",
   "palette": [
    [
-    "dusty blue",
-    "#6c86a6"
+    "tent-stripe blue",
+    "#55789c"
    ],
    [
-    "ink blot",
-    "#2c3046"
+    "camel",
+    "#b8925f"
    ],
    [
-    "brass gold",
-    "#c7a14c"
+    "sun-bleached cream",
+    "#e6dcc3"
    ]
   ],
-  "kit": "a palm-sized round brass astrolabe with pierced turning rings, casting soft golden rays of healing sunlight",
-  "variant": "sunlight astrolabe",
+  "kit": "a large round brass-rimmed glass lens with a short handle, focusing a warm beam of healing sunlight",
+  "variant": "healing sun lens",
   "heritage": "desert",
   "skin": "tanned",
   "dress": "southern",
   "disposition": "Earnest worker",
-  "before": "An astronomer in a desert observatory",
+  "before": "A lens grinder in a desert glassmakers' town",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "brass astrolabe",
-  "keepsake": "",
-  "work": "Priest: turns his astrolabe to guide healing sunlight onto the sick"
+  "jobPiece": "large brass-rimmed lens",
+  "keepsake": "a small cracked glass lens on a cord round his neck",
+  "work": "Priest: lights the altar lamps with sunlight gathered through his great lens"
  }
 ]

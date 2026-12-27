@@ -4,45 +4,45 @@
   "group": "thrall-ranged-unorthodox",
   "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-ranged-unorthodox-1",
-  "name": "Dragonkin mill-inventor thrall",
+  "name": "Dragonkin royal-botanist thrall",
   "archetypeFamily": "genius scientist",
-  "twist": "Captivity hardly troubles a brilliant dragonkin inventor, as long as he has gears, grease and work to do.",
-  "personality": "brilliant, curious, busy, good-natured",
-  "expression": "a wide-eyed, absorbed look with a small pleased smile",
-  "face": "a friendly adult dragon head with jade-green scales, a lemon throat and lower jaw, a short, broad, rounded snout, full strong cheeks, short tidy dark dragon horns angled back to brass-capped tips, smooth sides to his head, no ears, curious round amber eyes; no head hair",
+  "twist": "A brilliant dragonkin botanist who loves explaining plants and works hard at every task he is given.",
+  "personality": "brilliant, curious, talkative, hard-working",
+  "expression": "bright, interested eyes and an open, friendly smile",
+  "face": "a warm, handsome adult dragon's face with fern-green scales, a soft pink lower jaw and throat, a broad, rounded, medium-length snout, a strong chin, short smooth dragon horns angled back, smooth sides to his head, no ears, bright amber eyes; no head hair: smooth crown",
   "body": "musclegut",
-  "bodyText": "stout, powerful scaled build, big muscles with a big round belly, thick forearms, jade-green scales, a lemon chest and belly, a thick jade tail with a spade tip",
+  "bodyText": "big muscles with a big round belly, thick forearms and heavy shoulders, fern-green scales, soft pink chest and belly, a long green tail with a low leaf-shaped crest",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 179,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a loose one-piece work suit of faded-plum sackcloth, buttoned from throat to waist with mismatched brass buttons, roomy over his chest and round belly, sleeves rolled above the elbows, a square oil-brown patch pocket on each thigh, one side scorched, baggy legs tied at the ankles with cord, bare clawed feet",
+  "clothes": "a straight, knee-length lichen-yellow sackcloth smock with a plain front falling loose over his chest and round belly, a broad round linen-grey collar lying flat on the shoulders, big square patch pockets with green plant stains, wide elbow-length sleeves with frayed ends, baggy faded-rust trousers gathered at the ankle, worn straw sandals",
   "palette": [
    [
-    "faded plum",
-    "#7b5a74"
+    "lichen yellow",
+    "#b5a65c"
    ],
    [
-    "oil brown",
-    "#57452f"
+    "faded rust",
+    "#96583f"
    ],
    [
-    "brass",
-    "#b8934a"
+    "linen grey",
+    "#a9a498"
    ]
   ],
-  "kit": "a wooden disc launcher with a brass hand crank and a stack of thin iron discs",
-  "variant": "hand-cranked disc launcher",
+  "kit": "a wooden hand-bellows blower with a long brass nozzle and a cloth pouch of spiny seed pods",
+  "variant": "seed-pod bellows blower",
   "disposition": "Earnest worker",
-  "before": "An inventor who built pumps and water mills",
+  "before": "A botanist who catalogued plants for a royal garden",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "hand-cranked disc launcher",
-  "keepsake": "a small brass gear on a cord round his neck",
-  "work": "Marksman: cranks out whirring discs that knock down a whole row of targets"
+  "jobPiece": "hand-bellows seed blower",
+  "keepsake": "a pressed flower in a small glass locket",
+  "work": "Marksman: shoots spiny seed pods into straw targets and explains each plant to the crowd"
  },
  {
   "kind": "thrall",

@@ -4,89 +4,89 @@
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-1",
-  "name": "Elf innkeeper thrall",
+  "name": "Elf vine-grower thrall",
   "archetypeFamily": "daddy",
-  "twist": "A fatherly elf innkeeper who puts his shield in front of frightened captives before himself.",
-  "personality": "fatherly, warm, protective, steady, brave",
-  "expression": "a warm, reassuring smile with steady eyes",
-  "face": "a broad, handsome adult elf face with ruddy fair skin, pointed ears, copper-brown hair pulled back into a thick short braid, a full bushy copper-brown beard, warm hazel eyes with laugh lines, thick brows, a wide rounded nose",
+  "twist": "A warm, fatherly elf vine grower who bears every hard day patiently and keeps his good humour.",
+  "personality": "warm, patient, fatherly, steady, good-humoured",
+  "expression": "a kind, tired smile with crinkled eyes",
+  "face": "sun-browned skin, pointed ears showing through wavy silver-brown hair combed back to the shoulders; a thick silver-brown moustache over a rounded, stubbled jaw; kind dark-green eyes with laugh lines, heavy brows, full cheeks and a broad, strong nose",
   "body": "bear",
-  "bodyText": "big bear build with a thick soft-over-muscle chest, a solid round belly, heavy shoulders and burly forearms, ruddy fair skin",
+  "bodyText": "heavy bear build, broad sloping shoulders, a deep thick chest over a solid round belly, strong heavy forearms and thighs, sun-browned skin",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "roomy barley-brown sackcloth bib overalls, the high square bib lying over his big chest and belly, broad shoulder straps fastened with two big wooden buttons, ale-gold patches on both knees and frayed wide legs; a thick, baggy cream wool shirt beneath, its sleeves rolled above burly forearms; heavy scuffed brown shoes",
+  "clothes": "a thick knee-length tunic sewn from overlapping rows of frayed cloth strips in faded grape and vine green, full and shaggy over his big belly, with a plain straw-coloured neckband and long loose sleeves; roomy straw-coloured sackcloth trousers, grape-stained at the knees, and bare feet",
   "palette": [
    [
-    "barley brown",
-    "#8a6a43"
+    "faded grape",
+    "#6f5068"
    ],
    [
-    "ale gold",
-    "#c4933d"
+    "vine green",
+    "#7d8a55"
    ],
    [
-    "cream",
-    "#e3d6b8"
+    "straw",
+    "#d3c08e"
    ]
   ],
-  "kit": "a round shield made from an oak barrel lid and a short, thick iron-bound cudgel",
-  "variant": "cudgel and barrel-lid shield",
+  "kit": "a heavy, broad-bladed vine-pruning falchion with a hooked tip and an oval shield of woven vine wood",
+  "variant": "pruning falchion, vine shield",
   "disposition": "Enduring",
-  "before": "An innkeeper on a busy forest road",
+  "before": "A vine grower with a family hillside vineyard",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A rope belt is knotted round his waist over the overalls, with one small blank wooden tag hanging from it.",
-  "jobPiece": "barrel-lid shield and cudgel",
-  "keepsake": "a small pewter spoon on a cord round the neck",
-  "work": "Gladiator: shields frightened newcomers through their first team battle"
+  "restraint": "A thin rope cord is knotted round his thick right wrist.",
+  "jobPiece": "vine-pruning falchion and woven vine shield",
+  "keepsake": "",
+  "work": "Gladiator: blocks patiently behind his shield until younger opponents tire themselves out"
  },
  {
   "kind": "thrall",
   "group": "thrall-weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-weapon-and-shield-2",
-  "name": "Elf tournament-lord thrall",
+  "name": "Elf margrave thrall",
   "archetypeFamily": "narcissist",
-  "twist": "A vain elf tournament lord who is certain the whole arena came only to look at him.",
-  "personality": "vain, proud, glamorous, bold",
-  "expression": "a dazzling, self-satisfied smile with one raised brow",
-  "face": "a strikingly handsome adult elf face with golden skin, pointed ears, long glossy golden-blond hair in heavy waves brushed over one shoulder, sky-blue eyes with thick lashes, sculpted brows, a straight noble nose, full lips, a chiselled clean-shaven jaw",
+  "twist": "A vain elf margrave who fights beautifully and believes nobody in the arena is worthy of him.",
+  "personality": "vain, proud, elegant, haughty, skilled",
+  "expression": "a cool, superior half-smile with a lifted brow",
+  "face": "cool light-brown skin, pointed ears; very long, straight violet-black hair parted at one side and falling smoothly past the waist; proud pale-violet eyes under fine arched brows; high sharp cheekbones, a narrow high-bridged nose, full lips and a clean-shaven, finely cut jaw",
   "body": "hunk",
-  "bodyText": "statuesque hunk build with wide shoulders, a full proud chest, a trim waist and powerful thighs, golden skin",
+  "bodyText": "tall hunk build, broad square shoulders, a full firm chest, a narrow waist and long strong legs, cool light-brown skin",
   "mark": "",
-  "heightCm": 192,
+  "heightCm": 191,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "parade plate",
-  "clothes": "scratched rose-gold parade plate: a closed breastplate with flutes fanning out like a shell, narrow at the waist, large fluted shoulder plates, one dented, plated forearms, thighs and shins; a torn faded-turquoise silk half-skirt hanging only behind; a smoke-white padded collar and fitted smoke-white hose; no helmet",
+  "clothingSubtype": "half-plate",
+  "clothes": "fitted half-plate in dented, chipped peacock-blue enamel with dull copper edges: a closed breastplate shaped to his chest, layered shoulder plates, short hip plates and a tall fanned steel collar standing behind his neck; tight old-ivory quilted sleeves and breeches, one elbow darned; scuffed peacock-blue knee boots",
   "palette": [
    [
-    "rose gold",
-    "#c48f7c"
+    "faded peacock blue",
+    "#2f6280"
    ],
    [
-    "faded turquoise",
-    "#5fa5a3"
+    "old ivory",
+    "#ddd3bd"
    ],
    [
-    "smoke white",
-    "#dcd8d2"
+    "dull copper",
+    "#a86b48"
    ]
   ],
-  "kit": "a morning star with a spiked steel head and a round shield polished like a mirror",
-  "variant": "morning star and mirror shield",
+  "kit": "a slender, stiff-bladed estoc with a dull copper hilt and a polished half-moon steel shield",
+  "variant": "estoc, half-moon shield",
   "disposition": "Captured noble",
-  "before": "A lord who won beauty and jousting prizes",
+  "before": "A margrave who ruled a rich river valley",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A rough dark iron cuff closes round each plated wrist, the two joined by a short chain, and a hinged iron collar sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "morning star and mirror-polished shield",
+  "restraint": "A single dark iron cuff sits on each wrist, the two joined by a long chain, and a thin hammered iron collar circles his throat, its front smooth and plain all the way round.",
+  "jobPiece": "slender estoc and half-moon steel shield",
   "keepsake": "",
-  "work": "Gladiator: dazzles rivals with his mirror shield in the headline bout"
+  "work": "Gladiator: duels challengers with graceful, exact thrusts and bows to the applause"
  }
 ]

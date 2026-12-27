@@ -4,46 +4,46 @@
   "group": "thrall-crossbow",
   "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-crossbow-2",
-  "name": "Nordic bridge-keeper thrall",
+  "name": "Nordic alehouse-brewer thrall",
   "archetypeFamily": "gruff grump",
-  "twist": "A grumbling Nordic bridge keeper who resents her captors, the cold porridge and the cheering crowd.",
-  "personality": "grumpy, stubborn, blunt, dutiful",
-  "expression": "a deep frown, lips pressed to one side, a hard sidelong look",
-  "face": "a Nordic face, handsome and mature, with ruddy fair skin, full cheeks, a broad straight nose, a strong rounded chin and firm rose lips; ash blond hair in a thick messy bun with loose strands; frowning blue-grey eyes under heavy blond brows",
+  "twist": "A sullen Nordic brewer who wants her alehouse back and answers every order with a scowl.",
+  "personality": "sullen, stubborn, blunt, proud, hard-working",
+  "expression": "a heavy scowl, lips pressed together, eyes narrowed",
+  "face": "a Nordic face with rosy fair skin and freckled cheeks, broad high cheekbones, a straight blunt nose, full lips and a soft round chin; bright copper hair in thick waves held back by a hop-green cloth band; dark blue eyes under low copper brows",
   "body": "thick",
-  "bodyText": "heavy-set and soft, a full bust, a round belly, broad hips and thighs, thick strong forearms, ruddy fair skin on the neck and hands",
+  "bodyText": "heavy-set and soft, a full bust, a round belly, broad hips and thighs, strong forearms, rosy fair skin with freckled hands",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 173,
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long buttoned greatcoat",
-  "clothes": "a bulky calf-length wool greatcoat in faded bottle green, buttoned shut from collarbone to knee with iron-grey buttons, one of them missing, a wide dull-mustard collar lying flat over the shoulders, a mustard patch on one elbow, a broad iron-grey cloth belt, thick grey wool stockings and scuffed heavy grey boots",
+  "clothingSubtype": "smocked tent gown",
+  "clothes": "a loose tent-shaped gown of faded malt-red wool falling to the ankle, its yoke smocked in foam-cream thread below a closed round neckline, full balloon sleeves gathered at the wrists, a dusty hop-green patch near the frayed hem, old ale stains down the skirt, foam-cream stockings and scuffed brown clogs",
   "palette": [
    [
-    "faded bottle green",
-    "#40594A"
+    "faded malt red",
+    "#8d5644"
    ],
    [
-    "dull mustard",
-    "#B3913F"
+    "dusty hop green",
+    "#8a9366"
    ],
    [
-    "iron grey",
-    "#5C5F63"
+    "foam cream",
+    "#e4dbc4"
    ]
   ],
-  "kit": "a squat, heavy wall crossbow with a wooden cranking wheel on its side, and a pouch of thick bolts",
-  "variant": "wheel-cranked wall crossbow",
-  "work": "Marksman: cranks her heavy crossbow and splits thick oak shields at long range",
+  "kit": "a short crossbow with pale whalebone limbs and a worn oak stock, a few stubby bolts in a belt pouch",
+  "variant": "short whalebone crossbow",
   "heritage": "nordic",
   "skin": "fair",
   "dress": "northern",
   "disposition": "Resentful",
-  "before": "A bridge keeper who collected tolls for years",
+  "before": "A brewer who guarded her alehouse from robbers",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A hinged collar of rough dark iron closes round her neck, two chains run down from it over the front of her coat to an iron cuff on each wrist, and an iron fetter on each ankle is joined to the other by a short chain.",
-  "jobPiece": "her squat wall crossbow",
-  "keepsake": "an old iron toll-gate key on her belt"
+  "restraint": "A broad bracer of rough dark iron is locked round each forearm over the sleeves, the two joined by a short chain, with a smooth, plain hinged iron collar round her neck and an iron fetter on each ankle, joined by a chain.",
+  "jobPiece": "her short whalebone crossbow",
+  "keepsake": "",
+  "work": "Marksman: pins swinging barrel lids with quick bolts, grumbling at every cheer"
  }
 ]

@@ -49,44 +49,44 @@
   "group": "thrall-single-weapon",
   "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-single-weapon-2",
-  "name": "Dragonkin marquis-duellist thrall",
+  "name": "Dragonkin sea-lord thrall",
   "archetypeFamily": "narcissist",
-  "twist": "Even in chains, a splendid dragonkin marquis believes the crowd has come only to admire him.",
-  "personality": "vain, haughty, elegant, confident",
-  "expression": "a smug, self-satisfied smile with the chin raised",
-  "face": "a strikingly beautiful adult dragon face with mirror-bright gold scales and an ivory lower jaw and throat, a long, noble, gently tapering snout, long polished ivory horns swept back, long wavy platinum hair tied back, smooth sides to his head, no ears, violet eyes",
+  "twist": "A conceited dragonkin sea lord who praises his own swordsmanship and expects every captive to learn from it.",
+  "personality": "vain, haughty, confident, eloquent",
+  "expression": "a self-satisfied half-smile under raised brows",
+  "face": "a splendid adult dragon face with bright gold scales, an ivory throat, a long, broad, noble snout, a strong square chin, proud sea-green eyes; long polished horns swept back; thick wavy black hair combed back from his crown between them; smooth sides, no ears",
   "body": "hunk",
-  "bodyText": "a tall, splendid hunk build, wide shoulders, full chest and long strong legs, ivory-scaled chest and abs, mirror-gold back and limbs, a long gold tail with a platinum fur tuft",
+  "bodyText": "a tall, statuesque hunk build, wide shoulders, full ivory chest and firm abs, bright gold scales, a long gold tail ending in a black fur tuft",
   "mark": "",
-  "heightCm": 189,
+  "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "parade half-plate, one-shouldered",
-  "clothes": "a closed parade breastplate in scratched faded-violet enamel with tarnished silver edging, shaped to his chest and waist, one large fluted violet plate on the left shoulder, a worn-rose quilted shirt beneath with close sleeves, short violet hip plates, torn silver-grey hose showing gold scales at one thigh, scuffed violet shoes",
+  "clothingSubtype": "hooped steel cuirass, naval lord",
+  "clothes": "a closed cuirass of broad sea-green lacquered steel hoops from chest to waist, the lacquer flaked at the rims, his left arm covered in matching plates, his right arm bare, a dull-coral silk sash tied flat at the waist, fitted white breeches with salt stains, tall cracked white hide boots",
   "palette": [
    [
-    "faded violet",
-    "#75619a"
+    "sea green",
+    "#4f8577"
    ],
    [
-    "tarnished silver",
-    "#a9adb3"
+    "salt white",
+    "#ddd9cc"
    ],
    [
-    "worn rose",
-    "#b98289"
+    "dull coral",
+    "#b8705e"
    ]
   ],
-  "kit": "a slim, straight sidesword with an engraved blade and a curled silver hand guard",
-  "variant": "slim engraved sidesword",
+  "kit": "a one-handed backsword with a straight single-edged blade and a full steel basket hilt lined in coral cloth",
+  "variant": "basket-hilted backsword",
   "disposition": "Captured noble",
-  "before": "A marquis admired at three royal courts",
+  "before": "A sea lord who ruled an island fleet",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "A dark iron cuff is locked on each wrist with a long chain hanging between them, and a thin hammered iron ring is closed round his neck as a collar.",
-  "jobPiece": "a slim engraved sidesword",
+  "restraint": "A dark iron cuff is locked on each wrist with a long chain hanging between the two, and a thin hammered iron collar is closed round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "basket-hilted backsword",
   "keepsake": "",
-  "work": "Gladiator: salutes the noble boxes, then fences a champion in the day's main duel"
+  "work": "Gladiator: slices the plume off a rival's helmet and bows to the applause"
  }
 ]

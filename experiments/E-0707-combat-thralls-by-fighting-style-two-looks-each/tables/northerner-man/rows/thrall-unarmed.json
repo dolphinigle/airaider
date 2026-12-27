@@ -4,49 +4,49 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Nordic fairground-wrestler thrall",
+  "name": "Nordic well-digger thrall",
   "archetypeFamily": "golden himbo",
-  "twist": "A big-hearted, simple Nordic wrestler who is happiest when his muscles ache from hard training.",
-  "personality": "big-hearted, simple, hardy, cheerful",
-  "expression": "a wide, happy grin, a little out of breath",
-  "face": "a Nordic face with fair skin and a healthy glow, a long, strong jaw, clean-shaven, deep dimples, a straight, slightly wide nose and high cheekbones; happy blue eyes under straight golden brows; golden-blond hair with short sides and a tousled top",
+  "twist": "A proud, simple Nordic well digger who loves hard rounds and beams through the hardest training.",
+  "personality": "proud, simple, cheerful, hardy, eager",
+  "expression": "a wide, proud, beaming grin",
+  "face": "a Nordic face with fair skin and a healthy flush, high broad cheekbones, a straight strong nose, a wide square jaw and light golden stubble; bright sea-blue eyes under straight blond brows; thick honey-gold hair pushed back in a short mane",
   "body": "bara",
-  "bodyText": "a wrestler's huge shoulders and thick neck, a big rounded chest, sculpted abs and very strong thighs, glowing fair skin",
+  "bodyText": "massive, sculpted build with a huge chest, clear-cut abs, very broad shoulders, thick digger's arms and powerful thighs, fair skin with a healthy flush",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 185,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless off-white linen wrestling top laced tight down both sides with rope-tan cord, stretched over the chest and abs and ending at the waist, a frayed low neckline, a flat faded-red cloth waistband with nothing hanging from it, snug off-white linen shorts frayed at mid-thigh, faded-red ankle wraps, bare feet",
+  "clothes": "a sleeveless clay-orange and chalk top plaited tight from broad rag strips, moulded to his chest and ending at the waist with a short frayed edge, snug dull-slate knee breeches patched in chalk at both knees, a flat clay-orange cloth waistband with nothing hanging from it, chalk rag wraps round the shins, bare feet",
   "palette": [
    [
-    "off-white",
-    "#d8cfba"
+    "clay orange",
+    "#b0714c"
    ],
    [
-    "faded red",
-    "#a5524a"
+    "chalk",
+    "#d6cebb"
    ],
    [
-    "rope tan",
-    "#b08f63"
+    "dull slate",
+    "#5c6670"
    ]
   ],
-  "kit": "bare hands for bear hugs and overhead lifts, with rope-tan cloth wrapped round both palms",
-  "variant": "bear-hug wrestling",
+  "kit": "no weapon, only his bare fists, driving elbows and heavy knee strikes",
+  "variant": "elbows and knees",
   "heritage": "nordic",
-  "skin": "fair, glowing",
+  "skin": "fair",
   "dress": "northern",
   "bodyHair": "none",
   "disposition": "Masochistic",
-  "before": "A farmhand who won wrestling matches at midsummer fairs",
+  "before": "A well digger who worked for mountain farms",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain looped round each shoulder and through each armpit, crossing at an iron ring between his shoulder blades and pulled taut against his big chest, and a separate iron cuff on each wrist with no chain between them.",
-  "jobPiece": "wrapped bare hands",
+  "restraint": "A rough dark iron chain looped round each shoulder and through each armpit, pulled taut against his big chest and meeting at an iron ring between his shoulder blades, and a separate thick iron cuff on each wrist.",
+  "jobPiece": "bare elbows and knees",
   "keepsake": "",
-  "lowerGarment": "snug off-white linen shorts frayed at mid-thigh",
-  "work": "Gladiator: lifts heavy opponents overhead and sets them down outside the ring"
+  "lowerGarment": "snug dull-slate knee breeches",
+  "work": "Gladiator: drives his knee into a bigger rival's guard and happily asks for another round"
  }
 ]

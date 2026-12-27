@@ -4,48 +4,48 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-1",
-  "name": "Indian haunted-puppet puppeteer thrall",
+  "name": "Indian quilt maker thrall",
   "archetypeFamily": "gentle giant",
-  "twist": "A huge, calm Indian puppeteer who smiles quietly and lets his haunted puppets do the fighting.",
-  "personality": "gentle, calm, patient, obedient, soft-spoken",
-  "expression": "a small, quiet smile with warm eyes",
-  "face": "an Indian face, deep brown skin, thick black hair in one heavy braid down his back, warm steady dark eyes under full soft brows, a broad straight nose, full lips, smooth rounded cheekbones, a clean-shaven wide jaw",
+  "twist": "An enormous, patient Indian quilt maker whose haunted patchwork gently wraps wounded friends and rivals alike.",
+  "personality": "patient, gentle, obedient, quiet, caring",
+  "expression": "a small, sleepy smile, eyes soft and half-lowered",
+  "face": "an Indian face: deep warm brown skin, black hair gathered in a low bun at the nape, a short boxed black beard, soft, sleepy dark brown eyes under thick brows, broad cheekbones, a wide straight nose, a calm full mouth",
   "body": "bara",
-  "bodyText": "gigantic sculpted bara build, deep brown skin, mountainous shoulders, bare thick arms, broad heavy chest over firm abs, large careful hands",
+  "bodyText": "enormous sculpted bara build, massive brown chest and shoulders, deep-cut abs, huge bare brown arms, thick thighs and heavy calves",
   "mark": "",
   "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless hip-length tunic pieced from broad scraps of faded teal and crimson puppet-stage curtain, stitched snug across his chest and waist with thick brown thread, a strip of worn gold fringe left along one shoulder, narrow wood-brown cotton trousers frayed off above the ankle, bare arms and feet",
+  "clothes": "a snug sleeveless waistcoat of faded rose-brown quilted cotton, sewn all over in fine rows of cream running stitches, closed down the front with cream cloth ties, its pointed hem frayed, his huge arms bare, tight washed-indigo cotton trousers ending at the calf, one thigh patched, bare feet",
   "palette": [
    [
-    "curtain teal",
-    "#3a7d80"
+    "faded rose brown",
+    "#a8685f"
    ],
    [
-    "faded crimson",
-    "#a63c4a"
+    "washed indigo",
+    "#4b5a80"
    ],
    [
-    "wood brown",
-    "#7b5a3c"
+    "thread cream",
+    "#e5d9bf"
    ]
   ],
-  "kit": "three hand-sized painted wooden string puppets with softly glowing teal eyes, and their crossed wooden control bar",
-  "variant": "haunted string puppets",
+  "kit": "a large old ancestral patchwork quilt in rose brown, indigo and cream, small pale ghosts rising from its folds",
+  "variant": "haunted patchwork quilt",
   "heritage": "indian",
   "skin": "brown",
   "dress": "southern",
   "disposition": "Docile",
-  "before": "A travelling puppeteer who performed at village fairs",
+  "before": "A quilt maker who stitched blankets for hill villages",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "A pair of rough dark iron ankle irons, one closed round each bare ankle, no chain between them.",
-  "jobPiece": "haunted string puppets",
-  "keepsake": "a painted wooden puppet hand on a cord round his neck",
-  "work": "Priest: hangs small blessed puppets by the altar to guard sleeping families"
+  "restraint": "A pair of rough dark iron ankle irons, one locked snug round each thick bare ankle, no chain.",
+  "jobPiece": "haunted ancestral quilt",
+  "keepsake": "a bone thimble on a cord round his neck",
+  "work": "Priest: wraps grieving visitors in the quilt so their ancestors can comfort them"
  },
  {
   "kind": "thrall",

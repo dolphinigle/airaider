@@ -4,48 +4,48 @@
   "group": "thrall-elemental",
   "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-elemental-1",
-  "name": "European fountain-master thrall",
+  "name": "European tournament-groundskeeper thrall",
   "archetypeFamily": "strict perfectionist",
-  "twist": "An exacting European fountain master who measures each jet of water and corrects his own work first.",
-  "personality": "exacting, diligent, tidy, self-critical",
-  "expression": "a focused, measuring look with one brow slightly raised",
-  "face": "a European face with fair skin, a narrow high-bridged nose, defined cheekbones and a faint crease between straight brows; light-brown hair combed flat in a sharp side part; a short beard trimmed to a clean line; precise steel-blue eyes",
+  "twist": "An exacting European tournament groundskeeper who works hard, keeps everything level and corrects his own mistakes first.",
+  "personality": "exacting, hard-working, orderly, honest",
+  "expression": "a focused, measuring look with firmly closed lips",
+  "face": "a European face with fair skin, a narrow straight nose, lean cheeks and a clean, squared chin; black hair combed straight back from a high forehead; a thin, trimmed black moustache; level black brows over precise steel-grey eyes",
   "body": "hunk",
-  "bodyText": "trim, muscular hunk build with a firm chest, a tight waist, rounded shoulders and strong bare arms; fair skin, lightly flushed at the shoulders",
+  "bodyText": "trim, hard hunk build with a firm chest, a flat stomach, square shoulders and corded forearms; fair skin on the bare arms and neck",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 177,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a sleeveless faded sea-green linen wrap vest, folded flat across the chest in a neat V and belted snug with a brass-brown cloth band, its short hem frayed but trimmed even, narrow clean-white linen trousers with small square mends at both knees, brass-brown cloth wraps round the ankles, plain rope-soled shoes",
+  "clothes": "a close hip-length tunic of coarse mattress cloth in even vertical stripes of faded brick and cream, cap sleeves with frayed edges leaving the arms bare, tucked into narrow sand-coloured trousers with one neat square brick patch on the knee, a flat cream cloth belt, plain worn ankle shoes",
   "palette": [
    [
-    "faded sea green",
-    "#6fa497"
+    "faded brick",
+    "#a9604c"
    ],
    [
-    "clean white",
-    "#e6e6dd"
+    "cream",
+    "#e8dfca"
    ],
    [
-    "brass brown",
-    "#94773f"
+    "sand",
+    "#c7a877"
    ]
   ],
-  "kit": "a long brass fountain key with a ring handle, three thin, even jets of clear water arcing from its tip",
-  "variant": "fountain-key water jets",
+  "kit": "a round wooden sieve and several straight, sharp-edged floating blades of packed golden sand",
+  "variant": "sand blades, sieve",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Earnest worker",
-  "before": "A fountain master at a royal garden",
+  "before": "A groundskeeper of a royal tournament field",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a brass fountain key",
-  "keepsake": "a small brass drawing compass on a cord round his neck",
-  "work": "Mage: fills the tower's glass vessels with exactly measured jets of water"
+  "jobPiece": "a round wooden sieve of sand",
+  "keepsake": "",
+  "work": "Mage: levels fine sand into perfectly even spell circles on the tower floor"
  },
  {
   "kind": "thrall",

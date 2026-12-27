@@ -4,97 +4,97 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-1",
-  "name": "Slavic court-physician thrall",
+  "name": "Slavic seal-keeper thrall",
   "archetypeFamily": "strict perfectionist",
-  "twist": "An exacting Slavic court physician who corrects his own smallest error before anyone else can see it.",
-  "personality": "exacting, diligent, proud, disciplined",
-  "expression": "a cool, critical look with one brow slightly raised",
-  "face": "a sharply handsome adult Slavic face with fair, cool-toned skin, high flat cheekbones, a slim arched nose, a long firm chin and a clean-shaven jaw; sharp ice-green eyes under thin dark brows; neat dark-brown hair combed flat from a side part",
+  "twist": "A meticulous Slavic seal keeper who works hard, wastes nothing and places every spell exactly.",
+  "personality": "meticulous, hard-working, thrifty, serious",
+  "expression": "a sharp, measuring look with one brow slightly raised",
+  "face": "a handsome adult Slavic face with fair, cool-toned skin, wide cheekbones, a narrow straight nose, a clean angular jaw and neat dark brows; sharp amber-brown eyes; smooth black hair tied in a short tail and a thin trimmed moustache",
   "body": "hunk",
-  "bodyText": "upright, broad-shouldered hunk build with a firm chest, flat defined stomach and long strong legs, smooth-toned fair skin with a cool cast",
+  "bodyText": "well-built hunk frame with square shoulders, a solid chest, a flat hard stomach and strong forearms, fair cool-toned skin",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "physician's coat",
-  "clothes": "a straight knee-length physician's coat in yellowed white linen, buttoned high to a stiff standing collar, faded crimson piping down the front and round the cuffs, one mismatched button and neatly darned elbows, plain dove-grey trousers thin at the knees, thin dove-grey cloth gloves and polished but cracked black shoes",
+  "clothingSubtype": "chancery clerk's coat",
+  "clothes": "a straight, boxy chancery coat of faded marine-blue wool to the hip, closed down the front with small sealing-wax-red cloth buttons, a broad flat parchment-coloured linen collar, plain long sleeves with neatly darned cuffs and shiny worn elbows, straight parchment-coloured trousers, plain dark shoes",
   "palette": [
    [
-    "yellowed white",
-    "#ddd5bf"
+    "faded marine blue",
+    "#4f6f86"
    ],
    [
-    "faded crimson",
-    "#8e3f45"
+    "sealing-wax red",
+    "#9c3b3a"
    ],
    [
-    "dove grey",
-    "#928f8c"
+    "parchment",
+    "#d8ccae"
    ]
   ],
-  "kit": "an even fan of long, fine needles made of glowing crimson light, floating above an open palm",
-  "variant": "crimson light needles",
+  "kit": "heavy round seals of glowing crimson light, each with a plain stag's-head picture, stamping down from the air",
+  "variant": "crimson light seals",
   "heritage": "slavic",
   "skin": "fair, cool-toned",
   "dress": "western",
   "bodyHair": "none",
   "disposition": "Earnest worker",
-  "before": "A court physician who treated a royal family",
+  "before": "A seal keeper who served in a royal chancery",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a fan of crimson light needles",
+  "jobPiece": "round seals of crimson light",
   "keepsake": "",
-  "work": "Mage: stitches torn spell scrolls whole with perfectly even threads of crimson light"
+  "work": "Mage: stamps crimson warding seals on the tower's doors in perfectly even rows"
  },
  {
   "kind": "thrall",
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-2",
-  "name": "Nordic siege-mage thrall",
+  "name": "Nordic border-scout thrall",
   "archetypeFamily": "haunted veteran",
-  "twist": "A grave Nordic war mage who lost his old company and now guards his new one closely.",
-  "personality": "grave, protective, loyal, weary",
-  "expression": "a tired, watchful look with a faintly furrowed brow",
-  "face": "a hard, handsome adult Nordic face with pale fair skin, a once-broken nose, deep-set eyes, hollowed cheeks and a wide strong jaw; tired deep-blue eyes under low straight brows; cropped iron-blond hair and a short full iron-blond beard",
+  "twist": "Winter war took this quiet Nordic scout's sleep, but his new master has all his trust.",
+  "personality": "quiet, weary, watchful, devoted",
+  "expression": "a tired, steady gaze that softens with trust",
+  "face": "a ruggedly handsome adult Nordic face with pale fair skin, lean cheeks under high cheekbones, a slightly crooked strong nose and faint shadows beneath tired ice-green eyes; long ash-brown hair half tied back, and a rough short beard",
   "body": "bara",
-  "bodyText": "huge bara build with a deep chest, sculpted abs and massive arms, pale fair skin, a broad healed burn scar down the right shoulder and arm",
-  "mark": "body scar: a broad healed burn down the right shoulder and arm",
-  "heightCm": 188,
+  "bodyText": "powerful bara build with a broad heavy chest, sculpted abs and thick archer's arms, pale fair skin, a broad healed sword scar over the left shoulder",
+  "mark": "body scar: a broad healed sword cut over the left shoulder and upper arm",
+  "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a shrunken ash-rose undershirt of ribbed wool with a high close neck, stretched tight over the chest, abs and arms, its long sleeves torn off ragged at mid-forearm, the right shoulder seam split wide open, a flat band-grey cloth waistband, close dark-umber trousers bound from ankle to knee in grey cloth, low umber boots",
+  "clothes": "a one-shouldered snow-grey wool tunic to the hip, stitched tight down the right side with thick dried-berry-red yarn and fitted over the chest and abs, its top edge frayed, the left shoulder and both arms bare, close pine-black trousers with a patched knee, dried-berry-red cloth ankle wraps and worn flat boots",
   "palette": [
    [
-    "ash rose",
-    "#a07a78"
+    "snow grey",
+    "#b9bbb8"
    ],
    [
-    "band grey",
-    "#77757a"
+    "dried-berry red",
+    "#7d3f48"
    ],
    [
-    "dark umber",
-    "#4b3b34"
+    "pine black",
+    "#343b38"
    ]
   ],
-  "kit": "a great two-handed war hammer shaped entirely from solid, glowing crimson light",
-  "variant": "crimson light hammer",
+  "kit": "a great war bow shaped from glowing crimson light, with slender arrows of the same light",
+  "variant": "crimson light war bow",
   "heritage": "nordic",
   "skin": "fair, pale",
   "dress": "northern",
   "bodyHair": "none",
   "disposition": "Devoted",
-  "before": "A battle mage who survived a hopeless siege",
+  "before": "A border scout who survived a long winter war",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "middle",
-  "restraint": "A heavy iron cuff sits on each bare wrist, the two joined by a dark iron chain, with a rough rawhide collar over the high neck of his shirt.",
-  "jobPiece": "a great hammer of crimson light",
-  "keepsake": "a faded grey company ribbon tied over the sleeve on the left upper arm",
-  "work": "Mage: shields the younger mages with a crimson barrier during dangerous spell trials"
+  "restraint": "A heavy dark iron cuff sits on each wrist, the two joined by a rough iron chain, with a plain rawhide collar round his neck.",
+  "jobPiece": "a war bow of crimson light",
+  "keepsake": "a faded blue wool strip tied round the right upper arm",
+  "work": "Mage: shoots crimson light arrows into the high beams to renew the tower's wards"
  }
 ]

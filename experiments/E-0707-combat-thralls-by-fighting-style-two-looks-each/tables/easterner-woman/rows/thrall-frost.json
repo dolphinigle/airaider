@@ -51,46 +51,46 @@
   "group": "thrall-frost",
   "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-frost-2",
-  "name": "Korean snow-scholar thrall",
+  "name": "Japanese clockmaker thrall",
   "archetypeFamily": "otaku / NEET",
-  "twist": "Snow fascinates this withdrawn Korean scholar, who forgets her shyness once somebody asks about it.",
-  "personality": "shy, bookish, curious, sincere",
-  "expression": "a shy sideways glance with a faint blush",
-  "face": "a Korean face, an adult woman's, with pale skin, a long smooth oval shape, flat high cheekbones, a slim low-bridged nose and soft pale-pink lips; large grey-blue eyes under straight, light brows; a messy silver-lilac bob, longer in front",
+  "twist": "A shy, clever Japanese clockmaker who speaks little but brightens beside any finely made thing.",
+  "personality": "shy, clever, precise, gentle",
+  "expression": "a shy sideways glance with a faint blush and a small, curious smile",
+  "face": "a Japanese face with pale skin, a grown woman's slim oval with high cheekbones, a delicate straight nose and soft pale-pink lips; large ice-blue eyes under a heavy fringe; smoky-lilac hair in a long, untidy side braid with loose strands",
   "body": "slender",
-  "bodyText": "pale, cool-toned skin, a tall and willowy build with a small bust, a narrow waist, long legs and fine-boned hands",
+  "bodyText": "pale skin, a tall and willowy figure with a modest bust, a narrow waist, long legs and slim, deft hands",
   "mark": "",
-  "heightCm": 169,
+  "heightCm": 164,
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted high-necked knit dress",
-  "clothes": "a close blue-grey ribbed wool dress from a high folded neck to mid-calf, its long narrow sleeves and soft knit following the arms, waist and hips, ink-navy darning at both elbows, frost-white edging at neck and hem, one unravelling cuff, navy wool stockings and scuffed navy ankle boots",
+  "clothingSubtype": "fitted wool jacket and narrow long skirt",
+  "clothes": "a worn-out pale-mint wool jacket cut close to the waist and arms, buttoned in worn brass from hip to small stand collar, with navy darning at both elbows and one frayed cuff; a narrow ink-navy wool skirt, smooth over the hips, ending just above bare ankles; scuffed navy cloth shoes",
   "palette": [
    [
-    "blue grey",
-    "#7389a0"
-   ],
-   [
-    "frost white",
-    "#e4ecf1"
+    "pale mint",
+    "#b4d3c6"
    ],
    [
     "ink navy",
     "#27324f"
+   ],
+   [
+    "worn brass",
+    "#a98a4b"
    ]
   ],
-  "kit": "two giant six-pointed snow crystals, each as wide as a shield, floating beside her",
-  "variant": "snow-crystal magic",
-  "heritage": "korean",
+  "kit": "interlocking gears and slim rings of clear ice, slowly turning together, with cold mist at their teeth",
+  "variant": "ice clockwork magic",
+  "work": "Mage: sets ice gears turning to drive the tower's great brass star globe",
+  "heritage": "japanese",
   "skin": "pale",
   "dress": "western",
   "disposition": "Shy",
-  "before": "A weather scholar who studied snow and winter clouds",
+  "before": "A clockmaker who built water clocks for castles",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "She wears a rough hide cuff tied with cord on each wrist, the two cuffs not joined.",
-  "jobPiece": "giant six-pointed snow crystals",
-  "keepsake": "a small brass magnifying lens on a cord round her neck",
-  "work": "Mage: grows large snow crystals and draws their shapes for the tower's mages"
+  "restraint": "She wears one slim iron cuff round her left ankle, rough and dark, with no chain.",
+  "jobPiece": "a set of turning clear ice gears",
+  "keepsake": "a small brass clock key on a thin navy cord round her neck"
  }
 ]

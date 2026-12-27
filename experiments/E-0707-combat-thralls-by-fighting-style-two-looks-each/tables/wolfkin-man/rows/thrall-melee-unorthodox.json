@@ -49,44 +49,45 @@
   "group": "thrall-melee-unorthodox",
   "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-melee-unorthodox-2",
-  "name": "Wolfkin teahouse-host thrall",
+  "name": "Wolfkin market weigh-master thrall",
   "archetypeFamily": "smiling schemer",
-  "twist": "A smooth-spoken wolfkin teahouse host who fights with a steel fan and always smiles politely.",
-  "personality": "polite, clever, patient, calculating",
-  "expression": "pleasant closed-lip smile, narrowed watchful eyes",
-  "face": "a sleek, handsome adult fox's face with golden-red fur, a slim white muzzle, narrow jade-green eyes with dark rims, and tall black-backed ears; long straight silver hair growing out of his crown fur, the upper half tied in a neat topknot, the rest falling behind the ears down his back",
+  "twist": "An affable wolfkin weigh-master who fights with an iron steelyard and quietly trades in favours.",
+  "personality": "affable, shrewd, patient, persuasive",
+  "expression": "warm, knowing smile, eyes narrowed and watchful",
+  "face": "a charming, handsome adult wolf face with sand-brown fur, white cheeks and a white muzzle, clever moss-green eyes with faint smile creases, one brow set higher than the other, neat upright ears; short curly chestnut hair growing out of his crown fur",
   "body": "hunk",
-  "bodyText": "hunk furry build, trim and well proportioned, golden-red fur, a white furry chest, firm shoulders, a narrow waist, black-furred hands and feet, a long full red tail with a white tip",
+  "bodyText": "hunk furry build, solid and well proportioned, sand-brown fur, a white furry chest, firm shoulders, strong forearms, a trim waist, a thick sand-brown tail with a pale underside",
   "heightCm": 180,
   "bulge": "none",
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "teahouse steward's long coat",
-  "clothes": "a teahouse steward's long faded-persimmon cotton coat with a high collar, fastened with ink-black knotted buttons from throat to waist and falling straight to the shins, side slits at the knee, frayed old-ivory turned-back cuffs, one elbow neatly darned, a narrow ink-black cloth belt, loose old-ivory trousers, worn black cloth slippers",
+  "clothingSubtype": "market guild official's tunic with a broad shoulder collar",
+  "clothes": "a loose, square-cut faded-moss wool guild tunic falling straight to the knee, its wide sleeves ending at the forearm and one elbow patched in brown, a broad flat aged-cream linen collar covering both shoulders, its edge frayed and yellowed, a plain dull-brown cloth belt, loose dull-brown trousers and scuffed brown ankle shoes; only his throat, forearms and hands show",
   "palette": [
    [
-    "faded persimmon",
-    "#c0623a"
+    "faded moss",
+    "#75805A"
    ],
    [
-    "old ivory",
-    "#e0d6bd"
+    "aged cream",
+    "#DDD2B4"
    ],
    [
-    "ink black",
-    "#2b2a30"
+    "dull brown",
+    "#6A5140"
    ]
   ],
-  "kit": "a large folding war fan with sharp-edged steel ribs and plain dark steel leaves",
-  "variant": "steel war fan",
+  "kit": "a long iron steelyard beam with notched edges, an iron hook and a heavy swinging weight on a short chain",
+  "variant": "iron steelyard",
   "disposition": "Schemer",
-  "before": "A teahouse host who arranged quiet deals",
+  "before": "A market weigh-master who traded favours with merchants",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A smooth dark-iron cuff sits round each wrist just below the turned-back sleeve, with no chain between them.",
-  "jobPiece": "large steel war fan",
-  "keepsake": "a small ivory tea-scoop tied at his belt",
-  "mark": "",
-  "work": "Gladiator: turns blades aside with his steel fan and bows politely to the loser"
+  "restraint": "A pair of smooth, dark iron cuffs sits round his wrists, one on each, with no chain between them.",
+  "jobPiece": "long iron steelyard beam",
+  "keepsake": "a small brass weight on a cord round his neck",
+  "work": "Gladiator: hooks shields out of rivals' hands and trips them with the swinging weight",
+  "lowerGarment": "",
+  "mark": ""
  }
 ]
