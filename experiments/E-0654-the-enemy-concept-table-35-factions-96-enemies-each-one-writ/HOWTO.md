@@ -25,3 +25,7 @@ Pilot first: a few of the real run, then the bulk. The designer wants no mistake
 ## Changing an enemy
 
 A row lives in four tables with the same id: `table/`, `splash/`, `sprite/`, `art/` (one file a faction). Change all four, or let `redo.py` write rows again (it did so for the insects, beasts, skeletons and the slavers' captives; ids in `rewritten.json`). An id in `drawn.json` is locked to its picture.
+
+## Pausing at a Codex percentage (2026-12-27)
+
+The designer: "once we reach 10%, pause the sprite generation btw. we are at 27% right now". `python3 -B pause_at.py 10` runs beside the sheets: every minute it asks Codex itself what is left (`codexleft.py`, no model call), and at 10% it lets the sheets in hand finish, keeps them and ends the run. Go on after the limit is new (3 January 2027, 10:34) with the same draw line; it skips what is drawn. Measured: 37% to 27% took about 890 calls, so about 90 calls a percent, not 170.
