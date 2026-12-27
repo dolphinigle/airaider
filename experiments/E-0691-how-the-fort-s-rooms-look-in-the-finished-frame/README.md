@@ -313,6 +313,10 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
 
+### Round 32: a crowd that grows (point 3079)
+
+- The captive men's shirts edited away (`prompts/edit-captive-market-t2-below.txt`), and the men bare-chested in every Captive Market prompt with pens. Colosseum 1 is fine; Colosseum 4 drawn with full stands (`CROWD` in `from_row.py`; its row had no seats). **Waiting for the designer:** Colosseum 4, and which other buildings get people at the back; Claude proposed the Shrine, Contracts Office, Embassy and Port.
+
 ### Round 31: no gags, few people at the back, less red (point 3075)
 
 - **The designer on round 30:** the practice ogre is silly, "gags bad"; captives in the Captive Market's cells and spectators in the Colosseum, "pls check rulings"; "do you relaly really like to use red".
