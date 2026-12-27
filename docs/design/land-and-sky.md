@@ -45,7 +45,7 @@ The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, cl
 | | Pictures | About |
 |---|---|---|
 | One panorama: 3 strips x 4 seasons, 3840 x 1280, the near one 3840 x 1600 (quality high; an estimate) | 12 | $1.40 to $1.80 |
-| All 13 countries | 208 | $23 to $29 |
+| All 13 countries | 156 | $18 to $23 |
 
 An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. Most countries need all four seasons (pt 3067); one that does not costs less.
 
