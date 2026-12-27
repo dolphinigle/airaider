@@ -57,6 +57,6 @@ print(len(PATHS),'paths shown:',sum(not p[3] for p in PATHS),'ordinary,',sum(p[3
 seen=set(); OUT=[]
 for p in PATHS:
     L=[]
-    for t,o in p[4]: L.append([t,'' if o in seen else TIP.get(o,'')]); seen.add(o)
+    for t,o in p[4]: L.append([t,'' if o in seen else ' '.join(re.findall(r'It is better [^.]*\.',N[o][2] if o else '')+[TIP.get(o,'')]).strip()]); seen.add(o)
     OUT.append([p[0],p[1],p[2],p[3],L])
 s=open('page.html').read().replace('/*DATA*/','const FAM=%s,P=%s,REST=%s,BLD=%s'%tuple(json.dumps(x,ensure_ascii=False) for x in (FAM,OUT,REST,BLD))); open('raw/page/index.html','w').write(s)

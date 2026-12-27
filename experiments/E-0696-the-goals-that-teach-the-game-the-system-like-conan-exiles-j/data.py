@@ -47,7 +47,7 @@ P=[
 ('p18','Recognized','Become “Recognized”, the sixth name.','p5',[],[],[]),
 ('p6','Prestige in use','Buy an upgrade that uses Prestige, and see how much is still free.','p2 b2',['Undo a purchase','Prestige shortfall'],[],[]),
 ('p7','The Garden','Keep a gardener there. It is better the more kinds of goods you have ever made.','p19 p3',[],['Garden'],[]),
-('p8','The Guild Hall','Keep a steward there. It is better the more of your manpower is in use.','p19 p3',[],['Guild Hall'],[]),
+('p8','The Guild Hall','Keep a steward there. It is better the more kinds of titles your people have earned.','p19 p3',[],['Guild Hall'],[]),
 ('p9','The Beast Pens','Keep a keeper there. It is better the higher your Morale, or your thralls’ Terror.','p7',[],['Beast Pens'],[]),
 ('p10','The Archery Range','Keep a marksman there. It is better the more places you have finished a quest in.','p8',[],['Archery Range'],[]),
 ('p11','The Reading Room','Keep a librarian there. It is better the more Prestige your upgrades use.','p6',[],['Reading Room'],[]),
