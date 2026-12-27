@@ -6226,6 +6226,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3133. **The whole Taiga is version B, and it is split into three layers on Codex (2026-12-27, the designer, on E-0700 round 20).** "yes much better. do B. go"
 
+3138. **The world map is drawn in the sprite style (2026-12-27, the designer, after three whole maps side by side; E-0704).** It replaces the colour woodcut of point 2941 for the world map. The regions are now painted one at a time, one as a trial first. Verbatim: "sprite style is better. ok go ahead and try painting one region"
+
 3134. **The world map is tried in three styles (2026-12-27, the designer; E-0704 round 8).** The colour woodcut beside the sprite style and the event style, same plan; the style of point 2941 is open again until they choose. Verbatim: "ok try three styles, this, sprite style, and event style"
 
 3135. **The Taiga split from one picture looks right; the water is left to Godot (2026-12-27, the designer, on E-0700 round 21).** "yes good. the water isnt but thats godot thing yea?" / "ok tell me the plan and how many aclals"

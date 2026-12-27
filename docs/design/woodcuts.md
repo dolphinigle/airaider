@@ -9,7 +9,7 @@ Read this before asking for, drawing or placing any woodcut in v6. It names the 
 | Name | Use it for | Style | What is left |
 |---|---|---|---|
 | **Vivid Woodcut, colour** | Decoration that serves as interface: dividers on a page that is a map or a game board (the research tree), the tug of war on Terror | A late Gothic book woodcut, hand-coloured | Drawn when a screen needs one |
-| **World map, colour woodcut** | The world map (point 2941, "i think"); the look: E-0694 picture 6A | The colours of the Vivid Woodcut, a whole painted land | Not drawn for v6 yet |
+| ~~World map~~ | Not a woodcut any more: the world map is in the sprite style (point 3138, E-0704) | | |
 | **Vivid Woodcut, sepia** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list; separators on a report (the end of the week) | The same drawing in one light brown ink | Drawn when a screen needs one |
 | **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a building's page | The merc card's fine airy line drawing with long curving plants | Units: [art-on-paper.md](art-on-paper.md). **Buildings: all 53, FT-141** |
 | **Wood Carving** | The narrow strip beside a picture or at a row's left end | Cream ornament cut from a coloured ground: [wood-carvings.md](wood-carvings.md) | Nothing: 53 buildings, mercs, thralls, captives and relics are done |
