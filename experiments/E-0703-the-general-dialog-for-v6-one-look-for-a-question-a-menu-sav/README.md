@@ -35,6 +35,8 @@ Looks, round 1 (all *Claude's*): **A** two carved strips; **B** a sepia woodcut 
 
 **Round 1: A, two carved strips** (point 3097: "two carved strips is best for sure."), and no woodcut on it, those are for custom boxes (point 3098). The question was painted with the End week strips (83 s).
 
-**Round 2 (point 3100): a carving of their own, coloured by the mood.** Six on one sheet (`strips.py`, 86 s; `cut.py`, `looks.py` from E-0678): magpies, pointing hands (the old mark for "note this"), town criers, trumpets, a dragon, leaves; red, gold, blue. Waits for the designer.
+**Round 2 (point 3100): a carving of their own, coloured by the mood.** Six on one sheet (`strips.py`, 86 s; `cut.py`, `looks.py` from E-0678): magpies, pointing hands (the old mark for "note this"), town criers, trumpets, a dragon, leaves; red, gold, blue. **All six stay (point 3102):** which one depends on what the dialog is for (`CARVE` in `game.js`), and the three colours are settled.
+
+**Round 3: five paintings** (`prompts.py`, `paint.sh`): a red question, a gold one, Load over the title screen, Options, the menu.
 
 `plan.mjs` makes the plans, `draw.sh` paints them (1672 x 941, Codex): the question first, then Load, Options and the menu.
