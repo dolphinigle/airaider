@@ -1,0 +1,30 @@
+---
+id: E-0704
+title: "The world map for v6: the lands planned from the 360 places, painted as a colour woodcut"
+date: 2026-12-27
+status: running
+type: lab
+question: "Does a map planned from v6's own places, painted as a colour woodcut, look right as the game's world map?"
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+D-1103 point 3105: v5's way (the lands are planned from the locations first, then the map is painted over the plan), in the colour woodcut of point 2941. Concept art first.
+
+## Setup
+
+- `areas.py`: the plan in words, Claude's draft. All 360 places of E-0676 in 32 lands, each with one of the 13 biomes and, for most, a country; the nine cities; 9 places out at sea; the 36 Otherworld places in the map's four corners; `MARKS`, what the painter draws where.
+- `plan.py`: the plan as a map, 16:9 (v5's was 3:2). The coast from noise, the lands as a warped power diagram whose sizes follow the number of places, every land cut into one plot a place; waterside places get coast plots. Writes `raw/plan/world.json`, `ids.png`, `world.npz`. `python3 plan.py 4 23 shape` prints only the coast.
+- `sheet.py`: the painter's plan, `raw/plan/plan.png`, 1672 x 941.
+- `prompts/`, `draw.sh`: Codex, $0; first picture the plan, second the accepted `start-5-home.jpg` for the hand.
+- `fit.py`: how well a painting keeps the plan's coast.
+- `mock/`: the page: the painting with live names, the fort and quests on it; pointing at a spot lights its plot. `python3 mock/pack.py`.
+
+## Result
+
+## Verdict
+
+## Next
