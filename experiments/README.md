@@ -567,4 +567,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0687](E-0687-the-jobs-layer-over-the-fort-and-the-jobs-screen-for-v6-con/) | "Jobs for v6, the Jobs layer over the fort and the Jobs screen (concept art)" | lab | done | "Accepted: the Jobs screen (point 2854) and the Jobs layer over the fort (points 2861, 2864), playable and painted; the Toggles layer over the fort too (point 2870); nine pictures saved" | 2026-12-26 |
 | [E-0688](E-0688-building-icons-for-v6-each-building-as-a-small-island-at-six/) | "Building icons for v6: each building as a small island at six tiers, a pilot of ten" | lab | done | "They draw well at the first try, but cannot be read at the size of an icon (point 2847); the Jobs screen uses the plain icons." | 2026-12-26 |
 | [E-0689](E-0689-what-a-merc-says-at-each-curio/) | What a merc says at each curio | lab | running |  | 2026-12-27 |
+| [E-0691](E-0691-how-the-fort-s-rooms-look-in-the-finished-frame/) | How the fort's rooms look in the finished frame | sim | planned |  | 2026-12-27 |
 <!-- index:end -->
