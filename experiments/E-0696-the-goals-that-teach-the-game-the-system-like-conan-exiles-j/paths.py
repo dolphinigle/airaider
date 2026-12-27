@@ -1,6 +1,6 @@
 # The goals: a tutorial first, achievements second (point 3013). Rules for a step: it teaches something needed to play; it never
 # names which building or good to pick when the game leaves that open ("any ..."); no repeating, no counting; never tedious.
-# FAM: key, name, text. A family appears in the menu with its first path.
+# FAM: key, name, text
 FAM=[
 ('q','Quests','The big weekly adventure. Quests bring gold, goods, people and relics. Whoever goes does not work at home that week.'),
 ('s','Side quests','Requests from clients, filled from home while the squad is away. They are how the goods you make become gold.'),
@@ -27,7 +27,7 @@ PATHS=[
 ('s1','The first contract','q1',0,1,[('Build the Contracts Office',''),('Complete a contract','A client waits five weeks. For 10 gold you get another one instead.')]),
 ('s2','More contracts','s1',0,0,[('Hand over goods a client asks for',''),('Lend a merc to a client for a week','Their own job stands still that week.'),('Buy the Second Notice Board, so that two clients ask at once','')]),
 ('s3','Better clients','s2',0,0,[('Raise the Contracts Office to tier III','Better clients come, and they pay more.'),('Complete a contract for goods of tier III or higher',''),('Complete a contract from a faction','A faction asks only when it likes you a little.')]),
-('p1','Introduction to Fame','q1',0,1,[('Build any Prestige building','Each needs its own skill. Its card shows which, and who has it.'),('Put somebody to work there','With nobody working there it gives no Prestige.'),('Reach rung 2 of Prestige, “Obscure”','Every rung brings a prize. You can look ahead at all of them.')]),
+('p1','Introduction to Fame','',0,1,[('Build any Prestige building','Each needs its own skill. Its card shows which, and who has it.'),('Put somebody to work there','With nobody working there it gives no Prestige.'),('Reach rung 2 of Prestige, “Obscure”','Every rung brings a prize. You can look ahead at all of them.')]),
 ('p2','More Prestige','p1',0,0,[('Build a second Prestige building','Choose one whose own bonus fits your company.'),('Bring any Prestige building’s own bonus to +5%','Each grows with one thing in the company, and its page says which: one with the goods you have made, one with the enemies you have beaten, one with Morale.'),('Raise the Gate to tier II','The Gate gives Prestige with nobody working there.'),('Buy an upgrade that uses Prestige','It uses that Prestige for as long as you keep it. If your upgrades use more than you have, Morale and Terror fall after a few weeks.')]),
 ('p3','A name for yourself','p1',1,1,[('Reach rung 5, “Familiar”','Your Prestige sets how hard quests are. If they get too hard, hold less Prestige.'),('Reach rung 10, “Popular”','Raids begin at rung 6. The paper warns you weeks ahead.'),('Reach rung 15, “Celebrated”',''),('Reach rung 20, “Legendary”','')]),
 ('p4','A great name','p3',1,1,[('Reach rung 21',''),('Reach rung 22',''),('Reach rung 23',''),('Reach rung 24',''),('Reach rung 25','')]),
@@ -58,16 +58,13 @@ PATHS=[
 REST=[('Each single building','Its own page says what it does, who works there and what it makes. A goal that names them would force one way to play.'),
 ('Raids, weddings, quarrels','Their own events explain them when they come.'),('Menus and screens','Found by using them.'),('The Bestiary','A collection. It is of no use in play.'),]
 PAY=3
-# when the game brings a path's card up: the first time the player needs it, never if it is already completed (point 3014).
-# The designer's: q1, n1 (and s1, point 3007). A path is also in the menu once the one before it is done, whichever comes first.
-MOMENT={'q1':'When the game starts','q2':'The first time a quest asks for a skill','q3':'When you have three mercs','q4':'When you win a Medium quest with nobody hurt','q5':'When you win a Hard quest with nobody hurt',
-'s1':'When “The first quest” is done','s2':'When “The first contract” is done','s3':'When you first have a good of tier III',
-'p1':'When the first week is over','p2':'The first time you lack the Prestige for an upgrade','p3':'When you reach rung 3, “Noticed”','p4':'When “A name for yourself” is done',
-'i1':'The first time you lack a good that you could make','i2':'The first time you need a good of tier II',
-'b1':'The first time there is no place left for a building','b2':'The first time you can pay for an upgrade','b3':'When a building has every upgrade of tier II',
-'w1':'When a building first reaches tier II','w2':'When a building first reaches tier III',
-'n1':'The first time somebody could level up but lacks Morale','n2':'With the event of the first autumn','n3':'When three needs are served and somebody still lacks Morale',
-'e1':'When your first recruit comes','e2':'The first time nobody has the skill for a job','e3':'The first time a good needs more skill than anybody has',
-'m1':'The first time you lack a good that you cannot make','o1':'When you win your first covered prize','r1':'When you get your first relic','x1':'When you get your first item',
-'c1':'When you become “Noticed”','c2':'When a captive is first fully trained','t1':'When you take in your first captive','t2':'The first time a thrall could level up but lacks Terror',
-'f1':'When “The Market” is done','f2':'The first time two factions quarrel'}
+# Two different things (point 3017). UNLOCK: from when a family stands in the menu; inside it, a path is unlocked when the one before it is done.
+UNLOCK={'q':'From the start','s':'When “The first quest” is done','p':'From the start','i':'When “The first quest” is done','b':'When “Introduction to Fame” is done','w':'When “Introduction to Production” is done',
+'n':'When “Introduction to Fame” is done','e':'When your first recruit comes','m':'When “Introduction to Production” is done','o':'When you win your first covered prize','r':'When you get your first relic','x':'When you get your first item',
+'c':'When you become “Noticed”','t':'When you take in your first captive','f':'When “The Market” is done'}
+# APPEAR: when the game opens a card by itself, once, unless it is completed. Only for a need or a first; every other path just waits in the menu.
+# The designer's: q1, n1, m1 (any good, whether you could make it or not); none for i1 and b1. The others are Claude's.
+APPEAR={'q1':'When the game starts','q2':'The first time a quest asks for a skill','p1':'When the first week is over','p2':'The first time you lack the Prestige for an upgrade',
+'w1':'When a building first reaches tier II','n1':'The first time somebody could level up but lacks Morale','n2':'With the event of the first autumn',
+'e1':'When your first recruit comes','e2':'The first time nobody has the skill for a job','e3':'The first time a good needs more skill than anybody has','m1':'The first time you lack a good',
+'o1':'When you win your first covered prize','r1':'When you get your first relic','x1':'When you get your first item','t1':'When you take in your first captive','t2':'The first time a thrall could level up but lacks Terror','f2':'The first time two factions quarrel'}

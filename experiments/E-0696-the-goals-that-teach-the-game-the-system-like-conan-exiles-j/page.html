@@ -30,7 +30,7 @@ ul.r{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}ul.r li{d
 <section data-t="The families">
 <ul class="ov" id="ov"></ul>
 <h2>Their trees</h2>
-<p>The green line says when the game opens the card by itself. Hard paths have a thick gold edge. In the second view, press a path to finish it, and see how much a player has in front of them. There, a path is open once the one before it is done.</p>
+<p>“Unlocked” is when a family stands in the menu. “Appears” is when the game opens a card by itself; most cards wait in the menu. Hard paths have a thick gold edge. In the second view, press a path to finish it, and see how much a player has in front of them. There, a path is open once the one before it is done.</p>
 <div class="bar"><button id="va">Show everything</button><button id="vp">Play from week 1</button><output id="out"></output></div>
 <div id="trees"></div>
 </section>
@@ -64,12 +64,12 @@ const RULES=[
 ['Some paths go in any order','Numbered steps build on one another. The others, like “Well prepared”, are done in any order, and their card says so. Either way, a step done early counts.','yours; which ones: mine'],
 ['A tutorial first, achievements second','Every step teaches something the player needs to play well. It is never tedious: nothing is counted or repeated.','yours'],
 ['No step forces a way to play','A step says “any Prestige building” or “any good of tier II”, never which one. A building is named only when there is no other for the job, like the Prison.','yours; the wording mine'],
-['The game brings a card up when it is needed','The first time somebody could level up but lacks Morale, the Morale card opens. Every path has such a moment, and it comes once. A path already completed, also in an earlier playthrough, never comes up.','yours; the other moments mine'],
+['Unlocked: it stands in the menu','Each family has its own moment to unlock. Inside a family, a path is unlocked when the one before it is done.','yours; most moments mine'],
+['Appears: the game opens the card','Only when something is needed, or comes for the first time. The first time somebody could level up but lacks Morale, the Morale card opens. The first time you lack a good, the Market’s card opens. It happens once, and never for a completed path. A card that appears early is unlocked with it.','yours; the other moments mine'],
 ['The first quest is active at once','A new game starts with it on screen.','yours'],
 ['Up to five active goals','They stand at the top right with their steps, and pressing one opens its card. A card that comes up becomes active if there is room. The player can put any goal there, or take it away.','yours; how they get there: mine'],
 ['One card at a time','If two moments come in the same week, the second card waits for the next week.','mine'],
-['A family appears with its first card','Until then the menu does not show it.','yours; the moments mine'],
-['A finished path opens the next','Week 1 has “The first quest”, week 2 adds “Introduction to Fame”.','yours; the weeks mine'],
+['A finished path opens the next','In week 1 there are two: “The first quest” and “Introduction to Fame”.','yours; which two: mine'],
 ['Goals are the achievements','There is no second list. The hard paths do that job best.','yours'],
 ['Points','You start with 40. Every path pays 3, hard or not. Any 20 paths bring you to your target of 100, and all '+P.length+' to '+(40+PAY*P.length)+'. So nobody has to keep thralls to reach 100.','the same for all: yours; 3: mine'],
 ['A path pays once','Its points count in every later playthrough.','yours'],
@@ -83,10 +83,10 @@ const N=Object.fromEntries(P.map(p=>[p[0],p])),fam=p=>p[0][0],FN=Object.fromEntr
 const ne=p=>p[2]?p[2].split(' '):[],up=p=>ne(p)[0],pt=p=>PAY,open=p=>ne(p).every(i=>done.has(i)),roots=k=>P.filter(p=>fam(p)===k&&(!up(p)||N[up(p)][0].charAt(0)!==k)),TR=Object.fromEntries(FAM.map(f=>[f[0],f[3]])),BY=Object.fromEntries(FAM.map(f=>[f[0],f[4]]))
 const node=p=>{const o=open(p),d=done.has(p[0]);const al=ne(p).slice(1).map(i=>`<small>also needs “${N[i][1]}”</small>`).join('');if(play&&!o)return `<div class="nd"><button class="card shut ${p[3]?'hard':''}" disabled><b>${p[1]}</b>${p[3]?'<small class="pt">Hard, 3 points</small>':''}not open yet${al}</button></div>`
  const k=P.filter(x=>up(x)===p[0]&&fam(x)===fam(p)),out=[...new Set(P.filter(x=>up(x)===p[0]&&fam(x)!==fam(p)&&BY[fam(x)]).map(x=>FN[fam(x)]))]
- return `<div class="nd"><${play?'button data-i="'+p[0]+'"':'div'} class="card ${d?'done':''} ${p[3]?'hard':''}"><b>${p[1]}</b><small class="pt">${p[3]?'Hard, ':''}${pt(p)} points</small><small class="mo">${p[6]}</small>${p[5]?'<ol>':'<small class="any">In any order:</small><ul>'}${p[4].map(s=>`<li>${s[0]}</li>`).join('')}${p[5]?'</ol>':'</ul>'}${play?'':al}${out.length?`<small>also opens ${out.join(', ')}</small>`:''}</${play?'button':'div'}>${k.length?'<div class="kids">'+k.map(x=>'<div class="kid">'+node(x)+'</div>').join('')+'</div>':''}</div>`}
+ return `<div class="nd"><${play?'button data-i="'+p[0]+'"':'div'} class="card ${d?'done':''} ${p[3]?'hard':''}"><b>${p[1]}</b><small class="pt">${p[3]?'Hard, ':''}${pt(p)} points</small>${p[6]?`<small class="mo">Appears: ${p[6][0].toLowerCase()+p[6].slice(1)}</small>`:''}${p[5]?'<ol>':'<small class="any">In any order:</small><ul>'}${p[4].map(s=>`<li>${s[0]}</li>`).join('')}${p[5]?'</ol>':'</ul>'}${play?'':al}${out.length?`<small>also opens ${out.join(', ')}</small>`:''}</${play?'button':'div'}>${k.length?'<div class="kids">'+k.map(x=>'<div class="kid">'+node(x)+'</div>').join('')+'</div>':''}</div>`}
 function draw(){
  $('#trees').className=play?'play':'';$('#va').setAttribute('aria-pressed',!play);$('#vp').setAttribute('aria-pressed',play)
- $('#trees').innerHTML=FAM.map(f=>{const r=roots(f[0]),shut=play&&!r.some(open);return `<div class="fam" id="f-${f[0]}"><h2>${f[1]}</h2><p class="tr"><b>Appears:</b> ${f[3][0].toLowerCase()+f[3].slice(1)}</p>${shut?'':`<p class="so">${f[2]}</p>`}${shut?'':'<div class="tree">'+r.map(node).join('')+'</div>'}</div>`}).join('')
+ $('#trees').innerHTML=FAM.map(f=>{const r=roots(f[0]),shut=play&&!r.some(open);return `<div class="fam" id="f-${f[0]}"><h2>${f[1]}</h2><p class="tr"><b>Unlocked:</b> ${f[3][0].toLowerCase()+f[3].slice(1)}</p>${shut?'':`<p class="so">${f[2]}</p>`}${shut?'':'<div class="tree">'+r.map(node).join('')+'</div>'}</div>`}).join('')
  const o=P.filter(p=>open(p)&&!done.has(p[0])).length;$('#out').textContent=play?`${40+P.reduce((a,p)=>a+(done.has(p[0])?pt(p):0),0)} points · ${o} open now`:P.length+' paths, '+P.reduce((a,p)=>a+p[4].length,0)+' steps'}
 $('#va').onclick=()=>{play=false;draw()};$('#vp').onclick=()=>{play=true;done.clear();draw()}
 $('#trees').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const i=b.dataset.i,x=b.closest('.tree').scrollLeft,f=fam(N[i]);done.has(i)||done.add(i);draw();const t=$('#f-'+f+' .tree');t.scrollLeft=x;$(`[data-i="${i}"]`).focus({preventScroll:true})}
