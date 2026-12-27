@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Goals that teach the game</title>
-<meta name="claude:search" content="Design proposal for the goals that teach a fantasy company management game: thirteen families, each a tree of small paths that open one another and pay points for making your own character in later games. The trees can be played through; a checklist shows where every feature of the game is taught; the rules and other games are on further tabs.">
+<meta name="claude:search" content="Design proposal for the goals that teach a fantasy company management game: fourteen families, each a tree of small paths that open one another and pay points for making your own character in later games. The trees can be played through; a checklist shows where every feature of the game is taught; the rules and other games are on further tabs.">
 <style>
 @font-face{font-family:Mw;src:url(mw.woff2);font-weight:300 900}
 :root{--pa:#f6ead0;--sh:#fdf6e6;--ink:#2f2015;--so:#6b5238;--ln:#b99a68;--gr:#0c5c3a;--go:#8a5a0c;--on:#175650;--onink:#fff}
@@ -24,7 +24,7 @@ ul.r{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}ul.r li{d
 @media(max-width:820px){.ov li,.ck li,ul.r li,ul.r.g li{grid-template-columns:1fr}.bar{position:static}}
 </style></head><body><main>
 <h1>Goals that teach the game</h1>
-<p class="so">Thirteen families. Each is a tree of small paths, like “The first quest”. A finished path pays points for your own character in later games, and opens the next ones.</p>
+<p class="so">Fourteen families. Each is a tree of small paths, like “The first quest”. A finished path pays points for your own character in later games, and opens the next ones.</p>
 <div class="tabs" role="tablist"></div>
 
 <section data-t="The families">
@@ -69,9 +69,11 @@ const RULES=[
 ['A finished path opens the next','So the player has only a few in front of them. In week 1 there are two: the first quest and the first famous place.','yours, the two mine'],
 ['Some paths need two others','“A captive to order” opens after “Two at a time” and “Taught to obey”.','mine'],
 ['A path has a few goals','Two to five in a row, as it needs. I write them once the trees are right.','mine'],
-['One point a path','You start with 40. Any 60 paths bring you to your target of 100, so nobody has to keep thralls or love every building. All 139 bring you to 179.','100 and 160 yours, 1 mine'],
-['Finished once, for good','The points count in every later game.','yours'],
-['The paths never lock the game','A player can build a Prison before its path is open. When it opens, it is already done and pays at once.','mine'],
+['One point a path','You start with 40. Any 60 paths bring you to your target of 100, so nobody has to keep thralls or love every building. All '+P.length+' bring you to '+(40+P.length)+'.','100 and 160 yours, 1 mine'],
+['A path pays once','Its points count in every later playthrough.','yours'],
+['Every step counts, also when it was done before','The game remembers every deed from week 1. Build a Prison before its path is open, and that step is already done when the path opens. If all its steps are done, it pays at once.','yours'],
+['Steps stay done in every later playthrough','Not only finished paths, but single steps too. A path begun in one company goes on in the next, and the tree stays as open as you left it.','yours'],
+['The paths never lock the game','Everything can be built and done without its path.','mine'],
 ['A menu of its own','An icon in the left column. Each family explains its subject: what Prestige is, and what you need it for.','yours'],
 ['One goal at the top right','The goal now, and how it is done. Pressing it opens its card. The player chooses which path stands there.','yours'],
 ['Show me','A button at the goal goes to the right place and lights it up.','mine'],

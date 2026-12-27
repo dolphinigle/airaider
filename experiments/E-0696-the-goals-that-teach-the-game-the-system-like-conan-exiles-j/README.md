@@ -38,6 +38,12 @@ Round 1, waiting for the designer. **What Conan teaches:** its theme cards teach
 
 **Round 6 (point 2982):** round 5's check only proved that what was on my lists had a place. Two fresh readers went through the 53 buildings one by one and through every other system, then read the corrected list again (`features/gaps-buildings.md`, `gaps-systems.md` hold their first round). About a dozen things were missing (the Prestige buildings' unique bonus as a path of its own, the right skill for a job, who stays home, workers in need buildings, short goods, the materials of each tier, potions and books, odd faction quests, manpower, what is coming) and about 30 paths were wrong, most of them opening before what they cost can be made. Now 139 paths, and `TIP` in `data.py`: the rule each card must explain. `build.py` also stops when a path names a tier before that tier is taught. Taken out until the designer rules: a relic for a people (only in a trade event), the highest favor (its prize is a tier V blueprint). Still open: whether a chest needs the Warehouse (2949).
 
+The bonuses of the Garden, Guild Hall, Archery Range, Exhibit Room and Arena, and the new path "The Bestiary", follow FT-149 (points 2973 to 2979, ruled in another session the same hour): 140 paths, 240 features. Read the newest points before showing a list like this one.
+
+**Round 7 (point 2986):** the families are named by the designer: Morale (was Needs), Manpower (was People), Relics and Items apart; "The fort" is now Buildings (Claude's name). The paper ("What is coming") stands beside the first winter. Fourteen families, 141 paths.
+
+**Steps count retroactively and persist between plays (point 2987, the designer):** this replaces round 1's proposal that an unfinished path starts anew in a new company. So a step must be a deed the game can look up later, never "the next" or "see how": two paths reworded.
+
 **Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.
 
 ## Next

@@ -98,6 +98,7 @@ Prestige | Raise the company's fame; upgrades hold some of it, so free Prestige 
 Prestige buildings (eleven) | Build any of them from the start and staff each with one merc or thrall of the right skill. | nothing | week 1 | EA | pts 1378, 2798, 2874
 The Gate | Upgrade it for +10 / 20 / 30 / 40 Prestige; it needs no worker. | stands from the start | first weeks | EA | pts 1826, 2738
 Unique bonus | Notice that each Prestige building works up to 30% better by one thing in the company: the Garden by kinds of goods made, the Exhibit Room by relics held, the Beast Pens by Morale. | a staffed Prestige building | first weeks | EA | pt 1189; prestige.md
+Bestiary | One menu with a collection each for enemies, places, curios, relics, events, goods, buildings and characters; it is kept across all games. Added after the reading. | the Prestige building that opens each | first weeks | EA | pts 2973-2979; FT-149
 Prestige menu | Scroll the tiers, past and coming, and what uses Prestige now. | nothing | week 1 | EA | pts 2391, 2403
 Small steps | Collect a small prize or +1 manpower on the way to the next tier. | Prestige | week 1 | EA | pts 2391, 2497
 A new Prestige tier | See the company before its new painting, with comments; a named tier, a gift event, harder quests. | Prestige | first weeks | EA | pts 1603, 1604, 2391, 2764

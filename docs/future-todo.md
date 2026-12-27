@@ -1089,11 +1089,13 @@ The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc ar
 The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form of Achievements, like conan exiles. i.e., you have the "goals" on the top right that when done gives you achievement. For example, an achievement path can be to gain prestige. the first goal is build a prestige building, then staff it, etc." and "they, like the ACTUAL achievmeents, rewards character creation points, in a mini roguelite way".
 
 - A path is a row of goals done one after the other; the current goal stands at the top right of the screen.
+- **Every step is tracked retroactively and persists between plays** (point 2987): a deed done before its path opens counts when it opens, and single steps, not only finished paths, stay done in every later company. *Claude's:* so the deeds are tallied from week 1 and kept outside the saves, like the Bestiary (FT-149); a path pays once.
 - A finished path is kept for good, across games, and gives points for the avatar in every later game: from 40 to the target of 100 (points 2920, 2923; [design/new-company.md](design/new-company.md)).
 - It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
 - **A menu of its own, and each card explains its subject** (point 2962): what Prestige is and what it is needed for, before any goal.
 - **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
-- Open: the families, their trees, the points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. The ordinary achievements are FT-002, after Early Access.
+- Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Buildings, Farmland, Industry, Gold and the Market, **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
+- Open: the trees, the points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. The ordinary achievements are FT-002, after Early Access.
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 
