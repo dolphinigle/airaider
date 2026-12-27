@@ -6279,3 +6279,13 @@ Next: the remaining concept art (concept-art.md section 7).
 3159. **The low flowers look right; the Taiga goes through OpenAI and is shown (2026-12-27, the designer, on E-0700 round 28).** "looks ok i think. go ahead and open ai it then demo the result". Done with one paid picture, the front, from the mended full-size whole; the forest and the mountains had not changed.
 
 3161. **The summer Taiga is accepted (E-0700 round 29); its other three seasons are made and shown (2026-12-27, the designer).** "looks good, finally! \o/. ok... go and creaet the other 3 seasons then demo it"
+
+3162. **The Taiga's spring, autumn and winter look right; they are painted at full size by OpenAI (2026-12-27, the designer, on E-0700 round 30).** "yes, very good", to the drafts and to the offer of 12 pictures for about $0.90: a whole view and three layers a season, each whole from its Codex draft, the layers from the finished whole.
+
+3163. **Fog comes in layers: every parallax layer further back is fainter (2026-12-27, the designer).** "just note for fog, the fog should come in layers, so every parallax becomes fainter and fainter"
+
+3164. **The clouds sit higher in the sky (2026-12-27, the designer, on the Taiga's scene).** "(also the cloud should be higher but thats easy to fix)"
+
+3165. **The Taiga's four seasons are accepted and saved; the Mountains are next (2026-12-27, the designer).** "anyways save and record this \o/. then rdy for compact then we do another next." and "lets do mountains next since its probably the most similar one"
+
+3167. **Every panorama starts with a demo on Codex, and the steps are written down precisely (2026-12-27, the designer, before the Mountains).** "as usual start with codex demo / btw before that / can you record all the stpes precisely / the steps*" and "so that you dont make mistakes again". Written: E-0700 `HOWTO.md`; read it whole before each country.
