@@ -4,13 +4,54 @@ A light sheet of paper with a large woodcut in its background, in the subject's 
 
 ![The wolfkin man's paper, behind a merc's facts](../img/concept-art/paper/art-on-paper-wolf.jpg)
 
-**For a few pages only (point 2885):** a unit's page, a production building's page. Everywhere else a woodcut is either decoration, like the newspaper's brown engravings, or in full colour where it serves as interface (point 2886; [ui-language.md](ui-language.md) principle 12 has the three kinds). The designer: "in general, woodchip is preferred as vivid woodchip eg for filling empty space and extra decoration. background woodchip is limtied to just a few pages".
+**For a few pages only (point 2885):** a unit's page, a production building's page. The designer: "background woodchip is limtied to just a few pages". Everywhere else: the kinds below.
 
 **Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **Drawn:** 18, one for each race and gender, two-handed heavy (point 2542; `v6/paper-drawings/`); until the rest are drawn everybody of that race and gender uses it. **To draw:** one for each race, gender and skill or fighting style, 810 in all, the same for merc, thrall and captive: the strip beside it tells them apart (point 2515); the table is written, 810 rows ([E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. The animals are settled (point 2508, below); the style is the woodcut (points 2510, 2516).
 
 **Paper is the whole game's look for reports and lists** (point 2496; [ui-language.md](ui-language.md) principle 12). Done: the goods list (point 2504), the end of the week (point 2529: one brown ink, fainter in the game than in its picture). Next: Morale and Terror (E-0667).
 
 **Beside a picture** (point 2482): a strip printed from a woodblock in the same hand stands between the two, and neither the picture nor the drawing runs under it. How to write and make one: [wood-carvings.md](wood-carvings.md).
+
+## The kinds of woodcut: names and guide (point 2889)
+
+**Colour Woodcut and Sepia Woodcut are the same drawing style; one is coloured, the other is not.** Newspaper Engraving is another style and belongs to the newspaper alone.
+
+| Name | Use it for | Where it is accepted |
+|---|---|---|
+| **Colour Woodcut** | Decoration that serves as interface: dividers, a picture that shows a state | the building tree's dividers, the tug of war on Terror |
+| **Sepia Woodcut** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list, behind a top row | Morale and Terror: the bottom right, the top row |
+| **Newspaper Engraving** | The newspaper only | the paper's week with no events |
+
+A fourth use, the **Background Woodcut**, is the faint one behind the facts, for a few pages only (a unit's page, a production building's page): the rest of this document.
+
+**Colour Woodcut**
+![Colour Woodcut](../img/concept-art/paper/style-colour-woodcut.jpg)
+
+**Sepia Woodcut**
+![Sepia Woodcut](../img/concept-art/paper/style-sepia-woodcut.jpg)
+
+**Newspaper Engraving** (never outside the newspaper)
+![Newspaper Engraving](../img/concept-art/paper/style-newspaper-engraving.jpg)
+
+**How to tell them apart**
+
+| | Colour and Sepia Woodcut | Newspaper Engraving |
+|---|---|---|
+| Lines | bold, swell and taper, carved | thin and even, drawn with a pen |
+| Shade | a few short carved strokes on the dark side | fine parallel lines over every surface, the sky too |
+| Paper | the insides stay mostly empty | nearly all of it covered |
+| Edge | stands free on the sheet, on one ground line; its outline is its edge | a full scene in a box with a thin frame |
+| Subject | few things, large and simple: people at work, a dog, casks, a cart | a whole view with a background |
+| Ink | Sepia: one light warm brown, about #AC7249 on white. Colour: dark brown lines, filled with flat matte inks (red, ochre, green, blue, violet) | one dark brown |
+
+**Asking for one.** Attach the sample picture above of the kind you want, "take only the style", then the scene in two or three plain sentences, then these words:
+
+> An old woodcut, printed from a carved block of wood: bold lines that swell and taper, short carved strokes for the dark sides, white cuts for the light ones. Open and airy: the insides of things stay mostly empty paper, no large filled areas. The things are large, simple and few. They stand free on the empty paper on one ground line, their outer shape is the edge of the picture: no sky, no shading behind them, no frame.
+
+- Sepia ends with: "One ink, a light warm brown, on plain white. No other colour, no words, no letters."
+- Colour ends with: "Dark brown lines, filled with a few flat matte inks, on plain white. No words, no letters."
+- In a mockup sent to the artist, a stand-in is an empty space, or the accepted woodcut itself; the prompt says which.
+- The scene must not look like news, an event or a job to do.
 
 ## Always a woodcut
 
