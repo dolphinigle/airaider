@@ -64,6 +64,10 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Round 9: rewritten as a tutorial (points 3011, 3013).** The designer: the paths that named the ten Prestige buildings were "terrible because they name the buildings", forcing an order; the goals are "a "tutorial" first and "achievement second", it cant be tedious". The same mistake ran through Farmland, Industry, Morale and the hard paths, because rounds 4 to 8 started from "every feature and building has a place". Now 34 paths, 107 steps: "any Prestige building", "any good of tier II"; nothing repeated or counted. New family **Efficiency** (toggles, the designer's); Farmland and Industry became one, **Production** (*Claude's*). Quests stays as accepted. `paths.py` now holds everything (families, triggers, order, explanations); `old-single-steps.py` is the dropped list, nothing reads it. 3 points a path: 20 paths reach 100, all 34 reach 142; the rest to 160 is open.
 
+**Each path has its moment; up to five active goals (point 3014, the designer).** The game brings a path's card up the first time the player needs it (`MOMENT` in `paths.py`), never if it is completed; "The first quest" is active when a game starts; up to five goals stand on screen. The designer's moments: the first quest, Morale lacking for a level (and Side quests after the first quest, 3007); the other 31 are *Claude's*, like one card a week. A family appears with its first path's moment, so there is one system, not two.
+
+**"A great name" is on the page after "A name for yourself": rungs 21 to 25 (point 3015, the designer).** 35 paths, 112 steps, 145 points. Those rungs come with the late game (FT-104).
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).

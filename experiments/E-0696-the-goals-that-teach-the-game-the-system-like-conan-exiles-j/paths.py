@@ -1,22 +1,22 @@
 # The goals: a tutorial first, achievements second (point 3013). Rules for a step: it teaches something needed to play; it never
 # names which building or good to pick when the game leaves that open ("any ..."); no repeating, no counting; never tedious.
-# FAM: key, name, text, what unlocks it, 1 if that is a finished path (else something that happens; the play-through then uses the first path's 'opened by' as a stand-in)
+# FAM: key, name, text. A family appears in the menu with its first path.
 FAM=[
-('q','Quests','The big weekly adventure. Quests bring gold, goods, people and relics. Whoever goes does not work at home that week.','From the start',1),
-('s','Side quests','Requests from clients, filled from home while the squad is away. They are how the goods you make become gold.','When “The first quest” is done',1),
-('p','Prestige','How famous your company is. You need it for upgrades. As it grows it brings prizes, room for more people, and harder quests with better rewards.','From the start',1),
-('i','Production','Your buildings make goods from other goods. You need them for meals, upgrades, quests and clients.','When “The first quest” is done',1),
-('b','Buildings','How to build, and what upgrades and higher tiers give you.','When “Introduction to Fame” is done',1),
-('w','Efficiency','How much a building gets out of the people who work there. It counts for every building.','When “Introduction to Production” is done',1),
-('n','Morale','Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets.','When “Introduction to Fame” is done',1),
-('e','Manpower','Manpower is how many of your people can work at once. A merc takes one, a thrall half.','When your first recruit comes',0),
-('m','Gold and the Market','Gold pays wages, buildings and upgrades. The Market sells what you lack.','When “Introduction to Production” is done',1),
-('o','Fortune','What you win comes covered. It waits on Fortune until you open it.','When you win your first covered prize',0),
-('r','Relics','A relic makes the one who holds it stronger. Everybody can hold one.','When you win your first relic',0),
-('x','Items','An item is used up on somebody: it heals a wound, teaches a skill, or adds a star.','When you win your first item',0),
-('c','Captives','People caught on quests. Train them and sell them, make them thralls, or win them over as mercs.','When you become “Noticed”',0),
-('t','Thralls','Thralls work without a wage and take half the manpower of a merc. But they must be kept under control.','When you take in your first captive',0),
-('f','Factions','Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.','When “The Market” is done',1)]
+('q','Quests','The big weekly adventure. Quests bring gold, goods, people and relics. Whoever goes does not work at home that week.'),
+('s','Side quests','Requests from clients, filled from home while the squad is away. They are how the goods you make become gold.'),
+('p','Prestige','How famous your company is. You need it for upgrades. As it grows it brings prizes, room for more people, and harder quests with better rewards.'),
+('i','Production','Your buildings make goods from other goods. You need them for meals, upgrades, quests and clients.'),
+('b','Buildings','How to build, and what upgrades and higher tiers give you.'),
+('w','Efficiency','How much a building gets out of the people who work there. It counts for every building.'),
+('n','Morale','Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets.'),
+('e','Manpower','Manpower is how many of your people can work at once. A merc takes one, a thrall half.'),
+('m','Gold and the Market','Gold pays wages, buildings and upgrades. The Market sells what you lack.'),
+('o','Fortune','What you win comes covered. It waits on Fortune until you open it.'),
+('r','Relics','A relic makes the one who holds it stronger. Everybody can hold one.'),
+('x','Items','An item is used up on somebody: it heals a wound, teaches a skill, or adds a star.'),
+('c','Captives','People caught on quests. Train them and sell them, make them thralls, or win them over as mercs.'),
+('t','Thralls','Thralls work without a wage and take half the manpower of a merc. But they must be kept under control.'),
+('f','Factions','Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.')]
 # id, name, opened by, hard, in order, steps (text, what its card explains)
 PATHS=[
 ('q1','The first quest','',0,1,[('Pick a quest on the quest board',''),('Choose who goes','Nobody dies on a quest. People can come home hurt.'),('Press End Week',''),('Win a quest','')]),
@@ -27,9 +27,10 @@ PATHS=[
 ('s1','The first contract','q1',0,1,[('Build the Contracts Office',''),('Complete a contract','A client waits five weeks. For 10 gold you get another one instead.')]),
 ('s2','More contracts','s1',0,0,[('Hand over goods a client asks for',''),('Lend a merc to a client for a week','Their own job stands still that week.'),('Buy the Second Notice Board, so that two clients ask at once','')]),
 ('s3','Better clients','s2',0,0,[('Raise the Contracts Office to tier III','Better clients come, and they pay more.'),('Complete a contract for goods of tier III or higher',''),('Complete a contract from a faction','A faction asks only when it likes you a little.')]),
-('p1','Introduction to Fame','',0,1,[('Build any Prestige building','Each needs its own skill. Its card shows which, and who has it.'),('Put somebody to work there','With nobody working there it gives no Prestige.'),('Reach rung 2 of Prestige, “Obscure”','Every rung brings a prize. You can look ahead at all of them.')]),
+('p1','Introduction to Fame','q1',0,1,[('Build any Prestige building','Each needs its own skill. Its card shows which, and who has it.'),('Put somebody to work there','With nobody working there it gives no Prestige.'),('Reach rung 2 of Prestige, “Obscure”','Every rung brings a prize. You can look ahead at all of them.')]),
 ('p2','More Prestige','p1',0,0,[('Build a second Prestige building','Choose one whose own bonus fits your company.'),('Bring any Prestige building’s own bonus to +5%','Each grows with one thing in the company, and its page says which: one with the goods you have made, one with the enemies you have beaten, one with Morale.'),('Raise the Gate to tier II','The Gate gives Prestige with nobody working there.'),('Buy an upgrade that uses Prestige','It uses that Prestige for as long as you keep it. If your upgrades use more than you have, Morale and Terror fall after a few weeks.')]),
 ('p3','A name for yourself','p1',1,1,[('Reach rung 5, “Familiar”','Your Prestige sets how hard quests are. If they get too hard, hold less Prestige.'),('Reach rung 10, “Popular”','Raids begin at rung 6. The paper warns you weeks ahead.'),('Reach rung 15, “Celebrated”',''),('Reach rung 20, “Legendary”','')]),
+('p4','A great name','p3',1,1,[('Reach rung 21',''),('Reach rung 22',''),('Reach rung 23',''),('Reach rung 24',''),('Reach rung 25','')]),
 ('i1','Introduction to Production','q1',0,0,[('Choose what a building makes','The goods lie on tiles, and the work fills them in order.'),('Build another production building','Each makes its own goods.'),('Make a good out of another good','A good’s card shows what it is made from.')]),
 ('i2','Better goods','i1 b2',0,0,[('Make any good of tier II','It needs somebody of skill level 3.'),('End a week with no good running short','When a good runs short, toggles take it first and people get the rest.'),('Make any good of tier III or higher','Tier III goods need skill level 6, tier IV goods level 10.')]),
 ('b1','Introduction to Building','p1',0,0,[('Open a new place above or below the fort','Some buildings must stand on the ground, some under it.'),('Build something there',''),('Move a room','')]),
@@ -55,6 +56,18 @@ PATHS=[
 ('f2','Friends and enemies','f1',0,0,[('Be liked enough to get a faction’s first gift','This takes many weeks.'),('Help one of two factions who are at odds','The other will like you less. The paper tells you when they quarrel.'),('Let a recruit stay who came through a faction’s blueprint','')])]
 # not taught by a goal, and why
 REST=[('Each single building','Its own page says what it does, who works there and what it makes. A goal that names them would force one way to play.'),
-('Raids, weddings, quarrels','Their own events explain them when they come.'),('Menus and screens','Found by using them.'),('The Bestiary','A collection. It is of no use in play.'),
-('Later','“A great name” in Prestige: rungs 21 to 25, once they exist.')]
+('Raids, weddings, quarrels','Their own events explain them when they come.'),('Menus and screens','Found by using them.'),('The Bestiary','A collection. It is of no use in play.'),]
 PAY=3
+# when the game brings a path's card up: the first time the player needs it, never if it is already completed (point 3014).
+# The designer's: q1, n1 (and s1, point 3007). A path is also in the menu once the one before it is done, whichever comes first.
+MOMENT={'q1':'When the game starts','q2':'The first time a quest asks for a skill','q3':'When you have three mercs','q4':'When you win a Medium quest with nobody hurt','q5':'When you win a Hard quest with nobody hurt',
+'s1':'When “The first quest” is done','s2':'When “The first contract” is done','s3':'When you first have a good of tier III',
+'p1':'When the first week is over','p2':'The first time you lack the Prestige for an upgrade','p3':'When you reach rung 3, “Noticed”','p4':'When “A name for yourself” is done',
+'i1':'The first time you lack a good that you could make','i2':'The first time a good runs short',
+'b1':'The first time there is no place left for a building','b2':'The first time you can pay for an upgrade','b3':'When a building has every upgrade of tier II',
+'w1':'When a building first reaches tier II','w2':'When a building first reaches tier III',
+'n1':'The first time somebody could level up but lacks Morale','n2':'With the event of the first autumn','n3':'When three needs are served and somebody still lacks Morale',
+'e1':'When your first recruit comes','e2':'The first time nobody has the skill for a job','e3':'The first time a good needs more skill than anybody has',
+'m1':'The first time you lack a good that you cannot make','o1':'When you win your first covered prize','r1':'When you get your first relic','x1':'When you get your first item',
+'c1':'When you become “Noticed”','c2':'When a captive is first fully trained','t1':'When you take in your first captive','t2':'The first time a thrall could level up but lacks Terror',
+'f1':'When “The Market” is done','f2':'The first time two factions quarrel'}

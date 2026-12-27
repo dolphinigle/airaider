@@ -1092,7 +1092,8 @@ The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc ar
 
 The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form of Achievements, like conan exiles. i.e., you have the "goals" on the top right that when done gives you achievement. For example, an achievement path can be to gain prestige. the first goal is build a prestige building, then staff it, etc." and "they, like the ACTUAL achievmeents, rewards character creation points, in a mini roguelite way".
 
-- A path is a row of goals done one after the other; the current goal stands at the top right of the screen.
+- **Up to five active goals stand at the top right,** with their steps (point 3014: "up to 5 active goals maybe"; it was one). "The first quest" is active when a new game starts.
+- **The game brings a path's card up the first time the player needs it,** unless it is already completed: the first time a merc could level up but lacks Morale, the Morale card opens (point 3014). Every path's moment: E-0696 `paths.py` `MOMENT` (*Claude's* but those two).
 - **Every step is tracked retroactively and persists between plays** (point 2987): a deed done before its path opens counts when it opens, and single steps, not only finished paths, stay done in every later company. *Claude's:* so the deeds are tallied from week 1 and kept outside the saves, like the Bestiary (FT-149); a path pays once.
 - A finished path is kept for good, across games, and gives points for the avatar in every later game: from 40 to the target of 100 (points 2920, 2923; [design/new-company.md](design/new-company.md)).
 - It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
@@ -1100,13 +1101,13 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
 - Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Production (*Claude's*, was Farmland and Industry), Buildings, **Efficiency** (toggles, point 3011), Gold and the Market, **Fortune** (opening chests and the rest, point 3005), **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
 - **A tutorial first, achievements second; never tedious; no step names which building or good to pick, so nobody is forced into one order** (point 3013).
-- **34 paths of 3 or 4 steps, and goals ARE the achievements** (points 2991, 2992): no second list. **Every path pays the same** (point 2998); *Claude's:* 3 points, so any 20 reach 100 and all 34 reach 142; the rest to 160 is open. The list: E-0696 `paths.py`.
+- **35 paths of 3 or 4 steps, and goals ARE the achievements** (points 2991, 2992): no second list. **Every path pays the same** (point 2998); *Claude's:* 3 points, so any 20 reach 100 and all 35 reach 145; the rest to 160 is open. The list: E-0696 `paths.py`.
 - **Some paths go in any order,** like "Well prepared" (point 3001); their card says so. The others are numbered.
-- **Later, with Prestige rungs 21 to 25 (FT-104):** the path "A great name", "reach rung 21...25" (point 3010).
+- **"A great name" follows "A name for yourself": reach rung 21, 22, 23, 24, 25** (points 3010, 3015); it can be finished once those rungs exist (FT-104).
 - **Every step TEACHES something the player needs to play** (point 3010); opening a screen, like the Bestiary, is never a step.
 - **Every family has a trigger that unlocks it** (point 3007): Quests from the start, Side quests after the first quest; the others in E-0696 `paths.py` (*Claude's*).
 - **Accepted: the Quests family** (point 3001); the other families are still to be judged.
-- Open: the other trees, 3 points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. There are no other achievements (point 2992; FT-002 is closed).
+- Open: the other trees, 3 points a path, the name, a gift now as well. Concept art to do: the up to five active goals at the top right, a card that comes up, the menu. There are no other achievements (point 2992; FT-002 is closed).
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 
