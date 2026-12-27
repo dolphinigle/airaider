@@ -1003,7 +1003,7 @@ The designer (D-1103 point 2394, 2026-12-25): "add a v6 todo: there is an option
 
 ## FT-121 — Final phase: draw the enemies that are left (D-1103 point 2402)
 
-**Status:** being done since 2026-12-27 (points 2900 to 2905), folder 1: all splashes, then all sheets, on Codex. How and what is left: [E-0654 HOWTO.md](../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/HOWTO.md).
+**Status:** being done since 2026-12-27 (points 2900 to 2910), folder 1: all splashes, then all sheets, on Codex. How and what is left: [E-0654 HOWTO.md](../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/HOWTO.md).
 
 ## FT-122 — v6: build the Prestige screens
 

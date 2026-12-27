@@ -71,7 +71,7 @@ How it got here: on the API only one enemy of each faction and archetype was dra
 
 **Accepted: "looks fine." (D-1103 point 2735).** Nine Fae splashes are kept with the others (812 drawn). The Fae's names are in `names/fae.json` (`names.py`, Opus, the briefs of the other 35 types from `tools/pools/specs.mts`). `keep.py` now builds on `drawn.json` and only adds: the early rounds' pictures went to the archive on 2026-12-26, and the old version would have taken those enemies for missing and moved their pictures away.
 
-## Versions c and d of the normals (2026-12-27, D-1103 points 2900 to 2905)
+## Versions c and d of the normals (2026-12-27, D-1103 points 2900 to 2910)
 
 The designer: a player meets few enemies a quest and most of them normals, so each normal gets four versions, "ensure the quality of the writing is the same". `more.py` repeats the steps a and b went through, with every old row locked. What the pilot taught:
 
