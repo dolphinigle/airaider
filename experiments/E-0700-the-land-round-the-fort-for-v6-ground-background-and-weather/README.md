@@ -169,11 +169,18 @@ Two takes each, in the scene beside the old forest (Haiku, asked which is pretti
 - **Haiku cannot judge this:** it named the first picture in most pairs whatever it was. The designer's eye decides.
 - On the page: old, New A (P2), New B (W1, slid up to the waterline); and the mountains old and new, since the new hills are busier too (small contrast 20 against 13).
 
-### Round 19: the whole Taiga as one picture, then three calls (point 3131). Step 1 waiting for the designer
+### Round 19: the whole Taiga as one picture, then three calls (point 3131). Its step 1 rejected (point 3132)
 
 **Step 1:** `whole.py` puts the liked layers together on the full canvas (old mountains and forest, the one-piece front, a stand-in sky and lake); that is image 1, the layout; the accepted Taiga picture is image 2, the look. A short prompt (135 words). Codex, 1938 x 812, two takes, page tab "The Taiga, whole". Road at the Gate's line 46 and 50 (wanted 44). **Step 2, after the designer's pick:** front, middle and back, one call each, with the picked picture attached.
 
 A test begun just before (old forest and mountains repainted from their own pictures, `prompts/again-*`) was overtaken by this and not looked at.
+
+### Round 20: the whole Taiga from scratch (point 3132). Waiting for the designer's pick
+
+Only the accepted Taiga picture (the cut-open fort in its land) is attached; about 155 words (`prompts/whole-taiga5.txt`). Codex, 1942 x 809.
+- **Takes 3 and 4** ("a narrow cart track, half as wide as the gate"): 76 to 88 units wide at the front, wanted 44. **Takes 5 and 6**, only that sentence changed ("a slim footpath, just wide enough for one person, about one fiftieth of the picture's width"): 44 and 37. *The name of the thing sets its size.*
+- `pathwidth.py` measures the path, `standin.py` stands the real fort in: through the Gate the path fills about half the opening, in the middle, and meets the floor.
+- On the page: A (5), B (6), each also with the fort. The ground's cut edge lies at 767 units instead of 748, so the picture slides up by about 2% in the scene.
 
 ## Next, in an experiment of its own
 
