@@ -6031,3 +6031,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3031. **Manpower's stretch goal: 10, 20, 30, 40 manpower (2026-12-27, the designer, on E-0696; FT-132).** "then the strech goal isl ike 10 manpower, 20 manpower, 30 manpower, 40 manpower". *Claude's:* the path's name "A bigger company", marked hard, after "The first recruit", whose own number goes from 8 to 6. Now 40 paths, 160 points.
 
 3032. **Gold and the Market is unlocked when "The first quest" is done (2026-12-27, the designer, on E-0696; FT-132).** "gold and market should unlock when quest is done. its one of the early purchase". Its second step is only "Buy something": "just "buy something" instead of "buy something you lack"".
+
+3035. **Fortune's stretch goal: a 5★ treasure chest, a 5★ recruit and a 5★ relic (2026-12-27, the designer, on E-0696; FT-132).** "fortune stretch goal should be : open a 5* treasure chest, 5* recurit,a nd 5* relic". *Claude's:* the path's name "Five stars", any order, marked hard. Now 41 paths, 163 points.

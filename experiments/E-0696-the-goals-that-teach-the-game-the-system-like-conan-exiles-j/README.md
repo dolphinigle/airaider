@@ -94,6 +94,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Gold and the Market is unlocked when "The first quest" is done (point 3032, the designer),** no longer after Introduction to Production.
 
+**Fortune's stretch goal (point 3035, the designer):** open a 5★ treasure chest, a 5★ recruit, a 5★ relic. *Claude's:* its name "Five stars", in any order, marked hard. Now 41 paths, 163 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
