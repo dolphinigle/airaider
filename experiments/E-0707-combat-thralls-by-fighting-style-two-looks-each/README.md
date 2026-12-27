@@ -67,7 +67,7 @@ The chain fills the missing thralls at the level of the rows that exist. The des
 ## Next
 
 - **The designer's yes to the 663 art concepts** (the page's second tab). Then put the point and the words in `art-table.json` under `approved`.
-- After the reset (3 January 2027, 10:34): `draw.sh ID` for the 648 not drawn and for `wolfkin-man~thrall-ranged-unorthodox-2` (the green bracelet is missing), `look.py`; look at the ones with fairies for childlike faces. About 7% of a Codex week.
+- After the reset (3 January 2027, 10:34): `draw.sh ID` for the 648 not drawn and for `wolfkin-woman~thrall-crossbow-2` (her green bracelet is missing), `look.py`; look at the ones with fairies for childlike faces. About 7% of a Codex week.
 - Sprite lines for the 663 sheets, written like E-0646's; about 7% more.
 - When the game reads them: join these rows with E-0564's by `styles.json`. The disposition mapping of D-1253 was made for groups of five and is not redone for groups of two.
 - Old rows only, seen on the way and left: gentle giant (Spirit of nature), wild barbarian and berserker (two-handed heavy, men) and berserker (dual wield, women) each stand in four or five races.
