@@ -2,7 +2,7 @@
 
 How the company's flag is drawn, turned into cloth and put on things. Asked for in D-1103 points 2812, 2817 and 2822; what is left to build is [FT-143](../future-todo.md). The general rules are in [art.md](art.md).
 
-**Status: a placeholder for testing.** The real flag's design, and how a player gets or changes it, is the designer's and still open.
+**Status: a placeholder for testing.** The real flag is a background motif and an emblem, about 100 of each for the player to pick from (point 2902); to design: [new-company.md](new-company.md).
 
 | Flying | Hanging |
 |---|---|

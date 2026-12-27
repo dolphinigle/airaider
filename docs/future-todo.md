@@ -1172,7 +1172,7 @@ The designer, on the middle of the building tree: "just put our FLAG there or so
 
 - **Until then:** the test flag in `v6/flag/`, and how to put it on things: [design/flag-art.md](design/flag-art.md).
 - **Where it goes first:** the middle of the building tree, standing free, no circle round it (E-0685 `prompts/page-tree-2.txt` has a plain red stand-in).
-- **To settle with the designer:** what is on it, and whether the player chooses or changes it.
+- **Ruled (point 2902):** a background motif and an emblem, about 100 of each, chosen at the start.
 
 **Asked for the fort too, the same day (D-1103 point 2817).** "can you make it so it shows the company flag once we get to making it? so just make it a flagpole or something"; "and add this to v6 todo: company flag".
 
