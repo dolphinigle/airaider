@@ -5,7 +5,11 @@
 import sys; A=sys.argv; sys.argv=A[:1]
 import collections,concurrent.futures as cf,functools,glob,json,os,random,re
 H=os.path.dirname(os.path.abspath(__file__)); O=H+'/sprites'; E46=glob.glob('/mnt/work/airaider/1/experiments/E-0646-*')[0]; sys.path.insert(0,E46)
-import table as T, check as C
+import importlib.util
+def byfile(n):
+    """E-0646's own file: other experiments on the path have a check.py too"""
+    p=importlib.util.spec_from_file_location(n+'46',f'{E46}/{n}.py'); m=importlib.util.module_from_spec(p); p.loader.exec_module(m); return m
+import table as T; assert T.HERE==E46; C=byfile('check')
 P=T.P; J=T.J; OLD=T.table
 def put(o,f): os.makedirs(os.path.dirname(f),exist_ok=True); json.dump(o,open(f+'.part','w'),indent=1,ensure_ascii=False); os.replace(f+'.part',f)
 @functools.lru_cache(None)
@@ -80,8 +84,20 @@ def fix(N,rx,rd):
         except SystemExit as e: print('GAVE UP',e,flush=True)
     with cf.ThreadPoolExecutor(N) as ex: list(ex.map(one,L))
     print('END fix')
+def again(N):
+    """the painter's lines for whoever got a new idea after the first lines, or has none -> sprites/art/z-TABLE-n.json"""
+    F={x['id'] for f in glob.glob(O+'/fix/*.json') for x in J(f)}; have={x['id'] for f in glob.glob(O+'/art/*.json') for x in J(f)}; L=[]
+    for t in T.TABLES:
+        I=[s for s in (f'{t}/{i}' for i in new(t)[0]) if s in F or s not in have]; L+=[(f'{O}/art/z-{t}-{i:03}.json',I[i:i+5]) for i in range(0,len(I),5)]
+    L=[z for z in L if not os.path.exists(z[0])]; print(sum(len(b) for _,b in L),'people',len(L),'batches',flush=True)
+    def one(z):
+        try: put(T.write('art',z[1],os.path.basename(z[0])),z[0])
+        except SystemExit as e: print('GAVE UP',z[0],e,flush=True)
+    with cf.ThreadPoolExecutor(N) as ex: list(ex.map(one,L))
+    print('END again',sum(os.path.exists(f) for f,_ in L),'of',len(L))
 if __name__=='__main__':
     c=A[1]; N=int(A[2]) if len(A)>2 and A[2].isdigit() else 6; rx=A[3] if len(A)>3 else ''; rd=A[4] if len(A)>4 else '1'
     if c in('concept','art'): write(c,N,rx)
+    elif c=='again': again(N)
     elif c=='read': read(N,rx,rd)
     elif c=='fix': fix(N,rx,rd)

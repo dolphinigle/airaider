@@ -62,14 +62,18 @@ The prompt was corrected after the pilot of ten (the old life opens with A or An
 
 **All 38 wolfkin men (2026-12-28, point 3218).** The 33 not yet drawn, five at once, about 95 seconds each, no failures. Haiku on all 38: no broken limbs, no text, no crosses, nobody childlike; restraints there. Small differences, all left: some shirts and coats hang open that were ordered closed, the dark tunnel is lit by lanterns, one lion fighter has a second wrist cuff. On the page's first tab. Some wolfkin women were already started when the designer said "no just the men pls": the new ones lie in `raw/pics` (blood-1, dark-1, dual-wield-2, fae-2, fire-2, natural-weapons-2), not looked at and not shown. The shooting teacher (`wolfkin-woman~thrall-crossbow-2`) was drawn again; her bracelet still does not show clearly, and she stays as she is.
 
+**The sprite lines of all 663 (2026-12-28, point 3223: "looks fine. okgo ahead and create tehs prites for everyoen").** `sprites.py` runs E-0646's own briefs, pools and readers from the play folder over these rows: `concept` (eleven ideas each, ten people of a table side by side), `read` and `fix` twice (against each other and everybody already in the table), `again` (the painter's lines), then `sprites_sheets.py final` (rules by code) and `ready` (prompts and inputs for whoever has a splash and no sheet). Two additions of Claude's to the briefs: the restraints stay on in every picture and limit what the hands can do; the sense reader sees the restraints.
+- Named by the readers: 2,863 of 7,293 ideas in round 1 (39%), 1,444 in round 2 (20%), all written again; no third read. Higher than E-0646's 33% and 12%, because here a new idea is held against about 340 people instead of its own group.
+- **What the readers let through and a word search found:** 18 people who rode their animal or dragon (nobody rides), 24 with a kitten, piglet, lamb or other animal's young, 13 "like a baby" or "like a boy". Mended in `sprites/mend.json`. Search for these words after every writing run.
+- **A crash that did not show:** `import check` took another experiment's `check.py`, both reading rounds died at once and the chain went on to the lines. It loads the file by its path now, and `sprites2.sh` stops when a round fails.
+- **Sheets:** `xargs -P 6 ./draw.sh sheet-ID raw/in/template.png raw/in/ID.png` on Codex, about 75 seconds each; `sheetlook.py` (Haiku), figures counted by E-0646 `page/count.py`. A sheet needs its splash: 53 of the 663 now, the rest after the reset.
+
 ## Verdict
 
-The chain fills the missing thralls at the level of the rows that exist. The designer said yes to the pilot pictures (points 3195, 3201); the full art concept table waits for the yes.
+The chain fills the missing thralls at the level of the rows that exist. The designer said yes to the pilot pictures (points 3195, 3201); the full art concept table is accepted (point 3223).
 
 ## Next
 
-- **The designer's yes to the 663 art concepts** (the page's second tab). Then put the point and the words in `art-table.json` under `approved`.
-- After the reset (3 January 2027, 10:34): `draw.sh ID` for all not yet in `raw/pics`, `look.py`; look at the ones with fairies for childlike faces. About 7% of a Codex week.
-- Sprite lines for the 663 sheets, written like E-0646's; about 7% more.
+- **After the reset (3 January 2027, 10:34):** `draw.sh ID` for every id of `art-concepts.json` not in `raw/pics` (609 splashes, about 7% of a week), `look.py`; `wolfkin-woman~thrall-fae-2`'s fairies may look childlike: draw her again first. Then `python3 -B sprites_sheets.py ready` and the sheets of `raw/sp/todo.txt` (about 7% more), `sheetlook.py`.
 - When the game reads them: join these rows with E-0564's by `styles.json`. The disposition mapping of D-1253 was made for groups of five and is not redone for groups of two.
 - Old rows only, seen on the way and left: gentle giant (Spirit of nature), wild barbarian and berserker (two-handed heavy, men) and berserker (dual wield, women) each stand in four or five races.
