@@ -14,7 +14,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## NEXT: read the whole table again against every lesson (point 3046)
 
-**The pilots are accepted** (point 3046): the 28 rooms in the forts and the Library at eight tiers; look, size, prompt and the people's places are settled. **Now, before any bulk drawing:** go through all 404 rows (`layouts.txt` 208 rows and `layouts-below.txt` 196; small things and moods come from E-0648 `rooms.txt`) and mend whatever breaks a lesson below. No drawing in this pass. Read place-art.md "Writing a room's prompt" first, and one building with all its eight rows at a time, never line by line.
+**The pilots are accepted** (point 3046): the 28 rooms in the forts and the Library at eight tiers; look, size, prompt and the people's places are settled. **Now, before any bulk drawing:** go through all 404 rows (`layouts.txt` 208, `layouts-below.txt` 192, and the Smithy's four above ground in `table.txt` and `SMITHY` in `rowspage.py`; small things and moods come from E-0648 `rooms.txt`) and mend whatever breaks a lesson below. No drawing in this pass. Read place-art.md "Writing a room's prompt" first, and one building with all its eight rows at a time, never line by line.
 
 **Each row, asked in this order** (the point says where it was ruled):
 1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
