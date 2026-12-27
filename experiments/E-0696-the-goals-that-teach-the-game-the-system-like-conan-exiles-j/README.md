@@ -96,6 +96,14 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Fortune's stretch goal (point 3035, the designer):** open a 5★ treasure chest, a 5★ recruit, a 5★ relic. *Claude's:* its name "Five stars", in any order, marked hard. Now 41 paths, 163 points.
 
+**Relics has three paths (point 3036, the designer):** The first relic (the room, give one), Better relics (each kind of orb, make one out of two), The finest relics (a 5★ relic, a relic of 5★ Value; the designer's stretch goal). *Claude's:* all names, and Better relics appearing with the first orb. Now 43 paths, 169 points.
+
+**Items is only "build the Warehouse" and "use an item" (point 3037, the designer).**
+
+**Captives (point 3038, the designer):** The captive trade has the Obedience Classroom, built and then used to train (it stood in The first captive), and ends with "Sell a trained captive", a sale by side quest included; after it "A captive request": build the Contracts Office (also in The first contract; it counts at once), fulfill a captive request. Now 44 paths, 172 points.
+
+**Thralls is unlocked when "The first captive" is done (point 3039, the designer).**
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).

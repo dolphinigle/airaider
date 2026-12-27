@@ -6033,3 +6033,11 @@ Next: the remaining concept art (concept-art.md section 7).
 3032. **Gold and the Market is unlocked when "The first quest" is done (2026-12-27, the designer, on E-0696; FT-132).** "gold and market should unlock when quest is done. its one of the early purchase". Its second step is only "Buy something": "just "buy something" instead of "buy something you lack"".
 
 3035. **Fortune's stretch goal: a 5★ treasure chest, a 5★ recruit and a 5★ relic (2026-12-27, the designer, on E-0696; FT-132).** "fortune stretch goal should be : open a 5* treasure chest, 5* recurit,a nd 5* relic". *Claude's:* the path's name "Five stars", any order, marked hard. Now 41 paths, 163 points.
+
+3036. **The Relics family has three paths (2026-12-27, the designer, on E-0696; FT-132).** "relic should have three. first one is just build relic room, give someone a relic. second one is use each type of orb on a relic, and recombinator." The third, the stretch goal: "stretch goal is: have a 5* relic, have a relic with 5* value". *Claude's:* the paths' names. Now 43 paths, 169 points.
+
+3037. **The Items goal is "Build the Warehouse" and "Use an item" (2026-12-27, the designer, on E-0696; FT-132).** "items should jsut be "build the warehouse" and "use an item"".
+
+3038. **The captive trade ends with a sale, and "A captive request" follows it (2026-12-27, the designer, on E-0696; FT-132).** "captive trade last step should be "sell a trained captive" which includes seling via sidequest. after that should have "captive request" which is build contract office, tfulfill a captive requset" / ""train a captive in the obedience classroom" should be part of captive trade instead" / "which add "build the obedience classroom"". So "Build the Contracts Office" stands in two paths, the one exception to no repeated step. Now 44 paths, 172 points.
+
+3039. **The Thralls family is unlocked when "The first captive" is done (2026-12-27, the designer, on E-0696; FT-132).** "thralls should then unlock after "the first captive"".
