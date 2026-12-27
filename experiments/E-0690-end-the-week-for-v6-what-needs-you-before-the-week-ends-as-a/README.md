@@ -63,7 +63,9 @@ Refused (point 2889): "style is wrong", the newspaper's engraving is the newspap
 
 **Picked: E** (point 2892). The three scenes are redrawn in it (`prompts/goth-*`) and are in the mock (round 9); the style documents are finished (E-0692). At the artist: the busy week repaired (`prompts/page-1-busy-fix.txt`) and the calm week (`prompts/page-3-calm.txt`).
 
+**Painted** (Codex, about 2 minutes each): the busy week repaired (`page-1-busy-fix`) and the calm week (`page-3-calm`, the plan's woodcuts named in the prompt as final drawings to copy). What the painter got wrong is mended in code: `tone.py` brings the woodcuts from a darker brown to the plan's sepia, `mend.py` sets "Batlhouse" right (the repaint kept it) and gives the calm week's cloak its fourth star. Final: `raw/pics/page-1-busy-final.png`, `page-3-calm-final.png`, on the page's last two tabs. Both differ from the plan in the same small things: a broken heart for the injury icon, gold leaves on the End Week board.
+
 ## Next
 
-1. The designer's pick of a medieval style, then the three scenes redrawn in it; then the painting's three faults mended, the calm week painted, both shown; then late in the game.
+1. The designer's word on the calm week's painting; then late in the game painted if wanted, the accepted ones saved in `docs/img/concept-art/screens/` with their lines in concept-art.md.
 2. Then, the designer: "once this done we gonna go back to end of week report (the one after the week) and fix the concept art, its too dirty with woodchip iirc": `screens/week-1-merc-company.jpg`, `week-2-thrall-company.jpg` (E-0669) without the faint woodcuts behind the facts, by the three kinds of woodcut (ui-language.md principle 12); content unchanged.

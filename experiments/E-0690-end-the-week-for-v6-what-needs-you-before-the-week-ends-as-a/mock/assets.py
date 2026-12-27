@@ -26,6 +26,6 @@ for n in ('held', 'mood', 'quest'):  # a woodcut in one brown ink
 def wood(f, w):
     im = Image.open(f'raw/pics/{f}.png').convert('RGB'); m = np.asarray(im).min(2) < 215; r, c = np.where(m.any(1))[0], np.where(m.any(0))[0]; im = im.crop((c[0], r[0], c[-1] + 1, r[-1] + 1)); x = np.asarray(im).astype(float); m = x.min(2) < 215; d = 255 - x; ink = np.array([.700, .577, .453]) * 255  # the Morale page's ink over its paper
     im = Image.fromarray(np.clip(255 - d * ((255 - ink) / d[m].mean(0)), 0, 255).astype('u1')); return im.resize((w, round(w * im.height / im.width)), Image.LANCZOS)
-for f in ('goth-gate', 'goth-dog', 'goth-road', *('mural-' + c for c in 'abcdef')): put(f, wood(f, 1180))
-if os.path.exists('raw/pics/page-1-busy.png'): put('paint-1', Image.open('raw/pics/page-1-busy.png').convert('RGB'), 92)  # the artist's page
+for f in ('goth-gate', 'goth-dog', 'goth-road'): put(f, wood(f, 1180))
+for k, f in (('paint-1', 'page-1-busy-final'), ('paint-3', 'page-3-calm-final')): put(k, Image.open(f'raw/pics/{f}.png').convert('RGB'), 92)  # the artist's pages, mended (tone.py, mend.py)
 open('mock/play/data.js', 'w').write('window.P=' + json.dumps(P) + ';\n'); print({k: (v['n'], v['pic'], v['r'], v['sk'][0]) for k, v in P.items()}); print(sum(os.path.getsize(O + f) for f in os.listdir(O)) >> 10, 'KB')
