@@ -4,6 +4,7 @@
 The other seasons keep the same deep rock; only the join above it is painted anew:
   python3 deep.py asks <season front.webp> <summer deep.webp> <id>   -> raw/earth/<id>-ask.png: the season's last 120 units, an empty band down to 250, the summer's deep ground under it
   python3 deep.py lays <season front.webp> <painted.png> <out.webp> <summer deep.webp>
+The paid joins: python3 deep.py askp <season's draft deep.webp> <summer's full-size deep.webp> <id>   -> raw/earth/<id>-ask.png, the draft's join over the full-size rock; then lays
 Units: a picture is 2332 wide, a floor with its slab 91."""
 import sys, numpy as np; from PIL import Image; from scipy import ndimage as N
 OV, TOP, GAP = 120, 852, 250
@@ -12,6 +13,8 @@ if sys.argv[1] == 'ask':
     w, h = 1942, 809; t = strip(sys.argv[2], w); B = Image.new('RGB', (w, h), tuple(int(v) for v in np.asarray(t).reshape(-1, 3).mean(0)*.9)); B.paste(t, (0, 0)); B.save(f'raw/earth/{sys.argv[3]}-ask.png'); print(t.size, B.getpixel((5, 700)))
 elif sys.argv[1] == 'asks':
     B = Image.open(sys.argv[3]).convert('RGB').resize((1942, 809), Image.LANCZOS); t = strip(sys.argv[2], 1942); y = round(GAP*1942/2332); B.paste((255, 0, 255), (0, 0, 1942, y)); B.paste(t, (0, 0)); B.save(f'raw/earth/{sys.argv[4]}-ask.png'); print(t.size, 'empty down to', y)
+elif sys.argv[1] == 'askp':
+    S = Image.open(sys.argv[3]).convert('RGB'); w, h = S.size; D = np.asarray(Image.open(sys.argv[2]).convert('RGB').resize((w, h), Image.LANCZOS), float); k = np.clip((np.arange(h)*2332/w-GAP)/60, 0, 1)[:, None, None]; Image.fromarray((D*(1-k)+np.asarray(S, float)*k).astype('uint8')).save(f'raw/earth/{sys.argv[4]}-ask.png')
 else:
     p = Image.open(sys.argv[3]).convert('RGB'); w = p.width; t = np.asarray(strip(sys.argv[2], w), float); a = np.asarray(p, float); n = len(t); best = None; g = lambda z: N.gaussian_filter(z.mean(2), 1.5)
     T, A = g(t), g(a[:n+12]);

@@ -6303,3 +6303,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3172. **The Mountains have snow in summer too (2026-12-28, the designer).** "just note that this is summer, theres still nsow in summer because mountains". So the old snow on the summit stays in summer, and winter needs clearly more.
 
 3173. **Tier 3 is accepted; its classroom keeps the painted boards (2026-12-28, the designer, on E-0691 round 47).** "the harsh obedience alssorom, the previous one is bette.r just CHANGE the paintings to paintsinfs of restraints instead of apples adn the likes", then "rest is good". Done: the earlier picture with its four boards painted over (round 48). Tier 4 started: its rows gone through, ten rooms drawn, waiting for their look.
+
+3174. **The Mountains are accepted as a moving scene and go to OpenAI whole; both countries get their underground (2026-12-28, the designer).** "mountains is amazing. taiga works. ok go ahead and create underground for both." and "for mountains go ahead and make everything in the opeani" (four seasons, 21 pictures with the Taiga's deep ground, about $1.50).
+
+3175. **The Plains' concept is made again like the Mountains': the path goes straight down, but the land drops only a little; this layout gives the best Gate view (2026-12-28, the designer).** "and we want to redo the concept for plains to be more like mountains, where the path go straight down." / "but not that far down like in mountaisn, just a bit / this procuded the best gate view". The accepted Plains picture (`t-plainsf`) stays the look.

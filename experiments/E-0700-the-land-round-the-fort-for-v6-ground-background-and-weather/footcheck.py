@@ -1,0 +1,7 @@
+"""python3 footcheck.py <mid.webp> <front.webp> [fix]   can one look under the middle layer's foot over the front's edge, at any camera place (the front slides .7 of the camera against it)? fix: the middle runs on down, its last rows turned over, softer"""
+import sys, numpy as np; from PIL import Image; from scipy import ndimage as N
+u = np.asarray(Image.open(sys.argv[1]).convert('RGBA')).astype(float).copy(); F = Image.open(sys.argv[2]).convert('RGBA'); F = F.resize((u.shape[1], round(F.height*u.shape[1]/F.width))); f = np.asarray(F)[..., 3] > 128; h, w = u.shape[:2]; s = 2332/w; top = f.argmax(0)
+def gaps(): m = u[..., 3] > 128; foot = h-m[::-1].argmax(0); return [(c, int(((np.roll(top, -round(c*.7/s))-foot)*s > 1)[abs(round(c*.7/s)):w-abs(round(c*.7/s))].sum())) for c in (-320, -160, 0, 160, 320)]
+print('columns with a gap at camera', gaps(), 'of', w)
+if len(sys.argv) > 3:
+    m = u[..., 3] > 250; foot = h-m[::-1].argmax(0)-round(4/s); foot = N.minimum_filter1d(foot, round(6/s)); end = min(h, round(790/s)); Y = np.arange(h)[:, None]; r = round(60/s); k = Y-foot[None]; src = np.where(k < 0, Y, foot[None]-1-np.where(k % (2*r) < r, k % (2*r), 2*r-1-k % (2*r))); X = np.arange(w)[None].repeat(h, 0); v = u[np.clip(src, 0, h-1), X]; v[..., 3] = np.where(k >= 0, 255, v[..., 3]); v[end:, :, 3] = 0; u = v; print('after', gaps()); Image.fromarray(u.clip(0, 255).astype('uint8')).save(sys.argv[1], quality=94, method=4)
