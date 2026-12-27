@@ -230,3 +230,9 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - `places()` in `from_row.py` dealt people into the middle of the free floor (14 and 86, some 21 and 63). Now fixed places: the usual two at 10 and 90, the seldom others at 21, 77 and 65; a big thing on one side: 10 and 31 at the other edge. All ten pictures fed made again.
 - `demo_row.py` puts the outermost people against the edge by their own width, and cuts the picture to what the fort's frame shows (48 and 27 px of 1536 x 768 lie behind its posts and floors), since the full picture made everybody look 3% further in.
 - **No new drawing:** Kitchen, Guard Post, Crystal Garden, Market and Embassy only had their people moved. **Waiting for the designer.**
+
+### Round 20: the other five at the new size (point 2978)
+
+- One drawing each, plus the Prison's bars and the War Room's table lifted (no shift); the old ones in `raw/pics/old16/`. The zoomed-out test: great hall, chapel, harbour, prison cell, war room, each at the first guess.
+- **War Room 4:** the table takes about 90% of the width and the map about half (it filled the back wall in the earlier drawing), so the table is the eye-catcher, not the map. The white bust is what the eye meets first in the Guild Hall and the Dock.
+- `demo_row.py` stands the decoration in front of a front piece (bars, table), not behind it. **Waiting for the designer.**
