@@ -205,3 +205,9 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **`glance.py`** (a picture at 200 × 100, "what kind of room is this?"): the first Embassy read as a throne room, the scales Market as a market or a court. Now: Market a marketplace, War Room a war room, the Embassy still a throne or audience hall first, its flags seen first.
 - **`glancerows.py`** (only the big thing's words, all 400 rows, against the 53 names): right at first guess 178, in two guesses 232. **`signs.txt`**, one sign a building: 45 of 53 at first guess.
 - **Waiting for the designer:** the 53 signs, on the page. Then the rows are rewritten to them, before any bulk.
+
+### Round 16: the wagon at the side, bigger people (point 2965)
+
+- **Market 3:** two drawings. In words only the wagon filled about half the room; with its bulk drawn as a plain block in the picture fed (`wide` in `from_row.py`: a side place with size `w`) it fills 75% of the width and runs off the right edge and the top. The front strip of floor stays bare; the two usual people stand at the left, the others in front of it.
+- **People:** `SIZE` in `one_room.py` is now 78 / 74 / 70 (x .9: 70% of the room for 185 cm near the front; was 54%), behind a front piece 66. The concept fort by Haiku: 77, 73 and 80% at tiers 2, 3 and 4. `raw/shots/people-size.webp` shows both beside it.
+- The Embassy's picture, drawn for the old size, was given the bigger people without a new drawing. The other eight still show the old size. **On the designer's yes:** the frame page's people (`BIG` in E-0674 page4.html) follow, and all rooms are drawn for the new size.

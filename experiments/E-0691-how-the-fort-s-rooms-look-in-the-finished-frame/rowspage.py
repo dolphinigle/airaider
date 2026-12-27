@@ -19,5 +19,6 @@ def main(out):
     from PIL import Image; os.makedirs(out + '/p', exist_ok=True)
     import shutil
     for k in ['guild-hall-t3', 'shrine-t3', 'embassy-t4', 'market-t3', 'port-t1', 'watchtower-t1', 'prison-t2', 'kitchen-t2', 'war-room-t4', 'garden-t4-below']: shutil.copy(f'{W.H}/raw/shots/{k}-demo.webp', f'{out}/p/{k}.webp')
+    shutil.copy(W.H+'/raw/shots/people-size.webp', out+'/p/people-size.webp')
     os.makedirs(out, exist_ok=True); h = open(W.H + '/rowspage.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False)).replace('/*SIGNS*/', ''.join('<div><dt>{}</dt><dd>{}</dd></div>'.format(b, x[0].upper()+x[1:]+'.') for b, x in (l.strip().split(' | ') for l in open(W.H+'/signs.txt') if '|' in l and l[0] != '#'))); open(out + '/index.html', 'w').write(h); print(len(h)//1024, 'KB')
 if __name__ == '__main__': main(sys.argv[1])

@@ -1,7 +1,7 @@
 """Any room of the 404 straight from its row (layouts.txt, layouts-below.txt), for one_room.py: where the people stand and what stays free come from the main thing's place and size and from the sprites' real widths.
   python3 from_row.py "Shrine 3" "Garden 4 below" ...  -> prompts/solo-<room>-t<n>[-below].txt, raw/plan/<same>.png"""
 import sys, re, rows as W, one_room as O, cast as C; from PIL import ImageDraw, Image
-WIDE = {'s': 26, 'm': 34, 'h': 48, 'w': 66, '': 34}; O.SIZE['back'] = (50, 80)
+WIDE = {'s': 26, 'm': 34, 'h': 48, 'w': 66, '': 34}; O.SIZE['back'] = (66, 82)
 def slug(b, t, below=False): return f"{re.sub('[^a-z]+', '-', b.lower())}-t{t}{'-below' if below else ''}"
 def people(b): return C.five(b, C.cast())
 def width(u, h): q, px = C.sprite(*u); return q.width*.9*h*7.2/(185*px)/14.4   # % of the room
@@ -9,9 +9,11 @@ def places(b, p, z, front, men):   # [(x %, depth, facing)] for the five, and th
     U = people(b)
     if front.startswith('bars'): return [(28, 'back', 'r'), (72, 'back', 'l'), (43, 'back', 'r'), (57, 'back', 'l')][:len(U)], 6, (0, 0)
     if front: return [(x, 'back', 'r' if x < 50 else 'l') for x in ([int(m.strip('b'))/2 for m in men]+[50, 17, 83])], 5, (0, 0)
-    w = WIDE[z]; c = {'M': (50-w/2, 50+w/2), 'B': (50-w/2, 50+w/2), 'L': (0, w), 'BL': (0, w), 'R': (100-w, 100), 'BR': (100-w, 100)}.get(p, (0, 0)); free = [(18, 82)] if p == 'S' else [(1, 99)] if p == 'A' else [q for q in ((1, c[0]), (c[1], 99)) if q[1]-q[0] > 8]
+    side = z == 'w' and p in ('L', 'BL', 'R', 'BR')   # a side thing that fills nearly the whole room: the usual two stand at the free side, the others in front of it
+    w = WIDE[z]; c = (0, 0) if side else {'M': (50-w/2, 50+w/2), 'B': (50-w/2, 50+w/2), 'L': (0, w), 'BL': (0, w), 'R': (100-w, 100), 'BR': (100-w, 100)}.get(p, (0, 0)); free = [(1, 50) if p[-1] == 'R' else (50, 99)] if side else [(18, 82)] if p == 'S' else [(1, 99)] if p == 'A' else [q for q in ((1, c[0]), (c[1], 99)) if q[1]-q[0] > 8]
     D = ['near', 'near', 'far', 'far', 'mid']; P = []
     for i, u in enumerate(U):
+        if side and i == 2: free = [(1, 99)]
         v = width(u, O.SIZE[D[i]][0]); G = [x for a, e in (free if len(free) < 2 else [free[i % 2]]) for x in ([(a+e)/2] if e-a <= v else [a+v/2+k*(e-a-v)/16 for k in range(17)])]
         if i == 0: x = min(G, key=lambda x: abs(x-(free[0][0]+(free[0][1]-free[0][0])*(.5 if len(free) == 2 else .27))))
         else: x = max(G, key=lambda x: min(1.05, min(abs(x-y)/((v+vv)/2) for y, vv in P))*100-abs(x-(100-P[0][0] if len(P) == 1 else 50))*.02)
@@ -22,11 +24,13 @@ def places(b, p, z, front, men):   # [(x %, depth, facing)] for the five, and th
 def row(b, t, below=False):
     r = W.rows(below)[b, t]; (big, p), z = r['big'][0], r['size']; L, d, c = places(b, p, z, r['fk'], r['men']); far = r['open'] == 'far'
     r.update(space=r['space'], big=' ; '.join(x for x, _ in r['big']), say='. '.join(x for x, _ in r['big'])+'.', n=len(r['big']), things=', '.join(r['things']) or 'none', clear=f'{c[0]}-{c[1]}', people=[[x, *O.SIZE[q], int(f == 'l')] for x, q, f in L], deco=[d, 42, 96, 0], pos=p, z=z)
+    r['wide'] = z == 'w' and p in ('L', 'BL', 'R', 'BR'); r['oval'] = (66, 72) if r['wide'] and p[-1] == 'R' else (34, 72) if r['wide'] else None; r['oval'] or r.pop('oval')
     r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
 def floor(r):   # which part of the floor stays empty, and where things may stand
     p = r['pos']; e = 'stays completely empty: nothing stands on it. '
     if r['fk'].startswith('bars'): return f"In front is a narrow strip of empty floor. Then comes a wall across the whole picture with the cell's bars set in it, as in the attached picture: {r['front']}. The bars are slim, nine or ten across, and run up out of the top of the picture. Behind them is the cell, where the four stand; its floor {e}Its beds and things stand along its back and sides. "
     if r['fk']: return f"Near the front stands {r['front']}, as wide and as tall as the plain block in the attached picture; it hides the legs of the people behind it. The floor behind it, and the strip of floor before it, {e}Other things stand further back. "
+    if r['wide']: return f"The front of the floor, right across, {e}The big thing stands right behind it, very close to us. The plain pale block in the attached picture shows its bulk, not its shape: it fills that whole space, about three quarters of the picture's width, is cut off by the {'right' if p[-1] == 'R' else 'left'} edge and goes on up out of the top, so big that we see only part of it. Only a narrow strip of the room is left to see beside it. "
     if p == 'A' or (r['mark'] and p[0] == 'B'): return f'The front of the floor, right across, {e}Everything stands further back, behind those six, with the big thing rising above their heads. '
     if p == 'S': return f'The middle of the floor, where those six stand, {e}The big things stand at the left and right edges and run back from there. '
     a, b = map(int, r['clear'].split('-')); side = f'the whole right part of the room, {100-b}% of its width,' if a == 0 else f'the whole left part of the room, {a}% of its width,' if b == 100 else 'on the left and on the right'; part = 'left side' if a == 0 else 'right side' if b == 100 else 'middle'
@@ -38,7 +42,7 @@ def fore(im, r):   # the front piece in the picture fed, over the people: plain 
     d = ImageDraw.Draw(im); w, h = im.size; ink = (45, 45, 45); y = lambda v: round(O.RY+v*7.2*O.Z)
     if r['fk'].startswith('bars'):
         a, b = [int(v)*w//200 for v in r['fk'].split()[1:]]; f = y(87); d.rectangle([-9, f, w+9, h+9], fill=(205, 205, 205), outline=ink, width=4); [d.rectangle([q, -9, e, f], fill=(165, 165, 165), outline=ink, width=4) for q, e in ((-9, a), (b, w+9))]; [d.rectangle([a+(b-a)*k//10-5, -9, a+(b-a)*k//10+5, f], fill=(120, 120, 120), outline=ink, width=2) for k in range(1, 10)]; d.rectangle([a, f-14, b, f], fill=(120, 120, 120), outline=ink, width=2)
-    else: z = {'s': 26, 'm': 36, 'h': 50, 'w': 84}[r['fz']]; d.rounded_rectangle([w*(50-z/2)/100, y(62), w*(50+z/2)/100, y(91)], 14, fill=(205, 205, 205), outline=ink, width=5)
+    else: z = {'s': 26, 'm': 36, 'h': 50, 'w': 84}[r['fz']]; d.rounded_rectangle([w*(50-z/2)/100, y(56), w*(50+z/2)/100, y(91)], 14, fill=(205, 205, 205), outline=ink, width=5)
 if __name__ == '__main__':
     for a in sys.argv[1:]:
         b, t, *u = re.match(r'(.+) (\d)( below)?$', a).groups(); u = bool(u[0]); r = row(b, int(t), u); s = slug(b, t, u); open(f'{O.H}/prompts/solo-{s}.txt', 'w').write(O.text(r, int(t))); o = f'{O.H}/raw/plan/solo-{s}.png'; O.mark(b, r, int(t), o)
