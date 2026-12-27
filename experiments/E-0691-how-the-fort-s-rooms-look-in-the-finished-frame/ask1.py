@@ -3,7 +3,7 @@ import sys, os, glob, re; from PIL import Image, ImageDraw, ImageFont; H = os.pa
 from concurrent.futures import ThreadPoolExecutor as X
 FT = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 26)
 def one(n):
-    _, s, t = n.split('-', 2)[0], *re.match(r'(?:solo|clean)-(.+)-t(\d)', n).groups(); r = next(v for (b, k), v in O.table().items() if k == int(t) and re.sub('[^a-z]+', '-', b.lower()) == s)
+    _, s, t = n.split('-', 2)[0], *re.match(r'(?:solo|clean|plain|smiths)-(.+)-t(\d)', n).groups(); r = next(v for (b, k), v in O.table().items() if k == int(t) and re.sub('[^a-z]+', '-', b.lower()) == s)
     raw = Image.open(f'{H}/raw/pics/{n}.png').convert('RGB'); im = raw.resize((1774, 888)); d = ImageDraw.Draw(im)
     for k, p in enumerate(r['people']+[r['deco']]): u, v = O.RX+p[0]*14.4*O.Z, min(868, O.RY+p[2]*7.2*O.Z); d.ellipse((u-17, v-17, u+17, v+17), fill='white', outline='black', width=3); d.text((u, v), str(k+1), fill='black', font=FT, anchor='mm')
     q1 = L.ask([im], 'A game room with six numbered white dots. For each dot: is it on walkable ground (floor, rug, path) or on an object, water or a wall? Answer with exactly six lines "number: ground" or "number: what it is on".')

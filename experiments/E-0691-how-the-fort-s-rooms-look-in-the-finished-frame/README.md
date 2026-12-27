@@ -120,3 +120,13 @@ The designer on round 4: the row overspecified ("Behind it", "Open floor"), a ro
 - An example in a shared line gets painted: "a suit of armor ... as tall as they are" put one in the tier 1 smithy. It now names a door and a table.
 - 20 of 24 places open as drawn; four nudged in the row afterwards, 23 of 24 now (the fifth person at tier 1 overlaps an anvil's stump).
 - To watch: the smiths' sprites bring their own anvils, and the artist paints another.
+
+The designer: "overall i think it looks good" (point 2916).
+
+### Round 7: all five outlined, a real decoration (point 2916)
+
+**Same page.** The picture fed (`one_room.py`, `mark`): the room's own five workers with their anvils and a hero's bust on its pedestal, pale, their own lines faint in them, each with a dark outline; drawn from the back forward, so they may overlap.
+
+- **24 of 24 places open as drawn, nothing nudged** (round 6: 20 of 24; round 5's flat white five: three of six at tier 3). Nobody painted in. On tier 1, five plain standing people did as well on the floor (6 of 6), but only the real smiths kept a spare anvil off it; use the room's own workers.
+- "People stand" stays in the row for the reader; the artist sees it in the picture, so the prompt no longer says it. Tier 1's prompt says "with the tools and anvils they bring" where the others say "with everything they hold or work at"; the latter is the shared line.
+- Not solved: tier 3's walls come out violet but clean, asked twice ("scorched by the heat", "blackened by heat and smoke"); tier 3 still has one spare anvil, by the hammer.
