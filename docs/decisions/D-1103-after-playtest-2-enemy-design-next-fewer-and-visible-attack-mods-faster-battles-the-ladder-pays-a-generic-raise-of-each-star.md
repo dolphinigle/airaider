@@ -6325,3 +6325,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3184. **A new kind of country is added: the Wasteland (2026-12-28, the designer).** "also we are adding a new biome: wasteland. pls als propose its concepta rt". Three ideas proposed (E-0700 round 35): an old battlefield, a dried-up sea, a land burnt by a spell. What it does in play and where it lies on the map: 3181; its events: 3182.
 
 3185. **The Mountains' ground and underground must join without a line (2026-12-28, the designer).** "for mountains, the connection from ground floor to the basement is broken? i see a line." Mended in all four seasons (E-0700 round 35).
+
+3188. **The principle for every land: the road goes down (2026-12-28, the designer).** "B is best for plains. pls record this principle about road going down, its a good principle." The Gate stands at the top of a rise, on a narrow strip of ground; right behind it the land drops (much in the Mountains, a little in the Plains) and the whole country lies open below; the road starts at the Gate and goes straight over the edge. The Plains are draft B (`whole-plains8`).
+
+3189. **The Wasteland: the burnt spell (C) is the best idea, but not great yet (2026-12-28, the designer).** "wasteland: C is best but still not great. can you make it pretty or otherworldy or cool looking". So a land broken by magic, made strange and beautiful; the battlefield and the dried-up sea are dropped.

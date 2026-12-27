@@ -306,6 +306,10 @@ The designer: "codex gets my accepted mountains picture". `whole-mountains1`, `w
 - **The Wasteland, proposed:** three ideas as whole drafts (Codex, free, the full-size Mountains attached for style and layout): A an old battlefield (`whole-wasteA2`), B a dried-up sea (`whole-wasteB2`), C a land burnt by a spell (`whole-wasteC1`). A and B had grass up to 1.5 persons and were mended the same way.
 - **Waiting on the designer:** the Plains' pick, the Wasteland's idea.
 
+### Round 36, under way: Plains B in layers, three bolder Wastelands (points 3188, 3189)
+
+"B is best for plains. pls record this principle about road going down, its a good principle. wasteland: C is best but still not great. can you make it pretty or otherworldy or cool looking". The state and the next commands: HOWTO.md, "Where the countries stand". The page's live version is `1798394147-baf9`.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
