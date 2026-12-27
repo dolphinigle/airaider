@@ -7,7 +7,7 @@ PATHS=[
 ('q5','The nightmare','q4',1,[('Buy the Nightmare Map in a Map Room of tier IV','q13'),('Win a nightmare quest','q13'),('Win a nightmare quest with nobody hurt','')]),
 ('s1','The first request','i1',0,[('Build the Contracts Office','s1'),('Hand over goods a client asks for','s1'),('Buy the Second Notice Board, so that two clients ask at once','s2'),('Lend a merc to a client for a week','s3')]),
 ('s2','Every kind of client','s1',1,[('Fill a request from one of the nine factions','s6'),('Fill a request for goods of tier III or higher','s4'),('Train and hand over a captive a client asks for','s5'),('Fill two requests in one week','')]),
-('p1','The first famous place','',0,[('Build any Prestige building','p1'),('Put somebody to work there','p1'),('Reach a step of Prestige that brings a treasure chest','p2'),('Open the chest','p2')]),
+('p1','Introduction to Fame','',0,[('Build any Prestige building','p1'),('Put somebody to work there','p1'),('Reach a step of Prestige that brings a treasure chest','p2'),('Open the chest','p2')]),
 ('p2','What makes it better','p1',0,[('Raise the one thing that makes your Prestige building better','p19'),('Build a second Prestige building','p3'),('Open a page of the Bestiary','p20'),('Find something new for it','p20')]),
 ('p3','A name for yourself','p1',0,[('Become “Noticed”, the third name','p5'),('Buy an upgrade that uses Prestige','p6'),('Raise the Gate','p4'),('Become “Recognized”, the sixth name','p18'),('Beat raiders in your own rooms','q11')]),
 ('p4','More famous places','p2',0,[('Keep a gardener in the Garden','p7'),('Keep a steward in the Guild Hall','p8'),('Keep a keeper in the Beast Pens','p9'),('Keep a librarian in the Reading Room','p11'),('Keep an archaeologist in the Exhibit Room','p12')]),
