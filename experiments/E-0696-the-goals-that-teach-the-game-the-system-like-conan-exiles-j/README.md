@@ -86,6 +86,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **A better life, and the levels after it (point 3028, the designer):** buy an upgrade for a new good, stop serving a good, someone reaches level 7; then a path of its own, levels 10, 15, 20 (*Claude's:* its name "Rising higher", marked hard). *Claude's:* "Growing better" went, as it ended at level 10 too; its lesson is now in "Looking for a skill".
 
+**The first recruit (point 3029, the designer):** it has "build an inn" (tier I's name in v6 is the Hostel) and "have people worth 8 manpower" in place of "as many people at work as your manpower allows". 8 is *Claude's*: about level 5 in the core table, and two rooms of beds.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
