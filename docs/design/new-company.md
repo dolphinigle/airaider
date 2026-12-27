@@ -2,22 +2,11 @@
 
 **The one place for how a game begins** (D-1103 point 2898): the scenario, the difficulty, character creation (the avatar), the companions, the home on the map, the name and the flag. It replaces the Scenarios and Avatar page (in git before 2026-12-27: `docs/design/scenarios-avatar.artifact.html`) and the notes that were spread over future-todo, the blueprint and other pages; they point here. The numbered points are D-1103's, with the designer's exact words; the older decisions stay as records.
 
-**Status, 2026-12-27:** the big picture is ruled (point 2902). The parts are now designed **one by one, the avatar last** ("thats going to be hard one to design"). What stands under "Ruled" is the designer's; **"Proposed" is Claude's and waits.** The screens come after the system (points 2567, 2879). Page with a playable try-out: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX (E-0693 `page/`).
-
-| Part | State |
-|---|---|
-| Scenario | one for now; what others may change is future work, listed below |
-| Difficulty | done, nothing to design |
-| Home | **decided** (2908) |
-| Name and flag | **decided** (2908) |
-| Rolling | **decided:** the game's own ticket roll, one system for you and the companions (2904, 2909, 2912) |
-| You, creating from scratch | now |
-
-System only: no lists of content and no drawing until the whole system is agreed (point 2904).
+**Status: the system is ACCEPTED (2026-12-27, point 2925), every part of it.** Only one scenario for now. **Next: the concept art of its screens,** see "For the concept art" below. Page with a playable try-out: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX (E-0693 `page/`; the try-out is a rough form for the rules, not a screen).
 
 ## The start, in order
 
-Everything is filled in when it opens; one click begins (proposed; the one-click start was goal A4).
+Everything is filled in when it opens; one click begins (2925).
 
 | | What the player does | Whose |
 |---|---|---|
@@ -38,7 +27,7 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 ### The avatar
 
 - **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
-- **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks (body type and the rest) are free input (904; Claude's reading: also after a roll, since they change no stats).
+- **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks are free (904; Claude's reading: also after a roll, since they change no stats).
 - **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; about **160** with the very hard achievements (2923); one pool.
   - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919); only the character traits' 5 is carried over:
 
@@ -65,6 +54,15 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 - **A roll is a ticket, opened on the spot:** "just reuse ticket rolling in the game" (quests.md "Tickets"; `newMerc`). Free and as often as the player likes (904, 906), one person at a time, no AI (2902).
 - **The player can filter for two things: gender and race.**
 - The filter is set for each person and always holds. Your ticket promises **one skill of 4★ or more, any skill**: no forced combat skill (v5's founder has one). A unit without a combat skill fights with its improvised attack (D-0631). The companions' tickets are plain, but one promises Cooking and the other Leadership, at any star (v5's `starterSkills`). What a recruit's AI call picks (background, style, move, archetype) the engine picks, as with the AI off. Everything shows at once, no covers as in the foyer, since a player may roll fifty times. Whoever is rolled away is gone.
+
+### Creating yourself from scratch (2925)
+
+- **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, fighting style, move, name and title. **The face is only a picture and no part of this system** (2914).
+- **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
+- Points not spent are lost; below zero the game can't begin.
+- **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 56 points.
+- **Goals and achievements raise only these points, never the rolls.** For comparison: a roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693).
+- **Your last self is offered again** in the next game: voice, name and title, the points to spend anew.
 
 ### The companions
 
@@ -111,21 +109,17 @@ Everything is filled in when it opens; one click begins (proposed; the one-click
 
 The designer's first words (2026-11-17): "scenario can be that your setting is an abandoned prison and the mercenary theme is military company. so your rooms are themed after the keyword (eg kitchen becomes field kitchen), and since its abadndoned perison, the prestige rewards become mostly captive tickets (prisoners found inside the prison still alive). this is for adding replayability. should allow ai to generate the settings too"
 
-## Proposed (Claude's, to be judged): creating from scratch
+## For the concept art (next)
 
-1. **Who you are is free:** gender, race (with its small plus and minus), voice (one of 165, E-0684), background, fighting style, move, name and title. The face is only a picture and no part of this system (2914); it is picked from the finished people (5,501 splashes, E-0564 and E-0646).
-2. **What you can do costs points** (ruled 907): skills, attributes, traits, one pool.
-3. Points left over are lost; below zero the game can't begin.
-4. **A merc's own limits on traits:** up to three of character, **three of body (ruled 2914, for every unit in v6;** in rolls as rare as now: 0 to 3 at 70, 25, 4, 1%, Claude's), one mood. The most one can get back on day one is 56 (four attributes at 5, Very ugly, two more bad bodies, Depressive), so 96 to spend on one skill and little else; uncapped as ruled (910).
-5. **40, 100, 160** (ruled 2920, 2923). A roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693). So at first creating is for who wants one exact person; at the target it equals a lucky roller's best, and past it no roll keeps up.
-6. **Goals and achievements raise only this budget, never the rolls.**
-7. **Your last self is offered again** in the next game: voice, name and title, the points to spend anew.
-
-For scenarios, later: the best first ten weeks are not the same in any two, and a card shows what it changes in signs, not a text.
+- **What to draw:** the whole start: scenario, difficulty, you (roll, or create from scratch), companions, home on the map, name and flag, Begin. First rough layouts of the whole start side by side for the designer (one screen or several steps is open), then a mock, then painted whole (concept-art.md; [art-on-paper.md](art-on-paper.md)). Numbers of points need a home that is not a form of plus and minus buttons: "You is LAST, thats going to be hard one to design" (2902).
+- **Where a roll shows** (2909): one person at a time, everything at once, no covers, a filter for gender and race, its own die; the player may roll fifty times. Accepted cards to start from: the reveal's and Who stays (`opening/`), the unit's page (`merc/`).
+- **People to show:** `/mnt/work/airaider/airaider-splash-v6/keyed/<race>-<gender>/<id>.webp`; the splash is the left part of the sheet (to about 940 of 1,254 pixels), the four faces the right (E-0693 `gather.py` cuts it). Names, skills and archetypes in E-0564 `tables/`; lines in E-0684 `final/`.
+- **The map** is not painted for v6 yet: "World map, whole screen" is on the list too. The home step and it go together.
+- **The flag's** 100 motifs and 100 emblems: lists and drawings still to do; a few stand-ins are enough for the screen. Method: [flag-art.md](flag-art.md).
 
 ## Open
 
-- How many handmade scenarios to ship after the first.
+- How many handmade scenarios to ship after the first. For them: the best first ten weeks are not the same in any two, and a card shows what it changes in signs, not a text (Claude's).
 - A sheet for a look that does not suit the best skill: about 1,208 looks have a sprite sheet so far.
 - What "self-insert" adds beyond name, title, look and voice: perhaps a line about yourself that the AI reads.
 - Small, for later: rule twists as settings ("no captives"); a scenario where the avatar's 5★ injury ends the game (Battle Brothers); an avatar who starts as a captive; a new race for a scenario costs a full art set, so perhaps only new words for an old one; the save shows its lowest difficulty; old avatars turning up as recruits.

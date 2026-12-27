@@ -157,7 +157,7 @@ In the currency brainstorm (design/currency.md, D-0965) the designer kept items 
 
 ## FT-017 — Scenarios: a setting and a company theme for each game, replacing per-building theming
 
-**Moved (2026-12-27, D-1103 point 2898): everything is in [design/new-company.md](design/new-company.md)**, the one document for starting a new company: the scenario and all it may change, the difficulty, your own merc, the companions, the home on the map, the name and the flag. **Status:** the system is proposed there and waits on the designer; then the screens (point 2567), then v6 builds it. Early Access has the picker with one scenario (point 905). Not to forget when it is built: v5's theme menu on each building goes with it (D-0969).
+**Moved (2026-12-27, D-1103 point 2898): everything is in [design/new-company.md](design/new-company.md)**, the one document for starting a new company: the scenario and all it may change, the difficulty, your own merc, the companions, the home on the map, the name and the flag. **Status:** the system is accepted (point 2925); next its screens' concept art (point 2567), then v6 builds it. Early Access has the picker with one scenario (point 905). Not to forget when it is built: v5's theme menu on each building goes with it (D-0969).
 
 ## FT-018 — Events that involve certain mercs, and merc comments on the week's event
 

@@ -11,7 +11,7 @@
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
 | Later | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options |  | v5 has no art here, only words. Later (pt 2879) | shell.tsx:551 |
-| **To do** | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin |  | TODO, KEY (pt 2879), once the system is agreed: docs/design/new-company.md. v5 has only name and difficulty | shell.tsx:579 |
+| **To do** | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin |  | TODO, KEY (pt 2879), NEXT: the system is accepted (pt 2925), docs/design/new-company.md "For the concept art". v5 has only name and difficulty | shell.tsx:579 |
 | **To do** | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers |  | Serves save, load, settings and all small questions (pt 2567) | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
 | Needs none | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty |  | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
 | **To do** | Goals at the top right | The goal now, what it asks, ticked when done; the next one |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip. KEY (pt 2879) | common.tsx:70 |
