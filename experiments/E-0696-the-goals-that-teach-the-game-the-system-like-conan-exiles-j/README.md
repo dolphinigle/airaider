@@ -36,6 +36,10 @@ Round 1, waiting for the designer. **What Conan teaches:** its theme cards teach
 
 **Round 5 (point 2972):** round 4 hid side quests in one path and never went building by building. `data.py` now has thirteen families and 125 paths. `build.py` stops unless every one of the 239 features, the 53 buildings (E-0685 `data.js`) and the 232 upgrades (`docs/design/place-rooms.md`) has its place, and no path opens before what its building is built after. New tab "Every building". One point a path makes 40 to 165; any 60 reach 100. `look.mjs`: all 125 play through. Paths open at once: 11 to 12 when the oldest are done first, about 26 (worst 39) in a random order, so the menu may still be too much: asked.
 
+**Round 6 (point 2982):** round 5's check only proved that what was on my lists had a place. Two fresh readers went through the 53 buildings one by one and through every other system, then read the corrected list again (`features/gaps-buildings.md`, `gaps-systems.md` hold their first round). About a dozen things were missing (the Prestige buildings' unique bonus as a path of its own, the right skill for a job, who stays home, workers in need buildings, short goods, the materials of each tier, potions and books, odd faction quests, manpower, what is coming) and about 30 paths were wrong, most of them opening before what they cost can be made. Now 139 paths, and `TIP` in `data.py`: the rule each card must explain. `build.py` also stops when a path names a tier before that tier is taught. Taken out until the designer rules: a relic for a people (only in a trade event), the highest favor (its prize is a tier V blueprint). Still open: whether a chest needs the Warehouse (2949).
+
+**Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.
+
 ## Next
 
 The designer's word on the families, the trees and the name; then each path's goals and each family's text; then the concept art.

@@ -40,8 +40,8 @@ ul.r{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}ul.r li{d
 <div id="blds"></div>
 </section>
 
-<section data-t="Every feature" hidden>
-<p>Read out of the game’s code and all design pages: <span id="nf"></span> features. Each one is either taught by a path or stands at the end with the reason why not.</p>
+<section data-t="What each path explains" hidden>
+<p>What the player does, and the rule its card must make clear.</p>
 <div id="taught"></div>
 <h2>Not taught by a path</h2><ul class="ck" id="rest"></ul>
 </section>
@@ -69,7 +69,7 @@ const RULES=[
 ['A finished path opens the next','So the player has only a few in front of them. In week 1 there are two: the first quest and the first famous place.','yours, the two mine'],
 ['Some paths need two others','“A captive to order” opens after “Two at a time” and “Taught to obey”.','mine'],
 ['A path has a few goals','Two to five in a row, as it needs. I write them once the trees are right.','mine'],
-['One point a path','You start with 40. Any 60 paths bring you to your target of 100, so nobody has to keep thralls or love every building. All 125 bring you to 165.','100 and 160 yours, 1 mine'],
+['One point a path','You start with 40. Any 60 paths bring you to your target of 100, so nobody has to keep thralls or love every building. All 139 bring you to 179.','100 and 160 yours, 1 mine'],
 ['Finished once, for good','The points count in every later game.','yours'],
 ['The paths never lock the game','A player can build a Prison before its path is open. When it opens, it is already done and pays at once.','mine'],
 ['A menu of its own','An icon in the left column. Each family explains its subject: what Prestige is, and what you need it for.','yours'],
@@ -88,8 +88,7 @@ function draw(){
 $('#va').onclick=()=>{play=false;draw()};$('#vp').onclick=()=>{play=true;done.clear();draw()}
 $('#trees').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const i=b.dataset.i,x=b.closest('.tree').scrollLeft,f=fam(N[i]);done.has(i)||done.add(i);draw();const t=$('#f-'+f+' .tree');t.scrollLeft=x;$(`[data-i="${i}"]`).focus({preventScroll:true})}
 $('#ov').innerHTML=FAM.map(f=>`<li><b><a href="#f-${f[0]}">${f[1]}</a></b><span>${f[2]}</span><span>${P.filter(p=>fam(p)===f[0]).length} paths, ${after(f[0])}</span></li>`).join('')
-$('#nf').textContent=P.reduce((a,p)=>a+p[4].length,0)+REST.reduce((a,r)=>a+r[2].length,0)
-$('#taught').innerHTML=FAM.map(f=>`<h2>${f[1]}</h2><ul class="ck">${P.filter(p=>fam(p)===f[0]).map(p=>`<li><b>${p[1]}</b><span>${p[4].join(' · ')||'a harder step of the path before it'}</span></li>`).join('')}</ul>`).join('')
+$('#taught').innerHTML=FAM.map(f=>`<h2>${f[1]}</h2><ul class="ck">${P.filter(p=>fam(p)===f[0]).map(p=>`<li><b>${p[1]}</b><span>${p[2]}${p[5]?`<small>${p[5]}</small>`:''}</span></li>`).join('')}</ul>`).join('')
 $('#blds').innerHTML=BLD.map(([t,L])=>`<h2>${t}</h2><ul class="ck">${L.map(([n,ps,us])=>{const g={};us.forEach(([u,i])=>(g[i]=g[i]||[]).push(u));return `<li><b>${n.replace("'",'’')}</b><span>${ps.map(i=>N[i][1]).join(' · ')}<small>${Object.entries(g).map(([i,u])=>u.join(', ').replaceAll("'",'’')+' → '+N[i][1]).join('<br>')}</small></span></li>`}).join('')}</ul>`).join('')
 $('#rest').innerHTML=REST.map(r=>`<li><b>${r[0]}</b><span>${r[1]?r[1]+' ':''}<span class="so">${r[2].join(' · ')}</span></span></li>`).join('')
 $('#rules').innerHTML=RULES.map(r=>`<li><b>${r[0]}</b><span>${r[1]}</span><span class="${r[2]==='mine'?'m':'y'}">${r[2]}</span></li>`).join('')
