@@ -56,6 +56,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Some paths go in any order (point 3001, the designer, "eg well prepared").** `ORDER` in `paths.py` names the 18 whose steps build on one another (*Claude's* choice); the other 24 say "In any order" on their card.
 
+**The word is "faction", never "people" (point 3002, the designer asked).**
+
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
 
 **Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.

@@ -6,7 +6,7 @@ PATHS=[
 ('q4','Hard quests','q3 b3',0,[('Buy the Danger Map in a Map Room of tier III','q9'),('Win a Hard quest','q9'),('Beat a complication with the item made against it','q12')]),
 ('q5','The nightmare','q4',1,[('Buy the Nightmare Map in a Map Room of tier IV','q13'),('Win a nightmare quest','q13'),('Win a nightmare quest with nobody hurt','')]),
 ('s1','The first request','i1',0,[('Build the Contracts Office','s1'),('Hand over goods a client asks for','s1'),('Buy the Second Notice Board, so that two clients ask at once','s2'),('Lend a merc to a client for a week','s3')]),
-('s2','Every kind of client','s1',1,[('Fill a request from one of the nine peoples','s6'),('Fill a request for goods of tier III','s4'),('Train and hand over a captive a client asks for','s5'),('Fill two requests in one week','')]),
+('s2','Every kind of client','s1',1,[('Fill a request from one of the nine factions','s6'),('Fill a request for goods of tier III or higher','s4'),('Train and hand over a captive a client asks for','s5'),('Fill two requests in one week','')]),
 ('p1','The first famous place','',0,[('Build any Prestige building','p1'),('Put somebody to work there','p1'),('Reach a step of Prestige that brings a treasure chest','p2'),('Open the chest','p2')]),
 ('p2','What makes it better','p1',0,[('Raise the one thing that makes your Prestige building better','p19'),('Build a second Prestige building','p3'),('Open a page of the Bestiary','p20'),('Find something new for it','p20')]),
 ('p3','A name for yourself','p1',0,[('Become “Noticed”, the third name','p5'),('Buy an upgrade that uses Prestige','p6'),('Raise the Gate','p4'),('Become “Recognized”, the sixth name','p18'),('Beat raiders in your own rooms','q11')]),
@@ -40,8 +40,8 @@ PATHS=[
 ('t1','The first thrall','c1',0,[('Make a captive a thrall in the Thrall Exercise Yard','t1'),('Give a thrall a job','t2'),('Teach a thrall a skill','t4'),('Win a quest with a thrall in the squad','t5')]),
 ('t2','Under control','t1',0,[('Put a torturer to work in the Torture Room','t3'),('Put a punisher to work in the Whipping Yard','t6'),('Put an overseer to work in the Guard Post','t7'),('Build another room of the Prison','t13'),('Buy locks, irons or lanterns against escapes','t12')]),
 ('t3','Terror','t2',1,[('Serve the Thrall Mess','t8'),('Serve the Discipline Yard','t10'),('Serve the Captive Yard','t11'),('Give a thrall the Terror their next level asks for','t8'),('Let two teach the same thrall','t14')]),
-('f1','The first gift','m1',0,[('Build the Envoy’s Office','f1'),('Put an envoy to work there','f1'),('Send a people a wagon of gifts','f1'),('Win a quest a people asked you for','f2')]),
-('f2','Friends and enemies','f1',1,[('Get a gift from one of the peoples','f3'),('Win a people’s quest with the one kind of person it needs','f7'),('Help one of two peoples who are at odds','f4'),('Find a recruit with a people’s blueprint','f5')])]
+('f1','The first gift','m1',0,[('Build the Envoy’s Office','f1'),('Put an envoy to work there','f1'),('Send a faction a wagon of gifts','f1'),('Win a quest a faction asked you for','f2')]),
+('f2','Friends and enemies','f1',1,[('Get a gift from one of the factions','f3'),('Win a faction’s quest with the one kind of person it needs','f7'),('Help one of two factions who are at odds','f4'),('Find a recruit with a faction’s blueprint','f5')])]
 GONE={'q6':'the designer: useless','q4':'the designer: obvious','c6':'a second trafficker works like the second recruiter','x6':'the great vault only makes the Warehouse better'}
 # paths whose steps build on one another; all others are done in any order (the designer's example: Well prepared)
 ORDER='q1 q3 q4 q5 s1 p1 p6 n2 e2 b2 b4 i2 m1 r1 c1 c2 t1 f1'.split()
