@@ -6201,3 +6201,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3119. **The panoramas are paid for at quality high, never max, and only after the designer says go (2026-12-27, the designer).** "no we just want high. max is not worth it for us" / "but later after i said go"
 
 3120. **All the ground in front of the lake moves together with the near land (2026-12-27, the designer).** "uh how about the ground in FRONT of the lake? thats part of parallax no?" / "youre wrong. when i scroll around the taiga moving the ground in front of the lake doesnt move as fast". The designer was right: the lake's near shore was painted in the far forest's layer and lagged. *Claude's reading:* it should move with the meadow, so the near land now reaches to the water.
+
+3122. **The movement of the near land is right; the far forest and the mountains are painted from blocks too, on Codex (2026-12-27, the designer, on E-0700 round 15).** "ok everything looks fine. go ahead and paint"
