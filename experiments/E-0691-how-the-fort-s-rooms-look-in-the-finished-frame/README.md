@@ -12,12 +12,12 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NOW: tiers 1 to 3 are accepted (point 3173); ten rooms of tier 4 are drawn and wait for the designer's look
+## NOW: all four tiers are drawn; tier 4 but for its first eleven rooms waits for the designer's look (point 3200)
 
-On top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT (names: `raw/r49.names`). The one thing asked after "rest is good", the boards of tier 3's Obedience Classroom, is done the way they asked and on the page. Next, on the designer's word only:
-1. What they say of the ten: fix the row, then draw anew. The Great Hall is drawn again already, above and below (round 49): above ground accepted (point 3179), below ground waits.
-2. The rest of tier 4: every room without a `raw/pics/solo-*-t4*.png`, and the Gate, whose old picture still has a road. Its rows were gone through in round 48. The Embassy below needs `PIC:banners9` in its queue line.
-3. Two old, accepted pictures share their main thing with another tier: the Port (red-sailed ship, tiers 3 and 4) and the Alchemy Lab below (round flask, tiers 1 and 4). The designer's to say.
+Tiers 1 to 3 are accepted, and of tier 4 the first eleven (names: `raw/r49.names`, `raw/r50.names`) and the fourteen older pictures. The other 77 (`raw/r52.names`) are new, on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
+1. What they say of tier 4: fix the row, then draw anew.
+2. Two old, accepted pictures share their main thing with another tier: the Port (red-sailed ship, tiers 3 and 4) and the Alchemy Lab below (round flask, tiers 1 and 4). Asked, not answered.
+3. Tiers 5 and 6: none yet (2444).
 
 **How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing, two tiers of one building that look alike, a counter whose foot ends above the people's feet, a hall that looks like a street, a beast that could simply step out.
 
@@ -321,6 +321,14 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 50: the other 77 rooms of tier 4 (point 3200)
+
+- **77 drawn, 15 of them again before showing.** Faults: couches or a platform where people stand (Salon, Mage Tower, Bathhouse), sun rays, a starry ceiling or a hole in the roof below ground (Zoo, Salon, Colosseum, Prison), a chained dog (both Discipline Yards), modern taps (Prison), gym weights (Training Pit), ribboned gift boxes (Embassy, and then a missing ninth banner), a table without seats (Thrall Mess).
+- **Most came from the old small things** (E-0648's `rooms.txt`: "a chained guard dog", "bronze taps", "reclining chairs"): a row's own `things:` replaces them.
+- **Below ground, one more question a room:** does anything read as a window, sky or daylight? The Mess Hall below (older, accepted) has a glow far out over its lake.
+- `demo_row.py` cuts the land in only where a room has an opening: it had cut holes into a purple curtain and pink crystals. **The game's own cut-out must do the same.**
+- Front pieces of tier 4: `prompts/solo-{tavern,apothecary,war-room,prison}-t4[-below]-front.txt`.
 
 ### Round 49: the Great Hall of tier 4 (points 3177, 3179)
 
