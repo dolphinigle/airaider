@@ -29,6 +29,8 @@ D-1103 point 3105: v5's way (the lands are planned from the locations first, the
 
 **Round 2** (`map-2`, Codex, $0; `prompt.py`): 48 landmarks on cream discs three times the size of a plain plot, all 360 places on land or sea, 31 lands in nine kingdoms, borders laid over by the page (`sheet.py` -> `borders.png`). A Haiku reader who did not know the plan named 43 of the 48 rightly from crops at their real places (`blind.py`; a first pass at the planned places had missed about 20 through the drift). Not known at a glance: icebergs (snowy mountains), sandworm (a tunnel mouth), tomb city (a palace), upside-down castle (a castle on a floating rock), the witch's hut (stilts, not chicken legs). The painter drifts: landmarks stand on average some 4 units (of 160) left and 3 up of the plan, a few by 10 or more; their real places are read off a grid (`grid.py`, `found-2.json`) and the page follows them.
 
+**Round 3, the design, nothing painted** (point 3112; round 2's plan is kept in `round2/`): `areas.py` has 32 lands with working names (`NAME`), nine kingdoms from the middles in `KING`, and what runs along each border (`EDGE`: river or ridge). `plan.py` grows the kingdoms first, then the lands inside each, then the plots. `design.py` draws the design map by code (`design.jpg`, 3840 x 2160) and `design.json`; `lookd.mjs` checks the page's tab "The design" (press a kingdom to go close). No kingdom is larger than 66 x 38 units, so at about 25 pixels a unit each fits one 1672 x 941 picture and the whole map comes to about 4,000 x 2,280 (an estimate for the next step, not yet tried).
+
 ## Verdict
 
 ## Next
