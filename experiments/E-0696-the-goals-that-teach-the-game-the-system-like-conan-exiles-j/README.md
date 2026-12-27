@@ -90,6 +90,10 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **"Let somebody with that skill stay" is out** of "Looking for a skill" (point 3030, the designer).
 
+**Manpower's stretch goal (point 3031, the designer):** 10, 20, 30, 40 manpower. *Claude's:* its name "A bigger company", marked hard; The first recruit's number went from 8 to 6, as 8 stood too near 10. Now 40 paths, 160 points in all.
+
+**Gold and the Market is unlocked when "The first quest" is done (point 3032, the designer),** no longer after Introduction to Production.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).

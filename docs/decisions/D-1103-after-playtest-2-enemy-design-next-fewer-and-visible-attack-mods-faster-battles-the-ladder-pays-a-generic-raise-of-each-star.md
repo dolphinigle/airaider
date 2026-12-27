@@ -6027,3 +6027,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3029. **The Manpower goals: build an inn, and have people worth X manpower (2026-12-27, the designer, on E-0696; FT-132).** "manpower should have "build an inn". remove the "have as many people at..." instead just say have x manpower people"". *Claude's:* both stand in "The first recruit"; the step says Hostel, the Inn's name at tier I in v6; X is 8 (about level 5 in the core table).
 
 3030. **"Looking for a skill" loses its step "Let somebody with that skill stay" (2026-12-27, the designer, on E-0696; FT-132).** "remove the "let someobdy with that skill stay"." Left: a recruiter in the Hostel, the Mercs Wanted Sign, a lesson.
+
+3031. **Manpower's stretch goal: 10, 20, 30, 40 manpower (2026-12-27, the designer, on E-0696; FT-132).** "then the strech goal isl ike 10 manpower, 20 manpower, 30 manpower, 40 manpower". *Claude's:* the path's name "A bigger company", marked hard, after "The first recruit", whose own number goes from 8 to 6. Now 40 paths, 160 points.
+
+3032. **Gold and the Market is unlocked when "The first quest" is done (2026-12-27, the designer, on E-0696; FT-132).** "gold and market should unlock when quest is done. its one of the early purchase". Its second step is only "Buy something": "just "buy something" instead of "buy something you lack"".
