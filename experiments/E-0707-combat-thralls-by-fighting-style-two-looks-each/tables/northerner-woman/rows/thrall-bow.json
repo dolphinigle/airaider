@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-1",
+  "name": "Nordic seal-hunter thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy Nordic seal hunter who has known worse winters than this and always pulls through.",
+  "personality": "hardy, patient, practical, steadfast",
+  "expression": "steady and weathered, eyes slightly narrowed, a faint firm smile",
+  "face": "a Nordic face with wind-reddened fair skin and heavy freckles from brow to chin, broad high cheekbones, a strong straight nose and a firm, wide mouth; sandy red hair in several rough braids gathered into one tail; steady pale grey eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong drawing arms, fair skin freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick, long-sleeved pullover coat to the knee, pieced from seal-grey furs and bone-white blanket squares with coarse dull-rust stitching, the fur rubbed bare at the elbows and one square worn thin, a wide round fur-edged neck, a dull-rust cloth belt, bone-white wool leg wraps and soft grey fur boots",
+  "palette": [
+   [
+    "seal grey",
+    "#74777A"
+   ],
+   [
+    "bone white",
+    "#D8D0BF"
+   ],
+   [
+    "dull rust",
+    "#92563C"
+   ]
+  ],
+  "kit": "a short, stout hunting bow backed with pale antler, and a sealskin quiver of bone-tipped arrows",
+  "variant": "antler-backed bow",
+  "work": "Marksman: shoots small swinging targets in strong wind, waiting patiently for each one",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Enduring",
+  "before": "A seal hunter who survived alone on the ice",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A wide cuff of rough hide tied with cord sits on each wrist, the two joined by a long slack rope, and a riveted band of dark iron circles her neck, its front smooth and plain all the way round.",
+  "jobPiece": "her antler-backed bow and quiver",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Slavic shepherdess-archer thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy Slavic shepherdess who treats the noisy arena as calmly as an afternoon pasture.",
+  "personality": "drowsy, easy-going, calm, kind",
+  "expression": "sleepy half-closed eyes, a slow, contented smile",
+  "face": "a Slavic face, a grown woman's, with milky fair skin, wide soft cheekbones, a short rounded nose and full, relaxed pink lips; light brown hair in fluffy, sleep-tousled waves to the middle of her back; heavy-lidded blue-green eyes under soft brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, milky fair skin on the bare shoulder and legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized oatmeal wool shirt with a wide stretched neck, slipping off one shoulder over a dull-sage cloth chest band, its long sleeves pushed up and one elbow darned in faded lavender, the front tucked into a short frayed dull-sage skirt over faded-lavender shorts, bare legs and soft oatmeal felt shoes",
+  "palette": [
+   [
+    "oatmeal",
+    "#CFC0A0"
+   ],
+   [
+    "dull sage",
+    "#8B987C"
+   ],
+   [
+    "faded lavender",
+    "#9A8FAE"
+   ]
+  ],
+  "kit": "a short, plain shepherd's bow of hazel wood, and a small wool-lined quiver of grey-feathered arrows",
+  "variant": "hazel shepherd's bow",
+  "work": "Marksman: drops lazy, high-curving arrows into a ring of straw baskets",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Unruffled",
+  "before": "A shepherdess who kept thieves from her flock",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "her hazel bow and small quiver",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-1",
+  "name": "Korean cliff-climber thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A determined Korean cliff climber who chose the arena and works hard to become its champion.",
+  "personality": "determined, confident, hardworking, competitive",
+  "expression": "a confident half-smile with a steady, hungry gaze",
+  "face": "a Korean face with light tan skin, a firm angular jaw, defined cheekbones and a straight, slightly broad nose; short windswept dark copper hair, cropped close at the nape; straight dark copper brows; confident single-lidded yellow-green eyes; clean-shaven, with a strong chin",
+  "body": "hunk",
+  "bodyText": "an athletic climber's build with light tan skin, a firm chest, broad back, clear abs, strong shoulders and powerful forearms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long-sleeved climbing shirt of dull olive hemp, its neck torn low so that it hangs off the left shoulder and bares half his chest, its cuffs frayed and bound at the wrists with faded-ginger cord; close dark-umber trousers with faded-ginger knee patches, ending at mid-calf; bare ankles and worn straw shoes",
+  "palette": [
+   [
+    "dull olive",
+    "#6d6b3f"
+   ],
+   [
+    "dark umber",
+    "#42362c"
+   ],
+   [
+    "faded ginger",
+    "#b27a4a"
+   ]
+  ],
+  "kit": "a flying iron claw with four hooked prongs, tied to a long coil of strong hemp rope",
+  "variant": "flying iron claw",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Willing",
+  "before": "A cliff climber who gathered rock mushrooms",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A plain dark iron ring is locked round each bare ankle, with no chain between them.",
+  "jobPiece": "a flying iron claw on a rope",
+  "keepsake": "",
+  "work": "Marksman: snatches small flags from tall poles with his flying claw"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Japanese toymaker thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "Good wood and honest work please this burly Japanese toymaker, who polishes his fighting tops with pride.",
+  "personality": "patient, honest, proud of his work, good-natured",
+  "expression": "a satisfied, closed-mouth smile with warm, crinkled eyes",
+  "face": "a Japanese face with light tan skin, a broad square shape, full cheeks, a wide straight nose and faint laugh lines; salt-and-pepper hair in a short crop, a full, neatly trimmed salt-and-pepper beard; thick dark brows; warm dark eyes",
+  "body": "musclegut",
+  "bodyText": "a burly build with big muscles and a big round belly, a heavy chest, thick arms and sturdy bare calves, light tan skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "lowerGarment": "snug wood-tan cotton breeches",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "double-breasted canvas jacket straining over the belly",
+  "clothes": "a snug faded-persimmon canvas jacket ending at the waist, its two rows of big wooden buttons straining over his chest and round belly, one button missing, with broad folded lapels, dull-green patches at the elbows and cuffs turned back from his wrists; snug wood-tan cotton breeches ending below the knee, bare calves, worn wooden clogs",
+  "palette": [
+   [
+    "faded persimmon",
+    "#bb6a45"
+   ],
+   [
+    "wood tan",
+    "#b39468"
+   ],
+   [
+    "dull green",
+    "#5f7a5a"
+   ]
+  ],
+  "kit": "three heavy wooden fighting tops with iron rims and points, and a long braided throwing cord",
+  "variant": "iron-rimmed fighting tops",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A toymaker known for his wooden tops",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin, rough cord is tied round his bare left ankle.",
+  "jobPiece": "an iron-rimmed wooden top and its throwing cord",
+  "keepsake": "",
+  "work": "Marksman: launches spinning tops that topple a long row of wooden pins"
+ }
+]

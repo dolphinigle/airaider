@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Korean rebel-farmer thrall",
+  "archetypeFamily": "born leader",
+  "twist": "Brave and level-headed, this Korean rice farmer speaks up for the captives and will not bow.",
+  "personality": "brave, level-headed, fair, stubborn",
+  "expression": "a steady, angry glare with a firmly set jaw",
+  "face": "a Korean face with light tan skin, a square jaw under light stubble, a strong straight nose, broad cheekbones and thick level brows; direct single-lidded amber eyes; short, thick dark chestnut hair with closely cropped sides",
+  "body": "hunk",
+  "bodyText": "broad bare shoulders, a firm muscled chest, a strong bare back and hard flanks, powerful farmer's arms, light tan skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a waist-length halter smock of mud-brown sackcloth, tied behind the neck and at the small of the back, its front torn down in a deep V between his chest muscles, his shoulders, sides and whole back bare; loose barley hemp trousers with one faded-red patch on the thigh, bound at the shins with cord, flat straw sandals",
+  "palette": [
+   [
+    "mud brown",
+    "#6b5540"
+   ],
+   [
+    "barley",
+    "#b8a27a"
+   ],
+   [
+    "faded red",
+    "#9a4a3f"
+   ]
+  ],
+  "kit": "a huge two-handed threshing flail with a long wooden shaft and a heavy iron-bound striking bar on a short chain",
+  "variant": "iron threshing flail",
+  "work": "Gladiator: leads the captives' side in mock battles and breaks shields with his flail",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A rice farmer who led a tax revolt",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A broad flat collar of rough dark iron sits round his strong neck, its front smooth and plain all the way round, and an iron cuff on each bare wrist is joined to the other by a chain hanging across his stomach.",
+  "jobPiece": "an iron threshing flail",
+  "keepsake": "a faded red cloth headband from the revolt"
+ }
+]

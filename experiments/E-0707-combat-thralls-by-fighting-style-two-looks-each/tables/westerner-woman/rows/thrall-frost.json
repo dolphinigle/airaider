@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "European mill-dam keeper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet European mill-dam keeper who bears cold, hunger and noise without a word of complaint.",
+  "personality": "quiet, patient, tough, steady",
+  "expression": "a calm, level gaze, mouth closed and firm",
+  "face": "a European face with cool fair skin, broad smooth cheeks, a straight blunt nose, a firm rounded chin and straight dark brows; steady grey-blue eyes with heavy lids; dark brown hair in a short, thick crop swept to one side over the forehead",
+  "body": "curvy",
+  "bodyText": "a solid hourglass figure, a full bust, round hips and strong thighs, firm shoulders from lifting, cool fair skin on her neck and hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "dull storm-blue sackcloth work breeches with a high square bib and broad shoulder straps, cut snug over the hips and patched in driftwood brown at the knees, over a close pale-grey long-sleeved shirt with a round neck and darned elbows, thick driftwood cloth wraps from ankle to knee, and flat, worn hide shoes",
+  "palette": [
+   [
+    "dull storm blue",
+    "#58708a"
+   ],
+   [
+    "pale grey",
+    "#b7bcc0"
+   ],
+   [
+    "driftwood",
+    "#8f7d69"
+   ]
+  ],
+  "kit": "a single heavy iron gauntlet white with frost, which calls up rows of tall ice spikes",
+  "variant": "frosted iron gauntlet",
+  "work": "Mage: freezes water into clear blocks for the tower's cold experiments",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A mill-dam keeper who cleared winter ice from the sluices",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A hinged, rough dark iron collar closes round her neck, its front smooth and plain all the way round, and a thick rope is tied round each ankle over the leg wraps with a short length between them.",
+  "jobPiece": "frosted iron gauntlet",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Elf sword-attendant thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A grateful elf swordbearer who proudly carries his champion's sword, speaks of him warmly and trains to deserve it.",
+  "personality": "grateful, admiring, eager, humble, diligent",
+  "expression": "a bright, admiring look with a small proud smile",
+  "face": "a fresh, handsome adult elf face with fair skin, pointed ears, honey-blond hair in a short high ponytail with loose bangs over the brow, bright green eyes under soft arched brows, a slim straight nose, a clean-shaven tapered jaw",
+  "body": "slender",
+  "bodyText": "tall slender build with straight shoulders, slim toned arms, a narrow waist and long legs, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short, close pearl-grey homespun jacket with a small stand collar, fastened by a curving line of knotted dull-cornflower cloth buttons from the throat across the chest to the left hip, narrow sleeves frayed at the elbow, one darned shoulder; slim slate trousers tied at the ankles; flat straw sandals",
+  "palette": [
+   [
+    "pearl grey",
+    "#c3c4c6"
+   ],
+   [
+    "dull cornflower",
+    "#6f86b0"
+   ],
+   [
+    "slate",
+    "#4b505c"
+   ]
+  ],
+  "kit": "a slim, gently curved nodachi with a long hilt wrapped in dull-cornflower cord",
+  "variant": "nodachi",
+  "disposition": "Devoted",
+  "before": "An attendant at a famous sword school",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A twisted blue cord is tied round his bare right wrist.",
+  "jobPiece": "slim nodachi",
+  "keepsake": "",
+  "work": "Gladiator: performs his champion's long sword forms in the opening duel"
+ }
+]

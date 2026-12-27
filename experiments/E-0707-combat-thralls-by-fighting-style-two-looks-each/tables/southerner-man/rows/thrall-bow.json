@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Tribal feather-gatherer thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A shy, tender-hearted Tribal feather gatherer who blushes at praise and adores his new household.",
+  "personality": "shy, tender-hearted, trusting, devoted",
+  "expression": "a small bashful smile, warm blush across the cheeks",
+  "face": "a Tribal face, smooth warm brown skin, fluffy round black curls, soft dark brown eyes with thick lashes, gently curved brows, a rounded broad nose, full lips, high cheekbones, a clean-shaven, softly squared adult jaw",
+  "body": "hunk",
+  "bodyText": "a fit, well-muscled build, a firm chest and flat stomach, rounded archer's shoulders, warm brown skin, strong bare brown forearms and calves",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close leaf-green cotton pullover with a small soft hood lying down behind his neck, laced at the throat with pale reed cord, snug over chest and stomach to a frayed hem at the hips, tight sleeves torn off at the elbow, fitted mud-brown knee breeches with one pale reed patch, bare calves and feet",
+  "palette": [
+   [
+    "leaf green",
+    "#5f8a6b"
+   ],
+   [
+    "mud brown",
+    "#7a5c44"
+   ],
+   [
+    "pale reed",
+    "#cfc08c"
+   ]
+  ],
+  "kit": "a long, slender palmwood hunting bow and a woven pale-reed quiver of light arrows",
+  "variant": "palmwood longbow",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A forest feather gatherer who shot birds from tall trees",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided grass cord tied round his right ankle.",
+  "jobPiece": "long palmwood hunting bow",
+  "keepsake": "a small blue feather tied in his hair",
+  "work": "Marksman: shoots small wooden birds off high perches for his household's honour"
+ }
+]

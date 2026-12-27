@@ -1,0 +1,101 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Slavic fur-trader thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly Slavic fur trader who watches over new captives with his lynx beside him.",
+  "personality": "warm, fatherly, protective, steady",
+  "expression": "a warm, reassuring smile with crinkled eyes",
+  "face": "a Slavic face with fair skin, wide cheekbones, a strong straight nose and warm smile lines; kind round brown eyes under thick brown brows; thick wavy brown hair brushed back from the forehead; a full, soft brown beard",
+  "body": "bara",
+  "bodyText": "a huge, broad-shouldered build with a massive chest, sculpted abs and thick arms, fair skin with a light dusting of brown chest hair",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "belted felt tunic with a fur-edged shoulder cape",
+  "clothes": "a loose thigh-length faded-camel felt tunic with a round open neck and wide straight sleeves, gathered by a broad marten-brown belt, under a short round dull-peacock shoulder cape edged all round with worn marten-brown fur and fastened by one horn button, loose marten-brown trousers, scuffed felt boots",
+  "palette": [
+   [
+    "faded camel",
+    "#b08d60"
+   ],
+   [
+    "marten brown",
+    "#5b4232"
+   ],
+   [
+    "dull peacock",
+    "#3f6a70"
+   ]
+  ],
+  "kit": "a living, full-grown silver-grey lynx with tufted ears, thick paws and pale gold eyes",
+  "variant": "silver-grey lynx",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Enduring",
+  "before": "A fur trader who supplied remote mountain villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits round his bare neck above the cape's fur edge, its front smooth and plain all the way round.",
+  "jobPiece": "full-grown silver-grey lynx",
+  "keepsake": "",
+  "work": "Priest: comforts grieving visitors and prays with them while his lynx sits close"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Nordic swineherd thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A sturdy, silent Nordic swineherd who works without complaint and trusts his great boar completely.",
+  "personality": "silent, sturdy, hardworking, loyal",
+  "expression": "a calm, level look with a closed mouth",
+  "face": "a Nordic face with ruddy fair skin, a broad heavy jaw, high flat cheekbones and a blunt strong nose; level grey eyes under thick rust-red brows; short thick rust-red hair; a dense rust-red beard with a bare, shaven upper lip",
+  "body": "bear",
+  "bodyText": "a massive, heavy-set strong build with a thick chest, solid belly and huge forearms, ruddy fair skin under thick rust-red chest and body hair",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a mud-brown wool tunic cropped raggedly at the waist and bound snug round his belly with two turns of rope, the rope ends tucked away, short frayed sleeves tight on his hairy arms, a clay-pink patch on one shoulder, snug acorn-brown breeches with clay-pink knee patches, mud-brown cloth-wrapped shoes",
+  "palette": [
+   [
+    "mud brown",
+    "#6f5a45"
+   ],
+   [
+    "clay pink",
+    "#b08573"
+   ],
+   [
+    "acorn",
+    "#94733f"
+   ]
+  ],
+  "kit": "a living, full-grown wild boar with dark bristles, long curved tusks and a broad hide collar",
+  "variant": "tusked wild boar",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Earnest worker",
+  "before": "A swineherd who drove herds through oak woods",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "full-grown tusked wild boar",
+  "keepsake": "",
+  "work": "Priest: rings the great prayer bell while his boar pulls the heavy rope",
+  "lowerGarment": "snug acorn-brown breeches with clay-pink knee patches"
+ }
+]

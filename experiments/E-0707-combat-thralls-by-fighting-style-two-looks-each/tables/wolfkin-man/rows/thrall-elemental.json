@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-2",
+  "name": "Wolfkin wind miller thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly wolfkin miller who fights with gusts of wind and helps every fighter back up.",
+  "personality": "friendly, helpful, loyal, easy to talk to",
+  "expression": "a warm open smile, bright attentive eyes",
+  "face": "a handsome, friendly adult Samoyed's face with thick cream fur and a clean white muzzle, a black nose, upright biscuit-coloured ears, warm dark brown eyes with laugh lines at the corners; plush cream fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "big musclegut furry build, thick cream fur with a white furry chest, big muscles with a big round belly, strong sack-lifter's arms, a curled plume of a tail",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short smock sewn from floury-cream flour sacks, gathered on a wheat-coloured drawstring at the throat and split from the breastbone down, its two halves parted wide over his bare round belly, with wide sleeves frayed at the elbow; loose faded sky-blue cotton trousers cropped at mid-shin, one knee patched in wheat-coloured sacking, bare paws",
+  "palette": [
+   [
+    "floury cream",
+    "#E4DCC6"
+   ],
+   [
+    "faded sky blue",
+    "#8FB0CC"
+   ],
+   [
+    "wheat",
+    "#C9A860"
+   ]
+  ],
+  "kit": "a pair of large wooden hand bellows with pale hide sides, white curls of wind streaming from the nozzle",
+  "variant": "wind-blowing hand bellows",
+  "disposition": "Devoted",
+  "before": "A windmill keeper who ground the village grain",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wind-blowing hand bellows",
+  "keepsake": "",
+  "mark": "",
+  "work": "Mage: turns the tower's great brass star wheel with steady gusts of wind"
+ }
+]

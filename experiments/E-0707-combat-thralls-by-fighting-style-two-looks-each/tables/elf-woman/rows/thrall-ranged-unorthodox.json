@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-1",
+  "name": "Elf glassblower thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bashful elf glassblower who loves her coloured flasks and apologises before she throws one.",
+  "personality": "bashful, gentle, absorbed, careful",
+  "expression": "a shy, apologetic smile with blushing cheeks",
+  "face": "an adult elf face with fair skin and a warm blush, a soft heart-shaped outline, high cheekbones, a slender nose and a full lower lip; pointed ears; round golden eyes behind plain wire spectacles, under soft dark-green brows; fluffy moss-green hair to the shoulders, half pinned up",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, slim, deft hands, smooth fair skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a boxy, quilted work jacket of scorched tan canvas, ending at the hips and closed to a low round collar with wooden toggles, its wide sleeves cut off above the wrists; very wide faded bottle-green linen trousers, patched with ember orange at the knees and gathered at the ankles; worn wooden clogs; only her face, forearms and hands show",
+  "palette": [
+   [
+    "scorched canvas",
+    "#a8957a"
+   ],
+   [
+    "faded bottle green",
+    "#557565"
+   ],
+   [
+    "ember orange",
+    "#b8743f"
+   ]
+  ],
+  "kit": "round hand-blown glass flasks filled with glowing orange, green and blue alchemy liquids, stoppered with cork, in a small padded wicker carrier",
+  "variant": "thrown alchemy flasks",
+  "disposition": "Shy",
+  "before": "A glassblower who made vessels for alchemists",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide band tied round her left wrist.",
+  "jobPiece": "a corked glass flask of glowing orange liquid",
+  "keepsake": "a green glass bead on a thread round her neck, resting on the front of her jacket",
+  "work": "Marksman: bursts coloured flasks on painted targets, filling each ring with bright smoke"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Elf cliff-hunter thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively elf cliff hunter who bounds round the arena and cheers for every good throw.",
+  "personality": "lively, cheerful, bold, generous",
+  "expression": "a wide, open grin with sparkling eyes",
+  "face": "an adult elf face with sun-browned skin, broad high cheekbones, a strong neat jaw, a short straight nose and a wide mouth with white teeth; pointed ears; sparkling aqua eyes under thick tangerine brows; bright tangerine hair in a bouncy, short, tied-up tail with loose tufts at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm throwing shoulders, strong bare arms, a trim waist and strong climber's thighs, sun-browned skin on the arms and legs",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless jerkin of shaggy goat-white fleece, lapped shut to a short V neckline, ragged at the upper-thigh hem, edged with dull-turquoise braid and belted tight with a wide faded-ochre cloth band; close faded-ochre shorts just hidden beneath; flat rope-soled shoes with dull-turquoise ankle cords; arms and long legs bare",
+  "palette": [
+   [
+    "goat white",
+    "#cfc4ae"
+   ],
+   [
+    "faded ochre",
+    "#b98a45"
+   ],
+   [
+    "dull turquoise",
+    "#5d8d8c"
+   ]
+  ],
+  "kit": "a carved wooden spear-thrower with a hooked end, and a hip quiver of long, light darts with turquoise and white feathers",
+  "variant": "spear-thrower and darts",
+  "disposition": "Cheerful survivor",
+  "before": "A goat hunter from the high cliffs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A rough hide cuff tied with cord on each wrist, the two cuffs separate and not joined.",
+  "jobPiece": "a wooden spear-thrower and a feathered dart",
+  "keepsake": "",
+  "work": "Marksman: hurls feathered darts through swinging hoops at a full run"
+ }
+]

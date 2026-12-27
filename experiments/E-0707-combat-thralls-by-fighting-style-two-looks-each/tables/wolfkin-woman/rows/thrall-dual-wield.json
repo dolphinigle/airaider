@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "Wolfkin stage-magician thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A sly, charming wolfkin stage magician whose clever hands are always one move ahead of her captors.",
+  "personality": "sly, charming, quick-witted, patient",
+  "expression": "a sly, crooked smile with one raised brow",
+  "face": "a grown woman's long, elegant face with fair skin, a slim straight nose, a smooth narrow jaw and expressive lips; heavy-lidded rosy pink eyes under high arched brows; silver-lilac hair in a slanted bob, longer on one side; silver wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a smooth bare back and slim, nimble hands, fair skin; a sleek silver wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed magician's tailcoat",
+  "clothes": "a scuffed black magician's tailcoat with satin lapels, cut away behind to leave the whole back bare, its two long tails frayed at the ends; worn open over a firmly boned faded-lilac satin bodice with a low straight neckline and tarnished silver buttons; slim black trousers rubbed shiny at the knees, black heeled ankle boots",
+  "palette": [
+   [
+    "stage black",
+    "#262329"
+   ],
+   [
+    "faded lilac",
+    "#a58bc0"
+   ],
+   [
+    "tarnished silver",
+    "#9a9a9d"
+   ]
+  ],
+  "kit": "a matched pair of three-pronged steel sai with lilac cloth-wrapped grips",
+  "variant": "paired sai",
+  "disposition": "Schemer",
+  "before": "A stage magician who toured the royal fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "a rough iron manacle on each wrist, joined by one long, slack iron chain that lets her arms spread wide",
+  "jobPiece": "a pair of three-pronged sai",
+  "keepsake": "a silver conjuring coin on a thin cord round her neck",
+  "work": "Gladiator: twists swords out of rivals' hands with her sai and bows grandly"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Wolfkin duchess's-bodyguard thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Silent and watchful, this wolfkin bodyguard wastes no word and shows no fear of anyone.",
+  "personality": "silent, watchful, fearless, disciplined",
+  "expression": "a level, unblinking stare with closed, relaxed lips",
+  "face": "a grown woman's smooth, heart-shaped face with pale skin, wide cheekbones, a small straight nose and a full, still mouth; steady slate-blue eyes with white lashes; ice-white hair, straight to the waist with a blunt fringe; tall white wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and strong, toned shoulders and thighs, pale skin; a long white wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless slate-blue sackcloth tunic with a straight neckline at the collarbones, bound close round the waist with many neat rows of chalk-white cord, its split skirt ending ragged at mid-thigh over charcoal cloth shorts; charcoal cloth wraps from knee to instep, one end fraying loose; shoulders, arms and thighs bare",
+  "palette": [
+   [
+    "slate blue",
+    "#566a80"
+   ],
+   [
+    "chalk",
+    "#d8d8d2"
+   ],
+   [
+    "charcoal",
+    "#36383d"
+   ]
+  ],
+  "kit": "two matching slim, straight steel swords with small square guards and chalk-white cord grips",
+  "variant": "twin straight swords",
+  "disposition": "Cold",
+  "before": "A bodyguard who protected a wealthy duchess",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "a thin hammered iron ring collar round her bare throat, its front smooth and plain all the way round",
+  "jobPiece": "twin slim straight swords",
+  "keepsake": "",
+  "work": "Gladiator: ends each bout with two quick cuts and ignores the applause"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Dragonkin harbour-barber thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A confident, slow-smiling dragonkin barber who says little and flirts with a long, warm look.",
+  "personality": "confident, flirtatious, unhurried, warm",
+  "expression": "a slow, half-lidded smile showing one gold fang",
+  "face": "a sleek, handsome adult dragon face with deep wine-red scales, a blush-cream lower jaw and throat, a long, smooth, straight snout, one gold fang and half-lidded gold eyes; polished black dragon horns laid close to the skull; smooth sides to his head, no ears; long sleek black hair tied low",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with a full scaled chest, defined abs and a narrow waist; deep wine-red scales, a blush-cream chest and belly, a long wine-red tail ending in a black fur tuft",
+  "mark": "fang or ear: one gold fang that shows when he smiles",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, off-the-shoulder silk wrap jacket",
+  "clothes": "a faded ivory silk barber's wrap jacket ending at the hips, slipped off the right shoulder and open to the waist over his bare scaled chest and abs, its wide sleeves lined in dull burgundy and frayed at the cuffs, a flat dull-burgundy silk sash, close soft-black hose worn thin at the knees, flat black cloth slippers",
+  "palette": [
+   [
+    "faded ivory",
+    "#e3d7bc"
+   ],
+   [
+    "dull burgundy",
+    "#743a45"
+   ],
+   [
+    "soft black",
+    "#38343a"
+   ]
+  ],
+  "kit": "a spinning ring of slim crimson light crescents floating above his open palm",
+  "variant": "crimson light crescents",
+  "disposition": "Charmer",
+  "before": "A barber on a busy harbour street",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim iron manacle on each wrist, the two joined by a long chain hanging low before his bare abs, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a spinning ring of crimson light crescents",
+  "keepsake": "",
+  "work": "Mage: trims frayed magic from old enchanted cloaks with crimson light crescents"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Dragonkin market-butcher thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery T-rex-headed dragonkin butcher who roars at injustice and stands up for any captive.",
+  "personality": "fiery, brave, righteous, loud, protective",
+  "expression": "a furious, blazing glare with the jaw set hard",
+  "face": "a tyrannosaurus rex head, adult and ruggedly handsome, with brick-red scales crossed by bold black stripes, a tan lower jaw and throat, a massive, deep snout, firm scaly lips that cover his teeth when his mouth is closed and fierce orange eyes; no horns, no ears, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge scaled chest, sculpted abs and enormous arms; brick-red scales with black stripes, a tan chest and belly, a very thick, smooth black-striped tail",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "large",
+  "lowerGarment": "snug faded-navy wool breeches",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dull-white linen butcher's shirt worn back to front, its plain side stretched over his huge chest and tucked in at the waist, tied only at the nape, his whole back and both arms bare, a washed-crimson cloth band edging the neck, snug faded-navy wool breeches frayed below the knee, bare clawed feet",
+  "palette": [
+   [
+    "dull white",
+    "#d5cdbd"
+   ],
+   [
+    "faded navy",
+    "#3e4a63"
+   ],
+   [
+    "washed crimson",
+    "#9c4444"
+   ]
+  ],
+  "kit": "a huge, broad, square-bladed butcher's cleaver made of glowing crimson light",
+  "variant": "crimson light cleaver",
+  "disposition": "Defiant",
+  "before": "A butcher with a stall in a crowded meat market",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of rough dark iron bands runs over both shoulders and under his chest, framing his pecs through the linen, with an iron cuff on each wrist joined by a heavy chain and a broad riveted iron collar.",
+  "jobPiece": "a huge cleaver of crimson light",
+  "keepsake": "",
+  "work": "Mage: splits raw magic crystals into even pieces with his crimson cleaver"
+ }
+]

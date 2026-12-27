@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Chinese decoy-scout thrall",
+  "archetypeFamily": "trickster",
+  "twist": "An amused, watchful Chinese army scout who misleads every opponent and quietly waits for her chance.",
+  "personality": "sly, watchful, patient, amused",
+  "expression": "a small knowing half-smile, eyes narrowed and alert",
+  "face": "a Chinese face, an adult woman with tanned skin, a lean oval shape, high sharp cheekbones, a slim straight nose and thin curving lips; narrow grey-gold eyes under flat brows; ash-blonde jaw-length hair, tucked behind one ear with a long side fringe",
+  "body": "slender",
+  "bodyText": "tall and lean, tanned skin, long legs, a narrow waist, a modest bust and light, wiry muscle on her arms and calves",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged knee-length soldier's tunic of coarse dun cloth, crossed at the neck and belted snug with a faded brick cloth sash, the left sleeve torn away at the shoulder, the hem frayed and split at one side; smoke-grey cloth wraps on both shins and flat straw sandals; one arm and her knees bare",
+  "palette": [
+   [
+    "soldier's dun",
+    "#a08a66"
+   ],
+   [
+    "faded brick",
+    "#96523f"
+   ],
+   [
+    "smoke grey",
+    "#5f6264"
+   ]
+  ],
+  "kit": "a small iron shield with a curved hook at top and bottom, and a light one-handed axe",
+  "variant": "hooked shield and axe",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Schemer",
+  "before": "An army decoy scout who misled enemy patrols",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist with a long slack length between them, and a collar of twisted rawhide cord sits round her neck.",
+  "jobPiece": "a hooked iron shield and a light axe",
+  "keepsake": "",
+  "work": "Gladiator: lures stronger fighters into missing, then hooks their weapons away"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Japanese tax-guard thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A sorrowful Japanese tax guard who now uses her tall shield to protect the weaker fighters.",
+  "personality": "remorseful, quiet, protective, dutiful",
+  "expression": "sad and gentle, eyes lowered, lips softly closed",
+  "face": "a Japanese face, an adult woman with fair skin, a soft oval shape, smooth full cheeks, a small straight nose and full pale-rose lips; downcast grey eyes with long lashes under soft, sloping brows; ash-brown hair in a long loose braid over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, fair skin, a very full bust, rounded shoulders, a soft waist, wide hips and soft strong thighs",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "samurai cuirass with mail sleeves and a divided skirt, eastern dress",
+  "clothes": "a closed samurai cuirass of brown-lacquered iron bands, shaped to her full bust and waist, scratched to bare metal at the edges and tied with frayed ash-grey lacing; short laced hip plates, close iron mail sleeves on ash-grey cloth, a wide dull-blue divided skirt torn at the hem, ash-grey split-toed socks and straw sandals",
+  "palette": [
+   [
+    "lacquer brown",
+    "#5c3a2c"
+   ],
+   [
+    "ash grey",
+    "#a39e96"
+   ],
+   [
+    "dull blue",
+    "#55708a"
+   ]
+  ],
+  "kit": "a tall rectangular shield of plain, scarred wooden planks and a short, slightly curved single-edged sword",
+  "variant": "tall shield and short sword",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A tax guard who took grain from poor farmers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough iron cuff sits on each wrist, the two not joined.",
+  "jobPiece": "a tall wooden shield and a short sword",
+  "keepsake": "a short string of plain grain seeds",
+  "work": "Gladiator: guards the weakest fighters of her side in the team battles"
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "Catkin cliff-smuggler thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "Quick-witted and good-humoured, a catkin cliff smuggler charms his guards and always lands on his feet.",
+  "personality": "quick-witted, cheerful, charming, resourceful",
+  "expression": "a crooked, easy grin with one raised brow",
+  "face": "a roguish, handsome adult puma face, smooth plain tan fur, a white muzzle edged in dark brown, a pink-brown nose, dark ear backs, a small plain ring in the right ear, sly sea-green eyes; tousled sandy-brown hair falling between clear ears",
+  "body": "hunk",
+  "bodyText": "agile, well-cut hunk furry build, firm chest, tight abs and strong climber's shoulders, smooth tan fur, a creamy white furry chest, a long dark-tipped tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a salt-grey linen shirt torn open to the waist over his bare furry chest and abs, its sleeves shredded to the elbow, dull-yellow canvas trousers rolled to mid-calf with a tar-brown stain on one knee, a tar-brown rope belt knotted at the hip, bare paws",
+  "palette": [
+   [
+    "salt grey",
+    "#a3a6a4"
+   ],
+   [
+    "dull yellow",
+    "#b99b4c"
+   ],
+   [
+    "tar brown",
+    "#4b3b31"
+   ]
+  ],
+  "kit": "a three-pronged iron grappling hook on a long coiled rope, hanging at the hip",
+  "variant": "grappling hook",
+  "disposition": "Cheerful survivor",
+  "before": "A smuggler who climbed sea cliffs by night",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "Both his forearms are pushed through two round holes, side by side, in one short thick wooden plank that sits across his wrists like heavy handcuffs, his open hands sticking out beyond it, holding nothing, with a rough rawhide cord collar round his neck.",
+  "jobPiece": "a grappling hook on a rope",
+  "keepsake": "",
+  "work": "Gladiator: hooks shields out of rivals' hands and winks at the stands"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Catkin sacristan thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A dignified, devoted catkin sacristan who serves his new household as faithfully as his old abbey.",
+  "personality": "devoted, dignified, orderly, calm",
+  "expression": "a composed, attentive look with a faint smile",
+  "face": "a noble adult white tiger face, clean white fur with slim grey stripes on the brow and cheeks, a white muzzle, a pale pink nose, rounded ears, calm pale-violet eyes; short silver-grey hair combed neatly back from the brow",
+  "body": "bara",
+  "bodyText": "tall, massive bara furry build, very wide shoulders, deep chest, sculpted abs, clean white fur with slim grey stripes, a pure white furry chest, a long ringed tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "sacristan's gown",
+  "clothes": "a long faded black-green wool sacristan's gown, buttoned shut from neck to ankle and falling straight from his wide chest, a short matching shoulder cape with a mended edge, long sleeves rubbed thin at the cuffs, a yellowed-white folded linen collar, a flat dove-grey cloth sash, worn dove-grey cloth shoes",
+  "palette": [
+   [
+    "black-green",
+    "#2f4038"
+   ],
+   [
+    "yellowed white",
+    "#ddd2b4"
+   ],
+   [
+    "dove grey",
+    "#96969a"
+   ]
+  ],
+  "kit": "a heavy chest-high wrought-iron standing candelabrum with five thick cream candles and a three-footed base",
+  "variant": "iron standing candelabrum",
+  "disposition": "Devoted",
+  "before": "An abbey sacristan who tended the candles for many years",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a standing iron candelabrum",
+  "keepsake": "",
+  "work": "Gladiator: sweeps opponents aside with his candelabrum, then bows to his household"
+ }
+]

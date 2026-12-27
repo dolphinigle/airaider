@@ -12,11 +12,12 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NOW: tiers 1 to 3 are drawn, above and below ground; nine rooms of tier 3 drawn again wait for the designer's look (point 3166)
+## NOW: tiers 1 to 3 are accepted (point 3173); ten rooms of tier 4 are drawn and wait for the designer's look
 
-Tiers 1 and 2 are accepted (point 3149), and tier 3 but for nine rooms (point 3166), drawn again (round 47), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. Next, on the designer's word only:
-1. What they say of the nine: fix the row, then draw anew.
-2. Tier 4. **First its rows:** `sametiers.py`, `same.py`, the row check of round 45, and what round 47 asks: the Farm and the Pasture `behind: open field`; both Embassies with the nine factions' banners ("nine factions" in the row, and `PIC:banners9` in the queue line); the Training Grounds without a row of armor (tier 3 has it now); the Museum has the dragon skeleton already. Then a handful, `frontcheck.py` with the other checks, then the rest. The Gate of tier 4 still has the old picture with a road.
+On top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT (names: `raw/r49.names`). The one thing asked after "rest is good", the boards of tier 3's Obedience Classroom, is done the way they asked and on the page. Next, on the designer's word only:
+1. What they say of the ten: fix the row, then draw anew.
+2. The rest of tier 4: every room without a `raw/pics/solo-*-t4*.png`, and the Gate, whose old picture still has a road. Its rows were gone through in round 48. The Embassy below needs `PIC:banners9` in its queue line.
+3. Two old, accepted pictures share their main thing with another tier: the Port (red-sailed ship, tiers 3 and 4) and the Alchemy Lab below (round flask, tiers 1 and 4). The designer's to say.
 
 **How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), `feetcheck.py <names file>` (close-ups of the shoes: does anybody stand on a thing? A few sprites carry their own rock or crate; the empty room settles it), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava, things in the front corners where people stand, a kitchen in a prison, two buildings of one tier with the same main thing, two tiers of one building that look alike, a counter whose foot ends above the people's feet, a hall that looks like a street, a beast that could simply step out.
 
@@ -320,6 +321,13 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 48: the classroom's boards, tier 4's rows, its first ten rooms (point 3173)
+
+- **Obedience Classroom 3:** the round 46 picture came back and only its four boards were painted over: cuffs, a collar, leg irons, a chain (`prompts/edit-broker-s-hall-t3.txt`; the rest of the room did not move).
+- **Tier 4's rows:** about forty changed. Twelve buildings had the same main thing above and below ground (Salon, Shrine, Mage Tower, Contracts Office, Captive Market, Training Ground, Torture Chamber, Watchtower...), which `sametiers.py` finds only in part: **read the two rows of each building side by side.** Vases, tapestries, coats of arms and pennants are out of the small things.
+- **The ten:** Farm, Pasture, Museum (dragon skeleton), Embassy (nine banners), Obedience School, Training Ground, Work Yard; below, Guild Hall, Shrine, Captive Market. Three drawn anew: the temple's walls had portrait banners (its small things named tapestries), the statues grinned and wore glasses (now closed helmets), the Museum's windows were blue: a room with another room behind it never said that windows are magenta (`r['win']`, `from_row.py`).
+- **A slip:** a script crashed before it wrote the prompts, and three rooms were drawn from the old ones. Read the prompt before the queue starts.
 
 ### Round 47: nine rooms of tier 3 again (point 3166)
 

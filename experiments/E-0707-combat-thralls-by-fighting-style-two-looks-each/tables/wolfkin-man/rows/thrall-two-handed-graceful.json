@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Wolfkin margrave's-heir thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain wolfkin nobleman who fights with a long sabre and expects everyone to admire him.",
+  "personality": "vain, elegant, proud, demanding",
+  "expression": "smug half-smile, chin raised, half-lidded eyes",
+  "face": "a beautiful adult borzoi's face with silky white fur and cream-gold patches round the ears, a long slim white muzzle, half-lidded sea-blue eyes with dark lashes; pale-gold hair growing out of his crown fur, falling to his waist in a loose low tail",
+  "body": "slender",
+  "bodyText": "slender furry build, long-legged, narrow-waisted and lightly muscled, silky white fur, a white furry chest, cream-gold patches over the back, a long feathered tail",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "skintight silk duelling jacket and close breeches, courtly",
+  "clothes": "a threadbare faded-jade silk duelling jacket cut skintight from his shoulders to his narrow waist, closed to the throat with a straight row of small pearl buttons, two of them missing, dull-gold willow-leaf embroidery unravelling along the long tight sleeves, close-fitting aged-cream breeches darned at one knee, scuffed dull-gold court shoes",
+  "palette": [
+   [
+    "faded jade",
+    "#6fa08a"
+   ],
+   [
+    "aged cream",
+    "#ddd0b0"
+   ],
+   [
+    "dull gold",
+    "#a98b4a"
+   ]
+  ],
+  "kit": "a long, slim two-handed sabre with a dull-gold crossguard and a jade silk-wrapped grip",
+  "variant": "long two-handed sabre",
+  "disposition": "Captured noble",
+  "before": "A margrave's heir who collected fine swords",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single thin hammered-iron collar sits round his neck over the high neck of his jacket, its front smooth and plain all the way round.",
+  "jobPiece": "long two-handed sabre",
+  "keepsake": "a small pearl pin on the breast of his jacket",
+  "work": "Gladiator: duels with wide, elegant sabre cuts and salutes the stands after each win",
+  "mark": ""
+ }
+]

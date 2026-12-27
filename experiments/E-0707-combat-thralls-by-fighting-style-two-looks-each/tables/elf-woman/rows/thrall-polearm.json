@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Elf haymaker thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent elf haymaker who practises with her war fork from dawn and thanks every teacher.",
+  "personality": "diligent, polite, sincere, determined",
+  "expression": "an eager, attentive smile with bright eyes",
+  "face": "a fresh, open adult elf face with sun-tanned, freckled skin, pointed ears, long lean cheeks, high cheekbones, a slim nose and a wide, friendly mouth; clear green eyes under straight light-brown brows; wheat-blonde hair in one long fishtail braid over the shoulder",
+  "body": "slender",
+  "bodyText": "tall and lean, long legs, a narrow waist and light working muscle in the arms, sun-tanned skin with freckles on the shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless feed-sack-tan cloth bodice with a shallow square neckline and wide shoulder straps, laced snugly down both sides with earth-brown cord to a short point over the hips; a faded meadow-green linen skirt, patched, smooth over the hips and flaring to a ragged knee-length hem; a narrow earth-brown cloth belt; arms, shoulders, lower legs and feet bare",
+  "palette": [
+   [
+    "feed-sack tan",
+    "#b59d74"
+   ],
+   [
+    "faded meadow green",
+    "#7c8f62"
+   ],
+   [
+    "earth brown",
+    "#5e4a37"
+   ]
+  ],
+  "kit": "a war fork as tall as her chin, with two long, straight steel prongs and a smooth, worn ash-wood shaft",
+  "variant": "two-pronged war fork",
+  "disposition": "Earnest worker",
+  "before": "A haymaker on a wide river-meadow farm",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff on each bare ankle, the two cuffs separate, with no chain between them.",
+  "jobPiece": "a two-pronged war fork",
+  "keepsake": "a faded green ribbon tied at the end of her braid",
+  "work": "Gladiator: catches opponents' blades between her prongs and twists them away"
+ }
+]

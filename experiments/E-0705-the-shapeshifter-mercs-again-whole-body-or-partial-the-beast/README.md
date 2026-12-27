@@ -42,4 +42,4 @@ The designer, on the page of all 48: "sprites are almost all wrong", "most of th
 
 ## Next
 
-The designer on the table; then concepts, one beast-person and one partial merc as the next pilots; then the rest of the texts, and the 24 Beast form thralls.
+The designer on the 65 sheets (all drawn, looked at by Haiku: every picture shows the ordered form, nothing cut off, no extra limbs; redrawn: lioness, owl woman, badger). Then the rows of the unit table (E-0564): names, forms, the new werewolf, the 24 thralls. The sprites have big heads by style, so do not ask Haiku whether an animal is a cub: it says yes to most.

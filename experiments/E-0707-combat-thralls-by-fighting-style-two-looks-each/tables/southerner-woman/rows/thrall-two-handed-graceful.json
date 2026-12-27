@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-1",
+  "name": "Mediterranean tragedy-actress thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand Mediterranean tragedy actress who believes the fates themselves wrote her a role in this arena.",
+  "personality": "theatrical, proud, passionate, fearless",
+  "expression": "blazing wide eyes, chin high, a grand tragic smile",
+  "face": "A Mediterranean face, light olive skin, a straight Grecian nose, high arched dark brows, deep blue eyes ringed with smudged black kohl, a wide expressive mouth, dark wine-red hair in wild waves to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth olive shoulders and a long graceful neck",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "ankle-long robe cut from a torn faded wine-purple stage curtain, its neckline plunging over a soot-black chest band, one wide sleeve trailing past the hand, the other arm bare, a tarnished gold curtain cord round the waist, frayed gold fringe along the ragged hem, bare feet",
+  "palette": [
+   [
+    "faded wine purple",
+    "#6b3f56"
+   ],
+   [
+    "soot black",
+    "#35312f"
+   ],
+   [
+    "tarnished gold",
+    "#a58a4c"
+   ]
+  ],
+  "kit": "a long two-handed rhomphaia with a slim, gently curved single-edged blade and a black-wrapped grip",
+  "variant": "two-handed rhomphaia",
+  "work": "Gladiator: performs each duel as a tragedy, with sweeping cuts and a grand final speech",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "An actress who played doomed queens in marble theatres",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a short chain, and a thin hammered iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long curved rhomphaia",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Indian-style sword-bearer thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "Loyal and eager, this Indian sword-bearer copies her champion's stance, her bow and even her way of speaking.",
+  "personality": "loyal, eager, attentive, proud",
+  "expression": "bright admiring eyes, an eager closed-lip smile",
+  "face": "An Indian face, rich brown skin, a softly rounded nose, full cheeks and full lips, thick neat brows over large shining hazel eyes with long lashes, blue-black hair woven into a neat crown braid round her head",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown skin at her throat and hands",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "sword-bearer's livery coat",
+  "clothes": "faded parrot-green livery coat to mid-thigh, buttoned close from its low stand collar to the waist with dull copper buttons, one missing, long tight sleeves with frayed worn-cream cuffs, a cream sash, snug cream trousers patched at one knee, flat dull copper-brown slippers",
+  "palette": [
+   [
+    "faded parrot green",
+    "#6f9a5b"
+   ],
+   [
+    "worn cream",
+    "#d8cdb0"
+   ],
+   [
+    "dull copper",
+    "#a4693f"
+   ]
+  ],
+  "kit": "a long two-handed tegha sabre with a broad curved blade and a copper disc-pommelled hilt",
+  "variant": "two-handed tegha",
+  "work": "Gladiator: salutes her champion, then wins with the same flowing sabre cuts",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A sword-bearer who carried a famous general's blade",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long curved tegha sabre",
+  "keepsake": ""
+ }
+]

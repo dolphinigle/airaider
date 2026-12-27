@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Mediterranean vine-grower thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, soft-spoken Mediterranean vine grower whose gentle ways won over the fairies of his vineyard.",
+  "personality": "gentle, patient, soft-spoken, obedient, kind",
+  "expression": "a small, soft smile and calm, lowered eyes",
+  "face": "a Mediterranean face: warm olive skin, shaggy dark auburn hair falling over the ears and brow, a full short auburn beard, gentle brown eyes under thick brows, a big straight nose, full sun-flushed cheeks",
+  "body": "musclegut",
+  "bodyText": "towering musclegut build, big muscles with a big round belly, broad olive shoulders, thick olive forearms and heavy calves",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a grape-purple sackcloth tunic with short sleeves, stretched snug over his broad chest and round belly, blotched with old grape stains and frayed at the hem, belted with straw-coloured rope; short olive-drab trousers ending at the knee, one knee patched; bare calves and feet",
+  "palette": [
+   [
+    "grape purple",
+    "#6b4270"
+   ],
+   [
+    "olive drab",
+    "#77763f"
+   ],
+   [
+    "straw",
+    "#cdb878"
+   ]
+  ],
+  "kit": "a gnarled, shoulder-high grapevine staff with living leaves and purple grapes, tiny grown vineyard fairies around it",
+  "variant": "grapevine staff",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A vine grower on a quiet terraced hillside",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A soft hide cord tied loosely round his thick left wrist.",
+  "jobPiece": "grapevine staff",
+  "keepsake": "",
+  "work": "Priest: pours grape juice into the offering bowls and asks the fairies' blessing"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Indian fairy-garden prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant, proud Indian prince who speaks more kindly to his fairies than to any master.",
+  "personality": "proud, distant, elegant, cold, dignified",
+  "expression": "a cool, level look down his nose, lips closed",
+  "face": "an Indian face: fair golden-toned skin, waist-length straight violet-black hair tied low with white silk, cold violet-brown almond eyes with long lashes, fine arched brows, a high-bridged slender nose, a clean-shaven sharp jaw, one pierced ear",
+  "body": "lean",
+  "bodyText": "tall lean build, straight shoulders, narrow waist, light firm muscle, fair golden-toned skin on his long neck and elegant hands",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long high-collared court robe",
+  "clothes": "a long moonlit-rose silk robe falling straight to the ankles, closed to a high collar, with wide sleeves lined in dusk violet and jasmine-white pearl embroidery down the front, the silk threadbare at the elbows, the embroidery frayed with pearls missing; flat dusk-violet cloth slippers",
+  "palette": [
+   [
+    "moonlit rose",
+    "#c9a0a8"
+   ],
+   [
+    "jasmine white",
+    "#ece6d4"
+   ],
+   [
+    "dusk violet",
+    "#5d5078"
+   ]
+  ],
+  "kit": "a sprig of white jasmine, with tiny grown jasmine fairies weaving veils of pale moonlit glamour",
+  "variant": "jasmine glamour",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "A prince who kept a fairy-haunted palace garden",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A finely patterned dark iron cuff on each slender wrist, the two joined by a short chain, and a thin hammered-iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "sprig of white jasmine",
+  "keepsake": "a single pearl earring",
+  "work": "Priest: scatters jasmine petals over the altar and calls fairies to bless visitors"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "European militia-earl thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A gracious European earl who keeps his good manners in chains and salutes each opponent sincerely.",
+  "personality": "gracious, courteous, dignified, sincere",
+  "expression": "a warm, composed gaze with a slight, polite smile",
+  "face": "a handsome mature European face with fair, finely lined skin, high cheekbones, a long slim nose and a well-cut chin; warm grey eyes with creases at the corners; silver-streaked brown hair parted neatly at the side; a trimmed grey moustache",
+  "body": "mature",
+  "bodyText": "trim, upright mature build with straight shoulders, a lean firm chest and long legs, fair skin with fine lines at the neck and hands",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "caped riding mantle",
+  "clothes": "a long, loose faded-heather wool riding mantle to the calves, buttoned over the chest, with three layered shoulder capes frayed along their edges and a high turned-down collar, a yellowed ivory shirt with full cuffs, loose fawn trousers with a mended knee, scuffed brown riding boots",
+  "palette": [
+   [
+    "faded heather",
+    "#8c7a93"
+   ],
+   [
+    "old ivory",
+    "#e0d5bc"
+   ],
+   [
+    "fawn",
+    "#a88f6d"
+   ]
+  ],
+  "kit": "a long, slender flintlock hunting gun with silver vines inlaid along its dark stock, and a small powder horn",
+  "variant": "flintlock hunting gun",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "An earl who commanded his county's militia",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain dark iron cuff sits round each wrist, with no chain between them.",
+  "jobPiece": "a silver-inlaid flintlock hunting gun",
+  "keepsake": "a pressed-silver family brooch pinned at the collar",
+  "work": "Marksman: fires at clay discs in the air after bowing to his rival"
+ }
+]

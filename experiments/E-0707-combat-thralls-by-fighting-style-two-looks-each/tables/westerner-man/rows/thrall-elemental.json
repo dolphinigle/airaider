@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-1",
+  "name": "European fountain-master thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting European fountain master who measures each jet of water and corrects his own work first.",
+  "personality": "exacting, diligent, tidy, self-critical",
+  "expression": "a focused, measuring look with one brow slightly raised",
+  "face": "a European face with fair skin, a narrow high-bridged nose, defined cheekbones and a faint crease between straight brows; light-brown hair combed flat in a sharp side part; a short beard trimmed to a clean line; precise steel-blue eyes",
+  "body": "hunk",
+  "bodyText": "trim, muscular hunk build with a firm chest, a tight waist, rounded shoulders and strong bare arms; fair skin, lightly flushed at the shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless faded sea-green linen wrap vest, folded flat across the chest in a neat V and belted snug with a brass-brown cloth band, its short hem frayed but trimmed even, narrow clean-white linen trousers with small square mends at both knees, brass-brown cloth wraps round the ankles, plain rope-soled shoes",
+  "palette": [
+   [
+    "faded sea green",
+    "#6fa497"
+   ],
+   [
+    "clean white",
+    "#e6e6dd"
+   ],
+   [
+    "brass brown",
+    "#94773f"
+   ]
+  ],
+  "kit": "a long brass fountain key with a ring handle, three thin, even jets of clear water arcing from its tip",
+  "variant": "fountain-key water jets",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "A fountain master at a royal garden",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a brass fountain key",
+  "keepsake": "a small brass drawing compass on a cord round his neck",
+  "work": "Mage: fills the tower's glass vessels with exactly measured jets of water"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-2",
+  "name": "European weather-mage thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "Walls cannot tame this European weather mage, who laughs at orders and longs for the open sea.",
+  "personality": "free-spirited, defiant, bold, restless",
+  "expression": "a loud, mocking laugh under a challenging glare",
+  "face": "a European face with fair, sea-tanned skin, a broad straight nose, strong cheekbones and creases at the eyes; long, windblown golden-brown hair past the shoulders with a few thin braids; a short, rough golden-brown beard; lively turquoise eyes",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge chest, sculpted abs, wide shoulders and thick arms and calves; fair skin tanned light gold over the bare right shoulder, chest and side",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a closed sailcloth smock with broad faded-coral stripes and a wide boat neck, ending at the waist, its whole right side torn away from shoulder to hip to bare that arm, half the chest and the ribs, one full sleeve left, snug sky-blue wool knee breeches bleached along the seams, bare calves and feet",
+  "palette": [
+   [
+    "sailcloth",
+    "#ddd3bd"
+   ],
+   [
+    "faded coral",
+    "#d0745f"
+   ],
+   [
+    "sky blue",
+    "#7fb0cf"
+   ]
+  ],
+  "kit": "a carved bone wind whistle in one hand, a visible, curling gust of pale wind pouring from it",
+  "variant": "bone wind whistle",
+  "heritage": "european",
+  "skin": "tanned",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A weather mage who guided merchant ships",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad iron collar sits on his neck, an iron cuff closes on each wrist, two short chains run from the cuffs up to the collar and hold both hands close to his chest, and one iron fetter closes on his left ankle.",
+  "jobPiece": "a bone wind whistle",
+  "keepsake": "a small pale seashell on a cord round his neck",
+  "lowerGarment": "snug sky-blue wool knee breeches",
+  "work": "Mage: blows thick spell smoke out of the tower with a roaring wind"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Orc caravan-outrider thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "Easy-going and sure of himself, this orc outrider wins over the whole arena with a quiet smile.",
+  "personality": "relaxed, confident, charming, observant",
+  "expression": "a quiet, lopsided smile with relaxed eyes",
+  "face": "dark pine-green skin, a long handsome adult face with a strong jaw, a straight nose and a full lower lip, slim medium tusks, plum-black hair in one thick side braid, relaxed silver-grey eyes, pointed ears, one pierced with a small silver stud",
+  "body": "bara",
+  "bodyText": "tall bara build, broad heavy shoulders, thick chest, sculpted abs, strong rider's thighs, smooth dark pine-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, riding coat off one shoulder",
+  "clothes": "a faded-teal horseman's riding coat with a split knee-length skirt, one sleeve worn and the other shoulder slipped off to bare a thick arm and half his chest, worn-tan cuffs rubbed thin, a wide worn-tan sash, close charcoal-brown trousers patched inside the knees, scuffed tan riding boots",
+  "palette": [
+   [
+    "faded teal",
+    "#3F7F80"
+   ],
+   [
+    "worn tan",
+    "#B08D62"
+   ],
+   [
+    "charcoal brown",
+    "#3E342F"
+   ]
+  ],
+  "kit": "a long-handled horse-cutting sword with a broad curved blade and a worn-tan cord grip",
+  "variant": "horse-cutting sword",
+  "disposition": "Charmer",
+  "before": "An outrider who guarded salt caravans on high roads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears one thin hammered iron ring collar, its front smooth and plain all the way round.",
+  "jobPiece": "long-handled horse-cutting sword",
+  "keepsake": "a small silver harness bell on a cord",
+  "work": "Gladiator: sweeps his long blade in wide, easy arcs before the cheering crowd"
+ }
+]

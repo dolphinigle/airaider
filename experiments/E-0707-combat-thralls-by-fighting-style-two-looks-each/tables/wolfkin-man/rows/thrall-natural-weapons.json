@@ -11,12 +11,12 @@
   "expression": "blazing glare, fangs bared in a proud, angry snarl",
   "face": "a handsome, fierce adult husky's face with deep black fur, a clean white muzzle, white brow spots, tall upright black ears, bright ice-blue eyes with dark rims and strong white fangs; a thick spiked snow-white head tuft growing out of his crown fur, swept up and back between the ears",
   "body": "bara",
-  "bodyText": "bara furry build, towering and powerful, black fur over the back, shoulders and outer arms, a huge white furry chest, sculpted white-furred abs, thick arms and thighs, white forearms and paws, a big bushy husky tail, black with a white tip, curling upward",
+  "bodyText": "bara furry build, towering, powerful, black fur, huge white chest, sculpted white abs, thick arms and thighs, white forearms and paws, bushy upcurled black husky tail, white tip",
   "heightCm": 191,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug loincloth cut from a faded plum wool blanket, wrapped close around his hips and between his legs, its front smooth and fitted, its edges frayed, tied at both hips with short knots of undyed cord and with nothing hanging from it; thick raw-fleece shin wraps bound from ankle to knee with criss-crossed undyed cord; chest, back, abs, arms and thighs bare, bare paws",
+  "clothes": "a snug loincloth cut from a faded plum wool blanket, wrapped close round his hips and between his legs, smooth in front, frayed at the edges, tied at both hips with undyed cord; thick raw-fleece shin wraps from ankle to knee, bound with undyed cord; chest, back, abs, arms and thighs bare, bare paws",
   "palette": [
    [
     "faded plum",
@@ -38,11 +38,57 @@
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain loops round each thick shoulder and through each armpit, crossing at an iron ring between his shoulder blades and pulled tight against his swelling chest, with a separate iron manacle on each wrist and a broad riveted iron collar round his neck with a short broken chain hanging from its front.",
+  "restraint": "A rough dark iron chain loops round each shoulder and armpit, crossing at an iron ring between his shoulder blades, tight against his chest; separate iron manacle on each wrist; broad riveted iron collar with a short broken chain in front.",
   "jobPiece": "his own fangs and thunderous howl",
   "keepsake": "a washed-orange wool scarf knotted round his left upper arm",
   "lowerGarment": "a snug loincloth cut from a faded plum wool blanket",
   "mark": "",
   "work": "Gladiator: stuns armoured challengers with a thunderous howl, then wrestles them to the sand"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-natural-weapons",
+  "job": "Natural weapons (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-natural-weapons-2",
+  "name": "Wolfkin shop-doorman thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening, scarred wolfkin with a powerful bite who is far more scared than he looks.",
+  "personality": "timid, gentle, anxious, loyal",
+  "expression": "bared fangs, worried brows, wide uneasy eyes",
+  "face": "a fearsome, handsome adult wolf's face with jet-black fur, a dark grey muzzle, three pale claw marks across the muzzle and left cheek, wide yellow eyes under worried brows, large white fangs, and black ears turned slightly back; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, massive and heavy, jet-black fur, a broad dark grey furry chest, a big round belly, bull-thick neck and shoulders, a thick black tail",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow strip of torn dusty-mauve wool blanket with a hole for his head, one end stopping above his belly, the other down his back, sides fully open, flanks, arms and round belly bare; snug mud-brown wool trousers torn off at the calf, a flat bone-coloured cloth waistband, bare paws",
+  "palette": [
+   [
+    "dusty mauve",
+    "#8a6a80"
+   ],
+   [
+    "mud brown",
+    "#5e4b3b"
+   ],
+   [
+    "bone",
+    "#d3c8b0"
+   ]
+  ],
+  "kit": "no weapon, only his own crushing jaws, long white fangs and the weight of his shoulders",
+  "variant": "crushing bite",
+  "disposition": "Fearful",
+  "before": "A doorman at a jeweller's shop",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A hinged dark-iron collar sits round his thick neck with a short chain hanging from it over the blanket strip on his chest, and an iron manacle on each wrist is joined to the other by a rough linked chain.",
+  "jobPiece": "his own fangs and jaws",
+  "keepsake": "",
+  "lowerGarment": "snug mud-brown wool trousers torn off at the calf",
+  "mark": "face scar: three pale claw marks across his muzzle and left cheek",
+  "work": "Gladiator: bites spear shafts in two and hopes his opponent gives up quickly"
  }
 ]

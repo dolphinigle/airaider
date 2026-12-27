@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Catkin dragon-rider thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A tall, glowering catkin dragon rider who silences the barracks but is gentle with frightened captives.",
+  "personality": "intimidating, quiet, protective, gentle",
+  "expression": "a dark, piercing glower, jaw set",
+  "face": "a lean, imposing adult face with cool brown skin, a strong long jaw, hollow cheeks, a high-bridged nose and full, unsmiling lips; heavy straight brows over piercing silver eyes with slit pupils; deep navy hair in a long, tight braid; pointed navy cat ears",
+  "body": "slender",
+  "bodyText": "very tall and lean, long rider's legs, a narrow waist, square shoulders and light, hard muscle; cool brown skin; a slim navy tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scale-stitched hide riding suit",
+  "clothes": "a close-fitting riding suit of scuffed pewter hide stitched all over in a dragon-scale pattern, laced high at the throat with mist-white cord, long tight night-navy wool sleeves worn thin at the elbows, slim legs with rubbed patches inside the thighs, and knee-high navy riding boots with cracked toes",
+  "palette": [
+   [
+    "pewter",
+    "#7e858c"
+   ],
+   [
+    "night navy",
+    "#26304a"
+   ],
+   [
+    "mist white",
+    "#dfe5e6"
+   ]
+  ],
+  "kit": "a panther-sized dragon spirit of silver mist with a long, slender body and pale glowing eyes",
+  "variant": "mist dragon spirit",
+  "disposition": "Menacing",
+  "before": "A dragon rider who patrolled a royal border",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A body harness of rough hide straps joined by dark iron rings crosses her chest and back and frames her shoulders, with a broad iron collar round her neck and a separate iron cuff on each wrist.",
+  "jobPiece": "silver mist dragon spirit",
+  "keepsake": "",
+  "work": "Priest: calms frightened visitors by wrapping them in her dragon's cool silver mist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Catkin royal-treasurer thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A gracious catkin treasurer who keeps count of favours and lets her golden dragon settle the debts.",
+  "personality": "gracious, calculating, patient, persuasive",
+  "expression": "a polite, knowing half-smile, eyes slightly narrowed",
+  "face": "a refined adult face with golden tan skin, a tapered jaw, a straight nose with a rounded tip and a full lower lip; long copper eyes with slit pupils; sleek honey-brown hair cut at the collarbone, longer on one side; honey-brown cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth golden tan skin; a sleek honey-brown tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless gown with a keyhole neckline",
+  "clothes": "a faded copper silk court gown with a high neckband, a keyhole opening at the chest and a wholly bare back, close elbow-length sleeves edged in rubbed treasury-gold braid, a broad ink-black sash wound at the waist, a straight ankle-length skirt with a frayed hem and one neat darn, flat black slippers",
+  "palette": [
+   [
+    "faded copper",
+    "#b8703f"
+   ],
+   [
+    "treasury gold",
+    "#d6b04c"
+   ],
+   [
+    "ink black",
+    "#28262a"
+   ]
+  ],
+  "kit": "a heavy round gold coin seal stamped with a dragon; a dog-sized golden dragon spirit at her side",
+  "variant": "coin seal, golden dragon",
+  "work": "Priest: weighs the offerings and burns them in her golden dragon's fire",
+  "disposition": "Schemer",
+  "before": "A treasurer who managed a king's vaults",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A flat, dark iron cuff sits round each wrist, the two cuffs not joined.",
+  "jobPiece": "gold coin seal",
+  "keepsake": ""
+ }
+]

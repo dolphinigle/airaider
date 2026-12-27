@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Nordic goatherd thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A bashful Nordic goatherd whose gentle heart won him the friendship of the meadow fairies.",
+  "personality": "shy, gentle, sincere, kind",
+  "expression": "a small, bashful smile with blushing cheeks",
+  "face": "a grown man's Nordic face with milky fair skin, blushing freckled cheeks, broad cheekbones, a short straight nose and a strong rounded jaw; soft periwinkle eyes under pale brows; fluffy pale-blond hair falling over the forehead, clean-shaven",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and sturdy calves, milky fair skin with freckles across the shoulders",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short-sleeved dull meadow-green homespun smock to mid-thigh, belted snug over the round belly with a broad plaited straw belt, one faded-heather patch at the shoulder, a frayed neckline, straw-coloured linen trousers ending ragged at the knee, bare calves, simple woven straw shoes",
+  "palette": [
+   [
+    "dull meadow green",
+    "#7b8f5e"
+   ],
+   [
+    "straw",
+    "#cbb67c"
+   ],
+   [
+    "faded heather",
+    "#937a95"
+   ]
+  ],
+  "kit": "a long wooden herding horn wrapped in pale birch bark, circled by tiny golden fairy lights",
+  "variant": "birch-bark fairy horn",
+  "work": "Priest: calls friendly fairies with his horn to comfort grieving visitors",
+  "heritage": "nordic",
+  "skin": "fair, milky",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Shy",
+  "before": "A goatherd who summered in high meadows",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A wide cuff of rough hide tied with cord sits snug round each wrist, the two cuffs not joined.",
+  "jobPiece": "long birch-bark horn with fairy lights",
+  "keepsake": "a dried heather sprig in a cord bracelet above the left cuff"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Slavic fairy-knight thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Slavic knight, once sworn to a fairy queen, who serves with quiet grace.",
+  "personality": "devoted, graceful, humble, steadfast",
+  "expression": "a calm, earnest gaze with a faint smile",
+  "face": "a Slavic face with clear fair skin, high wide cheekbones, a long straight nose, a firm square jaw and a slight cleft in the chin; earnest leaf-green eyes under level brows; smooth honey-ash hair to the shoulders, clean-shaven",
+  "body": "bara",
+  "bodyText": "a huge, powerful build with a massive chest, sculpted abs, broad shoulders and heavy thighs, smooth-looking fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "full plate, overlapping leaf plates",
+  "clothes": "tarnished old-silver full plate made of broad overlapping leaf shapes, a closed breastplate and belly plates fitted to his huge chest, leaf-pointed shoulder guards, gauntlets and greaves, dull-lilac enamel edges chipped to bare metal, a dry-leaf-green padded collar and frayed green cloth showing at the joints, head bare",
+  "palette": [
+   [
+    "old silver",
+    "#8e938f"
+   ],
+   [
+    "dull lilac",
+    "#8b7c9c"
+   ],
+   [
+    "dry leaf green",
+    "#69714f"
+   ]
+  ],
+  "kit": "living green briar vines with sharp thorns and pale roses, coiling from his gauntlets",
+  "variant": "living briar vines",
+  "work": "Priest: grows pale roses round the altar as offerings to the fae",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "elven",
+  "bodyHair": "none",
+  "disposition": "Devoted",
+  "before": "A knight who guarded a fairy queen's grove",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "living briar vines with pale roses",
+  "keepsake": ""
+ }
+]

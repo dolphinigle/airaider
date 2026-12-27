@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Catkin prize-boxer thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered catkin prize boxer who snaps at kindness, blushes, and shares his water afterwards.",
+  "personality": "hot-tempered, stubborn, proud, secretly kind",
+  "expression": "an angry, blushing scowl with one fang showing",
+  "face": "a handsome adult orange tiger's face, vivid red-orange fur with sharp black stripes, a white muzzle that shows his blush, a pink nose, rounded ears, slanted angry brows, bright turquoise eyes; short spiked white hair growing out of his crown fur",
+  "body": "hunk",
+  "bodyText": "compact, hard-muscled hunk furry build, round shoulders, strong arms, a firm white furry chest, a tight narrow waist and powerful thighs, vivid red-orange striped fur, a ringed tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug slate-blue sackcloth loincloth knotted at both hips, cut high to bare the sides of his thighs, a wide dirty-cream cloth band wound from hips to lower ribs, washed-rust cloth wraps from knuckles to elbow, one frayed washed-rust strip tied round the right thigh, chest, shoulders and legs bare, bare feet",
+  "palette": [
+   [
+    "slate blue",
+    "#56708c"
+   ],
+   [
+    "dirty cream",
+    "#cfc0a0"
+   ],
+   [
+    "washed rust",
+    "#a2603f"
+   ]
+  ],
+  "kit": "no weapon, his fists bound in thick washed-rust cloth wraps for fast jabs and uppercuts",
+  "variant": "cloth-wrapped fists",
+  "disposition": "Defiant",
+  "before": "A prize boxer at the harbour fairs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick dark iron chain loops round each shoulder and through each armpit, pulled taut against his bare chest and joined at an iron ring between the shoulder blades, with a rough iron cuff on the left wrist and another on the right wrist.",
+  "jobPiece": "cloth-wrapped fists",
+  "keepsake": "",
+  "work": "Gladiator: batters bigger opponents with quick jabs and drops them with an uppercut",
+  "lowerGarment": "a snug slate-blue sackcloth loincloth knotted at both hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Catkin wrestling-coach thrall",
+  "archetypeFamily": "daddy",
+  "twist": "Fatherly and strong as an oak, this catkin wrestling coach keeps the newer fighters on their feet.",
+  "personality": "fatherly, steady, patient, protective",
+  "expression": "a warm, tired smile with steady eyes",
+  "face": "a rugged adult lion face, sandy fur, a pale cream muzzle and chin, a brown nose, rounded ears, the left one nicked, gentle hazel eyes with smile creases; a full chestnut mane swept back from the brow and braided at the jaw",
+  "body": "musclegut",
+  "bodyText": "big, heavy-muscled musclegut furry build, thick arms and shoulders, a big round belly, sandy fur with a pale cream furry chest, a long dark-tufted tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "low-scooped wrestling singlet",
+  "clothes": "a snug faded-plum knitted wrestling singlet with short legs ending at mid-thigh, its two narrow shoulder straps plunging in a deep scoop to the navel, baring his furry chest, upper belly and flanks, the ribbed wool stretched and darned over the round belly, cracked-hide knee guards, bare calves and bare paws",
+  "palette": [
+   [
+    "faded plum",
+    "#6f4666"
+   ],
+   [
+    "cracked hide",
+    "#8d6a48"
+   ],
+   [
+    "faded blue",
+    "#6f8fae"
+   ]
+  ],
+  "kit": "no weapon, big bare hands for arm drags, firm grips and heavy pins",
+  "variant": "arm drags and pins",
+  "disposition": "Enduring",
+  "before": "A wrestling coach in a mountain village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A heavy hinged collar of rough dark iron round his neck, closed with a thick pin at the side, its front smooth and plain all the way round.",
+  "jobPiece": "bare wrestling hands",
+  "keepsake": "a faded blue cloth wristband",
+  "work": "Gladiator: pins bigger rivals to the sand, then helps them back up",
+  "lowerGarment": "a snug faded-plum knitted wrestling singlet with short legs ending at mid-thigh"
+ }
+]

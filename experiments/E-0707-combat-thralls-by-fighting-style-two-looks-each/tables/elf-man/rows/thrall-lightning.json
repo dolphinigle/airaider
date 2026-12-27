@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Elf silver-wire drawer thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting elf wire drawer who practises each spark until the line is perfectly straight.",
+  "personality": "exacting, diligent, focused, proud of good work",
+  "expression": "narrowed, concentrating eyes, one brow slightly raised, lips pressed together",
+  "face": "a sharp, elegant adult elf face with light tan skin, pointed ears, angular cheekbones, a slim straight nose and a clean-shaven, tapered jaw; clear yellow-green eyes under thin, slanted black brows; jet-black hair combed into a smooth, sharp side sweep",
+  "body": "slender",
+  "bodyText": "slim and long-limbed, light tan skin, neat straight shoulders, a narrow waist, lean defined muscle and long, precise fingers",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close-knit jersey",
+  "clothes": "a close copper-rose knitted jersey with a high folded neck, following his lean chest and narrow waist, long tight sleeves with neat charcoal darns at both elbows, a thin electric-yellow stripe round each cuff, trim high-waisted charcoal trousers rubbed pale at the knees, flat grey cloth shoes",
+  "palette": [
+   [
+    "copper rose",
+    "#b5705f"
+   ],
+   [
+    "charcoal",
+    "#3a3b40"
+   ],
+   [
+    "electric yellow",
+    "#e2cf4a"
+   ]
+  ],
+  "kit": "a long coil of fine silver wire in wide loops, with bright yellow lightning running along it",
+  "variant": "lightning on silver wire",
+  "disposition": "Earnest worker",
+  "before": "A silver-wire drawer for royal jewellers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a looped coil of silver wire",
+  "keepsake": "",
+  "work": "Mage: threads lightning through silver wire to charge rows of storm crystals evenly",
+  "lowerGarment": ""
+ }
+]

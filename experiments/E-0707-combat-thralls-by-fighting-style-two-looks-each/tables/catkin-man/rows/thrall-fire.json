@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-1",
+  "name": "Catkin chestnut-roaster thrall",
+  "archetypeFamily": "genki",
+  "twist": "Always laughing, this burly catkin chestnut roaster greets rivals like customers and cheers up the barracks.",
+  "personality": "cheerful, loud, generous, tireless",
+  "expression": "a big open laugh, eyes bright and merry",
+  "face": "handsome adult lion face, warm honey fur, a pale cream muzzle and chin, a warm brown nose, rounded ears, sparkling green eyes; a fluffy bright-orange mane growing from his crown and falling full and thick to his shoulders",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big round arms, heavy chest and a big round belly, warm honey fur, cream furry chest and belly, a honey tail with an orange tuft",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "lowerGarment": "a singed chestnut-brown sackcloth breechclout wound snug and flat round the hips",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a singed chestnut-brown sackcloth breechclout wound snug and flat round the hips and knotted at each side, its edges burnt ragged, nothing hanging in front; separate faded-orange cloth leggings from knee to ankle, patched in ash cream and tied below the knee with ash-cream cord; chest, round belly, arms and thighs bare, bare feet",
+  "palette": [
+   [
+    "chestnut brown",
+    "#6d412c"
+   ],
+   [
+    "faded orange",
+    "#c27a42"
+   ],
+   [
+    "ash cream",
+    "#cbbd9f"
+   ]
+  ],
+  "kit": "two round iron fire baskets on short chains, full of glowing embers and bright orange flame",
+  "variant": "chained fire baskets",
+  "disposition": "Cheerful survivor",
+  "before": "A chestnut roaster at winter street markets",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "He wears a broad cuff of rough hide tied with cord on each wrist, the two cuffs not joined.",
+  "jobPiece": "two iron fire baskets on short chains",
+  "keepsake": "",
+  "work": "Mage: roasts fire crystals in iron baskets until they glow and hold their heat"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Catkin furnace-stoker thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued catkin furnace stoker who scorns rich bathers and keeps the poor ones warm.",
+  "personality": "sarcastic, weary, proud, secretly kind",
+  "expression": "a dry, crooked sneer under tired, half-lidded eyes",
+  "face": "rugged adult tiger face, deep red-brown fur with charcoal stripes over the brow and cheeks, a smoky tan muzzle, a dark nose, rounded ears, pale yellow-green eyes; black hair growing from his crown fur, slicked straight back between the ears",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders, thick chest, sculpted abs and heavy forearms, deep red-brown fur with charcoal stripes, smoky tan chest, a long striped tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick soot-violet sackcloth smock falling straight to the knees, its wide square neck showing the throat and collarbones, broad sleeves cut off at the elbow, a row of small burn holes along the hem and one pale-ash patch on the chest; loose scorched-brown trousers, pale-ash cloth wraps round the feet",
+  "palette": [
+   [
+    "soot violet",
+    "#4c4354"
+   ],
+   [
+    "scorched brown",
+    "#6a5042"
+   ],
+   [
+    "pale ash",
+    "#bcb7ae"
+   ]
+  ],
+  "kit": "a long iron coal shovel heaped with burning coals, orange embers streaming from its blade",
+  "variant": "iron coal shovel",
+  "disposition": "Resigned",
+  "before": "A furnace stoker beneath a grand city bathhouse",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope is wound round each wrist with a long slack length between them, and he wears a riveted dark iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long iron coal shovel",
+  "keepsake": "",
+  "work": "Mage: shovels enchanted coals beneath the great cauldron and keeps its heat perfectly even"
+ }
+]

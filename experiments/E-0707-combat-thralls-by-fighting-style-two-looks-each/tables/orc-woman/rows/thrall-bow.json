@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-1",
+  "name": "Orc orchard-keeper thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle orc orchard keeper who cares for her household and worries whenever someone goes hungry.",
+  "personality": "gentle, caring, loyal, easily worried",
+  "expression": "a tender smile, brows slightly raised in concern",
+  "face": "a sweet adult orc face with warm spring-green skin, softly rounded cheekbones, a short straight nose, full rosy lips, two small rounded white tusks and pointed ears; warm brown eyes under soft brows; honey-brown hair in a long, loose side braid",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft strong arms, warm spring-green skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy hip-length wrap jacket cut from an old apple-green bed quilt, stitched in soft diamonds, crossed high over the chest and tied shut at one side with two cherry-red cloth tapes, wide elbow-patched sleeves, very wide oat-coloured homespun trousers with cherry-red patches and frayed ankle hems, flat oat cloth shoes",
+  "palette": [
+   [
+    "apple green",
+    "#9db86a"
+   ],
+   [
+    "cherry red",
+    "#b23a48"
+   ],
+   [
+    "oat",
+    "#dccfae"
+   ]
+  ],
+  "kit": "a broad ash-wood flatbow with a cloth-wrapped grip, and a woven willow quiver of plain arrows",
+  "variant": "ash flatbow",
+  "disposition": "Devoted",
+  "before": "An orchard keeper who drove crows from her trees",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "She wears one broad, flat rough-hide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a broad ash flatbow",
+  "keepsake": "a red cherry-wood hair clip",
+  "work": "Marksman: shoots apples from a swinging rope, then shares them with the other captives"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Orc forest-duchess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "Captivity has taken this orc duchess's lands, but not her composure, her courtesy or her pride.",
+  "personality": "proud, courteous, composed, commanding",
+  "expression": "a calm, gracious look, chin held high",
+  "face": "a stately adult orc face with rich jade skin, high broad cheekbones, a long arched nose, full wine-dark lips, two slender polished tusks and pointed ears; heavy-lidded gold eyes under fine arched brows; wine-red hair in a crown braid with long curls down the back",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure with a very full bust, wide hips and soft strong thighs, firm archer's shoulders, rich jade skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "long hunting coat open over a low laced bodice",
+  "clothes": "a long faded viridian velvet hunting coat with wide turned-back cuffs and a torn hem, worn open over a boned antique-copper satin bodice, laced in front, its low neckline edged in ripped cream lace, fitted cream breeches rubbed thin at the knees, and tall scuffed copper-brown riding boots; collarbones and cleavage show",
+  "palette": [
+   [
+    "faded viridian",
+    "#2f7a63"
+   ],
+   [
+    "antique copper",
+    "#b06f47"
+   ],
+   [
+    "lace cream",
+    "#efe4cf"
+   ]
+  ],
+  "kit": "a tall dark-wood hunting bow inlaid with copper oak leaves, and a slim quiver of cream-feathered arrows",
+  "variant": "inlaid hunting longbow",
+  "disposition": "Captured noble",
+  "before": "A forest duchess who hosted the royal hunts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough dark iron manacle on each wrist, the two joined by a short iron chain, and a hinged iron collar round her neck with no chain on it.",
+  "jobPiece": "a tall copper-inlaid hunting bow",
+  "keepsake": "",
+  "work": "Marksman: sends long arrows across the whole field into a small copper ring"
+ }
+]

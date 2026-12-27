@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-1",
+  "name": "Dragonkin dairy-mistress thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "Unhurried and gently teasing, this dragonkin dairy mistress is happy in her household and cools every quarrel.",
+  "personality": "unhurried, kind, teasing, contented, motherly",
+  "expression": "a soft, teasing smile with relaxed, kindly eyes",
+  "face": "a soft, long oval adult face with fair cool skin, full smooth cheeks, a gently rounded nose and a wide, kind mouth; dark-blue eyes with slit pupils; powder-blue hair in a low, loose side bun with long front locks; smooth white horns curving gently back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong thighs; fair cool skin; a thick powder-blue dragon tail covered in smooth scales",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit gown with a wide rolled collar",
+  "clothes": "a soft faded-periwinkle wool knit gown, close-fitting from shoulder to upper thigh and easing into a calf-length ribbed skirt, with a wide snow-cream collar rolled low round the neck, long snug sleeves darned at the cuffs in cream yarn, a slim walnut hide belt, thick snow-cream stockings and worn walnut clogs",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#8791bd"
+   ],
+   [
+    "snow cream",
+    "#dfdacd"
+   ],
+   [
+    "walnut",
+    "#6b4e3d"
+   ]
+  ],
+  "kit": "a round-bellied pewter milk pitcher that pours a steady stream of soft white snow",
+  "variant": "pewter snow pitcher",
+  "disposition": "Content in slavery",
+  "before": "A dairy mistress who kept cream cold in the mountains",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pewter milk pitcher pouring snow",
+  "keepsake": "",
+  "work": "Mage: chills the tower's delicate potions under a blanket of soft snow"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Dragonkin gaming-hostess thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "Velvet manners hide the cool judgement of this dragonkin gaming hostess, whose glittering frost holds admirers still.",
+  "personality": "velvety, composed, perceptive, seductive, cool-headed",
+  "expression": "a faint, knowing smile with a cool, measuring gaze",
+  "face": "an adult face with umber skin, a sharp tapered jaw, hollow cheeks, a high-bridged nose and full wine-dark lips; pale silver eyes with slit pupils; ice-white chin-length hair in one deep wave, parted at the side; long slim black horns raked back, tips frosted",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, round hips; umber skin; a thick black dragon tail covered in scales, its heavy tip cased in clear ice",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless floor-length gown draped from one old wine-dark velvet curtain, its front folds falling open in a plunging neckline over a firm dull-black chest band, gathered at the waist with frayed frosted-grey curtain cord, arms bare, one side slit to mid-thigh, the hem ragged and the velvet sun-faded in long stripes, bare feet",
+  "palette": [
+   [
+    "faded wine",
+    "#5e2c3d"
+   ],
+   [
+    "frosted grey",
+    "#a9b3ba"
+   ],
+   [
+    "dull black",
+    "#2c2a2e"
+   ]
+  ],
+  "kit": "a floating veil of glittering silver-white frost, fine as lace, stiffening into clear ice at its edges",
+  "variant": "glittering frost veil",
+  "disposition": "Charmer",
+  "before": "A hostess at a grand gaming house",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin black rawhide collar, tied at the back with cord, sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a floating veil of glittering frost",
+  "keepsake": "a single frosted crystal earring",
+  "work": "Mage: draws frost across glass panes to teach apprentices slow freezing spells"
+ }
+]

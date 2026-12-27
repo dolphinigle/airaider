@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Dragonkin caravan-guard thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "This glowering dragonkin caravan guard frightens the whole barracks, yet blushes when anyone thanks her.",
+  "personality": "gruff, watchful, protective, easily flustered",
+  "expression": "a dark, heavy-browed glower with a faint blush",
+  "face": "a striking adult face with deep brown skin, a strong angular jaw, a broad straight nose and full, firmly set lips; glowering amber eyes with slit pupils under thick low brows; thick black-brown hair in a high rough tail with loose front locks; heavy smooth charcoal horns raked back",
+  "body": "athletic",
+  "bodyText": "tall and hard-toned, broad firm shoulders, strong arms, a flat muscled stomach; deep brown skin; a thick charcoal dragon tail covered in scales, a row of plates along the top",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a one-piece jumpsuit sewn from faded brick and cream striped tent canvas, its firmly stitched front open in a deep V down to a wide dark-umber cloth belt, one loose sleeve ending at the elbow and the other torn off at the shoulder, very wide legs cropped ragged at mid-calf; shins bare, flat rope sandals",
+  "palette": [
+   [
+    "faded brick",
+    "#8f4f42"
+   ],
+   [
+    "tent cream",
+    "#cbbd9f"
+   ],
+   [
+    "dark umber",
+    "#463a31"
+   ]
+  ],
+  "kit": "a huge two-handed morning star with a spiked iron head on a long, thick, iron-banded oak haft",
+  "variant": "two-handed morning star",
+  "disposition": "Menacing",
+  "before": "A caravan guard who watched the camp at night",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron harness runs over both shoulders and meets at a flat iron plate on her breastbone, framing her shoulders, with a thick iron cuff on her left wrist and another on her right, no chain between them.",
+  "jobPiece": "a two-handed spiked morning star",
+  "keepsake": "",
+  "work": "Gladiator: smashes heavy shields apart, then gruffly helps her beaten opponent stand"
+ }
+]

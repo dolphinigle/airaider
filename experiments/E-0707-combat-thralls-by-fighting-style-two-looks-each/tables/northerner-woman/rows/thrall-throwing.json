@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-1",
+  "name": "Slavic fireworks-maker thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A jumpy, warm-hearted Slavic fireworks maker who trembles at the gate and still aims bravely.",
+  "personality": "nervous, warm-hearted, clumsy, brave",
+  "expression": "wide worried eyes, blushing cheeks, a small shaky smile",
+  "face": "a Slavic face, a grown woman's, with pale skin and a quick pink blush, high wide cheekbones, a slim, slightly upturned nose and a soft, expressive mouth; mousy brown hair, uneven and shoulder-length with curling ends; wide brown-green eyes under raised brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure under loose, padded cloth, a full bust, a clear waist and round hips, slim skilful hands, pale skin that blushes easily",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a bulky, hip-length sackcloth jacket in slate violet, padded in uneven rolls and tied shut down one side with faded-coral cloth bows, with a tall soft collar and wide sleeves singed at the cuffs; very wide ash-white sackcloth trousers dotted with small burn holes, gathered at the ankles with coral cord, flat worn cloth shoes",
+  "palette": [
+   [
+    "slate violet",
+    "#67627D"
+   ],
+   [
+    "faded coral",
+    "#C5806D"
+   ],
+   [
+    "ash white",
+    "#D5D2C9"
+   ]
+  ],
+  "kit": "a small rope-handled basket of round clay fire pots with short cord fuses",
+  "variant": "clay fire pots",
+  "work": "Marksman: lobs fire pots that burst into coloured sparks above distant marker posts",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Fearful",
+  "before": "A fireworks maker in a crowded city workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A loose cuff of rough dark iron hangs on each wrist, a little too wide for her, with no chain between them.",
+  "jobPiece": "her basket of clay fire pots",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-2",
+  "name": "Nordic fur-seller thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A smooth-spoken Nordic fur seller who charms the front row before her first knife flies.",
+  "personality": "charming, confident, persuasive, cool-headed",
+  "expression": "a slow knowing smile, one brow lifted, a warm steady gaze",
+  "face": "a Nordic face, adult and alluring, with smooth ivory skin, sculpted high cheekbones, a fine straight nose, a defined jaw and full dusky-peach lips; golden blond hair in deep side-parted waves falling over one eye; dark blue eyes with long lashes",
+  "body": "voluptuous",
+  "bodyText": "tall and long-legged, with a very full bust, a narrow waist, wide hips and soft strong thighs, smooth ivory skin on the neck and shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned satin stage leotard with stockings",
+  "clothes": "a faded black-cherry satin stage leotard, boned and fully lined, with a straight neckline just below bare shoulders, long tight sleeves rubbed dull at the elbows and high-cut legs, a short frayed tail-skirt of smoke-silver satin hooked on behind, opaque smoke-silver stockings darned at one knee, scuffed dusky-peach heeled shoes",
+  "palette": [
+   [
+    "black cherry",
+    "#5A2233"
+   ],
+   [
+    "smoke silver",
+    "#A5A3A8"
+   ],
+   [
+    "dusky peach",
+    "#CF9C82"
+   ]
+  ],
+  "kit": "a matched set of slim steel throwing knives in a flat smoke-silver cloth roll",
+  "variant": "slim throwing knives",
+  "work": "Marksman: pins falling playing cards to a board with her slim knives",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Charmer",
+  "before": "A fur merchant's saleswoman who learned knife throwing from trappers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rawhide cord is tied round her bare neck with a small flat knot at the side.",
+  "jobPiece": "her set of slim throwing knives",
+  "keepsake": ""
+ }
+]

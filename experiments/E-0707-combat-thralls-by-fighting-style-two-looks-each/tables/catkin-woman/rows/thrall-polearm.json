@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-1",
+  "name": "Catkin hedge-cutter thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A jumpy catkin hedge cutter who dreads each bout and keeps everyone at a distance with her bill.",
+  "personality": "jumpy, anxious, careful, gentle",
+  "expression": "a wide-eyed, nervous look with a bitten lower lip",
+  "face": "a pretty heart-shaped adult face with light peach skin, flushed cheeks, a short upturned nose, a defined small chin and worried, slanting chestnut brows; wide hazel eyes with slit pupils; a messy chestnut bob with an uneven fringe; mottled tortoiseshell cat ears in black and ginger",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, light peach skin on her neck and collarbones; a puffed tortoiseshell tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy hedge-green smock dress to mid-calf with a wide round neckline and overlong sleeves that fall over the knuckles, a frayed burlap pinafore with two big sagging pockets tied in a bow at the back, chestnut wool stockings and low chestnut hide boots with mismatched laces, the green hem torn by thorns",
+  "palette": [
+   [
+    "hedge green",
+    "#5f7a4a"
+   ],
+   [
+    "burlap",
+    "#b09468"
+   ],
+   [
+    "chestnut",
+    "#7a4a2e"
+   ]
+  ],
+  "kit": "a long-shafted hedging bill with a broad hooked iron blade and a knotty hazel-wood shaft",
+  "variant": "hedging bill",
+  "disposition": "Fearful",
+  "before": "A hedge cutter who tended country lanes",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A soft rough-hide collar tied at the side of her neck with thin cord.",
+  "jobPiece": "a long-shafted hedging bill",
+  "keepsake": "",
+  "work": "Gladiator: hooks her opponents' weapons away with her bill and backs off quickly"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Catkin tournament-squire thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager catkin squire who found a new idol in the arena champion and copies her stance.",
+  "personality": "eager, admiring, loyal, hard-working",
+  "expression": "a bright, admiring smile with shining eyes",
+  "face": "a fresh, handsome adult face with light tan skin, a long clean jaw, high cheekbones, a narrow straight nose, a wide smiling mouth and level sandy brows; shining cornflower-blue eyes with slit pupils; sandy hair in a short, layered, windswept cut; sandy cat ears with white tips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, light tan skin on her neck and hands; a slim sandy tail with a white tip",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "squire's half-plate over a padded skirt",
+  "clothes": "a scuffed squire's half-plate of pale steel, its plain closed breastplate and jointed belly plates buckled shut at the sides, small round shoulder plates and dented forearm guards over faded cornflower padded sleeves, a quilted cornflower skirt to mid-thigh, a faded lemon cloth sash, patched lemon hose and pale steel knee guards over flat brown boots",
+  "palette": [
+   [
+    "pale steel",
+    "#b9c0c6"
+   ],
+   [
+    "cornflower",
+    "#6f8fc4"
+   ],
+   [
+    "faded lemon",
+    "#dccb7a"
+   ]
+  ],
+  "kit": "a partisan with a broad, tapering steel blade, two small side points and a blue-painted shaft",
+  "variant": "broad-bladed partisan",
+  "disposition": "Devoted",
+  "before": "A squire to a famous tournament lancer",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a broad-bladed partisan",
+  "keepsake": "",
+  "work": "Gladiator: performs the champion's famous spear thrusts in the opening bouts"
+ }
+]

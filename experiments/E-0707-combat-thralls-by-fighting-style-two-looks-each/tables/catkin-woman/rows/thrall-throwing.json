@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-1",
+  "name": "Catkin circus-rider thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A sparkling catkin circus star who treats the arena as her ring and lifts everybody's spirits.",
+  "personality": "sparkling, generous, confident, cheerful",
+  "expression": "a dazzling open smile with bright, wide eyes",
+  "face": "a glamorous adult woman's face with deep brown skin, a rounded oval shape, high full cheeks, a broad soft nose and full glossy lips; brilliant blue eyes with slit pupils and long lashes; platinum hair in big glossy rolled curls; fluffy white cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and a rider's strong round thighs; deep brown skin on her bare shoulders, arms and hands; a plumed white tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder spangled circus dress with a waist cincher",
+  "clothes": "a faded cobalt satin circus dress with a straight, lined neckline below bare shoulders, short puffed sleeves and gold spangles fallen away in patches, a worn-gold waist cincher laced up the front, a short, full skirt over crumpled soft-white petticoats, opaque white stockings darned at one knee and scuffed white ankle boots",
+  "palette": [
+   [
+    "faded cobalt",
+    "#3b5ba5"
+   ],
+   [
+    "worn gold",
+    "#c9a24a"
+   ],
+   [
+    "soft white",
+    "#f0ece2"
+   ]
+  ],
+  "kit": "a set of flat star-shaped steel throwing blades with worn gilt centres, carried in a small cobalt cloth pouch at her waist",
+  "variant": "star-shaped blades",
+  "disposition": "Cheerful survivor",
+  "before": "A trick rider in a royal circus",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin red cord is tied round her bare left wrist.",
+  "jobPiece": "star-shaped throwing blades",
+  "keepsake": "a white feather hair clip",
+  "work": "Marksman: throws spinning stars through swinging hoops and bows to the stands"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-throwing",
+  "job": "Throwing (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-throwing-2",
+  "name": "Catkin locksmith thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A quick-witted catkin locksmith who studies each gate, charms each guard and bides her time.",
+  "personality": "clever, charming, patient, sly",
+  "expression": "a small, knowing half-smile with narrowed, watchful eyes",
+  "face": "a fine-boned adult woman's face with golden skin, a tapered chin, a narrow, slightly upturned nose, defined cheekbones and a thin curving mouth; clever mint-green eyes with slit pupils; smoke-grey hair in a feathery pixie cut; tall smoke-grey cat ears",
+  "body": "slender",
+  "bodyText": "slim and supple, a narrow waist, light muscle and long legs; golden skin on her neck, hands and bare calves; a slim smoke-grey tail with darker rings",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close, long-sleeved charcoal sackcloth pullover with a small pointed hood lying down her back, square faded-mint patches at both elbows and one shoulder, worn over a narrow faded-mint sackcloth skirt to the knee, wrapped snug and laced down one hip with brass-yellow cord, flat charcoal cloth shoes; calves bare",
+  "palette": [
+   [
+    "charcoal",
+    "#44464a"
+   ],
+   [
+    "faded mint",
+    "#93bfa6"
+   ],
+   [
+    "brass",
+    "#a98a45"
+   ]
+  ],
+  "kit": "a handful of slim, square-sided iron throwing spikes in a narrow charcoal cloth roll at her waist",
+  "variant": "iron throwing spikes",
+  "disposition": "Schemer",
+  "before": "A locksmith who sold spare keys to thieves",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough iron cuff is locked round each wrist over the end of the sleeve, the two not joined.",
+  "jobPiece": "iron throwing spikes",
+  "keepsake": "",
+  "work": "Marksman: pins falling ribbons to a wooden post with quick iron spikes"
+ }
+]

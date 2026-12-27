@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Orc night-baker thrall",
+  "archetypeFamily": "joker",
+  "twist": "A quick-witted orc night baker whose dry, friendly jokes keep tired captives laughing.",
+  "personality": "quick-witted, dry, friendly, resilient",
+  "expression": "a crooked, knowing smile with amused eyes",
+  "face": "a warm, round-cheeked adult orc face with soft pea-green skin, a rounded chin, a short wide nose, full rosy-brown lips, two small blunt tusks, a dimple in one cheek and pointed ears; bright lavender eyes; fluffy chocolate-brown curls to the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and plump strong thighs, firm forearms from kneading dough, soft pea-green skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug wrap dress sewn from faded dusky-pink bed ticking with thin flour-white stripes, crossed over the bust to a modest V neck, with short sleeves, tied down one side with three blackberry cloth bows, its frayed hem just above the knee, one blackberry patch at the hip, bare calves and flat cloth shoes",
+  "palette": [
+   [
+    "dusky pink",
+    "#c98b95"
+   ],
+   [
+    "flour white",
+    "#f1ece0"
+   ],
+   [
+    "blackberry",
+    "#4a2f52"
+   ]
+  ],
+  "kit": "a cluster of round, floating puffs of soft blackberry-dark shadow, plump as risen dough",
+  "variant": "soft shadow puffs",
+  "disposition": "Cheerful survivor",
+  "before": "A night baker who made a town's morning bread",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "floating puffs of soft shadow",
+  "keepsake": "",
+  "work": "Mage: wraps light-shy spell scrolls in soft shadow so their ink never fades"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Orc cemetery-gardener thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A quiet orc cemetery gardener who sits with the grieving and speaks gently of the dead.",
+  "personality": "serene, gentle, patient, compassionate",
+  "expression": "a soft, closed-lipped smile with calm, lowered eyes",
+  "face": "a graceful, long adult orc face with pale grey-green skin, a high smooth forehead, hollow cheeks, a narrow straight nose and two slim ivory tusks; long pointed ears; deep indigo eyes under thin silver brows; long, straight silver-lavender hair tied near the ends",
+  "body": "slender",
+  "bodyText": "tall and willowy, with a long neck, narrow waist, long legs and lightly muscled gardener's arms, smooth pale grey-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a knee-length raven-grey sackcloth mantle, sewn shut down the front with thick ivory stitches, its pointed iris-lined hood lowered behind the neck, two side slits letting the arms through, over a narrow ivory linen shirt with long close sleeves and straight raven-grey trousers earth-stained at the frayed hems, soft grey cloth shoes",
+  "palette": [
+   [
+    "raven grey",
+    "#4b4a52"
+   ],
+   [
+    "ivory",
+    "#ebe3d0"
+   ],
+   [
+    "iris",
+    "#7d6bb0"
+   ]
+  ],
+  "kit": "a loose bunch of long-stemmed black lilies made of living shadow, their petals fading into dark mist",
+  "variant": "shadow lilies",
+  "disposition": "Serene",
+  "before": "A cemetery gardener who grew flowers for the graves",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A soft rope is tied loosely round her waist over the mantle as a belt, with a small blank wooden tag hanging from its knot.",
+  "jobPiece": "a bunch of shadow lilies",
+  "keepsake": "a pressed purple iris in a small glass locket on a thin cord",
+  "work": "Mage: grows shadow lilies that drink up stray curses in the Mage Tower"
+ }
+]

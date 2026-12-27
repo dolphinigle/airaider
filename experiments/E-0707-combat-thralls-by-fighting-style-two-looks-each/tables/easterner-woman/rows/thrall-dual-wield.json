@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Chinese jade-carver thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A graceful Chinese jade carver who loves clean lines and fights each bout with elegant care.",
+  "personality": "graceful, refined, expressive, exacting",
+  "expression": "a poised, dreamy smile, chin lifted, eyes bright",
+  "face": "a Chinese face, an adult woman with fair skin, a smooth heart shape, softly defined cheekbones, a delicate high-bridged nose and full dusty-rose lips; clear mint-green eyes under long arched brows; dark rose-brown hair, parted in the centre and coiled smoothly at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, fair skin, a full bust, a clear narrow waist, round hips, smooth shoulders and slim, supple arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-buttoned silk jacket with one sleeve and narrow trousers, eastern dress",
+  "clothes": "a faded lilac silk jacket cut skin-close from its high collar to the hip, buttoned down the right side with pale jade knots, its left sleeve long and frayed at the cuff, its right side finished sleeveless; matching narrow silk trousers, rubbed pale at the knees, dusty-rose piping and worn flat rose slippers; one arm bare",
+  "palette": [
+   [
+    "faded lilac",
+    "#b9a0cc"
+   ],
+   [
+    "pale jade",
+    "#b5d1bd"
+   ],
+   [
+    "dusty rose",
+    "#b8707f"
+   ]
+  ],
+  "kit": "a matched pair of long, narrow double-edged daggers with smooth carved hilts of pale jade",
+  "variant": "paired jade-hilted daggers",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "A jade carver who made ornaments for noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, rough iron cuff sits round each ankle, the two not joined.",
+  "jobPiece": "a pair of long jade-hilted daggers",
+  "keepsake": "a smooth pale jade pendant on a cord",
+  "work": "Gladiator: duels with twin daggers in elegant show bouts for noble guests"
+ }
+]

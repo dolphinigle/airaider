@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Chinese fortress-gunner thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "Big, soft-voiced and obedient, a Chinese fortress gunner carries the heavy loads for smaller captives.",
+  "personality": "gentle, obedient, patient, strong",
+  "expression": "a small, kind smile with soft, attentive eyes",
+  "face": "a Chinese adult woman's face with light tan skin, a broad handsome shape, full smooth cheeks, a wide soft nose and generous lips; dark brown hair in two thick looped braids; kind dark-brown double-lidded eyes under thick, gently sloping brows",
+  "body": "thick",
+  "bodyText": "big, heavy-set and soft, with broad shoulders, a full bust, a round belly, wide hips and thick strong arms, light tan skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "buttoned artillery gunner's jacket with wide trousers",
+  "clothes": "a faded brick-brown gunner's jacket with a short standing collar and washed-navy cuffs, buttoned snugly over the round belly with a single row of dull bronze buttons, square navy patches on both elbows and powder scorches on one cuff; a broad navy cloth belt, wide loose washed-navy trousers gathered at the ankle and scuffed black cloth boots",
+  "palette": [
+   [
+    "faded brick brown",
+    "#95614a"
+   ],
+   [
+    "washed navy",
+    "#3d4a66"
+   ],
+   [
+    "bronze",
+    "#9a7a45"
+   ]
+  ],
+  "kit": "a heavy bronze hand cannon with a thick bamboo-bound barrel, a wooden stock and a coiled slow match",
+  "variant": "bamboo-bound hand cannon",
+  "work": "Marksman: blasts stacked clay barrels apart with one booming shot from her hand cannon",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Docile",
+  "before": "A fortress gunner who served the gate cannon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, flat collar of rough brown hide tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy bamboo-bound hand cannon",
+  "keepsake": ""
+ }
+]

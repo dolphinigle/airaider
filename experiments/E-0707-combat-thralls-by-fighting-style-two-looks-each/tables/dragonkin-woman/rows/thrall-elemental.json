@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-2",
+  "name": "Dragonkin salt-merchant thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "Plain figures guide this unsentimental dragonkin salt merchant, who finishes each bout as briskly as a sale.",
+  "personality": "practical, unsentimental, brisk, exacting, cold",
+  "expression": "a cool, measuring stare with one brow slightly raised",
+  "face": "a striking adult oval face with pale brown skin, sharp cheekbones, a narrow high-bridged nose, firm full lips and thin straight brows; cold rust-red eyes with slit pupils; rose-brown hair in a severe, smooth low knot; straight faceted pink-white horns",
+  "body": "curvy",
+  "bodyText": "pale brown skin, an hourglass figure with a full bust, a trim waist and round hips; a thick rose-white dragon tail covered in scales, its heavy tip set with salt crystals",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded brocade jacket with close hose",
+  "clothes": "a worn salt-white brocade merchant's jacket moulded close to the waist, its high collar and slanted front shut with iron-brown knotted buttons, long narrow sleeves frayed at the cuffs, a short flared hem at the top of the thigh, close dull-rose wool hose darned at one knee, low iron-brown shoes",
+  "palette": [
+   [
+    "salt white",
+    "#d4cfc6"
+   ],
+   [
+    "dull rose",
+    "#9d6468"
+   ],
+   [
+    "iron brown",
+    "#4d3f3a"
+   ]
+  ],
+  "kit": "a whirling storm of sharp pink-white salt crystals circling above her open hand",
+  "variant": "salt crystal storm",
+  "disposition": "Cold",
+  "before": "A salt merchant who outbid her rivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff sits on her left wrist and another on her right, joined by a short chain, and a single heavy iron fetter rings her right ankle.",
+  "jobPiece": "a whirl of sharp salt crystals",
+  "keepsake": "",
+  "work": "Mage: grows salt crystals for protective wards and weighs out each batch exactly"
+ }
+]

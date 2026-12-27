@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crossbow",
+  "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-crossbow-2",
+  "name": "Catkin wall-guard thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Nothing impresses this sour catkin wall guard, least of all lords, yet he shares his blanket with newcomers.",
+  "personality": "sour, blunt, resigned, quietly generous",
+  "expression": "an unimpressed, heavy-lidded stare with one corner of the mouth turned down",
+  "face": "a hard, handsome adult black tiger's face, brown-black fur with pale fawn stripes, a dark brown muzzle, a black nose, narrow orange eyes, long pale whiskers, rounded ears, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, huge shoulders, a massive chest, sculpted abs, thick arms, brown-black fur with pale fawn stripes, a dark brown furry chest, a heavy striped tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "sleeveless scale coat",
+  "clothes": "a sleeveless mid-thigh coat of tarnished copper-brown metal scales, closed from throat to hem, several scales missing at the ribs and hem, thick dull-lilac padded sleeves with stuffing showing at one elbow, a plain iron-grey cloth belt, straight iron-grey wool trousers, heavy scuffed brown boots, head bare",
+  "palette": [
+   [
+    "tarnished copper",
+    "#8c6244"
+   ],
+   [
+    "dull lilac",
+    "#8b7f9b"
+   ],
+   [
+    "iron grey",
+    "#57595e"
+   ]
+  ],
+  "kit": "a long-stocked wall crossbow with a thick steel bow, and a small box of heavy bolts",
+  "variant": "long-stocked wall crossbow",
+  "disposition": "Resigned",
+  "before": "A wall guard for a greedy city council",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope is wound round each wrist with a long slack length running between them, and a broad flat rough-hide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long wall crossbow",
+  "keepsake": "",
+  "work": "Marksman: cracks thick oak shields at long range and ignores the applause"
+ }
+]

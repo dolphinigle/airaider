@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-2",
+  "name": "Catkin music-box maker thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender catkin music-box maker who loves her new household and soothes angry fighters with gentle melodies.",
+  "personality": "tender, devoted, patient, gentle",
+  "expression": "a tender, dimpled smile with softly shining eyes",
+  "face": "a lovely adult woman's face with light rosy skin, a softly squared jaw, dimpled cheeks, a small straight nose and gentle coral lips; large blue-violet eyes with slit pupils; caramel hair to the shoulders, half tied up with a cream bow; caramel cat ears",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips; light rosy forearms and neat hands; a fluffy caramel tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a calf-length dress sewn from periwinkle linen scraps in slightly different shades, laced snug at the waist with honey-brown cord, its sleeves ending at the elbow and its gathered skirt frayed at the hem; a soft cream shawl collar crossed over the front and tucked in; darned cream stockings and brown cloth shoes",
+  "palette": [
+   [
+    "periwinkle",
+    "#8b93c9"
+   ],
+   [
+    "cream",
+    "#f0e6cf"
+   ],
+   [
+    "honey brown",
+    "#a8743f"
+   ]
+  ],
+  "kit": "a small honey-brown wooden music box with an open lid, soft violet-blue light rising from its brass workings",
+  "variant": "enchanted music box",
+  "disposition": "Devoted",
+  "before": "A music-box maker in a lakeside town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "small wooden music box",
+  "keepsake": "a small brass winding key on a cream ribbon",
+  "work": "Mage: plays enchanted melodies that calm restless spirits in the summoning room"
+ }
+]

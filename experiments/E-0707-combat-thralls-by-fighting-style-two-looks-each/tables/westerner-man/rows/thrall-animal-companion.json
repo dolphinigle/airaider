@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "European falconer thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A gruff, easily flustered European falconer who hides badly how much he loves his great eagle.",
+  "personality": "gruff, shy, caring, easily flustered",
+  "expression": "a blushing frown with the eyes turned aside",
+  "face": "a European face, a handsome grown man; fair skin with a quick blush across the cheeks; reddish-brown hair in an untidy wolf cut, longer at the nape; sharp golden-green eyes, slanted brows, a straight narrow nose and a clean-shaven, firm jaw",
+  "body": "hunk",
+  "bodyText": "athletic, well-muscled build, a firm chest, a narrow waist, strong forearms and long legs, fair skin that flushes easily",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug russet-rose homespun shirt laced down the left side with pale-oat cord, close over the chest and waist, its right sleeve torn off at the elbow, the left arm covered from shoulder to knuckles by one thick feather-brown hide sleeve scored by talons, close dark-brown trousers with a pale-oat knee patch, soft ankle boots",
+  "palette": [
+   [
+    "russet rose",
+    "#a8625a"
+   ],
+   [
+    "feather brown",
+    "#6a5140"
+   ],
+   [
+    "pale oat",
+    "#d6c7a5"
+   ]
+  ],
+  "kit": "a living, grown golden eagle with broad dark-brown wings, a golden nape and strong yellow talons",
+  "variant": "golden eagle",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A falconer in a duke's hunting lodge",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron cuff is locked round his bare right wrist, with no chain on it.",
+  "jobPiece": "a grown golden eagle",
+  "keepsake": "a barred brown feather on a cord round his neck",
+  "work": "Priest: hangs prayer ribbons from the high beams with his eagle's help"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "European beast-smuggler thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering European beast smuggler who grins at threats and trusts only the lioness he raised.",
+  "personality": "swaggering, defiant, daring, distrustful",
+  "expression": "a crooked, mocking grin with a hard stare",
+  "face": "a European face, a roguishly handsome grown man; fair, sun-touched skin; black hair in a short mohawk with close-cropped sides; dark stubble on a square jaw; insolent bright-green eyes, one raised brow, a straight strong nose, a small gold ring in the left ear",
+  "body": "bara",
+  "bodyText": "broad, heavily muscled build, thick chest and hard bare abs, powerful arms, fair sun-touched skin, four long healed claw scars across the bare chest, showing through the ripped window",
+  "mark": "body scar: four long claw marks across the bare chest",
+  "heightCm": 186,
+  "bulge": "large",
+  "lowerGarment": "tight dark-tan wool riding breeches",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, cropped high-necked silk riding top with a ripped chest window and bare abs, western dress",
+  "clothes": "a high-necked jade-green silk riding top with long fitted sleeves, cut off just below the chest to bare the abs, one wide ragged window ripped straight across the front to show the chest, fraying lioness-gold embroidery at neck and cuffs, tight dark-tan wool riding breeches rubbed pale at the knees, tall scuffed brown boots",
+  "palette": [
+   [
+    "ripped jade",
+    "#3f8a6a"
+   ],
+   [
+    "dark tan",
+    "#8b6239"
+   ],
+   [
+    "lioness gold",
+    "#cfa463"
+   ]
+  ],
+  "kit": "a living, grown tawny lioness, sleek and strongly muscled, with amber eyes and a plain rope collar",
+  "variant": "tawny lioness",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A smuggler of wild beasts for rich villas",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One thick iron chain runs taut over his left shoulder, across his chest and under his right arm, with a hinged iron collar over the silk neckband and a heavy iron cuff on each wrist, the cuffs not joined.",
+  "jobPiece": "a grown tawny lioness",
+  "keepsake": "",
+  "work": "Priest: carries heavy offering baskets to the altar, his lioness guarding them"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Orc festival-singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "Applause is home to this glowing orc singer, who greets the crowd like an old friend.",
+  "personality": "radiant, theatrical, warm, proud of her voice",
+  "expression": "a dazzling open smile, brows lifted, eyes shining",
+  "face": "a glamorous adult orc face with luminous jade-green skin, wide cheekbones tapering to a rounded chin, a short straight nose, full rosy lips, two small polished tusks, pointed ears, sparkling gold eyes with thick lashes, deep-rose hair in a full, curled half-updo",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth bare arms and shoulders of luminous jade-green skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight sleeveless stage jacket with dance trousers",
+  "clothes": "a faded hibiscus-red silk stage jacket, sleeveless and moulded to the bust and waist, its curved front edge closed from throat to hip by large pale-gold flower knots, a short frayed lotus-pink petal frill at the hips, narrow skin-close hibiscus-red dance trousers ending above the ankles, one knee darned, flat scuffed gold slippers",
+  "palette": [
+   [
+    "hibiscus red",
+    "#d8344f"
+   ],
+   [
+    "pale gold",
+    "#e8cf86"
+   ],
+   [
+    "lotus pink",
+    "#f2a7bd"
+   ]
+  ],
+  "kit": "a grown, tiger-sized coral-pink dragon spirit with a flowing pale-gold mane and glowing whiskers",
+  "variant": "coral festival dragon",
+  "disposition": "Dramatic",
+  "before": "A river festival singer who led the dragon parade",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slender cuff of rough dark iron sits round each bare ankle, the two cuffs separate, with no chain between them.",
+  "jobPiece": "a coral-pink dragon spirit",
+  "keepsake": "",
+  "work": "Priest: sings the morning hymn while her dragon spirit circles the altar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Orc dragon-temple cook thrall",
+  "archetypeFamily": "yandere",
+  "twist": "Sweet smiles hide the jealous heart of this orc temple cook, who adores one guard only.",
+  "personality": "sweet, attentive, jealous, possessive, patient",
+  "expression": "a soft, sweet smile under a fixed, unblinking gaze",
+  "face": "a delicate adult orc face with pale mint-grey skin, a long oval shape, smooth high cheekbones, a slim straight nose, a small dark-pink mouth, two short pointed tusks, pointed ears, crimson-pink eyes under straight black brows, long straight black hair with blunt-cut sidelocks",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, a modest bust, slim graceful arms and neck, pale mint-grey skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug blush linen dress falling straight to the ankle, with a small round neckline, narrow wrist-length sleeves and a high waist laced tight with black-cherry cord, two old-silver cloth patches near the frayed hem, faint soot stains on the cuffs, bare feet; only her throat, hands and feet show",
+  "palette": [
+   [
+    "blush",
+    "#e3b5b0"
+   ],
+   [
+    "black cherry",
+    "#4d1a2b"
+   ],
+   [
+    "old silver",
+    "#a5a3a0"
+   ]
+  ],
+  "kit": "a grown, tiger-sized black-cherry serpent dragon spirit, long and slim, with old-silver horns and crimson-pink eyes",
+  "variant": "black-cherry serpent dragon",
+  "disposition": "Obsessive",
+  "before": "A dragon-temple cook who served the priests' table",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough hide cuff on each wrist is joined to the other by a short length of rope, and a plain collar of knotted rawhide cord sits close round her neck.",
+  "jobPiece": "a black-cherry serpent dragon spirit",
+  "keepsake": "a black-cherry ribbon tied in her hair",
+  "work": "Priest: offers bowls of sweet rice to the shrine's dragon spirits"
+ }
+]

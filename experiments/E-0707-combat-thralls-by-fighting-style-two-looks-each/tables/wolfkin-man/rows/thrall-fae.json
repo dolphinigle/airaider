@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Wolfkin moonlight flute-player thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A flirtatious wolfkin flute player who charms fairies and spectators alike with a warm smile.",
+  "personality": "flirtatious, charming, warm, confident",
+  "expression": "a warm, inviting smile under half-lidded eyes",
+  "face": "a sleek, handsome adult fox's face with cream-white fur, pale peach ears and a slim white muzzle, half-lidded emerald-green eyes with dark lashes, a small dark nose; long wavy orchid-pink hair growing out of his crown fur and falling over one shoulder",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, firm pecs, cut abs, a trim waist, strong smooth shoulders, cream-white fur, a long bushy tail tipped in pale peach",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed rose-pink linen shirt with wide torn sleeves, unlaced and fallen open off both shoulders so that his furry chest and abs show, its hem loosely tucked into low-slung dove-grey linen trousers with one ripped knee, a narrow faded-violet cloth sash tied at the waist, bare paws",
+  "palette": [
+   [
+    "washed rose",
+    "#C98892"
+   ],
+   [
+    "dove grey",
+    "#A5A2A6"
+   ],
+   [
+    "faded violet",
+    "#7D6A98"
+   ]
+  ],
+  "kit": "a slender silver-wood enchanted flute with a few small pink and violet fairy lights drifting around it",
+  "variant": "enchanted flute",
+  "disposition": "Charmer",
+  "before": "A wandering flute player at moonlit dances",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "One slim cuff of rough dark iron sits round his left ankle, with no chain.",
+  "jobPiece": "slender enchanted flute",
+  "keepsake": "a silver ring on a thin cord round his neck",
+  "work": "Priest: plays soft flute music that calls fairies to bless visiting couples",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Wolfkin night-angler thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "An easygoing wolfkin angler who fights with a will-o'-the-wisp on his rod and never hurries.",
+  "personality": "easygoing, calm, patient, dry-humoured",
+  "expression": "a relaxed half-smile with sleepy, steady eyes",
+  "face": "a ruggedly handsome adult wolf's face with blue-grey fur and a white muzzle and throat, calm pale-gold eyes under level dark brows, one ear pierced with a small brass ring; long ash-brown locks growing out of his crown fur, tied back loosely behind his ears",
+  "body": "bara",
+  "bodyText": "huge bara furry build, broad shoulders, heavy pecs over sculpted abs, thick forearms, blue-grey fur with a white chest, a full blue-grey tail",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, hooded fishing cloak of faded reed-green wool, its hood down, hanging in heavy folds from his shoulders to a frayed hem at the shins and pinned shut down the front with plain wooden pins, one pond-brown patch at the shoulder, over loose pond-brown linen trousers, bare paws; only his head, forearms and tail show",
+  "palette": [
+   [
+    "faded reed green",
+    "#7F8F5A"
+   ],
+   [
+    "pond brown",
+    "#54483A"
+   ],
+   [
+    "wisp blue",
+    "#8CC6D6"
+   ]
+  ],
+  "kit": "a shoulder-high wooden fishing rod with a pale blue will-o'-the-wisp glowing at the end of its line",
+  "variant": "will-o'-the-wisp rod",
+  "disposition": "Unruffled",
+  "before": "A night angler on a fairy lake",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wooden fishing rod with a blue will-o'-the-wisp",
+  "keepsake": "",
+  "work": "Priest: guides evening worshippers to the altar by the light of his wisp",
+  "mark": ""
+ }
+]

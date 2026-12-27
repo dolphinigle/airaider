@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Slavic kitchen-maid thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny Slavic kitchen maid who feels at home here and shares her supper with fairies.",
+  "personality": "sunny, dreamy, generous, contented",
+  "expression": "a soft, dreamy smile with bright, wandering eyes",
+  "face": "a Slavic face, a grown woman's, with fair skin, round rosy cheeks, wide soft cheekbones, a short rounded nose and full pink lips; caramel-blond hair in two fluffy low tails with loose wisps at the temples; dreamy light green eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, fair skin with a rosy warmth on the forearms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "maid's dress with apron",
+  "clothes": "a faded blueberry wool maid's dress with short puffed sleeves, a round cream collar and small berry-pink buttons to the waist, a full knee-length skirt with a frayed hem, a wide cream apron patched with berry-pink cloth, thick cream stockings and scuffed wooden clogs; her forearms are bare",
+  "palette": [
+   [
+    "faded blueberry",
+    "#5B6796"
+   ],
+   [
+    "soft cream",
+    "#ECE2C8"
+   ],
+   [
+    "berry pink",
+    "#C27489"
+   ]
+  ],
+  "kit": "a round earthenware cream jug circled by glowing berry-pink fairies",
+  "variant": "cream jug, berry fairies",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "western",
+  "disposition": "Content in slavery",
+  "before": "A kitchen maid who left cream for fairies",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round cream jug",
+  "keepsake": "",
+  "work": "Priest: pours fresh cream into the offering bowls and invites the fairies to supper"
+ }
+]

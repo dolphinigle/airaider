@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-1",
+  "name": "Orc royal-huntsman thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "Faithful to the last, an orc royal huntsman guards his new master as he guarded his king.",
+  "personality": "faithful, watchful, courteous, steady",
+  "expression": "a warm, attentive look with a small, sincere smile",
+  "face": "rich forest-green skin, a noble, handsome adult face with a long straight nose, high cheekbones and level chestnut brows, even medium ivory tusks, pointed ears, neat chestnut hair tied at the nape, a closely trimmed chestnut beard, warm brown eyes",
+  "body": "hunk",
+  "bodyText": "a tall, athletic build with broad square shoulders, a firm chest, a narrow waist, strong archer's arms and rich forest-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted huntsman's livery jacket and tight breeches",
+  "clothes": "a faded-burgundy wool huntsman's livery jacket cut close to the chest and waist, buttoned to a high collar, worn gold piping along the seams, one elbow neatly darned, a plain brown hide belt, tight buff breeches rubbed thin at the knees, and tall scuffed brown riding boots",
+  "palette": [
+   [
+    "faded burgundy",
+    "#7E3A4A"
+   ],
+   [
+    "buff",
+    "#C6A877"
+   ],
+   [
+    "worn gold",
+    "#A98A3E"
+   ]
+  ],
+  "kit": "a great wooden hunting bow tipped with antler at both ends, a brown hide quiver of broad-headed arrows",
+  "variant": "antler-tipped hunting bow",
+  "disposition": "Devoted",
+  "before": "A royal huntsman who rode beside his king",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a great antler-tipped hunting bow",
+  "keepsake": "a tarnished silver stag button on a cord",
+  "work": "Marksman: shoots broad-headed arrows through a row of swinging iron rings"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Orc palace-garden-guard thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A slow-smiling orc palace garden guard who flirts quietly with handsome rivals and charms the whole crowd.",
+  "personality": "flirtatious, charming, relaxed, confident",
+  "expression": "a slow, inviting smile with heavy-lidded eyes",
+  "face": "smooth golden-olive skin, a sensual, handsome adult face with full lips, a broad straight nose and a strong square jaw under light stubble, short smooth curved tusks, wavy dark-chocolate hair to the shoulders, heavy-lidded amber eyes, a gold ring in one pointed ear",
+  "body": "bara",
+  "bodyText": "a massive, sculpted build with a huge rounded chest, deep-cut abs, thick arms, heavy thighs and smooth golden-olive skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped brocade guard's jacket with a chest opening",
+  "clothes": "a short faded-rose brocade guard's jacket ending just under the chest, with a high closed collar, a wide oval opening over the pecs, leaf-green edging and frayed cuffs, bare abs, snug worn-cream cotton trousers with a flat leaf-green waistband and nothing hanging from it, scuffed soft green shoes",
+  "palette": [
+   [
+    "faded rose",
+    "#C27C88"
+   ],
+   [
+    "worn cream",
+    "#E0D3BA"
+   ],
+   [
+    "leaf green",
+    "#5F7A4C"
+   ]
+  ],
+  "kit": "a slim, deeply curved ivory-white horn bow, a narrow hip quiver of green-feathered arrows",
+  "variant": "ivory-white horn bow",
+  "disposition": "Charmer",
+  "before": "A guard in a noblewoman's summer palace gardens",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a narrow dark iron cuff on each wrist, close against his thick forearms, the two not joined.",
+  "jobPiece": "a slim ivory-white horn bow",
+  "keepsake": "",
+  "work": "Marksman: clips roses from their stems with slim arrows for cheering spectators",
+  "lowerGarment": "snug worn-cream cotton trousers with a flat leaf-green waistband and nothing hanging from it"
+ }
+]

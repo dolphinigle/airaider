@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-1",
+  "name": "Elf royal-champion thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty elf royal champion who duels with a slender greatsword and never bows her head.",
+  "personality": "haughty, disciplined, brave, dignified",
+  "expression": "a cool, proud look with her chin held high",
+  "face": "an ageless, aristocratic adult elf face with porcelain skin, pointed ears, high fine cheekbones, a long slender nose, a narrow chin and pale mauve lips; deep violet hair falling straight to the hips, the upper half drawn back into a braided knot; pale gold eyes under thin, high-arched violet brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light duellist's muscle, smooth porcelain skin on the arms",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "battered leaf-engraved royal plate",
+  "clothes": "tarnished silver plate armour engraved with leaf veins, its closed, narrow-waisted breastplate dented and edged in old gold; a tall shoulder guard on the left, a frayed faded-lilac arming sleeve to the elbow on the right; long leaf-shaped tassets over a torn faded-lilac silk underskirt to mid-calf; silver greaves over flat grey hide boots; forearms and hands bare",
+  "palette": [
+   [
+    "tarnished silver",
+    "#a3a8ad"
+   ],
+   [
+    "faded lilac",
+    "#b3a2c4"
+   ],
+   [
+    "old gold",
+    "#a88a4a"
+   ]
+  ],
+  "kit": "a slender two-handed greatsword with a long leaf-shaped blade, a slim old-gold crossguard and a grip wrapped in faded lilac cord",
+  "variant": "leaf-bladed greatsword",
+  "disposition": "Captured noble",
+  "before": "A royal champion who fought duels for her queen",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A hinged iron cuff on each bare wrist, the two cuffs joined by a long dark iron chain, and a thin hammered iron collar around her neck.",
+  "jobPiece": "a leaf-bladed greatsword",
+  "keepsake": "a small old-gold champion's pin shaped like a leaf, worn in her braided knot",
+  "work": "Gladiator: duels each challenger alone and salutes with her blade before every bout"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Elf sword-polisher thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A timid elf sword polisher who dreads the crowd but handles her long sabre beautifully.",
+  "personality": "timid, gentle, careful, precise",
+  "expression": "a worried, wide-eyed look with lips slightly parted",
+  "face": "a soft oval adult elf face with pale skin, pointed ears, smooth high cheekbones, a small straight nose, rounded chin and full pale-pink lips; smoky-blue hair to the waist, tied low and loose, with a blunt fringe; soft, slightly drooping lavender eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, slim forearms, smooth pale skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized undyed-hemp robe crossed high at the throat and falling loose to the ankles, with a faded plum-grey collar band and two large plum-grey patches, very wide trailing sleeves, the right folded back above the wrist; a thick straw-coloured rope round the waist; plain woven straw sandals; only face, hands, right wrist and feet show",
+  "palette": [
+   [
+    "undyed hemp",
+    "#b9ab8f"
+   ],
+   [
+    "faded plum grey",
+    "#75687a"
+   ],
+   [
+    "straw",
+    "#cbb67c"
+   ]
+  ],
+  "kit": "a long two-handed sabre with a slim, gently curved polished blade, small round guard and faded plum-grey tassel",
+  "variant": "long two-handed sabre",
+  "disposition": "Fearful",
+  "before": "A sword polisher in a noble family's armoury",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rope cord knotted round her right wrist.",
+  "jobPiece": "a long two-handed sabre",
+  "keepsake": "",
+  "work": "Gladiator: performs flowing sabre forms that open the day's Colosseum matches"
+ }
+]

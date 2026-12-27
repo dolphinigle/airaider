@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Roman villa-guard thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A faithful Roman villa guard who trusts her master completely and stands wherever she needs her.",
+  "personality": "faithful, trusting, obedient, gentle",
+  "expression": "a soft, trusting smile with calm, attentive eyes",
+  "face": "a Roman face, smooth fair skin, a full oval adult face with soft cheeks, a straight high-bridged nose, a rounded chin, full calm lips, smooth dark brows, calm blue eyes, dark brown hair in a braided bun low at the nape",
+  "body": "voluptuous",
+  "bodyText": "a tall, statuesque figure with a very full bust, a clear waist, wide hips, soft strong thighs and firm rounded arms, smooth fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "sleeveless laced-plate vest over a tunic, western (Roman) dress",
+  "clothes": "a closed sleeveless vest of small dulled tinned-bronze plates laced in even rows with dull plum cord, a few plates dented, covering chest and belly down to the hip, over a faded olive wool tunic with short sleeves and a darned hem at the knee, a broad dull-plum cloth belt and worn strapped sandals; forearms and shins bare",
+  "palette": [
+   [
+    "tinned bronze",
+    "#a39a80"
+   ],
+   [
+    "faded olive",
+    "#757a4c"
+   ],
+   [
+    "dull plum",
+    "#6b4a5c"
+   ]
+  ],
+  "kit": "a long straight cavalry sword and a large oval wooden shield painted in plum and olive bands",
+  "variant": "cavalry sword, oval shield",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A villa guard who served one family for years",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar sits round her bare neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "cavalry sword and oval shield",
+  "keepsake": "a small bronze gate token on a cord at her belt",
+  "work": "Gladiator: shields a weaker partner through paired bouts until the final bell"
+ }
+]

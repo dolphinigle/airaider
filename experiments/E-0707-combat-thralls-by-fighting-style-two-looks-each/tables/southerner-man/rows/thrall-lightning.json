@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Island storm-caller thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "Behind his carved half-mask, an Island storm-caller obeys each signal perfectly and reveals nothing of himself.",
+  "personality": "silent, disciplined, unreadable, precise",
+  "expression": "a still, closed mouth and an unreadable stare through the mask",
+  "face": "a Polynesian islander face, fair skin, a carved driftwood half-mask over the brow and eyes, pale aqua eyes behind its narrow eyeholes, straight blue-black hair to the shoulders with a long fringe, full still lips, a strong square chin",
+  "body": "hunk",
+  "bodyText": "athletic muscular hunk build, firm chest, narrow waist, long strong thighs, fair skin on his bare muscled arms and shoulders",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "faded thundercloud-blue cotton bands wound tight round his whole body from throat to ankles, showing every line of chest, abs and thighs, arms bare from the shoulder, band edges frayed and one darned at the ribs, a thin electric-aqua cord round the waist, a carved driftwood half-mask, bare feet",
+  "palette": [
+   [
+    "thundercloud blue",
+    "#3c4c6b"
+   ],
+   [
+    "driftwood",
+    "#a8957c"
+   ],
+   [
+    "electric aqua",
+    "#66c2c7"
+   ]
+  ],
+  "kit": "a large spiral conch shell horn, bright aqua lightning crackling out of its open mouth",
+  "variant": "thunder conch",
+  "heritage": "beach",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Perfectly trained",
+  "before": "A storm-caller who served a secretive island temple",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron ankle irons, one closed round his left ankle and one round his right ankle, no chain between them.",
+  "jobPiece": "large thunder conch",
+  "keepsake": "",
+  "work": "Mage: charges storm crystals with measured notes from his thunder conch"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Desert glass-gatherer thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "Strong, simple and sunny, this Desert glass gatherer does what he is told and beams at applause.",
+  "personality": "sunny, simple, obedient, good-natured",
+  "expression": "a big, open, beaming smile",
+  "face": "a Desert face, sun-tanned skin, short sandy-gold hair in untidy spikes, clean-shaven, wide honey-brown eyes under thick straight golden brows, a strong high-bridged nose, a broad square jaw, a dimpled chin, a big white smile",
+  "body": "bara",
+  "bodyText": "huge sculpted bara build, very broad chest, sharply cut bare abs, bulging arms and thick bare thighs, warm sun-tanned skin all over",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped shirt with a loincloth",
+  "clothes": "a ragged faded-turquoise cotton shirt torn off short above the ribs, with loose short sleeves, a wide round neck and storm-yellow zigzag stitching across the chest, bare abs and waist, a snug sand-tan cotton loincloth wound low on the hips and tucked flat at one side with nothing hanging from it, bare legs and feet",
+  "palette": [
+   [
+    "faded turquoise",
+    "#4fa3a0"
+   ],
+   [
+    "sand tan",
+    "#c2a573"
+   ],
+   [
+    "storm yellow",
+    "#e0c24f"
+   ]
+  ],
+  "kit": "an arm-long branching rod of rough golden sand-glass, yellow lightning running along its forked tips",
+  "variant": "sand-glass rod",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A desert glass gatherer who followed the storms",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "branching sand-glass rod",
+  "keepsake": "",
+  "work": "Mage: strikes trays of sand with lightning to make glass for wands",
+  "lowerGarment": "a snug sand-tan cotton loincloth wound low on the hips and tucked flat at one side"
+ }
+]

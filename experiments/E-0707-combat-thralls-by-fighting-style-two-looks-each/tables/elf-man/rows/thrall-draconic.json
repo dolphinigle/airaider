@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Elf dragon-roost warden thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient elf roost warden who says little and stands unmoved beside his great copper dragon.",
+  "personality": "patient, silent, steady, dependable",
+  "expression": "a level, unmoved look, mouth closed and firm",
+  "face": "a strong, handsome adult elf face with bronzed skin, pointed ears, a heavy square jaw, clean-shaven, a broad straight nose and high cheekbones; steady copper eyes under thick straight brows; dark-green hair in tight rows of braids gathered at the neck",
+  "body": "bara",
+  "bodyText": "a massive bara build with bronzed skin, a huge deep chest, very broad shoulders, thick arms, sculpted abs and heavy thighs",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "boiled-hide cuirass, one shoulder guard, dragon warden",
+  "clothes": "a closed cuirass of smooth boiled hide dyed verdigris, moulded over his huge chest and belly and fastened down both sides with old-copper rivets, scorched black along its lower edge, one broad ridged guard on the left shoulder, quilted near-black sleeves, fitted near-black breeches and scuffed heavy boots",
+  "palette": [
+   [
+    "verdigris",
+    "#5fa08c"
+   ],
+   [
+    "old copper",
+    "#a4603a"
+   ],
+   [
+    "near black",
+    "#26292b"
+   ]
+  ],
+  "kit": "a grown copper-green dragon spirit the size of a tiger, with broad folded wings and smooth raked-back horns",
+  "variant": "copper dragon spirit",
+  "disposition": "Enduring",
+  "before": "A warden of cliffside dragon roosts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A heavy, rough dark iron bracer is locked round each thick forearm, with no chain between them.",
+  "jobPiece": "a copper-green dragon spirit",
+  "keepsake": "",
+  "lowerGarment": "",
+  "work": "Priest: lights the shrine's great braziers each dawn with his dragon's copper flame"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Elf dragon-palace guard thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unbending elf palace guard who takes his master's word as law and asks for no reasons.",
+  "personality": "loyal, rigid, disciplined, unquestioning",
+  "expression": "a fixed, unblinking stare, chin level, lips pressed together",
+  "face": "a severe, handsome adult elf face with cool ivory skin, pointed ears, a long straight nose, sharp cheekbones and a clean-shaven, chiselled jaw; unblinking violet-blue eyes under pale level brows; short platinum hair clipped in a level military cut",
+  "body": "hunk",
+  "bodyText": "an upright, athletic hunk build with cool ivory skin, square shoulders, a firm full chest, flat hard abs and long strong legs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "lacquered lamellar coat, palace guard",
+  "clothes": "a knee-length lamellar coat of small steel plates lacquered dark amaranth, closed to the throat and belted at the waist, its edges chipped down to bare gunflint metal, laced in rows with worn pale-gold cords, close plated sleeves, straight gunflint trousers, plated shin guards and plain black hide boots",
+  "palette": [
+   [
+    "dark amaranth",
+    "#7a1f4d"
+   ],
+   [
+    "pale gold",
+    "#d5bd7a"
+   ],
+   [
+    "gunflint",
+    "#4c4a52"
+   ]
+  ],
+  "kit": "one large scaled steel gauntlet shaped like a dragon's head, breathing violet fire from its open jaws",
+  "variant": "dragon-fire gauntlet",
+  "disposition": "Devoted",
+  "before": "A palace guard sworn to a dragon queen",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a scaled dragon-head gauntlet",
+  "keepsake": "",
+  "lowerGarment": "",
+  "work": "Priest: seals written oaths at the altar with a breath of violet dragon fire"
+ }
+]

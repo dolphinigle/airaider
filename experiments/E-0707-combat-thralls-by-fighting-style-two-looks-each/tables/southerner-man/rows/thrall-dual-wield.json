@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "Tribal forest-road bandit thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A grinning, insolent Tribal bandit who robbed rich traders on forest roads and bows to nobody.",
+  "personality": "insolent, daring, proud, quick to fight",
+  "expression": "a wide mocking grin with the chin raised",
+  "face": "a Tribal face, rich brown skin, a short mohawk of rust-dyed twists between shaved sides, bold amber eyes under sharply angled brows, high hard cheekbones, a broad straight nose, full lips, a clean-shaven jaw, one gold fang showing in his grin",
+  "body": "hunk",
+  "bodyText": "a hard, well-cut brown chest and tight abs, bare down his right side, square shoulders, veined forearms, narrow hips and strong runner's thighs",
+  "mark": "fang or ear: one gold fang showing in his grin",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn blanket shirt in broad washed-red and soot-black stripes with one loose left sleeve to the forearm, its whole right half ripped away on a jagged slant from neck to hip to bare one pec and flank, clay-brown cotton trousers, one leg ragged at the knee and the other at mid-calf, bare feet",
+  "palette": [
+   [
+    "washed red",
+    "#a8443c"
+   ],
+   [
+    "soot black",
+    "#2e2a2a"
+   ],
+   [
+    "clay brown",
+    "#8a5f43"
+   ]
+  ],
+  "kit": "two matched daggers made from long, dark, straight antelope horns with hide-wrapped grips",
+  "variant": "antelope-horn daggers",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A forest-road bandit who robbed gold and ivory traders",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One rough dark iron chain runs over his left shoulder and under his bare right arm, drawn tight across his chest and back, and a heavy rough iron cuff closes round each wrist, with no chain between them.",
+  "jobPiece": "paired horn daggers",
+  "keepsake": "",
+  "work": "Gladiator: taunts bigger opponents into charging, then slips behind them with both daggers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Mediterranean harbour thief thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A charming Mediterranean harbour thief who befriends the guards while learning where they keep the keys.",
+  "personality": "charming, watchful, patient, light-fingered",
+  "expression": "a warm half-smile with sly, sidelong eyes",
+  "face": "a Mediterranean face, smooth olive skin, tousled red-brown hair falling to the chin, sly green eyes with dark lashes, one slim arched brow set higher than the other, a long narrow nose, a pointed clean-shaven chin, a small brass ring in one ear",
+  "body": "lean",
+  "bodyText": "a long, lean olive body with wiry arms, a flat firm stomach, a narrow waist and light, springy climber's legs",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close ribbed knit top with fitted breeches, southern dress",
+  "clothes": "a skin-tight burnt-orange ribbed wool top with a high rolled neck, its long sleeves darned at both elbows in rope-tan yarn, tight dark navy breeches worn pale at the knees and laced below them, a flat rope-tan cord belt, bare calves, thin rope-soled shoes",
+  "palette": [
+   [
+    "burnt orange",
+    "#b5622f"
+   ],
+   [
+    "dark navy",
+    "#28324a"
+   ],
+   [
+    "rope tan",
+    "#b89c72"
+   ]
+  ],
+  "kit": "a matched pair of short sailmaker's knives with hooked steel blades and cord-wrapped wooden handles",
+  "variant": "hooked sailmaker's knives",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "A harbour thief who robbed rich merchants",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron band closes round each ankle, the two irons separate, with no chain on either.",
+  "jobPiece": "paired hooked knives",
+  "keepsake": "",
+  "work": "Gladiator: cuts his opponents' belts and shield straps, then bows to the crowd"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-1",
+  "name": "Elf storm whaler thrall",
+  "archetypeFamily": "berserker",
+  "twist": "Quiet until the gong sounds, an elf whaler then rages like the northern storms he sailed through.",
+  "personality": "quiet, brooding, fierce, fearless",
+  "expression": "a silent, piercing stare from under lowered brows, jaw set hard",
+  "face": "a fierce, handsome adult elf face with pale skin reddened by wind across the cheeks, pointed ears, a heavy brow, a strong hooked nose and a wide jaw under a short white beard; piercing pale-blue eyes; a long, wild ice-white mane",
+  "body": "bara",
+  "bodyText": "huge bara build, wind-reddened pale skin, massive shoulders and arms, a deep chest, sculpted abs, thick thighs, a long pale jagged scar from chest to belly",
+  "mark": "body scar: a long, pale, jagged scar from chest to belly",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "low-slung, snug ice-white wool trousers, fitted close at the hips and thighs and torn off ragged at the knees, a flat blue-grey cloth waistband with nothing hanging from it, shaggy grey-white fur shin wraps tied with deep-navy cord, bare feet; chest, belly and arms all bare",
+  "palette": [
+   [
+    "ice white",
+    "#dcdedb"
+   ],
+   [
+    "blue grey",
+    "#5f7488"
+   ],
+   [
+    "deep navy",
+    "#1f2b40"
+   ]
+  ],
+  "kit": "a howling blizzard of snow and wind, with both fists and forearms crusted in jagged blue-white ice",
+  "variant": "blizzard and ice-crusted fists",
+  "disposition": "Menacing",
+  "before": "A whaler from the frozen northern sea",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick, rough dark iron chain loops round each bare shoulder and through each armpit, pulled taut against his chest muscles and crossing at an iron ring between his shoulder blades, with a heavy iron cuff on each wrist.",
+  "jobPiece": "ice-crusted fists and a blizzard",
+  "keepsake": "",
+  "work": "Mage: hurls blizzards at new ward stones to prove they hold",
+  "lowerGarment": "low-slung, snug ice-white wool trousers, fitted close at the hips and thighs and torn off ragged at the knees"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Elf ice-house keeper thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "Soft-spoken and dependable, an elf ice-house keeper looks after his master as he did his old household.",
+  "personality": "gentle, dependable, attentive, modest",
+  "expression": "a calm, attentive gaze with a small, warm smile",
+  "face": "a gentle, handsome adult elf face with cool fair skin, pointed ears, a smooth oval jaw, a straight slim nose and soft full lips, clean-shaven; calm deep-blue eyes under level lavender brows; smooth lavender hair in a neat low braid over one shoulder",
+  "body": "hunk",
+  "bodyText": "tall and upright, cool fair skin, broad square shoulders, a full firm chest, a trim waist and strong arms used to lifting ice blocks",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cellar steward's coat",
+  "clothes": "a long faded-periwinkle wool cellar steward's coat to mid-calf, cut broad and square at the shoulders and hanging straight, buttoned down the front, its cuffs worn pale and one pocket patched in storm grey, a loose white linen neckcloth tucked in at the chest, straight storm-grey trousers, old grey felt shoes",
+  "palette": [
+   [
+    "faded periwinkle",
+    "#8f9bc4"
+   ],
+   [
+    "white",
+    "#e9eaec"
+   ],
+   [
+    "storm grey",
+    "#5b606b"
+   ]
+  ],
+  "kit": "a square iron hand lantern burning with a steady blue flame of frost, its glass panes rimed white",
+  "variant": "frost-flame lantern",
+  "disposition": "Devoted",
+  "before": "An ice-house keeper for a noble family",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of pale rough hide sits snug round his neck just above the loose neckcloth, its front smooth and plain all the way round.",
+  "jobPiece": "a blue frost lantern",
+  "keepsake": "a tiny silver ice spoon pinned to the coat's chest",
+  "work": "Mage: chills shelves of restless potions with blue lantern frost so they keep",
+  "lowerGarment": ""
+ }
+]

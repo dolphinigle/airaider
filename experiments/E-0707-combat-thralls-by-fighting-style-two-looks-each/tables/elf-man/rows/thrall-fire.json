@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Elf kiln potter thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary elf potter who expects little from masters and lets his kiln fire answer for him.",
+  "personality": "weary, dry, blunt, patient",
+  "expression": "a tired, level look under half-lowered lids, one corner of the mouth pulled flat",
+  "face": "a rugged, handsome adult elf face with light brown skin, pointed ears, a long square jaw under heavy dark stubble, a broad straight nose and faint lines beneath tired orange-brown eyes; thick low brows; short, messy dark-grey hair falling over the forehead",
+  "body": "hunk",
+  "bodyText": "tall and well-muscled, light brown skin, solid round shoulders, a firm broad chest, flat hard abs and strong, veined potter's forearms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose clay-white homespun potter's smock with a wide torn neckline, slipping off the left shoulder to bare half his chest, long full sleeves pushed up past the elbows, a smoke-blue cloth belt knotted at the side, straight rough trousers stained terracotta to the knees, bare feet",
+  "palette": [
+   [
+    "clay white",
+    "#d8cdbf"
+   ],
+   [
+    "terracotta",
+    "#b0623f"
+   ],
+   [
+    "smoke blue",
+    "#5d6c7a"
+   ]
+  ],
+  "kit": "spinning rings of white-hot kiln fire, shaped with his bare hands like clay on a wheel",
+  "variant": "kiln-fire rings",
+  "disposition": "Resigned",
+  "before": "A potter who ran three village kilns",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle sits on each bare wrist below the pushed-up sleeves, the two joined by a long, slack iron chain, and his neck is left bare.",
+  "jobPiece": "rings of white-hot kiln fire",
+  "keepsake": "",
+  "work": "Mage: bakes clay spell tablets hard inside slow rings of white fire",
+  "lowerGarment": ""
+ }
+]

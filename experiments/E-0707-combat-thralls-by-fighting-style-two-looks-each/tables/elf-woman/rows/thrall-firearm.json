@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Elf siege-gunner thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven elf siege gunner who trains harder than anyone and means to win her freedom.",
+  "personality": "driven, disciplined, confident, hard-working",
+  "expression": "a determined look with a small, sure smile",
+  "face": "an adult elf face with warm tan skin, a strong oval outline, high broad cheekbones, a firm chin, a straight nose and full lips; pointed ears; sharp grey eyes under straight golden-brown brows; brass-blonde hair in a thick, high knot with loose ends falling at the nape",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs, firm shoulders and forearms from hauling shot, warm tan skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a singed dark red heavy linen tunic with a deep square neckline, the right sleeve gone and the left rolled to the elbow, ending at the hips; a broad charcoal cloth belt with a dull brass buckle; ragged charcoal wool breeches torn off below the knee; charcoal foot wraps and flat hide sandals; cleavage, one whole arm and calves showing",
+  "palette": [
+   [
+    "singed dark red",
+    "#7f3b38"
+   ],
+   [
+    "charcoal",
+    "#45413f"
+   ],
+   [
+    "dull brass",
+    "#a98d4e"
+   ]
+  ],
+  "kit": "a stout flintlock hand mortar with a short, wide brass barrel, and a belt pouch of iron shells",
+  "variant": "brass hand mortar",
+  "disposition": "Earnest worker",
+  "before": "A siege gunner who defended a walled city",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a brass hand mortar",
+  "keepsake": "",
+  "work": "Marksman: lobs shells into distant barrels, correcting her range after every shot"
+ }
+]

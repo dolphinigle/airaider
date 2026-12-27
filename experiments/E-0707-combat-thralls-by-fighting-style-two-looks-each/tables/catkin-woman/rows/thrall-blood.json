@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Catkin wine-keeper thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, laughing catkin wine keeper who came willingly and adores strong fighters and loud company.",
+  "personality": "bold, merry, flirtatious, generous",
+  "expression": "deeply flushed cheeks, a wide laughing smile and bright, inviting eyes",
+  "face": "a lush adult woman's face with bronze skin and a constant deep blush, a broad jaw, a rounded nose, a wide full-lipped mouth and thick dark red brows; gold eyes with slit pupils; wavy raspberry-red hair to the waist; red-brown cat ears",
+  "body": "voluptuous",
+  "bodyText": "a generous figure with a very full bust, wide hips and soft strong thighs; glowing bronze shoulders and round arms; a fluffy red-brown tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless brick-rose sackcloth dress with a deep scooped neckline edged in warm linen, a snug wine-dark cloth girdle laced beneath the chest, and a long full skirt slit to mid-thigh on one side; ragged armholes, a torn hem and a few old wine stains; arms and one leg bare, flat rope sandals",
+  "palette": [
+   [
+    "brick rose",
+    "#b0605a"
+   ],
+   [
+    "wine dark",
+    "#4f1f2b"
+   ],
+   [
+    "warm linen",
+    "#dcc6a2"
+   ]
+  ],
+  "kit": "a wide pewter goblet brimming with glowing crimson light, small red sparks rising from it",
+  "variant": "crimson-light goblet",
+  "disposition": "Willing",
+  "before": "A wine-cellar keeper who hosted loud feasts",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough hide is tied round her neck with a short cord.",
+  "jobPiece": "glowing pewter goblet",
+  "keepsake": "",
+  "work": "Mage: warms the mages' potion vats with crimson light poured from her goblet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Catkin merchant-guard thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A brief, businesslike catkin mage, once a merchants' guard, who ends every bout quickly and without pity.",
+  "personality": "cold, efficient, brief, unsentimental",
+  "expression": "a flat, measuring stare with a closed, level mouth",
+  "face": "a striking, severe adult woman's face with ash-brown skin, a high forehead, sharp cheekbones, a narrow straight nose and thin dark lips; pale steel eyes with slit pupils under flat platinum brows; short platinum hair combed straight back; grey spotted cat ears",
+  "body": "slender",
+  "bodyText": "a tall, willowy build with long legs, a narrow waist and light, wiry muscle; ash-brown skin on her neck, collarbones and forearms; a long grey spotted tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "square-necked knit top with high-waisted laced trousers",
+  "clothes": "a close cold-grey wool knit top, darned at one shoulder, with a wide square neckline and narrow sleeves ending below the elbow, tucked into very high-waisted dark-moss trousers cut tight to the ankle, laced up the front from hip to ribs with dull-crimson cord, rubbed shiny at the knees, flat scuffed grey shoes",
+  "palette": [
+   [
+    "dark moss",
+    "#3f4a36"
+   ],
+   [
+    "cold grey",
+    "#8d9497"
+   ],
+   [
+    "dull crimson",
+    "#8e2a33"
+   ]
+  ],
+  "kit": "two thin, plate-sized discs of crimson light, spinning in the air by her open palms",
+  "variant": "crimson-light discs",
+  "disposition": "Cold",
+  "before": "A hired mage who guarded rich merchants",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar circles her neck, an iron cuff on each wrist is chained up close to it at her chest, and an iron fetter on each ankle is joined by a short chain.",
+  "jobPiece": "spinning crimson-light discs",
+  "keepsake": "",
+  "work": "Mage: slices raw crystal into even spell stones with spinning discs of crimson light"
+ }
+]

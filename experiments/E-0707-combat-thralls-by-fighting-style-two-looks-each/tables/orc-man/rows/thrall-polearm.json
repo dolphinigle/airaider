@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-1",
+  "name": "Orc log-driver thrall",
+  "archetypeFamily": "genki",
+  "twist": "Hard work is pure happiness for this tireless orc log driver, who greets dawn training with a grin.",
+  "personality": "energetic, hardy, cheerful, tireless",
+  "expression": "a wide, eager grin with bright eyes",
+  "face": "bright spring-green skin, a broad cheerful adult face with a short wide nose, high round cheekbones and a clean-shaven square chin, short sturdy white tusks, short spiky copper hair with shaved sides, thick copper brows, cheerful hazel eyes, pointed ears",
+  "body": "bara",
+  "bodyText": "massive bara build, huge shoulders and back, thick chest, sculpted abs, powerful thighs and calves, bright spring-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "close washed-orange wool hose without feet, the left leg full to the ankle and darned at the knee, the right side ripped away at the hip, that whole leg bare, rope-tan cord wound round the waist with nothing hanging from it, one river-grey cloth band round the bare thigh, bare chest, arms and feet",
+  "palette": [
+   [
+    "washed orange",
+    "#B8693C"
+   ],
+   [
+    "river grey",
+    "#7C8584"
+   ],
+   [
+    "rope tan",
+    "#B79A6B"
+   ]
+  ],
+  "kit": "a stout log-driving pike with an iron point and a curved side hook, as tall as his head",
+  "variant": "hooked log-driving pike",
+  "disposition": "Masochistic",
+  "before": "A log driver on a fast mountain river",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron cuff on each ankle, the two joined by a short dark iron chain, and a rawhide cord collar tied close round his thick neck.",
+  "jobPiece": "hooked log-driving pike",
+  "keepsake": "",
+  "work": "Gladiator: hooks opponents off their feet and happily asks for another round",
+  "lowerGarment": "close washed-orange wool hose"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-polearm",
+  "job": "Polearm (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-polearm-2",
+  "name": "Orc toll-guard thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued orc toll guard who resents his masters and still warns weaker captives of danger.",
+  "personality": "bitter, sharp-tongued, watchful, secretly decent",
+  "expression": "a sour sideways glare with a curled lip",
+  "face": "grey-green skin, a lean, sharply handsome adult face with hollow cheeks, a long narrow nose and a hard chin, thin ivory tusks, straight ash-brown hair to the jaw, parted at one side, a thin ash-brown moustache, narrow yellow eyes, pointed ears",
+  "body": "hunk",
+  "bodyText": "lean-waisted hunk build, square shoulders, firm chest, hard flat stomach, long strong legs, grey-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted toll guard's jacket",
+  "clothes": "a faded-maroon toll guard's jacket, fitted at the chest and waist and ending at the hips, with a high standing collar, a double row of tarnished pewter buttons closed to the throat, flat pewter-grey shoulder boards, one elbow worn thin, dusty-grey breeches patched at one knee, scuffed tall black boots",
+  "palette": [
+   [
+    "faded maroon",
+    "#75343C"
+   ],
+   [
+    "dull pewter",
+    "#8A8C90"
+   ],
+   [
+    "dusty grey",
+    "#5C5A5C"
+   ]
+  ],
+  "kit": "a pole hammer with a blunt steel head, a curved rear beak and a dark ash shaft",
+  "variant": "beaked pole hammer",
+  "disposition": "Resentful",
+  "before": "A toll guard on a rich lord's bridge",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "He wears a riveted iron collar over his jacket collar, a dark chain running from it down each side of his chest to an iron cuff on each wrist, and iron fetters round both booted ankles, joined by a short chain.",
+  "jobPiece": "beaked pole hammer",
+  "keepsake": "",
+  "work": "Gladiator: blocks the way with his pole hammer and insults every challenger"
+ }
+]

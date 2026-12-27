@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Desert sun-temple favourite thrall",
+  "archetypeFamily": "brat",
+  "twist": "A pampered Desert sun-temple favourite who pouts, preens and wins the guards over with a wink.",
+  "personality": "spoiled, playful, vain, charming",
+  "expression": "a smug pout and a sidelong, teasing look",
+  "face": "a Desert face, fair skin with a peach glow, a narrow high-bridged nose, large upturned light hazel eyes with long dark lashes, a neat pointed chin, full pouting lips, long rose-gold hair in a half-up knot with curled ends",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a narrow waist and round hips, long shapely legs, smooth fair skin on her bare arms, shoulders and sides",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "an open-sided tabard over a band and trousers",
+  "clothes": "a floor-length temple tabard of worn white cotton, its front and back panels joined only by broad shoulder straps and a dusty-peach sash, both sides bare from armpit to hip, a sunburst in thinning gold embroidery across the chest, over a snug peach band and loose white trousers, flat sandals",
+  "palette": [
+   [
+    "worn white",
+    "#e3dcc8"
+   ],
+   [
+    "faded sun gold",
+    "#d0a646"
+   ],
+   [
+    "dusty peach",
+    "#d3a083"
+   ]
+  ],
+  "kit": "a gilded hand fan that spreads broad golden sun rays as blades and shields",
+  "variant": "sun-ray hand fan",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A temple favourite who opened the sun festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a gilded hand fan",
+  "keepsake": "",
+  "work": "Priest: lights the shrine's morning lamps with golden sunlight from her fan"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Tribal water-carrier thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy Tribal water carrier who has outlived drought and war and revives fallen friends with healing light.",
+  "personality": "hardy, patient, practical, caring",
+  "expression": "a level, steady gaze and a small, tired smile",
+  "face": "a Tribal face, warm brown skin, clear amber eyes under short straight brows, angular cheekbones, a broad nose, full lips and a strong square chin, rust-brown locs to the shoulders pushed back from a high forehead",
+  "body": "athletic",
+  "bodyText": "toned, lean muscle, firm brown shoulders and a strong bare back, defined arms, long powerful thighs and calves",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short one-piece halter dress of sun-bleached hide, its wide front panel closed up to the collarbones and tied behind the neck, bare back and shoulders, a dull sky-blue cloth belt, earth-red patches with coarse stitching, a ragged mid-thigh hem over short hide shorts, bare feet",
+  "palette": [
+   [
+    "bleached hide",
+    "#cdb591"
+   ],
+   [
+    "earth red",
+    "#9a5238"
+   ],
+   [
+    "dull sky blue",
+    "#7f9db0"
+   ]
+  ],
+  "kit": "a large long-necked water gourd that pours streams of glowing, healing light",
+  "variant": "healing water gourd",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A water carrier who led families through drought",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "a rough dark iron cuff on her left wrist and another on her right wrist, with no chain between them",
+  "jobPiece": "a long-necked water gourd",
+  "keepsake": "a blue clay bead necklace",
+  "work": "Priest: washes the wounds of weary visitors in water filled with healing light"
+ }
+]

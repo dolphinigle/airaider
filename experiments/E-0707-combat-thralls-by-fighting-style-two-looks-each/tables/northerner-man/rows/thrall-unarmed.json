@@ -1,0 +1,52 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Nordic fairground-wrestler thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A big-hearted, simple Nordic wrestler who is happiest when his muscles ache from hard training.",
+  "personality": "big-hearted, simple, hardy, cheerful",
+  "expression": "a wide, happy grin, a little out of breath",
+  "face": "a Nordic face with fair skin and a healthy glow, a long, strong jaw, clean-shaven, deep dimples, a straight, slightly wide nose and high cheekbones; happy blue eyes under straight golden brows; golden-blond hair with short sides and a tousled top",
+  "body": "bara",
+  "bodyText": "a wrestler's huge shoulders and thick neck, a big rounded chest, sculpted abs and very strong thighs, glowing fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless off-white linen wrestling top laced tight down both sides with rope-tan cord, stretched over the chest and abs and ending at the waist, a frayed low neckline, a flat faded-red cloth waistband with nothing hanging from it, snug off-white linen shorts frayed at mid-thigh, faded-red ankle wraps, bare feet",
+  "palette": [
+   [
+    "off-white",
+    "#d8cfba"
+   ],
+   [
+    "faded red",
+    "#a5524a"
+   ],
+   [
+    "rope tan",
+    "#b08f63"
+   ]
+  ],
+  "kit": "bare hands for bear hugs and overhead lifts, with rope-tan cloth wrapped round both palms",
+  "variant": "bear-hug wrestling",
+  "heritage": "nordic",
+  "skin": "fair, glowing",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Masochistic",
+  "before": "A farmhand who won wrestling matches at midsummer fairs",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain looped round each shoulder and through each armpit, crossing at an iron ring between his shoulder blades and pulled taut against his big chest, and a separate iron cuff on each wrist with no chain between them.",
+  "jobPiece": "wrapped bare hands",
+  "keepsake": "",
+  "lowerGarment": "snug off-white linen shorts frayed at mid-thigh",
+  "work": "Gladiator: lifts heavy opponents overhead and sets them down outside the ring"
+ }
+]

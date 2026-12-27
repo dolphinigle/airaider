@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Mediterranean ball-player thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "Eager and hard-working, a Mediterranean ball-court player hurls stones with practised aim and hopes for praise.",
+  "personality": "eager, hard-working, honest, hopeful",
+  "expression": "bright attentive eyes, an open, hopeful grin",
+  "face": "a Mediterranean face, light olive skin, short tousled light brown hair, bright hazel eyes, straight dark brows, a long straight nose with a slight bump, a wide friendly mouth, lean cheeks, a firm clean-shaven adult jaw",
+  "body": "hunk",
+  "bodyText": "a sporty, muscular build, firm chest, strong olive throwing arms, a tight waist, powerful thighs and olive calves",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an old-white ball player's tunic with short sleeves and a faded-berry stripe along its frayed hem, ending at the upper thigh, bound snug round the ribs and waist with a wide tattered berry-red sash, close dove-grey breeches darned at one knee, bare calves, flat rope sandals",
+  "palette": [
+   [
+    "old white",
+    "#dfd9c8"
+   ],
+   [
+    "faded berry",
+    "#a03f52"
+   ],
+   [
+    "dove grey",
+    "#8f8f8a"
+   ]
+  ],
+  "kit": "a long curved wicker throwing scoop strapped to a hand grip and a cloth pouch of smooth stone balls",
+  "variant": "wicker stone-hurling scoop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "A ball-court player from a small hill town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single rawhide cord knotted round his left wrist.",
+  "jobPiece": "curved wicker throwing scoop",
+  "keepsake": "the berry-red neckerchief of his old team",
+  "work": "Marksman: hurls stone balls through a high ring, counting every good throw"
+ }
+]

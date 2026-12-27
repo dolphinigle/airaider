@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-1",
+  "name": "Catkin mask-carver thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A soft-voiced catkin mask carver who worships her master and glares at anyone standing too close.",
+  "personality": "devoted, jealous, soft-spoken, intense",
+  "expression": "a tender smile under a fixed, jealous stare",
+  "face": "a delicate-boned adult face with pale skin, a slender jaw, a small straight nose, a soft bow-shaped mouth and faintly flushed cheeks; wide-set magenta eyes with slit pupils; long pale pink hair with straight cheek-length sidelocks; pale pink cat ears",
+  "body": "curvy",
+  "bodyText": "a full bust, a tightly drawn waist, rounded hips and smooth shoulders; pale skin; a long pale pink tail curling at the tip",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "broad strips of blush-grey sackcloth wrapped tight in thick overlapping layers from the top of the bust to the knee, held by crossed ties of torn black lace, a dried-rose cloth band knotted at the waist, the lower edge ragged and uneven, feet in simple black cloth wraps; her shoulders and arms are bare",
+  "palette": [
+   [
+    "blush grey",
+    "#b99a9a"
+   ],
+   [
+    "lace black",
+    "#2a2328"
+   ],
+   [
+    "dried rose",
+    "#9c4a5c"
+   ]
+  ],
+  "kit": "a haunted white wooden mask with a weeping face, its carved tears glowing faint magenta",
+  "variant": "weeping mask",
+  "work": "Priest: carves mourning masks that let grieving families hear their dead",
+  "disposition": "Obsessive",
+  "before": "A mask carver for a funeral theatre",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds each wrist with a short length between them, and a smooth, narrow iron collar has a short chain hanging from it.",
+  "jobPiece": "haunted weeping mask",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Catkin cemetery bell-ringer thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm, smiling catkin bell ringer who calls up the cemetery's ghosts whenever her masters command it.",
+  "personality": "calm, obedient, gentle, empty-minded",
+  "expression": "a soft, unchanging smile and a blank, distant gaze",
+  "face": "a full, softly rounded adult face with light honey skin, smooth cheeks, a short straight nose and plump rose lips; large, half-lidded blank rose eyes with faint slit pupils; hip-length champagne-beige hair in two smooth plaits; beige cat ears",
+  "body": "voluptuous",
+  "bodyText": "tall and soft, with a very full bust, wide hips and soft strong thighs; light honey skin; a still, smooth-furred beige tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "long dress with a square neckline and laced side openings",
+  "clothes": "an ankle-length faded apricot wool dress with a deep square neckline over a firm fitted bodice, narrow openings down both sides from ribs to hip crossed with faded-rose laces, long wide bell sleeves with thinning edges, a dull-silver cord belt, a carefully mended hem and worn grey felt shoes",
+  "palette": [
+   [
+    "faded apricot",
+    "#e8b98e"
+   ],
+   [
+    "dull silver",
+    "#9ea3a6"
+   ],
+   [
+    "faded rose",
+    "#c58e92"
+   ]
+  ],
+  "kit": "a long-handled iron cemetery bell; two small, pale wisp-like ghosts floating beside it",
+  "variant": "iron cemetery bell",
+  "work": "Priest: rings her iron bell to call the dead to evening prayers",
+  "disposition": "Brainwashed",
+  "before": "A bell ringer from a lonely hill cemetery",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "iron cemetery bell",
+  "keepsake": ""
+ }
+]

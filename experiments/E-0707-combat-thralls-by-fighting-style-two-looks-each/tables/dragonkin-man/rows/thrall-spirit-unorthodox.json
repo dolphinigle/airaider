@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Dragonkin haunted-helm thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "Full of admiration for great fighters, a dragonkin stable hand copies his master's walk, words and courage.",
+  "personality": "admiring, eager, loyal, brave",
+  "expression": "a bright, admiring look with a wide, proud grin",
+  "face": "a bold, square-jawed adult dragon face with glossy blue-black scales, a sky-blue lower jaw and throat, a strong, medium-length snout, shining light-blue eyes, and straight, bright steel-coloured dragon horns angled back; smooth sides to his head, no ears; no head hair: sleek dark scales over his crown",
+  "body": "bara",
+  "bodyText": "towering, hugely muscled build, massive chest, sculpted abs, blue-black scales with a sky-blue belly, folded dark wings, a thick tail with a sky-blue fin along the top",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long jouster's coat",
+  "clothes": "a long, loose faded-vermilion wool jouster's coat falling to the shins, buttoned from the throat to the waist, with big turned-back worn-blue cuffs and a wide flat collar, its hem ragged and one elbow patched in straw-coloured cloth, loose straw-coloured trousers, scuffed brown riding boots",
+  "palette": [
+   [
+    "faded vermilion",
+    "#c0623f"
+   ],
+   [
+    "straw",
+    "#d3bb80"
+   ],
+   [
+    "worn blue",
+    "#5c7da6"
+   ]
+  ],
+  "kit": "a floating haunted champion's jousting helm of dented steel, pale blue ghost light glowing behind its visor",
+  "variant": "haunted jousting helm",
+  "disposition": "Devoted",
+  "before": "A stable hand for a famous jousting champion",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a floating haunted jousting helm",
+  "keepsake": "a champion's faded blue ribbon tied round his right wrist",
+  "work": "Priest: calls the champion's ghost from the helm to bless fighters at the altar"
+ }
+]

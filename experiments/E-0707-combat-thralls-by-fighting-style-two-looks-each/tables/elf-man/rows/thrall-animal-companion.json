@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Elf war-dog handler thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A tired elf war-dog handler, still troubled by old battles, who rests easy only beside his hound.",
+  "personality": "weary, quiet, watchful, gentle with animals",
+  "expression": "a tired, faraway look, brow slightly drawn, mouth soft",
+  "face": "a rugged, handsome older elf face with weathered fair skin, pointed ears, a strong slightly crooked nose, lined brow and lean cheeks; one grey eye, the right one clouded white; greying brown hair to the collar and a short grey-flecked beard",
+  "body": "mature",
+  "bodyText": "a seasoned, solid mature build with weathered fair skin, broad shoulders, a firm chest, a strong thick waist and sinewy forearms",
+  "mark": "eye: his right eye clouded white",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long army cloak over a loose tunic",
+  "clothes": "a long, heavy army cloak of rain-faded olive wool falling to the calves, pinned shut across the chest with a plain iron pin and frayed along the hem, the loose sleeves of a dun-brown tunic showing through its side slits, baggy dun-brown trousers with patched knees and cracked old marching boots",
+  "palette": [
+   [
+    "rain-faded olive",
+    "#6d6a48"
+   ],
+   [
+    "dun brown",
+    "#7a5c42"
+   ],
+   [
+    "dull orange",
+    "#b8743a"
+   ]
+  ],
+  "kit": "a big, grown, rough-coated brindled wolfhound in a wide hide collar",
+  "variant": "brindled wolfhound",
+  "disposition": "Resigned",
+  "before": "A war-dog handler in a long border war",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad rough hide collar is fastened round his neck, with a short broken length of dark iron chain hanging from its front.",
+  "jobPiece": "a brindled wolfhound on guard",
+  "keepsake": "a dull orange regiment ribbon tied round his left upper sleeve",
+  "lowerGarment": "",
+  "work": "Priest: blesses soldiers' tired hounds and remembers the fallen by name beside the altar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Elf rooftop-thief thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick, charming elf rooftop thief who studies the locks while his raven keeps watch.",
+  "personality": "charming, quick, cunning, patient",
+  "expression": "a sly half-smile, one brow raised, eyes glancing sideways",
+  "face": "a roguish, handsome adult elf face with light amber-brown skin, pointed ears with two small silver rings in one, a slim straight nose, a clean-shaven pointed chin and a wide mouth; sly emerald eyes; choppy, chin-length blue-black hair, one side pinned back",
+  "body": "hunk",
+  "bodyText": "a supple, climber's hunk build with smooth light amber-brown skin, a defined chest, sharp abs, strong shoulders and lean powerful legs",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long soot-violet sackcloth hip wrap falling to the ankles, knotted low on the right hip in a thick twist and split high over one bare thigh, its frayed edge bound in dull-emerald thread, a rag-grey patch at the knee; his muscular chest, belly and arms bare, bare feet",
+  "palette": [
+   [
+    "soot violet",
+    "#4d4358"
+   ],
+   [
+    "rag grey",
+    "#9c9892"
+   ],
+   [
+    "dull emerald",
+    "#2f7d5c"
+   ]
+  ],
+  "kit": "a large, grown, glossy black raven with a heavy beak and a scrap of emerald thread round one leg",
+  "variant": "black raven",
+  "disposition": "Schemer",
+  "before": "A rooftop thief who robbed jewel merchants",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle is locked round each bare wrist, the two joined by a long slack chain, and a collar of knotted rawhide cord sits round his bare neck.",
+  "jobPiece": "a trained black raven",
+  "keepsake": "",
+  "lowerGarment": "",
+  "work": "Priest: reads omens for worshippers from the way his raven picks among silver charms"
+ }
+]

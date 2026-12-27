@@ -1,0 +1,101 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-1",
+  "name": "Slavic treasure-hunter thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A crafty Slavic treasure hunter who talked a dragon into friendship and expects to talk himself free.",
+  "personality": "crafty, smooth-talking, patient, confident",
+  "expression": "a sly half-smile with one brow raised",
+  "face": "a Slavic face with fair skin, high sharp cheekbones, a straight narrow nose and a lean clean-shaven jaw; sly narrow grey-green eyes under slanted brows; dark-blond hair in a short messy tail with loose strands; a small hoop earring",
+  "body": "hunk",
+  "bodyText": "a handsome athletic build with a firm full chest, defined abs, a trim waist and strong forearms, smooth fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight chest-laced suede shirt",
+  "clothes": "a scuffed ruby-brown suede shirt stretched tight over his chest and arms, laced closed to the collarbone with old-gold cord, its long sleeves pushed up to the elbows, close-fitting worn-black breeches rubbed grey at the knees, a plain black belt with a tarnished old-gold buckle, cracked black ankle boots",
+  "palette": [
+   [
+    "ruby brown",
+    "#7c3f3a"
+   ],
+   [
+    "worn black",
+    "#302e2e"
+   ],
+   [
+    "old gold",
+    "#a98a45"
+   ]
+  ],
+  "kit": "a slender, full-grown black-and-gold dragon spirit, tiger-sized, with swept-back horns and glowing amber eyes",
+  "variant": "black-and-gold dragon spirit",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Schemer",
+  "before": "A treasure hunter who searched ruined dragon lairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Both forearms are pushed through two round holes, side by side, in one short thick wooden plank across his wrists like heavy handcuffs, his open hands sticking out and holding nothing, with a rough hide collar round his neck and an iron fetter on each ankle.",
+  "jobPiece": "slender black-and-gold dragon spirit",
+  "keepsake": "",
+  "work": "Priest: reads visitors' fortunes in the golden smoke his dragon breathes out"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-draconic",
+  "job": "Draconic (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-draconic-2",
+  "name": "Nordic oysterman thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A drowsy, contented Nordic oysterman who lets his sea dragon do most of the fighting.",
+  "personality": "drowsy, contented, easygoing, friendly",
+  "expression": "a lazy, contented smile with half-closed eyes",
+  "face": "a Nordic face with fair sun-touched skin, broad cheekbones, a wide straight nose and a strong round jaw; sleepy deep-blue eyes under pale brows; thick white-blond hair tied loosely at the nape; a white-blond chin beard in one short braid",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms, fair sun-touched skin, light white-blond chest hair, bold blue waves tattooed across the chest and left shoulder",
+  "mark": "tattoo: bold blue waves across the chest and left shoulder",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged salt-canvas yoke that covers only the shoulders and collarbones, with wide, loose sleeves falling to mid-forearm, the left shoulder seam split, its frayed edge ending above his bare chest and round belly, snug faded-sea-blue knee breeches with wet-sand-brown patches on the thighs, a plain waistband with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "salt canvas",
+    "#c8bda2"
+   ],
+   [
+    "faded sea blue",
+    "#4e7189"
+   ],
+   [
+    "wet-sand brown",
+    "#8d7558"
+   ]
+  ],
+  "kit": "a broad, full-grown blue sea-dragon spirit, tiger-sized, with a finned back and drifting sea mist",
+  "variant": "blue sea-dragon spirit",
+  "heritage": "nordic",
+  "skin": "fair, sun-touched",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Content in slavery",
+  "before": "An oysterman who worked a quiet northern bay",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single knotted band of rough rope sits loosely round his bare right ankle.",
+  "jobPiece": "broad blue sea-dragon spirit",
+  "keepsake": "a smooth blue sea-glass bead on a cord round the left wrist",
+  "work": "Priest: blesses bowls of sea water with his dragon's cool, misty breath",
+  "lowerGarment": "snug faded-sea-blue knee breeches with wet-sand-brown patches on the thighs"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-2",
+  "name": "Catkin militia-sergeant thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned catkin sergeant who drills nervous captives sternly and is proud when they come back standing.",
+  "personality": "steady, stern, experienced, protective",
+  "expression": "a level, measuring look with a faint approving smile",
+  "face": "a handsome mature adult face with weathered tan skin, a square jaw, a straight strong nose, firm lips and fine lines at the eyes; steady hazel eyes with slit pupils under straight dark brows; dark hair streaked steel-grey in a thick crown braid; dark cat ears ticked with grey",
+  "body": "athletic",
+  "bodyText": "toned, hard-trained muscle, firm shoulders, a flat waist and strong thighs, weathered tan skin on neck and forearms; a grey-ticked dark tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "long mail hauberk with a belted militia tabard",
+  "clothes": "a long, battered armour-black mail hauberk to the knee with wide elbow-length sleeves and a broad mail collar lying over the shoulders, under a torn chalk-white militia tabard with one faded ochre stripe down the front, belted with scuffed black hide, patched chalk-white hose and flat black shoes; forearms bare",
+  "palette": [
+   [
+    "armour black",
+    "#34363a"
+   ],
+   [
+    "chalk white",
+    "#d8d5cb"
+   ],
+   [
+    "ochre",
+    "#b98a3c"
+   ]
+  ],
+  "kit": "a long single-edged messer with a plain iron crossguard and a worn wooden grip",
+  "variant": "long messer",
+  "disposition": "Enduring",
+  "before": "A sergeant who trained raw town militia",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs on both ankles joined by a short chain, and a broad flat rawhide collar round her neck above the mail, its front smooth and plain all the way round.",
+  "jobPiece": "a long single-edged messer",
+  "keepsake": "",
+  "work": "Gladiator: parries every blow with her messer and wins with one plain cut"
+ }
+]

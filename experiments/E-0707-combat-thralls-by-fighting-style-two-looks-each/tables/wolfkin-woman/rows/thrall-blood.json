@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-1",
+  "name": "Wolfkin army-healer thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A tired, grave wolfkin army healer who still sees the front and shields whoever she can.",
+  "personality": "grave, weary, protective, steadfast",
+  "expression": "a tired, steady gaze with closed lips",
+  "face": "a mature, fine-featured adult face with pale tan skin, hollow cheeks, a long straight nose, level brows and faint shadows under the eyes; tired blue-grey eyes; ash-brown hair streaked with grey in a loose low bun; ash-brown wolf ears held low",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure with a full bust, a clear waist and round hips, pale tan skin, capable hands, a thin ash-brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "army healer's field coat",
+  "clothes": "a bone-cream wool army healer's coat fitted at the waist and flaring to mid-thigh, buttoned to a standing maroon collar, with maroon facings and turned-back cuffs, a broad pewter-buckled belt, patches at both elbows and one missing button, over snug pewter-grey breeches and cracked black marching boots",
+  "palette": [
+   [
+    "bone cream",
+    "#d8cbb0"
+   ],
+   [
+    "maroon",
+    "#6b2630"
+   ],
+   [
+    "pewter",
+    "#7d8085"
+   ]
+  ],
+  "kit": "a broad, round shield of clear crimson light, glowing in front of her open palm",
+  "variant": "blood magic, crimson shield",
+  "disposition": "Enduring",
+  "before": "An army healer who served at the front",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on her left wrist and another on her right are joined by a short chain, and a plain iron band is locked round each ankle over her boots.",
+  "jobPiece": "a shield of crimson light",
+  "keepsake": "a folded maroon regimental ribbon",
+  "work": "Mage: shields younger mages with crimson light while they test dangerous spells"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Wolfkin court-seamstress thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A sweet-voiced wolfkin seamstress who has given her heart to her master and guards her jealously.",
+  "personality": "adoring, jealous, sweet-voiced, meticulous",
+  "expression": "a sweet, fixed smile with intense, adoring eyes",
+  "face": "an elegant, heart-shaped adult face with porcelain skin, high cheekbones, a slim nose, fine curved brows and soft rose lips; intense crimson eyes with long lashes; straight, hip-long rose-red hair with blunt cheek-length side locks; slim rose-red wolf ears",
+  "body": "slender",
+  "bodyText": "slim and graceful with long legs, a narrow waist and light muscle, porcelain skin, bare shoulders and slender arms, a smooth rose-red wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sleeveless bodice pieced from faded rose silk scraps, lined and closed to a straight neckline, its seams sewn in bright thread-red stitches, joined to a long, narrow ankle-length skirt of the same scraps with mist-grey patches, a frayed hem and a tight mist-grey waistband, with thin grey cloth slippers",
+  "palette": [
+   [
+    "faded rose",
+    "#cf7f92"
+   ],
+   [
+    "thread red",
+    "#b02a3a"
+   ],
+   [
+    "mist grey",
+    "#c3bfc2"
+   ]
+  ],
+  "kit": "long, fine threads of crimson light drifting from her fingertips, each ending in a slim glowing needle",
+  "variant": "blood magic, crimson threads",
+  "disposition": "Obsessive",
+  "before": "A court seamstress who secretly practised blood magic",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A cuff of rough hide sewn with red stitches is fastened round each wrist, with no chain between them.",
+  "jobPiece": "threads of crimson light",
+  "keepsake": "",
+  "work": "Mage: stitches protective charms into battle robes with threads of crimson light"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-1",
+  "name": "Dragonkin wedding-blesser thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "Loving by nature, this dragonkin wedding blesser prays for her household as tenderly as for any bride.",
+  "personality": "loving, tender, faithful, quietly strong",
+  "expression": "a warm, loving smile with softly shining eyes",
+  "face": "a long, gentle adult face with light rosy-brown skin, softly defined cheekbones, a slightly rounded nose and curved full lips; gentle fern-green eyes with slit pupils; rose-gold hair in a soft half-up braid, wavy to the waist; smooth blush-ivory horns with gold tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips; light rosy-brown skin, a heavy rose-gold dragon tail covered in scales with small rounded plates",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed ceremonial dress with side slit",
+  "clothes": "a faded blush silk ceremonial dress with a soft low neckline over a firm lined bodice, an open back crossed by two soft-fern ribbons, long close sleeves of worn old lace, and a flowing ankle-length skirt slit to mid-thigh at one side, its lace hem frayed and neatly mended; flat blush silk shoes",
+  "palette": [
+   [
+    "faded blush",
+    "#d3a59d"
+   ],
+   [
+    "old lace",
+    "#e0d5bf"
+   ],
+   [
+    "soft fern",
+    "#7f9372"
+   ]
+  ],
+  "kit": "a very long blessed wedding veil of old lace that hardens into a shield or binds like rope",
+  "variant": "blessed wedding veil",
+  "disposition": "Devoted",
+  "before": "A village blesser who prayed at weddings",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long blessed wedding veil",
+  "keepsake": "a dried myrtle sprig pinned in her hair",
+  "work": "Priest: blesses kneeling couples by laying her long veil gently over their joined hands"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Dragonkin token-seller thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "Warm and talkative, this dragonkin token seller prays aloud, laughs often and puts nervous fighters at ease.",
+  "personality": "warm, talkative, unshaken, teasing, devout",
+  "expression": "a broad, easy smile with crinkled, friendly eyes",
+  "face": "a broad, handsome adult face with rich mahogany skin, strong cheekbones, a wide soft nose and generous lips; smiling gold-brown eyes with slit pupils under thick curved brows; dark indigo hair in many long, thin braids gathered behind; broad ochre-gold horns sweeping back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, broad hips and soft strong arms and thighs; rich mahogany skin, a very thick indigo dragon tail covered in scales with a golden-brown fur tuft",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy gown of faded ochre sackcloth falling loose to the ankles, with wide sleeves turned back at the forearm and a frayed hem, under a deep shawl collar of layered washed-indigo cloth closed high across the chest; one large tin-grey patch at the knee, and plain rope sandals; only the forearms and feet show",
+  "palette": [
+   [
+    "faded ochre",
+    "#ae8344"
+   ],
+   [
+    "washed indigo",
+    "#4c5475"
+   ],
+   [
+    "tin grey",
+    "#969998"
+   ]
+  ],
+  "kit": "a shoulder-high blessed wooden walking staff, hung near the top with small blank tin pilgrim tokens",
+  "variant": "pilgrim token staff",
+  "disposition": "Unruffled",
+  "before": "A seller of blessed tin tokens at a temple gate",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A riveted iron collar sits round her neck, one short length of chain hanging from its front.",
+  "jobPiece": "a blessed walking staff with tin tokens",
+  "keepsake": "",
+  "work": "Priest: hands blessed tin tokens to visitors and prays aloud for each one"
+ }
+]

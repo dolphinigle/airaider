@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Orc dock-wrestler thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling orc dock wrestler who frightens the stands and is tender with the weakest captives.",
+  "personality": "intimidating, gruff, protective, tender",
+  "expression": "a heavy, one-eyed scowl with a set jaw",
+  "face": "dark jade skin, a rugged handsome adult face with a heavy brow, a broad flattened nose and a massive shaven chin, thick blunt ivory tusks, short cropped black hair, heavy black sideburns, pointed ears, one fierce orange eye, the left eye scarred shut by one deep healed cut",
+  "body": "musclegut",
+  "bodyText": "enormous musclegut build, huge chest and shoulders, big round firm belly, tree-trunk arms and thick thighs, dark jade skin",
+  "mark": "eye: left eye scarred shut by one deep healed cut",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "breechclout with thigh-high leg wraps, dock wrestler",
+  "clothes": "a snug faded-navy wool breechclout wrapped close at the hips with no loose ends, a very wide cracked brown hide kidney belt laced at the back with nothing hanging from it, separate dull-brick cloth wraps wound from the ankles to high on each thigh, bare hips, chest, belly and arms, bare feet",
+  "palette": [
+   [
+    "faded navy",
+    "#35435e"
+   ],
+   [
+    "cracked hide brown",
+    "#7b5b3f"
+   ],
+   [
+    "dull brick",
+    "#96503f"
+   ]
+  ],
+  "kit": "no weapon, only his bare hands and huge shoulders for charges and heavy body slams",
+  "variant": "shoulder charges and slams",
+  "disposition": "Menacing",
+  "before": "A dock worker who wrestled for harbour crowds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "He wears a thick rough iron bracer on each forearm, the two joined by a short heavy chain, and a broad riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "bare hands",
+  "keepsake": "a pink ribbon tied round one wrist",
+  "work": "Gladiator: throws challengers out of the wrestling ring with heavy body slams",
+  "lowerGarment": "a snug faded-navy wool breechclout"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Orc monastery-trainer thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A stern orc monastery trainer who practises each palm strike until it is perfectly clean.",
+  "personality": "stern, disciplined, exacting, hard-working",
+  "expression": "a level, critical stare with closed lips",
+  "face": "clay-brown skin with a green cast, a severe handsome adult face with high flat cheekbones, a long straight nose, sharp black brows and a clean-shaven angular jaw, slim even tusks, glossy black hair in a tight high topknot, pointed ears, sharp pale-green eyes",
+  "body": "hunk",
+  "bodyText": "upright hunk build, square shoulders, hard defined chest and abs, narrow waist, strong forearms, calloused palms, clay-brown skin with a green cast",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a fitted bone-white canvas jacket with long narrow sleeves, crossed diagonally over the chest and closed by a slanting row of washed-black cloth knots from shoulder to side, its cuffs frayed and one elbow neatly darned, close stone-grey trousers, washed-black cloth wraps from ankle to knee, bare feet",
+  "palette": [
+   [
+    "bone white",
+    "#d5cdb8"
+   ],
+   [
+    "washed black",
+    "#3a3a3e"
+   ],
+   [
+    "stone grey",
+    "#85847f"
+   ]
+  ],
+  "kit": "no weapon, only his bare calloused hands for iron-palm strikes and open-hand blocks",
+  "variant": "iron-palm strikes",
+  "disposition": "Earnest worker",
+  "before": "A fighting trainer at a remote mountain monastery",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "bare hands",
+  "keepsake": "",
+  "work": "Gladiator: breaks shields with his open palms in exhibition bouts"
+ }
+]

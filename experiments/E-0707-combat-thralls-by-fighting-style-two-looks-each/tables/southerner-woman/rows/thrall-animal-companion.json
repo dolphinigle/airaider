@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Tribal night-market boss thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A brazen Tribal night-market boss who mocks the arena masters while her hyena laughs along.",
+  "personality": "brazen, mocking, tough, loyal to her own",
+  "expression": "a crooked, mocking sneer and a hard, daring stare",
+  "face": "a Tribal face, deep brown skin, a strong square jaw, broad high cheekbones, a wide nose, full lips, low angled brows, yellow-brown eyes, black locs with faded red tips swept to the right, the left side shaved close",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful figure with a very full bust, wide hips and heavy strong thighs, deep brown skin on her bare round-muscled arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded boiled-hide cuirass",
+  "clothes": "a sleeveless cuirass of thick brown boiled hide set with rows of dull iron studs, high at the chest and long over the belly, buckled shut down both sides, scuffed pale at the edges, a torn plum wool skirt to the knee, bare arms, heavy brown hide boots",
+  "palette": [
+   [
+    "scuffed hide brown",
+    "#6f4f3a"
+   ],
+   [
+    "faded plum",
+    "#6d4560"
+   ],
+   [
+    "dull iron",
+    "#787a7c"
+   ]
+  ],
+  "kit": "a large grown spotted hyena with a thick bristling mane, powerful jaws and a studded hide collar",
+  "variant": "spotted hyena",
+  "work": "Priest: collects offerings at the shrine door, teasing stingy visitors into giving more",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish",
+  "disposition": "Defiant",
+  "before": "A night-market boss who kept fighting hyenas",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "a rough dark iron manacle on each wrist, the two joined by a short chain, and a broad iron collar with short blunt spikes round her neck",
+  "jobPiece": "a large spotted hyena",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Island harbour-interpreter thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-spoken Island interpreter who trades in careful favours and keeps her great lizard close beside her.",
+  "personality": "soft-spoken, clever, patient, calculating",
+  "expression": "a small, polite smile and watchful, half-lowered eyes",
+  "face": "a Polynesian islander face, smooth tanned skin, high wide cheekbones, a broad soft nose, full closed lips, slim arched brows, narrow olive-green eyes, glossy teal-black hair cut on a slant, chin-length on one side and past the shoulder on the other",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, smooth tanned skin on one bare shoulder and arm",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-sleeved satin sheath dress",
+  "clothes": "a sheath dress of faded lagoon-green satin with a high collar edged in pearl cream, moulded close from neck to knee, one long tight sleeve and one arm bare to the shoulder, dusky pink wave embroidery worn thin down one side, a frayed hem, flat cream cloth slippers",
+  "palette": [
+   [
+    "faded lagoon green",
+    "#4e8577"
+   ],
+   [
+    "pearl cream",
+    "#ddd3c0"
+   ],
+   [
+    "dusky pink",
+    "#b98488"
+   ]
+  ],
+  "kit": "a large grown monitor lizard with dark banded scales, heavy claws and a long whipping tail",
+  "variant": "great monitor lizard",
+  "work": "Priest: translates the prayers of foreign pilgrims and speaks the blessings in their languages",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Schemer",
+  "before": "An interpreter who translated bargains for foreign captains",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "a slim, rough iron cuff closed round each ankle, with no chain between them",
+  "jobPiece": "a large monitor lizard",
+  "keepsake": ""
+ }
+]

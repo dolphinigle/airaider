@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-magic-unorthodox-2",
+  "name": "Desert flying-carpet weaver thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent Desert carpet weaver who practises at dawn and thanks the guards who carry her rugs.",
+  "personality": "diligent, polite, sincere, determined",
+  "expression": "a bright, attentive look with a small eager smile",
+  "face": "a Desert face with tanned skin, a strong slightly arched nose, straight dark brows, freckled cheeks and a firm rounded chin; wavy walnut-brown hair to the shoulders under a wool-cream headscarf tied at the nape; clear, wide-set green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm weaver's forearms, tanned skin on the arms and lower legs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a snug sleeveless square-necked bodice pieced from worn carpet scraps in madder-red and navy diamonds, laced at the back with wool-cream yarn, a close knee-length skirt of the same scraps with an uneven fringed hem, one plain navy patch at the side, bare arms and feet",
+  "palette": [
+   [
+    "faded madder red",
+    "#9e4a41"
+   ],
+   [
+    "dull navy",
+    "#3f4a66"
+   ],
+   [
+    "wool cream",
+    "#d8c8a6"
+   ]
+  ],
+  "kit": "an enchanted flying rug in madder red and navy, with cream fringes, that shields and strikes",
+  "variant": "flying rug",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "A carpet weaver in a mountain-edge desert town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron fetter on each ankle is joined by a short dark chain, and a knotted rawhide cord collar sits around her neck.",
+  "jobPiece": "an enchanted flying rug",
+  "keepsake": "",
+  "work": "Mage: weaves flying charms into new rugs, checking every knot twice"
+ }
+]

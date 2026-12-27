@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-spirit-unorthodox-2",
+  "name": "Orc puppet-mender thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A timid orc puppet mender who jumps at shouting and apologises to guards and ghosts alike.",
+  "personality": "timid, gentle, apologetic, clumsy, skilled with her hands",
+  "expression": "worried upturned brows, a small nervous smile, lips slightly parted",
+  "face": "a gentle adult orc face with pale celery-green skin, a narrow jaw, soft hollows under high cheekbones, a long slim nose, a thin uncertain mouth, two slender little tusks, drooping pointed ears, worried turquoise eyes, short fluffy lilac hair with stray cowlicks",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, slim shoulders, long careful fingers, light muscle, pale celery-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized, shin-length dress pieced from broad panels of dusty-aqua and faded-plum velvet stage curtain, with a high gathered neck, wide sleeves falling past the knuckles, a candle-cream curtain cord tied loosely at the waist, one crooked seam and a ragged hem with a few tassels left, bare feet; only her face, fingertips and ankles show",
+  "palette": [
+   [
+    "dusty aqua",
+    "#7fa9a8"
+   ],
+   [
+    "faded plum",
+    "#7a5068"
+   ],
+   [
+    "candle cream",
+    "#f0e2bd"
+   ]
+  ],
+  "kit": "a small, forearm-high haunted wooden knight puppet with chipped silver paint, a thin wooden sword and glowing aqua eyes",
+  "variant": "haunted knight puppet",
+  "disposition": "Fearful",
+  "before": "A puppet mender for a travelling theatre",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single soft, cloth-wrapped cord is tied loosely round her right wrist, with nothing hanging from it.",
+  "jobPiece": "a haunted wooden knight puppet",
+  "keepsake": "",
+  "work": "Priest: mends broken spirit puppets so their restless ghosts can sleep"
+ }
+]

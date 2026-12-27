@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Catkin storm-scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish catkin storm scholar who mumbles around strangers and lights up when lightning is mentioned.",
+  "personality": "shy, bookish, curious, absent-minded",
+  "expression": "an awkward half-smile with bright, curious eyes",
+  "face": "a clever adult face with light brown skin, a long angular jaw, a prominent straight nose and a wide, soft mouth; frizzy ink-navy hair in an untidy bun with loose strands; fluffy navy cat ears; yellow slit-pupilled eyes behind round copper-rimmed spectacles",
+  "body": "slender",
+  "bodyText": "a tall, lanky adult figure with long legs, a narrow waist and slim arms; smooth light brown collarbones and forearms; a fluffy navy tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a knee-length khaki linen shirt-dress, straight and loose, with a deep square neckline showing her collarbones and a little cleavage, ink-stained sleeves rolled above the elbow, a rope belt knotted at the waist, close ink-navy leggings torn ragged below the knee, and flat copper-brown cloth shoes",
+  "palette": [
+   [
+    "khaki linen",
+    "#a3925f"
+   ],
+   [
+    "ink navy",
+    "#2c3654"
+   ],
+   [
+    "copper",
+    "#b06a3c"
+   ]
+  ],
+  "kit": "a stoppered glass storm jar bound in copper wire, a dark thundercloud and yellow lightning flickering inside it",
+  "variant": "glass storm jar",
+  "disposition": "Shy",
+  "before": "A scholar who studied storms from a tower",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A single plain cuff of rough dark iron is locked round her left ankle, with no chain.",
+  "jobPiece": "copper-wired glass storm jar",
+  "keepsake": "",
+  "work": "Mage: catches lightning from the tower roof and stores it in glass jars"
+ }
+]

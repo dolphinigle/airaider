@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-ranged-unorthodox-2",
+  "name": "Wolfkin firework-maker thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A confident wolfkin firework maker who fights with rockets and means to become the arena's star.",
+  "personality": "ambitious, confident, clever, calculating",
+  "expression": "a sure, knowing grin with bright, scheming eyes",
+  "face": "a rugged, handsome adult wolf face with charcoal fur, a dark muzzle with an ash-white chin, vivid magenta-pink eyes under thick brows, one fang showing at the corner of his grin, upright black-tipped ears; spiky ginger hair standing up from his crown fur",
+  "body": "bara",
+  "bodyText": "heavy bara furry build, charcoal fur with an ash-grey furry chest, massive pecs, sculpted abs, thick neck, big arms and broad hands",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose workshop tunic",
+  "clothes": "a boxy faded-midnight-blue pullover workshop tunic of heavy cotton falling straight to mid-thigh, a plain round neck, wide elbow-length sleeves, large faded powder-pink stars printed across the chest and hem, small scorch holes down the front, loose ash-grey trousers with singed cuffs, flat grey cloth shoes",
+  "palette": [
+   [
+    "faded midnight",
+    "#353B66"
+   ],
+   [
+    "powder pink",
+    "#C98A9A"
+   ],
+   [
+    "ash grey",
+    "#8D8A8C"
+   ]
+  ],
+  "kit": "a hand-held iron-banded wooden rocket tube, and a grey cloth bag of pink paper rockets with short fuses",
+  "variant": "hand-held rocket tube",
+  "disposition": "Schemer",
+  "before": "A firework maker who served the city festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Thick rope is bound round each of his wrists with a short slack length between them, and a riveted iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "hand-held rocket tube",
+  "keepsake": "",
+  "mark": "",
+  "work": "Marksman: lights rockets that burst against high targets in pink sparks"
+ }
+]

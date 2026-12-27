@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Orc hospital-porter thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A slow-spoken, bashful orc porter who handles everyone carefully and quietly shields weaker captives from bullies.",
+  "personality": "gentle, bashful, patient, protective",
+  "expression": "a bashful, kindly smile with a faint blush",
+  "face": "a broad, lovely adult orc face with mossy mid-green skin, plump cheeks, a wide flat nose, a soft double chin and two large, blunt ivory tusks; pointed ears; soft brown eyes under thick sandy brows; sandy hair in one thick rope braid over the shoulder",
+  "body": "thick",
+  "bodyText": "very tall, heavy-set and soft, with a full bust, round belly, broad hips and strong, heavy arms, mossy mid-green skin",
+  "mark": "",
+  "heightCm": 189,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy, ankle-length overgown sewn from wool hospital blankets in wide mint and warm-grey stripes, with a round neck, a buttoned front opening and full sleeves gathered at the wrists, over plain grey cloth foot wraps; brick-red patches at both elbows, the hem frayed and the wool washed thin, only her face, hands and ankles showing",
+  "palette": [
+   [
+    "hospital mint",
+    "#a9c9b0"
+   ],
+   [
+    "warm grey",
+    "#8d8880"
+   ],
+   [
+    "brick",
+    "#a5503f"
+   ]
+  ],
+  "kit": "a pair of great, open hands made of soft crimson light, floating in the air and following her own bare palms",
+  "variant": "crimson light hands",
+  "disposition": "Docile",
+  "before": "A field hospital porter who carried wounded soldiers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord is tied loosely round her left ankle, its short end hanging free.",
+  "jobPiece": "a pair of crimson light hands",
+  "keepsake": "a plain brick-red wool armband from the field hospital, worn on her upper left sleeve",
+  "work": "Mage: lifts heavy spell crystals into place with great hands of crimson light"
+ }
+]

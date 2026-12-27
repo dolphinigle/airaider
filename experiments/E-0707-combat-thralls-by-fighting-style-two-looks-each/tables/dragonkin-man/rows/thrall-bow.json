@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-1",
+  "name": "Dragonkin heron-hunter thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "Silent and half wild, a dragonkin heron hunter prowls the arena and bares his fangs at anyone near.",
+  "personality": "wild, silent, wary, fierce",
+  "expression": "a low, steady glare with his fangs bared",
+  "face": "a fierce, handsome adult dragon head with dark blood-red scales, a black throat and lower jaw, a long, deep, heavy snout, strong fangs, long sharp black dragon horns raked low along the skull, smooth sides to his head, no ears, burning yellow eyes; no head hair",
+  "body": "bara",
+  "bodyText": "huge, powerful scaled build, broad chest, sculpted abs, dark blood-red scales, white jagged tattoo bands across both shoulders and arms, a thick blood-red tail with black spikes",
+  "mark": "tattoo: white jagged bands across both shoulders and arms",
+  "heightCm": 194,
+  "bulge": "large",
+  "lowerGarment": "snug swamp-green hide breeches laced up both outer sides",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with side-laced hide breeches",
+  "clothes": "wide eelskin-black bracers from wrist to elbow, their glossy skin cracked and peeling at the edges, his scaled chest, belly and upper arms bare, snug swamp-green hide breeches laced up both outer sides with dry-mud cord, scuffed pale at the thighs and torn off unevenly below the knee, bare clawed feet",
+  "palette": [
+   [
+    "swamp green",
+    "#55663f"
+   ],
+   [
+    "eelskin black",
+    "#2f3133"
+   ],
+   [
+    "dry mud",
+    "#9a8562"
+   ]
+  ],
+  "kit": "a long black bog-oak bow and an eelskin hip quiver of barbed, grey-feathered arrows",
+  "variant": "bog-oak longbow",
+  "disposition": "Menacing",
+  "before": "A heron hunter raised deep in the reed marshes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A plain, smooth-fronted riveted iron collar sits on his thick neck, one rough dark chain runs over his right shoulder and under his left arm, taut across his bare chest, and a heavy iron cuff is locked on each wrist.",
+  "jobPiece": "bog-oak longbow",
+  "keepsake": "",
+  "work": "Marksman: stalks moving wooden bird targets and drops each with one barbed arrow"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Dragonkin rooftop-archer thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "Behind his bronze half-mask, this wordless dragonkin archer waits for a single nod from his master.",
+  "personality": "silent, obedient, watchful, precise",
+  "expression": "a still, unreadable look with the mouth closed",
+  "face": "a sleek adult dragon head with satin black scales, a violet-grey throat and lower jaw, a long, straight, tapered snout, slender black dragon horns lying straight back, smooth sides to his head, no ears, a dark bronze half-mask over his brow, glowing pale green eyes; no head hair",
+  "body": "hunk",
+  "bodyText": "tall, muscular scaled build with wide archer's shoulders and a narrow waist, satin black scales, a violet-grey chest and belly, a long, smooth black tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dull-plum linen tunic ending at the hip, frayed at the armholes, its loose cowl neck lying in soft folds, wound snug from ribs to hips with mist-grey cloth bands, narrow mist-grey trousers mended at one knee, dull-plum footwraps, a scratched dark-bronze half-mask, his scaled arms bare",
+  "palette": [
+   [
+    "dull plum",
+    "#5b4157"
+   ],
+   [
+    "mist grey",
+    "#a3a3a6"
+   ],
+   [
+    "dark bronze",
+    "#7a5c36"
+   ]
+  ],
+  "kit": "a tall, slim black steel bow and a flat plum cloth quiver of black-feathered arrows",
+  "variant": "black steel bow",
+  "disposition": "Blind loyalty",
+  "before": "A rooftop archer in a secret royal guard",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "One broad, flat band of dark iron is locked round his neck as a collar, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "black steel bow",
+  "keepsake": "",
+  "work": "Marksman: splits a distant candle wick in silence when his master nods"
+ }
+]

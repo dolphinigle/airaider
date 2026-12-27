@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Catkin gunsmith's-assistant thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A practical, modest catkin gunsmith's assistant who keeps every gun working and helps the other shooters first.",
+  "personality": "practical, modest, helpful, diligent",
+  "expression": "a small, sincere smile with an attentive, steady gaze",
+  "face": "a frank adult woman's face with fair skin freckled across the nose and cheeks, a firm rounded jaw, a straight nose and soft full brows; honest brown eyes with slit pupils; auburn hair in a thick plaited tail; ginger cat ears with cream inner fur",
+  "body": "slender",
+  "bodyText": "tall and slim, a narrow waist, long legs and firm working forearms; freckled fair skin on her neck, forearms and hands; a smooth ginger tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knit work shirt and fitted waistcoat",
+  "clothes": "a snug russet knit work shirt with a round neck, its sleeves pushed up to the elbow, a closely fitted slate wool waistcoat stained with black powder and closed by a row of small brass buttons, close slate breeches darned at both knees, russet wool stockings and worn brown buckled shoes; only her neck and forearms show",
+  "palette": [
+   [
+    "russet",
+    "#a0522f"
+   ],
+   [
+    "slate",
+    "#5b6570"
+   ],
+   [
+    "brass yellow",
+    "#c7a14c"
+   ]
+  ],
+  "kit": "a short double-barrelled flintlock carbine with a plain walnut stock and brass fittings, and a small brass powder flask",
+  "variant": "double-barrelled carbine",
+  "disposition": "Earnest worker",
+  "before": "A gunsmith's assistant who tested new muskets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "double-barrelled flintlock carbine",
+  "keepsake": "a small brass gunsmith's pin on her waistcoat",
+  "work": "Marksman: fires both barrels into twin straw targets, steady and never hurried"
+ }
+]

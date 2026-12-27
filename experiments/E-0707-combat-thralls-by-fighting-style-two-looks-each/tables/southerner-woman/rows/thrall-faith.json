@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Indian garland-maker thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "Loud crowds terrify this nervous Indian garland maker, but her blessed flowers always hold for her friends.",
+  "personality": "nervous, clumsy, kind, devout",
+  "expression": "wide, worried eyes and a small, unsure smile",
+  "face": "an Indian face, tanned golden-brown skin, a slim oval face with fine cheekbones, wide brown eyes under thin raised brows, a long delicate nose, soft bow-shaped lips, black hair in a messy loose bun with strands falling at her cheeks",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, slim tanned forearms and a long graceful neck",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "flower-hall attendant's dress",
+  "clothes": "a loose faded-marigold cotton dress falling to mid-calf, with a round neck, a gathered waist and wide elbow sleeves with soft-white cuffs, a patched leaf-green apron with two deep pockets tied over it, petal stains on the apron, a mended hem, flat straw sandals",
+  "palette": [
+   [
+    "faded marigold",
+    "#d99a45"
+   ],
+   [
+    "leaf green",
+    "#6b8457"
+   ],
+   [
+    "soft white",
+    "#e0d8c6"
+   ]
+  ],
+  "kit": "long blessed garlands of marigolds and white jasmine that shield friends and bind opponents",
+  "variant": "blessed flower garlands",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Fearful",
+  "before": "A garland maker in a temple flower hall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "a soft undyed cord tied round her neck as a collar, with a small bow at the front",
+  "jobPiece": "a long blessed flower garland",
+  "keepsake": "",
+  "work": "Priest: hangs fresh garlands on the altar and whispers a prayer over each"
+ }
+]

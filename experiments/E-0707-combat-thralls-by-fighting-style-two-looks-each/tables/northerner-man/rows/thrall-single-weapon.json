@@ -1,0 +1,52 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-2",
+  "name": "Slavic forest-hermit thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A withdrawn Slavic forest hermit who accepts captivity in silence until a sudden rage takes hold of him.",
+  "personality": "withdrawn, silent, brooding, explosive",
+  "expression": "a tired, lowered stare with burning eyes",
+  "face": "a Slavic face with pale weathered skin, lean cheeks under wide cheekbones, a long narrow nose and low black brows; burning pale-grey eyes; three healed claw marks across the left cheek and nose; wild black hair to the shoulders, a rough black beard",
+  "body": "bara",
+  "bodyText": "huge, hard-cut muscle with a deep chest, sculpted abs and powerful thighs, pale weathered skin under thick black chest and body hair",
+  "mark": "face scar: three healed claw marks across the left cheek and nose",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug moss-brown wool breechclout with torn edges, held by a bone-coloured cord belt with nothing hanging from it, bare chest, abs and thighs, frayed bone-coloured cloth wraps round both shins crossed with dried-bark-red cord, a dried-bark-red rag wound round the right forearm, bare feet",
+  "palette": [
+   [
+    "moss brown",
+    "#5f5a3c"
+   ],
+   [
+    "bone",
+    "#c4b89c"
+   ],
+   [
+    "dried-bark red",
+    "#6b3f30"
+   ]
+  ],
+  "kit": "a single hand axe with a broad iron blade and a short, dark wooden haft",
+  "variant": "broad hand axe",
+  "heritage": "slavic",
+  "skin": "fair, pale and weathered",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Resigned",
+  "before": "A hermit who lived alone in deep forest",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A wide, rough iron cuff on each wrist, the two joined by a dark chain, and a broad rawhide collar tied with cord at the back of his neck, its front smooth and plain all the way round.",
+  "jobPiece": "broad hand axe",
+  "keepsake": "",
+  "lowerGarment": "a snug moss-brown wool breechclout with torn edges",
+  "work": "Gladiator: splits shields with his axe once the rage takes him"
+ }
+]

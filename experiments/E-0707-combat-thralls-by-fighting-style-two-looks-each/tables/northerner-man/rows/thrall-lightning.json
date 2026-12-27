@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Slavic storm-mage thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "An insolent Slavic storm mage who answers an order with a grin and a shower of sparks.",
+  "personality": "insolent, rebellious, fearless, cocky",
+  "expression": "a mocking, crooked grin with a hard glare",
+  "face": "a sharp, handsome adult Slavic face with fair skin, high angular cheekbones, a narrow high-bridged nose and a lean clean-shaven jaw; electric-blue eyes under straight black brows; jagged black hair with bright white tips falling over one eye",
+  "body": "hunk",
+  "bodyText": "lean-waisted hunk build with broad shoulders, a hard defined chest, cut abs and strong arms, smooth-toned fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, slashed high-necked mage's tunic",
+  "clothes": "a closed blue-black wool mage's tunic with a tall, stiff neck, slashed in long jagged rips across the chest and abs so bare skin shows between frayed faded-yellow silk edges, long tight sleeves, a slanting hem from hip to knee, a plain black belt, close ash-violet trousers, scuffed black boots",
+  "palette": [
+   [
+    "blue-black",
+    "#2f3748"
+   ],
+   [
+    "faded yellow",
+    "#c9ab4c"
+   ],
+   [
+    "ash violet",
+    "#77708a"
+   ]
+  ],
+  "kit": "a long, crackling whip of blue-white lightning that springs from his closed fist",
+  "variant": "lightning whip",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Defiant",
+  "before": "A court mage who openly defied his king",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron collar with short blunt spikes sits over the tunic's high neck, and from its front two chains run down across his slashed chest, one to an iron cuff on each wrist.",
+  "jobPiece": "a whip of lightning",
+  "keepsake": "a cracked yellow glass ring",
+  "work": "Mage: charges storm crystals with loud, showy cracks of his lightning whip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Nordic storm-watchman thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Storms and hard years have never moved this quiet Nordic watchman of the mountain pass.",
+  "personality": "quiet, steady, patient, unshakeable",
+  "expression": "a calm, level gaze with a closed, relaxed mouth",
+  "face": "a rugged, handsome adult Nordic face with weathered fair skin, broad high cheekbones, a wide straight nose and fine lines at the eyes; calm storm-grey eyes under thick level brows; dark-blond hair in two thick braids and a full beard cut square",
+  "body": "bara",
+  "bodyText": "massive bara build with a broad chest, sculpted abs, heavy shoulders and thick arms, weathered fair skin with a light dusting of dark-blond chest hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "long-sleeved mail hauberk",
+  "clothes": "a closed knee-length hauberk of blackened iron mail with long sleeves, broad patches of its rings scorched to dull copper, a close mail collar standing round the throat, two rows of copper rings at the hem, a wide faded-brick wool sash at the waist, thick charcoal trousers, scuffed heavy boots",
+  "palette": [
+   [
+    "blackened iron",
+    "#3f4246"
+   ],
+   [
+    "dull copper",
+    "#9b6244"
+   ],
+   [
+    "faded brick",
+    "#8a5548"
+   ]
+  ],
+  "kit": "a short iron throwing spear with a broad copper-bound head, crackling with blue-white lightning",
+  "variant": "lightning throwing spear",
+  "heritage": "nordic",
+  "skin": "fair, weathered",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Enduring",
+  "before": "A watchman who guarded a stormy mountain pass",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron fetter is locked round each ankle over his boots, with no chain between them.",
+  "jobPiece": "a lightning-charged iron throwing spear",
+  "keepsake": "",
+  "work": "Mage: charges the tower's copper storm rods with slow, steady bolts all night"
+ }
+]

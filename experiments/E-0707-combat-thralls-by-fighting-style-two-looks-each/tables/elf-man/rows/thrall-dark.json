@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Elf silk-farmer thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "Fearsome to look at and gentle at heart, an elf silk farmer fusses over the weaker captives.",
+  "personality": "gruff, caring, watchful, patient",
+  "expression": "a dark, heavy-browed glower with a tight, unsmiling mouth",
+  "face": "a hard, striking adult elf face with violet-grey dusky skin, pointed ears, a heavy brow, a strong straight nose and a wide square jaw; glowering pink-red eyes under thick black brows; heavy black hair in an undercut, its long top falling over the left side",
+  "body": "hunk",
+  "bodyText": "tall, powerful hunk build with broad square shoulders, a deep firm chest, thick forearms and strong calves under violet-grey dusky skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a boxy mulberry-black jacket sewn from a coarse wool blanket, ending square at the hip, its plain round neck frayed, closed across the chest and tied at the right side with two thick raw-silk-coloured cords, short broad sleeves; very wide dusty-mauve trousers in deep pleats, hanging like a skirt to the ankles; straw sandals",
+  "palette": [
+   [
+    "mulberry black",
+    "#33242f"
+   ],
+   [
+    "dusty mauve",
+    "#97788c"
+   ],
+   [
+    "raw silk",
+    "#d8ccaf"
+   ]
+  ],
+  "kit": "a swarm of black shadow moths with soft, ragged wings, circling him; his hands are empty",
+  "variant": "shadow moth swarm",
+  "disposition": "Menacing",
+  "before": "A silk farmer from a quiet mulberry valley",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy, level wooden plank that he carries on his shoulders, his neck through a round hole in its middle, like a very wide collar, and each wrist through a round hole at either end, so both empty fists show beside his face.",
+  "jobPiece": "a swarm of black shadow moths",
+  "keepsake": "",
+  "work": "Mage: sends shadow moths to eat stray curses off the tower's old scrolls"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Elf night-flower grower thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A shy elf flower grower who hides in his own soft shadows until someone speaks kindly to him.",
+  "personality": "shy, gentle, trusting, soft-spoken",
+  "expression": "a faint blush, eyes lowered, a small uncertain smile",
+  "face": "a delicate, handsome young adult elf face with moon-pale skin, pointed ears flushed at the tips, high cheekbones, a slim straight nose and a soft full mouth; shy lilac eyes with long lashes; fluffy dark-violet hair to the jaw, its bangs falling over his brows",
+  "body": "slender",
+  "bodyText": "slender adult build with long legs, a narrow waist, straight shoulders and light, neat muscle under smooth moon-pale skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a tight dusk-indigo linen pullover ending exactly at the waist, its pointed hood lying down behind his neck, a small slit showing the hollow of his throat, both long sleeves laced from shoulder to wrist with frayed pale-jasmine ribbon; slim, high-waisted leaf-grey trousers with one patched knee, soft grey cloth shoes",
+  "palette": [
+   [
+    "dusk indigo",
+    "#474a7a"
+   ],
+   [
+    "pale jasmine",
+    "#ebe3b5"
+   ],
+   [
+    "leaf grey",
+    "#7b8878"
+   ]
+  ],
+  "kit": "large black night flowers with velvety petals, blooming on thin stems of curling shadow",
+  "variant": "shadow night flowers",
+  "disposition": "Shy",
+  "before": "A grower of night flowers for perfumers",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A slim, rough dark iron cuff sits close round each wrist over the end of the laced sleeve, with no chain between them.",
+  "jobPiece": "black flowers of shadow",
+  "keepsake": "a pressed white flower in a small glass locket round his neck",
+  "work": "Mage: grows black flowers that drink up leftover light after spell trials"
+ }
+]

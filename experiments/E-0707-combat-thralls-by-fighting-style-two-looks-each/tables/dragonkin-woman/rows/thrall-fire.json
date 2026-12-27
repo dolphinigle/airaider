@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Dragonkin brandy-distiller thrall",
+  "archetypeFamily": "lusty",
+  "twist": "Flushed cheeks and a frank tongue make this merry dragonkin brandy distiller a favourite with guards and guests.",
+  "personality": "merry, frank, flirtatious, warm, confident",
+  "expression": "a flushed, open-mouthed smile with warm, inviting eyes",
+  "face": "a diamond-shaped adult face with glowing honey skin, flushed high cheekbones, a long straight nose and wide full lips; warm amber eyes with slit pupils; dark cherry-brown hair in loose, heavy waves pinned at one side; smooth copper horns sweeping wide and back",
+  "body": "voluptuous",
+  "bodyText": "very full bust, wide hips, soft strong thighs, honey skin; a thick copper dragon tail covered in scales, its heavy tip burning with blue flame",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder velvet tavern gown with a low laced neckline and a side slit",
+  "clothes": "a faded copper velvet tavern gown with a low neckline laced in dusty-blue cord over a firm boned bodice, wide gathered sleeves set below bare shoulders, a brandy-brown hide belt, and a narrow ankle-length skirt slit to mid-thigh, the slit's edge singed and the velvet rubbed bald at the elbows; scuffed brandy-brown ankle boots",
+  "palette": [
+   [
+    "faded copper velvet",
+    "#a5633f"
+   ],
+   [
+    "brandy brown",
+    "#5a3226"
+   ],
+   [
+    "dusty blue",
+    "#6d86a0"
+   ]
+  ],
+  "kit": "a long-handled copper ladle brimming with blue brandy flames that pour like liquid",
+  "variant": "flaming copper ladle",
+  "disposition": "Charmer",
+  "before": "A brandy distiller with her own tavern",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a copper ladle of blue flame",
+  "keepsake": "a small copper tasting cup on a cord",
+  "work": "Mage: lights the tower's cold braziers with ladles of blue flame"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Elf shipbreaker thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A gruff elf shipbreaker who grumbles at every order and swings her huge blade without fear.",
+  "personality": "gruff, stubborn, blunt, fearless",
+  "expression": "a sullen scowl with one brow raised",
+  "face": "a strong, handsome adult elf face with ruddy fair skin, pointed ears, broad high cheekbones, a straight, slightly wide nose, square chin and full frowning lips; thick copper hair in a heavy, messy low bun with loose strands; steel-grey eyes under thick copper brows",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, wide hips and soft strong thighs, solid working shoulders and forearms, ruddy fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight shipyard jersey and canvas breeches",
+  "clothes": "a thick faded-brick wool jersey with a ribbed roll neck, tight over her bust and waist, darned in old-canvas yarn, sleeves shoved to the elbows; high-waisted old-canvas breeches, close over hips and thighs, with tar-brown knee patches; a wide tar-brown hide belt with an iron buckle; heavy, cracked tar-brown work boots to mid-calf; only face and forearms bare",
+  "palette": [
+   [
+    "faded brick",
+    "#9c5a45"
+   ],
+   [
+    "tar brown",
+    "#3b2f2a"
+   ],
+   [
+    "old canvas",
+    "#b7a88a"
+   ]
+  ],
+  "kit": "a huge two-handed falchion with a broad, chipped dark steel blade and a long grip bound in tarred cord",
+  "variant": "two-handed falchion",
+  "disposition": "Resentful",
+  "before": "A shipbreaker who cut old hulls apart",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two cuffs joined by an iron chain, and a broad riveted iron collar around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a huge two-handed falchion",
+  "keepsake": "",
+  "work": "Gladiator: cleaves opponents' heavy shields in two before the Colosseum crowd"
+ }
+]

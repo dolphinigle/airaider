@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "Slavic water-carrier thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rebellious Slavic water carrier who laughs at orders and stirs up the whole barracks.",
+  "personality": "rebellious, loud, bold, stubborn, loyal to friends",
+  "expression": "a crooked, mocking grin under a hard glare",
+  "face": "a Slavic face, a grown woman's, sun-touched fair skin, wide angular cheekbones, a strong slightly broad nose, a stubborn jaw and full lips; sharp amber-green eyes under heavy dark brows; dark copper-brown hair in a rough shoulder-length shag with a choppy fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear firm waist, round hips, well-muscled shoulders and arms from hauling, sun-touched fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug wet-slate wool pullover with a wide neck, cropped raggedly at the waist, the left sleeve torn away to bare the whole arm and the right one pushed to the elbow; tight rust-brown wool hose with one ripped knee, a twisted dirty-straw cloth belt, dirty-straw foot wraps",
+  "palette": [
+   [
+    "wet slate",
+    "#4F5A60"
+   ],
+   [
+    "rust",
+    "#9A5A3C"
+   ],
+   [
+    "dirty straw",
+    "#B9A36A"
+   ]
+  ],
+  "kit": "a gently curved wooden water-carrying pole, shoulder-high, with a heavy iron hook at each end",
+  "variant": "hooked carrying pole",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Defiant",
+  "before": "A water carrier who led a riot over water",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops tight round each shoulder and through each armpit, crossing at an iron ring between her shoulder blades, with a hinged dark iron collar round her neck and a heavy iron cuff on each wrist, the two cuffs unchained.",
+  "jobPiece": "hooked carrying pole",
+  "keepsake": "",
+  "work": "Gladiator: trips charging rivals with her hooked pole and jeers at the overseers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Slavic cloth-seller thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty, fashionable Slavic cloth seller who admires her opponents' hair and swirls her heavy shawl.",
+  "personality": "chatty, stylish, friendly, optimistic, vain",
+  "expression": "a dazzling open smile, lively eyes, chin lifted",
+  "face": "a Slavic face, a glamorous grown woman's, peachy fair skin, a full round shape with dimples, soft wide cheekbones, a small rounded nose and plump coral lips; sparkling turquoise eyes with thick dark lashes; honey-blond hair in big bouncy curls pinned at one side, painted wooden hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft drawn-in waist, wide hips, soft strong thighs, smooth peachy fair skin over a bare midriff",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff blouse over full-length trousers",
+  "clothes": "a faded fuchsia market blouse printed with large leaf-green flowers, knotted firmly under the bust, its low square neckline showing cleavage and its wide sleeves ending at the elbow; a bare midriff; very wide, full-length leaf-green trousers with a lemon patch on one knee, held by a fringed soft-lemon sash, scuffed fuchsia shoes",
+  "palette": [
+   [
+    "faded fuchsia",
+    "#B8557F"
+   ],
+   [
+    "leaf green",
+    "#5F8A58"
+   ],
+   [
+    "soft lemon",
+    "#E3D284"
+   ]
+  ],
+  "kit": "a large lemon wool shawl with fuchsia flowers, its long fringe knotted with small lead weights",
+  "variant": "lead-weighted shawl",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A cloth seller at the great spring fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided cord is tied round her bare left wrist.",
+  "jobPiece": "lead-weighted shawl",
+  "keepsake": "a pair of painted wooden hoop earrings",
+  "work": "Gladiator: tangles sword arms in her swirling shawl and compliments the losers"
+ }
+]

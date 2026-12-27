@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-elemental",
+  "job": "Elemental (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-elemental-2",
+  "name": "Catkin well-digger thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "This modest catkin well digger would rather be home, yet he works hard and protects his friends.",
+  "personality": "modest, hard-working, homesick, protective",
+  "expression": "a small, unsure smile, brows slightly raised, eyes warm",
+  "face": "friendly, handsome adult orange tiger's face, brown-orange fur with wide dark stripes, a buff muzzle and chin, a brown-pink nose, rounded ears, soft dark-brown eyes; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick forearms, brown-orange fur with wide dark stripes, buff chest and belly, a heavy striped tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a clay-orange hemp pullover drawn snug over his heavy chest and round belly, with a wide ribbed neck, tight elbow-length sleeves with frayed ends and dried mud along the hem, stone-grey work trousers rolled to mid-calf and patched at one knee in faded glass green, a plain cord belt, bare paws",
+  "palette": [
+   [
+    "clay orange",
+    "#b2704b"
+   ],
+   [
+    "stone grey",
+    "#7d7b75"
+   ],
+   [
+    "glass green",
+    "#5e8f72"
+   ]
+  ],
+  "kit": "a forked hazel divining rod with a swirl of brown mud and clear spring water rising round it",
+  "variant": "divining rod",
+  "disposition": "Earnest worker",
+  "before": "A well digger who served dry villages",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron cuff on each ankle, joined by a short chain, and a broad rough-hide collar tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a forked divining rod",
+  "keepsake": "a green glass bead on a cord round his neck",
+  "work": "Mage: draws spring water up through the tower to fill the spell basins"
+ }
+]

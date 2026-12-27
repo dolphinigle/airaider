@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "Wolfkin stone-carter thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A sleepy, good-natured wolfkin carter who fights with a heavy cartwheel and never hurries.",
+  "personality": "sleepy, good-natured, obedient, slow",
+  "expression": "drowsy half-smile, heavy eyelids",
+  "face": "a sleepy, handsome adult malamute's face with a clean white muzzle and cheeks, a dark grey cap of fur down to the brow, soft brown half-closed eyes, a black nose, and upright grey ears; a shaggy sand-blond mop growing out of his crown fur, falling over his brow",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, broad and solid, grey fur over the back and arms, a thick white furry chest, a big round belly, powerful forearms, a curled grey-and-white tail",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide sackcloth-brown carter's smock falling loose to the knee over his chest and belly, its stretched neckline slipping off one furry shoulder, chalk-white square patches on the front and hem, roomy sleeves rolled to the elbow, baggy faded slate-blue linen trousers with ragged ends, bare paws",
+  "palette": [
+   [
+    "sackcloth brown",
+    "#a08a68"
+   ],
+   [
+    "chalk white",
+    "#dedace"
+   ],
+   [
+    "faded slate blue",
+    "#66788c"
+   ]
+  ],
+  "kit": "a heavy wooden cartwheel with thick spokes, a worn hub and a dented iron rim",
+  "variant": "iron-rimmed cartwheel",
+  "disposition": "Docile",
+  "before": "A carter who hauled stone to market",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough hide, tied at the side with cord, sits loosely round his neck, its front smooth and plain.",
+  "jobPiece": "iron-rimmed cartwheel",
+  "keepsake": "",
+  "mark": "",
+  "work": "Gladiator: rolls his great cartwheel through a line of fighters and strolls after it"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Wolfkin teahouse-host thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smooth-spoken wolfkin teahouse host who fights with a steel fan and always smiles politely.",
+  "personality": "polite, clever, patient, calculating",
+  "expression": "pleasant closed-lip smile, narrowed watchful eyes",
+  "face": "a sleek, handsome adult fox's face with golden-red fur, a slim white muzzle, narrow jade-green eyes with dark rims, and tall black-backed ears; long straight silver hair growing out of his crown fur, the upper half tied in a neat topknot, the rest falling behind the ears down his back",
+  "body": "hunk",
+  "bodyText": "hunk furry build, trim and well proportioned, golden-red fur, a white furry chest, firm shoulders, a narrow waist, black-furred hands and feet, a long full red tail with a white tip",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "teahouse steward's long coat",
+  "clothes": "a teahouse steward's long faded-persimmon cotton coat with a high collar, fastened with ink-black knotted buttons from throat to waist and falling straight to the shins, side slits at the knee, frayed old-ivory turned-back cuffs, one elbow neatly darned, a narrow ink-black cloth belt, loose old-ivory trousers, worn black cloth slippers",
+  "palette": [
+   [
+    "faded persimmon",
+    "#c0623a"
+   ],
+   [
+    "old ivory",
+    "#e0d6bd"
+   ],
+   [
+    "ink black",
+    "#2b2a30"
+   ]
+  ],
+  "kit": "a large folding war fan with sharp-edged steel ribs and plain dark steel leaves",
+  "variant": "steel war fan",
+  "disposition": "Schemer",
+  "before": "A teahouse host who arranged quiet deals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A smooth dark-iron cuff sits round each wrist just below the turned-back sleeve, with no chain between them.",
+  "jobPiece": "large steel war fan",
+  "keepsake": "a small ivory tea-scoop tied at his belt",
+  "mark": "",
+  "work": "Gladiator: turns blades aside with his steel fan and bows politely to the loser"
+ }
+]

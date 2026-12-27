@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Chinese lantern-maker thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender-hearted Chinese lantern maker who adores her new household and lights the dark for everyone.",
+  "personality": "tender, devoted, generous, gentle",
+  "expression": "a soft, loving smile with warm, attentive eyes",
+  "face": "a Chinese face with fair, rosy skin, an adult oval shape with softly full cheeks, a small rounded nose and full coral lips; warm honey eyes under gently curved brows; light brown hair in two low rolled buns with a soft fringe",
+  "body": "curvy",
+  "bodyText": "fair skin with a rosy warmth at the shoulders, an hourglass figure with a full bust, a clear waist and round hips",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a knee-length dress pieced from old lantern cloth in faded red and warm cream panels, crossed high over the bust and wrapped snug from ribs to hips with rows of straw cord, short close sleeves, one singed panel and a frayed hem; forearms and calves bare, plain straw sandals",
+  "palette": [
+   [
+    "faded lantern red",
+    "#c4473b"
+   ],
+   [
+    "warm cream",
+    "#f3dfb8"
+   ],
+   [
+    "straw",
+    "#cfae62"
+   ]
+  ],
+  "kit": "three small floating sky lanterns shaped from living flame, drifting close around her open hands",
+  "variant": "sky-lantern magic",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A sky-lantern maker for mountain festivals",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin hide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "small floating lanterns of living flame",
+  "keepsake": "a scrap of red lantern silk tied round one wrist",
+  "work": "Mage: lights the tower's dark stairs with floating lanterns of gentle flame"
+ }
+]

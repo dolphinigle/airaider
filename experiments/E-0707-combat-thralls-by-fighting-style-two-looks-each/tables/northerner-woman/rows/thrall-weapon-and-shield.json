@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Nordic hall-guard thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Few words come from this Nordic hall guard, but her shield always reaches her friends first.",
+  "personality": "quiet, composed, devoted, protective",
+  "expression": "cool, still face, a trace of warmth in the eyes",
+  "face": "a Nordic face, porcelain-fair skin, a smooth broad oval with high wide cheekbones, a small straight nose and full, pale rose lips; icy pale blue eyes with light lashes; platinum hair in a smooth braid wound round her head like a crown, with a straight fringe",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs, sturdy shoulders, smooth porcelain-fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "scale coat",
+  "clothes": "a knee-length coat of small overlapping white-steel scales, dulled with age and missing a few at the hem, closed up to the collarbone and drawn in by a wide dark-slate belt; long, faded glacier-blue wool sleeves darned at the elbows, close dark-slate leggings and low boots trimmed with grey fur",
+  "palette": [
+   [
+    "white steel",
+    "#BCC4C8"
+   ],
+   [
+    "glacier blue",
+    "#7FA3B8"
+   ],
+   [
+    "dark slate",
+    "#3D4750"
+   ]
+  ],
+  "kit": "a winged spear with a broad steel head and a long, faded glacier-blue kite shield rimmed in steel",
+  "variant": "winged spear, kite shield",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Devoted",
+  "before": "A hall guard sworn to a kindly jarl",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin ring collar of hammered dark iron rests at the base of her bare neck, its front smooth and plain all the way round.",
+  "jobPiece": "winged spear and kite shield",
+  "keepsake": "",
+  "work": "Gladiator: guards her teammates in group battles, catching every blow on her shield"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Slavic castle-heiress thrall",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled Slavic castellan's daughter who mocks her masters loudly and refuses to fetch anything.",
+  "personality": "spoiled, mocking, proud, bold, stubborn",
+  "expression": "a mocking smirk, chin high, narrowed angry eyes",
+  "face": "a Slavic face, a grown woman's, with creamy fair skin, sharp high cheekbones, a slim, slightly upturned nose and full smirking lips; bright green eyes under finely arched brows; strawberry-blond hair in two high tails falling in long, loose curls",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a narrow waist, round hips, straight shoulders, long firm rider's thighs, creamy fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-collared riding coat with cleavage window",
+  "clothes": "a faded plum velvet riding coat, nipped in at the waist and flaring to mid-thigh, its high collar clasped shut above a wide oval cleavage window edged in frayed dusty-gold braid, long sleeves torn at one elbow, over close, full-length smoky-rose breeches with worn plum knee patches, and scuffed plum riding boots",
+  "palette": [
+   [
+    "faded plum",
+    "#7A4A6D"
+   ],
+   [
+    "dusty gold",
+    "#B79A55"
+   ],
+   [
+    "smoky rose",
+    "#B98A90"
+   ]
+  ],
+  "kit": "a short, broad hunting falchion with a gilt guard and a small square shield painted in plum and gold quarters",
+  "variant": "hunting falchion, square shield",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A castellan's spoiled daughter from a border castle",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy, rough iron chain runs over her left shoulder, across her chest and under her right arm, closing behind her back; a hinged dark iron collar sits round her coat collar, a thick iron cuff on each sleeved wrist.",
+  "jobPiece": "hunting falchion and square shield",
+  "keepsake": "a small gold signet ring on a cord",
+  "work": "Gladiator: taunts each challenger into a reckless charge, then trips them with her shield"
+ }
+]

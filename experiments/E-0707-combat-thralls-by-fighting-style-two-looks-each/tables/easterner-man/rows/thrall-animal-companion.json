@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Chinese bamboo-cutter thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A hearty, good-humoured Chinese bamboo cutter who shares every meal with his grown panda.",
+  "personality": "hearty, good-humoured, generous, easy-going",
+  "expression": "a broad, contented grin with warm eyes",
+  "face": "a Chinese face with light tan skin, broad cheeks, a wide blunt nose and thick friendly brows; a broad old slash scar from the right brow across the cheek to the jaw; warm dark-gold eyes; thick tousled black hair and a short full beard",
+  "body": "bara",
+  "bodyText": "huge bara build, wide shoulders, thick heavy chest, sculpted abs, massive arms and forearms, strong calves, light tan skin",
+  "mark": "face scar: a broad old slash from the right brow across the cheek to the jaw",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "bamboo-green sackcloth bib trousers, the wide bib held by one broad strap over the left shoulder, baring the sides of his chest, his back and both arms; a soot-black patch on one knee, the legs rolled to mid-calf with ragged ends; a twisted sackcloth belt; bare feet",
+  "palette": [
+   [
+    "bamboo green",
+    "#7f8f4e"
+   ],
+   [
+    "soot black",
+    "#353532"
+   ],
+   [
+    "sackcloth",
+    "#b5a57f"
+   ]
+  ],
+  "kit": "a grown giant panda in a thick rope harness, with a bundle of fresh bamboo shoots",
+  "variant": "giant panda",
+  "work": "Priest: offers steamed rice and bamboo shoots at the altar beside his panda",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Docile",
+  "before": "A bamboo cutter in the misty mountains",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain cord is knotted round his left ankle.",
+  "jobPiece": "his grown giant panda in a rope harness",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Korean royal-forest poacher thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A dangerous, grinning Korean poacher who runs with a grey wolf and laughs at every threat.",
+  "personality": "dangerous, cocky, fearless, wild",
+  "expression": "a wide, threatening grin with narrowed eyes",
+  "face": "a Korean face with light tan skin, sharp cheekbones, a slim straight nose and a hard, clean-shaven jaw; sharp yellow eyes under slanted dark brows; choppy, spiky silver-white hair, long at the nape; the upper half of his right ear is gone",
+  "body": "hunk",
+  "bodyText": "lean-waisted hunk build, broad shoulders, hard full chest, sharply cut abs, strong arms, long muscular legs, light tan skin",
+  "mark": "fang or ear: the upper half of his right ear is gone",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ripped hunting coat",
+  "clothes": "a ripped night-violet wool hunting coat to the thighs, hanging open over his bare chest and abs, with a matted grey fur collar lying wide on the shoulders and one sleeve torn off at the elbow; tight matted-grey trousers; a dull blood-orange cloth belt; scuffed dark ankle boots",
+  "palette": [
+   [
+    "night violet",
+    "#4b4262"
+   ],
+   [
+    "matted grey",
+    "#8c8a88"
+   ],
+   [
+    "dull blood orange",
+    "#b2563a"
+   ]
+  ],
+  "kit": "a grown grey wolf with a heavy ruff, pale eyes and a frayed rope collar",
+  "variant": "grey wolf",
+  "work": "Priest: throws salt across the doorway to drive out evil while his wolf growls",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A poacher who hunted in royal forests",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted dark iron collar sits round his neck, an iron cuff on each wrist is held by a short chain close up to the collar above his bare chest, and a single iron ring is locked round his left ankle.",
+  "jobPiece": "his grown grey wolf",
+  "keepsake": ""
+ }
+]

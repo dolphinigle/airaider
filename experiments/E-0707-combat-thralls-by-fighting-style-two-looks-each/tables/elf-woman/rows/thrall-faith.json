@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-1",
+  "name": "Elf temple-pilgrim thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful elf pilgrim who prays with an incense bowl and wishes every opponent well.",
+  "personality": "serene, kind, devout, forgiving",
+  "expression": "soft half-lowered eyes and a calm, gentle smile",
+  "face": "a full, graceful adult elf face with pointed ears, deep brown skin, smooth rounded cheekbones, a broad soft nose, rounded chin and full, dark-rose lips; calm honey-gold eyes with long pale lashes under cream-white brows; cream-white hair, centre-parted, in long, soft waves to the hips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth deep brown skin at the throat, hands and feet",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a round, hip-length pilgrim's cape of coarse faded-sandalwood cloth, with a small turned-down collar, closed down the front with wooden toggles, one shoulder patched in incense grey; under it an undyed cotton shirt with straight sleeves to the wrist, and wide, straight, softly pleated undyed cotton trousers to the ankle, ragged at the hems; flat woven straw sandals",
+  "palette": [
+   [
+    "undyed cotton",
+    "#d6ccb6"
+   ],
+   [
+    "faded sandalwood",
+    "#a9795a"
+   ],
+   [
+    "incense grey",
+    "#97938f"
+   ]
+  ],
+  "kit": "a round, two-hand-wide bronze incense bowl with a pierced lid, thick pale sandalwood smoke curling from it in slow, protective coils",
+  "variant": "bronze incense bowl",
+  "disposition": "Serene",
+  "before": "A pilgrim who walked between distant temples",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "smoking bronze incense bowl",
+  "keepsake": "",
+  "work": "Priest: blesses each visitor with sandalwood smoke and a quiet prayer for safe travel"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Elf tax-collector thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A sorrowful elf who fights to keep her vows and accepts every hardship without complaint.",
+  "personality": "remorseful, quiet, devout, accepting",
+  "expression": "sad lowered eyes, brows slightly drawn, lips gently closed",
+  "face": "a long oval adult elf face with pointed ears, fair skin, high cheekbones, a slim straight nose and a small downturned mouth; sad, heavy-lidded deep-blue eyes; dark plum hair to mid-back, side-parted and tied low at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, smooth fair skin at the throat, collarbones and hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug penitent's tunic of coarse brown sackcloth with a wide round neckline, a pointed hood set back, long tight sleeves, sides laced with ash-grey cord, and a ragged hem at the top of the thighs; narrow ash-grey wool hose with faded-violet patches; coarse brown cloth foot wraps",
+  "palette": [
+   [
+    "coarse brown",
+    "#7b634b"
+   ],
+   [
+    "ash",
+    "#a09b92"
+   ],
+   [
+    "faded violet",
+    "#75678a"
+   ]
+  ],
+  "kit": "a long, thick ash-grey rope of large prayer knots, with strips of faded violet cloth caught in them",
+  "variant": "knotted vow rope",
+  "disposition": "Resigned",
+  "before": "A tax collector who ruined many poor farmers",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is wound several times round each wrist over the sleeve ends, a short length of the same rope joining the two, and a plain riveted iron collar sits round her bare neck, its front smooth and plain all the way round.",
+  "jobPiece": "a rope of knotted prayer vows",
+  "keepsake": "",
+  "work": "Priest: ties visitors' promises into knotted cords and hangs them beside the altar"
+ }
+]

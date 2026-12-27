@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Catkin temple-recruit thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager catkin temple recruit who trains past sunset and is thrilled when his light holds.",
+  "personality": "eager, hard-working, honest, hopeful",
+  "expression": "a bright, determined look with an open smile",
+  "face": "a fresh-faced young adult lion with light golden fur and a clean white muzzle, a straight nose, a firm square jaw, wide bright-blue eyes under keen brows, a short tidy dark-blond mane brushed back from the brow, rounded ears clear",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm chest, flat stomach and strong thighs, short light golden fur with a white furry chest and throat",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a hip-length washed-white linen tunic laced close down the chest with honey-coloured cord, elbow-length sleeves with one scorched edge, two honey-coloured cloth bands wound flat round the waist to hold it tight, snug worn-tan trousers patched at both knees, honey cloth foot wraps, forearms bare",
+  "palette": [
+   [
+    "washed white",
+    "#ddd8c8"
+   ],
+   [
+    "honey",
+    "#c99d4f"
+   ],
+   [
+    "worn tan",
+    "#94785a"
+   ]
+  ],
+  "kit": "a plain shoulder-high wooden quarterstaff, its upper half shining with warm golden holy light",
+  "variant": "shining quarterstaff",
+  "disposition": "Earnest worker",
+  "before": "A stable hand who joined a temple order",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "He wears a plain rough hide collar tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden quarterstaff",
+  "keepsake": "a yellow ribbon tied round his right wrist",
+  "work": "Priest: lights every altar lamp before dawn with the glowing tip of his staff"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Catkin sun-dancer thrall",
+  "archetypeFamily": "showman",
+  "twist": "A magnificent catkin festival dancer who turns the arena into a blaze of light and bows deeply.",
+  "personality": "dramatic, proud, generous, passionate",
+  "expression": "a dazzling, grand smile with blazing eyes",
+  "face": "a majestic adult lion face with red-gold fur and a cream muzzle, a straight noble nose, a powerful jaw, brilliant orange eyes under bold dark brows, a huge black mane in thick glossy waves falling past his shoulders, the ears clear",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders, huge chest, sculpted abs and powerful thighs, sleek red-gold fur with a cream furry chest and stomach",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with slit dancer's trousers",
+  "clothes": "low-slung faded-vermilion dancer's trousers, close over the hips, full and slit down both outer legs to bare his thighs, gathered at the ankles in frayed dull-turquoise cuffs, a wide flat waistband of worn brass thread with nothing hanging from it, a tarnished brass armlet on each upper arm, chest and abs bare, bare feet",
+  "lowerGarment": "low-slung faded-vermilion dancer's trousers, close over the hips, full and slit down both outer legs",
+  "palette": [
+   [
+    "faded vermilion",
+    "#bd5139"
+   ],
+   [
+    "tarnished brass",
+    "#b3924c"
+   ],
+   [
+    "dull turquoise",
+    "#57979a"
+   ]
+  ],
+  "kit": "two round brass hand mirrors with short handles, each flashing with a burst of bright sunlight",
+  "variant": "twin sun mirrors",
+  "disposition": "Dramatic",
+  "before": "A lead dancer at a city's sun festival",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a dark iron manacle on each wrist, joined by a long chain that hangs low across his bare abs, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "two brass hand mirrors",
+  "keepsake": "",
+  "work": "Priest: dances before the altar, scattering blessed sunlight over the worshippers with his mirrors"
+ }
+]

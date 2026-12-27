@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-frost",
+  "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-frost-2",
+  "name": "Catkin snow-governor thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud catkin governor from a snowbound province who commands the frost calmly and keeps her dignity.",
+  "personality": "proud, composed, dignified, commanding",
+  "expression": "a cool, lofty look with a lifted chin",
+  "face": "a stately adult face with fair skin, a sculpted oval shape, a slender high-bridged nose, arched silver brows and muted plum lips; ice-white hair in a coiled high chignon; white cat ears with long tufts; cold turquoise eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "an elegant hourglass figure with a full bust, a clear waist and round hips; a smooth, fair bare back; a long-furred white tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed velvet coat-dress",
+  "clothes": "a faded aubergine velvet sleigh coat-dress, fitted through the bodice and waist and closed down the front with pale-ice cord loops, a high collar of matted snow-white fur, long narrow sleeves rubbed thin at the elbows, the back bare to the waist, a full calf-length skirt with a frayed hem, and scuffed white ankle boots",
+  "palette": [
+   [
+    "aubergine",
+    "#4b2b48"
+   ],
+   [
+    "snow white",
+    "#f1f0ec"
+   ],
+   [
+    "pale ice",
+    "#b5d3de"
+   ]
+  ],
+  "kit": "a folding fan of carved ivory blades, each edged with sharp clear frost that sheds fine snow",
+  "variant": "frost-edged ivory fan",
+  "disposition": "Captured noble",
+  "before": "A governor who ruled a snowbound mountain province",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim hinged collar of dark iron closes round her neck beneath the fur, and a rough iron cuff on each wrist is joined to the other by a short chain.",
+  "jobPiece": "frost-edged ivory fan",
+  "keepsake": "one pearl drop earring",
+  "work": "Mage: freezes unstable potions solid and directs the cold store like her old province"
+ }
+]

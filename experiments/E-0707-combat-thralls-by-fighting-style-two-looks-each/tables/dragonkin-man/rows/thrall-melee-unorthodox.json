@@ -1,0 +1,48 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Dragonkin galley oar-master thrall",
+  "archetypeFamily": "daddy",
+  "twist": "Fatherly and warm, a broad dragonkin oar-master serves his master gladly and sees the whole cell fed.",
+  "personality": "fatherly, warm, devoted, steady",
+  "expression": "a warm, reassuring smile with crinkled eyes",
+  "face": "a rugged, warm adult dragon face with deep navy scales and a sandy lower jaw and throat, a long, wide snout like a big lizard's, a strong square chin, kind copper eyes; broad heavy dark horns raked low; smooth sides to his head, no ears; no head hair",
+  "body": "musclegut",
+  "bodyText": "a broad musclegut build, rower's shoulders, thick forearms, a big chest and round belly in warm sand, deep navy scales elsewhere, a thick navy tail finned along the top",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide sleeveless vest cut from a dull-ochre wool blanket, ragged at the armholes and ending at the waist, hanging open over the bare scaled chest and round belly, snug sailcloth-white breeches to mid-calf with one washed-navy knee patch, a flat navy cloth belt with nothing hanging from it, bare clawed feet",
+  "palette": [
+   [
+    "dull ochre",
+    "#b28a48"
+   ],
+   [
+    "sailcloth white",
+    "#cfc6b2"
+   ],
+   [
+    "washed navy",
+    "#43536b"
+   ]
+  ],
+  "kit": "a great wooden ship's oar cut down to shoulder height, with a broad, scuffed blade and a worn grip",
+  "variant": "great ship's oar",
+  "disposition": "Devoted",
+  "before": "An oar-master who kept time on merchant galleys",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff is locked on each ankle with a chain joining the two, and a broad collar of rough brown hide tied with cord sits round his neck.",
+  "jobPiece": "great wooden ship's oar",
+  "keepsake": "",
+  "work": "Gladiator: shields weaker teammates and pushes attackers back with the broad blade of his oar",
+  "lowerGarment": "snug sailcloth-white breeches to mid-calf"
+ }
+]

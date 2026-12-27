@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-1",
+  "name": "Elf village baker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny elf baker who warms the arena with floating embers and forgets that she is fighting.",
+  "personality": "sunny, dreamy, kind, trusting, forgetful",
+  "expression": "a bright, open smile with wide, slightly absent eyes",
+  "face": "a soft, heart-shaped young adult elf face with fair skin and rosy cheeks, pointed ears, rounded high cheekbones, a small straight nose and full peach-pink lips; big sky-blue eyes under light golden brows; buttery blonde curls to the shoulders, held back from her forehead by a wide cream cloth band",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth fair skin, softly rounded shoulders and warm pink elbows",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "baker's dress with bib apron",
+  "clothes": "a faded peach cotton baker's dress with a square neckline, short puffed sleeves and a full shin-length skirt, darned at one side seam, under a singed cream bib apron with small scorch holes along its hem and a wide bow at the back, a crust-brown cloth belt at the waist, forearms bare, worn crust-brown ankle boots",
+  "palette": [
+   [
+    "faded peach",
+    "#d0a083"
+   ],
+   [
+    "singed cream",
+    "#d9ccb0"
+   ],
+   [
+    "crust brown",
+    "#8a5e3c"
+   ]
+  ],
+  "kit": "a loose cluster of glowing orange hearth embers, each bread-roll sized, floating on her magic; no weapon",
+  "variant": "floating hearth embers",
+  "disposition": "Cheerful survivor",
+  "before": "A village baker who lit ovens by magic",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "floating hearth embers",
+  "keepsake": "",
+  "work": "Mage: warms rows of potion flasks with gentle embers, humming as they glow"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fire",
+  "job": "Fire (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fire-2",
+  "name": "Elf court painter thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "An elegant elf court painter who draws pictures in flame and expects the arena to admire them.",
+  "personality": "refined, dramatic, proud, exacting, passionate",
+  "expression": "a cool, appraising look with one raised brow and a faint, satisfied smile",
+  "face": "a long, elegant adult elf face with ash-grey skin, pointed ears, sharp high cheekbones, a slim high-bridged nose and narrow dark-coral lips; almond-shaped deep vermilion eyes under thin white brows; long white hair in a loose twist pinned with a slim jade stick",
+  "body": "slender",
+  "bodyText": "a tall, willowy figure with long legs, a narrow waist and light muscle; smooth ash-grey skin over fine shoulder blades and a long bare back",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-necked silk gown with bare back",
+  "clothes": "a faded persimmon silk painter's gown with a high closed neck, the back bare from nape to waist, long trailing sleeves lined in pale celadon and singed at the edges, a wide ink-charcoal sash, and a narrow, frayed skirt rising to mid-calf in front; flat charcoal cloth slippers",
+  "palette": [
+   [
+    "faded persimmon",
+    "#bd6e4a"
+   ],
+   [
+    "ink charcoal",
+    "#3f3a3c"
+   ],
+   [
+    "pale celadon",
+    "#a9b9a0"
+   ]
+  ],
+  "kit": "an arm-long painter's brush with a dark lacquered handle, its tip burning orange and trailing ribbons of fire",
+  "variant": "flame-tipped brush",
+  "disposition": "Dramatic",
+  "before": "A court painter who worked with fire magic",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A fine, dark iron ring closes round her bare left ankle, with no chain on it.",
+  "jobPiece": "a long flame-tipped brush",
+  "keepsake": "a slim jade hair stick",
+  "work": "Mage: paints fire wards across stone panels with sweeping, graceful brushstrokes"
+ }
+]

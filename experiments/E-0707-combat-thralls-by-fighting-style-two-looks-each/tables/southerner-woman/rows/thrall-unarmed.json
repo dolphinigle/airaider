@@ -45,5 +45,52 @@
   "restraint": "A riveted band of rough dark iron closes round each ankle, one on the left and one on the right, with no chain between them.",
   "jobPiece": "linen palm wraps",
   "keepsake": "a single gold crescent earring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Mediterranean bull-leaper thrall",
+  "archetypeFamily": "airhead",
+  "twist": "Sunny and easily pleased, this Mediterranean bull-leaper waves at the crowd and forgets who is winning.",
+  "personality": "sunny, dreamy, trusting, playful",
+  "expression": "wide happy smile, eyes bright and a little dreamy",
+  "face": "a Mediterranean face, light olive skin, a straight nose running smoothly down from the brow, wide-set sea-blue eyes, soft full brows, dimpled cheeks, a generous mouth, honey-gold long spiral ringlets held back behind a chalk-white headband",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, springy strong legs, light olive skin on the bare belly and forearms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "a chest band under an open cropped jacket with low-slung trousers",
+  "clothes": "a cropped faded-saffron wool jacket with elbow sleeves and chalk-white braided edges, worn open over a snug chalk-white chest band, bare midriff, full-length washed-blue trousers slung low on the hips and buttoned down both outer sides with chalk-white buttons, a few undone at the calf, scuffed soft hide ankle boots",
+  "palette": [
+   [
+    "faded saffron",
+    "#d6a549"
+   ],
+   [
+    "washed sea blue",
+    "#5f8bab"
+   ],
+   [
+    "chalk white",
+    "#dcd6c8"
+   ]
+  ],
+  "kit": "bare hands and quick feet for springing kicks and tumbling throws, nothing carried",
+  "variant": "acrobatic kicks and throws",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A bull-leaper at seaside palace festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin twisted cord sits loosely round her neck, with no chain and no iron.",
+  "jobPiece": "bare hands, nothing carried",
+  "keepsake": "",
+  "work": "Gladiator: vaults over charging opponents and tumbles them gently into the sand"
  }
 ]

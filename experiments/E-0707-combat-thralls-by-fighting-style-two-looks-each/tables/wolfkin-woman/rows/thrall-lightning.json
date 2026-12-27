@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Wolfkin mountain-courier thrall",
+  "archetypeFamily": "genki",
+  "twist": "A quick, chattering wolfkin courier who bounds out of bed and cheers up tired fighters.",
+  "personality": "energetic, talkative, cheerful, brave",
+  "expression": "a wide, open-mouthed smile with sparkling eyes",
+  "face": "a bright, heart-shaped adult face with dark brown skin, sculpted cheekbones, a broad short nose, full lips and one small fang; large electric-blue eyes under quick arched brows; short, springy black curls with golden tips; black wolf ears",
+  "body": "slender",
+  "bodyText": "lean and long-legged with a narrow waist, light runner's muscle and firm calves, smooth dark brown skin, a black wolf tail with a golden tip",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "courier's fitted jacket and leggings",
+  "clothes": "a faded courier-red wool jacket buttoned tight from hip to short stand collar, with sun-yellow piping along the seams and cuffs, darned elbows and one odd wooden button, over close-fitting dove-grey leggings scuffed at the knees, a narrow yellow cloth belt and worn, flat-soled red ankle boots",
+  "palette": [
+   [
+    "faded courier red",
+    "#c4483a"
+   ],
+   [
+    "sun yellow",
+    "#e8c04a"
+   ],
+   [
+    "dove grey",
+    "#b3b0aa"
+   ]
+  ],
+  "kit": "two slim, arm-long javelins made of crackling blue-white lightning",
+  "variant": "lightning magic, javelins",
+  "disposition": "Cheerful survivor",
+  "before": "A mountain courier who outran summer storms",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of lightning javelins",
+  "keepsake": "a plain, blank brass courier's badge",
+  "work": "Mage: throws small lightning bolts into copper jars until every jar is charged"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Wolfkin wool-comber thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy, placid wolfkin wool comber who smiles at every order and sparks at the slightest touch.",
+  "personality": "dreamy, placid, obedient, sweet",
+  "expression": "a soft, faraway smile with half-lidded eyes",
+  "face": "a calm, oval adult face with peachy fair skin, high soft cheekbones, a small straight nose and full lips; dreamy, heavy-lidded soft amber eyes; very fluffy pale pink hair falling to the shoulders like a light cloud; pale pink wolf ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth peachy fair skin, soft forearms, a cloud-soft pale pink wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick, shapeless smock of undyed fleece-white wool hanging loose to the knee, with a plain round neck, very wide faded-pink sleeves ending at the forearm, two deep front pockets, a matted hem and one darned elbow, worn with baggy fleece-white wool stockings and flat amber-brown felt shoes",
+  "palette": [
+   [
+    "fleece white",
+    "#e9e2d3"
+   ],
+   [
+    "faded pink",
+    "#d9a0a6"
+   ],
+   [
+    "amber",
+    "#c98a35"
+   ]
+  ],
+  "kit": "a wide, long-toothed comb of polished amber, small golden static sparks jumping between its teeth",
+  "variant": "static magic, amber comb",
+  "disposition": "Brainwashed",
+  "before": "A wool comber from a hillside mill",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single strand of undyed wool cord is tied round her right wrist.",
+  "jobPiece": "a sparking amber comb",
+  "keepsake": "",
+  "work": "Mage: charges storm crystals by combing static sparks into them with her amber comb"
+ }
+]
