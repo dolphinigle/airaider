@@ -222,7 +222,7 @@ The table is what the brief names; the pictures lean on it freely.
 4. The concepts (tiers 1 to 4), then the picture table, then a read across for lookalikes.
 5. Pictures one at a time: four very different rooms, then a building through its tiers (the Tavern and the Torture Chamber first, tried at all six; every other building at tiers 1 to 4 only, pt 2444), then the facade details.
 6. The rest in bulk; the units' `work` rewritten to match (pt 1847).
-7. The locations by [tables.md](tables.md): a few concepts for every enemy, all 360, then one whole location as a pilot, then the bulk (E-0676).
+7. The locations by [tables.md](tables.md): a few concepts for every enemy, all 360, then one whole location as a pilot, then the bulk (E-0676). **Done and accepted 2026-12-27 (point 3064).** A place hard to recognise is worded from where the squad stands: flat ground near, the pit, the trench wall or the broken-off street right behind it, more of the same far away (the Abyss's "Floating street" is the example).
 
 ## The upgrades
 
