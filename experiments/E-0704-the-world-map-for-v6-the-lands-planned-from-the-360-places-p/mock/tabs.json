@@ -1,15 +1,69 @@
 [
  {
-  "id": "map-sprite-2",
-  "name": "Whole map, new",
-  "img": "raw/pics/map-sprite-5.png",
-  "say": "The whole map in the sprite style, with real mountain ranges: 14 great cities and 51 of the 223 landmarks. The rest come in each kingdom's own picture."
+  "id": "all",
+  "name": "All nine joined",
+  "img": "raw/pics/joined.png",
+  "say": "The nine paintings put together along the kingdoms' borders by code, a rough join. Press a kingdom's tab to see its own picture."
+ },
+ {
+  "id": "tribes",
+  "name": "Wolfkin Tribes",
+  "img": "raw/pics/tribes-2.png",
+  "say": "All 23 landmarks and the great cities. The ground at the edges belongs to the neighbours and is cut away when the pieces are joined."
+ },
+ {
+  "id": "jarldom",
+  "name": "Northern Jarldom",
+  "img": "raw/pics/jarldom-2.png",
+  "say": "All 18 landmarks and the great cities. The ground at the edges belongs to the neighbours and is cut away when the pieces are joined."
  },
  {
   "id": "woods",
   "name": "Elven Woods",
   "img": "raw/pics/woods-4.png",
-  "say": "The Elven Woods, painted again from the new whole map: all 24 landmarks and the tree city. The ground at the edges belongs to the neighbours."
+  "say": "All 24 landmarks and the great cities. The ground at the edges belongs to the neighbours and is cut away when the pieces are joined."
+ },
+ {
+  "id": "kingdom",
+  "name": "Western Kingdom",
+  "img": "raw/pics/kingdom-4.png",
+  "say": "All 31 landmarks and the great cities. The ground at the edges belongs to the neighbours and is cut away when the pieces are joined."
+ },
+ {
+  "id": "throne",
+  "name": "Dragon Throne",
+  "img": "raw/pics/throne-2.png",
+  "say": "All 30 landmarks and the great cities. The ground at the edges belongs to the neighbours and is cut away when the pieces are joined."
+ },
+ {
+  "id": "empire",
+  "name": "Eastern Empire",
+  "img": "raw/pics/empire-2.png",
+  "say": "All 33 landmarks and the great cities. The ground at the edges belongs to the neighbours and is cut away when the pieces are joined."
+ },
+ {
+  "id": "horde",
+  "name": "Orc Horde",
+  "img": "raw/pics/horde-2.png",
+  "say": "All 18 landmarks and the great cities. The ground at the edges belongs to the neighbours and is cut away when the pieces are joined."
+ },
+ {
+  "id": "isles",
+  "name": "Southern Isles",
+  "img": "raw/pics/isles-2.png",
+  "say": "All 22 landmarks and the great cities. The ground at the edges belongs to the neighbours and is cut away when the pieces are joined."
+ },
+ {
+  "id": "bazaar",
+  "name": "Catfolk Bazaar",
+  "img": "raw/pics/bazaar-3.png",
+  "say": "All 24 landmarks and the great cities. The ground at the edges belongs to the neighbours and is cut away when the pieces are joined."
+ },
+ {
+  "id": "guide",
+  "name": "Whole map, the guide",
+  "img": "raw/pics/map-sprite-5.png",
+  "say": "The small painting of the whole world that the nine kingdoms were painted from."
  },
  {
   "id": "map-3",
