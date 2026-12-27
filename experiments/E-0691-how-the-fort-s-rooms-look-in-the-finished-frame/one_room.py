@@ -35,7 +35,7 @@ The focal point: {r.get('focal') or say} The eye goes to it first: its colors ar
 
 {r.get('second', '')}{full} {'' if r['walls'] == 'none' else f'The walls: {r["walls"]}. '}The mood: {r['mood']}.
 
-{' '.join(x for x in (behind(r), doors(r), SIDES if r.get('open') not in ('gate', 'sea') and not str(r.get('fk', '')).startswith('bars') else '') if x)} One storey, clearly lit{'' if o_wall(r) and not r.get('below') else ', no ceiling, roof or beams in view'}.
+{' '.join(x for x in (behind(r), doors(r), SIDES if r.get('open') not in ('gate', 'sea') and not str(r.get('fk', '')).startswith('bars') else '') if x)} One storey, no stairs, clearly lit{'' if o_wall(r) and not r.get('below') else ', no ceiling, roof or beams in view'}.
 
 The attached picture is only a measure. Its pale figures show how big people are: a table reaches their hip. {floor(r).strip()} Leave out the figures and the pale bust.
 

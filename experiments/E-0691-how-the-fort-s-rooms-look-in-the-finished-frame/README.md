@@ -258,3 +258,9 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **All eight Farm and Pasture rows:** a room in front, its own field, orchard or meadow behind. `behind()` says which part is outdoors; the picture fed shows the ground behind up to 46% instead of 66% (`backdrop()`), without a road.
 - **Guard Post 3 below:** the battlement at the back edge; `deep` and `rail` say "behind the figures".
 - **Seven drawings:** Inn 3, Inn 4, Farm 1, Pasture 2, Guard Post 3; Inn 4 again (its desk had brought some 40 little keys) and the Guard Post again (a ceiling beam). Haiku: no keys, beams or front walls left. **Waiting for the designer.**
+
+### Round 24: no stairs, and rooms that fit what the building makes (point 3008)
+
+- **No stairs:** out of every row above and below ground, and "no stairs" in every prompt.
+- **`made.txt`:** the goods of the 16 production buildings by tier (v5 `balance.json`, tiers from balance.md). 52 production rows written again; the worst had been the Hunter's Lodge roasting meat, the Work Yard cutting stone and the Alchemy Lab 1 without its oil. `sense.py` (Haiku) reads all 112 rows against the list. The page shows each tier's new goods.
+- **Three rooms drawn again:** Farm 1 (many crops), Pasture 2 (cows, sheep, goat, geese, hens), Hostel 3 (guests' luggage; a first try with cloaks and a red bench read as a throne room). Tiny, the Hostel reads as a storeroom, full size as an inn's entrance. **Waiting for the designer.**

@@ -14,7 +14,7 @@
 | Done | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin | `screens/start-1-story.jpg` and 7 more | Accepted (pt 2954, E-0694); from scratch: the clickable mock decides | shell.tsx:579 |
 | **To do** | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers |  | Serves save, load, settings and all small questions (pt 2567) | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
 | Needs none | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty |  | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
-| **To do** | Goals at the top right | The goal now, what it asks, ticked when done; the next one |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip. KEY (pt 2879) | common.tsx:70 |
+| **To do** | Goals at the top right | Up to five active goals with their steps, ticked when done; a card the game brings up when it is needed (pt 3014) |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip. KEY (pt 2879) | common.tsx:70 |
 | **To do** | The goals' page | Every path, how far each is, the points it gives for character creation |  | pt 2566; the name is open. KEY (pt 2879) |  |
 
 ## The frame round every screen

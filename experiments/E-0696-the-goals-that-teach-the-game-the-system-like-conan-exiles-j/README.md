@@ -60,12 +60,22 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Side quests are three paths, and every family has a trigger (points 3006, 3007).** The first contract (two steps, the designer's), More contracts, Every kind of client; "two in one week" cut. `TRIG` in `paths.py`: the designer's are Quests from the start and Side quests after the first quest; the others are *Claude's*. 44 paths, 172 points.
 
+**Prestige redone: every step must TEACH (point 3010, the designer).** Opening the Bestiary taught nothing, nor did "keep a worker in building X" ten times. Now four paths: how to get Prestige, how to get more from one building (skill, tier, own bonus), room for upgrades (second building, Gate, an upgrade that uses it), and "A name for yourself", rungs 5, 10, 15 and 20 (the designer). "A great name" is out ("similarly not teaching"); later it is rungs 21 to 25. A rung here is a named Prestige tier (*Claude's* reading, since 21 to 25 are future work): 2 "Obscure", 5 "Familiar", 10 "Popular", 15 "Celebrated", 20 "Legendary". Beating raiders has no step now. 42 paths, 166 points. The numbers "level 5" and "+5%" are *Claude's*.
+
+**Round 9: rewritten as a tutorial (points 3011, 3013).** The designer: the paths that named the ten Prestige buildings were "terrible because they name the buildings", forcing an order; the goals are "a "tutorial" first and "achievement second", it cant be tedious". The same mistake ran through Farmland, Industry, Morale and the hard paths, because rounds 4 to 8 started from "every feature and building has a place". Now 34 paths, 107 steps: "any Prestige building", "any good of tier II"; nothing repeated or counted. New family **Efficiency** (toggles, the designer's); Farmland and Industry became one, **Production** (*Claude's*). Quests stays as accepted. `paths.py` now holds everything (families, triggers, order, explanations); `old-single-steps.py` is the dropped list, nothing reads it. 3 points a path: 20 paths reach 100, all 34 reach 142; the rest to 160 is open.
+
+**Each path has its moment; up to five active goals (point 3014, the designer).** The game brings a path's card up the first time the player needs it (`MOMENT` in `paths.py`), never if it is completed; "The first quest" is active when a game starts; up to five goals stand on screen. The designer's moments: the first quest, Morale lacking for a level (and Side quests after the first quest, 3007); the other 31 are *Claude's*, like one card a week. A family appears with its first path's moment, so there is one system, not two.
+
+**"A great name" is on the page after "A name for yourself": rungs 21 to 25 (point 3015, the designer).** 35 paths, 112 steps, 145 points. Those rungs come with the late game (FT-104).
+
+**"Better goods" is tier II, III and IV; "End a week with no good running short" is out (point 3016, the designer).**
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).
 
-**Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.
+**Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result. **And coverage was the wrong aim: a tutorial starts from what a player must understand, never from the list of everything in the game.**
 
 ## Next
 
-The designer's word on the families, the trees and the name; then each path's goals and each family's text; then the concept art.
+The designer's word on the rewritten paths, family by family, and the menu's name; then the concept art.
