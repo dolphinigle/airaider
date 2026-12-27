@@ -52,47 +52,47 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-2",
-  "name": "Mediterranean harbour thief thrall",
+  "name": "Mediterranean tonic seller thrall",
   "archetypeFamily": "sly rogue",
-  "twist": "A charming Mediterranean harbour thief who befriends the guards while learning where they keep the keys.",
-  "personality": "charming, watchful, patient, light-fingered",
-  "expression": "a warm half-smile with sly, sidelong eyes",
-  "face": "a Mediterranean face, smooth olive skin, tousled red-brown hair falling to the chin, sly green eyes with dark lashes, one slim arched brow set higher than the other, a long narrow nose, a pointed clean-shaven chin, a small brass ring in one ear",
+  "twist": "A quick-tongued Mediterranean tonic seller who strikes bargains with everyone and always comes out ahead.",
+  "personality": "quick-tongued, charming, calculating, unruffled",
+  "expression": "a knowing half-smile, one brow raised",
+  "face": "a Mediterranean face, olive skin, sleek black hair combed straight back from a high forehead, amused grey eyes under slanting dark brows, a long high-bridged nose, lean cheeks, a thin black moustache and a small pointed beard",
   "body": "lean",
-  "bodyText": "a long, lean olive body with wiry arms, a flat firm stomach, a narrow waist and light, springy climber's legs",
+  "bodyText": "a lean olive body with wiry forearms, a flat hard stomach, a trim waist, narrow hips and long, lightly muscled legs",
   "mark": "",
   "heightCm": 175,
   "bulge": "none",
   "clothingFamily": "skintight",
-  "clothingSubtype": "close ribbed knit top with fitted breeches, southern dress",
-  "clothes": "a skin-tight burnt-orange ribbed wool top with a high rolled neck, its long sleeves darned at both elbows in rope-tan yarn, tight dark navy breeches worn pale at the knees and laced below them, a flat rope-tan cord belt, bare calves, thin rope-soled shoes",
+  "clothingSubtype": "high-waisted laced striped hose with a clinging knit shirt, western dress",
+  "clothes": "faded bottle-green and old-cream vertically striped hose, skintight from the ankles to a high waist laced with copper-brown cord up to the ribs, one knee neatly darned, over a clinging short-sleeved old-cream knit shirt with a round neck, stretched thin across the chest, forearms bare, scuffed low copper-brown hide shoes",
   "palette": [
    [
-    "burnt orange",
-    "#b5622f"
+    "bottle green",
+    "#3f6b4f"
    ],
    [
-    "dark navy",
-    "#28324a"
+    "old cream",
+    "#e2d6b8"
    ],
    [
-    "rope tan",
-    "#b89c72"
+    "copper",
+    "#a8683c"
    ]
   ],
-  "kit": "a matched pair of short sailmaker's knives with hooked steel blades and cord-wrapped wooden handles",
-  "variant": "hooked sailmaker's knives",
+  "kit": "a matched pair of long straight surgeon's knives with saw-toothed backs and copper-riveted wooden grips",
+  "variant": "paired surgeon's knives",
+  "work": "Gladiator: tricks rivals into lunging, then slips behind them with both knives",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "southern",
+  "dress": "western",
   "disposition": "Schemer",
-  "before": "A harbour thief who robbed rich merchants",
+  "before": "A travelling seller of false miracle tonics",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A rough dark iron band closes round each ankle, the two irons separate, with no chain on either.",
-  "jobPiece": "paired hooked knives",
-  "keepsake": "",
-  "work": "Gladiator: cuts his opponents' belts and shield straps, then bows to the crowd"
+  "restraint": "A rough dark iron cuff closes round each bare wrist, the two cuffs separate, with no chain between them.",
+  "jobPiece": "paired saw-backed knives",
+  "keepsake": "a small empty blue glass bottle on a cord round his neck"
  }
 ]

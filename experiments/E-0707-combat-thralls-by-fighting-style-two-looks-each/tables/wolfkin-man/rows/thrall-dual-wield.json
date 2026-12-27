@@ -4,46 +4,46 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-1",
-  "name": "Wolfkin tannery street-fighter thrall",
+  "name": "Wolfkin deer-poacher thrall",
   "archetypeFamily": "bad boy",
-  "twist": "A cocky wolfkin street fighter who swings two iron batons and refuses to kneel to anyone.",
-  "personality": "cocky, rebellious, fearless, hot-tempered",
-  "expression": "mocking sneer that bares his gold fang, hard glare",
-  "face": "a rugged, roguish adult wolf's face with black fur and a smoke-grey muzzle, bright orange eyes, one gold upper fang; a tall cobalt-blue mohawk growing out of his crown fur, standing up between the ears",
+  "twist": "A surly wolfkin poacher who fights with two broad hunting knives and answers to no lord.",
+  "personality": "surly, stubborn, fearless, independent",
+  "expression": "hard sidelong glare, lip curled over a broken fang",
+  "face": "a rugged, handsome adult wolf face with rust-brown fur, darker brown ears and a sand muzzle, narrow bright hazel-gold eyes under low dark brows, one upper fang broken short; thick dark-teal hair growing out of his crown fur, swept to one side",
   "body": "bara",
-  "bodyText": "bara furry build, thick neck and huge shoulders, black fur, a smoke-grey furry chest, sculpted abs, powerful thighs, a thick black tail",
+  "bodyText": "bara furry build, massive shoulders and thick arms, rust-brown fur with a dark brown back, a sand-coloured furry chest, sculpted abs, heavy thighs, a bushy dark-tipped tail",
   "heightCm": 191,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "draped knee-length faded-brick wrap trousers made from one long ragged cloth, wound close round his hips, drawn between the legs and tucked flat behind, smooth and snug across the front with nothing hanging from it, a broad soot-black border along the torn hems, an ash-grey wrap round his left calf, chest and paws bare",
+  "clothes": "snug short trousers pieced together from leaf-green and bark-brown cloth diamonds with coarse faded-ochre stitching, close across the hips and front, the legs torn off ragged high on the thigh and one diamond missing at the outer hip, a flat bark-brown cloth waistband with nothing hanging from it; his chest, abs, back, arms and legs bare, bare paws",
   "palette": [
    [
-    "faded brick",
-    "#9a4a3a"
+    "leaf green",
+    "#6B7A48"
    ],
    [
-    "ash grey",
-    "#8c8883"
+    "bark brown",
+    "#5C4634"
    ],
    [
-    "soot black",
-    "#2e2b2b"
+    "faded ochre",
+    "#B58A45"
    ]
   ],
-  "kit": "a matched pair of short, heavy iron batons with ash-grey cloth-wrapped grips",
-  "variant": "paired iron batons",
+  "kit": "a matched pair of broad single-edged hunting knives with plain antler grips and scratched steel blades",
+  "variant": "paired hunting knives",
   "disposition": "Defiant",
-  "before": "A street fighter from the tannery quarter",
+  "before": "A poacher who hunted deer in the king's forest",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "A dark iron chain loops round each shoulder and through each armpit, taut across his chest, to a ring between his shoulder blades, an iron manacle on each wrist, a riveted iron collar with a smooth, plain front.",
-  "jobPiece": "paired iron batons",
+  "restraint": "Thick hemp rope is wound tight round his bare chest, the muscle swelling between the coils, with a rough dark iron manacle on each wrist, no chain between them, and a hinged iron collar round his neck, its front smooth and plain.",
+  "jobPiece": "paired broad hunting knives",
   "keepsake": "",
-  "lowerGarment": "draped knee-length faded-brick wrap trousers",
-  "work": "Gladiator: beats down bigger opponents with fast batons and taunts the guards",
-  "mark": "fang or ear: one gold upper fang"
+  "work": "Gladiator: stalks armoured rivals round the sand and strikes from their blind side",
+  "lowerGarment": "snug short trousers pieced together from leaf-green and bark-brown cloth diamonds",
+  "mark": "fang or ear: one upper fang broken short"
  },
  {
   "kind": "thrall",

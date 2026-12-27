@@ -52,47 +52,47 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-2",
-  "name": "Mediterranean curse-lifter thrall",
+  "name": "Mediterranean squid-fisherman thrall",
   "archetypeFamily": "bishop cynic",
-  "twist": "Sharp-tongued and gloomy, a Mediterranean curse-lifter mocks the whole arena yet still wards his cellmates.",
-  "personality": "sarcastic, gloomy, weary, secretly caring",
-  "expression": "a tired, sardonic half-frown",
-  "face": "a Mediterranean face, olive skin, bushy grey-black curls, an untidy short grey-black beard, heavy-lidded dark eyes with tired shadows beneath, thick slanted brows, a long nose with a rounded tip, full cheeks, a wide wry mouth",
+  "twist": "A grumbling Mediterranean squid fisherman who scoffs at glory and pulls long tentacles of darkness from the sand.",
+  "personality": "grumbling, cynical, dry, weary, steady",
+  "expression": "a weary, unimpressed half-lidded look, one corner of the mouth turned down",
+  "face": "a Mediterranean face, weathered olive skin, receding dark brown hair swept back from a high forehead, a short grizzled beard on a wide strong jaw, a straight Roman nose, thick brows, half-lidded sea-grey eyes with deep creases at the corners",
   "body": "musclegut",
-  "bodyText": "thick muscular forearms and a broad heavy chest over a big round belly, olive skin, strong wide shoulders",
+  "bodyText": "thick heavy shoulders, big muscular arms and chest over a big round belly, weathered olive skin, strong rope-hardened forearms",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a dull-cobalt sackcloth cape ending at the waist, sewn shut down the front with thick chalk-white stitches, its deep pointed hood lying back on his shoulders, bare forearms coming out through side slits, over a long patch-brown sackcloth skirt wrapped round the belly and hanging in heavy folds to the ankles, bare feet",
+  "clothes": "baggy one-piece fisherman's suit of washed-violet sailcloth, tied shut from neck to waist with squid-ink black cords, roomy over his round belly, sail-grey patches on one shoulder and both knees, frayed sleeves and trouser legs rolled to bare his thick forearms and shins, bare feet",
   "palette": [
    [
-    "dull cobalt",
-    "#3f5688"
+    "washed violet",
+    "#6f6488"
    ],
    [
-    "patch brown",
-    "#6f5541"
+    "squid-ink black",
+    "#24232d"
    ],
    [
-    "chalk white",
-    "#d8d4c8"
+    "sail grey",
+    "#b9b5aa"
    ]
   ],
-  "kit": "a palm-sized black glass evil-eye charm on a cord, dark shadowy curses curling out of it",
-  "variant": "evil-eye charm",
+  "kit": "giant squid tentacles made of black shadow, long and thick, with rows of round suckers",
+  "variant": "shadow squid tentacles",
+  "work": "Mage: hauls heavy crates up the tower stairs with his shadow tentacles",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern",
   "disposition": "Resigned",
-  "before": "A village curse-lifter whom nobody ever thanked",
+  "before": "A squid fisherman who worked the darkest nights",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "middle",
-  "restraint": "A rough dark iron manacle on his left wrist and another on his right wrist are joined by a short heavy chain.",
-  "jobPiece": "black glass evil-eye charm",
-  "keepsake": "",
-  "work": "Mage: draws old curses out of enchanted goods into his black glass charm"
+  "restraint": "Rough hemp rope binds his left wrist and his right wrist together in front of him, wound several times round each thick forearm, and a plain rawhide cord collar sits close round his neck.",
+  "jobPiece": "giant shadow squid tentacles",
+  "keepsake": ""
  }
 ]

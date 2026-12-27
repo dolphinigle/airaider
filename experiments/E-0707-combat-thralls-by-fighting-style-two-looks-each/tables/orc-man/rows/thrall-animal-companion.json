@@ -50,45 +50,45 @@
   "group": "thrall-animal-companion",
   "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-animal-companion-2",
-  "name": "Orc menagerie-hand thrall",
+  "name": "Orc charcoal-burner thrall",
   "archetypeFamily": "earnest rookie",
-  "twist": "An eager orc menagerie hand who trains hard each morning to make his master proud.",
-  "personality": "eager, hard-working, devoted, honest",
-  "expression": "wide, bright eyes and a hopeful, open grin",
-  "face": "a fresh, handsome young adult orc face with olive-green skin, darker green freckles across the cheeks, a firm square jaw, a slightly upturned broad nose and short, sharp white tusks; short, thick black curls; straight dark brows over wide, eager honey-coloured eyes",
+  "twist": "An eager orc charcoal burner who trains at dawn with his grey wolf to make his master proud.",
+  "personality": "eager, devoted, honest, hard-working",
+  "expression": "a bright, hopeful look with an open smile",
+  "face": "a fresh, handsome young adult orc face with olive-green skin, darker green freckles over the cheeks and a straight, slightly upturned nose; neat ivory tusks; short sandy-brown hair standing up at the front; a clean-shaven firm jaw; wide bright-blue eyes",
   "body": "hunk",
-  "bodyText": "compact athletic build, firm round chest, flat hard stomach, strong arms and thighs, fresh olive-green skin with darker freckles on the shoulders",
+  "bodyText": "an athletic hunk build, firm full chest, flat hard stomach, strong bare arms and thighs, fresh olive-green skin with darker freckles on the shoulders",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 182,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a close dull-khaki sackcloth pullover with short sleeves and a round neck, stretched over the chest and tucked in tight, one washed-rust patch on the shoulder, snug dark-umber wool breeches to mid-calf, frayed at the hems, thick washed-rust cloth wraps round both forearms, bare feet",
-  "lowerGarment": "snug dark-umber wool breeches to mid-calf",
+  "clothes": "a high-necked sleeveless top stitched from charcoal-grey sacks with thick ash-white seams, close over the chest and ending at the waist, a small tear at the ribs, snug dull-copper wool breeches darned at both knees, a plain cord belt with nothing hanging from it, bare arms, bare calves and bare feet",
+  "lowerGarment": "snug dull-copper wool breeches darned at both knees",
   "palette": [
    [
-    "dull khaki",
-    "#A3966B"
+    "charcoal",
+    "#4a4745"
    ],
    [
-    "dark umber",
-    "#54402F"
+    "dull copper",
+    "#a0623d"
    ],
    [
-    "washed rust",
-    "#A4593C"
+    "ash white",
+    "#d3cec4"
    ]
   ],
-  "kit": "a strong, grown spotted hyena with a dark muzzle, wearing a broad hide collar",
-  "variant": "spotted hyena",
+  "kit": "a grown grey wolf with a pale chest and amber eyes, in a broad plain hide collar",
+  "variant": "grey wolf",
   "disposition": "Devoted",
-  "before": "A stable hand who fed beasts in a menagerie",
+  "before": "A charcoal burner from a deep pine forest",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "A plain rope belt circles his waist, with a small blank wooden tag tied flat at the left hip and nothing hanging in front.",
-  "jobPiece": "a grown spotted hyena in a hide collar",
+  "restraint": "A thin cord collar sits loosely round his neck, with nothing hanging from it.",
+  "jobPiece": "grown grey wolf in a hide collar",
   "keepsake": "",
-  "work": "Priest: carries fresh offerings to the altar, his hyena pulling a small loaded cart"
+  "work": "Priest: lights the incense coals each morning with his wolf beside him"
  }
 ]

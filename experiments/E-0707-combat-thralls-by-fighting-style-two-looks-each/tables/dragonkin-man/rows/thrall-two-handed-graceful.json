@@ -4,89 +4,89 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-1",
-  "name": "Dragonkin border-knight thrall",
+  "name": "Dragonkin court-champion thrall",
   "archetypeFamily": "haunted veteran",
-  "twist": "Grave and steady, a dragonkin border knight still keeps watch over his fellow captives at night.",
-  "personality": "grave, steady, watchful, protective",
-  "expression": "a tired, level stare with a firmly closed mouth",
-  "face": "a stern, handsome adult dragon face with matt black scales and a steel-grey jaw and throat, a long, lean, straight snout, one pale amber eye, the left scarred shut by one deep cut; long straight horns raked back; smooth sides, no ears; no head hair",
+  "twist": "A soft-spoken dragonkin court champion who won many trials by combat and still regrets every victory.",
+  "personality": "quiet, courteous, remorseful, steadfast",
+  "expression": "a tired, steady gaze with a faint, sad frown",
+  "face": "a handsome, careworn adult dragon face with glossy black scales edged in copper, a cream throat, a long, straight, narrow snout, two crossed pale sword cuts on the left cheek, tired deep-amber eyes; long slim horns raked back; smooth sides, no ears, no head hair",
   "body": "hunk",
-  "bodyText": "a tall, hard hunk build, broad shoulders, a scaled chest and firm abs in steel grey, matt black back and limbs, a long black blade-tipped tail",
-  "mark": "eye: left eye scarred shut by one deep cut",
-  "heightCm": 191,
+  "bodyText": "a tall, trained hunk build, square shoulders, firm chest and abs in cream, glossy black copper-edged scales, a black tail ending in a slim copper blade",
+  "mark": "face scar: two crossed pale sword cuts on the left cheek",
+  "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "battered blackened half-plate",
-  "clothes": "a battered half-plate of soot-black steel, its closed breastplate covering chest and belly, one rounded shoulder plate deeply dented, over a padded arming jacket with frayed faded pine-green sleeves, close dark grey wool trousers, dented dull-steel greaves and scuffed black hide boots",
+  "clothingSubtype": "half-plate, enamelled court armour",
+  "clothes": "a closed steel breastplate and shoulder plates enamelled in dusky teal and cream quarters, the enamel chipped to bare steel along the edges, close mail sleeves with a few broken rings, plated thigh guards, fitted cream hose darned at one knee, scuffed steel-capped teal boots",
   "palette": [
    [
-    "soot black",
-    "#2e2d2f"
+    "dusky teal",
+    "#3f6a70"
    ],
    [
-    "faded pine green",
-    "#4d6353"
+    "chipped cream",
+    "#d8ccb0"
    ],
    [
-    "dull steel",
-    "#8b9094"
+    "worn steel",
+    "#8a8f94"
    ]
   ],
-  "kit": "a long two-handed war knife with a gently curved single-edged blade and a green cord-wrapped grip",
-  "variant": "two-handed war knife",
+  "kit": "a long two-handed estoc with a needle-straight, stiff blade, a plain cross guard and a teal-corded grip",
+  "variant": "two-handed estoc",
   "disposition": "Enduring",
-  "before": "A border knight whose fort fell in winter",
+  "before": "A court champion who fought other people's trials by combat",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
   "restraint": "A dark iron manacle is locked on each wrist with a forearm's length of chain joining the two, and a flat riveted iron collar is closed round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "long curved two-handed war knife",
+  "jobPiece": "two-handed estoc",
   "keepsake": "",
-  "work": "Gladiator: outlasts younger challengers with patient parries and one clean final cut"
+  "work": "Gladiator: turns aside a rival's blade and salutes him after the bout"
  },
  {
   "kind": "thrall",
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Dragonkin blade-dancer thrall",
+  "name": "Dragonkin tomb-guard thrall",
   "archetypeFamily": "brainwashed",
-  "twist": "Raised in a moon temple, this calm dragonkin blade dancer obeys each order with the same gentle smile.",
-  "personality": "calm, obedient, graceful, gentle",
-  "expression": "a soft, unchanging smile with still, distant eyes",
-  "face": "a beautiful, fine-boned adult dragon face with satin white scales and a pearl-grey jaw and throat, a slim, narrow, softly tapered snout, smooth brows, still lilac eyes; slim pale horns swept close to the skull; smooth sides, no ears; no head hair",
+  "twist": "Years of drill left this tranquil dragonkin tomb guard perfectly still until his master gives the word.",
+  "personality": "tranquil, obedient, silent, precise",
+  "expression": "a calm, distant look with a closed, even mouth",
+  "face": "a beautiful, fine-boned adult dragon face with smooth pearl-white scales, a pale gold throat, a slim, softly tapering snout, high cheek ridges, calm, distant jade-green eyes; slender straight horns angled back; smooth sides to his head, no ears, no head hair: sleek bare crown",
   "body": "lean",
-  "bodyText": "a lean dancer's build, long limbs, a narrow waist and light, clean muscle, satin white scales with a pearl-grey belly, folded white wings, a long slim white tail with a silky pale-grey tuft",
+  "bodyText": "a long-limbed, lean build, narrow waist, clearly cut bare abs in pale gold, pearl-white scales, a slim white tail with a low pale-gold crest along the top",
   "mark": "",
   "heightCm": 182,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a narrow ankle-length halter gown of thin bone-white linen, gathered at the neck by a dull-plum cloth band, close over chest and waist, its back cut low for his wings, both sides slit to mid-thigh over close ash-grey trousers, the hem frayed and mended in grey thread, bare clawed feet",
+  "clothes": "a close chalk-white linen top with long tight sleeves and a high round neck, cropped to a frayed edge above his bare abs, narrow faded-jade trousers rising to the waist and tied with a flat old-gold cloth band, thin at the knees, bare clawed feet",
   "palette": [
    [
-    "bone white",
-    "#ddd6c6"
+    "chalk",
+    "#ddd8ca"
    ],
    [
-    "dull plum",
-    "#6f5068"
+    "faded jade",
+    "#7f9f8c"
    ],
    [
-    "ash grey",
-    "#9a9794"
+    "old gold",
+    "#b3924f"
    ]
   ],
-  "kit": "a long, slender glaive with a pale steel blade shaped like a feather and a plum-wrapped shaft",
-  "variant": "feather-bladed glaive",
+  "kit": "a slender two-handed sword-staff, its long straight double-edged blade set on an equally long jade-lacquered shaft",
+  "variant": "two-handed sword-staff",
   "disposition": "Perfectly trained",
-  "before": "A ceremonial blade dancer raised in a moon temple",
+  "before": "A tomb guard who kept watch over buried emperors",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "A soft pale cord is tied in a small flat knot round his left wrist.",
-  "jobPiece": "feather-bladed long glaive",
+  "restraint": "A soft pale cord is tied neatly round his left wrist.",
+  "jobPiece": "slender sword-staff",
   "keepsake": "",
-  "work": "Gladiator: performs flowing glaive duels exactly as his master orders them"
+  "work": "Gladiator: sweeps his blade in slow, perfect circles until every rival steps back"
  }
 ]

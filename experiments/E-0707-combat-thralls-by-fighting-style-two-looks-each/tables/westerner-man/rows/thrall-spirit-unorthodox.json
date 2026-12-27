@@ -4,48 +4,48 @@
   "group": "thrall-spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style of a combat thrall: a gladiator)",
   "id": "thrall-spirit-unorthodox-1",
-  "name": "European ghost-bugle sergeant thrall",
+  "name": "European siege-tunneller thrall",
   "archetypeFamily": "haunted veteran",
-  "twist": "Quiet nights are hardest for this grave European sergeant, whose fallen soldiers still answer his call.",
-  "personality": "grave, enduring, dutiful, quiet",
-  "expression": "a tired, distant look with a firmly set mouth",
-  "face": "a European face, a handsome, careworn grown man; fair, tired skin with shadows under the eyes; cropped brown hair with early grey and a short grizzled beard; distant slate-blue eyes, heavy straight brows, a broad straight nose and a square jaw",
+  "twist": "A grave European siege tunneller who still dreads the dark and quietly comforts others who fear it.",
+  "personality": "grave, enduring, watchful, quietly kind",
+  "expression": "a distant, tired gaze with a closed, gentle mouth",
+  "face": "a European face, a ruggedly handsome grown man; fair, tired skin with faint shadows under the eyes; shaggy black hair to the shoulders with grey streaks; heavy black stubble, distant pale-grey eyes, thick low brows, a strong straight nose and lean cheeks",
   "body": "bara",
-  "bodyText": "massive soldier's build, very broad shoulders, a deep hard chest, flat strong abs and thick forearms, fair skin",
+  "bodyText": "massive sculpted muscle, very broad shoulders, a deep heavy chest, hard abs, thick digger's forearms and strong thighs, fair skin",
   "mark": "",
-  "heightCm": 184,
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a boxy hip-length jacket of army-dun blanket, thickly quilted in broad upright rows with faded brick-red thread, a high padded neck, straight wide sleeves, a slanting front tied shut with three cloth knots, one ghost-blue shoulder patch, very wide dun sackcloth trousers gathered at the ankles, cracked old boots",
+  "clothes": "a loose clay-brown sackcloth long shirt to mid-thigh with a plain round neck, filled out by his broad chest and shoulders, full clay-brown trousers, both bound close at the wrists, knees and ankles with frayed dust-blue cloth strips, one large old-bone linen patch on the left shoulder, bare feet",
   "palette": [
    [
-    "army dun",
-    "#8d7f63"
+    "clay brown",
+    "#8b6a50"
    ],
    [
-    "faded brick thread",
-    "#a65343"
+    "dust blue",
+    "#7d8c9c"
    ],
    [
-    "ghost blue",
-    "#a9c4cc"
+    "old bone",
+    "#d8cfb8"
    ]
   ],
-  "kit": "a dented brass bugle, with small, knee-high, pale-blue ghost soldiers drifting out of its bell",
-  "variant": "ghost-calling bugle",
+  "kit": "a pair of giant skeletal arms of old bone, rising from the ground at his command",
+  "variant": "giant skeletal arms",
+  "work": "Priest: lights a small lamp for each frightened visitor and prays quietly beside them",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Enduring",
-  "before": "A sergeant who buried his whole company",
+  "before": "A sapper who dug tunnels under besieged walls",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "middle",
-  "restraint": "Iron manacles close round both wrists over the jacket cuffs, joined by a chain, and a broad flat iron collar sits round the high padded neck with a short length of chain hanging from its front.",
-  "jobPiece": "a dented brass bugle",
-  "keepsake": "a dull brass regimental button on a brick-red thread",
-  "work": "Priest: sounds a soft bugle call to honour the dead each evening"
+  "restraint": "Rough rope is wound tight round each thick wrist over the cloth strips, with a slack rope lead between them, and a hinged dark-iron collar sits round his neck with a short iron chain hanging from its front down over his chest.",
+  "jobPiece": "a pair of giant skeletal arms",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

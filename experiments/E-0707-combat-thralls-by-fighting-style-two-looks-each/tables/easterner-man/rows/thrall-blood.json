@@ -52,48 +52,48 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-2",
-  "name": "Chinese cattle-drover thrall",
+  "name": "Chinese vanguard-soldier thrall",
   "archetypeFamily": "berserker",
-  "twist": "Gentle with cattle and quiet at rest, a Chinese drover becomes terrifying once the red rage comes.",
-  "personality": "quiet, brooding, fierce, gentle with animals",
-  "expression": "a low, burning stare with bared teeth",
-  "face": "a Chinese face with light tan, wind-roughened skin, a heavy jaw, high flat cheekbones, a broad straight nose and narrow crimson eyes under thick, lowered brows; a wild ash-brown mane of hair falling to the waist, clean-shaven",
+  "twist": "A fearsome, laughing Chinese vanguard soldier whose wild joy in battle frightens friend and enemy alike.",
+  "personality": "fierce, reckless, loud, joyful in battle",
+  "expression": "a huge, open-mouthed battle laugh with wide, blazing eyes",
+  "face": "a Chinese face with tanned skin, a wide heavy jaw, a broad low-bridged nose and full, high cheekbones; thick slanting brows over large, wild pale gold eyes; smoky maroon hair in a high bushy tail with rough loose strands, a short maroon beard",
   "body": "bara",
-  "bodyText": "huge bara build, light tan skin, a massive chest crossed by a long healed horn gash running down over the ribs, sculpted abs, thick arms",
-  "mark": "body scar: a long healed horn gash across his chest and ribs",
+  "bodyText": "massive bara build, tanned skin, huge chest, sculpted abs, thick arms and thighs, a broad old burn scar across his left shoulder and upper chest",
+  "mark": "body scar: a broad old burn across his left shoulder and upper chest",
   "heightCm": 185,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "snug ankle-length dun drover's trousers, ragged at the hem and split up the outer calves, with one dried-red patch on the thigh, a flat plaited wool belt with nothing hanging from it, dirty-wool cloth strips wrapped round the feet and ankles, the chest, belly, back and arms bare",
+  "clothes": "tight knee-length soot-black quilted breeches, pale cotton stuffing showing at two tears on the thighs, a wide flat faded-mustard cloth waistband with nothing hanging from it, dried-red cloth wraps with frayed edges wound round both shins; chest, belly, arms and feet bare",
   "palette": [
    [
-    "dun",
-    "#a08760"
+    "soot black",
+    "#38332f"
+   ],
+   [
+    "faded mustard",
+    "#b08d3f"
    ],
    [
     "dried red",
     "#7c3630"
-   ],
-   [
-    "dirty wool",
-    "#b9b09d"
    ]
   ],
-  "kit": "blood magic: huge curved claws of glowing crimson light floating around both his hands",
-  "variant": "crimson light claws",
+  "kit": "blood magic: great crashing waves of glowing crimson light rolling from his open palms",
+  "variant": "crimson light waves",
+  "work": "Mage: fills big spell crystals with roaring waves of crimson light, laughing loudly",
   "heritage": "chinese",
-  "skin": "light tan",
+  "skin": "tanned",
   "dress": "eastern",
   "disposition": "Menacing",
-  "before": "A cattle drover on the northern plains",
+  "before": "A vanguard soldier who climbed enemy walls first",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "Thick rough iron bracers cover both his forearms, joined by a heavy chain that hangs taut across his bare stomach, and a broad riveted iron collar sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "claws of crimson light",
+  "restraint": "Thick rough iron bracers cover both his flexed forearms, joined by a short heavy iron chain, and a broad riveted iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "crashing waves of crimson light",
   "keepsake": "",
-  "work": "Mage: crushes raw magic crystals into fine powder with his crimson claws",
-  "lowerGarment": "snug ankle-length dun drover's trousers, ragged at the hem and split up the outer calves"
+  "lowerGarment": "tight knee-length soot-black quilted breeches"
  }
 ]

@@ -4,46 +4,46 @@
   "group": "thrall-magic-unorthodox",
   "job": "Unorthodox (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-magic-unorthodox-1",
-  "name": "Orc sculptor's-model thrall",
+  "name": "Orc kite-flyer thrall",
   "archetypeFamily": "golden himbo",
-  "twist": "A sunny, simple orc sculptor's model who loves to be useful and beams at any compliment.",
-  "personality": "sunny, simple, obliging, trusting",
-  "expression": "a wide, beaming smile with bright eyes",
-  "face": "a classically handsome adult orc face with glowing grass-green skin, a straight statue-like nose, high smooth cheeks and a clean-shaven dimpled chin; small gleaming white tusks; thick curly golden hair over the brow; golden brows; pointed ears; happy sky-blue eyes",
+  "twist": "A sunny, simple orc kite flyer who follows every order happily and cheers for his opponents too.",
+  "personality": "sunny, simple, obedient, generous",
+  "expression": "a big, open, happy smile",
+  "face": "a wide, handsome adult orc face with glowing grass-green skin, a strong clean-shaven jaw, a dimpled chin, a short straight nose and soft peach-blond brows; smooth white tusks curving outward; fluffy peach-blond hair with a long fringe; pointed ears; happy dark-brown eyes",
   "body": "bara",
-  "bodyText": "huge statuesque build with a massive smooth chest, deeply sculpted abs, broad shoulders and heavy thighs, glowing grass-green skin dusted with dry clay",
+  "bodyText": "massive, heavily muscled build with a huge bare chest, sculpted abs, round shoulders and thick thighs, glowing grass-green skin all over",
   "mark": "",
-  "heightCm": 191,
+  "heightCm": 194,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested sculptor's model in linen trunks",
-  "clothes": "snug clay-smeared white linen trunks ending at the upper thigh, a wide faded-gilt cloth waistband with nothing hanging from it, one worn gilt armband round his left upper arm, scuffed terracotta-brown hide sandals laced up to the calf, his chest, abs, arms and thighs bare",
-  "lowerGarment": "snug clay-smeared white linen trunks",
+  "clothingSubtype": "bare-chested with a tiny kite-silk shrug and knee breeches",
+  "clothes": "a tiny shrug of patched kite silk in washed sky blue and dull raspberry, covering only his shoulders and upper back, with loose, fluttering elbow-length sleeves frayed at the edges, bare chest and abs, snug faded-mango cotton knee breeches with a flat raspberry waistband and one mended knee, bare calves, flat rope sandals",
+  "lowerGarment": "snug faded-mango cotton knee breeches",
   "palette": [
    [
-    "clay-smeared white",
-    "#e2d9ca"
+    "faded mango",
+    "#dfa145"
    ],
    [
-    "terracotta",
-    "#bc6e4c"
+    "washed sky blue",
+    "#8fb4c9"
    ],
    [
-    "faded gilt",
-    "#b7974f"
+    "dull raspberry",
+    "#a84a68"
    ]
   ],
-  "kit": "a pair of giant floating hands of living terracotta clay, smooth and wet, with thick strong fingers",
-  "variant": "living clay hands",
+  "kit": "three enchanted diamond-shaped silk kites with long ribbon tails that swoop and wrap, and a wooden string reel",
+  "variant": "enchanted silk kites",
   "disposition": "Docile",
-  "before": "A model who posed for a famous sculptor",
+  "before": "A kite flyer who performed at seaside festivals",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "giant floating clay hands",
+  "jobPiece": "enchanted silk kites on a wooden reel",
   "keepsake": "",
-  "work": "Mage: shapes sturdy clay helpers that carry heavy crates for the mages"
+  "work": "Mage: flies enchanted kites from the tower roof to catch drifting magic"
  },
  {
   "kind": "thrall",

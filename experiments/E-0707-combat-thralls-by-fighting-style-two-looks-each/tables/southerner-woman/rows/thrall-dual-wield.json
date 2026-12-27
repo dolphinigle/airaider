@@ -4,47 +4,47 @@
   "group": "thrall-dual-wield",
   "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dual-wield-1",
-  "name": "Indian bangle-seller thrall",
+  "name": "Indian-style bridal-hairdresser thrall",
   "archetypeFamily": "gyaru",
-  "twist": "Fashion, friends and gossip keep this chatty Indian bangle seller cheerful, even between arena bouts.",
-  "personality": "chatty, stylish, friendly, upbeat",
-  "expression": "bright open smile, brows lifted, eyes sparkling",
-  "face": "an Indian face, warm tanned skin, a soft heart shape with high rounded cheeks, large honey-brown eyes under long curled lashes, a small straight nose, glossy rose lips, caramel-brown big layered curls, half tied up, the rest bouncing round her shoulders",
+  "twist": "A glamorous, friendly Indian hairdresser who fights with twin razors and makes every captive feel beautiful.",
+  "personality": "glamorous, friendly, chatty, upbeat, generous",
+  "expression": "bright, dimpled smile, eyes sparkling, one brow lifted",
+  "face": "An Indian face, warm tanned skin, large honey-brown eyes with long lashes and a kohl line, softly arched brows, a small rounded nose, glossy full lips, dimples, long flipped dark brown layers with honey-blonde streaks and a deep side part",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and soft thighs, warm tanned arms, belly and legs",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth warm tanned shoulders, back and legs",
   "mark": "",
   "heightCm": 161,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "a two-piece under an open waistcoat",
-  "clothes": "a faded hot-pink cotton bikini, its thickly lined halter top and high-cut bottoms covered in small round mirrorwork with a few mirrors missing, under a hip-length sleeveless dull-turquoise waistcoat worn open, frayed old-gold braid down its edges, bare midriff and legs, flat hide sandals with worn gold thread",
+  "clothingSubtype": "strapless short one-piece",
+  "clothes": "strapless one-piece of faded tangerine silk printed with small dull-violet flowers, a firm lined bodice cut straight across, the back bare to the waist, short draped legs overlapping like petals at the upper thigh with frayed edges, a pale-mint sash darned at the knot, bare shoulders and legs, flat violet slippers",
   "palette": [
    [
-    "faded hot pink",
-    "#cf6f95"
+    "faded tangerine",
+    "#d98a55"
    ],
    [
-    "dull turquoise",
-    "#5b9c9b"
+    "dull violet",
+    "#75608f"
    ],
    [
-    "old gold",
-    "#b8964f"
+    "pale mint",
+    "#b5cdb8"
    ]
   ],
-  "kit": "a pair of wide steel fighting rings, sharp along the outer edge, with cloth-wrapped grips",
-  "variant": "paired fighting rings",
+  "kit": "a matched pair of long straight steel barber's razors with dull-violet lacquered handles",
+  "variant": "twin barber's razors",
   "heritage": "indian",
   "skin": "tanned",
   "dress": "southern",
   "disposition": "Cheerful survivor",
-  "before": "A bangle seller at a crowded city bazaar",
+  "before": "A hairdresser who styled brides and dancers",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a pair of edged steel fighting rings",
-  "keepsake": "a stack of pink and gold glass bangles",
-  "work": "Gladiator: spins her bright steel rings through quick, showy bouts for the crowd"
+  "jobPiece": "a pair of long barber's razors",
+  "keepsake": "a small pale-mint enamelled hairpin",
+  "work": "Gladiator: whirls twin razors in bright arcs and blows kisses to the stands"
  },
  {
   "kind": "thrall",

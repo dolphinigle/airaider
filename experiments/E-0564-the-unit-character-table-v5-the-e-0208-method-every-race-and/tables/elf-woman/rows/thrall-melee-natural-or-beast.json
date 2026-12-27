@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Elf street-thief thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A mouthy elf street thief who becomes a puma and has never come when she was called.",
+  "personality": "mouthy, daring, stubborn, quick",
+  "expression": "a daring smirk, chin up",
+  "face": "light tan skin, choppy short ginger hair, a small nose, fierce green eyes",
+  "body": "curvy",
+  "bodyText": "a curvy hourglass build: a full bust, a clear waist, round hips",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cropped grey shirt knotted under the bust, torn brown shorts, rope-soled shoes",
+  "palette": [
+   [
+    "shirt grey",
+    "#8f9194"
+   ],
+   [
+    "torn brown",
+    "#6d4e35"
+   ],
+   [
+    "apple red",
+    "#b53a30"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "puma form",
+  "disposition": "Defiant",
+  "before": "A thief who worked the harbour market",
+  "clothesKind": "rags",
+  "restraintWeight": "light",
+  "restraint": "an iron collar with a short broken chain",
+  "breaksChains": false,
+  "form": "animal",
+  "animal": "Puma",
+  "transform": "a real tawny puma, the iron collar round its neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Elf stargazer thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy elf stargazer with pale moth wings who always drifts towards the light.",
+  "personality": "dreamy, forgetful, gentle, curious",
+  "expression": "a faraway smile, huge soft eyes",
+  "face": "very pale skin, long, loose, silvery-blonde hair, huge dreamy lilac eyes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build: long legs, a narrow waist, light muscle",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a long, thin, cream-coloured linen dress with a torn hem, bare feet",
+  "palette": [
+   [
+    "cream linen",
+    "#e9e0c8"
+   ],
+   [
+    "moth green",
+    "#a9c79a"
+   ],
+   [
+    "cloth grey",
+    "#9a9a98"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "moth form",
+  "disposition": "Longing",
+  "before": "A stargazer who lived alone on a hilltop",
+  "clothesKind": "worn-out",
+  "restraintWeight": "very light",
+  "restraint": "a soft grey cloth collar",
+  "breaksChains": false,
+  "form": "partial",
+  "animal": "Moth",
+  "transform": "herself with great pale green moth wings and feathery antennae"
+ }
+]

@@ -4,45 +4,45 @@
   "group": "thrall-frost",
   "job": "Frost (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-frost-2",
-  "name": "Dragonkin ice-sculptor thrall",
+  "name": "Dragonkin sledge-builder thrall",
   "archetypeFamily": "craftsman",
-  "twist": "Honest pride shines in this burly dragonkin ice sculptor, who gives each piece of work his full care.",
-  "personality": "honest, careful, proud, hard-working",
-  "expression": "a focused look with a small, satisfied smile",
-  "face": "a rugged, handsome adult dragon face with white scales edged in pale blue, a blue-grey throat, a long, heavy, square-ended snout, a strong jaw with a short beard of icicle-like spines and clear blue eyes; thick frosted horns raked back; smooth sides to his head, no ears; no head hair",
+  "twist": "A proud, hearty dragonkin sledge builder who does every job properly and never leaves work half finished.",
+  "personality": "proud, hearty, thorough, hard-working",
+  "expression": "a broad, satisfied closed-mouth smile with a steady, confident look",
+  "face": "a handsome, rugged adult dragon face with frosty silver-white pebbled scales, a dark blue throat and lower jaw, a long, deep, heavy snout and clear blue eyes; thick smooth slate-blue dragon horns curving back; smooth sides to his head, no ears; no head hair",
   "body": "bear",
-  "bodyText": "stocky bear build with a barrel chest, a solid round belly and thick forearms; white scales edged in pale blue, a heavy tail with blunt ice-blue plates along the top",
+  "bodyText": "big, heavy bear build with a thick scaled chest, round solid belly and strong arms; silver-white scales, dark blue belly, thick ridged silver-white dragon tail",
   "mark": "",
-  "heightCm": 182,
+  "heightCm": 194,
   "bulge": "large",
-  "lowerGarment": "snug felt-grey wool trousers",
+  "lowerGarment": "snug dark-brown wool breeches",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "tight buttoned felt work jacket, ice sculptor's",
-  "clothes": "a waist-length faded-cobalt felt jacket, double-breasted with big wooden buttons and stretched tight over his chest and round belly, a short stand collar and turned-back cuffs in worn fox-orange wool, grey darns at both elbows, snug felt-grey wool trousers, a flat belt with nothing hanging from it, scuffed grey felt boots",
+  "clothingSubtype": "tight laced sheepskin jerkin over a close shirt",
+  "clothes": "a tight sleeveless tawny sheepskin jerkin laced shut to the waist, stretched over his chest and round belly, matted cream fleece at the collar and armholes, close washed-plum wool shirt sleeves darned at one elbow, snug dark-brown wool breeches with worn knees, tawny hide ankle boots with cream fleece cuffs",
   "palette": [
    [
-    "faded cobalt",
-    "#4a6aa0"
+    "tawny hide",
+    "#b08350"
    ],
    [
-    "felt grey",
-    "#8c9198"
+    "washed plum",
+    "#7a5570"
    ],
    [
-    "worn fox orange",
-    "#b87443"
+    "fleece cream",
+    "#e0d6bf"
    ]
   ],
-  "kit": "a broad steel chisel rimmed in glowing frost, and a curved blade carved from clear blue ice",
-  "variant": "frost chisel",
+  "kit": "a big long-handled wooden mallet rimed with white frost, with sweeping sheets of clear blue ice",
+  "variant": "frost mallet",
   "disposition": "Earnest worker",
-  "before": "An ice sculptor who carved winter palaces",
+  "before": "A sledge builder from a far northern village",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin cord with a small blank wooden tag is tied round his thick right wrist, just below the turned-back cuff.",
-  "jobPiece": "a frost-rimmed chisel",
-  "keepsake": "a small carved crystal fish on a cord round his neck",
-  "work": "Mage: carves enchanted ice into clear lenses and vessels for the other mages"
+  "restraint": "A plain, narrow band of rough hide is tied snugly round his thick left wrist over the plum sleeve.",
+  "jobPiece": "a frost-rimed wooden mallet",
+  "keepsake": "",
+  "work": "Mage: hammers sheets of enchanted ice smooth and square with his frosted mallet"
  }
 ]

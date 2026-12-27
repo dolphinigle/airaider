@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Elf healer thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A kind elf healer who becomes a white unicorn and is sorry for everybody he beats.",
+  "personality": "kind, tender, apologetic, hopeful",
+  "expression": "a soft, worried smile",
+  "face": "fair skin, long silver-white hair in a loose braid, gentle violet eyes",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cream linen tunic without sleeves, open at the sides, belted with cord, a soft green neck scarf, bare legs",
+  "palette": [
+   [
+    "cream linen",
+    "#e6dcc2"
+   ],
+   [
+    "leaf green",
+    "#6f9a5c"
+   ],
+   [
+    "rough hide",
+    "#8a6744"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "unicorn form",
+  "disposition": "Devoted",
+  "before": "A healer who cured villagers and their horses",
+  "clothesKind": "rags",
+  "restraintWeight": "very light",
+  "restraint": "a thin rough-hide collar",
+  "breaksChains": false,
+  "form": "animal",
+  "animal": "Unicorn",
+  "transform": "a real white unicorn with a long spiral horn, the green scarf round its neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Elf cave-guide thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A sleepy elf cave guide who becomes a great lynx and only wakes up after dark.",
+  "personality": "sleepy, dry, unhurried, unbothered",
+  "expression": "half-shut eyes in the middle of a yawn",
+  "face": "pale skin, messy ash-grey hair over one eye, sleepy yellow eyes",
+  "body": "lean",
+  "bodyText": "a lean build: wiry muscle, long limbs",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a long, dusty black coat, open over his bare chest, dark hide trousers, bare feet",
+  "palette": [
+   [
+    "dusty black",
+    "#38363a"
+   ],
+   [
+    "ash grey",
+    "#a3a5a6"
+   ],
+   [
+    "sleepy yellow",
+    "#d4b440"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "lynx form",
+  "disposition": "Unruffled",
+  "before": "A guide who led travellers through the caves",
+  "clothesKind": "worn-out",
+  "restraintWeight": "light",
+  "restraint": "a plain iron collar",
+  "breaksChains": false,
+  "form": "feral",
+  "animal": "Lynx",
+  "transform": "a feral lynx beast, huge and hunched: a real lynx's head, long tufted ears, silver spotted fur and long claws, the shreds of his black coat still on him"
+ }
+]

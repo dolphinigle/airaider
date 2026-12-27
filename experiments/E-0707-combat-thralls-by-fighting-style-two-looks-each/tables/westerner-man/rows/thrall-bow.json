@@ -4,47 +4,47 @@
   "group": "thrall-bow",
   "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-bow-2",
-  "name": "European yew-wood bowyer thrall",
+  "name": "European village-thatcher thrall",
   "archetypeFamily": "craftsman",
-  "twist": "A patient European bowyer who takes honest pride in good wood, clean work and a steady shot.",
-  "personality": "patient, honest, careful, proud of his work",
-  "expression": "a focused, level look with a small satisfied smile",
-  "face": "a European face with fair skin, a broad forehead, a straight strong nose and full cheekbones; focused grey-blue eyes under thick level brows; thick dark-brown hair tied back in a short braid; a trimmed full dark-brown beard",
+  "twist": "A diligent European thatcher who takes honest pride in careful work and a well-aimed arrow.",
+  "personality": "diligent, careful, honest, modest",
+  "expression": "attentive eyes, a small satisfied smile",
+  "face": "a European face with fair skin lightly touched by the sun, a broad square jaw, a straight blunt nose and thick dark-gold brows; short dark-gold curls, clean-shaven; attentive blue-grey eyes and a wide, firm mouth",
   "body": "bara",
-  "bodyText": "huge, heavily muscled bara build with a deep chest, sculpted abs, very broad shoulders and thick forearms, fair skin all over",
+  "bodyText": "huge bara build with a deep chest, sculpted abs, heavy round shoulders and thick forearms, fair skin lightly sun-touched on the arms",
   "mark": "",
-  "heightCm": 185,
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "tight laced wool shirt",
-  "clothes": "a close moss-olive wool shirt laced at the neck, stretched tight over his chest and upper arms, its elbows darned with tan thread, a broad scuffed-tan hide girdle buckled flat round the waist, fitted walnut-brown wool trousers rubbed pale at the knees, plain brown ankle boots",
+  "clothingSubtype": "close wool tunic with laced sleeves",
+  "clothes": "a close-fitting dusk-blue wool tunic to the hip, stretched over his broad chest and upper arms, its round neck edged in straw gold, long sleeves laced tight from wrist to elbow with straw-gold cord, one shoulder darned, a hide-brown belt, snug hide-brown wool trousers, thick quilted straw-gold knee pads rubbed flat, scuffed hide boots",
   "palette": [
    [
-    "moss olive",
-    "#737443"
+    "dusk blue",
+    "#5b7192"
    ],
    [
-    "scuffed hide tan",
-    "#a67c4e"
+    "straw gold",
+    "#cdb06a"
    ],
    [
-    "walnut",
-    "#5d4230"
+    "hide brown",
+    "#775338"
    ]
   ],
-  "kit": "a broad-limbed flatbow of pale and dark laminated ash and a plain hide hip quiver of arrows",
-  "variant": "laminated ash flatbow",
+  "kit": "a sturdy cherrywood war bow bound with cord along its limbs, and a plain hip quiver of arrows",
+  "variant": "cherrywood war bow",
+  "work": "Marksman: threads arrows through a row of small hanging straw rings",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Earnest worker",
-  "before": "A bowyer with a workshop by the yew woods",
+  "before": "A village thatcher who trained at the archery green",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a laminated ash flatbow",
-  "keepsake": "a carved yew button on a cord round his neck",
-  "work": "Marksman: shoots slow, careful arrows into the centre of a distant straw target"
+  "jobPiece": "a cord-bound cherrywood war bow",
+  "keepsake": "a small plaited straw knot pinned at the chest"
  }
 ]

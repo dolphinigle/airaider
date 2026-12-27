@@ -49,45 +49,45 @@
   "group": "thrall-blood",
   "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-blood-2",
-  "name": "Wolfkin blood-axe hunter thrall",
+  "name": "Wolfkin fortress-guard thrall",
   "archetypeFamily": "berserker",
-  "twist": "A brooding wolfkin boar hunter who loses himself in rage and fights with an axe of crimson light.",
-  "personality": "brooding, fierce, blunt, short-tempered",
-  "expression": "a dark glare from under low brows, one fang bared",
-  "face": "a fierce, handsome adult wolf's face with deep red fur, a darker red muzzle, a heavy straight snout with a black nose, burning orange eyes under low black brows, upright black ears; a heavy black mane growing out of his crown fur and down his neck",
+  "twist": "A fearsome wolfkin fortress guard who loses himself in battle and swings a flail of crimson light.",
+  "personality": "fierce, brooding, fearless, wild in battle",
+  "expression": "a low burning glare, lips drawn back from his fangs",
+  "face": "a fierce, handsome adult wolf's face with charcoal fur, a solid black mask over the eyes and muzzle, blazing ice-blue eyes, heavy brows, strong white fangs, tall black-tipped ears; a shaggy dark-bronze mane growing out of his crown fur and falling down his neck",
   "body": "bara",
-  "bodyText": "massive bara furry build, deep red fur with a pale tan furry chest, huge pecs, thick arms, sculpted abs crossed by one long pale tusk scar",
-  "heightCm": 193,
+  "bodyText": "massive bara furry build, charcoal fur, ash-grey furry chest crossed by a long pale healed slash, huge pecs, sculpted abs, thick thighs, a heavy charcoal tail",
+  "heightCm": 196,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with one hide shoulder guard and breeches",
-  "clothes": "one thick rust-brown boar-hide guard over his left shoulder, cracked with age and edged with a row of small tusk-ivory studs, his chest, abs, back and right arm bare, snug dark-olive wool breeches torn open at one knee, a plain rust-brown hide belt with nothing hanging from it, battered rust-brown hide boots to mid-calf",
+  "clothingSubtype": "bare-chested with iron arm guards and trousers",
+  "clothes": "dented dull-iron arm guards of overlapping plates covering both arms from wrist to shoulder over ash-grey padding, his chest, back and abs bare, tight faded-wine quilted trousers worn thin at the knees, one seam split along the outer thigh, a flat ash-grey hide belt with nothing hanging from it, scuffed ash-grey hide boots",
   "palette": [
    [
-    "rust brown",
-    "#85503A"
+    "dull iron",
+    "#5B5D63"
    ],
    [
-    "dark olive",
-    "#4E5138"
+    "faded wine",
+    "#6E2E3A"
    ],
    [
-    "tusk ivory",
-    "#D8CBAA"
+    "ash grey",
+    "#B9B3A8"
    ]
   ],
-  "kit": "a great two-handed axe made entirely of glowing crimson light, with a broad curved blade and a long haft",
-  "variant": "crimson light great axe",
+  "kit": "a heavy flail made of glowing crimson light, its long chain ending in one large spiked head",
+  "variant": "crimson-light flail",
   "disposition": "Menacing",
-  "before": "A boar hunter who learned forbidden blood magic",
+  "before": "A gatekeeper at a blood mage's mountain fortress",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A harness of dark rough iron chain frames his bare chest and shoulders, a heavy iron manacle closes round each wrist with no chain between them, and a thick iron collar with a smooth, plain front sits round his neck.",
-  "jobPiece": "great axe of crimson light",
+  "restraint": "A harness of rough dark iron chain runs over both shoulders and taut round his ribs beneath his pecs, a thick iron collar hung with two small weights sits round his neck, and a broad iron cuff closes over each boot at the ankle.",
+  "jobPiece": "heavy flail of crimson light",
   "keepsake": "",
-  "lowerGarment": "snug dark-olive wool breeches torn open at one knee",
-  "mark": "body scar: a long pale tusk scar across his bare abs",
-  "work": "Mage: splits raw magic crystals into even pieces with his crimson axe"
+  "lowerGarment": "tight faded-wine quilted trousers",
+  "mark": "body scar: a long pale slash across his bare chest",
+  "work": "Mage: hammers crimson light into glowing ward bars across the tower's vault door"
  }
 ]

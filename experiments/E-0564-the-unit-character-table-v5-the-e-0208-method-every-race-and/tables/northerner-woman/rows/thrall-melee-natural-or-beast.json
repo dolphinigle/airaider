@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Nordic longship-captain thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A steady Nordic captain who becomes a white wolf and counts her people every night.",
+  "personality": "steady, wise, dry, protective",
+  "expression": "a calm, measuring look with half a smile",
+  "face": "wind-flushed fair skin, ash-blonde hair in one thick braid over the shoulder, calm grey-blue eyes",
+  "body": "curvy",
+  "bodyText": "a curvy hourglass build: a full bust, a clear waist, round hips",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a faded blue wool tunic to mid-thigh, a wide brown hide belt, a blue neck scarf, dark leggings, worn boots",
+  "palette": [
+   [
+    "faded blue",
+    "#5a7c9c"
+   ],
+   [
+    "wide-belt brown",
+    "#6b4a32"
+   ],
+   [
+    "frost white",
+    "#e3e8ea"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "white wolf form",
+  "disposition": "Enduring",
+  "before": "A longship captain who sailed the winter routes",
+  "clothesKind": "worn-out",
+  "restraintWeight": "light",
+  "restraint": "an iron cuff on each wrist, no chain",
+  "breaksChains": false,
+  "form": "animal",
+  "animal": "White wolf",
+  "transform": "a real, big white wolf, the blue scarf round its neck",
+  "heritage": "nordic",
+  "skin": "wind-flushed fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Slavic court-singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling Slavic singer who spreads a firebird's wings and never performs without applause.",
+  "personality": "dazzling, dramatic, demanding, warm",
+  "expression": "a radiant stage smile, chin lifted",
+  "face": "creamy fair skin, long copper-red hair in rich waves, painted red lips, bright gold-brown eyes",
+  "body": "curvy",
+  "bodyText": "a curvy hourglass build: a full bust, a clear waist, round hips",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "a faded crimson court gown bare at the shoulders, a tight laced waist, a long slit skirt, worn red slippers",
+  "palette": [
+   [
+    "faded crimson",
+    "#a5323c"
+   ],
+   [
+    "flame gold",
+    "#e09a35"
+   ],
+   [
+    "dark red",
+    "#6a1c22"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "firebird form",
+  "disposition": "Dramatic",
+  "before": "A singer at the winter court",
+  "clothesKind": "worn-out",
+  "restraintWeight": "light",
+  "restraint": "a thin gilded iron collar",
+  "breaksChains": false,
+  "form": "partial",
+  "animal": "Firebird",
+  "transform": "herself with great flaming red and gold wings for arms and a firebird's long tail feathers",
+  "heritage": "slavic",
+  "skin": "creamy fair",
+  "dress": "northern"
+ }
+]

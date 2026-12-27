@@ -4,48 +4,48 @@
   "group": "thrall-melee-unorthodox",
   "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-melee-unorthodox-2",
-  "name": "European fritter-seller thrall",
+  "name": "European oyster-farmer thrall",
   "archetypeFamily": "foodie",
-  "twist": "Good food makes this hearty European fritter seller happy, and he does whatever the kitchen or arena asks.",
-  "personality": "hearty, cheerful, obliging, easily pleased",
-  "expression": "a broad, rosy-cheeked grin, eyes crinkled with good humour",
-  "face": "a European face, fair rosy skin, ginger-brown curls springing up over a rolled flour-white headband, big bushy ginger-brown sideburns with a bare round chin, a short upturned nose, full cheeks with laugh lines, merry blue eyes",
+  "twist": "A hearty European oyster farmer who loves good food and gladly does whatever he is asked.",
+  "personality": "hearty, obliging, easy-going, generous",
+  "expression": "a broad, warm grin with crinkled eyes",
+  "face": "a European face, fair wind-pinked skin, thick honey-brown hair tied in a short low tail, a round trimmed honey-brown beard, full cheeks, a broad rounded nose, soft thick brows, laugh lines, merry sea-green eyes",
   "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, thick strong forearms, wide shoulders, sturdy legs, fair rosy skin",
+  "bodyText": "big muscles with a big round belly, heavy rounded shoulders, thick forearms and sturdy legs, fair skin pinked by wind at the neck and hands",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 179,
   "bulge": "large",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "shirt straining over the belly, street cook's clothes",
-  "clothes": "a faded butter-yellow shirt with broad flour-white stripes, buttoned shut and straining over his chest and round belly, sleeves rolled tight above the elbows, a few old oil spots and one mended seam, tucked into snug russet wool breeches with worn knees and nothing over the front, flour-white stockings, scuffed brown hide shoes",
+  "clothingSubtype": "snug sailor's blouse with tight breeches, western dress",
+  "clothes": "a snug faded sea-green wool sailor's blouse stretched over the chest and round belly and ending exactly at the waist, a wide square cream collar edged in brick red, long close sleeves darned at the elbows, tight oyster-cream canvas breeches with salt-stained knees, faded brick-red wool stockings, scuffed hide shoes",
   "palette": [
    [
-    "faded butter yellow",
-    "#dbbd68"
+    "faded sea-lettuce green",
+    "#7fa06a"
    ],
    [
-    "russet",
-    "#8f5232"
+    "oyster cream",
+    "#e3dccb"
    ],
    [
-    "flour white",
-    "#ebe4d4"
+    "brick red",
+    "#a3543f"
    ]
   ],
-  "kit": "a huge round black iron frying pan with a long, two-handed wooden handle, chest-high",
-  "variant": "long-handled iron pan",
+  "kit": "a heavy iron oyster rake with long curved tines on a shoulder-high wooden shaft",
+  "variant": "iron oyster rake",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Docile",
-  "before": "A fritter seller at the city gates",
+  "before": "An oyster farmer on a quiet tidal bay",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a huge long-handled iron pan",
-  "keepsake": "a red-checked cloth knotted round the neck",
-  "lowerGarment": "snug russet wool breeches",
-  "work": "Gladiator: swats challengers flat with his giant pan and makes the crowd laugh"
+  "jobPiece": "a long-handled iron oyster rake",
+  "keepsake": "a small horn spoon on a cord round his neck",
+  "work": "Gladiator: hooks away rivals' shields with his rake, then cheerfully helps them up",
+  "lowerGarment": "tight oyster-cream canvas breeches"
  }
 ]

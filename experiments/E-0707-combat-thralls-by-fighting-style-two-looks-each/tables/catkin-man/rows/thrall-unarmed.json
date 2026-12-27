@@ -4,91 +4,91 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-1",
-  "name": "Catkin prize-boxer thrall",
+  "name": "Catkin slate-roofer thrall",
   "archetypeFamily": "tsundere",
-  "twist": "A hot-tempered catkin prize boxer who snaps at kindness, blushes, and shares his water afterwards.",
-  "personality": "hot-tempered, stubborn, proud, secretly kind",
-  "expression": "an angry, blushing scowl with one fang showing",
-  "face": "a handsome adult orange tiger's face, vivid red-orange fur with sharp black stripes, a white muzzle that shows his blush, a pink nose, rounded ears, slanted angry brows, bright turquoise eyes; short spiked white hair growing out of his crown fur",
+  "twist": "Proud and prickly, this catkin slate roofer scowls at kind words and helps everyone all the same.",
+  "personality": "proud, prickly, defiant, secretly kind",
+  "expression": "an angry, flustered scowl with a sideways glare",
+  "face": "a good-looking adult jaguar face with deep golden fur and bold black rosettes, a white muzzle and chin, a pink-brown nose, sharply drawn dark brows and bright turquoise eyes; short, spiked dark-brown hair growing out of his crown fur between clear round ears",
   "body": "hunk",
-  "bodyText": "compact, hard-muscled hunk furry build, round shoulders, strong arms, a firm white furry chest, a tight narrow waist and powerful thighs, vivid red-orange striped fur, a ringed tail",
+  "bodyText": "compact, hard-muscled hunk furry build, strong shoulders and forearms, defined abs, powerful thighs, golden rosetted fur with a white furry chest, a thick spotted tail",
   "mark": "",
-  "heightCm": 179,
+  "heightCm": 178,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug slate-blue sackcloth loincloth knotted at both hips, cut high to bare the sides of his thighs, a wide dirty-cream cloth band wound from hips to lower ribs, washed-rust cloth wraps from knuckles to elbow, one frayed washed-rust strip tied round the right thigh, chest, shoulders and legs bare, bare feet",
+  "clothes": "snug ragged moss-green work shorts with one leg torn shorter than the other, a flat slate-blue cloth waistband with nothing hanging from it, thick padded slate-blue knee wraps scuffed pale at the front, dirty-cream cloth strips wound round his knuckles, bare chest, abs, thighs and feet",
   "palette": [
    [
+    "moss green",
+    "#66784f"
+   ],
+   [
     "slate blue",
-    "#56708c"
+    "#5f7389"
    ],
    [
     "dirty cream",
     "#cfc0a0"
-   ],
-   [
-    "washed rust",
-    "#a2603f"
    ]
   ],
-  "kit": "no weapon, his fists bound in thick washed-rust cloth wraps for fast jabs and uppercuts",
-  "variant": "cloth-wrapped fists",
+  "kit": "no weapon, his cloth-wrapped fists for spinning backfists and quick hooks",
+  "variant": "spinning backfists",
   "disposition": "Defiant",
-  "before": "A prize boxer at the harbour fairs",
+  "before": "A slate roofer in a cathedral city",
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "A thick dark iron chain loops round each shoulder and through each armpit, pulled taut against his bare chest and joined at an iron ring between the shoulder blades, with a rough iron cuff on the left wrist and another on the right wrist.",
-  "jobPiece": "cloth-wrapped fists",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled taut against his bare chest muscles, with a rough iron cuff on each wrist.",
+  "jobPiece": "his cloth-wrapped fists",
   "keepsake": "",
-  "work": "Gladiator: batters bigger opponents with quick jabs and drops them with an uppercut",
-  "lowerGarment": "a snug slate-blue sackcloth loincloth knotted at both hips"
+  "lowerGarment": "snug ragged moss-green work shorts with one leg torn shorter than the other",
+  "work": "Gladiator: spins past a heavy swing and lands a backfist on the turn"
  },
  {
   "kind": "thrall",
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-2",
-  "name": "Catkin wrestling-coach thrall",
+  "name": "Catkin stable-master thrall",
   "archetypeFamily": "daddy",
-  "twist": "Fatherly and strong as an oak, this catkin wrestling coach keeps the newer fighters on their feet.",
-  "personality": "fatherly, steady, patient, protective",
-  "expression": "a warm, tired smile with steady eyes",
-  "face": "a rugged adult lion face, sandy fur, a pale cream muzzle and chin, a brown nose, rounded ears, the left one nicked, gentle hazel eyes with smile creases; a full chestnut mane swept back from the brow and braided at the jaw",
+  "twist": "A fatherly catkin stable master who bears hard days calmly and watches over every frightened captive.",
+  "personality": "fatherly, calm, enduring, protective",
+  "expression": "a tired, reassuring smile with steady eyes",
+  "face": "a rugged, handsome adult orange tiger face with warm orange fur, black stripes across the brow, a broad white muzzle, a pink nose and gentle hazel eyes; thick brown hair swept back from his brow and a short brown chin beard",
   "body": "musclegut",
-  "bodyText": "big, heavy-muscled musclegut furry build, thick arms and shoulders, a big round belly, sandy fur with a pale cream furry chest, a long dark-tufted tail",
+  "bodyText": "big, powerful musclegut furry build, heavy chest and thick forearms, a big round belly, warm orange striped fur, a white furry chest and belly, a thick striped tail",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 190,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "low-scooped wrestling singlet",
-  "clothes": "a snug faded-plum knitted wrestling singlet with short legs ending at mid-thigh, its two narrow shoulder straps plunging in a deep scoop to the navel, baring his furry chest, upper belly and flanks, the ribbed wool stretched and darned over the round belly, cracked-hide knee guards, bare calves and bare paws",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "two broad faded-red cloth shoulder braces, one darned at the shoulder, running down either side of his bare chest and belly to button at the waist; snug worn-fawn wool riding breeches with rubbed boot-brown patches inside the knees, scuffed boot-brown riding boots to the knee, arms and shoulders bare",
   "palette": [
    [
-    "faded plum",
-    "#6f4666"
+    "faded red",
+    "#a04a42"
    ],
    [
-    "cracked hide",
-    "#8d6a48"
+    "worn fawn",
+    "#b39468"
    ],
    [
-    "faded blue",
-    "#6f8fae"
+    "boot brown",
+    "#56402f"
    ]
   ],
-  "kit": "no weapon, big bare hands for arm drags, firm grips and heavy pins",
-  "variant": "arm drags and pins",
+  "kit": "no weapon, his big bare hands and thick forearms for broad swings and firm headlocks",
+  "variant": "forearms and headlocks",
   "disposition": "Enduring",
-  "before": "A wrestling coach in a mountain village",
+  "before": "A stable master at a busy coaching inn",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A heavy hinged collar of rough dark iron round his neck, closed with a thick pin at the side, its front smooth and plain all the way round.",
-  "jobPiece": "bare wrestling hands",
-  "keepsake": "a faded blue cloth wristband",
-  "work": "Gladiator: pins bigger rivals to the sand, then helps them back up",
-  "lowerGarment": "a snug faded-plum knitted wrestling singlet with short legs ending at mid-thigh"
+  "restraint": "A heavy hinged dark iron collar closes round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "his bare hands and forearms",
+  "keepsake": "a small brass harness buckle on a cord",
+  "lowerGarment": "snug worn-fawn wool riding breeches with rubbed boot-brown patches inside the knees",
+  "work": "Gladiator: holds a raging opponent in a firm headlock until he calms down"
  }
 ]

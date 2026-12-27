@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-1",
+  "name": "Tribal night-hunter thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent Tribal hunter who becomes a leopard and never wastes a step.",
+  "personality": "silent, cold, exact, patient",
+  "expression": "a still, unreadable stare",
+  "face": "deep brown skin, short black locs, white dots painted across his cheekbones, amber eyes",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dark red hip cloth, a cord of red and white beads round his neck, his chest and legs bare",
+  "palette": [
+   [
+    "dark red",
+    "#7d2a26"
+   ],
+   [
+    "bead white",
+    "#e8e2d2"
+   ],
+   [
+    "iron grey",
+    "#6f7277"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "leopard form",
+  "disposition": "Cold",
+  "before": "A night hunter who guarded his village's goats",
+  "clothesKind": "rags",
+  "restraintWeight": "very light",
+  "restraint": "one iron cuff on his left ankle",
+  "breaksChains": false,
+  "form": "anthro",
+  "animal": "Leopard",
+  "transform": "a tall, handsome, lean and muscular leopard-man with golden spotted fur, in his own red hip cloth and beads",
+  "heritage": "tribal",
+  "skin": "deep brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-natural-or-beast-2",
+  "name": "Indian palace-guard thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Indian palace guard who becomes an armoured rhinoceros and stands where he is told.",
+  "personality": "devoted, steady, formal, brave",
+  "expression": "a steady gaze over a proud moustache",
+  "face": "rich brown skin, long black hair tied back, a thick curled black moustache, steady dark eyes",
+  "body": "bara",
+  "bodyText": "a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "worn-out",
+  "clothes": "faded saffron trousers gathered at the ankle, a wide green waist sash, his chest bare",
+  "palette": [
+   [
+    "saffron",
+    "#d28f2c"
+   ],
+   [
+    "deep green",
+    "#2f6b48"
+   ],
+   [
+    "iron grey",
+    "#66696e"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "rhinoceros form",
+  "disposition": "Devoted",
+  "before": "A bodyguard at a maharaja's palace",
+  "clothesKind": "worn-out",
+  "restraintWeight": "heavy",
+  "restraint": "a broad iron collar, a broad iron bracer on each forearm with a chain between them",
+  "breaksChains": true,
+  "form": "anthro",
+  "animal": "Rhinoceros",
+  "transform": "a huge, handsome, massively muscled rhinoceros-man with thick grey hide and one great horn, in his own green sash",
+  "heritage": "indian",
+  "skin": "rich brown",
+  "dress": "southern"
+ }
+]

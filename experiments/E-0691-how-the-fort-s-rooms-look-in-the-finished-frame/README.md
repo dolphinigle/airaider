@@ -15,7 +15,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 ## NOW: tiers 1 to 3 are accepted (point 3173); ten rooms of tier 4 are drawn and wait for the designer's look
 
 On top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT (names: `raw/r49.names`). The one thing asked after "rest is good", the boards of tier 3's Obedience Classroom, is done the way they asked and on the page. Next, on the designer's word only:
-1. What they say of the ten: fix the row, then draw anew.
+1. What they say of the ten: fix the row, then draw anew. The Great Hall is drawn again already, above and below (round 49): above ground accepted (point 3179), below ground waits.
 2. The rest of tier 4: every room without a `raw/pics/solo-*-t4*.png`, and the Gate, whose old picture still has a road. Its rows were gone through in round 48. The Embassy below needs `PIC:banners9` in its queue line.
 3. Two old, accepted pictures share their main thing with another tier: the Port (red-sailed ship, tiers 3 and 4) and the Alchemy Lab below (round flask, tiers 1 and 4). The designer's to say.
 
@@ -321,6 +321,10 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 49: the Great Hall of tier 4 (points 3177, 3179)
+
+The statues were a bad concept. **The great hall is its big windows at the far end, one large table and lots of chairs.** Above ground (accepted, point 3179): tall arched windows, the table running down the middle. **Below ground nothing may look like a window, lamplit colored glass included** (point 3179): there the long table with its golden chairs is the main thing, tall arches with candle trees behind it. **The decoration** covered the nearest chair above ground: in a deep hall with a table down its middle (Guild Hall 3 and 4) it now stands at 20%, close to the left person (`from_row.py`).
 
 ### Round 48: the classroom's boards, tier 4's rows, its first ten rooms (point 3173)
 

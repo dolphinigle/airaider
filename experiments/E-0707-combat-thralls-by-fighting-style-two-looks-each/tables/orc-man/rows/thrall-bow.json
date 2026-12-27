@@ -4,45 +4,45 @@
   "group": "thrall-bow",
   "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-bow-1",
-  "name": "Orc royal-huntsman thrall",
+  "name": "Orc ship's-lookout thrall",
   "archetypeFamily": "loyal retainer",
-  "twist": "Faithful to the last, an orc royal huntsman guards his new master as he guarded his king.",
-  "personality": "faithful, watchful, courteous, steady",
-  "expression": "a warm, attentive look with a small, sincere smile",
-  "face": "rich forest-green skin, a noble, handsome adult face with a long straight nose, high cheekbones and level chestnut brows, even medium ivory tusks, pointed ears, neat chestnut hair tied at the nape, a closely trimmed chestnut beard, warm brown eyes",
+  "twist": "A faithful orc ship's lookout who followed one captain for years and now watches over his master.",
+  "personality": "faithful, watchful, steady, warm",
+  "expression": "a small, warm smile with steady, attentive eyes",
+  "face": "rich forest-green skin, an open, honest face with a strong straight nose, high cheekbones and fine weather lines beside the eyes, medium ivory tusks, wind-swept chestnut hair to the jaw, a short chestnut beard, steady warm brown eyes",
   "body": "hunk",
-  "bodyText": "a tall, athletic build with broad square shoulders, a firm chest, a narrow waist, strong archer's arms and rich forest-green skin",
+  "bodyText": "a tall, trim, muscular build with wide shoulders, a firm chest, a narrow waist, strong climber's arms and rich forest-green skin",
   "mark": "",
-  "heightCm": 190,
+  "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted huntsman's livery jacket and tight breeches",
-  "clothes": "a faded-burgundy wool huntsman's livery jacket cut close to the chest and waist, buttoned to a high collar, worn gold piping along the seams, one elbow neatly darned, a plain brown hide belt, tight buff breeches rubbed thin at the knees, and tall scuffed brown riding boots",
+  "clothingSubtype": "fitted short sailor's jacket and slim trousers",
+  "clothes": "a faded sea-blue wool sailor's jacket cut short at the waist and buttoned close over the chest with two rows of dull-copper horn buttons, one button missing, salt-bleached cuffs, slim canvas-white trousers darned at one knee, a plain dull-copper cloth belt, and scuffed brown deck shoes; only the face, throat and hands bare",
   "palette": [
    [
-    "faded burgundy",
-    "#7E3A4A"
+    "faded sea blue",
+    "#3F6E8C"
    ],
    [
-    "buff",
-    "#C6A877"
+    "canvas white",
+    "#DDD6C4"
    ],
    [
-    "worn gold",
-    "#A98A3E"
+    "dull copper",
+    "#A5673F"
    ]
   ],
-  "kit": "a great wooden hunting bow tipped with antler at both ends, a brown hide quiver of broad-headed arrows",
-  "variant": "antler-tipped hunting bow",
+  "kit": "a broad teakwood ship's bow with a cord-bound grip, a canvas hip quiver of whistling signal arrows",
+  "variant": "teakwood ship's bow",
+  "work": "Marksman: shoots whistling arrows through small rings swinging high on ropes",
   "disposition": "Devoted",
-  "before": "A royal huntsman who rode beside his king",
+  "before": "A lookout on a merchant captain's tall ship",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a great antler-tipped hunting bow",
-  "keepsake": "a tarnished silver stag button on a cord",
-  "work": "Marksman: shoots broad-headed arrows through a row of swinging iron rings"
+  "jobPiece": "a broad teakwood ship's bow",
+  "keepsake": "a small brass whistle on a cord"
  },
  {
   "kind": "thrall",

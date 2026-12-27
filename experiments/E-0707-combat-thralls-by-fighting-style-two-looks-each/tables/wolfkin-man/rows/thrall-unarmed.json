@@ -4,46 +4,46 @@
   "group": "thrall-unarmed",
   "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-unarmed-1",
-  "name": "Wolfkin harbour kick-fighter thrall",
+  "name": "Wolfkin galley-racer thrall",
   "archetypeFamily": "rival",
-  "twist": "A competitive wolfkin kick-fighter who loves hard training and always asks for a stronger opponent.",
-  "personality": "competitive, tireless, proud, hardy",
-  "expression": "eager, fanged grin, bright challenging eyes",
-  "face": "a sharp, handsome adult wolf's face with vivid red fur, a cream muzzle and throat, keen sea-blue eyes with dark rims, slanted dark-red brows, and a small steel ring in his right ear; a short spiked white head tuft growing out of his crown fur between the ears",
+  "twist": "A driven wolfkin oarsman who fights bare-knuckled and gladly trains harder than any of his rivals.",
+  "personality": "driven, competitive, hardy, proud, honest",
+  "expression": "eager, challenging grin, eyes bright and fixed",
+  "face": "a keen, good-looking young adult wolf face with golden-brown fur and a clean white muzzle, vivid sea-blue eyes, straight dark-gold brows, alert upright ears with pale inner fur; a short navy-blue crop of hair growing out of his crown fur, brushed forward",
   "body": "hunk",
-  "bodyText": "hunk furry build, lean-waisted and athletic, vivid red fur, a cream furry chest and stomach, hard abs, long powerful thighs and calves, a full red tail with a cream tip",
+  "bodyText": "hunk furry build, a rower's broad back and strong shoulders, golden-brown fur, a white furry chest, crisp abs, powerful thighs, a full golden-brown tail with a white tip",
   "heightCm": 183,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "crossed canvas chest straps over bare skin, striped fighting tights",
-  "clothes": "two wide dirty-white canvas straps crossing in an X over his bare chest and back, frayed at the edges, his shoulders, arms and abs bare; long close-fitting cotton fighting tights in faded-teal and old-yellow vertical stripes, worn pale at the knees, a flat teal waistband, scuffed iron-plated shin guards strapped over the tights, bare paws",
+  "clothingSubtype": "cropped rowing top with knee breeches, bare midriff",
+  "clothes": "a cropped sleeveless knit rowing top, its left half faded red and its right half worn white, ending just below his pecs with an unravelling hem, snug worn-white cotton knee breeches fitted close across the front, patched in red at one knee, a flat rope-tan waistband with nothing hanging from it; abs and arms bare, bare paws",
   "palette": [
    [
-    "faded teal",
-    "#3f8583"
+    "faded red",
+    "#B04A42"
    ],
    [
-    "old yellow",
-    "#cdb04a"
+    "worn white",
+    "#DEDAD0"
    ],
    [
-    "dirty white",
-    "#d6d0c2"
+    "rope tan",
+    "#B0926A"
    ]
   ],
-  "kit": "no weapon in hand, only his trained high kicks and a pair of scuffed iron-plated shin guards",
-  "variant": "armoured high kicks",
+  "kit": "bare knuckles and oar-hardened palms, trained for long hooking punches and spinning backfists",
+  "variant": "bare-knuckle boxing",
   "disposition": "Masochistic",
-  "before": "A harbour kick-fighter who always finished second",
+  "before": "An oarsman who raced galleys for his city",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "A broad flat iron collar with a smooth, plain front sits round his neck, short dark chains from its sides hold an iron cuff on each wrist up close to it, and one more chain joins the cuffs above the canvas straps.",
-  "jobPiece": "iron-plated shin guards",
-  "keepsake": "a faded yellow cloth band tied round his left thigh over the striped tights",
-  "lowerGarment": "long close-fitting cotton fighting tights in faded-teal and old-yellow vertical stripes",
-  "mark": "",
-  "work": "Gladiator: kicks through stacked boards, then calls out the strongest fighter there"
+  "restraint": "A broad flat iron collar sits round his neck with an iron manacle on each wrist, both wrists chained up close to the collar by short dark chains that draw his flexed arms in against his chest, and a plain iron cuff on each ankle.",
+  "jobPiece": "bare fists",
+  "keepsake": "",
+  "work": "Gladiator: boxes one challenger after another and always asks for a harder bout",
+  "lowerGarment": "snug worn-white cotton knee breeches fitted close across the front",
+  "mark": ""
  },
  {
   "kind": "thrall",

@@ -4,44 +4,44 @@
   "group": "thrall-crossbow",
   "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-crossbow-2",
-  "name": "Wolfkin crossbow-maker thrall",
+  "name": "Wolfkin bridge-builder thrall",
   "archetypeFamily": "craftsman",
-  "twist": "A proud wolfkin crossbow maker who trusts his own work and looks after it with care.",
-  "personality": "proud, careful, hardworking, honest",
-  "expression": "a small, satisfied smile with steady eyes",
-  "face": "a handsome adult German shepherd's face with sable fur, tan and black mixed, a black muzzle and tan cheeks, warm hazel-brown eyes under dark brows, tall upright black-edged ears; short sleek fur over his crown, no head hair",
+  "twist": "A dependable wolfkin bridge builder who shoots a heavy crossbow and takes pride in careful work.",
+  "personality": "dependable, careful, hardworking, modest, proud of his craft",
+  "expression": "a calm, focused look with a small satisfied smile",
+  "face": "handsome adult wolf face, grey-brown fur with cream brows and a clean cream muzzle, short copper hair swept back from his brow and growing out of his crown fur, steady moss-green eyes, upright dark-tipped ears",
   "body": "bara",
-  "bodyText": "solid bara furry build, sable fur with a black back and tan furry chest, huge pecs, sculpted abs, thick forearms, strong hands",
-  "heightCm": 187,
+  "bodyText": "massive bara furry build, grey-brown fur with a cream furry chest and belly line, broad heavy pecs, sculpted abs, thick climber's forearms, powerful thighs",
+  "heightCm": 189,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "bib-fronted work breeches over a clinging knitted undershirt",
-  "clothes": "snug walnut-brown wool work breeches with a high square bib that covers his abs and lower chest, held up by two broad shoulder straps with wooden buttons, dull-blue patches on both knees, over a close-knitted faded-mustard undershirt that clings to his big chest and arms, its long cuffs unravelling; sturdy brown hide ankle boots",
+  "clothingSubtype": "ribbed climbing tunic, tight breeches",
+  "clothes": "a faded slate ribbed wool climbing tunic stretched tight over his chest and abs, thick quilted shoulders with rust-orange stitching, long close sleeves darned at the elbows, a flat rust-orange woven belt with frayed edges, snug worn-tan breeches patched at one knee, scuffed brown hide climbing boots",
   "palette": [
    [
-    "faded mustard",
-    "#B8923C"
+    "faded slate",
+    "#63707C"
    ],
    [
-    "walnut",
-    "#5A4232"
+    "worn tan",
+    "#B39468"
    ],
    [
-    "dull blue",
-    "#6A7F99"
+    "rust orange",
+    "#B5653A"
    ]
   ],
-  "kit": "a hand-made crossbow with two strings and an oiled walnut stock, and a case of short bolts strapped to his right thigh",
-  "variant": "double-strung crossbow",
+  "kit": "a heavy line-throwing crossbow with a wooden rope reel under the stock and thick iron-headed bolts",
+  "variant": "line-throwing crossbow",
   "disposition": "Earnest worker",
-  "before": "A crossbow maker with a village workshop",
+  "before": "A bridge builder who shot ropes across deep gorges",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "One broad, dark iron cuff is locked round his left wrist over the knitted sleeve, with no chain on it.",
-  "jobPiece": "double-strung crossbow",
+  "restraint": "One broad, rough dark-iron cuff is locked round his left wrist over the sleeve, its surface plain and smooth, with no chain.",
+  "jobPiece": "line-throwing crossbow with rope reel",
   "keepsake": "",
-  "mark": "",
-  "work": "Marksman: knocks down rows of wooden shields with pairs of bolts"
+  "work": "Marksman: shoots a rope line cleanly through a row of hanging iron rings",
+  "mark": ""
  }
 ]

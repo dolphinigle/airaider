@@ -39,7 +39,9 @@
   "skin": "ruddy",
   "dress": "northern",
   "bodyHair": "standard",
-  "transform": "a huge, handsome honey-brown werebear with a massive muscular build, thick glossy fur, a golden-red mane, long dark claws and glowing amber eyes, the spruce kilt and claw necklace stretched to fit"
+  "transform": "a real, huge golden-brown bear with dark claws and amber eyes, the bear-claw necklace round its neck",
+  "form": "animal",
+  "animal": "Brown bear"
  },
  {
   "kind": "merc",
@@ -82,7 +84,9 @@
   "skin": "pale",
   "dress": "northern",
   "bodyHair": "standard",
-  "transform": "a broad, powerful grey werewolf with a heavy muscular build, a thick dark ruff and pale straw chest fur, long black claws, a bushy tail and bright yellow-green eyes, the open coat and patched trousers stretched to fit"
+  "transform": "a tall, handsome, muscular grey werewolf with a thick dark ruff, long black claws, a bushy tail and bright yellow-green eyes, upright in his own open grey coat",
+  "form": "anthro",
+  "animal": "Grey wolf"
  },
  {
   "kind": "merc",
@@ -124,7 +128,9 @@
   "skin": "very pale",
   "dress": "northern",
   "bodyHair": "none",
-  "transform": "a tall, regal white stag-man with a lean muscular build, short gleaming white fur, a flowing silver mane, sweeping silver antlers, dark hooves and icy blue eyes, the blue cloak and pearl tunic stretched to fit"
+  "transform": "a real, tall white stag with sweeping silver antlers and icy blue eyes",
+  "form": "animal",
+  "animal": "White stag"
  },
  {
   "kind": "merc",
@@ -166,6 +172,52 @@
   "skin": "fair",
   "dress": "northern",
   "bodyHair": "none",
-  "transform": "a burly black boar-man with huge shoulders and a big round belly, coarse glossy black bristles rising in a crest down the back, curved ivory tusks, heavy hooved feet and gentle blue eyes, the oak-tan leather jacket and red trousers stretched to fit"
+  "transform": "a feral boar beast, huge and hunched: a real boar's head, great curved tusks, bristling dark fur and hooves, the rags of his red trousers still on him",
+  "form": "feral",
+  "animal": "Boar"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-5",
+  "name": "Nordic werewolf raider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A wild Nordic raider who becomes a giant wolf at the full moon and never fights the change.",
+  "personality": "wild, hungry, loud, fearless",
+  "expression": "a hungry, sideways grin",
+  "face": "a Nordic face with wind-burned fair skin, broad high cheekbones and a strong straight nose; long wild ash-brown hair shaved at the sides, a full ash-brown beard, pale ice-blue eyes",
+  "body": "bara",
+  "bodyText": "a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs; blue rune tattoos down one arm",
+  "mark": "rune: blue rune tattoos down one arm",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "ragged",
+  "clothes": "a torn grey wool shirt, a dark wolfskin mantle, a wide studded hide belt, rough dark brown trousers, fur-topped boots",
+  "palette": [
+   [
+    "wolf grey",
+    "#6f7278"
+   ],
+   [
+    "dark brown",
+    "#3f2d22"
+   ],
+   [
+    "rune blue",
+    "#3c6fa8"
+   ]
+  ],
+  "kit": "bare fists",
+  "variant": "werewolf",
+  "work": "Survival: hunts in the snowy woods at night and brings back the biggest stag",
+  "heritage": "nordic",
+  "skin": "fair, weathered",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "form": "feral",
+  "animal": "Wolf",
+  "transform": "a feral werewolf, huge and hunched: a real wolf's head, thick dark grey fur, long claws, a bushy tail and burning yellow eyes, the rags of his trousers and belt still on him"
  }
 ]

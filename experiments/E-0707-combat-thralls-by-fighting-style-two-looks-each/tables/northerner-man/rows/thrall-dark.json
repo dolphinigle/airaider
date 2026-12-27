@@ -4,48 +4,48 @@
   "group": "thrall-dark",
   "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
   "id": "thrall-dark-2",
-  "name": "Nordic eclipse-scholar thrall",
+  "name": "Nordic cave-surveyor thrall",
   "archetypeFamily": "genius scientist",
-  "twist": "Shadows fascinate this brilliant Nordic scholar so deeply that he forgets meals, sleep and company.",
-  "personality": "brilliant, obsessive, intense, absent-minded",
-  "expression": "a wide, fascinated stare with slightly parted lips",
-  "face": "a striking adult Nordic face with very pale skin, a high broad forehead, a short straight nose, full lips and a square clean-shaven jaw; intense blue eyes ringed with dark shadows under heavy ash brows; untidy ash-white hair falling round the ears",
+  "twist": "Deep caves are the one great passion of this brilliant Nordic surveyor, who follows darkness anywhere.",
+  "personality": "brilliant, obsessive, curious, intense",
+  "expression": "a fixed, fascinated stare with a faint eager smile",
+  "face": "a handsome adult Nordic face with very pale skin, high sharp cheekbones, a long slim nose and fine straight brows; intense light-violet eyes; wavy silver-blond hair gathered in a small knot with loose strands at the temples, and a short pale goatee",
   "body": "hunk",
-  "bodyText": "tall, well-built hunk with firm pecs, defined abs, strong shoulders and a trim waist, very pale skin all over",
+  "bodyText": "tall hunk build with a firm full chest, broad shoulders, a trim waist and strong climber's arms, very pale skin",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a smoke-black wool scholar's gown torn off raggedly at the hip, bound snug to the chest and waist with stale-mustard strips of its own lining, a low open neckline showing the collarbones, narrow sleeves frayed at the wrists, close parchment-coloured linen trousers and flat black cloth shoes",
+  "clothes": "a sleeveless cave-slate wool blanket tunic with a high plain neck, fitted smooth over the chest and waist and fastened down the back with wooden toggles, its armholes and hip-length hem frayed, bare arms, narrow limestone-coloured trousers with one patched thigh, faded-rust cloth wraps from ankle to knee, flat cloth shoes",
   "palette": [
    [
-    "smoke black",
-    "#383638"
+    "cave slate",
+    "#4a5058"
    ],
    [
-    "stale mustard",
-    "#a88b3e"
+    "limestone",
+    "#c9c2b0"
    ],
    [
-    "parchment",
-    "#cfc3a4"
+    "faded rust",
+    "#96583f"
    ]
   ],
-  "kit": "a floating head-sized orb of pure black shadow, rimmed with a thin pale ring of eclipse light",
-  "variant": "eclipse shadow orb",
+  "kit": "a fist-sized jagged black cave crystal that swallows the light around it in curling shadow",
+  "variant": "black cave crystal",
   "heritage": "nordic",
   "skin": "fair, very pale",
-  "dress": "western",
+  "dress": "northern",
   "bodyHair": "none",
   "disposition": "Obsessive",
-  "before": "A scholar who studied eclipses at a university",
+  "before": "A surveyor who mapped deep northern caves",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "very light",
-  "restraint": "A thin rough hide collar is tied at the back of his neck with cord, its front smooth and plain.",
-  "jobPiece": "a floating black eclipse orb",
+  "restraint": "A thin rough hide collar is tied round his neck with a short cord at the back.",
+  "jobPiece": "a black cave crystal",
   "keepsake": "",
-  "work": "Mage: darkens the tower's dome with false eclipses to study how spells change"
+  "work": "Mage: draws stray curses out of old relics into his black crystal"
  }
 ]

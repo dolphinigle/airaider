@@ -4,47 +4,47 @@
   "group": "thrall-crossbow",
   "job": "Crossbow (Ranged fighting style of a combat thrall: a gladiator)",
   "id": "thrall-crossbow-2",
-  "name": "European toll-tower guard thrall",
+  "name": "European vineyard-owner thrall",
   "archetypeFamily": "lazy slacker",
-  "twist": "Nothing hurries this drowsy European toll guard, who yawns at the crowd and shoots perfectly well.",
-  "personality": "drowsy, unhurried, easygoing, quietly skilled",
-  "expression": "half-lidded eyes and a slack, sleepy half-smile",
-  "face": "a European face with fair skin, a rounded strong jaw, a short broad nose and full lips; sleepy half-lidded green eyes under loose, straight brows; messy chin-length dark-blond hair falling across one cheek; half-grown dark-blond stubble",
+  "twist": "An idle, good-humoured European vineyard owner who takes captivity calmly and never rushes a shot.",
+  "personality": "idle, good-humoured, calm, unhurried",
+  "expression": "half-closed eyes, a lazy, contented smile",
+  "face": "a handsome European face with fair skin, full cheeks, a rounded straight nose and soft dark brows; loose dark-brown waves parted in the middle and falling to the jaw, a small pointed beard with a slim moustache; sleepy pale-blue eyes",
   "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, a thick chest and solid arms, fair skin with a soft pink flush",
+  "bodyText": "big musclegut build with a heavy chest, thick arms and a big round belly, smooth fair skin, broad thighs",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 178,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "long cloth-covered brigandine",
-  "clothes": "a faded-mustard cloth brigandine to mid-thigh, its rows of steel rivets bleeding rust spots into the cloth, buckled shut down the front over chest and belly, a loose rust-brown hide belt slung under the belly, baggy dove-grey linen sleeves with one frayed cuff, loose grey trousers, slouched brown boots",
+  "clothingSubtype": "breastplate with belly plate and flared plate skirt",
+  "clothes": "a dulled blue-steel breastplate buckled shut over his chest, a smooth round belly plate below it with one shallow dent, a short flared skirt of overlapping plates, puffed wine-purple wool sleeves faded at the shoulders and gathered at the wrists, a soft old-cream collar, close old-cream hose with a darned knee, low brown shoes",
   "palette": [
    [
-    "faded mustard",
-    "#b48f3e"
+    "dulled blue steel",
+    "#56657a"
    ],
    [
-    "rust",
-    "#8a4b2f"
+    "faded wine purple",
+    "#744a66"
    ],
    [
-    "dove grey",
-    "#a5a4a2"
+    "old cream",
+    "#dccfb4"
    ]
   ],
-  "kit": "a sturdy crossbow with an iron foot stirrup and a plain beech stock, and a squat belt quiver of bolts",
-  "variant": "foot-stirrup crossbow",
+  "kit": "a sporting crossbow with a side lever and a carved walnut stock, and a small case of bolts",
+  "variant": "side-lever sporting crossbow",
+  "work": "Marksman: knocks wooden apples off tall posts, resting between shots",
   "heritage": "european",
   "skin": "fair",
   "dress": "western",
   "disposition": "Unruffled",
-  "before": "A toll-tower guard on a quiet mountain road",
+  "before": "A vineyard owner with a quiet country estate",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a foot-stirrup crossbow",
-  "keepsake": "",
-  "work": "Marksman: knocks down a row of wooden shields with lazy, perfect crossbow shots"
+  "jobPiece": "a side-lever sporting crossbow",
+  "keepsake": ""
  }
 ]

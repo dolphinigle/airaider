@@ -49,20 +49,20 @@
   "group": "thrall-two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
   "id": "thrall-two-handed-graceful-2",
-  "name": "Catkin sword-dancer thrall",
+  "name": "Catkin villa-guard thrall",
   "archetypeFamily": "lecher",
-  "twist": "Warm and teasing, this catkin sword dancer enjoys arena life, good company and an admiring look.",
-  "personality": "flirtatious, warm, playful, contented",
-  "expression": "a lazy, inviting smile with half-lowered eyes",
-  "face": "a seductive adult jaguar's face with deep golden fur and crisp black rosettes, a cream muzzle, a dark nose, a strong smooth jaw, warm honey-gold eyes and one gold hoop earring; long wavy black hair gathered in a low tail behind his ears",
+  "twist": "A warm, flirtatious catkin villa guard who enjoys his comfortable captivity and winks at everyone.",
+  "personality": "flirtatious, warm, contented, pleasure-loving, confident",
+  "expression": "a slow, inviting smile with one eye closed in a wink",
+  "face": "a handsome adult lion face with rich russet fur, a cream muzzle and chin, a dark brown nose, a small gold ring in the left ear and warm honey-gold eyes under relaxed brows; a long, wavy black mane falling past his shoulders",
   "body": "hunk",
-  "bodyText": "athletic hunk furry build, firm chest, trim waist, strong dancer's thighs, deep golden fur with black rosettes, cream furry belly, a long spotted tail",
+  "bodyText": "tall, muscular hunk furry build, wide bare shoulders, a strong tapering back, a narrow waist, russet fur with a cream furry chest, a long black-tufted tail",
   "mark": "",
-  "heightCm": 180,
+  "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open back and sides",
-  "clothes": "a hip-length faded burgundy silk dance tunic, high-necked and sleeveless, its back and both sides cut open to the waist over his bare golden fur, tarnished-gold braid fraying along the edges, loose dusky-cream trousers darned at one knee and gathered into burgundy ankle cuffs, worn flat burgundy slippers",
+  "clothingSubtype": "sleeveless with a bare back",
+  "clothes": "a faded burgundy brocade halter waistcoat with a deep neckline, buttoned snugly down the front, its two straps tied behind the neck, shoulders, arms and whole back bare, tarnished-gold thread fraying along the hem; slim dusky-cream breeches rubbed thin at the knees, flat burgundy cloth slippers",
   "palette": [
    [
     "faded burgundy",
@@ -77,16 +77,16 @@
     "#d8c7a4"
    ]
   ],
-  "kit": "a long two-handed moon sabre with a curved, broad-tipped blade and a red tassel at the pommel",
-  "variant": "two-handed moon sabre",
+  "kit": "a slim two-handed sword with a forked swallow-tail tip and a long burgundy cord-wrapped grip",
+  "variant": "swallow-tail two-hander",
   "disposition": "Content in slavery",
-  "before": "A banquet sword dancer in a rich merchant city",
+  "before": "A guard at a queen's hot-spring villa",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin brown rawhide collar sits loosely round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a tasselled two-handed moon sabre",
+  "restraint": "A thin, soft hide collar sits loosely round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a slim two-handed sword",
   "keepsake": "",
-  "work": "Gladiator: dances through each bout with sweeping sabre turns and flirts with the front rows"
+  "work": "Gladiator: catches his rival's blade in the forked tip and twists it away"
  }
 ]
