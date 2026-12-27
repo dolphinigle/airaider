@@ -1,0 +1,6 @@
+"""Do the styles really differ?  python3 side.py t1-l <style> ...   the smithy and the cookhouse of each, side by side, read by Haiku"""
+import sys, os, glob; from PIL import Image; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, glob.glob(H + '/../E-0674-*')[0]); import look as L, words as T
+w, S = sys.argv[1], sys.argv[2:]; I = []
+for s in S: im = Image.open(f'{H}/raw/pics/{s}-{w}.png').convert('RGB').resize((1536, 1029)); c = Image.new('RGB', (1200, 298)); c.paste(im.crop((206, 58, 801, 355)), (0, 0)); c.paste(im.crop((206, 382, 801, 679)), (605, 0)); I.append(c)
+o = Image.new('RGB', (1200, 304*len(I))); [o.paste(c, (0, 304*k)) for k, c in enumerate(I)]; o.save(f'{H}/raw/shots/side-{w}.png')
+print(L.ask([f'{H}/raw/shots/side-{w}.png'], 'Rows of the same two game rooms, each row meant to be a different art style. For each row from the top: what medium does it look like, has it dark outlines (yes, thin, no), are its shadows hard, soft or solid black, how much small detail (little, middle, much). Then: how different are the rows from each other, 1 (the same style) to 10 (plainly different media), and which two are closest? The styles asked for were, in order: ' + ' // '.join(T.STYLES[s][1]+': '+T.STYLES[s][2] for s in S) + ' How well does each row follow its words, 1 to 10?'))

@@ -568,5 +568,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0688](E-0688-building-icons-for-v6-each-building-as-a-small-island-at-six/) | "Building icons for v6: each building as a small island at six tiers, a pilot of ten" | lab | done | "They draw well at the first try, but cannot be read at the size of an icon (point 2847); the Jobs screen uses the plain icons." | 2026-12-26 |
 | [E-0689](E-0689-what-a-merc-says-at-each-curio/) | What a merc says at each curio | lab | running |  | 2026-12-27 |
 | [E-0690](E-0690-end-the-week-for-v6-what-needs-you-before-the-week-ends-as-a/) | End the week, for v6: what needs you before the week ends, as a clickable mock (concept art) | lab | running |  | 2026-12-27 |
-| [E-0691](E-0691-how-the-fort-s-rooms-look-in-the-finished-frame/) | How the fort's rooms look in the finished frame | sim | planned |  | 2026-12-27 |
+| [E-0691](E-0691-how-the-fort-s-rooms-look-in-the-finished-frame/) | How the fort's rooms look in the finished frame | sim | running |  | 2026-12-27 |
 <!-- index:end -->
