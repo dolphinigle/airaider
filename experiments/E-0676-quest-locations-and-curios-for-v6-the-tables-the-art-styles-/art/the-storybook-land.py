@@ -9,7 +9,7 @@ R = {
 "Half-drawn town": "A white, empty place where houses, trees and a church tower are only thin pencil lines, some of them half rubbed out. A giant pencil and crumbs of eraser.",
 "Cottage of seven beds": ("A low, cosy wooden cottage with seven short, broad beds in a row, a pickaxe and a red cap hanging above each. Patchwork quilts, and seven mugs on a shelf.", "the fire in a small stone hearth"),
 "Crumpled paper cave": ("A deep cave of crumpled dark blue paper, with light shining through hundreds of cut-out stars. Pointed folds of paper like hanging rocks, and a silver paper moon.", "light through the cut-out stars"),
-"Torn page edge": "A land of thick yellowed paper that ends in one long ragged tear, with paper scraps floating over bright white nothing. Curled paper edges and a few torn paper trees.",
+"Torn page edge": ("The edge of a land of thick yellowed paper: right behind the ground, from the left side to the right side, the paper is torn off in one long ragged tear, and beyond it there is nothing but bright white, with paper scraps floating in it. Curled paper edges and a few torn paper trees.", "soft, even daylight", "bright empty white"),
 "Pop-up castle": "A giant pop-up castle of white card with golden roofs, standing up from the fold of an open book. Folded towers, paper flags and a paper drawbridge on strings.",
 "Paper throne hall": ("A high hall folded out of golden paper, with red paper banners and a throne like an open paper fan. Pleated paper pillars and chains of cut-out crowns.", "glowing paper lanterns"),
 }

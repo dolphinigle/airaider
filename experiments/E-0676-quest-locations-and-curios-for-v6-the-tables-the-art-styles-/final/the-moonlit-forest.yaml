@@ -167,14 +167,14 @@ curios:
   rooms: [Trees like wolves, Road of black stripes]
   after: The stump stands there alone, with one small plain shadow.
 - name: Woman with a moon mirror
-  concept: "A wolfkin woman turning a round mirror, its moonbeam falling on a thin guard, one half of whom is already a huge werewolf."
+  concept: "A wolfkin woman turning a round mirror, its moonbeam falling on a grey-bearded guard, one half of whom is already a huge werewolf."
   kind: person
   skills:
   - [Ranged, "throws a big ball of mud at the mirror", Attack]
   - [Cooking, "throws a pot of thick brown gravy over the mirror", Work]
   holds: ["danger: next fight harder"]
   rooms: [Ledge over the fog, Moon-facing flowers]
-  after: "The mirror is brown and dull all over, and the thin guard sits there in half a pair of trousers."
+  after: "The mirror is brown and dull all over, and the grey-bearded guard sits there in a torn coat."
 - name: Werewolf in torn suit
   concept: A huge werewolf in the rags of a fine suit, chained between two stone posts, slashing with his long claws at everybody who goes by.
   kind: person
