@@ -48,6 +48,8 @@ The bonuses of the Garden, Guild Hall, Archery Range, Exhibit Room and Arena, an
 
 The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithet; Parlor: blueprints; Weapon Room: traits met).
 
+**Every path pays the same (point 2998, the designer).** *Claude's:* 3 points, so any 20 paths reach 100 and all 42 reach 166. This replaces round 8's 2 and 5.
+
 **Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.
 
 ## Next

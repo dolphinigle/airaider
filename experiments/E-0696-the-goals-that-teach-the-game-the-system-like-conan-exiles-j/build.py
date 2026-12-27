@@ -44,7 +44,7 @@ bad+=[('names a tier before tiers are taught',[p[0] for p in P for m in re.finda
 at={}; [at.setdefault(o,p[0]) for p in PATHS for _,o in p[4] if o]; Q={p[0]:p for p in PATHS}; reach=set()
 while (new:={p[0] for p in PATHS if set(p[2].split())<=reach}-reach): reach|=new
 bad+=[('path without 3 to 5 steps',[p[0] for p in PATHS if not 3<=len(p[4])<=5]),('step of nothing',[o for o in at if o not in N]),('single step lost',[i for i in N if i not in at and i not in GONE]),('path never opens',[i for i in Q if i not in reach]),('path id twice',[i for i,n in collections.Counter(p[0] for p in PATHS).items() if n>1]),('family unknown',[p[0] for p in PATHS if p[0][0] not in dict((f[0],1) for f in FAM)])]
-pts=lambda h:sum(5 if p[3] else 2 for p in PATHS if p[3]==h); bad+=[('points',[pts(0),pts(1)] if (pts(0),pts(1))!=(60,60) else [])]
+top=40+3*len(PATHS); bad+=[('points far from 160',[top] if not 155<=top<=170 else [])]
 to=lambda i:at.get(i) or at[N[i][3].split()[0]]
 for t,x in bad:
     if x: print('WRONG',t,x)

@@ -1099,7 +1099,7 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **A menu of its own, and each card explains its subject** (point 2962): what Prestige is and what it is needed for, before any goal.
 - **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
 - Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Buildings, Farmland, Industry, Gold and the Market, **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
-- **About 42 paths of 3 to 5 steps each, and goals ARE the achievements** (points 2991, 2992): no second list. *Claude's, to be judged:* 30 ordinary paths at 2 points reach 100, 12 hard ones at 5 reach 160. The list: E-0696 `paths.py`.
+- **About 42 paths of 3 to 5 steps each, and goals ARE the achievements** (points 2991, 2992): no second list. **Every path pays the same** (point 2998); *Claude's:* 3 points, so any 20 reach 100 and all 42 reach 166. The list: E-0696 `paths.py`.
 - Open: the trees, the points a path, the name, a gift now as well. Concept art to do: the goal at the top right, the menu. There are no other achievements (point 2992; FT-002 is closed).
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes

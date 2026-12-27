@@ -68,7 +68,7 @@ const RULES=[
 ['Families of paths','Each family is a tree. A path has three to five steps, done in any order.','yours; any order: mine'],
 ['A finished path opens the next','In week 1 there are two: the first quest and the first famous place.','yours; which two: mine'],
 ['Goals are the achievements','There is no second list. The hard paths at the ends of the trees do that job.','yours'],
-['Points','You start with 40. The 30 ordinary paths pay 2 each and bring you to your target of 100. The 12 hard ones pay 5 each and bring you to 160. Whoever keeps no thralls can make it up with a hard path or two.','40, 100, 160: yours; 2 and 5: mine'],
+['Points','You start with 40. Every path pays 3, hard or not. Any 20 paths bring you to your target of 100, and all '+P.length+' to '+(40+3*P.length)+'. So nobody has to keep thralls to reach 100.','the same for all: yours; 3: mine'],
 ['A path pays once','Its points count in every later playthrough.','yours'],
 ['Every step counts, also when it was done before','The game remembers every deed from week 1. Build a Prison before its path is open, and that step is already done when the path opens. If all its steps are done, it pays at once.','yours'],
 ['Steps stay done in every later playthrough','Not only finished paths, but single steps too. A path begun in one company goes on in the next, and the tree stays as open as you left it.','yours'],
@@ -78,8 +78,8 @@ const RULES=[
 ['Show me','A button at the goal goes to the right place and lights it up.','mine'],
 ['One event stays','The first autumn’s event still explains winter.','yours']]
 const N=Object.fromEntries(P.map(p=>[p[0],p])),fam=p=>p[0][0],FN=Object.fromEntries(FAM.map(f=>[f[0],f[1]])),done=new Set;let play=false
-const ne=p=>p[2]?p[2].split(' '):[],up=p=>ne(p)[0],pt=p=>p[3]?5:2,open=p=>ne(p).every(i=>done.has(i)),roots=k=>P.filter(p=>fam(p)===k&&(!up(p)||N[up(p)][0].charAt(0)!==k)),after=k=>{const r=roots(k)[0];return up(r)?'opens after “'+N[up(r)][1]+'”':'open in week 1'}
-const node=p=>{const o=open(p),d=done.has(p[0]);const al=ne(p).slice(1).map(i=>`<small>also needs “${N[i][1]}”</small>`).join('');if(play&&!o)return `<div class="nd"><button class="card shut ${p[3]?'hard':''}" disabled><b>${p[1]}</b>${p[3]?'<small class="pt">Hard, 5 points</small>':''}not open yet${al}</button></div>`
+const ne=p=>p[2]?p[2].split(' '):[],up=p=>ne(p)[0],pt=p=>3,open=p=>ne(p).every(i=>done.has(i)),roots=k=>P.filter(p=>fam(p)===k&&(!up(p)||N[up(p)][0].charAt(0)!==k)),after=k=>{const r=roots(k)[0];return up(r)?'opens after “'+N[up(r)][1]+'”':'open in week 1'}
+const node=p=>{const o=open(p),d=done.has(p[0]);const al=ne(p).slice(1).map(i=>`<small>also needs “${N[i][1]}”</small>`).join('');if(play&&!o)return `<div class="nd"><button class="card shut ${p[3]?'hard':''}" disabled><b>${p[1]}</b>${p[3]?'<small class="pt">Hard, 3 points</small>':''}not open yet${al}</button></div>`
  const k=P.filter(x=>up(x)===p[0]&&fam(x)===fam(p)),out=[...new Set(P.filter(x=>up(x)===p[0]&&fam(x)!==fam(p)).map(x=>FN[fam(x)]))]
  return `<div class="nd"><${play?'button data-i="'+p[0]+'"':'div'} class="card ${d?'done':''} ${p[3]?'hard':''}"><b>${p[1]}</b><small class="pt">${p[3]?'Hard, ':''}${pt(p)} points</small><ul>${p[4].map(s=>`<li>${s[0]}</li>`).join('')}</ul>${play?'':al}${out.length?`<small>also opens ${out.join(', ')}</small>`:''}</${play?'button':'div'}>${k.length?'<div class="kids">'+k.map(x=>'<div class="kid">'+node(x)+'</div>').join('')+'</div>':''}</div>`}
 function draw(){
