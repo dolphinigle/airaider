@@ -1084,7 +1084,7 @@ The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc ar
 
 ## FT-132 — v6: goals at the top right teach the game (the tutorial), like Conan Exiles
 
-**Status:** for Early Access; not designed; name open · **Reported:** 2026-12-25 (D-1103 point 2566)
+**Status:** for Early Access; the design is proposed, waiting for the designer (point 2958; [E-0696](../experiments/E-0696-the-goals-that-teach-the-game-the-system-like-conan-exiles-j/README.md), https://claude.ai/artifact/RAiJ7qvXkuPSptBpxCmKyG); name open · **Reported:** 2026-12-25 (D-1103 point 2566)
 
 The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form of Achievements, like conan exiles. i.e., you have the "goals" on the top right that when done gives you achievement. For example, an achievement path can be to gain prestige. the first goal is build a prestige building, then staff it, etc." and "they, like the ACTUAL achievmeents, rewards character creation points, in a mini roguelite way".
 

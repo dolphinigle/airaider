@@ -1,0 +1,31 @@
+---
+id: E-0696
+title: "The goals that teach the game: the system, like Conan Exiles' Journey"
+date: 2026-12-27
+status: running
+type: research
+question: How do the goals at the top right teach the game, what are the paths, and what do they pay?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+FT-132 (point 2566) wants goals at the top right in place of a tutorial, like Conan Exiles; point 2958: the design first, then the concept art. What are the rules and the paths?
+
+## Setup
+
+`page.html` is the design page with a try-out on the accepted fort picture (`fort-3-starter.jpg`); copied to `raw/page/index.html` with `fort.jpg` and `mw.woff2`. `node look.mjs` (from this folder, through the heavy lock) plays the try-out and takes the pictures. Live: https://claude.ai/artifact/RAiJ7qvXkuPSptBpxCmKyG
+
+Games read: Conan Exiles before and after its 2023 rework (from players' forum posts; its wiki pages refused to load), Against the Storm, Terraformers, Fallout Shelter. Links on the page's last tab.
+
+## Result
+
+Round 1, waiting for the designer. **What Conan teaches:** its theme cards teach new players better than the old chapters; the complaints about them are that a step done before the card was picked does not count, that steps go in order, and that only the picked card moves. So here everything counts at any time.
+
+**Claude's proposal:** twelve paths (Prestige, the first quest, food and drink, hiring, Morale, workshops, the first winter, side quests, harder quests, growing a merc, captives, the neighbours), three written out; 5 points a path; no gift in the running game; an unfinished path starts anew with a new company, a finished one stays.
+
+## Next
+
+The designer's word on the name, the gift and the twelve; then the other nine paths' goals; then the concept art (top right, the page, a finished path).

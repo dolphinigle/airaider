@@ -573,4 +573,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0693](E-0693-starting-a-new-company-the-system-the-points-and-a-playable-/) | Starting a new company: the system, the points, and a playable try-out | sim | done | No. A roll as in the game is worth about 58 points in the middle and 100 at the best of 20; the designer keeps free rolls and lets creating start at 40, aim for 100 and stretch to 160. | 2026-12-27 |
 | [E-0694](E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/) | "Starting a new company: the first concept pictures, the artist's own ideas" | lab | done | "All accepted (point 2954): the title screen, seven steps, the opening story." | 2026-12-27 |
 | [E-0695](E-0695-tickets-waiting-for-v6-the-unopened-recruits-captives-and-re/) | Tickets waiting, for v6: the unopened recruits, captives and relics, as concept pictures | lab | running |  | 2026-12-27 |
+| [E-0696](E-0696-the-goals-that-teach-the-game-the-system-like-conan-exiles-j/) | "The goals that teach the game: the system, like Conan Exiles' Journey" | research | running |  | 2026-12-27 |
 <!-- index:end -->

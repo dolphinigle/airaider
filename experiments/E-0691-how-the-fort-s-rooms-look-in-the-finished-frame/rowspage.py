@@ -13,11 +13,11 @@ def main(out):
     for b, g in [(b, g) for b in order for g in (0, 1) if not g or (b, 1) in U]:
         T = []
         for t in range(1, 5):
-            r = (U if g else R)[b, t]; h = hexof(r['walls']); h or bad.append((b, t, r['walls'])); T.append([r['name'], r['space'], [[x, p, W.WHERE[p]] for x, p in r['big']], r['walls'], h or '#888', r['people'], ', '.join(r['things']), r['mood'], r['doors'], r['size'], r['top'], r['how'], r['front'], r['fk'], r['men'], r['open'], r.get('win', r['open'] == 'glass')])
+            r = (U if g else R)[b, t]; h = hexof(r['walls']); h or bad.append((b, t, r['walls'])); T.append([r['name'], r['space'], [[x, p, W.WHERE[p]] for x, p in r['big']], r['walls'], h or '#888', r['people'], ', '.join(r['things']), r['mood'], r['doors'], r['size'], r['top'], r['how'], r['front'], r['fk'], r['men'], r['open'], r.get('win', r['open'] == 'glass'), r.get('fz', '')])
         D.append([b, T, g])
     C = collections.Counter(R[b, t]['big'][0][1] for b, t in R); print('sizes', collections.Counter(r['size'] or '-' for r in R.values()), sum(r['top'] for r in R.values())); print('unknown wall colours', bad); print(len(R), C.most_common()); print('underground', len(U), collections.Counter(r['big'][0][1] for r in U.values()).most_common(), collections.Counter(r['size'] or '-' for r in U.values())); print('largest share', max(C.values()), 'same four', [b for b in order if len({R[b, t]['big'][0][1] for t in range(1, 5)}) < 2])
     from PIL import Image; os.makedirs(out + '/p', exist_ok=True)
     import shutil
     for k in ['guild-hall-t3', 'shrine-t3', 'embassy-t4', 'market-t3', 'port-t1', 'watchtower-t1', 'prison-t2', 'kitchen-t2', 'war-room-t4', 'garden-t4-below']: shutil.copy(f'{W.H}/raw/shots/{k}-demo.webp', f'{out}/p/{k}.webp')
-    os.makedirs(out, exist_ok=True); h = open(W.H + '/rowspage.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False)); open(out + '/index.html', 'w').write(h); print(len(h)//1024, 'KB')
+    os.makedirs(out, exist_ok=True); h = open(W.H + '/rowspage.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False)).replace('/*SIGNS*/', ''.join('<div><dt>{}</dt><dd>{}</dd></div>'.format(b, x[0].upper()+x[1:]+'.') for b, x in (l.strip().split(' | ') for l in open(W.H+'/signs.txt') if '|' in l and l[0] != '#'))); open(out + '/index.html', 'w').write(h); print(len(h)//1024, 'KB')
 if __name__ == '__main__': main(sys.argv[1])
