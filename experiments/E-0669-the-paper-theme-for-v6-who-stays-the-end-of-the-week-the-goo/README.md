@@ -62,4 +62,6 @@ The one paper came out wholly brown: the prompt's "one ink, no colour at all" fo
 
 **Round 6 (point 2924):** new pieces as wide as the column (`prompts/thin-*`: 24 to 33 px high at 490 wide; `low-forest`, `low-land`), `mock/thin_plan.py a|b`, `prompts/week-one-4a.txt` (middle grown) and `-4b.txt` (middle loose, like the right).
 
+**Round 7 (point 2926): the middle in pieces, every woodcut in one hand.** The mismatch was real: the left's lines were about twice as thick, its leaves broad. One drawing of all ornaments at once (`prompts/hand-woodcuts.txt`) had one line but lost the places and the thinness. What worked: the left column alone (`prompts/hand-left.txt`), with the thin pieces shown AT THE SAME SCALE as the style (`mock/left_hand.py guide`), then `mock/left_hand.py plan` and the page (`prompts/week-one-5.txt`, `raw/pics/week-one-5.png`). Measured on the painting: lines 2.5 to 3.2 px and ink 175 to 189 (red) in every woodcut, left, middle and right.
+
 Not done: the working end-of-week screen (`week.html`) still has its older look, not the accepted picture's sheets and woodcuts; papers for tiers past 20.
