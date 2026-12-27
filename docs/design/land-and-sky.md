@@ -1,0 +1,89 @@
+# The land and the sky round the fort: how it is built
+
+What stands behind, under and over the fort in v6: how many layers, what OpenAI paints, what Godot makes. The look is the designer's word, "very good" (D-1103 points 3065, 3067, 3076). A working example is the tab "The sky" of [The land round the fort](https://claude.ai/artifact/TfyEr3ia6qsRdmaTD6KtTV) ([E-0700](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/README.md)). *Rows and rules marked (C) are Claude's proposals, not yet settled.*
+
+**In one line: OpenAI paints things that stand still, Godot makes everything that moves or changes.**
+
+## The layers, back to front
+
+| | Layer | Made by | Follows the camera |
+|---|---|---|---|
+| 1 | Sky: three colours, top to horizon | Godot | not at all |
+| 2 | Sun, moon, stars | Godot | not at all |
+| 3 | Clouds, two banks | OpenAI paints 12 cloud shapes once for the whole game; Godot tints, scatters and drifts them | almost not |
+| 4 | **Far land:** mountains, hills | OpenAI | 0.12 |
+| 5 | Mist | Godot | |
+| 6 | **Middle land:** groups of trees, a lake | OpenAI | 0.3 |
+| 7 | **Near land:** the meadow behind the fort, a few big trees | OpenAI | 0.6 |
+| 8 | Rain, snow, leaves in the air | Godot | with the near land |
+| 9 | **Ground:** a thin surface, the cut earth under it | OpenAI; Godot repeats it sideways, every other one turned over | 1 |
+| 10 | The fort and its rooms | done already (E-0674, E-0691), in spring and snow | 1 |
+| 11 | Weather touching the fort: splashes, drips, smoke | Godot | 1 |
+
+1 moves with the fort, 0 stands still. Going closer enlarges each layer by the same share, so the far land stays far and sharp.
+
+## What to ask OpenAI for
+
+**Four strips a country (far, middle, near, ground), each in four seasons.** Each is 3:1 on flat magenta, with no sky, cloud, mist or falling snow, in even midday light.
+
+1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes. About $0.11 a picture, an estimate.
+2. **A slice of the real fort with its people stands at the left of the near, middle and ground plans; it is cut off afterwards** (pt 3076). Without it, ferns came out taller than people.
+3. **Say sizes by those people:** grass to the ankles, ferns to the knees, bushes to the chest, a near oak three floors high, a middle tree one and a half; leaves as masses. The far land needs no slice.
+4. **Ground:** the plan is flat brown below the line of the fort's foot. The surface is a thin edge on that line; from there down it is solid earth, dark and calm (pt 3065).
+5. **Summer first. The other seasons are edits of the summer picture:** "every tree and stone keeps its place; only the season changes". They then fade into each other.
+6. **Checks by code:** the magenta share, the ground's line level, the outlines unmoved between seasons (95% or more the same area). Then one cheap look for sizes.
+
+The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, clouds).
+
+**How many.** The designer wants three to five views a country, by what they cost (pt 3065). *The way to get there (C):* the strips are separate, so any far land goes with any middle and any near land of its country. Two of each give 8 views, three give 27.
+
+| Of each strip, a country | Views a country | Pictures, 13 countries | About |
+|---|---|---|---|
+| 1 | 1 | 208 | $23 |
+| **2 (C: this one)** | 8 | 364 | $40 |
+| 3 | 27 | 520 | $57 |
+
+The ground is one a country. All countries are counted with four seasons; most need them (pt 3067), and one that does not costs less. A new company is dealt its view once and keeps it (C).
+
+## How the sky works
+
+**One set of values describes the whole air:** the sky's three colours, the clouds' colour and number, the wind, the mist, the light on the land, what falls and how much. Three things set it, in order:
+
+1. **The season** gives the clear sky: fresh blue in spring, deep blue in summer, pale gold at autumn's horizon, white-blue in winter.
+2. **The weather** covers it with its own colours.
+3. **The hour** darkens it. It is always day at the fort; when a week ends, one dusk, night and dawn pass in about 7 seconds (C).
+
+Godot glides from the old values to the new over a few seconds, so nothing ever jumps. A new weather is a row of numbers and needs no new picture.
+
+**The light:** one colour lies over land, ground and the fort's outside. Rooms keep their own light and nothing falls in them. At night the lit rooms and windows glow.
+
+**The weather is dealt once a week** from the country's list for that season, clear about half the time (C). It is looks and sound only; no rule of the game reads it (C). Winter's stop on food belongs to the calendar ([base.md](base.md)).
+
+| Weather | Sky and clouds | Mist | In the air | On the fort |
+|---|---|---|---|---|
+| Clear | the season's own, few clouds | thin, far only | petals in spring, leaves in autumn | smoke from the chimneys |
+| Rain | grey, full | some | rain | splashes on roofs and ground, drips from the eaves |
+| Downpour | dark grey, full | much | heavy rain | the same, stronger; puddles |
+| Thunderstorm | near black, fast | some | slanting rain | as rain; lightning lights the roofs |
+| Fog | pale, few | thick, over the near land too | nothing | lamps glow |
+| Snow | light grey, full | some | slow flakes | small puffs where flakes land |
+| Blizzard | white-grey, fast | thick | flakes flying sideways | snow blown off the roofs |
+| Sandstorm | brown-yellow, no clouds | thick, brown | sand flying sideways | flags stretched |
+| Ashfall | dark red-grey | some, grey | slow ash, a few embers | ash puffs |
+
+The snowy fort and snowy land show in winter only, so snow falls only in winter. Countries' weathers: E-0700 `lands.txt`, a draft.
+
+## What Godot has for it
+
+From Godot's own documentation (4.8, read 2026-12-27); not yet tried in our project.
+
+- **Rain bouncing off roofs: yes.** 2D particles can hit outlines (`LightOccluder2D`), and each hit can start a small splash (`SUB_EMITTER_AT_COLLISION`); the documentation names raindrops hitting the ground as a use. Each roof piece needs an outline.
+- **Parallax:** `Parallax2D`, with a speed for each layer and sideways repeat.
+- **Light:** `CanvasModulate` tints a whole layer group; `PointLight2D` for lamps and windows, `DirectionalLight2D` for the moon. Lights can be kept off chosen pictures, so rooms stay as they are.
+- **Sky, clouds, mist, swaying trees:** small shaders on plain rectangles and on the painted strips.
+
+**First thing to try in v6:** one roof, rain and splashes, on the graphics settings the game ships with.
+
+## Polish for v6, not in the demo (pt 3076)
+
+Splashes and drips; smoke and flags that bend with the wind; trees that sway; puddles; snow puffs; lightning on the roofs' edges; soft moving fog in place of the demo's flat veil; birds on clear days; the weather's sound ([sound.md](sound.md)). Settings: weather effects full, less or off, and lightning flashes off (C).

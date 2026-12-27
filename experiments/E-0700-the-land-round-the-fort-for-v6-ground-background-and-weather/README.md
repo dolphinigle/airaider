@@ -54,3 +54,9 @@ The designer: "the undergrounds are all drawn incorrectly" / "the first floor in
 - **Weak:** thick fog lies flat over the near trees (Haiku); no sandstorm, ash or blizzard made yet.
 
 **Price of the finals (estimate, not approved).** API, `gpt-image-2.6-sunburst` high, 3840x1280, the widest it makes: about $0.11 a picture (3072x2048 cost $0.112 in E-0439; this size not measured). A panorama is 3 strips x 4 seasons = 12; the ground is one a country x 4. 13 countries: 3 panoramas each = 520 pictures, about $57; 5 each = 832, about $92.
+
+### Round 4: the land at the fort's own size; the system's design (point 3076)
+
+The designer: "yes good HOWEVER in your demo, there are hug leaves on the floor making the fort looks weird. the ground also wrong." Cause: size, not resolution: round 3's strips were painted with nothing to show how big a person is (Haiku: ferns taller than people, flowers as big as heads). `scale.py plan` puts a slice of the real fort with its people at the left of the plan; `scale.py cut` takes it off. Near, middle and ground drawn again, 12 pictures, first try each; between seasons 95.7% or more the same area. The ground is now one tile, repeated and turned over. `cut.py` also takes out what the magenta left on bare twigs (8% of the winter near trees).
+
+**The design: [docs/design/land-and-sky.md](../../docs/design/land-and-sky.md)**, and the page's tab "How it works". Haiku still calls the big oak at the right large (about four floors); kept, a real oak's size.
