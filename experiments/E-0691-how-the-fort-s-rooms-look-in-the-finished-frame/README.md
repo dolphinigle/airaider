@@ -313,6 +313,11 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
 
+### Round 36: the Garden's visitors at their true size (point 3096)
+
+- They were about 14% of the picture tall, a few steps behind workers of 70%: toys. Three edits: bigger (they came out behind the railing, in mid-air), then in front of it. Now about 60% of the workers. `from_row.py` `folk()` says it for the Garden; the other nine rooms stay, the designer finds them fine.
+- **Haiku called the tiny ones "believable":** for size, ask for head and feet in % of the picture and compare with the workers, never "is it believable?". Say "the railing is behind them, their bodies cover it".
+
 ### Round 35: outdoors, half outdoors, indoors (point 3094)
 
 - **The cause:** `behind: out` was on 30 rows, and its words and its measure picture always gave the same thing: two loose bits of wall with a balcony between. It made the Cookhouse, Brewhouse, Alchemy Lab, Infirmary, Common Room, Warehouse and more half outdoors, all of one structure.
