@@ -4,7 +4,8 @@ import sys, re, rows as W, one_room as O, cast as C; from PIL import ImageDraw, 
 WIDE = {'s': 26, 'm': 34, 'h': 48, 'w': 66, '': 34}; O.SIZE['back'] = (78, 86)
 def slug(b, t, below=False): return f"{re.sub('[^a-z]+', '-', b.lower())}-t{t}{'-below' if below else ''}"
 def people(b): return [C.unit(u) for u in O.PLAIN][:C.HOUSED.get(b, 5)]   # the baseline five of the picture fed; the places are dealt for them
-def own(b): return C.five(b, C.cast())   # the room's own workers, for the demo
+CELL = [('orc-man--thrall-melee-3', 'idle'), ('easterner-man--thrall-cooking-1', 'idle'), ('wolfkin-man--thrall-smithing-3', 'idle'), ('northerner-man--artistry-4', 'idle')]   # who stands in the prison's pictures: plainly grown, fully clothed men, standing (round 51); never a figure that looks young or is lightly dressed among cuffs and chains
+def own(b): return CELL if b == 'Prison' else [('orc-woman--roguery-2', 'idle')]+C.five(b, C.cast())[1:] if b == 'Tavern' else C.five(b, C.cast())   # a tall barkeep: the small one leaning over the bar read as a child   # the room's own workers, for the demo
 BUST = 20   # the decoration's width, % of the room: as tall as a person (pt 2968)
 def width(u, h): q, px = C.sprite(*u); return q.width*.9*h*7.2/(185*px)/14.4   # % of the room
 def places(b, p, z, front, men, far=False, mid=False):   # [(x %, depth, facing)] for the five, and the decoration's x; greedy: each new one as far as it can from those already standing
@@ -38,14 +39,17 @@ def row(b, t, below=False):
     r['wide'] = z == 'w' and p in ('L', 'BL', 'R', 'BR'); r['oval'] = (66, 72) if r['wide'] and p[-1] == 'R' else (34, 72) if r['wide'] else None; r['oval'] or r.pop('oval')
     if r['open'] == 'open field': r.update(open='field', out=True)
     r['win'] = not below and bool(re.search('window|wall of glass', r['space']+' '+r['big']))   # its windows show flat magenta, whatever lies behind the room (round 48)
+    if (b, t) == ('Port', 4): r['open'] = 'cove'   # deep under the ground, on an underground river: no sea, no sky (pts 2258, 3207)
+    if (b, t) == ('Captive Yard', 4): r.update(mood='plain, quiet and guarded', walls=r['walls'] if below else 'plain white brick and black iron')
+    if b == 'Prison' and t == 4: r['mood'] = 'grim, hard and secure'   # a dungeon is never luxurious (round 51)
     if far_mid(r): r['deco'][0:3:2] = 20, 93   # a table runs down the middle: the decoration stands close to the left one, clear of the chairs (round 49)
-    r['folk'] = folk(b, t, below); r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
+    r['folk'] = folk(b, t, below); r['mark'] = 'none' if far or p in 'AS' or r['open'] in ('sea', 'cove') or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
 def far_mid(r): return r['open'] == 'far' and r['pos'][0] == 'B' and 'M' in r['where']
 def floor(r):   # which part of the floor stays empty; said once
     p = r['pos']; bare = "where they stand, bare down to the picture's bottom edge"
     if r['open'] == 'gate': return 'Keep the whole floor bare.'
     if r['fk'].startswith('bars'): return f"In front is a narrow strip of bare floor, then a wall across the whole picture with the cell's bars in it, as attached: {r['front']}. The bars are slim, nine or ten across, and run up past the top edge. The four stand behind them, on bare floor; beds and things stand along the back."
-    if r['fk']: return f"Near the front, its foot close to the bottom edge of the picture, stands {r['front']}, as big as the plain block in the attached picture and just where the block is. Nothing else stands near the front: the floor there is bare from the left edge of the picture to the right edge, no stool, no table; other things stand along the back."
+    if r['fk']: return f"Near the front, its foot close to the bottom edge of the picture, stands {r['front']}, as big as the plain block in the attached picture and just where the block is; its top is no higher than the block's, at a grown person's hip. Nothing else stands near the front: the floor there is bare from the left edge of the picture to the right edge, no stool, no table; other things stand along the back."
     if r['wide']: return f"Keep the front of the floor bare from side to side. The plain block shows the focal point's bulk, not its shape: close to us, three quarters of the picture wide, cut off by the {'right' if p[-1] == 'R' else 'left'} edge and the top."
     mark = '' if r['mark'] else " The round marks the focal point's spot, not its size."
     if far_mid(r): return f'Keep the floor on the left and right, {bare}; the middle third is for things.'
@@ -62,6 +66,8 @@ def fore(im, r):   # the front piece in the picture fed, over the people: plain 
         a, b = [int(v)*w//200 for v in r['fk'].split()[1:]]; f = y(87); d.rectangle([-9, f, w+9, h+9], fill=(205, 205, 205), outline=ink, width=4); [d.rectangle([q, -9, e, f], fill=(165, 165, 165), outline=ink, width=4) for q, e in ((-9, a), (b, w+9))]; [d.rectangle([a+(b-a)*k//10-5, -9, a+(b-a)*k//10+5, f], fill=(120, 120, 120), outline=ink, width=2) for k in range(1, 10)]; d.rectangle([a, f-14, b, f], fill=(120, 120, 120), outline=ink, width=2)
     else: z = {'s': 26, 'm': 36, 'h': 50, 'w': 84}[r['fz']]; q = r['where'][min(int(r['fk'][0]), len(r['where']))-1][-1]; c = z/2 if q == 'L' else 100-z/2 if q == 'R' else 50; d.rounded_rectangle([w*(c-z/2)/100, y(56), w*(c+z/2)/100, y(94)], 14, fill=(205, 205, 205), outline=ink, width=5)
 def words(x, r):   # the factions' banners are copied from a second picture, raw/pics/banners9.png (queue line: solo-x solo-x PIC:banners9)
+    if r.get('mood') == 'plain, quiet and guarded': x = x.replace('only a railing or low wall along the back', 'only the high iron fence along the back').replace('no ceiling, roof or beams in view', 'no ceiling in view')   # its shelter has a roof
+    if r.get('mood') in ('grim, hard and secure', 'plain, quiet and guarded'): x = x.replace("rich and luxurious castle", "strong castle").replace('Richly detailed. Vibrant colors.', 'Richly detailed. Clear colors.')+'Nothing here is rich: no gold, no ornament, no polish.\n'
     return x.replace('The attached picture is only a measure.', "The second attached picture shows the nine factions' banners: copy each one's color and its mark, all nine. The first attached picture is only a measure.").replace('in the attached picture', 'in the first attached picture').replace('No text, letters or numbers, no coats of arms: banners are plain cloth.', 'No text, letters or numbers.') if 'nine factions' in r['big'] else x
 if __name__ == '__main__':
     for a in sys.argv[1:]:
