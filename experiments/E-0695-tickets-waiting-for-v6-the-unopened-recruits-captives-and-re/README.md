@@ -31,3 +31,5 @@ One example, eight waiting, in two versions. `python3 mock/assets.py` gathers ac
 **Round 2:** "A is best but it should be its own page not a popup" (point 2947). Plan `mock/index.html#c`, prompt `page-c`, the round 1 painting attached for the hand (75 s): the paper fills the screen under the top bar, a carved strip at each edge, larger cards. Shown; waiting for the designer.
 
 Haiku found "75%" on the border of two small cards and the grey card pinkish: repainted (`page-c2`), only those three cards laid in (`mock/lay.py`) -> `raw/pics/page-c-final.png`, checked again, clean.
+
+**Round 3:** treasure chests on the same page (point 2949). Plan `mock/index.html#d`, prompt `page-d`; only the chests' part and the fifth card's last line (now "Elven Woods", so that no card says "Lootbox") laid in by `mock/lay2.py` -> `raw/pics/page-d-final.png`. The page is done once its name is picked (point 2950); then the reveal screen with chests.
