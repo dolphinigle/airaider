@@ -30,3 +30,14 @@ it('a loaded save\'s upgrades hold what they cost today; loading again changes n
   expect(prestigeInUse(g)).toBeGreaterThan(before);
   expect(costs(mendSave(structuredClone(g) as GameState))).toEqual(want);
 });
+
+it('D-1103 point 3143: a save that bought the Shrine\'s Incense owns Altar Fire, its switch, step and Prestige kept', () => {
+  const s = newGame({ seed: 5 }), b = (s.base.buildings['Shrine'] = makeBuilding('Shrine')), old = 'toggle:Incense', now = 'toggle:Altar Fire';
+  expect(treeOf('Shrine').some(n => n.id === now)).toBe(true);
+  b.nodes[old] = 1; b.toggles[old] = false; b.toggleLevels = { [old]: 4 };
+  s.base.prestige.entries = [{ id: 'x0', kind: 'upgrade', building: 'Shrine', node: old, label: 'Shrine: Incense', cost: 1, disabled: false, eff: 1, week: 1 }];
+  const g = mendSave(mendSave(structuredClone(s) as GameState)), h = g.base.buildings['Shrine']!;
+  expect([h.nodes[now], h.toggles[now], h.toggleLevels![now]]).toEqual([1, false, 4]);
+  expect([old in h.nodes, old in h.toggles, old in h.toggleLevels!]).toEqual([false, false, false]);
+  expect(g.base.prestige.entries[0]).toMatchObject({ node: now, label: 'Shrine: Altar Fire', cost: nodeCost('Shrine', treeOf('Shrine').find(n => n.id === now)!, 0).prestige });
+});

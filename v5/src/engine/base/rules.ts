@@ -53,6 +53,15 @@ export function repriceEntries(s: GameState): void {
     if (n) e.cost = nodeCost(e.building, n, copy ? Number(copy) - 1 : 0).prestige;
   }
 }
+/** D-1103 point 3143: an upgrade renamed since a save was made keeps what was bought (the node, its switch and step, its Prestige entry): building -> [old node, new node, its new name]. */
+const NODE_RENAMED: Readonly<Record<string, [string, string, string]>> = { Shrine: ['toggle:Incense', 'toggle:Altar Fire', 'Altar Fire'] };
+export function mendNodeNames(s: GameState): void {
+  for (const [building, [old, now, label]] of Object.entries(NODE_RENAMED)) {
+    const b = s.base.buildings[building];
+    for (const r of [b?.nodes, b?.toggles, b?.toggleLevels] as (Record<string, number | boolean> | undefined)[]) if (r && old in r) { r[now] = r[old]!; delete r[old]; }
+    for (const e of s.base.prestige.entries) if (e.building === building && e.node === old) { e.node = now; e.label = `${building}: ${label}`; }
+  }
+}
 /** D-1103 points 3025, 3056: a save from before today's gold levels, mended once. A building without toggles loses its levels and a good its own
  *  (production's are its buildings' now), their gold whole back; the other levels get the old price less today's back. goldLevelsV 1: a
  *  save from the few hours a good's levels cost 10 gold ×1.5 (its buildings' levels stay as paid). */
