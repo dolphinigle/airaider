@@ -153,13 +153,21 @@ The grass under the lake was painted in the middle layer (speed 0.3) and showed 
 - One check saw a "tower" on the mountains; the skyline's numbers and two closer looks found none.
 - **Weak:** the dark rock at the very bottom of the near piece starts in too straight a line (seen in most looks): break it up in its plan. The far lake shore is even and dense.
 
-### Round 17: a prettier far forest (point 3124). Waiting for the designer
+### Round 17: a prettier far forest (point 3124). Rejected (point 3126)
 
 The designer: "the forests are noticably less pretty than before." Round 16's plan was one dark even band and its words asked for trees all of one size; I had judged it by its fine detail. `forest.py` makes two plans, each with words asking for a lively forest ("not a wall", no two neighbours alike):
 - **A:** rows one behind another (pale blue, deep blue, green), groups with gaps, sunny sides of crowns, birches, clearings, a shore in bays, all as blocks.
 - **B:** only the outline and the shore; the inside in words.
 
 Two takes each, in the scene beside the old forest (Haiku, asked which is prettier, both orders): A1, A2 and B2 beat the old one both times, B1 once; round 16's once. A2 beat B2 both times. On the page: A (A2), B (B2), the old one. No gap or pink rim found, dragged to both ends, in fog and at night.
+
+### Round 18: the far forest from a short prompt (point 3126). Waiting for the designer
+
+"its prettier close by, but as a background the old one is far better"; "you overspec? pls read prompting guide". Rounds 16 and 17 used 326 to 381 words, listed every crown, birch and stone, and never said the picture is a far background. In numbers the old forest was calmer: brightness 68 against 88 to 101, middle contrast 12 against 16 to 18, big shapes 10 against 14 to 20.
+- **`short.py`:** what it is and that it is a far background layer; the plan has two flat shapes (forest, shore); "calm and simple"; one line of style, without "richly detailed". 93 words with the plan (P), 121 without any picture (W).
+- **Result:** brightness 66 to 80, middle contrast 11 to 12, as the old one; small contrast 10 against 21.
+- **Haiku cannot judge this:** it named the first picture in most pairs whatever it was. The designer's eye decides.
+- On the page: old, New A (P2), New B (W1, slid up to the waterline); and the mountains old and new, since the new hills are busier too (small contrast 20 against 13).
 
 ## Next, in an experiment of its own
 
