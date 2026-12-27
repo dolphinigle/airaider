@@ -161,13 +161,19 @@ The designer: "the forests are noticably less pretty than before." Round 16's pl
 
 Two takes each, in the scene beside the old forest (Haiku, asked which is prettier, both orders): A1, A2 and B2 beat the old one both times, B1 once; round 16's once. A2 beat B2 both times. On the page: A (A2), B (B2), the old one. No gap or pink rim found, dragged to both ends, in fog and at night.
 
-### Round 18: the far forest from a short prompt (point 3126). Waiting for the designer
+### Round 18: the far forest from a short prompt (point 3126). "still not as good" (point 3131)
 
 "its prettier close by, but as a background the old one is far better"; "you overspec? pls read prompting guide". Rounds 16 and 17 used 326 to 381 words, listed every crown, birch and stone, and never said the picture is a far background. In numbers the old forest was calmer: brightness 68 against 88 to 101, middle contrast 12 against 16 to 18, big shapes 10 against 14 to 20.
 - **`short.py`:** what it is and that it is a far background layer; the plan has two flat shapes (forest, shore); "calm and simple"; one line of style, without "richly detailed". 93 words with the plan (P), 121 without any picture (W).
 - **Result:** brightness 66 to 80, middle contrast 11 to 12, as the old one; small contrast 10 against 21.
 - **Haiku cannot judge this:** it named the first picture in most pairs whatever it was. The designer's eye decides.
 - On the page: old, New A (P2), New B (W1, slid up to the waterline); and the mountains old and new, since the new hills are busier too (small contrast 20 against 13).
+
+### Round 19: the whole Taiga as one picture, then three calls (point 3131). Step 1 waiting for the designer
+
+**Step 1:** `whole.py` puts the liked layers together on the full canvas (old mountains and forest, the one-piece front, a stand-in sky and lake); that is image 1, the layout; the accepted Taiga picture is image 2, the look. A short prompt (135 words). Codex, 1938 x 812, two takes, page tab "The Taiga, whole". Road at the Gate's line 46 and 50 (wanted 44). **Step 2, after the designer's pick:** front, middle and back, one call each, with the picked picture attached.
+
+A test begun just before (old forest and mountains repainted from their own pictures, `prompts/again-*`) was overtaken by this and not looked at.
 
 ## Next, in an experiment of its own
 
