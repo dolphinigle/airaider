@@ -133,7 +133,7 @@ The first plan cleared too little and left the old road's gravel at both sides; 
 - **Cut-out:** `cutnear.py` takes the pink off the crowns (23,091 dots to 2,935) and gives the meadow's front the ground strip's colour. **Weak:** a slight colour step at the grass edge, since the ground strip was painted for the other meadow.
 - Not tried: the other strips from blocks, the paid API, full size.
 
-### Round 14: near land and ground as one picture, from blocks (point 3117). Waiting for the designer
+### Round 14: near land and ground as one picture, from blocks (point 3117). Accepted, "excellent" (point 3118)
 
 `blocks_plan.py taiga front` (plan 2332 x 977 units, down to the bottom of the view; earth, rock and deep earth as three more colours), `frontcheck.py`, `cutnear.py <id> <page> front`. Codex gave 1938 x 812. Take b is in the scene (switch "Near land").
 - **Layout 97.4% as planned; the road 46 against 44, within 2 units in every row; no magenta hole below the meadow; no seam between grass and cut** (the seam of round 13 is gone, there is no second strip).
