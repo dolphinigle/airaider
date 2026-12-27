@@ -13,7 +13,8 @@ def demo20(out):   # the twenty rooms drawn after round 27: raw/demo20.names, th
         b, t, u = re.match(r'(.+) (\d)( below)?$', n).groups(); r = F.row(b, int(t), bool(u)); s = F.slug(b, t, bool(u)); f = f'{W.H}/raw/shots/{s}-demo.webp'
         if not os.path.exists(f): print('NO PICTURE', n); return ''
         shutil.copy(f, f'{out}/p/{s}.webp'); q = e(f"{b}, tier {t}{', below ground' if u else ''}"); x = r['focal']; return f'<figure><button class="z" aria-label="Enlarge {q}"><img src="p/{s}.webp" loading="lazy" width="1774" height="887" alt="{q}: {e(x)}"></button><figcaption><b>{q}</b><br>{e(x)}</figcaption></figure>'
-    G = ['Training Ground 2', 'Salon 1', 'Tournament Grounds 1', 'Shrine 1', 'Training Pit 1', 'Dormitory 1', 'Alchemy Lab 1']; h += f'<div class="drawn"><h2>Newest: the dummies\' weapons, and the first six of tier 1</h2><p class="sp">The Training Ground\'s dummies each wield something different. The other six are the first handful of tier 1 above ground. Press a picture to enlarge it.</p><div class="ten">{"".join(map(fig, G))}</div></div>'; N = [None if n in G else n for n in N]; h += f'<div class="drawn"><h2>The round before</h2><p class="sp">The Colosseum at tiers 4 and 1, and the Captive Market.</p><div class="ten">{"".join(map(fig, ["Colosseum 4", "Colosseum 1", "Captive Market 2 below"]))}</div></div>'; N = [None if n in ("Colosseum 1", "Captive Market 2 below") else n for n in N]
+    T1 = [f'{b} 1' for (b, t) in W.rows() if t == 1 and os.path.exists(f'{W.H}/raw/shots/{F.slug(b, "1", False)}-demo.webp')]; h += f'<div class="drawn"><h2>Tier 1 above ground: {len(T1)} rooms</h2><p class="sp">Every building at tier 1, with its usual two workers and the sample bust. Under each: what should catch the eye. Press a picture to enlarge it.</p><div class="ten">{"".join(map(fig, T1))}</div></div>'
+    G = ['Training Ground 2', 'Captive Market 2 below', 'Colosseum 4']; h += f'<div class="drawn"><h2>Higher tiers, drawn before it</h2><p class="sp">Already looked at.</p><div class="ten">{"".join(map(fig, G))}</div></div>'; N = [None if n in G+T1 else n for n in N]
     for k, (v, w) in enumerate((('The other rooms with changed rows', 'Rows mended in the first pass.'), ('The other rooms with untouched rows', 'Rows the first pass left as they were.'))): h += f'<div class="drawn"><h2>{v}</h2><p class="sp">{w} With the usual two workers and the sample bust. Under each: what should catch the eye. Press a picture to enlarge it.</p><div class="ten">{"".join(map(fig, filter(None, N[k*10:k*10+10])))}</div></div>'
     return h
 def main(out):
@@ -21,6 +22,7 @@ def main(out):
     R = W.rows(); S = O.table(); O2 = W.old(); D = []; bad = []
     POS = {'L', 'R', 'M', 'B', 'BL', 'BR', 'A', 'S'}; inv = [('at the back on the right', 'BR'), ('at the back on the left', 'BL'), ('against the middle of the back wall', 'B'), ('on the right', 'R'), ('on the left', 'L'), ('in the very middle of the floor', 'M')]
     for t in range(1, 5):
+        if ('Smithy', t) in R: continue   # its own rows in layouts.txt since round 34
         r = S['Smithy', t]; B = SMITHY[t-1]
         R['Smithy', t] = dict(name=r['name'], space=r['space'], big=B, walls=r['walls'], doors='', people=r['people_at'], things=r['things'].split(', '), mood=r['mood'], on='above', front='', fk='', men=[], open='glass' if t != 3 else '', size='m', top=t == 4, how=W.SIZE['m']+(', '+W.TOP if t == 4 else ''))
     U = W.rows(True); order = []; [order.append(b) for b, _ in O2 if b not in order]
