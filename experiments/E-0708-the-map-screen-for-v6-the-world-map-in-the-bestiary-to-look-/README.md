@@ -20,9 +20,24 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 **The paintings (round 3):** `art.py` writes the attached boards (`raw/ref/`: four accepted screens for the feel, our own enemies, relics, the map) and `prompts/*.txt`; `./draw.sh <a line of jobs.txt>` draws on the Codex subscription, 1672 x 941, about two minutes each, three at once, $0. They stand on the same page under "Painted" (`mock/play/art.js`).
 
+**Browsing everything (round 4):** `nice python3 mock/full.py events relics people enemies curios places`, then `covers`, then `python3 mock/merge.py` (sheets of small pictures in `raw/page/m`, texts in `raw/page/f-*.js`; about ten minutes), then `pack.py`. `look.mjs events-1~2~cook` = page, stage (0 new, 1 halfway, 2 almost all), words to find. The page has 230 files and 225 MB: publish from a copy in a short folder (`airaider-data/j`), under 64 MB a call. Round 2's mock: `mock/round2/`.
+
 ## Result
 
-**Round 3, four paintings (point 3227), waiting for the designer.** The artist designed all of it: only the content, the idea "an open medieval journal, handmade, well travelled" and the feel of our screens were given. `enemies-1`, `map-1`, `relics-1` are the journal; `enemies-2` is a second idea, an illuminated manuscript with cheeky beasts in its borders (*Claude's*). The book's name is not on them: still open. The mock's layout was not shown to the artist.
+**Round 4, how to browse it (point 3229), waiting for the designer.** *All Claude's:*
+
+- **The numbers, counted:** 6,286 events told 23,669 ways (E-0553), so a card is an event and its tellings are numbers on the right page. 4,608 enemies = 36 kinds x 128. 4,680 curios = 360 places x 13. 2,112 relics = 66 effects x 32. People have no upper limit.
+- **One shape for every big chapter: Contents, Section, then pages of pictures.** Events: 15 sections (Characters, Backgrounds, Thralls, Buildings and work, Factions ...), each with an index of topics (Cook, Proud, Shrine); each event has one home, its most telling subject. Enemies by kind, relics by effect, curios and places by kingdom, people by company, with an index by what a curio holds, or by merc, thrall and people. Any event is three presses away.
+- **Always there:** Back, the way here (each step can be pressed), Newest, Find.
+- **Newest:** everything in the order it was found, by year; what is not yet looked at says "New", with a count on the bookmark and on the section.
+- **Find:** searches names, texts and subjects in the six big chapters at once, met things only, and offers whole sections that fit. The words under an entry (Cook, Proud) start the same search.
+- **A long list has a slider to jump** (237 pages of newest events late in the game). What is missing: "?" where a set is closed (enemies, relics, rooms), one tile "39 still to find" where it is not.
+- **Goods, buildings, traits and items stay one page each.**
+- **From other games:** Hearthstone's collection stands on tabs, search and the words "new" and "missing"; a Diablo IV player: search helps only if you know what you want; a Palworld mod exists only to show unread entries; Football Manager 26 was panned for too many clicks and no steady way back and home.
+- **Checked:** 22 pages, 3 stages, all presses. Still thin: topics with over 100 events (Any week 301, Conflicts and alliances 276, Stores and finds 167).
+
+
+**Round 3, four paintings (point 3227): the mood is right, and only the mood (point 3229).** The artist designed all of it: only the content, the idea "an open medieval journal, handmade, well travelled" and the feel of our screens were given. `enemies-1`, `map-1`, `relics-1` are the journal; `enemies-2` is a second idea, an illuminated manuscript with cheeky beasts in its borders (*Claude's*). The book's name is not on them: still open. The mock's layout was not shown to the artist.
 
 
 **Round 2, the whole book (point 3224), waiting for the designer.** *All Claude's:*
@@ -39,4 +54,4 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Next
 
-The designer's word on the four paintings and on the book's name; then the look is settled on one chapter and the others follow it.
+The designer's word on the browsing and on the book's name; then the real screens are designed in the journal's look and painted.
