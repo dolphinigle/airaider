@@ -647,3 +647,4 @@ Rules:
 - **A repaint changes the whole picture a little; lay only the changed area into the accepted one.** Five changes to one screen left every other pixel as accepted. (E-0697)
 - **Wherever the player picks a person, use the game's own unit selector.** A small window of its own for side quests failed on the first question, what happens with more people; the selector already filters, sorts and scrolls. (E-0698)
 - **A missing state of an accepted screen is drawn as an edit of that screen, without a mock.** Four quest moments took one round; the painter's slips were pieces of the interface left out (tabs, a line, small numbers), so compare the strip and the bar with the accepted picture each time. (E-0699)
+- **Get the words accepted in the clickable mock before the artist paints them, and let every line pass alone, out of its card.** The goals' look was agreed in four rounds; their texts took three more, first too wordy, then too vague. (E-0701)
