@@ -1,4 +1,4 @@
-"""Points 2983, 2984 and the gauge: the stage of raw/pics/stage.png and the bar of bar2.png laid into the squad screen and the panel screen; the squad screen also gets Mira in seat 3 (from panel-icon) and her number in the list -> raw/pics/{squad,panel}-4.png"""
+"""Points 2983, 2985 and the gauge: the stage of raw/pics/stage.png and the bar of bar2.png laid into the squad screen and the panel screen; the squad screen also gets Mira in seat 3 (from panel-icon) and her number in the list -> raw/pics/{squad,panel}-4.png"""
 import sys; import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 T = '/home/irvan/.claude/jobs/e651984a/tmp/'; W = (2048, 1152); o = lambda n: Image.open(f'raw/pics/{n}.png').convert('RGB')
