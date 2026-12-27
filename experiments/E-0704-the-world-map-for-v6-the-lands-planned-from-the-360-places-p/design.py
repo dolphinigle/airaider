@@ -19,7 +19,7 @@ for i, l in enumerate(LANDS): im[area == i] = rgb('#c4694a' if l['key'] == 'cany
 im[lakes] = rgb('#5e9cc4')
 def rim(a): m = np.zeros((H2, W2), bool); m[:, 1:] |= a[:, 1:] != a[:, :-1]; m[1:] |= a[1:] != a[:-1]; return m
 im = Image.fromarray(im); d = ImageDraw.Draw(im); ink = (52, 38, 28)
-spots = [(w['spots'][str(i)][0] * U, w['spots'][str(i)][1] * U) for i in range(360)]; RA = np.array([R[i] for i in range(360)] + [h['at'][2] for h in w['homes'].values()]) * U
+spots = [(w['spots'][str(i)][0] * U, w['spots'][str(i)][1] * U) for i in range(360)]; RA = np.array([R[i] if i in FL.MARK else -.3 for i in range(360)] + [h['at'][2] for h in w['homes'].values()]) * U
 def glyph(b, x, y, r):
     c = lambda f: tuple(int(v * f) for v in rgb(COL[b])); s = r
     if b in ('forest', 'jungle', 'taiga'):
@@ -33,6 +33,9 @@ def glyph(b, x, y, r):
     elif b == 'plains' or b == 'savanna': [d.line([(x + q * s * .5, y + s * .4), (x + q * s * .8, y - s * .4)], fill=c(.78), width=3) for q in (-1, 0, 1)]
     elif b == 'riverlands': d.arc([x - s, y - .3 * s, x, y + .5 * s], 180, 360, fill=(84, 146, 190), width=3); d.arc([x, y - .3 * s, x + s, y + .5 * s], 0, 180, fill=(84, 146, 190), width=3)
     elif b == 'tundra': d.line([(x - s, y), (x + s, y)], fill=(190, 205, 214), width=4)
+def roofs(x, y):
+    for a, b in sorted([(rng.uniform(-34, 34), rng.uniform(-22, 22)) for _ in range(13)], key=lambda q: q[1]): X, Y = x + a, y + b; d.rectangle([X - 8, Y - 3, X + 8, Y + 9], fill=(214, 200, 170), outline=(70, 52, 40)); d.polygon([(X - 11, Y - 3), (X, Y - 14), (X + 11, Y - 3)], fill=(110, 66, 58), outline=(60, 40, 34))
+TOWNS = [i for l in LANDS if l['key'] in ('night', 'farms') for i in l['places'] if i not in FL.MARK]
 STEP = dict(forest=44, jungle=40, taiga=46, mountains=74, hills=80, desert=84, volcanic=92, marsh=60, plains=66, savanna=56, riverlands=66, tundra=66, waterside=9e9); G = []
 A = np.array(spots + [(h['at'][0] * U, h['at'][1] * U) for h in w['homes'].values()])
 for y in range(30, H2 - 20, 20):
@@ -47,9 +50,10 @@ for x, y in G:
     i = area[int(y), int(x)]
     if i < 0 or inner[int(y), int(x)] < 20: continue
     b = LANDS[i]['biome']; s = STEP[b]; c = (int(x // 100), int(y // 100)); near = [q for a in (-1, 0, 1) for e in (-1, 0, 1) for q in put.get((c[0] + a, c[1] + e), [])]
-    if s > 999 or any(np.hypot(x - q[0], y - q[1]) < s for q in near) or (np.hypot(A[:, 0] - x, A[:, 1] - y) - RA).min() < 9 or lakes[int(y), int(x)] or rv[int(y), int(x)]: continue
+    if s > 999 or any(np.hypot(x - q[0], y - q[1]) < s for q in near) or (np.hypot(A[:, 0] - x, A[:, 1] - y) - RA).min() < 9 or any(np.hypot(x - spots[i][0], y - spots[i][1]) < 52 for i in TOWNS) or lakes[int(y), int(x)] or rv[int(y), int(x)]: continue
     put.setdefault(c, []).append((x, y, b))
 for x, y, b in sorted(sum(put.values(), []), key=lambda q: q[1]): glyph(b, x, y, 11)
+for i in TOWNS: roofs(*spots[i])
 a = np.array(im); lb = nd.binary_dilation(rim(area) & land, iterations=1); dash = ((xx + yy) // 14) % 2 == 0; a[lb & dash] = (92, 72, 54)
 coast = nd.binary_dilation(rim(land | lakes) | rim(lakes), iterations=2); a[coast] = ink
 kb = rim(own) & nd.binary_erosion(land, iterations=3); dist = nd.distance_transform_edt(~kb); dc = nd.distance_transform_edt(land | lakes)
@@ -58,7 +62,7 @@ a[(dist < 5) & land] = (255, 248, 226); im = Image.fromarray(a); d = ImageDraw.D
 warp = lambda p: [(x * U - dx[min(int(y * U), H2 - 1), min(int(x * U), W2 - 1)], y * U - dy[min(int(y * U), H2 - 1), min(int(x * U), W2 - 1)]) for x, y in p]
 for r in w['rivers']: q = warp(r); d.line(q, fill=(36, 84, 128), width=20, joint='curve'); d.line(q, fill=(98, 164, 208), width=13, joint='curve')
 for r in w['streams']:                                             # a spring, then wider and wider (they run from the source to the water)
-    q = warp(r); n = len(q)
+    q = warp(r); n = len(q); x, y = q[0]; d.ellipse([x - 24, y - 13, x + 24, y + 13], fill=(94, 156, 196), outline=(36, 84, 128), width=4)
     for col, k in (((36, 84, 128), 6), ((98, 164, 208), 0)):
         for i in range(n - 1): t = min(1, i / max(6, n * .6)); v = int(2 + 8 * t + k); d.line(q[i:i + 2], fill=col, width=v); d.ellipse([q[i][0] - v / 2, q[i][1] - v / 2, q[i][0] + v / 2, q[i][1] + v / 2], fill=col)
 for r in w['ridges']:
@@ -67,14 +71,15 @@ for r in w['ridges']:
         if last is None or np.hypot(x - last[0], y - last[1]) > 46: glyph('ridge', x, y + 8, 17); last = (x, y)
 top = Image.new('RGBA', im.size); d = ImageDraw.Draw(top)          # every place at the size it will be drawn
 for (x, y), r, i in zip(A, RA, range(369)):
-    if i < 360: d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 217, 110, 225) if i in BIG else (255, 249, 230, 205), outline=(52, 38, 28, 255), width=4)
+    if i < 360 and i not in FL.MARK: continue
+    if i < 360: d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 226, 140, 230), outline=(52, 38, 28, 255), width=4)
     else: d.ellipse([x - r, y - r, x + r, y + r], fill=(200, 48, 42, 235), outline=(255, 246, 220, 255), width=7)
 im = Image.alpha_composite(im.convert('RGBA'), top).convert('RGB')
 im.save('raw/plan/design.jpg', quality=88)
-P = [dict(n=w['names'][str(i)], d=w['concept'][str(i)], x=round(w['spots'][str(i)][0], 2), y=round(w['spots'][str(i)][1], 2), m=int(i in BIG), r=R[i], a=LOOK[i]) for i in range(360)]; pl = {p: i for i, l in enumerate(LANDS) for p in l['places']}
+P = [dict(n=w['names'][str(i)], d=w['concept'][str(i)], x=round(w['spots'][str(i)][0], 2), y=round(w['spots'][str(i)][1], 2), m=int(i in FL.MARK), r=R[i], a=LOOK[i], s=SEEN[i]) for i in range(360)]; pl = {p: i for i, l in enumerate(LANDS) for p in l['places']}
 for p in range(360): P[p]['l'] = pl.get(p, -1); P[p]['k'] = LANDS[pl[p]]['owner'] if p in pl else SEA_OWNER.get(p)
 ls = []
-for i, l in enumerate(LANDS): dd = nd.distance_transform_edt(np.pad(z['area'] == i, 1))[1:-1, 1:-1]; y, x = np.unravel_index(dd.argmax(), dd.shape); ls.append(dict(n=NAME[l['key']], b=BN[l['biome']], c='#c4694a' if l['key'] == 'canyon' else COL[l['biome']], k=l['owner'], x=x / 4, y=y / 4, w=len(l['places']), t=l['words']))
+for i, l in enumerate(LANDS): dd = nd.distance_transform_edt(np.pad((z['area'] == i) & ~((l['key'] == 'isles') & (np.mgrid[0:H, 0:W][0] > 77 * 4)), 1))[1:-1, 1:-1]; y, x = np.unravel_index(dd.argmax(), dd.shape); ls.append(dict(n=NAME[l['key']], b=BN[l['biome']], c='#c4694a' if l['key'] == 'canyon' else COL[l['biome']], k=l['owner'], x=x / 4, y=y / 4, w=len(l['places']), t=l['words'], s=FL.LAND[l['key']]))
 ks = {}
 for j, k in enumerate(KK):
     y, x = np.nonzero(np.isin(z['area'], [i for i, l in enumerate(LANDS) if l['owner'] == k])); xs = [P[p]['x'] for p in range(360) if P[p]['k'] == k]; ys = [P[p]['y'] for p in range(360) if P[p]['k'] == k]; h = w['homes'][k]
