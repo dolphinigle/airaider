@@ -5965,3 +5965,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2998. **Every goal path pays the same number of points (2026-12-27, the designer, on E-0696 round 8; FT-132).** "all should award same number of point". *Claude's:* 3 points each: any 20 paths reach the target of 100, all 42 reach 166 ("about 160", point 2923).
 
 2999. **The goal step "Send two together" goes: it is obvious (2026-12-27, the designer, on E-0696; FT-132).** "the "send two together" is not necessary i think, thats obvious."
+
+3000. **The goal step "Send a squad and still have every need served at home" goes (2026-12-27, the designer, on E-0696; FT-132).** ""send a squad and still have..." is useless, remove". *Claude's:* the path takes the two battle item steps in its place and is called "Well prepared".

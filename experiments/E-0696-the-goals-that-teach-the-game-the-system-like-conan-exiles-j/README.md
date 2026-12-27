@@ -52,6 +52,8 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **"Send two together" is out (point 2999, the designer: obvious).** 42 paths, 175 steps.
 
+**"Send a squad and still have every need served" is out (point 3000, the designer: useless).** *Claude's:* the battle item steps move into that path, now "Well prepared"; the Scout Reports move to "Three together". 42 paths, 174 steps.
+
 **Lesson for findings:** a coverage check is only as good as its list; ticking a feature off behind a path is not teaching it. Have somebody who has not seen the conclusion read the source against the result.
 
 ## Next

@@ -1,9 +1,9 @@
 # The paths: 3 to 5 steps each. id, name, opened by, hard (1 = does the job of an achievement), steps [(text, which old single steps of data.py it teaches)]
 PATHS=[
 ('q1','The first quest','',0,[('Pick a quest on the quest board',''),('Choose who goes',''),('Press End Week',''),('Win a quest','q1')]),
-('q2','The right people','q1',0,[('Pass a skill check on a quest','q2'),('Hit an enemy with an element it is weak to','q3'),('Send a squad and still have every need served at home','q6')]),
-('q3','Three together','q2 b2',0,[('Buy the Region Map in a Map Room of tier II','q5'),('Beat the boss of a Medium quest','q5'),('Build the Supply Room','q7'),('Win a quest with a battle item','q7')]),
-('q4','Hard quests','q3 b3',0,[('Buy the Scout Reports and choose what quests should bring','q8'),('Buy the Danger Map in a Map Room of tier III','q9'),('Win a Hard quest','q9'),('Beat a complication with the item made against it','q12')]),
+('q2','Well prepared','q1',0,[('Pass a skill check on a quest','q2'),('Hit an enemy with an element it is weak to','q3'),('Build the Supply Room','q7'),('Win a quest with a battle item','q7')]),
+('q3','Three together','q2 b2',0,[('Buy the Region Map in a Map Room of tier II','q5'),('Beat the boss of a Medium quest','q5'),('Buy the Scout Reports and choose what quests should bring','q8')]),
+('q4','Hard quests','q3 b3',0,[('Buy the Danger Map in a Map Room of tier III','q9'),('Win a Hard quest','q9'),('Beat a complication with the item made against it','q12')]),
 ('q5','The nightmare','q4',1,[('Buy the Nightmare Map in a Map Room of tier IV','q13'),('Win a nightmare quest','q13'),('Win a nightmare quest with nobody hurt','')]),
 ('s1','The first request','i1',0,[('Build the Contracts Office','s1'),('Hand over goods a client asks for','s1'),('Buy the Second Notice Board, so that two clients ask at once','s2'),('Lend a merc to a client for a week','s3')]),
 ('s2','Every kind of client','s1',1,[('Fill a request from one of the nine peoples','s6'),('Fill a request for goods of tier III','s4'),('Train and hand over a captive a client asks for','s5'),('Fill two requests in one week','')]),
@@ -42,4 +42,4 @@ PATHS=[
 ('t3','Terror','t2',1,[('Serve the Thrall Mess','t8'),('Serve the Discipline Yard','t10'),('Serve the Captive Yard','t11'),('Give a thrall the Terror their next level asks for','t8'),('Let two teach the same thrall','t14')]),
 ('f1','The first gift','m1',0,[('Build the Envoy’s Office','f1'),('Put an envoy to work there','f1'),('Send a people a wagon of gifts','f1'),('Win a quest a people asked you for','f2')]),
 ('f2','Friends and enemies','f1',1,[('Get a gift from one of the peoples','f3'),('Win a people’s quest with the one kind of person it needs','f7'),('Help one of two peoples who are at odds','f4'),('Find a recruit with a people’s blueprint','f5')])]
-GONE={'q4':'the designer: obvious','c6':'a second trafficker works like the second recruiter','x6':'the great vault only makes the Warehouse better'}
+GONE={'q6':'the designer: useless','q4':'the designer: obvious','c6':'a second trafficker works like the second recruiter','x6':'the great vault only makes the Warehouse better'}
