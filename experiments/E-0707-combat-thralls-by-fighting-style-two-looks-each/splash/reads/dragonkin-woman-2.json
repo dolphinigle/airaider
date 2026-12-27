@@ -1,0 +1,46 @@
+{
+ "true": [
+  {
+   "id": "thrall-dual-wield-2",
+   "why": "Blushing contradicts her dry, haughty, defiant nature; nothing in the moment embarrasses her, and it weakens the scornful look.",
+   "fix": "Drop the blush: \"coldly scornful, one coral brow raised, her eyes on the viewer.\""
+  },
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "why": "The stocks are an extra restraint not her own, and they clamp the same ankles that wear her fetters and short chain, hiding them.",
+   "fix": "Seat her on a chopping block in the palisade yard, fettered ankles in plain view, calmly hammering nails into her cudgel."
+  }
+ ],
+ "alike": [],
+ "faces": [
+  {
+   "id": "thrall-blood-1",
+   "like": [
+    "thrall-faith-1"
+   ],
+   "why": "Same gentle calm, glowing smile, sorrowful anger, worried shock; faith-1 is richer"
+  },
+  {
+   "id": "thrall-two-handed-graceful-2",
+   "like": [
+    "thrall-dark-2"
+   ],
+   "why": "Same tired eyes, barely lifted mouth, empty stare, sudden waking; dark-2 is stronger"
+  },
+  {
+   "id": "thrall-weapon-and-shield-2",
+   "like": [],
+   "why": "Neutral and angry match: firm jaw, steady stare both times"
+  },
+  {
+   "id": "thrall-lightning-2",
+   "like": [],
+   "why": "Neutral and angry match: motionless face, only the pupils change"
+  },
+  {
+   "id": "thrall-bow-2",
+   "like": [],
+   "why": "Neutral and shocked match: both hard glares, and shock shows no surprise"
+  }
+ ]
+}

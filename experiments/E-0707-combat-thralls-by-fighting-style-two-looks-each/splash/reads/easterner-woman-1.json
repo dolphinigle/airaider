@@ -1,0 +1,142 @@
+{
+ "true": [
+  {
+   "id": "thrall-dual-wield-2",
+   "why": "One hand raises the turnip swan and the other sweeps a dagger, but the kit lists two daggers, leaving the second with no hand.",
+   "fix": "Stick the second dagger upright in an unpeeled turnip beside her, or list only one jade-hilted dagger in the kit."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-faith-1",
+   "like": [
+    "Drumming up recruits in a parade march"
+   ],
+   "why": "Both march along beating a drum in mid-stride."
+  },
+  {
+   "id": "thrall-two-handed-graceful-1",
+   "like": [
+    "Sweeping the crescent spear in a wide arc"
+   ],
+   "why": "Same wide sweep of a long bladed polearm at full reach."
+  },
+  {
+   "id": "thrall-two-handed-heavy-2",
+   "like": [
+    "Bringing the giant slab sword down laughing"
+   ],
+   "why": "Same overhead downward chop with a huge sword; only the face differs."
+  },
+  {
+   "id": "thrall-lightning-2",
+   "like": [
+    "Calling lightning from atop the captives' water trough"
+   ],
+   "why": "Both stand up high as a captive, drawing lightning down from the sky."
+  },
+  {
+   "id": "thrall-frost-2",
+   "like": [
+    "River fairies bathing in the bowl on her lap"
+   ],
+   "why": "Both sit quietly, lap bowl of water, tiny magical water creatures playing."
+  },
+  {
+   "id": "thrall-weapon-and-shield-1",
+   "like": [
+    "Caught tucking her quilt around a sleeper"
+   ],
+   "why": "Same bedside crouch, tucking a blanket round a lying figure, secretly at night."
+  },
+  {
+   "id": "thrall-blood-2",
+   "like": [
+    "Descending the stairs, granting her hand"
+   ],
+   "why": "Same regal walk down a staircase, chin high, no weapon in hand."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-weapon-and-shield-1",
+   "like": [
+    "thrall-magic-unorthodox-2"
+   ],
+   "why": "Same half-smile, sly grin, stiffened smile and darting eyes"
+  },
+  {
+   "id": "thrall-two-handed-heavy-2",
+   "like": [
+    "thrall-blood-1"
+   ],
+   "why": "Same blank stillness throughout; its angry face also repeats its neutral"
+  },
+  {
+   "id": "thrall-lightning-2",
+   "like": [
+    "thrall-draconic-2",
+    "thrall-blood-1"
+   ],
+   "why": "Same firm gaze, softened eyes, cold stare and barely-there shock"
+  },
+  {
+   "id": "thrall-firearm-2",
+   "like": [
+    "thrall-holy-2"
+   ],
+   "why": "Same soft smile, quiet warmth, sad steady look and mild surprise"
+  },
+  {
+   "id": "thrall-crossbow-1",
+   "like": [
+    "thrall-frost-2"
+   ],
+   "why": "Same sidelong shyness, blushing smile and hurt look; pout is childish"
+  },
+  {
+   "id": "thrall-dark-2",
+   "like": [
+    "thrall-unarmed-1"
+   ],
+   "why": "Same glare, crooked sneer, bared teeth; neutral and happy both sneer"
+  },
+  {
+   "id": "thrall-polearm-2",
+   "like": [
+    "thrall-two-handed-heavy-1"
+   ],
+   "why": "Same eager grin, toothy laugh, squared anger and round-mouthed surprise"
+  },
+  {
+   "id": "thrall-faith-1",
+   "like": [],
+   "why": "Neutral and angry are both a faint, calm, vacant smile"
+  },
+  {
+   "id": "thrall-unarmed-2",
+   "like": [],
+   "why": "Flirting: appraising look, parted-lip smile, heavy-lidded angry face"
+  },
+  {
+   "id": "thrall-two-handed-graceful-2",
+   "like": [],
+   "why": "Flirting: half-lowered eyes, then velvet laugh with lashes low"
+  },
+  {
+   "id": "thrall-elemental-2",
+   "like": [],
+   "why": "Childish angry face: puffed cheeks, already forgetting why"
+  },
+  {
+   "id": "thrall-frost-1",
+   "like": [],
+   "why": "Childish angry face: puffed cheeks with a scolding mouth"
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [],
+   "why": "Childish faces: trembling pout when angry, squeaking when shocked"
+  }
+ ]
+}

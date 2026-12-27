@@ -1,0 +1,27 @@
+{
+ "true": [
+  {
+   "id": "thrall-holy-2",
+   "why": "Lying flat in full mail and boots with a lit spear standing upright on his chest is odd, and awkward under a low ceiling.",
+   "fix": "He sits rigidly upright against the wall, shining spear held upright beside him, butt on the floor, stare flat, eyes on the viewer."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-single-weapon-2",
+   "like": [
+    "Wanderer steps in and stops an axe"
+   ],
+   "why": "Both freeze the instant his weapon stops a swung axe mid-blow."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-holy-2",
+   "like": [
+    "thrall-spirit-unorthodox-2"
+   ],
+   "why": "Both: cold stare, eyes barely warm, eyes harden, eyes widen; mouth never moves"
+  }
+ ]
+}

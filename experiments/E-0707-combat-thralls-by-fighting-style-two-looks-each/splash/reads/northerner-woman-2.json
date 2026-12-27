@@ -1,0 +1,27 @@
+{
+ "true": [
+  {
+   "id": "thrall-dark-2",
+   "why": "The mop leaves a trail of \"starry\" black night, but her own night is explicitly a veil of starless black.",
+   "fix": "Change \"starry black night\" to \"starless black night\", so the mop leaves a broad, plain black trail across the pale floor."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-two-handed-graceful-2",
+   "like": [
+    "Captain keeping watch over her sleeping fellow prisoners"
+   ],
+   "why": "Same solemn, still night watch over a fellow captive, weapon at rest"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-two-handed-heavy-2",
+   "like": [
+    "thrall-dual-wield-2"
+   ],
+   "why": "Same bright eyes, huge grin, puffed frown, shot-up brows; dual-wield-2 is more distinctive"
+  }
+ ]
+}

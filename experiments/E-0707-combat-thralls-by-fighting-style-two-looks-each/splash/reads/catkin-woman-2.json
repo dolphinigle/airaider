@@ -1,0 +1,34 @@
+{
+ "true": [
+  {
+   "id": "thrall-polearm-2",
+   "why": "Pose contradicts clothes: a rigid bell-shaped steel-hoop skirt to mid-thigh would tip up when she sits, leaving no lap for the helmet.",
+   "fix": "She stands at an armoury bench, one hand steadying the champion's plumed helmet on it, the other polishing with the rag, eyes lowered to it."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-animal-companion-1",
+   "like": [
+    "thrall-firearm-2"
+   ],
+   "why": "Both trudge under the masters' bundled war gear, looking at the viewer"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-crossbow-2",
+   "like": [
+    "thrall-bow-2"
+   ],
+   "why": "Same scowl, grudging sneer, bared teeth, then blushing shock; bow-2 is sharper"
+  },
+  {
+   "id": "thrall-animal-companion-1",
+   "like": [
+    "thrall-animal-companion-1"
+   ],
+   "why": "Neutral and angry are both the same cold stare; only ears change"
+  }
+ ]
+}

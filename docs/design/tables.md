@@ -11,7 +11,7 @@ Read this before designing or filling ANY content table (places, curios, units, 
 3. **The designer has seen the art concept table and said yes to it.** Yes to the concepts, to the price or to a pilot is not yes to this table.
 4. The prompts were made from that table by code.
 
-**A pilot** may be drawn from a part of the table: a few pictures the designer asked for, to try the look or the method. It is called a pilot, and nothing larger follows from it without the four above.
+**A pilot** may be drawn from a part of the table: a few pictures the designer asked for, to try the look or the method. It is called a pilot, and nothing larger follows from it without the four above. Once the full table is written and read, the designer may order a named part of it ("all the wolfkin"): `part` in `art-table.json`, with the point and the words; the rest still waits for the yes.
 
 **The scripts hold to it:** every script that draws from a table first calls `node tools/art-gate.mjs <experiment folder> <picture id>` and stops when it fails. It counts the rows and looks up the designer's words in D-1103. Never go around it.
 

@@ -1,0 +1,124 @@
+{
+ "Spirit": [
+  {
+   "id": "catkin-woman/thrall-animal-companion-2",
+   "like": [
+    "easterner-woman/thrall-draconic-1"
+   ],
+   "why": "Both scrub their own big wet beast at a yard's stone trough, mid-wash."
+  }
+ ],
+ "Magic": [
+  {
+   "id": "elf-woman/thrall-lightning-1",
+   "like": [
+    "orc-woman/thrall-elemental-2"
+   ],
+   "why": "Both hold a vessel out into a night storm to catch lightning, delighted."
+  },
+  {
+   "id": "wolfkin-woman/thrall-blood-2",
+   "like": [
+    "catkin-woman/thrall-blood-1"
+   ],
+   "why": "Both fling out a wine cup, smiling, with a crimson streamer curling round."
+  }
+ ],
+ "Ranged": [
+  {
+   "id": "wolfkin-woman/thrall-bow-2",
+   "like": [
+    "catkin-woman/thrall-bow-2"
+   ],
+   "why": "Both hold a bow at full draw, glaring with hostile contempt at the viewer."
+  }
+ ],
+ "Melee": [
+  {
+   "id": "southerner-woman/thrall-dual-wield-1",
+   "like": [
+    "orc-woman/thrall-two-handed-graceful-2"
+   ],
+   "why": "Both preen in their own shining blade, smiling at the reflection."
+  },
+  {
+   "id": "orc-woman/thrall-weapon-and-shield-2",
+   "like": [
+    "westerner-woman/thrall-dual-wield-2"
+   ],
+   "why": "Both haul a chariot by strength at dusk, smiling at the viewer."
+  },
+  {
+   "id": "dragonkin-woman/thrall-polearm-2",
+   "like": [
+    "easterner-woman/thrall-two-handed-heavy-2"
+   ],
+   "why": "Both stand motionless, blank-faced, upright weapon used as furniture by their captors."
+  },
+  {
+   "id": "catkin-woman/thrall-natural-weapons-2",
+   "like": [
+    "southerner-woman/thrall-unarmed-2"
+   ],
+   "why": "Both vault joyfully over a huge bulk, arms waving, chained captives cheering."
+  },
+  {
+   "id": "elf-woman/thrall-unarmed-1",
+   "like": [
+    "catkin-woman/thrall-polearm-2"
+   ],
+   "why": "Both tenderly tend a gladiator's helmet, eyes lowered, in a barred arena room."
+  }
+ ],
+ "all plans": [
+  {
+   "id": "easterner-woman/thrall-two-handed-heavy-1",
+   "like": [
+    "dragonkin-woman/thrall-firearm-2"
+   ],
+   "why": "Huge weapon hoisted high, a captive dangling from each end, joyful strongwoman show"
+  },
+  {
+   "id": "southerner-woman/thrall-fae-2",
+   "like": [
+    "wolfkin-woman/thrall-melee-unorthodox-1"
+   ],
+   "why": "Mock knighting: humble object lowered to a kneeling thrall, gracious downward gaze"
+  },
+  {
+   "id": "westerner-woman/thrall-blood-1",
+   "like": [
+    "southerner-woman/thrall-fae-1"
+   ],
+   "why": "Shoving a bashful giant gladiator toward his sweetheart, laughing at the viewer"
+  },
+  {
+   "id": "orc-woman/thrall-two-handed-graceful-2",
+   "like": [
+    "southerner-woman/thrall-dual-wield-1"
+   ],
+   "why": "Primping with her own blade as mirror, smiling at her reflection"
+  },
+  {
+   "id": "northerner-woman/thrall-blood-1",
+   "like": [
+    "wolfkin-woman/thrall-fae-1"
+   ],
+   "why": "Casting magic to shelter a captive in stocks, tender pity, rainy yard"
+  },
+  {
+   "id": "orc-woman/thrall-weapon-and-shield-2",
+   "like": [
+    "westerner-woman/thrall-dual-wield-2"
+   ],
+   "why": "Hauling a chariot by hand after the games, smiling back at viewer"
+  },
+  {
+   "id": "easterner-woman/thrall-two-handed-heavy-2",
+   "like": [
+    "dragonkin-woman/thrall-polearm-2"
+   ],
+   "why": "Motionless, blank-faced, upright weapon used as furniture by her captors"
+  }
+ ]
+}

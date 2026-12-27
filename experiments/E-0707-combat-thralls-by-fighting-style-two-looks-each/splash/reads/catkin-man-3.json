@@ -1,0 +1,34 @@
+{
+ "true": [
+  {
+   "id": "thrall-bow-2",
+   "why": "He aims a barbed arrow at a window full of waving hands while looking at the viewer; reckless, and against his friendly, helpful nature.",
+   "fix": "Turn his warm eyes up to the window along the arrow, and have the waving hands drawn clear of a gap in the bars."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-bow-2",
+   "like": [
+    "Longbow fully drawn, not bothering to watch the target"
+   ],
+   "why": "Same tall bow at full draw, face turned from target to viewer"
+  },
+  {
+   "id": "thrall-faith-1",
+   "like": [
+    "Darning the blanket without waking the man beneath"
+   ],
+   "why": "Same tender, careful threading over a man asleep against him"
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-bow-2",
+   "like": [
+    "thrall-natural-weapons-2"
+   ],
+   "why": "Same open smile, tongue-out beam, hurt pout and wide-eyed shock; other is more distinct"
+  }
+ ]
+}

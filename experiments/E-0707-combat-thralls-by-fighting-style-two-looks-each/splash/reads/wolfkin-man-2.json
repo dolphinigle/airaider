@@ -1,0 +1,49 @@
+{
+ "true": [
+  {
+   "id": "thrall-throwing-2",
+   "why": "Hurling a heavy bronze discus through a working laundry yard, so thralls must duck, makes no sense and contradicts a strict, careful athlete.",
+   "fix": "Set the throw on an empty training field or arena sand, with thralls watching safely from behind a wall."
+  },
+  {
+   "id": "thrall-draconic-2",
+   "why": "\"Chest heaving\" contradicts his clothes: a closed cuirass of rigid iron hoops covers his chest and belly, so no heaving can show.",
+   "fix": "Replace \"chest heaving\" with \"cheeks puffed, boots braced wide\", keeping the horn, fire and narrowed, delighted eyes."
+  }
+ ],
+ "alike": [
+  {
+   "id": "thrall-unarmed-2",
+   "like": [
+    "Laughing wildman wrestles a thrashing red dragon"
+   ],
+   "why": "Both laugh while grappling a huge beast barehanded, with the same rowdy joy."
+  }
+ ],
+ "faces": [
+  {
+   "id": "thrall-animal-companion-1",
+   "like": [
+    "thrall-weapon-and-shield-2"
+   ],
+   "why": "Both: steady gaze, soft smile, low growl, ears shooting up."
+  },
+  {
+   "id": "thrall-weapon-and-shield-1",
+   "like": [
+    "thrall-blood-1"
+   ],
+   "why": "Both: cool stare, thin smile, one fang showing, pale eyes widening."
+  },
+  {
+   "id": "thrall-fae-2",
+   "like": [],
+   "why": "Shocked is just the sleepy neutral face with one ear barely lifted."
+  },
+  {
+   "id": "thrall-spirit-nature-2",
+   "like": [],
+   "why": "Neutral and shocked are both a sad, guilty stare."
+  }
+ ]
+}
