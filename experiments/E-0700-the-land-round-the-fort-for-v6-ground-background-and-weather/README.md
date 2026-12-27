@@ -192,7 +192,7 @@ Three calls, each with B attached and nothing else, 131 to 143 words (`prompts/s
 
 **The recipe for every country:** accepted fort picture > the whole land from scratch, that picture attached > the designer picks > three calls, the picked picture attached > `splitcheck.py`, `cutsplit.py`.
 
-### Round 22: the first paid pictures, full size (point 3137). Waiting for the designer's pick
+### Round 22: the first paid pictures, full size (point 3137). The one from the full-size picture is better (point 3139)
 
 `paid.py` (gpt-image-2.6-sunburst, high, edits, 3840 x 1600), three pictures: B painted again at full size, and the front twice with the same words, once with Codex's B attached and once with the full-size B. About a minute each.
 - **Cost: about $0.07 each, $0.21 in all, half the estimate** (1,955 output and 1,500 picture input tokens; `paid-cost.json`; the picture input is reckoned at $8 a million, not looked up).
