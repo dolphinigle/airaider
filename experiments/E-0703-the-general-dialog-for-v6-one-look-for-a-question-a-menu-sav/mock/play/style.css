@@ -10,7 +10,7 @@ nav{display:flex;gap:6px;flex-wrap:wrap;padding:8px 10px 0;align-items:center}#n
 /* the one box; .q small, .l large */
 .d{position:absolute;left:960px;top:560px;transform:translate(-50%,-50%);display:flex;flex-direction:column;background:url(i/ground.webp) center/1920px 1080px;box-shadow:0 16px 50px #000d,0 0 0 2px #2f2015;border-radius:5px}
 .d.q{width:800px}.d.m{width:560px}.d.l{width:1080px}
-.d>s{position:absolute;top:0;bottom:0;width:46px;background:url(i/strip-mess-hall-2.webp) top/46px auto repeat-y;box-shadow:0 0 7px #0007}.d>s:first-of-type{left:0;border-radius:5px 0 0 5px}.d>s:last-of-type{right:0}
+.d>s{position:absolute;top:0;bottom:0;width:50px;background:top/50px auto repeat-y;box-shadow:0 0 7px #0007}.d>s:first-of-type{left:0;border-radius:5px 0 0 5px}.d>s:last-of-type{right:0;transform:scaleX(-1)}
 h1{font-size:42px;font-weight:800;line-height:1.15;text-align:center}
 .X{position:absolute;right:14px;top:14px;width:48px;height:48px;border-radius:50%;background:#1b110bd9;border:2px solid #d9b56a!important;color:#f7e3b4!important;display:grid;place-items:center;font-size:25px!important;line-height:1!important;text-align:center!important;z-index:3}.X:hover{filter:brightness(1.4)}
 .p{display:grid;grid-template-columns:170px 1fr;gap:30px;align-items:center;min-height:170px;font-size:26px;line-height:1.4;font-weight:500}.p.no{grid-template-columns:1fr;text-align:center;min-height:90px}
@@ -29,12 +29,6 @@ h1{font-size:42px;font-weight:800;line-height:1.15;text-align:center}
 .st{display:flex;align-items:center;gap:10px}.st span{min-width:200px;text-align:center;font-weight:700}
 /* a name */
 .wr{display:flex;gap:14px;align-items:center;margin:16px 0 4px}.wr input,.new input{flex:1;min-width:0;font:800 30px Mw,serif;color:#2f2015;background:#fffaeb;border:2px solid #2f2015;border-radius:8px;height:66px;padding:0 20px;box-shadow:inset 0 2px 4px #0003;user-select:text}.new input{font-size:25px;height:58px;width:520px}
-/* A: between two carved strips */
+/* two carved strips, their ground in the colour of the mood */
 .A{padding:30px 82px 34px}.A h1{margin:0 40px 22px}.A .X{right:58px}
-/* B: a woodcut lies over the words */
-.B{padding:166px 44px 34px}.B.m{padding-top:122px}.B.l{padding-top:214px}.B .top{position:absolute;left:14px;right:14px;top:12px;bottom:0;background:url(i/w-land.webp) center top/100% auto no-repeat;mix-blend-mode:multiply}.B h1{margin-bottom:18px}.B .f{border-top:2px solid #8a6a3c70;padding-top:24px}
-/* C: the name on a carved red board, the paper hangs under it */
-.C{padding:78px 44px 34px}.C h1{position:absolute;left:50%;top:-44px;transform:translateX(-50%);min-width:440px;height:104px;display:grid;place-items:center;padding:0 62px;white-space:nowrap;color:#ffefcb;font-size:38px;text-shadow:0 2px 2px #3a0c06,0 0 4px #3a0c06;border-style:solid;border-width:30px 42px;border-image:url(i/sign-ew.webp) 36 50 fill stretch;padding:0 6px;line-height:44px}.C .X{top:18px}.C.m h1{min-width:350px;font-size:34px}
-/* D: a letter with a wax seal */
-.D{padding:84px 48px 36px;border-radius:3px}.D:before{content:"";position:absolute;inset:12px;border:2px solid #a0640699;border-radius:2px;pointer-events:none}.D .se{position:absolute;left:50%;top:-66px;width:136px;height:136px;margin-left:-68px;filter:drop-shadow(0 5px 6px #0009)}.D .se svg{position:absolute;inset:0}.D .se img{position:absolute;left:33px;top:33px;width:70px;height:70px;object-fit:contain}.d:not(:last-child) .se{visibility:hidden}.D h1{margin-bottom:20px}.D .X{right:24px;top:24px}
 .note{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);background:#1b110bf0;color:#f7e3b4;border:2px solid #d9b56a;border-radius:9px;padding:12px 24px;font-size:23px;z-index:9;white-space:nowrap}
