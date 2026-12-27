@@ -35,6 +35,8 @@ D-1103 point 3105: v5's way (the lands are planned from the locations first, the
 
 **Round 5, landmark or land** (point 3121; round 4's scripts in `round4/`). `flags.py`: the common look of each region (`LAND`), the landmarks with 2 to 4 words for what one sees (`MARK`), and the few plain places with another look (`OTHER`: old town roofs). Only landmarks are drawn on the design; a plain place still has its plot, so pointing at a land names it. `plan.py` cuts the coast lands first, as strips of about 5 units (the fjords 8) along the shore (`SHORE`), and gives any two of the 222 landmarks at least 1.25 units of clear ground, mostly 1.7 or more, though they are now drawn wider (3.2 to 4.7).
 
+**Round 6, the great cities** (point 3127; round 5's scripts in `round5/`). 14 cities are regions of their own (`CITY`), one round piece each, placed first; their parts stand close together inside (`GAPC`), the ones that can be recognised as landmarks, the others flagged as part of the city. The nine headquarters are places (`SEAT`), the old separate dots are gone. 223 landmarks, two that do not share a city at least 1.4 units apart.
+
 ## Verdict
 
 ## Next

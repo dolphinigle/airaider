@@ -31,7 +31,7 @@ if 'shape' in sys.argv:
     sys.exit()
 # the lands: a warped power diagram whose sizes follow the number of places
 KK = list(KING); X = xx + wx * 1.7; Y = yy + wy * 1.7
-size = [sum((R[q] + (GAP if q in FL.MARK else GAP0) / 2) ** 2 + .8 for q in l['places']) + sum((h[3] + GAP) ** 2 for h in HOMES.values() if h[0] == l['key']) for l in LANDS]
+size = [sum((R[q] + GAPC / 2) ** 2 for q in l['places']) * 1.4 + 3.6 if l['key'] in CITY else sum((R[q] + (GAP if q in FL.MARK else GAP0) / 2) ** 2 + .8 for q in l['places']) for l in LANDS]
 def grow(mask, mids, sizes, sy, its, drift):
     """a warped power diagram over mask: one region a middle, its share by sizes; sy > 1 makes the regions wider than high"""
     idx = np.flatnonzero(mask.ravel()); P = np.stack([X.ravel()[idx], Y.ravel()[idx]], 1); C = np.array(mids, float); n = len(C); want = np.array(sizes) / sum(sizes) * len(idx); w = np.zeros(n); q = np.array([1, sy])
@@ -51,16 +51,20 @@ def grow(mask, mids, sizes, sy, its, drift):
     return out, C
 king, _ = grow(ground, [KING[k] for k in KK], [sum(size[i] for i, l in enumerate(LANDS) if l['owner'] == k) - (28 if k == 'isles' else 0) for k in KK], 1.75, 240, .02)
 SHORE = dict(jarldom=8, isles=5.2, greycoast=5.2, cliffs=5.2); dshore = nd.distance_transform_edt(land) / S
-area = np.full((H, W), -1); C = np.array([l['at'] for l in LANDS], float)
+kg0 = king; area = np.full((H, W), -1); C = np.array([l['at'] for l in LANDS], float)
 for j, k in enumerate(KK):
     mine = [i for i, l in enumerate(LANDS) if l['owner'] == k]; me = king == j
+    for i in [i for i in mine if LANDS[i]['key'] in CITY and LANDS[i]['key'] != 'harbourcity']:            # a great city: one round piece, well inside its kingdom (two are ports)
+        rr = (size[i] * 3.46 / 3.14) ** .5; b = nd.distance_transform_edt(king == j) / S; kb = nd.distance_transform_edt(~((kg0 >= 0) & (kg0 != j))) / S; port = LANDS[i]['key'] in ('jarltown', 'canal'); e = np.hypot(xx - LANDS[i]['at'][0], yy - LANDS[i]['at'][1]) + 20 * np.clip(rr + 1.5 - kb, 0, 9) + (12 * np.abs(b - rr * .75) if port else 20 * np.clip(rr + .8 - b, 0, 9))
+        e[~me] = 1e9; y0, x0 = np.unravel_index(e.argmin(), e.shape); d = np.hypot(xx - x0 / S, yy - y0 / S) + n1 * .28; t = me & (d < rr); area[t] = i; me &= ~nd.binary_dilation(t, iterations=0 or 1); C[i] = x0 / S, y0 / S
+    me = (king == j) & (area < 0)
     for i in [i for i in mine if LANDS[i]['key'] in SHORE]:           # a coast land is a strip along the beach, never inland
         t = me & (dshore < SHORE[LANDS[i]['key']] + n1 * .5); d = np.hypot(xx - LANDS[i]['at'][0], yy - LANDS[i]['at'][1]); want = size[i] / sum(size[z] for z in mine) * (king == j).sum(); v = np.sort(d[t]); t &= d <= v[min(len(v) - 1, int(want))]
         g, m = nd.label(t); t = g == np.argmax(np.bincount(g.ravel())[1:]) + 1; area[t] = i; me &= ~t
         g, m = nd.label(me); big1 = np.argmax(np.bincount(g.ravel())[1:]) + 1; rest = me & (g != big1); area[rest] = i; me &= ~rest
-    mine = [i for i in mine if LANDS[i]['key'] not in SHORE]; r, c = grow(me, C[mine], [size[i] for i in mine], 1.2, 160, .03)
+    mine = [i for i in mine if LANDS[i]['key'] not in SHORE and LANDS[i]['key'] not in CITY]; r, c = grow(me, C[mine], [size[i] for i in mine], 1.2, 160, .03)
     for q, i in enumerate(mine): area[(r == q) & me] = i; C[i] = c[q]
-isl = next(i for i, l in enumerate(LANDS) if l['key'] == 'isles'); area[isle] = isl; ground |= isle
+isl = next(i for i, l in enumerate(LANDS) if l['key'] == 'isles'); area[isle] = isl; ground |= isle; area[isle & (np.hypot(xx - 88, yy - 82.5) < 9)] = next(i for i, l in enumerate(LANDS) if l['key'] == 'harbourcity')
 for k0, x0, y0 in (('greycoast', 5, 37), ('cliffs', 6, 57)): area[isle & (np.hypot(xx - x0, yy - y0) < 4)] = next(i for i, l in enumerate(LANDS) if l['key'] == k0)
 kg = np.where(area >= 0, np.array([KK.index(l['owner']) for l in LANDS])[area], -1)
 # where each stands: every place in turn moves to the best spot of its land, until all keep clear of each other, the borders, the cities and the coast
@@ -72,10 +76,9 @@ ridge = np.zeros_like(land)
 for (a0, b0), v in EDGE.items():
     if v == 'ridge': ridge |= nd.binary_dilation(kg == KK.index(a0), iterations=2) & nd.binary_dilation(kg == KK.index(b0), iterations=2)
 dr = far(ridge)[g0].ravel(); homes = {}
-for o, (ld, x, y, r, t) in HOMES.items():
-    m = ga == [l['key'] for l in LANDS].index(ld); c = np.hypot(GX - x, GY - y) + 30 * np.clip(r + .9 - dsea, 0, 9) * (o not in ('isles', 'jarldom')) + 6 * np.clip(r * .7 - dsea, 0, 9) + 30 * np.clip(r + 1.4 - dk, 0, 9); c[~m] = 1e9; q = c.argmin(); homes[o] = (float(GX[q]), float(GY[q]), r)
-place = {q: i for i, l in enumerate(LANDS) for q in l['places']}; FIX = {113, 243, 324, 320, 328}; ALL = list(range(360)); RR = np.array([R[q] for q in ALL]); kind = np.array([[bool(re.search(v, LOOK[q])) for v in KINDS.values()] for q in ALL])
-mood = np.array([1 if q in GENTLE else -1 if q in GRIM else 0 for q in ALL]); MK = np.array([q in FL.MARK for q in ALL]); KD = kind = kind & MK[:, None]; mood = mood * MK; base, cand = {}, {}; hx = np.array([h[:2] for h in homes.values()]); hr = np.array([h[2] for h in homes.values()])
+MK = np.array([q in FL.MARK for q in range(360)]); place = {q: i for i, l in enumerate(LANDS) for q in l['places']}; FIX = {113, 243, 324, 320, 328}; ALL = list(range(360)); RR = np.array([R[q] for q in ALL]); kind = np.array([[bool(re.search(v, LOOK[q])) for v in KINDS.values()] for q in ALL])
+mood = np.array([1 if q in GENTLE else -1 if q in GRIM else 0 for q in ALL]); KD = kind = kind & MK[:, None]; mood = mood * MK; base, cand = {}, {}; ci = [i for i, l in enumerate(LANDS) if l['key'] in CITY]; dcity = far(np.isin(area, ci))[g0].ravel(); dedge = {i: far(area != i)[g0].ravel() for i in ci}
+CT = np.array([INCITY.get(q, '') for q in ALL]); GP = np.where((CT[:, None] == CT[None]) & (CT[:, None] != ''), GAPC, np.where(MK[:, None] & MK[None], GAP, GAP0))
 for q in ALL:
     r, st = R[q], SITE[q]
     if q in FIX: continue
@@ -85,7 +88,10 @@ for q in ALL:
         e += 12 * np.clip(dsea[c] - 1.5, 0, 9) ** 2 + 25 * np.clip(1. - dsea[c], 0, 9) ** 2 if st == 'coast' else 25 * np.clip(r + .45 - dsea[c], 0, 9) ** 2
         if st == 'ridge': e += 1.5 * np.clip(dr[c] - r - 1.6, 0, 9) ** 2
         if st.startswith('edge:'): e += .6 * np.clip(tok[st[5:]][c] - r - 2, 0, 12) ** 2
-        for h, k in zip(hx, hr): e += 30 * np.clip(r + k + (GAP if q in FL.MARK else GAP0) - np.hypot(GX[c] - h[0], GY[c] - h[1]), 0, 9) ** 2
+        for o, s in SEAT.items():
+            if s == q and q not in INCITY: e += .12 * np.hypot(GX[c] - HOMES[o][1], GY[c] - HOMES[o][2])
+        if q in INCITY: e = 16 * np.clip(r * .95 - dedge[place[q]][c], 0, 9) ** 2 + (12 * np.clip(dsea[c] - 2.2, 0, 9) ** 2 if st == 'coast' else 0)
+        else: e += 25 * np.clip(r + .7 - dcity[c], 0, 9) ** 2
     cand[q], base[q] = c, e
 def run(seed):
     g = np.random.default_rng(seed); P = np.array([(SEA[q][0], SEA[q][1]) if q in FIX else (GX[c := g.choice(cand[q])], GY[c]) for q in ALL], float); near = {q: int(SITE[q][5:]) for q in ALL if SITE[q].startswith('near:')}
@@ -93,7 +99,7 @@ def run(seed):
         w = min(1, .15 + it / 12)
         for q in g.permutation(list(cand)):
             c = cand[q]; cx, cy = GX[c], GY[c]; o = np.flatnonzero((np.abs(P[:, 0] - cx.mean()) < np.ptp(cx) / 2 + 9) & (np.abs(P[:, 1] - cy.mean()) < np.ptp(cy) / 2 + 9)); o = o[o != q]
-            d = np.hypot(cx[:, None] - P[o, 0], cy[:, None] - P[o, 1]); e = base[q] + (30 * w * np.clip(R[q] + RR[o] + np.where(MK[o] & MK[q], GAP, GAP0) - d, 0, 9) ** 2 + 1.2 * np.exp(-d / 3)).sum(1)
+            d = np.hypot(cx[:, None] - P[o, 0], cy[:, None] - P[o, 1]); e = base[q] + (30 * w * np.clip(R[q] + RR[o] + GP[q, o] - d, 0, 9) ** 2 + 1.2 * np.exp(-d / 3)).sum(1)
             s = (kind[o] & kind[q]).any(1)
             if s.any(): e = e + .5 * np.clip(9 - d[:, s], 0, 9).sum(1) / 3
             s = mood[o] * mood[q] < 0
@@ -107,14 +113,15 @@ def run(seed):
             e = e + g.random(len(c)) * .3 * (1 - w); b = e.argmin(); P[q] = cx[b], cy[b]
     D = np.hypot(P[:, None, 0] - P[None, :, 0], P[:, None, 1] - P[None, :, 1]) - RR[:, None] - RR[None]; D[np.arange(360), np.arange(360)] = 99; return P, D
 from multiprocessing import Pool
-def clear(D): E = D[np.ix_(MK, MK)]; return E.min(1)
+SAME = (CT[:, None] == CT[None]) & (CT[:, None] != '')
+def clear(D): E = (D + 9 * SAME)[np.ix_(MK, MK)]; return E.min(1)
 def score(D): return (np.clip(1.6 - clear(D), 0, 9) ** 2).sum() + (np.clip(.4 - D.min(1), 0, 9) ** 2).sum()
 if 'keep' not in sys.argv:
   with Pool(3) as pool: tries = pool.map(run, range(3))
   P, D = min(tries, key=lambda t: score(t[1])); print('tries', [float(round(score(t[1]), 2)) for t in tries]); np.save('raw/plan/P.npy', P)
 else:                                                              # 'keep': only the rivers, plots and files anew
   P = np.load('raw/plan/P.npy'); D = np.hypot(P[:, None, 0] - P[None, :, 0], P[:, None, 1] - P[None, :, 1]) - RR[:, None] - RR[None]; D[np.arange(360), np.arange(360)] = 99
-spots = {q: (float(P[q, 0]), float(P[q, 1])) for q in ALL}
+spots = {q: (float(P[q, 0]), float(P[q, 1])) for q in ALL}; homes = {o: (*spots[q], R[q]) for o, q in SEAT.items()}
 # its own lake for each that needs one
 LK = [q for q in ALL if SITE[q] == 'lake']
 for q in LK: x, y = spots[q]; lakes |= ((xx - x) / 2.35) ** 2 + ((yy - y) / 1.75) ** 2 + n1 * .13 < 1
@@ -124,7 +131,6 @@ ids = np.zeros((H, W), int)
 for i, l in enumerate(LANDS):
     m = np.argwhere(area == i); pl = np.array([q for q in l['places']]); d = np.stack([np.hypot(m[:, 1] / S - spots[q][0], m[:, 0] / S - spots[q][1]) - R[q] for q in pl], 1); ids[m[:, 0], m[:, 1]] = pl[d.argmin(1)] + 1
 for q in SEA: x, y = spots[q]; ids[(np.hypot(xx - x, yy - y) < R[q] + .5) & ((area < 0) | isle)] = q + 1
-for j, (x, y, r) in enumerate(homes.values()): ids[(np.hypot(xx - x, yy - y) < r) & (area >= 0)] = 1000 + j
 edge0 = np.zeros((H, W), int)
 def edge(i, j):
     """the border between two kingdoms as one smooth line"""
@@ -175,7 +181,8 @@ for k in KK:
     for q in ALL:
         dq = np.hypot(xx - spots[q][0], yy - spots[q][1])
         if q not in todo: cost += 40 * (dq < R[q] + .25) + 6 * (dq < R[q] + .6)
-    for h in homes.values(): cost += 40 * (np.hypot(xx - h[0], yy - h[1]) < h[2] + .3)
+    for h in (): cost += 40 * (np.hypot(xx - h[0], yy - h[1]) < h[2] + .3)
+    cost += 30 * (np.isin(area, ci) & ~np.isin(area, [place[q] for q in todo]))
     cost += 200 * (kg != KK.index(k)) * ~sink; cost += 1.5 * np.clip(n1, -1, 1) + 1.5; dsk = far(sink)
     todo.sort(key=lambda q: dsk[int(spots[q][1] * S), int(spots[q][0] * S)]); own = sink.copy()
     for q in todo:                                                  # the one nearest the water first; the next flows into it when that is shorter
@@ -194,7 +201,7 @@ dm = np.hypot(P[:, None, 0] - P[None, :, 0], P[:, None, 1] - P[None, :, 1]); pri
 print('land share', round((ground.sum()) / (W * H), 3)); g = np.bincount(ids[ids > 0].ravel()); s = g[1:361]; print('plot px', s.min(), int(np.median(s)), s.max(), 'empty', [L[i]['name'] for i in range(360) if s[i] < 60])
 for j, k in enumerate(KK): y, x = np.nonzero((area >= 0) & (kg == j)); print(f"{k}: {x.min() / S:.0f}-{x.max() / S:.0f} x {y.min() / S:.0f}-{y.max() / S:.0f} = {(x.max() - x.min()) / S:.0f} x {(y.max() - y.min()) / S:.0f}, places {sum(len(l['places']) for l in LANDS if l['owner'] == k)}")
 
-ix = np.flatnonzero(MK); E = D[np.ix_(MK, MK)]; print('landmarks', len(ix), 'clear space: least', E.min().round(2), 'median', np.median(E.min(1)).round(2), 'under 1.3', sorted({tuple(sorted((int(ix[a]), int(ix[E[a].argmin()])))) for a in range(len(ix)) if E[a].min() < 1.3}))
+ix = np.flatnonzero(MK); E = (D + 9 * SAME)[np.ix_(MK, MK)]; print('inside cities least', (D + 99 * ~SAME).min().round(2)); print('landmarks', len(ix), 'clear space: least', E.min().round(2), 'median', np.median(E.min(1)).round(2), 'under 1.3', sorted({tuple(sorted((int(ix[a]), int(ix[E[a].argmin()])))) for a in range(len(ix)) if E[a].min() < 1.3}))
 for kk in SHORE: m = area == [l['key'] for l in LANDS].index(kk); print(kk, 'farthest from the beach', dshore[m & ~isle].max().round(1), 'size', int(m.sum() / 16), end='; ')
 c = D.min(1) + 1; print('clear space between drawings (units): least', c.min().round(2), 'median', np.median(c).round(2), '; under 1.2:', sorted({tuple(sorted((int(i), int(D[i].argmin())))) for i in ALL if c[i] < 1.2}))
 def at(m, q): return m[min(int(spots[q][1] * S), H - 1), min(int(spots[q][0] * S), W - 1)]
