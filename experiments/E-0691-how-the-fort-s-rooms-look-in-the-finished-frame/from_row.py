@@ -21,11 +21,21 @@ def places(b, p, z, front, men, far=False, mid=False):   # [(x %, depth, facing)
     else: X = [a+V[0]/2, e-V[1]/2, e-V[1]/2-12, a+V[0]/2+11, e-V[1]/2-24]; d = a+V[0]+BUST/2   # the decoration next to the left one
     face = lambda x: 'l' if p in ('L', 'BL') else 'r' if p in ('R', 'BR') else 'r' if x < 50 else 'l'
     return [(round(x), q, face(x)) for x, q in zip(X, D)], round(d), (round(c[0]), round(c[1]))
+CROWD = ('most seats are empty, and only six or seven spectators sit on the benches', 'about fifteen spectators sit on the benches, many seats still empty', 'about thirty spectators sit in the rows of seats', 'the stands are full, row above row of spectators')   # the Colosseum's crowd grows with its tier (pt 3079)
+def folk(b, t, below):   # the few small people painted at the back of a public room (pts 2336, 2593, 2599): E-0648 rooms.txt has who, its rooms.py what each people looks like; captives in the Captive Market's pens (pt 3075)
+    import importlib.util as I, glob
+    global G
+    if 'G' not in globals():
+        q = I.spec_from_file_location('guests', glob.glob(O.H+'/../E-0648-*/rooms.py')[0]); m = I.module_from_spec(q); q.loader.exec_module(m); G = {(x['b'], x['tier'], x['v'] == 'underground'): (x, m) for x in m.load()}
+    if b == 'Garden' or (b, t, below) in (('Tournament Grounds', 3, True), ('Zoo', 1, True)): return ''   # none there, nor in a small den (the Zoo's burrow put them among the pens): background people are only ever far away, and a garden has no far end
+    x, m = G.get((b, t, below), (None, None))
+    if b == 'Captive Market' and t < 4: return 'Most pens are empty; in the others, behind the bars, only four or five captives in all sit or stand quietly, small in the picture and only part of the background: nondescript, mature, full-grown men and women between thirty and sixty years old, with plain faces, some human, some green-skinned orcs, some elves; the men are bare-chested in plain brown trousers, the women wear plain brown tunics and trousers.'
+    return re.sub(r'(?<!only )((?:three or four|five or six) )', r'only \1', x['guests']).replace('Far back, behind all five,', 'Far at the back,').replace('a small group of spectators sits on the benches', CROWD[t-1]).replace('our people', 'the pale figures in the attached picture').replace('good-looking grown adults between twenty and sixty years old', 'good-looking, mature, full-grown adults between thirty and sixty years old') if x and x['guests'] else ''
 def row(b, t, below=False):
     r = W.rows(below)[b, t]; (big, p), z = r['big'][0], r['size']; p = 'A' if p == 'S' and r['open'] == 'far' else p; L, d, c = places(b, p, z, r['fk'], r['men'], r['open'] == 'far', any(q == 'M' for _, q in r['big'][1:])); far = r['open'] == 'far'
     r.update(space=r['space'], big=' ; '.join(x for x, _ in r['big']), focal=r['big'][0][0]+'.', second=''.join(x+'. ' for x, _ in r['big'][1:]), say='. '.join(x for x, _ in r['big'])+'.', n=len(r['big']), things=', '.join(r['things']) or 'none', clear=f'{c[0]}-{c[1]}', people=[[x, *O.SIZE[q], int(f == 'l')] for x, q, f in L], deco=[d, 78, 96 if r['fk'] else 90, 0], pos=p, z=z, where=[q for _, q in r['big']])
     r['wide'] = z == 'w' and p in ('L', 'BL', 'R', 'BR'); r['oval'] = (66, 72) if r['wide'] and p[-1] == 'R' else (34, 72) if r['wide'] else None; r['oval'] or r.pop('oval')
-    r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
+    r['folk'] = folk(b, t, below); r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
 def far_mid(r): return r['open'] == 'far' and r['pos'][0] == 'B' and 'M' in r['where']
 def floor(r):   # which part of the floor stays empty; said once
     p = r['pos']; bare = 'where they stand, bare'

@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 46 | 16 | 85 | 8 | 8 | 13 | 176 |
+| 42 | 15 | 92 | 8 | 8 | 12 | 177 |
 
 ## Starting the game
 
@@ -12,10 +12,11 @@
 |---|---|---|---|---|---|
 | Done | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options | `screens/title.jpg` | Accepted (pt 2954, E-0694) | shell.tsx:551 |
 | Done | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin | `screens/start-1-story.jpg` and 7 more | Accepted (pt 2954, E-0694); from scratch: the clickable mock decides | shell.tsx:579 |
-| **To do** | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers |  | Serves save, load, settings and all small questions (pt 2567) | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
-| Needs none | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty |  | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
-| **To do** | Goals at the top right | Up to five active goals with their steps, ticked when done; a card the game brings up when it is needed (pt 3014) |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip. KEY (pt 2879) | common.tsx:70 |
-| **To do** | The goals' page | Every path, how far each is, the points it gives for character creation |  | pt 2566; the name is open. KEY (pt 2879) |  |
+| Done | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers | `screens/dialog-1-question-red.jpg` and 4 more | Accepted (pt 3104, E-0703); its strips change with what it is for and the mood | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
+| Done | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty | `screens/dialog-3-load.jpg`, `screens/dialog-4-options.jpg` | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
+| Done | Goals at the top right | Up to five active goals as seals, the step to do now under them; a card the game brings up when it is needed (pt 3014) | `screens/goals-1-fort.jpg`, `screens/goals-2-card.jpg` | Accepted (pt 3090, E-0701, FT-132); in place of v5's hint strip | common.tsx:70 |
+| Done | The Goals menu, and a goal finished | Your list at the side, the open goals beside it, scrolling; the celebration with the points for character creation | `screens/goals-3-menu.jpg`, `screens/goals-4-finished.jpg` | Accepted (pt 3090, E-0701) |  |
+| Done | The goals' drawings | A woodcut for each of the 51 goals, and the points star | `screens/goals-5-drawings.jpg` | Accepted (pt 3090, E-0701); each alone in goals/ |  |
 
 ## The frame round every screen
 
@@ -51,8 +52,8 @@
 | Done | The fort's animations | A new place and its roofs, a building moved, a new building, digging underground: four painted storyboards | `screens/build-anim-1-new-place.jpg`, `screens/build-anim-2-move.jpg`, `screens/build-anim-3-new-building.jpg`, `screens/build-anim-4-dig.jpg` | pt 2828; playable in E-0685. To draw for the game: the drape, a pickaxe, the raw hole | hold/raise.tsx:43 |
 | Done | A new building stands | "Smithy built!": what it makes, who can work there, the company celebrating in woodcuts on both sides | `screens/build-1-it-stands.jpg` | pt 2814; the picture still shows the older title | Research.tsx:259 |
 | Done | Decorating | The fort without people, a room icon at each room's top left, a chest for many decorations | `screens/build-4-decorate.jpg` | pt 2835. Not drawn: the 48 decorations in the fort's style (FT-145); trophies later (FT-062) | Hold.tsx:138, 160 |
-| **Part done** | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Autumn and spring only. Missing: summer, winter, every weather (FT-106), night | hold/Backdrop.tsx:13 |
-| **To do** | The land round the fort | Thirteen kinds of country behind it: forest, desert, coast, tundra... |  | v5 has 52 paintings, in v5's look. KEY (pt 2879): one country in four seasons and a few others, the rest as instructions | hold/art.ts:29 |
+| Done | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm, day and night | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Made by the game's code, no picture (pt 3067); designed in land-and-sky.md; working scene in the forest: https://claude.ai/artifact/TfyEr3ia6qsRdmaTD6KtTV | hold/Backdrop.tsx:13 |
+| Done | The land round the fort | Thirteen kinds of country behind it and under it, in summer: forest, desert, coast, tundra... | `hold/land/desert.jpg` and 12 more | Accepted (pt 3092, E-0700). For the game: four strips a country in four seasons, made from these | hold/art.ts:29 |
 | **Part done** | Life in the fort | Work, walk, rest, chat | `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg`, `hold/detail-1-zoom-2x3-mixed-T3.jpg` | Missing: patients in bed, sparring, a lesson, the squad waiting in the War Room, arrivals on the road | hold/Life.tsx:62 |
 | **To do** | A room with an event in it | The room lit up, its people in the scene |  |  | Hold.tsx:116 |
 | **To do** | Pops at the week's end | "+2 Morale", "Level 9!" over the heads in the fort |  |  | hold/Life.tsx:178 |

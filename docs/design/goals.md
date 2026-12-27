@@ -2,7 +2,7 @@
 
 > Written by `experiments/E-0696-*/doc.py` from its `paths.py`: change that file and run it again, never this page.
 
-**Status: ACCEPTED (2026-12-27, D-1103 point 3058; the designer: "it looks fine now").** For v6, Early Access (FT-132). The menu's name is still open. Page: https://claude.ai/artifact/RAiJ7qvXkuPSptBpxCmKyG. They stand in place of a tutorial, and they are the achievements: there is no second list (2992).
+**Status: ACCEPTED (2026-12-27, D-1103 point 3058; the designer: "it looks fine now").** For v6, Early Access (FT-132). **The words are accepted too (point 3088, E-0701).** The menu is called "Goals" (3077). How it looks: [concept-art.md](concept-art.md); to click: https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv. They stand in place of a tutorial, and they are the achievements: there is no second list (2992).
 
 ## The rules
 
@@ -17,322 +17,363 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 51 reach 193.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
 - **The paths never lock the game:** everything can be built and done without them.
-- **A menu of its own; each card explains its subject** (2962). A "Show me" button lights the right place.
+- **A menu of its own, "Goals"** (3077): the open goals as cards, scrolling, and the player's list of up to five at the side; a finished goal is gone from it (3074).
+- **One card for a goal everywhere**, the same when it opens by itself, from the fort and from the menu (3069). A green arrow on each step leads to the right place.
+- **The words** (3077, 3082, 3085): at the top one plain line on what the thing is or does, none where the name and the steps say it; every step makes sense out of context; an explanation under a step only where it leaves open what to do. The lines in italics under a subject here are for whoever works on this and are not shown in the game.
+- **Every goal has its own woodcut** (3088): E-0701 `goal-pictures.py`.
 
 ## Quests
 
-The big weekly adventure. Quests bring gold, goods, people and relics. Whoever goes does not work at home that week. **Unlocked:** from the start.
+*The big weekly adventure. Quests bring gold, goods, people and relics. Whoever goes does not work at home that week.* **Unlocked:** from the start.
 
 **The first quest**: open from the start; in order. Appears: when the game starts.
+"The big weekly adventure."
 1. Pick a quest on the quest board
-1. Choose who goes. *Nobody dies on a quest. People can come home hurt.*
-1. Press End Week
+1. Choose a squad for the quest
+1. End the week to send the squad
 1. Win a quest
 
 **Well prepared**: after The first quest; any order. Appears: the first time a quest asks for a skill.
-- Pass a skill check on a quest. *Skills also decide what the squad finds or avoids on the way.*
-- Hit an enemy with an element it is weak to. *The quest’s card shows what the enemy is weak to, and what it resists.*
+- Pass a skill check on a quest
+- Hit an enemy with its weak element. *The quest’s card shows it.*
 - Build the Supply Room
-- Buy an upgrade there for any battle item. *Each upgrade opens one item.*
-- Win a quest with a battle item. *An item uses goods from your stores every time.*
+- Unlock a battle item in the Supply Room
+- Win a quest with a battle item
 
 **Three together**: after Well prepared and The first upgrades; in order.
-1. Buy the Region Map in a Map Room of tier II. *A higher Map Room also makes every quest pay better.*
-1. Beat the boss of a Medium quest. *Whoever stands in front takes the blows.*
-1. Buy the Scout Reports and choose what quests should bring
+"Medium quests are harder and pay better."
+1. Buy the Region Map in the Map Room
+1. Beat the boss of a Medium quest
+1. Buy the Scout Reports in the Map Room
 
 **Hard quests**: after Three together and Higher tiers; in order.
-1. Buy the Danger Map in a Map Room of tier III
-1. Win a Hard quest. *You can choose how many quests of each kind come.*
-1. Beat a complication with the item made against it. *A complication makes the enemy stronger in one way. There is an item against each.*
+"Hard quests pay even better, but require specific battle items."
+1. Buy the Danger Map in the Map Room
+1. Buy Bombs, Scrolls, Coatings or Blessings in the Supply Room
+1. Win a Hard quest
+1. Use the right item against an enemy’s complication
 
 **The nightmare** (hard): after Hard quests; in order.
-1. Buy the Nightmare Map in a Map Room of tier IV
-1. Win a nightmare quest. *It waits four weeks, so you can prepare.*
-1. Win a nightmare quest with nobody hurt
+"Nightmare quests are the hardest. Each stays on the board for four weeks, so you can prepare."
+1. Buy the Nightmare Map in the Map Room
+1. Win a Nightmare quest
+1. Win a Nightmare quest with nobody injured
 
 **Healing wounds**: unlocked when it first happens; any order. Appears: the first time somebody comes home hurt.
-- Build the Infirmary. *It needs a Mess Hall, a Taproom and a Wash House first.*
-- Buy its upgrade “Patient Beds”. *Without beds it only serves medicine.*
-- Heal a wound in a bed there. *A bed costs a fee, and heals one wound a week. A wound makes somebody weaker, and with three they can do nothing but heal.*
-- Heal a wound with a healing potion
+"Injured units have decreased attributes."
+- Build the Infirmary. *Build the Mess Hall, Taproom and Wash House first.*
+- Buy the Patient Beds in the Infirmary
+- Heal an injury in the Infirmary
+- Heal an injury with a healing potion
 
 **Defend the fort**: unlocked when it first happens; in order. Appears: when the first raid is announced.
-1. Pick a squad for the raid. *The fight is in your own rooms. You know about it weeks ahead.*
-1. Beat the raiders. *If they win, or nobody fights them, you lose gold and Morale, never people or rooms.*
+"Raiders attack your fort. If they win, you lose gold and Morale."
+1. Choose a squad to fight the raiders
+1. Beat the raiders
 
 **Runaways**: unlocked when it first happens; any order. Appears: the first time somebody runs away.
-- Catch a captive or thrall who ran away. *You have three weeks. After that they are gone.*
-- Buy an upgrade against escapes. *The three buildings that give Control have one each, at tier III.*
+"Captives and thralls can run away. You have three weeks to catch them."
+- Catch a captive or thrall who ran away
+- Buy an upgrade against escapes. *The Torture Room, Whipping Yard and Guard Post have one each.*
 
 ## Side quests
 
-Requests from clients, filled from home while the squad is away. They are how the goods you make become gold. **Unlocked:** when “The first quest” is done.
+*Requests from clients, filled from home while the squad is away. They are how the goods you make become gold.* **Unlocked:** when “The first quest” is done.
 
 **The first contract**: after The first quest; in order.
+"Clients pay gold for goods or merc services."
 1. Build the Contracts Office
-1. Complete a contract. *A client waits five weeks. For 10 gold you get another one instead.*
+1. Complete a contract for a client
 
 **More contracts**: after The first contract; any order.
-- Raise the Contracts Office to tier II. *Clients then also ask for mercs, and more upgrades open.*
-- Hand over goods a client asks for
-- Lend a merc to a client for a week. *Their own job stands still that week.*
-- Buy the Second Notice Board, so that two clients ask at once
+- Raise the Contracts Office to tier II
+- Complete a contract for goods
+- Lend a merc to a client for a week
+- Buy the Second Notice Board in the Contracts Office
 
 **Better clients**: after More contracts; any order.
-- Raise the Contracts Office to tier III. *Better clients come, and they pay more.*
-- Complete a contract for goods of tier III or higher
-- Complete a contract from a faction. *A faction asks only when it likes you a little.*
+- Raise the Contracts Office to tier III
+- Complete a contract for goods of tier III
+- Complete a contract for a faction
 
 ## Prestige
 
-How famous your company is. You need it for upgrades. As it grows it brings prizes, room for more people, and harder quests with better rewards. **Unlocked:** from the start.
+*How famous your company is. You need it for upgrades. As it grows it brings prizes, room for more people, and harder quests with better rewards.* **Unlocked:** from the start.
 
 **Introduction to Fame**: open from the start; in order. Appears: when the first week is over.
-1. Build any Prestige building. *Each needs its own skill. Its card shows which, and who has it.*
-1. Put somebody to work there. *With nobody working there it gives no Prestige.*
-1. Reach rung 2 of Prestige, “Obscure”. *Every rung brings a prize. You can look ahead at all of them.*
+"Prestige is used on upgrades, and makes quests harder and more rewarding."
+1. Build any Prestige building. *Build the Reading Room, Garden, Exhibit Room or another.*
+1. Assign a worker to a Prestige building
+1. Raise your Prestige to “Obscure”
 
 **More Prestige**: after Introduction to Fame; any order. Appears: the first time you lack the Prestige for an upgrade.
-- Build a second Prestige building. *Choose one whose own bonus fits your company.*
-- Bring any Prestige building’s own bonus to +5%. *Each grows with one thing in the company, and its page says which: one with the goods you have made, one with the enemies you have beaten, one with Morale.*
-- Raise the Gate to tier II. *The Gate gives Prestige with nobody working there.*
-- Buy an upgrade that uses Prestige. *It uses that Prestige for as long as you keep it, and you can undo it to get the Prestige back. If your upgrades use more than you have, Morale and Terror fall after a few weeks.*
+- Build a second Prestige building
+- Raise the special bonus of a Prestige building to +5%. *Its page shows what makes it grow.*
+- Raise the Gate to tier II
+- Buy an upgrade that takes up Prestige
 
 **A name for yourself** (hard): after Introduction to Fame; in order.
-1. Reach rung 5, “Familiar”. *Your Prestige sets how hard quests are. If they get too hard, hold less Prestige.*
-1. Reach rung 10, “Popular”. *Raids begin at rung 6. The paper warns you weeks ahead.*
-1. Reach rung 15, “Celebrated”
-1. Reach rung 20, “Legendary”
+1. Raise your Prestige to “Familiar”
+1. Raise your Prestige to “Popular”
+1. Raise your Prestige to “Celebrated”
+1. Raise your Prestige to “Legendary”
 
 **A great name** (hard): after A name for yourself; in order.
-1. Reach rung 21
-1. Reach rung 22
-1. Reach rung 23
-1. Reach rung 24
-1. Reach rung 25
+1. Raise your Prestige to “Legends Tier 1”
+1. Raise your Prestige to “Legends Tier 2”
+1. Raise your Prestige to “Legends Tier 3”
+1. Raise your Prestige to “Legends Tier 4”
+1. Raise your Prestige to “Legends Tier 5”
 
 ## Production
 
-Your buildings make goods from other goods. You need them for meals, upgrades, quests and clients. **Unlocked:** when “The first quest” is done.
+*Your buildings make goods from other goods. You need them for meals, upgrades, quests and clients.* **Unlocked:** when “The first quest” is done.
 
 **Introduction to Production**: after The first quest; any order.
-- Choose what a building makes. *Each tile makes one good, and the work fills them in order.*
-- Buy more tiles. *When there is more work than tiles, the rest of the work is lost.*
-- Build another production building. *Each makes its own goods.*
-- Make a good out of another good. *A good’s card shows what it is made from.*
+"Each tile makes one good. With too few tiles, work is lost."
+- Swap a production tile with another
+- Buy more tiles for a building
+- Build another production building
+- Make a good out of another good
 
 **Better goods**: after Introduction to Production and The first upgrades; in order.
-1. Make any good of tier II. *It needs somebody of skill level 3.*
-1. Make any good of tier III. *It needs skill level 6.*
-1. Make any good of tier IV. *It needs skill level 10.*
+"Goods of higher tiers need workers with a higher skill level."
+1. Make a good of tier II
+1. Make a good of tier III
+1. Make a good of tier IV
 
 ## Buildings
 
-How to build, and what upgrades and higher tiers give you. **Unlocked:** when “Introduction to Fame” is done.
+*How to build, and what upgrades and higher tiers give you.* **Unlocked:** when “Introduction to Fame” is done.
 
 **Introduction to Building**: after Introduction to Fame; in order.
-1. Open a new place. *Above the fort or below it.*
-1. Build something. *It can stand anywhere it fits. Only a few need the ground, or a place below it.*
+"You can dig below the fort or build on top of it."
+1. Open a new building spot in the fort
+1. Build something in a new spot
 
 **The first upgrades**: after Introduction to Building and Introduction to Production; any order.
-- Buy an upgrade for a new good
-- Buy a second place to work
-- Move a room. *It costs nothing.*
-- Raise any building to tier II. *The whole building works better, and new upgrades open. Its page shows the materials.*
+- Buy an upgrade that unlocks a new good
+- Give a building room for a second worker
+- Move a building to another place
+- Raise any building to tier II
 
 **Higher tiers**: after The first upgrades; any order.
-- Raise any building to tier III. *What it costs depends on the kind of building. Make those goods ahead.*
+- Raise any building to tier III
 - Let a building choose by itself what to make
 - Raise any building to tier IV
 
 ## Efficiency
 
-How much a building gets out of the people who work there. It counts for every building. **Unlocked:** when “Introduction to Production” is done.
+*How much a building gets out of the people who work there. It counts for every building.* **Unlocked:** when “Introduction to Production” is done.
 
 **Introduction to Efficiency**: after Introduction to Production; in order. Appears: when a building first reaches tier II.
-1. Buy a toggle for any building. *It uses up a good every week, and the building works better. When that good runs short, toggles take it before your people do.*
-1. Have a production building work at +70% efficiency. *Toggles and higher tiers both add to it. The building’s page shows everything that does.*
-1. Have a Prestige building work at +70% efficiency. *It then gives more Prestige with the same people.*
+"Buildings have efficiency: the higher it is, the higher the production. Toggles increase efficiency at the cost of another good."
+1. Buy a toggle for any building
+1. Reach +70% efficiency in a production building
+1. Reach +70% efficiency in a Prestige building
 
 **Full speed**: after Introduction to Efficiency; any order.
-- Buy a second toggle for the same building. *What two toggles add is summed up.*
-- Increase a toggle’s effect. *It uses more of the good, and helps more.*
+"The toggles of a building add up. A stronger toggle costs more goods."
+- Buy a second toggle for the same building
+- Make a toggle stronger
 
 **Gold levels** (hard): after Full speed; any order.
-- Pay for a gold level. *At tier IV a building can be made better again and again, for gold and a little Prestige.*
-- Have a building work at +250% efficiency
+"Gold levels increase efficiency at the cost of gold and, later, Prestige."
+- Buy a gold level for any building
+- Reach +250% efficiency in any building
 
 ## Morale
 
-Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets. **Unlocked:** when “Introduction to Fame” is done.
+*Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets.* **Unlocked:** when “Introduction to Fame” is done.
 
 **Introduction to Morale**: after Introduction to Fame; any order. Appears: the first time somebody could level up but lacks Morale.
-- Build any building that serves a need. *A good gives Morale only once its building stands: food needs a Mess Hall, drinks a Taproom.*
-- Have buildings for three needs. *Every need you serve adds Morale. Food and drink come first: whoever goes without for three weeks in a row leaves.*
-- Someone reaches level 4. *Every level asks for more Morale. Without it their skills stop growing.*
+"Morale is needed to level up. Serving needs increases it. People who go three weeks without food or drink leave."
+- Serve any need of your mercs. *Build the Mess Hall, Taproom or Wash House.*
+- Serve three needs of your mercs
+- Get a merc to level 4
 
 **The first winter**: after Introduction to Morale; in order. Appears: with the event of the first autumn.
-1. Go into winter with enough food in store. *The Farm rests in winter and the Market is shut.*
-1. Get through a winter with nobody hungry
+"In winter the Farm makes nothing and the Market is closed."
+1. Store enough food before winter
+1. Get through winter with nobody hungry
 
 **A better life**: after Introduction to Morale and The first upgrades; any order.
-- Buy an upgrade that lets a building serve a new good. *Every new good adds Morale.*
-- Stop serving a good. *You can switch any good off, for everybody or for one person. It gives no Morale then, but it stays in your stores.*
-- Someone reaches level 7
+"Every new good you serve increases Morale. Turn a good off to save it."
+- Assign a worker to a Morale building
+- Unlock a new good that serves a need
+- Stop serving one good to your mercs
+- Get a merc to level 7
 
 **Rising higher** (hard): after A better life; in order.
-1. Someone reaches level 10. *Higher levels ask for goods of higher tiers.*
-1. Someone reaches level 15
-1. Someone reaches level 20
+1. Get a merc to level 10
+1. Get a merc to level 15
+1. Get a merc to level 20
 
 ## Manpower
 
-Manpower is how many of your people can work at once. A merc takes one, a thrall half. **Unlocked:** when your first recruit comes.
+*Manpower is how many of your people can work at once. A merc takes one, a thrall half.* **Unlocked:** when your first recruit comes.
 
 **The first recruit**: after Introduction to Fame; any order. Appears: when your first recruit comes.
-- Let a new recruit stay. *Everybody but you gets a wage every week, also when you have no gold left. If somebody does not fit, you can send them away.*
-- Build the Hostel. *New people come to the fort through it.*
-- Build another room for beds. *Four more people can live there.*
-- Have people worth 6 manpower. *Prestige raises how much manpower you can use. Whoever is too many stands idle.*
+"Recruits need a bed and a weekly wage. Manpower is how many units can work at once."
+- Take a recruit into your company
+- Build the Hostel
+- Build another Dormitory
+- Grow your company to 6 manpower
 
 **Looking for a skill**: after The first recruit; any order. Appears: the first time nobody has the skill for a job.
-- Put a recruiter to work in the Hostel. *They find somebody new every week. The better they are, the more stars.*
-- Put up the Mercs Wanted Sign and ask for a skill
-- Build the Training Hall. *You can also teach a skill to somebody you have.*
-- Give a lesson in it. *A teacher can only teach up to their own level.*
+"Find a recruit with the skill you need."
+- Assign a recruiter to the Hostel
+- Ask for a skill on the Mercs Wanted Sign
+- Build the Training Hall
+- Teach somebody in the Training Hall. *New recruits start at level 1. Use the Training Hall to quickly bring them up to speed.*
 
 **A bigger company** (hard): after The first recruit; in order.
-1. Have people worth 10 manpower. *A merc counts as one, a thrall as half.*
-1. Have people worth 20 manpower
-1. Have people worth 30 manpower
-1. Have people worth 40 manpower
+"Higher Prestige automatically increases your maximum manpower."
+1. Grow your company to 10 manpower
+1. Grow your company to 20 manpower
+1. Grow your company to 30 manpower
+1. Grow your company to 40 manpower
 
 ## Gold and the Market
 
-Gold pays wages, buildings and upgrades. The Market sells what you lack. **Unlocked:** when “The first quest” is done.
+*Gold pays wages, buildings and upgrades. The Market sells what you lack.* **Unlocked:** when “The first quest” is done.
 
 **The Market**: after The first quest; any order. Appears: the first time you lack a good.
+"The Market sells goods you lack, as long as you have produced them once."
 - Build the Market
-- Buy something. *It sells goods you have made once before, and a few plain ones from the start.*
-- Raise the Market to tier II. *It then sells better goods.*
+- Buy a good at the Market
+- Raise the Market to tier II
 
 ## Fortune
 
-What you win comes covered. It waits on Fortune until you open it. **Unlocked:** when you win your first covered prize.
+*What you win comes covered. It waits on Fortune until you open it.* **Unlocked:** when you win your first covered prize.
 
 **Introduction to Fortune**: after Introduction to Fame; any order. Appears: when you win your first covered prize.
-- Open a treasure chest. *Its color and its stars show how good it is.*
-- Open a recruit
-- Open a relic
+"Chests, recruits and relics you win wait in Fortune until you open them."
+- Open a treasure chest in Fortune
+- Reveal a recruit in Fortune
+- Reveal a relic in Fortune
 
 **Five stars** (hard): after Introduction to Fortune; any order.
-- Open a 5★ treasure chest. *The more stars, the more is inside.*
-- Open a 5★ recruit. *Stars show how far somebody can grow.*
-- Open a 5★ relic
+- Open a 5★ treasure chest
+- Reveal a 5★ recruit
+- Reveal a 5★ relic
 
 ## Relics
 
-A relic makes the one who holds it stronger. Everybody can hold one. **Unlocked:** when you get your first relic.
+*A relic makes the one who holds it stronger. Everybody can hold one.* **Unlocked:** when you get your first relic.
 
 **The first relic**: after Introduction to Fame; in order. Appears: when you get your first relic.
-1. Build the Relic Room. *Nobody works there. Every tier makes all your relics stronger.*
-1. Give somebody a relic. *Thralls can hold one too. Some relics help in a fight, some help the building their holder works in.*
+"Relics make their holder stronger. Every unit can hold one."
+1. Build the Relic Room
+1. Give a relic to a merc or thrall
 
 **Better relics**: after The first relic; any order. Appears: when you get your first orb.
-- Use a reroll orb on a relic. *It changes everything the relic does.*
-- Use an exalt orb on a relic. *It adds one more bonus, if the relic has room for it. These orbs are rare.*
+- Use a reroll orb on a relic. *It changes all bonuses of the relic.*
+- Use an exalt orb on a relic. *It adds one more bonus to the relic.*
 - Build the Warehouse and raise it to tier II
-- Buy its upgrade “Relic Combining Bench”
-- Make one relic out of two. *It is free, once a week, and both old relics are gone.*
+- Buy the Relic Combining Bench in the Warehouse
+- Combine two relics into one
 
 **The finest relics** (hard): after Better relics; any order.
-- Have a 5★ relic. *The more stars, the more bonuses it can have, and the stronger they are.*
-- Have a relic of 5★ Value. *Value decides which kinds of bonus a relic can get. From 4★ on it can get any of them.*
+"Value unlocks rarer bonuses. Stars make bonuses more likely to have high stars."
+- Own a 5★ relic
+- Own a relic with 5★ in Value
 
 ## Items
 
-An item is used up on somebody: it heals a wound, teaches a skill, or adds a star. **Unlocked:** when you get your first item.
+*An item is used up on somebody: it heals a wound, teaches a skill, or adds a star.* **Unlocked:** when you get your first item.
 
 **The first items**: after Introduction to Fame; any order. Appears: when you get your first item.
-- Build the Warehouse. *Goods and gold both waste away a little every week. The Warehouse slows it.*
-- Use an item. *Some heal, some teach a skill or make somebody better at one. Orbs are used on relics.*
+"Items have variable effects. Use them from the Items menu."
+- Build the Warehouse
+- Use an item on somebody
 
 ## Captives
 
-People caught on quests. Train them and sell them, make them thralls, or win them over as mercs. **Unlocked:** when you become “Noticed”.
+*People caught on quests. Train them and sell them, make them thralls, or win them over as mercs.* **Unlocked:** when you become “Noticed”.
 
 **The first captive**: after Introduction to Fame; in order.
+"Captives are your prisoners. Each needs a pen."
 1. Build the Prison
-1. Take in a captive. *Every captive needs a free pen.*
+1. Put a captive in the Prison
 
 **The captive trade**: after The first captive; in order. Appears: when you take in your first captive.
+"Only trained captives can be sold."
 1. Build the Captive Market
-1. Put a trafficker to work in it. *They bring a captive every week. With the Captive Order Book you can ask them for a skill.*
+1. Assign a trafficker to the Captive Market
 1. Build the Obedience Classroom
-1. Train a captive there. *Train them in the skill they are to be sold for.*
-1. Sell a trained captive. *Handing one to a client counts too. You can also win captives over, and they join you as mercs.*
+1. Train a captive in the Obedience Classroom
+1. Sell a trained captive
 
 **A captive request**: after The captive trade; in order.
-1. Build the Contracts Office. *Its clients can also ask for captives.*
-1. Buy its upgrade “Captive Buyers’ Board”. *It opens at tier II, once you have the Obedience Classroom.*
-1. Fulfill a captive request. *A client asks for a skill, and pays more than the usual price.*
+"Some clients want a captive with a certain skill, and pay more."
+1. Build the Contracts Office
+1. Buy the Captive Buyers’ Board in the Contracts Office
+1. Sell a captive to a client who asks for one
 
 ## Thralls
 
-Thralls work without a wage and take half the manpower of a merc. But they must be kept under control. **Unlocked:** when “The first captive” is done.
+*Thralls work without a wage and take half the manpower of a merc. But they must be kept under control.* **Unlocked:** when “The first captive” is done.
 
 **The first thrall**: after The first captive; in order. Appears: when you take in your first captive.
-1. Build the Thrall Exercise Yard. *Captives are made thralls here.*
-1. Make a captive a thrall. *Put a trainer with Intimidation to work there. It takes a week.*
-1. Give the thrall a job. *They can do nearly every job, but not guard other thralls or trade in captives. They can go on quests too, with at least one merc.*
+"Thralls get no wage and take half the manpower of a merc."
+1. Build the Thrall Exercise Yard
+1. Turn a captive into a thrall. *Assign a trainer with Intimidation to the Thrall Exercise Yard.*
+1. Give a thrall a job
 
 **Under control**: after The first thrall; in order. Appears: when you have your first thrall.
-1. Build any building that gives Control. *The Torture Room needs somebody with Intimidation, the Whipping Yard Melee, the Guard Post Ranged. Build the one you have somebody for.*
-1. Put somebody to work in it. *Every thrall has Defiance. Keep your Control above it, or their Terror falls.*
+"Every thrall has Defiance, which grows with their level. If it is higher than your Control, Terror falls."
+1. Build any Control building. *Build the Torture Room, Whipping Yard or Guard Post.*
+1. Assign a worker to a Control building
 
 **More Control**: after Under control; any order.
-- Buy a toggle for a building that gives Control. *More thralls, and thralls of a higher level, have more Defiance. A toggle makes the building give more Control.*
-- Build a second building that gives Control. *The Control of all three is added up.*
-- Put somebody to work in the second one too
+"More thralls mean more Defiance, so you need more Control."
+- Buy a toggle for a Control building
+- Build a second Control building
+- Assign a worker to the second Control building
 
 **Introduction to Terror**: after The first thrall; any order. Appears: the first time a thrall could level up but lacks Terror.
-- Build any building that serves a need of the thralls. *Terror does for thralls what Morale does for mercs. A building that gives Control opens these buildings.*
-- Have buildings for all three needs of the thralls. *They are food, discipline and wellbeing. Every need you serve adds Terror.*
-- A thrall reaches level 4. *Every level asks for more Terror.*
+"Terror is needed for thralls to level up, similar to how Morale is needed by mercs to level up."
+- Serve any need of your thralls. *Build the Thrall Mess, Discipline Yard or Captive Yard.*
+- Serve all three needs of your thralls
+- Get a thrall to level 4
 
 **More Terror**: after Introduction to Terror; any order.
-- Buy an upgrade that lets a building serve the thralls a new good. *Every new good adds Terror.*
-- Stop serving the thralls a good. *You can switch any good off, for all of them or for one. It gives no Terror then, but it stays in your stores.*
-- A thrall reaches level 7
+- Unlock a new good for your thralls
+- Stop serving one good to your thralls
+- Get a thrall to level 7
 
 **Stronger thralls** (hard): after More Terror; in order.
-1. A thrall reaches level 10. *Higher levels ask for goods of higher tiers.*
-1. A thrall reaches level 15
-1. A thrall reaches level 20
+1. Get a thrall to level 10
+1. Get a thrall to level 15
+1. Get a thrall to level 20
 
 ## Factions
 
-Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own. **Unlocked:** when “The Market” is done.
+*Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.* **Unlocked:** when “The Market” is done.
 
 **The first gift**: after The Market; in order.
-1. Build the Envoy’s Office. *It needs the Market first.*
-1. Put an envoy to work there. *Their work fills wagons with gifts.*
-1. Choose which faction the gifts go to. *Each wagon goes to one faction. Whoever gets nothing slowly likes you less.*
-1. Reach 10 favor with any faction. *From 10 on they ask you for help with quests.*
+"The Envoy’s Office increases a faction’s favor. Favor naturally falls over time: the higher it is, the faster it falls."
+1. Build the Envoy’s Office
+1. Assign an envoy to the Envoy’s Office
+1. Choose a faction to send gifts to
+1. Reach 10 favor with any faction
 
 **Quests for factions**: after The first gift; any order. Appears: the first time two factions quarrel.
-- Win a quest for a faction. *It pays favor too.*
-- Win a quest from a conflict between two factions. *You choose a side. The other will like you less.*
+"Quests for a faction also pay favor. In a conflict you may lose favor with the other side."
+- Win a quest for a faction
+- Win a quest in a conflict between two factions
 
 **Gifts from factions**: after The first gift; any order.
-- Receive a blueprint from a faction. *With it, more of their people come to you as recruits.*
+"Factions send blueprints, recruits and gifts, as long as you maintain their favor."
+- Receive a blueprint from a faction
 - Receive a recruit from a faction
-- Receive a gift from a faction. *The more favor you have, the better the gifts.*
+- Receive a gift from a faction
 
 **Great friends** (hard): after Gifts from factions; in order.
-1. Reach 20 favor with any faction. *At 20, 80 and 320 they send people of their own, or a blueprint.*
-1. Reach 40 favor with any faction. *At 40, 160 and 640 they send gifts, each time better ones.*
+1. Reach 20 favor with any faction
+1. Reach 40 favor with any faction
 1. Reach 80 favor with any faction
 1. Reach 160 favor with any faction
 1. Reach 320 favor with any faction
@@ -340,15 +381,15 @@ Nine factions live around you. The more one of them likes you, the more they giv
 1. Reach 1,000 favor with any faction
 
 **Loved by all nine** (hard): after Great friends; any order.
-- 1,000 favor with the Northern Jarldom
-- 1,000 favor with the Western Kingdom
-- 1,000 favor with the Eastern Empire
-- 1,000 favor with the Southern Isles
-- 1,000 favor with the Wolfkin Tribes
-- 1,000 favor with the Catfolk Bazaar
-- 1,000 favor with the Elven Woods
-- 1,000 favor with the Dragon Throne
-- 1,000 favor with the Orc Horde
+- Reach 1,000 favor with the Northern Jarldom
+- Reach 1,000 favor with the Western Kingdom
+- Reach 1,000 favor with the Eastern Empire
+- Reach 1,000 favor with the Southern Isles
+- Reach 1,000 favor with the Wolfkin Tribes
+- Reach 1,000 favor with the Catfolk Bazaar
+- Reach 1,000 favor with the Elven Woods
+- Reach 1,000 favor with the Dragon Throne
+- Reach 1,000 favor with the Orc Horde
 
 ## Not taught by a goal
 

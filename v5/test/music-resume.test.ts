@@ -56,4 +56,18 @@ describe('point 1163: home music resumes after a quest', () => {
       expect(cueTerrain()).toBeUndefined(); // a cue for any place
     } finally { m.library.victory.splice(0, m.library.victory.length, ...saved); }
   });
+  // D-1103 point 3071: a raid at home plays its raiders' own recording; raiders with none play the stronghold's
+  it('a raid plays the music of its raiders', async () => {
+    const m = await import('../src/web/audio/music');
+    const raid = (foeType: string) => m.raidPlace(foeType);
+    expect(raid('Northern Jarldom')).toBe('raid/northern-jarldom');
+    const heard = (at: string) => { m.setGameMusic(null, null); m.setGameMusic(null, at); return m.currentRecording()?.id; };
+    const usual = m.library.quest.find(q => q.id === m.library.routes.stronghold)!.battle.id;
+    expect(heard(raid('Unknown'))).toBe(usual);
+    const own = Object.entries(m.library.raid ?? {});
+    for (const [who, track] of own) expect(heard(`raid/${who}`)).toBe(track.id);
+    expect(new Set(own.map(([, t]) => t.id)).size).toBe(own.length); // no two raiders share one
+    m.setVictoryMusic('qr', m.library.hold[0]!.seasons[0]!, raid('Unknown'));
+    expect(m.library.victory.find(c => c.id === m.currentRecording()?.id)?.terrain).toBe('stronghold');
+  });
 });

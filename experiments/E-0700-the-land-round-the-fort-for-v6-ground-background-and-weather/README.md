@@ -2,10 +2,10 @@
 id: E-0700
 title: The land round the fort for v6: ground, background and weather by country and season, first concept pictures
 date: 2026-12-27
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: How do the fort's ground, the land behind it and the weather look in each country and season?
-verdict:                  # one line, filled in when done: the answer
+verdict: works: 13 countries accepted as final concept art (pt 3092); a working sky with parallax, seasons and weather by code; the system in docs/design/land-and-sky.md
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -53,4 +53,70 @@ The designer: "the undergrounds are all drawn incorrectly" / "the first floor in
 - **How far each follows the camera:** far 0.12, middle 0.3, near 0.6, ground and fort 1.
 - **Weak:** thick fog lies flat over the near trees (Haiku); no sandstorm, ash or blizzard made yet.
 
-**Price of the finals (estimate, not approved).** API, `gpt-image-2.6-sunburst` high, 3840x1280, the widest it makes: about $0.11 a picture (3072x2048 cost $0.112 in E-0439; this size not measured). A panorama is 3 strips x 4 seasons = 12; the ground is one a country x 4. 13 countries: 3 panoramas each = 520 pictures, about $57; 5 each = 832, about $92.
+**Price of the finals (estimate, not approved; replaced by point 3078: one panorama a country, 16 pictures, about $2, all 13 about $23 to $29).** API, `gpt-image-2.6-sunburst` high, 3840x1280, the widest it makes: about $0.11 a picture (3072x2048 cost $0.112 in E-0439; this size not measured). A panorama is 3 strips x 4 seasons = 12; the ground is one a country x 4. 13 countries: 3 panoramas each = 520 pictures, about $57; 5 each = 832, about $92.
+
+### Round 4: the land at the fort's own size; the system's design (point 3076)
+
+The designer: "yes good HOWEVER in your demo, there are hug leaves on the floor making the fort looks weird. the ground also wrong." Cause: size, not resolution: round 3's strips were painted with nothing to show how big a person is (Haiku: ferns taller than people, flowers as big as heads). `scale.py plan` puts a slice of the real fort with its people at the left of the plan; `scale.py cut` takes it off. Near, middle and ground drawn again, 12 pictures, first try each; between seasons 95.7% or more the same area. The ground is now one tile, repeated and turned over. `cut.py` also takes out what the magenta left on bare twigs (8% of the winter near trees).
+
+**The design: [docs/design/land-and-sky.md](../../docs/design/land-and-sky.md)**, and the page's tab "How it works". Haiku still calls the big oak at the right large (about four floors); kept, a real oak's size.
+
+### Round 5: the final concept pictures, all 13 countries (point 3080)
+
+The designer: "you first do the FINAL concept art with openai codex, then we translate it into the panorama, so that one call is enough" / "lets maximize how pretty you can get them". `views.txt` is the table (far, middle, near, ground, earth, colours); `final.py` makes the plan and the prompt; two takes a country, summer, clear, 1672x941, Codex. Order: `final.py plan` > `draw.sh` > `rooms.py` > `final.py soil` > `draw.sh` > `final.py set` (`round6.sh`, `round7.sh`).
+- **Sizes said by the people in the fort** ended the giant leaves (jungle before: leaves 2 to 3 people long, Haiku). Eight near lands were still too big at first and drawn again: plants named one by one (irises, lilies, cattails) come out large; "tiny yellow flowers", "thin reeds no higher than the fences" come out right.
+- **The earth is a second call of its own.** Painted together with the land it came out as a flat slab in nearly all (Haiku); painted alone, with bending layers, roots, a few finds and a shadow round the cellars, Haiku preferred it in 22 of 26.
+- **Checks:** fort moved 0 px in all; solid earth beside both cellars in all 26 (`under.py`). Haiku's one doubt left: savanna B's big rocks.
+
+(Answered in round 6.)
+
+### Round 6: the picks, tidied (point 3086)
+
+Plains A, Forest A, Jungle A, Riverlands B, Savanna B, Mountains A, Waterside B, Marsh A with B's big tree, Taiga A, Tundra A, Desert A, Volcanic B: `raw/pics/t-<country>f.png`. Hills: both turned down ("should be way more hilly"), two new ones drawn (`f-hills-af`, `f-hills-bf`).
+- `tidy.py` takes out what would have to move or stands alone, `tidy2.py` the small leftovers on a piece at twice the size. **An edit softens the whole picture (down to 0.74 of its sharpness), so only the changed spots are taken from it:** 0.97 to 0.99 kept.
+- Also taken out by the same rule, not named by the designer: the plains' windmill and sheep, the forest's deer, the jungle's parrots, the savanna's animals and volcano smoke, the lighthouse, the marsh's herons, the tundra's deer, the camel caravan, the volcano's plume and the lake's steam. Kept: the villages in the plains and at the seaside, the river castle town, the pyramid, the marsh ruin, the standing stones, the half-buried statue.
+- **Clouds:** the same sheet of 12 for all countries today; the clouds in these pictures are not used in the game.
+
+**Round 7 (point 3089):** Hills B (`t-hillsf.png`). The mountains read too much like the taiga (lake, pines), so two new ones: the fort on a bare summit over a deep valley, no trees near (`f-mountains-af`, `f-mountains-bf`; Haiku 9 and 8 of 10 different from the taiga). The plan and prompt carry one more line than the other countries', written straight into `prompts/f-mountains-*.txt`. Then: mountains B (`t-mountainsf.png`). All 13 are final (point 3092): `docs/img/concept-art/hold/land/`; `views.txt` now says what the accepted pictures show.
+
+### Round 8: the road out of the Gate, Taiga (point 3095). Turned down: "its ugly"
+
+The accepted picture had no road, and the painter had filled the Gate's opening with a church window and a purple view (the real Gate, E-0691, is an open arch).
+- **First try, the road straight back and out to the right: wrong.** We look down on the land, so beside the fort it came into view at roof height, "ends at the roof" (Haiku; `raw/pics/old-road/`).
+- **Second, kept (*Claude's design*):** a short drive leaves the Gate and meets a country road running left to right just behind the fort. It shows at ground level on both sides, turns back at the right, follows the lake and climbs to the pass. The Gate always stands in the middle of the ground floor, so the road's place in the land is fixed and fits every size of fort. A road that runs sideways can slide with the near land's parallax and still meet the drive (reasoned, not tried in the working scene).
+- **The Gate:** cobbles with wheel tracks run from the hall under the arch without a step; oak doors swung outwards, the portcullis raised.
+- Scripts now in `prompts/old-road/`, pictures in `raw/pics/old-road/`. `road.py plan` (the course drawn in flat tan on the accepted picture, the fort's place magenta) > `draw.sh` > `gate.py join`, `plan` > `draw.sh` > `gate.py put`; `gate.mjs` renders the small forts at the tall one's scale and the Gate close by. Checks: `seeroad.py`, `seegate.py` (Haiku). Pictures: `raw/pics/gate-taiga.png`, `-tall.png`, `-small.png`; the land alone `road-taiga-land.png`.
+- **For the strips:** the road crosses the near, middle and far land; each crossing must be hidden behind trees or a rise.
+
+### Round 9: a road piece behind the Gate (point 3103). Waiting for the designer
+
+The designer: the panorama stays as accepted; the Gate is "fully magenta right after it"; the panorama lays a small picture of a road there. All on Codex, about a minute each:
+1. **The Gates 1 and 3** (E-0691's drawings) with their short road made magenta: `raw/pics/gate-t<n>.png`; copies, E-0691's own files are untouched. The other Gates need the same.
+2. **The road piece**, `piece-taiga-b.png` (A was the stiffer one): attached are a plan (the road in tan, the ground in green, the Gate's outline, two guards for size) and the accepted Taiga picture. Cut out on magenta, loose leaves on three sides.
+3. **The join**, `piece-taiga-b-edge.png`: earth and moss over the floor's edge. Made by code it looked like torn paper, so the artist painted it. *In the game it is a narrow strip over the floor, one for each Gate's floor (Claude's).*
+4. **The land without the fort**, `land-taiga-whole.png`: the accepted picture, only the fort's place filled; also of use for the strips.
+
+`round9.sh` has the order. Checks: `seegate.py` (Haiku). The page's guards cast a shadow on the opening; taken off. Not tried: the piece in the moving scene, its other seasons.
+
+### Round 10: the road grown into the land, without the fort (point 3106). Waiting for the designer
+
+`blend.py`: the piece is pasted into the land's middle at three times the size and the artist paints that part as one land (`ask`, `lay`); a second call paints the front edge, where the road ended in a straight line (`front`). Only that middle is put back, the rest stays the accepted picture. Shown: `raw/pics/blend-taiga-bf-land.png` (B; Haiku: nothing pasted), `-small.png` (the small fort in front of it, nothing else laid in). *So the strips need no separate piece at the fort's own scale; close by, the piece of round 9 is the sharp version of the same road (Claude's).* `seeblend.py` checks.
+
+**Ruled (point 3107):** the road is painted into the near land, no separate piece; only the far things have parallax, the near land moves with the fort.
+
+### Round 11: the Taiga's four strips, low resolution, put together (point 3109). Waiting for the designer
+
+Page: tab "The Taiga, moving" (`taiga.js`, made from `sky.js`). Codex, 2172 x 724 each, summer, about a minute a strip. `strips.py plan` > `draw.sh st-taiga-<layer>` > `strips.py join`, `forts`; `gate.mjs ... big` renders the forts.
+- **All strips share one canvas** (2332 x 777 of the page's units), so at rest they add up to the accepted picture. The accepted picture, with the road, stands in the middle of each plan.
+- **First try:** only the near land kept its place; the mountains, lake and earth came back at other sizes, up to 1.4 times. **Second:** code clears away what is not the layer (the near land's own outline makes the others grey where it covers them) and the prompt says "what is painted there is final, paint only the grey". Then every measured block sat within 2 px (`blocks.py`). *Do it this way for every country, near land first.*
+- **The lake is a hole in the middle strip; the water is code:** what stands above the waterline turned over in thin swaying rows, the water's colour, ripples, rain's rings, the moon's path. No second painting for the weather.
+- **Near land and ground move with the fort;** middle land 0.3, far land 0.12. In grey weather the land also loses colour. Zoomed in, the sharp road of round 9 shows through the Gate.
+- **Checked:** `shots.mjs` with TG=1 (no file missing, 60 frames a second), `seetaiga.py` (Haiku, 10 stills: no gap or end at the far left and right, water believed in clear weather, rain and night).
+- **Weak:** the near land is soft when zoomed in (low resolution); fog is thin over near trees; the mirror image is too crisp in rain; winter, spring and autumn not drawn.
+
+## Next, in an experiment of its own
+
+1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
+2. Two more cloud sheets, thin streaks and storm banks (Claude's proposal, not answered).
+3. Sandstorm, blizzard, ash and downpour in the working sky.
+

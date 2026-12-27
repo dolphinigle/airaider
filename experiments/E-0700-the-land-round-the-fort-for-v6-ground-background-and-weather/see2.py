@@ -1,0 +1,3 @@
+import look as K, sys; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as X
+Q='A side-on fort-building game: a cut-open fort with small people in its rooms, in a forest. Short: 1 Compared with the people: are grass, ferns, bushes, trees, leaves on the ground, roots the right size, or is something giant? 2 Does the ground meet the fort\'s foot, and is there a gap, seam, repeated or mirrored pattern, or a band of flat colour? Where? 3 Do near land, middle land and hills join? 4 Pink or magenta anywhere on plants? 5 Worst thing; score 0-10.'
+with X(5) as x: [print('==',n,a,'\n') for n,a in x.map(lambda n:(n,K.L.ask([Image.open(f'raw/shots/{n}.png').convert('RGB')],Q)),sys.argv[1:])]

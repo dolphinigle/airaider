@@ -12,18 +12,26 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
-## NEXT: the designer reads the table, then the drawing (after round 27)
+## NOW: all of tier 1 is drawn, above and below ground (point 3108); waiting for the designer's look
 
-**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28): sixteen good; four conceived again and 96 rows changed for it (round 29): "the rest looks fine"; Training Ground 2 and Captive Market 2 below again, 40 rows changed (round 30), waiting for their look. Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
+All 101 rooms of tier 1 have a picture (53 above, 48 below), on top of https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT. **The 48 below and the new Gate are not yet accepted.** Next, on the designer's word only:
+1. What they name in tier 1 below: fix the row, then draw anew, never edit the picture (3099).
+2. **Before tiers 2 to 4:** one room with the new terrace wording (`behind: out`, for example Guild Hall 4), since it is not drawn yet. Then tier by tier, a handful first.
+
+**How a batch goes:** `python3 from_row.py "Salon 1 below" ...` writes prompts and plans; a queue file has lines `solo-<slug> solo-<slug>`; `(setsid nohup ./queue.sh raw/<file>.txt > raw/<file>.log 2>&1 &)`, six at a time, 60 to 90 s each. Then `bulkcheck.py <names file>` and `peoplecheck.py <names file> 0` and `1` side by side (it also makes the demo pictures), and a second question to Haiku on each doubt. Front pieces where the row has `front:`, prompts like `prompts/solo-tavern-t1-below-front.txt`: name only the piece, all above its top is magenta. Page: `rowspage.py` `demo20()`, `top.mjs`, `publish_files`. **Faults to look for:** a room open to the air for no reason, loose bits of wall, a hall running far away, modern things (gloves, a yellow sponge, a rubber duck, a teddy bear), guests who look too young or stand close, mud that looks like blood or lava.
+
+## THE CHECKLIST FOR EVERY ROW (after round 27)
+
+**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28): sixteen good; four conceived again and 96 rows changed for it (rounds 29 to 32), all good since. **All 53 of tier 1 above ground are drawn (rounds 33 to 35, points 3087, 3094); 16 drawn again on the designer's words, waiting for their look.** Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
 
 **Each row, asked in this order** (the point says where it was ruled):
-1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) What do its people DO: hunters go out, so their lodge has gear and a hearth, no caged beasts; animals live in the Zoo, behind low walls, rails or a ditch, never bars, which come out tangled (3068). **Nothing modern (3073):** no gym, sport, school, office or shop things; ask what an RPG would have there (a practice ogre, not a climbing wall); `modern.py` asks Haiku. Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
-2. **Is the first thing the focal point, clear from the whole fort?** It says which building this is (2960), its colors are strong and NAMED when it is made of many small things, such as books, bottles, cloth, shields (2984), and differ from the walls'. In a deep room it fills the far end or both sides, never something small far away or halfway (2953).
+1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) What do its people DO: hunters go out, so their lodge has gear and a hearth, no caged beasts; animals live in the Zoo, behind low walls, rails or a ditch, never bars, which come out tangled (3068). **Nothing modern (3073):** no gym, sport, school, office or shop things; ask what an RPG would have there; `modern.py` asks Haiku. **No gags (3075):** no comic monsters, grins, geese or giant pickle jars; serious and good-looking. Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
+2. **Is the first thing the focal point, clear from the whole fort?** It says which building this is (2960), its colors are strong and NAMED when it is made of many small things, such as books, bottles, cloth, shields (2984), and differ from the walls'. **No one color leads the table (3075):** the color the thing would really have; red alone in few rooms, and not yellow in its place. In a deep room it fills the far end or both sides, never something small far away or halfway (2953).
 3. **Nothing small stands in the middle of a way through** (a carpet, an aisle, a corridor); if the long way back is the sight, leave it alone (3043).
 4. **Does the main thing stand where it really would?** Never moved for variety (2936). Not on the people's places: they start at the left and right edges (2974), so a thing at one side leaves the other side free (2922).
-5. **A production room shows what the building makes**, of its tier or lower, many kinds where it makes many (3008; `made.txt`, `sense.py`). The Farm many crops in dirt, the Pasture many kinds of animals in one barn; both indoors (3018).
+5. **A production room shows what the building makes**, of its tier or lower, many kinds where it makes many (3008; `made.txt`, `sense.py`). The Farm many crops in dirt, the Pasture many kinds of animals in one barn; both outdoors on the ground, a low fence at the back (`behind: field`, 3094).
 6. **The floor fits the work:** dirt where they dig (Farm, Work Yard), sand where they fight or shoot, never bare planks under shovels (3018). **Where they fight, the sand is the arena (3068):** it reaches from edge to edge at the front, the people stand on it, and rings, dummies, poles and bags stand along the back.
-7. **Is the space there and lovely, not one box refurnished?** What lies behind is part of it (2938, 2945, 2948): balconies above ground, halls behind both markets, bedrooms behind the Embassy and the Inn; the Shrine and the Laundry open to the air. The main thing never blocks it. **Seldom deep (3068):** `behind: far`, the long view, only in the Guild Hall, the tier 4 Library below, Mines 1 and 4; `behind: more` is a normal room a bit deeper; a hall behind runs ACROSS, its doors or pens facing us ("a wide arch with three bedroom doors just behind it"), for the word corridor is always drawn running away.
+7. **Indoors with a back wall, unless being outside is the point (3094):** `field` outdoors (Farm, Pasture), `posts` half outdoors (Shrine 1 and 4, Laundry 1, Garden 1 and 2), `out` a full back wall with one framed opening onto a terrace (a few higher tiers), `rail` the yards. Like rooms do not share one layout. **Is the space there and lovely, not one box refurnished?** What lies behind is part of it (2938, 2945, 2948): balconies above ground, halls behind both markets, bedrooms behind the Embassy and the Inn; the Shrine and the Laundry open to the air. The main thing never blocks it. **Seldom deep (3068):** `behind: far`, the long view, only in the Guild Hall, the tier 4 Library below, Mines 1 and 4; `behind: more` is a normal room a bit deeper; a hall behind runs ACROSS, its doors or pens facing us ("a wide arch with three bedroom doors just behind it"), for the word corridor is always drawn running away.
 8. **One floor:** no way up or down to another; bunk ladders, altar steps, stands are fine (3018). Any gallery, upper walk or balcony overhead goes.
 9. **Below ground another place** (2251, 2945), no windows, no daylight; tier 1 earth and logs, tier 2 brown stone or rock, **tiers 3 and 4 built halls**, rock only in a real cave, by a lake or a chasm (3043). The 64 rows changed for this had only their WALLS changed: their spaces and things ("cut into the rock", "in the rock") are still to be read. *The tier 1 and 2 materials are Claude's reading.*
 10. **Balconies:** the battlement or railing at the BACK edge (2997); no hill, forest, hour, weather or season except at the Gate (2498).
@@ -31,7 +39,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 12. **Doors only where they make sense** (2927). No banner, coat of arms, clock, cards, portrait, mirror, dressmaker's dummy, writing, unless the row is about it (the Embassy's flags).
 13. **Read aloud: a plain, natural sentence with its place in it** (2938), short, nothing overspecified, no more than three things and about four small ones (2901, 2907). The small things repeat nothing of the big ones, and fit the tier.
 14. **Tiers climb:** each looks richer than the one before, above and below (the Library's tier 3 below did not), and all eight rows of a building are different places (2251).
-15. **Two people usual, in a place, not an event** (2657, 2299); background people only in public rooms, few.
+15. **Two people usual, in a place, not an event** (2657, 2299); background people only in public rooms, few and always far away (3099; none in the Garden): the prompt adds them by itself from E-0648's `rooms.txt` (`from_row.py` `folk()`), captives in the Captive Market's pens (3075).
 
 **After changing rows:** `python3 rows.py` (the machine's checks), Haiku on every changed row (`sense.py` for production rooms; the question in round 25 for the rest), build the page (`rowspage.py <out>`), update https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT, and tell the designer what changed, building by building, short. **Drawn and accepted rows keep their picture:** change such a row only so that it says what the picture shows (list: `raw/pics/solo-*.png`, without the Smithy's old four, which are smaller people). **Still open, the designer's:** one sign a building (`signs.txt`, never answered), the bulk order (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early), the Pasture 2's painted windows (needs a redraw).
 
@@ -312,6 +320,63 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
 - **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
 - **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 39: tier 1 below ground, and the Gate without a road (point 3108)
+
+- **The designer:** "realign yourself. then go ahead and draw those".
+- **Drawn:** the Gate (magenta from its threshold to the top edge, the way through 39% of the picture wide with its doors folded back) and 46 rooms below; seven drawn anew. Four front pieces: Apothecary, Tavern, War Room, Prison.
+- **Drawn anew, and why:** Market (a guest who looked too young), Zoo (its visitors stood among the pens: a small den has no far end, so it has none now), Training Ground (a yellow sponge), Atelier (a rubber duck, a teddy bear: "wooden toys" went from its things for carving knives), Inn (a guest who looked too young), Embassy (a hallway running away: now `behind: wall`), Discipline Yard twice ("red mud" was blood, "orange mud" lava; now dark brown mud, pale grey-green clay). Old pictures: `raw/pics/old35`.
+- **Left as it is:** the Tavern barkeep's own raised jug hides their face, above ground too: the sprite's pose, not the room's fault. A chalk sponge lies in the classroom.
+- **Checks:** Haiku on every picture and on every room with its people in; the page: 214 pictures, none broken.
+
+### Round 38: the table checked again, the Gate without a road (point 3101)
+
+- **All 351 rows not drawn yet read by Claude against tier 1's mistakes; 56 rows changed** (30 below ground), marked on the page with their old words. Haiku read the changed ones: only its usual complaint left, that painted walls and the stone's color differ.
+- **What was found:** tunnels, passages and halls running away (Mine 3, Prison 3, Markets 2 and 3, below: Mage Tower 1, Contracts Office 1, Arsenal 1, Thrall Mess 2, Markets 1 to 4); things in the wrong place (a cabinet in the Farm, silkworm trays in the meadow, seats inside a fire, straw dummies hanging from roots); main things too small or dull to see from the whole fort (Captive Yards, Pillory 1, Discipline Yards, Shrine 2, Lounge); one layout too often (the tier 2 cooking rooms' hearth at the back, tier 4 below ground from 11 rooms alike to at most 5).
+- **The Gate:** nothing painted past the threshold; words, measure picture and all four rows. Its tier 1 picture is still the old one.
+- **Prompt:** the open yards (`rail`) now also say "no loose piece of wall"; a terrace's opening is one or several, as the row says. No background people in Tournament Grounds 3 below (a chasm, no far place).
+
+### Round 37: the Garden without people, drawn anew (point 3099)
+
+- **Rule: background people are always far away; where there is no far place, there are none.** `folk()` gives the Garden none, at any tier, above or below. The other nine keep "far at the back, a quarter as tall".
+- Drawn from scratch, not edited, as the designer asked. No people, no loose wall, the sunflowers first.
+
+### Round 36: the Garden's visitors at their true size (point 3096)
+
+- They were about 14% of the picture tall, a few steps behind workers of 70%: toys. Three edits: bigger (they came out behind the railing, in mid-air), then in front of it. Now about 60% of the workers. `from_row.py` `folk()` says it for the Garden; the other nine rooms stay, the designer finds them fine.
+- **Haiku called the tiny ones "believable":** for size, ask for head and feet in % of the picture and compare with the workers, never "is it believable?". Say "the railing is behind them, their bodies cover it".
+
+### Round 35: outdoors, half outdoors, indoors (point 3094)
+
+- **The cause:** `behind: out` was on 30 rows, and its words and its measure picture always gave the same thing: two loose bits of wall with a balcony between. It made the Cookhouse, Brewhouse, Alchemy Lab, Infirmary, Common Room, Warehouse and more half outdoors, all of one structure.
+- **Now three kinds** (`one_room.py` `behind()`, `backdrop()`): `field`, `posts`, `out` (see NEXT 7). 25 rows changed: Farm and Pasture 1 to 4 outdoors; Kitchen, Brewery, Alchemy Lab, Infirmary (and 4), Common Room (and 4), Warehouse, Workshop, Scriptorium, Mess Hall, Training Ground 1 indoors, the main things in different places; Shrine 1 and 4, Laundry 1, Garden 1 and 2 on posts.
+- **Drawn again, tier 1:** those 15 and the Market, now with shoppers. The Workshop, Scriptorium, Mess Hall, Training Ground, Garden and Laundry were not named by the designer: they had the same loose walls. Two edits: the Garden's visitors stood behind the railing, in mid-air; a Market shopper looked too young.
+- **The page:** the newest names first, v5's in brackets; the pieces in front (War Room, Tavern, Apothecary, Prison) shown as layers. *The War Room's table was already cut out in round 34; only the finished picture was shown.*
+
+### Round 34: all of tier 1 above ground (point 3087)
+
+- **37 rooms drawn in one queue** (Codex, six at a time, about a minute each), one drawing each; the Smithy drawn again, since its rows now stand in `layouts.txt` with the others (they were only in `table.txt`). With the earlier ones that is all 53, on the page with two workers and the bust.
+- **Checks:** `bulkcheck.py` (Haiku on each picture, faults only) and `peoplecheck.py` (Haiku on each room with its people in). They are cheap readings, not a promise: Haiku's small quibbles were left.
+- **Mended:** Museum and Tavern (a guest looking too young: edited), Captive Market (a corridor ran away behind it: drawn again, its pens now in the back wall, and the same words in the rows of tiers 1 to 3 above and 1 and 3 below), Training Ground (boxing gloves and chalk marks like hopscotch: edited, the row's chalk marks became a rack of practice spears).
+- **Guests:** the prompt now says "only three or four" and "mature, full-grown, between thirty and sixty years old"; the Inn and the Captive Market were drawn with it.
+- **Front pieces lifted** for the Apothecary, War Room, Prison and Tavern. The Tavern's first took the kegs behind the bar along and hid the barkeep: say "only the bar counter", and that all above its top is magenta.
+
+### Round 33: the dummies' weapons, the first six of tier 1 (point 3084)
+
+- Training Ground 2's five dummies wield a sword and shield, an axe, a mace and shield, a bow, two daggers (two edits). The same in the row of tier 1 below.
+- **First handful:** Salon, Tournament Grounds, Shrine, Training Pit, Dormitory, Alchemy Lab, one drawing each. Haiku: all known at a look, the people stand well. The Salon's "three or four guests" came out as six, one of them looking too young: edited to three clearly grown ones. **Count and age-check the people at the back in every public room.**
+
+### Round 32: a crowd that grows (point 3079)
+
+- The captive men's shirts edited away (`prompts/edit-captive-market-t2-below.txt`), and the men bare-chested in every Captive Market prompt with pens. Colosseum 1 is fine; Colosseum 4 drawn with full stands (`CROWD` in `from_row.py`; its row had no seats). **No other building gets people at the back** (point 3081: the Shrine, Contracts Office, Embassy and Port proposed, "makes no sense there"). Colosseum 4 is good (point 3084).
+
+### Round 31: no gags, few people at the back, less red (point 3075)
+
+- **The designer on round 30:** the practice ogre is silly, "gags bad"; captives in the Captive Market's cells and spectators in the Colosseum, "pls check rulings"; "do you relaly really like to use red".
+- **A settled rule had been lost:** every prompt since round 1 said "with nobody in it". `folk()` now adds the ten buildings' accepted lines; the other 43 stay empty.
+- **About 70 rows changed:** the ogre, the dragon, the troll and the monster faces out for straw dummies, fighting posts and practice armor; a goose, a toad, sweets, giant jars out; red alone in 55 focal points, now 11.
+- **Drawn:** Training Ground 2 once; Captive Market 2 below twice (12 captives and a yellow rug that read as a heap of gold; now about five and a blue rug); Colosseum 1 twice (17 spectators, now 7). "A few" and "a small group" gave 12 and 17: **say the number.** Old pictures: `raw/pics/old31`.
+- **Not drawn again:** the good pictures of the other public buildings (Market 1 and 3, Museum 1 below, 3 and 4, Zoo 4, Tavern 2, the Inns, Tournament Grounds 2) have nobody at the back yet.
 
 ### Round 30: nothing modern (point 3073)
 

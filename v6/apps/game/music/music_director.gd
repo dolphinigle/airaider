@@ -111,6 +111,19 @@ func enter_battle(location: String) -> void:
     enter_quest(location, true)
 
 
+# D-1103 point 3071: a raid on the fort plays its raiders' own recording ("bandits"); raiders with none, the stronghold's battle.
+func enter_raid(raiders: String) -> void:
+    var raids: Dictionary = LIBRARY.data.get("raid", {})
+    if not raids.has(raiders):
+        enter_battle("stronghold")
+        return
+    if _place != "raid/" + raiders:
+        leave_music()
+        _place = "raid/" + raiders
+        _pair = {"exploration": raids[raiders], "battle": raids[raiders]}
+    set_combat(true)
+
+
 func enter_victory(quest_id: String, season: String) -> void:
     if season not in SEASONS:
         push_error("Unknown victory season: " + season)
@@ -186,6 +199,7 @@ func credits() -> String:
     tracks.append_array(LIBRARY.data.victory)
     for pair in LIBRARY.data.quest:
         tracks.append_array([pair.exploration, pair.battle])
+    tracks.append_array(LIBRARY.data.get("raid", {}).values())
     var lines := PackedStringArray(["The spring Guitar Quartet recording uses a game-specific stem balance."])
     var credited := {}
     for track in tracks:

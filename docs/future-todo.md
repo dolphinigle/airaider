@@ -1088,7 +1088,7 @@ The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc ar
 
 ## FT-132 — v6: goals at the top right teach the game (the tutorial), like Conan Exiles
 
-**Status:** for Early Access; **the design is ACCEPTED (point 3058): [design/goals.md](design/goals.md)**; the concept art comes next (point 2958; [E-0696](../experiments/E-0696-the-goals-that-teach-the-game-the-system-like-conan-exiles-j/README.md), https://claude.ai/artifact/RAiJ7qvXkuPSptBpxCmKyG); name open · **Reported:** 2026-12-25 (D-1103 point 2566)
+**Status:** for Early Access; **the design is ACCEPTED (point 3058): [design/goals.md](design/goals.md)**; **the concept art is ACCEPTED too (point 3090, E-0701): [design/concept-art.md](design/concept-art.md)** (point 2958; [E-0696](../experiments/E-0696-the-goals-that-teach-the-game-the-system-like-conan-exiles-j/README.md), https://claude.ai/artifact/RAiJ7qvXkuPSptBpxCmKyG); its menu is called "Goals" · **Reported:** 2026-12-25 (D-1103 point 2566)
 
 The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form of Achievements, like conan exiles. i.e., you have the "goals" on the top right that when done gives you achievement. For example, an achievement path can be to gain prestige. the first goal is build a prestige building, then staff it, etc." and "they, like the ACTUAL achievmeents, rewards character creation points, in a mini roguelite way".
 
@@ -1106,8 +1106,8 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - **"A great name" follows "A name for yourself": reach rung 21, 22, 23, 24, 25** (points 3010, 3015); it can be finished once those rungs exist (FT-104).
 - **Every step TEACHES something the player needs to play** (point 3010); opening a screen, like the Bestiary, is never a step.
 - **Every family has a trigger that unlocks it** (point 3007): Quests from the start, Side quests after the first quest; the others in E-0696 `paths.py` (*Claude's*).
-- **All families accepted** (point 3058). Open: the menu's name (Ambitions, Deeds, Paths, Milestones); whether v6's event for a new Envoy's Office still gives 10 favor, which would finish "Reach 10 favor" by itself.
-- **Next (point 3059):** concept art of how the goals are presented and how the active ones show in game: the up to five active goals at the top right, a card that comes up, the menu, a finished path.
+- **All families accepted** (point 3058). The menu is called "Goals" (3077). The event for a new Envoy's Office still gives 10 favor, although that alone finishes "Reach 10 favor": fine (3093).
+- **Done (point 3059, accepted in 3090):** concept art of how the goals are presented and how the active ones show in game: the up to five active goals at the top right, a card that comes up, the menu, a finished path.
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 
@@ -1322,3 +1322,15 @@ The designer, verbatim: "the gold levels dont cost prestige? it should right lik
 The designer, verbatim: "talking with a unit is for after v6 is released so just potspone."
 
 - The screen where the player talks with a merc or a thrall has no concept art (key list item 5, point 2879). None is drawn before v6 is out.
+
+## FT-155: PeriTune's newest music, once v6 ships encrypted
+
+**Status:** waits for v6's release build · **Reported:** 2026-12-27 (D-1103 point 3071, E-0702)
+
+PeriTune's works from March 2026 on may go in a paid game if the files cannot be taken out directly ([terms](https://peritune.com/about/)). Godot can encrypt its package. Then the 22 works E-0489 held back and the newer *Emperor's Capital* and *Snowy Stroll* are free to add; *Relentless* is a full battle piece.
+
+## FT-156: an event when Prestige first reaches rung 6: raids may soon begin
+
+**Status:** open, for v6's events · **Reported:** 2026-12-27 (D-1103 point 3077)
+
+The designer, verbatim: "that belongs in events, when you first reach rung 6 just have an event saying raids may soon begin". Once a company, the first time it reaches rung 6. Written with the other key events of v6; read [prompts.md](design/prompts.md) "Writing events" first.

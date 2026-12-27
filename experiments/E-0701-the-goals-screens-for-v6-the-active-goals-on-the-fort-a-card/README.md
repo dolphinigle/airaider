@@ -2,10 +2,10 @@
 id: E-0701
 title: "The goals' screens for v6: the active goals on the fort, a card that opens by itself, the menu, a finished path"
 date: 2026-12-27
-status: running
+status: done
 type: lab
 question: How do the active goals, a card that opens by itself, the menu and a finished path look, so that they teach gently?
-verdict:                  # one line, filled in when done: the answer
+verdict: works: four painted screens, a drawing for each of 51 goals and a star for the points, accepted as final concept art (pt 3090)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -42,9 +42,28 @@ The planks, the two people, the week and what is done are examples. The woodcuts
 - **Four menus:** A all on one page, B a book, C a wall of pictures, D flags and a road. 15 new woodcuts, one a subject (`prompts/subjects2.txt`; the first try had people who read young).
 - **The steps' main text** went from 970 to 699 words (`mock/short.py`); the descriptions are the accepted ones. It goes into E-0696 `paths.py` only when the designer agrees. The three explanations added in round 1 are short ones here.
 
-**Round 3, waiting for the designer (point 3074).** *All Claude's where the point does not say it:*
+**Round 3 (answered, point 3077; point 3074).** *All Claude's where the point does not say it:*
 
 - **The fort:** A the words on a dark see-through band; B solid seals; C a row of seals over the words.
 - **Explanations** from 1,562 words to 346 (`mock/short.py`, TIP and FAM): only what a player cannot guess or would lose something by. A subject is explained once, on its first card, with its row of pictures.
 - **The menu** shows only the open cards, whole, scrolling; finished and not yet open ones are not there. A your list at the side, B two tabs, C your list on top. The small flag puts a card on the list.
 - **The points icon:** nine to pick from (`prompts/points.txt`, Codex), on the page's fifth tab. The old one, a jointed wooden figure, is out.
+
+**Round 4 (answered, point 3082; point 3077).**
+
+- **The fort:** a row of solid seals, under it the step to do now, white with a soft black glow on the letters only. The mouse on a seal makes that goal the active one and shows all its steps; when it leaves, the step to do now stays.
+- **Every card has a description** (`mock/short.py`, DESC; the designer's own for Morale, Healing wounds and The first quest, the rest Claude's). A step has a text only where it leaves open what to do (TIP, 8 steps). "Hygiene room" is written as the Wash House, its v6 name.
+- **The menu, "Goals":** your list at the side, the other open cards beside it, scrolling.
+- **The points icon is the laurel.** Experience already has a green laurel (E-0670): one of the two has to change, asked.
+
+**Round 5, waiting for the designer (point 3082): the texts.** The fort is accepted. All 169 steps rewritten in `mock/short.py` so that each makes sense alone, and the descriptions in the style of the designer's efficiency line. A cold reader (Opus, knowing nothing of the game) read the steps shuffled, without their cards: 9 lines unclear, 11 descriptions weak; mended, except "The big weekly adventure", the designer's own. No rung numbers: rungs 21 to 25 are "Legends Tier 1" to "5" (`standings` in params.ts). A tab "All 51 cards" shows every text.
+
+**Round 6 (accepted, point 3088; point 3085): their texts, card by card.** 36 of 51 cards still have a description. Two new steps (171 in all), also in `paths.py` and goals.md. *Claude's:* the texts of "A name for yourself" and "Loved by all nine" went too, for the same reason; "Assign a worker to…" everywhere for "Put somebody to work in…"; "the Items menu" for the inventory menu, as v6 calls it.
+
+**Round 7 (accepted, point 3090; point 3088): the paintings.** In `docs/img/concept-art/screens/goals-1..5-*.jpg` and `docs/img/concept-art/goals/`; notes for the implementor in [concept-art.md](../../docs/design/concept-art.md). The words are accepted and stand in E-0696 `paths.py`; `mock/short.py` only hands them to the mock.
+
+- **Four screens painted whole** from the mock's plans (`plan.mjs` -> `raw/plan/`, `prompts/page-*.txt`, Codex, 1672 x 941, $0): `raw/pics/menu-final.png`, `fort-final.png`, `page-card.png`, `page-done2.png`. `merge.py` lays the fort's goals into the accepted fort, and one new drawing into the menu.
+- **Every goal its own drawing:** the 15 subjects' for the first goal of each, 36 new (`goal-pictures.py`, sheets `goals-1` to `-3`; `goals-4`: e3, f5 again; `goals-5`: c2 again). The round seals on the fort keep the subject's icon (*Claude's*).
+- **The points icon:** an eight-pointed star like on an old map, red middle (`prompts/star.txt`, top right), so it is not taken for the stars of rarity (*Claude's*). Experience keeps its laurel.
+- Haiku read every card of the menu against the plan. Drawn again because somebody could be taken for young: the drummer, the captive of "The captive trade". The first fort painting had the wrong goal's words: my prompt and my plan disagreed.
+
