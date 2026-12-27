@@ -21,5 +21,6 @@ if __name__ == '__main__':
     a = sys.argv[1]
     if a == 'draw':   # tables.md "Before anything is drawn": the gate, for every picture of this run
         import subprocess; N = sys.argv[4:] or [k for k in json.load(open(f'{W}/{sys.argv[2]}.json')) if not os.path.exists(f'{W}/out/{k}.png')]
-        for k in N: subprocess.run(['node', HERE + '/../../tools/art-gate.mjs', HERE, k.split('-', 1)[1]], check=True)
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(4) as ex: list(ex.map(lambda k: subprocess.run(['node', HERE + '/../../tools/art-gate.mjs', HERE, k.split('-', 1)[1]], check=True), N))   # one refused stops the run
     pick() if a == 'pick' else E.draw(sys.argv[2], int(sys.argv[3]), *sys.argv[4:]) if a == 'draw' else {'splash': E.splash, 'sprite': E.sprite, 'art': E.art, 'check': E.check, 'splashes': E.splashes, 'sheets': E.sheets, 'template': lambda: print(E.template())}[a]()
