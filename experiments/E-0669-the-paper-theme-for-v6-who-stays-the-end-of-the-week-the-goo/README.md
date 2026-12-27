@@ -66,6 +66,11 @@ The one paper came out wholly brown: the prompt's "one ink, no colour at all" fo
 
 **Round 8 (point 2929): the left border bare.** "dont have the decoration on the LEFT border it makes it too busy": the vine down the left edge and the one along the top are gone; the left has its two separators and the drinkers, now three and large (`prompts/tavern-three.txt`; five in that low strip were tiny and dense). `prompts/week-one-6.txt`, `raw/pics/week-one-6.png`.
 
-**Accepted (point 2932):** "yes it looks good. save it as the concept art for that." Saved as `screens/week-1-merc-company.jpg`; how to build it: concept-art.md, "The end-of-week screen". Asked for with it: the title "like a medieval report" and a Next Week button that is not out of place. Three of each (`prompts/title-*`, `button-*`, `titles.sh`), set into the page by `mock/titles.py`; waiting for the pick, then the picture is saved again and the thrall week painted.
+**Accepted (point 2932):** "yes it looks good. save it as the concept art for that." Saved as `screens/week-1-merc-company.jpg`; how to build it: concept-art.md, "The end-of-week screen". Asked for with it: the title "like a medieval report" and a Next Week button that is not out of place. Three of each (`prompts/title-*`, `button-*`, `titles.sh`), set into the page by `mock/titles.py`; title 1 and button 1 are saved (point 2934).
+
+**NEXT: the thrall week,** `screens/week-2-thrall-company.jpg`, still in the old dark look, the same way as week 1:
+1. Content unchanged from that picture (week 57), its known faults mended (Orsa an orc, Ember a dragonkin, rags on the Tailor's tile).
+2. Left: gold, Prestige, Morale and Terror side by side, Obedience and Defiance under them, no drinkers. Middle: four new levels, two skills beside two held back, landscape. Right: quest, side quests, captives, ore, each with its loose thin separator (a chain for the captives: draw `thin-chain` with `raw/plan/left-style.png` attached), forest if there is room.
+3. A plan first (faces and cards painted as in week 1's plan, `mock/one_hand.py`, `mock/left_hand.py`), then the page (`prompts/week-one-6.txt` as the model), title and button set in by `mock/titles.py`; Haiku against the old picture; show it.
 
 Not done: the working end-of-week screen (`week.html`) still has its older look, not the accepted picture's sheets and woodcuts; papers for tiers past 20.

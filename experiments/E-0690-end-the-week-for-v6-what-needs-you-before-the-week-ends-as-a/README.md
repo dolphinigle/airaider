@@ -69,4 +69,4 @@ Refused (point 2889): "style is wrong", the newspaper's engraving is the newspap
 
 ## Next
 
-The designer: "once this done we gonna go back to end of week report (the one after the week) and fix the concept art, its too dirty with woodchip iirc": `screens/week-1-merc-company.jpg`, `week-2-thrall-company.jpg` (E-0669) by the woodcut guide; content unchanged.
+The report after the week went on in E-0669 (accepted, point 2932).

@@ -253,7 +253,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 
 ### The end-of-week screen (2)
 
-**On ONE big sheet of paper (accepted, pt 2932; it replaces the sheet for each subject of pt 2529, whose woodcuts lay under the facts).** What the screen tells is unchanged, below. How it is built, for the v6 implementor:
+**On ONE big sheet of paper (accepted, pt 2932; title and button pt 2934; it replaces the sheet for each subject of pt 2529, whose woodcuts lay under the facts).** What the screen tells is unchanged, below. How it is built, for the v6 implementor:
 
 - **One clean cream sheet with straight edges** nearly fills the screen, a rim of the dark fort round it. No smaller sheets, no boxes, nothing printed under a fact. No decoration along the left edge or the top (pt 2929).
 - **Left, fixed places:** gold, Prestige, Morale; a thin separator under each of the first two; three drinkers at the bottom. **With thralls** Morale is split into Morale and Terror, and Obedience and Defiance stand under them (pt 2915), in the drinkers' place *(Claude's)*.
@@ -261,6 +261,8 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 - **Right, the only part that changes its length** (pts 2915, 2921): quest, side quests, captives, goods running out, from the top down. **Each separator is a piece of its own and belongs to the group under it:** it goes up and down with it and is gone when the group is. The forest strip stands at the bottom if there is room.
 - **A right side too full** (*Claude's* order): first the remark under the goods goes, then the goods down to two with "…and N more", then the quest's remark. Tried in a quiet, a normal and a full week: the working mock, E-0669 `mock/onepaper/` (its look is rougher; only its behaviour counts).
 - **Separators are thin and as long as their column** (pt 2924): 24 to 35 px high at 508 wide, a slender vine with one small thing in its middle. One straight upright vine between the columns, nothing growing out of it.
+- **The title is a scribe's heading** (pt 2934): "Week" with a large red initial W, fine brown pen flourishes and two leaves, the rest and the digits in dark brown round gothic letters, on every report. The digits 0 to 9 are still to be drawn in the same hand (`prompts/title-a.txt`); "Week 25" is `raw/pics/title-a.png`.
+- **Next Week is the red carved board of "End the week?"** (pt 2934), no gold plate: `raw/pics/button-a.png`.
 - **Every woodcut on the page is one hand** (pt 2926): the same line, leaf and sepia ink. New ones are drawn with the others attached as the style, at the same scale. The pieces: E-0669 `raw/pics/` `thin-cart`, `thin-logs`, `thin-tools`, `thin-v`, `low-forest`, `low-land`, `tavern-three`; scales and castle are in `hand-left`; prompts of the same names.
 - **The unit cards are the accepted rarity card** (pt 2517; [ui-language.md](ui-language.md), "Rarity"), empty in nine colours: E-0669 `raw/pics/dr-card-whole.png`, `dr-card-half.png`.
 - **The icons** stand in for the game's own, which are colour woodcuts (pt 2582, FT-129).
