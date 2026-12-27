@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-1",
+  "name": "Elf cattle-herder thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-hearted elf wrestler who obeys quietly and sets her opponents down with care.",
+  "personality": "gentle, obedient, patient, kind",
+  "expression": "a small, soft smile with lowered, kindly eyes",
+  "face": "a broad, lovely adult elf face with warm light brown skin, pointed ears, wide cheekbones, a rounded jaw, straight soft-tipped nose and full, gentle mouth; chestnut hair parted in the centre in two thick braids looped behind her ears; large hazel eyes under thick, soft brows",
+  "body": "voluptuous",
+  "bodyText": "very tall and big-framed, a very full bust, broad strong shoulders, thick arms, wide hips and powerful soft thighs, warm light brown skin on the arms and legs",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless wrestling jacket of thick, quilted raw canvas, its wide clay-red collar band crossed firmly shut over the bust, armholes frayed, skirts ending at the hips, bound by a heavy twisted rope belt; short, sturdy dull-moss breeches high on the thigh, patched on one side; raw-canvas strips round palms and wrists; thick arms, powerful legs and feet bare",
+  "palette": [
+   [
+    "raw canvas",
+    "#c2b395"
+   ],
+   [
+    "dull moss",
+    "#6f7452"
+   ],
+   [
+    "clay red",
+    "#94604a"
+   ]
+  ],
+  "kit": "bare hands bound in raw-canvas wraps, used for bear hugs, lifts and wrestling holds, no other weapon",
+  "variant": "bear-hug wrestling",
+  "disposition": "Docile",
+  "before": "A cattle herder who wrestled at village festivals",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A simple rawhide cord collar around her neck, knotted at the nape.",
+  "jobPiece": "canvas hand wraps",
+  "keepsake": "",
+  "work": "Gladiator: lifts her opponents off their feet and lays them down unhurt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Elf dock-fighter thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy elf dock fighter who grins through hard bouts and always asks for another.",
+  "personality": "hardy, tireless, cheerful, stubborn",
+  "expression": "a wide, crooked grin with bright, eager eyes",
+  "face": "a sharp, handsome adult elf face with bronzed skin, pointed ears, a square chin, lean cheeks, high cheekbones, a short strong nose and wide mouth; ash-brown hair in a choppy chin-length cut, the top half tied back; bright gold-brown eyes under straight, thick brows",
+  "body": "athletic",
+  "bodyText": "compact, hard sporty muscle, firm round shoulders, defined arms and stomach, strong thighs, bronzed skin with a light sheen of sweat",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with fighting trunks",
+  "clothes": "a sturdy, scuffed, cropped slate hide halter top with a high round neckline, laced down the back with bone cord; short loose faded-mustard cotton fighting trunks with worn slate side stripes, one leg patched, and a wide bone drawcord waistband; bone cloth wraps round ankles and insteps, toes and heels bare; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "worn slate",
+    "#5b636b"
+   ],
+   [
+    "faded mustard",
+    "#b5943f"
+   ],
+   [
+    "bone",
+    "#d1c7b0"
+   ]
+  ],
+  "kit": "elbows and knees as weapons, with thick bone-coloured rope wound round both forearms and knuckles, no other weapon",
+  "variant": "elbow and knee strikes",
+  "disposition": "Masochistic",
+  "before": "A dock worker who fought for prize money",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One thick dark iron chain running over her left shoulder and under her right arm, taut across her chest and back, and a rough iron cuff locked on each wrist, the two cuffs not joined.",
+  "jobPiece": "rope-wrapped forearms",
+  "keepsake": "",
+  "work": "Gladiator: takes on three challengers in a row and calls for a fourth"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Catkin clan-warrior thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery catkin clanswoman who still battles for her valley and shouts down any arena master.",
+  "personality": "fiery, loud, brave, stubborn, loyal",
+  "expression": "a blazing glare with bared fangs, mid-shout",
+  "face": "a bold adult face with bronze skin, wide high cheekbones, a strong straight nose, a broad mouth with small sharp fangs and thick slanted copper brows; blazing orange eyes with slit pupils; bright copper hair in a wild, high, waist-long tail; rust-striped cat ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm broad shoulders, a flat hard midriff and strong thighs, bronze skin all over; a long rust-striped tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cropped top of ember-red wool blanket slung over one shoulder and stitched shut down the left side with straw cord, its slanting hem fringed, a long charcoal loincloth of two narrow panels, front and back to the shin, over a close charcoal breechcloth, a plaited straw belt; hips, midriff, legs and feet bare",
+  "palette": [
+   [
+    "ember red",
+    "#b5412c"
+   ],
+   [
+    "charcoal",
+    "#3a3735"
+   ],
+   [
+    "dry straw",
+    "#c2a56b"
+   ]
+  ],
+  "kit": "a huge two-handed great mace with a thick iron-ribbed head and a long cord-wrapped oak haft",
+  "variant": "iron-ribbed great mace",
+  "disposition": "Defiant",
+  "before": "A clan warrior who defended her home valley",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain looped round each shoulder and through each armpit to an iron ring between her shoulder blades, a broad flat iron collar, its front smooth and plain all the way round, and a thick iron cuff on each wrist, not joined.",
+  "jobPiece": "an iron-ribbed two-handed great mace",
+  "keepsake": "",
+  "work": "Gladiator: smashes shields apart with her great mace while roaring her clan's war cry"
+ }
+]

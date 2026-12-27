@@ -1,0 +1,101 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "Nordic harbour-salvager thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical, unsmiling Nordic salvager who swings a ship's anchor and ends his bouts quickly.",
+  "personality": "practical, cold, efficient, blunt",
+  "expression": "a flat, cool stare with a closed mouth",
+  "face": "a Nordic face with wind-burned fair skin, flat broad cheekbones, a strong, slightly crooked nose and a wide, firm mouth; cool sea-green eyes under heavy sandy brows; sand-blond hair cropped short, a thick blond beard cut blunt at the collarbone",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick rope-hauler's arms and a heavy back, wind-burned fair skin under thick sandy chest and belly hair",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless boiled-hide cuirass",
+  "clothes": "a sleeveless tar-black boiled-hide cuirass moulded over the chest and round belly, stitched along the seams with thick tarred rope, buckled shut at the sides and ending at the waist, its surface cracked and salt-stained, arms bare, snug sailcloth breeches with a seaweed-green patch on one knee, seaweed-green wool socks rolled over low black boots",
+  "palette": [
+   [
+    "tar black",
+    "#2f2d2c"
+   ],
+   [
+    "sailcloth",
+    "#b9ab8b"
+   ],
+   [
+    "seaweed green",
+    "#55694f"
+   ]
+  ],
+  "kit": "a small, rusted iron ship's anchor on a length of heavy chain",
+  "variant": "anchor on chain",
+  "heritage": "nordic",
+  "skin": "fair, wind-burned",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Cold",
+  "before": "A salvager who raised sunken cargo from cold harbours",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of three broad, rough hide straps over his shoulders and ribs, joined by an iron ring on his chest, an iron collar with its front smooth and plain all the way round, and an iron fetter on each ankle.",
+  "jobPiece": "small ship's anchor on a chain",
+  "keepsake": "",
+  "lowerGarment": "snug sailcloth breeches with a seaweed-green patch on one knee",
+  "work": "Gladiator: hooks opponents off their feet with the anchor and finishes quickly"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Slavic sleigh-coachman thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid Slavic coachman who dreads the arena yet still steps in front of weaker captives.",
+  "personality": "timid, kind, dutiful, brave when needed",
+  "expression": "a nervous look with raised brows and a tight mouth",
+  "face": "a Slavic face with pale fair skin and pink cheeks, soft wide cheekbones, a neat rounded nose, a square jaw and full lips, clean-shaven; worried hazel-green eyes under upward-tilted brown brows; soft mouse-brown hair parted at the side and falling over one temple",
+  "body": "bara",
+  "bodyText": "broad, powerful shoulders, a big full chest, firm sculpted abs and strong driver's forearms, pale fair skin with a pink flush",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long caped coachman's coat",
+  "clothes": "a long faded-bottle-green wool coachman's coat to the ankles with a double cape over the shoulders, a tall turned-up collar and two rows of dull horn buttons, one missing, its hem stained with old mud, a wide dull-raspberry sash wound round the waist, loose mud-grey trousers, scuffed grey felt boots",
+  "palette": [
+   [
+    "faded bottle green",
+    "#46604f"
+   ],
+   [
+    "dull raspberry",
+    "#8f4a5c"
+   ],
+   [
+    "mud grey",
+    "#7a7267"
+   ]
+  ],
+  "kit": "a long coachman's whip with a slim wooden handle and a braided hide lash",
+  "variant": "coachman's whip",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Fearful",
+  "before": "A coachman who drove winter sleighs between towns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "long coachman's whip",
+  "keepsake": "",
+  "work": "Gladiator: cracks his whip to drive beasts away from weaker fighters"
+ }
+]

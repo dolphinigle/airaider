@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Wolfkin temple-attendant thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "Behind her incense smoke, this distant wolfkin temple attendant keeps her thoughts and past to herself.",
+  "personality": "distant, silent, composed, secretive",
+  "expression": "a cool, unreadable gaze with still, closed lips",
+  "face": "a sculpted, mature adult face with golden-brown skin, a strong straight nose, a defined jaw, full lips and thin arched brows; heavy-lidded pale violet eyes; midnight-blue hair, straight to the hips and falling over one eye; tall, narrow midnight-blue wolf ears",
+  "body": "voluptuous",
+  "bodyText": "tall and statuesque, a very full bust, wide hips and soft, strong thighs, one smooth bare golden-brown arm and shoulder, a sleek midnight-blue wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an aubergine sackcloth robe wrapped tight round the body from the chest to the ankles, one long narrow sleeve to the wrist, the other arm and shoulder bare, dull-jade cord wound flat round the waist and hips, incense-grey mending along the overlapping edge, a frayed hem, flat grey cloth slippers",
+  "palette": [
+   [
+    "aubergine",
+    "#3f2c45"
+   ],
+   [
+    "incense grey",
+    "#a39c98"
+   ],
+   [
+    "dull jade",
+    "#5f8d7b"
+   ]
+  ],
+  "kit": "a folding fan of dark carved wood, thin incense sticks smoking along its outer ribs",
+  "variant": "smoking incense fan",
+  "disposition": "Cold",
+  "before": "An attendant in a temple sworn to silence",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Dark iron manacles sit on both wrists, one over the long sleeve and one on bare skin, joined by a chain, and a plain rough hide collar is tied round her neck.",
+  "jobPiece": "a folding fan with smoking incense sticks",
+  "keepsake": "",
+  "work": "Priest: fans incense smoke over the offerings and keeps a silent vigil beside them"
+ }
+]

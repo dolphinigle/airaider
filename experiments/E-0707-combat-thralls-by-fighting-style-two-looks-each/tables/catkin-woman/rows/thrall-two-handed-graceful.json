@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-graceful-2",
+  "name": "Catkin glaive nun thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A steady, kind catkin nun who moves her glaive slowly and helps beaten opponents to their feet.",
+  "personality": "kind, steady, patient, forgiving",
+  "expression": "a soft, peaceful smile with calm, lowered eyes",
+  "face": "a serene, mature adult face with fair skin, softly rounded cheekbones, a long straight nose, full pale-pink lips and light, gently curved brows; soft blue eyes with slit pupils under heavy lids; pale gold hair in one loose braid to the waist; cream cat ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, fair skin on her neck, hands and bare feet; a slim cream tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose, ankle-length barley-grey sackcloth nun's habit with large cream patches at the knees, wide sleeves frayed at the wrists, a short cream shoulder cape fastened at the collarbone with a wooden toggle, a faded sage cloth belt tied softly at the waist, plain rope sandals; only the neck, hands and feet show",
+  "palette": [
+   [
+    "barley grey",
+    "#a79d87"
+   ],
+   [
+    "cream",
+    "#e9dfc6"
+   ],
+   [
+    "faded sage",
+    "#8a9a78"
+   ]
+  ],
+  "kit": "a long convent glaive with a slender curved steel blade and a smooth pale ash shaft",
+  "variant": "curved convent glaive",
+  "disposition": "Serene",
+  "before": "A mountain convent nun who practised the glaive",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A plain undyed cord tied loosely round her neck.",
+  "jobPiece": "a long curved convent glaive",
+  "keepsake": "",
+  "work": "Gladiator: turns blows aside with slow glaive sweeps, then helps her beaten opponent stand"
+ }
+]

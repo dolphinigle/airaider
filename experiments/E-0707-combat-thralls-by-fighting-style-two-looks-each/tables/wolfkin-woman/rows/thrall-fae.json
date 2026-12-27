@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-1",
+  "name": "Wolfkin beekeeper thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender wolfkin beekeeper who loves her new household dearly and asks her fairies to protect it.",
+  "personality": "tender, loving, patient, protective",
+  "expression": "a soft, loving smile with warm, shining eyes",
+  "face": "a grown woman's full, heart-shaped face with warm tan skin, soft cheeks, a short rounded nose, full lips and a light natural blush; clear green eyes; honey-brown hair in a soft, loose side braid; honey-brown wolf ears with cream inner fur",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft, strong thighs, rounded arms, warm tan skin, a round, fluffy honey-brown wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a buttoned, hip-length capelet of worn milk-white wool with a frayed scalloped edge, over a high-necked honey-yellow linen blouse with long close sleeves mended at the cuffs; a wide, thickly quilted ankle-length skirt of honey, clover-green and milk-white patchwork squares, its padding showing at one torn seam; flat woven straw shoes",
+  "palette": [
+   [
+    "honey",
+    "#d9a441"
+   ],
+   [
+    "clover green",
+    "#7fa062"
+   ],
+   [
+    "milk white",
+    "#efe8d8"
+   ]
+  ],
+  "kit": "a short wooden wand tipped with golden beeswax; a few palm-sized honey-gold fairies with clear bee wings",
+  "variant": "honey fairies, beeswax wand",
+  "disposition": "Devoted",
+  "before": "A beekeeper beside an old fairy wood",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided straw cord is tied loosely round her left wrist, joined to nothing.",
+  "jobPiece": "a beeswax-tipped wooden wand",
+  "keepsake": "a small lump of beeswax in a green pouch",
+  "work": "Priest: lights beeswax candles for each visitor with help from her fairies"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-fae",
+  "job": "Fae (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-fae-2",
+  "name": "Wolfkin village-peacemaker thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene wolfkin village peacemaker who forgives easily and listens kindly to both sides of every quarrel.",
+  "personality": "serene, forgiving, fair, attentive",
+  "expression": "a peaceful, closed-lip smile with calm, attentive eyes",
+  "face": "a long, graceful adult face with deep dusky-brown skin, high smooth cheekbones, a slim nose with a rounded tip and full lips; soft golden eyes under straight brows; pale sea-green hair, wavy and loose to the thighs; slender sea-green wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, a smooth bare back, deep dusky-brown skin, a long, flowing sea-green wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "long halter gown with a bare back",
+  "clothes": "a faded aqua halter gown tied behind the neck with reed-green cord, its pearl-white lined bodice smooth and firm over the chest, the back bare to the waist, the same cord wound twice round the waist, a long loose skirt with a water-stained, frayed hem at the ankle, bare feet; shoulders, arms and back show",
+  "palette": [
+   [
+    "spring aqua",
+    "#a5d5cb"
+   ],
+   [
+    "pearl",
+    "#ece9e0"
+   ],
+   [
+    "reed green",
+    "#7c9a63"
+   ]
+  ],
+  "kit": "a round silver hand mirror with a reed-patterned handle; three small fairies with long, clear dragonfly wings",
+  "variant": "dragonfly fairies, silver mirror",
+  "disposition": "Serene",
+  "before": "A peacemaker between village farmers and the fair folk",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round silver hand mirror",
+  "keepsake": "",
+  "work": "Priest: hears both sides of a quarrel and leads them in a prayer of peace"
+ }
+]

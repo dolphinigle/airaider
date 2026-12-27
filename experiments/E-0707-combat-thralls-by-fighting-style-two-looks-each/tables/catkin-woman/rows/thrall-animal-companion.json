@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-1",
+  "name": "Catkin panther-guard thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An impassive catkin guard who stands wherever her master points, with a black panther at her side.",
+  "personality": "impassive, loyal, disciplined, watchful",
+  "expression": "a cool, unreadable stare, lips closed and relaxed",
+  "face": "a striking adult face with very dark brown skin, high wide cheekbones, a broad straight nose, full lips and a firm chin; steady ice-violet eyes with slit pupils; snow-white hair in a short, straight, sharply cut bob; upright black cat ears",
+  "body": "curvy",
+  "bodyText": "tall, with a full bust, a trained narrow waist, round hips and firm thighs; very dark brown skin on her bare, toned arms; a long, glossy black tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset-waisted hide riding breeches over a sleeveless knit",
+  "clothes": "scuffed royal-indigo hide riding breeches, fitted close to the leg and rising into a stiff corset waist hooked down one side, its silver-grey piping rubbed thin, held up by two broad shoulder straps crossed at the back, over an opaque panther-black knit shirt, sleeveless and high-necked, with patched black riding boots to the knee",
+  "palette": [
+   [
+    "royal indigo",
+    "#3c3a7a"
+   ],
+   [
+    "silver grey",
+    "#a9adb3"
+   ],
+   [
+    "panther black",
+    "#1f1e24"
+   ]
+  ],
+  "kit": "a grown black panther with pale gold eyes and a broad silver-grey collar, close at her side",
+  "variant": "black panther",
+  "work": "Priest: guards the altar through the night with her panther beside her",
+  "disposition": "Blind loyalty",
+  "before": "A guard of a queen's private menagerie",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "grown black panther",
+  "keepsake": "a small silver whistle on a short chain at one shoulder strap"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-companion",
+  "job": "Animal companion (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-animal-companion-2",
+  "name": "Catkin snake-charmer thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A blunt catkin snake charmer who grumbles about the noise and food but is patient with her python.",
+  "personality": "blunt, grumpy, tough, patient with animals",
+  "expression": "a flat, unimpressed scowl, mouth pulled to one side",
+  "face": "a bold, mature adult face with bronze-brown skin, a strong arched nose, heavy dark brows and a wide full mouth; hooded gold-green eyes with slit pupils; very long black hair with loose beaded braids; black cat ears with small brass rings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft strong waist, wide hips and heavy thighs; bronze-brown skin; a thick black tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter bikini with a fishing-net shrug",
+  "clothes": "a plain, lined halter bikini in sun-faded coral cotton, its top tied behind the neck and back, its low bottoms knotted at both hips with turquoise cord, under a short, frayed shrug of sand-gold fishing net with elbow sleeves, a faded turquoise cloth band round one thigh, flat worn sandals; midriff and legs bare",
+  "palette": [
+   [
+    "faded coral",
+    "#dd7a63"
+   ],
+   [
+    "turquoise",
+    "#3fa3a0"
+   ],
+   [
+    "sand gold",
+    "#cda75c"
+   ]
+  ],
+  "kit": "a large grown python with dark brown and gold patterned scales, draped in heavy coils round her",
+  "variant": "grown python",
+  "work": "Priest: soothes anxious worshippers by letting them touch her calm python",
+  "disposition": "Enduring",
+  "before": "A snake charmer on a busy bazaar square",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope bracelet is knotted round her left wrist.",
+  "jobPiece": "large grown python",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Catkin dairywoman shield-bearer thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, mild catkin dairywoman who follows orders quietly and shelters smaller fighters behind her shield.",
+  "personality": "mild, obedient, patient, protective",
+  "expression": "a soft, closed-lipped smile with calm, lowered eyes",
+  "face": "a round, placid adult face with rosy fair skin, a small straight nose, a wide full mouth and a soft double chin; kind dark brown eyes with slit pupils under pale brows; milk-white and brown hair in two thick braids; white cat ears with brown patches",
+  "body": "thick",
+  "bodyText": "a tall, heavy-set, soft figure with a full bust, a round belly, broad hips and thick strong forearms, rosy fair skin; a white tail with brown patches",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a butter-yellow sackcloth kirtle laced snug up the front over her bust and round belly with brown cord, its calf-length skirt frayed at the hem and patched on one side, an off-white linen shift showing at the rounded neckline, milk-brown undersleeves rolled above the elbows, bare forearms and bare feet",
+  "palette": [
+   [
+    "butter yellow",
+    "#dcc582"
+   ],
+   [
+    "milk brown",
+    "#8b6547"
+   ],
+   [
+    "off-white",
+    "#ece4d2"
+   ]
+  ],
+  "kit": "a tall, broad shield of thick woven wicker and a stout, smooth wooden cudgel",
+  "variant": "wicker shield, cudgel",
+  "disposition": "Docile",
+  "before": "A dairywoman who ran a hill creamery",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "a tall wicker shield and a wooden cudgel",
+  "keepsake": "",
+  "work": "Gladiator: shelters the newest fighters behind her wicker shield in crowded team bouts"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Catkin fort-soldier thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A worn-out catkin soldier who holds up her shield from habit and expects no homecoming.",
+  "personality": "weary, dutiful, quiet, steadfast",
+  "expression": "a tired, distant gaze with a level, unsmiling mouth",
+  "face": "a lean, handsome adult face with light olive skin, wide cheekbones, an arched aquiline nose, a firm narrow chin and straight heavy brows; tired grey-blue eyes with slit pupils; long iron-brown hair, half tied back, the rest loose past the shoulders; dark brown cat ears",
+  "body": "athletic",
+  "bodyText": "a toned soldier's build with firm shoulders, a flat stomach and strong thighs, light olive skin on throat and hands; a heavy dark brown tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "double-breasted infantry coat belted shut",
+  "clothes": "a tattered storm-violet wool infantry coat to mid-thigh, double-breasted and shut to a short standing collar, mismatched buff patches on one sleeve, drawn in by a wide belt with a dull bronze buckle, close faded buff breeches, storm-violet cloth wraps from knee to ankle and cracked brown ankle boots",
+  "palette": [
+   [
+    "storm violet",
+    "#5c5470"
+   ],
+   [
+    "faded buff",
+    "#bfa67e"
+   ],
+   [
+    "dull bronze",
+    "#8c6a3a"
+   ]
+  ],
+  "kit": "a short ash-shafted spear with a leaf-shaped iron head and a round, dented bronze shield",
+  "variant": "short spear, round shield",
+  "disposition": "Resigned",
+  "before": "A river-fort soldier who survived a long siege",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A riveted iron collar, its front smooth and plain all the way round, and a rough iron manacle on each wrist, the two joined by a long chain hanging in front of her.",
+  "jobPiece": "a short spear and a round bronze shield",
+  "keepsake": "a brass regimental button on a neck cord",
+  "work": "Gladiator: holds a mock fort wall against all challengers in the siege shows"
+ }
+]

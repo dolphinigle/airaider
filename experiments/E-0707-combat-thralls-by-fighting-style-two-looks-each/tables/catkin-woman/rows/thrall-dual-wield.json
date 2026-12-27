@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-1",
+  "name": "Catkin masked-ball spy thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvet-voiced catkin, once a court spy, who fights with paired knives and charms every guard.",
+  "personality": "charming, seductive, observant, self-possessed",
+  "expression": "a slow, knowing smile under half-lowered lashes",
+  "face": "a sultry, heart-shaped adult face with deep brown skin, a softly rounded nose, full plum lips and high, thin arched brows; almond-shaped amber eyes with slit pupils and thick lashes; glossy black hair in long side-swept waves; black cat ears with small gold hoops",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips and soft strong thighs, smooth deep brown skin at the waist and one leg; a sleek black tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-necked ball gown with waist cutouts and a thigh slit",
+  "clothes": "a faded black velvet ball gown, high-necked and closed at the back, with long tight sleeves worn thin at the elbows, a curved cutout at each side of the waist edged in saffron silk, a row of old bronze buttons down the bodice, a floor-length skirt with a frayed hem and one slit to mid-thigh, scuffed black heeled slippers",
+  "palette": [
+   [
+    "faded black",
+    "#2f2b30"
+   ],
+   [
+    "saffron",
+    "#d79a2f"
+   ],
+   [
+    "old bronze",
+    "#7d5c34"
+   ]
+  ],
+  "kit": "a matched pair of crescent-bladed steel knives with old bronze grips",
+  "variant": "paired crescent knives",
+  "disposition": "Charmer",
+  "before": "A masked-ball dancer who spied for a prince",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thin hammered iron collar, its front smooth and plain all the way round, and a slim dark iron cuff on each wrist, the two joined by a long fine iron chain.",
+  "jobPiece": "a pair of crescent knives",
+  "keepsake": "",
+  "work": "Gladiator: dances through slow knife duels that keep the front rows spellbound"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dual-wield",
+  "job": "Dual wield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dual-wield-2",
+  "name": "Catkin horse-thief thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A brazen catkin horse thief who laughs at the whip and rallies the barracks against bad masters.",
+  "personality": "brazen, rebellious, quick-tempered, loyal",
+  "expression": "a wide, mocking grin with a hard, angry glare",
+  "face": "a bold, diamond-shaped adult face with tan skin, a pointed chin, a short upturned nose, a wide mouth and sharp slanting brows; bright lime eyes with slit pupils; teal hair shaved on one side and swept past the shoulder on the other; dark teal cat ears",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a firm waist, round hips and strong rider's thighs, sun-warmed tan skin on bare arms and flanks; a dark teal tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a hip-length tabard cut from one striped saddle blanket, saddle brown and faded teal, with a ragged neck slit plunging to the breastbone, sides open from rib to hip, a wide dusty-black cloth belt, a short split brown riding skirt over black under-breeches, worn black riding boots; arms and flanks bare",
+  "palette": [
+   [
+    "saddle brown",
+    "#7b4b2a"
+   ],
+   [
+    "faded teal",
+    "#3f8583"
+   ],
+   [
+    "dusty black",
+    "#2b2a2c"
+   ]
+  ],
+  "kit": "two matching short wooden cudgels with heavy iron caps and dusty-black cord grips",
+  "variant": "twin iron-capped cudgels",
+  "disposition": "Defiant",
+  "before": "A horse thief who raided rich lords' stables",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy iron chain running over her left shoulder and under her right arm, taut across her chest and back, a spiked iron collar round her neck, and a thick rough iron cuff on each wrist, not joined.",
+  "jobPiece": "a pair of iron-capped cudgels",
+  "keepsake": "",
+  "work": "Gladiator: leads the captives' team in rowdy mock battles with both cudgels swinging"
+ }
+]

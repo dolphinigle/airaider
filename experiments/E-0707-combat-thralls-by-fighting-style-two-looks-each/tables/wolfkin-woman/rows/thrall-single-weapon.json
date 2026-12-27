@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-single-weapon",
+  "job": "Single weapon (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-single-weapon-2",
+  "name": "Wolfkin quayside-cooper thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling wolfkin cooper who resents the arena, the food and the noise, and fights stubbornly anyway.",
+  "personality": "grumpy, stubborn, blunt, hard-working",
+  "expression": "a sour scowl with a pushed-out lower lip",
+  "face": "a handsome, mature woman's face with light brown skin, a square jaw, a strong nose with a slight bump and a wide, downturned mouth; dark amber eyes under thick grey brows; wiry iron-grey hair in a stubby, thick ponytail; grey wolf ears",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a firm waist, broad hips and thick, strong upper arms, light brown skin; a rough grey wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "straining work shirt and close breeches",
+  "clothes": "a faded ochre canvas work shirt pulled on over the head, close as a glove through the body, with a notched neck, short sleeves straining round the upper arms and side seams mended in brown thread; a dull-turquoise neckerchief knotted loosely at the collarbones; close barrel-brown canvas breeches worn pale at the knees, heavy buckled work shoes",
+  "palette": [
+   [
+    "ochre",
+    "#b9803f"
+   ],
+   [
+    "barrel brown",
+    "#5e3f2a"
+   ],
+   [
+    "dull turquoise",
+    "#4f8f8c"
+   ]
+  ],
+  "kit": "a cooper's hand axe with a broad, flat iron blade and a short, worn oak handle",
+  "variant": "cooper's broad hand axe",
+  "disposition": "Resentful",
+  "before": "A cooper with a workshop on the quay",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "a rough iron manacle on each wrist joined by a short iron chain, and a hinged dark iron collar round her throat, its front plain",
+  "jobPiece": "a broad cooper's hand axe",
+  "keepsake": "the faded turquoise neckerchief from her workshop",
+  "work": "Gladiator: splits wooden shields with her axe and grumbles at the cheering crowd"
+ }
+]

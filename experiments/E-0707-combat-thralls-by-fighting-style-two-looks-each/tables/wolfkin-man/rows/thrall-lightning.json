@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-1",
+  "name": "Wolfkin storm-scholar thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant wolfkin storm scholar who thinks of nothing but lightning and forgets where he is.",
+  "personality": "brilliant, obsessive, absent-minded, excitable",
+  "expression": "a wide fascinated stare, a small distracted smile",
+  "face": "a striking, handsome adult wolf's face with silver fur, a slim white muzzle, bright copper eyes with tired dark shadows beneath them, thin raised grey brows, tall silver ears; wild lilac hair growing out of his crown fur, standing on end with static",
+  "body": "hunk",
+  "bodyText": "fit hunk furry build, silver fur with a white furry chest, broad shoulders, firm chest, long strong arms, fur raised by static on his forearms and tail",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long scholar's coat",
+  "clothes": "a loose faded-verdigris wool scholar's coat to the shins, buttoned at the waist with dull copper buttons, with wide lapels, two big sagging hip pockets and a jagged burnt hem, over a rumpled parchment linen shirt with a crooked open collar and one scorched cuff, loose parchment trousers, low worn copper-brown shoes",
+  "palette": [
+   [
+    "faded verdigris",
+    "#5C8C80"
+   ],
+   [
+    "parchment",
+    "#D8C9A0"
+   ],
+   [
+    "copper",
+    "#A8643C"
+   ]
+  ],
+  "kit": "a thick glass storm jar with a copper cap and rod, a small bolt of violet-white lightning crackling inside",
+  "variant": "copper-capped storm jar",
+  "disposition": "Obsessive",
+  "before": "A university scholar who studied storms",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes round each ankle just above the shoes, the two joined by a short iron chain, and one plain iron cuff sits on his right wrist without any chain.",
+  "jobPiece": "copper-capped storm jar",
+  "keepsake": "",
+  "work": "Mage: catches lightning from the tower's roof and stores it in glass jars",
+  "mark": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lightning",
+  "job": "Lightning (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-lightning-2",
+  "name": "Wolfkin bell-ringer thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A quiet wolfkin bell-ringer who calls down lightning with his handbell and longs to go home.",
+  "personality": "quiet, modest, homesick, dependable",
+  "expression": "a tired, far-off gaze, mouth closed, brows slightly raised",
+  "face": "a rugged, handsome adult wolf's face with warm brown fur, a pale tan muzzle and pale tan brows, a straight snout with a black nose, steady honey-gold eyes, upright dark-tipped ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, warm brown fur with a pale tan furry chest, heavy rounded shoulders, huge pecs, sculpted abs, thick bell-ringer's forearms",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy dusty-red blanket-wool coat falling to the knee, its wide hood lying down over his shoulders, the front overlapped and tied shut at the chest with a short rope, loose sleeves to the wrist, thick wool-grey stitches closing one long tear, a frayed hem, wool-grey cloth wraps round his shins, bare paws",
+  "palette": [
+   [
+    "dusty red",
+    "#A0574C"
+   ],
+   [
+    "wool grey",
+    "#8F8B86"
+   ],
+   [
+    "faded brass",
+    "#B0924E"
+   ]
+  ],
+  "kit": "a large bronze handbell with a worn wooden handle, small yellow-white sparks of lightning crackling round its rim",
+  "variant": "bronze handbell",
+  "disposition": "Resigned",
+  "before": "A village bell-ringer from the high hills",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A plain rough rope belt is knotted round his waist over the coat, with one small blank wooden tag hanging from it at the hip.",
+  "jobPiece": "bronze lightning handbell",
+  "keepsake": "a frayed end of old bell rope tied round his left wrist",
+  "mark": "",
+  "work": "Mage: charges the tower's storage crystals with lightning, one bell stroke at a time"
+ }
+]

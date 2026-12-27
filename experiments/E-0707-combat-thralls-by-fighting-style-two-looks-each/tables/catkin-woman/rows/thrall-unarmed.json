@@ -1,0 +1,46 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-unarmed",
+  "job": "Unarmed (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-unarmed-2",
+  "name": "Catkin mill-hand wrestler thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A sturdy, good-humoured catkin mill hand who loves hard training and grins through aching muscles.",
+  "personality": "hardy, good-humoured, straightforward, tireless",
+  "expression": "a broad, breathless grin with bright eyes",
+  "face": "an open, sporty adult face with warm brown skin, wide cheekbones, a broad straight nose, a strong rounded chin and a wide smiling mouth; cheerful green eyes with slit pupils under thick brown brows; short, shaggy sun-streaked brown hair pushed off the forehead; brown striped cat ears",
+  "body": "athletic",
+  "bodyText": "sporty, solid muscle, broad firm shoulders, defined arms, a trim waist and powerful thighs, warm brown skin on arms and legs; a brown striped tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug one-piece wrestling suit of thick oat-coloured canvas with a high round neck, frayed sleeveless armholes and legs cut off raggedly at mid-thigh, laced down both sides with rope-tan cord, one hip patched in sackcloth, a dull-blue cloth wound firmly round the waist; arms, lower thighs and shins bare, bare feet",
+  "palette": [
+   [
+    "oat canvas",
+    "#cdb88f"
+   ],
+   [
+    "dull blue",
+    "#51698a"
+   ],
+   [
+    "rope tan",
+    "#a58252"
+   ]
+  ],
+  "kit": "no weapon, only her bare hands and strong legs for sweeps, throws and joint locks",
+  "variant": "belt wrestling",
+  "disposition": "Masochistic",
+  "before": "A mill hand who wrestled at harvest fairs",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by a long loose chain, and a plain riveted iron collar round her neck, its front smooth all the way round.",
+  "jobPiece": "bare hands",
+  "keepsake": "",
+  "work": "Gladiator: throws bigger wrestlers by the belt and cheerfully asks for another round"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-1",
+  "name": "Wolfkin forest-warden thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy wolfkin forest warden who hides in her blanket cloak and is happiest when nobody is looking.",
+  "personality": "shy, gentle, watchful, quiet",
+  "expression": "a lowered, sidelong glance, a faint blush, lips softly closed",
+  "face": "a fine-boned adult face with light beige skin, a long oval shape, a slim straight nose and soft pale-rose lips; long, soft ash-brown hair falling over one eye; ash-brown wolf ears tilted low; lilac-grey eyes under thin, gentle brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with a narrow waist, long legs and lightly muscled archer's arms; light beige skin; a full, fluffy ash-brown wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide heather-violet wool blanket worn as a cloak, its deep folded collar rising to the chin, pinned at one shoulder and falling to the knee with a frayed edge; under it a loose oatmeal linen shift to the knee with one moss-green patch; moss-green cloth leg wraps and flat cloth shoes",
+  "palette": [
+   [
+    "heather violet",
+    "#8c7aa0"
+   ],
+   [
+    "oatmeal",
+    "#d0c2a2"
+   ],
+   [
+    "moss",
+    "#6b7148"
+   ]
+  ],
+  "kit": "a short double-curved wooden bow with a moss-green cord grip, and a slim cloth quiver of brown-feathered arrows",
+  "variant": "short double-curved bow",
+  "disposition": "Shy",
+  "before": "A lone warden of a quiet royal forest",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A soft hemp cord is tied once round her left wrist, with no chain and nothing hanging from it.",
+  "jobPiece": "a short double-curved bow",
+  "keepsake": "a small carved wooden leaf pin that fastens her cloak",
+  "work": "Marksman: hits small, distant targets from the quietest end of the range"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-bow",
+  "job": "Bow (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-bow-2",
+  "name": "Wolfkin village-archer thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud, stubborn wolfkin village archer who mocks every officer and bows to nobody.",
+  "personality": "defiant, loud, stubborn, brave",
+  "expression": "a mocking sneer with one fang bared, a hard glare, chin up",
+  "face": "a bold adult face with warm brown skin, a firm square chin, wide cheekbones, a short broad nose and full lips; bleached-blond hair in shaggy layers to the collarbones, dark at the roots; dark brown wolf ears; red-orange eyes under slanted dark brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm bare midriff, round hips and strong thighs; warm brown skin; a scruffy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top and shorts under an open cropped jacket",
+  "clothes": "a faded lime wool jacket cropped at the ribs and worn open, its elbows scuffed and two dull brass buttons left; a sturdy black canvas top, laced firmly up the front and ending above the midriff; short black wool breeches with a dull brass buckle and one ripped hem; bare thighs, worn black ankle boots",
+  "palette": [
+   [
+    "faded lime",
+    "#9db23e"
+   ],
+   [
+    "tar black",
+    "#28262a"
+   ],
+   [
+    "dull brass",
+    "#a98a45"
+   ]
+  ],
+  "kit": "a red-lacquered composite bow with sharply curved tips, and a black cloth hip quiver of lime-feathered arrows",
+  "variant": "red-lacquered composite bow",
+  "disposition": "Defiant",
+  "before": "A village archer who ran from her lord's levy",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy, dark iron chain runs over her right shoulder, across her chest and under her left arm; a rough iron collar with short, blunt spikes sits round her neck, and a thick iron cuff is locked on each wrist, the two not joined.",
+  "jobPiece": "a red-lacquered composite bow",
+  "keepsake": "",
+  "work": "Marksman: splits her rivals' arrows and jeers at the officers' seats"
+ }
+]

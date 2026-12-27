@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Wolfkin singing-bowl hermit thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise, peaceful wolfkin hermit who calms the arena with his singing bowl and quiet prayers.",
+  "personality": "wise, peaceful, patient, kind",
+  "expression": "a calm, gentle smile with half-closed eyes",
+  "face": "a kind, handsome, weathered adult wolf face, silver-grey fur with a paler muzzle, long white brows, a long white chin beard, calm grey-blue eyes with smile lines; long white hair growing out of his crown fur in one thick braid down his back",
+  "body": "bear",
+  "bodyText": "stocky bear furry build, wide sloping shoulders, thick arms, a deep chest and solid round belly, silver-grey fur with a white chest, a full grey tail",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose layered robe of ash-rose and dun linen patches, crossed high at the chest and falling to the ankles, with wide sleeves ragged at the edges, a soft plum-grey under-layer showing at the neck and hem, a plain plum-grey cloth sash, and bare grey paws",
+  "palette": [
+   [
+    "ash rose",
+    "#B08A86"
+   ],
+   [
+    "dun",
+    "#A08C6C"
+   ],
+   [
+    "soft plum-grey",
+    "#6A5D68"
+   ]
+  ],
+  "kit": "a round bronze singing bowl with a worn rim and a short cloth-wrapped wooden striker",
+  "variant": "bronze singing bowl",
+  "disposition": "Serene",
+  "before": "A hermit who kept a hilltop temple",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single braided straw cord is tied loosely round his left wrist.",
+  "jobPiece": "bronze singing bowl",
+  "keepsake": "",
+  "work": "Priest: sings evening prayers over the holy water with his bronze bowl",
+  "mark": ""
+ }
+]

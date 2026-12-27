@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-1",
+  "name": "Wolfkin mountain-militia fighter thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fierce, passionate wolfkin who held a mountain pass and has not surrendered in her heart.",
+  "personality": "fierce, passionate, brave, proud, unyielding",
+  "expression": "a burning glare with bared fangs",
+  "face": "a grown woman's fierce, angular face with tanned skin, a strong jaw, a bold straight nose, defined cheekbones and sharp little fangs; bright orange-gold eyes under slanting red brows; flame-red hair in a wild shoulder-length mane; red wolf ears laid back",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm bare shoulders, strong arms, a defined bare back and powerful thighs; warm tanned skin; a bushy flame-red wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a mustard wool militia banner worn as a short tabard dress, tied behind the neck in a halter with the whole back bare, a faded navy mountain peak across the front, a broad sand-coloured cloth belt at the waist, its fringed hem ragged high on the thigh over dull-navy trunks, sand cloth shin wraps; shoulders, thighs and feet bare",
+  "palette": [
+   [
+    "mustard",
+    "#c79a2e"
+   ],
+   [
+    "dull navy",
+    "#34405c"
+   ],
+   [
+    "sand",
+    "#c4a578"
+   ]
+  ],
+  "kit": "a curved single-edged sabre and a round wooden shield painted with a mustard mountain peak on navy",
+  "variant": "sabre and round shield",
+  "disposition": "Defiant",
+  "before": "A militia fighter who defended a mountain pass",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to a ring between her bare shoulder blades, with an iron manacle on each wrist joined by a long chain and a riveted iron collar with a smooth, plain front.",
+  "jobPiece": "a curved sabre and a painted round shield",
+  "keepsake": "a brass militia button on a cord round her neck",
+  "work": "Gladiator: charges behind her shield and holds the arena gate against all challengers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-weapon-and-shield-2",
+  "name": "Wolfkin granary-guard thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable wolfkin granary guard who arrives early for every training and thanks her teachers warmly.",
+  "personality": "diligent, dependable, grateful, cheerful",
+  "expression": "a bright, attentive smile with eager eyes",
+  "face": "a grown woman's round-cheeked, open face with golden tan skin, a short straight nose, a soft wide mouth and a firm little chin; clear green eyes under neat chestnut brows; chestnut hair in one thick braid over the shoulder; upright chestnut wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms, golden tan skin; a well-brushed chestnut wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "breastplate and mail sleeves over a guard tunic",
+  "clothes": "a plain, smooth steel breastplate, dented and dulled, buckled shut over a faded leaf-green town guard tunic with a pleated skirt to mid-thigh; riveted mail sleeves ending at the elbow with a few rings missing, forearms bare; a broad buff cloth belt, snug buff breeches patched at one knee, sturdy brown ankle boots",
+  "palette": [
+   [
+    "leaf green",
+    "#6d9148"
+   ],
+   [
+    "dull steel",
+    "#8e949a"
+   ],
+   [
+    "buff",
+    "#cdb98f"
+   ]
+  ],
+  "kit": "a one-handed iron war hammer with an ash handle and a tall, curved leaf-green wooden shield",
+  "variant": "war hammer and tall shield",
+  "disposition": "Earnest worker",
+  "before": "A guard at a busy town granary",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "a plain dark iron cuff on each bare wrist, the two cuffs separate with no chain between them",
+  "jobPiece": "a war hammer and tall curved shield",
+  "keepsake": "",
+  "work": "Gladiator: holds her shield firm against three challengers and thanks each one afterwards"
+ }
+]

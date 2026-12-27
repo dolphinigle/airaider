@@ -9,14 +9,14 @@
   "twist": "A shy elf blood mage who speaks softly and shelters behind drifting petals of crimson light.",
   "personality": "shy, gentle, attentive, soft-spoken",
   "expression": "a bashful sidelong glance with a light blush and a small, closed-lipped smile",
-  "face": "a fine-boned, ageless adult elf face with pale, cool skin, pointed ears whose tips peek out through her hair, high cheekbones, a long oval jaw, a slender straight nose and soft rose-pink lips; wine-red hair in soft loose curls to the shoulders, a long fringe falling over one eye; silver-grey eyes under dark wine-red lashes",
+  "face": "a fine-boned, ageless adult elf face with pale, cool skin, pointed ears, high cheekbones, a long oval jaw, slender straight nose and soft rose-pink lips; wine-red hair in loose curls to the shoulders, a long fringe over one eye; silver-grey eyes under dark wine-red lashes",
   "body": "slender",
   "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; smooth, pale, cool-toned skin over bare shoulders, elegant collarbones and a long neck",
   "mark": "",
   "heightCm": 171,
   "clothingFamily": "revealing",
   "clothingSubtype": "off-the-shoulder knitted dress",
-  "clothes": "a faded mulberry dress of thick ribbed wool knit, its wide folded neckline worn off both shoulders and leaving the collarbones and upper back bare, overlong sleeves loose to the knuckles with frayed cuffs, the body softly fitted to the waist and hips, the mid-thigh hem unravelling into loose threads; opaque ash-white wool stockings darned at the knees with soot-black yarn, and scuffed soot-black felt ankle boots",
+  "clothes": "a faded mulberry dress of thick ribbed wool knit, its wide folded neckline off both shoulders, collarbones and upper back bare, overlong loose sleeves to the knuckles, softly fitted at waist and hips, the mid-thigh hem unravelling; opaque ash-white wool stockings darned at the knees in soot black, and soot-black felt ankle boots",
   "palette": [
    [
     "faded mulberry",
@@ -42,5 +42,49 @@
   "jobPiece": "glowing crimson light petals",
   "keepsake": "",
   "work": "Mage: feeds the tower's spell circles with slow, steady petals of crimson light"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-blood",
+  "job": "Blood (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-blood-2",
+  "name": "Elf vampire actress thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand elf blood mage who calls herself the crimson countess and never leaves her role.",
+  "personality": "theatrical, grand, confident, imaginative",
+  "expression": "a lofty, wicked smile with wide, gleaming eyes",
+  "face": "a dramatic, long oval adult elf face with porcelain skin, pointed ears, high cheekbones, a slender arched nose, a beauty spot below one eye and full dark-maroon lips; vivid ruby eyes under thin, high-arched brows; silver hair in two black-ribboned, spiral-curled tails to the waist",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and smooth thighs; pale porcelain skin over a bare midriff and legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bra top under a cropped gothic jacket, short skirt",
+  "clothes": "a cropped faded-black gothic stage jacket ending at the ribs, with standing collar, puffed shoulders and yellowed-lace cuffs, open over a structured old-maroon bra top laced in front; a short faded-black skirt with three torn yellowed-lace frills over black shorts, one maroon ribbon garter, darned black knee stockings, black buckled shoes; midriff and thighs bare",
+  "palette": [
+   [
+    "faded black",
+    "#37323a"
+   ],
+   [
+    "old maroon",
+    "#7a3a45"
+   ],
+   [
+    "yellowed lace",
+    "#cfc3a4"
+   ]
+  ],
+  "kit": "a tall, curved scythe made wholly of glowing crimson light, conjured by blood magic",
+  "variant": "crimson light scythe",
+  "disposition": "Dramatic",
+  "before": "An actress who played vampires in travelling dramas",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad riveted iron collar holds a rough iron cuff on each wrist up close to it by two short chains, and a heavier dark chain lies taut across her upper chest from shoulder to shoulder.",
+  "jobPiece": "a scythe of crimson light",
+  "keepsake": "",
+  "work": "Mage: weaves crimson light into warding threads while reciting a countess's grand speeches"
  }
 ]

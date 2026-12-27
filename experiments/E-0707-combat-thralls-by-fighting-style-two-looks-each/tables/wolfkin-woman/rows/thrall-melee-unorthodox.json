@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-1",
+  "name": "Wolfkin viscount's-daughter thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A dignified wolfkin viscount's daughter who keeps her manners, her posture and her pride in chains.",
+  "personality": "dignified, courteous, proud, composed",
+  "expression": "a cool, level gaze with a small, polite smile",
+  "face": "a refined, oval adult face with porcelain-fair skin, a slim straight nose, high smooth cheekbones and softly curved rose lips; sapphire-blue eyes with long golden lashes; honey-gold hair in long, full ringlets, swept back from the brow; golden wolf ears",
+  "body": "curvy",
+  "bodyText": "a graceful hourglass figure with a full bust, a slim waist, round hips and smooth, elegant shoulders; porcelain-fair skin; a full, neatly combed golden wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder ballgown with a side slit",
+  "clothes": "a faded peach silk ballgown worn off both shoulders, with short draped sleeves and a firm, boned ivory bodice edged in old-teal ribbon, its low neckline showing cleavage; a full skirt with a dusty hem, torn up one side to mid-thigh over an ivory petticoat; scuffed old-teal heeled shoes",
+  "palette": [
+   [
+    "faded peach",
+    "#eab595"
+   ],
+   [
+    "ivory",
+    "#efe6d2"
+   ],
+   [
+    "old teal",
+    "#3c6e70"
+   ]
+  ],
+  "kit": "a battle parasol with steel ribs, a pointed steel tip and a patched ivory silk canopy",
+  "variant": "battle parasol",
+  "disposition": "Captured noble",
+  "before": "A viscount's daughter handed over as a hostage",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A slim iron manacle on each wrist, the two joined by a short chain, and a thin iron collar round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "steel-ribbed battle parasol",
+  "keepsake": "",
+  "work": "Gladiator: parries heavy blades with her parasol and curtsies to the stands"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-melee-unorthodox-2",
+  "name": "Wolfkin river barge-hand thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "Hard work suits this sturdy, plain-spoken wolfkin barge hand, who jokes with the guards and asks for more.",
+  "personality": "hardy, plain-spoken, good-humoured, stubborn",
+  "expression": "a lopsided, satisfied grin with a raised brow",
+  "face": "a handsome, long adult face with deep tan skin, a strong jaw, a broad straight nose and a wide, easy mouth; clear grey eyes under thick dark-blue brows; short, tousled sea-blue hair, shaved at one side; blue-grey wolf ears",
+  "body": "athletic",
+  "bodyText": "broad firm shoulders, thick muscled forearms, a hard stomach and strong bare thighs; deep tan skin; a thick blue-grey wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide poncho-tunic cut from one square of coarse grey-white sailcloth, its split neckline running deep down the breastbone between rust-orange stitched edges, its square corners hanging over the upper arms, roped low on the waist with thick rust-orange cord, the ragged hem at mid-thigh over short petrol-blue trunks; legs and feet bare",
+  "palette": [
+   [
+    "sailcloth grey-white",
+    "#d3cdbd"
+   ],
+   [
+    "petrol blue",
+    "#24566a"
+   ],
+   [
+    "rust orange",
+    "#b5622e"
+   ]
+  ],
+  "kit": "a small iron ship's anchor with two blunt hooked arms, on a long, heavy iron chain",
+  "variant": "anchor on chain",
+  "disposition": "Masochistic",
+  "before": "A river barge hand who smuggled captives upstream",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A body harness of broad rough hide straps is buckled over her tunic round the ribs and waist, joined by one strap down the middle, with a separate iron manacle on each wrist and a hinged iron collar round her throat.",
+  "jobPiece": "small ship's anchor on a chain",
+  "keepsake": "",
+  "work": "Gladiator: swings her anchor in wide circles and takes on several fighters at once"
+ }
+]

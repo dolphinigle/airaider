@@ -9,15 +9,15 @@
   "twist": "A steadfast Nordic shrine keeper whose deep prayer horn protects everyone who fights beside him.",
   "personality": "steadfast, devout, calm, protective",
   "expression": "a calm, level gaze with a firmly closed mouth",
-  "face": "a Nordic face with ruddy fair skin, broad high cheekbones, a strong straight nose and deep-set pale blue eyes under thick platinum brows; platinum hair with shaved sides and one thick braid down the back; a full platinum beard in two short braids, a faded sea-green glass bead on one of them",
+  "face": "a Nordic face with ruddy fair skin, broad high cheekbones, a straight nose and deep-set pale blue eyes; platinum hair, shaved at the sides, in one thick back braid; a full platinum beard in two short braids, one with a faded sea-green glass bead",
   "body": "bear",
-  "bodyText": "a big, heavy bear build with a broad thick chest, massive shoulders and arms, a solid round belly and strong thighs, ruddy fair skin under thick platinum hair on chest, belly and forearms, bold blue-black knotwork tattooed over the right shoulder and the right side of the chest",
+  "bodyText": "a heavy bear build with massive shoulders and a round belly, thick platinum body hair, bold blue-black knotwork tattooed over the right shoulder and chest",
   "mark": "tattoo: bold blue-black knotwork over the right shoulder and chest",
   "heightCm": 187,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug driftwood-white sackcloth loincloth with frayed edges, on a wide dull slate-blue cloth waistband with nothing hanging from it, dull slate-blue cloth wraps round the shins, his chest, belly, arms and thighs bare, bare feet",
+  "clothes": "long driftwood-white sackcloth trousers slung low and snug at the hips, the right leg torn off high on the thigh, the left reaching the ankle with a dull slate-blue patch on the knee, a flat slate-blue cloth waistband with nothing hanging from it, chest, belly, arms and right leg bare, bare feet",
   "palette": [
    [
     "driftwood white",
@@ -43,10 +43,59 @@
   "clothesKind": "rags",
   "ragsCut": "bare",
   "restraintWeight": "heavy",
-  "restraint": "One heavy dark iron chain runs over his left shoulder, taut across his broad bare chest and under his right arm, a broad flat iron collar sits round his neck, its front smooth and plain all the way round, and a separate rough iron cuff is locked on each thick wrist, the two cuffs not joined.",
+  "restraint": "One heavy dark iron chain runs over his left shoulder, taut across his bare chest and under his right arm, a broad flat iron collar, its front smooth and plain, rings his neck, and a separate iron cuff sits on each wrist.",
   "jobPiece": "curved bronze prayer horn",
   "keepsake": "a faded sea-green glass bead in his beard",
   "work": "Priest: sounds the bronze horn for evening prayer and blesses travellers before long journeys",
-  "lowerGarment": "a snug driftwood-white sackcloth loincloth with frayed edges"
+  "lowerGarment": "long driftwood-white sackcloth trousers slung low and snug at the hips, the right leg torn off high on the thigh"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-faith",
+  "job": "Faith (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-faith-2",
+  "name": "Slavic penitent-judge thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Slavic judge who serves others humbly and prays for the people he judged unfairly.",
+  "personality": "remorseful, humble, devoted, patient",
+  "expression": "a sorrowful, gentle look with lowered brows",
+  "face": "a rugged Slavic face with ruddy fair skin, wide flat cheekbones, a strong slightly hooked nose and a deep-lined brow; sorrowful deep-set blue-grey eyes; shaggy chestnut-ash hair hanging loose round the ears; a long untrimmed chestnut-ash beard reaching the chest",
+  "body": "bara",
+  "bodyText": "a towering, powerful build with a massive chest, sculpted abs and thick forearms, ruddy fair skin with a light dusting of chestnut hair",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a coarse goat-hair-grey pilgrim's robe with a shaggy weave, loose and straight to the shins, long sleeves frayed at the cuffs, a ragged undyed-cream shoulder cape with torn edges, a thick cream rope tied round the waist, one dull-moss patch on the chest, bare shins and feet",
+  "palette": [
+   [
+    "goat-hair grey",
+    "#8f877a"
+   ],
+   [
+    "undyed cream",
+    "#cbbfa5"
+   ],
+   [
+    "dull moss",
+    "#666b4a"
+   ]
+  ],
+  "kit": "a flat, plain wooden prayer board on a cord, with a small round-headed wooden mallet",
+  "variant": "prayer board and mallet",
+  "work": "Priest: hears confessions and prays beside those who ask for forgiveness",
+  "heritage": "slavic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Devoted",
+  "before": "A town judge who took bribes from the rich",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A collar of rough hide sits round his neck, tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "wooden prayer board and mallet",
+  "keepsake": ""
  }
 ]

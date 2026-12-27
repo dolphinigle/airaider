@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-firearm",
+  "job": "Firearm (Ranged fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-firearm-2",
+  "name": "Wolfkin coach-guard thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A restless wolfkin coach guard who fights with his musketoon and misses the open road.",
+  "personality": "restless, independent, friendly, wistful",
+  "expression": "a faint, wistful smile with a faraway look",
+  "face": "a handsome adult husky's face with copper-red fur, a white face and muzzle, a slim copper stripe between the brows, clear sky-blue eyes, upright copper ears; windswept chocolate-brown hair growing out of his crown fur and falling loose to his shoulders",
+  "body": "hunk",
+  "bodyText": "rangy hunk furry build, copper-red fur with a white furry chest and white paws, firm pecs, flat hard abs, wide shoulders, strong legs",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug sackcloth-tan travelling shirt laced down the left side from armpit to hip, a slim line of white fur showing between the laces, a low folded collar, long close sleeves with ragged cuffs, fitted tan breeches with large faded-royal-blue patches on the thighs, shins and feet wrapped in strips of faded blue cloth",
+  "palette": [
+   [
+    "sackcloth tan",
+    "#B49A72"
+   ],
+   [
+    "faded royal blue",
+    "#4F66A0"
+   ],
+   [
+    "old brass",
+    "#B3934C"
+   ]
+  ],
+  "kit": "a short flintlock musketoon with a worn brass barrel, and a small powder horn on a blue cord",
+  "variant": "flintlock musketoon",
+  "disposition": "Longing",
+  "before": "A mail-coach guard who rode the long roads",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "short flintlock musketoon",
+  "keepsake": "a small brass coach-horn charm on a cord round his neck",
+  "mark": "",
+  "work": "Marksman: blasts clay jugs off a rolling cart as it passes"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-1",
+  "name": "Slavic village-priest thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scathing Slavic village priest who scolds the powerful and heals the beaten first.",
+  "personality": "scathing, bitter, principled, caring",
+  "expression": "a scornful frown with one raised brow",
+  "face": "a ruggedly handsome Slavic face with pale fair skin, broad cheekbones, a big straight nose and deep frown lines between heavy brows; scornful amber-green eyes; long dark-brown hair streaked with grey, pushed back from the forehead; a broad bushy dark-brown beard",
+  "body": "bear",
+  "bodyText": "a big, heavy, broad-backed build with a thick chest and solid belly, pale fair skin under thick dark-brown body hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a floor-length brown-black sackcloth vestment, straight and heavy, closed to a plain round neck, its wide sleeves ending ragged at the forearm, two large lime-white patches over the knees, a long narrow band of tarnished-gold cloth hanging unravelled down the front, thick brown-black foot wraps",
+  "palette": [
+   [
+    "brown-black",
+    "#40352f"
+   ],
+   [
+    "lime white",
+    "#cfc9b6"
+   ],
+   [
+    "tarnished gold",
+    "#9c8142"
+   ]
+  ],
+  "kit": "a heavy iron war hammer with a long ash-wood handle, its head shining with golden light",
+  "variant": "shining war hammer",
+  "work": "Priest: heals beaten captives with golden light while scolding their masters",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Resentful",
+  "before": "A village priest who refused to bless a tyrant",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each thick wrist is joined by a long dark chain, and a hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "war hammer shining with golden light",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-holy",
+  "job": "Holy (Spirit fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-holy-2",
+  "name": "Nordic sun-herald thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A radiant Nordic nobleman who is sure that even the sun admires his face.",
+  "personality": "vain, proud, elegant, confident",
+  "expression": "a smug, dazzling smile with a lifted chin",
+  "face": "a strikingly beautiful adult Nordic face with flawless fair skin, high sculpted cheekbones, a slim high-bridged nose, a defined jaw and full lips; bright aquamarine eyes with long golden lashes; long glossy pale-gold waves falling to the waist, clean-shaven",
+  "body": "hunk",
+  "bodyText": "a handsome muscular build with a firm full chest, defined abs, a trim waist and strong arms, flawless fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "trailing temple robe with pleated mantle",
+  "clothes": "a long faded-saffron silk temple robe with full sleeves and a hem trailing behind him, under a stained-white pleated mantle that wraps both shoulders and falls to the knee, a wide dull-rose sash at the waist, both hems grey with dirt and coming unstitched, scuffed gilded sandals",
+  "palette": [
+   [
+    "faded saffron",
+    "#cf9f4f"
+   ],
+   [
+    "stained white",
+    "#ded6c4"
+   ],
+   [
+    "dull rose",
+    "#b07f78"
+   ]
+  ],
+  "kit": "three spinning halo rings of bright golden sunlight, each as wide as a dinner plate",
+  "variant": "sunlight halo rings",
+  "work": "Priest: greets the sunrise with halos of light before the gathered faithful",
+  "heritage": "nordic",
+  "skin": "fair, flawless",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Captured noble",
+  "before": "A nobleman who served as sun temple herald",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat iron collar sits over the mantle with a cuff on each wrist chained up close to it by a short dark chain, and a separate iron fetter circles each ankle.",
+  "jobPiece": "spinning halo rings of sunlight",
+  "keepsake": "a small dented gold hair clasp"
+ }
+]

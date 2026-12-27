@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-two-handed-heavy-2",
+  "name": "Slavic hill-ploughman thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A good-natured Slavic ploughman who does as he is asked and shares his bread with anyone.",
+  "personality": "good-natured, obedient, generous, patient",
+  "expression": "a mild, friendly smile with soft, attentive eyes",
+  "face": "a Slavic face with sun-reddened fair skin, broad round cheekbones, a short wide nose, full cheeks and a strong rounded jaw, clean-shaven; warm grey eyes under pale straight brows; thick wheat-blond hair in a neat bowl cut",
+  "body": "bear",
+  "bodyText": "huge, heavy-set build with thick shoulders, a broad soft chest and a solid belly, fair skin sun-reddened on the arms, a light dusting of blond chest hair",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug full-length barley-brown sackcloth hose, split down both outer seams from hip to ankle and tied across the gaps with straw-coloured cord so strips of bare skin show, a folded straw-coloured waistband under his bare belly, chest, back and arms bare, flat plaited straw sandals",
+  "palette": [
+   [
+    "barley brown",
+    "#9a7b52"
+   ],
+   [
+    "straw",
+    "#c9b27a"
+   ],
+   [
+    "faded cornflower",
+    "#6f86a3"
+   ]
+  ],
+  "kit": "a two-handed great axe with a broad head forged from an iron plough blade on a thick ash haft",
+  "variant": "plough-blade great axe",
+  "heritage": "slavic",
+  "skin": "fair, sun-reddened",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Docile",
+  "before": "A ploughman who worked a poor hillside farm",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord knotted round his left wrist.",
+  "jobPiece": "plough-blade great axe",
+  "keepsake": "a faded cornflower-blue neckerchief knotted loosely round his neck",
+  "work": "Gladiator: splits thick oak shields with slow, mighty axe blows to open the games"
+ }
+]

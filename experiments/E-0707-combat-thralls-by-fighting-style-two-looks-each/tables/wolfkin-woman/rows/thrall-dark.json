@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-1",
+  "name": "Wolfkin dock-watchwoman thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "Her glare frightens the whole arena, yet this gruff wolfkin watchwoman is kind to anyone smaller.",
+  "personality": "gruff, intimidating, protective, secretly kind",
+  "expression": "a hard, menacing glare with a set jaw",
+  "face": "a broad, handsome adult face with dark olive skin, a square jaw, a bold straight nose, heavy black brows and full, firm lips; glaring golden eyes; violet-black hair in a thick, wild mane past the shoulders; large black wolf ears with ragged fur",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful with a very full bust, wide hips and soft strong thighs, dark olive skin, firm bare arms, a huge shaggy black wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged sleeveless dress cut down from a watchman's black-brown wool coat, its wide storm collar torn, its moss-gold laced front hanging unlaced in a deep neckline that shows cleavage, the heavy skirt slit up one side to mid-thigh and mended with wolf-grey patches, wolf-grey cloth leg wraps and scuffed black-brown ankle boots",
+  "palette": [
+   [
+    "black-brown",
+    "#2a2422"
+   ],
+   [
+    "moss gold",
+    "#8d7d3c"
+   ],
+   [
+    "wolf grey",
+    "#77767a"
+   ]
+  ],
+  "kit": "two long, heavy chains of living black shadow, their thick links smoking softly at the edges",
+  "variant": "shadow magic, shadow chains",
+  "disposition": "Menacing",
+  "before": "A night watchwoman at the city docks",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, dark iron collar sits round her neck, a thick iron cuff on her left wrist and another on her right are each chained up close to it, and a heavy iron chain is locked round her waist over the dress.",
+  "jobPiece": "heavy chains of shadow",
+  "keepsake": "",
+  "work": "Mage: binds restless cursed relics in chains of shadow so nobody gets hurt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-dark",
+  "job": "Dark (Magic fighting style of a combat thrall: a gladiator)",
+  "id": "thrall-dark-2",
+  "name": "Wolfkin night-gardener thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive wolfkin night-flower gardener who blushes at crowds and relaxes only when talking about plants.",
+  "personality": "reclusive, shy, knowledgeable, gentle",
+  "expression": "a shy, sideways look with a deep blush",
+  "face": "a long, delicate adult face with cool beige skin, a slim jaw, a narrow nose, thin lips and a blush across the cheekbones; pale aqua eyes under a heavy fringe; long dark moss-green hair, half tied up; moss-green wolf ears with ruffled fur",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, cool beige skin, slim forearms and long fingers, a ruffled moss-green wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "estate gardener's pinafore dress",
+  "clothes": "a faded plum cotton gardener's pinafore dress falling straight to mid-calf, with broad shoulder straps, a high square bib and big patched tool pockets, over a loose pale-aqua blouse with a small round collar and full sleeves rolled to the elbow, the hem stained with soil, and worn soil-black clogs",
+  "palette": [
+   [
+    "faded plum",
+    "#6f4a68"
+   ],
+   [
+    "pale aqua",
+    "#8fc2bd"
+   ],
+   [
+    "soil black",
+    "#2e2927"
+   ]
+  ],
+  "kit": "curling black vines of living shadow with dark, half-open flowers, growing from a small clay pot",
+  "variant": "shadow magic, shadow vines",
+  "disposition": "Shy",
+  "before": "A gardener who grew night-blooming flowers for an estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord with a small blank wooden tag is tied round her left ankle.",
+  "jobPiece": "a clay pot of shadow vines",
+  "keepsake": "",
+  "work": "Mage: grows shadow vines over the shelves to shade potions that light would spoil"
+ }
+]
