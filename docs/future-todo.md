@@ -1003,8 +1003,7 @@ The designer (D-1103 point 2394, 2026-12-25): "add a v6 todo: there is an option
 
 ## FT-121 — Final phase: draw the enemies that are left (D-1103 point 2402)
 
-- All texts of the 3,360 v6 enemies are written; 803 splashes and 101 sprite sheets are drawn. Left: 2,557 splashes and 3,259 sheets, or as a smaller first step 467 sheets, one for each faction and archetype (about $31 on the API).
-- Everything is one command away: [E-0654 HOWTO.md](../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/HOWTO.md).
+**Status:** being done since 2026-12-27 (points 2900 to 2905), folder 1: all splashes, then all sheets, on Codex. How and what is left: [E-0654 HOWTO.md](../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/HOWTO.md).
 
 ## FT-122 — v6: build the Prestige screens
 

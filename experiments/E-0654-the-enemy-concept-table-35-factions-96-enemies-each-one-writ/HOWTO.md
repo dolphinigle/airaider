@@ -1,19 +1,12 @@
 # Drawing the enemies that are left: how to
 
-**Only when the designer says so: it waits for the final phase (D-1103 point 2402).** All texts are finished; what is left is drawing, and nothing has to be written or decided first. The rules for how enemies look: [unit-art.md](../../docs/design/unit-art.md) section 13.
+**Released on 2026-12-27 (D-1103 points 2900, 2903, 2905):** everything is drawn on Codex, no API money, after the quest rooms and curios (E-0676). Order: all splashes, about 20 sheets shown to the designer, then all sheets. The rules for how enemies look: [unit-art.md](../../docs/design/unit-art.md) section 13. Page: https://claude.ai/artifact/S788MuYxvJDQjHMERF2Bve (`page/more.py`).
 
-**State 2026-12-26:** 3,456 enemies (36 factions, the Fae since then, 16 archetypes, normal / elite / boss, two versions a and b), all four tables written. 824 splashes and 101 sprite sheets are drawn and accepted, in `/mnt/work/airaider-enemies-v6/{splash,sheet}/<faction>-<id>.png`; `drawn.json` lists them.
+**The set:** 36 factions, 16 archetypes; normal in four versions (a to d), elite and boss in two: 4,608 enemies. 824 splashes and 101 sheets were drawn before; `drawn.json` lists what is accepted, `rest.py` prints what is left.
 
-| Left | Pictures | On the API |
-|---|---|---|
-| Sheets, one for each faction and archetype | 471 | about $31 |
-| Sheets of every enemy that has a splash | 711 | about $47 |
-| Splashes of everybody else | 2,644 | about $144 |
-| Their sheets, after those splashes | 2,644 | about $177 |
+**Versions c and d of the normals** come from `more.py` (its docstring has the commands; `raw/more-1.sh`, `raw/more-2.sh` are the whole run): plan, reader, rows, reader, across the factions, a mark for sense among old ones, then splash, sprite and art with the same readers as a and b. `more.py check`, `more.py blind FACTION..` compare them with a and b; `hands.py` finds poses that need a third hand; `keep_new.py` holds the ones already painted.
 
-The Codex subscription draws the same pictures for no API money, within its limit (reset 2026-12-30 16:20). Measured on the API: 5.45 cents a splash, 6.7 a sheet; about $28 of the designer's $80 is left (a rough count). Tell them the price first.
-
-**Drawn early (D-1103 point 2737):** 12 more Fae splashes, so that the Fae too have one for each archetype: `pick8.py`, drawn into `enemy2-rest/out`. After the designer's OK run `keep.py` and put the counts here right (824 splashes).
+**The gate:** every draw goes through `tools/art-gate.mjs` with `art-table.json`; `python3 -B gate.py` builds its full table once the four tables are complete.
 
 ## Steps (run in this folder; `PILOT=pilot-rest` every time)
 
