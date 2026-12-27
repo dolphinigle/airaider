@@ -1,0 +1,3 @@
+import sys, look as K; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as X
+Q='One layer of a side-on game background on flat magenta; at the left a slice of a fort with people shows the scale. Short: 1 Against a person there: how high are the grass, ferns, bushes, flowers; how high are the trees in fort floors; how big a single leaf, root, stone? 2 Is anything out of scale? 3 Is the fort slice\'s surrounding clean magenta, no sky or mist? 4 Anything odd?'
+with X(4) as x: [print('==',n,a,'\n') for n,a in x.map(lambda n:(n,K.L.ask([Image.open(f'raw/pics/{n}-raw.png').convert('RGB')],Q)),sys.argv[1:])]
