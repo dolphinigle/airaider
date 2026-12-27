@@ -1,0 +1,17 @@
+# What each production building makes, by the good's tier (goods in v5 balance.json, tiers in docs/design/balance.md)
+Farm | T1: vegetables, grain, flax, fruit, flowers, smokeleaf | T4: mandrake
+Pasture | T1: eggs, milk | T2: meat, wool, fertilizer, bones | T4: silk
+Hunter's Lodge | T1: hides, herbs, fish, mushrooms | T4: beasts
+Work Yard | T1: wood, water, sand, clay | T2: bricks | T4: hardwood
+Mine | T1: stone, ore, salt | T2: coal | T4: gems
+Workshop | T1: planks, rope | T2: woodenware, furniture, practice weapons | T3: cushions, glassware | T4: luxury furniture
+Tailor | T1: linen, rags, leather, hats | T2: basic clothes, boots | T3: buckles, cloak, gloves, velvet | T4: fine clothes, fine boots
+Smithy | T1: iron | T2: iron tools, chains | T3: cages, armaments, steel | T4: steel tools, armour, machinery, fine armaments
+Alchemy Lab | T1: oil | T2: lye | T3: soap, bombs, dye, acid | T4: fragrance, growth serum, elixir
+Apothecary | T1: bandages | T2: salve, pipeweed | T3: potion, sweet resin | T4: lotions, medicines, tea, opium
+Kitchen | T1: gruel | T2: soup, sugar, meal | T3: bread, cheese, jerky, preserved food | T4: feast, roast, sweets
+Brewery | T1: juice | T2: grog, mead | T3: beer, wine, moonshine | T4: mulled wine, liqueur
+Shrine | T1: honey | T2: charms, candles | T3: incense, holy water | T4: spirit essence
+Mage Tower | T1: mana | T2: runestones | T3: magic scrolls | T4: lightning essence, frost essence, fire essence, dark essence
+Scriptorium | T1: parchment | T2: ink | T3: books | T4: tomes
+Atelier | T1: games | T2: rugs, art, pottery | T3: figurines | T4: jewelry, fine art

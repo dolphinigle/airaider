@@ -35,6 +35,8 @@ The method every table shares is in [tables.md](tables.md). How a room or a ques
 
 - **A front desk brings a rack of keys with it** at an inn: leave the desk out.
 - **"Along its edge" put a battlement at the front edge,** people standing on it (pt 2997): say "at the back".
+- **No stairs in any room** (pt 3008).
+- **A production room shows what the building makes** (pt 3008), at its tier or lower: E-0691 `made.txt`; the Farm many crops, the Pasture many kinds of animals. *Claude's:* `sense.py` checks the rows.
 - **The Farm and the Pasture: only the backyard is outdoors** (pt 2997). The front is a room with its own floor (a shed, a barn, a stable), its back wide open; the prompt says so.
 - **Red and gold lion banners come in by themselves** and turn every room into a throne room from afar: "no banners, flags or coats of arms", unless the row has them.
 

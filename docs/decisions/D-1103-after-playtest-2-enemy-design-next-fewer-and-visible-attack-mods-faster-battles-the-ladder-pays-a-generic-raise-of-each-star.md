@@ -5977,12 +5977,13 @@ Next: the remaining concept art (concept-art.md section 7).
 3003. **The first Prestige path is called "Introduction to Fame" (2026-12-27, the designer, on E-0696; FT-132).** "the first famous place -> Introduction to Fame".
 
 3004. **"Introduction to Fame" ends with its third step: reach a rung (2026-12-27, the designer, on E-0696; FT-132).** "introduciotn to fame should end with step 3: reach rung X instead". *Claude's:* X is rung 1, since rung 3 ("Noticed") opens the next path's first step; the treasure chest has no goal of its own any more.
-
 3005. **Opening chests and the like is a goals family of its own (2026-12-27, the designer, on E-0696; FT-132).** "opening chests etc should be its own lane." *Claude's:* it is called Fortune, with one path, "Introduction to Fortune": open a treasure chest, a recruit, a relic, five at once, and find something of 5 stars.
 
 3006. **The Side quests family is three paths (2026-12-27, the designer, on E-0696; FT-132).** "side quest should have three steps" / "first is just "build contract office then complete a contract"" / "second is the completionist, eg., "hand over goods", "lend a merc", "buy a 2nd notice board"." *Claude's:* the third is the hard one, a contract from a faction, one for goods of tier III or higher, one for a captive.
 
 3007. **Every goals family has a trigger that unlocks it (2026-12-27, the designer, on E-0696; FT-132).** "ALSO pls add for each family trigger for it to get unlocked. for example, quest is unlocked from the start. side quest is likely after the first quest is done." *Claude's:* Prestige from the start; Industry after the first quest; Morale and Buildings after "Introduction to Fame"; Farmland and the Market after "Wood and hides"; Factions after "The Market"; Fortune, Manpower, Relics and Items when the first covered prize, recruit, relic or item comes; Captives at "Noticed"; Thralls with the first captive.
+
+3008. **No stairs in any room; the Farm and the Pasture show everything they keep; a production room shows what the building makes (2026-12-27, the designer, on E-0691 round 23).** Verbatim: "forbid stairs. makes no sense in our game doesn it"; "pasture image makes zero sense"; "we have MULTIPLE kinds of animals, it only have sheep"; "same with farm,"; "for production buildings pls do these checks that it makes sense with what we are doing". *Claude's:* every prompt says "no stairs" and every staircase is out of the rows; the goods by tier are in `made.txt`, a room shows goods of its own tier or lower, and `sense.py` reads the rows against it.
 
 3009. **v6: an item's icon changes every half star (2026-12-27, the designer; FT-151).** Verbatim: "it should change every half stars". So 102 icons, not one a whole star as Claude proposed.
 
