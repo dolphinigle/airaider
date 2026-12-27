@@ -6,7 +6,7 @@ import sys, os, numpy as np, gate as K, strips as S; from PIL import Image, Imag
 T = np.array([(590, 878, 6), (604, 862, 9), (620, 851, 14), (640, 843, 22), (660, 838, 30), (694, 836, 44), (712, 836, 50), (735, 836, 56)], float)   # y, middle, width
 road = lambda y: (np.interp(y, T[:, 0], T[:, 1]), np.interp(y, T[:, 0], T[:, 2]))
 BOX = (650, 565, 1028, 778)   # the land's middle, 4.4 times as large (378 x 213)
-VIEW = {'land': (1672/378, BOX[0], BOX[1]), 'piece': (GZ, GX, GY)}
+VIEW = {'strip': (S.Z, S.X0, S.Y0), 'land': (1672/378, BOX[0], BOX[1]), 'piece': (GZ, GX, GY)}
 WORDS = 'a narrow cart track, just wide enough for one cart or for two people side by side: pale packed earth with two thin wheel ruts and short grass between them'
 def LAND(n): return f"""The attached game picture is finished but for the flat green and the flat tan in its middle. Paint only those; everything else stays exactly as it is.
 
@@ -39,6 +39,16 @@ def widths(im, view, ys):   # the earth's run round the wanted middle, small gap
         if lab: x = np.concatenate(lab); out[y] = (round(float(x.min()), 1), round(float(x.max()), 1))
     return out
 ROWS = (640, 655, 670, 685, 694, 703)
+def outer(im, view, ys, reach=75):
+    """Every run of bare earth within reach of the course, so a rut that stands apart is not missed (widths() missed one in round 13): {y: (left, right, runs)}"""
+    z, ox, oy = VIEW[view]; h = np.asarray(im.convert('RGB').convert('HSV'), int); m = (h[..., 0] > 10) & (h[..., 0] < 36) & (h[..., 2] > 105) & (h[..., 1] > 25); m = N.uniform_filter(m.astype(float), (4*z, 2.4*z)) > .5; out = {}
+    for y in ys:
+        r = round((y-oy)*z); c, w = road(y)
+        if not 0 <= r < m.shape[0]: continue
+        l, n = N.label(m[r]); q = [(q[0].start/z+ox, q[0].stop/z+ox) for q in N.find_objects(l)]; q = [(round(a), round(b)) for a, b in q if b-a > 3.5 and abs((a+b)/2-c) < reach]
+        if q: out[y] = (q[0][0], q[-1][1], q)
+    return out
+
 if __name__ == '__main__':
     n = sys.argv[2]
     if sys.argv[1] == 'plan':
@@ -59,3 +69,4 @@ if __name__ == '__main__':
             A = np.asarray(Image.open(path).convert('RGBA'), float).copy(); q = S.Z; x0, x1, t, b = (round((BOX[0]-S.X0)*q), round((BOX[2]-S.X0)*q), round((BOX[1]-y0)*q), round((BOX[3]-y0)*q)); s = np.asarray(fixed.resize((x1-x0, b-t), Image.LANCZOS), float); t0 = max(t, 0); s = s[t0-t:][:A.shape[0]-t0]; yy, xx = np.mgrid[t0:t0+s.shape[0], x0:x1]; U, V_ = xx/q+S.X0, yy/q+y0; m = np.clip(np.minimum(U-BOX[0]-6, BOX[2]-6-U)/22, 0, 1)*np.clip((V_-588)/14, 0, 1)*keep(V_); R = A[t0:t0+s.shape[0], x0:x1]; m = m*(R[..., 3] > 120); R[..., :3] = R[..., :3]*(1-m[..., None])+s*m[..., None]; Image.fromarray(A.clip(0, 255).astype('uint8')).save(f'{O}/{os.path.basename(path)}', quality=93, method=4)
         into(f'{H}/raw/strips/tg-near.webp', S.Y0, lambda v: 1.0); into(f'{H}/raw/strips/tg-ground.webp', S.YG, lambda v: np.clip((745-v)/16, 0, 1))
         p = K.key(Image.open(f'{H}/raw/pics/{pc}.png').convert('RGB').resize((1672, 941), Image.LANCZOS), 12); Image.fromarray(p.clip(0, 255).astype('uint8')).save(f'{O}/tg-gateroad.webp', quality=90, method=4); K.sv(np.asarray(Image.open(f'{H}/raw/pics/{pc}.png').convert('RGB').resize((1672, 941)), float), f'{H}/raw/pics/piece-{n}-narrow.png')
+

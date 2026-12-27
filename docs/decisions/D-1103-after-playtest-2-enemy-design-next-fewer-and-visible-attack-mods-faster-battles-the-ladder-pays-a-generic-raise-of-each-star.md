@@ -6186,3 +6186,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3111. **The road is rightly sized against the Gate before anything is paid (2026-12-27, the designer, on E-0700 round 11).** "almost. the roads are too big in relation to the fort gate." / "you need to figure out how to make the road rightly sized" / "since the calls are $$$". *Claude's number:* 44 units at the Gate's floor, about half its opening of 80; code draws the course, measures the painted road and corrects it.
 
 3113. **The Taiga's low-resolution strips and the road's size are good; the full-size ones at the highest quality (2026-12-27, the designer, on E-0700 round 12).** "yeah looks good. ok how are you planning to ask the ai writer? do you plan to provide images? we want the highest possible quality". The paid call waits for the designer's word on the plan.
+
+3116. **A strip's painter gets a plan in flat blocks, not a finished picture; tried on Codex first (2026-12-27, the designer).** "hmm giving imagse is usually bad yeah. i think you instead want to give blocks vectors or something instead." / "try with codex first"

@@ -124,6 +124,15 @@ The road had been painted 180 to 240 units wide at the front against a Gate's op
 
 The first plan cleared too little and left the old road's gravel at both sides; clear wider than the old thing. The close picture matches at the Gate and narrows a little faster than planned. **For the paid call:** the finished low-resolution strip is attached and asked for again, finer; one strip first, measured, then the rest. Not tried yet.
 
+### Round 13: the near land painted from flat blocks (point 3116). Waiting for the designer
+
+`blocks_plan.py` turns the accepted near land into eight flat colours (crowns, trunks, spruces, meadow, ferns, boulders, flowers, road) on magenta; the prompt says what each colour is, how big things are, and that it is a plan and not a picture to copy. No finished picture is attached. Codex, 2172 x 724, four takes; take c is in the scene (switch "Near land").
+- **The layout holds:** land and empty space agree with the plan at 95 to 96% of the dots in the takes measured. **Finer:** detail 51.5 against 46.8 for the strip painted from the picture, same places, same size (+10%).
+- **The road, drawn as one band, came back 90 to 105 wide against 44** (takes a and b): the painter knows how wide a cart track is and paints that. **Its two ruts drawn as two thin lines: 47 and 57** (c and d), c without any correction.
+- **My ruler was wrong first:** `widths()` missed the left rut and called take a good; a Haiku look disagreed. `outer()` counts every run of bare earth. By it the accepted round 12 strip is right too (44 to 46).
+- **Cut-out:** `cutnear.py` takes the pink off the crowns (23,091 dots to 2,935) and gives the meadow's front the ground strip's colour. **Weak:** a slight colour step at the grass edge, since the ground strip was painted for the other meadow.
+- Not tried: the other strips from blocks, the paid API, full size.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
