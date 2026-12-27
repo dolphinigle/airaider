@@ -8,7 +8,7 @@ h = ''
 for i, (k, t) in enumerate(SCR, 1):
     fig = ''
     for j, how in enumerate(HOW):
-        f = f'{H}/raw/pics/{k}-{how}.png'
+        f = f'{H}/raw/pics/{k}-{how}.png'; m = f[:-4] + '-2.png'; f = m if os.path.exists(m) else f  # -2: a mended one
         if not os.path.exists(f): continue
         Image.open(f).convert('RGB').save(f'{O}/{k}-{how}.webp', quality=92); no = f'{i}{"ABC"[j]}'
         fig += f'<figure><button class="zo" aria-label="Enlarge {no}"><img src="c/{k}-{how}.webp" width="1672" height="941" loading="lazy" alt="{t}, {HOW[how]}"></button><figcaption><b>{no}</b> {HOW[how]}</figcaption></figure>'

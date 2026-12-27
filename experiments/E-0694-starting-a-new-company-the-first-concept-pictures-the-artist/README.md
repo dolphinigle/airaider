@@ -20,7 +20,7 @@ The designer asked for the artist's own first ideas instead of rough layouts (D-
 
 ## Result
 
-Page: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX. All 15 drew at the first try. The designer's words: not yet.
+Page: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX. All 15 drew at the first try; four had one figure who could read too young and were mended by an edit (`-2`), checked by a cheap reader. The designer's words: not yet.
 
 ## Verdict
 
