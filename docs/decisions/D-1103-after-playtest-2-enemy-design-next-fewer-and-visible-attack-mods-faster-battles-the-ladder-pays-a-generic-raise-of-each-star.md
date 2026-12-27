@@ -6118,3 +6118,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3079. **Captive men wear no shirts; the Colosseum's crowd grows with its tier (2026-12-27, the designer, on E-0691 round 31).** "captive mrket: the prisoner men should not wear shirts. colosseum looks fine for tier 1."; "but higher tiers probably need more spectators"; "pls propose what other buildings you want npcs ins". *Claude's:* about 7, 15, 30, then full stands. The proposal (Shrine, Contracts Office, Embassy, Port) waits for the designer.
 
 3081. **Background people only in the ten buildings that have them; no others (2026-12-27, the designer, on Claude's proposal of the Shrine, Contracts Office, Embassy and Port).** "all your choices are bad, makes no sense there. ok lets not add any then, nothing seems to need spectators outside of these." The ten: Colosseum, Salon, Tournament Grounds, Museum, Garden, Zoo, Tavern, Captive Market, Market, Inn. *Claude's reading:* only the Colosseum's crowd grows with the tier.
+
+3083. **The goal "Under control" says that Defiance grows with level (2026-12-27, the designer; E-0701, FT-132).** Verbatim: "under control should say defiance grows with level".
