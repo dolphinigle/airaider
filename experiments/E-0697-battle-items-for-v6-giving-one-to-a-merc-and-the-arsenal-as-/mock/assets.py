@@ -19,3 +19,4 @@ shutil.copy(X('0678') + 'raw/strips/warroom-t3.webp', O)
 # the merc whose item is picked: their portrait on the accepted squad screen
 im = Image.open(O + 'squad.jpg'); print(im.size); im.crop((1078, 658, 1230, 828)).save(O + 'sigrid.png')
 im.crop((790, 665, 929, 822)).save(O + 'rusk.png'); im.crop((1582, 303, 1694, 396)).save(O + 'mira.png')
+if os.path.exists('raw/pics/squad-final.png'): Image.open('raw/pics/squad-final.png').save(O + 'squad2.png') # round 3's ground
