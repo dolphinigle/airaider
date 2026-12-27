@@ -1,0 +1,212 @@
+[
+ {
+  "id": "northerner-man/thrall-firearm-2",
+  "plan": "Chained to a post, firing both ways, charming the crowd",
+  "kind": "movement",
+  "shape": "draw or aim",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He strains against his taut collar chain, firing a pistol out to each side, with a warm gold-toothed grin, eyes on the viewer.",
+  "place": "On a bright afternoon, on the arena sand below packed wooden stands.",
+  "out": "a scuffed, faded mustard wool riding coat buttoned tight to the hip, a short frayed shoulder cape, a black cloth sash, worn claret breeches, battered black knee-high boots",
+  "res": "a riveted dark iron collar round his neck, chained from the back to a thick wooden post",
+  "kit": "two double-barrelled flintlock pistols, smoke at the muzzles",
+  "look": "fair skin, ash-brown wavy hair in a loose low tail, trimmed moustache and light stubble, bright grey-green eyes, one gold upper canine",
+  "faces": [
+   "half-lidded eyes, warm half-smile",
+   "broad grin, gold tooth gleaming",
+   "tight smile, eyes gone cold",
+   "brows leap, moustache askew"
+  ],
+  "ears": ""
+ },
+ {
+  "id": "westerner-man/thrall-melee-unorthodox-2",
+  "plan": "Savouring thrall stew, seated on his upturned kettle",
+  "kind": "quiet",
+  "shape": "sit",
+  "low": true,
+  "eyes": "away",
+  "pose": "He sits on his upturned copper kettle, hugging a steaming bowl to his belly and savouring a mouthful, eyes closed in bliss.",
+  "place": "At noon, in a walled thrall yard with shackles hanging along the stone.",
+  "out": "a faded black velvet herdsman's jacket buttoned tight to the waist, short puffed sleeves, frayed blue flower embroidery, snug butter-yellow wool breeches with a patched knee, cream stockings, scuffed dark shoes",
+  "res": "",
+  "kit": "a wooden stew bowl, a bread crust, his chained kettle",
+  "look": "fair skin, rosy full cheeks, short dark chestnut curls, thick chestnut sideburns to the jaw, clean-shaven round chin, mild hazel eyes",
+  "faces": [
+   "mild eyes, contented half-smile",
+   "eyes shut, rosy cheeks bulging",
+   "puffed cheeks, small puzzled frown",
+   "round eyes, mouth stops mid-chew"
+  ],
+  "ears": ""
+ },
+ {
+  "id": "easterner-man/thrall-blood-2",
+  "plan": "Laughing wildly as he drives the great mill wheel",
+  "kind": "movement",
+  "shape": "haul or carry",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He drives the heavy mill bar forward with chest and both chained arms, roaring with laughter, his blazing eyes on the viewer.",
+  "place": "By torchlight, in a dusty stone mill cellar with a huge grindstone.",
+  "out": "tight, ragged soot-black quilted breeches to the knee with pale stuffing showing at two tears, a wide flat faded mustard waistband, frayed dried-red shin wraps; bare chest, belly, arms and feet",
+  "res": "thick rough iron bracers on both forearms joined by a short heavy chain, and a broad riveted iron collar",
+  "kit": "the thick wooden push bar of a mill wheel",
+  "look": "tanned skin, smoky maroon hair in a high bushy tail, short maroon beard, pale gold eyes, a broad old burn across left shoulder and upper chest",
+  "faces": [
+   "wide unblinking stare, crooked grin",
+   "head back, huge roaring laugh",
+   "bared teeth, still grinning, eyes blazing",
+   "eyes bulge, laugh bursting out"
+  ],
+  "ears": ""
+ },
+ {
+  "id": "southerner-woman/thrall-two-handed-heavy-2",
+  "plan": "Splitting firewood with an executioner's sword, unmoved",
+  "kind": "movement",
+  "shape": "overhead",
+  "low": false,
+  "eyes": "away",
+  "pose": "She swings her executioner's greatsword high overhead to split a log on the block, her face cold, eyes on the log.",
+  "place": "On a snowy morning, in a high-walled woodyard behind the thrall barracks.",
+  "out": "a fitted one-piece suit of cracked charcoal hide, closed from its high collar to the ankles, sleeveless, laced at the sides with faded brick cord, a broad brick belt, flat charcoal boots",
+  "res": "a rough dark iron ankle iron round each boot, one of them chained to a ring in the wall",
+  "kit": "a broad square-tipped executioner's greatsword with a brick-red grip",
+  "look": "warm tanned skin, charcoal-black hair in a blunt jaw-length bob, pale grey eyes under straight black brows, a long high-bridged nose",
+  "faces": [
+   "level stare, lips closed",
+   "one mouth corner barely lifts",
+   "eyes narrow, face stays still",
+   "one slow blink, lips part"
+  ],
+  "ears": ""
+ },
+ {
+  "id": "elf-woman/thrall-two-handed-graceful-2",
+  "plan": "Trembling sabre dancer turning beautifully before the crowd",
+  "kind": "movement",
+  "shape": "turn",
+  "low": false,
+  "eyes": "away",
+  "pose": "She whirls through a sabre form, wide sleeves and hair sweeping round her, lips parted with worry, her eyes fixed on the blade.",
+  "place": "In early morning mist, on a raked arena floor ringed by iron bars.",
+  "out": "an oversized, worn undyed hemp robe closed high at the throat and falling to the ankles, long wide sleeves, the right one folded back above the wrist, a faded plum-grey collar band and patches, a thick straw rope belt, woven straw sandals",
+  "res": "a single thin rope cord knotted round her right wrist, its cut end trailing",
+  "kit": "a long, slim, curved two-handed sabre with a plum-grey tassel",
+  "look": "pale skin, waist-length smoky-blue hair tied low and loose with a blunt fringe, soft drooping lavender eyes, full pale-pink lips",
+  "faces": [
+   "wide worried eyes, lips parted",
+   "tiny smile, lashes lowered, pink cheeks",
+   "trembling lip, wet eyes, knitted brows",
+   "chin tucked, huge eyes, silent gasp"
+  ],
+  "ears": "pointed ears"
+ },
+ {
+  "id": "orc-man/thrall-animal-companion-2",
+  "plan": "Helping his giant lizard leave a brick pawprint",
+  "kind": "quiet",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He kneels beside his great monitor lizard, pressing its clawed paw into a wet clay brick, smiling proudly, eyes on the viewer.",
+  "place": "In late golden sun, in the hold's brickyard among drying bricks and guard walls.",
+  "out": "a tight, ragged straw-coloured sackcloth shirt with short sleeves, cropped at the ribs with a frayed hem and brown shoulder patch, bare abs, faded brick-red high-waisted trousers ending above the ankles, bare feet",
+  "res": "a thin hide cord tied round his bare left ankle",
+  "kit": "a wet clay brick and a banded, rope-harnessed monitor lizard",
+  "look": "warm bronze-green skin smeared with clay, dark wine-red hair in a small topknot with cropped sides, light-grey eyes, short smooth tusks",
+  "faces": [
+   "bright attentive eyes, small proud smile",
+   "beaming round his tusks, ears lifted",
+   "jaw set, tusks forward, earnest scowl",
+   "brows shoot up, jaw hangs"
+  ],
+  "ears": ""
+ },
+ {
+  "id": "wolfkin-woman/thrall-crossbow-2",
+  "plan": "Utterly at ease against the arena gate",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leans back against the barred gate, crossbow cradled in her arms, with a slow, amused smile, half-lowered eyes on the viewer.",
+  "place": "Before a bout, in a dim stone tunnel where shackled fighters wait behind bars.",
+  "out": "a worn cinnamon ribbed wool gown with a high folded neck, long narrow darned sleeves and a skirt falling to the ankles, a wide pine-green belt, an ivory underskirt edge, scuffed brown boots",
+  "res": "",
+  "kit": "a walnut-stocked hunting crossbow and a pouch of short bolts",
+  "look": "olive skin, long dark chocolate hair in a low twisted knot with loose strands at both sides, chocolate wolf ears, warm hazel-gold eyes",
+  "faces": [
+   "knowing smile, one brow raised",
+   "low laugh, ears tipped sideways",
+   "smile gone, ears slowly flattening",
+   "ears prick, both brows up"
+  ],
+  "ears": ""
+ },
+ {
+  "id": "catkin-woman/thrall-lightning-2",
+  "plan": "Secret lightning in the straw after lights-out",
+  "kind": "quiet",
+  "shape": "lie",
+  "low": true,
+  "eyes": "away",
+  "pose": "She lies on her stomach in the straw, coaxing a tiny lightning arc between two lodestones, blushing and absorbed, eyes on the spark.",
+  "place": "Deep at night, in a timber thrall pen with sleeping captives and straw.",
+  "out": "an oversized, ragged slate-grey sackcloth jacket with wide drooping sleeves and iron-red patched pockets, open over a firm, broad cream chest band and bare midriff, baggy iron-red knee breeches on a cream cord, bare feet",
+  "res": "a cuff of thick rough rope wound round each bare ankle, the two not joined",
+  "kit": "two fist-sized dark lodestones with blue-white lightning between them",
+  "look": "pale skin, flushed cheeks, long unbrushed dusty-blue hair with a heavy fringe, dusty-blue cat ears, honey slit-pupilled eyes behind round copper spectacles",
+  "faces": [
+   "sidelong glance, faint blush",
+   "smile hidden, ears perked, glowing cheeks",
+   "pout, ears back, spectacles slipping",
+   "pupils huge, ears and hair fluffed"
+  ],
+  "ears": ""
+ },
+ {
+  "id": "dragonkin-man/thrall-faith-2",
+  "plan": "Sour servant carrying a roast through the masters' feast",
+  "kind": "attitude",
+  "shape": "walk",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He trudges past the masters' table carrying a heaped roast platter, his short chain swinging, frowning wearily, eyes on the viewer.",
+  "place": "On a winter evening, in a candlelit timber feasting hall full of rowdy mercenaries.",
+  "out": "a loose, worn grey wool habit falling to the ankles, wide sleeves turned back at the forearms, a long threadbare aubergine tabard with a white patch, a salt-white cord belt over the belly, old rope sandals",
+  "res": "a rough dark iron cuff on each wrist joined by a forearm's length of chain, and a rough hide collar tied with cord",
+  "kit": "a big wooden platter heaped with roast meat",
+  "look": "matt ash-grey scales, dark slate jaw, throat, chest and belly, tired ochre eyes, blunt chin spines, thick weathered raked-back dragon horns, thick ash-grey tapering tail",
+  "faces": [
+   "tired frown, one brow ridge raised",
+   "snout softens, grudging crooked smile",
+   "nostrils smoking, lip off fangs",
+   "heavy lids snap open, jaw slack"
+  ],
+  "ears": ""
+ },
+ {
+  "id": "easterner-woman/thrall-dark-2",
+  "plan": "Chained thief leaping off with the kitchen's bread",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "She leaps off a kitchen table hugging a stolen loaf under her chin, shadow hands snatching sausages behind her, sneering at the viewer.",
+  "place": "At midnight, in the hold's stone kitchen, lit by a low hearth fire.",
+  "out": "a ragged faded-black sleeveless hooded tunic, its deep neckline and slashed sides laced with toxic-green cord over bare skin, tight dark grey breeches ripped across one knee, grey cloth foot wraps",
+  "res": "a rough iron collar with short blunt spikes, iron wrist cuffs chained close to it, and iron ankle fetters joined by a short chain",
+  "kit": "a stolen loaf, and green-edged grasping hands of living shadow",
+  "look": "fair skin, violet hair swept over one side to the jaw with the other side shaved close, mocking lime-green single-lidded eyes, a sharp chin",
+  "faces": [
+   "crooked sneer, hard glare",
+   "lopsided sneer, eyes glittering",
+   "teeth bared, chin thrust out",
+   "sneer drops, eyes flash wide"
+  ],
+  "ears": ""
+ }
+]

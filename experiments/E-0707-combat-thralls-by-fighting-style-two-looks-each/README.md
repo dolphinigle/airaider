@@ -49,6 +49,8 @@ The prompt was corrected after the pilot of ten (the old life opens with A or An
 
 **Choices of Claude's:** `work` follows unit-art section 4 (Mage, Priest, Gladiator, Marksman), not the older trades of the 362. E-0359's "no animals on a thrall" gives way for the Animal companion style only (real grown animals).
 
+**The splash pilot (2026-12-28, D-1103 point 3192: "ok pilot 10 from this then.").** Ten at random over the nine races, both genders and the four classes (`pilot.json`). `splash.py write` (E-0620's accepted thrall brief, all ten side by side, one Opus low call) -> the art concepts `splash/pilot.json`; `read` (a fresh reader: seven notes, two slips and a chain mended, the others are allowed by unit-art section 6); `prompts` (E-0564 `lean`); `draw.sh` on the Codex subscription, about 90 to 200 s each, none refused; `look.py` (Haiku): no broken limb, every restraint there, no text. Small differences: the cheese maker got a beard, the highwayman's coat is open. Pictures in `raw/pics`, on the page's first tab. *Claude's:* no bulge words for the large-bulge men, as in E-0705. **Waits for the designer.**
+
 ## Verdict
 
 The chain fills the missing thralls at the level of the rows that exist. The designer has seen the ten pilot rows and has not yet accepted the table.
