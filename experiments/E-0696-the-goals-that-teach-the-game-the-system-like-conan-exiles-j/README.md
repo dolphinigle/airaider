@@ -118,6 +118,10 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 
 **Factions' stretch goal (point 3049, the designer):** 20, 40, 80, 160, 320, 640, 1,000 favor, seven steps. *Claude's:* its name "Great friends", after Gifts from factions, hard. Now 50 paths, 190 points.
 
+**Nor an upgrade no step told the player to buy (point 3051, the designer, on Patient Beds):** added in Healing wounds; *Claude's, by the same reason:* any battle item (Well prepared), the Contracts Office at tier II (More contracts), the Captive Buyers' Board (A captive request), the Relic Combining Bench (Better relics). `needs.py` checks these too.
+
+**Efficiency's stretch goal (point 3052, the designer):** reach +250%; it is the last step of Gold levels, now marked hard. 50 paths, 190 points.
+
 **The word is "faction", never "people" (point 3002, the designer asked).**
 
 **Accepted by the designer, family by family:** Quests ("quests good", 2026-12-27, point 3001).

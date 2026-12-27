@@ -6065,3 +6065,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3049. **Factions' stretch goal: reach 20, 40, 80, 160, 320, 640 and 1,000 favor (2026-12-27, the designer, on E-0696; FT-132).** "stretch one should be reach 20, 40, 80, ... 1000". *Claude's:* the numbers between are the favour ladder's own steps; the name "Great friends", after "Gifts from factions", hard. Now 50 paths, 190 points.
 
 3050. **Talking with a unit waits until v6 is released (2026-12-27, the designer).** "talking with a unit is for after v6 is released so just potspone." So key list item 5 (point 2879) leaves the concept art still to do; it is FT-154.
+
+3051. **"Healing wounds" gets the step "buy the Patient Beds upgrade" (2026-12-27, the designer, on E-0696; FT-132).** "healng wounds is missing one step: buy the patient bed upgrade". *Claude's, the same gap in four more paths:* an upgrade for a battle item (Well prepared), the Contracts Office at tier II (More contracts), the Captive Buyers' Board (A captive request), the Relic Combining Bench (Better relics).
+
+3052. **Efficiency's stretch goal: reach 250% efficiency (2026-12-27, the designer, on E-0696; FT-132).** "efficiency should have a stretch goal which is reach 250% efficiency". Then: "the last one gold level should be 250%" / "and it should be the "hard" one". So "Gold levels" is: pay for a gold level, have a building work at +250%; marked hard, no path of its own. 50 paths, 190 points.
