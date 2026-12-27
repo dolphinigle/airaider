@@ -17,7 +17,7 @@ The designer, on the page of all 48: "sprites are almost all wrong", "most of th
 ## Setup
 
 - `concept.json`: the two groups (12 partial, the rest entire body: Claude's pick), the concept of each splash and its poses. `prompts/`: the prompts. `art-table.json`: the pilot, for `tools/art-gate.mjs`. `draw.sh ID`: one picture on the Codex subscription.
-- **Entire body:** the merc in front, the beast behind him in the same pose and clothes. Sprites: the wind-up is him TRANSFORMING, the attack is the whole beast; every other picture is the merc.
+- **Entire body:** the merc in front, the beast behind him, a real animal that wears one thing of his. Sprites: the wind-up is him TRANSFORMING, the attack is the whole beast; every other picture is the merc.
 - **Partial:** one figure, mid-change or with the parts changed; in the sprites the parts grow in the wind-up and are there in the attack.
 - **Why the old sheets failed:** their prompt says that face, size and clothes stay the same in every picture; that line needs an exception for wind-up and attack.
 - Page: https://claude.ai/artifact/FvhBcrqdSbAvabqbLMxJnE, built by `/mnt/work/airaider/airaider-splash/pages/shapeshifters/build.py`.
@@ -26,6 +26,8 @@ The designer, on the page of all 48: "sprites are almost all wrong", "most of th
 
 - Two pilot splashes drawn 2026-12-27, waiting for the designer: the Nordic beekeeper (bear behind him) and the Nordic lord (his stag in the mirror; moved from the frozen lake to a dressing chamber). Haiku: both forms plain in both, nothing broken; the bear is partly cut off at the right edge.
 - Combat thralls get styles too (point 3142): `sortct.py` and `cthrall-style.json` are the rough sort of the 362 there are (its input `cthrall.json` = the combat thrall rows of E-0564).
+
+- **The beast is a real animal** (the designer on the first two: "pls note the bear is ana ctual bear, right now its almost a bear anthro on the splash same with the nordic guy"). Both drawn again: a bear on all fours with only the claw necklace, a stag on four legs with the cloak over its back; the first two in `raw/pics/was/`. Haiku: real animals both. Claude uses this for the whole entire-body group.
 
 ## Next
 
