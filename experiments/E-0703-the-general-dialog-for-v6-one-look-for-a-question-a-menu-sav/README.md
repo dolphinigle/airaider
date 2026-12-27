@@ -1,11 +1,11 @@
 ---
 id: E-0703
-title: The general dialog for v6: one look for a question, a menu, saves, options and a name, as a clickable mock
+title: "The general dialog for v6: one look for a question, a menu, saves, options and a name, as a clickable mock"
 date: 2026-12-27
-status: running
+status: done
 type: lab
 question: Which one look serves every small box that opens over a screen in v6?
-verdict:
+verdict: works: one plain sheet between two carved strips; six carvings by purpose, red, gold or blue by mood; five paintings accepted (pt 3104)
 decisions: [D-1103]
 commit:
 ---
@@ -37,6 +37,6 @@ Looks, round 1 (all *Claude's*): **A** two carved strips; **B** a sepia woodcut 
 
 **Round 2 (point 3100): a carving of their own, coloured by the mood.** Six on one sheet (`strips.py`, 86 s; `cut.py`, `looks.py` from E-0678): magpies, pointing hands (the old mark for "note this"), town criers, trumpets, a dragon, leaves; red, gold, blue. **All six stay (point 3102):** which one depends on what the dialog is for (`CARVE` in `game.js`), and the three colours are settled.
 
-**Round 3: five paintings** (`prompts.py`, `paint.sh`): a red question, a gold one, Load over the title screen, Options, the menu.
+**Round 3: five paintings** (`prompts.py`, `paint.sh`): a red question, a gold one, Load over the title screen, Options, the menu; 71 to 107 s each. **Accepted (point 3104: "yes").** Behind Load and Options the accepted screens stand again (`behind.py`: the artist had written "END WEEK" and added a moon). Saved: `docs/img/concept-art/screens/dialog-1..5`, `dialog-strips/`.
 
 `plan.mjs` makes the plans, `draw.sh` paints them (1672 x 941, Codex): the question first, then Load, Options and the menu.

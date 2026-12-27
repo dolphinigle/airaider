@@ -1,7 +1,7 @@
 """Pictures of the dialog mock -> raw/page/i/ (all from accepted pieces). python3 mock/assets.py"""
 import glob, json, os, shutil, numpy as np; from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/page/i/'; os.makedirs(O, exist_ok=True); C = '../../docs/img/concept-art/'; A = glob.glob('/mnt/work/airaider/4/experiments/E-0687-*/mock/play/')[0]
-PAINTED = dict(question='question', gold='gold', load='load', options='options', menu='menu')
+PAINTED = dict(question='question', gold='gold', load='load-2', options='options-2', menu='menu')
 def put(k, im, q=88): im.save(f'{O}{k}.webp', quality=q, alpha_quality=88, method=4)
 for f in 'k3 f-fenn f-liss f-rurik ground sign-ew'.split(): shutil.copy(f'{A}i/{f}.webp', O)
 shutil.copy(A + 'mw.woff2', 'raw/page/')
