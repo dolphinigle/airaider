@@ -55,7 +55,9 @@ Tabs: a busy week (the Jobs mock's middle company), late in the game (133 people
 
 **The busy week's painting** (`raw/pics/page-1-busy.png`, Codex, 80 s; the page's last tab): waiting for the designer. Haiku against the plan: "Bathhouse" is spelt "Batlhouse", the side quest's scroll became a face, the cloak seems to have three stars for four; all else matches. To mend with a repaint.
 
+**The designer on the painting** (point 2888): "painted one is good." **Round 6:** three engravings of this screen's own (`prompts/eng-gate`, `eng-dog`, `eng-road`; Codex, about 75 s each) replace the newspaper's; shown, waiting for the designer. When the calm and late weeks are painted, the plan sent to the artist has empty frames, or these accepted engravings, and the prompt says which.
+
 ## Next
 
-1. The designer's word on round 5 and the painting; then the painting repaired, and the weeks with nothing wrong and late in the game painted (their engravings drawn afresh, not cut from the newspaper).
+1. The designer's word on the three engravings; then the painting's three faults mended, the calm week painted, both shown; then late in the game.
 2. Then, the designer: "once this done we gonna go back to end of week report (the one after the week) and fix the concept art, its too dirty with woodchip iirc": `screens/week-1-merc-company.jpg`, `week-2-thrall-company.jpg` (E-0669) without the faint woodcuts behind the facts, by the three kinds of woodcut (ui-language.md principle 12); content unchanged.
