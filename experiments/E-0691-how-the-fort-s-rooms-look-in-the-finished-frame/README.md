@@ -186,3 +186,14 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **`behind: far`**: the room runs on much further back; 38 rows above ground, 25 underground, their spaces rewritten to say so. In the picture fed its floor reaches up to 62% of the height (*Claude's*). `win` in `rows.py` marks rooms with windows, for the page only.
 - **Sketches and picture fed:** no side walls, no windows, no corridors. Open backs now run from edge to edge; the Gate keeps its own posts. The prompt says there are no walls at the left and right, and no longer mentions side walls.
 - **Drawn: the tier 3 Guild Hall** (`table.txt`, `raw/pics/solo-guild-hall-t3.png`), one drawing. Haiku: no side walls, no doors, people, ceiling or bust; the floor meets the back wall at about 60%; three tall windows placed by the artist; all six places on bare floor; magenta 4.5% of the picture, all in the windows, none left after the cut. Seen: the chair is about 45% wide where the row said a quarter; some squiggles on a parchment. On the page with its plan picture.
+
+### Round 14: ten rooms piloted (point 2953)
+
+**On the page, at the top, waiting for the designer:** Guild Hall 3 (deeper), Shrine 3 (terrace), Embassy 4 and Market 3 (halls behind), Dock 1 (sea), Guard Post 1 (open balcony), Prison 2 and War Room 4 (front piece), Kitchen 2 (a wall), Crystal Garden 4 (underground).
+
+- **`from_row.py "Shrine 3" "Garden 4 below"`**: prompt and picture fed for any of the 404 rows, no hand-written entry: the main thing's place and size and the sprites' real widths give the people's places; bars or a plain block are drawn over the people where the row has a front piece. `raw/pilot.txt` is the queue.
+- **A front piece is lifted** from the finished room (`prompts/solo-prison-t2-front.txt`, `...war-room-t4-front.txt`: keep it, all else magenta; queue line `<id>-front PIC:<id>`); `demo_row.py` lays it over the people with the room's own pixels. Both lifts lined up with no shift.
+- `demo_row.py` puts the land and the usual people in; `askrow.py` has Haiku check a drawing against its row.
+- **13 room drawings and 2 lifts for the ten:** the Guild Hall twice (the first had a chair as its landmark), the Market twice (a sky and a castle behind its arches), the Guard Post twice (a stool where a worker stands).
+- **Known:** the two usual workers stand clear in all ten; the third to fifth places, seldom used, touch a thing in the Shrine, the Kitchen, the Guard Post and the Crystal Garden. The Dock's sea has small green islands.
+- 15 other deeper rows got a landmark that catches the eye; not drawn.
