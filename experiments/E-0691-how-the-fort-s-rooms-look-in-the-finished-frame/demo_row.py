@@ -6,13 +6,14 @@ def magenta(im): a = np.asarray(im.convert('RGB')).astype(int); return (a[..., 0
 def front(s, room):   # the lifted picture (<s>-front, all but the front piece magenta) laid on the room: its shape found, moved to fit, the ROOM's own pixels taken
     f = Image.open(f'{O.H}/raw/pics/{s}-front.png').convert('RGB').resize(room.size, Image.LANCZOS); m = ~magenta(f); g = lambda i: np.asarray(i.convert('L').resize((887, 444))).astype(float); A, B, M = g(room), g(f), m[::2, ::2][:444, :887]; best = min((np.abs(np.roll(np.roll(B, dy, 0), dx, 1)-A)[np.roll(np.roll(M, dy, 0), dx, 1)].mean(), dx, dy) for dx in range(-6, 7) for dy in range(-6, 7)); print(s, 'front moved', best[1]*2, best[2]*2, 'difference', round(best[0], 1), 'covers', round(m.mean(), 3))
     m = np.roll(np.roll(m, best[2]*2, 0), best[1]*2, 1); a = Image.fromarray((m*255).astype('uint8')).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(.8)); o = room.convert('RGBA'); o.putalpha(a); return o
+def bust(): d = Image.open(O.H+'/raw/pics/deco.png').convert('RGBA').crop((768, 0, 1152, 512)); d = d.crop(d.getchannel('A').point(lambda v: 255 if v > 60 else 0).getbbox()); return d, d.height/190   # the decoration, as tall as a person of 190 cm
 def demo(name, out='raw/shots', n=2):
     b, t, u = re.match(r'(.+) (\d)( below)?$', name).groups(); r = F.row(b, int(t), bool(u)); s = F.slug(b, t, bool(u)); room = Image.open(f'{O.H}/raw/pics/solo-{s}.png').convert('RGB').resize((1774, 887), Image.LANCZOS); im = room.copy()
     if not r['below'] and magenta(room).mean() > .001:   # lilac crystal underground is no window
         D = pathlib.Path(O.H)/'raw/open'; (D/'pics/rooms').mkdir(parents=True, exist_ok=True); room.save(D/f'pics/rooms/{s}.png'); P.RAW = D; P.GLASSLESS = (s,); cut, a, l = P.cut(s); print(s, f'see-through {a:.1%}, magenta left {l:.2%}')
         L = Image.open(LAND).convert('RGB'); k = max(1774/L.width, 887/L.height); L = L.resize((round(L.width*k), round(L.height*k)), Image.LANCZOS); im = L.crop(((L.width-1774)//3, (L.height-887)//2, (L.width-1774)//3+1774, (L.height-887)//2+887)); im.paste(cut, (0, 0), cut); room = im.copy()
-    for (kk, ff), (x, hh, y, l) in sorted(list(zip(F.people(b), r['people']))[:4 if b == 'Prison' else n], key=lambda q: q[1][2]):
-        q, px = C.sprite(kk, ff); z = .9*hh*7.2/(185*px)*O.Z; q = q.resize((round(q.width*z), round(q.height*z)), Image.LANCZOS); q = q.transpose(Image.FLIP_LEFT_RIGHT) if l else q; im.paste(q, (round(O.RX+x*14.4*O.Z-q.width/2), round(O.RY+y*7.2*O.Z-q.height)), q)
+    for (kk, ff), (x, hh, y, l) in sorted(list(zip(F.own(b), r['people']))[:4 if b == 'Prison' else n]+[(('deco', ''), r['deco'])], key=lambda q: q[1][2]):
+        q, px = bust() if kk == 'deco' else C.sprite(kk, ff); z = .9*hh*7.2/(190*px)*O.Z; q = q.resize((round(q.width*z), round(q.height*z)), Image.LANCZOS); q = q.transpose(Image.FLIP_LEFT_RIGHT) if l else q; im.paste(q, (round(O.RX+x*14.4*O.Z-q.width/2), round(O.RY+y*7.2*O.Z-q.height)), q)
     if r['fk']: f = front('solo-'+s, room); im.paste(f, (0, 0), f)
     im.save(f'{out}/{s}-demo.webp', quality=92); return s
 if __name__ == '__main__': demo(sys.argv[1], *(sys.argv[2:3] or ['raw/shots']), n=int((sys.argv+['2', '2'])[3]) if len(sys.argv) > 3 else 2)

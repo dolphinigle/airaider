@@ -3,12 +3,14 @@
 import sys, re, rows as W, one_room as O, cast as C; from PIL import ImageDraw, Image
 WIDE = {'s': 26, 'm': 34, 'h': 48, 'w': 66, '': 34}; O.SIZE['back'] = (78, 86)
 def slug(b, t, below=False): return f"{re.sub('[^a-z]+', '-', b.lower())}-t{t}{'-below' if below else ''}"
-def people(b): return C.five(b, C.cast())
+def people(b): return [C.unit(u) for u in O.PLAIN][:C.HOUSED.get(b, 5)]   # the baseline five of the picture fed; the places are dealt for them
+def own(b): return C.five(b, C.cast())   # the room's own workers, for the demo
+BUST = 20   # the decoration's width, % of the room: as tall as a person (pt 2968)
 def width(u, h): q, px = C.sprite(*u); return q.width*.9*h*7.2/(185*px)/14.4   # % of the room
 def places(b, p, z, front, men, far=False, mid=False):   # [(x %, depth, facing)] for the five, and the decoration's x; greedy: each new one as far as it can from those already standing
     U = people(b)
-    if front.startswith('bars'): return [(28, 'back', 'r'), (72, 'back', 'l'), (43, 'back', 'r'), (57, 'back', 'l')][:len(U)], 6, (0, 0)
-    if front: return [(x, 'back', 'r' if x < 50 else 'l') for x in ([int(m.strip('b'))/2 for m in men]+[50, 17, 83])], 5, (0, 0)
+    if front.startswith('bars'): return [(28, 'back', 'r'), (72, 'back', 'l'), (43, 'back', 'r'), (57, 'back', 'l')][:len(U)], 11, (0, 0)
+    if front: return [(x, 'back', 'r' if x < 50 else 'l') for x in ([int(m.strip('b'))/2 for m in men]+[50, 17, 83])], 11, (0, 0)
     if far and p[0] == 'B': p, z = ('M', 's') if mid else ('A', z)   # the far wall is no hindrance; what stands in the middle is
     side = z == 'w' and p in ('L', 'BL', 'R', 'BR')   # a side thing that fills nearly the whole room: the usual two stand at the free side, the others in front of it
     w = WIDE[z]; c = (0, 0) if side else {'M': (50-w/2, 50+w/2), 'B': (50-w/2, 50+w/2), 'L': (0, w), 'BL': (0, w), 'R': (100-w, 100), 'BR': (100-w, 100)}.get(p, (0, 0)); free = [(1, 50) if p[-1] == 'R' else (50, 99)] if side else [(18, 82)] if p == 'S' else [(1, 99)] if p == 'A' else [q for q in ((1, c[0]), (c[1], 99)) if q[1]-q[0] > 8]
@@ -21,11 +23,11 @@ def places(b, p, z, front, men, far=False, mid=False):   # [(x %, depth, facing)
         else: x = max(G, key=lambda x: min(1.05, min(abs(x-y)/((v+vv)/2) for y, vv in P))*100-abs(x-(100-P[0][0] if len(P) == 1 else 50))*.02)
         P.append((x, v))
     face = lambda x: 'l' if p in ('L', 'BL') else 'r' if p in ('R', 'BR') else 'r' if x < 50 else 'l'
-    G = [x for a, e in free for x in range(int(a+4), int(e-3))] or [4]; d = max(G, key=lambda x: min(abs(x-y)/((v+8)/2) for y, v in P))
+    gap = lambda x, Q: min(1, min(abs(x-y)/((v+BUST)/2) for y, v in Q)); over = lambda x: max(0, min(x+BUST/2, c[1])-max(x-BUST/2, c[0]))/BUST; d = max([x for x in range(10, 91) if over(x) <= .6 or not (p == 'M' or w <= 34)], key=lambda x: 3*gap(x, P[:2])+gap(x, P)-over(x))   # clear of the usual two first, then of the rest and of the big thing
     return [(round(x), D[i], face(x)) for i, (x, v) in enumerate(P)], d, (round(c[0]), round(c[1]))
 def row(b, t, below=False):
     r = W.rows(below)[b, t]; (big, p), z = r['big'][0], r['size']; L, d, c = places(b, p, z, r['fk'], r['men'], r['open'] == 'far', any(q == 'M' for _, q in r['big'][1:])); far = r['open'] == 'far'
-    r.update(space=r['space'], big=' ; '.join(x for x, _ in r['big']), say='. '.join(x for x, _ in r['big'])+'.', n=len(r['big']), things=', '.join(r['things']) or 'none', clear=f'{c[0]}-{c[1]}', people=[[x, *O.SIZE[q], int(f == 'l')] for x, q, f in L], deco=[d, 42, 96, 0], pos=p, z=z, where=[q for _, q in r['big']])
+    r.update(space=r['space'], big=' ; '.join(x for x, _ in r['big']), say='. '.join(x for x, _ in r['big'])+'.', n=len(r['big']), things=', '.join(r['things']) or 'none', clear=f'{c[0]}-{c[1]}', people=[[x, *O.SIZE[q], int(f == 'l')] for x, q, f in L], deco=[d, 78, 96 if r['fk'] else 90, 0], pos=p, z=z, where=[q for _, q in r['big']])
     r['wide'] = z == 'w' and p in ('L', 'BL', 'R', 'BR'); r['oval'] = (66, 72) if r['wide'] and p[-1] == 'R' else (34, 72) if r['wide'] else None; r['oval'] or r.pop('oval')
     r['mark'] = 'none' if far or p in 'AS' or r['open'] == 'sea' or r['fk'] else ''; r['round'] = 'back' if p[0] == 'B' else ''; return r
 def far_mid(r): return r['open'] == 'far' and r['pos'][0] == 'B' and 'M' in r['where']

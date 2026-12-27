@@ -217,3 +217,10 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **One scale for everybody** (`SIZE`: 78 near, middle, far and behind a front piece; only the feet differ, 95 / 92 / 89 / 86): 185 cm is 70% of the room's height, 174 cm 66%, 234 cm (the tallest here, a wolfkin) 89%.
 - `from_row.py`: with bigger people the seldom third to fifth stand in front of a thing at the back wall, and at the edges of one in the middle; in a deeper room only what stands in the middle keeps them away.
 - `plansheet.py` puts the ten pictures fed on the page and writes the heights on the Market's. **Waiting for the designer;** the ten rooms are not drawn again yet.
+
+### Round 18: 190 cm the baseline, the decoration as tall, three rooms (point 2968)
+
+- **Scale:** the divisor is 190 instead of 185 in `one_room.py`, `from_row.py`, `demo_row.py`, `plansheet.py`: 190 cm = 70%, 234 cm = 86%. The picture fed has `PLAIN`, five standing people of 190 to 192 cm; `own()` gives the room's workers for the demo.
+- **Decoration:** 70% tall, so 20% of the width. It stands a little behind the people, clear of the usual two first, and at most 60% before a big thing in the middle. The demo shows it now.
+- **Prompt:** "about two thirds as tall as the picture, and so is the decoration" (70% of the room is 66% of the picture; it said three quarters).
+- **Drawn:** Kitchen 2 (back), Guard Post 1 (side, open air), Crystal Garden 4 below (middle), one drawing each; the old ones in `raw/pics/old16/`. Haiku: furniture fits, nobody stands on a thing, the big things are clear. The Guard Post's stool, crate and barrel stand on the front floor at the right, 57% of the width is bare. **Waiting for the designer.**

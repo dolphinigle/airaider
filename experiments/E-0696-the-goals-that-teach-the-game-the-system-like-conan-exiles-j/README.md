@@ -30,6 +30,10 @@ Round 1, waiting for the designer. **What Conan teaches:** its theme cards teach
 
 **Round 3 (point 2964):** the flat twelve are out: families, each a tree of small paths; a finished path pays points and opens more. Families proposed in the chat first. The page still shows round 2; when it is redone, mend two small faults: the Prestige ring ends too early at the right, the used buttons under the fort are too pale.
 
+**Round 4 (point 2967):** the whole game read by two agents: `features/features-code.md` (165 features in v5's code, what opens what) and `features/features-design.md` (239 in v6's design, names, changes, contradictions). From them `data.py`: eight families (Quests, Prestige, Needs, People, Goods, Gold and trade, Captives, Factions), 60 paths, one point each (40 to 100), and the place of every feature. `python3 build.py` checks that none of the 239 is missing or named twice and writes the page from `page.html`; `node look.mjs` plays all 60 through. The rounds before are in git.
+
+**Found on the way, for other pages:** the first Prestige building must stand before anything else can be built; tier I names differ from v5's (Map Room, Hostel, Relic Room, Supply Room, Envoy's Office); older pages still say the Library comes first, that a fourth injury kills, that thralls cannot go on quests (the list with the later rulings is at the end of `features-design.md`).
+
 ## Next
 
-The designer's word on the name, the gift and the twelve; then the other nine paths' goals; then the concept art (top right, the page, a finished path).
+The designer's word on the families, the trees and the name; then each path's goals and each family's text; then the concept art.
