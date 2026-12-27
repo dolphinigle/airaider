@@ -2,7 +2,7 @@
 id: E-0691
 title: How the fort's rooms look in the finished frame
 date: 2026-12-27
-status: planned           # planned | running | done | abandoned
+status: running           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: How should every room of the fort be drawn, so that it looks right inside the finished frame, zoomed out and zoomed in?
 verdict:                  # one line, filled in when done: the answer
@@ -50,4 +50,18 @@ Look at the concept pictures and at the trials in the frame; answer the six poin
 
 ## Result
 
-Not started.
+### Round 1: eight art styles inside the blank frame, tiers 1 and 4 (D-1103 point 2884; 2026-12-27)
+
+**Page: https://claude.ai/artifact/X327uzXcrbxPqZs4SZVTsv** (waiting for the designer's pick). The real frame, twelve rooms painted behind it, style, tier and one worker switched on it, zoom from far out to one room; under it the artist's own paintings.
+
+**How it was made**
+- The artist gets the finished frame with flat grey rooms, half a fort at a time, six rooms (`scaf.mjs`, 1536 x 1028: a room is 595 x 297). Stairs, rails and lanterns are left out and laid back by the page. 32 pictures kept, Codex, about 90 s each, six at once.
+- The frame stayed in place to within 2 px in all 32 (`check.py`), so the page cuts the rooms out of the painting and puts them behind the real frame (`room6.py`, `page.html`, `page.js`; live copy built from the frame's own page). The worker is the game's own sprite, placed by Haiku over a ruler (`stand.py`).
+- Words: `words.py`. The rooms' concepts are E-0648's own.
+
+**Learned**
+- With no word on colour the tier 1 rooms came out brown again. "The back wall of each room is painted, stained or lit in a strong colour of its own ... no two alike" fixed it, without giving any room a colour (open point 1; *Claude's* answer, to be confirmed).
+- The finished frame pulls every room into its own look: asked for the style only at the end, sprite, ink and paper came out 4 of 10 apart (Haiku). Naming the medium in the painting instruction itself ("Paint each room's inside as a gouache picture book"), then its marks, and saying that fort and rooms differ on purpose, made it 9 of 10.
+- **From far away** (112 px a room, workers in; Haiku matches 12 names to 12 rooms, two runs a tier, `far.py`; a rough test, mistakes are often two rooms swapped), right of 48: paper theatre 33, picture book 32, hand-painted 29, anime backdrop 27, woodcut 27, big and bold 26, comic ink 22, like the roofs 17. Not measured: how good each looks close up; that is the designer's eye.
+
+**Tools:** `node scaf.mjs <frame page>`, `python3 words.py`, `./queue.sh raw/all.txt`, `python3 stand.py <pictures>`, `python3 room6.py <frame page folder> <out>`, `node shot.mjs`, `python3 far.py`. The frame page folder is the live files of the "Fort built from pieces" artifact (or E-0674 `pack4.py <out>`).
