@@ -15,7 +15,8 @@
   "splash": [
    "He sits in the snow of the winter arena and shares his fish with a guard.",
    "Behind him a real, huge polar bear in the same iron collar waits politely for its share."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "northerner-man-2",
@@ -31,9 +32,10 @@
   "clothes": "Worn-out: a brown monk's robe, torn open to the waist",
   "restraint": "A rough iron cuff on each wrist, the chain between them snapped",
   "splash": [
-   "He kneels with his hands folded and asks not to be made to do this.",
-   "His shoulders are already a bison's, thick with dark wool, and the chain between his wrists has snapped."
-  ]
+   "He is in the middle of turning into a great, dreadful bison.",
+   "On one knee, bellowing at the viewer, arms wrenched apart, the chain between his cuffs snapping and links flying, his robe bursting off a huge hump of dark wool, black horns pushing out of his brow, his face stretching into a bison's, one hand hardening into a hoof, his eyes glowing."
+  ],
+  "breaksChains": true
  },
  {
   "id": "westerner-man-1",
@@ -49,9 +51,10 @@
   "clothes": "Worn-out: a patched green hunting vest, open, and hide trousers",
   "restraint": "An iron collar with a long chain to a wall ring",
   "splash": [
-   "He picks the lock of his own collar and grins when you catch him.",
-   "Grey fur runs up his arms, his ears are a wolf's and the lockpick is now a claw."
-  ]
+   "He has fully become a feral grey wolf-beast.",
+   "Huge, hunched and terrifying, a real wolf's head with bared fangs, shaggy grey fur all over, tearing his chain out of the wall in a burst of stones, the rags of his green vest and trousers on him, his snapped collar flying off, snarling at the viewer, his eyes burning."
+  ],
+  "breaksChains": false
  },
  {
   "id": "westerner-man-2",
@@ -69,7 +72,8 @@
   "splash": [
    "He stands straight in his chains as if the arena were his parade ground.",
    "Great brown eagle's wings are spread behind him, and he looks at you as if you're late."
-  ]
+  ],
+  "breaksChains": true
  },
  {
   "id": "easterner-man-1",
@@ -87,7 +91,8 @@
   "splash": [
    "He bows to the crowd with his arms wide, sure that they came for him.",
    "A huge peacock's tail fans open behind him, and blue and green feathers run down his arms."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "easterner-man-2",
@@ -105,7 +110,8 @@
   "splash": [
    "He warms his hands round a sake cup and laughs at his own joke.",
    "Behind him sits a real black bear with a white moon on its chest and his straw-rope collar round its neck, eyeing the cup."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "southerner-man-1",
@@ -119,11 +125,12 @@
   "twist": "A silent Tribal hunter who becomes a leopard and never wastes a step.",
   "before": "A night hunter who guarded his village's goats",
   "clothes": "Rags: a dark red hip cloth and a bead neck cord",
-  "restraint": "One iron cuff on his left ankle with a chain hanging down",
+  "restraint": "One iron cuff on his left ankle",
   "splash": [
    "He squats on the high arena wall and watches you without a word.",
    "Behind him stands a lean, handsome, muscular leopard-man in the same red hip cloth, watching you just the same."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "southerner-man-2",
@@ -141,7 +148,8 @@
   "splash": [
    "He guards a door with his arms crossed, and nobody has told him that he may move.",
    "Behind him a huge, muscular rhinoceros-man with a great horn, in the same green sash, crosses his arms too."
-  ]
+  ],
+  "breaksChains": true
  },
  {
   "id": "elf-man-1",
@@ -155,11 +163,12 @@
   "twist": "A kind elf healer who becomes a white unicorn and is sorry for everybody he beats.",
   "before": "A healer who cured villagers and their horses",
   "clothes": "Rags: a sleeveless linen tunic, open at the sides, and a green scarf",
-  "restraint": "A thin iron cuff on each wrist, a light chain between them",
+  "restraint": "A thin rough-hide collar",
   "splash": [
    "He kneels to bandage the man he has just beaten and looks up at you sadly.",
    "Behind him a real white unicorn with his green scarf round its neck lowers its head the same way."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "elf-man-2",
@@ -173,11 +182,12 @@
   "twist": "A sleepy elf cave guide who becomes a great lynx and only wakes up after dark.",
   "before": "A guide who led travellers through the caves",
   "clothes": "Worn-out: a long dusty black coat, open over a bare chest",
-  "restraint": "An iron collar with a chain hanging from it",
+  "restraint": "A plain iron collar",
   "splash": [
-   "He naps on top of the arena gate and opens one eye: is it evening yet?",
-   "He has a lynx's tufted ears, silver spotted fur runs up his arms and the yawn is full of fangs."
-  ]
+   "He has fully become a feral lynx-beast.",
+   "Huge, hunched and terrifying, a real lynx's head with long tufted ears and bared fangs, silver spotted fur all over, crouched on all fours on a thick beam with his claws dug in, the shreds of his black coat hanging from his shoulders, his iron collar burst open, his yellow eyes glowing at the viewer."
+  ],
+  "breaksChains": false
  },
  {
   "id": "orc-man-1",
@@ -195,7 +205,8 @@
   "splash": [
    "He walks into the snowstorm with a rope over his shoulder and tells the others to stay behind him.",
    "At his back walks a real, huge woolly mammoth with the same rope round its neck, leaning into the wind too."
-  ]
+  ],
+  "breaksChains": true
  },
  {
   "id": "orc-man-2",
@@ -211,9 +222,10 @@
   "clothes": "Rags: a torn black loincloth and a crooked belt",
   "restraint": "An iron collar, a chain harness round both his shoulders and across his chest",
   "splash": [
-   "He crouches in the reeds and enjoys the look on your face.",
-   "Green-black scales cover his arms and back, a long tail curls behind him and his smile has grown far too wide."
-  ]
+   "He is caught in the middle of his change, rearing up and roaring with cruel joy at the viewer, arms wrenched apart, every muscle swelling, his chains snapping and links flying.",
+   "His face is stretching into a giant monitor lizard's jaws full of teeth, green-black scales burst out over his shoulders, arms and chest, long hooked claws, a thick long tail."
+  ],
+  "breaksChains": true
  },
  {
   "id": "northerner-woman-1",
@@ -227,11 +239,12 @@
   "twist": "A steady Nordic captain who becomes a white wolf and counts her people every night.",
   "before": "A longship captain who sailed the winter routes",
   "clothes": "Worn-out: a blue wool tunic, a wide belt and a blue scarf",
-  "restraint": "An iron cuff on each wrist, a chain between them",
+  "restraint": "An iron cuff on each wrist, no chain",
   "splash": [
    "She stands at the arena gate and counts who came back.",
    "Behind her a real white wolf with her blue scarf round its neck counts them too."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "northerner-woman-2",
@@ -245,11 +258,12 @@
   "twist": "A dazzling Slavic singer who spreads a firebird's wings and never performs without applause.",
   "before": "A singer at the winter court",
   "clothes": "Worn-out: a faded crimson court gown, bare at the shoulders",
-  "restraint": "A thin gilded iron collar, a thin chain hanging from it to one wrist",
+  "restraint": "A thin gilded iron collar",
   "splash": [
    "She throws her arms wide for the last note and waits for the applause.",
    "Her arms are wings of red and gold feathers, burning at the tips."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "westerner-woman-1",
@@ -263,11 +277,12 @@
   "twist": "A strict European dancing mistress who spreads a black swan's wings and corrects everybody's steps.",
   "before": "A dancing mistress at a royal theatre",
   "clothes": "Worn-out: a black practice dress with a frayed skirt and grey stockings",
-  "restraint": "An iron cuff on each ankle, a light chain between them",
+  "restraint": "A plain black ribbon collar",
   "splash": [
    "She raises one finger: your feet are wrong again.",
    "Great black swan's wings are folded at her back, and small black feathers grow in her hair."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "westerner-woman-2",
@@ -285,7 +300,8 @@
   "splash": [
    "She kneels among flowers that the crowd has thrown and smiles at you kindly.",
    "Behind her a real griffin with her white veil round its neck lays its head beside her."
-  ]
+  ],
+  "breaksChains": true
  },
  {
   "id": "easterner-woman-1",
@@ -299,11 +315,12 @@
   "twist": "A grumpy Chinese gatekeeper who becomes a guardian lion and expects better manners.",
   "before": "A gatekeeper at a mountain temple",
   "clothes": "Worn-out: a short grey padded jacket, a red cord belt and wide trousers",
-  "restraint": "An iron collar with a short chain hanging from it",
+  "restraint": "A plain iron collar",
   "splash": [
    "She leans in a temple gate with her arms crossed and finds you badly dressed.",
    "Behind her a real guardian lion with a curled golden mane and her red cord round its neck agrees."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "easterner-woman-2",
@@ -317,11 +334,12 @@
   "twist": "A sweet-voiced Japanese weaver with a spider's legs who never lets go of what she loves.",
   "before": "A silk weaver with a loom of her own",
   "clothes": "Worn-out: a faded violet kimono, off one shoulder",
-  "restraint": "An iron cuff on each wrist wound with silk thread, a light chain between them",
+  "restraint": "A silk cord tied round each wrist",
   "splash": [
    "She hums at her loom and is making something just for you.",
    "Four long, black spider's legs rise from her back and pull the threads."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "southerner-woman-1",
@@ -335,11 +353,12 @@
   "twist": "A bright Tribal messenger who becomes a cheetah and races anybody who asks.",
   "before": "A messenger who ran between far villages",
   "clothes": "Rags: a short yellow wrap top and skirt, a yellow headband",
-  "restraint": "An iron cuff on her right ankle trailing a chain",
+  "restraint": "An iron cuff on her right ankle with one broken link",
   "splash": [
    "She leans forward on the starting line and grins at you: ready?",
    "Behind her a real cheetah with her yellow headband round its neck crouches for the same start."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "southerner-woman-2",
@@ -355,9 +374,10 @@
   "clothes": "Worn-out: a dark sand-coloured robe, slit at the side, and a black shawl",
   "restraint": "An iron collar, a chain from it to an iron cuff on her left wrist",
   "splash": [
-   "She holds up a drop of poison and looks at you to see whether you can pay.",
-   "A scorpion's tail arches over her shoulder, shining black plates cover her arms and one hand is a pincer."
-  ]
+   "She is in the middle of turning into a black scorpion.",
+   "Arms wrenched apart, the chain from collar to cuff snapping and links flying, glossy black armour plates breaking out over her arms and shoulders through her ripping robe, one hand a giant pincer, a huge scorpion's tail rearing over her head, baring fangs coldly at the viewer, her eyes glowing green."
+  ],
+  "breaksChains": true
  },
  {
   "id": "elf-woman-1",
@@ -371,11 +391,12 @@
   "twist": "A mouthy elf street thief who becomes a puma and has never come when she was called.",
   "before": "A thief who worked the harbour market",
   "clothes": "Rags: a cropped grey shirt and torn brown shorts",
-  "restraint": "An iron collar, a chain hanging from it",
+  "restraint": "An iron collar with a short broken chain",
   "splash": [
    "She sits on top of the arena wall with a stolen apple and dares you to come up.",
    "Behind her a real puma in the same broken collar lies along the wall and dares you too."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "elf-woman-2",
@@ -389,11 +410,12 @@
   "twist": "A dreamy elf stargazer with pale moth wings who always drifts towards the light.",
   "before": "A stargazer who lived alone on a hilltop",
   "clothes": "Rags: a long, thin, cream-coloured dress with a torn hem",
-  "restraint": "A thin iron cuff on each wrist, a light chain between them",
+  "restraint": "A soft grey cloth collar",
   "splash": [
    "She reaches for the full moon and has forgotten that you're there.",
    "Great pale moth wings glow behind her, and two feathery antennae bend towards the light."
-  ]
+  ],
+  "breaksChains": false
  },
  {
   "id": "orc-woman-1",
@@ -407,11 +429,12 @@
   "twist": "A soft-hearted orc farmhand who becomes a huge warthog and is always sorry about the fence.",
   "before": "A farmhand who pulled the carts herself",
   "clothes": "Worn-out: a patched blue work dress with the sleeves torn off",
-  "restraint": "A wide iron cuff on each wrist, a heavy chain between them",
+  "restraint": "A wide iron cuff on each wrist, no chain",
   "splash": [
-   "She holds up the arena gate that she has just broken, blushes and says sorry.",
-   "Her tusks have grown long and curved, a stiff red mane stands along her back and her feet are hooves."
-  ]
+   "She is in the middle of turning into a huge, savage warthog.",
+   "Doubled forward, bellowing at the viewer, her iron cuffs bursting off her swelling arms, her dress ripping at the shoulders and hem, long curved tusks growing, a stiff red mane tearing out down her neck and back, a warthog's ears, her feet hooves, the gate smashed to splinters behind her."
+  ],
+  "breaksChains": false
  },
  {
   "id": "orc-woman-2",
@@ -427,8 +450,9 @@
   "clothes": "Rags: a white fur wrap, fur boots and a paper-gold crown",
   "restraint": "A chain harness over her shoulders and round her waist, an iron collar",
   "splash": [
-   "She sits on a snowdrift as if it were a throne and points at you: kneel.",
-   "Long sabre fangs reach past her chin, striped white fur covers her arms and her claws dig into the ice."
-  ]
+   "She is in the middle of turning into a sabre-tooth cat.",
+   "Arms flung wide on top of a snowdrift, roaring at the viewer like a queen, her chain harness snapping and links flying, striped white fur racing over her swelling arms and shoulders, her fur wrap tearing, two giant fangs growing past her chin, great claws, a striped tail lashing, her eyes blazing."
+  ],
+  "breaksChains": true
  }
 ]

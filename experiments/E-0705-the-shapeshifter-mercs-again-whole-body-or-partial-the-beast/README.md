@@ -35,7 +35,7 @@ The designer, on the page of all 48: "sprites are almost all wrong", "most of th
 - **The table of all 48** (the designer: "start with a table denoting how many are full body change, how many partial, how many becomes anthro, and put in a table with their animals and their current splahses"): `groups.py` (animals, what changes) and `concept.json` (groups): men 7 real animals, 7 feral anthros, 7 anthros, 3 partial (the designer's numbers); women 14, 5, 0, 5 (point 3145); two rows become dragons (`rows changed` in concept.json; E-0564 is not changed yet). Claude's proposal, waiting for the designer. No splash is drawn before that ("dont start those splashes").
 
 - **The 29 splashes** (point 3145): `splashes.py` holds the art concepts and joins them with the old prompts (`art-concepts.json`, `prompts/`), without the old genital wording for the men's bulge; `lookat.py ID..` is Haiku's look (`raw/look/`).
-- **The 24 shapeshifter thralls:** concepts in `thralls.py` -> `thralls.json` (people, body, character, animal, type, clothes, restraint, splash). Approved and being drawn: art concepts and prompts in `thrall_splashes.py`. **Every thrall's wind-up on the sprite sheet: mid-transformation, breaking the chains** (point 3145: "basically like Abomination from darkest dungeon"); the attack is the finished beast.
+- **The 24 shapeshifter thralls:** concepts in `thralls.py` -> `thralls.json` (people, body, character, animal, type, clothes, restraint, splash). Approved and being drawn: art concepts and prompts in `thrall_splashes.py`. **The wind-up of 8 of the 24 (`breaksChains`): mid-transformation, breaking the chains; the others only change** (point 3145: "basically like Abomination from darkest dungeon"); the attack is the finished beast.
 
 ## Next
 
