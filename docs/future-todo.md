@@ -1312,5 +1312,5 @@ The designer, verbatim: "add a todo: concept art for bestiary and inventory"
 The designer, verbatim: "the gold levels dont cost prestige? it should right like small amt of prestige, theyre late game prestige sinks?"
 
 - Today none does: D-1018 made production's gold levels gold only and the others' also hold Prestige; point 1635 ("only production should cost prestige") then freed the others.
-- *Claude's reading, to confirm:* production buildings only, so point 1635 holds. A Prestige building that costs Prestige could lock a company in a "death spiral" (point 1289).
+- **Production only, confirmed by the designer:** "just rmb that only production upgrades cost prestige including gold levels." So point 1635 holds. Another session does this work. A Prestige building that costs Prestige could lock a company in a "death spiral" (point 1289).
 - The amount and its growth are the balancer's, small and growing slowly (D-1018, the designer: "the gold cost, prestige cost increase should be flatter/linear ish").
