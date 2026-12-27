@@ -4,17 +4,17 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 53 | 16 | 75 | 8 | 10 | 14 | 176 |
+| 46 | 16 | 85 | 8 | 8 | 13 | 176 |
 
 ## Starting the game
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options |  | v5 has no art here, only words. Being drawn, E-0694 (point 2943) | shell.tsx:551 |
-| **To do** | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin |  | TODO, KEY (pt 2879), NEXT: the system is accepted (pt 2925), docs/design/new-company.md "For the concept art". v5 has only name and difficulty | shell.tsx:579 |
+| Done | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options | `screens/title.jpg` | Accepted (pt 2954, E-0694) | shell.tsx:551 |
+| Done | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin | `screens/start-1-story.jpg` and 7 more | Accepted (pt 2954, E-0694); from scratch: the clickable mock decides | shell.tsx:579 |
 | **To do** | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers |  | Serves save, load, settings and all small questions (pt 2567) | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
 | Needs none | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty |  | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
-| **To do** | Goals at the top right | The goal now, what it asks, ticked when done; the next one |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip. KEY (pt 2879) | common.tsx:70 |
+| **To do** | Goals at the top right | Up to five active goals with their steps, ticked when done; a card the game brings up when it is needed (pt 3014) |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip. KEY (pt 2879) | common.tsx:70 |
 | **To do** | The goals' page | Every path, how far each is, the points it gives for character creation |  | pt 2566; the name is open. KEY (pt 2879) |  |
 
 ## The frame round every screen
@@ -89,8 +89,8 @@
 | Done | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | `screens/building-13-embassy.jpg`, `screens/building-13-embassy-faction.jpg`, `screens/building-13-embassy-upgrades.jpg` | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123 |
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
 | **To do** | Woodcuts behind the buildings' sheets | Each building's own engraved drawing; three of 53 drawn |  | FT-141 |  |
-| Done | Warehouse: lootboxes | The boxes waiting | `screens/building-5-warehouse-lootboxes.jpg`, `lootbox/warehouse-list.jpg` |  |  |
-| **To do** | Arsenal | The battle items unlocked, who can carry each, what it takes and does |  | KEY, with the battle item for a merc (pt 2879) | Building.tsx:450 |
+| Done | Warehouse: lootboxes | The boxes waiting | `screens/building-5-warehouse-lootboxes.jpg`, `lootbox/warehouse-list.jpg` | Replaced by Fortune (point 2956) |  |
+| Done | Arsenal | The 22 battle items, unlocked or locked, who can carry each, what it takes and does | `screens/building-19-arsenal.jpg` | Read only; unlocking is on the Upgrades tab. Accepted (pt 2993, E-0697) | Building.tsx:450 |
 | **To do** | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567) | Building.tsx:240, 266 |
 | **Part done** | Contracts Office | Its notices and their state | `screens/quest-1-selection.jpg` | The notes stand on the quest board; the office's own room is not drawn | Contracts.tsx:169 |
 | **Part done** | Reliquary | The relics | `relics/relic-page-1-relic-picked.jpg` | The relic page is done; the building's own room and upgrades are not | Building.tsx:301 |
@@ -105,9 +105,9 @@
 | Done | Early board | Three quests | `screens/quest-3-early-board.jpg` |  |  |
 | Done | A week of complications | Conditions, a faction's wish, conflicts, threats | `screens/quest-4-complications.jpg` |  | Board.tsx:140 |
 | **To do** | A week with no quest | The empty board |  |  | Map.tsx:154 |
-| Done | Who to send | The squad, the odds, the summary, the unit list on paper | `screens/quest-2-assignment.jpg` |  | Board.tsx:489 |
-| **To do** | Battle item for a merc | The items with count, price, what they counter, the new odds |  | 22 items. KEY, with the Arsenal (pt 2879) | Board.tsx:362 |
-| **To do** | Filling a side quest | The window over the board: who or what fits, Send, Sell, Deliver |  | A working mock exists (E-0641). KEY (pt 2879); from the mock | Fetch.tsx:63, 224 |
+| Done | Who to send | The squad, the win and injury chance, the unit list on paper | `screens/quest-2-assignment.jpg` | Redone with less on it (pt 2993, E-0697) | Board.tsx:489 |
+| Done | Battle items for the squad | A panel over the unit list: the three mercs and their items, to try and swap; what only they can carry, what anyone can | `screens/quest-5-battle-items.jpg` | Accepted (pt 2993, E-0697) | Board.tsx:362 |
+| Done | Filling a side quest | The unit selector slides in over the board: who can go and what each earns | `screens/quest-6-side-quest.jpg` | Accepted (pt 3024, E-0698); captives and goods in its working mock | Fetch.tsx:63, 224 |
 | **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
 | **To do** | World map, whole screen | The painted land with nine factions' countries, the fort, the quests; a colour woodcut (point 2941) |  |  | Map.tsx:154 |
 | **To do** | The squad on the map | Small figures walking out and home again |  |  | Map.tsx:208 |
@@ -124,9 +124,9 @@
 | Done | A merc speaks | Bubble over the head | `screens/midquest-7-merc-speaks.jpg` |  |  |
 | Done | A find | The prize rises and flies to the strip | `loot/found-on-a-quest.jpg` |  | stage/beats.ts:50 |
 | **To do** | An enemy's card | Press an enemy: level, HP, attack, weaknesses, mods |  |  | RunFoe.tsx:62 |
-| **To do** | A merc goes down | The fall, the card in the strip, the injury |  | KEY: one storyboard for the quest moments (pt 2879) | Run.tsx:504 |
-| **To do** | A check fails | A trap goes off, a prize is lost, somebody is hurt |  | KEY: one storyboard for the quest moments (pt 2879) | Run.tsx:113, 520 |
-| **To do** | How it ends | "Quest complete" over the last scene |  | A lost quest's end needs no picture (pt 2389). KEY: one storyboard for the quest moments (pt 2879) | Run.tsx:366 |
+| Done | A merc goes down | The fall, the card in the strip, the injury | `screens/midquest-8-merc-goes-down.jpg` | Accepted (pt 3045, E-0699) | Run.tsx:504 |
+| Done | A check fails | The prize is lost; somebody is hurt | `screens/midquest-9-check-fails-prize-lost.jpg`, `screens/midquest-10-check-fails-injury.jpg` | Accepted (pt 3045, E-0699) | Run.tsx:113, 520 |
+| Done | How it ends | "Quest Complete" over the last scene | `screens/midquest-11-quest-complete.jpg` | Accepted (pt 3045, E-0699). A lost quest's end needs no picture (pt 2389) | Run.tsx:366 |
 | **To do** | Quest log | Everything that happened, line by line |  |  | Run.tsx:540 |
 | **Part done** | Walking between places | The squad on the way, talking | `quest/robbers-woods/robbers-woods-8-after-the-fight.jpg` | Drawn standing, not walking with the interface | stage.ts:263 |
 | Done | A raid on the fort | The fight in one of its rooms | `quest/fort/fort-raid-smithy.jpg` |  | hold/art.ts:38 |
@@ -200,8 +200,8 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Tickets waiting | The unopened recruits, captives and relics, Open, Open all |  | Each says where it comes from: which quest, a lootbox, a Prestige step (point 2685). Where it opens from is still open. KEY (pt 2879) | Unknowns.tsx:26 |
-| Done | The reveal | Up to five together, the big card for 4 and 5 stars | `opening/reveal-1-before.jpg` and 5 more | To add: where each comes from (point 2685) | pull.tsx:155, 276 |
+| Done | Fortune (tickets waiting) | The unopened recruits, captives, relics and treasure chests; Open 5 | `opening/fortune.jpg` | Says where each comes from, no level (points 2955 to 2957). Where on the fort it opens from is still open | Unknowns.tsx:26 |
+| Done | The reveal | Up to five together, treasure chests too; the big card for 4 and 5 stars | `opening/reveal-1-before.jpg` and 8 more | To add: where each comes from (point 2685) | pull.tsx:155, 276 |
 | Done | Who stays | Hire, dismiss, capture, let go, on paper | `opening/stays-1-recruit.jpg`, `opening/stays-2-captive.jpg`, `opening/stays-3-marked.jpg`, `opening/stays-4-no-bed-free.jpg` | To add: where each comes from (point 2685) | Unknowns.tsx:71 |
 | Done | The covers and the foyer | Cloaks, cages, wrapped relics; six foyers | `opening/covers-1.jpg` and 14 more |  |  |
 | Done | Lootbox | From landing to the best find | `lootbox/open-1-lands.jpg` and 8 more |  | BoxReveal.tsx:80 |
@@ -210,7 +210,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Needs none | Items | The potions, books and orbs in stock; who or what each can be used on; Sell |  | The Warehouse's Items tab: obvious from the rest (pt 2389) | Inventory.tsx:44 |
+| **To do** | Inventory | The potions, books and orbs in stock; who or what each can be used on; Sell |  | Was "needs none" (pt 2389); asked for in pt 2996 (FT-152) | Inventory.tsx:44 |
 | **To do** | Using an item | The moment it works, and what changed |  |  | Inventory.tsx:105 |
 | Done | Relic page | A relic picked, a person picked, on paper | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` |  | Relics.tsx:292 |
 | **To do** | An orb on a relic | The slots spin, a bonus changes |  |  | Relics.tsx:65, 487 |
@@ -253,11 +253,11 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Opening story | Why the company wants a name |  | A popup with a picture and a few lines (point 2946); being drawn, E-0694 |  |
+| **To do** | Bestiary | One menu with an option a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown |  | Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996, FT-152) |  |
+| Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
 | **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
 | **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |
-| Later | Achievements | The ordinary ones, their list, a trophy won |  | FT-002, FT-062 |  |
 
 ## For Steam: last of all
 

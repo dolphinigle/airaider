@@ -2,7 +2,7 @@
 
 **The one place for how a game begins** (D-1103 point 2898): the scenario, the difficulty, character creation (the avatar), the companions, the home on the map, the name and the flag. It replaces the Scenarios and Avatar page (in git before 2026-12-27: `docs/design/scenarios-avatar.artifact.html`) and the notes that were spread over future-todo, the blueprint and other pages; they point here. The numbered points are D-1103's, with the designer's exact words; the older decisions stay as records.
 
-**Status: the system is ACCEPTED (2026-12-27, point 2925), every part of it.** Only one scenario for now. **Next: the concept art of its screens,** see "For the concept art" below. Page with a playable try-out: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX (E-0693 `page/`; the try-out is a rough form for the rules, not a screen).
+**Status: the system is ACCEPTED (2026-12-27, point 2925), every part of it.** Only one scenario for now. **Its screens and the opening story are accepted too** (2954): "The concept art" below. Page with a playable try-out: https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX (E-0693 `page/`; the try-out is a rough form for the rules, not a screen).
 
 ## The start, in order
 
@@ -28,7 +28,7 @@ Everything is filled in when it opens; one click begins (2925).
 
 - **One starter is the player's own merc** (D-0167, D-0969), first in the roster. A merc under the same rules as any other, no stats of its own.
 - **Two ways to make it, one or the other** (904, 2902). **Roll:** free re-rolls of the whole merc, as in RimWorld. **Create from scratch:** a budget to spend. "you cannot roll then edit". Either way the name and the looks are free (904; Claude's reading: also after a roll, since they change no stats).
-- **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; about **160** with the very hard achievements (2923); one pool.
+- **The budget** (907, 2920): exactly **40** points at the start; **100 is the target,** reached with the goals; **193** with every goal ([goals.md](goals.md); it was to be about 160, 2923, 2992); one pool.
   - **Even at the start a 5★ skill must be possible, with the rest bad** (2914): it costs 36 of the 40. Prices must follow a pattern, and a body or mood trait costs in proportion to what it does (2914). The prices are the designer's (907 to 909 as reworked in 2914, 2917, 2918, 2919); only the character traits' 5 is carried over:
 
   | | Price |
@@ -46,7 +46,7 @@ Everything is filled in when it opens; one click begins (2925).
 - **The AVATAR trait** (904, 906, 910, 911): +2 Morale for good, no wages, never dismissed, never leaves, even when short of Food or Drink. Built in v5.
 - **The title** (904, 914): the scenario gives one (Captain), the player may write another; said once in every AI call that names the avatar, and in place of "boss" in greetings. "just KISS, ie just say its the avatar and has a title ... thats it." Built in v5. Nothing more: the larger proposal (912) was dropped; its survey is [avatar-treatment-games.md](../reference/avatar-treatment-games.md).
 - **It is seen** (344): it runs into the building the player opens, from its left side.
-- **Finished goals raise the budget for good, in every later game** (904, 2566): the top-right goals of the first weeks (FT-132). Ordinary achievements come after Early Access (2566; FT-002), some only on Hard (907).
+- **Finished goals raise the budget for good, in every later game; single steps also stay done** (904, 2566, 2987): the top-right goals of the first weeks (FT-132). **Goals are the achievements** (2992): there is no second list, and the hard goals carry the stretch past 100 ([goals.md](goals.md)). **Every path pays the same number of points** (2998; *Claude's:* 3).
 - No death: injuries stack (D-1112). Units are grown, not replaced (D-0468).
 
 ### Rolling, for you and the companions (2909, 2912)
@@ -61,7 +61,7 @@ Everything is filled in when it opens; one click begins (2925).
 - **What you can do costs points:** skills, attributes and traits, one pool, at the prices above.
 - Points not spent are lost; below zero the game can't begin.
 - **At most three traits of character, three of body, one mood.** Three of body is new and holds for every unit in v6 (2914; until now two); in rolls as rare as now, 0 to 3 at 70, 25, 4, 1% (Claude's numbers). The most one can get back is 56 points.
-- **Goals and achievements raise only these points, never the rolls.** For comparison: a roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693).
+- **Goals raise only these points, never the rolls.** For comparison: a roll of yours is worth about 58 (middle), the best of 20 rolls about 100 (E-0693).
 - **Your last self is offered again** in the next game: voice, name and title, the points to spend anew.
 
 ### The companions
@@ -101,7 +101,7 @@ Everything is filled in when it opens; one click begins (2925).
   - rules for the whole game (80% of recruits are wolfkin; 332);
   - the starting mercs, and what the start must hold (D-0969, 557);
   - the six room tiers' looks (D-1196), the map (451, 453), the factions (395);
-  - the events, the calendar, a deadline such as a yearly rent (334), a Market open only some weeks, for the harder ones only; the default game's Market never closes, not in winter either (1265, FT-088), and later its own ending (336, FT-039).
+  - the events, the calendar, a deadline such as a yearly rent (334), a Market open only some weeks, for the harder ones only; the default game's Market shuts only in winter (1497, which replaced 1265's never; FT-088), and later its own ending (336, FT-039).
 - **Early Access** ships the picker with one scenario (905), the mercenary company (844).
 - **Later:** players make scenarios with the AI (904): it picks swaps and writes the words, never a number; the game refuses a broken one. The player may re-theme the company's words mid-game (D-0969).
 - Theming is company-wide. v5's theme menu on each building goes when scenarios are built (D-0969).
@@ -112,13 +112,15 @@ The designer's first words (2026-11-17): "scenario can be that your setting is a
 ### The opening story (2946)
 
 - **One popup over the fort when the first week opens: a picture and a short text that makes the player want to begin,** as RimWorld's first text does. No sequence, no pages.
-- *Claude's, to be judged:* it is written by hand, one per scenario, with the company's and the companions' names set in, and says what happened to you, what you have left and what you want; no AI. Nobody's face shows on the picture, so it fits whoever was rolled. Three versions are drawn (E-0694 `prompts/intro-*.txt`).
+- **It stays vague:** "one way or another you..." ended up here; never how exactly, so it fits every company. **The aim: the most famous company in the region, to prove them wrong** (2952).
+- **The picture:** SA, a vivid woodcut of three travellers with a handcart looking down at their crooked little fort (E-0694 `intro-misfits-3`). *Claude's:* they are seen from behind, so it fits whoever was rolled.
+- *Claude's text, accepted (2954):* "**A fort of your own.** One way or another, the three of you ended up here, with an old fort, a leaking roof and an almost empty purse. Everyone said you would never amount to anything. / Prove them wrong. Make The Iron Larks the most famous company in the region." The company's name is set in by the game; one text a scenario, by hand, no AI.
 
-## For the concept art (next)
+## The concept art
 
-- **Steps, then a page to confirm** (point 2941; page tab "Concept art", E-0694): the story and how hard (2A), you by rolling (3B) or from scratch (4B), companions (5A), home (6A), name and flag (7A, Claude's pick: "whichever works"), and last everything looked over with Begin (1B, no dice, a ribbon "Your avatar" on the player's own card, 2943). Picked, not yet accepted as finished; 4B's interface is being worked out as a clickable mock, then each is painted whole ([art-on-paper.md](art-on-paper.md)).
+- **Steps, then a page to confirm** (point 2941; page tab "Concept art", E-0694): the story and how hard (2A), you by rolling (3B) or from scratch (4B), companions (5A), home (6A), name and flag (7A, Claude's pick: "whichever works"), and last everything looked over with Begin (1B, no dice, a ribbon "Your avatar" on the player's own card, 2943). **All accepted (2954);** pictures and notes in [concept-art.md](concept-art.md), section 5.
 - **A splash has its own background:** a person always stands in a frame or on a card, never cut out on paper or in the scene (2941).
-- **From scratch, the interface** *(Claude's, to be judged)*: press a skill or an attribute and its levels stand there as stacks of coins, each as tall as its price; press a stack to buy it. What you have is always on one sheet, what can be bought on another with four tabs (skills, body, character, past). `mock/` in E-0694.
+- **From scratch, the interface** *(Claude's; left to Claude, 2954)*: press a skill or an attribute and its levels stand there as stacks of coins, each as tall as its price; press a stack to buy it. What you have is always on one sheet, what can be bought on another with four tabs (skills, body, character, past). `mock/` in E-0694.
 - **Where a roll shows** (2909): one person at a time, everything at once, no covers, a filter for gender and race, its own die; the player may roll fifty times. Accepted cards to start from: the reveal's and Who stays (`opening/`), the unit's page (`merc/`).
 - **People to show:** `/mnt/work/airaider/airaider-splash-v6/keyed/<race>-<gender>/<id>.webp`; the splash is the left part of the sheet (to about 940 of 1,254 pixels), the four faces the right (E-0693 `gather.py` cuts it). Names, skills and archetypes in E-0564 `tables/`; lines in E-0684 `final/`.
 - **The world map is a colour woodcut** (2941: "our world map style should be this colored woodchip i think"), as in 6A. It is not painted for v6 yet: "World map, whole screen" is on the list too. The home step and it go together.

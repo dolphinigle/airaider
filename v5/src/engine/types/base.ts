@@ -43,10 +43,10 @@ export interface BuildingState {
   autoOff?: string[];      // D-1103 point 1224: the tile keys (recipes, tiles.ts tileKey) unchecked for the Auto planner here: autoPaint never paints them (Manual paint unaffected; absent: none)
   floors?: Record<string, number>; // D-1103 point 1224 (Auto tiles II): each good's lower limit: below it the good is painted first, the higher priority first (absent or 0: none)
   prio?: Record<string, number>;   // ... each good's priority among the goods below their lower limits, 1 (absent) to P.base.tile.autoPrioMax
-  boosts?: Record<string, number>;  // D-0453, D-0549, D-1018: production gold levels bought here, by good → levels (endless; gold only); tiles.ts boostMods
+  boosts?: Record<string, number>;  // old saves only: a good's own gold levels, gone (rules.ts mendGoldLevels, D-1103 point 3056)
   seek?: string;           // D-0669, D-0690, D-0939: the Inn and (D-1068) the Captive Market: the skill its Wanted notice names (every Unknown it brings leans to it); absent: off
   kin?: KinNotice;         // D-1068: the Inn and the Captive Market: what its Kin notice ticks (absent: nothing ticked)
-  goldLevels?: number;     // D-0491, D-1018: building-wide gold levels bought here (a building that is neither production nor housing; gold and Prestige held, an entry each; absent: none); rules.ts buildingMods
+  goldLevels?: number;     // D-0491, D-1018, D-1103 point 3056: the building's gold levels (any building with toggles; an entry each; absent: none); rules.ts buildingMods
   rooms: RoomState[];      // Dormitory rooms or Prison cells; [] for every other building
   theme: BuildingTheme | null;
   eff: number;             // 0..1: its research entry's efficiency, on all its output; upgrades scale their own nodes (rules nodeEffs, D-0292, prestige.md)
@@ -63,7 +63,7 @@ export interface HoldState {
 /** One Prestige-paid thing in the in-use list (prestige.md). Oldest first; Enable moves it to the end. */
 export interface PrestigeEntry {
   id: string;
-  kind: 'research' | 'upgrade' | 'level'; // D-1018: a non-production building's gold level holds its Prestige (node 'level#<n>')
+  kind: 'research' | 'upgrade' | 'level'; // 'level': a gold level: node 'level#<n>'; it holds Prestige at production past the free levels
   building: string;        // the researched building, or the building whose tree the node is in ('' for a global node: Auto tiles)
   node: string | null;     // upgrade: the tree node id (and copy, e.g. 'slot#2')
   label: string;
@@ -177,11 +177,13 @@ export interface BaseState {
   /** The same week's work points with their parts, per building: what buildingWp (engine/base/wp.ts) returned when runHomeWork stored `output`
    * (output[name] === wp[name].wp). The projection's copy feeds the tiles' and cards' tooltips; Prestige reads it as `wp`. */
   wp: Record<string, Wp>;
-  /** D-0453: last week's goods made per building (building → good → units), set by runHomeWork: the boosts' payback reads it. */
+  /** D-0453: last week's goods made per building (building → good → units), set by runHomeWork. */
   made: Record<string, Record<string, number>>;
   /** Per building, the ticked goods produce skipped last week for short inputs (below target, WP left when tried), each with the
    * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection. */
   starved?: Record<string, Record<string, string[]>>;
+  /** D-1103 point 3033: 2: this save's gold levels are today's (rules.ts mendGoldLevels). */
+  goldLevelsV?: number;
   /** D-1063: the Control the Control buildings' Thrall masters gave this week (controlPerWp x their work points), set by runHomeWork; setMorale reads the thralls' share. */
   control?: number;
   /** D-0740: last week's goods flows line by line (who made or used a good, and how), written wherever `flows` is, so a good's
@@ -198,8 +200,7 @@ export type BaseCommand =
   | { t: 'build'; building: string }                          // goods + gold, no Prestige; research first (D-0301, D-0307)
   | { t: 'buy'; building: string; node: string }               // an upgrade-tree node: Prestige + goods + gold (D-0307; a Job slot no Prestige)
   | { t: 'buyAndUpgrade'; building: string; node?: string }   // D-1157: the goods a build (no node) or a node lacks, bought at the stall, then the purchase
-  | { t: 'boost'; building: string; good: string }             // D-0453, D-1018: one more gold level for a good at a production building: gold only
-  | { t: 'goldLevel'; building: string }                      // D-0491, D-1018: one more gold level at a building (not production, not housing): gold and Prestige held
+  | { t: 'goldLevel'; building: string }                      // D-0491, D-1018: one more gold level at a building (any with toggles): gold, and at production Prestige held past the free levels (tree.ts goldLevelCost)
   | { t: 'research'; building: string }                       // Prestige only; unlocks Build (D-0307)
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300

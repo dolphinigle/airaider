@@ -10,6 +10,8 @@ Read D-0389 plus design/requests.md and training.md. Prisoners for preparation/p
 
 ## FT-002 — Achievement-like objectives
 
+**DROPPED (2026-12-27, D-1103 point 2992), the designer:** "i think we can ditch achievements -- goals IS achievements". The goals (FT-132) do this job, the very hard ones too. What stands below is history.
+
 **AFTER EARLY ACCESS now (2026-12-25, D-1103 point 2566), the designer:** "achivements also after early access, only the tutorial-ish one will be in game". The tutorial goals are FT-132.
 
 **Status:** for Early Access (D-1103 point 905); placement was discussed in D-0364 (superseded by D-0366) · **Reported:** 2026-11-05
@@ -26,7 +28,7 @@ Events include favorable opportunities and adverse conditions, independently of 
 
 ## FT-004 — Opening story motivating Prestige
 
-**Status:** its concept art is being drawn (D-1103 point 2946): one popup with a picture and a few lines, as in RimWorld; [new-company.md](design/new-company.md), "The opening story" · **Reported:** 2026-11-05
+**Status:** designed, its concept art accepted (D-1103 point 2954); to build in v6: one popup with a picture and a few lines, as in RimWorld; [new-company.md](design/new-company.md), "The opening story" · **Reported:** 2026-11-05
 
 A short opening sequence/story could establish why the company wants Prestige and recognition. Prestige remains the visible v5 goal, but story presentation is deferred to keep v5 focused on its core loop.
 
@@ -525,6 +527,8 @@ Then, verbatim (D-1103 point 799): "i think the issue is mostly "presentational"
 
 ## FT-062 — Decorations become trophies from achievements
 
+*Since point 2992 the goals are the achievements, so a trophy would come from a goal (FT-132).*
+
 **Status:** waits for the final game (D-1200). The designer, verbatim (D-1103 point 830): "decoration: trophies is better yea, it should be from ACHIEVEMENTS. a TODO for after we have the final game. For now, can just put them as prestige rewards."
 
 Once the final game has achievements, each one rewards a cosmetic trophy decoration that names its deed (a boss's horn, a captured banner) and is placed in the hold's corridors in Build mode. Until then, decorations come as Prestige rewards.
@@ -975,13 +979,13 @@ So in v6 the picture behind the speaker's face changes with how they feel in tha
 
 **Status:** open, v6; the covers' art is done, the relics' own pictures, the ankle cuffs and the sound are not · **Reported:** 2026-12-25 (D-1103 points 2298, 2310, 2342; at most five at once, 2356, 2362, 2365)
 
-The designer (2026-12-25), verbatim: "ok make sure everything is written down etc so that v6 implementor later can pick it up". Recruits, captives and relics arrive covered and are uncovered together in the foyer; hiring and capturing happen on a page of its own, Who stays. **Start at [concept-art.md, "To build it in v6"](design/concept-art.md#to-build-it-in-v6-ft-117):** the rules, the files, the sizes and the motion. Art: `v6/covers` (assets repo). The next page, Who stays, is in the same section; marking someone to leave is FT-113.
+The designer (2026-12-25), verbatim: "ok make sure everything is written down etc so that v6 implementor later can pick it up". Recruits, captives, relics and treasure chests (point 2961) are opened together in the foyer; hiring and capturing happen on a page of its own, Who stays. **Start at [concept-art.md, "To build it in v6"](design/concept-art.md#to-build-it-in-v6-ft-117):** the rules, the files, the sizes and the motion. Art: `v6/covers` (assets repo). The next page, Who stays, is in the same section; marking someone to leave is FT-113.
 
 ## FT-118 — v6: build the lootbox: the list in the Warehouse and the opening
 
 **Status:** open, v6; the boxes' art, the motion and the sounds are done, most items' own pictures are not · **Reported:** 2026-12-25 (D-1103 points 2356, 2366, 2372, 2373, 2379, 2381)
 
-The designer (2026-12-25), verbatim: "and since you already drew the chests etc, pls also put it in notice so the implementor knows what to do". A won box waits on the Warehouse's Lootboxes tab until the player opens it, one at a time; it opens in the fort's foyer and its finds come up on cards. **Start at [concept-art.md, "The lootbox: notes for the v6 implementor"](design/concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118):** the rules, the files, the steps with their times and sounds. Art: `docs/img/concept-art/lootbox/boxes/`.
+The designer (2026-12-25), verbatim: "and since you already drew the chests etc, pls also put it in notice so the implementor knows what to do". **Changed 2026-12-27 (points 2949, 2956): it waits on the page Fortune and opens there with recruits, captives and relics, up to five together.** Before: a won box waits on the Warehouse's Lootboxes tab until the player opens it, one at a time; it opens in the fort's foyer and its finds come up on cards. **Start at [concept-art.md, "The lootbox: notes for the v6 implementor"](design/concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118):** the rules, the files, the steps with their times and sounds. Art: `docs/img/concept-art/lootbox/boxes/`.
 
 ## FT-119 — v6: loot on cards on every screen
 
@@ -1084,14 +1088,26 @@ The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc ar
 
 ## FT-132 — v6: goals at the top right teach the game (the tutorial), like Conan Exiles
 
-**Status:** for Early Access; not designed; name open · **Reported:** 2026-12-25 (D-1103 point 2566)
+**Status:** for Early Access; **the design is ACCEPTED (point 3058): [design/goals.md](design/goals.md)**; the concept art comes next (point 2958; [E-0696](../experiments/E-0696-the-goals-that-teach-the-game-the-system-like-conan-exiles-j/README.md), https://claude.ai/artifact/RAiJ7qvXkuPSptBpxCmKyG); name open · **Reported:** 2026-12-25 (D-1103 point 2566)
 
 The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form of Achievements, like conan exiles. i.e., you have the "goals" on the top right that when done gives you achievement. For example, an achievement path can be to gain prestige. the first goal is build a prestige building, then staff it, etc." and "they, like the ACTUAL achievmeents, rewards character creation points, in a mini roguelite way".
 
-- A path is a row of goals done one after the other; the current goal stands at the top right of the screen.
+- **Up to five active goals stand at the top right,** with their steps (point 3014: "up to 5 active goals maybe"; it was one). "The first quest" is active when a new game starts.
+- **The game brings a path's card up the first time the player needs it,** unless it is already completed: the first time a merc could level up but lacks Morale, the Morale card opens (point 3014). The first time a good is lacking, any good, the Market's card opens. **Appearing is not unlocking** (point 3017): a family is unlocked when it stands in the menu; only some cards appear by themselves, never Introduction to Production or Introduction to Building. Lists: E-0696 `paths.py` `UNLOCK`, `APPEAR`.
+- **Every step is tracked retroactively and persists between plays** (point 2987): a deed done before its path opens counts when it opens, and single steps, not only finished paths, stay done in every later company. *Claude's:* so the deeds are tallied from week 1 and kept outside the saves, like the Bestiary (FT-149); a path pays once.
 - A finished path is kept for good, across games, and gives points for the avatar in every later game: from 40 to the target of 100 (points 2920, 2923; [design/new-company.md](design/new-company.md)).
 - It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
-- To design: the paths and goals, the points each gives, which show at once, the page with all paths (concept art to do). The ordinary achievements are FT-002, after Early Access.
+- **A menu of its own, and each card explains its subject** (point 2962): what Prestige is and what it is needed for, before any goal.
+- **Families, each a tree of small paths like "The first quest"; a finished path pays points and opens more, so the player is not overwhelmed** (point 2964).
+- Families so far (points 2972, 2982, 2986): Quests, Side quests, Prestige, **Morale** (never "Needs"), **Manpower** (never "People"), Production (*Claude's*, was Farmland and Industry), Buildings, **Efficiency** (toggles, point 3011), Gold and the Market, **Fortune** (opening chests and the rest, point 3005), **Relics**, **Items**, Captives, Thralls, Factions. One goal teaches the Prestige buildings' unique bonus.
+- **A tutorial first, achievements second; never tedious; no step names which building or good to pick, so nobody is forced into one order** (point 3013); no step that is done by itself, like serving a need (point 3026); no step needs a building that no step before it told the player to build (point 3044), nor an upgrade no step told them to buy (point 3051). Morale's later paths end in plain levels: 7, then 10, 15, 20 (point 3028).
+- **51 paths of 2 to 5 steps (one of 7, one of 9), and goals ARE the achievements** (points 2991, 2992): no second list. **Every path pays the same** (point 2998); *Claude's:* 3 points, so any 20 reach 100 and all 51 reach 193. The list: E-0696 `paths.py`.
+- **Some paths go in any order,** like "Well prepared" (point 3001); their card says so. The others are numbered.
+- **"A great name" follows "A name for yourself": reach rung 21, 22, 23, 24, 25** (points 3010, 3015); it can be finished once those rungs exist (FT-104).
+- **Every step TEACHES something the player needs to play** (point 3010); opening a screen, like the Bestiary, is never a step.
+- **Every family has a trigger that unlocks it** (point 3007): Quests from the start, Side quests after the first quest; the others in E-0696 `paths.py` (*Claude's*).
+- **All families accepted** (point 3058). Open: the menu's name (Ambitions, Deeds, Paths, Milestones); whether v6's event for a new Envoy's Office still gives 10 favor, which would finish "Reach 10 favor" by itself.
+- **Next (point 3059):** concept art of how the goals are presented and how the active ones show in game: the up to five active goals at the top right, a card that comes up, the menu, a finished path.
 
 ## FT-133 — v6: build the homecoming with each merc's XP above the prizes
 
@@ -1211,3 +1227,98 @@ The designer: "newspaper engraving is NOT done generating, we want way more so t
 - **How many (point 2896):** about 200 adverts, 100 small news, 50 large pictures.
 - **Style:** Newspaper Engraving ([woodcuts.md](design/woodcuts.md), section 4); the sample is `docs/img/concept-art/paper/style-newspaper-engraving.jpg`, the words are in E-0615 `prompts/FPE.txt`.
 - **First:** a table, one plain sentence a picture with its line of text (docs/design/tables.md); then size, why and price to the designer; one picture; then the rest. No children, no young animals; nothing that reads as real company news.
+
+## FT-148 — v6: a warning before building something nobody can work in
+
+**Status:** v6 (the real game) · **Reported:** 2026-12-27 (D-1103 point 2963)
+
+The designer, verbatim: "add note for v6: if you are about to build a building with no eligible worker it shoudl warn you".
+
+- **When:** a building with a Job is about to be built and nobody in the company may take that Job: nobody holds its skill, or only thralls do and the Job is for mercs.
+- *Claude's:* it warns and does not forbid, for the right person may come later. It names the skill that is missing. No warning for a building without a Job (Prison, War Room, Warehouse), nor for a Job on a common skill, which anyone can take. Somebody already busy elsewhere counts as able.
+- **Where:** the Build layer and the building tree ([concept-art.md](design/concept-art.md), "The Build layer and Decorate"); the text game says it too.
+
+## FT-149 — v6: the bestiaries, and new unique bonuses for eight Prestige buildings
+
+**Status:** v6 only (v5 stays as it is) · **Reported:** 2026-12-27 (D-1103 points 2973, 2976, 2977, 2979, 2988, 2994, 2995)
+
+The designer, verbatim: "add note for v6 only: change guild hall to be based on used manpower. change tournament grounds and colosseum this way: zoo is a ROGUELITE based on number of enemy types you defeated, from all the (enemy family, archetype) combination. Colosseum unlocks Bestiary menu which you can see all enemies youve defeated, each variant tracked separately (so the zoo bonus is more "lenient" than the bestiary). The bestiary itself is a "rougelite" element that persists from playthroughs. Tournament Grounds unlock the location version of bestiary that tracks all rooms the player have COMPLETED a quest in, its bonus is based on the number of different LOCATION they have completed a quest in. again, the "bestiary" is rougliet, but the prestige feffect is per playthrough. museum unlocks the relic bestiary, same concept, and museum bonus is based on the fractino of (relic skill, relic type) youve gained throughout the game. relic bestiary similarly persists."
+
+| Building | Its unique bonus grows with, in this playthrough | The collection it opens, kept across playthroughs |
+|---|---|---|
+| **Guild Hall** | the different epithet conditions met by anyone in the company (point 2988; it was the manpower used) | **Buildings** (point 2979): every building at every tier, 53 × 6 = 318 |
+| **Colosseum** | the kinds of enemy defeated: (enemy type, archetype), 36 × 16 = 576 | **Bestiary:** every enemy defeated, each variant by itself: 36 × 128 = 4,608 (E-0654: four normal, two elite, two boss) |
+| **Tournament Grounds** | the different locations where a quest was completed, of 360 | **Locations:** every room of a completed quest, of 4,320 |
+| **Museum** | the different curios met (point 2977; it was the kinds of relic gained) | **Curios** (point 2977): every curio met, of 4,680; and **Relics:** every relic gained, of 2,112 |
+| **Library** | unchanged: the Prestige spent | **Events** (point 2976): every event met, with its picture and story, of about 6,600 |
+| **Garden** | the kinds of goods ever produced (point 2979; it was the kinds made this week), of 121 | **Goods** (point 2979): every good ever produced |
+| **Salon** | the blueprints received from the factions, of 18: a race search and a T5 building from each of the nine (point 2994; it was favour) | **Characters** (point 2979): every merc and thrall who was ever in the company *(what counts is Claude's reading)* |
+| **Armory** | the different traits met on anyone who was a merc or thrall of the company (point 2994; it was the skills with a 5★ holder), of about 127 | **Traits** (point 2994): every trait met that way |
+| **Port** | the different items acquired, each rarity by itself (point 2995; it was the gold earned), of 105 | **Items** (point 2995): every item acquired, each rarity by itself |
+| **Zoo** | unchanged: Morale or Terror (point 2994: Claude's other ideas overlap with the Colosseum) | none |
+
+- **One menu, the Bestiary, with an option for each collection** (point 2979); a building opens its own option. The Guild Hall's and the Salon's bonuses do not read their collections. The designer: "guild hall should unlock the building bestiary. Salon unlock the character bestiary. Neither prestige depends on those. the bestiary itself is one single menu with several options. all notes for v6. -- its fine to be smoe easy some hard. Garden unlocks goods bestiary,a nd garden effect should instead be based on goods you EVER produce. lower the 15% share to 10% in the core balancing table."
+- **The Guild Hall counts epithet conditions, each once however many meet it** (point 2988, the designer: "guild hall should be based on unique epithet conditions youve unlocked on any merc. we're going to add a bunch later"). Today's conditions ([mercs.md](design/mercs.md) "Epithets"): the first skill at level 20 and a skill at 5★, each by skill, and twenty years' service: 21 + 21 + 1 = 43. **More are to be designed for v6;** full means all of them. *Claude's reading:* thralls count too, since they earn epithets, and a condition once met stays counted when its unit leaves. The first of each kind also fires an event: FT-150.
+- **Two counts, never one:** the bonus starts at nothing in each new game; the collection is one for all games, stored outside the saves.
+- "Zoo" in the first text means the Colosseum; the Zoo keeps its Morale or Terror bonus (point 2994, the designer: "zoo overlaps though? ok keep it then we dont have better suggestion. change Salon to blueprint completion instead. Armory should unlock trait bestiary, and its effect is baed on the number of unique traits youve ever encounterd as a merc/thrall.").
+- **A kind of relic is its effect and stars,** 66 × 4 = 264 (point 2977, the designer: "kind of relic is effect x stars yes"). It can group the relics' collection; the Museum's bonus no longer reads it.
+- *Claude's reading, to confirm:* the Museum keeps the relics' collection and gets the curios' beside it.
+- **Every unique bonus tops at +30%, the Guild Hall's too** (point 2979, the designer: "30% its fine sine its additive"). The +60% it shared with the Colosseum (point 1262) is gone.
+- **Some bonuses are easy and some hard, and that is fine** (point 2979): Claude's proposal of equal full marks and a top of +20% is not taken up, so the top stays +30% and full means all of the count.
+- **For v6's core balancing table: the unique bonus counts +10% at Lv 21, no longer +15%** (point 2979). *Claude's:* the 5% goes back to the Prestige buildings' gold levels, 35% to 40% (they were 40 before point 3056), since the 15% came out of them (point 1189), so the row's total holds. v5's table and engine stay as they are.
+- **How full each is at Lv 21 in normal play** (Claude's estimate, one quest a week for 366 weeks): Zoo 100%, Garden 90% or more, Armory about 85%, Library 83%, Colosseum 77%, Tournament Grounds 52 to 70%, Port about 45%, Museum 15%. The Salon is not worked out: a T5 blueprint asks 1,000 favour with its faction. The Guild Hall waits for the new epithets.
+- **What counts as an item** *(Claude's reading)*: the consumables of the Inventory, v5's 16 kinds at each star they come in: 105. The items for one skill ("Raise Cooking") count once for all skills. Battle items, tickets, goods and relics are not in it.
+- **What counts as a trait** *(Claude's reading)*: race 9, gender 2, background 38, fighting style 26, personality 24, body 10, body type 12, mark 2, mood 4, as in v5's lists; injuries do not count. A trait stays counted when its unit leaves. More blueprints later (FT-043) raise the Salon's count.
+- **Screens:** the Bestiary's menu has no concept art yet (FT-152), and the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
+- **The curios have a collection after all** (point 2977, the designer: "have museum unlock curio bestiary and lbirary unlock events bestiary. actually sure just make museum bonus scale with curio completion why not"; this replaces point 2976's no). Goods and buildings came in with point 2979.
+
+## FT-150 — v6: the first epithet of each kind fires an event, and an epithet gained is news
+
+**Status:** to do, v6 · **Reported:** 2026-12-27 (D-1103 point 2989)
+
+The designer, verbatim: "the first time you get an epithet of a kind an event should fire too. (todo)" / "and that epithet gaining should be a news"
+
+- **The event:** the first time in a playthrough that anyone earns an epithet of a kind, an event fires, with its picture and story. It is the same moment the kind starts to count for the Guild Hall's bonus (FT-149).
+- **The news:** the epithet is in the week's newspaper. Point 2005 already asks for small news "per type of epithet or several variations"; that covers the later ones of a kind too *(Claude's reading)*.
+- **After the new epithets are designed:** the list of kinds sets how many events are written and drawn. Point 2005 has the news' variations.
+- **A changed ruling:** an epithet was taken off the events' triggers before ([events.md](design/events.md), "Removed from the triggers"); it comes back for the first of a kind only.
+- **To settle:** whether the event gives anything or only celebrates.
+
+## FT-151 — v6: an item that comes in several rarities has an icon for each
+
+**Status:** to draw, v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
+
+The designer, verbatim: "add a todo: items like haling potion that have different rarities shouldhave different icons too"
+
+- **Now:** one icon a kind of item, whatever its stars: a 1★ and a 5★ healing potion look the same (E-0670, "9 kinds of items").
+- **Which:** healing potions, raises, Add a skill, Skill XP, reroll orbs and exalt orbs. An attribute trade, an attack reroll and Annul a skill come in one rarity each and keep one icon.
+- **Why it matters more now:** the items' Bestiary shows each rarity by itself (FT-149).
+- **An icon for every half star** (point 3009, the designer: "it should change every half stars"): 102 in all, 13 kinds of item at 6 to 9 stars each. An item for one skill has one icon for all skills *(Claude's reading)*.
+- **Before drawing:** size and price to the designer, and one kind first at all its stars, to see that neighbours half a star apart can be told from each other at icon size.
+
+## FT-152 — v6: concept art for the Bestiary and the Inventory
+
+**Status:** to do, v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
+
+The designer, verbatim: "add a todo: concept art for bestiary and inventory"
+
+- **The Bestiary:** one menu with an option for each collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items (FT-149). To show: what is met and what is still unknown, how far each collection is, an option whose building does not stand yet, and one entry opened.
+- **The Inventory:** the potions, books and orbs in stock, who or what each can be used on, Sell. It was put down as needing no picture (point 2389); this changes that. With it: using an item, still to do in the [directory](design/concept-art-directory.md).
+
+## FT-153 — v6: a gold level costs a little Prestige
+
+**Status:** open, v6; built in v5 on the same day (points 3056, 3057, 3061: one gold level a building, 30 at most; five free of Prestige, then 20, 40, 60, ... a level): v6 takes the same rule and prices · **Reported:** 2026-12-27 (D-1103 point 3023)
+
+The designer, verbatim: "the gold levels dont cost prestige? it should right like small amt of prestige, theyre late game prestige sinks?"
+
+- Today none does: D-1018 made production's gold levels gold only and the others' also hold Prestige; point 1635 ("only production should cost prestige") then freed the others.
+- **Production only, confirmed by the designer:** "just rmb that only production upgrades cost prestige including gold levels." So point 1635 holds. Another session does this work. A Prestige building that costs Prestige could lock a company in a "death spiral" (point 1289).
+- The amount and its growth are the balancer's, small and growing slowly (D-1018, the designer: "the gold cost, prestige cost increase should be flatter/linear ish").
+
+## FT-154: Talking with a unit, after v6 is released
+
+**Status:** waits for v6's release · **Reported:** 2026-12-27 (D-1103 point 3050)
+
+The designer, verbatim: "talking with a unit is for after v6 is released so just potspone."
+
+- The screen where the player talks with a merc or a thrall has no concept art (key list item 5, point 2879). None is drawn before v6 is out.

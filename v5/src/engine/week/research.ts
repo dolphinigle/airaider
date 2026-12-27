@@ -12,13 +12,13 @@ import { T5_NODE } from '../factions/keys';
 import { P } from '../params';
 import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph, needName, parentsMet } from '../data';
 import { BUILDING_NAMES_DATA, type BuildingNames } from '../data/names';
-import { autoLevel, autoNodeReady, boostMods, tileGate, tileGood, tileRecipe } from '../base/tiles';
+import { autoLevel, autoNodeReady, tileGate, tileGood, tileRecipe } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
-import { AUTO_WHAT, ROOM_NODE, boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, firstPrestigeText, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
+import { AUTO_WHAT, ROOM_NODE, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, firstPrestigeText, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
 import { gatePrestige } from '../base/week';
-import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
+import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, autoNodeCost, baseSlots, goodsOf, buildCost, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
@@ -124,7 +124,7 @@ function serviceValue(s: GameState, name: string): number {
  * A goods building's units of a good this week as planned, and whether its make-until target stops it (Claude's reading of "its
  * output before the make-until stop: WP x effectiveness in its good's units"): a good its target binds (target set, stock plus
  * this week's making at or over it) counts what the building's work this week could make on that good's tiles (D-0549: the
- * workers' work, capped at those tiles, × its effectiveness), at its boosts, capped by the recipe inputs in stock; any other good, the projection's units.
+ * workers' work, capped at those tiles, × its effectiveness), capped by the recipe inputs in stock; any other good, the projection's units.
  * So a building at its target still shows what its work and its buys can make. Read off the End-week projection (cached there).
  */
 export function goodsWeek(s: GameState, name: string, good: string): { units: number; atTarget: boolean } {
@@ -133,7 +133,7 @@ export function goodsWeek(s: GameState, name: string, good: string): { units: nu
   if (!b || target == null || (s.stock[good] ?? 0) + made + 0.05 < target) return { units: made, atTarget: false };
   // D-0549: the work its tiles of that good could take this week (the workers' work, capped at those tiles), at its effectiveness;
   // D-0871, D-0894: each recipe tile at its own work, capped by its own inputs in stock (the work shared by tile count)
-  const w = p.base.wp[name], keys = b.tiles.filter((x): x is string => !!x && tileGood(x) === good), per = ((w?.eff ?? 0) + (boostMods(s, b)[good] ?? 0) * b.eff) * goodsMult(s, name); // D-1125: the Output event and the base's biome, as the tile plan reads them
+  const w = p.base.wp[name], keys = b.tiles.filter((x): x is string => !!x && tileGood(x) === good), per = (w?.eff ?? 0) * goodsMult(s, name); // D-1125: the Output event and the base's biome, as the tile plan reads them
   const share = keys.length ? Math.min(w?.tiles?.raw ?? 0, keys.length) / keys.length : 0;
   let all = 0;
   for (const k of new Set(keys)) {
@@ -217,7 +217,7 @@ export interface REffect {
   opens: string[];         // node keys a step opens
 }
 export interface RNode {
-  key: string;             // stable in the building: 'research' | 'build' | a tree node id | 'item:<label>' | 'gold:<good>' | 'goldlv' | 'relic'
+  key: string;             // stable in the building: 'research' | 'build' | a tree node id | 'item:<label>' | 'goldlv' | 'relic'
   building: string;        // '' for the relic-slot research
   branch: Branch;
   row: number;             // 0 the Build row, 1-3 the named steps, 4 the gold row
@@ -536,49 +536,20 @@ function makeTree(s: GameState, name: string): RTree {
     else rows[v.row]!.nodes.push(v);
   });
 
-  // the gold row: a production building's gold level per good it can make (D-0453, D-1018: gold only); any other's one gold level (D-0491, D-1018: gold and ◆)
-  const bv = new Map(boostView(s).filter(x => x.building === name).map(x => [x.good, x]));
-  const gold = boostGoods(name).map((good, k): RNode => {
-    const v = bv.get(good), pct = Math.round(P.base.goldBranch.pct * 100);
-    // in goodsWeek's units, so a good at its target still shows the level's gain
-    // D-0549: a level adds pct to that good's Effectiveness: the units grow by (E + next) / (E + now), E the building's this week
-    const pw = b ? projectedState(s).base.wp[name] : undefined, E = b && b.eff > EPS ? (pw?.eff ?? 1) / b.eff : 1;
-    const now = b ? goodsWeek(s, name, good).units : 0, next = v ? (now * (E + v.next)) / (E + v.factor) : now;
-    const gr = effRaise(good, pct), line = `${raisesText([gr])} a level${v ? `: ${n1(now)} → ${n1(next)} a week` : ''}`;
-    const n = base(`gold:${good}`, 'gold', 4, nm.gold ? `${nm.gold}: ${good}` : cap(good), goodGlyph(good), { effect: { lever: 'eff', scope: `good:${good}`, amount: pct, unit: '%', cond: null, opens: [], raises: [gr] }, line });
-    n.repeat = true; n.max = null; n.goals = ['Goods']; n.cmd = { t: 'boost', building: name, good };
-    if (!v) {
-      const y = treeOf(name).find(x => x.kind === 'yield' && x.good === good);
-      n.cost = boostCost(good, b?.boosts?.[good] ?? 0); n.chips = costView(s, n.cost); // shut, its first level's price still shows
-      n.gate = !b ? 'after Build' : y ? `after ${nodeName(name, y)}` : 'after Build';
-      n.why = [cap(n.gate.startsWith('after ') ? `${n.gate.slice(6)} first` : n.gate)];
-      return n;
-    }
-    n.copies = v.copies; n.cost = v.cost; n.chips = costView(s, v.cost); n.idle = now <= EPS;
-    if (!v.blocked) { n.state = 'ready'; n.choice = boostId(name, k); }
-    else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
-    else { n.gate = gateText(name, v.blocked); n.why = [cap(n.gate.startsWith('after ') ? `${n.gate.slice(6)} first` : n.gate)]; } // the top step first (gold levels open at tier 4)
-    return n;
-  });
-
-  // D-0491, D-1018: every other building but housing has one gold-level node: +pct to its output a level, gold and Prestige held;
-  // a Prestige building's levels are capped a named step (goldLevelCap)
+  const gold: RNode[] = [];
+  // D-0491, D-1018, D-1103 point 3056: every building with toggles has one gold-level node: +pct to its output a level, for gold (and at production past the free levels Prestige);
   if (hasGoldBranch(name)) {
     const v = goldLevelView(s).find(x => x.building === name), pct = Math.round(P.base.goldBranch.pct * 100);
-    const capNow = b ? goldLevelCap(name, b.tier) : goldLevelCap(name, 1);
-    const lr = effRaise(multWord(name), pct), line = `${raisesText([lr])} a level${capNow != null ? ` · up to Lv ${capNow} at ${stepName(name, Math.max(1, b?.tier ?? 1))}` : ''}`;
+    const lr = effRaise(multWord(name), pct), line = `${raisesText([lr])} a level · up to Lv ${P.base.goldBranch.cap}`;
     const n = base('goldlv', 'gold', 4, nm.gold ?? 'Gold levels', '🪙', { effect: { lever: 'eff', scope: 'building', amount: pct, unit: '%', cond: null, opens: [], raises: [lr] }, line });
-    n.repeat = true; n.max = capNow; n.cmd = { t: 'goldLevel', building: name };
-    if (!v) { n.cost = goldLevelCost(0); n.chips = costView(s, n.cost); n.gate = 'after Build'; n.why = [`Build ${name} first`]; }
+    n.repeat = true; n.max = P.base.goldBranch.cap; n.cmd = { t: 'goldLevel', building: name };
+    if (!v) { n.cost = goldLevelCost(name, 0); n.chips = costView(s, n.cost); n.gate = 'after Build'; n.why = [`Build ${name} first`]; }
     else {
       n.copies = v.levels; n.cost = v.cost; n.chips = costView(s, v.cost);
       n.idle = (projectedState(s).base.output[name] ?? 0) <= EPS; // nobody works it this week: a level adds nothing yet
       if (!v.blocked) { n.state = 'ready'; n.choice = goldLevelId(name); }
-      else if (v.blocked === 'capped') {
-        const next = (b?.tier ?? 1) + 1;
-        if (next > 4) { n.state = 'owned'; n.cost = null; n.chips = []; }
-        else { n.gate = `after ${stepName(name, next)}`; n.why = [`${stepName(name, next)} first`]; }
-      } else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
+      else if (v.blocked === 'capped') { n.state = 'owned'; n.cost = null; n.chips = []; }
+      else if (/^short of/.test(v.blocked)) { n.state = 'short'; n.why = shortWhy(s, v.cost); }
       else { n.gate = gateText(name, v.blocked); n.why = [cap(n.gate.startsWith('after ') ? `${n.gate.slice(6)} first` : n.gate)]; } // the top step first (gold levels open at tier 4)
     }
     gold.push(n);
@@ -620,7 +591,7 @@ export function cardLine(name: string): string {
   if (nm.card) return withJob(nm.card);
   if (need) return withJob(`Opens ${need}`);
   const goods = BUILDINGS[name]?.base.goods ?? [];
-  if (isProduction(name)) return withJob(goods.length ? `Makes ${goods.join(' and ')}` : `Makes ${boostGoods(name).slice(0, 2).join(' and ')}`);
+  if (isProduction(name)) return withJob(goods.length ? `Makes ${goods.join(' and ')}` : `Makes ${goodsOf(name).slice(0, 2).join(' and ')}`);
   if (isPrestigeBuilding(name)) return withJob('Earns ◆ when staffed');
   return withJob(nm.role);
 }

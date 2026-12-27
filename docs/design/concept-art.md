@@ -38,7 +38,11 @@ This page lists and points. The rules that the pictures settle live in one home 
 | v6 rooms from the new one-sentence concepts, each empty and with its people. Tier 3: the Minstrels' Taproom, the Well-Run Contracts Office, the Master Mage's Study, the Comfortable Captive Yard (a balcony), the Iron Prison (behind its bars). Underground: the Stone Dock (tier 2), the Captive Grounds (tier 4) | `rooms/t3-{minstrels-taproom,contracts-office,mage-tower,captive-yard,prison}-{empty,people}.jpg`, `rooms/t2-dock-underground-*`, `rooms/t4-captive-yard-underground-*` (14) | pt 2488, "all of them look good"; the study pt 2492; the last four pt 2532, "rooms are very rich now, very good" | [E-0648](../../experiments/E-0648-place-art-one-concept-line-for-each-of-the-53-buildings-side/README.md) | [Room concept samples](https://claude.ai/artifact/SawwujcZJRtiKL6V4tRMkD) |
 | The rarity look: the unit card with its painted rarity band and wash (six words), and the thirteen tiers with the "+" tiers striped | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` | pts 2094, 2099 | E-0624 (P5, H4) | Unit cards: clean paper, the half stars |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
-| Opening an unknown: the reveal screen (6), who stays, on paper (4), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (25), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2365; who stays pt 2549 (pts 2329, 2332, 2496, 2505) | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 40 to 42 | Pictures and playable mock: https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN |
+| Opening an unknown: the reveal screen (6), and with treasure chests (3, E-0695), who stays, on paper (4), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (28), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2365, with chests pt 2961; who stays pt 2549 (pts 2329, 2332, 2496, 2505) | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 40 to 42 | Pictures and playable mock: https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN |
+| **Screens: Fortune (1)**, where everything unopened waits: recruits, captives, relics and treasure chests | `opening/fortune.jpg` | pts 2955, 2956, 2957 (pts 2947, 2949) | [E-0695](../../experiments/E-0695-tickets-waiting-for-v6-the-unopened-recruits-captives-and-re/README.md) | [Fortune](https://claude.ai/artifact/DfKKX4WUNipUNXZMibLswX) |
+| **Screens: battle items (1), the Arsenal (1), the squad screen redone** | `screens/quest-5-battle-items.jpg`, `screens/building-19-arsenal.jpg`, `screens/quest-2-assignment.jpg` | pt 2993 (pts 2969 to 2971, 2975, 2980, 2981, 2983, 2985) | [E-0697](../../experiments/E-0697-battle-items-for-v6-giving-one-to-a-merc-and-the-arsenal-as-/README.md) | [Battle items](https://claude.ai/artifact/8XtoJai3Ap2Re8HfzQHnzv) |
+| **Screens: filling a side quest (1)** | `screens/quest-6-side-quest.jpg` | pt 3024 (pts 3012, 3019) | [E-0698](../../experiments/E-0698-filling-a-side-quest-for-v6-the-window-on-the-quest-board-as/README.md) | [Side quest window](https://claude.ai/artifact/GJqYudYsd9JCgVcAEsZsYt): Painted, and the working mock |
+| **Screens: the quest moments (4)**: a merc goes down, a check fails (the prize lost; somebody hurt), quest complete | `screens/midquest-8..11-*.jpg` | pt 3045 | [E-0699](../../experiments/E-0699-quest-moments-for-v6-a-merc-goes-down-a-failed-check-quest-c/README.md) | [Quest moments](https://claude.ai/artifact/85rTvtJzfbNP68pqHu8ZdW) |
 | The relic page: a relic picked, a person picked | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` (2) | pt 2351 (pts 2335, 2338, 2346, 2349) | [E-0657](../../experiments/E-0657-the-relic-page-for-v6-a-playable-mock-with-ninety-sample-sub/README.md) round 4 | [The relic page](https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF): Pictures, and the playable mock |
 | The lootbox: the list in the Warehouse (1), the opening (9), fifteen boxes cut out, closed and open | `lootbox/*.jpg` (10), `lootbox/boxes/` | pts 2379, 2381 (pts 2356, 2366, 2372, 2373) | [E-0647](../../experiments/E-0647-reveals-loot-chests-and-tickets-first-concept-drafts/README.md) rounds 2 to 4 | [Loot drafts](https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): Play it, and Pictures |
 | Loot on cards everywhere: found on a quest, the quest's end, any other prize (3); the small cards on the quest screens, mid-quest and the end of week (13, the old files replaced) | `loot/*.jpg` (3); `screens/quest-1..4`, `midquest-1..7`, `week-1..2` | pts 2386, 2388 (pts 2383, 2384) | [E-0661](../../experiments/E-0661-loot-on-cards-everywhere-rarity-on-the-quest-notices-a-find-/README.md) round 2 | [Loot on cards](https://claude.ai/artifact/4S1mCUvFRCeP1CSZGH8xLW) |
@@ -53,6 +57,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: Jobs, its other states (6)**: the list opened to three columns, the cards hidden, two rows of cards, somebody picked up, a building pressed, a free place pressed | `screens/jobs-2-list-opened.jpg` to `jobs-7-free-place.jpg` | pt 2864 (pt 2853) | the same, `prompts/page-jobs-2, 3, 4, 6, 7, 8.txt` | the same page |
 | **The fort's animations (4)**, a painted storyboard of six frames each: a new place on top and its roofs, a building moved, a new building, a place dug underground | `screens/build-anim-1-new-place.jpg`, `build-anim-2-move.jpg`, `build-anim-3-new-building.jpg`, `build-anim-4-dig.jpg` | pt 2828 (pts 2823, 2826) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md) rounds 13 to 15, `mock/boards.py` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), the four Animation tabs, playable |
 | **Screens: the Build layer and Decorate (2)**, over the bare tier 1 fort: the shelf of signs with a building picked; the chest of decorations with one in hand | `screens/build-3-layer.jpg`, `screens/build-4-decorate.jpg` | pt 2835 (pts 2794, 2795, 2833) | [E-0685](../../experiments/E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/README.md) rounds 16 to 18, `prompts/page-build-*.txt`, `page-deco-*.txt` | [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), playable: Build layer, A building picked, Decorate |
+| **Screens: the title screen (1); a new company (7) and its opening story (1)** | `screens/title.jpg`, `screens/start-1..8-*.jpg` | pt 2954 (pts 2928, 2941, 2943, 2946, 2952) | [E-0694](../../experiments/E-0694-starting-a-new-company-the-first-concept-pictures-the-artist/README.md), `prompts/*.txt` | [Starting a new company](https://claude.ai/artifact/Ubza5EGwZfcpsx8UPqNzMX), with creating from scratch to click |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -185,7 +190,7 @@ Final concept sets for three quests from `locations.json`, in the Shaded Mini G 
 
 **A fight at the fort** (`quest/fort/fort-raid-smithy.jpg`, pt 1977): a raid (Bandits, D-1224) fought in the Smithy at T3. Only the room image and its room foreground show (pt 1974): the fighters stand on the room's floor behind the quench trough, no facade, walkway or rail. The squad is the mixed company's: a woman with a hand axe, a guarded Northern spearman, and the Smithy's red dragonkin smith hammering the first bandit's shield. The fighters are about a third of the frame against the room.
 
-## 5. Screens: the week's paper and the quest screens (8)
+## 5. Screens: the week's paper and the quest screens (10)
 
 Final concept pictures of two screens, drawn as the finished game would show them, accepted as the final concept art for these screens (pt 2056; pts 2038-2053). The paper's masthead is the company's name with Paper after it, painted over a mural of the current season that fills the masthead band, faded toward cream behind the title (pts 2047, 2051, 2053; no emblem) and the edition line ("EDITION" over "WEEK 14") printed at its right (pt 2040). A quest's mods are icons with no word, named on hover (pt 2039). The three papers are three seasons (autumn Week 14, winter Week 17, spring Week 21; pt 2051), each calendar starting in its own season, with no season names printed over its tiles (pt 2053); the other week-14 pictures show one week: Week 14, the same calendar and Coming Up on every paper, the same Snow Wastes numbers on the board and in assignment, and the same lovers in the popup and on the roster. The rules they settle are D-1103 points 1978-2031 (*the interface pass after all the concept art takes them up*, pt 1961).
 
@@ -196,9 +201,42 @@ Final concept pictures of two screens, drawn as the finished game would show the
 | `screens/paper-3-no-events-week.jpg` | A week with no events, in spring: the same layout, the lead an unrelated brown-ink picture with no title or comment and grey bars for its text (pt 2025), filler in the empty news column. |
 | `screens/paper-4-news-popup.jpg` | (Its unit faces redone in the rarity look, pt 2112.) What a click on a minor news story opens: its picture large with the title over it and its cast as sprites, the story line, the mercs' faces, names and chips, the comment its tile has in the paper, Close. |
 | `screens/quest-1-selection.jpg` | Quest selection: notices three across on each giver's own paper, a brass pin on each, one fixed layout (banner; picture with difficulty and seats; the win stamp over its corner and the injury heart under it; name and foes row; the route with one outcome badge per check; rewards as small loot cards in their rarity's colour, with counts or stars, pt 2386), threats laid out like every quest with a candle timer; the seventh scrolls; at the right the side quests as small notes, two across, above the map (pts 2168-2171, E-0641): who asks, what is wanted, who or what fills it, the weeks left, the gold, a green edge when it can be done now, a faction's on its own paper with its banner and its favour under the gold; under them the map with a point and a line to a small tag for each quest. |
-| `screens/quest-2-assignment.jpg` | (Its unit cards redone in the rarity look, pt 2102.) Assignment: quest tabs on their own papers (they scroll right past six), the picked quest's notice in the board's layout with the requester's line, the stage with the seats and the route's odds, each seat's column, the summary (win ring, injury, gold, work lost, Clear, Auto-Pick, Send), the game's unit selector (icon filters that combine, one sort button, cards sorted by Survival). **The selector is a sheet of handmade paper with one faint brown woodcut behind the cards, its icons drawn in ink (accepted, pt 2534; E-0669).** |
+| `screens/quest-2-assignment.jpg` | **Redone (pt 2993; pts 2971, 2981, 2983, 2985; E-0697).** Assignment: quest tabs on their own papers (they scroll right past six); the picked quest's notice in the board's layout with the requester's line, the beasts in its picture and the rewards, without the win and injury chance; the stage, the mercs' alone, each large above their own seat, with the route's odds along its top; each seat's column; the bar with two round gauges on bare wood, the win chance ("Risky") and the injury chance (broken heart, red), then Clear, Auto-Pick, Send; the game's unit selector (icon filters that combine, one sort button, cards sorted by Survival; a picked merc carries the seat's number). **The selector is a sheet of handmade paper with one faint brown woodcut behind the cards, its icons drawn in ink (accepted, pt 2534; E-0669).** |
+| `screens/quest-5-battle-items.jpg` | The battle items over the unit selector (pt 2993; pts 2975, 2980; E-0697): notes below. |
+| `screens/quest-6-side-quest.jpg` | Filling a side quest: the unit selector as a drawer over the board (pt 3024; pts 3012, 3019; E-0698): notes below. |
 | `screens/quest-3-early-board.jpg` | Quest selection early in the game (Week 2): three quests in one row of the same grid, the board bare below; three points on the map; the pointer on a mod icon shows its name and what it does. With no side quests yet, the map keeps the whole column (pt 2171). |
 | `screens/quest-4-complications.jpg` | A week of complications (Week 18, pt 2049): ongoing conditions as a badge on the picture's bottom-left with what they change (Blizzard over the north, Dread Fog, Favourable Omens, Blood Moon); a faction's request as a gold-ringed icon (needs an elf), its tooltip open; favour in the rewards, gained in green and lost in red; a conflict quest (the Wolfkin against the Elven Woods) with the other side's emblem on a red ribbon. Off: Moonwell Grove got a stray badge on its picture's corner. Its side quests (pt 2172, E-0641): one in the same conflict (the enemy's emblem in a red ring on the banner, favour gained and lost, 2 of 4 in stock), one a merc is already away on (faded, a green tick, that merc's face), one from the Elven Woods, one nobody can fill (an empty dashed square). |
+
+
+### Battle items and the squad screen (3): notes for the v6 implementor
+
+![Battle items](../img/concept-art/screens/quest-5-battle-items.jpg)
+
+Accepted (point 2993; E-0697; page https://claude.ai/artifact/8XtoJai3Ap2Re8HfzQHnzv). The items, prices and rules are v5's (`battleItems.ts`: 22 items, one a merc).
+
+- **A panel over the unit selector, never a screen of its own** (point 2975). A press on any seat's item box lays it there; the cross gives the selector back. The rest of the squad screen stays live.
+- **All three mercs at once, to try things out** (point 2969): portrait with the seat's number, the item in a gold glow beside it, a dashed box if empty. An item is dragged onto a merc, or from one merc to another to swap; the two round arrows swap neighbours.
+- **Under each merc the three items only their combat style can carry, below them the ones anyone can** (point 2980). A card: picture, name, the good it takes with the amount, what it does. "Beats" with the enemy mod's icon is green when this quest has that mod, else grey. An item in use is faded and carries the seat's number.
+- **Nothing is said twice** (point 2971): the panel shows no win chance and no threats; the two gauges in the bar answer at once.
+- **The squad screen:** the notice at the left has no win and injury chance (on the board it keeps both), the bar no reward; the injury chance is a gauge like the win chance's, no word (points 2981, 2983). No sign for work lost at home. The beasts are on the notice only; the stage is all the mercs' (point 2985).
+- *Claude's:* with a squad of one or two their columns keep their size; only unlocked items show; tier III and IV items beyond the three of a style (Melting coating and its like) take a fourth place in the column.
+- **The Arsenal** (`screens/building-19-arsenal.jpg`): its room at the left, all 22 items at the right in rows, for anyone and then one row a combat style. **Read only** (point 2970): an item is there or it is locked (dashed border, padlock); no price, no button. Unlocking is on the Upgrades tab.
+- *In the pictures only:* Mira's two stat numbers are Rusk's.
+
+
+### Filling a side quest (1): notes for the v6 implementor
+
+![Filling a side quest](../img/concept-art/screens/quest-6-side-quest.jpg)
+
+Accepted (point 3024; E-0698). The working mock says what each press does: "Try it" on [Side quest window](https://claude.ai/artifact/GJqYudYsd9JCgVcAEsZsYt), code in E-0698 `mock/index.html`. What it holds is v5's (`FillPanel` in `Fetch.tsx`).
+
+- **The game's usual unit selector, not a window of its own** (point 3012): its filters, its one sort button, its cards; it scrolls, so any number of mercs fits.
+- **A drawer at the left edge of the quest board** (point 3019): it slides in when a side quest's note is pressed and out when done, never standing in the middle. *Claude's:* from the left, as the notes are at the right and stay uncovered; 0.28 s in, 0.2 s out.
+- **What is irrelevant is dark** (point 3019): the whole board but the picked note, which glows gold, and in the selector the cards of those who cannot go (skill too low, hurt with the broken heart, on the squad with the seat's number). The other notes can still be pressed; that changes the drawer.
+- *Claude's:* it opens sorted by the asked skill. One thing is added to the cards of those who can go: a gold strip at the foot with what this merc earns, more for a higher level (v5's rule). A press on a card sends them and closes the drawer; the note then has a green tick and their face; pressed again, they stay home. There is no Send button. All is paid at End week and can be taken back until then (FT-114).
+- *Claude's:* at the drawer's foot the reroll (dice, 10 gold) and the XP the job gives.
+- **Captives** (a trained one is asked): the same drawer with the captives in it, stars in place of a skill's level; one not trained yet has the hourglass with its weeks, and a press puts it first in the training. **Goods:** nobody to choose, so a small drawer: the stock and how many weeks it lasts, before and after, and Deliver. Both are in the mock only, not painted.
+- *In the picture only:* names, levels and pays.
 
 
 ### The fort screen (6)
@@ -218,7 +256,7 @@ The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked f
 
 **End Week hangs under the bar at the top right (pts 2729, 2732), on this screen only:** a carved red board, 216 x 64, on two short iron chains, 26 px from the right edge, over the painting without a shade behind it; the goods column begins right under it; an opened goods list covers it. Code: `sign()` in E-0675 `mock/bar.py`, the board `sign-ew.png` by E-0673 `join5.py`, the column moved by [E-0677](../../experiments/E-0677-the-fort-screen-on-paper-concept-art-for-v6/README.md) `mock/column.py`.
 
-### The mid-quest screen (7)
+### The mid-quest screen (11)
 
 The quest's watched screen with its interface, for v6, accepted as the final concept art for this screen (pts 2126, 2128; pts 2117-2127; E-0633), drawn over the crypt quest's finals (section 4). The information is v5's (the route, the odds, the quest's mods, speed, Auto, pause, skip, the log; per merc HP, kills, damage dealt, injuries, the battle item; the loot); the look is new, in the fort's finish. Layout C of four researched ones (25 games, E-0633 `research-hud.md`): a see-through strip along the bottom with the three merc cards (face in the rarity look, name, HP as numbers, icon-number pairs for kills, damage and injuries, the item; no bars without a label, pt 2117), the loot and the win odds at its right; the quest's own title and the route rail at the top centre; the controls at the top-right; the quest's mods alone at the top-left. A merc the foes are weak to or resist shows a bookmark tab on its card's top edge, green "Weak" or red "Resists" with its damage type's icon (pt 2120).
 
@@ -231,6 +269,19 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 | `screens/midquest-5-boss-held-frame.jpg` | Just after, still held: the damage with CRIT, the boss bar shattering, the cut-in (pt 2122). |
 | `screens/midquest-6-move-cut-in.jpg` | The move cut-in on a big move, about a second: a diagonal band edged in the merc's rarity colour, the splash bursting out of it, the name and the move, the stage dimmed under it (pt 2124). |
 | `screens/midquest-7-merc-speaks.jpg` | A merc speaks at an important moment, here after a won fight in the robbers' woods with the fallen left lying: a plain cream parchment bubble over the speaker's head, its tail to him, above his health bar. Mercs speak after a fight, before a curio, never mid-strike (pt 2127). The woods squad: Nia (Epic, Weak: the bandits are weak to Fire), Oren, Torv. |
+| `screens/midquest-8-merc-goes-down.jpg` | A merc at 0 HP goes down (pt 3045): notes below. |
+| `screens/midquest-9-check-fails-prize-lost.jpg` | A check fails and its prize is lost (pt 3045): notes below. |
+| `screens/midquest-10-check-fails-injury.jpg` | A check fails and the merc who tried is hurt (pt 3045): notes below. |
+| `screens/midquest-11-quest-complete.jpg` | The quest is won (pt 3045): notes below. |
+
+**The quest moments (8 to 11), notes for the v6 implementor** (accepted, pt 3045; E-0699; the choices are *Claude's*). The screen, its places and its sizes are pictures 1 and 2's; only what is named here changes.
+
+- **A merc goes down:** for about a second the stage loses its colour but for the fallen merc and the blow, its edges dark red. The card tips and goes grey: "Down", 0 HP in red. The injury pops up above the card on a slip, its name and stars, and the bandage's count goes up; the win gauge falls to the new chance, amber under half. The merc lies there until the fight ends and stands again at the next stop with 1 HP (as v5). **v6 mercs have no lying frame:** it is the Surprised frame thrown back and tipped over by Godot.
+- **A check fails:** the spark dies in the iron short of the gold line, the iron cracks, "Failed" in red over the bar. The curio breaks in its own way (here the iron snaps and the forge goes out).
+  - **A prize lost:** its card tears and greys, in the band and in the strip at the bottom; the merc in the Sad frame.
+  - **A danger:** the stake is its icon, never a prize; the curio strikes the merc (Surprised frame), the damage over the head, the slip with the injury above the card. A danger to the whole squad, or one that weakens it, has no picture of its own: the same bar, that danger's icon, the effect on every merc.
+- **Quest complete:** everybody in the Celebrate frame, the boss lying, the hoard open and lighting the hall, the words on a red banner clear of every face. Every stop of the route is gold, the loot bright, the buttons at the top right gone; "Continue" stands where the win gauge was and leads to the homecoming (`loot/quest-end.jpg`). A lost quest has no picture (pt 2389).
+- *In the pictures only:* the injuries, the amounts and the "2/8" on picture 10; there the slip touches Hesk's axe, in the game it covers nobody.
 
 ### End the week? (2): notes for the v6 implementor
 
@@ -388,6 +439,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The goods column is hidden in both** (pt 2795).
 - **Build shows a bare fort** (pts 2794, 2799): no people, decorations, banners, lanterns or stairs. Pick a sign and its places turn green with a ghost of the room, the others say why not; or press a "+" first and the shelf shows what fits. While nothing is picked, every place that can be opened shows "Add" (above ground) or "Dig" (below) with its price; they are hidden while a building or room is picked (so the painting has none).
 - **The shelf** holds one family at a time, the building meant to be built first at the left (pt 2795); no hint lines.
+- **A warning when nobody can work in it** (pt 2963, FT-148): before a building with a Job is built and nobody in the company may take that Job, the game says so and names the missing skill; not drawn.
 - **A room is moved** by pressing it, then a green one; the drape falls over both (pt 2828).
 - **Demolishing is rare** (pts 2721, 2855; FT-139): a building pressed, or an empty place, has a small demolish button beside the question at the top right, asked once more in red. A building leaves its empty foundation; that can go when nothing stands on it. *The Gate and the last Dormitory stay (Claude's).* No animation is needed; one is welcome in v6, without concept art. The painting does not show the button.
 - **Decorate hides the people only**; each room wears its building's icon at its top left, no name (pt 2794).
@@ -437,6 +489,26 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **A room pressed:** its toggles large in the goods column's place, every strength, what each takes a week, what is left; one not bought is bought there.
 - **A card from the row** can be dropped into a room here too.
 
+### The title screen, a new company and its opening story: notes for the v6 implementor
+
+![The title screen](../img/concept-art/screens/title.jpg)
+
+| Picture | What it shows |
+|---|---|
+| ![The story and how hard](../img/concept-art/screens/start-1-story.jpg) `screens/start-1-story.jpg` | The story and how hard |
+| ![You](../img/concept-art/screens/start-2-roll.jpg) `screens/start-2-roll.jpg` | You: roll |
+| ![You](../img/concept-art/screens/start-3-create.jpg) `screens/start-3-create.jpg` | You: create from scratch. The idea only: its interface is the clickable mock |
+| ![The companions](../img/concept-art/screens/start-4-companions.jpg) `screens/start-4-companions.jpg` | The companions, with every fact |
+| ![Home on the map](../img/concept-art/screens/start-5-home.jpg) `screens/start-5-home.jpg` | Home on the map, a colour woodcut |
+| ![Name and flag](../img/concept-art/screens/start-6-flag.jpg) `screens/start-6-flag.jpg` | Name and flag |
+| ![Look it over and begin](../img/concept-art/screens/start-7-begin.jpg) `screens/start-7-begin.jpg` | Look it over and begin: no dice, a ribbon marks your avatar |
+| ![The opening story](../img/concept-art/screens/start-8-opening-story.jpg) `screens/start-8-opening-story.jpg` | The opening story, a popup when the first week opens |
+
+- **The rules are in [new-company.md](new-company.md):** steps, then a last page to confirm (2941). The story's text stands there too.
+- **Creating from scratch: the mock decides** (the page's tab "Create: click it"; E-0694 `mock/`), the painting shows only the idea (2954: "create from scratch is whatever").
+- **People stand on cards with their own background,** never cut out (2941). **The player's own merc wears the ribbon "Your avatar"** (2943).
+- **The opening story's three travellers are seen from behind,** so they fit whoever was rolled *(Claude's)*.
+
 ### The fort's animations: notes for the v6 implementor
 
 ![A new place on top](../img/concept-art/screens/build-anim-1-new-place.jpg)
@@ -455,7 +527,7 @@ The storyboards show the look, the playable versions the movement and its timing
 - **To draw for the game, shared by every room:** the drape, a pickaxe, the raw hole. In the playable versions these are stand-ins made by code.
 - Build hides the people, so nobody is seen; the tools move by themselves.
 
-### The other building screens (11), the rooms and the cells
+### The other building screens (12), the rooms and the cells
 
 **The core concept art for the inside of buildings (pt 2750): the pictures below, all on paper.** Four kinds of sheet, one frame ("The production buildings on paper"):
 
@@ -496,6 +568,7 @@ What the other buildings add:
 | `screens/building-16-training-hall.jpg` | The Exercise Yard's layout for mercs. |
 | `screens/building-17-infirmary.jpg`, `building-17-infirmary-bed.jpg` | The Tavern's screen with two groups of places, Doctors and Patients (pt 2746). A patient's card: the injury that heals this week large, the next small, the fee. A press on a free bed lists the injured. |
 | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
+| `screens/building-19-arsenal.jpg` | The 22 battle items, unlocked or locked, read only (pt 2993; pt 2970; E-0697). |
 
 ### The Market: notes for the v6 implementor
 
@@ -525,7 +598,20 @@ What the other buildings add:
 - *Claude's, not ruled on by itself:* the Market's building keeps its own screen, and the menu opens from a button there (whether a press on the building should open the menu at once was asked, not answered).
 - **In the pictures only:** the stocks and uses are one example; standing in: the tier I room, the storehouse engraving (FT-141), the strips (FT-136); the top bar's gold and season do not follow the example.
 
-### Opening an unknown: the reveal screen, who stays, the covers of mercs, captives and relics, and the foyer (25)
+### Fortune, where everything unopened waits (1): notes for the v6 implementor
+
+![Fortune](../img/concept-art/opening/fortune.jpg)
+
+Accepted (points 2955 to 2957; E-0695). v5's Unknowns shelf and the Warehouse's Lootboxes tab in one; the player reads **Fortune** (never "Unknowns"), and a lootbox is a **treasure chest** (FT-081).
+
+- **A page of its own** (point 2947), not a popup: clean paper under the top bar, a carved strip at each edge, the round cross.
+- **The title:** a red and ochre wheel of fortune with a crown, also the page's icon in the menu (E-0695 `raw/pics/wheel-2.png`), "Fortune", and at the top right a sepia woodcut: a procession with a chest walks to a great wheel, one climbs, one falls (`raw/pics/frieze3.png`).
+- **Recruits, captives, relics and treasure chests are mixed in one row** (point 2956). The five that open next are the big cards, as one opening is at most five (point 2356); the rest wait below as small cards. **"Open 5"** opens the five on the reveal screen.
+- **A card:** the covered figure (`v6/covers`) or the closed chest (`lootbox/boxes/`) on the rarity card, its stars, its leans as icon and chance, and at the foot where it comes from (point 2685): quest, building, faction, Prestige, an event. A relic and a chest have no leans. **No level** (point 2957), no word for the kind.
+- *Claude's:* the best stand first; a press on any card opens it alone; the board says how many it opens ("Open 3"); more than about six in the lower row become "+9". With nothing waiting, the woodcut alone.
+- **Open, for the designer:** where on the fort it opens from *(proposed: its icon with the number in the left menu, and the covered strangers standing in the Gate's room)*; whether a chest still needs the Warehouse (point 2381).
+
+### Opening an unknown: the reveal screen, who stays, the covers of mercs, captives and relics, and the foyer (28)
 
 Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN). **To add (point 2685): every unknown says where it comes from** (the quest by name, a lootbox, a Prestige step, a gift), where they wait, on the reveal and in Who stays; the pictures below do not show it yet. A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers, the outline and the place (the foyer, pt 2298).** Six foyers, because v6 has six tiers (pt 2303). **The reveal screen is accepted too (pt 2365; drawn for at most five, pts 2356, 2362), its rules below the table, and so is the page after it, where the player decides who stays (pt 2332).** The mock's motions and scripts for the session that builds it: [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md), "Handover".
 
@@ -537,6 +623,9 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 | ![reveal 4](../img/concept-art/opening/reveal-4-four-star-relic.jpg) `opening/reveal-4-four-star-relic.jpg` | A 4-star relic's card, with its bonuses |
 | ![reveal 5](../img/concept-art/opening/reveal-5-five-star-recruit.jpg) `opening/reveal-5-five-star-recruit.jpg` | A 5-star recruit's card, the same, grander, in gold |
 | ![reveal 6](../img/concept-art/opening/reveal-6-end.jpg) `opening/reveal-6-end.jpg` | The end: all five side by side, their lines above them, a card of facts under each |
+| ![chest 1](../img/concept-art/opening/reveal-chest-1-before.jpg) `opening/reveal-chest-1-before.jpg` | With a treasure chest among the five (pt 2961): it stands closed in the row; the button is "Open all" |
+| ![chest 2](../img/concept-art/opening/reveal-chest-2-burst.jpg) `opening/reveal-chest-2-burst.jpg` | A 3-star chest bursts with the others below 4 stars; its finds fly up on loot cards |
+| ![chest 3](../img/concept-art/opening/reveal-chest-3-end.jpg) `opening/reveal-chest-3-end.jpg` | The end: the open chest, its loot cards under it |
 | ![stays 1](../img/concept-art/opening/stays-1-recruit.jpg) `opening/stays-1-recruit.jpg` | Who stays, on paper: a recruit's full card, Dismiss or Hire; everybody waiting in the list, recruits and captives together |
 | ![stays 2](../img/concept-art/opening/stays-2-captive.jpg) `opening/stays-2-captive.jpg` | The same page on a captive: Let go or Capture |
 | ![stays 3](../img/concept-art/opening/stays-3-marked.jpg) `opening/stays-3-marked.jpg` | Some are marked to leave when the week ends; the button is Undo |
@@ -557,6 +646,7 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 - **Below 4 stars: a small plate only,** edged in the rarity colour: the name, the stars, and every skill as an icon with its number (most mercs have 3 or 4). A relic's plate shows its bonuses. Plates stand under the feet, so no face or foot is covered.
 - **4 and 5 stars: the big card.** A person: the framed splash at the left; at the right the sprite, in its talk pose, with the greeting in a bubble over the head, and under it everything Who stays shows: name, stars, recruit or captive, race, gender, every trait, every skill, the five attributes, the attack, the main skill and its attribute lit. A relic: its picture on parchment, name, stars, bonuses. The burst fills the hall, gold leaf for 5 stars.
 - **The end: an info card under each,** edged in the star's colour: name, stars, recruit or captive, race, gender, every trait, the main skill lit, the other skills as icons with numbers, the five attributes; a relic's card is short, only its bonuses. Each person's greeting in a bubble over the head. Tested with 8 traits, 6 skills, the longest name and line. No button but the back arrow.
+- **Treasure chests are opened here too, among the five (pts 2956, 2959, 2961).** They wait closed in the row (`lootbox/boxes/`) with the stars over them and the rarity's outline and light. **What a chest holds comes on loot cards, the band in each find's rarity colour,** never on the dark plate or card of a person or relic: gold with its amount, a find with its name and stars. Below 4 stars the chest bursts at the same moment as the others and its cards fly up over it; at the end they stand under the open chest. A chest of 4 or 5 stars waits its turn among the 4 and 5 stars and plays its own opening ([The lootbox](#the-lootbox-notes-for-the-v6-implementor-ft-118)), then takes its place in the row. The button reads **"Open all"** (was "Uncover all"). *Claude's:* with three finds the cards are narrower, side by side; a covered find goes back to wait on Fortune.
 - **The order** (*Claude's*): everyone below 4 stars at the same moment, then the 4 stars, then the 5 stars, one after another; a click ends a card.
 - **Nothing is decided here:** no hire, dismiss, wage, gold or tick. No "Go to ..." buttons (pt 2362); relics are simply kept.
 
@@ -718,6 +808,7 @@ Accepted (pt 2381):
 | ![open-9-one-star-only-gold](../img/concept-art/lootbox/open-9-one-star-only-gold.jpg) `lootbox/open-9-one-star-only-gold.jpg` | One star: a crate with only gold |
 
 **The rules**
+- **Changed since: it waits on [Fortune](#fortune-where-everything-unopened-waits-1-notes-for-the-v6-implementor) and opens there with the others, up to five together (points 2949, 2956);** what follows on the Warehouse's list and "one at a time" is older.
 - **A won box waits;** the player opens it by hand, one at a time (pts 2356, 2366). v5 opened it the moment it was won. Its star is known, its contents are not shown before it is opened. **Opening needs the Warehouse** (pt 2381): a box won before it stands waits until it does.
 - **The list is a tab of its own on the Warehouse's screen, Lootboxes** (pts 2373, 2381, "for now"), with the number waiting on it: a row a box, each box's picture, its stars and "Open". Usually there are one to three, so few must look right, and many must scroll.
 - **"Open" goes to the fort's foyer** (the foyer of the Gate's tier, as for recruits and relics) and plays the opening there; the back arrow returns to the list, without that box.
@@ -767,7 +858,7 @@ One loot card, two sizes, wherever the player sees loot (D-1103 points 2383, 238
 | ![any other prize](../img/concept-art/loot/any-other-prize.jpg) `loot/any-other-prize.jpg` | A prize from elsewhere (Prestige, an event, a request): one card over the screen the player is on, where it came from above it, "Take" |
 
 - **The small card:** cream parchment, taller than wide, the painted band and the wash in the rarity's colour ([ui-language.md](ui-language.md) section 2; a good's card has the border only, plain paper inside, pt 2863), the picture, and at the foot the count (goods) or the stars. No name; it shows on hover. A "+" tier's band is striped as everywhere.
-- **Where it stands:** on every quest notice and the picked quest's notice, in assignment's summary, in the mid-quest strip, as the stake of a check, beside the gold in the end of week's quest.
+- **Where it stands:** on every quest notice and the picked quest's notice (no longer in assignment's summary, pt 2971), in the mid-quest strip, as the stake of a check, beside the gold in the end of week's quest.
 - **Gold is a plain coin with its number, never a small card;** on large cards it has the grey band. Favour keeps its round faction emblem.
 - **A captive, recruit or relic is always under its cover,** never a face; only a runaway thrall, whom the company knows, shows the face.
 - *Claude's:* the band of a unit or a lootbox is its star's colour, as on the covers and the boxes; of anything else its rarity tier (`Drop.tier`), so a 2-star item can be blue.
@@ -846,12 +937,12 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**The key screens still missing, in order (pt 2879):** (1) ~~End the week?, with the Week plan merged into it~~ done (pt 2899), and the report after it, with and without thralls (pts 2932, 2944); (2) the panorama round the fort: one country in four seasons and two or three others, the rest as instructions; (3) the goals, at the top right and their page; (4) battle items: one for a merc, and the Arsenal; (5) talking with a unit; (6) tickets waiting; (7) the side quest's window, from E-0641's mock; (8) the quest moments, one storyboard: a merc goes down, a failed check, "Quest complete"; (9) **a new company, NEXT:** its system is accepted (pt 2925), see [new-company.md](new-company.md), "For the concept art". **Now too: the title screen** (pt 2943, E-0694). **Later:** the company history. The rest of the [directory](concept-art-directory.md) is minor.
+**The key screens still missing, in order (pt 2879):** (1) ~~End the week?, with the Week plan merged into it~~ done (pt 2899), and the report after it, with and without thralls (pts 2932, 2944); (2) the panorama round the fort: one country in four seasons and two or three others, the rest as instructions; (3) the goals, at the top right and their page; (4) ~~battle items: one for a merc, and the Arsenal~~ done (pt 2993, E-0697); (5) ~~talking with a unit~~ postponed until v6 is released (pt 3050, FT-154); (6) ~~tickets waiting~~ done, Fortune (pt 2956), and the reveal with treasure chests (pt 2961); (7) ~~the side quest's window~~ done (pt 3024, E-0698); (8) ~~the quest moments: a merc goes down, a failed check, "Quest complete"~~ done (pt 3045, E-0699); (9) ~~a new company, the title screen and the opening story~~ done (pt 2954, E-0694). **Later:** the company history. The rest of the [directory](concept-art-directory.md) is minor.
 
 **Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2365) and the page where the player decides who stays (pt 2332) are accepted. So is the relic page (pt 2351, E-0657). So is the lootbox (E-0647), opened by hand, one at a time (pt 2366): accepted (pts 2379, 2381). So are loot on cards everywhere and the rarity colours on the quest screens (pt 2386, E-0661). So are the Prestige screens (pt 2403, E-0662). So is a unit's own page (pt 2486, E-0663). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw: the [directory](concept-art-directory.md) has the whole list;** here only the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
-0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.
+0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from the unit selector, sliding in over the board (pt 3024, E-0698). Item done.
 1. **More rooms built from their layers,** the two accepted (pt 1917) as the pattern: their room images as sections with depth where it fits, their own room foregrounds, at varied tiers.
 2. **The T1 and T2 sets** of shared pieces (facade, stair, walkway, rail, decorations) as cut-out sheets; T3 and T4 exist.
 3. The dark silhouettes stay, part of the sprites (pt 2337). **Open, not raised by the designer:** the worker placement pictures (pt 1900, Detail 8) were shown without a verdict.

@@ -1,0 +1,11 @@
+"""The accepted Fortune page: page-f, its fifth card's upper right corner without the tag from page-f2, the frieze drawn again (frieze3) printed into its clean paper -> raw/pics/fortune.png"""
+import os, numpy as np; from PIL import Image, ImageFilter
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = (1672, 941); K = 1672 / 1920; o = lambda f: Image.open(f'raw/pics/{f}.png').convert('RGB').resize(W, Image.LANCZOS); a, b = o('page-f'), o('page-f2')
+d = np.abs(np.asarray(a).astype(int) - np.asarray(b)).mean(2); t = np.argwhere(d[185:300, 1440:1600] > 45); y0, x0 = t.min(0) + (185, 1440); y1, x1 = t.max(0) + (185, 1440); print('tag', x0, y0, x1, y1, len(t))
+m = Image.new('L', W, 0); m.paste(255, (1498, 191, 1582, 238)); m = m.filter(ImageFilter.GaussianBlur(3)); A = np.asarray(a).astype(float); g = np.asarray(m) > 0; ring = g & (d < 14); s = np.median(A[ring], 0) - np.median(np.asarray(b).astype(float)[ring], 0); print('shift', s, 'corner diff', d[g].mean()); b = Image.fromarray(np.clip(np.asarray(b) + s, 0, 255).astype('u1')); a.paste(b, (0, 0), m)
+# the head: clean paper under the old frieze, the new one multiplied in
+A = np.asarray(a).astype(float); X0, Y0, X1, Y1 = 800, 52, 1536, 175; p = np.median(A[60:160, 640:840].reshape(-1, 3), 0); ink = A[Y0:Y1, X0:X1].min(2) < p.min() - 26; c = np.where(ink.any(0))[0]; r = np.where(ink.any(1))[0]; print('old frieze', c[0] + X0, r[0] + Y0, c[-1] + X0, r[-1] + Y0, 'paper', p)
+f = Image.open('mock/i/frieze.webp').convert('RGB'); w = c[-1] - c[0] + 1; h = round(w * f.height / f.width); f = f.resize((w, h), Image.LANCZOS); bx, by = c[0] + X0, r[-1] + Y0 - h + 1; print('new', bx, by, w, h)
+P0 = Image.new('RGB', W, tuple(int(v) for v in p)); tex = a.crop((560, 48, 840, 172)); m = Image.new('L', W, 0); box = (bx - 8, max(45, by - 6), bx + w + 6, r[-1] + Y0 + 5); m.paste(255, box); cover = a.copy()
+for x in range(box[0] - 20, box[2] + 20, 280): cover.paste(tex if (x // 280) % 2 else tex.transpose(Image.FLIP_LEFT_RIGHT), (x, 48))
+a.paste(cover, (0, 0), m.filter(ImageFilter.GaussianBlur(2))); A = np.asarray(a).astype(float); F = np.asarray(f).astype(float) / 255; yy = max(by, 45); A[yy:by + h, bx:bx + w] *= F[yy - by:]; Image.fromarray(A.astype('u1')).save('raw/pics/fortune.png')

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goals that teach the game</title>
+<meta name="claude:search" content="Design proposal for the goals that teach a fantasy company management game: fifteen families, each a tree of paths mostly with two to five steps that open one another and pay points for making your own character in later games. The trees can be played through; a checklist shows where every feature of the game is taught; the rules and other games are on further tabs.">
+<style>
+@font-face{font-family:Mw;src:url(mw.woff2);font-weight:300 900}
+:root{--pa:#f6ead0;--sh:#fdf6e6;--ink:#2f2015;--so:#6b5238;--ln:#b99a68;--gr:#0c5c3a;--go:#8a5a0c;--on:#175650;--onink:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--pa:#1d1610;--sh:#2a2018;--ink:#f3e6cc;--so:#c9b08a;--ln:#6f5838;--gr:#7fd0a4;--go:#efb95a;--on:#2b7a72}}
+:root[data-theme=dark]{--pa:#1d1610;--sh:#2a2018;--ink:#f3e6cc;--so:#c9b08a;--ln:#6f5838;--gr:#7fd0a4;--go:#efb95a;--on:#2b7a72}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--pa);color:var(--ink);font:400 17px/1.5 Mw,Georgia,serif;font-variant-numeric:lining-nums}
+main{max-width:1240px;margin:0 auto;padding:26px 20px 80px}h1{font-size:34px;line-height:1.15;margin:0 0 4px}h2{font-size:23px;margin:34px 0 8px}p{margin:8px 0;max-width:72ch}a{color:var(--gr)}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--go);outline-offset:2px}[hidden]{display:none!important}
+.so{color:var(--so)}.y{color:var(--gr);font-weight:700}.m{color:var(--go);font-weight:700}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tabs button{border:2px solid var(--ln);background:none;border-radius:8px;padding:9px 14px;font-weight:700}.tabs [aria-selected=true]{background:var(--on);border-color:var(--on);color:var(--onink)}
+.ov{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}.ov li{display:grid;grid-template-columns:190px 1fr 290px;gap:4px 20px;padding:11px 0;border-bottom:1.5px solid var(--ln)}.ov b{font-size:20px;line-height:1.3}.ov a{color:inherit;text-decoration-color:var(--ln)}
+.bar{position:sticky;top:0;z-index:3;background:var(--pa);display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:10px 0;border-bottom:2px solid var(--ln)}.bar button{border:2px solid var(--ln);background:var(--sh);border-radius:8px;padding:9px 14px;font-weight:700;min-height:44px}.bar [aria-pressed=true]{background:var(--on);border-color:var(--on);color:var(--onink)}.bar output{font-weight:700;font-size:19px}
+.fam{padding:8px 0 20px;border-bottom:2px solid var(--ln);scroll-margin-top:80px}.fam h2{margin:16px 0 2px}.fam>p{margin:0 0 12px}.fam>.tr{margin:0 0 4px;color:var(--gr)}.ov .un{font-size:16px;color:var(--gr)}
+.tree{overflow-x:auto;padding:4px 4px 10px}.nd{display:flex;align-items:flex-start}.tree>.nd+.nd{margin-top:12px}.kids{display:flex;flex-direction:column;gap:10px;margin-left:42px;position:relative}
+.kid{position:relative}.kid::before{content:"";position:absolute;left:-22px;top:26px;width:22px;border-top:3px solid var(--ln)}.kid::after{content:"";position:absolute;left:-22px;top:0;bottom:-10px;border-left:3px solid var(--ln)}.kid:first-child::after{top:26px}.kid:last-child::after{bottom:auto;height:26px}.kid:first-child:last-child::after{display:none}.kids::before{content:"";position:absolute;left:-42px;top:26px;width:22px;border-top:3px solid var(--ln)}
+.card{flex:none;width:205px;min-height:56px;text-align:left;background:var(--sh);border:2px solid var(--ln);border-radius:9px;padding:9px 12px;font-size:15px;line-height:1.35}.card b{display:block;font-size:17px;line-height:1.25;margin-bottom:3px}.card ul,.card ol{margin:4px 0 0;padding:0 0 0 19px}.card li{margin:3px 0}.card.hard{border:4px solid var(--go)}.card .mo{color:var(--gr);font-style:normal;margin:2px 0 4px}.card .pt{color:var(--so);font-weight:700;font-style:normal;margin:0}.card small{display:block;font-size:15px;font-style:italic;margin-top:4px}
+.play .card{cursor:pointer;border-color:var(--on)}.play .card.hard{border-color:var(--go)}.play .card.shut:not(.hard){border-color:var(--ln)}.play .card.done{border-color:var(--gr);background:none}.play .card.done{position:relative}.play .card.done::after{content:"✓";position:absolute;right:7px;bottom:3px;color:var(--gr);font-weight:800}.play .card.shut{border-style:dashed;background:none;color:var(--so);cursor:default}
+.ck small{display:block;font-size:16px;line-height:1.45;color:var(--so)}.st+.st{margin-top:7px}.ck{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}.ck li{display:grid;grid-template-columns:230px 1fr;gap:2px 20px;padding:8px 0;border-bottom:1px solid var(--ln)}
+ul.r{list-style:none;margin:0;padding:0;border-top:2px solid var(--ln)}ul.r li{display:grid;grid-template-columns:250px 1fr 90px;gap:4px 18px;padding:12px 0;border-bottom:1.5px solid var(--ln)}ul.r b{font-size:19px;line-height:1.3}ul.r.g li{grid-template-columns:250px 1fr}
+@media(max-width:820px){.ov li,.ck li,ul.r li,ul.r.g li{grid-template-columns:1fr}.bar{position:static}}
+</style></head><body><main>
+<h1>Goals that teach the game</h1>
+<p class="so">Fifteen families. Each is a tree of paths, like “The first quest”, mostly with two to five steps. They are a tutorial first and achievements second. A finished path pays points for your own character in later games, and opens the next ones.</p>
+<div class="tabs" role="tablist"></div>
+
+<section data-t="The families">
+<ul class="ov" id="ov"></ul>
+<h2>Their trees</h2>
+<p>“Unlocked” is when a family stands in the menu. “Appears” is when the game opens a card by itself; most cards wait in the menu. Hard paths have a thick gold edge. In the second view, press a path to finish it, and see how much a player has in front of them. There, a path is open once the one before it is done.</p>
+<div class="bar"><button id="va">Show everything</button><button id="vp">Play from week 1</button><output id="out"></output></div>
+<div id="trees"></div>
+</section>
+
+<section data-t="What each path explains" hidden>
+<p>Each step, and under it the rule its card must make clear.</p>
+<div id="taught"></div>
+<h2>Not taught by a path</h2><ul class="ck" id="rest"></ul>
+</section>
+
+<section data-t="The rules" hidden>
+<p class="so">“Yours” is what you have ruled; “mine” is Claude’s proposal.</p>
+<ul class="r" id="rules"></ul>
+</section>
+
+<section data-t="Other games" hidden>
+<ul class="r g">
+<li><b>Conan Exiles, before 2023</b><span>Ten <a href="https://guides4gamers.com/conan-exiles/articles/the-exiles-journey/">chapters</a> of about ten steps, done in any order. Players remember it as <a href="https://forums.funcom.com/t/journey-revamp-feedback-first-impressions/221709">simple and unobtrusive</a>, and some asked for <a href="https://forums.funcom.com/t/possible-return-of-the-old-journey-step-system-with-age-of-heroes-update/263696">its return</a>. <span class="y">Taken: any order.</span></span></li>
+<li><b>Conan Exiles, since 2023</b><span>About 48 cards (counted from <a href="https://conanexiles.fandom.com/wiki/Category:Journey_Steps">its wiki’s list</a>, so roughly), most with 4 to 13 steps; the first has 25. A card for each theme, with its steps in a row and small rewards. New players learn the game better from it. The complaints: <a href="https://forums.funcom.com/t/journey-revamp-feedback-first-impressions/221709">what you did before picking the card does not count</a>, steps must go in order, and only the one card you picked moves. <span class="y">Taken: a card for each theme. Left out: all three complaints.</span></span></li>
+<li><b>Against the Storm</b><span><a href="https://wiki.hoodedhorse.com/Against_the_Storm/Deeds">Deeds</a>: a list that stays with you from game to game, each paying something for later games. <span class="y">Taken: kept for good.</span></span></li>
+<li><b>Terraformers</b><span>Reaching <a href="https://techraptor.net/gaming/guides/terraformers-guides-guide-hub">a quarter of a game's goals</a> opens starting bonuses for the next one, even if that game was lost. <span class="y">Taken: the next start gets better.</span></span></li>
+<li><b>Fallout Shelter</b><span><a href="https://www.gamepressure.com/falloutshelter/objectives/z17a90">Three goals at once</a>, always, dealt by chance. Good for a phone, but it teaches nothing in particular. <span class="y">Left out.</span></span></li>
+</ul>
+</section>
+</main>
+<script>{
+const $=q=>document.querySelector(q)
+/*DATA*/
+const RULES=[
+['Families of paths','Each family is a tree. A path has two to five steps, one has seven, one nine.','yours'],
+['Some paths go in any order','Numbered steps build on one another. The others, like “Well prepared”, are done in any order, and their card says so. Either way, a step done early counts.','yours; which ones: mine'],
+['A tutorial first, achievements second','Every step teaches something the player needs to play well. It is never tedious: nothing is counted or repeated, and no step is done by itself.','yours'],
+['No step forces a way to play','A step says “any Prestige building” or “any good of tier II”, never which one. A building is named only when there is no other for the job, like the Prison.','yours; the wording mine'],
+['Unlocked: it stands in the menu','Each family has its own moment to unlock. Inside a family, a path is unlocked when the one before it is done. Healing, raids and runaways are unlocked only when they first happen.','yours; most moments mine'],
+['Appears: the game opens the card','Only when something is needed, or comes for the first time. The first time somebody could level up but lacks Morale, the Morale card opens. The first time you lack a good, the Market’s card opens. It happens once, and never for a completed path. A card that appears early is unlocked with it.','yours; the other moments mine'],
+['The first quest is active at once','A new game starts with it on screen.','yours'],
+['Up to five active goals','They stand at the top right with their steps, and pressing one opens its card. A card that comes up becomes active if there is room. The player can put any goal there, or take it away.','yours; how they get there: mine'],
+['One card at a time','If two moments come in the same week, the second card waits for the next week.','mine'],
+['A finished path opens the next','In week 1 there are two: “The first quest” and “Introduction to Fame”.','yours; which two: mine'],
+['Goals are the achievements','There is no second list. The hard paths do that job best.','yours'],
+['Points','You start with 40. Every path pays 3, hard or not. Any 20 paths bring you to your target of 100, and all '+P.length+' to '+(40+PAY*P.length)+'. So nobody has to keep thralls to reach 100.','the same for all: yours; 3: mine'],
+['A path pays once','Its points count in every later playthrough.','yours'],
+['Every step counts, also when it was done before','The game remembers every deed from week 1. Build a Prison before its path is open, and that step is already done when the path opens. If all its steps are done, it pays at once.','yours'],
+['Steps stay done in every later playthrough','Not only finished paths, but single steps too. A path begun in one company goes on in the next, and the tree stays as open as you left it.','yours'],
+['The paths never lock the game','Everything can be built and done without its path.','mine'],
+['A menu of its own','An icon in the left column. Each family explains its subject: what Prestige is, and what you need it for.','yours'],
+['Show me','A button at the goal goes to the right place and lights it up.','mine'],
+['One event stays','The first autumn’s event still explains winter, and brings up “The first winter”.','yours']]
+const N=Object.fromEntries(P.map(p=>[p[0],p])),fam=p=>p[0][0],FN=Object.fromEntries(FAM.map(f=>[f[0],f[1]])),done=new Set;let play=false
+const ne=p=>p[2]?p[2].split(' '):[],up=p=>ne(p)[0],pt=p=>PAY,open=p=>ne(p).every(i=>done.has(i)),roots=k=>P.filter(p=>fam(p)===k&&(!up(p)||N[up(p)][0].charAt(0)!==k)),TR=Object.fromEntries(FAM.map(f=>[f[0],f[3]])),BY=Object.fromEntries(FAM.map(f=>[f[0],f[4]]))
+const node=p=>{const o=open(p),d=done.has(p[0]);const al=ne(p).slice(1).map(i=>`<small>also needs “${N[i][1]}”</small>`).join('');if(play&&!o)return `<div class="nd"><button class="card shut ${p[3]?'hard':''}" disabled><b>${p[1]}</b>${p[3]?'<small class="pt">Hard, 3 points</small>':''}not open yet${al}</button></div>`
+ const k=P.filter(x=>up(x)===p[0]&&fam(x)===fam(p)),out=[...new Set(P.filter(x=>up(x)===p[0]&&fam(x)!==fam(p)&&BY[fam(x)]).map(x=>FN[fam(x)]))]
+ return `<div class="nd"><${play?'button data-i="'+p[0]+'"':'div'} class="card ${d?'done':''} ${p[3]?'hard':''}"><b>${p[1]}</b><small class="pt">${p[3]?'Hard, ':''}${pt(p)} points</small>${p[6]?`<small class="mo">${p[7]?'Unlocked and appears':'Appears'}: ${p[6][0].toLowerCase()+p[6].slice(1)}</small>`:''}${p[5]?'<ol>':'<small class="any">In any order:</small><ul>'}${p[4].map(s=>`<li>${s[0]}</li>`).join('')}${p[5]?'</ol>':'</ul>'}${play?'':al}${out.length?`<small>also opens ${out.join(', ')}</small>`:''}</${play?'button':'div'}>${k.length?'<div class="kids">'+k.map(x=>'<div class="kid">'+node(x)+'</div>').join('')+'</div>':''}</div>`}
+function draw(){
+ $('#trees').className=play?'play':'';$('#va').setAttribute('aria-pressed',!play);$('#vp').setAttribute('aria-pressed',play)
+ $('#trees').innerHTML=FAM.map(f=>{const r=roots(f[0]),shut=play&&!r.some(open);return `<div class="fam" id="f-${f[0]}"><h2>${f[1]}</h2><p class="tr"><b>Unlocked:</b> ${f[3][0].toLowerCase()+f[3].slice(1)}</p>${shut?'':`<p class="so">${f[2]}</p>`}${shut?'':'<div class="tree">'+r.map(node).join('')+'</div>'}</div>`}).join('')
+ const o=P.filter(p=>open(p)&&!done.has(p[0])).length;$('#out').textContent=play?`${40+P.reduce((a,p)=>a+(done.has(p[0])?pt(p):0),0)} points · ${o} open now`:P.length+' paths, '+P.reduce((a,p)=>a+p[4].length,0)+' steps'}
+$('#va').onclick=()=>{play=false;draw()};$('#vp').onclick=()=>{play=true;done.clear();draw()}
+$('#trees').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const i=b.dataset.i,x=b.closest('.tree').scrollLeft,f=fam(N[i]);done.has(i)||done.add(i);draw();const t=$('#f-'+f+' .tree');t.scrollLeft=x;$(`[data-i="${i}"]`).focus({preventScroll:true})}
+$('#ov').innerHTML=FAM.map(f=>`<li><b><a href="#f-${f[0]}">${f[1]}</a></b><span>${f[2]}</span><span>${P.filter(p=>fam(p)===f[0]).length} path${P.filter(p=>fam(p)===f[0]).length>1?'s':''}<br><b class="un">${f[3]}</b></span></li>`).join('')
+$('#taught').innerHTML=FAM.map(f=>`<h2>${f[1]}</h2><ul class="ck">${P.filter(p=>fam(p)===f[0]).map(p=>`<li><b>${p[1]}</b><div>${p[4].map(s=>`<div class="st">${s[0]}${s[1]?`<small>${s[1]}</small>`:''}</div>`).join('')}</div></li>`).join('')}</ul>`).join('')
+$('#rest').innerHTML=REST.map(r=>`<li><b>${r[0]}</b><span>${r[1]}</span></li>`).join('')
+$('#rules').innerHTML=RULES.map(r=>`<li><b>${r[0]}</b><span>${r[1]}</span><span class="${r[2]==='mine'?'m':'y'}">${r[2]}</span></li>`).join('')
+const S=[...document.querySelectorAll('section')],T=$('.tabs');T.innerHTML=S.map((s,i)=>`<button role="tab" aria-selected="${!i}">${s.dataset.t}</button>`).join('')
+T.onclick=e=>{const k=[...T.children].indexOf(e.target);if(k<0)return;S.forEach((s,i)=>{s.hidden=i!==k;T.children[i].setAttribute('aria-selected',i===k)})}
+draw()
+}</script></body></html>

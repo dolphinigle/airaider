@@ -87,12 +87,12 @@ export { buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap,
 export {
   SHORTAGE_RULE, LIFT_NODE, PORTIONS_NAME, TOGGLE_LIFT, SUPPLIES_NAME, nodeRecipes, recipeText, recipeViews, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, goodLevel, levelCap, levelText, accessLock, accessView, goodAccess, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, researchId, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, floorSteps, autoKeys, AUTO_WHAT, autoChoices, topUpFor, projectDims,
   researchOpen, servedItems, shortOf, treeOf, unlockedGoods, NEED_OF, AUTO_NODE, BEDS_NODE, PLACE_NODE, hasPlaceNode, isPlaceNode, placeBuyName, placeName, placeShut, workJob, autoNodeCost, autoNodeName, autoNodeReady, autoOn, autoKeyOn, autoLevel, autoFloor, autoPrio,
-  boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost,
+  goodsOf, nodeCost,
 } from './base';
-export type { BoostView, RecipeView } from './base';
+export type { RecipeView } from './base';
 // D-0462: the Research outline both UIs draw (read only)
-export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './base';
-export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './base';
+export { RESEARCH_GROUPS, RESEARCH_ORDER, foldText, groupLabel, researchOutline, treeView } from './base';
+export type { NodeView, OutlineGroup, OutlineRow, TierView } from './base';
 export { dropWords, questTier, rewardText } from './quest';
 export { checkChance, checkPreview, gateChance, packOf, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questWp, packWp, questGold, questValue, rewardBudget, questDrops, lineGold, checkStakeText, hazardText, hazardOf, placeText, roomName, questLocation, atHome, questDir, HOME_LINE, HOME_BACK, weatherWord, bossShare, nodeWords, squadSize, worldSquad, cardSize, targetingOpen, worldView, hardOpen, nightmareOpen, lockedPlaces, weeksLeft, HARD_NODE, NIGHTMARE_NODE, SUPER_LEAN_NODE, STRONG_LEAN_NODE, DO_NOT_DROP_NODE, doNotDropOpen, leanMult, MEDIUM_NODE, mediumOpen, weeklyDiffs, MIXES, mixOf, topMix, type Mix, boardMix, mixCards, mixOpen, mixText, mixUpgrade, answers, type ItemAnswers, arsenalE, arsenalOpen, canCarry, canPack, carryClass, packText, eliteLine, itemCost, itemMoment, itemOptions, itemSlots, itemTag, packCost, packLines, planUpkeep, unlockedItems, type ItemOption, type LockedPlace, type SquadStep } from './quest';
 export { abilityLine, abilityView, type AbilityView, type ModView } from './fight';
@@ -151,7 +151,7 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
   open: 'week', back: 'week', endWeek: 'week', continue: 'week', difficulty: 'week', nameCompany: 'week',
-  build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', buyTiles: 'base', tileMode: 'base', autoTiles: 'base', autoKey: 'base', autoFloor: 'base', autoPrio: 'base', assign: 'base', unassign: 'base',
+  build: 'base', buy: 'base', buyAndUpgrade: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', buyTiles: 'base', tileMode: 'base', autoTiles: 'base', autoKey: 'base', autoFloor: 'base', autoPrio: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', bestFit: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', demolish: 'base', stair: 'base', decor: 'base',
   dismiss: 'roster', letGo: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster', edit: 'roster', epithet: 'roster', artDrawn: 'roster', artKeep: 'roster', lookWritten: 'roster', chat: 'roster', chatSet: 'roster', chatClear: 'roster', chatEdit: 'roster', chatDelete: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', clearSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',

@@ -91,7 +91,7 @@ describe('D-0894: a tile\'s unit work is the frame less its own recipe\'s inputs
   it('eggs (no inputs) pay their whole value as work; the Pasture\'s meat the value less its feed', () => {
     expect(unitWork('eggs', [])).toBeCloseTo(goodValue('eggs'));
     expect(unitWork('meat', ['vegetables'])).toBeLessThan(goodValue('meat'));
-    expect(tileYield('meat', 1, 0, ['vegetables'])).toBeGreaterThan(0);
+    expect(tileYield('meat', 1, ['vegetables'])).toBeGreaterThan(0);
   });
 });
 

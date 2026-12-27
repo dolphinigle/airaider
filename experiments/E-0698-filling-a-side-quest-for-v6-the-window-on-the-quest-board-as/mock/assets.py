@@ -1,0 +1,9 @@
+"""Pieces of the mock -> mock/i/ (git-ignored): the accepted quest board, E-0690's paper, E-0670's icons, v5's faces. python3 mock/assets.py"""
+import glob, json, os, shutil; from PIL import Image
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'mock/i/'; os.makedirs(O, exist_ok=True); W = json.load(open(X('0670') + 'where.json'))
+shutil.copy('../../docs/img/concept-art/screens/quest-1-selection.jpg', O + 'board.jpg'); shutil.copy(X('0690') + 'mock/play/i/ground.webp', O)
+N = {'gold': 'Company numbers / Gold', 'xp': 'Company numbers / Experience', 'weeks': 'Time / Weeks left', 'survival': 'Skills and attributes / Survival', 'cooking': 'Skills and attributes / Cooking', 'melee': 'Skills and attributes / Melee', 'beer': 'Goods / Beer', 'random': 'Buttons / Random', 'chain': 'What a unit is or does / Trained captive', 'orc': 'Peoples, bodies, marks / Orc', 'first': 'Buttons / Train first',
+     **{'f-' + k: n for k, n in dict(mercs='What a unit is or does / Merc', thralls='What a unit is or does / Thrall', idle='What a unit is or does / Idle', hurt='What a unit is or does / Hurt', melee='Skills and attributes / Melee', ranged='Skills and attributes / Ranged', magic='Skills and attributes / Magic', spirit='Skills and attributes / Spirit').items()}}
+for k, n in N.items(): Image.open(X('0670') + f'raw/cut/{W[n]}.webp').convert('RGBA').resize((120, 120), Image.LANCZOS).save(f'{O}{k}.webp', quality=88)
+P = [l.split() for l in open('mock/people.txt') if l.strip()]
+for l in P: u = Image.open(f'../../v5/public/img/units/{l[1]}-face.webp').convert('RGBA'); b = Image.new('RGBA', u.size, '#cdb98f'); b.alpha_composite(u); b.convert('RGB').resize((200, 200), Image.LANCZOS).save(f'{O}{l[0].lower()}.webp', quality=84)

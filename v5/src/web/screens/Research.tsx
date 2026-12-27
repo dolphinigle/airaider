@@ -278,7 +278,7 @@ export function Research({ s, cs, send }: ScreenProps) {
         </div>
       } />
       <UpgradeBoard s={s} cs={cs} send={send} name={name} hero />
-      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'buyAndUpgrade', 'boost', 'goldLevel']} />
+      <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'buyAndUpgrade', 'goldLevel']} />
     </section>
   );
 }

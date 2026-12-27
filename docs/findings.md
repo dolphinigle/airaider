@@ -10,6 +10,7 @@ Rules:
 
 ## Works
 
+- **An edit that changes only words still redraws the picture beside them.** A quarter of the picked woodcut's pixels moved; joining the new words into the old picture kept it exact. (E-0694)
 - **A very large set of spoken lines: Opus thinking at medium effort, about 80 to 100 lines a call, one spare a moment, a cold Sonnet reader, code for near-copies and shared jokes.** 534,360 lines of 195 voices, 95.6% passed their first reading, about $0.0024 a line with the reading. Written without thinking, the designer noticed the lines were weaker, and a blind judge agreed. A shared idea needs a limit that loosens for the last gaps, and what the reader failed may never be put back. (E-0684)
 
 - **Audit exact music versions against their source grants.** E-0532 verified all 789 recordings’ original hashes and paid-game grants, including every selected PeriTune version and two independent publication dates before March 2026. A public media checkout also needs its own per-recording notices; game credits in another repository do not supply them locally. (E-0532)
@@ -400,6 +401,7 @@ Rules:
 - **The quest texts written again for v6's 360 places kept their quality with the same writer, samples and checks: 7,740 in under an hour, 0.8% written again.** A word filter needs a look at the place names first ("school" and The gladiator school ran in circles), and the writer must be told why a text was refused. (E-0683)
 - **Draw only an emblem and let code make the cloth: one picture gives the waving flag, the hanging banner and every still, and a lopsided emblem shows a mirrored or stretched flag at once** (E-0686)
 - **Price a free roll in the same points as the build before setting the budget.** A free re-roll beside a points budget looked fair on paper; 200,000 rolls showed a rolled founder worth 58 points in the middle and 100 at the best of 20, against 30 for building. The designer then set the start, target and stretch (40, 100, 160) knowing it. Price steps are easiest to judge as "this step costs" beside "in all": the bad pattern (a last half star cheaper than the one before) showed only there. (E-0693)
+- **A tutorial's steps are found by playing them through, not by listing features.** For each step ask: is it done by itself, and did an earlier step tell the player to build or buy what it needs? The list of 141 features failed both; the designer found the first gaps, and a small script (`needs.py`) keeps the rest out. (E-0696)
 
 ## Doesn't work
 
@@ -638,3 +640,9 @@ Rules:
 - **"One ink, no colour" in a prompt spreads to the whole page.** Say first that the page is in full colour and list what is coloured, then what alone is brown. (E-0669)
 - **To match a drawing's hand, attach the others at the same scale.** Style words alone gave lines twice as thick; one drawing of all ornaments at once kept the hand and lost the places. (E-0669)
 - **A colour that carries meaning must stand in the plan picture itself.** "A tint of its border's colour" in words gave two grey and blue people a purple ground, the colour of another rarity; tinted in the plan it came out right. (E-0669)
+- **A picture's proportions come from a picture, not from words.** A frieze asked for as nine times as wide as high came out at 3.4; a plain grey band of the wanted shape on a second attached sheet brought it to 5.2. (E-0695)
+- **To change one thing in an accepted screen, paste the new thing into the accepted picture and give three pictures:** the paste-up, the accepted screen, the thing alone. People, words and numbers stayed the same in all five repaints. (E-0695)
+- **Before a new screen, ask whether a panel over the one in use will do.** The battle items went from a list, to a page of their own, to a panel where the unit list stands; there every number already on the screen answers, and nothing is shown twice. (E-0697)
+- **A repaint changes the whole picture a little; lay only the changed area into the accepted one.** Five changes to one screen left every other pixel as accepted. (E-0697)
+- **Wherever the player picks a person, use the game's own unit selector.** A small window of its own for side quests failed on the first question, what happens with more people; the selector already filters, sorts and scrolls. (E-0698)
+- **A missing state of an accepted screen is drawn as an edit of that screen, without a mock.** Four quest moments took one round; the painter's slips were pieces of the interface left out (tabs, a line, small numbers), so compare the strip and the bar with the accepted picture each time. (E-0699)

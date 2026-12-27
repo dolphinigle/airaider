@@ -68,7 +68,7 @@ export function checkRules(D, C, ops) {
   for (const [L, e] of Object.entries(EF)) if (!near(EFF(+L), e)) bad('R16', `Lv ${L}: target Effectiveness ${EFF(+L)}, the designer's ${e}`, 'EFF');
   T.TIER_PEAK.forEach((L, i) => { const want = D.eff.tierStep * Math.min(i + 1, 3); if (!near(smooth(T.STEPS, L), want)) bad('R17', `Lv ${L}: tier steps ${smooth(T.STEPS, L)}, the steps bought by the peak give ${want}`, 'STEPS'); });
   // the designer's split (D-1103 point 711: the relics' share is the unit's relic, which carries it whole; the toggles unchanged)
-  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.15, 0], 21: [0.3, 1.35, 0.3, 0.55] }; // D-1103 point 1348: the designer's toggles 25 / 70 / 135, the relics 5 / 15 / 30 (D-1237), the freed points to Lv 21's gold levels
+  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.15, 0], 21: [0.3, 1.35, 0.35, 0.5] }; // D-1103 point 1348: the designer's toggles 25 / 70 / 135, the relics 5 / 15 / 35 (D-1237; point 3056: 5 of the gold levels' 55 back to them), the freed points to Lv 21's gold levels
   for (const [L, v] of Object.entries(SRC)) if ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].some((x, i) => !near(smooth(x, +L), v[i], 1e-9))) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
   // D-1103 point 1189 ("the 15% addition is only added for T4 in the core balancing table -- subtract it from the "repeatable upgrade"
   // contribution"): a Prestige building's split beside it, the unique bonus's half (P.prestige.bonusEff / 2) at Lv 21 only, out of its gold levels
@@ -88,7 +88,9 @@ export function checkRules(D, C, ops) {
       for (const [d, has] of [['production', b => PROD.has(b)], ['Prestige', b => PRES.includes(b)]]) { const x = ts.filter(t => has(t.building)); if (x.length > 1) bad('R127', `${g} is the toggle good of ${x.length} ${d} buildings (${x.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); }
       if (ts.length > 2) bad('R127', `${g} is in ${ts.length} toggles (${ts.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); } }
   // R20: gold levels
-  if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 5.5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, 55% by Lv 21 (the designer\'s 30 + the freed 25, D-1103 point 1348)', 'GOLD_LEVELS');
+  if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 2 || !eqJ(T.GOLD_LEVEL_GOLD, [200, 400, 600, 800, 1000, 2000]) || T.GOLD_LEVEL_PRESTIGE !== 20 || T.GOLD_LEVEL_CAP !== 30 || !near(T.GOLD_LEVELS[21], 5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, the designer\'s prices, 50% by Lv 21, 30 at most (D-1103 points 3056, 3061)', 'GOLD_LEVELS');
+  // D-1103 points 3034, 3061: T4's gold pays the row's gold levels by Lv 21; on the way some may wait for gold
+  { const w = D.walks[4].at(-1); if (w.levelWait > 1) bad('R20', `Lv ${w.L}: ${Math.round(w.levelWait)} gold of the row's gold levels unpaid`, 'GOLD_LEVEL_SHARE'); }
   // D-1103 point 1189: a Prestige building's gold levels (less its unique bonus's half) are T4 only too, and never under 0
   if (presBonus(16, HALF) !== 0 || LEVELS.some(L => smooth(T.GOLD_LEVELS, L) - presBonus(L, HALF) < -1e-9)) bad('R20', `a Prestige building's gold levels: T4 only, ${r2(T.GOLD_LEVELS[T.MAX_LEVEL] - HALF)} by Lv ${T.MAX_LEVEL} (the unique bonus's ${HALF} out of the ${T.GOLD_LEVELS[T.MAX_LEVEL]})`, 'GOLD_LEVELS, P.prestige.bonusEff');
   // R21: the split has no trait source
@@ -194,7 +196,7 @@ export function checkRules(D, C, ops) {
   // forging and captive selling are progress "slots" too): shown in the Core Balancing Table, not an indicator
   // R49: purchases a week and one price a tier, goods inside
   if (!eqJ(T.PURCHASES, [2, 2, 2, 2])) bad('R49', 'PURCHASES moved', 'PURCHASES'); // the designer's, D-1103 point 1463 (point 979: 2 / 2 / 1.5 / 1; was 2 / 1.5 / 1 / 0.5)
-  D.cost.row.forEach(([g, gold], i) => { if (Math.abs(g * T.WP_TO_GOLD + gold - D.priceGold[i]) > 6) bad('R49', `T${i + 1}: goods ${g} WP + ${gold} gold is not the price ${D.priceGold[i]}`, 'derive.mjs prices'); });
+  D.cost.row.forEach(([g, gold], i) => { if (Math.abs(g * T.WP_TO_GOLD + gold / (i === 3 ? 1 - T.GOLD_LEVEL_SHARE : 1) - D.priceGold[i]) > 6) bad('R49', `T${i + 1}: goods ${g} WP + ${gold} gold is not the price ${D.priceGold[i]}`, 'derive.mjs prices'); });
   // R122 (D-1165, D-1103 points 661-669): the half-tiers. A half lasts as long as its purchases take (point 669): TX ends at the week where
   // the tier's TX purchases run out at their rate, the tier's weeks x tx / (tx + tx5); each half is priced at its middle week's row (row L
   // at the middle of its weeks, lerp between), split as a tier's price; the boundary the prices read is the one the purchases give (the
@@ -209,7 +211,7 @@ export function checkRules(D, C, ops) {
     D.halfMid.forEach((L, h) => { const lo = Math.floor(L), hi = Math.min(T.MAX_LEVEL, lo + 1), want = row(lo).price + (L - lo) * (row(hi).price - row(lo).price);
       if (!near(D.halfWp[h], want)) bad('R122', `T${1 + h / 2}: the price ${r2(D.halfWp[h])} is not its middle row's (${r2(L)}) ${r2(want)}`, 'derive.mjs prices');
       if (U && Math.abs(U.mid[h] - L) > 1e-12) bad('R122', `T${1 + h / 2}: priced at row ${r2(L)}, its middle week reads ${r2(U.mid[h])}`, 'derive.mjs prices');
-      const [g, gold] = D.cost.half[h]; if (Math.abs(g * T.WP_TO_GOLD + gold - D.halfGold[h]) > 6) bad('R122', `T${1 + h / 2}: goods ${g} WP + ${gold} gold is not the price ${D.halfGold[h]}`, 'derive.mjs prices'); });
+      const [g, gold] = D.cost.half[h]; if (Math.abs(g * T.WP_TO_GOLD + gold / (h > 5 ? 1 - T.GOLD_LEVEL_SHARE : 1) - D.halfGold[h]) > 6) bad('R122', `T${1 + h / 2}: goods ${g} WP + ${gold} gold is not the price ${D.halfGold[h]}`, 'derive.mjs prices'); });
   }
   // R50: Lv 20 the grind, Lv 21 the cap
   if (!near(D.weeks[T.SOFT_CAP - 1], D.pace[T.SOFT_CAP - 1] * T.GRIND) || D.weeks[T.MAX_LEVEL - 1] !== 0 || T.SOFT_CAP !== 20) bad('R50', 'the soft cap or the grind moved', 'SOFT_CAP, GRIND');

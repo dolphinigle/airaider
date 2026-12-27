@@ -11,7 +11,7 @@ import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
 import { uniqueBonus } from './bonus';
 import { effParts } from '../events/read';
-import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, costsPrestige, nodeCost, treeOf, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, costsPrestige, goldLevelCost, hasGoldBranch, nodeCost, treeOf, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -51,6 +51,24 @@ export function repriceEntries(s: GameState): void {
     if (e.kind !== 'upgrade' || !e.node || !costsPrestige(e.building)) continue; // the rest hold none (shielded)
     const [id, copy] = e.node.split('#'), n = treeOf(e.building).find(x => x.id === id);
     if (n) e.cost = nodeCost(e.building, n, copy ? Number(copy) - 1 : 0).prestige;
+  }
+}
+/** D-1103 points 3025, 3056: a save from before today's gold levels, mended once. A building without toggles loses its levels and a good its own
+ *  (production's are its buildings' now), their gold whole back; the other levels get the old price less today's back. goldLevelsV 1: a
+ *  save from the few hours a good's levels cost 10 gold ×1.5 (its buildings' levels stay as paid). */
+export function mendGoldLevels(s: GameState): void {
+  const v = s.base.goldLevelsV ?? 0;
+  if (v >= 2) return;
+  s.base.goldLevelsV = 2;
+  const old = (k: number): number => Math.round(1085 * Math.pow(1.5, k)), goods = (k: number): number => (v ? Math.round(10 * Math.pow(1.5, k)) : old(k));
+  for (const b of Object.values(s.base.buildings)) {
+    const keep = hasGoldBranch(b.name);
+    if (!v) for (let k = 0; k < (b.goldLevels ?? 0); k++) s.gold += old(k) - (keep ? goldLevelCost(b.name, k).gold : 0);
+    if (!keep) delete b.goldLevels;
+    for (const n of Object.values(b.boosts ?? {})) for (let k = 0; k < n; k++) s.gold += goods(k);
+    if (b.boosts) s.base.prestige.entries = s.base.prestige.entries.filter(e => !(e.kind === 'level' && e.building === b.name));
+    if (!keep) s.base.prestige.entries = s.base.prestige.entries.filter(e => !(e.kind === 'level' && e.building === b.name));
+    delete b.boosts;
   }
 }
 /** What a shortfall is read against: the Prestige in use (point 1291: nothing dims, so every entry counts alike). */

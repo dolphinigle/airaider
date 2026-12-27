@@ -12,6 +12,29 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 # E-0691: how the fort's rooms look in the finished frame
 
+## NEXT: the designer reads the table, then the drawing (after round 27)
+
+**The table pass asked at point 3046 is done (round 27, 2026-12-27):** all 404 rows read against the list below, 267 changed, shown on https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT ("Changed in the last pass" lists them, each with its old words). Not yet accepted by the designer. **Twenty rooms drawn after it (round 28), waiting for their look. Next, on their word only:** the bulk drawing (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early). The list stays the check for any new or changed row.
+
+**Each row, asked in this order** (the point says where it was ruled):
+1. **Does it make sense?** What would a real one have, at its real size, and who would put that there? (2990, 2936) Nothing made giant or heaped to be striking; no hundred arrows or swords; no keys; no beds beside a front desk (2990, 2997).
+2. **Is the first thing the focal point, clear from the whole fort?** It says which building this is (2960), its colors are strong and NAMED when it is made of many small things, such as books, bottles, cloth, shields (2984), and differ from the walls'. In a deep room it fills the far end or both sides, never something small far away or halfway (2953).
+3. **Nothing small stands in the middle of a way through** (a carpet, an aisle, a corridor); if the long way back is the sight, leave it alone (3043).
+4. **Does the main thing stand where it really would?** Never moved for variety (2936). Not on the people's places: they start at the left and right edges (2974), so a thing at one side leaves the other side free (2922).
+5. **A production room shows what the building makes**, of its tier or lower, many kinds where it makes many (3008; `made.txt`, `sense.py`). The Farm many crops in dirt, the Pasture many kinds of animals in one barn; both indoors (3018).
+6. **The floor fits the work:** dirt where they dig (Farm, Work Yard), sand where they fight or shoot, never bare planks under shovels (3018).
+7. **Is the space there and lovely, not one box refurnished?** What lies behind is part of it (2938, 2945, 2948): balconies above ground, deeper rooms, halls behind both markets, bedrooms behind the Embassy and the Inn; the Shrine and the Laundry open to the air. The main thing never blocks it.
+8. **One floor:** no way up or down to another; bunk ladders, altar steps, stands are fine (3018). Any gallery, upper walk or balcony overhead goes.
+9. **Below ground another place** (2251, 2945), no windows, no daylight; tier 1 earth and logs, tier 2 brown stone or rock, **tiers 3 and 4 built halls**, rock only in a real cave, by a lake or a chasm (3043). The 64 rows changed for this had only their WALLS changed: their spaces and things ("cut into the rock", "in the rock") are still to be read. *The tier 1 and 2 materials are Claude's reading.*
+10. **Balconies:** the battlement or railing at the BACK edge (2997); no hill, forest, hour, weather or season except at the Gate (2498).
+11. **Front pieces only** in the War Room, Tavern, Bathhouse 1 and 2, Prison, Apothecary (2933); the Prison's bars slightly back (2935). **The Gate is one huge gate and nothing else** (2931).
+12. **Doors only where they make sense** (2927). No banner, coat of arms, clock, cards, portrait, mirror, dressmaker's dummy, writing, unless the row is about it (the Embassy's flags).
+13. **Read aloud: a plain, natural sentence with its place in it** (2938), short, nothing overspecified, no more than three things and about four small ones (2901, 2907). The small things repeat nothing of the big ones, and fit the tier.
+14. **Tiers climb:** each looks richer than the one before, above and below (the Library's tier 3 below did not), and all eight rows of a building are different places (2251).
+15. **Two people usual, in a place, not an event** (2657, 2299); background people only in public rooms, few.
+
+**After changing rows:** `python3 rows.py` (the machine's checks), Haiku on every changed row (`sense.py` for production rooms; the question in round 25 for the rest), build the page (`rowspage.py <out>`), update https://claude.ai/artifact/SSp1M8KqAnNQqkv21aatMT, and tell the designer what changed, building by building, short. **Drawn and accepted rows keep their picture:** change such a row only so that it says what the picture shows (list: `raw/pics/solo-*.png`, without the Smithy's old four, which are smaller people). **Still open, the designer's:** one sign a building (`signs.txt`, never answered), the bulk order (Claude's proposal: tier 1 above ground first, about 45 rooms, a handful shown early), the Pasture 2's painted windows (needs a redraw).
+
 ## START HERE (written before anything is designed or drawn)
 
 **The task** (the designer, D-1103 point 2882): design how the rooms should look, based on the finished frame. The frame comes first on purpose, "so we dont make the room wrong again" (point 2655). Nothing is drawn yet; the first thing to show is a proposal and a few samples in the frame, not a bulk run.
@@ -186,3 +209,113 @@ The designer on round 7: "that is worse. in particular the second room" (point 2
 - **`behind: far`**: the room runs on much further back; 38 rows above ground, 25 underground, their spaces rewritten to say so. In the picture fed its floor reaches up to 62% of the height (*Claude's*). `win` in `rows.py` marks rooms with windows, for the page only.
 - **Sketches and picture fed:** no side walls, no windows, no corridors. Open backs now run from edge to edge; the Gate keeps its own posts. The prompt says there are no walls at the left and right, and no longer mentions side walls.
 - **Drawn: the tier 3 Guild Hall** (`table.txt`, `raw/pics/solo-guild-hall-t3.png`), one drawing. Haiku: no side walls, no doors, people, ceiling or bust; the floor meets the back wall at about 60%; three tall windows placed by the artist; all six places on bare floor; magenta 4.5% of the picture, all in the windows, none left after the cut. Seen: the chair is about 45% wide where the row said a quarter; some squiggles on a parchment. On the page with its plan picture.
+
+### Round 14: ten rooms piloted (point 2953)
+
+**On the page, at the top, waiting for the designer:** Guild Hall 3 (deeper), Shrine 3 (terrace), Embassy 4 and Market 3 (halls behind), Dock 1 (sea), Guard Post 1 (open balcony), Prison 2 and War Room 4 (front piece), Kitchen 2 (a wall), Crystal Garden 4 (underground).
+
+- **`from_row.py "Shrine 3" "Garden 4 below"`**: prompt and picture fed for any of the 404 rows, no hand-written entry: the main thing's place and size and the sprites' real widths give the people's places; bars or a plain block are drawn over the people where the row has a front piece. `raw/pilot.txt` is the queue.
+- **A front piece is lifted** from the finished room (`prompts/solo-prison-t2-front.txt`, `...war-room-t4-front.txt`: keep it, all else magenta; queue line `<id>-front PIC:<id>`); `demo_row.py` lays it over the people with the room's own pixels. Both lifts lined up with no shift.
+- `demo_row.py` puts the land and the usual people in; `askrow.py` has Haiku check a drawing against its row.
+- **13 room drawings and 2 lifts for the ten:** the Guild Hall twice (the first had a chair as its landmark), the Market twice (a sky and a castle behind its arches), the Guard Post twice (a stool where a worker stands).
+- **Known:** the two usual workers stand clear in all ten; the third to fifth places, seldom used, touch a thing in the Shrine, the Kitchen, the Guard Post and the Crystal Garden. The Dock's sea has small green islands.
+- 15 other deeper rows got a landmark that catches the eye; not drawn.
+
+### Round 15: clear at first glance (point 2960)
+
+- **Redrawn:** Embassy 4 (giant flags on the right half, the corridor on the left), Market 3 (a painted wagon stall), War Room 4 (one giant map, the table before it; its first picture, liked as pretty, is `raw/pics/old11/solo-war-room-t4-table.png`). One Embassy drawing was wasted: a stopped drawing went on by itself and came out with the map asked for before.
+- **All eight Embassy rows and all eight War Room rows** rewritten: flags, maps. `front: 2` = the table is the second thing.
+- **`glance.py`** (a picture at 200 × 100, "what kind of room is this?"): the first Embassy read as a throne room, the scales Market as a market or a court. Now: Market a marketplace, War Room a war room, the Embassy still a throne or audience hall first, its flags seen first.
+- **`glancerows.py`** (only the big thing's words, all 400 rows, against the 53 names): right at first guess 178, in two guesses 232. **`signs.txt`**, one sign a building: 45 of 53 at first guess.
+- **Waiting for the designer:** the 53 signs, on the page. Then the rows are rewritten to them, before any bulk.
+
+### Round 16: the wagon at the side, bigger people (point 2965)
+
+- **Market 3:** two drawings. In words only the wagon filled about half the room; with its bulk drawn as a plain block in the picture fed (`wide` in `from_row.py`: a side place with size `w`) it fills 75% of the width and runs off the right edge and the top. The front strip of floor stays bare; the two usual people stand at the left, the others in front of it.
+- **People:** `SIZE` in `one_room.py` is now 78 / 74 / 70 (x .9: 70% of the room for 185 cm near the front; was 54%), behind a front piece 66. The concept fort by Haiku: 77, 73 and 80% at tiers 2, 3 and 4. `raw/shots/people-size.webp` shows both beside it.
+- The Embassy's picture, drawn for the old size, was given the bigger people without a new drawing. The other eight still show the old size. **On the designer's yes:** the frame page's people (`BIG` in E-0674 page4.html) follow, and all rooms are drawn for the new size.
+
+### Round 17: the pictures fed, at the correct heights (point 2966)
+
+- **One scale for everybody** (`SIZE`: 78 near, middle, far and behind a front piece; only the feet differ, 95 / 92 / 89 / 86): 185 cm is 70% of the room's height, 174 cm 66%, 234 cm (the tallest here, a wolfkin) 89%.
+- `from_row.py`: with bigger people the seldom third to fifth stand in front of a thing at the back wall, and at the edges of one in the middle; in a deeper room only what stands in the middle keeps them away.
+- `plansheet.py` puts the ten pictures fed on the page and writes the heights on the Market's. **Waiting for the designer;** the ten rooms are not drawn again yet.
+
+### Round 18: 190 cm the baseline, the decoration as tall, three rooms (point 2968)
+
+- **Scale:** the divisor is 190 instead of 185 in `one_room.py`, `from_row.py`, `demo_row.py`, `plansheet.py`: 190 cm = 70%, 234 cm = 86%. The picture fed has `PLAIN`, five standing people of 190 to 192 cm; `own()` gives the room's workers for the demo.
+- **Decoration:** 70% tall, so 20% of the width. It stands a little behind the people, clear of the usual two first, and at most 60% before a big thing in the middle. The demo shows it now.
+- **Prompt:** "about two thirds as tall as the picture, and so is the decoration" (70% of the room is 66% of the picture; it said three quarters).
+- **Drawn:** Kitchen 2 (back), Guard Post 1 (side, open air), Crystal Garden 4 below (middle), one drawing each; the old ones in `raw/pics/old16/`. Haiku: furniture fits, nobody stands on a thing, the big things are clear. The Guard Post's stool, crate and barrel stand on the front floor at the right, 57% of the width is bare. **Waiting for the designer.**
+
+### Round 19: people at the edges (point 2974)
+
+- `places()` in `from_row.py` dealt people into the middle of the free floor (14 and 86, some 21 and 63). Now fixed places: the usual two at 10 and 90, the seldom others at 21, 77 and 65; a big thing on one side: 10 and 31 at the other edge. All ten pictures fed made again.
+- `demo_row.py` puts the outermost people against the edge by their own width, and cuts the picture to what the fort's frame shows (48 and 27 px of 1536 x 768 lie behind its posts and floors), since the full picture made everybody look 3% further in.
+- **No new drawing:** Kitchen, Guard Post, Crystal Garden, Market and Embassy only had their people moved. **Waiting for the designer.**
+
+### Round 20: the other five at the new size (point 2978)
+
+- One drawing each, plus the Prison's bars and the War Room's table lifted (no shift); the old ones in `raw/pics/old16/`. The zoomed-out test: great hall, chapel, harbour, prison cell, war room, each at the first guess.
+- **War Room 4:** the table takes about 90% of the width and the map about half (it filled the back wall in the earlier drawing), so the table is the eye-catcher, not the map. The white bust is what the eye meets first in the Guild Hall and the Dock.
+- `demo_row.py` stands the decoration in front of a front piece (bars, table), not behind it. **Waiting for the designer.**
+
+### Round 21: the short prompt, a focal point seen from far, one room per kind of "behind" (point 2984)
+
+- **The prompt** (`text()`, `behind()` in `one_room.py`, `floor()` in `from_row.py`): 370 to 470 words before, 224 to 311 now (`prompts/old20/` has the old ones). "The focal point: ..." has its own paragraph. Ten readers with no context each read one: "empty room" against "full of things" and a brown arch as focal point were mended.
+- **Eleven rows rewritten** with one strong, colorful focal point: Armory 3, Library 2, Museum 3, Laundry 3, Tournament Grounds 2, Inn 3, Gate 2 (banners added), Farm 1, Port 4, and underground Alchemy Lab 4, Watchtower 3. **The other rows are not rewritten yet.**
+- **17 drawings:** the Library first, then ten, then six again (`raw/pics/old16/solo-*-first.png`): banners by themselves, a ship and a gate a third of the width, a chasm painted as a wall. New kind `deep` in `behind()`: no back wall, the depth open.
+- **At 200 x 100, `thumb.py`, the room alone:** known at once: Library, Laundry, Gate, Alchemy Lab, the ship; at the second guess: Armory, Museum, Tournament Grounds. **Not known:** Inn (keys not read as an inn), Farm (a pantry), Guard Post (an armory). The white sample bust makes a reader say "throne room".
+- Left: the Farm has a beam in view. **Waiting for the designer.**
+
+### Round 22: it makes sense first (point 2990)
+
+- **Why it went wrong:** the line for every focal point said "huge, bold", and the rows were written to be seen, not to be real. The line now: "The eye goes to it first: its colors are strong and it is clear even in a tiny picture."
+- **Conceived again:** Armory 3 (one red shield over neat racks), Inn 3 (three curtained box beds, a small front desk, the corridor), Tournament Grounds 2 (three targets on legs, two or three arrows each), Farm 1 (a pumpkin field in rows). Each has its own small things now; the old lists had jousting lances and a mead tent.
+- **A sense reader before drawing** (the full prompt; "name anything unnatural, forced, or where nobody would put it") and after it (the picture). At 200 x 100 all four are known at the first guess, the Inn as a guest room.
+- **To do with the other rows:** `signs.txt` still has things made giant; each gets the sense question before the rows are rewritten. **Waiting for the designer.**
+
+### Round 23: a real guest house, the backyard behind, the battlement at the back (point 2997)
+
+- **All eight Inn rows written again** from what the building is for (newcomers arrive, stay and are hired), without a key or a front desk. `behind: wall` in a row means a plain back wall (`rows.py`).
+- **All eight Farm and Pasture rows:** a room in front, its own field, orchard or meadow behind. `behind()` says which part is outdoors; the picture fed shows the ground behind up to 46% instead of 66% (`backdrop()`), without a road.
+- **Guard Post 3 below:** the battlement at the back edge; `deep` and `rail` say "behind the figures".
+- **Seven drawings:** Inn 3, Inn 4, Farm 1, Pasture 2, Guard Post 3; Inn 4 again (its desk had brought some 40 little keys) and the Guard Post again (a ceiling beam). Haiku: no keys, beams or front walls left. **Waiting for the designer.**
+
+### Round 24: no stairs, and rooms that fit what the building makes (point 3008)
+
+- **No stairs:** out of every row above and below ground, and "no stairs" in every prompt.
+- **`made.txt`:** the goods of the 16 production buildings by tier (v5 `balance.json`, tiers from balance.md). 52 production rows written again; the worst had been the Hunter's Lodge roasting meat, the Work Yard cutting stone and the Alchemy Lab 1 without its oil. `sense.py` (Haiku) reads all 112 rows against the list. The page shows each tier's new goods.
+- **Three rooms drawn again:** Farm 1 (many crops), Pasture 2 (cows, sheep, goat, geese, hens), Hostel 3 (guests' luggage; a first try with cloaks and a red bench read as a throne room). Tiny, the Hostel reads as a storeroom, full size as an inn's entrance. **Waiting for the designer.**
+
+### Round 25: one floor, dirt under the farmers, and the rooms in the fort (point 3018)
+
+- **One floor:** the prompt says "only one floor, with no way up or down to another"; the steps inside rooms (an altar, benches, bunks) are back in the rows.
+- **Farm and Pasture indoors**, all eight rows; the Farm's and the Work Yard's floors are dirt, since their people dig. `land` is no longer used. A closed room above ground says "No windows" unless its row has some.
+- **The other 37 buildings read against what they are for:** about 25 rows changed (keys out of the Warehouse and the Reliquary, few arrows, bright books, the red shield below ground, no giant drum, lion or trunk). Haiku found only painted stone to object to in the 104 rows of the buildings changed; the rest were read by Claude alone.
+- **Seven drawings:** Farm 1, Pasture 2, Gate 1, 3 and 4, Kitchen 1, Library 1.
+- **In the fort:** `infort.py` puts 28 rooms with their own workers into E-0674's page, tiers 1 to 4 (6, 6, 9 and 7 rooms): https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z. People at a stair's edge step past it (`page4.html`, `nw`). `newfort.mjs` takes the pictures. Haiku: nobody hidden, no pink left, every room fits; the same white bust everywhere looks like a stamp. Pasture 2 has its windows painted with a view (drawn before "No windows"). The designer (2026-12-27): "all loosk good."
+
+### Round 26: one building at every tier, above and below: the Library
+
+- **Asked:** "next: demo one particular room, have all T1-T4 on both above and below grounds". Six new drawings (tiers 1 and 2 above were there), on top of the rows page.
+- **Rows:** the books of tier 4 and of tiers 2 to 4 below are now named in bright colors.
+- **Rule mended (`from_row.py`):** in a deep room with big things on both sides (14 rows) the people had been put 28% in; now they start from the edges like everywhere else (point 2974).
+- **Haiku:** all eight read as libraries even tiny, above ground each tier richer; no doors, writing or background people. Weaker: below ground tier 3 looks no richer than tier 2, and tiers 3 and 4 below show little rock, so they read as dim halls (right for those tiers: point 3043).
+- **The designer (point 3043):** no more rock; the globe out of tier 4 below, "the endless corridor is striking". Taken out by editing the picture (`prompts/edit-library-t4-below.txt`; the old one in `raw/pics/old17`).
+
+### Round 27: the whole table read again against every lesson (asked at point 3046)
+
+- **Done:** every building's eight rooms read side by side by Claude, then by Haiku (400; the Smithy's four above ground by Claude alone), then the machine's checks. 267 of 404 rows changed; no accepted picture is contradicted. No drawing.
+- **What was wrong, most often:** the main thing had no named color, or was many small things without one; the big things stood at both edges, on the people's places; something small stood in the middle of a way through, or the main thing was tiny at the far end; "in the rock" was still in the sentences of tiers 3 and 4 below; banners left over in the small things; a room above and below that was one room twice (Guild Hall 1, Armory 1 and 3, Colosseum 2 and 3, Scriptorium 3, Atelier 1 and 3, Hunter's Lodge 4, Inn 3 and 4, Workshop 4, Work Yard 4, Tailor 3, Infirmary 3); one thing said twice in a row.
+- **Made no sense, gone:** a scarecrow and a telescope under the ground, a fire pot between straw beds, fires on carpets, horseshoes in the Dock, a mead tent in a cave, dressmaker's stands at the Tailor's, a way down in the Quarry, galleries over the Training Pit.
+- **New floors:** sand in the Training Ground and the Training Pit, dirt in all eight Work Yards. *Claude's:* the company's banner is bright yellow in every Guild Hall that shows one.
+- **Haiku's one steady complaint, left alone:** "white brick" beside "walls: royal blue"; the walls are painted, and the accepted pictures come out right.
+- **Page:** changed rows are marked and keep their old words (`WAS` in `rowspage.py`, `rows(was=commit)`); the sketches' people now stand at the edges, as they do in the pictures (point 2974). `chgshot.mjs` looks at it.
+
+### Round 28: twenty rooms, ten with changed rows and ten with untouched ones
+
+- **Asked:** "demo 20 rooms / 10 changed 10 not changed". `raw/demo20.names` has them, the changed ones first; all four tiers, seven below ground. On top of the rows page. `demo20.py` puts the people in and has Haiku look (each picture tiny, whole, and with its people; `raw/demo20.json`).
+- **Haiku:** nearly all are named rightly even tiny; no letters, no living people painted, nobody floating or standing in a thing. Small remarks: a crest on Guild Hall 2's banner and small pennants beside it; two saints in frames in Shrine 4; a plant on Inn 4 below's fireplace; Brewery 3 below has things in both front corners; the floor outside Colosseum 1's ring is planks.
+- **Twenty-one drawings and two edits** (the tub and the bar, lifted for the people behind them). One was wasted: another process's `git pull --autostash` in this folder put the committed, old prompt of Inn 4 below back before it was drawn (the old picture: `raw/pics/old18`). `queue.sh` now keeps the words as queued and refuses a line without a prompt.
+- **The same in the rows:** 64 of the 91 rows of tiers 3 and 4 below that said "rock" no longer do (caves, lakes and chasms keep it); the prompt then says "the wall runs up". Things standing in a way through moved or gone: the Laundry 4, Warehouse 3 and Brewery 3 below, the carpet of the Reliquary 4.

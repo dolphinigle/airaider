@@ -79,7 +79,7 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 **Depth in play** (pts 1901, 1916): a small parallax alone. When the view moves, the room image follows 92% of the move, the workers 94%, the room foreground 97%, the facade and everything in front of it 100% (*shares Claude's*). No recess shadow or other depth effect.
 
-**The land behind** (pt 1852; D-1200): painted in three separate layers (far mountains, middle hills, near fields) for parallax, one picture per biome and season; the sky and the weather in code. A side cut-away has one horizon, so the land seen through the Gate and the open-backed rooms is the near fields of that same land.
+**The land behind** (pt 1852; D-1200): painted in three separate layers (far mountains, middle hills, near fields) for parallax, one picture per biome and season; the sky and the weather in code. A side cut-away has one horizon, so the land seen through the Gate and the open-backed rooms is the near fields of that same land. **Drafts on Codex, finals on the paid API** (pt 3062): the final land must be huge, larger than Codex gives (about 1672 x 941); propose its size and price first. First drafts by country, with ground and weather: [E-0700](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/README.md).
 
 **Combat:** rooms are battle stages for raids (D-1224). A fight shows only the room's own layers, the room image and the room foreground (pt 1974, amending pt 1836): no facade, stair, walkway, decorations or rail. The fighters stand on the room's floor. A room is not drawn around this: if fights turn out cramped among its things, they move to the corridors (pt 2215).
 
