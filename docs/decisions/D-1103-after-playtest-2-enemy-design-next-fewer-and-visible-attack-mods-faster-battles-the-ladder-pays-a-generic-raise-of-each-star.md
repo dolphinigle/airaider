@@ -5810,4 +5810,10 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2918. **A bad trait gives back only half (2026-12-27, the designer, on E-0693).** "the one that "gives" should be penalized, e.g., dont make pessimist give 5, give 3 instead (halved)". So Weak, Frail, Clumsy, Dim, Ugly and Pessimist give 3; Very ugly and Depressive give 5 (replaces 908's 5 and point 2914's proposal). Lowered attributes keep 2 a step (909; Claude's reading: a step down already gives under half of a step up).
 
+2919. **Attribute steps 4, 6, 9, 14, 22; the purely good traits 7 and 18 (2026-12-27, the designer, on E-0693).** "attribute should be: 4, 6, 9, 14 22. the positive only traits should cost more, e.g., 7 and 18. the negative stays 3 and 5." So an attribute at 11 to 15 costs 4, 10, 19, 33, 55 in all (Claude's reading: the numbers are steps, as with the stars). Optimist and Strong, Tough, Nimble, Clever, Good-looking cost 7; Sanguine and Very good-looking 18. The bad ones give 3 and 5 (2918). Character traits stay at 5.
+
+2920. **Creating yourself starts at 40 points (2026-12-27, the designer, on E-0693).** "starting point is 40". Replaces point 907's 30; 100 with everything unlocked stays. A 5★ skill (36) fits without giving anything up.
+
 2921. **Only the report's right side is modular (2026-12-27, the designer, on E-0669's working mock; narrows point 2915).** "the modular version should be just for the right one i think? left one layout is almost fixed?" So the left keeps one picture of woodcuts grown round its fixed places, as painted (one without thralls, one with); so does the middle, which point 2915 calls "relatively fixed" (*Claude's reading*).
+
+2922. **People stand closer to the edges, so that the middle has space (2026-12-27, the designer, on E-0691 round 7).** Verbatim: "that is worse. in particular the second room, iron smithy. im actually blaming you, you should palce the characters closer to the edge to give the middle space. there are not enoug space there".

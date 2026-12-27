@@ -32,7 +32,7 @@ The designer ruled two ways to make the avatar: free re-rolls, or 30 points to s
 
 **Round 2 (points 2902 to 2909).** The designer chose the game's own ticket roll, with a filter for gender and race; the fixed worth is dropped. The page's "Rolling" tab does that; `look.mjs` rolled all three people 400 times: your 4★ fighting skill, the cook, the leader and the filters held every time. Creating from scratch stays as a rough form, designed last.
 
-**Round 3 (points 2912, 2914).** No forced combat skill: 40% of your rolls have none, and in 1 start of 10 none of the three has one. With the prices of point 2917 (5★ 36) a founder's middle is 59, the best of 20 rolls 104, a recruit's middle 43. The most points back on day one: 56, since a bad trait gives half (point 2918).
+**Round 3 (points 2912, 2914).** No forced combat skill: 40% of your rolls have none, and in 1 start of 10 none of the three has one. With the final prices (points 2914 to 2920: 5★ 36, a start of 40) a founder's middle is 58, the best of 20 rolls 100, a recruit's middle 42. The most points back on day one: 56, since a bad trait gives half (point 2918).
 
 ## Verdict
 
