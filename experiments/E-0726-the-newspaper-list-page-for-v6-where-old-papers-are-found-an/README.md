@@ -2,11 +2,11 @@
 id: E-0726
 title: The newspaper list page for v6: where old papers are found and read
 date: 2026-12-28
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: research                 # sim | playtest | lab | judge | research
 question: What should the page look like where the player finds an old week's paper or a past year's special edition and reads it again?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: The cellar where the papers are stored, a year on one screen in twelve slots with the stars on each paper; also accepted are the BREAKING stamp, two MUST events side by side, and eight people of the year in carved frames of their own.
+decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -56,5 +56,10 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 **Accepted** (point 3540): the cellar with carving 3, the fort at sunrise; filed as `screens/old-papers-1-year-over.jpg` (`cellar-full-five`) and `old-papers-2-running-year.jpg` (`carved-3-b`). Still open here: the awards of the people of the year (point 3518).
 
+**The awards again, each on its own woodcut pedestal** (point 3544): the designer's seven, and eight new ones to choose from (Boss Slayer, Never Hurt, Hero of the Raid, Best Teacher, Best Earner, Best Newcomer, Happiest, Grumpiest). Fifteen pedestals in the Vivid Woodcut, colour: `prompts/pedestals-d..f.txt` (`pedestals-a`, with an arch and a large thing above, left too little room for the figure), cut by `cut_pedestals.py` into E-0722 `raw/pics/ped/`, with the height the feet stand at; the sheet is E-0722 `mock/year/` `?people`.
+
+**Not pedestals: a carved frame round each, as before, its own for every award** (point 3549): eight awards, the list is full with Best Loaner. `prompts/frames-a2|b2.txt` (the first draws, `frames-a|b`, were too wide and low for a standing figure), cut by `cut_frames.py` into E-0722 `raw/pics/fr/` with each frame's empty inside measured. Now on the year's page itself, two rows of four, the first row whole on the first screen (ends at 859 of 879 px). A Haiku look: every figure stands inside its frame, heads clear of the emblems, awards read at a glance; the bandaged helmet is the weakest emblem; pink cut-out edges on some of v5's stand-in sprites.
+
 ## Verdict
 
+All accepted (point 3552). Reading old papers is a cellar archive: one year on one screen, twelve slots, the stars of the week's highest event on each paper, the Year in Review at the left once the year is over and a carved empty board until then. Every MUST story carries a red BREAKING stamp; two at once stand side by side. The people of the year are eight awards, each in a carved frame of its own. Notes for the implementor: [concept-art.md](../../docs/design/concept-art.md) "Reading old papers" and "The special edition"; rules: [events.md](../../docs/design/events.md).

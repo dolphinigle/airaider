@@ -3,7 +3,7 @@ import html, os, re, sys
 from PIL import Image
 import epithets2 as X, epithets2_art as Y, epithets as E
 q = html.escape; P = 'raw/epithets2/page/'; os.makedirs(P + 'e', exist_ok=True); t = open('raw/epithets/page/index.html').read()
-W = {1: 'Men only', 2: 'Women only', 3: 'Men × women', 4: 'Women × men'}; NM = {'m': ['Torvald', 'Rowan', 'Dario', 'Hakon', 'Corin', 'Matteo', 'Bram'], 'w': ['Brenna', 'Livia', 'Marta', 'Signy', 'Tamsin', 'Yara', 'Hanna']}; NICK = {'Cooking': 'Second Helping', 'Mining': 'Rock Bottom', 'lazy': 'Maybe Tomorrow', 'northerner': 'Sea King', 'stubborn': 'Not Budging'}
+W = {1: 'Men only', 2: 'Women only', 3: 'Men × women', 4: 'Women × men'}; NM = {'m': ['Torvald', 'Rowan', 'Dario', 'Hakon', 'Corin', 'Matteo', 'Bram'], 'w': ['Brenna', 'Livia', 'Marta', 'Signy', 'Tamsin', 'Yara', 'Hanna']}; NICK = {'Cooking': 'Second Helping', 'Mining': 'Rock Bottom', 'lazy': 'Maybe Tomorrow', 'northerner': 'Sea King', 'stubborn': 'Not Budging', 'humble': 'It Was Nothing'}
 def what(k): return f'Reached level 21 in {k}' if k in X.SK else f'Twenty years with the company: {k}' if k in E.PERS or k in E.RACE else E.DEED[k][0]
 n = pics = 0; ARG = sys.argv[1:]; ARG, NEW = (ARG[:ARG.index('+')], ARG[ARG.index('+') + 1:]) if '+' in ARG else (ARG, [])
 def card(r, pic, C, f):  # one picture with its story, the other three beside it
@@ -17,21 +17,21 @@ def section(R, new=False):
     for key in sorted(dict.fromkeys(r['key'] for r in R), key=X.KEYS.index):
         k, w = key.split('|'); C = [r for r in R if r['key'] == key]; pic = next((r for r in C if os.path.exists(f"{Y.R}pics/{Y.slug(key)}-{r['cast']}.png")), None)
         if k != last: s += f'<h2>{q(what(k))}</h2>'; last = k
-        s += f'<h3 class="who">{"A merc" if w == "merc" else "A thrall"} earns it</h3><div class="ev">' + (card(k, pic, C, f"{Y.slug(key)}-{pic['cast']}") if pic else '')
+        trig = f'<p class="w">Trigger: {q({"merc": "a merc", "thrall": "a thrall"}[w])} with the background {q(X.OWN[k][0])} strikes down the Nightmare boss of the {q(X.OWN[k][1])}</p>' if k in X.OWN else ''
+        s += f'<h3 class="who">{"A merc" if w == "merc" else "A thrall"} earns it</h3>{trig}<div class="ev">' + (card(k, pic, C, f"{Y.slug(key)}-{pic['cast']}") if pic else '')
         s += '<div class="rest">' + ''.join(f'<article>{story(r, k)}</article>' for r in C if r is not pic) + '</div></div>'
     return s
 R = [r for g in ARG for r in X.picks(g)]; K = list(dict.fromkeys(r['key'] for r in R)); s = section(R); five = ''
 if NEW:
-    import first_sale as F; ALL = [r for i in range(1, 28) for r in X.picks(f'g{i:02d}') if r['key'] in NEW]; assert len(ALL) == 4 * len(NEW)
+    import first_sale as F; ALL = [r for r in X.picks('p5') if r['key'] in NEW]; assert len(ALL) == 4 * len(NEW)
     C = [dict(cast=i, title=t, text=x) for i, (_, t, x, _) in enumerate(F.C, 1)]
     five = '<div id="new">' + section(ALL) + '<h2>First 5★ captive sold through a captive request</h2><h3 class="who">Small news, once a game</h3><div class="ev">' + card('', C[2], C, 'n0887-3') + '<div class="rest">' + ''.join(f'<article>{story(r, "")}</article>' for r in C if r is not C[2]) + '</div></div></div>'
 s = five + f'<div id="two"{" hidden" if five else ""}><p>'+'When both a merc and a thrall can earn an epithet, each has their own event. The nicknames shown are only examples; in the game they differ every time.</p>' + s + '</div>'
-SAM = [i for i in os.environ.get('SAMPLE', '').split() if os.path.exists(f'{Y.R}pics/{i}.png')]; samp = ''
-if SAM:  # the first of the big run: each picture with its own story
-    B = {f"{Y.slug(r['key'])}-{r['cast']}": r for j in range(1, 28) for r in X.picks(f'g{j:02d}')}
-    for f in SAM: k, w = B[f]['key'].split('|'); samp += f'<div>{card(k, B[f], [], f)}<p class="w">{"A merc" if w == "merc" else "A thrall"}: {q(what(k))}</p></div>'
-    samp = f'<div id="run"><p>The first pictures of the big run, each with the story it shows.</p><div class="grid">{samp}</div></div>'; s = samp + s.replace('<div id="new">', '<div id="new" hidden>', 1)
-i = t.index('<nav role="tablist">') + len('<nav role="tablist">'); t = t[:i] + (f'<button role="tab" aria-selected="true" data-t="run">New: the first {len(SAM)} of 241</button>' if SAM else '') + (f'<button role="tab" aria-selected="{"false" if SAM else "true"}" data-t="new">Five more, and the captive</button>' if five else '') + f'<button role="tab" aria-selected="{"false" if five else "true"}" data-t="two">Merc and thrall apart ({len(K)})</button>' + t[i:].replace('aria-selected="true"', 'aria-selected="false"', 1)
+SAM = os.environ.get('PILOT', '').split()  # groups of the newest pilot: the first tab
+if SAM:
+    R3 = [r for g in SAM for r in X.picks(g)]; K3 = len({r['key'] for r in R3})
+    s = '<div id="run"><p>Written again: glad, proud, fun, celebratory or heart-warming, never jokey. Four events, each with its four stories and one picture. The nicknames shown are only examples.</p>' + section(R3) + '</div>' + s.replace('<div id="new">', '<div id="new" hidden>', 1)
+i = t.index('<nav role="tablist">') + len('<nav role="tablist">'); t = t[:i] + (f'<button role="tab" aria-selected="true" data-t="run">New: written again ({K3})</button>' if SAM else '') + (f'<button role="tab" aria-selected="{"false" if SAM else "true"}" data-t="new">Five more, and the captive</button>' if five else '') + f'<button role="tab" aria-selected="{"false" if five else "true"}" data-t="two">Merc and thrall apart ({len(K)})</button>' + t[i:].replace('aria-selected="true"', 'aria-selected="false"', 1)
 t = t.replace('<main><div id="deeds">', '<main>' + s + '<div id="deeds" hidden>', 1); assert 'id="deeds" hidden' in t
 t = re.sub(r'<h2>A thrall who could have run, but stayed and won</h2>.*?(?=<h2>|</div><div id=)', '', t, count=1, flags=re.S)  # written anew, first tab
 t = re.sub(r'(<h1>Epithet events</h1><p>).*?</p>', r'\1When somebody earns a nickname. The first tab is new; the others are the first pilot: five events of each kind and the small news.</p>', t, count=1).replace('</style>', 'h3.who{font-size:22px;margin:22px 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:26px}.grid img{width:100%;height:auto}</style>', 1)

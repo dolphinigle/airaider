@@ -1,17 +1,23 @@
-{"id": "Nobody Hunts Better|merc/3b", "fault": "No woman is shown, as the captain has no gender; what the captain waited for is unclear.", "serious": 3}
-{"id": "Nobody Hunts Better|thrall/4b", "fault": "Cast 4 needs a man, but the three guards are never shown to be men.", "serious": 2}
-{"id": "Bad Dog|merc/2b", "fault": "Says the women named her for the \"Sit!\" joke, which many nicknames for the deed will not fit.", "serious": 2}
-{"id": "Bad Dog|merc/3b", "fault": "\"One of the others\" is unclear, and the event does not know that a woman was with him.", "serious": 3}
-{"id": "Bad Dog|thrall/4b", "fault": "Cast 4 needs a man, but neither the trader nor the captain is shown to be one.", "serious": 2}
-{"id": "Sea Legs|merc/3c", "fault": "Cast 3 needs a woman, but the captain is never shown to be one.", "serious": 3}
-{"id": "Mud on the Carpet|merc/2b", "fault": "The captain would already know who won the company's hardest quest, not hear it by chance over a carpet.", "serious": 3}
-{"id": "Mud on the Carpet|thrall/4a", "fault": "Cast 4 needs a man, but the two guards are never shown to be men.", "serious": 2}
-{"id": "Never Again|merc/1b", "fault": "Friends pricing a freed thrall in goats, as slavers would, is a sour way to celebrate him.", "serious": 2}
-{"id": "Never Again|merc/4c", "fault": "Cast 4 needs a man, but the cook is never shown to be one.", "serious": 3}
-{"id": "Never Again|merc/2c", "old": "e1321-1", "fault": "Former thrall, always woken before dawn, is left to sleep until noon", "serious": 4}
-{"id": "Never Again|merc/2a", "old": "e1321-4", "fault": "Former thrall's kept iron collar is again reforged into something she proudly uses", "serious": 4}
-{"id": "Bad Dog|merc/4c", "old": "n0216-2", "fault": "Animal handler again calmly leads the angry bull that everybody else feared", "serious": 4}
-{"id": "Bad Dog|thrall/1a", "old": "e5448-3", "fault": "Beast handler again judges fighters by their teeth and legs, like animals", "serious": 4}
-{"id": "Nobody Hunts Better|thrall/1a", "old": "n0243-1", "fault": "Loud captain is again hushed by an underling and meekly goes quiet", "serious": 3}
-{"id": "Sea Legs|merc/4b", "old": "e2925-4", "fault": "Singer lacks the last verse, and an unexpected person sings it for her", "serious": 3}
-{"id": "Mud on the Carpet|merc/3a", "old": "n0877-2", "fault": "Fine lady visits the victor, expects somebody grander, and is won over anyway", "serious": 3}
+{"id": "Just One More|merc/2c", "fault": "Coat no longer fitting claims her body changed size; the event only knows stars or attributes changed.", "serious": 3}
+{"id": "Just One More|merc/3c", "fault": "\"He owed her\" reads as if the merc is the man; why {A} owes dances is never explained.", "serious": 3}
+{"id": "Just One More|thrall/2a", "fault": "\"One cup is still enough\" comes from nowhere; the card never said she is moderate, so it does not follow.", "serious": 3}
+{"id": "Just One More|thrall/4a", "fault": "Never says who won or what she could now do; his thanks have no clear reason.", "serious": 3}
+{"id": "Just One More|thrall/4c", "fault": "\"Never wastes a second\" reads first as time, not a second candle; needs rereading.", "serious": 2}
+{"id": "Made for Them|merc/4c", "fault": "A rival losing \"happily\" is not explained, and \"Her old rival\" comes before we know who \"her\" is.", "serious": 2}
+{"id": "Too Much Talent|thrall/2c", "fault": "\"They moved together around {nickname}\" is unclear: five groups with different work, and no plain picture of what happens.", "serious": 2}
+{"id": "Just One More|merc/2b", "old": "e5542-2", "fault": "Same scene: ten toasts, one per treasure, and she barely drinks", "serious": 5}
+{"id": "Just One More|merc/3a", "old": "e5543-3", "fault": "Cook tests his usual one bowl after ten treasures; only the ending flips", "serious": 3}
+{"id": "Just One More|thrall/1a", "old": "e5493-1", "fault": "Proud comrades again carry the thrall around on their shoulders", "serious": 3}
+{"id": "Just One More|thrall/1c", "old": "e5725-1", "fault": "Given whole treat, moderate man cuts one slice, others eat the rest", "serious": 4}
+{"id": "Just One More|thrall/2b", "old": "e5547-2", "fault": "Women again tie one ribbon per gift on the thrall", "serious": 4}
+{"id": "Made for Them|merc/1a", "old": "e5545-1", "fault": "Everyone tries the relic, only he can use it, they return it", "serious": 5}
+{"id": "Made for Them|merc/2a", "old": "e5545-3", "fault": "Company considers the relic's three powers and all agree whose it is", "serious": 4}
+{"id": "Made for Them|merc/2c", "old": "e5544-1", "fault": "Relic taken to bed, and friends bring the owner a blanket", "serious": 4}
+{"id": "Made for Them|thrall/2b", "old": "e5545-1", "fault": "Others each handle the thrall's relic, then give it back", "serious": 4}
+{"id": "Made for Them|thrall/4a", "old": "e5544-4", "fault": "Gate guard again proudly recites her relic's perfect powers", "serious": 3}
+{"id": "Too Much Talent|merc/1c", "old": "e5586-3", "fault": "Comrades hammer a medal, and it is worn every day", "serious": 3}
+{"id": "Too Much Talent|merc/2a", "old": "e5546-2", "fault": "She again uses all five talents in one day, women around her", "serious": 4}
+{"id": "Too Much Talent|merc/3a", "old": "e5547-4", "fault": "Five gifts again leave the boss unable to choose the work", "serious": 3}
+{"id": "Too Much Talent|merc/4c", "old": "n0890-3", "fault": "Same joke: asking for different skills, always sent to the same person", "serious": 4}
+{"id": "Too Much Talent|thrall/1a", "old": "e5656-1", "fault": "Mercs again draw straws for time with the talented thrall, happy winner", "serious": 4}
+{"id": "Too Much Talent|thrall/2a", "old": "e5547-2", "fault": "Five ribbons become five belt colours, one per talent, worn that evening", "serious": 3}
