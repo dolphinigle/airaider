@@ -84,15 +84,41 @@ def curios():
         for f in glob.glob(f'{E6}raw/cuts/{q}-[cw]*a.png'): m = re.match(r'.*-([cw])(\d+)(?:-(\d+))?-(\d)a\.png$', f); F[int(m[2] if m[4] == '1' else m[3])] = f
         C = LOCS[p['name']]['curios'][:13]; bad += sum(i + 1 not in F for i in range(len(C))); o.append([[c['name'], c['concept'], HOLD[c['holds'][0]][0], [[s[0], s[1]] for s in c['skills']]] for c in C]); P.append([F.get(i + 1) for i in range(13)])
     print('curios without a picture', bad); put('curios', o); run([(f'cu{i}', 13, 4, 150, 150, 1, 56, sum(q, [])) for i, q in enumerate(cut(P, 4))])
+STY = {'weapon-and-shield': 'Weapon and shield', 'dual-wield': 'Dual wield', 'single-weapon': 'Single weapon', 'two-handed-heavy': 'Two-handed, heavy', 'two-handed-graceful': 'Two-handed, graceful', 'animal-companion': 'Animal companion', 'spirit-nature': 'Nature'}
+RAC = ['wolfkin', 'northerner', 'elf', 'westerner', 'dragonkin', 'easterner', 'orc', 'southerner', 'catkin']; PIX = AR + 'airaider-splash-v6/pics/'
+def looks():   # every merc and thrall picture: 36 sections (merc women, merc men, thrall women, thrall men, each of nine peoples), then by skill or fighting style
+    o = []; WN = [k.split(' / ')[1] for k in W if k.startswith('Fighting styles / ')]
+    for q, (th, sx) in enumerate(((0, 'woman'), (0, 'man'), (1, 'woman'), (1, 'man'))):
+        for r, ra in enumerate(RAC):
+            g = f'{ra}-{sx}'; R = {x['id']: x['name'] for e in ('0564', '0707') for f in glob.glob(X(e) + f'tables/{g}/rows/*.json') for x in json.load(open(f))}
+            for f in os.listdir(PIX + g):
+                if not f.endswith('.png') or f.startswith('thrall') != bool(th): continue
+                k = re.sub(r'^thrall-|-\d+\.png$', '', f); n = STY.get(k) or cap(k.replace('-', ' ')); m = re.match('(melee|ranged|magic|spirit)-unorthodox', k)
+                if m: lab, ic = 'Unorthodox ' + m[1], 'Fighting styles / Unorthodox'
+                elif k.startswith('melee-nat'): lab = 'Natural weapons' if ra in ('wolfkin', 'catkin', 'dragonkin') else 'Beast form'; ic = 'Fighting styles / ' + lab
+                elif k == 'spirit-nature': lab, ic = 'Nature spirit', 'Fighting styles / Nature'
+                elif n in WN and k != 'nature': lab, ic = n, 'Fighting styles / ' + n
+                else: lab, ic = 'Animal Handling' if k == 'animal-handling' else n, 'Skills and attributes / ' + ('Animal Handling' if k == 'animal-handling' else n)
+                o.append((q * 9 + r, lab, ic, R[f[:-4]], f'{PIX}{g}/{f}'))
+    return sorted(o)
 def people():
-    r = rnd(21); D = AR + 'airaider-splash-v6/pics/'; L = [(g, f) for g in sorted(os.listdir(D)) if os.path.isdir(D + g) for f in r.sample([x for x in sorted(os.listdir(D + g)) if x.endswith('.png')], 67)]; r.shuffle(L); L = L[:1200]
-    RN = dict(northerner='Northern human', westerner='Western human', easterner='Eastern human', southerner='Southern human', wolfkin='Wolfkin', catkin='Catkin', elf='Elf', dragonkin='Dragonkin', orc='Orc'); o = []
-    for g, f in L: ra, sx = g.rsplit('-', 1); s = re.sub(r'^thrall-|-\d+\.png$', '', f).replace('-', ' '); o.append([r.choice(MEN if sx == 'man' else WOM), RN[ra], sx, cap(s), 'Thrall' if f.startswith('thrall') else 'Merc', r.choice([1, 1, 2, 2, 2, 3, 3, 4, 5]), r.randint(3, 21)])
-    put('people', o); run([(f'pe{i}', 8, 5, 210, 280, 0, 48, [D + g + '/' + f for g, f in q]) for i, q in enumerate(cut(L, 40))])
+    L = looks(); put('people', [x[:2] + (x[3],) for x in L]); print(len(L), 'pictures'); ics = {x[1]: ico(x[2], 72) for x in L}
+    BL = {m[1]: m[0] for m in re.findall(r'^\| ([A-Z][^|]*?) \| \*\*([^|*]+)\*\* \| ([^|]+?) \| ([^|]+?) \| \*\*([^|*]+)\*\* \| ([^|]+?) \| ([^|]+?) \|', open('../../docs/design/place-art.md').read(), re.M)}
+    OWN = {'Damage': 'Company numbers / Damage', 'HP': 'Company numbers / HP', 'Morale': 'Company numbers / Morale', 'Thrifty': 'Upgrades of their own / Fine supplies', 'All skills': 'What a unit is or does / Studying', 'All attributes': 'Prizes and items / Trade attributes', 'Squad leader': 'What a unit is or does / Front of the line', 'Prodigy fighter': 'What a unit is or does / Best of the squad'}   # the last five have no icon of their own yet: borrowed
+    ef = {}
+    for k, n in json.load(open(X('0660') + 'table.json'))['effects']:
+        a = OWN.get(n) or 'Skills and attributes / ' + n
+        if a in W: ef[n] = ico(a, 116); continue
+        b = BL[n]; f = f"{glob.glob(AR + '4/experiments/E-0687-*/mock/play/i/')[0]}b-{re.sub(r'[^a-z]+', '-', b.lower()).strip('-')}.webp"; ef[n] = uri(Image.open(f), 116, q=78)
+    put('icons', dict(style=ics, effect=ef, race=[ico('Peoples, bodies, marks / ' + cap(r), 72) for r in RAC]))
+    run([(f'pe{i}', 8, 5, 204, 272, 0, 42, [x[4] for x in q]) for i, q in enumerate(cut(L, 40))])
+    S = Image.new('RGB', (9 * 200, 4 * 200)); Z = [rnd(k + 41).choice([x for x in L if x[0] == k]) for k in range(36)]
+    for k, x in enumerate(Z): S.paste(Image.open(x[4]).convert('RGB').crop((150, 20, 830, 700)).resize((200, 200), Image.LANCZOS), (k % 9 * 200, k // 9 * 200))
+    S.save('raw/page/s/co-people.webp', quality=70)
 def covers():   # one small sheet with a picture for each section, so that a contents page opens fast; enemy sheets smaller
     g = lambda n, i, c, w, h: (lambda S: S.crop((i % c * w, i // c * h, i % c * w + w, i // c * h + h)))(Image.open(f'raw/page/s/{n}.webp'))
     s = open('raw/page/f-events.js').read(); E = json.loads(s[s.index('.events=') + 8:])['l']; F = [next(i for i, e in enumerate(E) if e[0] == k) + rnd(k + 3).randrange(12) for k in range(15)]
-    for n, c, r, w, h, al, P in (('co-events', 5, 3, 288, 192, 0, [g(f'ev{i // 48}', i % 48, 8, 240, 160) for i in F]), ('co-relics', 11, 6, 100, 100, 1, [g(f're{k}', 24 + k % 8, 8, 150, 150) for k in range(66)]), ('co-enemies', 9, 4, 200, 200, 0, [g(f'en{k}-{k % 2}', 48 + k * 5 % 8, 8, 240, 240) for k in range(36)])):
+    for n, c, r, w, h, al, P in (('co-events', 5, 3, 288, 192, 0, [g(f'ev{i // 48}', i % 48, 8, 240, 160) for i in F]), ('co-enemies', 9, 4, 200, 200, 0, [g(f'en{k}-{k % 2}', 48 + k * 5 % 8, 8, 240, 240) for k in range(36)])):
         S = Image.new('RGBA' if al else 'RGB', (c * w, r * h), (0, 0, 0, 0) if al else 0); [S.paste(p.resize((w, h), Image.LANCZOS), (i % c * w, i // c * h)) for i, p in enumerate(P)]; S.save(f'raw/page/s/{n}.webp', quality=66)
     os.makedirs('raw/page/s2', exist_ok=True); [Image.open(f).resize((1408, 1408), Image.LANCZOS).save(f.replace('/s/', '/s2/'), quality=44, method=3) for f in glob.glob('raw/page/s/en*.webp')]
 if __name__ == '__main__':

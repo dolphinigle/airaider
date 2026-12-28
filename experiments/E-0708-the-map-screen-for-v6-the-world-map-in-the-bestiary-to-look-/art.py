@@ -44,3 +44,16 @@ THE PICTURES. Attached picture 2 holds the fifteen relics. Use these pictures th
 jobs = []
 for i, (ref, body, *idea) in P.items(): open(f'prompts/{i}.txt', 'w').write('\n\n'.join((HEAD, *(idea or [IDEA]), body, FEEL, END)) + '\n'); jobs.append(' '.join([i, '1672x941'] + [f'raw/ref/{r}.jpg' for r in ref]))
 open('jobs.txt', 'w').write('\n'.join(jobs) + '\n'); print(len(jobs), 'prompts')
+# Round 5: the mock's layout in the painted journal's look. The mock's own screen is attached picture 1 (raw/look/<page>.png), the painted journal picture 2.
+LAY = '''A finished, beautiful screen of a fantasy game for the PC, 16:9 landscape, 1672 x 941 pixels, seen straight on and filling the picture.
+
+Attached picture 1 is the plain working mock of this screen. Attached picture 2 is a painted page of the same book. Make the screen of picture 1 in the look of picture 2.
+
+FROM PICTURE 1, the layout: every part in its place and at its size, the same words, numbers, small pictures and icons. %s
+
+FROM PICTURE 2, the look: the handmade medieval journal, its leather, worn page edges, bookmarks, stitching, dark ink, little marginal drawings, hand-drawn frames and lettering. Everything one can press belongs to the book: a bookmark, a paper slip, a stamp, a ribbon, a wax seal, never a plain computer button. The marginal drawings stay in the empty margins and off the words and pictures.
+
+WORDS. Only the words and numbers of picture 1, spelled exactly so, horizontal and easy to read. No other writing.'''
+P5 = {'relics-2': ('relics-3_2', 'The left page is one effect, "Spirit", with its woodcut icon beside the name: four rows of eight relics, a row for each number of stars, a question mark in every place still missing, one relic chosen. The right page shows the chosen relic large.')}
+for i, (shot, t) in P5.items():
+    open(f'prompts/{i}.txt', 'w').write(LAY % t + '\n'); Image.open(f'raw/look/{shot}.png').convert('RGB').resize((1672, 941), Image.LANCZOS).save(f'raw/ref/mock-{i}.png'); open('jobs.txt', 'a').write(f'{i} 1672x941 raw/ref/mock-{i}.png raw/pics/enemies-1.png\n')

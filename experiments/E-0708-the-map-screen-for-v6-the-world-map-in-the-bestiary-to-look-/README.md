@@ -24,7 +24,15 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Result
 
-**Round 4, how to browse it (point 3229), waiting for the designer.** *All Claude's:*
+**Round 5 (point 3234): the UI is fine; three changes made; the first painting of the finished look waits for the designer.**
+
+- **Relics:** each effect stands with its own icon (E-0670's skill and attribute icons, E-0687's building icons), on the contents page, beside the section's name and on the relic. Five effects have no icon of their own yet and borrow one: Thrifty, All skills, All attributes, Squad leader, Prodigy fighter.
+- **Portraits** (*the name is Claude's*) in the place of People: all 5,526 splashes of mercs and thralls. Contents: mercs and thralls, women and men, each of nine peoples (36 tiles); a section's index is the skills and fighting styles with their icons. The titles are the concept table's own names, a stand-in.
+- **Traits:** no "seen on".
+- **The painting:** `relics-2` = the mock's Relics, Spirit page (attached picture 1) in `enemies-1`'s look (attached picture 2); `art.py`, end.
+- The page may hold 256 MB at most: the portraits are packed smaller for it (`merge.py`).
+
+**Round 4, how to browse it (point 3229): the UI is fine (point 3234).** *All Claude's:*
 
 - **The numbers, counted:** 6,286 events told 23,669 ways (E-0553), so a card is an event and its tellings are numbers on the right page. 4,608 enemies = 36 kinds x 128. 4,680 curios = 360 places x 13. 2,112 relics = 66 effects x 32. People have no upper limit.
 - **One shape for every big chapter: Contents, Section, then pages of pictures.** Events: 15 sections (Characters, Backgrounds, Thralls, Buildings and work, Factions ...), each with an index of topics (Cook, Proud, Shrine); each event has one home, its most telling subject. Enemies by kind, relics by effect, curios and places by kingdom, people by company, with an index by what a curio holds, or by merc, thrall and people. Any event is three presses away.
