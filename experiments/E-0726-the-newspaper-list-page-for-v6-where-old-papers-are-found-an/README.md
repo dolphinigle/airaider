@@ -34,5 +34,9 @@ A Haiku look: all words right, weeks 1 to 12 each once in all four; 1 the cleare
 
 **A usual paper with two MUST events** (point 3506): an edit of the accepted winter paper, `prompts/two-musts.txt` with `draw.sh`; stories e0053 and e0058 of the final event list. Shown (tab "Papers with MUST events"). The right line was too long and printed smaller: `two-musts-2` shortens it.
 
+**Picked** (point 3511): office B, the editor's, its desk to be calmer; two MUST events side by side.
+
+**The stamp on a MUST story** (point 3511): four looks by Codex, each on the two-event paper (URGENT twice) and on one with a lone event (BREAKING): `prompts/stamps-brief.md`, `stamps.sh` -> `raw/pics/stamp-1..4-two|alone.png`.
+
 ## Verdict
 
