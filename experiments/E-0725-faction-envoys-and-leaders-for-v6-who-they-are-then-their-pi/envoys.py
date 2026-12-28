@@ -8,14 +8,14 @@ F=[('jarldom','Northern Jarldom','#9ec7dc','#1c3452'),('kingdom','Western Kingdo
 ('woods','Elven Woods','#deebc8','#22461e'),('throne','Dragon Throne','#2c2828','#e8a83a'),('horde','Orc Horde','#1e4a2c','#e8d6aa')]
 # "x<y": suggested x, was y (y: the men's mix of point 3578, the women's never confirmed)
 BODY={'jarldom':('bara hunk musclegut bear','curvy voluptuous slender toned<muscular'),
-'kingdom':('hunk bara slender<lean mature','curvy slender voluptuous curvy'),
-'empire':('hunk bara lean hunk','curvy slender voluptuous mature'),
+'kingdom':('hunk bara slender<lean mature','curvy slender voluptuous mature<curvy'),
+'empire':('hunk bara lean hunk','curvy slender voluptuous plump<mature'),
 'isles':('hunk bara mature bear','curvy voluptuous slender toned<muscular'),
 'tribes':('bara hunk bear bara','curvy slender voluptuous toned<muscular'),
-'bazaar':('hunk bara hunk<musclegut lean','curvy slender voluptuous curvy'),
+'bazaar':('hunk bara hunk<musclegut lean','curvy slender voluptuous thick<curvy'),
 'woods':('hunk bara slender lean<hunk','slender curvy voluptuous slender'),
 'throne':('hunk bara musclegut hunk','curvy voluptuous slender curvy'),
-'horde':('bara hunk musclegut bara','curvy voluptuous slender thick')}
+'horde':('bara hunk musclegut bara','curvy voluptuous slender muscular<thick')}
 NAME={'bara':'Muscular','musclegut':'Beefy','bear':'Burly'}; nm=lambda x:NAME.get(x,x.capitalize())
 def mark(k):
     im=Image.open(f'{RAW}/marks/{k}.png').convert('RGBA'); im.thumbnail((144,144)); b=io.BytesIO(); im.save(b,'WEBP',quality=88)

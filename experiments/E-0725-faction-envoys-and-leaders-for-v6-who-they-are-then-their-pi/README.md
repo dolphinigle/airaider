@@ -165,7 +165,7 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 **Page:** https://claude.ai/artifact/BF5WZJTEebRAafbCw6VKay (slug `52f29419-f0d9-4aa4-8cbc-34709d02ef6a`), made by `envoys.py` into `raw/envoys/`, published from there.
 
 **Settled by the designer:**
-- **The men's bodies** (points 3578, 3579), four a faction: `envoys.py`. **Point 3625: checked against the locked `docs/design/body-shares.json`; five changes suggested, waiting for the designer** (`envoys.py` `BODY`, "new<old"): Toned for Muscular in the Jarldom, Isles and Wolfkin women; Kingdom's Lean man Slender. The designer's own two (point 3626): the Elves' second Hunk is Lean, the Catfolk's Beefy man a Hunk; the Throne keeps its Beefy man.
+- **The men's bodies** (points 3578, 3579), four a faction: `envoys.py`. **Point 3625: checked against the locked `docs/design/body-shares.json`; five changes suggested, waiting for the designer** (`envoys.py` `BODY`, "new<old"): Toned for Muscular in the Jarldom, Isles and Wolfkin women; Kingdom's Lean man Slender. The designer's own two (point 3626): the Elves' second Hunk is Lean, the Catfolk's Beefy man a Hunk; the Throne keeps its Beefy man. And the women's fourth (point 3627): Kingdom Mature, Empire Plump, Catfolk Thick, Orcs Muscular.
 - **Themes and clothes** a faction (points 3581, 3583, 3588, 3604): `envoys.json`, "themes" and "clothing". Generic, never a fixed item for all eight.
 - **How the message arrives** and the personality: the cards in `docs/design/factions.artifact.html` (point 3600: the Wolfkin brings nothing, the Elves a poem in a letter or spoken).
 - **As hot as possible** (point 3570). One voice a gender in each faction, so the eight are alike in personality.
