@@ -72,10 +72,10 @@ def place(k,f,cap):
     al,_,ar,_=A.crop((0,round(t+.2*h),im.width,round(t+.5*h))).getbbox(); z=TALL*804/h   # slot pixels to one of the picture's
     right=-((im.width-ar)*z+OUT*(ar-al)*z)/1156*100; top=TOP*100-t*z/804*100
     cmp+=f'<figure><button class="st pl" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img style="height:{im.height*z/804*100:.1f}%;top:{top:.1f}%;right:{right:.1f}%" src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
-for k,f,n in (('throne','envoy-throne-k2','Dragon Throne A, the giant sword'),('throne','envoy-throne-k1','Dragon Throne B, the dragon’s head weapon'),('throne','envoy-throne-m1','Dragon Throne C, the hammer, facing you'),('horde','envoy-horde-k1','Orc Horde A, pounding his chest'),('horde','envoy-horde-k2','Orc Horde B, showing off his arm')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+for k,f,n in (('throne','envoy-throne-n1','Dragon Throne'),('horde','envoy-horde-k1','Orc Horde A, pounding his chest'),('horde','envoy-horde-k2','Orc Horde B, showing off his arm')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
 new,cmp=cmp,''
 for k,f,n in (('jarldom','envoy-jarldom-i2','Northern Jarldom'),('empire','envoy-empire-h1','Eastern Empire'),('isles','envoy-isles-h1','Southern Isles'),('bazaar','envoy-bazaar-h1','Catfolk Bazaar'),('woods','envoy-woods-h1','Elven Woods'),('kingdom','envoy-kingdom-g2','The knight'),('kingdom','envoy-kingdom-w2','The lady knight'),('tribes','envoy-tribes-f8','The Wolfkin'),('throne','envoy-throne-i2','Dragon Throne, the hunk')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
-PIC={'kingdom':('envoy-kingdom-g2','Accepted'),'tribes':('envoy-tribes-f8','Accepted'),**{k:(f'envoy-{k}-h1','Accepted') for k in('empire','isles','bazaar','woods')},'jarldom':('envoy-jarldom-i2','Accepted'),'throne':('envoy-throne-k2','New, A'),'horde':('envoy-horde-k1','New, A')}   # a picture beside its row
+PIC={'kingdom':('envoy-kingdom-g2','Accepted'),'tribes':('envoy-tribes-f8','Accepted'),**{k:(f'envoy-{k}-h1','Accepted') for k in('empire','isles','bazaar','woods')},'jarldom':('envoy-jarldom-i2','Accepted'),'throne':('envoy-throne-n1','New'),'horde':('envoy-horde-k1','New, A')}   # a picture beside its row
 bold=lambda t:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',t); ctab=''
 for k,name,bg,ink in F:
     c=CON['concepts'][k]; p=''
