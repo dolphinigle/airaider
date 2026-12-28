@@ -598,4 +598,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0719](E-0719-the-last-screens-for-v6-a-new-look-lessons-the-year-in-revie/) | "The last screens for v6: a new look, lessons, the year in review, the calendar, AI credit (concept art)" | lab | done | "First tries only: every screen went to another session before it was judged (points 3384, 3403)." | 2026-12-28 |
 | [E-0720](E-0720-the-teaching-screen-for-v6-lessons-at-the-training-hall-and-/) | The teaching screen for v6: lessons at the Training Hall and the Pit | lab | running |  | 2026-12-28 |
 | [E-0721](E-0721-teaching-and-lessons-for-v6-the-screen-as-concept-art/) | "Teaching and lessons for v6: the screen as concept art" | lab | running |  | 2026-12-28 |
+| [E-0722](E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/) | "The special edition for v6: the paper of the year's first week tells the year before (concept art)" | lab | running |  | 2026-12-28 |
 <!-- index:end -->

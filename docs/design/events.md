@@ -314,6 +314,10 @@ What surely follows from what the player did or the week brought: a building sta
 
 **1★ minor news (small news above):** it stands in the newspaper's left column the week the building reaches tier 2, 3 or 4, and never takes the week's event slot. Three stories a tier-up, variants of one event: men only, women only, both. They fit any fort and give nothing. (The fourth, tied to a land, with its gift, is out: point 3399.) **Coming: two events a tier-up, each with the usual four variants (point 3400);** the sample is on the page. Every player sees these in every game, so they are varied. **Accepted and in the final list (point 3322):** 159 events, `one.jsonl` row "A building reaches tier 2, 3 or 4" (`tiers4_in.py`); one picture each, the third story's. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` in E-0553.
 
+### The year's first week has no events (v6, point 3419)
+
+**In the first week of spring nothing happens, and the paper is a special edition about the year before** (the designer: "the firts week of the year (first of spring) should NOT have events. instead, the newspaper is a special edition, and the main body is detailing the last years exploits"). *Claude's reading:* no week's event, no raid or other threat landing, nothing from the queue; what was due comes a week later, the small news too. The first one opens Year 2, since the game begins in the second week of spring. The page: [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md), not accepted yet.
+
 ### No events that teach the game (point 3186)
 
 **Tutorial events are deprecated: the goals teach the game** ([goals.md](goals.md); the designer, 2026-12-28: "tutorial events are deprecated in favor of goals"). Write none. The first autumn's own event (point 2012) is dropped with them: the goal "The first winter" opens in the first autumn instead and explains winter. An event still says in its own words what has just happened to the player (a raid, a debt), as any event does.
