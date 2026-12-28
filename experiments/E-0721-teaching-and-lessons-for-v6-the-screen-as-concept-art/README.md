@@ -2,10 +2,10 @@
 id: E-0721
 title: "Teaching and lessons for v6: the screen as concept art"
 date: 2026-12-28
-status: running
+status: done
 type: lab
 question: What does the screen look like on which the player picks who learns, what, and from whom?
-verdict:
+verdict: "The Roster's UI with a lesson in place of the facts: every skill shows how far it could go, one press fills in the whole lesson, four places along the foot. Accepted (point 3424)."
 decisions: [D-1103]
 commit:
 ---
@@ -52,10 +52,14 @@ One menu for both buildings (point 3417): everybody in rows, each skill with how
 - **Levels are the own ones, without bonuses** (the Roster's rows show the sum): a lesson teaches the own level.
 - *Stand-ins:* recruits' Morale and new thralls' Terror raised to about 47, as in a well-kept company; Terror's level table filled in by eye outside the known rows.
 
-### The painting, `teach-2`, waiting for the designer
+### The painting, `teach-2`: accepted (point 3424)
 
 From the mock (`mock/facts.cjs` shoots it), the painted Roster, Anselm's splash and the fifteen faces; Codex, $0, 93 s. Haiku, against the mock: every name, number and star right. It differs in small signs: no race signs beside the gender, a boot for Arung's Nature, Morale's face for Iwa's Terror, no heart on the hurt. Where the two differ the mock is right. With three teachers the lower part of the card is empty.
 
+## Verdict
+
+Accepted: "yes they look fine. save and record." Pictures: `docs/img/concept-art/teaching-guide/` (`mock/guide.json` shoots the mock's eight); notes: concept-art.md "The teaching screen". A first picture that began from a composition was "really not functional"; the list of what the player wants led to a mock that was right in its idea at once.
+
 ## Next
 
-The designer's word on the painting; then it goes to concept-art.md with notes for the implementor, and the end of a lesson into the end of week screen (point 3386).
+The end of a lesson inside the end of week screen (point 3386).
