@@ -20,11 +20,18 @@ Page: https://claude.ai/artifact/CM8Rj57DeyKxCC9gM7qUzH (slug `5be3fa2e-fc05-40a
 
 ## Result
 
-**Round 1, waits for the designer:** 107 new deeds in ten groups, all *Claude's draft*. What was accepted in E-0712 was one big win in spite of who somebody is, or loud luck; counters, work records and love by itself were turned down. So the lens here is **who they are against what they beat**: a work skill against a kind of enemy (17), a personality or body trait (25), a people (11), an old life (6), a fighting style (7), against the odds (14), luck and embarrassment (9), thralls (8), for somebody else, always in a fight (5), the long road (5).
+**Round 1, answered in point 3339: ten picked**, with changes (Wouldn’t Hurt a Fly on Nightmare, Patchwork with two injuries), Jack of All Trades at level 18, and a new one, won without the battle item made against the boss (the Hard Way, *Claude's name*): 30 agreed, in [epithets.md](../../docs/design/epithets.md). What was not picked: achievement-ideas.md, "From the fifth list". It was: 107 new deeds in ten groups, all *Claude's draft*. What was accepted in E-0712 was one big win in spite of who somebody is, or loud luck; counters, work records and love by itself were turned down. So the lens here is **who they are against what they beat**: a work skill against a kind of enemy (17), a personality or body trait (25), a people (11), an old life (6), a fighting style (7), against the odds (14), luck and embarrassment (9), thralls (8), for somebody else, always in a fight (5), the long road (5).
 
 Rules read for it: boss types and their looks (enemy-types.md), traits, backgrounds, injuries (mercs.md), the elite Undying (rises once), Gate and Wound checks (quests.md), a recruit waits three weeks, a squad always has a merc in it.
 
 *Claude's defaults, not asked yet:* the working name becomes the achievement's name, the person's real nickname stays written for them; the workers' group counts on Hard too, everything else on Nightmare; each is once a game; a deed that earns two epithets gives both, one a week, the rarest first.
+
+**Round 2, waits for the designer** (`table/new2.py`), 77 new, all *Claude's draft*:
+- **One for each of the 24 personalities:** four agreed, 20 new, 17 of them away from quests or without a Nightmare.
+- **Old lives against monsters:** every background against its own enemy type on a Nightmare, all 36 types used once. There are 38 backgrounds, so soldier shares with officer and thug with jailer.
+- **Life in the fort:** 21, nothing to do with quests.
+
+Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of lessons under a level 20 trainer, but only where the stars allow it. A 1★ skill's cap is level 12 and XP past it falls to a tenth, then a thirtieth and on, so its way to 18 never ends; each of the six needs about 3.5★ or more, raised with items. Asked: would four skills do?
 
 ## Next
 

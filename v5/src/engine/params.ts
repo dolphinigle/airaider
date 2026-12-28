@@ -906,6 +906,7 @@ export const P = {
     // R88 (D-1103 point 51, the designer: "drop level offset"; E-0387 build spec section 9): every card at the world level (the squad's); the
     // difficulty lives in the foe generator and the pack (R93). Was levelOffset { easy −1, medium 0, hard +1, nightmare +1 } (D-0520, D-0804)
     // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight
+    nightmareMinLevel: 20,   // D-1103 point 3339 (the designer: "pls fix nightmare quests so their level is always at least level 20 so you cant cheese it"): a nightmare is dealt at the world level, never under this; its foes, checks and rewards read that level
     nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     // balance.md: the rest are Unknowns; D-1178: a relic Unknown from week 1 (roster's ticketKinds); D-0428: a captive only once the pens stand
     unknownKinds: { recruit: 38.9, captive: 7.51, relic: 53.59 } as Record<string, number>, // balance-numbers.md "loot": the Unknown kinds' weights = each kind's share of the tickets loot deals a game (E-0382 step 4); was { recruit: 39.32, captive: 7.59, relic: 53.09 }

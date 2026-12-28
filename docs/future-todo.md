@@ -1357,7 +1357,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** OPEN AGAIN, towards about 100, which are also the hard achievements (point 3328, E-0718: 107 new ideas wait for the designer's picks); 18 deeds agreed ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the 521,504 offline names (E-0714: being written, point 3293); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** OPEN AGAIN, towards about 100, which are also the hard achievements (points 3328, 3339, E-0718: round 2 waits for the designer's picks); 30 deeds agreed ([epithets.md](design/epithets.md), points 3280, 3281); final (point 3283); left: the 521,504 offline names (E-0714: being written, point 3293); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 

@@ -1,6 +1,6 @@
 # Epithets (v6): the core document
 
-**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** The 18 below stand; 107 new ideas wait for picks: [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
+**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** **30 are agreed (point 3339), in the tables below;** round 2 waits for picks: [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
 
 **FINAL (2026-12-28, D-1103 point 3283, the designer: "record and finalize the list of epithets so i can give it to the event writer").** 18 deeds. To look at: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP. How the list came about: E-0712. v5 keeps its own ([mercs.md](mercs.md) "Epithets").
 
@@ -8,15 +8,15 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## The list
 
-**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 17 of the 18, a thrall 17 of the 18, and the names of the two are never mixed.
+**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 29 of the 30, a thrall 28, and the names of the two are never mixed.
 
 | | Mercs | Thralls |
 |---|---|---|
-| Deeds | the 16 shared + the Rental | the 16 shared + Could Have Run |
+| Deeds | the 27 shared + the Rental, Count to Ten | the 27 shared + Could Have Run |
 | Who gives the names their voice | 165 archetypes (315 with the gender) | 32 dispositions (64 with the gender) |
-| Written names, AI off | 433,440 | 88,064 |
+| Written names, AI off (the first 18 only) | 433,440 | 88,064 |
 
-### Mercs and thralls both (16)
+### Mercs and thralls both (27)
 
 | Working name | Deed | What is also true | How many people can earn it |
 |---|---|---|---|
@@ -36,12 +36,24 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 | Master of a skill | Reached level 21 in a skill. **21 epithets, one a skill:** the 17 work skills, and Melee, Ranged, Magic, Spirit | Past level 20, where nearly everybody stops. The skill is known. | several |
 | the Genius | Reached level 21 in two skills | They already have the epithet for one of the two. | several |
 | (their core epithet) | Served the company for twenty years | Everybody here knows exactly who they are. See the rule under Names. | several |
+| Nowhere to Run | A craven person won a Nightmare boss fight as the last one standing | Craven. Both others were knocked out. | once |
+| the Big Speech | A quiet person passed a Negotiation check on a Nightmare quest | Quiet. | once |
+| Had a Thought | A dim person passed a Lore check on a Nightmare quest | Dim: slow of wit. | once |
+| Wouldn’t Hurt a Fly | A kind person struck down every single enemy of a Nightmare quest, in all its fights | Kind. Two others were in the squad and struck down nobody. | once |
+| Not the Face | A very handsome or very beautiful person struck down a Nightmare boss with a 5★ injury to the face | Very handsome or very beautiful, and the face was ruined before the quest. | once |
+| Forgot the Bag | Struck down a Nightmare boss after nobody in the squad had brought a battle item | It counts for the Hard Way too. | once |
+| Started Badly | Won a Nightmare fight alone after both others were knocked out before a single enemy was | Any of the quest’s fights, not only the boss’s. | once |
+| Same Leg Again | Had a 5★ injury healed and got it again, in the same place, on their very next quest | Any of the five places: arm, leg, head, face, chest. | once |
+| Patchwork | Struck down a Nightmare boss while carrying two 5★ injuries | Both injuries are from before the quest. | once |
+| Jack of All Trades | Reached level 18 in six different skills | Needs six skills whose stars allow level 18. | once |
+| the Hard Way | Struck down a Nightmare boss without the battle item that is made against it | Every Nightmare boss is Undying, Ironclad, Frenzied or Herculean, and one battle item softens each. | once |
 
-### Mercs only (1)
+### Mercs only (2)
 
 | Working name | Deed | What is also true | How many people can earn it |
 |---|---|---|---|
 | the Rental | Was sent out on loan 50 times | 50 separate weeks at work for other people, for a fee. | once |
+| Count to Ten | A wrathful person won over a 5★ captive as a merc | Wrathful. It took weeks of talking in the Training Pit. | once |
 
 ### Thralls only (1)
 
@@ -54,6 +66,8 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 - *Claude's notes, from the rules:* the column "What is also true".
 
 ## For the event writer
+
+**Wait until the list is full (point 3320).** The counts below are for the first 18.
 
 - **Two kinds of event (point 3305).** *The main event:* once a game, the first time anybody earns an epithet of that kind. *The small news:* a line in the newspaper, only for the four epithets that several people can earn, each time somebody after the first earns it. **One of each is enough:** one main event an epithet, one small news item a repeatable epithet.
 - **No reward (point 3322):** an epithet's event has no effect; the epithet is the prize.

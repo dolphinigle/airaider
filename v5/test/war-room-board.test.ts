@@ -76,6 +76,14 @@ describe('D-0804: the standing nightmare', () => {
     expect(n.wp).toBeCloseTo(questWp(s, n.level)); // D-1019: the merc WP the card was dealt at
   });
 
+  it('D-1103 point 3339: a nightmare is never under Lv 20, whatever the Prestige; the other cards keep the world level', () => {
+    const s = openNightmare(newGame({ seed: 9 })), b = makeBoard(s), n = b.find(q => q.difficulty === 'nightmare')!;
+    expect(worldLevel(s)).toBeLessThan(20);
+    expect(n.level).toBe(20);
+    expect(n.wp).toBeCloseTo(questWp(s, 20)); // so its rewards are Lv 20's too
+    for (const q of b) if (q !== n) expect(q.level).toBe(worldLevel(s));
+  });
+
   it('stands unchanged week after week, its weeks left counting down, and is replaced once it has stood its weeks', () => {
     let s = nightGame(3);
     const first = night(s)!;
