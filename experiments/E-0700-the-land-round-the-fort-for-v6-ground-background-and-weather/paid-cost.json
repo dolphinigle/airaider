@@ -2500,5 +2500,41 @@
    "total_tokens": 3685
   },
   "usd": 0.0718
+ },
+ {
+  "id": "paid-coast-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1739,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 239
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3694
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-coast-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1739,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 239
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3694
+  },
+  "usd": 0.0718
  }
 ]
