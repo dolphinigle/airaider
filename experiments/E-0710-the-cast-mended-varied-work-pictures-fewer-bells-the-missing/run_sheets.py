@@ -4,20 +4,26 @@ Order: mercs, combat thralls' splashes, their sheets, work thralls. Log raw/run.
 import json,os,sys,random,shutil,subprocess,threading,time,glob,re
 from concurrent.futures import ThreadPoolExecutor
 ME=os.path.dirname(os.path.abspath(__file__)); W=int(sys.argv[1]); X=sys.argv[2] if len(sys.argv)>2 else ''; N=int(X) if X.isdigit() else None
-P=json.load(open(ME+'/raw/plan.json')); first=P['ready'][0]; json.dump([first],open(ME+'/raw/one-sheet.json','w'))
-G={'__name__':'pilot_sheets','__file__':ME+'/pilot.py'}; sys.argv=['pilot.py','sheet','list',ME+'/raw/one-sheet.json']; exec(compile(open(ME+'/pilot.py').read(),ME+'/pilot.py','exec'),G); T,ART,W7,V6=G['T'],G['ART'],G['W7'],G['V6']
+P=json.load(open(ME+'/raw/plan.json')); first=P['ready'][0]; json.dump([first],open(ME+'/raw/one-sheet-'+str(os.getpid())+'.json','w'))
+G={'__name__':'pilot_sheets','__file__':ME+'/pilot.py'}; sys.argv=['pilot.py','sheet','list',ME+'/raw/one-sheet-'+str(os.getpid())+'.json']; exec(compile(open(ME+'/pilot.py').read(),ME+'/pilot.py','exec'),G); T,ART,W7,V6=G['T'],G['ART'],G['W7'],G['V6']
 STOP=ME+'/raw/sp/STOP'; os.path.exists(STOP) and os.remove(STOP); LK=threading.Lock(); LG=threading.Lock(); bad=[]; n=[0]; run_bad=[0]
 nm=lambda i:i.replace('/','~')
 def log(*a):
     with LG: open(ME+'/raw/run.log','a').write(time.strftime('%d %H:%M ')+' '.join(map(str,a))+'\n')
 def splash(i): return next((p for p in (f'{ME}/raw/pics/{nm(i)}.png',f'{W7}/raw/pics/{nm(i)}.png',f'{V6}/{i}.png',f'{V6}/{i}.webp') if os.path.exists(p)),None)
+AN=json.load(open(ME+'/animals.json'))   # who turns into a real animal at work, and into what
+def text(i):
+    t=T.text(ART[i]); m='In both work pictures the thing they work on'; assert t.count(m)==1
+    if re.search(r'\b(hang\w*|dangl\w*|suspended|swinging)\b',ART[i]['a']+ART[i]['b']): t=t.replace(m,'What hangs in the work pictures hangs from a small wooden stand, seen whole. '+m)   # else its rope ends in the air (the pike mercenary's ring)
+    if i in AN: t=t.replace(m,AN[i]+' '+m)
+    return t
 def sheet(i):
     if os.path.exists(STOP) or os.path.exists(f'{ME}/raw/pics/sheet-{nm(i)}.png'): return
     s=splash(i)
     if not s: bad.append(('s',i)); return log('NO SPLASH',i)
     src=f'{ME}/raw/in/src/{i}.png'; cut=f"{ME}/raw/cut/raw/inputs/{i.replace('/','--')}.png"; inp=f'{ME}/raw/in/{nm(i)}.png'
     try:
-        with LK: os.makedirs(os.path.dirname(src),exist_ok=True); shutil.copy(s,src); T.S.cut(i); shutil.move(cut,inp); os.remove(src); open(f'{ME}/prompts/sheet-{nm(i)}.txt','w').write(T.text(ART[i]))
+        with LK: os.makedirs(os.path.dirname(src),exist_ok=True); shutil.copy(s,src); T.S.cut(i); shutil.move(cut,inp); os.remove(src); open(f'{ME}/prompts/sheet-{nm(i)}.txt','w').write(text(i))
         r=subprocess.run(['nice','./draw.sh','sheet-'+nm(i),'raw/in/template.png',f'raw/in/{nm(i)}.png'],cwd=ME,capture_output=True,text=True).stdout.strip()
     except Exception as e: r='ERROR '+repr(e)
     done('s',i,f'{ME}/raw/pics/sheet-{nm(i)}.png',r)
