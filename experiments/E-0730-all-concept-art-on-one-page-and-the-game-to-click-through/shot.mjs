@@ -1,0 +1,20 @@
+// node shot.mjs <page folder> <out>   opens both views at three widths, looks for errors and sideways scroll, plays through the game by real clicks
+import fs from 'fs'; import http from 'http'; import path from 'path'; const M = await import('../E-0674-the-fort-built-from-pieces-facade-walkways-roofs-stairs-deco/browser.mjs'); const [, , dir, out] = process.argv; fs.mkdirSync(out, { recursive: true });
+const srv = http.createServer((q, r) => { const u = q.url.split('?')[0], f = path.join(dir, u === '/' ? 'index.html' : decodeURIComponent(u)); if (!fs.existsSync(f)) { console.log('404', u); r.writeHead(404); return r.end() } r.writeHead(200, { 'content-type': { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp' }[path.extname(f)] || '' }); fs.createReadStream(f).pipe(r) }).listen(0), url = `http://localhost:${srv.address().port}/`;
+const b = await M.chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
+for (const [n, w, h] of [['wide', 1440, 900], ['mid', 760, 900], ['phone', 390, 800]]) {
+  const p = await b.newPage({ viewport: { width: w, height: h } }); p.on('pageerror', e => console.log('ERROR', e.message)); p.on('console', m => m.type() === 'error' && console.log('console', m.text()));
+  const side = async t => console.log(n, t, 'sideways', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth));
+  await p.goto(url); await p.waitForTimeout(900); await side('wall'); await p.screenshot({ path: `${out}/${n}-wall.png` });
+  await p.click('#v-play'); await p.waitForTimeout(500); await side('play'); await p.screenshot({ path: `${out}/${n}-play.png` });
+  if (n !== 'wide') { await p.evaluate(() => GAME.go('fort-1-busy')); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/${n}-fort.png` }); await p.close(); continue }
+  const press = async say => { const l = p.locator('#spots button', { hasText: say }).first(), a = await p.evaluate(() => GAME.at); const k = await l.count() ? await l.boundingBox() : null; if (!k) return console.log('NO BUTTON', say, 'on', a); const pt = [k.x + Math.min(k.width - 3, k.width * .5), k.y + k.height * .5]; await p.mouse.click(...pt); await p.waitForTimeout(130); console.log(' ', a, '->', say, '->', await p.evaluate(() => GAME.at)) };
+  for (const s of ['New company', 'Next', 'This is me', 'We ride together', 'Build here', 'Fly it', 'Begin', 'Open the gate', 'Quests', 'Choose Squad', 'Send']) await press(s);
+  for (let i = 0; i < 2; i++) { await p.mouse.click(720, 400); await p.waitForTimeout(130) } console.log('  at', await p.evaluate(() => GAME.at)); await p.click('#b-home'); await press('End Week'); await press('End Week');
+  for (let i = 0; i < 16 && !/quest-end/.test(await p.evaluate(() => GAME.at)); i++) { await p.mouse.click(720, 330); await p.waitForTimeout(110) } console.log('  at', await p.evaluate(() => GAME.at)); await press('Continue'); await press('Continue');
+  console.log('  fort now', await p.evaluate(() => GAME.at)); await p.click('#b-show'); await p.waitForTimeout(250); await p.screenshot({ path: `${out}/fort-buttons.png` }); await press('Smithy'); await press('Upgrades'); await p.keyboard.press('Escape'); await press('Close'); await press('Quit');
+  await p.click('#b-start'); await press('Quit'); console.log('  said', await p.textContent('#gone')); await p.click('#b-note'); await p.fill('#note-text', 'try'); await p.click('#note-shut'); console.log('notes', await p.textContent('#n-count'));
+  await p.click('#v-all'); await p.fill('#find', 'smithy'); console.log('found', await p.locator('.grid button:visible').count()); await p.fill('#find', ''); await p.locator('.grid button').nth(20).click(); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/big.png` }); await p.keyboard.press('Escape');
+  await p.evaluate(() => { document.getElementById('size').value = 120; document.getElementById('size').oninput() }); await p.waitForTimeout(500); await p.screenshot({ path: `${out}/wall-small.png` }); await p.close()
+}
+await b.close(); srv.close();

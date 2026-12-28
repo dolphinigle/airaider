@@ -606,4 +606,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0727](E-0727-attack-names-for-a-game-without-ai-one-plain-name-per-style-/) | Attack names for a game without AI: one plain name per style and attack | lab | abandoned | Not needed. v5 already has names for all 29 styles (E-0479) and v6 uses them as they are (D-1103 point 3596) | 2026-12-28 |
 | [E-0728](E-0728-the-company-flag-for-v6-patterns-and-emblems-to-pick-from-fi/) | The company flag for v6: patterns and emblems to pick from, first a demo | lab | done | "Yes. 100 patterns by code, 100 emblems drawn six a sheet in white and coloured by code, 16 colours, a size slider 50 to 125%; accepted (D-1103 points 3623, 3624)." | 2026-12-29 |
 | [E-0729](E-0729-the-sounds-of-the-covers-flying-off-and-of-the-fort/) | The sounds of the covers flying off, and of the fort | lab | running |  | 2026-12-29 |
+| [E-0730](E-0730-all-concept-art-on-one-page-and-the-game-to-click-through/) | All concept art on one page, and the game to click through | playtest | running |  | 2026-12-29 |
 <!-- index:end -->

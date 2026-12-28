@@ -4,11 +4,11 @@ Every **accepted** concept picture of the game, where its file is, what it shows
 
 This page lists and points. The rules that the pictures settle live in one home each: the general art rules in [art.md](art.md), the fort and its rooms in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone), quest staging in [presentation.md](presentation.md). Sources are cited in brackets: D-1103 points ("pt") and experiments (E-). Updated 2026-12-22.
 
-**What is still to do, and everything that is done, read out of v5: [concept-art-directory.md](concept-art-directory.md)** (pt 2556; with pictures: https://claude.ai/artifact/Q6F1uwm9ukWyymKzUN6GJ1).
+**What is still to do, and everything that is done, read out of v5: [concept-art-directory.md](concept-art-directory.md)** (pt 2556; its page is replaced by the one below).
 
 ## 1. What is accepted
 
-**All of it on one page, numbered:** https://claude.ai/artifact/TMR6JUZEBENpSXS2tiygnA (E-0667 `allart.py`; rerun it when a picture is added). Its Older tab holds what has been replaced since or was drawn before the figures' style (E-0608): the Sky Isles, the Hold's twelve finals (their look now: the six forts), its first fourteen rooms and its details; they still count for the rules they settle, not for how things look.
+**All of it on one page, and the game to click through from picture to picture:** https://claude.ai/artifact/JWW6FVG2rYAKdxsoATWwLZ (pt 3644; [E-0730](../../experiments/E-0730-all-concept-art-on-one-page-and-the-game-to-click-through/README.md) says how to add a picture and lists the gaps found). It replaces the numbered page https://claude.ai/artifact/TMR6JUZEBENpSXS2tiygnA (E-0667 `allart.py`), whose numbers older notes cite. The old page's Older tab holds what has been replaced since or was drawn before the figures' style (E-0608): the Sky Isles, the Hold's twelve finals (their look now: the six forts), its first fourteen rooms and its details; they still count for the rules they settle, not for how things look.
 
 | Set | Files | Accepted | Made in | Page tab |
 |---|---|---|---|---|
@@ -1287,7 +1287,7 @@ Briefs are written from the designer's verbatim points and the settled data (v5 
 
 ## 9. Updating this page
 
-When the designer accepts a concept picture: copy it into `docs/img/concept-art/` under a plain name, add its row here with the point that accepted it, and write any rule it settles into its home page (section 1's links), not here. A dropped set moves to section 5.
+When the designer accepts a concept picture: copy it into `docs/img/concept-art/` under a plain name, add its row here with the point that accepted it, and write any rule it settles into its home page (section 1's links), not here. A dropped set moves to section 5. Then add it to the page of all concept art (E-0730 README, "Setup").
 
 ## Pages and their local folders
 

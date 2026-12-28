@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Fort Misfits: every screen, and play</title>
+<meta name="claude:search" content="Every accepted concept picture of the game Fort Misfits on one wall, in sections from the title screen to the Prestige gallery, and a clickable walk through the game: each button on a picture leads to the next picture. A viewer can look for a screen, open it large, play from it, and write notes on what is missing or needs fixing. Dark brown ground, painted screens. Also called the concept art wall, prototype or click-through.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header id="top"><h1>Fort Misfits</h1>
+<nav id="views" aria-label="Views"><a href="#all" id="v-all">Every screen</a><a href="#play" id="v-play">Play</a></nav>
+<div id="tools"><input id="find" type="search" placeholder="Find a screen" aria-label="Find a screen"><label id="sizer">Size <input id="size" type="range" min="120" max="460" value="190" aria-label="Size of the pictures"></label></div>
+<button id="notes-open">My notes <b id="n-count">0</b></button></header>
+<main id="wall" hidden><nav id="jump" class="scroll" aria-label="Sections"></nav><div id="secs"></div></main>
+<main id="play" hidden><div id="stage"><div id="pic"><div id="now" role="img"></div><div id="was" aria-hidden="true"></div><div id="spots"></div><div id="gone" role="status" hidden></div></div></div>
+<div id="bar"><button id="b-back">Back</button><button id="b-home">Fort</button><button id="b-start">Title</button><span id="name" aria-live="polite"></span><span id="kin" class="scroll"></span><button id="b-show" aria-pressed="false">Show buttons</button><button id="b-note">Note</button><button id="b-full">Full screen</button></div></main>
+<dialog id="big"><div class="head"><b id="big-name"></b><button id="big-prev" aria-label="The one before">‹</button><button id="big-next" aria-label="The next one">›</button><button id="big-play">Play from here</button><button id="big-note">Note</button><button id="big-shut">Close</button></div><div id="big-box"><div id="big-img" role="img"></div></div></dialog>
+<dialog id="note"><div class="head"><b id="note-name"></b><button id="note-shut">Done</button></div><textarea id="note-text" placeholder="What is missing here, or needs fixing?"></textarea></dialog>
+<dialog id="notes"><div class="head"><b>My notes</b><button id="notes-copy">Copy all</button><button id="notes-shut">Close</button></div><p id="notes-none">No notes yet. Press Note on any screen, then copy them all here and paste them to me.</p><ul id="notes-list"></ul></dialog>
+<script src="data.js"></script><script src="app.js"></script></body></html>

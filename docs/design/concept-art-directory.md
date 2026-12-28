@@ -1,6 +1,6 @@
 # Concept art directory
 
-**What needs concept art, what is done and what is not** (D-1103 point 2556), read out of v5's code. Page with the pictures: https://claude.ai/artifact/Q6F1uwm9ukWyymKzUN6GJ1. **Made by `build.py` from `directory.txt` in [E-0671](../../experiments/E-0671-the-concept-art-directory-everything-in-v5-that-needs-concep/README.md): change that file, never this one.** The accepted pictures and the notes for building them: [concept-art.md](concept-art.md).
+**What needs concept art, what is done and what is not** (D-1103 point 2556), read out of v5's code. All the pictures on one page, and the game to click through: https://claude.ai/artifact/JWW6FVG2rYAKdxsoATWwLZ (its own page, https://claude.ai/artifact/Q6F1uwm9ukWyymKzUN6GJ1, is old: point 3644). **Made by `build.py` from `directory.txt` in [E-0671](../../experiments/E-0671-the-concept-art-directory-everything-in-v5-that-needs-concep/README.md): change that file, never this one.** The accepted pictures and the notes for building them: [concept-art.md](concept-art.md).
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|

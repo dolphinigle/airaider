@@ -1,0 +1,3479 @@
+[
+{
+"name": "Starting the game",
+"pics": [
+{
+"id": "title",
+"src": "concept-art/screens/title.jpg",
+"cap": "Title screen",
+"w": 1672,
+"h": 941
+},
+{
+"id": "start-1-story",
+"src": "concept-art/screens/start-1-story.jpg",
+"cap": "New company: the story and how hard",
+"w": 1672,
+"h": 941
+},
+{
+"id": "start-2-roll",
+"src": "concept-art/screens/start-2-roll.jpg",
+"cap": "You: rolled",
+"w": 1672,
+"h": 941
+},
+{
+"id": "start-3-create",
+"src": "concept-art/screens/start-3-create.jpg",
+"cap": "You: made from scratch",
+"w": 1672,
+"h": 941
+},
+{
+"id": "start-4-companions",
+"src": "concept-art/screens/start-4-companions.jpg",
+"cap": "Your companions",
+"w": 1672,
+"h": 941
+},
+{
+"id": "start-5-home",
+"src": "concept-art/screens/start-5-home.jpg",
+"cap": "Home on the map",
+"w": 1672,
+"h": 941
+},
+{
+"id": "start-6-flag",
+"src": "concept-art/screens/start-6-flag.jpg",
+"cap": "Name and flag",
+"w": 1672,
+"h": 941
+},
+{
+"id": "start-7-begin",
+"src": "concept-art/screens/start-7-begin.jpg",
+"cap": "Look it over and begin",
+"w": 1672,
+"h": 941
+},
+{
+"id": "start-8-opening-story",
+"src": "concept-art/screens/start-8-opening-story.jpg",
+"cap": "The opening story",
+"w": 1672,
+"h": 941
+},
+{
+"id": "dialog-5-menu",
+"src": "concept-art/screens/dialog-5-menu.jpg",
+"cap": "The menu (Escape)",
+"w": 1672,
+"h": 941
+},
+{
+"id": "dialog-3-load",
+"src": "concept-art/screens/dialog-3-load.jpg",
+"cap": "Load",
+"w": 1672,
+"h": 941
+},
+{
+"id": "dialog-4-options",
+"src": "concept-art/screens/dialog-4-options.jpg",
+"cap": "Options",
+"w": 1672,
+"h": 941
+},
+{
+"id": "dialog-1-question-red",
+"src": "concept-art/screens/dialog-1-question-red.jpg",
+"cap": "A question, in red",
+"w": 1672,
+"h": 941
+},
+{
+"id": "dialog-2-question-gold",
+"src": "concept-art/screens/dialog-2-question-gold.jpg",
+"cap": "A question, in gold",
+"w": 1672,
+"h": 941
+}
+]
+},
+{
+"name": "The fort",
+"pics": [
+{
+"id": "fort-3-starter",
+"src": "concept-art/screens/fort-3-starter.jpg",
+"cap": "Week 2: a small timber fort",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "fort-1-busy",
+"src": "concept-art/screens/fort-1-busy.jpg",
+"cap": "The fort in the middle of the game",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "fort-4-one-row",
+"src": "concept-art/screens/fort-4-one-row.jpg",
+"cap": "One row of people",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "fort-2-goods-expanded",
+"src": "concept-art/screens/fort-2-goods-expanded.jpg",
+"cap": "All goods",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "fort-6-goods-card",
+"src": "concept-art/screens/fort-6-goods-card.jpg",
+"cap": "One good pressed",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "fort-5-data-view",
+"src": "concept-art/screens/fort-5-data-view.jpg",
+"cap": "Data view",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "jobs-layer-1",
+"src": "concept-art/screens/jobs-layer-1.jpg",
+"cap": "Jobs layer",
+"w": 1672,
+"h": 941
+},
+{
+"id": "toggles-layer-1",
+"src": "concept-art/screens/toggles-layer-1.jpg",
+"cap": "Toggles layer",
+"w": 1672,
+"h": 941
+},
+{
+"id": "top-bar",
+"src": "concept-art/screens/top-bar.jpg",
+"cap": "The top bar, an ordinary and a busy week",
+"w": 1920,
+"h": 126
+},
+{
+"id": "hold--tiers--fort-T1",
+"src": "concept-art/hold/tiers/fort-T1.jpg",
+"cap": "The fort, tier 1",
+"w": 1920,
+"h": 1460
+},
+{
+"id": "hold--tiers--fort-T2",
+"src": "concept-art/hold/tiers/fort-T2.jpg",
+"cap": "The fort, tier 2",
+"w": 1920,
+"h": 1460
+},
+{
+"id": "hold--tiers--fort-T3",
+"src": "concept-art/hold/tiers/fort-T3.jpg",
+"cap": "The fort, tier 3",
+"w": 1920,
+"h": 1460
+},
+{
+"id": "hold--tiers--fort-T4",
+"src": "concept-art/hold/tiers/fort-T4.jpg",
+"cap": "The fort, tier 4",
+"w": 1920,
+"h": 1460
+},
+{
+"id": "hold--tiers--fort-T5",
+"src": "concept-art/hold/tiers/fort-T5.jpg",
+"cap": "The fort, tier 5",
+"w": 1920,
+"h": 1460
+},
+{
+"id": "hold--tiers--fort-T6",
+"src": "concept-art/hold/tiers/fort-T6.jpg",
+"cap": "The fort, tier 6",
+"w": 1920,
+"h": 1460
+},
+{
+"id": "hold--fort-pieces-T1",
+"src": "concept-art/hold/fort-pieces-T1.jpg",
+"cap": "Built from pieces, tier 1",
+"w": 1360,
+"h": 771
+}
+]
+},
+{
+"name": "Goals",
+"pics": [
+{
+"id": "goals-1-fort",
+"src": "concept-art/screens/goals-1-fort.jpg",
+"cap": "The goals on the fort",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "goals-2-card",
+"src": "concept-art/screens/goals-2-card.jpg",
+"cap": "One goal's card",
+"w": 1672,
+"h": 941
+},
+{
+"id": "goals-3-menu",
+"src": "concept-art/screens/goals-3-menu.jpg",
+"cap": "All goals",
+"w": 1672,
+"h": 941
+},
+{
+"id": "goals-4-finished",
+"src": "concept-art/screens/goals-4-finished.jpg",
+"cap": "A goal finished",
+"w": 1671,
+"h": 941
+},
+{
+"id": "goals-5-drawings",
+"src": "concept-art/screens/goals-5-drawings.jpg",
+"cap": "The 51 goals' drawings",
+"w": 1890,
+"h": 1290
+}
+]
+},
+{
+"name": "Building the fort",
+"pics": [
+{
+"id": "build-3-layer",
+"src": "concept-art/screens/build-3-layer.jpg",
+"cap": "Build layer",
+"w": 1672,
+"h": 941
+},
+{
+"id": "build-2-building-tree",
+"src": "concept-art/screens/build-2-building-tree.jpg",
+"cap": "The building tree",
+"w": 1672,
+"h": 941
+},
+{
+"id": "build-1-it-stands",
+"src": "concept-art/screens/build-1-it-stands.jpg",
+"cap": "A new building stands",
+"w": 1672,
+"h": 941
+},
+{
+"id": "build-4-decorate",
+"src": "concept-art/screens/build-4-decorate.jpg",
+"cap": "Decorate",
+"w": 1672,
+"h": 941
+},
+{
+"id": "build-anim-1-new-place",
+"src": "concept-art/screens/build-anim-1-new-place.jpg",
+"cap": "Animation: a new place",
+"w": 1671,
+"h": 941
+},
+{
+"id": "build-anim-2-move",
+"src": "concept-art/screens/build-anim-2-move.jpg",
+"cap": "Animation: a building moved",
+"w": 1672,
+"h": 941
+},
+{
+"id": "build-anim-3-new-building",
+"src": "concept-art/screens/build-anim-3-new-building.jpg",
+"cap": "Animation: a new building",
+"w": 1671,
+"h": 941
+},
+{
+"id": "build-anim-4-dig",
+"src": "concept-art/screens/build-anim-4-dig.jpg",
+"cap": "Animation: digging",
+"w": 1672,
+"h": 941
+}
+]
+},
+{
+"name": "Inside the buildings",
+"pics": [
+{
+"id": "building-1-farm",
+"src": "concept-art/screens/building-1-farm.jpg",
+"cap": "Farm",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-2-farm-upgrades",
+"src": "concept-art/screens/building-2-farm-upgrades.jpg",
+"cap": "Farm, upgrades",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-2-farm-upgrades-tier-v",
+"src": "concept-art/screens/building-2-farm-upgrades-tier-v.jpg",
+"cap": "Farm, upgrades at tier V",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-3-smithy",
+"src": "concept-art/screens/building-3-smithy.jpg",
+"cap": "Smithy",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-3-smithy-upgrades",
+"src": "concept-art/screens/building-3-smithy-upgrades.jpg",
+"cap": "Smithy, upgrades",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-4-tavern",
+"src": "concept-art/screens/building-4-tavern.jpg",
+"cap": "Tavern",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-4-tavern-upgrades",
+"src": "concept-art/screens/building-4-tavern-upgrades.jpg",
+"cap": "Tavern, upgrades",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-7-dormitory",
+"src": "concept-art/screens/building-7-dormitory.jpg",
+"cap": "Dormitory",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-8-dormitory-rooms",
+"src": "concept-art/screens/building-8-dormitory-rooms.jpg",
+"cap": "Dormitory, the rooms",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-7-dormitory-upgrades",
+"src": "concept-art/screens/building-7-dormitory-upgrades.jpg",
+"cap": "Dormitory, upgrades",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-9-prison",
+"src": "concept-art/screens/building-9-prison.jpg",
+"cap": "Prison",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-6-obedience-classroom",
+"src": "concept-art/screens/building-6-obedience-classroom.jpg",
+"cap": "Obedience Classroom",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-11-torture-chamber",
+"src": "concept-art/screens/building-11-torture-chamber.jpg",
+"cap": "Torture Chamber",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-12-training-pit",
+"src": "concept-art/screens/building-12-training-pit.jpg",
+"cap": "Training Pit",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-12-training-pit-captive",
+"src": "concept-art/screens/building-12-training-pit-captive.jpg",
+"cap": "Training Pit, a captive",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-16-training-hall",
+"src": "concept-art/screens/building-16-training-hall.jpg",
+"cap": "Training Hall",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-17-infirmary",
+"src": "concept-art/screens/building-17-infirmary.jpg",
+"cap": "Infirmary",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-17-infirmary-bed",
+"src": "concept-art/screens/building-17-infirmary-bed.jpg",
+"cap": "Infirmary, a bed pressed",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-5-warehouse",
+"src": "concept-art/screens/building-5-warehouse.jpg",
+"cap": "Warehouse",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-5-warehouse-lootboxes",
+"src": "concept-art/screens/building-5-warehouse-lootboxes.jpg",
+"cap": "Warehouse, chests (now on Fortune)",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-19-arsenal",
+"src": "concept-art/screens/building-19-arsenal.jpg",
+"cap": "Arsenal",
+"w": 1671,
+"h": 941
+},
+{
+"id": "building-14-war-room",
+"src": "concept-art/screens/building-14-war-room.jpg",
+"cap": "War Room",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-15-gate",
+"src": "concept-art/screens/building-15-gate.jpg",
+"cap": "Gate",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-10-museum",
+"src": "concept-art/screens/building-10-museum.jpg",
+"cap": "Museum",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-18-market",
+"src": "concept-art/screens/building-18-market.jpg",
+"cap": "Market, the building",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-13-embassy",
+"src": "concept-art/screens/building-13-embassy.jpg",
+"cap": "Embassy",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-13-embassy-faction",
+"src": "concept-art/screens/building-13-embassy-faction.jpg",
+"cap": "Embassy, one faction",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "building-13-embassy-upgrades",
+"src": "concept-art/screens/building-13-embassy-upgrades.jpg",
+"cap": "Embassy, upgrades",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms-1",
+"src": "concept-art/screens/rooms-1.jpg",
+"cap": "The mercs' rooms, 1",
+"w": 1254,
+"h": 1254
+},
+{
+"id": "rooms-2",
+"src": "concept-art/screens/rooms-2.jpg",
+"cap": "The mercs' rooms, 2",
+"w": 1254,
+"h": 1254
+},
+{
+"id": "rooms-3",
+"src": "concept-art/screens/rooms-3.jpg",
+"cap": "The mercs' rooms, 3",
+"w": 1261,
+"h": 1247
+},
+{
+"id": "cells-1",
+"src": "concept-art/screens/cells-1.jpg",
+"cap": "The thralls' cells, 1",
+"w": 1254,
+"h": 1254
+},
+{
+"id": "cells-2",
+"src": "concept-art/screens/cells-2.jpg",
+"cap": "The thralls' cells, 2",
+"w": 1254,
+"h": 1254
+},
+{
+"id": "cells-3",
+"src": "concept-art/screens/cells-3.jpg",
+"cap": "The thralls' cells, 3",
+"w": 1254,
+"h": 1254
+}
+]
+},
+{
+"name": "Jobs and moving people",
+"pics": [
+{
+"id": "jobs-1-main",
+"src": "concept-art/screens/jobs-1-main.jpg",
+"cap": "Jobs",
+"w": 1672,
+"h": 941
+},
+{
+"id": "jobs-2-list-opened",
+"src": "concept-art/screens/jobs-2-list-opened.jpg",
+"cap": "The list opened",
+"w": 1672,
+"h": 941
+},
+{
+"id": "jobs-3-cards-hidden",
+"src": "concept-art/screens/jobs-3-cards-hidden.jpg",
+"cap": "Cards hidden",
+"w": 1672,
+"h": 941
+},
+{
+"id": "jobs-4-two-rows",
+"src": "concept-art/screens/jobs-4-two-rows.jpg",
+"cap": "Two rows of cards",
+"w": 1672,
+"h": 941
+},
+{
+"id": "jobs-5-picked-up",
+"src": "concept-art/screens/jobs-5-picked-up.jpg",
+"cap": "Somebody picked up",
+"w": 1672,
+"h": 941
+},
+{
+"id": "jobs-6-building-pressed",
+"src": "concept-art/screens/jobs-6-building-pressed.jpg",
+"cap": "A building pressed",
+"w": 1672,
+"h": 941
+},
+{
+"id": "jobs-7-free-place",
+"src": "concept-art/screens/jobs-7-free-place.jpg",
+"cap": "A free place pressed",
+"w": 1672,
+"h": 941
+},
+{
+"id": "drag-guide--01-fort",
+"src": "concept-art/drag-guide/01-fort.jpg",
+"cap": "Dragging: fort",
+"w": 1920,
+"h": 1073
+},
+{
+"id": "drag-guide--02-a-good-place",
+"src": "concept-art/drag-guide/02-a-good-place.jpg",
+"cap": "Dragging: a good place",
+"w": 1920,
+"h": 1073
+},
+{
+"id": "drag-guide--03-the-best-place",
+"src": "concept-art/drag-guide/03-the-best-place.jpg",
+"cap": "Dragging: the best place",
+"w": 1920,
+"h": 1073
+},
+{
+"id": "drag-guide--04-refused",
+"src": "concept-art/drag-guide/04-refused.jpg",
+"cap": "Dragging: refused",
+"w": 1920,
+"h": 1073
+},
+{
+"id": "drag-guide--05-a-swap",
+"src": "concept-art/drag-guide/05-a-swap.jpg",
+"cap": "Dragging: a swap",
+"w": 1920,
+"h": 1073
+},
+{
+"id": "drag-guide--06-dropped",
+"src": "concept-art/drag-guide/06-dropped.jpg",
+"cap": "Dragging: dropped",
+"w": 1920,
+"h": 1073
+},
+{
+"id": "drag-guide--07-on-a-quest",
+"src": "concept-art/drag-guide/07-on-a-quest.jpg",
+"cap": "Dragging: on a quest",
+"w": 1920,
+"h": 1073
+}
+]
+},
+{
+"name": "People",
+"pics": [
+{
+"id": "roster-guide--01-painted",
+"src": "concept-art/roster-guide/01-painted.jpg",
+"cap": "Roster",
+"w": 1672,
+"h": 941
+},
+{
+"id": "roster-guide--02-mock-by-level",
+"src": "concept-art/roster-guide/02-mock-by-level.jpg",
+"cap": "Roster: mock by level",
+"w": 1672,
+"h": 941
+},
+{
+"id": "roster-guide--03-sort-menu",
+"src": "concept-art/roster-guide/03-sort-menu.jpg",
+"cap": "Roster: sort menu",
+"w": 1672,
+"h": 941
+},
+{
+"id": "roster-guide--04-by-a-skill",
+"src": "concept-art/roster-guide/04-by-a-skill.jpg",
+"cap": "Roster: by a skill",
+"w": 1672,
+"h": 941
+},
+{
+"id": "roster-guide--05-by-workplace",
+"src": "concept-art/roster-guide/05-by-workplace.jpg",
+"cap": "Roster: by workplace",
+"w": 1672,
+"h": 941
+},
+{
+"id": "roster-guide--06-traits-and-race",
+"src": "concept-art/roster-guide/06-traits-and-race.jpg",
+"cap": "Roster: traits and race",
+"w": 1672,
+"h": 941
+},
+{
+"id": "roster-guide--07-thralls-only",
+"src": "concept-art/roster-guide/07-thralls-only.jpg",
+"cap": "Roster: thralls only",
+"w": 1672,
+"h": 941
+},
+{
+"id": "roster-guide--08-six-people",
+"src": "concept-art/roster-guide/08-six-people.jpg",
+"cap": "Roster: six people",
+"w": 1672,
+"h": 941
+},
+{
+"id": "roster-guide--09-picture-large",
+"src": "concept-art/roster-guide/09-picture-large.jpg",
+"cap": "Roster: picture large",
+"w": 1672,
+"h": 941
+},
+{
+"id": "captives-guide--01-list",
+"src": "concept-art/captives-guide/01-list.jpg",
+"cap": "Captives: list",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "captives-guide--02-leaving",
+"src": "concept-art/captives-guide/02-leaving.jpg",
+"cap": "Captives: leaving",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "captives-guide--03-a-request",
+"src": "concept-art/captives-guide/03-a-request.jpg",
+"cap": "Captives: a request",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "captives-guide--04-sell-when-trained",
+"src": "concept-art/captives-guide/04-sell-when-trained.jpg",
+"cap": "Captives: sell when trained",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "captives-guide--05-sort-menu",
+"src": "concept-art/captives-guide/05-sort-menu.jpg",
+"cap": "Captives: sort menu",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "captives-guide--06-becoming-a-thrall",
+"src": "concept-art/captives-guide/06-becoming-a-thrall.jpg",
+"cap": "Captives: becoming a thrall",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "captives-guide--07-a-runaway",
+"src": "concept-art/captives-guide/07-a-runaway.jpg",
+"cap": "Captives: a runaway",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "captives-guide--08-no-classroom",
+"src": "concept-art/captives-guide/08-no-classroom.jpg",
+"cap": "Captives: no classroom",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "teaching-guide--01-painted",
+"src": "concept-art/teaching-guide/01-painted.jpg",
+"cap": "Teaching",
+"w": 1672,
+"h": 941
+},
+{
+"id": "teaching-guide--02-mock",
+"src": "concept-art/teaching-guide/02-mock.jpg",
+"cap": "Teaching: mock",
+"w": 1672,
+"h": 941
+},
+{
+"id": "teaching-guide--03-sort-menu",
+"src": "concept-art/teaching-guide/03-sort-menu.jpg",
+"cap": "Teaching: sort menu",
+"w": 1672,
+"h": 941
+},
+{
+"id": "teaching-guide--04-by-a-skill",
+"src": "concept-art/teaching-guide/04-by-a-skill.jpg",
+"cap": "Teaching: by a skill",
+"w": 1672,
+"h": 941
+},
+{
+"id": "teaching-guide--05-a-captive",
+"src": "concept-art/teaching-guide/05-a-captive.jpg",
+"cap": "Teaching: a captive",
+"w": 1672,
+"h": 941
+},
+{
+"id": "teaching-guide--06-a-running-lesson",
+"src": "concept-art/teaching-guide/06-a-running-lesson.jpg",
+"cap": "Teaching: a running lesson",
+"w": 1672,
+"h": 941
+},
+{
+"id": "teaching-guide--07-both-places-taken",
+"src": "concept-art/teaching-guide/07-both-places-taken.jpg",
+"cap": "Teaching: both places taken",
+"w": 1672,
+"h": 941
+},
+{
+"id": "teaching-guide--08-one-building",
+"src": "concept-art/teaching-guide/08-one-building.jpg",
+"cap": "Teaching: one building",
+"w": 1672,
+"h": 941
+},
+{
+"id": "teaching-guide--09-few-people",
+"src": "concept-art/teaching-guide/09-few-people.jpg",
+"cap": "Teaching: few people",
+"w": 1672,
+"h": 941
+},
+{
+"id": "merc--unit-page-1-merc",
+"src": "concept-art/merc/unit-page-1-merc.jpg",
+"cap": "A mercenary's page",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "merc--unit-page-2-merc-with-everything",
+"src": "concept-art/merc/unit-page-2-merc-with-everything.jpg",
+"cap": "A mercenary with everything",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "merc--unit-page-3-thrall",
+"src": "concept-art/merc/unit-page-3-thrall.jpg",
+"cap": "A thrall's page",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "merc--unit-page-4-thrall-with-everything",
+"src": "concept-art/merc/unit-page-4-thrall-with-everything.jpg",
+"cap": "A thrall with everything",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "merc--unit-page-5-captive",
+"src": "concept-art/merc/unit-page-5-captive.jpg",
+"cap": "A captive's page",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "merc--unit-page-6-captive-wolfkin",
+"src": "concept-art/merc/unit-page-6-captive-wolfkin.jpg",
+"cap": "Another captive",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--01-story",
+"src": "concept-art/character-guide/01-story.jpg",
+"cap": "Character: story",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--02-voice",
+"src": "concept-art/character-guide/02-voice.jpg",
+"cap": "Character: voice",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--03-portrait",
+"src": "concept-art/character-guide/03-portrait.jpg",
+"cap": "Character: portrait",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--04-figures",
+"src": "concept-art/character-guide/04-figures.jpg",
+"cap": "Character: figures",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--05-story-edit",
+"src": "concept-art/character-guide/05-story-edit.jpg",
+"cap": "Character: story edit",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--06-lines-edit",
+"src": "concept-art/character-guide/06-lines-edit.jpg",
+"cap": "Character: lines edit",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--07-portrait-edit",
+"src": "concept-art/character-guide/07-portrait-edit.jpg",
+"cap": "Character: portrait edit",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--08-colours",
+"src": "concept-art/character-guide/08-colours.jpg",
+"cap": "Character: colours",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--09-old-beside-new",
+"src": "concept-art/character-guide/09-old-beside-new.jpg",
+"cap": "Character: old beside new",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--10-figures-edit",
+"src": "concept-art/character-guide/10-figures-edit.jpg",
+"cap": "Character: figures edit",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--11-thrall-story",
+"src": "concept-art/character-guide/11-thrall-story.jpg",
+"cap": "Character: thrall story",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "character-guide--12-thrall-voice",
+"src": "concept-art/character-guide/12-thrall-voice.jpg",
+"cap": "Character: thrall voice",
+"w": 1920,
+"h": 1080
+}
+]
+},
+{
+"name": "The quest board",
+"pics": [
+{
+"id": "quest-3-early-board",
+"src": "concept-art/screens/quest-3-early-board.jpg",
+"cap": "Early in the game",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "quest-1-selection",
+"src": "concept-art/screens/quest-1-selection.jpg",
+"cap": "A full week",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "quest-4-complications",
+"src": "concept-art/screens/quest-4-complications.jpg",
+"cap": "A week of complications",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "quest-2-assignment",
+"src": "concept-art/screens/quest-2-assignment.jpg",
+"cap": "Who to send",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "quest-5-battle-items",
+"src": "concept-art/screens/quest-5-battle-items.jpg",
+"cap": "Battle items",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest-6-side-quest",
+"src": "concept-art/screens/quest-6-side-quest.jpg",
+"cap": "Filling a side quest",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest-7-shout",
+"src": "concept-art/screens/quest-7-shout.jpg",
+"cap": "Leaving: the shout",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest-8-march",
+"src": "concept-art/screens/quest-8-march.jpg",
+"cap": "Leaving: the march",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest-9-on-the-map",
+"src": "concept-art/screens/quest-9-on-the-map.jpg",
+"cap": "Leaving: on the map",
+"w": 1920,
+"h": 1080
+}
+]
+},
+{
+"name": "On a quest",
+"pics": [
+{
+"id": "midquest-13-envoy-speaks",
+"src": "concept-art/screens/midquest-13-envoy-speaks.jpg",
+"cap": "An envoy gives the job",
+"w": 1672,
+"h": 941
+},
+{
+"id": "midquest-14-blood-moon",
+"src": "concept-art/screens/midquest-14-blood-moon.jpg",
+"cap": "Blood Moon",
+"w": 1672,
+"h": 941
+},
+{
+"id": "midquest-15-dread-fog",
+"src": "concept-art/screens/midquest-15-dread-fog.jpg",
+"cap": "Dread Fog",
+"w": 1672,
+"h": 941
+},
+{
+"id": "midquest-1-fight",
+"src": "concept-art/screens/midquest-1-fight.jpg",
+"cap": "A fight",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "midquest-6-move-cut-in",
+"src": "concept-art/screens/midquest-6-move-cut-in.jpg",
+"cap": "A big move",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "midquest-12-item-breaks-a-mod",
+"src": "concept-art/screens/midquest-12-item-breaks-a-mod.jpg",
+"cap": "An item breaks an enemy's mod",
+"w": 1672,
+"h": 941
+},
+{
+"id": "midquest-8-merc-goes-down",
+"src": "concept-art/screens/midquest-8-merc-goes-down.jpg",
+"cap": "A merc goes down",
+"w": 1672,
+"h": 941
+},
+{
+"id": "midquest-7-merc-speaks",
+"src": "concept-art/screens/midquest-7-merc-speaks.jpg",
+"cap": "A merc speaks",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "midquest-2-curio-check",
+"src": "concept-art/screens/midquest-2-curio-check.jpg",
+"cap": "A skill check",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "loot--found-on-a-quest",
+"src": "concept-art/loot/found-on-a-quest.jpg",
+"cap": "A find",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "midquest-9-check-fails-prize-lost",
+"src": "concept-art/screens/midquest-9-check-fails-prize-lost.jpg",
+"cap": "A check fails, the prize is lost",
+"w": 1671,
+"h": 941
+},
+{
+"id": "midquest-10-check-fails-injury",
+"src": "concept-art/screens/midquest-10-check-fails-injury.jpg",
+"cap": "A check fails, somebody is hurt",
+"w": 1671,
+"h": 941
+},
+{
+"id": "midquest-3-boss-appears",
+"src": "concept-art/screens/midquest-3-boss-appears.jpg",
+"cap": "The boss appears",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "midquest-4-boss-impact-freeze",
+"src": "concept-art/screens/midquest-4-boss-impact-freeze.jpg",
+"cap": "The boss falls, the blow",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "midquest-5-boss-held-frame",
+"src": "concept-art/screens/midquest-5-boss-held-frame.jpg",
+"cap": "The boss falls, just after",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "midquest-11-quest-complete",
+"src": "concept-art/screens/midquest-11-quest-complete.jpg",
+"cap": "Quest complete",
+"w": 1671,
+"h": 941
+},
+{
+"id": "fight-guide--01-plain",
+"src": "concept-art/fight-guide/01-plain.jpg",
+"cap": "A hit: plain",
+"w": 1600,
+"h": 900
+},
+{
+"id": "fight-guide--02-weak",
+"src": "concept-art/fight-guide/02-weak.jpg",
+"cap": "A hit: weak",
+"w": 1600,
+"h": 900
+},
+{
+"id": "fight-guide--03-resist",
+"src": "concept-art/fight-guide/03-resist.jpg",
+"cap": "A hit: resist",
+"w": 1600,
+"h": 900
+},
+{
+"id": "fight-guide--04-crit",
+"src": "concept-art/fight-guide/04-crit.jpg",
+"cap": "A hit: crit",
+"w": 1600,
+"h": 900
+},
+{
+"id": "fight-guide--05-crit-weak",
+"src": "concept-art/fight-guide/05-crit-weak.jpg",
+"cap": "A hit: crit weak",
+"w": 1600,
+"h": 900
+},
+{
+"id": "fight-guide--06-crit-resist",
+"src": "concept-art/fight-guide/06-crit-resist.jpg",
+"cap": "A hit: crit resist",
+"w": 1600,
+"h": 900
+},
+{
+"id": "quest--fort--fort-raid-smithy",
+"src": "concept-art/quest/fort/fort-raid-smithy.jpg",
+"cap": "A raid: fort raid smithy",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--crypt--crypt-1-curio-attack-ranged",
+"src": "concept-art/quest/crypt/crypt-1-curio-attack-ranged.jpg",
+"cap": "Crypt: curio attack ranged",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--crypt--crypt-2-curio-work-smithing",
+"src": "concept-art/quest/crypt/crypt-2-curio-work-smithing.jpg",
+"cap": "Crypt: curio work smithing",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--crypt--crypt-3-curio-rest",
+"src": "concept-art/quest/crypt/crypt-3-curio-rest.jpg",
+"cap": "Crypt: curio rest",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--crypt--crypt-4-fight-melee",
+"src": "concept-art/quest/crypt/crypt-4-fight-melee.jpg",
+"cap": "Crypt: fight melee",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--crypt--crypt-5-fight-ranged",
+"src": "concept-art/quest/crypt/crypt-5-fight-ranged.jpg",
+"cap": "Crypt: fight ranged",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--crypt--crypt-6-fight-magic-frost",
+"src": "concept-art/quest/crypt/crypt-6-fight-magic-frost.jpg",
+"cap": "Crypt: fight magic frost",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--crypt--crypt-7-fight-spirit",
+"src": "concept-art/quest/crypt/crypt-7-fight-spirit.jpg",
+"cap": "Crypt: fight spirit",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--crypt--crypt-8-boss",
+"src": "concept-art/quest/crypt/crypt-8-boss.jpg",
+"cap": "Crypt: boss",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--robbers-woods--robbers-woods-1-curio-attack-melee",
+"src": "concept-art/quest/robbers-woods/robbers-woods-1-curio-attack-melee.jpg",
+"cap": "Robbers woods: curio attack melee",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--robbers-woods--robbers-woods-2-curio-work-crafting",
+"src": "concept-art/quest/robbers-woods/robbers-woods-2-curio-work-crafting.jpg",
+"cap": "Robbers woods: curio work crafting",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--robbers-woods--robbers-woods-3-curio-rest",
+"src": "concept-art/quest/robbers-woods/robbers-woods-3-curio-rest.jpg",
+"cap": "Robbers woods: curio rest",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--robbers-woods--robbers-woods-4-fight-melee",
+"src": "concept-art/quest/robbers-woods/robbers-woods-4-fight-melee.jpg",
+"cap": "Robbers woods: fight melee",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--robbers-woods--robbers-woods-5-merc-hit",
+"src": "concept-art/quest/robbers-woods/robbers-woods-5-merc-hit.jpg",
+"cap": "Robbers woods: merc hit",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--robbers-woods--robbers-woods-6-fight-magic-blink-two-statuses",
+"src": "concept-art/quest/robbers-woods/robbers-woods-6-fight-magic-blink-two-statuses.jpg",
+"cap": "Robbers woods: fight magic blink two statuses",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--robbers-woods--robbers-woods-7-fight-magic-fireball",
+"src": "concept-art/quest/robbers-woods/robbers-woods-7-fight-magic-fireball.jpg",
+"cap": "Robbers woods: fight magic fireball",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--robbers-woods--robbers-woods-8-after-the-fight",
+"src": "concept-art/quest/robbers-woods/robbers-woods-8-after-the-fight.jpg",
+"cap": "Robbers woods: after the fight",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--snow-wastes--snow-wastes-1-faction-envoy",
+"src": "concept-art/quest/snow-wastes/snow-wastes-1-faction-envoy.jpg",
+"cap": "Snow wastes: faction envoy",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--snow-wastes--snow-wastes-2-curio-spirit-blessing",
+"src": "concept-art/quest/snow-wastes/snow-wastes-2-curio-spirit-blessing.jpg",
+"cap": "Snow wastes: curio spirit blessing",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--snow-wastes--snow-wastes-3-curio-doctor-recruit",
+"src": "concept-art/quest/snow-wastes/snow-wastes-3-curio-doctor-recruit.jpg",
+"cap": "Snow wastes: curio doctor recruit",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--snow-wastes--snow-wastes-4-curio-intimidation-capture",
+"src": "concept-art/quest/snow-wastes/snow-wastes-4-curio-intimidation-capture.jpg",
+"cap": "Snow wastes: curio intimidation capture",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--snow-wastes--snow-wastes-5-curio-rest",
+"src": "concept-art/quest/snow-wastes/snow-wastes-5-curio-rest.jpg",
+"cap": "Snow wastes: curio rest",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--snow-wastes--snow-wastes-6-fight-melee",
+"src": "concept-art/quest/snow-wastes/snow-wastes-6-fight-melee.jpg",
+"cap": "Snow wastes: fight melee",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--snow-wastes--snow-wastes-7-fight-ranged",
+"src": "concept-art/quest/snow-wastes/snow-wastes-7-fight-ranged.jpg",
+"cap": "Snow wastes: fight ranged",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--snow-wastes--snow-wastes-8-fight-magic-lightning",
+"src": "concept-art/quest/snow-wastes/snow-wastes-8-fight-magic-lightning.jpg",
+"cap": "Snow wastes: fight magic lightning",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--snow-wastes--snow-wastes-9-reward",
+"src": "concept-art/quest/snow-wastes/snow-wastes-9-reward.jpg",
+"cap": "Snow wastes: reward",
+"w": 1672,
+"h": 941
+}
+]
+},
+{
+"name": "Home, loot and opening",
+"pics": [
+{
+"id": "loot--quest-end",
+"src": "concept-art/loot/quest-end.jpg",
+"cap": "Homecoming",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "loot--any-other-prize",
+"src": "concept-art/loot/any-other-prize.jpg",
+"cap": "A prize from anywhere",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--fortune",
+"src": "concept-art/opening/fortune.jpg",
+"cap": "Fortune: everything unopened",
+"w": 1672,
+"h": 941
+},
+{
+"id": "opening--reveal-1-before",
+"src": "concept-art/opening/reveal-1-before.jpg",
+"cap": "Opening: covered",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--reveal-2-opened-together",
+"src": "concept-art/opening/reveal-2-opened-together.jpg",
+"cap": "Opening: together",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--reveal-3-four-star-captive",
+"src": "concept-art/opening/reveal-3-four-star-captive.jpg",
+"cap": "A four-star captive",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--reveal-4-four-star-relic",
+"src": "concept-art/opening/reveal-4-four-star-relic.jpg",
+"cap": "A four-star relic",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--reveal-5-five-star-recruit",
+"src": "concept-art/opening/reveal-5-five-star-recruit.jpg",
+"cap": "A five-star recruit",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--reveal-6-end",
+"src": "concept-art/opening/reveal-6-end.jpg",
+"cap": "Opening: the end",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--reveal-chest-1-before",
+"src": "concept-art/opening/reveal-chest-1-before.jpg",
+"cap": "With a chest: closed",
+"w": 1672,
+"h": 941
+},
+{
+"id": "opening--reveal-chest-2-burst",
+"src": "concept-art/opening/reveal-chest-2-burst.jpg",
+"cap": "With a chest: it bursts",
+"w": 1672,
+"h": 941
+},
+{
+"id": "opening--reveal-chest-3-end",
+"src": "concept-art/opening/reveal-chest-3-end.jpg",
+"cap": "With a chest: the end",
+"w": 1672,
+"h": 941
+},
+{
+"id": "opening--stays-1-recruit",
+"src": "concept-art/opening/stays-1-recruit.jpg",
+"cap": "Who stays: a recruit",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--stays-2-captive",
+"src": "concept-art/opening/stays-2-captive.jpg",
+"cap": "Who stays: a captive",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--stays-3-marked",
+"src": "concept-art/opening/stays-3-marked.jpg",
+"cap": "Who stays: some are marked",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--stays-4-no-bed-free",
+"src": "concept-art/opening/stays-4-no-bed-free.jpg",
+"cap": "Who stays: no bed free",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--warehouse-list",
+"src": "concept-art/lootbox/warehouse-list.jpg",
+"cap": "The chests waiting (now on Fortune)",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--open-1-lands",
+"src": "concept-art/lootbox/open-1-lands.jpg",
+"cap": "A chest: lands",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--open-2-strains",
+"src": "concept-art/lootbox/open-2-strains.jpg",
+"cap": "A chest: strains",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--open-3-bursts",
+"src": "concept-art/lootbox/open-3-bursts.jpg",
+"cap": "A chest: bursts",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--open-4-face-down",
+"src": "concept-art/lootbox/open-4-face-down.jpg",
+"cap": "A chest: face down",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--open-5-best-find",
+"src": "concept-art/lootbox/open-5-best-find.jpg",
+"cap": "A chest: best find",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--open-6-end",
+"src": "concept-art/lootbox/open-6-end.jpg",
+"cap": "A chest: end",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--open-7-five-star-bursts",
+"src": "concept-art/lootbox/open-7-five-star-bursts.jpg",
+"cap": "A chest: five star bursts",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--open-8-five-star-best-find",
+"src": "concept-art/lootbox/open-8-five-star-best-find.jpg",
+"cap": "A chest: five star best find",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "lootbox--open-9-one-star-only-gold",
+"src": "concept-art/lootbox/open-9-one-star-only-gold.jpg",
+"cap": "A chest: one star only gold",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "opening--covers-1",
+"src": "concept-art/opening/covers-1.jpg",
+"cap": "Covered mercs, standing 1",
+"w": 1600,
+"h": 900
+},
+{
+"id": "opening--covers-2",
+"src": "concept-art/opening/covers-2.jpg",
+"cap": "Covered mercs, standing 2",
+"w": 1600,
+"h": 900
+},
+{
+"id": "opening--covers-3",
+"src": "concept-art/opening/covers-3.jpg",
+"cap": "Covered mercs, standing 3",
+"w": 1600,
+"h": 900
+},
+{
+"id": "opening--sitting-1",
+"src": "concept-art/opening/sitting-1.jpg",
+"cap": "Covered mercs, sitting 1",
+"w": 1600,
+"h": 900
+},
+{
+"id": "opening--sitting-2",
+"src": "concept-art/opening/sitting-2.jpg",
+"cap": "Covered mercs, sitting 2",
+"w": 1600,
+"h": 900
+},
+{
+"id": "opening--tiers-1",
+"src": "concept-art/opening/tiers-1.jpg",
+"cap": "The covers by stars 1",
+"w": 1600,
+"h": 1812
+},
+{
+"id": "opening--tiers-2",
+"src": "concept-art/opening/tiers-2.jpg",
+"cap": "The covers by stars 2",
+"w": 1600,
+"h": 1812
+},
+{
+"id": "opening--captives",
+"src": "concept-art/opening/captives.jpg",
+"cap": "Covered captives",
+"w": 1600,
+"h": 1812
+},
+{
+"id": "opening--relics",
+"src": "concept-art/opening/relics.jpg",
+"cap": "Covered relics",
+"w": 1600,
+"h": 1812
+},
+{
+"id": "opening--foyer-T1",
+"src": "concept-art/opening/foyer-T1.jpg",
+"cap": "The foyer, tier 1",
+"w": 1672,
+"h": 941
+},
+{
+"id": "opening--foyer-T2",
+"src": "concept-art/opening/foyer-T2.jpg",
+"cap": "The foyer, tier 2",
+"w": 1672,
+"h": 941
+},
+{
+"id": "opening--foyer-T3",
+"src": "concept-art/opening/foyer-T3.jpg",
+"cap": "The foyer, tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "opening--foyer-T4",
+"src": "concept-art/opening/foyer-T4.jpg",
+"cap": "The foyer, tier 4",
+"w": 1672,
+"h": 941
+},
+{
+"id": "opening--foyer-T5",
+"src": "concept-art/opening/foyer-T5.jpg",
+"cap": "The foyer, tier 5",
+"w": 1672,
+"h": 941
+},
+{
+"id": "opening--foyer-T6",
+"src": "concept-art/opening/foyer-T6.jpg",
+"cap": "The foyer, tier 6",
+"w": 1672,
+"h": 941
+},
+{
+"id": "sheet-boxes",
+"src": "SHEET boxes",
+"cap": "The treasure chests, closed and open",
+"w": 1988,
+"h": 602
+}
+]
+},
+{
+"name": "The week",
+"pics": [
+{
+"id": "end-week-1-busy",
+"src": "concept-art/screens/end-week-1-busy.jpg",
+"cap": "End the week? A busy week",
+"w": 1672,
+"h": 941
+},
+{
+"id": "end-week-2-calm",
+"src": "concept-art/screens/end-week-2-calm.jpg",
+"cap": "End the week? All is well",
+"w": 1672,
+"h": 941
+},
+{
+"id": "week-1-merc-company",
+"src": "concept-art/screens/week-1-merc-company.jpg",
+"cap": "The end of the week",
+"w": 1672,
+"h": 941
+},
+{
+"id": "week-2-thrall-company",
+"src": "concept-art/screens/week-2-thrall-company.jpg",
+"cap": "The end of the week, with thralls",
+"w": 1672,
+"h": 941
+},
+{
+"id": "mood-1-morale",
+"src": "concept-art/screens/mood-1-morale.jpg",
+"cap": "Morale",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "mood-2-terror",
+"src": "concept-art/screens/mood-2-terror.jpg",
+"cap": "Terror",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "mood-3-morale-tier-vi",
+"src": "concept-art/screens/mood-3-morale-tier-vi.jpg",
+"cap": "Morale at tier VI",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "mood-4-terror-tier-vi",
+"src": "concept-art/screens/mood-4-terror-tier-vi.jpg",
+"cap": "Terror at tier VI",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "calendar-1-year",
+"src": "concept-art/screens/calendar-1-year.jpg",
+"cap": "Calendar",
+"w": 1671,
+"h": 941
+},
+{
+"id": "calendar-2-past-week",
+"src": "concept-art/screens/calendar-2-past-week.jpg",
+"cap": "Calendar, a past week",
+"w": 1672,
+"h": 941
+}
+]
+},
+{
+"name": "The newspaper",
+"pics": [
+{
+"id": "paper-1-quiet-week",
+"src": "concept-art/screens/paper-1-quiet-week.jpg",
+"cap": "A quiet week",
+"w": 1672,
+"h": 941
+},
+{
+"id": "paper-2-company-week",
+"src": "concept-art/screens/paper-2-company-week.jpg",
+"cap": "A week about the company",
+"w": 1672,
+"h": 941
+},
+{
+"id": "paper-3-no-events-week",
+"src": "concept-art/screens/paper-3-no-events-week.jpg",
+"cap": "A week with no events",
+"w": 1672,
+"h": 941
+},
+{
+"id": "paper-4-news-popup",
+"src": "concept-art/screens/paper-4-news-popup.jpg",
+"cap": "A story opened",
+"w": 1672,
+"h": 941
+},
+{
+"id": "paper-6-two-must-events",
+"src": "concept-art/screens/paper-6-two-must-events.jpg",
+"cap": "Two breaking events",
+"w": 1671,
+"h": 941
+},
+{
+"id": "paper-5-special-edition",
+"src": "concept-art/screens/paper-5-special-edition.jpg",
+"cap": "The special edition",
+"w": 1672,
+"h": 941
+},
+{
+"id": "paper-7-special-edition-must-event",
+"src": "concept-art/screens/paper-7-special-edition-must-event.jpg",
+"cap": "The special edition with a breaking event",
+"w": 1671,
+"h": 941
+},
+{
+"id": "special-edition-guide--1-top",
+"src": "concept-art/special-edition-guide/1-top.jpg",
+"cap": "The year's page",
+"w": 1672,
+"h": 941
+},
+{
+"id": "special-edition-guide--9-people-of-the-year",
+"src": "concept-art/special-edition-guide/9-people-of-the-year.jpg",
+"cap": "The people of the year",
+"w": 1672,
+"h": 941
+},
+{
+"id": "special-edition-guide--2-breaking",
+"src": "concept-art/special-edition-guide/2-breaking.jpg",
+"cap": "A five-star story",
+"w": 1672,
+"h": 941
+},
+{
+"id": "special-edition-guide--3-four-stars",
+"src": "concept-art/special-edition-guide/3-four-stars.jpg",
+"cap": "A four-star story",
+"w": 1672,
+"h": 941
+},
+{
+"id": "special-edition-guide--4-week",
+"src": "concept-art/special-edition-guide/4-week.jpg",
+"cap": "One week of the year",
+"w": 1672,
+"h": 941
+},
+{
+"id": "special-edition-guide--5-small-news",
+"src": "concept-art/special-edition-guide/5-small-news.jpg",
+"cap": "Small news",
+"w": 1672,
+"h": 941
+},
+{
+"id": "special-edition-guide--6-chronicle",
+"src": "concept-art/special-edition-guide/6-chronicle.jpg",
+"cap": "The company chronicle",
+"w": 1672,
+"h": 941
+},
+{
+"id": "special-edition-guide--7-box",
+"src": "concept-art/special-edition-guide/7-box.jpg",
+"cap": "The small news boxes",
+"w": 1672,
+"h": 1468
+},
+{
+"id": "special-edition-guide--10-frames",
+"src": "concept-art/special-edition-guide/10-frames.jpg",
+"cap": "The eight award frames",
+"w": 1920,
+"h": 960
+},
+{
+"id": "old-papers-1-year-over",
+"src": "concept-art/screens/old-papers-1-year-over.jpg",
+"cap": "Old papers, a year that is over",
+"w": 1671,
+"h": 941
+},
+{
+"id": "old-papers-2-running-year",
+"src": "concept-art/screens/old-papers-2-running-year.jpg",
+"cap": "Old papers, the running year",
+"w": 1670,
+"h": 941
+}
+]
+},
+{
+"name": "Market",
+"pics": [
+{
+"id": "market-1-short",
+"src": "concept-art/screens/market-1-short.jpg",
+"cap": "What is short this week",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "market-8-tiers-off",
+"src": "concept-art/screens/market-8-tiers-off.jpg",
+"cap": "Two tiers switched off",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "market-2-basket",
+"src": "concept-art/screens/market-2-basket.jpg",
+"cap": "A full basket",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "market-3-all-goods",
+"src": "concept-art/screens/market-3-all-goods.jpg",
+"cap": "All goods",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "market-4-tier-iii",
+"src": "concept-art/screens/market-4-tier-iii.jpg",
+"cap": "Few goods short",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "market-5-closing",
+"src": "concept-art/screens/market-5-closing.jpg",
+"cap": "It closes soon",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "market-6-closed",
+"src": "concept-art/screens/market-6-closed.jpg",
+"cap": "Closed for the winter",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "market-7-winter-stall",
+"src": "concept-art/screens/market-7-winter-stall.jpg",
+"cap": "The Winter Stall",
+"w": 1920,
+"h": 1080
+}
+]
+},
+{
+"name": "Prestige",
+"pics": [
+{
+"id": "prestige--menu-1",
+"src": "concept-art/prestige/menu-1.jpg",
+"cap": "The gallery",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--menu-2-earlier",
+"src": "concept-art/prestige/menu-2-earlier.jpg",
+"cap": "Earlier tiers",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--menu-3-future",
+"src": "concept-art/prestige/menu-3-future.jpg",
+"cap": "Tiers to come",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--menu-4-painting",
+"src": "concept-art/prestige/menu-4-painting.jpg",
+"cap": "A painting opened",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--menu-5-ai-painting",
+"src": "concept-art/prestige/menu-5-ai-painting.jpg",
+"cap": "Painted by the AI",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--ai-painting-romantic-oil",
+"src": "concept-art/prestige/ai-painting-romantic-oil.jpg",
+"cap": "The AI's oil painting",
+"w": 1920,
+"h": 1005
+},
+{
+"id": "prestige--step-1-manpower",
+"src": "concept-art/prestige/step-1-manpower.jpg",
+"cap": "A small step",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--step-2-prize",
+"src": "concept-art/prestige/step-2-prize.jpg",
+"cap": "A step with a prize",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--step-3-two-steps",
+"src": "concept-art/prestige/step-3-two-steps.jpg",
+"cap": "Two steps at once",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--step-4-twenty-papers",
+"src": "concept-art/prestige/step-4-twenty-papers.jpg",
+"cap": "The twenty papers",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--tier-1",
+"src": "concept-art/prestige/tier-1.jpg",
+"cap": "A new tier",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "prestige--tier-2-late",
+"src": "concept-art/prestige/tier-2-late.jpg",
+"cap": "A new tier, late",
+"w": 1920,
+"h": 1080
+}
+]
+},
+{
+"name": "Items and relics",
+"pics": [
+{
+"id": "inventory-guide--01-page",
+"src": "concept-art/inventory-guide/01-page.jpg",
+"cap": "Inventory: page",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "inventory-guide--02-somebody-picked",
+"src": "concept-art/inventory-guide/02-somebody-picked.jpg",
+"cap": "Inventory: somebody picked",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "inventory-guide--03-star-used",
+"src": "concept-art/inventory-guide/03-star-used.jpg",
+"cap": "Inventory: star used",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "inventory-guide--04-risky-star-in-the-middle",
+"src": "concept-art/inventory-guide/04-risky-star-in-the-middle.jpg",
+"cap": "Inventory: risky star in the middle",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "inventory-guide--05-book-used",
+"src": "concept-art/inventory-guide/05-book-used.jpg",
+"cap": "Inventory: book used",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "inventory-guide--06-orb-picked",
+"src": "concept-art/inventory-guide/06-orb-picked.jpg",
+"cap": "Inventory: orb picked",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "inventory-guide--07-relic-rerolled",
+"src": "concept-art/inventory-guide/07-relic-rerolled.jpg",
+"cap": "Inventory: relic rerolled",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "inventory-guide--08-bonus-added",
+"src": "concept-art/inventory-guide/08-bonus-added.jpg",
+"cap": "Inventory: bonus added",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "inventory-guide--09-selling",
+"src": "concept-art/inventory-guide/09-selling.jpg",
+"cap": "Inventory: selling",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "relics--relic-page-1-relic-picked",
+"src": "concept-art/relics/relic-page-1-relic-picked.jpg",
+"cap": "Relics: a relic picked",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "relics--relic-page-2-person-picked",
+"src": "concept-art/relics/relic-page-2-person-picked.jpg",
+"cap": "Relics: a person picked",
+"w": 1920,
+"h": 1080
+}
+]
+},
+{
+"name": "The journal and the map",
+"pics": [
+{
+"id": "journal-1-portraits",
+"src": "concept-art/screens/journal-1-portraits.jpg",
+"cap": "The journal",
+"w": 1672,
+"h": 941
+},
+{
+"id": "journal-guide--01-portraits",
+"src": "concept-art/journal-guide/01-portraits.jpg",
+"cap": "Journal: portraits",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--02-events-contents",
+"src": "concept-art/journal-guide/02-events-contents.jpg",
+"cap": "Journal: events contents",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--03-events",
+"src": "concept-art/journal-guide/03-events.jpg",
+"cap": "Journal: events",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--04-enemies",
+"src": "concept-art/journal-guide/04-enemies.jpg",
+"cap": "Journal: enemies",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--05-relics",
+"src": "concept-art/journal-guide/05-relics.jpg",
+"cap": "Journal: relics",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--06-curios",
+"src": "concept-art/journal-guide/06-curios.jpg",
+"cap": "Journal: curios",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--07-places",
+"src": "concept-art/journal-guide/07-places.jpg",
+"cap": "Journal: places",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--08-map",
+"src": "concept-art/journal-guide/08-map.jpg",
+"cap": "Journal: map",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--09-goods",
+"src": "concept-art/journal-guide/09-goods.jpg",
+"cap": "Journal: goods",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--10-buildings",
+"src": "concept-art/journal-guide/10-buildings.jpg",
+"cap": "Journal: buildings",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--11-traits",
+"src": "concept-art/journal-guide/11-traits.jpg",
+"cap": "Journal: traits",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--12-items",
+"src": "concept-art/journal-guide/12-items.jpg",
+"cap": "Journal: items",
+"w": 1920,
+"h": 1081
+},
+{
+"id": "journal-guide--13-picture-large",
+"src": "concept-art/journal-guide/13-picture-large.jpg",
+"cap": "Journal: picture large",
+"w": 1920,
+"h": 1200
+},
+{
+"id": "world--world-map",
+"src": "concept-art/world/world-map.jpg",
+"cap": "The world map",
+"w": 1920,
+"h": 1080
+}
+]
+},
+{
+"name": "Factions",
+"pics": [
+{
+"id": "factions--marks",
+"src": "concept-art/factions/marks.png",
+"cap": "The nine marks",
+"w": 1820,
+"h": 430
+},
+{
+"id": "factions--home-western-kingdom",
+"src": "concept-art/factions/home-western-kingdom.jpg",
+"cap": "Western Kingdom",
+"w": 1536,
+"h": 1024
+},
+{
+"id": "factions--home-northern-jarldom",
+"src": "concept-art/factions/home-northern-jarldom.jpg",
+"cap": "Northern Jarldom",
+"w": 1536,
+"h": 1024
+},
+{
+"id": "factions--home-eastern-empire",
+"src": "concept-art/factions/home-eastern-empire.jpg",
+"cap": "Eastern Empire",
+"w": 1536,
+"h": 1024
+},
+{
+"id": "factions--home-southern-isles",
+"src": "concept-art/factions/home-southern-isles.jpg",
+"cap": "Southern Isles",
+"w": 1536,
+"h": 1024
+},
+{
+"id": "factions--home-wolfkin-tribes",
+"src": "concept-art/factions/home-wolfkin-tribes.jpg",
+"cap": "Wolfkin Tribes",
+"w": 1536,
+"h": 1024
+},
+{
+"id": "factions--home-catfolk-bazaar",
+"src": "concept-art/factions/home-catfolk-bazaar.jpg",
+"cap": "Catfolk Bazaar",
+"w": 1536,
+"h": 1024
+},
+{
+"id": "factions--home-elven-woods",
+"src": "concept-art/factions/home-elven-woods.jpg",
+"cap": "Elven Woods",
+"w": 1536,
+"h": 1024
+},
+{
+"id": "factions--home-dragon-throne",
+"src": "concept-art/factions/home-dragon-throne.jpg",
+"cap": "Dragon Throne",
+"w": 1536,
+"h": 1024
+},
+{
+"id": "factions--home-orc-horde",
+"src": "concept-art/factions/home-orc-horde.jpg",
+"cap": "Orc Horde",
+"w": 1536,
+"h": 1024
+},
+{
+"id": "factions--envoy-on-screen",
+"src": "concept-art/factions/envoy-on-screen.jpg",
+"cap": "The Wolfkin envoy at home",
+"w": 1156,
+"h": 804
+},
+{
+"id": "factions--envoy-knight-on-screen",
+"src": "concept-art/factions/envoy-knight-on-screen.jpg",
+"cap": "The knight envoy at home",
+"w": 1156,
+"h": 804
+},
+{
+"id": "factions--envoy-wolfkin-bara",
+"src": "concept-art/factions/envoy-wolfkin-bara.webp",
+"cap": "The Wolfkin envoy",
+"w": 1024,
+"h": 1536
+},
+{
+"id": "factions--envoy-knight-bara",
+"src": "concept-art/factions/envoy-knight-bara.webp",
+"cap": "The knight envoy",
+"w": 1024,
+"h": 1536
+}
+]
+},
+{
+"name": "AI credit",
+"pics": [
+{
+"id": "ai-credit-guide--01-on-the-bar",
+"src": "concept-art/ai-credit-guide/01-on-the-bar.jpg",
+"cap": "AI credit: on the bar",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--02-ai-credits",
+"src": "concept-art/ai-credit-guide/02-ai-credits.jpg",
+"cap": "AI credit: ai credits",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--03-prices",
+"src": "concept-art/ai-credit-guide/03-prices.jpg",
+"cap": "AI credit: prices",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--04-history",
+"src": "concept-art/ai-credit-guide/04-history.jpg",
+"cap": "AI credit: history",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--05-buying",
+"src": "concept-art/ai-credit-guide/05-buying.jpg",
+"cap": "AI credit: buying",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--06-steam",
+"src": "concept-art/ai-credit-guide/06-steam.jpg",
+"cap": "AI credit: steam",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--07-a-pack-to-return",
+"src": "concept-art/ai-credit-guide/07-a-pack-to-return.jpg",
+"cap": "AI credit: a pack to return",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--08-return-it",
+"src": "concept-art/ai-credit-guide/08-return-it.jpg",
+"cap": "AI credit: return it",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--09-a-new-look",
+"src": "concept-art/ai-credit-guide/09-a-new-look.jpg",
+"cap": "AI credit: a new look",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--10-run-out",
+"src": "concept-art/ai-credit-guide/10-run-out.jpg",
+"cap": "AI credit: run out",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "ai-credit-guide--11-first-start",
+"src": "concept-art/ai-credit-guide/11-first-start.jpg",
+"cap": "AI credit: first start",
+"w": 1920,
+"h": 1080
+}
+]
+},
+{
+"name": "Rooms",
+"pics": [
+{
+"id": "rooms--room-library",
+"src": "concept-art/rooms/room-library.jpg",
+"cap": "Library",
+"w": 1672,
+"h": 941
+},
+{
+"id": "rooms--room-tavern",
+"src": "concept-art/rooms/room-tavern.jpg",
+"cap": "Tavern",
+"w": 1672,
+"h": 941
+},
+{
+"id": "rooms--room-torture-chamber",
+"src": "concept-art/rooms/room-torture-chamber.jpg",
+"cap": "Torture Chamber",
+"w": 1672,
+"h": 941
+},
+{
+"id": "rooms--room-handlers-hall",
+"src": "concept-art/rooms/room-handlers-hall.jpg",
+"cap": "Handlers' Hall",
+"w": 1672,
+"h": 941
+},
+{
+"id": "rooms--t3-minstrels-taproom-people",
+"src": "concept-art/rooms/t3-minstrels-taproom-people.jpg",
+"cap": "Minstrels' Taproom",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t3-minstrels-taproom-empty",
+"src": "concept-art/rooms/t3-minstrels-taproom-empty.jpg",
+"cap": "Minstrels' Taproom, empty",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t3-contracts-office-people",
+"src": "concept-art/rooms/t3-contracts-office-people.jpg",
+"cap": "Contracts Office",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t3-contracts-office-empty",
+"src": "concept-art/rooms/t3-contracts-office-empty.jpg",
+"cap": "Contracts Office, empty",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t3-mage-tower-people",
+"src": "concept-art/rooms/t3-mage-tower-people.jpg",
+"cap": "Master Mage's Study",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t3-mage-tower-empty",
+"src": "concept-art/rooms/t3-mage-tower-empty.jpg",
+"cap": "Master Mage's Study, empty",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t3-captive-yard-people",
+"src": "concept-art/rooms/t3-captive-yard-people.jpg",
+"cap": "Captive Yard",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t3-captive-yard-empty",
+"src": "concept-art/rooms/t3-captive-yard-empty.jpg",
+"cap": "Captive Yard, empty",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t3-prison-people",
+"src": "concept-art/rooms/t3-prison-people.jpg",
+"cap": "Iron Prison",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t3-prison-empty",
+"src": "concept-art/rooms/t3-prison-empty.jpg",
+"cap": "Iron Prison, empty",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t2-dock-underground-people",
+"src": "concept-art/rooms/t2-dock-underground-people.jpg",
+"cap": "Stone Dock, underground",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t2-dock-underground-empty",
+"src": "concept-art/rooms/t2-dock-underground-empty.jpg",
+"cap": "Stone Dock, empty",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t4-captive-yard-underground-people",
+"src": "concept-art/rooms/t4-captive-yard-underground-people.jpg",
+"cap": "Captive Grounds, underground",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--t4-captive-yard-underground-empty",
+"src": "concept-art/rooms/t4-captive-yard-underground-empty.jpg",
+"cap": "Captive Grounds, empty",
+"w": 1920,
+"h": 1080
+},
+{
+"id": "rooms--increase-tier-brewery",
+"src": "concept-art/rooms/increase-tier-brewery.jpg",
+"cap": "Increase tier: Brewery",
+"w": 1920,
+"h": 480
+},
+{
+"id": "rooms--increase-tier-inn",
+"src": "concept-art/rooms/increase-tier-inn.jpg",
+"cap": "Increase tier: Inn",
+"w": 1920,
+"h": 480
+},
+{
+"id": "rooms--increase-tier-prison",
+"src": "concept-art/rooms/increase-tier-prison.jpg",
+"cap": "Increase tier: Prison",
+"w": 1920,
+"h": 480
+},
+{
+"id": "rooms--increase-tier-training-pit",
+"src": "concept-art/rooms/increase-tier-training-pit.jpg",
+"cap": "Increase tier: Training Pit",
+"w": 1920,
+"h": 480
+}
+]
+},
+{
+"name": "The land round the fort",
+"pics": [
+{
+"id": "hold--land--desert",
+"src": "concept-art/hold/land/desert.jpg",
+"cap": "Desert",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--forest",
+"src": "concept-art/hold/land/forest.jpg",
+"cap": "Forest",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--hills",
+"src": "concept-art/hold/land/hills.jpg",
+"cap": "Hills",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--jungle",
+"src": "concept-art/hold/land/jungle.jpg",
+"cap": "Jungle",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--marsh",
+"src": "concept-art/hold/land/marsh.jpg",
+"cap": "Marsh",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--mountains",
+"src": "concept-art/hold/land/mountains.jpg",
+"cap": "Mountains",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--plains",
+"src": "concept-art/hold/land/plains.jpg",
+"cap": "Plains",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--riverlands",
+"src": "concept-art/hold/land/riverlands.jpg",
+"cap": "Riverlands",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--savanna",
+"src": "concept-art/hold/land/savanna.jpg",
+"cap": "Savanna",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--taiga",
+"src": "concept-art/hold/land/taiga.jpg",
+"cap": "Taiga",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--tundra",
+"src": "concept-art/hold/land/tundra.jpg",
+"cap": "Tundra",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--volcanic",
+"src": "concept-art/hold/land/volcanic.jpg",
+"cap": "Volcanic",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--waterside",
+"src": "concept-art/hold/land/waterside.jpg",
+"cap": "Waterside",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--land--seasons--desert-autumn",
+"src": "concept-art/hold/land/seasons/desert-autumn.jpg",
+"cap": "Desert autumn",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--desert-spring",
+"src": "concept-art/hold/land/seasons/desert-spring.jpg",
+"cap": "Desert spring",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--desert-summer",
+"src": "concept-art/hold/land/seasons/desert-summer.jpg",
+"cap": "Desert summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--desert-winter",
+"src": "concept-art/hold/land/seasons/desert-winter.jpg",
+"cap": "Desert winter",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--forest-autumn",
+"src": "concept-art/hold/land/seasons/forest-autumn.jpg",
+"cap": "Forest autumn",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--forest-spring",
+"src": "concept-art/hold/land/seasons/forest-spring.jpg",
+"cap": "Forest spring",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--forest-summer",
+"src": "concept-art/hold/land/seasons/forest-summer.jpg",
+"cap": "Forest summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--forest-winter",
+"src": "concept-art/hold/land/seasons/forest-winter.jpg",
+"cap": "Forest winter",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--hills-autumn",
+"src": "concept-art/hold/land/seasons/hills-autumn.jpg",
+"cap": "Hills autumn",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--hills-spring",
+"src": "concept-art/hold/land/seasons/hills-spring.jpg",
+"cap": "Hills spring",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--hills-summer",
+"src": "concept-art/hold/land/seasons/hills-summer.jpg",
+"cap": "Hills summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--hills-winter",
+"src": "concept-art/hold/land/seasons/hills-winter.jpg",
+"cap": "Hills winter",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--jungle-autumn",
+"src": "concept-art/hold/land/seasons/jungle-autumn.jpg",
+"cap": "Jungle autumn",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--jungle-spring",
+"src": "concept-art/hold/land/seasons/jungle-spring.jpg",
+"cap": "Jungle spring",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--jungle-summer",
+"src": "concept-art/hold/land/seasons/jungle-summer.jpg",
+"cap": "Jungle summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--jungle-winter",
+"src": "concept-art/hold/land/seasons/jungle-winter.jpg",
+"cap": "Jungle winter",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--marsh-autumn",
+"src": "concept-art/hold/land/seasons/marsh-autumn.jpg",
+"cap": "Marsh autumn",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--marsh-spring",
+"src": "concept-art/hold/land/seasons/marsh-spring.jpg",
+"cap": "Marsh spring",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--marsh-summer",
+"src": "concept-art/hold/land/seasons/marsh-summer.jpg",
+"cap": "Marsh summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--marsh-winter",
+"src": "concept-art/hold/land/seasons/marsh-winter.jpg",
+"cap": "Marsh winter",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--plains-autumn",
+"src": "concept-art/hold/land/seasons/plains-autumn.jpg",
+"cap": "Plains autumn",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--plains-spring",
+"src": "concept-art/hold/land/seasons/plains-spring.jpg",
+"cap": "Plains spring",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--plains-summer",
+"src": "concept-art/hold/land/seasons/plains-summer.jpg",
+"cap": "Plains summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--plains-winter",
+"src": "concept-art/hold/land/seasons/plains-winter.jpg",
+"cap": "Plains winter",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--riverlands-autumn",
+"src": "concept-art/hold/land/seasons/riverlands-autumn.jpg",
+"cap": "Riverlands autumn",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--riverlands-spring",
+"src": "concept-art/hold/land/seasons/riverlands-spring.jpg",
+"cap": "Riverlands spring",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--riverlands-summer",
+"src": "concept-art/hold/land/seasons/riverlands-summer.jpg",
+"cap": "Riverlands summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--riverlands-winter",
+"src": "concept-art/hold/land/seasons/riverlands-winter.jpg",
+"cap": "Riverlands winter",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--savanna-autumn",
+"src": "concept-art/hold/land/seasons/savanna-autumn.jpg",
+"cap": "Savanna autumn",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--savanna-spring",
+"src": "concept-art/hold/land/seasons/savanna-spring.jpg",
+"cap": "Savanna spring",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--savanna-summer",
+"src": "concept-art/hold/land/seasons/savanna-summer.jpg",
+"cap": "Savanna summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--savanna-winter",
+"src": "concept-art/hold/land/seasons/savanna-winter.jpg",
+"cap": "Savanna winter",
+"w": 1920,
+"h": 799
+},
+{
+"id": "hold--land--seasons--taiga-autumn",
+"src": "concept-art/hold/land/seasons/taiga-autumn.jpg",
+"cap": "Taiga autumn",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--taiga-spring",
+"src": "concept-art/hold/land/seasons/taiga-spring.jpg",
+"cap": "Taiga spring",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--taiga-summer",
+"src": "concept-art/hold/land/seasons/taiga-summer.jpg",
+"cap": "Taiga summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--taiga-winter",
+"src": "concept-art/hold/land/seasons/taiga-winter.jpg",
+"cap": "Taiga winter",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--tundra-autumn",
+"src": "concept-art/hold/land/seasons/tundra-autumn.jpg",
+"cap": "Tundra autumn",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--tundra-spring",
+"src": "concept-art/hold/land/seasons/tundra-spring.jpg",
+"cap": "Tundra spring",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--tundra-summer",
+"src": "concept-art/hold/land/seasons/tundra-summer.jpg",
+"cap": "Tundra summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--tundra-winter",
+"src": "concept-art/hold/land/seasons/tundra-winter.jpg",
+"cap": "Tundra winter",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--volcanic-autumn",
+"src": "concept-art/hold/land/seasons/volcanic-autumn.jpg",
+"cap": "Volcanic autumn",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--volcanic-spring",
+"src": "concept-art/hold/land/seasons/volcanic-spring.jpg",
+"cap": "Volcanic spring",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--volcanic-summer",
+"src": "concept-art/hold/land/seasons/volcanic-summer.jpg",
+"cap": "Volcanic summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--volcanic-winter",
+"src": "concept-art/hold/land/seasons/volcanic-winter.jpg",
+"cap": "Volcanic winter",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--waterside-autumn",
+"src": "concept-art/hold/land/seasons/waterside-autumn.jpg",
+"cap": "Waterside autumn",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--waterside-spring",
+"src": "concept-art/hold/land/seasons/waterside-spring.jpg",
+"cap": "Waterside spring",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--waterside-summer",
+"src": "concept-art/hold/land/seasons/waterside-summer.jpg",
+"cap": "Waterside summer",
+"w": 1920,
+"h": 800
+},
+{
+"id": "hold--land--seasons--waterside-winter",
+"src": "concept-art/hold/land/seasons/waterside-winter.jpg",
+"cap": "Waterside winter",
+"w": 1920,
+"h": 800
+}
+]
+},
+{
+"name": "The look: cards, icons, woodcuts, flag",
+"pics": [
+{
+"id": "rarity--rarity-card-six-words",
+"src": "concept-art/rarity/rarity-card-six-words.jpg",
+"cap": "The rarity card",
+"w": 1920,
+"h": 640
+},
+{
+"id": "rarity--rarity-card-thirteen-tiers",
+"src": "concept-art/rarity/rarity-card-thirteen-tiers.jpg",
+"cap": "All thirteen tiers",
+"w": 1774,
+"h": 887
+},
+{
+"id": "paper--icons-on-paper",
+"src": "concept-art/paper/icons-on-paper.jpg",
+"cap": "Icons on paper",
+"w": 1224,
+"h": 1065
+},
+{
+"id": "paper--art-on-paper-wolf",
+"src": "concept-art/paper/art-on-paper-wolf.jpg",
+"cap": "A woodcut behind a person's page",
+"w": 1060,
+"h": 1080
+},
+{
+"id": "paper--woodcut-the-measure",
+"src": "concept-art/paper/woodcut-the-measure.jpg",
+"cap": "The woodcut all others follow",
+"w": 1100,
+"h": 1100
+},
+{
+"id": "paper--style-background-building",
+"src": "concept-art/paper/style-background-building.jpg",
+"cap": "Woodcuts behind a building",
+"w": 1556,
+"h": 1576
+},
+{
+"id": "paper--style-background-building-on-screen",
+"src": "concept-art/paper/style-background-building-on-screen.jpg",
+"cap": "The same on the screen",
+"w": 1920,
+"h": 907
+},
+{
+"id": "paper--style-newspaper-engraving",
+"src": "concept-art/paper/style-newspaper-engraving.jpg",
+"cap": "Newspaper engravings",
+"w": 1382,
+"h": 420
+},
+{
+"id": "paper--style-vivid-colour",
+"src": "concept-art/paper/style-vivid-colour.jpg",
+"cap": "Vivid woodcut, colour",
+"w": 1448,
+"h": 1086
+},
+{
+"id": "paper--style-vivid-sepia",
+"src": "concept-art/paper/style-vivid-sepia.jpg",
+"cap": "Vivid woodcut, sepia",
+"w": 1448,
+"h": 1086
+},
+{
+"id": "paper--wood-carvings-sheet-and-strips",
+"src": "concept-art/paper/wood-carvings-sheet-and-strips.jpg",
+"cap": "Wood carvings",
+"w": 1566,
+"h": 720
+},
+{
+"id": "sheet-strips",
+"src": "SHEET strips",
+"cap": "A carving for each of the 53 buildings",
+"w": 2150,
+"h": 956
+},
+{
+"id": "sheet-unit-strips",
+"src": "SHEET unit-strips",
+"cap": "The carvings beside mercs, thralls, captives and relics",
+"w": 1380,
+"h": 602
+},
+{
+"id": "sheet-drawings",
+"src": "SHEET drawings",
+"cap": "Woodcuts of people",
+"w": 1360,
+"h": 1022
+},
+{
+"id": "flag--samples",
+"src": "flag/samples.jpg",
+"cap": "The company's flag: samples",
+"w": 1284,
+"h": 402
+},
+{
+"id": "flag--emblems",
+"src": "flag/emblems.jpg",
+"cap": "The 100 emblems",
+"w": 1474,
+"h": 1514
+},
+{
+"id": "flag--patterns",
+"src": "flag/patterns.jpg",
+"cap": "The 100 patterns",
+"w": 1474,
+"h": 1234
+}
+]
+},
+{
+"name": "Older looks, replaced since",
+"pics": [
+{
+"id": "hold--final--merc-T1",
+"src": "concept-art/hold/final/merc-T1.jpg",
+"cap": "The fort: merc tier 1",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--merc-T2",
+"src": "concept-art/hold/final/merc-T2.jpg",
+"cap": "The fort: merc tier 2",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--merc-T3",
+"src": "concept-art/hold/final/merc-T3.jpg",
+"cap": "The fort: merc tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--merc-T4",
+"src": "concept-art/hold/final/merc-T4.jpg",
+"cap": "The fort: merc tier 4",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--mixed-T1",
+"src": "concept-art/hold/final/mixed-T1.jpg",
+"cap": "The fort: mixed tier 1",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--mixed-T2",
+"src": "concept-art/hold/final/mixed-T2.jpg",
+"cap": "The fort: mixed tier 2",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--mixed-T3",
+"src": "concept-art/hold/final/mixed-T3.jpg",
+"cap": "The fort: mixed tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--mixed-T4",
+"src": "concept-art/hold/final/mixed-T4.jpg",
+"cap": "The fort: mixed tier 4",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--thrall-T1",
+"src": "concept-art/hold/final/thrall-T1.jpg",
+"cap": "The fort: thrall tier 1",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--thrall-T2",
+"src": "concept-art/hold/final/thrall-T2.jpg",
+"cap": "The fort: thrall tier 2",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--thrall-T3",
+"src": "concept-art/hold/final/thrall-T3.jpg",
+"cap": "The fort: thrall tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--final--thrall-T4",
+"src": "concept-art/hold/final/thrall-T4.jpg",
+"cap": "The fort: thrall tier 4",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--broker-T3",
+"src": "concept-art/hold/rooms/broker-T3.jpg",
+"cap": "Room: tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--cells-T1",
+"src": "concept-art/hold/rooms/cells-T1.jpg",
+"cap": "Room: cells tier 1",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--dormitory-T2",
+"src": "concept-art/hold/rooms/dormitory-T2.jpg",
+"cap": "Room: dormitory tier 2",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--embassy-T4",
+"src": "concept-art/hold/rooms/embassy-T4.jpg",
+"cap": "Room: embassy tier 4",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--farm-T1",
+"src": "concept-art/hold/rooms/farm-T1.jpg",
+"cap": "Room: farm tier 1",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--gate-T3",
+"src": "concept-art/hold/rooms/gate-T3.jpg",
+"cap": "Room: gate tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--museum-T4",
+"src": "concept-art/hold/rooms/museum-T4.jpg",
+"cap": "Room: museum tier 4",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--scriptorium-T2",
+"src": "concept-art/hold/rooms/scriptorium-T2.jpg",
+"cap": "Room: scriptorium tier 2",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--tavern-T3",
+"src": "concept-art/hold/rooms/tavern-T3.jpg",
+"cap": "Room: tavern tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--thrallmess-T2",
+"src": "concept-art/hold/rooms/thrallmess-T2.jpg",
+"cap": "Room: thrallmess tier 2",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--torture-T4",
+"src": "concept-art/hold/rooms/torture-T4.jpg",
+"cap": "Room: torture tier 4",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--trainingground-T3",
+"src": "concept-art/hold/rooms/trainingground-T3.jpg",
+"cap": "Room: trainingground tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--trainingpit-T1",
+"src": "concept-art/hold/rooms/trainingpit-T1.jpg",
+"cap": "Room: trainingpit tier 1",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--rooms--warehouse-T2",
+"src": "concept-art/hold/rooms/warehouse-T2.jpg",
+"cap": "Room: warehouse tier 2",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--detail-1-zoom-2x3-mixed-T3",
+"src": "concept-art/hold/detail-1-zoom-2x3-mixed-T3.jpg",
+"cap": "Detail: zoom 2x3 mixed tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--detail-11-broker-foreground-in-room-mixed",
+"src": "concept-art/hold/detail-11-broker-foreground-in-room-mixed.jpg",
+"cap": "Detail: broker foreground in room mixed",
+"w": 1671,
+"h": 941
+},
+{
+"id": "hold--detail-11-broker-layers-stacked-mixed-T4",
+"src": "concept-art/hold/detail-11-broker-layers-stacked-mixed-T4.jpg",
+"cap": "Detail: broker layers stacked mixed tier 4",
+"w": 1920,
+"h": 1229
+},
+{
+"id": "hold--detail-11-broker-room-image-mixed",
+"src": "concept-art/hold/detail-11-broker-room-image-mixed.jpg",
+"cap": "Detail: broker room image mixed",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--detail-11-broker-work-sprites-mixed",
+"src": "concept-art/hold/detail-11-broker-work-sprites-mixed.jpg",
+"cap": "Detail: broker work sprites mixed",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--detail-2-smithy-mixed-T3",
+"src": "concept-art/hold/detail-2-smithy-mixed-T3.jpg",
+"cap": "Detail: smithy mixed tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--detail-5-room-image-smithy-mixed-T3",
+"src": "concept-art/hold/detail-5-room-image-smithy-mixed-T3.jpg",
+"cap": "Detail: room image smithy mixed tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--detail-6-work-sprites-in-rooms-mixed-T3",
+"src": "concept-art/hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg",
+"cap": "Detail: work sprites in rooms mixed tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--detail-6-work-sprites-sheet-mixed",
+"src": "concept-art/hold/detail-6-work-sprites-sheet-mixed.jpg",
+"cap": "Detail: work sprites sheet mixed",
+"w": 1920,
+"h": 761
+},
+{
+"id": "hold--detail-7-layering-sheet-mixed-T3",
+"src": "concept-art/hold/detail-7-layering-sheet-mixed-T3.jpg",
+"cap": "Detail: layering sheet mixed tier 3",
+"w": 1672,
+"h": 941
+},
+{
+"id": "hold--detail-7-layers-stacked-mixed-T3",
+"src": "concept-art/hold/detail-7-layers-stacked-mixed-T3.jpg",
+"cap": "Detail: layers stacked mixed tier 3",
+"w": 1843,
+"h": 1179
+},
+{
+"id": "hold--detail-9-smithy-foreground-in-room-mixed-T3",
+"src": "concept-art/hold/detail-9-smithy-foreground-in-room-mixed-T3.jpg",
+"cap": "Detail: smithy foreground in room mixed tier 3",
+"w": 1671,
+"h": 941
+},
+{
+"id": "hold--detail-9-smithy-layers-stacked-mixed-T3",
+"src": "concept-art/hold/detail-9-smithy-layers-stacked-mixed-T3.jpg",
+"cap": "Detail: smithy layers stacked mixed tier 3",
+"w": 1827,
+"h": 1199
+},
+{
+"id": "quest--sky-isles-A-chain-bridge",
+"src": "concept-art/quest/sky-isles-A-chain-bridge.jpg",
+"cap": "Sky isles: chain bridge",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--sky-isles-B-storm-rod",
+"src": "concept-art/quest/sky-isles-B-storm-rod.jpg",
+"cap": "Sky isles: storm rod",
+"w": 1717,
+"h": 916
+},
+{
+"id": "quest--sky-isles-C-first-fight",
+"src": "concept-art/quest/sky-isles-C-first-fight.jpg",
+"cap": "Sky isles: first fight",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--sky-isles-D-boss-entrance",
+"src": "concept-art/quest/sky-isles-D-boss-entrance.jpg",
+"cap": "Sky isles: boss entrance",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--sky-isles-E-rimefall",
+"src": "concept-art/quest/sky-isles-E-rimefall.jpg",
+"cap": "Sky isles: rimefall",
+"w": 1672,
+"h": 941
+},
+{
+"id": "quest--sky-isles-F-hoard",
+"src": "concept-art/quest/sky-isles-F-hoard.jpg",
+"cap": "Sky isles: hoard",
+"w": 1717,
+"h": 916
+},
+{
+"id": "quest--sky-isles-G-homecoming",
+"src": "concept-art/quest/sky-isles-G-homecoming.jpg",
+"cap": "Sky isles: homecoming",
+"w": 1672,
+"h": 941
+},
+{
+"id": "paper--art-on-paper-drawing-as-asked-for",
+"src": "concept-art/paper/art-on-paper-drawing-as-asked-for.png",
+"cap": "A drawing as asked for",
+"w": 900,
+"h": 900
+},
+{
+"id": "special-edition-guide--8-front-with-a-raid",
+"src": "concept-art/special-edition-guide/8-front-with-a-raid.jpg",
+"cap": "The special edition with a raid, before the stamp",
+"w": 1672,
+"h": 941
+}
+]
+}
+]
