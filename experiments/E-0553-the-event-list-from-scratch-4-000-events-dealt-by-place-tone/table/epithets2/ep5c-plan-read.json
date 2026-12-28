@@ -1,0 +1,130 @@
+[
+ {
+  "id": "ep-even-the-dog-likes-them-thrall-4",
+  "fault": "The joke is two growls at once, but the plan never says the dog growls, and a waist-up view would crop out the dog at her side.",
+  "set": {
+   "view": "from the side, full figures, slightly low, the growling dog large beside her",
+   "people": [
+    [
+     "Veska, the thrall with an iron collar and plain worn clothes, 34, baring her teeth with relish, the big dog at her side growling at the guard too",
+     "wolfkin",
+     "woman",
+     "lean",
+     "wolf, long black hair"
+    ],
+    [
+     "the guard, 30, backing off with raised hands and a sheepish grin",
+     "catfolk",
+     "man",
+     "beefy",
+     "orange tiger"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-only-looked-at-the-monster-thrall-4",
+  "fault": "She chooses the longest road, but the place has only one road, so her pointing shows no choice.",
+  "set": {
+   "place": "a fork in a country road between green hills, one way short and straight, the other long and winding"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-picked-the-lock-merc-3",
+  "fault": "She has already paid up, but the heap of coins lies before her, so it looks as if she won the bet.",
+  "set": {
+   "people": [
+    [
+     "Bastian, the honest merc, 33, a small heap of won coins before him, holding one coin back out to her",
+     "wolfkin",
+     "man",
+     "beefy",
+     "German shepherd"
+    ],
+    [
+     "the best rogue, 30, her emptied purse in her hand, staring at the coin in disbelief",
+     "catfolk",
+     "woman",
+     "lean",
+     "black panther, short black hair"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-did-not-pay-thrall-4",
+  "fault": "The story turns on the words on the sign, but the plan does not give them, and from the side the sign would be hard to read. The captain painting it could also be seen from behind.",
+  "set": {
+   "place": "the outside of the fort's gate, under a big wooden sign that reads \"No thieves\", with \"except Lucky\" freshly painted below",
+   "view": "from the front, slightly low, the sign large and readable",
+   "people": [
+    [
+     "Mirri, the thrall with an iron collar and plain worn clothes, once a thief, 30, holding up the paint pot, delighted",
+     "catfolk",
+     "woman",
+     "slender",
+     "tiger, short orange hair"
+    ],
+    [
+     "the captain, 43, on a ladder beside the sign, brush in hand, his face turned to her with a smile",
+     "dragonkin",
+     "man",
+     "athletic",
+     "blue dragon, long eastern tail with a fur tuft"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-bad-dog-thrall-4",
+  "fault": "\"Over the fence\" can be read as the view from the spectators' side, which would show Ingrid and the merc from behind.",
+  "set": {
+   "view": "from the track, the strolling pig large in front, the faces at the fence just behind it"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-sea-legs-thrall-4",
+  "fault": "The anchors on the guards' arms, which the story turns on, are nowhere in the plan.",
+  "set": {
+   "place": "the guardroom by the gate, the guards showing off fresh ink anchors on their bare forearms",
+   "view": "close on the captain's arm and both faces, the guards' inked anchors clear just behind"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-never-again-merc-3",
+  "fault": "The fleeing slaver is half of the joke, but he is planned as tiny and far away, so he would hardly be seen.",
+  "set": {
+   "view": "the hat and the merc's face close, the running slaver clearly visible in the middle distance",
+   "people": [
+    [
+     "Eirik, the merc, once a thrall, 35, no collar, trying on a rich plumed hat with a grin",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the guard, 32, doubled up with laughter",
+     "wolfkin",
+     "woman",
+     "athletic",
+     "wolf, wavy brown hair"
+    ],
+    [
+     "the slaver, 50, bareheaded, in rich clothes, running away down the road, glancing back in fright",
+     "westerner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]
