@@ -16,18 +16,17 @@ The designer (D-1103 point 3419): the first week of the year has no events; its 
 
 ## Setup
 
-One whole screen, 1672 x 941, on the Codex subscription ($0, `draw.sh`), drawn from two accepted ones: `screens/paper-2-company-week.jpg` (the paper) and `screens/midquest-11-quest-complete.jpg` (the main story's hall, squad and boss). Prompt: `prompts/special-1.txt`. Haiku reads. Page: the tab "The special edition" of https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (E-0720 `mock/page.py`).
+Whole screens, 1672 x 941, on the Codex subscription ($0, `draw.sh`). `base.py` puts the accepted spring paper and the accepted company week's News column together; the front is an edit of that with only the middle, the edition line and one row changed, and `merge.py` pastes only those places back, so the rest is the accepted paper to the pixel. The boss's hall and squad come from `screens/midquest-11-quest-complete.jpg`. Haiku reads. Page: the tab "The special edition" of https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (E-0720 `mock/page.py`); its READ MORE and Back work.
 
-## The design (*Claude's*, to be judged)
+## The design (*Claude's*, inside point 3425's frame, to be judged)
 
-- **The frame is the usual paper:** the masthead over a landscape of all four seasons, "SPECIAL EDITION", a ribbon with the year; the twelve week tiles, which in this week are exactly the new year, three a season; Coming Up; To the Hold.
-- **The year takes the News column and the centre:** the greatest thing of the year large, with its story in words and a comment by one of those who did it; under it the best thing of each season, one line each. So a quiet season still has its story, and there are always five (v5's `reviewLines` is 5). Which: the rarest memory of the season, as v5 picks them.
-- **Nothing new to draw for the game:** each story shows the picture and cast its own event had that week; a quest shows its place with its squad and the beaten boss. A click opens the story, as in every paper.
-- **Four people of the year,** each by a plain count: most foes beaten, most goods made, most levels gained, most wounds.
-- **The Year in Numbers:** quests won, gold earned, Prestige, who joined, raids beaten.
-- **The week's own small news waits for the next paper,** and so does anything else due in this week.
-- *In the picture only:* the names, numbers and stories.
+- **The front is the usual paper** (`front-1`): masthead, week, week tiles, News, This Week, Coming Up, To the Hold. The middle, where the week's event stands, has a ribbon with the year, the greatest thing of the year large with a short line and a comment, the best thing of each season as a small picture, and READ MORE.
+- **The year's own page** (`inside-1`): a column a season under its part of one landscape, each with its best story large and two small ones; under them four people of the year by a plain count (most foes beaten, most goods made, most levels gained, most wounds), six numbers, and Back to the Paper.
+- **Which stories:** the rarest of each season, so a quiet season still has some. **Nothing new to draw for the game:** a story shows the picture and cast its own event had that week.
+- *In the pictures only:* the names, numbers and stories. The week and the tiles' four weeks a season are the accepted paper's; the year stays 12 (point 3415).
 
 ## Result
 
-**`special-1`** (206 s, first try), waiting for the designer. Haiku: every word and number right, twelve tiles in the right seasons, everybody a grown adult, nothing malformed or cut off. Weak: the four award cards are cramped and their last line is small (about 10 px); the main picture came out about 2:1, not 3:2; the season lines sit close to the bottom edge.
+- **`special-1`, turned down (point 3425):** a page of its own with News, This Week and the week counter gone. It started from the year and not from the usual paper.
+- **`special-2`:** the year whole in the paper's middle, without a button; overtaken by READ MORE before it was shown.
+- **`front-1` (its `m` file is the merged one) and `inside-1`,** first try each, waiting for the designer. Haiku: every word right, no seams, everybody a grown adult, nothing malformed or cut off. Weak: inside, the bottom band is the tightest part and the large pictures came out about 1.8:1, not 3:2.
