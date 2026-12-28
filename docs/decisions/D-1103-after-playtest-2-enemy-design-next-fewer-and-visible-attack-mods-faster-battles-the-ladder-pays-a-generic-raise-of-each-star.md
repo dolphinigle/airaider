@@ -6809,3 +6809,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3426. **The Wasteland looks desolate in every season; its winter is fine** (2026-12-28, the designer; E-0700 round 62). Verbatim: "winter is fine. spring and autumn bad, because it doesnt look like a wasteland but a grassy field. autumn has the correct idea i think. just that all three has to look DESOLATE."
 
 3427. **The Wasteland's finished summer picture may become its spring, with a new summer** (2026-12-28, the designer; tried as free concepts first, E-0700 round 63). Verbatim: "i think switching summer and spring might work?" / "yes try on codex first as concepts".
+
+3431. **The Wasteland's spring, autumn and winter are good; its summer gets a little green, like the autumn's creeper** (2026-12-28, the designer; E-0700 round 64). Verbatim: "all good except summer, it should have a little greeneries mimicing the autumn one".

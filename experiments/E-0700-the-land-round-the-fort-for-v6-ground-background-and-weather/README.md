@@ -549,6 +549,11 @@ All on Codex, free.
 - Single tufts came out .7 to 1.4 of a person: `summer3b`, `autumn3b`, `4b` are edits that flatten only them.
 - The page holds about 255 of its 256 MB.
 
+### Round 64: the Wasteland's summer with autumn's creeper in green (point 3431)
+
+- Spring (the finished picture), autumn C, D and winter A, B are good; which of the two letters goes on is still to be picked.
+- **Summer C = `wseason-summer10`, D = `summer7`**, attached: autumn C (`wseason-autumn5`), so the creeper stands in the same places and only turns red. "Dull, dark green with dry brown edges" gave almost no green (.1% of the picture); "every red leaf is a deep ivy green one, clearly green" gave 6.6%, beside autumn's 5.6% red. Ground bare and cracked in both. `summer9` is a spare, `summer8` had no green.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
