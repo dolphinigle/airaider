@@ -170,8 +170,6 @@ def validate_catalog(catalog):
     raids = catalog.get("raid", {})
     if not set(raids) <= raiders:
         raise ValueError(f"Unknown raiders: {set(raids) - raiders}")
-    if len({t["id"] for t in raids.values()}) != len(raids):
-        raise ValueError("Two raiders share a recording")
     return catalog
 
 

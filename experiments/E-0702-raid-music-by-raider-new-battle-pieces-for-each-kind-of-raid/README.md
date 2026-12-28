@@ -5,7 +5,7 @@ date: 2026-12-27
 status: done
 type: research
 question: Which new, free-to-sell battle piece fits each kind of raider at the gates, now that PeriTune is used up?
-verdict: Fifteen new battle recordings, one for each kind of raider and debt-collecting faction, are in the game; unheard, with 20 alternatives to swap.
+verdict: "The designer picked by ear: nine raiders keep their piece, four get another, two share one, Grotesques goes to the eldritch places, Raeuber to the fort in winter."
 decisions: [D-1103]
 commit:
 ---
@@ -50,3 +50,23 @@ One recording a raider, all new to the game:
 ## Verdict
 
 A raid now plays its raiders' own piece in v5 and in v6's player. The designer's ear decides the fit.
+
+## The designer's picks by ear (2026-12-29, D-1103 points 3608, 3609)
+
+| Raider | Now plays |
+|---|---|
+| Slavers | *Deadly Sins* (YouFulca) |
+| Soldiers | *Fantasy Armies* (Alexandr Zhelanov, CC BY 3.0), already in the game (*Claude's pick*) |
+| Greenskins | *Beast From Hell*, as the beasts |
+| Southern Isles | *War on Water: Chapter 3* (yd, CC0 1.0) |
+| Catfolk Bazaar | *Folk Arabian* (PeriTune, CC BY 4.0), already in the game (*Claude's pick*) |
+| Orc Horde | *Drums in the Deepwood*, as the wolfkin (*Claude's pick*) |
+| The other nine | as in the table above |
+
+- **Eldritch places (all ten):** *Grotesques Writhing in the Dark* is their battle music. Two scores that only an eldritch place used go to the cultists' ruins and the devils' otherworld.
+- **The fort:** *Raeuber* (Jan125, CC BY 4.0) in winter.
+- **Rejected, never bring back:** The March of Devils Dome, Medieval: Battle, Little War March, War: Humans March, Champion Fight, Raiders March, The Grumpy Goblin, Blood Rage, A Knight's Challenge, Pirate's Orchestra, Arabian Princess, Epic Desert Boss, Here Be Dragons, The Fire Dragon, March of the Horde; *Raeuber* as a battle piece.
+- **Liked, in reserve:** The Howling Wolf, SAMURAI BLADE.
+- **Out for their terms (point 3609):** PeriTune's works from March 2026 on (*Relentless*, *Gilded Bazaar*, *Emperor's Capital*) may go in a paid game only if it is encrypted (https://peritune.com/about/). The designer does not want that. Bring no new piece with such terms.
+
+**In the game since 2026-12-29** (the designer: "its fine. save and record"). Made by `picks.py` and `stage.py`: 788 recordings, 394 at the fort. Checked: every raid piece, the eldritch scores and *Raeuber* pass the loudness and entry checks, no file is missing, v5's typecheck, music tests and the catalogue tests pass. **Left:** the five masters that are out (`raid-arabian-princess`, `-champion-fight`, `-march-of-devils-dome`, `-march-of-the-horde`, `-pirates-orchestra`) stay in the assets until folder 1, the play folder, has pulled; then `git rm` them there (until then `prepare.py check` names them as extra files).

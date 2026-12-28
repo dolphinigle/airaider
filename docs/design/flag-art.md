@@ -2,7 +2,7 @@
 
 How the company's flag is drawn, turned into cloth and put on things. Asked for in D-1103 points 2812, 2817 and 2822; what is left to build is [FT-143](../future-todo.md). The general rules are in [art.md](art.md).
 
-**Status: a placeholder for testing.** The real flag is a background motif and an emblem, about 100 of each for the player to pick from (point 2902); to design: [new-company.md](new-company.md).
+**Status: a placeholder for testing.** The real flag is a background motif and an emblem, about 100 of each for the player to pick from (point 2902); the rules: [new-company.md](new-company.md). **Its style is settled (point 3615):** clean lines, flat colour, folds as light and shade, as in E-0728's first demo; four woodcut styles were turned down. All 100 patterns are made by code, the emblems are drawn six on a sheet: [E-0728](../../experiments/E-0728-the-company-flag-for-v6-patterns-and-emblems-to-pick-from-fi/README.md).
 
 | Flying | Hanging |
 |---|---|

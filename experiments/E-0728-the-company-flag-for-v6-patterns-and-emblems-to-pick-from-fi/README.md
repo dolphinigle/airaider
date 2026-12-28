@@ -31,3 +31,27 @@ Page: https://claude.ai/artifact/UiN9uFqBUfdp8UQs9McABf (files `/mnt/work/airaid
 ## Result so far
 
 Round 1: 61 frames a second, no errors, nothing sideways at 1440, 720 and 390 wide. Haiku names every emblem and pattern right on the flag; on the fort, where a flag is about 60 pixels wide, it finds the flags but not always the emblem. Its one complaint is the folds' hard edges, which are the accepted test flag's.
+
+## Round 2: four woodcut styles (point 3611)
+
+The designer on the demo: it is workable, but the style should be woodcut, like the rest of the game. The same page now shows the same flag in four styles side by side, pressed to change everything below; six emblems (wolf, dragon, lark, crossed swords, crowned skull, tankard), 18 patterns, the first demo last for comparison.
+
+| | Style | Prompt | Attached |
+|---|---|---|---|
+| A | Old book: the Vivid Woodcut's hand, carved lines, short cuts for shade; one ink of the player's choice | `wood-a2` | `style-vivid-colour.jpg` |
+| B | Faction marks: the hand of the nine factions' flag emblems (E-0670 `marks_full.py`, accepted), two tones; one ink of the player's choice | `wood-b2` | `raw/ref-marks.png` (E-0670 `mc-1`) |
+| C | Block print: one solid shape in the player's colour, details carved out, no outline | `wood-c2` | none |
+| D | The factions' own way: each emblem in its fixed colours, so the player picks no emblem colour (four picks, not the five of point 2908) | `wood-d` | as B |
+
+- **The cloth is a woodcut too, by code** (`flag.js`): uneven, inked edges on the patterns (none in C), ink worn off in flecks, folds as short carved strokes in place of flat shade.
+- First tries without an accepted picture attached (`wood-a`, `wood-b`) came out as clean cartoons by Haiku's eye; `wood-c` put the dragon in a black disc. Codex, free, about 50 s a sheet, seven sheets.
+- Haiku: A and C look hand-cut the most; C has no outline and gets lost where its colour is near the pattern's; D stands out best. The fort's picture is in the sprite style; the woodcut flag flies on it as a test.
+- Checks: 61 frames a second, no errors, nothing sideways at three widths.
+
+**The designer's pick (point 3615): "first demo best."** So the flag keeps the first demo's style: clean lines, flat colour, folds as light and shade. The woodcut version of the page's code is in git at round 2's commit; its pictures stay in `raw/`.
+
+## Round 3: the two lists
+
+- **All 100 patterns are made** (`patterns.js`, code, no cost): 20 stripes and bars, 18 crosses and chevrons, 16 halves, quarters and borders, 14 waves, flames and battlements, 12 checks, diamonds and scales, 10 rays and circles, 10 small things strewn. The page shows each in the colours picked. A check by code finds none empty and all names different; Haiku's weakest: Clouds, Clovers, Flames from the pole, Herringbone against Zigzag.
+- **The 100 emblems in words** (`emblems.txt`, by Claude): 20 beasts, 14 birds and sea creatures, 12 monsters, 12 arms, 12 fort and trades, 10 plants, 8 sky and fire, 6 death and luck, 6 misfits. 12 are drawn. None is a faction's own mark. A fresh Opus reader found look-alikes, unclear words and missing classics; 15 rows changed (trident, chalice, skull and bones, winged horse, bee, grapes and ghost came in).
+- **Next, on the designer's yes to the emblem list:** the other 88 on Codex, six a sheet with `prompts/emblems-1.txt`'s words, 15 sheets, free.

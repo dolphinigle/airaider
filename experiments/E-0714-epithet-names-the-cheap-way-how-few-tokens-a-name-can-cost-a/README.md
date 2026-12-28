@@ -47,6 +47,9 @@ What makes it cheap:
 - **Still a little worn:** "your" 48 times for the hero worshipper and the envious one (men), "love" 41 for the casanova (women).
 - The designer has seen 20 by chance and has not judged them.
 
-## Next
+## The 68 newer deeds (2026-12-29)
 
-The list was opened again after this run (D-1103 point 3328, E-0718): each new epithet needs its names, the same way, with `names.py` and only the new deeds in `DEEDS`.
+The designer: "yup go ahead. same thing, do it the cheap way". Each of these happens once a game, so there are two names a deed and person and none a skill: about 51,000 in place of 2.3 million. `more.py`, one call a person, 134 names, about 17 seconds.
+
+- **Pilot of the same six people:** the first wording gave 510 different names of 804, as people shared the deed's obvious name ("Slow Candle" five times). Now the first name is about the deed and the second about this very person doing it: 642 different, and the person shows ("Nap Guard", "Do Rest, Dears", "Nobody to Hide Behind"). About $0.05 a person, so $20 at the CLI price for all.
+- **Next:** the designer reads a sample; then `python3 more.py run once --lanes 12`, `python3 more.py pack once` (writes `final/mercs-once.json`, `final/thralls-once.json`).
