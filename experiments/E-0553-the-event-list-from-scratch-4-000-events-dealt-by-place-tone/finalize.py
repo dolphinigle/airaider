@@ -104,4 +104,5 @@ if __name__ == '__main__':
     import first_loss; first_loss.put_in()  # the first lost quest, n0864 (D-1103 point 3433)
     import memories; memories.put_in()  # the important memories' 18 events, n0865 on (D-1103 points 3432, 3436)
     import slots; slots.put_in()  # when each comes: must, queued, random, minor (D-1103 point 3433); last
+    import envoys; envoys.put_in()  # an envoy is they, a man or a woman (D-1103 point 3497)
     import heads; heads.put_in()  # the fixed words before a minor event's title (D-1103 point 3439); last

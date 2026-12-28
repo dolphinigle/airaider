@@ -336,7 +336,7 @@ What surely follows from what the player did or the week brought: a building sta
 
 **A new friendship or rivalry is no news** (point 3484; the designer: "the "x becomes friends" etc shouldnt be a news, its not important. the important ones area already minor events"). *Claude's reading:* the paper and the week's report tell neither; the `small.py` rows "friends, rivals" stay unused. Good friends, best friends, sworn enemies, love, weddings and break-ups keep their small news.
 
-**A faction's envoy can be a man or a woman, so no event says which** (point 3495): every faction has two, and either may come. No "he" or "she" for an envoy; call them by their job ("the trade captain"). The rule: [factions](factions.artifact.html).
+**A faction's envoy can be a man or a woman, so no event says which** (point 3495): every faction has two, and either may come. An envoy is "they" (point 3497), or is called by their job ("the trade captain") where "they" could mean somebody else. 80 stories changed (`envoys.py` in E-0553); other people of a faction keep their he and she. The rule: [factions](factions.artifact.html).
 
 **Every important memory has one** (points 3432, 3433, 3436): a memory is important when it is Rare or up, or a first.
 
