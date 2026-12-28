@@ -55,3 +55,11 @@ The designer on the demo: it is workable, but the style should be woodcut, like 
 - **All 100 patterns are made** (`patterns.js`, code, no cost): 20 stripes and bars, 18 crosses and chevrons, 16 halves, quarters and borders, 14 waves, flames and battlements, 12 checks, diamonds and scales, 10 rays and circles, 10 small things strewn. The page shows each in the colours picked. A check by code finds none empty and all names different; Haiku's weakest: Clouds, Clovers, Flames from the pole, Herringbone against Zigzag.
 - **The 100 emblems in words** (`emblems.txt`, by Claude): 20 beasts, 14 birds and sea creatures, 12 monsters, 12 arms, 12 fort and trades, 10 plants, 8 sky and fire, 6 death and luck, 6 misfits. 12 are drawn. None is a faction's own mark. A fresh Opus reader found look-alikes, unclear words and missing classics; 15 rows changed (trident, chalice, skull and bones, winged horse, bee, grapes and ghost came in).
 - **Next, on the designer's yes to the emblem list:** the other 88 on Codex, six a sheet with `prompts/emblems-1.txt`'s words, 15 sheets, free.
+
+## Round 4: all 100 emblems drawn (point 3617)
+
+"yup looks fine. go ahead". `sheets.py` makes the gate's table and 15 prompts (neighbours in the list on different sheets), `go.sh e-1 ...` draws them (Codex, free, one sheet checked first, then 14 four at once), `cut.py`, `emblemlook.py` (each sheet beside the demo's), `page.py`.
+
+- All 88 right the first time and in the demo's style. Small slips left: one die shows five and not six; the sea serpent has one loop, not two; the bee is seen from the side; small pennants on the ship and the snail's castle. Hardest to know when small, by Haiku: hound, rat, comet, sea serpent.
+- Second drawings of Medusa and the goblin (`medusa-2`, `goblin-2`) are in `raw/emblems`; `swap.json` puts one in place of the first.
+- The page shows all 100 emblems and all 100 patterns, by kind. **Waiting for the designer's yes;** then: emblems and patterns into the assets repo `v6/flag` in place of the test flag, flag-art.md and concept-art.md, B4 out of the to-do.
