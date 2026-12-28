@@ -57,3 +57,6 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 - **Open:** a face seen from the side shows one eye (the dragonkin tried first); such units need a wider crop.
 - *Claude's* timing: contact, the blow still for 0.40 s (crit 1) or 0.52 s (Persona), a push-in of 5.5%, a shake of 0.2 s, colours back in 0.26 s; a plain hit stops for 0.09 s.
 
+**The middle ground (point 3323):** the designer finds the Persona style "definitely better ... because it matches with our sprite arstyle", asked whether every trail and particle would then be needed twice, and chose: "we use persona-like highlighting but keep the effects to godot style". Built as the page's first tab: the red screen, dots, shards, silhouettes, cut-out edges, eyes and white number of the Persona one; the trail, burst, sparks and dust are the ordinary glowing ones. So an effect is made once, for normal hits and crits alike.
+- *Claude's* detail: the struck foe's edge is dark there, not white, or it is lost in the bright burst. Haiku: the frame at the blow 8/10 for style. Not yet seen by the designer.
+

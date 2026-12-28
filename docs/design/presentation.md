@@ -75,6 +75,7 @@ The goal is a watched quest that is fun because it is **a show** and because **e
   - A weakened or poisoned foe idles in its kneeling *injured* frame; *hurt* is the flinch when hit.
   - The foes give their battle cry as a fight opens.
 - **Credit:** ability names on use, kills flying to the killer, and a live meter. The full stats show once, on the quest's reward screen (point 186).
+- **The crit (point 3323, E-0716):** Persona-like highlighting behind and around the fighters, the ordinary Godot effects on top; no effect is made twice. The live look is with the designer.
 - **Foes are mirrored in the fight:** every v6 sheet is drawn facing right, the enemies' too, so the game turns the foes to face the squad (E-0716).
 
 ## Effects (points 189-196)
