@@ -119,4 +119,8 @@ Thug and Bandit were made one afterwards, Outlaw (point 3372); `backgrounds/doc.
 
 ## The 18 picked jobs: 31 mercs (point 3407)
 
-`cast8.py` casts them into `picks/` (only people whose skill suits the job; all 31 came from those whose old job repeated), then `rows.py`, `mend8.py`, `chain-mercs.sh picks`, `work8.sh`, `mend8b.py` (the readers' finds), `apply.py`, `merge46.py`: every table is complete. Their backgrounds are in `backgrounds/map.json`. Pilot of 20: `raw/splash-pilot-picks.txt`; the other 11 wait for the designer.
+`cast8.py` casts them into `picks/` (only people whose skill suits the job; all 31 came from those whose old job repeated), then `rows.py`, `mend8.py`, `chain-mercs.sh picks`, `work8.sh`, `mend8b.py` (the readers' finds), `apply.py`, `merge46.py`: every table is complete. Their backgrounds are in `backgrounds/map.json`. Pilot of 20: `raw/splash-pilot-picks.txt`. All 31 are drawn and accepted, and three blood knights were added on top (`newmercs.py`, round `bk/`).
+
+## The sprite run (point 3418)
+
+`ROUND=x python3 -B sheetplan.py` counts the overused poses in the table as it stands and writes who has no sheet yet (`raw/plan.json`); `ROUND=x python3 -B run_sheets.py 12` draws them: mercs, the combat thralls' splashes (into E-0707), their sheets, the work thralls, each group in mixed order. It makes each prompt just before drawing, tries failures once more, and starts nothing new at 90% of the Codex week, under 5 GB of disk or once `raw/sp/STOP` exists. Run both lines again to go on. Log: `raw/run.log`; sheets: `raw/pics/sheet-<table>~<id>.png`. Before it, 58 sprite lines were mended (`nowords.py`): young animals, ridden animals, chapels. Four sheets wait for the designer's redraw picks (`HOLD`). The 25 shapeshifters are E-0705's.
