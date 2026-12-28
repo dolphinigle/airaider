@@ -935,6 +935,8 @@ The designer (2026-12-16), verbatim: "add todo for v6: weather in base too (back
 
 ## FT-107 — Before v6: random skill names for the offline version
 
+**In work (E-0727, D-1103 points 3568, 3594):** the personality front word goes; one plain name for the style and what the attack does, a front word only for a bonus that changes what it does. Four of 29 styles written.
+
 The designer (2026-12-16), verbatim: "add todo for before v6 to generate random skill names for the offline version". To do before v6 starts. What exists: with the AI off a move's name is two dealt parts, a front word from the merc's personality or the move's mod and an action word for its skill, style and move (E-0479, `v5/src/engine/names/moves.ts`, "Furious Rank Breaker"); `data/pools/move-names.json` (87 keys, 8,492 whole names by move and personality) is written and unwired. Owed: check that every skill, style and move has enough names that a whole offline game does not repeat them, read them for quality, and fill the gaps.
 
 ## FT-108 — Redo the room pictures in the shared scene style
