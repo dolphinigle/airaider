@@ -9,8 +9,9 @@ const cv=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h
 const flat=(im,col)=>{const k=cv(im.width,im.height),g=k.getContext('2d');g.drawImage(im,0,0);g.globalCompositeOperation='source-in';g.fillStyle=col;g.fillRect(0,0,k.width,k.height);return k};
 // figures: feet x inside the picture, scale
 const F={atk_idle:[110,1.14],atk_windup:[150,1.14],atk_attack:[150,1.14],b1_idle:[107,1.14],b2_idle:[107,1.14],foe_idle:[134,.95],foe_hurt:[129,.95],f2_idle:[138,.95],f3_idle:[135,.95]},FL={};
-function fig(k,x,y,o={}){const im=o.im||I[k],[fx,z]=F[k];c.save();c.translate(x,y);if(o.shadow!==0){c.fillStyle='rgba(20,10,20,.38)';c.beginPath();c.ellipse(0,-2+(o.gy||0),im.width*z*.34,12,0,0,7);c.fill()}c.rotate(o.rot||0);c.scale(z,z);
- const at=(p,dx=0,dy=0)=>c.drawImage(p,-fx+dx,-im.height+dy);if(o.hard)at(FL[k].k,16,12);if(o.edge){const p=FL[k][o.edgeCol||'w'];for(let i=0;i<20;i++){const a=i*.31416,r=o.edge*(.72+.5*R(i+k.length));at(p,Math.cos(a)*r,Math.sin(a)*r)}}at(im);if(o.white){c.globalAlpha=o.white;at(FL[k].w)}c.restore()}
+function fig(k,x,y,o={}){const im=o.im||I[k],[fx,z]=F[k];c.save();c.translate(x,y);if(o.shadow!==0){c.fillStyle='rgba(20,10,20,.38)';c.beginPath();c.ellipse(0,-2+(o.gy||0),im.width*z*.34,12,0,0,7);c.fill()}c.rotate(o.rot||0);const left=k[0]=='f'?-1:1;c.scale(z*left,z); // every v6 sheet faces right: foes are mirrored
+
+ const at=(p,dx=0,dy=0)=>c.drawImage(p,-fx+dx,-im.height+dy);if(o.hard)at(FL[k].k,16*left,12);if(o.edge){const p=FL[k][o.edgeCol||'w'];for(let i=0;i<20;i++){const a=i*.31416,r=o.edge*(.72+.5*R(i+k.length));at(p,Math.cos(a)*r,Math.sin(a)*r)}}at(im);if(o.white){c.globalAlpha=o.white;at(FL[k].w)}c.restore()}
 const bar=(x,y,f,col,chip=0)=>{c.fillStyle='#17100cdd';c.fillRect(x-56,y-7,112,14);c.fillStyle=col;c.fillRect(x-53,y-4,106*f,8);if(chip){c.fillStyle='#fff';c.fillRect(x-53+106*f,y-4,106*.42*chip,8)}};
 const poly=(p,f)=>{c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();if(f){c.fillStyle=f;c.fill()}};
 // a sickle of light: from angle a to b, thick in the middle, needle ends
