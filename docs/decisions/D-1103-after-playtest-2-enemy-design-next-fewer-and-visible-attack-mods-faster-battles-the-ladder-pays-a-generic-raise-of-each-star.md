@@ -6485,3 +6485,5 @@ Next: the remaining concept art (concept-art.md section 7).
     - So a skill earns its epithet at level 21, no longer 20 (v6). An epithet must feel earned by the person.
     - *Claude's readings, asked on the page:* "personality" is the 24 personality traits, not the 165 archetypes; an epithet for a 5★ skill goes; twenty years' service stays, since nothing was said of it.
     - The rest: [achievement-ideas.md](../design/achievement-ideas.md).
+
+3269. **The mended cast is shown in 20 pictures first (2026-12-28).** On E-0710's rewritten texts: "demo them first, pilot 20". Ten splashes (a new RPG job, a new trade, a bell gone) and ten sprite sheets (four of those people, six by chance whose work and poses are new). Nothing else of the mercs and thralls is drawn before the designer has seen them.
