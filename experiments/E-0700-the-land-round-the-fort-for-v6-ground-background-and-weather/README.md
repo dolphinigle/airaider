@@ -590,6 +590,15 @@ All on Codex, free.
 - The cheap look calls the Marsh's and the Riverlands' springs nearly the same as summer: the designer's eye decides.
 - Page about 255 of 256 MB: the Volcanic and Jungle drafts' fort and Gate stills were taken off. **Before the next stills something must leave the page.**
 
+### Round 69: the plants change, not the tint (point 3480): Desert and Riverlands first
+
+- **The prompt** (`prompts/rseason-*7.txt`, `rseason-winter9.txt`): "The season shows in the PLANTS: each one stays where it stands, with the same trunk and height, but its leaves, branches, flowers and stalks have visibly changed, redrawn, not just tinted", then one sentence for each kind of plant, then "The daylight, the sky and the colours of rock, sand, earth and water are the same as in the attached picture; nothing is tinted or toned".
+- **Shown:** Desert `dseason-spring9`, `autumn8`, `winter10`; Riverlands `rseason-spring7`, `autumn7`, `winter9`. Sky moved by 0 to 4 of 255, the land's edges by 0 to 2 px (one patch at the water 6, on the ice rim); tufts at most .5 of a person in the Desert.
+- **Turned down before showing:** winters 7 (asked for cool light: the sky moved by 86 to 110), Riverlands winter 8 (thick frost, near snow: say "only the tips ... carry a thin rim of white frost. No snow, no white ground"), Desert autumn 7 (dry tufts as high as a person: say "withered down ... no higher than a person's shin"), Desert spring 7 (bushes .7).
+- **`plantcheck.py` (new):** a cheap look at three thirds beside the finished picture: each plant's form changed, or only its colour, 0 to 10. The round before scored 1 to 3 on palms and bushes; this one 5 to 10 on trees, bushes and reeds.
+- **Both ACCEPTED (point 3481), the bar for every land's seasons.** Saved in `docs/img/concept-art/hold/land/seasons/`.
+- **Drawn and not yet looked at or shown:** `vseason-*7`, `marseason-{spring,autumn}7`, `marseason-winter8`, `cseason-{summer,autumn}7`, `cseason-winter8`, the same way. The page's Marsh, coast and Volcanic tabs are off until then.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

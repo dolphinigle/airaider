@@ -334,6 +334,8 @@ What surely follows from what the player did or the week brought: a building sta
 
 **Its title says first what happened** (point 3439; the designer: "minor events title should be prefaced clearly with what it is, e.g., Cozy Common Room Built: A friend's mistake"): a few fixed words **in capitals, a unit's name too** (point 3468; the designer: "for example XXX JOINS instead dfo Xxx Joins"), a colon, then the story's own title: "FLOWER GARDEN BUILT: Roses for Potato Peels", "{A} AND {B} NOW RIVALS: Who Beat the Bandit Chief?", "FIRST MEDIUM QUEST WON: The Old Mercs Stood Up". The game makes the fixed words from the facts; the AI may only re-word what follows the colon. All of them: `heads.py` in E-0553, the field `head` in the final list.
 
+**A new friendship or rivalry is no news** (point 3484; the designer: "the "x becomes friends" etc shouldnt be a news, its not important. the important ones area already minor events"). *Claude's reading:* the paper and the week's report tell neither; the `small.py` rows "friends, rivals" stay unused. Good friends, best friends, sworn enemies, love, weddings and break-ups keep their small news.
+
 **Every important memory has one** (points 3432, 3433, 3436): a memory is important when it is Rare or up, or a first.
 
 ### A building's tier-up (points 3263, 3287, 3296, 3322, 3370, 3399, 3400, 3413)
