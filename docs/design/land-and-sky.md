@@ -49,9 +49,52 @@ What stands behind, under and over the fort in v6. **The pictures are finished: 
 - **Layers** (pt 3248), for hills, woods and mountains: near .5, middle .3, far .12.
 - **One ground to the horizon** (pts 3264, 3290), for open land and water: one surface whose every row moves by its depth, 0 at the horizon, and cut-outs (trees, rocks, islands, sails) that each move with the row they stand on. In Godot a plane shader and sprites; the numbers are in `lands.json`.
 
-**At the Gate the game pulls the land back (pt 3154; "looks good methinks", pt 3156).** On a screen close to the Gate (the end of a quest, for example) a plain zoom would show only grass through the opening; there each layer gets a smaller size of its own, so that the opening shows meadow and path, water, forest, whole mountains and sky (sizes: `NEAR` and `FAR` in `taiga.js`).
+**Where a picture lies on the screen.** Every picture of a land is laid the same way, then moved and sized by its layer's share `f` (1, .5, .3, .12; on a land of one ground, the row's own). In a screen 1,672 units wide and 941 high, the fort at rest at size 1, a point `x, y` of the picture (in its 2,332 units) lands at:
+
+- across: `836 + Z * (x - 325 - 836 - camera * f)`
+- down: `700 + Z * (y - 47 - 700)`, with `Z = 1 + (zoom - 1) * f`; the deep ground's top lies at 805 in place of -47
+
+The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
 **The ground goes at least ten floors down (pt 3170).** The rock is the same all year; it grows darker with depth by code, and no rain, snow or fog falls in it (C).
+
+## The Gate view: the squad comes home
+
+**The end of a quest plays inside the Gate, with the land seen through it (pts 1818, 2574, 3154; "looks good methinks", pt 3156).** The finished screen, with its XP cards, prizes and the squad on the floor: [concept-art.md, "The homecoming"](concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119), picture `loot/quest-end.jpg`. This is what stands behind them. To see it: the page's moving scene, "At the Gate".
+
+**The Gate fills the screen, and the land is pulled back.** A plain zoom through the opening would show only grass. So here each layer has a size of its own, and the opening shows path and meadow, water, forest, whole mountains and sky.
+
+Back to front:
+
+1. **Sky, sun, clouds,** as at the fort.
+2. **The land,** at these sizes (1 = its size round the fort at rest):
+
+| Layer | Size | Moves sideways, against the Gate's 1 |
+|---|---|---|
+| Front | .95 | .52 |
+| Close | .86 | .43 |
+| Middle | .82 | .25 |
+| Far | .80 | .10 |
+| One ground and its cut-outs | .82, all of it | .82 x the row's own share |
+
+3. **Rain, snow, mist:** outside only, behind the Gate's picture.
+4. **The Gate** of the fort's own tier, `v6/fort/rooms/gate-t<tier>.webp` (tiers 5 and 6 use tier 4's until theirs are drawn): as high as the screen, in the middle, its sides a little over the screen's edges (1,882 of 1,672 units). It is see-through past its floor. At night it darkens a little.
+5. **The squad** on the Gate's floor, then the cards.
+
+**The land meets the end of the Gate's floor,** and each Gate's floor ends at its own height. Lay the land so that line 722 of the fort's screen (the front's grass, at the start of the path) falls on it:
+
+| Gate | Floor ends at, of the picture's height | On a screen 941 high |
+|---|---|---|
+| Tier 1 | 77.8% | 732 |
+| Tier 2 | 81.9% | 771 |
+| Tier 3 | 82.3% | 774 |
+| Tier 4 (5, 6) | 75.3% | 709 |
+
+As a formula, with `line` from the table and `Z` the layer's size: across `836 + Z * (x - 325 - 836 - camera * f)`, down `line + Z * (y - 47 - 722)`; the front's camera share is .55 here, not 1.
+
+**The camera stands still or drifts a little,** at most 100 units to each side; then the land slides softly behind the opening. *Tried with the four finished Gates on five lands' seasons, from the middle and both ends (E-0700 round 82): no gap at the floor, the path in the middle of the opening.* The mock on the page still shows an older tier 3 Gate; the designer needs no new one (pt 3599).
+
+**Season, weather and hour are the fort's own at that moment.** The Gate's picture is the same all year (C).
 
 ## The rules every land follows
 

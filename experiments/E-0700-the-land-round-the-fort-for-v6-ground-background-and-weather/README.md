@@ -699,7 +699,15 @@ All on Codex, free.
 
 - **Assets repo `v6/land`:** 229 pictures, 272 MB, full quality, with `lands.json`; made by `export_land.py`. `exportcheck.py` puts all 56 seasons together from those files alone: like the paintings (2 to 8 steps of 255 apart by patches), no holes under the skyline but the gaps in tree crowns.
 - **The core document `docs/design/land-and-sky.md` is rewritten** for the finished lands: the table of 14, how each moves, the rules, what Godot still has to make. The old plan of twelve strips a country is out.
-- **The Gate:** the newest four (E-0691, assets `v6/fort/rooms`) have nothing painted past the threshold (alpha measured, one cheap look each). **The page's Gate view still shows an older copy of Gate 3 (`tg-gate3.webp`); next: the four new ones in it, seen with the lands.**
+- **The Gate:** the newest four (E-0691, assets `v6/fort/rooms`) have nothing painted past the threshold (alpha measured, one cheap look each). **The page's Gate view still shows an older copy of Gate 3 (`tg-gate3.webp`).**
+
+### Round 82: the Gate view written down (point 3599)
+
+The designer needs no new mock, only that v6 can build it. Until now the Gate view's numbers stood only in `taiga.js`. Now: land-and-sky.md "The Gate view" and `gate_view` in `lands.json`.
+
+- **The four finished Gates' floors end at 732, 771, 774 and 709 of 941** (alpha measured); the mock's older Gate 3 at 726. The land has to be laid to each Gate's own line.
+- **Tried on a local copy of the page,** 15 stills: Taiga summer (tier 1) and autumn (3), Mountains winter (2) and summer (4), Riverlands summer (2), the camera in the middle and at both ends. `gatefloor.py` (Haiku): no gap at any floor, the path in the middle and touching it.
+- **The written numbers alone give the same picture:** `gateviewcheck.py` builds the view from the game's files and `lands.json`; against the page's stills it fits best with no shift at all (Mountains, summer and winter, three camera places). Not run for a land of one ground, whose size there is one number.
 
 ## Next, in an experiment of its own
 
