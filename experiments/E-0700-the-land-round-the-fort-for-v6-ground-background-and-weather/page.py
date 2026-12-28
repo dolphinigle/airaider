@@ -17,9 +17,9 @@ h += '''<section class="tg"><div class="bar"><span>Land</span><button data-l="ta
 DRAFTS = (('Wasteland', 'whole-waste', 'h', '<p>The dead cathedral city at full size. In the moving scene it has four layers (mountains, far city, near ruins, front); its deep ground there is still a small draft.</p>'),
  ('Forest', 'whole-forest', 'h', '<p>At full size, summer. In the moving scene it has four pictures one behind another now: the near slope moves apart from the lake and the woods.</p>'),
  ('Jungle', 'whole-jungle', 'f', '<p>At full size, summer. In the moving scene the near tree crowns move apart from the river and the temple.</p>'),
- ('Riverlands', 'whole-riverlands', 'g', '<p>At full size, summer. In the moving scene the near bank with its reeds moves apart from the wide water. An underground lake lies just under the tenth floor down.</p>'),
- ('Hills, draft', 'whole-hills', 'a', '<p>The one you picked. In the moving scene it is a small draft; the two big hills move apart from the valley behind them.</p>'),
- ('Savanna, draft', 'whole-savanna', 'e', '<p>Made from C. The front ground is a thin, curved lip, about half as thick at the road, and the road goes over it and out of sight. The plain behind it rolls in golden swells.</p>'),
+ ('Riverlands', 'whole-riverlands', 'g', '<p>At full size, summer. In the moving scene the near bank with its reeds moves apart from the wide water. Under the tenth floor down, below a floor of solid rock, lies a painted cave with a lake (a small draft).</p>'),
+ ('Hills, draft', 'whole-hills', 'b', '<p>Made from A: the front ground is a thin, curved lip now, and the valley runs on down behind it. In the moving scene it is a small draft; the two big hills move apart from the valley behind them.</p>'),
+ ('Savanna, draft', 'whole-savanna', 'f', '<p>Made from E. The front ground is a deep bowl now: narrow at the road, rising in one long curve to both sides. The plain behind it rolls in golden swells.</p>'),
  ('Waterside, draft', 'whole-waterside', 'g', '<p>Made from C. The front ground is a thin, curved lip; right below it a wide, curved beach of pale sand sweeps through the bay, with surf, palms and turquoise shallows.</p>'))
 for D_ in DRAFTS:
     M_ = [(f'{v.upper()}{w}', f'{v}{f}') for v in D_[2] for w, f in (('', ''), (' with the fort', '-fort'), (' at the Gate', '-gate'))]

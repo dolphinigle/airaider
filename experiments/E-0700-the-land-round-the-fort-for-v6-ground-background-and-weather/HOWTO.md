@@ -111,10 +111,10 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Mountains:** done at full size, four seasons and deep ground (round 34); waiting on the designer's word. `LOW=775 HIGH=.76` for `cutsplit.py`; `mount.sh` holds every command. No lake: no `water` in `LANDS`. Summer has old snow (point 3172). The blizzard is not made yet.
 - **Plains:** summer at full size, accepted (point 3203). Spring, autumn, winter (`PNS PNA PNW`) and the deep ground (`DPU DPS DPA DPW`) are Codex drafts in the scene. Next, on the designer's go: 14 paid pictures, $1.00 (3 wholes from `pseason-*1`, 9 layers, the deep rock from `deep-plains1`, its join). Cut with `FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1` (`FULL=1` paid, `FROST=1` winter), then `detint.py`.
 - **Wasteland:** summer at full size (points 3209), four layers `WHfront WHclose WHmid WHfar` from `paid-waste-*` (`FULL=1 FARLOW=.33 LOW=778 HIGH=.76 TRENCH=1`; `FLOOR=-99 detint.py`; `footcheck.py WHclose WHfront fix`). Deep ground `DWS` is a draft. Left: the seasons, if the designer wants them here, and the deep ground at full size.
-- **Riverlands:** summer and deep ground at full size (point 3221; `paid-river-*`; `FULL=1 FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`), river mask `RVwater`, the lake in `DRU`. Left: its other seasons (the river frozen in winter).
+- **Riverlands:** summer and deep ground at full size (point 3221; `paid-river-*`; `FULL=1 FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`), river mask `RVwater`, the cave with its lake in `DRC` (point 3254; a draft under the paid ground: at full size 1 picture, $0.07, attached `cave-A`). Left: its other seasons (the river frozen in winter).
 - **Forest, Jungle:** summer and deep ground at full size (point 3230; `paid-forest-*` moved up by `up.py`, deep `paid-forest-deep2`; `paid-jungle-*`; `FULL=1 LOW=775 HIGH=.76 TRENCH=1`, `FARLOW` .28 and .3), water masks painted (`FO-water1`, `JU-water1`). Left: their other seasons (the Jungle has rains and a dry season, `lands.txt`).
-- **Hills:** A (`whole-hills2`) picked (point 3242); in the scene as a free draft (`sp-hills-*1`, `deep-HI2`). Next, on the designer's go: 5 paid pictures, $0.36.
-- **Savanna:** E (`whole-savanna14`), **Waterside:** G (`whole-sea8`), both made from the designer's C (points 3249, 3250), waiting for the word. Water: `ripple`, the mask made by the painter. `stills.py` makes a country's three page pictures.
+- **Hills:** B (`whole-hills5`, from the picked A with a thin front, point 3255); in the scene as a free draft (`sp-hills-front3 -mid3 -far1`, `deep-HI2`). Next, on the designer's go: 5 paid pictures, $0.36.
+- **Savanna:** F (`whole-savanna19`, point 3256), **Waterside:** G (`whole-sea8`, its front "excellent", point 3257), both made from the designer's C (points 3249, 3250), waiting for the word. Water: `ripple`, the mask made by the painter. `stills.py` makes a country's three page pictures.
 
 ## Three moving layers behind the front (point 3248), after step 3 and after step 4
 
@@ -124,4 +124,4 @@ Every land: front 1, `close` .5, `mid2` .3, `far` .12. Paint and pay for three l
 2. `nearhole.py <page> <L> near-<L>1 raw/earth/hole-<L>.png`; `rest-<L>2`: only the orange place is painted (`prompts/rest-RV2.txt`).
 3. `split3.py <page> <L> near-<L>1 rest-<L>2 write` (`edge` after a curve cut); `same3.py` under 0.5%; `gapcheck.py` far and mid2; look for black in the far layer; `taiga.js`: `['<L>front', '<L>mid2', '<L>far', '<L>close']`. Each season has its own near and rest.
 
-**The draft's front (point 3249):** 45 units thick at the road, a shallow bowl rising to both sides, never a flat band: `bowl.py`, `closepath.py`, `strip.py`.
+**The draft's front (point 3249):** 45 units thick at the road, a shallow bowl rising to both sides, never a flat band: `bowl.py`, then `lip.py` for the lawn at the road, `closepath.py`; `thick.py` against the Waterside G (49 at the road, 89, 129 to the sides), `lipcheck.py`.

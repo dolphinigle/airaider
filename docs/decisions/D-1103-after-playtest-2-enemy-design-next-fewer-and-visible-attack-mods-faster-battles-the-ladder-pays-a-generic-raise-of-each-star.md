@@ -6458,3 +6458,11 @@ Next: the remaining concept art (concept-art.md section 7).
 3252. **The Training Pit shows its restraints, in the room and in the icon; the other captive buildings stay as they are (2026-12-28).** "ok i just realized training pit and the like is lacking restraints in both icon and room? pls redo both." / "the rest are good" / on 26 rooms and 3 icons drawn again in five captive buildings: "no just the trianing pit. keep ther est.", asked what it meant: "Only Training Pit changes". So: the Training Pit's 8 rooms and its icon are new (cuffs and collars on the fighting posts, racks of collars, barred gates); the Thrall Mess, Discipline Yard, Captive Yard and Obedience Classroom keep their accepted pictures and rows. All 53 increase-tier pictures are accepted, in the assets repo `v6/fort/increase-tier`. On the final pages: "yup all good. save and record, keep them as v6 stuffs."
 
 3253. **The journal's button says "Journal"; the Inventory comes next, above all how an item is used** (2026-12-28, the designer). Verbatim: "journal is fine name. Yes do inventory next. in paritcular mock how its ui when used are". The mock is E-0711; the bookmark "Portraits" was not answered.
+
+3254. **The Riverlands' water under the tenth floor is a painted cave with a lake, wholly UNDER that floor (2026-12-28, the designer).** "wetlands: the water thing at the bottom should be painted not... whatever that is?", "it should form like a cave or something", "make sure its UNDER the 10th floor".
+
+3255. **The Hills' valley is not cut off low in the middle (2026-12-28, the designer).** "hills: the further parallax seems to be cut off in the middle down part?" *Claude's reading:* the flat, straight front band chopped the valley's lower end; it gets the thin bowl of point 3249.
+
+3256. **The Savanna's front curves even more at the road, like the Waterside's (2026-12-28, the designer).** "savanna, the road part should curve even more. like the seaside one is excellent."
+
+3257. **The Waterside's front (draft G) is excellent: the bar for every land's front (2026-12-28, the designer).** The same words as point 3256.
