@@ -4,19 +4,23 @@ What to build is in [the sound design](../../../docs/design/sound.md): every mom
 
 ## What is here
 
-In `v6/apps/game/sound/`, all written by `export.mjs` (never edit them by hand):
+In `v6/apps/game/sound/`, written by `export.mjs` but for the three it names below (never edit them by hand):
 
 | File | Holds |
 |---|---|
 | `sounds.json` | every sound by name: `files` (its takes), `bus`, `pitch` and `volume` (the low and high each play draws from), `loop`, `tune` |
 | `places.json` | by location: its background (`bed`), whether it is mostly open air (`open_air`), each room's `cover`, `ground` and `detail`, each curio's `thing` and its action by skill (`acts`). `bed` and `detail` are sound names as they stand; the others are bare words |
 | `units.json` | `foes` by `<type>--<archetype>[--elite\|--boss]`: weapon, body, voice; `looks` by the id in `v6/tools/merc-looks/installed.json`, mercs and thralls: weapon, body |
+| `work.json` | the word for each person's work, by unit table and id; `quiet` has no sound. Written by E-0729's `label_work.py write` |
+| `covers.json`, `land-beds.json` | what each kind's cage and bonds are made of, by star; the fort's background by land. Written by E-0729's `final.py` |
 | `SOURCES.json` | where each sound's recordings come from and their licence |
-| `audio/` | the files (376 Ogg Vorbis, 72 MB), a link into the private media repo (`tools/assets.txt`) |
+| `audio/` | the files (505 Ogg Vorbis, 76 MB), a link into the private media repo (`tools/assets.txt`) |
 
 `pitch` is a playback rate and `volume` a linear gain. Some sounds go a little over 1.
 
-**Words with no sound on purpose:** `spell` (a spell plays its element), the actions `talk` and `threaten`, and `man` and `woman` as a thing or a voice: these play recorded voices.
+**Only in v6** (v5's table lacks them, the export takes them from E-0729): `cover-…`, `loot-epic-plus`, `work-…`, `build-…`, `wx:downpour`, `wx:blizzard`.
+
+**Words with no sound on purpose:** `quiet` (work that makes none), `spell` (a spell plays its element), the actions `talk` and `threaten`, and `man` and `woman` as a thing or a voice: these play recorded voices.
 
 **A unit's height** for its pitch: a merc's or thrall's `cm` in `v6/tools/merc-looks/installed.json`, an enemy's `height_cm` in `docs/design/enemy-concepts-data.json`.
 

@@ -42,8 +42,6 @@ Every screen of the game is accepted. Left:
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B18 | **Voices for the new personalities:** 13 of mercs, 3 of thralls, and the missing gender of three older ones | about 35 sets | to do ([archetypes.md](design/archetypes.md)) |
-| B20 | **Sounds of opening:** the covers flying off, and a treasure chest's find by its stars | a few | to do (FT-117, FT-085) |
-| B21 | **Sounds of the fort:** the weather, and people at work (a pick on rock, a smith's hammer) | to count | to do (FT-106, FT-066) |
 
 ## C. Future work
 

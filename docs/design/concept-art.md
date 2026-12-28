@@ -852,7 +852,7 @@ Accepted (point 3286; E-0713). The working mock is the guide (seven pictures of 
 The storyboards show the look, the playable versions the movement and its timing ([The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), the four Animation tabs; numbers in E-0685 `mock/play/game.js`, `ANIM` and `DRAPE`).
 
 - **Squash and stretch the pictures the game already has; draw almost nothing new** (pt 2826). Scale from the foot, overshoot, settle. Godot tweens do it.
-- **Godot adds the rest: particles (smoke, dust, splinters, sawdust, clods, sparks), sound effects and the like** (pt 2828). The mock has only simple puffs and no sound. Each landing, hammer blow, pickaxe blow, burst and whip of the cloth wants its own sound *(Claude's list)*.
+- **Godot adds the rest: particles (smoke, dust, splinters, sawdust, clods, sparks), sound effects and the like** (pt 2828). The mock has only simple puffs and no sound; the sounds are made: [sound.md](sound.md#the-fort).
 - **A new place on top** (about 1 s): the old roofs squash flat, the new room springs up from its floor, the roofs of the fort's new shape drop on and bounce.
 - **A new building** (about 1.5 s): one drape falls over the empty place, hammers and a saw work behind it as shadows, it is blown out round and whipped away; then "Smithy built!". **The same for every building**, nothing gives away which one it is.
 - **A building moved** (about 1.5 s): the same drape over the old place and over the new one; under them the two change. A room never flies through the air.
@@ -1082,10 +1082,11 @@ H is the figure from head to feet, never the sprite's canvas, which has empty ma
 
 **7. Outline and glow** are drawn by the game (above), never in the pictures.
 
+**8. The sounds** are made: [sound.md, "Opening an unknown"](sound.md#opening-an-unknown).
+
 **Still to be made before it is whole:**
 - **The relics' own pictures:** `v6/relics` in the assets repo, all 2,112 (pt 2646); the mock still shows v5's icons.
 - **The captives' ankle cuff:** `opening/samples/cuff.webp`, and its place in every pose of every captive's sheet. E-0650 has it for ten example people only; how: its `cuffs.py` and "Uncovered" above.
-- **The sound:** none is made. FT-085 asks that it never gives the star away early.
 - **A look in motion:** only four of the 31 kinds have been seen moving (E-0656's demo).
 
 **Open, for the designer:** a ticket's star can differ from the person's own; the pictures show one star throughout. *Claude's reading:* the cover wears the ticket's star, the plate and the card the person's.
