@@ -55,3 +55,27 @@ From the first list, too common for epithets.
 | Twice Bitten | Divorced twice |
 | the Net | Captured 10 people on quests |
 | Three Trades | Got three skills to level 20 |
+
+## From the second list
+
+| Name | Deed |
+|---|---|
+| Round Two | Was knocked down in the first fight of a Nightmare quest, then felled its boss |
+| Underdog | Felled a Nightmare boss as a fighter of 2★ or less |
+| Giant Killer | Felled a boss five levels above their own |
+| Too Quick | Felled a Nightmare boss before it could strike once |
+| Two Birds | Felled a Nightmare boss and another enemy with the same blow |
+| Clean Sweep | Struck down five enemies with one blow |
+| Fair Trade | Felled a Nightmare boss and was knocked out by its thorns with the same blow |
+| Hedgehog | Let a Nightmare boss kill itself on their spikes |
+| Hot Streak | Landed four critical hits in a row in a Nightmare quest |
+| the Eel | Dodged five hits in a row in a Nightmare quest |
+| Second Breath | Healed more in one fight than the whole squad’s health put together |
+| the Wall | Struck down every raider in an attack on the fort |
+| Loose Shoelace | Failed a skill check with a chance of 95% or more |
+| Safe Hands | Passed twenty skill checks in a row |
+| the Headhunter | Brought in a 5★ merc as the Inn’s recruiter |
+| the Collector | Brought in a 5★ captive for the Captive Market |
+| Golden Leash | Trained a captive who sold for 15,000 gold |
+| New Tricks | Reached level 20 in a skill they did not come with |
+| the Summit | Was the first in the company to reach level 22 |

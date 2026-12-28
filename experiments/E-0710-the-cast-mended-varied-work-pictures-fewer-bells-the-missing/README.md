@@ -54,3 +54,7 @@ Yes: big batches side by side, a check that sends back only broken lines, and tw
 ## Next
 
 On the designer's word: the first 20 pictures of each group, shown first (point 3232), then the redraws and the rest. Rows that still name a young animal (about 60 people, `young.py`) wait for the designer.
+
+## The pilot of 20 (D-1103 point 3269)
+
+`pilot.py splash`, `pilot.py sheet six`, `pilot.py sheet four`, then `draw.sh`; the ids stand in `art-table.json`. Ten splashes and ten sheets drawn on the Codex subscription on 2026-12-28, each looked at by Haiku: no wrong limbs, no letters, nobody cut off; only small differences of dress (the smelter's shin guards, the witch's cloth apron, the shrine keeper's staff is taller than written). Shown on the page's Pilot tab with the count to draw again: 171 splashes and 151 sheets, 322 pictures (`redraw.json`). Waiting for the designer's word.
