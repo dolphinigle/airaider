@@ -62,3 +62,28 @@ The texts are E-0683's `quest-texts.jsonl`, 700 a faction. 72 read at random, 8 
 - **Eight factions, 5,600 texts: 6 give it away.** Isles `the-rooftops` and `the-temple-under-the-town` ("my wife"), Tribes `the-great-hive` ("my bride"), Bazaar `the-fountain-of-youth` and `the-swan-lake` ("my wife"), Horde `the-cloud-monastery` ("I'm a wicked man"). Reworded (point 3495).
 - **The Kingdom's 700 are letters** from the King and many nobles, some plainly a man or a woman ("asks her aunt, a Dowager Duchess"). The knight only reads them aloud, so they fit both envoys.
 - **Event stories** (E-0553) call an envoy "he" in some and "she" in others. The designer has them made neutral (point 3495), by the event writer.
+
+## Round 2: the pilot, the Western Kingdom, waiting for the designer
+
+Page: https://claude.ai/artifact/KkZK1m6Vbti9WNJEDLwcti (slug `97d963dc-b673-49fc-9771-cb571173ba83`, version `1798466793-548d`; `page.py` -> `raw/page/`).
+
+- `prompts/home-kingdom.txt` (1536 x 1024) and `prompts/envoy-kingdom-woman.txt` (1024 x 1536, real transparency), drawn by `draw.sh <id> <WxH>` on Codex, $0, 71 and 89 s, one try each, no picture attached.
+- `mock/shot.cjs kingdom woman -60 640 760` lays both on the working Embassy (E-0673 `raw/page/embassy.html`), the envoy 760 px high.
+- Measured: the cut-out's body is solid (alpha 252 to 254), 33% of the picture see-through. Haiku: no halo, no holes, the head in open sky, the castle in sight, one style.
+- For the next prompts: the hair touches the picture's top edge and the cloak its right edge (a flat cut, hidden here by the slot's own edge); ask for more room above and beside. The home's right third has a mill, a statue and a pole; ask for less there.
+
+## Round 3: the backgrounds (point 3499), waiting for the designer
+
+Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, words only; on the page beside the screen's picture of today, the first try, an event picture and v5's Embassy tile (v5 has no picture of a home).
+
+- **B, fuller** (`home-*-2.txt`): the events' shared style block word for word. Its line "small props that tell whose place this is" put a sword, a shield, a chest and a barrel in the Kingdom's foreground, and a second great tree into the Woods' right third.
+- **A, quiet** (`home-*-3.txt`): the same block without that line; one great thing to look at, one tiny rider or boat for the scale, a bare dark foreground, the right third only mist and faint land. Haiku: the foreground simple, the Woods' right third free; the Kingdom's still has the bridge low down.
+- "Dark souls pretty" is said as scale, light, mist and two or three colours; no game's name is in a prompt.
+- The other seven homes have one sentence each on the page (`page.py` `L`), *Claude's*.
+
+## Round 4: B chosen, the other seven to read (point 3500)
+
+- **B for both homes** (`home-kingdom-2.png`, `home-woods-2.png`): the events' shared style block word for word. A is dropped.
+- **The other seven homes' art concepts** are on the page (`page.py` `L`), *Claude's*, waiting for the designer; not drawn.
+- **Envoys: four men and four women a faction, 72 in all**, different body types, faces and hair, one job and one personality a faction (`page.py` `P`, out of the faction document). The 18 concepts of round 1 are now at most two of each eight.
+- **Colours (point 3501):** every home and envoy has accents of its faction's scheme; the words for each are `page.py` `C`. Haiku on the two painted homes: the Kingdom's banners navy with gold lions, slate blue roofs; the Woods' banners green with cream emblems, white canopies and towers. So neither needs a redraw for this.

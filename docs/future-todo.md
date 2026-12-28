@@ -1130,9 +1130,9 @@ The designer (2026-12-25), verbatim: "yup looks good. pls record as final concep
 
 The designer (2026-12-26), verbatim: "we are going to remoev (pls note this) those texts in v6. only actual quests have texts. ordinary requests only have the quest giver as flavor". Leave out v5's sentences on requests (`contracts/index.ts` and `contracts/broker.ts`, `o.text` / `r.text`): a goods, relic, loan or captive request shows its giver (`quest-givers.json`) and its data. A quest's text comes from the pool by location and faction (E-0683, for v6's final places; point 2773): `experiments/E-0683-the-quest-texts-again-for-v6-s-final-places-and-enemies/quest-texts.jsonl`, a line for each of the 360 places (`id` as in E-0676, one enemy each), 2 texts a faction and 4 for nobody's (`none`); " / " in the woods' texts is a line break, which replaces v5's one `HOOK` a faction (`factions/deals.ts`).
 
-## FT-135 — v6: draw the eighteen envoys, and the nine faction homes
+## FT-135 — v6: draw the 72 envoys, and the nine faction homes
 
-**Status:** the envoys and the homes are started (D-1103 points 3484, 3493, [E-0725](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md)) · **Reported:** 2026-12-26 (D-1103 point 2602)
+**Status:** the envoys and the homes are started; now four men and four women a faction, different bodies, one personality (D-1103 points 3484, 3493, 3500, [E-0725](../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md)) · **Reported:** 2026-12-26 (D-1103 point 2602)
 
 The designer (2026-12-26), verbatim: "envoy is basically just the envoy splash and sprites, correct? in that case, we want two for each faction, one male one female". Each faction's envoy (title, race, look and voice in `v5/src/engine/data/factions.ts`: a shieldbearer, a knight of the court, a court scribe, a trade captain, a warrior, a fence, an emissary, an appraiser, a slave trader) as a man and as a woman, a splash and sprites by [unit-art.md](design/unit-art.md). The scene: `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg`. The nine homes (one line each: `v5/src/engine/data/worldmap.json` landmarks) are places for the world map and the quests that events open, drawn as any place.
 
