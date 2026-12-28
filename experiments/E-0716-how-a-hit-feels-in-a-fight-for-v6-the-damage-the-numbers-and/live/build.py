@@ -13,4 +13,6 @@ def fx(f): # a drawn effect: pink is cut away, every pixel is snapped to black, 
     i = np.stack([((q - k) ** 2).sum(2) for k in C]).argmin(0); a = np.dstack([C[np.where(i == 3, 0, i)], (i < 3) * 255]).astype('uint8'); return Image.fromarray(a, 'RGBA').resize((1600, 900), Image.LANCZOS)
 for f in sorted(glob.glob(H + '/../raw/fx/*.png')): P['fx_' + os.path.basename(f)[:-4]] = uri(fx(f), 90)
 T = [dict(zip(('n', 'what', 'c', 'm', 'l', 'd'), m)) for m in re.findall(r'^\| (\w+) \| ([^|]+) \| ([^|]+) \| `(#\w{6})` \| `(#\w{6})` \| `(#\w{6})` \|', open(H + '/../../../docs/design/damage-types.md').read(), re.M)]; assert len(T) == 6 # the colours come from the core document
+D2 = open(H + '/../../../docs/design/damage-types.md').read(); W = {m[0]: m[1:] for m in re.findall(r'^\| (\w+) \| ([^|`]+) \| ([^|`]+) \|$', D2, re.M)}
+for x in T: x['r'], x['w'] = W[x['n']]
 t = open(H + '/page.html').read().replace('/*TYPES*/', json.dumps(T)).replace('/*IMG*/', json.dumps(P)).replace('/*FONT*/', font); open(O + '/index.html', 'w').write(t); print(list(P), len(t) // 1000, 'kB')

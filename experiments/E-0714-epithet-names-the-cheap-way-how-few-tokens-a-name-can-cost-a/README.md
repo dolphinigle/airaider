@@ -2,10 +2,10 @@
 id: E-0714
 title: "Epithet names the cheap way: how few tokens a name can cost and still be good"
 date: 2026-12-28
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: What is the cheapest way to write the 521,504 offline epithet names that still gives good names?
-verdict:                  # one line, filled in when done: the answer
+verdict: "One Opus call a person, two names a line by number: 521,502 names of the 18 first epithets for 379 people, $107 at the CLI price, about 13,000 tokens a person."
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -39,6 +39,14 @@ What makes it cheap:
 - 99.5% of the pilot's names passed the code checks (9,588 of 9,632); the gaps get one small call at the end.
 - **The whole run:** 125 s a call, so about half an hour at 30 calls at once (150 MB each); 3 to 4% of a week's allowance at E-0684's $30 a percent.
 
+## The whole run (2026-12-28)
+
+- **All 379 people written, 521,502 of 521,504 names:** `final/mercs.json` (315 people) and `final/thralls.json` (64), kept apart, two names for each deed and skill; `pack.py` makes them from `raw/all`. 150,917 are different.
+- **Two people lack one name each** (the death seeker man, Master; the curmudgeon man, Frying Pan): one name there instead of two.
+- **Mended on the way:** 126 names of the twenty-year epithet that spoke of age, written again; what `pack.py` still lists there is almost all "Grey" as a colour. Obsessive, Schemer and Brainwashed are both a merc archetype and a thrall disposition: their thralls had taken the mercs' names and now have their own (`-thrall` files).
+- **Still a little worn:** "your" 48 times for the hero worshipper and the envious one (men), "love" 41 for the casanova (women).
+- The designer has seen 20 by chance and has not judged them.
+
 ## Next
 
-The designer reads the six people on the page; on their word: the gap filler, then the other people, then a merge into one data file for v6.
+The list was opened again after this run (D-1103 point 3328, E-0718): each new epithet needs its names, the same way, with `names.py` and only the new deeds in `DEEDS`.

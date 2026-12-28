@@ -16,7 +16,7 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 |---|---|---|
 | Deeds | the 31 shared + the Rental, Count to Ten | the 31 shared + Could Have Run |
 | Who gives the names their voice | 165 archetypes (315 with the gender) | 32 dispositions (64 with the gender) |
-| Written names, AI off (the first 18 only) | 433,440 | 88,064 |
+| Written names, AI off (the first 18 only): E-0714 `final/mercs.json`, `final/thralls.json` | 433,440 | 88,064 |
 
 ### Mercs and thralls both (31)
 
