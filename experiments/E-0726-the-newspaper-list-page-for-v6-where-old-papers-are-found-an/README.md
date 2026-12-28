@@ -56,5 +56,7 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 **Accepted** (point 3540): the cellar with carving 3, the fort at sunrise; filed as `screens/old-papers-1-year-over.jpg` (`cellar-full-five`) and `old-papers-2-running-year.jpg` (`carved-3-b`). Still open here: the awards of the people of the year (point 3518).
 
+**The awards again, each on its own woodcut pedestal** (point 3544): the designer's seven, and eight new ones to choose from (Boss Slayer, Never Hurt, Hero of the Raid, Best Teacher, Best Earner, Best Newcomer, Happiest, Grumpiest). Fifteen pedestals in the Vivid Woodcut, colour: `prompts/pedestals-d..f.txt` (`pedestals-a`, with an arch and a large thing above, left too little room for the figure), cut by `cut_pedestals.py` into E-0722 `raw/pics/ped/`, with the height the feet stand at; the sheet is E-0722 `mock/year/` `?people`.
+
 ## Verdict
 
