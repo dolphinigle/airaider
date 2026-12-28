@@ -5,6 +5,9 @@ b = 'A flag on a pole (right) and a tall banner hanging from a crossbar on a sec
 f = 'A small timber fort in a landscape with flags of one design. Short: how many flags, where; is each on a pole or a rod, or floating in the air? Can the emblem be recognised, what is it? Anything broken?'
 y = 'Five cards, each with the same flag in another style and its name. Short: how do the five differ to the eye? In which can the bird be seen best, in which worst? Which look like hand-cut woodcuts? Any glitch, cut-off, unreadable text?'
 c = 'A flag on a pole and a tall banner on a crossbar, drawn as a woodcut on paper. Short: which emblem; does it stand out clearly from the pattern? Do the fold marks (small dark strokes) look like carved shading or like dirt, zips or stitches? Does it wave like cloth? Any glitch (gaps, jagged, doubled edges, strokes outside the cloth)? Looks x/10, worst thing.'
-J = [('wide', w), ('mid', w), ('phone', w), ('styles', y)]+[(f'big-{i}', c) for i in range(4)]+[('fort', f)]; P = lambda n: Image.open(R+n+'.png').convert('RGB')
+a = 'Small flag patterns in two colours, each with its name under it. Short: name ONLY the tiles with a fault: does not look like its name, broken or lopsided drawing, stray bits, empty, or hard to tell from another tile here. Then which three look weakest.'
+q = 'Ten flags, each a pattern and an emblem in chance colours. Short: on which is the emblem hard to see, and why? Anything broken?'
+t = 'Part of a web page: a list of emblems in words, in columns. Anything cut off, overlapping or hard to read? Do the small pictures fit the words beside them?'
+J = [(f'wall-{i}', a) for i in range(7)]+[('make', w), ('dealt', q), ('list', t), ('phone', w)]; P = lambda n: Image.open(R+n+'.png').convert('RGB')
 def one(j): i = P(j[0]); i = i.crop((0, 0, i.width, min(i.height, i.width*3))) if j[0] == 'phone' else i; return K.L.ask([i], j[1])
 with T(4) as x: [print('==', j[0], r[:1000].replace('\n', ' '), '\n') for j, r in zip(J, x.map(one, J))]

@@ -47,3 +47,11 @@ The designer on the demo: it is workable, but the style should be woodcut, like 
 - First tries without an accepted picture attached (`wood-a`, `wood-b`) came out as clean cartoons by Haiku's eye; `wood-c` put the dragon in a black disc. Codex, free, about 50 s a sheet, seven sheets.
 - Haiku: A and C look hand-cut the most; C has no outline and gets lost where its colour is near the pattern's; D stands out best. The fort's picture is in the sprite style; the woodcut flag flies on it as a test.
 - Checks: 61 frames a second, no errors, nothing sideways at three widths.
+
+**The designer's pick (point 3615): "first demo best."** So the flag keeps the first demo's style: clean lines, flat colour, folds as light and shade. The woodcut version of the page's code is in git at round 2's commit; its pictures stay in `raw/`.
+
+## Round 3: the two lists
+
+- **All 100 patterns are made** (`patterns.js`, code, no cost): 20 stripes and bars, 18 crosses and chevrons, 16 halves, quarters and borders, 14 waves, flames and battlements, 12 checks, diamonds and scales, 10 rays and circles, 10 small things strewn. The page shows each in the colours picked. A check by code finds none empty and all names different; Haiku's weakest: Clouds, Clovers, Flames from the pole, Herringbone against Zigzag.
+- **The 100 emblems in words** (`emblems.txt`, by Claude): 20 beasts, 14 birds and sea creatures, 12 monsters, 12 arms, 12 fort and trades, 10 plants, 8 sky and fire, 6 death and luck, 6 misfits. 12 are drawn. None is a faction's own mark. A fresh Opus reader found look-alikes, unclear words and missing classics; 15 rows changed (trident, chalice, skull and bones, winged horse, bee, grapes and ghost came in).
+- **Next, on the designer's yes to the emblem list:** the other 88 on Codex, six a sheet with `prompts/emblems-1.txt`'s words, 15 sheets, free.

@@ -7186,3 +7186,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3610. **The Wolfkin envoy's greatsword is so long that its tip shows near his leg** (2026-12-29, the designer; E-0725, on point 3607). Verbatim: "almost. his greatsword should be so long that it peeks out near his leg, the tip". Redrawn from the words as `envoy-tribes-f9`, waiting for the designer.
 
 3611. **The flag's method is workable; its style is to be woodcut (2026-12-29, the designer, on E-0728 round 1).** "good. this is workable then. however, style wise i think you want woodchip to make consistent with the rest of the game? pls demo woodchip styles". So emblems drawn, patterns and cloth by code, all in a woodcut style; four are shown for the pick (round 2).
+
+3615. **The flag's style is the first demo's, not a woodcut (2026-12-29, the designer, on E-0728 round 2).** "first demo best." So the emblem has clean lines with a little flat shade, the patterns flat colours, the folds light and shade (E-0728 `prompts/emblems-1.txt`, `flag.js`). Replaces point 3611's wish for a woodcut style.
