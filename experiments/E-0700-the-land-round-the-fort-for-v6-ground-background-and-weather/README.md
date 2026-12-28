@@ -681,6 +681,20 @@ All on Codex, free.
 - `winterclean.py` (new): the last summer yellow on a winter's cut-outs.
 - **Autumn, 3 free drafts.** Shown: `uuseason-autumn4` (attached: autumn 2; only the ground changed): leaves only at the birches' feet, clean straw grass, bareness 6 to 7. Turned down: `autumn5`, `autumn6` (full round crowns in the valley).
 
+### Round 79: the Taiga's autumn; all 14 lands of the scene have their four seasons (point 3576)
+
+- **Paid: 2 pictures, $0.14:** `paid-taigau-autumn-{whole,front}` (attached: `uuseason-autumn4`, then the full-size picture). About $12.27 of the $80 is left. In the scene: `TNA*`; no leaf on open ground.
+- `twigwater.py` (new, spring and autumn): lake water caught between bare twigs is let go. Not for winter: it takes snow for water.
+- `noshade.py` (new, all four seasons): dark shade on the hidden ground under the cut-outs.
+- **Left, on the designer's word only:** the deep ground of the Plains and the Wasteland at full size ($0.07 each), the Riverlands' cave ($0.07).
+
+### Round 80: the last three underground pictures at full size (point 3585)
+
+- **Paid: 3 pictures, $0.21,** none lost: `paid-plains-deep`, `paid-waste-deep` (attached: the drafts `DPU`, `DWS`), `paid-river-cavern` (attached: `cave-A`). About $12.06 of the $80 is left. `holdtone.py` first (the cave had come back up to 27 steps lighter and bluer), then `deep.py lay` and `joincave.py`. No line at the joins in any season (2.8 to 4.4, `FROM=835`).
+- The Plains' dark zone at 950 to 990 is a wavy layer of earth, not the leftover rim that spoiled a paid Forest picture: its darkest row wanders by 16 units.
+- The page was full: `DFO`, `DWA`, `DJU`, `DRC` are saved there at quality 80; the full-quality files are in `raw/sky-q94`.
+- **Every land is now at full size, its four seasons and its deep ground.**
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

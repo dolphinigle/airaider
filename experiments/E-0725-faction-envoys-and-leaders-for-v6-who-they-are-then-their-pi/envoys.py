@@ -33,7 +33,7 @@ for k,name,race,bg,ink,m,w in F:
         BOD[k,g]=top+chosen
         for x in top+chosen: got[g][x]=got[g].get(x,0)+1
         cells+=f'<div class="g"><b>{"Men" if g=="man" else "Women"}</b><ul>'+''.join(f'<li>{x}</li>' for x in top)+''.join(f'<li class="f">{x}</li>' for x in chosen)+'</ul></div>'
-    rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2><div class="job"><h4>{card(name)[0]}</h4><p>{card(name)[1]}</p><p><b>Look:</b> {CON["looks"][k]}</p></div><div class="gs">{cells}</div></section>'
+    rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2><div class="job"><h4>{card(name)[0]}</h4><p>{card(name)[1]}</p><p><b>Theme:</b> {CON["themes"][k]}</p></div><div class="gs">{cells}</div></section>'
 # mature women (point 3571) have no quota yet: the men's share is used, the rest scaled down
 n=sum(want['woman'].values()); m=want['man']['mature']/sum(want['man'].values()); want['woman']['mature']=n*m/(1-m)
 def bars(g):
@@ -52,6 +52,19 @@ for k,name,race,bg,ink,m,w in F:
         con+=f'<h3>{t}</h3><div class="four">'+''.join(f'<div><b class="b">{e["body"]}</b><p class="who">{e["who"]}</p><p>{e["face"]}</p><p>{e["clothes"]}</p></div>' for e in c[g])+'</div>'
     con+='</article>'
 for g in got: assert sum(got[g].values())==36, got
+os.makedirs(RAW+'/envoys',exist_ok=True); pil=''
+def web(src,name,h,q):   # beside the page; made once
+    o=f'{RAW}/envoys/{name}'
+    if not os.path.exists(o) or os.path.getmtime(o)<os.path.getmtime(src):
+        im=Image.open(src)
+        if im.mode=='RGBA': im.putalpha(im.getchannel('A').point(lambda v:max(0,round((v-60)*255/195))))   # the painter leaves a faint haze round every cut-out
+        im.thumbnail((9999,h)); im.save(o,quality=q)
+    return name
+for k,name,*_ in F:
+    src=f'{RAW}/pics/envoy-{k}-bara.png'
+    if not os.path.exists(src): print('not drawn yet:',k); continue
+    a=web(src,f'{k}-bara.webp',1536,90); b=web(HERE+f'/../../docs/img/concept-art/factions/home-{name.lower().replace(" ","-")}.jpg',f'home-{k}.webp',900,82)
+    pil+=f'<figure><button style="background-image:url({b})" aria-label="Enlarge {name}"><img src="{a}" alt="{name}: {CON["pilot"][k]["who"]}" loading="lazy"></button><figcaption><b>{name}</b>{CON["pilot"][k]["who"]}</figcaption></figure>'
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and shows which body types every faction gets, one coloured band a faction with its mark, and bars comparing the wanted mix with the proposed one.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -70,15 +83,23 @@ ul{{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px
 li{{border:1.5px solid var(--t);border-radius:6px;padding:2px 10px;font-weight:500}}li.f{{background:var(--t);color:var(--c);font-weight:700}}
 main{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
 .r{{display:grid;gap:3px;margin-bottom:14px}}.r div{{display:flex;align-items:center;gap:8px}}.r i{{height:14px;background:var(--w);border-radius:0 3px 3px 0;flex:none;max-width:70%}}.r i.p{{background:var(--p)}}.r span{{font-size:15px;white-space:nowrap}}
+figure{{margin:0}}figure button{{display:block;width:100%;aspect-ratio:3/4;padding:0;border:0;border-radius:8px;overflow:hidden;background-size:cover;background-position:center;cursor:zoom-in}}figure img{{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}}figcaption b{{display:block;font:700 22px/1.2 Alegreya,serif;margin-top:10px}}
+.pics{{padding:0 max(5vw,16px) 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px}}@media(max-width:700px){{.pics{{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}}}}
+dialog{{border:0;padding:0;background:none;max-width:100vw;max-height:100vh}}dialog::backdrop{{background:rgba(20,14,10,.8)}}dialog div{{background-size:cover;background-position:center;border-radius:8px;overflow:hidden}}dialog img{{display:block;max-width:96vw;height:96vh;object-fit:contain}}
 article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}article h2{{display:flex;align-items:center;gap:18px;font-size:clamp(30px,4vw,42px)}}article h3{{margin:28px 0 14px}}
 .four{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}}.four p{{margin:8px 0 0}}.b{{display:inline-block;background:var(--t);color:var(--c);border-radius:6px;padding:2px 12px}}.who{{font:700 20px/1.25 Alegreya,serif}}
 @media(max-width:1000px){{.four{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:520px){{.four{{grid-template-columns:minmax(0,1fr)}}}}
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
-<header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women. The filled bodies are the ones chosen to match the mix we want.</p></header>
+<header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
+<header><h3>The pilot: one bara man from each</h3><p>Each stands in front of his faction’s home. Click one to enlarge.</p></header>
+<div class="pics">{pil}</div>
+<header><h3>The nine concepts and their bodies</h3><p>The filled bodies are the ones chosen to match the mix we want.</p></header>
 {rows}
 <header><h3>The Kingdom’s eight, a first draft</h3></header>
 {con}
 <main><div><h3>36 men</h3>{bars('man')}</div><div><h3>36 women</h3>{bars('woman')}</div></main>
+<dialog id="big"><div><img alt=""></div></dialog>
+<script>{{const d=document.getElementById('big');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{d.firstChild.style.backgroundImage=b.style.backgroundImage;d.querySelector('img').src=b.firstChild.src;d.showModal()}});d.onclick=()=>d.close()}}</script>
 </body></html>'''
-os.makedirs(RAW+'/envoys',exist_ok=True); open(RAW+'/envoys/index.html','w').write(html); print(got,{x:round(v/sum(want['woman'].values())*36,1) for x,v in want['woman'].items()})
+open(RAW+'/envoys/index.html','w').write(html); print(got,{x:round(v/sum(want['woman'].values())*36,1) for x,v in want['woman'].items()})

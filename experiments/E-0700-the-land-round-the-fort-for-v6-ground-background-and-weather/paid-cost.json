@@ -3526,5 +3526,95 @@
    "total_tokens": 3594
   },
   "usd": 0.0713
+ },
+ {
+  "id": "paid-taigau-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1763,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 263
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3718
+  },
+  "usd": 0.072
+ },
+ {
+  "id": "paid-taigau-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1722,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 222
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3677
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-plains-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1621,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 121
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3576
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-waste-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1621,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 121
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3576
+  },
+  "usd": 0.0713
+ },
+ {
+  "id": "paid-river-cavern",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1646,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 146
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3601
+  },
+  "usd": 0.0714
  }
 ]
