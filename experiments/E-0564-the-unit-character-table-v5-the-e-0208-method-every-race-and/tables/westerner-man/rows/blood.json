@@ -159,5 +159,45 @@
   "skin": "fair",
   "dress": "catfolk",
   "lowerGarment": "tight dark-plum wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "European greatsword blood knight",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous European blood knight who bows to every opponent, borrows their strength through his greatsword and gives it back if they fought well.",
+  "personality": "courteous, confident, fair, quietly thrilled by battle",
+  "expression": "a faint, polite smile under burning eyes",
+  "face": "a European face with pale skin, a long straight nose, high cheekbones, a strong square clean-shaven jaw and a thin old scar through one eyebrow; long straight ash-silver hair combed back from his forehead and falling past his shoulders; calm, glowing red eyes under dark straight brows",
+  "body": "bara",
+  "bodyText": "towering bara build, enormous shoulders and chest, sculpted abs, thick arms and powerful thighs, pale skin",
+  "mark": "face scar: a thin old scar through one eyebrow",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "fluted wine-red court plate",
+  "clothes": "polished wine-red full plate with fine silver-edged flutes fanning over the closed breastplate, a tall steel collar standing round the neck, wide smooth shoulder plates, fitted gauntlets and leg plates, a long black cape lined in deep crimson silk hanging from both shoulders to the heels, a black silk sash knotted at the hip; his head bare",
+  "palette": [
+   [
+    "wine red",
+    "#6e1423"
+   ],
+   [
+    "silver",
+    "#c9ccd6"
+   ],
+   [
+    "glowing crimson",
+    "#ff2a3c"
+   ]
+  ],
+  "kit": "a man-high two-handed greatsword with a wavy blade, crimson light running down its waves into the hilt",
+  "variant": "wavy strength-borrowing greatsword",
+  "work": "Leadership: teaches recruits sword drill and good manners as the company's drill trainer",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
  }
 ]

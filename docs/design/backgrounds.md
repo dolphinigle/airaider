@@ -13,7 +13,7 @@
 - A god known for a trade takes the trade: a forge god is a Smith. Other gods are Nobles.
 - **No new background for a trade that one of these covers** (the designer, points 3361, 3364): guards are Soldiers, gladiators Fighters, miners Laborers, fishers and monster hunters Hunters, innkeepers Cooks, alchemists Scientists.
 
-**Who has which.** All 6,189 mercs and thralls are sorted by these rules: 5,771 are right at once, 417 pass, 1 fit none well. The list, by id: E-0710 `backgrounds/map.json`. New people get theirs from this page.
+**Who has which.** All 6,192 mercs and thralls are sorted by these rules: 5,774 are right at once, 417 pass, 1 fit none well. The list, by id: E-0710 `backgrounds/map.json`. New people get theirs from this page.
 
 **Changed from v5:** Beast Handler is new, and Thug and Bandit are one, Outlaw (point 3372). Wanderer is called Traveler (point 3377). So v6 has 38 too, though not the same 38.
 
@@ -51,7 +51,7 @@ All 21 skills are covered, each by at least 4. A background is counted under eac
 |---|---|---|---|---|---|
 | **Soldier** | Someone who served in the ranks, or stood guard. | foot soldiers, guards, bodyguards, gatekeepers, watchmen, bouncers, army archers, scouts, gunners, deserters, beacon keepers | Melee, Ranged | 256 | 155 |
 | **Officer** | Someone who led troops. | captains, sergeants, generals, centurions, warlords, drill masters, camp marshals, recruiters, quartermasters | Leadership, Melee, Intimidation | 150 | 46 |
-| **Knight** | A sworn warrior with an oath and a code, kept or broken. | knights, paladins, death knights, fallen paladins, samurai, temple knights, squires, valkyries, dragon knights, chosen heroes | Melee, Leadership, Animal Handling | 110 | 18 |
+| **Knight** | A sworn warrior with an oath and a code, kept or broken. | knights, paladins, death knights, fallen paladins, samurai, temple knights, squires, valkyries, dragon knights, chosen heroes | Melee, Leadership, Animal Handling | 113 | 18 |
 | **Mercenary** | Someone who fought for whoever paid. | sellswords, bounty hunters, hired guards of caravans, ronin | Melee, Ranged, Intimidation | 57 | 28 |
 | **Fighter** | Someone who fought for sport, fame or the art of it. | gladiators, pit fighters, arena champions, boxers, wrestlers, duelists, martial artists, fencing teachers, berserkers, knife and axe throwers | Melee, Athletics, Ranged | 250 | 96 |
 

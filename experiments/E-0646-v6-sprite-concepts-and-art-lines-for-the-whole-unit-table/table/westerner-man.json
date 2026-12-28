@@ -1008,6 +1008,42 @@
   }
  },
  {
+  "id": "blood-5",
+  "concept": {
+   "idle": "bows, hand on heart, beside his planted greatsword",
+   "sad": "lays his folded black sash across the sword",
+   "leisure": "smells a red rose, gauntlet tucked under arm",
+   "rest": "dozes upright on his pack, napkin still tucked in",
+   "talk": "offers an open palm, sword held politely behind him",
+   "angry": "slowly pulls off one gauntlet, smiling coldly",
+   "surprised": "catches himself on his sword, breastplate split open",
+   "celebrate": "raises the greatsword in salute, cape flung wide",
+   "work": "feeds greatsword light into a crimson essence bottle",
+   "walk": "greatsword upright against shoulder, other hand behind back",
+   "blow": "sweeps from a deep bow into a rising slash"
+  },
+  "art": {
+   "who": "European man, towering and broad-shouldered, long straight ash-silver hair, glowing red eyes, wine-red full plate, long black cape, man-high wavy-bladed greatsword",
+   "idle": "He bows with one hand on his heart beside his planted greatsword, smiling faintly at the viewer.",
+   "sad": "He kneels and lays his folded black sash across the greatsword on the ground, head bowed.",
+   "leisure": "He lifts a single red rose to his nose, eyes closed, one gauntlet tucked under his arm.",
+   "rest": "He dozes sitting perfectly upright on his pack, a white napkin still tucked into his collar.",
+   "talk": "He offers an open palm to the right, politely holding his greatsword behind his back.",
+   "angry": "He slowly pulls off one gauntlet by the fingertips, his polite smile gone cold.",
+   "surprised": "He staggers back and catches himself on his planted greatsword, lips parted, breastplate split open.",
+   "torn": "breastplate split open down the chest, one arm's plate broken away, long cape in tatters",
+   "celebrate": "He raises the greatsword straight up in salute, cape flung wide, eyes blazing with joy.",
+   "a": "He holds his wavy greatsword upright in both hands above a small empty bottle, crimson light rippling, calmly smiling.",
+   "b": "He tips the wavy greatsword down with both hands, crimson light pouring off its point into the bottle, quietly thrilled.",
+   "other": "",
+   "windup": "He bows deeply, both hands drawing the greatsword far back to the left, smiling politely.",
+   "attack": "He surges out of the bow, both hands slashing the greatsword upward to the right at full stretch.",
+   "carry": "Greatsword upright against right shoulder, left hand behind back",
+   "swing": "none",
+   "grip": "both hands"
+  }
+ },
+ {
   "id": "bow-1",
   "concept": {
    "idle": "leans on his bow, twirling a stolen necklace",

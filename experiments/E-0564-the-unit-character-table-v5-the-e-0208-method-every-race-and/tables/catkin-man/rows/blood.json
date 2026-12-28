@@ -147,5 +147,42 @@
   "kit": "a drifting veil of glowing crimson mist, poured from a small silver flask",
   "variant": "crimson mist veil",
   "work": "roguery: the Salon's masked courtier, who dances and talks with its guests"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Catkin lion blood knight",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A boisterous catkin blood knight who passes the strength his blade steals on to tired friends, with one mighty slap on the back at a time.",
+  "personality": "boisterous, generous, loud, fearless",
+  "expression": "a huge fanged grin",
+  "face": "a rugged adult lion's face with dark smoky-brown fur, a paler ash-brown muzzle and chin, a broad black nose, a strong square jaw, big fangs, a notch in one rounded ear, a wild, thick black mane with a few glowing crimson strands, blazing orange eyes",
+  "body": "bara",
+  "bodyText": "towering bara furry build, gigantic shoulders and arms, a deep furry chest over sculpted abs, thick thighs, dark smoky-brown fur, a black-tufted lion's tail",
+  "mark": "ear: a notch in one ear",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "half-open brick-red plate harness",
+  "clothes": "heavy brick-red plate on his arms, legs and shoulders only, the shoulder plates shaped like roaring lion heads, held by two broad black straps that cross his bare furry chest at a round iron ring, a wide black iron belt with a thick brick-red cloth hanging at front and back, dark mail at the hips, black iron-toed boots",
+  "palette": [
+   [
+    "brick red",
+    "#9c2f22"
+   ],
+   [
+    "black iron",
+    "#1f1c1e"
+   ],
+   [
+    "glowing crimson",
+    "#ff2a3c"
+   ]
+  ],
+  "kit": "a huge, broad single-edged sword like a butcher's cleaver, its edge glowing crimson and shedding sparks of red light",
+  "variant": "giant crimson-edged cleaver sword",
+  "work": "Athletics: hauls beams and splits logs in the Work Yard"
  }
 ]

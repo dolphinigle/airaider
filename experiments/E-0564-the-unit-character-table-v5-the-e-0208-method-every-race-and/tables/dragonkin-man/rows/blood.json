@@ -147,5 +147,42 @@
   "variant": "crimson-light claws",
   "work": "mining: digs and hauls coal in the mine for the company's furnaces",
   "lowerGarment": "fitted ragged soot-black wool breeches torn off at the knee"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-5",
+  "name": "Dragonkin war-glaive blood knight",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling dragonkin blood knight who scolds his hungry war glaive like a bad dog and makes it wait until an enemy is worth it.",
+  "personality": "gruff, disciplined, grumbling, secretly fond",
+  "expression": "a deep, impatient frown",
+  "face": "a rugged adult dragon face with matt copper-brown scales and a dark bronze jaw and throat, a broad, square, blunt snout, a heavy brow ridge, a short row of blunt chin spikes, thick ridged black horns curving back and down like a ram's, narrow golden eyes with slit pupils; no ears, no head hair: smooth copper-brown scales over his crown",
+  "body": "bara",
+  "bodyText": "massive bara build, very broad shoulders, a barrel of a chest, sculpted abs, thick arms and thighs, matt copper-brown scales, a dark bronze scaled belly, a long heavy tail with blunt spikes",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "spiked black-red plate",
+  "clothes": "thick black-red plate with a rough hammered surface, a closed breastplate with one heavy ridge, squared shoulder plates each with three short blunt spikes, massive clawed gauntlets, a long split skirt of black mail over plated legs, a ragged dark grey wolf-fur collar and open-toed armoured boots; his horned head and tail bare",
+  "palette": [
+   [
+    "black-red",
+    "#3d0f14"
+   ],
+   [
+    "dark bronze",
+    "#8a5a33"
+   ],
+   [
+    "glowing crimson",
+    "#ff2a3c"
+   ]
+  ],
+  "kit": "a long black-shafted war glaive with a wide hooked blade that glows crimson and tugs forward, wisps of red light streaming into it",
+  "variant": "hungry crimson war glaive",
+  "work": "Smithing: hammers and mends the company's armour at the forge, muttering at every dent"
  }
 ]

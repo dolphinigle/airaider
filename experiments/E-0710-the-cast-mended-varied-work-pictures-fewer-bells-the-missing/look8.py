@@ -1,7 +1,7 @@
 """Haiku looks at new-job splashes: job at a glance, limbs, our bans, clothes. python3 look8.py LIST(ids with ~)"""
 import sys,os,json,glob; sys.path.insert(0,'/mnt/work/airaider-splash/pages/pose4'); from hk import ask; from concurrent.futures import ThreadPoolExecutor as X
 R={}
-for f in glob.glob('picks/rows/*.json'): R.update(json.load(open(f)))
+for f in glob.glob('picks/rows/*.json')+glob.glob('bk/rows/*.json'): R.update(json.load(open(f)))
 def one(n):
     r=R[n.replace('~','/')]; q=f"""One square game picture: on the left a painted scene with one main character, on the right four small head portraits of the same person.
 1. Without any hint: what is this person's job? One line.

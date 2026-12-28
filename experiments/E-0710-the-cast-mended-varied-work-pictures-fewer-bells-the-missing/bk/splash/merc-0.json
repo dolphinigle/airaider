@@ -1,0 +1,62 @@
+{
+"westerner-man/blood-5": {
+"id": "westerner-man/blood-5",
+"plan": "A courtly bow beside the sword that drank your strength",
+"kind": "attitude",
+"shape": "lean",
+"low": false,
+"eyes": "viewer",
+"pose": "He bows, hand on heart, beside his planted glowing greatsword, smiling faintly, face turned to the viewer, eyes on the viewer",
+"place": "At deep red dusk, in a ruined cathedral with tall broken windows.",
+"out": "polished wine-red full plate edged in silver, closed over chest and belly, a tall steel collar, a long black cape lined in crimson silk, a black silk sash",
+"kit": "a man-high wavy-bladed greatsword, crimson light running down it",
+"look": "pale skin, long straight ash-silver hair combed back past his shoulders, dark straight brows, glowing red eyes, a thin old scar through one eyebrow",
+"faces": [
+"a calm, courteous gaze",
+"a faint smile, burning eyes",
+"an icy, still-polite stare",
+"raised brows, lips politely parted"
+],
+"ears": ""
+},
+"catkin-man/blood-5": {
+"id": "catkin-man/blood-5",
+"plan": "One mighty slap puts a weary soldier back on his feet",
+"kind": "movement",
+"shape": "side swing",
+"low": false,
+"eyes": "viewer",
+"pose": "He slaps a weary soldier's back, crimson light bursting out, cleaver on his shoulder, grinning hugely, face and eyes on the viewer",
+"place": "At stormy sunrise, on a muddy earth rampart behind sharpened wooden stakes.",
+"out": "brick-red plate on arms, legs and lion-head shoulders only, two black straps crossing his bare furry chest at an iron ring, a wide black iron belt, a brick-red hanging cloth, dark mail, black boots",
+"kit": "a huge broad cleaver-like sword, its edge glowing crimson",
+"look": "lion with dark smoky-brown fur on face, chest and belly, ash-brown muzzle, wild black mane with glowing crimson strands, orange eyes, one notched ear",
+"faces": [
+"a cocky, one-fanged smirk",
+"a huge, fanged, squinting laugh",
+"a full roar, ears flat",
+"jaw dropped, ears straight up"
+],
+"ears": ""
+},
+"dragonkin-man/blood-5": {
+"id": "dragonkin-man/blood-5",
+"plan": "Hauling back his hungry glaive like a badly behaved dog",
+"kind": "movement",
+"shape": "haul or carry",
+"low": false,
+"eyes": "viewer",
+"pose": "He hauls back his lunging war glaive with both arms, scolding and frowning, face turned to the viewer, eyes on the viewer",
+"place": "On a cold, windy night, among burning wagons on a rocky mountain road.",
+"out": "rough hammered black-red plate, closed over chest and belly, spiked square shoulder plates, massive clawed gauntlets, a long split black mail skirt over plated legs, a ragged dark grey wolf-fur collar, open-toed armoured boots",
+"kit": "a long black-shafted war glaive, its hooked blade glowing crimson",
+"look": "dragon with matt copper-brown scales, dark bronze jaw and throat, thick ridged black dragon horns curving back and down, chin spikes, narrow golden eyes, copper-brown tail",
+"faces": [
+"a deep, impatient frown",
+"a grudging, crooked half-smile",
+"a snarl, brow ridge lowered",
+"slit pupils wide, snout agape"
+],
+"ears": ""
+}
+}

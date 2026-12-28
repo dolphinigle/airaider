@@ -1008,6 +1008,42 @@
   }
  },
  {
+  "id": "blood-5",
+  "concept": {
+   "idle": "yanks his straining glaive back by the shaft",
+   "sad": "lets the dimmed glaive nuzzle his lowered snout",
+   "leisure": "knits a tiny blade-cosy with huge claws",
+   "rest": "sleeps sitting, tail coiled firmly around the glaive",
+   "talk": "covers the glaive's blade while grumbling an aside",
+   "angry": "points sternly down, glaive cowering at his feet",
+   "surprised": "jolts upright, both hands up, glaive clattering down",
+   "celebrate": "grudgingly scratches the glaive under its hooked blade",
+   "work": "makes his hungry glaive wait for a sausage",
+   "walk": "glaive tugging ahead on a short chain leash",
+   "blow": "lets go the shaft, glaive drags him into a lunge"
+  },
+  "art": {
+   "who": "Dragonkin man, massive and barrel-chested, copper-brown scales, thick black horns curving back, long heavy spiked tail, long war glaive with a glowing crimson hooked blade",
+   "idle": "He hauls his straining war glaive back by the shaft like a disobedient dog, frowning impatiently.",
+   "sad": "He hangs his head while his dimmed glaive leans in and nuzzles his lowered snout.",
+   "leisure": "He frowns over two needles, knitting a tiny sock for the glaive propped beside him.",
+   "rest": "He sleeps sitting upright, his heavy tail coiled tightly around the upright glaive.",
+   "talk": "He covers the glaive's blade with one hand and leans right, grumbling a secret.",
+   "angry": "He points sternly at the ground, snarling at the glaive that cowers at his feet.",
+   "surprised": "He jolts upright, both clawed hands thrown up, snout agape, his glaive clattering at his feet, armour torn open.",
+   "torn": "breastplate split open over the chest, one shoulder plate gone, mail skirt ripped up one side",
+   "celebrate": "He grudgingly scratches his upright glaive under its hooked blade, with a crooked half-smile.",
+   "a": "He hauls back his glaive with both hands as its crimson blade strains toward a sausage on a stump, scowling.",
+   "b": "He lets the glaive lunge forward in both hands, its hooked blade spearing the sausage on the stump, secretly smiling.",
+   "other": "",
+   "windup": "He leans far back to the left, both hands hauling the straining glaive behind him, snarling.",
+   "attack": "The glaive drags him into a huge lunge to the right, both hands stretched along its shaft.",
+   "carry": "Glaive tugging ahead on short chain, right hand",
+   "swing": "left",
+   "grip": "both hands"
+  }
+ },
+ {
   "id": "bow-1",
   "concept": {
    "idle": "leans on tall bow, chewing a grass stalk",

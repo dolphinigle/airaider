@@ -1008,6 +1008,42 @@
   }
  },
  {
+  "id": "blood-5",
+  "concept": {
+   "idle": "thumps his bare chest, cleaver across one shoulder",
+   "sad": "hides his face in his own wild mane",
+   "leisure": "beats a small hand drum with his tail tuft",
+   "rest": "gnaws a huge ham bone, leaning on his cleaver",
+   "talk": "slings an arm round an invisible friend, gesturing big",
+   "angry": "roars so hard his mane blows forward",
+   "surprised": "staggers back, arms flung wide, chest straps snapped",
+   "celebrate": "hoists a whole ale keg overhead, laughing",
+   "work": "slaps borrowed strength into a tired friend",
+   "walk": "cleaver on right shoulder, left hand waving hello",
+   "blow": "swings the cleaver flat like a giant slapping palm"
+  },
+  "art": {
+   "who": "Lion catkin man, towering and furry with gigantic shoulders, smoky-brown fur, wild black mane with crimson strands, tufted tail, huge broad cleaver-like sword",
+   "idle": "He thumps his bare chest with one fist, cleaver across his shoulder, grinning hugely at the viewer.",
+   "sad": "He pulls his wild mane over his face with both hands and hides in it, shoulders slumped.",
+   "leisure": "He holds up a small hand drum and beats it with the tuft of his tail, laughing.",
+   "rest": "He sits slumped against his upright cleaver, happily gnawing a huge ham bone.",
+   "talk": "He leans right with one arm thrown wide in welcome, telling a loud story with a grin.",
+   "angry": "He roars to the right so hard that his whole mane blows forward, fists clenched.",
+   "surprised": "He staggers back with both arms flung wide, jaw dropped, ears straight up, his snapped chest straps flying.",
+   "torn": "both chest straps snapped, one lion-head shoulder plate broken off, hanging cloth ripped short",
+   "celebrate": "He hoists a whole ale keg high overhead with both arms, laughing with his head back.",
+   "a": "He raises one glowing red palm high behind a drooping swordsman, cleaver resting on his shoulder, grinning wide.",
+   "b": "He slaps the swordsman's back, red sparks bursting as the man jolts upright, cleaver still shouldered, roaring with laughter.",
+   "other": "swordsman",
+   "windup": "He twists far to the left, both hands drawing the cleaver back flat behind his shoulder, grinning.",
+   "attack": "He swings the cleaver flat to the right like a giant slap, both arms stretched, roaring.",
+   "carry": "Cleaver on right shoulder, left hand waving hello",
+   "swing": "none",
+   "grip": "both hands"
+  }
+ },
+ {
   "id": "bow-1",
   "concept": {
    "idle": "rolls one arrow between gloved fingers, measuring",
