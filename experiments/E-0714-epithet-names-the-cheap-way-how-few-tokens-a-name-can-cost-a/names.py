@@ -63,16 +63,17 @@ def user(p):
     r = {'a': 'all 46 skills', 'w': 'only skills 1 to 17', 'm': 'only skills 18 to 27'}
     return (f'THE PERSON: a {w}, a {"thrall (a captive who now serves the company)" if e["thrall"] else "mercenary"}, of the kind "{k}".\nWho: {e["who"]}\nTalks: {e["talk"]}\n\n'
       + 'THE SKILLS:\n' + '\n'.join(f'{i + 1} {s}' for i, s in enumerate(ALL)) + '\n\nTHE DEEDS:\n' + '\n'.join(f'#{d[0]} ({r[d[2]]}): {d[1]}' for d in deeds(p)))
-def ask(p, model):
+def ask(p, model, say=None):
     env = dict(os.environ, MAX_THINKING_TOKENS='0', CLAUDE_CODE_MAX_OUTPUT_TOKENS='32000')
-    for k in range(4):
+    k = 0
+    while k < 5:
         t = time.time()
-        q = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', model, '--effort', 'low', '--system-prompt', SYS, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=user(p), capture_output=True, text=True, timeout=900, env=env, cwd=tempfile.gettempdir())
+        q = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', model, '--effort', 'low', '--system-prompt', SYS, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=say or user(p), capture_output=True, text=True, timeout=900, env=env, cwd=tempfile.gettempdir())
         try: j = json.loads(q.stdout)
         except Exception: j = {'is_error': 1, 'result': q.stdout[-200:] + q.stderr[-300:]}
         if isinstance(j, list): j = next((x for x in j if x.get('type') == 'result'), {'is_error': 1, 'result': 'no result'})
         if not j.get('is_error'): return j, time.time() - t
-        print('AGAIN', p, str(j.get('result'))[:200], flush=True); time.sleep(20)
+        m = str(j.get('result')); lim = re.search(r'limit|overload|quota|429|529', m, re.I); print(time.strftime('%H:%M'), 'WAIT' if lim else 'AGAIN', p, m[:160], flush=True); k += 0 if lim else 1; time.sleep(180 if re.search(r'limit reached|usage limit|hit your|resets', m, re.I) else 25 + 30 * random.random())
     raise RuntimeError(p)
 OUT = re.compile(r'\b(bus|train|car|phone|robot|electric|plastic|radio|camera|film|movie|bitch|slut|whore|cunt|fuck\w*|shit\w*|bastard|tits?|boobs?)\b', re.I)
 def worn(names, most=40):
@@ -103,12 +104,43 @@ def run(tag, model, people, lanes):
     def one(p):
         f = D / f'{slug(p)}.json'
         if f.exists(): return
-        j, s = ask(p, model); got, bad = parse(p, j['result']); u = j['usage']
+        time.sleep(random.random() * 20); j, s = ask(p, model); got, bad = parse(p, j['result']); u = j['usage']
+        if len(got) < 1200 or worn(got):
+            with lock, open(D / 'calls.jsonl', 'a') as h: h.write(json.dumps(dict(p=p, model=model, out=u.get('output_tokens'), usd=j.get('total_cost_usd'), s=round(s), n=0, bad=0, again=1)) + '\n')
+            j2, s = ask(p, model); g2, b2 = parse(p, j2['result'])
+            if len(g2) - 400 * len(worn(g2)) > len(got) - 400 * len(worn(got)): j, got, bad = j2, g2, b2
+            u = j2['usage']
         with lock:
             f.write_text(json.dumps(dict(person=p, names=got, bad=bad), ensure_ascii=False, indent=0)); (D / f'{slug(p)}.txt').write_text(j['result'])
             with open(D / 'calls.jsonl', 'a') as h: h.write(json.dumps(dict(p=p, model=model, out=u.get('output_tokens'), inp=u.get('input_tokens', 0) + u.get('cache_creation_input_tokens', 0) + u.get('cache_read_input_tokens', 0), usd=j.get('total_cost_usd'), s=round(s), n=len(got), bad=len(bad))) + '\n')
         print('WORN' if worn(got) else 'ok', worn(got), p, len(got), 'names', len(bad), 'bad', u.get('output_tokens'), 'tokens', round(s), 's', round(j.get('total_cost_usd', 0), 3), flush=True)
     with ThreadPoolExecutor(lanes) as ex: list(ex.map(one, people))
+def missing(p, names): return [(d[0], i + 1) for d in deeds(p) for i in IDX[d[2]] if not (names.get(f'{d[0]}/{i + 1}/1') and names.get(f'{d[0]}/{i + 1}/2'))]
+def fill(tag, model, lanes):
+    """the gaps the checks left: one small call a person, until none is left (three rounds at most)"""
+    D = RAW / tag; lock = threading.Lock()
+    def one(f):
+        j = json.loads(f.read_text()); p = j['person']; N = j['names']
+        for _ in range(3):
+            M = missing(p, N)
+            if not M: break
+            say = user(p) + '\n\nMost are written already. Write only these, in the same shape, two names a line, each name at most four short words:\n' + '\n'.join(f'#{d}\n' + '\n'.join(f'{i} ({ALL[i - 1]})' for e, i in M if e == d) for d in dict.fromkeys(d for d, _ in M))
+            r, s = ask(p, model, say); d = None; u = r['usage']; old = {x.lower() for x in N.values()}
+            for l in map(str.strip, r['result'].splitlines()):
+                if l.startswith('#'): d = (l.lstrip('# ').split() or [''])[0].strip(':'); continue
+                m = re.match(r'(\d+)[.):]?\s+(?:\([^)]*\)\s*)?(.+)$', l)
+                if not m or (d, int(m[1])) not in M: continue
+                new = [x.strip(' "\u201c\u201d') for x in m[2].split('|')]; new = [x for x in new if x and fits(x) and x.lower() not in old]
+                for n in '12':
+                    if not N.get(f'{d}/{m[1]}/{n}') and new: N[f'{d}/{m[1]}/{n}'] = new.pop(0)
+            with lock, open(D / 'calls.jsonl', 'a') as h: h.write(json.dumps(dict(p=p, model=model, out=u.get('output_tokens'), usd=r.get('total_cost_usd'), s=round(s), n=0, bad=0, fill=len(M))) + '\n')
+        j['names'] = N; f.write_text(json.dumps(j, ensure_ascii=False, indent=0))
+        if missing(p, N): print('STILL', p, missing(p, N), flush=True)
+    todo = [f for f in sorted(D.glob('*.json')) if missing((q := json.loads(f.read_text()))['person'], q['names'])]; print(len(todo), 'people with gaps', flush=True)
+    with ThreadPoolExecutor(lanes) as ex: list(ex.map(one, todo))
+def prog(tag):
+    D = RAW / tag; F = list(D.glob('*.json')); C = [json.loads(l) for l in open(D / 'calls.jsonl')]
+    print(time.strftime('%H:%M'), len(F), 'of', len(PEOPLE), 'people,', sum(len(json.loads(f.read_text())['names']) for f in F), 'names, $%.0f' % sum(c['usd'] or 0 for c in C), sum('again' in c for c in C), 'written again')
 def stats(tag):
     D = RAW / tag; C = [json.loads(l) for l in open(D / 'calls.jsonl')]; n = sum(c['n'] for c in C); usd = sum(c['usd'] for c in C); out = sum(c['out'] for c in C)
     print(f'{tag}: {len(C)} calls, {n} names of {1376 * len(C)}, {out / n:.1f} tokens a name, ${1000 * usd / n:.3f} a thousand, {sum(c["s"] for c in C) / len(C):.0f} s a call; all 521,504: ${521504 * usd / n:.0f}, {379 * sum(c["s"] for c in C) / len(C) / 3600:.1f} hours of calls')
@@ -124,5 +156,7 @@ if __name__ == '__main__':
     if A[1] == 'show': print(SYS, '\n\n=====\n\n', user(A[2]), sep='')
     elif A[1] == 'people': print(len(PEOPLE), sum(ENT[p.split('|')[0]]['thrall'] for p in PEOPLE))
     elif A[1] == 'run': run(A[2], opt('--model', 'sonnet'), opt('--people').split(';') if '--people' in A else PEOPLE, int(opt('--lanes', 4)))
+    elif A[1] == 'fill': fill(A[2], opt('--model', 'opus'), int(opt('--lanes', 8)))
+    elif A[1] == 'prog': prog(A[2])
     elif A[1] == 'stats': stats(A[2])
     elif A[1] == 'read': read(A[2], *(int(x) for x in A[3:5]))

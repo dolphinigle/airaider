@@ -43,8 +43,8 @@ def pilot():
         s += f'<h3 class="step">Tier {NAME[i][2]}: {q(NAME[i][1])}</h3><div class="four">' + ''.join(f'''<article{' class="land"' if 'land' in r else ''}><p class="w">{'Only on the coast' if r.get('land') == 'waterside' else 'Only in this land: ' + q(LAND(r['land'])) if 'land' in r else 'Already in the game’s list' if r.get('old') else 'New'}</p><h4>{q(r['title'])}</h4><p>{q(r['text'])}</p>{f'<p class="g">{q(gift(r.get("gift")))}</p>' if 'land' in r and gift(r.get('gift')) else ''}</article>''' for r in row) + '</div>'
     return s
 def lands():
-    n = collections.Counter(p['land'] for p in PICK.values()); done = {i: next(r for r in row if 'land' in r) for i, row in out}; m = max(n.values())
-    s = '<h2>How often each land comes up</h2><div class="bars">' + ''.join(f'<p><span>{q(LAND(l))}</span><i><b style="width:{100 * k / m:.0f}%"></b></i><em>{k}</em></p>' for l, k in n.most_common()) + '</div><h2>What happens, land by land</h2>'
+    n = collections.Counter(p['land'] for p in PICK.values()); done = {i: next(r for r in row if 'land' in r) for i, row in out}; done.update({i: R[3] for i, R in json.load(open('table/tiers/demo.json')).items()}); m = max(n.values())
+    s = '<h2>How often each land comes up</h2><div class="bars">' + ''.join(f'<p><span>{q(LAND(l))}</span><i><b style="width:{100 * k / m:.0f}%"></b></i><em>{k}</em></p>' for l, k in n.most_common()) + '</div><h2>What happens, land by land</h2><p>Ideas, not final texts. Those of the buildings without pictures are still to be checked against the agreed rooms.</p>'
     for l, _ in n.most_common():
         s += f'<h3 class="step">{q(LAND(l))}</h3><ul>' + ''.join(f"<li><b>{q(NAME[p['id']][1])}.</b> {q(done[p['id']]['text'] if p['id'] in done else p['idea'])} <small>{q(gift(done[p['id']].get('gift') if p['id'] in done else p['gift']))}</small></li>" for p in PICK.values() if p['land'] == l) + '</ul>'
     return s
