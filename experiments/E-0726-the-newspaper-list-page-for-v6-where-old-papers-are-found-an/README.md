@@ -50,7 +50,7 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 **The stars** (point 3525) on top of each paper, the week's highest event: `prompts/cellar-full-stars.txt`, `cellar-part-stars.txt`. A Haiku count on enlarged halves: every number of stars right in both, none beside a label, all words right.
 
-**What stands at the left while the year runs** (point 3527): no frame; four ideas by Codex, `prompts/corner-brief.md`, `corners.sh` -> `raw/pics/corner-1..4.png`.
+**What stands at the left while the year runs** (point 3527): no frame; four ideas by Codex, `prompts/corner-brief.md`, `corners.sh` -> `raw/pics/corner-1..4.png`: the cellar press, the archivist's press with keepsakes, the engraver's corner (a half-carved goat stealing a hat), the printer's shelf (a block a week). Shown. A Haiku look: no frame left, stars and labels right in all; 3 the best and quiet, 1 charming but bright, 4 reads as a menu. The bigger middle star (point 3528): `cellar-full-five`, right.
 
 ## Verdict
 
