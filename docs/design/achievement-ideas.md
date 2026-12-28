@@ -275,3 +275,21 @@ E-0718 round 3 (point 3354): the designer picked four.
 | the Famous Three | Struck down a Nightmare boss in a squad where all three already had an epithet |
 | Day Job | Reached level 20 in both a fighting skill and a work skill |
 | Ahead of the Masters | A thrall reached level 20 before any merc in the company did |
+
+## From the eighth list
+
+E-0718 round 4 (point 3355): the designer picked three.
+
+| Name | Deed |
+|---|---|
+| Couldn’t Wait Their Turn | A patient person landed the first blow in every fight of a Nightmare quest |
+| the Bookworm | A gregarious person reached level 20 in Lore, alone with their books |
+| Old Dog, New Tricks | A stubborn person reached level 20 in a skill they did not have when they came |
+| Finished One Thing | A fickle person reached level 20 in a skill without ever having had a lesson in any other |
+| Met Them Halfway | A zealous person passed a Negotiation check on a Nightmare quest |
+| Gave Everybody Hope | A cynical person passed a Leadership check on a Nightmare quest |
+| Danced on the Table | A chaste person passed an Artistry check on a Nightmare quest |
+| Played Dirty | An honest person struck down a Nightmare boss after the squad had blinded it with smoke |
+| They Trust This One | A deceitful person was the envoy who won a faction’s highest favour |
+| Could Have Been Rich | A greedy person won over a 5★ captive as a merc, instead of selling them for a fortune |
+| Let the Others Do It | A diligent person came home from a won Nightmare quest having hit no enemy and passed no check |
