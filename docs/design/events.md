@@ -316,7 +316,7 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### The year's first week has no events (v6, point 3419)
 
-**In the first week of spring nothing happens, and the paper is a special edition about the year before** (the designer: "the firts week of the year (first of spring) should NOT have events. instead, the newspaper is a special edition, and the main body is detailing the last years exploits"). *Claude's reading:* no week's event, no raid or other threat landing, nothing from the queue; what was due comes a week later, the small news too. The first one opens Year 2, since the game begins in the second week of spring. The page: [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md), not accepted yet.
+**In the first week of spring nothing happens, and the paper is a special edition about the year before** (the designer: "the firts week of the year (first of spring) should NOT have events. instead, the newspaper is a special edition, and the main body is detailing the last years exploits"). **It is the usual paper** with its week counter, week tiles, News, This Week and Coming Up; the year stands in the middle, where the week's event would, and a READ MORE button there opens the year's own page (point 3425). *Claude's reading:* no week's event, no raid or other threat landing, nothing from the queue; what was due comes a week later. The small news comes as always. The first one opens Year 2, since the game begins in the second week of spring. The page: [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md), not accepted yet.
 
 ### No events that teach the game (point 3186)
 
