@@ -33,7 +33,7 @@ for k,name,race,bg,ink,m,w in F:
         BOD[k,g]=top+chosen
         for x in top+chosen: got[g][x]=got[g].get(x,0)+1
         cells+=f'<div class="g"><b>{"Men" if g=="man" else "Women"}</b><ul>'+''.join(f'<li>{x}</li>' for x in top)+''.join(f'<li class="f">{x}</li>' for x in chosen)+'</ul></div>'
-    rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2><div class="job"><h4>{card(name)[0]}</h4><p>{card(name)[1]}</p><p><b>Theme:</b> {CON["themes"][k]}</p></div><div class="gs">{cells}</div></section>'
+    rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2><div class="job"><h4>{card(name)[0]}</h4><p>{card(name)[1]}</p><p><b>Theme:</b> {CON["themes"][k]}</p><p><b>Clothes:</b> {CON["clothing"][k]}</p></div><div class="gs">{cells}</div></section>'
 # mature women (point 3571) have no quota yet: the men's share is used, the rest scaled down
 n=sum(want['woman'].values()); m=want['man']['mature']/sum(want['man'].values()); want['woman']['mature']=n*m/(1-m)
 def bars(g):
@@ -65,6 +65,12 @@ for k,name,*_ in F:
     if not os.path.exists(src): print('not drawn yet:',k); continue
     a=web(src,f'{k}-bara.webp',1536,90); b=web(HERE+f'/../../docs/img/concept-art/factions/home-{name.lower().replace(" ","-")}.jpg',f'home-{k}.webp',900,82)
     pil+=f'<figure><button style="background-image:url({b})" aria-label="Enlarge {name}"><img src="{a}" alt="{name}: {CON["pilot"][k]["who"]}" loading="lazy"></button><figcaption><b>{name}</b>{CON["pilot"][k]["who"]}</figcaption></figure>'
+cmp=''
+for k,name in (('tribes','Wolfkin Tribes'),('kingdom','Western Kingdom')):
+    for t,f in (('The pilot',f'envoy-{k}-bara'),('Merc wording, transparent',f'envoy-{k}-merc'),('Merc wording, full scene',f'scene-{k}-merc')):
+        if not os.path.exists(f'{RAW}/pics/{f}.png'): print('not drawn yet:',f); continue
+        a=web(f'{RAW}/pics/{f}.png',f'{k}-bara.webp' if 'bara' in f else f+'.webp',1536,90)
+        cmp+=f'<figure><button style="background-image:url(home-{k}.webp)" aria-label="Enlarge {name}, {t}"><img src="{a}" alt="{name}: {t}"></button><figcaption><b>{t}</b>{name}</figcaption></figure>'
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and shows which body types every faction gets, one coloured band a faction with its mark, and bars comparing the wanted mix with the proposed one.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -92,6 +98,8 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
+<header><h3>The merc splash’s wording, side by side</h3></header>
+<div class="pics">{cmp}</div>
 <header><h3>The pilot: one bara man from each</h3><p>Each stands in front of his faction’s home. Click one to enlarge.</p></header>
 <div class="pics">{pil}</div>
 <header><h3>The nine concepts and their bodies</h3><p>The filled bodies are the ones chosen to match the mix we want.</p></header>
