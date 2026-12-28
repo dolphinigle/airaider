@@ -38,5 +38,11 @@ A Haiku look: all words right, weeks 1 to 12 each once in all four; 1 the cleare
 
 **The stamp on a MUST story** (point 3511): four looks by Codex, each on the two-event paper (URGENT twice) and on one with a lone event (BREAKING): `prompts/stamps-brief.md`, `stamps.sh` -> `raw/pics/stamp-1..4-two|alone.png`.
 
+The designer (point 3516): "ugly"; always BREAKING; "slightly diagonal, fading ink". Three real ink stamps on both papers: `inks.sh` -> `raw/pics/ink-a..c-two|alone.png`.
+
+A Haiku look at the ink stamps: the word right in all six, no face or title covered; C (the word alone) the most like worn ink, A the easiest to read, B a printed badge.
+
+**The people of the year** (point 3518): a sheet of ten proposed awards in the accepted page's look: E-0722 `mock/year/`, `?people`; its list `AWARDS` in `data.py`. Shown as the tab "People of the year".
+
 ## Verdict
 

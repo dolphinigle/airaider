@@ -23,7 +23,7 @@ def quest(q):
 def wide(f): im = Image.open(f).convert('RGBA').getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox(); return (im[2] - im[0]) / (im[3] - im[1])
 def fold(fs, room, hs):   # the overlap in px a figure, at 165 px of height
     w = [wide(f) * 165 * h for f, h in zip(fs, hs)]; return max(14, round((sum(w) - room) / max(1, len(w) - 1)))
-for x in D.PEOPLE + D.PEOPLE2: cast.add((x[0], x[1]))
+for x in D.PEOPLE + D.PEOPLE2 + [q for _, l in D.AWARDS for q in l]: cast.add((x[0], x[1]))
 POSE = dict(injured='hurt', healed='celebrate', level='celebrate', star='celebrate')   # else idle; as KIND in game.js
 for w in D.N:
     for x in w: x[0] in D.U and cast.add((x[0], POSE.get(x[1], 'idle')))
@@ -78,6 +78,6 @@ for r in {r for q in D.Q for x in q for r in x[-1]} | {'gold'}:
 for n, f in (('front', 'front-3m'), ('raid', 'raid-2m')):
     if os.path.exists(f'raw/pics/{f}.png'): Image.open(f'raw/pics/{f}.png').convert('RGB').save(f'{O}i/{n}.webp', quality=90, method=4)
 shutil.copy(glob.glob('../E-0720-*')[0] + '/raw/look/mw.woff2', O)
-open(O + 'data.js', 'w').write('window.Y=' + json.dumps(dict(w=Y, p=D.PEOPLE, p2=D.PEOPLE2, n=D.NUM), ensure_ascii=False) + ';')
+open(O + 'data.js', 'w').write('window.Y=' + json.dumps(dict(w=Y, p=D.PEOPLE, p2=D.PEOPLE2, aw=D.AWARDS, n=D.NUM), ensure_ascii=False) + ';')
 for f in ('index.html', 'style.css', 'game.js'): shutil.copy('mock/year/' + f, O)
 print(len(shots), 'pictures', len(cast), 'figures', sum(os.path.getsize(O + 'i/' + f) for f in os.listdir(O + 'i')) >> 10, 'KB')
