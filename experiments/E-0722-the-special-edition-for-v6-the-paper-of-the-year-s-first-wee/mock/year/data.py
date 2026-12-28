@@ -14,7 +14,7 @@ W = [
  (('e5316-3', dict(A='Bram'), ['Bram'], ''), [('n0350-1', {}, S, 'walk'), ('n0123-3', dict(A='Odo', B='Kessa'), ['Odo', 'Kessa'], ''), ('n0227-1', {}, ['Yuna'], 'idle')]),
  (('e2856-4', {}, [], ''), [('n0201-9', {}, ['Lark', 'Greta'], 'talk'), ('n0033-2', {}, ['Greta'], 'surprised')]),
  (('e2892-3', {}, [], ''), [('n0243-1', {}, ['Hesk'], 'surprised'), ('n0070-3', dict(A='Vorn'), ['Vorn'], '')]),
- (None, [('marshal', {}, [], ''), ('n0134-2', dict(A='Kessa', B='Odo'), ['Kessa', 'Odo'], ''), ('n0179-8', dict(A='Isolde'), ['Isolde'], '')]),
+ (('marshal', {}, [], ''), [('n0134-2', dict(A='Kessa', B='Odo'), ['Kessa', 'Odo'], ''), ('n0179-8', dict(A='Isolde'), ['Isolde'], '')]),
 ]
 MARSHAL = dict(star=4, title='The Hollow Marshal Falls', text='Hesk, Tamsin and Maren went down into the Necropolis, and beat the Hollow Marshal. He was our first boss.')
 PEOPLE = [('hesk', 'Best Fighter', 'Hesk', '31 foes beaten'), ('vorn', 'Best Worker', 'Vorn', '84 swords made'), ('maren', 'Rising Star', 'Maren', '6 levels gained'), ('liswen', 'Most Hurt', 'Liswen', '5 wounds')]
