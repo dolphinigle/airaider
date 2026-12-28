@@ -23,6 +23,8 @@ def quest(q):
 def wide(f): im = Image.open(f).convert('RGBA').getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox(); return (im[2] - im[0]) / (im[3] - im[1])
 def fold(fs, room, hs):   # the overlap in px a figure, at 165 px of height
     w = [wide(f) * 165 * h for f, h in zip(fs, hs)]; return max(14, round((sum(w) - room) / max(1, len(w) - 1)))
+for (n, t) in (x for w in D.N for x in w): cast.add((n, 'hurt' if 'injured' in t else 'celebrate' if 'level' in t else 'idle'))
+for x in (x for w in D.SQ for x in w if len(x) > 2): cast.add((x[2], 'idle'))
 Y = [dict(e=e and story(e), m=[story(m) for m in ms], q=[dict(quest(x), d=dd) for x in q], s=sq, n=nn) for (e, ms), q, sq, nn, dd in zip(D.W, D.Q, D.SQ, D.N, D.DIF)]
 SKY = {'mountains-frozen-north': ((138, 158, 178), (226, 230, 230)), 'ruins': ((122, 132, 150), (222, 206, 182)), 'stronghold': ((134, 134, 146), (226, 208, 180))}
 def room(l):
@@ -30,6 +32,9 @@ def room(l):
     if os.path.exists(f): return
     a, b, r = l.split('/'); im = Image.open(f'../../v5/public/loc/{a}/{b}/cut/room-{r}.webp').convert('RGBA'); W, Hh = im.size; top, low = SKY.get(a, ((120, 160, 190), (232, 222, 196)))   # the rooms are cut out: their sky is a layer of its own
     sky = Image.new('RGB', (1, Hh)); sky.putdata([tuple(round(u + (v - u) * min(1, y / (Hh * .55))) for u, v in zip(top, low)) for y in range(Hh)]); sky = sky.resize((W, Hh)); sky.paste(im, (0, 0), im); sky.resize((1020, round(1020 * Hh / W)), Image.LANCZOS).save(f, quality=80, method=4)
+def ink(src, box, dst, w):   # a woodcut cut out of its sheet: the ink stays, the white goes; the paper shows through
+    im = Image.open(src).convert('L').crop(box).point(lambda v: 0 if v > 225 else min(255, round((225 - v) * 1.45))); bb = im.point(lambda v: 255 if v > 60 else 0).getbbox(); im = im.crop(bb); im = im.resize((w, round(w * im.height / im.width)), Image.LANCZOS)
+    o = Image.new('RGBA', im.size, (62, 40, 22, 255)); o.putalpha(im); o.save(O + 'i/' + dst + '.webp', quality=88, method=4)
 def small(src, dst, h):
     if os.path.exists(dst): return
     im = Image.open(src).convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); im.resize((round(im.width * h / im.height), h), Image.LANCZOS).save(dst, quality=84, method=4)
@@ -43,6 +48,9 @@ def spr(a):
     if os.path.exists(f): return
     im = Image.open(f'{UN}{D.U[w]}-{p}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); r = 420 / im.height; im.resize((round(im.width * r), 420), Image.LANCZOS).save(f, quality=84, method=4)
 with TP(3) as p: list(p.map(pic, shots)); list(p.map(spr, cast)); list(p.map(room, rooms)); list(p.map(lambda f: small(f'{UN}foes/arch/{f}-idle.webp', f'{O}i/f-{f}.webp', 300), ff)); list(p.map(lambda w: small(f'{UN}{D.U[w]}-face.webp', f'{O}i/h-{w}.webp', 96), {w for n in D.N for w, _ in n}))
+for i, k in enumerate('hurt well level lesson goods hired'.split()): x, y = i % 3, i // 3; ink('raw/pics/notice-scenes.png', ((0, 484, 1020)[x], y * 512, (484, 1020, 1536)[x], y * 512 + 512), 'w-' + k, 440)
+if os.path.exists('raw/pics/season-strips.png'):
+    for i in range(4): y = (0, 264, 512, 768, 1024); [ink('raw/pics/season-strips.png', (a, y[i], b, y[i + 1]), f'b-{i}{c}', 760) for c, a, b in (('l', 0, 764), ('r', 764, 1536))]
 shutil.copy(glob.glob('../E-0711-*')[0] + '/raw/page/i/hurt.webp', O + 'i/r-hurt.webp')
 AR = ''.join(open(glob.glob('../E-0679-*')[0] + '/raw/page/' + f).read() for f in ('art-market.js', 'art.js'))   # the goods' pictures as the Market's mock has them
 import base64

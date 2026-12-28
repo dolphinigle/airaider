@@ -353,7 +353,8 @@ What surely follows from what the player did or the week brought: a building sta
     - **3★:** large, heavy headline, in colour, with its story; alone beside its picture, or two side by side.
     - **1★ and 2★:** small, four in a row, picture and headline only, thin type (2★ bolder), the picture in brown ink like the paper's filler; its colours come back under the pointer and when opened.
   - **The quest is a story like them, by its difficulty** (easy 1, medium 2, hard 3, nightmare 4): the place, who went, against whom, Won or Lost, who was hurt, what it paid.
-  - **At the foot the notices** (points 3446, 3470), what is no small news, printed as a paper prints births and marriages: small headings side by side (Side Quests, Injured, Healed, Level Up, Lessons), the names under each, no faces and no icons; a heading with nothing under it is left out. A click on a small story opens it large.
+  - **At the foot one small woodcut a person** (points 3446, 3474), for what is no small news: their sprite stands in the scene, two or three words under it. Injured: a sickroom, the hurt pose; healed: an open door at sunrise; a level: banners and a laurel; a lesson: books; a side quest: a cart or a signpost, with only its gold. A click on a small story opens it large.
+  - **The week's name stands in a woodcut of its season** (point 3474): blossoms, wheat, grapes, snowy branches.
 - **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. Opened at any time it shows the running year so far, and a switch turns to every past year.
 - The pictures and the working page: [concept-art.md](concept-art.md) section 5, [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md).
 

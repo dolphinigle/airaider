@@ -34,7 +34,7 @@ Q = [
  [],
  [('The Necropolis', 'Skeletons', 'ruins/skeletons/great-mausoleum', 'balanced-fighter--boss shooter balanced-fighter', H + ['Zorai'], 1, ['Maren'], dict(gold=900, jewelry=2, relic=1))]]
 # side quests: (what, {reward: amount})
-SQ = [[], [], [('Pasture goods delivered', dict(gold=45))], [], [('Gurda lent as a cook', dict(gold=70))], [], [], [('Sewing Room goods delivered', dict(gold=110))], [], [('Vorn lent as a crafter', dict(gold=120))], []]
+SQ = [[], [], [('Pasture goods delivered', dict(gold=45))], [], [('Gurda lent as a cook', dict(gold=70), 'Gurda')], [], [], [('Sewing Room goods delivered', dict(gold=110))], [], [('Vorn lent as a crafter', dict(gold=120), 'Vorn')], []]
 # plain lines at the foot of a week: what is no small news (point 3446): (who, what)
 N = [[('Odo', 'reached level 2')], [('Hesk', 'injured, 1 week'), ('Odo', 'learned Negotiation')], [('Hesk', 'healed'), ('Tamsin', 'reached level 3')], [('Liswen', 'injured, 2 weeks'), ('Kessa', 'reached level 3')], [('Maren', 'reached level 4'), ('Vorn', 'reached level 4')],
   [('Zorai', 'injured, 1 week'), ('Greta', 'injured, 2 weeks'), ('Liswen', 'healed')], [('Zorai', 'healed'), ('Hesk', 'reached level 5'), ('Bram', 'learned Brewing')], [('Tamsin', 'injured, 1 week'), ('Greta', 'healed')], [('Liswen', 'badly injured, 4 weeks'), ('Tamsin', 'healed'), ('Rusk', 'reached level 5')],
