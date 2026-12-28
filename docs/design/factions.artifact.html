@@ -241,7 +241,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
       <tr><td><b>Where it sits</b> <span class="tag ok">designer</span></td><td>On the normal quest board, in the place of a card of the same difficulty. The board shows the requests too (point 397).</td></tr>
-      <tr><td><b>Who brings it</b> <span class="tag ok">designer</span></td><td>One of the faction's two envoys, a man or a woman (no text says which), in the faction's voice; the AI writes the card from its backstory and how it talks.</td></tr>
+      <tr><td><b>Who brings it</b> <span class="tag ok">designer</span></td><td>One of the faction's eight envoys, a man or a woman (no text says which), in the faction's voice; the AI writes the card from its backstory and how it talks.</td></tr>
       <tr><td><b>Leans</b> <span class="tag ok">designer</span></td><td>Like the War Room's reward ticks: a lean weighs a row as plain rows; <b>a faction's leans weigh 5</b> (point 429; the War Room's own lean stays 3, <code>P.loot.leanMult</code>). Claude's proposal (point 401): the same ×5 on every table the deal draws from, set by the faction's favours below.</td></tr>
       <tr><td><b>Its loot table</b> <span class="tag ok">designer</span></td><td>Each faction has its own: the general table plus its unique rows. Its quests, requests and events draw from it (point 398). The unique rows: <b>favour</b>, converted from the budget at its value (0.5 WP a point), on top of the free ~20% bonus (point 399); the <b>specific skill raise</b> of its skills; the <b>specific Skill XP</b> of its skills. Both items leave the general table (points 397, 399).</td></tr>
       <tr><td><b>Its skills</b> <span class="tag ok">designer</span></td><td>Its favoured skills (point 402), 2-3, also its raises and Skill XP; Claude's: the 21 skills split so every one has a faction (9 factions: 2.3 each). An elf-coded faction gives Nature.</td></tr>
@@ -416,7 +416,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Content drafts <span class="tag">after the system</span></h2>
   <p>First readings, kept for when the roster is drawn up.</p>
   <h3 id="roster">The roster <span class="tag ok">accepted (point 424)</span></h3>
-  <p><b>Every faction has two envoys, a man and a woman, with the same job</b> (points 2602, 3493, 3495). Either one may come, so <b>the envoy can be male or female, and no text may say which</b>: no "he" or "she" for an envoy, no "my wife", "my husband" or "I'm a man" from one. Call them by their job: "the trade captain", "the shieldbearer". This holds for the quests' texts, the events and the envoys' own lines. The one exception is a letter the envoy only reads aloud, such as the Kingdom's from its King and nobles: its writer may be a man or a woman.</p>
+  <p><b>Every faction has eight envoys, four men and four women</b> (points 3500, 3502). They have different body types, faces and hair, but the same job, the same personality (on each card below) and accents of the faction's colours in what they wear (point 3501). The envoy and the ruler are separate people: a ruler's letter keeps the ruler's voice. Any of the eight may come (point 3495), so <b>the envoy can be male or female, and no text may say which</b>: no "he" or "she" for an envoy, no "my wife", "my husband" or "I'm a man" from one. Call them by their job: "the trade captain", "the shieldbearer". This holds for the quests' texts, the events and the envoys' own lines. The one exception is a letter the envoy only reads aloud, such as the Kingdom's from its King and nobles: its writer may be a man or a woman.</p>
   <p>One faction per race (point 337). Each row is what a scenario sets (point 395), its favours (points 401-407, 411) and its one T5 blueprint (point 409). The split: <b>every skill and every race style has exactly one home</b>, and each faction has one blueprint. The tables below are drawn from one data block, and the coverage check at the end is computed from it. The names are generic, each with its archetype (points 413, 415-417); each card has its story, how its work arrives, its tone and a sample of a work offer (point 418), for the designer's review of the tone: the leader and the envoy are titles, and the AI names an envoy on a card. The banners' colours and marks are a brief for the real game's gpt-image flags (point 414).</p>
   <div class="scroll"><table>
     <thead><tr><th>Lean</th><th>Rule</th></tr></thead>
@@ -443,6 +443,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 const ROSTER = [
   { name: 'Northern Jarldom', race: 'northerner', home: 'A snow city in the northern mountains',
     leader: 'Jarl', envoy: 'A shieldbearer',
+    personality: 'Blunt and proud of it: says the job, the danger and the pay, and will not come inside.',
     story: 'A cold mountain city ruled by its Jarl from a great timber hall. Its people are sailors, soldiers and fighters who settle quarrels with steel and keep their word. The Jarl sends a shieldbearer with each request, and pays in silver and in young fighters who want to see the world.',
     form: 'Spoken at the gate by the shieldbearer, who will not come inside.',
     voice: 'Short and blunt. The job, the danger, the pay; nothing else.',
@@ -454,6 +455,7 @@ const ROSTER = [
     t5: 'Training Ground' },
   { name: 'Western Kingdom', race: 'westerner', home: 'The royal castle',
     leader: 'King', envoy: 'A knight of the court',
+    personality: 'Gallant and dutiful: always polite, and reads the King’s letter aloud word for word. The grand voice in the letter is the King’s, not the knight’s.',
     story: 'An old kingdom of castles, knights and noble houses. The King rules from the royal castle with a court that loves fine clothes, good manners and long talks. A knight of the court carries his requests, always politely and always under seal.',
     form: 'A sealed letter, written as a royal decree and read aloud by the knight.',
     voice: 'Formal and grand, in the King’s own voice: "hereby", "His Majesty", titles in full.',
@@ -465,6 +467,7 @@ const ROSTER = [
     t5: 'Tailor' },
   { name: 'Eastern Empire', race: 'easterner', home: 'The imperial palace',
     leader: 'Empress', envoy: 'A court scribe',
+    personality: 'Very polite and patient: praises first, asks humbly, and waits while the scroll is read.',
     story: 'A vast and very old empire, ruled by the Empress from the imperial palace. Its court is full of scholars, physicians and mages, and nothing happens there without a letter. Her requests come through a court scribe, written out with great care.',
     form: 'A long scroll in fine brushwork, brought by the scribe, who waits while it is read.',
     voice: 'Very polite and indirect. Greets at length, praises the reader, asks humbly.',
@@ -476,6 +479,7 @@ const ROSTER = [
     t5: 'Alchemy Lab' },
   { name: 'Southern Isles', race: 'southerner', home: 'The great harbour city of the tropics',
     leader: 'Prince of the Isles', envoy: 'A trade captain',
+    personality: 'Loud, cheerful and generous: talks like a pirate and usually brings something to eat.',
     story: 'Sunny island cities with busy harbours, big markets and bigger feasts. The Prince of the Isles rules from the largest port, and the island ships carry fruit, grain and pottery up and down the coast. A trade captain brings the requests, usually with something to eat.',
     form: 'Shouted from the deck of a ship, or across the yard, by the trade captain.',
     voice: 'A pirate captain, for fun: "ahoy", "ye", "be", loud and cheerful.',
@@ -487,6 +491,7 @@ const ROSTER = [
     t5: 'Kitchen' },
   { name: 'Wolfkin Tribes', race: 'wolfkin', home: 'The hunting camps of the deep forest',
     leader: 'Chieftain', envoy: 'A warrior',
+    personality: 'Calm and wary: few words, no small talk, says it once and leaves a fang.',
     story: 'Wolfkin tribes who follow the hunt through the deep forest, moving camp with the seasons. The Chieftain leads because nobody hunts better. A warrior brings each request, and the tribes trust only those who have bled beside them.',
     form: 'Said once by the warrior at the edge of camp, who leaves a fang as a token.',
     voice: 'Few words, no small talk. Talks like a hunter: the prey, the place, the pack.',
@@ -498,6 +503,7 @@ const ROSTER = [
     t5: "Hunter's Lodge" },
   { name: 'Catfolk Bazaar', race: 'catfolk', home: 'The market at the desert oasis',
     leader: 'Bazaar Master', envoy: 'A fence',
+    personality: 'Sly and friendly: whispers, hints and winks, and never says the whole thing out loud.',
     story: 'A huge market at a desert oasis, where caravans stop and anything can be bought. The Bazaar Master takes a cut of every deal and knows every secret in it. A fence brings the jobs, quietly, usually after dark.',
     form: 'Whispered by the fence in a dark corner, or slipped under the door as a note.',
     voice: 'Sly and friendly. Hints, winks, never says the whole thing out loud.',
@@ -509,6 +515,7 @@ const ROSTER = [
     t5: 'Salon' },
   { name: 'Elven Woods', race: 'elf', home: 'The city in the great trees',
     leader: 'Elder', envoy: 'An emissary',
+    personality: 'Quiet and mysterious: appears by the fire unseen and speaks in rhyme.',
     story: 'An elven city built high in the branches of great trees. The Elder has led it for longer than anyone remembers, and its archers and sages keep the old lore. An emissary of the woods brings their requests, which start small.',
     form: 'The emissary is simply there one evening, by the fire, and no guard saw them come. Sometimes only a pale leaf is left, the words written on it.',
     voice: 'A short prophecy in verse, like a line of an old song: two rhymed lines, no more.',
@@ -520,6 +527,7 @@ const ROSTER = [
     t5: 'Library' },
   { name: 'Dragon Throne', race: 'dragonkin', home: 'The vaults inside the mountain',
     leader: 'Hoardlord', envoy: 'An appraiser',
+    personality: 'Exact and dry: numbers, weights and terms, and never a feeling.',
     story: 'Proud dragonkin houses carved into a mountain, full of forges, fire shrines and vaults. The Hoardlord rules because that vault is the deepest. Requests come through an appraiser, who writes down the price of everything.',
     form: 'A written contract with a number, a list and a price, brought by the appraiser.',
     voice: 'Exact and dry, like a ledger. Numbers, weights and terms; no feelings.',
@@ -531,6 +539,7 @@ const ROSTER = [
     t5: 'Smithy' },
   { name: 'Orc Horde', race: 'orc', home: 'The war camp, always on the move',
     leader: 'Warchief', envoy: 'A slave trader',
+    personality: 'Crude and loud: all business, and respects only a good fighter.',
     story: 'Orc warbands that raid and roam under one Warchief, who keeps the title by winning. They sell what they take, people included, and respect anyone who fights well. A slave trader brings their offers, with a wagon of cages behind.',
     form: 'Shouted by the slave trader from the wagon, cages rattling behind.',
     voice: 'Crude and loud. Simple words, bad grammar, all business.',
@@ -556,8 +565,9 @@ const list = a => a.join(', ');
 document.getElementById('rosterCards').innerHTML = ROSTER.map(f => `<div class="card">
   <div style="display:flex;gap:10px;align-items:center"><span aria-hidden="true" style="flex:none;width:34px;height:44px;border:1px solid var(--line);background:linear-gradient(${f.banner[0]} 62%, ${f.banner[1]} 62%);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)"></span><b>${f.name}</b></div>
   <span><b style="font:600 13px var(--mono)">${RACE_SHOWN[f.race]}</b> · banner: ${f.mark}</span>
-  <span>Home: ${f.home} · Leader: ${f.leader} · Envoys: ${f.envoy.replace(/^A/, 'a')}, one man and one woman</span>
+  <span>Home: ${f.home} · Leader: ${f.leader} · Envoys: ${f.envoy.replace(/^A/, 'a')}, four men and four women</span>
   <span>${f.story}</span>
+  <span><b style="font:600 12px var(--mono)">THE ENVOY'S PERSONALITY</b> ${f.personality}</span>
   <span><b style="font:600 12px var(--mono)">HOW IT ARRIVES</b> ${f.form}</span>
   <span><b style="font:600 12px var(--mono)">TONE</b> <i>${f.voice}</i></span>
   <blockquote style="font-size:14.5px;padding:8px 12px">“${f.line}”</blockquote>
