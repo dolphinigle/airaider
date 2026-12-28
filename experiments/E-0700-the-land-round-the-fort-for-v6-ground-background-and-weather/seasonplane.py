@@ -53,4 +53,9 @@ if 'trim' in sys.argv:
     g1 = lambda z: N.gaussian_filter(z, (1.5, 1.5, 0)); like = (np.abs(g1(W[:H])-g1(out[..., :3])).max(-1) < 20) & (many == 1) & np.isin(own, [i for i, a in enumerate(at) if a[4] < 200*q]) & (out[..., 3] > 250); like = N.binary_opening(like, iterations=2); keep = 1-N.gaussian_filter(like.astype(f32), 1.2); b4 = (U[..., 3] > 60).sum()
     for i, (sx, sy, X, Y, c, d_) in enumerate(at): U[sy:sy+d_, sx:sx+c, 3] *= np.where(own[Y:Y+d_, X:X+c] == i, keep[Y:Y+d_, X:X+c], 1)
     print('  trimmed', f'{1-(U[..., 3] > 60).sum()/b4:.1%}', 'of the cut-outs')
+cut = 0
+for i, (sx, sy, X, Y, c, d_) in enumerate(at):   # what another cut-out hides is often a flat, unpainted spot (the Plains' purple smudge beside the oak, round 74): it goes, the ground shows there
+    z = T[sy:sy+d_, sx:sx+c]; on = z[..., 3] > 60; hid = on & (own[Y:Y+d_, X:X+c] != i); g = N.gaussian_gradient_magnitude(z[..., :3].mean(-1), 1); flat = hid & (N.uniform_filter(np.where(hid, g, 0), 15)/(N.uniform_filter(hid.astype(f32), 15)+1e-3) < 1.5); flat = N.binary_dilation(N.binary_opening(flat, iterations=4), iterations=5) & hid
+    if flat.any(): cut += flat.sum(); U[sy:sy+d_, sx:sx+c, 3] *= 1-np.clip(N.gaussian_filter(flat.astype(f32), 1), 0, 1)
+print('  flat hidden spots cut away', f'{cut/(T[..., 3] > 60).sum():.1%}', 'of the cut-outs')
 save(U, P+'stand'); print('  stand:', len(at), 'pieces, own pixels', f'{n/max((T[..., 3] > 60).sum(), 1):.0%}', 'the rest moved by', m.round())

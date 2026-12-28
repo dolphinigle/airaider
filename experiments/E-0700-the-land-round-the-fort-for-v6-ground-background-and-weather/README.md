@@ -632,6 +632,17 @@ All on Codex, free.
 - The Forest's and the Plains' bushes stay as big as in their finished pictures (up to 2 persons).
 - The page: the big stills saved at quality 78 (15 MB less; the originals in `raw/whole-q90`).
 
+### Round 74: Plains and Forest seasons in the scene; the Taiga drawn again; the Wasteland's winter roofs (points 3534 to 3536)
+
+- **Paid: 12 pictures, $0.86,** none lost: `paid-{plains,forest}-{spring,autumn,winter}-{whole,front}`, attached: the accepted draft, then the full-size picture (`fin-*`). About $15.49 of the $80 is left.
+- **Forest, $0.14 a season instead of $0.29:** `seasonmove.py` (new) makes the three layers behind the front from the finished summer's shapes and two free pictures (HOWTO step 0c). No fault found at either end of the camera, 61 fps.
+- **Plains:** by step 0b. A flat purple smudge beside the oak at one end of the camera: a spot the summer's cut-out had never painted, hidden behind another one (dark green in summer). `seasonplane.py` now cuts such flat hidden spots away; the summer is mended too.
+- **Wasteland:** `snowroof` in `LANDS`; the land has no snow.
+- **The Taiga, 12 free drafts.** Shown: R (`new-taiga-te1`) and S (`new-taiga-te3`). The concept picture was laid into the wide frame (`fromart.py taiga`), the painter filled the rest.
+  - Turned down: the first four (fireweed 1.4 to 2.4 persons high, because what is painted was to stay; path 90 to 120 units; a trench through the earth). With the banks emptied too, the plants are .3 to .6.
+  - A placeholder path of the exact width was painted twice as wide. What worked: an orange column over the too wide path, "a footpath exactly half as wide as the orange column", and plain earth under the edge: 53 to 64 units (the old one 29).
+  - Kept in both: the near shore hidden behind tree tops (point 3388), the lake with the mountains in it, the peaks (point 3365).
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

@@ -7008,13 +7008,13 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3522. **The second pilot of the epithet events is accepted; the other 241 pictures are drawn** (2026-12-28, the designer; E-0553, FT-163). Verbatim: "looks fine." (on five new events and the first 5★ captive sold, asked: "Are these good? If so, I'll draw the other 241, one picture per event").
 
-3524. **Faction flags chosen: the deer (Woods), the sakura (Empire), the sun and wave (Isles), the howling wolf with thicker lines (Tribes); the Bazaar, the Throne and the Horde again** (2026-12-28, the designer; E-0725, on point 3521). Verbatim: "deer, sakura, sun and wave, (B) for wolfkin but make the lines thicker so its easier to see from a distance, catfolk both weird, dragon too similar to wolf, redo with several options. orc looks bad from a distance, reod." So `flag-woods-2`, `flag-empire-2` and `flag-isles-2`, each the left flag; the Kingdom's lion and the Jarldom's axes stay (point 3520).
-
-3526. **The Kingdom's home is very good** (2026-12-28, the designer; E-0725, `home-kingdom-11.png`). Verbatim: "the new kingdom is very good."
-
 3523. **Old papers: while the year runs, the large place is empty** (2026-12-28, the designer; E-0726; replaces "The Year So Far" of point 3512). Verbatim: "old papers: if year is over, the year so far should be disabled. should be empty*". *Claude's reading:* "is over" means "is not over": the Year in Review hangs there only once the year has ended; until then its frame is as empty as the slots of the weeks to come, and nothing opens.
 
+3524. **Faction flags chosen: the deer (Woods), the sakura (Empire), the sun and wave (Isles), the howling wolf with thicker lines (Tribes); the Bazaar, the Throne and the Horde again** (2026-12-28, the designer; E-0725, on point 3521). Verbatim: "deer, sakura, sun and wave, (B) for wolfkin but make the lines thicker so its easier to see from a distance, catfolk both weird, dragon too similar to wolf, redo with several options. orc looks bad from a distance, reod." So `flag-woods-2`, `flag-empire-2` and `flag-isles-2`, each the left flag; the Kingdom's lion and the Jarldom's axes stay (point 3520).
+
 3525. **Old papers: the stars stand on top of the paper, and they are the stars of the week's highest event** (2026-12-28, the designer; E-0726). Verbatim: "put the stars aon top of the papers btw not next to week xxx, the star is the star of the highest even in that week". So every week with an event has its stars, not only the great ones; *Claude's:* the paper of Week 1 has none unless a MUST event came, as nothing else happens that week.
+
+3526. **The Kingdom's home is very good** (2026-12-28, the designer; E-0725, `home-kingdom-11.png`). Verbatim: "the new kingdom is very good."
 
 3527. **Old papers: while the year runs, no empty frame; the artist thinks of something for the place** (2026-12-28, the designer; E-0726; corrects point 3523). Verbatim: "reading old papers: when the left one is empty it shouldnt leave a border etc. ci think ask the artist to think of something to put ther".
 
@@ -7027,5 +7027,11 @@ Next: the remaining concept art (concept-art.md section 7).
 3531. **Icon only, not the flag, for UI such as the Embassy; the final v6 faction colours; the Eastern Empire is red and white** (2026-12-28, the designer; E-0725, on point 3530). Verbatim: "because for say embassy ui we only want the icon not the flag"; "also your color scheme for jalrdom is wrong. isnt it cyan/light blue?"; "same for orc"; "i think eastern should be red and white, not rd and black". The colours are point 2692's ([ui-language.md](../design/ui-language.md)); the Empire's black (its lantern, point 2714) goes. This corrects point 3501, which named v5's `factions.ts` as the source.
 
 3532. **Four of the accepted faction marks stay (Jarldom, Kingdom, Isles, Bazaar); the other five are drawn new in their style** (2026-12-28, the designer, seeing point 2714's nine beside the new icons; E-0725). Verbatim: "wait, the marks we have: northern jarldom, wester, kingdom, souther isle, catoflk, all good no? also we should make it in those styles". *Claude's reading:* new for the Empire (a sakura), the Tribes (a howling wolf), the Woods (a deer), the Throne (a dragon's head breathing fire) and the Horde (still open); the one-colour icons of point 3530 are dropped.
+
+3534. **The Plains' and the Forest's seasons are accepted and go to full size (2026-12-28, the designer; E-0700 rounds 73, 74).** "plains good. forest is good."; "for the good ones go ahead and openai them".
+
+3535. **The Wasteland's winter has the winter roofs (2026-12-28, the designer; E-0700).** "btw fix wasteland, it should use the winter roofs". This changes point 3333 for the fort only: the land stays cold without snow. The other lands without snow keep their roofs as they are until the designer says so.
+
+3536. **The Taiga is drawn again from its concept art, with a wide straight path that winds on below (2026-12-28, the designer; E-0700).** "taiga: needs to be fixed, we need to redo the entire thing, its not very good still compared tot he concept art. pls open the concpet art, then fix it so that the path is 2x wider and goes straight down, then down it can snake even further on a 2nd parallax layer. with concept art first." This puts aside draft L (point 3402) and its season drafts.
 
 3533. **Old papers: while the year runs, the left is still an empty board, with something carved into it** (2026-12-28, the designer; E-0726; instead of the four ideas of point 3527). Verbatim: "it should still be an empty board. just carve something behind it". So the Year in Review later hangs over the carving; no border around it (point 3527).
