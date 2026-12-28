@@ -69,12 +69,11 @@ if OUT:
                 f=f"more-{i.replace('/','-')}.webp"; im=Image.open(splash(i)).convert('RGB'); im.thumbnail((760,1000),Image.LANCZOS); im.save(OUT+'/'+f,quality=84); more.append([f,R[i]['name'],im.width,im.height])
             D[g].append(dict(more=more,id=b,n=n,see=see,tell=tell,pics=P,merc=[m[1][b],m[2][b],m[0],sum(m[2].values())],thrall=[t[1][b],t[2][b],t[0],sum(t[2].values())]))
     json.dump(D,open(OUT+'/data.json','w'),ensure_ascii=False)
-def tab(g,T):
-    m,t=cnt[g,'merc'],cnt[g,'thrall']; return '| Body | What you see | How to tell it apart | Words for the painter | Mercs | Thralls |\n|---|---|---|---|---|---|\n'+'\n'.join(f'| **{n}**{f" (`{b}`)" if n.lower()!=b else ""} | {s} | {d} | "{p}" | {m[2][b]}, {pc(m[2][b],sum(m[2].values()))} | {t[2][b]}, {pc(t[2][b],sum(t[2].values()))} |' for b,n,s,d,p in T)
+def tab(g,T): return '| Body | What you see | How to tell it apart | Words for the painter |\n|---|---|---|---|\n'+'\n'.join(f'| **{n}**{f" (`{b}`)" if n.lower()!=b else ""} | {s} | {d} | "{p}" |' for b,n,s,d,p in T)
 def mv(k): t,a,n=cnt['woman',k]; return [(b,a[b],n[b],pc(a[b],t),pc(n[b],sum(n.values()))) for b in ORD['woman']]
 doc=f'''# The body types: what each one looks like
 
-**The core document for bodies: the men's 8 and the women's 8, one definition each. PROPOSED on 2026-12-28 for the designer (E-0710); the women's Toned, Muscular, Plump and Mature are their wish, the definitions and numbers are *Claude's*.** Pages that name a body (unit-art.md, the art tables, the icons, the game's `BODY_LOOK`) follow this one once it is accepted.
+**The core document for bodies: the men's 8 and the women's 8, one definition each (E-0710, D-1103 points 3575 to 3584 and after). How many of each: the locked target table, [body-shares.md](body-shares.md).** Pages that name a body (unit-art.md, the art tables, the icons, the game's `BODY_LOOK`) follow this one.
 
 A body is what a stranger sees first, before clothes and face. Every merc and thrall has exactly one. It has no effect in a fight; it is a trait on the card, and events may ask for it.
 
@@ -83,31 +82,45 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 - Go by the picture: what is the first thing you notice?
 - **Mature goes first.** If the face clearly shows age, the body is Mature, whatever the figure.
 - Then a belly: Plump for a woman; Beefy, Burly or Chubby for a man.
-- Then clear muscle: a full six-pack or big defined arms are Muscular, only a hint of muscle is Toned. Then what is largest: the bust is Voluptuous, the thighs are Thick.
+- Then clear muscle: for a woman, defined abs and visible muscle on arms and legs are Muscular, only a hint of muscle is Toned. Then what is largest: the bust is Voluptuous, the thighs are Thick.
 - Everybody is a grown adult and attractive in every body. No body is a joke.
 
 ## Women
 
 {tab('woman',WO)}
 
-**The shares are the designer's** (2026-12-29): "lets keep the merc distribtuion of 37.3, 27.4, 23.0. we just split the athletic one so that 9% is toned, 1% muscular. for plump, we take from thick, so 1% plump, 1.3% thick. for mature, we take from voluptuous 1%." The thralls are split the same way (*Claude's reading*). Then for Mature: "just ADD a few instead of replacing. like add 20 spread across": 20 new mature mercs, and Voluptuous keeps its number. For Thick: "go through it one by one (since only 43) and split it between the thick and plump": all 74 read, `thick-split.json` in E-0710; everybody who stays Thick is drawn again with a flat stomach.
+**Athletic is gone:** its women are Toned, a few Muscular. **The old Thick was described with a round belly:** that is Plump now. Thick is full thighs and wide hips with a flat stomach, as drawn on the Orc fire-burst leaper and the European ore-sledge hauler ("borderline thick which is good enough"; thicker tests were "too thick").
 
 ## Men
 
 {tab('man',MO)}
 
-**Beefy, Burly, Lean and Slender men get equal shares** (the designer, 2026-12-29: "beefy, burly, lean, slender should all just have equal %."): 132 or 133 mercs each (from 236, 142, 87 and 64), 96 or 97 thralls each (from 170, 102, 67 and 46). So 113 mercs and 79 thralls leave Beefy and Burly for Lean and Slender. **Chubby goes up to 2%, taken from Hunk** ("increase chubby to 2%. take it from hunk"): mercs 11 to 36, thralls 10 to 26. Which men change is not chosen yet; they need new splashes and sheets.
-
 Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the bulge, heights, no mature catkin or wolfkin men and very few mature dragonkin men. Women have no such limit.
 
-## The women's mix, old to new
-
-| Body | Mercs before | Mercs after | Thralls before | Thralls after |
-|---|---|---|---|---|
-'''+'\n'.join(f'| {x[0].capitalize()} | {x[1]} ({x[3]}) | {x[2]} ({x[4]}) | {y[1]} ({y[3]}) | {y[2]} ({y[4]}) |' for x,y in zip(mv('merc'),mv('thrall')))+'''
-
-Nobody is added. Which women change is not chosen yet; `women-bodies.json` in E-0710 is only a list of candidates. Toned and Muscular are labels only, no picture changes ("for toned/muscular, no need to do anything then."); Muscular starts with the four the designer named: Desert pit brawler, Catkin blasting-powder miner, Orc jewelled-knife maker, Nordic rye-field overseer. Thick as drawn on the Orc fire-burst leaper and the European ore-sledge hauler is "borderline thick which is good enough"; thicker tests were "too thick".
-
-**NIKKE for comparison** ([E-0048](../../experiments/E-0048-archetype-and-body-type-census-of-live-a-hero-and-nikke/README.md), 179 women): curvy 38%, slender 29%, voluptuous 23%, athletic 8% (by their descriptions lean and toned, not muscular), thick 1%. Plump was looked for (as "soft") and found on nobody. Mature and muscular women had no group of their own.
 '''
+def sh(g,T):
+    m,t=cnt[g,'merc'],cnt[g,'thrall']; M,H_=sum(m[2].values()),sum(t[2].values()); G=dict(woman=dict(curvy='38%',slender='29%',voluptuous='23%',toned='8%',muscular='about 0',mature='not counted',plump='0',thick='1%'),man=dict(hunk='24%',bara='24%',musclegut='22%',bear='14%',chubby='0',lean='6%',slender='5%',mature='6%'))[g]
+    return f"| Body | Key | {'NIKKE' if g=='woman' else 'Live A Hero'} | **Target share** | Mercs before | Mercs, target | Thralls before | Thralls, target |\n|---|---|---|---|---|---|---|---|\n"+'\n'.join(f'| **{n}** | `{b}` | {G[b]} | **{pc(m[2][b],M)}** | {m[1][b]} | {m[2][b]} | {t[1][b]} | {t[2][b]} |' for b,n,*_ in T)
+shares=f'''# Body shares: the locked target table
+
+**READ [body-types.md](body-types.md) FIRST: the core document says what each body looks like and how to tell it from the next. This page only says how many of each. LOCKED by the designer on 2026-12-29** ("first lock the target table first, so that other sessions can pick i tup"; "the table should LINK to the core body type document so they have to read it"; E-0710).
+
+**For any new work** (events' people, envoys, new mercs and thralls): use the **target share** column. It counts all races together; a race may lean its own way ([unit-art.md](unit-art.md) section 9) as long as the whole comes out here. Machine copy: `body-shares.json`.
+
+**The state of the character table:** not changed yet. Folder 1 (E-0710) changes the bodies there, all at once; nobody else changes a merc's or a thrall's body.
+
+## Women
+
+{sh('woman',WO)}
+
+Before, 179 mercs and 127 thralls were Athletic: gone, now Toned or Muscular (labels only, no new pictures). The 20 Mature mercs are new people; nobody is replaced. Who is Thick and who is Plump: `thick-split.json` in E-0710.
+
+## Men
+
+{sh('man',MO)}
+
+Beefy, Burly, Lean and Slender have equal shares. Chubby is 2%, taken from Hunk.
+'''
+open('../../docs/design/body-shares.md','w').write(shares)
+json.dump({'read first':'docs/design/body-types.md','locked':'2026-12-29',**{g:{b:round(100*cnt[g,'merc'][2][b]/sum(cnt[g,'merc'][2].values()),1) for b,*_ in T} for g,T in(('woman',WO),('man',MO))}},open('../../docs/design/body-shares.json','w'),indent=1)
 open('../../docs/design/body-types.md','w').write(doc); print({g:{b:[R[i]['name'] for i in e] for b,e in EX[g].items()} for g in EX})
