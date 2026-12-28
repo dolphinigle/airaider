@@ -16,7 +16,12 @@ E-0719 drew the last screens. The designer sent back the merc's look (no room fo
 
 ## Setup
 
-- `mock/look/`: the look screen, a clickable mock. Two pages as in v5, never both at once: Portrait (17 lines of words, four faces) and Figures (14 poses). For each: new words, paint, or both; old beside new, keep one. "His real words" and "the longest words possible" test the room. `python3 mock/pack_look.py [code]`.
+- `mock/look/`: **the Character screen** (working name, pt 3404), a clickable mock: four pages to browse, and an Edit button that turns every field on. `python3 mock/pack_look.py [code]`; steps `mock/char.json`.
+  - **Story:** name, epithet (pick one of those earned), archetype or a thrall's disposition, body type, height, "in a few words" (v5's persona), the life story, background, weapon and attack with the names they go by.
+  - **Voice:** the recorded voice (six sounds to hear, 141 voices to pick), way of speaking, and what the unit says at eight moments. The lines are E-0684's own; another archetype brings its own lines, what the player wrote stays.
+  - **Portrait** (17 lines of words, four faces) and **Figures** (14 poses), as in v5 never both at once. For each: new words, paint, or both; old beside new, keep one.
+  - **Fields:** all of v5's (`EditField`, `v5/src/engine/types/roster.ts`). New in v6: lines for "Taken into the company", "Now and then in the fort", "Put to bed hurt". v5's speech samples are now "When you visit", since v6 shows those lines on the unit's page (*Claude's*). Left out: the avatar's title (your own character only), Morale and skills (the unit's page), relations and memories (later, the company history).
+  - Silvan's and Tala's stories, epithets and names for weapon and attack are Claude's examples.
 - `mock/teach/`: the teaching screen, a clickable mock. Left: who learns, with the usual picker. Top right: the Training Hall and the Exercise Yard, each with its running lesson. Middle: **the ladder**, levels 1 to 20, on which the pupil and all who could teach stand on their own level; press a teacher, press the level to reach. Below: who teaches, what comes of it, how many weeks. Captives: Make a thrall, or Win over. `python3 mock/pack_teach.py [code]`.
 - `prompts/`, `draw.sh` (Codex, 1672 x 941): Silvan's new art for the look mock, the end of week report with a finished lesson, the calendar with years to turn, and a past week opened.
 - `node mock/shot.cjs <page> <out> <steps.json>`: every state shot and measured for overflow; the shots read by Haiku. `python3 mock/page.py`: the page.
@@ -24,8 +29,8 @@ E-0719 drew the last screens. The designer sent back the merc's look (no room fo
 
 ## Result
 
-Page: https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (tabs: New look, Teaching, A lesson ends, Calendar, AI credit). Waiting for the designer.
+Page: https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (tabs: Character, Teaching, A lesson ends, Calendar, AI credit). Waiting for the designer.
 
 ## Next
 
-The designer's word on each tab; then the artist paints the accepted ones and they go to concept-art.md.
+The Character screen first (pt 3405); the designer's word on it; then the artist paints the accepted ones and they go to concept-art.md.

@@ -6743,3 +6743,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3394. **The calendar looks fine; one must also see previous and future things; the events' pictures on it are good** (2026-12-28, the designer; E-0719, E-0720). Not yet accepted as final: the ways to look back and ahead are to be shown. Verbatim: "calendar: looks fine, but have to be able to see previous and future things. adding photo of the events is good."
 
 3395. **The year in review is designed later, on its own** (2026-12-28, the designer). E-0719's picture of it is set aside. Verbatim: "year in review needs its own thing later, we'll do that separatley"
+
+3404. **The new look screen becomes a screen for everything about who a unit is: looks, voice and the rest; to browse or to edit** (2026-12-28, the designer; E-0720). Its name is open ("a Look or Flavor or something screen"). Verbatim: "so new look should be a Look or Flavor or something screen. it covers looks, voice, etc." / "you can use it browse, or to edit" / "pls check v5 about the fields as well as new ones in v6 we might have".
+
+3405. **Of E-0720's screens, only this one is worked on now** (2026-12-28, the designer). Teaching, the lesson's end, the calendar and AI credit wait as drawn. Verbatim: "lets focus on just new look and calendar." / "acutally just new look".
