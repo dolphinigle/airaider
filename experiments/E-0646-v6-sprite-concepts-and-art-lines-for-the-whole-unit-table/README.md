@@ -125,3 +125,9 @@ The designer: "for enemy sprites and merc sprites how many are left to draw", th
 - **How:** `bulk.py pick 2`, `pick 3` .. `pick 6` (one more merc or thrall of each group a round), then `bulk.py draw 6` (on Codex, $0; 9 to 18 at once also worked in E-0654 and E-0705). Compare `bulk.py state` with the count above before drawing: a round skips people whose sheet exists. `python3 -B pause_at.py` (E-0654) shows how to pause without losing a picture.
 - **Room:** about 90 to 100 pictures a percent of the weekly limit, so about 70% for everything. *Claude's order, not ruled on:* mercs, enemies, thralls.
 - **On top:** the new combat thralls (E-0707), splash and sheet each, once the designer has seen the table.
+
+## What repeats (2026-12-28, D-1103 point 3238)
+
+Counted over all 6,164 people. Pillory in 90% of the melee mercs' work, a wooden charm in 39% of the spirit people's, the same wall in 43% of the ranged mercs'; bells on 331 people (5.4%, only 27 by trade); 46% rest curled up. The cause: `BUILD` in `grow.py` gave each building one narrow line, and no check looked over the whole cast.
+
+The new instructions: `work2.md` (the brief) and `work2.py` (`grow` makes the idea books `pool/work2.json`, about 120 a place and as many for practice; `pilot` wrote `work2-pilot.json`, 52 people). Each batch says how many are at the station and how many are out: half for fighters, three quarters for everybody else. In a sparse checkout set `OLD` to a full one. **Next, on the designer's word:** all people without a sheet, about 120 drawn pillory sheets, then the trades (six down to 10 each), the held bells, the rests, the new RPG jobs.

@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Round 3: the room as a box (picked), tiers 2 and 3 told apart at a glance, three ways: f materials, g materials and shape, h the tier's colour.  python3 walls.py -> prompts/tu-brewery-<f..h>.txt"""
+from options import HEAD, REF, END, POS, THINGS, BIG, O
+M2 = 'thick walls of big round honey-brown fieldstones set in a heavy dark timber frame, warm and rough, an earthen-red tiled floor'; M3 = 'walls of large smooth blocks of cold blue-grey stone with thin straight joints, a tall pointed window of blue leaded glass, a dark slate floor'
+WAY = {
+ 'f': ('The four rooms differ at a glance by the color and the material of their walls: yellow-brown wood, warm honey-brown round stones, cold blue-grey blocks, bright white brick.',
+   ['a small room with walls of yellow-brown logs and a plank floor; ', f'a sturdy room, {M2}; ', f'a proud room, {M3}; ', 'a splendid room with walls of bright white brick, dark polished hardwood pillars and thin gold trim, tall windows, a red carpet; ']),
+ 'g': ('The four rooms differ at a glance by their outline as well as by their walls: low and crooked, square and heavy, tall and pointed, tallest and grandest.',
+   ['a small, low room, its walls of yellow-brown logs only a little higher than the things in it, the log ends sticking out unevenly along the top; ', f'a square, heavy room, {M2}, a straight timber beam along the top of the walls; ', f'a tall room, {M3}, the walls rising into pointed gothic arches along the top; ', 'the tallest room, walls of bright white brick with dark polished hardwood pillars and thin gold trim, round arches and small golden finials along the top, tall windows, a red carpet; ']),
+ 'h': ("The four rooms differ at a glance by the one color of their cloth and paint: brown, green, blue, purple, large and plain on the upper half of the walls.",
+   ['a small room of logs and planks, a plain brown hide hung across the wall; ', 'a sturdy room of rough brown stone and timber, the upper half of the walls painted leaf green, a green rug; ', 'a proud room of neat grey stone blocks, wide deep blue cloth hung over the upper half of the walls, a slim leaded window, a blue rug; ', 'a splendid room of white brick and dark polished hardwood, rich purple cloth with gold trim over the upper half of the walls, tall windows, a purple carpet; '])}
+if __name__ == '__main__':
+    for k, (how, m) in WAY.items(): open(f'prompts/tu-brewery-{k}.txt', 'w').write('\n\n'.join([HEAD.format('Square'), O['c'][1]+' '+how, REF.format(O['c'][2]), '\n'.join(f'{p}: {a}{b}.' for p, a, b in zip(POS, m, THINGS)), BIG+END])+'\n')

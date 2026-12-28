@@ -2,7 +2,7 @@
 
 Pictures, sounds and packs of finished work, moved off this machine (D-1103 points 2305, 2644). They are plain files in the designer's Google Drive (dolphinigle@gmail.com), **`Archives/airaider/<set>/`**, under the same paths they had here. Texts, tables and scripts stay in their folders. Get files back with `python3 tools/art-archive/cold.py restore <set> --to <new folder> [--only <text in the path>]`; `show <set>` lists what is in one, `list` says where each set is. To add to it: the [cleanup](../.claude/skills/cleanup/SKILL.md) and [to-webp](../.claude/skills/to-webp/SKILL.md) skills. How it works: [tools/art-archive](../tools/art-archive/README.md).
 
-**Nothing new goes to Backblaze.** The older sets went to the private bucket there first and have moved to Drive, all but `v6-splash-sources` (21 of 85 bundles, 2026-12-28) and the first unit-art originals; `restore` finds a set wherever it is.
+**Nothing is in Backblaze alone any more (2026-12-28).** All of the bucket `airaider` (147.6 GB) is in Drive, every file compared by SHA-256, the three bundles of an interrupted run included; the designer may delete the bucket. Another project's bucket, if there is one, has not moved.
 
 | Set | What it holds | Was in | Local copy |
 |---|---|---|---|
@@ -21,3 +21,6 @@ Pictures, sounds and packs of finished work, moved off this machine (D-1103 poin
 | `v6-lines-2026-12` | A second copy of the text work of E-0684, every line a merc or thrall says: the kept lines with their spares, the refused ones, the readings, the old Prestige lines; one zip (a tar.zst inside), 47 MB. In Drive | `airaider-data/experiments/E-0684-*/raw` | all still here; the finished lines are in the repo, E-0684 `final/` |
 | `v5-unit-production` | The first merc and thrall production for v5, replaced by the v6 unit art (E-0508, E-0536, E-0548, E-0557); 145,660 files, 42.7 GB. In Drive. Take one with `--only <text in the path>` | `airaider-data/experiments/E-0508-*`, `E-0536-*`, `E-0548-*`, `E-0557-*` (`raw`) | gone; texts, tables and scripts stay, and so does `airaider-data/art-archive/e0508-merc` |
 | `fort-rooms-2026-12` | The original PNGs of the 404 accepted fort rooms of tiers 1 to 4 and their 34 front pieces (E-0691), outdoors still magenta; 438 files, 1.15 GB. In Drive | `airaider-data/experiments/E-0691-*/raw/final` | still here too; the game's copies are WebP in the assets repo, `v6/fort/rooms` |
+| `v5-merc-originals` | Uncut originals of the first merc production (E-0508, archived by E-0529); 3,209 files, 8.6 GB. In Drive | the first art archive (E-0508) | see `v5-unit-production` |
+| `v5-thrall-originals` | Uncut originals of the first thrall production (E-0530); 1,936 files, 5.2 GB. In Drive | the first art archive (E-0530) | see `v5-unit-production` |
+| `originals-6aa4156f` | A small early trial of the same originals; 16 files, 0.0 GB. In Drive | the first art archive (E-0529) | see `v5-unit-production` |
