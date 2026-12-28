@@ -492,6 +492,14 @@ All on Codex, free.
 - **Shown:** Taiga O (`new-taiga-o`, 15.1) and P (`-p`, 15.1); Marsh P (`new-marsh-p8`, 12.0). `new-taiga-j` to `-n` and `new-marsh-p1` to `-p7`, `-p9` not shown: tall plants, too plain, or a crown at the top edge.
 - **Possibly the same drift, accepted by the designer:** Tundra, Desert and Volcanic measure 11 to 12 at full size, the older full-size lands 15 to 31.
 
+### Round 57: the Taiga's snowy mountains, the Marsh without near mud (points 3365, 3366)
+
+- **Taiga:** the prompt had said "low, rounded blue mountains". With "like the Canadian Rockies" the range still stood low (its top at 200 to 306 units from the top; the concept's about 77) and the lake small, until the prompt gave the layout from top to bottom with a high horizon ("sky, an eighth of the picture; the mountains; foothills; still in the upper half the lake; then forest down to the foot of the rise"): 161 and 170. Style sheet `style-taiga3.png`, from the first concept picture.
+- **Hanging ferns at the front edge** (.6 to .7 of a person, `new-taiga-v`, not shown): cured by "one smooth, even, close-mown green ... only a thin fringe of very short grass, without ferns or leaves hanging over the earth".
+- **Marsh:** without the mud, water came up to the path with lily pads as wide as the path (`-p10` to `-p15`); calling it far below did not help. What works, as in the Taiga: a belt of forest at the foot of the rise, "straight behind the footpath lies only this forest", the water beyond it.
+- New: `plants.py` (three more readings of a crop near the bar), `askland.py` (one question on several pictures).
+- **Shown:** Taiga Y (`new-taiga-y`, detail 13.8, plants under .5) and W (`-w`, 12.5, plants .5 to .6; two first readings of .7 were not borne out by three more each); Marsh Q, R (`new-marsh-p17`, `-p18`, 11.5 and 11.2). A cheap look still calls the Marsh's nearest crowns fairly near (3 to 5 of 10): they are two to three path-widths across, a small tree's true size.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
