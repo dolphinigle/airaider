@@ -7081,3 +7081,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3558. **Hills and Tundra seasons; the Tundra is winter-like all year (2026-12-28, the designer; E-0700 round 76).** "while waiting, do: hills and tundra. tundra in particular need to be careflu, its the opposite wher its "winter vibe" all year long".
 
 3559. **Riverlands, Jungle, Savanna and Desert seasons go to full size (2026-12-28, the designer; E-0700 round 76).** "riverlands is accepted. openai it"; "jugnel and savanna too"; "desert too".
+
+3561. **Taiga U is picked; the Hills' and the Tundra's seasons are accepted and go to full size; next the Taiga's seasons (2026-12-28, the designer; E-0700 round 77).** "taiga U is good. next do the seasons. hills is fine. tundra is good too."; "ok openai hills and tundra, then just taiga left?"
