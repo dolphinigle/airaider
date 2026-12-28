@@ -601,7 +601,7 @@ Accepted (point 3272; E-0711). The working mock is the guide, for the page and f
   - The sides dim, the item flies into the person, the outcome plays: an injury is healed, the new half star pops in, the level bar fills; **where chance decides, all it can pick is seen and a light runs over it and stops;** a new attack is swung; a rerolled relic spins and becomes another; an exalt orb fills the free slot. They cheer, or are sad when a risky star goes down. A press skips to the end.
   - Selling asks with the general dialog, gold strips.
   - Item names in plain words ("Risky star", "Forget a skill", "Cooking book"); no answer on them yet.
-- **The orbs' icons:** blue with two arrows for reroll, golden with a plus for exalt (E-0670 `orb-0-0`, `orb-0-1`), here and on the relic page's two buttons. To draw some day: an icon for each half star of an item (FT-151).
+- **The orbs' icons:** blue with two arrows for reroll, golden with a plus for exalt (E-0670 `orb-0-0`, `orb-0-1`; accepted, point 3279), here and on the relic page's two buttons. To draw some day: an icon for each half star of an item (FT-151).
 - *In the mock only:* the stock, the odds and some training numbers; the lines above the screen (each item ready to use, luck).
 
 ### The fort's animations: notes for the v6 implementor
