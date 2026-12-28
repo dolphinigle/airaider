@@ -24,7 +24,16 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Result
 
-**Round 7 (point 3237): a merc on the page, bookmarks at the right or at the top; three paintings wait for the designer.** `merc-side-2`, `merc-top-2`, and with the bookmarks at the left (point 3240) `merc-left-2`: Portraits, Wolfkin men, Melee.
+**Round 8 (point 3245): bookmarks at the left; the painting `journal-left` and the mock in the same layout wait for the designer.**
+
+- **The painting:** the back ribbon is an arrow alone; a small seal with a magnifying glass says that the picture opens large.
+- **The mock follows the painting:** page marks at the left, a wide left page, the right page as wide as a 3:4 picture at 75% of the height; no title, no resource bar; one heading in place of the path; the old layout is `mock/round7/`.
+- **Zoom:** a press on the large picture opens it at the screen's full height; the arrows go to the next one on the page; Escape or a press closes it.
+- **The map lies over both pages** (*Claude's*); its list of kingdoms went, their names stand on the map.
+- **Enemies have the 16 styles as an index** (*Claude's*), 20 pictures a page in place of 128 tiny ones; elites and bosses carry their mark. Portraits have the 21 skills.
+- **Sharp large pictures** for 540 entries only (all Wolfkin men, the first of every section), because the page may hold 256 MB: `pick.mjs`, `mock/big.py`.
+
+**Round 7 (points 3237, 3240): a merc on the page; bookmarks at the right, the top or the left: left chosen (point 3245).** `merc-side-2`, `merc-top-2`, and with the bookmarks at the left (point 3240) `merc-left-2`: Portraits, Wolfkin men, Melee.
 
 - **The picture is a splash's own shape, 3:4** (unit-art.md), at 75% of the screen's height: 530 x 706 at the side, 520 x 694 (74%) at the top. The right page is only as wide as that needs (590 of 1672), the left page is wider.
 - **The index is the 21 skills** (*Claude's*), one short column with icons; the fighting styles stand inside Melee, Ranged, Magic and Spirit. The mock's index of 43 styles follows it.

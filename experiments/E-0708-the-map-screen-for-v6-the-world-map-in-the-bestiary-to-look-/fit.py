@@ -28,3 +28,6 @@ b, _ = page('merc-left', (1056, 9, 1614, 878), None, (1105, 706, 1572, 802), 22,
 for n, q in (('weapon-and-shield-1', (466, 127, 592, 281)), ('polearm-1', (466, 301, 592, 455)), ('polearm-3', (614, 301, 739, 455))):   # faces the painter had made too young: the true pictures
     w, h = q[2] - q[0], q[3] - q[1]; t = splash(n, max(h, round(w / .75) + 1)); t = t.crop(((t.width - w) // 2, 0, (t.width - w) // 2 + w, h)); m = Image.new('L', t.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 4, fill=255); b.paste(t, q[:2], m)
 b.save('raw/pics/merc-left-2.png')
+# the designer: left; the back ribbon is an arrow alone, a seal says the picture opens large. Two pieces of the edit left-3, the rest stays
+e = Image.open('raw/pics/left-3.png').convert('RGB'); b.paste(e.crop((245, 46, 431, 117)), (245, 46), soft((3, 3, 182, 67), (186, 71), 1.5)); m = Image.new('L', (62, 62), 0); ImageDraw.Draw(m).ellipse((1, 1, 60, 60), fill=255)
+b.paste(e.crop((1540, 664, 1602, 726)), (1534, 658), m.filter(ImageFilter.GaussianBlur(.8))); b.save('raw/pics/journal-left.png')
