@@ -12,9 +12,9 @@ BODY={'jarldom':('bara hunk musclegut bear','curvy voluptuous slender toned<musc
 'empire':('hunk bara lean hunk','curvy slender voluptuous mature'),
 'isles':('hunk bara mature bear','curvy voluptuous slender toned<muscular'),
 'tribes':('bara hunk bear bara','curvy slender voluptuous toned<muscular'),
-'bazaar':('hunk bara musclegut lean','curvy slender voluptuous curvy'),
-'woods':('hunk bara slender hunk','slender curvy voluptuous slender'),
-'throne':('hunk bara lean<musclegut hunk','curvy voluptuous slender curvy'),
+'bazaar':('hunk bara hunk<musclegut lean','curvy slender voluptuous curvy'),
+'woods':('hunk bara slender lean<hunk','slender curvy voluptuous slender'),
+'throne':('hunk bara musclegut hunk','curvy voluptuous slender curvy'),
 'horde':('bara hunk musclegut bara','curvy voluptuous slender thick')}
 NAME={'bara':'Muscular','musclegut':'Beefy','bear':'Burly'}; nm=lambda x:NAME.get(x,x.capitalize())
 def mark(k):
