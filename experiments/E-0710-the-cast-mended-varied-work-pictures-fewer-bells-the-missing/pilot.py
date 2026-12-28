@@ -6,9 +6,11 @@ ROWS = {i: {**x, 'id': i} for f in glob.glob(ME + '/rows/*.json') + glob.glob(ME
 import re
 for i, x in ROWS.items():   # splash.py finds his animal in "adult <animal> face"
     if i.startswith('wolfkin-man/') and not re.search(r"adult ([\w ]*?)(?:'s)? (?:face|head)", x['face']): a = re.search(r'\b((?:[a-z]+ )?(?:wolf|husky|fox|dog|hound|jackal|coyote))\b', x['face']).group(1); x['face'] = f"adult {a.replace('broad ', '')} head, " + x['face']
+NB = J(ME + '/body/final.json')['change']; ROWS.update({i: {**v['row'], 'id': i} for i, v in NB.items()})   # the new bodies, over every older round
 SPL = J(ME + '/pilot-splash.json')
 def line(i):
     t, r = i.split('/')
+    if i in NB: x = {k: v.replace('leather', 'hide') if isinstance(v, str) else v for k, v in NB[i]['splash'].items()}; return {**x, 'id': i, 'res': x.get('res', ''), 'ears': x.get('ears', '')}
     for f in sorted(glob.glob(ME + '/*/splash/*.json'), reverse=True):   # z-*.json, the mended ones, first
         if i in J(f): x = {k: v.replace('leather', 'hide') if isinstance(v, str) else v for k, v in J(f)[i].items()}; return {**x, 'res': x.get('res', ''), 'ears': x.get('ears', '')}
     for f in glob.glob(f'{EX}/E-0620-*/{t}-*/batches/*.json') + (glob.glob(EX + '/E-0614-*/batches/*.json') + glob.glob(EX + '/E-0619-*/batches/*.json') if t == 'wolfkin-man' else []) + glob.glob(f'{W7}/splash/tables/{t}.json'):

@@ -1,0 +1,16 @@
+{
+"mountains":{"year":"amb:mountains-frozen-north/plants","winter":"amb:mountains-frozen-north/greenskins"},
+"plains":{"year":"amb:settlement/spirits","winter":"amb:wilderness/greenskins"},
+"hills":{"year":"amb:settlement/ensorcelled-thralls","winter":"amb:wilderness/greenskins"},
+"forest":{"year":"amb:wilderness/gargoyles","winter":"amb:wilderness/unknown"},
+"taiga":{"year":"amb:wilderness/unknown","winter":"amb:wilderness/unknown"},
+"tundra":{"year":"amb:mountains-frozen-north/greenskins","winter":"amb:mountains-frozen-north/greenskins"},
+"jungle":{"year":"amb:otherworld/beasts","winter":"amb:otherworld/beasts"},
+"savanna":{"year":"amb:wastes/plants","winter":"amb:wastes/greenskins"},
+"desert":{"year":"amb:wastes/greenskins","winter":"amb:wastes/greenskins"},
+"riverlands":{"year":"amb:waterside/inquisitors","winter":"amb:ruins/slimes"},
+"waterside":{"year":"amb:waterside/insects","winter":"amb:waterside/insects"},
+"marsh":{"year":"amb:waterside/plants","winter":"amb:waterside/tribesmen"},
+"volcanic":{"year":"amb:wilderness/demons","winter":"amb:wilderness/demons"},
+"wasteland":{"year":"amb:ruins/soldiers","winter":"amb:ruins/soldiers"}
+}

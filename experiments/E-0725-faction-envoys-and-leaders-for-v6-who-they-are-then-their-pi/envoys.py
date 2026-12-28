@@ -58,11 +58,7 @@ def web(src,name,h,q):   # beside the page; made once
         if im.mode=='RGBA': im.putalpha(im.getchannel('A').point(lambda v:max(0,round((v-60)*255/195))))   # the painter leaves a faint haze round every cut-out
         im.thumbnail((9999,h)); im.save(o,quality=q)
     return name
-for k,name,*_ in F:
-    src=f'{RAW}/pics/envoy-{k}-bara.png'
-    if not os.path.exists(src): print('not drawn yet:',k); continue
-    a=web(src,f'{k}-bara.webp',1536,90); b=web(HERE+f'/../../docs/img/concept-art/factions/home-{name.lower().replace(" ","-")}.jpg',f'home-{k}.webp',900,82)
-    pil+=f'<figure><button style="background-image:url({b})" aria-label="Enlarge {name}"><img src="{a}" alt="{name}: {CON["pilot"][k]["who"]}" loading="lazy"></button><figcaption><b>{name}</b>{CON["pilot"][k]["who"]}</figcaption></figure>'
+for k,name,*_ in F: web(HERE+f'/../../docs/img/concept-art/factions/home-{name.lower().replace(" ","-")}.jpg',f'home-{k}.webp',900,82)
 cmp=''
 def stage(k,f,cap):   # the Embassy's slot, 1156 x 804: the home, the envoy at its bottom right
     global cmp
@@ -76,9 +72,15 @@ def place(k,f,cap):
     al,_,ar,_=A.crop((0,round(t+.2*h),im.width,round(t+.5*h))).getbbox(); z=TALL*804/h   # slot pixels to one of the picture's
     right=-((im.width-ar)*z+OUT*(ar-al)*z)/1156*100; top=TOP*100-t*z/804*100
     cmp+=f'<figure><button class="st pl" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img style="height:{im.height*z/804*100:.1f}%;top:{top:.1f}%;right:{right:.1f}%" src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
-for k,f,n in (('kingdom','envoy-kingdom-w2','The lady knight'),): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+for k,f,n in (('jarldom','envoy-jarldom-i3','Northern Jarldom A, furious'),('jarldom','envoy-jarldom-i2','Northern Jarldom B, a cold stare'),('throne','envoy-throne-i2','Dragon Throne'),('horde','envoy-horde-i1','Orc Horde')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
 new,cmp=cmp,''
-for k,f,n in (('kingdom','envoy-kingdom-g2','The knight'),('tribes','envoy-tribes-f8','The Wolfkin')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+for k,f,n in (('empire','envoy-empire-h1','Eastern Empire'),('isles','envoy-isles-h1','Southern Isles'),('bazaar','envoy-bazaar-h1','Catfolk Bazaar'),('woods','envoy-woods-h1','Elven Woods'),('kingdom','envoy-kingdom-g2','The knight'),('kingdom','envoy-kingdom-w2','The lady knight'),('tribes','envoy-tribes-f8','The Wolfkin')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+PIC={'kingdom':('envoy-kingdom-g2','Accepted'),'tribes':('envoy-tribes-f8','Accepted'),**{k:(f'envoy-{k}-h1','Accepted') for k in('empire','isles','bazaar','woods')},'jarldom':('envoy-jarldom-i3','New'),'throne':('envoy-throne-i2','New'),'horde':('envoy-horde-i1','New')}   # a picture beside its row
+bold=lambda t:re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',t); ctab=''
+for k,name,bg,ink in F:
+    c=CON['concepts'][k]; p=''
+    if k in PIC: p=f'<figure><button style="background-image:url(home-{k}.webp)" aria-label="Enlarge {name}"><img src="{web(f"{RAW}/pics/{PIC[k][0]}.png",PIC[k][0]+".webp",1536,90)}" alt="{name}"></button></figure><small>{PIC[k][1]}</small>'
+    ctab+=f'<tr><th scope="row" style="--c:{bg};--t:{ink}">{name}{p}</th>'+''.join(f'<td>{bold(c[x])}</td>' for x in('who','message','clothes','bearing','bara'))+'</tr>'
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and a table of which body types every faction gets, with the counts beside the wanted mix.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -93,7 +95,8 @@ h1,h2,h3{{font-family:Alegreya,serif;line-height:1.1;margin:0}}h1{{font-size:cla
 p{{max-width:66ch;margin:10px 0 0}}
 section{{background:var(--c);color:var(--t);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,1.4fr);gap:12px 32px;align-items:center;padding-block:20px}}h4{{font:700 25px/1.1 Alegreya,serif;margin:0}}.job p{{margin:6px 0 0}}.gs{{display:grid;gap:10px}}
 section h2{{display:flex;align-items:center;gap:14px}}section img{{flex:none;object-fit:contain}}
-table{{border-collapse:collapse;font-size:17px}}thead th{{font:700 20px/1.2 Alegreya,serif;text-align:left;padding:6px 10px}}.wide{{padding:0 max(5vw,16px);overflow-x:auto}}.bod{{width:100%;min-width:900px}}.bod tbody th{{background:var(--c);color:var(--t);text-align:left;padding:9px 14px;font:700 18px/1.2 Alegreya,serif;white-space:nowrap}}td{{padding:9px 10px;border-bottom:1px solid var(--w)}}.e{{padding-left:22px!important}}td.new{{background:var(--p);color:var(--on);font-weight:700}}td small{{display:block;font-size:14px;font-weight:500}}.n{{width:100%;max-width:460px;font-variant-numeric:tabular-nums}}.n th{{font:500 17px/1.3 "Alegreya Sans",sans-serif;padding:7px 10px 7px 0;text-align:left}}.n thead th{{font-weight:700}}.n td,.n thead th+th{{text-align:right}}.n tbody th{{border-bottom:1px solid var(--w)}}
+table{{border-collapse:collapse;font-size:17px}}thead th{{font:700 20px/1.2 Alegreya,serif;text-align:left;padding:6px 10px}}.wide{{padding:0 max(5vw,16px);overflow-x:auto}}.bod{{width:100%;min-width:900px}}.bod tbody th{{background:var(--c);color:var(--t);text-align:left;padding:9px 14px;font:700 18px/1.2 Alegreya,serif;white-space:nowrap}}td{{padding:9px 10px;border-bottom:1px solid var(--w)}}.e{{padding-left:22px!important}}td.new{{background:var(--p);color:var(--on);font-weight:700}}td small{{display:block;font-size:14px;font-weight:500}}.con{{min-width:1080px;width:100%}}.con td{{vertical-align:top;padding:16px 12px;line-height:1.4}}.con tbody th{{width:168px;vertical-align:top;background:var(--c);color:var(--t);text-align:left;padding:14px;font:700 19px/1.2 Alegreya,serif}}.con thead th{{padding:6px 12px}}.con td:nth-child(3){{width:23%}}.con td:nth-child(4){{width:26%}}.con figure{{margin-top:10px}}.con small{{display:block;font:500 15px/1.3 "Alegreya Sans",sans-serif;margin-top:5px}}.con tbody tr+tr th{{border-top:3px solid var(--bg)}}
+.n{{width:100%;max-width:460px;font-variant-numeric:tabular-nums}}.n th{{font:500 17px/1.3 "Alegreya Sans",sans-serif;padding:7px 10px 7px 0;text-align:left}}.n thead th{{font-weight:700}}.n td,.n thead th+th{{text-align:right}}.n tbody th{{border-bottom:1px solid var(--w)}}
 main{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
 figure{{margin:0}}figure button{{display:block;width:100%;aspect-ratio:3/4;padding:0;border:0;border-radius:8px;overflow:hidden;background-size:cover;background-position:center;cursor:zoom-in}}figure img{{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}}figcaption b{{display:block;font:700 22px/1.2 Alegreya,serif;margin-top:10px}}
 .pics{{padding:0 max(5vw,16px) 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px}}@media(max-width:700px){{.pics{{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}}}}
@@ -104,15 +107,15 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
-<header><h3>New: the lady knight</h3><p>The same concept as the knight. Click to enlarge.</p></header>
+<header><h3>New: the Jarldom, the Dragon Throne and the Orcs</h3><p>Click to enlarge.</p></header>
 <div class="pics two">{new}</div>
+<header><h3>The nine bara men: the concepts</h3><p>The women follow the same concepts afterwards.</p></header>
+<div class="wide"><table class="con"><thead><tr><th></th><th>Who he is</th><th>Caught in the middle of</th><th>Clothes</th><th>Bearing</th><th>This man</th></tr></thead><tbody>{ctab}</tbody></table></div>
 <header><h3>The bodies, locked</h3><p>Four men and four women from each faction, set against our body mix.</p></header>
 <div class="wide"><table class="bod"><thead><tr><th></th><th colspan="4" class="e">Men</th><th colspan="4" class="e">Women</th></tr></thead><tbody>{tab}</tbody></table></div>
 <main><div><h3>36 men</h3>{counts('man')}</div><div><h3>36 women</h3>{counts('woman')}</div></main>
-<header><h3>Accepted: the knight and the Wolfkin</h3><p>Click to enlarge.</p></header>
+<header><h3>Accepted: seven of the 72</h3><p>Click to enlarge.</p></header>
 <div class="pics two">{cmp}</div>
-<header><h3>The pilot: one bara man from each</h3><p>Each stands in front of his faction’s home. Click one to enlarge.</p></header>
-<div class="pics">{pil}</div>
 <header><h3>The nine concepts</h3></header>
 {rows}
 <header><h3>The Kingdom’s eight, a first draft</h3></header>
