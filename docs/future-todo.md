@@ -1386,5 +1386,6 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
 **Status:** on hold until the designer has added more epithets (point 3320); the pilot is liked, 35 of today's list are left · **Reported:** 2026-12-28 (D-1103 point 3297)
 
-- **50 main events and 4 small news items (points 3297, 3305):** epithets.md "For the event writer". Read it first: the deed is the trigger, {A} can be a man or a woman, a merc or a thrall, and the story works with any name. Work: E-0553 `epithets.py`.
+- **Two main events for every epithet both can earn, one merc's and one thrall's (point 3343), one for the others, and 4 small news items (points 3297, 3305):** epithets.md "For the event writer". Read it first: the deed is the trigger, {A} can be a man or a woman, and the story works with any name.
+- **The pilot's shared main events were written to fit both,** so each becomes the merc's or the thrall's (whichever its stories suit) and the other one is written new. `epithets.py` still tells its writer "true for both": change that first. Work: E-0553 `epithets.py`.
 - **No reward (point 3322).** The 43 older nickname events are out of the final list (kept in E-0553 `table/tiers/taken-out.jsonl`).

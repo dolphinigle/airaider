@@ -69,13 +69,13 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 **Wait until the list is full (point 3320).** The counts below are for the first 18.
 
-- **Two kinds of event (point 3305).** *The main event:* once a game, the first time anybody earns an epithet of that kind. *The small news:* a line in the newspaper, only for the four epithets that several people can earn, each time somebody after the first earns it. **One of each is enough:** one main event an epithet, one small news item a repeatable epithet.
+- **Two kinds of event (point 3305).** *The main event:* once a game, the first time anybody earns an epithet of that kind. *The small news:* a line in the newspaper, only for the four epithets that several people can earn, each time somebody after the first earns it. **How many of each:** one main event for a merc and one for a thrall where both can earn it (point 3343), else one; one small news item a repeatable epithet.
 - **No reward (point 3322):** an epithet's event has no effect; the epithet is the prize.
 - **The trigger is the deed itself.** {A} is the person who did it. The story may use what the deed and "What is also true" say, and nothing else: which quest, land, boss, squadmates, building or season it was changes from game to game.
 - **{A} can be a man or a woman.**
-- **{A} is a merc or a thrall, and the two are different stories.** A merc is one of the company: praised at the table, proud of the name. A thrall is a captive who serves it: the name comes from people who own them. An event for one of the 16 shared deeds must read rightly for both, or have a merc version and a thrall version. *Claude's:* where the story turns on being free or being owned, write two.
+- **{A} is a merc or a thrall, and the two are different stories.** A merc is one of the company: praised at the table, proud of the name. A thrall is a captive who serves it: the name comes from people who own them. **So every epithet that both can earn has two main events, one for a merc and one for a thrall (point 3343)**, the twenty years' ones too; the game shows the one that fits the person. One that only a merc or only a thrall can earn has one.
 - **The event is where the company gives {A} the name,** so the story must work with any name.
-- **How many:** 17 main events (one for level 21, whatever the skill), and for twenty years one for each of the 24 personalities and one for each of the 9 peoples (point 3297): 50. Small news: 4 (Late Bloomer, Master of a skill, the Genius, twenty years).
+- **How many, by today's list:** 16 shared deeds × 2 (level 21 is one deed, whatever the skill), the Rental and Could Have Run one each; twenty years for each of the 24 personalities and 9 peoples × 2 (points 3297, 3343): 100. Small news: 4 (Late Bloomer, Master of a skill, the Genius, twenty years). The list is being added to, so count again before writing.
 - **Twenty years:** the story is about who {A} is, never about age or long service (the rule below).
 - The rules of event writing: [prompts.md](prompts.md) "Writing events"; the design of events: [events.md](events.md).
 

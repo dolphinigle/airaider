@@ -70,7 +70,7 @@ def drawn():  # every tier-up event with its picture: the kept ones, the demo's,
     import json as J; F = '/mnt/work/airaider-events/pics/'; s = ''; n = 0; last = ''; os.makedirs('raw/tiers/page/e', exist_ok=True)
     for i in sorted(ALL, key=lambda i: (NAME[i[:5] + '-2'][0], i)):
         b, k = i.split('-'); r = ALL[i][2]; name = f'{b}t{k}-3'; f = next((x for x in (f'raw/tiers/all/pics/{name}.png', F + name + '.webp') if os.path.exists(x)), None)
-        if not f: print('no picture yet', name); continue
+        if not f or os.environ.get('ONLY') and name not in os.environ['ONLY'].split(): print('no picture yet', name); continue
         o = f'raw/tiers/page/e/{name}.jpg'
         if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(f): m = Image.open(f).convert('RGB'); m.thumbnail((1152, 768)); m.save(o, 'JPEG', quality=84)
         m = Image.open(o); n += 1
