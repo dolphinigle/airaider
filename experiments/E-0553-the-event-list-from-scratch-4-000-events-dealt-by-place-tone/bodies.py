@@ -91,7 +91,7 @@ def run(a, b):
 def lead(r):  # which main person is {A}
     a = (r.get('names') or {}).get('A'); return next((k for k, q in enumerate(r['people']) if a and a in q[0] or '{A}' in q[0]), 0)
 def must(i, r): return {lead(r): MUST[i]} if i in MUST and MUST[i] in SH[r['people'][lead(r)][2]] else {}
-def got(): return {i: v for f in sorted(glob.glob(O + 'b[0-9]*.json')) for i, v in json.load(open(f)).items()}
+def got(): return {i: v for f in sorted(glob.glob(O + "b[0-9]*.json")) for i, v in json.load(open(f)).items()}  # b900: the last mends (Mature women without any sign of age; two men recast), they win
 def count():
     P = rows(); H = got(); print(len(H), 'of', len(P), 'concepts; descriptions changed', sum(bool(v[1]) for v in H.values()))
     C = collections.defaultdict(collections.Counter); X = collections.defaultdict(collections.Counter)
