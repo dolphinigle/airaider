@@ -439,6 +439,14 @@ All on Codex, free.
 - Mended after the first take: water or lava out of the middle, peaks and pillars cut off at the top lowered, boulders, trunks and one tall rock cluster on the near rise. "Slim trunks" had to be asked twice; bubbles had to be asked for as "fat, glossy, with clear highlights" to be seen.
 - **Waiting on the designer:** the pick for Marsh, Tundra, Volcanic, and a yes to Desert E; then $0.36 each. Marsh: `plane.py`; Volcanic and Marsh need a sky of their own in the scene.
 
+### Round 51: the art style put right, four lands from scratch (points 3309 to 3311)
+
+- **What was wrong, measured with `stylelook.py` (new; how a picture is drawn, two cheap reads):** the witch marshes read anime 1 to 3 and grit 6 to 7 of 10, from their FIRST drawing on; the flower marsh, Savanna and Waterside read 8 to 9 and 2 to 3. Cause: "eerie", "black mud", "clawing" pull the painter to western dark fantasy when the style stands last; edits then add grit (Savanna, before its paid drawing: 8).
+- **The cure:** the style line stands FIRST, with "Big, simple, clean shapes with smooth surfaces" in place of "Richly detailed"; the mood is told by things and jewel colours, shadows deep teal and indigo, never black. A second picture attached for the style (`new-marsh-k`) gave no more than the words alone.
+- **Drawn from scratch, a fault is answered with a new drawing, not an edit** (points 3310, 3311).
+- Shown: Marsh F (`new-marsh-l`), G (`-n`); Tundra F (the old one), G (`new-tundra-k`), H (`-n`), low land green in summer; Desert F (`new-desert-h`), G (`-i`); Volcanic C, E, F (old) and G (`new-volcanic-l`).
+- **Waiting on the designer:** the pick for each land; then $0.36 each.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
