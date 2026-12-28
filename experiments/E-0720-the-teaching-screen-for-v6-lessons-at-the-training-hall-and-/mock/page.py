@@ -11,7 +11,7 @@ d, y = O + 'year/', glob.glob('../E-0722-*')[0] + '/raw/year/'; shutil.rmtree(d,
 for f in ('style.css', 'game.js', 'data.js', 'mw.woff2'): shutil.copy(y + f, d)
 for i in range(3): open(f'{d}p{i}.js', 'w').write('Object.assign(window.PK??={},' + json.dumps({f[:-5]: 'data:image/webp;base64,' + base64.b64encode(open(y + 'i/' + f, 'rb').read()).decode() for f in F[i::3]}) + ');')
 open(d + 'index.html', 'w').write(open(y + 'index.html').read().replace('<script src="data.js">', ''.join(f'<script src="p{i}.js"></script>' for i in range(3)) + '<script src="data.js">'))
-P = [(f'old-{i}', f'{R26}old-papers-{i}.png') for i in (1, 2, 3, 4)] + [(f'office-{i}', f'{R26}office-{i}.png') for i in (1, 2, 3)] + [('two-musts', R26 + 'two-musts.png'), ('special-must', '../../docs/img/concept-art/special-edition-guide/8-front-with-a-raid.jpg')] + [('week', 'raw/pics/week-lesson-2.png'), ('cal-1', 'raw/pics/calendar-1.png'), ('cal-2', 'raw/pics/calendar-2.png'), ('credit-1', R9 + 'credit-1v2.png'), ('credit-2', R9 + 'credit-2.png'), ('credit-3', R9 + 'credit-3.png')]
+P = [(f'old-{i}', f'{R26}old-papers-{i}.png') for i in (1, 2, 3, 4)] + [(f'office-{i}', f'{R26}office-{i}.png') for i in (1, 2, 3)] + [('two-musts', R26 + 'two-musts-2.png'), ('special-must', '../../docs/img/concept-art/special-edition-guide/8-front-with-a-raid.jpg')] + [('week', 'raw/pics/week-lesson-2.png'), ('cal-1', 'raw/pics/calendar-1.png'), ('cal-2', 'raw/pics/calendar-2.png'), ('credit-1', R9 + 'credit-1v2.png'), ('credit-2', R9 + 'credit-2.png'), ('credit-3', R9 + 'credit-3.png')]
 for n, f in P:
     if os.path.exists(f): Image.open(f).convert('RGB').save(O + n + '.jpg', quality=92)
     else: print('missing', f)
