@@ -104,7 +104,7 @@ Godot glides from the old values to the new over a few seconds, so nothing ever 
 | Sandstorm | brown-yellow, no clouds | thick, brown | sand flying sideways | flags stretched |
 | Ashfall | dark red-grey | some, grey | slow ash, a few embers | ash puffs |
 
-The snowy fort and snowy land show in winter only, so snow falls only in winter; in the Wasteland never: its winter is frost and ice (pt 3333). Countries' weathers: E-0700 `lands.txt`, a draft.
+The snowy fort and snowy land show in winter only, so snow falls only in winter; in the Wasteland never: its winter is frost and ice (pt 3333), though its fort has the winter roofs (pt 3535). Countries' weathers: E-0700 `lands.txt`, a draft.
 
 ## What Godot has for it
 

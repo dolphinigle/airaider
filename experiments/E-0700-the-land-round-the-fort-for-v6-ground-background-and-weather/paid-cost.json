@@ -2536,5 +2536,221 @@
    "total_tokens": 3694
   },
   "usd": 0.0718
+ },
+ {
+  "id": "paid-plains-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1709,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 209
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3664
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-plains-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1701,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 201
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3656
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-forest-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1699,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 199
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3654
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-plains-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1718,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 218
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3673
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-forest-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1706,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 206
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3661
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-forest-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1694,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 194
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3649
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-plains-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1702,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 202
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3657
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-plains-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1702,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 202
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3657
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-plains-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1716,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 216
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3671
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-forest-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1724,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 224
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3679
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-forest-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1737,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 237
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3692
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-forest-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1724,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 224
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3679
+  },
+  "usd": 0.0718
  }
 ]
