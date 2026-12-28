@@ -1388,7 +1388,7 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
 ## FT-163: v6: the epithet events
 
-**Status:** open, next after FT-128's stories · **Reported:** 2026-12-28 (D-1103 point 3297)
+**Status:** on hold until the designer has added more epithets (point 3320); the pilot is liked, 35 of today's list are left · **Reported:** 2026-12-28 (D-1103 point 3297)
 
 - **50 main events and 4 small news items (points 3297, 3305):** epithets.md "For the event writer". Read it first: the deed is the trigger, {A} can be a man or a woman, a merc or a thrall, and the story works with any name. Work: E-0553 `epithets.py`.
 - **To clear up:** the 43 nickname events already in the final list (E-0553 `one.jsonl`: a 5★ skill 21, mastering a skill at level 20 21, twenty years 1) were written for the older epithets.

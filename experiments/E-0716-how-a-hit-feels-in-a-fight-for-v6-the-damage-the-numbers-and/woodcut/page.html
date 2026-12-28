@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Woodcut crit, live</title>
+<meta name="claude:search" content="A live test for Fort Misfits, a fantasy management game: a critical hit turns the whole fight scene into a woodcut print for a blink with a screen filter, on the game's own background and sprites.">
+<style>body{margin:0;background:#1d1611;color:#f3e7cf;font:17px/1.45 system-ui,sans-serif}nav{display:flex;gap:6px;flex-wrap:wrap;padding:10px 12px;align-items:center}button{font:inherit;color:inherit;background:#33271e;border:1px solid #5b4632;border-radius:8px;padding:7px 13px;cursor:pointer}button[aria-pressed=true],#hit{background:#f0b94a;color:#20160e}#w{position:relative;aspect-ratio:16/9;max-width:min(100%,calc((100vh - 70px)*16/9));margin:auto;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}</style></head><body>
+<nav><button id="hit">Hit</button><button id="slow" aria-pressed="false">Slow motion</button><button id="hold" aria-pressed="false">Hold the print</button><span style="margin-left:14px">The place cut by</span><button data-a="twin" aria-pressed="true">the artist</button><button data-a="script" aria-pressed="false">a script</button></nav>
+<div id="w"><canvas id="a" width="1600" height="900"></canvas><canvas id="b" width="1600" height="900"></canvas></div>
+<script>
+const SRC=/*IMG*/,BOX=/*BOX*/,I={},W=1600,Hh=900,G=800,X=[1010,520];
+const $=i=>document.getElementById(i),gl=$('a').getContext('webgl',{preserveDrawingBuffer:true}),c=$('b').getContext('2d'),S=Object.assign(document.createElement('canvas'),{width:W,height:Hh}),s=S.getContext('2d');
+const sh=(t,x)=>{const o=gl.createShader(t);gl.shaderSource(o,x);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o};
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;varying vec2 v;void main(){v=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}'));
+gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`precision highp float;varying vec2 v;uniform sampler2D u,m;uniform float t,seed;uniform vec2 hit;const vec2 R=vec2(1600.,900.);
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+void main(){vec2 p=v*R;vec4 o=texture2D(u,v);float ink=1.-smoothstep(.36,.60,dot(texture2D(m,v).rgb,vec3(.3333)));
+ vec2 q=p-hit;float r=length(q*vec2(1.,1.25)),g=atan(q.y,q.x)*13.,k=floor(g),f=abs(fract(g)-.5)*2.,start=430.+h(vec2(k,seed))*380.;
+ ink=max(ink,step(f,clamp((r-start)/620.,0.,.62)*step(.35,h(vec2(k,3.)))));
+ ink*=.93+.07*step(.12,n(p/2.2));vec3 im=mix(vec3(.945,.885,.755)-.045*n(p/2.5)-.04*n(p/70.),vec3(.095,.07,.055),ink);gl_FragColor=vec4(mix(o.rgb,im,t),1.);}`));
+gl.linkProgram(pr);gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+for(const unit of[1,0]){gl.activeTexture(gl.TEXTURE0+unit);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());for(const[k,x]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,x)}
+
+const un=k=>gl.getUniformLocation(pr,k),uT=un('t'),uH=un('hit'),uS=un('seed');let art='twin';
+// a sprite standing on the ground: scale k, feet at y, its idle box centred on x
+const put=(g,k,x,y,z,o={})=>{const m=I[k],b=BOX[k],r=BOX[o.like||k],cx=(r[0]+r[2])/2;g.save();g.translate(x,y);g.rotate(o.rot||0);if(o.flip)g.scale(-1,1);g.fillStyle='#0006';if(!o.air){g.beginPath();g.ellipse(0,2,(r[2]-r[0])*z*.42,13,0,0,7);g.fill()}g.filter=o.filter||'none';g.drawImage(m,-cx*z,-b[3]*z,m.width*z,m.height*z);g.restore()};
+const brush=(g,q)=>{g.save();g.translate(860,470);g.rotate(-.12);g.fillStyle='#b3160f';g.beginPath();const N=46,A=-1.95,B=A+3.05*q;let r1=370;for(let i=0;i<=N;i++){const u=A+(B-A)*i/N;g.lineTo(Math.cos(u)*r1*.86,Math.sin(u)*r1)}for(let i=N;i>=0;i--){const u=A+(B-A)*i/N,th=Math.sin(Math.PI*Math.pow(i/N,.75))*105*(1+.12*Math.sin(i*2.3));g.lineTo(Math.cos(u)*(r1-th)*.86,Math.sin(u)*(r1-th))}g.fill();for(let i=0;i<34;i++){const u=B-.5+((i*37)%50)/60,d=r1+20+((i*53)%190)*q,z=2+(i*7)%11;g.beginPath();g.ellipse(Math.cos(u)*d*.9,Math.sin(u)*d,z*1.7,z*.8,u+1.2,0,7);g.fill()}g.restore()};
+const num=(g,z,al)=>{g.save();g.globalAlpha=al;g.translate(1190,250);g.rotate(-.1);g.scale(z,z);g.textAlign='center';g.lineJoin='round';for(const[t,f,y,col]of[['96',210,0,'#c81e14'],['CRIT',74,-172,'#17100c']]){g.font='900 '+f+'px Georgia,serif';g.lineWidth=f/9;g.strokeStyle=col=='#17100c'?'#f3e5c4':'#17100c';if(t=='96'){g.lineWidth=f/5.5;g.strokeStyle='#f3e5c4';g.strokeText(t,0,y);g.lineWidth=f/11;g.strokeStyle='#17100c'}g.strokeText(t,0,y);g.fillStyle=col;g.fillText(t,0,y)}g.restore()};
+// a waiting fighter in ink: dark parts black, light parts paper, the middle in cut lines (in the game: the sprite's own shader)
+const inkSprite=im=>{const k=Object.assign(document.createElement('canvas'),{width:im.width,height:im.height}),g=k.getContext('2d');g.drawImage(im,0,0);const d=g.getImageData(0,0,k.width,k.height),a=d.data;for(let i=0;i<a.length;i+=4){const L=(.3*a[i]+.59*a[i+1]+.11*a[i+2])/255,x=(i/4)%k.width,y=(i/4/k.width)|0,f=Math.abs(((x*.55+y)/7)%1-.5)*2,v=L<.27||(L<.5&&f<(.55-L)*3.4)?0:255;a[i]=a[i+1]=a[i+2]=v;a[i+3]=a[i+3]>110?255:0}g.putImageData(d,0,0);return k};
+const M=Object.assign(document.createElement('canvas'),{width:W,height:Hh}),mm=M.getContext('2d');
+const people=(g,f)=>{for(const[k,x,z]of[['b1',190,.8],['b2',410,.8],['b3',1440,.74]]){const o=I[k];if(f)I[k]=f(o);put(g,k,x,G,z);I[k]=o}};
+const cutPrint=()=>{const r=I[art];mm.filter='none';mm.drawImage(r,0,0,W,W*I.room.height/I.room.width);people(mm,inkSprite);gl.activeTexture(gl.TEXTURE1);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,M);gl.activeTexture(gl.TEXTURE0);gl.uniform1i(un('m'),1);gl.uniform1i(un('u'),0)};
+let slow=0,hold=0,T0=-1e9;const ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+function draw(ms){ // the blow: 0 wind-up, 260 contact, 260-680 the print held, 680-930 colours flow back, 1500 done
+ const on=ms>=0&&ms<1500,hitT=on&&ms>=260,pr1=hitT?(ms<680?1:1-ease((ms-680)/250)):0,back=ms>1150?1-ease((ms-1150)/350):1,kb=hitT?ease((ms-260)/170)*back:0,shake=hitT&&ms<420?9*(1-(ms-260)/160):0;
+ s.setTransform(1,0,0,1,0,0);{const k=s.createLinearGradient(0,0,0,620);k.addColorStop(0,'#3d4a72');k.addColorStop(1,'#d9a07c');s.fillStyle=k;s.fillRect(0,0,W,Hh)}s.drawImage(I.room,0,-0,W,W*I.room.height/I.room.width);people(s);
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,S);gl.uniform1f(uT,pr1);gl.uniform2f(uH,X[0],X[1]);gl.uniform1f(uS,1);gl.drawArrays(gl.TRIANGLES,0,3);
+ c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,W,Hh);c.translate(Math.sin(ms)*shake,Math.cos(ms*1.7)*shake);
+ const flash=hitT&&ms<330;put(c,hitT&&back>.3?'foe1':'foe0',1090+kb*120,G-Math.sin(kb*3)*18,.95,{rot:kb*.2,filter:flash?'brightness(6)':'none'});
+ const o=!on||ms>1150?'orc0':ms<260&&I.orc1?'orc1':'orc2';put(c,o,o=='orc2'?800:o=='orc1'?690:660,G,1.02,{like:o=='orc2'?'orc2':o});
+ if(hitT&&ms<930){c.globalAlpha=ms<680?1:1-(ms-680)/250;brush(c,ease((ms-230)/90));c.globalAlpha=1}
+ if(hitT&&ms<1400)num(c,1+.7*(1-ease((ms-260)/130)),ms>1200?1-(ms-1200)/200:1);
+ $('w').style.transform=shake?`translate(${Math.sin(ms*2)*shake/3}px,0)`:''}
+let busy=0;function run(){if(hold){draw(500);busy=0;return}const m=(performance.now()-T0)/(slow?5:1);draw(m);if(m<1500)requestAnimationFrame(run);else busy=0}
+const go=()=>{T0=performance.now();if(!busy){busy=1;run()}};
+$('hit').onclick=()=>{hold=0;$('hold').setAttribute('aria-pressed',false);go()};$('slow').onclick=e=>{slow=!slow;e.target.setAttribute('aria-pressed',!!slow);go()};$('hold').onclick=e=>{hold=!hold;e.target.setAttribute('aria-pressed',!!hold);draw(hold?500:-1)};
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{pick(b.dataset.a);document.querySelectorAll('[data-a]').forEach(x=>x.setAttribute('aria-pressed',x===b));hold?draw(500):go()});
+Promise.all(Object.entries(SRC).map(([k,u])=>new Promise(r=>{const i=new Image;i.onload=()=>{I[k]=i;r()};i.src=u}))).then(()=>{cutPrint();draw(-1);window.ready=1;window.pick=a=>{art=a;cutPrint()};window.at=draw;setTimeout(go,900)});
+</script></body></html>

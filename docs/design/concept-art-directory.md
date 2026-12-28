@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 14 | 0 | 102 | 12 | 13 | 38 | 179 |
+| 11 | 0 | 105 | 12 | 13 | 38 | 179 |
 
 ## Starting the game
 
@@ -109,9 +109,9 @@
 | Done | Who to send | The squad, the win and injury chance, the unit list on paper | `screens/quest-2-assignment.jpg` | Redone with less on it (pt 2993, E-0697) | Board.tsx:489 |
 | Done | Battle items for the squad | A panel over the unit list: the three mercs and their items, to try and swap; what only they can carry, what anyone can | `screens/quest-5-battle-items.jpg` | Accepted (pt 2993, E-0697) | Board.tsx:362 |
 | Done | Filling a side quest | The unit selector slides in over the board: who can go and what each earns | `screens/quest-6-side-quest.jpg` | Accepted (pt 3024, E-0698); captives and goods in its working mock | Fetch.tsx:63, 224 |
-| **To do** | Leaving on a quest | The squad shouts, marches off, the SENT stamp |  | Wanted (pt 3308); with the squad on the map | present/Briefing.tsx:92 |
+| Done | Leaving on a quest | The squad shouts, marches off, the SENT stamp | `screens/quest-7-shout.jpg`, `screens/quest-8-march.jpg` | Accepted (pt 3324, E-0717) | present/Briefing.tsx:92 |
 | Done | World map, whole screen | The painted land with nine factions' countries, the fort, the quests | `world/world-map.jpg`, `journal-guide/08-map.jpg` | The map: pt 3208, E-0704, world-map.md. Its screen is a chapter of the journal, the mock is the guide (pt 3251, E-0708). Only to look around, no quests; the Zoo opens it | Map.tsx:154 |
-| **To do** | The squad on the map | Small figures walking out and home again |  | Wanted (pt 3308); with leaving on a quest | Map.tsx:208 |
+| Done | The squad on the map | Small figures walking out and home again | `screens/quest-9-on-the-map.jpg` | Accepted (pt 3324, E-0717); the way home is the same walk turned round | Map.tsx:208 |
 
 ## During a quest
 
@@ -186,7 +186,7 @@
 | Done | A merc's page | Everything about one | `merc/unit-page-1-merc.jpg`, `merc/unit-page-2-merc-with-everything.jpg` |  | Merc.tsx:552 |
 | Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg`, `merc/unit-page-4-thrall-with-everything.jpg` |  |  |
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg`, `merc/unit-page-6-captive-wolfkin.jpg` |  | Merc.tsx:455 |
-| **To do** | Roster | Everybody in one list, by any skill; mercs and thralls |  | In the making (E-0715) | Roster.tsx:133 |
+| Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 8 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
 | Later | Relations | Family, friends, rivals, lovers, what they think of each other |  | Left out of the unit page for now. Later, together as one company history (pt 2879) | Relations.tsx:41 |
 | Later | Memories | One unit's own story, entry by entry |  | Later, together as one company history (pt 2879) | Chronicle.tsx:27 |
 | Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |

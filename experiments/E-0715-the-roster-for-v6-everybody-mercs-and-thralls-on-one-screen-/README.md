@@ -2,10 +2,10 @@
 id: E-0715
 title: "The Roster for v6: everybody, mercs and thralls, on one screen (concept art)"
 date: 2026-12-28
-status: running
+status: done
 type: lab
 question: What does the screen with everybody in the company, mercs and thralls, look like in v6?
-verdict:
+verdict: "Accepted (D-1103 point 3314): rows with every fact in one column, the highlighted person with the whole splash at the right; one painting for the look, corrected by code, and a clickable mock for the rest"
 decisions: [D-1103]
 commit:
 ---
@@ -42,3 +42,10 @@ Code `mock/play/`; `mock/pack.py` makes `raw/page/`, `mock/bundle.py` `raw/out/`
 **Round 5 (point 3306): the painter tries.** `art2.py` writes the brief: the mock's facts, our interface concept in seven lines (ui-language.md principles 1, 12 to 14; woodcuts.md), eight of our screens, the splash, the faces and icons; `draw.sh` with a line of `jobs2.txt` (Codex, 1672 x 941, $0, 3 minutes; the tool takes five pictures at most). On the page the paintings are the first buttons, the mock beside them (`mock/play/paint.js`).
 - **free-1**, the mock attached: prettier, and still the mock's table of boxes (the attached layout is copied); one skill missing (Dorot), some strips of the wrong kind, no hurt marks, the splash's boots under the name plate.
 - **free-2**, the same facts in words only, no mock attached, eight people, and one strong idea asked for.
+
+**Corrected (point 3313).** The designer's word came on the first painting: good, but for the traits (they began after the last skill, so at another place on each row) and the name plate over the splash.
+- **Repainting loses as much as it mends:** free-1b put the traits in one column (x 929 to 934 on all ten rows) and dropped the card's attributes, skills and workplace; free-1c brought them back, squashed the splash and broke Thessa's row.
+- **So `join.py` joins the good parts** -> `raw/pics/joined.png`: the rows of free-1b, the facts of free-1, the real splash whole at 3:4 with the mock's band (level, name, stars, race, gender, workplace), one row of stars a skill, the game's own two trait pictures, the strips' colours. *Claude's:* the workplace moved into the band; the carved strip beside the splash.
+- free-2 (no mock attached) came out a grid of small numbers too, traits not aligned, two of Dorot's numbers swapped; left as it is.
+
+**Accepted (point 3314).** Saved in `docs/img/concept-art/roster-guide/`, notes in [concept-art.md](../../docs/design/concept-art.md) "The Roster".
