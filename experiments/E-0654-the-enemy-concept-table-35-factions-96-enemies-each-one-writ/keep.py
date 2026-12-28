@@ -1,9 +1,9 @@
-"""the enemies drawn for good: python3 -B keep.py -> drawn.json (tables 1 to 4 of each) and /mnt/work/airaider-enemies-v6/{splash,sheet}/ID.png. Later rounds skip these ids.
-What drawn.json holds stays: the first rounds' own pictures went to the archive on 2026-12-26 (set v6-trial-pages), and /mnt/work/airaider-enemies-v6 has the accepted ones. Only new pictures are added."""
+"""the enemies drawn for good: python3 -B keep.py -> drawn/ (tables 1 to 4 of each) and /mnt/work/airaider-enemies-v6/{splash,sheet}/ID.png. Later rounds skip these ids.
+What drawn/ holds stays: the first rounds' own pictures went to the archive on 2026-12-26 (set v6-trial-pages), and /mnt/work/airaider-enemies-v6 has the accepted ones. Only new pictures are added."""
 import json, os, shutil
 H = os.path.dirname(os.path.abspath(__file__)); P = '/mnt/work/airaider-splash/pages/enemy2'; O = '/mnt/work/airaider-enemies-v6'
 def rows():
-    o = json.load(open(H + '/drawn.json')); gone = [i for i in o if not os.path.exists(f'{O}/splash/{i}.png')]; assert not gone, ('accepted pictures are missing', gone[:5])
+    o = __import__('drawn').load(); gone = [i for i in o if not os.path.exists(f'{O}/splash/{i}.png')]; assert not gone, ('accepted pictures are missing', gone[:5])
     for d in ('pilot-fae', 'pilot-fae2', 'pilot-fae3'):   # accepted with the splash alone (D-1103 point 2735)
         T = {k: {x['id']: x for x in json.load(open(f'{H}/{d}/table/{k}.json'))} for k in ('concept', 'splash')}
         for i, x in T['concept'].items(): o.setdefault(i, {'round': d, 'concept': x, 'splash': {a: b for a, b in T['splash'][i].items() if a != 'id'}, 'sprite': {}, 'art': {}})
@@ -19,7 +19,7 @@ def later(o):
             if i in o and not o[i]['art'] and (r := next((r for r in ('rest', 'one') if os.path.isfile(f'{P}-{r}/out/sheet-{i}.png')), None)): o[i].update(sprite=row('sprite', j), art=row('art', j), sheet='pilot-' + r)
     return o
 if __name__ == '__main__':
-    R = later(rows()); json.dump(R, open(H + '/drawn.json', 'w'), indent=1, ensure_ascii=False)
+    R = later(rows()); __import__('drawn').save(R)
     for k in ('splash', 'sheet'):
         os.makedirs(f'{O}/{k}', exist_ok=True)
         for i, x in R.items():
@@ -34,5 +34,5 @@ if __name__ == '__main__':
                     if k not in ('id', 'member') and x[k] != q['concept'][k]: print('table:', y['id'], x['id'], k, '|', x[k], '->', q['concept'][k]); x[k] = q['concept'][k]; c = 1
                 q['concept']['member'] = x['member']
         if c: F.save(T, f"table/{y['id']}.json")
-    json.dump(R, open(H + '/drawn.json', 'w'), indent=1, ensure_ascii=False)
+    __import__('drawn').save(R)
     print(len(R), 'drawn,', len({x['concept']['faction'] for x in R.values()}), 'types')

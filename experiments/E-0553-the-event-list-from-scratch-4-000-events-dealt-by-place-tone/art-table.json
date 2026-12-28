@@ -24,10 +24,10 @@
   "point": 3307,
   "words": "pls pilot these stories, 5 from each category"
  },
- "table": "table/lands/art-table.json",
- "reader": "2026-12-28: fresh Opus readers read all 65 rows against their stories and all side by side, twice (lands_art_read.py, table/lands/art-read.json); two pictures changed to another story of the event, six views and one person changed",
+ "table": "table/tiers/art-table.json",
+ "reader": "2026-12-28: fresh Opus readers read all 129 rows against their stories and rooms and all side by side, twice (tiers4_plan.py read, table/tiers/plan-read.json); 43 rows mended (tiers4_mend.py)",
  "approved": {
-  "point": 3213,
-  "words": "ok sounds good. go ahead and draw, the usual, one event draw one variant for the mixed gender one."
+  "point": 3335,
+  "words": "yup go ahead."
  }
 }

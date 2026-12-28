@@ -1,356 +1,176 @@
 [
  {
-  "id": "guardian-normal-a",
+  "id": "berserker-normal-c",
   "pose": "cry",
   "like": "",
-  "why": "drives blades deeper into its own chest"
+  "why": "tears off its own body plate, hurting itself"
  },
  {
-  "id": "guardian-elite-a",
-  "pose": "debuffed",
+  "id": "artillerist-normal-c",
+  "pose": "idle",
   "like": "",
-  "why": "sits on its slab, not on its feet"
+  "why": "nervous of its own rockets, not a dangerous foe"
  },
  {
-  "id": "heavyweight-normal-a",
-  "pose": "cry",
-  "like": "",
-  "why": "hurts itself, and needs a boulder it lacks"
+  "id": "heavyweight-normal-c",
+  "pose": "idle",
+  "like": "heavyweight-normal-a",
+  "why": "too like another (\"rests the maul head down, brooding over it\"): both brood over a heavy weapon grounded head-down"
  },
  {
-  "id": "heavyweight-elite-a",
-  "pose": "debuffed",
-  "like": "",
-  "why": "needs deep mud as scenery"
+  "id": "balanced-fighter-normal-d",
+  "pose": "idle",
+  "like": "guardian-boss-b",
+  "why": "too like another (\"peers over its locked forearms, water trickling\"): both peer over a raised, shielding forearm"
  },
  {
-  "id": "heavyweight-elite-b",
-  "pose": "defeated",
-  "like": "",
-  "why": "needs a chopping block it does not carry"
+  "id": "summoner-normal-d",
+  "pose": "idle",
+  "like": "summoner-normal-b",
+  "why": "too like another (\"strokes a sewn hand perched on its wrist\"): both stroke a minion carried on their body"
  },
  {
-  "id": "balanced-fighter-normal-b",
+  "id": "frontline-mage-normal-d",
+  "pose": "idle",
+  "like": "support-mage-normal-d",
+  "why": "too like another (\"stands guard, iron banner sloped on its shoulder\"): both stand with a big weapon resting on shoulder"
+ },
+ {
+  "id": "balanced-fighter-normal-c",
   "pose": "hurt",
-  "like": "",
-  "why": "mends itself, no blow being taken"
+  "like": "guardian-elite-b",
+  "why": "too like another (\"loses bricks from its side, coughing soot\"): both have bricks knocked out in a dusty puff"
  },
  {
-  "id": "balanced-fighter-normal-b",
-  "pose": "blow",
-  "like": "",
-  "why": "two movements: shoves shields aside, then chops"
- },
- {
-  "id": "balanced-fighter-elite-b",
-  "pose": "defeated",
-  "like": "",
-  "why": "needs a crater as scenery"
- },
- {
-  "id": "berserker-normal-b",
-  "pose": "cry",
-  "like": "",
-  "why": "claws its own brow deeper, hurting itself"
- },
- {
-  "id": "berserker-boss-a",
-  "pose": "cry",
-  "like": "",
-  "why": "tears its own jaws, hurting itself"
- },
- {
-  "id": "summoner-boss-b",
-  "pose": "idle",
-  "like": "",
-  "why": "sits at rest, riding on a giant's head"
- },
- {
-  "id": "witch-shaman-normal-a",
-  "pose": "cry",
-  "like": "",
-  "why": "burns its own chest, hurting itself"
- },
- {
-  "id": "witch-shaman-boss-b",
+  "id": "alchemist-normal-c",
   "pose": "debuffed",
-  "like": "",
-  "why": "needs bog muck as scenery"
+  "like": "support-mage-normal-a",
+  "why": "too like another (\"slip sets hard, gluing its trowels together\"): own paste sets hard, locking both hands"
  },
  {
-  "id": "witch-shaman-boss-b",
-  "pose": "idle",
-  "like": "witch-shaman-normal-b",
-  "why": "too like another (\"plucks a fresh pin from its own shoulder\"): both pick a pin from their own body"
- },
- {
-  "id": "artillerist-elite-a",
-  "pose": "idle",
-  "like": "witch-shaman-normal-a",
-  "why": "too like another (\"blows on its rune fist, embers glowing\"): both blow on a glowing ember"
- },
- {
-  "id": "support-mage-elite-a",
-  "pose": "idle",
-  "like": "witch-shaman-normal-a",
-  "why": "too like another (\"blows on its rune fist, embers glowing\"): both blow on their glowing tool"
- },
- {
-  "id": "summoner-elite-a",
-  "pose": "idle",
-  "like": "summoner-elite-b",
-  "why": "too like another (\"homunculi peek from under its lifted lid\"): little minions peek out of the opened body"
- },
- {
-  "id": "paladin-elite-b",
-  "pose": "idle",
-  "like": "summoner-elite-b",
-  "why": "too like another (\"homunculi peek from under its lifted lid\"): lifted lid with something peeping out"
- },
- {
-  "id": "support-mage-elite-b",
-  "pose": "idle",
-  "like": "support-mage-elite-b",
-  "why": "too like another (\"rests the giant brush across her shoulders\"): long pole resting across the shoulders"
- },
- {
-  "id": "monk-normal-a",
-  "pose": "hurt",
-  "like": "thrower-normal-a",
-  "why": "too like another (\"caves in at the belly, wet clay splattering\"): soft clay belly caves in"
- },
- {
-  "id": "support-mage-elite-a",
-  "pose": "hurt",
-  "like": "summoner-boss-a",
-  "why": "too like another (\"recoils, leather apron slashed, founder's tools spilling\"): torn apron, tools spilling out"
- },
- {
-  "id": "heavyweight-boss-b",
-  "pose": "hurt",
-  "like": "artillerist-boss-a",
-  "why": "too like another (\"reels aside, one long tusk breaking off\"): head knocked aside, horn or tusk breaking"
- },
- {
-  "id": "berserker-elite-a",
-  "pose": "hurt",
-  "like": "frontline-mage-boss-a",
-  "why": "too like another (\"black rock flank breaks open, lava spurting\"): dark crust splits, molten insides spurt"
- },
- {
-  "id": "paladin-elite-a",
-  "pose": "hurt",
-  "like": "frontline-mage-elite-b",
-  "why": "too like another (\"steam shrieks from a split hip seam\"): vapour gushes from a split in the body"
- },
- {
-  "id": "witch-shaman-normal-a",
+  "id": "sniper-normal-d",
   "pose": "debuffed",
-  "like": "single-target-wizard-normal-a",
-  "why": "too like another (\"wizard's arm drags behind it, tattoos fading\"): glowing marks fade, heavy arm drags"
+  "like": "support-mage-elite-a",
+  "why": "too like another (\"rubs his bleary eyes, chisel glow fading\"): both rub bleary eyes, tool gone useless"
  },
  {
-  "id": "paladin-elite-a",
+  "id": "thrower-normal-d",
   "pose": "debuffed",
-  "like": "berserker-normal-a",
-  "why": "too like another (\"stumbles, wrapped up in its own chains\"): tangled up in its own chain"
+  "like": "heavyweight-normal-a",
+  "why": "too like another (\"drags the maul behind it, hairy shoulders slumped\"): both slump along, heavy weapon dragging behind"
  },
  {
-  "id": "balanced-fighter-boss-b",
+  "id": "paladin-normal-d",
   "pose": "debuffed",
-  "like": "support-mage-elite-b",
-  "why": "too like another (\"leans on her brush, characters dribbling into blots\"): weakly propped on its long weapon"
+  "like": "frontline-mage-normal-c",
+  "why": "too like another (\"stoops under its coffin lids, blade fire guttering\"): both stoop under wooden slabs, glow dimming"
  },
  {
-  "id": "paladin-boss-b",
-  "pose": "debuffed",
-  "like": "support-mage-elite-b",
-  "why": "too like another (\"leans on her brush, characters dribbling into blots\"): weakly propped on its long weapon"
- },
- {
-  "id": "sniper-boss-a",
-  "pose": "debuffed",
-  "like": "support-mage-elite-b",
-  "why": "too like another (\"leans on her brush, characters dribbling into blots\"): clings to its tall weapon for support"
- },
- {
-  "id": "balanced-fighter-elite-a",
-  "pose": "debuffed",
-  "like": "support-mage-elite-b",
-  "why": "too like another (\"leans on her brush, characters dribbling into blots\"): clings to its long weapon for support"
- },
- {
-  "id": "heavyweight-normal-a",
-  "pose": "debuffed",
-  "like": "single-target-wizard-boss-b",
-  "why": "too like another (\"sword too heavy, point trailing, storm-light sputtering\"): weapon too heavy, trailing on the ground"
- },
- {
-  "id": "sniper-normal-a",
-  "pose": "debuffed",
-  "like": "sniper-elite-b",
-  "why": "too like another (\"sags under the wall-gun, barrel scraping the ground\"): big gun's nose sinks to the ground"
- },
- {
-  "id": "sniper-boss-a",
+  "id": "support-mage-normal-d",
   "pose": "cry",
-  "like": "single-target-wizard-boss-b",
-  "why": "too like another (\"lifts the sword to heaven, thunder answering\"): weapon raised high to call power"
+  "like": "balanced-fighter-normal-a",
+  "why": "too like another (\"raises the red-hot rake high like a standard\"): both raise a glowing pole high as a standard"
  },
  {
-  "id": "sniper-boss-b",
+  "id": "heavyweight-normal-c",
   "pose": "cry",
-  "like": "single-target-wizard-boss-b",
-  "why": "too like another (\"lifts the sword to heaven, thunder answering\"): weapon raised high, glow flaring"
+  "like": "balanced-fighter-normal-a",
+  "why": "too like another (\"raises the red-hot rake high like a standard\"): both hoist a long weapon straight up overhead"
  },
  {
-  "id": "balanced-fighter-boss-b",
+  "id": "frontline-mage-normal-c",
   "pose": "cry",
-  "like": "single-target-wizard-boss-b",
-  "why": "too like another (\"lifts the sword to heaven, thunder answering\"): weapon raised high, summoning"
+  "like": "paladin-normal-d",
+  "why": "too like another (\"knocks thunderously on its own chapel door\"): both knock on their own wooden door or lid"
  },
  {
-  "id": "paladin-boss-a",
+  "id": "balanced-fighter-normal-d",
   "pose": "cry",
-  "like": "single-target-wizard-boss-b",
-  "why": "too like another (\"lifts the sword to heaven, thunder answering\"): weapon raised high, light answering"
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"strikes star-white sparks, axe against forearm\"): both beat weapon against their own shielding forearm"
  },
  {
-  "id": "artillerist-boss-b",
+  "id": "heavyweight-normal-d",
   "pose": "cry",
-  "like": "summoner-elite-a",
-  "why": "too like another (\"beats its hollow chest, soldiers pounding back inside\"): both beat their own chest"
+  "like": "thrower-boss-a",
+  "why": "too like another (\"grinds two millstones together, flour dust billowing\"): both grind big stones together, dust pouring out"
  },
  {
-  "id": "paladin-normal-b",
+  "id": "monk-normal-c",
   "pose": "cry",
-  "like": "summoner-elite-a",
-  "why": "too like another (\"beats its hollow chest, soldiers pounding back inside\"): both beat their own chest"
+  "like": "balanced-fighter-elite-a",
+  "why": "too like another (\"beckons travellers closer with one long finger\"): both taunt by beckoning with one hand"
  },
  {
-  "id": "heavyweight-normal-b",
+  "id": "single-target-wizard-normal-d",
   "pose": "cry",
-  "like": "monk-normal-b",
-  "why": "too like another (\"drums its boulder knots on the ground\"): both drum heavy fists on the ground"
+  "like": "thrower-elite-b",
+  "why": "too like another (\"bristles every javelin on its back upright\"): both bristle spikes up all over their back"
  },
  {
-  "id": "paladin-elite-b",
+  "id": "berserker-normal-c",
+  "pose": "cry",
+  "like": "berserker-boss-b",
+  "why": "too like another (\"rips a straw rope off its chest\"): both rip a covering off their own body"
+ },
+ {
+  "id": "berserker-normal-d",
+  "pose": "cry",
+  "like": "heavyweight-boss-b",
+  "why": "too like another (\"rears up and bellows furnace smoke\"): four-legged beast rears up, roaring out spray or smoke"
+ },
+ {
+  "id": "alchemist-normal-d",
   "pose": "cry",
   "like": "area-damage-wizard-normal-a",
-  "why": "too like another (\"gurgles a mud geyser up at the sky\"): both spout a geyser upward"
+  "why": "too like another (\"gurgles a mud geyser up at the sky\"): both spout their own liquid upward in a fountain"
  },
  {
-  "id": "guardian-elite-b",
+  "id": "sniper-normal-c",
   "pose": "cry",
-  "like": "area-damage-wizard-normal-b",
-  "why": "too like another (\"flares its head into a towering fire pillar\"): flames tower from the top of the head"
+  "like": "sniper-boss-a",
+  "why": "too like another (\"points one silver arrow down, naming its prey\"): both point one projectile at the chosen victim"
  },
  {
-  "id": "monk-elite-a",
-  "pose": "cry",
-  "like": "support-mage-boss-a",
-  "why": "too like another (\"pulls its own stitches tight with four hands\"): both pull their own seams tight"
- },
- {
-  "id": "area-damage-wizard-boss-a",
-  "pose": "cry",
-  "like": "area-damage-wizard-boss-b",
-  "why": "too like another (\"witch heads shriek a curse in unison\"): three mouths howl together"
- },
- {
-  "id": "balanced-fighter-boss-a",
-  "pose": "cry",
-  "like": "balanced-fighter-normal-b",
-  "why": "too like another (\"salutes crookedly with the falchion, chest puffed out\"): both salute with the sword"
- },
- {
-  "id": "frontline-mage-elite-a",
+  "id": "monk-normal-d",
   "pose": "blow",
-  "like": "heavyweight-elite-b",
-  "why": "too like another (\"brings the execution axe down overhead\"): great axe chopped down from overhead"
+  "like": "monk-elite-b",
+  "why": "too like another (\"shoots one boulder fist out on a stretching arm\"): both shoot one boulder fist straight out, trailing"
  },
  {
-  "id": "balanced-fighter-boss-b",
+  "id": "summoner-normal-c",
   "pose": "blow",
-  "like": "frontline-mage-normal-a",
-  "why": "too like another (\"reaps wide with the red-hot glaive\"): glaive swept in a wide arc"
+  "like": "summoner-normal-a",
+  "why": "too like another (\"shakes its arm out, flinging biting mudlings forward\"): both fling an arm forward, small minions flying off"
  },
  {
-  "id": "guardian-boss-a",
-  "pose": "blow",
-  "like": "monk-boss-a",
-  "why": "too like another (\"claps its enormous golden palms together\"): two enormous palms clap together"
- },
- {
-  "id": "sniper-elite-b",
-  "pose": "blow",
-  "like": "sniper-normal-b",
-  "why": "too like another (\"fires the long flintlock, recoil shoving its shoulder\"): long gun fired from the shoulder"
- },
- {
-  "id": "thrower-boss-a",
-  "pose": "blow",
-  "like": "thrower-boss-b",
-  "why": "too like another (\"whirls its upper body, releasing the bladed discus\"): big flat disc flung spinning"
- },
- {
-  "id": "artillerist-elite-a",
+  "id": "paladin-normal-d",
   "pose": "defeated",
-  "like": "thrower-boss-a",
-  "why": "too like another (\"flattened beneath its own stacked millstones\"): pinned beneath its own weapon"
+  "like": "guardian-normal-c",
+  "why": "too like another (\"flat on its belly beneath its fallen portcullis\"): both lie flat beneath their own fallen door"
  },
  {
-  "id": "thrower-boss-a",
+  "id": "balanced-fighter-normal-c",
   "pose": "defeated",
-  "like": "thrower-boss-a",
-  "why": "too like another (\"flattened beneath its own stacked millstones\"): pinned beneath its own weapon"
+  "like": "guardian-elite-b",
+  "why": "too like another (\"collapsed into a brick heap, embers dying\"): both collapse into a heap of bricks"
  },
  {
-  "id": "artillerist-normal-b",
+  "id": "alchemist-normal-d",
   "pose": "defeated",
-  "like": "thrower-boss-a",
-  "why": "too like another (\"flattened beneath its own stacked millstones\"): crushed beneath its own weapon"
+  "like": "alchemist-boss-a",
+  "why": "too like another (\"dissolving in its own brew, gut tubes limp\"): both dissolve in their own acid beside limp gear"
  },
  {
-  "id": "heavyweight-normal-b",
+  "id": "monk-normal-d",
   "pose": "defeated",
-  "like": "heavyweight-boss-a",
-  "why": "too like another (\"a shapeless clay mound, one huge hand protruding\"): clay lump with hands sticking out"
+  "like": "heavyweight-normal-d",
+  "why": "too like another (\"a rockslide of boulders around its broken column\"): both fall apart into scattered loose boulders"
  },
  {
-  "id": "support-mage-normal-a",
+  "id": "support-mage-normal-d",
   "pose": "defeated",
-  "like": "heavyweight-boss-a",
-  "why": "too like another (\"a shapeless clay mound, one huge hand protruding\"): shapeless lump with hands poking out"
- },
- {
-  "id": "artillerist-boss-a",
-  "pose": "defeated",
-  "like": "heavyweight-boss-a",
-  "why": "too like another (\"a shapeless clay mound, one huge hand protruding\"): clay mound with body parts protruding"
- },
- {
-  "id": "monk-elite-b",
-  "pose": "defeated",
-  "like": "area-damage-wizard-normal-a",
-  "why": "too like another (\"a wide bubbling mud puddle, two hands sinking\"): wet puddle with only hands showing"
- },
- {
-  "id": "sniper-boss-a",
-  "pose": "defeated",
-  "like": "guardian-normal-a",
-  "why": "too like another (\"slumped into a mossy mound, blades standing like gravemarkers\"): dead body among weapons standing upright"
- },
- {
-  "id": "balanced-fighter-boss-a",
-  "pose": "defeated",
-  "like": "guardian-normal-a",
-  "why": "too like another (\"slumped into a mossy mound, blades standing like gravemarkers\"): dead body among blades standing upright"
- },
- {
-  "id": "artillerist-boss-b",
-  "pose": "defeated",
-  "like": "sniper-normal-b",
-  "why": "too like another (\"limp over its long rifle, eyes gone dull\"): lies limp over its own gun"
+  "like": "single-target-wizard-boss-b",
+  "why": "too like another (\"kneels headless, bowed against its dead sword\"): both kneel dead, propped against their upright weapon"
  }
 ]

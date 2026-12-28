@@ -1,0 +1,11 @@
+Draw the FROST border for a critical hit in a 2D fantasy game.
+
+What it is for: when a frost blow is a critical hit, ice breaks in from the edges of the wide screen for half a second and frames the fight in the middle. A player must know at a glance that this is ICE, frozen water, hard and cold; it must never pass for an explosion, light or energy.
+
+How it is used: the picture lies over the fight, and the fight must stay easy to see through it. The game makes everything in the middle itself, so the middle is empty.
+
+The attached picture is the same border for a plain physical blow. Use it only as the target for DENSITY: how little of the screen is covered, how many separate pieces there are, how wide the gaps between them are, how far they reach in and how they thin out toward the middle. About a quarter of the picture is covered and three quarters is open, and even along the very edge of the screen half is open. Everything else about yours is ice, not those spikes.
+
+Style: flat comic-book shapes, big and simple enough to read in half a second. Exactly three flat colours: ice blue #3FD0FF and white for most of the ice, black for a few whole pieces. The colours meet directly: no outlines or dark edges around anything, no shading. Hard, clean edges.
+
+No fighters, no weapons, no scenery, no words or numbers. Wide 16:9 picture. Every open part, the gaps and the middle, is one flat pure magenta #FF00FF.

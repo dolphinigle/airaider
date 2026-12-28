@@ -1,12 +1,19 @@
 [
  {
-  "id": "alchemist-normal-a",
+  "id": "rogue-normal-d",
+  "defeated": {
+   "was": "It lies on its back with wings crumpled, its long bill pointing straight up.",
+   "why": "Lost its idea: bill points skyward instead of stuck in the ground"
+  }
+ },
+ {
+  "id": "area-damage-wizard-normal-c",
   "attack": {
-   "was": "It stands on its forepaws, rump thrust far out to the right, tail flung up, glaring upside down.",
-   "why": "The spray is missing; only a handstand is left of the idea"
+   "was": "It lunges to the right, arms flung wide, roaring amber shockwave rings out of its round open mouth.",
+   "why": "leave out \"shockwave\""
   },
   "windup": {
-   "was": "It tips up onto its forepaws, leaning left, hind legs tucked and plumed tail curled tight.",
+   "was": "It leans far back to the left, arms crossed tight over its hugely swollen amber throat, cheeks bulging.",
    "why": "goes with the other half"
   },
   "grip": {
@@ -15,17 +22,18 @@
   }
  },
  {
-  "id": "sniper-normal-a",
-  "idle": {
-   "was": "It rolls a big river stone around in its bulging pouch, eyeing the right with a stern sidelong look.",
+  "id": "support-mage-normal-d",
+  "windup": {
+   "was": "It coils back to the left on bent hind legs, neck curled round into the thick amber musk at its flank.",
+   "why": "21 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "It lunges to the right, neck swept out at full stretch, wafting a thick curl of amber musk ahead.",
    "why": "19 words, not 8 to 16; say less"
-  }
- },
- {
-  "id": "alchemist-normal-b",
-  "defeated": {
-   "was": "It lies curled up in a ball round its own long arms, eyes closed, in a small green puddle.",
-   "why": "19 words, not 8 to 16; say less"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
   }
  }
 ]

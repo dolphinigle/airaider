@@ -275,9 +275,9 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 - The fixed title and the effect chips are the facts. The AI writes one flavor line from a dealt pool per event key; with the AI off, the pool line shows.
 - **These events are for v6 only; v5 keeps its old ones (point 2308). For Early Access each event has one picture, of a story with both men and women: all drawn, the final 360 locations and 36 enemies too; the rest after v6 is fully built** (points 2072, 2143, 2759; the list `table/art/drawn.json` in E-0553, the pictures in `/mnt/work/airaider-events/pics/`). In the end every story has its picture.
 - **Four versions of every event picture** (the designer, 2026-12-13: "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations."; then: "i think you want four versions, since some are asymmetric (eg merc vs thrall). so male merc vs female thrall"):
-  - **The four versions, by cast (points 1500, 1586, 1754, 1755; the one table to trust):**
+  - **The four versions, by cast (points 1500, 1586, 1754, 1755, 3345; the one table to trust; the first word is the lead):**
 
-    | Cast | 1 | 2 | 3 | 4 |
+    | Cast | 1: men only | 2: women only | 3: men × women | 4: women × men |
     |---|---|---|---|---|
     | Nobody named (a group, the squad, everyone) | all men | all women | mixed | mixed |
     | {A} alone | all men | all women | {A} a man, the rest mixed | {A} a woman, the rest mixed |
@@ -310,9 +310,9 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 
 What surely follows from what the player did or the week brought: a building stands, two units fall in love, somebody comes home hurt. **A small line in the newspaper; a click opens its picture and text. No effect and no reward** ("its just for newspaper"), and never in the week's event slot. **Each has a rarity, and the paper puts the rarest on top.** All variations of a kind are seen before one comes twice. A thing gets variations by how often the player meets it; a rare one gets one. The rows, their numbers and rarities: `small.py` in E-0553. A wound's text never names the body part (one set a star tier, from 2★). **Last week's quest** is small news too: one text a location, over a random room background of that location, with the squad's sprites. **Side quests done** are small news: a loan, by its skill; goods delivered, by who made them; a captive handed over to a buyer (a plain sale is not). **A high rarity is for the rare and the actionable** (a raid about to land); what happens every week is 1★, last week's quest too, however hard it was.
 
-### A building's tier-up (points 3263, 3287, 3296)
+### A building's tier-up (points 3263, 3287, 3296, 3322)
 
-**A 1★ queued event, no longer small news:** it surely comes after the building reaches tier 2, 3 or 4, from the must-happen queue, one a week. Four stories a tier-up: 1 men only, 2 women only, 3 and 4 mixed. The first three fit any fort and give nothing; the fourth can come only in one land, and there it shows half the time (50%, point 3305), otherwise one of the other three; it brings a small gift where the story has one (a 1★'s worth). Every player sees these in every game, so they are varied. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` in E-0553.
+**A 1★ queued event, no longer small news:** it surely comes after the building reaches tier 2, 3 or 4, from the must-happen queue, one a week. Four stories a tier-up: 1 men only, 2 women only, 3 and 4 mixed. The first three fit any fort and give nothing; the fourth can come only in one land, and there it shows half the time (50%, point 3305), otherwise one of the other three; it brings a small gift where the story has one (a 1★'s worth). Every player sees these in every game, so they are varied. **Accepted and in the final list (point 3322):** 159 events, `one.jsonl` row "A building reaches tier 2, 3 or 4" (`tiers4_in.py`); one picture each, the third story's. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` in E-0553.
 
 ### No events that teach the game (point 3186)
 

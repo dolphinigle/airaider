@@ -11,7 +11,6 @@
 | Turncoat | Won a quest for each side of the same faction war |
 | Not a Scratch | Got through a whole Nightmare quest without losing any HP |
 | the Last Gate | Beat raiders at the fort as the last one standing |
-| Patchwork | Beat a boss while carrying three 5★ injuries |
 | Seen Them All | Struck the last blow on a boss of all 36 enemy types |
 | the Breaker | Made a 5★ captive into a thrall |
 | Open Hand | Won a 5★ captive over as a merc |
@@ -112,3 +111,140 @@ From the first list, too common for epithets.
 | the Jinx | Went on five quests in a row that were all lost |
 | Never Too Late | Went on their first quest after ten years at home, a Nightmare, and won it |
 | Walk It Off | Did the best week’s work in the whole fort while carrying two injuries |
+
+## From the fifth list
+
+E-0718, the first 107 towards a hundred (point 3339); the designer picked ten. The workers against monsters gave way to old lives against monsters.
+
+| Name | Deed |
+|---|---|
+| Read the Contract | A negotiator struck down the boss of the Devils, who buy people with contracts |
+| Just a Big Rock | A miner struck down the boss of the Golems |
+| Scrap Iron | A smith struck down the boss of the Constructs, who are walking machines |
+| Who’s a Good Boy | An animal handler struck down the boss of the Dragons |
+| Into the Bottle | An alchemist struck down the boss of the Slimes |
+| Ancient History | A scholar struck down the boss of the Skeletons |
+| Takes One to Know One | A thief struck down the boss of the Bandits |
+| the Scary One | Somebody whose best skill is Intimidation struck down the boss of the Demons |
+| New Management | Somebody whose best skill is Leadership struck down the boss of the Cultists |
+| the Better Camper | Somebody whose best skill is Survival struck down the boss of the Tribesmen, who live in the wild |
+| On Strike | A labourer struck down the boss of the Slavers |
+| Just This Once | A lazy person did more work in a week than anybody else in the fort, with at least 20 others at work |
+| Nothing Exploded | A clumsy person passed an Alchemy check on a Nightmare quest |
+| the Honest Thief | An honest person passed a Roguery check on a Nightmare quest |
+| They Believed It | A deceitful person passed a Negotiation check with a chance of 10% or less |
+| Skin and Bones | A weak person struck down a Nightmare boss in melee |
+| Made of Glass | A frail person stood in front for a whole Nightmare quest and was never knocked out |
+| Bedside Manner | A cruel healer won a Nightmare quest and let nobody be knocked out |
+| Not Tonight | A lustful person struck down the Nightmare boss of the Demons, some of whom are very beautiful |
+| Not for Sale | A greedy person struck down the Nightmare boss of the Devils, who offer gold for a soul |
+| There Are No Fairies | A cynical person struck down the Nightmare boss of the Fae |
+| Would Not Lie Down | A stubborn person was knocked out in every fight of a Nightmare quest before the last, then struck down the boss |
+| Saved by a Thrall | A proud merc was knocked out by a Nightmare boss, and a thrall won the fight |
+| Ankle Biter | A short person struck down the Nightmare boss of the Dragons |
+| Hid Behind a Twig | A tall person passed a Roguery check on a Nightmare quest |
+| Told You So | A pessimist went on a quest with a 95% chance to win, and it was lost |
+| Could Be Worse | An optimist had three injuries of 4★ or more at once |
+| Finally Smiled | A depressive person had the highest Morale of everybody in the fort, with at least 20 mercs there |
+| Careful for Once | A reckless person got through a whole Nightmare quest without losing any HP |
+| Who, Me? | A humble person became the highest-level person in the company, at level 20 or more |
+| Not Welcome Back | Struck down the Nightmare boss of their own people, for example an orc the boss of the Orc Horde |
+| Bad Guest | Struck down the Nightmare boss of a faction that calls the company its friend |
+| Sorry, Tree | An elf struck down the Nightmare boss of the Plants |
+| Wet Cat | A catfolk struck down the Nightmare boss of the Mermen |
+| Good Bones | A wolfkin struck down the Nightmare boss of the Skeletons |
+| Family Reunion | A dragonkin struck down the Nightmare boss of the Dragons |
+| Little Finger Up | An orc passed an Artistry check on a Nightmare quest |
+| the Big Fish | A northern human struck down the Nightmare boss of the Eldritch, things from the deep sea |
+| Grandmother Was Right | An eastern human struck down the Nightmare boss of the Ghosts |
+| Cold Feet | A southern human struck down a Nightmare boss in the frozen mountains |
+| Dirty Fingernails | Somebody of noble birth reached level 20 in Mining, Smithing, Cooking or Athletics |
+| Punched a Dragon | Struck down the Nightmare boss of the Dragons with bare hands |
+| Bit the Machine | Struck down the Nightmare boss of the Constructs with teeth and claws |
+| the Bigger Beast | Turned into a beast and struck down the Nightmare boss of the Beasts |
+| My Dog Did It | A fighter with an animal companion struck down a Nightmare boss |
+| Bit Back | Struck down the Nightmare boss of the Vampires with blood magic |
+| the Wrong Tool | Struck down a Nightmare boss with the very element it resists |
+| Enough Healing | A healer struck down a Nightmare boss |
+| Which Way Is Up | Passed a Lore check on a Nightmare quest with a 5★ injury to the head |
+| One Good Leg | Stood in front for a whole Nightmare quest with a 5★ injury to the leg, and was never knocked out |
+| Out of Breath | Won a Nightmare boss fight as the last one standing, with a 5★ injury to the chest |
+| the Small Fry | Struck down a Nightmare boss as the lowest-level person in the whole company, of at least 20 |
+| Nobody Got Past | Stood in front for a whole Nightmare quest, and the two behind them never lost any HP |
+| Everybody Else Was in Bed | Struck down a Nightmare boss while every other fighter of the company was injured, at least eight of them |
+| Almost Sent Away | Was hired in the very last week before they would have left, and later struck down a Nightmare boss |
+| Paid the Debts | Struck down a Nightmare boss while the company was in debt, and the reward paid all of it |
+| No Rest | Struck down two Nightmare bosses in two weeks, one after the other |
+| Stay Dead | Struck down a Nightmare boss that rises from the dead, twice in one fight, with no scroll to stop it |
+| the Longest Fight | Struck down a Nightmare boss seconds before the squad would have had to give up |
+| Pitchforks | Struck down the leader of raiders at the fort, in a squad where nobody had a fighting skill |
+| I Got Him! | Struck down a Nightmare boss with the only blow they landed in the whole fight |
+| the Last Straw | Struck down a Nightmare boss that had 1 HP left |
+| Stood Too Close | Struck down a Nightmare boss, which then exploded and knocked them out |
+| Blinked and Missed It | Was knocked out by the very first blow of a Nightmare boss fight, and the squad still won |
+| Moral Support | A fighter came home from a won Nightmare quest without having hit a single enemy |
+| Slipped | Got a 5★ injury from a failed skill check on a Nightmare quest, not from any enemy |
+| the Shortest Quest | Failed the check that ended a Nightmare quest before its first fight |
+| the Worst Week | Was knocked out, lost the quest and was left by the one they love, all in one week |
+| the Slavers’ Mistake | A thrall struck down the Nightmare boss of the Slavers |
+| Could Have Opened the Gate | A thrall beat raiders at the fort as the last one standing |
+| Mmf! | A gagged thrall passed a Negotiation check on a Nightmare quest |
+| Something Woke Up | A thrall with a broken will struck down a Nightmare boss |
+| the Mouse Roared | A shy or fearful thrall passed an Intimidation check on a Nightmare quest |
+| Taking Orders from a Thrall | A thrall passed a Leadership check on a Nightmare quest |
+| the Keeper’s Keeper | A thrall won a Nightmare quest after the merc who keeps the thralls in line was knocked out beside them |
+| Famous in Chains | A thrall’s work brought the fort more Prestige in a week than any merc’s |
+| Hands Off | Struck down a Nightmare boss that had just knocked out their husband or wife |
+| Not My Family | Struck down a Nightmare boss that had just knocked out their child, parent, brother or sister |
+| Only I May Do That | Struck down a Nightmare boss that had just knocked out their nemesis |
+| the Awkward Squad | Won a Nightmare quest beside both their ex and their husband or wife |
+| Taught Me Well | Struck down a Nightmare boss that had just knocked out the person who once taught them |
+| Nobody Taught Me | Reached level 21 in a skill without ever having had a lesson |
+| Still the Best | One of the first three people of the company was still its highest-level one after ten years |
+| Nobody Went Hungry | Was the only worker in the Mess Hall for a whole winter, and at least 30 people never went short |
+| the One They Come to See | Brought the fort more Prestige in a week than all its other Prestige workers together, at least four of them |
+
+## From the sixth list
+
+E-0718 round 2 (point 3346): the designer picked three. "many are auto rejected because they are not earned".
+
+| Name | Deed |
+|---|---|
+| the Quiet Life | A brave fighter went ten years without a single quest |
+| Not So Calm Now | A calm person had three nemeses at the same time |
+| Swallowed It Whole | A proud person took a lesson from their own nemesis |
+| Could Not Wait | A patient person reached level 20 within two years of joining |
+| Not One Scar | A reckless fighter won 20 quests and never came home hurt |
+| Talks to the Broom | A gregarious person worked alone for five years, the only one in their building |
+| Everybody’s Darling | A cruel person had three best friends at the same time |
+| Changed Their Mind | A stubborn person became best friends with somebody who was once their nemesis |
+| Made Up Their Mind | A fickle person stayed married to the same person for ten years |
+| Asked Too Many Questions | A zealous person reached level 20 in Lore, the skill of scholars |
+| Fine, I Like It Here | A cynical person had the highest Morale of everybody in the fort, with at least 20 mercs there |
+| Third Time’s the Charm | A chaste person got married for the third time |
+| Sleeps Alone | A lustful person went ten years without a lover |
+| an Honest Living | An honest person reached level 20 in Roguery, the skill of thieves |
+| Believed Every Word | A deceitful person became best friends with an honest one |
+| Never Touched a Drop | A temperate person worked in the Tavern for ten years |
+| Owns Nothing | A greedy person went ten years without ever being given a relic |
+| the Day Off | A diligent person was knocked out in every fight of a Nightmare quest, and the squad still won |
+| Taught the Teacher | Gave a lesson to the person who once taught them |
+| the Family Trade | Reached level 20 in a skill that their own mother or father taught them |
+| Beat You to It | Reached level 21 in a skill before their nemesis, who has the same skill |
+| Two of a Kind | Reached level 21 in the same skill as their husband or wife |
+| Overqualified | Reached level 20 in one skill, then worked a whole year in a job that uses their worst one |
+| It’s Nothing | Worked every week for a year with the same 5★ injury, without a day in bed |
+| Heal Thyself | The fort’s own doctor had three injuries at the same time |
+| the Hungry Cook | The fort’s only cook went two weeks without food |
+| Not One Enemy | Lived in the fort for ten years, with at least 30 others, and never had a rival |
+| the Whole Clan | Had five members of their own family in the fort at the same time |
+| the Last of the First | Is the only one left of everybody who was here in the first year |
+| the Hundredth | Was the hundredth person ever to join the company |
+| Front Page | Was the top story of the fort’s newspaper three weeks in a row |
+| Made for Them | Holds a Mythic relic, and every single bonus on it is one they can use |
+| Stay This Time | Won over a captive who had already run away twice |
+| Left the Gate Open | Two thralls ran away in the same week while this merc was the only one watching them |
+| the Long Way Round | Was a thrall for ten years, and then became a merc |
+| the Open Door | A thrall stayed for a whole year in which nobody at all was watching the thralls |
+| the Treasure Keeper | A thrall was given a Mythic relic to hold |
+| Passed It On | A thrall taught another thrall until they reached level 20 |

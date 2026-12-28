@@ -406,6 +406,7 @@ Rules:
 - **Stock music can be matched to a kind of enemy by the composer's own words.** YouFulca and OpenGameArt had a battle piece for all 15 raiders (a spaghetti western for bandits, an ethnic chorus for tribesmen); loop files with the composer's loop points beat whole MP3s, and many free battle pieces are under 40 seconds. Fit is not yet heard. (E-0702)
 - **A shapeshifter is drawn in the middle of the change, never half changed. "theyre not HALF transformed, theyre int he MIDDLE of fulling trransfomring": the roar, the swelling and the tearing clothes made it work, calm half-beasts did not.** Name in the sheet prompt which pictures are the beast and which are human, and the sheet keeps to it (E-0705)
 - **Deeds people get a name for: one big win in spite of a handicap, or one loud piece of luck or misfortune; counters, relationships and work records do not feel earned** (E-0712)
+- **One Opus call a person writes two names for every epithet and skill: 521,502 names for 379 people at about 13,000 tokens each; a name shared by a merc archetype and a thrall disposition must have two files** (E-0714)
 
 ## Doesn't work
 

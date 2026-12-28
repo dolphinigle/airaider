@@ -77,6 +77,8 @@ Mod count odds by star (sketch): 1★ 0/1 at 50/50; 1½★ 0/1/2 at 20/65/15; 2�
 
 ## Damage types, dodge, crits
 
+What each type is, and its colour: [damage-types.md](damage-types.md).
+
 - **Five damage types: Physical, Fire, Frost, Lightning, Chaos;** Chaos is shown as **Dark** everywhere, the label only (D-0296, D-0561 item 5). Mercs have no resistances (D-0315).
 - **Melee and Ranged hits are Physical** (a conversion mod changes it; an improvised attack's type is its class's, D-0631). **A Magic merc's type is picked by the AI** from two dealt when the merc is made (D-0562: the designer, "for most attacks just make it so you ASK the ai to pick the damage element or something."), the engine's first until the call lands, and kept for life. **A Spirit hit is Spirit** (D-0633, the designer: "no damage type should just be ... physical, spirit, frost, lightning, fire, and dark"; replaces D-0561 item 5's untyped Spirit). Six types, `DAMAGE_TYPES`: Physical, Spirit, Frost, Lightning, Fire, Dark (Chaos in the engine). Spirit is weak / resisted / immune like the others: an Unknown quest's dealt pair may name it; the five fixed families keep their pairs, so against them Spirit is neutral. Magic's elements stay four. The Element quality of Materials and relics uses the same six names (D-0635). Only a foe's hit is untyped (never shown).
 - **Dodge, no accuracy:** a merc's dodge (Short, the Evasive mod; base 0) is rolled per foe hit it takes (D-0293). Foes have no dodge; Evasive is their version (D-0315).

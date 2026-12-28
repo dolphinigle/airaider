@@ -116,7 +116,15 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Hills:** B (`whole-hills5`, from the picked A with a thin front, point 3255); in the scene as a free draft (`sp-hills-front3 -mid3 -far1`, `deep-HI2`). Next, on the designer's go: 5 paid pictures, $0.36.
 - **Waterside:** summer, deep ground and sea cavern at full size (point 3260; `paid-sea-*`; `FULL=1 FARLOW=.36 LOW=783 HIGH=.76 TRENCH=1`, then `blossom.py`), water mask `WAwater`. The sea is one surface to the horizon (point 3264): `WAplane` and `WAstand`, not layers. Left: its other seasons.
 - **Savanna:** I, summer and deep ground at full size (point 3266; `paid-savanna-*`; `FULL=1 FARLOW=.36 LOW=779 HIGH=.76 TRENCH=1`). Left: its other seasons. No pink or purple patches.
-- **Marsh, Tundra, Desert, Volcanic:** fourth drafts shown (points 3301 to 3303, 3309 to 3311), files in README round 51; waiting for the pick, then 5 paid pictures each, $0.36. The Tundra's summer: low land green, ice on glacier, pillars and peaks; winter: all white and frozen.
+- **Tundra:** H, summer and deep ground at full size (point 3317; `paid-tundra-*`), one ground `TUplane TUstand`, `bend`. Left: its other seasons; winter all white and frozen.
+- **Volcanic:** C, summer and deep ground at full size (point 3332; `paid-volcanic-*`), one ground `VOplane VOstand`, `glow`, README round 53. Left: its other seasons.
+- **Desert:** K, summer and deep ground at full size (point 3340; `paid-desert-*`), one ground `DEplane DEstand`, README round 54. Left: its other seasons.
+- **Marsh:** M and N shown (point 3341), README round 54; waiting for the pick, then 4 paid pictures, $0.29.
+- **A grove or anything that reaches from near to far stays painted on the ground**, never one cut-out.
+- **Winter: every land has one, the Jungle too; the Wasteland's is frost and ice, no snow (point 3333).**
+- **A one-ground land's still water is made by the game, as the Taiga's (point 3329):** mask `<L>-water1`, `planewater.py`, then `ripple`, `mirror`, `deepw` in `LANDS`.
+- **`python3 weeds.py <pic>` before any draft is shown: no weed or bush on the near rise over .6 of a person** (point 3331).
+- **A new land is a panorama seen from high up:** say how small the largest tree below is; `panorama.py` 6 or more.
 - **A new land's prompt starts with the style line** and is checked with `stylelook.py` (anime 7 or more, grit 3 or less) before it is shown; a fault is drawn anew, not edited.
 - **A new land's draft, the quick way (round 48):** layout and accepted concept attached (`prompts/new-desert-1.txt`), then `newfront.py` (the Savanna's proven front) and `prompts/new-desert-1b.txt` (only its material changes), then one edit for tall plants (`-1c`), and water or lava taken out of the middle where there is some (`new-marsh-1c`, `new-volcanic-1c`).
 - `stills.py` makes a country's three page pictures. **A cave under the ground (points 3254, 3260):** `raw/earth/seacave-ask.png`, `prompts/seacave-A.txt`, then the paid pair (deep, cavern) and `joincave.py`; `tall: 1396` in `taiga.js`; all of it under the tenth floor.
@@ -142,6 +150,7 @@ For open water and plains, in place of the three moving layers. Paid layers stay
 1. `plane.py open <page> <P> <L>far.webp <L>mid2.webp <L>close.webp`. If the land ends before the bottom edge where the front hill stood (print the last row of each column), paint it on first (`prompts/SA-under1.txt`).
 2. The mask: `prompts/RV-stand1.txt` on `open-<P>-s.png`; one flat colour a thing. `plane.py hole <P> <mask>`.
 3. The empty ground: `prompts/RV-plane1.txt` on `hole-<P>.png`.
+   `ownback.py <page> <P> <front.webp> <whole.png>` after step 1: the painting's own pixels. Tall things mirrored in water: `bend` in `LANDS`, as in the Tundra.
 4. `plane.py lay <page> <P> <plane> <mask> sea=<horizon>,<front>`; horizon = the row where the plain meets the far hills. `standjs.py <P>stand=<P>`; `taiga.js`: `['<L>front', '<P>plane', '<P>stand']`, `sea: [horizon, front]`.
 5. `slide.py`: anything over 20 with a long contact is seen. Cliffs in terraces: near ones from the whole picture, those behind from a picture without the near ones (`back=`), and far hazy cliffs left in the ground picture.
 6. Shots at -320, 160, 320 shown to the cheap look BESIDE the painting, and the Gate view.

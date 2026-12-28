@@ -1,88 +1,13 @@
 [
  {
-  "id": "shooter-normal-a",
-  "cry": {
-   "was": "It rears up furiously in the air, wings spread wide, jaws open, legs flung apart.",
-   "why": "Lost its idea: furious tight loops became a plain rearing pose"
-  }
- },
- {
-  "id": "alchemist-normal-a",
-  "cry": {
-   "was": "It stands almost on its head, wing-cases flared, its nozzle thrust straight up in warning.",
-   "why": "Lost its idea: no steam bangs popping, only a raised nozzle"
-  }
- },
- {
-  "id": "area-damage-wizard-boss-a",
-  "cry": {
-   "was": "It rises tall and snaps its vast wings straight up, showing their whole pattern in cold menace.",
-   "why": "Lost its idea: wing patterns never ignite, only get shown"
-  }
- },
- {
-  "id": "single-target-wizard-elite-a",
-  "idle": {
-   "was": "It stands poised with its tall horn of amber globes held high, staring coldly ahead.",
-   "why": "Lost its idea: no spark hopping between the horn globes"
-  }
- },
- {
-  "id": "rogue-elite-b",
-  "idle": {
-   "was": "It perches bolt upright on a bare branch, head turned sharply to the right, watching greedily.",
-   "why": "bare branch is scenery it has to perch on"
-  }
- },
- {
-  "id": "balanced-fighter-normal-b",
-  "attack": {
-   "was": "It pounces far to the right, body stretched long, sinking its long fangs in first.",
-   "why": "sinking fangs in needs the victim's body in the picture"
-  },
+  "id": "single-target-wizard-normal-d",
   "windup": {
-   "was": "It rears up fully, leaning back to the left, banded front legs high and fangs bared.",
-   "why": "goes with the other half"
-  },
-  "grip": {
-   "was": "body",
-   "why": "goes with the other half"
-  }
- },
- {
-  "id": "heavyweight-elite-a",
-  "idle": {
-   "was": "It floats flat on a patch of water, its huge hooked forelegs held open, patiently hungry.",
-   "why": "floating on a patch of water needs scenery"
-  },
-  "cry": {
-   "was": "It slaps both huge hooked forelegs down flat on the water, throwing up a furious splash.",
-   "why": "slapping the water and splashing needs scenery"
-  }
- },
- {
-  "id": "sniper-boss-a",
-  "cry": {
-   "was": "She flips up her eyepiece and beckons to the right with one finger, smiling wickedly.",
-   "why": "flipping eyepiece and beckoning leaves no hand for the giant crossbow"
-  }
- },
- {
-  "id": "single-target-wizard-boss-a",
-  "torn": {
-   "was": "gown's keyhole neckline torn wide, one sleeve ripped off, skirt split to the hip",
-   "why": "keyhole neckline torn wide, nothing said to keep bust covered"
-  }
- },
- {
-  "id": "summoner-normal-b",
-  "windup": {
-   "was": "It leans far back to the left on its thin legs, the egg ball swung high in its jaws.",
-   "why": "19 words, not 8 to 16; say less"
+   "was": "It rears back to the left, stalked head thrown back, a ruby spark gathered between its eyes.",
+   "why": "leave out \"spark\""
   },
   "attack": {
-   "was": "It lunges right and shakes the egg ball in its jaws, cat-sized hatchlings leaping out, fangs first.",
-   "why": "goes with the other half"
+   "was": "It lunges right, whipping its stalked head forward, a jagged ruby lightning bolt leaping from between its eyes.",
+   "why": "leave out \"lightning\""
   },
   "grip": {
    "was": "body",

@@ -11,7 +11,7 @@ LAND = {**{k: v for k, v in L.LOOK.items()},
  'waterside': 'the open sea, white cliffs, a lighthouse on a headland, a sandy bay with fishing boats. Weather: rain, thunderstorm, fog, snow.',
  'forest': 'old oaks and beeches rising hill behind hill, a clearing with a small lake, moss and ferns, sunbeams through the leaves. Weather: rain, thunderstorm, fog, snow.'}
 NAMES = dict(waterside='on the coast', forest='in the forest', plains='on the plains', tundra='on the tundra', volcanic='in volcanic land', **{k: f'in the {k}' for k in ('wasteland', 'taiga', 'jungle', 'savanna', 'desert', 'riverlands', 'hills', 'marsh', 'mountains')})
-ONE = [json.loads(l) for l in open('table/final/one.jsonl')]; STEP = [e for e in ONE if e.get('row') == S.STEP]; BY = {b['first']: (v, b) for v, b in Z.B.items()}
+OUT = 'table/tiers/taken-out.jsonl'; ONE = [json.loads(l) for l in open(OUT if __import__('os').path.exists(OUT) else 'table/final/one.jsonl')]; STEP = [e for e in ONE if e.get('row') == S.STEP]; BY = {b['first']: (v, b) for v, b in Z.B.items()}
 ROOM = {}; cur = None  # what stands in each building at each tier: the ACCEPTED layouts (E-0691 layouts.txt, points 3222, 3228), never the older notes of E-0648 tiers.txt
 import glob
 for f in ('layouts-below.txt', 'layouts.txt'):  # a building that only stands below has its row there

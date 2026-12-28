@@ -438,7 +438,7 @@ function conflictFoe(d: DealPick | null): string | undefined {
 /** One quest's skeleton: level, enemy type, mods, the node line with each fight's foes (D-0305, D-0310, E-0387). Drops and gold come after (fillRewards). */
 function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLevel: number, squad: Merc[], used?: Set<string>, dealt: DealPick | null = null, o: { foe?: string } = {}): Quest {
   const r = s.rng, q = P.quest;
-  const id = newId(s, 'q'), level = Math.max(1, baseLevel); // R88 (D-1103 point 51): every card at the squad's level, no level offset
+  const id = newId(s, 'q'), level = Math.max(difficulty === 'nightmare' ? q.nightmareMinLevel : 1, baseLevel); // R88 (D-1103 point 51): every card at the world level, no offset; point 3339: a nightmare never under Lv 20
   // E-0387 (D-1103 points 144-152, D-1218): the enemy type fixes Weak and Resist (Storm = Lightning, Dark = Chaos); the six neutral types have
   // none; Unknown keeps D-0310's deal of about 3 ordered pairs or none, of the six elements (D-1218: Spirit among them, amending point 144)
   // D-1103 point 338: an enemy type with no leaned LOCATION left free this week is not dealt (only then does the pick differ; a new type reads its stand-in's)
@@ -676,7 +676,7 @@ export function lockedPlaces(s: GameState): LockedPlace[] {
     : { difficulty: 'hard', title: 'Hard quest', line: `Opens with the War Room's Hard Quests upgrade (War Room tier ${tierOf(HARD_NODE)})`, next: false });
   if (!on('nightmare')) out.push(nightmareOpen(s) && !dealt('nightmare') ? left('nightmare', 'Nightmare quest') : nightmareOpen(s)
     ? { difficulty: 'nightmare', title: 'Nightmare quest', line: "Nightmare Quests bought: a nightmare quest comes with next week's board", next: true }
-    : { difficulty: 'nightmare', title: 'Nightmare quest', line: `Opens with the War Room's Nightmare Quests upgrade (War Room tier ${tierOf(NIGHTMARE_NODE)}). It stays up to ${P.quest.nightmareWeeks} weeks and is replaced once a squad is sent`, next: false });
+    : { difficulty: 'nightmare', title: 'Nightmare quest', line: `Opens with the War Room's Nightmare Quests upgrade (War Room tier ${tierOf(NIGHTMARE_NODE)}). It is always Lv ${P.quest.nightmareMinLevel} or higher, stays up to ${P.quest.nightmareWeeks} weeks and is replaced once a squad is sent`, next: false });
   return out;
 }
 

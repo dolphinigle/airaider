@@ -6,7 +6,7 @@
 import collections, concurrent.futures as cf, json, os, random, re, sys, splashes as L
 F, E, P, J, n, HERE, ALL = L.F, L.E, L.P, L.J, L.n, L.HERE, L.ALL; I = E.I; os.makedirs(HERE + '/sprite', exist_ok=True); from motif import stem, STOP
 DR = collections.defaultdict(dict)
-for k, x in J(HERE + '/drawn.json').items():
+for k, x in __import__('drawn').load().items():
     if x['sprite']: i = max((i for i in ALL if k.startswith(i + '-')), key=len); DR[i][k[len(i) + 1:]] = x['sprite']
 IDEAS = J(E.X(652) + '/ideas.json'); POOL = lambda f: J(E.T.POOL + f + '.json'); FROM = ['who', 'people', 'body', 'expression', 'clothes', 'weapon']
 OVER = re.compile(r"\b(feet|foot|toes?|heels?|knees? bent|fingers?|fingertips?|knuckles|eyebrows?|brows?|eyelids?|(left|right)( |-)(hand|arm|foot|leg|paw|claw|shoulder|side)|camera|viewer|degrees?)\b", re.I); HARD = re.compile(r"\b(eyebrows?|(left|right)( |-)(hand|arm|foot|leg|paw|claw)|camera|viewer|degrees?)\b", re.I); TWO = re.compile(r', then\b|\bthen\b| before | and then ', re.I)

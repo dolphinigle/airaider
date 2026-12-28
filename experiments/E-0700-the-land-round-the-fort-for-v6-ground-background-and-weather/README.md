@@ -447,6 +447,33 @@ All on Codex, free.
 - Shown: Marsh F (`new-marsh-l`), G (`-n`); Tundra F (the old one), G (`new-tundra-k`), H (`-n`), low land green in summer; Desert F (`new-desert-h`), G (`-i`); Volcanic C, E, F (old) and G (`new-volcanic-l`).
 - **Waiting on the designer:** the pick for each land; then $0.36 each.
 
+### Round 52: the Tundra at full size; Marsh, Desert, Volcanic drafts again (points 3316 to 3319)
+
+- **Tundra H, paid: 4 pictures, $0.29,** none lost: `paid-tundra-whole` (attached: draft H, `new-tundra-n`), `-front` and `-behind` (attached: the full-size whole), `-deep` (attached: the draft `deep-tundra-mended`). Cut with `FULL=1 LOW=779 HIGH=.76 TRENCH=1 NAMES="TUfront TUclose"`. **A land with one ground needs only TWO layers, the front and all the land behind,** not three. `ownback.py` (new) lays the painting's own pixels in wherever the front does not hide it, and takes pink rims off. The empty ground behind the cliffs stays the free one (`TU-plane1`).
+- **`bend` in `LANDS` (new):** with a straight curve every row of water moves at its own speed, and the tall ice's mirror image in the water broke into steps. The far fjord now moves nearly in one piece (0 to .13 down to y 580, then .32 at 690), in rows of 2. Control: the cheap look finds 2 of 10 faults in the painting itself, 3 in the scene; 61 fps. Deep ground softened to contrast 30 like the others (43 as painted), join 2.7.
+- **"Too close", measured with `panorama.py` (new; beside the accepted Savanna, 9):** the turned-down marshes 3, the new ones 6 to 8. The words that did it: "a grand, wide panorama seen from high up ... dozens of miles deep ... the largest tree below is no taller than the footpath is wide, the pools are small shining patches, hundreds of them".
+- Shown: Marsh H (`new-marsh-v`), I (`-r`); Desert H (`new-desert-l`, a belt of palm groves with the river inside it), I (`-m`); Volcanic H (`new-volcanic-q`), I (`-r`): a purple cast had come from the violet sky, gone with a charcoal or ash grey one.
+- **Waiting on the designer:** the pick for Marsh, Desert, Volcanic; about $0.29 to $0.36 each. The Tundra's other seasons: only on the designer's word.
+
+### Round 53: the Volcanic at full size, the Tundra's living water, new Marsh and Desert drafts (points 3329 to 3333)
+
+- **Volcanic C, paid: 4 pictures, $0.29,** none lost: `paid-volcanic-whole` (attached: draft C, `new-volcanic-f5`), `-front` and `-behind` (attached: the full-size whole), `-deep` (attached: `deep-volcanic-mended`). Cut with `FULL=1 LOW=782 HIGH=.76 TRENCH=1 NAMES="VOfront VOclose"`; plane `sea=400,690`, `VO-stand1`, `VO-plane1`; the right cliff with its ruins and lava falls moves as one block (`block.py VO 1395 2340 530 520`, new). A dark smoky sky of its own, no sun. 61 fps; the cheap look finds no more faults in the scene than in the painting; join 2.2.
+- **Lava glows (`glow.py`, new; `glow: true` in `LANDS`):** the lava of each layer is laid over the darkened land, so it still shines at night and in storms: `python3 glow.py <page> VOplane+ VOstand VOfront@778 DVO`.
+- **The mask left out the bright core of the lava falls,** so they turned grey: `plane.py` now gives a lava fall to the cliff it runs down. Found by counting hot pixels against the painting (3,305 painted, 3,010 in the scene); the cheap look only spoke of a "red ghost", which measuring showed is not there.
+- **The Tundra's water is made by the game (`mirror`, `ripple`, `deepw` in `LANDS`; `planewater.py`, new, cuts its mask):** the mountains turn over at the far shore, each spire and cliff at its own foot, in thin swaying rows, then the water's colour and the ripples; rain rings. With the weather's grey it read as murky (6 of 10); a glacier turquoise of its own and half the sway: 7. 61 fps.
+- **Fog on a one-ground land** began with a hard line at the horizon; it now fades in over 150 units above it.
+- **`weeds.py` (new): the tallest weed or bush on the WHOLE near rise, five crops.** Desert I had passed because only the front edge was measured; it reads 1.7 to 2.0 persons there. The bar is .6, now asked of every draft.
+- **Marsh, from scratch:** J (`new-marsh-x3`: panoramic 8, weeds .4) and L (`new-marsh-x5`: panoramic 7, likeness to the Black Marsh 7 of 10, weeds .25; it replaced K, `new-marsh-x2`, whose moss mat read as .8 to 1.0).
+- **Desert, from scratch:** K (`new-desert-q`, weeds .25 to .4; the river scored like I's, 7 of 10); it replaced J (`new-desert-o`), where one bush by the pool was a person high. Their line work is still softer than the other lands (anime 4 to 7).
+- Recorded, for later: every land gets a winter; the Wasteland's is icy, without snow (point 3333).
+
+### Round 54: the Desert at full size, the Marsh swampier (points 3340, 3341)
+
+- **Desert K, paid: 4 pictures, $0.29,** none lost: `paid-desert-whole` (attached: draft K, `new-desert-q`), `-front`, `-behind` (attached: the full-size whole), `-deep` (attached: `deep-desert-mended`). Cut with `FULL=1 LOW=782 HIGH=.76 TRENCH=1 NAMES="DEfront DEclose"`; plane `sea=240,690`, `DE-plane1`, `DE-stand2`; `block.py DE -1 760 500 440`; river lights `DEwater` (`LOOSE=1 planewater.py`). 56 fps; the cheap look finds no more faults in the scene than in the painting.
+- **The palm grove along the river stays painted on the ground:** the mask took it as one piece reaching from near to far, and it would have slid over the river by up to 87 units. `DE-stand2` is `DE-stand1` without the groves.
+- **A level line in layered stone** (6.7 at 972 units, where the attached strip had ended): `wavy.py` (new) bends the rows round it into a wavy layer; 3.1 after.
+- **Marsh, from scratch, eight takes (`new-marsh-z1` to `-z8`).** Shown: M (`-z7`: firm mud behind the path, likeness to the Black Marsh 7 of 10, weeds .4, anime 6 to 7), N (`-z5`: panoramic 8, weeds .4, anime 6). What made it a swamp: opaque black-brown water half under duckweed, mud banks and hummocks between the pools, trees on stilt roots; "patches of water simmer with fine bubbles, each as tiny as a pebble". **"Dead", "rotting" and "half-dead" pulled the style to western painting (anime 3 to 4);** plain words for the same things and "clean, dark ink outlines ... flat colours in two or three clear tones" brought it back.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

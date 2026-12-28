@@ -1,6 +1,6 @@
 """one enemy of every faction and archetype that has no splash yet (point 2378), ranks, sexes and peoples spread evenly, the crocodiles in: PILOT=pilot-one python3 -B pick6.py, then twenty.py splashes, api.py all 12"""
 import collections, json, os, random, twenty as T
-E = T.E; J = E.J; DR = J(T.HERE + '/drawn.json'); r = random.Random(2378); C, S = [], []; os.makedirs(T.W + '/logs', exist_ok=True); AR = collections.Counter()
+E = T.E; J = E.J; DR = __import__('drawn').load(); r = random.Random(2378); C, S = [], []; os.makedirs(T.W + '/logs', exist_ok=True); AR = collections.Counter()
 for t in E.DATA:
     i = t['id']; X = J(f'{T.HERE}/table/{i}.json'); s = {x['id']: x for x in J(f'{T.HERE}/splash/{i}.json')}; G = collections.defaultdict(list); N = [collections.Counter() for _ in range(3)]; share = collections.Counter(x['sex'] for x in X); done = {x['id'].rsplit('-', 2)[0] for x in X if f"{i}-{x['id']}" in DR}
     for x in X: G[x['id'].rsplit('-', 2)[0]].append(x)

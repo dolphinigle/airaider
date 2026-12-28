@@ -1,0 +1,6 @@
+"""python3 wavy.py <deep.webp> <row> [height 9] [reach 70]   a level line left in the deep ground becomes a wavy layer: the rows round it (units, the land's picture) are bent up and down along the picture, fading out <reach> above and below. For layered stone (the Desert); then linecheck.py"""
+import sys, numpy as np; from PIL import Image; from scipy import ndimage as N
+f = sys.argv[1]; c = float(sys.argv[2]); A = float(sys.argv[3]) if len(sys.argv) > 3 else 9; R = float(sys.argv[4]) if len(sys.argv) > 4 else 70
+a = np.asarray(Image.open(f).convert('RGB')).astype(np.float32); h, w = a.shape[:2]; s = 2332/w; y = np.arange(h)*s+852; x = np.arange(w)*s; g = np.random.default_rng(7)
+v = sum(np.sin(x*2*np.pi/l+g.uniform(0, 7))*k for l, k in ((760, .5), (410, .35), (190, .22), (83, .1))); v *= A/np.abs(v).max(); fade = np.clip(1-np.abs(y-c)/R, 0, 1); fade = fade*fade*(3-2*fade); r0, r1 = max(0, int((c-R-852)/s)), int((c+R-852)/s)+1
+Y, X = np.mgrid[r0:r1, 0:w].astype(np.float32); Y += (v[None]*fade[r0:r1, None]/s); b = np.stack([N.map_coordinates(a[..., i], [Y, X], order=1, mode='nearest') for i in range(3)], -1); a[r0:r1] = b; Image.fromarray(a.clip(0, 255).astype('uint8')).save(f, quality=94, method=4); print('bent', r0, r1)

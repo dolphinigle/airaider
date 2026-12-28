@@ -1,0 +1,20 @@
+[
+ {
+  "id": "cultists/area-damage-wizard-normal-c",
+  "like": "bandits/area-damage-wizard-normal-c",
+  "wrong": "Both are robed men pounding a thick staff down, spikes bursting up around them, shouting at the viewer.",
+  "instead": "He rips his bone staff upward out of the ground, dragging a row of glowing blood spikes toward the viewer."
+ },
+ {
+  "id": "southern-isles/area-damage-wizard-normal-c",
+  "like": "ghosts/area-damage-wizard-elite-a",
+  "wrong": "Both are men heaving a wooden staff upward with a towering wave rearing over them, raging at the viewer.",
+  "instead": "He rides the breaker's crest in a low crouch, wave-carved staff levelled at the viewer, roaring."
+ },
+ {
+  "id": "tribesmen/area-damage-wizard-normal-c",
+  "like": "orc-horde/area-damage-wizard-normal-c",
+  "wrong": "Both are women thrusting a staff at the sky, lightning crashing around them, shouting a command at the viewer.",
+  "instead": "She chops her double-axe staff sideways like an axe, forked blue lightning ripping from its blades toward the viewer."
+ }
+]

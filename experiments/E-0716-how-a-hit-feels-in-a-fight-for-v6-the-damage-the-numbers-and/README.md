@@ -2,7 +2,7 @@
 id: E-0716
 title: How a hit feels in a fight for v6: the damage, the numbers and the effects (concept art)
 date: 2026-12-28
-status: planned           # planned | running | done | abandoned
+status: running           # planned | running | done | abandoned
 type: lab
 question: What does a fight in v6 look like at the moments still missing, crit, weak, resisted, a mod broken by an item, the envoy at the start, a quest under a condition?
 verdict:                  # one line, filled in when done: the answer
@@ -62,3 +62,42 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 
 **The health bar shows what was lost (point 3325):** the bar drops to the new HP at once; the lost part stays lit in yellow, then drains down to the new HP and is gone. The struck unit's bar stays on top of everything, the crit's red screen too. *Claude's* timing: the yellow holds until 0.38 s after the crit's freeze ends (0.45 s after a plain hit's), then drains in 0.52 s; the first 0.09 s it is white. Measured on the page: 100% red before, 20% red and 80% yellow at a 96 crit, 20% red and empty after.
 
+**Never the whole screen (point 3327):** both looks turned the entire screen and back, and that "tires the eyes"; the designer: "just add BORDER to the screen". The health bar is accepted. The whole-screen versions are kept in `live/page-whole-screen.html`; `live/page.html` is the border, with and without the eyes.
+
+**Comic lines, the border dropped (point 3336):** `live/page.html` now shows thick ink lines from all around, or stripes along the swing, both behind every fighter, with the background and the waiting fighters at a fifth of their colour while the attacker and the struck foe keep theirs. Measured: the picture's average brightness hardly moves (99 to 95 and 98 of 255); 21% and 26% of the screen changes strongly. The border versions: `live/page-border.html`.
+
+**More lines, thicker, the filter softer (point 3337):** 42 lines from all around (30 before) at about twice the width; 17 stripes along the swing (11) at about twice the thickness; the filter takes 28% of the colour, not 80%, and hardly darkens. Average brightness 99 to 106 and 95; the lines now change 32% and 46% of the screen strongly.
+
+**Colour by damage type (point 3338):** the lines are accepted ("yes its good now") and now lie over the waiting fighters. `live/build.py` reads the six types and their colours out of `docs/design/damage-types.md`; the page has a button for each. Haiku on the six side by side: every number readable, five colours clear; Lightning's blue is the weakest and closest to Frost's. Measured apart (colour difference): the closest pair is Lightning and Dark at 35, for red-green colour-blind eyes Fire and Spirit at 26.
+
+**A drawn effect for each element, Frost first (point 3342):** `prompts/fx-frost-3.txt` (Codex, 56 s, $0), kept as `raw/fx/frost.png`; `live/build.py` cuts the ground away and snaps every pixel to black, white or the type's colour; `live/page.html` lets it burst out of the blow. The prompt says what the picture is for, how the game uses it and the three colours; the shapes are Codex's.
+- **What went wrong first:** `fx-frost-1`, with the Physical crit attached, copied its speed lines and the sword's arc, and painted a checkerboard for "transparent". `fx-frost-2`, with nothing attached and a flat magenta ground, was clean but read as energy (Haiku: frost, 65%). `fx-frost-3` adds the need "real, solid, heavy, freezing ice ... never light, lightning or energy": frost, 85%, "solid ice".
+- Magenta is safe here only because the art is three flat colours that are snapped afterwards; painted cut-outs keep native transparency.
+
+**Only the border (point 3344):** the burst of `fx-frost-3` was "bad": Codex draws what comes in from the edges, Godot does everything on the enemy. `fx-frost-4` has the right place (62% of the picture open, the middle two thirds empty, all four edges covered) but read as a comic burst; `fx-frost-5`, "the edges of the wide screen freeze over in an instant", is in the page (Haiku in the fight: frost, 85%, against 70%). It clips the far-right waiting archer and the end of its health bar.
+
+**As light as the spikes, no outlines (point 3348):** `live/density.py` measures a border (`raw/refs/spikes-only.png` by `live/spikes-only.cjs` is the target).
+
+| Picture | Covered | At the very edge | Separate pieces | Reads as |
+|---|---|---|---|---|
+| Physical's spikes, the target | 25% | 47% | 60 | |
+| `fx-frost-5` | 38% | 99% | 1 | frost |
+| `fx-frost-6`, the spikes attached "only for density" | 21% | 51% | 49 | lightning, 80%: the attachment pulled it to thin streaks |
+| `fx-frost-7`, density in words, "a white lit side and a blue shaded side" | 12% | 39% | 37 | frost, 90%, too thin |
+| `fx-frost-8`, bigger pieces, "about a third" asked for, a black side on many | 27% | 64% | 51 | frost, 85%; in the page |
+
+- **For the other elements:** start from `prompts/fx-frost-8.txt`, attach nothing, ask for a third to get a quarter.
+
+**Back to the spikes for every type (point 3351):** "the physical one is still better ... use the physical just color it". The drawn Frost borders are turned down (`raw/fx-turned-down/`, `raw/pics/fx-frost-*.png`); the page shows the same spikes in the six types' colours.
+
+## Where it stands (2026-12-28)
+
+**Accepted (point 3352):** the crit, the health bar that shows what a hit took, the six damage types with their colours. The page shows them all; for the builder: `live/page.html` (`inkBurst` the spikes, `bar` the health bar, `draw` the timing).
+
+**Next, in order:**
+1. A battle item breaking an enemy's mod (Soulbane coating against Ethereal).
+2. The envoy speaking at the start of a faction's quest.
+3. A quest under a condition: Blood Moon, Dread Fog.
+4. Weak and resisted hits: the first pictures have had no word from the designer; draw them again in the accepted crit's manner, the struck foe clearly hurt (`weak-1` read as attacking).
+
+**Open for the designer:** should v6 have a condition that makes the squad stronger? Today none does.

@@ -1,12 +1,19 @@
 [
  {
-  "id": "hexer-boss-a",
-  "attack": {
-   "was": "He hooks the staff's pearl far out to the right and hauls back on it, merciless.",
-   "why": "Hooks out, then hauls back: two moments, and the pull goes left"
-  },
+  "id": "hexer-normal-d",
+  "torn": {
+   "was": "kelp chest wrap torn to a few ribbons, sarong ripped to the hip, amber belt broken",
+   "why": "chest wrap in a few ribbons leaves her bust essentially uncovered"
+  }
+ },
+ {
+  "id": "hexer-normal-c",
   "windup": {
-   "was": "He leans far to the left, the staff held upright and close in both hands, coldly intent.",
+   "was": "He leans far back to the left, barbed staff raised high in both hands, the ghostly stingray curled close.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "He lunges right, dipping the barbed staff low in both hands, the ghostly stingray gliding off its tip.",
    "why": "goes with the other half"
   },
   "grip": {
@@ -15,17 +22,17 @@
   }
  },
  {
-  "id": "witch-shaman-boss-b",
+  "id": "area-damage-wizard-normal-c",
   "windup": {
-   "was": "She leans far back to the left in midair, nine pearls gathered above her raised right hand.",
-   "why": "leave out \"right hand\""
+   "was": "He bends far back to the left, heaving the wave-carved staff high in both hands, a breaker rearing overhead.",
+   "why": "19 words, not 8 to 16; say less"
   },
   "attack": {
-   "was": "She lunges to the right in midair, nine pearls streaming close off her outstretched right hand, merciless.",
-   "why": "leave out \"right hand\""
+   "was": "He slams the wave-carved staff down to the right with both hands, roaring, the breaker crashing before it.",
+   "why": "goes with the other half"
   },
   "grip": {
-   "was": "right hand",
+   "was": "both hands",
    "why": "goes with the other half"
   }
  }

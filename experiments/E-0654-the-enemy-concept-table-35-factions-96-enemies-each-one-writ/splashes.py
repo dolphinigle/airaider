@@ -12,7 +12,7 @@ KIND = {'skeletons': 'A skeleton is bare bones and has no gender: always "it", n
 def table(i): return J(f'{HERE}/table/{i}.json')
 def drawn():
     """poses already drawn, by faction and id: the kept pictures, the newest round last"""
-    o = collections.defaultdict(dict); K = {d['id'] if isinstance(d, dict) else d for d in J(HERE + '/drawn.json')}
+    o = collections.defaultdict(dict); K = {d['id'] if isinstance(d, dict) else d for d in __import__('drawn').load()}
     for r in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds', 'pilot-again', 'pilot-four', 'pilot-poses', 'pilot-sheets', 'pilot-three', 'pilot-splash', 'pilot-one', 'pilot-fae', 'pilot-fae2', 'pilot-fae3'):
         if r == 'pilot-one': [o[i].pop(k, None) for i, v in J(HERE + '/rewritten.json').items() for k in v]   # written again after their first picture (redo.py)
         f = f'{HERE}/{r}/table/splash.json'
