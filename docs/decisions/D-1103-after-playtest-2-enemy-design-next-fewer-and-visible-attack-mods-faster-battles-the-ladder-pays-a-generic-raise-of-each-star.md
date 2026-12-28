@@ -7009,3 +7009,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3522. **The second pilot of the epithet events is accepted; the other 241 pictures are drawn** (2026-12-28, the designer; E-0553, FT-163). Verbatim: "looks fine." (on five new events and the first 5★ captive sold, asked: "Are these good? If so, I'll draw the other 241, one picture per event").
 
 3524. **Faction flags chosen: the deer (Woods), the sakura (Empire), the sun and wave (Isles), the howling wolf with thicker lines (Tribes); the Bazaar, the Throne and the Horde again** (2026-12-28, the designer; E-0725, on point 3521). Verbatim: "deer, sakura, sun and wave, (B) for wolfkin but make the lines thicker so its easier to see from a distance, catfolk both weird, dragon too similar to wolf, redo with several options. orc looks bad from a distance, reod." So `flag-woods-2`, `flag-empire-2` and `flag-isles-2`, each the left flag; the Kingdom's lion and the Jarldom's axes stay (point 3520).
+
+3526. **The Kingdom's home is very good** (2026-12-28, the designer; E-0725, `home-kingdom-11.png`). Verbatim: "the new kingdom is very good."

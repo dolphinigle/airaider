@@ -31,10 +31,10 @@ C = {  # the faction's colours (v5/src/engine/data/factions.ts), where the home 
 N = dict(F); e = html.escape
 sw = lambda k, i: f'<span class="sw" style="background:{C[k][0]}"></span><span class="sw" style="background:{C[k][1]}"></span> {C[k][2][0].upper() + C[k][2][1:]}: {C[k][i]}.'
 W = {  # where we stand in each picture
- 'kingdom': 'from the high ground across the gorge', 'woods': 'from the terrace over the lake', 'jarldom': 'from the water, looking up', 'empire': 'from the sky', 'isles': 'from a palace terrace, looking down',
+ 'kingdom': 'from above its near roofs', 'woods': 'from the terrace over the lake', 'jarldom': 'from the water, looking up', 'empire': 'from the sky', 'isles': 'from a palace terrace, looking down',
  'tribes': 'from a rock ledge over its valley', 'bazaar': 'from a high rooftop', 'throne': 'from the foot of the stairs, looking up', 'horde': 'from the watchtower at the gate'}
-O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = {}  # the picture's round; 4 for the rest
-NEW = []
+O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = dict(kingdom=11, woods=9, jarldom=9, empire=9, isles=9)  # the picture's round; 4 for the rest
+NEW = ['woods', 'jarldom', 'empire', 'isles']
 FL = {  # round 3: what each flag shows, left to right, Claude's; the symbol is also the faction's icon in the game
  'tribes': ['the same wolf, thicker lines', 'the same wolf, one solid shape'], 'bazaar': ['a cat’s face', 'a cat’s eye', 'a key', 'a clawed paw print'],
  'throne': ['a dragon in a ring', 'a dragon’s wing', 'a winding dragon', 'a horned head from the front'], 'horde': ['a fist', 'two great tusks', 'a handprint', 'a simple tusked skull']}
@@ -59,8 +59,7 @@ for k, o in FL.items():
     p = f'raw/pics/flag-{k}-3.png'
     if os.path.exists(p): B0 += '<div>' + fig(put(p, f'flag3-{k}.webp', 92), N[k] + '. ' + ', '.join(f'{n + 1}: {x}' for n, x in enumerate(o))) + '<div class="ics">' + ''.join(small(cut(p, len(o), n), str(n + 1)) for n in range(len(o))) + '</div></div>'
 B0 += '</div></section><section><h2>Chosen flags</h2><div class="ics">' + ''.join(small(cut(p, 2, 0), n) for n, p in OK) + ''.join(small(cut(f'raw/ref/banner-{k}.png', 1, 0), N[k]) for k in ('jarldom', 'kingdom')) + '</div></section>'
-B0 += '<section><h2>Western Kingdom, closer and from higher up</h2>' + fig(put('raw/pics/home-kingdom-11.png', 'pilot-kingdom-3.webp', 93), 'NEW', 'wide') + '<div class="row">' + fig(put('raw/pics/home-kingdom-9.png', 'pilot-kingdom-1.webp', 93), 'Pilot 1, before') + '</div></section>'
-B = B0 + '<section><h2>The nine homes so far, flags not fixed yet</h2><div class="two">' + ''.join(fig(put(f'raw/pics/home-{k}-{R.get(k, 8)}.png', f'new-{k}-full.webp', 93), ('NEW: ' if k in NEW else '') + N[k] + ', ' + W[k]) for k in O2) + '</div></section>'
+B = B0 + '<section><h2>The nine homes; the last four wait for their flags</h2><div class="two">' + ''.join(fig(put(f'raw/pics/home-{k}-{R.get(k, 8)}.png', f'new-{k}-full.webp', 93), ('NEW: ' if k in NEW else '') + N[k] + ', ' + W[k]) for k in O2) + '</div></section>'
 B += '<section><h2>The envoys: one personality a faction</h2><p class="c">Four men and four women each, with different bodies, faces and hair, and all with this personality and their faction’s colours.</p><dl>' + ''.join(f'<dt>{n}</dt><dd><b>{e(P[k][0])}.</b> {e(P[k][1])}<br>{sw(k, 4)}</dd>' for k, n in F) + '</dl></section>'
 B += '<section><h2>The lady knight, from before</h2><div class="row">' + fig(put('raw/look/kingdom-woman.png', 'screen-kingdom-woman.webp', 88), 'On the faction screen') + fig(put('raw/pics/envoy-kingdom-woman.png', 'envoy-kingdom-woman.webp'), 'Cut out', 'cut small') + '</div></section>'
 open(O + 'index.html', 'w').write('''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction homes and envoys</title><meta name="claude:search" content="Concept art for the factions of a fantasy mercenary company game: each faction home as a painting, its envoys as cut-out figures, and both together on the game screen. Dark gallery page; pictures enlarge."><meta name="viewport" content="width=device-width,initial-scale=1"><style>
