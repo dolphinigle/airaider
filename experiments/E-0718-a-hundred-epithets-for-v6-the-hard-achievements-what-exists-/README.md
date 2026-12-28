@@ -35,7 +35,7 @@ Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of
 
 **Round 2, answered in point 3346:** the Show-Off, Never Sat Down and Nothing Left to Learn picked, the last with a level 20 skill; a new one from the designer, a weaker skill at level 20 before the best one (the Wrong Talent, *Claude's name*). The rest was not *earned*: what is pure chance and out of the player's hands gives no epithet. The backgrounds against enemies wait for a few new backgrounds. Each skill's mastery counts by itself, so 54 + 38 backgrounds = 92.
 
-**Round 3, waits for the designer** (`table/new3.py`): 12 more, each one something the player can work towards.
+**Round 3, waits for the designer** (`table/new3.py`): 25, each one something the player can work towards: the 18 personalities that have none yet (the designer: "we want one per personality right"), and 7 more.
 
 ## Next
 

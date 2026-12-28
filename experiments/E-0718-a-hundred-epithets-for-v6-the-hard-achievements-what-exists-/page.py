@@ -17,7 +17,7 @@ for l in open(R+'/docs/design/achievement-ideas.md').read().split('\n'):
     if l.startswith('## '): g=l[3:]
     c=[x.strip() for x in l.strip('|').split('|')]
     if l.startswith('| ') and c[0]!='Name' and len(c)==2: old.append([g,c[0],c[1]])
-new=[[t,'','',[[g,n,d,w,False] for g,n,d,w in r]] for t,r in m3.NEW]
+new=[[t,'One for each of the 24 personalities: 6 are agreed (Craven, Quiet, Kind, Wrathful, Humble, Lazy), and here are the other 18.' if t.startswith('Against') else '','',[[g,n,d,w,False] for g,n,d,w in r]] for t,r in m3.NEW]
 life=[[b,e,n,d] for b,e,n,d in m.OLD_LIFE]
 N=sum(not x[4] for g in new for x in g[3]);names=[x[1] for a in new for x in a[3]]
 taken={o[1].lower() for o in old}
