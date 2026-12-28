@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 1 | 0 | 116 | 12 | 9 | 43 | 181 |
+| 3 | 0 | 116 | 12 | 7 | 43 | 181 |
 
 ## Starting the game
 
@@ -189,7 +189,7 @@
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg`, `merc/unit-page-6-captive-wolfkin.jpg` |  | Merc.tsx:455 |
 | Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 8 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
 | Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 7 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
-| Needs none | Relations | Family, friends, rivals, lovers, what they think of each other |  | Was part of the company history, which the year's papers replace (pt 3462); whether v6 still shows who likes whom is open | Relations.tsx:41 |
+| Needs none | Relations | Family, friends, rivals, lovers, what they think of each other |  | Was part of the company history, which the year's papers replace (pt 3462); no screen of its own (pt 3484, Claude's reading) | Relations.tsx:41 |
 | Needs none | Memories | One unit's own story, entry by entry |  | The year's papers replace it (pt 3462) | Chronicle.tsx:27 |
 | Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |
 | Done | The unit card | The small card with its rarity band, everywhere a unit is shown | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` |  | kit/portrait.tsx:101 |
@@ -237,8 +237,8 @@
 | Done | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | The nine marks in full colour are accepted (pt 2714) | Embassy.tsx:20, boardBits.tsx:24 |
 | In other work | In debt or out of favour | What a faction does then |  | Events with pictures (E-0553); a small mark on the Factions screen | events/data.ts:269 |
 | In other work | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  | 330 events with pictures (E-0553); a small mark on the Factions screen | factions/relations.ts:22 |
-| Later | Envoys | A man and a woman for each faction, who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Eighteen units, splash and sprites, after the concept art (FT-135) | factions.ts |
-| Later | Faction leaders | Nine named rulers |  | Later: needs a new kind of unit (FT-042) | factions.ts |
+| **To do** | Envoys | A man and a woman for each faction, who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Eighteen units, splash and sprites: started (pt 3484, E-0725, FT-135) | factions.ts |
+| **To do** | Faction leaders | Nine named rulers |  | Started (pt 3484, E-0725) | factions.ts |
 
 ## Pictures inside the game, drawn in other work
 

@@ -1,0 +1,49 @@
+---
+id: E-0725
+title: Faction envoys and leaders for v6: who they are, then their pictures
+date: 2026-12-28
+status: running
+type: lab
+question: Who are the nine factions' leaders and their eighteen envoys, and what do they look like?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+Point 3484: "Envoy and fation leader we should do actually." Who are they, in one plain sentence each, and then their pictures.
+
+## Setup
+
+- **The order** is [tables.md](../../docs/design/tables.md)'s: concepts, the art concepts of all 27, one picture, then the rest. People follow [unit-art.md](../../docs/design/unit-art.md).
+- **Settled before:** two envoys a faction, a man and a woman, each a splash and sprites (point 2602); each envoy's job, how they arrive and how they talk: `v5/src/engine/data/factions.ts`; the moment one speaks: `screens/midquest-13-envoy-speaks.jpg`.
+- ***Claude's* proposal for the leaders:** one big picture each and no sprites, shown on the faction's page in the Embassy and with events and letters from them. So they need no new kind of unit (FT-042).
+- *Claude's:* five leaders are men and four women. Only the Jarl, the King, the Empress and the Prince were settled as such; the other five were open. Hrolf and Aldric come from v5's sample letters; the rest have no name yet.
+- The nine factions' enemies and bosses (E-0654) were searched for rulers and envoys, so that nobody here is one of them.
+
+## Round 1: the concepts, waiting for the designer
+
+| Faction | Leader | Who they are |
+|---|---|---|
+| Northern Jarldom | Jarl Hrolf, a man | A broad, silver-bearded warrior in a white bear fur, who still fights at the front and drinks with his crew. |
+| Western Kingdom | King Aldric the Second, a man | A handsome, golden-haired king in blue and gold, charming and grand, who loves his court and his own speeches. |
+| Eastern Empire | The Empress, a woman | A serene, beautiful empress in layers of crimson silk, who never raises her voice and misses nothing. |
+| Southern Isles | The Prince of the Isles, a man | A sun-browned, bare-chested pirate prince hung with gold, who laughs loudly and feeds everybody who lands. |
+| Wolfkin Tribes | The Chieftain, a woman | A tall, scarred wolfkin huntress in furs and bone, silent and patient, the best hunter of all the tribes. |
+| Catfolk Bazaar | The Bazaar Master, a woman | A sly, voluptuous catwoman in violet silks and gold keys, who knows everybody's secret and what it costs. |
+| Elven Woods | The Elder, a woman | An ageless elf with white hair to the floor and a crown of living leaves, calm, kind and a little frightening. |
+| Dragon Throne | The Hoardlord, a man | A massive black dragonkin with embers glowing between his scales, draped in gold, who trusts his vault and nobody else. |
+| Orc Horde | The Warchief, a man | A towering, battle-scarred orc with one red tusk, who wears a trophy from every rival who wanted his title. |
+
+| Faction | Envoy | The man | The woman |
+|---|---|---|---|
+| Northern Jarldom | Shieldbearer | A grim, red-bearded giant who carries the Jarl's great round shield and wastes no words. | A tall, ice-blonde shieldmaiden with a scarred cheek, who eyes the gate as if she could kick it in. |
+| Western Kingdom | Knight of the court | A gallant knight in shining plate and a blue cloak, very handsome and very proud of his manners. | A composed lady knight in silver plate, who reads a royal decree like a battle order. |
+| Eastern Empire | Court scribe | A slender, elegant scribe in dark silk with ink on his fingertips, who apologises before every sentence. | A graceful scribe with brushes in her hair, who smiles politely and writes everything down. |
+| Southern Isles | Trade captain | A big, loud captain with an open shirt and a gold tooth, a barrel of rum under one arm. | A curvy, laughing captain in a feathered hat, a basket of fruit on her hip and a cutlass beside it. |
+| Wolfkin Tribes | Warrior | A huge grey wolfkin covered in old scars, who says his message once and leaves. | A wild-haired wolfkin warrior in war paint and a necklace of fangs, who trusts nobody she has not fought beside. |
+| Catfolk Bazaar | Fence | A sleek black panther in a violet hood, all smiles, who always stands where the lamp does not reach. | A flirting catwoman with a thin veil and too many rings, who whispers every offer like a secret. |
+| Elven Woods | Emissary | A quiet, pale-haired elf archer in a leaf-green cloak, whom nobody ever sees arriving. | A dreamy elf sage with flowers in her long hair, who speaks only in verse. |
+| Dragon Throne | Appraiser | A dignified bronze dragonkin in a dark robe with a jeweller's lens, who puts a price on everything he sees. | A cool, immaculate dragonkin woman with a ledger and a small balance, who has never rounded a number. |
+| Orc Horde | Slave trader | A burly, grinning orc with ringed tusks and a belt full of cage keys, who treats every buyer as an old friend. | A muscular orc woman with a coiled whip, loud, cheerful and without any shame. |
