@@ -1062,7 +1062,7 @@ The designer (2026-12-25), on whether every level-up should have its own picture
 - **NEXT, after the pictures' background people are fixed (point 3263): four stories for every tier-up of tiers 2, 3 and 4.** Three generic ones without a trigger, and one tied to the fort's biome (one biome a story, the one that makes sense for the building: "maybe hunter lodge upgrade nets you a lot of fish because your biome is on the coast"); spread over the 14 lands as far as it comes naturally, never forced. Each with its own picture. There are 212 (1, 2 and 1 a building for tiers 2, 3, 4): to write 265 generic (2, 1, 2 a building) and 159 of a biome. To draw: 530, and the 21 with an old room.
   - **The same quality as the rest of the list:** prompts.md "Writing events" and tables.md first; the way of the land events (E-0553 README, last section): ideas side by side, fresh readers for sense, sameness and "told already in the whole list", hand mends; a few buildings to the designer first, then all; the picture table (`behind` included) shown before anything is drawn.
   - **The four casts (point 3287; events.md "Four versions"):** story 1 men only, 2 women only, 3 and 4 mixed; the biome's is the fourth. **The rooms are the accepted ones** (E-0691 `layouts.txt`, never E-0648 `tiers.txt`), in the story and in the picture.
-  - **To settle with the first few:** whether the biome's story gives something (the fish), as tier-ups give nothing today; how the game picks among the four when the biome fits.
+  - **Settled (point 3296):** all 1★ queued events; the biome's story brings a small gift where it comes naturally. Claude's: when the biome fits, its story is the one that comes.
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
 
@@ -1382,3 +1382,11 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
 - **Already asked for:** FT-086, a switch in the settings for each use of the AI.
 - **What bears on it:** our own AI server and credits (FT-064, D-0247, D-0248 as amended by D-1217), and the pictures' quality in the game (point 1094, in the notes above).
+
+## FT-163: v6: the epithet events
+
+**Status:** open, next after FT-128's stories · **Reported:** 2026-12-28 (D-1103 point 3297)
+
+- **Two events for each of the 17 epithets of epithets.md, twenty years apart;** they come the first time in a playthrough that anybody gets it. Read epithets.md "For the event writer" first: the deed is the trigger, {A} can be a man or a woman, a merc or a thrall, and the story works with any name. Mercs only: the Rental; thralls only: Could Have Run.
+- **Twenty years: one event for each personality and one for each people** ("around 35"), about who {A} is, never about age or long service (point 3281).
+- **To clear up:** the 43 nickname events already in the final list (E-0553 `one.jsonl`: a 5★ skill 21, mastering a skill at level 20 21, twenty years 1) were written for the older epithets.
