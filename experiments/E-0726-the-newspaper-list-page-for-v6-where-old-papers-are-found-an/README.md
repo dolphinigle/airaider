@@ -54,5 +54,7 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 **An empty board with a carving** (point 3533): three carvings, `prompts/carved-1..3.txt`: the press in a wreath of the seasons, the goat with the hat, the fort at sunrise. The first draws kept a thin metal rim with rivets (a Haiku look found it after they were shown); `carved-1..3-b` are without it, checked on enlarged crops: no rim, stars and labels right.
 
+**Accepted** (point 3540): the cellar with carving 3, the fort at sunrise; filed as `screens/old-papers-1-year-over.jpg` (`cellar-full-five`) and `old-papers-2-running-year.jpg` (`carved-3-b`). Still open here: the awards of the people of the year (point 3518).
+
 ## Verdict
 

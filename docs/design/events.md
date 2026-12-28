@@ -381,7 +381,7 @@ What surely follows from what the player did or the week brought: a building sta
     - **To add a kind:** one line in the table `KIND` of the mock (E-0722 `mock/year/game.js`), one emblem (its prompt: `prompts/ribbon-pieces-2.txt`), one row here.
   - **It opens with the year's name, six numbers and the people of the year** (point 3478): their sprites large, each in a woodcut frame (point 3482) with a comment in a bubble, the title and the statistic under it.
   - **The week's name stands in a woodcut of its season** (point 3474): blossoms, wheat, grapes, snowy branches.
-- **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. Opened at any time it shows the running year so far, and a switch turns to every past year.
+- **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. A switch turns to every past year. It is opened from the old papers, where the Year in Review hangs once its year is over; while a year runs nothing hangs there (points 3512, 3523, 3540; [concept-art.md](concept-art.md) "Reading old papers").
 - The pictures and the working page: [concept-art.md](concept-art.md) section 5, [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md).
 
 ### No events that teach the game (point 3186)
