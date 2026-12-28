@@ -3184,5 +3184,221 @@
    "total_tokens": 3696
   },
   "usd": 0.0719
+ },
+ {
+  "id": "paid-hills-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1725,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 225
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3680
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-hills-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1730,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 230
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3685
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-hills-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1711,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 211
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3666
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-hills-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1743,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 243
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3698
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-hills-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1745,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 245
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3700
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-hills-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1750,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 250
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3705
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-tundra-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1704,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 204
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3659
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-tundra-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1707,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 207
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3662
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-tundra-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1694,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 194
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3649
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-tundra-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1742,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 242
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3697
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-tundra-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1746,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 246
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3701
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-tundra-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1730,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 230
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3685
+  },
+  "usd": 0.0718
  }
 ]
