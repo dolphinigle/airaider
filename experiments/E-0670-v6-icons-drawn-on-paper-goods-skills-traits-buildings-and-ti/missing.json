@@ -756,11 +756,11 @@
   "concept": "Lean (Body types)"
  },
  {
-  "id": "body-mature",
+  "id": "body-mature-man",
   "group": "Body types",
-  "name": "Mature",
+  "name": "Mature man",
   "artConcept": "the whole figure of a grown man, head to feet, about fifty, grey at the temples with a neat grey beard, upright in a long dark red coat",
-  "concept": "Mature (Body types)"
+  "concept": "Mature man (Body types)"
  },
  {
   "id": "body-slender-man",
@@ -775,6 +775,13 @@
   "name": "Slender woman",
   "artConcept": "the whole figure of a grown woman, head to feet, tall and willowy with long legs, light and graceful, in a long narrow green dress",
   "concept": "Slender woman (Body types)"
+ },
+ {
+  "id": "body-mature-woman",
+  "group": "Body types",
+  "name": "Mature woman",
+  "artConcept": "the whole figure of a grown woman, head to feet, about fifty, dark hair with broad silver streaks pinned up, upright in a long dark red coat buttoned to the neck, one hand on her hip",
+  "concept": "Mature woman (Body types)"
  },
  {
   "id": "body-curvy",

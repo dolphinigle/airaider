@@ -7,23 +7,27 @@ Q=json.load(open(glob.glob(HERE+'/../E-0354*/quotas-v4.json')[0]))['tables']
 F=[('jarldom','Northern Jarldom','northerner','#9ec7dc','#1c3452','bear','athletic'),
 ('kingdom','Western Kingdom','westerner','#233468','#efe2c0','mature','curvy'),
 ('empire','Eastern Empire','easterner','#af3328','#f3dfb4','hunk','mature'),
-('isles','Southern Isles','southerner','#f3a310','#3a2410','bear','mature'),
+('isles','Southern Isles','southerner','#f3a310','#3a2410','bear','athletic'),
 ('tribes','Wolfkin Tribes','wolfkin','#775441','#f0e2c4','bara','athletic'),
 ('bazaar','Catfolk Bazaar','catkin','#704063','#f0dcb0','lean','curvy'),
 ('woods','Elven Woods','elf','#deebc8','#22461e','hunk','slender'),
 ('throne','Dragon Throne','dragonkin','#2c2828','#e8a83a','hunk','curvy'),
-('horde','Orc Horde','orc','#1e4a2c','#e8d6aa','bara','athletic')]
+('horde','Orc Horde','orc','#1e4a2c','#e8d6aa','bara','thick')]
+# the designer, on the second proposal: two musclegut fewer, one bear and one mature more
+SWAP={('northerner','man'):('musclegut','mature'),('westerner','man'):('musclegut','bear')}
 def mark(k):
     im=Image.open(f'{RAW}/marks/{k}.png').convert('RGBA'); im.thumbnail((144,144)); b=io.BytesIO(); im.save(b,'WEBP',quality=88)
     return 'data:image/webp;base64,'+base64.b64encode(b.getvalue()).decode()
-want={'man':{},'woman':{}}; got={'man':{},'woman':{}}; rows=''
+want={'man':{},'woman':{}}; got={'man':{},'woman':{}}; rows=''; BOD={}
 for k,name,race,bg,ink,m,w in F:
     cells=''
     for g,fourth in (('man',m),('woman',w)):
         b=Q[f'{race}-{g}']['body']; top=[x for x,_ in sorted(b.items(),key=lambda x:-x[1])[:3]]
+        a,z=SWAP.get((race,g),(None,None)); chosen=([z] if z else [])+[fourth]; top=[x for x in top if x!=a]
         for x,v in b.items(): want[g][x]=want[g].get(x,0)+v
-        for x in top+[fourth]: got[g][x]=got[g].get(x,0)+1
-        cells+=f'<div class="g"><b>{"Men" if g=="man" else "Women"}</b><ul>'+''.join(f'<li>{x}</li>' for x in top)+f'<li class="f">{fourth}</li></ul></div>'
+        BOD[k,g]=top+chosen
+        for x in top+chosen: got[g][x]=got[g].get(x,0)+1
+        cells+=f'<div class="g"><b>{"Men" if g=="man" else "Women"}</b><ul>'+''.join(f'<li>{x}</li>' for x in top)+''.join(f'<li class="f">{x}</li>' for x in chosen)+'</ul></div>'
     rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2>{cells}</section>'
 # mature women (point 3571) have no quota yet: the men's share is used, the rest scaled down
 n=sum(want['woman'].values()); m=want['man']['mature']/sum(want['man'].values()); want['woman']['mature']=n*m/(1-m)
@@ -33,9 +37,18 @@ def bars(g):
         a=want[g][x]/n*36; b=got[g].get(x,0)
         out+=f'<div class="r"><b>{x}</b><div><i style="width:{a/14*100:.1f}%"></i><span>{a:.1f} wanted</span></div><div><i class="p" style="width:{b/14*100:.1f}%"></i><span>{b} proposed</span></div></div>'
     return out
+CON=json.load(open(HERE+'/envoys.json')); con=''
+for k,name,race,bg,ink,m,w in F:
+    if k not in CON: continue
+    c=CON[k]
+    for g in ('man','woman'): assert sorted(e['body'] for e in c[g])==sorted(BOD[k,g]),(k,g,BOD[k,g])
+    con+=f'<article style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="88" height="88">{name}</h2><p>{c["shared"]}</p>'
+    for g,t in (('man','Men'),('woman','Women')):
+        con+=f'<h3>{t}</h3><div class="four">'+''.join(f'<div><b class="b">{e["body"]}</b><p class="who">{e["who"]}</p><p>{e["face"]}</p><p>{e["clothes"]}</p></div>' for e in c[g])+'</div>'
+    con+='</article>'
 for g in got: assert sum(got[g].values())==36, got
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
-<meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Shows which body types every faction gets, one coloured band a faction with its mark, and bars comparing the wanted mix with the proposed one.">
+<meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and shows which body types every faction gets, one coloured band a faction with its mark, and bars comparing the wanted mix with the proposed one.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
@@ -52,9 +65,14 @@ ul{{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px
 li{{border:1.5px solid var(--t);border-radius:6px;padding:2px 10px;font-weight:500}}li.f{{background:var(--t);color:var(--c);font-weight:700}}
 main{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
 .r{{display:grid;gap:3px;margin-bottom:14px}}.r div{{display:flex;align-items:center;gap:8px}}.r i{{height:14px;background:var(--w);border-radius:0 3px 3px 0;flex:none;max-width:70%}}.r i.p{{background:var(--p)}}.r span{{font-size:15px;white-space:nowrap}}
+article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}article h2{{display:flex;align-items:center;gap:18px;font-size:clamp(30px,4vw,42px)}}article h3{{margin:28px 0 14px}}
+.four{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}}.four p{{margin:8px 0 0}}.b{{display:inline-block;background:var(--t);color:var(--c);border-radius:6px;padding:2px 12px}}.who{{font:700 20px/1.25 Alegreya,serif}}
+@media(max-width:1000px){{.four{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:520px){{.four{{grid-template-columns:minmax(0,1fr)}}}}
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
-<header><h1>Faction envoys: the bodies</h1><p>Four men and four women a faction. The first three are the race’s three most common bodies in our unit table. The filled one is the fourth, chosen so all 72 together match the mix we want. Mature women are new and have no share yet, so theirs is the men’s.</p></header>
+<header><h1>Faction envoys</h1><p>Four men and four women a faction, written before anything is drawn.</p></header>
+{con}
+<header><h3>The bodies of all nine</h3><p>The outlined bodies are the race’s most common in our unit table. The filled ones are chosen so all 72 together match the mix we want. Mature women are new and have no share yet, so theirs is the men’s.</p></header>
 {rows}
 <main><div><h3>36 men</h3>{bars('man')}</div><div><h3>36 women</h3>{bars('woman')}</div></main>
 </body></html>'''
