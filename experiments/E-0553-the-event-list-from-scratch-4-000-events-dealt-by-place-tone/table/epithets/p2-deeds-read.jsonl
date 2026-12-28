@@ -1,0 +1,29 @@
+{"kind": "sense", "id": "Frying Pan/2b", "fault": "says the other women train with swords every day, but the event does not know their weapon, and many women in the fort are workers", "serious": 2}
+{"kind": "sense", "id": "Late Bloomer/1b", "fault": "the captain is the player, so the card invents a rude note and a change of mind that the player never made", "serious": 3}
+{"kind": "sense", "id": "Late Bloomer/3b", "fault": "wrong for a thrall: a woman from a captive's old life would not visit the fort, watch him work and go home happily talking about him", "serious": 3}
+{"kind": "sense", "id": "news:Late Bloomer/2a", "fault": "'she would do' is an idiom that reads like an unfinished sentence, so it is not clear in one reading", "serious": 2}
+{"kind": "sense", "id": "news:Late Bloomer/2c", "fault": "wrong for a thrall, since an old friend would not just drop in on a captive; also, a new skill does not make a friend hardly know her", "serious": 3}
+{"kind": "sense", "id": "news:twenty years/2a", "fault": "people do not usually try to think up their own nickname, and no reason is given why she had to", "serious": 2}
+{"kind": "sense", "id": "news:twenty years/2c", "fault": "the card never says that {nickname} is a name for {A}, so with plain words as the nickname it is unclear what was said at supper and why all looked at her", "serious": 3}
+{"kind": "sense", "id": "Frying Pan/3b", "fault": "Says exactly one man and one woman went with {A}; the event does not know who was on the quest.", "serious": 2}
+{"kind": "sense", "id": "Late Bloomer/1b", "fault": "The captain is the player, who never wrote such a note, crossed it out or chose this name.", "serious": 3}
+{"kind": "sense", "id": "Late Bloomer/3b", "fault": "Wrong for a thrall: a woman from a captive's old life drops in, watches him work and calmly goes home.", "serious": 3}
+{"kind": "sense", "id": "Late Bloomer/4a", "fault": "Wrong for a thrall: 'we should have picked somebody better' fits a hired merc, not a captive.", "serious": 2}
+{"kind": "sense", "id": "news:Late Bloomer/2a", "fault": "'Said that she would do' is an idiom; many readers will think the sentence is unfinished.", "serious": 2}
+{"kind": "sense", "id": "news:Late Bloomer/2c", "fault": "Wrong for a thrall: an old friend pays a captive a social visit and nobody mentions that she is captive.", "serious": 3}
+{"kind": "sense", "id": "news:twenty years/2a", "fault": "People do not normally try to think of their own nickname, so her failing to is an odd reason.", "serious": 2}
+{"kind": "best", "key": "Frying Pan", "cast": 1, "best": "Frying Pan/1c", "why": "Funny misunderstanding; his honest answer sounds like a joke"}
+{"kind": "best", "key": "Frying Pan", "cast": 2, "best": "Frying Pan/2a", "why": "Shut eyes explain the impossible kill; funny, human, easy to retell"}
+{"kind": "best", "key": "Frying Pan", "cast": 3, "best": "Frying Pan/3b", "why": "Clear reversal: the one told to hide saves his protectors"}
+{"kind": "best", "key": "Frying Pan", "cast": 4, "best": "Frying Pan/4a", "why": "Her innocent question is funny and fits an untrained worker"}
+{"kind": "best", "key": "Late Bloomer", "cast": 1, "best": "Late Bloomer/1b", "why": "Crossed-out note shows the whole change in one concrete act"}
+{"kind": "best", "key": "Late Bloomer", "cast": 2, "best": "Late Bloomer/2a", "why": "Doubting teacher becomes proud of being surpassed; warm and clear"}
+{"kind": "best", "key": "Late Bloomer", "cast": 3, "best": "Late Bloomer/3c", "why": "Modest and charming; still cannot believe the praise is his"}
+{"kind": "best", "key": "Late Bloomer", "cast": 4, "best": "Late Bloomer/4a", "why": "The doubter needing her help is a neat, satisfying reversal"}
+{"kind": "best", "key": "news:Late Bloomer", "cast": 1, "best": "news:Late Bloomer/1c", "why": "His past gives hope to newcomers; natural and touching"}
+{"kind": "best", "key": "news:Late Bloomer", "cast": 2, "best": "news:Late Bloomer/2b", "why": "Simple, believable cause, and her modest answer shows character"}
+{"kind": "best", "key": "news:the Genius", "cast": 1, "best": "news:the Genius/1c", "why": "Two pupils show both masteries through a concrete little scene"}
+{"kind": "best", "key": "news:the Genius", "cast": 2, "best": "news:the Genius/2c", "why": "Argument with a neat payoff; two skills make both right"}
+{"kind": "best", "key": "news:twenty years", "cast": 1, "best": "news:twenty years/1b", "why": "One-word answer proves the name truly sums him up"}
+{"kind": "best", "key": "news:twenty years", "cast": 2, "best": "news:twenty years/2c", "why": "Funny visual moment; everyone's glance proves the name fits"}
+{"kind": "told", "id": "Late Bloomer/4c", "old": "n0456-1", "fault": "famous master questions the gifted one, then goes home and spreads the nickname", "serious": 2}

@@ -1,0 +1,34 @@
+{"kind": "sense", "id": "northerner/4a", "fault": "the ending is not clear in one reading: \"she and he both laugh at {nickname}\" sounds as if they laugh at her, since {nickname} is {A} herself, and it never says that she was given the name", "serious": 4}
+{"kind": "sense", "id": "northerner/1a", "fault": "says something the event does not know: an icy lake fixes both the land and a cold season", "serious": 3}
+{"kind": "sense", "id": "northerner/4c", "fault": "says something the event does not know: an arrow in her arm means a recent fight and a wound that the game may not show, and it is odd for a thrall", "serious": 3}
+{"kind": "sense", "id": "dragonkin/1a", "fault": "wrong for a thrall: a captive would not always get the best chair while the captain quietly takes a stool; \"even he calls him\" is also a muddle of pronouns", "serious": 3}
+{"kind": "sense", "id": "catfolk/1c", "fault": "wrong for a thrall: a captive could not bargain an order down until the captain carries four of the buckets", "serious": 2}
+{"kind": "sense", "id": "catfolk/3c", "fault": "says something the event does not know: a lake near the fort, and weather warm enough to swim", "serious": 2}
+{"kind": "sense", "id": "dragonkin/3c", "fault": "not clear in one reading: \"the captain's letter\" can be a letter from the captain or for him, so the player may miss that the messenger took {A} for the captain", "serious": 2}
+{"kind": "sense", "id": "dragonkin/1a", "fault": "Wrong for a thrall: a captive always takes the best chair, and the captain meekly accepts a stool.", "serious": 3}
+{"kind": "sense", "id": "dragonkin/3c", "fault": "Never says the messenger mistook him for the captain; \"the captain's letter\" could also mean one from the captain.", "serious": 2}
+{"kind": "sense", "id": "catfolk/1b", "fault": "\"No secret has lasted here for twenty years\" misreads as secrets lasting twenty years; needs a second reading.", "serious": 2}
+{"kind": "sense", "id": "catfolk/1c", "fault": "Wrong for a thrall: a captive bargains down an order, and the captain carries his buckets.", "serious": 3}
+{"kind": "sense", "id": "northerner/4a", "fault": "\"She and he both laugh at {nickname}\" is unclear: it sounds like mocking a person, and no naming is explained.", "serious": 4}
+{"kind": "sense", "id": "northerner/4c", "fault": "The arrow wound and queue of wounded assume a recent fight the event does not know; odd for a thrall.", "serious": 3}
+{"kind": "best", "key": "elf", "cast": 1, "best": "elf/1a", "why": "Elf's love of trees leaves a lasting, visible mark on the fort."}
+{"kind": "best", "key": "elf", "cast": 2, "best": "elf/2c", "why": "Unhurried elf in a rushing kitchen; late but delicious is funny."}
+{"kind": "best", "key": "elf", "cast": 3, "best": "elf/3b", "why": "Charming helmet nest, clear elf values, and a funny practical fix."}
+{"kind": "best", "key": "elf", "cast": 4, "best": "elf/4a", "why": "Apologising to an oak before his sweetheart is funny and very elven."}
+{"kind": "best", "key": "dragonkin", "cast": 1, "best": "dragonkin/1a", "why": "Captain quietly taking the stool shows pride and earned respect."}
+{"kind": "best", "key": "dragonkin", "cast": 2, "best": "dragonkin/2c", "why": "Stubborn pride in a puddle; the cushion is a perfect, kind punchline."}
+{"kind": "best", "key": "dragonkin", "cast": 3, "best": "dragonkin/3a", "why": "Simple, vivid fireproof deed, and his puzzlement at the fuss is funny."}
+{"kind": "best", "key": "dragonkin", "cast": 4, "best": "dragonkin/4a", "why": "Twenty years of pride finally beats the door; funny and clear."}
+{"kind": "best", "key": "catfolk", "cast": 1, "best": "catfolk/1c", "why": "Bargaining the captain into carrying buckets is clever, clear and retellable."}
+{"kind": "best", "key": "catfolk", "cast": 2, "best": "catfolk/2c", "why": "The bell sets up a quick, clear and very catlike punchline."}
+{"kind": "best", "key": "catfolk", "cast": 3, "best": "catfolk/3a", "why": "Sly thefts answered with affection; a warm twenty-year payoff."}
+{"kind": "best", "key": "catfolk", "cast": 4, "best": "catfolk/4b", "why": "Dignity undone by a mouse; instant, funny and pure catfolk."}
+{"kind": "best", "key": "northerner", "cast": 1, "best": "northerner/1b", "why": "The growing wolf count is a great joke, and friends cheer along."}
+{"kind": "best", "key": "northerner", "cast": 2, "best": "northerner/2b", "why": "Hearty greeting floors a newcomer; the closing line is funny and warm."}
+{"kind": "best", "key": "northerner", "cast": 3, "best": "northerner/3b", "why": "Relatable window feud ends with a fair, funny blanket trade."}
+{"kind": "best", "key": "northerner", "cast": 4, "best": "northerner/4c", "why": "Arrow in her arm, no complaint; strong character and caring comrades."}
+{"kind": "told", "id": "northerner/4b", "old": "e4844-2", "fault": "Same joke: sour northern fish, everybody flees the smell, the northerner happily gets it all.", "serious": 4}
+{"kind": "told", "id": "northerner/3a", "old": "e4858-2", "fault": "Same supper moment: a toast to every single person by name.", "serious": 4}
+{"kind": "told", "id": "dragonkin/3a", "old": "e0848-3", "fault": "Same moment: tongs are needed, but a fireproof dragonkin reaches in by hand.", "serious": 3}
+{"kind": "told", "id": "northerner/3b", "old": "e2754-3", "fault": "Same nightly window war, one opens and others shut, ending in good humour.", "serious": 3}
+{"kind": "told", "id": "elf/4c", "old": "e5167-1", "fault": "Same scene: two shout at table, a calm one between them ends it.", "serious": 3}

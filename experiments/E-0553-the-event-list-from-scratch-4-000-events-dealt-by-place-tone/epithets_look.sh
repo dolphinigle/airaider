@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Haiku on the epithet pictures: the blind count of people, and faults: epithets_look.sh -> raw/epithets/look.txt
+cd "$(dirname "$0")/raw/epithets"; D=$(pwd); look() { i=$1; D=$2
+c=$(claude -p "Read the picture $D/pics/$i.png. Count the people in it. MAIN = the one, two or three people the picture is about. BEHIND = every other person, small, blurred or half hidden ones too. Answer with one line only: main=N behind=N (behind over 20: write 20+) | what the people behind are doing, under 12 words" --model haiku --allowedTools Read --add-dir "$D" < /dev/null | tail -1)
+f=$(claude -p "Read the picture $D/pics/$i.png and the text $D/prompts/$i.txt it was drawn from. List only real faults, one short line each, or say OK: a story fact shown wrong or missing; the wrong sex, people or number of the main figures; an extra or missing limb; anybody who looks under 18; readable writing; nudity or gore." --model haiku --allowedTools Read --add-dir "$D" < /dev/null)
+l=$(claude -p "Look at the picture $D/pics/$i.png. For each of the main people, and each clear person behind, follow every arm from the shoulder to its hand. Is there any person with three arms or three hands, a hand that belongs to nobody, or a missing arm that nothing hides? One line: OK, or who and where." --model haiku --allowedTools Read --add-dir "$D" < /dev/null | tail -1)
+echo "== $i: $c"; echo "   LIMBS: $l"; echo "$f"; }; export -f look; ls pics/*.png | xargs -n1 basename | sed 's/.png//' | xargs -P 6 -I{} bash -c 'look {} '"$D" > look.txt; cat look.txt
