@@ -592,4 +592,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0713](E-0713-dragging-a-unit-for-v6-a-playable-mock-of-the-person-in-hand/) | "Dragging a unit for v6: a playable mock of the person in hand" | lab | done | "Accepted (point 3286): the person themselves hangs from the pointer; their mood, the room's colour and a short note say yes, best or no; they land, cheer and answer" | 2026-12-28 |
 | [E-0714](E-0714-epithet-names-the-cheap-way-how-few-tokens-a-name-can-cost-a/) | "Epithet names the cheap way: how few tokens a name can cost and still be good" | lab | running |  | 2026-12-28 |
 | [E-0715](E-0715-the-roster-for-v6-everybody-mercs-and-thralls-on-one-screen-/) | "The Roster for v6: everybody, mercs and thralls, on one screen (concept art)" | lab | running |  | 2026-12-28 |
+| [E-0716](E-0716-how-a-hit-feels-in-a-fight-for-v6-the-damage-the-numbers-and/) | How a hit feels in a fight for v6: the damage, the numbers and the effects (concept art) | lab | planned |  | 2026-12-28 |
 <!-- index:end -->

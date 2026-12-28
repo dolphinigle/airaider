@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 34 | 15 | 99 | 8 | 8 | 13 | 177 |
+| 14 | 0 | 102 | 12 | 13 | 38 | 179 |
 
 ## Starting the game
 
@@ -32,7 +32,7 @@
 | Needs none | Toasts | Small notes in the corner: gold, a good, an injury, a level, a rare find, an error |  | No concept art (pt 3284) | kit/toast.tsx:75 |
 | Done | A unit answers an order | A short speech bubble by its card after it is moved or sent | `drag-guide/06-dropped.jpg` | Shown with dragging a unit (pt 3286, E-0713); one sent on a quest answers the same way (Claude's reading) | App.tsx:318 |
 | Done | Tooltip | The small dark note at the pointer | `screens/quest-3-early-board.jpg` |  | icons.tsx:167 |
-| **To do** | Waiting | "Writing the squad's lines", up to 20 seconds; "Writing next week"; the AI is off or cannot be reached |  |  | Tray.tsx:48, Report.tsx:639, Run.tsx:396 |
+| Needs none | Waiting | "Writing the squad's lines", up to 20 seconds; "Writing next week"; the AI is off or cannot be reached |  | No more concept art needed (pt 3308) | Tray.tsx:48, Report.tsx:639, Run.tsx:396 |
 | Needs none | Icon key | A popup that lists every icon |  | v6's icons say their name when pointed at (Claude's reading) | icons.tsx:217 |
 | Needs none | AI log | A table of prompts and answers |  | A developer's tool | ai-log.tsx:23 |
 
@@ -43,7 +43,7 @@
 | Done | The fort, busy | The whole home screen in the middle of the game | `screens/fort-1-busy.jpg` |  | Hold.tsx:165 |
 | Done | The fort in week 2 | Timber fort, four mercs, most menus locked | `screens/fort-3-starter.jpg` |  |  |
 | Done | Six tiers | How the fort looks from tier 1 to 6 | `hold/tiers/fort-T1.jpg` and 5 more |  |  |
-| **Part done** | Data view | Rooms coloured by how well they run, one number each | `screens/fort-5-data-view.jpg` | Only Work is drawn. Missing: happiness, gold, Prestige, injuries | Hold.tsx:116 |
+| Done | Data view | Rooms coloured by how well they run, one number each | `screens/fort-5-data-view.jpg` | Only Work is drawn. Missing: happiness, gold, Prestige, injuries. No more concept art needed (pt 3308) | Hold.tsx:116 |
 | Done | Jobs layer | A plate and the workers' small cards on each room; green, gold or dim while somebody is held | `screens/jobs-layer-1.jpg` | pt 2864; playable: https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ | Hold.tsx:333, jobs/JobCard.tsx:32 |
 | Done | Jobs screen | Every building with its week's net; the list of workplaces and their workers; the fort's row of cards; a building opened | `screens/jobs-1-main.jpg` and 6 more | pts 2854, 2864; playable: https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ | Jobs.tsx:30, jobs/JobsSide.tsx:32 |
 | Done | Toggles layer | Each room's Effectiveness and its toggles as small plates: on, off, run out, not bought, locked; the goods they take | `screens/toggles-layer-1.jpg` | pt 2870; playable: https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ | hold/ToggleCard.tsx:16 |
@@ -54,12 +54,12 @@
 | Done | Decorating | The fort without people, a room icon at each room's top left, a chest for many decorations | `screens/build-4-decorate.jpg` | pt 2835. Not drawn: the 48 decorations in the fort's style (FT-145); trophies later (FT-062) | Hold.tsx:138, 160 |
 | Done | Seasons and weather at the fort | Spring to winter outside, rain, snow, fog, a storm, day and night | `screens/fort-1-busy.jpg`, `screens/fort-3-starter.jpg` | Made by the game's code, no picture (pt 3067); designed in land-and-sky.md; working scene in the forest: https://claude.ai/artifact/TfyEr3ia6qsRdmaTD6KtTV | hold/Backdrop.tsx:13 |
 | Done | The land round the fort | Thirteen kinds of country behind it and under it, in summer: forest, desert, coast, tundra... | `hold/land/desert.jpg` and 12 more | Accepted (pt 3092, E-0700). For the game: four strips a country in four seasons, made from these | hold/art.ts:29 |
-| **Part done** | Life in the fort | Work, walk, rest, chat | `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg`, `hold/detail-1-zoom-2x3-mixed-T3.jpg` | Missing: patients in bed, sparring, a lesson, the squad waiting in the War Room, arrivals on the road | hold/Life.tsx:62 |
-| **To do** | A room with an event in it | The room lit up, its people in the scene |  |  | Hold.tsx:116 |
-| **To do** | Pops at the week's end | "+2 Morale", "Level 9!" over the heads in the fort |  |  | hold/Life.tsx:178 |
-| **Part done** | The rooms | 53 buildings, six tiers | `rooms/increase-tier-brewery.jpg` and 21 more | Seven rooms and four earlier ones are drawn as concepts; the rest is the rooms' own job | hold/art.ts:21 |
+| Needs none | Life in the fort | Work, walk, rest, chat | `hold/detail-6-work-sprites-in-rooms-mixed-T3.jpg`, `hold/detail-1-zoom-2x3-mixed-T3.jpg` | Missing: patients in bed, sparring, a lesson, the squad waiting in the War Room, arrivals on the road. No more concept art needed (pt 3308) | hold/Life.tsx:62 |
+| Needs none | A room with an event in it | The room lit up, its people in the scene |  | No more concept art needed (pt 3308) | Hold.tsx:116 |
+| Needs none | Pops at the week's end | "+2 Morale", "Level 9!" over the heads in the fort |  | No more concept art needed (pt 3308) | hold/Life.tsx:178 |
+| In other work | The rooms | 53 buildings, six tiers | `rooms/increase-tier-brewery.jpg` and 21 more | All tiers 1 to 4 drawn and accepted (E-0691, pt 3228) | hold/art.ts:21 |
 | Done | How a room is built from layers | Facade, walkway, rail, foreground | `hold/detail-9-smithy-foreground-in-room-mixed-T3.jpg`, `hold/detail-11-broker-foreground-in-room-mixed.jpg` | Tiers 3 and 4 have their piece sheets |  |
-| **To do** | Piece sheets for tiers 1, 2, 5 and 6 | Facade, stair, walkway, rail and decorations, cut out |  | v5: 70 pieces | hold/scene.ts:111 |
+| In other work | Piece sheets for tiers 1, 2, 5 and 6 | Facade, stair, walkway, rail and decorations, cut out |  | The fort's own work (E-0674) | hold/scene.ts:111 |
 | Needs none | Simple view | Tiny houses with face tokens in place of the rooms |  | The data view took its place (Claude's reading) | Hold.tsx:134 |
 
 ## Inside a building
@@ -70,31 +70,31 @@
 | Needs none | Painting the tiles | Pick a good as the brush and paint it on the tiles |  | Still a feature (pt 2484), no concept art (pt 2872): notes for v6 in concept-art.md | Tiles.tsx:97 |
 | Needs none | Tiles in winter, and land for sale | Fields under snow, a tile to buy, an empty one |  | No concept art (pt 2872) | Tiles.tsx:191 |
 | Needs none | Auto and goods targets | "Keep 30 bread", what is made first |  | No concept art (pt 2872) | Tiles.tsx:68, 82, 131 |
-| **To do** | How the numbers add up | The work of a building, line by line |  |  | Building.tsx:59 |
-| **To do** | Who works here | The list to fill a seat: skill, work before and after, where they come from |  |  | JobSlots.tsx:155 |
+| Needs none | How the numbers add up | The work of a building, line by line |  | No more concept art needed (pt 3308) | Building.tsx:59 |
+| Needs none | Who works here | The list to fill a seat: skill, work before and after, where they come from |  | No more concept art needed (pt 3308) | JobSlots.tsx:155 |
 | Done | Upgrades | A row a tier, the next one big; V and VI at the end of the game | `screens/building-2-farm-upgrades.jpg`, `screens/building-2-farm-upgrades-tier-v.jpg`, `screens/building-3-smithy-upgrades.jpg` | On paper (pts 2645, 2649) | Research.tsx:193 |
-| **Part done** | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | The look is picked on the farm (pt 2641), the smithy drawn too; the other buildings: FT-136 | Research.tsx:193 |
+| In other work | The "increase tier" picture | The whole building as a small island of land, one a tier | `screens/building-2-farm-upgrades-tier-v.jpg` | Tiers 1 to 4 done for all 53 (pt 3252, E-0709) | Research.tsx:193 |
 | Needs none | A building not built yet | Its page greyed, with Build |  | Dropped: the shelf and the tree show it (pt 2795) | Research.tsx:166 |
 | Done | Morale buildings | What it serves, on, off, run out | `screens/building-4-tavern.jpg`, `screens/building-7-dormitory.jpg` |  |  |
 | Done | Dormitory's rooms | Each merc in their people's room | `screens/building-8-dormitory-rooms.jpg`, `screens/rooms-1.jpg`, `screens/rooms-2.jpg`, `screens/rooms-3.jpg` |  | Housing.tsx:52 |
 | Done | Prison and pens | Thralls in their cells, captives in the pens | `screens/building-9-prison.jpg`, `screens/cells-1.jpg`, `screens/cells-2.jpg`, `screens/cells-3.jpg` |  | Pens.tsx:157 |
-| **To do** | A captive runs | The pens on the week of an escape; the captive marked "on the run" |  |  | Pens.tsx:126 |
+| Needs none | A captive runs | The pens on the week of an escape; the captive marked "on the run" |  | No more concept art needed (pt 3308) | Pens.tsx:126 |
 | Done | Prestige buildings | The sum, the unique bonus | `screens/building-10-museum.jpg`, `screens/building-15-gate.jpg` |  |  |
-| **To do** | Prestige in use | What holds Prestige, and undoing it |  | Undo is new in v6 (FT-130) | Building.tsx:311 |
+| Needs none | Prestige in use | What holds Prestige, and undoing it |  | Undo is new in v6 (FT-130). No more concept art needed (pt 3308) | Building.tsx:311 |
 | Done | Control buildings | Control against Defiance | `screens/building-11-torture-chamber.jpg` |  | Building.tsx:505 |
 | Done | Handlers' Hall (Broker's Hall) | Captives in training, for sale or kept | `screens/building-6-obedience-classroom.jpg` | Requests move to the Contracts Office (FT-125) | Broker.tsx:52 |
 | Done | Training Pit | Lessons, Thrall or Merc | `screens/building-12-training-pit.jpg` |  | Training.tsx:353 |
 | Done | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | `screens/building-16-training-hall.jpg` |  | Training.tsx:369 |
-| **To do** | A lesson's window | Pick the skill, the trainer and the goal, opened from a unit's page |  |  | Training.tsx:205, 341 |
+| **To do** | Training lessons, the whole of it | Pick the skill, the trainer and the goal, opened from a unit's page; the lesson as it runs and ends |  | Wanted (pt 3308): all of it, a gap | Training.tsx:205, 341 |
 | Done | War Room | The mix of quests, Hunt for, Do not drop | `screens/building-14-war-room.jpg` |  | Building.tsx:196, 216 |
 | Done | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | `screens/building-13-embassy.jpg`, `screens/building-13-embassy-faction.jpg`, `screens/building-13-embassy-upgrades.jpg` | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123 |
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
-| **To do** | Woodcuts behind the buildings' sheets | Each building's own engraved drawing; three of 53 drawn |  | FT-141 |  |
+| In other work | Woodcuts behind the buildings' sheets | Each building's own engraved drawing; three of 53 drawn |  | FT-141: 100 to draw |  |
 | Done | Warehouse: lootboxes | The boxes waiting | `screens/building-5-warehouse-lootboxes.jpg`, `lootbox/warehouse-list.jpg` | Replaced by Fortune (point 2956) |  |
 | Done | Arsenal | The 22 battle items, unlocked or locked, who can carry each, what it takes and does | `screens/building-19-arsenal.jpg` | Read only; unlocking is on the Upgrades tab. Accepted (pt 2993, E-0697) | Building.tsx:450 |
-| **To do** | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567) | Building.tsx:240, 266 |
-| **Part done** | Contracts Office | Its notices and their state | `screens/quest-1-selection.jpg` | The notes stand on the quest board; the office's own room is not drawn | Contracts.tsx:169 |
-| **Part done** | Reliquary | The relics | `relics/relic-page-1-relic-picked.jpg` | The relic page is done; the building's own room and upgrades are not | Building.tsx:301 |
+| Needs none | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567). No more concept art needed (pt 3308) | Building.tsx:240, 266 |
+| Needs none | Contracts Office | Its notices and their state | `screens/quest-1-selection.jpg` | The notes stand on the quest board; the office's own room is not drawn. No more concept art needed (pt 3308) | Contracts.tsx:169 |
+| Needs none | Reliquary | The relics | `relics/relic-page-1-relic-picked.jpg` | The relic page is done; the building's own room and upgrades are not. No more concept art needed (pt 3308) | Building.tsx:301 |
 | Done | Infirmary's patients | Who lies in a bed, who treats them, the fee | `screens/building-17-infirmary.jpg`, `screens/building-17-infirmary-bed.jpg` | Its goods follow the Tavern | JobSlots.tsx:165 |
 | Done | Market | The building's own room and its upgrades | `screens/building-18-market.jpg` | The goods: see Market below | Market.tsx:204 |
 
@@ -105,13 +105,13 @@
 | Done | Quest board | The week's quests as notices, side quests, the map | `screens/quest-1-selection.jpg` |  | Board.tsx:593 |
 | Done | Early board | Three quests | `screens/quest-3-early-board.jpg` |  |  |
 | Done | A week of complications | Conditions, a faction's wish, conflicts, threats | `screens/quest-4-complications.jpg` |  | Board.tsx:140 |
-| **To do** | A week with no quest | The empty board |  |  | Map.tsx:154 |
+| Needs none | A week with no quest | The empty board |  | No more concept art needed (pt 3308) | Map.tsx:154 |
 | Done | Who to send | The squad, the win and injury chance, the unit list on paper | `screens/quest-2-assignment.jpg` | Redone with less on it (pt 2993, E-0697) | Board.tsx:489 |
 | Done | Battle items for the squad | A panel over the unit list: the three mercs and their items, to try and swap; what only they can carry, what anyone can | `screens/quest-5-battle-items.jpg` | Accepted (pt 2993, E-0697) | Board.tsx:362 |
 | Done | Filling a side quest | The unit selector slides in over the board: who can go and what each earns | `screens/quest-6-side-quest.jpg` | Accepted (pt 3024, E-0698); captives and goods in its working mock | Fetch.tsx:63, 224 |
-| **To do** | The send-off | The squad shouts, marches off, the SENT stamp |  |  | present/Briefing.tsx:92 |
+| **To do** | Leaving on a quest | The squad shouts, marches off, the SENT stamp |  | Wanted (pt 3308); with the squad on the map | present/Briefing.tsx:92 |
 | Done | World map, whole screen | The painted land with nine factions' countries, the fort, the quests | `world/world-map.jpg`, `journal-guide/08-map.jpg` | The map: pt 3208, E-0704, world-map.md. Its screen is a chapter of the journal, the mock is the guide (pt 3251, E-0708). Only to look around, no quests; the Zoo opens it | Map.tsx:154 |
-| **To do** | The squad on the map | Small figures walking out and home again |  |  | Map.tsx:208 |
+| **To do** | The squad on the map | Small figures walking out and home again |  | Wanted (pt 3308); with leaving on a quest | Map.tsx:208 |
 
 ## During a quest
 
@@ -124,22 +124,24 @@
 | Done | Move cut-in | The merc and the move's name | `screens/midquest-6-move-cut-in.jpg` |  | Run.tsx:528 |
 | Done | A merc speaks | Bubble over the head | `screens/midquest-7-merc-speaks.jpg` |  |  |
 | Done | A find | The prize rises and flies to the strip | `loot/found-on-a-quest.jpg` |  | stage/beats.ts:50 |
-| **To do** | An enemy's card | Press an enemy: level, HP, attack, weaknesses, mods |  |  | RunFoe.tsx:62 |
+| Needs none | An enemy's card | Press an enemy: level, HP, attack, weaknesses, mods |  | Not named for the fights (pt 3308); presentation.md has the rules | RunFoe.tsx:62 |
 | Done | A merc goes down | The fall, the card in the strip, the injury | `screens/midquest-8-merc-goes-down.jpg` | Accepted (pt 3045, E-0699) | Run.tsx:504 |
 | Done | A check fails | The prize is lost; somebody is hurt | `screens/midquest-9-check-fails-prize-lost.jpg`, `screens/midquest-10-check-fails-injury.jpg` | Accepted (pt 3045, E-0699) | Run.tsx:113, 520 |
 | Done | How it ends | "Quest Complete" over the last scene | `screens/midquest-11-quest-complete.jpg` | Accepted (pt 3045, E-0699). A lost quest's end needs no picture (pt 2389) | Run.tsx:366 |
-| **To do** | Quest log | Everything that happened, line by line |  |  | Run.tsx:540 |
-| **Part done** | Walking between places | The squad on the way, talking | `quest/robbers-woods/robbers-woods-8-after-the-fight.jpg` | Drawn standing, not walking with the interface | stage.ts:263 |
+| Needs none | Quest log | Everything that happened, line by line |  | No more concept art needed (pt 3308) | Run.tsx:540 |
+| Needs none | Walking between places | The squad on the way, talking | `quest/robbers-woods/robbers-woods-8-after-the-fight.jpg` | Drawn standing, not walking with the interface. No more concept art needed (pt 3308) | stage.ts:263 |
 | Done | A raid on the fort | The fight in one of its rooms | `quest/fort/fort-raid-smithy.jpg` |  | hold/art.ts:38 |
-| **Part done** | Places: ten kinds | Wilderness, mountains, caves, waterside, wastes, ruins, settlement, stronghold, sanctum, otherworld | `quest/crypt/crypt-4-fight-melee.jpg`, `quest/robbers-woods/robbers-woods-4-fight-melee.jpg`, `quest/snow-wastes/snow-wastes-6-fight-melee.jpg` | Done: ruins, wilderness, snow wastes. Missing in this look: caves, waterside, settlement, stronghold, sanctum, otherworld, mountains | stage/assets.ts:16 |
-| **Part done** | Weather on a quest: ten kinds | Rain, storm, snow, fog, sandstorm, ash, gloom, dust, smoke, cold | `quest/robbers-woods/robbers-woods-4-fight-melee.jpg`, `quest/snow-wastes/snow-wastes-6-fight-melee.jpg` | Done: fog, snow. Missing: the other eight | stage/particles.js:333 |
-| **To do** | Time of day on a quest | Morning, noon, dusk, night, outdoors |  |  | stage/room.ts:24 |
-| **Part done** | Curios | What is worked, fought, prayed at or rested at; about 40 kinds | `quest/crypt/crypt-2-curio-work-smithing.jpg`, `quest/snow-wastes/snow-wastes-2-curio-spirit-blessing.jpg`, `quest/snow-wastes/snow-wastes-3-curio-doctor-recruit.jpg` | Missing: a trap, a locked chest, a person in need who turns hostile | stage/assets.ts:17 |
-| **Part done** | Elements: six | Physical, fire, frost, lightning, dark, spirit | `quest/robbers-woods/robbers-woods-7-fight-magic-fireball.jpg`, `quest/crypt/crypt-6-fight-magic-frost.jpg`, `quest/snow-wastes/snow-wastes-8-fight-magic-lightning.jpg`, `quest/crypt/crypt-7-fight-spirit.jpg` | Missing: dark | stage/fx.ts |
-| **Part done** | Statuses on a figure | Six kinds of lasting damage, weakened, stunned, marked, a ward | `quest/robbers-woods/robbers-woods-6-fight-magic-blink-two-statuses.jpg` | Two are drawn; a sheet of all ten is missing | stage/actor.ts:27, 321 |
-| **To do** | Words over a hit | CRIT, WEAK, RESISTS, IMMUNE, BLOCKED, MISS, the numbers |  | CRIT is on the boss's fall | stage/beat.ts:18 |
-| **To do** | Elites and enraged bosses | The aura, the glowing weapon |  |  | stage/actor.ts:290 |
-| **To do** | Battle items at work | A potion heals, a bomb bursts, a ward holds, somebody rises again |  |  | stage/fx.ts |
+| Needs none | Places: ten kinds | Wilderness, mountains, caves, waterside, wastes, ruins, settlement, stronghold, sanctum, otherworld | `quest/crypt/crypt-4-fight-melee.jpg`, `quest/robbers-woods/robbers-woods-4-fight-melee.jpg`, `quest/snow-wastes/snow-wastes-6-fight-melee.jpg` | Done: ruins, wilderness, snow wastes. Missing in this look: caves, waterside, settlement, stronghold, sanctum, otherworld, mountains. No more concept art needed (pt 3308) | stage/assets.ts:16 |
+| Needs none | Weather on a quest: ten kinds | Rain, storm, snow, fog, sandstorm, ash, gloom, dust, smoke, cold | `quest/robbers-woods/robbers-woods-4-fight-melee.jpg`, `quest/snow-wastes/snow-wastes-6-fight-melee.jpg` | Done: fog, snow. Missing: the other eight. No more concept art needed (pt 3308) | stage/particles.js:333 |
+| Needs none | Time of day on a quest | Morning, noon, dusk, night, outdoors |  | No more concept art needed (pt 3308) | stage/room.ts:24 |
+| Done | Curios | What is worked, fought, prayed at or rested at; about 40 kinds | `quest/crypt/crypt-2-curio-work-smithing.jpg`, `quest/snow-wastes/snow-wastes-2-curio-spirit-blessing.jpg`, `quest/snow-wastes/snow-wastes-3-curio-doctor-recruit.jpg` | Missing: a trap, a locked chest, a person in need who turns hostile. No more concept art needed (pt 3308) | stage/assets.ts:17 |
+| Needs none | Elements: six | Physical, fire, frost, lightning, dark, spirit | `quest/robbers-woods/robbers-woods-7-fight-magic-fireball.jpg`, `quest/crypt/crypt-6-fight-magic-frost.jpg`, `quest/snow-wastes/snow-wastes-8-fight-magic-lightning.jpg`, `quest/crypt/crypt-7-fight-spirit.jpg` | Missing: dark. Not named for the fights (pt 3308); presentation.md has the rules | stage/fx.ts |
+| Needs none | Statuses on a figure | Six kinds of lasting damage, weakened, stunned, marked, a ward | `quest/robbers-woods/robbers-woods-6-fight-magic-blink-two-statuses.jpg` | Two are drawn; a sheet of all ten is missing. Not named for the fights (pt 3308); presentation.md has the rules | stage/actor.ts:27, 321 |
+| **To do** | A hit: critical, weak, resisted | The number, its word, the blow and the foe thrown back |  | NOW: E-0716 (pt 3308) | stage/beat.ts:18 |
+| **To do** | The envoy at a faction quest's start | The faction's envoy gives the job on the stage and talks with the squad | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | NOW: E-0716 (pt 3308); the interface over it is missing |  |
+| **To do** | A quest under a condition | Blood Moon, Dread Fog, a region's danger or boon: what it does to the squad and the foes, shown as the quest starts |  | NOW: E-0716 (pt 3308) | events/read.ts:170 |
+| Needs none | Elites and enraged bosses | The aura, the glowing weapon |  | Not named for the fights (pt 3308); presentation.md has the rules | stage/actor.ts:290 |
+| **To do** | Battle items at work | An item breaks an enemy's own mod; a potion heals, a bomb bursts, a ward holds |  | NOW: E-0716 (pt 3308): the mod breaking first | stage/fx.ts |
 
 ## After a quest
 
@@ -147,7 +149,7 @@
 |---|---|---|---|---|---|
 | Done | Homecoming | Each merc's XP, a new level or held back by Morale; everything won; the squad at the Gate | `loot/quest-end.jpg` |  | Reward.tsx:120, present/Homecoming.tsx:62 |
 | Needs none | Home without a win | Pulled back, wiped out, failed |  | Rare: no picture (pt 2389) | Reward.tsx:28 |
-| **Part done** | The quest in numbers | Damage, healing, kills, the best of the squad, the checks | `screens/week-1-merc-company.jpg` | The week shows the best one only; whether v6 keeps the rest is open | Reward.tsx:132 |
+| Needs none | The quest in numbers | Damage, healing, kills, the best of the squad, the checks | `screens/week-1-merc-company.jpg` | The week shows the best one only; whether v6 keeps the rest is open. No more concept art needed (pt 3308) | Reward.tsx:132 |
 
 ## The week
 
@@ -160,10 +162,10 @@
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
 | In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
 | Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg`, `screens/paper-2-company-week.jpg`, `screens/paper-3-no-events-week.jpg`, `screens/paper-4-news-popup.jpg` |  | Paper.tsx:38 |
-| **To do** | The paper: the year in review | Once a year: what happened in it, line by line |  |  | Paper.tsx:74 |
-| **Part done** | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn |  |
-| **Part done** | Conditions | What helps or harms the company now, and for how long | `screens/paper-1-quiet-week.jpg` | "This Week" on the paper has them; v5 also has a list of its own | Paper.tsx:236 |
-| **To do** | Calendar | The year in seasons and weeks, what is known to come |  | The paper has twelve weeks as a strip | Paper.tsx:267 |
+| **To do** | The paper: the year in review | Once a year: what happened in it, line by line |  | Wanted (pt 3308) | Paper.tsx:74 |
+| Needs none | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn. No more concept art needed (pt 3308) |  |
+| Done | Conditions | What helps or harms the company now, and for how long | `screens/paper-1-quiet-week.jpg` | "This Week" on the paper has them; v5 also has a list of its own. No more concept art needed (pt 3308) | Paper.tsx:236 |
+| **To do** | Calendar | The year in seasons and weeks, what is known to come |  | The paper has twelve weeks as a strip. Wanted (pt 3308) | Paper.tsx:267 |
 | Done | Morale | Every good of every need, who is held back | `screens/mood-1-morale.jpg`, `screens/mood-3-morale-tier-vi.jpg` |  | Needs.tsx:420 |
 | Done | Terror | The same for thralls, Control against Defiance | `screens/mood-2-terror.jpg`, `screens/mood-4-terror-tier-vi.jpg` |  | Needs.tsx:422 |
 
@@ -184,16 +186,16 @@
 | Done | A merc's page | Everything about one | `merc/unit-page-1-merc.jpg`, `merc/unit-page-2-merc-with-everything.jpg` |  | Merc.tsx:552 |
 | Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg`, `merc/unit-page-4-thrall-with-everything.jpg` |  |  |
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg`, `merc/unit-page-6-captive-wolfkin.jpg` |  | Merc.tsx:455 |
-| **To do** | Roster | Everybody in one list, by any skill; mercs, thralls, captives |  | Maybe the tray and the unit page are enough: yours to say | Roster.tsx:133 |
+| **To do** | Roster | Everybody in one list, by any skill; mercs and thralls |  | In the making (E-0715) | Roster.tsx:133 |
 | Later | Relations | Family, friends, rivals, lovers, what they think of each other |  | Left out of the unit page for now. Later, together as one company history (pt 2879) | Relations.tsx:41 |
 | Later | Memories | One unit's own story, entry by entry |  | Later, together as one company history (pt 2879) | Chronicle.tsx:27 |
-| **To do** | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | Feelings behind the face (FT-116). KEY (pt 2879) | chat.tsx:43 |
+| Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |
 | Done | The unit card | The small card with its rarity band, everywhere a unit is shown | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` |  | kit/portrait.tsx:101 |
 | Needs none | The unit's card over another screen | Right-click a face anywhere |  | It opens the unit's page (Claude's reading) | unitcard.tsx:57 |
 | Needs none | A picture seen whole | A click on a big picture or an event |  | The page and the paper do it | zoom.tsx:14 |
-| **To do** | Raising a skill's star | The choice and the moment it happens |  |  | Merc.tsx:290 |
-| **To do** | Changing a unit's look | Its words for looks, poses and voice, the six redraw buttons, the wait |  |  | MercArt.tsx:62, 281 |
-| **To do** | New art is ready | Old beside new, every picture; keep one |  |  | MercArt.tsx:247 |
+| **To do** | Raising a skill's star | The choice and the moment it happens |  | Wanted (pt 3308) | Merc.tsx:290 |
+| **To do** | Changing a unit's look | Its words for looks, poses and voice, the six redraw buttons, the wait |  | Wanted (pt 3308) | MercArt.tsx:62, 281 |
+| **To do** | New art is ready | Old beside new, every picture; keep one |  | Wanted (pt 3308) | MercArt.tsx:247 |
 | Later | Chronicle | The company's bigger moments, season by season |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40 |
 | Later | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175 |
 
@@ -223,7 +225,7 @@
 |---|---|---|---|---|---|
 | Done | Market | A menu of its own: what is short this week, all goods, the basket | `screens/market-1-short.jpg`, `screens/market-2-basket.jpg`, `screens/market-3-all-goods.jpg`, `screens/market-4-tier-iii.jpg` | Accepted (pt 2762) | Market.tsx:204 |
 | Done | Market, winter and closing | Closed, closing soon (stock up), winter prices | `screens/market-5-closing.jpg`, `screens/market-6-closed.jpg`, `screens/market-7-winter-stall.jpg` |  | Market.tsx:204 |
-| **To do** | Market not built | Its shop sign |  |  | Market.tsx:188 |
+| Needs none | Market not built | Its shop sign |  | No more concept art needed (pt 3308) | Market.tsx:188 |
 
 ## Factions
 
@@ -248,7 +250,7 @@
 | In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings, each faction's first quest, recruit, gift and blueprint |  | 6,157 in v5; new ones in E-0666, FT-128. The factions' 90 first times and their wars have stories and pictures in v6's set (E-0553), not in v5 | common.tsx:104, events/firsts.ts:46 |
 | In other work | Woodcuts behind the unit pages | One for each people and weapon | `paper/art-on-paper-wolf.jpg` | 18 of 810 drawn (E-0668, FT-127) |  |
 | Needs none | Two mercs talking | A scene on the paper or in the fort |  | The company's week on the paper shows it (pt 1978) | MomentScene.tsx:40 |
-| **To do** | Feelings behind a face | Fire for anger, clouds for a dream |  | FT-116 |  |
+| Later | Feelings behind a face | Fire for anger, clouds for a dream |  | FT-116, with talking |  |
 
 ## Not in v5, but v6 needs them
 
@@ -256,14 +258,14 @@
 |---|---|---|---|---|---|
 | Done | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | `screens/journal-1-portraits.jpg` and 13 more | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |  |
 | Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
-| **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
-| **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |
+| **To do** | AI credit | How much is left, buying more, and using it |  | Wanted (pt 3308); FT-064, to design first |  |
+| Needs none | Loading | What stands on the screen while the game loads |  | Claude's. No more concept art needed (pt 3308) |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |
 
 ## For Steam: last of all
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Key art | The one big picture of the game; also behind the title screen |  |  |  |
-| **To do** | The game's name as a logo | Fort Misfits |  |  |  |
-| **To do** | Steam page pictures | The shop's banners and icons in their fixed sizes |  | From the key art |  |
+| Later | Key art | The one big picture of the game; also behind the title screen |  | Last of all |  |
+| Later | The game's name as a logo | Fort Misfits |  | Last of all |  |
+| Later | Steam page pictures | The shop's banners and icons in their fixed sizes |  | Last of all, from the key art |  |
