@@ -33,14 +33,14 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 |---|---|---|---|---|---|
 | **Hunk** | Tall and athletic: hard muscle, abs, narrow waist. | Big, but still slim at the waist. | "an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist" | 629, 34.7% | 448, 34.5% |
 | **Muscular** (`bara`) | Towering: huge chest, thick arms and thighs, sculpted abs. | Bigger everywhere than a Hunk. Always abs, never a belly. | "a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs" | 567, 31.3% | 403, 31.0% |
-| **Beefy** (`musclegut`) | A Muscular man's huge, hard arms, shoulders and chest, but with a big round belly. | Look at the arms: as big and hard as a Muscular man's. A belly with soft arms is Chubby, just fat. | "a musclegut build: huge, hard, clearly defined arms, shoulders and chest, with a big round belly" | 213, 11.7% | 149, 11.5% |
+| **Beefy** (`musclegut`) | A Muscular man's huge, hard arms, shoulders and chest, but with a big round belly. | Look at the arms: as big and hard as a Muscular man's. A belly with soft arms is Chubby, just fat. | "a musclegut build: huge, hard, clearly defined arms, shoulders and chest, with a big round belly" | 129, 7.1% | 95, 7.3% |
 | **Burly** (`bear`) | Huge and heavy: barrel chest, thick arms, soft middle, often hairy. | Broad and soft over strength; less cut than Beefy. | "a huge bear build: a broad barrel chest, thick arms, a heavy soft middle" | 142, 7.8% | 102, 7.8% |
 | **Chubby** | Soft and round: a big soft belly, full cheeks. | Hardly any muscle to see. Rare. | "a chubby build: a big soft belly, full cheeks, little visible muscle" | 11, 0.6% | 10, 0.8% |
-| **Lean** | Slim and wiry: tight muscle, long limbs. | Thin but hard. A Slender man is smoother. | "a lean build: wiry muscle, long limbs" | 87, 4.8% | 67, 5.2% |
-| **Slender** | Slim and graceful: long legs, narrow waist, a dancer's light muscle. | Elegant, not wiry. | "a slender build: long legs, a narrow waist, a dancer's light muscle" | 87, 4.8% | 67, 5.2% |
+| **Lean** | Slim and wiry: tight muscle, long limbs. | Thin but hard. A Slender man is smoother. | "a lean build: wiry muscle, long limbs" | 129, 7.1% | 94, 7.2% |
+| **Slender** | Slim and graceful: long legs, narrow waist, a dancer's light muscle. | Elegant, not wiry. | "a slender build: long legs, a narrow waist, a dancer's light muscle" | 129, 7.1% | 94, 7.2% |
 | **Mature** | An older man, forties to fifties, solid and strong. | His face shows it: lines, grey hair or beard. | "a mature build: an older, solid, strong body" | 78, 4.3% | 54, 4.2% |
 
-**Slender men go up to Lean's number, taken from Beefy** (the designer, 2026-12-29: "increase slender men proportion to 4.8% to mirror lean", "compensate by reducing beefy"): mercs 64 to 87 (Beefy 236 to 213), thralls 46 to 67 (Beefy 170 to 149; *Claude's reading:* the thralls mirror their own Lean). Which 44 men change is not chosen yet; they need new splashes and sheets.
+**Beefy, Slender and Lean men get equal shares** (the designer, 2026-12-29: "actually split beefy, slender, and lean so theyre all equal %."): mercs 129 each (from 236, 64 and 87), thralls 95, 94 and 94 (from 170, 46 and 67). So 107 mercs and 75 thralls leave Beefy. Which men is not chosen yet; they need new splashes and sheets.
 
 Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the bulge, heights, no mature catkin or wolfkin men and very few mature dragonkin men. Women have no such limit.
 

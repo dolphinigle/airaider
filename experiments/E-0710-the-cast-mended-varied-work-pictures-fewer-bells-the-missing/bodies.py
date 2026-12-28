@@ -31,7 +31,9 @@ ORD={'woman':['curvy','slender','voluptuous','thick','plump','toned','muscular',
 for g in('woman','man'):
     for k in('merc','thrall'):
         w=[i for i in R if f'-{g}/' in i and ('/thrall-' in i)==(k=='thrall')]; a=collections.Counter(R[i]['body'] for i in w); n=collections.Counter(new.get(i,R[i]['body']) for i in w); 
-        if g=='man': d=n['lean']-n['slender']; n['slender']+=d; n['musclegut']-=d   # the designer, 2026-12-29: slender men as many as lean, out of Beefy; WHO moves is not chosen yet
+        if g=='man':   # the designer, 2026-12-29: "split beefy, slender, and lean so theyre all equal %"; WHO moves is not chosen yet
+            T3=['musclegut','slender','lean']; s=sum(n[x] for x in T3)
+            for q,x in enumerate(T3): n[x]=s//3+(q<s%3)
         cnt[g,k]=(len(w),a,n); assert sum(n.values())==len(w)
         print(g,k,len(w),{b:(a[b],n[b],round(100*n[b]/len(w),1)) for b in ORD[g] if a[b] or n[b]})
 pc=lambda x,t:f'{100*x/t:.1f}%'
@@ -91,7 +93,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 
 {tab('man',MO)}
 
-**Slender men go up to Lean's number, taken from Beefy** (the designer, 2026-12-29: "increase slender men proportion to 4.8% to mirror lean", "compensate by reducing beefy"): mercs 64 to 87 (Beefy 236 to 213), thralls 46 to 67 (Beefy 170 to 149; *Claude's reading:* the thralls mirror their own Lean). Which 44 men change is not chosen yet; they need new splashes and sheets.
+**Beefy, Slender and Lean men get equal shares** (the designer, 2026-12-29: "actually split beefy, slender, and lean so theyre all equal %."): mercs 129 each (from 236, 64 and 87), thralls 95, 94 and 94 (from 170, 46 and 67). So 107 mercs and 75 thralls leave Beefy. Which men is not chosen yet; they need new splashes and sheets.
 
 Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the bulge, heights, no mature catkin or wolfkin men and very few mature dragonkin men. Women have no such limit.
 
