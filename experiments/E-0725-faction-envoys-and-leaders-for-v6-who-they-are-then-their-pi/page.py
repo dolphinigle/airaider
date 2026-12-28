@@ -1,5 +1,5 @@
 """The page "Faction homes and envoys" -> raw/page/. python3 page.py; every finished envoy or home in raw/pics is taken up"""
-import os, glob, html
+import os, glob, html, io, base64
 from PIL import Image
 os.chdir(os.path.dirname(os.path.abspath(__file__))); O = 'raw/page/'; os.makedirs(O, exist_ok=True)
 F = [('jarldom', 'Northern Jarldom'), ('kingdom', 'Western Kingdom'), ('empire', 'Eastern Empire'), ('isles', 'Southern Isles'), ('tribes', 'Wolfkin Tribes'), ('bazaar', 'Catfolk Bazaar'), ('woods', 'Elven Woods'), ('throne', 'Dragon Throne'), ('horde', 'Orc Horde')]
@@ -43,9 +43,9 @@ def halves(k):  # each flag alone, cut out of the white sheet, and as small as t
     if not os.path.exists(p): return ''
     i = Image.open(p).convert('RGB'); w, h = i.size; o = ''
     for n, x in (('a', 0), ('b', w // 2)):
-        c = i.crop((x, 0, x + w // 2, h)); m = c.convert('L').point(lambda v: 255 if v < 238 else 0); c = c.crop(m.getbbox())
-        for z in (72, 36): c.resize((max(1, round(c.width * z * 2 / c.height)), z * 2), Image.LANCZOS).save(O + f'icon-{k}-{n}-{z}.png')
-        o += f'<span class="ic"><b>{n.upper()}</b>' + ''.join(f'<img src="icon-{k}-{n}-{z}.png" alt="{n.upper()} small" style="height:{z}px;width:auto">' for z in (72, 36)) + '</span>'
+        c = i.crop((x, 0, x + w // 2, h)); m = c.convert('L').point(lambda v: 255 if v < 238 else 0); c = c.crop(m.getbbox()); U = {}
+        for z in (72, 36): b = io.BytesIO(); c.resize((max(1, round(c.width * z * 2 / c.height)), z * 2), Image.LANCZOS).save(b, 'PNG'); U[z] = base64.b64encode(b.getvalue()).decode()
+        o += f'<span class="ic"><b>{n.upper()}</b>' + ''.join(f'<img src="data:image/png;base64,{U[z]}" alt="{n.upper()} small" style="height:{z}px;width:auto">' for z in (72, 36)) + '</span>'
     return f'<div class="ics">{o}</div>'
 B0 = '<section><h2>New flags, simple: A left, B right</h2><p class="c">Under each picture, both flags as small as the game shows them.</p><div class="two">' + ''.join('<div>' + str(fig(put(f'raw/pics/flag-{k}-2.png', f'flag2-{k}.webp', 92), f'{N[k]}. A: {a}. B: {b}')) + halves(k) + '</div>' for k, (a, b) in FL.items()) + '</div></section>'
 B0 += '<section><h2>Western Kingdom, closer and from higher up</h2>' + fig(put('raw/pics/home-kingdom-11.png', 'pilot-kingdom-3.webp', 93), 'NEW', 'wide') + '<div class="row">' + fig(put('raw/pics/home-kingdom-9.png', 'pilot-kingdom-1.webp', 93), 'Pilot 1, before') + '</div></section>'
