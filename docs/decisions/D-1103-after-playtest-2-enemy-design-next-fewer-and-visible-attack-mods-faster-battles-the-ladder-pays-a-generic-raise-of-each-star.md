@@ -6771,3 +6771,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3406. **v6: some panoramas have particles (2026-12-28, the designer).** "add note for v6: some panorama should have particles, eg city glowing at night, lava, etc".
 
 3408. **Teaching and lessons is this folder's one job; an icon for every body type is on the list** (2026-12-28, the designer; E-0721, FT-168). Verbatim: "i want you to focus on one job: teaching and lessons. please create a NEW artifact then give me the initial concept art."; "ad todo to add icons for all the body types too". First picture on https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77, not judged yet. *Claude's reading:* E-0720's teaching tab stays as it is until the designer picks.
+
+3410. **The first teaching picture is turned down: not functional; the screen starts from what the player wants** (2026-12-28, the designer; E-0721). Verbatim: "thats really not functional. pls start by thinkign what player wants". *Claude's reading:* `teach-1` showed one pair beautifully and had no way to choose who learns; the wants are in E-0721 and shown to the designer before anything is drawn again.

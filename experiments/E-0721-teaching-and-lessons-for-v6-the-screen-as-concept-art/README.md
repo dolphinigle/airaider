@@ -24,8 +24,20 @@ The designer, 2026-12-28: "i want you to focus on one job: teaching and lessons.
 
 Page: https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77 (slug `9b22393c-44d7-4993-b944-f20d7b482c82`).
 
-**`teach-1`, waiting for the designer.** Haiku: every word and number right, everybody grown, nothing covered or cut off. Weak: nothing shows that the flag can be moved; it is not said who is pupil and who teacher; the Morale face at step 9 explains itself only to who knows it.
+**`teach-1`, turned down (point 3410): "thats really not functional. pls start by thinkign what player wants".** Haiku: every word and number right, everybody grown, nothing covered or cut off. Weak: nothing shows that the flag can be moved; it is not said who is pupil and who teacher; the Morale face at step 9 explains itself only to who knows it.
+
+### What the player wants (*Claude's*, shown to the designer)
+
+One pupil at a time in each building, a lesson 1 to 4 weeks, so the place is the scarce thing and the screen is opened again and again. The player comes with:
+1. "I need somebody who can do this": a good, a quest check or a loan asks a level, or the only one who has it is away. Starts from a skill.
+2. "This one lags behind": a new recruit or a favourite. Starts from a person.
+3. "The place is empty, what is worth it?" Starts from nothing; wants the best few.
+4. "What does it cost me?" Which work stops, and for how long.
+5. "Is it still running, and can I change it?"
+The teacher is hardly a choice: the game fills in a good one, the player swaps them.
+
+Proposed: everybody in rows like the Roster, each skill showing now and how far it could go (3 > 8); a press on one fills in the whole lesson at the right.
 
 ## Next
 
-The designer's word on it. Then the other states: a lesson running, a captive (make a thrall, win over), a second teacher at tier III, choosing another pupil, nobody who can teach.
+The designer's word on the wants; then a clickable mock with 50 people; painted only when that works.
