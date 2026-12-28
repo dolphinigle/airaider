@@ -31,3 +31,19 @@ Page: https://claude.ai/artifact/UiN9uFqBUfdp8UQs9McABf (files `/mnt/work/airaid
 ## Result so far
 
 Round 1: 61 frames a second, no errors, nothing sideways at 1440, 720 and 390 wide. Haiku names every emblem and pattern right on the flag; on the fort, where a flag is about 60 pixels wide, it finds the flags but not always the emblem. Its one complaint is the folds' hard edges, which are the accepted test flag's.
+
+## Round 2: four woodcut styles (point 3611)
+
+The designer on the demo: it is workable, but the style should be woodcut, like the rest of the game. The same page now shows the same flag in four styles side by side, pressed to change everything below; six emblems (wolf, dragon, lark, crossed swords, crowned skull, tankard), 18 patterns, the first demo last for comparison.
+
+| | Style | Prompt | Attached |
+|---|---|---|---|
+| A | Old book: the Vivid Woodcut's hand, carved lines, short cuts for shade; one ink of the player's choice | `wood-a2` | `style-vivid-colour.jpg` |
+| B | Faction marks: the hand of the nine factions' flag emblems (E-0670 `marks_full.py`, accepted), two tones; one ink of the player's choice | `wood-b2` | `raw/ref-marks.png` (E-0670 `mc-1`) |
+| C | Block print: one solid shape in the player's colour, details carved out, no outline | `wood-c2` | none |
+| D | The factions' own way: each emblem in its fixed colours, so the player picks no emblem colour (four picks, not the five of point 2908) | `wood-d` | as B |
+
+- **The cloth is a woodcut too, by code** (`flag.js`): uneven, inked edges on the patterns (none in C), ink worn off in flecks, folds as short carved strokes in place of flat shade.
+- First tries without an accepted picture attached (`wood-a`, `wood-b`) came out as clean cartoons by Haiku's eye; `wood-c` put the dragon in a black disc. Codex, free, about 50 s a sheet, seven sheets.
+- Haiku: A and C look hand-cut the most; C has no outline and gets lost where its colour is near the pattern's; D stands out best. The fort's picture is in the sprite style; the woodcut flag flies on it as a test.
+- Checks: 61 frames a second, no errors, nothing sideways at three widths.
