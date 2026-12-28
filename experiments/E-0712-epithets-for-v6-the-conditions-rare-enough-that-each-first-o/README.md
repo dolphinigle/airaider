@@ -16,7 +16,7 @@ FT-159. The designer: "the concept of epithet is that they should be RARE, becau
 
 ## Setup
 
-Page: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP (slug `491cec91-bbc5-4c11-a613-cbdc3666c492`, version `1798437583-b4d7`, source `page/index.html`). Facts read for it: a game is about 366 weeks, one quest a week, squads of three (balance.md R9, R44); Nightmare from Lv 16, about week 215; Lv 20 about week 314, Lv 21 about week 366; an event on 96% of weeks from week 10, about 10 at 5 stars (events.md).
+Page: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP (slug `491cec91-bbc5-4c11-a613-cbdc3666c492`, version `1798438167-1120`, source `page/index.html`). Facts read for it: a game is about 366 weeks, one quest a week, squads of three (balance.md R9, R44); Nightmare from Lv 16, about week 215; Lv 20 about week 314, Lv 21 about week 366; an event on 96% of weeks from week 10, about 10 at 5 stars (events.md).
 
 ## Result
 
@@ -32,9 +32,15 @@ Page: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP (slug `491cec91-bbc5-4c1
 - **Offline names:** two for each (gender, personality, skill or fighting style): 2 x 24 x (17 + 29) x 2 = 4,416 for level 21; the other epithets two for each (gender, personality), 96 each *(Claude's)*. Every merc has 1 to 3 personality traits (mercs.md).
 - **For the builder:** in v5 a check's prize is worth at most 40% of the quest's budget (`P.quest.prizeCap`) and a Mythic draw is 0.1% on Nightmare, so Lucky Boot needs v6 to let a Mythic prize stand on a check. A Nightmare quest has 2 or 3 checks, so Butterfingers can happen.
 
-**Round 3, on the page, waiting for the designer's picks** (point 3271). Accepted from round 2: Frying Pan, Last Word, Against the Odds (1%), the Genius. *Claude's draft*, 15 new: 8 workers, 5 thralls, 2 keepers of captives. Checked against the rules: a thrall can go back to the pens and be won over (mercs.md), an escape has a card for 3 weeks (`escapeWeeks`), raids are fought in the fort's rooms (D-1224), the lowest chance of a check is 1% (`checkClamp`), only a 5★ skill passes level 20 (star caps), a thrall never teaches a merc.
+**Round 3, answered in the next point** (point 3271). Accepted from round 2: Frying Pan, Last Word, Against the Odds (1%), the Genius. *Claude's draft*, 15 new: 8 workers, 5 thralls, 2 keepers of captives. Checked against the rules: a thrall can go back to the pens and be won over (mercs.md), an escape has a card for 3 weeks (`escapeWeeks`), raids are fought in the fort's rooms (D-1224), the lowest chance of a check is 1% (`checkClamp`), only a 5★ skill passes level 20 (star caps), a thrall never teaches a merc.
 - Taken as settled unless the designer says no: personality is the 24 traits; no epithet for a 5★ skill; the Guild Hall's bonus full at 10.
+
+**Round 4, on the page, waiting for the designer's picks** (point 3273). Accepted from round 3: Never Too Late, the Brains, Walk It Off (now two injuries: three lays a merc up), Could Have Run; the designer's own: sent out on loan 50 times. No epithet for a 5★ skill. Level 21 has a merc and a thrall version, 8,832 offline names in all.
+- **Research:** the Steam achievement lists of about 70 games (`steamcommunity.com/stats/<app>/achievements`), 52 of them filtered for deeds that are not plain counters and skimmed, not read whole. Nearest: XCOM 2, Darkest Dungeon 1 and 2, Wartales, Battle Brothers, Kingdom Come 1 and 2, Crusader Kings 2 and 3, Timberborn, FTL. Lists of real nicknames gave little; Ivan Sereda, the cook with the axe, is the best real case.
+- **What the accepted ones share** *(Claude's)*: one big win in spite of something (no fighting skill, too old, hurt, outnumbered), or a loud piece of luck or misfortune. Work records, teaching, guarding and escapes were turned down twice.
+- *Claude's draft*, 12 new: 3 for people who do not fight, 4 around thralls, 5 for anyone. Rules that ruled ideas out: a squad on Nightmare is always 3 and never thralls alone, relics drop finished (no crafting feats), thralls are not lent out, a Job on a specific skill needs that skill.
+- Fifty loans are in reach because of point 3274: a loan place that is always there.
 
 ## Next
 
-The designer's picks and answers to the page's four questions; then the frequencies worked out, the name lists a deed, and the events (FT-150).
+The designer's picks; then the frequencies worked out, the name lists a deed, and the events (FT-150).

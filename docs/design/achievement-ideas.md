@@ -79,3 +79,19 @@ From the first list, too common for epithets.
 | Golden Leash | Trained a captive who sold for 15,000 gold |
 | New Tricks | Reached level 20 in a skill they did not come with |
 | the Summit | Was the first in the company to reach level 22 |
+
+## From the third list
+
+| Name | Deed |
+|---|---|
+| One Job | Was taken on a Nightmare quest for a skill check, without any fighting skill, and failed it |
+| Not in My Kitchen | Felled the leader of a raid in the very room where they work |
+| Never Left Home | Became the highest-level person in the company without ever going on a quest |
+| the Workhorse | Did more work in a week than everybody else in their building put together, with at least three others there |
+| Teacher’s Regret | Became better at a skill than the person who taught them, at level 15 or higher |
+| the Other Side | Was a thrall, became a merc, and now keeps the thralls in line |
+| Almost Free | Ran away and was caught in the very last week before they were gone for good |
+| the Hound | Once ran away themselves, then helped to catch another runaway |
+| Shames Them All | Did more work in a week as a thrall than any merc in the fort |
+| One Look | Kept ten thralls in line as the only one watching them |
+| Sweet Talker | Won a captive of 4★ or more over as a merc in a single week |

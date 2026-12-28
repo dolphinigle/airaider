@@ -1032,6 +1032,7 @@ The designer (2026-12-25), verbatim: "remove power. power is deprecated, rmeov e
 
 - Captive requests (v5: the Broker's Hall's side quests, [captives.md](design/captives.md) items 6 to 8) come from the Contracts Office, beside its supply runs and merc loans ([requests.md](design/requests.md)). The Broker's Hall (v6: Obedience Classroom, then Obedience School) only trains.
 - None appears before the Obedience Classroom is built.
+- **Once the office has two requests, one is always a resource request (Supply) and one always a merc loan** (D-1103 point 3274); v5 draws each at random.
 - Its upgrade for one captive request more moves along (v5: Second Request, shown as Buyer Ledgers; v6's name in E-0648 `upgrades.txt`).
 - *Claude's, open:* the classroom's screen keeps the training queue and "train and fulfill"; which building's tier and Effectiveness set the captive requests' stars and pay is for the balance pass (v5 reads the Prestige tier).
 
@@ -1356,7 +1357,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** in work, eleven accepted, round 3 waits for the designer (point 3271) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** in work, sixteen accepted, round 4 waits for the designer (point 3273) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 
