@@ -1129,7 +1129,7 @@ The designer (2026-12-26), verbatim: "envoy is basically just the envoy splash a
 
 ## FT-136 — v6: a grander picture for each building's "increase tier" step
 
-**Status:** all 53 buildings drawn at tiers 1 to 4; all accepted but three drawn again with restraints (Training Pit, Thrall Mess, Discipline Yard), which wait for the designer's look (https://claude.ai/artifact/GmhgqthHiK4eGreZAdWNzQ, [E-0709](../experiments/E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/README.md)); then into the assets · **Reported:** 2026-12-26 (D-1103 point 2636)
+**Status:** done: all 53 buildings at tiers 1 to 4 accepted and in the assets repo, `v6/fort/increase-tier` (D-1103 point 3252, [E-0709](../experiments/E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/README.md)); tiers 5 and 6 wait for their upgrades (FT-072) · **Reported:** 2026-12-26 (D-1103 point 2636)
 
 The upgrade menu's step to the next tier gets a grand picture, not an icon, for each building; only tiers 1 to 4 for now (53 buildings).
 
@@ -1150,7 +1150,7 @@ The designer: "we can put this as toggles in the fort screen later". The room's 
 
 ## FT-138 — v6: every inside-building screen's concept art redone in the new paper frame, with a wood carving for each building
 
-**Status:** the screens are done and accepted (D-1103 point 2750, E-0678); left: the woodcuts (FT-141), the tier pictures (FT-136), the rooms above tier I · **Reported:** 2026-12-26 (point 2682)
+**Status:** the screens are done and accepted (D-1103 point 2750, E-0678); left: the woodcuts (FT-141), the rooms above tier I · **Reported:** 2026-12-26 (point 2682)
 
 The designer: "after we finalize the top bar and embassy concept arts, we should redo the concept arts for morale buildings, domritory rooms, basically all the inside building concept arts to use the new one). in particular, you have to create the wood carving for every single building."
 
