@@ -34,7 +34,7 @@ sw = lambda k, i: f'<span class="sw" style="background:{C[k][0]}"></span><span c
 W = {  # where we stand in each picture
  'kingdom': 'from above its near roofs', 'woods': 'from the terrace over the lake', 'jarldom': 'from the water, looking up', 'empire': 'from the sky', 'isles': 'from a palace terrace, looking down',
  'tribes': 'from a rock ledge over its valley', 'bazaar': 'from a high rooftop', 'throne': 'from the foot of the stairs, looking up', 'horde': 'from the watchtower at the gate'}
-O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = dict(kingdom=11, isles=9, empire=13, woods=16, jarldom=12, tribes=12, bazaar=12, horde=12, throne=15)  # the picture's round; 4 for the rest
+O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = dict(kingdom=11, isles=9, empire=13, woods=18, jarldom=17, tribes=12, bazaar=12, horde=12, throne=15)  # the picture's round; 4 for the rest
 NEW = ['woods', 'jarldom', 'tribes', 'bazaar', 'horde', 'empire', 'throne']
 def cut(p, n, x):  # flag x of the n in a row, alone, without the white
     i = Image.open(p).convert('RGB'); w, h = i.size
