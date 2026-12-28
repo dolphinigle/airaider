@@ -78,7 +78,7 @@ def show(name):
         if r['key'] != k: k = r['key']; print('\n##', k)
         print(f"  {r['cast']} {r['title']}: {r['text']}", f'!! {f}' if (f := faults(r)) else '')
 def groups():  # the events still to write, a deed's merc and thrall side by side, ten a group
-    have = set(DONE) | {x['key'] for f in ('pt', 'pm', 'yrs', 'p5') for x in rd(f'{O}{f}-pick.jsonl')}; B = {}
+    have = set(DONE) | {x['key'] for f in ('pt', 'pm', 'yrs', 'p5', 'p6') for x in rd(f'{O}{f}-pick.jsonl')}; B = {}
     for k in KEYS:
         if k not in have: B.setdefault(k.split('|')[0], []).append(k)
     G, cur, kind = [], [], None
