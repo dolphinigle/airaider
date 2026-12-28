@@ -31,6 +31,7 @@ Every screen of the game is accepted. Left:
 | B7 | **Decorations for the fort,** in the fort's own style | 48 or more | to do (FT-145) |
 | B8 | **Item icons,** one for every half star of potions, raises, orbs and the like | 102 | in work, E-0670 (FT-151) |
 | B9 | **Icons for the body types** | 16 | in work, E-0670 (FT-168) |
+| B3 | **The Gate's opening clean for the land behind it:** levels 2, 4, 5 and 6 still have some road or grass painted in it | 4 pictures | to do (point 3101, E-0700) |
 | B10 | **Small icons still missing:** Beast Handler, Relics, five relic effects, moodlets, weather and omens | 32 | in work, E-0670 (FT-166, FT-129) |
 | B11 | **Pictures for the epithet events** | 237 | after their stories (B12) |
 
@@ -77,6 +78,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C10 | **Words and numbers:** no decimals on the screen (9.2 bread reads 92), "command limit" for manpower, "treasure chest" for lootbox, ordinary words for fan slang such as "bara" | FT-052, FT-094, FT-081, FT-079 |
 | C11 | **Quests:** a faster and smarter success chance, a "skip battle" button, one music a quest, firearms and other shots | FT-157, FT-169, FT-111, FT-083 |
 | C12 | **Polish:** things move as they would by hand (the paper unfurls), building is animated, a build shows at once | FT-170, FT-057, FT-069 |
+| C21 | **The land round the fort in Godot:** the finished pictures moving in depth, running water, snow, rain, sandstorm, blizzard and falling ash | [land-and-sky.md](design/land-and-sky.md); every step in E-0700's [HOWTO.md](../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) |
 
 ### After Early Access
 
