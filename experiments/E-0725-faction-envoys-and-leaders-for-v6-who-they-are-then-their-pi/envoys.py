@@ -6,16 +6,16 @@ HERE=os.path.dirname(os.path.abspath(__file__)); RAW=os.path.realpath(os.path.jo
 F=[('jarldom','Northern Jarldom','#9ec7dc','#1c3452'),('kingdom','Western Kingdom','#233468','#efe2c0'),('empire','Eastern Empire','#af3328','#f3dfb4'),
 ('isles','Southern Isles','#f3a310','#3a2410'),('tribes','Wolfkin Tribes','#775441','#f0e2c4'),('bazaar','Catfolk Bazaar','#704063','#f0dcb0'),
 ('woods','Elven Woods','#deebc8','#22461e'),('throne','Dragon Throne','#2c2828','#e8a83a'),('horde','Orc Horde','#1e4a2c','#e8d6aa')]
-# "x<y": suggested x, was y (y: the men's mix of point 3578, the women's never confirmed)
-BODY={'jarldom':('bara hunk musclegut bear','curvy voluptuous slender toned<muscular'),
-'kingdom':('hunk bara slender<lean mature','curvy slender voluptuous mature<curvy'),
-'empire':('hunk bara lean hunk','curvy slender voluptuous plump<mature'),
-'isles':('hunk bara mature bear','curvy voluptuous slender toned<muscular'),
-'tribes':('bara hunk bear bara','curvy slender voluptuous toned<muscular'),
-'bazaar':('hunk bara hunk<musclegut lean','curvy slender voluptuous thick<curvy'),
-'woods':('hunk bara slender lean<hunk','slender curvy voluptuous slender'),
+# LOCKED, point 3628
+BODY={'jarldom':('bara hunk musclegut bear','curvy voluptuous slender toned'),
+'kingdom':('hunk bara slender mature','curvy slender voluptuous mature'),
+'empire':('hunk bara lean hunk','curvy slender voluptuous plump'),
+'isles':('hunk bara mature bear','curvy voluptuous slender toned'),
+'tribes':('bara hunk bear bara','curvy slender voluptuous toned'),
+'bazaar':('hunk bara hunk lean','curvy slender voluptuous thick'),
+'woods':('hunk bara slender lean','slender curvy voluptuous slender'),
 'throne':('hunk bara musclegut hunk','curvy voluptuous slender curvy'),
-'horde':('bara hunk musclegut bara','curvy voluptuous slender muscular<thick')}
+'horde':('bara hunk musclegut bara','curvy voluptuous slender muscular')}
 NAME={'bara':'Muscular','musclegut':'Beefy','bear':'Burly'}; nm=lambda x:NAME.get(x,x.capitalize())
 def mark(k):
     im=Image.open(f'{RAW}/marks/{k}.png').convert('RGBA'); im.thumbnail((144,144)); b=io.BytesIO(); im.save(b,'WEBP',quality=88)
@@ -38,8 +38,8 @@ def counts(g):
     out=''
     for x in sorted(want[g],key=lambda x:-want[g][x]):
         a,o,b=want[g][x],old[g].get(x,0),got[g].get(x,0)
-        out+=f'<tr><th scope="row">{nm(x)}</th><td>{a:.1f}</td><td>{o}</td><td class="{"new" if o!=b else ""}">{b}</td></tr>'
-    return f'<table class="n"><thead><tr><th></th><th>Our mix</th><th>Before</th><th>Now</th></tr></thead><tbody>{out}</tbody></table>'
+        out+=f'<tr><th scope="row">{nm(x)}</th><td>{a:.1f}</td><td class="{"new" if o!=b else ""}">{b}</td></tr>'
+    return f'<table class="n"><thead><tr><th></th><th>Our mix</th><th>Envoys</th></tr></thead><tbody>{out}</tbody></table>'
 con=''
 for k,name,bg,ink in F:
     if k not in CON: continue
@@ -76,9 +76,11 @@ def place(k,f,cap):
     al,_,ar,_=A.crop((0,round(t+.2*h),im.width,round(t+.5*h))).getbbox(); z=TALL*804/h   # slot pixels to one of the picture's
     right=-((im.width-ar)*z+OUT*(ar-al)*z)/1156*100; top=TOP*100-t*z/804*100
     cmp+=f'<figure><button class="st pl" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img style="height:{im.height*z/804*100:.1f}%;top:{top:.1f}%;right:{right:.1f}%" src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
+for k,f,n in (('kingdom','envoy-kingdom-w2','The lady knight'),): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+new,cmp=cmp,''
 for k,f,n in (('kingdom','envoy-kingdom-g2','The knight'),('tribes','envoy-tribes-f8','The Wolfkin')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
-<meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and a table of which body types every faction gets, with the suggested changes marked and the counts beside the wanted mix.">
+<meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and a table of which body types every faction gets, with the counts beside the wanted mix.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
@@ -102,7 +104,9 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
-<header><h3>The bodies, a suggestion</h3><p>Checked against the locked body shares. Marked cells are the ones that change.</p></header>
+<header><h3>New: the lady knight</h3><p>The same concept as the knight. Click to enlarge.</p></header>
+<div class="pics two">{new}</div>
+<header><h3>The bodies, locked</h3><p>Four men and four women from each faction, set against our body mix.</p></header>
 <div class="wide"><table class="bod"><thead><tr><th></th><th colspan="4" class="e">Men</th><th colspan="4" class="e">Women</th></tr></thead><tbody>{tab}</tbody></table></div>
 <main><div><h3>36 men</h3>{counts('man')}</div><div><h3>36 women</h3>{counts('woman')}</div></main>
 <header><h3>Accepted: the knight and the Wolfkin</h3><p>Click to enlarge.</p></header>

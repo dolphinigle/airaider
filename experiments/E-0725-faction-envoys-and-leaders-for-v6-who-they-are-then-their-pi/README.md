@@ -165,7 +165,7 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 **Page:** https://claude.ai/artifact/BF5WZJTEebRAafbCw6VKay (slug `52f29419-f0d9-4aa4-8cbc-34709d02ef6a`), made by `envoys.py` into `raw/envoys/`, published from there.
 
 **Settled by the designer:**
-- **The men's bodies** (points 3578, 3579), four a faction: `envoys.py`. **Point 3625: checked against the locked `docs/design/body-shares.json`; five changes suggested, waiting for the designer** (`envoys.py` `BODY`, "new<old"): Toned for Muscular in the Jarldom, Isles and Wolfkin women; Kingdom's Lean man Slender. The designer's own two (point 3626): the Elves' second Hunk is Lean, the Catfolk's Beefy man a Hunk; the Throne keeps its Beefy man. And the women's fourth (point 3627): Kingdom Mature, Empire Plump, Catfolk Thick, Orcs Muscular.
+- **All 72 bodies are LOCKED** (point 3628): `envoys.py` `BODY`, four men and four women a faction, set against the locked `docs/design/body-shares.json`; what each looks like: `docs/design/body-types.md`.
 - **Themes and clothes** a faction (points 3581, 3583, 3588, 3604): `envoys.json`, "themes" and "clothing". Generic, never a fixed item for all eight.
 - **How the message arrives** and the personality: the cards in `docs/design/factions.artifact.html` (point 3600: the Wolfkin brings nothing, the Elves a poem in a letter or spoken).
 - **As hot as possible** (point 3570). One voice a gender in each faction, so the eight are alike in personality.
@@ -181,6 +181,8 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 
 **Next, in order:**
 1. Done: the knight and the Wolfkin.
+   **Now, waiting for the designer: the lady knight** ("do the female knight first. same concept with the male kngiht"), Curvy, `envoy-kingdom-w2`: the knight's words with "The plate covers her fully, up to a high steel collar" (`w1` had a cleavage cut-out) and "both her eyes look down at the page in her hand, ... not at the viewer" (`w1` looked at us).
+   Drawn just before that and not yet shown or checked: the Jarldom's bara man `envoy-jarldom-g1` (his shield at his side, pointing to where the trouble is, in the middle of his message).
 2. **The other seven bara men** the same way; their first pilots (`envoy-<faction>-bara`) face us head on in flat light. The words are in `envoys.json`, "pilot".
 3. **The words for all 72**, shown to the designer, then drawn. The Kingdom's eight in `envoys.json` are a first draft; its women show too much for the theme.
 4. Sprites from the pictures.

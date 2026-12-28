@@ -472,7 +472,7 @@ Of 1920 x 1080:
 
 ### The envoys: the first two of 72
 
-**Accepted (D-1103 points 3612, 3621).** Eight a faction, four men and four women, of different bodies but **one personality**, since they share a voice. As hot as possible (point 3570). A faction's personality is its card in [factions.artifact.html](factions.artifact.html); its theme and clothes are in E-0725 `envoys.json`.
+**Accepted (D-1103 points 3612, 3621).** Eight a faction, four men and four women, of different bodies but **one personality**, since they share a voice. The 72 bodies are locked (point 3628): E-0725 `envoys.py` `BODY`, and on the [envoys' page](https://claude.ai/artifact/BF5WZJTEebRAafbCw6VKay). As hot as possible (point 3570). A faction's personality is its card in [factions.artifact.html](factions.artifact.html); its theme and clothes are in E-0725 `envoys.json`.
 
 | Picture | Who |
 |---|---|
