@@ -1359,3 +1359,12 @@ The designer, verbatim: "add todo for design for v6: epithets".
 
 - **What there is:** [mercs.md](design/mercs.md) "Epithets": the first skill at level 20, a skill at 5★, twenty years' service, 43 conditions in all. Point 2988: "we're going to add a bunch later".
 - **What hangs on the new list:** the Guild Hall's bonus counts each kind once (FT-149), and the first of each kind fires an event and is news (FT-150). So the epithets are designed before those events are written.
+
+## FT-161 — Decide which AI options v6 offers
+
+**Status:** to do, for v6's design · **Reported:** 2026-12-28
+
+The designer, verbatim: "add todo: decide what ai options to provide for v6".
+
+- **Already asked for:** FT-086, a switch in the settings for each use of the AI.
+- **What bears on it:** our own AI server and credits (FT-064, D-0247, D-0248 as amended by D-1217), and the pictures' quality in the game (point 1094, in the notes above).
