@@ -121,7 +121,7 @@ Haiku on the pairs: easier to see on the pale board when large, about equal at 4
 
 ## The missing icons (2026-12-28, D-1103 point 3562; FT-151, FT-168, FT-166, FT-129): 36 drawn, the rest waits for the designer's yes
 
-`missing.py POINT` holds the whole table, 149 rows (102 items by half star, 15 bodies, 32 small ones), and writes `missing.json`, `missing-sheets.json`, the prompts (`icons4` word for word) and two job lists: `jobs-m-pilot.txt` (9 sheets, drawn) and `jobs-m.txt` (28 sheets, waiting). Page: the first tab of "Icons on paper", the rest of the table in words.
+`missing.py POINT` holds the whole table, 150 rows (102 items by half star, 16 bodies, 32 small ones), and writes `missing.json`, `missing-sheets.json`, the prompts (`icons4` word for word) and two job lists: `jobs-m-pilot.txt` (9 sheets, drawn) and `jobs-m.txt` (28 sheets, waiting). Page: the first tab of "Icons on paper", the rest of the table in words.
 
 - **One ladder for every item, Claude's:** the kind keeps its accepted sign; the better, the richer: worn, plain, rope or straw, dark red copper, silver, gold, wings, wings on a sunburst.
 - **Shared, not drawn:** A friend is gone = Someone leaves; Outlaw = the Bandit's; Traveler = the Wanderer's; settings are words only (E-0703); a faction in debt or at war has icons already.
@@ -131,3 +131,4 @@ Haiku on the pairs: easier to see on the pale board when large, about equal at 4
 - **Voluptuous drawn alone (point 3568):** the old one looked like Thick. Sheet `m-vol`, four takes with a small waist named in the words; the third is in use (Haiku: the strongest hourglass, least like Curvy and Thick). The other 111 wait: "not yet lets finish this first".
 - **Mature woman (point 3571):** sheet `m-mat`, four takes, the first in use (clearest at 32 px, a pair with the man).
 - **Toned and Muscular women (point 3574):** sheets `m-ton` and `m-mus`, four takes each, the first of each in use. Athletic is gone; its old drawing stays unused in `m-a06`.
+- **Plump and Thick (point 3577):** the yellow dress is Plump; Thick is new, sheet `m-thi`, the first of four. `m-plu` (four more for Plump) is spare. The words follow the draft of the body types' document (E-0710, point 3575).
