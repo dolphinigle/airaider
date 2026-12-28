@@ -615,6 +615,15 @@ All on Codex, free.
 - The Waterside's bushes are 1 to 2 persons high in its finished picture too; the seasons keep their size.
 - Page: the accepted lands' tabs keep only the plain view, to stay under 256 MB (about 248).
 
+### Round 72: the coast's winter bare; Volcanic, Marsh and coast seasons at full size, in the scene (point 3508)
+
+- **The coast's winter:** the old one (`cseason-winter9`) left the islands' trees in green leaf, greener than autumn (20% against 13%). `cseason-winter11`, drawn from the autumn picture ("every broad-leaved tree and bush is only trunk, branches and fine twigs"; only the pines keep green): 3%. Edges in place. Waits for the designer.
+- **Paid: 16 pictures, $1.15,** none lost: `paid-<land>-<season>-whole` (attached: the accepted draft), `-front` (attached: that season's own full-size picture). About $16.50 of the $80 is left. Layers 0 to 4 px.
+- **The paid pictures came back lighter or bluer than their drafts** (Volcanic +14 everywhere, Marsh and coast skies up to 29): `holdtone.py` (new) puts the draft's large colours back, free; `fin-*.png` are the pictures to use.
+- **`seasonplane.py` (new):** a season of a one-ground land from its whole, one paid front and two free Codex pictures (`behind-*`, `ground-*`). First tried with recolouring alone: green shrubs came into view in the Marsh's winter, and cut-outs had pale rims.
+- **Checks:** scene against painting, worst patch 11 to 25; the coast 30 and 33, in a corner where the accepted spring has 31. 59 to 61 fps. Rims enlarged: 0 to 4 of 10 to notice (Volcanic winter's broken column 4).
+- The page: the three lands' season stills are off (they are in the scene), the Wasteland's fort and Gate stills too; the new layers are saved at quality 88 for the page, the originals in `raw/sky-q94`.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
