@@ -467,6 +467,13 @@ All on Codex, free.
 - **Desert, from scratch:** K (`new-desert-q`, weeds .25 to .4; the river scored like I's, 7 of 10); it replaced J (`new-desert-o`), where one bush by the pool was a person high. Their line work is still softer than the other lands (anime 4 to 7).
 - Recorded, for later: every land gets a winter; the Wasteland's is icy, without snow (point 3333).
 
+### Round 54: the Desert at full size, the Marsh swampier (points 3340, 3341)
+
+- **Desert K, paid: 4 pictures, $0.29,** none lost: `paid-desert-whole` (attached: draft K, `new-desert-q`), `-front`, `-behind` (attached: the full-size whole), `-deep` (attached: `deep-desert-mended`). Cut with `FULL=1 LOW=782 HIGH=.76 TRENCH=1 NAMES="DEfront DEclose"`; plane `sea=240,690`, `DE-plane1`, `DE-stand2`; `block.py DE -1 760 500 440`; river lights `DEwater` (`LOOSE=1 planewater.py`). 56 fps; the cheap look finds no more faults in the scene than in the painting.
+- **The palm grove along the river stays painted on the ground:** the mask took it as one piece reaching from near to far, and it would have slid over the river by up to 87 units. `DE-stand2` is `DE-stand1` without the groves.
+- **A level line in layered stone** (6.7 at 972 units, where the attached strip had ended): `wavy.py` (new) bends the rows round it into a wavy layer; 3.1 after.
+- **Marsh, from scratch, eight takes (`new-marsh-z1` to `-z8`).** Shown: M (`-z7`: firm mud behind the path, likeness to the Black Marsh 7 of 10, weeds .4, anime 6 to 7), N (`-z5`: panoramic 8, weeds .4, anime 6). What made it a swamp: opaque black-brown water half under duckweed, mud banks and hummocks between the pools, trees on stilt roots; "patches of water simmer with fine bubbles, each as tiny as a pebble". **"Dead", "rotting" and "half-dead" pulled the style to western painting (anime 3 to 4);** plain words for the same things and "clean, dark ink outlines ... flat colours in two or three clear tones" brought it back.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

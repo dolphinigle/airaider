@@ -1636,5 +1636,77 @@
    "total_tokens": 3576
   },
   "usd": 0.0713
+ },
+ {
+  "id": "paid-desert-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1665,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 165
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3620
+  },
+  "usd": 0.0715
+ },
+ {
+  "id": "paid-desert-behind",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1739,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 239
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3694
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-desert-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1724,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 224
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3679
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-desert-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1621,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 121
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3576
+  },
+  "usd": 0.0713
  }
 ]

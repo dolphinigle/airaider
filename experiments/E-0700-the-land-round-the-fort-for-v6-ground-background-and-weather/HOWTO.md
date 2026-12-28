@@ -118,7 +118,9 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Savanna:** I, summer and deep ground at full size (point 3266; `paid-savanna-*`; `FULL=1 FARLOW=.36 LOW=779 HIGH=.76 TRENCH=1`). Left: its other seasons. No pink or purple patches.
 - **Tundra:** H, summer and deep ground at full size (point 3317; `paid-tundra-*`), one ground `TUplane TUstand`, `bend`. Left: its other seasons; winter all white and frozen.
 - **Volcanic:** C, summer and deep ground at full size (point 3332; `paid-volcanic-*`), one ground `VOplane VOstand`, `glow`, README round 53. Left: its other seasons.
-- **Marsh, Desert:** drafts shown (points 3330, 3331), files in README round 53; waiting for the pick, then 4 paid pictures each, $0.29: whole, front, all the land behind, deep ground (README round 52).
+- **Desert:** K, summer and deep ground at full size (point 3340; `paid-desert-*`), one ground `DEplane DEstand`, README round 54. Left: its other seasons.
+- **Marsh:** M and N shown (point 3341), README round 54; waiting for the pick, then 4 paid pictures, $0.29.
+- **A grove or anything that reaches from near to far stays painted on the ground**, never one cut-out.
 - **Winter: every land has one, the Jungle too; the Wasteland's is frost and ice, no snow (point 3333).**
 - **A one-ground land's still water is made by the game, as the Taiga's (point 3329):** mask `<L>-water1`, `planewater.py`, then `ripple`, `mirror`, `deepw` in `LANDS`.
 - **`python3 weeds.py <pic>` before any draft is shown: no weed or bush on the near rise over .6 of a person** (point 3331).
