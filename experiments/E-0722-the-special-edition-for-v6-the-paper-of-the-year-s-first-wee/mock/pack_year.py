@@ -53,6 +53,7 @@ def face(n, f):   # a printed portrait: grey, each lifted or lowered to the same
     v = sorted(p for p, q in zip(g.getdata(), a.getdata()) if q > 200); m = max(8, v[len(v) // 2]) / 255; e = math.log(.47) / math.log(m) if m < .98 else 1; g = g.point(lambda p: round(255 * (p / 255) ** max(.45, min(1.6, e)))); Image.merge('LA', (g, a)).convert('RGBA').save(f"{O}i/q-{n}-{f or 'plain'}.webp", quality=88, method=4)
 for n, f in PO: face(n, f)
 for i, k in [(4, 'goods')]: x, y = i % 3, i // 3; ink('raw/pics/notice-scenes.png', ((0, 484, 1020)[x], y * 512, (484, 1020, 1536)[x], y * 512 + 512), 'w-' + k, 440)
+ink('raw/pics/frame-woodcut.png', (0, 0, 1122, 1402), 'frame', 700)
 if os.path.exists('raw/pics/season-strips.png'):
     for i in range(4): y = (0, 264, 512, 768, 1024); [ink('raw/pics/season-strips.png', (a, y[i], b, y[i + 1]), f'b-{i}{c}', 760) for c, a, b in (('l', 0, 764), ('r', 764, 1536))]
 shutil.copy(glob.glob('../E-0711-*')[0] + '/raw/page/i/hurt.webp', O + 'i/r-hurt.webp')
