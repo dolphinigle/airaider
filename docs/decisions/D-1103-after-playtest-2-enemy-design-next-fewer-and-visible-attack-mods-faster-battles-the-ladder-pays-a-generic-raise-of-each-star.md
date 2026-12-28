@@ -7051,3 +7051,9 @@ Next: the remaining concept art (concept-art.md section 7).
 3543. **The Taiga: very close; from scratch, its middle strip as thin as the Mountains' (2026-12-28, the designer; E-0700 round 75).** "yes, very very close to what we want. but i think you should draw from scratch. the middle path, the one thats connected to the ground is still too thick, pls check mountains for the ideal "height" of it." *Measured:* the Mountains' strip at the road is about 70 units (from 710 to about 780), drafts R and S 110 to 130.
 
 3545. **The Empire's mark is the first simple flag's sakura after all, white instead of black, as a woodcut** (2026-12-28, the designer; E-0725, replacing point 3542's pick). Verbatim: "actually for eastern"; "the old one is better", "just recolor black to white", "not old"; "the one that we made first time", "the one in the current splash"; "just recolor to white", "and ask chatgpt to turn it into woodchip". So `flag-empire-2`'s left blossom, recoloured by code (`raw/ref/sakura-white.png`), then redrawn as a woodcut: `mark-empire-5.png`.
+
+3557. **The Taiga: the front of draft T, everything behind it from the drafts before (2026-12-28, the designer; E-0700 round 76).** "ok can you take the FRONT one only from this one, then use the previous image for everyting else?" Drafts U (land of R) and V (land of S) wait for the designer's pick.
+
+3558. **Hills and Tundra seasons; the Tundra is winter-like all year (2026-12-28, the designer; E-0700 round 76).** "while waiting, do: hills and tundra. tundra in particular need to be careflu, its the opposite wher its "winter vibe" all year long".
+
+3559. **Riverlands, Jungle, Savanna and Desert seasons go to full size (2026-12-28, the designer; E-0700 round 76).** "riverlands is accepted. openai it"; "jugnel and savanna too"; "desert too".

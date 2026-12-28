@@ -2752,5 +2752,437 @@
    "total_tokens": 3679
   },
   "usd": 0.0718
+ },
+ {
+  "id": "paid-riverlands-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1709,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 209
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3664
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-riverlands-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1723,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 223
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3678
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-jungle-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1709,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 209
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3664
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-riverlands-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1710,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 210
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3665
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-riverlands-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1706,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 206
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3661
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-riverlands-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1720,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 220
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3675
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-riverlands-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1716,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 216
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3671
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-jungle-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1724,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 224
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3679
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-jungle-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1710,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 210
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3665
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-jungle-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1716,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 216
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3671
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-savanna-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1708,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 208
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3663
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-savanna-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1701,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 201
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3656
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-jungle-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1714,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 214
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3669
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-savanna-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1724,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 224
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3679
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-jungle-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1728,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 228
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3683
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-savanna-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1714,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 214
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3669
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-savanna-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1716,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 216
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3671
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-desert-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1707,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 207
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3662
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-desert-autumn-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1716,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 216
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3671
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-desert-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1729,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 229
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3684
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-savanna-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1728,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 228
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3683
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-desert-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1737,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 237
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3692
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-desert-autumn-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1727,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 227
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3682
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-desert-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1741,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 241
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3696
+  },
+  "usd": 0.0719
  }
 ]
