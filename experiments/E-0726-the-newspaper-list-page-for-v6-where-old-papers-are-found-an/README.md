@@ -52,5 +52,7 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 **What stands at the left while the year runs** (point 3527): no frame; four ideas by Codex, `prompts/corner-brief.md`, `corners.sh` -> `raw/pics/corner-1..4.png`: the cellar press, the archivist's press with keepsakes, the engraver's corner (a half-carved goat stealing a hat), the printer's shelf (a block a week). Shown. A Haiku look: no frame left, stars and labels right in all; 3 the best and quiet, 1 charming but bright, 4 reads as a menu. The bigger middle star (point 3528): `cellar-full-five`, right.
 
+**An empty board with a carving** (point 3533): three carvings, `prompts/carved-1..3.txt`: the press in a wreath of the seasons, the goat with the hat, the fort at sunrise. The first draws kept a thin metal rim with rivets (a Haiku look found it after they were shown); `carved-1..3-b` are without it, checked on enlarged crops: no rim, stars and labels right.
+
 ## Verdict
 
