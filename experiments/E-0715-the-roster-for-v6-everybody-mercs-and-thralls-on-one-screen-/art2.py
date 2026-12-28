@@ -81,3 +81,33 @@ WORDS. Only the names, workplaces, traits and words given here in quotes, spelle
 """)
 J = lambda i, r: f'{i} 1672x941 ' + ' '.join(f'raw/ref/r5-{x}.jpg' for x in r) + '\n'
 open('jobs2.txt', 'w').write(J('free-1', ('mock', 'splash', 'feel-a', 'feel-b', 'people-icons')) + J('free-2', ('splash', 'feel-a', 'feel-b', 'people-icons')))
+# free-1b: free-1 corrected (the designer: traits in one column on every row; the name on the mock's dark see-through band)
+m = Image.open('raw/look/rows.png').convert('RGB'); m.crop((1340, 48, 1920, 812)).save('raw/ref/r5-name-band.jpg', quality=94)
+open('prompts/free-1b.txt', 'w').write(f"""Edit attached picture 1, a finished game screen, 1672 x 941 pixels, 16:9 landscape. Keep its whole design: the paper, frames, lettering, icons, colours, top bar, filters, rows, right card and every place and size not named here. Change only this:
+
+1. THE TRAITS IN ONE COLUMN. On the left, the small trait pictures begin right after a person's last skill, so they start at another place on every row. Give them a column of their own: on all ten rows the trait pictures begin at exactly the same distance from the left edge, right of the place where a seventh skill ends, four side by side and the rest in a second line under them, all the same size, filled from the left. The skills also begin at one same line and have one same width on every row; a person with fewer skills has plain empty paper between the last skill and the traits. Morale or Terror and the relic stay in their own columns at the right end of the row.
+
+2. THE NAME ON THE PICTURE. On the right card, take away the paper name plate, the ornament and the level badge that cover the lower part of the painting. Show the woman's painting as in attached picture 2, whole down to her boots. Her name, level, gold stars, race and gender lie over the bottom of the painting on a see-through black band, as in picture 2: light letters, the painting still visible through the band.
+
+3. SMALL CORRECTIONS. In the third row, Dorot has a sixth skill, Athletics, "9" with one gold star. The narrow carved strip at the left end of a row shows laurel for the mercs, and chain for the two thralls, Ichie in row 2 and Burkloz in row 8; the colours of the strips stay. Thessa, Ichie, Krogg and Mardan are hurt: a small bandaged heart at the corner of their face.
+
+THE ROWS, to keep every number right; the attributes are Strength, Dexterity, Intelligence, Charisma, Constitution:
+{rows}
+
+Attached picture 3 shows the ten faces and our icons, for the exact drawing. No new words, no other changes.
+""")
+open('jobs2.txt', 'a').write('free-1b 1672x941 raw/pics/free-1.png ' + ' '.join(f'raw/ref/r5-{x}.jpg' for x in ('name-band', 'people-icons')) + '\n')
+# free-1c: free-1b lost the card's attributes, skills and workplace; put back from free-1's own card
+m = Image.open('raw/pics/free-1.png').convert('RGB'); m.crop((1150, 40, 1672, 941)).resize((1044, 1802), Image.LANCZOS).save('raw/ref/r5-card-1.jpg', quality=94)
+rk = lambda u: ('grey', 'green', 'blue', 'purple', 'gold')[int(u['r']) - 1]
+open('prompts/free-1c.txt', 'w').write(f"""Edit attached picture 1, a finished game screen, 1672 x 941 pixels, 16:9 landscape. The left two thirds with the ten rows are right: keep every row, number, star and place exactly as it is, but for the two small corrections in 2. Change only this:
+
+1. THE RIGHT CARD GETS ITS FACTS BACK. The painting is too tall and has pushed them out. Make the painting smaller, still whole from the horns to the boots and not stretched, with the same see-through dark band over its bottom that holds "{T['name'] if 'name' in T else T['n']}", "{T['lv']}", five gold stars and "Dragonkin woman"; take away the shield and the dragon sign on the band. In the room this gives under the painting stand her facts, in the same drawing, lettering and sizes as on the card in attached picture 2, in this order: one line of five attributes; two lines of skill tiles; two lines of trait tags; a last line with Morale, the relic, the workplace and the button.
+{card2}
+A capped skill has a red tile.
+
+2. IN THE ROWS. The narrow carved strips: row 1 gold; {'; '.join(f"{u['n']} {rk(u)}" for u in L[1:])}. In row 1, Thessa's eight trait pictures are the same eight, in the same order, as on her trait tags on the card in attached picture 2.
+
+Attached picture 2 is the card as it was before; take its facts and their look, never its paper name plate over the painting. Attached picture 3 is the painting itself. No new words, no other changes.
+""")
+open('jobs2.txt', 'a').write('free-1c 1672x941 raw/pics/free-1b.png raw/ref/r5-card-1.jpg raw/ref/r5-splash.jpg raw/ref/r5-people-icons.jpg\n')
