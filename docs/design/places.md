@@ -776,15 +776,15 @@ Edit a source, never this page or `places.json`, then rebuild with `python3 buil
 
 ### Faction homes (9)
 
-- **The Wolfkin' home**: A ring of fur-hung lodges around a great bonfire among snowy pines.
-- **The Northerners' home**: A Nordic longhouse town of dark timber and snowy roofs beside a frozen fjord.
-- **The Elves' home**: A city of pale towers grown into giant trees.
-- **The Westerners' home**: A European walled city with a stone castle on a hill.
-- **The Dragonkin' home**: A fortress carved into a volcano, with lava falls.
-- **The Easterners' home**: A Japanese castle town with curved tiled roofs beside a wide river.
-- **The Orcs' home**: A sprawling war camp of hide tents and spiked palisades.
-- **The Southerners' home**: A tropical harbour town of white domes and stilt houses, boats in the bay.
-- **The Catfolk' home**: A domed oasis city of sandstone and silk awnings.
+- **The Wolfkin' home**: A great village of dark log houses with hide roofs, sprawling up a snowy slope between giant pines, a market street, and a chieftain's lodge with a gable of mammoth tusks.
+- **The Northerners' home**: Dark timber houses with snowy grass roofs climbing a fjord's shore in steps, longships at the piers, the jarl's great dragon-headed hall on top.
+- **The Elves' home**: Pale, slender stone towers and lace-like bridges grown out of trees as huge as mountains, above a still lake with waterfalls.
+- **The Westerners' home**: A white castle, half fortress and half cathedral, over a walled city of blue slate roofs, a high-arched stone bridge across a misty gorge.
+- **The Dragonkin' home**: A stair as wide as a city square between rows of colossal stone dragons, black houses with golden roofs, lava falls, and a gilded palace crowned by three dragon heads.
+- **The Easterners' home**: A crimson palace with black curved roofs, floor over floor, on a hill above a city of tiled roofs, lanterns, cherry trees and canals with red arched bridges.
+- **The Orcs' home**: A war camp as large as a city: rings of round hide tents inside a spiked palisade, a thrall market with cages, and the warchief's black hall crowned with giant tusks.
+- **The Southerners' home**: White houses with sea green doors and saffron awnings stepping down a cliff to a round turquoise harbour, a white palace with a turquoise dome.
+- **The Catfolk' home**: A huge cream sandstone market city at a desert oasis, lanes under violet silk, and one colossal golden dome beside a palm-lined lake.
 
 ## Battle locations (one per combat location)
 

@@ -236,7 +236,7 @@ For a style experiment, save the starting prompt, settings, permitted inputs and
 - One picture per good everywhere; a production tile per recipe when a good has several (pts 632, 968).
 - Top-view building pictures are deprecated; icons replace them (pt 1693). Production tiles and chibi building icons await a new concept (pt 1693). Keep the current art until then. Chibis are square building icons, one per tier for research, buildings and jobs (D-1197). The full room behind the workers is an illustration.
 - Quest papers: text-free paper, decoration in a narrow border band (E-0469); readability rules govern anything with text near it.
-- Faction banners and card decoration: drawn in the real game (pts 399, 414).
+- The nine factions' marks are final (pt 3550) and used alone, without a flag; colours in [ui-language.md](ui-language.md), the homes in [concept-art.md](concept-art.md) (pt 3567). Card decoration: drawn in the real game (pts 399, 414).
 
 ## 9. Readability
 
