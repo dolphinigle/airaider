@@ -42,7 +42,7 @@ The rest, *Claude's* unless a point is named:
 - **What a queued event brings comes with it, never before** (the designer, point 3435: "yes for queued events, the effect waits"): the recruit, the relic, the start of the war itself.
 - **A queued event whose facts are gone by its turn** is rare and out of scope (point 3435); the builder does whatever is simplest.
 - **After an event that lasts several weeks, the next week has no queued and no random event** (point 1631). A MUST still comes.
-- **The year's first week has none of the three** (point 3419). A MUST that was due comes the week after; the queue waits.
+- **In the year's first week only a MUST comes** (points 3419, 3434; "its unavoidable so has to be dispaleyd"). The queue waits a week and nothing is rolled; the paper is the special edition, below.
 - **Random events start at Prestige tier 4** (point 1631); MUST and QUEUED from the first week.
 - **This replaces the older order,** in which a raid waited for a week without a must-happen event (point 1637): now the raid comes and the queue waits.
 - **To watch in play:** a full game can queue about 90 faction first times, 19 Prestige tiers and up to 106 epithets, besides the conflicts. If random events get too rare, thin out the queue, not this rule.
@@ -286,6 +286,7 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 
 **Presentation.**
 - **Every event shows a full GPT picture** (its banner card), with painted people acting the moment out. Unit events and life events like a wedding do too.
+- **v6: the figures stand a little outside the picture, over its frame at the left and lower edge** (point 3441: "put slightly to the botom-elft, a bit outside of the event, so its clearer"), on the paper, its small news and the opened story alike.
 - **Unit and life events add the cast in a corner.** The cast's real sprites stand on the picture's bottom left and play the moment: idle or work frames, a bubble each, a pose on the result. It reuses MomentScene's animation (web/MomentScene.tsx). A group event draws up to the corner's limit and names the rest.
   - **Event writer TODO ([FT-110](../future-todo.md#ft-110--event-writer-chooses-each-mercs-pose-for-the-event), pt 1803).** Choose a pose for each merc sprite that fits the incident and the merc’s part in it.
   - **No box.** The sprites stand straight on the painting (the designer: "the box is really ugly. can you try removing the box?").
@@ -331,7 +332,7 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 
 What surely follows from what the player did or the week brought: a building stands, two units fall in love, somebody comes home hurt. **A small line in the newspaper; a click opens its picture and text. No effect and no reward** ("its just for newspaper"), and never in the week's event slot. **Each has a rarity, and the paper puts the rarest on top.** All variations of a kind are seen before one comes twice. A thing gets variations by how often the player meets it; a rare one gets one. The rows, their numbers and rarities: `small.py` in E-0553. A wound's text never names the body part (one set a star tier, from 2★). **Last week's quest** is small news too: one text a location, over a random room background of that location, with the squad's sprites. **Side quests done** are small news: a loan, by its skill; goods delivered, by who made them; a captive handed over to a buyer (a plain sale is not). **A high rarity is for the rare and the actionable** (a raid about to land); what happens every week is 1★, last week's quest too, however hard it was.
 
-**Its title says first what happened** (point 3439; the designer: "minor events title should be prefaced clearly with what it is, e.g., Cozy Common Room Built: A friend's mistake"): a few fixed words, a colon, then the story's own title: "Flower Garden Built: Roses for Potato Peels", "{A} and {B} Now Rivals: Who Beat the Bandit Chief?", "First Medium Quest Won: The Old Mercs Stood Up". The game makes the fixed words from the facts; the AI may only re-word what follows the colon. All of them: `heads.py` in E-0553, the field `head` in the final list.
+**Its title says first what happened** (point 3439; the designer: "minor events title should be prefaced clearly with what it is, e.g., Cozy Common Room Built: A friend's mistake"): a few fixed words **in capitals, a unit's name too** (point 3468; the designer: "for example XXX JOINS instead dfo Xxx Joins"), a colon, then the story's own title: "FLOWER GARDEN BUILT: Roses for Potato Peels", "{A} AND {B} NOW RIVALS: Who Beat the Bandit Chief?", "FIRST MEDIUM QUEST WON: The Old Mercs Stood Up". The game makes the fixed words from the facts; the AI may only re-word what follows the colon. All of them: `heads.py` in E-0553, the field `head` in the final list.
 
 **Every important memory has one** (points 3432, 3433, 3436): a memory is important when it is Rare or up, or a first.
 
@@ -339,9 +340,22 @@ What surely follows from what the player did or the week brought: a building sta
 
 **1★ minor news (small news above):** it stands in the newspaper's left column the week the building reaches tier 2, 3 or 4, and never takes the week's event slot. **Two events a tier-up, each with the usual four variants** (men only, women only, a man leads, a woman leads; points 3400, 3413). They fit any fort and give nothing; the land's story with its gift is out (point 3399). Every player sees these in every game, so no two of them, at any building, tell the same joke. In the final list: 318 events, 1,272 stories, `one.jsonl` row "A building reaches tier 2, 3 or 4", ids `n0161t2` and `n0161t2b` (`tiers4_in.py`), one picture an event, of a variant with men and women. The rooms are the accepted ones (E-0691 `layouts.txt`). Made by `tiers4.py` and `tiers8*.py` in E-0553.
 
-### The year's first week has no events (v6, point 3419)
+### The year's first week has no events (v6, points 3419 to 3440)
 
-**In the first week of spring nothing happens, and the paper is a special edition about the year before** (the designer: "the firts week of the year (first of spring) should NOT have events. instead, the newspaper is a special edition, and the main body is detailing the last years exploits"). **It is the usual paper** with its week counter, week tiles, News, This Week and Coming Up; the year stands in the middle, where the week's event would, and a READ MORE button there opens the year's own page (point 3425). That page scrolls to the right through the whole year, week by week, with every event and all small news (point 3429). **What cannot wait still comes** (point 3434): a raid that lands, a faction that comes to collect, an escape. It takes the main story's place, and the year becomes a band under it. Only an event the game would pick by chance waits a week. The small news comes as always. The first one opens Year 2, since the game begins in the second week of spring. The page: [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md), not accepted yet.
+**In the first week of spring nothing happens, and the paper is a special edition about the year before** (the designer: "the firts week of the year (first of spring) should NOT have events. instead, the newspaper is a special edition, and the main body is detailing the last years exploits"). The first one opens Year 2, since the game begins in the second week of spring.
+
+- **It is the usual paper** (point 3425) with its week counter, week tiles, News, This Week and Coming Up; the year stands in the middle, where the week's event would, and READ MORE opens the year's own page. A merc comments on the year next to READ MORE (point 3444). The small news comes as always.
+- **A MUST still comes** (point 3434): it takes the main story's place, and the year becomes a band under it. QUEUED waits a week, RANDOM is not rolled.
+- **The year's page scrolls down through every week, with few and large things on a screen** (points 3440, 3445, 3446, 3463), **laid out like a newspaper** (points 3458, 3460): every article has its headline in print, never on its picture; what happened is the headline ("Mess Hall Built"), the story's title a lighter line under it.
+  - **The stars alone decide how loud a story is,** the week's event and the small news alike, so breaking news is seen while scrolling (point 3467). A week goes from the most stars down; on a tie the week's event comes first.
+    - **5★:** the picture is the whole screen, the headline in huge cream capitals on a black band from edge to edge, the story in two columns.
+    - **4★:** the black band with a very large headline, a picture as wide as the page, the story in two columns.
+    - **3★:** large, heavy headline, in colour, with its story; alone beside its picture, or two side by side.
+    - **1★ and 2★:** small, four in a row, picture and headline only, thin type (2★ bolder), the picture in brown ink like the paper's filler; its colours come back under the pointer and when opened.
+  - **The quest is a story like them, by its difficulty** (easy 1, medium 2, hard 3, nightmare 4): the place, who went, against whom, Won or Lost, who was hurt, what it paid.
+  - **At the foot the notices** (points 3446, 3470), what is no small news, printed as a paper prints births and marriages: small headings side by side (Side Quests, Injured, Healed, Level Up, Lessons), the names under each, no faces and no icons; a heading with nothing under it is left out. A click on a small story opens it large.
+- **The same page is the company's chronicle** (points 3447, 3464): there is no other company history. Opened at any time it shows the running year so far, and a switch turns to every past year.
+- The pictures and the working page: [concept-art.md](concept-art.md) section 5, [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md).
 
 ### No events that teach the game (point 3186)
 

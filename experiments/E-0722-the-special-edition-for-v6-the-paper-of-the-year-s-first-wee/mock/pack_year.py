@@ -12,19 +12,46 @@ def story(s):
     i, v = k.split('-'); d = L[i]; c = d['cards'][int(v) - 1]; shots.add(k); x = re.sub(r'\{([^}|]+)(\|[^}]*)?\}', lambda m: sl.get(m[1], m[1]), c['text']); C = []
     inv = {b: a for a, b in sl.items()}
     for w in who: p = c['sprites'].get(inv.get(w), '') or pose or 'idle'; p = FR.get(p, p); p = p if os.path.exists(f'{UN}{D.U[w]}-{p}.webp') else 'happy' if os.path.exists(f'{UN}{D.U[w]}-happy.webp') else 'idle'; C.append(f'{w}-{p}'); cast.add((w, p))
-    return dict(k=k, s=d['star'], t=c['title'], x=x, c=C, n=who if sl else [])
-Y = [dict(e=e and story(e), m=[story(m) for m in ms]) for e, ms in D.W]
+    return dict(k=k, s=d['star'], h=re.sub(r'\{(\w+)\}', lambda m: sl.get(m[1], m[1]), d.get('head') or ''), t=c['title'], x=x, c=C, n=who if sl else [])
+ff, rooms = set(), set()
+def quest(q):
+    n, foe, loc, types, who, won, hurt, pay = q; e = foe.lower().replace(' ', '-'); rooms.add(loc); C = []; F = []
+    up = next((w for w in who if w not in hurt), 0); pose = lambda w: 'hurt' if w in hurt else 'serious' if not won else 'celebrate' if w == up else 'idle'   # one of them cheers
+    for w in who: p = pose(w); cast.add((w, p)); C.append([f'{w}-{p}', int(w in hurt), w])
+    for t in types.split(): f = f'{e}--{t}'; ff.add(f); F.append('f-' + f)
+    return dict(n=n, foe=foe, loc='l-' + loc.replace('/', '-'), c=C, f=F, won=won, pay=pay, a=fold([f'{UN}{D.U[w]}-{pose(w)}.webp' for w in who], 290, [1] * 9), b=fold([f'{UN}foes/arch/{e}--{t}-idle.webp' for t in types.split()], 215, [1.35 if 'boss' in t else 1 for t in types.split()]))
+def wide(f): im = Image.open(f).convert('RGBA').getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox(); return (im[2] - im[0]) / (im[3] - im[1])
+def fold(fs, room, hs):   # the overlap in px a figure, at 165 px of height
+    w = [wide(f) * 165 * h for f, h in zip(fs, hs)]; return max(14, round((sum(w) - room) / max(1, len(w) - 1)))
+Y = [dict(e=e and story(e), m=[story(m) for m in ms], q=[dict(quest(x), d=dd) for x in q], s=sq, n=nn) for (e, ms), q, sq, nn, dd in zip(D.W, D.Q, D.SQ, D.N, D.DIF)]
+SKY = {'mountains-frozen-north': ((138, 158, 178), (226, 230, 230)), 'ruins': ((122, 132, 150), (222, 206, 182)), 'stronghold': ((134, 134, 146), (226, 208, 180))}
+def room(l):
+    f = O + 'i/l-' + l.replace('/', '-') + '.webp'
+    if os.path.exists(f): return
+    a, b, r = l.split('/'); im = Image.open(f'../../v5/public/loc/{a}/{b}/cut/room-{r}.webp').convert('RGBA'); W, Hh = im.size; top, low = SKY.get(a, ((120, 160, 190), (232, 222, 196)))   # the rooms are cut out: their sky is a layer of its own
+    sky = Image.new('RGB', (1, Hh)); sky.putdata([tuple(round(u + (v - u) * min(1, y / (Hh * .55))) for u, v in zip(top, low)) for y in range(Hh)]); sky = sky.resize((W, Hh)); sky.paste(im, (0, 0), im); sky.resize((1020, round(1020 * Hh / W)), Image.LANCZOS).save(f, quality=80, method=4)
+def small(src, dst, h):
+    if os.path.exists(dst): return
+    im = Image.open(src).convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); im.resize((round(im.width * h / im.height), h), Image.LANCZOS).save(dst, quality=84, method=4)
+ST = {s['k']: s['s'] for w in Y for s in [w['e'], *w['m']] if s}
 def pic(k):
     f = O + f'i/{k}.webp'
     if os.path.exists(f): return
-    im = Image.open('raw/pics/marshal.png' if k == 'marshal' else EV + k + '.webp').convert('RGB'); im.resize((840, round(840 * im.height / im.width)), Image.LANCZOS).save(f, quality=82, method=4)
+    im = Image.open('raw/pics/marshal.png' if k == 'marshal' else EV + k + '.webp').convert('RGB'); w = 1500 if ST[k] > 3 else 900; im.resize((w, round(w * im.height / im.width)), Image.LANCZOS).save(f, quality=82, method=4)
 def spr(a):
     w, p = a; f = O + f'i/s-{w}-{p}.webp'
     if os.path.exists(f): return
-    im = Image.open(f'{UN}{D.U[w]}-{p}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); r = 300 / im.height; im.resize((round(im.width * r), 300), Image.LANCZOS).save(f, quality=84, method=4)
-with TP(3) as p: list(p.map(pic, shots)); list(p.map(spr, cast))
+    im = Image.open(f'{UN}{D.U[w]}-{p}.webp').convert('RGBA'); im = im.crop(im.getchannel('A').point(lambda v: 255 if v > 30 else 0).getbbox()); r = 420 / im.height; im.resize((round(im.width * r), 420), Image.LANCZOS).save(f, quality=84, method=4)
+with TP(3) as p: list(p.map(pic, shots)); list(p.map(spr, cast)); list(p.map(room, rooms)); list(p.map(lambda f: small(f'{UN}foes/arch/{f}-idle.webp', f'{O}i/f-{f}.webp', 300), ff)); list(p.map(lambda w: small(f'{UN}{D.U[w]}-face.webp', f'{O}i/h-{w}.webp', 96), {w for n in D.N for w, _ in n}))
+shutil.copy(glob.glob('../E-0711-*')[0] + '/raw/page/i/hurt.webp', O + 'i/r-hurt.webp')
+AR = ''.join(open(glob.glob('../E-0679-*')[0] + '/raw/page/' + f).read() for f in ('art-market.js', 'art.js'))   # the goods' pictures as the Market's mock has them
+import base64
+for r in {r for q in D.Q for x in q for r in x[-1]} | {'gold'}:
+    b = re.search('"' + ('gold' if r == 'gold' else 'g-' + r) + '": *"data:image/\\w+;base64,([^"]+)"', AR); f = f'{O}i/r-{r}.webp'
+    if r == 'relic': shutil.copy(glob.glob('../E-0711-*')[0] + '/raw/page/i/rl-17.webp', f)
+    else: open(f, 'wb').write(base64.b64decode(b[1]))
 for f in glob.glob('/home/irvan/.claude/jobs/4d8d5c8b/tmp/face-*.png'): Image.open(f).convert('RGB').save(O + 'i/' + os.path.basename(f)[:-4] + '.webp', quality=88)
-for n, f in (('front', 'front-2m'), ('raid', 'raid-1m')):
+for n, f in (('front', 'front-3m'), ('raid', 'raid-2m')):
     if os.path.exists(f'raw/pics/{f}.png'): Image.open(f'raw/pics/{f}.png').convert('RGB').save(f'{O}i/{n}.webp', quality=90, method=4)
 shutil.copy(glob.glob('../E-0720-*')[0] + '/raw/look/mw.woff2', O)
 open(O + 'data.js', 'w').write('window.Y=' + json.dumps(dict(w=Y, p=D.PEOPLE, n=D.NUM), ensure_ascii=False) + ';')

@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 2 | 0 | 114 | 13 | 13 | 39 | 181 |
+| 2 | 0 | 115 | 12 | 9 | 43 | 181 |
 
 ## Starting the game
 
@@ -162,8 +162,8 @@
 | Done | End of the week with thralls | Terror, Control, side quests, lessons | `screens/week-2-thrall-company.jpg` | Accepted, on one big paper (pts 2944, 3443) | Report.tsx:718 |
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
 | In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
-| Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg`, `screens/paper-2-company-week.jpg`, `screens/paper-3-no-events-week.jpg`, `screens/paper-4-news-popup.jpg` |  | Paper.tsx:38 |
-| **To do** | The paper: the special edition | The year's first week: no events, the year before in stories |  | First picture waits for the designer: the special edition of the year's first week (pt 3419, E-0722) | Paper.tsx:74 |
+| Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg` and 4 more |  | Paper.tsx:38 |
+| **To do** | The paper: the special edition | The year's first week: no events, the year before in stories |  | Front accepted, screens/paper-5-special-edition.jpg (pt 3440, E-0722); the year's page, also the company's chronicle (pt 3464), and the front with a raid wait for the designer | Paper.tsx:74 |
 | Needs none | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn. No more concept art needed (pt 3308) |  |
 | Done | Conditions | What helps or harms the company now, and for how long | `screens/paper-1-quiet-week.jpg` | "This Week" on the paper has them; v5 also has a list of its own. No more concept art needed (pt 3308) | Paper.tsx:236 |
 | Done | Calendar | The year in seasons and weeks, what was and what is known to come | `screens/calendar-1-year.jpg`, `screens/calendar-2-past-week.jpg` | Accepted (pt 3415, E-0720) | Paper.tsx:267 |
@@ -188,9 +188,9 @@
 | Done | A thrall's page |  | `merc/unit-page-3-thrall.jpg`, `merc/unit-page-4-thrall-with-everything.jpg` |  |  |
 | Done | A captive's page |  | `merc/unit-page-5-captive.jpg`, `merc/unit-page-6-captive-wolfkin.jpg` |  | Merc.tsx:455 |
 | Done | Roster | Everybody in one list, by any skill, attribute or workplace; mercs and thralls; the highlighted one large at the right | `roster-guide/01-painted.jpg` and 8 more | Accepted (pt 3314, E-0715); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/6qdnmeSyxj86tiAszExeYQ | Roster.tsx:133 |
-| **To do** | Captive list | Every captive in one list, on a screen of their own beside the Roster |  | Asked for (pt 3437); the Roster is for mercs and thralls only (pt 3294) | Roster.tsx:24, Pens.tsx |
-| Later | Relations | Family, friends, rivals, lovers, what they think of each other |  | Left out of the unit page for now. Later, together as one company history (pt 2879) | Relations.tsx:41 |
-| Later | Memories | One unit's own story, entry by entry |  | Later, together as one company history (pt 2879) | Chronicle.tsx:27 |
+| Done | Captive list | Every captive in one list: attributes, skills, traits, training and price; sold, trained first, made a thrall, won over or let go; requests at the foot | `captives-guide/01-list.jpg` and 7 more | Accepted (pt 3459, E-0723); the playable mock is the look and the guide: https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw | Roster.tsx:24, Pens.tsx |
+| Needs none | Relations | Family, friends, rivals, lovers, what they think of each other |  | Was part of the company history, which the year's papers replace (pt 3462); whether v6 still shows who likes whom is open | Relations.tsx:41 |
+| Needs none | Memories | One unit's own story, entry by entry |  | The year's papers replace it (pt 3462) | Chronicle.tsx:27 |
 | Later | Talk | The AI conversation: the face changes, bubbles, Say or Do; the AI off |  | After v6 is released (pt 3050, FT-154) | chat.tsx:43 |
 | Done | The unit card | The small card with its rarity band, everywhere a unit is shown | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` |  | kit/portrait.tsx:101 |
 | Needs none | The unit's card over another screen | Right-click a face anywhere |  | It opens the unit's page (Claude's reading) | unitcard.tsx:57 |
@@ -198,8 +198,8 @@
 | Needs none | Raising a skill's star | The choice and the moment it happens |  | Needs none: the Inventory plays it (pt 3272) | Merc.tsx:290 |
 | Done | Character: a unit's look, voice and story | Story, voice, portrait and figures, to browse or to edit | `character-guide/01-story.jpg` and 11 more | Accepted (pt 3412, E-0720); the clickable mock is the guide | MercArt.tsx:62, 281 |
 | Done | New art is ready | Old beside new, every picture; keep one | `character-guide/09-old-beside-new.jpg` | Accepted (pt 3412, E-0720) | MercArt.tsx:247 |
-| Later | Chronicle | The company's bigger moments, season by season |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40 |
-| Later | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175 |
+| Needs none | Chronicle | The company's bigger moments, season by season |  | The year's papers replace it, in the same interface (pt 3462, E-0722) | Chronicle.tsx:40 |
+| Needs none | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | The year's papers replace it (pt 3462) | Chronicle.tsx:40, Roster.tsx:175 |
 
 ## Opening the unknown
 
@@ -260,7 +260,7 @@
 |---|---|---|---|---|---|
 | Done | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | `screens/journal-1-portraits.jpg` and 13 more | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |  |
 | Done | Opening story | Why the company wants a name | `screens/start-8-opening-story.jpg` | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) |  |
-| In other work | AI credit | How much is left, buying more, and using it |  | In another session (pt 3403); FT-064, to design first |  |
+| **To do** | AI credit | How much is left, the prices, buying more, and using it |  | Clickable, waits for the designer (E-0724): https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big |  |
 | Needs none | Loading | What stands on the screen while the game loads |  | Claude's. No more concept art needed (pt 3308) |  |
 | Later | The ending | The Prestige that ends the game |  | FT-039 |  |
 

@@ -330,6 +330,8 @@ The designer, verbatim, on what RimWorld has that we lack: "a world map i guess"
 
 ## FT-038 — Memories and the chronicle: one system
 
+**v6 (2026-12-28, D-1103 point 3462): no screen of its own.** The year's papers (the special edition and its year's page, E-0722) replace the company history, in the same interface. What stands below about a list or a chronicle to look at is history.
+
 **Status:** designed (points 464-466); the ledger is cheap, the full system is likely after 1.0 · **Reported:** 2026-11-25 (D-1103 point 336)
 
 The designer, verbatim: "memories is a good idea. putting them into morale is not. a memory ledger for each merc that players can see and reminisnce is probably a good idea and cheap to do. but this will have to tie with relationship." / "yup chronicle should be the SAME SYSTEM as memories. definitely will have to be thought out properly. a full fledged system is its own thing though and likely out of scope for until 1.0? because this requires mercs recalling etc, which is very complicated."
@@ -551,6 +553,8 @@ When all unit art is redrawn (mercs, thralls, enemies), every pipeline uses the 
 The enemy images are taken out of this entry by D-1228 (drawn on Codex now, [design/enemy-art.md](design/enemy-art.md) section 0); mercs and thralls stay. v5 builds the in-game regenerate on this setup first (D-1215, spec [design/unit-redraw.md](design/unit-redraw.md); art rules [design/unit-art.md](design/unit-art.md)); this entry stays for the full redraw, run with the same instructions: the offline merc images, the thralls, and the enemy images, first the bosses with none (D-1103 point 867).
 
 ## FT-064 — Our own AI server for the real game
+
+**The player's side (prices, packs, what Steam allows): [design/ai-credit.md](design/ai-credit.md)** (D-1103 point 3466, 2026-12-28).
 
 **Status:** for the real game. The designer, verbatim (D-1103 point 870): "for real game, we want to make our AI server with our AI tokens -- our ai server forwwards the requests to openai, for example, the image generation clients just send their inputs, our ai server will do the heavy lifting such as creating the templates etc"
 

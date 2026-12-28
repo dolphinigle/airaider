@@ -1,6 +1,6 @@
-"""The fixed words before a minor event's title, "Flower Garden Built: Roses for Potato Peels" (D-1103 point 3439): every minor row of one.jsonl gets "head".
-{A} {B} are the units' names; {Difficulty} {Skill} what the game knows. The AI never rewrites it. put_in() is called last by finalize.py; python3 heads.py = one of each"""
-import json
+"""The fixed words before a minor event's title, "FLOWER GARDEN BUILT: Roses for Potato Peels" (D-1103 points 3439, 3468: in capitals): every minor row of one.jsonl gets "head".
+{A} {B} are the units' names, which the game puts in capitals here too; {Difficulty} {Skill} what the game knows. The AI never rewrites it. put_in() is called last by finalize.py; python3 heads.py = one of each"""
+import json, re
 P = 'table/final/one.jsonl'; cap = lambda s: ' '.join(w if w in ('of', 'and', 'the') else w[:1].upper() + w[1:] for w in s.split())
 TIE = {'trouble': 'in Trouble', 'drifting apart': 'Drift Apart', 'making peace': 'Make Peace', 'engaged': 'Engaged', 'the wedding': 'Married', 'breaking up': 'Break Up', 'good friends': 'Now Good Friends', 'best friends': 'Now Best Friends', 'sworn enemies': 'Now Sworn Enemies', 'falling in love': 'in Love', 'friends': 'Now Friends', 'rivals': 'Now Rivals', 'divorced': 'Divorced', 'back together': 'Back Together', 'lost family found': 'Are Family', 'family in chains': 'Are Family'}
 tie = lambda e: '{A} and {B} ' + TIE[e['thing']]; pick = lambda **d: lambda e: d[e['thing'].replace(' ', '_')]; F = lambda s: lambda e: s.replace('@', e['thing'])
@@ -17,7 +17,8 @@ H = {
  'A gift, again': F('Gift from the @'), 'Favour falls under 10: no more work from them': F('No More Work from the @'), 'Favour is back over 10: they give us work again': F('Work Again from the @'), 'Favour falls under −10 again: they may raid us': F('The @ May Raid Us'), 'Favour is back over −10: the debt is settled': F('Debt Settled with the @'),
  'Our fame slips, but our name still holds (grace left)': 'Our Fame Is Slipping', 'Our fame drops a step (no grace left)': 'Our Fame Has Dropped',
  'Winter arrives, spring arrives': lambda e: cap(e['thing']) + ' Begins', 'Summer and autumn begin': lambda e: cap(e['thing']) + ' Begins', 'The new year': 'New Year', 'A week without food or drink': lambda e: 'No ' + cap(e['thing']) + ' This Week'}
-def head(e): h = H[e['row']]; return h if isinstance(h, str) else h(e)
+UP = lambda s: re.sub(r'\{\w+\}|[^{}]+', lambda m: m[0] if m[0][0] == '{' else m[0].upper(), s)
+def head(e): h = H[e['row']]; return UP(h if isinstance(h, str) else h(e))
 def put_in():
     L = [json.loads(l) for l in open(P)]; n = 0; seen = set()
     for e in L:
