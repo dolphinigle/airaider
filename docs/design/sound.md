@@ -53,6 +53,54 @@ The designer approved this system and leaves the choice of sounds to Claude (D-1
 
 **Two sounds at one moment:** the general ones (click, toggle, confirm, back, open, close) wait 40 ms. An action's own sound replaces them; of several general ones only one plays: toggle, confirm and back win over open, open over close, close over click. A notice stays quiet within 400 ms of an action's sound and within 250 ms of another notice.
 
+## Opening an unknown
+
+The covers flying off ([the reveal screen](concept-art.md#to-build-it-in-v6-ft-117), FT-117). Only in v6. The designer left the choice to Claude (point 3632; E-0729).
+
+| When | Sound |
+|---|---|
+| A cover shakes | `cover-shake-<stuff>`, from the shake's start; the burst cuts it off (0.06 s) |
+| It bursts | `cover-burst-<stuff>` |
+| 5 stars | `cover-five`, a low boom, under the burst |
+| Feet, or the carried thing, land | `step-stone`; `drop` |
+| The big card of 4, 4½ or 5 stars | `loot-epic`; `loot-epic-plus`; `loot-legendary`. Below 4 stars no tune |
+
+- **The stuff:** cloaked people `cloak`; a cage `iron` or `wood`; a tied captive `rope`, `chain`, `wood` or `iron`; a relic tied in cloth `bundle`; a relic under a cloth shakes as `cloak` and bursts as `veil`. Which cage and bond is which, by kind and star: `covers.json`.
+- **Nothing is given away early** (FT-085): the shake tells only what the cover is made of, which is in plain sight. The boom and the tunes start with the burst or after it.
+- **Several at once:** of one stuff one sound, at most three stuffs, each at 0.6 of its volume.
+- **A treasure chest** keeps [its own opening's sounds](concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118); a find of 4½ stars plays `loot-epic-plus`.
+
+## The fort
+
+The fort's own sounds, only in v6 (FT-066, FT-106; point 3632, E-0729). The rules are *Claude's*; nobody has heard them in play.
+
+**The place** is two loops: the land's background, by land and winter or not (`land-beds.json`), and the week's weather.
+
+| Weather | Sound |
+|---|---|
+| Clear | the background alone |
+| Rain, Downpour, Thunderstorm | `wx:rain`, `wx:downpour`, `wx:storm` with `thunder` at each flash |
+| Fog, Snow, Blizzard | `wx:fog`, `wx:snowfall`, `wx:blizzard` |
+| Sandstorm, Ashfall | `wx:sandstorm`, `wx:ashfall` |
+
+Both are muffled (below) while the camera is so close, or so deep underground, that no sky shows.
+
+**People at work** sound as their second work picture comes on, the moment of the stroke. Everybody has one word for it in `work.json` (by the id in the unit tables): 37 words such as `hammer`, `saw`, `pour`, `write`, played as `work-<word>`. `quiet` (talking, teaching, petting an animal) plays nothing.
+
+- **Only who is on the screen is heard, and closer is louder** (the designer, FT-066: "like in rimowrld"): full volume at the closest view, silent when the whole fort shows, in between by how tall a person is on the screen. Left on the screen is left in the ear.
+- **Now and then, not every stroke:** one in three, by chance. At most four at once, the nearest to the middle of the screen first.
+- **A new look made in play** brings its word with its work pictures, from the same list, as its attack sound does (below). Without one: `work-cloth`.
+
+**Building** ([the four animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)); these take the place of v5's three knocks. `level-up` ends each, as now.
+
+| Moment | Sound |
+|---|---|
+| The drape falls | `build-cloth` |
+| Hammers and a saw behind it | `build-tools`, once |
+| It is blown out and whipped away | `build-off` |
+| A room, floor or roof lands | `build-land` |
+| A pickaxe strikes; the earth bursts | `work-pick`; `build-earth` |
+
 ## On the way
 
 **Footsteps** follow the room. Each room has one ground word: dirt, grass, gravel, sand, stone, wood, metal, cloth, mud, water, snow. `step-<ground>` plays at half volume on every footfall of the walk, for everyone who walks.
@@ -156,9 +204,11 @@ The designer: "since unit arts can be regenerated mid-game including unit sprite
 
 Rooms, curios, enemies and the shared merc and thrall looks were labelled once, offline (E-0617): two AIs label everything and a third settles where they differ. The lists' full meanings are in E-0617 `label.mjs`. A few odd words are likely; a wrong one is a slightly odd sound.
 
+The people's work was labelled the same way by one AI (E-0729 `label_work.py`; `run` again after work pictures change, it asks only for the changed ones, then `write`).
+
 **In v5:** labels in `v5/src/web/audio/places.json` and `units.json`, read by `labels.ts`; when each sound plays in `v5/src/web/stage/{stage,beat,sound}.ts`, `quest/beats.ts` and `sound.tsx`; the redraw's words in `v5/src/unitart/sound.ts`. `v5/test/audio.test.ts` fails on anything without a word and on a word without a sound.
 
 ## Still open
 
 - **Nobody has judged the quest and fight sounds in play yet.** The designer is playing v5 and gives feedback if something is off (2026-12-22). Changes are made in v5 first, then carried to v6 by the export.
-- **Sprites at work in the hold are silent** (a miner's pick, a smith's hammer): a later polish for v6, [FT-066](../future-todo.md).
+- **Nobody has heard the opening's and the fort's sounds in the game yet**: Claude chose them by name and by measuring, and cannot hear. v5 has neither. One that sounds wrong is changed in E-0729 (`final.py`, `mix_work.py`), then exported.

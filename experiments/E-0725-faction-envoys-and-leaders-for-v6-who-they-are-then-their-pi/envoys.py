@@ -33,22 +33,13 @@ for k,name,bg,ink in F:
             got[g][p[0]]=got[g].get(p[0],0)+1; old[g][p[-1]]=old[g].get(p[-1],0)+1
             tab+=f'<td class="{"e " if n==0 else ""}{"new" if len(p)>1 else ""}">{nm(p[0])}'+(f'<small>was {nm(p[1])}</small>' if len(p)>1 else '')+'</td>'
     tab+='</tr>'
-    rows+=f'<section style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="64" height="64">{name}</h2><div class="job"><h4>{card(name)[0]}</h4><p>{card(name)[1]}</p></div><div><p><b>Theme:</b> {CON["themes"][k]}</p><p><b>Clothes:</b> {CON["clothing"][k]}</p></div></section>'
+
 def counts(g):
     out=''
     for x in sorted(want[g],key=lambda x:-want[g][x]):
         a,o,b=want[g][x],old[g].get(x,0),got[g].get(x,0)
         out+=f'<tr><th scope="row">{nm(x)}</th><td>{a:.1f}</td><td class="{"new" if o!=b else ""}">{b}</td></tr>'
     return f'<table class="n"><thead><tr><th></th><th>Our mix</th><th>Envoys</th></tr></thead><tbody>{out}</tbody></table>'
-con=''
-for k,name,bg,ink in F:
-    if k not in CON: continue
-    c=CON[k]
-    for g in ('man','woman'): assert sorted(e['body'] for e in c[g])==sorted(BOD[k,g]),(k,g,BOD[k,g])
-    con+=f'<article style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="88" height="88">{name}</h2><p>{c["shared"]}</p>'
-    for g,t in (('man','Men'),('woman','Women')):
-        con+=f'<h3>{t}</h3><div class="four">'+''.join(f'<div><b class="b">{nm(e["body"])}</b><p class="who">{e["who"]}</p><p>{e["face"]}</p><p>{e["clothes"]}</p></div>' for e in c[g])+'</div>'
-    con+='</article>'
 for g in got: assert sum(got[g].values())==36, got
 os.makedirs(RAW+'/envoys',exist_ok=True); pil=''
 def web(src,name,h,q):   # beside the page; made once
@@ -58,27 +49,32 @@ def web(src,name,h,q):   # beside the page; made once
         if im.mode=='RGBA': im.putalpha(im.getchannel('A').point(lambda v:max(0,round((v-60)*255/195))))   # the painter leaves a faint haze round every cut-out
         im.thumbnail((9999,h)); im.save(o,quality=q)
     return name
-for k,name,*_ in F:
-    src=f'{RAW}/pics/envoy-{k}-bara.png'
-    if not os.path.exists(src): print('not drawn yet:',k); continue
-    a=web(src,f'{k}-bara.webp',1536,90); b=web(HERE+f'/../../docs/img/concept-art/factions/home-{name.lower().replace(" ","-")}.jpg',f'home-{k}.webp',900,82)
-    pil+=f'<figure><button style="background-image:url({b})" aria-label="Enlarge {name}"><img src="{a}" alt="{name}: {CON["pilot"][k]["who"]}" loading="lazy"></button><figcaption><b>{name}</b>{CON["pilot"][k]["who"]}</figcaption></figure>'
-cmp=''
-def stage(k,f,cap):   # the Embassy's slot, 1156 x 804: the home, the envoy at its bottom right
-    global cmp
-    if not os.path.exists(f'{RAW}/pics/{f}.png'): print('not drawn yet:',f); return
-    cmp+=f'<figure><button class="st" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
-# where an envoy stands on the slot (the designer: "lower and more to the right, his arms slightly outside of the screen, and a bit smaller"): the figure's height and its top as shares of the slot's height, the share of the figure's width at the arms that is off the right edge
+for k,name,*_ in F: web(HERE+f'/../../docs/img/concept-art/factions/home-{name.lower().replace(" ","-")}.jpg',f'home-{k}.webp',900,82)
+# where an envoy stands on the Embassy's slot, 1156 x 804 (the designer: "lower and more to the right, his arms slightly outside of the screen, and a bit smaller"): the figure's height and its top as shares of the slot's height, the share of the figure's width at the arms that is off the right edge
 TALL,TOP,OUT=1.42,.10,.08
-def place(k,f,cap):
-    global cmp
+def place(f):
     im=Image.open(f'{RAW}/pics/{f}.png'); A=im.getchannel('A').point(lambda v:255*(v>120)); l,t,r,b=A.getbbox(); h=b-t
     al,_,ar,_=A.crop((0,round(t+.2*h),im.width,round(t+.5*h))).getbbox(); z=TALL*804/h   # slot pixels to one of the picture's
     right=-((im.width-ar)*z+OUT*(ar-al)*z)/1156*100; top=TOP*100-t*z/804*100
-    cmp+=f'<figure><button class="st pl" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img style="height:{im.height*z/804*100:.1f}%;top:{top:.1f}%;right:{right:.1f}%" src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
-for k,f,n in (('kingdom','envoy-kingdom-w2','The lady knight'),): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
-new,cmp=cmp,''
-for k,f,n in (('kingdom','envoy-kingdom-g2','The knight'),('tribes','envoy-tribes-f8','The Wolfkin')): place(k,f,n+' on the Embassy screen'); stage(k,f,n+', full body')
+    return f'--h:{im.height*z/804*100:.1f}%;--y:{top:.1f}%;--x:{right:.1f}%'
+import people
+def plain(t):   # the table's words without the painter's superlatives
+    t=re.sub(r',? the (?:coolest|most \w+) you can design','',t); t=re.sub(r'the (?:coolest|most \w+) (.+?) you can design',r'a \1',t); t=t.replace(' a black and gold sword',' black and gold sword').replace('; ','. ')
+    t=re.sub(r'(^|\. )([a-z])',lambda m:m[1]+m[2].upper(),t.replace('a long, high-collared black coat','a long, high-collared black coat')); return t if t.endswith('.') else t+'.'
+ppl=''; missing=[]
+SHARE=dict(jarldom='**Barks out the job, the danger and the pay,** at your gate. Rugged, blunt and dangerous.',kingdom='**Reads the King’s letter aloud,** word for word. Gallant and strictly by the book.',empire='**Presents the Empress’s scroll** and waits as long as you need. Polite and patient.',isles='**Shouts “Ahoy!”** and never comes without a present. Loud, cheerful and generous.',tribes='**Says it once and waits** for a yes or a no. Calm, hard and wary.',bazaar='**Has a secret job, for your ear only.** Sly, friendly and sure of it.',woods='**Speaks the prophecy with closed eyes.** Quiet and mysterious.',throne='**Names the terms, contract in hand,** and looks you over like goods. Regal, exact and cold.',horde='**Barks an offer like a threat.** Crude, blunt and dangerous.')
+for k,name,bg,ink in F:
+    sh=re.sub(r'[*]{2}(.+?)[*]{2}',r'<b>\1</b>',SHARE[k]); ppl+=f'<article id="{k}" style="--c:{bg};--t:{ink}"><h2><img src="{mark(k)}" alt="" width="88" height="88">{name}</h2><p class="sh">{sh}</p>'
+    for s,t in (('man','Men'),('woman','Women')):
+        ppl+=f'<h3>{t}</h3><div class="four">'
+        for j,e in enumerate(people.P[k][s],1):
+            i=e['pic'] or f'envoy-{k}-{s}{j}'; src=f'{RAW}/pics/{i}.png'
+            if not os.path.exists(src): missing.append(i); pic='<figure><div class="no">Not drawn yet</div></figure>'
+            else: pic=f'<figure><button style="background-image:url(home-{k}.webp);{place(i)}" aria-label="Enlarge"><img src="{web(src,i+".webp",1536,90)}" alt="{e["type"]}" loading="lazy"></button></figure>'
+            act=e['act'].replace(people.READ,'Reads the letter aloud.'); act=people.g(act,s)
+            ppl+=f'<div>{pic}<p class="ty">{e["type"]}</p><p><b>{nm(e["body"])}</b>{", accepted" if e["pic"] else ""}</p><p>{e["who"]}</p><details><summary>Look and pose</summary><p>{plain(e["look"])}</p><p>{plain(e["clothes"])}</p><p>{act}</p></details></div>'
+        ppl+='</div>'
+    ppl+='</article>'
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and a table of which body types every faction gets, with the counts beside the wanted mix.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -93,31 +89,28 @@ h1,h2,h3{{font-family:Alegreya,serif;line-height:1.1;margin:0}}h1{{font-size:cla
 p{{max-width:66ch;margin:10px 0 0}}
 section{{background:var(--c);color:var(--t);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,1.4fr);gap:12px 32px;align-items:center;padding-block:20px}}h4{{font:700 25px/1.1 Alegreya,serif;margin:0}}.job p{{margin:6px 0 0}}.gs{{display:grid;gap:10px}}
 section h2{{display:flex;align-items:center;gap:14px}}section img{{flex:none;object-fit:contain}}
-table{{border-collapse:collapse;font-size:17px}}thead th{{font:700 20px/1.2 Alegreya,serif;text-align:left;padding:6px 10px}}.wide{{padding:0 max(5vw,16px);overflow-x:auto}}.bod{{width:100%;min-width:900px}}.bod tbody th{{background:var(--c);color:var(--t);text-align:left;padding:9px 14px;font:700 18px/1.2 Alegreya,serif;white-space:nowrap}}td{{padding:9px 10px;border-bottom:1px solid var(--w)}}.e{{padding-left:22px!important}}td.new{{background:var(--p);color:var(--on);font-weight:700}}td small{{display:block;font-size:14px;font-weight:500}}.n{{width:100%;max-width:460px;font-variant-numeric:tabular-nums}}.n th{{font:500 17px/1.3 "Alegreya Sans",sans-serif;padding:7px 10px 7px 0;text-align:left}}.n thead th{{font-weight:700}}.n td,.n thead th+th{{text-align:right}}.n tbody th{{border-bottom:1px solid var(--w)}}
+table{{border-collapse:collapse;font-size:17px}}thead th{{font:700 20px/1.2 Alegreya,serif;text-align:left;padding:6px 10px}}.wide{{padding:0 max(5vw,16px);overflow-x:auto}}.bod{{width:100%;min-width:900px}}.bod tbody th{{background:var(--c);color:var(--t);text-align:left;padding:9px 14px;font:700 18px/1.2 Alegreya,serif;white-space:nowrap}}td{{padding:9px 10px;border-bottom:1px solid var(--w)}}.e{{padding-left:22px!important}}td.new{{background:var(--p);color:var(--on);font-weight:700}}td small{{display:block;font-size:14px;font-weight:500}}.con{{min-width:1080px;width:100%}}.con td{{vertical-align:top;padding:16px 12px;line-height:1.4}}.con tbody th{{width:168px;vertical-align:top;background:var(--c);color:var(--t);text-align:left;padding:14px;font:700 19px/1.2 Alegreya,serif}}.con thead th{{padding:6px 12px}}.con td:nth-child(3){{width:23%}}.con td:nth-child(4){{width:26%}}.con figure{{margin-top:10px}}.con small{{display:block;font:500 15px/1.3 "Alegreya Sans",sans-serif;margin-top:5px}}.con tbody tr+tr th{{border-top:3px solid var(--bg)}}
+.n{{width:100%;max-width:460px;font-variant-numeric:tabular-nums}}.n th{{font:500 17px/1.3 "Alegreya Sans",sans-serif;padding:7px 10px 7px 0;text-align:left}}.n thead th{{font-weight:700}}.n td,.n thead th+th{{text-align:right}}.n tbody th{{border-bottom:1px solid var(--w)}}
 main{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
-figure{{margin:0}}figure button{{display:block;width:100%;aspect-ratio:3/4;padding:0;border:0;border-radius:8px;overflow:hidden;background-size:cover;background-position:center;cursor:zoom-in}}figure img{{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}}figcaption b{{display:block;font:700 22px/1.2 Alegreya,serif;margin-top:10px}}
-.pics{{padding:0 max(5vw,16px) 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px}}@media(max-width:700px){{.pics{{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}}}}
-.two{{grid-template-columns:repeat(2,minmax(0,1fr))}}.st{{aspect-ratio:1156/804!important}}.st img{{object-position:right bottom;padding-top:1%}}@media(max-width:700px){{.two{{grid-template-columns:minmax(0,1fr)!important}}}}.pl{{position:relative}}.pl img{{position:absolute;width:auto;max-width:none;max-height:none;object-fit:fill;padding:0}}dialog{{border:0;padding:0;background:none;max-width:100vw;max-height:100vh}}dialog::backdrop{{background:rgba(20,14,10,.8)}}dialog div{{background-size:cover;background-position:center;border-radius:8px;overflow:hidden}}dialog div.st{{width:min(96vw,136vh)}}dialog img{{display:block;max-width:96vw;height:96vh;object-fit:contain}}dialog .st img{{max-width:none;width:100%;height:100%}}dialog .pl img{{width:auto;object-fit:fill}}
+figure{{margin:0}}figure button{{display:block;position:relative;width:100%;aspect-ratio:2/3;padding:0;border:0;border-radius:8px;overflow:hidden;background-size:cover;background-position:center;cursor:zoom-in}}figure img{{display:block;width:100%;height:100%;object-fit:contain}}.no{{aspect-ratio:2/3;display:grid;place-items:center;border:2px dashed;border-radius:8px}}
+.emb .four{{grid-template-columns:repeat(2,minmax(0,1fr))}}.emb figure button,.st{{aspect-ratio:1156/804}}.emb figure img,.st img{{position:absolute;width:auto!important;max-width:none!important;height:var(--h)!important;top:var(--y);right:var(--x)}}.emb .no{{aspect-ratio:1156/804}}
+.ty{{font:700 23px/1.15 Alegreya,serif}}summary{{cursor:pointer;margin-top:8px;padding:4px 0}}.sh{{font-size:20px}}
+.sw{{display:inline-flex;margin-top:18px;border:2px solid var(--p);border-radius:8px;overflow:hidden}}.sw button{{font:inherit;font-weight:700;border:0;background:none;color:var(--ink);padding:10px 18px;cursor:pointer}}.sw [aria-pressed=true]{{background:var(--p);color:var(--on)}}
+nav{{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}}nav a{{background:var(--c);color:var(--t);border-radius:6px;padding:7px 13px;text-decoration:none;font-weight:700}}
+dialog{{border:0;padding:0;background:none;max-width:100vw;max-height:100vh}}dialog::backdrop{{background:rgba(20,14,10,.8)}}dialog div{{position:relative;background-size:cover;background-position:center;border-radius:8px;overflow:hidden}}dialog div.st{{width:min(96vw,136vh)}}dialog img{{display:block;max-width:96vw;height:96vh;object-fit:contain}}
 article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}article h2{{display:flex;align-items:center;gap:18px;font-size:clamp(30px,4vw,42px)}}article h3{{margin:28px 0 14px}}
 .four{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}}.four p{{margin:8px 0 0}}.b{{display:inline-block;background:var(--t);color:var(--c);border-radius:6px;padding:2px 12px}}.who{{font:700 20px/1.25 Alegreya,serif}}
 @media(max-width:1000px){{.four{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:520px){{.four{{grid-template-columns:minmax(0,1fr)}}}}
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
-<header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
-<header><h3>New: the lady knight</h3><p>The same concept as the knight. Click to enlarge.</p></header>
-<div class="pics two">{new}</div>
-<header><h3>The bodies, locked</h3><p>Four men and four women from each faction, set against our body mix.</p></header>
+<header><h1>Faction envoys</h1><p>Four men and four women from each faction. They share the job and the personality; each is made for a different taste, after the archetypes players like most.</p>
+<div class="sw" role="group" aria-label="View"><button aria-pressed="true">Full body</button><button aria-pressed="false">On the Embassy screen</button></div>
+<nav>{"".join(f'<a href="#{k}" style="--c:{bg};--t:{ink}">{n}</a>' for k,n,bg,ink in F)}</nav></header>
+{ppl}
+<header><h3>The bodies, locked</h3></header>
 <div class="wide"><table class="bod"><thead><tr><th></th><th colspan="4" class="e">Men</th><th colspan="4" class="e">Women</th></tr></thead><tbody>{tab}</tbody></table></div>
 <main><div><h3>36 men</h3>{counts('man')}</div><div><h3>36 women</h3>{counts('woman')}</div></main>
-<header><h3>Accepted: the knight and the Wolfkin</h3><p>Click to enlarge.</p></header>
-<div class="pics two">{cmp}</div>
-<header><h3>The pilot: one bara man from each</h3><p>Each stands in front of his faction’s home. Click one to enlarge.</p></header>
-<div class="pics">{pil}</div>
-<header><h3>The nine concepts</h3></header>
-{rows}
-<header><h3>The Kingdom’s eight, a first draft</h3></header>
-{con}
 <dialog id="big"><div><img alt=""></div></dialog>
-<script>{{const d=document.getElementById('big');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{d.firstChild.style.backgroundImage=b.style.backgroundImage;d.querySelector('img').src=b.firstChild.src;d.firstChild.className=b.className;d.querySelector('img').style.cssText=b.firstChild.style.cssText;d.showModal()}});d.onclick=()=>d.close()}}</script>
+<script>{{const d=document.getElementById('big'),v=d.firstChild,E=()=>document.body.classList.contains('emb');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{v.style.cssText=b.style.cssText;v.className=E()?'st':'';v.firstChild.src=b.firstChild.src;d.showModal()}});d.onclick=()=>d.close();const w=[...document.querySelectorAll('.sw button')];w.forEach((b,i)=>b.onclick=()=>{{document.body.classList.toggle('emb',i==1);w.forEach(x=>x.setAttribute('aria-pressed',x==b))}})}}</script>
 </body></html>'''
-open(RAW+'/envoys/index.html','w').write(html); print({g:{x:(round(want[g][x],1),old[g].get(x,0),got[g].get(x,0)) for x in want[g]} for g in G})
+open(RAW+'/envoys/index.html','w').write(html); print({g:{x:(round(want[g][x],1),got[g].get(x,0)) for x in want[g]} for g in G}); print(len(missing),'not drawn yet',missing[:5])

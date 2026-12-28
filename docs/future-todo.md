@@ -583,7 +583,7 @@ This builds on D-0247 (every shipped AI call goes through our server; players sp
 
 ## FT-066 — Polish: sound effects on sprites, heard by where the camera is
 
-**Status:** for the final game. **Reported:** 2026-12-02 (D-1103 point 901)
+**Status:** v6; the sounds and everybody's word are made (point 3632, E-0729), the rules are in [sound.md, "The fort"](design/sound.md#the-fort); left: build it. **Reported:** 2026-12-02 (D-1103 point 901)
 
 The designer, verbatim: "btw just add final game todo: polish in particular sound effects. eg sprites should have sound effects sometimes, eg mining animation has rock hitting steel sound. like in rimowrld whether the sound is visible or not depends on map location / zoom"
 
@@ -753,7 +753,7 @@ v6 teaches a new player the game as they play it. The design is still open: what
 
 ## FT-085 — Lootbox opening sounds by star, without spoiling it
 
-**Status:** v6 · **Reported:** 2026-12-07
+**Status:** v6; the sounds are made, 4½ stars included (point 3632), [sound.md, "Opening an unknown"](design/sound.md#opening-an-unknown); left: build it · **Reported:** 2026-12-07
 
 The designer, verbatim: “add a todo bug: when opening lootbox it should have diffrent sounds effects for 4*, 4.5* and 5*. also the sound should not spoiler it. but yea todo for v6 not actionalbe for v5.”
 
@@ -935,6 +935,8 @@ The designer (2026-12-16), verbatim: "add todo for v6 -> prestie tigers should h
 
 The designer (2026-12-16), verbatim: "add todo for v6: weather in base too (background/sound)". Owed in v6: the week's weather shows on the base's background (rain, snow, fog, a storm's light) and is heard there, as it is on the quests.
 
+**The sounds are made** (point 3632, E-0729): one loop for each weather and a background for each land, [sound.md, "The fort"](design/sound.md#the-fort).
+
 ## FT-107 — Before v6: random skill names for the offline version
 
 **Status:** done (D-1103 point 3596): v6 uses v5's system and its lists as they are, personality word included; copy `names/moves.ts`, `move-modifiers.json` and `move-actions.json` over.
@@ -995,7 +997,7 @@ So in v6 the picture behind the speaker's face changes with how they feel in tha
 
 ## FT-117 — v6: build the reveal screen (the covers fly off)
 
-**Status:** open, v6; the covers' art is done, the relics' own pictures, the ankle cuffs and the sound are not · **Reported:** 2026-12-25 (D-1103 points 2298, 2310, 2342; at most five at once, 2356, 2362, 2365)
+**Status:** open, v6; the covers' art is done, and the sounds ([sound.md](design/sound.md#opening-an-unknown)); the ankle cuffs are not · **Reported:** 2026-12-25 (D-1103 points 2298, 2310, 2342; at most five at once, 2356, 2362, 2365)
 
 The designer (2026-12-25), verbatim: "ok make sure everything is written down etc so that v6 implementor later can pick it up". Recruits, captives, relics and treasure chests (point 2961) are opened together in the foyer; hiring and capturing happen on a page of its own, Who stays. **Start at [concept-art.md, "To build it in v6"](design/concept-art.md#to-build-it-in-v6-ft-117):** the rules, the files, the sizes and the motion. Art: `v6/covers` (assets repo). The next page, Who stays, is in the same section; marking someone to leave is FT-113.
 
