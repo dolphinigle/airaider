@@ -2,10 +2,10 @@
 id: E-0727
 title: Attack names for a game without AI: one plain name per style and attack
 date: 2026-12-28
-status: running           # planned | running | done | abandoned
+status: abandoned         # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do whole plain names, one call a fighting style, read better than the two dealt parts of E-0479, and are there enough of them?
-verdict:                  # one line, filled in when done: the answer
+verdict: Not needed. v5 already has names for all 29 styles (E-0479) and v6 uses them as they are (D-1103 point 3596)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -24,7 +24,6 @@ The designer dropped the personality front word (D-1103 point 3568; FT-107): an 
 
 Pilot, four styles, 33 s in all, no cost: Frost 151 names, Bow 132, Two-handed heavy 171, Holy 203; about a third taken from the old lists. In `names/`. All 29 styles come to about 4,700. The designer's ok on samples of the four: point 3594.
 
-## Next
+## Verdict
 
-1. Add the other 25 styles to `STYLE` in `names.py`, one plain line each (`foes.json` and `FIGHT_STYLES` in v5 `content.ts` name them; Unorthodox needs saying what it is for its class: odd weapons, songs, cards), then `python3 names.py all` (two at a time, about 15 s a style). It checks one or two words, no name twice in a style, at least 12 a kind; names with "of" or a small word between ("Cone of Cold") are listed as faults and are fine to keep or drop.
-2. Read all of them once, show the designer a sample, then wire: `names/moves.ts` reads the new file in place of `move-actions.json` and deals a front word only for the seven bonuses in `front-words.json`, never when the kind already does it. The old personality words go.
+Stopped after four styles (point 3596): v5's names, about 100 for each style and kind of attack, go into v6 as they are. The 657 names in `names/` and `front-words.json` are not used.

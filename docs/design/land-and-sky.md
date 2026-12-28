@@ -1,8 +1,31 @@
-# The land and the sky round the fort: how it is built
+# The land and the sky round the fort: the core document
 
-What stands behind, under and over the fort in v6: how many layers, what OpenAI paints, what Godot makes. The look is the designer's word, "very good" (D-1103 points 3065, 3067, 3076). A working example is the tab "The sky" of [The land round the fort](https://claude.ai/artifact/TfyEr3ia6qsRdmaTD6KtTV) ([E-0700](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/README.md)). *Rows and rules marked (C) are Claude's proposals, not yet settled.*
+What stands behind, under and over the fort in v6. **The pictures are finished: 14 lands, each in four seasons with its deep ground, all accepted (2026-12-29, D-1103 points 3576, 3585).** What is left is building it in Godot. The look is the designer's word, "very good" (pts 3065, 3067, 3076). *Rows and rules marked (C) are Claude's proposals, not yet settled.*
+
+- **See it moving:** [The land round the fort](https://claude.ai/artifact/TfyEr3ia6qsRdmaTD6KtTV): every land, season, weather and hour, down into the ground and through the Gate.
+- **The files for the game:** assets repo `v6/land`, its `README.md` and `lands.json` (which picture is which, how it moves, where each cut-out stands).
+- **How it was made, step by step, if a land is ever drawn again:** [E-0700's HOWTO.md](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md), with every check, price and mistake. The page's code (`taiga.js` there) is the working model for Godot.
 
 **In one line: OpenAI paints things that stand still, Godot makes everything that moves or changes.**
+
+## The 14 lands
+
+| Land | How it moves | Its winter | What is its own |
+|---|---|---|---|
+| Taiga | one ground | snow | like Canada's mountains: snowy peaks mirrored in a lake whose near shore hides behind the treetops (pts 3365, 3388, 3561) |
+| Mountains | layers, two behind the front | snow | the bar for a thin front strip (pt 3543); one deep ground a season |
+| Plains | one ground | snow | only a small drop behind the Gate (pt 3188) |
+| Forest | layers | snow | |
+| Hills | layers | snow | the two big hills move apart |
+| Jungle | layers | a thin dusting of snow | green all year, its seasons only small differences (pt 3465) |
+| Savanna | one ground | cold, no snow (pt 3488) | no pink or purple patches (pt 3258) |
+| Desert | one ground | cold, no snow | |
+| Riverlands | one ground | cold, no snow | stands on water: a cave with a lake, wholly under the tenth floor (pts 3211, 3254) |
+| Waterside | one ground | bare trees, no snow (pt 3515) | islands and a beach; a sea cavern under the tenth floor (pts 3243, 3250, 3260) |
+| Marsh | one ground | cold, no snow | a witch's marsh, eerie (pt 3301); needs its own water effect (pt 3401) |
+| Tundra | one ground | snow | feels like winter all year (pt 3558) |
+| Volcanic | one ground | snow, melted round the lava | burned, grim land; its lava glows |
+| Wasteland | layers | frost and ice, never snow, but the fort has its winter roofs (pts 3333, 3535) | old battlefields and a dead cathedral city (pts 3194, 3197, 3213); desolate in every season, colour only on the ruins (pt 3426) |
 
 ## The layers, back to front
 
@@ -10,69 +33,104 @@ What stands behind, under and over the fort in v6: how many layers, what OpenAI 
 |---|---|---|---|
 | 1 | Sky: three colours, top to horizon | Godot | not at all |
 | 2 | Sun, moon, stars | Godot | not at all |
-| 3 | Clouds, two banks | OpenAI paints 12 cloud shapes once for the whole game; Godot tints, scatters and drifts them | almost not |
-| 4 | **Far land:** mountains, hills | OpenAI | 0.12 |
-| 5 | Mist | Godot | |
-| 6 | **Middle land:** groups of trees, a lake | OpenAI | 0.3 |
-| 7 | **Near land:** the meadow behind the fort, a few big trees, the road behind the Gate | OpenAI | 1 (pt 3107) |
-| 8 | Rain, snow, leaves in the air | Godot | with the near land |
-| 9 | **Ground:** a thin surface, the cut earth under it | OpenAI; Godot repeats it sideways, every other one turned over | 1 |
-| 10 | The fort and its rooms | done already (E-0674, E-0691), in spring and snow | 1 |
-| 11 | Weather touching the fort: splashes, drips, smoke | Godot | 1 |
+| 3 | Clouds, two banks | 12 painted cloud shapes for the whole game; Godot tints, scatters and drifts them | almost not |
+| 4 | **The land behind,** in one of two ways (below) | painted | by its distance |
+| 5 | Mist between the layers | Godot | |
+| 6 | **Front:** the ground at the fort's foot, the start of the road, a few trees or rocks at both sides, the cut earth | painted | 1 |
+| 7 | **Deep ground,** from the front's last strip to 11.6 floors down | painted | 1 |
+| 8 | Rain, snow, leaves in the air | Godot | with the front |
+| 9 | The fort and its rooms (E-0674, E-0691) | painted | 1 |
+| 10 | Weather touching the fort: splashes, drips, smoke | Godot | 1 |
 
-1 moves with the fort, 0 stands still. **Only far things have parallax** (pt 3107): the near land moves with the fort, so its road stays at the Gate. Going closer enlarges each layer by the same share, so the far land stays far and sharp.
+1 moves with the fort, 0 stands still. **Only far things have parallax** (pt 3107): the front moves with the fort, so its road stays at the Gate. Going closer enlarges each layer by the same share, so the far land stays far and sharp.
 
-## What to ask OpenAI for
+**The land behind moves in one of two ways:**
 
-**A 14th land is coming: the Wasteland (pts 3181, 3182, 3184, FT-158);** **it covers old battlefields and old ruins (pt 3213)**; three whole drafts are drawn as ideas, and every "13" below becomes 14.
+- **Layers** (pt 3248), for hills, woods and mountains: near .5, middle .3, far .12.
+- **One ground to the horizon** (pts 3264, 3290), for open land and water: one surface whose every row moves by its depth, 0 at the horizon, and cut-outs (trees, rocks, islands, sails) that each move with the row they stand on. In Godot a plane shader and sprites; the numbers are in `lands.json`.
 
-**THE ROAD GOES DOWN (pt 3188), the principle for every land:** the Gate stands at the top of a rise, on a narrow strip of ground. Right behind it the land drops, much or little as the country is, and the whole country lies open below. The road starts at the Gate and goes straight over the edge; it does not wind about in front. This gives the best view through the Gate (pts 3171, 3175). The Taiga, made before it, stays as it is.
+**Where a picture lies on the screen.** Every picture of a land is laid the same way, then moved and sized by its layer's share `f` (1, .5, .3, .12; on a land of one ground, the row's own). In a screen 1,672 units wide and 941 high, the fort at rest at size 1, a point `x, y` of the picture (in its 2,332 units) lands at:
 
-**START HERE: the exact steps, the checks with their numbers, the price and every mistake already made are in [E-0700's HOWTO.md](../../experiments/E-0700-the-land-round-the-fort-for-v6-ground-background-and-weather/HOWTO.md) (pt 3167). Every country starts with a demo on Codex. Where the older text below differs, the how-to is right.** Done: the Taiga in four seasons (pts 3161, 3162, 3165). The Mountains are painted at full size in four seasons (pt 3174), both with their deep ground. **The best Gate view comes from a narrow strip of ground at the Gate with the land dropping away behind it and the path going straight over the edge (pts 3171, 3175)**; the Plains are being made again so, with only a small drop. The Plains are draft B (pt 3188). The Wasteland is dark, grim and majestic: battlefield remnants and great ruins (pt 3194), H, the dead cathedral city (pt 3197), with a ruin at each side in front and a fourth layer, the near ruins, between middle and front (pt 3204). At full size since pt 3209, in four seasons since pt 3449: spring dead tan grass on ash, summer a green creeper on the ruins, autumn the same creeper blood red, winter frost and ice. **Nothing gigantic stands in front of any land** (pt 3210): trees and stones there have a natural size beside the fort, a trunk no thicker than the footpath is wide. **And no front is empty** (pt 3220): it is as rich and bright as the Taiga's and the Mountains', full at both sides, trees or rocks stepping down to an open middle where the road goes down. **Each land is made from its own accepted concept picture** (pt 3226): the same trees, plants and landmarks. The Savanna may be prettier than its picture (pt 3231). The Forest and the Jungle are at full size in summer (pt 3230). **Every land has three moving layers behind its front: near .5, middle .3, far .12 (pt 3248; Taiga and Mountains still have two). The front ground is thin at the road and curved like a shallow bowl, never a thick flat band (pt 3249); the Waterside's is the bar (pt 3257).** **No peak at the back is cut off by the top of the screen (pt 3241). The road never seems to lead into water: no river or lake in the middle behind the Gate (pt 3242).** The Waterside has a new concept, with islands, not its first picture (pts 3243, 3250), and a beach one can see. **The Riverlands stand on water** (pt 3211): a painted cave with a lake, all of it under the tenth floor down (pt 3254); the Waterside has a sea cavern there (pt 3260). The Savanna has no pink or purple patches (pt 3258). **Every land is painted in even daylight, the dark ones too, with no sun, rays, mist or glow in the picture, so that it works at every hour and in every weather (pt 3198). Statues, graves, walls and weapons are measured against a person like the plants (pt 3197).** **Plants at the front are never over half a person high, flowers only specks (pt 3183).**
+- across: `836 + Z * (x - 325 - 836 - camera * f)`
+- down: `700 + Z * (y - 47 - 700)`, with `Z = 1 + (zoom - 1) * f`; the deep ground's top lies at 805 in place of -47
 
-**Three strips a country, each in four seasons: far, middle, and the near land with the ground under it as one picture** (pt 3117: both stand still with the fort, so nothing needs them apart). Far and middle are 3:1, the near one 2.4:1 (E-0700 round 14), on flat magenta, with no sky, cloud, mist or falling snow, in even midday light.
+The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
-0. **First the country's final concept picture, on Codex, until the designer accepts it** (pt 3080): the whole view with the fort in it, in summer on a clear day (E-0700 `views.txt`, `final.py`). Its far, middle, near and ground lines become the three strips, with that picture attached, so one paid call a strip is enough.
-   - **Only what stands still** (pt 3086): no ship, bird, animal, person, smoke, steam or sunbeam; Godot adds what moves later.
-   - **No lone building** (pt 3086): no single house, tower, windmill, monastery or tent camp. A big city is fine. *Kept (C): villages, and old ruins such as the jungle's pyramid.*
-   - **Nothing is paid for until the low-resolution strips are accepted in the moving scene** (pts 3109, 3111). **SCALE (pts 3147, 3156):** measure plants against the fort before a picture is shown or paid for: a floor is 84 units (picture = 2,332 wide), a person 55, a flower or fern at most half a person; name low plants, a plant's name sets its height. A full-size picture is mended free in pieces of Codex's own size (E-0700 round 28).
+**The ground goes at least ten floors down (pt 3170).** The rock is the same all year; it grows darker with depth by code, and no rain, snow or fog falls in it (C).
 
-**AT THE GATE THE GAME PULLS THE LAND BACK (pt 3154; "looks good methinks", pt 3156).** The land stays three layers with one front piece. On a screen close to the Gate (the end of a quest, for example) a plain zoom would show only grass through the opening; there each layer gets a smaller size of its own, so that the opening shows meadow and path, water, forest, whole mountains and sky. Sizes tried on the Taiga: E-0700 round 27. (A flat ledge with a valley as a fourth layer was built and turned down, "its ugly", pts 3148, 3151.)
+## The Gate view: the squad comes home
 
-**The Taiga itself is the exception (pt 3144): of the two full-size pictures the designer picked the one painted from Codex's version B, as far better than the one from the white template. The Mountains' free Codex draft goes the same way: the accepted fort picture is attached (pt 3169).** **THE RULE FOR EVERY PANORAMA (pt 3141): the whole country with its road is painted from scratch, without the fort, from words and a white template that has only a few lines on it (the ground's edge, the path, the lake's shores). Never attach a finished picture to it: not the accepted fort picture, not a Codex draft, not our layers. The same on Codex and on the paid API.** Only the split comes with a picture: three calls, each with that whole picture attached and a short prompt, take out the front, the middle and the back (tried on the Taiga: every layer within 1 px of its place, E-0700 round 21) (pt 3131, replacing the block plans of pt 3116; E-0700 round 19). *(C): the first paid strip is measured before the others are paid for.*
-   - **A far layer is judged as a background, at the size it is seen** (pt 3126): calm, big shapes and soft contrast, darker or paler as a whole, never prettiest close by. **Its prompt is short:** what it is, that it is a far background layer, one line of style; the plan gives only the outline (E-0700 round 18, `short.py`). Near trees left in a far plan come back as giants.
-1. **Drafts on Codex; finals on the paid API at 3840 x 1280** (pt 3062), the widest it makes, **at quality high, not max, and only once the designer says go** (pt 3119). About $0.07 a picture (measured).
-2. **A slice of the real fort with its people stands at the left of the near, middle and ground plans; it is cut off afterwards** (pt 3076). Without it, ferns came out taller than people.
-3. **Say sizes by those people:** grass to the ankles, ferns to the knees, bushes to the chest, a near oak three floors high, a middle tree one and a half; leaves as masses. The far land needs no slice.
-4. **Ground (the lower part of the near strip):** the plan is flat brown below the line of the fort's foot. The surface is a thin edge on that line; from there down it is solid earth, dark and calm (pt 3065).
-5. **Summer first. The other seasons are edits of the summer picture:** "every tree and stone keeps its place; only the season changes". They then fade into each other.
-   - **How a strip is asked for (E-0700 round 11, `strips.py`):** near land first, from the accepted picture. For the others code clears away everything that is not the layer and leaves the rest of it grey: "what is painted there is final, paint only the grey". All strips share one canvas, so that at rest they add up to the picture.
-6. **Checks by code:** the magenta share, the ground's line level, the outlines unmoved between seasons (95% or more the same area). Then one cheap look for sizes.
+**The end of a quest plays inside the Gate, with the land seen through it (pts 1818, 2574, 3154; "looks good methinks", pt 3156).** The finished screen, with its XP cards, prizes and the squad on the floor: [concept-art.md, "The homecoming"](concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119), picture `loot/quest-end.jpg`. This is what stands behind them. To see it: the page's moving scene, "At the Gate".
 
-The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, clouds).
+**The Gate fills the screen, and the land is pulled back.** A plain zoom through the opening would show only grass. So here each layer has a size of its own, and the opening shows path and meadow, water, forest, whole mountains and sky.
 
-**How many: one panorama a country** (pt 3078); more when there are free credits. Its strips belong together and are never mixed with another's.
+Back to front:
 
-| | Pictures | About |
+1. **Sky, sun, clouds,** as at the fort.
+2. **The land,** at these sizes (1 = its size round the fort at rest):
+
+| Layer | Size | Moves sideways, against the Gate's 1 |
 |---|---|---|
-| One panorama: 3 layers x 4 seasons, all 3840 x 1600 so that they fit on each other (quality high, about $0.07 each, measured in E-0700 round 22) | 12 | about $0.90 |
-| All 13 countries, at most | 156 | about $11 |
+| Front | .95 | .52 |
+| Close | .86 | .43 |
+| Middle | .82 | .25 |
+| Far | .80 | .10 |
+| One ground and its cut-outs | .82, all of it | .82 x the row's own share |
 
-An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. **Every country has a winter, the Jungle too; a dry one's (the Wasteland) is cold and icy, without snow (pt 3333).** **A season changes the plants themselves (bare branches, blossom, seed heads, fallen leaves), never only their colour: tint is the work of the weather and the time of day (pt 3480). **The Tundra feels like winter all year (pt 3558).** **Fallen leaves lie only under trees (pt 3565).** Desert, Riverlands, Marsh and Waterside have a cold winter with frost and ice but no snow, like the Wasteland (pt 3473).** **The Jungle stays green all year, its seasons only small differences (pt 3465).** **The Wasteland looks desolate in every season (pt 3426): bare ash, hardly a blade of grass, colour only on the ruins.**
+3. **Rain, snow, mist:** outside only, behind the Gate's picture.
+4. **The Gate** of the fort's own tier, `v6/fort/rooms/gate-t<tier>.webp` (tiers 5 and 6 use tier 4's until theirs are drawn): as high as the screen, in the middle, its sides a little over the screen's edges (1,882 of 1,672 units). It is see-through past its floor. At night it darkens a little.
+5. **The squad** on the Gate's floor, then the cards.
 
-## The road behind the Gate
+**The land meets the end of the Gate's floor,** and each Gate's floor ends at its own height. Lay the land so that line 722 of the fort's screen (the front's grass, at the start of the path) falls on it:
 
-The Gate is open magenta right after its floor (pt 3103). **The road is painted into the near land** (pt 3107): a small, quiet start of a road where the Gate stands, which goes straight over the edge (pt 3188; the Taiga's older one bends away) and is soon lost between the country's own trees or rocks. No road runs through the rest of the panorama, and the land must look whole without the fort too (pt 3106). The Gate never moves, so the road's place is fixed. *(C): close by, a sharper picture of the same road shows through the Gate, with a narrow strip of earth over the floor's edge.* **It is about half as wide as the Gate's opening** (pt 3111; *the half is Claude's*), with grass on both sides. A painter widens a road when only asked in words, so code draws its course into the plan, measures the painted road and corrects it (E-0700 `roadsize.py`). The Taiga's: E-0700 rounds 9 to 12.
+| Gate | Floor ends at, of the picture's height | On a screen 941 high |
+|---|---|---|
+| Tier 1 | 77.8% | 732 |
+| Tier 2 | 81.9% | 771 |
+| Tier 3 | 82.3% | 774 |
+| Tier 4 (5, 6) | 75.3% | 709 |
 
-## Water (C)
+As a formula, with `line` from the table and `Z` the layer's size: across `836 + Z * (x - 325 - 836 - camera * f)`, down `line + Z * (y - 47 - 722)`; the front's camera share is .55 here, not 1.
 
-**The lake, river or sea is left empty in the painting; Godot makes the water** (E-0700 round 11, shown to the designer, pt 3109): a shader turns over what stands above the waterline, in thin swaying rows, and lays the water's own colour and ripples on it. So it always mirrors the sky, light and season of that moment, and no weather needs a second painting. Rain adds rings, fog pales it, the moon lays a path. In winter the same shader makes ice: a pale cover, a still faint mirror, blown snow, no ripples (E-0700 round 30, accepted, pt 3162).
+**The camera stands still or drifts a little,** at most 100 units to each side; then the land slides softly behind the opening. *Tried with the four finished Gates on five lands' seasons, from the middle and both ends (E-0700 round 82): no gap at the floor, the path in the middle of the opening.* The mock on the page still shows an older tier 3 Gate; the designer needs no new one (pt 3599).
+
+**Season, weather and hour are the fort's own at that moment.** The Gate's picture is the same all year (C).
+
+## The rules every land follows
+
+They hold for any land drawn later, too.
+
+**The view**
+- **The road goes down (pt 3188).** The Gate stands at the top of a rise, on a narrow strip of ground. Right behind it the land drops, much or little as the country is, and the whole country lies open below. The road goes straight over the edge and is soon lost between the country's own trees or rocks. The strip at the road is as thin as the Mountains' (pt 3543) and curves like a shallow bowl (pts 3249, 3257).
+- **The Gate is open past its floor and has no road of its own (pts 3101, 3103);** the road belongs to the land (pt 3107), about half as wide as the opening (pt 3111).
+- **The road never seems to lead into water (pt 3242).** Behind it lies forest or dry land, never mud or water close by (pt 3366).
+- **No peak at the back is cut off by the top of the screen (pt 3241).**
+- **Nothing gigantic in front (pt 3210), and no front empty or dark (pt 3220).**
+- **The land looks whole without the fort (pt 3106). No lone building (pt 3086);** a big city is fine.
+
+**Sizes** (a picture is 2,332 units wide; a person is 55, a floor 84)
+- **Everything is held against a person (pts 3147, 3197).** No plant at the front over half a person, flowers only specks (pt 3183).
+
+**Light and what moves**
+- **Even daylight, with no sun, rays, mist or glow painted (pt 3198),** so the picture works at every hour and in every weather.
+- **Only what stands still is painted (pt 3086):** no ship, bird, animal, person, smoke or steam.
+- **A far layer is judged as a background, at the size it is seen (pt 3126):** calm, big shapes, soft contrast.
+
+**Seasons**
+- **A season changes the plants themselves** (bare branches, blossom, seed heads), never only their colour: tint is the work of the weather and the hour (pt 3480).
+- **Fallen leaves lie only under trees (pt 3565).**
+- **Every land has a winter (pt 3333).** Desert, Riverlands, Marsh, Waterside, Savanna and Wasteland have a cold one without snow (pts 3473, 3488).
+
+**Making one**
+- **From the land's own accepted concept picture (pts 3080, 3226), its style from samples of that picture, never from a style line (pt 3357).** Drawn from scratch; only a picture the designer already likes is attached, to change one thing in it (pt 3382).
+- **Free drafts on Codex; the full size (3840 x 1600, quality high, about $0.07 a picture) on the paid API only on the designer's word (pts 3062, 3119).**
+- **One panorama a country (pt 3078),** its pictures never mixed with another's; more when there are free credits.
+
+## Water
+
+**The painted water stays, with its own mirror image; the game adds what moves on it:** glints, slow ripples, rings when it rains, paler in fog (C, as on the page). `water.webp` of each land says where. In winter `winter-water.webp` leaves only the open water; ice lies still.
 
 **The Marsh's water needs its own water effect in Godot (pt 3401).** The painted water stands still but for small lights in the demo, which is fine there. In v6 (C): slow ripples, a soft sway in the mirrored trees, mist drifting over it.
-
-**Where the painting's own mirror image is the beauty of the lake, the painted water stays** and the game adds only lights, ripples and rain rings (C; the Taiga L, whose snowy peaks stand in the lake, E-0700 round 60).
-
-**The near shore belongs to the near land** (pt 3120): everything on this side of the water moves with the fort. The middle layer has only the far shore and what stands behind it; its lake is open down to the bottom.
 
 ## How the sky works
 
@@ -85,8 +143,6 @@ The Gate is open magenta right after its floor (pt 3103). **The road is painted 
 Godot glides from the old values to the new over a few seconds, so nothing ever jumps. A new weather is a row of numbers and needs no new picture.
 
 **The light:** one colour lies over land, ground and the fort's outside. Rooms keep their own light and nothing falls in them. At night the lit rooms and windows glow.
-
-**The ground goes at least ten floors down (pt 3170):** the land's picture holds about 2.5 floors of earth; one more picture a country, the deep ground, goes on from its last strip to 11.6 floors. Each season has its own join; the rock below is the same all year (C). It grows darker with depth by code, and no rain, snow or fog falls in it (C).
 
 **Fog comes in layers (pt 3163):** "every parallax becomes fainter and fainter". Each layer is painted over with more of the fog's colour the further back it lies; in the demo (C): fort none, front 0.2, middle 0.6, back 0.86, and none down in the cut earth. **The clouds sit high in the sky (pt 3164)**, in the demo with their foot 80 to 210 units from the top of 941 (C).
 
@@ -104,14 +160,14 @@ Godot glides from the old values to the new over a few seconds, so nothing ever 
 | Sandstorm | brown-yellow, no clouds | thick, brown | sand flying sideways | flags stretched |
 | Ashfall | dark red-grey | some, grey | slow ash, a few embers | ash puffs |
 
-The snowy fort and snowy land show in winter only, so snow falls only in winter; in the Wasteland never: its winter is frost and ice (pt 3333), though its fort has the winter roofs (pt 3535). Countries' weathers: E-0700 `lands.txt`, a draft.
+The snowy fort and snowy land show in winter only, so snow falls only in winter; never in the six lands without snow (above). Which land has which: `lands.json`. Countries' weathers: E-0700 `lands.txt`, a draft.
 
 ## What Godot has for it
 
 From Godot's own documentation (4.8, read 2026-12-27); not yet tried in our project.
 
 - **Rain bouncing off roofs: yes.** 2D particles can hit outlines (`LightOccluder2D`), and each hit can start a small splash (`SUB_EMITTER_AT_COLLISION`); the documentation names raindrops hitting the ground as a use. Each roof piece needs an outline.
-- **Parallax:** `Parallax2D`, with a speed for each layer and sideways repeat. **An open sea, river land or plain is one ground to the horizon, not layers (pts 3264, 3290):** each row of the water moves by its depth, 0 at the horizon, and each island, sail and palm moves with the row it stands on; in Godot a plane shader and sprites.
+- **Parallax:** `Parallax2D`, with a speed for each layer and sideways repeat. The lands of one ground need a plane shader and sprites (above).
 - **Light:** `CanvasModulate` tints a whole layer group; `PointLight2D` for lamps and windows, `DirectionalLight2D` for the moon. Lights can be kept off chosen pictures, so rooms stay as they are.
 - **Sky, clouds, mist, swaying trees:** small shaders on plain rectangles and on the painted strips.
 
@@ -131,7 +187,6 @@ From Godot's own documentation (4.8, read 2026-12-27); not yet tried in our proj
 | Tundra, Mountains, Taiga | glittering ice dust on cold days; northern lights at night over the Tundra |
 | Waterside, Riverlands | glints on the water, spray where waves or falls break |
 
-In Godot: `GPUParticles2D` on the layer the thing stands in, so it moves with that layer; glowing places from a mask of the painting (the Volcanic land has one, `tg-<layer>glow.webp`). They follow the setting for weather effects (C).
-
+In Godot: `GPUParticles2D` on the layer the thing stands in, so it moves with that layer; glowing places from a mask of the painting (the Volcanic land has its own, `...-glow.webp`; the Wasteland's city still needs one). They follow the setting for weather effects (C).
 
 What was taken out of the paintings, moving: ships and gulls, deer, sheep and elephants, parrots and herons, a camel caravan, the volcano's smoke (pt 3086). Splashes and drips; smoke and flags that bend with the wind; trees that sway; puddles; snow puffs; lightning on the roofs' edges; soft moving fog in place of the demo's flat veil; birds on clear days; the weather's sound ([sound.md](sound.md)). Settings: weather effects full, less or off, and lightning flashes off (C).

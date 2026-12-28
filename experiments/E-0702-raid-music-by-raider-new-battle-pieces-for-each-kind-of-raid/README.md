@@ -43,7 +43,7 @@ One recording a raider, all new to the game:
 | Dragon Throne | *Decisive Battle with the Demon General* | YouFulca | YouFulca free game-music terms |
 | Orc Horde | *March of the Horde* | William Hector | CC BY 4.0 |
 
-**Nobody has listened yet:** the fit is judged from titles, tags, the composers' own descriptions and the measurements. **Listening page (local, since YouFulca's pieces may not go on a public listening page):** `raw/listen.html`, 35 numbered players, the first of each raider in the game, 20 alternatives.
+**Nobody has listened yet:** the fit is judged from titles, tags, the composers' own descriptions and the measurements. **Listening page (local, since YouFulca's pieces may not go on a public listening page):** `raw/listen.html`, 35 numbered players, the first of each raider in the game, 20 alternatives. **The same page as a private artifact (2026-12-29, the designer asked):** https://claude.ai/artifact/W4nU91kL9UM3ZS7oq45TuJ, made by `artifact.py`, every piece at the same loudness and at most 2.5 minutes. Keep it private: YouFulca's terms.
 
 **Checks:** all 15 masters at −14 LUFS and loud within the first 3 seconds; the orc march's quiet first 12 seconds are cut; YouFulca's eight play their composer's own loop. v5 typecheck, the music tests and the 18 catalogue tests pass. The Godot player, exported with all 15 raids and a small library, plays each raider's own piece with 0 errors (the full 3 GB library was not exported again: the computer was busy with the drawing). The full check of all 790 recordings (`check_part.py`, two halves) found 0 faults.
 
