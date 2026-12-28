@@ -1,0 +1,53 @@
+{
+"catkin-man/thrall-melee-4": {
+"id": "catkin-man/thrall-melee-4",
+"row": {
+"bodyText": "slim, wiry furry build, long rangy limbs corded with tight, hard muscle, a narrow waist and taut stomach, sinewy arms and a lean, straight back seasoned by years in the arena, faded gold fur with a cream furry chest, a long tail with an ash-brown tuft",
+"clothes": "a fallen knight's battered full plate in tarnished brass, a fitted breastplate with a large raised laurel wreath across the chest and one narrow, close-fitting stomach plate, deeply dented and buckled shut at both sides, a fluted fan-shaped guard on the left shoulder, plated left arm, thighs and shins and dull-iron plated boots; the neck guard and the whole right arm's plates gone, showing a torn faded-plum padded sleeve, and one knee plate missing over faded-plum padding"
+},
+"splash": {
+"out": "battered tarnished-brass plate, closed armour shut over chest and narrow waist, a raised laurel wreath on the breastplate, the right arm in torn faded-plum padding, dull-iron plated boots",
+"look": "faded gold lion fur, pale cream muzzle, chest and stomach, ragged ash-brown mane to the shoulders, nicked ears, empty heavy-lidded grey eyes"
+},
+"sprites": {
+"who": "Catkin man, slim and wiry with long limbs and tight, hard muscle, faded gold lion fur, ragged ash-brown mane, battered brass plate armour, chained flail",
+"rest": "He sleeps sitting slumped over his knees, his mane fallen across his face, exhausted.",
+"torn": "the breastplate burst open over chest and taut stomach, the right sleeve padding in shreds"
+},
+"note": ""
+},
+"catkin-man/thrall-alchemy-1": {
+"id": "catkin-man/thrall-alchemy-1",
+"row": {
+"bodyText": "tall, athletic furry build, broad square shoulders tapering to a trim waist, a full, firm chest, a flat stomach with clearly cut muscle, strong arms and thick forearms shaped by stirring heavy dye vats, brown-orange fur with curling black stripes, a white chest and stomach, a thick ringed tail",
+"clothes": "a wide, shin-length work gown of blotched undyed linen, splashed all over with violet and green ink, round-necked and hanging loose from his broad shoulders, its frayed sleeves folded up and clipped with small wooden pegs so his thick forearms show"
+},
+"splash": {
+"look": "brown-orange fur with curling black stripes, ink-stained white muzzle and chin, white chest and flat stomach, no head hair, dark-lined yellow-green eyes, violet-stained hands"
+},
+"sprites": {
+"who": "Catkin man, a tall, athletic striped brown-orange cat with broad shoulders, clear hard muscles, a flat white stomach, a thick ringed tail and violet-stained hands.",
+"celebrate": "He slaps both violet hands onto his bared, firm white stomach, covered in handprints, laughing.",
+"carry": "Ink bottle cradled against his stomach, both hands"
+},
+"note": ""
+},
+"catkin-man/thrall-artistry-4": {
+"id": "catkin-man/thrall-artistry-4",
+"row": {
+"bodyText": "towering, statuesque furry build with a drummer's proud upright bearing, wide shoulders and powerful, sharply defined arms, a deep sculpted chest over a hard, flat stomach, long muscular marching legs, dense slate-blue fur with blurred dark stripes, a white chest and stomach and white paws, a long, thick slate-blue tail with blurred dark rings",
+"clothes": "a short, snug faded-teal wool drummer's jacket buttoned tight over his chest and flat stomach and ending at the waist, its rows of tarnished brass frogging across the front scuffed and bent, one sleeve patched at the elbow, the seams straining over his thick arms; fitted stained-buff wool breeches to the knee, worn thin at the thighs, on a plain dark hide belt with nothing hanging from it; scuffed buff stockings and worn grey hide shoes"
+},
+"splash": {
+"out": "a short snug faded-teal wool drummer's jacket buttoned shut over broad chest and flat stomach, with bent tarnished brass frogging, stained-buff knee breeches, scuffed buff stockings, worn grey shoes",
+"look": "dense slate-blue fur with blurred dark stripes, white muzzle, chest and stomach, no head hair, wide glassy pale green eyes"
+},
+"sprites": {
+"who": "Catkin man, tall broad-shouldered athletic build with hard, clear muscle and a flat stomach, slate-blue fur with blurred stripes, glassy pale green eyes, fixed smile, chained manacles, small round drum.",
+"sad": "He cradles the drum against his chest and strokes its skin gently, smiling with empty eyes.",
+"surprised": "He staggers back, clutching his burst jacket together over his chest, still smiling, eyes huge.",
+"torn": "the jacket burst open over the chest and firm stomach, one breeches leg ripped to the thigh"
+},
+"note": ""
+}
+}

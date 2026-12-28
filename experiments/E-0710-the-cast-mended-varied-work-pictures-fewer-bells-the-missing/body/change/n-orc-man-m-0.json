@@ -1,0 +1,84 @@
+{
+"orc-man/artistry-4": {
+"id": "orc-man/artistry-4",
+"row": {
+"bodyText": "towering, slim and wiry build with tight, hard muscle drawn close over long bones, a long corded neck, straight lean shoulders, a narrow waist with a flat, ridged stomach, long sinewy arms and long legs, slate green skin",
+"clothes": "a matt black hide doublet laced tight over the chest and narrow waist, with pale-lilac lacing and long close sleeves, a black collar with short iron spikes, tight cherry-red hose, heavy black knee boots"
+},
+"splash": {
+"out": "a matt black hide doublet laced tight in pale lilac over chest and narrow waist, long close sleeves, black collar with short iron spikes, tight cherry-red hose, heavy black knee boots"
+},
+"sprites": {
+"who": "Orc man, towering, slim and wiry with long limbs and tight, hard muscle, slate-green skin, tall spiked black mohawk, long curved ringed tusks, spiked black collar.",
+"surprised": "He hides his flat bare stomach behind his tiny lute, knees together, gaping and blushing.",
+"torn": "Doublet burst open over chest and stomach, one sleeve torn off, hose ripped at the thigh"
+},
+"note": ""
+},
+"orc-man/draconic-2": {
+"id": "orc-man/draconic-2",
+"row": {
+"bodyText": "a mountain climber's lean, wiry body, quick and tough, with rope-hard muscle in the shoulders and forearms, a taut, finely cut stomach, slim hips and long, springy legs, smooth teal-green skin",
+"face": "a broad orc face with teal-green skin, lean cheeks, a wide flat nose, thick tilted brows, short blunt tusks, bright orange eyes, a short blue-black beard and blue-black hair pulled into one long thick braid",
+"clothes": "a wide collar of blue dragon claws over a bare chest and bare flat stomach, blue-scaled bracers with red lining, white hide breeches laced with red cord down the outer thighs, a broad red cloth belt, sturdy white fur-topped climbing boots"
+},
+"splash": {
+"out": "a wide collar of blue dragon claws over a bare chest and flat stomach, blue-scaled bracers, white hide breeches laced with red cord, broad red cloth belt, white fur-topped boots",
+"look": "teal-green skin, lean cheeks, blue-black hair in one long thick braid, short blue-black beard, bright orange eyes, short blunt tusks"
+},
+"sprites": {
+"who": "Teal-green orc man, lean and wiry with tight, hard muscle and a bare flat stomach, one long thick blue-black braid, dragon-claw collar, hound-sized azure storm dragon.",
+"rest": "He snores flat on his back, arms flung wide, his storm dragon draped across his flat stomach.",
+"windup": "He leans far back to the left, chest out, sparking fist cocked behind his head.",
+"attack": "He charges chest-first to the right, slamming his sparking fist forward with a wild grin."
+},
+"note": ""
+},
+"orc-man/smithing-5": {
+"id": "orc-man/smithing-5",
+"row": {
+"bodyText": "tall, athletic build with broad, relaxed shoulders, a deep, sculpted chest, a firm stomach of clear, even muscle and strong, steady forearms, smooth grey-green skin",
+"face": "a smooth, good-looking orc face with grey-green skin, a rounded jaw, a wide nose, full lips and a small, neat black chin beard; medium tusks, one capped in plain silver; silver-dyed hair, short at the sides and long on top, tied back in a smooth tail, straight black brows, half-closed grey eyes, pointed ears with small mint-green stone studs",
+"clothes": "a sleeveless charcoal wrap tunic open in a deep V over the bare chest and the top of the firm stomach, edged with a cool-mint band, a wide cool-mint cloth sash around the waist, loose sand-coloured linen trousers gathered at the ankles, charcoal wrist wraps, flat sand leather sandals"
+},
+"splash": {
+"out": "a sleeveless charcoal wrap tunic open in a deep V over bare chest and upper stomach, cool-mint edging and wide sash, loose sand linen trousers, charcoal wrist wraps, sand leather sandals"
+},
+"sprites": {
+"who": "Tall, athletic orc man with broad shoulders, clear muscle and a flat firm stomach, grey-green skin, silver hair tied back, neat black chin beard, one silver-capped tusk",
+"torn": "The wrap tunic slit open across the stomach, the sash hanging in strips, one trouser leg ripped",
+"windup": "He turns slowly to the left, the rolled-up chisel roll drawn back high over his shoulder, cold-eyed."
+},
+"note": ""
+},
+"orc-man/alchemy-4": {
+"id": "orc-man/alchemy-4",
+"row": {
+"bodyText": "a tall, strapping build made for ladders and heavy oil cans, with wide, powerful shoulders, solid round arms, thick forearms, a full hard chest and a flat, firm stomach, moss-green skin",
+"face": "moss-green skin, a broad good-looking face with strong cheekbones, a rounded nose and a warm wide mouth, small blunt tusks, thick straight brown brows, friendly green eyes, short thick brown hair brushed forward and a full round brown beard, pointed ears"
+},
+"splash": {
+"look": "moss-green skin, short thick brown hair brushed forward, full round brown beard, friendly green eyes, strong cheekbones, rounded nose, small blunt tusks"
+},
+"sprites": {
+"who": "Orc man, tall and athletic with broad shoulders, hard muscle and a flat firm stomach, moss-green, short brown hair, full round beard, long blue work coat, yellow neckerchief"
+},
+"note": ""
+},
+"orc-man/crafting-5": {
+"id": "orc-man/crafting-5",
+"row": {
+"bodyText": "a tall, hard-worked woodworker's build, with a strong neck, a wide back tapering to a trim waist, a broad, solid chest, a stomach as flat and firm as a planed board and muscular arms, slate grey-green skin",
+"clothes": "a long, loose tobacco-brown canvas work coat to the calf, stained with varnish, with big patch pockets and turned-back cuffs, worn open over a loose bone-coloured linen shirt that covers his flat stomach, wide dull violet wool trousers, scuffed dark brown boots"
+},
+"splash": {
+"pose": "He leans his whole weight on a new crutch to prove it holds, sneering crookedly with one brow raised, eyes on the viewer",
+"out": "a long, loose tobacco-brown canvas work coat to the calf with patch pockets and long sleeves, open over a loose bone-coloured linen shirt covering his flat stomach, wide dull violet wool trousers, scuffed dark brown boots"
+},
+"sprites": {
+"who": "Orc man, tall and athletic, wide back, hard muscle and flat firm stomach, slate grey-green skin, short oiled black tail, pointed goatee, hooked nose, long tobacco-brown work coat.",
+"torn": "the shirt burst open over his chest and stomach, one coat sleeve ripped off, trousers torn at the knees"
+},
+"note": ""
+}
+}

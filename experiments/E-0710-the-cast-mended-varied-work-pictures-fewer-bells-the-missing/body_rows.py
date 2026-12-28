@@ -13,11 +13,11 @@ def get_old(i):   # the splash line as it stands on main (this checkout), never 
             for y in (q.values() if isinstance(q,dict) else q):
                 if isinstance(y,dict) and y.get('id'): d[y['id'].split('/')[-1]]=y
     return _C[t].get(r)
-DEF={'slender':'slim and graceful: long legs, a narrow waist, a dancer\'s light muscle; elegant, smooth, never wiry or bony','lean':'slim and wiry: tight, hard muscle, long limbs; thin but strong','chubby':'soft and round: a big soft belly, full cheeks, soft arms, hardly any muscle to see; warm and lovable, never a joke',
+DEF={'slender':'the BISHOUNEN: a beautiful, graceful grown man, slim and long-legged, a narrow waist, slim arms, a smooth flat chest and stomach, elegant hands; princely, never wiry or bony. If the face line has a beard or a broad, rough feature, make the face as beautiful as the body in a few words; everything else in it stays','hunk':'tall and athletic: broad shoulders, hard, clear muscle, a flat firm stomach; no belly','lean':'slim and wiry: tight, hard muscle, long limbs; thin but strong','chubby':'soft and round: a big soft belly, full cheeks, soft arms, hardly any muscle to see; warm and lovable, never a joke',
  'thick':'full, strong thighs and wide hips under a clear waist and a FLAT stomach; a little heavier in the legs than an hourglass, never huge, no belly, no soft fat; sexy'}
 CH_={**{x['id']:x['to'] for x in J(ME+'/pick.json')},**{i:b for i,b in J(ROOT+'/thick-split.json').items() if b=='thick' and i not in('orc-woman/fire-3','westerner-woman/mining-1')}} if os.path.exists(ME+'/pick.json') else {}
 RF=['name','twist','personality','expression','face','clothes','clothingSubtype','kit','work','before','restraint']; SF_=['pose','place','out','look']
-BAN={'slender':r'\bbell(?:y|ies)\b(?! fur)|paunch|barrel|burly|massive|bulky|hulking|huge (?:arms|chest|shoulders|build)|heavy-set|thick (?:arms|neck|thighs)|potbell|broad-bell|\bbig-bodied','chubby':r'sculpted|six-pack|\babs\b|chiselled|narrow waist|washboard|\blean\b|wiry','thick':r'round belly|soft belly|big belly|heavy-set|plump|chubby|paunch|\bfat\b'}; BAN['lean']=BAN['slender']
+BAN={'slender':r'\bbell(?:y|ies)\b(?! fur)|paunch|barrel|burly|massive|bulky|hulking|huge (?:arms|chest|shoulders|build)|heavy-set|thick (?:arms|neck|thighs)|potbell|broad-bell|\bbig-bodied','chubby':r'sculpted|six-pack|\babs\b|chiselled|narrow waist|washboard|\blean\b|wiry','thick':r'round belly|soft belly|big belly|heavy-set|plump|chubby|paunch|\bfat\b'}; BAN['lean']=BAN['slender'].replace('|barrel','|barrel (?:chest|body|build|belly)'); BAN['slender']=BAN['lean']; BAN['hunk']=r'\b(?:round|big|great|soft|heavy|huge|hard|stout|full) bell(?:y|ies)\b|paunch|potbell|heavy-set|double chin'
 def item(i):
     r=R[KEY[i]]; s=get_old(i) or {}; a=A.get(KEY[i]) or A.get(('O',i.replace('melee-natural-or-beast','natural-weapons'))) or {}
     return {'id':i,'new body':CH_[i],'row':{**{k:r[k] for k in RF if r.get(k)},'bodyText':r['bodyText'],'heightCm':r['heightCm']},'splash':{k:s[k] for k in SF_ if s.get(k)},'sprites':{k:v for k,v in a.items() if isinstance(v,str) and v and k not in('id','swing','grip')}}
@@ -77,17 +77,17 @@ def changes(): return {i:x for f in sorted(glob.glob(ME+'/change/*.json')) for i
 if __name__=='__main__':
     os.makedirs(ME+'/change',exist_ok=True); c=ARG[0]
     if c=='write':
-        G=collections.defaultdict(list); [G[(i.split('/')[0],'t' if '/thrall-' in i else 'm')].append(i) for i in CH_]; Z=[]
-        W_=[i for i in CH_ if '-woman/' in i]; Z+=[(f'thick-{n}',b) for n,b in enumerate(chunks(W_,11))]
+        G=collections.defaultdict(list); DONE=changes(); [G[(i.split('/')[0],'t' if '/thrall-' in i else 'm')].append(i) for i in CH_ if i not in DONE]; Z=[]
+        W_=[i for i in CH_ if '-woman/' in i and i not in DONE]; Z+=[(f'thick-{n}',b) for n,b in enumerate(chunks(W_,11))]
         for (t,k),L in sorted(G.items()):
-            if t.endswith('-man'): Z+=[(f'{t}-{k}-{n}',b) for n,b in enumerate(chunks(L,10))]
+            if t.endswith('-man'): Z+=[(f'n-{t}-{k}-{n}',b) for n,b in enumerate(chunks(L,10))]
         print(len(CH_),len(Z),flush=True); par(lambda z:run(*z),Z,5); print('END',len(changes()),'of',len(CH_))
     CG=changes()
     def after(i): it=item(i); x=CG[i]; return {p:{**it[p],**(x.get(p) or {})} for p in('row','splash','sprites')}
     if c=='read':
         def a(z):
             n,ids=z; return WR.objs('You check finished people of a medieval-fantasy mercenary-company game that players collect. You know nothing else. Everybody is a grown adult.','\n'.join(json.dumps({'id':i,'body type':CH_[i]+': '+DEF[CH_[i]],**{k:after(i)['row'][k] for k in('name','twist','personality','face','bodyText','heightCm','clothes','kit')},'big picture':after(i)['splash'],'small pictures: who':after(i)['sprites'].get('who','')},ensure_ascii=False) for i in ids)+'\n\nName only real faults: words that do not fit the body type (a belly on a slim man, sculpted abs on a chubby one, a belly on a thick woman); a name, story, blow or gear that this body plainly cannot carry off; clothes, face and body that contradict each other; a body line that is broken English or says nothing; two people whose body lines are the same. A slim man with a big weapon is fine in this game when he looks able to swing it. One JSON object on ONE line for each fault: {"id": "...", "field": "bodyText, clothes, ...", "why": "under 25 words"}. If there is none, reply NONE.',f'body read {n}')
-        I=sorted(CG); Z=[I[k::8] for k in range(8)]
+        I=sorted(i for f in glob.glob(ME+'/change/n-*.json') for i in J(f)); Z=[I[k::8] for k in range(8)]
         with cf.ThreadPoolExecutor(4) as ex: q=[x for y in ex.map(a,enumerate(Z)) for x in y if x.get('id') in CG]
         json.dump(q,open(ME+'/read.json','w'),indent=0,ensure_ascii=False); [print(x['id'],'|',CH_[x['id']],'|',x['field'],'|',x['why']) for x in q]; print('END',len(q))
     if c=='fix':

@@ -1,0 +1,101 @@
+{
+"dragonkin-man/intimidation-1": {
+"id": "dragonkin-man/intimidation-1",
+"row": {
+"bodyText": "slim, wiry showman's build, every tight muscle finely cut and proudly displayed, long sinewy arms and legs, a neat hard chest, a flat gold-scaled stomach ridged with muscle, glossy plum-black scales all over, a strong plum-black tail with a golden spade tip"
+},
+"splash": {
+"pose": "He flexes one long, wiry arm and points his cane at the tight, hard muscle like a teacher, smiling smugly, eyes on the viewer.",
+"out": "a narrow plum leather strap with a large white-gold buckle across his bare scaled chest and flat stomach, white-gold armbands, snug turquoise wool wrestling trunks with a plum waistband, turquoise calf wraps, bare clawed feet"
+},
+"sprites": {
+"who": "Dragonkin man, slim and wiry with tight, hard muscle, long limbs and a flat gold stomach, plum-black scales, slim swept-back horns, silver hair and broad bat wings.",
+"idle": "He flexes one long, wiry thigh and points his cane at it, smiling smugly at the viewer.",
+"sad": "He stands slumped with his lean shoulders sagging, wings drooping and hair flopping over his face.",
+"leisure": "He buffs his hard, flat stomach to a shine with a velvet cloth, admiring it fondly."
+},
+"note": ""
+},
+"dragonkin-man/magic-unorthodox-4": {
+"id": "dragonkin-man/magic-unorthodox-4",
+"row": {
+"twist": "A sly, wiry dragonkin wild mage with a singed tail tuft who rolls dice for every spell and bets on the damage.",
+"face": "an adult anthro dragon's head with glossy bright red scales, an ivory muzzle underside and throat, ivory dice-like spots on the cheeks, a short, wide, viper-like wedge snout with lean cheeks, two long thin whiskers, arched brow ridges, stout black dragon horns, faceted and swept back, strung with round jade beads, smooth sides to his head, no ears, sly half-lidded gold eyes; no head hair: smooth glossy scales over his crown between the horns",
+"clothes": "a sleeveless emerald mage's coat with a big upturned collar, worn wide open over his tight pecs and flat ivory stomach, its long hem scorched black and ragged with a few smoking holes; a wide black leather belt set with ivory dice, baggy ivory silk trousers with one leg singed to the shin, soot-smudged leather wrist cuffs and black slippers",
+"clothingSubtype": "scorched mage's coat open over a bare stomach",
+"bodyText": "lithe, whip-thin scaled build, loose-limbed and quick, with small, tight pecs, a taut flat stomach, slim corded arms and a gambler's long, nimble fingers, glossy bright red scales all over, smooth ivory scaled chest and belly, a glossy red tail with a black fur tuft"
+},
+"splash": {},
+"sprites": {
+"who": "Dragonkin man, whip-thin and wiry with tight muscle, long limbs and a flat stomach, glossy red scales, ivory chest and belly, black horns, open emerald coat, red tail with black tuft",
+"surprised": "He hops and holds up his burning trousers, dice bouncing off his flat stomach, whiskers straight out.",
+"celebrate": "He kisses his lucky die, lean chest thrust out and dice cup raised high in triumph.",
+"a": "He shakes the scorched leather dice cup beside his ear, wiry body leaning back, one eyebrow slyly raised."
+},
+"note": ""
+},
+"dragonkin-man/single-weapon-4": {
+"id": "dragonkin-man/single-weapon-4",
+"row": {
+"bodyText": "a tall, swaggering swordsman's build, sweeping broad shoulders and a deep, sculpted chest, powerful sword arms, a hard, flat stomach with every muscle clear, and long athletic thighs; glossy wine-red scales all over, pink-tan scaled chest and belly, a wine-red tail with a broad spade tip",
+"clothes": "a magenta silk wrap top crossing the chest on a slant and tied in a flat side knot above his bare, firm stomach, one long sleeve gathered into a deep gilt cuff, the sword arm and shoulder fully bare but for one broad gilt armband, tight black wool breeches under a plain gilt-buckled belt with nothing hanging from it, soft black ankle boots with gilt trim",
+"clothingSubtype": "one-sleeved wrap top, stomach bare"
+},
+"splash": {
+"out": "a magenta silk wrap top crossing the chest above his bare, firm stomach, one long sleeve with a gilt cuff, the other arm bare with a gilt armband, tight black breeches, gilt-buckled belt, black ankle boots"
+},
+"sprites": {
+"who": "Dragonkin man, tall and athletic with broad shoulders, clear hard muscle and a bare flat stomach, wine-red scales, thick curved horns hung with gold hoops, short broad snout, spade-tipped tail.",
+"idle": "He strokes his hard, flat stomach with the scimitar's silk tassel, grinning with heavy-lidded eyes.",
+"celebrate": "He leans back and balances his scimitar flat on his firm stomach, arms flung wide, laughing.",
+"a": "He leans back, broad chest drawn away from a thrall locked in a small pillory, grinning cheekily.",
+"b": "He thrusts his broad chest against the pillory, arms flung wide, as the locked thrall jolts, laughing.",
+"windup": "He twists his whole broad frame away to the left, heavy scimitar drawn back high, grinning wickedly.",
+"attack": "He swings the scimitar flat to the right at full reach, silk tassel and tail whirling behind, roaring merrily."
+},
+"note": ""
+},
+"dragonkin-man/alchemy-5": {
+"id": "dragonkin-man/alchemy-5",
+"row": {
+"bodyText": "a tall, sheltering, athletic build, wide, steady shoulders made to lean on, a broad, solid chest, strong forearms firm from years of stirring, a trim waist and a flat, firm stomach, matt maroon scales with a tan chest and belly, a thick smooth maroon tail",
+"clothes": "a roomy caramel wool apothecary's coat to the knee with big square pockets and wide turned-back cuffs, closed over his broad chest and flat stomach with large milk-white buttons, a thick knitted red scarf wrapped twice round his neck, loose milk-white trousers and soft brown boots"
+},
+"splash": {},
+"sprites": {
+"who": "Dragonkin man, tall and athletic with wide shoulders, a broad firm chest and a flat stomach, maroon scales, short ivory horns, beard of tan spines, thick red scarf, steaming enamel kettle.",
+"rest": "He sleeps sitting on the ground, hugging the warm kettle to his broad chest, smiling.",
+"surprised": "He staggers back with his scarf blown across his eyes, coat buttons flying off his broad chest."
+},
+"note": ""
+},
+"dragonkin-man/animal-handling-3": {
+"id": "dragonkin-man/animal-handling-3",
+"row": {
+"bodyText": "a tall, outdoorsy scaled build, square shoulders and a strong back from hauling feed and wrestling lizards, a full, firm chest, well-cut arms, a flat, hard stomach and long, sturdy legs, bright lizard-green scales, a yellow chest and belly, a long lizard-green tail ridged like a crocodile's",
+"heightCm": 188
+},
+"splash": {},
+"sprites": {
+"who": "Tall, athletic dragonkin man with broad shoulders, hard clear muscle and a flat stomach, lizard-green scales, yellow jaw, short broad snout, wide straw hat, long khaki coat, ridged tail."
+},
+"note": ""
+},
+"dragonkin-man/smithing-4": {
+"id": "dragonkin-man/smithing-4",
+"row": {
+"bodyText": "a lean, rawboned craftsman's build, narrow hips and a tight, flat waist, a spare, hard scaled chest, ropy shoulders and long, sinewy forearms strong from the file; dull bronze-green scales, a smooth tan chest and stomach, a bronze-green tail with thorny spikes",
+"clothes": "a short-sleeved brown leather work shirt, high at the neck, with a wide oval window criss-crossed by lock-brass lacing that bares his flat tan stomach, its hem ending at the waist, snug violet-blue wool trousers, a brown belt with a square lock-brass buckle and nothing hanging from it, brown leather wrist cuffs, heavy brown boots"
+},
+"splash": {
+"out": "a short-sleeved brown leather work shirt high at the neck, a brass-laced oval window baring his flat stomach, snug violet-blue wool trousers, brown belt with square brass buckle, leather cuffs, heavy brown boots",
+"look": "thick faceted bronze horns close along the skull, low knobbly crown ridge, short broad snout, smooth head with no ears, dull bronze-green scales, tan jaw and stomach, no hair, orange eyes"
+},
+"sprites": {
+"who": "Dragonkin man, lean and sinewy with long limbs and a flat stomach, with dull bronze-green scales, thick bronze horns, a short broad snout, a thorny tail and a small iron strongbox.",
+"idle": "He hugs his strongbox against his flat stomach, its key clamped between his teeth, scowling suspiciously.",
+"torn": "the leather shirt split wide open over the stomach, one trouser leg ripped at the thigh"
+},
+"note": ""
+}
+}

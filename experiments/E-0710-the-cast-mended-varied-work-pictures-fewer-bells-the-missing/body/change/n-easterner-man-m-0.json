@@ -1,0 +1,138 @@
+{
+"easterner-man/lightning-3": {
+"id": "easterner-man/lightning-3",
+"row": {
+"bodyText": "slim and wiry, all tight, hard muscle like well-wound kite line, a taut ridged stomach, long sinewy arms and a strong grip, long springy legs, light tan skin bare from the collar to the waist",
+"face": "a Korean face with light tan skin, a wide strong jaw, lean cheeks, high broad cheekbones, bright single-lidded brown eyes, a broad straight nose and thick expressive brows, clean-shaven; long glossy black hair swept back from the forehead and tied low behind the neck with a red silk cord",
+"clothes": "short oiled thunder-purple rain cape fastened at the collar and falling behind the shoulders to the mid-back, bare chest and bare taut stomach, kite-red cloth wraps from wrist to mid-forearm, fitted sky-blue wool breeches, a plain flat red belt with nothing hanging from it, soft purple knee boots"
+},
+"splash": {
+"out": "a short thunder-purple rain cape flying behind his shoulders, bare chest and bare taut stomach, red cloth wrist wraps, fitted sky-blue breeches, a plain red belt, soft purple knee boots",
+"look": "Korean, light tan skin, lean cheeks, long glossy black hair swept back and tied low with a red cord, thick brows, bright brown eyes"
+},
+"sprites": {
+"who": "Korean man, slim and wiry with tight, hard muscle, long limbs and a bare taut stomach; low-tied long black hair, short purple rain cape, red-and-blue war kites.",
+"idle": "He proudly holds one war kite up above his head, chest out, chin high, smiling.",
+"rest": "He naps on his back with knees up, a war kite spread over his stomach as a blanket."
+},
+"note": ""
+},
+"easterner-man/frost-4": {
+"id": "easterner-man/frost-4",
+"row": {
+"bodyText": "a slim, poised courtier's figure with a graceful straight back, a smooth flat chest, a narrow waist, long slender legs and elegant, unhurried hands; fair, even skin",
+"clothes": "a long pale envoy-blue officer's coat with a crossed kimono-style collar, fitted over the chest and waist, looped white cords from shoulder to breast, a broad silver sash, midnight-plum collar lining and cuffs, slim midnight-plum trousers, white gloves, tall polished black boots; fully covered, the slender build clear under the cut"
+},
+"splash": {},
+"sprites": {
+"who": "Japanese man, slender and graceful with a narrow waist and long legs, pale blue-grey side-parted hair in a short nape tail, long pale blue officer's coat, silver sash, white gloves."
+},
+"note": ""
+},
+"easterner-man/holy-3": {
+"id": "easterner-man/holy-3",
+"row": {
+"bodyText": "tall, willowy stage dancer's body, a long proud neck, smooth flat chest and stomach, a supple narrow waist, slim arms that carry every gesture to the fingertips, sweeping long legs, fair skin"
+},
+"splash": {},
+"sprites": {
+"who": "Tall, slender, long-legged Chinese man, long glossy black half-tied hair, low gold crown, floor-length violet stage robe with huge coral-lined sleeves, two round bronze mirrors"
+},
+"note": ""
+},
+"easterner-man/two-handed-graceful-1": {
+"id": "easterner-man/two-handed-graceful-1",
+"row": {
+"bodyText": "tall, slim build with the quiet grace of a drawn brushstroke, fair skin, a smooth flat chest, a narrow waist, slim steady arms, long legs and beautiful long-fingered hands",
+"face": "a Korean face, fair skin, a fine straight nose, high smooth cheekbones, a delicate tapered jaw, single-lidded still dark brown eyes under straight black brows, long black hair loosely tied low with a few strands loose at the temples, clean-shaven"
+},
+"splash": {
+"look": "fair skin, delicate tapered clean-shaven jaw, long black hair tied low with loose strands at the temples, still dark brown eyes, straight black brows"
+},
+"sprites": {
+"who": "Korean man, tall, slender and graceful with a narrow waist, long black hair tied low, faded-indigo overcoat, long black sheathed sword chained to his wrist"
+},
+"note": ""
+},
+"easterner-man/artistry-4": {
+"id": "easterner-man/artistry-4",
+"row": {
+"bodyText": "tall, slim and softly graceful, with gently sloping shoulders, a smooth flat chest and stomach, a slight waist, long legs, light nimble flute-player's fingers and fair skin flushed pink at the collarbones"
+},
+"splash": {},
+"sprites": {
+"who": "Korean man, tall and slender with a narrow waist and slim arms, soft ear-length chestnut hair, blushing cheeks, open apricot jacket, full sky-blue trousers, long bamboo flute"
+},
+"note": ""
+},
+"easterner-man/fae-4": {
+"id": "easterner-man/fae-4",
+"row": {
+"bodyText": "tall and lissom as a young birch, with a smooth, flat, fair-skinned chest and stomach, slim shoulders, a very narrow waist, slender wrists, refined hands and long, elegant legs"
+},
+"splash": {},
+"sprites": {
+"who": "Japanese man, slender and long-legged with a very narrow waist, swept-back dark brown hair, clouded silver left eye, long deep-green coat with a pink sash, rolled vellum bargains"
+},
+"note": ""
+},
+"easterner-man/firearm-3": {
+"id": "easterner-man/firearm-3",
+"row": {
+"bodyText": "tall, athletic harbour-swimmer's build with broad shoulders, a firm deep chest, clear hard muscle down the arms, a flat firm stomach and strong legs, light tan skin",
+"heightCm": 186,
+"face": "a Chinese face with light tan skin, a broad square shape, firm cheeks, a wide soft nose and a neat, full black beard; welcoming brown eyes under thick relaxed brows; short wavy black hair pushed off the forehead",
+"clothes": "a snug harbour-blue wool waistcoat with its brass buttons pulling over the broad chest, a biscuit linen shirt open at the throat with sleeves rolled tight above the elbows, a tarred-brown leather belt, fitted tarred-brown knee breeches, biscuit stockings and sturdy brown buckled shoes",
+"clothingSubtype": "shirt and waistcoat straining over the chest"
+},
+"splash": {
+"out": "a snug blue wool waistcoat with brass buttons tight over the broad chest, a cream linen shirt open at the throat with rolled sleeves, brown belt, fitted brown knee breeches, cream stockings, brown buckled shoes",
+"look": "light tan skin, short wavy black hair pushed off the forehead, neat full black beard, warm brown eyes, thick relaxed brows, firm cheeks"
+},
+"sprites": {
+"who": "Chinese man, tall and athletic with broad shoulders and a flat firm stomach, known by his full black beard, tight blue waistcoat and short polished musket",
+"rest": "He naps curled on his side, shoeless, stockinged toes poking out, smiling contentedly.",
+"talk": "He tips an imaginary cap and leans forward from the waist, asking a warm, curious question.",
+"torn": "waistcoat burst open down the front, shirt split over the chest, one breeches leg ripped",
+"celebrate": "He hoists a string of bright signal pennants overhead with both hands, laughing with his whole chest.",
+"windup": "He leans far back to the left, chest pushed out, the musket raised behind his head like a club.",
+"attack": "He charges shoulder first to the right and slams the musket butt down at full reach, roaring."
+},
+"note": "Height raised from 179 to 186 for the tall hunk build."
+},
+"easterner-man/elemental-2": {
+"id": "easterner-man/elemental-2",
+"row": {
+"bodyText": "tall and powerfully athletic, light tan skin, wide shoulders and a hard sculpted chest from years at the wheel, a flat stomach firm as fired clay, corded forearms and strong broad hands",
+"heightCm": 184,
+"face": "a mature-looking Japanese face with light tan skin, firm cheeks, a broad nose and laugh lines; narrow warm brown eyes under heavy brows; short greying black hair under a knotted celadon headcloth, salt-and-pepper stubble on a wide jaw",
+"clothes": "a tight cobalt-blue knit shirt streaked with wet clay, stretched over his chest, arms and flat stomach; a long clay-brown hide potter's apron split down the middle into two leg panels; forearms bound in celadon cloth strips; close grey leggings and split-toed work boots",
+"clothingSubtype": "shirt straining over the arms and chest"
+},
+"splash": {},
+"sprites": {
+"who": "Japanese man, tall and athletic with broad shoulders, hard muscle and a flat stomach, knotted pale green headcloth, greying stubble, long clay-brown split apron, strong corded forearms",
+"rest": "He snores on his back, knees bent, hands on his flat stomach, headcloth pulled over his eyes.",
+"torn": "blue shirt burst open over chest and stomach, one sleeve ripped off"
+},
+"note": "Height raised from 176 to 184 for the tall hunk build."
+},
+"easterner-man/negotiation-3": {
+"id": "easterner-man/negotiation-3",
+"row": {
+"bodyText": "tall showman's physique made to be looked at, broad proud shoulders, round hard biceps, a strong swelling chest, a flat stomach with crisp, clear abs and a firm waist, light tan skin",
+"heightCm": 188,
+"face": "a Chinese face with light tan skin, firm ruddy cheeks, a broad rounded nose and a strong wide jaw; merry brown eyes with laugh lines at the corners; a glossy black moustache curled up at the ends; black hair in a thick, shining braid looped up behind his head; one bright gold fang in his grin",
+"clothes": "a cropped royal violet silk jacket patterned with tangerine paw-and-flower roundels, buttoned across the chest with big tangerine knots and ending at the ribs, short wide flared sleeves lined in tangerine, his flat muscular stomach fully bare, wide mint silk trousers sitting low on the waist on a tangerine cord with small brass discs at one hip, soft violet shoes with curled toes",
+"clothingSubtype": "cropped buttoned jacket, bare flat stomach"
+},
+"splash": {
+"out": "a cropped royal violet silk jacket with tangerine roundels, buttoned across the chest, short bell-shaped sleeves, flat muscular bare stomach, wide mint silk trousers on a tangerine cord, violet shoes with curled toes"
+},
+"sprites": {
+"who": "Chinese man, tall and athletic with broad shoulders and a flat, muscular bare stomach, curled black moustache, thick looped-up braid, cropped violet silk jacket, wide mint trousers, curled-toe shoes.",
+"rest": "He snores on his back, knees drawn up, chest high, his head on a silk bolt."
+},
+"note": "Height raised from 180 to 188 for the tall hunk build."
+}
+}

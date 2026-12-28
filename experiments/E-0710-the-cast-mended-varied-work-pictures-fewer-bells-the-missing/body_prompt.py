@@ -3,7 +3,7 @@ import json,sys,os,re,glob
 ids=json.load(open(sys.argv[1])); PRE=sys.argv[2] if len(sys.argv)>2 else 'body-'; ME_=os.path.dirname(os.path.abspath(__file__)); F=json.load(open(ME_+'/body/final.json'))['change']
 src=open(ME_+'/pilot.py').read(); cut=src.index("if C == 'splash':"); sys.argv=['pilot.py','none']; exec(src[:cut])
 MN=json.load(open(ME_+'/mature20/rows/new.json')); MS={i:x for f in sorted(glob.glob(ME_+'/mature20/splash/*.json')) for i,x in J(f).items()}
-BODY={'thick':'a thick build: full strong thighs, wide hips, a clear waist, a flat stomach','mature':'a mature build','slender':'a slim, slender build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs','lean':'a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest, long limbs','chubby':'a chubby build: a big soft belly, full cheeks, little visible muscle'}
+BODY={'thick':'a thick build: full strong thighs, wide hips, a clear waist, a flat stomach','mature':'a mature build','slender':'a slender bishounen build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs','lean':'a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest, long limbs','chubby':'a chubby build: a big soft belly, full cheeks, little visible muscle'}
 import contextlib,io
 S=load('sp7',W7+'/splash.py'); S.H=ME; os.makedirs(ME+'/raw/lines',exist_ok=True); MODS={}; bad=[]
 hide=lambda x:{k:v.replace('leather','hide') if isinstance(v,str) else v for k,v in x.items()}

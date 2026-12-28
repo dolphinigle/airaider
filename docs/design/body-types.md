@@ -37,7 +37,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 | **Burly** (`bear`) | Huge and heavy: barrel chest, thick arms, soft middle, often hairy. | Broad and soft over strength; less cut than Beefy. | "a huge bear build: a broad barrel chest, thick arms, a heavy soft middle" |
 | **Chubby** | Soft and round: a big soft belly, full cheeks. | Hardly any muscle to see. | "a chubby build: a big soft belly, full cheeks, little visible muscle" |
 | **Lean** | Slim and wiry: tight muscle, long limbs. | Thin but hard. A Slender man is smoother. | "a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest, long limbs" |
-| **Slender** | Slim and graceful: long legs, narrow waist, a dancer's light muscle. | Elegant, not wiry. | "a slim, slender build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs" |
+| **Slender** | The bishounen: a beautiful, graceful man, slim and long-legged, with a narrow waist and a fine face. | Princely and smooth, never wiry. Mostly elves and humans. | "a slender bishounen build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs" |
 | **Mature** | An older man, forties to fifties, solid and strong. | His face shows it: lines, grey hair or beard. | "a mature build: an older, solid, strong body" |
 
 Rules that stay in [unit-art.md](unit-art.md): the mix by race, body hair, the bulge, heights, no mature catkin or wolfkin men and very few mature dragonkin men. Women have no such limit.

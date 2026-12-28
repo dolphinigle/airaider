@@ -26,7 +26,7 @@ MO=[('hunk','Hunk','Tall and athletic: hard muscle, abs, narrow waist.','Big, bu
 ('bear','Burly','Huge and heavy: barrel chest, thick arms, soft middle, often hairy.','Broad and soft over strength; less cut than Beefy.','a huge bear build: a broad barrel chest, thick arms, a heavy soft middle'),
 ('chubby','Chubby','Soft and round: a big soft belly, full cheeks.','Hardly any muscle to see.','a chubby build: a big soft belly, full cheeks, little visible muscle'),
 ('lean','Lean','Slim and wiry: tight muscle, long limbs.','Thin but hard. A Slender man is smoother.','a thin, wiry build: narrow shoulders, thin sinewy arms, a flat chest, long limbs'),
-('slender','Slender','Slim and graceful: long legs, narrow waist, a dancer\'s light muscle.','Elegant, not wiry.','a slim, slender build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs'),
+('slender','Slender','The bishounen: a beautiful, graceful man, slim and long-legged, with a narrow waist and a fine face.','Princely and smooth, never wiry. Mostly elves and humans.','a slender bishounen build: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs'),
 ('mature','Mature','An older man, forties to fifties, solid and strong.','His face shows it: lines, grey hair or beard.','a mature build: an older, solid, strong body')]
 ORD={'woman':['curvy','slender','voluptuous','thick','plump','toned','muscular','athletic','mature'],'man':[m[0] for m in MO]}; cnt={}
 _f=json.load(open('body/final.json')); FN={**_f['label'],**{i:x['body'] for i,x in _f['change'].items()}}
@@ -36,14 +36,12 @@ for g in('woman','man'):
         if g=='woman':   # the designer's shares, 2026-12-29: curvy, slender, voluptuous as before; Athletic is 1% Muscular, the rest Toned; the old Thick is 1% Plump, the rest Thick; Mature are 20 new mercs. Thick and Plump: thick-split.json
             o=round(.01*len(w)); add=12 if k=='merc' else 8   # 20 NEW mature women, nobody replaced ("just ADD a few instead of replacing. like add 20 spread across"; "mature women should be split, the percentage is for both merc/thrall")
             n=collections.Counter(FN.get(i,R[i]['body']) for i in w); n['mature']=add   # as chosen: body/final.json
-        if g=='man':   # the designer, 2026-12-29: "beefy, burly, lean, slender should all just have equal %."; WHO moves: body/final.json
-            T3=['musclegut','bear','lean','slender']; s=sum(n[x] for x in T3)
-            for q,x in enumerate(T3): n[x]=s//4+(q<s%4)
-            d=round(.02*len(w))-n['chubby']; n['chubby']+=d; n['hunk']-=d   # "increase chubby to 2%. take it from hunk"
+        if g=='man':   # the designer, 2026-12-29: "ok just make it 4.8%" for Slender; "1% put back to hunk" "so that hunk one doesnt change"
+            n=collections.Counter(FN.get(i,R[i]['body']) for i in w)   # as chosen (slender_pick.py, hunk_fix.py): Slender 4.8%, Hunk as before, Beefy = Burly = Lean, Chubby 2%
         cnt[g,k]=(len(w),a,n); N2=sum(n.values()); assert N2==len(w)+({'merc':12,'thrall':8}[k] if g=='woman' else 0)
         print(g,k,len(w),{b:(a[b],n[b],round(100*n[b]/N2,1)) for b in ORD[g] if a[b] or n[b]})
 pc=lambda x,t:f'{100*x/t:.1f}%'
-MORE={}; EX=dict(woman=dict(mature=['southerner-woman/crafting-5','orc-woman/polearm-1'],toned=['orc-woman/two-handed-heavy-1','easterner-woman/bow-3'],muscular=['southerner-woman/intimidation-6','northerner-woman/nature-5'],thick=['orc-woman/fire-3','westerner-woman/mining-1']),man=dict(hunk=['wolfkin-man/two-handed-graceful-4','easterner-man/lore-2'],bara=['wolfkin-man/two-handed-heavy-5'],musclegut=['northerner-man/athletics-5','orc-man/smithing-5'],bear=['southerner-man/mining-3','northerner-man/crafting-1'])); r=random.Random(11); SK=('revealing','skimpy','skintight','body-hugging')
+MORE={}; EX=dict(woman=dict(mature=['southerner-woman/crafting-5','orc-woman/polearm-1'],toned=['orc-woman/two-handed-heavy-1','easterner-woman/bow-3'],muscular=['southerner-woman/intimidation-6','northerner-woman/nature-5'],thick=['orc-woman/fire-3','westerner-woman/mining-1']),man=dict(hunk=['wolfkin-man/two-handed-graceful-4','easterner-man/lore-2'],bara=['wolfkin-man/two-handed-heavy-5'],musclegut=['northerner-man/athletics-5','orc-man/smithing-5'],bear=['southerner-man/mining-3','northerner-man/crafting-1'],slender=['elf-man/animal-handling-1','easterner-man/two-handed-graceful-2'])); r=random.Random(11); SK=('revealing','skimpy','skintight','body-hugging')
 for g,T in(('woman',WO),('man',MO)):
     for b,*_ in T:
         c=[i for i in R if f'-{g}/' in i and '/thrall-' not in i and new.get(i,R[i]['body'])==b and splash(i) and any(s in str(R[i].get('clothingFamily')) for s in SK)]
@@ -120,7 +118,9 @@ Before, 179 mercs and 127 thralls were Athletic: gone, now Toned or Muscular (la
 
 {sh('man',MO)}
 
-Beefy, Burly, Lean and Slender have equal shares. Chubby is 2%, taken from Hunk.
+Changed by the designer later the same day: Slender is **4.8%** ("slender should lean heavily towards elves and humans, not orcs or dragonkins or the furries. slender is like bishounen after all."; "ok just make it 4.8%"), Hunk is what it always was ("1% put back to hunk"; "so that hunk one doesnt change"), Chubby 2%, and Beefy, Burly and Lean share the rest equally.
+
+**By people:** Slender men are nearly always elves and humans; make no new Slender orc, dragonkin, catkin or wolfkin. Lean men are mostly human too, "but the non humans can have too": about 7 in 10 are elves or humans.
 '''
 open('../../docs/design/body-shares.md','w').write(shares)
 json.dump({'read first':'docs/design/body-types.md','locked':'2026-12-29',**{g:{b:round(100*cnt[g,'merc'][2][b]/sum(cnt[g,'merc'][2].values()),1) for b,*_ in T} for g,T in(('woman',WO),('man',MO))}},open('../../docs/design/body-shares.json','w'),indent=1)

@@ -25,13 +25,15 @@ Before, 179 mercs and 127 thralls were Athletic: gone, now Toned or Muscular (la
 
 | Body | Key | Live A Hero | **Target share** | Mercs before | Mercs, target | Thralls before | Thralls, target |
 |---|---|---|---|---|---|---|---|
-| **Hunk** | `hunk` | 24% | **33.3%** | 629 | 604 | 448 | 432 |
+| **Hunk** | `hunk` | 24% | **34.7%** | 629 | 629 | 448 | 448 |
 | **Muscular** | `bara` | 24% | **31.3%** | 567 | 567 | 403 | 403 |
-| **Beefy** | `musclegut` | 22% | **7.3%** | 236 | 133 | 170 | 97 |
-| **Burly** | `bear` | 14% | **7.3%** | 142 | 132 | 102 | 96 |
+| **Beefy** | `musclegut` | 22% | **7.7%** | 236 | 139 | 170 | 103 |
+| **Burly** | `bear` | 14% | **7.7%** | 142 | 139 | 102 | 101 |
 | **Chubby** | `chubby` | 0 | **2.0%** | 11 | 36 | 10 | 26 |
-| **Lean** | `lean` | 6% | **7.3%** | 87 | 132 | 67 | 96 |
-| **Slender** | `slender` | 5% | **7.3%** | 64 | 132 | 46 | 96 |
+| **Lean** | `lean` | 6% | **7.7%** | 87 | 139 | 67 | 103 |
+| **Slender** | `slender` | 5% | **4.8%** | 64 | 87 | 46 | 62 |
 | **Mature** | `mature` | 6% | **4.3%** | 78 | 78 | 54 | 54 |
 
-Beefy, Burly, Lean and Slender have equal shares. Chubby is 2%, taken from Hunk.
+Changed by the designer later the same day: Slender is **4.8%** ("slender should lean heavily towards elves and humans, not orcs or dragonkins or the furries. slender is like bishounen after all."; "ok just make it 4.8%"), Hunk is what it always was ("1% put back to hunk"; "so that hunk one doesnt change"), Chubby 2%, and Beefy, Burly and Lean share the rest equally.
+
+**By people:** Slender men are nearly always elves and humans; make no new Slender orc, dragonkin, catkin or wolfkin. Lean men are mostly human too, "but the non humans can have too": about 7 in 10 are elves or humans.

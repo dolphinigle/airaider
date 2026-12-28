@@ -1,97 +1,32 @@
 [
 {
+"id": "westerner-man/crossbow-3",
+"field": "small pictures: who",
+"why": "Says \"long teal coat\", but clothes and big picture give a hip-length coat; also shows an iron cauldron lid that appears nowhere in his kit."
+},
+{
 "id": "catkin-man/thrall-alchemy-1",
 "field": "face",
-"why": "Broken list: \"a brick-pink nose, cheeks, upright rounded ears\"; \"cheeks\" has no description and says nothing."
+"why": "Broken English: \"a brick-pink nose, cheeks, upright rounded ears\" leaves \"cheeks\" with no description, so it says nothing."
 },
 {
-"id": "catkin-woman/two-handed-heavy-2",
-"field": "clothes, big picture: out",
-"why": "Clothes give scorched ash-grey plate, ember-orange cloak and black skirt; the picture gives matt black plate, tawny fur mantle and crimson skirt."
-},
-{
-"id": "elf-man/smithing-5",
-"field": "face",
-"why": "\"Smooth-cheeked face\" contradicts the \"short full dark brown beard\" in the same line."
-},
-{
-"id": "northerner-man/roguery-1",
-"field": "bodyText",
-"why": "\"A flat stomach that sways with every step\" makes no sense; a flat, slender stomach cannot sway. Hips or waist would."
-},
-{
-"id": "orc-man/single-weapon-2",
-"field": "clothes, big picture: out",
-"why": "Clothes give a wide-sleeved robe worn open and a great turban; the picture gives silk draped over one shoulder and no turban."
+"id": "dragonkin-man/thrall-leadership-4",
+"field": "big picture: out",
+"why": "Says \"round belly\", but the body type is a hunk with no belly, and bodyText and clothes give a flat, firm stomach."
 },
 {
 "id": "dragonkin-man/thrall-ranged-unorthodox-1",
-"field": "bodyText, look, small pictures: who",
-"why": "Tail contradicts itself: bodyText gives a long tail with a low leaf-shaped crest, while both picture texts give a leaf-shaped tip."
+"field": "bodyText, big picture.look, small pictures: who",
+"why": "Tail has a low leaf-shaped crest in bodyText, but a leaf-shaped tip in both picture lines."
 },
 {
-"id": "northerner-man/thrall-magic-unorthodox-2",
-"field": "bodyText",
-"why": "Body line contradicts itself: \"a light, smooth chest\", then \"light ginger hair on the chest\"."
+"id": "dragonkin-man/thrall-ranged-unorthodox-1",
+"field": "clothes, big picture.out",
+"why": "Picture outfit adds a pressed flower in a glass locket that the clothes and kit lines never mention."
 },
 {
-"id": "catkin-man/magic-unorthodox-1",
-"field": "bodyText",
-"why": "\"long legs to sit a listener beside\" is broken English and gives no clear picture of his legs."
-},
-{
-"id": "catkin-man/magic-unorthodox-1",
-"field": "bodyText, big picture look",
-"why": "Stomach colour contradicts itself: bodyText gives a cream furry chest and belly, but the big picture look says \"brown-gold stomach\"."
-},
-{
-"id": "easterner-woman/faith-2",
-"field": "big picture.pose",
-"why": "She swings a heavy iron bell, but her kit and small picture give her a cauldron lid-shield and ladle; no bell belongs to her."
-},
-{
-"id": "orc-man/survival-2",
-"field": "big picture",
-"why": "Shows a marsh frog-catcher with net and frog-green bib top, contradicting the dungeon delver's name, story, hide jerkin, hat, treasure sack and lantern pole."
-},
-{
-"id": "southerner-man/frost-1",
-"field": "bodyText",
-"why": "Says chest and belly are bare \"under the drape\", but he wears no drape; his clothes are a keyhole tunic and a one-shoulder half-cape."
-},
-{
-"id": "dragonkin-man/thrall-fae-1",
-"field": "bodyText, big picture: look",
-"why": "bodyText gives the tail a plum fur tuft; the big picture look gives it a plain rounded tip."
-},
-{
-"id": "orc-man/thrall-animal-handling-3",
-"field": "big picture: out, small pictures: who",
-"why": "Neck cord holds a small brass cowbell in one line and a small carved wooden cow in the other; clothes mentions neither."
-},
-{
-"id": "orc-man/thrall-magic-2",
-"field": "small pictures: who",
-"why": "Gives him a rawhide chest harness, but clothes and big picture both say his chest is bare."
-},
-{
-"id": "southerner-man/thrall-melee-natural-or-beast-1",
-"field": "small pictures: who",
-"why": "The line is blank, so it says nothing about his body; the big picture is empty too."
-},
-{
-"id": "catkin-man/dual-wield-4",
-"field": "face",
-"why": "Broken English: \"a pink nose, cheeks, a strong blunt jaw\" leaves a bare \"cheeks\" with its describing word missing."
-},
-{
-"id": "southerner-man/melee-unorthodox-3",
-"field": "face",
-"why": "\"Hollowed cheeks\" (and \"hollow cheeks\" in the big picture look) reads gaunt, against a slender type that is smooth and never bony."
-},
-{
-"id": "westerner-man/dark-4",
-"field": "big picture: pose",
-"why": "He swings a \"silver bell\", but his kit and small picture give him a silver watchman's ratchet; the gear contradicts itself."
+"id": "southerner-man/animal-companion-1",
+"field": "clothes",
+"why": "Shirt is tight, tucked in and lies close over chest and flat stomach, yet he carries a mongoose inside it; there is no room."
 }
 ]
