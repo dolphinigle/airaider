@@ -4,5 +4,5 @@ for f in glob.glob('mock/play/*') + ['raw/page/data.js', 'raw/page/mw.woff2'] + 
 for f in glob.glob('raw/page/i/*'):
     if not re.search(r'/(h-embassy|pen|back|mark-\w+)\.webp', f): shutil.copy(f, O + 'i/')
 shutil.copytree('raw/page/m', O + 's'); os.makedirs(O + 'art'); from PIL import Image
-for f in ('merc-side-2', 'merc-top-2'): Image.open(f'raw/pics/{f}.png').convert('RGB').save(O + f'art/{f}.webp', quality=92, method=5)
+for f in ('merc-left-2', 'merc-side-2', 'merc-top-2'): Image.open(f'raw/pics/{f}.png').convert('RGB').save(O + f'art/{f}.webp', quality=92, method=5)
 print(len(glob.glob(O + 'i/*')), 'files', sum(os.path.getsize(f) for f in glob.glob(O + '**', recursive=True) if os.path.isfile(f)) >> 10, 'KB')
