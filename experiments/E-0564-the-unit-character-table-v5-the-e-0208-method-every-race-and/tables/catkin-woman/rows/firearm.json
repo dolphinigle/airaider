@@ -76,9 +76,9 @@
   "group": "firearm",
   "job": "Firearm (Ranged fighting style)",
   "id": "firearm-3",
-  "name": "Catkin pearl-pistol duellist",
+  "name": "Catkin pearl-pistol highwaywoman",
   "archetypeFamily": "brat",
-  "twist": "A bragging catkin who fires paired pearl pistols and expects payment for the privilege.",
+  "twist": "A bragging catkin highwaywoman in a half mask and wide hat who robs coaches with paired pearl pistols and expects to be thanked.",
   "personality": "smug, spoiled, sharp-tongued, bold, skilled",
   "expression": "a smug half-smile, one brow raised, a small fang showing",
   "face": "a pretty, sharp-chinned adult face with light brown skin, arched silver brows, a small upturned nose and glossy rose lips with one small fang showing; upswept lilac eyes with slit pupils and a fine dark line along the lids; long silver-pink hair gathered into a sleek side ponytail over one shoulder; silver cat ears with dark grey spots and small pearl earrings",
@@ -87,9 +87,13 @@
   "mark": "",
   "heightCm": 162,
   "clothingFamily": "skintight",
-  "clothingSubtype": "satin corset jacket with fitted breeches and thigh boots",
-  "clothes": "a lilac satin corset jacket, boned and laced up the front, with a square neckline, long tight sleeves and a short pointed peplum; pearl-white breeches fitted close to the leg, deep teal suede thigh boots with turned-down tops and a matching narrow teal pistol belt; her collarbones and upper chest show",
+  "clothingSubtype": "highwaywoman's riding coat over satin corset and fitted breeches",
+  "clothes": "a long deep teal riding coat with a nipped waist, broad turned-back cuffs and a flared skirt, worn open over a lilac satin corset laced up the front with a square neckline; tight pearl-white breeches, high black thigh boots with turned-down tops; a lilac satin half mask around the eyes and a wide teal cocked hat with a pearl-white plume; her collarbones and upper chest show",
   "palette": [
+   [
+    "deep teal",
+    "#0c5f5f"
+   ],
    [
     "lilac satin",
     "#cba3ef"
@@ -97,13 +101,9 @@
    [
     "pearl white",
     "#fbf7ff"
-   ],
-   [
-    "deep teal",
-    "#0c5f5f"
    ]
   ],
-  "kit": "a matched pair of slim flintlock pistols with pearl handles and silver-chased barrels, with twin deep teal holsters on her belt",
+  "kit": "a matched pair of slim flintlock pistols with pearl handles and silver-chased barrels, twin black holsters on a narrow belt",
   "variant": "twin pearl-handled flintlocks",
   "work": "Negotiation: haggles over contract fees and sells the company's spoils at the trading post"
  },

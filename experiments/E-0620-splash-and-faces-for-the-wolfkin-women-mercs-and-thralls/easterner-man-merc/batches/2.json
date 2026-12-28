@@ -39,22 +39,23 @@
  },
  {
   "id": "dark-4",
-  "plan": "Slumped on an ore cart, ignoring his own omen",
+  "plan": "Wearily shaking hands on his fourth demon pact",
   "kind": "attitude",
-  "shape": "sit",
-  "low": true,
+  "shape": "power stance",
+  "low": false,
   "eyes": "viewer",
-  "pose": "He sits slumped on an ore cart, chin on fist, ignoring the smoke skull rising behind him, his tired stare on the viewer.",
-  "place": "Late at night, deep in a timbered mine tunnel lit by oil lamps.",
-  "out": "rusted iron plates strapped over chest, one shoulder and both thighs, a heavy chain collar, torn black wraps on waist and arms, bare upper arms, green rags at the belt, black trousers, iron-capped boots",
-  "kit": "black and sickly green curse-smoke seeping from his collar chain",
-  "look": "fair, sallow skin, long uneven grey-brown hair in rough strands past the collarbones, heavy-lidded green eyes with dark rings, clean-shaven",
+  "pose": "He wearily shakes a huge shadowy demon hand rising from a ring of green fire, his flat, tired eyes on the viewer.",
+  "place": "At midnight, in thin fog, at a lonely crossroads on a bare moor.",
+  "out": "a floor-length ash-grey sleeveless coat with a ragged hem, open over his bare chest, a heavy iron chain collar, plum forearm wraps, a wide plum sash, loose charcoal trousers, iron-capped boots",
+  "kit": "a green fireball with a round pact mark inside",
+  "look": "fair, slightly sallow skin, long uneven dull grey-brown hair past the collarbones, heavy-lidded tired green eyes with dark rings beneath",
   "faces": [
-   "head lolling, eyes tired and flat",
-   "cheek dented by one dry dimple",
-   "dry glare under ruffled fringe",
-   "one brow up, mid-yawn"
-  ]
+   "a flat, tired stare",
+   "a faint, wry mouth pull",
+   "a cold, dead-eyed glare",
+   "one slow, unimpressed blink"
+  ],
+  "ears": ""
  },
  {
   "id": "elemental-1",

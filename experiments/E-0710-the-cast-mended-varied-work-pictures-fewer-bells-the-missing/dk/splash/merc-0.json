@@ -1,0 +1,122 @@
+{
+"westerner-man/two-handed-heavy-1": {
+"id": "westerner-man/two-handed-heavy-1",
+"plan": "Standing guard forever at the gate he shut",
+"kind": "attitude",
+"shape": "power stance",
+"low": false,
+"eyes": "viewer",
+"pose": "He stands huge behind his planted greatsword, both hands on it, his unreadable face turned to the viewer, eyes on the viewer.",
+"place": "On a moonless, misty night, before the shut iron-bound gate of a dead city.",
+"out": "massive black full plate with bronze-green edges, closed over chest and belly, a barred gate embossed on the breastplate, green light in its seams, an open-faced black great helm with raised visor, a long tattered black cloak",
+"kit": "an enormous black greatsword, its runes burning pale green ghost fire",
+"look": "fair skin, short black hair brushed back, a dense black beard trimmed square, deep-set steady grey eyes under thick straight brows",
+"faces": [
+"a level, stony stare",
+"grey eyes softening, mouth shut",
+"brows sinking, jaw locked hard",
+"a frozen, unblinking stare"
+],
+"ears": ""
+},
+"southerner-man/weapon-and-shield-2": {
+"id": "southerner-man/weapon-and-shield-2",
+"plan": "Stopping the wave that once drowned his kingdom",
+"kind": "movement",
+"shape": "brace or block",
+"low": false,
+"eyes": "viewer",
+"pose": "He stops a huge breaking wave with his burning shield, sword ready, his calm face and eyes on the viewer.",
+"place": "On a stormy night, on the flooded stone steps of a sunken Indian palace.",
+"out": "a knee-length dark mail coat with short sleeves, silver mirror plates closed over chest and belly, a spiked, domed silver helmet with a mail curtain and open face, a wide sea-teal silk sash, dark trousers, silver shin guards",
+"kit": "a broad khanda sword and round steel shield, runes burning violet",
+"look": "deep warm brown skin, short neat black hair, a full close-trimmed black beard, dark brown eyes under thick level brows",
+"faces": [
+"a cool, blank calm",
+"the faintest warmth around the eyes",
+"an icy, narrowed stare",
+"one slow, startled blink"
+],
+"ears": ""
+},
+"easterner-man/two-handed-heavy-3": {
+"id": "easterner-man/two-handed-heavy-3",
+"plan": "Splitting his hated master's throne, still looking bored",
+"kind": "movement",
+"shape": "overhead",
+"low": false,
+"eyes": "viewer",
+"pose": "He brings his great axe down through a gilded throne, embers flying, his bored smirk and one eye on the viewer.",
+"place": "At smoky dusk, in a burnt Korean throne hall with charred red pillars.",
+"out": "a long coat of soot-black iron plates laced in charred red cord, closed over chest and belly, layered shoulder guards, a ragged ash-grey half cape, a plain iron browband, dark padded trousers, iron-plated boots, a few plate edges glowing like embers",
+"kit": "a broad black great axe, its cracked runes smouldering ember-red",
+"look": "fair skin, shaggy dark grey hair round his ears, an unshaven jaw, one brown eye, the right eye scarred shut under an old healed cut",
+"faces": [
+"a flat, one-eyed bored look",
+"a dry, crooked smirk",
+"bared teeth, a burning glare",
+"smirk gone, eye wide open"
+],
+"ears": ""
+},
+"catkin-woman/weapon-and-shield-3": {
+"id": "catkin-woman/weapon-and-shield-3",
+"plan": "Kneeling in the poisoned court, awaiting your orders",
+"kind": "quiet",
+"shape": "kneel or crouch",
+"low": true,
+"eyes": "viewer",
+"pose": "She kneels on one knee behind her upright sword, awaiting an order, her earnest face turned up, eyes on the viewer.",
+"place": "By cold moonlight, in a cobwebbed castle banquet hall with toppled goblets on long tables.",
+"out": "frost-white plate armour closed over chest and belly up to a high steel gorget, a silver livery chain, a narrow silver half-helm, a deep-wine velvet skirt split over white plate leg armour, a short wine velvet cape, pointed steel shoes",
+"kit": "a slender sword burning bone-white, a white shield with a wine-red goblet",
+"look": "warm tawny skin, glossy dark brown hair cut sharp and straight at the jaw, dark gold slit-pupilled eyes, tortoiseshell cat ears in black, ginger and cream",
+"faces": [
+"an earnest gaze, ears upright",
+"a proud glow, chin lifted",
+"ears flat, a loyal glare",
+"round gold eyes, ears back"
+],
+"ears": ""
+},
+"orc-woman/dual-wield-4": {
+"id": "orc-woman/dual-wield-4",
+"plan": "Bursting from the grave beside her buried clan",
+"kind": "movement",
+"shape": "leap",
+"low": false,
+"eyes": "viewer",
+"pose": "She bursts up out of the grave earth, sword and axe flung wide, her calm face and eyes on the viewer.",
+"place": "At dusk, under a dark yellow sky, among grassy burial mounds on a bare moor.",
+"out": "a sleeveless cuirass of black iron bands closed over chest and belly to the throat, a rounded iron half-helm with bone cheek plates, iron bracers, a belt of carved bone tokens, a long ragged peat-brown wool skirt over black leggings, iron-capped fur boots",
+"kit": "a notched black sword and a bearded axe, runes burning sulphur-yellow",
+"look": "dark moss-green skin, dark red hair centre-parted into twin long war braids bound with copper wire, grey-green eyes, long smooth tusks capped with copper bands",
+"faces": [
+"a calm, heavy-lidded gaze",
+"a small smile round the tusks",
+"tusks thrust forward, brows low",
+"lips parted, brows raised in grief"
+],
+"ears": ""
+},
+"dragonkin-woman/single-weapon-2": {
+"id": "dragonkin-woman/single-weapon-2",
+"plan": "Dead for years, still cheerfully on patrol",
+"kind": "attitude",
+"shape": "walk",
+"low": false,
+"eyes": "viewer",
+"pose": "She marches along on patrol, her hammer on her shoulder, saluting with a bright smile, her face and eyes on the viewer.",
+"place": "At frosty blue dawn, on an old cobbled road past a ruined watchtower.",
+"out": "blue-black half-plate closed over chest and belly, a dark quilted coat, frost-rimmed shoulder plates, a wide-brimmed steel kettle helmet, a short midnight-blue hooded cape with a tower badge, a frayed dandelion-yellow sash, padded dark breeches, steel-shinned boots",
+"kit": "a square-headed war hammer, its runes burning cold blue ghost fire",
+"look": "peach skin with warm cheeks, orange-brown hair in one long braid down the back with short loose strands at the forehead, hazel eyes, tawny horns curving back",
+"faces": [
+"a bright, ready look",
+"a beaming, rosy-cheeked grin",
+"puffed cheeks, a determined frown",
+"mouth open, hazel eyes huge"
+],
+"ears": ""
+}
+}

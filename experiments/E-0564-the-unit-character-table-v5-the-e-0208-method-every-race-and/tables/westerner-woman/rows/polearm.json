@@ -82,9 +82,9 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-3",
-  "name": "European flower-glaive guardian",
+  "name": "European gentle-lantern reaper",
   "archetypeFamily": "sweetheart",
-  "twist": "A gentle European who guards the wounded with a flower-bladed glaive and a soft word.",
+  "twist": "A gentle European reaper with a pale lantern who sits beside the dying and speaks softly before her great scythe falls.",
   "personality": "gentle, devoted, patient, quietly brave",
   "expression": "a soft, reassuring smile",
   "face": "a European face with rosy ivory skin, a soft heart shape, full cheeks, a small rounded nose and full pink lips; soft green eyes under light brows; honey-blonde hair in long loose waves with a few small braids falling among them",
@@ -93,24 +93,24 @@
   "mark": "",
   "heightCm": 171,
   "clothingFamily": "revealing",
-  "clothingSubtype": "deep-necked leaf-panel tabard over slim trousers",
-  "clothes": "a calf-length rose-white silk tabard sewn in long overlapping leaf-shaped panels, with a deep V neckline over a firm leaf-jade inner band, open down both sides from shoulder to hem and held at the waist by a slim belt of silver leaf links, slim leaf-jade trousers, silver leaf armlets on bare arms and soft rose-white ankle boots; cleavage, arms and the sides of the waist show",
+  "clothingSubtype": "deep-necked gown with a slit under a hooded cape",
+  "clothes": "a soft black velvet hood and short shoulder cape lined in rose white, her honey-blonde waves spilling out of it, over a fitted floor-length rose-white gown with a deep V neckline above a firm black laced bodice, long sheer black sleeves, a mid-thigh slit on one side, a slim silver belt, black stockings and black heeled ankle boots",
   "palette": [
+   [
+    "velvet black",
+    "#26222b"
+   ],
    [
     "rose white",
     "#fbe4e4"
    ],
    [
-    "leaf jade",
-    "#5fa583"
-   ],
-   [
-    "silver",
-    "#bcc5c9"
+    "lantern jade",
+    "#8fd0b0"
    ]
   ],
-  "kit": "a glaive with a broad leaf-shaped silver blade, a silver flower collar beneath it and a pale jade-wrapped shaft",
-  "variant": "leaf-bladed glaive",
+  "kit": "a tall slender scythe with a silver blade engraved with leaves, and a round lantern glowing pale jade",
+  "variant": "leaf-engraved scythe and lantern",
   "work": "doctor: changes dressings and bathes the wounded in the infirmary",
   "heritage": "european",
   "skin": "fair",

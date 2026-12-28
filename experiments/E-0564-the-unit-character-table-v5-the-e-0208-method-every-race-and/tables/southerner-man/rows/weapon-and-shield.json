@@ -44,10 +44,10 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-2",
-  "name": "Indian mail-clad shield bearer",
+  "name": "Indian rune-shield death knight",
   "archetypeFamily": "kuudere",
-  "twist": "A cool, expressionless Indian shield bearer who holds the line with a broad sword and rarely speaks.",
-  "personality": "cool, quiet, steady, unflappable, dependable",
+  "twist": "A cold, expressionless Indian death knight whose kingdom drowned in one night, and whose rune sword and shield still burn deep violet.",
+  "personality": "cold, quiet, steady, unflappable, loyal",
   "expression": "a calm, unreadable level stare",
   "face": "an Indian face, deep warm brown skin, short neat black hair, a full close-trimmed black beard, calm unreadable dark brown eyes under thick level brows, a strong straight nose, a broad square jaw",
   "body": "bara",
@@ -56,24 +56,24 @@
   "heightCm": 185,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "short-sleeved riveted mail hauberk",
-  "clothes": "a long riveted blackened-steel mail shirt falling to mid-thigh with short sleeves that bare his heavy brown forearms and upper arms, a thick grey wolf-fur collar around the shoulders, a wide saffron wool sash knotted at the waist, deep-teal wool trousers tucked into deep-teal cloth leg wraps and low leather boots",
+  "clothingSubtype": "mail with mirror plates and a spiked dome helm",
+  "clothes": "a knee-length coat of dark mail with short sleeves that bare his heavy brown forearms, four large tarnished-silver mirror plates engraved with waves and strapped over chest, sides and back; a spiked, domed silver helmet, open at the face, with a mail curtain falling to the shoulders; a wide sea-teal silk sash with a salt-faded hem, dark fitted trousers and silver shin guards",
   "palette": [
    [
-    "blackened steel",
-    "#34373d"
+    "tarnished silver",
+    "#8d9499"
    ],
    [
-    "deep teal",
-    "#0e5a78"
+    "deep violet fire",
+    "#7a35d6"
    ],
    [
-    "saffron",
-    "#f0a018"
+    "drowned teal",
+    "#14474f"
    ]
   ],
-  "kit": "a round steel-bossed shield rimmed in steel and a broad-bladed short seax sword",
-  "variant": "broad short seax",
+  "kit": "a broad, straight Indian khanda sword and a round domed steel shield, both cut with runes that burn with deep violet ghost fire",
+  "variant": "khanda rune sword and domed round shield",
   "work": "Athletics: splitting firewood and stacking logs in the work yard",
   "heritage": "indian",
   "skin": "brown",

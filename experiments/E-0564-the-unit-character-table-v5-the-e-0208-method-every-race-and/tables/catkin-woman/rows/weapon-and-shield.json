@@ -76,35 +76,35 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "Catkin house guard",
+  "name": "Catkin court death knight",
   "archetypeFamily": "blind loyalist",
-  "twist": "A devoted catkin house guard who follows her lord's every order with sword and round shield.",
-  "personality": "devoted, earnest, unquestioning, steady, proud",
+  "twist": "An obedient catkin death knight who poisoned her lord's court at his command and still awaits new orders, her rune sword burning bone-white.",
+  "personality": "devoted, obedient, earnest, unquestioning, proud",
   "expression": "an earnest, unwavering gaze with a small, proud set to her lips",
   "face": "a round-cheeked adult face with warm tawny skin, a soft square jaw, a short straight nose and full lips; wide dark gold eyes with slit pupils under straight dark brows; glossy dark brown hair cut sharp and straight at the jaw with a neat side part; tortoiseshell cat ears mottled black, ginger and cream, with cream inner fur",
   "body": "curvy",
   "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth warm tawny skin, a long tortoiseshell tail mottled black and ginger",
   "mark": "",
   "heightCm": 166,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "halved livery doublet",
-  "clothes": "a fitted padded wool livery doublet halved down the middle, mustard on the left and deep forest green on the right, buttoned to a short standing collar with steel buttons and cut close over bust and waist, its short skirts flaring over the hips; matching halved sleeves with slashed puffs at the shoulders; fitted wool hose, forest green on one leg and mustard on the other, under short padded forest-green trunk hose; a narrow steel-buckled sword belt; knee-high dark brown leather boots; a small steel gorget at the throat",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "fluted courtly plate, frost-white, with a velvet skirt",
+  "clothes": "elegant frost-white plate shaped close over bust and waist, with small fluted pauldrons, slim gauntlets and a high steel gorget; a narrow silver half-helm that frames her face and leaves her cat ears free; a heavy silver livery chain across the breastplate; a deep-wine velvet skirt split to mid-thigh over white plate leg armour and pointed steel shoes; a short wine velvet cape lined in black",
   "palette": [
    [
-    "livery mustard",
-    "#d6a02a"
+    "frost white",
+    "#e4ebee"
    ],
    [
-    "forest night",
-    "#1f3b2e"
+    "poisoned wine",
+    "#6e1734"
    ],
    [
-    "steel",
-    "#a2abb3"
+    "court silver",
+    "#aeb4c2"
    ]
   ],
-  "kit": "a straight steel arming sword with a plain disc pommel, and a round wooden shield rimmed in steel, painted in quarters of mustard and forest green around a steel boss",
-  "variant": "arming sword and round shield",
+  "kit": "a slender straight arming sword with runes burning bone-white, and a round white steel shield bearing a wine-red goblet",
+  "variant": "rune arming sword and round steel shield",
   "work": "Smithing: scours, oils and refits the household's mail and helmets in the armoury"
  },
  {

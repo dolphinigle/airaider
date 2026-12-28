@@ -160,9 +160,9 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-5",
-  "name": "Mediterranean recruiting officer",
+  "name": "Mediterranean snake-staff vizier",
   "archetypeFamily": "schemer",
-  "twist": "A smooth Mediterranean recruiting officer who signs up the finest fighters with sweet words and quiet bargains.",
+  "twist": "A smooth Mediterranean vizier with a snake staff who whispers sweet advice to the throne and quietly buys its guards.",
   "personality": "smooth, charming, calculating, patient, persuasive",
   "expression": "a sly closed-lip smile, one brow raised",
   "face": "a Mediterranean face, warm olive skin, high sharp cheekbones, a narrow aquiline nose, strongly arched dark brows, dark green eyes, a wide smiling mouth, small gold hoop earrings, black hair in a sleek side-swept low knot",
@@ -170,26 +170,26 @@
   "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; warm olive throat and hands",
   "mark": "",
   "heightCm": 174,
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted officer coat with tails",
-  "clothes": "fitted ink-black officer coat buttoned to the waist with mustard buttons and long tails behind, mustard fringed epaulettes, collar open at the throat over an ice-blue silk cravat, a broad ice-blue sash from shoulder to hip, tight black breeches, tall black riding boots, a black tricorne edged in mustard braid",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-collared court robe",
+  "clothes": "a floor-length venom-green court robe cut close to her long, narrow figure, with a tall pointed black collar framing the throat, a row of small gold clasps down the front, long hanging sleeves lined in ink black, a stiff gold girdle shaped like a coiled serpent, a small close black cap with one emerald, long gold-painted nails and pointed black slippers",
   "palette": [
+   [
+    "venom green",
+    "#1f7a4d"
+   ],
    [
     "ink black",
     "#1e1e24"
    ],
    [
-    "ice blue",
-    "#a9cde3"
-   ],
-   [
-    "mustard",
+    "old gold",
     "#d1a128"
    ]
   ],
-  "kit": "a heavy leather purse of silver coins and a capped leather scroll case of blank enlistment papers",
-  "variant": "silver purse and scroll case",
-  "work": "Leadership: recruiter, signs on new fighters for the company",
+  "kit": "a slim black staff topped with a golden cobra head with emerald eyes, and a heavy leather purse of silver coins",
+  "variant": "golden snake staff",
+  "work": "Leadership: recruiter, signs on new fighters for the company with sweet words and full purses",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "western"

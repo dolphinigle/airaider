@@ -4,9 +4,9 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-1",
-  "name": "Dragonkin crimson-bead conjurer",
+  "name": "Dragonkin hex-bead witch doctor",
   "archetypeFamily": "trickster",
-  "twist": "A playful dragonkin who hides glowing red beads in her hands and makes racing hearts skip.",
+  "twist": "A playful dragonkin witch doctor who peeks from behind her big carved mask and makes hearts skip with glowing hex beads.",
   "personality": "playful, quick-witted, flirtatious, daring",
   "expression": "a sly closed-lip smile, one eyebrow raised",
   "face": "an adult heart-shaped face with tan skin, short curly black hair with bright red tips falling over her forehead, merry green eyes with slit pupils, arched black brows, a pointed chin and a dimple in one cheek; curled dark horns, the left curled tighter than the right",
@@ -15,11 +15,11 @@
   "mark": "",
   "heightCm": 168,
   "clothingFamily": "revealing",
-  "clothingSubtype": "halter dress with a bare back",
-  "clothes": "a conjurer's halter dress in scarlet and mint panels, its firm boned bodice fastened at the neck with a plum-grey collar, the back bare to the waist, the full skirt cut uneven from mid-thigh to knee over a mint underskirt; loose plum-grey cuffs at the wrists, bare arms and legs, soft plum-grey ankle boots",
+  "clothingSubtype": "halter dress with a bare back and fringed skirt",
+  "clothes": "a scarlet halter dress with a firm laced bodice fastened at the neck by a collar of plum-grey wooden beads, the back bare to the waist, its uneven skirt of scarlet cloth strips and sky-mint grass fringe falling from mid-thigh to knee over a mint underskirt, mint feather cuffs at the wrists, bare arms and legs, plum-grey laced sandals",
   "palette": [
    [
-    "conjurer scarlet",
+    "hex scarlet",
     "#dc2436"
    ],
    [
@@ -31,9 +31,9 @@
     "#5d4a66"
    ]
   ],
-  "kit": "a handful of small round beads of glowing red light, with a few more floating beside her",
-  "variant": "red light beads",
-  "work": "Roguery: courtier at the Salon, charming guests with sleight of hand and flattery"
+  "kit": "a big carved wooden mask painted scarlet and mint on a short handle, a small bone rattle, and floating beads of glowing red light",
+  "variant": "carved hand mask and red hex beads",
+  "work": "Roguery: courtier at the Salon, charming guests with mask play, sleight of hand and flattery"
  },
  {
   "kind": "merc",

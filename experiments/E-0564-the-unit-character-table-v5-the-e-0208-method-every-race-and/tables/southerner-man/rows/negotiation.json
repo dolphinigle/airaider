@@ -4,9 +4,9 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-1",
-  "name": "Desert carpet trader",
+  "name": "Desert mummy-gold grave robber",
   "archetypeFamily": "sly rogue",
-  "twist": "A quick-witted Desert carpet trader who smiles, pours tea and always sells you the bigger one.",
+  "twist": "A quick-witted Desert grave robber who digs by shuttered lantern, jokes with the mummies and always leaves with the bigger gold mask.",
   "personality": "quick-witted, charming, persuasive, playful",
   "expression": "a laughing, knowing smile",
   "face": "a Desert face with tanned skin, a high-bridged nose, sharp cheekbones and dark arched brows; black chin-length curled hair; a thin neat beard along the jaw; laughing amber eyes; small gold hoops in both ears",
@@ -16,25 +16,25 @@
   "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open-necked sherwani",
-  "clothes": "a fitted carpet-crimson brocade sherwani coat to the knee, buttoned only from the waist down and open above over his bare chest, narrow saffron-cream gathered trousers, ink-teal pointed slippers",
+  "clothingSubtype": "open sleeveless long vest, tomb digger",
+  "clothes": "a sleeveless ink-teal long vest, dusty at the hem, hanging open over his bare chest; a loose dune-sand scarf wound round his neck, sand-coloured gathered trousers tucked into scuffed brown digging boots, a broad leather belt with loot pouches and a coil of rope at the hip; mismatched looted gold rings on his fingers and a wide ancient gold cuff on one bare arm",
   "palette": [
    [
-    "carpet crimson",
-    "#a81e36"
-   ],
-   [
-    "saffron cream",
-    "#f6dd9f"
+    "dune sand",
+    "#d9b98a"
    ],
    [
     "ink teal",
     "#0e4a54"
+   ],
+   [
+    "mummy gold",
+    "#e0a526"
    ]
   ],
-  "kit": "a tightly rolled patterned carpet and a small brass tray of tea glasses",
-  "variant": "carpets and tea",
-  "work": "Negotiation: trader at the trading post",
+  "kit": "a worn long-handled spade, a shuttered brass lantern and a mummy's gold burial mask with blue enamel stripes",
+  "variant": "spade, shuttered lantern and gold mask",
+  "work": "Negotiation: trader, sells ancient treasures at the trading post and talks every buyer up in price",
   "heritage": "desert",
   "skin": "tanned",
   "dress": "southern"

@@ -112,35 +112,35 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-4",
-  "name": "Elf one-eyed greatblade veteran",
+  "name": "Elf one-eyed death knight",
   "archetypeFamily": "haunted veteran",
-  "twist": "A one-eyed elf veteran who wields a curved greatblade beautifully and sleeps very little.",
+  "twist": "A haunted, one-eyed elf death knight in black plate who never sleeps and carries a curved rune blade burning cold blue.",
   "personality": "weary, watchful, gentle, steadfast",
   "expression": "a tired, distant gaze with a faint sad softness at the mouth",
   "face": "a gaunt, beautiful adult elf face with ash-grey skin, pointed ears, hollowed high cheekbones, a long straight nose and faint shadows beneath the eyes; a plain black leather patch over her left eye, her right eye a pale gold; white hair in a loose low braid drawn over one shoulder, long stray strands framing her face",
   "body": "slender",
-  "bodyText": "tall and lean, long limbs, a narrow waist, fine wiry muscle along bare upper arms and a bare right shoulder, smooth ash-grey skin",
+  "bodyText": "tall and lean, long limbs, a narrow waist, smooth ash-grey skin",
   "mark": "eye: black patch over her left eye",
   "heightCm": 182,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "scale cuirass over a gown",
-  "clothes": "a close-fitting cuirass of overlapping leaf-shaped scales in tarnished green with worn-silver edges, over a long sleeveless black-plum gown with a high neck and side slits to mid-thigh, one leaf-layered pauldron on her left shoulder, a narrow worn-silver belt, slim tarnished-green vambraces and black-plum leather boots to the knee; her upper arms, right shoulder and glimpses of thigh show",
+  "clothingSubtype": "slender black full plate with a tattered cloak",
+  "clothes": "slender night-black full plate with smooth leaf-shaped plates and worn silver edges, closed over chest and belly, faint cold blue light glowing through the joints, a silver-rimmed high collar, one layered leaf shoulder plate on the left, close black mail sleeves, a long tattered frost-grey cloak falling from the shoulders, slim gauntlets and pointed black greaves",
   "palette": [
    [
-    "tarnished green",
-    "#52685a"
+    "night black",
+    "#1d2027"
    ],
    [
-    "black plum",
-    "#2a1c2c"
+    "cold blue",
+    "#58b8f0"
    ],
    [
-    "worn silver",
-    "#a8adb0"
+    "frost grey",
+    "#a8b0b8"
    ]
   ],
-  "kit": "a long elven greatblade with a slender, sweeping single-edged curve, worn leaf engraving along the steel and a long two-handed grip bound in black-plum leather",
-  "variant": "curved elven greatblade",
+  "kit": "a long two-handed elven greatblade with a sweeping single-edged curve, its runes burning with cold blue flame",
+  "variant": "curved rune greatblade",
   "work": "Lore: curates old arms and relics in the museum"
  }
 ]

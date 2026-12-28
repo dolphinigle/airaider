@@ -84,9 +84,9 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-3",
-  "name": "European village militia swordsman",
+  "name": "European patched-surcoat hedge knight",
   "archetypeFamily": "nice guy",
-  "twist": "A kind European militia man who carries a plain sword and shield for his neighbours.",
+  "twist": "A kind European hedge knight in dented armour and a patched surcoat who fights for villages and is paid in soup.",
   "personality": "kind, helpful, modest, brave",
   "expression": "a warm, open smile with friendly eyes",
   "face": "a European face with fair skin, freckles over the nose and cheeks, a straight, slightly upturned nose, a clean jaw and smile lines, clean-shaven; honey-brown hair in loose short waves over his forehead; bright blue eyes",
@@ -95,25 +95,25 @@
   "mark": "",
   "heightCm": 179,
   "bulge": "none",
-  "clothingFamily": "armored, light",
-  "clothingSubtype": "padded arming jack, sleeveless with leather shoulder caps, western dress",
-  "clothes": "a sleeveless leaf-green padded arming jack quilted in tall pointed ovals, thick and snug over his chest and abs and ending at the hips, buckled shut down the front with four saddle-brown leather straps, rounded saddle-brown hardened-leather caps on both shoulders, an oat linen shirt with sleeves rolled above the elbows, brown leather bracers, fitted oat wool hose, soft knee-high brown boots",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "dented half-plate with a patched surcoat",
+  "clothes": "a dented plain steel breastplate, closed and snug over his chest and abs, under a faded leaf-green sleeveless surcoat mended with big square oat and brown patches and belted at the waist with old rope, mismatched steel pauldrons, one round and one ridged, a short mail skirt, scratched steel gauntlets, oat wool hose, dented knee guards and worn brown boots",
   "palette": [
    [
-    "leaf green",
+    "faded leaf green",
     "#6fae4b"
+   ],
+   [
+    "dented steel",
+    "#98a0a6"
    ],
    [
     "oat",
     "#e6d6b0"
-   ],
-   [
-    "saddle brown",
-    "#7c4f2f"
    ]
   ],
-  "kit": "a plain straight arming sword with a brown leather grip, and a wooden heater shield painted half leaf green and half oat",
-  "variant": "arming sword, heater shield",
+  "kit": "a plain nicked arming sword with a brown leather grip, and a battered wooden heater shield painted half leaf green and half oat",
+  "variant": "nicked arming sword, battered heater shield",
   "work": "Nature: hoes, sows and harvests the barley and bean fields on the farm",
   "heritage": "european",
   "skin": "fair",
@@ -124,10 +124,10 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-4",
-  "name": "Roman sica gladiator",
+  "name": "Roman red-crested hoplite",
   "archetypeFamily": "hot-blooded hero",
-  "twist": "A hot-headed Roman gladiator who throws himself and his buckler between friends and danger.",
-  "personality": "passionate, reckless, loyal, proud",
+  "twist": "A hot-headed Roman hoplite in a crested bronze helmet who boasts loudly, breaks the line and shields his friends first.",
+  "personality": "passionate, reckless, boastful, loyal, proud",
   "expression": "a fierce, eager grin, brows drawn down",
   "face": "a Roman face with flushed fair skin, a strong high-bridged nose, sharp cheekbones and a lean, firm jaw, clean-shaven; short spiky auburn hair swept up from the brow; blazing green eyes under angled auburn brows",
   "body": "hunk",
@@ -135,14 +135,10 @@
   "mark": "",
   "heightCm": 175,
   "bulge": "large",
-  "clothingFamily": "armored, light",
-  "clothingSubtype": "boiled-leather gladiator's cuirass with three bronze discs, western dress",
-  "clothes": "a sleeveless black boiled-leather cuirass fitted hard over his chest and abs and ending at the waist, three large round bronze discs riveted across the front in a triangle, buckled shut at both sides, a thick flame-red padded guard strapped down the whole sword arm, the other arm bare, a wide black belt with a plain bronze buckle and nothing hanging from it, short fitted flame-red wool breeches, bare thighs, bright bronze greaves over black leg wraps, strapped sandals",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested hoplite with cloak and short breeches",
+  "clothes": "a bright bronze open-faced helmet with cheek guards and a low flame-red horsehair crest; a bare chest and abs crossed by one black leather strap, a flame-red cloak pinned at one shoulder and falling behind the back, a wide black belt with nothing hanging from it, short fitted flame-red wool breeches, bare thighs, bronze forearm guards, bronze greaves and strapped sandals",
   "palette": [
-   [
-    "strap black",
-    "#2a2422"
-   ],
    [
     "flame red",
     "#e63b24"
@@ -150,10 +146,14 @@
    [
     "bright bronze",
     "#cf9440"
+   ],
+   [
+    "strap black",
+    "#2a2422"
    ]
   ],
-  "kit": "a hooked, sharply curved sica sword and a small round bronze-faced shield with a flame-red rim",
-  "variant": "sica and small shield",
+  "kit": "a leaf-bladed bronze spear with a dark ash shaft, and a large round bronze shield painted with a flame-red bull's head",
+  "variant": "hoplite spear and bull shield",
   "work": "Smithing: hammers out helmets and shield rims at the armoury forge",
   "heritage": "roman",
   "skin": "fair",

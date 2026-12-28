@@ -4,9 +4,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-1",
-  "name": "Wolfkin duelling cavalier",
+  "name": "Wolfkin rapier avenger",
   "archetypeFamily": "gentleman",
-  "twist": "A courteous wolfkin duellist who fights with a rapier and keeps his perfect manners even when angry.",
+  "twist": "A courteous wolfkin masked avenger who dines politely with tyrants by day and returns at night with cape and rapier.",
   "personality": "gracious, attentive, unhurried, proud",
   "expression": "a courteous half-smile, eyes a little too calm",
   "face": "a handsome wolf's face with silver-fawn fur, a white muzzle, a long refined snout, warm hazel eyes with dark lash lines; wavy chestnut hair growing out of his crown fur, falling between and behind his clear upright ears and tied at the nape with a teal ribbon",
@@ -14,20 +14,20 @@
   "bodyText": "tall hunk furry build, broad shoulders, firm chest and a narrow waist, silver-fawn fur with a white furry chest and a full silver-fawn tail",
   "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted cavalry officer",
-  "clothes": "a burgundy cavalry coat buttoned close over his chest and nipped at the waist, its skirts flaring to the knee, with a white lace cravat and deep lace cuffs, a teal silk waist sash, snug white breeches, tall burgundy riding boots, and a wide-brimmed burgundy hat with ear openings and one low, curling teal plume",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-chested masked swordsman's shirt and cape",
+  "clothes": "a black cloth mask tied across the eyes and a flat, wide-brimmed black hat with ear openings; a loose black silk shirt open to the waist over the white furry chest, a long black cape lined in burgundy satin, a teal silk waist sash, close-fitted black breeches with burgundy side lacing, black gloves and tall polished riding boots",
   "palette": [
    [
-    "cavalry burgundy",
+    "night black",
+    "#1d1a20"
+   ],
+   [
+    "cape burgundy",
     "#74203a"
    ],
    [
-    "lace",
-    "#f6f1e7"
-   ],
-   [
-    "plume teal",
+    "sash teal",
     "#2a9aa0"
    ]
   ],

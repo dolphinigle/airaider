@@ -172,22 +172,23 @@
  },
  {
   "id": "single-weapon-2",
-  "plan": "Serving coffee on the flat of his scimitar",
+  "plan": "Sultan serving us a fig on his scimitar",
   "kind": "attitude",
-  "shape": "power stance",
-  "low": false,
+  "shape": "lie",
+  "low": true,
   "eyes": "viewer",
-  "pose": "He holds out his scimitar flat like a tray, one tiny steaming coffee cup balanced on the blade, smiling warmly at the viewer.",
-  "place": "At hot noon, in a tiled trading house courtyard with silk awnings and a fountain.",
-  "out": "peacock-blue silk with a deep magenta border draped over the left shoulder, right arm and half the chest and belly bare, wide magenta sash, loose silk-cream trousers, gold bracelets, curled magenta slippers",
-  "kit": "a broad curved scimitar, jewelled gold hilt, peacock-blue scabbard",
-  "look": "deep jade-green skin, smooth bald head, narrow gold eyes with smile lines, arched black brows, gold-capped tusks, gold hoop earrings, clean-shaven",
+  "pose": "He reclines on silk cushions, offering a ripe fig on the flat of his scimitar, beaming warmly, narrowed eyes on the viewer.",
+  "place": "In the evening, in a lamplit palace garden pavilion, before a heaped feast.",
+  "out": "a great cream silk turban with a magenta jewel and peacock feather, a long peacock-blue silk robe edged in gold, open over his bare heavy chest and big round belly, a magenta sash, loose cream trousers, gold necklaces and bracelets, curled magenta slippers",
+  "kit": "a broad curved scimitar with a jewelled gold hilt",
+  "look": "deep jade-green skin, bald, clean-shaven full cheeks, narrow gold eyes with smile lines, short thick gold-capped tusks, gold hoops in pointed ears",
   "faces": [
-   "cheeks smiling, one eye measuring",
-   "eyes open at last, smile small",
-   "laugh cut dead, eyes hard",
-   "smile held, eyes darting, brow damp"
-  ]
+   "a genial, calculating squint",
+   "a cheek-lifting, gold-tusked beam",
+   "a smile stiffening, brows dropping",
+   "round cheeks, a rounded mouth"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-3",

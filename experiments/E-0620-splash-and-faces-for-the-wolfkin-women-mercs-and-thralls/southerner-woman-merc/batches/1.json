@@ -172,22 +172,23 @@
  },
  {
   "id": "single-weapon-2",
-  "plan": "solemn veteran carving a small bowl",
-  "kind": "quiet",
+  "plan": "Fallen paladin on temple steps, refusing all thanks",
+  "kind": "attitude",
   "shape": "sit",
   "low": true,
-  "eyes": "viewer",
-  "pose": "She sits carving a small wooden bowl, her leaf sword resting beside her, looking up with solemn, tired eyes on the viewer.",
-  "place": "On a grey, snowy afternoon, on the step of a timber workshop.",
-  "out": "closed graphite-black ring mail, shut over chest and belly to a high riveted collar, one arm mailed, one bare, a broad ochre plated girdle, ochre leather breeches, pale green sash, iron-shinned boots.",
-  "kit": "a broad leaf-shaped iron short sword with hide-wrapped grip.",
-  "look": "deep warm brown skin, close-cropped tight black curls, dark heavy-lidded eyes, high wide cheekbones, a broad nose, full lips.",
+  "eyes": "away",
+  "pose": "She sits with one hand on her upright planted sword, the other palm raised to refuse thanks, gazing solemnly past the viewer.",
+  "place": "On a rainy dawn, on the mossy steps of a ruined sun temple.",
+  "out": "a closed graphite mail hauberk over chest and belly, one arm sleeved, one bare, a cracked dull-gold sun disc on the breast, a torn sun-red half-tabard, a gold-studded girdle, one gold shoulder plate, dark breeches, iron-shinned boots",
+  "kit": "a broad leaf-shaped short sword, its golden light faint",
+  "look": "deep warm brown skin, close-cropped tight black curls, dark heavy-lidded eyes, full lips",
   "faces": [
-   "looking past you, brows slightly drawn",
-   "surprised by her own small smile",
-   "eyes closed, jaw working slowly",
-   "looking straight at you, suddenly present"
-  ]
+   "a level, faraway gaze",
+   "a small, sad smile",
+   "a tight-jawed, burdened frown",
+   "haunted eyes, breath held"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-3",

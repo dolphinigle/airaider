@@ -4,11 +4,11 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-1",
-  "name": "Roman olive oil broker",
+  "name": "Roman coat-of-wares black-market fence",
   "archetypeFamily": "smiling schemer",
-  "twist": "A silver-tongued Roman olive oil broker who smiles at everyone and quietly owns their debts.",
+  "twist": "A silver-tongued Roman fence who opens his coat on rows of stolen goods, weighs your gold with a wink and remembers every debt.",
   "personality": "charming, patient, calculating, unhurried",
-  "expression": "a warm closed-lip smile with sharp, knowing eyes",
+  "expression": "a warm closed-lip smile and a sly wink",
   "face": "a Roman face with fair skin, a high-bridged aquiline nose, smooth high cheekbones and a full lower lip; hooded hazel eyes under arched brows; dark brown hair in combed, glossy waves swept off the forehead; a thin, precisely trimmed beard along the jaw",
   "body": "hunk",
   "bodyText": "tall, well-proportioned muscular build, broad shoulders and firm chest, fair skin",
@@ -16,12 +16,12 @@
   "heightCm": 183,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "robe with mantle",
-  "clothes": "a flowing floor-length terracotta-pink desert robe with wide sleeves and a closed neckline, a broad olive-gold silk sash wrapped at the waist, a deep lapis-blue mantle draped over both shoulders, soft tan leather slippers; only his face, throat and hands show",
+  "clothingSubtype": "long coat lined with hidden wares",
+  "clothes": "a roomy ankle-length terracotta wool coat with wide lapels and deep sleeves, its oil-gold satin lining sewn with rows of small pockets and loops that hold stolen necklaces, silver spoons, jewelled brooches and pocket watches; beneath it a closed lapis-blue tunic to the knee with a plain leather belt, loose dark trousers and soft tan leather shoes; one heavy gold signet ring",
   "palette": [
    [
-    "terracotta pink",
-    "#dd8f78"
+    "terracotta",
+    "#c8694c"
    ],
    [
     "oil gold",
@@ -32,9 +32,9 @@
     "#24479a"
    ]
   ],
-  "kit": "a sealed glass flask of golden olive oil and a small set of bronze hand scales",
-  "variant": "oil flask and scales",
-  "work": "negotiation: brokers bulk oil and food contracts and arranges credit for the company",
+  "kit": "a small set of bronze hand scales with a few gold coins in one pan, and the stolen trinkets inside his coat",
+  "variant": "bronze scales and hidden wares",
+  "work": "negotiation: buys and resells goods of every origin at the trading post and arranges credit for the company",
   "heritage": "roman",
   "skin": "fair",
   "dress": "southern"

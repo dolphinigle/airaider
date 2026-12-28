@@ -40,10 +40,10 @@
   "group": "spirit-unorthodox",
   "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
   "id": "spirit-unorthodox-2",
-  "name": "Wolfkin ghost-contract notary",
+  "name": "Wolfkin ghost-sealing talisman priest",
   "archetypeFamily": "schemer",
-  "twist": "A discreet wolfkin notary who signs contracts with ghosts and knows what each of them still wants.",
-  "personality": "discreet, shrewd, patient, courteous",
+  "twist": "A discreet, sly wolfkin talisman priest who writes yellow paper charms like contracts and finds the clause that seals each ghost.",
+  "personality": "discreet, sly, shrewd, patient, courteous",
   "expression": "a faint, knowing smile with steady, measuring eyes",
   "face": "a refined adult face with pale olive skin, a narrow jaw, high cheekbones, a straight nose, thin arched brows and plum-tinted lips; patient ghost-green eyes, slightly narrowed; glossy black hair parted exactly in the middle and drawn into a low knot at the nape; neat, pointed dark grey wolf ears",
   "body": "slender",
@@ -51,24 +51,24 @@
   "mark": "",
   "heightCm": 170,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "notary's fitted jacket and pencil skirt",
-  "clothes": "a tight black wool notary's jacket with a nipped waist, narrow sleeves and small ghost-green glass buttons, a plum silk cravat folded high at the throat, a long black pencil skirt to mid-calf with a short slit behind, black stockings and low-heeled buckled shoes; covered from neck to ankle with every line fitted",
+  "clothingSubtype": "fitted talisman priest's robe",
+  "clothes": "a black silk priest's robe crossed high at the neck and tailored close to the waist and hips, falling to the ankles with side slits to the knee over slim black trousers; long sleeves widening at the wrist and lined in talisman yellow, a broad yellow sash, a ghost-green cord with a jade disc, a small flat square black cap between the ears and black cloth boots",
   "palette": [
    [
-    "notary black",
+    "priest black",
     "#2b2a30"
+   ],
+   [
+    "talisman yellow",
+    "#f2c832"
    ],
    [
     "ghost green",
     "#a7e3bf"
-   ],
-   [
-    "plum",
-    "#6d3157"
    ]
   ],
-  "kit": "a white bone quill with a ghost-green glowing tip and a slim black leather case of blank parchment scrolls sealed in plum wax, thin wisps of green spirit light curling from the seals",
-  "variant": "ghost-binding contracts",
+  "kit": "a slim peach-wood sword and a fan of yellow paper talismans brushed with red ink strokes, trailing thin green ghost-light",
+  "variant": "paper talismans and peach-wood sword",
   "work": "negotiation: brokers the company's hiring terms and trade agreements at the trading house"
  },
  {

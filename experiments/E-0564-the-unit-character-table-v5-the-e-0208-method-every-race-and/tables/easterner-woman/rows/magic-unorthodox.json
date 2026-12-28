@@ -43,9 +43,9 @@
   "group": "magic-unorthodox",
   "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
   "id": "magic-unorthodox-2",
-  "name": "Japanese paper-bird folder",
+  "name": "Japanese paper-charm shrine maiden",
   "archetypeFamily": "earnest hard worker",
-  "twist": "A dutiful Japanese papermaker who folds protective paper birds and checks every crease twice.",
+  "twist": "A dutiful Japanese shrine maiden in white and red who folds protective paper charms and checks every crease twice.",
   "personality": "dutiful, careful, modest, persistent, protective",
   "expression": "attentive, with a small determined smile",
   "face": "a Japanese face, an adult woman with fair skin, a soft heart-shaped face with a firm chin, a low neat nose, large attentive brown eyes, tidy straight brows, a light flush on her cheeks; dark brown hair in two neat braids crossed over the crown of her head, with short side-parted bangs",
@@ -54,24 +54,24 @@
   "mark": "",
   "heightCm": 160,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "fitted craft guild kimono with apron",
-  "clothes": "a fitted origami-blue guild kimono wrapped close through the waist, with leaf-gold collar edging and a flat gold sash, sleeves tied back with gold cords to bare the forearms, a narrow blush-white apron with folding tools in its pocket, a straight ankle-length skirt, white split-toed socks and wooden sandals",
+  "clothingSubtype": "fitted shrine maiden's kimono and hakama",
+  "clothes": "a crisp white shrine kimono top wrapped close over the chest, its wide sleeves tied back with red cords to bare the forearms, bright vermilion pleated hakama belted high and snug at the waist with a large flat bow, a thin gold hair ornament with short white paper streamers, white split-toed socks and red-thonged wooden sandals",
   "palette": [
    [
-    "origami blue",
-    "#6f9fe8"
+    "shrine white",
+    "#fdfaf5"
+   ],
+   [
+    "vermilion",
+    "#d9302a"
    ],
    [
     "leaf gold",
     "#e0b84a"
-   ],
-   [
-    "blush white",
-    "#fbe6ea"
    ]
   ],
-  "kit": "a flock of palm-sized folded white paper birds, several long folded paper blades with sharp edges, a flat belt case of blank paper sheets",
-  "variant": "folded paper birds",
+  "kit": "a short wooden wand hung with zigzag white paper streamers, and a floating ring of folded white paper charms with a soft golden glow",
+  "variant": "paper wand and folded charms",
   "work": "Crafting: makes paper from pulped bark and builds paper screens, lanterns and packing boxes in the workshop",
   "heritage": "japanese",
   "skin": "fair",

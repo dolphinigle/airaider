@@ -124,9 +124,9 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-4",
-  "name": "Korean curse bearer",
+  "name": "Korean pact warlock",
   "archetypeFamily": "jaded cynic",
-  "twist": "A worn-out Korean curse bearer who has buried three masters and shrugs at omens.",
+  "twist": "A worn-out Korean warlock who has outlived three pacts and shrugs at the demon's shadowy hand resting on his shoulder.",
   "personality": "weary, dry, blunt, unshakeable",
   "expression": "a flat, tired stare with a faint wry pull at the mouth",
   "face": "a Korean face with fair, slightly sallow skin, lean cheeks under high flat cheekbones, a long straight nose, heavy-lidded tired green eyes with dark rings beneath them and a firm, handsome jaw; dull grey-brown hair, long and uneven, hanging in rough strands past the collarbones",
@@ -135,26 +135,26 @@
   "mark": "",
   "heightCm": 179,
   "bulge": "none",
-  "clothingFamily": "armored, heavy",
-  "clothingSubtype": "ragged mismatched plate with cloth wraps",
-  "clothes": "mismatched rusted iron plates strapped over the chest, one shoulder and both thighs, a heavy iron chain worn as a collar, torn grave-black cloth wraps wound round the waist and arms with bare skin showing at the upper arms, faded curse-green rag strips tied at the belt, black trousers and iron-capped boots",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged sleeveless warlock's coat",
+  "clothes": "a floor-length ash-grey coat with torn-off sleeves and a ragged hem, hanging open over his bare chest and abs, a heavy iron chain worn as a collar, dull plum cloth wraps wound from wrist to elbow, a wide plum sash knotted at the waist, loose charcoal trousers tucked into scuffed iron-capped boots; his shoulders and upper arms are bare",
   "palette": [
    [
-    "rusted iron",
-    "#6b4a3e"
+    "ash grey",
+    "#77767a"
    ],
    [
-    "curse green",
-    "#5fae5b"
+    "pact green",
+    "#58d048"
    ],
    [
-    "grave black",
-    "#25262a"
+    "dull plum",
+    "#4d2f45"
    ]
   ],
-  "kit": "slow, drifting curse-smoke, black at the heart and sickly green at the edges, seeping from the links of his collar chain",
-  "variant": "drifting curse-smoke",
-  "work": "Mining: ore digger who works the deepest seams of the mine",
+  "kit": "a ball of green fire with a round pact mark burning inside it, and a large shadowy demon hand",
+  "variant": "green pact fire",
+  "work": "Mining: ore digger who works the deepest seams of the mine by the light of his green fire",
   "heritage": "korean",
   "skin": "fair",
   "dress": "orcish"

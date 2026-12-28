@@ -382,22 +382,23 @@
  },
  {
   "id": "roguery-5",
-  "plan": "Quiet courtier offers his arm for a private stroll",
+  "plan": "Detective strolling out of the harbour fog",
   "kind": "attitude",
   "shape": "walk",
   "low": false,
   "eyes": "viewer",
-  "pose": "He strolls along the path, long pipe trailing smoke, offering his arm, listening with a barely-there smile, eyes on the viewer.",
-  "place": "On a mild moonlit night, in a palace rose garden with a marble fountain.",
-  "out": "a tight bright-mulberry fine-knit shirt with a high neck, a cropped deep-indigo wool jacket worn unbuttoned with pushed-up sleeves, narrow deep-indigo trousers, black belt with amber buckle, soft black ankle boots",
-  "kit": "a long thin pipe with amber mouthpiece and brass bowl",
-  "look": "blue-black fur, blue-black chest and belly, slate-grey muzzle, pale amber eyes, slate-grey fleck under each, steel-blue hair with long bangs over one eye",
+  "pose": "He strolls out of the fog, pipe smoking in his mouth and brass lens raised, barely smiling, cool half-lidded eyes on the viewer.",
+  "place": "On a foggy night, on a cobbled harbour quay with oil lamps and masts.",
+  "out": "a long tobacco-brown wool coat with a short shoulder cape and turned-up collar, open over a tight bright-mulberry knit shirt closed to the neck, a brown belt with an amber buckle and notebook pouch, dark brown trousers, leather gloves, polished ankle boots",
+  "kit": "a curved pipe, a brass magnifying lens, a notebook",
+  "look": "wolf, blue-black fur, long slate-grey muzzle, steel-blue hair with long bangs over one eye, cropped at the back, pale amber eyes, slate-grey flecks beneath",
   "faces": [
-   "a cool, attentive gaze",
-   "the barest warm smile",
-   "a quiet, freezing look",
-   "a slowly lifted brow"
-  ]
+   "a cool, listening half-gaze",
+   "a dry, barely-there smile",
+   "a flat stare, ears angled",
+   "pipe drooping, one ear up"
+  ],
+  "ears": ""
  },
  {
   "id": "survival-4",

@@ -41,10 +41,10 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-2",
-  "name": "Dragonkin war-hammer guard",
+  "name": "Dragonkin rune-hammer death knight",
   "archetypeFamily": "earnest hard worker",
-  "twist": "A hard-working dragonkin guard who trains daily with her war hammer and volunteers for every patrol.",
-  "personality": "diligent, sincere, dependable, eager",
+  "twist": "A cheerful dragonkin death knight who died on patrol, never missed a shift and still guards her ruined kingdom's roads with a cold blue rune hammer.",
+  "personality": "diligent, cheerful, sincere, dependable, eager",
   "expression": "a bright, determined look with a small honest smile",
   "face": "an open adult face with peach skin, warm cheeks, a straight nose, a firm rounded jaw and thick tidy brows; sincere hazel eyes; orange-brown hair in one practical braid down the back, with short loose strands at the forehead; tidy medium-length tawny horns curving back",
   "body": "curvy",
@@ -52,24 +52,24 @@
   "mark": "",
   "heightCm": 171,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "mail: plated mail coat with rows of steel plates set in the rings",
-  "clothes": "a plain steel mail coat to mid-thigh with upright rows of small oblong steel plates set into the rings over the chest and belly, close over her bust and waist and shut down the front with six sturdy steel clasps; a short mail collar, mail sleeves to the elbow over a hickory-brown quilted undercoat, plain steel forearm guards; a wide dandelion-yellow sash knotted at the side, padded hickory-brown breeches, round steel knee plates and sturdy brown leather boots with steel shin guards",
+  "clothingSubtype": "blue-black half-plate with a kettle helmet and patrol cape",
+  "clothes": "well-kept blue-black half-plate: a rounded, closed breastplate over a dark quilted coat, layered shoulder plates rimmed with frost, plate forearm guards and round knee plates; a wide-brimmed steel kettle helmet with notches for her horns; a short, hooded midnight-blue patrol cape pinned with a small tower badge; a frayed dandelion-yellow sash knotted at the side, padded dark breeches and sturdy steel-shinned marching boots",
   "palette": [
    [
-    "plain steel",
-    "#a3abb3"
+    "midnight steel",
+    "#26344f"
    ],
    [
-    "dandelion",
-    "#f3cb32"
+    "cold blue fire",
+    "#58c4f5"
    ],
    [
-    "hickory",
-    "#6b4a2f"
+    "faded dandelion",
+    "#dfb93c"
    ]
   ],
-  "kit": "a one-handed steel war hammer with a square face, a short back spike and a leather-wrapped hickory handle",
-  "variant": "one-handed war hammer",
+  "kit": "a one-handed war hammer with a square blue-black steel head, a short back spike and runes burning with cold blue ghost fire",
+  "variant": "one-handed rune war hammer",
   "work": "Crafting: turns and fits wooden tool handles, buckets and stools in the workshop"
  },
  {

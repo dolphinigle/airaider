@@ -59,22 +59,23 @@
  },
  {
   "id": "elemental-1",
-  "plan": "Bursting frost, steam and sparks into one storm",
+  "plan": "Blue mage hurling the monsters' own spells back",
   "kind": "movement",
-  "shape": "cast",
+  "shape": "throw",
   "low": false,
   "eyes": "viewer",
-  "pose": "He flings his arms wide as steam, frost and pink sparks burst from his whirling orbs, grinning in triumph, eyes on the viewer.",
-  "place": "Late at night, in a stone alchemy workshop with copper stills.",
-  "out": "a cobalt-violet scholar's robe worn on one arm and shoulder with half the chest bare, spark-pink lining, a wide pink sash, straight steam-grey trousers, soft dark ankle boots",
-  "kit": "three glass orbs of steam, frost and pink sparks",
-  "look": "burnt-orange fur with dark brown stripes, cream muzzle, one zigzag brow stripe, no head hair, gleeful copper eyes",
+  "pose": "He hurls a crackling ball of blue eel lightning, a green spell-serpent coiling round him, grinning in triumph, eyes on the viewer.",
+  "place": "At dusk, under storm clouds, in a marsh with a giant toad behind.",
+  "out": "a vivid ultramarine long coat with a tall flared collar and scorched tails, wide open over his bare furry chest and abs, one sleeve torn off, green scale embroidery, a wide green sash, a strap of scales and feathers, parchment trousers, dark blue boots",
+  "kit": "a glossy toad bubble, green serpent breath, blue eel sparks",
+  "look": "orange tiger, burnt-orange fur with dark brown stripes, a zigzag brow stripe, cream muzzle, chest and belly, short crown fur, rounded ears, copper eyes",
   "faces": [
-   "a smug look, one brow up",
-   "a huge know-it-all grin",
-   "ears back, insulted snarl",
-   "fur puffed, eyes sparkling"
-  ]
+   "a know-it-all raised brow",
+   "a gleeful, singed, fangy grin",
+   "whiskers bristling, an insulted snarl",
+   "fur on end, delighted eyes"
+  ],
+  "ears": ""
  },
  {
   "id": "faith-2",
@@ -325,22 +326,23 @@
  },
  {
   "id": "leadership-1",
-  "plan": "Commanding the whole yard with one raised finger",
-  "kind": "attitude",
-  "shape": "power stance",
+  "plan": "Commanding the world to kneel in his ruined palace",
+  "kind": "movement",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "He stands tall with one finger raised, baton behind his back, rows of recruits frozen behind him, his cool gaze on the viewer.",
-  "place": "On a crisp, clear forenoon, in a paved drill yard beside stone barracks.",
-  "out": "a porcelain-white double-breasted parade coat closed to the neck with long sleeves and silver buttons, fringed jade epaulettes, a jade silk sash, slim white trousers, polished silver-grey knee boots",
-  "kit": "a slim silver command baton with a carved jade tip",
-  "look": "immaculate blue-black fur, slim dark muzzle and chest, long pure white hair in a low tail with a jade ribbon, long-lashed almond-shaped pale green eyes",
+  "pose": "He sweeps his golden sceptre aside, commanding us to kneel, his heavy mantle billowing, his face calm and his eyes on the viewer.",
+  "place": "On a windy autumn evening, in a ruined, grass-grown palace court of broken marble.",
+  "out": "a heavy imperial-gold brocade mantle with a broad stiff collar and jade clasp falling to the floor, a slim upright gold crown set with jade, a high-collared porcelain-white silk robe to the ankle, a wide jade sash, gold-embroidered white slippers",
+  "kit": "a slender golden sceptre topped with a jade panther's head",
+  "look": "a black panther with silky blue-black fur, chest and belly too, pale green eyes, neat rounded ears, long pure white hair in a low tail with a jade ribbon",
   "faces": [
-   "eyes sideways, one ear turned away",
-   "one ear up, lips pressed smug",
-   "eyes closed, nostrils thin, waiting",
-   "undignified snort, nose crinkled"
-  ]
+   "a level gaze, lifted chin",
+   "a faint, gracious eye-crease",
+   "ears back, one fang bared",
+   "pale eyes wide, whiskers stiff"
+  ],
+  "ears": ""
  },
  {
   "id": "lore-5",

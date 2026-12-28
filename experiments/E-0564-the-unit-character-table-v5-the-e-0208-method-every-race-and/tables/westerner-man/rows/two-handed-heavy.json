@@ -4,10 +4,10 @@
   "group": "two-handed-heavy",
   "job": "Two-handed heavy (Melee fighting style)",
   "id": "two-handed-heavy-1",
-  "name": "European greatsword gate knight",
+  "name": "European greatsword death knight",
   "archetypeFamily": "stoic warrior",
-  "twist": "A silent European knight whose enormous greatsword has held the castle gate for twenty winters.",
-  "personality": "silent, steadfast, patient, protective",
+  "twist": "A silent European death knight who shut the gate on his own dying city and now carries its pale green fire on his greatsword.",
+  "personality": "silent, steadfast, grim, patient, protective",
   "expression": "level, unreadable stare, mouth firmly closed",
   "face": "a European face with fair skin, a strong straight nose, a heavy square jaw and deep-set steady grey eyes under thick straight brows; short black hair brushed back, a dense black beard trimmed square",
   "body": "bara",
@@ -16,25 +16,25 @@
   "heightCm": 189,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate, plain browned steel",
-  "clothes": "plain browned-steel full plate with large square pauldrons, a high steel collar and heavy gauntlets, a knee-length heraldic plum tabard edged in barley yellow and belted at the waist, head bare",
+  "clothingSubtype": "full plate, black with a gate-barred helm",
+  "clothes": "massive black full plate with large square pauldrons, a high steel collar and heavy gauntlets, its edges trimmed in green-tarnished bronze and a barred castle gate embossed across the closed breastplate; an open-faced black great helm with a raised visor of thick gate bars; a long, tattered black cloak hanging from both shoulders; pale green light glowing in the seams of the armour",
   "palette": [
    [
-    "browned steel",
-    "#7d7468"
+    "gate black",
+    "#1d2022"
    ],
    [
-    "heraldic plum",
-    "#6a2a5e"
+    "pale green fire",
+    "#a4f0b4"
    ],
    [
-    "barley",
-    "#e6cf85"
+    "tarnished bronze",
+    "#5f7f6c"
    ]
   ],
-  "kit": "an enormous wide-bladed greatsword with a plain straight crossguard and a plum leather grip",
-  "variant": "wide-bladed greatsword",
-  "work": "mining: cuts and lifts building stone at the quarry",
+  "kit": "an enormous wide-bladed black greatsword with a straight crossguard, deep-cut runes down the blade burning with pale green ghost fire",
+  "variant": "wide-bladed rune greatsword",
+  "work": "Mining: cuts and lifts building stone at the quarry",
   "heritage": "european",
   "skin": "fair",
   "dress": "western"

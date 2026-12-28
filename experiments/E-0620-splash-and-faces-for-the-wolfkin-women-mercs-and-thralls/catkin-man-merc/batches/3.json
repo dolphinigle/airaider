@@ -153,22 +153,23 @@
  },
  {
   "id": "polearm-3",
-  "plan": "General rallying the company, trident planted",
+  "plan": "Lion shogun raising his fan over whole armies",
   "kind": "attitude",
-  "shape": "power stance",
+  "shape": "overhead",
   "low": false,
   "eyes": "viewer",
-  "pose": "He stands tall with his trident planted, sweeping his other arm wide to rally his soldiers, smiling proudly at the viewer",
-  "place": "At sunrise, in strong wind, on a stone fortress wall.",
-  "out": "closed gilded scale armour shut over chest and belly, bare upper arms, a long sea-green cloak, lion-buckle belt, knee-length garnet war-kilt, gilded bracers and greaves, strapped sandals",
-  "kit": "a heavy bronze war trident with a garnet leather-bound shaft",
-  "look": "rich golden lion fur, pale cream muzzle, chest and belly, great flowing auburn mane, commanding orange eyes",
+  "pose": "He raises his gilt war fan high to command his army, great spear at his side, half-smiling proudly, eyes on the viewer.",
+  "place": "On a clear, windy morning, on a high ridge above rows of plain banners.",
+  "out": "a sea-green lacquered samurai helmet with short gilt horns, sea-green lamellar armour laced in garnet cord, closed armour shut over chest and belly, large square shoulder guards, gilt-edged forearm plates, hanging skirt plates, wide garnet trousers, armoured shins, straw sandals",
+  "kit": "a three-pronged war spear and gilt iron war fan",
+  "look": "lion, golden fur, pale cream muzzle, a great flowing auburn mane falling past the shoulders, short auburn chin beard, orange eyes, rounded ears",
   "faces": [
-   "one ear on you, brow cocked",
-   "head back, bellowing a victory song",
-   "quiet, nose lowered, eyes boring in",
-   "voice cracked mid-speech, lips clamped"
-  ]
+   "a steady, kingly gaze",
+   "a big-hearted, half-fanged smile",
+   "a full lion's roar",
+   "mane bristling, brows leaping up"
+  ],
+  "ears": ""
  },
  {
   "id": "single-weapon-4",

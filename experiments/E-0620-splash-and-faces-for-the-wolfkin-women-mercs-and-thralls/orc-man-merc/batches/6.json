@@ -20,22 +20,23 @@
  },
  {
   "id": "crossbow-3",
-  "plan": "Burglar swings over the rooftops on his own rope",
+  "plan": "Phantom thief leaping off the opera house roof",
   "kind": "movement",
   "shape": "leap",
   "low": false,
   "eyes": "viewer",
-  "pose": "He swings over the rooftops on his crossbow's taut rope, legs flying, a sly smirk and bright eyes on the viewer.",
-  "place": "On a clear moonlit night, above the steep tiled roofs of an old town.",
-  "out": "a dark grey matt hide climbing jerkin laced close, long fitted sleeves, fingerless gloves, tight hide breeches with straw-coloured lacing, a bright orange neck scarf, soft grey boots",
-  "kit": "a compact crossbow with grappling bolt and rope reel",
-  "look": "slate-green skin, short tousled black hair with one thin braid by the left ear, narrow sly green eyes, small pointed tusks, a gold hoop earring",
+  "pose": "He leaps off the roof firing his grapple crossbow, white cape spread wide and calling cards scattering, smirking slyly, eyes on the viewer.",
+  "place": "On a starry night, high above the domed roof of a grand opera house.",
+  "out": "a low white silk top hat with an orange band, a white half mask over one eye, a long white cape lined in bright orange, a charcoal tailcoat, a fitted orange waistcoat, a white shirt with bow tie, charcoal trousers, white gloves, black boots",
+  "kit": "a compact grapple crossbow with rope reel, white calling cards",
+  "look": "smooth slate-green skin, short tousled black hair with one thin braid by the left ear, narrow green eyes, small pointed tusks, a small gold hoop",
   "faces": [
-   "looking up sideways, sly half-smile",
-   "lips pressed, cheeks bursting with laughter",
-   "blowing hair off brow, eyes flat",
-   "face frozen, only eyes sliding sideways"
-  ]
+   "a sly, sideways glance",
+   "a mischievous, crooked smirk",
+   "a clenched, wounded-pride grin",
+   "mask slipping, mouth ajar"
+  ],
+  "ears": ""
  },
  {
   "id": "draconic-4",

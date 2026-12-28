@@ -134,22 +134,23 @@
  },
  {
   "id": "magic-unorthodox-4",
-  "plan": "Giant yawn, golden sand felling a whole charge",
-  "kind": "movement",
-  "shape": "throw",
-  "low": false,
+  "plan": "Time mage yawning on a slow drift of golden sand",
+  "kind": "quiet",
+  "shape": "lie",
+  "low": true,
   "eyes": "viewer",
-  "pose": "She flings a huge glittering arc of golden sand from her scoop mid-yawn, charging knights toppling asleep behind her, drowsy eyes on the viewer.",
-  "place": "At hazy lilac dusk, in a trampled barley field below a castle.",
-  "out": "a loose dream-mauve silk robe slipped off both shoulders, wide trailing sleeves, gold embroidered edges, braided gold cord, over a short opaque dark slate satin slip, bare legs, slate velvet slippers",
-  "kit": "a small brass scoop and a velvet pouch of glowing sand",
-  "look": "light brown skin, tousled lavender hair loose to her waist, drowsy purple slit eyes with long dark lashes, full lips, fluffy grey cat ears",
+  "pose": "She sprawls on a floating drift of golden sand, one arm round her glowing hourglass, yawning, sleepy eyes on the viewer.",
+  "place": "On a golden afternoon, in an old clock tower loft with giant wooden gears.",
+  "out": "a loose dream-mauve silk robe slipped off both shoulders, wide sleeves embroidered with gold sundials and moons, a braided gold cord, a short opaque night-slate satin slip with a structured bodice, a gold sundial collar, slate velvet slippers",
+  "kit": "a large brass-framed hourglass with ribbons of glowing golden sand",
+  "look": "light brown skin, tousled lavender hair falling loosely to her waist, drowsy purple eyes with slit pupils, long-haired grey cat ears with soft tufts",
   "faces": [
-   "huge yawn, one fang, eyes watering",
-   "cheek on hand, dozing, smiling, drooling",
-   "pillow-creased cheek, heavy-browed grumpy glare",
-   "mid-sneeze, sand on nose, eyes scrunched"
-  ]
+   "heavy eyelids, slack ears",
+   "a sleepy, purring half-smile",
+   "a grumpy, woken-up squint",
+   "a yawn frozen midway"
+  ],
+  "ears": ""
  },
  {
   "id": "polearm-1",

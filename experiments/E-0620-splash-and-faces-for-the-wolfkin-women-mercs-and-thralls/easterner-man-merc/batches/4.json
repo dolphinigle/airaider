@@ -20,22 +20,23 @@
  },
  {
   "id": "crossbow-1",
-  "plan": "Bounty hunter wrenches his heavy arbalest cocked",
-  "kind": "movement",
-  "shape": "draw or aim",
+  "plan": "Vampire hunter waiting on the castle bridge",
+  "kind": "attitude",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He wrenches the iron lever back to cock his heavy arbalest, arms straining, his unimpressed face turned to the viewer, eyes on the viewer",
-  "place": "On a grey evening, in light rain, in a reedy marsh with a plank path.",
-  "out": "a rib-length rust-brown hooded mantle with jade-green lining, hood down, open over his bare chest and abs, pale straw forearm wraps, a dark leather chest strap, rust-brown breeches, a jade-green belt, dark brown knee-high boots",
-  "kit": "a heavy steel-bowed arbalest and a quiver of green-fletched bolts",
-  "look": "fair skin, glossy straight black hair with a short blunt fringe and a low tail, flat narrow dark brown eyes",
+  "pose": "He stands with the heavy arbalest resting on his shoulder and a wooden stake in hand, coat blowing, coolly unimpressed, eyes on the viewer.",
+  "place": "Under a huge red moon, bats flying, on the stone bridge to a vampire's castle.",
+  "out": "a long dusk-blue coat with a high turned-up collar and wide sleeves, wide open over his bare chest and abs, a leather strap of glass vials, white cloth forearm wraps, rust-brown breeches, a plain leather belt, knee-high black boots",
+  "kit": "a heavy steel-bowed arbalest and a quiver of wooden stakes",
+  "look": "Japanese, fair skin, glossy black hair with a short blunt fringe, tied in a low tail, narrow dark brown single-lidded eyes",
   "faces": [
-   "one eye shut, the other cold",
-   "both eyes open, brows relaxed",
-   "nose wrinkled as at spoiled fish",
-   "chin pulled in, lips pursed"
-  ]
+   "a cool, unimpressed stare",
+   "one mouth corner barely lifted",
+   "lowered brows, a deadly flat glare",
+   "eyes slightly widened, lips parted"
+  ],
+  "ears": ""
  },
  {
   "id": "draconic-2",
@@ -210,22 +211,23 @@
  },
  {
   "id": "two-handed-heavy-3",
-  "plan": "Last man left, lazily answering the roll call",
-  "kind": "attitude",
-  "shape": "lean",
+  "plan": "Splitting his hated master's throne, still looking bored",
+  "kind": "movement",
+  "shape": "overhead",
   "low": false,
   "eyes": "viewer",
-  "pose": "He leans heavily on his upright great axe and lifts one lazy hand to answer roll call, smirking wearily, eye on the viewer.",
-  "place": "On a chilly, overcast morning, in a muster field of empty, sagging tents.",
-  "out": "closed armour, shut over chest and belly: a long-sleeved pewter-blue mail shirt with upright steel belly plates, a rust-orange fox-fur collar, a wide iron belt, dark wool trousers, fur-topped hide boots",
-  "kit": "a broad two-handed great axe with a worn ash haft",
-  "look": "fair skin, unshaven jaw, shaggy dark grey hair falling round his ears, one bored brown eye, the right eye scarred shut under an old healed cut",
+  "pose": "He brings his great axe down through a gilded throne, embers flying, his bored smirk and one eye on the viewer.",
+  "place": "At smoky dusk, in a burnt Korean throne hall with charred red pillars.",
+  "out": "a long coat of soot-black iron plates laced in charred red cord, closed over chest and belly, layered shoulder guards, a ragged ash-grey half cape, a plain iron browband, dark padded trousers, iron-plated boots, a few plate edges glowing like embers",
+  "kit": "a broad black great axe, its cracked runes smouldering ember-red",
+  "look": "fair skin, shaggy dark grey hair round his ears, an unshaven jaw, one brown eye, the right eye scarred shut under an old healed cut",
   "faces": [
-   "head sagging, one eyelid drooping",
-   "snorting through nose, lips refusing",
-   "hollow-cheeked scowl, eyes flinty",
-   "patting his cheek, surprised he's alive"
-  ]
+   "a flat, one-eyed bored look",
+   "a dry, crooked smirk",
+   "bared teeth, a burning glare",
+   "smirk gone, eye wide open"
+  ],
+  "ears": ""
  },
  {
   "id": "weapon-and-shield-4",

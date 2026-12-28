@@ -4,9 +4,9 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-1",
-  "name": "Catkin parade-ground prince",
+  "name": "Catkin fallen-empire emperor",
   "archetypeFamily": "aloof prince",
-  "twist": "A distant, elegant catkin prince who commands the drill yard with one raised finger.",
+  "twist": "A distant, far too calm catkin emperor in a tall crown and golden mantle who lost his empire and still expects the world to kneel.",
   "personality": "distant, elegant, composed, exacting",
   "expression": "cool, level gaze with a faintly lifted chin",
   "face": "a handsome adult black panther's face with immaculate, silky blue-black fur, smooth cheeks, a slim, straight, masculine dark muzzle and a black nose; almond-shaped pale green eyes under long lashes; neat rounded ears; long pure white hair growing out of his crown fur, swept back between the ears into a low tail tied with a jade ribbon",
@@ -15,10 +15,14 @@
   "mark": "",
   "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "military",
-  "clothingSubtype": "fitted parade uniform, infantry",
-  "clothes": "a high-collared porcelain-white parade coat, double-breasted with silver buttons and cut close at the waist, fringed jade epaulettes, a jade silk sash around the waist, slim white trousers and polished silver-grey knee boots; fully covered, the broad shoulders and narrow waist clearly shaped",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "imperial robe with golden mantle and crown",
+  "clothes": "a heavy imperial-gold brocade mantle with a broad stiff collar, fastened across the shoulders by a jade clasp and falling to the floor; a slim upright gold crown set with jade between his ears; a high-collared porcelain-white silk robe fitted over the broad chest, bound at the narrow waist by a wide jade sash and falling straight to the ankle; white slippers embroidered in gold",
   "palette": [
+   [
+    "imperial gold",
+    "#d9a520"
+   ],
    [
     "porcelain white",
     "#f7f8fa"
@@ -26,15 +30,11 @@
    [
     "jade",
     "#2fa37c"
-   ],
-   [
-    "silver",
-    "#bfc5cc"
    ]
   ],
-  "kit": "a slim silver command baton with a carved jade tip",
-  "variant": "jade command baton",
-  "work": "Leadership: drill trainer, commands the recruits' formation drill in the drill yard"
+  "kit": "a slender golden sceptre topped with a carved jade panther's head",
+  "variant": "jade-headed imperial sceptre",
+  "work": "Leadership: drill trainer, commands the recruits' formation drill in the drill yard as if they were his imperial guard"
  },
  {
   "kind": "merc",

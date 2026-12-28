@@ -324,22 +324,23 @@
  },
  {
   "id": "leadership-5",
-  "plan": "Strolling backward, luring you on with silver",
+  "plan": "Vizier quietly offering us the palace guards' price",
   "kind": "attitude",
-  "shape": "walk",
+  "shape": "lean",
   "low": false,
   "eyes": "viewer",
-  "pose": "She strolls backward ahead of us, dangling a heavy purse of silver and beckoning with her scroll case, sly smile and eyes on the viewer.",
-  "place": "On a hazy market morning, on a cobbled lane outside a half-timbered inn.",
-  "out": "a fitted ink-black officer coat buttoned to the waist with mustard fringed epaulettes, long sleeves and tails, an ice-blue silk cravat and sash, tight black breeches, tall riding boots, a black tricorne",
-  "kit": "a heavy purse of silver coins, a capped leather scroll case",
-  "look": "warm olive skin, black hair in a sleek side-swept low knot, dark green eyes, strongly arched brows, narrow aquiline nose, small gold hoops",
+  "pose": "She leans from behind a palace column, cobra staff in hand, holding out a heavy purse of silver, smiling slyly, eyes on the viewer.",
+  "place": "On a warm moonlit night, in a palace colonnade with guards looking away.",
+  "out": "a floor-length venom-green court robe, close cut, closed to the neck with gold clasps, a tall pointed black collar, long hanging sleeves lined in black, a gold serpent girdle, a small black cap with one emerald, pointed black slippers",
+  "kit": "a black staff with golden cobra head, a purse",
+  "look": "warm olive skin, long black hair in a sleek side-swept low knot, dark green eyes, strongly arched brows, gold hoop earrings, long gold-painted nails",
   "faces": [
-   "head inclined, nodding, all sympathy",
-   "eyes lowered, sly smile, dimple showing",
-   "still smiling, chin down, eyes unblinking",
-   "eyes narrowed downward, lips silently moving"
-  ]
+   "a smooth, weighing side-glance",
+   "a honeyed, closed-lip smile",
+   "a smile with dead eyes",
+   "a quick blink, lips pursed"
+  ],
+  "ears": ""
  },
  {
   "id": "mining-4",

@@ -210,22 +210,23 @@
  },
  {
   "id": "two-handed-heavy-4",
-  "plan": "His axe haft bars the doors against a battering ram",
+  "plan": "Rune knight's great axe sweeps a blazing turquoise arc",
   "kind": "movement",
-  "shape": "brace or block",
+  "shape": "side swing",
   "low": false,
   "eyes": "viewer",
-  "pose": "He holds the bursting palace doors shut with his back and his great axe, splinters flying, his calm face and eyes on the viewer.",
-  "place": "At midnight, by torchlight, inside a prince's sandstone hall with tall cedar doors.",
-  "out": "a sleeveless night-indigo steel half-plate, closed over chest and belly, an ochre crescent moon across the chest, crescent shoulder plates, indigo forearm guards, a flat white-jade belt, very full white-jade trousers, tall indigo boots",
-  "kit": "a long-hafted great axe with twin crescent blades",
-  "look": "deep warm brown skin, a cleanly shaved head, a thick black curled moustache, deep-set unwavering brown eyes, a gold ring in one ear",
+  "pose": "He swings his great twin-crescent axe in a wide arc trailing blazing turquoise runes, chin raised, steady eyes on the viewer.",
+  "place": "At dusk, before the tall sandstone gate of a desert prince's palace.",
+  "out": "closed sleeveless night-indigo steel half-plate, shut over chest and belly, glowing turquoise runes across it, crescent shoulder plates, bare arms, steel wrist guards, a white-jade cloth belt, full white-jade trousers, tall indigo boots",
+  "kit": "a long-hafted twin-crescent great axe with glowing turquoise runes",
+  "look": "deep warm brown skin, a cleanly shaved head, a thick black curled moustache, brown eyes, a gold earring, glowing turquoise runes down both arms",
   "faces": [
-   "a calm, chin-raised gaze",
-   "a small, dignified smile",
-   "a cold, stony stare",
-   "slightly widened, watchful eyes"
-  ]
+   "a calm, chin-high gaze",
+   "a moustache-lifting proud smile",
+   "a stony, lowered-brow stare",
+   "raised brows, moustache stiff"
+  ],
+  "ears": ""
  },
  {
   "id": "alchemy-1",

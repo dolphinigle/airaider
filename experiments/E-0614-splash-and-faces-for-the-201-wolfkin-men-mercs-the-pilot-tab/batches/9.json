@@ -153,22 +153,23 @@
  },
  {
   "id": "single-weapon-1",
-  "plan": "Courteous duellist doffs his hat in mid-lunge",
+  "plan": "Masked avenger lunging down the tyrant's dinner table",
   "kind": "movement",
   "shape": "thrust",
   "low": false,
   "eyes": "viewer",
-  "pose": "He lunges deep with his rapier while sweeping off his plumed hat in greeting, a courteous half-smile and calm eyes on the viewer",
-  "place": "Early morning, in a formal garden with clipped hedges and gravel paths.",
-  "out": "a burgundy cavalry coat buttoned close with skirts flaring to the knee, a white lace cravat and cuffs, a teal silk waist sash, snug white breeches, tall burgundy boots, a wide burgundy hat with a teal plume",
-  "kit": "a slender rapier with silver basket hilt and teal knot",
-  "look": "silver-fawn fur, white muzzle and cheeks, wavy chestnut hair tied at the nape with a teal ribbon, warm hazel eyes with dark lashes",
+  "pose": "He lunges with his rapier along a banquet table, goblets flying and cape streaming, smiling courteously, his face and eyes on the viewer.",
+  "place": "At midnight, in a tyrant's dark-panelled dining hall lit by tall silver candlesticks.",
+  "out": "a black cloth eye mask, a flat wide-brimmed black hat with ear openings, a loose black silk shirt open to the waist over his furry chest, a long black cape lined in burgundy satin, a teal sash, black breeches laced in burgundy, black gloves, tall riding boots",
+  "kit": "a slender silver-hilted rapier with a teal sword knot",
+  "look": "wolf, silver-fawn fur, white muzzle, chest and belly, wavy chestnut hair tied at the nape with a teal ribbon, warm hazel eyes, upright ears",
   "faces": [
-   "a composed, attentive look",
-   "a courteous half-smile",
-   "a polite, icy smile",
-   "a politely startled blink"
-  ]
+   "a gracious, too-calm look",
+   "a polished dinner-guest smile",
+   "courteous lips, murderous eyes",
+   "ears pricked, mask-framed stare"
+  ],
+  "ears": ""
  },
  {
   "id": "spirit-unorthodox-2",

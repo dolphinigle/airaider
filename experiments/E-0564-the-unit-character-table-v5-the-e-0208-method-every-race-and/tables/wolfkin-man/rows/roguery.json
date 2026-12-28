@@ -152,10 +152,10 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-5",
-  "name": "Wolfkin quiet court charmer",
+  "name": "Wolfkin pipe-smoking detective",
   "archetypeFamily": "cool guy",
-  "twist": "A cool, quiet wolfkin courtier who says little and wins people over by listening to them.",
-  "personality": "cool, quiet, attentive, dry",
+  "twist": "A cool wolfkin detective in a long coat who smokes his pipe, says little and listens until the guilty talk.",
+  "personality": "cool, quiet, attentive, dry, perceptive",
   "expression": "cool half-lidded gaze, barest hint of a smile",
   "face": "a striking adult wolf's face with blue-black fur and a long slate-grey muzzle; steady pale amber eyes, a slate-grey fleck under each one; smooth steel-blue hair growing out of his crown fur, long bangs falling over one eye, cropped short at the back",
   "body": "hunk",
@@ -163,25 +163,25 @@
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "tight high-neck shirt and jacket",
-  "clothes": "a tight bright-mulberry fine-knit shirt with a high neck, stretched over his chest and abs, under a cropped deep-indigo wool jacket worn unbuttoned with the sleeves pushed up, narrow deep-indigo trousers, a black belt with an amber buckle, soft black ankle boots",
+  "clothingSubtype": "detective's caped coat over a tight high-neck shirt",
+  "clothes": "a long tobacco-brown wool coat with a short shoulder cape and a turned-up collar, hanging open over a tight bright-mulberry fine-knit shirt with a high neck, stretched across his chest and abs; a brown leather belt with an amber buckle and a small notebook pouch, narrow dark brown trousers, thin leather gloves and polished ankle boots",
   "palette": [
+   [
+    "tobacco brown",
+    "#6b4a30"
+   ],
    [
     "bright mulberry",
     "#b03a78"
-   ],
-   [
-    "deep indigo",
-    "#32307a"
    ],
    [
     "pipe amber",
     "#e0a458"
    ]
   ],
-  "kit": "a long, thin smoking pipe with an amber mouthpiece and a small brass bowl",
-  "variant": "slim amber pipe",
-  "work": "Roguery: keeps company with nobles at the Salon",
+  "kit": "a curved smoking pipe with an amber mouthpiece, a round brass-framed magnifying lens and a small leather notebook",
+  "variant": "pipe, lens and notebook",
+  "work": "Roguery: keeps company with nobles at the Salon and draws out their secrets by listening",
   "mark": ""
  }
 ]

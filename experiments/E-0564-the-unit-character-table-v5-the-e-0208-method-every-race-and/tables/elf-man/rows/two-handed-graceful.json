@@ -115,9 +115,9 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-4",
-  "name": "Elf flamberge lord",
+  "name": "Elf dethroned dark lord",
   "archetypeFamily": "sadistic villain",
-  "twist": "A cruel, elegant elf lord who duels with a flame-bladed sword and savours his opponents' fear.",
+  "twist": "A cruel, elegant elf dark lord in a horned crown who lost his throne and savours planning his return.",
   "personality": "cruel, elegant, patient, arrogant",
   "expression": "a thin, cold smile with half-lidded, amused eyes",
   "face": "pointed elf ears, pale porcelain skin, a narrow, sharply sculpted adult face with high cutting cheekbones, a thin aquiline nose and thin curved lips, finely arched black brows over narrow violet eyes, sleek blue-black hair cut in a straight blunt line at the chin with a sharp side part",
@@ -127,24 +127,24 @@
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "slim black full plate with a high collar",
-  "clothes": "slim close-fitted black lacquered plate armour shaped to a narrow waist, every plate edged in deep crimson enamel with fine ember-gold filigree along the seams, a tall flared gorget collar rising to the jaw, pointed layered pauldrons, long articulated black gauntlets, short crimson-lined tassets over fitted black breeches, tall black plated greaves",
+  "clothingSubtype": "slim thorn-spiked black full plate with a heavy cape",
+  "clothes": "slim black lacquered full plate shaped to a narrow waist, every edge drawn out into fine thorn-like spikes, a tall flared collar rising to the jaw, long clawed gauntlets, pointed black greaves, a heavy floor-length cape of royal purple velvet with a frayed hem fastened by pale gold chains, and a slender black crown with two low, swept-back horns",
   "palette": [
    [
     "black lacquer",
     "#1a181d"
    ],
    [
-    "deep crimson",
-    "#7d1428"
+    "royal purple",
+    "#54277d"
    ],
    [
-    "ember gold",
-    "#d9962a"
+    "pale gold",
+    "#d8bf78"
    ]
   ],
-  "kit": "a long wavy-bladed flamberge with an ember-gold crossguard and a crimson-wrapped grip",
-  "variant": "flamberge",
+  "kit": "a long wavy-bladed black flamberge with a thorned pale-gold crossguard and a purple-wrapped grip",
+  "variant": "black flamberge",
   "work": "Intimidation: thrall master, keeps the camp's thralls in line"
  }
 ]

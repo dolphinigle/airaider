@@ -43,10 +43,10 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-2",
-  "name": "Desert lamellar outrider",
+  "name": "Desert dune dragoon",
   "archetypeFamily": "kuudere",
-  "twist": "A cool Desert caravan outrider who keeps watch with a long spear and speaks only when it matters.",
-  "personality": "calm, reserved, watchful, quietly loyal",
+  "twist": "A cool, proud Desert dragoon in dragon-shaped armour who leaps from the high dunes and lets her long lance speak.",
+  "personality": "calm, proud, reserved, watchful, quietly loyal",
   "expression": "a level, unreadable gaze",
   "face": "a Desert face, warm brown skin, black hair in a long low braid, cool grey eyes under straight dark brows, a high-bridged nose, sharp cheekbones",
   "body": "athletic",
@@ -54,24 +54,24 @@
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "char-aina mirror plates over mail",
-  "clothes": "a polished steel char-aina of four square mirror plates laced together with indigo cord over a hip-length long-sleeved steel mail shirt, a steel mail hood worn down around the neck, a quilted sand-coloured gambeson skirt falling straight to the knee, fitted indigo trousers, soft sand leather riding boots",
+  "clothingSubtype": "dragon-shaped scale plate with a dragon helmet",
+  "clothes": "close-fitting dragon-shaped armour in dune-gold steel, a cuirass of overlapping scales covering chest and belly, shoulder plates shaped like folded wings, clawed gauntlets, an open-faced helmet formed as a dragon's head with short swept-back horns, an indigo sash and split indigo riding skirt to the knee, fitted dark trousers and scaled greaves with taloned steel toes",
   "palette": [
    [
-    "sand",
-    "#d3bb87"
-   ],
-   [
-    "steel",
-    "#848b93"
+    "dune gold",
+    "#d0a552"
    ],
    [
     "indigo",
     "#283a7a"
+   ],
+   [
+    "steel",
+    "#848b93"
    ]
   ],
-  "kit": "a long steel-tipped cavalry spear with an indigo horsetail tassel",
-  "variant": "tasselled cavalry spear",
+  "kit": "a long steel lance with a slender winged head, a dragon-scaled socket and an indigo tassel",
+  "variant": "long dragoon's lance",
   "work": "leadership: drill trainer who sets the guard watches",
   "heritage": "desert",
   "skin": "brown",

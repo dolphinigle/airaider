@@ -43,9 +43,9 @@
   "group": "single-weapon",
   "job": "Single weapon (Melee fighting style)",
   "id": "single-weapon-2",
-  "name": "Slavic wandering swordswoman",
+  "name": "Slavic hooded village avenger",
   "archetypeFamily": "stoic warrior",
-  "twist": "A solitary Slavic swordswoman in a long coat who protects villages and leaves before morning.",
+  "twist": "A solitary Slavic masked avenger in a black cape who frees villages by night and lives among them unnoticed by day.",
   "personality": "solitary, calm, dutiful, quiet, kind",
   "expression": "a solemn, level gaze, lips closed",
   "face": "a Slavic face, an adult woman with pale cool skin, a long oval shape, high wide cheekbones, a slim straight nose, deep-set solemn silver-grey eyes under straight dark brows, pale lips; long straight dark-ash hair parted at the side, falling past the chest from under her hood",
@@ -54,9 +54,13 @@
   "mark": "",
   "heightCm": 179,
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long hooded travelling kaftan",
-  "clothes": "an ankle-length rain-grey wool travelling kaftan with a straight loose cut, crossed over at the front and edged in birch white, a deep soft hood, a long deep maroon scarf wrapped around the neck, a narrow maroon cloth sash, plain dark grey trousers, worn black leather boots and fingerless gloves",
+  "clothingSubtype": "hooded black cape over a village tunic",
+  "clothes": "a narrow black leather mask around the eyes beneath the deep hood of a heavy black wool cape that falls to the ankles; under it a rain-grey wool tunic to the knee with a high side-buttoned collar and birch-white embroidered edging, a wide deep maroon sash, plain dark grey trousers, fingerless black gloves and worn black leather boots",
   "palette": [
+   [
+    "cape black",
+    "#24262b"
+   ],
    [
     "rain grey",
     "#8d99a3"
@@ -64,14 +68,10 @@
    [
     "deep maroon",
     "#551a28"
-   ],
-   [
-    "birch white",
-    "#ece9e0"
    ]
   ],
-  "kit": "a plain straight arming sword with a simple steel crossguard and a maroon-wrapped grip, and an undecorated dark scabbard",
-  "variant": "plain arming sword",
+  "kit": "a thin straight sword with a simple steel crossguard and a maroon-wrapped grip, and a plain black scabbard",
+  "variant": "slim straight sword",
   "work": "crafting: shapes planks and pegs for doors, shutters and fences in the woodworking shop",
   "heritage": "slavic",
   "skin": "fair",

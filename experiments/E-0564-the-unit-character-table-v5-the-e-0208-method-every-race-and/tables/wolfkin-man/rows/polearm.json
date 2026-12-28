@@ -4,9 +4,9 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-1",
-  "name": "Wolfkin threshold halberdier",
+  "name": "Wolfkin last-door reaper",
   "archetypeFamily": "loyal retainer",
-  "twist": "A devoted wolfkin halberdier who has guarded his lady's door faithfully for many years.",
+  "twist": "A huge, devoted wolfkin reaper in a black hood who guards the last door and walks each soul through with his scythe.",
   "personality": "loyal, formal, patient, shy",
   "expression": "composed and dutiful, a faint blush over the muzzle",
   "face": "light grey wolf face with a clean white muzzle, a straight noble snout, a strong square jaw, calm sky-blue eyes under level dark grey brows, tall upright ears with white inner fur, a faint pink blush across the bridge of the nose; short sleek fur over his crown, no head hair",
@@ -15,24 +15,24 @@
   "heightCm": 195,
   "bulge": "none",
   "clothingFamily": "armored, heavy",
-  "clothingSubtype": "full plate with surcoat",
-  "clothes": "mirror-polished silver full plate shaped to his broad chest, a sleeveless sky-blue surcoat with navy trim belted at the waist and falling to mid-thigh, rounded silver pauldrons edged in navy, silver gauntlets and greaves, an open-faced silver helm with ear openings and a short sky-blue plume, his whole face showing",
+  "clothingSubtype": "black scale cuirass under a hooded mantle",
+  "clothes": "a deep raven-black hood with ear openings, his whole face showing, on a heavy black mantle with a ragged hem and a pale sky-blue lining; under it a closed cuirass of blackened steel scales shaped to his massive chest and abs, bare furry upper arms, black steel gauntlets, a broad belt with a silver key clasp, black trousers and steel greaves",
   "palette": [
    [
-    "polished silver",
+    "raven black",
+    "#17181d"
+   ],
+   [
+    "pale sky lining",
+    "#9fcdea"
+   ],
+   [
+    "key silver",
     "#c3cbd3"
-   ],
-   [
-    "sky surcoat",
-    "#5aa7dd"
-   ],
-   [
-    "navy trim",
-    "#1e2a4a"
    ]
   ],
-  "kit": "a shoulder-high ceremonial halberd with an engraved silver axe blade, a navy-wrapped shaft and a small sky-blue tassel",
-  "variant": "ceremonial halberd",
+  "kit": "a great war scythe with a broad curved silver blade, a black shaft and a small pale-blue lantern hanging below the blade",
+  "variant": "great war scythe",
   "work": "Leadership: sets the guard rota and runs the household",
   "mark": ""
  },

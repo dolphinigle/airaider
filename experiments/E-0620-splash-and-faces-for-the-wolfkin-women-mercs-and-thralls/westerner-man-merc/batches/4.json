@@ -229,22 +229,23 @@
  },
  {
   "id": "weapon-and-shield-4",
-  "plan": "flinging himself in the way, buckler bursting a firebolt",
+  "plan": "Hoplite breaking the line, spear and bull shield first",
   "kind": "movement",
-  "shape": "brace or block",
+  "shape": "thrust",
   "low": false,
   "eyes": "viewer",
-  "pose": "He throws himself across the way, his small shield smashing a fiery bolt to sparks, grinning fiercely, eyes on the viewer",
-  "place": "On a hot, dusty evening, in a narrow city alley under old brick arches.",
-  "out": "a closed sleeveless black boiled-leather cuirass with three bronze discs, a flame-red padded guard on the sword arm, a wide black belt, short flame-red wool breeches, bronze greaves, strapped sandals",
-  "kit": "a curved sica sword, a small round flame-rimmed bronze shield",
-  "look": "flushed fair skin, short spiky auburn hair swept up from the brow, blazing green eyes, angled auburn brows, a high-bridged nose, clean-shaven",
+  "pose": "He charges out ahead of the line, bull shield forward, stabbing his bronze spear over its rim, grinning fiercely, eyes on the viewer.",
+  "place": "On a hot, clear morning, on a sandy beach beside landed wooden warships.",
+  "out": "a bright bronze open-faced helmet with a flame-red crest, a bare chest crossed by one black leather strap, a flame-red cloak, a wide black belt, short flame-red wool breeches, bronze forearm guards, bronze greaves, strapped sandals",
+  "kit": "a leaf-bladed bronze spear, a round red-bull bronze shield",
+  "look": "flushed fair skin, short spiky auburn hair swept up from the brow, blazing green eyes under angled auburn brows, clean-shaven",
   "faces": [
-   "a restless, spoiling-for-it look",
-   "a fierce, sparkling grin",
-   "a shouting, red-faced glare",
-   "a jolted, protective stare"
-  ]
+   "jaw out, itching to fight",
+   "a huge, boastful grin",
+   "a red-faced, roaring snarl",
+   "a blurting, brows-high gawp"
+  ],
+  "ears": ""
  },
  {
   "id": "animal-handling-4",
@@ -362,22 +363,23 @@
  },
  {
   "id": "negotiation-1",
-  "plan": "pouring a long golden ribbon of oil into scales",
-  "kind": "movement",
-  "shape": "work with the hands",
+  "plan": "Opening his coat on tonight's stolen goods",
+  "kind": "attitude",
+  "shape": "power stance",
   "low": false,
   "eyes": "viewer",
-  "pose": "He pours a long golden ribbon of oil from his flask into the swaying scales, smiling knowingly, his sharp eyes on the viewer",
-  "place": "In slanting late morning light, in a cool stone storehouse of tall clay oil jars.",
-  "out": "a flowing terracotta-pink robe closed to the neck and falling to the floor, wide long sleeves, a broad olive-gold silk sash, a deep lapis-blue mantle over both shoulders, soft tan slippers",
-  "kit": "a glass flask of golden olive oil, small bronze hand scales",
-  "look": "fair skin, glossy dark brown waves combed off the forehead, a thin trimmed beard along the jaw, hooded hazel eyes, arched brows",
+  "pose": "He holds his coat wide open on its glittering rows of stolen trinkets, bronze scales in his other hand, winking at the viewer.",
+  "place": "Late in the evening, in a narrow Roman back alley under a single oil lamp.",
+  "out": "a roomy ankle-length terracotta wool coat with an oil-gold satin lining full of small pockets, a closed lapis-blue tunic to the knee, a plain leather belt, loose dark trousers, soft tan leather shoes, a heavy gold signet ring",
+  "kit": "bronze hand scales with gold coins, stolen jewels, spoons and watches",
+  "look": "dark brown hair in glossy waves swept off the forehead, fair skin, an aquiline nose, hooded hazel eyes, a thin trimmed beard along the jaw",
   "faces": [
-   "head tilted, sympathetic brows, sharp eyes",
-   "eyes squeezed to slits, cheeks gleaming",
-   "smile gone thin, stare turned sharp",
-   "smile stuck on, one eye twitching"
-  ]
+   "a warm smile, sly wink",
+   "a rich, silent chuckle",
+   "a smile that leaves his eyes",
+   "hooded eyes suddenly wide open"
+  ],
+  "ears": ""
  },
  {
   "id": "roguery-5",

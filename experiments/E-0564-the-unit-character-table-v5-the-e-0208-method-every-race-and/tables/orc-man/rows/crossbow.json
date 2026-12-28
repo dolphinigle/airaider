@@ -78,9 +78,9 @@
   "group": "crossbow",
   "job": "Crossbow (Ranged fighting style)",
   "id": "crossbow-3",
-  "name": "Orc grapple-crossbow burglar",
+  "name": "Orc grapple-crossbow phantom thief",
   "archetypeFamily": "sly rogue",
-  "twist": "A quick-witted orc burglar whose rope-firing crossbow gets him in and out of anything.",
+  "twist": "A quick-witted orc phantom thief in a top hat and white cape who shoots his calling card in before the rope.",
   "personality": "quick-witted, sly, confident, playful",
   "expression": "sly sideways smirk, eyes bright with mischief",
   "face": "smooth slate-green skin, a lean angular young adult face with high cheekbones and a sharp clean-shaven jaw, short tousled black hair with one thin braid falling beside the left ear, small pointed tusks, narrow sly green eyes under arched brows, a small gold hoop in one ear",
@@ -89,24 +89,24 @@
   "mark": "",
   "heightCm": 176,
   "bulge": "none",
-  "clothingFamily": "skintight",
-  "clothingSubtype": "laced climbing hides",
-  "clothes": "a dark grey matt hide climbing jerkin laced close down the front and both sides, long fitted sleeves ending in fingerless gloves, matching tight hide breeches with straw-coloured rope lacing down the outer legs, a bright orange neck scarf, a slim tool belt and soft grey split-toed boots",
+  "clothingFamily": "costume",
+  "clothingSubtype": "phantom thief",
+  "clothes": "a low white silk top hat with an orange band, a white half mask over one eye, and a long white cape lined in bright orange; a charcoal evening tailcoat cut close to the wide shoulders, a fitted orange waistcoat, a white shirt with a loose bow tie, slim charcoal trousers, white gloves and soft black climbing boots",
   "palette": [
    [
-    "burglar grey",
+    "cape white",
+    "#f7f5ef"
+   ],
+   [
+    "evening charcoal",
     "#3d424a"
    ],
    [
-    "scarf orange",
+    "bright orange",
     "#ee7b30"
-   ],
-   [
-    "rope straw",
-    "#dbc491"
    ]
   ],
-  "kit": "a compact crossbow loaded with an iron three-pronged grappling bolt, its straw-coloured rope wound on a wooden reel under the stock, a spare rope coil at the belt",
+  "kit": "a compact crossbow with a three-pronged grappling bolt, a rope reel under the stock, and white calling cards marked with an orange mask",
   "variant": "rope-firing grapple crossbow",
   "work": "crafting: twists and splices strong rope in the workshop"
  },

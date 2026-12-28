@@ -76,9 +76,9 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-3",
-  "name": "Elf parlour-game courtier",
+  "name": "Elf riddling pickpocket",
   "archetypeFamily": "trickster",
-  "twist": "A playful elf courtier who wins every parlour game and teases nobles with clever riddles.",
+  "twist": "A playful elf pickpocket in a soft hood who asks you a riddle and cuts your purse before you find the answer.",
   "personality": "playful, clever, teasing, quick, charming",
   "expression": "a crooked half-smile with one dimple and bright, amused eyes",
   "face": "a smooth oval adult elf face with fair porcelain skin, high fine cheekbones, a small straight nose and a crooked rouge-pink smile with one dimple, pointed ears with small teal enamel drop earrings, lilac-silver hair in a sleek blunt bob at the jaw with straight-cut bangs at the brows, large almond-shaped violet eyes under long silvery lashes",
@@ -87,25 +87,25 @@
   "mark": "",
   "heightCm": 176,
   "clothingFamily": "skintight",
-  "clothingSubtype": "high-collared silk sheath dress",
-  "clothes": "an ankle-length vivid-teal silk sheath dress fitted close from collar to knee, woven all over in a small diamond lattice of teal and ivory, a high stand collar fastened with three rouge-pink knot buttons, sleeveless with one bare arm, a single long ivory satin glove to above the elbow on the other arm, a narrow rouge-pink silk sash at the waist with nothing hanging from it, one side slit to mid-thigh, ivory heeled slippers with rouge-pink toe bows",
+  "clothingSubtype": "laced suede jerkin and leggings with hooded capelet",
+  "clothes": "a short raspberry wool capelet with a soft, deep hood resting loosely over her bob, a sleeveless ash-grey suede jerkin laced tight down the front to the hips, one arm bare and the other in a long fingerless grey glove, close-fitted ash-grey suede leggings, a straw-yellow sash knotted at the waist with several mismatched purses tied along it, and soft flat ankle boots",
   "palette": [
    [
-    "vivid teal",
-    "#109a96"
+    "raspberry",
+    "#c93a68"
    ],
    [
-    "rouge pink",
-    "#e0466c"
+    "ash grey",
+    "#8b8a90"
    ],
    [
-    "ivory",
-    "#f6efdf"
+    "straw yellow",
+    "#ecd27a"
    ]
   ],
-  "kit": "a lacquered rouge-pink dice cup with three ivory dice, and an ivory folding fan painted with ink pictures of knots and small puzzle mazes",
-  "variant": "dice cup and riddle fan",
-  "work": "Roguery: Salon courtier hosting parlour games and riddle contests for the guests"
+  "kit": "a small hooked purse-cutting knife and a plump embroidered coin purse with its strings neatly cut",
+  "variant": "hooked knife and cut purses",
+  "work": "Roguery: Salon courtier who charms the guests with riddles and sleight-of-hand tricks, handing every purse back with a curtsy"
  },
  {
   "kind": "merc",
