@@ -597,15 +597,23 @@ All on Codex, free.
 - **Turned down before showing:** winters 7 (asked for cool light: the sky moved by 86 to 110), Riverlands winter 8 (thick frost, near snow: say "only the tips ... carry a thin rim of white frost. No snow, no white ground"), Desert autumn 7 (dry tufts as high as a person: say "withered down ... no higher than a person's shin"), Desert spring 7 (bushes .7).
 - **`plantcheck.py` (new):** a cheap look at three thirds beside the finished picture: each plant's form changed, or only its colour, 0 to 10. The round before scored 1 to 3 on palms and bushes; this one 5 to 10 on trees, bushes and reeds.
 - **Both ACCEPTED (point 3481), the bar for every land's seasons.** Saved in `docs/img/concept-art/hold/land/seasons/`.
-- **Drawn and not yet looked at or shown:** `vseason-*7`, `marseason-{spring,autumn}7`, `marseason-winter8`, `cseason-{summer,autumn}7`, `cseason-winter8`, the same way. The page's Marsh, coast and Volcanic tabs are off until then.
+- **Drawn then, looked at in round 71:** `vseason-*7`, `marseason-{spring,autumn}7`, `marseason-winter8`, `cseason-{summer,autumn}7`, `cseason-winter8`, the same way.
 
 ### Round 70: Jungle and Savanna the same way (point 3481)
 
+- **Both ACCEPTED (point 3488), the Savanna's winter without snow too.**
 - Free, 28 pictures on Codex. **Shown:** Jungle `jseason-spring15`, `autumn12`, `winter12`; Savanna `sseason-spring17`, `autumn18`, `winter16`. The land's edges in place (0 to 1 px), nearly no tint (spring and autumn; the winters' sky up to 20 bluer).
-- **The Savanna's winter has frost and no snow: Claude's reading of "for things like wasteland, it doesnt snow" (point 3333), not yet confirmed.** The Jungle's keeps its thin snow (point 3333).
+- **The Savanna's winter has frost and no snow: Claude's reading of "for things like wasteland, it doesnt snow" (point 3333).** The Jungle's keeps its thin snow (point 3333).
 - **Mistake: the word "bushes" turned the Savanna's red termite mounds into bushes a person high (11 to 14); "no round clump there" then took the mounds away (15, 16).** Mend: name the thing ("The rounded red-brown lumps ... are termite mounds of bare earth, ten in all: every one stays"). **Before a season prompt, ask a look what every round or unclear thing on the near ground is.** `moundcheck.py` (new) compares them.
 - "Coppery new leaves" in the Jungle's spring (13, 14) read as autumn: light green only.
 - The Jungle's far crowns change least in spring (the look's score 1 to 3); its palms, ferns and vines 4 to 8.
+
+### Round 71: Volcanic, Marsh and Waterside the same way (point 3488)
+
+- Free on Codex (29 pictures with round 69's first tries). **Shown:** Volcanic `vseason-spring12`, `autumn8`, `winter9`; Marsh `marseason-spring9`, `autumn7`, `winter10`; Waterside `cseason-summer10`, `autumn9`, `winter9`, its finished picture as spring (Claude's choice, not yet confirmed). Edges in place (0 to 1 px), sky moved by 5 at most.
+- **Turned down before showing:** Volcanic 7 (ground plants up to 1.8 persons), spring 8, 9 (red creepers on the ruins read as bloodstains), 10, 11 ("new shoots" came out green: name the colour); Marsh spring 7 (hanging violet blossom: a fairy grove, no witch marsh), winter 8 (thick frost, 60% of the ground white; now a thin rim); Waterside summer 7 to 9 (bushes a third bigger: "a little smaller than in the attached picture" mended it).
+- The Waterside's bushes are 1 to 2 persons high in its finished picture too; the seasons keep their size.
+- Page: the accepted lands' tabs keep only the plain view, to stay under 256 MB (about 248).
 
 ## Next, in an experiment of its own
 

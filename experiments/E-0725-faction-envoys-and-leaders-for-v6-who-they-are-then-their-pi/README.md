@@ -47,3 +47,18 @@ Point 3484: "Envoy and fation leader we should do actually." Who are they, in on
 | Elven Woods | Emissary | A quiet, pale-haired elf archer in a leaf-green cloak, whom nobody ever sees arriving. | A dreamy elf sage with flowers in her long hair, who speaks only in verse. |
 | Dragon Throne | Appraiser | A dignified bronze dragonkin in a dark robe with a jeweller's lens, who puts a price on everything he sees. | A cool, immaculate dragonkin woman with a ledger and a small balance, who has never rounded a number. |
 | Orc Horde | Slave trader | A burly, grinning orc with ringed tusks and a belt full of cage keys, who treats every buyer as an old friend. | A muscular orc woman with a coiled whip, loud, cheerful and without any shame. |
+
+## What is needed now (point 3493)
+
+For each faction: **its home** as a picture for the Embassy's screen, and **two envoys**, each a splash on transparency and sprites for quests. The leaders are off (*Claude's reading*: not on the designer's list).
+
+- **Today's screen** (`building-13-embassy-faction.jpg`, E-0673 `prompts/h-*.txt`): one painting a faction, the home with an envoy painted into its right third. It has to come apart: the home alone, the envoy laid over it. The slot is 1156 x 804 px on a 1920 x 1080 screen, the pennants over its left edge.
+- **A merc's splash cannot serve:** it is painted with its scenery to every edge (`airaider-splash-v6/pics`; in `keyed/` only the four faces are cut out: 0% of the left part is see-through). Merc sprites are cut out, but a sprite has to show the same person as the splash, and those people can be hired.
+
+### Do the envoys' texts say who speaks?
+
+The texts are E-0683's `quest-texts.jsonl`, 700 a faction. 72 read at random, 8 a faction: none gives the envoy's gender. Then all 6,300 searched by code for words of gender beside "I" and "my", and the hits read:
+
+- **Eight factions, 5,600 texts: 6 give it away.** Isles `the-rooftops` and `the-temple-under-the-town` ("my wife"), Tribes `the-great-hive` ("my bride"), Bazaar `the-fountain-of-youth` and `the-swan-lake` ("my wife"), Horde `the-cloud-monastery` ("I'm a wicked man"). To be mended on the designer's word.
+- **The Kingdom's 700 are letters** from the King and many nobles, some plainly a man or a woman ("asks her aunt, a Dowager Duchess"). The knight only reads them aloud, so they fit both envoys.
+- **Event stories** (E-0553) call an envoy "he" in some and "she" in others. With two envoys a faction both are right.
