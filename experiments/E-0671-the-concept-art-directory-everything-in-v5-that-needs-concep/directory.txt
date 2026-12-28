@@ -207,7 +207,7 @@ L | Feelings behind a face | Fire for anger, clouds for a dream |  | FT-116, wit
 ## Not in v5, but v6 needs them
 D | The journal (Bestiary) | One book with a bookmark a collection: enemies, locations, curios, relics, events, goods, buildings, characters, traits, items; what is met and what is unknown | screens/journal-1-portraits.jpg, journal-guide/*.jpg | Accepted (pt 3251, E-0708): Portraits painted as the sample, the mock is the UI guide for every other page. Kept from game to game; each option opened by a Prestige building (FT-149; pt 2996) |
 D | Opening story | Why the company wants a name | screens/start-8-opening-story.jpg | A popup with a picture and a few lines. Accepted (pt 2954, E-0694) | 
-T | AI credit | How much is left, the prices, buying more, and using it |  | Clickable, waits for the designer (E-0724): https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big | 
+D | AI credit | How much is left, the prices, every use, buying and returning a pack, running out | ai-credit-guide/*.jpg | Accepted (pt 3476, E-0724), a clickable mock, no painting: https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big |
 N | Loading | What stands on the screen while the game loads |  | Claude's. No more concept art needed (pt 3308) |
 L | The ending | The Prestige that ends the game | | FT-039 |
 

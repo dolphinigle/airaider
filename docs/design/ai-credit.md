@@ -1,6 +1,6 @@
 # AI credit: what players pay for the AI, and how
 
-**The one place for the player's side of AI credit** (D-1103 point 3466). The server's side: D-1227 and [the AI server page](ai-server.artifact.html) (FT-064). Screens: [E-0724](../../experiments/E-0724-ai-credit-for-v6-how-much-is-left-what-it-costs-buying-and-r/README.md), https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big, not judged yet.
+**The one place for the player's side of AI credit** (D-1103 point 3466). The server's side: D-1227 and [the AI server page](ai-server.artifact.html) (FT-064). Screens: [E-0724](../../experiments/E-0724-ai-credit-for-v6-how-much-is-left-what-it-costs-buying-and-r/README.md), accepted (point 3476): concept-art.md "AI credit", [the mock](https://claude.ai/artifact/Fuu3yXZCVkXKYG4NBG2big).
 
 ## Settled (the designer)
 

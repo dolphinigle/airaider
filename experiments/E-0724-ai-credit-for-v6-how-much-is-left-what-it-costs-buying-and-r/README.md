@@ -2,10 +2,10 @@
 id: E-0724
 title: AI credit for v6: how much is left, what it costs, buying and running out (concept art)
 date: 2026-12-28
-status: running
+status: done
 type: lab
 question: "How do the balance, the price per million tokens, buying, returning a pack and running out look in the game?"
-verdict:                  # one line, filled in when done: the answer
+verdict: "One box in the general dialog, opened from the gems on the top bar; prices per million tokens in OpenAI's words. Accepted as a clickable mock, no painting (point 3476)."
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -32,4 +32,4 @@ The designer (D-1103 points 3466, 3471): AI credit on a new artifact, design fir
 
 ## Result
 
-Round 1, waiting for the designer. Haiku: every word whole, nothing overlaps. Mended after its first read: boxes stood on top of each other with two close buttons; "Read, Read again, Made" became OpenAI's words.
+**Round 1 accepted (point 3476):** "yes something like that good ... no need to draw just use as is". Pictures: `docs/img/concept-art/ai-credit-guide/`. Haiku: every word whole, nothing overlaps. Mended after its first read: boxes stood on top of each other with two close buttons; "Read, Read again, Made" became OpenAI's words.

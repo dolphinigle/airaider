@@ -1383,7 +1383,7 @@ The designer, verbatim: "for this particular epithet the naming shouldnt stem fr
 
 The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
-- **Already asked for:** FT-086, a switch in the settings for each use of the AI.
+- **Already asked for:** FT-086, a switch in the settings for each use of the AI. The switches stand on the AI credit box (accepted, D-1103 point 3476); its kinds are stand-ins until this is decided.
 - **What bears on it:** our own AI server and credits (FT-064, D-0247, D-0248 as amended by D-1217), and the pictures' quality in the game (point 1094, in the notes above).
 
 ## FT-163: v6: the epithet events
