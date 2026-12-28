@@ -50,5 +50,7 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 **The stars** (point 3525) on top of each paper, the week's highest event: `prompts/cellar-full-stars.txt`, `cellar-part-stars.txt`. A Haiku count on enlarged halves: every number of stars right in both, none beside a label, all words right.
 
+**What stands at the left while the year runs** (point 3527): no frame; four ideas by Codex, `prompts/corner-brief.md`, `corners.sh` -> `raw/pics/corner-1..4.png`.
+
 ## Verdict
 

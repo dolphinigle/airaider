@@ -7015,3 +7015,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3523. **Old papers: while the year runs, the large place is empty** (2026-12-28, the designer; E-0726; replaces "The Year So Far" of point 3512). Verbatim: "old papers: if year is over, the year so far should be disabled. should be empty*". *Claude's reading:* "is over" means "is not over": the Year in Review hangs there only once the year has ended; until then its frame is as empty as the slots of the weeks to come, and nothing opens.
 
 3525. **Old papers: the stars stand on top of the paper, and they are the stars of the week's highest event** (2026-12-28, the designer; E-0726). Verbatim: "put the stars aon top of the papers btw not next to week xxx, the star is the star of the highest even in that week". So every week with an event has its stars, not only the great ones; *Claude's:* the paper of Week 1 has none unless a MUST event came, as nothing else happens that week.
+
+3527. **Old papers: while the year runs, no empty frame; the artist thinks of something for the place** (2026-12-28, the designer; E-0726; corrects point 3523). Verbatim: "reading old papers: when the left one is empty it shouldnt leave a border etc. ci think ask the artist to think of something to put ther".
+
+3528. **Old papers: of five stars the middle one is bigger** (2026-12-28, the designer; E-0726). Verbatim: "for five stars, the middle star should be bigger".
