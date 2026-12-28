@@ -1,0 +1,70 @@
+[
+ {
+  "id": "ep-the-big-speech-thrall-3",
+  "fault": "The story turns on both mercs pointing at the thrall, but only one merc is in front and pointing. The second is missing.",
+  "set": {
+   "people": [
+    [
+     "Gorum, the quiet thrall, 38, iron collar, plain worn clothes, a small shy smile",
+     "orc",
+     "man",
+     "burly",
+     ""
+    ],
+    [
+     "the captain, 42, caught between laughing and staring at Gorum",
+     "southerner",
+     "woman",
+     "athletic",
+     ""
+    ],
+    [
+     "a merc, 30, no collar, pointing at Gorum with a wide grin",
+     "catfolk",
+     "man",
+     "muscular",
+     "lion"
+    ],
+    [
+     "a second merc, 36, no collar, on Gorum's other side, also pointing at him",
+     "dragonkin",
+     "man",
+     "athletic",
+     "black dragon"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-cooking-thrall-4",
+  "fault": "The close view on the pie and faces would crop out the trader's bent knee, so the marriage proposal the story turns on would be lost.",
+  "set": {
+   "view": "medium-wide from the side, at eye level, the kneeling trader and the baker both in full figure, the pie between them, both faces clear"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-the-rental-merc-4",
+  "fault": "\"Presenting her with a bow\" can be read as handing her a bow (a weapon or a ribbon), next to the ribbon bow at her waist. The painter may add a wrong object.",
+  "set": {
+   "people": [
+    [
+     "Ylva, the merc, 35, light travel gear, a big ribbon tied around her waist, laughing",
+     "wolfkin",
+     "woman",
+     "curvy",
+     "red wolf, long wavy auburn hair"
+    ],
+    [
+     "the customer, looks 30, elegant clothes, bending politely at the waist, one open hand gesturing towards Ylva, a small paper note in the other",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ }
+]
