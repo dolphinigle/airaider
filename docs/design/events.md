@@ -30,7 +30,7 @@ The design of every event: what writes its words, how one is valued against the 
 
 **Every event is one of four kinds** (the designer, 2026-12-28: "each event has three catgoeries: MUST, QUEUED, and RANDOM"; "minor events does not apply"). For v6; the final list says it in the field `slot` (E-0553 `slots.py`). At the start of each week the game goes down this list and stops at the first line that gives something:
 
-1. **MUST: everything due this week is shown, and nothing else.** Two at once are both shown. They never wait. Raiders are coming, the raid hit us, a faction comes to collect, a captive or thrall escapes.
+1. **MUST: everything due this week is shown, and nothing else.** Two at once are both shown, side by side and equally large, and every MUST story carries a red BREAKING stamp, also alone (points 3511, 3519). They never wait. Raiders are coming, the raid hit us, a faction comes to collect, a captive or thrall escapes.
 2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), and the first time ever for each epithet.
 3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 5,316 of the list.
 

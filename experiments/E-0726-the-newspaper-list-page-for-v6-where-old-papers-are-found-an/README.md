@@ -44,5 +44,7 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 **The people of the year** (point 3518): a sheet of ten proposed awards in the accepted page's look: E-0722 `mock/year/`, `?people`; its list `AWARDS` in `data.py`. Shown as the tab "People of the year".
 
+**The stamp is C, accepted** (point 3519): `ink-c-two` and `ink-c-alone`, filed as `screens/paper-6-two-must-events.jpg` and `paper-7-special-edition-must-event.jpg`.
+
 ## Verdict
 
