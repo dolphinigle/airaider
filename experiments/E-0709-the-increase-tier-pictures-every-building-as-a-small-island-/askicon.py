@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Haiku reads a finished sheet beside its rows: python3 ask.py Prison Inn .."""
+"""Haiku reads a finished sheet beside its rows: python3 askicon.py Prison Inn .."""
 import sys, os, glob; from concurrent.futures import ThreadPoolExecutor; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, glob.glob(H+'/../E-0674-*')[0]); sys.path.insert(0, H)
 import look as L, rooms_box as R; from PIL import Image
 def f(b):
