@@ -55,6 +55,10 @@ Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of
 
 **Round 8, waits for the designer** (`table/new8.py`): one for each of the 39 backgrounds, against all 36 enemy types on a Nightmare; Skeletons, Bandits and the Orc Horde twice. The backgrounds are final, with one new: Beast Handler (point 3362).
 
+**Rounds 7 and 8, answered in point 3363:** 30 of the 39 backgrounds picked; the last six personalities stay without.
+
+**Round 9, waits for the designer** (`table/new9.py`): the other nine backgrounds with new enemies; Courtier against the Elven Woods is the designer's.
+
 ## Next
 
 The picks; then epithets.md, the Guild Hall's bonus (full at 10 today), the names with the AI off, and the events (FT-163).

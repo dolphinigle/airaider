@@ -1,6 +1,6 @@
 # Epithets (v6): the core document
 
-**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** **48 are agreed (points 3339, 3346, 3354, 3355, 3356, 3360), in the tables below, plus one for each of the 39 backgrounds (final, Beast Handler the one new, point 3361), against its own enemy type (a draft, waiting for the designer: E-0718 `table/new8.py`):** 107 in all, as each skill of "Master of a skill" counts by itself (the designer: "yes separte, since they have separate events"). Each of the 24 personalities gets one; Six have none (Patient, Gregarious, Fickle, Chaste, Greedy, Diligent) and may stay without (point 3360: "if you cant find its fine we can leave them out"). The skill checks: no skill twice (point 3355). Ideas: [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
+**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** **78 are agreed (points 3339 to 3363), in the tables below; the last nine, backgrounds, wait for the designer:** 107 in all then, as each skill of "Master of a skill" counts by itself (the designer: "yes separte, since they have separate events"). 18 of the 24 personalities have one, by skill check no skill twice (point 3355); Patient, Gregarious, Fickle, Chaste, Greedy and Diligent stay without (point 3360: "if you cant find its fine we can leave them out"). [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
 
 **FINAL (2026-12-28, D-1103 point 3283, the designer: "record and finalize the list of epithets so i can give it to the event writer").** 18 deeds. To look at: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP. How the list came about: E-0712. v5 keeps its own ([mercs.md](mercs.md) "Epithets").
 
@@ -10,11 +10,11 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## The list
 
-**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 47 of the 48, a thrall 45, and the names of the two are never mixed.
+**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 77 of the 78, a thrall 74, and the names of the two are never mixed.
 
 | | Mercs | Thralls |
 |---|---|---|
-| Deeds | the 44 shared + the Rental, Count to Ten, For Rent | the 44 shared + Could Have Run |
+| Deeds | the 44 shared + 30 backgrounds + the Rental, Count to Ten, For Rent | the 44 shared + 29 backgrounds + Could Have Run |
 | Who gives the names their voice | 165 archetypes (315 with the gender) | 32 dispositions (64 with the gender) |
 | Written names, AI off (the first 18 only): E-0714 `final/mercs.json`, `final/thralls.json` | 433,440 | 88,064 |
 
@@ -66,6 +66,43 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 | Picked the Lock | An honest person passed a Roguery check on a Nightmare quest | Honest. | once |
 | Follow Me, I’m Honest | A deceitful person passed a Leadership check on a Nightmare quest | Deceitful. Everybody trusted them. | once |
 | Took a Step Back | A stubborn person passed an Athletics check on a Nightmare quest | Stubborn. They got out of the way for once. | once |
+
+### One for each background (30 of 39)
+
+Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All 36 enemy types are used once or twice. Nine wait for the designer: E-0718 `table/new9.py`.
+
+| Working name | Deed | What is also true | How many people can earn it |
+|---|---|---|---|
+| the Deserter | A former soldier struck down the Nightmare boss of the Soldiers | Soldier against Soldiers. | once |
+| Once Upon a Time | A knight struck down the Nightmare boss of the Dragons | Knight against Dragons. | once |
+| Life Sentence | A former jailer struck down the Nightmare boss of the Bandits | Jailer against Bandits. | once |
+| Same Old Gang | A former bandit struck down the Nightmare boss of the Bandits | Bandit against Bandits. | once |
+| Did Not Pay | A thief struck down the Nightmare boss of the Catfolk Bazaar, the biggest market in the world | Thief against Catfolk Bazaar. | once |
+| Weeding Day | A farmer struck down the Nightmare boss of the Plants | Farmer against Plants. | once |
+| Nobody Hunts Better | A hunter struck down the Nightmare boss of the Wolfkin Tribes, whose chieftain leads because nobody hunts better | Hunter against Wolfkin Tribes. | once |
+| Bad Dog | A beast handler struck down the Nightmare boss of the Beasts | Beast Handler against Beasts. | once |
+| Sea Legs | A sailor struck down the Nightmare boss of the Mermen | Sailor against Mermen. | once |
+| Mud on the Carpet | A laborer struck down the Nightmare boss of the Western Kingdom, with its castles and fine manners | Laborer against Western Kingdom. | once |
+| Never Again | Somebody who was once a thrall struck down the Nightmare boss of the Slavers | Freed Thrall against Slavers. | once |
+| the Hotter Forge | A smith struck down the Nightmare boss of the Dragon Throne, who live in a mountain full of forges | Smith against Dragon Throne. | once |
+| Found the Off Switch | An engineer struck down the Nightmare boss of the Constructs, who are walking machines | Engineer against Constructs. | once |
+| Thanks for the Silk | A tailor struck down the Nightmare boss of the Insects, giant spiders among them | Tailor against Insects. | once |
+| Jelly for Pudding | A cook struck down the Nightmare boss of the Slimes | Cook against Slimes. | once |
+| the Butler Did It | A servant struck down the Nightmare boss of the Vampires, who are old noble families | Attendant against Vampires. | once |
+| Read the Small Print | A merchant struck down the Nightmare boss of the Devils, who buy people with contracts | Merchant against Devils. | once |
+| Closed the Book | A scholar struck down the Nightmare boss of the Eldritch, which nobody should ever read about | Scholar against Eldritch. | once |
+| There Is an Explanation | A scientist struck down the Nightmare boss of the Ghosts | Scientist against Ghosts. | once |
+| Too Late for a Doctor | A healer struck down the Nightmare boss of the Zombies | Healer against Zombies. | once |
+| the Spelling Mistake | A wizard’s apprentice struck down the Nightmare boss of the Golems, who are brought to life by written words | Apprentice against Golems. | once |
+| Broke the Spell | A wizard struck down the Nightmare boss of the Ensorcelled Thralls, who are under mind control | Wizard against Ensorcelled thralls. | once |
+| the Witch’s Turn | A witch struck down the Nightmare boss of the Inquisitors, who hunt witches | Witch against Inquisitors. | once |
+| Sorry, Heaven | A priest struck down the Nightmare boss of the Celestials, who are heaven’s own army | Priest against Celestials. | once |
+| Not Even Tempted | A monk struck down the Nightmare boss of the Demons, some of whom are very beautiful | Monk against Demons. | once |
+| Sorry, Grandfather | A shaman struck down the Nightmare boss of the Spirits, honoured ancestors among them | Shaman against Spirits. | once |
+| Slept in a Tent | A noble struck down the Nightmare boss of the Tribesmen, who live in the wild | Noble against Tribesmen. | once |
+| the Right Form | An official struck down the Nightmare boss of the Eastern Empire, where nothing happens without a letter | Official against Eastern Empire. | once |
+| Stole the Show | An entertainer struck down the Nightmare boss of the Southern Isles, famous for their feasts | Entertainer against Southern Isles. | once |
+| Everyone’s a Critic | An artist struck down the Nightmare boss of the Gargoyles, who are living statues | Artist against Gargoyles. | once |
 
 ### Mercs only (3)
 
