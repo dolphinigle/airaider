@@ -32,9 +32,10 @@ N = dict(F); e = html.escape
 sw = lambda k, i: f'<span class="sw" style="background:{C[k][0]}"></span><span class="sw" style="background:{C[k][1]}"></span> {C[k][2][0].upper() + C[k][2][1:]}: {C[k][i]}.'
 W = {  # where we stand in each picture
  'kingdom': 'from the high ground across the gorge', 'woods': 'from the terrace over the lake', 'jarldom': 'from the water, looking up', 'empire': 'from the sky', 'isles': 'from a palace terrace, looking down',
- 'tribes': 'from inside the forest', 'bazaar': 'from inside the market street', 'throne': 'from the foot of the stairs, looking up', 'horde': 'from the watchtower at the gate'}
-O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = dict(kingdom=2, woods=2)  # the picture's round; 4 for the rest
-B = '<section><h2>The nine homes</h2><div class="two">' + ''.join(fig(put(f'raw/pics/home-{k}-{R.get(k, 4)}.png', f'new-{k}-full.webp', 93), N[k] + ', ' + W[k]) for k in O2) + '</div></section>'
+ 'tribes': 'from the edge of its great ring', 'bazaar': 'from a high rooftop', 'throne': 'from the foot of the stairs, looking up', 'horde': 'from the watchtower at the gate'}
+O2 = ['tribes', 'bazaar', 'throne', 'horde', 'kingdom', 'woods', 'jarldom', 'empire', 'isles']; R = dict(kingdom=2, woods=2, tribes=5, bazaar=5, throne=5, horde=5)  # the picture's round; 4 for the rest
+NEW = O2[:4]
+B = '<section><h2>The nine homes, the four new ones first</h2><div class="two">' + ''.join(fig(put(f'raw/pics/home-{k}-{R.get(k, 4)}.png', f'new-{k}-full.webp', 93), ('NEW: ' if k in NEW else '') + N[k] + ', ' + W[k]) for k in O2) + '</div></section>'
 B += '<section><h2>The envoys: one personality a faction</h2><p class="c">Four men and four women each, with different bodies, faces and hair, and all with this personality and their faction’s colours.</p><dl>' + ''.join(f'<dt>{n}</dt><dd><b>{e(P[k][0])}.</b> {e(P[k][1])}<br>{sw(k, 4)}</dd>' for k, n in F) + '</dl></section>'
 B += '<section><h2>The lady knight, from before</h2><div class="row">' + fig(put('raw/look/kingdom-woman.png', 'screen-kingdom-woman.webp', 88), 'On the faction screen') + fig(put('raw/pics/envoy-kingdom-woman.png', 'envoy-kingdom-woman.webp'), 'Cut out', 'cut small') + '</div></section>'
 open(O + 'index.html', 'w').write('''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction homes and envoys</title><meta name="claude:search" content="Concept art for the factions of a fantasy mercenary company game: each faction home as a painting, its envoys as cut-out figures, and both together on the game screen. Dark gallery page; pictures enlarge."><meta name="viewport" content="width=device-width,initial-scale=1"><style>
