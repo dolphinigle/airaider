@@ -1,0 +1,34 @@
+{"kind": "sense", "id": "n0249-2L2", "fault": "Wild bees do not follow a honey-smelling robe home and settle; a new hive gives no honey by breakfast.", "serious": 3}
+{"kind": "sense", "id": "n0313-3G3", "fault": "A chance visitor reads runes the expert cannot, and nobody carves soup recipes in stone; the ending is just a joke.", "serious": 2}
+{"kind": "sense", "id": "n0313-3L2", "fault": "Traders sheltering from a short rain could happen in any land; only the word jungle ties it there.", "serious": 3}
+{"kind": "sense", "id": "n0386-2L2", "fault": "A shepherd sees his own sheep daily and would know that their wool is white under the dirt.", "serious": 3}
+{"kind": "sense", "id": "n0386-3L2", "fault": "A seal hunter wears dull colours to stay hidden while hunting; he would hardly accept a bright red cloak.", "serious": 2}
+{"kind": "sense", "id": "n0145-2L1", "fault": "On open savanna a runaway is easy to see, so nobody shouting for a mile makes little sense.", "serious": 2}
+{"kind": "sense", "id": "n0249-2L2", "fault": "Wild bees do not follow a honey-scented robe home, and a new hive gives no honey so soon.", "serious": 3}
+{"kind": "sense", "id": "n0313-3L2", "fault": "Traders sheltering from a short downpour could happen in any land; only the word jungle ties it here.", "serious": 3}
+{"kind": "sense", "id": "n0386-2L2", "fault": "A shepherd would know his own sheep are white and that dirty wool washes clean.", "serious": 3}
+{"kind": "same", "ids": ["n0386-2G4", "n0386-2L2"], "alike": "Grey thing washed in the lye tub turns out to have always been white", "serious": 5}
+{"kind": "same", "ids": ["n0313-3L1", "n0313-4L1"], "alike": "Archaeologists dig up a great find, now displayed, and visitors pay to see it", "serious": 4}
+{"kind": "same", "ids": ["n0069-2G2", "n0069-2G3", "n0386-2G3"], "alike": "Long search for something that was touching or right beside the searcher all along", "serious": 4}
+{"kind": "same", "ids": ["n0069-2L2", "n0249-2G2"], "alike": "Two people each come to leave something for the other, and are reunited", "serious": 3}
+{"kind": "same", "ids": ["n0145-3L1", "n0145-3L2"], "alike": "Rusty weapons fetched from the old wasteland battlefield for thralls to practise with", "serious": 3}
+{"kind": "same", "ids": ["n0249-2G3", "n0249-3L2"], "alike": "Sudden eagerness for the shrine is really about a comfort, not prayer", "serious": 3}
+{"kind": "same", "ids": ["n0313-4G1", "n0313-4L2"], "alike": "The dragon skeleton's bone count is off by one", "serious": 3}
+{"kind": "told", "new": "n0313-2G2", "old": "n0418-1", "same": "Night guard feels watched by painted faces, turns them to wall; archaeologist finds them", "serious": 5}
+{"kind": "told", "new": "n0313-3L2", "old": "e4153-4", "same": "Rain drives traders into the exhibit room, and they pay to look", "serious": 5}
+{"kind": "told", "new": "n0313-3L2", "old": "e1344-1", "same": "Rain-stopped travellers enter exhibit room, like it, pay and stay until evening", "serious": 5}
+{"kind": "told", "new": "n0249-2L2", "old": "e2363-1", "same": "Wild bees come to the shrine, priests give them a hive, honey follows", "serious": 4}
+{"kind": "told", "new": "n0249-2G1", "old": "e1479-1", "same": "Shrine priest trips over his too-long robe", "serious": 4}
+{"kind": "told", "new": "n0249-4L2", "old": "e4024-1", "same": "Dead visitor disturbs us every night until priest says a prayer", "serious": 3}
+{"kind": "told", "new": "n0069-3L2", "old": "e5088-3", "same": "Offers for the same route done on one journey, for more pay", "serious": 3}
+{"kind": "told", "new": "n0069-4L2", "old": "e3101-3", "same": "Two rivals argue whose goods are heavier; our weighing settles it", "serious": 3}
+{"kind": "told", "new": "n0069-3G3", "old": "e2231-4", "same": "Strong one pulls until red in the face; it does not move", "serious": 3}
+{"kind": "told", "new": "n0386-2L2", "old": "n0416-2", "same": "Grey cloth or wool washed in our lye comes out surprisingly white", "serious": 3}
+{"kind": "told", "new": "n0386-3G3", "old": "e3292-4", "same": "Two women order the same finery and hate that it matches", "serious": 3}
+{"kind": "told", "new": "n0249-2G3", "old": "e0324-4", "same": "Merc who never prays visits shrine only for its goods", "serious": 3}
+{"kind": "told", "new": "n0249-3L2", "old": "e0793-3", "same": "Burning fragrant smoke drives off mosquitoes that plague the whole company", "serious": 2}
+{"kind": "told", "new": "n0386-2G4", "old": "n0416-2", "same": "Merc's old grey shirt is washed in lye and comes out surprisingly white", "serious": 5}
+{"kind": "told", "new": "n0313-3G3", "old": "e1995-4", "same": "Archaeologist's mysterious ancient writing, finally read, is only an everyday kitchen note", "serious": 4}
+{"kind": "told", "new": "n0249-4L1", "old": "e0820-3", "same": "Pilgrims cannot reach their holy place, pray at ours, and leave goods", "serious": 4}
+{"kind": "told", "new": "n0145-2L1", "old": "n0145-4", "same": "Thralls used to run off; with the new yard, trainer needn't chase", "serious": 3}
+{"kind": "told", "new": "n0313-4G4", "old": "e0989-4", "same": "False boast of killing a dragon, exposed because it died otherwise", "serious": 2}

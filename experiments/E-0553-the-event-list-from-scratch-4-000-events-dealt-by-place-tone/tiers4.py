@@ -18,7 +18,7 @@ for f in ('layouts-below.txt', 'layouts.txt'):  # a building that only stands be
     for l in open(glob.glob('../E-0691*/' + f)[0]):
         if l.startswith('= '): cur = l[2:].strip()
         elif cur in Z.B and re.match(r'[1-4] \| ', l):
-            k, space, main, walls, *more = [re.sub(r' \([A-Z ,hmb^]+\)', '', x).strip() for x in l.split(' | ')]; ROOM[Z.B[cur]['tiers'][int(k) - 1]] = f"{space}. {main.replace(' ; ', '. ')}. Walls: {walls}." + ''.join(f" Small things: {x[8:].strip()}." for x in more if x.startswith('things: '))
+            k, space, main, walls, *more = [re.sub(r' \([A-Z ,a-z^]{1,9}\)(?=[ .;|]|$)', '', x).strip() for x in l.split(' | ')]; ROOM[Z.B[cur]['tiers'][int(k) - 1]] = f"{space}. {main.replace(' ; ', '. ')}. Walls: {walls}." + ''.join(f" Small things: {x[8:].strip()}." for x in more if x.startswith('things: '))
 GOODS = sorted({d['is'] for l in open('table/final/four.jsonl') for d in json.loads(l)['does'] if d['t'] == 'good'})
 def card(e, k):  # one tier-up: what the building is, what it becomes and what is in it now
     v, b = BY[e['thing']]; a, z = b['tiers'][k - 2], b['tiers'][k - 1]

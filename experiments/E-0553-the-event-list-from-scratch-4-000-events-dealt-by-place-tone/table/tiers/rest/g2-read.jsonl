@@ -1,0 +1,31 @@
+{"kind": "sense", "id": "n0034-2G1", "fault": "Manure stinks and looks nothing like hay, so nobody would jump on by mistake.", "serious": 2}
+{"kind": "sense", "id": "n0199-2G1", "fault": "An upside-down map leads you the wrong way, not back to your own gate.", "serious": 3}
+{"kind": "sense", "id": "n0199-4G4", "fault": "The chest was locked with its own key inside, and nothing explains how.", "serious": 2}
+{"kind": "sense", "id": "n0296-3L2", "fault": "A couple competing at the wheel could happen in any land; only the word savanna ties it here.", "serious": 3}
+{"kind": "sense", "id": "n0199-4G4", "fault": "A chest locked with its key cannot have that key inside; nothing explains how it got there.", "serious": 3}
+{"kind": "sense", "id": "n0199-4L1", "fault": "The gift does not come out of the story: scaring off the dead uses up scrolls, it brings none.", "serious": 3}
+{"kind": "sense", "id": "n0296-3L2", "fault": "Nothing but the word savanna ties it there; a hunter couple could compete like this in any land.", "serious": 3}
+{"kind": "same", "ids": ["n0199-4G4", "n0199-4L2"], "alike": "Arsenal's sword acid eats through the lock of an old chest, revealing what's inside", "serious": 4}
+{"kind": "same", "ids": ["n0124-2L2", "n0124-3G2"], "alike": "Woman spots herself in a studio artwork, and it gets bought", "serious": 3}
+{"kind": "same", "ids": ["n0124-3G1", "n0199-4G3"], "alike": "Guard at night mistakes a harmless fort worker for the undead", "serious": 3}
+{"kind": "same", "ids": ["n0296-3L1", "n0296-3L2"], "alike": "Savanna hunters pay to shoot at the turning wheel", "serious": 3}
+{"kind": "same", "ids": ["n0124-4L2", "n0373-4L1"], "alike": "Locals or mercs bring found, unwanted gems, which craftsmen set into new work", "serious": 2}
+{"kind": "same", "ids": ["n0034-2L1", "n0034-4G1"], "alike": "Farmer's produce is too heavy to lift, so a relative helps move it", "serious": 2}
+{"kind": "same", "ids": ["n0373-4G1", "n0373-4G4"], "alike": "Giant book is taller than its reader, making reading it hard physical work", "serious": 2}
+{"kind": "same", "ids": ["n0124-2G1", "n0373-2G4"], "alike": "Craftsperson leans too close to the work and loses some facial hair", "serious": 2}
+{"kind": "told", "new": "n0199-4G4", "old": "n0153-2", "same": "Key lost years ago, acid eats the old chest's lock, silly find inside", "serious": 5}
+{"kind": "told", "new": "n0199-3L2", "old": "e1394-2", "same": "Mercs use bombs to blast lava a new path away from homes", "serious": 5}
+{"kind": "told", "new": "n0373-4L2", "old": "e4787-4", "same": "Travelling scholar's rare book is copied whole before the scholar leaves", "serious": 4}
+{"kind": "told", "new": "n0199-4G2", "old": "e2491-1", "same": "Man tries to cool his own supper or drink, and it freezes solid", "serious": 4}
+{"kind": "told", "new": "n0034-4G4", "old": "e0756-1", "same": "Bald heads rubbed with a hopeful hair cure, and no hair grows", "serious": 4}
+{"kind": "told", "new": "n0199-4L2", "old": "e2689-2", "same": "Rusted-shut chest, liquid put on the lock, good swords inside", "serious": 4}
+{"kind": "told", "new": "n0199-2G1", "old": "e4887-4", "same": "Mercs' long effort is wasted because the map was upside down", "serious": 3}
+{"kind": "told", "new": "n0199-3G1", "old": "e5086-3", "same": "Merc carelessly muddies the holy water, so it must be replaced", "serious": 3}
+{"kind": "told", "new": "n0034-2G4", "old": "e3669-2", "same": "Two people on the wall compete to spit fruit stones farthest", "serious": 4}
+{"kind": "told", "new": "n0034-3G2", "old": "e5007-2", "same": "Fort's strongest woman pulls the heavy plough herself to prove it can be done", "serious": 3}
+{"kind": "told", "new": "n0034-4G1", "old": "n0468-1", "same": "Growth serum tested on one vegetable, which becomes too heavy for one person", "serious": 5}
+{"kind": "told", "new": "n0034-4G3", "old": "e2711-2", "same": "Mercs tread grapes in a tub all day and get purple feet", "serious": 5}
+{"kind": "told", "new": "n0124-4G2", "old": "n0134-5", "same": "Tiny jewel dropped, everybody crawls around until it is found", "serious": 2}
+{"kind": "told", "new": "n0296-4G4", "old": "e4505-4", "same": "Tournament rider carries a lady's favour and wins", "serious": 3}
+{"kind": "told", "new": "n0373-2G4", "old": "e2996-1", "same": "Scribe bends close to candle for tiny writing, and something burns", "serious": 4}
+{"kind": "told", "new": "n0373-3L1", "old": "e4094-2", "same": "Damp air spoils books, and clasps now hold them flat and shut", "serious": 4}

@@ -1,0 +1,26 @@
+{"kind": "sense", "id": "n0110-3L2", "fault": "Gift is cheese, but the story only has cheap rinds, and the thralls eat them; no cheese is left over.", "serious": 3}
+{"kind": "sense", "id": "n0110-4L2", "fault": "Gift is eggs, but the only egg is fried and shared out at the table, so nothing is left to gain.", "serious": 3}
+{"kind": "sense", "id": "n0005-3L2", "fault": "The dates are 'for his trouble', but the gardener did nothing for her, so the gift feels unearned.", "serious": 2}
+{"kind": "sense", "id": "n0178-3L1", "fault": "A lava field has hot rock, not glowing coals, and scooped-up rock would not keep irons red all day.", "serious": 2}
+{"kind": "sense", "id": "n0110-2G3", "fault": "'As long as she dared' is unclear: the reader must guess that she lingers because the pot is warm.", "serious": 2}
+{"kind": "sense", "id": "n0005-3L2", "fault": "gardener took no trouble for her, so the dates feel unearned", "serious": 3}
+{"kind": "sense", "id": "n0005-4G4", "fault": "unclear why asking the day makes him lose count", "serious": 2}
+{"kind": "sense", "id": "n0110-2G3", "fault": "unclear whether she dared to enjoy the warmth or feared the heat", "serious": 3}
+{"kind": "sense", "id": "n0110-4L2", "fault": "the only egg is eaten at the table, so no eggs are gained", "serious": 3}
+{"kind": "sense", "id": "n0178-3L1", "fault": "lava fields give no coals, and lava rock soon stops glowing", "serious": 2}
+{"kind": "sense", "id": "n0287-4G1", "fault": "parrots do not learn a word from hearing it once that day", "serious": 2}
+{"kind": "sense", "id": "n0348-2L2", "fault": "she wins a horse, but the gold for the courtiers comes from nowhere", "serious": 3}
+{"kind": "same", "ids": ["n0110-2L1", "n0110-3L1", "n0110-3L2"], "alike": "Cook gets cheap local food for almost nothing, so thralls get a bit extra", "serious": 4}
+{"kind": "same", "ids": ["n0110-4G2", "n0110-4L1"], "alike": "Roast for the day's best worker makes thralls work harder", "serious": 3}
+{"kind": "same", "ids": ["n0005-3L1", "n0287-2L1"], "alike": "Visitors pay just to stand or sit and listen to the attraction", "serious": 3}
+{"kind": "same", "ids": ["n0287-2L2", "n0287-4G4"], "alike": "Beast won't touch its feed, wants something else, and the keeper must get it", "serious": 3}
+{"kind": "same", "ids": ["n0287-2G4", "n0348-3G1"], "alike": "Long search for a lost thing that was right there all along", "serious": 3}
+{"kind": "same", "ids": ["n0348-2L1", "n0348-2L2"], "alike": "Marsh mist leaves nobles nothing but dice all night, and we earn gold", "serious": 3}
+{"kind": "same", "ids": ["n0178-2G3", "n0287-2G3"], "alike": "Woman who is always late is suddenly early the next time", "serious": 2}
+{"kind": "same", "ids": ["n0005-4G2", "n0348-4G1"], "alike": "Unnoticed woman in the room overhears other people's secrets", "serious": 2}
+{"kind": "told", "new": "n0287-4L2", "old": "e2040-3", "same": "Keeper sweeps up a basket of bright feathers; visiting hatmaker sees it and buys all", "serious": 5}
+{"kind": "told", "new": "n0178-3G1", "old": "e1245-2", "same": "Gate left open by mistake; cowed thrall does not run", "serious": 4}
+{"kind": "told", "new": "n0348-4L2", "old": "e1913-3", "same": "Monkey snatches headwear and gives it back only for food", "serious": 3}
+{"kind": "told", "new": "n0348-3G2", "old": "e4290-1", "same": "Boastful wine expert at our tasting unknowingly calls the cheapest wine the best", "serious": 4}
+{"kind": "told", "new": "n0178-3L1", "old": "e4761-4", "same": "Branding irons heating in the whipping yard scare all thralls into obedience", "serious": 3}
+{"kind": "told", "new": "n0110-4L1", "old": "e4401-3", "same": "Hardest worker gets special food, so all the other thralls work harder", "serious": 3}
