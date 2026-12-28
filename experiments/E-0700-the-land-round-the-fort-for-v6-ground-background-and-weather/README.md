@@ -672,6 +672,15 @@ All on Codex, free.
   - Turned down: `spring1`, `autumn1` (the valley's small birches only changed colour; "no round leafy crown is left anywhere" mended it), `spring2`, `autumn3` (bushes over .6 on the near ground).
 - The page is at about 267 of 268 MB: the older Taiga L has to leave it when U is at full size.
 
+### Round 78: the new Taiga in the scene; its autumn again (point 3565)
+
+- **Paid: 7 pictures, $0.50,** none lost: `paid-taigau-{summer,spring,winter}-{whole,front}` (attached: U, `uuseason-spring3`, `uuseason-winter1`; then the full-size picture) and `paid-taigau-deepjoin` (attached: the new front's last strip over the finished rock). About $12.41 of the $80 is left. The deep rock is the older Taiga's; only its join is new (`DTN`).
+- **In the scene:** `TN*`, `TNS*`, `TNW*`, one ground; the belt of trees before the lake is one piece as wide as the land. The land behind was free (`behind-taigau-*`), as were mask, empty ground and water. No trench cover: the painting has no trench (cut without `TRENCH=1`). 61 fps.
+- **The older Taiga L is off the page** (`TL*`, `whole-taiga-l`).
+- **A mistake of round 77, mended:** `noghost.py` read the packed sheet of cut-outs as if it were the picture, and so blurred the Tundra seasons' far land. Rewritten; the Tundra's three grounds were made again from before.
+- `winterclean.py` (new): the last summer yellow on a winter's cut-outs.
+- **Autumn, 3 free drafts.** Shown: `uuseason-autumn4` (attached: autumn 2; only the ground changed): leaves only at the birches' feet, clean straw grass, bareness 6 to 7. Turned down: `autumn5`, `autumn6` (full round crowns in the valley).
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

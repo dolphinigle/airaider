@@ -74,6 +74,7 @@ if mode == 'lay':
         if len(y): T.append((foot, ownfoot, M[y.min():y.max()+1, x.min():x.max()+1], x.min()+X0, y.min()+Y0, pix[y.min():y.max()+1, x.min():x.max()+1]))
     cv = np.zeros((9000, W, 4), 'uint8'); cx = cy = row = 0
     for foot, own, M, a, b, fu in sorted(T, key=lambda t: -t[2].shape[0]):
+        if M.shape[1] > W-4: t = (M.shape[1]-W+5)//2; M = M[:, t:t+W-4]; fu = fu[:, t:t+W-4]; a += t   # a belt of trees as wide as the land (round 78)
         d, c = M.shape
         if cx+c+4 > W: cx = 0; cy += row; row = 0
         cv[cy+2:cy+2+d, cx+2:cx+2+c, :3] = fu; cv[cy+2:cy+2+d, cx+2:cx+2+c, 3] = N.gaussian_filter(M.astype(float), .7)*255; R.append([int(cx+2), int(cy+2), c, d, float(round(a/q, 2)), float(round(b/q, 2)), float(round(foot, 1)), 0, float(round(own, 1))]); cx += c+4; row = max(row, d+4)

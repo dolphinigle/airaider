@@ -3400,5 +3400,131 @@
    "total_tokens": 3685
   },
   "usd": 0.0718
+ },
+ {
+  "id": "paid-taigau-summer-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1719,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 219
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3674
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-taigau-winter-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1741,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 241
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3696
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-taigau-spring-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1747,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 247
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3702
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-taigau-winter-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1735,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 235
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3690
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-taigau-summer-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1719,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 219
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3674
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-taigau-spring-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1734,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 234
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3689
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-taigau-deepjoin",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1639,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 139
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3594
+  },
+  "usd": 0.0713
  }
 ]
