@@ -32,14 +32,15 @@ ORD={'woman':['curvy','slender','voluptuous','thick','plump','toned','muscular',
 for g in('woman','man'):
     for k in('merc','thrall'):
         w=[i for i in R if f'-{g}/' in i and ('/thrall-' in i)==(k=='thrall')]; a=collections.Counter(R[i]['body'] for i in w); n=collections.Counter(new.get(i,R[i]['body']) for i in w); 
-        if g=='woman':   # the designer's shares, 2026-12-29: curvy, slender, voluptuous as before; Athletic is 1% Muscular, the rest Toned; the old Thick is 1% Plump, the rest Thick; Mature 1% out of Voluptuous. WHO is not chosen yet
-            o=round(.01*len(w)); n=collections.Counter(curvy=a['curvy'],slender=a['slender'],voluptuous=a['voluptuous']-o,mature=o,muscular=o,toned=a['athletic']-o,plump=o,thick=a['thick']-o)
+        if g=='woman':   # the designer's shares, 2026-12-29: curvy, slender, voluptuous as before; Athletic is 1% Muscular, the rest Toned; the old Thick is 1% Plump, the rest Thick; Mature are 20 new mercs. Thick and Plump: thick-split.json
+            o=round(.01*len(w)); add=20 if k=='merc' else 0   # 20 NEW mature mercs, nobody replaced ("just ADD a few instead of replacing. like add 20 spread across")
+            n=collections.Counter(curvy=a['curvy'],slender=a['slender'],voluptuous=a['voluptuous'],mature=add,muscular=o,toned=a['athletic']-o,plump=o,thick=a['thick']-o)
         if g=='man':   # the designer, 2026-12-29: "beefy, burly, lean, slender should all just have equal %."; WHO moves is not chosen yet
             T3=['musclegut','bear','lean','slender']; s=sum(n[x] for x in T3)
             for q,x in enumerate(T3): n[x]=s//4+(q<s%4)
             d=round(.02*len(w))-n['chubby']; n['chubby']+=d; n['hunk']-=d   # "increase chubby to 2%. take it from hunk"
-        cnt[g,k]=(len(w),a,n); assert sum(n.values())==len(w)
-        print(g,k,len(w),{b:(a[b],n[b],round(100*n[b]/len(w),1)) for b in ORD[g] if a[b] or n[b]})
+        cnt[g,k]=(len(w),a,n); N2=sum(n.values()); assert N2==len(w)+(20 if (g,k)==('woman','merc') else 0)
+        print(g,k,len(w),{b:(a[b],n[b],round(100*n[b]/N2,1)) for b in ORD[g] if a[b] or n[b]})
 pc=lambda x,t:f'{100*x/t:.1f}%'
 MORE={}; EX=dict(woman=dict(mature=['southerner-woman/crafting-5','orc-woman/polearm-1'],toned=['orc-woman/two-handed-heavy-1','easterner-woman/bow-3'],muscular=['southerner-woman/intimidation-6','northerner-woman/nature-5'],thick=['orc-woman/fire-3','westerner-woman/mining-1']),man=dict(hunk=['wolfkin-man/two-handed-graceful-4','easterner-man/lore-2'],bara=['wolfkin-man/two-handed-heavy-5'],musclegut=['northerner-man/athletics-5','orc-man/smithing-5'],bear=['southerner-man/mining-3','northerner-man/crafting-1'])); r=random.Random(11); SK=('revealing','skimpy','skintight','body-hugging')
 for g,T in(('woman',WO),('man',MO)):
@@ -66,11 +67,11 @@ if OUT:
             more=[]
             for i in []:   # the candidates' list is off the page (the designer: "for toned/muscular, no need to do anything then.")
                 f=f"more-{i.replace('/','-')}.webp"; im=Image.open(splash(i)).convert('RGB'); im.thumbnail((760,1000),Image.LANCZOS); im.save(OUT+'/'+f,quality=84); more.append([f,R[i]['name'],im.width,im.height])
-            D[g].append(dict(more=more,id=b,n=n,see=see,tell=tell,pics=P,merc=[m[1][b],m[2][b],m[0]],thrall=[t[1][b],t[2][b],t[0]]))
+            D[g].append(dict(more=more,id=b,n=n,see=see,tell=tell,pics=P,merc=[m[1][b],m[2][b],m[0],sum(m[2].values())],thrall=[t[1][b],t[2][b],t[0],sum(t[2].values())]))
     json.dump(D,open(OUT+'/data.json','w'),ensure_ascii=False)
 def tab(g,T):
-    m,t=cnt[g,'merc'],cnt[g,'thrall']; return '| Body | What you see | How to tell it apart | Words for the painter | Mercs | Thralls |\n|---|---|---|---|---|---|\n'+'\n'.join(f'| **{n}**{f" (`{b}`)" if n.lower()!=b else ""} | {s} | {d} | "{p}" | {m[2][b]}, {pc(m[2][b],m[0])} | {t[2][b]}, {pc(t[2][b],t[0])} |' for b,n,s,d,p in T)
-def mv(k): t,a,n=cnt['woman',k]; return [(b,a[b],n[b],pc(a[b],t),pc(n[b],t)) for b in ORD['woman']]
+    m,t=cnt[g,'merc'],cnt[g,'thrall']; return '| Body | What you see | How to tell it apart | Words for the painter | Mercs | Thralls |\n|---|---|---|---|---|---|\n'+'\n'.join(f'| **{n}**{f" (`{b}`)" if n.lower()!=b else ""} | {s} | {d} | "{p}" | {m[2][b]}, {pc(m[2][b],sum(m[2].values()))} | {t[2][b]}, {pc(t[2][b],sum(t[2].values()))} |' for b,n,s,d,p in T)
+def mv(k): t,a,n=cnt['woman',k]; return [(b,a[b],n[b],pc(a[b],t),pc(n[b],sum(n.values()))) for b in ORD['woman']]
 doc=f'''# The body types: what each one looks like
 
 **The core document for bodies: the men's 8 and the women's 8, one definition each. PROPOSED on 2026-12-28 for the designer (E-0710); the women's Toned, Muscular, Plump and Mature are their wish, the definitions and numbers are *Claude's*.** Pages that name a body (unit-art.md, the art tables, the icons, the game's `BODY_LOOK`) follow this one once it is accepted.
@@ -89,7 +90,7 @@ A body is what a stranger sees first, before clothes and face. Every merc and th
 
 {tab('woman',WO)}
 
-**The shares are the designer's** (2026-12-29): "lets keep the merc distribtuion of 37.3, 27.4, 23.0. we just split the athletic one so that 9% is toned, 1% muscular. for plump, we take from thick, so 1% plump, 1.3% thick. for mature, we take from voluptuous 1%." The thralls are split the same way (*Claude's reading*).
+**The shares are the designer's** (2026-12-29): "lets keep the merc distribtuion of 37.3, 27.4, 23.0. we just split the athletic one so that 9% is toned, 1% muscular. for plump, we take from thick, so 1% plump, 1.3% thick. for mature, we take from voluptuous 1%." The thralls are split the same way (*Claude's reading*). Then for Mature: "just ADD a few instead of replacing. like add 20 spread across": 20 new mature mercs, and Voluptuous keeps its number. For Thick: "go through it one by one (since only 43) and split it between the thick and plump": all 74 read, `thick-split.json` in E-0710; everybody who stays Thick is drawn again with a flat stomach.
 
 ## Men
 
