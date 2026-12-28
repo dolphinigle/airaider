@@ -359,3 +359,12 @@ Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five
 - Drawn twice: the Whole Army (too much skin), Frying Pan (looked too young, blood); the first ones are in `raw/epithets/v1`.
 - **The designer: "they are very, very good" (point 3320); ON HOLD until they have added more epithets.** One picture had a wolf with one ear: drawn again; `epithets_look.sh` asks for ears and horns now.
 - **Then:** the other 35 main events (12 deeds, 19 personalities, 4 peoples) in groups of five, all read side by side; then their picture table; then into the final list in place of the 43 older nickname events (asked, not answered).
+
+## The Beast Handler events (FT-167, D-1103 points 3369, 3374; 2026-12-28)
+
+36 events, four stories each (e5444 to e5479: 19 ★, 14 ★★, 2 ★★★, 1 ★★★★; 25 good, 11 bad), and one line of minor news for "a merc joins" (n0863). **Pilot page with 5 pictures and the plan of the other 31: https://claude.ai/artifact/9JmEAH82JZNNzEhdm3N1Zq (slug 43440258-80d0-4fae-828b-8f89fe189658). Waits for the designer; not in the final list yet.**
+
+- **How:** `beast.py` (deal, plan, read, cards), `beast_join.py`, `beast_in.py gather` (hand mends in `table/beast/mends.json`) and `read`, `beast_new.py` (four new tries where a story is told already), `beast_art.py`, `beast_draw.sh`, `beast_look.sh`, `beast_ears.py` (ears and horns counted on enlarged crops), `beast_page.py`.
+- **The last readers:** 23 of the 144 were near a story of the older 5,425 events; 16 of them were replaced, the 7 milder ones stay (another merc, another animal, another end). Four more were swapped because two stories of one event were alike.
+- **The pictures (Codex, first try, all five kept):** Haiku found the story and the people right in all five; the ear count found no one-eared head (the one doubt is cut by the picture's edge).
+- **On the designer's yes:** write the point and their words in `table/beast/accepted.txt`, `python3 finalize.py`, set `art-table.json` to `table/beast/art-table.json` with that point (`table/tiers/art-gate-tiers.json` keeps the tier-ups' one), draw the 31, file them like the lands'.

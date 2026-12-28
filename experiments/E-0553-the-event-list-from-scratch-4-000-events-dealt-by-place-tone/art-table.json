@@ -1,33 +1,13 @@
 {
  "pilot": {
   "ids": [
-   "ep-the-whole-army-4",
-   "ep-butterfingers-4",
-   "ep-could-have-run-3",
-   "ep-frying-pan-4",
-   "ep-late-bloomer-3",
-   "ep-stubborn-3",
-   "ep-craven-3",
-   "ep-cruel-4",
-   "ep-lazy-3",
-   "ep-chaste-4",
-   "ep-orc-4",
-   "ep-elf-4",
-   "ep-dragonkin-4",
-   "ep-catfolk-3",
-   "ep-northerner-3",
-   "ep-news-master-of-a-skill-2",
-   "ep-news-late-bloomer-1",
-   "ep-news-the-genius-2",
-   "ep-news-twenty-years-1"
+   "e5465-3",
+   "e5463-4",
+   "e5458-3",
+   "e5476-3",
+   "e5462-3"
   ],
-  "point": 3307,
-  "words": "pls pilot these stories, 5 from each category"
- },
- "table": "table/tiers/art-table.json",
- "reader": "2026-12-28: fresh Opus readers read all 129 rows against their stories and rooms and all side by side, twice (tiers4_plan.py read, table/tiers/plan-read.json); 43 rows mended (tiers4_mend.py)",
- "approved": {
-  "point": 3335,
-  "words": "yup go ahead."
+  "point": 3369,
+  "words": "yup sounds good. pilot with 5."
  }
 }
