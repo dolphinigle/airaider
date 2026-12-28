@@ -141,7 +141,7 @@
    "who": "The Jarl’s champion axeman, who says it at your gate and will not come inside.",
    "clothes": "Bare chest under a heavy white fur mantle, a wide war belt, fur boots. **Showpiece: tribal tattoos in ice blue** over his chest and arms, the crossed axes large on his chest; a huge two-handed axe.",
    "message": "**Barking it out:** the job, the danger, the pay. One hand on the haft of his axe, the other pointing to where the trouble is.",
-   "bearing": "Rugged and dangerous: head tilted slightly down, bloodshot eyes burning at you from under heavy brows.",
+   "bearing": "Rugged and dangerous: a cold, hard stare from under heavy brows, his mouth almost closed.",
    "bara": "Fair skin, long ash-blond hair with braids, a thick beard, ice-blue eyes, a weathered face with a scar through one eyebrow."
   },
   "kingdom": {
@@ -189,17 +189,25 @@
   },
   "throne": {
    "who": "The Hoardlord’s appraiser, who has worked out what you are worth before you speak.",
-   "clothes": "**Showpiece: a long black high-collared coat** worked in gold, open over his scaled chest; a heavy gold belt; a huge black and gold greatsword.",
-   "message": "**Naming the terms:** he holds out the sealed contract in one claw, the other hand resting on the pommel of his greatsword, and looks you over like goods.",
-   "bearing": "Regal and dangerous, exact and cold: head high, looking down his snout at you.",
-   "bara": "A true dragon’s head with a massive square snout, long gold horns raked back, black scales, a dull gold throat and chest, glowing golden eyes, a spiked tail."
+   "clothes": "Bare chest and huge bare arms. **Showpiece, two tries:** A one great black and gold shoulder guard, his coat hung over his shoulders like a cape, and a glaive; B a broad gold collar, clawed gauntlets, a cape and a monstrous great axe.",
+   "message": "**Naming the terms.** A: he holds the sealed contract up between two claws. B: he weighs what you are worth on small golden scales.",
+   "bearing": "Regal and dangerous, exact and cold: head high, narrowed eyes.",
+   "bara": "A true dragon’s head with a massive square snout, long gold horns raked back, black scales, a dull gold throat and chest, glowing golden eyes, a spiked tail.",
+   "hunk": {
+    "who": "The Hoardlord’s appraiser, who has worked out what you are worth before you speak.",
+    "clothes": "**Showpiece: a long black high-collared coat** worked in gold, open over his scaled chest; a heavy gold belt; a huge black and gold greatsword.",
+    "message": "**Naming the terms:** he holds out the sealed contract in one claw, the other hand resting on the pommel of his greatsword, and looks you over like goods.",
+    "bearing": "Regal and dangerous, exact and cold: head high, looking down his snout at you.",
+    "look": "A true dragon’s head with a massive square snout, long gold horns raked back, black scales, a dull gold throat and chest, glowing golden eyes, a spiked tail.",
+    "accepted": "envoy-throne-i2"
+   }
   },
   "horde": {
    "who": "The Warchief’s slave trader, rough and good-looking, who sizes you up and shouts his price.",
    "clothes": "**Showpiece: a huge spiked shoulder guard of iron and bone** on straps over his bare chest, with the red-striped skull; a studded belt with big iron keys, a dark green loincloth, a jagged cleaver.",
-   "message": "**Yelling “Oi!”** from his wagon: he jabs a finger at you, his other thumb hooked in his belt.",
-   "bearing": "Crude and brutal: a rough, cocky grin and hard eyes.",
-   "bara": "Handsome: deep green skin, a square jaw with black stubble, medium tusks, one with a gold ring, a black mohawk tied back, amber eyes, a scar down his chest."
+   "message": "**Naming his price,** sure that you will pay. A: his cleaver on his shoulder, his open hand held out for the gold. B: he dangles his ring of iron keys from one finger.",
+   "bearing": "Rough and sure of himself: a dark, crooked smirk, hard eyes.",
+   "bara": "Handsome: deep moss-green skin, long black hair shaved at the sides and tied high, a square jaw with a short black beard, amber eyes, medium tusks."
   }
  }
 }
