@@ -26,6 +26,27 @@ The design of every event: what writes its words, how one is valued against the 
 - **Presentation:** most events show the planned GPT image; unit and life events show the cast as sprites on location (web/MomentScene.tsx).
 - **Balance:** the net of all events is a small positive, valued as WP against the Core Balancing Table row; a strong rare good event is cancelled by a strong rare bad one; Morale counts 0 WP (temporary).
 
+### When an event comes: must, queued, random, minor (point 3433)
+
+**Every event is one of four kinds** (the designer, 2026-12-28: "each event has three catgoeries: MUST, QUEUED, and RANDOM"; "minor events does not apply"). For v6; the final list says it in the field `slot` (E-0553 `slots.py`). At the start of each week the game goes down this list and stops at the first line that gives something:
+
+1. **MUST: everything due this week is shown, and nothing else.** Two at once are both shown. They never wait. Raiders are coming, the raid hit us, a faction comes to collect, a captive or thrall escapes.
+2. **QUEUED: the first in the queue is shown, one a week.** The rest wait. A building opens, the Embassy opens, a new Prestige tier, a faction's first times (favour, blueprint, recruit, gift), a faction may start raiding us, everything about a conflict or an alliance between factions (brewing, start, end), and the first time ever for each epithet.
+3. **RANDOM: only now is the roll made** (its chance and shares: "The values" above). Most events are these: 5,316 of the list.
+
+**MINOR news stands outside this:** as many a week as happen, in the newspaper's left column ("The small news" in Part 2).
+
+The rest, *Claude's* unless a point is named:
+
+- **The queue is first come, first shown.** Two that come due in the same week stand in the order of the list above.
+- **What a queued event brings comes with it, never before** (the designer, point 3435: "yes for queued events, the effect waits"): the recruit, the relic, the start of the war itself.
+- **A queued event whose facts are gone by its turn** is rare and out of scope (point 3435); the builder does whatever is simplest.
+- **After an event that lasts several weeks, the next week has no queued and no random event** (point 1631). A MUST still comes.
+- **The year's first week has none of the three** (point 3419). A MUST that was due comes the week after; the queue waits.
+- **Random events start at Prestige tier 4** (point 1631); MUST and QUEUED from the first week.
+- **This replaces the older order,** in which a raid waited for a week without a must-happen event (point 1637): now the raid comes and the queue waits.
+- **To watch in play:** a full game can queue about 90 faction first times, 19 Prestige tiers and up to 106 epithets, besides the conflicts. If random events get too rare, thin out the queue, not this rule.
+
 ### The values (the designer's numbers)
 
 - **The values:** "ok change the value to: 3%, 6%, 12%, 25%, 50%".
