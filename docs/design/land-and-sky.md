@@ -58,7 +58,7 @@ The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, cl
 | One panorama: 3 layers x 4 seasons, all 3840 x 1600 so that they fit on each other (quality high, about $0.07 each, measured in E-0700 round 22) | 12 | about $0.90 |
 | All 13 countries, at most | 156 | about $11 |
 
-An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. **Every country has a winter, the Jungle too; a dry one's (the Wasteland) is cold and icy, without snow (pt 3333).** **The Jungle stays green all year, its seasons only small differences (pt 3465).** **The Wasteland looks desolate in every season (pt 3426): bare ash, hardly a blade of grass, colour only on the ruins.**
+An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. **Every country has a winter, the Jungle too; a dry one's (the Wasteland) is cold and icy, without snow (pt 3333).** **Desert, Riverlands, Marsh and Waterside too have only small differences between their seasons, and a cold winter with frost and ice but no snow, like the Wasteland (pts 3472, 3473).** **The Jungle stays green all year, its seasons only small differences (pt 3465).** **The Wasteland looks desolate in every season (pt 3426): bare ash, hardly a blade of grass, colour only on the ruins.**
 
 ## The road behind the Gate
 

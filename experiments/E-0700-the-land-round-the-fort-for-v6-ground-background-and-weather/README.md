@@ -578,6 +578,18 @@ All on Codex, free.
 - **Shown:** Spring `jseason-spring4` (lighter green, more of the pink vine flowers), Autumn `autumn4` (a touch deeper, few yellow leaves), Winter `winter2` (thin dusting on the crowns, white peaks). Orange blossom on some crowns (`spring2`, `3`) read as autumn; "deeper and darker, wet" (`autumn2`, `3`) made the whole picture dark (33 to 36).
 - **For a land that is green all year (perhaps the Riverlands' and the Forest's evergreens too): small differences by an edit, never a season repaint.**
 
+### Round 68: the Desert again, then Riverlands, Marsh and Waterside (points 3472, 3473)
+
+- Free, 23 pictures on Codex, all edits of the finished picture made small, as in round 67. Numbers = how far the large colours move from the finished picture (of 255).
+- **Desert:** Spring `dseason-spring4` (5), Autumn `autumn4` (15), Winter `winter5` (50; the first two, 14 to 15, were made before the designer's "colder").
+- **Riverlands:** Spring `rseason-spring2` (13), Autumn `autumn1` (19), Winter `winter1` (36).
+- **Marsh:** Spring `marseason-spring3` (11), Autumn `autumn4` (16), Winter `winter1` (30).
+- **Waterside:** the finished picture blossoms pink, so it is SPRING (Claude's choice, not yet confirmed); Summer `cseason-summer1` (18), Autumn `autumn1` (19), Winter `winter1` (35).
+- **Turned down before showing:** Riverlands and Marsh spring 1 ("a little fresher" moved 4: nobody would see it); Marsh autumn 1 (rust leaves read as a cosy orange wood), 2 and 3 ("dark olive, damp and heavy": 41, far too dark).
+- **What works:** 10 to 20 for spring and autumn is a small difference one can see; a cold winter without snow is 30 to 50, from "the light is cool and blue white ... thin frost, never snow ... clear, thin ice along the banks".
+- The cheap look calls the Marsh's and the Riverlands' springs nearly the same as summer: the designer's eye decides.
+- Page about 255 of 256 MB: the Volcanic and Jungle drafts' fort and Gate stills were taken off. **Before the next stills something must leave the page.**
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
