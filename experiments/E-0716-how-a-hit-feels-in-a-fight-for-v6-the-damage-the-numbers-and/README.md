@@ -87,3 +87,5 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 | `fx-frost-8`, bigger pieces, "about a third" asked for, a black side on many | 27% | 64% | 51 | frost, 85%; in the page |
 
 - **For the other elements:** start from `prompts/fx-frost-8.txt`, attach nothing, ask for a third to get a quarter.
+
+**Back to the spikes for every type (point 3351):** "the physical one is still better ... use the physical just color it". The drawn Frost borders are turned down (`raw/fx-turned-down/`, `raw/pics/fx-frost-*.png`); the page shows the same spikes in the six types' colours.
