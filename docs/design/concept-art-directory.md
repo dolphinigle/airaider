@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 3 | 0 | 113 | 13 | 13 | 39 | 181 |
+| 2 | 0 | 114 | 13 | 13 | 39 | 181 |
 
 ## Starting the game
 
@@ -86,7 +86,7 @@
 | Done | Training Pit | Lessons, Thrall or Merc | `screens/building-12-training-pit.jpg` |  | Training.tsx:353 |
 | Done | Training Hall | Mercs' lessons: trainee, trainer, skill, weeks | `screens/building-16-training-hall.jpg` |  | Training.tsx:369 |
 | Done | Teaching | Who learns what from whom: everybody with how far a lesson could take each skill, up to four lessons at once in two buildings | `teaching-guide/01-painted.jpg` and 8 more | Accepted (pt 3424, E-0721); the painting for the look, the playable mock for the rest: https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77 | Training.tsx:205 |
-| **To do** | The end of a lesson | A part of the end of week screen, no popup |  | To do (pt 3386); a first picture on E-0720's page | Training.tsx:341 |
+| Done | The end of a lesson | A row in the week's report: every lesson, finished or still going | `screens/week-2-thrall-company.jpg` | Accepted (pt 3443, E-0721) | Training.tsx:341 |
 | Done | War Room | The mix of quests, Hunt for, Do not drop | `screens/building-14-war-room.jpg` |  | Building.tsx:196, 216 |
 | Done | Embassy | Wagons of gifts, nine factions' favour, one's steps; one screen with the factions | `screens/building-13-embassy.jpg`, `screens/building-13-embassy-faction.jpg`, `screens/building-13-embassy-upgrades.jpg` | On paper, one screen with the factions (pt 2715) | Embassy.tsx:123 |
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
@@ -159,7 +159,7 @@
 | Done | Week plan | What needs you before the week ends, a fix button each | `screens/end-week-1-busy.jpg` | One screen with "End the week?" (pts 2879, 2899) | WeekPlan.tsx:91 |
 | Done | End the week? | What goes wrong this week, the quest that goes out, next week; or "All is well" | `screens/end-week-1-busy.jpg`, `screens/end-week-2-calm.jpg` | Accepted (pt 2899); playable: https://claude.ai/artifact/7RaaeK46gkiBgN6kbHAYGH | EndWeekConfirm.tsx:61 |
 | Done | End of the week | On one big paper, a company of mercs | `screens/week-1-merc-company.jpg` | Accepted (pts 2932, 2934) | Report.tsx:629 |
-| Done | End of the week with thralls | Terror, Control, side quests | `screens/week-2-thrall-company.jpg` | Accepted, on one big paper (pt 2944) | Report.tsx:718 |
+| Done | End of the week with thralls | Terror, Control, side quests, lessons | `screens/week-2-thrall-company.jpg` | Accepted, on one big paper (pts 2944, 3443) | Report.tsx:718 |
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
 | In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
 | Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg`, `screens/paper-2-company-week.jpg`, `screens/paper-3-no-events-week.jpg`, `screens/paper-4-news-popup.jpg` |  | Paper.tsx:38 |
