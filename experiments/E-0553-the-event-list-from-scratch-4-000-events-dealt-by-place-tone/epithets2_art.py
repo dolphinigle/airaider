@@ -13,6 +13,7 @@ NOTE = '''About this table. "Lucky" is {A}'s new nickname: the same person. In e
 - The trade that {A} had before may show in a gesture or a small thing. A master at a skill is shown at that skill where the story is about it.
 - Where the trigger does not name the skill or the task, the picture does not show which it was: no tools, no bow, no workbench with a thing on it.
 - Somebody with twenty years with us is between forty and fifty-five, strong and good-looking, never frail or white-bearded; an elf looks about thirty. Say everybody's age in "who they are", from twenty-five up, the slender and round-faced ones from thirty.
+- Somebody who is lifted or carried has clear empty air under them, and the one who carries is plainly underneath. Nobody in the background does what a main person does. Where a crowd is needed, it is grown men and women of thirty to fifty.
 - "who is in it" is strict: a man and a woman among the main people, as the story has them.
 - No season and no snow, no blood, no open wound. Our fort has plain stone rooms, a yard, walls and a gate; no special land.
 '''
