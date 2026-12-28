@@ -122,3 +122,14 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 - **Chosen (point 3524):** deer, sakura, sun and wave (`flag-*-2.png`, the left one of each). **Again in `flag-*-3`:** the howling wolf bolder, two ways; four options each for the Bazaar, the Throne (unlike the wolf's head) and the Horde. The bar is now 24 px: one big solid shape, no thin lines.
 - **The Kingdom, `home-kingdom-11.png`, is very good (point 3526).** The Woods, the Empire, the Isles and the Jarldom follow as `home-*-9`: their `-8` prompts with the Kingdom's flag wording and the chosen flag attached as a design only. The Jarldom: four or five small people, its axes painted on the sails, no flags on the ships.
 - **The Jarldom's axes too (point 3529):** the concept stays, `flag-jarldom-3` has four better drawings of it. `home-jarldom-9` still shows the old axes and is painted again after the pick.
+
+## Round 10: the icons alone (point 3530)
+
+- All of `flag-*-3` are out. **`icon-*-1.txt`: only the symbol, solid black on white** (code colours it and sets it on any cloth), no picture attached, "thick enough to recognise from a distance and at 24 pixels". Jarldom, Tribes and Throne four each, Bazaar and Horde six ideas each.
+- The deer, the sakura and the sun and wave still need their icon without the flag.
+- **My mistake (point 3531): v5's colours and v5's pennants (E-0469) were used all along.** v6's are final in [ui-language.md](../../docs/design/ui-language.md) (point 2692), and nine full-colour marks were accepted on 2026-12-26 (point 2714, E-0670 `raw/cut/fac-mark-*-full.webp`). Before any faction art: read those two. The homes `-8`, `-9` carry the old Jarldom slate, Horde black and red, Woods white and Empire black.
+- The page shows the nine accepted marks, the new icons on the v6 colours, and the three chosen symbols lifted off their flags (`lift.py`, `raw/icons`), the sakura white on red.
+
+## Round 11: marks in the accepted style (point 3532)
+
+- Kept: E-0670's axes, lion, sun and key. **`mark-*-1.txt`:** four options each for the Empire, Tribes, Woods, Throne and Horde, in E-0670's woodcut words, with the four kept marks on one sheet as the style reference (`raw/ref/marks-kept.png`), transparent. `icon-*-1`, `lift.py` and `raw/icons` are dropped.
