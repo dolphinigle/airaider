@@ -1,0 +1,43 @@
+[
+ {
+  "id": "ep-athletics-merc-4",
+  "fault": "Looking down from the treetop, we would see Lucky from above or behind and the man tiny on the ground, and the apple she throws is missing.",
+  "set": {
+   "view": "beside the top branch, her face close, his upturned face clear below",
+   "people": [
+    [
+     "Zahira, the merc, 28, at ease on the top branch, grinning, tossing an apple down to him",
+     "southerner",
+     "woman",
+     "athletic",
+     ""
+    ],
+    [
+     "the man with the ladder, 30, just below her at the foot of the tree, looking up, astonished",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-negotiation-thrall-3",
+  "fault": "The carriage rolls towards us, but no horse is named, so the painter may draw it moving with nothing pulling it.",
+  "set": {
+   "place": "the fort's yard by the open gate, an old carriage drawn by one brown horse"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-animal-handling-thrall-3",
+  "fault": "The story has Lucky behind the duchess, but the view puts him between her and the horses. The bowing horses, which the joke turns on, are never described as bowing.",
+  "set": {
+   "place": "a green meadow before the fort, a row of horses bowing low on their forelegs",
+   "view": "wide, from the side: bowing horses, then the duchess turned to him, then him"
+  },
+  "serious": 3
+ }
+]

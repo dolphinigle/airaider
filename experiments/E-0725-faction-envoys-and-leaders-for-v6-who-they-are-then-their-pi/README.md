@@ -107,3 +107,17 @@ Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, 
 - **Why the banners were wrong:** the prompts named only colours, so the model made up emblems (Haiku: the Jarldom red with a dragon knot, the Isles a lotus, the Empire white with a flower, the Woods a teal tree, the Throne a dragon).
 - **`home-*-8.txt`, all nine painted from scratch**, never edited: each one's best prompt so far, "At first glance one sees how huge the city is", its people by race, a Banners paragraph, and **the faction's own pennant (E-0469) attached** as the only reference (`raw/ref/banner-*.png`, 192 px enlarged to 768).
 - Tribes: a whole valley of longhouses from a ledge. Horde: a camp to the horizon with the thrall market and its cages. Throne: a living dragon soaring beside the palace.
+
+## Round 8: the flags (point 3520)
+
+- **Why they looked like clipart:** a flat icon attached with "every banner is this same banner, the same cloth, edge and emblem". The model pasted it, everywhere and facing the viewer.
+- **Seven new flags, two ideas each** (`flag-*-1.txt`; A left, B right), in the factions' own colours, as embroidered cloth. The Jarldom's axes and the Kingdom's lion stay.
+- **Pilot on the Kingdom:** four or five small far flags, folded, in the scene's light; `home-kingdom-9` with the flag attached as a design only, `-10` words only.
+- **Then, for the other homes:** few and subtle flags everywhere; the Jarldom with far fewer people and its axes painted on the sails; the Horde without the odd orc at the bottom left. Apart from the flags all but the Horde look good (the Tribes were not named).
+
+## Round 9: simple flags (point 3521)
+
+- The embroidered flags (`flag-*-1`) are out: too complicated for a symbol the whole UI uses. **`flag-*-2.txt`: plain cloth, thin edge, one symbol in one flat colour,** the Kingdom's pennant attached as the measure of simplicity; the page shows each at 72 and 36 px too.
+- **Pilot 1 is great** (`home-kingdom-9`: the flag attached as a design only, four or five small far flags in the scene's light). Again as `-11`, closer to the city with its citizens seen, from a little higher.
+- **Chosen (point 3524):** deer, sakura, sun and wave (`flag-*-2.png`, the left one of each). **Again in `flag-*-3`:** the howling wolf bolder, two ways; four options each for the Bazaar, the Throne (unlike the wolf's head) and the Horde. The bar is now 24 px: one big solid shape, no thin lines.
+- **The Kingdom, `home-kingdom-11.png`, is very good (point 3526).** The Woods, the Empire, the Isles and the Jarldom follow as `home-*-9`: their `-8` prompts with the Kingdom's flag wording and the chosen flag attached as a design only. The Jarldom: four or five small people, its axes painted on the sails, no flags on the ships.
