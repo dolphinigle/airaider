@@ -1,6 +1,6 @@
 # Epithets (v6): the core document
 
-**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** **39 are agreed (points 3339, 3346, 3354), in the tables below, plus one for each background (38 today), whose list waits for the new backgrounds:** 97 in all, as each skill of "Master of a skill" counts by itself (the designer: "yes separte, since they have separate events"). Each of the 24 personalities gets one; 14 still need theirs: [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
+**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** **40 are agreed (points 3339, 3346, 3354), in the tables below, plus one for each background (38 today), whose list waits for the new backgrounds:** 98 in all, as each skill of "Master of a skill" counts by itself (the designer: "yes separte, since they have separate events"). Each of the 24 personalities gets one; 14 still need theirs: [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
 
 **FINAL (2026-12-28, D-1103 point 3283, the designer: "record and finalize the list of epithets so i can give it to the event writer").** 18 deeds. To look at: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP. How the list came about: E-0712. v5 keeps its own ([mercs.md](mercs.md) "Epithets").
 
@@ -10,15 +10,15 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## The list
 
-**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 38 of the 39, a thrall 36, and the names of the two are never mixed.
+**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 39 of the 40, a thrall 37, and the names of the two are never mixed.
 
 | | Mercs | Thralls |
 |---|---|---|
-| Deeds | the 35 shared + the Rental, Count to Ten, For Rent | the 35 shared + Could Have Run |
+| Deeds | the 36 shared + the Rental, Count to Ten, For Rent | the 36 shared + Could Have Run |
 | Who gives the names their voice | 165 archetypes (315 with the gender) | 32 dispositions (64 with the gender) |
-| Written names, AI off (the first 18 only) | 433,440 | 88,064 |
+| Written names, AI off (the first 18 only): E-0714 `final/mercs.json`, `final/thralls.json` | 433,440 | 88,064 |
 
-### Mercs and thralls both (35)
+### Mercs and thralls both (36)
 
 | Working name | Deed | What is also true | How many people can earn it |
 |---|---|---|---|
@@ -57,6 +57,7 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 | Raised Their Voice | A calm person passed an Intimidation check on a Nightmare quest | Calm. | once |
 | Just One More | A temperate person was given ten items that change who they are, such as a star more or a swap of two attributes | Temperate. Skill XP does not count. | once |
 | Made for Them | Holds a relic with three 5★ mods, and every one of the three is useful to them | A mod is useful when it helps the job, the skill or the fighting they do. | once |
+| Too Much Talent | Has five 5★ skills | Most people never have one. Items that add a star got them there. | once |
 
 ### Mercs only (3)
 

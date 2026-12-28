@@ -2,7 +2,7 @@
 id: E-0716
 title: How a hit feels in a fight for v6: the damage, the numbers and the effects (concept art)
 date: 2026-12-28
-status: planned           # planned | running | done | abandoned
+status: running           # planned | running | done | abandoned
 type: lab
 question: What does a fight in v6 look like at the moments still missing, crit, weak, resisted, a mod broken by an item, the envoy at the start, a quest under a condition?
 verdict:                  # one line, filled in when done: the answer
@@ -89,3 +89,15 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 - **For the other elements:** start from `prompts/fx-frost-8.txt`, attach nothing, ask for a third to get a quarter.
 
 **Back to the spikes for every type (point 3351):** "the physical one is still better ... use the physical just color it". The drawn Frost borders are turned down (`raw/fx-turned-down/`, `raw/pics/fx-frost-*.png`); the page shows the same spikes in the six types' colours.
+
+## Where it stands (2026-12-28)
+
+**Accepted (point 3352):** the crit, the health bar that shows what a hit took, the six damage types with their colours. The page shows them all; for the builder: `live/page.html` (`inkBurst` the spikes, `bar` the health bar, `draw` the timing).
+
+**Next, in order:**
+1. A battle item breaking an enemy's mod (Soulbane coating against Ethereal).
+2. The envoy speaking at the start of a faction's quest.
+3. A quest under a condition: Blood Moon, Dread Fog.
+4. Weak and resisted hits: the first pictures have had no word from the designer; draw them again in the accepted crit's manner, the struck foe clearly hurt (`weak-1` read as attacking).
+
+**Open for the designer:** should v6 have a condition that makes the squad stronger? Today none does.

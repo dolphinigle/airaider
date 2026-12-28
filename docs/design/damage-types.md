@@ -2,7 +2,7 @@
 
 The six damage types: what each one is, and its colour. Every effect, crit, number, icon and card that shows a damage type takes its colour from here. Asked for in D-1103 point 3338.
 
-**State: the six types are settled (D-0633); the concepts and the colours below are Claude's draft, shown in the live demo, and wait for the designer.** Demo: https://claude.ai/artifact/8huQdz3czv4Az4CBvBLEuG (E-0716 reads the colours out of the table below).
+**State: accepted (2026-12-28, the designer).** Demo: https://claude.ai/artifact/8huQdz3czv4Az4CBvBLEuG (E-0716 reads the colours out of the table below).
 
 ## The six
 

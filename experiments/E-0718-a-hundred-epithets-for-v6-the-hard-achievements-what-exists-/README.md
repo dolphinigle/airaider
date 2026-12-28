@@ -37,7 +37,7 @@ Jack of All Trades (six skills at level 18): 4,696 XP a skill, about 14 weeks of
 
 **Round 3, waits for the designer** (`table/new3.py`): 25, each one something the player can work towards: the 18 personalities that have none yet (the designer: "we want one per personality right"), and 7 more.
 
-**Round 3, answered in point 3354:** All Theory (Melee only), Raised Their Voice, For Rent and Just One More (ten items that change the person) picked, and the designer's own: a relic with three 5★ mods, all useful (Made for Them). 39 deeds; 59 with the skills apart; 97 with 38 backgrounds.
+**Round 3, answered in point 3354:** All Theory (Melee only), Raised Their Voice, For Rent and Just One More (ten items that change the person) picked, and the designer's own: a relic with three 5★ mods, all useful (Made for Them), and five 5★ skills (Too Much Talent). 40 deeds; 60 with the skills apart; 98 with 38 backgrounds.
 
 **Round 4, waits for the designer** (`table/new4.py`): one for each of the 14 personalities still without one.
 

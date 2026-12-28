@@ -98,7 +98,7 @@ def parse(p, text):
                 if x and fits(x): got[f'{d}/{i}/{n + 1}'] = x
                 elif x: bad.append(x)
     return got, bad
-slug = lambda p: re.sub(r'[^a-z0-9]+', '-', p.lower()).strip('-')
+slug = lambda p: re.sub(r'[^a-z0-9]+', '-', p.lower()).strip('-') + ('-thrall' if p.split('|')[0] in ('Obsessive', 'Schemer', 'Brainwashed') else '') # both a merc archetype and a thrall disposition have these names
 def run(tag, model, people, lanes):
     D = RAW / tag; D.mkdir(parents=True, exist_ok=True); lock = threading.Lock()
     def one(p):

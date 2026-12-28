@@ -20,5 +20,6 @@ AGREED=[ # (name, deed, note, who)
 ("Raised Their Voice","A calm person passed an Intimidation check on a Nightmare quest","Calm.",""),
 ("Just One More","A temperate person was given ten items that change who they are, such as a star more or a swap of two attributes","Temperate. Skill XP does not count.",""),
 ("Made for Them","Holds a relic with three 5★ mods, and every one of the three is useful to them","A mod is useful when it helps the job, the skill or the fighting they do.",""),
+("Too Much Talent","Has five 5★ skills","Most people never have one. Items that add a star got them there.",""),
 ("For Rent","A proud person was sent out on loan 20 times, to work for strangers","Proud. For a fee, 20 separate weeks.","m"),
 ]
