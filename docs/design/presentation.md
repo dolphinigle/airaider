@@ -75,7 +75,7 @@ The goal is a watched quest that is fun because it is **a show** and because **e
   - A weakened or poisoned foe idles in its kneeling *injured* frame; *hurt* is the flinch when hit.
   - The foes give their battle cry as a fight opens.
 - **Credit:** ability names on use, kills flying to the killer, and a live meter. The full stats show once, on the quest's reward screen (point 186).
-- **The crit (points 3323, 3327; E-0716):** a loud border slides in round the screen and the stage inside stays as it is; never a change of the whole screen, which tires the eyes. The attack's ordinary Godot effects play on top, so no effect is made twice. The border's look is with the designer.
+- **The crit (points 3323, 3327, 3336; E-0716):** big, thick comic lines behind the fighters, and a mild loss of colour on everything but the attacker and the struck foe; never a change of the whole screen, which tires the eyes, and no border. The attack's ordinary Godot effects play on top, so no effect is made twice. The look is with the designer.
 - **The health bar shows what a hit took (point 3325):** it drops to the new HP at once; the lost part stays lit in another colour, then drains away. The struck unit's bar lies on top of every effect, a crit's red screen too.
 - **Foes are mirrored in the fight:** every v6 sheet is drawn facing right, the enemies' too, so the game turns the foes to face the squad (E-0716).
 
