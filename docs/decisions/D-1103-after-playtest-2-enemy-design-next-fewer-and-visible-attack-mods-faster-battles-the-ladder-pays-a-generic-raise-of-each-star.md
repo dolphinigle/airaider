@@ -6446,3 +6446,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3243. **The Waterside gets an entirely new concept, a gorgeous one, with islands (2026-12-28, the designer).** "seaside should look gorgeous but this one isnt, redo the entire concept. have things like islands etc." So its first concept picture no longer binds it.
 
 3246. **The increase-tier pictures: the Inn, Embassy, Captive Market and Gate accepted, all the others ordered (2026-12-28).** "looks good. make it more even male:famel though" / "ok do the rest then." The Captive Market's captives are half men, half women (its traders and buyers mixed too), and the other 41 buildings are drawn (E-0709 round 8), many with their own icon row under point 3239; shown, not yet judged.
+
+3251. **The page with the map and all collections is accepted: one painted sample, and the mock as the UI guide** (2026-12-28, the designer, on E-0708 round 8). The Portraits painting shows the look, the clickable mock shows the layout of every other page; no other page is painted. Verbatim: "yes looks good. no need to paint everything, just have the portraits as sample and the mock as the ui guide"

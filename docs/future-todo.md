@@ -1269,7 +1269,7 @@ The designer, verbatim: "add note for v6 only: change guild hall to be based on 
 - **How full each is at Lv 21 in normal play** (Claude's estimate, one quest a week for 366 weeks): Zoo 100%, Garden 90% or more, Armory about 85%, Library 83%, Colosseum 77%, Tournament Grounds 52 to 70%, Port about 45%, Museum 15%. The Salon is not worked out: a T5 blueprint asks 1,000 favour with its faction. The Guild Hall waits for the new epithets.
 - **What counts as an item** *(Claude's reading)*: the consumables of the Inventory, v5's 16 kinds at each star they come in: 105. The items for one skill ("Raise Cooking") count once for all skills. Battle items, tickets, goods and relics are not in it.
 - **What counts as a trait** *(Claude's reading)*: race 9, gender 2, background 38, fighting style 26, personality 24, body 10, body type 12, mark 2, mood 4, as in v5's lists; injuries do not count. A trait stays counted when its unit leaves. More blueprints later (FT-043) raise the Salon's count.
-- **Screens:** the Bestiary's menu has no concept art yet (FT-152), and the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
+- **Screens:** the Bestiary is the journal, accepted (point 3251, E-0708); the Museum's picture (`screens/building-10-museum.jpg`) still shows "relics held".
 - **The curios have a collection after all** (point 2977, the designer: "have museum unlock curio bestiary and lbirary unlock events bestiary. actually sure just make museum bonus scale with curio completion why not"; this replaces point 2976's no). Goods and buildings came in with point 2979.
 
 ## FT-150 — v6: the first epithet of each kind fires an event, and an epithet gained is news
@@ -1298,11 +1298,11 @@ The designer, verbatim: "add a todo: items like haling potion that have differen
 
 ## FT-152 — v6: concept art for the Bestiary and the Inventory
 
-**Status:** to do, v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
+**Status:** the Bestiary done, the Inventory to do, v6 · **Reported:** 2026-12-27 (D-1103 point 2996)
 
 The designer, verbatim: "add a todo: concept art for bestiary and inventory"
 
-- **The Bestiary:** mocked whole in E-0708 round 2 (point 3224), waiting for the designer; its name is open. One menu with an option for each collection: the map, enemies, locations, curios, relics, events, goods, buildings, characters, traits, items (FT-149). To show: what is met and what is still unknown, how far each collection is, an option whose building does not stand yet, and one entry opened.
+- **The Bestiary: done** (point 3251, E-0708): the journal, [concept-art.md](design/concept-art.md) "The journal with the map and all collections".
 - **The Inventory:** the potions, books and orbs in stock, who or what each can be used on, Sell. It was put down as needing no picture (point 2389); this changes that. With it: using an item, still to do in the [directory](design/concept-art-directory.md).
 
 ## FT-153 — v6: a gold level costs a little Prestige

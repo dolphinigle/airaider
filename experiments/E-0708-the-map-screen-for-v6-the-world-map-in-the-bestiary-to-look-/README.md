@@ -2,11 +2,11 @@
 id: E-0708
 title: The map screen for v6: the world map in the Bestiary, to look around
 date: 2026-12-28
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: What does the page with the world map and all collections look like?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Accepted (point 3251). A real journal with bookmarks at the left; Portraits is the painted sample, the clickable mock is the UI guide for every other page.
+decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -24,7 +24,9 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Result
 
-**Round 8 (point 3245): bookmarks at the left; the painting `journal-left` and the mock in the same layout wait for the designer.**
+**Accepted (point 3251): the painting as the sample, the mock as the UI guide; no other page is painted.** In [concept-art.md](../../docs/design/concept-art.md) "The journal with the map and all collections".
+
+**Round 8 (point 3245): bookmarks at the left; the painting `journal-left` and the mock in the same layout.**
 
 - **The painting:** the back ribbon is an arrow alone; a small seal with a magnifying glass says that the picture opens large.
 - **The mock follows the painting:** page marks at the left, a wide left page, the right page as wide as a 3:4 picture at 75% of the height; no title, no resource bar; one heading in place of the path; the old layout is `mock/round7/`.
@@ -84,4 +86,4 @@ A clickable mock of the whole page, 1920 x 1080, nothing drawn anew. `mock/play/
 
 ## Next
 
-The designer's word on the browsing and on the book's name; then the real screens are designed in the journal's look and painted.
+Nothing open here. The Inventory is FT-152.
