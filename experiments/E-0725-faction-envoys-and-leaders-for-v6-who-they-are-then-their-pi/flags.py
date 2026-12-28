@@ -3,7 +3,7 @@ import os, glob
 from PIL import Image, ImageDraw
 os.chdir(os.path.dirname(os.path.abspath(__file__))); os.makedirs('raw/marks', exist_ok=True); K = glob.glob('../E-0670*/raw/cut')[0] + '/fac-mark-%s-full.webp'
 CL = dict(jarldom='#9ec7dc', kingdom='#233468', empire='#af3328', isles='#f3a310', tribes='#775441', bazaar='#704063', woods='#deebc8', throne='#2c2828', horde='#1e4a2c')
-SRC = dict(jarldom=K % 'northern-jarldom', kingdom=K % 'western-kingdom', isles=K % 'southern-isles', bazaar=K % 'catfolk-bazaar', tribes=('raw/pics/mark-tribes-1.png', 3), woods=('raw/pics/mark-woods-2.png', 0), horde=('raw/pics/mark-horde-2.png', 1), empire=('raw/pics/mark-empire-3.png', 1))
+SRC = dict(jarldom=K % 'northern-jarldom', kingdom=K % 'western-kingdom', isles=K % 'southern-isles', bazaar=K % 'catfolk-bazaar', tribes=('raw/pics/mark-tribes-1.png', 3), woods=('raw/pics/mark-woods-2.png', 0), horde=('raw/pics/mark-horde-2.png', 1), empire='raw/pics/mark-empire-5.png')
 for k, s in SRC.items():
     if isinstance(s, str): i = Image.open(s).convert('RGBA')
     else: i = Image.open(s[0]).convert('RGBA'); w, h = i.width // 2, i.height // 2; i = i.crop((s[1] % 2 * w, s[1] // 2 * h, s[1] % 2 * w + w, s[1] // 2 * h + h))

@@ -33,8 +33,8 @@ sw = lambda k, i: f'<span class="sw" style="background:{C[k][0]}"></span><span c
 W = {  # where we stand in each picture
  'kingdom': 'from above its near roofs', 'woods': 'from the terrace over the lake', 'jarldom': 'from the water, looking up', 'empire': 'from the sky', 'isles': 'from a palace terrace, looking down',
  'tribes': 'from a rock ledge over its valley', 'bazaar': 'from a high rooftop', 'throne': 'from the foot of the stairs, looking up', 'horde': 'from the watchtower at the gate'}
-O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = dict(kingdom=11, isles=9, empire=12, woods=12, jarldom=12, tribes=12, bazaar=12, horde=12)  # the picture's round; 4 for the rest
-NEW = ['woods', 'jarldom', 'tribes', 'bazaar', 'horde']
+O2 = ['kingdom', 'woods', 'jarldom', 'empire', 'isles', 'tribes', 'bazaar', 'throne', 'horde']; R = dict(kingdom=11, isles=9, empire=13, woods=12, jarldom=12, tribes=12, bazaar=12, horde=12)  # the picture's round; 4 for the rest
+NEW = ['woods', 'jarldom', 'tribes', 'bazaar', 'horde', 'empire']
 def cut(p, n, x):  # flag x of the n in a row, alone, without the white
     i = Image.open(p).convert('RGB'); w, h = i.size
     ink = i.convert('L').point(lambda v: 255 if v < 238 else 0).resize((w, 1), Image.BOX).tobytes(); runs, st = [], None  # where the columns have ink
