@@ -47,8 +47,11 @@ if C == 'sheet':
         for t in ('punisher', 'overseer', 'priest', 'mage', 'gladiator', 'job'):
             L = sorted(i for i in WL if WR.tr(i) == t and i in PO and i not in new and key[i][0] == 'O' and not drawn(key[i]) and os.path.exists(f'{V6}/{i}.png') and i.split('/')[0] not in {j.split('/')[0] for j in I}); I.append(r.choice(L))
         json.dump(I, open(ME + '/pilot-six.json', 'w'), indent=1); src = {i: f'{V6}/{i}.png' for i in I}
+    elif sys.argv[2] == 'list':   # any list of ids: the newest splash of each
+        I = J(sys.argv[3]); src = {}
+        for i in I: src[i] = next(p for p in (f"{ME}/raw/pics/{i.replace('/', '~')}.png", f'{V6}/{i}.png', f'{V6}/{i}.webp') if os.path.exists(p))
     else: I = ['easterner-man/ranged-unorthodox-3', 'dragonkin-man/two-handed-heavy-1', 'westerner-woman/alchemy-3', 'catkin-man/thrall-polearm-2']; src = {i: f"{ME}/raw/pics/{i.replace('/', '~')}.png" for i in I}
     os.makedirs(ME + '/raw/in/src', exist_ok=True); shutil.copy('/mnt/work/airaider-splash/pages/pose10/in/template.png', ME + '/raw/in/template.png'); T.S.PICS = [ME + '/raw/in/src']; T.S.HERE = ME + '/raw/cut'; T.get = lambda s: (ROWS.get(s, R[key[s]]), line(s))
     for i in I:
         n = i.replace('/', '~'); d = f'{ME}/raw/in/src/{i}.png'; os.makedirs(os.path.dirname(d), exist_ok=True); shutil.copy(src[i], d); T.S.cut(i); shutil.copy(f"{ME}/raw/cut/raw/inputs/{i.replace('/', '--')}.png", f'{ME}/raw/in/{n}.png'); open(f'{ME}/prompts/sheet-{n}.txt', 'w').write(T.text(ART[i])); print(i, R[key[i]]['name'], WL.get(i, {}).get('where'), '|', ART[i]['a'], '/', ART[i]['b'])
-    gate(['sheet-' + i.replace('/', '~') for i in I])
+    if sys.argv[2] != 'list': gate(['sheet-' + i.replace('/', '~') for i in I])
