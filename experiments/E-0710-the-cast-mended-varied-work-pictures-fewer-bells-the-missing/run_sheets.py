@@ -1,0 +1,44 @@
+"""The whole sprite run (the designer: "go ahead and do the sprite run"). Each sheet's prompt and inputs are made just before it is drawn and its copies cleared after.
+  ROUND=x python3 -B sheetplan.py ; ROUND=x python3 -B run_sheets.py WIDTH [N]     N = only the first N (a test)
+Order: mercs, combat thralls' splashes, their sheets, work thralls. Log raw/run.log. Starts nothing new at 90% of the Codex week, under 5 GB of disk, or once raw/sp/STOP exists; run it again to go on."""
+import json,os,sys,random,shutil,subprocess,threading,time,glob,re
+from concurrent.futures import ThreadPoolExecutor
+ME=os.path.dirname(os.path.abspath(__file__)); W=int(sys.argv[1]); N=int(sys.argv[2]) if len(sys.argv)>2 else None; HOLD={'dragonkin-woman/single-weapon-2','easterner-woman/survival-4','northerner-man/two-handed-graceful-4','catkin-man/weapon-and-shield-3'}   # wait for the designer's pick
+P=json.load(open(ME+'/raw/plan.json')); first=P['ready'][0]; json.dump([first],open(ME+'/raw/one-sheet.json','w'))
+G={'__name__':'pilot_sheets','__file__':ME+'/pilot.py'}; sys.argv=['pilot.py','sheet','list',ME+'/raw/one-sheet.json']; exec(compile(open(ME+'/pilot.py').read(),ME+'/pilot.py','exec'),G); T,ART,W7,V6=G['T'],G['ART'],G['W7'],G['V6']
+STOP=ME+'/raw/sp/STOP'; os.path.exists(STOP) and os.remove(STOP); LK=threading.Lock(); LG=threading.Lock(); bad=[]; n=[0]; run_bad=[0]
+nm=lambda i:i.replace('/','~')
+def log(*a):
+    with LG: open(ME+'/raw/run.log','a').write(time.strftime('%d %H:%M ')+' '.join(map(str,a))+'\n')
+def splash(i): return next((p for p in (f'{ME}/raw/pics/{nm(i)}.png',f'{W7}/raw/pics/{nm(i)}.png',f'{V6}/{i}.png',f'{V6}/{i}.webp') if os.path.exists(p)),None)
+def sheet(i):
+    if os.path.exists(STOP) or os.path.exists(f'{ME}/raw/pics/sheet-{nm(i)}.png'): return
+    s=splash(i)
+    if not s: bad.append(('s',i)); return log('NO SPLASH',i)
+    src=f'{ME}/raw/in/src/{i}.png'; cut=f"{ME}/raw/cut/raw/inputs/{i.replace('/','--')}.png"; inp=f'{ME}/raw/in/{nm(i)}.png'
+    try:
+        with LK: os.makedirs(os.path.dirname(src),exist_ok=True); shutil.copy(s,src); T.S.cut(i); shutil.move(cut,inp); os.remove(src); open(f'{ME}/prompts/sheet-{nm(i)}.txt','w').write(T.text(ART[i]))
+        r=subprocess.run(['nice','./draw.sh','sheet-'+nm(i),'raw/in/template.png',f'raw/in/{nm(i)}.png'],cwd=ME,capture_output=True,text=True).stdout.strip()
+    except Exception as e: r='ERROR '+repr(e)
+    done('s',i,f'{ME}/raw/pics/sheet-{nm(i)}.png',r)
+    if os.path.exists(inp): os.remove(inp)
+def spl(i):
+    if os.path.exists(STOP) or splash(i): return
+    r=subprocess.run(['nice','./draw.sh',nm(i)],cwd=W7,capture_output=True,text=True).stdout.strip(); done('p',i,f'{W7}/raw/pics/{nm(i)}.png',r)
+def done(k,i,f,r):
+    ok=os.path.exists(f); n[0]+=ok; run_bad[0]=0 if ok else run_bad[0]+1; log('ok' if ok else 'FAILED',k,i,r.replace('\n',' / ')[-300:] if not ok else r.split()[1] if len(r.split())>1 else '')
+    if not ok: bad.append((k,i))
+    if run_bad[0]>=20: log('20 failures in a row: stopped'); open(STOP,'w').write('x')
+def watch():
+    while True:
+        try: u=int(re.search(r'"usedPercent": (\d+)',subprocess.run(['python3','/tmp/claude-1000/s/949761096634/scratchpad/codexleft.py'],capture_output=True,text=True,timeout=60).stdout).group(1)); free=shutil.disk_usage('/mnt/work').free>>30; log('used',u,'% free disk',free,'GB, drawn',n[0]); (u>=90 or free<5) and open(STOP,'w').write('x')
+        except Exception as e: log('no reading',repr(e))
+        time.sleep(240)
+threading.Thread(target=watch,daemon=True).start(); r=random.Random(3420); mix=lambda L:(r.shuffle(L),L)[1]; th=lambda i:'/thrall-' in i; new={os.path.basename(f)[:-4].replace('~','/') for f in glob.glob(W7+'/prompts/*.txt')}; new={i for i in new if i in ART}
+rd=[i for i in P['ready'] if i not in HOLD]; Q=[(sheet,i) for i in mix([i for i in rd if not th(i)])]+[(spl,i) for i in mix(P['splash'][:])]+[(sheet,i) for i in mix([i for i in rd if i in new and th(i)]+P['splash'])]+[(sheet,i) for i in mix([i for i in rd if th(i) and i not in new])]
+Q=Q[:N]; log('START',len(Q),'pictures, width',W)
+for k in (1,2):
+    with ThreadPoolExecutor(W) as ex: list(ex.map(lambda q:q[0](q[1]),Q))
+    if os.path.exists(STOP) or not bad: break
+    Q=[(sheet if t=='s' else spl,i) for t,i in bad]; bad.clear(); log('once more',len(Q))
+log('END drawn',n[0],'failed',len(bad),'STOPPED' if os.path.exists(STOP) else '')

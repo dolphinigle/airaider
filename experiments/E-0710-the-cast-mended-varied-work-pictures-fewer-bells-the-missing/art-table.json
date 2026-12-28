@@ -26,10 +26,10 @@
   "words": "the rest are fine"
  },
  "table": "art-concepts.json",
- "reader": "E-0710's own readers, 28 December 2026: rows (rowread.py), splashes side by side and for sense (art.py splashfix); code looked for bells, chapels and young animals in all 250; the 31 of picks/: the same readers, and lineread.py over the sprite lines",
+ "reader": "E-0710's own readers, 28 December 2026: rows (rowread.py), splashes side by side and for sense (art.py splashfix); code looked for bells, chapels and young animals in all 250; the 31 of picks/: the same readers, and lineread.py over the sprite lines; the sprite lines still to draw scanned once more by code (sheetwords.py, sw2.py) and mended (nowords.py)",
  "approved": {
-  "point": 3275,
-  "words": "otherwise they look good"
+  "point": 3418,
+  "words": "go ahead and do the sprite run"
  },
  "part": {
   "ids": [
