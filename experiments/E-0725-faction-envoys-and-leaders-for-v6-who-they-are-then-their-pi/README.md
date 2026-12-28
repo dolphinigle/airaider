@@ -71,3 +71,12 @@ Page: https://claude.ai/artifact/KkZK1m6Vbti9WNJEDLwcti (slug `97d963dc-b673-49f
 - `mock/shot.cjs kingdom woman -60 640 760` lays both on the working Embassy (E-0673 `raw/page/embassy.html`), the envoy 760 px high.
 - Measured: the cut-out's body is solid (alpha 252 to 254), 33% of the picture see-through. Haiku: no halo, no holes, the head in open sky, the castle in sight, one style.
 - For the next prompts: the hair touches the picture's top edge and the cloak its right edge (a flat cut, hidden here by the slot's own edge); ask for more room above and beside. The home's right third has a mill, a statue and a pole; ask for less there.
+
+## Round 3: the backgrounds (point 3499), waiting for the designer
+
+Two versions each for the Kingdom and the Elven Woods, Codex, $0, one try each, words only; on the page beside the screen's picture of today, the first try, an event picture and v5's Embassy tile (v5 has no picture of a home).
+
+- **B, fuller** (`home-*-2.txt`): the events' shared style block word for word. Its line "small props that tell whose place this is" put a sword, a shield, a chest and a barrel in the Kingdom's foreground, and a second great tree into the Woods' right third.
+- **A, quiet** (`home-*-3.txt`): the same block without that line; one great thing to look at, one tiny rider or boat for the scale, a bare dark foreground, the right third only mist and faint land. Haiku: the foreground simple, the Woods' right third free; the Kingdom's still has the bridge low down.
+- "Dark souls pretty" is said as scale, light, mist and two or three colours; no game's name is in a prompt.
+- The other seven homes have one sentence each on the page (`page.py` `L`), *Claude's*.
