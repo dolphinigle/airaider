@@ -1,18 +1,25 @@
-{"id": "Steady Hands|merc/3c", "fault": "The bet's terms are never stated, so threading a needle is a confusing, weak ending.", "serious": 2}
-{"id": "Even the Dog Likes Them|merc/3c", "fault": "A newcomer he just snarled at would hardly pet a cruel man; the link is hard to follow.", "serious": 3}
-{"id": "Even the Dog Likes Them|thrall/3c", "fault": "A thrall is owned and unpaid; the lady would offer to buy him, not hire him.", "serious": 2}
-{"id": "Only Looked at the Monster|merc/3b", "fault": "Never says he ignored the two women; the player must guess the deed from his long description.", "serious": 2}
-{"id": "Only Looked at the Monster|thrall/2a", "fault": "Never says the beautiful merc was on the quest, so her sulking is not explained.", "serious": 2}
-{"id": "Only Looked at the Monster|thrall/3a", "fault": "The final \"she\" is unclear: the captain, or one of the two beautiful mercs?", "serious": 2}
-{"id": "Only Looked at the Monster|thrall/3c", "fault": "Title says three love letters, but he wrote to only two mercs.", "serious": 3}
-{"id": "Trusted the Science|merc/1b", "fault": "\"Begged for years\" claims long service; the event does not know how long he has been here.", "serious": 3}
-{"id": "Trusted the Science|merc/2b", "fault": "Title names one goddess with a day off; the text says several gods were busy.", "serious": 2}
-{"id": "Trusted the Science|thrall/3a", "fault": "A devout man would not refuse a requested prayer; he would gladly give both.", "serious": 3}
-{"id": "Trusted the Science|thrall/3c", "fault": "\"Saved her pride\" makes no sense; nothing shows how his alchemy did that.", "serious": 3}
-{"id": "Sang From the Heart|merc/1a", "fault": "Says that he sang a love song; the event does not know what the song was about.", "serious": 2}
-{"id": "Sang From the Heart|merc/3a", "fault": "Claims the song was about love, which the event does not know; title says married, but nobody marries.", "serious": 3}
-{"id": "Sang From the Heart|thrall/4b", "fault": "\"Sing backup\" in the title is modern pop-music slang, wrong for a fantasy fort.", "serious": 2}
-{"id": "Sang From the Heart|merc/4b", "old": "n0250t3b-2", "fault": "Toughest merc cries at a song, then asks to hear it again", "serious": 3}
-{"id": "Sang From the Heart|merc/3a", "old": "e3565-1", "fault": "Same ending: three women after him, so he hides in the cellar", "serious": 3}
-{"id": "Steady Hands|thrall/2b", "old": "n0812-1", "fault": "Cook's best plates risked in a daring show, and not one breaks", "serious": 2}
-{"id": "Steady Hands|merc/1c", "old": "e0224-3", "fault": "Reckless merc jumps off the stable roof into hay again", "serious": 2}
+{"id": "Patchwork|thrall/1c", "fault": "Never says outright that {A} killed the leader; the player must infer it from \"heard who had killed\".", "serious": 2}
+{"id": "Jack of All Trades|merc/1c", "fault": "Notches in a bedpost commonly mean sexual conquests; also claims nobody here has seen this before, which is unknown.", "serious": 3}
+{"id": "Jack of All Trades|merc/2a", "fault": "Two teams play each other, so both cannot win; the ending makes no sense.", "serious": 3}
+{"id": "Jack of All Trades|merc/4b", "fault": "Six people replacing her is a gag, and \"spent it fishing\" points back unclearly to the free day.", "serious": 2}
+{"id": "Jack of All Trades|thrall/2b", "fault": "Claims no thrall of ours ever did this before; the event does not know that.", "serious": 3}
+{"id": "Jack of All Trades|thrall/2c", "fault": "No reason given for the trader's question; asking about an owned woman sounds like buying her, so the bow is odd.", "serious": 2}
+{"id": "the Hard Way|merc/2a", "fault": "\"An enemy like that\" refers to nothing; the card never says what enemy {A} beat.", "serious": 3}
+{"id": "the Hard Way|merc/3c", "fault": "Opens with \"an enemy like that\" before any enemy is mentioned; confusing on first reading.", "serious": 3}
+{"id": "the Hard Way|merc/4a", "fault": "\"Such an enemy\" has nothing before it; the player never learns what kind of enemy it was.", "serious": 3}
+{"id": "the Hard Way|merc/4c", "fault": "\"Such enemies\" is never explained, and \"won without it\" does not say whom she beat.", "serious": 4}
+{"id": "the Hard Way|thrall/1c", "fault": "\"Such enemies\" is never explained; the card only says {A} \"won\", not whom he struck down.", "serious": 4}
+{"id": "the Hard Way|thrall/2b", "fault": "Opens with \"such an enemy\" though none was mentioned; the player cannot tell how dangerous it was.", "serious": 3}
+{"id": "the Hard Way|thrall/3c", "fault": "\"Such enemies\" refers to nothing; the card never says what kind of enemy the leader was.", "serious": 3}
+{"id": "the Hard Way|thrall/4a", "fault": "Title \"Out of Practice Swords\" is bad English and wrongly suggests somebody is out of practice.", "serious": 3}
+{"id": "the Hard Way|thrall/4b", "fault": "\"Such an enemy\" refers to nothing; the player never learns what enemy she beat.", "serious": 3}
+{"id": "the Hard Way|thrall/4c", "fault": "\"Such an enemy\" is never explained, so neither the medal nor {A}'s deed is clear.", "serious": 4}
+{"id": "Patchwork|merc/1c", "old": "e5524-3", "fault": "Twice-wounded hero kills the leader, then is carried home by friends again", "serious": 3}
+{"id": "Patchwork|thrall/1b", "old": "e5483-1", "fault": "Thrall can hardly stand after winning; proud mercs transport him again", "serious": 4}
+{"id": "Jack of All Trades|merc/1a", "old": "e5506-2", "fault": "Rival proud teachers each claim the master, then agree to share; only number changed", "serious": 4}
+{"id": "Jack of All Trades|merc/1b", "old": "e5527-2", "fault": "Same six-skill contest, one master against everybody, ending in celebration", "serious": 3}
+{"id": "Jack of All Trades|merc/4a", "old": "e5507-4", "fault": "Same joke: proud merc's boast is outdone by someone with more skills", "serious": 3}
+{"id": "Jack of All Trades|thrall/2a", "old": "e5547-2", "fault": "Women tie one ribbon per skill in the thrall's hair again", "serious": 5}
+{"id": "Jack of All Trades|thrall/4b", "old": "e5527-2", "fault": "Mercs challenge the same six-skill thrall in all six, and she wins", "serious": 4}
+{"id": "the Hard Way|merc/3a", "old": "e5528-1", "fault": "Seller of the weakening supply is proved wrong; only the seller's reaction differs", "serious": 3}
+{"id": "the Hard Way|thrall/1b", "old": "e5481-2", "fault": "Fight is acted out and everyone wants to play the thrall hero again", "serious": 5}

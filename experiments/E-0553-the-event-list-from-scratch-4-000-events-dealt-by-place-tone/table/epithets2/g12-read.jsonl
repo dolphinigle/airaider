@@ -1,18 +1,26 @@
-{"id": "Read the Small Print|merc/4c", "fault": "\"sent {A} after him, a merchant once, who struck down\" reads as if the pedlar were the merchant and hero", "serious": 2}
-{"id": "Read the Small Print|thrall/3a", "fault": "\"she is washing the dishes\" can mean the cook or the captain, so the punchline needs a second reading", "serious": 2}
-{"id": "Closed the Book|thrall/2a", "fault": "The tea question is meant to prove she is sane, but the card leaves that point too hidden", "serious": 2}
-{"id": "Closed the Book|thrall/4c", "fault": "Bad English: \"argued whether\" should be \"argued about whether\"", "serious": 2}
-{"id": "There Is an Explanation|thrall/3b", "fault": "Unclear what he was right about, and nobody would sing a verse about an exact temperature the loudest", "serious": 3}
-{"id": "There Is an Explanation|thrall/4c", "fault": "\"She did it even after\" makes no sense as a contrast, and the deed has nothing to do with the joke", "serious": 3}
-{"id": "Too Late for a Doctor|thrall/1c", "fault": "Gives him a club, but his weapon is not known, and a guarded thrall would hardly keep one at hand", "serious": 3}
-{"id": "Too Late for a Doctor|thrall/2b", "fault": "Bad English: \"healers, as she once was\" mixes plural and singular", "serious": 3}
-{"id": "Too Late for a Doctor|thrall/4c", "fault": "\"The big merc whose arm she stitched today was.\" The missing \"scared\" makes the sentence stumble on first reading", "serious": 2}
-{"id": "the Spelling Mistake|merc/4a", "fault": "A sleeping man cannot read or notice a word on his own forehead, so he has no reason to wake", "serious": 3}
-{"id": "the Spelling Mistake|thrall/4b", "fault": "He misspelled {A}'s name but practises the nickname instead, and \"Then she, once an apprentice, struck\" is clumsy", "serious": 2}
-{"id": "Read the Small Print|merc/3c", "old": "e4013-1", "fault": "Former merchant merely looks; nervous seller lowers the price again and again", "serious": 4}
-{"id": "Read the Small Print|thrall/3c", "old": "n0880-3", "fault": "Merc again asks a famous captive to sign her shield; only the ending differs", "serious": 3}
-{"id": "Closed the Book|thrall/2c", "old": "e0362-3", "fault": "Former scholar reads nightly to a rough listener who cannot get enough", "serious": 3}
-{"id": "There Is an Explanation|merc/2c", "old": "e4151-3", "fault": "Same flour-on-the-floor trick; morning footprints reveal the thief", "serious": 4}
-{"id": "There Is an Explanation|thrall/1b", "old": "e1956-2", "fault": "Something cold dropped down the captain's back, and he screams", "serious": 4}
-{"id": "There Is an Explanation|thrall/1c", "old": "e3093-3", "fault": "Rich owner's haunted attic turns out to hold only owls", "serious": 5}
-{"id": "There Is an Explanation|thrall/2a", "old": "e1424-2", "fault": "Same white thing in the yard and scream; only the nightgown ending is new", "serious": 3}
+{"id": "Trusted the Science|merc/1a", "fault": "\"All the men of {nickname}\" treats the nickname as a place or company, not as {A}'s name.", "serious": 4}
+{"id": "Trusted the Science|thrall/2a", "fault": "Never says she skipped the prayer; \"mixed a potion at once\" only hints at it, so the deed is unclear.", "serious": 3}
+{"id": "Trusted the Science|thrall/4a", "fault": "A merc says the prayer for her during the mixing, which contradicts the deed being done without a prayer.", "serious": 3}
+{"id": "Trusted the Science|thrall/4c", "fault": "Opens with \"that deadly quest\" as if already mentioned; a player seeing only this card has no earlier quest.", "serious": 2}
+{"id": "Sang From the Heart|merc/2a", "fault": "Title \"Quiet on the Road Home\" matches nothing in the text; no road home or quiet is told.", "serious": 2}
+{"id": "Picked the Lock|merc/3c", "fault": "\"Her wedding dress\" is unclear: the grandmother's or the village woman's? The happy ending depends on it.", "serious": 2}
+{"id": "Picked the Lock|merc/4c", "fault": "A guard would not wave a cart through because its owner admits picking locks; his question also comes from nowhere.", "serious": 3}
+{"id": "Picked the Lock|thrall/1c", "fault": "Opening \"already told it as ten locks\" has no referent for \"it\"; the reader must work backwards to understand.", "serious": 3}
+{"id": "Picked the Lock|thrall/3c", "fault": "\"Saved her life\" is confusing: nothing shows the captain is the woman until \"her room\" in the last sentence.", "serious": 3}
+{"id": "Trusted the Science|merc/2c", "old": "e5554-1", "fault": "Believers question the skipped prayer, and faith approves it again", "serious": 3}
+{"id": "Trusted the Science|merc/3a", "old": "e5554-2", "fault": "Comrade readies for the prayer, but the potion is made without it", "serious": 5}
+{"id": "Trusted the Science|merc/4a", "old": "e5554-4", "fault": "Man who never prays is moved to devotion by her prayerless alchemy", "serious": 3}
+{"id": "Trusted the Science|merc/4c", "old": "e5554-1", "fault": "Clergyman hears of the prayerless alchemy, learns it worked, and approves", "serious": 4}
+{"id": "Trusted the Science|thrall/1c", "old": "e5555-4", "fault": "Others sing the favourite hymn to make up for skipped prayers", "serious": 5}
+{"id": "Trusted the Science|thrall/2a", "old": "e5554-2", "fault": "Always prays first, mixes at once this time, companions name her", "serious": 3}
+{"id": "Trusted the Science|thrall/4a", "old": "e5554-4", "fault": "Man beside her says the prayer she skipped; even the same title", "serious": 4}
+{"id": "Sang From the Heart|merc/2b", "old": "e5557-4", "fault": "Cynic who scoffs at marriage sings at a wedding after the quest", "serious": 4}
+{"id": "Sang From the Heart|merc/3b", "old": "e5557-3", "fault": "Professional singer hears of the cynic's song and seeks him out", "serious": 3}
+{"id": "Sang From the Heart|merc/4c", "old": "e5557-4", "fault": "Song moves a man so much that he mends his own life", "serious": 3}
+{"id": "Sang From the Heart|thrall/4a", "old": "e5557-3", "fault": "Famous singer comes to the cynical thrall and admires the sincerity", "serious": 4}
+{"id": "Picked the Lock|merc/1a", "old": "e5500-1", "fault": "He tells everybody himself at home, and they name him for it", "serious": 3}
+{"id": "Picked the Lock|merc/2a", "old": "e0101-1", "fault": "Honest lockpicker opens a keyless strongbox, and no coin is missing", "serious": 4}
+{"id": "Picked the Lock|merc/3c", "old": "e0101-1", "fault": "Owner lost the key, and a trusted honest lockpicker opens the chest", "serious": 3}
+{"id": "Picked the Lock|merc/4a", "old": "e5558-3", "fault": "Rogue said the honest one never could, and must concede publicly", "serious": 5}
+{"id": "Picked the Lock|thrall/1a", "old": "e0101-1", "fault": "Key lost, honest lockpicker is called, and nothing is taken", "serious": 3}
+{"id": "Picked the Lock|thrall/1b", "old": "e5493-1", "fault": "Thrall hero carried on shoulders while his nickname is announced", "serious": 3}

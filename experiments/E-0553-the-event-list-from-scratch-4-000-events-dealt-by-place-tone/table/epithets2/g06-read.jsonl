@@ -1,18 +1,33 @@
-{"id": "All Theory|merc/1c", "fault": "Unclear whether he really leaves on a quest or the men are only joking; nobody has sent him.", "serious": 3}
-{"id": "All Theory|thrall/3a", "fault": "\"The front seat\" of what? No cart or wagon is mentioned, so the ending is unclear.", "serious": 2}
-{"id": "Raised Their Voice|merc/3a", "fault": "Claims a woman knew him years ago; the event does not know he has been around that long.", "serious": 2}
-{"id": "Raised Their Voice|merc/4a", "fault": "Claims a man teased her for years; the event does not know she has been here that long.", "serious": 2}
-{"id": "Just One More|thrall/2c", "fault": "Why she combs her hair for a box is unclear, so the buttons joke is hard to follow.", "serious": 3}
-{"id": "Just One More|thrall/3c", "fault": "Unclear who \"she\" is, captain or visitor, and nothing says the visitor had met him before.", "serious": 2}
-{"id": "Made for Them|merc/2b", "fault": "\"Her horse\" and \"her house\" could be {A}'s or the trader's, so the offer is confusing.", "serious": 3}
-{"id": "Made for Them|merc/2c", "fault": "\"Them\" has nobody to refer to; the relic's makers are never mentioned, so the punchline needs rereading.", "serious": 2}
-{"id": "Made for Them|merc/3a", "fault": "Gives {A} a sweetheart, which the event does not know; he may have none, or a different partner.", "serious": 3}
-{"id": "Made for Them|thrall/2c", "fault": "\"I got it on a washing day\" has no clear point as an answer to her lifelong search.", "serious": 2}
-{"id": "Too Much Talent|merc/2a", "fault": "Invents five living aunts for {A}; the event knows nothing about her family.", "serious": 3}
-{"id": "Too Much Talent|merc/4c", "fault": "Invents a brother, his lack of gifts and his looks; the event knows nothing about her family.", "serious": 3}
-{"id": "Too Much Talent|thrall/2a", "fault": "Says a trader sold her to us; the event does not know how she became our thrall.", "serious": 3}
-{"id": "All Theory|thrall/1a", "old": "e1329-2", "fault": "Scared guard hears a noise and sends the thrall to look first", "serious": 3}
-{"id": "All Theory|thrall/4b", "old": "e2299-2", "fault": "Secret night practice to beat someone, who is already practising in the yard", "serious": 3}
-{"id": "Raised Their Voice|thrall/1c", "old": "e1856-1", "fault": "Debtor sees our frightening companion and pays at once; e3498-1 has the same innkeeper debt", "serious": 4}
-{"id": "Raised Their Voice|thrall/4a", "old": "e0359-1", "fault": "Frightening thrall told to carry a load; the scared boss carries it himself", "serious": 4}
-{"id": "Made for Them|thrall/3b", "old": "e2033-3", "fault": "Painter makes one person the centre, with the other mercs tiny behind him", "serious": 4}
+{"id": "Forgot the Bag|merc/1c", "fault": "\"Their leader\" reads as the squad's own leader; no enemy has been mentioned.", "serious": 3}
+{"id": "Forgot the Bag|merc/2c", "fault": "Nobody would want to fight without potions, and a yard contest without potions is nothing special.", "serious": 3}
+{"id": "Forgot the Bag|merc/3b", "fault": "\"Their leader\" has no enemy to refer to, and \"she\" is never introduced.", "serious": 3}
+{"id": "Forgot the Bag|merc/3c", "fault": "A potion seller would not tell every town about a man who won without her potions.", "serious": 3}
+{"id": "Forgot the Bag|merc/4b", "fault": "The free treatment comes from the leftover potions, not from her killing the leader.", "serious": 2}
+{"id": "Forgot the Bag|thrall/2a", "fault": "Event does not know that only she got close enough; the forgotten potions do not explain it.", "serious": 2}
+{"id": "Started Badly|merc/1b", "fault": "Nobody else saw the fight, so the men cannot act it out; \"as himself\" is a gag.", "serious": 3}
+{"id": "Started Badly|merc/3a", "fault": "\"She\" appears without introduction; the reader must guess she is one of the two knocked out.", "serious": 2}
+{"id": "Started Badly|merc/4c", "fault": "Cast 4 needs a man with a part, but nobody in the text is shown to be a man.", "serious": 2}
+{"id": "Started Badly|thrall/3a", "fault": "\"The fight already won alone\" is bad English; it does not say who won alone.", "serious": 3}
+{"id": "Started Badly|thrall/4a", "fault": "A name cannot be drummed, so \"He drummed {nickname}\" is unclear; \"the riders\" are unexplained.", "serious": 3}
+{"id": "Same Leg Again|merc/4b", "fault": "Title calls {A} an old soldier too, but the event does not know her age.", "serious": 2}
+{"id": "Same Leg Again|thrall/3b", "fault": "\"The same one there again\" is clumsy; \"there\" refers to no place mentioned before.", "serious": 2}
+{"id": "Same Leg Again|thrall/4a", "fault": "Her wound came back in the same place, so the old scar is reopened and hardly reassures him.", "serious": 3}
+{"id": "Forgot the Bag|merc/1a", "old": "e5518-4", "fault": "Same rider brings the forgotten supplies too late and rides home with the hero", "serious": 5}
+{"id": "Forgot the Bag|merc/2b", "old": "e5519-2", "fault": "Keeper of the supplies again finds none taken, yet the leader was killed", "serious": 3}
+{"id": "Forgot the Bag|merc/3a", "old": "e5519-2", "fault": "Same supplies found left behind, same fear, same hug when the hero returns", "serious": 5}
+{"id": "Forgot the Bag|thrall/2b", "old": "e5519-2", "fault": "Same fear over supplies left behind, then relief; only wine replaces the hug", "serious": 4}
+{"id": "Forgot the Bag|thrall/2c", "old": "e5484-2", "fault": "Women again ask her to show how she beat the leader, and she does", "serious": 3}
+{"id": "Forgot the Bag|thrall/4a", "old": "e5518-4", "fault": "Same late ride with the forgotten supplies, same ride home together", "serious": 5}
+{"id": "Started Badly|merc/1a", "old": "e5520-1", "fault": "Same two friends wake to find he won alone; only the joke is missing", "serious": 4}
+{"id": "Started Badly|merc/3a", "old": "e5520-1", "fault": "Same waking to find the fight won alone; only a kiss is added", "serious": 3}
+{"id": "Started Badly|thrall/3a", "old": "e5642-2", "fault": "Merc again wakes with the thrall at her side, fight already won alone", "serious": 3}
+{"id": "Started Badly|thrall/3c", "old": "e5520-3", "fault": "Same woman in front is knocked out, then puts the hero first", "serious": 5}
+{"id": "Started Badly|thrall/4b", "old": "e5521-4", "fault": "The two beaten men again thank her by serving her a meal", "serious": 3}
+{"id": "Same Leg Again|merc/1a", "old": "e5522-4", "fault": "Same sickbed game picked up again after the same wound; dice replace cards", "serious": 4}
+{"id": "Same Leg Again|merc/1c", "old": "e5522-1", "fault": "Same healer treats the same wound again as a familiar routine, without the joke", "serious": 3}
+{"id": "Same Leg Again|merc/2b", "old": "e5522-2", "fault": "Same healing celebration by the women, moved to her bed after the new wound", "serious": 5}
+{"id": "Same Leg Again|merc/3a", "old": "e5522-3", "fault": "Same title, same proud healer, same work spoiled, same naming", "serious": 5}
+{"id": "Same Leg Again|merc/3b", "old": "e5522-4", "fault": "Same unfinished sickbed pastime resumed after the same wound; book replaces cards", "serious": 4}
+{"id": "Same Leg Again|merc/3c", "old": "e5523-3", "fault": "Twice-wounded patient again teaches the healer's pupil like an expert", "serious": 4}
+{"id": "Same Leg Again|thrall/2c", "old": "e5522-4", "fault": "Same card game resumes at her sickbed after the same wound", "serious": 4}
+{"id": "Same Leg Again|thrall/3c", "old": "e5523-2", "fault": "Same cook gives the same best soup again for the same repeated wound", "serious": 5}
