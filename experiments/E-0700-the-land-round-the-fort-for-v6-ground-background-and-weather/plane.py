@@ -12,7 +12,10 @@ def masks(P, ids):
     a = rgb(f'raw/earth/open-{P}-s.png'); g = N.gaussian_gradient_magnitude(a.mean(2), 1); out = []
     for i in ids:
         if i.endswith('.npy'): out.append(np.load(i)); continue   # pieces already numbered and in place (pieces.py)
-        L = labels(i); e = (L != np.roll(L, 1, 0)) | (L != np.roll(L, 1, 1)); best = max(((g*np.roll(e, (y, x), (0, 1))).sum(), y, x) for y in range(-5, 6) for x in range(-5, 6)); L = np.roll(L, best[1:], (0, 1)); out.append(L); print(' ', i, 'best shift', best[1:], 'coloured', round((L > 0).mean()*100, 1), '%')
+        L = labels(i); e = (L != np.roll(L, 1, 0)) | (L != np.roll(L, 1, 1)); best = max(((g*np.roll(e, (y, x), (0, 1))).sum(), y, x) for y in range(-5, 6) for x in range(-5, 6)); L = np.roll(L, best[1:], (0, 1))
+        hot = (a[..., 0] > 140) & (a[..., 0] > 1.5*a[..., 2]) & (L == 0); near = N.distance_transform_edt(L == 0, return_indices=True); hot &= near[0] < 9; hot &= N.binary_closing(L > 0, iterations=8); L = L.copy(); L[hot] = L[near[1][0][hot], near[1][1][hot]]   # a lava fall belongs to the cliff it runs down, though the mask left out its bright core
+        out.append(L)
+        print(' ', i, 'best shift', best[1:], 'coloured', round((L > 0).mean()*100, 1), '%')
     return out
 def things(Ls, least=60):
     for L in Ls:

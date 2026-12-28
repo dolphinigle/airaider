@@ -117,7 +117,11 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Waterside:** summer, deep ground and sea cavern at full size (point 3260; `paid-sea-*`; `FULL=1 FARLOW=.36 LOW=783 HIGH=.76 TRENCH=1`, then `blossom.py`), water mask `WAwater`. The sea is one surface to the horizon (point 3264): `WAplane` and `WAstand`, not layers. Left: its other seasons.
 - **Savanna:** I, summer and deep ground at full size (point 3266; `paid-savanna-*`; `FULL=1 FARLOW=.36 LOW=779 HIGH=.76 TRENCH=1`). Left: its other seasons. No pink or purple patches.
 - **Tundra:** H, summer and deep ground at full size (point 3317; `paid-tundra-*`), one ground `TUplane TUstand`, `bend`. Left: its other seasons; winter all white and frozen.
-- **Marsh, Desert, Volcanic:** drafts shown (points 3316, 3318, 3319), files in README round 52; waiting for the pick, then 4 paid pictures each, $0.29: whole, front, all the land behind, deep ground (README round 52).
+- **Volcanic:** C, summer and deep ground at full size (point 3332; `paid-volcanic-*`), one ground `VOplane VOstand`, `glow`, README round 53. Left: its other seasons.
+- **Marsh, Desert:** drafts shown (points 3330, 3331), files in README round 53; waiting for the pick, then 4 paid pictures each, $0.29: whole, front, all the land behind, deep ground (README round 52).
+- **Winter: every land has one, the Jungle too; the Wasteland's is frost and ice, no snow (point 3333).**
+- **A one-ground land's still water is made by the game, as the Taiga's (point 3329):** mask `<L>-water1`, `planewater.py`, then `ripple`, `mirror`, `deepw` in `LANDS`.
+- **`python3 weeds.py <pic>` before any draft is shown: no weed or bush on the near rise over .6 of a person** (point 3331).
 - **A new land is a panorama seen from high up:** say how small the largest tree below is; `panorama.py` 6 or more.
 - **A new land's prompt starts with the style line** and is checked with `stylelook.py` (anime 7 or more, grit 3 or less) before it is shown; a fault is drawn anew, not edited.
 - **A new land's draft, the quick way (round 48):** layout and accepted concept attached (`prompts/new-desert-1.txt`), then `newfront.py` (the Savanna's proven front) and `prompts/new-desert-1b.txt` (only its material changes), then one edit for tall plants (`-1c`), and water or lava taken out of the middle where there is some (`new-marsh-1c`, `new-volcanic-1c`).

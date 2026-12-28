@@ -56,9 +56,9 @@ The prompts: E-0700's `scale.py` (near, middle, ground) and `layers.py` (far, cl
 | | Pictures | About |
 |---|---|---|
 | One panorama: 3 layers x 4 seasons, all 3840 x 1600 so that they fit on each other (quality high, about $0.07 each, measured in E-0700 round 22) | 12 | about $0.90 |
-| All 13 countries, at most (fewer where a country has fewer seasons) | 156 | about $11 |
+| All 13 countries, at most | 156 | about $11 |
 
-An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. Most countries need all four seasons (pt 3067); one that does not costs less.
+An estimate at $0.11 to $0.14 a picture, from High pictures 3072 wide with a picture attached (E-0439, E-0659); this size is not measured. At the widest view it is sharp on a 1080p screen and stretched about 1.7 times on a 4K one. **Every country has a winter, the Jungle too; a dry one's (the Wasteland) is cold and icy, without snow (pt 3333).**
 
 ## The road behind the Gate
 
@@ -100,7 +100,7 @@ Godot glides from the old values to the new over a few seconds, so nothing ever 
 | Sandstorm | brown-yellow, no clouds | thick, brown | sand flying sideways | flags stretched |
 | Ashfall | dark red-grey | some, grey | slow ash, a few embers | ash puffs |
 
-The snowy fort and snowy land show in winter only, so snow falls only in winter. Countries' weathers: E-0700 `lands.txt`, a draft.
+The snowy fort and snowy land show in winter only, so snow falls only in winter; in the Wasteland never: its winter is frost and ice (pt 3333). Countries' weathers: E-0700 `lands.txt`, a draft.
 
 ## What Godot has for it
 
