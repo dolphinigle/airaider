@@ -194,8 +194,8 @@
 | Needs none | The unit's card over another screen | Right-click a face anywhere |  | It opens the unit's page (Claude's reading) | unitcard.tsx:57 |
 | Needs none | A picture seen whole | A click on a big picture or an event |  | The page and the paper do it | zoom.tsx:14 |
 | Needs none | Raising a skill's star | The choice and the moment it happens |  | Needs none: the Inventory plays it (pt 3272) | Merc.tsx:290 |
-| **To do** | Changing a unit's look | Its words for looks, poses and voice, the six redraw buttons, the wait |  | Drawn, waiting for the designer (E-0719, pt 3367) | MercArt.tsx:62, 281 |
-| **To do** | New art is ready | Old beside new, every picture; keep one |  | Drawn, waiting for the designer (E-0719, pt 3367) | MercArt.tsx:247 |
+| **To do** | Changing a unit's look | Its words for looks, poses and voice, the six redraw buttons, the wait |  | In another session (pt 3384); a first try in E-0719 | MercArt.tsx:62, 281 |
+| **To do** | New art is ready | Old beside new, every picture; keep one |  | In another session (pt 3384); a first try in E-0719 | MercArt.tsx:247 |
 | Later | Chronicle | The company's bigger moments, season by season |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40 |
 | Later | Memorial | Everyone who is gone: who they were, how they went, how long they stayed |  | Later, together as one company history (pt 2879) | Chronicle.tsx:40, Roster.tsx:175 |
 

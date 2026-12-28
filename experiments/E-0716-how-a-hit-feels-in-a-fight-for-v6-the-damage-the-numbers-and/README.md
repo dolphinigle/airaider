@@ -97,14 +97,14 @@ Page: https://claude.ai/artifact/8sc2ed97FPHdtT79cC3rNg (slug `3fc0bf03-f429-4bd
 - `fog-1`: every bar half green, the lost half yellow (measured), the squad cold and bent, "Rewards +100%" (R117).
 - `weak-2`, `resist-2`: painted, **turned down (point 3373):** "the ui is "different" from that making it inconsistent".
 
-**Weak and resisted, live, out of the crit (point 3373):** on the crit's page as two more buttons. One sign for every hit (`SIGN` in `live/page.html`): same lettering, place, tilt and the damage type's colour on the edge, its word above.
+**First live try (point 3373):** the crit without its spikes, WEAK or RESIST in CRIT's place. Turned down (point 3384): "it should be distinct from crit and can stack."
 
-| Hit | Word | Number | Size | What else |
-|---|---|---|---|---|
-| Crit | CRIT | 96 | 205 | the spikes, the blow held 0.42 s |
-| Weak | WEAK | 96 | 165 | the crit without the spikes, held 0.30 s |
-| Resisted | RESIST | 24 | 104 | a thin trail, a small spark, the foe does not move |
-| Plain | none | 48 | 104 | as before |
+**A mark of its own (point 3384), live:** the page now picks the hit (Plain, Critical) and the enemy (Normal, Weak to it, Resistant) apart. CRIT stands above the number and brings the spikes, the outlines and the held blow; WEAK / RESIST is a plate under the number (`MARK`, `plate` in `live/page.html`): cut like the health bar with a white and an ink edge, green with an arrow up or red with an arrow down as on the merc's card, the crit's lettering. It comes 0.07 s after the number.
+
+| | Normal | Weak | Resist |
+|---|---|---|---|
+| Plain | 48 | 96, thrown back further, more sparks | 24, small, the foe does not move |
+| Crit | CRIT 96 | CRIT 192, a bigger burst | CRIT 48, a smaller burst |
 
 ## Where it stands (2026-12-28)
 
