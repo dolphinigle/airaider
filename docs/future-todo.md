@@ -554,6 +554,8 @@ The enemy images are taken out of this entry by D-1228 (drawn on Codex now, [des
 
 ## FT-064 — Our own AI server for the real game
 
+**The player's side (prices, packs, what Steam allows): [design/ai-credit.md](design/ai-credit.md)** (D-1103 point 3466, 2026-12-28).
+
 **Status:** for the real game. The designer, verbatim (D-1103 point 870): "for real game, we want to make our AI server with our AI tokens -- our ai server forwwards the requests to openai, for example, the image generation clients just send their inputs, our ai server will do the heavy lifting such as creating the templates etc"
 
 The shipped game holds no provider keys. Clients send only their inputs (a unit's look, a building, a quest's beats) to our AI server. The server:
