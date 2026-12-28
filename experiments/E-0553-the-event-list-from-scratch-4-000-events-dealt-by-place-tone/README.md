@@ -340,3 +340,13 @@ Page: https://claude.ai/artifact/ESxoyc64SjLKDTVUDzyRir (`tiers4_page.py`): five
 - **Lesson:** groups written apart tell the same joke twice, and each group's own readers cannot see it: about 40 stories went after the reading side by side. A tier-up is seen in every game, so the player would notice.
 - Single people: 87 stories of one woman, 67 of one man in the women-only and men-only ones (many mixed ones are about one man). Gifts: 71 goods, 32 gold, 24 Morale, 2 Terror, 30 nothing.
 - **Next:** on the designer's word: into the final list (`finalize.py`: one event a tier-up with four cards, ids `n0005t2-1`; the old cards keep their drawn pictures through `card` in all.json), then the picture table, shown before drawing. A drawn picture whose story was mended (`mended`), or that shows an old room, is drawn again.
+
+## The epithet events (FT-163, D-1103 points 3297, 3305, 3307; 2026-12-28)
+
+50 main events (17 deeds, twenty years for each of 24 personalities and 9 peoples; four stories each) and 4 small news items (two stories each). **Pilot: 5 deeds, 5 personalities, 5 peoples, 4 news items; 68 stories, 19 pictures: https://claude.ai/artifact/DqRpYWpqKc79shCzS1zMsx (slug 67f0a91b-352c-430e-8429-94c7e9ead5a3). Waits for the designer.**
+
+- **How:** `epithets.py write / read / show` (Opus: three candidates a cast; fresh readers for sense, the best one, told already), Claude's choice in `table/epithets/choice.txt`, mends in `fix.json` and `titles.json`, `epithets_art.py final` -> `table/epithets/final.json`. Pictures: `epithets_art.py build`, `art_lean.py write`, `epithets_art.py check` and `prompts`, `epithets_draw.sh`, `epithets_look.sh`, `epithets_page.py`.
+- **`{nickname}` is a slot** for the person's real epithet; every sentence works with any of them. The page shows names written in E-0714.
+- **Lessons:** (1) the writer must see what the game tells already about that personality or people (the one-line `general` of each event): without it 9 of 24 candidates in the pilot's first two were told already or nearly; (2) what the failed or passed tasks were is unknown, so no spilled soup for a failed task; (3) a thrall can be {A}: nobody visits them from an old life, and they do not bargain with the captain; (4) pictures: a sleeper is under a blanket and never "hot"; a woman who came out too young needs her age and a mature face in words.
+- Drawn twice: the Whole Army (too much skin), Frying Pan (looked too young, blood); the first ones are in `raw/epithets/v1`.
+- **Next, on the designer's word:** the other 35 main events (12 deeds, 19 personalities, 4 peoples) in groups of five, all read side by side; then their picture table; then into the final list in place of the 43 older nickname events (asked, not answered).
