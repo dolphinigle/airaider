@@ -471,9 +471,9 @@ The designer, verbatim: "pls add todo for final game to "integerize" most things
 
 ## FT-053 — Design character names
 
-**Status:** being designed by Claude (D-1103 point 730: "names should be engine-given not ai-given") · **Reported:** 2026-11-30 (D-1103 point 729)
+**Status:** done, built in v5 ([D-1186](decisions/D-1186-names-are-dealt-by-the-engine-from-the-e-0418-lists-non-huma.md), E-0418; `v5/src/engine/names`, `data/names`); v6 builds from E-0418 `names-spec.md` and takes the same lists · **Reported:** 2026-11-30 (D-1103 point 729)
 
-The designer, verbatim: "pls add todo: character names havent been designe/worked on i think". Today a unit's name is dealt by the engine (`v5/src/engine/text/index.ts`: short fixed first-name and surname lists per people in `PEOPLE_NAMES`, a generic `FIRST` / `LAST` fallback), and the recruit call takes the dealt name as given (D-0614). Nothing has designed them: how names sound per race and people, how many there are (repeats show up fast with ~10 names a list), whether surnames, titles or nicknames are used, and whether thralls and foes are named the same way. The design is the designer's to open.
+The designer, verbatim: "pls add todo: character names havent been designe/worked on i think". Before that, a unit's name was dealt by the engine (`v5/src/engine/text/index.ts`: short fixed first-name and surname lists per people in `PEOPLE_NAMES`, a generic `FIRST` / `LAST` fallback), and the recruit call takes the dealt name as given (D-0614). Nothing has designed them: how names sound per race and people, how many there are (repeats show up fast with ~10 names a list), whether surnames, titles or nicknames are used, and whether thralls and foes are named the same way. The design is the designer's to open.
 
 ## FT-054 — Sprite lines and sizes read by Haiku, in one call
 
@@ -583,7 +583,7 @@ This builds on D-0247 (every shipped AI call goes through our server; players sp
 
 ## FT-066 — Polish: sound effects on sprites, heard by where the camera is
 
-**Status:** for the final game. **Reported:** 2026-12-02 (D-1103 point 901)
+**Status:** v6; the sounds and everybody's word are made (point 3632, E-0729), the rules are in [sound.md, "The fort"](design/sound.md#the-fort); left: build it. **Reported:** 2026-12-02 (D-1103 point 901)
 
 The designer, verbatim: "btw just add final game todo: polish in particular sound effects. eg sprites should have sound effects sometimes, eg mining animation has rock hitting steel sound. like in rimowrld whether the sound is visible or not depends on map location / zoom"
 
@@ -753,7 +753,7 @@ v6 teaches a new player the game as they play it. The design is still open: what
 
 ## FT-085 — Lootbox opening sounds by star, without spoiling it
 
-**Status:** v6 · **Reported:** 2026-12-07
+**Status:** v6; the sounds are made, 4½ stars included (point 3632), [sound.md, "Opening an unknown"](design/sound.md#opening-an-unknown); left: build it · **Reported:** 2026-12-07
 
 The designer, verbatim: “add a todo bug: when opening lootbox it should have diffrent sounds effects for 4*, 4.5* and 5*. also the sound should not spoiler it. but yea todo for v6 not actionalbe for v5.”
 
@@ -898,7 +898,7 @@ Since D-1103 point 1497 the Market shuts every winter on every difficulty (its T
 
 ## FT-101 — Quest flavor text far more varied
 
-**Status:** open · **Reported:** 2026-12-14
+**Status:** done: 7,740 texts by place, enemy and faction, accepted (D-1103 point 2780, E-0683); building them into v6 is FT-134; a conflict's own texts are FT-102 · **Reported:** 2026-12-14
 
 The designer, verbatim: "add todo: the quest flavor text should be way, WAY more varied".
 
@@ -927,11 +927,15 @@ The designer (2026-12-16, D-1103 points 1603, 1604), verbatim: "tiers 21-30 are 
 
 ## FT-105 — v6: every Prestige tier has its own image
 
+**REMOVED (2026-12-29, D-1103 point 3629), the designer:** "prestige pictures is deprecated no? remove." A tier's painting is your own fort as it stood then (D-1103 point 2394; the screens are accepted, point 2403, FT-122). What stands below is history.
+
 The designer (2026-12-16), verbatim: "add todo for v6 -> prestie tigers should have images. but v6" (Prestige tiers; not in v5). Owed in v6: one picture a tier, Unknown to Legendary and the Legends tiers, shown where the tier is (the tier-up, the Prestige screen, the ladder). The names say how famous the company is (D-1103 point 1608), so the pictures should show that fame grow.
 
 ## FT-106 — v6: the weather at the base too, seen and heard
 
 The designer (2026-12-16), verbatim: "add todo for v6: weather in base too (background/sound)". Owed in v6: the week's weather shows on the base's background (rain, snow, fog, a storm's light) and is heard there, as it is on the quests.
+
+**The sounds are made** (point 3632, E-0729): one loop for each weather and a background for each land, [sound.md, "The fort"](design/sound.md#the-fort).
 
 ## FT-107 — Before v6: random skill names for the offline version
 
@@ -993,7 +997,7 @@ So in v6 the picture behind the speaker's face changes with how they feel in tha
 
 ## FT-117 — v6: build the reveal screen (the covers fly off)
 
-**Status:** open, v6; the covers' art is done, the relics' own pictures, the ankle cuffs and the sound are not · **Reported:** 2026-12-25 (D-1103 points 2298, 2310, 2342; at most five at once, 2356, 2362, 2365)
+**Status:** open, v6; the covers' art is done, and the sounds ([sound.md](design/sound.md#opening-an-unknown)); the ankle cuffs are not · **Reported:** 2026-12-25 (D-1103 points 2298, 2310, 2342; at most five at once, 2356, 2362, 2365)
 
 The designer (2026-12-25), verbatim: "ok make sure everything is written down etc so that v6 implementor later can pick it up". Recruits, captives, relics and treasure chests (point 2961) are opened together in the foyer; hiring and capturing happen on a page of its own, Who stays. **Start at [concept-art.md, "To build it in v6"](design/concept-art.md#to-build-it-in-v6-ft-117):** the rules, the files, the sizes and the motion. Art: `v6/covers` (assets repo). The next page, Who stays, is in the same section; marking someone to leave is FT-113.
 
@@ -1198,13 +1202,13 @@ The designer: "pls add todo to draw the woodchips too"; "for the background ones
 
 ## FT-143 — v6: the company's flag
 
-**Status:** to design, v6 · **Reported:** 2026-12-26 (D-1103 point 2812) · **Choosing it** is part of the new company: [design/new-company.md](design/new-company.md)
+**Status:** designed and drawn (D-1103 points 3623, 3624), to build in v6 · **Reported:** 2026-12-26 (D-1103 point 2812) · **Choosing it** is part of the new company: [design/new-company.md](design/new-company.md)
 
 The designer, on the middle of the building tree: "just put our FLAG there or something" / "(flag is a v6 todo)".
 
-- **Until then:** the test flag in `v6/flag/`, and how to put it on things: [design/flag-art.md](design/flag-art.md).
+- **The set and how to build it:** `v6/flag/`, [design/flag-art.md](design/flag-art.md).
 - **Where it goes first:** the middle of the building tree, standing free, no circle round it (E-0685 `prompts/page-tree-2.txt` has a plain red stand-in).
-- **Ruled (point 2902):** a background motif and an emblem, about 100 of each, chosen at the start; the rules are decided (point 2908, [design/new-company.md](design/new-company.md)). Left: the lists and the drawings.
+- **Ruled (point 2902):** a background motif and an emblem, about 100 of each, chosen at the start; the rules are decided (point 2908, [design/new-company.md](design/new-company.md)). The lists and the drawings are done (point 3623); the player also sets the emblem's size, within limits (point 3624). Left: the Godot picker and the cloth's shader.
 
 **Asked for the fort too, the same day (D-1103 point 2817).** "can you make it so it shows the company flag once we get to making it? so just make it a flagpole or something"; "and add this to v6 todo: company flag".
 
@@ -1373,7 +1377,7 @@ The designer: "we are adding a new biome: Wasteland." What a land has in v6, to 
 
 ## FT-159: v6: design the epithets
 
-**Status:** designed, FINAL at 106, which are also the hard achievements (points 3328, 3371, 3376; [epithets.md](design/epithets.md), E-0718); left: the offline names of the 68 newer deeds (the first 18's 521,502 are written: E-0714 `final/`); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
+**Status:** designed, FINAL at 106, which are also the hard achievements (points 3328, 3371, 3376; [epithets.md](design/epithets.md), E-0718); all the offline names are written (E-0714 `final/`); the events are another session's (FT-150) ([E-0712](../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md)), v6 · **Reported:** 2026-12-28
 
 The designer, verbatim: "add todo for design for v6: epithets".
 

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sounds of opening</title>
+<meta name="claude:search" content="A listening page for a fantasy game: numbered choices of sound for each cover flying off (cloak, cages, ropes, chains, wrapped relics), played together with the opening animation, and the picks to copy.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15191c);--ink:light-dark(#1b2226,#eef2f3);--soft:light-dark(#52606a,#aebac1);--line:light-dark(#d5dcdf,#3a454b);--card:light-dark(#f2f5f5,#20272b);--pick:light-dark(#0d5148,#8fd9ca);--pickink:light-dark(#fff,#08211d);--deep:#0b3f38}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Grenze,Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(36px,5vw,54px)}h2{font-size:32px}p{margin:8px 0;max-width:64ch}
+header{background:var(--deep);color:#fff}header,section{padding:clamp(22px,3vw,40px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+section+section{border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 36px;align-items:start}
+.st{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;border-radius:10px;background:#1a1420}.st .sc{position:absolute;left:0;top:0;width:1000px;height:625px;transform-origin:0 0;background:center/cover url(img/bg.webp)}
+button{font:inherit;font-weight:500;color:inherit;background:none;border:1.5px solid currentColor;border-radius:8px;min-height:44px;padding:6px 14px;cursor:pointer}button:focus-visible,textarea:focus-visible{outline:3px solid var(--pick);outline-offset:2px}header button:focus-visible{outline-color:#fff}
+.lab{font-weight:700;margin:16px 0 6px}.chips{display:grid;gap:8px}.chips button{border-color:var(--line);background:var(--card);text-align:left;display:flex;gap:12px;align-items:center}.chips b{font-size:21px;min-width:16px}
+.chips button[aria-pressed=true]{background:var(--pick);color:var(--pickink);border-color:var(--pick)}.chips .no{background:none;border-style:dashed}.chips .now{box-shadow:0 0 0 3px light-dark(#5bb7a6,#3f8a7c)}
+.play{background:var(--pick);color:var(--pickink);border-color:var(--pick);font-weight:700;margin-top:12px}.soft{color:var(--soft)}
+.tunes{display:grid;gap:8px;margin-top:12px;max-width:600px}.tunes>button{text-align:left}
+textarea{width:100%;font:16px/1.45 ui-monospace,monospace;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:12px;margin-top:12px;height:430px}
+@media(max-width:800px){.play{width:100%}.two{grid-template-columns:minmax(0,1fr)}}
+.dw{position:absolute;width:0;height:0;--ol:drop-shadow(0 0 1px #000) drop-shadow(2px 0 0 var(--r)) drop-shadow(-2px 0 0 var(--r)) drop-shadow(0 2px 0 var(--r)) drop-shadow(0 -2px 0 var(--r)) drop-shadow(0 0 7px var(--r))}.s3{--r:#5f9bf0}.s4{--r:#b274ee}.s5{--r:#ffc044}
+.dw>*{position:absolute;bottom:0;left:0;pointer-events:none;border:0}.dw img{width:auto;max-width:none;transform:translateX(-50%);transform-origin:50% 100%}
+.dw .sh{width:calc(var(--h)*.62);height:calc(var(--h)*.12);bottom:calc(var(--h)*-.04);transform:translateX(-50%);background:radial-gradient(closest-side,#000c,#0000)}
+.dw .ry{width:calc(var(--h)*2.4);height:calc(var(--h)*2.4);bottom:calc(var(--h)*-.7);transform:translateX(-50%);opacity:0;-webkit-mask:radial-gradient(closest-side,#000 10%,#0000);mask:radial-gradient(closest-side,#000 10%,#0000);background:repeating-conic-gradient(var(--r) 0 5deg,#0000 5deg 15deg)}
+.dw .fl{width:calc(var(--h)*1.8);height:calc(var(--h)*1.8);bottom:calc(var(--h)*-.4);transform:translateX(-50%);opacity:0;background:radial-gradient(closest-side,#fff,var(--r) 35%,#0000)}
+.dw .co,.dw .bo{filter:var(--ol)}.dw.shake .co{animation:dsh .13s linear infinite}@keyframes dsh{0%,100%{transform:translateX(-50%)}25%{transform:translateX(-51%) rotate(-1deg)}75%{transform:translateX(-49%) rotate(1deg)}}
+.dw.shake .ry{animation:dri .9s ease-in both}@keyframes dri{from{opacity:0;transform:translateX(-50%) scale(.3)}to{opacity:.7;transform:translateX(-50%)}}
+.dw.open .ry{animation:dbu 1.8s ease-out both}@keyframes dbu{0%{opacity:1;transform:translateX(-50%) scale(1.15)}100%{opacity:.16;transform:translateX(-50%) rotate(24deg)}}
+.dw.open .fly{z-index:3;animation:dfl .95s cubic-bezier(.15,.7,.5,1) both}@keyframes dfl{0%{opacity:1;transform:translate(-50%,0) scale(.9)}70%{opacity:1}100%{opacity:0;transform:translate(-105%,-85%) scale(1.25) rotate(-24deg)}}
+.dw.open .bo{animation:dpo .5s cubic-bezier(.2,1.6,.4,1) both}@keyframes dpo{0%{transform:translateX(-50%) scale(.86,.8);filter:brightness(4)}100%{transform:translateX(-50%)}}
+.dw.open.tied .bo,.dw.open.caged .bo{animation:dho .8s linear both}@keyframes dho{0%{transform:translate(-50%,0) scale(1.16,.62);filter:brightness(4)}12%{transform:translate(-50%,0) scale(1.2,.6)}40%{transform:translate(-50%,-14%) scale(.9,1.14);filter:var(--ol)}65%{transform:translate(-50%,0) scale(1.1,.88)}82%{transform:translate(-50%,-2%) scale(.98,1.03)}100%{transform:translate(-50%,0)}}
+.dw.open .th{z-index:5;animation:dlo 1.25s linear both}@keyframes dlo{0%{opacity:1;transform:translate(-50%,-70%) rotate(0);animation-timing-function:cubic-bezier(.1,.6,.5,1)}45%{opacity:1;transform:translate(60%,-190%) rotate(200deg);animation-timing-function:cubic-bezier(.5,0,.9,.5)}90%{opacity:1;transform:translate(170%,0%) rotate(430deg)}100%{opacity:0;transform:translate(175%,0%) rotate(435deg)}}
+.dw.open .bi{z-index:5;animation:dbi 1.2s cubic-bezier(.1,.7,.4,1) both}@keyframes dbi{0%{opacity:1;transform:translateX(-50%) scale(.75)}65%{opacity:1}100%{opacity:0;transform:translate(-50%,6%) scale(1.8)}}
+.dw.open .fl{z-index:4;animation:dfs .5s ease-out both}@keyframes dfs{0%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.dw *{animation-duration:.01s!important;animation-iteration-count:1!important}}
+</style></head><body>
+<header><div class="in"><h1>Pick the sounds of opening</h1><p>Press a choice: the cover opens with it, and it becomes your pick. If none is right, press "None fits".</p><p>I can't hear them myself. I chose them by name and by measurement, so A is not my favourite, only the first.</p></div></header>
+<main id="list"></main>
+<section><div class="in two"><div><h2>All together</h2><p>Up to five open at once in the game. This plays your picks.</p><button class="play" id="allb" type="button">Uncover all</button></div><div class="st" id="allst"></div></div></section>
+<section><div class="in"><h2>The tune for 4½ stars</h2><p>When a treasure chest's best find turns over, its stars have a tune. 4 and 5 stars are chosen already; 4½ needs one of its own.</p><div class="tunes" id="tunes"></div></div></section>
+<section><div class="in"><h2>Your picks</h2><p>Copy this into the chat, or just write things like "cloak burst C, rope shake none".</p><button class="play" id="copy" type="button">Copy my picks</button><textarea id="out" readonly aria-label="Your picks"></textarea></div></section>
+<script>
+{
+const CLIPS=/*CLIPS*/[],ART=/*ART*/[],G=/*GAME*/{};
+const T={cloak:['A cloak','Most recruits.','cloak'],iron:['An iron cage','Cages of iron, steel or brass.','iron cage'],wood:['A wooden cage','Cages of wood, wicker or bone.','wooden cage'],rope:['Ropes and straps','Captives tied with rope, cloth or leather.','rope'],chain:['Chains','Captives in chains.','chain'],bundle:['A relic tied in cloth','','tied relic'],veil:['A relic under a cloth','It shakes with the sound you pick for the cloak.','covered relic'],five:['Five stars, something extra','Laid under the cloak you picked, for 5 stars only.','five stars']};
+const $=i=>document.getElementById(i),A=Object.fromEntries(ART.map(a=>[a.id,a])),by={};for(const c of CLIPS)(by[c.slot]??={})[c.l]=c;
+const slots=Object.keys(by),pick=Object.fromEntries(slots.map(s=>[s,'A'])),KEY='opening-sounds-1',touched={};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');for(const s in o)if(by[s]&&(o[s]==='None'||by[s][o[s]])){pick[s]=o[s];touched[s]=1}}catch{}
+let ctx,out,live=[],timers=[];
+async function on(){if(!ctx){ctx=new(window.AudioContext||window.webkitAudioContext)();const k=ctx.createDynamicsCompressor();k.threshold.value=-10;k.ratio.value=4;out=ctx.createGain();out.gain.value=.8;out.connect(k).connect(ctx.destination)}if(ctx.state==='suspended')await ctx.resume()}
+const buf=c=>c.buf??=ctx.decodeAudioData(Uint8Array.from(atob(c.b),x=>x.charCodeAt(0)).buffer);
+async function sound(L){const b=await Promise.all(L.map(l=>buf(l.c))),t0=ctx.currentTime+.05;L.forEach((l,i)=>{const s=ctx.createBufferSource(),g=ctx.createGain(),t=t0+l.t;s.buffer=b[i];s.playbackRate.value=l.p||1;g.gain.setValueAtTime(l.v,t);if(l.end){g.gain.setValueAtTime(l.v,t0+l.end-.05);g.gain.linearRampToValueAtTime(0,t0+l.end+.02)}s.connect(g).connect(out);s.start(t);live.push(s)});window.lastSound=L.map(l=>[l.n,l.t,l.v]);return t0}
+function stop(){timers.forEach(clearTimeout);timers=[];for(const s of live)try{s.stop()}catch{}live=[];document.querySelectorAll('.dw.shake,.dw.open').forEach(e=>e.state('wait'));document.querySelectorAll('.now').forEach(e=>e.classList.remove('now'))}
+const chosen=s=>pick[s]!=='None'&&by[s]?by[s][pick[s]]:null,shakeT=a=>.42+.2*a.s,db=d=>10**(d/20);
+// the sounds of one opening; v lowers the later ones of several
+function lay(id,at,T,v){const a=A[id],L=[],k=id==='five'?'cloak':id,sh=chosen(id==='veil'||id==='five'?'cloak-shake':id+'-shake'),bu=chosen(k+'-burst');
+if(sh)L.push({n:sh.slot+' '+sh.l,c:sh,t:at,end:T,v:v*db(-7)});if(bu)L.push({n:bu.slot+' '+bu.l,c:bu,t:T,v});if(id==='five'){const f=chosen('five');if(f)L.push({n:'five '+f.l,c:f,t:T,v:db(1)})}
+if(a.v==='tied'||a.v==='caged')L.push({n:'feet',c:G.step,t:T+.5,v:v*.5});if(a.v==='standing')L.push({n:'thing',c:G.drop,t:T+1.1,v:v*.35});return L}
+function draw(el,a,h){const im=(c,n,k)=>`<img class="${c}" src="img/${a.id}-${n}.webp" alt="" style="height:${h*k}px">`;el.state=s=>{const up=s==='open';el.className=`dw s${a.s} ${a.v} ${s}`;el.innerHTML='<i class="ry"></i><i class="sh"></i>'+(up?(a.v==='veiled'?im('pi','pillar',.42):'')+`<span class="bw" style="bottom:${a.v==='veiled'?h*.4:0}px">`+'</span>'+im('bo','body',a.v==='wrapped'?.7:a.v==='veiled'?.56:a.v==='caged'?1.1:1)+im('fly','fly',.85)+(a.v==='standing'?im('th','thing',.45):'')+(['caged','tied','wrapped'].includes(a.v)?im('bi','bits',a.v==='caged'?1.4:1.3):'')+'<i class="fl"></i>':im('co','cover',a.ch));if(up&&a.v==='veiled')el.querySelector('.bo').style.bottom=h*.4+'px'};el.state('wait')}
+function stage(box,ids,h,gap){const sc=document.createElement('div');sc.className='sc';box.append(sc);new ResizeObserver(()=>sc.style.transform=`scale(${box.clientWidth/1000})`).observe(box);return ids.map((id,i)=>{const e=document.createElement('div');sc.append(e);e.style.cssText=`left:${500+(i-(ids.length-1)/2)*gap}px;top:540px;--h:${h}px`;draw(e,A[id],h);return e})}
+const ST={};
+async function openAll(els,ids){stop();await on();const T=Math.max(...ids.map(i=>shakeT(A[i]))),seen={};const L=ids.flatMap((id,i)=>{const n=seen[id]=(seen[id]||0)+1;return lay(id,0,T+i*.045,(ids.length>1?.62:1)*(n>1?.6:1))});await sound(L);
+els.forEach((e,i)=>{timers.push(setTimeout(()=>e.state('shake'),50),setTimeout(()=>e.state('open'),50+(T+i*.045)*1000),setTimeout(()=>e.state('wait'),50+(T+2.6)*1000))})}
+const play=id=>openAll([ST[id]],[id]);
+function chips(s,label){return `<div class="lab">${label}</div><div class="chips" data-slot="${s}">`+Object.values(by[s]).map(c=>`<button type="button" data-l="${c.l}"><b>${c.l}</b>${c.note}</button>`).join('')+`<button type="button" class="no" data-l="None">${s==='five'?'Nothing extra':'None fits'}</button></div>`}
+$('list').innerHTML=ART.map(a=>{const t=T[a.id];return `<section><div class="in"><h2>${t[0]}</h2>${t[1]?`<p>${t[1]}</p>`:''}<div class="two" style="margin-top:12px"><div><div class="st" id="st-${a.id}"></div><button class="play" type="button" data-play="${a.id}">Open with my picks</button></div><div>${by[a.id+'-shake']?chips(a.id+'-shake','It shakes'):''}${by[a.id+'-burst']?chips(a.id+'-burst','It flies off'):''}${a.id==='five'?chips('five','Under the burst'):''}</div></div></div></section>`}).join('');
+ART.forEach(a=>ST[a.id]=stage($('st-'+a.id),[a.id],a.v==='caged'?330:a.v==='wrapped'||a.v==='veiled'?330:400,0)[0]);
+const ALL=['wood','rope','cloak','bundle','iron'],allEls=stage($('allst'),ALL,230,192);$('allb').onclick=()=>openAll(allEls,ALL);
+$('tunes').innerHTML=`<button type="button" data-g="epic">4 stars, chosen already</button>`+`<div class="chips" data-slot="half">`+Object.values(by.half).map(c=>`<button type="button" data-l="${c.l}"><b>${c.l}</b>${c.note}</button>`).join('')+`<button type="button" class="no" data-l="None">None fits</button></div>`+`<button type="button" data-g="legendary">5 stars, chosen already</button>`;
+function show(){document.querySelectorAll('[data-slot]').forEach(g=>g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',!!touched[g.dataset.slot]&&pick[g.dataset.slot]===b.dataset.l)));
+const nm=s=>{if(s==='half')return '4½-star tune';if(s==='five')return 'five stars';const[i,k]=s.split('-');return T[i][2]+(k==='shake'?' shakes':' flies off')};$('out').value=slots.map(s=>`${nm(s)}: ${touched[s]?(pick[s]==='None'?(s==='five'?'nothing extra':'none fits'):pick[s]):'not picked yet'}`).join('\n')}
+document.addEventListener('click',async e=>{const p=e.target.closest('[data-play]');if(p)return play(p.dataset.play);const g=e.target.closest('[data-g]');if(g){stop();await on();return sound([{n:g.dataset.g,c:G[g.dataset.g],t:0,v:.8}])}
+const b=e.target.closest('[data-slot] button');if(!b)return;const s=b.closest('[data-slot]').dataset.slot;pick[s]=b.dataset.l;touched[s]=1;show();try{localStorage.setItem(KEY,JSON.stringify(Object.fromEntries(Object.keys(touched).map(k=>[k,pick[k]]))))}catch{}
+if(s==='half'){stop();await on();if(by.half[b.dataset.l])sound([{n:'half',c:by.half[b.dataset.l],t:0,v:.8}])}else if(b.dataset.l!=='None'||s==='five')await play(s.split('-')[0]);else stop();b.classList.add('now')});
+$('copy').onclick=async()=>{const t=$('out');try{await navigator.clipboard.writeText(t.value)}catch{t.select();document.execCommand('copy')}$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy my picks',1500)};
+ART.forEach(a=>['cover','body','fly','bits','thing','pillar'].forEach(n=>{if(n==='bits'&&!['caged','tied','wrapped'].includes(a.v)||n==='thing'&&a.v!=='standing'||n==='pillar'&&a.v!=='veiled')return;new Image().src=`img/${a.id}-${n}.webp`}));
+show();window.demo={CLIPS,buf:async c=>{await on();return buf(c)},pick,openAll}}
+</script></body></html>

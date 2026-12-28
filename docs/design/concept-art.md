@@ -33,7 +33,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Screens: Morale and Terror, on paper | `screens/mood-1-morale.jpg`, `mood-2-terror.jpg`; with tiers V and VI `mood-3-*`, `mood-4-*` (4) | pts 2555, 2650 (pts 2495, 2526, 2544, 2548, 2552) | [E-0667](../../experiments/E-0667-morale-and-terror-screens-for-v6-first-concept-pictures/README.md) | [Morale and Terror](https://claude.ai/artifact/JxHrWgfgreqRKdfMoDPQmd) |
 | **Screens: a building on paper, the new interface of the production buildings (5)** | `screens/building-1-farm.jpg`, `building-2-farm-upgrades*.jpg`, `building-3-smithy*.jpg` | pts 2649, 2656 (pts 2633-2643) | [E-0675](../../experiments/E-0675-the-production-building-screens-on-paper-concept-art-for-v6/README.md) | [Production buildings on paper](https://claude.ai/artifact/CMWHd7V4Efbg74k4gDsgqP) |
 | **Screens: the top bar of every screen; the Embassy with the factions, on paper (4)** | `screens/top-bar.jpg`, `building-13-embassy*.jpg` | pt 2715 (pts 2619, 2656-2711) | [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) | Factions concept art https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx |
-| **The nine factions: each one's home (9), and the nine marks** | `factions/home-<faction>.jpg` (9), `factions/marks.png`; the first envoy, the Wolfkin bara man: `envoy-wolfkin-bara.webp`, where every envoy stands: `envoy-on-screen.jpg` | pts 3550, 3567 (pts 3499-3563); envoys pts 3604, 3612 | [E-0725](../../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md) | Faction homes and envoys https://claude.ai/artifact/KkZK1m6Vbti9WNJEDLwcti; notes below |
+| **The nine factions: each one's home (9), and the nine marks** | `factions/home-<faction>.jpg` (9), `factions/marks.png`; the first two envoys: `envoy-wolfkin-bara.webp`, `envoy-knight-bara.webp`, on their screen `envoy-on-screen.jpg`, `envoy-knight-on-screen.jpg` | pts 3550, 3567 (pts 3499-3563); envoys pts 3604, 3612, 3621 | [E-0725](../../experiments/E-0725-faction-envoys-and-leaders-for-v6-who-they-are-then-their-pi/README.md) | Faction homes and envoys https://claude.ai/artifact/KkZK1m6Vbti9WNJEDLwcti; notes below |
 | **Screens: the inside of every other building, on paper (18). THE CORE CONCEPT ART for the inside of buildings,** with the production buildings and the Embassy above | `screens/building-4..12-*.jpg`, `-14..17-*.jpg` | pts 2736, 2743, 2750 (pts 2728, 2745, 2746, 2749) | [E-0678](../../experiments/E-0678-the-inside-building-screens-in-the-paper-frame-the-tavern-fi/README.md); the contents: [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) | [Inside the buildings](https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh), clickable |
 | **Screens: the Market, a menu of its own (9)** | `screens/market-1..8-*.jpg`, `building-18-market.jpg` | pts 2762, 2856, 2863 (pts 2756-2761) | [E-0679](../../experiments/E-0679-the-market-as-a-menu-of-its-own-all-its-goods-on-one-sheet-c/README.md) | [The Market menu](https://claude.ai/artifact/57x6z33Vq1xrbthcs5RWqg) |
 | The units' rooms and cells, one a race and gender (6 sheets) | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | pt 2210 (pt 2204) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) round 14 | used in the Dormitory and the Prison |
@@ -470,6 +470,25 @@ Of 1920 x 1080:
 | ![Orc Horde](../img/concept-art/factions/home-orc-horde.jpg) `factions/home-orc-horde.jpg` | Orc Horde: the war camp, its thrall market and the tusked hall, from the gate |
 | ![The marks](../img/concept-art/factions/marks.png) `factions/marks.png` | The nine marks, alone and on their colour, in the order above |
 
+### The envoys: the first three of 72
+
+**Accepted (D-1103 points 3612, 3621, 3630).** Eight a faction, four men and four women, of different bodies but **one personality**, since they share a voice. The 72 bodies are locked (point 3628): E-0725 `envoys.py` `BODY`, and on the [envoys' page](https://claude.ai/artifact/BF5WZJTEebRAafbCw6VKay). As hot as possible (point 3570). A faction's personality is its card in [factions.artifact.html](factions.artifact.html); its theme and clothes are in E-0725 `envoys.json`.
+
+| Picture | Who |
+|---|---|
+| ![The knight](../img/concept-art/factions/envoy-knight-bara.webp) `factions/envoy-knight-bara.webp` | **Western Kingdom, a knight of the court (bara).** *Personality:* gallant, dutiful, strictly by the book; proud bearing, a sharp gaze, a composed face, always polite. *Look:* fair skin, short swept-back auburn hair, green eyes, light stubble. *Clothes:* magnificent layered plate of steel and gold with the gold lion, a royal blue tabard, a cape with white fur, no helmet, a longsword in its sheath. *Message:* he is reading the King's sealed letter aloud, word for word, his eyes on the page. |
+| ![The Wolfkin](../img/concept-art/factions/envoy-wolfkin-bara.webp) `factions/envoy-wolfkin-bara.webp` | **Wolfkin Tribes, a warrior (bara).** *Personality:* a hunter and warrior, calm, hard and wary; few words, no smile, no small talk. *Look:* dark grey fur, cream muzzle and chest, amber eyes, short messy dark hair. *Clothes:* sexy: a muscle-hugging hunting harness hung with fangs, a greatsword strapped to it on his back, only a short fur loincloth, bare thighs. *Message:* he brings nothing; he says it once, face to face, and waits. |
+| ![The lady knight](../img/concept-art/factions/envoy-lady-knight-curvy.webp) `factions/envoy-lady-knight-curvy.webp` | **Western Kingdom, a lady knight (curvy; point 3630).** The knight's concept, personality and message. *Look:* fair skin, long wavy honey-brown hair swept back, sharp blue eyes, full lips. *Clothes:* the same magnificent steel and gold plate with the gold lion, closed up to a high steel collar, royal blue tabard and cape, a sheathed longsword. *Message:* reading the King's letter aloud, her eyes on the page. |
+| ![On the screen](../img/concept-art/factions/envoy-on-screen.jpg) `factions/envoy-on-screen.jpg`, ![The knight on his](../img/concept-art/factions/envoy-knight-on-screen.jpg) `factions/envoy-knight-on-screen.jpg` | Where every envoy stands: at the bottom right of his faction's home, cut at the thighs, his arm or cape a little off the edge (point 3604). |
+
+- **A faction has one concept for its men and its women** (point 3630): who the envoy is, how the message is brought and the bearing stay; body, face, hair and the cut of the clothes change. All nine: E-0725 `envoys.json`, "concepts" (proposed, point 3631).
+- **Full body, transparent,** the body a little to the left, the whole face seen. Written and drawn from scratch each time; the figure never copied from a picture.
+- **The action is his way of bringing the message** (point 3613). Who only speaks looks at us; who reads really reads: the page turned to his own eyes, his eyes on it.
+- **The expression comes from the personality,** never a stock smile.
+- **Armour is a showpiece the painter designs:** ask for the coolest suit; never say how it fits the body (it bulged like muscles), and keep the head from looking small in it.
+- **The faction's mark may be on him,** freely interpreted as embroidery or metalwork, with nothing covering it.
+- **Few words for clothes:** "muscle-hugging harness" beat a long description.
+
 ### The Embassy, with the factions
 
 **Accepted (D-1103 point 2715; points 2619, 2656 to 2707):** "embassyg ood too". One screen for both, in the buildings' frame. The working screen: [the page](https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx); code [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `mock/play/embassy.html` (`#<faction>`, `#ups-c-<tier>`).
@@ -833,7 +852,7 @@ Accepted (point 3286; E-0713). The working mock is the guide (seven pictures of 
 The storyboards show the look, the playable versions the movement and its timing ([The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), the four Animation tabs; numbers in E-0685 `mock/play/game.js`, `ANIM` and `DRAPE`).
 
 - **Squash and stretch the pictures the game already has; draw almost nothing new** (pt 2826). Scale from the foot, overshoot, settle. Godot tweens do it.
-- **Godot adds the rest: particles (smoke, dust, splinters, sawdust, clods, sparks), sound effects and the like** (pt 2828). The mock has only simple puffs and no sound. Each landing, hammer blow, pickaxe blow, burst and whip of the cloth wants its own sound *(Claude's list)*.
+- **Godot adds the rest: particles (smoke, dust, splinters, sawdust, clods, sparks), sound effects and the like** (pt 2828). The mock has only simple puffs and no sound; the sounds are made: [sound.md](sound.md#the-fort).
 - **A new place on top** (about 1 s): the old roofs squash flat, the new room springs up from its floor, the roofs of the fort's new shape drop on and bounce.
 - **A new building** (about 1.5 s): one drape falls over the empty place, hammers and a saw work behind it as shadows, it is blown out round and whipped away; then "Smithy built!". **The same for every building**, nothing gives away which one it is.
 - **A building moved** (about 1.5 s): the same drape over the old place and over the new one; under them the two change. A room never flies through the air.
@@ -1063,10 +1082,11 @@ H is the figure from head to feet, never the sprite's canvas, which has empty ma
 
 **7. Outline and glow** are drawn by the game (above), never in the pictures.
 
+**8. The sounds** are made: [sound.md, "Opening an unknown"](sound.md#opening-an-unknown).
+
 **Still to be made before it is whole:**
 - **The relics' own pictures:** `v6/relics` in the assets repo, all 2,112 (pt 2646); the mock still shows v5's icons.
 - **The captives' ankle cuff:** `opening/samples/cuff.webp`, and its place in every pose of every captive's sheet. E-0650 has it for ten example people only; how: its `cuffs.py` and "Uncovered" above.
-- **The sound:** none is made. FT-085 asks that it never gives the star away early.
 - **A look in motion:** only four of the 31 kinds have been seen moving (E-0656's demo).
 
 **Open, for the designer:** a ticket's star can differ from the person's own; the pictures show one star throughout. *Claude's reading:* the cover wears the ticket's star, the plate and the card the person's.

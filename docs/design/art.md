@@ -19,7 +19,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 | Enemies, what differs from mercs and thralls | [unit-art.md section 13](unit-art.md#13-enemies-what-differs) (pt 2276); v5's sheets and wiring: [enemy-art.md](enemy-art.md) | as units: splash illustration, sheet sprite |
 | Placeable hold decorations and quest curios | [scene-art.md](scene-art.md#quest-curios) | shared sprite settings on transparent cut-outs (pts 233, 1804, E-0398) |
 | Icons, production tiles, chibi building icons, quest papers, faction marks | section 8 below | icon |
-| The company's flag, and the test flag that stands in for it | [flag-art.md](flag-art.md) | emblem drawn, cloth made by code |
+| The company's flag: 100 patterns, 100 emblems (accepted, pt 3623) | [flag-art.md](flag-art.md) | emblem drawn, cloth made by code |
 | World map | v6: [world-map.md](world-map.md) (point 3208); v5: [world-map.artifact.html](world-map.artifact.html) | v6: sprite (point 3138); v5: illustration (section 10) |
 | The shared place list | [places.md](places.md) (built from the text concepts) | none: words for prompts |
 | Particles and effects | [presentation.md](presentation.md) "Effects" | code, never painted |
@@ -255,7 +255,7 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 | [Hold and quest rooms](scene-art.md#for-the-rooms-when-they-are-redone) | Put the same Shaded Mini figures in a workshop, the Farm and a battle location. Compare daylight and night. | Can the player follow the action and tell buildings and tiers apart? Decide how much lighting to paint into the room and how much the game adds by hour. |
 | [Decorations and quest curios](scene-art.md#quest-curios) | Show a placed decoration on a walkway and an interactive curio in a quest room, each beside a merc. Use the same settings for both (pt 1804). | Can players recognize each object at play size and tell when the curio has been used? |
 | Hold architecture and landscape | Check the entrance, stairs, walkways, empty room slots and seasonal panorama together in the hold view. These use the room illustration style. | Can players follow paths and read the rooms against the landscape in different weather? Check panorama seams (FT-082, FT-106). |
-| [Atlas](world-map.artifact.html#redo) and remaining screen art | Check the same atlas layout with Clean Cel terrain under pins and faction marks. Review shields, seals, banners, card frames, quest papers and Prestige tiers (FT-105) where players see them. | Check landmark and text readability. For Prestige, compare a full illustration with a small emblem and judge whether the rise in fame reads across tiers. |
+| [Atlas](world-map.artifact.html#redo) and remaining screen art | Check the same atlas layout with Clean Cel terrain under pins and faction marks. Review shields, seals, banners, card frames and quest papers where players see them. | Check landmark and text readability. |
 
 Keep effects in code. A banner symbol or map pin belongs with icons, a painted landscape belongs with illustrations, and a separate figure on that landscape follows the sprite rules. No additional style is needed for a screen that combines them.
 
