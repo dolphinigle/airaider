@@ -2,6 +2,8 @@
 
 Designer ideas recorded for later consideration. These are not approved implementations or additions to the current balance pass. Current playtest balance feedback lives in [balancer-todo.md](balancer-todo.md).
 
+**What is left for v6, on one page: [v6-todo.md](v6-todo.md)** (D-1103 point 3556). An entry here keeps the exact words and the details; a v6 entry also gets its row there.
+
 ## FT-001 — Deadline request system
 
 **Status:** superseded and built: the Contracts Office board (D-0405, D-0418) and the captives and training rework (D-1094, D-1096; design/captives.md, training.md) replaced D-0389's request handover · **Reported:** 2026-11-06
