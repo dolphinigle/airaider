@@ -395,7 +395,7 @@ All on Codex, free.
 - **Done:** Forest, Riverlands, Jungle, Hills, the Plains in four seasons. 61 fps, 0 files missing. The Wasteland had it. **Taiga and Mountains are as they were** (two layers); asked.
 - The Jungle's first near land lay wholly behind the front: compare its top with `strip.py` first.
 - **Fault found:** the Hills' far layer was black behind the big hills and the parallax uncovered it; painted on (`far-HI2`). The other lands have none.
-- **Savanna E = `whole-savanna14`, Waterside G = `whole-sea8`:** `bowl.py` empties everything between a shallow bowl and the far land, so the painter puts a near land there (golden swells; the beach). Front ground at the road 100 to 130 units before, 45 to 70 now, 130 to 250 at the sides. `trench.py` closes the earth where the path ran down through it.
+- **Savanna E = `whole-savanna14`, Waterside G = `whole-sea8`:** `bowl.py` empties everything between a shallow bowl and the far land, so the painter puts a near land there (golden swells; the beach). Front ground at the road 100 to 130 units before, 45 to 70 now, 130 to 250 at the sides. `closepath.py` empties the earth where the path ran down through it.
 - **Waiting on the designer:** Savanna E, Waterside G; Taiga and Mountains; money: Hills at full size (5 pictures, $0.36, the split is free), the Plains' rest ($1.00).
 
 ## Next, in an experiment of its own

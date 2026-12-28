@@ -124,4 +124,4 @@ Every land: front 1, `close` .5, `mid2` .3, `far` .12. Paint and pay for three l
 2. `nearhole.py <page> <L> near-<L>1 raw/earth/hole-<L>.png`; `rest-<L>2`: only the orange place is painted (`prompts/rest-RV2.txt`).
 3. `split3.py <page> <L> near-<L>1 rest-<L>2 write` (`edge` after a curve cut); `same3.py` under 0.5%; `gapcheck.py` far and mid2; look for black in the far layer; `taiga.js`: `['<L>front', '<L>mid2', '<L>far', '<L>close']`. Each season has its own near and rest.
 
-**The draft's front (point 3249):** 45 units thick at the road, a shallow bowl rising to both sides, never a flat band: `bowl.py`, `trench.py`, `strip.py`.
+**The draft's front (point 3249):** 45 units thick at the road, a shallow bowl rising to both sides, never a flat band: `bowl.py`, `closepath.py`, `strip.py`.
