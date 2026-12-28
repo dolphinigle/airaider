@@ -1392,11 +1392,7 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
 ## FT-166 — Map every merc's and thrall's job to an in-game background trait
 
-<<<<<<< HEAD
-**Thug and Bandit are one, Outlaw (point 3372); still to do:** one of the epithets Same Old Gang and Resisting Arrest goes (the designer: "leave that to me"); the v6 events triggered by Thug or Bandit take Outlaw (E-0553 `table/final`); Outlaw's icon.
-=======
 **Thug and Bandit are one, Outlaw (point 3372); still to do:** (the epithet is done, point 3376: Same Old Gang, the Outlaw against the Bandits;) the v6 events triggered by Thug or Bandit take Outlaw (E-0553 `table/final`); Outlaw's icon.
->>>>>>> origin/main
 
 **Status:** done for today's cast: Beast Handler is the one new background (D-1103 point 3361, E-0710 `backgrounds/map.json`, docs/design/backgrounds.md); left: its icon, and the new jobs' people once the jobs are chosen · **Reported:** 2026-12-28
 
