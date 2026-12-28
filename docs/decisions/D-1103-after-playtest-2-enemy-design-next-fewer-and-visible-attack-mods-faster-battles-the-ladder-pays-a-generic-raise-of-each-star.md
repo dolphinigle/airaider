@@ -7187,4 +7187,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 3611. **The flag's method is workable; its style is to be woodcut (2026-12-29, the designer, on E-0728 round 1).** "good. this is workable then. however, style wise i think you want woodchip to make consistent with the rest of the game? pls demo woodchip styles". So emblems drawn, patterns and cloth by code, all in a woodcut style; four are shown for the pick (round 2).
 
+3612. **The Wolfkin envoy is accepted: `envoy-tribes-f8`, the greatsword as it was** (2026-12-29, the designer; E-0725, on point 3610). Verbatim: "preivuos one is better. ok just use that. save and record then ready for /compact". Saved as `docs/img/concept-art/factions/envoy-wolfkin-bara.webp`, and on the Embassy's slot as `envoy-on-screen.jpg`.
+
 3609. **No music that forces the game to be encrypted: PeriTune's newer pieces are out again** (2026-12-29, the designer; amends point 3608; E-0702, FT-155). *Relentless*, *Gilded Bazaar* and *Emperor's Capital* are not used. *Claude's picks in their place, from the game's own music:* soldiers *Fantasy Armies* (already the soldiers' battle in the wastes), Catfolk Bazaar *Folk Arabian*; spring at the fort gets no new piece. Verbatim: "umm, remove the newer piees then. / thats annoying"
