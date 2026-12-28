@@ -1,0 +1,6 @@
+"""python3 newfront.py <land.png> <out.png> [clear middle from y]   a new land behind the Savanna's proven front (level cut at 773, curved lip): the painter changes only what that ground is made of; the band right behind the lip is empty for the near land (round 48)"""
+import sys, numpy as np; from PIL import Image; from scipy import ndimage as N
+W,H=1944,810; k=W/2332; f,o=sys.argv[1:3]; mid=float((sys.argv[3:] or [9999])[0]); X=np.arange(W)/k; Y=np.arange(H)[:,None]/k; d=np.abs(X-1167); a=np.asarray(Image.open(f).convert('RGB').resize((W,H),Image.LANCZOS)).copy(); s=np.asarray(Image.open('raw/earth/savanna-ask.png').convert('RGB').resize((W,H)))
+w=N.gaussian_filter1d(np.random.default_rng(8).normal(size=W),30*k); w=w/np.abs(w).max()*7; c=733-(np.clip((d-30)/900,0,1)**1.55)*150+w; near=c-100-20*np.clip((400-d)/400,0,1)+w*2+60*np.clip((d-750)/250,0,1)
+if mid<9999: near=np.where(d<430,np.minimum(near,mid+(near-mid)*np.clip((d-230)/200,0,1)),near)
+b=np.where((np.broadcast_to(Y>near,(H,W)))[...,None],np.array([255,0,255]),a); g=np.broadcast_to(Y>c+1,(H,W)); b[g]=s[g]; p=(np.abs(b.astype(int)-[255,0,255]).sum(2)<90); Image.fromarray(b.astype('uint8')).save(o); print(o,'empty',round(p.mean()*100,1),'%')

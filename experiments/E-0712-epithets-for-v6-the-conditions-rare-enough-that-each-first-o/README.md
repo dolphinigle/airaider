@@ -16,7 +16,7 @@ FT-159. The designer: "the concept of epithet is that they should be RARE, becau
 
 ## Setup
 
-Page: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP (slug `491cec91-bbc5-4c11-a613-cbdc3666c492`, version `1798438518-1f69`, source `page/index.html`). Facts read for it: a game is about 366 weeks, one quest a week, squads of three (balance.md R9, R44); Nightmare from Lv 16, about week 215; Lv 20 about week 314, Lv 21 about week 366; an event on 96% of weeks from week 10, about 10 at 5 stars (events.md).
+Page: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP (slug `491cec91-bbc5-4c11-a613-cbdc3666c492`, version `1798438976-d633`, source `page/index.html`). Facts read for it: a game is about 366 weeks, one quest a week, squads of three (balance.md R9, R44); Nightmare from Lv 16, about week 215; Lv 20 about week 314, Lv 21 about week 366; an event on 96% of weeks from week 10, about 10 at 5 stars (events.md).
 
 ## Result
 

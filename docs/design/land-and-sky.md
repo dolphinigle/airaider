@@ -107,7 +107,7 @@ The snowy fort and snowy land show in winter only, so snow falls only in winter.
 From Godot's own documentation (4.8, read 2026-12-27); not yet tried in our project.
 
 - **Rain bouncing off roofs: yes.** 2D particles can hit outlines (`LightOccluder2D`), and each hit can start a small splash (`SUB_EMITTER_AT_COLLISION`); the documentation names raindrops hitting the ground as a use. Each roof piece needs an outline.
-- **Parallax:** `Parallax2D`, with a speed for each layer and sideways repeat.
+- **Parallax:** `Parallax2D`, with a speed for each layer and sideways repeat. **An open sea is one plane to the horizon, not layers (pt 3264):** each row of the water moves by its depth, 0 at the horizon, and each island, sail and palm moves with the row it stands on; in Godot a plane shader and sprites.
 - **Light:** `CanvasModulate` tints a whole layer group; `PointLight2D` for lamps and windows, `DirectionalLight2D` for the moon. Lights can be kept off chosen pictures, so rooms stay as they are.
 - **Sky, clouds, mist, swaying trees:** small shaders on plain rectangles and on the painted strips.
 
