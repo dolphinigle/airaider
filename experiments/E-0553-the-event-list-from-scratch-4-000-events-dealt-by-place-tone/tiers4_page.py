@@ -1,0 +1,43 @@
+"""The pilot of the four stories a tier-up: Claude's choice and mends -> table/tiers/p1.json, and its page raw/tiers/page/index.html. python3 tiers4_page.py"""
+import collections, html, json, os, re
+import tiers4 as T
+G = {'n0010-2': ['A Voice in the Steam', 'Time to Get Out'], 'n0010-3': ["The Lion's Mouth"], 'n0010-4': ['All the Way Across', 'A Drop from Every Bottle'], 'n0022-2': ['Back on the Ground', 'The Rug by the Wall'], 'n0022-3': ['She Knocked First'], 'n0022-4': ['The Guard on the Swing', 'A Flower in the Collar'],
+ 'n0241-2': ['A Ride in the Handcart', 'The Smith Could Not Wait'], 'n0241-3': ['The Soup Jumped'], 'n0241-4': ['The Pebble in Her Boot', 'The Dull One'], 'n0250-2': ['The Lowest Peg', 'A Jug for the Late Watch'], 'n0250-3': ['Nobody Knew She Could Play'], 'n0250-4': ['Eyes in His Back', 'As Far as the Green One'],
+ 'n0266-2': ['The Furs Said Ouch', 'A Dry Night in Bed'], 'n0266-3': ['The Empty Spot on the Map'], 'n0266-4': ['As Tall as a House', 'She Used Her Foot']}
+W = {'n0010-2': 'The Volcano Heats the Water', 'n0010-3': 'She Said Yes', 'n0010-4': 'What the Birch Twigs Are For', 'n0022-2': 'Off the Wet Ground', 'n0022-3': 'The Only Shade for Miles', 'n0022-4': 'A Cloak Against the Wind', 'n0241-2': 'Coal Under the Green Hill', 'n0241-3': 'Nobody Wanted to Come Up', 'n0241-4': 'Sausages on the Hot Rock', 'n0250-2': 'One More for the Monkey', 'n0250-3': 'They Followed the Singing', 'n0250-4': 'A Cold Drink at Last', 'n0266-2': 'The Eels Cannot Slip Away', 'n0266-3': 'As Far as the Elk', 'n0266-4': 'A Lobster in Every Trap'}
+FIX = {'She Said Yes': dict(gift='+ Morale', text='A fisherman from the bay wanted to propose, but he smelled of herring. We let him wash with soap in our new Tiled Wash House. She said yes, and our whole company is invited to the wedding.'),
+ 'The Only Shade for Miles': dict(title='Two Baskets of Figs', text='Shade is hard to find in the desert, but a fig tree grows in our new Comfortable Captive Yard. The thralls rest under it at noon. Today they picked its figs, and filled two baskets.'),
+ 'Nobody Wanted to Come Up': dict(gift='+ ore', text='The wind on the tundra is icy, but it never reaches the bottom of our new Deep Quarry. When their shift was over, the miners did not want to come up. They dug out more ore instead.'),
+ 'Sausages on the Hot Rock': dict(title='A Hot Lunch from the Volcano', text='The volcano keeps the rock warm at the bottom of our new Mine. The miners leave their soup pot on it in the morning, and it is hot by noon. Now the whole shift looks forward to lunch.'),
+ 'A Lobster in Every Trap': dict(title='A Cage Full of Lobsters', text="Our Master Hunter's Hut is a Hunter's Lodge now. The hunters put some bait into one of its new beast cages, and sank it in the bay. This morning it was full of lobsters, and there is enough for everybody."),
+ 'A Dry Night in Bed': dict(title='A Good Night in Bed', text="To catch a hare, our hunter used to lie on the cold ground all night. We have a Skilled Hunter's Hut now, and she sets snares instead. She slept in her bed, and had two hares by breakfast.")}
+def fix(r): r = {**r, **FIX.get(r['title'], {})}; w = len(r['text'].split()); assert 18 <= w <= 40, (w, r); return r
+new = {r['id'] + r['title']: r for f in ('p1-generic', 'p1-land') for r in T.rd(f'table/tiers/{f}.jsonl')}; PICK = {p['id']: p for p in T.rd('table/tiers/picked.jsonl')}; NAME = {}; out = []
+for e in T.STEP:
+    t = T.BY[e['thing']][1]['tiers']
+    for k in (2, 3, 4): NAME[f"{e['id']}-{k}"] = (t[k - 2], t[k - 1], k)
+    for i in (f"{e['id']}-{k}" for k in (2, 3, 4)):
+        if i not in G: continue
+        old = [dict(id=i, title=c['title'], text=c['text'], old=True) for c in e['cards'] if c['to'] == NAME[i][1]]; row = old + [fix(new[i + x]) for x in G[i]] + [{**fix(new[i + W[i]]), 'land': PICK[i]['land']}]
+        assert len(row) == 4 and all(NAME[i][1] in r['text'] for r in row), (i, len(row), [r['title'] for r in row if NAME[i][1] not in r['text']]); out.append((i, row))
+json.dump(dict(out), open('table/tiers/p1.json', 'w'), ensure_ascii=False, indent=1)
+q = html.escape; LAND = lambda l: {'waterside': 'Coast', 'volcanic': 'Volcanic land'}.get(l, l.capitalize()); gift = lambda g: '' if not g or 'none' in g else 'Gives ' + g.replace('+ ', '').strip()
+def pilot():
+    s = ''; last = ''
+    for i, row in out:
+        b = i[:5]
+        if b != last: s += f"<h2>{q(NAME[b + '-4'][1])} <small>from {q(NAME[b + '-2'][0])}</small></h2>"; last = b
+        s += f'<h3 class="step">Tier {NAME[i][2]}: {q(NAME[i][1])}</h3><div class="four">' + ''.join(f'''<article{' class="land"' if 'land' in r else ''}><p class="w">{'Only on the coast' if r.get('land') == 'waterside' else 'Only in this land: ' + q(LAND(r['land'])) if 'land' in r else 'Already in the game’s list' if r.get('old') else 'New'}</p><h4>{q(r['title'])}</h4><p>{q(r['text'])}</p>{f'<p class="g">{q(gift(r.get("gift")))}</p>' if 'land' in r and gift(r.get('gift')) else ''}</article>''' for r in row) + '</div>'
+    return s
+def lands():
+    n = collections.Counter(p['land'] for p in PICK.values()); done = {i: next(r for r in row if 'land' in r) for i, row in out}; m = max(n.values())
+    s = '<h2>How often each land comes up</h2><div class="bars">' + ''.join(f'<p><span>{q(LAND(l))}</span><i><b style="width:{100 * k / m:.0f}%"></b></i><em>{k}</em></p>' for l, k in n.most_common()) + '</div><h2>What happens, land by land</h2>'
+    for l, _ in n.most_common():
+        s += f'<h3 class="step">{q(LAND(l))}</h3><ul>' + ''.join(f"<li><b>{q(NAME[p['id']][1])}.</b> {q(done[p['id']]['text'] if p['id'] in done else p['idea'])} <small>{q(gift(done[p['id']].get('gift') if p['id'] in done else p['gift']))}</small></li>" for p in PICK.values() if p['land'] == l) + '</ul>'
+    return s
+t = open('raw/lands/page/index.html').read(); head, tail = t[:t.index('<header>')], t[t.index('</main>'):]
+head = re.sub(r'<title>.*?</title>', '<title>Building tier-up stories</title>', head); head = re.sub(r'(<meta name="claude:search" content=")[^"]*', r'\1Stories for a building growing a tier in the fantasy mercenary game Fort Misfits. The first tab has five buildings with four stories for each tier: three for any fort and one for a certain land. The second tab lists the planned land and idea for all 159 tier-ups.', head)
+head = head.replace('</style>', '.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px 24px}.four article{padding:12px 0}.four p{margin:0}h4{font:800 20px/1.25 Alegreya,serif;margin:2px 0 6px}.step{font-size:22px;margin:22px 0 8px}.land{background:light-dark(#fbeee0,#33231b);padding:12px 14px!important;border-radius:6px}.g{color:var(--good);font-weight:700;margin-top:6px!important}.bars p{display:grid;grid-template-columns:130px minmax(0,1fr) 34px;gap:12px;align-items:center;margin:5px 0}.bars i{display:block}.bars i b{display:block;height:18px;background:var(--band);border-radius:3px}.bars em{font-style:normal;font-weight:700}li{max-width:95ch}</style>')
+os.makedirs('raw/tiers/page', exist_ok=True)
+open('raw/tiers/page/index.html', 'w').write(head + '<header><h1>Building tier-up stories</h1><p>Every time a building grows a tier: three stories for any fort, and one that comes only when the fort stands in a certain land.</p><nav role="tablist"><button role="tab" aria-selected="true" data-t="pilot">Five buildings</button><button role="tab" aria-selected="false" data-t="lands">All 159 land ideas</button></nav></header><main><div id="pilot">' + pilot() + '</div><div id="lands" hidden>' + lands() + '</div>' + tail)
+print(len(out), 'tier-ups', sum(len(r) for _, r in out), 'stories')
