@@ -1,0 +1,7 @@
+Make a mask from the attached landscape, for a game. Same picture format, nothing moved by even a dot.
+
+Everything that stands up out of the sea is painted in flat colour: each island with its cliffs, trees, arch and waterfall, each single rock and each sail. Every island gets ONE flat colour of its own, clearly different from the islands next to it and from the one behind it: red, green, blue, yellow, cyan, white, orange, purple. Where a nearer island covers part of a farther one, the edge between their two colours follows the nearer island's outline. Each ends at its waterline; the white surf round it is not part of it.
+
+Everything flat becomes pure black, #000000: the sea, the surf, the sandbars, the beach, the corals, the blue islands along the horizon, and the magenta.
+
+Only flat colours, crisp edges, no shading, nothing else.

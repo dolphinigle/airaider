@@ -114,8 +114,10 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **Riverlands:** summer and deep ground at full size (point 3221; `paid-river-*`; `FULL=1 FARLOW=.37 LOW=775 HIGH=.76 TRENCH=1`), river mask `RVwater`, the cave with its lake in `DRC` (point 3254; a draft under the paid ground: at full size 1 picture, $0.07, attached `cave-A`). Left: its other seasons (the river frozen in winter).
 - **Forest, Jungle:** summer and deep ground at full size (point 3230; `paid-forest-*` moved up by `up.py`, deep `paid-forest-deep2`; `paid-jungle-*`; `FULL=1 LOW=775 HIGH=.76 TRENCH=1`, `FARLOW` .28 and .3), water masks painted (`FO-water1`, `JU-water1`). Left: their other seasons (the Jungle has rains and a dry season, `lands.txt`).
 - **Hills:** B (`whole-hills5`, from the picked A with a thin front, point 3255); in the scene as a free draft (`sp-hills-front3 -mid3 -far1`, `deep-HI2`). Next, on the designer's go: 5 paid pictures, $0.36.
-- **Waterside:** summer, deep ground and sea cavern at full size (point 3260; `paid-sea-*`; `FULL=1 FARLOW=.36 LOW=783 HIGH=.76 TRENCH=1`, then `blossom.py`), water mask `WAwater`. Left: its other seasons.
-- **Savanna:** from scratch (point 3258): G to J (`new-savanna-a2` to `d2`), waiting for the pick. No pink or purple patches.
+- **Waterside:** summer, deep ground and sea cavern at full size (point 3260; `paid-sea-*`; `FULL=1 FARLOW=.36 LOW=783 HIGH=.76 TRENCH=1`, then `blossom.py`), water mask `WAwater`. The sea is one surface to the horizon (point 3264): `WAplane` and `WAstand`, not layers. Left: its other seasons.
+- **Savanna:** I, summer and deep ground at full size (point 3266; `paid-savanna-*`; `FULL=1 FARLOW=.36 LOW=779 HIGH=.76 TRENCH=1`). Left: its other seasons. No pink or purple patches.
+- **Marsh, Tundra, Desert, Volcanic:** drafts shown (point 3267): `new-marsh-1d`, `new-tundra-1d -2c`, `new-desert-1c -2b`, `new-volcanic-1c`; waiting for the pick, then 5 paid pictures each, $0.36.
+- **A new land's draft, the quick way (round 48):** layout and accepted concept attached (`prompts/new-desert-1.txt`), then `newfront.py` (the Savanna's proven front) and `prompts/new-desert-1b.txt` (only its material changes), then one edit for tall plants (`-1c`), and water or lava taken out of the middle where there is some (`new-marsh-1c`, `new-volcanic-1c`).
 - `stills.py` makes a country's three page pictures. **A cave under the ground (points 3254, 3260):** `raw/earth/seacave-ask.png`, `prompts/seacave-A.txt`, then the paid pair (deep, cavern) and `joincave.py`; `tall: 1396` in `taiga.js`; all of it under the tenth floor.
 
 ## Three moving layers behind the front (point 3248), after step 3 and after step 4
@@ -127,3 +129,7 @@ Every land: front 1, `close` .5, `mid2` .3, `far` .12. Paint and pay for three l
 3. `split3.py <page> <L> near-<L>1 rest-<L>2 write` (`edge` after a curve cut); `same3.py` under 0.5%; `gapcheck.py` far and mid2; look for black in the far layer; `taiga.js`: `['<L>front', '<L>mid2', '<L>far', '<L>close']`. Each season has its own near and rest.
 
 **The draft's front (point 3249):** 45 units thick at the road, a shallow bowl rising to both sides, never a flat band: `bowl.py`, then `lip.py` for the lawn at the road, `closepath.py`; `thick.py` against the Waterside G (49 at the road, 89, 129 to the sides), `lipcheck.py`.
+
+**After the cut, look at what the far layer SHOWS, not only for holes (point 3268):** the Hills' was a flat blue sheet behind the valley, "the weird fog". `ownfar.py ask`, one free picture, `ownfar.py lay`; then compare the scene's colours in the opening with the painting's: over 10 steps apart is a haze the designer sees.
+
+**An open sea is never cut into layers (point 3264):** its water seems to fall off an edge. One plane, each row at its own speed, the islands cut out and standing on it: `prompts/WA-isles2.txt`, `WA-beach1.txt`, `sea-plane1.txt`, `standups.py`, `sea()` in `taiga.js`.

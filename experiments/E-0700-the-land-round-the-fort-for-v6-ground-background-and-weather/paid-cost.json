@@ -1402,5 +1402,95 @@
    "total_tokens": 3601
   },
   "usd": 0.0714
+ },
+ {
+  "id": "paid-savanna-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1659,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 159
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3614
+  },
+  "usd": 0.0714
+ },
+ {
+  "id": "paid-savanna-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1703,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 203
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3658
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-savanna-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1711,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 211
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3666
+  },
+  "usd": 0.0717
+ },
+ {
+  "id": "paid-savanna-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1697,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 197
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3652
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-savanna-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1621,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 121
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3576
+  },
+  "usd": 0.0713
  }
 ]
