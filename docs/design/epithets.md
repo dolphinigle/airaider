@@ -107,7 +107,7 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 | Stand Up Straight | A former officer struck down the Nightmare boss of the Greenskins, the loudest and messiest army there is | Officer against Greenskins. | once |
 | Just Business | A sellsword struck down the Nightmare boss of the Orc Horde, who fight for pay and tribute too | Mercenary against Orc Horde. | once |
 | Won the Argument | A prizefighter struck down the Nightmare boss of the Northern Jarldom, who settle every quarrel with steel | Fighter against Northern Jarldom. | once |
-| Took a Wrong Turn | A wanderer struck down the Nightmare boss of the Fae, who live in a hidden world beside ours | Wanderer against Fae. | once |
+| Took a Wrong Turn | A traveler struck down the Nightmare boss of the Fae, who live in a hidden world beside ours | Traveler against Fae. | once |
 | One Hood Too Many | An assassin struck down the Nightmare boss of the Cultists, who all hide under robes and masks | Assassin against Cultists. | once |
 | Some Assembly Required | A craftsman struck down the Nightmare boss of the Skeletons, some of whom are built from the bones of many | Craftsman against Skeletons. | once |
 | Just Passing Through | A nomad struck down the Nightmare boss of the Tribesmen, who drive every stranger off their land | Nomad against Tribesmen. | once |
