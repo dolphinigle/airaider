@@ -6725,3 +6725,7 @@ Next: the remaining concept art (concept-art.md section 7).
 3384. **Weak and Resist are a mark of their own and stack with a crit; the merc's look goes to another session (2026-12-28, the designer).** Verbatim: "it should be distinct from crit and can stack. pls fix"; "merc screen changing is taken over by another session btw." Live, waiting for the designer (E-0716, https://claude.ai/artifact/8huQdz3czv4Az4CBvBLEuG): CRIT stays above the number, WEAK or RESIST is a green or red plate with an arrow under it, on a plain hit or a crit. *Claude's reading:* "merc screen changing" is changing a merc's look (E-0719 `look-1`, `look-2`).
 
 3387. **The list of missing jobs is cut from 705 to 357** (2026-12-28, the designer; E-0710). Verbatim: "why are there things like "immortality pill refiner" thats.... idiotic isnt it?" / "yes cut them." Variants of one plain job go (seven kinds of alchemist, twelve ways to be a miner) and so do the silly ones; the 51 of the first list stay. The 348 taken out stand folded at the bottom of the page with what each really is, and a tick brings one back. *Which ones went is Claude's choice* (E-0710 `jobs2/cut.txt`).
+
+3388. **The Taiga: draft J is the base; the lake's near shore is hidden behind tree tops (2026-12-28, the designer; E-0700).** "taiga J looks fine, but the lake coast should not be visible and hidden behind the tree tops".
+
+3389. **The Marsh is draft T, made at full size on OpenAI (2026-12-28, the designer; E-0700).** "marsh T is good." / "make T into openai thign".
