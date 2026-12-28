@@ -70,12 +70,15 @@ def stage(k,f,cap):   # the Embassy's slot, 1156 x 804: the home, the envoy at i
     global cmp
     if not os.path.exists(f'{RAW}/pics/{f}.png'): print('not drawn yet:',f); return
     cmp+=f'<figure><button class="st" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
-def crop(f,share=.6):   # the full body, cut as on the screen: the head to the middle of the thighs
-    src=f'{RAW}/pics/{f}.png'
-    if os.path.exists(src):
-        im=Image.open(src); l,t,r,b=im.getchannel('A').point(lambda v:255*(v>120)).getbbox(); im.crop((0,max(0,t-20),im.width,round(t+(b-t)*share))).save(f'{RAW}/pics/{f}-crop.png')
-    return f+'-crop'
-stage('tribes','envoy-tribes-f4','Full body'); stage('tribes',crop('envoy-tribes-f4'),'The same picture, cropped'); stage('tribes','envoy-tribes-v3','The one before: smirking, plain harness')
+# where an envoy stands on the slot (the designer: "lower and more to the right, his arms slightly outside of the screen, and a bit smaller"): the figure's height and its top as shares of the slot's height, the share of the figure's width at the arms that is off the right edge
+TALL,TOP,OUT=1.42,.10,.08
+def place(k,f,cap):
+    global cmp
+    im=Image.open(f'{RAW}/pics/{f}.png'); A=im.getchannel('A').point(lambda v:255*(v>120)); l,t,r,b=A.getbbox(); h=b-t
+    al,_,ar,_=A.crop((0,round(t+.2*h),im.width,round(t+.5*h))).getbbox(); z=TALL*804/h   # slot pixels to one of the picture's
+    right=-((im.width-ar)*z+OUT*(ar-al)*z)/1156*100; top=TOP*100-t*z/804*100
+    cmp+=f'<figure><button class="st pl" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img style="height:{im.height*z/804*100:.1f}%;top:{top:.1f}%;right:{right:.1f}%" src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
+place('tribes','envoy-tribes-f7','On the Embassy screen'); stage('tribes','envoy-tribes-f7','Full body')
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and shows which body types every faction gets, one coloured band a faction with its mark, and bars comparing the wanted mix with the proposed one.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -96,14 +99,14 @@ main{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
 .r{{display:grid;gap:3px;margin-bottom:14px}}.r div{{display:flex;align-items:center;gap:8px}}.r i{{height:14px;background:var(--w);border-radius:0 3px 3px 0;flex:none;max-width:70%}}.r i.p{{background:var(--p)}}.r span{{font-size:15px;white-space:nowrap}}
 figure{{margin:0}}figure button{{display:block;width:100%;aspect-ratio:3/4;padding:0;border:0;border-radius:8px;overflow:hidden;background-size:cover;background-position:center;cursor:zoom-in}}figure img{{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}}figcaption b{{display:block;font:700 22px/1.2 Alegreya,serif;margin-top:10px}}
 .pics{{padding:0 max(5vw,16px) 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px}}@media(max-width:700px){{.pics{{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}}}}
-.two{{grid-template-columns:repeat(2,minmax(0,1fr))}}.st{{aspect-ratio:1156/804!important}}.st img{{object-position:right bottom;padding-top:1%}}@media(max-width:700px){{.two{{grid-template-columns:minmax(0,1fr)!important}}}}dialog{{border:0;padding:0;background:none;max-width:100vw;max-height:100vh}}dialog::backdrop{{background:rgba(20,14,10,.8)}}dialog div{{background-size:cover;background-position:center;border-radius:8px;overflow:hidden}}dialog div.st{{width:min(96vw,136vh)}}dialog .st img{{width:100%;height:100%}}dialog img{{display:block;max-width:96vw;height:96vh;object-fit:contain}}
+.two{{grid-template-columns:repeat(2,minmax(0,1fr))}}.st{{aspect-ratio:1156/804!important}}.st img{{object-position:right bottom;padding-top:1%}}@media(max-width:700px){{.two{{grid-template-columns:minmax(0,1fr)!important}}}}.pl{{position:relative}}.pl img{{position:absolute;width:auto;max-width:none;max-height:none;object-fit:fill;padding:0}}dialog{{border:0;padding:0;background:none;max-width:100vw;max-height:100vh}}dialog::backdrop{{background:rgba(20,14,10,.8)}}dialog div{{background-size:cover;background-position:center;border-radius:8px;overflow:hidden}}dialog div.st{{width:min(96vw,136vh)}}dialog img{{display:block;max-width:96vw;height:96vh;object-fit:contain}}dialog .st img{{max-width:none;width:100%;height:100%}}dialog .pl img{{width:auto;object-fit:fill}}
 article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}article h2{{display:flex;align-items:center;gap:18px;font-size:clamp(30px,4vw,42px)}}article h3{{margin:28px 0 14px}}
 .four{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}}.four p{{margin:8px 0 0}}.b{{display:inline-block;background:var(--t);color:var(--c);border-radius:6px;padding:2px 12px}}.who{{font:700 20px/1.25 Alegreya,serif}}
 @media(max-width:1000px){{.four{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:520px){{.four{{grid-template-columns:minmax(0,1fr)}}}}
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
-<header><h3>The Wolfkin, full body and cropped</h3><p>At the bottom right of the Embassy’s picture. Click to enlarge.</p></header>
+<header><h3>The Wolfkin on his screen</h3><p>Click to enlarge.</p></header>
 <div class="pics two">{cmp}</div>
 <header><h3>The pilot: one bara man from each</h3><p>Each stands in front of his faction’s home. Click one to enlarge.</p></header>
 <div class="pics">{pil}</div>
@@ -113,6 +116,6 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 {con}
 <main><div><h3>36 men</h3>{bars('man')}</div><div><h3>36 women</h3>{bars('woman')}</div></main>
 <dialog id="big"><div><img alt=""></div></dialog>
-<script>{{const d=document.getElementById('big');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{d.firstChild.style.backgroundImage=b.style.backgroundImage;d.querySelector('img').src=b.firstChild.src;d.firstChild.className=b.className;d.showModal()}});d.onclick=()=>d.close()}}</script>
+<script>{{const d=document.getElementById('big');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{d.firstChild.style.backgroundImage=b.style.backgroundImage;d.querySelector('img').src=b.firstChild.src;d.firstChild.className=b.className;d.querySelector('img').style.cssText=b.firstChild.style.cssText;d.showModal()}});d.onclick=()=>d.close()}}</script>
 </body></html>'''
 open(RAW+'/envoys/index.html','w').write(html); print(got,{x:round(v/sum(want['woman'].values())*36,1) for x,v in want['woman'].items()})
