@@ -44,5 +44,13 @@ A Haiku look at the ink stamps: the word right in all six, no face or title cove
 
 **The people of the year** (point 3518): a sheet of ten proposed awards in the accepted page's look: E-0722 `mock/year/`, `?people`; its list `AWARDS` in `data.py`. Shown as the tab "People of the year".
 
+**The stamp is C, accepted** (point 3519): `ink-c-two` and `ink-c-alone`, filed as `screens/paper-6-two-must-events.jpg` and `paper-7-special-edition-must-event.jpg`.
+
+**The running year, corrected** (point 3523): no "Year So Far", the large frame is empty: `prompts/cellar-part-2.txt`.
+
+**The stars** (point 3525) on top of each paper, the week's highest event: `prompts/cellar-full-stars.txt`, `cellar-part-stars.txt`. A Haiku count on enlarged halves: every number of stars right in both, none beside a label, all words right.
+
+**What stands at the left while the year runs** (point 3527): no frame; four ideas by Codex, `prompts/corner-brief.md`, `corners.sh` -> `raw/pics/corner-1..4.png`: the cellar press, the archivist's press with keepsakes, the engraver's corner (a half-carved goat stealing a hat), the printer's shelf (a block a week). Shown. A Haiku look: no frame left, stars and labels right in all; 3 the best and quiet, 1 charming but bright, 4 reads as a menu. The bigger middle star (point 3528): `cellar-full-five`, right.
+
 ## Verdict
 

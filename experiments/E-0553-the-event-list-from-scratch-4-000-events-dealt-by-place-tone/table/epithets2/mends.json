@@ -68,7 +68,7 @@
   "text": "{A}, once an assassin, struck down the leader of the cultists. The captain asked what he used to charge for such work, and choked on his beer at the answer. {nickname} told him this one was free."
  },
  "Lore|thrall/3": {
-  "title": "Behind the Captain's Bed",
+  "title": "The Forgotten Wine Cellar",
   "text": "Our thrall {A}, now a true master of old books, read in one that our fort has a forgotten wine cellar. The captain knocked on every wall. She found it behind her own bed, and poured {nickname} the first cup."
  },
  "Doctor|merc/3": {
@@ -104,7 +104,7 @@
   "text": "The cook told our kind thrall {A} to throw out a mouse. He could not do it, and made it a bed in his shoe. After twenty years the cook had expected that, and gave {nickname} some cheese for it."
  },
  "the Brains|merc/1": {
-  "title": "Stuck in the Doorway",
+  "title": "The Table Would Not Fit",
   "text": "Four strong men had been stuck in the doorway with a table all morning. {A} cannot fight, but he did all three hard tasks on our hardest quest by himself. \"Turn it,\" he said. They carried {nickname} in on it."
  },
  "Magic|merc/1": {
@@ -148,7 +148,7 @@
   "text": "The captain was teaching the mercs. Never forget the supply that weakens the enemy, she told them. Our thrall {A} had just struck down the leader on our hardest quest without it. She sighed, and {nickname} taught the rest."
  },
  "Nowhere to Run|thrall/3": {
-  "title": "How Does It End?",
+  "title": "The Cook's Favourite Story",
   "text": "Our craven thrall {A} won our hardest quest alone, after both mercs were knocked out. The cook makes him tell it every night. He always gets too scared in the middle, and she has to tell {nickname} how it ends."
  },
  "the Butler Did It|thrall/3": {
@@ -292,7 +292,7 @@
   "text": "A trader sold us his wildest horse for almost nothing. {A}, one of the few true masters of handling animals, rode it back the next day, without reins. The trader wept, and offered {nickname} ten times the price."
  },
  "wrathful|thrall/2": {
-  "title": "Never Again, Until Supper",
+  "title": "Angry at the Cook",
   "text": "Our hot-tempered thrall {A} swears every day never to speak to somebody again. In twenty years it has never lasted past supper. Today it was the cook's turn, and {nickname} forgave her loudly before the soup was cold."
  },
  "the Hotter Forge|merc/4": {
@@ -828,7 +828,7 @@
   "text": "A swordswoman told {A} that she was tired of men giving her flowers. He is one of the few true masters of mining. {nickname} brought her a lump of iron ore, and she had it made into a dagger."
  },
  "Intimidation|thrall/2": {
-  "title": "The Rats Moved Out",
+  "title": "Rats in the Pantry",
   "text": "The cook tried traps and cats against the rats in her pantry. Then she asked our thrall {A}, a true master of frightening people. {nickname} went in and cleared her throat. The rats left, and so did the cats."
  },
  "Smithing|thrall/2": {
@@ -880,7 +880,7 @@
   "text": "Our thrall {A} falls in love every week, but on our most dangerous quest he ignored two beautiful women, and won. Then he wrote love letters to both. They read them out in the hall, and {nickname} bowed."
  },
  "the Deserter|thrall/1": {
-  "title": "Into the Duck Pond",
+  "title": "The Guards Wanted Drills",
   "text": "Our thrall {A}, once a soldier, struck down the leader of an army on our hardest quest. The guards begged him to drill them. {nickname} has marched them into the duck pond twice, and they want to go again."
  },
  "Life Sentence|merc/3": {
@@ -1008,7 +1008,7 @@
   "text": "A shy man did not dare to ask his sweetheart's father for her hand. {A}, one of the few true masters of bargaining, went along. {nickname} came back with a yes, two cows and the father's best hat."
  },
  "Forgot the Bag|thrall/3": {
-  "title": "She Forgot the List",
+  "title": "No Supplies at All",
   "text": "A merc wrote a long list of battle supplies for our hardest quest ever, and then forgot the list and the supplies. Our thrall {A} struck down the enemy leader anyway. Now {nickname} reads her the list at supper, very slowly."
  },
  "Had a Thought|merc/4": {
@@ -1028,5 +1028,80 @@
  },
  "the Hotter Forge|thrall/4": {
   "title": "Four Men and an Anvil"
+ },
+ "By a Hair|thrall/2": {
+  "title": "Cake and a Week Off"
+ },
+ "Against the Odds|merc/2": {
+  "title": "The Best Asked Her"
+ },
+ "Butterfingers|thrall/1": {
+  "title": "The Hall Went Silent"
+ },
+ "All Theory|merc/3": {
+  "title": "The Lady's Champion"
+ },
+ "Even the Dog Likes Them|thrall/2": {
+  "title": "Twice Round the Yard"
+ },
+ "Picked the Lock|merc/3": {
+  "title": "The Rogue Lost Her Bet"
+ },
+ "Nobody Hunts Better|merc/1": {
+  "title": "The Men Dared Him"
+ },
+ "Mud on the Carpet|merc/2": {
+  "title": "Supper Like at Court"
+ },
+ "Never Again|merc/1": {
+  "title": "Ordered to Supper"
+ },
+ "Read the Small Print|thrall/1": {
+  "title": "Off to Market Together"
+ },
+ "the Right Form|thrall/2": {
+  "title": "The Captain Had to Wait"
+ },
+ "Everyone’s a Critic|merc/1": {
+  "title": "Standing Still in the Yard"
+ },
+ "Overdressed|thrall/3": {
+  "title": "A Kiss on the Hand"
+ },
+ "One Hood Too Many|merc/2": {
+  "title": "The Women Hid and Waited"
+ },
+ "the Rental|merc/1": {
+  "title": "Home After Fifty Jobs"
+ },
+ "craven|merc/1": {
+  "title": "The New Man Sat Down"
+ },
+ "patient|thrall/4": {
+  "title": "Shouted At for an Hour"
+ },
+ "quiet|merc/4": {
+  "title": "Shouting Across the Hall"
+ },
+ "cruel|merc/1": {
+  "title": "He Brought a Chair"
+ },
+ "cruel|thrall/4": {
+  "title": "Rude During a Shave"
+ },
+ "greedy|merc/3": {
+  "title": "A Coin for Luck"
+ },
+ "diligent|thrall/4": {
+  "title": "The Bed Was Empty"
+ },
+ "lazy|merc/1": {
+  "title": "Twenty Years, One Broom"
+ },
+ "southerner|thrall/1": {
+  "title": "The Captain's New Bell"
+ },
+ "orc|merc/4": {
+  "title": "A Rude Visitor at Supper"
  }
 }

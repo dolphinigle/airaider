@@ -1,0 +1,112 @@
+[
+ {
+  "id": "ep-last-word-merc-3",
+  "fault": "A wide view of a long, crowded hall makes Lucky and his waving bandage tiny, and the joke turns on them.",
+  "set": {
+   "view": "medium, over the cups, Faelar and his waving bandage large in front, the captain on her bench beside him, both faces clear"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-against-the-odds-thrall-4",
+  "fault": "The plan has only the guard on one leg and the crowd just standing there, but in the story half the fort is doing it. The wide view also makes Lucky's counting fingers tiny.",
+  "set": {
+   "place": "the wide stone yard of the fort, everybody in the crowd wobbling on one leg",
+   "view": "full figures, slightly from above, Urzha and the guard large in front, the one-legged crowd behind them"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-lucky-boot-merc-3",
+  "fault": "The prize glows from a bag at his feet, but a close view of the hug cuts the feet off, so the reason for the hug is missing.",
+  "set": {
+   "view": "full figures, slightly low, the glowing open bag in front at their feet, both faces visible in the hug"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-butterfingers-thrall-3",
+  "fault": "The view asks for the front and the side at once, which would confuse the painter.",
+  "set": {
+   "view": "medium, from the side of the platform, his grinning face turned towards us, the captain beside him, the clapping crowd beyond"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-the-genius-merc-3",
+  "fault": "The captain presents him with both hands and also holds up two fingers, which would need a third hand.",
+  "set": {
+   "people": [
+    [
+     "Tianlo, the mercenary, 37, fine tunic, modest smile",
+     "dragonkin",
+     "man",
+     "athletic",
+     "teal dragon, long eastern tail with a fur tuft"
+    ],
+    [
+     "the captain, 45, presenting him with one open hand, holding up two fingers of the other",
+     "westerner",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "the visitor, 50, rich travelling cloak, puzzled, looking for the second man",
+     "southerner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-had-a-thought-thrall-4",
+  "fault": "In the story the hall roars with laughter, but the plan puts the scene outdoors.",
+  "set": {
+   "place": "the fort's stone great hall with long tables",
+   "hour": "bright noon, sunbeams through high windows"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-wouldnt-hurt-a-fly-thrall-4",
+  "fault": "The story turns on two men and two clean swords, but the plan has only one of the men and one sword.",
+  "set": {
+   "people": [
+    [
+     "Runa, the thrall, 34, iron collar, plain worn clothes, kind smile, a hand on the first mercenary's arm",
+     "wolfkin",
+     "woman",
+     "muscular",
+     "husky, short black hair"
+    ],
+    [
+     "the captain, 48, eyebrows up, holding a spotless shining sword in each hand",
+     "southerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the first sheepish mercenary, 32, loaded with bags, empty scabbard on his belt",
+     "northerner",
+     "man",
+     "beefy",
+     ""
+    ],
+    [
+     "the second sheepish mercenary, 37, loaded with bags, empty scabbard on his belt",
+     "westerner",
+     "man",
+     "athletic",
+     ""
+    ]
+   ],
+   "view": "medium, the two clean sword blades in the middle, all four faces visible"
+  },
+  "serious": 4
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "ep-slept-in-a-tent-thrall-3",
+  "fault": "The story turns on the burnt toast, but the plan never mentions it: neither figure holds or makes any.",
+  "set": {
+   "people": [
+    [
+     "Leoric, the thrall who was born a noble, 45, iron collar, plain worn shirt, proudly holding out a slice of burnt black toast on a toasting fork",
+     "catfolk",
+     "man",
+     "muscular",
+     "lion"
+    ],
+    [
+     "the captain, 38, in good travelling clothes, reaching for the black toast with an amused smile",
+     "southerner",
+     "woman",
+     "athletic",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-the-right-form-merc-4",
+  "fault": "The story turns on the captain signing without reading, but he is only busy with his gear, with no paper or pen in the plan.",
+  "set": {
+   "people": [
+    [
+     "Verdane, the merc who was an official, 36, neat good clothes, holding the paper flat on the barrel for him, grinning slyly",
+     "dragonkin",
+     "woman",
+     "slender",
+     "short black hair, golden dragon horns and a thick green dragon tail covered in smooth scales"
+    ],
+    [
+     "the captain, 48, signing the paper with a quill in one hand while looking away at the sword in his other hand",
+     "northerner",
+     "man",
+     "burly",
+     ""
+    ]
+   ],
+   "view": "waist up, the paper between them"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-everyones-a-critic-merc-4",
+  "fault": "In a wide view the lord's tiny finger gesture, which carries the joke, would be too small to read.",
+  "set": {
+   "view": "waist up, his fingers clear, empty pedestal between them"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-just-passing-through-merc-4",
+  "fault": "A wide view with the gate towering above makes the frying pan and eggs, which the story turns on, tiny.",
+  "set": {
+   "view": "waist up, the pan of eggs in front, open gate behind"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-just-passing-through-thrall-3",
+  "fault": "Looking down from above shows only grass behind them, so the starry sky he points at and the story turns on is missing.",
+  "set": {
+   "view": "low from the side, both faces clear, starry sky above"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-ranged-thrall-3",
+  "fault": "From beside the bed, a thrower down in the yard would be tiny or hidden below the window sill, so the main character is lost.",
+  "set": {
+   "place": "the captain's ground-floor bedroom, its wide, low window open onto the yard",
+   "people": [
+    [
+     "Torvald, the thrall and master thrower, 47, iron collar, plain worn clothes, standing out in the yard, framed whole in the open window, arm still out, grinning",
+     "northerner",
+     "man",
+     "beefy",
+     ""
+    ],
+    [
+     "the captain, 37, in bed in a long nightshirt, the crust bouncing off her nose",
+     "easterner",
+     "woman",
+     "thick",
+     ""
+    ]
+   ],
+   "view": "beside the bed, her face near, him clear through the window"
+  },
+  "serious": 4
+ }
+]

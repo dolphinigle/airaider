@@ -1,0 +1,113 @@
+[
+ {
+  "id": "ep-lustful-merc-3",
+  "fault": "The rose behind his ear and the onions somebody else fetched carry the joke, but neither is in the plan.",
+  "set": {
+   "people": [
+    [
+     "Leandro, the merc with a dreamy grin, a red rose behind his ear, empty-handed, 44",
+     "catfolk",
+     "man",
+     "hunk",
+     "lion"
+    ],
+    [
+     "the cook, amused and not angry, already holding a full sack of onions, 45",
+     "orc",
+     "woman",
+     "thick",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-deceitful-thrall-4",
+  "fault": "The lent handkerchief is the punchline, but the plan leaves it out and the close view on two faces may crop it away.",
+  "set": {
+   "people": [
+    [
+     "Ilyrien, the thrall with an iron collar, one tear and a hidden smile, holding out a white handkerchief, looks about thirty",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "the guard, sobbing, reaching for the handkerchief, 40",
+     "orc",
+     "man",
+     "beefy",
+     ""
+    ]
+   ],
+   "view": "waist up, both faces and the handkerchief between them"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-temperate-thrall-4",
+  "fault": "She must be the only one still on her feet, but nothing says the crowd behind is down, so the painter may show them standing. The prize is also never named.",
+  "set": {
+   "place": "a long stone mess hall full of empty dumpling bowls, every man in the crowd slumped over the tables or lying on the benches",
+   "people": [
+    [
+     "Sanja, the thrall with an iron collar, upright and proud, the only one standing, 44",
+     "catfolk",
+     "woman",
+     "athletic",
+     "tiger, long white hair"
+    ],
+    [
+     "the merc slumped on a bench, holding up a big golden cup as the prize, 36",
+     "northerner",
+     "man",
+     "beefy",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-elf-thrall-4",
+  "fault": "The story has the captain asleep and then the men asking for flowers, and the plan does not say which moment to draw or whether he is awake.",
+  "set": {
+   "people": [
+    [
+     "Sylwen, the thrall with an iron collar, holding out a basket of flowers, looks about thirty",
+     "elf",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the captain, awake in his armchair, proudly showing his big beard full of flowers, 50",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ],
+   "place": "the captain's study, with an old armchair, bearded men behind it reaching eagerly toward the flower basket"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-catfolk-thrall-4",
+  "fault": "A wide view along the wall makes the fish, her alert face and his yawn tiny, and the story turns on them.",
+  "set": {
+   "view": "medium, both faces and the fish lit by the brazier"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-wolfkin-thrall-4",
+  "fault": "With her head thrown back, a low view from the front shows mostly the underside of her chin and hides her howling face.",
+  "set": {
+   "view": "wide, eye level, her howling face in profile"
+  },
+  "serious": 2
+ }
+]

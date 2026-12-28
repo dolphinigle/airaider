@@ -1,0 +1,213 @@
+[
+ {
+  "id": "ep-forgot-the-bag-thrall-4",
+  "fault": "The plan never says there are three mirrors, and one man holding three with two hands will confuse the painter.",
+  "set": {
+   "people": [
+    [
+     "Zahra, the thrall, 32, iron collar, plain worn clothes, delighted, admiring herself in the mirrors",
+     "southerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the vain merc, 35, splendidly combed, holding up exactly three hand mirrors turned towards her, two fanned out in one hand and one in the other",
+     "catfolk",
+     "man",
+     "hunk",
+     "lion"
+    ]
+   ],
+   "view": "medium, her face in the middle, all three mirrors clearly visible"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-started-badly-thrall-4",
+  "fault": "In the story both men stand there with eggs, but the second man has only bread. From the foot of the bed the men could also end up with their backs to us.",
+  "set": {
+   "people": [
+    [
+     "Sirva, the thrall, 31, iron collar, plain worn nightshirt, sitting up in bed like a queen, pointing at an empty butter dish",
+     "dragonkin",
+     "woman",
+     "voluptuous",
+     "long white hair, dark blue dragon horns and a thick blue dragon tail with smooth scales"
+    ],
+    [
+     "a merc standing at the left side of the bed with a tray of eggs and an empty butter dish, 34",
+     "northerner",
+     "man",
+     "beefy",
+     ""
+    ],
+    [
+     "a merc standing at the right side of the bed with a big plate of eggs, 30",
+     "catfolk",
+     "man",
+     "muscular",
+     "orange tiger"
+    ]
+   ],
+   "view": "from the foot of the bed, her in the middle, one man on each side, all three faces clear"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-jack-of-all-trades-merc-3",
+  "fault": "\"Over the hidden lap\" is unclear: it can be read as looking from behind the woman, which loses her face, or as a close-up of the apron.",
+  "set": {
+   "view": "medium close, from the front, both faces and the covered lap clear"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-the-show-off-merc-3",
+  "fault": "He wears the shirt inside out, so the hidden nickname now shows on the outside. The plan has him finding it on the inside, which spoils the joke.",
+  "set": {
+   "people": [
+    [
+     "Brugo, the merc, 36, shy, wearing his shirt inside out with the rough seams showing, looking down in surprise at a band of bright decorative stitching across his chest",
+     "orc",
+     "man",
+     "chubby",
+     ""
+    ],
+    [
+     "the seamstress, 48, needle in hand, very pleased with herself",
+     "easterner",
+     "woman",
+     "lean",
+     ""
+    ]
+   ],
+   "view": "close, from the front, the stitching on his chest and both faces clear"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-never-sat-down-merc-3",
+  "fault": "The captain stands across the hall, so a small prize seen from low along the bench would be tiny, and he may be turned away from us towards her.",
+  "set": {
+   "people": [
+    [
+     "Bao, the merc, 32, shirt open, sprawled over a bench, face turned to us, one lazy hand up to catch",
+     "catfolk",
+     "man",
+     "hunk",
+     "white tiger"
+    ],
+    [
+     "the captain, 41, a few steps behind the bench, holding a big shining gold cup high, eyebrows raised",
+     "southerner",
+     "woman",
+     "voluptuous",
+     ""
+    ]
+   ],
+   "view": "low, from in front of the bench, his face near, the captain and the gold cup large and clear beyond him"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-never-sat-down-thrall-4",
+  "fault": "She lounges on the steps facing the captain in the yard, so a view from the top of the steps shows her from behind and loses her gleeful face.",
+  "set": {
+   "view": "from the yard, slightly low, the captain sweeping at one side in front, her face clear on the steps"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-nothing-left-to-learn-thrall-4",
+  "fault": "A view close on her wink would crop out the boasting guard, and without him the wink means nothing.",
+  "set": {
+   "view": "medium close, her winking face nearest, the boasting guard clear beside her"
+  },
+  "serious": 2
+ },
+ {
+  "id": "ep-all-theory-merc-3",
+  "fault": "The punchline is \"Behind the stable\" and he points back at it, but there is no stable in the place.",
+  "set": {
+   "place": "a roped fighting ring on the grass inside the fort, a wooden stable with horses looking out close behind it",
+   "view": "from inside the ring, his face in front, the stable clear behind him where his thumb points"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-just-one-more-merc-3",
+  "fault": "From behind the chest the raised lid blocks the inside, so nobody can see that it is empty.",
+  "set": {
+   "view": "from the front and slightly above, looking into the empty chest, all three faces clear around it"
+  },
+  "serious": 4
+ },
+ {
+  "id": "ep-made-for-them-thrall-4",
+  "fault": "The visitors should crowd around her, but the plan puts them only further back, so she shows the relic to nobody.",
+  "set": {
+   "people": [
+    [
+     "Rosalka, the thrall, 35, iron collar, plain worn clothes, eyes shining, holding up the relic",
+     "wolfkin",
+     "woman",
+     "slender",
+     "fox, long red hair"
+    ],
+    [
+     "a visitor, 45, in fine clothes, leaning in close beside her, fascinated by the relic",
+     "westerner",
+     "woman",
+     "lean",
+     ""
+    ],
+    [
+     "the captain, 47, forgotten at the side, arms heaped with cloaks",
+     "southerner",
+     "man",
+     "beefy",
+     ""
+    ]
+   ],
+   "others": [
+    "elf",
+    "northerner"
+   ],
+   "view": "medium, slightly from above, the visitors pressed close around her, the captain alone at the edge"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-too-much-talent-thrall-4",
+  "fault": "At table height the top of the die cannot be seen, so the six that the joke needs is lost.",
+  "set": {
+   "view": "from slightly above the table, the die large in front with six dots on its top face, both faces clear behind it"
+  },
+  "serious": 3
+ },
+ {
+  "id": "ep-steady-hands-merc-3",
+  "fault": "The story turns on the splinter, but a tiny splinter held up in a side view would be invisible.",
+  "set": {
+   "people": [
+    [
+     "Kato, the merc, 30, sleeveless open vest, one leg still over the window sill, proudly holding up a dark wooden splinter in a pair of tweezers",
+     "catfolk",
+     "man",
+     "athletic",
+     "black panther"
+    ],
+    [
+     "the captain, 38, shirt loosely laced, her hand in his, scolding cut short",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ],
+   "view": "medium close, from the side, the tweezers and splinter clear against the moonlit window between their faces"
+  },
+  "serious": 2
+ }
+]
