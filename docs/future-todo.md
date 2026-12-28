@@ -1392,6 +1392,6 @@ The designer, verbatim: "add todo: decide what ai options to provide for v6".
 
 ## FT-166 — Map every merc's and thrall's job to an in-game background trait
 
-**Status:** to do after the new jobs (D-1103 point 3326, E-0710 `jobs2/`) are chosen and written · **Reported:** 2026-12-28
+**Status:** mapped, eight new backgrounds proposed on the page, waiting for the designer (D-1103 point 3359, E-0710); map again once the jobs are chosen · **Reported:** 2026-12-28
 
 The designer: "while youre doing job, remind me later to also map every single one to an existing in-game background trait, to see if theres a particular background trait gap that we should add". Every job in the cast (the old ones and the new ones) gets one existing background trait; jobs that fit none, and traits that nobody has, go on a list with proposed new traits. Claude reminds the designer when the list of new jobs is handed over.
