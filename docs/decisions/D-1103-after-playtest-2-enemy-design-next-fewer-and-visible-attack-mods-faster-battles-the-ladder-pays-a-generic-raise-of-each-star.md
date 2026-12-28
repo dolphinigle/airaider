@@ -6503,3 +6503,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3277. **Who stands behind is accepted: the shares and the 15 samples (2026-12-28, the designer; E-0553, points 3261, 3270).** "for the "who stands behind" the distrbition and samples look excellent". Every event picture still to draw is drawn this way.
 
 3278. **A demo of 20 tier-up events (2026-12-28, the designer; E-0553, FT-128, point 3263).** "for the tier up pls demo 20." *Claude's reading:* twenty of the pilot's tier-up stories, each with its picture, from the five pilot buildings.
+
+3280. **v6 epithets: the list is closed at twenty (2026-12-28, the designer, on E-0712 round 4; FT-159).** "rental good. never good at it should be get a skill 3 levels above its natural cap. one good arm is very good. ok summarize" So: the Rental (sent out on loan 50 times), Never Good at It (a skill 3 levels above its natural cap), One Good Arm (felled a Nightmare boss in melee with a 5★ injury to the arm). *Claude's reading:* the ten not named are out, as in the rounds before; the three defaults on the round 3 page stand. The list: [epithets.md](../design/epithets.md).
