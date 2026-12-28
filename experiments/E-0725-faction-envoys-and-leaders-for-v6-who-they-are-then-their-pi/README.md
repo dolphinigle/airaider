@@ -59,6 +59,6 @@ For each faction: **its home** as a picture for the Embassy's screen, and **two 
 
 The texts are E-0683's `quest-texts.jsonl`, 700 a faction. 72 read at random, 8 a faction: none gives the envoy's gender. Then all 6,300 searched by code for words of gender beside "I" and "my", and the hits read:
 
-- **Eight factions, 5,600 texts: 6 give it away.** Isles `the-rooftops` and `the-temple-under-the-town` ("my wife"), Tribes `the-great-hive` ("my bride"), Bazaar `the-fountain-of-youth` and `the-swan-lake` ("my wife"), Horde `the-cloud-monastery` ("I'm a wicked man"). To be mended on the designer's word.
+- **Eight factions, 5,600 texts: 6 give it away.** Isles `the-rooftops` and `the-temple-under-the-town` ("my wife"), Tribes `the-great-hive` ("my bride"), Bazaar `the-fountain-of-youth` and `the-swan-lake` ("my wife"), Horde `the-cloud-monastery` ("I'm a wicked man"). Reworded (point 3495).
 - **The Kingdom's 700 are letters** from the King and many nobles, some plainly a man or a woman ("asks her aunt, a Dowager Duchess"). The knight only reads them aloud, so they fit both envoys.
-- **Event stories** (E-0553) call an envoy "he" in some and "she" in others. With two envoys a faction both are right.
+- **Event stories** (E-0553) call an envoy "he" in some and "she" in others. The designer has them made neutral (point 3495), by the event writer.

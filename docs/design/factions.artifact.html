@@ -241,7 +241,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
     <thead><tr><th>Piece</th><th>Rule</th></tr></thead>
     <tbody>
       <tr><td><b>Where it sits</b> <span class="tag ok">designer</span></td><td>On the normal quest board, in the place of a card of the same difficulty. The board shows the requests too (point 397).</td></tr>
-      <tr><td><b>Who brings it</b> <span class="tag ok">designer</span></td><td>The faction's envoy, in the faction's voice; the AI writes the card from its backstory and how it talks.</td></tr>
+      <tr><td><b>Who brings it</b> <span class="tag ok">designer</span></td><td>One of the faction's two envoys, a man or a woman (no text says which), in the faction's voice; the AI writes the card from its backstory and how it talks.</td></tr>
       <tr><td><b>Leans</b> <span class="tag ok">designer</span></td><td>Like the War Room's reward ticks: a lean weighs a row as plain rows; <b>a faction's leans weigh 5</b> (point 429; the War Room's own lean stays 3, <code>P.loot.leanMult</code>). Claude's proposal (point 401): the same ×5 on every table the deal draws from, set by the faction's favours below.</td></tr>
       <tr><td><b>Its loot table</b> <span class="tag ok">designer</span></td><td>Each faction has its own: the general table plus its unique rows. Its quests, requests and events draw from it (point 398). The unique rows: <b>favour</b>, converted from the budget at its value (0.5 WP a point), on top of the free ~20% bonus (point 399); the <b>specific skill raise</b> of its skills; the <b>specific Skill XP</b> of its skills. Both items leave the general table (points 397, 399).</td></tr>
       <tr><td><b>Its skills</b> <span class="tag ok">designer</span></td><td>Its favoured skills (point 402), 2-3, also its raises and Skill XP; Claude's: the 21 skills split so every one has a faction (9 factions: 2.3 each). An elf-coded faction gives Nature.</td></tr>
@@ -416,6 +416,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h2>Content drafts <span class="tag">after the system</span></h2>
   <p>First readings, kept for when the roster is drawn up.</p>
   <h3 id="roster">The roster <span class="tag ok">accepted (point 424)</span></h3>
+  <p><b>Every faction has two envoys, a man and a woman, with the same job</b> (points 2602, 3493, 3495). Either one may come, so <b>the envoy can be male or female, and no text may say which</b>: no "he" or "she" for an envoy, no "my wife", "my husband" or "I'm a man" from one. Call them by their job: "the trade captain", "the shieldbearer". This holds for the quests' texts, the events and the envoys' own lines. The one exception is a letter the envoy only reads aloud, such as the Kingdom's from its King and nobles: its writer may be a man or a woman.</p>
   <p>One faction per race (point 337). Each row is what a scenario sets (point 395), its favours (points 401-407, 411) and its one T5 blueprint (point 409). The split: <b>every skill and every race style has exactly one home</b>, and each faction has one blueprint. The tables below are drawn from one data block, and the coverage check at the end is computed from it. The names are generic, each with its archetype (points 413, 415-417); each card has its story, how its work arrives, its tone and a sample of a work offer (point 418), for the designer's review of the tone: the leader and the envoy are titles, and the AI names an envoy on a card. The banners' colours and marks are a brief for the real game's gpt-image flags (point 414).</p>
   <div class="scroll"><table>
     <thead><tr><th>Lean</th><th>Rule</th></tr></thead>
@@ -555,7 +556,7 @@ const list = a => a.join(', ');
 document.getElementById('rosterCards').innerHTML = ROSTER.map(f => `<div class="card">
   <div style="display:flex;gap:10px;align-items:center"><span aria-hidden="true" style="flex:none;width:34px;height:44px;border:1px solid var(--line);background:linear-gradient(${f.banner[0]} 62%, ${f.banner[1]} 62%);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)"></span><b>${f.name}</b></div>
   <span><b style="font:600 13px var(--mono)">${RACE_SHOWN[f.race]}</b> · banner: ${f.mark}</span>
-  <span>Home: ${f.home} · Leader: ${f.leader} · Envoy: ${f.envoy.replace(/^A/, 'a')}</span>
+  <span>Home: ${f.home} · Leader: ${f.leader} · Envoys: ${f.envoy.replace(/^A/, 'a')}, one man and one woman</span>
   <span>${f.story}</span>
   <span><b style="font:600 12px var(--mono)">HOW IT ARRIVES</b> ${f.form}</span>
   <span><b style="font:600 12px var(--mono)">TONE</b> <i>${f.voice}</i></span>
