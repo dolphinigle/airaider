@@ -22,29 +22,118 @@
   "horde": "Straps, spikes and studs, like the pilot’s."
  },
  "pilot": {
-  "jarldom": {"who": "A mountain of a Viking who says the job, the danger and the pay in one breath.", "look": "Northern European man of about thirty-five, fair skin, long ash-blond hair with braids at the sides, a thick braided beard, ice-blue eyes, blond hair on his chest.", "clothes": "A white fur mantle over his bare chest, a wide leather belt, pale blue wool trousers, silver arm rings, fur boots.", "does": "He stands with his arms folded and his chin up, looking straight at the viewer, blunt and unimpressed."},
-  "kingdom": {"who": "The King’s champion, a wall of muscle with perfect manners.", "look": "European man of about thirty, fair skin, short auburn hair, a trimmed beard, green eyes, a square, honest face.", "clothes": "A polished steel breastplate moulded to his huge chest, bare arms, a gold belt, a short royal blue cape, blue breeches, tall boots.", "does": "He lays a hand on his heart and bows his head a little to the viewer, with a warm, gallant smile."},
-  "empire": {"who": "A giant with the softest voice at court and the finest handwriting.", "look": "Japanese man of about thirty-five, light skin, long black hair in a high topknot, calm dark eyes, a short neat goatee.", "clothes": "A crimson and white silk robe slipped off one huge shoulder and open over his chest, a white sash with gold thread, wide dark red trousers.", "does": "He offers a rolled scroll to the viewer with both hands, with a patient, gentle smile."},
-  "isles": {"who": "A pirate captain as big as his laugh, who never comes without a present.", "look": "Island man of about thirty, brown skin, thick wavy black hair, a short beard, bright dark eyes, a gold earring, a bold black tattoo over one shoulder.", "clothes": "A long orange-gold coat hanging open over his bare chest, a wide dark sash, white trousers, gold chains, bare feet.", "does": "He throws one arm wide in welcome and laughs at the viewer, a small keg of rum under the other arm."},
-  "tribes": {"who": "The pack’s best hunter, who says it once and leaves.", "look": "Wolfkin man of about thirty, a furry anthro wolf: dark grey fur, a cream muzzle and chest, amber eyes, a long dark mane tied back.", "clothes": "Leather straps across his bare furry chest, a brown hide and cream fur round his hips over hide trousers, a necklace of bone and fangs.", "does": "He holds out a big fang on his open palm and watches the viewer, calm and wary."},
-  "bazaar": {"who": "A fence built like a bodyguard, who has just the thing for you.", "look": "Catfolk man of about thirty, a furry anthro tiger: orange fur with black stripes, a white muzzle and chest, green eyes, gold rings in one ear.", "clothes": "A sleeveless plum purple silk vest open over his chest, loose cream trousers, a jewelled belt, gold bracelets.", "does": "He winks at the viewer with a finger to his lips and a sparkling necklace dangling from the other hand."},
-  "woods": {"who": "A stranger as big and quiet as an old tree, who speaks in verse.", "look": "Elf man, ageless and grown, sun-bronzed skin, long silver-white hair, pointed ears, pale green eyes, high cheekbones.", "clothes": "A long sleeveless robe in very light green with silver leaf embroidery, open at the chest, dark green trousers, a belt of silver leaves, tall soft boots, a crown of twigs.", "does": "He stands half turned away and looks back at the viewer with half-closed eyes and a faint, knowing smile."},
-  "throne": {"who": "He has worked out what you are worth before you say a word.", "look": "Dragonkin man of about forty, a fully scaled anthro dragon: black scales, dull gold scales on his muzzle and chest, swept-back horns, cold golden eyes, a thick tail.", "clothes": "A long black high-collared coat with gold embroidery, open over his scaled chest, black trousers, a heavy gold belt, gold rings.", "does": "He holds a gem up between two claws and looks past it at the viewer, cold and calculating."},
-  "horde": {"who": "He weighs you with his eyes and says the price out loud.", "look": "Orc man of about thirty-five, green skin, big tusks, a black mohawk, red eyes, a scar down his chest.", "clothes": "A spiked shoulder guard on straps over his bare chest, a wide iron-studded belt with big keys, a dark green loincloth over hide trousers, iron cuffs.", "does": "He leans towards the viewer with a thumb in his belt and a crude, brutal grin."}
+  "jarldom": {
+   "who": "A mountain of a Viking who says the job, the danger and the pay in one breath.",
+   "look": "Northern European man of about thirty-five, fair skin, long ash-blond hair with braids at the sides, a thick braided beard, ice-blue eyes, blond hair on his chest.",
+   "clothes": "A white fur mantle over his bare chest, a wide leather belt, pale blue wool trousers, silver arm rings, fur boots.",
+   "does": "He stands with his arms folded and his chin up, looking straight at the viewer, blunt and unimpressed."
+  },
+  "kingdom": {
+   "who": "The King’s champion, who does everything by the book and reads every word of it.",
+   "personality": "Gallant and strictly by the book: proud bearing, a sharp, keen gaze, a composed face.",
+   "look": "European man, fair skin, short swept-back auburn hair, sharp green eyes, a strong jaw, light stubble.",
+   "clothes": "Magnificent layered plate armour of steel and gold, richly engraved, the gold lion on it; a royal blue tabard and a sweeping cape with white fur; no helmet; a longsword sheathed at his hip.",
+   "does": "He reads the King’s letter aloud: the open parchment in one hand to his left, his eyes on the page, the other hand at his sword.",
+   "accepted": "envoy-kingdom-g2"
+  },
+  "empire": {
+   "who": "A giant with the softest voice at court and the finest handwriting.",
+   "look": "Japanese man of about thirty-five, light skin, long black hair in a high topknot, calm dark eyes, a short neat goatee.",
+   "clothes": "A crimson and white silk robe slipped off one huge shoulder and open over his chest, a white sash with gold thread, wide dark red trousers.",
+   "does": "He offers a rolled scroll to the viewer with both hands, with a patient, gentle smile."
+  },
+  "isles": {
+   "who": "A pirate captain as big as his laugh, who never comes without a present.",
+   "look": "Island man of about thirty, brown skin, thick wavy black hair, a short beard, bright dark eyes, a gold earring, a bold black tattoo over one shoulder.",
+   "clothes": "A long orange-gold coat hanging open over his bare chest, a wide dark sash, white trousers, gold chains, bare feet.",
+   "does": "He throws one arm wide in welcome and laughs at the viewer, a small keg of rum under the other arm."
+  },
+  "tribes": {
+   "who": "A hunter and warrior of few words, who says it once and waits.",
+   "personality": "Calm, hard and wary: his mouth shut, no smile, no small talk.",
+   "look": "Wolfkin man, a furry anthro wolf: dark grey fur, a cream muzzle, chest and belly, amber eyes, short, messy dark hair.",
+   "clothes": "A muscle-hugging leather hunting harness hung with fangs on his bare chest, a greatsword strapped to it on his back, only a short fur loincloth, bare thighs, bare clawed feet.",
+   "does": "He stands before the viewer and looks at them, one hand on the strap of his harness, the other empty: he brings nothing, he says it.",
+   "accepted": "envoy-tribes-f8"
+  },
+  "bazaar": {
+   "who": "A fence built like a bodyguard, who has just the thing for you.",
+   "look": "Catfolk man of about thirty, a furry anthro tiger: orange fur with black stripes, a white muzzle and chest, green eyes, gold rings in one ear.",
+   "clothes": "A sleeveless plum purple silk vest open over his chest, loose cream trousers, a jewelled belt, gold bracelets.",
+   "does": "He winks at the viewer with a finger to his lips and a sparkling necklace dangling from the other hand."
+  },
+  "woods": {
+   "who": "A stranger as big and quiet as an old tree, who speaks in verse.",
+   "look": "Elf man, ageless and grown, sun-bronzed skin, long silver-white hair, pointed ears, pale green eyes, high cheekbones.",
+   "clothes": "A long sleeveless robe in very light green with silver leaf embroidery, open at the chest, dark green trousers, a belt of silver leaves, tall soft boots, a crown of twigs.",
+   "does": "He stands half turned away and looks back at the viewer with half-closed eyes and a faint, knowing smile."
+  },
+  "throne": {
+   "who": "He has worked out what you are worth before you say a word.",
+   "look": "Dragonkin man of about forty, a fully scaled anthro dragon: black scales, dull gold scales on his muzzle and chest, swept-back horns, cold golden eyes, a thick tail.",
+   "clothes": "A long black high-collared coat with gold embroidery, open over his scaled chest, black trousers, a heavy gold belt, gold rings.",
+   "does": "He holds a gem up between two claws and looks past it at the viewer, cold and calculating."
+  },
+  "horde": {
+   "who": "He weighs you with his eyes and says the price out loud.",
+   "look": "Orc man of about thirty-five, green skin, big tusks, a black mohawk, red eyes, a scar down his chest.",
+   "clothes": "A spiked shoulder guard on straps over his bare chest, a wide iron-studded belt with big keys, a dark green loincloth over hide trousers, iron cuffs.",
+   "does": "He leans towards the viewer with a thumb in his belt and a crude, brutal grin."
+  }
  },
  "kingdom": {
-  "shared": "All eight are knights of the court: gallant, dutiful and always polite. They bow, stand straight, and read the King’s letter aloud word for word. Royal blue and gold on every one of them.",
+  "shared": "All eight are knights of the court: gallant, strictly by the book, sharp-eyed and always polite. They bow, stand straight, and read the King’s letter aloud word for word. Royal blue and gold on every one of them.",
   "man": [
-   {"body": "hunk", "who": "The golden boy of the court, who kisses every hand he is offered.", "face": "Dark gold hair swept back, blue eyes, clean-shaven, a strong jaw and an easy smile.", "clothes": "A royal blue court coat open over his bare, sculpted chest, one gilded shoulder plate, tight white breeches, tall boots."},
-   {"body": "bara", "who": "The King’s champion, a wall of muscle with perfect manners.", "face": "Short auburn hair and a trimmed beard, green eyes, a square, honest face.", "clothes": "A steel breastplate moulded to his huge chest, massive bare arms, a gold belt, a short blue cape."},
-   {"body": "lean", "who": "The pretty boy of the court, who blushes at every compliment and has never broken an oath.", "face": "Soft honey-brown hair falling over one eye, long lashes, blue eyes, a fine, handsome face.", "clothes": "A dark blue velvet doublet cut to his slim waist and unlaced over his toned chest, tight black breeches, a short cape off one shoulder, a slim sword."},
-   {"body": "mature", "who": "The old commander of the royal guard, more handsome every year.", "face": "Black hair gone silver at the temples, a short grey beard, grey eyes, fine lines.", "clothes": "A dark blue officer’s jacket cut tight over broad shoulders, gold epaulettes, white gloves, a sword at his hip."}
+   {
+    "body": "hunk",
+    "who": "The golden boy of the court, who kisses every hand he is offered.",
+    "face": "Dark gold hair swept back, blue eyes, clean-shaven, a strong jaw and an easy smile.",
+    "clothes": "A royal blue court coat open over his bare, sculpted chest, one gilded shoulder plate, tight white breeches, tall boots."
+   },
+   {
+    "body": "bara",
+    "who": "The King’s champion, who does everything by the book and reads every word of it.",
+    "face": "Short swept-back auburn hair, light stubble, sharp green eyes, a strong jaw.",
+    "clothes": "Magnificent steel and gold plate armour with the gold lion, a royal blue tabard and cape, white fur, a sheathed longsword."
+   },
+   {
+    "body": "lean",
+    "who": "The pretty boy of the court, who blushes at every compliment and has never broken an oath.",
+    "face": "Soft honey-brown hair falling over one eye, long lashes, blue eyes, a fine, handsome face.",
+    "clothes": "A dark blue velvet doublet cut to his slim waist and unlaced over his toned chest, tight black breeches, a short cape off one shoulder, a slim sword."
+   },
+   {
+    "body": "mature",
+    "who": "The old commander of the royal guard, more handsome every year.",
+    "face": "Black hair gone silver at the temples, a short grey beard, grey eyes, fine lines.",
+    "clothes": "A dark blue officer’s jacket cut tight over broad shoulders, gold epaulettes, white gloves, a sword at his hip."
+   }
   ],
   "woman": [
-   {"body": "curvy", "who": "The lady knight every young squire is in love with.", "face": "Long honey-brown waves, blue eyes, full lips, a kind, steady look.", "clothes": "A fitted blue dress with an open neckline and a high slit, gilded armour on her shoulders and legs."},
-   {"body": "slender", "who": "The court’s finest duellist, graceful in everything she does.", "face": "Straight black hair in a high tail, grey eyes, high cheekbones, a beauty spot.", "clothes": "A cropped blue cavalry jacket with gold braid over a bare waist, skintight white breeches, thigh-high boots."},
-   {"body": "voluptuous", "who": "A duke’s daughter who chose the sword and still comes dressed for the ball.", "face": "Loose auburn curls, green eyes, red lips, a proud chin.", "clothes": "A low-cut royal blue velvet gown laced tight at the waist, bare shoulders, steel gauntlets, a sword on a gold belt."},
-   {"body": "curvy", "who": "The Queen’s own bodyguard, always one step behind the throne.", "face": "A dark gold crown braid, hazel eyes, freckles, a calm, serious face.", "clothes": "A high-cut white leotard with gold trim and white stockings, polished steel on her arms and shins, a long blue cape."}
+   {
+    "body": "curvy",
+    "who": "The lady knight every young squire is in love with.",
+    "face": "Long honey-brown waves, blue eyes, full lips, a kind, steady look.",
+    "clothes": "A fitted blue dress with an open neckline and a high slit, gilded armour on her shoulders and legs."
+   },
+   {
+    "body": "slender",
+    "who": "The court’s finest duellist, graceful in everything she does.",
+    "face": "Straight black hair in a high tail, grey eyes, high cheekbones, a beauty spot.",
+    "clothes": "A cropped blue cavalry jacket with gold braid over a bare waist, skintight white breeches, thigh-high boots."
+   },
+   {
+    "body": "voluptuous",
+    "who": "A duke’s daughter who chose the sword and still comes dressed for the ball.",
+    "face": "Loose auburn curls, green eyes, red lips, a proud chin.",
+    "clothes": "A low-cut royal blue velvet gown laced tight at the waist, bare shoulders, steel gauntlets, a sword on a gold belt."
+   },
+   {
+    "body": "curvy",
+    "who": "The Queen’s own bodyguard, always one step behind the throne.",
+    "face": "A dark gold crown braid, hazel eyes, freckles, a calm, serious face.",
+    "clothes": "A high-cut white leotard with gold trim and white stockings, polished steel on her arms and shins, a long blue cape."
+   }
   ]
  }
 }

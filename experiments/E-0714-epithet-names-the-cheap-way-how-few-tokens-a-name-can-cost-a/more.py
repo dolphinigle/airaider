@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """E-0714, the 68 newer deeds (D-1103 points 3371, 3376): two names a deed and person, no skill, as each happens once a game. One call a person, as names.py.
-python3 more.py show "himbo|m" | run TAG [--people "a|m;b|w"] [--lanes 12] | fill TAG | prog TAG | pack TAG"""
+python3 more.py show "himbo|m" | run TAG [--people "a|m;b|w"] [--lanes 12] | mend TAG (then run TAG again: only gaps are written) | prog TAG | pack TAG"""
 import sys, re, json, time, collections, threading, random
 from concurrent.futures import ThreadPoolExecutor
 A = sys.argv; ARG = A[1:]; sys.argv = ['x', 'none']; import names as N; sys.argv = A
@@ -71,6 +71,8 @@ The first name is about the deed. The second is about this very person doing it:
 Answer in this shape and with nothing else, one line for each deed, in the order given, none left out, starting with the deed's number: 3 First Name|Second Name
 Write the answer straight away. Do not plan, draft or check anything first.'''
 N.SYS = SYS
+# too suggestive, or out of the world: never taken, and `mend` takes them out of a finished run
+MEND = re.compile('|'.join(re.escape(x) for x in (N.H / 'mend.txt').read_text().split('\n') if x), re.I)
 idx = lambda p: [i for i, d in enumerate(D) if d[2] == 'b' or not N.ENT[p.split('|')[0]]['thrall']]
 def user(p, only=None):
     k, g = p.split('|'); e = N.ENT[k]
@@ -84,7 +86,7 @@ def parse(p, text, got):
         for x in m[2].split('|')[:2]:
             x = x.strip(' "“”')
             x = re.sub(r'(?<=[a-z,] )(A|An|The|Of|In|On|To|And|At|By|For|With|Than|From)(?= )', lambda k: k[0].lower(), x)
-            if x and N.fits(x) and x.lower() not in old and len(v) < 2: v.append(x); old.add(x.lower())
+            if x and N.fits(x) and not MEND.search(x) and x.lower() not in old and len(v) < 2: v.append(x); old.add(x.lower())
     return got
 gaps = lambda p, got: [i for i in idx(p) if len(got.get(str(i + 1), [])) < 2]
 def run(tag, people, lanes, model='opus'):
@@ -116,9 +118,16 @@ def pack(tag):
         f = N.H / 'final' / f'{k}-once.json'; f.write_text(json.dumps({'deeds': [d[0] for d in D if any(d[0] in x for x in v.values())], 'names': v}, ensure_ascii=False, indent=0, separators=(',', ':')))
         print(k, len(v), 'people', sum(len(x.split('|')) for o in v.values() for x in o.values() if x), 'names', f.stat().st_size // 1000, 'KB')
     print(sum(C.values()), 'names', len(C), 'different,', short, 'missing; most shared', C.most_common(12)); print('one word too often:', len(W), sorted(W, key=lambda x: -x[2])[:12])
+def mend(tag):
+    n = 0
+    for f in (N.RAW / tag).glob('*.json'):
+        j = json.loads(f.read_text()); g = {k: [x for x in v if not MEND.search(x)] for k, v in j['names'].items()}; d = sum(map(len, j['names'].values())) - sum(map(len, g.values()))
+        if d: n += d; f.write_text(json.dumps(dict(person=j['person'], names=g), ensure_ascii=False, indent=0))
+    print(n, 'names taken out')
 if __name__ == '__main__':
     c = ARG[0]
     if c == 'show': print(SYS, '\n\n=====\n\n', user(ARG[1]), sep='')
     elif c == 'run': run(ARG[1], opt('--people').split(';') if '--people' in A else N.PEOPLE, int(opt('--lanes', 12)))
     elif c == 'prog': prog(ARG[1])
+    elif c == 'mend': mend(ARG[1])
     elif c == 'pack': pack(ARG[1])

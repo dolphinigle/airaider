@@ -106,7 +106,7 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
-<header><h3>The knight, new, and the Wolfkin, accepted</h3><p>Click to enlarge.</p></header>
+<header><h3>Accepted: the knight and the Wolfkin</h3><p>Click to enlarge.</p></header>
 <div class="pics two">{cmp}</div>
 <header><h3>The pilot: one bara man from each</h3><p>Each stands in front of his faction’s home. Click one to enlarge.</p></header>
 <div class="pics">{pil}</div>
