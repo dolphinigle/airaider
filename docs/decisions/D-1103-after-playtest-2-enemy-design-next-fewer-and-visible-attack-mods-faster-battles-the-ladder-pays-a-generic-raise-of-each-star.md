@@ -6767,3 +6767,5 @@ Next: the remaining concept art (concept-art.md section 7).
 3405. **Of E-0720's screens, only this one is worked on now** (2026-12-28, the designer). Teaching, the lesson's end, the calendar and AI credit wait as drawn. Verbatim: "lets focus on just new look and calendar." / "acutally just new look".
 
 3406. **v6: some panoramas have particles (2026-12-28, the designer).** "add note for v6: some panorama should have particles, eg city glowing at night, lava, etc".
+
+3416. **Hills B goes to full size** (2026-12-28, the designer; E-0700 round 61; 5 pictures, $0.36). Verbatim: "yes do the hills one" / "thats the last one?" It was: every country now has its summer at full size.

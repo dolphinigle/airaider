@@ -524,6 +524,13 @@ All on Codex, free.
 - In the scene "Taiga" is the new one, summer only; "Old Taiga, four seasons" is the last button until the new one has its own.
 - v6 notes in `land-and-sky.md`: a water effect for the Marsh; particles and lights for some panoramas.
 
+### Round 61: Hills B at full size, the last country's summer (point 3416)
+
+- **Paid: 5 pictures, $0.36,** none lost: `paid-hills-whole` (attached: draft B, `whole-hills5`), `-front -mid -far` (attached: the full-size whole), `-deep` (attached: the draft `deep-HI2`; its fit to the land was measured before paying, 2.8). About $18.50 of the $80 is left.
+- **Checked on the whole before the layers:** 0 to 1 px from the draft, detail 22. The heather bank on the left reads as 1.0 to 1.2 persons in the draft and the paid picture alike: a cover on a slope, not one plant; nothing grew.
+- **Scene:** `FULL=1 FARLOW=.28 LOW=775 HIGH=.76 TRENCH=1` (`HLfront HLmid HLfar`), `layin.py`, split free by `near-HL1` and `rest-HL1` (0.14% of the dots differ), the valley's far end by `ownfar.py` (`far-HL1`; `FULL=1` is new there, it had shrunk paid layers to half size). Scene against painting: worst patch 17, most under 7. Deep ground 3.1, no line. 61 fps, 0 missing, no gap at any camera place.
+- The draft layers `HI*` were taken away online.
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.

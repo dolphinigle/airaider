@@ -1906,5 +1906,95 @@
    "total_tokens": 3677
   },
   "usd": 0.0718
+ },
+ {
+  "id": "paid-hills-deep",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1619,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 119
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3574
+  },
+  "usd": 0.0712
+ },
+ {
+  "id": "paid-hills-whole",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1691,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 191
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3646
+  },
+  "usd": 0.0716
+ },
+ {
+  "id": "paid-hills-front",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1729,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 229
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3684
+  },
+  "usd": 0.0718
+ },
+ {
+  "id": "paid-hills-mid",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1752,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 252
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3707
+  },
+  "usd": 0.0719
+ },
+ {
+  "id": "paid-hills-far",
+  "size": "3840x1600",
+  "usage": {
+   "input_tokens": 1724,
+   "input_tokens_details": {
+    "image_tokens": 1500,
+    "text_tokens": 224
+   },
+   "output_tokens": 1955,
+   "output_tokens_details": {
+    "image_tokens": 1955,
+    "text_tokens": 0
+   },
+   "total_tokens": 3679
+  },
+  "usd": 0.0718
  }
 ]
