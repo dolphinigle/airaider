@@ -30,9 +30,9 @@ All 21 skills are covered, each by at least 4. A background is counted under eac
 | Athletics | 6 | Fighter, Thief, Sailor, Laborer, Freed Thrall, Entertainer |
 | Ranged | 6 | Soldier, Mercenary, Fighter, Outlaw, Assassin, Hunter |
 | Spirit | 6 | Healer, Apprentice, Witch, Priest, Monk, Shaman |
-| Survival | 6 | Outlaw, Hunter, Beast Handler, Nomad, Wanderer, Sailor |
 | Leadership | 5 | Officer, Knight, Jailer, Noble, Official |
 | Negotiation | 5 | Attendant, Merchant, Noble, Official, Courtier |
+| Survival | 5 | Hunter, Beast Handler, Nomad, Wanderer, Sailor |
 | Tailoring | 5 | Craftsman, Engineer, Tailor, Attendant, Artist |
 | Artistry | 4 | Tailor, Courtier, Entertainer, Artist |
 | Cooking | 4 | Farmer, Freed Thrall, Cook, Attendant |
@@ -59,7 +59,7 @@ All 21 skills are covered, each by at least 4. A background is counted under eac
 
 | Background | Who they are | Covers | Suits | Mercs | Thralls |
 |---|---|---|---|---|---|
-| **Outlaw** | Someone who lived by force, outside the law, on the road or in town. | highwaymen, bandits, raiders, rebels, cattle rustlers, gang bosses and enforcers, street brawlers, debt collectors, kidnappers | Intimidation, Melee, Ranged, Survival | 65 | 58 |
+| **Outlaw** | Someone who lived by force, outside the law, on the road or in town. | highwaymen, bandits, raiders, rebels, cattle rustlers, gang bosses and enforcers, street brawlers, debt collectors, kidnappers | Intimidation, Melee, Ranged | 65 | 58 |
 | **Thief** | Someone who lived by quick fingers and tricks. | burglars, pickpockets, phantom thieves, smugglers, forgers, swindlers, card sharps, gamblers | Roguery, Athletics | 36 | 52 |
 | **Assassin** | Someone who killed or spied in secret. | hired killers, ninja, poisoners, spies | Roguery, Alchemy, Ranged | 34 | 8 |
 | **Jailer** | Someone who took, kept, broke or punished captives. | prison wardens, dungeon keepers, thrall masters, thrall takers, interrogators, torturers, executioners | Intimidation, Leadership | 87 | 34 |
