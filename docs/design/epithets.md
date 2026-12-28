@@ -1,22 +1,24 @@
 # Epithets (v6): the core document
 
-**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** **30 are agreed (point 3339), in the tables below;** round 2 waits for picks: [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
+**OPEN AGAIN (2026-12-28, D-1103 point 3328): the designer wants about 100, and they are also the hard achievements ("have a merc get the xxx epithet").** **34 are agreed (points 3339, 3346), in the tables below, plus one for each background (38 today), whose list waits for the new backgrounds:** 92 in all, as each skill of "Master of a skill" counts by itself (the designer: "yes separte, since they have separate events"). About ten more to pick: [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md).
 
 **FINAL (2026-12-28, D-1103 point 3283, the designer: "record and finalize the list of epithets so i can give it to the event writer").** 18 deeds. To look at: https://claude.ai/artifact/A2eDGR7ftwvQq5c3vvUZsP. How the list came about: E-0712. v5 keeps its own ([mercs.md](mercs.md) "Epithets").
 
 An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the designer), because the first of each kind in a playthrough fires an event (FT-150), is news in the week's paper, and counts for the Guild Hall's bonus (FT-149).
 
+**An epithet is EARNED** (point 3346, the designer: "pure ranomdness is fine as long as player can influence it in a way"): the player can work towards it, or at least raise the chance. Relationships alone are pure chance, so they give none.
+
 ## The list
 
-**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 29 of the 30, a thrall 28, and the names of the two are never mixed.
+**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 33 of the 34, a thrall 32, and the names of the two are never mixed.
 
 | | Mercs | Thralls |
 |---|---|---|
-| Deeds | the 27 shared + the Rental, Count to Ten | the 27 shared + Could Have Run |
+| Deeds | the 31 shared + the Rental, Count to Ten | the 31 shared + Could Have Run |
 | Who gives the names their voice | 165 archetypes (315 with the gender) | 32 dispositions (64 with the gender) |
 | Written names, AI off (the first 18 only) | 433,440 | 88,064 |
 
-### Mercs and thralls both (27)
+### Mercs and thralls both (31)
 
 | Working name | Deed | What is also true | How many people can earn it |
 |---|---|---|---|
@@ -47,6 +49,10 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 | Patchwork | Struck down a Nightmare boss while carrying two 5★ injuries | Both injuries are from before the quest. | once |
 | Jack of All Trades | Reached level 18 in six different skills | Needs six skills whose stars allow level 18. | once |
 | the Hard Way | Struck down a Nightmare boss without the battle item that is made against it | Every Nightmare boss is Undying, Ironclad, Frenzied or Herculean, and one battle item softens each. | once |
+| the Show-Off | A humble person earned three other epithets | Humble. Everybody knows them by now, and they never asked for it. | once |
+| Never Sat Down | A lazy person went on a quest every single week for a whole year | Lazy. 12 weeks in a row, so they were never too hurt to go. | once |
+| Nothing Left to Learn | Every skill they have has reached its natural cap, and at least one of them is level 20 or higher | A 5★ skill has no cap; it counts once it is level 20. | once |
+| the Wrong Talent | Reached level 20 in a skill with fewer stars than their best one, before their best one got there | The best one is the skill with the most stars. It is still below level 20. | once |
 
 ### Mercs only (2)
 
