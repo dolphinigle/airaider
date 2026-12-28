@@ -29,7 +29,7 @@ def sprites():
     from pilot_all import SPRITES; from llm import ask, lines
     N = [(f'{i}/{s}', r) for i, D in json.load(open(F)).items() for s, r in D.items() if r['new'] or r.get('was') == 4]
     S = 'You choose the poses of small animated figures that stand in front of a story picture in a fantasy RPG. Answer only with JSON lines.'; Q = 'The poses, and there are only these:\n' + '\n'.join(f'- {k}: {v}' for k, v in SPRITES.items()) + '\n\nFor each story the pose in which our people stand there: what they feel or do at its end. {} when none of our people are in it. Use the whole range as the stories ask for it.\n{"id":"n0005-2/b1","all":"walk"} , one line a story, in order.\n\n'
-    with ThreadPoolExecutor(4) as ex: R = {x['id']: x.get('all') for r in ex.map(lambda n: lines(ask(S, Q + '\n'.join(f"{i} {r['title']}: {r['text']}" for i, r in N[n::4]), 'low', writes=False)[0]), range(4)) for x in r}
+    with ThreadPoolExecutor(4) as ex: R = {x['id']: x['all'] if isinstance(x.get('all'), str) else None for r in ex.map(lambda n: lines(ask(S, Q + '\n'.join(f"{i} {r['title']}: {r['text']}" for i, r in N[n::4]), 'low', writes=False)[0]), range(4)) for x in r}
     print(len(R), 'of', len(N), 'bad', [i for i, _ in N if i not in R or (R[i] and R[i] not in SPRITES)][:20], collections.Counter(R.values())); E.put(O + 'sprites.jsonl', [dict(id=i, all=R.get(i)) for i, _ in N])
 def pics():
     X = json.load(open(F)); B = '/mnt/work/airaider-events/'; P = 'table/art/drawn.json'; D = json.load(open(P)); n = collections.Counter()

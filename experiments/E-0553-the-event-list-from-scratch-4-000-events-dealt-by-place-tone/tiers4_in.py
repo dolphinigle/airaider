@@ -1,25 +1,26 @@
-"""The 159 tier-ups into the final list, and the old ones and the older nickname events out of it (D-1103 points 3263, 3296, 3305, 3322). put_in() is called last by finalize.py; no other id moves.
-one.jsonl: row "A building reaches tier 2, 3 or 4", id n0005t2, kind "small" (minor news: the left column of the newspaper that week, never the week's event; point 3370), 1 star, three cards by cast (men, women, both), no reward. The fourth, which belonged to one land, went out with point 3399; it stays in table/tiers/all.json.
+"""The 159 tier-ups, two events each, into the final list, and the old ones and the older nickname events out of it (D-1103 points 3263, 3296, 3305, 3322). put_in() is called last by finalize.py; no other id moves.
+one.jsonl: row "A building reaches tier 2, 3 or 4", ids n0005t2 and n0005t2b, kind "small" (minor news: the left column of the newspaper that week, never the week's event; point 3370), 1 star, four cards by cast, no reward. The fourth, which belonged to one land, went out with point 3399; it stays in table/tiers/all.json.
 python3 tiers4_in.py pics   moves the pictures that stay to the new ids, and those of what went out aside (once)"""
 import json, os, shutil, sys
 rd = lambda f: [json.loads(l) for l in open(f)]; P = 'table/final/one.jsonl'; OUT = 'table/tiers/taken-out.jsonl'; STEP = 'A building grows a step'; ROW = 'A building reaches tier 2, 3 or 4'; B = '/mnt/work/airaider-events/'
 def gone(e): return e['row'] == STEP or e['row'].startswith('A nickname for ')
 def events():
-    A = json.load(open('table/tiers/all.json')); S = {r['id']: r['all'] for r in rd('table/tiers/sprites.jsonl')}; O = {e['id']: e for e in rd(OUT) if e['row'] == STEP}; N = json.load(open('table/tiers/names.json'))
-    for i, L in A.items():
-        b, k = i.split('-'); cards = []
-        for r in L:
-            if 'land' in r: continue  # point 3399
-            old = O[b]['cards'][int(r['card'].split('-')[1]) - 1] if r.get('card') and not r.get('mended') else None; s = S[f"{i}/{r['v']}"]
-            c = dict(v=r['v'], who=r['who'], title=r['title'], text=r['text'], sprites=old['sprites'] if old else {'all': s} if s else {})
-            cards.append(c)
-        yield dict(id=f'{b}t{k}', kind='small', cat='The fort grows', row=ROW, thing=O[b]['thing'], tier=int(k), to=N[i], star=1, does=[], cards=cards)
+    """two events a tier-up (point 3400): n0161t2 and n0161t2b, four variants each: 1 men, 2 women, 3 a man leads, 4 a woman leads (table/tiers8/final.json)"""
+    X = json.load(open('table/tiers8/final.json')); A = json.load(open('table/tiers/all.json')); S = {r['id']: r['all'] for r in rd('table/tiers/sprites.jsonl')}; S8 = {r['id']: r['all'] for r in rd('table/tiers8/sprites.jsonl')}; O = {e['id']: e for e in rd(OUT) if e['row'] == STEP}; N = json.load(open('table/tiers/names.json')); WHO = {'1': 'men', '2': 'women', '3': 'men and women', '4': 'men and women'}
+    for i, D in X.items():
+        b, k = i.split('-')
+        for ev in 'ab':
+            cards = []
+            for v in '1234':
+                r = D[ev + v]; o = next(x for x in A[i] if x['v'] == r['was']) if r.get('was') in (1, 2, 3) and not r['new'] else {}; old = O[b]['cards'][int(o['card'].split('-')[1]) - 1] if o.get('card') and not o.get('mended') else None; s = S.get(f"{i}/{r['was']}") if o else S8.get(f'{i}/{ev}{v}')
+                cards.append(dict(v=int(v), who=WHO[v], title=r['title'], text=r['text'], sprites=old['sprites'] if old else {'all': s} if s else {}))
+            yield dict(id=f"{b}t{k}{'b' if ev == 'b' else ''}", kind='small', cat='The fort grows', row=ROW, thing=O[b]['thing'], tier=int(k), to=N[i], star=1, does=[], cards=cards)
 def put_in():
     L = rd(P); out = [e for e in L if gone(e)]
     if out: open(OUT, 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in out))
     if not os.path.exists('table/tiers/names.json'): import tiers4 as T; json.dump({f"{e['id']}-{k}": T.BY[e['thing']][1]['tiers'][k - 1] for e in T.STEP for k in (2, 3, 4)}, open('table/tiers/names.json', 'w'), indent=0)
     N = list(events()); L = [e for e in L if not gone(e) and e['row'] != ROW] + N; open(P, 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in L))
-    assert all([c['v'] for c in e['cards']] == [1, 2, 3] and not any('does' in c or 'when' in c for c in e['cards']) for e in N)
+    assert all([c['v'] for c in e['cards']] == [1, 2, 3, 4] and not any('does' in c or 'when' in c for c in e['cards']) for e in N)
     print('tier-ups:', len(N), 'events in;', len(out), 'taken out;', len(L), 'in one.jsonl')
 def pics():
     A = json.load(open('table/tiers/all.json')); F = 'table/art/drawn.json'; D = json.load(open(F)); n = 0
