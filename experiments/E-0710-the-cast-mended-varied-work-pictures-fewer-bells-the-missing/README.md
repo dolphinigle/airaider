@@ -112,3 +112,7 @@ Then `pool.py` (all finds that at most one merc has), `plan.py` (one reader a sk
 Thug and Bandit were made one afterwards, Outlaw (point 3372); `backgrounds/doc.py` writes the document from `defs.txt` and `map.json`.
 
 **The 38 are settled (point 3381).** Later changes: Officer suits Intimidation, Outlaw not Survival, thrall takers are Jailers, Wanderer is called Traveler.
+
+## The job list cut to 357 (point 3387)
+
+`jobs2/cut.txt`: 348 of the 705 taken out, each under the plain job it really is. `jobs2/list.json` keeps all 705, so a job brought back by a tick still has its text. **The lesson:** "search until nothing new comes" ends in splitting real jobs into variants. A job earns its place when a player would name themselves by it ("I'm a plague doctor"); a trade named by its material or its tool is a picture idea for the plain job, not a job.

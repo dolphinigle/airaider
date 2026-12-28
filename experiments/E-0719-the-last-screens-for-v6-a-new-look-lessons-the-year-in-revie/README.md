@@ -43,3 +43,5 @@ Whole screens, 1672 x 941, on the Codex subscription (`draw.sh`, $0), each an ed
 Page: https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH (slug `60bd2b45-5095-4642-90f4-9d85c6679088`), a tab a picture. Point 3367.
 
 **Round 1: ten pictures,** 68 to 146 s each, waiting for the designer. Haiku: every word and number right in all ten, everybody a grown adult, nothing garbled or cut off, 7 or 8 of 10 as finished screens. Two were mended by a second edit: `credit-1v2` names its column ("Used this week"), `lesson-3v2` names the skill ("Nature"). Weak points it named: the calendar's numbers have no word "week"; the six small figures under each portrait of `look-2` are small (the magnifying glass is there for them).
+
+**`look-1` and `look-2` are handed over (point 3384):** another session makes the screens for changing a merc's look; this experiment goes on without them.
