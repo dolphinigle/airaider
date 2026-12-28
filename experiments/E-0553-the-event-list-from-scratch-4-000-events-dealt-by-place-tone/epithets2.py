@@ -59,9 +59,9 @@ def choose(name):
     q = 'Below are events with three candidates for each cast, some marked by readers. Choose one for each event and cast: it makes sense, reads easily, comes from who these people are and what they did, and is worth telling a friend. The most celebratory and fun one wins (not for twenty years). Mend what the readers marked, or take another. The four of an event are four different moments, and no two in the whole table share a joke, an ending or a way to give the name. Change nothing else.\n\n' + '\n\n'.join(f'"{k}" [{event(k)}]\n' + '\n'.join('  ' + say(r) + ''.join(f'\n      READER: {m}' for m in M[r['id']]) for r in R if r['key'] == k) for k in K) + '\n\nOne JSON line a choice, nothing else:\n{"key":"..","cast":1,"from":"the id","title":"...","text":"..."}'
     P = lines(ask(guide.text() + '\n\n---\n' + RULES, q, 'medium')[0]); put(f'{name}-pick.jsonl', P); print(name, 'CHOSEN', len(P), 'of', 4 * len(K), flush=True)
 def faults(r):
-    t = r['text']; w = len(t.split()); he, she = (bool(re.search(p, t, re.I)) for p in (r'\b(he|his|him|man|men)\b', r'\b(she|her|hers|woman|women)\b')); c = r['cast']; F = []
-    if not 18 <= w <= 40: F.append(f'{w} words')
-    if c == 1 and she or c == 2 and he or c > 2 and not (he and she): F.append('cast')
+    t = r['text']; w = len(t.split()); he, she = (bool(re.search(p, t, re.I)) for p in (r'\b(he|his|him|himself|man|men|king|prince|lord|sir|swordsm[ae]n|huntsm[ae]n|noblem[ae]n|husband|brother|father|grandfather|son|priest|nephew|uncle)\b', r'\b(she|her|hers|herself|woman|women|queen|princess|lady|ladies|\w+woman|\w+women|priestess|seamstress|wife|sister|mother|grandmother|daughter|widow|niece|aunt)\b')); c = r['cast']; F = []
+    if not 18 <= w <= 41: F.append(f'{w} words')
+    if c == 1 and she or c == 2 and he or c == 3 and not she or c == 4 and not he: F.append('cast')
     if t.count('{nickname}') != 1: F.append('name')
     if '{A}' not in t: F.append('{A}')
     if r['key'].endswith('|thrall') and 'thrall' not in t.lower(): F.append('thrall not said')
