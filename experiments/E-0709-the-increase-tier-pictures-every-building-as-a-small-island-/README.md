@@ -2,10 +2,10 @@
 id: E-0709
 title: The increase-tier pictures: every building as a small island of land, tiers 1 to 4
 date: 2026-12-27
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Which shape should the increase-tier pictures have, and do they work with the rooms accepted in E-0691?
-verdict:                  # one line, filled in when done: the answer
+verdict: a room as an open box in the woodcut style, the tier's color on its walls, its own icon row where the room does not read, no flags; all 53 buildings at tiers 1 to 4 accepted and in the assets
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -22,9 +22,9 @@ FT-136: the upgrade screen shows a grand picture for a building's next tier. The
 
 ## Result
 
-**Round 9, restraints, WAITING FOR THE DESIGNER (point 3252).** The rest of round 8 is accepted. The Training Pit, Thrall Mess and Discipline Yard are drawn again with restraints big enough to see small (`icon_rows.py`; the sheets before: `raw/pics/old/room-<k>-1.png`); the 26 rooms beside them are E-0691 round 57, on the same page.
+**Round 9, all accepted (point 3252).** Only the Training Pit is drawn again with restraints big enough to see small; the Thrall Mess and Discipline Yard were too, and went back on the designer's word (`raw/pics/old/room-<k>-not-used.png`). In the game's assets: `v6/fort/increase-tier`, 212 WebP (`page.py OUT`, then `export_icons.py OUT`); the original sheets: `raw/final`, Google Drive `fort-increase-tier-2026-12`.
 
-**Round 8, all 53 buildings, accepted but those three.** `queue.sh` draws `raw/queue.txt` six at a time (41 sheets in about 13 minutes, free), `watch.py` has Haiku read each as it comes (`raw/logs/check/`). About half of the 41 have their own rows in `icon_rows.py`. New shapes in `rooms_box.py`: a yard with a man-high wall (Tournament Grounds, Garden, Hunter's Lodge, Work Yard, Pillory Hall, Discipline Yard, Captive Yard), a quarter of an arena, a watchtower's top, a pasture; `CUT` strikes terraces, carpets and signs from the rooms' rows. Drawn twice, one tier or three changed: Work Yard 4 (a crane hung over nothing), Scriptorium 4 (bookmarks like banners), Broker's Hall 1, 2, 4 (the artist had put a kneeling figure on the boards; now only cuffs and a chain, and the prompt says a hall for grown captives). Blind, hard to know: Discipline Yard, Dormitory 3 (a chapel), Infirmary 4 (a bedchamber), Training Pit 4 and Pillory Hall 4 (throne rooms), Watchtower 4 (a shrine), Contracts Office. The page has one file a building, its tiers side by side (`page.py` OUT/pub).
+**Round 8, all 53 buildings, accepted (the Training Pit but for its restraints).** `queue.sh` draws `raw/queue.txt` six at a time (41 sheets in about 13 minutes, free), `watch.py` has Haiku read each as it comes (`raw/logs/check/`). About half of the 41 have their own rows in `icon_rows.py`. New shapes in `rooms_box.py`: a yard with a man-high wall (Tournament Grounds, Garden, Hunter's Lodge, Work Yard, Pillory Hall, Discipline Yard, Captive Yard), a quarter of an arena, a watchtower's top, a pasture; `CUT` strikes terraces, carpets and signs from the rooms' rows. Drawn twice, one tier or three changed: Work Yard 4 (a crane hung over nothing), Scriptorium 4 (bookmarks like banners), Broker's Hall 1, 2, 4 (the artist had put a kneeling figure on the boards; now only cuffs and a chain, and the prompt says a hall for grown captives). Blind, hard to know: Discipline Yard, Dormitory 3 (a chapel), Infirmary 4 (a bedchamber), Training Pit 4 and Pillory Hall 4 (throne rooms), Watchtower 4 (a shrine), Contracts Office. The page has one file a building, its tiers side by side (`page.py` OUT/pub).
 
 **Round 7, icons with their own rows: accepted, the Captive Market made even (point 3239).** `icon_rows.py` holds the rows that replace the room's where that makes no sense as an icon. Inn 2 to 4: made beds and a laid supper table, from tier 3 a stair to a gallery of open guest rooms. Embassy 1 to 4: no flags; a table with seats facing each other and a treaty with a red wax seal. Gate 2: no banners. Captive Market: people. The service refused the first prompt (captives in shackles on the stand: "safety_violations=[abuse]"); the second had only a trader and buyers; the designer: "should include the captives too, men should be shirtless and msucular". The third has the captives behind the bars, plainly named, as the accepted rooms have them (E-0691 `from_row.py` `folk()`), and passed at the first try: 3, 4, 5 and 3 captives, all grown, the men bare-chested and muscular, the women in tunic and trousers. Blind, tier 1 is now a slave market, 2 a prison, 3 holding cells, 4 a throne room. Inn 1 and Gate 1, 3, 4 are kept from the sheets before (`page.py` `KEEP`, `raw/pics/old/<k>-1.png`). `askicon.py` now also asks blind, no name given: Inn 2 an inn room, Inn 3 a sleeping loft over a hall, Inn 4 a noble guest suite; Embassy a hut, a parlor, a banquet hall, a council chamber (never an embassy); Gate 2 and 3 gates, Gate 1 a barn, Gate 4 a palace hall.
 
@@ -40,4 +40,4 @@ FT-136: the upgrade screen shows a grand picture for a building's next tier. The
 
 **Round 1, the Brewery.** First try. Haiku beside the smithy's and the tavern's sheets: "same set"; the copper a little shinier, the details a little denser; no people or letters, nothing cut off, each tier richer.
 
-**Next, on their yes:** the redraws they name; then the pictures into the game's assets (WebP, one a tier, from `page.py` OUT) and the originals to Google Drive (`/to-webp`). Tiers 5 and 6 wait for their upgrades (point 2444).
+**Next:** nothing here. Tiers 5 and 6 wait for their upgrades (point 2444).

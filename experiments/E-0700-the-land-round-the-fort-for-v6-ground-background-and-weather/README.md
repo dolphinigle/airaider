@@ -389,6 +389,15 @@ All on Codex, free.
 - **Waterside, a new concept:** only the front strip of `waterside3` attached, everything above it empty (`raw/earth/sea-ask.png`), four ideas (`whole-sea1` to `4`): islands with arches and waterfalls; a white harbour city; a crescent bay with sea stacks and pink blossom; a drowned marble city. Boulders and bushes were halved afterwards (`sea2b`, `2c`, `2d`, `3b`, `4b`). Shown as C (`sea1l`), D (`sea2d`), E (`sea3l`), F (`sea4l`). Plants 0.3 to 0.7.
 - **Waiting on the designer:** the picks; money: Hills at full size (5 pictures, $0.36), the Plains' rest (14 pictures, $1.00).
 
+### Round 45: three moving layers behind every front; the Savanna and the Waterside with a thin, curved front (points 3248 to 3250)
+
+- **The split is free, the paid pictures stay as they are:** `mid` becomes `close` (.5) and `mid2` (.3). The painter shows which land is near (`near-<L>1`, 5 to 8 from the paid layer); `nearhole.py` empties that place; the painter fills only the hole (`rest-<L>2`, 4 to 7 beside it; asked to repaint the whole layer it was 20 to 28 off); `split3.py ... write` cuts the layer's own pixels. `same3.py`: standing still 0.1 to 0.4% of the dots differ, the Jungle 2.2% (its near edge was cut along a curve and its crowns painted new: `edge`).
+- **Done:** Forest, Riverlands, Jungle, Hills, the Plains in four seasons. 61 fps, 0 files missing. The Wasteland had it. **Taiga and Mountains are as they were** (two layers); asked.
+- The Jungle's first near land lay wholly behind the front: compare its top with `strip.py` first.
+- **Fault found:** the Hills' far layer was black behind the big hills and the parallax uncovered it; painted on (`far-HI2`). The other lands have none.
+- **Savanna E = `whole-savanna14`, Waterside G = `whole-sea8`:** `bowl.py` empties everything between a shallow bowl and the far land, so the painter puts a near land there (golden swells; the beach). Front ground at the road 100 to 130 units before, 45 to 70 now, 130 to 250 at the sides. `closepath.py` empties the earth where the path ran down through it.
+- **Waiting on the designer:** Savanna E, Waterside G; Taiga and Mountains; money: Hills at full size (5 pictures, $0.36, the split is free), the Plains' rest ($1.00).
+
 ## Next, in an experiment of its own
 
 1. **One country as a real panorama on the paid API, about $2** (16 pictures at 3840 x 1280), on the designer's word: quality and true price before the other twelve. Every strip gets the accepted picture attached, the slice of the fort for size (`scale.py`), its line from `views.txt`; summer first, the other seasons as edits. Best tried free on Codex first, in the working scene.
