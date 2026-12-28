@@ -66,11 +66,12 @@ for k,name,*_ in F:
     a=web(src,f'{k}-bara.webp',1536,90); b=web(HERE+f'/../../docs/img/concept-art/factions/home-{name.lower().replace(" ","-")}.jpg',f'home-{k}.webp',900,82)
     pil+=f'<figure><button style="background-image:url({b})" aria-label="Enlarge {name}"><img src="{a}" alt="{name}: {CON["pilot"][k]["who"]}" loading="lazy"></button><figcaption><b>{name}</b>{CON["pilot"][k]["who"]}</figcaption></figure>'
 cmp=''
+def stage(k,f,cap):   # the Embassy's slot, 1156 x 804: the home, the envoy at its bottom right
+    global cmp
+    if not os.path.exists(f'{RAW}/pics/{f}.png'): print('not drawn yet:',f); return
+    cmp+=f'<figure><button class="st" style="background-image:url(home-{k}.webp)" aria-label="Enlarge"><img src="{web(f"{RAW}/pics/{f}.png",f+".webp",1536,90)}" alt="{cap}"></button><figcaption><b>{cap}</b></figcaption></figure>'
 for k,name in (('tribes','Wolfkin Tribes'),('kingdom','Western Kingdom')):
-    for t,f in (('The pilot',f'envoy-{k}-bara'),('Merc wording, transparent',f'envoy-{k}-merc'),('Merc wording, full scene',f'scene-{k}-merc')):
-        if not os.path.exists(f'{RAW}/pics/{f}.png'): print('not drawn yet:',f); continue
-        a=web(f'{RAW}/pics/{f}.png',f'{k}-bara.webp' if 'bara' in f else f+'.webp',1536,90)
-        cmp+=f'<figure><button style="background-image:url(home-{k}.webp)" aria-label="Enlarge {name}, {t}"><img src="{a}" alt="{name}: {t}"></button><figcaption><b>{t}</b>{name}</figcaption></figure>'
+    stage(k,f'envoy-{k}-'+{'tribes':'v3','kingdom':'v4'}[k],name+', new'); stage(k,f'envoy-{k}-bara',name+', the first pilot')
 html=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Faction envoys</title>
 <meta name="claude:search" content="The nine factions' envoys for a fantasy RPG: four men and four women each. Describes each envoy's look, faction by faction, and shows which body types every faction gets, one coloured band a faction with its mark, and bars comparing the wanted mix with the proposed one.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -91,15 +92,15 @@ main{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
 .r{{display:grid;gap:3px;margin-bottom:14px}}.r div{{display:flex;align-items:center;gap:8px}}.r i{{height:14px;background:var(--w);border-radius:0 3px 3px 0;flex:none;max-width:70%}}.r i.p{{background:var(--p)}}.r span{{font-size:15px;white-space:nowrap}}
 figure{{margin:0}}figure button{{display:block;width:100%;aspect-ratio:3/4;padding:0;border:0;border-radius:8px;overflow:hidden;background-size:cover;background-position:center;cursor:zoom-in}}figure img{{display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}}figcaption b{{display:block;font:700 22px/1.2 Alegreya,serif;margin-top:10px}}
 .pics{{padding:0 max(5vw,16px) 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px}}@media(max-width:700px){{.pics{{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}}}}
-dialog{{border:0;padding:0;background:none;max-width:100vw;max-height:100vh}}dialog::backdrop{{background:rgba(20,14,10,.8)}}dialog div{{background-size:cover;background-position:center;border-radius:8px;overflow:hidden}}dialog img{{display:block;max-width:96vw;height:96vh;object-fit:contain}}
+.two{{grid-template-columns:repeat(2,minmax(0,1fr))}}.st{{aspect-ratio:1156/804!important}}.st img{{object-position:right bottom;padding-top:1%}}@media(max-width:700px){{.two{{grid-template-columns:minmax(0,1fr)!important}}}}dialog{{border:0;padding:0;background:none;max-width:100vw;max-height:100vh}}dialog::backdrop{{background:rgba(20,14,10,.8)}}dialog div{{background-size:cover;background-position:center;border-radius:8px;overflow:hidden}}dialog div.st{{width:min(96vw,136vh)}}dialog .st img{{width:100%;height:100%}}dialog img{{display:block;max-width:96vw;height:96vh;object-fit:contain}}
 article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}article h2{{display:flex;align-items:center;gap:18px;font-size:clamp(30px,4vw,42px)}}article h3{{margin:28px 0 14px}}
 .four{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}}.four p{{margin:8px 0 0}}.b{{display:inline-block;background:var(--t);color:var(--c);border-radius:6px;padding:2px 12px}}.who{{font:700 20px/1.25 Alegreya,serif}}
 @media(max-width:1000px){{.four{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:520px){{.four{{grid-template-columns:minmax(0,1fr)}}}}
 @media(max-width:760px){{section,main{{grid-template-columns:minmax(0,1fr)}}}}
 </style></head><body>
 <header><h1>Faction envoys</h1><p>Who comes from each faction: one job and one personality for its four men and four women.</p></header>
-<header><h3>The merc splash’s wording, side by side</h3></header>
-<div class="pics">{cmp}</div>
+<header><h3>On their screen: the new pilot and the first</h3><p>The Embassy’s picture, with the envoy at the bottom right.</p></header>
+<div class="pics two">{cmp}</div>
 <header><h3>The pilot: one bara man from each</h3><p>Each stands in front of his faction’s home. Click one to enlarge.</p></header>
 <div class="pics">{pil}</div>
 <header><h3>The nine concepts and their bodies</h3><p>The filled bodies are the ones chosen to match the mix we want.</p></header>
@@ -108,6 +109,6 @@ article{{background:var(--c);color:var(--t);padding:34px max(5vw,16px) 40px}}art
 {con}
 <main><div><h3>36 men</h3>{bars('man')}</div><div><h3>36 women</h3>{bars('woman')}</div></main>
 <dialog id="big"><div><img alt=""></div></dialog>
-<script>{{const d=document.getElementById('big');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{d.firstChild.style.backgroundImage=b.style.backgroundImage;d.querySelector('img').src=b.firstChild.src;d.showModal()}});d.onclick=()=>d.close()}}</script>
+<script>{{const d=document.getElementById('big');document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{{d.firstChild.style.backgroundImage=b.style.backgroundImage;d.querySelector('img').src=b.firstChild.src;d.firstChild.className=b.className;d.showModal()}});d.onclick=()=>d.close()}}</script>
 </body></html>'''
 open(RAW+'/envoys/index.html','w').write(html); print(got,{x:round(v/sum(want['woman'].values())*36,1) for x,v in want['woman'].items()})
