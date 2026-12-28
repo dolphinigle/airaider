@@ -128,6 +128,7 @@ The country's accepted fort picture, `raw/pics/t-<c>f.png`: the designer, "codex
 - **A new land is a panorama seen from high up:** say how small the largest tree below is; `panorama.py` 6 or more.
 - **A new land's prompt starts with the style line** and is checked with `stylelook.py` (anime 7 or more, grit 3 or less) before it is shown; a fault is drawn anew, not edited.
 - **A new land's draft, the quick way (round 48):** layout and accepted concept attached (`prompts/new-desert-1.txt`), then `newfront.py` (the Savanna's proven front) and `prompts/new-desert-1b.txt` (only its material changes), then one edit for tall plants (`-1c`), and water or lava taken out of the middle where there is some (`new-marsh-1c`, `new-volcanic-1c`).
+- **Before every publish: `tabs.mjs <page folder>` (one browser): as many tabs as sections, each tab's name against its picture, nothing missing** (round 55: the names were a fixed list, and the new Taiga sat behind the tab "Forest"; they now come from the same lists as the sections).
 - `stills.py` makes a country's three page pictures. Use a letter no older picture has (`ls` the page folder first). The page may hold 256 MB: before a publish that adds a land, take away online what `index.html` and the scripts no longer name. **A cave under the ground (points 3254, 3260):** `raw/earth/seacave-ask.png`, `prompts/seacave-A.txt`, then the paid pair (deep, cavern) and `joincave.py`; `tall: 1396` in `taiga.js`; all of it under the tenth floor.
 
 ## Three moving layers behind the front (point 3248), after step 3 and after step 4
