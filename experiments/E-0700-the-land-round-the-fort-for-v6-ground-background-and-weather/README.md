@@ -463,7 +463,8 @@ All on Codex, free.
 - **The Tundra's water is made by the game (`mirror`, `ripple`, `deepw` in `LANDS`; `planewater.py`, new, cuts its mask):** the mountains turn over at the far shore, each spire and cliff at its own foot, in thin swaying rows, then the water's colour and the ripples; rain rings. With the weather's grey it read as murky (6 of 10); a glacier turquoise of its own and half the sway: 7. 61 fps.
 - **Fog on a one-ground land** began with a hard line at the horizon; it now fades in over 150 units above it.
 - **`weeds.py` (new): the tallest weed or bush on the WHOLE near rise, five crops.** Desert I had passed because only the front edge was measured; it reads 1.7 to 2.0 persons there. The bar is .6, now asked of every draft.
-- **Marsh, from scratch:** J (`new-marsh-x3`: panoramic 8, weeds .4) and K (`new-marsh-x2`: panoramic 7, likeness to the Black Marsh 7 of 10; weeds .8 to 1.0 in the middle). Their line work is still softer than the other lands (anime 4 to 7).
+- **Marsh, from scratch:** J (`new-marsh-x3`: panoramic 8, weeds .4) and L (`new-marsh-x5`: panoramic 7, likeness to the Black Marsh 7 of 10, weeds .25; it replaced K, `new-marsh-x2`, whose moss mat read as .8 to 1.0).
+- **Desert, from scratch:** K (`new-desert-q`, weeds .25 to .4; the river scored like I's, 7 of 10); it replaced J (`new-desert-o`), where one bush by the pool was a person high. Their line work is still softer than the other lands (anime 4 to 7).
 - Recorded, for later: every land gets a winter; the Wasteland's is icy, without snow (point 3333).
 
 ## Next, in an experiment of its own
