@@ -165,7 +165,7 @@
 | **To do** | The paper: the year in review | Once a year: what happened in it, line by line |  | Later, on its own (pt 3395) | Paper.tsx:74 |
 | Needs none | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn. No more concept art needed (pt 3308) |  |
 | Done | Conditions | What helps or harms the company now, and for how long | `screens/paper-1-quiet-week.jpg` | "This Week" on the paper has them; v5 also has a list of its own. No more concept art needed (pt 3308) | Paper.tsx:236 |
-| **To do** | Calendar | The year in seasons and weeks, what is known to come |  | Looks fine; past and future to be seen. Drawn, waiting for the designer (E-0720, pt 3394) | Paper.tsx:267 |
+| Done | Calendar | The year in seasons and weeks, what was and what is known to come | `screens/calendar-*.jpg` | Accepted (pt 3415, E-0720) | Paper.tsx:267 |
 | Done | Morale | Every good of every need, who is held back | `screens/mood-1-morale.jpg`, `screens/mood-3-morale-tier-vi.jpg` |  | Needs.tsx:420 |
 | Done | Terror | The same for thralls, Control against Defiance | `screens/mood-2-terror.jpg`, `screens/mood-4-terror-tier-vi.jpg` |  | Needs.tsx:422 |
 
